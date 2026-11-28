@@ -410,7 +410,7 @@ $X=I$、$A=\{0,1\}$、$a=0$ とする。$f(t)=t^2$ と $g(t)=t/2$ のうち、�
 
 - Level: A
 
-$a=(1,0)$ として $D^2$ 内の相対写像 $f(u,t)=(1-t)a+t(\cos(4\pi u),\sin(4\pi u))$ の境界の[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)を求めよ。
+$a=(1,0)$ として $D^2$ 内の相対写像 $f(u,t)=(1-t)a+t(\cos(4\pi u),\sin(4\pi u))$ の境界ループを実数直線に持ち上げ、その終点と始点の差を求めよ。この整数は第5節で用いた巻き数である。
 
 <!-- solution-start -->
 **詳細解答**
@@ -421,7 +421,7 @@ $$
 \|f\|^2=(1-t)^2+t^2+2t(1-t)\cos(4\pi u)\le1.
 $$
 
-従って円板内の写像であり、$t=0$ と $u=0,1$ では $a$ です。上面の値は円周上なので相対写像です。[境界写像](#def-htop1-boundary) は上面を取ります。円周のループは $u\mapsto(\cos(4\pi u),\sin(4\pi u))$。実数への持上げは $2u$ であり、終点と始点の差は2です。[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number) の定義から答えは2です。
+従って円板内の写像であり、$t=0$ と $u=0,1$ では $a$ です。上面の値は円周上なので相対写像です。[境界写像](#def-htop1-boundary) は上面を取ります。円周のループは $u\mapsto(\cos(4\pi u),\sin(4\pi u))$。実数への持上げは $2u$ であり、終点と始点の差は2です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) の整数表示はこの差で与えられるので答えは2です。
 <!-- solution-end -->
 
 ### 演習 HTOP1-A3：相対逆元
