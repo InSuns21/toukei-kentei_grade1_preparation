@@ -8,3 +8,4 @@
 5. [FFT5 二入力線形回路・一次成分抽出・対数指数](textbook/volumes/dream_thater/計算系/FFT/FFT5/index.md)
 6. [FFT6 有限Fourier変換の古典的下界と行列の非剛性](textbook/volumes/dream_thater/計算系/FFT/FFT6/index.md)
 7. [FFT7 平面上のテンソル価格と共有ラベルの複製](textbook/volumes/dream_thater/計算系/FFT/FFT7/index.md)
+8. [FFT8 行列の四脚テンソルと矩形価格](textbook/volumes/dream_thater/計算系/FFT/FFT8/index.md)
