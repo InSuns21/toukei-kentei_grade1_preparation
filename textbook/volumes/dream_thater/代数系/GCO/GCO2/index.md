@@ -187,11 +187,11 @@ $$
 g c(g^{-1}ng)
 &=g c(g^{-1})+c(ng)\\
 &=-c(g)+c(n)+n c(g)\\
-&=c(n)+(d c(g))(n).
+&=c(n)+(d^0(c(g)))(n).
 \end{aligned}
 $$
 
-ここで $d c(g)$ は固定した係数 $c(g)\in M$ の0次微分である。[核の1次コホモロジーへの商作用](#def-gco2-conjugation) により、制限された類は商作用で固定される。
+ここで $d^0(c(g))$ は $g$ を固定して得た係数 $c(g)\in M$ の0次微分であり、$n$ で評価する。[核の1次コホモロジーへの商作用](#def-gco2-conjugation) により、制限された類は商作用で固定される。
 
 [完全列](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-exact) の条件は、この可換群の列では前の写像の像と次の写像の核が各中間項で一致することである。
 
@@ -243,7 +243,7 @@ $$
 g f(n)-f(gng^{-1})=(gng^{-1}-1)a_g
 $$
 
-となることを意味する。ここで $(h-1)m=hm-m$ と書いた。この式は、全体の余サイクルの値を $a_g$ とするなら必要な条件である。まずこれを満たす1次余鎖を連続に作り、その微分が零になるか調べる。
+となることを意味する。ここで $(h-1)m=hm-m$ と書いた。この式は、全体の余サイクルの値を $a_g$ とするなら必要な条件である。まず核上で $f$ と一致し、核の元を左右から掛けたときに余サイクルと同じ加法則を満たす連続1次余鎖を作る。この三条件を満たすものを適合余鎖と呼び、その微分が零になるか調べる。
 
 <a id="lem-gco2-extension"></a>
 
@@ -321,7 +321,7 @@ $$
 
 $(g,h,n)$ を代入すると $b(g,hn)=b(g,h)$。$(g,n,h)$ では $b(gn,h)=b(g,nh)$。$nh=h(h^{-1}nh)$ なので $b(gn,h)=b(g,h)$ となる。両変数で剰余類だけに依存する。
 
-$(n,g,h)$ を代入すると $n b(g,h)=b(ng,h)=b(g,h)$ であり、値は $M^N$ に入る。$\pi\times\pi$ は開な全射なので降下した $z$ は連続。膨張は余鎖の段階で単射かつ微分と可換なので、$0=db=\operatorname{inf}(dz)$ から $dz=0$。一意性も全射性から従う。
+$(n,g,h)$ を代入すると $n b(g,h)=b(ng,h)=b(g,h)$ であり、値は $M^N$ に入る。$\pi\times\pi$ は開な全射なので降下した $z$ は連続。[膨張](#def-gco2-inflation) は余鎖の段階で単射かつ微分と可換なので、$0=db=\operatorname{inf}(dz)$ から $dz=0$。一意性も全射性から従う。
 <!-- proof-end -->
 
 [適合余鎖の構成](#lem-gco2-extension) と [適合余鎖の微分の商への降下](#thm-gco2-descent) によって、核の固定類から商の2次余サイクルを作れる。微分を降下した2次類は、延長ができるかどうかを測る。核の1次類を商の2次類へ送るこの操作を推移写像と呼ぶ。
@@ -354,7 +354,20 @@ $$
 \qquad z'-z=dv.
 $$
 
-$f$ を $f+dm$ に変えた場合は、$a+dm$ が適合余鎖となる。実際、$(a+dm)(gn)=a(g)+gf(n)+gnm-m$ は $(a+dm)(g)+g(f+dm)(n)$ と一致し、左の適合条件も $(a+dm)(ng)=f(n)+na(g)+ngm-m=(f+dm)(n)+n(a+dm)(g)$ となる。[微分の二乗零](../GCO1/index.md#thm-gco1-square-zero) により微分は変わらない。二つの固定類の適合余鎖の和は和の類に適合するから、$\tau$ は加法準同型である。
+$f$ を $f+dm$ に変えた場合は、$a+dm$ が核上で $f+dm$ と一致し、連続である。左右の適合条件は
+
+$$
+\begin{aligned}
+(a+dm)(gn)
+&=a(g)+gf(n)+gnm-m\\
+&=(a+dm)(g)+g(f+dm)(n),\\
+(a+dm)(ng)
+&=f(n)+na(g)+ngm-m\\
+&=(f+dm)(n)+n(a+dm)(g).
+\end{aligned}
+$$
+
+従って新しい代表に対する適合余鎖になる。[微分の二乗零](../GCO1/index.md#thm-gco1-square-zero) により微分は変わらない。二つの固定類の適合余鎖の和は和の類に適合するから、$\tau$ は加法準同型である。
 
 <!-- definition-example-start: def-gco2-transgression -->
 **定義の確認**。 $G=C_4=\langle t\rangle$、$N=\langle t^2\rangle$、$Q=C_2=\langle s\rangle$、$M=\mathbb F_2$ を自明作用とする。$f(1)=0,f(t^2)=1$ は準同型で、可換群かつ自明作用なので固定類である。$a(t^i)=\lfloor i/2\rfloor$（$0\le i<4$）と取る。$t^2$ を掛けると値は法2で1増えるので左右の適合条件を満たす。有限群なので連続。
@@ -390,14 +403,14 @@ $$
 > 最後の写像について全射性は主張しない。
 <!-- formal-statement-end -->
 
-見取り図：第3節で前半を証明した。残りは、適合余鎖の微分を余境界で消せるかどうかと、全体で余境界になった商の2次余サイクルを核へ戻す操作を対応させる。
+見取り図：[1次の inflation–restriction 完全列](#thm-gco2-inflation-restriction) で前半を証明した。残りは、適合余鎖の微分を余境界で消せるかどうかと、全体で余境界になった商の2次余サイクルを核へ戻す操作を対応させる。
 
 <!-- proof-start -->
 ### 証明
 
 前半は [1次の inflation–restriction 完全列](#thm-gco2-inflation-restriction) による。
 
-制限の像では全体の余サイクル $c$ 自身が適合余鎖であり $dc=0$、従って $\tau[c|_N]=0$。逆に $\tau[f]=0$ なら $da=\operatorname{inf}(dv)$ となる $v:Q\to M^N$ がある。適合余鎖は $a(1)=0$ なので $da(1,1)=0$。よって $dv(1,1)=v(1)=0$。
+制限の像では [適合余鎖の三条件](#lem-gco2-extension) を全体の余サイクル $c$ 自身が満たし $dc=0$、従って $\tau[c|_N]=0$。逆に $\tau[f]=0$ なら $da=\operatorname{inf}(dv)$ となる $v:Q\to M^N$ がある。適合余鎖は $a(1)=0$ なので $da(1,1)=0$。よって $dv(1,1)=v(1)=0$。
 
 $$
 c=a-\operatorname{inf}v
@@ -482,7 +495,7 @@ $$
 
 全次数1では $F^2H^1=0$ なので $F^1H^1\simeq E_\infty^{1,0}$、その商 $H^1/F^1H^1\simeq E_\infty^{0,1}$ となる。全次数2では $F^3H^2=0$ なので $F^2H^2\simeq E_\infty^{2,0}$ が $H^2(G,M)$ の部分群に対応する。
 
-この低次の端の写像が膨張・制限に対応し、$d_2^{0,1}$ が符号規約を除いて推移写像に対応する。本講の具体的写像は第4節で構成し、第5節で完全性を直接証明したので、一般の収束定理を仮定して証明の行間を埋める必要はない。
+引用したHochschild–Serreスペクトル系列では、低次の端の写像が [膨張](#def-gco2-inflation)・[制限](../GCO1/index.md#thm-gco1-restriction) に対応し、$d_2^{0,1}$ が符号規約を除いて [推移写像](#def-gco2-transgression) に対応する。この同定も一般理論からの入力である。本講の具体的写像は第4節で構成し、[五項列](#thm-gco2-five-term) の完全性は第5節で直接証明した。
 
 ## 7. 分裂と非分裂の比較
 
@@ -590,7 +603,7 @@ $$
 
 正規性から $ng=g(g^{-1}ng)$、括弧内は $N$ の元だから $c(ng)=c(g)$。二式を比較して固定性を得る。
 
-$b(gN)=c(g)$ と置くと代表非依存、値は $M^N$、商位相により連続である。
+$b(gN)=c(g)$ と置くと代表非依存、値は [固定係数加群](#def-gco2-quotient-module) $M^N$ に属し、商位相により連続である。
 
 $$
 b(gNhN)=c(gh)=c(g)+gc(h)=b(gN)+(gN)b(hN).
@@ -606,7 +619,7 @@ $$
 同じ固定類の代表 $f$ に対する適合余鎖 $a,a'$ について、微分を降下して得る2次類が一致することを示せ。
 
 <!-- solution-start -->
-**詳細解答。** $e=a'-a$ と置く。左右の適合条件を引き算すると
+**詳細解答。** $e=a'-a$ と置く。[適合余鎖の三条件](#lem-gco2-extension) の左右の等式を引き算すると
 
 $$
 e(gn)=e(g),\qquad e(ng)=ne(g).
@@ -634,7 +647,7 @@ $G=C_2\times C_2=\langle a,b\rangle$、$N=\langle a\rangle$、自明係数 $\mat
 
 [Hochschild–Serre 五項完全列](#thm-gco2-five-term) から $\ker\tau$ は全群、従って $\tau=0$。さらに $\ker\operatorname{inf}=\operatorname{im}\tau=0$ なので2次膨張は単射である。
 
-直接にも、商 $Q=G/N$ の生成元を $s=bN$ とすると、$j(s)=b$、$j(1)=1$ は商射影の右逆となる連続な群準同型である。自明係数なので作用は一致し、引き戻しは [余鎖微分の公式](../GCO1/index.md#def-gco1-cochains) の積と作用を保つ。任意の商上の余鎖 $z$ について
+直接にも、商 $Q=G/N$ の生成元を $s=bN$ とすると、$j(s)=b$、$j(1)=1$ は商射影の右逆となる連続な群準同型である。自明係数なので作用は一致し、引き戻しは [余鎖微分の公式](../GCO1/index.md#def-gco1-cochains) の積と作用を保つ。任意の商上の2次余鎖 $z$ について
 
 $$
 (j^*\operatorname{inf}z)(q_1,q_2)=z(\pi j(q_1),\pi j(q_2))=z(q_1,q_2)
@@ -701,5 +714,5 @@ $$
 
 ## 参考文献
 
-- J. Neukirch, A. Schmidt, K. Wingberg, *Cohomology of Number Fields*, 2nd ed., §2.4, Theorem 2.4.1（連続群コホモロジーのHochschild–Serreスペクトル系列）。
+- J. Neukirch, A. Schmidt, K. Wingberg, [*Cohomology of Number Fields*](https://www.mathi.uni-heidelberg.de/~schmidt/NSW2e/), 2nd ed., §2.4, Theorem 2.4.1（連続群コホモロジーのHochschild–Serreスペクトル系列）。
 - J. S. Milne, [Class Field Theory](https://www.jmilne.org/math/CourseNotes/CFT.pdf), Chapter II（群コホモロジーと低次完全列）。
