@@ -1,7 +1,7 @@
 # DREAM THEATER 量子場の数学的構成 I・II（MQFC1–48・全48講）
 
 設計: 2026-10-13／講義数確定・文献校正: 2026-11-24  
-状態: in progress（章ごとの進捗正本は[MQFC manifest](../dream-theater-series/MQFC.yaml)）
+状態: done（2026-11-29）（章ごとの進捗正本は[MQFC manifest](../dream-theater-series/MQFC.yaml)）
 
 ## 1. 中心問いと到達目標
 
@@ -97,7 +97,7 @@ Iの最終目標は、任意のコンパクト単純Lie群に対する非自明�
 
 ## 5. EOMおよびミレニアム問題との役割分担
 
-[THE END OF MATHEMATICS?](../plans/DREAM_THEATER_END_OF_MATHEMATICS_PLAN.md) のEOMYMA/B/C・EOMYM・EOMQCDA/QCDは研究論文・評価・形式化の比較を担当する。MQFCは標準理論と代表模型を担当し、研究成果の査定はEOMに集約する。EOMの39講・既存橋渡しを維持し、EOM着手をMQFC全講の完成待ちにしない。MQFCが完成した部分はEOMから実在するanchorを参照し、一般理論の二重証明を避ける。
+[THE END OF MATHEMATICS?](../plans/DREAM_THEATER_END_OF_MATHEMATICS_PLAN.md) のEOMYMA/B/C・EOMYM・EOMQCDA/QCDは研究論文・評価・形式化の比較を担当する。MQFCは標準理論と代表模型を担当し、研究成果の査定はEOMに集約する。EOMの現行46講・既存橋渡しを維持し、EOM着手をMQFC全講の完成待ちにしない。MQFCが完成した部分はEOMから実在するanchorを参照し、一般理論の二重証明を避ける。
 
 | EOM講義 | MQFCで体系的に補う内容 |
 |---|---|
@@ -140,3 +140,66 @@ MQFC30では次の推論を別々に点検する：有限格子の定義 → 一
 - MQFC1の実装に伴い plans_progress へ移動し、全48講の系列manifestを初期化した。未実装章を公開しない。
 - 全章で主要定義の前置きと直接例、主要定理の対象・位相・仮定・定義域、核心証明、A4/B3/C1以上の演習と詳細解答を揃える。既習結果を実際に使う位置にstable anchorを付す。
 - 外部研究定理は証明済み範囲・教材で再現する補題・未再構成範囲を明確にする。研究未解決問題を完了条件に課さない。I/IIの各検証ゲート、EOMとの横断整合、全件数理査読・別観点再読・規約に沿うCI・公開を終えてからPLAN完了とする。
+
+## 8. 完了時の横断監査（2026-11-29）
+
+全48講（I 30／II 18）、公開科目目次48件、系列manifestの全件 completed、詳細解答414件を照合した。各講の現行 index.md の blob SHA と下表のマージ済み査読PR最終headの同一ファイルの SHA を全件比較し、48/48一致。MQFC1–47は追跡監査記録、MQFC48は新規執筆区分Cの全件自己再計算・別観点再読記録を使用する。今回別章の全証明を再度独立再計算したという意味ではない。MQFC47の追加監査は #5067（merge 3a41aa2d152f14c1b3997ab317ce246e5940d692）。
+
+| 章 | 照合した査読PR | 詳細解答数 |
+|---|---|---:|
+| MQFC1 | [#4677](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4677) | 8 |
+| MQFC2 | [#4682](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4682) | 8 |
+| MQFC3 | [#4691](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4691) | 9 |
+| MQFC4 | [#4704](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4704) | 9 |
+| MQFC5 | [#4708](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4708) | 9 |
+| MQFC6 | [#4725](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4725) | 8 |
+| MQFC7 | [#4728](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4728) | 8 |
+| MQFC8 | [#4738](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4738) | 8 |
+| MQFC9 | [#4758](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4758) | 9 |
+| MQFC10 | [#4768](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4768) | 9 |
+| MQFC11 | [#4771](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4771) | 9 |
+| MQFC12 | [#4779](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4779) | 9 |
+| MQFC13 | [#4789](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4789) | 10 |
+| MQFC14 | [#4801](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4801) | 9 |
+| MQFC15 | [#4808](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4808) | 9 |
+| MQFC16 | [#4810](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4810) | 9 |
+| MQFC17 | [#4823](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4823) | 9 |
+| MQFC18 | [#4831](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4831) | 9 |
+| MQFC19 | [#4841](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4841) | 10 |
+| MQFC20 | [#4848](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4848) | 10 |
+| MQFC21 | [#4855](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4855) | 9 |
+| MQFC22 | [#4863](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4863) | 8 |
+| MQFC23 | [#4870](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4870) | 8 |
+| MQFC24 | [#4877](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4877) | 8 |
+| MQFC25 | [#4888](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4888) | 8 |
+| MQFC26 | [#4893](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4893) | 9 |
+| MQFC27 | [#4901](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4901) | 9 |
+| MQFC28 | [#4914](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4914) | 9 |
+| MQFC29 | [#4916](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4916) | 9 |
+| MQFC30 | [#4926](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4926) | 8 |
+| MQFC31 | [#4933](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4933) | 8 |
+| MQFC32 | [#4943](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4943) | 8 |
+| MQFC33 | [#4949](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4949) | 8 |
+| MQFC34 | [#4956](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4956) | 8 |
+| MQFC35 | [#4964](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4964) | 8 |
+| MQFC36 | [#4967](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4967) | 8 |
+| MQFC37 | [#4974](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4974) | 8 |
+| MQFC38 | [#4985](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4985) | 8 |
+| MQFC39 | [#4999](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4999) | 8 |
+| MQFC40 | [#5005](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5005) | 8 |
+| MQFC41 | [#5012](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5012) | 8 |
+| MQFC42 | [#5024](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5024) | 8 |
+| MQFC43 | [#5031](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5031) | 9 |
+| MQFC44 | [#5036](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5036) | 9 |
+| MQFC45 | [#5045](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5045) | 10 |
+| MQFC46 | [#5054](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5054) | 9 |
+| MQFC47 | [#5067](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5067) | 9 |
+| MQFC48 | [#5064](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5064) | 9 |
+
+### I/II必須ゲートの横断判定
+
+- I：MQFC8–10のFourier反射陽性・零空間商・縮小半群・1975年OS増大条件を照合。MQFC10の一般再構成は外部定理、各次数の緩増加性のみでは十分としない。MQFC12の正のスペクトル測度で $\mu_v([0,s])\le e^{st}\langle v,e^{-tH}v\rangle$、共通指数が $\Delta>s$ なら右辺は零へ収束し、射影の有界性と稠密性で補空間全体を検査する。MQFC23/25/26では真空規格化、正の励起固有値、物理単位 $-a^{-1}\log\lambda_*$、一様下界の保存を確認。床関数で $0\le t-na<a$、指数評価は $e^{-na\Delta}\le e^{a\Delta}e^{-t\Delta}$。MQFC24の二次元二値群面積則と高次元強結合の射程、MQFC16–18の有限領域UV除去・弱結合P(φ)₂・φ⁴₃、MQFC28のBalaban型評価の仮定と外部依存を照合。MQFC29–30の階層抽出・正値性の保存・非自明性・極限一意性・物理ギャップは別条件。四次元YMの解決とはしない。
+- II：MQFC32–36で点支持微分の次数 $d+|\alpha|$ から許容階数 $\lfloor s-d\rfloor$、多点対角の余次元 $d(n-k)$ を照合。MQFC35の具体的減算と尺度差、37–39の波面条件・積の存在と延長を区別。MQFC40–42の開被覆・重なりでの因果積の一致・形式逆元・次数別unitarity・局所処方変更を照合。MQFC42–43の外部運動量Taylor減算／局所処方写像／低モードへの積分を区別。MQFC44–46のBRST/BVと異常障害、47の局所共変性と短距離展開、48の形式級数の同一漸近係数でも正値性・ギャップが異なり得る反例を照合。一般の全次数ゲージ異常消去や非摂動構成を主張しない。
+- EOM：現行46講を維持し、第5節の6対応をEOM PLANの実在するcanonical anchor参照と同期。EOM固有の章は未着手であり、manifest新設・MQFC全講の必修化・研究成果の検証完了認定はしない。
+- 公開・検証：全48講を含む main 250d5ad00c0528fe330eeed1407a7c08b919b959 の [Pages deploy/smoke](https://github.com/InSuns21/toukei-kentei_grade1_preparation/actions/runs/46200884762) の build/deploy/changed smoke 成功を確認。MQFC47追加修正は [#5067](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5067) の5 CI（教材、概念、演習、用語、Pages組立）全成功。並行main更新で当該修正直後のdeployは取消され、後続mainの配信は別途実行される。完了移動PRのCI・最終差分・公開状態はPR記録で確認する。
+- 査読主体は同一AIによる執筆・自己検算・別観点再読と今回の横断照合。第三者独立査読、実ブラウザ目視、外部研究定理の完全再構成は行っていない。外部定理の未再構成部分は各講および第3.1/4.1節で明示した範囲に限る。
