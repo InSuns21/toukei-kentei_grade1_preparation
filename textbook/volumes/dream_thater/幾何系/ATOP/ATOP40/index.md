@@ -305,7 +305,16 @@ $\mathbb R^3$ に埋め込まれた閉球 $L$ とその境界球面像 $K$ を�
 
 第2節と同じ立体射影による同一視を用います。$K,L$ は有界なので、いずれも無限遠点を加えた集合は真部分集合で、補集合は非空です。無限遠点は孤立点として加わるため局所可縮性を保ち、正次数のコホモロジーも変わりません。[Alexander双対性](../ATOP38/index.md#thm-atop38-alexander-duality) に $n=3,i=0$ を代入すると右辺の次数は $3-0-1=2$ です。
 
-球面 $S^2$ は0胞体と2胞体一つずつなので [胞体ホモロジー定理](../ATOP22/index.md#thm-atop22-cellular-comparison) から $H_2=\mathbb Z, H_1=0$ です。[コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) に $n=2,G=\mathbb Z$ を代入すると、$H_1=0$ より $\operatorname{Ext}^1_{\mathbb Z}(0,\mathbb Z)=0$、$H_2=\mathbb Z$ より $\operatorname{Hom}_{\mathbb Z}(\mathbb Z,\mathbb Z)\cong\mathbb Z$ です。短完全列から $H^2(S^2)\cong\mathbb Z$ です。
+球面 $S^2$ は0胞体と2胞体一つずつなので [胞体ホモロジー定理](../ATOP22/index.md#thm-atop22-cellular-comparison) から $H_2=\mathbb Z, H_1=0$ です。[コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) に $n=2,G=\mathbb Z$ を代入します。$H_1=0$、$H_2=\mathbb Z$ なので
+
+$$
+\begin{gathered}
+\operatorname{Ext}^1_{\mathbb Z}(0,\mathbb Z)=0,\\
+\operatorname{Hom}_{\mathbb Z}(\mathbb Z,\mathbb Z)\cong\mathbb Z.
+\end{gathered}
+$$
+
+短完全列から $H^2(S^2)\cong\mathbb Z$ です。
 
 閉球は一点へ縮まるので [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) により $H^2(D^3)=0$ です。
 
@@ -458,7 +467,19 @@ $$
 
 像は $\|u\|<1$ かつ $0\le w<\sqrt{1-\|u\|^2}$ を満たす閉半空間 $Q^n$ の相対開集合です。北極は $(0,0)$ に移ります。$n=1$ の場合も $u$ は一点空間 $\mathbb R^0$ の元で $\|u\|=0$ とすれば同じ式です。
 
-[局所ホモロジーの定義](../ATOP25/index.md#def-atop25-local-homology) に従い $L_k(X,p)=H_k(X,X\setminus\{p\})$ と書きます。各点は閉集合であり、上の座標変換の定義域と像はそれぞれの空間の開近傍です。[局所ホモロジーの近傍不変性](../ATOP25/index.md#thm-atop25-neighborhood) と [局所群の同相不変性](../ATOP25/index.md#atop25-homeomorphism-invariance) により、境界点 $p$ の局所群は $L_n(D^n,p)\cong L_n(Q^n,0)=0$ です。一方、$p$ が開集合 $O$ の点 $q$ と同相な開近傍を持つなら、同じ二結果により $L_n(D^n,p)\cong L_n(\mathbb R^n,q)\cong\mathbb Z$ となり、矛盾します。
+[局所ホモロジーの定義](../ATOP25/index.md#def-atop25-local-homology) に従い $L_k(X,p)=H_k(X,X\setminus\{p\})$ と書きます。各点は閉集合であり、上の座標変換の定義域と像はそれぞれの空間の開近傍です。[局所ホモロジーの近傍不変性](../ATOP25/index.md#thm-atop25-neighborhood) と [局所群の同相不変性](../ATOP25/index.md#atop25-homeomorphism-invariance) により、境界点 $p$ の局所群は
+
+$$
+L_n(D^n,p)\cong L_n(Q^n,0)=0
+$$
+
+です。一方、$p$ が開集合 $O$ の点 $q$ と同相な開近傍を持つなら、同じ二結果により
+
+$$
+L_n(D^n,p)\cong L_n(\mathbb R^n,q)\cong\mathbb Z
+$$
+
+となり、矛盾します。
 
 従って境界点で先の開集合 $O$ を選ぶことができず、[領域不変性](#thm-atop40-invariance-of-domain) による像の開性の論証は成立しません。閉球の包含とは矛盾しません。
 <!-- solution-end -->
