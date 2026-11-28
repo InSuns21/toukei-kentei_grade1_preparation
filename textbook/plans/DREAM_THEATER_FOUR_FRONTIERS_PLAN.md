@@ -87,100 +87,100 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 入口: ANF9–21、IWA18、CATB7-01〜05。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| GCO1 | 連続Galois加群・複体・制限／余制限（IWA18の既出定義は参照） |
-| GCO2 | inflation–restriction・Hochschild–Serre低次列 |
-| GCO3 | Tateコホモロジー・Herbrand商・局所例 |
-| GCO4 | Kummer理論・Brauer群・局所不変写像 |
-| GCO5 | 局所Tate双対性の定式化・有限加群のpairing |
-| GCO6 | 大域Poitou–Tate完全列・局所条件・直交補空間 |
-| GCO7 | Selmer構造の比較・有限性・Euler特性の実例 |
-| GCO8 | Cassels–Tate pairing・非退化性の条件とBSD／RHPへの接続 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| GCO1 | 連続Galois加群・複体・制限／余制限（IWA18の既出定義は参照） | IWA18、IWA6/9、CATB7-01/05、ANFのGalois群 | 離散連続加群→非斉次コチェイン→微分の二乗零（低次数を全展開）→H^0,H^1,H^2。IWA18の定義を再利用。開部分群の制限・余制限を剰余類代表で構成し代表非依存と合成を示す。 | C3とZ/9、指数2の部分群で移送を計算。自明作用の指数倍、無限指数への誤用。 |
+| GCO2 | inflation–restriction・Hochschild–Serre低次列 | GCO1、CATB7-05 | 閉正規部分群・商の作用、inflation–restrictionをコサイクルの降下で証明。Hochschild–Serre五項列はスペクトル系列の入力を明記しtransgressionの低次式を示す。 | C4→C2の核・像、分裂と非分裂拡大の比較。 |
+| GCO3 | Tateコホモロジー・Herbrand商・局所例 | GCO1–2、ANFの局所体 | Tate次数0,-1とノルム、巡回群の周期分解、Herbrand商の短完全列に関する乗法性を証明。有限群と絶対Galois群を区別。 | C2の自明・符号作用、有限加群の商1。 |
+| GCO4 | Kummer理論・Brauer群・局所不変写像 | GCO1–3、ANFの局所類体論 | n可逆、Hilbert 90からKummer同型。H²(G,Ksep×)とBrauer群の同定・局所不変写像を正確引用し制限・余制限の規格化を確認。 | 平方類、非分岐巡回代数の不変量、局所次数倍。 |
+| GCO5 | 局所Tate双対性の定式化・有限加群のpairing | GCO4、CATB7-05 | 有限加群とCartier双対、cup積のコチェイン式・Leibniz則・局所不変量。非Archimedes局所Tate双対の有限性・完全性は引用し適用を証明。 | μ_nとZ/n、非分岐類と一様化元のpairing。 |
+| GCO6 | 大域Poitou–Tate完全列・局所条件・直交補空間 | GCO5、IWA18、ANFの大域類体論 | 有限S・S外非分岐・制限積・Archimedes修正Tate群を定義。Poitou–Tate列を引用し局所直交補と核・像を導出。 | 局所不変量の総和零、局所条件の有限次元行列模型。 |
+| GCO7 | Selmer構造の比較・有限性・Euler特性の実例 | GCO6、IWA18-THM-02/06 | Selmer構造の包含・比較完全列・双対条件、有限性を確認。Greenberg–Wiles型公式の仮定を固定し有限群の位数比を導く。 | 局所条件1か所の拡大と双対側の縮小、実素点補正。 |
+| GCO8 | Cassels–Tate pairing・非退化性の条件とBSD／RHPへの接続 | GCO5–7、EC9、IWA18 | Shaを再利用しCassels–Tate pairingの入力・局所選択独立性を説明。一般構成と根基が最大可除部分となる定理を引用、主偏極での交代性に必要な条件を確認。 | 有限完全交代pairingの位数平方、非完全pairing、有限性とrankの非同値。 |
 
 ### ETO — エタールコホモロジー・有限体ゼータ（共有発展）（12講）
 
 入口: AG3、CATB5、CATB7、GCO1–4、ATOP16–22,28–37,41–42（比較の箇所）。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| ETO1 | エタール射と標準例・Zariskiとの差 |
-| ETO2 | 有限エタール被覆・幾何的基本群とGalois作用 |
-| ETO3 | 小エタールsite・層・構成可能層 |
-| ETO4 | 導来大域切断・有限係数の計算・長完全列 |
-| ETO5 | Kummer列・Pic・Brauer・Tate twist |
-| ETO6 | 固有基底変換・滑らかな基底変換の主張と適用条件 |
-| ETO7 | 有限体のFrobenius・幾何的／算術的規約 |
-| ETO8 | l進系・逆極限・曲線のコホモロジー |
-| ETO9 | Poincaré双対性・Künneth・cycle class比較 |
-| ETO10 | Lefschetz跡公式と点数の導出 |
-| ETO11 | 曲線のWeil予想：Jacobian・Frobenius・正値性による証明 |
-| ETO12 | 高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| ETO1 | エタール射と標準例・Zariskiとの差 | AG3の射・微分、CATB5 | 有限表示・平坦・非分岐から標準エタール表示のJacobian判定へ。開埋込み・有限分離拡大を検証。 | k[t]/(t²-a)の標数・判別式、分岐点、Zariskiとの近傍図。 |
+| ETO2 | 有限エタール被覆・幾何的基本群とGalois作用 | ETO1、ANFのGalois理論 | 幾何点・有限被覆・ファイバー関手、Galois圏の分類は引用しSpec kの有限集合対応を証明。基本群完全列の幾何連結条件。 | 有限体の被覆とFrobenius軌道、非幾何連結例。 |
+| ETO3 | 小エタールsite・層・構成可能層 | ETO1–2、CATB5 | 小エタールsiteの対象・被覆、層条件・茎、定数と局所定数、構成可能性。幾何点の保守性は引用。 | 分離多項式の根の層、ファイバー積図。 |
+| ETO4 | 導来大域切断・有限係数の計算・長完全列 | ETO3、CATB7-01/05、GCO1–2 | 切断の左完全性・入射分解・長完全列。Čech比較の条件、Spec kのGaloisコホモロジーとの同定。 | 有限体のH^0,H^1、Čech微分を計算。 |
+| ETO5 | Kummer列・Pic・Brauer・Tate twist | ETO4、GCO4、AG3 | n可逆のKummer層列を局所根で証明、Pic/n・H²(μ_n)・cohomological Brauerのn-torsion。Azumayaとの比較条件、Tate twist。 | P¹のPicとc1、標数pのμ_p反例。 |
+| ETO6 | 固有基底変換・滑らかな基底変換の主張と適用条件 | ETO4–5 | 固有基底変換と滑らかな基底変換を係数条件込みで別々に引用、stalkと幾何ファイバーの同定。 | P¹族・開曲線の退化、cartesian square。 |
+| ETO7 | 有限体のFrobenius・幾何的／算術的規約 | ETO2/4、ANFの有限体 | 算術Frobeniusと幾何Frobeniusの逆関係、作用の反変性・点数規約。有限体拡大での冪。 | 次数2・3の閉点、μ_lのtwistの符号。 |
+| ETO8 | l進系・逆極限・曲線のコホモロジー | ETO5–7、CATB7-05、AG3の曲線 | l≠p、有限係数系・遷移写像、Mittag–Leffler・lim¹消失条件、Z_lからQ_l。曲線H^iとJacobianのTate module同定を引用。 | P¹・楕円曲線のBetti数、逆極限の失敗例。 |
+| ETO9 | Poincaré双対性・Künneth・cycle class比較 | ETO8、ATOP34–37/41–42（比較） | 滑らか固有次元dのtrace・twist・双対・Künnethを引用、次数とpairingを導出。非固有H_cを区別。 | P¹×P¹の積とtrace、A¹のHとH_c。 |
+| ETO10 | Lefschetz跡公式と点数の導出 | ETO7–9 | 跡公式を仮定付き引用、Frobenius冪の跡から指数母関数、log det恒等式でゼータ有理性を導く。 | P¹のゼータ、楕円曲線の拡大体3個の点数。 |
+| ETO11 | 曲線のWeil予想：Jacobian・Frobenius・正値性による証明 | ETO8–10、EC7–8、AG3の曲線 | Jacobian・偏極・Rosati正値性を補題ごとに固定。FrobeniusとVerschiebungの積q、正値性から固有値絶対値√qを導く。正値性自体は原典引用。 | Hasse境界、相反根、点数評価。補題過密なら分講。 |
+| ETO12 | 高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界 | ETO9–11 | Weil予想4項の区別、Deligne純性の定理・証明構造は引用し跡・双対から帰結を導く。Tate予想やRH/GRHへの非含意。 | P²と曲線積のゼータ、重み・twist。 |
 
 ### BSD — 楕円曲線の算術とBSD予想（20講）
 
 入口: EC1–11、MF4–8、AFR必要箇所、ANF、IWA18、GCO。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| BSD1 | 弱BSD・精密BSD：Q上の式、周期・regulator・Sha・Tamagawa・torsion |
-| BSD2 | 正準高さの二次性・双線形化・高さ行列（EC5–6との差分） |
-| BSD3 | 局所高さ・大域高さの分解と規格化 |
-| BSD4 | 最小Weierstrassモデル・Kodaira型・Tate algorithmの例 |
-| BSD5 | Néronモデル・成分群・Tamagawa数 |
-| BSD6 | Tate曲線・分裂乗法的還元・局所高さの検算 |
-| BSD7 | Néron微分・実周期・複素周期・積分の規格化 |
-| BSD8 | Tate module・Weil pairing・局所Galois表現 |
-| BSD9 | 有限Selmerの具体計算・2-descentの局所条件 |
-| BSD10 | Sha・Cassels–Tate双対・有限性と非退化性を区別 |
-| BSD11 | completed L関数・関数等式・root number・解析的階数 |
-| BSD12 | モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数 |
-| BSD13 | CM点・環類体・Heegner仮定とCM reciprocity |
-| BSD14 | Heegner点のtrace・高さ・非零条件 |
-| BSD15 | Rankin L関数と二次捻り・導関数の因子分解 |
-| BSD16 | Gross–Zagier公式：規格化・外部定理・適用 |
-| BSD17 | Kolyvagin類：補助素数・派生作用素・局所制限 |
-| BSD18 | Euler系の関係式・Selmer階数制御・有限性への論理 |
-| BSD19 | 解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出 |
-| BSD20 | 精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| BSD1 | 弱BSD・精密BSD：Q上の式、周期・regulator・Sha・Tamagawa・torsion | EC5–11、MF4–8、IWA18 | Q上の階数版・精密式、Taylor先頭係数と全因子を規格化。未導入因子は担当講へ予告し証明に使わない。 | rank0の空行列式1、rank1の微分、周期規約。 |
+| BSD2 | 正準高さの二次性・双線形化・高さ行列（EC5–6との差分） | BSD1、EC5–6 | 倍加の誤差→極限→二次性・平行四辺形則・偏極。自由部分の正定値性とregulatorの基底不変性。 | rank2整数基底変換、torsion高さ零、部分群指数。 |
+| BSD3 | 局所高さ・大域高さの分解と規格化 | BSD2、ANFの付値 | 局所高さの規格化、積公式と大域和、良還元・Archimedes例。存在定理は引用し有限個以外の消失を示す。 | 有理点分母と素点、モデル変更で和が不変。 |
+| BSD4 | 最小Weierstrassモデル・Kodaira型・Tate algorithmの例 | EC7–8、ANFの局所体 | 整Weierstrass式・許容変換・Δ,c4,j・最小性、Kodaira記号。Tate algorithmは一般定理引用、p≥5代表例を判定。 | 良・乗法・加法還元、p=2,3への誤用。 |
+| BSD5 | Néronモデル・成分群・Tamagawa数 | BSD4 | Néron mapping property・特殊ファイバー・恒等成分、Tamagawa数は成分群のF_q点。存在は引用し乗法例を計算。 | I_nの成分図、Galois固定点数。 |
+| BSD6 | Tate曲線・分裂乗法的還元・局所高さの検算 | BSD3–5、ANFの完備体 | Tate一様化を引用、K×/q^Z・j展開・付値と成分群、Bernoulli多項式の局所高さ規格化。 | v(q)=nの商、分裂性、局所高さ。 |
+| BSD7 | Néron微分・実周期・複素周期・積分の規格化 | BSD4–5、ECの複素一様化 | Néron微分・モデル変換、実成分数と絶対値積分、複素格子。Manin定数と基本周期を区別。 | 実根1個/3個の周期積分とスケール。 |
+| BSD8 | Tate module・Weil pairing・局所Galois表現 | EC7–9、GCO1/4 | E[l^n]の遷移、T_l E、Weil pairingと行列式のcyclotomic character、良還元非分岐定理は引用。 | 2-torsionの作用、Frobenius trace/det。 |
+| BSD9 | 有限Selmerの具体計算・2-descentの局所条件 | BSD8、GCO4–7、IWA18-THM-01/02 | 2-descentのKummer像、完全2-torsionの場合の平方類と積条件、有限S・実/p進局所可解性。 | y²=x³−xの候補列挙、Selmer次元とrank上界。 |
+| BSD10 | Sha・Cassels–Tate双対・有限性と非退化性を区別 | BSD9、GCO8、IWA18 | Sha[n]とSelmer商、p-primaryと有限性、pairingの根基と可除部分。 | Selmer次元・torsion・Sha[n]、位数平方の条件。 |
+| BSD11 | completed L関数・関数等式・root number・解析的階数 | EC8–11、MF4–8 | Euler積・導手・Gamma因子、関数等式（modularity引用）から中心での偶奇を導く。 | 良悪還元の因子、root number=-1と逆命題。 |
+| BSD12 | モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数 | BSD7/11、MFのモジュラー曲線 | X0(N)・cusps・newform微分、J0(N)から最適商への写像は引用、引戻し微分の規格化。 | q展開、写像次数とManin定数。 |
+| BSD13 | CM点・環類体・Heegner仮定とCM reciprocity | BSD12、ANFの類体論 | 虚二次体・order・環類体、Heegner仮定と巡回N-isogeny、CM reciprocityの引用。 | 素数分裂判定、CM格子とisogeny図。 |
+| BSD14 | Heegner点のtrace・高さ・非零条件 | BSD13、BSD2/7 | Heegner点とtrace、環類体からKへの和、複素共役と符号、torsionと高さ零。 | 類数小のtrace、共役の和差、非零と非torsion。 |
+| BSD15 | Rankin L関数と二次捻り・導関数の因子分解 | BSD11/13、AFRのRankin積 | 二次捻りEuler因子・base changeの因子分解、悪素点条件、中心値の積の微分。 | 符号別にL'(E/K,1)を展開。 |
+| BSD16 | Gross–Zagier公式：規格化・外部定理・適用 | BSD14–15 | Gross–Zagierの版・Heegner仮定・最適商・規格化を固定して引用、中心導関数非零から非torsionを導く。 | 定数の正値性、高さの係数変換。 |
+| BSD17 | Kolyvagin類：補助素数・派生作用素・局所制限 | BSD13–16、GCO4–7 | 補助素数・ノルム関係、群環派生作用素の恒等式を証明、Kummerから降下する条件。 | 巡回群のDとノルム、mod p不変性、悪い素数。 |
+| BSD18 | Euler系の関係式・Selmer階数制御・有限性への論理 | BSD17、GCO6–8、BSD9–10 | Kolyvagin Euler系定理の仮定を引用、Selmer制御からrank・Sha有限性への論理、全素数への移行を区別。 | 局所直交条件、長さ評価、p例外。 |
+| BSD19 | 解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出 | BSD15–18、BSD11 | rank0/1で補助虚二次体と捻り非消滅定理、rank(K)から±固有空間、Shaの制限・余制限でQへ降下。 | 符号別因子分解、rank表、2-primaryも含む有限性。 |
+| BSD20 | 精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線 | BSD1–19、IWA18–20 | 精密式各因子を結合、既知p部分定理の還元・表現・素数条件を明記。高階数は境界。 | 具体曲線のtorsion・Tamagawa・regulator・周期・L値の検算。 |
 
 ### CYC — 交叉理論と代数的サイクル（12講）
 
 入口: AG2–3、CAG、ATOP28–37,41–42、GBG20–24。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| CYC1 | サイクル群・次元／余次元・有理同値・Chow群 |
-| CYC2 | 主因子とCH^1・Picの同一視・滑らかさの必要性 |
-| CYC3 | 固有pushforward・平坦pullback・次数と射影公式 |
-| CYC4 | 局所化完全列とホモトピー不変性の主張・計算 |
-| CYC5 | Cartier因子との交叉・AG3-13の局所長から一般構成 |
-| CYC6 | ベクトル束・射影束公式・ChowのChern類 |
-| CYC7 | 正則埋込み・法束・正規錐 |
-| CYC8 | 変形による法錐とGysin写像の構成 |
-| CYC9 | 対角埋込みによる滑らかな多様体の交叉積・余次元 |
-| CYC10 | 複素サイクルの基本類・Gysin・cycle class写像と積の整合性 |
-| CYC11 | 代数的／ホモロジー的／数値的同値と対応の合成 |
-| CYC12 | 射影空間・積・曲面・blow-upのChowとコホモロジー比較 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| CYC1 | サイクル群・次元／余次元・有理同値・Chow群 | AG2–3 | cycle、関数のdivisor（非正規なら長さ）、有理同値、Chow群、次元添字と余次元。 | P¹の二点差、A¹/P¹のCH0、重複度。 |
+| CYC2 | 主因子とCH^1・Picの同一視・滑らかさの必要性 | CYC1、AG3、CAG | Cartier/Weil因子、線束対応、滑らかな整多様体のCH¹≅Picを証明。 | P¹のO(d)、特異曲面、局所方程式の遷移。 |
+| CYC3 | 固有pushforward・平坦pullback・次数と射影公式 | CYC1–2 | 固有pushforwardの体拡大次数と次元落ち、平坦pullbackの相対次元・長さ、有理同値との両立。因子版射影公式。 | P¹の有限写像、非支配成分、ファイバー多重度。 |
+| CYC4 | 局所化完全列とホモトピー不変性の主張・計算 | CYC3 | 局所化完全列をcycleの閉包で証明、ベクトル束のホモトピー不変性の証明入力を特定。 | A^n/P^nの開閉分解、CHの帰納計算。 |
+| CYC5 | Cartier因子との交叉・AG3-13の局所長から一般構成 | CYC2–4、AG3-13 | Cartier因子の交叉を線束で定義、包含される成分も扱い有理同値・射影公式を証明。 | 接線と横断の局所長、自己交叉。 |
+| CYC6 | ベクトル束・射影束公式・ChowのChern類 | CYC5、GBG20–24 | 射影束公式の生成元・関係式、線/商の符号規約、Chern類と分裂原理からWhitney和。 | O(a)⊕O(b)のChern多項式、P¹束のpushforward。 |
+| CYC7 | 正則埋込み・法束・正規錐 | CYC3/6、AGの正則列 | 正則埋込み・I/I²、associated gradedから法錐、正則列なら法束との同型。 | 座標部分空間、非正則例、錐と束の図。 |
+| CYC8 | 変形による法錐とGysin写像の構成 | CYC4/7 | blow-upで変形空間を構成、一般ファイバーX・特殊ファイバー法錐、specializationと逆ベクトル束pullbackでrefined Gysin。 | A²の原点、零切断の自己交叉、変形図。 |
+| CYC9 | 対角埋込みによる滑らかな多様体の交叉積・余次元 | CYC6/8 | 対角正則埋込み・外積とGysinで交叉積、結合・可換・単位は整合補題を明示して証明。 | P²の直線²、P¹×P¹、非横断の補正。 |
+| CYC10 | 複素サイクルの基本類・Gysin・cycle class写像と積の整合性 | CYC9、ATOP34–37/41–42、CAG | 複素向き・基本類・双対、特異部分の基本類、有理同値の消失とGysin/積の整合。 | P²の曲線次数、積、余次元2p。 |
+| CYC11 | 代数的／ホモロジー的／数値的同値と対応の合成 | CYC9–10 | 有理→ホモロジー→数値同値、対応の積とpushforwardで合成、対角の恒等性。逆含意は主張しない。 | 曲線の次数0因子、P¹の対応合成。 |
+| CYC12 | 射影空間・積・曲面・blow-upのChowとコホモロジー比較 | CYC4/6/9–11 | 射影空間・積の環、滑らかな中心のblow-up公式の仮定と証明入力、例外因子の自己交叉。 | Bl_p P²のH,E交叉行列とP¹×P¹。 |
 
 ### HCP — Hodge予想と発展Hodge理論（12講）
 
 入口: HOD1、CAG1-05〜10、CYC、ATOP、DEF1-12〜13（変動のみ）。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| HCP1 | 有理Hodge類・Tate twist・予想の同値定式化 |
-| HCP2 | 指数完全列・Picard群・第一Chern類 |
-| HCP3 | Lefschetz (1,1)定理：指数列・Hodge分解・GAGAで閉じる |
-| HCP4 | Hard Lefschetzで複素次元3以下の全余次元を証明 |
-| HCP5 | 曲線の積・射影空間・曲面の例と具体cycle class |
-| HCP6 | K3曲面のPicard格子・有理(1,1)とHodge数の区別 |
-| HCP7 | 中間Jacobian・Abel–Jacobi写像と積分の周期 |
-| HCP8 | Griffiths群・通常関数・有理同値より弱い不変量 |
-| HCP9 | 混合Hodge構造：重み・開曲線の具体例 |
-| HCP10 | Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界 |
-| HCP11 | 整数Hodge予想の反例・torsionと有理係数の違い |
-| HCP12 | 次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| HCP1 | 有理Hodge類・Tate twist・予想の同値定式化 | HOD1-11/13/15、CYC10 | 純Hodge構造・Tate twist・有理Hodge類、cycle classが(p,p)型の理由、予想の全射形。 | 曲線・P¹×P¹のdiamond、有理構造。 |
+| HCP2 | 指数完全列・Picard群・第一Chern類 | HCP1、CAGのGAGA、CMの層 | 指数列の局所対数から完全性、H¹(O×)→H²(Z)とc1規格化。 | P¹の遷移関数z^d、2πi、層と大域全射の差。 |
+| HCP3 | Lefschetz (1,1)定理：指数列・Hodge分解・GAGAで閉じる | HCP2、HOD1、CAG | H²(Z)→H²(O)が(0,2)射影と対応、共役性から整数(1,1)類、GAGAで代数的線束。 | torsionを含む整数類、有理類の分母払い。 |
+| HCP4 | Hard Lefschetzで複素次元3以下の全余次元を証明 | HCP3、HOD1-13、CYC9–10 | Hard Lefschetzで次元3のH²→H⁴、Q同型・型移動・超平面類の積から証明、端次数も確認。 | 次元4の中間次数では届かない理由。 |
+| HCP5 | 曲線の積・射影空間・曲面の例と具体cycle class | HCP4、CYC12 | Künnethとcycle classで射影空間・曲面・曲線積、H¹⊗H¹はJacobian間Hom対応を条件付き引用。 | 対角・水平垂直因子、楕円曲線積。 |
+| HCP6 | K3曲面のPicard格子・有理(1,1)とHodge数の区別 | HCP3/5、HOD1 | K3のHodge数・H²格子、Néron–Severi群、Picard数とh¹¹を区別。格子符号は定理明示。 | 偏極の平方、Picard数1と高Picard数。 |
+| HCP7 | 中間Jacobian・Abel–Jacobi写像と積分の周期 | HCP1、CYC10–11 | homologically trivial cycleの境界鎖と周期差、filtrationから中間JacobianとAbel–Jacobiを構成。 | 曲線の点差と経路積分、鎖変更で周期差。 |
+| HCP8 | Griffiths群・通常関数・有理同値より弱い不変量 | HCP7、CYC11 | Griffiths群（ホモロジー/代数同値）と有理同値、Abel–Jacobiは代数同値で一般に零ではない。通常関数と水平性の入力。 | 曲線の次数0因子、族の周期変化。 |
+| HCP9 | 混合Hodge構造：重み・開曲線の具体例 | HCP1、ATOPの対の長完全列 | 重み・Hodge filtration、開曲線の留数列から重み1/2。一般存在は引用。 | P¹からr点、穿孔楕円曲線の次元。 |
+| HCP10 | Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界 | HCP9、DEF1-12/13 | 局所系・Gauss–Manin・周期写像・Griffiths横断性、Hodge locusとCattani–Deligne–Kaplanを仮定付き引用。 | 楕円曲線の周期、固定類と可変filtrationの図。 |
+| HCP11 | 整数Hodge予想の反例・torsionと有理係数の違い | HCP3/10、ATOPの整数係数 | 整数版と有理版、Atiyah–Hirzebruch型torsion障害を原典引用しQ化で消えることを示す。 | torsion群のQ化、整数反例は有理反例でない。 |
+| HCP12 | 次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性 | HCP4–11 | 次元4のprimitive中間次数、既知例の仮定と未解決、Tate/モチーフとの接点は定式化のみ。 | Lefschetz分解の次数、既知と未知部分。 |
 
 ### RCG — Riemann幾何・幾何解析のコンパクト性（8講）
 
