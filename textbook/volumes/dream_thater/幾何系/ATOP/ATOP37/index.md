@@ -1,6 +1,6 @@
 # ATOP37 境界付き多様体とPoincaré–Lefschetz双対性
 
-[ATOP36のPoincaré双対性](../ATOP36/index.md#thm-atop36-poincare-duality) は、境界のない多様体では局所の向きを使ってコホモロジーをホモロジーに変える定理でした。ところが円板には境界円があり、円板全体を表す2鎖の境界は消えません。円板の通常の2次ホモロジーも零です。それでも円板の相対基本類を評価する2次の相対コホモロジーは残ります。今回は境界を零とみなす側を切り替えることで、二種類の双対性を得ます。
+[ATOP36のPoincaré双対性](../ATOP36/index.md#thm-atop36-poincare-duality) は、境界のない多様体では局所の向きを使ってコホモロジーをホモロジーに変える定理でした。ところが円板には境界円があり、円板全体を表す2鎖の境界は消えません。円板の通常の2次ホモロジーも零です。それでも円板全体を表す相対2サイクルを評価する2次の相対コホモロジーは残ります。今回は境界を零とみなす側を切り替えることで、二種類の双対性を得ます。
 
 直接の前提は [ATOP36](../ATOP36/index.md) と、積鎖を扱う [ATOP30](../ATOP30/index.md) です。以下、多様体は Hausdorff、第二可算とし、係数は $R=\mathbb Z$ または $\mathbb F_2$ とします。整数係数では内部の [向き付け](../ATOP34/index.md#def-atop34-orientation) を固定し、二元体では局所生成元を唯一の非零元とします。負次数の群は零とします。係数を固定した箇所では $R$ を省略します。
 
@@ -643,7 +643,7 @@ $$
 
 $\partial z$ の前面は境界内にあり、$a$ の評価は $j^*a$ の評価です。$\partial z$ は [境界の誘導向きの定理](#thm-atop37-relative-fundamental) により $[B]$ を表すため $\partial D_a[a]=(-1)^p D_Bj^*[a]$ です。
 
-次に $b$ を $\widetilde b$ へ延長すると、$\delta\widetilde b$ の境界上の制限は $\delta b=0$ です。また $\delta^2=0$ なので相対コサイクルであり、[コホモロジーの接続写像](../ATOP28/index.md#thm-atop28-relative-exact) の定義により接続像 $\Delta[b]$ を表します。境界公式を移項して
+次に $b$ を $\widetilde b$ へ延長すると、$\delta\widetilde b$ の境界上の制限は $\delta b=0$ です。また $\delta^2=0$ なので相対コサイクルであり、[対のコホモロジー長完全列](../ATOP28/index.md#thm-atop28-relative-exact) で構成した接続像 $\Delta[b]=[\delta\widetilde b]$ を表します。境界公式を移項して
 
 $$
 (\delta\widetilde b)\frown z
