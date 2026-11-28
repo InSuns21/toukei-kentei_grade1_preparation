@@ -13,7 +13,13 @@
 <!-- formal-statement-start -->
 > **定義（滑らかな特異単体）**
 >
-> 標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とし、通常の特異境界 $\partial\sigma=\sum_{i=0}^k(-1)^i\sigma\circ d_i$ を用いる（$k=0$ では境界は零）。ここで $d_i$ は第 $i$ 頂点を除く面のアフィン包含である。
+> 標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とする。$k\ge1$ で通常の特異境界
+>
+$$
+\partial\sigma=\sum_{i=0}^k(-1)^i\sigma\circ d_i
+$$
+>
+> を用いる。ここで $d_i$ は第 $i$ 頂点を除く面のアフィン包含である。$k=0$ では境界は零とする。
 <!-- formal-statement-end -->
 
 例えば $\gamma(t)=(\cos 2\pi t,\sin 2\pi t)$、$0\le t\le1$ は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので $\partial\gamma=\gamma(1)-\gamma(0)=0$ です。面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md#def-atop16-singular-boundary) と同じ面の相殺により $\partial^2=0$。双対空間 $C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R)$ に余境界 $\delta c=c\circ\partial$ を入れます。
@@ -51,7 +57,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（積分写像の余境界との可換性）**
 >
-> $M$ の任意の滑らかな $k$ 形式 $\omega$ について $\delta I_M\omega=I_M(d\omega)$ が成立する。また滑らかな写像 $f:M\to N$ に対して $I_M(f^*\omega)=f^*(I_N\omega)$ が成立する。
+> $M$ の任意の滑らかな $k$ 形式 $\omega$ について $\delta I_M\omega=I_M(d\omega)$ が成立する。また境界なし滑らかな多様体の間の滑らかな写像 $f:M\to N$ と $N$ 上の形式 $\omega$ に対して $I_M(f^*\omega)=f^*(I_N\omega)$ が成立する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -143,6 +149,16 @@ $$
 
 で中央以外の縦写像が同型なら中央も同型となる。単射を確認するには、像が零の中央元を右側へ送ると零なので左隣から持ち上げる。その持上げの比較像は下段でさらに左から来る。左端の全射で引き戻して差し引けば、左隣の単射から持上げが零となる。全射では下段中央元の右への像を上段の右隣へ引き戻し、右端の単射でその次の像が零と確認する。完全性で上段中央へ持ち上げ、下段で残る差を左隣から持ち上げ、左隣の全射で補正する。小さい鎖の同型を介して $W$ の通常のコホモロジーへ戻れば主張が得られる。
 <!-- proof-end -->
+
+**具体例（円周の二つの弧）**：円周からそれぞれ異なる一点を除いた開集合を $U,V$ とします。各々は開区間と微分同相ですが、重なりは二つの開区間に分かれます。形式側では [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) により各区間の正次数が零で、0次の群は定数関数 $\mathbb R$ です。重なりの0次の群は $\mathbb R^2$ なので、長完全列の該当部分は
+
+$$
+0\to H_{\rm dR}^0(S^1)\to\mathbb R^2
+\xrightarrow{(a,b)\mapsto(a-b,a-b)}\mathbb R^2
+\to H_{\rm dR}^1(S^1)\to0.
+$$
+
+差の写像の核は対角直線、像も対角直線です。従って $H_{\rm dR}^0(S^1)\cong\mathbb R$、$H_{\rm dR}^1(S^1)\cong\mathbb R^2/\{(c,c):c\in\mathbb R\}\cong\mathbb R$。最後の同型は $(x,y)\mapsto x-y$ です。小さい鎖の双対でも同じ差の写像になり、0次の比較は定数関数を定数評価へ送るので恒等です。局所的には零だった1次の群が、重なりの二成分から生まれることが分かります。
 
 ## 3. 無限個の開集合にも貼り合わせる
 
@@ -242,7 +258,14 @@ $$
 <!-- formal-statement-start -->
 > **定理（de Rham比較の積との整合性）**
 >
-> 上の $M$ について $\mathcal D_M([\alpha\wedge\beta])=\mathcal D_M([\alpha])\smile\mathcal D_M([\beta])$ が任意の閉形式 $\alpha,\beta$ に対して成立する。従って $\mathcal D_M$ は次数付き実代数の同型である。
+> $M$ をHausdorff・第二可算な境界なし滑らかな多様体とし、$\mathcal D_M$ をde Rham比較同型とする。任意の閉形式 $\alpha\in\Omega^p(M)$、$\beta\in\Omega^q(M)$ について
+>
+$$
+\mathcal D_M([\alpha\wedge\beta])
+=\mathcal D_M([\alpha])\smile\mathcal D_M([\beta])
+$$
+>
+> が成立する。従って $\mathcal D_M$ は次数付き実代数の同型である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -252,7 +275,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず多様体 $X,Y$ の射影を $p_X,p_Y$ とし、閉 $p$ 形式 $\alpha$ と閉 $q$ 形式 $\beta$ を取る。外微分のLeibniz則により $\eta=p_X^*\alpha\wedge p_Y^*\beta$ は閉じている。
+まず多様体 $X,Y$ の射影を $p_X,p_Y$ とし、閉 $p$ 形式 $\alpha$ と閉 $q$ 形式 $\beta$ を取る。[外微分のLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz) により $\eta=p_X^*\alpha\wedge p_Y^*\beta$ は閉じている。
 
 [shuffle写像](../ATOP30/index.md#def-atop30-shuffle) $S$ は積単体を頂点順序の符号付きで三角形分割する。滑らかな $a$ 次単体 $\sigma$、$b$ 次単体 $\tau$（$a+b=p+q$）に対して
 
