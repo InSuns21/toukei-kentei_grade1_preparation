@@ -1,0 +1,39 @@
+version: 1
+id: GCO
+title: "算術コホモロジーと双対性"
+plan: textbook/plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: GCO1
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO1
+    status: completed
+    title: "連続Galois加群・コチェイン複体・制限と余制限"
+  - id: GCO2
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO2
+    status: planned
+    title: "inflation–restrictionとHochschild–Serre低次列"
+  - id: GCO3
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO3
+    status: planned
+    title: "Tateコホモロジー・Herbrand商・局所例"
+  - id: GCO4
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO4
+    status: planned
+    title: "Kummer理論・Brauer群・局所不変写像"
+  - id: GCO5
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO5
+    status: planned
+    title: "局所Tate双対性と有限加群のpairing"
+  - id: GCO6
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO6
+    status: planned
+    title: "大域Poitou–Tate完全列・局所条件・直交補空間"
+  - id: GCO7
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO7
+    status: planned
+    title: "Selmer構造の比較・有限性・Euler特性"
+  - id: GCO8
+    path: textbook/volumes/dream_thater/代数系/GCO/GCO8
+    status: planned
+    title: "Cassels–Tate pairingとBSD・RHPへの接続"
