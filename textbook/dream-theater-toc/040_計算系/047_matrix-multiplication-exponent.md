@@ -32,3 +32,4 @@
 29. [MMX29 formal circuitの双線形化：二重切断変数による積・商の係数式、有限生成係数環の有限体への特殊化、全体への移送](textbook/volumes/dream_thater/計算系/MMX/MMX29/index.md)
 30. [MMX30 有限サイズのgate/rank/border rank・漸近rank、Zariski閉包の冪と体拡大、tight tensor予想への反例の検算](textbook/volumes/dream_thater/計算系/MMX/MMX30/index.md)
 31. [MMX31 長方形指数：原論文の帰結とLean scopeのより強い公式を区別、dual exponent・正方極限・軸境界・rigidityの依存を追う](textbook/volumes/dream_thater/計算系/MMX/MMX31/index.md)
+32. [MMX32 総合証明監査：全論文の依存台帳、Lean statement・公理・固定版・再ビルド・独立検証、数値性能とAI研究への非含意](textbook/volumes/dream_thater/計算系/MMX/MMX32/index.md)
