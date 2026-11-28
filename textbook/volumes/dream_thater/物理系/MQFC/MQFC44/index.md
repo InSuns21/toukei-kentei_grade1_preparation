@@ -23,18 +23,21 @@ $$
 [u,v]^a=\sum_{b,d} f^{abd}u^bv^d.
 $$
 
-左辺の $a$ は自由な色添字である。例えば $SU(2)$ で $E_1,E_2$ に対応する係数を選ぶと、$[u,v]^3=f^{312}=1$ となる。これはHermitian行列の交換子そのものではなく、色成分の括弧である。[QFT28の随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の行列表示 $\mathcal D_\mu$ に $v^aT^a$ を入れると
+左辺の $a$ は自由な色添字である。例えば $SU(2)$ で $u^b=\delta^{b1},v^d=\delta^{d2}$ とすると、$[u,v]^3=f^{312}=1$ となる。これはHermitian行列の交換子そのものではなく、色成分の括弧である。[QFT28の随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の行列表示 $\mathcal D_\mu X=\partial_\mu X-ig[A_\mu,X]_{\rm mat}$ に $X=v^aT^a$ を入れると
 
 $$
+\begin{aligned}
 \mathcal D_\mu(v^aT^a)
-=(\partial_\mu v^a+g f^{abd}A_\mu^bv^d)T^a.
+&=(\partial_\mu v^a)T^a-ig A_\mu^bv^d[T^b,T^d]_{\rm mat}\\
+&=(\partial_\mu v^a+g f^{abd}A_\mu^bv^d)T^a.
+\end{aligned}
 $$
 
 従って色成分に作用する演算子を $D_\mu v=\partial_\mu v+g[A_\mu,v]$ と書く。これはQFT29の $\mathscr D_\mu$ に相当し、QFT28の物質場に作用する基本表現の $D_\mu$ とは区別する。
 
-$g\ne0$ の [非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は $\partial_\mu\omega+g[A_\mu,\omega]$ と表せる。二つの偶の変換を交換すると、一般には零にならない。パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
+$g>0$ の [非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は $\partial_\mu\omega+g[A_\mu,\omega]$ と表せる。二つの偶の変換を交換すると、一般には零にならない。この成分式は $g$ の多項式なので代数的には任意の実数 $g$ で扱える。パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
 
-まず [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) で使ったghost・反ghost・補助場を、多項式の変数として整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数 $\theta$ について $\theta^2=-\theta^2$ であり、複素数上では2で割れるので $\theta^2=0$ である。場 $A_\mu^a$ と補助場 $B^a$ のghost数は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$。積のghost数は和、偶奇 $|X|$ はghost数の2を法とする剰余とする。ghost数を $\operatorname{gh}(X)$ と書く。同じghost数の単項式を足したものを斉次元とする。ghost数 $n$ の斉次元と零元からなる部分空間を $\mathcal P^n$ と書けば、有限和としての次数分解ができる。
+まず [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) で使ったghost・反ghost・補助場を、多項式の変数として整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数 $\theta$ について $\theta^2=-\theta^2$ であり、複素数上では2で割れるので $\theta^2=0$ である。場 $A_\mu^a$ と補助場 $B^a$ のghost数は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$。積のghost数は和、偶奇 $|X|$ はghost数の2を法とする剰余とする。斉次な元のghost数を $\operatorname{gh}(X)$ と書く。同じghost数の単項式を足したものを斉次元とする。ghost数 $n$ の斉次元と零元からなる部分空間を $\mathcal P^n$ と書けば、有限和としての次数分解ができる。
 
 局所的な密度には微分も現れる。例えば $\partial_1 A_2^a$ を $A_2^a$ と別の形式変数と見なすと、微分を含む密度を多項式として扱える。[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) の同一点での微分の組を形式変数として扱う。多重添字 $I=(i_0,i_1,i_2,i_3)$ は非負整数の組とし、
 
@@ -74,11 +77,11 @@ $$
 となる。両項ともghost数1を保つ。形式微分の添字を一つ増す規則と積の微分則で計算が閉じる。例えば $B^1B^2$ は偶の生成元同士の積なので $B^2B^1$ に等しく、$B^1\bar c^1=\bar c^1B^1$ でもある。以上の例は有限個の独立な生成元の積からなり、偶奇による交換、次数、全微分の各条件を具体的に満たす。
 <!-- definition-example-end -->
 
-[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) と同じ発想で、密度 $p\in\mathcal P$ を滑らかなコンパクト支持の試験関数 $h$ を掛けて積分し、$\int h(x)p(x)\,d^4x$ と書ける。本講の計算は密度の形式代数上で行い、必要なときだけこの積分へ線形に延ばす。まだ [自由場のスター積](../MQFC38/index.md#def-mqfc38-star) を使って量子積へ変形してはいない。
+[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) と同じ発想で、密度 $p\in\mathcal P$ に滑らかなコンパクト支持の試験関数 $h$ を掛けて積分し、$\int h(x)p(x)\,d^4x$ と書ける。本講の計算は密度の形式代数上で行い、必要なときだけこの積分へ線形に延ばす。まだ [自由場のスター積](../MQFC38/index.md#def-mqfc38-star) を使って量子積へ変形してはいない。
 
 ## 2. 奇の導分と二回作用の計算
 
-既習の [非可換ゲージ理論のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) をこの代数へ移す。符号付きの積の微分則が重要で、斉次元 $X,Y$ に対して
+ghost数を1上げ、偶奇を反転させる導分を奇の導分と呼ぶ。ここでは複素数上線形で、定数への作用は零とする。既習の [非可換ゲージ理論のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) をこの代数へ移す。符号付きの積の微分則が重要で、斉次元 $X,Y$ に対して
 
 $$
 s(XY)=(sX)Y+(-1)^{|X|}X(sY).
@@ -95,7 +98,7 @@ $$
 s\bar c=B,\qquad sB=0.
 $$
 
-微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、$XY-(-1)^{|X||Y|}YX$ に $s$ を掛け、$sX,sY$ の偶奇をそれぞれ $|X|+1,|Y|+1$ として並べ直せば、$x=|X|,y=|Y|$ と略すと、並べ直した第二の積は
+微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、$XY-(-1)^{|X||Y|}YX$ に $s$ を掛け、$sX,sY$ の偶奇をそれぞれ $|X|+1,|Y|+1$ として並べ直す。ここで $x=|X|,y=|Y|$ と略すと、第二の積は
 
 $$
 \begin{aligned}
@@ -107,7 +110,7 @@ $$
 \end{aligned}
 $$
 
-従って差は零になる。従って生成元の順序によらず導分が定まる。
+従って差は零になり、生成元の順序によらず導分が定まる。
 
 QFT29の [古典BRST変換のoff-shell冪零性](../../QFT/QFT29/index.md#thm-qft29-brst-nilpotent) は場の生成元について $s^2=0$ を与える。ここでは、その代数的機構を微分と積にまで追う。
 
@@ -115,7 +118,7 @@ QFT29の [古典BRST変換のoff-shell冪零性](../../QFT/QFT29/index.md#thm-qf
 
 <!-- formal-statement-start -->
 > **定理（局所多項式上のBRST冪零性）**
-> 上記の局所場の次数付き多項式代数 $\mathcal P$ にQFT29のBRST変換を、全微分と交換するghost数1の奇の導分として延ばす。構造定数がLie括弧のJacobi恒等式を満たすなら、すべての $p\in\mathcal P$ に対して
+> 上記の [局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) $\mathcal P$ に [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) を、全微分と交換するghost数1の奇の導分として延ばす。構造定数がLie括弧のJacobi恒等式を満たすなら、すべての $p\in\mathcal P$ に対して
 
 $$
 s^2p=0.
@@ -208,7 +211,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（BRST変換の自由・非線形分解）**
-> 局所場の次数付き多項式代数において、全微分と交換するghost数1の奇の導分 $s_0,s_1$ を生成元上で次のように定める。
+> [局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) において、全微分と交換するghost数1の奇の導分 $s_0,s_1$ を生成元上で次のように定める。
 
 $$
 \begin{array}{c|cccc}
@@ -253,7 +256,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（BRST自由部分と非線形部分の反交換関係）**
-> 上記の自由・非線形分解で、構造定数がJacobi恒等式を満たすとき、局所場の多項式上で
+> 上記の [自由・非線形分解](#def-mqfc44-brst-split) で、構造定数がJacobi恒等式を満たすとき、局所場の多項式上で
 
 $$
 s_0^2=0,\qquad s_0s_1+s_1s_0=0,\qquad s_1^2=0
@@ -284,7 +287,7 @@ $$
 
 ## 4. 閉じた量と同じ類を表す量
 
-ここで [BRSTコホモロジー](../../QFT/QFT29/index.md#def-qft29-brst-cohomology) を密度の多項式へ適用する。次数 $n$ の閉じた元は $sp=0$ を満たす元、完全な元はある $q\in\mathcal P^{n-1}$ について $p=sq$ と書ける元である。冪零性のため完全な元は必ず閉じる。二つの閉じた元の差が完全なら同じ類を表す。
+ここで [BRSTコホモロジー](../../QFT/QFT29/index.md#def-qft29-brst-cohomology) を密度の多項式へ適用する。次数 $n$ の閉じた元は $sp=0$ を満たす元、完全な元はある $q\in\mathcal P^{n-1}$ について $p=sq$ と書ける元である。[局所多項式上のBRST冪零性](#thm-mqfc44-jet-nilpotency) のため完全な元は必ず閉じる。二つの閉じた元の差が完全なら同じ類を表す。
 
 $$
 H^n(s,\mathcal P)=
@@ -300,7 +303,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（BRST二重項の縮約）**
-> 局所場の次数付き多項式代数 $\mathcal P$ の反ghost・補助場の全微分生成元を $u_i,v_i$ とする。BRST変換が $su_i=v_i,sv_i=0$ を満たし、残る生成元の像が $u_i,v_i$ を含まないとする。
+> [局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) $\mathcal P$ の反ghost・補助場の全微分生成元を $u_i,v_i$ とする。BRST変換が $su_i=v_i,sv_i=0$ を満たし、残る生成元の像が $u_i,v_i$ を含まないとする。
 > 残る生成元だけの部分代数を $\mathcal P_{\rm min}$ とすると、その包含は全次数で同型
 
 $$
@@ -522,7 +525,7 @@ $$
 sq=(\partial_1B^1)B^2-(\partial_1\bar c^1)sB^2=p.
 $$
 
-全微分とBRST変換が交換すること、$sB^2=0$ を用いた。従って $p$ は零の類である。
+全微分とBRST変換が交換すること、$sB^2=0$ を用いた。従って $p$ は [BRSTコホモロジー](../../QFT/QFT29/index.md#def-qft29-brst-cohomology) で零の類である。
 <!-- solution-end -->
 
 ### 演習 MQFC44-B1：混合項の相殺
