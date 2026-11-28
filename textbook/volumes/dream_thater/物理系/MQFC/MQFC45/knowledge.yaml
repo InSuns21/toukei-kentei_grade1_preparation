@@ -1,0 +1,46 @@
+chapter: MQFC45
+scope: dream-theater
+coverage: complete
+prerequisites: [MQFC44]
+forward_references: []
+concepts:
+  - id: mqfc.bv-antifield-algebra
+    name: "BV反場代数"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.graded-local-polynomial-algebra]
+  - id: mqfc.bv-antibracket
+    name: "BV反括弧"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.bv-antifield-algebra]
+  - id: mqfc.bv-antibracket-identities
+    name: "BV反括弧の基本恒等式"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.bv-antibracket]
+  - id: mqfc.bv-classical-master-equation
+    name: "古典マスター方程式"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.bv-antibracket]
+  - id: mqfc.bv-master-nilpotency
+    name: "マスター方程式とBV冪零性"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.bv-classical-master-equation, mqfc.bv-antibracket-identities]
+  - id: mqfc.bv-shift-model-cohomology
+    name: "シフト模型のBVコホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.bv-master-nilpotency, mqfc.brst-doublet-contraction]
+  - id: mqfc.bv-gauge-fixing-fermion
+    name: "BVゲージ固定フェルミオン"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.bv-classical-master-equation]
+  - id: mqfc.bv-gauge-fixing-antibracket
+    name: "ゲージ固定による反括弧の保存"
+    kind: proposition
+    introduction: formal
+    requires: [mqfc.bv-gauge-fixing-fermion, mqfc.bv-antibracket-identities, mqfc.bv-master-nilpotency]
