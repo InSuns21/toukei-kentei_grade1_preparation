@@ -48,3 +48,4 @@
 45. [MQFC45 BV形式とゲージ不変観測量](textbook/volumes/dream_thater/物理系/MQFC/MQFC45/index.md)
 46. [MQFC46 量子Ward恒等式と異常](textbook/volumes/dream_thater/物理系/MQFC/MQFC46/index.md)
 47. [MQFC47 局所共変性とOPEの入口](textbook/volumes/dream_thater/物理系/MQFC/MQFC47/index.md)
+48. [MQFC48 非摂動構成と形式摂動構成は何が違うか](textbook/volumes/dream_thater/物理系/MQFC/MQFC48/index.md)

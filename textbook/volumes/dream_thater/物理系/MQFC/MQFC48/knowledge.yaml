@@ -1,0 +1,32 @@
+chapter: MQFC48
+scope: dream-theater
+coverage: complete
+prerequisites: [MQFC12, MQFC14, MQFC15, MQFC30, MQFC31, MQFC34, MQFC42, MQFC46, MQFC47]
+forward_references: []
+concepts:
+  - id: mqfc.comparison-positive-state-recall
+    name: "量子論の正値状態"
+    kind: term
+    introduction: inline
+    introduction_aliases: [量子論の正値状態, 状態]
+    requires: [microlocal.mica11-positive-state]
+  - id: mqfc.right-asymptotic-power-series
+    name: "右側の漸近冪級数"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.formal-coupling-expansion]
+  - id: mqfc.finite-gibbs-asymptotic
+    name: "有限Gaussian模型の正規化期待値の漸近展開"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.right-asymptotic-power-series, mqfc.cutoff-gibbs-normalization, mqfc.formal-coupling-inverse]
+  - id: mqfc.finite-quartic-series-divergence
+    name: "有限四次模型の正規化定数の級数発散"
+    kind: proposition
+    introduction: formal
+    requires: [mqfc.finite-gibbs-asymptotic, mqfc.gaussian-pairing]
+  - id: mqfc.flat-gap-comparison
+    name: "全漸近係数が一致する有限系のギャップの相違"
+    kind: proposition
+    introduction: formal
+    requires: [mqfc.right-asymptotic-power-series, mqfc.vacuum-complement-gap]
