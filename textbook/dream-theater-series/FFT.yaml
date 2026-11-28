@@ -38,7 +38,7 @@ chapters:
     title: "行列の四脚テンソル、矩形の高さ・幅を潰したときの階数/support、中心でのコピーによる上界。具体的な2×2行列。"
   - id: FFT9
     path: textbook/volumes/dream_thater/計算系/FFT/FFT9
-    status: planned
+    status: completed
     title: "対称非退化bicharacter、controlled additionと文字基底、二つのphaseによるweighted swap（Lemma 2.3）。"
   - id: FFT10
     path: textbook/volumes/dream_thater/計算系/FFT/FFT10
