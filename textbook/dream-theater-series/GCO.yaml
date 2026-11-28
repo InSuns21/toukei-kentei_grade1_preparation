@@ -15,7 +15,7 @@ chapters:
     title: "inflation–restrictionとHochschild–Serre低次列"
   - id: GCO3
     path: textbook/volumes/dream_thater/代数系/GCO/GCO3
-    status: planned
+    status: completed
     title: "Tateコホモロジー・Herbrand商・局所例"
   - id: GCO4
     path: textbook/volumes/dream_thater/代数系/GCO/GCO4
