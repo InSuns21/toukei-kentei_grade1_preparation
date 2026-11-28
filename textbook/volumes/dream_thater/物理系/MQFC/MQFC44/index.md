@@ -8,9 +8,25 @@
 
 時空は四次元Minkowski時空、計量は $(-,+,+,+)$ とする。
 
-$N\ge2$ を固定する。色添字（内部方向の基底番号）$a,b,c,d,e$ は $1,\dots,N^2-1$、時空添字 $\mu,\nu$ は $0,\dots,3$ を走る。反復する色添字は和を取る。実数の結合定数を $g$ とし、代数的な計算では $g=0$ も許す。時空座標は $x^0=t,x^1,x^2,x^3$、$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定して微分する記号である。計量の逆行列の成分を $\eta^{\mu\nu}$ と書き、時空添字を上げた微分 $\partial^\mu=\sum_\nu\eta^{\mu\nu}\partial_\nu$ と区別する。
+$N\ge2$ を固定する。色添字（内部方向の基底番号）$a,b,c,d,e$ は $1,\dots,N^2-1$、時空添字 $\mu,\nu$ は $0,\dots,3$ を走る。反復する色添字は和を取る。実数の結合定数を $g$ とし、代数的な計算では $g=0$ も許す。
 
-色成分の規約は [QFT28のSU(N)ゲージ場と基本表現の共変微分](../../QFT/QFT28/index.md#def-qft28-covariant-derivative) に合わせる。Hermitian生成子 $T^a$ は $\operatorname{tr}(T^aT^b)=\delta^{ab}/2$、行列交換子は $[T^b,T^c]_{\rm mat}=if^{bca}T^a$ を満たす。ここで $\delta^{ab}$ はKroneckerのデルタ、$f^{abc}$ は完全反対称な実構造定数である。数学的なLie環 $\mathfrak{su}(N)$ では、反Hermitian基底 $E_a=-iT^a$ を選べば
+時空座標は $x^0=t,x^1,x^2,x^3$ とする。計量の逆行列の成分を $\eta^{\mu\nu}$ と書き、座標偏微分と添字を上げた微分を区別する。
+
+$$
+\partial_\mu=\frac{\partial}{\partial x^\mu},
+\qquad \partial^\mu=\sum_\nu\eta^{\mu\nu}\partial_\nu.
+$$
+
+最初の微分では他の座標を固定する。
+
+色成分の規約は [QFT28のSU(N)ゲージ場と基本表現の共変微分](../../QFT/QFT28/index.md#def-qft28-covariant-derivative) に合わせる。Hermitian生成子 $T^a$ の規格化と行列交換子は次のとおりである。
+
+$$
+\operatorname{tr}(T^aT^b)=\delta^{ab}/2,
+\qquad [T^b,T^c]_{\rm mat}=if^{bca}T^a.
+$$
+
+ここで $\delta^{ab}$ はKroneckerのデルタ、$f^{abc}$ は完全反対称な実構造定数である。数学的なLie環 $\mathfrak{su}(N)$ では、反Hermitian基底 $E_a=-iT^a$ を選べば
 
 $$
 [E_b,E_c]_{\rm mat}=-[T^b,T^c]_{\rm mat}
@@ -23,7 +39,9 @@ $$
 [u,v]^a=\sum_{b,d} f^{abd}u^bv^d.
 $$
 
-左辺の $a$ は自由な色添字である。例えば $SU(2)$ で $u^b=\delta^{b1},v^d=\delta^{d2}$ とすると、$[u,v]^3=f^{312}=1$ となる。これはHermitian行列の交換子そのものではなく、色成分の括弧である。[QFT28の随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の行列表示 $\mathcal D_\mu X=\partial_\mu X-ig[A_\mu,X]_{\rm mat}$ に $X=v^aT^a$ を入れると
+左辺の $a$ は自由な色添字である。例えば $SU(2)$ で $u^b=\delta^{b1},v^d=\delta^{d2}$ とすると、$[u,v]^3=f^{312}=1$ となる。これはHermitian行列の交換子そのものではなく、色成分の括弧である。
+
+[QFT28の随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の行列表示 $\mathcal D_\mu X=\partial_\mu X-ig[A_\mu,X]_{\rm mat}$ に $X=v^aT^a$ を入れると
 
 $$
 \begin{aligned}
@@ -35,9 +53,27 @@ $$
 
 従って色成分に作用する演算子を $D_\mu v=\partial_\mu v+g[A_\mu,v]$ と書く。これはQFT29の $\mathscr D_\mu$ に相当し、QFT28の物質場に作用する基本表現の $D_\mu$ とは区別する。
 
-$g>0$ の [非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は $\partial_\mu\omega+g[A_\mu,\omega]$ と表せる。二つの偶の変換を交換すると、一般には零にならない。この成分式は $g$ の多項式なので代数的には任意の実数 $g$ で扱える。パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
+$g>0$ の [非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は
 
-まず [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) で使ったghost・反ghost・補助場を、多項式の変数として整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数 $\theta$ について $\theta^2=-\theta^2$ であり、複素数上では2で割れるので $\theta^2=0$ である。場 $A_\mu^a$ と補助場 $B^a$ のghost数は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$。積のghost数は和、偶奇 $|X|$ はghost数の2を法とする剰余とする。斉次な元のghost数を $\operatorname{gh}(X)$ と書く。同じghost数の単項式を足したものを斉次元とする。ghost数 $n$ の斉次元と零元からなる部分空間を $\mathcal P^n$ と書けば、有限和としての次数分解ができる。
+$$
+\delta_\omega A_\mu=\partial_\mu\omega+g[A_\mu,\omega]
+$$
+
+と表せる。二つの偶の変換を逆順に作用させた差は一般には零にならない。この成分式は結合定数の多項式なので代数的には任意の実数で扱える。
+
+パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
+
+まず [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) で使ったghost・反ghost・補助場を、多項式の変数として整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数 $\theta$ について
+
+$$
+\theta^2=-\theta^2,\qquad 2\theta^2=0
+$$
+
+となり、複素数上では2で割れるので平方は零である。
+
+各変数に整数の次数（ghost数）を付ける。場 $A_\mu^a$ と補助場 $B^a$ は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$ とする。積のghost数は和になる。
+
+同じghost数の単項式を足したものを斉次元とする。斉次な元のghost数を $\operatorname{gh}(X)$、偶奇を $|X|$ と書く。偶奇はghost数の2を法とする剰余である。ghost数 $n$ の斉次元と零元からなる部分空間を $\mathcal P^n$ と書けば、有限和としての次数分解ができる。
 
 局所的な密度には微分も現れる。例えば $\partial_1 A_2^a$ を $A_2^a$ と別の形式変数と見なすと、微分を含む密度を多項式として扱える。[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) の同一点での微分の組を形式変数として扱う。多重添字 $I=(i_0,i_1,i_2,i_3)$ は非負整数の組とし、
 
@@ -45,7 +81,9 @@ $$
 \partial^I=\partial_0^{i_0}\partial_1^{i_1}\partial_2^{i_2}\partial_3^{i_3}
 $$
 
-とする。上付き $I$ は計量による添字上げではない。$e_\mu$ は第 $\mu$ 成分だけが1の多重添字、$I=0$ は微分なしを表す。混合偏微分は順序を交換して同じ生成元とする。導分とは線形で積の微分則を満たす演算子であり、全微分は場の各形式微分の添字を一つ増やし、積には通常のLeibniz則で作用する。
+とする。上付き $I$ は計量による添字上げではない。$e_\mu$ は第 $\mu$ 成分だけが1の多重添字、$I=0$ は微分なしを表す。混合偏微分は順序を交換して同じ生成元とする。
+
+導分とは線形で積の微分則を満たす演算子であり、全微分は場の各形式微分の添字を一つ増やし、積には通常のLeibniz則で作用する。
 
 <a id="def-mqfc44-jet-algebra"></a>
 
@@ -117,7 +155,13 @@ $$
 s\bar c=B,\qquad sB=0.
 $$
 
-微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、$XY-(-1)^{|X||Y|}YX$ に $s$ を掛け、$sX,sY$ の偶奇をそれぞれ $|X|+1,|Y|+1$ として並べ直す。ここで $x=|X|,y=|Y|$ と略すと、第二の積は
+微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、次の差に作用させる。
+
+$$
+s\bigl(XY-(-1)^{|X||Y|}YX\bigr).
+$$
+
+$sX,sY$ の偶奇はそれぞれ元の偶奇に1を加えたものになる。ここで $x=|X|,y=|Y|$ と略すと、第二の積は
 
 $$
 \begin{aligned}
@@ -306,7 +350,9 @@ $$
 
 ## 4. 閉じた量と同じ類を表す量
 
-ここで [BRSTコホモロジー](../../QFT/QFT29/index.md#def-qft29-brst-cohomology) を密度の多項式へ適用する。次数 $n$ の閉じた元は $sp=0$ を満たす元、完全な元はある $q\in\mathcal P^{n-1}$ について $p=sq$ と書ける元である。[局所多項式上のBRST冪零性](#thm-mqfc44-jet-nilpotency) のため完全な元は必ず閉じる。二つの閉じた元の差が完全なら同じ類を表す。
+ここで [BRSTコホモロジー](../../QFT/QFT29/index.md#def-qft29-brst-cohomology) を密度の多項式へ適用する。次数 $n$ の閉じた元は $sp=0$ を満たす元である。完全な元はある $q\in\mathcal P^{n-1}$ について $p=sq$ と書ける元である。
+
+[局所多項式上のBRST冪零性](#thm-mqfc44-jet-nilpotency) のため完全な元は必ず閉じる。二つの閉じた元の差が完全なら同じ類を表す。
 
 $$
 H^n(s,\mathcal P)=
@@ -322,7 +368,13 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（BRST二重項の縮約）**
-> [局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) $\mathcal P$ の反ghost・補助場の全微分生成元を $u_i,v_i$ とする。BRST変換が $su_i=v_i,sv_i=0$ を満たし、残る生成元の像が $u_i,v_i$ を含まないとする。
+> [局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) $\mathcal P$ の反ghost・補助場の全微分生成元を $u_i,v_i$ とする。BRST変換が
+
+$$
+su_i=v_i,\qquad sv_i=0
+$$
+
+> を満たし、残る生成元の像が二重項の生成元を含まないとする。
 > 残る生成元だけの部分代数を $\mathcal P_{\rm min}$ とすると、その包含は全次数で同型
 
 $$
@@ -368,7 +420,15 @@ $$
 p_m=s\left(\frac{kp_m}{m}\right).
 $$
 
-従って $p$ と $p_0$ は同じ類を表す。これは包含の誘導写像の全射性である。逆に $p_0\in\mathcal P_{\rm min}$ が全代数で $p_0=sq$ と書けるなら、$q$ の二重項個数0の部分を $q_0$ として $p_0=sq_0$。従って部分代数ですでに零の類であり、単射性も従う。
+従って $p$ と $p_0$ は同じ類を表す。これは包含の誘導写像の全射性である。
+
+逆に $p_0\in\mathcal P_{\rm min}$ が全代数で $p_0=sq$ と書けるとする。$q$ の二重項個数0の部分を $q_0$ とすると、個数0の成分を比較して
+
+$$
+p_0=sq_0
+$$
+
+となる。従って部分代数ですでに零の類であり、単射性も従う。
 <!-- proof-end -->
 
 ### 例：補助場の二乗
@@ -476,7 +536,16 @@ $p=\bar c^1 A_0^2\partial_1 c^3$、$q=c^3\partial_1c^3$ のghost数、偶奇を�
 <!-- solution-start -->
 **詳細解答**
 
-[局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) よりghost数は $p$ が $-1+0+1=0$、$q$ が $1+1=2$、いずれも偶である。$c^3$ と $\partial_1c^3$ は異なる奇生成元なので $q$ は零とは限らない。$A$ は偶であるから
+[局所場の次数付き多項式代数](#def-mqfc44-jet-algebra) よりghost数は
+
+$$
+\operatorname{gh}(p)=-1+0+1=0,
+\qquad \operatorname{gh}(q)=1+1=2
+$$
+
+となり、いずれも偶である。$c^3$ と $\partial_1c^3$ は異なる奇生成元なので $q$ は零とは限らない。
+
+ゲージ場は偶であるから
 
 $$
 p=-A_0^2(\partial_1c^3)\bar c^1.
@@ -576,7 +645,19 @@ $$
 =2[\partial_\mu c,c].
 $$
 
-和は零。$s_0s_1c=-s_0[c,c]/2=0$ は $s_0c=0$ から、$s_1s_0c=0$ も直接従う。反ghostについては $s_0s_1\bar c=0$、$s_1s_0\bar c=s_1B=0$。補助場では両者とも零。これで [反交換関係](#prop-mqfc44-split-relations) の混合部分を生成元で確認できた。
+和は零。ghostについては $s_0c=0$ なので
+
+$$
+s_0s_1c=-s_0[c,c]/2=0,\qquad s_1s_0c=0.
+$$
+
+反ghostについても、定義表から
+
+$$
+s_0s_1\bar c=0,\qquad s_1s_0\bar c=s_1B=0
+$$
+
+となる。補助場では両者とも零。これで [反交換関係](#prop-mqfc44-split-relations) の混合部分を生成元で確認できた。
 <!-- solution-end -->
 
 ### 演習 MQFC44-B2：奇の符号を落とした場合
