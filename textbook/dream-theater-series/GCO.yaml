@@ -11,7 +11,7 @@ chapters:
     title: "連続Galois加群・コチェイン複体・制限と余制限"
   - id: GCO2
     path: textbook/volumes/dream_thater/代数系/GCO/GCO2
-    status: planned
+    status: completed
     title: "inflation–restrictionとHochschild–Serre低次列"
   - id: GCO3
     path: textbook/volumes/dream_thater/代数系/GCO/GCO3
