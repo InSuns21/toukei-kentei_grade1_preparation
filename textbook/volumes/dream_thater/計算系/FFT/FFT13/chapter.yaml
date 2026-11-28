@@ -1,0 +1,25 @@
+id: FFT13
+title: "フィードバックの時間展開と有限Fourier変換の頑健下界"
+volume: foundations
+status: supplementary
+prerequisites: [FFT5, FFT12]
+official_scope: []
+learning_objectives:
+  - 二入力フィードバック線形系の一意性と伝達行列を判定できる
+  - 時間写像の階数一の変更と冪零化を構成できる
+  - 時間展開から階数と非零成分の予算を導ける
+  - 文字表のリスト評価と小さい位数の部分行列を使って一括下界を証明できる
+definitions:
+  - { id: FFT13-DEF-01, name: 二入力フィードバック線形系 }
+theorems:
+  - { id: FFT13-PROP-01, name: 一意解と伝達行列 }
+  - { id: FFT13-LEM-01, name: 階数一の変更による冪零化 }
+  - { id: FFT13-LEM-02, name: フィードバック系の時間展開 }
+  - { id: FFT13-THM-01, name: 有限Fourier変換の頑健下界 }
+  - { id: FFT13-COR-01, name: 有限Fourier変換の一括線形回路下界 }
+canonical_examples: [二状態の連立方程式, 二次元の冪零化, 一状態の時間展開]
+problem_patterns: [FFT13-A01, FFT13-A02, FFT13-A03, FFT13-A04, FFT13-B01, FFT13-B02, FFT13-B03, FFT13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
