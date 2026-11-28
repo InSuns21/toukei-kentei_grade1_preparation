@@ -1,6 +1,6 @@
 # MQFC47 局所共変性とOPEの入口
 
-前提講座：[MQFC34 局所反項](../MQFC34/index.md)、[MQFC38 自由場の積](../MQFC38/index.md)、[MQFC39 時間順序積](../MQFC39/index.md)、[MQFC42 処方変更](../MQFC42/index.md)、[MQFC46 異常](../MQFC46/index.md)、[MICA13 Hadamard条件](../../../解析系/MICA/MICA13/index.md)、[MICA14 対角制限](../../../解析系/MICA/MICA14/index.md)、[MICA15 応力テンソル](../../../解析系/MICA/MICA15/index.md)。
+前提講座：[MQFC34 局所反項](../MQFC34/index.md)、[MQFC38 自由場の積](../MQFC38/index.md)、[MQFC39 時間順序積](../MQFC39/index.md)、[MQFC42 処方変更](../MQFC42/index.md)、[MQFC46 異常](../MQFC46/index.md)、[MICA12 局所Hadamard式](../../../解析系/MICA/MICA12/index.md)、[MICA13 Hadamard条件](../../../解析系/MICA/MICA13/index.md)、[MICA14 対角制限](../../../解析系/MICA/MICA14/index.md)、[MICA15 応力テンソル](../../../解析系/MICA/MICA15/index.md)。
 
 これまでは一つの二点分布を選んで収縮を計算し、時間順序積の発散を局所反項で扱った。しかし曲がった時空には一般に真空を選ぶための時間並進対称性がない。そこで、二点分布の選択を変えても同じ代数を表示できること、局所観測量の処方が時空の埋め込みと整合すること、二つの場が近づくときに現れる特異係数と局所観測量を分離できることを順に調べる。
 
@@ -118,7 +118,7 @@ $$
 <!-- definition-example-start: def-mqfc47-covariant-time -->
 ### 直接例：Minkowski時空の平行移動
 
-**定義の確認**：$\chi(x)=x+b$ とし、真空の時間順序核を $D(x-y)$ とする。像は全時空で等長性・因果的凸性が成立する。[円筒多項式の時間順序積](../MQFC39/index.md#def-mqfc39-time-product) から $T_2(\phi(f),\phi(h))=\phi(f)\phi(h)+\hbar D(f,h)1$。平行移動後の核の作用は、二変数を $x=u+b,y=v+b$ と置き直すと
+**定義の確認**：$\chi(x)=x+b$ とし、真空の時間順序核を $D(x-y)$ とする。円筒多項式上の $\alpha_\chi$ は各線形変数 $\phi(f)$ を $\phi(\chi_*f)$ に置き換える写像とする。逆平行移動による逆写像が存在し、真空の二点分布 $W_0(x-y)$ も平行移動不変なので、スター積の全収縮が保存される。像は全時空で等長性・因果的凸性が成立する。[円筒多項式の時間順序積](../MQFC39/index.md#def-mqfc39-time-product) から $T_2(\phi(f),\phi(h))=\phi(f)\phi(h)+\hbar D(f,h)1$。平行移動後の核の作用は、二変数を $x=u+b,y=v+b$ と置き直すと
 
 $$
 D(\chi_*f,\chi_*h)=D(f,h)
@@ -259,7 +259,25 @@ $$
 以下である。一方 $N$ の式を移項すれば $\rho(\phi(x)\phi(y))=W_0(x,y)\rho(1)+u(r)$。等時刻空間的分離で $W_0(x,x+re)=1/(4\pi^2r^2)$ を入れると目的の式になる。
 <!-- proof-end -->
 
-係数 $1/(4\pi^2r^2)$ は状態によらない特異性を表し、状態の情報は $\rho(O_j)$ に入る。例えば正規化された変位状態で $v(x)=a$、$\partial_e v(x)=b$ なら最初の正則項は $a^2$、次は $rab$ である。曲がった時空では共通特異部として [局所Hadamard parametrix](../../../解析系/MICA/MICA12/index.md#def-mica12-local-parametrix) を用いる。適切な凸正規近傍で測地線に沿う展開を選び、滑らかな余りの微分と対角制限を行う。特異係数には幾何学的な情報も現れ、平坦時空の $1/r^2$ をそのまま全時空へ持ち込めない。
+係数 $1/(4\pi^2r^2)$ は状態によらない特異性を表し、状態の情報は $\rho(O_j)$ に入る。例えば正規化された変位状態で $v(x)=a$、$\partial_e v(x)=b$ なら最初の正則項は $a^2$、次は $rab$ である。曲がった時空では共通特異部として [局所Hadamard parametrix](../../../解析系/MICA/MICA12/index.md#def-mica12-local-parametrix) を用いる。適切な凸正規近傍で測地線に沿う展開を選び、[滑らかな余りへの微分と対角制限](../../../解析系/MICA/MICA14/index.md#prop-mica14-differential-restriction) を行う。特異係数には幾何学的な情報も現れ、平坦時空の $1/r^2$ をそのまま全時空へ持ち込めない。
+
+具体的には、同じ背景のHadamard状態の二点分布を $W_\omega$、共通の局所Hadamard特異部を $H$ として $F_\omega=W_\omega-H$ と置く。凸正規近傍の中で、点 $x$ から単位空間的ベクトル $e$ に沿う測地線 $\gamma(s)=\exp_x(se)$ を取り、$s=0$ で $\gamma(0)=x$ とする。$F_\omega$ は滑らかだから $u(s)=F_\omega(x,\gamma(s))$ は滑らかであり、連鎖律から
+
+$$
+u'(0)=e^a(\nabla^{(y)}_a F_\omega)(x,x).
+$$
+
+従ってTaylorの一次剰余評価を $u$ に適用すれば、空間的分離で
+
+$$
+\begin{aligned}
+W_\omega(x,\gamma(r))
+={}&H(x,\gamma(r))+F_\omega(x,x)\\
+&+r e^a(\nabla^{(y)}_aF_\omega)(x,x)+O(r^2).
+\end{aligned}
+$$
+
+$H$ は同じ幾何と同じ尺度を用いて選ぶ。ここで $F_\omega(x,x)$ は [点分離によるWick平方期待値](../../../解析系/MICA/MICA14/index.md#def-mica14-wick-square) である。別状態との差を取れば $H$ は厳密に消え、一次係数も滑らかな差の微分になる。この式は局所的な期待値の展開であり、近傍をつないだ大域的な時間順序処方の構成とは区別する。
 
 また局所場の基底を変えれば係数も変わる。例えば $\Phi'_2=\Phi_2+c1$ なら
 
