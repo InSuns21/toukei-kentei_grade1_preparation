@@ -9,8 +9,7 @@ learning_objectives:
   - Alexander双対性とJordan–Brouwer分離定理を用いて閉球像の内部を確定できる
   - 全次元の場合分けを行い連続単射の開写像性と逆写像の連続性を証明できる
   - 低次元への連続単射の不存在と開集合・連続性・単射性の仮定の役割を説明できる
-definitions:
-  - { id: ATOP40-DEF-01, name: 開写像 }
+definitions: []
 theorems:
   - { id: ATOP40-LEM-01, name: 閉球像と有界成分 }
   - { id: ATOP40-THM-01, name: Brouwerの領域不変性 }
