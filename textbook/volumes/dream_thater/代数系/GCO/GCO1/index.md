@@ -23,7 +23,9 @@ $$
 > が開であるとき、$M$ を離散連続 $G$ 加群とする。$G$ がGalois群の場合には離散連続Galois加群という。
 <!-- formal-statement-end -->
 
-作用が連続なら $g\mapsto gm$ の $m$ の逆像が開なので $G_m$ は開である。逆に $G_m$ が開なら、この軌道写像は各開剰余類 $gG_m$ 上で一定である。$M$ が離散なので $G\times M$ 上の作用写像は、各開集合 $gG_m\times\{m\}$ 上で一定となり連続である。
+作用が連続なら $g\mapsto gm$ による一点集合 $\{m\}$ の逆像が開なので、$G_m$ は開である。
+
+逆に $G_m$ が開なら、写像 $g\mapsto gm$ は各開剰余類 $gG_m$ 上で一定である。$M$ が離散なので、作用写像は各開集合 $gG_m\times\{m\}$ 上で一定となり連続である。
 
 <!-- definition-example-start: def-gco1-discrete-module -->
 **定義の確認。** $G=\langle s\mid s^2=1\rangle$ を有限離散群、$M=\mathbb Z$ とし $sm=-m$ とする。$s^2m=m$、$s(m+m')=sm+sm'$ なので自己同型による作用である。$m=0$ の固定群は $G$、$m\ne0$ では $\{1\}$ であり、ともに開である。従って係数が無限群でも離散連続加群になる。
@@ -246,7 +248,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-同次表示の $\delta\delta F$ は二つの点を削る和である。元の位置 $i<j$ を削る方法は二通りしかない。先に $i$ を削ると元の $j$ は位置 $j-1$ に移るので係数は $(-1)^{i+j-1}$。先に $j$ を削ると位置 $i$ は変わらず係数は $(-1)^{j+i}$ になる。結果の点列は同じで符号が逆である。全ての二点の組がこのように相殺し $\delta^2=0$。 [同次・非斉次表示の同型](#thm-gco1-homogeneous-isomorphism) によって $\Phi d^{n+1}d^n=\delta^2\Phi=0$ であり、$\Phi$ は単射なので $d^{n+1}d^n=0$ が全次数で成立する。
+同次表示の $\delta\delta F$ は二つの点を削る和である。元の位置 $i<j$ を削る方法は二通りしかない。
+
+先に $i$ を削ると元の $j$ は位置 $j-1$ に移るので、係数は $(-1)^{i+j-1}$ となる。先に $j$ を削ると位置 $i$ は変わらず、係数は $(-1)^{j+i}$ になる。
+
+結果の点列は同じで符号が逆である。全ての二点の組がこのように相殺し、$\delta^2=0$ を得る。
+
+[同次・非斉次表示の同型](#thm-gco1-homogeneous-isomorphism) によって
+
+$$
+\Phi d^{n+1}d^n=\delta^2\Phi=0
+$$
+
+となる。$\Phi$ は単射なので $d^{n+1}d^n=0$ が全次数で成立する。
 <!-- proof-end -->
 
 ## 4. コホモロジーと制限
@@ -273,7 +287,17 @@ $$
 > と定める。ただし $B^0=0$ とする。
 <!-- formal-statement-end -->
 
-[微分の二乗零](#thm-gco1-square-zero) により $B^n\subset Z^n$ だから商が定まる。$H^0(G,M)=M^G$ は全群元による固定部分群である。$d^1f=0$ は $f(gh)=f(g)+gf(h)$ と同値、$B^1$ は $g\mapsto gm-m$ の全体なので、[IWA18の1次の定義](../../IWA/IWA18/index.md#def-iwa18-h1) と一致する。$d^2z=0$ と $B^2=\{d^1f\}$ も [IWA18の2次の定義](../../IWA/IWA18/index.md#def-iwa18-h2) と一致する。
+[微分の二乗零](#thm-gco1-square-zero) により $B^n\subset Z^n$ だから商が定まる。$H^0(G,M)=M^G$ は全群元による固定部分群である。
+
+1 次の条件 $d^1f=0$ は
+
+$$
+f(gh)=f(g)+gf(h)
+$$
+
+と同値である。$B^1$ は $g\mapsto gm-m$ の全体なので、[IWA18の1次の定義](../../IWA/IWA18/index.md#def-iwa18-h1) と一致する。
+
+2 次の条件 $d^2z=0$ と $B^2=\{d^1f\}$ も [IWA18の2次の定義](../../IWA/IWA18/index.md#def-iwa18-h2) と一致する。
 
 <!-- definition-example-start: def-gco1-cohomology -->
 **定義の確認。** 符号反転作用の $C_2$ と $\mathbb Z$ では固定元は $m=-m$ を満たすので $H^0=0$。1次では $df(1,1)=f(1)$ なので余サイクルは $f(1)=0$。$df(s,s)=-f(s)+f(s)=0$ で、残る二組も零。任意の整数 $a=f(s)$ が許される。余境界は $f(s)=-2m$ だから偶数に限られ、$H^1\simeq\mathbb Z/2\mathbb Z$ となる。
@@ -306,7 +330,17 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$h_1,\ldots,h_{n+1}\in H$ なら積 $h_ih_{i+1}$ も $H$ に属する。$d^n$ の全項について、$f$ を先に制限しても各評価点・作用・符号は変わらない。従って $d\operatorname{res}=\operatorname{res}d$。次数0では制限前後の $C^0=M$ は同じで、式は $(hm-m)$ に一致する。[コホモロジーの関手性](../../../基礎論系/CATB/CATB7-01/index.md#thm-catb7-01-cohomology-functor) によって誘導写像は $[f]\mapsto[f|_{H^n}]$ となる。二度の制限は $L^n$ への一度の制限と余鎖上で等しいので商でも等しい。
+$h_1,\ldots,h_{n+1}\in H$ なら積 $h_ih_{i+1}$ も $H$ に属する。$d^n$ の全項について、$f$ を先に制限しても各評価点・作用・符号は変わらない。従って
+
+$$
+d\operatorname{res}=\operatorname{res}d
+$$
+
+が成立する。次数 0 では制限前後の $C^0=M$ は同じで、式は $hm-m$ に一致する。
+
+[コホモロジーの関手性](../../../基礎論系/CATB/CATB7-01/index.md#thm-catb7-01-cohomology-functor) によって誘導写像は $[f]\mapsto[f|_{H^n}]$ となる。
+
+二度の制限は $L^n$ への一度の制限と余鎖上で等しいので商でも等しい。
 <!-- proof-end -->
 
 $G=C_6=\langle s\rangle$、$H=\langle s^2\rangle$、$M=\mathbb Z/9\mathbb Z$ を自明作用とする。$H^1(G,M)$ は準同型であり $a=f(s)$ は $6a=0$ を満たす $0,3,6$ に限られる。逆にその値なら $f(s^i)=ia$ は法6で矛盾なく定まる。$H$ に制限した値は $f(s^2)=2a$。例えば $a=3$ は $6$ に移る。$H^1(H,M)$ の取り得る値も $3b=0$ を満たす $0,3,6$ である。
@@ -673,7 +707,19 @@ $$
 $G=C_2$、$H=\{1\}$、$M=\mathbb Z/8\mathbb Z$ を符号反転作用とする。$H^0$ 上で制限・余制限を両順序で計算し、指数倍公式と逆順の違いを示せ。
 
 <!-- solution-start -->
-**詳細解答。** A01の計算から $H^0(G,M)=\{0,4\}$。$H$ は自明なので $H^0(H,M)=M$。制限は固定元を $M$ に含める写像。[余制限の余鎖写像](#def-gco1-transfer) は $T=\{1,s\}$、$r_T=1$ なので次数0では $m\mapsto m+sm=m-m=0$。従って $\operatorname{cor}\operatorname{res}$ は零写像である。$H^0(G,M)$ の元は $2m=0$ を満たすので確かに [指数倍の公式](#thm-gco1-transfer-composition) の右辺と一致する。一方 $\operatorname{res}\operatorname{cor}$ も零だが、$m=1$ の指数倍は $2\ne0$。逆順には同じ公式を使えない。
+**詳細解答。** A01 の計算から $H^0(G,M)=\{0,4\}$。$H$ は自明なので $H^0(H,M)=M$ である。制限は固定元を $M$ に含める写像である。
+
+[余制限の余鎖写像](#def-gco1-transfer) は $T=\{1,s\}$、$r_T=1$ なので次数 0 では
+
+$$
+m\longmapsto m+sm=m-m=0
+$$
+
+となる。従って $\operatorname{cor}\operatorname{res}$ は零写像である。
+
+$H^0(G,M)$ の元は $2m=0$ を満たすので、[指数倍の公式](#thm-gco1-transfer-composition) の右辺と一致する。
+
+一方 $\operatorname{res}\operatorname{cor}$ も零だが、$m=1$ の指数倍は $2\ne0$。逆順には同じ公式を使えない。
 <!-- solution-end -->
 
 ### GCO1-B03 代表変更による余境界
@@ -724,7 +770,12 @@ $\{0\}$ は閉だが、$\mathbb Z_p$ は無限群であるから指数は無限�
 
 - Level: C
 
-$G=C_{12}=\langle s\rangle$、$H=\langle s^2\rangle$、$L=\langle s^4\rangle$ とし、$M=\mathbb Z/12\mathbb Z$ に自明に作用させる。$L$ の1次類 $c$ を $c(s^4)=4$ として定める。(1) 正しく定まることを確認せよ。(2) $L$ から $H$、次に $G$ への余制限の生成元での値を具体的に計算せよ。(3) $L$ から $G$ への直接の余制限と一致するか確認せよ。(4) $G$ 上の余サイクル $f(s)=3$ の制限と余制限の合成を計算せよ。
+$G=C_{12}=\langle s\rangle$、$H=\langle s^2\rangle$、$L=\langle s^4\rangle$ とし、$M=\mathbb Z/12\mathbb Z$ に自明に作用させる。$L$ の1次類 $c$ を $c(s^4)=4$ として定める。
+
+1. 正しく定まることを確認せよ。
+2. $L$ から $H$、次に $G$ への余制限の生成元での値を具体的に計算せよ。
+3. $L$ から $G$ への直接の余制限と一致するか確認せよ。
+4. $G$ 上の余サイクル $f(s)=3$ の制限と余制限の合成を計算せよ。
 
 <!-- solution-start -->
 **詳細解答。** (1) $L$ の生成元 $u=s^4$ の位数は3で、$3\cdot4=12=0$（法12）。$c(u^i)=4i$ は指数を3変えても同じ値であり、自明作用での積条件を満たす。有限群なので連続で余サイクル。余境界は零なので1次類を表す。
