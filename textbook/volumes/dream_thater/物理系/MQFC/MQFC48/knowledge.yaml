@@ -4,6 +4,12 @@ coverage: complete
 prerequisites: [MQFC12, MQFC14, MQFC15, MQFC30, MQFC31, MQFC34, MQFC42, MQFC46, MQFC47]
 forward_references: []
 concepts:
+  - id: mqfc.comparison-positive-state-recall
+    name: "量子論の正値状態"
+    kind: term
+    introduction: inline
+    introduction_aliases: [状態]
+    requires: [microlocal.mica11-positive-state]
   - id: mqfc.right-asymptotic-power-series
     name: "右側の漸近冪級数"
     kind: definition
