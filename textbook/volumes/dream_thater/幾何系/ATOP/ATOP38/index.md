@@ -43,7 +43,7 @@ $$
 任意の開近傍はある $N_\epsilon$ を含みます。実際、その閉補集合が空でなければコンパクトで赤道と交わらず、連続関数 $|z|$ の正の最小値を持ちます。この最小値より小さい $\epsilon$ を取ります。[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) から各 $H^1(N_\epsilon;R)$ は赤道の $H^1(S^1;R)=R$ に同型です。小さい帯への制限の前後で赤道への制限は同じなので、この同一視では制限写像は恒等です。従って $\check H^1(K;R)=R$ となります。
 <!-- definition-example-end -->
 
-この近傍による表示は、コンパクト集合に対するČechコホモロジーの標準的な表示です。一般の空間に対する開被覆とその神経を用いた構成との比較は本講の対象外とします。参考：A. Hatcher, [Algebraic Topology, §3.3](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html), Alexander双対性の直後の解説。
+この近傍による表示は、コンパクト集合の定数係数の [Čechコホモロジー](#def-atop38-neighborhood-cohomology) の標準的な表示です。一般の空間に対する開被覆とその神経を用いた構成との比較は本講の対象外とします。参考：A. Hatcher, [Algebraic Topology, §3.3](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html), Corollary 3.45 の直後の解説。
 
 ## 2. 特異コホモロジーとの比較
 
@@ -55,7 +55,7 @@ $$
 
 が定まります。どんな集合でも同型になると仮定することはできません。小さくなる近傍の中で $K$ に向かって連続的に写せることが、比較に必要です。
 
-局所可縮性とは、各点 $x\in K$ とその $K$ 内での任意の開近傍 $V$ に対し、さらに小さい開近傍 $W\subset V$ を選び、包含 $W\to V$ を $V$ 内で定値写像へホモトピー変形できる性質です。$W$ 自体が可縮であることまでは要求しません。例えば球面は座標球を選べるので局所可縮です。球面と同相な部分集合も、同相写像でこの性質を移せます。
+各点の小さい近傍が、少し大きい近傍の中で一点に縮められるという性質を考えます。小さい近傍自体が可縮であることまでは要求しません。
 
 <a id="def-atop38-local-contractibility"></a>
 
@@ -65,11 +65,13 @@ $$
 > 空間 $X$ が局所可縮であるとは、各 $x\in X$ と各開近傍 $V$ に対して、$x$ を含む開集合 $W\subset V$ が存在し、包含 $W\to V$ が定値写像とホモトピックであることをいう。
 <!-- formal-statement-end -->
 
+例えば球面は座標球を選べるので局所可縮です。球面と同相な部分集合も、同相写像でこの性質を移せます。
+
 <!-- definition-example-start: def-atop38-local-contractibility -->
 **定義の確認**：閉区間 $I=[0,1]$ の点 $x$ と相対開近傍 $V$ を取ります。ある $\epsilon>0$ で $W=I\cap(x-\epsilon,x+\epsilon)\subset V$ です。$h(y,t)=(1-t)y+tx$ は区間 $W$ の凸性から $W$ 内に留まります。$h(y,0)=y$、$h(y,1)=x$ であり連続なので、端点でも要求を満たします。
 <!-- definition-example-end -->
 
-ここで一つの外部定理を使います。Euclid空間の局所可縮なコンパクト部分集合には、それを含む開近傍からのレトラクションが存在します（近傍レトラクト定理、Hatcher, [Algebraic Topology, Appendix, Theorem A.7](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)）。レトラクションは $K$ の各点を固定する連続写像です。球面内の $K$ に適用すると、$\mathbb R^{n+1}$ の開近傍で得た写像を球面との共通部分へ制限できます。なお、近傍が滑らかな管状近傍であることや埋込みが局所平坦であることは必要ありません。
+次のレトラクションの存在を外部文献から引用します。Euclid空間の局所可縮なコンパクト部分集合には、それを含む開近傍からのレトラクションが存在します（近傍レトラクト定理、Hatcher, [Algebraic Topology, Appendix, Theorem A.7](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)）。レトラクションは $K$ の各点を固定する連続写像です。球面内の $K$ に適用すると、$\mathbb R^{n+1}$ の開近傍で得た写像を球面との共通部分へ制限できます。なお、近傍が滑らかな管状近傍であることや埋込みが局所平坦であることは必要ありません。
 
 <a id="thm-atop38-neighborhood-comparison"></a>
 
