@@ -1,0 +1,46 @@
+chapter: GCO3
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO1, ANF14]
+forward_references: []
+concepts:
+  - id: number-theory.gco3-norm
+    name: "有限群加群のノルムと余不変元"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module]
+  - id: number-theory.gco3-tate-low
+    name: "Tateコホモロジーの次数0と負1"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco3-norm, number-theory.gco1-cohomology]
+  - id: number-theory.gco3-periodic-complex
+    name: "巡回群の両側周期複体"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco3-tate-low]
+  - id: number-theory.gco3-periodicity
+    name: "巡回群のTateコホモロジーの周期性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco3-periodic-complex, number-theory.gco1-homogeneous]
+  - id: number-theory.gco3-six-term
+    name: "巡回群Tateコホモロジーの六項完全列"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco3-periodic-complex]
+  - id: number-theory.gco3-herbrand
+    name: "Herbrand商"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco3-periodicity]
+  - id: number-theory.gco3-herbrand-multiplicative
+    name: "Herbrand商の乗法性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco3-six-term, number-theory.gco3-herbrand]
+  - id: number-theory.gco3-finite-module
+    name: "有限加群のHerbrand商は1"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco3-herbrand, number-theory.gco3-periodicity]

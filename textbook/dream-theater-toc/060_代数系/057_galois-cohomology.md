@@ -3,3 +3,4 @@
 
 1. [GCO1 連続Galois加群・コチェイン複体・制限と余制限](textbook/volumes/dream_thater/代数系/GCO/GCO1/index.md)
 2. [GCO2 inflation–restrictionとHochschild–Serre低次列](textbook/volumes/dream_thater/代数系/GCO/GCO2/index.md)
+3. [GCO3 Tateコホモロジー・Herbrand商・局所例](textbook/volumes/dream_thater/代数系/GCO/GCO3/index.md)

@@ -1,0 +1,28 @@
+id: GCO3
+title: "Tateコホモロジー・Herbrand商・局所例"
+volume: foundations
+status: supplementary
+prerequisites: [GCO1, ANF14]
+official_scope: []
+learning_objectives:
+  - 有限群加群のノルムと余不変元を構成して次数0と負1のTate群を計算する
+  - 巡回群の周期複体と自由分解を用いて通常の正次数との一致を証明する
+  - 短完全列の接続写像を構成し六項完全列を証明する
+  - Herbrand商の乗法性と有限加群の商1を証明する
+  - 非分岐局所拡大の付値と単元のノルム障害を区別する
+definitions:
+  - { id: GCO3-DEF-01, name: "有限群加群のノルムと余不変元" }
+  - { id: GCO3-DEF-02, name: "Tateコホモロジーの次数0と負1" }
+  - { id: GCO3-DEF-03, name: "巡回群の両側周期複体" }
+  - { id: GCO3-DEF-04, name: "Herbrand商" }
+theorems:
+  - { id: GCO3-THM-01, name: "巡回群のTateコホモロジーの周期性" }
+  - { id: GCO3-THM-02, name: "巡回群Tateコホモロジーの六項完全列" }
+  - { id: GCO3-THM-03, name: "Herbrand商の乗法性" }
+  - { id: GCO3-PROP-04, name: "有限加群のHerbrand商は1" }
+canonical_examples: [C2の自明作用と符号作用, C3の法9係数, 短完全列の接続写像, 非分岐二次局所拡大のノルム障害]
+problem_patterns: [GCO3-A01, GCO3-A02, GCO3-A03, GCO3-A04, GCO3-B01, GCO3-B02, GCO3-B03, GCO3-B04, GCO3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 2 }
