@@ -36,7 +36,6 @@ HCP9–10の周期写像はDEF1-12/13を参照。HCP4は後半に依存しない
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
 | HCP1–12 | Voisin I/II：Hodge structures、cycle classes、Lefschetz、intermediate Jacobian、variation；混合Hodgeと整数反例は原典の該当定理 |
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 
 ## 完成判定と執筆時の検証
 

@@ -35,7 +35,6 @@ ATOPの早い章から先行可能。M3T11では[HTOP6](DREAM_THEATER_HIGHER_HOM
 
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 | M3T1–12 | Hatcher, Notes on Basic 3-Manifold Topology：prime decomposition、compression、surgery；Moiseとsphere/loop theoremは別途引用 |
 
 ## 完成判定と執筆時の検証

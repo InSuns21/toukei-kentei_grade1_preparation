@@ -31,7 +31,7 @@
 
 ## 2. 証明契約・依存
 
-精密式因子・局所条件の定義と具体算出、rank 0/1の階数一致・Sha有限性、二次捻りの非消滅の適用を閉じる。Modularity、Gross–Zagier、Kolyvagin、一般Tate algorithm・Néronモデル存在は引用。全p・高階数は完了条件外。
+精密式因子・局所条件の定義と具体算出、rank 0/1の階数一致・Sha有限性、二次捻りの非消滅の適用を閉じる。Modularity、Gross–Zagier、Kolyvagin、一般Tate algorithm・Néronモデル存在は引用。p部分の既知定理は仮定を個別に区別する。全p・高階数は完了条件外。
 
 GCOと早い実曲線・モデル講は並行可。BSD18/19はGCO双対・局所条件とBSD12–17を確認。
 
@@ -40,13 +40,10 @@ GCOと早い実曲線・モデル講は並行可。BSD18/19はGCO双対・局所
 | 分野 | 標準書・公開講義・一次資料 | 採用方針 |
 |---|---|---|
 | BSD | [Silverman, Advanced Topics in the Arithmetic of Elliptic Curves](https://link.springer.com/book/10.1007/978-1-4612-0851-8)、[Wiles, CMI problem description](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)、[Gross–Zagier seminar](https://math.bu.edu/people/svh/GrossZagier.html) | Néron・局所高さ・Heegner点・Euler系を分離。Gross–Zagier/Kolyvaginの厳密な定理を引用し帰結を証明 |
-| BSD | 楕円曲線の算術とBSD予想 | 20 | EC1–11、MF4–8、AFR必要箇所、ANF、IWA18、GCO |
-| BSD | 全ての精密式因子の定義・具体算出、局所条件、rank 0/1の階数一致・Sha有限性への論理、二次捻りの非消滅入力の適用 | Modularity、Gross–Zagier一般式、Kolyvagin Euler系定理、非消滅定理、一般Tate algorithm・Néronモデル存在の全証明は引用。p部分の既知定理の仮定を個別に区別 |
 
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
 | BSD2–8 / 12–19 | Silverman, Advanced Topics: local heights, arithmetic surfaces, Tate curve, complex multiplication；Gross–Zagier/Kolyvaginは一次定理と非消滅定理を別々に記録 |
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 
 ## 完成判定と執筆時の検証
 

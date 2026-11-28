@@ -32,7 +32,7 @@
 | TOP4D16 | 4次元topological surgeryと5次元topological h-cobordismの適用条件 | TOP4D13–15,CBO10,SURG11 | good群の4次元TOP手術・5次元TOP s-cobordismの入力を引用し適用条件を追う | smooth 5次元との比較 |
 | TOP4D17 | Freedmanの存在定理：unimodular form・KSの整合 | TOP4D2–3,16 | 単連結閉TOP多様体の形式実現とKS制約、偶形式/奇形式の分岐を正確に引用 | H,E₈の許容性 |
 | TOP4D18 | Freedmanの分類・一意性：単連結閉位相4多様体 | TOP4D17 | 向き付き単連結閉TOPの交叉形式とKSによる分類の仮定、存在と一意性を分ける | CP²とS²×S²の識別 |
-| TOP4D19 | ホモトピー4球面の交叉形式0・KS=0・S^4同相の導出 | TOP4D18,HTOP6 | ホモトピー4球面から単連結・H²=0・signature=0・KS=0を導き分類をS⁴へ適用 | 位相同相と微分同相の違い |
+| TOP4D19 | ホモトピー4球面の交叉形式0・KS=0・S^4同相の導出 | TOP4D18,HTOP6 | ホモトピー4球面から単連結・H²=0・signature=0を導き、偶形式に対するFreedmanのKS合同式からKS=0を得て分類をS⁴へ適用 | 位相同相と微分同相の違い |
 | TOP4D20 | E8多様体・滑らかさの障害・高次元の手術との比較 | TOP4D17–19 | E₈形式のsignatureとKS、Rokhlin/滑らかさ障害の仮定を照合 | E₈多様体と滑らかなK3の比較 |
 
 ## 3. 証明契約
@@ -46,8 +46,6 @@
 | 系列 | 文献 | 設計判断 |
 |---|---|---|
 | TOP4D | [Gompf–Stipsicz, 4-Manifolds and Kirby Calculus](https://doi.org/10.1090/gsm/020)、[Freedman–Quinn, Topology of 4-Manifolds](https://www.jstor.org/stable/j.ctt7ztz2d)、[Powellのdisk embedding講義資料](https://www.maths.gla.ac.uk/~mpowell/freedmannotes.html)、[Powell–Ray–Teichner, The 4-dimensional disc embedding theorem and dual spheres](https://doi.org/10.1007/s00029-025-01069-y) | finite towerと無限Casson handle、代数的／幾何的双対の区別。現代の証明修正も反映 |
-| TOP4D | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
-| TOP4D | 交叉形式の計算、Kirby movesの局所例、Whitney disk障害、Casson towerの有限段、disk embeddingの正確な仮定、Freedman分類からS^4の論理 | 無限Casson handleの全位相認識・disk embedding theorem・Freedman分類の原論文完全証明は外部入力として明示し、核心構成と依存関係を研究講読する。完全自力証明を達成したとは称さない。good groupを全群と混同しない |
 
 2025年のPowell–Ray–Teichnerの[公刊版](https://doi.org/10.1007/s00029-025-01069-y)を照合し、代数的双対から幾何的双対を得る結論とgood groupの役割を分ける。TOP4D16の5次元TOP s-cobordismもgood group条件付きの外部入力とする。
 

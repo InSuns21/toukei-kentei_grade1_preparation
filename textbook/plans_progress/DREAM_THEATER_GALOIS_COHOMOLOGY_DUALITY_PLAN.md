@@ -44,7 +44,6 @@ IWA18の既出連続H¹/H²・Kummer・Selmerを再定義せず、BSD9/10/17–1
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
 | GCO1–4 / 5–8 | Milne, Arithmetic Duality Theorems I: Galois cohomology, local/global duality；Cassels–TateはAbelian varietiesに関する該当節を固定 |
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 
 ## 完成判定と執筆時の検証
 
@@ -55,4 +54,4 @@ IWA18の既出連続H¹/H²・Kummer・Selmerを再定義せず、BSD9/10/17–1
 
 ## 状態管理
 
-初回実装GCO1がcompleted。次講・完了位置はmanifestから導出し、他系列の実装を待たない。
+初回実装により着手済。次講・完了位置はmanifestから導出し、他系列の実装を待たない。

@@ -42,8 +42,6 @@
 | 系列 | 文献 | 設計判断 |
 |---|---|---|
 | SURG | [Ranicki, Algebraic and Geometric Surgery](https://academic.oup.com/book/9774)、Wall, Surgery on Compact Manifolds; Kervaire–Milnor, Groups of Homotopy Spheres I | 幾何的手術、normal maps、L理論、構造集合を分離。5次元・Theta_nは個別責務 |
-| SURG | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
-| SURG | 手術trace、ホモトピー変更、単連結模型、Pontryagin–Thomの対応、構造集合と障害の適用、exotic sphereとAlexander trickの差 | 一般群環L理論・手術完全列の全証明、PL/O等の全理論、Kervaire–Milnorの全安定計算、n=5の深い原典入力を引用。n=5を未解説のままn>=6の証明に含めない |
 
 標準書の構成・公開講義の範囲を踏まえ、上表の担当を固定する。
 

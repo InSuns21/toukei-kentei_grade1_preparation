@@ -36,7 +36,6 @@ GCO1–4との境界を切り、BSDの階数0/1の全履修前提にしない。
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
 | ETO1–5 / 6–12 | Milne, [Lectures on Etale Cohomology](https://www.jmilne.org/math/CourseNotes/) のエタール射・層・基本性質、proper/smooth base change、双対・跡公式。曲線のWeil証明はAbelian Varietiesの偏極・Rosati/Frobeniusも照合 |
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 
 ## 完成判定と執筆時の検証
 

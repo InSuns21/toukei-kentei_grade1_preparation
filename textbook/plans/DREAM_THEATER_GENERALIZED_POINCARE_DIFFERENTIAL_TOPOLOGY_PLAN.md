@@ -48,12 +48,12 @@
 
 | 系列 | 内容 | 講数 | 主な入口 |
 |---|---|---:|---|
-| HTOP | 高次ホモトピー理論 | 14 | ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分 |
+| [HTOP](DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | 高次ホモトピー理論 | 14 | ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分 |
 | [MORS](DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md) | 微分トポロジー・Morse理論・ハンドル | 14 | GEO1–9、ATOP1–3,10–22,26（必要箇所）、VAR11–12（変分法の既習部分） |
 | [CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md) | コボルディズムとh/s-cobordism | 12 | MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所） |
-| SURG | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
-| TOP4D | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
-| DIFF4D | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
+| [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
+| [TOP4D](DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
+| [DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
 | | **合計** | **96** | ATOP/M3T等の既存計画を除く |
 
 暫定80講案から96講へ変更。高次ホモトピー+2、微分トポロジー/Morse+4、手術+2、TOP4D+4、DIFF4D+4。4次元のKirby計算・円板埋め込み、ゲージ理論の解析を一括の紹介講で済ませず、横断性・次元条件・n=5の独立責務を置いた。FOUR FRONTIERS172講と合算268新設講。既存RHP34を含め302、既存CATB7の5講をさらに含め307（先行PLANと同じ計数条件）。

@@ -36,7 +36,6 @@ AG3-13の局所長を再利用し、ATOPの積・双対の必要章を確認。H
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
 | CYC1–12 | Fulton, Intersection Theory：rational equivalence、divisors、vector bundles、normal cones、deformation、refined intersection、cycle map |
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 
 ## 完成判定と執筆時の検証
 

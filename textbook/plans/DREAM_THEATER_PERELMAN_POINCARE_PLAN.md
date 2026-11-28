@@ -55,7 +55,6 @@ W単調性、非崩壊、L長さ・reduced volume、κ解・標準近傍、手�
 
 | 担当 | 参照する箇所（実装時に版・節を固定） |
 |---|---|
-| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 | PCP1–16 / 17–23 / 24–30 | Morgan–Tian, [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) 第1–2部の幾何・非崩壊・極限、第3部の手術、第4部の位相と別ルートの比較；消滅の主証明はColding–Minicozzi 2005/2008；[Kleiner–Lott](https://math.berkeley.edu/~lott/ricciflow/perelman) は比較用 |
 
 ## 完成判定と執筆時の検証

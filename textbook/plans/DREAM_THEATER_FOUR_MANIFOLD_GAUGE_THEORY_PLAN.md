@@ -46,8 +46,6 @@
 | 系列 | 文献 | 設計判断 |
 |---|---|---|
 | DIFF4D | [Donaldson–Kronheimer, The Geometry of Four-Manifolds](https://academic.oup.com/book/52942)、[Morgan, The Seiberg–Witten Equations and Applications](https://press.princeton.edu/books/paperback/9780691025971/the-seiberg-witten-equations-and-applications-to-the-topology-of)、[Moore, Lectures on Seiberg-Witten Invariants](https://link.springer.com/book/10.1007/978-3-540-40952-6)、[Stipsicz mini-course](https://ttss.math.gatech.edu/stipsicz-mini-course/) | ASDとSWを別の解析系として扱う。SWの具体例で位相分類と微分分類の相違を学ぶ |
-| DIFF4D | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
-| DIFF4D | ASD/SW方程式、ゲージ変換・変形複体、指数公式の適用、SW Weitzenböckと評価、正スカラー曲率消滅、具体例の判定 | 指数定理、Uhlenbeck compactnessの全証明、ASD gluing、Donaldsonの対角化全証明、SW不変量の全解析的構成・adjunction一般は外部定理を明記。証明の機構を示し4次元滑らかな予想を解決済みにしない |
 
 標準書の構成・公開講義の範囲を踏まえ、上表の担当を固定する。
 
