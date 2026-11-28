@@ -1,0 +1,22 @@
+chapter: ATOP40
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP39, ATOP25]
+forward_references: []
+concepts:
+  - id: atop.embedded-ball-interior
+    name: 閉球像と有界成分
+    kind: lemma
+    introduction: formal
+    requires: [atop.topological-embedding, atop.jordan-brouwer-separation, atop.alexander-duality, atop.local-contractibility, atop.singular-h0-path-components]
+  - id: atop.invariance-of-domain
+    name: Brouwerの領域不変性
+    aliases: [領域不変性]
+    kind: theorem
+    introduction: formal
+    requires: [functional.open-map, atop.embedded-ball-interior]
+  - id: atop.no-lower-dimension-injection
+    name: 低次元への連続単射の不存在
+    kind: corollary
+    introduction: formal
+    requires: [atop.invariance-of-domain]

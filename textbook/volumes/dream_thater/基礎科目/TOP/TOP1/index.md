@@ -928,6 +928,19 @@ $$
 仮定により $A$ は開なので、$q^{-1}(q(A))$ は開です。従って $q(A)$ は商位相空間で開です。$\square$
 <!-- proof-end -->
 
+連続性では開集合の逆像を調べました。ここでは、開集合の像が開になる性質を考えます。
+
+<a id="def-top1-open-map"></a>
+<!-- formal-statement-start -->
+### 定義（開写像）
+
+位相空間 $X,Y$ の間の写像 $T:X\to Y$ が開写像であるとは、任意の開集合 $U\subset X$ に対して $T(U)$ が $Y$ で開集合になることをいう。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-top1-open-map -->
+**定義の確認**：任意の位相空間 $X$ 上の恒等写像 $\mathrm{id}_X:X\to X$ を考えます。任意の開集合 $U\subset X$ に対して $\mathrm{id}_X(U)=U$ です。これは終域 $X$ の開集合なので、恒等写像は開写像です。
+<!-- definition-example-end -->
+
 ### 8.2 商写像は開写像とは限らない
 
 ここは頻出の誤解です。商写像 $q$ について分かっているのは

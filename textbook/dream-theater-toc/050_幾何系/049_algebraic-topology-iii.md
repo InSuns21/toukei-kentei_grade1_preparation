@@ -13,3 +13,4 @@
 1. [ATOP37 境界付き多様体とPoincaré–Lefschetz双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP37/index.md)
 1. [ATOP38 Alexander双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP38/index.md)
 1. [ATOP39 Jordan曲線・Jordan–Brouwer分離定理](textbook/volumes/dream_thater/幾何系/ATOP/ATOP39/index.md)
+1. [ATOP40 Brouwerの領域不変性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP40/index.md)

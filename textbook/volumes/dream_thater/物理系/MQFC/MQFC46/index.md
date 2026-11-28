@@ -8,9 +8,21 @@
 
 ## 1. 測度の変化を記録する二階微分
 
-[前講のBV反場代数](../MQFC45/index.md#def-mqfc45-bv-algebra) を複素数上で取り、場 $q^i$ の偶奇を $e_i$、反場の偶奇を $1-e_i$ とする。斉次元 $F$ の偶奇を $f=|F|$ と書く。微分はすべて [BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の左微分と同じ規約で、作用素の積は右から作用させる。
+[前講のBV反場代数](../MQFC45/index.md#def-mqfc45-bv-algebra) を複素数上で取り、これを $\mathcal A$ と書く。場 $q^i$ の偶奇を $e_i$、反場の偶奇を $1-e_i$ とする。
 
-例えば偶変数 $x$ と奇反場 $x^*$ の積 $xx^*$ を両方の変数で微分すると1になる。この操作は一階の微分では見えない積の交差項を取り出す。場が奇の場合も同じ反括弧と整合するよう符号を付ける。
+斉次元 $F$ のghost数を $\operatorname{gh}(F)$、偶奇を $f=|F|$ と書く。偶奇はghost数を2で割った余りである。$i=1,\ldots,N$ は独立な生成元の組の番号であり、反場の星は複素共役ではない。
+
+微分は [BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の規約を用いる。生成元 $z$ について $\partial_z^L$ は他の生成元を固定する左微分であり、右微分との関係は
+
+$$
+\partial_z^RF=(-1)^{|z|(|F|+1)}\partial_z^LF
+$$
+
+である。作用素の積は右から作用させる。以下で右微分を明示しない偏微分は左微分とする。偶変数の微分は通常の多項式の偏微分と一致する。
+
+そこで共役組ごとの二階微分を足し合わせる作用素を導入する。
+
+例えば偶変数 $x$ と奇反場 $x^*$ の積 $xx^*$ を両方の変数で微分すると1になる。この操作は一階の微分では見えない積の交差項を取り出す。場が奇の場合も同じ反括弧と整合するよう符号を付ける。$\mathcal A[[\hbar]]$ は偶の形式変数 $\hbar$ の非負整数冪を並べた級数の代数で、各係数は $\mathcal A$ の多項式とする。級数の収束は要求しない。
 
 <a id="def-mqfc46-bv-laplacian"></a>
 
@@ -28,14 +40,35 @@ $$
 <!-- definition-example-start: def-mqfc46-bv-laplacian -->
 ### 直接例：偶の場と奇の場の違い
 
-**定義の確認**：場 $x,c$ のghost数をそれぞれ0,1とする。反場 $x^*,c^*$ のghost数はそれぞれ $-1,-2$。従って
+**定義の確認**：場 $x,c$ のghost数をそれぞれ0,1とする。[BV反場代数](../MQFC45/index.md#def-mqfc45-bv-algebra) の条件から反場 $x^*,c^*$ のghost数はそれぞれ $-1,-2$。共役組のghost数の和はどちらも $-1$ である。$x$ は偶、$c$ は奇なので定義の符号 $(-1)^{e_i}$ は順に $+1,-1$ となる。従って
 
 $$
 \Delta=\partial_x^L\partial_{x^*}^L
 -\partial_c^L\partial_{c^*}^L.
 $$
 
-$F=x^*xc$ なら最初の反場微分は $xc$、続いて $x$ 微分は $c$、第二組の寄与は零である。よって $\Delta F=c$。$F$ はghost数0、像は1である。一方、$c^*c$ では $\partial_{c^*}^L(c^*c)=c$、続いて $c$ 微分は1なので $\Delta(c^*c)=-1$。こちらでもghost数は $-1$ から0へ上がる。
+$F=x^*xc$ なら最初の反場微分は $xc$、続いて $x$ 微分は $c$、第二組の寄与は零である。従って
+
+$$
+\Delta F=c.
+$$
+
+$F$ はghost数0、像は1である。一方、$G=c^*c$ では第一組の寄与が零であり、第二組は
+
+$$
+\partial_{c^*}^LG=c,\qquad
+\Delta G=-\partial_c^L c=-1.
+$$
+
+こちらでもghost数は $-1$ から0へ上がる。各組には奇微分が一つ含まれるため偶奇も反転する。
+
+左微分は複素数上線形なので、その合成と和である $\Delta$ も線形である。例えば
+
+$$
+\Delta(F+\hbar G)=c-\hbar
+$$
+
+となり、形式変数は微分せず係数ごとに計算することも確認できる。
 <!-- definition-example-end -->
 
 この作用素は積を一階の導分として微分するのではない。積を微分して生じる余分な項が、古典論で既に使った反括弧と一致する。
@@ -62,15 +95,27 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$q=q^i,\ p=q_i^*,\ e=e_i$ と略し、$\Delta_i=(-1)^e\partial_q^L\partial_p^L$ と置く。$\operatorname{gh}(q)+\operatorname{gh}(p)=-1$ より二階微分のghost数は1である。各組の二階微分の平方は零である。実際、奇の偏微分は同じ奇生成元を二回除去するので平方が零、偶の偏微分とは交換する。異なる組の二階微分を交換すると、それぞれ一つずつ含まれる奇微分同士だけが負号を作る。従って $\Delta^2$ では同じ組の平方も異なる組の交差項も消える。
+$q=q^i,\ p=q_i^*,\ e=e_i$ と略し、$\Delta_i=(-1)^e\partial_q^L\partial_p^L$ と置く。$\operatorname{gh}(q)+\operatorname{gh}(p)=-1$ より二階微分のghost数は1である。各組の二階微分の平方は零である。[左微分の順序を交換する計算](../MQFC45/index.md#prop-mqfc45-gauge-shift) により、生成元 $u,v$ の左微分は
 
-左微分の積則により、まず
+$$
+\partial_u^L\partial_v^L
+=(-1)^{|u||v|}\partial_v^L\partial_u^L.
+$$
+
+各組では奇微分が一つ、偶微分が一つなので順序を交換でき、奇微分の平方は零になる。異なる組を交換する場合は奇微分同士だけが負号を作り、$\Delta_i\Delta_j=-\Delta_j\Delta_i$ となる。従って
+
+$$
+\Delta^2=\sum_i\Delta_i^2+
+\sum_{i<j}(\Delta_i\Delta_j+\Delta_j\Delta_i)=0.
+$$
+
+以下では $F_q=\partial_q^LF$、$F_p=\partial_p^LF$ と書き、$G$ についても同じ略記を使う。添字は成分番号ではなく微分する生成元を表す。[BV反括弧の定義における左微分の積則](../MQFC45/index.md#def-mqfc45-antibracket) により、まず
 
 $$
 \partial_p^L(FG)=F_pG+(-1)^{(e+1)f}FG_p
 $$
 
-となる（添字は左微分）。さらに $(-1)^e\partial_q^L$ を作用させると
+となる。さらに $(-1)^e\partial_q^L$ を作用させると
 
 $$
 \begin{aligned}
@@ -112,7 +157,7 @@ $$
 
 [古典マスター方程式](../MQFC45/index.md#def-mqfc45-master-equation) を満たす作用 $S$ を取り、古典微分を $s=(S,\cdot)$ とする。古典論では [マスター方程式とBV冪零性](../MQFC45/index.md#thm-mqfc45-master-nilpotency) によって $s^2=0$ だった。
 
-量子論では $\hbar$ を形式変数として、作用に高次の補正を加える。ここで形式級数は係数ごとの代数計算を表し、収束は仮定しない。実時間の指数 $e^{iW/\hbar}$ に対応する符号を使う。
+量子論では $\hbar$ を形式変数として、作用に高次の補正を加える。ここで形式級数は係数ごとの代数計算を表し、収束は仮定しない。補正を含めた形式作用を $W$ と書く。ここから添字のない $i$ は虚数単位を表し、実時間の指数 $e^{iW/\hbar}$ に対応する符号を使う。量子マスター方程式とは、古典の反括弧の条件に測度の変化を表す $\Delta$ の項を加え、その差が零となることを要求する条件である。その差を破れと呼び、古典微分にも同じ量子補正を加えて、作用に対する条件と多項式への作用を一緒に調べる。
 
 <a id="def-mqfc46-qme"></a>
 
@@ -137,7 +182,26 @@ $$
 <!-- definition-example-start: def-mqfc46-qme -->
 ### 直接例：シフトと量子補正
 
-**定義の確認**：場 $x,c$ を上と同じ次数で取り、$S=x^*c$ とする。$S$ は偶でghost数0、$(S,S)=0$ は各共役組の片方の微分が零であることから従う。$\Delta S=0$ なので $W=S$ なら $A(W)=0$。さらに $D_Wx=c,\ D_Wc=0$。$W=S+\hbar x^2$ に変えると $\Delta W=0$ だが $(S,x^2)=2xc$、$(x^2,x^2)=0$ より $A(W)=2\hbar xc$ となる。補正を入れただけでは方程式は保たれない。
+**定義の確認**：場 $x,c$ を上と同じ次数で取り、$S=x^*c$ とする。$S$ は偶でghost数0。$x$ の微分と $c^*$ の微分が零なので、各共役組の反括弧の二項はともに零となり、$(S,S)=0$ を得る。$\Delta S=0$ なので $W=S$ なら $A(W)=0$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の定義と $\Delta x=\Delta c=0$ から
+
+$$
+D_Wx=-\partial_{x^*}^RS=c,\qquad
+D_Wc=-\partial_{c^*}^RS=0.
+$$
+
+$W=S+\hbar x^2$ に変えても補正の係数 $x^2$ はghost数0の偶多項式なので、形式作用の条件を満たす。しかし $\Delta W=0$ であり、
+
+$$
+(S,x^2)=-(-c)2x=2xc,\qquad (x^2,x^2)=0.
+$$
+
+偶元同士の括弧は対称なので、[BV反括弧の交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) により
+
+$$
+A(W)=\frac12(2\hbar(S,x^2))=2\hbar xc.
+$$
+
+$x,c$ は独立な生成元なので $xc\ne0$。補正を入れただけでは方程式は保たれない。
 <!-- definition-example-end -->
 
 なぜこの式をWard恒等式と結び付けるのか。指数を形式的に扱うため、一時的に独立な偶の変数 $t$ を導入する。[有限BVラプラシアンの恒等式](#thm-mqfc46-delta-identities) を繰り返すと、偶元 $W$ に対し
@@ -147,7 +211,18 @@ $$
 +\frac{n(n-1)}2 W^{n-2}(W,W)
 $$
 
-を得る。帰納の一段では $\Delta(W^nW)$ の交差項が $(W^n,W)=nW^{n-1}(W,W)$ となり、係数が $n(n-1)/2+n=n(n+1)/2$ に変わる。$n=0,1$ では第二項を零とする。$t$ の形式級数として足すと
+を得る。帰納の一段を確認する。$W$ が偶なので、[BV反括弧の交換則と積則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) から $(W^n,W)=(W,W^n)=nW^{n-1}(W,W)$ となる。積の恒等式へ帰納の仮定を入れると
+
+$$
+\begin{aligned}
+\Delta(W^{n+1})
+&=\Delta(W^n)W+W^n\Delta W+(W^n,W)\\
+&=(n+1)W^n\Delta W\\
+&\quad+\left(\frac{n(n-1)}2+n\right)W^{n-1}(W,W).
+\end{aligned}
+$$
+
+係数は $n(n+1)/2$ となり、$n+1$ の式が得られる。$n=0,1$ では第二項を零とする。$t$ の形式級数として足すと
 
 $$
 \Delta(e^{tW})=e^{tW}(t\Delta W+t^2(W,W)/2).
@@ -160,9 +235,19 @@ $$
 \left(\Delta F+t(W,F)+(t\Delta W+t^2(W,W)/2)F\right).
 $$
 
-括弧内だけに $t=i/\hbar$ を代入し、$\hbar$ の負の有限冪を許した形式Laurent級数として計算する。量子マスター方程式が成立すれば最後の項は零で、残りは $(i/\hbar)D_W F$ となる。指数自体を $\mathcal A[[\hbar]]$ の元と主張するのではなく、指数を除いた係数恒等式として理解する。
+括弧内だけに $t=i/\hbar$ を代入する。負の冪が有限個だけ現れる形式Laurent級数として、次の係数恒等式を得る。
 
-積分でこの関係を用いるには、指数を扱える別の設定と全微分の積分が消える境界条件が必要である。その条件があれば、左辺の積分が零となり挿入 $D_WF$ の期待値が零になる。これが量子Ward恒等式の有限模型での動機である。本講の代数計算には積分の存在を仮定しない。
+$$
+\begin{aligned}
+t\Delta W+\tfrac{t^2}2(W,W)
+&=-\hbar^{-2}A(W),\\
+\Delta F+t(W,F)&=(i/\hbar)D_W F.
+\end{aligned}
+$$
+
+量子マスター方程式が成立すれば第一式は零になる。指数自体を $\mathcal A[[\hbar]]$ の元と主張するのではなく、指数を除いた係数恒等式として理解する。
+
+積分でこの関係を用いるには、指数を扱える別の設定と全微分の積分が消える境界条件が必要である。その条件があり、挿入を含む積分が存在すれば、左辺の積分が零となる。さらに挿入なしの指数の積分値が有限かつ非零で、それを分母として正規化できる場合には挿入 $D_WF$ の期待値が零になる。これが量子Ward恒等式の有限模型での動機である。本講の代数計算には積分の存在を仮定しない。
 
 <a id="thm-mqfc46-consistency"></a>
 
@@ -207,7 +292,7 @@ D_W^2 F={}&(W,(W,F))\\
 \end{aligned}
 $$
 
-次に同じ反括弧の恒等式へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
+次に [BV反括弧のJacobi恒等式と交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
 
 また、$\Delta(W,W)=(\Delta W,W)-(W,\Delta W)$ であり、交換則より $(\Delta W,W)=-(W,\Delta W)$。ゆえに
 
@@ -230,7 +315,7 @@ $$
 
 ## 3. 最初の破れを反項で消せる条件
 
-量子補正を低次から決め、初めて残った破れを $A_n$ と書く。この係数は任意に選べるわけではない。直前の整合条件が、古典微分に関する閉性を要求する。
+量子補正を低次から決め、初めて残った破れの $\hbar^n$ の係数を $A_n$ と書く。この係数は任意に選べるわけではない。直前の整合条件が、古典微分に関する閉性を要求する。
 
 <a id="thm-mqfc46-obstruction"></a>
 
@@ -258,13 +343,22 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[有限模型の量子整合条件](#thm-mqfc46-consistency) から $0=D_W A(W)$。$W=S+O(\hbar)$ を入れると
+[有限模型の量子整合条件](#thm-mqfc46-consistency) から $0=D_W A(W)$。$W=S+O(\hbar)$ を入れると、反括弧と $\Delta$ の係数比較は
+
+$$
+\begin{aligned}
+(W,A(W))&=\hbar^n(S,A_n)+O(\hbar^{n+1}),\\
+-i\hbar\Delta A(W)&=-i\hbar^{n+1}\Delta A_n+O(\hbar^{n+2})
+\end{aligned}
+$$
+
+となるので
 
 $$
 0=\hbar^n(S,A_n)+O(\hbar^{n+1}).
 $$
 
-形式級数の係数比較で $sA_n=0$。次に $W,B$ がともに偶であるため $(W,B)=(B,W)$。直接展開すると
+形式級数の係数比較で $sA_n=0$。次に $W,B$ がともに偶であるため [BV反括弧の交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) から $(W,B)=(B,W)$。直接展開すると
 
 $$
 \begin{aligned}
@@ -283,7 +377,9 @@ H^1(s)=\ker(s:\mathcal A^1\to\mathcal A^2)/
 s(\mathcal A^0)
 $$
 
-で $[A_n]$ を考えられる。次数 $n$ の破れ $A_n$ はghost数1であり、$sA_n=0$ なのでこの商の元を与える。同次数の反項を変えると $sB$ だけ変化するため、類が零かどうかはその選択によらない。ただし、許される反項の空間を狭く指定した場合には、その空間内に原始元が必要になる。一次の破れを消しても二次以降の破れが自動で消えるとは限らない。
+で $[A_n]$ を考えられる。ここで $\mathcal A^k$ はghost数 $k$ の斉次部分空間、$[A_n]$ は $s$ の像を法とした同値類である。
+
+次数 $n$ の破れ $A_n$ はghost数1であり、$sA_n=0$ なのでこの商の元を与える。同次数の反項を変えると $sB$ だけ変化するため、類が零かどうかはその選択によらない。ただし、許される反項の空間を狭く指定した場合には、その空間内に原始元が必要になる。一次の破れを消しても二次以降の破れが自動で消えるとは限らない。
 
 例えば $W=S+\hbar W_1+\hbar^2W_2+O(\hbar^3)$ とすれば、各次数の係数は
 
@@ -307,9 +403,16 @@ $$
 S=x^*c+y^*yc.
 $$
 
-各項はghost数0の偶元である。$(S,S)$ の $x$ 組は $\partial_x S=0$、$c$ 組は $\partial_{c^*}S=0$ によって消える。$y$ 組の二つの微分の積は $c^2=0$ によって零。従って古典マスター方程式が成立する。
+各項はghost数0の偶元である。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) で $(S,S)$ の $x$ 組は $\partial_x S=0$、$c$ 組は $\partial_{c^*}S=0$ によって消える。$y$ 組の二つの微分の積は $c^2=0$ によって零。従って古典マスター方程式が成立する。
 
-左反場微分から $\partial_{x^*}^L S=c,\ \partial_{y^*}^L S=yc$。右反場微分はそれぞれ負号が付くので、反括弧によって $sx=c,\ sy=yc$ を得る。さらに
+左反場微分から $\partial_{x^*}^L S=c,\ \partial_{y^*}^L S=yc$。右反場微分は $|S|=0$ かつ $|x^*|=|y^*|=1$ なのでそれぞれ負号が付く。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の第二項から
+
+$$
+sx=-\partial_{x^*}^R S=c,\qquad
+sy=-\partial_{y^*}^R S=yc
+$$
+
+を得る。さらに
 
 $$
 \Delta S=\partial_x c+\partial_y(yc)=c.
@@ -327,17 +430,30 @@ $$
 sy=yc,\quad sc=0,\quad sy^*=y^*c,\quad sc^*=y^*y.
 $$
 
-実際、$sy^*=\partial_y^R S=y^*c$、$sc^*=\partial_c^R S=y^*y$ である。$s$ は奇の導分なので、任意の多項式の像は $y,y^*$ が生成するイデアル $I$ に属する。各単項式の積を微分した項には上の生成元の像が一つ含まれるからである。
+実際、$y$ は偶なので $sy^*=\partial_y^R S=\partial_y^LS=y^*c$。$c$ は奇であり、左微分が奇の $y^*$ を越えると負号が付く。従って
+
+$$
+\partial_c^LS=-y^*y,\qquad
+sc^*=\partial_c^RS=-\partial_c^LS=y^*y.
+$$
+
+[マスター方程式とBV冪零性](../MQFC45/index.md#thm-mqfc45-master-nilpotency) により $s$ は奇の導分なので、任意の多項式の像は $y,y^*$ が生成するイデアル $I$ に属する。各単項式の積を微分した項には上の生成元の像が一つ含まれるからである。
 
 代入 $y=y^*=c^*=0$ は $I$ の全元を零へ送るが、$c$ は非零の奇生成元として残す。従って $c$ は $s$ の像に属さない。$sc=0$ なので $[c]\ne0$。この代数の範囲では $sW_1=ic$ を満たす多項式はなく、量子マスター方程式の一次補正が存在しない。
 
-この反例で重要なのは許される関数の範囲である。例えば正の実数 $y$ 上で対数を許す別の模型なら、$s\log y=c$ となる。多項式の範囲における障害を、任意の関数の範囲の障害と取り違えてはいけない。
+この反例で重要なのは許される関数の範囲である。例えば正の実数 $y$ 上の滑らかな関数に $s$ を連鎖律で延長する別の模型なら、
+
+$$
+s\log y=\frac{d\log y}{dy}\,sy=\frac1y\,yc=c
+$$
+
+となる。ここでは $y>0$ のため対数と $1/y$ が定義される。多項式の範囲における障害を、任意の関数の範囲の障害と取り違えてはいけない。
 
 ## 5. 時空上の量子場との接続
 
 [Epstein–Glaser帰納構成の対角延長](../MQFC40/index.md#thm-mqfc40-diagonal-extension) では、全点が一致する部分で時間順序積の延長を選ぶ。さらに [処方変更の低次展開](../MQFC42/index.md#thm-mqfc42-low-order-change) によって、二次の局所変更は後の次数にも伝わることを学んだ。対称性を保つ処方を選ぶには、この局所変更の自由度を使う。
 
-時空上では、まず[局所多項式上のBRST冪零性](../MQFC44/index.md#thm-mqfc44-jet-nilpotency) で得たような古典微分 $s$ と許される局所汎関数の空間を固定する。局所的な破れを積分密度で表すと、密度の全発散を加えてもコンパクト支持の下で積分値は変わらない。したがって密度による表現では $s$ の像だけでなく全発散による同値性も考える必要がある。具体的に、ghost数1の密度 $a$ を反項密度 $b$ と電流 $j^\mu$ を使って
+時空上では、まず[局所多項式上のBRST冪零性](../MQFC44/index.md#thm-mqfc44-jet-nilpotency) で得たような古典微分 $s$ と許される局所汎関数の空間を固定する。局所的な破れを積分密度で表すと、密度の全発散を加えてもコンパクト支持の下で積分値は変わらない。したがって密度による表現では $s$ の像だけでなく全発散による同値性も考える必要がある。具体的に、ghost数1の密度 $a$ をghost数0の反項密度 $b$ とghost数1の電流 $j^\mu$ を使って（$\mu$ は時空座標の番号で、同じ添字の和を取る。$\partial_\mu$ は時空座標による偏微分で、生成元の左微分とは異なる）
 
 $$
 a=sb+\partial_\mu j^\mu
@@ -349,7 +465,20 @@ $$
 
 既習の二種類の異常を比べよう。[Euclid軸性Ward恒等式とABJ異常](../../QFT/QFT39/index.md#thm-qft39-axial-ward-anomaly) は、古典的な質量零の大域軸性対称性が測度の正則化によって破れる具体的計算である。ベクトル型ゲージ対称性が維持されていても軸性電流の発散は残り得る。
 
-一方、[一ループ局所異常の群論係数](../../QFT/QFT40/index.md#prop-qft40-triangle-factor) はゲージ対称性に関する検査である。一つの $U(1)$ の場合、左巻き場の電荷 $q_f$ について対称三次跡は $2\sum_f q_f^3$。例えば電荷 $1,1,-2$ では一次和が零でも三次和は $1+1-8=-6$ である。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
+一方、[一ループ局所異常の群論係数](../../QFT/QFT40/index.md#prop-qft40-triangle-factor) はゲージ対称性に関する検査である。一つの $U(1)$ の場合、[左巻き場による数え方](../../QFT/QFT40/index.md#def-qft40-left-handed-list) に従い、$f$ 番目の一成分の左巻き場の電荷を $q_f$ とする。[三角異常の対称三次跡](../../QFT/QFT40/index.md#def-qft40-cubic-anomaly-tensor) で用いる $\{X,Y\}=XY+YX$ は反交換子、$\operatorname{tr}$ は跡である。生成子が一成分の数 $q_f$ なら
+
+$$
+\operatorname{tr}(q_f\{q_f,q_f\})=2q_f^3.
+$$
+
+独立な場の寄与を足せば対称三次跡は $2\sum_f q_f^3$ となる。例えば電荷 $1,1,-2$ では一次和が零でも、三次和と対称三次跡の和はそれぞれ
+
+$$
+\sum_f q_f^3=1+1-8=-6,\qquad
+2\sum_f q_f^3=-12
+$$
+
+となる。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
 
 これらの場の計算と有限模型で共通する考え方は、古典対称性の確認、量子論での破れの計算、整合性と許容反項による除去の判定を分けることである。三角係数が消えることだけから全次数の異常消去や大域的な整合性を結論することはできない。
 
@@ -374,7 +503,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$FG=x^*x^3$ で $\partial_{x^*}^L(FG)=x^3$、従って $\Delta(FG)=3x^2$。一方 $\Delta F=0,\ \Delta G=\partial_x^L x=1$。反括弧の第一項は $2x\cdot x=2x^2$、第二項は反場微分が零である。$F$ は偶なので [有限BVラプラシアンの恒等式](#thm-mqfc46-delta-identities) の右辺は $0+x^2+2x^2=3x^2$ と一致する。
+$FG=x^*x^3$ で $\partial_{x^*}^L(FG)=x^3$、従って $\Delta(FG)=3x^2$。一方 $\Delta F=0,\ \Delta G=\partial_x^L x=1$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の第一項は $2x\cdot x=2x^2$、第二項は反場微分が零である。$F$ は偶なので [有限BVラプラシアンの恒等式](#thm-mqfc46-delta-identities) の右辺は $0+x^2+2x^2=3x^2$ と一致する。
 <!-- solution-end -->
 
 ### 演習 MQFC46-A3：一次係数
@@ -385,7 +514,7 @@ $S=x^*c,\ W=S+\hbar\lambda x$（$\lambda\in\mathbb C$）とする。$A(W)$ を�
 <!-- solution-start -->
 **詳細解答**
 
-$S$ は古典マスター方程式を満たし $\Delta S=0$。$\lambda x$ も反場を含まないので $\Delta(\lambda x)=0,\ (\lambda x,\lambda x)=0$。右反場微分は $\partial_{x^*}^R S=-c$ だから $(S,\lambda x)=\lambda c$。[有限模型の量子マスター方程式](#def-mqfc46-qme) に代入すると
+第2節の直接例で確認したように、$S$ は [古典マスター方程式](../MQFC45/index.md#def-mqfc45-master-equation) を満たし $\Delta S=0$。$\lambda x$ も反場を含まないので $\Delta(\lambda x)=0,\ (\lambda x,\lambda x)=0$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の右反場微分は $\partial_{x^*}^R S=-c$ だから $(S,\lambda x)=\lambda c$。[有限模型の量子マスター方程式](#def-mqfc46-qme) に代入すると
 
 $$
 A(W)=\hbar\lambda c.
@@ -402,7 +531,7 @@ $S=x^*c,\ W=S+\hbar x^3$ とする。$A_1$ と $sA_1$ を計算し、反項を�
 <!-- solution-start -->
 **詳細解答**
 
-$\Delta S=\Delta x^3=0$。$sx=c$ なので $(S,x^3)=3x^2c$、従って $A_1=3x^2c$。奇の積則と $sc=0$ により
+$\Delta S=\Delta x^3=0$。$sx=c$ なので $(S,x^3)=3x^2c$、従って $A_1=3x^2c$。[BV微分の奇の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) と $sc=0$ により
 
 $$
 sA_1=6xc^2+3x^2sc=0.
@@ -419,7 +548,7 @@ $W=x^*c+\hbar x^2$ として $D_W^2x^*$ を直接計算し、$(A(W),x^*)$ と比
 <!-- solution-start -->
 **詳細解答**
 
-$\Delta x^*=0$、$(W,x^*)=\partial_x^R W=2\hbar x$ だから $D_Wx^*=2\hbar x$。$\Delta x=0$、$(W,x)=c$ なので
+$\Delta x^*=0$、[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) から $(W,x^*)=\partial_x^R W=2\hbar x$ だから $D_Wx^*=2\hbar x$。$\Delta x=0$、$(W,x)=c$ なので
 
 $$
 D_W^2x^*=2\hbar c.
@@ -431,12 +560,12 @@ $$
 ### 演習 MQFC46-B2：二次に現れる新しい条件
 - Level: B
 
-形式作用 $W=S+\hbar U+\hbar^2 V$ に対して $A(W)$ の三次係数まで展開せよ。$sU=i\Delta S$ を満たすとき、二次の条件が一次の条件と異なる理由を説明せよ。
+古典マスター方程式を満たす $S$ とghost数0の偶多項式 $U,V$ を取り、形式作用 $W=S+\hbar U+\hbar^2 V$ に対して $A(W)$ の三次係数まで展開せよ。$sU=i\Delta S$ を満たすとき、二次の条件が一次の条件と異なる理由を説明せよ。
 
 <!-- solution-start -->
 **詳細解答**
 
-各元が偶なので反括弧は互いに対称である。$(S,S)=0$ を使うと
+各元が偶なので [BV反括弧の交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) により反括弧は互いに対称である。$(S,S)=0$ を使うと
 
 $$
 \begin{aligned}
@@ -445,7 +574,13 @@ $$
 \end{aligned}
 $$
 
-また $-i\hbar\Delta W=-i\hbar\Delta S-i\hbar^2\Delta U-i\hbar^3\Delta V$。従って係数は
+また
+
+$$
+-i\hbar\Delta W=-i\hbar\Delta S-i\hbar^2\Delta U-i\hbar^3\Delta V.
+$$
+
+従って係数は
 
 $$
 \begin{aligned}
@@ -455,7 +590,7 @@ A_3&=(U,V)-i\Delta V.
 \end{aligned}
 $$
 
-一次の条件は $A_1=0$ を与えるだけである。二次で必要なのは $sV=i\Delta U-(U,U)/2$。右辺は [最初の異常と反項の障害](#thm-mqfc46-obstruction) により閉じているが、像に属するかは別に判定する必要がある。
+一次の条件は $A_1=0$ を与えるだけである。二次で必要なのは $sV=i\Delta U-(U,U)/2$。$V=0$ とした作用の一次の破れは零で、二次係数は $(U,U)/2-i\Delta U$ である。[最初の異常と反項の障害](#thm-mqfc46-obstruction) を $n=2$ で適用すると、この係数は $s$ で閉じている。その負号を取った右辺も閉じているが、像に属するかは別に判定する必要がある。
 <!-- solution-end -->
 
 ### 演習 MQFC46-B3：多項式の障害
@@ -466,13 +601,13 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$\partial_{y^*}^L S=2yc$ なので $\Delta S=2c$。他方、古典微分は第4節の模型の二倍であり
+$\partial_{y^*}^L S=2yc$ なので $\Delta S=2c$。第4節の作用の二倍なので反括弧の双線形性により古典マスター方程式も保たれる。他方、古典微分は第4節の模型の二倍であり
 
 $$
 sy=2yc,\quad sy^*=2y^*c,\quad sc^*=2y^*y,\quad sc=0.
 $$
 
-どの生成元の像もイデアル $(y,y^*)$ に入る。積則を各単項式に適用しても各項がこのイデアルに入るため $sU$ も入る。$y=y^*=c^*=0$ の代入では左辺 $sU$ は零、右辺 $2ic$ は非零。従ってそのような $U$ はない。$s(2c)=0$ なので整合条件を満たしていても除去できない。
+どの生成元の像もイデアル $(y,y^*)$ に入る。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) を各単項式に適用しても各項がこのイデアルに入るため $sU$ も入る。$y=y^*=c^*=0$ の代入では左辺 $sU$ は零、右辺 $2ic$ は非零。従ってそのような $U$ はない。$s(2c)=0$ なので整合条件を満たしていても除去できない。
 <!-- solution-end -->
 
 ### 演習 MQFC46-B4：三次係数と一次係数を区別する
@@ -495,12 +630,12 @@ $$
 ### 演習 MQFC46-C1：反項を選んで量子作用を構成する
 - Level: C
 
-場 $x,y,c$ と作用 $S=x^*c+\alpha y^*yc$（$\alpha\in\mathbb C$）を取る。古典マスター方程式、一次の破れ、全次数で量子マスター方程式を満たす補正を確認せよ。$x,x^*$ を最初から除いた模型では $\alpha\ne0$ のとき一次補正がないことも示せ。
+第4節と同じghost数の場 $x,y,c$ と作用 $S=x^*c+\alpha y^*yc$（$\alpha\in\mathbb C$）を取る。古典マスター方程式、一次の破れ、全次数で量子マスター方程式を満たす補正を確認せよ。$x,x^*$ を最初から除いた模型では $\alpha\ne0$ のとき一次補正がないことも示せ。
 
 <!-- solution-start -->
 **詳細解答**
 
-$S$ はghost数0で偶。$x$ 組では $\partial_x S=0$、$c$ 組では $\partial_{c^*}S=0$。$y$ 組では $\partial_y^RS=\alpha y^*c$、$\partial_{y^*}^LS=\alpha yc$、右反場微分は $-\alpha yc$ である。従って
+$S$ はghost数0で偶。$x$ 組では $\partial_x S=0$、$c$ 組では $\partial_{c^*}S=0$。$y$ 組では $\partial_y^RS=\alpha y^*c$、$\partial_{y^*}^LS=\alpha yc$ である。$y^*$ は奇、$S$ は偶なので右反場微分は $-\alpha yc$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) に代入すると
 
 $$
 (S,S)=\alpha^2 y^*yc^2+\alpha^2 yc y^*c=0.
@@ -518,5 +653,12 @@ $$
 
 二次項は反場を含まないことによって零、高次項は存在しない。 [有限模型の量子整合条件](#thm-mqfc46-consistency) から $D_W^2=0$ も従う。
 
-$x,x^*$ を除くと $sy=\alpha yc,\ sy^*=\alpha y^*c,\ sc^*=\alpha y^*y,\ sc=0$ となる。積則によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
+$x,x^*$ を除くと第4節の反括弧の計算から
+
+$$
+sy=\alpha yc,\quad sy^*=\alpha y^*c,\quad
+sc^*=\alpha y^*y,\quad sc=0
+$$
+
+となる。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
 <!-- solution-end -->

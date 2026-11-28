@@ -23,6 +23,7 @@ definitions:
   - { id: TOP1-DEF-05, name: final topology／終位相 }
   - { id: TOP1-DEF-06, name: 商位相・商写像 }
   - { id: TOP1-DEF-07, name: 飽和集合 }
+  - { id: TOP1-DEF-08, name: 開写像 }
 theorems:
   - { id: TOP1-THM-01, name: 基底から位相を作れる }
   - { id: TOP1-THM-02, name: 部分基底から生成される位相の最小性 }
