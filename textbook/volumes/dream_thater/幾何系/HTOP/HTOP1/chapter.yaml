@@ -2,7 +2,7 @@ id: HTOP1
 title: "相対ホモトピー群・完全列・基点と作用"
 volume: foundations
 status: supplementary
-prerequisites: [ATOP4, ATOP6, ATOP18]
+prerequisites: [ATOP4, ATOP6, ATOP8, ATOP18]
 official_scope: []
 learning_objectives:
   - 立方体と円板対の写像から絶対類・相対類を構成し面の条件を確認できる

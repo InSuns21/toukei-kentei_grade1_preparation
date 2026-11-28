@@ -1,7 +1,7 @@
 chapter: HTOP1
 scope: dream-theater
 coverage: complete
-prerequisites: [ATOP4, ATOP6, ATOP18]
+prerequisites: [ATOP4, ATOP6, ATOP8, ATOP18]
 forward_references: []
 concepts:
   - id: htop.absolute
