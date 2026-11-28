@@ -6,11 +6,11 @@
 <g font-family="sans-serif" font-size="15" fill="#1e293b" text-anchor="middle">
 <text x="173" y="70">U</text><text x="346" y="70">V</text><text x="260" y="70">U ∩ V</text>
 <text x="60" y="155">Ω(W)</text><text x="260" y="155">Ω(U) ⊕ Ω(V)</text><text x="460" y="155">Ω(U ∩ V)</text>
-<text x="60" y="255">C*(W)</text><text x="260" y="255">C*(U) ⊕ C*(V)</text><text x="460" y="255">C*(U ∩ V)</text>
+<text x="60" y="255">C*ₛₘₐₗₗ(W)</text><text x="260" y="255">C*(U) ⊕ C*(V)</text><text x="460" y="255">C*(U ∩ V)</text>
 <text x="135" y="139" font-size="12">res</text><text x="382" y="139" font-size="12">差</text>
 <text x="83" y="205" font-size="12">I</text><text x="283" y="205" font-size="12">I</text><text x="483" y="205" font-size="12">I</text>
 </g>
 <g stroke="#334155" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
-<path d="M98 150 H192"/><path d="M328 150 H405"/><path d="M98 250 H183"/><path d="M337 250 H405"/>
+<path d="M98 150 H192"/><path d="M328 150 H405"/><path d="M118 250 H183"/><path d="M337 250 H405"/>
 <path d="M60 165 V235"/><path d="M260 165 V235"/><path d="M460 165 V235"/>
 </g></svg>
