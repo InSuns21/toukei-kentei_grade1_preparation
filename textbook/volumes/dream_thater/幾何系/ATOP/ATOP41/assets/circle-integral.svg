@@ -2,9 +2,10 @@
 <title id="title">円周の周期</title><desc id="desc">円周の右端を始点と終点とし、反時計回りの矢印で一周する。正規化した角度形式の積分は1。</desc>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
 <circle cx="110" cy="115" r="70" fill="none" stroke="#334155" stroke-width="2"/>
-<path d="M180 115 A70 70 0 0 0 110 45" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M180 115 A70 70 0 0 0 110 45" fill="none" stroke="#334155" stroke-width="3" />
+<path d="M110 45 L125 39 L125 51 Z" fill="#334155"/>
 <circle cx="180" cy="115" r="4" fill="#334155"/>
-<g font-family="sans-serif" fill="#1e293b" font-size="15">
+<g font-family="DejaVu Sans, sans-serif" fill="#1e293b" font-size="15">
 <text x="190" y="110">t = 0, 1</text>
 <text x="89" y="120">S¹</text>
 <text x="190" y="151">∫γ ω = 1</text>
