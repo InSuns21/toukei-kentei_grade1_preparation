@@ -34,7 +34,7 @@
 
 - **AQFTが所有:** Haag–Kastler型局所net、状態・表現と局所von Neumann環、無限自由度の非同値表現、Reeh–Schlieder、局所環の型の条件付き結果、split property、標準対からのTomita–Takesaki理論・KMS・Bisognano–Wichmann、相対モジュラー作用素とAraki相対エントロピー。
 - **既存OA/VNが所有:** 一般のC*環・von Neumann環、GNS、作用素位相、極分解、factorと射影比較の基礎。AQFT固有の物理的適用と必要な追加補題だけを新たに証明する。
-- **[MQFC I/II](../plans/DREAM_THEATER_MATHEMATICAL_QFT_CONSTRUCTION_I_II_PLAN.md)が所有:** Wightman／Schwinger／Osterwalder–Schrader再構成、構成的相互作用模型、Epstein–Glaser型の対角延長・摂動くりこみ。AQFTでは必要なWightman仮定を述べるが、その再構成定理は再執筆しない。
+- **[MQFC I/II](../plan_done/DREAM_THEATER_MATHEMATICAL_QFT_CONSTRUCTION_I_II_PLAN.md)が所有:** Wightman／Schwinger／Osterwalder–Schrader再構成、構成的相互作用模型、Epstein–Glaser型の対角延長・摂動くりこみ。AQFTでは必要なWightman仮定を述べるが、その再構成定理は再執筆しない。
 - **MICAが所有:** 波面集合、Hadamard条件、自由場の点分離・局所くりこみ。AQFTのquasifree状態の正値性・CCRと、MICAのmicrolocal Hadamard条件を別の要件として扱う。
 - **QINFが所有:** Type Iの有限次元量子相対エントロピーとデータ処理。AQFTはType IIIを含む正規状態への拡張、局所環包含での単調性を所有する。重力双対・island・Page曲線の物理的議論はHOLO/BHIの正本に委ねる。
 

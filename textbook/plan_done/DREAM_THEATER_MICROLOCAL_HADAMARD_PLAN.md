@@ -37,7 +37,7 @@
 - **MICAが所有するもの:** $WF$の局所Fourier定義、座標不変性、分布の積・引き戻し条件、余法束、実主型作用素の特異性伝播、自由スカラー場のHadamard条件、局所Hadamard subtraction、Wick平方、点分離による応力テンソル期待値、局所共変な有限項の条件。
 - **HPDEが所有するもの:** 大域的Cauchy問題、Green作用素、因果伝播子の構成。Hadamard展開という語が共通でも、HPDEの基本解の局所構成と、状態の二点関数に課すHadamard条件を同一視しない。
 - **AQFTが所有するもの:** 局所代数net、Weyl代数・CCR/GNSの体系的構成、Type III、Tomita–Takesaki。MICAでは二点分布と正値性の必要最小限だけを扱う。
-- **[MQFC I/II](../plans/DREAM_THEATER_MATHEMATICAL_QFT_CONSTRUCTION_I_II_PLAN.md)が所有するもの:** 相互作用の時間順序積を衝突対角へ**延長**するEpstein–Glaser型摂動的くりこみ。MICAの「Hadamard特異部分を引いて滑らかな差を**制限**する」手続きと区別する。
+- **[MQFC I/II](../plan_done/DREAM_THEATER_MATHEMATICAL_QFT_CONSTRUCTION_I_II_PLAN.md)が所有するもの:** 相互作用の時間順序積を衝突対角へ**延長**するEpstein–Glaser型摂動的くりこみ。MICAの「Hadamard特異部分を引いて滑らかな差を**制限**する」手続きと区別する。
 - **曲がった時空の物理状態・粒子検出・Hawking/Unruh効果:** 後続の物理的応用系列へ送る。一般の相互作用場・重力バックリアクションの存在証明、状態の一意的選択を本PLANの完成条件にしない。
 
 基本舞台は、まず $\mathbb R^n$ 上のスカラー分布と滑らかな写像、次に時間向き付きの滑らかな**4次元大域双曲Lorentz時空**上の実自由Klein–Gordon場とする。次元を変えるとHadamard展開の対数項などが変わるため、4次元の公式を全次元に無条件で拡張しない。Fourier変換の符号、計量の符号、未来向き余接ベクトルの規約を本文の冒頭で固定する。
