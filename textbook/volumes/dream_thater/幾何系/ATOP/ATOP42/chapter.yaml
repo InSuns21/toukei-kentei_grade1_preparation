@@ -1,0 +1,28 @@
+id: ATOP42
+title: "交叉形式・双対性の総合演習"
+volume: foundations
+status: supplementary
+prerequisites: [ATOP36, ATOP41, GEO4, ATOP26, ATOP12]
+official_scope: []
+learning_objectives:
+  - 横断交叉の局所符号を接空間の直和と向きから判定できる
+  - 相対双対類を法円板の局所評価から構成しcapによる基本類の復元を説明できる
+  - 横断交叉とcup積の一致を示し曲面の交叉行列を計算できる
+  - 複素射影空間の整数係数コホモロジー環を超平面の双対類から導ける
+  - 4次元の整数交叉形式の単模性と有理化の違いを説明できる
+definitions:
+  - { id: ATOP42-DEF-01, name: "補次元の横断交叉の符号" }
+  - { id: ATOP42-DEF-02, name: "ホモロジー類の交叉対" }
+  - { id: ATOP42-DEF-03, name: "部分多様体の相対双対類" }
+  - { id: ATOP42-DEF-04, name: "4次元の中間次数交叉形式" }
+theorems:
+  - { id: ATOP42-THM-01, name: "相対双対類の存在とcapによる復元" }
+  - { id: ATOP42-THM-02, name: "横断交叉とcup積の一致" }
+  - { id: ATOP42-THM-03, name: "複素射影空間の整数係数コホモロジー環" }
+  - { id: ATOP42-THM-04, name: "整数交叉格子の単模性" }
+canonical_examples: [トーラスの交叉, 複素射影空間の超平面, 球面の積]
+problem_patterns: [ATOP42-A1, ATOP42-A2, ATOP42-A3, ATOP42-A4, ATOP42-B1, ATOP42-B2, ATOP42-B3, ATOP42-B4, ATOP42-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
