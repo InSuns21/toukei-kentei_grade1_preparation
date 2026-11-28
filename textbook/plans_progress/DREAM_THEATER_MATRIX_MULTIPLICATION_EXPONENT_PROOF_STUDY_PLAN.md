@@ -1,7 +1,7 @@
 # DREAM THEATER 行列乗算指数とテンソル幾何学 証明研究講読 計画
 
 構成確定日: 2026-11-25 JST
-状態: in progress（全32講実装、外部Lean再ビルド・独立検証および系列横断査読の実行記録が未完）
+状態: in progress（全32講実装、教材の系列横断査読・完成条件の確認が未完。外部Lean実行検証は任意）
 系列ID: MMX（series manifest 登録済み）
 講数: **全32講**（既存基礎科目・EOM横断4講を含まない）
 
@@ -80,10 +80,12 @@
 - OpenAI, [The matrix multiplication exponent is nine fourths, 2026-11-24](https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026)（build/main.tex、intro、obstruction、consequences、history、list、prices〜shaving）。
 - OpenAI, [Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026)、[Circuit lower bounds for Hamiltonian cycle and the permanent](https://github.com/openai/math/tree/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026)（ともに2026-11-24）。
 - OpenAI, [An Upper Bound of 9/4 for the Matrix Multiplication Exponent](https://github.com/openai/math/tree/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026)；Amanov, van den Berg, Zuiddam, [Multiplying matrices via polynomials: exposition and barriers](https://arxiv.org/abs/2610.30054v1)；Lü, [Polynomial separation of a shared tensor leg and matrix multiplication in arbitrary characteristic](https://arxiv.org/abs/2610.18914)；Shpilka, [exposition and explicit algorithm](https://eccc.weizmann.ac.il/report/2026/281/)（下界論文のbibliographyに基づく関連資料）。
-- [Lean scope 107](https://github.com/openai/math/blob/main/lean/docs/107.md)、[ExactExponent.lean](https://github.com/openai/math/blob/main/lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean)、[Comparator statement](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/MatrixExponent.lean)。論文の版とLeanのimport tree、実行環境、statement一致を実装時に固定する。
+- [Lean scope 107](https://github.com/openai/math/blob/main/lean/docs/107.md)、[ExactExponent.lean](https://github.com/openai/math/blob/main/lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean)、[Comparator statement](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/MatrixExponent.lean)。論文の版とLeanのimport tree、実行環境、statement一致の確認対象を実装時に固定する。実行による再検証は環境を利用できる場合の任意の発展作業とする。
 - [EOM横断4講](../plans/DREAM_THEATER_END_OF_MATHEMATICS_PLAN.md)、[TSP基礎16講](../plan_done/DREAM_THEATER_TENSOR_ASYMPTOTIC_SPECTRUM_PLAN.md)。
 
 ## 7. 完成条件
+
+教材としての完成と、外部研究の形式証明の再受入は別の判定とする。固定版のソース・命題の型・参照定義・許容公理・検証手順を教材で説明し、実施済みと未実施の証拠を区別することは必須とする。一方、外部 Lean 環境を用いたクリーン再ビルド、推移的公理の実行出力、Comparator の実行、独立カーネルによる再検査は、環境を利用できる場合の任意の発展検証であり、PLAN の完了・plan_done への移動の条件に含めない。実行していない検証を成功と記録せず、教材内の数学的検算・依存関係・横断査読・リポジトリの CI は従来どおり必須とする。
 
 - [x] 初回実装としてplans_progressへ移し、MMX manifestに全32講を登録。未実装章は公開目次に先行登録しない。
 - [ ] 全主要定義は使用前に導入、主定理・中間補題の仮定、添字、標数、次数、指数、定数依存、極限を検算。各講原則A4/B3/C1以上の独自演習と詳細解答（計算・反例・証明の再構成）。
@@ -94,4 +96,10 @@
 
 - 全32講を公開目次に登録する。MMX32では上界、幾何、回路下界、圧縮、有限体の矛盾、体の移送、帰結、Leanの直接依存を台帳として整理した。
 - OpenAI math の固定版 3344da59991ed94f9ba711217b29c1d760badfa6、Lean 4.34.1、Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612、Comparator設定（三定理、許容三公理、enable_nanoda: false）を確認した。
-- 未実施：固定版のクリーン再ビルド、三定理の実際の推移的公理出力、Comparator実行、独立カーネル実行、外部論文の全証明の独立再構成および系列横断査読。講義の実装完了と研究証明の受入を区別し、PLANは plans_progress に保持する。残タスクを完了扱いしない。
+- 実装時点で未実施：固定版のクリーン再ビルド、三定理の実際の推移的公理出力、Comparator実行、独立カーネル実行、外部論文の全証明の独立再構成および系列横断査読。講義の実装完了と研究証明の受入を区別する。
+
+## 9. 完成条件の変更（2026-11-29）
+
+- 利用できる外部Lean実行環境がないため、ユーザーの指示により第7節の外部Lean実行検証4項目を任意化した。未実施という研究証拠の状態は変更しない。
+- MMX32 の追跡監査修正は [PR #5049](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5049) でマージ済み。全32講が manifest 上 completed であることを確認した。
+- 教材の系列横断査読・第7節の未チェック項目は今回の条件変更だけでは完了にならないため、PLAN は plans_progress に保持する。外部論文の独立再構成の未実施記録も維持する。
