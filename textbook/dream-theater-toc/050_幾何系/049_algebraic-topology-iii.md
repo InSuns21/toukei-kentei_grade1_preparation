@@ -14,3 +14,4 @@
 1. [ATOP38 Alexander双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP38/index.md)
 1. [ATOP39 Jordan曲線・Jordan–Brouwer分離定理](textbook/volumes/dream_thater/幾何系/ATOP/ATOP39/index.md)
 1. [ATOP40 Brouwerの領域不変性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP40/index.md)
+1. [ATOP41 de Rham比較定理](textbook/volumes/dream_thater/幾何系/ATOP/ATOP41/index.md)

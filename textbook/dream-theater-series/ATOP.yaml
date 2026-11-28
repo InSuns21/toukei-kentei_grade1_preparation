@@ -44,5 +44,5 @@ chapters:
   - { id: ATOP38, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP38, status: completed, title: "Alexander双対性" }
   - { id: ATOP39, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP39, status: completed, title: "Jordan曲線・Jordan–Brouwer分離定理" }
   - { id: ATOP40, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP40, status: completed, title: "Brouwerの領域不変性" }
-  - { id: ATOP41, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP41, status: planned, title: "de Rham比較定理" }
+  - { id: ATOP41, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP41, status: completed, title: "de Rham比較定理" }
   - { id: ATOP42, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP42, status: planned, title: "交叉形式・双対性の総合演習" }

@@ -1,0 +1,41 @@
+chapter: ATOP41
+scope: dream-theater
+coverage: complete
+prerequisites: [GEO9, ATOP28, ATOP31]
+forward_references: []
+concepts:
+  - id: atop.smooth-singular-simplex
+    name: 滑らかな特異単体
+    kind: definition
+    introduction: formal
+    requires: [atop.singular-simplex, geometry.smooth-map]
+  - id: atop.de-rham-integration-map
+    name: de Rham積分写像
+    kind: definition
+    introduction: formal
+    requires: [atop.smooth-singular-simplex, geometry.de-rham-complex, geometry.differential-form-pullback, atop.singular-cochain]
+  - id: atop.de-rham-integration-chain-map
+    name: 積分写像の余境界との可換性
+    kind: theorem
+    introduction: formal
+    requires: [atop.de-rham-integration-map, atop.singular-coboundary, geometry.pullback-commutes-exterior-derivative]
+  - id: atop.de-rham-two-open-gluing
+    name: 二開集合での比較の貼り合わせ
+    kind: lemma
+    introduction: formal
+    requires: [atop.de-rham-integration-chain-map, atop.small-chain-homology-isomorphism, atop.field-cohomology-duality, geometry.partition-of-unity-existence, atop.relative-cohomology-long-exact-sequence]
+  - id: atop.de-rham-increasing-union
+    name: 増大開集合列での比較
+    kind: lemma
+    introduction: formal
+    requires: [atop.de-rham-two-open-gluing, geometry.partition-of-unity-existence]
+  - id: atop.de-rham-comparison
+    name: de Rham比較定理
+    kind: theorem
+    introduction: formal
+    requires: [atop.de-rham-increasing-union, geometry.poincare-lemma, atop.cohomology-homotopy-invariance, atop.prism-identity]
+  - id: atop.de-rham-ring-comparison
+    name: de Rham比較の積との整合性
+    kind: theorem
+    introduction: formal
+    requires: [atop.de-rham-comparison, atop.cup-product, atop.cup-naturality, atop.eilenberg-zilber, atop.shuffle-map, atop.alexander-whitney-map]
