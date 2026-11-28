@@ -1,0 +1,41 @@
+chapter: FFT10
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT7, FFT8, FFT9]
+forward_references: []
+concepts:
+  - id: finite-fourier.diameter-swap-price
+    name: 直径上の重み付き交換の価格
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.weighted-swap, finite-fourier.common-site-weighting]
+  - id: finite-fourier.placement-force
+    name: 配置価格の力
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.spectral-plane]
+  - id: finite-fourier.force-support
+    name: 力による価格の表示
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.placement-force, finite-fourier.spectral-plane]
+  - id: finite-fourier.force-lift
+    name: 縮約における力の持ち上げ
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.force-support]
+  - id: finite-fourier.three-leg-disk
+    name: 三脚の力の円板制約
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.placement-force, finite-fourier.force-lift]
+  - id: finite-fourier.first-phase-price
+    name: 交換が第一段に強制する価格
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.diameter-swap-price, finite-fourier.price-sublevels, finite-fourier.four-leg-matrix, finite-fourier.three-leg-disk, finite-fourier.force-lift]
+  - id: finite-fourier.character-rectangle-price
+    name: 文字表の矩形価格の飽和
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.first-phase-price, finite-fourier.rectangle-upper, finite-fourier.two-phase-swap]

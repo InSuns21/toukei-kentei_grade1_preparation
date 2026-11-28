@@ -1,0 +1,26 @@
+id: FFT10
+title: "重み付き交換の価格・力の釣合い・文字表の矩形価格"
+volume: foundations
+status: supplementary
+prerequisites: [FFT7, FFT8, FFT9]
+official_scope: []
+learning_objectives:
+  - 直径上の重み付き交換の価格を二本のwireから計算できる
+  - 配置価格の力の表示と縮約時の釣合いを証明できる
+  - 三脚の円板制約から二段構成の内部力の極限を求められる
+  - 共有ラベルの複製と遠方への移動を用いて文字表の矩形価格を導ける
+definitions:
+  - { id: FFT10-DEF-01, name: 配置価格の力 }
+theorems:
+  - { id: FFT10-PROP-01, name: 直径上の重み付き交換の価格 }
+  - { id: FFT10-THM-01, name: 力による価格の表示 }
+  - { id: FFT10-LEM-01, name: 縮約における力の持ち上げ }
+  - { id: FFT10-LEM-02, name: 三脚の力の円板制約 }
+  - { id: FFT10-PROP-02, name: 交換が第一段に強制する価格 }
+  - { id: FFT10-THM-02, name: 文字表の矩形価格の飽和 }
+canonical_examples: [次元4のwireの力, 三脚の円板, 矩形の文字表価格]
+problem_patterns: [FFT10-A01, FFT10-A02, FFT10-A03, FFT10-A04, FFT10-B01, FFT10-B02, FFT10-B03, FFT10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
