@@ -1,0 +1,46 @@
+chapter: HTOP1
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP4, ATOP6, ATOP18]
+forward_references: []
+concepts:
+  - id: htop.absolute
+    name: 高次ホモトピー群
+    kind: definition
+    introduction: formal
+    requires: [atop.fundamental-group, atop.path-homotopy]
+  - id: htop.relative
+    name: 相対ホモトピー群
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, atop.space-pair]
+  - id: htop.group
+    name: ホモトピー類の群構造
+    kind: theorem
+    introduction: formal
+    requires: [htop.relative, atop.fundamental-group-structure]
+  - id: htop.boundary
+    name: 相対ホモトピーの境界写像
+    kind: definition
+    introduction: formal
+    requires: [htop.relative, htop.group]
+  - id: htop.exact
+    name: 対のホモトピー長完全列
+    kind: theorem
+    introduction: formal
+    requires: [htop.boundary, atop.relative-long-exact-sequence]
+  - id: htop.naturality
+    name: ホモトピー長完全列の自然性
+    kind: theorem
+    introduction: formal
+    requires: [htop.exact]
+  - id: htop.transport
+    name: ホモトピー類の基点変更
+    kind: definition
+    introduction: formal
+    requires: [htop.relative, atop.basepoint-change]
+  - id: htop.action
+    name: 基点変更と基本群の作用
+    kind: theorem
+    introduction: formal
+    requires: [htop.transport, htop.group, atop.basepoint-change]
