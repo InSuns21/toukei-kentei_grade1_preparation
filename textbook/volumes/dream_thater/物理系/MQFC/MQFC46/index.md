@@ -179,12 +179,12 @@ $$
 
 ### 証明の見取り図
 
-古典微分を二度作用させた項は前講のJacobi恒等式で一つの括弧にまとめる。混合項を第1節の恒等式で整理すると $\Delta W$ の括弧が残る。さらに破れそのものに量子微分を作用させると、Jacobi恒等式と同じ混合項の相殺が起こる。
+古典微分を二度作用させた項は前講の[BV反括弧のJacobi恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities)で一つの括弧にまとめる。混合項を第1節の恒等式で整理すると $\Delta W$ の括弧が残る。さらに破れそのものに量子微分を作用させると、三重反括弧が消え、混合項も相殺される。
 
 <!-- proof-start -->
 ### 証明
 
-$W$ は偶なので [BV反括弧の基本恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities) のJacobi恒等式より
+$W$ は偶なので [BV反括弧のJacobi恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities) より
 
 $$
 (W,(W,F))=\tfrac12((W,W),F).
@@ -207,7 +207,7 @@ D_W^2 F={}&(W,(W,F))\\
 \end{aligned}
 $$
 
-次にJacobi恒等式へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
+次に同じ反括弧の恒等式へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
 
 また、$\Delta(W,W)=(\Delta W,W)-(W,\Delta W)$ であり、交換則より $(\Delta W,W)=-(W,\Delta W)$。ゆえに
 
