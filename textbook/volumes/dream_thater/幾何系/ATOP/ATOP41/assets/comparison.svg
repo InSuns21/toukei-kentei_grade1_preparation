@@ -12,5 +12,5 @@
 </g>
 <g stroke="#334155" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
 <path d="M98 150 H192"/><path d="M328 150 H405"/><path d="M118 250 H183"/><path d="M337 250 H405"/>
-<path d="M60 165 V235"/><path d="M260 165 V235"/><path d="M460 165 V235"/>
+<path d="M60 180 V220"/><path d="M260 180 V220"/><path d="M460 180 V220"/>
 </g></svg>
