@@ -48,7 +48,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | Hodge | Claire Voisin, Hodge Theory and Complex Algebraic Geometry I, II（[大学講義シラバス](https://math.illinois.edu/resources/syllabus-math-514)、[Cambridge I目次](https://www.cambridge.org/core/books/abs/hodge-theory-and-complex-algebraic-geometry-i/contents/30F15472C7CC34C4C61E0CF7533F94FC)）、[Deligne, CMI](https://www.claymath.org/millennium/hodge-conjecture/) | Kähler/Hodgeの既存講を維持しcycle classと既知例へ |
 | 交叉 | [Fulton, Intersection Theory](https://link.springer.com/book/10.1007/978-1-4612-1700-8) | Chow群・proper/flat/Gysin・対角交叉。全21章の翻案をしない |
 | Ricci | [Topping, Lectures on the Ricci Flow](https://warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/rfnotes/)、[Chow–Knopf](https://doi.org/10.1090/surv/110)、[Chow–Lu–Ni](https://doi.org/10.1090/gsm/077) | DeTurck、最大値原理、pinching、Shi、Hamilton compactnessを先に整備 |
-| Poincaré | [Morgan–Tian, Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/)、[Kleiner–Lott, Notes on Perelman’s Papers](https://math.berkeley.edu/~lott/ricciflow/perelman)、[Bamler graduate course](https://math.berkeley.edu/~rbamler/rfclass.html) | 非崩壊→kappa解→標準近傍→手術→消滅。Morgan–Tian第4部を有限時間消滅の基準 |
+| Poincaré | [Morgan–Tian, Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/)、[Kleiner–Lott, Notes on Perelman’s Papers](https://math.berkeley.edu/~lott/ricciflow/perelman)、[Bamler graduate course](https://math.berkeley.edu/~rbamler/rfclass.html) | 非崩壊→kappa解→標準近傍→手術→消滅。消滅はColding–Minicozziの幅ルートを主軸、Morgan–Tian第4部は最小円板ルートの比較（訂正も照合） |
 | RH | [Lean/Mathlib共同声明](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)、[Rubinstein作業稿・検証](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)、[MIT検証](https://math.mit.edu/~drew/grh/) | 既存RHPの版管理を継続。一般教科書は基礎、最新研究資料は証明責務の出典 |
 
 今回は公開目次・講義案内・公式問題記述と関連資料の範囲を比較した。市販書全頁の精査や原論文全証明の再現を済ませたという意味ではない。各講の執筆時に該当節・版・定理番号と証明条件を固定し、原文や演習を転載しない。
@@ -102,6 +102,18 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | GCO6 | 大域Poitou–Tate完全列・局所条件・直交補空間 | GCO5、IWA18、ANFの大域類体論 | 有限S・S外非分岐・制限積・Archimedes修正Tate群を定義。Poitou–Tate列を引用し局所直交補と核・像を導出。 | 局所不変量の総和零、局所条件の有限次元行列模型。 |
 | GCO7 | Selmer構造の比較・有限性・Euler特性の実例 | GCO6、IWA18-THM-02/06 | Selmer構造の包含・比較完全列・双対条件、有限性を確認。Greenberg–Wiles型公式の仮定を固定し有限群の位数比を導く。 | 局所条件1か所の拡大と双対側の縮小、実素点補正。 |
 | GCO8 | Cassels–Tate pairing・非退化性の条件とBSD／RHPへの接続 | GCO5–7、EC9、IWA18 | Shaを再利用しCassels–Tate pairingの入力・局所選択独立性を説明。一般構成と根基が最大可除部分となる定理を引用、主偏極での交代性に必要な条件を確認。 | 有限完全交代pairingの位数平方、非完全pairing、有限性とrankの非同値。 |
+
+#### GCOの段階別到達目標と第1講の執筆仕様
+
+- GCO1–3：群コホモロジーの計算と移送。既存IWA18は連続H¹/H²・Kummer・有限Selmerの正本として維持し、一般次数のコチェイン複体、制限と余制限、Tate群の新しい論証をGCOが所有する。
+- GCO4–5：局所体のKummer類・Brauer不変量と双対pairing。絶対Galois群を有限群と取り違えない。局所Tate双対そのものの証明は引用境界。
+- GCO6–8：大域局所化列・Selmer構造・Cassels–Tate。局所直交補・有限性・可除部分の条件を分離し、BSD9/10/17–19への入力を閉じる。
+
+GCO1の最低執筆単位（節順）：
+1. IWA18で既習の連続コサイクルを復習し、離散連続Galois加群の各元の開固定群という条件からコチェイン空間を定義する。有限商への因子化は係数値と作用の条件を示す。
+2. 非斉次微分の符号・最初の群作用を明示し、次数0/1/2で合成零を展開。一般次数の消去の仕組みと複体のコホモロジーを定義する。IWA18の既出定義を別名で再登録しない。
+3. 制限をコチェイン写像として証明。有限指数開部分群の余制限は剰余類代表からの鎖写像またはcoinductionとShapiroの補題から構成し、後者を選ぶ場合はShapiroの必要範囲もこの講で証明する。代表変更で誘導写像が同じになる理由、連続性、余制限と制限の合成が指数倍になることをコホモロジー上で証明する（逆順の合成は一般には指数倍でない）。
+4. 例・演習：Aは固定元・微分・1コサイクル・制限の4系統、Bは次数2の合成零・指数倍・代表変更の3系統、Cは具体的有限巡回群の制限/余制限の整合を再構成。自明作用だけで一般式を証明したことにしない。必要な補題が一講に収まらなければ複体と移送を分講し、未登録ID・後続依存を整合させる。
 
 ### ETO — エタールコホモロジー・有限体ゼータ（共有発展）（12講）
 
@@ -218,7 +230,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | M3T8 | 3次元の八幾何と幾何構造の例 | M3T7、GEOの曲率 | Thurston八幾何の模型・等長作用・コンパクト商、局所幾何と大域位相。幾何化を前提にしない。 | 球、双曲、S²×R、Nil/Solの模型。 |
 | M3T9 | compressible／incompressible torusとJSJの位置付け | M3T4/6/8 | 圧縮可能トーラス・π1単射、JSJ定理の仮定を引用。有限消滅と長時間幾何化の境界。 | solid torusとT³のトーラス、切断図。 |
 | M3T10 | 首の切断・球でcap・連結和の逆操作 | M3T3/5 | S²の管状近傍を切断しcap。分離時の連結和と非分離時のS²×S¹因子を向き付け条件下で復元。 | 首を切る図、自由積とZ因子。 |
-| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 | M3T1/3/4、ATOPのホモロジー・双対 | 単連結閉向き付き3多様体のH2=0、低次Hurewiczを仮定付き引用または補講で所有、π2≅H2および2連結でπ3≅H3。非自明な掃引族の入口。 | S³のπ2とπ3の違い、掃引族と懸垂の図。 |
+| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 | M3T1/3/4、ATOPのホモロジー・双対、HTOP6（未実装） | 単連結閉向き付き3多様体のH2=0を双対性から示し、HTOP6のHurewiczでπ2≅H2、2連結からπ3≅H3を導く。非自明な掃引族の入口。 | S³のπ2とπ3の違い、掃引族と懸垂の図。 |
 | M3T12 | 手術後消滅から初期多様体の連結和を復元し単連結で結論 | M3T7/10–11 | 有限手術とdiscardの逆操作。許された成分の分類を入力とする条件付き位相補題として証明しPCPへの循環を作らない。 | 球面空間形・S²×S¹の自由積、単連結なら各因子S³。 |
 
 ### RFL — HamiltonのRicciフロー（16講）
@@ -275,7 +287,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | PCP23 | 体積減少・discardされる成分・有限時間の手術数 | PCP22、M3T7/10 | 体積発展・手術で失う体積下界、有限時間区間でh下界を確保し手術数有限を導く。 | 体積不等式、h→0の危険。 |
 | PCP24 | 極小曲面／minimax幅の定義と正値性 | PCP22、M3T11、VARの極小曲面 | 球面掃引族・非自明なπ3類、幅の定義と正値性、minimax存在・正則性の入力を固定。 | S³緯度球掃引、零幅の障害。 |
 | PCP25 | 球面積の変分・Gauss–Bonnet・幅の微分不等式 | PCP24、RFL2/7 | 極小球の面積変分・Gauss方程式・Gauss–Bonnet、dA/dt≤−4π−R_min A/2。幅の上Dini導関数への移行と多重度。 | 丸いS³で係数、面積とenergyの差。 |
-| PCP26 | 手術を跨ぐ幅の制御・掃引族の変形 | PCP19/24–25、M3T10 | 手術時の掃引族移送・cap内変形・面積/energy増分を、採用する消滅ルートの補題と照合。 | 首を跨ぐ球面族、手術前後の上界。 |
+| PCP26 | 手術を跨ぐ幅の制御・掃引族の変形 | PCP19/24–25、M3T10 | 手術時の掃引族移送・cap内変形・面積/energy増分、消滅しない成分への非自明な掃引類の移送と幅上界を示す。Colding–Minicozziの幅ルートで使う手術仕様とPCP19の仕様の整合を原典で確認し、不足補題は独立して証明する。 | 首を跨ぐ球面族、手術前後の上界。 |
 | PCP27 | 有限時間消滅：微分不等式の積分と位相条件 | PCP23/25–26 | R_min≥−3/(2(t+C))型評価、積分因子(t+C)^(-3/4)から有限時間矛盾。手術時補正・位相条件を確認。 | 積分発散とDini不等式の適用。 |
 | PCP28 | 消滅した成分の位相分類・連結和復元 | PCP22–23/27、M3T7/10/12 | discard成分の位相分類・標準近傍の貼合せ、球面空間形・S²×S¹等の許容因子を向き付け条件下で列挙。 | neck-cap接続グラフ、連結和復元図。 |
 | PCP29 | Poincaré予想の完全な論理鎖と依存監査 | PCP27–28、M3T12 | 閉単連結→手術→有限消滅→連結和→自由積→自明群の球面空間形を論証。 | RP³・S²×S¹・ホモロジー球面との区別。 |
@@ -283,7 +295,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 ## 4.1 文献の割付けと実装時の証明台帳
 
-既掲文献を講義単位の担当に割り当てる。公開目次・著者ページを基準にした設計であり、全証明を精査済みという意味ではない。PCPでは一つの有限時間消滅ルートを固定し、Morgan–Tian第4部とColding–Minicozzi型幅の議論を無条件に混ぜない。採用する幅・手術時の移送・位相仮定・微分不等式を同じルート内で照合し、必要ならPCP24–27を再編する。
+既掲文献を講義単位の担当に割り当てる。公開目次・著者ページを基準にした設計であり、全証明を精査済みという意味ではない。PCP1–23の解析・手術はMorgan–Tianを主軸とする。PCP24–27の有限時間消滅は既存シラバスの球面掃引・幅に合わせ、[Colding–Minicozzi 2005](https://arxiv.org/abs/math/0308090)（JAMS 18, 561–569）と[2008](https://arxiv.org/abs/0707.0108)を主軸とする。閉単連結3多様体の各手術後成分も単連結となる位相補題（M3T10/12）を先に使い、非自明な掃引類の存続と手術時の幅の制御を別途証明する。滑らかな時間区間の幅不等式のみから手術付き消滅は結論しない。Morgan–Tian第4部の最小円板・曲線短縮によるルートは比較とし、引用する場合は[2015年の第19.2節訂正](https://arxiv.org/abs/1512.00699)も照合する。幅の証明と円板の証明を混ぜない。
 
 | 担当 | 参照する箇所（節番号は実装時に版と照合） |
 |---|---|
@@ -294,7 +306,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | HCP1–12 | Voisin I/II：Hodge structures、cycle classes、Lefschetz、intermediate Jacobian、variation；混合Hodgeと整数反例は原典の該当定理 |
 | RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
 | M3T1–12 | Hatcher, Notes on Basic 3-Manifold Topology：prime decomposition、compression、surgery；Moiseとsphere/loop theoremは別途引用 |
-| PCP1–16 / 17–23 / 24–30 | Morgan–Tian, [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) 第1–2部の幾何・非崩壊・極限、第3部の手術、第4部の消滅・位相；[Kleiner–Lott](https://math.berkeley.edu/~lott/ricciflow/perelman) は比較用 |
+| PCP1–16 / 17–23 / 24–30 | Morgan–Tian, [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) 第1–2部の幾何・非崩壊・極限、第3部の手術、第4部の位相と別ルートの比較；消滅の主証明はColding–Minicozzi 2005/2008；[Kleiner–Lott](https://math.berkeley.edu/~lott/ricciflow/perelman) は比較用 |
 
 ## 5. 依存順と独立着手可能性
 
@@ -308,8 +320,8 @@ AG3/CATB5/CATB7/GCO1–4 → ETO (比較はATOP該当章)
 ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 ```
 
-- ATOP1（以後は必要前提が揃い次第）, RCG1, BSD1–7は必要な完成前提から先行着手できる。ATOP29でExt/Torを使う際はCATB7-05の完成を確認し、Torが不足するならATOP29で必要な分解・Torの定義と計算を所有する。GCO1–4とETO1–3は独立する範囲を切り、まだ存在しない章からの逆参照を禁止。
-- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。現mainにHTOP6の実章は存在しないため前提に登録せず、低次Hurewicz定理を条件付きで引用（または先行補講で証明）し、ATOP26の次数1と混同しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
+- ATOPは独立PLANのmanifestに従う。GCO1、RCG1、BSD1–7は必要な完成前提の本文・定理を照合した後に先行着手できる。ATOP29でExt/Torを使う際はCATB7-05の完成を確認し、Torが不足するならATOP29で必要な分解・Torの定義と計算を所有する。GCO1–4とETO1–3は独立する範囲を切り、まだ存在しない章からの逆参照を禁止。
+- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。[一般化Poincaré PLAN](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のHTOP6が高次Hurewiczの正本候補だが現mainでは未実装。M3T11はその完成と本文照合を待つ（ATOP26の次数1と混同しない）。代替で先行する必要が生じた場合は両PLANで証明責務を整理し、無断で重複実装しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
 - GCOとBSDの早い実曲線・モデル講を並行実施可。BSD18/19はGCOの双対・局所条件とBSD12–17を必要とする。ETOはBSD階数0/1定理の必須全履修にしない。
 - RHP1–23は既存planの着手順維持。RHP24–25ではGCO1–7を補強参照、RHP28ではETO5/9等を必要に応じ参照。ただしこれらを根拠に高ランク局所大域対応や未解決の研究補題を証明済み扱いしない。RHPの今の34講を止めず、既存の直接前提・条件付き研究講読の境界を保持。実際に依存する章が完成した時点でRHP planの直接参照を最小差分で追記。
 - HCP9–10の周期写像はDEF1-12/13へリンク。HCP4の低次元証明はHCP9以降を必要としない。HCP12のモチーフ・Tate予想の一般理論は発展先で、全講義化は本planの外。
@@ -323,7 +335,7 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 | BSD | 全ての精密式因子の定義・具体算出、局所条件、rank 0/1の階数一致・Sha有限性への論理、二次捻りの非消滅入力の適用 | Modularity、Gross–Zagier一般式、Kolyvagin Euler系定理、非消滅定理、一般Tate algorithm・Néronモデル存在の全証明は引用。p部分の既知定理の仮定を個別に区別 |
 | CYC/HCP | Chowの基本演算・滑らかな交叉積の構成、cycle classの型、指数列から(1,1)、Hard Lefschetzによるdim<=3 | Fultonの全一般性、混合Hodgeの一般存在、Hodge locus、整数反例の原論文全証明は引用。HCP12で未解決を明示 |
 | RCG/RFL | 比較・単射半径評価の役割、幾何コンパクト性、DeTurck、曲率発展、最大値、pinching、Shi、Hamilton compactnessの核心 | 一般の準線形放物系は条件を確認した既存定理として引用可。引用と完全な論証の境界を明記 |
-| PCP | W単調性、非崩壊、L長さ・reduced volume、kappa解・標準近傍、手術構成と非崩壊、幅の不等式・有限時間消滅・位相結論の依存鎖 | 標準近傍・手術付き存在・minimaxの核心を「既知」で省略しない。Morgan–Tian該当節を補助定理ごとに割付け、必要なら講数増加。幾何化の長時間解析は別。完了時に外部入力の一覧と再構成済み範囲を監査 |
+| PCP | W単調性、非崩壊、L長さ・reduced volume、kappa解・標準近傍、手術構成と非崩壊、幅の不等式・有限時間消滅・位相結論の依存鎖 | 標準近傍・手術付き存在・minimaxの核心を「既知」で省略しない。Morgan–Tian第1–3部とColding–Minicozziの幅論文の該当節を補助定理ごとに割付け、必要なら講数増加。幾何化の長時間解析は別。完了時に外部入力の一覧と再構成済み範囲を監査 |
 | RHP | 現行RHP PLANの証明責務表を維持 | Lean認証済と人間可読証明の未再構成箇所を区別 |
 
 各新講はA4/B3/C1以上、全問詳細解答、本文・chapter.yaml・knowledge.yaml・実在するstable anchor、読者粒度査読、独立数理査読、必要な公開索引・CIを満たす。講数の形式的最低演習数は172×8=1376題（A688/B516/C172、追加は必要に応じて）。定理引用は対象・仮定・結論・適用箇所・原典節と、どこを証明したかを記録する。数値実験（BSDの有理点・局所因子・L値、Hodge数、Ricciの定曲率モデル）は証明の代用にしない。
@@ -332,6 +344,6 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 
 本作業は設計のみなので plans/ に置き、既存planを移動せず、未実装章・系列manifest・公開目次・global knowledge DAGを先行登録しない。初回実装時に系列manifestを作る。GCO1の場合はGCO1–8の表と実在IDの衝突を確認し、直接前提（特にIWA18のDEF-01/07、CATB7-01/05と必要なANF章）の本文・anchorを照合してからGCO.yamlを登録する。GCO1が完了したら次はGCO2。設計だけの今回の改訂ではmanifest、章本文、索引、進捗statusを先行作成しない。ATOP単独の着手では独立PLANのみをplans_progressへ移動し、本横断planと一般化Poincaré planの直接リンクを更新する。残り9系列のうち最初の実装時に本横断planをplans_progressへ移動し、直接参照するmanifestと独立ATOP PLANへの相対リンクを同時更新。既存RHP/数論planは独立に維持し、重複章やID変更は作らない。新規10系列全講（ATOPは独立PLANで完成判定）と横断証明責務・索引・CI完了後だけdoneへ移動する。
 
-優先順: ATOP1、RCG1、BSD1を独立先行 → GCO（CATB7は全5講完成済み。GCO1の直接前提の本文照合後に着手）→ CYC/HCP、M3T/RFL/PCP、BSD後半 → ETO共有発展を並行。RHPの研究講読は現在の34講の正本に従う。
+優先順: 独立ATOPの次講、RCG1、BSD1、GCO1（CATB7は全5講完成済み。直接前提の本文照合後に着手）を独立先行 → CYC/HCP、M3T/RFL/PCP、BSD後半 → ETO共有発展を並行。RHPの研究講読は現在の34講の正本に従う。
 
 監査残差: 既存全章の本文/knowledge.yamlと全依存辺の機械的閉包検査は未実施。対象新講着手時に直接前提の定義・定理・証明を再確認し、既存不足・重複を発見したら講数変更を記録する。本計画は教材の設計値を確定したもので、既存数学全体の再査読完了を宣言するものではない。
