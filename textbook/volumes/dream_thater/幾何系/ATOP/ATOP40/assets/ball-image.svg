@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245" data-layout-lint="strict" role="img" aria-labelledby="title desc">
+  <title id="title">閉円板の像と境界</title>
+  <desc id="desc">左の閉円板の中心 a が右の楕円内部の f(a) へ移る。右の楕円周 K は有界成分 I と非有界成分 E を分ける。</desc>
+  <rect width="540" height="245" fill="#fff"/>
+  <circle cx="114" cy="112" r="76" fill="#e5edf5" stroke="#24364b" stroke-width="2.5"/>
+  <ellipse cx="389" cy="112" rx="106" ry="66" fill="#e5edf5" stroke="#24364b" stroke-width="2.5"/>
+  <path d="M204 112 H266 M256 105 L266 112 L256 119" fill="none" stroke="#24364b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="114" cy="112" r="4" fill="#24364b"/>
+  <circle cx="389" cy="112" r="4" fill="#24364b"/>
+  <path d="M114 188 V199 M389 178 V189" fill="none" stroke="#24364b" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="19" fill="#17283b" text-anchor="middle">
+    <text x="114" y="83">B</text>
+    <text x="114" y="137">a</text>
+    <text x="114" y="226">S</text>
+    <text x="235" y="98">f</text>
+    <text x="389" y="86">I</text>
+    <text x="389" y="137">f(a)</text>
+    <text x="389" y="216">K</text>
+    <text x="478" y="38">E</text>
+  </g>
+</svg>

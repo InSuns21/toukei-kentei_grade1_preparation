@@ -13,7 +13,6 @@ learning_objectives:
   - 商Banach空間を用いて全射作用素の定量的持ち上げ評価を導ける
   - c00と対角作用素の反例により、完備性または全定義域の仮定を外したときに失われる機構を説明できる
 definitions:
-  - { id: FA2-DEF-01, name: 開写像 }
   - { id: FA2-DEF-02, name: 作用素のグラフ }
   - { id: FA2-DEF-03, name: グラフノルム }
 theorems:

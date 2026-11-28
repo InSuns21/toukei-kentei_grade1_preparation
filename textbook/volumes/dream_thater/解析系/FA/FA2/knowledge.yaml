@@ -4,16 +4,9 @@ coverage: complete
 prerequisites:
   - FA1
 
-forward_references: []
+forward_references: [evolution.unbounded-operator, evolution.closed-operator]
 
 concepts:
-  - id: functional.open-map
-    name: 開写像
-    kind: definition
-    aliases: [開写像, open map]
-    introduction_aliases: ["### 定義（開写像）"]
-    requires:
-      - topology.open-set
 
   - id: functional.closure-ball-to-image-ball
     name: 閉包内の球から像内の球への逐次近似

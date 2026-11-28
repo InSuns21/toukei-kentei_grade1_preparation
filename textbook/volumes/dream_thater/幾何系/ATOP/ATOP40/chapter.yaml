@@ -1,0 +1,22 @@
+id: ATOP40
+title: "Brouwerの領域不変性"
+volume: foundations
+status: supplementary
+prerequisites: [ATOP39, ATOP25]
+official_scope: []
+learning_objectives:
+  - 開写像の定義を具体的な写像で確認し像への同相と区別できる
+  - Alexander双対性とJordan–Brouwer分離定理を用いて閉球像の内部を確定できる
+  - 全次元の場合分けを行い連続単射の開写像性と逆写像の連続性を証明できる
+  - 低次元への連続単射の不存在と開集合・連続性・単射性の仮定の役割を説明できる
+definitions: []
+theorems:
+  - { id: ATOP40-LEM-01, name: 閉球像と有界成分 }
+  - { id: ATOP40-THM-01, name: Brouwerの領域不変性 }
+  - { id: ATOP40-COR-01, name: 低次元への連続単射の不存在 }
+canonical_examples: [アフィン変形, 三次関数, 閉球像, 座標部分空間]
+problem_patterns: [ATOP40-A1, ATOP40-A2, ATOP40-A3, ATOP40-A4, ATOP40-B1, ATOP40-B2, ATOP40-B3, ATOP40-B4, ATOP40-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }

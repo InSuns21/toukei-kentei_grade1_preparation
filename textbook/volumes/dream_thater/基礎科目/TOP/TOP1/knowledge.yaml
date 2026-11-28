@@ -137,3 +137,11 @@ concepts:
     requires:
       - topology.saturated-set
       - topology.quotient-topology-map
+
+  - id: functional.open-map
+    name: 開写像
+    kind: definition
+    aliases: [開写像, open map]
+    introduction_aliases: ["### 定義（開写像）"]
+    requires:
+      - topology.open-set
