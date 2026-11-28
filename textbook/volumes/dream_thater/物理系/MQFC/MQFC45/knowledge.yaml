@@ -29,6 +29,11 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [mqfc.bv-classical-master-equation, mqfc.bv-antibracket-identities]
+  - id: mqfc.bv-offshell-brst-extension
+    name: "閉じたBRST変換のBV作用への拡張"
+    kind: proposition
+    introduction: formal
+    requires: [mqfc.bv-classical-master-equation, mqfc.bv-antibracket-identities, mqfc.brst-jet-nilpotency]
   - id: mqfc.bv-shift-model-cohomology
     name: "シフト模型のBVコホモロジー"
     kind: theorem
