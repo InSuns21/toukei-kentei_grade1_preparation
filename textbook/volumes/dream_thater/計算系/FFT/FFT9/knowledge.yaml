@@ -1,0 +1,36 @@
+chapter: FFT9
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT2, FFT8]
+forward_references: []
+concepts:
+  - id: finite-fourier.symmetric-nondegenerate-bicharacter
+    name: 対称非退化双文字
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.character-dual, finite-fourier.product-characters]
+  - id: finite-fourier.translation-character-basis
+    name: 文字基底による平行移動の対角化
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.symmetric-nondegenerate-bicharacter, finite-fourier.group-inversion]
+  - id: finite-fourier.controlled-addition
+    name: 制御加算
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.phase-controlled-addition
+    name: 文字表の位相作用による制御加算
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.controlled-addition, finite-fourier.translation-character-basis, finite-fourier.four-leg-matrix]
+  - id: finite-fourier.weighted-swap
+    name: 重み付き交換
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.two-phase-swap
+    name: 二段の位相作用による重み付き交換
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.weighted-swap, finite-fourier.phase-controlled-addition]

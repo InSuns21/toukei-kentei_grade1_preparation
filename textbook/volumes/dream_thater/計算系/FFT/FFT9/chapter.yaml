@@ -1,0 +1,25 @@
+id: FFT9
+title: "双文字・制御加算・二段の位相作用による重み付き交換"
+volume: foundations
+status: supplementary
+prerequisites: [FFT2, FFT8]
+official_scope: []
+learning_objectives:
+  - 対称非退化双文字を巡回因子から構成できる
+  - 文字基底で平行移動を対角化できる
+  - 文字表の位相作用から制御加算と減算を構成できる
+  - 二段の位相作用と個別写像から重み付き交換を導ける
+definitions:
+  - { id: FFT9-DEF-01, name: 対称非退化双文字 }
+  - { id: FFT9-DEF-02, name: 制御加算 }
+  - { id: FFT9-DEF-03, name: 重み付き交換 }
+theorems:
+  - { id: FFT9-THM-01, name: 文字基底による平行移動の対角化 }
+  - { id: FFT9-THM-02, name: 文字表の位相作用による制御加算 }
+  - { id: FFT9-LEM-01, name: 二段の位相作用による重み付き交換 }
+canonical_examples: [三元巡回群の双文字, 三点の文字基底, 二元群の重み付き交換]
+problem_patterns: [FFT9-A01, FFT9-A02, FFT9-A03, FFT9-A04, FFT9-B01, FFT9-B02, FFT9-B03, FFT9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }
