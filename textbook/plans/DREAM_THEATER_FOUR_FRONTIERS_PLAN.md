@@ -22,7 +22,7 @@
 | 楕円曲線・降下・L因子 | EC1–11（11完了） | BSDは高さの精密化、Néronモデル、Heegner点。EC11のModularityは外部引用 |
 | 岩澤・Selmer | IWA1–20（20完了）、IWA18-THM-01/02/06 | Kummer/Selmer完全列は既出。GCOは双対性拡張、BSDは具体計算・応用 |
 | 可換代数・層・スキーム | AG1-01〜12、AG2-01〜12、AG3-01〜14（38完了） | AG3-13は孤立交点の局所長まで、一般交叉理論はCYC |
-| 圏論・site・導来 | CAT1–4、CATB1–5（完了）、CATB7-01〜05（planned） | 新設しない。CATB7の実装済み部分のみ依存可能 |
+| 圏論・site・導来 | CAT1–4、CATB1–5（完了）、CATB7-01〜05（2026-11-29確認: 全5講completed） | 新設しない。CATB7の完成を確認済み。必要な定義・定理のみ参照 |
 | 基本群・特異ホモロジー・整数格子 | TOP1–7（一般位相）、GEO9（de Rham） | 公開目次に独立代数的トポロジーなし。ATOP |
 | 複素多様体・Dolbeault・束 | CM1-01〜10、CM2-01〜11（21完了） | 新設なし |
 | GAGA・Chow定理・Picard | CAG1-01〜14（14完了） | CYC/HCPはcycle class・指数完全列に集中 |
@@ -72,12 +72,17 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 ### 計数の区分
 
 - 新設必修本線160講（ATOP42 + GCO8 + BSD20 + CYC12 + HCP12 + RCG8 + M3T12 + RFL16 + PCP30）と共有発展ETO12講＝172講。
-- 既存の未実装RHP34を含め206講。CATB7の既存planned 5を含めた残作業は211講（この5講が未実装の基準コミットにおいて）。CATB8の2講、RMT30、一般Langlands/モチーフ、全幾何化は別枠。
-- 系列IDは現行manifest一覧と衝突なし。実際の章ID・パスは初回実装時に再チェック。講番号の一意性と件数はこの表、下の9系列のシラバス、独立ATOP PLANで一致させる。
+- 既存の未実装RHP34を含め206講。旧基準コミットではCATB7の既存planned 5を含め残作業211講だったが、2026-11-29のmanifestでは全5講completed。206講は当初設計枠であり現在の残講数ではない（ATOPも進捗済み）。CATB8の2講、RMT30、一般Langlands/モチーフ、全幾何化は別枠。
+- 系列IDは現行manifest一覧と衝突なし。実際の章ID・パスは初回実装時に再チェック。講番号の一意性と件数はこの表、下の9系列のシラバス、独立ATOP PLANで一致させる。2026-11-29時点でGCO等のmanifest未登録は設計段階の正常状態。PLAN内の講義IDを指定された場合は本表で対象を確定し、初回実装と同じ作業単位で系列manifestを登録する。
 
 ## 4. 正式シラバス：各講の中心問い・証明責務
 
-各行は独立の主要学習目標・証明責務を持つ。外部引用と本文で証明すべき結果を区別し、単一の講が過密であれば規約に従い分割理由を残す。
+2026-11-29改訂：独立ATOPを除く9系列130講の各行に直接前提候補、導入順と主要証明の到達点、代表例・演習・必要な図を追加。講番号と172講の設計枠は維持するが、以下の分割ゲートを講数維持より優先する。前提候補は実装時に chapter.yaml / knowledge.yaml / 本文の定義・定理の実在を照合して確定する。章範囲の全履修を要求しない。
+
+- 各行の代表例は定義の全非自明条件を検証する教材候補。Aは定義・記号・基本計算4題以上、Bは主要補題・適用条件・反例3題以上、Cは複数結果を接続する再構成1題以上。表の例だけで最低数を満たしたとしない。全問に詳細解答を付ける。
+- [執筆規約](../DREAM_THEATER_AUTHORING_STANDARD.md)に従い、引用定理の版・節・番号・仮定・結論・適用を固定し、その定理自体の証明と帰結の証明を区別。次講の結果を使わないと閉じない箇所は先行補題を置くか明示的に証明保留する。
+- 分割ゲート：GCO1（一般複体・移送）、GCO6（修正局所項・大域列）、ETO11（Jacobian/Rosati）、BSD17–19（Euler系・降下）、CYC8–9（変形・Gysin）、RCG5–7（半径・座標・抽出）、RFL3/6/10/12（発展式・解析・評価）、PCP3/8/14–16/19–22/24–27（全計算・極限・手術・消滅）は特に過密の危険がある。主要補題の証明台帳を作り、別の中心問いとして必要なら分講。初回実装前ならID再設計可、公開済みIDは維持する。
+- 図は数学的対応・条件を可視化する。GCO/ETOは完全列・被覆、BSDは局所成分・isogeny、CYC/HCPは交叉・型・周期、RCG/M3T/RFL/PCPは距離・切断・時空間スケールを中心にする。数値実験は解析的結果の検算に選ぶ。
 
 ### ATOP — 位相幾何学 I–III（42講、独立PLAN）
 
@@ -186,95 +191,110 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 入口: GEO12–19、GA1–7、VAR4–8、GPDE、NPCGは必要箇所のみ。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| RCG1 | 曲率テンソル・Ricci・断面曲率の規約と次元3の恒等式 |
-| RCG2 | 測地線・距離関数・cut locusの障害とHessian比較 |
-| RCG3 | Jacobi場とRiccati方程式・Laplace比較 |
-| RCG4 | Bishop–Gromov体積比較・スケールと下限 |
-| RCG5 | 単射半径・共役半径・Cheeger型下界の証明責務 |
-| RCG6 | 局所Sobolev・等周・調和座標と正則性 |
-| RCG7 | pointed Cheeger–Gromov収束・幾何的コンパクト性 |
-| RCG8 | スケール変換・曲率導関数・pointed極限の例 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| RCG1 | 曲率テンソル・Ricci・断面曲率の規約と次元3の恒等式 | GEO12–19の曲率章 | 曲率作用素と符号、Ricci縮約、次元3の曲率恒等式を直交基底の対称性から証明。 | 定曲率・S²×Rの断面曲率、Ricci、R。 |
+| RCG2 | 測地線・距離関数・cut locusの障害とHessian比較 | RCG1、GEOの測地線 | 指数写像・cut locus・距離の滑らかさ、第二変分のindex formからHessian比較。必要なJacobi方程式を先に導入しRCG3で再利用。 | 球面対蹠点、双曲空間の距離Hessian、cut locus図。 |
+| RCG3 | Jacobi場とRiccati方程式・Laplace比較 | RCG2 | JacobiテンソルJとS=J'J^{-1}、Riccati式とtrace、Cauchy–SchwarzでLaplace比較。共役点前の可逆性。 | 平坦・球・双曲でJ,Sを解く。 |
+| RCG4 | Bishop–Gromov体積比較・スケールと下限 | RCG3 | 極座標JacobianとLaplace比較、cut timeを含む積分からBishop–Gromov単調性。Ricci下界・完備性・等号条件。 | 球体積比とスケール。 |
+| RCG5 | 単射半径・共役半径・Cheeger型下界の証明責務 | RCG2–4 | 単射半径と共役半径、Klingenberg型補題・Cheeger–Gromov–Taylor評価の仮定。短測地ループと体積・曲率の関係。 | 薄い平坦トーラス、体積下界の役割。 |
+| RCG6 | 局所Sobolev・等周・調和座標と正則性 | RCG4–5、GA/GPDEのSobolev・楕円評価 | 局所Sobolevのスケール、調和座標でRicciの主部、調和半径の仮定と楕円正則性。 | 平坦座標と非調和座標、一様楕円性。 |
+| RCG7 | pointed Cheeger–Gromov収束・幾何的コンパクト性 | RCG5–6 | pointed収束の埋込みとpullback、曲率導関数・基点単射半径から局所被覆・Arzelà–Ascoli・対角抽出。調和半径等の入力を明記。 | 拡大球の平坦極限、崩壊トーラス、GHとの違い。 |
+| RCG8 | スケール変換・曲率導関数・pointed極限の例 | RCG7、RCG1/4 | 計量λgの距離・体積・曲率・導関数のスケールを導出、基点正規化・極限条件。 | 球・円柱の拡大列、単射半径不足例。 |
 
 ### M3T — 3次元多様体論（12講）
 
 入口: ATOP、GEO1–9。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| M3T1 | 滑らかな閉3多様体・三角形分割・PL／smooth境界 |
-| M3T2 | handlebody・Heegaard分解・基本群の表示 |
-| M3T3 | 連結和・分離2球面・prime／irreducibleの違い |
-| M3T4 | sphere theorem・loop theoremの正確な適用（外部定理） |
-| M3T5 | prime分解・有限性・一意性の証明の骨格 |
-| M3T6 | Dehn surgery・solid torus・lens spaceの計算 |
-| M3T7 | 被覆・球面空間形・有限群作用 |
-| M3T8 | 3次元の八幾何と幾何構造の例 |
-| M3T9 | compressible／incompressible torusとJSJの位置付け |
-| M3T10 | 首の切断・球でcap・連結和の逆操作 |
-| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 |
-| M3T12 | 手術後消滅から初期多様体の連結和を復元し単連結で結論 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| M3T1 | 滑らかな閉3多様体・三角形分割・PL／smooth境界 | ATOP10–12、GEO1–3 | 閉滑らか3多様体、三角形分割・頂点link。MoiseのPL/smooth関係は引用、境界と閉を区別。 | 四面体境界、solid torus、頂点link図。 |
+| M3T2 | handlebody・Heegaard分解・基本群の表示 | M3T1、ATOP7–9 | handlebodyと自由群、Heegaard分解の存在入力、van Kampenで貼付曲線から群表示。 | S³・S²×S¹、meridian/longitude図。 |
+| M3T3 | 連結和・分離2球面・prime／irreducibleの違い | M3T2、ATOP7/34–37 | 連結和と分離球、van Kampenで自由積、primeとirreducibleを区別。 | S²×S¹の非分離球、切断図。 |
+| M3T4 | sphere theorem・loop theoremの正確な適用（外部定理） | M3T3、ATOPの基本群 | sphere theorem・loop theoremを向き付け・境界条件付きで引用。π2からessential sphere、圧縮円板への論理。 | handlebodyの圧縮円板、S²×S¹の球。 |
+| M3T5 | prime分解・有限性・一意性の証明の骨格 | M3T3–4 | Kneser有限性・Milnor一意性を明示し正規曲面の複雑度・交差除去の核心を説明。深い補題は原典指定。 | 球の切断・cap順序、自由積だけで一意性を証明しない。 |
+| M3T6 | Dehn surgery・solid torus・lens spaceの計算 | M3T2/5 | 境界トーラスの斜率・Dehn filling・SL2(Z)貼付、lens spaceの基本群とH1。 | L(p,q)の群、meridianの像、手術図。 |
+| M3T7 | 被覆・球面空間形・有限群作用 | M3T6、ATOP9 | 自由有限群作用・球面空間形、被覆群と位相。丸い球の等長作用、一般分類は引用。 | 巡回群作用、RP³、単連結なら群自明。 |
+| M3T8 | 3次元の八幾何と幾何構造の例 | M3T7、GEOの曲率 | Thurston八幾何の模型・等長作用・コンパクト商、局所幾何と大域位相。幾何化を前提にしない。 | 球、双曲、S²×R、Nil/Solの模型。 |
+| M3T9 | compressible／incompressible torusとJSJの位置付け | M3T4/6/8 | 圧縮可能トーラス・π1単射、JSJ定理の仮定を引用。有限消滅と長時間幾何化の境界。 | solid torusとT³のトーラス、切断図。 |
+| M3T10 | 首の切断・球でcap・連結和の逆操作 | M3T3/5 | S²の管状近傍を切断しcap。分離時の連結和と非分離時のS²×S¹因子を向き付け条件下で復元。 | 首を切る図、自由積とZ因子。 |
+| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 | M3T1/3/4、ATOPのホモロジー・双対 | 単連結閉向き付き3多様体のH2=0、低次Hurewiczを仮定付き引用または補講で所有、π2≅H2および2連結でπ3≅H3。非自明な掃引族の入口。 | S³のπ2とπ3の違い、掃引族と懸垂の図。 |
+| M3T12 | 手術後消滅から初期多様体の連結和を復元し単連結で結論 | M3T7/10–11 | 有限手術とdiscardの逆操作。許された成分の分類を入力とする条件付き位相補題として証明しPCPへの循環を作らない。 | 球面空間形・S²×S¹の自由積、単連結なら各因子S³。 |
 
 ### RFL — HamiltonのRicciフロー（16講）
 
 入口: RCG、GA、EVOL、GPDE、NPDE4–7。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
-|---|---|
-| RFL1 | Ricciフロー・定曲率空間・積計量・スケール |
-| RFL2 | 逆計量・体積要素・接続の変分 |
-| RFL3 | 曲率テンソル・Ricci・スカラー曲率の発展 |
-| RFL4 | 微分同相不変性と弱放物性 |
-| RFL5 | DeTurck trick・strict parabolicity |
-| RFL6 | 短時間存在と一意性：準線形放物系の入力と復元 |
-| RFL7 | スカラー最大値原理・曲率下限 |
-| RFL8 | テンソル最大値原理・不変凸錐 |
-| RFL9 | 3次元曲率作用素とHamilton–Ivey pinching I |
-| RFL10 | Hamilton–Ivey pinching II：ODE barrier・例外領域 |
-| RFL11 | Shi導関数評価 I：局所化とBernstein法 |
-| RFL12 | Shi導関数評価 II：高階帰納・完全性 |
-| RFL13 | 延長条件と有限時間特異点・point picking |
-| RFL14 | Hamiltonコンパクト性定理：時空間極限と単射半径 |
-| RFL15 | Ricci soliton・自己相似解・丸い球と円柱 |
-| RFL16 | Hamilton Harnack評価の主張・非負曲率・ancient解への接続 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| RFL1 | Ricciフロー・定曲率空間・積計量・スケール | RCG1/8、GAの計量 | ∂tg=−2Ric、Einstein計量のODE、定曲率・積計量・放物スケール。 | 丸いS^nの消滅時刻、円柱の半径と曲率。 |
+| RFL2 | 逆計量・体積要素・接続の変分 | RFL1、GEOの接続 | 一般変分hから逆計量・体積要素・Christoffelの変分を導きRicciフローへ代入。 | det微分、∂t dV=−R dV、定曲率で照合。 |
+| RFL3 | 曲率テンソル・Ricci・スカラー曲率の発展 | RFL2、RCG1 | 曲率変分・Bianchi・共変微分交換からRicciとスカラー発展、動く枠で曲率作用素の二次項。 | ∂tR=ΔR+2‖Ric‖²、球・円柱のODE。 |
+| RFL4 | 微分同相不変性と弱放物性 | RFL2–3 | Ricci線形化の主記号、Lie微分のgauge方向と退化、微分同相共変性。 | 平坦背景Fourier記号、純gaugeの核。 |
+| RFL5 | DeTurck trick・strict parabolicity | RFL4 | 背景接続差からDeTurckベクトル場、Lie微分を加えた主部g^{ab}∂ab g、符号とpullback ODE。 | 平坦背景線形化、微分同相復元図。 |
+| RFL6 | 短時間存在と一意性：準線形放物系の入力と復元 | RFL5、EVOL/GPDE/NPDE | 閉多様体の正定値初期計量、準線形強放物系の局所存在・一意性を正確引用。DeTurck復元とRicci側一意性に必要なgauge/調和写像熱流。 | 一様楕円性と半線形定理の不足。 |
+| RFL7 | スカラー最大値原理・曲率下限 | RFL3/6、GPDEの最大値原理 | スカラー最大値原理とODE比較、‖Ric‖²≥R²/nから下限。非コンパクトは別仮定。 | 負の下限の積分、定曲率で等号。 |
+| RFL8 | テンソル最大値原理・不変凸錐 | RFL3/7 | ベクトル束上の不変凸集合・平行移動・反応ODEの接錐条件からテンソル最大値原理。 | PSD錐の支持超平面、成分別適用の誤り。 |
+| RFL9 | 3次元曲率作用素とHamilton–Ivey pinching I | RFL8、RCG1 | 3次元曲率作用素の固有値ODE、動く枠の規約、負の最小固有値とスカラー、Hamilton–Ivey領域。 | 定曲率・円柱・混合符号の反応項。 |
+| RFL10 | Hamilton–Ivey pinching II：ODE barrier・例外領域 | RFL9 | 時間依存barrierの微分と場合分け、初期下限・対数の定義域・不変領域、高曲率極限の非負性。 | 負固有値と尺度変換後の評価。 |
+| RFL11 | Shi導関数評価 I：局所化とBernstein法 | RFL3/7、RCG4/6 | Bochner型不等式とt‖∇Rm‖²+A‖Rm‖²、cutoffを用いる最大値原理。 | 時間・曲率スケールとcutoff交差項。 |
+| RFL12 | Shi導関数評価 II：高階帰納・完全性 | RFL11 | 高階∇^m Rmの発展・積項・帰納重み、完全非コンパクトでの局所化条件。 | m=2の交差項、t^{-m/2}の指数。 |
+| RFL13 | 延長条件と有限時間特異点・point picking | RFL6/11–12 | 曲率有界→高階評価→計量極限→延長。特異時刻列・point pickingの選択。 | Type I/II、球・円柱、曲率発散だけで型を決めない。 |
+| RFL14 | Hamiltonコンパクト性定理：時空間極限と単射半径 | RFL12–13、RCG7–8 | Hamilton compactnessの共通時間区間・基点単射半径・曲率上界、空間収束・Shi・時空間抽出。 | 球のblow-up、崩壊の反例。 |
+| RFL15 | Ricci soliton・自己相似解・丸い球と円柱 | RFL1/5/14 | gradient soliton方程式と自己相似解のpullback・スケール、shrinking/steady/expanding。 | Gaussian、丸い球、円柱への代入。 |
+| RFL16 | Hamilton Harnack評価の主張・非負曲率・ancient解への接続 | RFL8/12/15 | Hamilton微分Harnackの非負曲率作用素・完備性等の仮定を引用、ancient解への時間始点の極限。 | Rの時間単調性、非負条件の役割。 |
 
 ### PCP — PerelmanのRicciフローとPoincaré予想（30講）
 
 入口: RFL、M3T、VAR、GA、RCG。実際の直接prerequisiteは章ごとに最小化する。
 
-| 講 | 内容・証明責務 |
+| 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
+|---|---|---|---|---|
+| PCP1 | 共役熱方程式・測度の保存・後退時間 | RFL2–3/6 | 後退時間τ、共役熱方程式∂tu=−Δu+Ru、積分保存、u=(4πτ)^{-n/2}e^{-f}からfの式。 | 平坦熱核、丸い球の一様密度。 |
+| PCP2 | F汎関数の第一変分と単調性 | PCP1、VARの変分 | Fの変分を部分積分し測度固定のgradientと単調式を導く。 | Einstein例、Hess項と微分同相。 |
+| PCP3 | Wエントロピー・規格化・単調性の全計算 | PCP1–2、RFL3 | Wの規格化・τ'=-1・fの発展、Bochnerと部分積分から平方積分の単調式を全展開。等号shrinker。 | Gaussian・球のW、係数。過密なら分講。 |
+| PCP4 | mu／nu汎関数・下界・スケール不変性 | PCP3、GAのSobolev | μのinfimumとν、尺度不変性・単調性、固定初期計量での有限時間τ範囲の下界。 | 定数試験関数、μとWを区別。 |
+| PCP5 | 閉多様体の局所非崩壊 I：テスト関数と対数Sobolev | PCP4、RCG4/6 | 曲率上界球のcutoff・L²正規化、体積比小ならWが負に発散する評価。 | 勾配・entropy・体積比の尺度別評価。 |
+| PCP6 | 局所非崩壊 II：局所化・曲率上界・背理法 | PCP5 | 有限時間閉フローのκ非崩壊を背理法で証明、空間曲率上界版と放物近傍版の仮定を区別。 | 下界不等式、初期計量と時間上限。 |
+| PCP7 | L長さ・第一変分・L測地線 | PCP1、RFL2/3、RCG2 | L長さ・τ=0端点と再パラメータ化、変動計量の第一変分・Euler–Lagrange。 | Euclidでl=d²/(4τ)、端点項・曲線図。 |
+| PCP8 | L長さの第二変分とreduced distance不等式 | PCP7、RCG3 | L第二変分・L-Jacobi場・cut locus、lの微分不等式とbarrier/distributionへの延長。 | 平坦lの勾配・Laplacian、非微分可能点。 |
+| PCP9 | reduced volume単調性とrigidity | PCP8 | reduced volumeの密度とJacobian、微分不等式から単調性、積分境界・非コンパクト条件と等号。 | Gaussian積分1、時間の向き、lとfの差。 |
+| PCP10 | point picking・parabolic rescaling・特異点極限 | PCP6/9、RFL10/13–14 | point picking・放物拡大、局所曲率上界・非崩壊・単射半径からpointed極限、ancient性の時間条件。 | 球・円柱の拡大と時間軸。 |
+| PCP11 | 3次元kappa解の定義・pinching・非崩壊 | PCP10、RFL16 | 3次元κ解の完備・ancient・有界非負曲率・正スカラー・全尺度非崩壊、pinchingからの継承。 | 球・円柱、平坦除外。 |
+| PCP12 | kappa解の曲率比較・Harnack・局所微分評価 | PCP11、RFL12/16 | 距離に応じた曲率比較・Harnack・局所微分評価の依存を原典で固定。 | ∇R/R^{3/2}と∂tR/R²の尺度不変性。 |
+| PCP13 | 非コンパクトkappa解の漸近縮小解・体積比 | PCP9/11–12 | 遠い過去の基点選択・非崩壊・コンパクト性、等号から漸近shrinker、非コンパクトκ解の漸近体積比零。 | 円柱の体積成長、極限存在と一意性。 |
+| PCP14 | kappa解の標準近傍：neck／cap／compact | PCP12–13、RFL15 | ε-neck・cap・compact近傍と曲率規格化・微分制御、分類/構造補題を分離し標準近傍の帰結。 | 円柱とcapの断面、ε-closeの条件。 |
+| PCP15 | 標準近傍定理 I：反証列・blow-up極限 | PCP10–14 | 標準近傍定理の反証列・最初の悪点・point picking・κ極限の局所曲率制御、循環排除。 | 時間と曲率の台帳、極限との矛盾。 |
+| PCP16 | 標準近傍定理 II：スケールと時間の一様性 | PCP15 | εとr(T)の量化、局所曲率比較・時間一様性、極限近傍から有限段への移送。 | 閾値表、点別rと一様r。 |
+| PCP17 | 標準解・capモデルの構成と存続 | PCP14–16、RFL6/12 | 非コンパクト標準cap計量、回転対称性・曲率、標準解の存在・寿命・局所比較の入力。 | warped productの断面曲率、cap接合図。 |
+| PCP18 | 手術パラメータ：epsilon、r、delta、hと切断曲率 | PCP16–17、RFL10 | ε,r,δ,h,Dの階層・cutoff curvature、δ-neck選択補題と尺度・時間依存。 | h≪r、h^{-2}とD h^{-2}。 |
+| PCP19 | strong neckの同定・切断・cap貼付と曲率制御 | PCP18、M3T10 | strong δ-neckの時空間条件、切断・cap貼付・計量補間とpinching評価を原典補題で追う。 | 切断前後図、warped関数と曲率符号。 |
+| PCP20 | 手術後の標準近傍と短時間局所制御 | PCP17/19 | 手術直後の標準近傍、標準解との比較、影響範囲の局所時空間評価。 | cap中心からの距離・時間尺度。 |
+| PCP21 | 手術付き非崩壊定理：L曲線と手術障害 | PCP9/18–20 | admissible L曲線と手術境界、手術接近曲線のL下界、非崩壊の帰納。滑らかフローのWを無条件使用しない。 | 時空間図、回避曲線と閾値。 |
+| PCP22 | 帰納的手術フロー存在：パラメータ選択と局所有限性 | PCP19–21、PCP15–16 | 手術フロー存在の帰納、区間別パラメータ選択・非循環性・局所有限性の論証。 | 区間ごとの依存図、量化順。 |
+| PCP23 | 体積減少・discardされる成分・有限時間の手術数 | PCP22、M3T7/10 | 体積発展・手術で失う体積下界、有限時間区間でh下界を確保し手術数有限を導く。 | 体積不等式、h→0の危険。 |
+| PCP24 | 極小曲面／minimax幅の定義と正値性 | PCP22、M3T11、VARの極小曲面 | 球面掃引族・非自明なπ3類、幅の定義と正値性、minimax存在・正則性の入力を固定。 | S³緯度球掃引、零幅の障害。 |
+| PCP25 | 球面積の変分・Gauss–Bonnet・幅の微分不等式 | PCP24、RFL2/7 | 極小球の面積変分・Gauss方程式・Gauss–Bonnet、dA/dt≤−4π−R_min A/2。幅の上Dini導関数への移行と多重度。 | 丸いS³で係数、面積とenergyの差。 |
+| PCP26 | 手術を跨ぐ幅の制御・掃引族の変形 | PCP19/24–25、M3T10 | 手術時の掃引族移送・cap内変形・面積/energy増分を、採用する消滅ルートの補題と照合。 | 首を跨ぐ球面族、手術前後の上界。 |
+| PCP27 | 有限時間消滅：微分不等式の積分と位相条件 | PCP23/25–26 | R_min≥−3/(2(t+C))型評価、積分因子(t+C)^(-3/4)から有限時間矛盾。手術時補正・位相条件を確認。 | 積分発散とDini不等式の適用。 |
+| PCP28 | 消滅した成分の位相分類・連結和復元 | PCP22–23/27、M3T7/10/12 | discard成分の位相分類・標準近傍の貼合せ、球面空間形・S²×S¹等の許容因子を向き付け条件下で列挙。 | neck-cap接続グラフ、連結和復元図。 |
+| PCP29 | Poincaré予想の完全な論理鎖と依存監査 | PCP27–28、M3T12 | 閉単連結→手術→有限消滅→連結和→自由積→自明群の球面空間形を論証。 | RP³・S²×S¹・ホモロジー球面との区別。 |
+| PCP30 | 幾何化の長時間側との区別・総合証明・典型的循環の排除 | PCP1–29 | 補助定理・引用・仮定・規格化・手術時刻を台帳で総点検、長時間幾何化の境界を明示。 | 欠落仮定を補う総合証明、別の消滅ルートとの比較。 |
+
+## 4.1 文献の割付けと実装時の証明台帳
+
+既掲文献を講義単位の担当に割り当てる。公開目次・著者ページを基準にした設計であり、全証明を精査済みという意味ではない。PCPでは一つの有限時間消滅ルートを固定し、Morgan–Tian第4部とColding–Minicozzi型幅の議論を無条件に混ぜない。採用する幅・手術時の移送・位相仮定・微分不等式を同じルート内で照合し、必要ならPCP24–27を再編する。
+
+| 担当 | 参照する箇所（節番号は実装時に版と照合） |
 |---|---|
-| PCP1 | 共役熱方程式・測度の保存・後退時間 |
-| PCP2 | F汎関数の第一変分と単調性 |
-| PCP3 | Wエントロピー・規格化・単調性の全計算 |
-| PCP4 | mu／nu汎関数・下界・スケール不変性 |
-| PCP5 | 閉多様体の局所非崩壊 I：テスト関数と対数Sobolev |
-| PCP6 | 局所非崩壊 II：局所化・曲率上界・背理法 |
-| PCP7 | L長さ・第一変分・L測地線 |
-| PCP8 | L長さの第二変分とreduced distance不等式 |
-| PCP9 | reduced volume単調性とrigidity |
-| PCP10 | point picking・parabolic rescaling・特異点極限 |
-| PCP11 | 3次元kappa解の定義・pinching・非崩壊 |
-| PCP12 | kappa解の曲率比較・Harnack・局所微分評価 |
-| PCP13 | 非コンパクトkappa解の漸近縮小解・体積比 |
-| PCP14 | kappa解の標準近傍：neck／cap／compact |
-| PCP15 | 標準近傍定理 I：反証列・blow-up極限 |
-| PCP16 | 標準近傍定理 II：スケールと時間の一様性 |
-| PCP17 | 標準解・capモデルの構成と存続 |
-| PCP18 | 手術パラメータ：epsilon、r、delta、hと切断曲率 |
-| PCP19 | strong neckの同定・切断・cap貼付と曲率制御 |
-| PCP20 | 手術後の標準近傍と短時間局所制御 |
-| PCP21 | 手術付き非崩壊定理：L曲線と手術障害 |
-| PCP22 | 帰納的手術フロー存在：パラメータ選択と局所有限性 |
-| PCP23 | 体積減少・discardされる成分・有限時間の手術数 |
-| PCP24 | 極小曲面／minimax幅の定義と正値性 |
-| PCP25 | 球面積の変分・Gauss–Bonnet・幅の微分不等式 |
-| PCP26 | 手術を跨ぐ幅の制御・掃引族の変形 |
-| PCP27 | 有限時間消滅：微分不等式の積分と位相条件 |
-| PCP28 | 消滅した成分の位相分類・連結和復元 |
-| PCP29 | Poincaré予想の完全な論理鎖と依存監査 |
-| PCP30 | 幾何化の長時間側との区別・総合証明・典型的循環の排除 |
+| GCO1–4 / 5–8 | Milne, Arithmetic Duality Theorems I: Galois cohomology, local/global duality；Cassels–TateはAbelian varietiesに関する該当節を固定 |
+| ETO1–5 / 6–12 | Milne, [Lectures on Etale Cohomology](https://www.jmilne.org/math/CourseNotes/) のエタール射・層・基本性質、proper/smooth base change、双対・跡公式。曲線のWeil証明はAbelian Varietiesの偏極・Rosati/Frobeniusも照合 |
+| BSD2–8 / 12–19 | Silverman, Advanced Topics: local heights, arithmetic surfaces, Tate curve, complex multiplication；Gross–Zagier/Kolyvaginは一次定理と非消滅定理を別々に記録 |
+| CYC1–12 | Fulton, Intersection Theory：rational equivalence、divisors、vector bundles、normal cones、deformation、refined intersection、cycle map |
+| HCP1–12 | Voisin I/II：Hodge structures、cycle classes、Lefschetz、intermediate Jacobian、variation；混合Hodgeと整数反例は原典の該当定理 |
+| RCG1–8 / RFL1–16 | Topping、Chow–Knopf、Chow–Lu–Ni：comparison、injectivity、convergence、evolution equations、maximum principles、derivative estimates |
+| M3T1–12 | Hatcher, Notes on Basic 3-Manifold Topology：prime decomposition、compression、surgery；Moiseとsphere/loop theoremは別途引用 |
+| PCP1–16 / 17–23 / 24–30 | Morgan–Tian, [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/) 第1–2部の幾何・非崩壊・極限、第3部の手術、第4部の消滅・位相；[Kleiner–Lott](https://math.berkeley.edu/~lott/ricciflow/perelman) は比較用 |
 
 ## 5. 依存順と独立着手可能性
 
@@ -289,7 +309,7 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 ```
 
 - ATOP1（以後は必要前提が揃い次第）, RCG1, BSD1–7は必要な完成前提から先行着手できる。ATOP29でExt/Torを使う際はCATB7-05の完成を確認し、Torが不足するならATOP29で必要な分解・Torの定義と計算を所有する。GCO1–4とETO1–3は独立する範囲を切り、まだ存在しない章からの逆参照を禁止。
-- M3Tの早い講はATOP1–12の該当講で着手可。M3T11のπ2≅H2にはHTOP6を参照し、ATOP26の次数1と混同しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
+- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。現mainにHTOP6の実章は存在しないため前提に登録せず、低次Hurewicz定理を条件付きで引用（または先行補講で証明）し、ATOP26の次数1と混同しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
 - GCOとBSDの早い実曲線・モデル講を並行実施可。BSD18/19はGCOの双対・局所条件とBSD12–17を必要とする。ETOはBSD階数0/1定理の必須全履修にしない。
 - RHP1–23は既存planの着手順維持。RHP24–25ではGCO1–7を補強参照、RHP28ではETO5/9等を必要に応じ参照。ただしこれらを根拠に高ランク局所大域対応や未解決の研究補題を証明済み扱いしない。RHPの今の34講を止めず、既存の直接前提・条件付き研究講読の境界を保持。実際に依存する章が完成した時点でRHP planの直接参照を最小差分で追記。
 - HCP9–10の周期写像はDEF1-12/13へリンク。HCP4の低次元証明はHCP9以降を必要としない。HCP12のモチーフ・Tate予想の一般理論は発展先で、全講義化は本planの外。
@@ -310,8 +330,8 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 
 ## 7. 状態管理・次作業
 
-本作業は設計のみなので plans/ に置き、既存planを移動せず、未実装章・系列manifest・公開目次・global knowledge DAGを先行登録しない。初回実装時に系列manifestを作る。ATOP単独の着手では独立PLANのみをplans_progressへ移動し、本横断planと一般化Poincaré planの直接リンクを更新する。他の9系列の初回実装時に本横断planをplans_progressへ移動し、直接参照するmanifestと独立ATOP PLANへの相対リンクを同時更新。既存RHP/数論planは独立に維持し、重複章やID変更は作らない。新規10系列全講（ATOPは独立PLANで完成判定）と横断証明責務・索引・CI完了後だけdoneへ移動する。
+本作業は設計のみなので plans/ に置き、既存planを移動せず、未実装章・系列manifest・公開目次・global knowledge DAGを先行登録しない。初回実装時に系列manifestを作る。GCO1の場合はGCO1–8の表と実在IDの衝突を確認し、直接前提（特にIWA18のDEF-01/07、CATB7-01/05と必要なANF章）の本文・anchorを照合してからGCO.yamlを登録する。GCO1が完了したら次はGCO2。設計だけの今回の改訂ではmanifest、章本文、索引、進捗statusを先行作成しない。ATOP単独の着手では独立PLANのみをplans_progressへ移動し、本横断planと一般化Poincaré planの直接リンクを更新する。残り9系列のうち最初の実装時に本横断planをplans_progressへ移動し、直接参照するmanifestと独立ATOP PLANへの相対リンクを同時更新。既存RHP/数論planは独立に維持し、重複章やID変更は作らない。新規10系列全講（ATOPは独立PLANで完成判定）と横断証明責務・索引・CI完了後だけdoneへ移動する。
 
-優先順: ATOP1、RCG1、BSD1を独立先行 → GCO（CATB7の必要講完了後）→ CYC/HCP、M3T/RFL/PCP、BSD後半 → ETO共有発展を並行。RHPの研究講読は現在の34講の正本に従う。
+優先順: ATOP1、RCG1、BSD1を独立先行 → GCO（CATB7は全5講完成済み。GCO1の直接前提の本文照合後に着手）→ CYC/HCP、M3T/RFL/PCP、BSD後半 → ETO共有発展を並行。RHPの研究講読は現在の34講の正本に従う。
 
 監査残差: 既存全章の本文/knowledge.yamlと全依存辺の機械的閉包検査は未実施。対象新講着手時に直接前提の定義・定理・証明を再確認し、既存不足・重複を発見したら講数変更を記録する。本計画は教材の設計値を確定したもので、既存数学全体の再査読完了を宣言するものではない。
