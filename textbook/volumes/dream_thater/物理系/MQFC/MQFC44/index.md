@@ -51,7 +51,26 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（局所場の次数付き多項式代数）**
-> 四次元時空の各場成分 $X=A_\mu^a,B^a,c^a,\bar c^a$ と多重添字 $I$ の組に対し、形式変数 $\partial^I X$ を一つずつ用意し、複素数上の多項式を考える。これらは交換関係以外には独立な生成元とし、運動方程式は課さない。生成元 $A,B$ はghost数0の偶元、$c$ はghost数1の奇元、$\bar c$ はghost数 $-1$ の奇元とする。偶の生成元はすべての元と可換、奇の生成元同士は反交換する。各微分生成元のghost数は元の場のghost数と同じとし、積では加算する。この代数を $\mathcal P=\bigoplus_n\mathcal P^n$ とする。
+> 四次元時空の各場成分と多重添字の組に対し、形式変数
+
+$$
+\partial^I X,\qquad X\in\{A_\mu^a,B^a,c^a,\bar c^a\}
+$$
+
+> を一つずつ用意し、複素数上の多項式を考える。これらは交換関係以外には独立な生成元とし、運動方程式は課さない。
+> 生成元のghost数は
+
+$$
+\operatorname{gh}(A)=\operatorname{gh}(B)=0,\qquad
+\operatorname{gh}(c)=1,\quad \operatorname{gh}(\bar c)=-1
+$$
+
+> とする。偶奇はghost数を2で割った剰余で決まり、偶の生成元はすべての元と可換、奇の生成元同士は反交換する。
+> 各微分生成元のghost数は元の場のghost数と同じとし、積では加算する。この代数を次の直和で表す。
+
+$$
+\mathcal P=\bigoplus_{n\in\mathbb Z}\mathcal P^n.
+$$
 > 各元は有限個の生成元を含む有限和である。全微分 $\partial_\mu$ は偶の導分として、生成元 $\partial^I X$ を $\partial^{I+e_\mu}X$ へ送る。
 <!-- formal-statement-end -->
 
