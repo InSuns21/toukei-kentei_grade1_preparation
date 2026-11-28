@@ -8,23 +8,47 @@
 
 時空は四次元Minkowski時空、計量は $(-,+,+,+)$ とする。
 
-色添字 $a,b,c,d,e$ は $1,\dots,\dim\mathfrak{su}(N)$、時空添字は $0,\dots,3$ を走る。$N\ge2$ とし、実数の結合定数を $g$ とする。
+$N\ge2$ を固定する。色添字（内部方向の基底番号）$a,b,c,d,e$ は $1,\dots,N^2-1$、時空添字 $\mu,\nu$ は $0,\dots,3$ を走る。反復する色添字は和を取る。実数の結合定数を $g$ とし、代数的な計算では $g=0$ も許す。時空座標は $x^0=t,x^1,x^2,x^3$、$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定して微分する記号である。計量の逆行列の成分を $\eta^{\mu\nu}$ と書き、時空添字を上げた微分 $\partial^\mu=\sum_\nu\eta^{\mu\nu}\partial_\nu$ と区別する。
 
-色成分の規約は [QFT28の共変微分](../../QFT/QFT28/index.md#def-qft28-covariant-derivative) と [随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) に合わせる。構造定数 $f^{abc}$ は完全反対称で、基底のLie括弧のJacobi恒等式を満たす。
+色成分の規約は [QFT28のSU(N)ゲージ場と基本表現の共変微分](../../QFT/QFT28/index.md#def-qft28-covariant-derivative) に合わせる。Hermitian生成子 $T^a$ は $\operatorname{tr}(T^aT^b)=\delta^{ab}/2$、行列交換子は $[T^b,T^c]_{\rm mat}=if^{bca}T^a$ を満たす。ここで $\delta^{ab}$ はKroneckerのデルタ、$f^{abc}$ は完全反対称な実構造定数である。数学的なLie環 $\mathfrak{su}(N)$ では、反Hermitian基底 $E_a=-iT^a$ を選べば
 
-Grassmann係数を許した括弧は成分で $[u,v]^a=f^{abc}u^bv^c$ と書く。
+$$
+[E_b,E_c]_{\rm mat}=-[T^b,T^c]_{\rm mat}
+=f^{bca}E_a=f^{abc}E_a.
+$$
 
-[非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は $\partial_\mu\omega+g[A_\mu,\omega]$ と表せる。二つの偶の変換を交換すると、一般には零にならない。パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
+この基底の [Lie環の定義とJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) に従い、色成分の括弧を次で表す。Grassmann係数、すなわち後で指定する偶・奇の係数を許す場合にも、係数の積の順序を保って同じ式で定める。
 
-まず多項式の変数を整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数の平方は零である。場 $A_\mu^a$ と補助場 $B^a$ のghost数は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$。積のghost数は和、偶奇 $|X|$ はghost数の2を法とする剰余とする。同じghost数の項を足したものを斉次元とする。
+$$
+[u,v]^a=\sum_{b,d} f^{abd}u^bv^d.
+$$
 
-局所的な密度には微分も現れる。例えば $\partial_1 A_2^a$ を $A_2^a$ と別の形式変数と見なすと、微分を含む密度を多項式として扱える。多重添字 $I=(i_0,i_1,i_2,i_3)$ は非負整数の組、$\partial^I$ は対応する座標微分の積である（ここで上付き $I$ は計量による添字上げではない）。$e_\mu$ は第 $\mu$ 成分だけが1の多重添字とする。
+左辺の $a$ は自由な色添字である。例えば $SU(2)$ で $E_1,E_2$ に対応する係数を選ぶと、$[u,v]^3=f^{312}=1$ となる。これはHermitian行列の交換子そのものではなく、色成分の括弧である。[QFT28の随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の行列表示 $\mathcal D_\mu$ に $v^aT^a$ を入れると
+
+$$
+\mathcal D_\mu(v^aT^a)
+=(\partial_\mu v^a+g f^{abd}A_\mu^bv^d)T^a.
+$$
+
+従って色成分に作用する演算子を $D_\mu v=\partial_\mu v+g[A_\mu,v]$ と書く。これはQFT29の $\mathscr D_\mu$ に相当し、QFT28の物質場に作用する基本表現の $D_\mu$ とは区別する。
+
+$g\ne0$ の [非可換ゲージ変換の共変性](../../QFT/QFT28/index.md#thm-qft28-gauge-covariance) の無限小版では、偶のパラメータ $\omega$ によって $A_\mu$ の変化は $\partial_\mu\omega+g[A_\mu,\omega]$ と表せる。二つの偶の変換を交換すると、一般には零にならない。パラメータを反交換する奇の変数 $c^a$（ghost）に替え、その変数自身にも変換を与えるのがBRSTの工夫である。
+
+まず [QFT29のBRST変換](../../QFT/QFT29/index.md#def-qft29-brst) で使ったghost・反ghost・補助場を、多項式の変数として整える。偶の変数は互いに可換、奇の変数は互いに反交換し、偶と奇は可換とする。特に奇変数 $\theta$ について $\theta^2=-\theta^2$ であり、複素数上では2で割れるので $\theta^2=0$ である。場 $A_\mu^a$ と補助場 $B^a$ のghost数は0、ghost $c^a$ は1、反ghost $\bar c^a$ は $-1$。積のghost数は和、偶奇 $|X|$ はghost数の2を法とする剰余とする。ghost数を $\operatorname{gh}(X)$ と書く。同じghost数の単項式を足したものを斉次元とする。ghost数 $n$ の斉次元と零元からなる部分空間を $\mathcal P^n$ と書けば、有限和としての次数分解ができる。
+
+局所的な密度には微分も現れる。例えば $\partial_1 A_2^a$ を $A_2^a$ と別の形式変数と見なすと、微分を含む密度を多項式として扱える。[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) の同一点での微分の組を形式変数として扱う。多重添字 $I=(i_0,i_1,i_2,i_3)$ は非負整数の組とし、
+
+$$
+\partial^I=\partial_0^{i_0}\partial_1^{i_1}\partial_2^{i_2}\partial_3^{i_3}
+$$
+
+とする。上付き $I$ は計量による添字上げではない。$e_\mu$ は第 $\mu$ 成分だけが1の多重添字、$I=0$ は微分なしを表す。混合偏微分は順序を交換して同じ生成元とする。導分とは線形で積の微分則を満たす演算子であり、全微分は場の各形式微分の添字を一つ増やし、積には通常のLeibniz則で作用する。
 
 <a id="def-mqfc44-jet-algebra"></a>
 
 <!-- formal-statement-start -->
 > **定義（局所場の次数付き多項式代数）**
-> 四次元時空の場 $A_\mu^a,B^a,c^a,\bar c^a$ とすべての形式微分 $\partial^I$ を生成元とし、複素数上の多項式を考える。生成元 $A,B$ はghost数0の偶元、$c$ はghost数1の奇元、$\bar c$ はghost数 $-1$ の奇元とする。偶の生成元はすべての元と可換、奇の生成元同士は反交換する。各微分生成元のghost数は元の場のghost数と同じとし、積では加算する。この代数を $\mathcal P=\bigoplus_n\mathcal P^n$ とする。
+> 四次元時空の各場成分 $X=A_\mu^a,B^a,c^a,\bar c^a$ と多重添字 $I$ の組に対し、形式変数 $\partial^I X$ を一つずつ用意し、複素数上の多項式を考える。これらは交換関係以外には独立な生成元とし、運動方程式は課さない。生成元 $A,B$ はghost数0の偶元、$c$ はghost数1の奇元、$\bar c$ はghost数 $-1$ の奇元とする。偶の生成元はすべての元と可換、奇の生成元同士は反交換する。各微分生成元のghost数は元の場のghost数と同じとし、積では加算する。この代数を $\mathcal P=\bigoplus_n\mathcal P^n$ とする。
 > 各元は有限個の生成元を含む有限和である。全微分 $\partial_\mu$ は偶の導分として、生成元 $\partial^I X$ を $\partial^{I+e_\mu}X$ へ送る。
 <!-- formal-statement-end -->
 
@@ -47,10 +71,10 @@ $$
 +A_1^1\partial_1\partial_2c^2
 $$
 
-となる。両項ともghost数1を保つ。形式微分の添字を一つ増す規則と積の微分則で計算が閉じる。
+となる。両項ともghost数1を保つ。形式微分の添字を一つ増す規則と積の微分則で計算が閉じる。例えば $B^1B^2$ は偶の生成元同士の積なので $B^2B^1$ に等しく、$B^1\bar c^1=\bar c^1B^1$ でもある。以上の例は有限個の独立な生成元の積からなり、偶奇による交換、次数、全微分の各条件を具体的に満たす。
 <!-- definition-example-end -->
 
-[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) と同じ発想で、密度 $p\in\mathcal P$ を滑らかなコンパクト支持の試験関数 $h$ で平均し、$\int h(x)p(x)\,d^4x$ と書ける。本講の計算は密度の形式代数上で行い、必要なときだけこの積分へ線形に延ばす。まだ [自由場のスター積](../MQFC38/index.md#def-mqfc38-star) を使って量子積へ変形してはいない。
+[局所汎関数](../MQFC37/index.md#def-mqfc37-local-functional) と同じ発想で、密度 $p\in\mathcal P$ を滑らかなコンパクト支持の試験関数 $h$ を掛けて積分し、$\int h(x)p(x)\,d^4x$ と書ける。本講の計算は密度の形式代数上で行い、必要なときだけこの積分へ線形に延ばす。まだ [自由場のスター積](../MQFC38/index.md#def-mqfc38-star) を使って量子積へ変形してはいない。
 
 ## 2. 奇の導分と二回作用の計算
 
@@ -71,7 +95,19 @@ $$
 s\bar c=B,\qquad sB=0.
 $$
 
-微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、$XY-(-1)^{|X||Y|}YX$ に $s$ を掛け、$sX,sY$ の偶奇をそれぞれ $|X|+1,|Y|+1$ として並べ直せば、$(sX)Y$ の係数は $1-1$、$X(sY)$ の係数は $(-1)^{|X|}-(-1)^{|X|}$ になる。従って生成元の順序によらず導分が定まる。
+微分生成元への作用は $s(\partial^I X)=\partial^I(sX)$ と定める。$A_\mu,B$ は偶、$c,\bar c$ は奇なので、すべての非零像はghost数が1だけ増え、偶奇が反転する。積の交換関係にも整合する。実際、$XY-(-1)^{|X||Y|}YX$ に $s$ を掛け、$sX,sY$ の偶奇をそれぞれ $|X|+1,|Y|+1$ として並べ直せば、$x=|X|,y=|Y|$ と略すと、並べ直した第二の積は
+
+$$
+\begin{aligned}
+(-1)^{xy}s(YX)
+&=(-1)^{xy}(sY)X+(-1)^{xy+y}Y(sX)\\
+&=(-1)^{xy+(y+1)x}X(sY)\\
+&\quad+(-1)^{xy+y+y(x+1)}(sX)Y\\
+&=(-1)^xX(sY)+(sX)Y.
+\end{aligned}
+$$
+
+従って差は零になる。従って生成元の順序によらず導分が定まる。
 
 QFT29の [古典BRST変換のoff-shell冪零性](../../QFT/QFT29/index.md#thm-qft29-brst-nilpotent) は場の生成元について $s^2=0$ を与える。ここでは、その代数的機構を微分と積にまで追う。
 
@@ -115,9 +151,9 @@ $$
 +f^{adc}f^{deb})c^bc^cc^e.
 $$
 
-括弧内は [Lie括弧のJacobi恒等式](../../../幾何系/GEO/GEO5/index.md#thm-geo5-bracket-identities) の基底成分（$[[T_b,T_c],T_e]$ とその巡回和）なので零である。
+括弧内は [Lie環のJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) の基底成分（$[[E_b,E_c],E_e]$ とその巡回和）なので零である。
 
-次に $D_\mu u=\partial_\mu u+g[A_\mu,u]$ と置く（[随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) の成分規約）。$A_\mu$ は偶である。[Lie 括弧の基本恒等式（Jacobi恒等式）](../../../幾何系/GEO/GEO5/index.md#thm-geo5-bracket-identities) から $[A_\mu,[u,v]]=[[A_\mu,u],v]+[u,[A_\mu,v]]$ が成り立つので、通常の微分の積則と合わせると
+次に第1節で導入した色成分の [随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) $D_\mu u=\partial_\mu u+g[A_\mu,u]$ を用いる。$A_\mu$ は偶である。[Lie環のJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) から $[A_\mu,[u,v]]=[[A_\mu,u],v]+[u,[A_\mu,v]]$ が成り立つので、通常の微分の積則と合わせると
 
 $$
 D_\mu[u,v]=[D_\mu u,v]+[u,D_\mu v].
@@ -201,7 +237,16 @@ s_1p=(\partial_1 A_2^2)c^3+A_2^2\partial_1c^3
 -(\partial_1 A_2^3)c^2-A_2^3\partial_1c^2.
 $$
 
-各項はghost数1であり、$s_0p+gs_1p$ は実際に $\partial_1(sA_2^1)$ に一致する。$s_0,s_1$ の符号付き積則は第2節と同じ交換関係の確認で全多項式に延びる。
+各項はghost数1であり、$s_0p+gs_1p$ は実際に $\partial_1(sA_2^1)$ に一致する。積でも確認しよう。$X=\bar c^1 A_2^2$ は奇でghost数 $-1$ である。定義表の各列を用いると
+
+$$
+\begin{aligned}
+s_0X&=B^1A_2^2-\bar c^1\partial_2c^2,\\
+s_1X&=-\bar c^1[A_2,c]^2.
+\end{aligned}
+$$
+
+どちらもghost数0の偶元であり、負号は左の因子が奇であることから出る。各生成元上で次数を1上げることと、第2節で示した交換関係の保存を合わせれば、両方の奇の導分が全多項式に定まる。
 <!-- definition-example-end -->
 
 <a id="prop-mqfc44-split-relations"></a>
@@ -341,11 +386,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-曲率の定義に $s$ を掛ける。$A_\mu$ は偶なので
+曲率の定義に $s$ を掛ける。$A_\mu$ は偶であり、$s$ は全微分と交換するので
 
 $$
-sF_{\mu\nu}=D_\mu(sA_\nu)-D_\nu(sA_\mu)
-=(D_\mu D_\nu-D_\nu D_\mu)c.
+\begin{aligned}
+sF_{\mu\nu}
+&=\partial_\mu(sA_\nu)-\partial_\nu(sA_\mu)\\
+&\quad+g[sA_\mu,A_\nu]+g[A_\mu,sA_\nu]\\
+&=D_\mu(sA_\nu)-D_\nu(sA_\mu).
+\end{aligned}
+$$
+
+最後の行では $[sA_\mu,A_\nu]=-[A_\nu,sA_\mu]$ とした。[BRST変換](../../QFT/QFT29/index.md#def-qft29-brst) の $sA_\nu=D_\nu c$ を代入すると
+
+$$
+sF_{\mu\nu}=(D_\mu D_\nu-D_\nu D_\mu)c.
 $$
 
 二重の共変微分の一方を展開すると
@@ -372,7 +427,7 @@ $$
 \end{aligned}
 $$
 
-最後の行は [Lie括弧のJacobi恒等式](../../../幾何系/GEO/GEO5/index.md#thm-geo5-bracket-identities) を適用した。これは [曲率の共変変換](../../QFT/QFT28/index.md#thm-qft28-curvature-bianchi) の無限小版に対応する。
+最後の行は [Lie環のJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) を適用した。これは [曲率の共変変換](../../QFT/QFT28/index.md#thm-qft28-curvature-bianchi) の無限小版に対応する。
 
 従って
 
@@ -380,7 +435,7 @@ $$
 sp=2g\sum_{a,b,c} f^{abc}F_{\mu\nu}^aF_{\mu\nu}^b c^c=0.
 $$
 
-ここで和の添字 $c$ は色添字であり、$F^aF^b$ は対称、$f^{abc}$ は $a,b$ に関して反対称なので相殺する。
+ここで和の添字 $c$ は色添字であり、$c^c$ はその色のghostを表す。$F^aF^b$ は対称、$f^{abc}$ は $a,b$ に関して反対称なので相殺する。
 
 $p$ は二重項を含まない非零多項式である（例えば一点で $A=0$、$\partial_\mu A_\nu^1=1$、他の微分を零とすると $p=1$）。
 
@@ -591,7 +646,7 @@ $F^a$ は偶なので
 
 $$
 \begin{aligned}
-sP/(2)&=g(F^1F^2c^3-F^1F^3c^2\\
+\frac{sP}{2}&=g(F^1F^2c^3-F^1F^3c^2\\
 &\quad+F^2F^3c^1-F^2F^1c^3\\
 &\quad+F^3F^1c^2-F^3F^2c^1)=0.
 \end{aligned}
