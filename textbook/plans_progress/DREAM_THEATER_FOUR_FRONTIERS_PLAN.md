@@ -1,11 +1,11 @@
 # DREAM THEATER — FOUR FRONTIERS: RH・BSD・Hodge・Poincaré 統合到達計画
 
 設計確定日: 2026-11-25 JST。監査基準 main: `83966cbce09f7329c24d4e6c4d4c0160b3f8185d`。
-状態: 設計済・未実装。2026-11-26改訂: 新規10系列172講（独立ATOP42講と共有発展ETO12講を含む）。既存RHP34講を加えた固有の今後の講義枠206講。既存CATB7の5講は前提として再利用し、新規数には含めない。RMT30講は既存の独立選択科目。講数は以下の中心問い・証明責務を満たす設計値であり、実装時の厳密な数学査読で分割が必要なら変更理由と差分を記録する。15回制などによる水増しはしない。
+状態: 実装着手済（GCO1）。2026-11-26改訂: 新規10系列172講（独立ATOP42講と共有発展ETO12講を含む）。既存RHP34講を加えた固有の今後の講義枠206講。既存CATB7の5講は前提として再利用し、新規数には含めない。RMT30講は既存の独立選択科目。講数は以下の中心問い・証明責務を満たす設計値であり、実装時の厳密な数学査読で分割が必要なら変更理由と差分を記録する。15回制などによる水増しはしない。
 
 ## 0. 射程と成功条件
 
-- RH/Dirichlet GRH: 11/20 Alpöge–Claude形式証明の認証と自然言語再構成を区別。既存[RHP34講](DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)・[数論横断ルート](DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)を正本とし、研究進展で改版する。一般保型L関数のGRHまで証明されたとはしない。
+- RH/Dirichlet GRH: 11/20 Alpöge–Claude形式証明の認証と自然言語再構成を区別。既存[RHP34講](../plans/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)・[数論横断ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)を正本とし、研究進展で改版する。一般保型L関数のGRHまで証明されたとはしない。
 - BSD: Q上の楕円曲線の階数版・精密版、解析的階数0/1の階数一致とSha有限性を正確な外部定理から導出。Gross–Zagier/Kolyvaginの原論文全証明、全pの精密式、高階数の一般証明は今回の完了条件ではない。
 - Hodge: 滑らかな複素射影多様体、有理係数、cycle classの像として定式化。Lefschetz (1,1)と次元3以下の証明を閉じる。一般余次元・整数係数版と混同しない。
 - Poincaré: 閉単連結3多様体のS^3との同相を有限時間消滅・手術の位相から証明。長時間幾何化の全証明は別計画。Morgan–Tianの論証を追える粒度が目標。大定理を引用する場合、仮定・結論・適用・原典節・証明責務を明記し、引用だけで全証明の自力再構成を完了扱いしない。
@@ -57,7 +57,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 | 系列 | 内容 | 講数 | 直接の入口候補 |
 |---|---|---:|---|
-| ATOP | [位相幾何学 I–III（独立PLAN）](../plans_progress/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md) | 42 | TOP1–7、抽象代数、FIX1、MOD2、CATB7/GEO（必要箇所） |
+| ATOP | [位相幾何学 I–III（独立PLAN）](DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md) | 42 | TOP1–7、抽象代数、FIX1、MOD2、CATB7/GEO（必要箇所） |
 | GCO | 算術コホモロジーと双対性 | 8 | ANF9–21、IWA18、CATB7-01〜05 |
 | ETO | エタールコホモロジー・有限体ゼータ（共有発展） | 12 | AG3、CATB5、CATB7、GCO1–4、ATOP16–22,28–37,41–42（比較の箇所） |
 | BSD | 楕円曲線の算術とBSD予想 | 20 | EC1–11、MF4–8、AFR必要箇所、ANF、IWA18、GCO |
@@ -86,7 +86,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 ### ATOP — 位相幾何学 I–III（42講、独立PLAN）
 
-2026-11-26改訂：旧14講を未実装の段階で大学標準の独立科目へ再編。全42講の題名・証明責務・85図題と旧ID対応、実装状態の正本は[独立ATOP PLAN](../plans_progress/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)。本横断PLANの講数に一度だけ含める。I ATOP1–12（図形・基本群・曲面）、II ATOP13–27（ホモロジー・写像度・応用）、III ATOP28–42（コホモロジー・双対性・多様体）。独立PLANとして状態管理し、本文実装時に他の9系列を同時着手扱いしない。
+2026-11-26改訂：旧14講を未実装の段階で大学標準の独立科目へ再編。全42講の題名・証明責務・85図題と旧ID対応、実装状態の正本は[独立ATOP PLAN](DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)。本横断PLANの講数に一度だけ含める。I ATOP1–12（図形・基本群・曲面）、II ATOP13–27（ホモロジー・写像度・応用）、III ATOP28–42（コホモロジー・双対性・多様体）。独立PLANとして状態管理し、本文実装時に他の9系列を同時着手扱いしない。
 
 ### GCO — 算術コホモロジーと双対性（8講）
 
@@ -321,7 +321,7 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 ```
 
 - ATOPは独立PLANのmanifestに従う。GCO1、RCG1、BSD1–7は必要な完成前提の本文・定理を照合した後に先行着手できる。ATOP29でExt/Torを使う際はCATB7-05の完成を確認し、Torが不足するならATOP29で必要な分解・Torの定義と計算を所有する。GCO1–4とETO1–3は独立する範囲を切り、まだ存在しない章からの逆参照を禁止。
-- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。[一般化Poincaré PLAN](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のHTOP6が高次Hurewiczの正本候補だが現mainでは未実装。M3T11はその完成と本文照合を待つ（ATOP26の次数1と混同しない）。代替で先行する必要が生じた場合は両PLANで証明責務を整理し、無断で重複実装しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
+- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。[一般化Poincaré PLAN](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のHTOP6が高次Hurewiczの正本候補だが現mainでは未実装。M3T11はその完成と本文照合を待つ（ATOP26の次数1と混同しない）。代替で先行する必要が生じた場合は両PLANで証明責務を整理し、無断で重複実装しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
 - GCOとBSDの早い実曲線・モデル講を並行実施可。BSD18/19はGCOの双対・局所条件とBSD12–17を必要とする。ETOはBSD階数0/1定理の必須全履修にしない。
 - RHP1–23は既存planの着手順維持。RHP24–25ではGCO1–7を補強参照、RHP28ではETO5/9等を必要に応じ参照。ただしこれらを根拠に高ランク局所大域対応や未解決の研究補題を証明済み扱いしない。RHPの今の34講を止めず、既存の直接前提・条件付き研究講読の境界を保持。実際に依存する章が完成した時点でRHP planの直接参照を最小差分で追記。
 - HCP9–10の周期写像はDEF1-12/13へリンク。HCP4の低次元証明はHCP9以降を必要としない。HCP12のモチーフ・Tate予想の一般理論は発展先で、全講義化は本planの外。
@@ -342,7 +342,7 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 
 ## 7. 状態管理・次作業
 
-本作業は設計のみなので plans/ に置き、既存planを移動せず、未実装章・系列manifest・公開目次・global knowledge DAGを先行登録しない。初回実装時に系列manifestを作る。GCO1の場合はGCO1–8の表と実在IDの衝突を確認し、直接前提（特にIWA18のDEF-01/07、CATB7-01/05と必要なANF章）の本文・anchorを照合してからGCO.yamlを登録する。GCO1が完了したら次はGCO2。設計だけの今回の改訂ではmanifest、章本文、索引、進捗statusを先行作成しない。ATOP単独の着手では独立PLANのみをplans_progressへ移動し、本横断planと一般化Poincaré planの直接リンクを更新する。残り9系列のうち最初の実装時に本横断planをplans_progressへ移動し、直接参照するmanifestと独立ATOP PLANへの相対リンクを同時更新。既存RHP/数論planは独立に維持し、重複章やID変更は作らない。新規10系列全講（ATOPは独立PLANで完成判定）と横断証明責務・索引・CI完了後だけdoneへ移動する。
+GCO1の初回実装に伴い本PLANを plans_progress/ に移動し、GCOの系列manifestと実装済み章の公開目次を登録した。他系列の未実装章・系列manifest・公開目次・global knowledge DAGを先行登録しない。初回実装時に系列manifestを作る。GCO1の場合はGCO1–8の表と実在IDの衝突を確認し、直接前提（特にIWA18のDEF-01/07、CATB7-01/05と必要なANF章）の本文・anchorを照合してからGCO.yamlを登録する。GCO1が完了したら次はGCO2。2026-11-29の初回実装ではGCO1のみ完成、GCO2–8はplanned。一般次数の同次表示と点列ホモトピーを用いて余制限の代表非依存性・指数倍・推移性まで同じ中心問いで証明できるため、8講の設計枠を維持する。ATOP単独の着手では独立PLANのみをplans_progressへ移動し、本横断planと一般化Poincaré planの直接リンクを更新する。残り9系列のうち最初の実装時に本横断planをplans_progressへ移動し、直接参照するmanifestと独立ATOP PLANへの相対リンクを同時更新。既存RHP/数論planは独立に維持し、重複章やID変更は作らない。新規10系列全講（ATOPは独立PLANで完成判定）と横断証明責務・索引・CI完了後だけdoneへ移動する。
 
 優先順: 独立ATOPの次講、RCG1、BSD1、GCO1（CATB7は全5講完成済み。直接前提の本文照合後に着手）を独立先行 → CYC/HCP、M3T/RFL/PCP、BSD後半 → ETO共有発展を並行。RHPの研究講読は現在の34講の正本に従う。
 

@@ -1,0 +1,71 @@
+chapter: GCO1
+scope: dream-theater
+coverage: complete
+prerequisites: [IWA18, ANF14, CATB7-02]
+forward_references: []
+concepts:
+  - id: number-theory.gco1-discrete-module
+    name: "離散連続Galois加群"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.iwa18-h1]
+  - id: number-theory.gco1-finite-factor
+    name: "連続コチェインの有限商への因子化"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module]
+  - id: number-theory.gco1-cochains
+    name: "非斉次連続コチェインと微分"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module]
+  - id: number-theory.gco1-homogeneous
+    name: "同次連続コチェイン"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-cochains]
+  - id: number-theory.gco1-homogeneous-isomorphism
+    name: "同次・非斉次表示の同型"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-homogeneous]
+  - id: number-theory.gco1-square-zero
+    name: "連続コチェイン微分の二乗零"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-cochains, number-theory.gco1-homogeneous-isomorphism]
+  - id: number-theory.gco1-cohomology
+    name: "連続群コホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-square-zero, category.cochain-cohomology, number-theory.iwa18-h1, number-theory.iwa18-h2]
+  - id: number-theory.gco1-restriction
+    name: "連続群コホモロジーの制限写像"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco1-cohomology, category.cohomology-functor]
+  - id: number-theory.gco1-transfer
+    name: "余制限の余鎖写像"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-homogeneous]
+  - id: number-theory.gco1-transfer-map
+    name: "余制限の余鎖写像性"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco1-transfer, category.cochain-map]
+  - id: number-theory.gco1-prism
+    name: "点列写像のホモトピー"
+    kind: lemma
+    introduction: formal
+    requires: [number-theory.gco1-homogeneous, category.cochain-homotopy]
+  - id: number-theory.gco1-transfer-independence
+    name: "余制限の代表非依存性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-prism, number-theory.gco1-transfer-map, category.cochain-homotopy-invariance]
+  - id: number-theory.gco1-transfer-composition
+    name: "制限と余制限の合成および推移性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-transfer-independence, number-theory.gco1-restriction]
