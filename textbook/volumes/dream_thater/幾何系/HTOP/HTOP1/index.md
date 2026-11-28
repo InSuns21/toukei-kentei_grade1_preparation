@@ -294,7 +294,13 @@ $$
 <!-- formal-statement-start -->
 > **定義（ホモトピー類の基点変更）**
 > 空間の対 $(X,A)$ と $A$ 内の道 $\lambda:I\to A$ で $\lambda(0)=a,\lambda(1)=b$ を満たすものを取る。
-> 相対写像 $f$ について、連続な族 $f_s:I^n\to X$ で $f_0=f$、$f_s(J)=\{\lambda(s)\}$、$f_s(F)\subset A$ を満たすものを用い、基点変更を $T_\lambda[f]=[f_1]$ とする。
+> 相対写像 $f$ について、連続な族 $f_s:I^n\to X$ で次を満たすものを用いる。
+
+$$
+f_0=f,\qquad f_s(J)=\{\lambda(s)\},\qquad f_s(F)\subset A.
+$$
+
+> 基点変更を $T_\lambda[f]=[f_1]$ とする。
 > 絶対類では全境界を $\lambda(s)$ に送る条件を用い、道は対象空間内に取る。
 <!-- formal-statement-end -->
 
