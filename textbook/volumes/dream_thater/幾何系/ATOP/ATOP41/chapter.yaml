@@ -1,0 +1,26 @@
+id: ATOP41
+title: "de Rham比較定理"
+volume: foundations
+status: supplementary
+prerequisites: [GEO9, ATOP28, ATOP31]
+official_scope: []
+learning_objectives:
+  - 滑らかな特異単体を定義して積分写像とStokesの関係を証明できる
+  - 滑らかな特異鎖と通常の特異鎖の比較および局所比較の貼り合わせを再構成できる
+  - 増大開集合列を使って非コンパクト多様体のde Rham比較定理を証明できる
+  - wedge積とcup積の比較を鎖レベルの積から説明し周期で完全性を判定できる
+definitions:
+  - { id: ATOP41-DEF-01, name: 滑らかな特異単体 }
+  - { id: ATOP41-DEF-02, name: de Rham積分写像 }
+theorems:
+  - { id: ATOP41-THM-01, name: 積分写像の余境界との可換性 }
+  - { id: ATOP41-LEM-01, name: 二開集合での比較の貼り合わせ }
+  - { id: ATOP41-LEM-02, name: 増大開集合列での比較 }
+  - { id: ATOP41-THM-02, name: de Rham比較定理 }
+  - { id: ATOP41-THM-03, name: de Rham比較の積との整合性 }
+canonical_examples: [円周の周期, 開球, 穴あき平面, トーラス]
+problem_patterns: [ATOP41-A1, ATOP41-A2, ATOP41-A3, ATOP41-A4, ATOP41-B1, ATOP41-B2, ATOP41-B3, ATOP41-B4, ATOP41-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
