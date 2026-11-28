@@ -118,7 +118,7 @@ $$
 
 ### 2.2 相対群の局所計算と貼り合わせ
 
-境界付き閉円板の [相対基本類](../ATOP37/index.md#def-atop37-relative-fundamental-class) を中心以外の補集合に対する相対群へ移すと、局所向きを表します。法方向の小円板 $D^c$ は中心以外を補集合とする対 $(D^c,D^c\setminus\{0\})$ において最高次数の相対基本類を持ちます。[Euclid空間の局所ホモロジー](../ATOP25/index.md#thm-atop25-euclidean) と [コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) によりこの対のコホモロジーは $c$ 次で $\mathbb Z$、他は零です。法方向の向きで選んだ相対基本類を1と評価する生成元を選びます。
+境界付き閉円板の [相対基本類](../ATOP37/index.md#def-atop37-relative-fundamental) を中心以外の補集合に対する相対群へ移すと、局所向きを表します。法方向の小円板 $D^c$ は中心以外を補集合とする対 $(D^c,D^c\setminus\{0\})$ において最高次数の相対基本類を持ちます。[Euclid空間の局所ホモロジー](../ATOP25/index.md#thm-atop25-euclidean) と [コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) によりこの対のコホモロジーは $c$ 次で $\mathbb Z$、他は零です。法方向の向きで選んだ相対基本類を1と評価する生成元を選びます。
 
 <a id="def-atop42-relative-dual"></a>
 
