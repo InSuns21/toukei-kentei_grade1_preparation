@@ -29,15 +29,29 @@
 
 ## 2. 下界の最後の矛盾を再現する
 
-有限体 $k$ を固定し、$w$ を正整数、$n=2w2^w$、$h=\lceil\log_2 n\rceil$ とします。天井記号 $\lceil u\rceil$ は $u$ 以上の最小整数です。以下の極限では $k$ を固定して $w$ を無限大にします。[有限体の一様リスト体積下界](../MMX28/index.md#thm-mmx28-uniform-list) は、ある $\sigma>0$ に対し、十分大きい $w$ と全整数 $1\le t\le 2^w$ で
+有限体 $k$ を固定し、$w$ を正整数、$n=2w2^w$、$h=\lceil\log_2 n\rceil$ とします。天井記号 $\lceil u\rceil$ は $u$ 以上の最小整数です。以下の極限では $k$ を固定して $w$ を無限大にします。
+
+[有限体の一様リスト体積下界](../MMX28/index.md#thm-mmx28-uniform-list) は、ある $\sigma>0$ に対し、十分大きい $w$ と全整数 $1\le t\le 2^w$ で
 
 $$
 \operatorname{vol}_k(D_w^{\otimes t})>tnw^\sigma
 $$
 
-と主張します。ここで $D_w$ は $2^w$ 個の $2w$ ビット語が全て異なるかを返すテンソルで、$t$ は独立リスト数です。[ビットネットワークのサイズと体積](../MMX15/index.md#def-mmx15-volume) に従い、頂点数 $v$、内部辺数 $i$、外部端子数 $e$ のネットワークのサイズを $m=v+e$、体積を $V=v+i+e$ とします。三価とは各頂点の端子数が3以下であることです。$\operatorname{vol}_k(T)$ は境界テンソル $T$ を厳密に実現する三価ネットワークの体積の最小値です。
+と主張します。ここで $D_w$ は $2^w$ 個の $2w$ ビット語が全て異なるかを返すテンソルで、$t$ は独立リスト数です。
 
-これに対し、$\omega_k$ を体 $k$ 上の[行列積指数](../../TSP/TSP14/index.md#def-tsp14-omega) として $\omega_k<9/4$ と仮定すると、[テンソル冪の三価圧縮](../MMX27/index.md#thm-mmx27-shaving) を適用できます。[相異性テンソルの初期ネットワーク](../MMX15/index.md#thm-mmx15-initial) による初期整列ネットワークは、リスト数 $t_0=1$、サイズ $m_0=O(nw^2)$ です。$0<\eta<\sigma$ とし、圧縮が与える $\gamma>0$ を固定します。第 $j$ 段階のリスト数を $t_j$、サイズを $m_j$ とすると、外部ビット数は $t_jn$。$x_j=m_j/(t_jn)$ と置けば
+[ビットネットワークのサイズと体積](../MMX15/index.md#def-mmx15-volume) に従い、頂点数 $v$、内部辺数 $i$、外部端子数 $e$ のネットワークのサイズと体積をそれぞれ
+
+$$
+m=v+e,\qquad V=v+i+e
+$$
+
+とします。三価とは各頂点の端子数が3以下であることです。$\operatorname{vol}_k(T)$ は境界テンソル $T$ を厳密に実現する三価ネットワークの体積の最小値です。
+
+これに対し、$\omega_k$ を体 $k$ 上の[行列積指数](../../TSP/TSP14/index.md#def-tsp14-omega) として $\omega_k<9/4$ と仮定すると、[テンソル冪の三価圧縮](../MMX27/index.md#thm-mmx27-shaving) を適用できます。
+
+[相異性テンソルの初期ネットワーク](../MMX15/index.md#thm-mmx15-initial) による初期整列ネットワークは、リスト数 $t_0=1$、サイズ $m_0=O(nw^2)$ です。$0<\eta<\sigma$ とし、圧縮が与える $\gamma>0$ を固定します。
+
+第 $j$ 段階のリスト数を $t_j$、サイズを $m_j$ とすると、外部ビット数は $t_jn$。$x_j=m_j/(t_jn)$ と置けば
 
 $$
 t_{j+1}=d_jt_j,\qquad
@@ -57,7 +71,9 @@ x_J\le h^{-J\gamma}x_0
 +h^\eta\sum_{r=0}^{J-1}h^{-r\gamma}=O(w^\eta).
 $$
 
-各適用前に $m_j\le n^{1.05}$ が必要です。これを構成の帰納法で確認します。$h/w\to1$ は $\log_2 n=w+\log_2(2w)$ と天井の誤差が1未満であることから従います。$J$ は $w$ に依存しない定数です。$d_j\le n^{o(1)}$ の一様性とは、入力によらない $\varepsilon(n)\ge0$（$\varepsilon(n)\to0$）で $d_j\le n^{\varepsilon(n)}$ とできることです。
+各適用前に $m_j\le n^{1.05}$ が必要です。これを構成の帰納法で確認します。$h/w\to1$ は $\log_2 n=w+\log_2(2w)$ と天井の誤差が1未満であることから従います。$J$ は $w$ に依存しない定数です。
+
+$d_j\le n^{o(1)}$ の一様性とは、入力によらない $\varepsilon(n)\ge0$（$\varepsilon(n)\to0$）で $d_j\le n^{\varepsilon(n)}$ とできることです。
 
 初期段階では $t_0=1$ で $m_0=O(nw^2)\le n^{1.05}$ が十分大きい $w$ で成立します。第 $j$ 段階でサイズ条件が成立していれば圧縮を適用でき、次段階では
 
@@ -128,7 +144,13 @@ $$
 
 wireDimension N w は $\lceil N^w\rceil$ です。ここで $N\ge1$ は整数の基準サイズ、$w$ は実数の重みです。$N$ を固定して重みを変えると、$w\le0$ なら $0<N^w\le1$ なのでその天井は1、零重みと同じです。正方形の論文では除算を許す一方、Leanの問題側では許しません。論文の下界が成立すれば除算なしの部分クラスにも適用できますが、上界は除算なしで実現できることを別途確認する必要があります。
 
-ここで $w_F(a,b,c)$ は体 $F$ 上の[長方形行列積指数](../MMX7/index.md#def-mmx7-rectangular-exponent) で、$\alpha_F$ は [双対行列積指数](../MMX7/index.md#def-mmx7-dual-exponent)、すなわち $w_F(1,\beta,1)=2$ となる非負重み $\beta$ の上限です。[長方形の有限サイズ下界](../MMX31/index.md#thm-mmx31-rectangular-rank-lower) から双対指数の上界 $\alpha_F\le2/3$ が得られます。原論文が引用する別の長方形算法による $w_F(1,1,1/2)=2$ と[長方形指数の対称性](../MMX7/index.md#prop-mmx7-normalization) から $\alpha_F\ge1/2$ も得られます。厳密な $1/2$ には [剛性と正方形等式からの長方形公式](../MMX31/index.md#thm-mmx31-rigidity-consequence) の入力が必要になります。[FieldFormula](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/MatrixExponent/FieldFormula.lean) と [RingFormula](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/MatrixExponent/Integral/RingFormula.lean) は、この論理とモデル移送を調べる入口です。
+ここで $w_F(a,b,c)$ は体 $F$ 上の[長方形行列積指数](../MMX7/index.md#def-mmx7-rectangular-exponent) で、$\alpha_F$ は [双対行列積指数](../MMX7/index.md#def-mmx7-dual-exponent)、すなわち $w_F(1,\beta,1)=2$ となる非負重み $\beta$ の上限です。
+
+[長方形の有限サイズ下界](../MMX31/index.md#thm-mmx31-rectangular-rank-lower) から双対指数の上界 $\alpha_F\le2/3$ が得られます。原論文が引用する別の長方形算法による $w_F(1,1,1/2)=2$ と[長方形指数の対称性](../MMX7/index.md#prop-mmx7-normalization) から $\alpha_F\ge1/2$ も得られます。
+
+厳密な $1/2$ には [剛性と正方形等式からの長方形公式](../MMX31/index.md#thm-mmx31-rigidity-consequence) の入力が必要になります。
+
+[FieldFormula](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/MatrixExponent/FieldFormula.lean) と [RingFormula](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/MatrixExponent/Integral/RingFormula.lean) は、この論理とモデル移送を調べる入口です。
 
 具体的に $(1,1,3/5)$ の重みなら [長方形の有限サイズ下界](../MMX31/index.md#thm-mmx31-rectangular-rank-lower) による体積項は $3(1+1+3/5)/4=39/20$ で2未満、最大面の指数は2です。これに対し、[長方形指数の比較関数](../MMX31/index.md#def-mmx31-benchmark) は
 
