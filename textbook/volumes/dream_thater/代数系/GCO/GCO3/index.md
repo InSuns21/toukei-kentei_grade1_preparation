@@ -32,7 +32,7 @@ $$
 よって $N_G$ は余不変元から固定元への準同型 $\overline N_G:M_G\to M^G$ を誘導する。
 
 <!-- definition-example-start: def-gco3-norm -->
-**定義の確認。** $G=C_2=\langle s\rangle$、$M=\mathbb Z/8\mathbb Z$ に $sm=-m$ と作用させる。符号反転は加法自己同型で二乗が恒等写像なので群作用である。固定条件は $2m=0$、従って $M^G=\{0,4\}$。$N_Gm=m-m=0$、差は $sm-m=-2m$ なので $I_GM=2M=\{0,2,4,6\}$。余不変元は偶数類と奇数類の二つであり、どちらもノルムで零へ移る。
+**定義の確認**。 $G=C_2=\langle s\rangle$、$M=\mathbb Z/8\mathbb Z$ に $sm=-m$ と作用させる。符号反転は加法自己同型で二乗が恒等写像なので群作用である。固定条件は $2m=0$、従って $M^G=\{0,4\}$。$N_Gm=m-m=0$、差は $sm-m=-2m$ なので $I_GM=2M=\{0,2,4,6\}$。余不変元は偶数類と奇数類の二つであり、どちらもノルムで零へ移る。
 <!-- definition-example-end -->
 
 ノルムの像にない固定元と、ノルムの核にあるが差として説明できない元を、それぞれ商で記録する。これが通常のコホモロジーの零次付近をつなぎ直す方法である。
@@ -55,7 +55,7 @@ $$
 先ほどの二つの包含により、どちらの商も定義できる。特に通常の $H^0$ と Tate の零次は異なる。
 
 <!-- definition-example-start: def-gco3-tate-low -->
-**定義の確認。** $C_2$ が $\mathbb Z/8\mathbb Z$ に自明に作用すると、固定元は全体、ノルムは2倍、差は全て零である。従って
+**定義の確認**。 $C_2$ が $\mathbb Z/8\mathbb Z$ に自明に作用すると、固定元は全体、ノルムは2倍、差は全て零である。従って
 $$
 \widehat H^0=M/2M\simeq\mathbb Z/2\mathbb Z,\qquad
 \widehat H^{-1}=\{0,4\}\simeq\mathbb Z/2\mathbb Z.
@@ -94,7 +94,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco3-periodic-complex -->
-**定義の確認。** $C_3$ が $\mathbb Z/9\mathbb Z$ に自明に作用すると $D=0,N=3$ 倍である。隣接する写像の合成は両順序で零。偶数次数は $M/3M$、奇数次数は $\{0,3,6\}/0$ だから、各次数の群は位数3となる。次数0と負1は先ほどの一般有限群の定義と一致する。
+**定義の確認**。 $C_3$ が $\mathbb Z/9\mathbb Z$ に自明に作用すると $D=0,N=3$ 倍である。隣接する写像の合成は両順序で零。偶数次数は $M/3M$、奇数次数は $\{0,3,6\}/0$ だから、各次数の群は位数3となる。次数0と負1は先ほどの一般有限群の定義と一致する。
 <!-- definition-example-end -->
 
 <a id="thm-gco3-periodicity"></a>
@@ -238,7 +238,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco3-herbrand -->
-**定義の確認。** $C_2$ の自明作用の $\mathbb Z$ では $D=0,N=2$ 倍。偶数群は $\mathbb Z/2\mathbb Z$、奇数群は零で、両群は有限。従って $h_G(\mathbb Z)=2/1=2$。符号作用の $\mathbb Z$ では $D=-2,N=0$ となり $h_G(\mathbb Z)=1/2$。係数群自体が無限でも商は定義できる。
+**定義の確認**。 $C_2$ の自明作用の $\mathbb Z$ では $D=0,N=2$ 倍。偶数群は $\mathbb Z/2\mathbb Z$、奇数群は零で、両群は有限。従って $h_G(\mathbb Z)=2/1=2$。符号作用の $\mathbb Z$ では $D=-2,N=0$ となり $h_G(\mathbb Z)=1/2$。係数群自体が無限でも商は定義できる。
 <!-- definition-example-end -->
 
 <a id="thm-gco3-herbrand-multiplicative"></a>
@@ -364,7 +364,7 @@ $$
 \ker N&=\{0,2,4,6\},&DM&=\{0,2,4,6\}.
 \end{aligned}
 $$
-偶数次数と奇数次数の核がそれぞれ分母と一致するので、[周期性](#thm-gco3-periodicity) により全次数で零群になる。
+偶数次数と奇数次数の核がそれぞれ分母と一致するので、[巡回群のTateコホモロジーの周期性](#thm-gco3-periodicity) により全次数で零群になる。
 <!-- solution-end -->
 
 ### GCO3-A04 有限群一般の差
@@ -374,7 +374,7 @@ $$
 $G=C_2\times C_2=\langle a,b\rangle$ が $\mathbb Z$ に $a m=-m,bm=m$ と作用する。$M^G,I_GM,N_G$ と次数0、負1の Tate 群を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 二つの作用は可換かつ二乗が恒等なので群作用。$a$ の固定元は $2m=0$ を満たす零元だけである。$a,b,ab,1$ の差は順に $-2m,0,-2m,0$、従って $I_GM=2\mathbb Z$。ノルムは $m-m+m-m=0$。一般有限群の [次数0と負1の定義](#def-gco3-tate-low) を使えば、零次は零、負1次は $\mathbb Z/2\mathbb Z$。この群は巡回群ではないので巡回群の全次数公式は適用しない。
+**詳細解答。** 二つの作用は可換かつ二乗が恒等なので群作用。$a$ の固定元は $2m=0$ を満たす零元だけである。$a,b,ab,1$ の差は順に $-2m,0,-2m,0$、従って $I_GM=2\mathbb Z$。ノルムは $m-m+m-m=0$。[Tateコホモロジーの次数0と負1](#def-gco3-tate-low) を使えば、零次は零、負1次は $\mathbb Z/2\mathbb Z$。この群は巡回群ではないので巡回群の全次数公式は適用しない。
 <!-- solution-end -->
 
 ### GCO3-B01 群環の完全性を手で確かめる
@@ -393,7 +393,7 @@ $$
 $$
 x=b(s-1)+c(s^2-1)=D(b+c(1+s)).
 $$
-逆に $DN=0$ だから $RD$ はノルムの核に含まれる。両包含が成立し [周期性の証明](#thm-gco3-periodicity) の自由分解の完全性を具体的に確認できた。
+逆に $DN=0$ だから $RD$ はノルムの核に含まれる。両包含が成立し [巡回群のTateコホモロジーの周期性](#thm-gco3-periodicity) の自由分解の完全性を具体的に確認できた。
 <!-- solution-end -->
 
 ### GCO3-B02 接続写像を計算する
@@ -404,7 +404,7 @@ $C_3$ の自明作用の短完全列 $0\to\mathbb Z\xrightarrow{3}\mathbb Z\to\m
 
 <!-- solution-start -->
 **詳細解答。** $D=0,N=3$ 倍なので、商の奇数群は $\mathbb Z/3\mathbb Z$。類 $[k]$ を中央の整数 $k$ に持ち上げると $d^1 k=3k$。左の包含は3倍だから $i^{-1}(3k)=k$。左の偶数群は $\mathbb Z/3\mathbb Z$ なので $\delta^1[k]=[k]$ となる。持ち上げを $k+3t$ に変えても左の類は $[k+3t]=[k]$ で同じ。
-$\delta^0$ では微分 $D=0$ なのでどの持ち上げでも左の元は零。これは [六項完全列](#thm-gco3-six-term) の接続の構成そのものである。
+$\delta^0$ では微分 $D=0$ なのでどの持ち上げでも左の元は零。これは [巡回群Tateコホモロジーの六項完全列](#thm-gco3-six-term) の接続の構成そのものである。
 <!-- solution-end -->
 
 ### GCO3-B03 有限商を除いても変わらない量
@@ -430,7 +430,7 @@ $$
 x=\sum_{i=1}^{n-1}a_i(s^i-1)
 =D\sum_{i=1}^{n-1}a_i\sum_{j=0}^{i-1}s^j.
 $$
-逆に $ND=0$。従って $\ker N=DR$。[周期性](#thm-gco3-periodicity) から両方の商が零、全次数で零となる。
+逆に $ND=0$。従って $\ker N=DR$。[巡回群のTateコホモロジーの周期性](#thm-gco3-periodicity) から両方の商が零、全次数で零となる。
 <!-- solution-end -->
 
 ### GCO3-C01 局所体の付値と単元の障害
