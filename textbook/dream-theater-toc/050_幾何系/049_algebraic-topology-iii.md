@@ -11,3 +11,4 @@
 1. [ATOP35 cap積と鎖レベルの双対写像](textbook/volumes/dream_thater/幾何系/ATOP/ATOP35/index.md)
 1. [ATOP36 Poincaré双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP36/index.md)
 1. [ATOP37 境界付き多様体とPoincaré–Lefschetz双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP37/index.md)
+1. [ATOP38 Alexander双対性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP38/index.md)
