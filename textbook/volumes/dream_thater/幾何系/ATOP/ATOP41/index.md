@@ -15,7 +15,7 @@
 <!-- formal-statement-start -->
 > **定義（滑らかな特異単体）**
 >
-> 非負整数 $k$ と標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とする。$k\ge1$ で通常の特異境界
+> 非負整数 $k$ を取る。標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とする。$k\ge1$ で通常の特異境界
 >
 $$
 \partial\sigma=\sum_{i=0}^k(-1)^i\sigma\circ d_i
@@ -100,7 +100,15 @@ $$
 (I_{S^1}\omega)(\gamma)=\int_0^1dt=1.
 $$
 
-例えば鎖 $2\gamma$ への値は線形延長により2です。一般の有限鎖 $c=\sum_i a_i\sigma_i$ でも $(I_M\omega)(c)=\sum_i a_i\int_{\Delta^k}\sigma_i^*\omega$ と定まり、基底表示の一意性と積分の線形性により鎖にも形式にも線形です。0次での評価も確認しましょう。円周上の関数 $f(x,y)=x$ と点単体 $\sigma=(1,0)$ では $(I_{S^1}f)(\sigma)=1$ です。
+例えば鎖 $2\gamma$ への値は線形延長により2です。一般の有限鎖 $c=\sum_i a_i\sigma_i$ でも
+
+$$
+(I_M\omega)(c)=\sum_i a_i\int_{\Delta^k}\sigma_i^*\omega
+$$
+
+と定まり、基底表示の一意性と積分の線形性により鎖にも形式にも線形です。
+
+0次での評価も確認しましょう。円周上の関数 $f(x,y)=x$ と点単体 $\sigma=(1,0)$ では $(I_{S^1}f)(\sigma)=1$ です。
 <!-- definition-example-end -->
 
 引き戻しは単体内部の値から決まり、境界でも連続に延長されるので延長の選択に依存しません。単体の境界面は角を持ちますが、標準単体におけるStokesの公式は座標での反復積分と微積分の基本定理で成り立ちます。
@@ -265,7 +273,15 @@ $$
 \operatorname{supp}\rho_V\subset V.
 $$
 
-重なり上の形式 $\eta$ に対し、$U$ 上で $\rho_V\eta$、$V$ 上で $-\rho_U\eta$ を重なりの外へ零で延長する。例えば $x\in U\setminus V$ では $x$ は $\operatorname{supp}\rho_V$ の外にあり、ある近傍で $\rho_V=0$ なので零延長は滑らかである。$V$ 側も同じ理由で滑らかであり、重なり上での差は $(\rho_V+\rho_U)\eta=\eta$ となる。
+重なり上の形式 $\eta$ に対し、$U$ 上で $\rho_V\eta$、$V$ 上で $-\rho_U\eta$ を重なりの外へ零で延長する。
+
+例えば $x\in U\setminus V$ では $x$ は $\operatorname{supp}\rho_V$ の外にあり、ある近傍で $\rho_V=0$ なので零延長は滑らかである。$V$ 側も同じ理由で滑らかであり、重なり上での差は
+
+$$
+(\rho_V+\rho_U)\eta=\eta
+$$
+
+となる。
 
 いずれも余境界と可換な短完全列なので、[コホモロジー長完全列](../ATOP28/index.md#thm-atop28-relative-exact) と同じ持上げ・余境界の構成を適用する。積分・制限はそれぞれの短完全列を可換に結び、接続準同型も可換になる。例えば右端のコサイクルを中央へ持ち上げ、余境界を取り左端へ戻す操作は、比較写像で移しても同じ類になる。
 
@@ -343,7 +359,17 @@ u_i^{(j)}=
 \end{cases}
 $$
 
-と定める。定義域は増大性から正しい。隣接差を取ると、$i<j$ では和の先頭の $b_i$ だけが残る（$i+1=j$ のとき次項は零）。$i=j$ では $0-(-b_j)=b_j$。$i>j$ では負の和の末尾に追加された $-b_i$ を差し引くので $b_i$ が残る。いずれの場合も $W_i\cap W_j$ 上の等式である。$\rho_j u_i^{(j)}$ を $W_i$ へ零延長して $a_i=\sum_j\rho_j u_i^{(j)}$ と置く。支持条件と局所有限性により滑らかであり、
+と定める。定義域は増大性から正しい。隣接差を取ると、$i<j$ では和の先頭の $b_i$ だけが残る（次の添字が $j$ のとき次項は零）。
+
+$i=j$ では差は $0-(-b_j)=b_j$ である。$i>j$ では負の和の末尾に追加された $-b_i$ を差し引くので $b_i$ が残る。いずれも $W_i\cap W_j$ 上の等式である。
+
+$\rho_j u_i^{(j)}$ を $W_i$ へ零延長して
+
+$$
+a_i=\sum_j\rho_j u_i^{(j)}
+$$
+
+と置く。支持条件と局所有限性により滑らかであり、
 
 $$
 a_i-a_{i+1}|_{W_i}=\sum_j\rho_j b_i=b_i
@@ -439,7 +465,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず境界なし滑らかな多様体 $X,Y$ の射影を $p_X:X\times Y\to X$、$p_Y:X\times Y\to Y$ とし、$X$ 上の閉 $p$ 形式 $\alpha$ と $Y$ 上の閉 $q$ 形式 $\beta$ を取る。[外微分のLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz) により $\eta=p_X^*\alpha\wedge p_Y^*\beta$ は閉じている。
+まず境界なし滑らかな多様体 $X,Y$ の射影を
+
+$$
+p_X:X\times Y\to X,\qquad p_Y:X\times Y\to Y
+$$
+
+とする。$X$ 上の閉 $p$ 形式 $\alpha$ と $Y$ 上の閉 $q$ 形式 $\beta$ を取る。[外微分のLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz) により
+
+$$
+\eta=p_X^*\alpha\wedge p_Y^*\beta
+$$
+
+は閉じている。
 
 [shuffle写像](../ATOP30/index.md#def-atop30-shuffle) $S$ は積単体を頂点順序の符号付きで三角形分割する。滑らかな $a$ 次単体 $\sigma$、$b$ 次単体 $\tau$（$a+b=p+q$）に対して
 
@@ -613,7 +651,34 @@ $$
 $T=S^1\times S^1$、各因子の正規化角度形式を $\omega$ とし $\alpha=p_1^*\omega,\ \beta=p_2^*\omega$ とする。二つの1サイクル $\gamma(t)$（A1の $m=1$）の外積で $\alpha\wedge\beta$ を評価し、$\alpha\wedge\beta$ が完全でないことを示せ。
 
 <!-- solution-start -->
-第一因子の変数を $t$、第二因子の変数を $s$ とする。[A1](#ex-atop41-a1) の計算からそれぞれの引き戻しは $dt,ds$ なので、$(\gamma\times\gamma)(t,s)=(\gamma(t),\gamma(s))$ による引き戻しは $dt\wedge ds$ である。積の向きに合わせて二つの三角形に分割する [shuffle写像](../ATOP30/index.md#def-atop30-shuffle) で $z=S(\gamma\otimes\gamma)$ を取る。境界は $S(\partial\gamma\otimes\gamma-\gamma\otimes\partial\gamma)=0$。二つのshuffle単体の模型は $(0,0),(1,0),(1,1)$ と $(0,0),(0,1),(1,1)$ の順に頂点を取る。それぞれのアフィン写像は標準2単体の座標 $(u,v)$ に対して $(t,s)=(u+v,v)$ と $(t,s)=(v,u+v)$ である。引き戻した2形式は順に $du\wedge dv$ と $-du\wedge dv$。shuffle係数は順に $+1,-1$ なので
+第一因子の変数を $t$、第二因子の変数を $s$ とする。[A1](#ex-atop41-a1) の計算からそれぞれの引き戻しは $dt,ds$ である。従って
+
+$$
+(\gamma\times\gamma)^*(\alpha\wedge\beta)=dt\wedge ds.
+$$
+
+積の向きに合わせて二つの三角形に分割する [shuffle写像](../ATOP30/index.md#def-atop30-shuffle) で $z=S(\gamma\otimes\gamma)$ を取る。[テンソル積鎖複体の境界](../ATOP30/index.md#def-atop30-tensor-complex) と鎖写像性により
+
+$$
+\partial z=S(\partial\gamma\otimes\gamma-\gamma\otimes\partial\gamma)=0.
+$$
+
+二つのshuffle単体の模型は頂点を順に
+
+$$
+\begin{gathered}
+(0,0),(1,0),(1,1),\\
+(0,0),(0,1),(1,1)
+\end{gathered}
+$$
+
+と取る。それぞれのアフィン写像は標準2単体の座標 $(u,v)$ に対して
+
+$$
+(t,s)=(u+v,v),\qquad (t,s)=(v,u+v).
+$$
+
+引き戻した2形式は順に $du\wedge dv$ と $-du\wedge dv$。shuffle係数は順に $+1,-1$ なので
 
 $$
 \int_z\alpha\wedge\beta=\frac12-(-\frac12)=1.
@@ -688,7 +753,15 @@ $$
 H(z,t)=\left((1-t)+\frac{t}{|z|}\right)z
 $$
 
-と取る。$0\le t\le1$ で係数は正だから $H(z,t)\ne0$ であり、$|z|>0$ なので滑らかである。$H(z,0)=z$、$H(z,1)=z/|z|$ で、$|z|=1$ では全時刻で $H(z,t)=z$。従って円周への滑らかな変形レトラクトである。[GEO9の滑らかなホモトピー不変性](../../GEO/GEO9/index.md#thm-geo9-homotopy-invariance) と [円周の1次de Rhamコホモロジー](../../GEO/GEO9/index.md#thm-geo9-h1-circle) により $H_{\rm dR}^1(M)$ は1次元。
+と取る。$0\le t\le1$ で係数は正だから $H(z,t)\ne0$ であり、$|z|>0$ なので滑らかである。端点での値は
+
+$$
+H(z,0)=z,\qquad H(z,1)=z/|z|.
+$$
+
+円周上では $|z|=1$ なので全時刻で $H(z,t)=z$。従って円周への滑らかな変形レトラクトである。
+
+[GEO9の滑らかなホモトピー不変性](../../GEO/GEO9/index.md#thm-geo9-homotopy-invariance) と [円周の1次de Rhamコホモロジー](../../GEO/GEO9/index.md#thm-geo9-h1-circle) により $H_{\rm dR}^1(M)$ は1次元。
 
 $\eta$ の周期は1だから $[\eta]$ が基底。$c=\int_\gamma\alpha$ と置くと
 
