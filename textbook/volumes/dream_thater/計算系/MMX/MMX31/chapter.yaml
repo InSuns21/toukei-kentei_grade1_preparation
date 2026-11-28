@@ -1,0 +1,24 @@
+id: MMX31
+title: "長方形指数：原論文の帰結とLean scopeのより強い公式を区別、dual exponent・正方極限・軸境界・rigidityの依存を追う"
+volume: foundations
+status: supplementary
+prerequisites: [MMX7, MMX30]
+official_scope: []
+learning_objectives:
+  - 正方指数から長方形の有限サイズ下界と双対指数の区間を導ける
+  - 比較関数の活性形状と軸境界を計算できる
+  - 剛性の二者択一から厳密公式を導きモデルの移送を区別できる
+  - 厳密公式から最大面の指数を保つ閾値を導ける
+definitions:
+  - { id: MMX31-DEF-01, name: "長方形指数の比較関数" }
+  - { id: MMX31-DEF-02, name: "長方形の剛性条件" }
+theorems:
+  - { id: MMX31-THM-01, name: "長方形の有限サイズ下界" }
+  - { id: MMX31-THM-02, name: "剛性と正方形等式からの長方形公式" }
+  - { id: MMX31-THM-03, name: "最大面の指数を保つ閾値" }
+canonical_examples: [三面と体積の比較, 活性形状, 軸境界, 非対称閾値]
+problem_patterns: [MMX31-A01, MMX31-A02, MMX31-A03, MMX31-A04, MMX31-B01, MMX31-B02, MMX31-B03, MMX31-B04, MMX31-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
