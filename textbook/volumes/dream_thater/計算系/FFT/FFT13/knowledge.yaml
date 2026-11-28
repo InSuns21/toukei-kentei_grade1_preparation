@@ -1,0 +1,36 @@
+chapter: FFT13
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT5, FFT12]
+forward_references: []
+concepts:
+  - id: finite-fourier.feedback-system
+    name: 二入力フィードバック線形系
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.binary-linear-circuit]
+  - id: finite-fourier.feedback-transfer
+    name: 一意解と伝達行列
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.feedback-system]
+  - id: finite-fourier.nilpotent-time-shift
+    name: 階数一の変更による冪零化
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: finite-fourier.time-expansion
+    name: 時間展開
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.feedback-transfer, finite-fourier.nilpotent-time-shift]
+  - id: finite-fourier.robust-lower-bound
+    name: 有限Fourier変換の頑健下界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.time-expansion, finite-fourier.batch-row-quotient, finite-fourier.projected-character-list, finite-fourier.character-table-product, finite-fourier.group-inversion, finite-fourier.symmetric-nondegenerate-bicharacter]
+  - id: finite-fourier.batch-circuit-lower-bound
+    name: 有限Fourier変換の一括線形回路下界
+    kind: corollary
+    introduction: formal
+    requires: [finite-fourier.robust-lower-bound, finite-fourier.binary-linear-circuit]
