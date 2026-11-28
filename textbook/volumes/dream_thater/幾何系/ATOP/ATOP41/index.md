@@ -22,7 +22,26 @@ $$
 > を用いる。ここで $d_i$ は第 $i$ 頂点を除く面のアフィン包含である。$k=0$ では境界は零とする。
 <!-- formal-statement-end -->
 
-例えば $\gamma(t)=(\cos 2\pi t,\sin 2\pi t)$、$0\le t\le1$ は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので $\partial\gamma=\gamma(1)-\gamma(0)=0$ です。面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md#def-atop16-singular-boundary) と同じ面の相殺により $\partial^2=0$。双対空間 $C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R)$ に余境界 $\delta c=c\circ\partial$ を入れます。
+例えば
+
+$$
+\gamma(t)=(\cos 2\pi t,\sin 2\pi t),\qquad 0\le t\le1
+$$
+
+は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので
+
+$$
+\partial\gamma=\gamma(1)-\gamma(0)=0.
+$$
+
+面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md#def-atop16-singular-boundary) と同じ面の相殺により $\partial^2=0$ となります。
+
+双対空間に余境界を入れます。
+
+$$
+C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R),\qquad
+\delta c=c\circ\partial.
+$$
 
 ![円周を反時計回りに一周する単体と角度形式の積分](assets/circle-integral.svg)
 
@@ -47,10 +66,30 @@ $$
 (I_M\omega)(\sigma)=\int_{\Delta^k}\sigma^*\omega
 $$
 >
-> と定め、鎖に線形に延長する。単体は頂点順序で向き付け、0次では点での関数値を取る。
+> と定め、鎖に線形に延長する。単体の向きは頂点順序から定まり、0次では点での関数値を取る。
 <!-- formal-statement-end -->
 
-引き戻しは単体内部の値から決まり、境界でも連続に延長されるので延長の選択に依存しません。単体の境界面は角を持ちますが、標準単体におけるStokesの公式は座標での反復積分と微積分の基本定理で成り立ちます。具体的に $\Delta^m=\{t_i\ge0,\sum t_i\le1\}$ で $(m-1)$ 形式を $\sum_j(-1)^{j-1}a_j\,dt_1\wedge\cdots\widehat{dt_j}\cdots\wedge dt_m$ と書けば、外微分の係数は $\sum_j\partial_j a_j$。各 $t_j$ について $0$ から $1-\sum_{i\ne j}t_i$ まで積分すると上面と下面の値の差となり、上面の総和と各下面は誘導向き付きの面積分です。頂点順序で面の符号は $(-1)^i$ になります。
+引き戻しは単体内部の値から決まり、境界でも連続に延長されるので延長の選択に依存しません。単体の境界面は角を持ちますが、標準単体におけるStokesの公式は座標での反復積分と微積分の基本定理で成り立ちます。
+
+具体的に標準単体
+
+$$
+\Delta^m=\{(t_1,\ldots,t_m):t_i\ge0,\ \sum_i t_i\le1\}
+$$
+
+上の $(m-1)$ 形式を
+
+$$
+\eta=\sum_j(-1)^{j-1}a_j\,dt_1\wedge\cdots\widehat{dt_j}\cdots\wedge dt_m
+$$
+
+と書けば、外微分は
+
+$$
+d\eta=\left(\sum_j\partial_j a_j\right)dt_1\wedge\cdots\wedge dt_m
+$$
+
+となります。各 $t_j$ について $0$ から $1-\sum_{i\ne j}t_i$ まで積分すると、上面と下面での係数の値の差が得られます。上面の総和と各下面は誘導された向きでの面積分に一致し、頂点順序に対する第 $i$ 面の符号は $(-1)^i$ です。
 
 <a id="thm-atop41-stokes-chain"></a>
 
@@ -148,7 +187,15 @@ $$
 \xrightarrow{\mathrm{res}_U-\mathrm{res}_V}\Omega^*(U\cap V)\to0
 $$
 
-である。最初の核条件は局所形式の一致による貼り合わせ。最後の全射は [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を用いる。$\rho_U+\rho_V=1$、各支持が対応する開集合に含まれるように取る。重なり上の形式 $\eta$ に対し、$U$ 上で $\rho_V\eta$、$V$ 上で $-\rho_U\eta$ を重なりの外へ零で延長する。支持条件により滑らかであり、差は $\eta$ となる。
+である。最初の核条件は局所形式の一致による貼り合わせ。最後の全射は [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を用いる。
+
+$$
+\rho_U+\rho_V=1,\qquad
+\operatorname{supp}\rho_U\subset U,\quad
+\operatorname{supp}\rho_V\subset V.
+$$
+
+重なり上の形式 $\eta$ に対し、$U$ 上で $\rho_V\eta$、$V$ 上で $-\rho_U\eta$ を重なりの外へ零で延長する。支持条件により滑らかであり、差は $\eta$ となる。
 
 いずれも余境界と可換な短完全列なので、[コホモロジー長完全列](../ATOP28/index.md#thm-atop28-relative-exact) と同じ持上げ・余境界の構成を適用する。積分・制限はそれぞれの短完全列を可換に結び、接続準同型も可換になる。例えば右端のコサイクルを中央へ持ち上げ、余境界を取り左端へ戻す操作は、比較写像で移しても同じ類になる。
 
@@ -209,7 +256,13 @@ $$
 
 コチェインの制限は基底への値を零で延長すれば全射。従って $a_1=0$ として $a_{i+1}|_{W_i}=a_i-b_i$ を順に解けば $D(a)=b$ となる。
 
-形式では [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を被覆 $(W_j)$ に適用する。局所有限な分割を対応する $W_j$ ごとにまとめて $\rho_j$ とする。$\operatorname{supp}\rho_j\subset W_j$、$\sum_j\rho_j=1$ である（局所有限性により支持の和集合は閉じる）。任意の列 $b_i\in\Omega^k(W_i)$ を取る。各 $j$ に対して $u_i^{(j)}$ を $W_i\cap W_j$ 上に
+形式では [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を被覆 $(W_j)$ に適用する。局所有限な分割を対応する $W_j$ ごとにまとめて $\rho_j$ とする。
+
+$$
+\operatorname{supp}\rho_j\subset W_j,\qquad\sum_j\rho_j=1.
+$$
+
+局所有限性により支持の和集合は閉じる。任意の列 $b_i\in\Omega^k(W_i)$ を取る。各 $j$ に対して $u_i^{(j)}$ を $W_i\cap W_j$ 上に
 
 $$
 u_i^{(j)}=
@@ -255,7 +308,17 @@ $$
 <!-- proof-start -->
 ### 証明
 
-空集合では全群が零。非空凸開集合 $B\subset\mathbb R^n$ では点 $b\in B$ を選び $H(x,t)=(1-t)x+tb$ で収縮する。通常鎖には [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) を使う。滑らかな鎖でも、プリズムをアフィン単体に分割し $H(\sigma(x),t)$ を後合成する [プリズム恒等式](../ATOP17/index.md#thm-atop17-prism-identity) がそのまま使える。各単体がコンパクトであり、滑らかな延長の値が $B$ に留まるよう近傍を縮められるためである。両鎖のコホモロジーは点と同じで、正次数は零、0次は定数値 $\mathbb R$。形式側も [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) と連結性から同じ群になる。$r_*$ は定数評価を保ち、$I_*$ は定数関数を点で評価するので0次でも恒等である。
+空集合では全群が零。非空凸開集合 $B\subset\mathbb R^n$ では点 $b\in B$ を選び、
+
+$$
+H(x,t)=(1-t)x+tb
+$$
+
+で収縮する。通常鎖には [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) を使う。
+
+滑らかな鎖でも、プリズムをアフィン単体に分割し $H(\sigma(x),t)$ を後合成する [プリズム恒等式](../ATOP17/index.md#thm-atop17-prism-identity) がそのまま使える。各単体がコンパクトであり、滑らかな延長の値が $B$ に留まるよう近傍を縮められるためである。両鎖のコホモロジーは点と同じで、正次数は零、0次は定数値 $\mathbb R$。
+
+形式側も [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) と連結性から同じ群になる。$r_*$ は定数評価を保ち、$I_*$ は定数関数を点で評価するので0次でも恒等である。
 
 次に凸開集合の有限和を考える。有限個の凸開集合の共通部分は空または凸である。$m$ 個の和に対し帰納法を使い、$U$ を最初の $m-1$ 個の和、$V$ を最後の集合とすれば $U\cap V$ は $m-1$ 個以下の凸開集合の和である。帰納仮定と [二開集合での比較の貼り合わせ](#lem-atop41-two-open) で両写像は同型となる。
 
@@ -270,7 +333,19 @@ $$
 
 ## 5. wedge積とcup積
 
-積分写像はコチェインの段階では一般に積を保存しません。例えば $\Delta^1=[0,1]$ 上で $f(t)=t$、$\eta=dt$ とすると $I(f\eta)(\operatorname{id})=1/2$ ですが、[cup積の前面・後面評価](../ATOP31/index.md#def-atop31-cup) では $(If\smile I\eta)(\operatorname{id})=f(0)\int_0^1dt=0$ です。ここでは $f$ が閉0形式でないため、コホモロジーでの反例にはなりません。
+積分写像はコチェインの段階では一般に積を保存しません。例えば $\Delta^1=[0,1]$ 上で $f(t)=t$、$\eta=dt$ とすると
+
+$$
+I(f\eta)(\operatorname{id})=\int_0^1 t\,dt=\frac12
+$$
+
+ですが、[cup積の前面・後面評価](../ATOP31/index.md#def-atop31-cup) では
+
+$$
+(If\smile I\eta)(\operatorname{id})=f(0)\int_0^1dt=0.
+$$
+
+ここでは $f$ が閉0形式でないため、コホモロジーでの反例にはなりません。
 
 <a id="thm-atop41-ring"></a>
 
@@ -383,7 +458,22 @@ $df=y\,dx+x\,dy$ なので引き戻しは $t^2dt+t(2t\,dt)=3t^2dt$。積分は $
 二開集合 $U,V$ を覆いとし、支持条件を満たす1の分割 $\rho_U,\rho_V$ が与えられている。重なりの1形式 $\eta$ が閉じているとき、差の制限への持上げとその外微分を求め、接続準同型の代表を説明せよ。
 
 <!-- solution-start -->
-[二開集合での比較の貼り合わせ](#lem-atop41-two-open) で $\alpha_U=\rho_V\eta$、$\alpha_V=-\rho_U\eta$ を零延長する。差は $(\rho_U+\rho_V)\eta=\eta$。$d\eta=0$ だから $d\alpha_U=d\rho_V\wedge\eta$、$d\alpha_V=-d\rho_U\wedge\eta$。$d\rho_U+d\rho_V=0$ により重なりで一致する。従ってこれらは $W$ の2形式 $\theta$ に貼り合わされる。$d\theta=0$ は各開集合で $d^2=0$ から従い、長完全列の接続像は $[\theta]$ である。
+[二開集合での比較の貼り合わせ](#lem-atop41-two-open) で次の形式を零延長する。
+
+$$
+\alpha_U=\rho_V\eta,\qquad \alpha_V=-\rho_U\eta.
+$$
+
+差は $(\rho_U+\rho_V)\eta=\eta$。$d\eta=0$ だから
+
+$$
+d\alpha_U=d\rho_V\wedge\eta,\qquad
+d\alpha_V=-d\rho_U\wedge\eta.
+$$
+
+$d\rho_U+d\rho_V=0$ により重なりで一致する。従ってこれらは $W$ の2形式 $\theta$ に貼り合わされる。
+
+$d\theta=0$ は各開集合で $d^2=0$ から従い、長完全列の接続像は $[\theta]$ である。
 <!-- solution-end -->
 
 <a id="ex-atop41-b2"></a>
@@ -394,7 +484,21 @@ $df=y\,dx+x\,dy$ なので引き戻しは $t^2dt+t(2t\,dt)=3t^2dt$。積分は $
 $W_i=(-i,i)$ の増大和で $\mathbb R$ を覆う。各 $W_i$ 上の滑らかな関数 $b_i(t)=it$ に対して差写像 $D(a)=b$ を満たす列を具体的に作り、比較定理の増大列の議論で $\mathbb R$ のコホモロジーを確認せよ。
 
 <!-- solution-start -->
-$a_1=0$、$a_i(t)=-i(i-1)t/2$ と置く。すると $a_i-a_{i+1}=(-i(i-1)+i(i+1))t/2=it=b_i$。各 $W_i$ で正次数の両コホモロジーは零、0次は $\mathbb R$ で比較は恒等。直積の0次の差写像の核は $c_i=c_{i+1}$ を満たす定数列、すなわち $\mathbb R$。差写像は $c_{i+1}=c_i-d_i$ と再帰すれば任意の列 $(d_i)$ を実現できるため余核は零。[増大開集合列での比較](#lem-atop41-increasing) の長完全列で0次は $\mathbb R$、1次は余核の零、2次以上も零となる。
+$a_1=0$ として、次の多項式を取る。
+
+$$
+a_i(t)=-\frac{i(i-1)}2t.
+$$
+
+すると
+
+$$
+a_i-a_{i+1}=\frac{-i(i-1)+i(i+1)}2t=it=b_i.
+$$
+
+各 $W_i$ で正次数の両コホモロジーは零、0次は $\mathbb R$ で比較は恒等。直積の0次の差写像の核は $c_i=c_{i+1}$ を満たす定数列、すなわち $\mathbb R$。
+
+差写像は $c_{i+1}=c_i-d_i$ と再帰すれば任意の列 $(d_i)$ を実現できるため余核は零。[増大開集合列での比較](#lem-atop41-increasing) の長完全列で0次は $\mathbb R$、1次は余核の零、2次以上も零となる。
 <!-- solution-end -->
 
 <a id="ex-atop41-b3"></a>
@@ -416,7 +520,29 @@ $\gamma^*\omega=dt$ なので積単体での引き戻しは $dt\wedge ds$。積�
 $M$ 上の閉 $k$ 形式 $\alpha$ の全滑らかな $k$ サイクルへの積分が零であるとする。$\alpha$ が完全であることを、評価同型と比較写像を用いて示せ。
 
 <!-- solution-start -->
-$I\alpha$ は [積分写像の余境界との可換性](#thm-atop41-stokes-chain) によりコサイクル。サイクルへの評価が零なので $I\alpha$ は $C_k^\infty$ の $\ker\partial$ 上で消える。$k>0$ では $\ell(\partial c)=I\alpha(c)$ と定めると差がサイクルなら値の差が零なので $\operatorname{im}\partial$ 上の線形写像になる。これを $C_{k-1}^\infty$ へ延長して $\tilde\ell$ とすれば $I\alpha=\delta\tilde\ell$。$k=0$ なら全ての点鎖がサイクルなので $I\alpha=0$。従っていずれも $[I\alpha]=0$。[de Rham比較定理](#thm-atop41-de-rham) の $I_*$ は単射だから $[\alpha]=0$、すなわち完全である。
+$I\alpha$ は [積分写像の余境界との可換性](#thm-atop41-stokes-chain) によりコサイクル。サイクルへの評価が零なので $C_k^\infty$ の $\ker\partial$ 上で消える。
+
+$k>0$ では境界上の汎関数を
+
+$$
+\ell(\partial c)=I\alpha(c)
+$$
+
+で定める。もし $\partial c=\partial c'$ なら $c-c'$ はサイクルなので、
+
+$$
+I\alpha(c)-I\alpha(c')=I\alpha(c-c')=0.
+$$
+
+従ってこれは $\operatorname{im}\partial$ 上の線形写像である。これを $C_{k-1}^\infty$ へ線形に延長して $\tilde\ell$ とすれば
+
+$$
+(\delta\tilde\ell)(c)=\tilde\ell(\partial c)=I\alpha(c).
+$$
+
+$k=0$ なら全ての点鎖がサイクルなので $I\alpha=0$。いずれも $[I\alpha]=0$ となる。
+
+[de Rham比較定理](#thm-atop41-de-rham) の $I_*$ は単射だから $[\alpha]=0$、すなわち完全である。
 <!-- solution-end -->
 
 <a id="ex-atop41-c1"></a>
@@ -429,7 +555,27 @@ $M=\mathbb R^2\setminus\{0\}$、$\eta=(x\,dy-y\,dx)/(2\pi(x^2+y^2))$ とする�
 <!-- solution-start -->
 $r^2=x^2+y^2$ と置く。$\eta=Pdx+Qdy$ の $P=-y/(2\pi r^2)$、$Q=x/(2\pi r^2)$ に対し $\partial_xQ=(r^2-2x^2)/(2\pi r^4)$、$\partial_yP=(-r^2+2y^2)/(2\pi r^4)$。差は $(2r^2-2x^2-2y^2)/(2\pi r^4)=0$、従って閉じている。単位円周 $\gamma$ では $r^2=1$ なのでA1から周期は1。
 
-$H(z,t)=((1-t)+t/|z|)z$ は係数が正であり滑らかな円周への変形レトラクトである。[GEO9の滑らかなホモトピー不変性](../../GEO/GEO9/index.md#thm-geo9-homotopy-invariance) と [円周の1次de Rhamコホモロジー](../../GEO/GEO9/index.md#thm-geo9-h1-circle) により $H_{\rm dR}^1(M)$ は1次元。$\eta$ の周期は非零だから $[\eta]$ が基底。$c=\int_\gamma\alpha$ と置くと $[\alpha-c\eta]$ の円周への周期は零であり、1次元の評価で基底の係数が零だから $[\alpha-c\eta]=0$。定義により滑らかな関数 $f$ が存在して $\alpha-c\eta=df$ となる。
+ホモトピーを
+
+$$
+H(z,t)=\left((1-t)+\frac{t}{|z|}\right)z
+$$
+
+と取る。係数は正であり、円周上では恒等なので滑らかな円周への変形レトラクトである。[GEO9の滑らかなホモトピー不変性](../../GEO/GEO9/index.md#thm-geo9-homotopy-invariance) と [円周の1次de Rhamコホモロジー](../../GEO/GEO9/index.md#thm-geo9-h1-circle) により $H_{\rm dR}^1(M)$ は1次元。
+
+$\eta$ の周期は1だから $[\eta]$ が基底。$c=\int_\gamma\alpha$ と置くと
+
+$$
+\int_\gamma(\alpha-c\eta)=c-c\cdot1=0.
+$$
+
+この1次元空間では周期が基底の係数を与えるため、$[\alpha-c\eta]=0$。定義により滑らかな関数 $f$ が存在して
+
+$$
+\alpha=c\eta+df
+$$
+
+となる。
 
 $g_m\circ\gamma=\gamma_m$ なので $\int_\gamma g_m^*\eta=m$。負の指数でも $z\ne0$ なので滑らかである。従って $[g_m^*\eta]=m[\eta]$。 [de Rham比較定理](#thm-atop41-de-rham) の自然性で特異コホモロジーの作用も $m$ 倍になる。
 <!-- solution-end -->
