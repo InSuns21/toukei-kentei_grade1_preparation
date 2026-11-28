@@ -1,0 +1,377 @@
+# ATOP41 de Rham比較定理
+
+円周上の閉1形式を積分すると、何周したかが数値になります。[GEO9の円周の計算](../../GEO/GEO9/index.md#thm-geo9-h1-circle) では微分形式の側だけで1次の障害を測りました。一方、[ATOP28の特異コホモロジー](../ATOP28/index.md#def-atop28-cohomology) は連続単体への評価から同じ空間を調べます。この二つの計算が偶然一致したのではなく、積分によって自然に同一視できることを証明します。
+
+直接の前提は [GEO9](../../GEO/GEO9/index.md)、[ATOP28](../ATOP28/index.md)、[ATOP31](../ATOP31/index.md) です。以下、係数は実数、$M$ はHausdorff・第二可算な境界なし滑らかな多様体とします。向き付けやコンパクト性は要求しません。負次数の群は零とします。
+
+## 1. 積分するための鎖
+
+連続な単体には微分形式を引き戻して積分できないことがあります。そこで単体の定義域を含む開近傍への滑らかな延長を持つ写像だけを選びます。延長は単体のアフィン包内で考えます。
+
+<a id="def-atop41-smooth-simplex"></a>
+
+<!-- formal-statement-start -->
+> **定義（滑らかな特異単体）**
+>
+> 標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とし、通常の特異境界 $\partial\sigma=\sum_{i=0}^k(-1)^i\sigma\circ d_i$ を用いる（$k=0$ では境界は零）。ここで $d_i$ は第 $i$ 頂点を除く面のアフィン包含である。
+<!-- formal-statement-end -->
+
+例えば $\gamma(t)=(\cos 2\pi t,\sin 2\pi t)$、$0\le t\le1$ は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので $\partial\gamma=\gamma(1)-\gamma(0)=0$ です。面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md) と同じ面の相殺により $\partial^2=0$。双対空間 $C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R)$ に余境界 $\delta c=c\circ\partial$ を入れます。
+
+![円周を反時計回りに一周する単体と角度形式の積分](assets/circle-integral.svg)
+
+一周を表す単体 $\gamma$ では、円周上の1形式 $\omega=(x\,dy-y\,dx)/(2\pi)$ に対し
+
+$$
+\gamma^*\omega=\frac{\cos(2\pi t)2\pi\cos(2\pi t)+\sin(2\pi t)2\pi\sin(2\pi t)}{2\pi}\,dt=dt.
+$$
+
+従って $\int_\gamma\omega=1$。逆向きに一周すれば $-1$ です。
+
+<a id="def-atop41-integration-map"></a>
+
+<!-- formal-statement-start -->
+> **定義（de Rham積分写像）**
+>
+> 各 $k\ge0$ で $I_M:\Omega^k(M)\to C_\infty^k(M)$ を
+>
+$$
+(I_M\omega)(\sigma)=\int_{\Delta^k}\sigma^*\omega
+$$
+>
+> と定め、鎖に線形に延長する。単体は頂点順序で向き付け、0次では点での関数値を取る。
+<!-- formal-statement-end -->
+
+引き戻しは単体内部の値から決まり、境界でも連続に延長されるので延長の選択に依存しません。単体の境界面は角を持ちますが、標準単体におけるStokesの公式は座標での反復積分と微積分の基本定理で成り立ちます。具体的に $\Delta^m=\{t_i\ge0,\sum t_i\le1\}$ で $(m-1)$ 形式を $\sum_j(-1)^{j-1}a_j\,dt_1\wedge\cdots\widehat{dt_j}\cdots\wedge dt_m$ と書けば、外微分の係数は $\sum_j\partial_j a_j$。各 $t_j$ について $0$ から $1-\sum_{i\ne j}t_i$ まで積分すると上面と下面の値の差となり、上面の総和と各下面は誘導向き付きの面積分です。頂点順序で面の符号は $(-1)^i$ になります。
+
+<a id="thm-atop41-stokes-chain"></a>
+
+<!-- formal-statement-start -->
+> **定理（積分写像の余境界との可換性）**
+>
+> $M$ の任意の滑らかな $k$ 形式 $\omega$ について $\delta I_M\omega=I_M(d\omega)$ が成立する。また滑らかな写像 $f:M\to N$ に対して $I_M(f^*\omega)=f^*(I_N\omega)$ が成立する。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+滑らかな $(k+1)$ 単体 $\sigma$ で評価し、上の単体版Stokesと [引き戻しと外微分の可換性](../../GEO/GEO7/index.md#thm-geo7-pullback-commutes-d) を使うと
+
+$$
+\begin{gathered}
+(\delta I_M\omega)(\sigma)
+=\sum_{i=0}^{k+1}(-1)^i\int_{\Delta^k}(\sigma\circ d_i)^*\omega\\
+=\int_{\partial\Delta^{k+1}}\sigma^*\omega
+=\int_{\Delta^{k+1}}d(\sigma^*\omega)
+=\int_{\Delta^{k+1}}\sigma^*(d\omega).
+\end{gathered}
+$$
+
+全ての基底単体で一致するためコチェインとして等しい。滑らかな $f$ については $\sigma^*f^*\omega=(f\circ\sigma)^*\omega$ なので自然性も従う。
+<!-- proof-end -->
+
+従って閉形式はコサイクルに、完全形式はコバウンダリになります。ここから [de Rham コホモロジー](../../GEO/GEO9/index.md#def-geo9-de-rham-cohomology) から滑らかな鎖のコホモロジーへの写像 $I_*$ が得られます。
+
+## 2. 小さい鎖と二つの開集合
+
+滑らかな単体だけに制限しても位相的な情報が失われないことを示します。包含 $j:C_*^\infty(M)\to C_*(M;\mathbb R)$ の双対を $r=j^*$ とします。最終的には $r_*$ と $I_*$ の両方が同型になることを証明します。
+
+まず開被覆に対し、各単体が被覆のどれか一つに収まる鎖を小さい鎖と呼びます。[小さい鎖のホモロジー同型](../ATOP19/index.md#thm-atop19-small-chain-isomorphism) の証明は、滑らかな鎖でも成立します。実際、重心細分の各項は元の単体とアフィン単体写像との合成です。細分と恒等の鎖ホモトピーも標準単体内のアフィン錐を後合成して作るため滑らかさを保存します。コンパクトな単体の逆像被覆に対する細分回数の議論も連続性だけを使います。
+
+具体的に細分を $S$、$\partial T+T\partial=1-S$ と書きます。有限鎖 $c$ を十分細分すれば $S^Nc$ は小さい鎖になり、
+
+$$
+c-S^Nc=\partial T_Nc+T_N\partial c,\qquad
+T_N=\sum_{l=0}^{N-1}TS^l.
+$$
+
+サイクルなら右辺は境界なので全射。小さいサイクル $z=\partial c$ が全体で境界なら、十分大きい $N$ で $z=\partial(S^Nc+T_Nz)$ です。$T_N$ は元の単体の像から出ないので括弧内は小さい鎖です。これで単射も得られます。
+
+実数係数では鎖複体のコホモロジーはホモロジーの線形双対です。[体係数の評価同型](../ATOP28/index.md#thm-atop28-field-duality) の証明は鎖群の基底の種類に依存しません。サイクル上の線形汎関数を鎖群へ延長でき、境界上で消えるという条件がコサイクル条件に対応します。このため通常・滑らかな鎖とも、小さい鎖への制限はコホモロジー同型です。
+
+<a id="lem-atop41-two-open"></a>
+
+<!-- formal-statement-start -->
+> **補題（二開集合での比較の貼り合わせ）**
+>
+> $W=U\cup V$ を滑らかな多様体の二開集合による被覆とする。$U,V,U\cap V$ で $r_*$ が全次数同型なら $W$ でも同型である。$I_*$ についても同じ主張が成立する。
+<!-- formal-statement-end -->
+
+![二開集合の重なりと二つの比較写像を含む完全列](assets/comparison.svg)
+
+<!-- proof-start -->
+### 証明
+
+通常または滑らかな小さい鎖を $C_*^{\rm small}(W)$ とする。基底単体ごとの所属により
+
+$$
+0\to C_*(U\cap V)\xrightarrow{(1,-1)}
+C_*(U)\oplus C_*(V)\xrightarrow{+}C_*^{\rm small}(W)\to0
+$$
+
+は各次数で完全である。線形双対を取ると矢印が逆になり、左から制限、差の制限となる短完全列を得る。差の制限は全射である（重なりの基底への評価を一方の鎖群へ零で延長できる）。
+
+形式については
+
+$$
+0\to\Omega^*(W)\to\Omega^*(U)\oplus\Omega^*(V)
+\xrightarrow{\mathrm{res}_U-\mathrm{res}_V}\Omega^*(U\cap V)\to0
+$$
+
+である。最初の核条件は局所形式の一致による貼り合わせ。最後の全射は [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を用いる。$\rho_U+\rho_V=1$、各支持が対応する開集合に含まれるように取る。重なり上の形式 $\eta$ に対し、$U$ 上で $\rho_V\eta$、$V$ 上で $-\rho_U\eta$ を重なりの外へ零で延長する。支持条件により滑らかであり、差は $\eta$ となる。
+
+いずれも余境界と可換な短完全列なので、[コホモロジー長完全列](../ATOP28/index.md#thm-atop28-relative-exact) と同じ持上げ・余境界の構成を適用する。積分・制限はそれぞれの短完全列を可換に結び、接続準同型も可換になる。例えば右端のコサイクルを中央へ持ち上げ、余境界を取り左端へ戻す操作は、比較写像で移しても同じ類になる。
+
+長完全列の部分
+
+$$
+H^{k-1}(U)\oplus H^{k-1}(V)\to H^{k-1}(U\cap V)
+\to H^k(W)\to H^k(U)\oplus H^k(V)\to H^k(U\cap V)
+$$
+
+で中央以外の縦写像が同型なら中央も同型となる。単射を確認するには、像が零の中央元を右側へ送ると零なので左隣から持ち上げる。その持上げの比較像は下段でさらに左から来る。左端の全射で引き戻して差し引けば、左隣の単射から持上げが零となる。全射では下段中央元の右への像を上段の右隣へ引き戻し、右端の単射でその次の像が零と確認する。完全性で上段中央へ持ち上げ、下段で残る差を左隣から持ち上げ、左隣の全射で補正する。小さい鎖の同型を介して $W$ の通常のコホモロジーへ戻れば主張が得られる。
+<!-- proof-end -->
+
+## 3. 無限個の開集合にも貼り合わせる
+
+コンパクトな空間だけを扱うなら有限被覆が便利ですが、一般の多様体は可算個の座標近傍を必要とします。増大する開集合列での比較を保証します。コチェインや形式の制限がすべて全射であるとは限らないことに注意してください。形式をそのまま延長すると境界近くで発散することもあります。
+
+<a id="lem-atop41-increasing"></a>
+
+<!-- formal-statement-start -->
+> **補題（増大開集合列での比較）**
+>
+> $W=\bigcup_{i\ge1}W_i$、$W_i\subset W_{i+1}$ を開集合の増大列とする。各 $W_i$ で $r_*$ が全次数同型なら $W$ でも同型である。$I_*$ についても同じ主張が成立する。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+$F^*$ を形式、通常コチェイン、滑らかなコチェインのいずれかとする。差写像 $D(a)_i=a_i-a_{i+1}|_{W_i}$ を用いて
+
+$$
+0\to F^*(W)\to\prod_i F^*(W_i)
+\xrightarrow{D}\prod_i F^*(W_i)\to0
+$$
+
+が完全であることを示す。核は整合する列である。形式は局所的に貼り合わせられ、コチェインでは各単体のコンパクトな像が増大列のある一項に含まれるため、整合する評価が全体の評価を一意に定める。
+
+コチェインの制限は基底への値を零で延長すれば全射。従って $a_1=0$ として $a_{i+1}|_{W_i}=a_i-b_i$ を順に解けば $D(a)=b$ となる。
+
+形式では [滑らかな1の分割](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を被覆 $(W_j)$ に適用する。局所有限な分割を対応する $W_j$ ごとにまとめて $\rho_j$ とする。$\operatorname{supp}\rho_j\subset W_j$、$\sum_j\rho_j=1$ である（局所有限性により支持の和集合は閉じる）。任意の列 $b_i\in\Omega^k(W_i)$ を取る。各 $j$ に対して $u_i^{(j)}$ を $W_i\cap W_j$ 上に
+
+$$
+u_i^{(j)}=
+\begin{cases}
+\sum_{l=i}^{j-1} b_l|_{W_i},&i<j,\\
+0,&i=j,\\
+-\sum_{l=j}^{i-1} b_l|_{W_j},&i>j
+\end{cases}
+$$
+
+と定める。定義域は増大性から正しく、隣接差は $b_i|_{W_i\cap W_j}$ である。$\rho_j u_i^{(j)}$ を $W_i$ へ零延長して $a_i=\sum_j\rho_j u_i^{(j)}$ と置く。支持条件と局所有限性により滑らかであり、
+
+$$
+a_i-a_{i+1}|_{W_i}=\sum_j\rho_j b_i=b_i
+$$
+
+となる。これで全射が示された。$D$ 自身は制限の差なので余境界と可換である（全射の持上げが余境界と可換である必要はない）。
+
+直積複体のコホモロジーは各コホモロジーの直積である。核は成分ごとの核、像も各成分で原像を選べるため成分ごとの像である。従って長完全列を比較すると $W$ の項の左右にある直積の項が全て同型となり、[二開集合での比較の貼り合わせ](#lem-atop41-two-open) の完全列の論証により $W$ でも同型である。
+<!-- proof-end -->
+
+## 4. 局所計算から大域同型へ
+
+<a id="thm-atop41-de-rham"></a>
+
+<!-- formal-statement-start -->
+> **定理（de Rham比較定理）**
+>
+> $M$ をHausdorff・第二可算な境界なし滑らかな多様体とする。全次数 $k\ge0$ において
+>
+$$
+H_{\mathrm{dR}}^k(M)\xrightarrow{I_*}
+H^k(C_\infty^*(M))\xleftarrow{r_*}H^k(M;\mathbb R)
+$$
+>
+> はともに同型である。従って $\mathcal D_M=r_*^{-1}I_*$ は滑らかな写像に関して自然な同型である。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+空集合では全群が零。非空凸開集合 $B\subset\mathbb R^n$ では点 $b\in B$ を選び $H(x,t)=(1-t)x+tb$ で収縮する。通常鎖には [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) を使う。滑らかな鎖でも、プリズムをアフィン単体に分割し $H(\sigma(x),t)$ を後合成する [鎖ホモトピーの構成](../ATOP17/index.md) がそのまま使える。各単体がコンパクトであり、滑らかな延長の値が $B$ に留まるよう近傍を縮められるためである。両鎖のコホモロジーは点と同じで、正次数は零、0次は定数値 $\mathbb R$。形式側も [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) と連結性から同じ群になる。$r_*$ は定数評価を保ち、$I_*$ は定数関数を点で評価するので0次でも恒等である。
+
+次に凸開集合の有限和を考える。有限個の凸開集合の共通部分は空または凸である。$m$ 個の和に対し帰納法を使い、$U$ を最初の $m-1$ 個の和、$V$ を最後の集合とすれば $U\cap V$ は $m-1$ 個以下の凸開集合の和である。帰納仮定と [二開集合での比較の貼り合わせ](#lem-atop41-two-open) で両写像は同型となる。
+
+任意のEuclid開集合は、有理座標の中心・有理半径を持ちその内部に収まる開球の可算和である。最初の $i$ 個の和を $W_i$ とし、[増大開集合列での比較](#lem-atop41-increasing) を適用すれば任意のEuclid開集合で同型が得られる。
+
+最後に $M$ は第二可算性により座標近傍の可算被覆を持つ。実際、可算基底の各元でどれかの座標近傍に含まれるものに対し、一つずつその座標近傍を選べば全体を覆う。有限個の座標近傍の和に対して再び帰納する。$V$ を最後の座標近傍とすると $U\cap V$ は $V$ の開部分集合であるためEuclid開集合と微分同相である。既にその場合の同型を示したので、二開集合の補題で帰納できる。可算被覆の有限部分和へ増大列の補題を適用して全体へ至る。
+
+積分の自然性は [積分写像の余境界との可換性](#thm-atop41-stokes-chain) で確認済みであり、$r$ は包含と滑らかな写像による単体の後合成が可換なので自然である。逆同型を取っても可換図式は保たれる。
+<!-- proof-end -->
+
+閉形式が完全かどうかは、全ての滑らかなサイクルに対する積分が零かどうかで判定できます。必要性はStokes、十分性は比較定理と [体係数の評価同型](../ATOP28/index.md#thm-atop28-field-duality) によります。整数係数でのねじれは実数値の積分では検出できません。
+
+## 5. wedge積とcup積
+
+積分写像はコチェインの段階では一般に積を保存しません。例えば $\Delta^1=[0,1]$ 上で $f(t)=t$、$\eta=dt$ とすると $I(f\eta)(\operatorname{id})=1/2$ ですが、[cup積の前面・後面評価](../ATOP31/index.md#def-atop31-cup) では $(If\smile I\eta)(\operatorname{id})=f(0)\int_0^1dt=0$ です。ここでは $f$ が閉0形式でないため、コホモロジーでの反例にはなりません。
+
+<a id="thm-atop41-ring"></a>
+
+<!-- formal-statement-start -->
+> **定理（de Rham比較の積との整合性）**
+>
+> 上の $M$ について $\mathcal D_M([\alpha\wedge\beta])=\mathcal D_M([\alpha])\smile\mathcal D_M([\beta])$ が任意の閉形式 $\alpha,\beta$ に対して成立する。従って $\mathcal D_M$ は次数付き実代数の同型である。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+まず多様体 $X,Y$ の射影を $p_X,p_Y$ とし、閉 $p$ 形式 $\alpha$ と閉 $q$ 形式 $\beta$ を取る。外微分のLeibniz則により $\eta=p_X^*\alpha\wedge p_Y^*\beta$ は閉じている。
+
+[shuffle写像](../ATOP30/index.md#def-atop30-shuffle) $S$ は積単体を頂点順序の符号付きで三角形分割する。滑らかな $a$ 次単体 $\sigma$、$b$ 次単体 $\tau$（$a+b=p+q$）に対して
+
+$$
+(I\eta)(S(\sigma\otimes\tau))=
+\int_{\Delta^a\times\Delta^b}
+p_1^*\sigma^*\alpha\wedge p_2^*\tau^*\beta.
+$$
+
+左辺は分割した各単体上の積分の和であり、符号は積の向きと一致させるために入る。$a<p$ なら第一因子への引き戻しが零、$a>p$ なら $b<q$ で第二因子が零。$a=p,b=q$ なら第一座標群の微分を先に並べる積の向きで、反復積分から
+
+$$
+(I\eta)(S(\sigma\otimes\tau))
+=\left(\int_{\Delta^p}\sigma^*\alpha\right)
+ \left(\int_{\Delta^q}\tau^*\beta\right).
+$$
+
+従って $S^*I\eta=I\alpha\boxtimes I\beta$。ここで右辺は二重次数 $(p,q)$ の評価の積、他の成分では零である。
+
+[Alexander–Whitney写像](../ATOP30/index.md#def-atop30-aw) を $A$ とする。[Eilenberg–Zilber定理](../ATOP30/index.md#thm-atop30-eilenberg-zilber) の $SA-1=\partial H+H\partial$ の証明は、模型の凸単体積内のアフィン錐と後合成で行うので滑らかな鎖でも成立する。閉コチェイン $I\eta$ に対して
+
+$$
+A^*S^*I\eta-I\eta
+=I\eta\circ\partial H+I\eta\circ H\partial
+=\delta(I\eta\circ H).
+$$
+
+従って $[I\eta]=[A^*(I\alpha\boxtimes I\beta)]$。$A$ の次数 $(p,q)$ 成分は積空間の単体の第一射影の前 $p$ 面と第二射影の後 $q$ 面であり、これは [cup積の定義](../ATOP31/index.md#def-atop31-cup) による $(p_X^* I\alpha)\smile(p_Y^* I\beta)$ の評価そのものである。
+
+$X=Y=M$ として対角写像 $\Delta:M\to M\times M$ で引き戻すと、$p_X\Delta=p_Y\Delta=1_M$ なので $\Delta^*\eta=\alpha\wedge\beta$。積分の自然性と [cup積の自然性](../ATOP31/index.md#thm-atop31-naturality) から滑らかなコホモロジー上で $[I(\alpha\wedge\beta)]=[I\alpha]\smile[I\beta]$。通常の鎖からの制限 $r$ も面制限と可換なのでcup積を保存する。$r_*$ が同型であることから結論が従う。単位元は定数関数1と定数0コチェイン1の対応である。
+<!-- proof-end -->
+
+有限型のコホモロジーKünneth公式を使っていないので、ここでは有限次元性も不要です。鎖の外積とコチェインの評価だけを使いました。
+
+## 6. 演習
+
+<a id="ex-atop41-a1"></a>
+
+### ATOP41-A1 円周の周期
+- Level: A
+
+$\gamma_m(t)=(\cos 2\pi mt,\sin 2\pi mt)$、$m\in\mathbb Z$ とし、$\omega=(x\,dy-y\,dx)/(2\pi)$ の積分を求めよ。$m<0$ も含めよ。
+
+<!-- solution-start -->
+$\gamma_m$ は全実数へ延長でき、端点が一致するので滑らかな1サイクルである。$dx=-2\pi m\sin(2\pi mt)dt$、$dy=2\pi m\cos(2\pi mt)dt$ を代入すると $\gamma_m^*\omega=m(\cos^2+\sin^2)dt=m\,dt$。よって積分は $m$。負の $m$ では向きが反転し、$m=0$ では定値単体なので零になる。
+<!-- solution-end -->
+
+<a id="ex-atop41-a2"></a>
+
+### ATOP41-A2 完全形式の評価
+- Level: A
+
+$\mathbb R^2$ の $f(x,y)=xy$ と道 $\sigma(t)=(t,t^2)$ に対して $I(df)(\sigma)$ と $(\delta If)(\sigma)$ を直接求めよ。
+
+<!-- solution-start -->
+$df=y\,dx+x\,dy$ なので引き戻しは $t^2dt+t(2t\,dt)=3t^2dt$。積分は $[t^3]_0^1=1$。一方 $\partial\sigma=(1,1)-(0,0)$ なので $(\delta If)(\sigma)=f(1,1)-f(0,0)=1$。これは [積分写像の余境界との可換性](#thm-atop41-stokes-chain) の0次の具体例である。
+<!-- solution-end -->
+
+<a id="ex-atop41-a3"></a>
+
+### ATOP41-A3 局所比較
+- Level: A
+
+開球 $B(0,1)\subset\mathbb R^3$ の全次数のde Rhamコホモロジーと実数係数特異コホモロジーを求め、0次の比較写像も求めよ。
+
+<!-- solution-start -->
+球は原点について星型なので [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) により正次数は零。$df=0$ の関数は直線に沿って導関数が零なので定数となり0次は $\mathbb R$。$H(x,t)=(1-t)x$ は球内に留まる収縮であり、[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) で点と同じ群になる。点単体に定数 $c$ を評価すると $c$ なので比較は0次で恒等。
+<!-- solution-end -->
+
+<a id="ex-atop41-a4"></a>
+
+### ATOP41-A4 コチェインの積は一致するか
+- Level: A
+
+区間の単体 $\sigma(t)=t$ を $\mathbb R$ に写し、$f(t)=t^2$、$\eta=dt$ とする。$I(f\eta)(\sigma)$ と $(If\smile I\eta)(\sigma)$ を求めよ。
+
+<!-- solution-start -->
+左辺は $\int_0^1t^2dt=1/3$。右辺は [cup積の定義](../ATOP31/index.md#def-atop31-cup) で前0面の $f(0)=0$ と後1面の積分 $1$ の積なので零。$df=2t\,dt\ne0$ だから $[f]$ はde Rhamコホモロジー類を定めない。積の整合性定理とは矛盾しない。
+<!-- solution-end -->
+
+<a id="ex-atop41-b1"></a>
+
+### ATOP41-B1 重なりの形式を持ち上げる
+- Level: B
+
+二開集合 $U,V$ を覆いとし、支持条件を満たす1の分割 $\rho_U,\rho_V$ が与えられている。重なりの1形式 $\eta$ が閉じているとき、差の制限への持上げとその外微分を求め、接続準同型の代表を説明せよ。
+
+<!-- solution-start -->
+[二開集合での比較の貼り合わせ](#lem-atop41-two-open) で $\alpha_U=\rho_V\eta$、$\alpha_V=-\rho_U\eta$ を零延長する。差は $(\rho_U+\rho_V)\eta=\eta$。$d\eta=0$ だから $d\alpha_U=d\rho_V\wedge\eta$、$d\alpha_V=-d\rho_U\wedge\eta$。$d\rho_U+d\rho_V=0$ により重なりで一致する。従ってこれらは $W$ の2形式 $\theta$ に貼り合わされる。$d\theta=0$ は各開集合で $d^2=0$ から従い、長完全列の接続像は $[\theta]$ である。
+<!-- solution-end -->
+
+<a id="ex-atop41-b2"></a>
+
+### ATOP41-B2 非コンパクト空間の例
+- Level: B
+
+$W_i=(-i,i)$ の増大和で $\mathbb R$ を覆う。各 $W_i$ 上の滑らかな関数 $b_i(t)=it$ に対して差写像 $D(a)=b$ を満たす列を具体的に作り、比較定理の増大列の議論で $\mathbb R$ のコホモロジーを確認せよ。
+
+<!-- solution-start -->
+$a_1=0$、$a_i(t)=-i(i-1)t/2$ と置く。すると $a_i-a_{i+1}=(-i(i-1)+i(i+1))t/2=it=b_i$。各 $W_i$ で正次数の両コホモロジーは零、0次は $\mathbb R$ で比較は恒等。直積の0次の差写像の核は $c_i=c_{i+1}$ を満たす定数列、すなわち $\mathbb R$。差写像は $c_{i+1}=c_i-d_i$ と再帰すれば任意の列 $(d_i)$ を実現できるため余核は零。[増大開集合列での比較](#lem-atop41-increasing) の長完全列で0次は $\mathbb R$、1次は余核の零、2次以上も零となる。
+<!-- solution-end -->
+
+<a id="ex-atop41-b3"></a>
+
+### ATOP41-B3 トーラスの積
+- Level: B
+
+$T=S^1\times S^1$、各因子の正規化角度形式を $\omega$ とし $\alpha=p_1^*\omega,\ \beta=p_2^*\omega$ とする。二つの1サイクル $\gamma(t)$（A1の $m=1$）の外積で $\alpha\wedge\beta$ を評価し、$\alpha\wedge\beta$ が完全でないことを示せ。
+
+<!-- solution-start -->
+$\gamma^*\omega=dt$ なので積単体での引き戻しは $dt\wedge ds$。積の向きに合わせて二つの三角形に分割する [shuffle写像](../ATOP30/index.md#def-atop30-shuffle) で $z=S(\gamma\otimes\gamma)$ を取る。境界は $S(\partial\gamma\otimes\gamma-\gamma\otimes\partial\gamma)=0$。各三角形の向き付き積分を足すと単位正方形の積分 $1$ となる。完全なら [積分写像の余境界との可換性](#thm-atop41-stokes-chain) から任意のサイクルへの評価が零になるので矛盾。さらに [de Rham比較の積との整合性](#thm-atop41-ring) によれば対応するcup積も非零である。
+<!-- solution-end -->
+
+<a id="ex-atop41-b4"></a>
+
+### ATOP41-B4 周期による完全性の判定
+- Level: B
+
+$M$ 上の閉 $k$ 形式 $\alpha$ の全滑らかな $k$ サイクルへの積分が零であるとする。$\alpha$ が完全であることを、評価同型と比較写像を用いて示せ。
+
+<!-- solution-start -->
+$I\alpha$ は [積分写像の余境界との可換性](#thm-atop41-stokes-chain) によりコサイクル。サイクルへの評価が零なので $I\alpha$ は $C_k^\infty$ の $\ker\partial$ 上で消える。$k>0$ では $\ell(\partial c)=I\alpha(c)$ と定めると差がサイクルなら値の差が零なので $\operatorname{im}\partial$ 上の線形写像になる。これを $C_{k-1}^\infty$ へ延長して $\tilde\ell$ とすれば $I\alpha=\delta\tilde\ell$。$k=0$ なら全ての点鎖がサイクルなので $I\alpha=0$。従っていずれも $[I\alpha]=0$。[de Rham比較定理](#thm-atop41-de-rham) の $I_*$ は単射だから $[\alpha]=0$、すなわち完全である。
+<!-- solution-end -->
+
+<a id="ex-atop41-c1"></a>
+
+### ATOP41-C1 穴あき平面の周期と写像の次数
+- Level: C
+
+$M=\mathbb R^2\setminus\{0\}$、$\eta=(x\,dy-y\,dx)/(2\pi(x^2+y^2))$ とする。$\eta$ が閉じていること、円周の一周に対する周期、任意の閉1形式 $\alpha$ が $\alpha=c\eta+df$ と書けることを示せ。さらに複素数表示の滑らかな写像 $g_m(z)=z^m$（整数 $m$）による1次コホモロジーの作用を求めよ。
+
+<!-- solution-start -->
+$r^2=x^2+y^2$ と置く。$\eta=Pdx+Qdy$ の $P=-y/(2\pi r^2)$、$Q=x/(2\pi r^2)$ に対し $\partial_xQ=(r^2-2x^2)/(2\pi r^4)$、$\partial_yP=(-r^2+2y^2)/(2\pi r^4)$。差は $(2r^2-2x^2-2y^2)/(2\pi r^4)=0$、従って閉じている。単位円周 $\gamma$ では $r^2=1$ なのでA1から周期は1。
+
+$H(z,t)=((1-t)+t/|z|)z$ は係数が正であり滑らかな円周への変形レトラクトである。[GEO9の滑らかなホモトピー不変性](../../GEO/GEO9/index.md#thm-geo9-homotopy-invariance) と [円周の1次de Rhamコホモロジー](../../GEO/GEO9/index.md#thm-geo9-h1-circle) により $H_{\rm dR}^1(M)$ は1次元。$\eta$ の周期は非零だから $[\eta]$ が基底。$c=\int_\gamma\alpha$ と置くと $[\alpha-c\eta]$ の円周への周期は零であり、1次元の評価で基底の係数が零だから $[\alpha-c\eta]=0$。定義により滑らかな関数 $f$ が存在して $\alpha-c\eta=df$ となる。
+
+$g_m\circ\gamma=\gamma_m$ なので $\int_\gamma g_m^*\eta=m$。負の指数でも $z\ne0$ なので滑らかである。従って $[g_m^*\eta]=m[\eta]$。 [de Rham比較定理](#thm-atop41-de-rham) の自然性で特異コホモロジーの作用も $m$ 倍になる。
+<!-- solution-end -->
+
+## 7. 次に進むための確認
+
+- 滑らかな特異単体の境界とStokesから積分写像がコチェイン写像になることを説明できる。
+- 二開集合と増大開集合列の完全列を区別し、非コンパクトな多様体にも局所比較を貼り合わせられる。
+- コチェインの積とコホモロジーの積の違いを説明し、周期を用いて閉形式の類を判定できる。
+
+次講では双対性と積を組み合わせ、交叉形式を調べます。
