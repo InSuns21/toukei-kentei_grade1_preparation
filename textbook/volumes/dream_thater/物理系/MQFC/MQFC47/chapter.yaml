@@ -2,7 +2,7 @@ id: MQFC47
 title: "局所共変性とOPEの入口"
 volume: foundations
 status: supplementary
-prerequisites: [MQFC34, MQFC38, MQFC39, MQFC42, MQFC46, MICA12, MICA13, MICA14, MICA15]
+prerequisites: [MQFC34, MQFC38, MQFC39, MQFC42, MQFC46, MICA11, MICA12, MICA13, MICA14, MICA15]
 official_scope: []
 learning_objectives:
   - 滑らかなHadamard二点分布差から表示変更を計算しスター積の同型を導ける

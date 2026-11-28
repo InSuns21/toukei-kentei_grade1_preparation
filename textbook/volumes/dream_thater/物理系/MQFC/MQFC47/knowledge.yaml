@@ -1,9 +1,15 @@
 chapter: MQFC47
 scope: dream-theater
 coverage: complete
-prerequisites: [MQFC34, MQFC38, MQFC39, MQFC42, MQFC46, MICA12, MICA13, MICA14, MICA15]
+prerequisites: [MQFC34, MQFC38, MQFC39, MQFC42, MQFC46, MICA11, MICA12, MICA13, MICA14, MICA15]
 forward_references: []
 concepts:
+  - id: mqfc.free-field-positive-state-recall
+    name: "自由場の正値状態"
+    kind: term
+    introduction: inline
+    introduction_aliases: [状態]
+    requires: [microlocal.mica11-positive-state]
   - id: mqfc.smooth-contraction-change
     name: "滑らかな収縮差による表示変更写像"
     kind: definition
