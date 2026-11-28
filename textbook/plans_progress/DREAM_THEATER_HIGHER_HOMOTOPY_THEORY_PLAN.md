@@ -1,12 +1,12 @@
 # DREAM THEATER — HTOP — 高次ホモトピー理論（14講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。HTOP1実装に着手。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
 入口候補: ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分。
 
-[ATOP](../plans_progress/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)の該当章を先に確認。HTOP6を[M3T](DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)11の入力とし、HTOP1–6を[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)へ、HTOP7–14を[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)へ接続。
+[ATOP](../plans_progress/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)の該当章を先に確認。HTOP6を[M3T](../plans/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)11の入力とし、HTOP1–6を[CBO](../plans/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)へ、HTOP7–14を[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)へ接続。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
@@ -14,7 +14,7 @@
 
 | 講義ID | 中心問い | 直接前提候補 | 導入順・核心証明・引用境界 | 代表例・演習・図の企画 |
 |---|---|---|---|---|
-| HTOP1 | 相対ホモトピー群・完全列・基点と作用 | ATOP4–5,18 | 円板対の写像・境界写像・基点変更を定義し完全性を代表元で証明。次数1の非可換性を分ける | (D²,S¹)の境界、相対群の図 |
+| HTOP1 | 相対ホモトピー群・完全列・基点と作用 | ATOP4,6,8,18 | 円板対の写像・境界写像・基点変更を定義し完全性を代表元で証明。相対一次の基点付き集合・相対二次の非可換性を分ける | (D²,S¹)の境界、相対群の図 |
 | HTOP2 | ファイブレーションとホモトピー持上げ・長完全列 | HTOP1,ATOP5 | 持上げ性を定義しファイバーの長完全列を構成、完全性をホモトピーで確認 | 積束と被覆、持上げ正方形 |
 | HTOP3 | Hopfファイブレーションと球面の低次ホモトピー群 | HTOP2,ATOP23 | S¹→S³→S²の局所自明化と長完全列からπ₂(S²),π₃(S²)を計算。π₂(S³)=0は滑らかな近似とSardによる像の点回避（必要な近似補題をここで証明または明示引用）で先に示し、胞体近似はHTOP4で一般化 | Hopf繊維と生成元 |
 | HTOP4 | CW近似・胞体近似・相対CW対 | ATOP22,HTOP1 | 相対CW対・胞体近似を定式化し骨格ごとの延長を示す。CW近似の構成と弱同値を区別 | Sⁿの低次群消滅、骨格図 |
@@ -51,5 +51,7 @@
 - 本系列の全講と系列内の証明・依存・公開監査が完了した時だけplan_doneへ移動する。横断ルートの別系列の完成を一律の条件にしないが、実際の直接依存・接続定理は確認する。
 
 ## 状態管理
+
+HTOP1：実装対象。円板と境界円の巻き数計算のため ATOP6、相対二次の非可換例のため ATOP8 を直接前提に追加し、ATOP5 は ATOP6 の依存から到達する。
 
 初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。

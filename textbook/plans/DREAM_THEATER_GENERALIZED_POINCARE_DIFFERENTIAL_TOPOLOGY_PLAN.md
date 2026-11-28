@@ -36,7 +36,7 @@
 
 | 系列 | 文献 | 設計判断 |
 |---|---|---|
-| [HTOP](DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | [Hatcher, Algebraic Topology Ch.4](https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html)、May, A Concise Course in Algebraic Topology | 相対群→Whitehead/Hurewicz→安定化。全高次ホモトピー群計算は対象外 |
+| [HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | [Hatcher, Algebraic Topology Ch.4](https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html)、May, A Concise Course in Algebraic Topology | 相対群→Whitehead/Hurewicz→安定化。全高次ホモトピー群計算は対象外 |
 | MORS/CBO | Milnor, Morse Theory; [Lectures on the h-Cobordism Theorem](https://press.princeton.edu/books/paperback/9780691273723/lectures-on-the-h-cobordism-theorem)（Morse関数による完全な証明）、Hirsch, Differential Topology; Smale, Generalized Poincaré's Conjecture in Dimensions Greater Than Four | 横断性からハンドル相殺までを閉じる。Wの次元と境界の次元を分ける |
 | [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | [Ranicki, Algebraic and Geometric Surgery](https://academic.oup.com/book/9774)、Wall, Surgery on Compact Manifolds; Kervaire–Milnor, Groups of Homotopy Spheres I | 幾何的手術、normal maps、L理論、構造集合を分離。5次元・Theta_nは個別責務 |
 | [TOP4D](DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | [Gompf–Stipsicz, 4-Manifolds and Kirby Calculus](https://doi.org/10.1090/gsm/020)、[Freedman–Quinn, Topology of 4-Manifolds](https://www.jstor.org/stable/j.ctt7ztz2d)、[Powellのdisk embedding講義資料](https://www.maths.gla.ac.uk/~mpowell/freedmannotes.html)、[Powell–Ray–Teichner, The 4-dimensional disc embedding theorem and dual spheres](https://doi.org/10.1007/s00029-025-01069-y) | finite towerと無限Casson handle、代数的／幾何的双対の区別。現代の証明修正も反映 |
@@ -48,7 +48,7 @@
 
 | 系列 | 内容 | 講数 | 主な入口 |
 |---|---|---:|---|
-| [HTOP](DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | 高次ホモトピー理論 | 14 | ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分 |
+| [HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | 高次ホモトピー理論 | 14 | ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分 |
 | [MORS](DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md) | 微分トポロジー・Morse理論・ハンドル | 14 | GEO1–9、ATOP1–3,10–22,26（必要箇所）、VAR11–12（変分法の既習部分） |
 | [CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md) | コボルディズムとh/s-cobordism | 12 | MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所） |
 | [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
