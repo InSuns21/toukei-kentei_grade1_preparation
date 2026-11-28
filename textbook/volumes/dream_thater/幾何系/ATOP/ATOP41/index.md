@@ -131,7 +131,7 @@ $$
 d\eta=\left(\sum_j\partial_j a_j\right)dt_1\wedge\cdots\wedge dt_m
 $$
 
-となります。ここで $\partial_j a_j=\partial a_j/\partial t_j$ は他の座標を固定した偏微分です。[外微分の座標表示](../../GEO/GEO7/index.md#def-geo7-exterior-derivative) では $da_j$ の $dt_j$ 成分だけが残り、$dt_j$ を第 $j$ 位置へ動かす符号が係数の $(-1)^{j-1}$ と相殺します。
+となります。ここで $\partial_j a_j=\partial a_j/\partial t_j$ は他の座標を固定した偏微分です。[外微分の定義](../../GEO/GEO7/index.md#def-geo7-exterior-derivative) では $da_j$ の $dt_j$ 成分だけが残り、$dt_j$ を第 $j$ 位置へ動かす符号が係数の $(-1)^{j-1}$ と相殺します。
 
 各 $j$ について残りの座標を $\widehat t_j$、その標準単体領域を $E_j=\{\widehat t_j\ge0:\sum_{i\ne j}t_i\le1\}$ と書きます。単体の境界は有限個の超平面の一部でありJordan内容が零なので、[Jordan可測集合上のRiemann積分](../../../基礎科目/RA/RA7/index.md#def-ra7-domain-integral) の三角形の計算と同じく、外を零とした矩形上の積分を断面ごとに計算できます。具体的には、単体の境界に触れる格子片の体積の和が分割幅とともに零に近づき、残りは連続関数のRiemann和になるためです。各断面では係数関数が滑らかなので [微積分学の基本定理II](../../../基礎科目/RA/RA4/index.md#thm-ra4-ftc2) を適用すると
 
@@ -728,7 +728,7 @@ $k=0$ なら全ての点鎖がサイクルなので $I\alpha=0$。いずれも $
 $M=\mathbb R^2\setminus\{0\}$、$\eta=(x\,dy-y\,dx)/(2\pi(x^2+y^2))$ とする。$\eta$ が閉じていること、円周の一周に対する周期、任意の閉1形式 $\alpha$ が $\alpha=c\eta+df$ と書けることを示せ。さらに複素数表示の滑らかな写像 $g_m(z)=z^m$（整数 $m$）による1次コホモロジーの作用を求めよ。
 
 <!-- solution-start -->
-$r^2=x^2+y^2>0$ と置く。$\eta=Pdx+Qdy$ の $P=-y/(2\pi r^2)$、$Q=x/(2\pi r^2)$ は穴あき平面全体で滑らかである。[外微分の座標表示](../../GEO/GEO7/index.md#def-geo7-exterior-derivative) によれば
+$r^2=x^2+y^2>0$ と置く。$\eta=Pdx+Qdy$ の $P=-y/(2\pi r^2)$、$Q=x/(2\pi r^2)$ は穴あき平面全体で滑らかである。[外微分の定義](../../GEO/GEO7/index.md#def-geo7-exterior-derivative) によれば
 
 $$
 d\eta=(\partial_x Q-\partial_y P)\,dx\wedge dy.
