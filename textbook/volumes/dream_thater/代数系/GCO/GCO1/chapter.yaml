@@ -20,7 +20,7 @@ theorems:
   - { id: GCO1-THM-01, name: "連続コチェインの有限商への因子化" }
   - { id: GCO1-THM-02, name: "連続コチェイン微分の二乗零" }
   - { id: GCO1-THM-03, name: "同次・非斉次表示の同型" }
-  - { id: GCO1-PROP-04, name: "制限写像" }
+  - { id: GCO1-PROP-04, name: "連続群コホモロジーの制限写像" }
   - { id: GCO1-PROP-05, name: "余制限の余鎖写像性" }
   - { id: GCO1-LEM-06, name: "点列写像のホモトピー" }
   - { id: GCO1-THM-07, name: "余制限の代表非依存性" }

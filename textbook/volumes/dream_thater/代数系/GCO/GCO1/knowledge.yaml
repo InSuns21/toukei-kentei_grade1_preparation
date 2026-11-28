@@ -40,7 +40,7 @@ concepts:
     introduction: formal
     requires: [number-theory.gco1-square-zero, category.cochain-cohomology, number-theory.iwa18-h1, number-theory.iwa18-h2]
   - id: number-theory.gco1-restriction
-    name: "制限写像"
+    name: "連続群コホモロジーの制限写像"
     kind: proposition
     introduction: formal
     requires: [number-theory.gco1-cohomology, category.cohomology-functor]
