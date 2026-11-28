@@ -1,7 +1,7 @@
 # DREAM THEATER 有限Fourier変換・高速アルゴリズム・計算量の最適対数指数（FFT1〜FFT36）
 
 構成確定日: 2026-11-28 JST  
-状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜11を実装、FFT12〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
+状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜12を実装、FFT13〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
 系列ID: FFT（実装前に全章IDと配置を再照合）。分類: 計算系・独立研究講読。
 
 ## 1. 中心問いと到達点
@@ -52,7 +52,7 @@
 | FFT9 | 対称非退化bicharacter、controlled additionと文字基底、二つのphaseによるweighted swap（Lemma 2.3）。 | FFT2,8、§2 |
 | FFT10 | swapのprice等号・極限の力の釣合い・同じラベルのコピー・遠方への移動でProposition 2.4とTheorem 2.2を導く。 | FFT7–9、ACOMP21–22、§2 |
 | FFT11 | ほぼ全階数の射影をかけた $[I,H]$ のリスト評価、三角形・矩形の指数の選び方、Lemma 3.1の定数と例外範囲。 | FFT10、§3.1 |
-| FFT12 | 独立ブロックのechelon quotient、退化で混合ブロックを消す操作、疎な行のスペクトル値、Lemma 3.2の同時階数・support評価。 | FFT11、TSP5,8、ACOMP22、§3.2 |
+| FFT12 | 独立ブロックのechelon quotient、退化で混合ブロックを消す操作、疎な行のスペクトル値、Lemma 3.2の同時階数・support評価。 | FFT11、TSP5,8、ACOMP22、AG1-07（射影変数の消去）、§3.2 |
 | FFT13 | feedbackの一意解と時間展開（Lemma 3.3）、rank予算・行support・小さいNの処理、Theorem 1.2の矛盾からTheorem 1.1下界。 | FFT5,12、§3.3 |
 
 ### III. 低次数予測と厳密なスペクトル修復（6講）

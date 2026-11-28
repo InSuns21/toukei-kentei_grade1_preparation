@@ -1,0 +1,36 @@
+chapter: FFT12
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT11, TSP5, TSP8, ACOMP22, AG1-07]
+forward_references: []
+concepts:
+  - id: finite-fourier.row-support-bound
+    name: 疎な行からのリスト値上界
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.triangle-list-value, finite-fourier.spectral-plane]
+  - id: finite-fourier.row-space-minor-coordinates
+    name: 行空間の小行列式座標
+    kind: proposition
+    introduction: formal
+    requires: [algebraic-geometry.projective-space]
+  - id: finite-fourier.homogeneous-existence-closed
+    name: 斉次方程式の解存在条件の閉性
+    kind: lemma
+    introduction: formal
+    requires: [algebraic-geometry.strong-nullstellensatz, algebraic-geometry.homogeneous-polynomial]
+  - id: finite-fourier.closed-row-quotient
+    name: 階数を保つ商写像の存在
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.row-space-minor-coordinates, finite-fourier.homogeneous-existence-closed, finite-fourier.row-support-bound, finite-fourier.price-sublevels]
+  - id: finite-fourier.echelon-block-extraction
+    name: 階段形による独立ブロックの抽出
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.triangle-list-value, finite-fourier.price-sublevels, tensor.direct-sum]
+  - id: finite-fourier.batch-row-quotient
+    name: 独立リストの階数損失と非零成分の同時評価
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.closed-row-quotient, finite-fourier.echelon-block-extraction]

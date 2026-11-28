@@ -50,7 +50,7 @@ chapters:
     title: "ほぼ全階数の射影をかけた $[I,H]$ のリスト評価、三角形・矩形の指数の選び方、Lemma 3.1の定数と例外範囲。"
   - id: FFT12
     path: textbook/volumes/dream_thater/計算系/FFT/FFT12
-    status: planned
+    status: completed
     title: "独立ブロックのechelon quotient、退化で混合ブロックを消す操作、疎な行のスペクトル値、Lemma 3.2の同時階数・support評価。"
   - id: FFT13
     path: textbook/volumes/dream_thater/計算系/FFT/FFT13
