@@ -179,12 +179,12 @@ $$
 
 ### 証明の見取り図
 
-古典微分を二度作用させた項は前講の[BV反括弧のJacobi恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities)で一つの括弧にまとめる。混合項を第1節の恒等式で整理すると $\Delta W$ の括弧が残る。さらに破れそのものに量子微分を作用させると、三重反括弧が消え、混合項も相殺される。
+古典微分を二度作用させた項は前講の[BV反括弧の基本恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities)で一つの括弧にまとめる。混合項を第1節の恒等式で整理すると $\Delta W$ の括弧が残る。さらに破れそのものに量子微分を作用させると、三重反括弧が消え、混合項も相殺される。
 
 <!-- proof-start -->
 ### 証明
 
-$W$ は偶なので [BV反括弧のJacobi恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities) より
+$W$ は偶なので [BV反括弧の基本恒等式](../MQFC45/index.md#thm-mqfc45-antibracket-identities) より
 
 $$
 (W,(W,F))=\tfrac12((W,W),F).
