@@ -29,7 +29,7 @@
 
 - **VP/VNP**: Claude (Anthropic) の任意の体上の算術回路下界・VP/VNP分離・border complexity分離の主張。詳細は [VP/VNP横断ルート（99講）](DREAM_THEATER_VP_VNP_ROUTE_PLAN.md) と [VNP研究講読（24講）](../plan_done/DREAM_THEATER_VP_VNP_PROOF_STUDY_PLAN.md) が所有。
 
-- **107/MMX**: OpenAI 2026-11-24の正方行列乗算指数 $\omega_F=9/4$（任意の体）の主張。上限と下限、有限サイズのrank・border rank、長方形指数の形式化範囲を分ける。詳細は [MMX研究講読（32講）](DREAM_THEATER_MATRIX_MULTIPLICATION_EXPONENT_PROOF_STUDY_PLAN.md) が所有し、VP/VNPの既存基礎5系列75講を共有する。107はLean scopeの番号であり、MMXは教材の予約系列ID。
+- **107/MMX**: OpenAI 2026-11-24の正方行列乗算指数 $\omega_F=9/4$（任意の体）の主張。上限と下限、有限サイズのrank・border rank、長方形指数の形式化範囲を分ける。詳細は [MMX研究講読（32講）](../plan_done/DREAM_THEATER_MATRIX_MULTIPLICATION_EXPONENT_PROOF_STUDY_PLAN.md) が所有し、VP/VNPの既存基礎5系列75講を共有する。107はLean scopeの番号であり、MMXは教材の予約系列ID。
 
 Euler-BU、NS-BU、RH/GRH、VP/VNPは本PLAN内の便宜的な群名で、OpenAI/mathの数値IDではない。376の計算普遍性、9月の外力付き特異点、11月の無外力特異点を別の命題として扱う。
 
@@ -282,7 +282,7 @@ result family は成果群識別子であって講数ではない。268 は Open
 - James Glimm and Arthur Jaffe, [Quantum Physics: A Functional Integral Point of View](https://link.springer.com/book/10.1007/978-1-4612-4728-9): 構成的量子場理論、反射陽性、極限と相関関数。EOMYMB/C の基礎（4D YM の完成証明書と混同しない）。
 - Arthur Jaffe and Edward Witten, [Yang–Mills Existence and Mass Gap: Official Problem Description](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf): 存在と正の質量ギャップの同時要請、証拠水準の比較。
 
-- 107/MMXの標準書は[MMX計画第5節](DREAM_THEATER_MATRIX_MULTIPLICATION_EXPONENT_PROOF_STUDY_PLAN.md#5-市販教科書公開テキストによる校正基準)に集約。Bürgisser–Clausen–Shokrollahi、Landsberg、Wigderson–Zuiddam、Bridson–Haefliger、Knuthの公開目次・テキストを章割りの基準にした。新規定理の証拠は2026年一次資料に分ける。
+- 107/MMXの標準書は[MMX計画第5節](../plan_done/DREAM_THEATER_MATRIX_MULTIPLICATION_EXPONENT_PROOF_STUDY_PLAN.md#5-市販教科書公開テキストによる校正基準)に集約。Bürgisser–Clausen–Shokrollahi、Landsberg、Wigderson–Zuiddam、Bridson–Haefliger、Knuthの公開目次・テキストを章割りの基準にした。新規定理の証拠は2026年一次資料に分ける。
 
 ### 2026年原資料
 

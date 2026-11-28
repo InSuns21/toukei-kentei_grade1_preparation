@@ -1,7 +1,7 @@
 # DREAM THEATER 行列乗算指数とテンソル幾何学 証明研究講読 計画
 
 構成確定日: 2026-11-25 JST
-状態: in progress（全32講実装、教材の系列横断査読・完成条件の確認が未完。外部Lean実行検証は任意）
+状態: done（全32講実装・個別追跡監査・教材系列横断査読完了。外部Lean実行検証は任意）
 系列ID: MMX（series manifest 登録済み）
 講数: **全32講**（既存基礎科目・EOM横断4講を含まない）
 
@@ -88,9 +88,9 @@
 教材としての完成と、外部研究の形式証明の再受入は別の判定とする。固定版のソース・命題の型・参照定義・許容公理・検証手順を教材で説明し、実施済みと未実施の証拠を区別することは必須とする。一方、外部 Lean 環境を用いたクリーン再ビルド、推移的公理の実行出力、Comparator の実行、独立カーネルによる再検査は、環境を利用できる場合の任意の発展検証であり、PLAN の完了・plan_done への移動の条件に含めない。実行していない検証を成功と記録せず、教材内の数学的検算・依存関係・横断査読・リポジトリの CI は従来どおり必須とする。
 
 - [x] 初回実装としてplans_progressへ移し、MMX manifestに全32講を登録。未実装章は公開目次に先行登録しない。
-- [ ] 全主要定義は使用前に導入、主定理・中間補題の仮定、添字、標数、次数、指数、定数依存、極限を検算。各講原則A4/B3/C1以上の独自演習と詳細解答（計算・反例・証明の再構成）。
+- [x] 全主要定義は使用前に導入、主定理・中間補題の仮定、添字、標数、次数、指数、定数依存、極限を検算。各講原則A4/B3/C1以上の独自演習と詳細解答（計算・反例・証明の再構成）。
 - [x] 研究依存台帳を上界・geometry・circuit companion・下界・Leanに分け、閉じた証明と未検証・外部依存を明示。証明全体を独立再構成できない箇所を「明らか」としない。
-- [ ] 既存正本・章ID・chapter.yaml・knowledge.yaml・prerequisite・anchor、KaTeX、concept/knowledge/exercise/Pages検証、横断査読を完了してからplan_doneへ移す。
+- [x] 既存正本・章ID・chapter.yaml・knowledge.yaml・prerequisite・anchor、KaTeX、concept/knowledge/exercise/Pages検証、横断査読を完了してからplan_doneへ移す。
 
 ## 8. MMX32 実装時の記録（2026-11-29）
 
@@ -103,3 +103,52 @@
 - 利用できる外部Lean実行環境がないため、ユーザーの指示により第7節の外部Lean実行検証4項目を任意化した。未実施という研究証拠の状態は変更しない。
 - MMX32 の追跡監査修正は [PR #5049](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5049) でマージ済み。全32講が manifest 上 completed であることを確認した。
 - 教材の系列横断査読・第7節の未チェック項目は今回の条件変更だけでは完了にならないため、PLAN は plans_progress に保持する。外部論文の独立再構成の未実施記録も維持する。
+
+## 10. 系列横断査読と教材完了記録（2026-11-29）
+
+対象基点: `1ce45af8da371eafb68f5feaa6f3a9e10b4f9e20`。全32講の個別追跡監査PRが merged であることを確認し、各PRの最終headにある index.md のblob SHAを現行本文と照合した結果、32/32一致した。個別の定義初出・全主要証明・詳細解答の再計算記録を再利用し、今回は各章を横断する適用条件・モデル・量化・依存接続を重点的に確認した。全章の本文を新たに全件再証明したとの意味ではない。担当は同一ChatGPTによる確認（第三者の独立査読ではない）。
+
+| 章 | マージ済み追跡監査PR | 詳細解答数 |
+| --- | --- | --- |
+| MMX1 | [#4794](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4794) | 9 |
+| MMX2 | [#4802](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4802) | 8 |
+| MMX3 | [#4814](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4814) | 9 |
+| MMX4 | [#4818](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4818) | 9 |
+| MMX5 | [#4828](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4828) | 9 |
+| MMX6 | [#4839](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4839) | 10 |
+| MMX7 | [#4847](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4847) | 8 |
+| MMX8 | [#4854](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4854) | 8 |
+| MMX9 | [#4862](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4862) | 9 |
+| MMX10 | [#4868](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4868) | 9 |
+| MMX11 | [#4882](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4882) | 9 |
+| MMX12 | [#4887](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4887) | 9 |
+| MMX13 | [#4894](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4894) | 12 |
+| MMX14 | [#4900](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4900) | 10 |
+| MMX15 | [#4909](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4909) | 8 |
+| MMX16 | [#4919](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4919) | 8 |
+| MMX17 | [#4930](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4930) | 9 |
+| MMX18 | [#4937](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4937) | 9 |
+| MMX19 | [#4944](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4944) | 9 |
+| MMX20 | [#4950](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4950) | 9 |
+| MMX21 | [#4960](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4960) | 10 |
+| MMX22 | [#4962](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4962) | 10 |
+| MMX23 | [#4970](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4970) | 10 |
+| MMX24 | [#4978](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4978) | 8 |
+| MMX25 | [#4992](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4992) | 11 |
+| MMX26 | [#4998](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4998) | 12 |
+| MMX27 | [#5008](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5008) | 11 |
+| MMX28 | [#5015](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5015) | 9 |
+| MMX29 | [#5021](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5021) | 9 |
+| MMX30 | [#5028](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5028) | 9 |
+| MMX31 | [#5040](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5040) | 9 |
+| MMX32 | [#5049](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5049) | 9 |
+
+- 全32講で本文の演習IDと詳細解答ブロックの個数、chapter.yamlのA/B/C countsを照合（A132/B126/C39、計297題、全講A4/B3/C1以上）。全32組のchapter.yaml / knowledge.yamlの章IDとprerequisitesは一致し、knowledge coverage は complete。MMX内部の直接前提はすべて先行章。科目別公開目次にはMMX1–32が順に各1回掲載されている。
+- 上界 MMX1–7 → MMX29–30：MMX5は複素数、MMX6は任意標数への分離と代数閉包への移送を担当する。除算なしの形式算術上界は任意の体で成立するという主張をMMX6#thm-mmx6-field-upper-boundで受け、MMX29#thm-mmx29-transferの除算あり下界と合わせる。回路クラスの包含から ω_div ≤ ω ≤ 9/4、下界から ω_div ≥ 9/4。固定指数の下限と正確な O(n^(9/4)) の達成は区別する。
+- 幾何 MMX8–14 → MMX17–18：MMX8#thm-mmx8-network-rankは共通のスペクトル価格と局所制限での単調性を使い、MMX9#def-mmx9-compatible は配置間で同一価格を保つ。MMX10#thm-mmx10-curvature の完備測地的CAT(0)空間をMMX11#def-mmx11-portsで量化する。no-ports側ではMMX13#thm-mmx13-product と #cor-mmx13-graph-entropy をMMX17の共通証人・需要分布へ接続。ports側のMMX14#thm-mmx14-exact-batch は公開時計と素体スカラーの存在を仮定する。MMX18では原論文 port-graphs / compress の標数不変性・素体での圧縮保証を明示して適用する。これらの外部入力を教材だけで無条件に証明したと扱わない。
+- リスト MMX15–18 → MMX28：サイズ m=v+e と体積 V=v+i+e を区別し、2i+e≤3v から m≤V≤(5/2)m。MMX15#thm-mmx15-initial の初期 O(n_w w²)、MMX16#thm-mmx16-volume の2V+C tNhは厳密なテンソル実現。MMX17#thm-mmx17-list の弱不等号は指数を小さく取れば厳密になる（w>1）。MMX18#thm-mmx18-list と合わせ、固定有限体ごとに十分大きいwと全1≤t≤2^wの共通閾値を得る（MMX28#thm-mmx28-uniform-list）。通常RAM下界へは転用しない。
+- 幾何から圧縮 MMX19–27：MMX19#thm-mmx19-profile-rigidity の代数閉体条件、MMX20の付値・尺度保存、MMX21#thm-mmx21-sync / #cor-mmx21-simultaneous の厳密改善仮定と共通価格、MMX22の外積符号・脚幅、MMX23#thm-mmx23-sphere-price / #thm-mmx23-incidence の指定幅・入射を接続。MMX25では有限体から代数閉包に全価格を同時に延長し、ω_bar(k)≤ω_k<9/4を用いる。MMX24#ref-mmx24-wide-input は明示的な入力Wであり、MMX25#thm-mmx25-wide の長幅再帰から戻って成立させるため無条件の後続結果の逆輸入ではない。a>1 なら p=2−1/(2a)∈(1,2)、ρ=p−1∈(0,1)。MMX24#thm-mmx24-batch の費用増加 (1+u)^ρ をMMX26–27で使用。MMX26#thm-mmx26-iteration の S=Rr^(sj) により sj回の二進グループ化で残るブロック数は R、各段階の整除性を保つ。MMX27#thm-mmx27-shaving は e≥n,m≤n^1.05、固定η、入力に一様な d≤n^o(1) を保証する。
+- 下界の閉包 MMX27–32：固定有限体、η=σ/2、Jγ>2。x_{j+1}≤h^(-γ)x_j+h^η より x_J=O(w^η)。log₂ n=w+log₂(2w) なので h/w→1、固定J回の複製数積は n^o(1)、log₂ t_J=o(w) で t_J≤2^w。m_j=t_j n x_j≤n^(1+o(1))≤n^1.05 が次の適用前に成立し、V_J/(t_J n)=O(w^η) は w^σ の下界と矛盾。MMX29で s を一つ固定して r≤2Cs^(9/4−δ)<s^(9/4) とし、有限生成係数環だけを有限体に移す。単位的準同型は各テンソル成分の和積・0,1を保存し、同一有限体で再帰すれば ω_k≤log_s r<9/4。MMX30#thm-mmx30-finite-bounds の漸近階数、幾何的境界階数、通常階数、非スカラー乗除算数を分離。例 s=16 で512と256。MMX31#thm-mmx31-rigidity-consequence の長方形剛性とモデル移送は追加の外部入力。正方形だけでは双対指数の厳密値を決められない。比較関数の正方形 (1,1,1) では 2+1/4=9/4、(1,1,z) の z≤1/2 では補正0、z=0 は別分岐。MMX32の固定版Lean・実測の証拠台帳へ接続した。
+- PLANの直接参照は系列manifest・EOM計画（既存の旧plans相対リンク2箇所も修正）・FFT計画を同時に更新する。共通ルーターと全章本文・公開目次は変更しない。リポジトリCIは本移動PRの検証結果によって判定する。
+
+教材としての完了条件を満たしたことと研究主張の独立検証は別である。外部Lean実行4項目は第7節の任意作業のまま、外部論文の全証明の独立再構成・第三者査読・実ブラウザ手動目視も未実施のまま記録する。個々の章が明記した外部入力の妥当性を独立に保証するものではない。教材の範囲内では個別監査の現行版との同一性、横断適用、メタデータと公開導線を照合し、未解消の教材内の主要指摘はこの確認範囲で見つからなかった。
