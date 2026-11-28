@@ -1,0 +1,46 @@
+chapter: GCO2
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO1, CATB7-05]
+forward_references: []
+concepts:
+  - id: number-theory.gco2-quotient-module
+    name: "商群上の固定係数加群"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module]
+  - id: number-theory.gco2-inflation
+    name: "群コホモロジーの膨張写像"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco2-quotient-module, number-theory.gco1-cohomology, number-theory.gco1-cochains]
+  - id: number-theory.gco2-conjugation
+    name: "核の1次コホモロジーへの商作用"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-cohomology, number-theory.gco1-finite-factor]
+  - id: number-theory.gco2-inflation-restriction
+    name: "1次の inflation–restriction 完全列"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco2-inflation, number-theory.gco2-conjugation, number-theory.gco1-restriction]
+  - id: number-theory.gco2-extension
+    name: "固定された核の1次類の適合余鎖"
+    kind: lemma
+    introduction: formal
+    requires: [number-theory.gco2-conjugation, number-theory.gco1-finite-factor]
+  - id: number-theory.gco2-descent
+    name: "適合余鎖の微分の商への降下"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco2-extension, number-theory.gco2-inflation, number-theory.gco1-square-zero]
+  - id: number-theory.gco2-transgression
+    name: "1次から2次への推移写像"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco2-descent, number-theory.gco2-inflation-restriction]
+  - id: number-theory.gco2-five-term
+    name: "Hochschild–Serre 五項完全列"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco2-inflation-restriction, number-theory.gco2-transgression]
