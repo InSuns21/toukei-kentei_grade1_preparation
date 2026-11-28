@@ -132,7 +132,7 @@ $$
 \Phi_S\left(\sum_{j=1}^m T_j\right)\le\sum_{j=1}^m\Phi_S(T_j).
 $$
 
-積ではスペクトル点の乗法性により価格が加算されます。非零スカラー倍は逆のスカラー倍で戻せる局所制限なので価格不変です。
+積に対し[スペクトル点](../../TSP/TSP11/index.md#def-tsp11-spectral-point)は乗法的です。したがって価格が加算されます。非零スカラー倍は逆のスカラー倍で戻せる局所制限なので価格不変です。
 
 ここで固定された係数空間において、一つの価格上界が代数的な変形で壊れない理由を示します。
 
@@ -252,7 +252,7 @@ FFT原論文の [geometry.tex](https://github.com/openai/math/blob/main/preprint
 | （3）凸性・斉次性・移動不変・閉包 | 同 prices.tex prop:joint-convexity, lem:spectral-closure、[hilbert.tex](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/hilbert.tex) | 配置の劣加法性、固定空間での冪による閉包上界 |
 | （4）複製 | 同 ew.tex lem:submod | 三角形の半周長差、交点の重み付け |
 
-価格は実数ですがテンソル係数に絶対値や順序を仮定していません。このため標数が正の体でも使えます。ただし有限群上の変換の可逆性には、群の位数が係数体で可逆であるという[FFT2 の文字表と逆変換](../FFT2/index.md)の条件が別に必要です。
+価格は実数ですがテンソル係数に絶対値や順序を仮定していません。このため標数が正の体でも使えます。ただし有限群上の変換の可逆性には、群の位数が係数体で可逆であるという[有限可換群の文字の直交性と反転](../FFT2/index.md#thm-fft2-group-inversion)の条件が別に必要です。
 
 ## 6. 演習
 
