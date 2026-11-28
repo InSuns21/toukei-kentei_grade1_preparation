@@ -1,0 +1,24 @@
+id: MQFC48
+title: "非摂動構成と形式摂動構成は何が違うか"
+volume: foundations
+status: supplementary
+prerequisites: [MQFC12, MQFC14, MQFC15, MQFC30, MQFC31, MQFC34, MQFC42, MQFC46, MQFC47]
+official_scope: []
+learning_objectives:
+  - 有限Gaussian模型で実際の正規化測度と形式展開の一致を余項評価から証明できる
+  - Wick補正による二点量と四点量の低次数補正を計算できる
+  - 全漸近係数と実収束の違いを四次模型の発散で説明できる
+  - 正値性とギャップに対する全次数で見えない項の反例を再現できる
+  - 連続極限と純Yang–MillsおよびQCDへの接続で残る証明責務を区別できる
+definitions:
+  - { id: MQFC48-DEF-01, name: "右側の漸近冪級数" }
+theorems:
+  - { id: MQFC48-THM-01, name: "有限Gaussian模型の正規化期待値の漸近展開" }
+  - { id: MQFC48-PROP-01, name: "有限四次模型の正規化定数の級数発散" }
+  - { id: MQFC48-PROP-02, name: "全漸近係数が一致する有限系のギャップの相違" }
+canonical_examples: [有限四次Wick模型, 二変量の収縮, 級数発散, 三準位系のギャップ]
+problem_patterns: [MQFC48-A1, MQFC48-A2, MQFC48-A3, MQFC48-A4, MQFC48-B1, MQFC48-B2, MQFC48-B3, MQFC48-B4, MQFC48-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 2 }
