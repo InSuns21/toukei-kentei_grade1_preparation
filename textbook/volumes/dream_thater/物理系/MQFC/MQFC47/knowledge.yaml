@@ -1,0 +1,42 @@
+chapter: MQFC47
+scope: dream-theater
+coverage: complete
+prerequisites: [MQFC34, MQFC38, MQFC39, MQFC42, MQFC46, MICA11, MICA12, MICA13, MICA14, MICA15]
+forward_references: []
+concepts:
+  - id: mqfc.free-field-positive-state-recall
+    name: "自由場の正値状態"
+    kind: term
+    introduction: inline
+    introduction_aliases: [状態]
+    requires: [microlocal.mica11-positive-state]
+  - id: mqfc.smooth-contraction-change
+    name: "滑らかな収縮差による表示変更写像"
+    kind: definition
+    introduction: formal
+    requires: [microlocal.mica13-smooth-difference, mqfc.free-star-product]
+  - id: mqfc.smooth-contraction-intertwiner
+    name: "滑らかな収縮差とスター積の同型"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.smooth-contraction-change, mqfc.free-star-algebra]
+  - id: mqfc.covariant-time-prescription
+    name: "時間順序処方の埋め込み整合性"
+    kind: definition
+    introduction: formal
+    requires: [microlocal.mica15-local-covariance, mqfc.cylindrical-time-product]
+  - id: mqfc.covariant-contact-term
+    name: "局所幾何係数を持つ接触項の共変性"
+    kind: proposition
+    introduction: formal
+    requires: [mqfc.covariant-time-prescription, mqfc.local-counterterm-freedom]
+  - id: mqfc.spacelike-short-distance-expansion
+    name: "等時刻の行列要素での短距離展開"
+    kind: definition
+    introduction: formal
+    requires: [microlocal.mica14-wick-square]
+  - id: mqfc.free-two-point-short-distance-expansion
+    name: "質量零自由場の二点短距離展開"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.spacelike-short-distance-expansion, microlocal.mica14-differential-restriction]
