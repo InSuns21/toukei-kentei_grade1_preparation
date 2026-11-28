@@ -12,3 +12,4 @@
 9. [FFT9 双文字・制御加算・二段の位相作用による重み付き交換](textbook/volumes/dream_thater/計算系/FFT/FFT9/index.md)
 10. [FFT10 重み付き交換の価格・力の釣合い・文字表の矩形価格](textbook/volumes/dream_thater/計算系/FFT/FFT10/index.md)
 11. [FFT11 文字表のリストテンソルと射影後の価格下界](textbook/volumes/dream_thater/計算系/FFT/FFT11/index.md)
+12. [FFT12 独立リストの行空間商・退化・階数と非零成分の同時評価](textbook/volumes/dream_thater/計算系/FFT/FFT12/index.md)
