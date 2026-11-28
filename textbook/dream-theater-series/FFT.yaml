@@ -30,7 +30,7 @@ chapters:
     title: "Morgensternの行列式ポテンシャル、正規化と有界係数・Ailonの制限、rigidity/nonrigidityとAlman–Raoの節約、2026年の小さい指数改善をモデル別に比較。"
   - id: FFT7
     path: textbook/volumes/dream_thater/計算系/FFT/FFT7
-    status: planned
+    status: completed
     title: "平面上の脚配置とprice、半周長・コピー・wire・局所縮約、Theorem 2.1の全入力をcompanionと照合。"
   - id: FFT8
     path: textbook/volumes/dream_thater/計算系/FFT/FFT8

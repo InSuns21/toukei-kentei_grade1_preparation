@@ -1,0 +1,21 @@
+chapter: FFT7
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT2, FFT5, MMX8, MMX9, MMX10]
+forward_references: []
+concepts:
+  - id: finite-fourier.spectral-plane
+    name: 平面価格と共有ラベルの複製
+    kind: theorem
+    introduction: formal
+    requires: [matrix-exponent.congruence, matrix-exponent.flat-law, matrix-exponent.copy-increment]
+  - id: finite-fourier.price-sublevels
+    name: 平面価格の閉包上界
+    kind: lemma
+    introduction: formal
+    requires: [matrix-exponent.price-rules, matrix-exponent.compatible-system]
+  - id: finite-fourier.common-site-weighting
+    name: 交点での共通ラベル重み付け
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.spectral-plane, matrix-exponent.price-rules]
