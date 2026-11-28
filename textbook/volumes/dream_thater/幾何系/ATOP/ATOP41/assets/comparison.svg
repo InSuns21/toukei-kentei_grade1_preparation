@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" data-layout-lint="strict" role="img" aria-labelledby="title desc">
 <title id="title">二開集合での比較</title><desc id="desc">上段の楕円はUとVで中央の重なりはUとVの共通部分。下段はWからUとVへの制限、さらに共通部分への差の制限を、形式とコチェインの二列で対応させる。</desc>
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#334155"/></marker></defs>
-<ellipse cx="217" cy="65" rx="100" ry="47" fill="#dbeafe" fill-opacity=".65" stroke="#334155" stroke-width="2"/>
-<ellipse cx="303" cy="65" rx="100" ry="47" fill="#fef3c7" fill-opacity=".65" stroke="#334155" stroke-width="2" stroke-dasharray="6 3"/>
-<g font-family="sans-serif" font-size="15" fill="#1e293b" text-anchor="middle">
+<ellipse cx="217" cy="65" rx="100" ry="47" data-series-group="cover" data-series-label="U" fill="#dbeafe" fill-opacity=".65" stroke="#334155" stroke-width="2"/>
+<ellipse cx="303" cy="65" rx="100" ry="47" fill="#fef3c7" fill-opacity=".65" stroke="#334155" stroke-width="2" stroke-dasharray="6 3" data-series-group="cover" data-series-label="V"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="15" fill="#1e293b" text-anchor="middle">
 <text x="173" y="70">U</text><text x="346" y="70">V</text><text x="260" y="70">U ∩ V</text>
 <text x="60" y="155">Ω(W)</text><text x="260" y="155">Ω(U) ⊕ Ω(V)</text><text x="460" y="155">Ω(U ∩ V)</text>
 <text x="60" y="255">C*ₛₘₐₗₗ(W)</text><text x="260" y="255">C*(U) ⊕ C*(V)</text><text x="460" y="255">C*(U ∩ V)</text>
-<text x="135" y="139" font-size="12">res</text><text x="382" y="139" font-size="12">差</text>
+<text x="135" y="139" font-size="12">res</text><text x="382" y="139" font-size="12">diff</text>
 <text x="83" y="205" font-size="12">I</text><text x="283" y="205" font-size="12">I</text><text x="483" y="205" font-size="12">I</text>
 </g>
 <g stroke="#334155" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
