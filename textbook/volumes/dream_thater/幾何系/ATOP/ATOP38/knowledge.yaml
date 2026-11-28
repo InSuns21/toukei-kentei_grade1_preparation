@@ -6,6 +6,7 @@ forward_references: []
 concepts:
   - id: atop.neighborhood-cech-cohomology
     name: 近傍によるČechコホモロジー
+    aliases: [Čechコホモロジー]
     kind: definition
     introduction: formal
     requires: [atop.singular-cohomology, atop.induced-singular-cohomology-map, atop.compactly-supported-cohomology]
