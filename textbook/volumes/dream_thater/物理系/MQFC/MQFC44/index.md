@@ -219,7 +219,15 @@ $$
 
 括弧内は [Lie環のJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) の基底成分（$[[E_b,E_c],E_e]$ とその巡回和）なので零である。
 
-次に第1節で導入した色成分の [随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) $D_\mu u=\partial_\mu u+g[A_\mu,u]$ を用いる。$A_\mu$ は偶である。[Lie環のJacobi恒等式](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) から $[A_\mu,[u,v]]=[[A_\mu,u],v]+[u,[A_\mu,v]]$ が成り立つので、通常の微分の積則と合わせると
+次に第1節で導入した色成分の [随伴共変微分](../../QFT/QFT28/index.md#def-qft28-curvature) $D_\mu u=\partial_\mu u+g[A_\mu,u]$ を用いる。
+
+[GEO5のLie括弧の基本恒等式](../../../幾何系/GEO/GEO5/index.md#thm-geo5-bracket-identities) はベクトル場についての結果であるが、ここではそのJacobi恒等式を抽象化した [Lie環の定義](../../../代数系/LIE/LIE1/index.md#def-lie1-lie-algebra) を色基底に適用する。基底上の恒等式に係数を掛け、偶の $A_\mu$ の係数を移動しても符号は変わらないため、
+
+$$
+[A_\mu,[u,v]]=[[A_\mu,u],v]+[u,[A_\mu,v]]
+$$
+
+が成り立つ。通常の微分の積則と合わせると
 
 $$
 D_\mu[u,v]=[D_\mu u,v]+[u,D_\mu v].
