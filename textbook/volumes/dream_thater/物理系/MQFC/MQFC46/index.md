@@ -438,13 +438,19 @@ $$
 
 既習の二種類の異常を比べよう。[Euclid軸性Ward恒等式とABJ異常](../../QFT/QFT39/index.md#thm-qft39-axial-ward-anomaly) は、古典的な質量零の大域軸性対称性が測度の正則化によって破れる具体的計算である。ベクトル型ゲージ対称性が維持されていても軸性電流の発散は残り得る。
 
-一方、[一ループ局所異常の群論係数](../../QFT/QFT40/index.md#prop-qft40-triangle-factor) はゲージ対称性に関する検査である。一つの $U(1)$ の場合、[左巻き場による数え方](../../QFT/QFT40/index.md#def-qft40-left-handed-list) に従い、$f$ 番目の一成分の左巻き場の電荷を $q_f$ とする。[三角異常の対称三次跡](../../QFT/QFT40/index.md#def-qft40-cubic-anomaly-tensor) で生成子が一成分の数 $q_f$ なら
+一方、[一ループ局所異常の群論係数](../../QFT/QFT40/index.md#prop-qft40-triangle-factor) はゲージ対称性に関する検査である。一つの $U(1)$ の場合、[左巻き場による数え方](../../QFT/QFT40/index.md#def-qft40-left-handed-list) に従い、$f$ 番目の一成分の左巻き場の電荷を $q_f$ とする。[三角異常の対称三次跡](../../QFT/QFT40/index.md#def-qft40-cubic-anomaly-tensor) で用いる $\{X,Y\}=XY+YX$ は反交換子、$\operatorname{tr}$ は跡である。生成子が一成分の数 $q_f$ なら
 
 $$
 \operatorname{tr}(q_f\{q_f,q_f\})=2q_f^3.
 $$
+独立な場の寄与を足せば対称三次跡は $2\sum_f q_f^3$ となる。例えば電荷 $1,1,-2$ では一次和が零でも、三次和と対称三次跡の和はそれぞれ
 
-ここで用いた $\{X,Y\}=XY+YX$ は反交換子、$\operatorname{tr}$ は跡である。独立な場の寄与を足せば対称三次跡は $2\sum_f q_f^3$ となる。例えば電荷 $1,1,-2$ では一次和が零でも三次和は $1+1-8=-6$ である。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
+$$
+\sum_f q_f^3=1+1-8=-6,\qquad
+2\sum_f q_f^3=-12
+$$
+
+となる。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
 
 これらの場の計算と有限模型で共通する考え方は、古典対称性の確認、量子論での破れの計算、整合性と許容反項による除去の判定を分けることである。三角係数が消えることだけから全次数の異常消去や大域的な整合性を結論することはできない。
 
@@ -540,7 +546,11 @@ $$
 \end{aligned}
 $$
 
-また $-i\hbar\Delta W=-i\hbar\Delta S-i\hbar^2\Delta U-i\hbar^3\Delta V$。従って係数は
+また
+
+$$
+-i\hbar\Delta W=-i\hbar\Delta S-i\hbar^2\Delta U-i\hbar^3\Delta V.
+$$従って係数は
 
 $$
 \begin{aligned}
@@ -613,5 +623,12 @@ $$
 
 二次項は反場を含まないことによって零、高次項は存在しない。 [有限模型の量子整合条件](#thm-mqfc46-consistency) から $D_W^2=0$ も従う。
 
-$x,x^*$ を除くと $sy=\alpha yc,\ sy^*=\alpha y^*c,\ sc^*=\alpha y^*y,\ sc=0$ となる。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
+$x,x^*$ を除くと第4節の反括弧の計算から
+
+$$
+sy=\alpha yc,\quad sy^*=\alpha y^*c,\quad
+sc^*=\alpha y^*y,\quad sc=0
+$$
+
+となる。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
 <!-- solution-end -->
