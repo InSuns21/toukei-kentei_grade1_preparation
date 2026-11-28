@@ -50,5 +50,5 @@ chapters:
   - { id: MQFC44, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC44, status: completed, title: "ゲージ対称性とBRST複体" }
   - { id: MQFC45, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC45, status: completed, title: "BV形式とゲージ不変観測量" }
   - { id: MQFC46, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC46, status: completed, title: "量子Ward恒等式と異常" }
-  - { id: MQFC47, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC47, status: planned, title: "局所共変性とOPEの入口" }
+  - { id: MQFC47, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC47, status: completed, title: "局所共変性とOPEの入口" }
   - { id: MQFC48, path: textbook/volumes/dream_thater/物理系/MQFC/MQFC48, status: planned, title: "非摂動構成と形式摂動構成は何が違うか" }
