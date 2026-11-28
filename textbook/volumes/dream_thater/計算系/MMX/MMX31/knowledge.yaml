@@ -1,0 +1,36 @@
+chapter: MMX31
+scope: dream-theater
+coverage: complete
+prerequisites: [MMX7, MMX30]
+forward_references: []
+concepts:
+  - id: matrix-exponent.rectangular-finite-lower
+    name: "長方形の有限サイズ下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（長方形の有限サイズ下界）"]
+    requires: [matrix-exponent.finite-square-rank-bounds, matrix-exponent.rectangular-bounds]
+  - id: matrix-exponent.rectangular-benchmark
+    name: "長方形指数の比較関数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（長方形指数の比較関数）", "活性形状"]
+    requires: [matrix-exponent.rectangular-exponent]
+  - id: matrix-exponent.rectangular-rigidity-condition
+    name: "長方形の剛性条件"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（長方形の剛性条件）"]
+    requires: [matrix-exponent.rectangular-benchmark]
+  - id: matrix-exponent.rectangular-rigidity-consequence
+    name: "剛性と正方形等式からの長方形公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（剛性と正方形等式からの長方形公式）"]
+    requires: [matrix-exponent.rectangular-rigidity-condition, matrix-exponent.rectangular-bounds]
+  - id: matrix-exponent.rectangular-harmonic-threshold
+    name: "最大面の指数を保つ閾値"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最大面の指数を保つ閾値）"]
+    requires: [matrix-exponent.rectangular-rigidity-consequence, matrix-exponent.dual-exponent]

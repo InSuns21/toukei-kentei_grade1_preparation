@@ -126,7 +126,7 @@ chapters:
     title: "有限サイズのgate/rank/border rank・漸近rank、Zariski閉包の冪と体拡大、tight tensor予想への反例の検算"
   - id: MMX31
     path: textbook/volumes/dream_thater/計算系/MMX/MMX31
-    status: planned
+    status: completed
     title: "長方形指数：原論文の帰結とLean scopeのより強い公式を区別、dual exponent・正方極限・軸境界・rigidityの依存を追う"
   - id: MMX32
     path: textbook/volumes/dream_thater/計算系/MMX/MMX32
