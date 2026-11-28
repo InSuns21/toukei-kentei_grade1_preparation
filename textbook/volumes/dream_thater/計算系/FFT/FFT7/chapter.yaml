@@ -1,0 +1,22 @@
+id: FFT7
+title: "平面上のテンソル価格と共有ラベルの複製"
+volume: foundations
+status: supplementary
+prerequisites: [FFT2, FFT5, MMX8, MMX9, MMX10]
+official_scope: []
+learning_objectives:
+  - 平面価格の整合性と半周長公式をcompanionの入力と対応づけられる
+  - 配置の凸性と普通の和のスペクトル評価を区別できる
+  - 固定形式の価格上界がZariski閉包で保たれることをテンソル冪から証明できる
+  - 共通ラベルの複製と交点での局所重み付けを計算できる
+definitions: []
+theorems:
+  - { id: FFT7-THM-01, name: 平面価格と共有ラベルの複製 }
+  - { id: FFT7-LEM-01, name: 平面価格の閉包上界 }
+  - { id: FFT7-PROP-01, name: 交点での共通ラベル重み付け }
+canonical_examples: [二地点の階数価格, 直角三角形の半周長, 交差する二本のwire]
+problem_patterns: [FFT7-A01, FFT7-A02, FFT7-A03, FFT7-A04, FFT7-B01, FFT7-B02, FFT7-B03, FFT7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
