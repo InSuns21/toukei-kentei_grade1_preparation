@@ -8,7 +8,7 @@
 
 ## 1. 測度の変化を記録する二階微分
 
-[前講のBV反場代数](../MQFC45/index.md#def-mqfc45-bv-algebra) を複素数上で取り、場 $q^i$ の偶奇を $e_i$、反場の偶奇を $1-e_i$ とする。斉次元 $F$ のghost数を $\operatorname{gh}(F)$、偶奇を $f=|F|$ と書く。偶奇はghost数を2で割った余りである。$i=1,\ldots,N$ は独立な生成元の組の番号であり、反場の星は複素共役ではない。微分は [BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の規約を用いる。生成元 $z$ について $\partial_z^L$ は他の生成元を固定する左微分であり、右微分との関係は
+[前講のBV反場代数](../MQFC45/index.md#def-mqfc45-bv-algebra) を複素数上で取り、これを $\mathcal A$ と書く。場 $q^i$ の偶奇を $e_i$、反場の偶奇を $1-e_i$ とする。斉次元 $F$ のghost数を $\operatorname{gh}(F)$、偶奇を $f=|F|$ と書く。偶奇はghost数を2で割った余りである。$i=1,\ldots,N$ は独立な生成元の組の番号であり、反場の星は複素共役ではない。微分は [BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の規約を用いる。生成元 $z$ について $\partial_z^L$ は他の生成元を固定する左微分であり、右微分との関係は
 
 $$
 \partial_z^RF=(-1)^{|z|(|F|+1)}\partial_z^LF
@@ -157,7 +157,7 @@ $$
 <!-- definition-example-start: def-mqfc46-qme -->
 ### 直接例：シフトと量子補正
 
-**定義の確認**：場 $x,c$ を上と同じ次数で取り、$S=x^*c$ とする。$S$ は偶でghost数0、$(S,S)=0$ は各共役組の片方の微分が零であることから従う。$\Delta S=0$ なので $W=S$ なら $A(W)=0$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の定義と $\Delta x=\Delta c=0$ から
+**定義の確認**：場 $x,c$ を上と同じ次数で取り、$S=x^*c$ とする。$S$ は偶でghost数0。$x$ の微分と $c^*$ の微分が零なので、各共役組の反括弧の二項はともに零となり、$(S,S)=0$ を得る。$\Delta S=0$ なので $W=S$ なら $A(W)=0$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の定義と $\Delta x=\Delta c=0$ から
 
 $$
 D_Wx=-\partial_{x^*}^RS=c,\qquad
@@ -267,7 +267,7 @@ D_W^2 F={}&(W,(W,F))\\
 \end{aligned}
 $$
 
-次に同じ反括弧の恒等式へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
+次に [BV反括弧のJacobi恒等式と交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) へ三引数とも $W$ を代入すると $2(W,(W,W))=((W,W),W)$。交換則では $(W,W)$ が奇なので右辺は $-(W,(W,W))$。係数体は複素数だから3で割れて $(W,(W,W))=0$。
 
 また、$\Delta(W,W)=(\Delta W,W)-(W,\Delta W)$ であり、交換則より $(\Delta W,W)=-(W,\Delta W)$。ゆえに
 
@@ -333,7 +333,7 @@ $$
 0=\hbar^n(S,A_n)+O(\hbar^{n+1}).
 $$
 
-形式級数の係数比較で $sA_n=0$。次に $W,B$ がともに偶であるため $(W,B)=(B,W)$。直接展開すると
+形式級数の係数比較で $sA_n=0$。次に $W,B$ がともに偶であるため [BV反括弧の交換則](../MQFC45/index.md#thm-mqfc45-antibracket-identities) から $(W,B)=(B,W)$。直接展開すると
 
 $$
 \begin{aligned}
@@ -376,7 +376,7 @@ $$
 S=x^*c+y^*yc.
 $$
 
-各項はghost数0の偶元である。$(S,S)$ の $x$ 組は $\partial_x S=0$、$c$ 組は $\partial_{c^*}S=0$ によって消える。$y$ 組の二つの微分の積は $c^2=0$ によって零。従って古典マスター方程式が成立する。
+各項はghost数0の偶元である。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) で $(S,S)$ の $x$ 組は $\partial_x S=0$、$c$ 組は $\partial_{c^*}S=0$ によって消える。$y$ 組の二つの微分の積は $c^2=0$ によって零。従って古典マスター方程式が成立する。
 
 左反場微分から $\partial_{x^*}^L S=c,\ \partial_{y^*}^L S=yc$。右反場微分は $|S|=0$ かつ $|x^*|=|y^*|=1$ なのでそれぞれ負号が付く。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の第二項から
 
@@ -444,7 +444,7 @@ $$
 \operatorname{tr}(q_f\{q_f,q_f\})=2q_f^3.
 $$
 
-ここで $\{X,Y\}=XY+YX$ は反交換子、$\operatorname{tr}$ は跡である。独立な場の寄与を足せば対称三次跡は $2\sum_f q_f^3$ となる。例えば電荷 $1,1,-2$ では一次和が零でも三次和は $1+1-8=-6$ である。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
+ここで用いた $\{X,Y\}=XY+YX$ は反交換子、$\operatorname{tr}$ は跡である。独立な場の寄与を足せば対称三次跡は $2\sum_f q_f^3$ となる。例えば電荷 $1,1,-2$ では一次和が零でも三次和は $1+1-8=-6$ である。ゲージ異常の局所的な相殺は電荷の一次和だけでは判定できない。[最小標準模型の一世代の摂動的ゲージ異常相殺](../../QFT/QFT40/index.md#thm-qft40-standard-model-cancellation) は実際の表現の組合せでこの種の係数が消えることを示した。
 
 これらの場の計算と有限模型で共通する考え方は、古典対称性の確認、量子論での破れの計算、整合性と許容反項による除去の判定を分けることである。三角係数が消えることだけから全次数の異常消去や大域的な整合性を結論することはできない。
 
@@ -469,7 +469,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$FG=x^*x^3$ で $\partial_{x^*}^L(FG)=x^3$、従って $\Delta(FG)=3x^2$。一方 $\Delta F=0,\ \Delta G=\partial_x^L x=1$。反括弧の第一項は $2x\cdot x=2x^2$、第二項は反場微分が零である。$F$ は偶なので [有限BVラプラシアンの恒等式](#thm-mqfc46-delta-identities) の右辺は $0+x^2+2x^2=3x^2$ と一致する。
+$FG=x^*x^3$ で $\partial_{x^*}^L(FG)=x^3$、従って $\Delta(FG)=3x^2$。一方 $\Delta F=0,\ \Delta G=\partial_x^L x=1$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の第一項は $2x\cdot x=2x^2$、第二項は反場微分が零である。$F$ は偶なので [有限BVラプラシアンの恒等式](#thm-mqfc46-delta-identities) の右辺は $0+x^2+2x^2=3x^2$ と一致する。
 <!-- solution-end -->
 
 ### 演習 MQFC46-A3：一次係数
@@ -480,7 +480,7 @@ $S=x^*c,\ W=S+\hbar\lambda x$（$\lambda\in\mathbb C$）とする。$A(W)$ を�
 <!-- solution-start -->
 **詳細解答**
 
-$S$ は古典マスター方程式を満たし $\Delta S=0$。$\lambda x$ も反場を含まないので $\Delta(\lambda x)=0,\ (\lambda x,\lambda x)=0$。右反場微分は $\partial_{x^*}^R S=-c$ だから $(S,\lambda x)=\lambda c$。[有限模型の量子マスター方程式](#def-mqfc46-qme) に代入すると
+第2節の直接例で確認したように、$S$ は [古典マスター方程式](../MQFC45/index.md#def-mqfc45-master-equation) を満たし $\Delta S=0$。$\lambda x$ も反場を含まないので $\Delta(\lambda x)=0,\ (\lambda x,\lambda x)=0$。[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) の右反場微分は $\partial_{x^*}^R S=-c$ だから $(S,\lambda x)=\lambda c$。[有限模型の量子マスター方程式](#def-mqfc46-qme) に代入すると
 
 $$
 A(W)=\hbar\lambda c.
@@ -497,7 +497,7 @@ $S=x^*c,\ W=S+\hbar x^3$ とする。$A_1$ と $sA_1$ を計算し、反項を�
 <!-- solution-start -->
 **詳細解答**
 
-$\Delta S=\Delta x^3=0$。$sx=c$ なので $(S,x^3)=3x^2c$、従って $A_1=3x^2c$。奇の積則と $sc=0$ により
+$\Delta S=\Delta x^3=0$。$sx=c$ なので $(S,x^3)=3x^2c$、従って $A_1=3x^2c$。[BV微分の奇の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) と $sc=0$ により
 
 $$
 sA_1=6xc^2+3x^2sc=0.
@@ -514,7 +514,7 @@ $W=x^*c+\hbar x^2$ として $D_W^2x^*$ を直接計算し、$(A(W),x^*)$ と比
 <!-- solution-start -->
 **詳細解答**
 
-$\Delta x^*=0$、$(W,x^*)=\partial_x^R W=2\hbar x$ だから $D_Wx^*=2\hbar x$。$\Delta x=0$、$(W,x)=c$ なので
+$\Delta x^*=0$、[BV反括弧](../MQFC45/index.md#def-mqfc45-antibracket) から $(W,x^*)=\partial_x^R W=2\hbar x$ だから $D_Wx^*=2\hbar x$。$\Delta x=0$、$(W,x)=c$ なので
 
 $$
 D_W^2x^*=2\hbar c.
@@ -561,13 +561,13 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$\partial_{y^*}^L S=2yc$ なので $\Delta S=2c$。他方、古典微分は第4節の模型の二倍であり
+$\partial_{y^*}^L S=2yc$ なので $\Delta S=2c$。第4節の作用の二倍なので反括弧の双線形性により古典マスター方程式も保たれる。他方、古典微分は第4節の模型の二倍であり
 
 $$
 sy=2yc,\quad sy^*=2y^*c,\quad sc^*=2y^*y,\quad sc=0.
 $$
 
-どの生成元の像もイデアル $(y,y^*)$ に入る。積則を各単項式に適用しても各項がこのイデアルに入るため $sU$ も入る。$y=y^*=c^*=0$ の代入では左辺 $sU$ は零、右辺 $2ic$ は非零。従ってそのような $U$ はない。$s(2c)=0$ なので整合条件を満たしていても除去できない。
+どの生成元の像もイデアル $(y,y^*)$ に入る。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) を各単項式に適用しても各項がこのイデアルに入るため $sU$ も入る。$y=y^*=c^*=0$ の代入では左辺 $sU$ は零、右辺 $2ic$ は非零。従ってそのような $U$ はない。$s(2c)=0$ なので整合条件を満たしていても除去できない。
 <!-- solution-end -->
 
 ### 演習 MQFC46-B4：三次係数と一次係数を区別する
@@ -613,5 +613,5 @@ $$
 
 二次項は反場を含まないことによって零、高次項は存在しない。 [有限模型の量子整合条件](#thm-mqfc46-consistency) から $D_W^2=0$ も従う。
 
-$x,x^*$ を除くと $sy=\alpha yc,\ sy^*=\alpha y^*c,\ sc^*=\alpha y^*y,\ sc=0$ となる。積則によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
+$x,x^*$ を除くと $sy=\alpha yc,\ sy^*=\alpha y^*c,\ sc^*=\alpha y^*y,\ sc=0$ となる。[BV微分の積則](../MQFC45/index.md#thm-mqfc45-master-nilpotency) によって $s$ の像は $(y,y^*)$ に含まれる。しかし $i\alpha c$ は $\alpha\ne0$ なら $y=y^*=c^*=0$ の代入で消えない。従って $sU=i\alpha c$ を満たす多項式は存在しない。$\alpha=0$ ならもともと $\Delta S=0$ なので補正は不要である。
 <!-- solution-end -->
