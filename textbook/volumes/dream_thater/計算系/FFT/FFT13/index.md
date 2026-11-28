@@ -135,7 +135,7 @@ $R_0^2=0$ であり、差は第二列だけが非零です。この計算は標�
 <a id="lem-fft13-time-expansion"></a>
 
 <!-- formal-statement-start -->
-> **補題（時間展開）**
+> **補題（フィードバック系の時間展開）**
 >
 > 代数閉体 $k$、整数 $h,d\ge1,\ s\ge0$、二入力フィードバック線形系の伝達行列 $M\in\mathcal C_s(h;k)$ に対して、$I_d\otimes M$ は $k^{dh\times dh}$ 内の集合
 >
@@ -262,7 +262,7 @@ $$
 
 行・列の置換と非零スカラーによる行・列の拡大縮小は状態数を増やしません。入力側の係数は各状態を定める式や直接読出しの係数へ、出力側の係数は読出しへ吸収でき、逆操作も可能です。階数と非零成分数も保存されます。これらは可逆線形写像なので Zariski 閉包にも適用できます。従って対称文字表 $H_j$ の直和に帰着します。
 
-$m=\log_2N,\ d=\lceil\sqrt m/8\rceil,\ H_d=dh$ とします（$H_d$ は次元を表す整数で、文字表ではありません）。まず実際の和 $W=M+B+Z$ を取り、[時間展開](#lem-fft13-time-expansion) を適用します。$I_d\otimes M$ は階数 $s$、各行の非零成分数 $d2^{d-1}$ 以下の和の閉包に入ります。$I_d\otimes B$ は階数が高々 $d\lfloor\beta h\rfloor$、$I_d\otimes Z$ は非零成分数が高々 $d\lfloor\eta h2^{\sqrt m/8}\rfloor$ です。
+$m=\log_2N,\ d=\lceil\sqrt m/8\rceil,\ H_d=dh$ とします（$H_d$ は次元を表す整数で、文字表ではありません）。まず実際の和 $W=M+B+Z$ を取り、[フィードバック系の時間展開](#lem-fft13-time-expansion) を適用します。$I_d\otimes M$ は階数 $s$、各行の非零成分数 $d2^{d-1}$ 以下の和の閉包に入ります。$I_d\otimes B$ は階数が高々 $d\lfloor\beta h\rfloor$、$I_d\otimes Z$ は非零成分数が高々 $d\lfloor\eta h2^{\sqrt m/8}\rfloor$ です。
 
 この和を転置し、左に単位行列を付けるアフィン写像を使います。
 
@@ -470,7 +470,7 @@ $$
 - Level: A
 - ID: FFT13-A03
 
-[時間展開](#lem-fft13-time-expansion) の $d=4,\ h=5$ の場合、一行と行列全体の非零成分数の上界を求めよ。行列の大きさも利用してよい。
+[フィードバック系の時間展開](#lem-fft13-time-expansion) の $d=4,\ h=5$ の場合、一行と行列全体の非零成分数の上界を求めよ。行列の大きさも利用してよい。
 
 <!-- solution-start -->
 ##### 詳細解答
@@ -493,7 +493,7 @@ $2\times2$ 行列 $M,U,V,W$ を取り、$P=\begin{pmatrix}M&0&0\\U&M&0\\V&W&M\en
 $$
 P(t)=\begin{pmatrix}M&0&0\\tU&M&0\\t^2V&tW&M\end{pmatrix}.
 $$
-$t\ne0$ では左右の倍率が可逆である。全成分は多項式で、$t=0$ では $I_3\otimes M$。これは [時間展開](#lem-fft13-time-expansion) の退化操作である。
+$t\ne0$ では左右の倍率が可逆である。全成分は多項式で、$t=0$ では $I_3\otimes M$。これは [フィードバック系の時間展開](#lem-fft13-time-expansion) の退化操作である。
 <!-- solution-end -->
 
 ### Level B
@@ -509,7 +509,7 @@ $\mathbb Q$ 上で $v=x+v/2,\ y=v$、$d=2$ とする。$R=\begin{pmatrix}1&0\\1&
 <!-- solution-start -->
 ##### 詳細解答
 
-[時間展開](#lem-fft13-time-expansion) の式から $M_R=(I-R/2)^{-1}R$。
+[フィードバック系の時間展開](#lem-fft13-time-expansion) の式から $M_R=(I-R/2)^{-1}R$。
 $$
 I-R/2=\begin{pmatrix}1/2&0\\-1/2&1/2\end{pmatrix},
 \quad (I-R/2)^{-1}=\begin{pmatrix}2&0\\2&2\end{pmatrix}.

@@ -20,7 +20,7 @@ concepts:
     introduction: formal
     requires: []
   - id: finite-fourier.time-expansion
-    name: 時間展開
+    name: フィードバック系の時間展開
     kind: lemma
     introduction: formal
     requires: [finite-fourier.feedback-transfer, finite-fourier.nilpotent-time-shift]
