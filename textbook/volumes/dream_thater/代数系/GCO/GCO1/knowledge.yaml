@@ -19,11 +19,6 @@ concepts:
     kind: definition
     introduction: formal
     requires: [number-theory.gco1-discrete-module]
-  - id: number-theory.gco1-square-zero
-    name: "連続コチェイン微分の二乗零"
-    kind: theorem
-    introduction: formal
-    requires: [number-theory.gco1-cochains]
   - id: number-theory.gco1-homogeneous
     name: "同次連続コチェイン"
     kind: definition
@@ -34,6 +29,11 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [number-theory.gco1-homogeneous]
+  - id: number-theory.gco1-square-zero
+    name: "連続コチェイン微分の二乗零"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-cochains, number-theory.gco1-homogeneous-isomorphism]
   - id: number-theory.gco1-cohomology
     name: "連続群コホモロジー"
     kind: definition
