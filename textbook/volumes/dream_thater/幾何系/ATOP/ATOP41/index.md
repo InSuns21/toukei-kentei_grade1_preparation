@@ -16,9 +16,11 @@
 > 標準単体 $\Delta^k$ から $M$ への写像 $\sigma$ が、そのアフィン包内の $\Delta^k$ の開近傍に滑らかに延長できるとき、$\sigma$ を滑らかな特異単体という。これらを基底とする実ベクトル空間を $C_k^\infty(M)$ とし、通常の特異境界 $\partial\sigma=\sum_{i=0}^k(-1)^i\sigma\circ d_i$ を用いる（$k=0$ では境界は零）。ここで $d_i$ は第 $i$ 頂点を除く面のアフィン包含である。
 <!-- formal-statement-end -->
 
-例えば $\gamma(t)=(\cos 2\pi t,\sin 2\pi t)$、$0\le t\le1$ は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので $\partial\gamma=\gamma(1)-\gamma(0)=0$ です。面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md) と同じ面の相殺により $\partial^2=0$。双対空間 $C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R)$ に余境界 $\delta c=c\circ\partial$ を入れます。
+例えば $\gamma(t)=(\cos 2\pi t,\sin 2\pi t)$、$0\le t\le1$ は実数全体に同じ式で延長でき、値は円周上にあるので滑らかな特異単体です。両端が同じ点なので $\partial\gamma=\gamma(1)-\gamma(0)=0$ です。面への制限はアフィン写像との合成なので滑らかです。[特異鎖の境界](../ATOP16/index.md#def-atop16-singular-boundary) と同じ面の相殺により $\partial^2=0$。双対空間 $C_\infty^k(M)=\operatorname{Hom}_{\mathbb R}(C_k^\infty(M),\mathbb R)$ に余境界 $\delta c=c\circ\partial$ を入れます。
 
 ![円周を反時計回りに一周する単体と角度形式の積分](assets/circle-integral.svg)
+
+[図を拡大](assets/circle-integral.svg)
 
 一周を表す単体 $\gamma$ では、円周上の1形式 $\omega=(x\,dy-y\,dx)/(2\pi)$ に対し
 
@@ -51,6 +53,10 @@ $$
 >
 > $M$ の任意の滑らかな $k$ 形式 $\omega$ について $\delta I_M\omega=I_M(d\omega)$ が成立する。また滑らかな写像 $f:M\to N$ に対して $I_M(f^*\omega)=f^*(I_N\omega)$ が成立する。
 <!-- formal-statement-end -->
+
+### 証明の見取り図
+
+面ごとの積分の符号は境界の符号と一致します。従って外微分した形式の積分と、元の形式の境界上での積分が一致します。
 
 <!-- proof-start -->
 ### 証明
@@ -97,7 +103,13 @@ $$
 > $W=U\cup V$ を滑らかな多様体の二開集合による被覆とする。$U,V,U\cap V$ で $r_*$ が全次数同型なら $W$ でも同型である。$I_*$ についても同じ主張が成立する。
 <!-- formal-statement-end -->
 
-![二開集合の重なりと二つの比較写像を含む完全列](assets/comparison.svg)
+![二開集合の重なりと積分写像を含む比較図式](assets/comparison.svg)
+
+下段の $C^*_{\rm small}(W)$ は二開集合の小さい滑らかな鎖の双対です。左から制限、差の制限を取り、縦の積分写像はその操作と可換します。[図を拡大](assets/comparison.svg)
+
+### 証明の見取り図
+
+重なりでの差を1の分割によって持ち上げ、短完全列を作ります。コチェインの側は小さい鎖に制限してから比較することで、同じ完全列の形になります。
 
 <!-- proof-start -->
 ### 証明
@@ -143,6 +155,10 @@ $$
 >
 > $W=\bigcup_{i\ge1}W_i$、$W_i\subset W_{i+1}$ を開集合の増大列とする。各 $W_i$ で $r_*$ が全次数同型なら $W$ でも同型である。$I_*$ についても同じ主張が成立する。
 <!-- formal-statement-end -->
+
+### 証明の見取り図
+
+増大列での整合条件を隣接項の差が零という形に書き直します。形式の場合も局所有限な1の分割で差写像を全射にできることが核心です。
 
 <!-- proof-start -->
 ### 証明
@@ -197,10 +213,14 @@ $$
 > はともに同型である。従って $\mathcal D_M=r_*^{-1}I_*$ は滑らかな写像に関して自然な同型である。
 <!-- formal-statement-end -->
 
+### 証明の見取り図
+
+まず凸開集合で両側の正次数を零と計算し、有限和、可算和の順に広げます。異なる座標近傍の共通部分は凸とは限りませんが、任意のEuclid開集合で比較を済ませてから座標近傍を貼り合わせます。
+
 <!-- proof-start -->
 ### 証明
 
-空集合では全群が零。非空凸開集合 $B\subset\mathbb R^n$ では点 $b\in B$ を選び $H(x,t)=(1-t)x+tb$ で収縮する。通常鎖には [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) を使う。滑らかな鎖でも、プリズムをアフィン単体に分割し $H(\sigma(x),t)$ を後合成する [鎖ホモトピーの構成](../ATOP17/index.md) がそのまま使える。各単体がコンパクトであり、滑らかな延長の値が $B$ に留まるよう近傍を縮められるためである。両鎖のコホモロジーは点と同じで、正次数は零、0次は定数値 $\mathbb R$。形式側も [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) と連結性から同じ群になる。$r_*$ は定数評価を保ち、$I_*$ は定数関数を点で評価するので0次でも恒等である。
+空集合では全群が零。非空凸開集合 $B\subset\mathbb R^n$ では点 $b\in B$ を選び $H(x,t)=(1-t)x+tb$ で収縮する。通常鎖には [特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) を使う。滑らかな鎖でも、プリズムをアフィン単体に分割し $H(\sigma(x),t)$ を後合成する [プリズム恒等式](../ATOP17/index.md#thm-atop17-prism-identity) がそのまま使える。各単体がコンパクトであり、滑らかな延長の値が $B$ に留まるよう近傍を縮められるためである。両鎖のコホモロジーは点と同じで、正次数は零、0次は定数値 $\mathbb R$。形式側も [微分形式の Poincaré の補題](../../GEO/GEO9/index.md#thm-geo9-poincare-lemma) と連結性から同じ群になる。$r_*$ は定数評価を保ち、$I_*$ は定数関数を点で評価するので0次でも恒等である。
 
 次に凸開集合の有限和を考える。有限個の凸開集合の共通部分は空または凸である。$m$ 個の和に対し帰納法を使い、$U$ を最初の $m-1$ 個の和、$V$ を最後の集合とすれば $U\cap V$ は $m-1$ 個以下の凸開集合の和である。帰納仮定と [二開集合での比較の貼り合わせ](#lem-atop41-two-open) で両写像は同型となる。
 
@@ -224,6 +244,10 @@ $$
 >
 > 上の $M$ について $\mathcal D_M([\alpha\wedge\beta])=\mathcal D_M([\alpha])\smile\mathcal D_M([\beta])$ が任意の閉形式 $\alpha,\beta$ に対して成立する。従って $\mathcal D_M$ は次数付き実代数の同型である。
 <!-- formal-statement-end -->
+
+### 証明の見取り図
+
+積多様体で積分の積とshuffleによる積単体の積分を比較します。Alexander–Whitney写像でcup積に戻し、最後に対角写像で元の多様体のwedge積を取り出します。
 
 <!-- proof-start -->
 ### 証明
