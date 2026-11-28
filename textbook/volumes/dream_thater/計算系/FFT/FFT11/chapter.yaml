@@ -1,0 +1,24 @@
+id: FFT11
+title: "文字表のリストテンソルと射影後の価格下界"
+volume: foundations
+status: supplementary
+prerequisites: [FFT10]
+official_scope: []
+learning_objectives:
+  - リストテンソルと三角形のリスト値を具体的な行列で構成できる
+  - 二つのリストの縮約から文字表の矩形価格を用いた下界を導ける
+  - 低階数リストの供給点とwireの価格を計算できる
+  - 高さと階数損失の定数を選び射影後の下界を証明できる
+definitions:
+  - { id: FFT11-DEF-01, name: リストテンソル }
+  - { id: FFT11-DEF-02, name: 三角形のリスト値 }
+theorems:
+  - { id: FFT11-PROP-01, name: リストの縮約下界 }
+  - { id: FFT11-LEM-01, name: 低階数リストの供給上界 }
+  - { id: FFT11-LEM-02, name: 射影後の文字表リストの下界 }
+canonical_examples: [二入力の和と差のリスト, 三角形の単位行列, 核への射影]
+problem_patterns: [FFT11-A01, FFT11-A02, FFT11-A03, FFT11-A04, FFT11-B01, FFT11-B02, FFT11-B03, FFT11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

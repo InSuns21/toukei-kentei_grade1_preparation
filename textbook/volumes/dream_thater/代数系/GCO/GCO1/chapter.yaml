@@ -1,0 +1,33 @@
+id: GCO1
+title: "連続Galois加群・コチェイン複体・制限と余制限"
+volume: foundations
+status: supplementary
+prerequisites: [IWA18, ANF14, CATB7-02]
+official_scope: []
+learning_objectives:
+  - 離散連続Galois加群と連続コチェインの有限商への因子化を証明する
+  - 全次数の非斉次微分を定義し同次表示との対応と二乗零を証明する
+  - 低次数の群コホモロジーを計算して制限写像を構成する
+  - 開部分群の余制限を構成し連続性と余鎖写像性を証明する
+  - 点列写像のホモトピーを使い代表非依存性・指数倍・推移性を証明する
+definitions:
+  - { id: GCO1-DEF-01, name: "離散連続Galois加群" }
+  - { id: GCO1-DEF-02, name: "非斉次連続コチェインと微分" }
+  - { id: GCO1-DEF-03, name: "同次連続コチェイン" }
+  - { id: GCO1-DEF-04, name: "連続群コホモロジー" }
+  - { id: GCO1-DEF-05, name: "余制限の余鎖写像" }
+theorems:
+  - { id: GCO1-THM-01, name: "連続コチェインの有限商への因子化" }
+  - { id: GCO1-THM-02, name: "連続コチェイン微分の二乗零" }
+  - { id: GCO1-THM-03, name: "同次・非斉次表示の同型" }
+  - { id: GCO1-PROP-04, name: "連続群コホモロジーの制限写像" }
+  - { id: GCO1-PROP-05, name: "余制限の余鎖写像性" }
+  - { id: GCO1-LEM-06, name: "点列写像のホモトピー" }
+  - { id: GCO1-THM-07, name: "余制限の代表非依存性" }
+  - { id: GCO1-THM-08, name: "制限と余制限の合成および推移性" }
+canonical_examples: [符号反転作用の固定元と1次群, C3と法9の余サイクル, C6の指数2の部分群の移送, 逆順合成の反例]
+problem_patterns: [GCO1-A01, GCO1-A02, GCO1-A03, GCO1-A04, GCO1-B01, GCO1-B02, GCO1-B03, GCO1-B04, GCO1-C01, GCO1-C02]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 2, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 2 }

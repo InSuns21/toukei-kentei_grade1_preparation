@@ -46,7 +46,7 @@ chapters:
     title: "swapのprice等号・極限の力の釣合い・同じラベルのコピー・遠方への移動でProposition 2.4とTheorem 2.2を導く。"
   - id: FFT11
     path: textbook/volumes/dream_thater/計算系/FFT/FFT11
-    status: planned
+    status: completed
     title: "ほぼ全階数の射影をかけた $[I,H]$ のリスト評価、三角形・矩形の指数の選び方、Lemma 3.1の定数と例外範囲。"
   - id: FFT12
     path: textbook/volumes/dream_thater/計算系/FFT/FFT12

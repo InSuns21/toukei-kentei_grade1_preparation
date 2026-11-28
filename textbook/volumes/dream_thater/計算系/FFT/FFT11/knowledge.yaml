@@ -1,0 +1,31 @@
+chapter: FFT11
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT10]
+forward_references: []
+concepts:
+  - id: finite-fourier.list-tensor
+    name: リストテンソル
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.triangle-list-value
+    name: 三角形のリスト値
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.list-tensor, finite-fourier.spectral-plane]
+  - id: finite-fourier.list-contraction-bound
+    name: リストの縮約下界
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.triangle-list-value, finite-fourier.character-rectangle-price, finite-fourier.symmetric-nondegenerate-bicharacter]
+  - id: finite-fourier.low-rank-list
+    name: 低階数リストの供給上界
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.triangle-list-value, finite-fourier.spectral-plane]
+  - id: finite-fourier.projected-character-list
+    name: 射影後の文字表リストの下界
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.list-contraction-bound, finite-fourier.low-rank-list]
