@@ -4,7 +4,7 @@
 
 [ATOP36のPoincaré双対性](../ATOP36/index.md#thm-atop36-poincare-duality) は開多様体にも適用できます。そこで球面の補集合を開多様体として扱い、コンパクト支持コホモロジーを計算します。[ATOP37](../ATOP37/index.md) では境界の近くの細い帯を使いましたが、今回は除く集合が多様体とは限らず、帯の存在も仮定できません。
 
-直接の前提は [ATOP36](../ATOP36/index.md)、[ATOP37](../ATOP37/index.md) です。$n\ge1$ とし、単位球面 $S^n\subset\mathbb R^{n+1}$ に標準の向きを固定します。係数は $R=\mathbb Z$ または $\mathbb F_2$ とし、群の係数は省略することがあります。$K$ は球面の非空な真部分コンパクト集合、$U=S^n\setminus K$ とします。球面は Hausdorff なので $K$ は閉集合、$U$ は非空な開集合です。
+直接の前提は [ATOP36](../ATOP36/index.md)、[ATOP37](../ATOP37/index.md) です。$n\ge1$ とし、単位球面 $S^n\subset\mathbb R^{n+1}$ に標準の向きを固定します。係数は $R=\mathbb Z$ または $\mathbb F_2$ とし、群の係数は省略することがあります。$K$ は球面の非空な真部分コンパクト集合、$U=S^n\setminus K$ とします。球面は Hausdorff なので $K$ は閉集合、$U$ は非空な開集合です。開部分空間 $U$ は Hausdorff、第二可算、境界のない $n$ 次元多様体で、球面の向きを制限できます。
 
 ## 1. 細くなる近傍に残る情報
 
@@ -40,22 +40,22 @@ $$
 \left(\frac{x}{\sqrt{1-z^2}},\frac{y}{\sqrt{1-z^2}},0\right)
 $$
 
-で赤道への写像が定まります。この写像が近傍のコホモロジーを赤道のものに置き換える根拠となるよう、[強変形レトラクト](../ATOP3/index.md#def-atop3-strong-deformation-retract) の条件を確認します。変形時刻 $t\in[0,1]$ を固定し、高さを $z_t=(1-t)z$、水平座標の倍率を $\lambda_t=\sqrt{(1-z_t^2)/(1-z^2)}$ とします。添字 $t$ は時刻であり微分ではありません。連続写像
+で赤道への写像が定まります。この写像が近傍のコホモロジーを赤道のものに置き換える根拠となるよう、[強変形レトラクト](../ATOP3/index.md#def-atop3-strong-deformation-retract) の条件を確認します。変形時刻を $t\in[0,1]$ とし、高さを $z_t=(1-t)z$、水平座標の倍率を $\lambda_t=\sqrt{(1-z_t^2)/(1-z^2)}$ とします。添字 $t$ は時刻であり微分ではありません。連続写像
 
 $$
 F((x,y,z),t)=(\lambda_t x,\lambda_t y,z_t)
 $$
 
-について
+は分母が正で、各座標が $(x,y,z,t)$ の連続関数です。また
 
 $$
 \lambda_t^2(x^2+y^2)+z_t^2
 =1-z_t^2+z_t^2=1
 $$
 
-かつ $|z_t|\le |z|<\epsilon$ です。従って変形の全時刻で値は $N_\epsilon$ に入ります。$t=0$ では $\lambda_0=1$ で恒等写像、$t=1$ では上の赤道への写像となり、$z=0$ の点は全時刻で固定されます。従って赤道は各 $N_\epsilon$ の強変形レトラクトです。
+かつ $|z_t|\le |z|<\epsilon$ です。従って変形の全時刻で値は $N_\epsilon$ に入ります。$t=0$ では $\lambda_0=1$ で恒等写像、$t=1$ では上の赤道への写像となり、$z=0$ の点は全時刻で固定されます。終時刻の写像は連続で赤道を固定するのでレトラクションでもあります。従って赤道は各 $N_\epsilon$ の強変形レトラクトです。
 
-任意の開近傍はある $N_\epsilon$ を含みます。実際、その閉補集合が空でなければコンパクトで赤道と交わらず、連続関数 $|z|$ の正の最小値を持ちます。この最小値より小さい $\epsilon$ を取ります。[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) から赤道への包含 $i_\epsilon:K\hookrightarrow N_\epsilon$ の引戻し $i_\epsilon^*$ は同型です。円周の胞体境界は零なので [胞体ホモロジー定理](../ATOP22/index.md#thm-atop22-cellular-comparison) と [コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) により $H^1(K;R)=R$ です。$0<\delta<\epsilon$ に対する包含 $j:N_\delta\hookrightarrow N_\epsilon$ は $j\circ i_\delta=i_\epsilon$ を満たすため、
+任意の開近傍はある $N_\epsilon$ を含みます。実際、その閉補集合が空でなければコンパクトで赤道と交わらず、連続関数 $|z|$ の正の最小値を持ちます。この最小値より小さい $\epsilon$ を取ります。[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) から赤道からの包含 $i_\epsilon:K\hookrightarrow N_\epsilon$ の引戻し $i_\epsilon^*$ は同型です。円周の胞体境界は零なので [胞体ホモロジー定理](../ATOP22/index.md#thm-atop22-cellular-comparison) と [コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) により $H^1(K;R)=R$ です。$0<\delta<\epsilon$ に対する包含 $j:N_\delta\hookrightarrow N_\epsilon$ は $j\circ i_\delta=i_\epsilon$ を満たすため、
 
 $$
 i_\delta^*\circ j^*=i_\epsilon^*
@@ -134,7 +134,7 @@ $$
 \end{gathered}
 $$
 
-よって $h(x,t)$ は $N$ 内に留まります。これは $r|_W$ を $K\hookrightarrow N$ と合成した写像と包含 $W\hookrightarrow N$ を結ぶホモトピーです。[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) により
+よって $h(x,t)$ は $N$ 内に留まります。これは $r|_W$ を $K\hookrightarrow N$ と合成した写像と包含 $W\hookrightarrow N$ を結ぶホモトピーです。時刻0では $r(x)$、時刻1では $x$ となり、正規化の分母が零にならないので $(x,t)$ に関して連続です。[特異コホモロジーのホモトピー不変性](../ATOP28/index.md#thm-atop28-homotopy) により
 
 $$
 a|_W=(r|_W)^*(a|_K)=0.
@@ -251,7 +251,7 @@ $$
 R\to\check H^0(K)\to H_c^1(U)\to0
 $$
 
-となります。第一の写像は定数類を送る写像ですから、その余核である被約0次コホモロジーが $H_{n-1}(U)$ に同型です。
+となります。第一の写像は球面上の定数 $a$ を各近傍上の定数 $a$ に制限する写像ですから、その余核である被約0次コホモロジーが $H_{n-1}(U)$ に同型です。
 
 **$i=0$ の場合。** $q=n$ と置きます。支持延長 $H_c^n(U)\to H^n(S^n)$ は [開包含に対する双対写像の自然性](../ATOP36/index.md#atop36-duality-construction) によって $H_0(U)\to H_0(S^n)=R$ に対応します。球面は道連結で、各成分の点の類は球面の点の類へ移ります。$U$ は非空なのでこの写像は全射、核は全係数の和が零になる部分、すなわち $\widetilde H_0(U)$ です。完全列
 
@@ -278,15 +278,15 @@ $$
 \widetilde H_i(U)=0\quad(i>0).
 $$
 
-整数係数の場合、道連結成分の個数を $c$ とすると被約0次の階数は $c-1$ です。従って $c=2$ です。
+整数係数の場合、[0次特異ホモロジーと道連結成分](../ATOP16/index.md#thm-atop16-h0-path-components) によって、基準成分以外の各成分と基準成分の差が被約0次の基底です。被約0次が階数1の自由群なので基準成分以外に一つだけ成分があり、全部で二つです。開多様体では各点に道連結な座標近傍があるため道連結成分は開集合です。従って連結成分と道連結成分は一致します。
 
 実際には上下の開半球がこの二成分です。任意の埋込み球面でも同じ計算が可能ですが、補集合の各成分が開球と同相になるとはこの定理だけから言えません。
 
 ### 仮定が必要な理由
 
-局所可縮性を外すと、近傍の情報と集合上の特異コホモロジーが異なることがあります。例えば $S^1$ の小さい座標弧の中に、$0$ と $1/j$（$j\ge1$）に対応する点を置いた集合 $K$ はコンパクトです。各点が一つの道連結成分なので、$H^0(K;\mathbb Z)$ は点ごとに任意の整数を割り当てた群です。
+局所可縮性を外すと、近傍の情報と集合上の特異コホモロジーが異なることがあります。例えば $S^1$ の小さい座標弧の中に、$0$ と $1/j$（$j\ge1$）に対応する点を置いた集合 $K$ はコンパクトです。各点が一つの道連結成分なので、[0次特異コホモロジー](../ATOP28/index.md#def-atop28-cohomology) により $H^0(K;\mathbb Z)$ は点ごとに任意の整数を割り当てた群です。
 
-一方、近傍での0次コホモロジーは、0を含む小さい弧内の十分大きい $j$ に対し同じ値を取ります。制限が $K$ 上で零となる類は、各点を含む弧で零となり、それらの合併は $K$ の開近傍なので直極限でも零です。従って $\check H^0(K;\mathbb Z)$ の像は末尾で一定になる数列だけです。逆に末尾で一定なら、有限個の残りの点を互いに素な弧に入れれば近傍に延長できます。交互に $0,1$ を割り当てる類は近傍から延長できません。$K$ は集積点0で局所可縮ではありません。0のどんな近傍にも他の点があり、異なる点の間に道がないためです。
+一方、近傍での0次コホモロジーは、0を含む小さい弧内の十分大きい $j$ に対し同じ値を取ります。制限が $K$ 上で零となる類は、各点を含む弧で零となり、それらの合併は $K$ の開近傍なので直極限でも零です。従って $\check H^0(K;\mathbb Z)$ の像は末尾で一定になる数列だけです。逆に末尾で一定なら、0と十分後方の点を含む弧を選び、有限個の残りの点をその弧とも互いにも交わらない弧に入れれば、それぞれの弧上に定数を割り当てて近傍に延長できます。交互に $0,1$ を割り当てる類は近傍から延長できません。$K$ は集積点0で局所可縮ではありません。0のどんな近傍にも他の点があり、異なる点の間に道がないためです。
 
 また $K=\varnothing$ または $K=S^n$ を除いたのは、上の証明で定数類の単射と $H_0(U)\to R$ の全射を使ったためです。空集合を含める一般的な約束では負次数にも増大群を導入しますが、ここでは非空な真部分集合に限定します。
 
@@ -304,7 +304,7 @@ $$
 $K=\{x\}\subset S^n$ とする。整数係数で補集合の全被約ホモロジー群を求めよ。
 
 <!-- solution-start -->
-**詳細解答**：一点はコンパクトで可縮、局所可縮です。0次コホモロジーは $\mathbb Z$ ですが定数類で割ると零になり、正次数の群も零です。[Alexander双対性](#thm-atop38-alexander-duality) の右辺は全次数で零なので、左辺も零です。立体射影によって $S^n\setminus\{x\}\cong\mathbb R^n$ と分かることとも一致します。
+**詳細解答**：一点はコンパクトで [可縮](../ATOP3/index.md#def-atop3-contractible)、[局所可縮](#def-atop38-local-contractibility) です。0次コホモロジーは $\mathbb Z$ ですが定数類で割ると零になり、正次数の群も零です。[Alexander双対性](#thm-atop38-alexander-duality) の右辺は全次数で零なので、左辺も零です。立体射影によって $S^n\setminus\{x\}\cong\mathbb R^n$ と分かることとも一致します。
 <!-- solution-end -->
 
 <a id="ex-atop38-a2"></a>
@@ -317,7 +317,7 @@ $K=\{x\}\subset S^n$ とする。整数係数で補集合の全被約ホモロ�
 $n\ge2$ とし、$K$ を相異なる二点からなる集合とする。補集合の被約ホモロジーを求め、連結成分数も答えよ。
 
 <!-- solution-start -->
-**詳細解答**：有限離散集合は局所可縮です。$H^0(K)=\mathbb Z^2$、正次数は零です。差を取る写像 $(a,b)\mapsto b-a$ は全射で核が定数類なので $\widetilde H^0(K)=\mathbb Z$ です。[Alexander双対性](#thm-atop38-alexander-duality) で $n-i-1=0$ と解くと $i=n-1>0$ です。この次数のみ $\mathbb Z$、他は零です。特に $\widetilde H_0(U)=0$ で、非空な $U$ は一道連結成分を持ちます。
+**詳細解答**：有限離散集合は各点の一元集合が開近傍であり、その包含は定値写像なので [局所可縮](#def-atop38-local-contractibility) です。$H^0(K)=\mathbb Z^2$、正次数は零です。差を取る写像 $(a,b)\mapsto b-a$ は全射で核が定数類なので $\widetilde H^0(K)=\mathbb Z$ です。[Alexander双対性](#thm-atop38-alexander-duality) で $n-i-1=0$ と解くと $i=n-1>0$ です。この次数のみ $\mathbb Z$、他は零です。特に $\widetilde H_0(U)=0$ で、非空な $U$ は一道連結成分を持ちます。
 <!-- solution-end -->
 
 <a id="ex-atop38-a3"></a>
@@ -343,7 +343,7 @@ $S^2$ の赤道を除いた補集合の通常ホモロジー群を求めよ。
 $S^1$ から相異なる三点を除く。成分数を被約群の式から求めよ。
 
 <!-- solution-start -->
-**詳細解答**：$H^0(K)=\mathbb Z^3$ です。$(a,b,c)\mapsto(b-a,c-a)$ は全射、核は対角部分群なので $\widetilde H^0(K)=\mathbb Z^2$ です。[Alexander双対性](#thm-atop38-alexander-duality) に $n=1,i=0$ を代入すると $\widetilde H_0(U)=\mathbb Z^2$。通常群は $\mathbb Z^3$ なので道連結成分は三つです。これは0次の左右双方で被約群を使う必要がある例です。
+**詳細解答**：三点の集合は有限離散なので局所可縮であり、[0次特異コホモロジー](../ATOP28/index.md#def-atop28-cohomology) により $H^0(K)=\mathbb Z^3$ です。$(a,b,c)\mapsto(b-a,c-a)$ は全射、核は対角部分群なので $\widetilde H^0(K)=\mathbb Z^2$ です。[Alexander双対性](#thm-atop38-alexander-duality) に $n=1,i=0$ を代入すると $\widetilde H_0(U)=\mathbb Z^2$。通常群は $\mathbb Z^3$ なので道連結成分は三つです。これは0次の左右双方で被約群を使う必要がある例です。
 <!-- solution-end -->
 
 <a id="ex-atop38-b1"></a>
@@ -356,7 +356,7 @@ $S^1$ から相異なる三点を除く。成分数を被約群の式から求�
 $K$ が $S^2$ 内の互いに交わらない二つの円周の合併であるとする。補集合の成分数と $H_1$ を計算せよ。
 
 <!-- solution-start -->
-**詳細解答**：各円周は局所可縮でコンパクト、二つの円周は正の距離だけ離れているので合併も局所可縮です。合併は非連結ですが球面は連結なので、合併は真部分集合です。各成分のコホモロジーは0次と1次が $\mathbb Z$ です。特異単体の像は連結なので片方の成分に入り、鎖複体は直和、コチェイン複体は二つの双対の直積です。有限個なので $H^0(K)=H^1(K)=\mathbb Z^2$ となります。被約0次は定数類を除いた $\mathbb Z$ です。
+**詳細解答**：各円周は局所可縮でコンパクト、二つの円周は正の距離だけ離れているので合併も局所可縮です。合併は非連結ですが球面は連結なので、合併は真部分集合です。各成分は円周であり、第1節と同じ [胞体ホモロジー定理](../ATOP22/index.md#thm-atop22-cellular-comparison) と [コホモロジーの普遍係数定理](../ATOP29/index.md#thm-atop29-cohomology-uct) の計算から0次と1次が $\mathbb Z$ です。特異単体の像は連結なので片方の成分に入り、鎖複体は直和、コチェイン複体は二つの双対の直積です。有限個なので $H^0(K)=H^1(K)=\mathbb Z^2$ となります。被約0次は定数類を除いた $\mathbb Z$ です。
 
 [Alexander双対性](#thm-atop38-alexander-duality) で $i=0$ なら $n-i-1=1$ なので $\widetilde H_0(U)=\mathbb Z^2$、成分数は3。$i=1$ なら右辺は被約0次なので $H_1(U)=\mathbb Z$ です。$i\ge2$ では零です。
 <!-- solution-end -->
@@ -420,7 +420,7 @@ $$
 $K$ が $S^n$ の真部分集合で閉球 $D^m$ と同相であるとする。補集合が道連結であることを示せ。埋込みに滑らかさを仮定する必要があるか。
 
 <!-- solution-start -->
-**詳細解答**：閉球は凸です。各点 $x$ の任意の相対開近傍 $V$ は十分小さい開球と閉球の共通部分 $W$ を含みます。凸性から
+**詳細解答**：閉球は凸です。[局所可縮性](#def-atop38-local-contractibility) の条件を確かめるため、各点 $x$ の任意の相対開近傍 $V$ は十分小さい開球と閉球の共通部分 $W$ を含みます。凸性から
 
 $$
 h(y,t)=(1-t)y+tx
@@ -463,7 +463,21 @@ $$
 \to H^2\to0.
 $$
 
-自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\mathbb Z\to0$ に $\operatorname{Hom}(-,\mathbb Z)$ を適用すると、Ext は整数の2倍写像の余核 $\mathbb Z/2\mathbb Z$ です。よって $H^2(\mathbb{RP}^2;\mathbb Z)=\mathbb Z/2\mathbb Z$ です。
+自由分解
+
+$$
+0\to\mathbb Z\xrightarrow{2}\mathbb Z
+\to\mathbb Z/2\mathbb Z\to0
+$$
+
+に $\operatorname{Hom}(-,\mathbb Z)$ を適用します。ここで $\operatorname{Hom}(\mathbb Z,\mathbb Z)\cong\mathbb Z$ は準同型を1での値へ送る同型です。2倍写像との合成は1での値を2倍するので、Ext は [普遍係数定理の証明](../ATOP29/index.md#thm-atop29-cohomology-uct) に現れる余核
+
+$$
+\operatorname{coker}(\mathbb Z\xrightarrow{2}\mathbb Z)
+=\mathbb Z/2\mathbb Z
+$$
+
+となります。よって $H^2(\mathbb{RP}^2;\mathbb Z)=\mathbb Z/2\mathbb Z$ です。
 
 埋込みが存在すると仮定し、その像を $K$ とします。$K$ はコンパクトで、実射影平面は局所座標を持つので局所可縮です。また $K=S^3$ なら同相性から $H_1$ も同型になるはずですが、$H_1(S^3)=0$ と上の計算は矛盾します。従って真部分集合です。
 
