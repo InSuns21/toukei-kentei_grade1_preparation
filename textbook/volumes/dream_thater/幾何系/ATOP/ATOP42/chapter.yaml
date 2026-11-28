@@ -2,7 +2,7 @@ id: ATOP42
 title: "交叉形式・双対性の総合演習"
 volume: foundations
 status: supplementary
-prerequisites: [ATOP36, ATOP41, GEO4, ATOP26, ATOP12]
+prerequisites: [ATOP36, ATOP37, ATOP41, GEO4, ATOP26, ATOP12]
 official_scope: []
 learning_objectives:
   - 横断交叉の局所符号を接空間の直和と向きから判定できる
