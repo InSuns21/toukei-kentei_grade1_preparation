@@ -8,7 +8,7 @@ concepts:
     name: "量子論の正値状態"
     kind: term
     introduction: inline
-    introduction_aliases: [状態]
+    introduction_aliases: [量子論の正値状態, 状態]
     requires: [microlocal.mica11-positive-state]
   - id: mqfc.right-asymptotic-power-series
     name: "右側の漸近冪級数"
