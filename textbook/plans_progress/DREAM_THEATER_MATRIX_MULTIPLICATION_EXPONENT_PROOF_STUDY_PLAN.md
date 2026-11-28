@@ -1,7 +1,7 @@
 # DREAM THEATER 行列乗算指数とテンソル幾何学 証明研究講読 計画
 
 構成確定日: 2026-11-25 JST
-状態: in progress（第3講まで実装、残り29講）
+状態: in progress（全32講実装、外部Lean再ビルド・独立検証および系列横断査読の実行記録が未完）
 系列ID: MMX（series manifest 登録済み）
 講数: **全32講**（既存基礎科目・EOM横断4講を含まない）
 
@@ -87,5 +87,11 @@
 
 - [x] 初回実装としてplans_progressへ移し、MMX manifestに全32講を登録。未実装章は公開目次に先行登録しない。
 - [ ] 全主要定義は使用前に導入、主定理・中間補題の仮定、添字、標数、次数、指数、定数依存、極限を検算。各講原則A4/B3/C1以上の独自演習と詳細解答（計算・反例・証明の再構成）。
-- [ ] 研究依存台帳を上界・geometry・circuit companion・下界・Leanに分け、閉じた証明と未検証・外部依存を明示。証明全体を独立再構成できない箇所を「明らか」としない。
+- [x] 研究依存台帳を上界・geometry・circuit companion・下界・Leanに分け、閉じた証明と未検証・外部依存を明示。証明全体を独立再構成できない箇所を「明らか」としない。
 - [ ] 既存正本・章ID・chapter.yaml・knowledge.yaml・prerequisite・anchor、KaTeX、concept/knowledge/exercise/Pages検証、横断査読を完了してからplan_doneへ移す。
+
+## 8. MMX32 実装時の記録（2026-11-29）
+
+- 全32講を公開目次に登録する。MMX32では上界、幾何、回路下界、圧縮、有限体の矛盾、体の移送、帰結、Leanの直接依存を台帳として整理した。
+- OpenAI math の固定版 3344da59991ed94f9ba711217b29c1d760badfa6、Lean 4.34.1、Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612、Comparator設定（三定理、許容三公理、enable_nanoda: false）を確認した。
+- 未実施：固定版のクリーン再ビルド、三定理の実際の推移的公理出力、Comparator実行、独立カーネル実行、外部論文の全証明の独立再構成および系列横断査読。講義の実装完了と研究証明の受入を区別し、PLANは plans_progress に保持する。残タスクを完了扱いしない。

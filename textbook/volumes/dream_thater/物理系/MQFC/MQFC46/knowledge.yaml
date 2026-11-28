@@ -1,0 +1,31 @@
+chapter: MQFC46
+scope: dream-theater
+coverage: complete
+prerequisites: [MQFC40, MQFC42, MQFC45, QFT39, QFT40]
+forward_references: []
+concepts:
+  - id: mqfc.finite-bv-laplacian
+    name: "有限BVラプラシアン"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.bv-antifield-algebra, mqfc.bv-antibracket]
+  - id: mqfc.finite-bv-laplacian-identities
+    name: "有限BVラプラシアンの恒等式"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.finite-bv-laplacian, mqfc.bv-antibracket]
+  - id: mqfc.finite-quantum-master-equation
+    name: "有限模型の量子マスター方程式"
+    kind: definition
+    introduction: formal
+    requires: [mqfc.finite-bv-laplacian, mqfc.bv-classical-master-equation]
+  - id: mqfc.finite-quantum-consistency
+    name: "有限模型の量子整合条件"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.finite-quantum-master-equation, mqfc.finite-bv-laplacian-identities, mqfc.bv-antibracket-identities]
+  - id: mqfc.leading-anomaly-obstruction
+    name: "最初の異常と反項の障害"
+    kind: theorem
+    introduction: formal
+    requires: [mqfc.finite-quantum-consistency, mqfc.bv-master-nilpotency]

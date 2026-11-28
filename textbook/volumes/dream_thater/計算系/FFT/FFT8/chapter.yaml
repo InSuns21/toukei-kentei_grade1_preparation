@@ -1,0 +1,24 @@
+id: FFT8
+title: "行列の四脚テンソルと矩形価格"
+volume: foundations
+status: supplementary
+prerequisites: [FFT7]
+official_scope: []
+learning_objectives:
+  - 行列を四脚テンソルとして構成し対角作用を計算できる
+  - 矩形の二つの退化配置から階数と非零成分数を読み出せる
+  - 共有ラベルと中心の局所写像から矩形価格の一般上界を導ける
+  - 置換行列の価格と一般上界を比較し端点による評価の限界を説明できる
+definitions:
+  - { id: FFT8-DEF-01, name: 行列の四脚テンソル }
+  - { id: FFT8-DEF-02, name: 矩形価格 }
+theorems:
+  - { id: FFT8-THM-01, name: 矩形価格の端点公式 }
+  - { id: FFT8-THM-02, name: 矩形価格の一般上界 }
+  - { id: FFT8-PROP-01, name: 置換行列の矩形価格 }
+canonical_examples: [二次行列の四脚表示, 高さと幅の退化, 中心の局所写像]
+problem_patterns: [FFT8-A01, FFT8-A02, FFT8-A03, FFT8-A04, FFT8-B01, FFT8-B02, FFT8-B03, FFT8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }
