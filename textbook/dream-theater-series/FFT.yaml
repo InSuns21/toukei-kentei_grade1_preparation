@@ -42,7 +42,7 @@ chapters:
     title: "対称非退化bicharacter、controlled additionと文字基底、二つのphaseによるweighted swap（Lemma 2.3）。"
   - id: FFT10
     path: textbook/volumes/dream_thater/計算系/FFT/FFT10
-    status: planned
+    status: completed
     title: "swapのprice等号・極限の力の釣合い・同じラベルのコピー・遠方への移動でProposition 2.4とTheorem 2.2を導く。"
   - id: FFT11
     path: textbook/volumes/dream_thater/計算系/FFT/FFT11

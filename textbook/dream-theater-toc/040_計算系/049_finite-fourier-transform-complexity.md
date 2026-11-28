@@ -10,3 +10,4 @@
 7. [FFT7 平面上のテンソル価格と共有ラベルの複製](textbook/volumes/dream_thater/計算系/FFT/FFT7/index.md)
 8. [FFT8 行列の四脚テンソルと矩形価格](textbook/volumes/dream_thater/計算系/FFT/FFT8/index.md)
 9. [FFT9 双文字・制御加算・二段の位相作用による重み付き交換](textbook/volumes/dream_thater/計算系/FFT/FFT9/index.md)
+10. [FFT10 重み付き交換の価格・力の釣合い・文字表の矩形価格](textbook/volumes/dream_thater/計算系/FFT/FFT10/index.md)
