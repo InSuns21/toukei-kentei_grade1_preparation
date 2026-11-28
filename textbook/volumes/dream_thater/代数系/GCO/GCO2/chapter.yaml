@@ -1,0 +1,28 @@
+id: GCO2
+title: "inflation–restrictionとHochschild–Serre低次列"
+volume: foundations
+status: supplementary
+prerequisites: [GCO1, CATB7-05]
+official_scope: []
+learning_objectives:
+  - 閉正規部分群の固定係数と核の1次コホモロジーへの商作用を構成する
+  - 膨張と制限の1次完全性を余サイクルの降下から証明する
+  - 連続な適合余鎖を構成し微分が商へ降下することを証明する
+  - 推移写像の選択独立性とHochschild–Serre五項完全列を証明する
+  - 分裂拡大と非分裂拡大の低次コホモロジーを比較する
+definitions:
+  - { id: GCO2-DEF-01, name: "商群上の固定係数加群" }
+  - { id: GCO2-DEF-02, name: "群コホモロジーの膨張写像" }
+  - { id: GCO2-DEF-03, name: "核の1次コホモロジーへの商作用" }
+  - { id: GCO2-DEF-04, name: "1次から2次への推移写像" }
+theorems:
+  - { id: GCO2-THM-01, name: "1次の inflation–restriction 完全列" }
+  - { id: GCO2-LEM-02, name: "固定された核の1次類の適合余鎖" }
+  - { id: GCO2-PROP-03, name: "適合余鎖の微分の商への降下" }
+  - { id: GCO2-THM-04, name: "Hochschild–Serre 五項完全列" }
+canonical_examples: [C4の固定係数, C4からC2への膨張, C2の固定類, C4の非零推移写像, 分裂拡大との比較]
+problem_patterns: [GCO2-A01, GCO2-A02, GCO2-A03, GCO2-A04, GCO2-B01, GCO2-B02, GCO2-B03, GCO2-B04, GCO2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }
