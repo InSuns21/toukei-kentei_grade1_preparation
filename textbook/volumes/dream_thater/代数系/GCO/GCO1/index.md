@@ -676,7 +676,7 @@ $C_3=\langle u\rangle$ が $\mathbb Z/9\mathbb Z$ に自明に作用する。$H^
 $C_6=\langle s\rangle$、$H=\langle s^2\rangle$、$M=\mathbb Z/9\mathbb Z$ を自明作用とする。$f(s)=6$ の1次類を $H$ へ制限し、制限写像が同型か判定せよ。
 
 <!-- solution-start -->
-**詳細解答。** $f(s^2)=2\cdot6=12=3$（法9）。[連続群コホモロジーの制限写像](#thm-gco1-restriction) の定義から像は $s^2\mapsto3$ の類である。$G$ の値 $a$ の条件は $6a=0$、$H$ の値 $b$ の条件は $3b=0$ で、ともに $0,3,6$。自明作用なので両方の余境界は零。写像は $a\mapsto2a$、すなわち $0\mapsto0,3\mapsto6,6\mapsto3$ で全単射だから同型である。
+**詳細解答。** $f(s^2)=2\cdot6=12=3$（法9）。[連続群コホモロジーの制限写像](#thm-gco1-restriction) を適用すると像は $s^2\mapsto3$ の類である。$G$ の値 $a$ の条件は $6a=0$、$H$ の値 $b$ の条件は $3b=0$ で、ともに $0,3,6$。自明作用なので両方の余境界は零。写像は $a\mapsto2a$、すなわち $0\mapsto0,3\mapsto6,6\mapsto3$ で全単射だから同型である。
 <!-- solution-end -->
 
 ### GCO1-B01 2次の合成零を再計算する
