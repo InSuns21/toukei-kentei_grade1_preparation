@@ -1,0 +1,31 @@
+chapter: ATOP38
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP37, ATOP36]
+forward_references: []
+concepts:
+  - id: atop.neighborhood-cech-cohomology
+    name: 近傍によるČechコホモロジー
+    kind: definition
+    introduction: formal
+    requires: [atop.singular-cohomology, atop.induced-singular-cohomology-map, atop.compactly-supported-cohomology]
+  - id: atop.local-contractibility
+    name: 局所可縮性
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: atop.neighborhood-cohomology-comparison
+    name: 近傍コホモロジーと特異コホモロジーの比較
+    kind: theorem
+    introduction: formal
+    requires: [atop.neighborhood-cech-cohomology, atop.local-contractibility, atop.cohomology-homotopy-invariance]
+  - id: atop.complement-support-relative
+    name: 補集合の支持と近傍の相対群
+    kind: theorem
+    introduction: formal
+    requires: [atop.neighborhood-cech-cohomology, atop.compactly-supported-cohomology, atop.excision, atop.cohomology-universal-coefficient, atop.relative-cohomology-long-exact-sequence]
+  - id: atop.alexander-duality
+    name: Alexander双対性
+    kind: theorem
+    introduction: formal
+    requires: [atop.neighborhood-cohomology-comparison, atop.complement-support-relative, atop.poincare-duality, atop.cellular-homology]
