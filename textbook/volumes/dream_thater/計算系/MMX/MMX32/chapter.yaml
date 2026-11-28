@@ -1,0 +1,21 @@
+id: MMX32
+title: "総合証明監査：全論文の依存台帳、Lean statement・公理・固定版・再ビルド・独立検証、数値性能とAI研究への非含意"
+volume: foundations
+status: supplementary
+prerequisites: [MMX28, MMX29, MMX30, MMX31, FML3, FML4, FML5, FML6, FML7]
+official_scope: []
+learning_objectives:
+  - 上界・幾何・関連回路下界・圧縮から正方指数へ至る論理と外部入力を区別できる
+  - 形式回路・有限体の特殊化・階数と長方形の帰結を条件付きで再構成できる
+  - 固定版のLeanの型と公理の照合手順を説明し再ビルドと独立検査の証拠を区別できる
+  - 算術指数と有限サイズの費用の違いを計算しAI研究への非含意を説明できる
+definitions: []
+theorems:
+  - { id: MMX32-PROP-01, name: "異なる指数の費用交差" }
+  - { id: MMX32-PROP-02, name: "有限測定からの指数の非一意性" }
+canonical_examples: [固定尺度の圧縮, 固定サイズの特殊化, 長方形公式の照合, 公理集合の照合, 費用交差]
+problem_patterns: [MMX32-A01, MMX32-A02, MMX32-A03, MMX32-A04, MMX32-B01, MMX32-B02, MMX32-B03, MMX32-B04, MMX32-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

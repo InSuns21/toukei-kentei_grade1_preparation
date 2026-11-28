@@ -1,0 +1,18 @@
+chapter: MMX32
+scope: dream-theater
+coverage: complete
+prerequisites: [MMX28, MMX29, MMX30, MMX31, FML3, FML4, FML5, FML6, FML7]
+forward_references: []
+concepts:
+  - id: matrix-exponent.cost-crossover
+    name: "異なる指数の費用交差"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（異なる指数の費用交差）"]
+    requires: []
+  - id: matrix-exponent.finite-observation-nonidentification
+    name: "有限測定からの指数の非一意性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有限測定からの指数の非一意性）"]
+    requires: []
