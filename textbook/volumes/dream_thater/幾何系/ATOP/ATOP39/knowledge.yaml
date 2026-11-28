@@ -1,0 +1,22 @@
+chapter: ATOP39
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP38]
+forward_references: []
+concepts:
+  - id: atop.jordan-curve
+    name: Jordan曲線
+    aliases: [単純閉曲線]
+    kind: definition
+    introduction: formal
+    requires: [atop.topological-embedding]
+  - id: atop.jordan-brouwer-separation
+    name: Jordan–Brouwer分離定理
+    kind: theorem
+    introduction: formal
+    requires: [atop.topological-embedding, atop.alexander-duality, atop.singular-h0-path-components, atop.local-contractibility]
+  - id: atop.jordan-curve-theorem
+    name: Jordan曲線定理
+    kind: theorem
+    introduction: formal
+    requires: [atop.jordan-curve, atop.jordan-brouwer-separation]

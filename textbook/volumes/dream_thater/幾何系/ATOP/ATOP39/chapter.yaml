@@ -1,0 +1,22 @@
+id: ATOP39
+title: "Jordan曲線・Jordan–Brouwer分離定理"
+volume: foundations
+status: supplementary
+prerequisites: [ATOP38]
+official_scope: []
+learning_objectives:
+  - Jordan曲線の定義を具体的な埋め込みで確認できる
+  - 被約0次ホモロジーとAlexander双対性から補集合の成分数を求められる
+  - 球冠を除く議論によって二成分の共通境界を証明できる
+  - 有界成分と非有界成分を判定し分離と閉包の同相型を区別できる
+definitions:
+  - { id: ATOP39-DEF-01, name: Jordan曲線 }
+theorems:
+  - { id: ATOP39-THM-01, name: Jordan–Brouwer分離定理 }
+  - { id: ATOP39-THM-02, name: Jordan曲線定理 }
+canonical_examples: [単位円周, 接する二円周, 球冠の補集合]
+problem_patterns: [ATOP39-A1, ATOP39-A2, ATOP39-A3, ATOP39-A4, ATOP39-B1, ATOP39-B2, ATOP39-B3, ATOP39-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }

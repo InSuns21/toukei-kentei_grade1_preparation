@@ -1,0 +1,31 @@
+chapter: FFT8
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT7]
+forward_references: []
+concepts:
+  - id: finite-fourier.four-leg-matrix
+    name: 行列の四脚テンソル
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.rectangle-price
+    name: 矩形価格
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.four-leg-matrix, finite-fourier.spectral-plane]
+  - id: finite-fourier.rectangle-endpoints
+    name: 矩形価格の端点公式
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.rectangle-price, finite-fourier.spectral-plane]
+  - id: finite-fourier.rectangle-upper
+    name: 矩形価格の一般上界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.rectangle-price, finite-fourier.spectral-plane]
+  - id: finite-fourier.permutation-price
+    name: 置換行列の矩形価格
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.rectangle-price, finite-fourier.spectral-plane]

@@ -1,0 +1,24 @@
+id: MQFC46
+title: "量子Ward恒等式と異常"
+volume: foundations
+status: supplementary
+prerequisites: [MQFC40, MQFC42, MQFC45, QFT39, QFT40]
+official_scope: []
+learning_objectives:
+  - 有限BVラプラシアンの符号と積の交差項を計算できる
+  - 量子マスター方程式と量子整合条件を反括弧から導出できる
+  - 最初の破れの閉性と許容反項による除去条件を導ける
+  - 有限多項式模型の消去可能な破れとコホモロジー障害を区別し、局所ゲージ異常の既習計算と対応付けられる
+definitions:
+  - { id: MQFC46-DEF-01, name: "有限BVラプラシアン" }
+  - { id: MQFC46-DEF-02, name: "有限模型の量子マスター方程式" }
+theorems:
+  - { id: MQFC46-THM-01, name: "有限BVラプラシアンの恒等式" }
+  - { id: MQFC46-THM-02, name: "有限模型の量子整合条件" }
+  - { id: MQFC46-THM-03, name: "最初の異常と反項の障害" }
+canonical_examples: [偶奇の微分, シフト作用の量子補正, 多項式反項の障害, 電荷の三次和]
+problem_patterns: [MQFC46-A1, MQFC46-A2, MQFC46-A3, MQFC46-A4, MQFC46-B1, MQFC46-B2, MQFC46-B3, MQFC46-B4, MQFC46-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
