@@ -1,0 +1,31 @@
+chapter: FFT25
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT4, FFT24]
+forward_references: []
+concepts:
+  - id: finite-fourier.geometric-evaluation
+    name: 等比格子上の評価行列
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.geometric-newton-basis
+    name: 等比格子のNewton基底
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.geometric-evaluation]
+  - id: finite-fourier.triangular-toeplitz
+    name: 三角Toeplitz行列
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.triangular-toeplitz-inverse
+    name: 三角Toeplitz行列の逆
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.triangular-toeplitz]
+  - id: finite-fourier.geometric-newton-factorization
+    name: 等比格子のNewton分解
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.geometric-evaluation, finite-fourier.geometric-newton-basis, finite-fourier.triangular-toeplitz-inverse]
