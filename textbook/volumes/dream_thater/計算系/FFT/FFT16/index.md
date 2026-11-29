@@ -397,8 +397,17 @@ $$
 <!-- formal-statement-start -->
 > **命題（独立入力を保持する一括予測）**
 >
-> 素数 $\ell$、$m\ge2$ 個の [共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system)（係数環 $A$）を取る。整数 $u\le v$ に対して $D=v-u$ とし、各シフト $\beta\in\{0,\ldots,\ell-1\}^m$ に対する次数高々 $D$ の [整数カウントの補間](../FFT15/index.md#lem-fft15-integral-interpolation) の多項式 $P_\beta$ を考える。
-> $b$ を $\max(2,D)$ 以上の最小の $\ell$ の冪とする。ある [素数冪の有限自由円分拡大](#def-fft16-cyclotomic-extension) による係数拡大 $A'$ と正整数 $W$ が存在し、$A'$ 上の $W$ 個の任意の独立な入力行に、各シフトを均等に割り当てた予測多項式を一つの pencil の $b$ 回の繰返しで作用させられる。
+> 素数 $\ell$、整数 $m\ge2$ とし、係数環 $A$ 上の $m$ 個の [共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) を取る。
+> 整数 $u\le v$ に対し、区間幅を $D=v-u$ とする。各シフトの範囲は
+
+$$
+\beta\in\{0,\ldots,\ell-1\}^m
+$$
+
+> であり、[整数カウントの補間](../FFT15/index.md#lem-fft15-integral-interpolation) で得られる次数高々 $D$ の多項式を $P_\beta$ とする。
+> $b$ を $\max(2,D)$ 以上の最小の $\ell$ の冪とする。
+>
+> ある [素数冪の有限自由円分拡大](#def-fft16-cyclotomic-extension) による係数拡大 $A'$ と正整数 $W$ が存在する。$A'$ 上の任意の $W$ 入力行に各シフトを均等に割り当て、対応する予測多項式を一つの pencil の $b$ 回の繰返しで作用させられる。
 >
 > 各周波数で真の積と異なる行は、[シフトカウントの集中区間](../FFT14/index.md#thm-fft14-count-window) の区間 $[u,v]$ を用いた場合、高々 $s=\lfloor W/(2m^3)\rfloor$ 行である。
 <!-- formal-statement-end -->
