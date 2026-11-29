@@ -28,7 +28,7 @@ $$
 <!-- definition-example-start: def-m3t4-essential-sphere -->
 **定義の確認**
 
-$M=S^2\times S^1$ とし、$s(u)=(u,1)$ と置きます。積の滑らか構造を持つ連結閉3多様体です。$s(u)=s(v)$ なら第一成分から $u=v$、[積多様体の接空間](../../GEO/GEO2/index.md#prop-geo2-product-tangent) の表示で、$w\in T_uS^2$ に対する微分は
+$M=S^2\times S^1$ とし、$s(u)=(u,1)$ と置きます。両因子は連結・コンパクトで境界がなく、[積多様体](../../GEO/GEO1/index.md#thm-geo1-product-manifold) の次元は $2+1=3$ です。従って連結閉滑らかな3多様体です。$s(u)=s(v)$ なら第一成分から $u=v$、[積多様体の接空間](../../GEO/GEO2/index.md#prop-geo2-product-tangent) の表示で、$w\in T_uS^2$ に対する微分は
 
 $$
 (ds)_u(w)=(w,0)\in T_uS^2\oplus T_1S^1.
@@ -130,7 +130,7 @@ $$
 <!-- definition-example-start: def-m3t4-compressing-disk -->
 **定義の確認**
 
-充実トーラス $V=S^1\times D^2$ の境界 $F=S^1\times S^1$ に対し、$d(w)=(1,w)$ と置きます。$D^2$ の第二成分がそのまま残るので単射で微分の階数は2、第二射影が像からの連続な逆です。境界に入る条件は $|w|=1$ と同値です。横断性を確認するため、$|w|=1$ において積の接空間を用います。$D^2$ の境界点での接空間は $\mathbb R^2$ であり、円周の接空間は $iw$ が張る実1次元空間です。従って
+充実トーラス $V=S^1\times D^2$ の境界 $F=S^1\times S^1$ に対し、$d(w)=(1,w)$ と置きます。$D^2$ の第二成分がそのまま残るので単射で微分の階数は2、第二射影が像からの連続な逆です。境界に入る条件は $|w|=1$ と同値です。横断性を確認するため、$|w|=1$ において [積多様体の接空間](../../GEO/GEO2/index.md#prop-geo2-product-tangent) を用います。円板を埋め込む写像を $d$、その点 $w$ での微分を $(dd)_w$ と書きます。$D^2$ の境界点での接空間は $\mathbb R^2$ であり、円周の接空間は $iw$ が張る実1次元空間です。従って
 
 $$
 \begin{gathered}
@@ -142,7 +142,7 @@ $$
 
 後二者の和は第一式の全空間です。これが横断性の条件そのものであり、動径方向 $w$ は円板側にあって境界側にはありません。
 
-境界円は前講の[子午線](../M3T2/index.md#def-m3t2-meridian-longitude) $\mu(t)=(1,e^{2\pi it})$ です。第二射影との合成は $t\mapsto e^{2\pi it}$ であり、実直線への持上げ $t\mapsto t$ の終始差が1です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)により定値へ縮められないので、$\mu$ も $F$ 内では縮められません。
+境界円は第2講の[子午線](../M3T2/index.md#def-m3t2-meridian-longitude) $\mu(t)=(1,e^{2\pi it})$ です。第二射影との合成は $t\mapsto e^{2\pi it}$ であり、実直線への持上げ $t\mapsto t$ の終始差が1です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)により定値へ縮められないので、$\mu$ も $F$ 内では縮められません。
 
 一方 $V$ の内部も許せば、
 
@@ -297,7 +297,13 @@ $V=S^1\times D^2$、$F=\partial V$ とし、$\gamma(t)=(e^{6\pi it},e^{-4\pi it}
 
 第一成分の実直線への持上げは $3t$、第二成分の持上げは $-2t$ である。どちらも初期値0なので終始差は $3,-2$ となる。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)を両座標に用いると[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対は $(3,-2)$ である。
 
-第5節の計算のように、芯への射影は第一成分のみを残す。$V$ の群を整数群と同定すると像は $3$。$3\ne0$ なので核には入らない。
+第5節の計算のように、芯への射影は第一成分のみを残す。[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) で $V$ の群を整数群と同定すると
+
+$$
+j_*(3,-2)=3\ne0.
+$$
+
+従って核には入らない。
 <!-- solution-end -->
 
 ### 演習 M3T4-A4：境界が球面の場合
@@ -309,7 +315,7 @@ $V=S^1\times D^2$、$F=\partial V$ とし、$\gamma(t)=(e^{6\pi it},e^{-4\pi it}
 <!-- solution-start -->
 **詳細解答**
 
-[Hopf写像による球面の低次群の計算](../../HTOP/HTOP3/index.md#thm-htop3-low-groups)で $\pi_1(S^2)=1$ だから、微分同相が誘導する同型により $\pi_1(F)=1$。一元群からの準同型は単射である。[境界包含の非単射性と圧縮円板](#prop-m3t4-compression-kernel)を適用すると圧縮円板はない。
+[Hopf写像による球面の低次群の計算](../../HTOP/HTOP3/index.md#thm-htop3-low-groups)で $\pi_1(S^2)=1$ だから、[基本群の誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism) の合成則を微分同相とその逆写像に適用すると互いに逆の同型が得られるので $\pi_1(F)=1$。一元群からの準同型は単射である。[境界包含の非単射性と圧縮円板](#prop-m3t4-compression-kernel)を適用すると圧縮円板はない。
 
 仮に適切に埋め込まれた円板が存在しても、その境界ループは $F$ の自明な基本群の元なので、圧縮円板の非自明性条件を満たさない。
 <!-- solution-end -->
@@ -385,7 +391,13 @@ $$
 
 補集合は $S^2\times(S^1\setminus\{1\})$ で、円周から一点を除いた空間は開区間と同相である。球面と区間はともに弧状連結なので積も弧状連結である。[分離2球面・非分離2球面](../M3T3/index.md#def-m3t3-separating-sphere)の定義から非分離である。
 
-**（2）** $V=S^1\times D^2$ における $R((z,w),u)=(z,(1-u)w)$ は芯 $S^1\times\{0\}$ への強変形レトラクトである。芯上の基点を取ればこの変形を任意の基点付き球面写像に合成して、芯への射影が誘導する写像と芯の包含が誘導する写像が互いに逆であることを確認できる。よって
+**（2）** $V=S^1\times D^2$ における $R((z,w),u)=(z,(1-u)w)$ は芯 $S^1\times\{0\}$ への強変形レトラクトである。芯上の基点 $(1,0)$ を取り、射影 $r(z,w)=(z,0)$ と芯の包含 $i$ を考える。$r\circ i$ は芯の恒等写像である。任意の基点付き球面写像 $f$ について $R(f(v),u)$ は $f$ と $i\circ r\circ f$ を結ぶ基点固定ホモトピーになる。従って
+
+$$
+r_*i_*=\operatorname{id},\qquad i_*r_*[f]=[f].
+$$
+
+この二つの写像は互いに逆である。よって
 
 $$
 \pi_2(V)\cong\pi_2(S^1)=0.
