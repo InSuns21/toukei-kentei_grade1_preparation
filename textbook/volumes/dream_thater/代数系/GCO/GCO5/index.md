@@ -6,7 +6,11 @@
 
 ## 1. 有限係数の双対を作る
 
-体 $K$ の分離閉包を $K^s$、絶対 Galois 群を $G_K=\operatorname{Gal}(K^s/K)$ とする。$g\in G_K$ による係数への作用は $gm$ と書き、$gh$ は先に $h$、次に $g$ を作用させる合成とする。$H^i(K,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の $H^i(G_K,M)$ の略記である。
+体 $K$ の分離閉包を $K^s$、絶対 Galois 群を $G_K=\operatorname{Gal}(K^s/K)$ とする。
+
+$g\in G_K$ による係数への作用は $gm$ と書き、$gh$ は先に $h$、次に $g$ を作用させる合成とする。
+
+$H^i(K,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の $H^i(G_K,M)$ の略記である。
 
 $M$ は有限の [離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) とし、その位数 $n=|M|$ は $K$ で可逆と仮定する。ここで可逆とは標数が正ならその標数が $n$ を割らないことであり、剰余標数に関する条件ではない。
 
@@ -49,14 +53,28 @@ $$
 =((gh)\phi)(m).
 $$
 
-単位元について $1\phi=\phi$ だから、各 $g$ の作用は $g^{-1}$ を逆とする群自己同型である。$\mu_n$ は $X^n-1$ の根の集合で高々 $n$ 元だから、$M^D$ は有限集合 $M$ から有限集合 $\mu_n$ への写像全体の部分集合として有限である。[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) の条件を $M$ と $\mu_n$ に適用すると、各元の固定群の有限交叉は開なので、両方に自明に作用する開部分群が $M^D$ の全元を固定する。従って双対も有限離散連続加群である。
+単位元について $1\phi=\phi$ だから、各 $g$ の作用は $g^{-1}$ を逆とする群自己同型である。
+
+$\mu_n$ は $X^n-1$ の根の集合で高々 $n$ 元だから、$M^D$ は有限集合 $M$ から有限集合 $\mu_n$ への写像全体の部分集合として有限である。
+
+[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) の条件を $M$ と $\mu_n$ に適用すると、各元の固定群の有限交叉は開なので、両方に自明に作用する開部分群が $M^D$ の全元を固定する。従って双対も有限離散連続加群である。
 
 <!-- definition-example-start: def-gco5-cartier-dual -->
 **定義の確認**：自明作用の $M=\mathbb Z/n\mathbb Z$ では $\phi_z([j])=z^j$ と置く。$z^n=1$ なので代表変更に依存せず、指数の加法則から準同型である。逆に準同型は生成元 $[1]$ の像 $z$ で一意に定まり、$n[1]=0$ から $z^n=1$。また
 $$
 (g\phi_z)([j])=g(z^j)=(gz)^j.
 $$
-従って $(\mathbb Z/n\mathbb Z)^D\simeq\mu_n$ は作用も保存する同型である。例えば $K=\mathbb Q_3,n=4$ なら、[整数環と分岐指数の計算](../../ANF/ANF11/index.md#def-anf11-e-f) から $K(i)/K$ は非分岐二次拡大で、整数環は $\mathbb Z_3[i]$ である。[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) の剰余体上の3乗写像は $\bar i^3=-\bar i$ である。根 $i,-i$ の剰余は異なるので、その持ち上げは $i$ を $-i$ に移す。従って元の自明作用が双対の自明作用を意味するわけではない。
+従って $(\mathbb Z/n\mathbb Z)^D\simeq\mu_n$ は作用も保存する同型である。
+
+例えば $K=\mathbb Q_3,n=4$ なら、[整数環と分岐指数の計算](../../ANF/ANF11/index.md#def-anf11-e-f) から $K(i)/K$ は非分岐二次拡大で、整数環は $\mathbb Z_3[i]$ である。
+
+[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) の剰余体上の3乗写像は
+
+$$
+\bar i^3=\bar i\cdot\bar i^2=-\bar i
+$$
+
+を満たす。根 $i,-i$ の剰余は異なるので、その持ち上げは $i$ を $-i$ に移す。従って元の自明作用が双対の自明作用を意味するわけではない。
 <!-- definition-example-end -->
 
 評価写像 $e(m,\phi)=\phi(m)$ は各変数で準同型であり、
@@ -69,7 +87,19 @@ $$
 
 ## 2. 余鎖を掛け合わせる
 
-$G$ を射有限群とし、$A,B,T$ を [離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) と同じ条件を満たす離散連続 $G$ 加群とする。[非斉次連続コチェインと微分](../GCO1/index.md#def-gco1-cochains) に従い $p\ge0$ に対して $C^p(G,A)$ は $G^p$ から $A$ への連続写像の群、$d:C^p\to C^{p+1}$ は余鎖微分（解析学の微分ではない）を表す。各変数で加法的で、$P(ga,gb)=gP(a,b)$（同変性）を満たす写像 $P:A\times B\to T$ を考える。Cartier 双対の評価では $A=M,B=M^D,T=(K^s)^\times$ であり、$B,T$ の加法はそれぞれの乗法に、負号は逆元に、零は乗法単位元1に読み替える。余サイクルの類の群演算は引き続き加法で書く。
+$G$ を射有限群とし、$A,B,T$ を [離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) と同じ条件を満たす離散連続 $G$ 加群とする。
+
+[非斉次連続コチェインと微分](../GCO1/index.md#def-gco1-cochains) に従い $p\ge0$ に対して $C^p(G,A)$ は $G^p$ から $A$ への連続写像の群、$d:C^p\to C^{p+1}$ は余鎖微分（解析学の微分ではない）を表す。
+
+各変数で加法的で、$P(ga,gb)=gP(a,b)$（同変性）を満たす写像 $P:A\times B\to T$ を考える。
+
+Cartier 双対の評価では
+
+$$
+A=M,\quad B=M^D,\quad T=(K^s)^\times
+$$
+
+であり、$B,T$ の加法はそれぞれの乗法に、負号は逆元に、零は乗法単位元1に読み替える。余サイクルの類の群演算は引き続き加法で書く。
 
 二つの余鎖を連結する際、後半の余鎖は前半の群元で運ばなければならない。この作用を含めた積を作る。
 
@@ -133,7 +163,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-同次表示の余鎖微分を $\delta$ と書く。これは各引数を一つずつ削除する交代和であり、$d$ と $\delta$ は同じ微分の異なる表示である。[GCO1の同次・非斉次表示の同型](../GCO1/index.md#thm-gco1-homogeneous-isomorphism) で $f,h$ に対応する同次余鎖を $F,H$ とする。$x_i=x_0g_1\cdots g_i$ と書けば、同次積は
+同次表示の余鎖微分を $\delta$ と書く。これは各引数を一つずつ削除する交代和であり、$d$ と $\delta$ は同じ微分の異なる表示である。
+
+[GCO1の同次・非斉次表示の同型](../GCO1/index.md#thm-gco1-homogeneous-isomorphism) で $f,h$ に対応する同次余鎖を $F,H$ とする。$x_i=x_0g_1\cdots g_i$ と書けば、同次積は
 $$
 (F\smile H)(x_0,\ldots,x_{p+q})
 =P(F(x_0,\ldots,x_p),H(x_p,\ldots,x_{p+q}))
@@ -232,7 +264,9 @@ $$
 
 例えば $M=\mathbb Z/n\mathbb Z$ の自明作用を取ると、[有限Galois加群のCartier双対](#def-gco5-cartier-dual) の例で双対は $\mu_n$ であることを確かめた。
 
-[連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の次数0は固定部分群だから $H^0(K,M)=\mathbb Z/n\mathbb Z$ である。[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により $H^2(K,\mu_n)\simeq\mathbb Z/n\mathbb Z$ となる。指標の生成元での値は $j/n+\mathbb Z$（$0\le j<n$）である。
+[連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の次数0は固定部分群だから $H^0(K,M)=\mathbb Z/n\mathbb Z$ である。[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により $H^2(K,\mu_n)\simeq\mathbb Z/n\mathbb Z$ となる。
+
+指標の生成元での値は $j/n+\mathbb Z$（$0\le j<n$）である。
 
 さらに [局所Tate双対性](#thm-gco5-local-duality) の $i=1$ では [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) と合わせて、$H^1(K,\mathbb Z/n\mathbb Z)$ が $K^\times/(K^\times)^n$ の指標群と同型になる。
 
@@ -244,7 +278,17 @@ $K$ の非分岐 $n$ 次拡大 $E$ の Galois 群は算術的 Frobenius $F$ が�
 
 $G_K$ からこの有限商を経由して $F$ を $1\bmod n$ へ送る連続準同型 $\chi$ を取る。このように非分岐拡大の Galois 群を経由する指標を非分岐指標という。
 
-[非斉次連続コチェインと微分](../GCO1/index.md#def-gco1-cochains) によれば一次余サイクル条件は $\chi(gk)=\chi(g)+g\chi(k)$、零次余鎖 $m$ の微分は $(dm)(g)=gm-m$ である。自明作用では前者は準同型条件、後者は零になる。従って $\chi$ は $H^1(K,\mathbb Z/n\mathbb Z)$ の類を定める。[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) による $a\in K^\times$ の像を $\kappa(a)$ と書く。$v_K:K^\times\to\mathbb Z$ は正規化付値、一様化元 $\pi$ は $v_K(\pi)=1$、単元 $u$ は $v_K(u)=0$ を満たす。
+[非斉次連続コチェインと微分](../GCO1/index.md#def-gco1-cochains) によれば一次余サイクル条件と零次余鎖 $m$ の微分は、それぞれ
+
+$$
+\chi(gk)=\chi(g)+g\chi(k),\qquad (dm)(g)=gm-m
+$$
+
+である。自明作用では前者は準同型条件、後者は零になる。従って $\chi$ は $H^1(K,\mathbb Z/n\mathbb Z)$ の類を定める。
+
+[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) による $a\in K^\times$ の像を $\kappa(a)$ と書く。
+
+$v_K:K^\times\to\mathbb Z$ は正規化付値、一様化元 $\pi$ は $v_K(\pi)=1$、単元 $u$ は $v_K(u)=0$ を満たす。
 
 <a id="thm-gco5-unramified-pairing"></a>
 
@@ -305,7 +349,17 @@ $$
 
 [非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) において、一様化元 $\pi$ は $v_K(\pi)=1$ なので値は $1/n+\mathbb Z$、単元 $u$ は $v_K(u)=0$ なので値は零である。
 
-従って $\chi$ が生成する巡回部分群と $\pi$ の Kummer 類が生成する巡回部分群の間の制限されたペアリングは完全である。実際、前者の位数は準同型の像が全体であることから $n$。後者は [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) から $n\kappa(\pi)=0$ であり、$j\kappa(\pi)=0$ なら $\pi^j$ が $n$ 乗元なので $n\mid j$。よって位数は $n$ である。
+従って $\chi$ が生成する巡回部分群と $\pi$ の Kummer 類が生成する巡回部分群の間の制限されたペアリングは完全である。実際、前者の位数は準同型の像が全体であることから $n$。
+
+後者は [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) から $n\kappa(\pi)=0$ である。もし $j\kappa(\pi)=0$ なら $\pi^j=c^n$ となる元 $c\in K^\times$ が存在する。
+
+付値を取ると
+
+$$
+j=v_K(\pi^j)=nv_K(c)
+$$
+
+なので $n\mid j$。よって位数は $n$ である。
 
 任意の整数 $i,j$ について値は $ij/n+\mathbb Z$ となる。相手の生成元での値は $i/n+\mathbb Z$ または $j/n+\mathbb Z$ であり、これらは各指標群の全 $n$ 個の元を重複なく与える。従って両側の指標への写像は同型である。
 
@@ -413,7 +467,9 @@ $K/\mathbb Q_p$ を有限拡大、$M=\mathbb Z/5\mathbb Z$ を自明作用とす
 <!-- solution-start -->
 **詳細解答。** [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の次数0は固定元全体なので $H^0(K,M)=M$。$K$ は標数0で $|M|=5$ は可逆。
 
-[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により、第二群は第一群の指標群と同型である。生成元の像は $5r=0$ を満たす $j/5+\mathbb Z$（$j=0,\ldots,4$）に限られ、それぞれ一意な指標を定める。両群とも位数5。
+[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により、第二群は第一群の指標群と同型である。
+
+生成元の像は $5r=0$ を満たす $j/5+\mathbb Z$（$j=0,\ldots,4$）に限られ、それぞれ一意な指標を定める。両群とも位数5。
 <!-- solution-end -->
 
 ### GCO5-A03 付値と局所ペアリング
@@ -510,7 +566,9 @@ $K=\mathbb F_p((t))$、自明作用の $M=\mathbb Z/p\mathbb Z$ に対し、同�
 
 - Level: B
 
-$K/\mathbb Q_p$ を有限拡大、$n=6$ とする。非分岐6次拡大の算術的 Frobenius を1へ送る指標 $\chi$ と一様化元 $\pi$ の Kummer 類 $\kappa(\pi)$ が生成する二つの巡回部分群の間のペアリングを考える。第一群の部分群 $L=\langle2\chi\rangle$ の第二群内での直交補を求めよ。
+$K/\mathbb Q_p$ を有限拡大、$n=6$ とする。非分岐6次拡大の算術的 Frobenius を1へ送る指標 $\chi$ と一様化元 $\pi$ の Kummer 類 $\kappa(\pi)$ が生成する二つの巡回部分群の間のペアリングを考える。
+
+第一群の部分群 $L=\langle2\chi\rangle$ の第二群内での直交補を求めよ。
 
 <!-- solution-start -->
 **詳細解答。** [非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) から
@@ -541,7 +599,15 @@ $K/\mathbb Q_p$ を有限拡大、$n\ge2$、$A=H^1(K,\mathbb Z/n\mathbb Z)$、$B
 $$
 \kappa(a)=j\kappa(\pi)+\kappa(u).
 $$
-付値を法 $n$ で取る写像を $\bar v:B\to\mathbb Z/n\mathbb Z$ と書く。Kummer 同型により $\bar v(\kappa(a))=[v_K(a)]$ と定められる。代表を $ac^n$ に替えると付値は $v_K(a)+nv_K(c)$ となるので、法 $n$ の値は変わらない。付値の加法性から準同型となり、$\bar v(\kappa(\pi))=[1]$ なので全射である。
+付値を法 $n$ で取る写像を $\bar v:B\to\mathbb Z/n\mathbb Z$ と書く。Kummer 同型により $\bar v(\kappa(a))=[v_K(a)]$ と定められる。代表を $ac^n$ に替えると
+
+$$
+v_K(ac^n)=v_K(a)+nv_K(c)
+$$
+
+となるので、法 $n$ の値は変わらない。
+
+付値の加法性から準同型となり、$\bar v(\kappa(\pi))=[1]$ なので全射である。
 
 核では $j=0$ で単元の類になり、単元の類は付値0なので逆の包含も成立する。従って核は $U$（特に $U$ は部分群）、商 $B/U$ は $\mathbb Z/n\mathbb Z$ と同型で位数 $n$。
 
