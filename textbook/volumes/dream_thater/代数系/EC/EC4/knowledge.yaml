@@ -9,7 +9,7 @@ prerequisites:
 forward_references: []
 concepts:
   - id: elliptic-curve.rational-function
-    name: 有理関数
+    name: 楕円曲線の有理関数
     kind: definition
     aliases: []
     introduction: formal

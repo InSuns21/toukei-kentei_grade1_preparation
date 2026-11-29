@@ -10,7 +10,7 @@ prerequisites:
 forward_references: []
 concepts:
   - id: intersection-theory.rational-function
-    name: 有理関数
+    name: 整スキームの有理関数
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（整スキームの関数体と有理関数）"]
