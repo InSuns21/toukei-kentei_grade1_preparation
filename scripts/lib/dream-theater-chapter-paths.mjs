@@ -1,5 +1,14 @@
 import path from 'node:path';
 
+// Course identifiers may contain internal digits (e.g. M3T1 -> M3T).
+// Legacy suffixes such as CAT1-01, GEO3A and U3-01 retain their leading
+// letter course, and F0- remains its explicit historical exception.
+export function courseForChapterId(id) {
+  if (id.startsWith('F0-')) return 'F0';
+  const internalDigitCourse = /^([A-Z]+(?:[0-9]+[A-Z]+)+)[0-9]+$/.exec(id);
+  return internalDigitCourse?.[1] ?? (/^[A-Z]+/.exec(id)?.[0] ?? '');
+}
+
 /**
  * Resolve the canonical location of a DREAM THEATER chapter by ID, using the
  * in-memory catalog derived from the public contents page. Do not derive
@@ -16,7 +25,7 @@ export function chapterPathsFromIndex(index) {
     for (const href of section.paths) {
       const dir=path.posix.dirname(href);
       const id=path.posix.basename(dir);
-      const course=id.startsWith('F0-')?'F0':(/^[A-Z]+/.exec(id)?.[0]??'');
+      const course=courseForChapterId(id);
       const expected='textbook/volumes/dream_thater/'+cat+'/'+course+'/'+id+'/index.md';
       if (href !== expected || !/^[A-Za-z][A-Za-z0-9_-]*$/.test(id)) {
         throw Error('Invalid canonical chapter path: '+href);
