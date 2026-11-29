@@ -1,6 +1,6 @@
 # GCO8 Cassels–Tate pairingとBSD・RHPへの接続
 
-前講では有限係数のSelmer群を比較した。有限係数の群からは大域の点の情報と、すべての完備化で消える障害の情報が同時に得られる。しかし、各段の有限性だけでは障害全体の有限性は分からない。本講では障害同士を測るペアリングを導入し、有限性を仮定したときに生じる強い制約を証明する。
+前講では [Selmer構造の比較完全列](../GCO7/index.md#thm-gco7-comparison) によって有限係数のSelmer群を比較した。有限係数の群からは大域の点の情報と、すべての完備化で消える障害の情報が同時に得られる。しかし、各段の有限性だけでは障害全体の有限性は分からない。本講では障害同士を測るペアリングを導入し、有限性を仮定したときに生じる強い制約を証明する。
 
 直接前提：[GCO7](../GCO7/index.md)、[IWA18](../../IWA/IWA18/index.md)、[EC9](../../EC/EC9/index.md)。GCO7を通じてGCO1–6、IWA18を通じてEC4・EC6の結果を使う。
 
@@ -17,7 +17,7 @@ $$
 
 を与える。左端は有理点の割り算の情報、右端は局所で消える大域障害である。有限係数Selmer群の有限性はIWA18で引用した数体の算術の結果であり、右端はその商なので有限になる。
 
-[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $E(F)\simeq\mathbb Z^r\oplus T$ と書ける。$T$ は有限位数点の群であり、自由部分の生成元数 $r$ を階数とする。$n$ 倍写像は両成分に別々に作用するので
+数体版のMordell–Weil定理（Silverman, The Arithmetic of Elliptic Curves, 第2版, Chapter VIII, Theorem 6.7）を外部入力として用いる。有理数体の場合は [Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) で学んだ。一般数体でも $E(F)\simeq\mathbb Z^r\oplus T$ と書ける。$T$ は有限位数点の群であり、自由部分の生成元数 $r$ を階数とする。$n$ 倍写像は両成分に別々に作用するので
 
 $$
 E(F)/nE(F)\simeq(\mathbb Z/n\mathbb Z)^r\oplus T/nT.
@@ -33,7 +33,7 @@ $$
 
 ## 2. 根基と可除部分
 
-有限段をいくら調べても、どの元がさらに割り算できるかを別に考える必要がある。可除性は「ある一回の倍数写像で持ち上がる」ことより強い性質である。
+有限段をいくら調べても、どの元がさらに割り算できるかを別に考える必要がある。可除性は「ある一回の倍数写像で持ち上がる」ことより強い性質である。[整数加群の可除性と入射性](../../../基礎論系/CATB/CATB7-05/index.md#prop-catb7-05-divisible-injective) で学んだ可除性を、ここでは部分群に適用する。
 
 <a id="def-gco8-divisible"></a>
 
@@ -84,7 +84,7 @@ $$
 
 $D$ はねじれ群である。実際、一次余サイクルは連続で値域が離散なので、零の逆像である開部分群上で消える。その部分群の有限指数倍で元の類が零になることは [余制限と制限の合成](../GCO1/index.md#thm-gco1-transfer-composition) から従う。
 
-二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。ここではKummer完全列の同じ証明を一般の $m$ に適用する。標数0なので $m$ 倍写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。$a_v,b_v$ は局所への制限を表す。
+二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。Kummer完全列は標数0で任意の正整数 $m$ に対して成立する。標数0なので $m$ 倍写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。$a_v,b_v$ は局所への制限を表す。
 
 以下は Poonen–Stoll, [The Cassels–Tate pairing on polarized abelian varieties](https://math.mit.edu/~poonen/papers/sha.pdf), Annals of Mathematics 150 (1999), §12.2, pp.1143–1144 のWeilペアリングによる構成を楕円曲線に適用したもの。Weilペアリング $e_m:E[m]\times E[m]\to\mu_m$ はGalois作用と両立する完全な交代的双加法写像（値域では乗法）であるという事実をここでは引用する。$\smile$ はこれを係数の写像として用いた [Galois余鎖のカップ積](../GCO5/index.md#def-gco5-cup) を表し、乗法群 $\bar F^\times$ の演算も計算中は加法表記にする。
 
@@ -97,7 +97,7 @@ $$
 c_v=(s_v-r_v)\smile b_v-\epsilon_v.
 $$
 
-微分則で $dc_v=ds_v\smile b_v-d\epsilon_v=0$ となる。従って $c_v$ は局所Brauer類を与える（[Brauer群と二次Galoisコホモロジーの同定](../GCO4/index.md#thm-gco4-brauer-cohomology)）。[局所不変写像](../GCO4/index.md#thm-gco4-local-invariant) で数値にし、全素点で足す：
+微分則で $dc_v=ds_v\smile b_v-d\epsilon_v=0$ となる。従って $c_v$ は局所Brauer類を与える（[Brauer群と二次Galoisコホモロジーの同定](../GCO4/index.md#thm-gco4-brauer-cohomology)）。有限素点では [局所不変写像](../GCO4/index.md#thm-gco4-local-invariant)、無限素点では [無限素点修正局所項](../GCO6/index.md#def-gco6-modified) で用いた不変写像で数値にし、全素点で足す：
 
 $$
 \langle x,y\rangle_{\rm CT}
@@ -123,7 +123,7 @@ $$
 
 この性質は有限Galois加群の局所双対が完全であるという主張だけからは従わない。Kummer像と双対の互換性が必要である。
 
-また、$d\epsilon'=d\epsilon$ なら $\epsilon'-\epsilon$ は大域二次余サイクルであり、対応する大域Brauer類の局所不変量の総和は零になる（[大域局所化像の相互直交性](../GCO6/index.md#thm-gco6-image) の背景であるBrauer相互律）。各局所値は変わり得るが総和は変わらない。$s$ の変更は $s'=s+t$（$t$ は $E[m]$ 値）と書け、$\epsilon'=\epsilon+t\smile b$ と合わせれば $c'_v=c_v$ である。ここでは $a,b$ の持ち上げの変更や $m$ の変更を含む一般の構成全体は証明せず、上記文献 §12.2 に委ねる。
+また、$d\epsilon'=d\epsilon$ なら $\epsilon'-\epsilon$ は大域二次余サイクルであり、対応する大域Brauer類の局所不変量の総和は零になる（Brauer–Hasse–Noetherの相互律、Milne, Arithmetic Duality Theorems, 第2版, I §4）。各局所値は変わり得るが総和は変わらない。$s$ の変更は $s'=s+t$（$t$ は $E[m]$ 値）と書け、$\epsilon'=\epsilon+t\smile b$ と合わせれば $c'_v=c_v$ である。ここでは $a,b$ の持ち上げの変更や $m$ の変更を含む一般の構成全体は証明せず、上記文献 §12.2 に委ねる。
 
 ### 3.3 何が非退化性を保証するのか
 
@@ -141,7 +141,7 @@ $$
 > を与え、その左右根基はいずれも最大可除部分群 $D_{\rm div}$ に一致する。従って $D/D_{\rm div}$ 上に非退化交代ペアリングが誘導される。
 <!-- formal-statement-end -->
 
-出典：Milne, [Arithmetic Duality Theorems](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf), 第2版 (2006), Chapter I §6, Theorem 6.26(a)（各素数成分の根基）、Poonen–Stoll (1999), §1 および §5, Theorem 5, Corollary 7（交代性の条件）。深い根基の等式と交代性を外部定理として用いる。商への降下は、代表を $x+u,y+w$（$u,w$ は根基）に変えたとき増える三項 $b(u,y),b(x,w),b(u,w)$ がすべて零であることから確認できる。商で全ての相手に対して値が零なら元は根基に属するので商では零となる。
+出典：Milne, [Arithmetic Duality Theorems](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf), 第2版 (2006), Chapter I §6, Theorem 6.26(a)（各素数成分の根基）、Poonen–Stoll (1999), §1 および §5, Theorem 5, Corollary 7（交代性の条件）。深い根基の等式と交代性を外部定理として用いる。ねじれ可換群は素数べきで消える成分の直和であり、互いに異なる素数成分の間の値は互いに素な整数倍でともに消えるため零である。従って各素数成分の根基の等式から全体の等式が従う。商への降下は、代表を $x+u,y+w$（$u,w$ は根基）に変えたとき増える三項 $b(u,y),b(x,w),b(u,w)$ がすべて零であることから確認できる。商で全ての相手に対して値が零なら元は根基に属するので商では零となる。
 
 一般のアーベル多様体 $A$（射影的な代数群の高次元版）では相手は双対アーベル多様体 $A^\vee$ である。主偏極とはこの双対への同型を与える偏極（豊富な因子から幾何学的に得られる写像）である。主偏極だけでは誘導された自己ペアリングの交代性は保証されない。偏極が $F$ 上の因子から来ることは十分条件で、楕円曲線では有理原点の因子がそれを与える。一般の主偏極の場合には反対称性はあっても2で消える自己との値が残り得る（同文献 §5–6）。本講の平方数の結論を一般の主偏極へ無条件に拡張しない。
 
@@ -162,7 +162,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$B=0$ なら位数1で空の直和とする。そうでない場合、有限可換群の巡回群分解により、全ての元の位数の公倍数である群の指数 $n$ を位数に持つ元 $x$ が取れる（各素数の最大のべき位数の元を足せば、その位数はそれらの互いに素な位数の積となる）。
+$B=0$ なら位数1で空の直和とする。そうでない場合、[有限生成Abel群の構造定理](../../MOD/MOD2/index.md#thm-mod2-fg-abelian) による有限可換群の巡回群分解から、全ての元の位数の公倍数である群の指数 $n$ を位数に持つ元 $x$ が取れる（各素数の最大のべき位数の元を足せば、その位数はそれらの互いに素な位数の積となる）。
 
 完全性で $x\mapsto b(x,-)$ は同型なので、指標 $b(x,-)$ も位数 $n$ を持つ。値域の像は $(1/n)\mathbb Z/\mathbb Z$ の部分群であり、この指標の位数が $n$ であることから像の位数も $n$。従って $b(x,y)=1/n+\mathbb Z$ となる $y$ が存在する。$y$ の位数は $n$ の約数である一方、$b(x,y)$ の位数 $n$ の倍数でもあるのでちょうど $n$ となる。
 
