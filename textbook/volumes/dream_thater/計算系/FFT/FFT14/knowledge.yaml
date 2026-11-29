@@ -1,0 +1,36 @@
+chapter: FFT14
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT2, FFT5, HDP1]
+forward_references: []
+concepts:
+  - id: finite-fourier.common-spectral-query
+    name: 共通スペクトル座標を持つクエリ系
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.primitive-root]
+  - id: finite-fourier.query-product-spectrum
+    name: クエリ積のスペクトル表示
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.common-spectral-query]
+  - id: finite-fourier.shift-count
+    name: シフト付き整数カウント
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.shift-count-multiplier
+    name: 整数カウントによる積の倍率
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.shift-count, finite-fourier.query-product-spectrum]
+  - id: finite-fourier.uniform-shift-digits
+    name: 均等シフトによる独立一様な桁
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.shift-count]
+  - id: finite-fourier.shift-count-window
+    name: シフトカウントの集中区間
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.uniform-shift-digits, high-dimensional-probability.hoeffding-two-sided]
