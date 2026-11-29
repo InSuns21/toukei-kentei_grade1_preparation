@@ -1,0 +1,29 @@
+id: M3T3
+title: "連結和・分離2球面・prime／irreducibleの違い"
+volume: foundations
+status: supplementary
+prerequisites: [M3T2, ATOP9, ATOP39]
+official_scope: []
+learning_objectives:
+  - 境界向きを反転して連結和を構成できる
+  - 分離2球面と非分離2球面の切断結果を区別できる
+  - van Kampen定理により球体除去と連結和の基本群を計算できる
+  - 素多様体と既約多様体を区別し既約なら素を証明できる
+  - 被覆とAlexanderの定理を用いてS2×S1の素性を証明できる
+definitions:
+  - { id: M3T3-DEF-01, name: "連結和" }
+  - { id: M3T3-DEF-02, name: "分離2球面・非分離2球面" }
+  - { id: M3T3-DEF-03, name: "素多様体" }
+  - { id: M3T3-DEF-04, name: "既約多様体" }
+theorems:
+  - { id: M3T3-THM-01, name: "球体除去による基本群の不変性" }
+  - { id: M3T3-THM-02, name: "連結和の基本群" }
+  - { id: M3T3-PROP-03, name: "既約なら素" }
+  - { id: M3T3-THM-04, name: "Alexander の球面定理" }
+  - { id: M3T3-PROP-05, name: "S2×S1 は素だが既約でない" }
+canonical_examples: [S3, S2×S1, S2×S1の二重連結和]
+problem_patterns: [M3T3-A1, M3T3-A2, M3T3-A3, M3T3-A4, M3T3-B1, M3T3-B2, M3T3-B3, M3T3-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

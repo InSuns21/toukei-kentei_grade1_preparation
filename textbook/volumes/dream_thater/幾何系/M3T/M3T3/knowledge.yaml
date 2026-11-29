@@ -1,0 +1,59 @@
+chapter: M3T3
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T2, ATOP9, ATOP39]
+forward_references: []
+concepts:
+  - id: m3t.connected-sum
+    name: "連結和"
+    kind: definition
+    introduction: formal
+    requires: [m3t.closed-three-manifold, geometry.boundary-orientation]
+  - id: m3t.separating-sphere
+    name: "分離2球面"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["分離2球面・非分離2球面"]
+    requires: [m3t.closed-three-manifold]
+  - id: m3t.nonseparating-sphere
+    name: "非分離2球面"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["分離2球面・非分離2球面"]
+    requires: [m3t.closed-three-manifold]
+  - id: m3t.puncture-group
+    name: "球体除去による基本群の不変性"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.closed-three-manifold, atop.van-kampen, atop.deformation-fundamental-group]
+  - id: m3t.connected-sum-group
+    name: "連結和の基本群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.connected-sum, m3t.puncture-group, atop.van-kampen, atop.free-product-universal-property]
+  - id: m3t.prime
+    name: "素多様体"
+    kind: definition
+    introduction: formal
+    requires: [m3t.connected-sum]
+  - id: m3t.irreducible
+    name: "既約多様体"
+    kind: definition
+    introduction: formal
+    requires: [m3t.closed-three-manifold]
+  - id: m3t.irreducible-prime
+    name: "既約なら素"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.prime, m3t.irreducible, m3t.separating-sphere]
+  - id: m3t.alexander-sphere
+    name: "Alexander の球面定理"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.closed-three-manifold]
+  - id: m3t.product-prime
+    name: "S2×S1 の素性と非既約性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["は素だが既約でない"]
+    requires: [m3t.prime, m3t.irreducible, m3t.nonseparating-sphere, m3t.connected-sum-group, m3t.alexander-sphere, atop.closed-lift-criterion, atop.jordan-brouwer-separation, atop.free-group-normal-form, m3t.heegaard-presentation]
