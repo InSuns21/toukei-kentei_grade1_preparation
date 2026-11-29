@@ -12,7 +12,7 @@ Weil因子は余次元1の整閉部分スキームの有限整数和です（[We
 
 <!-- formal-statement-start -->
 > **命題（余次元1のChow群の因子表示）**
-> $X$ を上記の整多様体とする。$Z^1(X)$ をWeil因子の群とし、$\operatorname{div}_X(f)$ を長さによる関数の因子とする。このとき
+> $X$ を体 $k$ 上の有限型整多様体、$n=\dim X\ge1$、$K=k(X)$ とする。$Z^1(X)$ をWeil因子の群とし、$\operatorname{div}_X(f)$ を長さによる関数の因子とする。このとき
 $$
 CH^1(X)=Z^1(X)/\operatorname{div}_X(K^\times).
 $$
@@ -25,7 +25,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[アフィン整域の次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により有限型整多様体の真の整閉部分スキームは次元が下がります（アフィン開集合に制限すると非零素イデアルを商に取るので素イデアル鎖の長さが少なくとも1減ります）。従って $n$ 次元の整閉部分スキームは $X$ のみです。[有理同値の定義](../CYC1/index.md#def-cyc1-rational-equivalence)の $R_{n-1}(X)$ は $\operatorname{div}_X(f)$ 全体で生成されます。[因子の有限性と加法性](../CYC1/index.md#prop-cyc1-divisor-finite)により
+[アフィン整域の次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により有限型整多様体の真の整閉部分スキームは次元が下がります（部分スキームと交わるアフィン開集合に制限すると非零素イデアルで商を取ります。商の任意の素イデアル鎖の前に元の整域の零イデアルを付け加えられるので、次元が少なくとも1減ります）。従って $n$ 次元の整閉部分スキームは $X$ のみです。[有理同値の定義](../CYC1/index.md#def-cyc1-rational-equivalence)の $R_{n-1}(X)$ は $\operatorname{div}_X(f)$ 全体で生成されます。[因子の有限性と加法性](../CYC1/index.md#prop-cyc1-divisor-finite)により
 $$
 \operatorname{div}_X(fg^{-1})=\operatorname{div}_X(f)-\operatorname{div}_X(g).
 $$
@@ -77,12 +77,23 @@ $$
 
 整域で、どの非零非単元も素元の積に単元倍を除いて一意に分解できる環を一意分解整域（UFD）といいます。局所環でこの性質があれば、余次元1の部分空間を素元で表現できます。
 
-ここでは二つの可換環論・代数幾何学の結果を証明入力として引用します。Noether局所環 $(A,\mathfrak m)$ が正則局所環であるとは、剰余体上の $\mathfrak m/\mathfrak m^2$ の次元がKrull次元 $\dim A$ と一致することです。
+ここでは二つの可換環論・代数幾何学の結果を証明入力として引用します。[正則局所環と埋め込み次元](../../AG/AG2-11/index.md#def-ag2-11-regular-local)の定義では、Noether局所環 $(A,\mathfrak m)$ が正則局所環であるとは、剰余体上の $\mathfrak m/\mathfrak m^2$ の次元がKrull次元 $\dim A$ と一致することです。
 
 - 体上で滑らかなスキーム（[滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)）の各局所環は正則局所環である（[Stacks Project, Lemma 33.25.3, Tag 056S](https://stacks.math.columbia.edu/tag/056S)）。
 - 正則局所環はUFDである（[Stacks Project, Lemma 15.123.2, Tag 0AG0](https://stacks.math.columbia.edu/tag/0AG0)）。一般次元でのこの深い環論的結果は引用し、以下の因子とChow群の同型自体を証明する。
 
-すべての局所環がUFDとなる整多様体を局所階乗的といいます。例えばアフィン平面の各局所環は多項式環の局所化なのでUFDです。局所化では分母に許した素元が単元になるだけで、残る素元について一意分解が保たれます。
+全体の座標環がUFDでなくても、各点の局所環だけで素元を選べれば因子を局所的に扱えます。
+
+<a id="def-cyc2-locally-factorial"></a>
+
+<!-- formal-statement-start -->
+> **定義（局所階乗的整多様体）**
+> 整多様体 $X$ の任意の点 $x$ における局所環 $\mathcal O_{X,x}$ が一意分解整域であるとき、$X$ を局所階乗的という。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-cyc2-locally-factorial -->
+**定義の確認**。アフィン平面の任意の点は素イデアル $\mathfrak p\subset k[x,y]$ に対応し、局所環は $k[x,y]_{\mathfrak p}$ です。多項式環はUFDであり、局所化では分母に許した素元が単元になるだけで、残る素元について一意分解が保たれます。従って全点（閉点だけでなく生成点も含む）の局所環がUFDであり、アフィン平面は局所階乗的です。
+<!-- definition-example-end -->
 
 <a id="lem-cyc2-local-ufd"></a>
 
@@ -146,7 +157,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（滑らかな整多様体の余次元1Chow群とPicard群）**
-> $X$ を体 $k=\mathbb C$ 上の滑らかな有限型整多様体とする。線束の有理切断の因子の類を取る写像は同型
+> $X$ を体 $k=\mathbb C$ 上の滑らかな有限型整多様体で $\dim X\ge1$ とする。線束の有理切断の因子の類を取る写像は同型
 $$
 \operatorname{Pic}(X)\simeq CH^1(X)
 $$
@@ -184,13 +195,13 @@ $3[P_\infty]$ は $S\ne0$ 上で局所方程式 $1$、$T\ne0$ 上で $z^3$ で�
 
 ## 5. 特異曲面で失敗する理由
 
-[AG2-07の二次円錐の例](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)では、被約な曲線のイデアルが原点で一元生成できない障害を見ました。ここではさらに、極を許す局所方程式を使っても、係数1のWeil因子に対応するCartier因子が存在しないことを示します。
+[AG2-07](../../AG/AG2-07/index.md)の二次円錐の例では、被約な曲線のイデアルが原点で一元生成できない障害を見ました。ここではさらに、極を許す局所方程式を使っても、係数1のWeil因子に対応するCartier因子が存在しないことを示します。
 
 $R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v)$ とします。$R$ を $k[s,t]$ の部分環 $k[s^2,st,t^2]$ と同一視します。実際、$u=s^2,v=st,w=t^2$ と代入すると関係式が成立します。$v^2=uw$ で整理した単項式 $u^a w^b$ と $u^a v w^b$ は互いに異なる単項式 $s^{2a}t^{2b}$ と $s^{2a+1}t^{2b+1}$ に写るため、他の関係式はなく単射です。従って $R$ は整域です。
 
 整域が正規であるとは、その分数体の中で元の環係数のモニック多項式を満たす元が全て元の環に属することです。この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。$q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じモニック方程式を $k[s,t]$ 上で満たします。多項式環はUFDなので正規です（既約な分母の素元があればモニック方程式の最高次項を分母で払ったときその素元が分子を割ってしまう矛盾が生じます）。従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
 
-原点では $\mathfrak m/\mathfrak m^2$ に $u,v,w$ の独立な3つの像があり、環の次元は2です。実際、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により2です。原点の局所環は正則でなく、従って滑らかではありません。
+原点では極大イデアル $\mathfrak m=(u,v,w)$ に対し、$\mathfrak m/\mathfrak m^2$ に $u,v,w$ の独立な3つの像があり、局所環の次元は2です。実際、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により $\dim R=2$ です。素イデアル鎖 $(0)\subsetneq(u,v)\subsetneq\mathfrak m$ が原点の局所環にも残るので、その次元も2です。原点の局所環は正則でなく、従って滑らかではありません。
 
 <a id="prop-cyc2-cone-obstruction"></a>
 

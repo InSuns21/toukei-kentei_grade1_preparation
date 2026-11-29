@@ -18,6 +18,12 @@ concepts:
     introduction: formal
     introduction_aliases: ["命題（Cartier因子の余次元1サイクル）"]
     requires: [algebraic-geometry.cartier-divisor, intersection-theory.length-order, intersection-theory.divisor-finite]
+  - id: intersection-theory.locally-factorial
+    name: 局所階乗的整多様体
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局所階乗的整多様体）"]
+    requires: [algebraic-geometry.scheme]
   - id: intersection-theory.local-ufd-order
     name: 局所UFDでの因子と素元の指数
     kind: lemma
@@ -29,13 +35,13 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（局所階乗的整多様体のCartier因子とWeil因子）"]
-    requires: [intersection-theory.local-ufd-order, intersection-theory.cartier-cycle]
+    requires: [intersection-theory.local-ufd-order, intersection-theory.cartier-cycle, intersection-theory.locally-factorial]
   - id: intersection-theory.chow-pic
     name: 滑らかな整多様体の余次元1Chow群とPicard群
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（滑らかな整多様体の余次元1Chow群とPicard群）"]
-    requires: [intersection-theory.locally-factorial-cartier-weil, intersection-theory.codim-one-chow-divisor, algebraic-geometry.cartier-picard, algebraic-geometry.smooth-algebra]
+    requires: [intersection-theory.locally-factorial-cartier-weil, intersection-theory.codim-one-chow-divisor, algebraic-geometry.cartier-picard, algebraic-geometry.smooth-algebra, algebraic-geometry.regular-local-ring]
   - id: intersection-theory.cone-non-cartier
     name: 二次円錐の非CartierなWeil因子
     kind: proposition

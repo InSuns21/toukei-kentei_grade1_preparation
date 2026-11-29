@@ -12,7 +12,8 @@ learning_objectives:
   - 線束と因子類を対応させ射影直線の具体例を計算できる
   - 二次円錐で非Cartierな因子とChow類の障害を説明できる
 official_scope: []
-definitions: []
+definitions:
+  - { id: CYC2-DEF-01, name: 局所階乗的整多様体 }
 theorems:
   - { id: CYC2-PROP-01, name: 余次元1のChow群の因子表示 }
   - { id: CYC2-PROP-02, name: Cartier因子の余次元1サイクル }
