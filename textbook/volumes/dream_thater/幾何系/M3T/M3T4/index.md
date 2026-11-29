@@ -196,7 +196,7 @@ $$
 
 ## 5. 切断できる例とできない例
 
-充実トーラスの境界では二つの座標の[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)がそれぞれ整数になります。$F=S^1\times S^1$ のループを $(\gamma_1,\gamma_2)$ と分けると、各座標の[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)の同型で[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対 $(a,b)$ が得られます。二つのループの積は座標ごとの連結であるから、[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)は成分ごとに加算されます。同じ[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)なら各座標に基点固定ホモトピーがあり、それを組にして $F$ 内の変形を作れます。任意の整数対は $(e^{2\pi i at},e^{2\pi i bt})$ で実現できます。
+充実トーラスの境界では各座標の[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)がそれぞれ整数になります。$F=S^1\times S^1$ のループを $(\gamma_1,\gamma_2)$ と分けると、各座標の[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)の同型で持上げの終始差の対 $(a,b)$ が得られます。二つのループの積は座標ごとの連結であるから、持上げの終始差は成分ごとに加算されます。同じ整数なら各座標に基点固定ホモトピーがあり、それを組にして $F$ 内の変形を作れます。任意の整数対は $(e^{2\pi i at},e^{2\pi i bt})$ で実現できます。
 
 $V=S^1\times D^2$ の芯の円周への射影は $(z,w)\mapsto z$ であり、$w\mapsto (1-u)w$ の変形で芯への強変形レトラクトを作れます。[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group)で群を同定すると（芯と境界の基点は動径の道で結びます）、包含の誘導準同型は
 
@@ -250,12 +250,12 @@ $H(u,0)=h(u)$、$H(u,1)=h(u_0)$、$H(u_0,t)=h(u_0)$ で、連続性は合成か�
 
 - Level: A
 
-$V=S^1\times D^2$、$F=\partial V$ とし、$\gamma(t)=(e^{6\pi it},e^{-4\pi it})$ とする。$\pi_1(F)$ での[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対、$V$ での類を求めよ。このループは核に入るか。
+$V=S^1\times D^2$、$F=\partial V$ とし、$\gamma(t)=(e^{6\pi it},e^{-4\pi it})$ とする。$\pi_1(F)$ での[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対、$V$ での類を求めよ。このループは核に入るか。
 
 <!-- solution-start -->
 **詳細解答**
 
-第一成分の実直線への持上げは $3t$、第二成分の持上げは $-2t$ である。どちらも初期値0なので終始差は $3,-2$ となる。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)を両座標に用いると[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対は $(3,-2)$ である。
+第一成分の実直線への持上げは $3t$、第二成分の持上げは $-2t$ である。どちらも初期値0なので終始差は $3,-2$ となる。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)を両座標に用いると[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)の対は $(3,-2)$ である。
 
 第5節の計算のように、芯への射影は第一成分のみを残す。$V$ の群を整数群と同定すると像は $3$。$3\ne0$ なので核には入らない。
 <!-- solution-end -->
@@ -351,7 +351,7 @@ $$
 
 最後の等号は[円周の高次群の計算](../../HTOP/HTOP2/index.md#ref-htop2-circle-higher-groups)による。
 
-一方 $d(w)=(1,w)$ は適切に埋め込まれた円板である。境界ループ $\mu$ の[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)は $(0,1)$ で、境界では非零だが芯への射影で0になる。[圧縮円板](#def-m3t4-compressing-disk)の直接例で横断性も確認した通り、$d$ は圧縮円板である。
+一方 $d(w)=(1,w)$ は適切に埋め込まれた円板である。境界ループ $\mu$ の[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)は $(0,1)$ で、境界では非零だが芯への射影で0になる。[圧縮円板](#def-m3t4-compressing-disk)の直接例で横断性も確認した通り、$d$ は圧縮円板である。
 
 (iii) (i) は閉多様体の絶対二次ホモトピー群を検査しており、境界成分は存在しない。(ii) では絶対二次群は零だが $\pi_1(\partial V)\to\pi_1(V)$ に非自明な核がある。従って二つの代数的検査は同じものではない。球面定理は絶対二次類の非自明性を、ループ定理は境界包含の核の非自明性を埋め込みの存在へ結び付ける。
 <!-- solution-end -->
