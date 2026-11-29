@@ -1,0 +1,4 @@
+<a id="dt-subject-riemannian-geometric-compactness"></a>
+### Riemann幾何・幾何解析のコンパクト性
+
+1. [RCG1 曲率テンソル・Ricci・断面曲率の規約と次元3の恒等式](textbook/volumes/dream_thater/幾何系/RCG/RCG1/index.md)

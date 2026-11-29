@@ -1,6 +1,6 @@
 # DREAM THEATER — RCG — Riemann幾何・幾何解析のコンパクト性（8講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。RCG1実装済・進行中。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -42,4 +42,4 @@ GEO/GA/GPDE/VARから先行可。RFLの比較・非崩壊・コンパクト性�
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+2026-11-29：初回実装に伴い本PLANをplans_progressへ移動し、[RCG系列manifest](../dream-theater-series/RCG.yaml)とRCG1の公開索引を登録。RCG1の直接prerequisiteはGEO16とし、RCG2以降の章・公開目次は実装時に追加する。
