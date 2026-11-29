@@ -2,7 +2,7 @@
 
 前講では [Morse 境界作用素](../MORS12/index.md#def-mors12-morse-chain) を作り、その二乗が零になることを示しました。しかし、この計算から得られる群が多様体自身の穴を測ることはまだ証明していません。今回は、ハンドルの芯を胞体に置き換え、下降軌道の数と胞体の付着係数を結び付けます。その後、境界行列を完全に計算しなくても臨界点の個数を制約できることを示します。
 
-以下、$M$ はコンパクトで境界のない滑らかな $n$ 次元多様体とし、[Morse–Smale 条件](../MORS12/index.md#def-mors12-morse-smale) を満たす組 $(f,g)$ を固定します。ここで $f$ は [Morse 関数](../MORS6/index.md#def-mors6-morse-function)、$g$ は [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。$X=-\nabla_g f$ は負勾配ベクトル場、$\lambda(p)$ は臨界点 $p$ における Hessian の負の指数です。各 [不安定多様体](../MORS12/index.md#def-mors12-stable-unstable) の向きも固定します。特に $M$ 全体の向きは仮定しません。
+以下、$M$ はコンパクトで境界のない滑らかな $n$ 次元多様体とし、[Morse–Smale 条件](../MORS12/index.md#def-mors12-morse-smale) を満たす組 $(f,g)$ を固定します。ここで $f$ は [Morse 関数](../MORS6/index.md#def-mors6-morse-function)、$g$ は [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。$X=-\nabla_g f$ は負勾配ベクトル場、$\lambda(p)$ は臨界点 $p$ の指数、すなわち [臨界点での Hessian](../MORS6/index.md#def-mors6-critical-hessian) が負定値となる部分空間の最大次元です。各 [不安定多様体](../MORS12/index.md#def-mors12-stable-unstable) の向きも固定します。特に $M$ 全体の向きは仮定しません。
 
 ## 1. ハンドルの厚みを忘れて芯を見る
 
@@ -185,7 +185,7 @@ $$
 
 各成分は再び切除で一点だけの局所相対群と同型です。$[S]$ をこの直和へ送ると、各成分にはその点での向きに対応する生成元が一つずつ現れます。実際、対の包含 $(S,S\setminus P)\to(S,S\setminus\{a\})$ が誘導する写像は、切除の直和から $a$ 成分を取り出す射影です。
 
-値域でも $H_m(T;\mathbb Z)\to H_m(T,T\setminus\{\bar y\};\mathbb Z)$ は同型です。その向き付き生成元を $\bar u$ とすると、各 $a=(\gamma,y)$ の局所生成元の像は $\epsilon(\gamma)\bar u$ です。[対の写像による誘導準同型](../../ATOP/ATOP18/index.md#thm-atop18-relative-map) の加法性と、絶対群から相対群への写像との可換性により、
+値域でも $H_m(T;\mathbb Z)\to H_m(T,T\setminus\{\bar y\};\mathbb Z)$ は同型です。その向き付き生成元を $\bar u$ とすると、各 $a=(\gamma,y)$ の局所生成元の像は $\epsilon(\gamma)\bar u$ です。[対の写像による誘導準同型](../../ATOP/ATOP18/index.md#thm-atop18-relative-map) の加法性と、絶対群から相対群への写像との可換性を使います。$d=\deg F$ とすると、
 
 $$
 F_*[S]=d[T]
@@ -193,7 +193,7 @@ F_*[S]=d[T]
 d\bar u=\sum_{\gamma\in\mathcal M(p,q)}\epsilon(\gamma)\bar u.
 $$
 
-ここで $d=\deg F$ です。$\bar u$ は無限位数の生成元なので、係数を比較して
+$\bar u$ は無限位数の生成元なので、係数を比較して
 
 $$
 \deg(\pi_q\circ\varphi_p)
@@ -212,7 +212,7 @@ d_k u_p
 =\sum_{\lambda(q)=k-1}n(p,q)u_q.
 $$
 
-$\Phi_k:C_k^M(f,g)\to C_k^{\rm cell}$ を $\Phi_k(p)=u_p$ と定めて整数線形に延長すれば、基底の全単射から $\Phi_k$ は同型です。[Morse 境界の定義](../MORS12/index.md#def-mors12-morse-chain) と上の式を照合すると、各生成元で
+ここで $\Phi_k$ の添字は流れの時刻ではなく鎖群の次数です。$\Phi_k:C_k^M(f,g)\to C_k^{\rm cell}$ を $\Phi_k(p)=u_p$ と定めて整数線形に延長すれば、基底の全単射から $\Phi_k$ は同型です。[Morse 境界の定義](../MORS12/index.md#def-mors12-morse-chain) と上の式を照合すると、各生成元で
 
 $$
 \Phi_{k-1}(\partial_k p)
@@ -238,7 +238,14 @@ $$
 \partial_k p_j=\sum_{i=1}^{m_{k-1}}n(p_j,q_i)q_i.
 $$
 
-すなわち $D_k$ は $m_{k-1}$ 行 $m_k$ 列で、第 $(i,j)$ 成分は $n(p_j,q_i)$ です。整数係数の鎖 $\sum_j x_jp_j$ の境界の係数列は $D_kx$ です。この同じ行列で有理数係数の鎖空間 $\mathbb Q^{m_k}$ 上の線形写像を定めます。整数境界行列の積 $D_{k-1}D_k=0$ は [Morse 境界の二乗零](../MORS12/index.md#thm-mors12-boundary-square) によるので、有理数上でも成立します。以下この拡張された写像も $\partial_k$ と略記します。整数の核を有理数に広げると有理数行列の核になります。実際、有理数解の分母の公倍数を掛ければ整数解になるからです。像も整数行列の列の有理数線形包です。[Smith 標準形による単体ホモロジーの計算](../../ATOP/ATOP14/index.md#thm-atop14-smith-computation) の整数行列の議論は Morse 複体にも適用できます。核の整数基底に関して像の生成元を列に並べ、整数基本変形で対角化すると、非零対角成分の数だけ商の自由階数が減ります。有理数上でも同じ変形が可逆であるため、その数は像の階数に等しく、整数ホモロジー群の自由部分の階数は有理数上の商空間の次元と一致します。有限生成アーベル群の有限位数の元は、有理数に広げると消えます。
+すなわち $D_k$ は $m_{k-1}$ 行 $m_k$ 列で、第 $(i,j)$ 成分は $n(p_j,q_i)$ です。整数係数の鎖 $\sum_j x_jp_j$ の係数列を $x=(x_j)_j$ と書くと、その境界は
+
+$$
+\partial_k\left(\sum_jx_jp_j\right)
+=\sum_i\left(\sum_j n(p_j,q_i)x_j\right)q_i.
+$$
+
+従って境界の係数列は $D_kx$ です。この同じ行列で有理数係数の鎖空間 $\mathbb Q^{m_k}$ 上の線形写像を定めます。整数境界行列の積 $D_{k-1}D_k=0$ は [Morse 境界の二乗零](../MORS12/index.md#thm-mors12-boundary-square) によるので、有理数上でも成立します。以下この拡張された写像も $\partial_k$ と略記します。整数の核を有理数に広げると有理数行列の核になります。実際、有理数解の分母の公倍数を掛ければ整数解になるからです。像も整数行列の列の有理数線形包です。[Smith 標準形による単体ホモロジーの計算](../../ATOP/ATOP14/index.md#thm-atop14-smith-computation) の整数行列の議論は Morse 複体にも適用できます。核の整数基底に関して像の生成元を列に並べ、整数基本変形で対角化すると、非零対角成分の数だけ商の自由階数が減ります。有理数上でも同じ変形が可逆であるため、その数は像の階数に等しく、整数ホモロジー群の自由部分の階数は有理数上の商空間の次元と一致します。有限生成アーベル群の有限位数の元は、有理数に広げると消えます。
 
 $b_k$ を $H_k(M;\mathbb Z)$ の自由部分の階数（Betti 数）、$r_k$ を $D_k$ の有理数上の階数（像の次元）とします。範囲外の鎖群は零なので $r_0=r_{n+1}=0$ です。
 
@@ -258,7 +265,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-有理数上で $\dim C_k^M=m_k$ です。階数・退化次数の関係より
+有理数係数の鎖空間の次元は $m_k$ です。階数・退化次数の関係より
 
 $$
 \dim\ker\partial_k=m_k-r_k.
