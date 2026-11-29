@@ -1,0 +1,26 @@
+chapter: FFT30
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT29, ACOMP4, ACOMP5, FFT5]
+forward_references: []
+concepts:
+  - id: finite-fourier.multiplication-cost-envelope
+    name: 多項式乗算費用の包絡
+    kind: definition
+    introduction: formal
+    requires: [algebraic-complexity.arithmetic-circuit-size, algebraic-complexity.constant-model]
+  - id: finite-fourier.reversed-monic-remainder
+    name: 逆順係数によるモニック剰余
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: finite-fourier.jet-multiplication
+    name: 切断係数の基礎体上の乗算
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.packed-algebra, finite-fourier.multiplication-cost-envelope, finite-fourier.reversed-monic-remainder]
+  - id: finite-fourier.factorial-polynomial-shift
+    name: 階乗による多項式の平行移動
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.multiplication-cost-envelope, algebra.field-characteristic]
