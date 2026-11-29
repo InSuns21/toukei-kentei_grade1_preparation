@@ -17,7 +17,7 @@ $$
 \mathcal A=\prod_{i=1}^r\{0,\ldots,a_i-1\}
 $$
 
-> とする。軸 $i$ を選び、他の全添字を固定したとき、残る添字 $j_i$ が全範囲を動く座標集合を軸 $i$ のファイバー（fiber）という。ファイバー内の順序は $j_i$ の昇順とする。一次元住所は
+> とする。軸 $i$ を選び、他の全添字を固定したとき、残る添字 $j_i$ が全範囲を動く座標集合を直積配列の軸ファイバーという。軸ファイバー内の順序は $j_i$ の昇順とする。一次元住所は
 
 $$
 L(j_1,\ldots,j_r)=\sum_{i=1}^r j_i s_i
@@ -242,7 +242,7 @@ $$
 
 ### 異なる長さの等比格子への適用
 
-軸 $i$ の変換が可逆な [三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz)、相異なる節点を持つ [等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation)、またはその評価行列の逆であるとする。全て同じ体 $E$ 上で、軸ごとに $2a_i\le b_i\le6a_i$ を満たす補助Fourier長とその原始根が存在すると仮定する。さらに長さ $b_i$ のFourier変換に補助座標復元付きの操作列があり、共通の上界として全座標数が高々 $C_0 b_i$、層数が高々 $D_0$ とする。
+軸 $i$ の変換が可逆な [三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz)、相異なる節点を持つ [等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation)、またはその評価行列の逆であるとする。全て同じ体 $E$ 上で、軸ごとに $2a_i\le b_i\le6a_i$ を満たす補助Fourier長とその原始根が存在すると仮定する。さらに長さ $b_i$ の [体上の巡回Fourier変換](../FFT1/index.md#def-fft1-field-dft) に補助座標復元付きの操作列があるとする。共通の上界として全座標数が高々 $C_0 b_i$、層数が高々 $D_0$ とする。
 
 [使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) に各 $a_i,b_i$ を代入すると、共通の定数倍を選んで各軸の全座標数を $Ca_i$、層数を $D=O(D_0+1)$ で抑えられる。ここで $C=O(C_0+1)$ は軸数と軸長によらない。従って [軸操作列の補助座標共有と同期](#lem-fft27-axis-synchronization) が適用でき、全体は $O_C(D_0+1)$ 層で $O_C(B)$ 座標となる。
 
