@@ -1,0 +1,41 @@
+chapter: GCO6
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO5, IWA18, ANF20]
+forward_references: []
+concepts:
+  - id: number-theory.gco6-s
+    name: "S外非分岐Galois群"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module, number-theory.gco5-cartier-dual]
+  - id: number-theory.gco6-unramified
+    name: "非分岐一次コホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco2-inflation, number-theory.gco1-cohomology]
+  - id: number-theory.gco6-modified
+    name: "無限素点修正局所項"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco3-tate-low, number-theory.gco3-periodicity]
+  - id: number-theory.gco6-poitou-tate
+    name: "有限SのPoitou–Tate九項完全列"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco6-s, number-theory.gco6-modified, number-theory.gco5-local-duality, number-theory.iwa18-poitou-tate]
+  - id: number-theory.gco6-image
+    name: "大域局所化像の相互直交性"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco6-poitou-tate, number-theory.gco5-annihilator]
+  - id: number-theory.gco6-product-annihilator
+    name: "局所条件の直積の直交補"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco5-annihilator-size, number-theory.gco6-modified]
+  - id: number-theory.gco6-selmer-image
+    name: "局所条件群の核と像"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.iwa18-local-selmer, number-theory.gco6-image, number-theory.gco5-annihilator-size]
