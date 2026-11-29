@@ -1,0 +1,16 @@
+chapter: FFT19
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT16, FFT17, FFT18]
+forward_references: []
+concepts:
+  - id: finite-fourier.simultaneous-spectral-repair
+    name: 同時スペクトル修復
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.full-rate-predictor, finite-fourier.full-rate-hermite-repair, finite-fourier.cyclotomic-basis-unit-differences, finite-fourier.shift-count-window]
+  - id: finite-fourier.odd-characteristic-swaps
+    name: 奇標数における同時住所交換
+    kind: corollary
+    introduction: formal
+    requires: [finite-fourier.simultaneous-spectral-repair, finite-fourier.common-spectral-query, finite-fourier.cyclotomic-basis-unit-differences]
