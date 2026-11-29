@@ -137,7 +137,9 @@ $$
 
 とします。$L_k=\pi/\sqrt{k}$（$k>0$）、$L_k=\infty$（$k\le0$）と書けば、$0<t<L_k$ で $s_k>0$ です。
 
-定断面曲率 $k$ の標準模型では、[RCG3 の模型計算](../RCG3/index.md#def-rcg3-jacobi-tensor) の初期値問題から $J=s_k I_d$ です。その模型の球体積は [極座標の体積積分公式](#prop-rcg4-polar-volume) によって
+定断面曲率 $k$ の標準模型は、$k>0$ では半径 $1/\sqrt{k}$ の球面、$k=0$ では Euclid 空間、$k<0$ では単連結の標準双曲空間です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) によって $R_t=kI_d$ なので、[放射 Jacobi テンソルの定義](../RCG3/index.md#def-rcg3-jacobi-tensor) の初期値問題に $J=s_k I_d$ を代入すると方程式と両初期条件を満たします。解の一意性からこれが模型のテンソルです。
+
+球面の最短測地線は大円の短い方の弧なので、切断時刻は反対側の極に達する $L_k$ です。Euclid 空間は直線が常に最短、双曲空間は [Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard) と最短測地線の存在から全方向で切断時刻が無限大です。その模型の球体積は [極座標の体積積分公式](#prop-rcg4-polar-volume) によって
 
 $$
 v_k(R)=\omega_d\int_0^{\min(R,L_k)}s_k(t)^d\,dt
@@ -161,7 +163,7 @@ $$
 \le\frac{V_p(r)}{v_k(r)}\le1
 $$
 >
-> が成立する。また $0<R<L_k$ で $V_p(R)=v_k(R)$ なら、中心を対応させる等長写像が模型の半径 $R$ の開球と $B_g(p,R)$ の間に存在する。
+> が成立する。また $0<R<L_k$ で $V_p(R)=v_k(R)$ なら、中心を対応させる等長写像が模型の半径 $R$ の開球と $B_g(p,R)$ の間に存在する（各開球の誘導 Riemann 計量に関する等長性）。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -217,7 +219,7 @@ $$
 
 $I(r)I(R)>0$ で割れば体積比の非増加性を得ます。この議論では $h$ の微分可能性は要求していません。上界1は $h\le1$ を積分すれば得られます。
 
-任意の正半径の球は基点の小さい座標近傍を含むため体積は正です。また各方向で $Q(t,u)\to1$、$0\le Q\le1$ です。球面の面積は有限なので有界収束から $h(t)\to1$。任意の $\varepsilon>0$ について十分小さい $R$ では $1-\varepsilon\le h(t)\le1$（$0<t<R$）だから
+任意の正半径の球は基点の小さい座標近傍を含むため体積は正です。また各方向で $Q(t,u)\to1$、$0\le Q\le1$ です。球面の面積は有限なので、非負関数 $1-Q$ の単調性と単調収束から $h(t)\to1$。任意の $\varepsilon>0$ について十分小さい $R$ では $1-\varepsilon\le h(t)\le1$（$0<t<R$）だから
 
 $$
 \lim_{R\downarrow0}\frac{V_p(R)}{v_k(R)}=1.
@@ -291,7 +293,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（計量の定数倍と球体積比）**
 >
-> $n$ 次元 Riemann 多様体 $(M,g)$ と定数 $\lambda>0$ に対し、$\widetilde g=\lambda^2g$ とする。任意の点 $p$、半径 $R>0$ について
+> 連結な $n\ge2$ 次元 Riemann 多様体 $(M,g)$ と定数 $\lambda>0$ に対し、$\widetilde g=\lambda^2g$ とする。任意の点 $p$、半径 $R>0$ について
 >
 $$
 d_{\widetilde g}=\lambda d_g,\qquad
@@ -498,6 +500,34 @@ V_p^{\widetilde g}(1)=2^5V_p^g(1/2)
 $$
 
 二つの共変添字を持つ Ricci テンソル自体は変わらず、計量に対する下界の係数だけが変わっています。
+<!-- solution-end -->
+
+<a id="ex-rcg4-b04"></a>
+### RCG4-B04 切断時刻のグラフと零測度
+
+- Level: B
+
+単位円周上の角度 $\theta$ を $0\le\theta<2\pi$ とし、$c(\theta)=2+\cos\theta$ と置く。この関数を切断時刻の可測性と積分を練習するための抽象的な模型として用いる（実際の多様体の切断時刻と主張するものではない）。
+
+1. $G=\{(t,\theta):t=c(\theta)\}$ が二次元の積測度0であることを示せ。
+2. 密度 $D=t$ を $0<t<c(\theta)$ で使うとき、半径3までの積分値を求めよ。
+
+<!-- solution-start -->
+(1) $c$ は連続なのでグラフは Borel 可測です。各 $\theta$ に対する時刻の切片は一点 $\{2+\cos\theta\}$ で長さ0です。非負の指示関数に [Tonelli の定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) を適用すれば
+
+$$
+\int_0^{2\pi}\int_0^\infty {\bf1}_G(t,\theta)\,dt\,d\theta
+=\int_0^{2\pi}0\,d\theta=0.
+$$
+
+(2) $1\le c(\theta)\le3$ なので、半径3での積分上端は $c(\theta)$ です。
+
+$$
+\int_0^{2\pi}\int_0^{c(\theta)}t\,dt\,d\theta
+=\frac12\int_0^{2\pi}(2+\cos\theta)^2\,d\theta.
+$$
+
+二乗を展開すると $4+4\cos\theta+\cos^2\theta$。一周期で $\cos\theta$ の積分は0、$\cos^2\theta=(1+\cos2\theta)/2$ の積分は $\pi$ です。従って答えは $(8\pi+\pi)/2=9\pi/2$。切断時刻を無視した場合の積分は $2\pi\cdot 3^2/2=9\pi$ となり、二倍に過大評価されます。
 <!-- solution-end -->
 
 <a id="ex-rcg4-c01"></a>
