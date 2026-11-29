@@ -18,4 +18,4 @@ concepts:
     name: 固定素数基数Fourier変換の対数指数上界
     kind: theorem
     introduction: formal
-    requires: [finite-fourier.fixed-batch-saving, finite-fourier.batch-padding]
+    requires: [finite-fourier.fixed-batch-saving, finite-fourier.batch-padding, finite-fourier.binary-linear-circuit]
