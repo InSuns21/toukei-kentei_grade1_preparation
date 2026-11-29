@@ -1,6 +1,8 @@
 # FFT29 素数軸の選定・体拡大と再帰サイズの制御
 
-[三軸格納による通常の多項式乗算](../FFT28/index.md#thm-fft28-packing) では、次数 $n$ 未満の入力を次元 $erN$ の代数へ格納した。$e=[E:K]$ は [体拡大の次数](../../../代数系/FLD/FLD1/index.md#def-fld1-field-extension)（基礎体 $K$ 上の次元）、$r$ は切断長、$N$ は巡回長である。
+[三軸格納による通常の多項式乗算](../FFT28/index.md#thm-fft28-packing) では、次数 $n$ 未満の入力を次元 $erN$ の代数へ格納した。
+
+$e=[E:K]$ は [体拡大の次数](../../../代数系/FLD/FLD1/index.md#def-fld1-field-extension)（基礎体 $K$ 上の次元）、$r$ は切断長、$N$ は巡回長である。
 
 今回は $N$ を小さな相異なる素数の積にし、必要な根を含む体 $E$ を選ぶ。目標は全次元を入力長の定数倍に保ちながら、後で再帰的に掛ける短い多項式の長さ $6er$ を抑えることである。
 
@@ -20,7 +22,9 @@ $\pi(x;q,a)$ は $x$ 以下で法 $q$ に関して $a$ と合同な素数の個�
 
 例えば $\pi(20;5,1)=1$ である。$20$ 以下の候補 $1,6,11,16$ のうち素数は $11$ だけだからである。また $\varphi(5)=4$ である。
 
-法 $q$ は正整数とし、$\gcd(a,q)$ は最大公約数である。$\max_{\gcd(a,q)=1}$ は $q$ と互いに素な剰余類 $a$ にわたる最大値を表す。$O_A$ は $x$ が大きくなったときの上界の定数が $A$ に依存してよいことを表し、$o(1)$ は考えている変数が無限大に向かうとき零に収束する量とする。
+法 $q$ は正整数とし、$\gcd(a,q)$ は最大公約数である。$\max_{\gcd(a,q)=1}$ は $q$ と互いに素な剰余類 $a$ にわたる最大値を表す。
+
+$O_A$ は $x$ が大きくなったときの上界の定数が $A$ に依存してよいことを表し、$o(1)$ は考えている変数が無限大に向かうとき零に収束する量とする。
 
 平均的な合同類の素数分布を制御する次の結果を使う。
 
@@ -139,7 +143,11 @@ $$
 
 ## 2. 標数によって根の注文を変える
 
-体の非零元 $\xi$ の [位数](../../../代数系/GRP/GRP1/index.md#def-grp1-element-order) は $\xi^k=1$ となる最小の正整数 $k$ である。位数 $s\ge2$ の元は [原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の定義で $N=s$ とした根である。位数 $s$ の元 $\xi$ があれば、正整数 $a\mid s$ に対して $\xi^{s/a}$ の位数は $a$ である。実際、
+体の非零元 $\xi$ の [位数](../../../代数系/GRP/GRP1/index.md#def-grp1-element-order) は $\xi^k=1$ となる最小の正整数 $k$ である。
+
+位数 $s\ge2$ の元は [原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の定義で $N=s$ とした根である。
+
+位数 $s$ の元 $\xi$ があれば、正整数 $a\mid s$ に対して $\xi^{s/a}$ の位数は $a$ である。実際、
 
 $$
 (\xi^{s/a})^k=1
@@ -192,7 +200,11 @@ $$
 
 標数0の場合 $s=\operatorname{lcm}(L,H)$ と置く。[分解体の存在](../../../代数系/FLD/FLD2/index.md#thm-fld2-splitting-field-existence) により多項式 $X^s-1$ の分解体を取る。
 
-$X$ を多項式の不定元とする。[形式微分と根の重複度](../../../代数系/FLD/FLD2/index.md#def-fld2-formal-diff-multiplicity) に従って $X$ について形式微分すると $sX^{s-1}$ となる。根 $\alpha$ では $\alpha^s=1$ だから $\alpha\ne0$ であり、標数0なので係数 $s$ も零でない。[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) により相異なる $s$ 個の根がある。
+$X$ を多項式の不定元とする。[形式微分と根の重複度](../../../代数系/FLD/FLD2/index.md#def-fld2-formal-diff-multiplicity) に従って $X$ について形式微分すると $sX^{s-1}$ となる。
+
+根 $\alpha$ では $\alpha^s=1$ だから $\alpha\ne0$ であり、標数0なので係数 $s$ も零でない。
+
+[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) により相異なる $s$ 個の根がある。
 
 根 $\alpha,\beta$ に対して $(\alpha\beta)^s=\alpha^s\beta^s=1$、$(\alpha^{-1})^s=(\alpha^s)^{-1}=1$ であり、$1$ も根である。従って根全体は体の乗法群の有限部分群であり、体の乗法が可換なので有限可換群である。
 
@@ -200,7 +212,9 @@ $X$ を多項式の不定元とする。[形式微分と根の重複度](../../.
 
 一方、位数 $d$ の元の冪が根の集合に含まれることから $d\le s$ である。従って $d=s$ となり、位数 $s$ の根 $\xi$ が得られる。
 
-$\xi^s=1$ なので $\xi$ は $K$ 上代数的である。[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $K$ 上の最小多項式 $m_{\xi,K}(X)$ は $X^s-1$ を割る。[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) により $e=\deg m_{\xi,K}$ だから
+$\xi^s=1$ なので $\xi$ は $K$ 上代数的である。[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $K$ 上の最小多項式 $m_{\xi,K}(X)$ は $X^s-1$ を割る。
+
+[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) により $e=\deg m_{\xi,K}$ だから
 
 $$
 e\le s\le LH.
@@ -208,13 +222,19 @@ $$
 
 各注文の位数は $s$ を割るのでその冪から根が得られる。
 
-正標数 $b$ の場合、$b$ は各 $p_i$ および $H$ と互いに素である。法 $p_i$ の非零剰余は $p_i$ が素数であるためすべて可逆であり、その乗法群は $p_i-1$ 元を持つ。$b$ の剰余類が生成する部分群の位数は [Lagrangeの定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange) により $p_i-1$ を割る。従って
+正標数 $b$ の場合、$b$ は各 $p_i$ および $H$ と互いに素である。
+
+法 $p_i$ の非零剰余は $p_i$ が素数であるためすべて可逆であり、その乗法群は $p_i-1$ 元を持つ。
+
+$b$ の剰余類が生成する部分群の位数は [Lagrangeの定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange) により $p_i-1$ を割る。従って
 
 $$
 b^{p_i-1}\equiv1\pmod {p_i}.
 $$
 
-法 $H$ の可逆剰余とは $H$ と互いに素な剰余類であり、その乗法群の元の個数は $\varphi(H)$ である。$\gcd(b,H)=1$ なので $b$ はこの群に属する。同じ [Lagrangeの定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange) を適用して
+法 $H$ の可逆剰余とは $H$ と互いに素な剰余類であり、その乗法群の元の個数は $\varphi(H)$ である。
+
+$\gcd(b,H)=1$ なので $b$ はこの群に属する。同じ [Lagrangeの定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange) を適用して
 
 $$
 b^{\varphi(H)}\equiv1\pmod H.
@@ -230,15 +250,37 @@ $$
 
 $K$ の [代数閉包](../../../代数系/FLD/FLD2/index.md#def-fld2-algebraic-closure) 内で、$X^{b^D}-X$ の根を取る。
 
-[素数冪位数の有限体の存在](../../../代数系/FLD/FLD3/index.md#thm-fld3-existence-uniqueness) の構成をここで使う。根 $\alpha,\beta$ は $\alpha^{b^D}=\alpha$、$\beta^{b^D}=\beta$ を満たす。標数 $b$ で [Frobenius写像](../../../代数系/FLD/FLD3/index.md#def-fld3-frobenius) の加法性（根の閉性は [Frobenius固定点集合は体](../../../代数系/FLD/FLD3/index.md#lem-fld3-root-set-field) の計算と同じ）を $D$ 回反復すると
+[素数冪位数の有限体の存在](../../../代数系/FLD/FLD3/index.md#thm-fld3-existence-uniqueness) の構成をここで使う。根 $\alpha,\beta$ は $\alpha^{b^D}=\alpha$、$\beta^{b^D}=\beta$ を満たす。
+
+標数 $b$ で [Frobenius写像](../../../代数系/FLD/FLD3/index.md#def-fld3-frobenius) の加法性（根の閉性は [Frobenius固定点集合は体](../../../代数系/FLD/FLD3/index.md#lem-fld3-root-set-field) の計算と同じ）を $D$ 回反復すると
 
 $$
 (\alpha+\beta)^{b^D}=\alpha^{b^D}+\beta^{b^D}=\alpha+\beta.
 $$
 
-また $(\alpha\beta)^{b^D}=\alpha\beta$、$(-\alpha)^{b^D}=-\alpha$、$\alpha\ne0$ なら $(\alpha^{-1})^{b^D}=\alpha^{-1}$ であり、$0,1$ も根である。形式微分は標数 $b$ で $b^D X^{b^D-1}-1=-1$ となる。[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) により重根はなく、代数閉包で相異なる根が $b^D$ 個ある。
+積・加法逆元・非零元の逆元についても
 
-従ってそれらは素体 $\mathbb F_b$ を含む $b^D$ 元の体 $F$ を成す。[有限体の乗法群は巡回群](../../../代数系/FLD/FLD3/index.md#thm-fld3-multiplicative-group-cyclic) なので、生成元 $g$ の位数は $b^D-1$ である。
+$$
+\begin{gathered}
+(\alpha\beta)^{b^D}=\alpha\beta,\qquad
+(-\alpha)^{b^D}=-\alpha,\\
+(\alpha^{-1})^{b^D}=\alpha^{-1}\quad(\alpha\ne0)
+\end{gathered}
+$$
+
+が成り立つ。$0,1$ も根である。
+
+形式微分は標数 $b$ で
+
+$$
+b^D X^{b^D-1}-1=-1
+$$
+
+となる。[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) により重根はなく、代数閉包で相異なる根が $b^D$ 個ある。
+
+従ってそれらは素体 $\mathbb F_b$ を含む $b^D$ 元の体 $F$ を成す。
+
+[有限体の乗法群は巡回群](../../../代数系/FLD/FLD3/index.md#thm-fld3-multiplicative-group-cyclic) なので、生成元 $g$ の位数は $b^D-1$ である。
 
 $$
 \xi=g^{(b^D-1)/s}
@@ -246,9 +288,25 @@ $$
 
 と取れば位数は $s$ であり、すべての注文の根が得られる。
 
-さらに [有限体の位数は素数冪](../../../代数系/FLD/FLD3/index.md#thm-fld3-prime-power-cardinality) の次元と元の個数の関係から $F$ は $\mathbb F_b$ 上で $D$ 次元である。従って $D+1$ 個の元 $1,\xi,\ldots,\xi^D$ は $\mathbb F_b$ 上線形従属であり、次数 $D$ 以下の非零多項式 $f\in\mathbb F_b[X]$ で $f(\xi)=0$ となるものがある。
+さらに [有限体の位数は素数冪](../../../代数系/FLD/FLD3/index.md#thm-fld3-prime-power-cardinality) の次元と元の個数の関係から $F$ は $\mathbb F_b$ 上で $D$ 次元である。
 
-$\mathbb F_b\subset K$ だから $f$ は $K[X]$ にも属する。[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $m_{\xi,K}\mid f$ であり、[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) により $e=\deg m_{\xi,K}\le\deg f\le D$ である。$K$ 自体が有限体である必要はない。
+従って $D+1$ 個の元
+
+$$
+1,\xi,\ldots,\xi^D
+$$
+
+は $\mathbb F_b$ 上線形従属である。よって次数 $D$ 以下の非零多項式 $f\in\mathbb F_b[X]$ で $f(\xi)=0$ となるものがある。
+
+$\mathbb F_b\subset K$ だから $f$ は $K[X]$ にも属する。[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $m_{\xi,K}\mid f$ である。
+
+[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) により
+
+$$
+e=\deg m_{\xi,K}\le\deg f\le D
+$$
+
+である。$K$ 自体が有限体である必要はない。
 
 いずれの場合も $\varphi(H)\le H\le8B$ なので
 
@@ -271,7 +329,11 @@ $$
 2^4-1=15,\quad2^3-1=7,\quad2^6-1=63.
 $$
 
-12は4、3、6の公倍数なので $5,7,9$ は全て $2^{12}-1=4095$ を割る。三つの位数の最小公倍数は $315$ であり、$4095=315\cdot13$ である。[有限体の乗法群は巡回群](../../../代数系/FLD/FLD3/index.md#thm-fld3-multiplicative-group-cyclic) により $\mathbb F_{2^{12}}^\times$ の生成元を $g$ とすれば、$\xi=g^{13}$ は位数315を持つ。
+12は4、3、6の公倍数なので $5,7,9$ は全て $2^{12}-1=4095$ を割る。
+
+三つの位数の最小公倍数は $315$ であり、$4095=315\cdot13$ である。
+
+[有限体の乗法群は巡回群](../../../代数系/FLD/FLD3/index.md#thm-fld3-multiplicative-group-cyclic) により $\mathbb F_{2^{12}}^\times$ の生成元を $g$ とすれば、$\xi=g^{13}$ は位数315を持つ。
 
 $$
 \xi^{63},\quad \xi^{45},\quad \xi^{35}
@@ -434,7 +496,11 @@ $\xi^5$ を $k$ 乗して1となる条件は $60\mid5k$、すなわち $12\mid k
 
 - Level: B
 
-実数 $B>1$ と整数 $k\ge2$ を取り、補助素数の下限を $B^{1/k}$ とする。一つの整数 $1<p<B+1$ に対して、この範囲の相異なる素数が $p-1<B$ を割る個数を評価せよ。さらにそのうち一つが $q\le B^{1-1/k}$ なら $p-1$ の全素因数が $B^{1-1/k}$ 以下であることを示せ。
+実数 $B>1$ と整数 $k\ge2$ を取り、補助素数の下限を $B^{1/k}$ とする。
+
+一つの整数 $1<p<B+1$ に対して、この範囲の相異なる素数が $p-1<B$ を割る個数を評価せよ。
+
+さらにそのうち一つが $q\le B^{1-1/k}$ なら $p-1$ の全素因数が $B^{1-1/k}$ 以下であることを示せ。
 
 <!-- solution-start -->
 ##### 詳細解答
