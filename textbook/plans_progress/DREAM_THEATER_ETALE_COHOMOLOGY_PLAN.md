@@ -1,6 +1,6 @@
 # DREAM THEATER — ETO — エタールコホモロジー・有限体ゼータ（共有発展）（12講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。実装着手（ETO1）。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -46,4 +46,4 @@ GCO1–4との境界を切り、BSDの階数0/1の全履修前提にしない。
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+ETO1から実装を開始。進捗は [系列manifest](../dream-theater-series/ETO.yaml) を正本とし、実装済み章のみ公開目次へ登録する。

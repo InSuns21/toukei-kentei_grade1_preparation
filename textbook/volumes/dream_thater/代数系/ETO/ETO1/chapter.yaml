@@ -1,0 +1,25 @@
+id: "ETO1"
+title: "エタール射と標準例・Zariskiとの差"
+volume: "foundations"
+status: supplementary
+prerequisites: [AG3-12, CATB5-02]
+official_scope: []
+learning_objectives:
+  - 有限表示・平坦性・非分岐性を区別しエタール射を定義できる
+  - 標準エタール表示の平坦性と平方零持ち上げの存在一意性を証明できる
+  - 平方根の族の判別式と標数による分岐を判定できる
+  - 開埋込み・有限分離拡大を検証しZariski開近傍との違いを説明できる
+  - エタール性の基底変換による保存を証明できる
+definitions:
+  - { id: ETO1-DEF-01, name: "非分岐代数" }
+  - { id: ETO1-DEF-02, name: "エタール射" }
+  - { id: ETO1-DEF-03, name: "標準エタール代数" }
+theorems:
+  - { id: ETO1-THM-01, name: "標準エタール表示の判定" }
+  - { id: ETO1-PROP-01, name: "エタール代数の基底変換" }
+canonical_examples: [平方根の族, 主開埋込み, 有限分離拡大, 標数2での非分岐性の失敗]
+problem_patterns: [ETO1-A1, ETO1-A2, ETO1-A3, ETO1-A4, ETO1-B1, ETO1-B2, ETO1-B3, ETO1-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 2 }
