@@ -1,6 +1,6 @@
 # MORS4 管状近傍・法束・framing・collar
 
-前提：[MORS3](../MORS3/index.md)、[GEO2](../../GEO/GEO2/index.md)、[GEO4](../../GEO/GEO4/index.md)、[GEO5](../../GEO/GEO5/index.md)、[GEO8](../../GEO/GEO8/index.md)、[GEO14](../../GEO/GEO14/index.md)。
+前提：[MORS3](../MORS3/index.md)、[GEO2](../../GEO/GEO2/index.md)、[GEO3](../../GEO/GEO3/index.md)、[GEO4](../../GEO/GEO4/index.md)、[GEO5](../../GEO/GEO5/index.md)、[GEO8](../../GEO/GEO8/index.md)、[GEO12](../../GEO/GEO12/index.md)、[GEO14](../../GEO/GEO14/index.md)。
 
 ## 1. 部分多様体の周囲に座標を作る
 
@@ -12,7 +12,7 @@
 
 ## 2. 法方向を束にする
 
-接空間 $T_pS$ は包含写像の微分を通じて $T_pM$ の部分空間になります。計量があれば、その直交補空間を取れます。各点でこの補空間を集めると、周囲へ動くための方向を記録するベクトル束になります。
+[部分多様体の包含写像と接空間](../../GEO/GEO3/index.md#prop-geo3-submanifold-inclusion)により、接空間 $T_pS$ は包含写像の微分を通じて $T_pM$ の部分空間になります。計量があれば、その直交補空間を取れます。各点でこの補空間を集めると、周囲へ動くための方向を記録するベクトル束になります。
 
 <a id="def-mors4-normal-bundle"></a>
 
@@ -61,7 +61,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-部分多様体に適応した局所座標を $(x^1,\ldots,x^m,y^1,\ldots,y^k)$ とし、$S$ を $y=0$ で表します。$S$ 上で接方向の座標基底を $E_i=\partial_{x^i}$、残りを $F_a=\partial_{y^a}$ と置きます。
+[埋め込み部分多様体の定義](../../GEO/GEO3/index.md#def-geo3-embedded-submanifold)に従って、部分多様体に適応した局所座標を $(x^1,\ldots,x^m,y^1,\ldots,y^k)$ とし、$S$ を $y=0$ で表します。$S$ 上で接方向の座標基底を $E_i=\partial_{x^i}$、残りを $F_a=\partial_{y^a}$ と置きます。
 
 接方向の Gram 行列を $G_{ij}=g(E_i,E_j)$ とします。任意の非零の係数列 $c$ に対して
 
@@ -470,7 +470,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-球面は $\|p\|^2=4$ であり、[正則レベル集合の接空間](../../GEO/GEO3/index.md#prop-geo3-regular-level-tangent-kernel)から $p\cdot u=0$ が接方向の条件です。従って外向き単位法線は $p/2$ です。
+球面は $f(p)=\|p\|^2$ の値4の逆像です。$df_p(u)=2p\cdot u$ で、$p\ne0$ なので微分は全射です。従って4は正則値であり、[正則レベル集合の接空間](../../GEO/GEO3/index.md#thm-geo3-level-tangent-kernel)から $p\cdot u=0$ が接方向の条件です。従って外向き単位法線は $p/2$ です。
 
 Euclid 空間で指数写像は加法なので
 
