@@ -1,0 +1,41 @@
+chapter: MORS2
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS1, GEO3, GEO8, GEO9]
+forward_references: []
+concepts:
+  - id: mors.transversality
+    name: 横断性
+    kind: definition
+    introduction: formal
+    requires: [geometry.embedded-submanifold, geometry.differential]
+  - id: mors.transverse-preimage
+    name: 横断的な逆像
+    kind: theorem
+    introduction: formal
+    requires: [mors.transversality, geometry.submanifold-local-equations, geometry.regular-value-theorem, geometry.regular-level-tangent-kernel]
+  - id: mors.transverse-intersection
+    name: 横断的な交叉
+    kind: definition
+    introduction: formal
+    requires: [mors.transversality, geometry.submanifold-inclusion-tangent]
+  - id: mors.transverse-intersection-dimension
+    name: 横断交叉の次元公式
+    kind: theorem
+    introduction: formal
+    requires: [mors.transverse-intersection, mors.transverse-preimage]
+  - id: mors.boundary-transverse-preimage
+    name: 境界付きの横断的逆像
+    kind: theorem
+    introduction: formal
+    requires: [mors.transverse-preimage, mors.boundary-regular-level]
+  - id: mors.parametric-transversality
+    name: パラメータ付き横断性
+    kind: theorem
+    introduction: formal
+    requires: [mors.transverse-preimage, mors.sard-theorem]
+  - id: mors.relative-transversality
+    name: 相対横断性の拡張定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.transversality, mors.boundary-transverse-preimage, mors.parametric-transversality, geometry.smooth-homotopy]
