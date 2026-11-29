@@ -1,0 +1,73 @@
+chapter: CYC1
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - AG1-09
+  - AG2-07
+  - AG3-04
+  - AG3-13
+  - CATB1-05
+forward_references: []
+concepts:
+  - id: intersection-theory.rational-function
+    name: 整スキームの有理関数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（整スキームの関数体と有理関数）"]
+    requires: [algebraic-geometry.scheme, algebraic-geometry.spectrum-stalk]
+
+  - id: intersection-theory.cycle
+    name: 代数的サイクルとサイクル群
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（代数的サイクルとサイクル群）"]
+    requires: [algebraic-geometry.scheme, algebraic-geometry.dimension-transcendence]
+
+  - id: intersection-theory.local-length
+    name: 一次元Noether局所整域の商の長さ
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（一次元Noether局所整域の商の長さ）"]
+    requires: [algebraic-geometry.local-intersection-multiplicity, category.short-exact-sequence]
+
+  - id: intersection-theory.length-order
+    name: 長さによる位数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（長さによる位数）"]
+    requires: [intersection-theory.local-length, algebraic-geometry.principal-divisor]
+
+  - id: intersection-theory.order-additivity
+    name: 長さによる位数の代表独立性と加法性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（長さによる位数の代表独立性と加法性）"]
+    requires: [intersection-theory.length-order, intersection-theory.local-length]
+
+  - id: intersection-theory.cycle-divisor
+    name: 整部分スキーム上の関数の因子
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（整部分スキーム上の関数の因子）"]
+    requires: [intersection-theory.order-additivity, intersection-theory.cycle, intersection-theory.rational-function]
+
+  - id: intersection-theory.divisor-finite
+    name: 因子の有限性と加法性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（因子の有限性と加法性）"]
+    requires: [intersection-theory.cycle-divisor, intersection-theory.order-additivity]
+
+  - id: intersection-theory.rational-equivalence
+    name: 有理同値とChow群
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有理同値とChow群）"]
+    requires: [intersection-theory.cycle-divisor, intersection-theory.divisor-finite]
+
+  - id: intersection-theory.line-chow
+    name: アフィン直線と射影直線の零次元Chow群
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（アフィン直線と射影直線の零次元Chow群）"]
+    requires: [intersection-theory.rational-equivalence, algebraic-geometry.projective-line-glued]

@@ -1,0 +1,25 @@
+id: MORS14
+title: "Whitney disk・framing・Whitney trick と次元制約"
+volume: foundations
+status: supplementary
+prerequisites: [MORS11, MORS3, MORS4, MORS5, ATOP42]
+official_scope: []
+learning_objectives:
+  - 逆符号の横断交点と Whitney 円板の条件を説明できる
+  - 円板の法方向と適合標構の条件を確認できる
+  - 積座標のイソトピーを構成して交点消去を証明できる
+  - 円板の一般位置の次元条件と4次元で失われる保証を説明できる
+  - 高次元の Whitney trick とハンドル相殺を接続できる
+definitions:
+  - { id: MORS14-DEF-01, name: Whitney 円板 }
+  - { id: MORS14-DEF-02, name: Whitney 円板の適合標構 }
+theorems:
+  - { id: MORS14-THM-01, name: Whitney move の積座標模型 }
+  - { id: MORS14-THM-02, name: Whitney 円板の一般位置の次元条件 }
+  - { id: MORS14-THM-03, name: 高次元の Whitney trick }
+canonical_examples: [放物線の局所模型, 4次元の横断交叉, 相隣る指数のハンドル]
+problem_patterns: [MORS14-A01, MORS14-A02, MORS14-A03, MORS14-A04, MORS14-B01, MORS14-B02, MORS14-B03, MORS14-B04, MORS14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
