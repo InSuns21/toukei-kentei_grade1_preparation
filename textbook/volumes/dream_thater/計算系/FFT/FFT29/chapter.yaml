@@ -1,0 +1,23 @@
+id: FFT29
+title: "素数軸の選定・体拡大と再帰サイズの制御"
+volume: foundations
+status: supplementary
+prerequisites: [FFT28, FLD3]
+official_scope: []
+learning_objectives:
+  - 合同条件と素数逆数和からシフト素数の個数と最小公倍数を評価できる
+  - 標数別に必要な原始根を含む体拡大の次数を評価できる
+  - 最長の先頭部分の選択から三軸格納と再帰サイズの両方を制御できる
+definitions: []
+theorems:
+  - { id: FFT29-THM-02, name: Bombieri–Vinogradovの定理の使用形 }
+  - { id: FFT29-THM-03, name: Mertensの素数逆数和の定理 }
+  - { id: FFT29-LEM-01, name: 小さい素因数を持つシフト素数の選定 }
+  - { id: FFT29-PROP-01, name: 標数別の根を含む体拡大の次数評価 }
+  - { id: FFT29-THM-01, name: 素数軸と再帰サイズの選定 }
+canonical_examples: [素数の積と最小公倍数, 正標数の根の注文, 最長の先頭部分]
+problem_patterns: [FFT29-A01, FFT29-A02, FFT29-A03, FFT29-A04, FFT29-B01, FFT29-B02, FFT29-B03, FFT29-B04, FFT29-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 2.5, review: 1 }

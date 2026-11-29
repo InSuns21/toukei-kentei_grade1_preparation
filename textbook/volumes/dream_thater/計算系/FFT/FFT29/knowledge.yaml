@@ -1,0 +1,31 @@
+chapter: FFT29
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT28, FLD3]
+forward_references: []
+concepts:
+  - id: finite-fourier.bombieri-vinogradov-input
+    name: Bombieri–Vinogradovの定理の使用形
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: finite-fourier.mertens-prime-reciprocal-sum
+    name: Mertensの素数逆数和の定理
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: finite-fourier.shifted-prime-selection
+    name: 小さい素因数を持つシフト素数の選定
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.bombieri-vinogradov-input, finite-fourier.mertens-prime-reciprocal-sum]
+  - id: finite-fourier.root-extension-bound
+    name: 標数別の根を含む体拡大の次数評価
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.primitive-root, algebra.field-characteristic, algebra.finite-abelian-maximal-element-order, algebra.finite-field-existence-uniqueness, algebra.finite-field-multiplicative-group-cyclic, algebra.lagrange-theorem, algebra.splitting-field-existence]
+  - id: finite-fourier.prime-axis-sizing
+    name: 素数軸と再帰サイズの選定
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.shifted-prime-selection, finite-fourier.root-extension-bound, finite-fourier.jet-length-selection]

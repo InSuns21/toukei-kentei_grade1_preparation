@@ -29,3 +29,4 @@
 26. [FFT26 使用中の補助座標を復元するToeplitz・等比評価の操作列](textbook/volumes/dream_thater/計算系/FFT/FFT26/index.md)
 27. [FFT27 軸ファイバー間の補助座標の借用と操作列の同期](textbook/volumes/dream_thater/計算系/FFT/FFT27/index.md)
 28. [FFT28 有限拡大・切断多項式・巡回多項式剰余環への三軸格納](textbook/volumes/dream_thater/計算系/FFT/FFT28/index.md)
+29. [FFT29 素数軸の選定・体拡大と再帰サイズの制御](textbook/volumes/dream_thater/計算系/FFT/FFT29/index.md)
