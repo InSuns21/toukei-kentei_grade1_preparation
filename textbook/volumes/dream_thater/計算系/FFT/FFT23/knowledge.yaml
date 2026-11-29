@@ -1,0 +1,31 @@
+chapter: FFT23
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT22]
+forward_references: []
+concepts:
+  - id: finite-fourier.selected-bit-layout
+    name: 選択ビット上の一括Walsh変換
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.fixed-batch-saving, finite-fourier.pencil-call-cost]
+  - id: finite-fourier.normalized-walsh-circuit
+    name: 偶数幅の正規化Walsh回路
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.selected-bit-layout, finite-fourier.prime-radix-log-exponent, finite-fourier.active-query-kernel, finite-fourier.endpoint-sharing, finite-fourier.product-fourier-kernel]
+  - id: finite-fourier.euclidean-circuit-error
+    name: Euclid作用素ノルムによる回路誤差
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.binary-linear-circuit]
+  - id: finite-fourier.stage-error
+    name: 固定段数の積と独立部分配列の誤差評価
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.euclidean-circuit-error]
+  - id: finite-fourier.normalized-walsh-stability
+    name: 正規化Walsh回路の誤差上界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.normalized-walsh-circuit, finite-fourier.stage-error]
