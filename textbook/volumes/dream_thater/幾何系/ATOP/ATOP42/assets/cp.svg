@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 254" data-layout-lint="strict">
+<title>複素射影平面の二超平面の座標条件</title><desc>列は独立な複素座標w1とw2。各行の小正方形は自由な複素座標、黒丸は原点への固定を表す。H1とH2の交叉では両方固定される。</desc>
+<rect width="360" height="254" fill="white"/>
+<g fill="#333" font-family="sans-serif" font-size="16" text-anchor="middle"><text x="155" y="27">w1</text><text x="267" y="27">w2</text><text x="46" y="78">H1</text><text x="46" y="148">H2</text><text x="46" y="218">H1 &amp; H2</text></g>
+<g fill="none" stroke="#555" stroke-width="1.5"><rect x="245" y="49" width="44" height="44"/><path d="M250 71 H284 M267 54 V88"/><rect x="133" y="119" width="44" height="44"/><path d="M138 141 H172 M155 124 V158"/></g>
+<g fill="#333"><circle cx="155" cy="71" r="5"/><circle cx="267" cy="141" r="5"/><circle cx="155" cy="211" r="5"/><circle cx="267" cy="211" r="5"/></g>
+<path d="M89 108 H313 M89 178 H313" stroke="#aaa" stroke-dasharray="4 4"/>
+</svg>

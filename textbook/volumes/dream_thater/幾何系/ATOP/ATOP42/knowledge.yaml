@@ -1,0 +1,46 @@
+chapter: ATOP42
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP36, ATOP37, ATOP41, GEO4, ATOP26, ATOP12]
+forward_references: []
+concepts:
+  - id: atop.complementary-transverse-intersection-sign
+    name: "補次元の横断交叉の符号"
+    kind: definition
+    introduction: formal
+    requires: [geometry.embedded-submanifold, geometry.submanifold-inclusion-tangent, atop.manifold-orientation]
+  - id: atop.homological-intersection-pairing
+    name: "ホモロジー類の交叉対"
+    kind: definition
+    introduction: formal
+    requires: [atop.poincare-duality, atop.cup-product, atop.homology-cohomology-evaluation]
+  - id: atop.submanifold-relative-dual-class
+    name: "部分多様体の相対双対類"
+    kind: definition
+    introduction: formal
+    requires: [atop.relative-singular-cohomology, atop.euclidean-local-homology, atop.manifold-orientation]
+  - id: atop.four-dimensional-intersection-form
+    name: "4次元の中間次数交叉形式"
+    kind: definition
+    introduction: formal
+    requires: [atop.homological-intersection-pairing, atop.cup-graded-commutativity]
+  - id: atop.submanifold-relative-dual-existence
+    name: "相対双対類の存在とcapによる復元"
+    kind: theorem
+    introduction: formal
+    requires: [atop.submanifold-relative-dual-class, atop.relative-cap-descends, atop.eilenberg-zilber, atop.homology-kunneth, atop.cohomology-universal-coefficient, atop.fundamental-class-existence, geometry.compact-euclidean-embedding]
+  - id: atop.transverse-intersection-cup
+    name: "横断交叉とcup積の一致"
+    kind: theorem
+    introduction: formal
+    requires: [atop.complementary-transverse-intersection-sign, atop.submanifold-relative-dual-existence, atop.homological-intersection-pairing, atop.cap-cup-evaluation]
+  - id: atop.complex-projective-cohomology-ring
+    name: "複素射影空間の整数係数コホモロジー環"
+    kind: theorem
+    introduction: formal
+    requires: [atop.complex-projective-cohomology-groups, atop.submanifold-relative-dual-existence, atop.transverse-intersection-cup, atop.cup-naturality, atop.cap-cup-evaluation]
+  - id: atop.integral-intersection-unimodularity
+    name: "整数交叉格子の単模性"
+    kind: theorem
+    introduction: formal
+    requires: [atop.four-dimensional-intersection-form, atop.cohomology-universal-coefficient, atop.poincare-duality, atop.cap-cup-evaluation]

@@ -15,3 +15,4 @@
 1. [ATOP39 Jordan曲線・Jordan–Brouwer分離定理](textbook/volumes/dream_thater/幾何系/ATOP/ATOP39/index.md)
 1. [ATOP40 Brouwerの領域不変性](textbook/volumes/dream_thater/幾何系/ATOP/ATOP40/index.md)
 1. [ATOP41 de Rham比較定理](textbook/volumes/dream_thater/幾何系/ATOP/ATOP41/index.md)
+1. [ATOP42 交叉形式・双対性の総合演習](textbook/volumes/dream_thater/幾何系/ATOP/ATOP42/index.md)
