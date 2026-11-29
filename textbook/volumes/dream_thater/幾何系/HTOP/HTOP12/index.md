@@ -63,7 +63,17 @@ $$
 Y_{m+1}=Y_m\cup_{\{f_a\}}\coprod_a D^{m+1}
 $$
 
-を作ります。ここで $\coprod$ は非交和、添字 $a$ は選んだ代表の属する群の元です。代表 $f_a$ は [胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により基点を固定して胞体写像に選び直せます。従って境界は $Y_m$ の $m$ 次骨格に入り、$Y_{m+1}$ は $Y_m$ を部分複体とするCW複体になります。[相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) により $\pi_i(Y_{m+1},Y_m)=0$ ($i\le m$) です。[相対ホモトピー長完全列](../HTOP1/index.md#thm-htop1-exact) の部分
+を作ります。ここで $\coprod$ は非交和、添字 $a$ は選んだ代表の属する群の元です。
+
+代表 $f_a$ は [胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により基点を固定して胞体写像に選び直せます。従って境界は $Y_m$ の $m$ 次骨格に入ります。付着後も元の複体は部分複体です。
+
+[相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) により
+
+$$
+\pi_i(Y_{m+1},Y_m)=0\qquad(1\le i\le m).
+$$
+
+[相対ホモトピー長完全列](../HTOP1/index.md#thm-htop1-exact) の部分
 
 $$
 \pi_{i+1}(Y_{m+1},Y_m)\to\pi_i(Y_m)
@@ -87,13 +97,27 @@ $F$ の基底に対応する $n$ 次球面の一点和 $W$ は、[胞体近似�
 
 $W$ の胞体鎖の $n$ 次群は $F$ であり、上下の次数は零です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) により $\pi_n(W)\cong H_n(W)\cong F$ です。
 
-$R$ の各元に対応する球面写像に沿って $(n+1)$ 胞体を付着した空間を $V$ とします。$V$ の各 $(n+1)$ 胞体の境界は、[胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) によって各 $n$ 胞体への写像度を係数とします。Hurewicz準同型で球面写像が表すホモロジー類は、まさにこの係数を並べた $F$ の元です。従って $d_{n+1}(e_r)=r$（$e_r$ は関係元 $r\in R$ に対応する胞体の基底元）、$d_n=0$ となり、胞体境界の像が $R$ なので
+$R$ の各元に対応する球面写像に沿って $(n+1)$ 胞体を付着した空間を $V$ とします。
+
+[胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) によって、新しい胞体の境界は各 $n$ 胞体への写像度を係数とします。[Hurewicz準同型](../HTOP6/index.md#def-htop6-hurewicz-map) で球面写像が表すホモロジー類は、まさにこの係数を並べた $F$ の元です。
+
+関係元 $r\in R$ に対応する胞体の基底元を $e_r$ とすると、
+
+$$
+d_{n+1}(e_r)=r,\qquad d_n=0.
+$$
+
+従って胞体境界の像が $R$ なので
 
 $$
 H_n(V)=F/R\cong A.
 $$
 
-$V$ は $n$ 次未満の正次元胞体を持たないため、[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により依然として $(n-1)$ 連結です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) から $\pi_n(V)\cong A$ です。[胞体構成](#thm-htop12-section-existence) を $V$ に適用すれば $P_nV$ が目的の空間となります。$n=1$ の任意の群については群表示の生成元を円周、関係式を二次胞体で実現してから $P_1$ を取れます（Hatcher, *Algebraic Topology*, Corollary 1.28 および Example 4.16）。
+$V$ は $n$ 次未満の正次元胞体を持たないため、[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により依然として $(n-1)$ 連結です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) から $\pi_n(V)\cong A$ です。
+
+[胞体構成](#thm-htop12-section-existence) を $V$ に適用すれば $P_nV$ が目的の空間となります。
+
+$n=1$ の任意の群については群表示の生成元を円周、関係式を二次胞体で実現してから $P_1$ を取れます（Hatcher, *Algebraic Topology*, Corollary 1.28 および Example 4.16）。
 
 ## 3. 二次の整数群を実現する射影空間
 
@@ -166,7 +190,23 @@ $$
 > は自然な全単射である。定値写像は零類に対応する。
 <!-- formal-statement-end -->
 
-一般の表現定理は Hatcher, *Algebraic Topology*, §4.3, Theorem 4.57 を用います。同書では写像のホモトピー類がコホモロジー理論の公理を満たすことを示し、胞体の次数ごとの比較から通常のコホモロジーと同定しています。ここではその一般比較定理を入力とします。普遍類の正規化は次のように理解できます。$K=K(A,n)$ と置くと、$n\ge2$ では [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) により $H_n(K;\mathbb Z)\cong A$、$H_{n-1}(K;\mathbb Z)=0$ です。$n=1$ では [次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) と $A$ の可換性から $H_1(K;\mathbb Z)\cong A$、また $H_0(K;\mathbb Z)=\mathbb Z$ です。どちらも [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の $\operatorname{Ext}$ 項が零になるので、評価による同型
+一般の表現定理は Hatcher, *Algebraic Topology*, §4.3, Theorem 4.57 を用います。同書では写像のホモトピー類がコホモロジー理論の公理を満たすことを示し、胞体の次数ごとの比較から通常のコホモロジーと同定しています。ここではその一般比較定理を入力とします。
+
+同書の基点付きの記述から自由ホモトピー類に移る際には、各道連結成分で基点を選びます。基点を動かすことによる同一視は基本群の作用です。$n\ge2$ なら値域が単連結であり、$n=1$ なら基本群はアーベル群なので共役が自明です。従ってこの同一視によって新たに異なる類が等しくなることはありません（同書 p.394）。
+
+普遍類の正規化は次のように理解できます。$K=K(A,n)$ と置くと、$n\ge2$ では [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) により
+
+$$
+H_n(K;\mathbb Z)\cong A,\qquad H_{n-1}(K;\mathbb Z)=0.
+$$
+
+$n=1$ では [次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) と $A$ の可換性から
+
+$$
+H_1(K;\mathbb Z)\cong A,\qquad H_0(K;\mathbb Z)=\mathbb Z.
+$$
+
+いずれの場合も前の次数のホモロジー群は自由アーベル群です。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の $\operatorname{Ext}$ 項が零になるので、評価による同型
 
 $$
 H^n(K;A)\cong\operatorname{Hom}(H_n(K;\mathbb Z),A)
@@ -277,7 +317,15 @@ $$
 
 と置きます。境界 $(1+t)s=1$ で両式は $\eta_x(1)=H(x,0)$ に一致し、始点は $f(b_x)$、終点は $H(x,t)$、$t=0$ では元の道です。貼り合わせとコンパクト開位相の指数法則（区間が局所コンパクトHausdorff）により $(b_x,\eta_{x,t})$ は連続な持上げです。特にパラメータ空間を円板に取ればSerreの持上げ条件を満たします。
 
-また $b\mapsto(b,\mathrm{const}_{f(b)})$ で $B$ を $E_f$ に入れると、$\eta(s)$ を $\eta(ts)$（$t$ を1から0へ動かす）に置き換えてこの部分空間へ強変形レトラクトできます。終点評価とこの包含との合成は $f$ です。終点が $y_0$ のファイバーは道の逆走 $\eta(s)\mapsto\eta(1-s)$ により上の定義と同相です。従って [ファイブレーションのホモトピー長完全列](../HTOP2/index.md#thm-htop2-long-exact) を元の写像 $f$ に対して使えます（Hatcher, §4.3, Proposition 4.64）。
+また次の包含を考えます。
+
+$$
+B\longrightarrow E_f,\qquad b\longmapsto(b,\mathrm{const}_{f(b)}).
+$$
+
+道 $\eta(s)$ を $\eta(ts)$（$t$ を1から0へ動かす）に置き換えてこの部分空間へ強変形レトラクトできます。終点評価とこの包含との合成は $f$ です。
+
+終点が $y_0$ のファイバーは道の逆走 $\eta(s)\mapsto\eta(1-s)$ により上の定義と同相です。従って [ファイブレーションのホモトピー長完全列](../HTOP2/index.md#thm-htop2-long-exact) を元の写像 $f$ に対して使えます（Hatcher, §4.3, Proposition 4.64）。
 
 <a id="prop-htop12-layer"></a>
 
@@ -352,7 +400,7 @@ $$
 **定義の確認**：$X=K(\mathbb Z,2)$ なら $P_1X$ は一点、$P_2X=X$ と取れます。$n=2$、$A=\mathbb Z$、$c_2:*\to K(\mathbb Z,3)$ を基点への写像とします。そのホモトピーファイバーはループ空間で、上の計算によりCW模型は $K(\mathbb Z,2)$ です。第3コホモロジー群 $H^3(*;\mathbb Z)$ は零なので $\kappa_2=0$ です。
 <!-- definition-example-end -->
 
-添字 $n$ はここでは追加する群の次数です。係数群の同型を変更すると類の表示も変わり得るため、模型と同定を明示して比較します。
+添字 $n$ はここでは追加する群の次数です。Hatcher の記法では底の段を添字とするため、同書の $k_{n-1}$ がここでの分類写像 $c_n$ に対応します。係数群の同型を変更すると類の表示も変わり得るため、模型と同定を明示して比較します。
 
 <a id="prop-htop12-lift"></a>
 
@@ -441,7 +489,15 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-与えられた写像を $f$ と書く。ループ $z(t)=e^{2\pi it}$ の像は $e^{-6\pi it}$ であり、実直線での持上げは $-3t$、終点と始点の差は $-3$ である。従って [円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) 上で $-3$ 倍を誘導する。[次数1のHurewicz同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality) により一次ホモロジーの生成元 $z_1$ も $-3$ 倍される。[評価と引戻し](../../ATOP/ATOP28/index.md#prop-atop28-evaluation) により
+与えられた写像を $f$ と書く。正向きのループ $z(t)=e^{2\pi it}$ を合成すると
+
+$$
+f(z(t))=e^{-6\pi it},\qquad 0\le t\le1.
+$$
+
+実直線での持上げは $-3t$、終点と始点の差は $-3$ である。従って [円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) 上で $-3$ 倍を誘導する。
+
+[次数1のHurewicz同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality) により一次ホモロジーの生成元 $z_1$ も $-3$ 倍される。[評価と引戻し](../../ATOP/ATOP28/index.md#prop-atop28-evaluation) により
 
 $$
 \langle f^*u,z_1\rangle=\langle u,-3z_1\rangle=-3.
