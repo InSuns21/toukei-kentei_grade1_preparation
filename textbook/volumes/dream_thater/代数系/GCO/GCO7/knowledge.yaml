@@ -1,0 +1,31 @@
+chapter: GCO7
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO6, IWA18]
+forward_references: []
+concepts:
+  - id: number-theory.gco7-structure
+    name: "有限係数のSelmer構造"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.iwa18-local-selmer, number-theory.gco6-s, number-theory.gco6-product-annihilator]
+  - id: number-theory.gco7-comparison
+    name: "Selmer構造の比較完全列"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco7-structure, number-theory.gco6-image, number-theory.gco6-selmer-image, number-theory.gco5-annihilator-size]
+  - id: number-theory.gco7-relative
+    name: "Selmer構造の相対位数公式"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco7-comparison]
+  - id: number-theory.gco7-euler
+    name: "有限係数の低次Euler特性"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco6-poitou-tate]
+  - id: number-theory.gco7-wiles
+    name: "Greenberg–WilesのSelmer位数比公式"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco7-structure, number-theory.gco7-euler, number-theory.gco6-poitou-tate, number-theory.gco6-selmer-image, number-theory.gco3-finite-module]
