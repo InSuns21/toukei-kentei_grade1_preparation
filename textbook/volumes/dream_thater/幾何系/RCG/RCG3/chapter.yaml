@@ -1,0 +1,25 @@
+id: "RCG3"
+title: "Jacobi場とRiccati方程式・Laplace比較"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG2]
+official_scope: []
+learning_objectives:
+  - 法 Jacobi 場を放射 Jacobi テンソルにまとめ共役点と可逆性の関係を説明できる
+  - 行列 Riccati 方程式と対数微分の対称性を導ける
+  - 距離 Hessian と Laplace--Beltrami 作用素の跡表示を導ける
+  - Ricci 曲率下界から特異な初期条件を扱って Laplace 比較を証明できる
+  - 定曲率模型と積計量で検算し行列式の密度比の単調性を証明できる
+definitions:
+  - { id: RCG3-DEF-01, name: "放射 Jacobi テンソル" }
+  - { id: RCG3-DEF-02, name: "放射 Jacobi テンソルの対数微分" }
+theorems:
+  - { id: RCG3-PROP-01, name: "行列 Riccati 方程式" }
+  - { id: RCG3-PROP-02, name: "跡 Riccati 不等式" }
+  - { id: RCG3-THM-01, name: "Laplace 比較定理" }
+canonical_examples: [Euclid 空間, 標準球面, 標準双曲空間, 平坦円柱, 球面と実直線の積]
+problem_patterns: [RCG3-FLAT-JACOBI, RCG3-SPHERE, RCG3-HYPERBOLIC, RCG3-TRACE, RCG3-CUT, RCG3-TAYLOR, RCG3-PRODUCT, RCG3-DENSITY-RATIO]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6.0, exercises: 4.0, review: 0.5 }
