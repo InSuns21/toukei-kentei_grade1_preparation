@@ -23,3 +23,4 @@
 20. [FFT20 住所の二分とクエリ積によるFourier核の構成](textbook/volumes/dream_thater/計算系/FFT/FFT20/index.md)
 21. [FFT21 行の経路割当と矩形分解によるFourier呼出しの共有](textbook/volumes/dream_thater/計算系/FFT/FFT21/index.md)
 22. [FFT22 一括Fourier変換の詰め込みと再帰による対数指数の上界](textbook/volumes/dream_thater/計算系/FFT/FFT22/index.md)
+23. [FFT23 Walsh変換のビット配置と正規化回路の安定性](textbook/volumes/dream_thater/計算系/FFT/FFT23/index.md)
