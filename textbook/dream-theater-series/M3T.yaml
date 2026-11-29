@@ -5,7 +5,7 @@ plan: textbook/plans_progress/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: M3T1, path: textbook/volumes/dream_thater/幾何系/M3T/M3T1, status: completed, title: "滑らかな閉3多様体・三角形分割・PL／smooth境界" }
-  - { id: M3T2, path: textbook/volumes/dream_thater/幾何系/M3T/M3T2, status: completed, title: "handlebody・Heegaard分解・基本群の表示" }
+  - { id: M3T2, path: textbook/volumes/dream_thater/幾何系/M3T/M3T2, status: completed, title: "ハンドル体・Heegaard分解・基本群の表示" }
   - { id: M3T3, path: textbook/volumes/dream_thater/幾何系/M3T/M3T3, status: planned, title: "連結和・分離2球面・prime／irreducibleの違い" }
   - { id: M3T4, path: textbook/volumes/dream_thater/幾何系/M3T/M3T4, status: planned, title: "sphere theorem・loop theoremの正確な適用（外部定理）" }
   - { id: M3T5, path: textbook/volumes/dream_thater/幾何系/M3T/M3T5, status: planned, title: "prime分解・有限性・一意性の証明の骨格" }

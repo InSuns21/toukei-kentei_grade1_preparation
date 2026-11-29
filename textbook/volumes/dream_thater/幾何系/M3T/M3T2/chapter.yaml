@@ -22,8 +22,8 @@ theorems:
   - { id: M3T2-THM-03, name: "Heegaard分解の存在" }
   - { id: M3T2-THM-04, name: "Heegaard分解からの群表示" }
 canonical_examples: [中実トーラス, 種数2のハンドル体, S3, S2×S1]
-problem_patterns: [M3T2-A1, M3T2-A2, M3T2-A3, M3T2-A4, M3T2-B1, M3T2-B2, M3T2-B3, M3T2-C1]
+problem_patterns: [M3T2-A1, M3T2-A2, M3T2-A3, M3T2-A4, M3T2-A5, M3T2-B1, M3T2-B2, M3T2-B3, M3T2-C1]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 5, level_b: 3, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 1 }
