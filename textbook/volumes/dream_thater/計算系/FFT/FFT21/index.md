@@ -27,6 +27,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-fft21-routing-rectangle -->
+**定義の確認**
+
 $\ell=2,\mathcal V=\{0,1\}$ とする。全ラベルの矩形を重み1で取り、$\{0\}\times\{1\}$ と $\{1\}\times\{0\}$ を重み $-1$ で取る。行を出力、列を入力にすると
 
 $$
@@ -120,6 +122,8 @@ $\mathbb F_\ell^{\mathcal V}$ 上で $\langle x,y\rangle=x^\mathsf T\Gamma y$ �
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-fft21-free-rectangle -->
+**定義の確認**
+
 先ほどの二進2桁の例で $I=\{00,11\},J=\{01,10\}$ とすると、4組全ての距離が1で $\Gamma=0$ だから無料矩形である。$I=J=\{00,11\}$ では対角も非対角も $\Gamma=1$ なのでこの条件を満たさず、有料として処理できる。無料という呼称は変換の共有を指し、加減算や住所変更まで費用0になるという意味ではない。
 <!-- definition-example-end -->
 
