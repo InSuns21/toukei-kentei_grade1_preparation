@@ -36,7 +36,7 @@ concepts:
     requires: [mors.tubular-neighborhood-theorem]
   - id: mors.normal-framing
     name: 法束の標構
-    aliases: [framing, "法束の標構（framing）"]
+    aliases: [framing]
     kind: definition
     introduction: formal
     requires: [mors.normal-bundle]
@@ -46,13 +46,12 @@ concepts:
     introduction: formal
     requires: [mors.normal-framing, mors.tubular-neighborhood-theorem]
   - id: mors.collar
-    name: カラー近傍
-    aliases: [collar, "カラー近傍（collar）"]
+    name: 滑らかなカラー近傍
     kind: definition
     introduction: formal
     requires: [geometry.manifold-with-boundary, geometry.boundary-submanifold]
   - id: mors.collar-theorem
-    name: カラー近傍定理
+    name: 滑らかなカラー近傍定理
     kind: theorem
     introduction: formal
     requires: [mors.collar, mors.zero-section-shrinking, geometry.boundary-chart-invariance, geometry.partition-of-unity-existence, geometry.maximal-flow-local-group-law]
