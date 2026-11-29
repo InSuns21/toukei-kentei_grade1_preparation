@@ -1,0 +1,27 @@
+id: HTOP2
+title: "ファイブレーションとホモトピー持上げ・長完全列"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP1, ATOP5]
+official_scope: []
+learning_objectives:
+  - 立方体のホモトピー持上げ性を定義し積の例と反例で確認できる
+  - 固定面付き持上げと局所積表示からの持上げ性を証明できる
+  - 相対ホモトピー類と底空間の類の全単射を証明できる
+  - 接続写像を定義しファイバーの長完全列の完全性を導ける
+  - 積と被覆のホモトピー群を計算し低次数の成分集合を区別できる
+definitions:
+  - { id: HTOP2-DEF-00, name: ファイバー・全空間・底空間 }
+  - { id: HTOP2-DEF-01, name: Serreファイブレーション }
+  - { id: HTOP2-DEF-02, name: ファイブレーションの接続写像 }
+theorems:
+  - { id: HTOP2-LEM-01, name: 固定面付き持上げ }
+  - { id: HTOP2-THM-01, name: 局所積表示からの持上げ性 }
+  - { id: HTOP2-THM-02, name: ファイブレーションの相対類と底空間 }
+  - { id: HTOP2-THM-03, name: ファイブレーションのホモトピー長完全列 }
+canonical_examples: [積の射影, 円周の被覆, 全射だが持上げ不能な写像]
+problem_patterns: [HTOP2-A1, HTOP2-A2, HTOP2-A3, HTOP2-A4, HTOP2-B1, HTOP2-B2, HTOP2-B3, HTOP2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 3, review: 1 }
