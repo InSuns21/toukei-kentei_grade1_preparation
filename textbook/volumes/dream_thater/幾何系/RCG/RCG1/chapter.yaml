@@ -13,6 +13,7 @@ learning_objectives:
 definitions: []
 theorems:
   - { id: RCG1-THM-01, name: "3次元の曲率復元公式" }
+  - { id: RCG1-PROP-01, name: "3次元の曲率ノルム恒等式" }
 canonical_examples:
   - 半径 a の標準球面
   - 球面と直線の積

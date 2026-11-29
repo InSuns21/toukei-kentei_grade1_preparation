@@ -9,3 +9,8 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [geometry.riemann-curvature-symmetries, geometry.ricci-curvature, geometry.ricci-symmetry, geometry.scalar-curvature, geometry.riemannian-metric]
+  - id: geometry.three-dimensional-curvature-norm-identity
+    name: 3次元の曲率ノルム恒等式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.three-dimensional-curvature-reconstruction]

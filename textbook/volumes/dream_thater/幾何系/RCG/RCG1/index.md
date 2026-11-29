@@ -77,7 +77,7 @@ $$
 
 しかし三つの座標平面の値だけでは、任意の傾いた平面の曲率を計算できません。そこで、曲率テンソルの混合成分を一緒に保持する行列を作ります。
 
-[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)によれば、最初の二変数と最後の二変数をそれぞれ交換すると符号が反転し、二組を丸ごと交換しても値は変わりません。よって添字が重なる組を除き、向き付きの三組
+[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)によれば、最初の二変数と最後の二変数をそれぞれ交換すると符号が反転し、二組を丸ごと交換しても値は変わりません。よって一組の中で同じ添字が二度現れる成分を除き、向き付きの三組
 
 $$
 (2,3),\quad(3,1),\quad(1,2)
@@ -165,7 +165,19 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（3次元の曲率復元公式）**
-> 3次元 Riemann 多様体 $(M,g)$ の曲率作用素を $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$ の規約で取る。$\operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W)$ とし、$\operatorname{Ric}$ を Ricci 曲率、$S$ をスカラー曲率とする。
+> 3次元 Riemann 多様体 $(M,g)$ の Levi-Civita 接続を $\nabla$ とし、曲率作用素の規約を
+
+$$
+R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
+$$
+
+> とする。曲率テンソルは
+
+$$
+\operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W)
+$$
+
+> とする。$\operatorname{Ric}$ を Ricci 曲率、$S$ をスカラー曲率とする。
 > 各点の任意の接ベクトル $X,Y,Z,W$ について
 
 $$
@@ -214,7 +226,7 @@ $$
 以上で $F$ と $\operatorname{Rm}$ の6成分が一致しました。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)と $F$ の同じ対称性から、同一添字の組は0、向きを反転した組は符号が反転、組の順序を交換しても値は同じです。従って81個すべての基底成分が一致し、多重線形性で任意の四つのベクトルに拡張できます。
 <!-- proof-end -->
 
-独立な単位直交ベクトル $u,v$ に対して、[3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)に $X=W=u$、$Y=Z=v$ を代入すると
+正規直交な二つのベクトル $u,v$ に対して、[3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)に $X=W=u$、$Y=Z=v$ を代入すると
 
 $$
 K(\operatorname{span}\{u,v\})=\operatorname{Ric}(u,u)+\operatorname{Ric}(v,v)-S/2.
@@ -228,15 +240,17 @@ $$
 
 法方向の符号を変えても二次形式の値は変わりません。これで特定の基底を選ぶ必要なく断面曲率を読めます。例えば $\operatorname{Ric}=\lambda g$ なら $S=3\lambda$、すべての平面の曲率は $\lambda/2$ です。ここで $\lambda$ が点に依存しないかどうかは別の問題です。
 
+<a id="ref-rcg1-product-curvature"></a>
+
 ## 4. 球面と直線の積：正のスカラー曲率でも平坦な平面がある
 
-半径 $a>0$ の標準球面 $S^2(a)$ と Euclid 直線 $\mathbb R$ を組み合わせます。各接ベクトルを $(X,s)$ と書き、球面の接ベクトル $X$ と直線方向の速度 $s$ の内積を
+半径 $a>0$ の標準球面 $S^2(a)$ と Euclid 直線 $\mathbb R$ を組み合わせます。直積の座標は球面の二つの局所座標と直線の座標を並べたものです。各接ベクトルを $(X,s)$ と書き、二つの接ベクトルの内積を、球面側の内積と直線側の内積の和として
 
 $$
 g((X,s),(Y,t))=g_{S^2(a)}(X,Y)+st
 $$
 
-と定めます。この計量は各点で滑らかかつ正定値です。直線方向を含む平面の曲率がなぜ0になるかを、計量から確認します。
+と定めます。この計量は両因子の計量が滑らかなので滑らかです。また非零の $(X,s)$ に対して $g((X,s),(X,s))$は $g_{S^2(a)}(X,X)+s^2>0$ なので正定値です。直線方向を含む平面の曲率がなぜ0になるかを、計量から確認します。
 
 一般に二つの Riemann 多様体の直積にこのような計量を入れ、第一因子の座標を $x^i$、第二因子の座標を $y^\alpha$ とすると、計量行列は
 
@@ -302,6 +316,26 @@ $$
 
 これは基底に依存しません。例えば4階テンソルの各成分は基底の直交変換行列を4回掛けて変換され、二乗和を取ると各添字について $\sum_a O_{ai}O_{aj}=\delta_{ij}$ で収縮されて元の二乗和に戻ります。2階の場合は同じ操作が2回です。
 
+縮約した量だけで元のテンソルの大きさを見積もれることを、次の恒等式で確かめます。
+
+<a id="prop-rcg1-curvature-norm"></a>
+
+<!-- formal-statement-start -->
+> **命題（3次元の曲率ノルム恒等式）**
+> 3次元 Riemann 多様体 $(M,g)$ の各点において、GEO16 の曲率規約を採用する。$\operatorname{Rm}$ は曲率テンソル、$\operatorname{Ric}$ はその Ricci 曲率、$S$ はスカラー曲率とする。ノルムは正規直交基底に関する全成分の二乗和の平方根で取る。このとき
+
+$$
+|\operatorname{Rm}|^2=4|\operatorname{Ric}|^2-S^2.
+$$
+
+> 特に $|\operatorname{Rm}|\le2|\operatorname{Ric}|$ である。
+<!-- formal-statement-end -->
+
+行列 $C$ を介して計算すると、4階テンソルの全成分を一つずつ二乗する必要はありません。
+
+<!-- proof-start -->
+### 証明
+
 3次元では $C$ の各成分が最初の組の向き2通り、最後の組の向き2通りに現れ、符号を除いて同じ値です。同じ添字を含む組は0なので
 
 $$
@@ -314,7 +348,12 @@ $$
 \end{aligned}
 $$
 
-従って Ricci 曲率の大きさを制御すれば $|\operatorname{Rm}|\le2|\operatorname{Ric}|$ です。逆向きも縮約に対する Cauchy--Schwarz の不等式から
+$S^2\ge0$ でありノルムは非負なので、平方根を取れば $|\operatorname{Rm}|\le2|\operatorname{Ric}|$ です。
+<!-- proof-end -->
+
+例えば第4節の球面と直線の積では、$c=1/a^2$ とすると $|\operatorname{Ric}|^2=2c^2$、$S^2=4c^2$ なので $|\operatorname{Rm}|^2=4c^2$ です。球面側の一つの平面に対応する4個の成分だけが非零で、それぞれの絶対値が $c$ であることからも一致します。
+
+逆向きも縮約に対する Cauchy--Schwarz の不等式から
 
 $$
 \begin{aligned}
@@ -386,7 +425,7 @@ $$
 $S^2(2)\times\mathbb R$ に第4節の計量を入れる。直線方向の単位ベクトルを $e_3$、球面側を $e_1,e_2$ とする。$S$ と三つの座標平面の断面曲率を求めよ。また法ベクトルが $(e_1+e_3)/\sqrt2$ の平面の断面曲率を求めよ。
 
 <!-- solution-start -->
-球面の曲率は $c=1/4$。第4節の積の計算で $K_{12}=1/4$、$K_{23}=K_{31}=0$ なので $S=2(1/4)=1/2$。Ricci の行列は $\operatorname{diag}(1/4,1/4,0)$ であり、$n=(e_1+e_3)/\sqrt2$ に対して $\operatorname{Ric}(n,n)=(1/2)(1/4+0)=1/8$。 [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から $K=S/2-\operatorname{Ric}(n,n)=1/4-1/8=1/8$。
+球面の曲率は $c=1/4$。[積計量の曲率計算](#ref-rcg1-product-curvature)で $K_{12}=1/4$、$K_{23}=K_{31}=0$ なので $S=2(1/4)=1/2$。Ricci の行列は $\operatorname{diag}(1/4,1/4,0)$ であり、$n=(e_1+e_3)/\sqrt2$ に対して $\operatorname{Ric}(n,n)=(1/2)(1/4+0)=1/8$。 [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から $K=S/2-\operatorname{Ric}(n,n)=1/4-1/8=1/8$。
 <!-- solution-end -->
 
 <a id="ex-rcg1-b01"></a>
@@ -445,7 +484,7 @@ $$
 <!-- solution-end -->
 
 <a id="ex-rcg1-b03"></a>
-### RCG1-B03 非負の Ricci 曲率と負の断面曲率
+### RCG1-B03 正の Ricci 曲率と負の断面曲率
 
 - Level: B
 
@@ -468,10 +507,10 @@ $0\le n_3^2\le1$ なので $-1\le K\le2$。任意の $q\in[0,1]$ に対し $n=\s
 
 - Level: B
 
-正規直交基底における Ricci 成分が $\operatorname{diag}(2,3,5)$ であるとき、第5節の恒等式を使って $|\operatorname{Rm}|^2$ を求め、さらに $C$ の成分からも直接確認せよ。
+正規直交基底における Ricci 成分が $\operatorname{diag}(2,3,5)$ であるとき、[3次元の曲率ノルム恒等式](#prop-rcg1-curvature-norm)を使って $|\operatorname{Rm}|^2$ を求め、さらに $C$ の成分からも直接確認せよ。
 
 <!-- solution-start -->
-$S=10$、$|\operatorname{Ric}|^2=2^2+3^2+5^2=38$。第5節の恒等式では $|\operatorname{Rm}|^2=4\cdot38-100=52$。
+$S=10$、$|\operatorname{Ric}|^2=2^2+3^2+5^2=38$。[3次元の曲率ノルム恒等式](#prop-rcg1-curvature-norm)では $|\operatorname{Rm}|^2=4\cdot38-100=52$。
 
 一方、第2節の $C=(S/2)I-\rho$ は $\operatorname{diag}(3,2,0)$ となる。各非零成分は $\operatorname{Rm}$ の四成分に符号を除いて現れるので $|\operatorname{Rm}|^2=4(3^2+2^2)=52$。両計算が一致する。
 <!-- solution-end -->
@@ -486,14 +525,14 @@ $S=10$、$|\operatorname{Ric}|^2=2^2+3^2+5^2=38$。第5節の恒等式では $|\
 <!-- solution-start -->
 (1) $\operatorname{Ric}=0$ ならその縮約 $S=0$ である。[3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)の右辺の五項がすべて0となるので任意の四つのベクトルに対して $\operatorname{Rm}=0$。
 
-(2) $e_1,e_2$ を第一球面、$e_3,e_4$ を第二球面の直交単位基底とする。第4節の積計算により
+(2) $e_1,e_2$ を第一球面、$e_3,e_4$ を第二球面の直交単位基底とする。[積計量の曲率計算](#ref-rcg1-product-curvature)により
 
 $$
 K_{12}=a^{-2},\quad K_{34}=b^{-2},
 \qquad K_{13}=K_{14}=K_{23}=K_{24}=0.
 $$
 
-混合因子を含む曲率成分は0であり、各球面の Ricci は定曲率の公式から計量の定数倍である。従って非対角成分も0で、
+混合因子を含む曲率成分は0であり、各球面の Ricci は[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)から計量の定数倍である。従って非対角成分も0で、
 
 $$
 \rho=\operatorname{diag}(a^{-2},a^{-2},b^{-2},b^{-2}),\quad
