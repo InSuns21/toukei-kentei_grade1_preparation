@@ -13,7 +13,9 @@
 >
 > $T$ を体 $E$ 上の可逆な $a$ 次行列とし、$m\ge0$ とする。$a+m$ 座標上の操作列が、任意の $x\in E^a,z\in E^m$ に対して
 >
-> $(x,z)\mapsto(Tx,z)$
+$$
+(x,z)\mapsto(Tx,z)
+$$
 >
 > と作用するとき、補助座標を復元する操作列という。作用行列は直和 $T\oplus I_m$ である。
 <!-- formal-statement-end -->
@@ -41,7 +43,12 @@ $$
 >
 > 体 $E$ 上で $A_1:E^a\to E^b$、$A_2:E^b\to E^c$ を線形写像とする。$x,z,y$ をそれぞれ長さ $a,b,c$ の互いに素な配列とする。次の四更新は
 >
-> $z\gets z+A_1x$、$y\gets y+A_2z$、$z\gets z-A_1x$、$y\gets y-A_2z$
+$
+\begin{gathered}
+z\gets z+A_1x,\qquad y\gets y+A_2z,\\
+z\gets z-A_1x,\qquad y\gets y-A_2z.
+\end{gathered}
+$
 >
 > の順に実行したとき、任意の初期値に対して $(x,z,y)\mapsto(x,z,y+A_2A_1x)$ となる。
 <!-- formal-statement-end -->
@@ -70,6 +77,8 @@ $$
 
 ## 3. 巡回畳み込みを使ってToeplitz作用を加える
 
+[原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の定義に従い、原始 $b$ 乗根は位数が $b$ の元とする。以下で $u$ がそのような元なら $b$ は体の中で可逆である。実際、正標数 $p$ が $b$ を割り $b=pm$ なら、$(u^m-1)^p=u^b-1=0$ から $u^m=1$ となり、位数 $b$ に反する。
+
 長さ $a$ の一般のToeplitz行列 $A$ は、行・列番号を0から数えると $A_{ij}=t_{i-j}$ と書ける。係数の添字は $-(a-1)$ から $a-1$ までである。巡回畳み込みでは添字を法 $b$ で読む。$b\ge2a$ ならこの $2a-1$ 個の整数の差の絶対値は $2a-2<b$ なので、法 $b$ の剰余は衝突しない。
 
 長さ $b$ の列 $\lambda$ のうち、添字 $d\bmod b$ に $t_d$ を置き、残りは零とする。$L_{ij}=\lambda_{(i-j)\bmod b}$ で定める巡回行列 $L$ は長さ $b$ の巡回畳み込みを表す。$J:E^a\to E^b$ は末尾を零で埋める写像、$R:E^b\to E^a$ は最初の $a$ 成分を読む写像とする。
@@ -79,7 +88,13 @@ $$
 <!-- formal-statement-start -->
 > **命題（巡回行列を経由するToeplitz加算）**
 >
-> 整数 $a\ge1$、$2a\le b\le6a$ とし、体 $E$ に原始 $b$ 乗根 $u$ があるとする。$F_b=(u^{ki})_{0\le k,i<b}$ とする。長さ $D$ の操作列が $F_b\oplus I$ を高々 $Cb$ 座標上で実装すると仮定する。
+> 整数 $a\ge1$、$2a\le b\le6a$ とし、体 $E$ に原始 $b$ 乗根 $u$ があるとする。Fourier行列を
+
+$$
+F_b=(u^{ki})_{0\le k,i<b}
+$$
+
+> とする。長さ $D$ の操作列が $F_b\oplus I$ を高々 $Cb$ 座標上で実装すると仮定する。
 >
 > 任意の $a$ 次Toeplitz行列 $A$ について、$(x,y)\mapsto(x,y+Ax)$ を長さ $O(D+1)$、全座標数 $O((C+1)a)$ の操作列で実装でき、追加の補助座標は任意の初期値に復元される。
 <!-- formal-statement-end -->
@@ -138,7 +153,7 @@ $J(1,2)^{\mathsf T}=(1,2,0,0)^{\mathsf T}$ に対し $LJx=(8,9,10,3)^{\mathsf T}
 
 前節は目的の値を別配列へ加える操作だった。今度は入力そのものを置き換えたい。単に別配列と交換すると借りた値が失われるため、元の配列だけに作用する積を構成する。
 
-[三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz) の下三角の場合は、切断多項式環 $E[X]/(X^a)$ 上で固定多項式 $h$ を掛ける行列である。定数項が非零なら可逆であり、まず定数項で割って $h(0)=1$ と正規化する。$D_u$ を変数 $X$ を $uX$ に置き換える作用とすると、係数列では $\operatorname{diag}(1,u,\ldots,u^{a-1})$ である。
+[三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz) の下三角の場合は、[切断多項式環](../../MMX/MMX6/index.md#def-mmx6-truncated-polynomial) $E[X]/(X^a)$ 上で固定多項式 $h$ を掛ける行列である。定数項が非零なら可逆であり、まず定数項で割って $h(0)=1$ と正規化する。$D_u$ を変数 $X$ を $uX$ に置き換える作用とすると、係数列では $\operatorname{diag}(1,u,\ldots,u^{a-1})$ である。
 
 <a id="lem-fft26-series-conjugacy"></a>
 
@@ -147,11 +162,15 @@ $J(1,2)^{\mathsf T}=(1,2,0,0)^{\mathsf T}$ に対し $LJx=(8,9,10,3)^{\mathsf T}
 >
 > 体 $E$、整数 $a\ge1$、$u\in E^\times$ に対し、$u^i\ne1$（$1\le i<a$）とする。$h\in E[X]/(X^a)$ は定数項1の元とする。このとき定数項1の元 $f$ で
 >
-> $f(uX)=h(X)f(X)\pmod{X^a}$
+$$
+f(uX)=h(X)f(X)\pmod{X^a}
+$$
 >
 > を満たすものが一意に存在する。$S$ を $f$ の乗算行列、$T$ を $h$ の乗算行列とすれば
 >
-> $T=D_uSD_u^{-1}S^{-1}$
+$$
+T=D_uSD_u^{-1}S^{-1}
+$$
 >
 > が成立する。
 <!-- formal-statement-end -->
@@ -195,7 +214,13 @@ $$
 <!-- formal-statement-start -->
 > **補題（使用中の補助座標を用いる一因子の操作列）**
 >
-> $a,b$ は正整数、$2a\le b\le6a$ とする。体 $E$ は原始 $b$ 乗根 $u$ を含み、$F_b=(u^{ki})_{0\le k,i<b}$ に対する補助座標復元付き操作列が長さ $D$、全座標数高々 $Cb$ で存在するとする。
+> $a,b$ は正整数、$2a\le b\le6a$ とする。体 $E$ は原始 $b$ 乗根 $u$ を含むとし、
+
+$$
+F_b=(u^{ki})_{0\le k,i<b}
+$$
+
+> に対する補助座標復元付き操作列が長さ $D$、全座標数高々 $Cb$ で存在するとする。
 >
 > $T$ が $E$ 上の可逆な $a$ 次三角Toeplitz行列、相異なる節点を持つ $a$ 次等比格子上の評価行列、またはその逆行列なら、$T\oplus I$ を長さ $O(D+1)$、全座標数 $O((C+1)a)$ の操作列で実装できる。暗黙定数は体、行列、$a,b,C,D$ に依存しない。
 <!-- formal-statement-end -->
