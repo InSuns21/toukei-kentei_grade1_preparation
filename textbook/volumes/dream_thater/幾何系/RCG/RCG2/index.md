@@ -125,7 +125,7 @@ $\exp_p(v(y))=y$ なので微分すると $(d\exp_p)_{v(q)}dv_q=I$、同次元�
 
 距離の勾配は放射方向を向きます。距離球面に接する方向へ動いたとき、この勾配がどの程度回転するかを測れば距離球面の広がり方が分かります。
 
-[距離の滑らかさの定理](#thm-rcg2-distance-regularity)により、その領域で $\nabla r$ は滑らかなベクトル場です。[Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)で方向 $X$ に共変微分し、$Y$ との内積を取ります。各点の二つの接ベクトルに実数を割り当てる実双線形形式（各入力について線形な形式）が得られます。
+[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)により、その領域で $\nabla r$ は滑らかなベクトル場です。[Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)で方向 $X$ に共変微分し、$Y$ との内積を取ります。各点の二つの接ベクトルに実数を割り当てる実双線形形式（各入力について線形な形式）が得られます。
 
 <a id="def-rcg2-distance-hessian"></a>
 
@@ -248,7 +248,7 @@ $$
 
 $h(0)=h(L)=0$ だから $h\equiv0$ です。
 
-$u=\dot\gamma(0)$ とし、第1節の [距離の滑らかさの定理](#thm-rcg2-distance-regularity)の局所逆写像 $\psi$ に対応させ、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。ここで $v'(0)=dv/ds(0)$ は固定ベクトル空間 $T_pM$ での通常の $s$ 微分です。
+$u=\dot\gamma(0)$ とし、第1節の [切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の局所逆写像 $\psi$ に対応させ、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。ここで $v'(0)=dv/ds(0)$ は固定ベクトル空間 $T_pM$ での通常の $s$ 微分です。
 
 [指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。
 
@@ -258,7 +258,7 @@ $$
 J_F(0)=0,\qquad J_F(L)=(d\exp_p)_{Lu}v'(0)=X.
 $$
 
-端点条件の一意性から $J_F=J$ です。$s$ が十分小さければ $v(s)$ は第1節の逆写像の定義域 $U$ に属し、各終点までの放射測地線は最短です。[距離の勾配の公式](#thm-rcg2-distance-regularity)より $\partial_t F(s,L)=\nabla r(F(s,L))$ です。以下の $D/\partial s,D/\partial t$ はそれぞれ他方を固定した曲線に沿う共変微分です。
+端点条件の一意性から $J_F=J$ です。$s$ が十分小さければ $v(s)$ は第1節の逆写像の定義域 $U$ に属し、各終点までの放射測地線は最短です。[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の勾配公式より $\partial_t F(s,L)=\nabla r(F(s,L))$ です。以下の $D/\partial s,D/\partial t$ はそれぞれ他方を固定した曲線に沿う共変微分です。
 
 捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
 
