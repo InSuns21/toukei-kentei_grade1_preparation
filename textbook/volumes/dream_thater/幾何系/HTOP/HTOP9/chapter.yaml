@@ -1,0 +1,26 @@
+id: HTOP9
+title: "安定ホモトピー群・スペクトルの入口"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP8, HTOP7]
+official_scope: []
+learning_objectives:
+  - 可換群の列の直極限を代表と同値関係から構成できる
+  - 末尾の直極限と安定化の同型を証明できる
+  - 球面の安定範囲を導出し零次と一次と負次数の群を計算できる
+  - 逐次スペクトルの構造写像からホモトピー群を構成し構造写像の役割を説明できる
+definitions:
+  - { id: HTOP9-DEF-01, name: 可換群の列の直極限 }
+  - { id: HTOP9-DEF-02, name: 球面の安定ホモトピー群 }
+  - { id: HTOP9-DEF-03, name: 逐次スペクトル }
+  - { id: HTOP9-DEF-04, name: 逐次スペクトルのホモトピー群 }
+theorems:
+  - { id: HTOP9-THM-01, name: 直極限の構成と普遍性 }
+  - { id: HTOP9-THM-02, name: 直極限の末尾と安定化 }
+  - { id: HTOP9-THM-03, name: 安定球面群の計算範囲 }
+canonical_examples: [整数から剰余群への列, 球面スペクトル, 定値構造写像の列]
+problem_patterns: [HTOP9-A1, HTOP9-A2, HTOP9-A3, HTOP9-A4, HTOP9-B1, HTOP9-B2, HTOP9-B3, HTOP9-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

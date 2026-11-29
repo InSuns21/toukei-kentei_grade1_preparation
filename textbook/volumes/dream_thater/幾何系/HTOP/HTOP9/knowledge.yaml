@@ -1,0 +1,41 @@
+chapter: HTOP9
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP8, HTOP7]
+forward_references: []
+concepts:
+  - id: htop.sequential-group-colimit
+    name: 可換群の列の直極限
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: htop.sequential-colimit-universal
+    name: 直極限の構成と普遍性
+    kind: theorem
+    introduction: formal
+    requires: [htop.sequential-group-colimit]
+  - id: htop.sequential-colimit-tail
+    name: 直極限の末尾と安定化
+    kind: theorem
+    introduction: formal
+    requires: [htop.sequential-group-colimit]
+  - id: htop.stable-sphere-group
+    name: 球面の安定ホモトピー群
+    kind: definition
+    introduction: formal
+    requires: [htop.sequential-group-colimit, htop.suspension-map, htop.group]
+  - id: htop.stable-sphere-computation
+    name: 安定球面群の計算範囲
+    kind: theorem
+    introduction: formal
+    requires: [htop.stable-sphere-group, htop.sequential-colimit-tail, htop.sphere-stable-range, htop.cellular-approximation]
+  - id: htop.sequential-spectrum
+    name: 逐次スペクトル
+    kind: definition
+    introduction: formal
+    requires: [htop.reduced-suspension]
+  - id: htop.spectrum-homotopy-group
+    name: 逐次スペクトルのホモトピー群
+    kind: definition
+    introduction: formal
+    requires: [htop.sequential-spectrum, htop.sequential-group-colimit, htop.suspension-map, htop.group]
