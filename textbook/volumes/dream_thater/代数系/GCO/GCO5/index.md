@@ -6,9 +6,13 @@
 
 ## 1. 有限係数の双対を作る
 
-体 $K$ の分離閉包を $K^s$、絶対 Galois 群を $G_K$ とする。$H^i(K,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の $H^i(G_K,M)$ の略記である。$M$ は有限の [離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) とし、その位数 $n$ は $K$ で可逆と仮定する。ここで可逆とは標数が正ならその標数が $n$ を割らないことであり、剰余標数に関する条件ではない。
+体 $K$ の分離閉包を $K^s$、絶対 Galois 群を $G_K$ とする。$H^i(K,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の $H^i(G_K,M)$ の略記である。
 
-$M$ の元 $m$ を数値で測るため、$M$ から $(K^s)^\times$ への群準同型を集める。$nm=0$ なので、任意の準同型 $\phi$ について $\phi(m)^n=1$。値は [1のn乗根のGalois加群](../GCO4/index.md#def-gco4-roots) $\mu_n$ に入る。測る対象と値の両方が Galois 作用で動くので、準同型自身にも両方を反映した作用を入れる必要がある。
+$M$ は有限の [離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) とし、その位数 $n$ は $K$ で可逆と仮定する。ここで可逆とは標数が正ならその標数が $n$ を割らないことであり、剰余標数に関する条件ではない。
+
+$M$ の元 $m$ を数値で測るため、$M$ から $(K^s)^\times$ への群準同型を集める。
+
+$nm=0$ なので、任意の準同型 $\phi$ について $\phi(m)^n=1$。値は [1のn乗根のGalois加群](../GCO4/index.md#def-gco4-roots) $\mu_n$ に入る。測る対象と値の両方が Galois 作用で動くので、準同型自身にも両方を反映した作用を入れる必要がある。
 
 <a id="def-gco5-cartier-dual"></a>
 
@@ -76,7 +80,11 @@ $$
 群の積・作用・余鎖・離散係数の写像はいずれも連続なので、この積も連続である。
 
 <!-- definition-example-start: def-gco5-cup -->
-**定義の確認**： $G=C_2=\{1,s\}$、$A=\mathbb Z/2\mathbb Z$、$B=T=\mathbb Z/3\mathbb Z$ とすると非零の双加法写像は作れない（値は2倍でも3倍でも零になるため）。非零の例として $A=\mathbb Z/3\mathbb Z$ を自明作用、$B=T=\mathbb Z/3\mathbb Z$ を符号反転作用とし、$P(a,b)=ab$ とする。これは剰余類上で定義され、両変数の加法性と $P(a,-b)=-P(a,b)$ を満たす。一次余鎖 $f,h$ を $f(1)=h(1)=0,f(s)=h(s)=1$ とする。有限群なので連続であり、
+**定義の確認**： $G=C_2=\{1,s\}$、$A=\mathbb Z/2\mathbb Z$、$B=T=\mathbb Z/3\mathbb Z$ とすると非零の双加法写像は作れない（値は2倍でも3倍でも零になるため）。
+
+非零の例として $A=\mathbb Z/3\mathbb Z$ を自明作用、$B=T=\mathbb Z/3\mathbb Z$ を符号反転作用とし、$P(a,b)=ab$ とする。これは剰余類上で定義され、両変数の加法性と $P(a,-b)=-P(a,b)$ を満たす。
+
+一次余鎖 $f,h$ を $f(1)=h(1)=0,f(s)=h(s)=1$ とする。有限群なので連続であり、
 $$
 (f\smile h)(s,s)=P(1,s1)=P(1,-1)=2
 $$
@@ -161,7 +169,11 @@ $$
 
 $K$ を有限剰余体を持つ非 Archimedes 完備離散付値体とする。二つの有限加群の類から得た二次の類は [Brauer群と二次Galoisコホモロジーの同定](../GCO4/index.md#thm-gco4-brauer-cohomology) により Brauer 類となる。[局所不変写像](../GCO4/index.md#thm-gco4-local-invariant) を適用すると、有理数の整数を法とする剰余類として値が得られる。
 
-有限可換群 $A$ に対する指標全体の群を $A^*=\operatorname{Hom}(A,\mathbb Q/\mathbb Z)$ と書く。$M^D$ は Galois 作用を持つ係数群の双対であり、$A^*$ は普通の可換群の双対である。二つの有限群の双加法写像が完全であるとは、片側の元を固定して他方の指標を作る二つの写像がともに同型であることをいう。例えば $\mathbb Z/3\mathbb Z$ 同士の積 $([a],[b])\mapsto ab/3+\mathbb Z$ では、指標は生成元の像 $0,1/3,2/3$ で一意に定まるので、両側の対応は同型である。
+有限可換群 $A$ に対する指標全体の群を $A^*=\operatorname{Hom}(A,\mathbb Q/\mathbb Z)$ と書く。$M^D$ は Galois 作用を持つ係数群の双対であり、$A^*$ は普通の可換群の双対である。
+
+二つの有限群の双加法写像が完全であるとは、片側の元を固定して他方の指標を作る二つの写像がともに同型であることをいう。
+
+例えば $\mathbb Z/3\mathbb Z$ 同士の積 $([a],[b])\mapsto ab/3+\mathbb Z$ では、指標は生成元の像 $0,1/3,2/3$ で一意に定まるので、両側の対応は同型である。
 
 <a id="thm-gco5-local-duality"></a>
 
@@ -190,11 +202,19 @@ $$
 
 標数0の $p$ 進体では $p$ べき位数の有限加群にも適用できる。標数 $p$ の体で位数が $p$ の加群にはこの定式化を適用しない。例えば $\mathbb F_p((t))$ では $\mu_p=\{1\}$ なので、自明作用の $\mathbb Z/p\mathbb Z$ の双対が零になり、次数0の非零群を検出できない。
 
-例えば $M=\mathbb Z/n\mathbb Z$ の自明作用を取ると、第1節で双対は $\mu_n$ であることを確かめた。$H^0(K,M)=\mathbb Z/n\mathbb Z$ なので、$i=0$ の完全性により $H^2(K,\mu_n)\simeq\mathbb Z/n\mathbb Z$ となる。指標の生成元での値は $j/n+\mathbb Z$（$0\le j<n$）である。さらに $i=1$ では [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) と合わせて、$H^1(K,\mathbb Z/n\mathbb Z)$ が $K^\times/(K^\times)^n$ の指標群と同型になる。
+例えば $M=\mathbb Z/n\mathbb Z$ の自明作用を取ると、第1節で双対は $\mu_n$ であることを確かめた。
+
+$H^0(K,M)=\mathbb Z/n\mathbb Z$ なので、$i=0$ の完全性により $H^2(K,\mu_n)\simeq\mathbb Z/n\mathbb Z$ となる。指標の生成元での値は $j/n+\mathbb Z$（$0\le j<n$）である。
+
+さらに $i=1$ では [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) と合わせて、$H^1(K,\mathbb Z/n\mathbb Z)$ が $K^\times/(K^\times)^n$ の指標群と同型になる。
 
 ## 4. 非分岐の指標で付値を読む
 
-ここでは $K$ を $\mathbb Q_p$ の有限拡大とし、$n\ge1$ とする。$K$ の非分岐 $n$ 次拡大 $E$ の Galois 群は算術的 Frobenius $F$ が生成する（[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift)）。$G_K$ からこの有限商を経由して $F$ を $1\bmod n$ へ送る連続準同型 $\chi$ を取る。このように非分岐拡大の Galois 群を経由する指標を非分岐指標という。
+ここでは $K$ を $\mathbb Q_p$ の有限拡大とし、$n\ge1$ とする。
+
+$K$ の非分岐 $n$ 次拡大 $E$ の Galois 群は算術的 Frobenius $F$ が生成する（[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift)）。
+
+$G_K$ からこの有限商を経由して $F$ を $1\bmod n$ へ送る連続準同型 $\chi$ を取る。このように非分岐拡大の Galois 群を経由する指標を非分岐指標という。
 
 自明作用の係数では一次余サイクル条件は準同型条件で、余境界は零である。従って $\chi$ は $H^1(K,\mathbb Z/n\mathbb Z)$ の類を定める。$a\in K^\times$ の Kummer 類を $\kappa(a)$ と書く。
 
@@ -218,7 +238,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$n=1$ のとき係数は零群で、右辺も整数の類なので零。$n>1$ とする。[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) で $b^n=a$ となる $b\in K^s$ を選び、$z(g)=g(b)/b$ とする。$\ell(g)$ を $\chi(g)$ の最小非負整数代表とする。$\chi$ は準同型だから
+$n=1$ のとき係数は零群で、右辺も整数の類なので零。$n>1$ とする。
+
+[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) で $b^n=a$ となる $b\in K^s$ を選び、$z(g)=g(b)/b$ とする。
+
+$\ell(g)$ を $\chi(g)$ の最小非負整数代表とする。$\chi$ は準同型だから
 $$
 \ell(g)+\ell(k)-\ell(gk)=n c(g,k),\qquad
 c(g,k)=\left\lfloor\frac{\ell(g)+\ell(k)}n\right\rfloor.
@@ -251,7 +275,11 @@ $$
 [局所不変写像](../GCO4/index.md#thm-gco4-local-invariant) に $d=n$、パラメータ $a$、算術的 Frobenius $F$ を代入すると $v_K(a)/n+\mathbb Z$ を得る。
 <!-- proof-end -->
 
-一様化元 $\pi$ は $v_K(\pi)=1$ なので値は $1/n+\mathbb Z$、単元 $u$ は $v_K(u)=0$ なので値は零である。従って $\chi$ が生成する巡回部分群と $\pi$ の Kummer 類が生成する巡回部分群の間の制限されたペアリングは完全である。実際、両方の位数は $n$。前者は準同型の像、後者は $n$ 乗元の付値が $n$ の倍数であることから分かる。任意の整数 $i,j$ について値は $ij/n+\mathbb Z$ となる。
+一様化元 $\pi$ は $v_K(\pi)=1$ なので値は $1/n+\mathbb Z$、単元 $u$ は $v_K(u)=0$ なので値は零である。
+
+従って $\chi$ が生成する巡回部分群と $\pi$ の Kummer 類が生成する巡回部分群の間の制限されたペアリングは完全である。実際、両方の位数は $n$。前者は準同型の像、後者は $n$ 乗元の付値が $n$ の倍数であることから分かる。
+
+任意の整数 $i,j$ について値は $ij/n+\mathbb Z$ となる。
 
 これは全一次群が巡回であるという主張ではない。非分岐の指標は単元部分を検出しないため、他の指標が必要になる。
 
@@ -274,7 +302,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco5-annihilator -->
-**定義の確認**： $A=B=\mathbb Z/6\mathbb Z$、$P([a],[b])=ab/6+\mathbb Z$ とする。$a$ または $b$ を6だけ変えると値は整数だけ変わるので定義され、双加法性も満たす。$L=\{0,3\}$ なら零元の条件は常に成立し、$3b/6$ が整数である条件は $b$ が偶数であること。従って $L^\perp=\{0,2,4\}$。これは加法と逆元で閉じている。一般にも $P(l,b-b')=P(l,b)-P(l,b')$ なので直交補は部分群になる。
+**定義の確認**： $A=B=\mathbb Z/6\mathbb Z$、$P([a],[b])=ab/6+\mathbb Z$ とする。$a$ または $b$ を6だけ変えると値は整数だけ変わるので定義され、双加法性も満たす。
+
+$L=\{0,3\}$ なら零元の条件は常に成立し、$3b/6$ が整数である条件は $b$ が偶数であること。従って $L^\perp=\{0,2,4\}$。これは加法と逆元で閉じている。
+
+一般にも $P(l,b-b')=P(l,b)-P(l,b')$ なので直交補は部分群になる。
 <!-- definition-example-end -->
 
 <a id="thm-gco5-annihilator-size"></a>
@@ -299,7 +331,13 @@ $$
 
 まず任意の有限可換群 $C$ について $|C^*|=|C|$ を示す。$\mathbb Q/\mathbb Z$ は $m>0$ に対して $r+\mathbb Z$ の $m$ 倍の逆像として $r/m+\mathbb Z$ を持つ。[整数加群の可除性と入射性](../../../基礎論系/CATB/CATB7-05/index.md#prop-catb7-05-divisible-injective) により任意の部分群からの指標を全体に延長できる。
 
-$C$ が零群なら指標は零写像だけで位数1。非零群から非零元を一つ取り、その生成する巡回部分群 $D$ の位数を $d>1$ とする。$D$ の指標は生成元の像 $j/d+\mathbb Z$ によって決まり $d$ 個ある。制限写像 $C^*\to D^*$ は上の延長性で全射である。その核は $D$ において零になる指標であり、商写像 $C\to C/D$ を経由する指標と一対一に対応する。実際、$c+D\mapsto\phi(c)$ は $\phi|_D=0$ により定義され、逆に商の指標を引き戻せば元に戻る。各ファイバーは核の剰余類なので
+$C$ が零群なら指標は零写像だけで位数1。
+
+非零群から非零元を一つ取り、その生成する巡回部分群 $D$ の位数を $d>1$ とする。$D$ の指標は生成元の像 $j/d+\mathbb Z$ によって決まり $d$ 個ある。制限写像 $C^*\to D^*$ は上の延長性で全射である。
+
+その核は $D$ において零になる指標であり、商写像 $C\to C/D$ を経由する指標と一対一に対応する。
+
+実際、$c+D\mapsto\phi(c)$ は $\phi|_D=0$ により定義され、逆に商の指標を引き戻せば元に戻る。各ファイバーは核の剰余類なので
 $$
 |C^*|=|(C/D)^*|\cdot d.
 $$
@@ -316,7 +354,9 @@ $$
 有限群の包含と位数の一致から等号が従う。包含の反転は、$L_2$ の全元と値が零ならその部分群 $L_1$ の全元とも零であることから従う。
 <!-- proof-end -->
 
-[局所Tate双対性](#thm-gco5-local-duality) によって $A=H^1(K,M)$、$B=H^1(K,M^D)$ とすれば、この位数公式が使える。局所条件を緩める（$L$ を大きくする）と双対側の条件は厳しくなる。完全性がなければ例えば $A=B=\mathbb Z/3\mathbb Z$ の零ペアリングで $L=A$ とすると $L^\perp=B$ となり、位数公式は成立しない。
+[局所Tate双対性](#thm-gco5-local-duality) によって $A=H^1(K,M)$、$B=H^1(K,M^D)$ とすれば、この位数公式が使える。局所条件を緩める（$L$ を大きくする）と双対側の条件は厳しくなる。
+
+完全性がなければ例えば $A=B=\mathbb Z/3\mathbb Z$ の零ペアリングで $L=A$ とすると $L^\perp=B$ となり、位数公式は成立しない。
 
 ## 6. 演習と詳細解答
 
@@ -327,7 +367,13 @@ $$
 $K=\mathbb Q_3$、自明作用の $M=\mathbb Z/4\mathbb Z$ とする。$\phi([1])=i$（$i^2=-1$）で定まる準同型について、$i$ を $-i$ に移す $g\in G_K$ による $g\phi$ の $[2],[3]$ での値を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [有限Galois加群のCartier双対](#def-gco5-cartier-dual) の作用により $g^{-1}[j]=[j]$ だから $(g\phi)([j])=g(i^j)=(-i)^j$。従って $[2]$ で $-1$、$[3]$ で $i$。$[1]$ の像は $-i$ なので $\phi$ とは異なる。$(-i)^4=1$ であり、剰余類を変えても値は変わらない。
+**詳細解答。** [有限Galois加群のCartier双対](#def-gco5-cartier-dual) の作用により $g^{-1}[j]=[j]$ だから
+
+$
+(g\phi)([j])=g(i^j)=(-i)^j.
+$
+
+従って $[2]$ で $-1$、$[3]$ で $i$。$[1]$ の像は $-i$ なので $\phi$ とは異なる。$(-i)^4=1$ であり、剰余類を変えても値は変わらない。
 <!-- solution-end -->
 
 ### GCO5-A02 零次と二次
@@ -337,7 +383,9 @@ $K=\mathbb Q_3$、自明作用の $M=\mathbb Z/4\mathbb Z$ とする。$\phi([1]
 $K/\mathbb Q_p$ を有限拡大、$M=\mathbb Z/5\mathbb Z$ を自明作用とする。$H^0(K,M)$ と $H^2(K,M^D)$ の位数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の次数0は固定元全体なので $H^0(K,M)=M$。$K$ は標数0で $|M|=5$ は可逆。[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により、第二群は第一群の指標群と同型である。生成元の像は $5r=0$ を満たす $j/5+\mathbb Z$（$j=0,\ldots,4$）に限られ、それぞれ一意な指標を定める。両群とも位数5。
+**詳細解答。** [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) の次数0は固定元全体なので $H^0(K,M)=M$。$K$ は標数0で $|M|=5$ は可逆。
+
+[局所Tate双対性](#thm-gco5-local-duality) の $i=0$ の完全性により、第二群は第一群の指標群と同型である。生成元の像は $5r=0$ を満たす $j/5+\mathbb Z$（$j=0,\ldots,4$）に限られ、それぞれ一意な指標を定める。両群とも位数5。
 <!-- solution-end -->
 
 ### GCO5-A03 付値と局所ペアリング
@@ -357,7 +405,9 @@ $K/\mathbb Q_p$ を有限拡大、$\chi$ を非分岐5次拡大の算術的 Frob
 $A=B=\mathbb Z/12\mathbb Z$、$P(a,b)=ab/12+\mathbb Z$、$L=\langle4\rangle$ とする。$L^\perp$ と二重直交補を直接求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $L=\{0,4,8\}$。[有限群のペアリングに関する直交補](#def-gco5-annihilator) の条件は生成元4に対する $4b/12\in\mathbb Z$ と同値である（他の元は4の倍数）。従って $b$ は3の倍数で $L^\perp=\{0,3,6,9\}$。今度は生成元3について $3a/12$ が整数となる条件を解くと $4\mid a$、従って二重直交補は $\{0,4,8\}=L$。位数の積は $3\cdot4=12$ である。
+**詳細解答。** $L=\{0,4,8\}$。[有限群のペアリングに関する直交補](#def-gco5-annihilator) の条件は生成元4に対する $4b/12\in\mathbb Z$ と同値である（他の元は4の倍数）。
+
+従って $b$ は3の倍数で $L^\perp=\{0,3,6,9\}$。今度は生成元3について $3a/12$ が整数となる条件を解くと $4\mid a$、従って二重直交補は $\{0,4,8\}=L$。位数の積は $3\cdot4=12$ である。
 <!-- solution-end -->
 
 ### GCO5-B01 一次同士の微分則
@@ -401,7 +451,11 @@ $f$ と $h$ をそれぞれ次数1の余サイクル、$u$ を第一係数加群
 $$
 du\smile h+f\smile dv+du\smile dv.
 $$
-[Galois余鎖のカップ積の微分則](#thm-gco5-leibniz) を $u,h$ に適用すると $d(u\smile h)=du\smile h$（$dh=0$）。$f,v$ に適用すると $d(f\smile v)=-f\smile dv$（$df=0$、次数1）。さらに [連続コチェイン微分の二乗零](../GCO1/index.md#thm-gco1-square-zero) により $d(dv)=0$ だから $d(u\smile dv)=du\smile dv$。従って差は
+[Galois余鎖のカップ積の微分則](#thm-gco5-leibniz) を $u,h$ に適用すると $d(u\smile h)=du\smile h$（$dh=0$）。
+
+$f,v$ に適用すると $d(f\smile v)=-f\smile dv$（$df=0$、次数1）。
+
+さらに [連続コチェイン微分の二乗零](../GCO1/index.md#thm-gco1-square-zero) により $d(dv)=0$ だから $d(u\smile dv)=du\smile dv$。従って差は
 $$
 d(u\smile h-f\smile v+u\smile dv).
 $$
@@ -415,7 +469,13 @@ $$
 $K=\mathbb F_p((t))$、自明作用の $M=\mathbb Z/p\mathbb Z$ に対し、同じ準同型群による双対を形式的に作る。$H^0(K,M)$ と $H^2(K,M^D)$ を求め、完全性を妨げる条件を説明せよ。
 
 <!-- solution-start -->
-**詳細解答。** 標数 $p$ では $X^p-1=(X-1)^p$ だから $(K^s)^\times$ の $p$ 乗して1になる元は1だけである。任意の準同型 $\phi$ の生成元の像は $\phi([1])^p=1$ を満たすので $\phi([1])=1$、従って $M^D$ は零群。零係数の余鎖は全次数で零なので $H^2(K,M^D)=0$。一方自明作用では $H^0(K,M)=M$ であり位数 $p$。零群とのペアリングでは非零元が一つも検出できない。[局所Tate双対性](#thm-gco5-local-duality) の位数が体で可逆という仮定が失われたためである。剰余標数だけが $p$ である標数0の局所体とは区別する。
+**詳細解答。** 標数 $p$ では $X^p-1=(X-1)^p$ だから $(K^s)^\times$ の $p$ 乗して1になる元は1だけである。
+
+任意の準同型 $\phi$ の生成元の像は $\phi([1])^p=1$ を満たすので $\phi([1])=1$、従って $M^D$ は零群。
+
+零係数の余鎖は全次数で零なので $H^2(K,M^D)=0$。一方自明作用では $H^0(K,M)=M$ であり位数 $p$。
+
+零群とのペアリングでは非零元が一つも検出できない。[局所Tate双対性](#thm-gco5-local-duality) の位数が体で可逆という仮定が失われたためである。剰余標数だけが $p$ である標数0の局所体とは区別する。
 <!-- solution-end -->
 
 ### GCO5-B04 巡回部分群と単元条件
@@ -425,7 +485,17 @@ $K=\mathbb F_p((t))$、自明作用の $M=\mathbb Z/p\mathbb Z$ に対し、同�
 $K/\mathbb Q_p$ を有限拡大、$n=6$ とする。非分岐指標 $\chi$ と一様化元の Kummer 類 $\kappa(\pi)$ が生成する二つの巡回部分群の間のペアリングを考える。第一群の部分群 $L=\langle2\chi\rangle$ の第二群内での直交補を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) から $\langle2\chi,j\kappa(\pi)\rangle=2j/6+\mathbb Z$。生成元 $2\chi$ で零ならその倍数全てで零であり、条件は $3\mid j$。$j$ は法6なので $j=0,3$。直交補は $\langle3\kappa(\pi)\rangle$ で位数2。第一群の $L$ は位数3で、積 $3\cdot2=6$ は [完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) と一致する。ここで第二群全体を $H^1(K,\mu_6)$ に変えるなら単元の Kummer 類も直交補に入る。巡回部分群内での答えと区別する。
+**詳細解答。** [非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) から
+
+$
+\langle2\chi,j\kappa(\pi)\rangle=2j/6+\mathbb Z.
+$
+
+生成元 $2\chi$ で零ならその倍数全てで零であり、条件は $3\mid j$。$j$ は法6なので $j=0,3$。直交補は $\langle3\kappa(\pi)\rangle$ で位数2。
+
+第一群の $L$ は位数3で、積 $3\cdot2=6$ は [完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) と一致する。
+
+ここで第二群全体を $H^1(K,\mu_6)$ に変えるなら単元の Kummer 類も直交補に入る。巡回部分群内での答えと区別する。
 <!-- solution-end -->
 
 ### GCO5-C01 局所条件の比較
@@ -443,15 +513,31 @@ $K/\mathbb Q_p$ を有限拡大、$n\ge2$、$A=H^1(K,\mathbb Z/n\mathbb Z)$、$B
 $$
 \kappa(a)=j\kappa(\pi)+\kappa(u).
 $$
-付値を法 $n$ で取る写像は $n$ 乗元を零へ送り、$B$ 上の準同型となる。$\pi$ の像は1なので全射である。核では $j=0$ で単元の類になり、単元の類は付値0なので逆の包含も成立する。従って核は $U$、商 $B/U$ は $\mathbb Z/n\mathbb Z$ と同型で位数 $n$。
+付値を法 $n$ で取る写像は $n$ 乗元を零へ送り、$B$ 上の準同型となる。$\pi$ の像は1なので全射である。
 
-第2問。[非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) を単元 $u$ に適用すると $\langle\chi,\kappa(u)\rangle=v_K(u)/n+\mathbb Z=0$。双加法性により $\langle\chi\rangle\subseteq U^\perp$。指標 $\chi$ は生成元値が1であり、自明作用なので余境界は零。よって位数 $n$ の元である。標数0かつ有限係数だから [局所Tate双対性](#thm-gco5-local-duality) を $i=1$ で適用できる。その完全性と [完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) により
+核では $j=0$ で単元の類になり、単元の類は付値0なので逆の包含も成立する。従って核は $U$、商 $B/U$ は $\mathbb Z/n\mathbb Z$ と同型で位数 $n$。
+
+第2問。[非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) を単元 $u$ に適用すると
+
+$
+\langle\chi,\kappa(u)\rangle=v_K(u)/n+\mathbb Z=0.
+$
+
+双加法性により $\langle\chi\rangle\subseteq U^\perp$。指標 $\chi$ は生成元値が1であり、自明作用なので余境界は零。よって位数 $n$ の元である。
+
+標数0かつ有限係数だから [局所Tate双対性](#thm-gco5-local-duality) を $i=1$ で適用できる。その完全性と [完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) により
 $$
 |U^\perp|=|B|/|U|=|B/U|=n.
 $$
 包含と位数が一致するため $U^\perp=\langle\chi\rangle$。
 
-第3問。[完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) を用いて $L^\perp=(U^\perp)^\perp=U$。零部分群の直交補は $B$ 全体だから、双対条件は $B$ から $U$ に縮まり、その指数は $[B:U]=n$。第一群で増えた位数の因子 $|L|=n$ と一致する。この対応は単元群の具体的な構造を分類しなくても求められる。
+第3問。[完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) を用いて
+
+$
+L^\perp=(U^\perp)^\perp=U.
+$
+
+零部分群の直交補は $B$ 全体だから、双対条件は $B$ から $U$ に縮まり、その指数は $[B:U]=n$。第一群で増えた位数の因子 $|L|=n$ と一致する。この対応は単元群の具体的な構造を分類しなくても求められる。
 <!-- solution-end -->
 
 ## 7. まとめと次講
