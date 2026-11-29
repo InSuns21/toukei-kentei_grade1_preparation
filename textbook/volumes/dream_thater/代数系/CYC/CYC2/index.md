@@ -69,7 +69,17 @@ e_j=(f_i/f_j)e_i.
 $$
 例えば $f_i=x$ が全体で使えるとき、$1/x$ は可逆層の大域基底です。$x=0$ に極を持つ有理関数表示でも、その層の中では正則な基底です。
 
-[Cartier因子類と可逆層の同型類](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により、Cartier因子を主Cartier因子で割ると線束のテンソル積による群 $\operatorname{Pic}(X)$ になります。この既出の証明は整多様体の生成点の関数体上で非零基底を選ぶもので、高次元でも通用します。具体的に線束の局所基底 $b_i$ と有理切断 $s=h_i b_i$ を取ると、$b_j=g_{ij}b_i$ に対して $h_i/h_j=g_{ij}$ です。従って $h_i$ を局所方程式とする因子が元の線束を復元します。有理切断を $as$ に変えると局所方程式は $ah_i$ になり、主因子だけ変わります。
+[Cartier因子類と可逆層の同型類](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により、Cartier因子を主Cartier因子で割ると線束のテンソル積による群 $\operatorname{Pic}(X)$ になります。この既出の証明は整多様体の生成点の関数体上で非零基底を選ぶもので、高次元でも通用します。
+
+具体的に線束の局所基底 $b_i$ と有理切断 $s=h_i b_i$ を取ります。重なりでの基底変換から
+
+$$
+b_j=g_{ij}b_i,\qquad h_i/h_j=g_{ij}
+$$
+
+となります。従って $h_i$ を局所方程式とする因子が元の線束を復元します。
+
+有理切断を $as$ に変えると局所方程式は $ah_i$ になり、主因子だけ変わります。
 
 [余次元1のChow群の因子表示](#prop-cyc2-chow-divisor)と[Cartier因子の余次元1サイクル](#prop-cyc2-cartier-cycle)を合わせれば、線束の同型類からChow群への準同型が得られます。次の問いはこれが逆に戻れるかどうかです。
 
@@ -115,7 +125,15 @@ $$
 $$
 f=u\prod_{\pi}\pi^{m_\pi}
 $$
-と書けます。$u$ は単元、$m_\pi$ は有限個を除き零の整数です。$A_{(\pi)}$ では他の素元は単元なので $f$ は $\pi^{m_\pi}$ の単元倍になります。$A_{(\pi)}/(\pi)$ は剰余体で長さ1です。[商の長さの補題](../CYC1/index.md#lem-cyc1-length)を繰り返して $\ell(A_{(\pi)}/(\pi^a))=a$（$a\ge0$）を得ます。負の指数も[長さによる位数](../CYC1/index.md#def-cyc1-length-order)で分母の長さを引けば $m_\pi$ となります。全て零なら $f=u$ です。
+と書けます。$u$ は単元、$m_\pi$ は有限個を除き零の整数です。$A_{(\pi)}$ では他の素元は単元なので $f$ は $\pi^{m_\pi}$ の単元倍になります。
+
+$A_{(\pi)}/(\pi)$ は剰余体で長さ1です。[商の長さの補題](../CYC1/index.md#lem-cyc1-length)を繰り返して
+
+$$
+\ell(A_{(\pi)}/(\pi^a))=a\qquad(a\ge0)
+$$
+
+を得ます。負の指数も[長さによる位数](../CYC1/index.md#def-cyc1-length-order)で分母の長さを引けば $m_\pi$ となります。全て零なら $f=u$ です。
 <!-- proof-end -->
 
 例えば $A=k[x,y]_{(x,y)}$ の分数 $x^2/y$ は $(x)$ で位数2、$(y)$ で位数 $-1$ です。その他の高さ1の素イデアルで位数は零です。
@@ -203,7 +221,15 @@ $R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v
 $
 q^m+a_{m-1}q^{m-1}+\cdots+a_0=0,\qquad m\ge1
 $
-を満たせば $q$ は元の環に属します。この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。$q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じ整方程式を $k[s,t]$ 上で満たします。多項式環はUFDなので正規です（既約な分母の素元があれば整方程式の最高次項を分母で払ったときその素元が分子を割ってしまう矛盾が生じます）。従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
+を満たせば $q$ は元の環に属します。
+
+この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。
+
+$q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じ整方程式を $k[s,t]$ 上で満たします。
+
+多項式環はUFDなので正規です（既約な分母の素元があれば整方程式の最高次項を分母で払ったときその素元が分子を割ってしまう矛盾が生じます）。
+
+従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
 
 原点では極大イデアル $\mathfrak m=(u,v,w)$ に対し、$\mathfrak m/\mathfrak m^2$ に $u,v,w$ の独立な3つの像があり、局所環の次元は2です。実際、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により $\dim R=2$ です。素イデアル鎖 $(0)\subsetneq(u,v)\subsetneq\mathfrak m$ が原点の局所環にも残るので、その次元も2です。原点の局所環は正則でなく、従って滑らかではありません。
 
@@ -238,7 +264,19 @@ $$
 
 $A=R_{\mathfrak m}$ とします。$R$ が正規であることは上で確認しました。局所化も正規です。実際、局所化環上の整方程式の係数の分母を共通の元 $d\notin\mathfrak m$ で払えば、$dq$ に対する $R$ 上の整方程式が得られるので $dq\in R$、従って $q\in A$ です。
 
-仮に原点を含む開集合上のCartier因子の局所方程式 $f$ が $[L]$ を与えるとします。$A$ の高さ1の点は原点を含む曲線の生成点に対応し、どれもその開集合に入ります。各点で[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity)を使うと、$f^2/u$ の位数は $L$ で $2\cdot1-2=0$、他の点でも $0$ です。従って $a=f^2/u\in A^\times$ です。$f$ は $T^2-au=0$ を満たすので正規性から $f\in A$ です。$f^2=au\in\mathfrak m A$ なので $f\in\mathfrak m A$、ゆえに $f^2\in\mathfrak m^2 A$ です。しかし $a$ は単元で、$u\notin\mathfrak m^2 A$（定義関係は次数2であり一次の関係はない）なので $au\notin\mathfrak m^2 A$ です。矛盾です。
+仮に原点を含む開集合上のCartier因子の局所方程式 $f$ が $[L]$ を与えるとします。$A$ の高さ1の点は原点を含む曲線の生成点に対応し、どれもその開集合に入ります。
+
+各点で[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity)を使うと、$f^2/u$ の位数は $L$ で $2\cdot1-2=0$、他の点でも $0$ です。従って $a=f^2/u\in A^\times$ です。
+
+$f$ は $T^2-au=0$ を満たすので正規性から $f\in A$ です。従って
+
+$$
+f^2=au\in\mathfrak m A
+$$
+
+なので $f\in\mathfrak m A$、ゆえに $f^2\in\mathfrak m^2 A$ です。
+
+しかし $a$ は単元で、$u\notin\mathfrak m^2 A$（定義関係は次数2であり一次の関係はない）なので $au\notin\mathfrak m^2 A$ です。矛盾です。
 
 もしChow類 $[L]$ が線束の像なら、[余次元1のChow群の因子表示](#prop-cyc2-chow-divisor)により、あるCartier因子 $D$ と $h\in K^\times$ が存在して
 $$
@@ -319,7 +357,19 @@ $M$ の生成点では $u$ は単元で $w=v^2/u$ です。$R[u^{-1}]=k[u,u^{-1}
 <!-- solution-start -->
 ### 詳細解答
 
-$k[x,y]$ はUFDです。高さ1の素イデアル $\mathfrak p$ は非零元の素元分解からある素元 $p$ を含みます。高さ1なので $(0)\subsetneq(p)\subseteq\mathfrak p$ の最後は等号です。従って任意の因子は $\sum_i n_i[V(p_i)]$ と書けます。$f=\prod_i p_i^{n_i}$ を取れば、各生成点で該当する $p_i$ のみが非単元となり、[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から位数は $n_i$ です。他の生成点では全て単元です。よって任意の因子は $\operatorname{div}(f)$ であり $CH^1(\mathbb A^2)=0$ です。各局所環もUFDなので[Cartier因子とWeil因子の同型](#thm-cyc2-cartier-weil)と[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により $\operatorname{Pic}(\mathbb A^2)=0$ です。
+$k[x,y]$ はUFDです。高さ1の素イデアル $\mathfrak p$ は非零元の素元分解からある素元 $p$ を含みます。高さ1なので $(0)\subsetneq(p)\subseteq\mathfrak p$ の最後は等号です。
+
+従って任意の因子は $\sum_i n_i[V(p_i)]$ と書けます。ここで
+
+$$
+f=\prod_i p_i^{n_i}
+$$
+
+を取れば、各生成点で該当する $p_i$ のみが非単元となり、[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から位数は $n_i$ です。他の生成点では全て単元です。
+
+よって任意の因子は $\operatorname{div}(f)$ であり $CH^1(\mathbb A^2)=0$ です。
+
+各局所環もUFDなので[Cartier因子とWeil因子の同型](#thm-cyc2-cartier-weil)と[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により $\operatorname{Pic}(\mathbb A^2)=0$ です。
 <!-- solution-end -->
 
 ### B2. 線形同値と局所基底
