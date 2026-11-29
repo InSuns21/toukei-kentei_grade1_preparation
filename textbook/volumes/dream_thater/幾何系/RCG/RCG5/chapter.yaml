@@ -1,0 +1,27 @@
+id: "RCG5"
+title: "単射半径・共役半径・Cheeger型下界の証明責務"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG4]
+official_scope: []
+learning_objectives:
+  - 単射半径と共役半径を区別し平坦円柱と球面で計算できる
+  - 最近の切断点と単射半径の関係を証明できる
+  - Klingenberg 型補題を指数写像の局所逆から導ける
+  - 短い測地ループの逆像個数と体積比較から局所単射半径下界を導ける
+  - 体積下界と断面曲率の上下界から一様下界を得て崩壊例と比較できる
+definitions:
+  - { id: RCG5-DEF-01, name: 単射半径 }
+  - { id: RCG5-DEF-02, name: 共役半径 }
+  - { id: RCG5-DEF-03, name: 測地ループ }
+theorems:
+  - { id: RCG5-PROP-01, name: 単射半径と最近の切断点 }
+  - { id: RCG5-LEM-01, name: Klingenberg 型の単射半径と測地ループの関係 }
+  - { id: RCG5-THM-01, name: Cheeger–Gromov–Taylor 型の局所単射半径下界 }
+  - { id: RCG5-COR-01, name: 体積下界から一様な単射半径下界 }
+canonical_examples: [平坦円柱, 標準球面, 薄い平坦トーラス]
+problem_patterns: [RCG5-A01, RCG5-A02, RCG5-A03, RCG5-A04, RCG5-B01, RCG5-B02, RCG5-B03, RCG5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 1 }
