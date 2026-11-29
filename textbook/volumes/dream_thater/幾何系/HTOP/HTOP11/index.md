@@ -304,7 +304,15 @@ $$
 \pi_1(S^2)=0\to\pi_1(X)\xrightarrow{g_*}\pi_1(S^1)\to\pi_0(S^2)
 $$
 
-の最後の集合は一点なので完全性から $g_*$ は全射、左端が零なので核も零です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)は整数群です。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1(X)\cong\mathbb Z$ です。さらに[次数1の Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により $H_1(g)$ も同型です。もとの円周ファイバーの正の生成ループ $z(t)=e^{2\pi it}$ に $g$ を合成すると $e^{4\pi it}$ となり、[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)の計算で用いた被覆 $\mathbb R\to S^1,\ u\mapsto e^{2\pi iu}$ では、このループの持上げは $u(t)=2t$ であり、始点0から終点2まで進みます。従って基本群の正の生成元の2倍です。従って同型 $H_1(g)$ で中央を整数群と同一視すると、ファイバー包含の誘導準同型は2倍です。従って上の短完全列は
+の最後の集合は一点なので完全性から $g_*$ は全射、左端が零なので核も零です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)は整数群です。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1(X)\cong\mathbb Z$ です。
+
+さらに[次数1の Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により $H_1(g)$ も同型です。もとの円周ファイバーの正の生成ループに $g$ を合成すると
+
+$$
+z(t)=e^{2\pi it}\ \longmapsto\ g([x,z(t)])=e^{4\pi it}
+$$
+
+となります。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)の計算で用いた被覆 $\mathbb R\to S^1,\ u\mapsto e^{2\pi iu}$ では、このループの持上げは $u(t)=2t$ であり、始点0から終点2まで進みます。従って基本群の正の生成元の2倍です。従って同型 $H_1(g)$ で中央を整数群と同一視すると、ファイバー包含の誘導準同型は2倍です。従って上の短完全列は
 
 $$
 0\to\mathbb Z\xrightarrow{\times2}\mathbb Z
@@ -426,7 +434,22 @@ $$
 0\to\mathbb Z\xrightarrow{i}H_3(X)\xrightarrow{j}\mathbb Z\to0
 $$
 
-がある。$j(v)=1$ を満たす $v$ を選び、$(a,b)\mapsto i(a)+bv$ とする。像が零なら $j$ を作用させて $b=0$、$i$ の単射性から $a=0$ となる。任意の $w$ について $w-j(w)v$ は $j$ の核に入るので $i(a)$ と書ける。従ってこの写像は全単射であり $H_3(X)\cong\mathbb Z^2$。
+がある。$j(v)=1$ を満たす $v$ を選び、準同型を
+
+$$
+\varphi:\mathbb Z^2\to H_3(X),\qquad
+\varphi(a,b)=i(a)+bv
+$$
+
+とする。像が零なら $j$ を作用させて $0=j(i(a)+bv)=b$ を得る。次に $i$ の単射性から $a=0$ となる。
+
+任意の $w\in H_3(X)$ について
+
+$$
+j(w-j(w)v)=j(w)-j(w)j(v)=0
+$$
+
+となるので、$w-j(w)v$ は核に入り $i(a)$ と書ける。従って $w=\varphi(a,j(w))$ で全射でもある。この写像は全単射であり $H_3(X)\cong\mathbb Z^2$。
 <!-- solution-end -->
 
 ### 演習 HTOP11-B3：反射束の整数ホモロジー
