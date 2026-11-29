@@ -14,3 +14,4 @@
 11. [FFT11 文字表のリストテンソルと射影後の価格下界](textbook/volumes/dream_thater/計算系/FFT/FFT11/index.md)
 12. [FFT12 独立リストの行空間商・退化・階数と非零成分の同時評価](textbook/volumes/dream_thater/計算系/FFT/FFT12/index.md)
 13. [FFT13 フィードバックの時間展開と有限Fourier変換の頑健下界](textbook/volumes/dream_thater/計算系/FFT/FFT13/index.md)
+14. [FFT14 可換クエリの共通固有基底・シフト平均と整数カウントの集中](textbook/volumes/dream_thater/計算系/FFT/FFT14/index.md)
