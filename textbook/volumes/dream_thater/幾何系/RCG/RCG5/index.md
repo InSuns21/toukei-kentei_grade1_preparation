@@ -40,13 +40,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg5-injectivity-radius -->
-**定義の確認：平坦円柱。** 円周長 $L>0$ の円周と実直線の積では、弧長座標を使って $M=(\mathbb R/L\mathbb Z)\times\mathbb R$ と書けます。計量は局所的に $dx^2+dy^2$ です。$p=([0],0)$ とすれば $\exp_p(x,y)=([x],y)$。二つの入力の像が等しい条件は $y=y'$ かつ $x-x'\in L\mathbb Z$ です。
+**定義の確認**：平坦円柱。 円周長 $L>0$ の円周と実直線の積では、弧長座標を使って $M=(\mathbb R/L\mathbb Z)\times\mathbb R$ と書けます。計量は局所的に $dx^2+dy^2$ です。$p=([0],0)$ とすれば $\exp_p(x,y)=([x],y)$。二つの入力の像が等しい条件は $y=y'$ かつ $x-x'\in L\mathbb Z$ です。
 
 半径 $a\le L/2$ の開球内では二入力の差の長さが $2a\le L$ より真に小さいので、等しい像を持つなら差は0です。微分は各局所弧長座標で恒等行列だから可逆で、局所逆が一意につながります。$a>L/2$ なら $(L/2,0)$ と $(-L/2,0)$ がともに球内に入り像が一致します。従って $i(p)=L/2$ です。
 <!-- definition-example-end -->
 
 <!-- definition-example-start: def-rcg5-conjugate-radius -->
-同じ円柱では指数写像の微分は全接空間で恒等行列と表示されます。核は常に0であるため、共役半径の定義中の集合は空です。従って $c_{\mathrm{conj}}(p)=\infty$。共役半径だけでは円柱の厚みを測れません。
+**定義の確認**：同じ円柱では指数写像の微分は全接空間で恒等行列と表示されます。核は常に0であるため、共役半径の定義中の集合は空です。従って $c_{\mathrm{conj}}(p)=\infty$。共役半径だけでは円柱の厚みを測れません。
 <!-- definition-example-end -->
 
 一般には $0<i(p)\le c_{\mathrm{conj}}(p)$ です。正性は原点での指数写像の局所逆から従い、後半は微分同相なら微分が可逆であるためです。球面では半径 $a$ に対して両半径が $\pi a$ となります。最短経路が対蹠点で合流し、[放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) も $a\sin(t/a)I_{n-1}$ となってその点で退化するからです。
@@ -96,7 +96,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg5-geodesic-loop -->
-平坦円柱で $\gamma(t)=([t],0)$（$0\le t\le L$）を取ります。局所弧長座標で速度 $(1,0)$、加速度0なので単位速測地線です。$[L]=[0]$ から端点は一致し、長さは正の $L$ です。この例は端点の速度も一致します。
+**定義の確認**：平坦円柱で $\gamma(t)=([t],0)$（$0\le t\le L$）を取ります。局所弧長座標で速度 $(1,0)$、加速度0なので単位速測地線です。$[L]=[0]$ から端点は一致し、長さは正の $L$ です。この例は端点の速度も一致します。
 <!-- definition-example-end -->
 
 <a id="lem-rcg5-klingenberg"></a>
