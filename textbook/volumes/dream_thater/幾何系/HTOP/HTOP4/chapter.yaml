@@ -1,0 +1,30 @@
+id: HTOP4
+title: "CW近似・胞体近似・相対CW対"
+volume: foundations
+status: supplementary
+prerequisites: [ATOP22, HTOP1]
+official_scope: []
+learning_objectives:
+  - 一般のCW複体と相対CW対の位相の条件を具体例で確認できる
+  - コンパクトな像が有限部分複体に含まれる理由を証明できる
+  - 円板上の変形とホモトピー拡張性から胞体近似定理を導ける
+  - 胞体近似から球面の低次群と相対群の消滅範囲を判定できる
+  - CW近似の付着構成とホモトピー群の全射性・単射性を説明できる
+definitions:
+  - { id: HTOP4-DEF-01, name: CW複体 }
+  - { id: HTOP4-DEF-02, name: 相対CW対 }
+  - { id: HTOP4-DEF-03, name: CW部分複体 }
+  - { id: HTOP4-DEF-04, name: 胞体写像 }
+theorems:
+  - { id: HTOP4-LEM-01, name: CW複体のコンパクト部分集合 }
+  - { id: HTOP4-THM-01, name: 相対CW対のホモトピー拡張性 }
+  - { id: HTOP4-LEM-02, name: 円板写像の骨格への変形 }
+  - { id: HTOP4-THM-02, name: 胞体近似定理 }
+  - { id: HTOP4-THM-03, name: 相対胞体の次元と相対群の消滅 }
+  - { id: HTOP4-THM-04, name: CW近似定理 }
+canonical_examples: [無限個の円周の一点和, 円板と境界の相対CW対, 三角形の骨格, 球面の低次群]
+problem_patterns: [HTOP4-A1, HTOP4-A2, HTOP4-A3, HTOP4-A4, HTOP4-B1, HTOP4-B2, HTOP4-B3, HTOP4-B4, HTOP4-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 3, review: 2 }
