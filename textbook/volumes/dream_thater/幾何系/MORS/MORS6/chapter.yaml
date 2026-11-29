@@ -1,0 +1,24 @@
+id: MORS6
+title: "Morse 関数・非退化臨界点・Morse 補題の証明"
+volume: foundations
+status: supplementary
+prerequisites: [MORS1, VAR12]
+official_scope: []
+learning_objectives:
+  - 臨界点でのHessianの座標不変性を連鎖律から導ける
+  - 非退化性をHessianの核から判定しMorse指数を計算できる
+  - 積分表示と滑らかな平方完成からMorse補題を証明できる
+  - 標準形から臨界点の孤立性と局所等高線の形状を説明できる
+definitions:
+  - { id: MORS6-DEF-01, name: "臨界点における Hessian" }
+  - { id: MORS6-DEF-02, name: 非退化臨界点 }
+  - { id: MORS6-DEF-03, name: "Morse 関数" }
+theorems:
+  - { id: MORS6-THM-01, name: "Morse 補題" }
+  - { id: MORS6-PROP-01, name: 非退化臨界点の孤立性 }
+canonical_examples: [混合項のある二次形式, 円周の高さ, 高次項の吸収, 退化した四次関数]
+problem_patterns: [MORS6-A01, MORS6-A02, MORS6-A03, MORS6-A04, MORS6-B01, MORS6-B02, MORS6-B03, MORS6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
