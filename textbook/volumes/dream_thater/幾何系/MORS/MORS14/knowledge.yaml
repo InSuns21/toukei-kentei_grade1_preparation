@@ -1,0 +1,31 @@
+chapter: MORS14
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS11, MORS3, MORS4, MORS5, ATOP42]
+forward_references: []
+concepts:
+  - id: mors.whitney-disk
+    name: Whitney 円板
+    kind: definition
+    introduction: formal
+    requires: [mors.transverse-intersection, atop.complementary-transverse-intersection-sign]
+  - id: mors.whitney-disk-framing
+    name: Whitney 円板の適合標構
+    kind: definition
+    introduction: formal
+    requires: [mors.whitney-disk, mors.normal-framing]
+  - id: mors.whitney-local-move
+    name: Whitney move の積座標模型
+    kind: theorem
+    introduction: formal
+    requires: [mors.whitney-disk-framing, mors.isotopy-extension-theorem]
+  - id: mors.whitney-disk-dimension-range
+    name: Whitney 円板の一般位置の次元条件
+    kind: proposition
+    introduction: formal
+    requires: [mors.whitney-disk, mors.transverse-preimage]
+  - id: mors.high-dimensional-whitney-trick
+    name: 高次元の Whitney trick
+    kind: theorem
+    introduction: formal
+    requires: [mors.whitney-local-move, mors.whitney-disk-dimension-range, mors.framing-product]
