@@ -11,3 +11,4 @@
 1. [MORS8 臨界値を跨ぐハンドル付着の局所証明](textbook/volumes/dream_thater/幾何系/MORS/MORS8/index.md)
 1. [MORS9 ハンドルの双対性・belt sphere・境界の手術](textbook/volumes/dream_thater/幾何系/MORS/MORS9/index.md)
 1. [MORS10 臨界値の並べ替え・handle slide・交叉行列](textbook/volumes/dream_thater/幾何系/MORS/MORS10/index.md)
+1. [MORS11 ハンドルの生成・相殺定理と幾何的交叉条件](textbook/volumes/dream_thater/幾何系/MORS/MORS11/index.md)
