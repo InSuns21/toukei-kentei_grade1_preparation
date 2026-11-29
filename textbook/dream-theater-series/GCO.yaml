@@ -35,5 +35,5 @@ chapters:
     title: "Selmer構造の比較・有限性・Euler特性"
   - id: GCO8
     path: textbook/volumes/dream_thater/代数系/GCO/GCO8
-    status: planned
+    status: completed
     title: "Cassels–Tate pairingとBSD・RHPへの接続"

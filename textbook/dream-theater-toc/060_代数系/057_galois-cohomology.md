@@ -8,3 +8,4 @@
 5. [GCO5 局所Tate双対性と有限加群のpairing](textbook/volumes/dream_thater/代数系/GCO/GCO5/index.md)
 6. [GCO6 大域Poitou–Tate完全列・局所条件・直交補空間](textbook/volumes/dream_thater/代数系/GCO/GCO6/index.md)
 7. [GCO7 Selmer構造の比較・有限性・Euler特性](textbook/volumes/dream_thater/代数系/GCO/GCO7/index.md)
+8. [GCO8 Cassels–Tate pairingとBSD・RHPへの接続](textbook/volumes/dream_thater/代数系/GCO/GCO8/index.md)

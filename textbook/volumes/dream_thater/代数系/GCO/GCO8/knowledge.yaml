@@ -1,0 +1,31 @@
+chapter: GCO8
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO7, IWA18, EC9]
+forward_references: []
+concepts:
+  - id: number-theory.gco8-divisible
+    name: "最大可除部分群"
+    kind: definition
+    introduction: formal
+    requires: [category.divisible-injective-abelian-group]
+  - id: number-theory.gco8-radical
+    name: "ペアリングの根基と交代性"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco5-annihilator]
+  - id: number-theory.gco8-ct
+    name: "楕円曲線のCassels–Tate双対性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.iwa18-elliptic-selmer, number-theory.iwa18-kummer-exact, number-theory.gco8-divisible, number-theory.gco8-radical, number-theory.gco5-leibniz, number-theory.gco5-local-duality]
+  - id: number-theory.gco8-square
+    name: "有限完全交代ペアリングの位数平方性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco8-radical, number-theory.gco5-annihilator-size]
+  - id: number-theory.gco8-sha-square
+    name: "有限なTate–Shafarevich群の位数平方性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco8-ct, number-theory.gco8-square]
