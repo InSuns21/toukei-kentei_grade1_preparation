@@ -15,7 +15,7 @@ chapters:
     title: "有限エタール被覆・幾何的基本群とGalois作用"
   - id: ETO3
     path: textbook/volumes/dream_thater/代数系/ETO/ETO3
-    status: planned
+    status: completed
     title: "小エタールsite・層・構成可能層"
   - id: ETO4
     path: textbook/volumes/dream_thater/代数系/ETO/ETO4
