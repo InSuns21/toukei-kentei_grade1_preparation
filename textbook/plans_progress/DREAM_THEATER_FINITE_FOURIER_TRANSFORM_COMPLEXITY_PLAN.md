@@ -1,7 +1,7 @@
 # DREAM THEATER 有限Fourier変換・高速アルゴリズム・計算量の最適対数指数（FFT1〜FFT36）
 
 構成確定日: 2026-11-28 JST  
-状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜25を実装、FFT26〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
+状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜26を実装、FFT27〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
 系列ID: FFT（実装前に全章IDと配置を再照合）。分類: 計算系・独立研究講読。
 
 ## 1. 中心問いと到達点
@@ -81,7 +81,7 @@
 | --- | --- | --- |
 | FFT24 | shearのテンソル冪・置換・固定radix、標数2でradix3を選ぶ理由と基礎体への降下（Lemma 6.1）。 | FFT19,22、§6.1 |
 | FFT25 | 等比格子上の評価・Newton基底・Vandermondeと三角Toeplitzへの分解（Lemma 6.2）、逆変換の積の順序。 | FFT4,24、§6 |
-| FFT26 | 短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。 | FFT25、ACOMP21、§6.3 |
+| FFT26 | 短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。 | FFT25、ACOMP21、MMX6（切断多項式環の定義のみ）、§6.3 |
 | FFT27 | fiber間でscratchを借りる操作、word同期（Lemma 6.4）のアドレス・メモリ・ゲートの台帳、異なる軸長の積。 | FFT24–26、§6.4 |
 
 ### VI. 任意の体の多項式乗算（5講）
