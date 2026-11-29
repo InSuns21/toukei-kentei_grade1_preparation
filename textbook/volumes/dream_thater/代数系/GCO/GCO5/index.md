@@ -90,7 +90,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Galois余鎖のカップ積の微分則）**
 >
-> 上と同じ射有限群、離散連続加群、同変双加法写像について、任意の非負次数 $p,q$ の余鎖 $f,h$ は
+> 射有限群 $G$、離散連続 $G$ 加群 $A,B,T$、同変双加法写像 $P:A\times B\to T$ を取る。非負次数 $p,q$ の余鎖 $f\in C^p(G,A),h\in C^q(G,B)$ は
 >
 $$
 d(f\smile h)=df\smile h+(-1)^p f\smile dh
@@ -149,9 +149,9 @@ $$
 
 特に評価写像を用いた一次同士の積は乗法表記で
 $$
-(f\smile h)(g,k)=(gh(k))(f(g))
+(f\smile h)(g,k)=(g\cdot h(k))(f(g))
 $$
-である。右辺の $gh(k)$ は余鎖 $h$ の値 $h(k)$ に $g$ を作用させたもので、$gk$ での評価ではない。例えば $M=\mathbb Z/n\mathbb Z$ の自明作用なら、$\chi:G_K\to\mathbb Z/n\mathbb Z$ と $\mu_n$ 値余サイクル $z$ について
+である。右辺の $g\cdot h(k)$ は余鎖 $h$ の値 $h(k)$ に $g$ を作用させたもので、$gk$ での評価ではない。例えば $M=\mathbb Z/n\mathbb Z$ の自明作用なら、$\chi:G_K\to\mathbb Z/n\mathbb Z$ と $\mu_n$ 値余サイクル $z$ について
 $$
 (\chi\smile z)(g,k)=g(z(k))^{\chi(g)}.
 $$
@@ -168,7 +168,7 @@ $K$ を有限剰余体を持つ非 Archimedes 完備離散付値体とする。�
 <!-- formal-statement-start -->
 > **定理（局所Tate双対性）**
 >
-> 非 Archimedes 局所体 $K$ と有限離散連続 $G_K$ 加群 $M$ を取る。位数 $|M|$ が $K$ で可逆とする。$i=0,1,2$ に対して $H^i(K,M)$ と $H^{2-i}(K,M^D)$ は有限群であり、評価写像によるカップ積と局所不変写像の合成
+> 有限剰余体を持つ非 Archimedes 完備離散付値体 $K$ と有限離散連続 $G_K$ 加群 $M$ を取る。位数 $|M|$ が $K$ で可逆とする。$i=0,1,2$ に対して $H^i(K,M)$ と $H^{2-i}(K,M^D)$ は有限群であり、評価写像によるカップ積と局所不変写像の合成
 >
 $$
 \begin{aligned}
@@ -203,7 +203,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（非分岐指標とKummer類の局所ペアリング）**
 >
-> $K/\mathbb Q_p$ を有限拡大、$n\ge1$ とし、$\chi:G_K\to\mathbb Z/n\mathbb Z$ を非分岐 $n$ 次拡大の算術的 Frobenius を1へ送る指標とする。正規化付値 $v_K$ について任意の $a\in K^\times$ に対し
+> $K/\mathbb Q_p$ を有限拡大、$n\ge1$ とし、$\chi:G_K\to\mathbb Z/n\mathbb Z$ を非分岐 $n$ 次拡大の算術的 Frobenius を1へ送る指標とする。$\kappa(a)$ は $a\in K^\times$ の乗法群の Kummer 類、$v_K$ は正規化付値とする。このとき
 >
 $$
 \langle\chi,\kappa(a)\rangle_K
@@ -451,7 +451,7 @@ $$
 $$
 包含と位数が一致するため $U^\perp=\langle\chi\rangle$。
 
-第3問。同じ位数・二重直交補の定理を用いて $L^\perp=(U^\perp)^\perp=U$。零部分群の直交補は $B$ 全体だから、双対条件は $B$ から $U$ に縮まり、その指数は $[B:U]=n$。第一群で増えた位数の因子 $|L|=n$ と一致する。この対応は単元群の具体的な構造を分類しなくても求められる。
+第3問。[完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) を用いて $L^\perp=(U^\perp)^\perp=U$。零部分群の直交補は $B$ 全体だから、双対条件は $B$ から $U$ に縮まり、その指数は $[B:U]=n$。第一群で増えた位数の因子 $|L|=n$ と一致する。この対応は単元群の具体的な構造を分類しなくても求められる。
 <!-- solution-end -->
 
 ## 7. まとめと次講
