@@ -1,0 +1,22 @@
+id: FFT18
+title: "Hermite型の二重零点と全行の厳密修復"
+volume: foundations
+status: supplementary
+prerequisites: [FFT17]
+official_scope: []
+learning_objectives:
+  - 周波数依存の誤差復元と固定行列による持ち上げの違いを説明できる
+  - 可換環でHermite型の二重零点の商を除算なしで評価できる
+  - 二組のチェック行と補正行列から全行の厳密修復を証明できる
+  - 順逆変換の行数と予測作用の適用回数を数えられる
+definitions:
+  - { id: FFT18-DEF-01, name: 多項式の二重零点条件 }
+theorems:
+  - { id: FFT18-LEM-01, name: Hermite型の予測多項式補正 }
+  - { id: FFT18-LEM-02, name: 全行入力を保持するHermite修復 }
+canonical_examples: [零因子を持つ環での二重零点, 二周波数の固定持ち上げと修復]
+problem_patterns: [FFT18-A01, FFT18-A02, FFT18-A03, FFT18-A04, FFT18-B01, FFT18-B02, FFT18-B03, FFT18-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
