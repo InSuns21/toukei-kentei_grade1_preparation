@@ -17,3 +17,4 @@
 14. [FFT14 可換クエリの共通固有基底・シフト平均と整数カウントの集中](textbook/volumes/dream_thater/計算系/FFT/FFT14/index.md)
 15. [FFT15 整数カウントの補間・文字展開と正標数での低次数予測](textbook/volumes/dream_thater/計算系/FFT/FFT15/index.md)
 16. [FFT16 行列pencil・円分拡大と独立入力上の多項式評価](textbook/volumes/dream_thater/計算系/FFT/FFT16/index.md)
+17. [FFT17 線形チェックによる例外行の復元・Vandermonde部分行列](textbook/volumes/dream_thater/計算系/FFT/FFT17/index.md)

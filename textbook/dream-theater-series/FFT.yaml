@@ -70,7 +70,7 @@ chapters:
     title: "行列pencilの定義、有限自由円分拡大、行列冪による多項式のfull-rate評価と独立入力を維持するLemma 4.3。"
   - id: FFT17
     path: textbook/volumes/dream_thater/計算系/FFT/FFT17
-    status: planned
+    status: completed
     title: "例外行を線形チェックから復元する符号・Vandermonde部分行列・周波数依存の例外集合、rank条件の小例。"
   - id: FFT18
     path: textbook/volumes/dream_thater/計算系/FFT/FFT18
