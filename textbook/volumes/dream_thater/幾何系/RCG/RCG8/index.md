@@ -198,7 +198,7 @@ $$
 
 ### 円柱で周期を観察する
 
-固定した円周 $L>0$ の平坦円柱の計量を $c_jg$、$c_j\to\infty$ とすると、物理的な円周は $\sqrt{c_j}L$ です。$r_j=(L/4)\inf_{k\ge j}\sqrt{c_k}$ と置くと、$r_j$ は正で非減少、無限大へ向かいます。$U_j=B_e(0,r_j)$ 上で
+基点を $([0],0)$ とした固定の円周 $L>0$ の平坦円柱の計量を $c_jg$、$c_j\to\infty$ とすると、物理的な円周は $\sqrt{c_j}L$ です。$r_j=(L/4)\inf_{k\ge j}\sqrt{c_k}$ と置くと、$r_j$ は正で非減少、無限大へ向かいます。$U_j=B_e(0,r_j)$ 上で
 
 $$
 \Psi_j(x,y)=([x/\sqrt{c_j}],y/\sqrt{c_j})
@@ -278,7 +278,7 @@ $$
 
 - Level: B
 
-完備な $n$ 次元多様体列で $Q_j>0$、$|\operatorname{Rm}_{g_j}|\le C Q_j$、$V^{g_j}_{p_j}(Q_j^{-1/2})\ge vQ_j^{-n/2}$（$C,v>0$）とする。$h_j=Q_jg_j$ の基点単射半径に一様な正の下界があることを示せ。
+連結完備な境界なしの滑らかな $n\ge2$ 次元基点付き Riemann 多様体列で $Q_j>0$、$|\operatorname{Rm}_{g_j}|\le C Q_j$、$V^{g_j}_{p_j}(Q_j^{-1/2})\ge vQ_j^{-n/2}$（$C,v>0$）とする。$h_j=Q_jg_j$ の基点単射半径に一様な正の下界があることを示せ。
 
 <!-- solution-start -->
 [体積の変換](../RCG4/index.md#prop-rcg4-volume-scaling) に $\lambda=\sqrt{Q_j}$ を入れると
@@ -295,7 +295,7 @@ $$
 
 - Level: B
 
-円周 $j^{-2}$ の平坦円柱を $c_j=j^\alpha$ 倍する。$\alpha$ は実数とする。単射半径を求め、$\alpha=4$ と $\alpha>4$ の極限を具体的に構成せよ。
+基点 $([0],0)$ を持つ円周 $j^{-2}$ の平坦円柱を $c_j=j^\alpha$ 倍する。$\alpha$ は実数とする。単射半径を求め、$\alpha=4$ と $\alpha>4$ の極限を具体的に構成せよ。
 
 <!-- solution-start -->
 [単射半径の変換](#prop-rcg8-injectivity-scaling) より新しい単射半径は $j^{\alpha/2-2}/2$ です。新しい円周 $L_j=j^{\alpha/2-2}$ の円柱へは
