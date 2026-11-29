@@ -19,7 +19,7 @@ chapters:
     title: "固有pushforward・平坦pullback・次数と射影公式"
   - id: CYC4
     path: textbook/volumes/dream_thater/代数系/CYC/CYC4
-    status: planned
+    status: completed
     title: "局所化完全列とホモトピー不変性の主張・計算"
   - id: CYC5
     path: textbook/volumes/dream_thater/代数系/CYC/CYC5

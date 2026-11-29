@@ -1,0 +1,37 @@
+chapter: CYC4
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC3
+forward_references: []
+concepts:
+  - id: intersection-theory.cycle-localization
+    name: サイクル群の局所化短完全列
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（サイクル群の局所化短完全列）"]
+    requires: [intersection-theory.cycle, intersection-theory.proper-pushforward, intersection-theory.flat-pullback]
+  - id: intersection-theory.chow-localization
+    name: Chow群の局所化完全列
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Chow群の局所化完全列）"]
+    requires: [intersection-theory.cycle-localization, intersection-theory.rational-equivalence, intersection-theory.push-rational, intersection-theory.pull-rational]
+  - id: intersection-theory.chow-homotopy
+    name: Chow群のホモトピー不変性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Chow群のホモトピー不変性）"]
+    requires: [intersection-theory.pull-rational]
+  - id: intersection-theory.affine-space-chow
+    name: アフィン空間のChow群
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（アフィン空間のChow群）"]
+    requires: [intersection-theory.chow-homotopy, intersection-theory.rational-equivalence]
+  - id: intersection-theory.projective-space-chow
+    name: 射影空間のChow群
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（射影空間のChow群）"]
+    requires: [intersection-theory.chow-localization, intersection-theory.affine-space-chow, intersection-theory.chow-homotopy, intersection-theory.zero-cycle-degree]

@@ -1,0 +1,37 @@
+id: "CYC4"
+title: "局所化完全列とホモトピー不変性の主張・計算"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC3
+official_scope: []
+learning_objectives:
+  - 閉部分の押し出しと補開部分の制限をサイクルの基底で計算できる
+  - 閉包によるChow群の局所化完全列の証明を再構成できる
+  - 局所化列の左端の単射性が一般には成立しない理由を説明できる
+  - ベクトル束のホモトピー不変性の次元移動と証明入力を説明できる
+  - アフィン空間と射影空間のChow群を計算できる
+definitions: []
+theorems:
+  - { id: CYC4-THM-01, name: サイクル群の局所化短完全列 }
+  - { id: CYC4-THM-02, name: Chow群の局所化完全列 }
+  - { id: CYC4-THM-03, name: Chow群のホモトピー不変性 }
+  - { id: CYC4-COR-01, name: アフィン空間のChow群 }
+  - { id: CYC4-THM-04, name: 射影空間のChow群 }
+canonical_examples:
+  - 開部分への制限と被約閉包
+  - アフィン直線の原点の押し出し
+  - 射影空間から座標部分空間を除いたベクトル束
+problem_patterns:
+  - CYC4-A1
+  - CYC4-A2
+  - CYC4-A3
+  - CYC4-A4
+  - CYC4-B1
+  - CYC4-B2
+  - CYC4-B3
+  - CYC4-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
