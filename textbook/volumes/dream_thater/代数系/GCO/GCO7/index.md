@@ -17,9 +17,18 @@ $M^D$ は[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-
 <!-- formal-statement-start -->
 > **定義（有限係数のSelmer構造）**
 >
-> 数体 $F$ と有限連続 $G_F$ 加群 $M$、[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ に対し、各 $v\in S$ の部分群 $L_v\subseteq\mathcal H_v^1(M)$ の組 $\mathcal L=(L_v)_{v\in S}$ をSelmer構造とする。S外では非分岐条件を課す。
+> 数体 $F$ と有限連続 $G_F$ 加群 $M$ を取る。[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ を選ぶ。
 >
-> $\mathcal L\leq\mathcal R$ とは全 $v\in S$ で $L_v\subseteq R_v$ となることをいう。双対構造 $\mathcal L^\perp$ は $M^D$ 上の局所直交補 $L_v^\perp$ の組である。
+> 各素点で部分群を選んだ組
+$$
+\mathcal L=(L_v)_{v\in S},\qquad
+L_v\subseteq\mathcal H_v^1(M)
+$$
+> をSelmer構造とする。S外では非分岐条件を課す。
+>
+> $\mathcal L\leq\mathcal R$ とは全素点 $v\in S$ で $L_v\subseteq R_v$ となることをいう。
+>
+> 双対構造 $\mathcal L^\perp$ は $M^D$ 上の局所直交補 $L_v^\perp$ の組である。
 <!-- formal-statement-end -->
 
 IWA18の[局所条件付きSelmer群](../../IWA/IWA18/index.md#def-iwa18-local-selmer) の核の構成を有限係数に用いる。$L=\prod_{v\in S}L_v$、$\lambda=\lambda_M^1$ と書けば、
@@ -162,17 +171,32 @@ $$
 よって一次群の位数は $2\cdot4=8$、三群は有限で、$\chi_v=2\cdot2/8=1/2$ である。
 <!-- definition-example-end -->
 
-実素点では高次群が無限に続く場合があるので、大域の定義は全次数の無限積ではなく低次の比に限定する。次の二つの算術定理を入力とする。
+実素点では高次群が無限に続く場合があるので、大域の定義は全次数の無限積ではなく低次の比に限定する。
 
-- 有限素点では、整数環を $\mathcal O_v$ とすると $\chi_v(M)=[\mathcal O_v:n\mathcal O_v]^{-1}$。
-- 大域では
+$n=|M|$ とし、$|n|_v$ は積公式で規格化した絶対値とする。実素点なら $n$、複素素点なら $n^2$。有限素点なら剰余体の位数 $q_v$ と整数値の付値 $\operatorname{ord}_v$ を用いて $q_v^{-\operatorname{ord}_v(n)}$ となる。有限素点の整数環を $\mathcal O_v$ と書く。
+
+低次の三つのコホモロジー群を個別に求めなくても、交互の位数比は係数の位数と不変元から計算できる。次の二つの算術公式を入力とする。
+
+<a id="thm-gco7-euler-formulas"></a>
+
+<!-- formal-statement-start -->
+> **定理（Tateの局所・大域Euler特性公式）**
+>
+> 数体 $F$ と有限連続 $G_F$ 加群 $M$ を取り、$n=|M|$ とする。[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ を選ぶ。
+>
+> 有限素点 $v$ では
+$$
+\chi_v(M)=[\mathcal O_v:n\mathcal O_v]^{-1}=|n|_v.
+$$
+> 大域では
 $$
 \chi_S(M)=\prod_{v\mid\infty}\frac{|H^0(F_v,M)|}{|n|_v}.
 $$
+<!-- formal-statement-end -->
 
-出典は Milne, *Arithmetic Duality Theorems*, 第2版 (2006), Chapter I §2 Theorem 2.8 と §5 Theorem 5.1（[PDF](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf)）。前者は局所体の標数と位数が互いに素であることを要求し、ここでは標数0である。後者は前講と同じ有限S・有限係数の仮定で使う。この二定理の算術的証明は引用し、その帰結を以下で証明する。
+出典は Milne, [*Arithmetic Duality Theorems*](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf), 第2版 (2006), Chapter I §2 Theorem 2.8 と §5 Theorem 5.1。前者は局所体の標数と位数が互いに素であることを要求し、ここでは標数0である。後者は前講と同じ有限S・有限係数の仮定で使う。この二定理の算術的証明は引用し、その帰結を以下で証明する。
 
-ここで $|n|_v$ は積公式で規格化した絶対値で、実素点なら $n$、複素素点なら $n^2$。有限素点なら剰余体の位数 $q_v$ と整数値の付値 $\operatorname{ord}_v$ を用いて $q_v^{-\operatorname{ord}_v(n)}$ となる。整数環の一様化元の冪による商の各段は剰余体と同じ位数 $q_v$ なので、局所公式は $\chi_v(M)=|n|_v$ と書ける。
+整数環の一様化元の冪による商の各段は剰余体と同じ位数 $q_v$ なので、局所公式の右辺の二つの表示は一致する。
 
 S外では $n$ は単元であるから $|n|_v=1$。数体の次数を $d=[F:\mathbb Q]$ とすれば、各有理素数 $p$ の上で $\sum_{v\mid p}e_v f_v=d$（分岐指数 $e_v$ と剰余次数 $f_v$）なので
 
@@ -260,7 +284,7 @@ $$
 
 有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。複素素点では両者とも零群で位数1である。
 
-第4節で得た $\chi_S(M)$ の積表示を分母へ入れると、各有限素点の $\chi_v(M)$ が打ち消される。各無限素点では $1/|H^0(F_v,M)|$ が残る。最後に $|L|=\prod_v |L_v|$ を代入すると主張の式となる。
+[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) から第4節で得た $\chi_S(M)$ の積表示を分母へ入れると、各有限素点の $\chi_v(M)$ が打ち消される。各無限素点では $1/|H^0(F_v,M)|$ が残る。最後に $|L|=\prod_v |L_v|$ を代入すると主張の式となる。
 <!-- proof-end -->
 
 特に $\mathbb F_p$ 線形の係数と局所条件の場合、位数は $p$ のべきなので底 $p$ の対数を取れば次元差の公式になる。ただし一般の有限加群では位数比を用い、次元は定義しない。
@@ -311,10 +335,10 @@ $A=B=\mathbb F_7^2$ とし、内積を7で割ったペアリングを使う。$L
 
 - Level: A
 
-位数9の係数、有限素点で $|H^0|=1, |H^2|=9$ とする。剰余体の位数3、整数付値 $\operatorname{ord}_v(3)=1$ の場合の一次群の位数を第4節の局所公式から求めよ。
+位数9の係数、有限素点で $|H^0|=1, |H^2|=9$ とする。剰余体の位数3、整数付値 $\operatorname{ord}_v(3)=1$ とする。[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) を使って一次群の位数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、局所公式は $\chi_v=3^{-2}=1/9$ を与える。[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $1\cdot9/|H^1|=1/9$、従って $|H^1|=9\cdot9=81$ である。
+**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) は $\chi_v=3^{-2}=1/9$ を与える。[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $1\cdot9/|H^1|=1/9$、従って $|H^1|=9\cdot9=81$ である。
 <!-- solution-end -->
 
 ### GCO7-A04 実素点の不変元
@@ -354,7 +378,7 @@ $\mathcal L\leq\mathcal R$ で二つの素点の指数がそれぞれ4と8、他
 $F$ が実二次体で自明作用の $M=\mathbb Z/5\mathbb Z$ のとき、大域Euler特性を求めよ。$H_S^2(M)$ の位数が25なら一次群の位数はいくつか。
 
 <!-- solution-start -->
-**詳細解答。** 第4節の大域公式で二つの実素点それぞれの通常の不変元の位数は5、規格化絶対値も5。よって $\chi_S=(5/5)^2=1$。大域の不変元の位数も5なので[有限係数の低次Euler特性](#def-gco7-euler) から $1=5\cdot25/|H_S^1(M)|$、一次群の位数は125となる。二次群の位数は問題の仮定であり、これを実二次体一般に主張しているわけではない。
+**詳細解答。** [Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) で二つの実素点それぞれの通常の不変元の位数は5、規格化絶対値も5。よって $\chi_S=(5/5)^2=1$。大域の不変元の位数も5なので[有限係数の低次Euler特性](#def-gco7-euler) から $1=5\cdot25/|H_S^1(M)|$、一次群の位数は125となる。二次群の位数は問題の仮定であり、これを実二次体一般に主張しているわけではない。
 <!-- solution-end -->
 
 ### GCO7-B04 有限係数と全体の有限性
