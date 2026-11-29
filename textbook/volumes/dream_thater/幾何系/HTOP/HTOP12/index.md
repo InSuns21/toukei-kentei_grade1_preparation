@@ -135,10 +135,10 @@ $$
 >
 > CW複体 $T$、アーベル群 $A$、整数 $n\ge1$ に対して、適切な同型 $\pi_n(K(A,n))\cong A$ を固定すると、普遍類 $u\in H^n(K(A,n);A)$ があり、
 >
-$
+$$
 [T,K(A,n)]\longrightarrow H^n(T;A),\qquad
 > [f]\longmapsto f^*u
-$
+$$
 >
 > は自然な全単射である。定値写像は零類に対応する。
 <!-- formal-statement-end -->
@@ -204,11 +204,11 @@ $$
 >
 > 基点付き写像 $f:B\to Y$ のホモトピーファイバーを
 >
-$
+$$
 \operatorname{hofib}(f)=
 > \{(b,\gamma)\mid b\in B,\ \gamma:[0,1]\to Y,
 > \ \gamma(0)=y_0,\ \gamma(1)=f(b)\}
-$
+$$
 >
 > とし、直積の部分空間位相と基点 $(b_0,\mathrm{const}_{y_0})$ を入れる。
 <!-- formal-statement-end -->
@@ -269,15 +269,15 @@ $$
 >
 > 単連結CW複体 $X$ のPostnikov塔の第 $n$ 段 ($n\ge2$) を、写像
 >
-$
+$$
 c_n:P_{n-1}X\to K(\pi_n(X),n+1)
-$
+$$
 >
 > のホモトピーファイバーのCW模型として実現する。係数群の同定と底の模型を固定し、表現定理の普遍類を $u$ としたとき、この段のk不変量は
 >
-$
+$$
 \kappa_n=c_n^*u\in H^{n+1}(P_{n-1}X;\pi_n(X))
-$
+$$
 >
 > である。
 <!-- formal-statement-end -->
@@ -295,9 +295,9 @@ $
 >
 > $B,T$ をCW複体、$A$ をアーベル群、$n\ge2$ とする。写像 $c:B\to K(A,n+1)$ のホモトピーファイバーから $B$ への射影を $q$ とする。写像 $g:T\to B$ に対し、$q\ell=g$ を満たす連続写像 $\ell:T\to\operatorname{hofib}(c)$ が存在するための必要十分条件は
 >
-$
+$$
 g^*(c^*u)=0\quad\text{in }H^{n+1}(T;A)
-$
+$$
 >
 > である。
 <!-- formal-statement-end -->
