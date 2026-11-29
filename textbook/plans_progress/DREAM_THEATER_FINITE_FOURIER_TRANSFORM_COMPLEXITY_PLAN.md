@@ -81,7 +81,7 @@
 | --- | --- | --- |
 | FFT24 | shearのテンソル冪・置換・固定radix、標数2でradix3を選ぶ理由と基礎体への降下（Lemma 6.1）。 | FFT19,22、§6.1 |
 | FFT25 | 等比格子上の評価・Newton基底・Vandermondeと三角Toeplitzへの分解（Lemma 6.2）、逆変換の積の順序。 | FFT4,24、§6 |
-| FFT26 | 短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。 | FFT25、ACOMP21、§6.3 |
+| FFT26 | 短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。 | FFT25、ACOMP21、MMX6（切断多項式環の定義のみ）、§6.3 |
 | FFT27 | fiber間でscratchを借りる操作、word同期（Lemma 6.4）のアドレス・メモリ・ゲートの台帳、異なる軸長の積。 | FFT24–26、§6.4 |
 
 ### VI. 任意の体の多項式乗算（5講）
