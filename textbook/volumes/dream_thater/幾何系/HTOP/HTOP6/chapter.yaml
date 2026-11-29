@@ -19,7 +19,7 @@ theorems:
   - { id: HTOP6-LEM-01, name: 連結性に適合するCW模型 }
   - { id: HTOP6-LEM-02, name: 一層の相対胞体とHurewicz写像 }
   - { id: HTOP6-THM-01, name: 単連結な部分空間に対する相対Hurewicz定理 }
-  - { id: HTOP6-THM-02, name: Hurewicz定理 }
+  - { id: HTOP6-THM-02, name: 絶対Hurewicz定理 }
   - { id: HTOP6-COR-01, name: 単連結CW複体のホモロジー同値判定 }
   - { id: HTOP6-THM-03, name: 単連結ホモロジー球面の判定 }
 canonical_examples: [球面の最初のホモトピー群, 円板対, 複素射影平面, 球面と区間の積]
