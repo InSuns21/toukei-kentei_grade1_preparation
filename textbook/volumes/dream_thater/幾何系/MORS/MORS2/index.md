@@ -172,7 +172,15 @@ $G$ とその境界制限に対し、逆像点で微分はともに全射です�
 
 <!-- formal-statement-start -->
 > **定理（パラメータ付き横断性）**
-> $M,P,N$ を境界のない滑らかな多様体とし、$\dim P\ge1$ とする。$Z\subset N$ は境界のない埋め込み部分多様体、$F:M\times P\to N$ は滑らかな写像とする。$F\pitchfork Z$ なら、$P$ の測度零集合を除く各 $s$ について $F_s(p)=F(p,s)$ は $Z$ に横断的である。
+> $M,P,N$ を境界のない滑らかな多様体とし、$\dim P\ge1$ とする。$Z\subset N$ は境界のない埋め込み部分多様体とする。
+>
+> 滑らかな写像 $F:M\times P\to N$ が $F\pitchfork Z$ を満たすとする。パラメータ $s\in P$ を固定した写像を
+
+$$
+F_s(p)=F(p,s)
+$$
+
+> と置く。このとき $P$ の測度零集合を除く各 $s$ について $F_s\pitchfork Z$ である。
 >
 > $M$ に境界がある場合も、$F$ と $F|_{\partial M\times P}$ がともに横断的なら、測度零集合を除いて $F_s$ と $F_s|_{\partial M}$ がともに横断的になる。
 <!-- formal-statement-end -->
