@@ -1,0 +1,31 @@
+chapter: RCG4
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG3, F0-00D2C]
+forward_references: []
+concepts:
+  - id: geometry.radial-volume-density
+    name: 放射体積密度
+    kind: definition
+    introduction: formal
+    requires: [geometry.radial-jacobi-tensor, geometry.cut-time]
+  - id: geometry.geodesic-polar-volume-formula
+    name: 測地極座標の体積積分公式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.radial-volume-density, geometry.riemannian-volume-coordinate, geometry.distance-smoothness-off-cut-locus, geometry.exponential-differential-jacobi, geometry.gauss-lemma, measure.tonelli-theorem]
+  - id: geometry.bishop-gromov-volume-comparison
+    name: Bishop–Gromov 体積比較定理
+    kind: theorem
+    introduction: formal
+    requires: [geometry.geodesic-polar-volume-formula, geometry.laplacian-comparison, geometry.comparison-function, geometry.radial-jacobi-logarithmic-derivative, geometry.riemannian-isometry]
+  - id: geometry.volume-lower-bound-propagation
+    name: 体積下界の小半径への伝播
+    kind: corollary
+    introduction: formal
+    requires: [geometry.bishop-gromov-volume-comparison]
+  - id: geometry.metric-scaling-volume-ratio
+    name: 計量の定数倍と球体積比
+    kind: proposition
+    introduction: formal
+    requires: [geometry.riemannian-curve-length, geometry.riemannian-volume-coordinate, geometry.ricci-curvature, geometry.comparison-function]
