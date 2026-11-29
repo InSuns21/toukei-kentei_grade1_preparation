@@ -308,7 +308,13 @@ $$
 V=A T (B\Delta^{-1}B) T^{\mathsf T} A.
 $$
 
-中央の行列を $D=B\Delta^{-1}B$ とおく。これは可逆対角行列である。ここで行列の積は右端から列ベクトルに作用する。[三角Toeplitz行列の逆](#prop-fft25-toeplitz-inverse) により、逆行列を取っても因子の種類は変わらない。この五因子が主張を与える。
+中央の行列を $D=B\Delta^{-1}B$ とおく。これは可逆対角行列である。ここで行列の積は右端から列ベクトルに作用する。[三角Toeplitz行列の逆](#prop-fft25-toeplitz-inverse) により、逆行列を取っても因子の種類は変わらない。具体的には
+
+$$
+V^{-1}=A^{-1}(T^{\mathsf T})^{-1}D^{-1}T^{-1}A^{-1}.
+$$
+
+この五因子が主張を与える。
 <!-- proof-end -->
 
 ## 5. 三点で順変換と逆変換を追う
@@ -335,7 +341,25 @@ $$
 
 右端から作用させるので、補間では $L^{-1}$、$\Delta$、$(L^{\mathsf T})^{-1}$ の順である。
 
-$y=(3,7,21)^{\mathsf T}$ を補間してみる。まず $Lz=y$ の第0行から $z_0=3$、第1行から $z_1=7-3=4$、第2行から $z_2=(21-3-3\cdot4)/6=1$。次に $\Delta z=(3,4,6)^{\mathsf T}$。最後に $L^{\mathsf T}c=\Delta z$ の第2行から $c_2=6/6=1$、第1行から $c_1=4-3c_2=1$、第0行から $c_0=3-c_1-c_2=1$ を得る。
+$y=(3,7,21)^{\mathsf T}$ を補間してみる。まず $Lz=y$ を上の行から順に解く。
+
+$$
+\begin{aligned}
+z_0&=3,\\
+z_1&=7-3=4,\\
+z_2&=(21-3-3\cdot4)/6=1.
+\end{aligned}
+$$
+
+次に $\Delta z=(3,4,6)^{\mathsf T}$ を作る。最後に $L^{\mathsf T}c=\Delta z$ を下の行から順に解く。
+
+$$
+\begin{aligned}
+c_2&=6/6=1,\\
+c_1&=4-3c_2=1,\\
+c_0&=3-c_1-c_2=1.
+\end{aligned}
+$$
 
 従って $f=1+X+X^2$ に戻った。三角Toeplitz因子にまで分ける場合も、右端から順に適用することは同じである。少数の因子に分解できたこと自体は、その各因子が短い操作列で計算できるという主張ではない。次講では、[モノミアル層・せん断層・操作列](../FFT24/index.md#def-fft24-layer-word) を用い、既に値が入っている補助座標を復元しながら三角Toeplitz因子を実装する方法を学ぶ。
 
@@ -482,9 +506,33 @@ L=\begin{pmatrix}1&0\\1&2\end{pmatrix},
 \qquad\Delta=\operatorname{diag}(1,2).
 $$
 
-[等比格子のNewton分解](#lem-fft25-newton-factorization) の逆を取ると $(L^{\mathsf T})^{-1}\Delta L^{-1}$ である。まず $Lz=y$ から $z_0=4,\ z_1=(10-4)/2=3$、次に $\Delta z=(4,6)^{\mathsf T}$、最後に $L^{\mathsf T}c=\Delta z$ から $2c_1=6,\ c_0+c_1=4$。従って $c=(1,3)^{\mathsf T}$ で、$1+3X$ の値は確かに4と10である。
+[等比格子のNewton分解](#lem-fft25-newton-factorization) の逆を取ると $(L^{\mathsf T})^{-1}\Delta L^{-1}$ である。値の列を $y=(4,10)^{\mathsf T}$ とし、まず $Lz=y$ を解く。
 
-誤った順序では最初に $L^{\mathsf T}w=y$ を解くので $w_1=5,\ w_0=-1$、次に $\Delta w=(-1,10)^{\mathsf T}$。最後に $Lv=\Delta w$ から $v_0=-1,\ v_1=(10+1)/2=11/2$。この多項式の $X=1$ での値は $9/2$ で4ではない。
+$$
+z_0=4,\qquad z_1=(10-4)/2=3.
+$$
+
+次に $\Delta z=(4,6)^{\mathsf T}$。最後に $L^{\mathsf T}c=\Delta z$ を後ろの行から解く。
+
+$$
+2c_1=6,\qquad c_0+c_1=4.
+$$
+
+従って $c=(1,3)^{\mathsf T}$ で、$1+3X$ の値は確かに4と10である。
+
+誤った順序では最初に $L^{\mathsf T}w=y$ を解く。
+
+$$
+2w_1=10,\qquad w_0+w_1=4
+$$
+
+より $w=( -1,5)^{\mathsf T}$、次に $\Delta w=(-1,10)^{\mathsf T}$。最後に $Lv=\Delta w$ を解くと
+
+$$
+v_0=-1,\qquad v_1=(10+1)/2=11/2.
+$$
+
+この多項式の $X=1$ での値は $-1+11/2=9/2$ で4ではない。
 <!-- solution-end -->
 
 ### Level C
@@ -499,7 +547,7 @@ $\mathbb Q$ 上で $q=2,a=3$ とする。$V=A T D T^{\mathsf T} A$ の中央対�
 <!-- solution-start -->
 ##### 詳細解答
 
-点 $1,2,4$ は相異なる。[等比格子のNewton分解](#lem-fft25-newton-factorization) の第5節の計算と同じく、
+点 $1,2,4$ は相異なる。[等比格子のNewton分解](#lem-fft25-newton-factorization) を使う。第5節の計算と同じく、
 
 $$
 A=\operatorname{diag}(1,-1,3),\quad
@@ -513,7 +561,9 @@ $$
 D=B\Delta^{-1}B
 =\operatorname{diag}(1,1,4/6)
 =\operatorname{diag}(1,1,2/3).
-$$$T$ の係数は $(1,-1,1/3)$ である。入力 $c=(2,-1,1)^{\mathsf T}$ に右端から因子を作用させる。
+$$
+
+$T$ の係数は $(1,-1,1/3)$ である。入力 $c=(2,-1,1)^{\mathsf T}$ に右端から因子を作用させる。
 
 $$
 Ac=(2,1,3)^{\mathsf T},
