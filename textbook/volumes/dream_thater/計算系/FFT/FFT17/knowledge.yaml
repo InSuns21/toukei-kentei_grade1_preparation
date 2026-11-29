@@ -1,0 +1,21 @@
+chapter: FFT17
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT16]
+forward_references: []
+concepts:
+  - id: finite-fourier.erasure-linear-check
+    name: 例外行の線形チェック
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.vandermonde-unit-check
+    name: Vandermondeチェックの単元差条件
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.erasure-linear-check, finite-fourier.cyclotomic-basis-unit-differences]
+  - id: finite-fourier.spectral-error-recovery
+    name: 少数チェックからのスペクトル誤差復元
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.erasure-linear-check, finite-fourier.common-spectral-query, finite-fourier.full-rate-predictor]

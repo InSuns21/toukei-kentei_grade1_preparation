@@ -5,3 +5,4 @@
 2. [HTOP2 ファイブレーションとホモトピー持上げ・長完全列](textbook/volumes/dream_thater/幾何系/HTOP/HTOP2/index.md)
 3. [HTOP3 Hopfファイブレーションと球面の低次ホモトピー群](textbook/volumes/dream_thater/幾何系/HTOP/HTOP3/index.md)
 4. [HTOP4 CW近似・胞体近似・相対CW対](textbook/volumes/dream_thater/幾何系/HTOP/HTOP4/index.md)
+5. [HTOP5 Whitehead定理・弱ホモトピー同値](textbook/volumes/dream_thater/幾何系/HTOP/HTOP5/index.md)

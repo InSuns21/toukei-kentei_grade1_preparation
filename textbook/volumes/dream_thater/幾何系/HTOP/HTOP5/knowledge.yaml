@@ -1,0 +1,51 @@
+chapter: HTOP5
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP1, HTOP4]
+forward_references: []
+concepts:
+  - id: htop.weak-homotopy-equivalence
+    name: 弱ホモトピー同値
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, htop.group]
+  - id: htop.homotopy-implies-weak
+    name: ホモトピー同値から弱ホモトピー同値
+    kind: proposition
+    introduction: formal
+    requires: [htop.weak-homotopy-equivalence, atop.homotopy-equivalence, htop.action]
+  - id: htop.mapping-cylinder
+    name: 写像円柱
+    kind: definition
+    introduction: formal
+    requires: [atop.homotopy]
+  - id: htop.mapping-cylinder-retraction
+    name: 写像円柱の変形レトラクト
+    kind: proposition
+    introduction: formal
+    requires: [htop.mapping-cylinder, atop.strong-deformation-retract]
+  - id: htop.mapping-cylinder-cw
+    name: 胞体写像の写像円柱
+    kind: lemma
+    introduction: formal
+    requires: [htop.mapping-cylinder, htop.cellular-map, htop.cw-compact-subset, htop.cw-subcomplex]
+  - id: htop.weak-inclusion-relative
+    name: 弱同値な包含の相対類
+    kind: lemma
+    introduction: formal
+    requires: [htop.weak-homotopy-equivalence, htop.exact]
+  - id: htop.disk-boundary-fixed
+    name: 円板の境界固定変形
+    kind: lemma
+    introduction: formal
+    requires: [htop.relative]
+  - id: htop.relative-cw-retraction
+    name: 相対CW対の変形レトラクト判定
+    kind: theorem
+    introduction: formal
+    requires: [htop.relative-cw-pair, htop.disk-boundary-fixed, htop.cw-homotopy-extension, atop.strong-deformation-retract]
+  - id: htop.whitehead-theorem
+    name: Whitehead定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.weak-homotopy-equivalence, htop.homotopy-implies-weak, htop.cellular-approximation, htop.mapping-cylinder-retraction, htop.mapping-cylinder-cw, htop.weak-inclusion-relative, htop.relative-cw-retraction, atop.homotopy-composition]
