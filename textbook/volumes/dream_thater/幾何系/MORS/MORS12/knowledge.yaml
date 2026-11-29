@@ -1,0 +1,65 @@
+chapter: MORS12
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS11, ATOP16]
+forward_references: []
+concepts:
+  - id: mors.stable-manifold
+    name: 安定多様体
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（安定多様体と不安定多様体）"]
+    requires: [mors.morse-function, geometry.riemannian-gradient, geometry.maximal-flow]
+  - id: mors.unstable-manifold
+    name: 不安定多様体
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（安定多様体と不安定多様体）"]
+    requires: [mors.morse-function, geometry.riemannian-gradient, geometry.maximal-flow]
+  - id: mors.morse-smale-condition
+    name: Morse–Smale 条件
+    kind: definition
+    introduction: formal
+    requires: [mors.stable-manifold, mors.unstable-manifold, mors.transverse-intersection]
+  - id: mors.unparametrized-trajectory-space
+    name: 非パラメータ化下降軌道空間
+    kind: definition
+    introduction: formal
+    requires: [mors.stable-manifold, mors.unstable-manifold, mors.morse-smale-condition]
+  - id: mors.trajectory-space-dimension
+    name: 下降軌道空間の次元
+    kind: theorem
+    introduction: formal
+    requires: [mors.unparametrized-trajectory-space, mors.transverse-intersection-dimension, geometry.regular-value-theorem]
+  - id: mors.trajectory-sign
+    name: 下降軌道の符号
+    kind: definition
+    introduction: formal
+    requires: [mors.trajectory-space-dimension]
+  - id: mors.low-dimensional-trajectory-compactification
+    name: 低次元下降軌道空間のコンパクト化
+    kind: theorem
+    introduction: formal
+    requires: [mors.trajectory-space-dimension, mors.trajectory-sign]
+  - id: mors.morse-chain-group
+    name: Morse 鎖群
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Morse 鎖群と Morse 境界作用素）"]
+    requires: [mors.morse-function, algebra.free-module]
+  - id: mors.morse-boundary
+    name: Morse 境界作用素
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Morse 鎖群と Morse 境界作用素）"]
+    requires: [mors.morse-chain-group, mors.low-dimensional-trajectory-compactification, algebra.free-module-universal-property]
+  - id: mors.morse-boundary-square-zero
+    name: Morse 境界の二乗零
+    kind: theorem
+    introduction: formal
+    requires: [mors.morse-boundary, mors.low-dimensional-trajectory-compactification]
+  - id: mors.morse-homology
+    name: Morse ホモロジー群
+    kind: definition
+    introduction: formal
+    requires: [mors.morse-boundary-square-zero, algebra.quotient-module]
