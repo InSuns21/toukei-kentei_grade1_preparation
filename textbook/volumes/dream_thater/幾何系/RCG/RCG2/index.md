@@ -151,7 +151,7 @@ $$
 
 [切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の証明により、$[0,L]$ の始点を除いて共役点はありません。[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi)により、$J(0)=0$ の初期微分 $J'(0)=w$ から終値への写像は $w\mapsto (d\exp_p)_{Lu}(Lw)$ です。$L>0$、指数写像の微分が可逆なので所望の $w$ が一意に決まります。$h(t)=g(J,\dot\gamma)$ とおくと測地線方程式、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。$h(0)=h(L)=0$ だから $h\equiv0$ です。
 
-局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。Gauss の補題で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。各終点で $\partial_t F(s,L)=\nabla r(F(s,L))$ です。捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
+局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。各終点で $\partial_t F(s,L)=\nabla r(F(s,L))$ です。捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
 
 $$
 \nabla_X\nabla r=\left.\frac D{\partial s}\partial_tF(s,L)\right|_{s=0}
@@ -255,6 +255,8 @@ $$
 
 ![北極から南極への二本の半大円と切断点](cut-locus.svg)
 
+図の $p$ は北極、$q$ は南極（切断点）です。実線の経路1と破線の経路2は、ともに長さ $\pi a$ の最短測地線です。
+
 [Hessian 比較定理](#thm-rcg2-hessian-comparison)の等号から、法方向の単位ベクトル $X$ について
 
 $$
@@ -263,7 +265,7 @@ $$
 
 赤道では0、南半球では負、南極へ近づくと負に発散します。これは最短経路が南極へ収束することを二階微分で捉えたものです。
 
-曲率 $-1/a^2$ の標準双曲空間は完備単連結なので [Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard)から指数写像は大域微分同相です。Hopf--Rinow による最短測地線が一意で微分も可逆なので、切断点集合は空です。比較関数は $a\sinh(t/a)$ であり、$L>0$ の任意の点で
+曲率 $-1/a^2$ の標準双曲空間は完備単連結なので [Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard)から指数写像は大域微分同相です。[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow)による最短測地線が一意で微分も可逆なので、切断点集合は空です。比較関数は $a\sinh(t/a)$ であり、$L>0$ の任意の点で
 
 $$
 \operatorname{Hess}r(X,X)
@@ -357,7 +359,7 @@ $$
 \le\int_0^L((f')^2+f^2)\,dt.
 $$
 
-$f''=f$ だから integrand は $(ff')'$ です。$f(0)=0,f(L)=1,f'(L)=\coth L$ を代入し、上界 $\coth L$ を得ます。
+$f''=f$ だから 被積分関数は $(ff')'$ です。$f(0)=0,f(L)=1,f'(L)=\coth L$ を代入し、上界 $\coth L$ を得ます。
 <!-- solution-end -->
 
 <a id="ex-rcg2-b02"></a>

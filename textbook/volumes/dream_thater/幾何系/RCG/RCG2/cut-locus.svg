@@ -5,5 +5,5 @@
 <path d="M240 55 C120 103 120 237 240 285" fill="none" stroke="#146b8c" stroke-width="3.5" data-series-group="meridians" data-series-label="第一の半大円"/>
 <path d="M240 55 C360 103 360 237 240 285" fill="none" stroke="#a34b27" stroke-width="3.5" stroke-dasharray="8 5" data-series-group="meridians" data-series-label="第二の半大円"/>
 <circle cx="240" cy="55" r="5" fill="#334155"/><circle cx="240" cy="285" r="5" fill="#334155"/>
-<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="currentColor"><text x="240" y="30">北極 p</text><text x="240" y="318">南極 q（切断点）</text><text x="75" y="164">経線1</text><text x="405" y="164">経線2</text></g>
+<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="currentColor"><text x="240" y="30">p</text><text x="240" y="318">q</text><text x="75" y="164">1</text><text x="405" y="164">2</text></g>
 </svg>
