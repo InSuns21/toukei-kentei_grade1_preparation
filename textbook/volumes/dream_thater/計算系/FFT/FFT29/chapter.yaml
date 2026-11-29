@@ -10,6 +10,8 @@ learning_objectives:
   - 最長の先頭部分の選択から三軸格納と再帰サイズの両方を制御できる
 definitions: []
 theorems:
+  - { id: FFT29-THM-02, name: Bombieri–Vinogradovの定理の使用形 }
+  - { id: FFT29-THM-03, name: Mertensの素数逆数和の定理 }
   - { id: FFT29-LEM-01, name: 小さい素因数を持つシフト素数の選定 }
   - { id: FFT29-PROP-01, name: 標数別の根を含む体拡大の次数評価 }
   - { id: FFT29-THM-01, name: 素数軸と再帰サイズの選定 }
