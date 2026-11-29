@@ -1,7 +1,7 @@
 version: 1
 id: MORS
 title: "微分トポロジー・Morse理論・ハンドル"
-plan: textbook/plans_progress/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: MORS1, path: textbook/volumes/dream_thater/幾何系/MORS/MORS1, status: completed, title: "正則値・Sardの定理・一般位置の入口" }
