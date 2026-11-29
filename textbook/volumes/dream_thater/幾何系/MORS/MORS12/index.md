@@ -148,7 +148,19 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（下降軌道の符号）**
-> 不安定多様体の向きを選んだ Morse–Smale 組において、$\lambda(p)-\lambda(q)=1$ とする。上の核・商の順序によって $W^u(p)\cap W^s(q)$ に向きを入れる。非パラメータ化下降軌道 $\gamma\in\mathcal M(p,q)$ に対して、交叉の向きと負勾配の向きが一致するとき $\epsilon(\gamma)=1$、逆のとき $\epsilon(\gamma)=-1$ とする。
+> 不安定多様体の向きを選んだ Morse–Smale 組の臨界点 $p,q$ について、指数差を1とする。交叉の接空間の基底に、到着点の安定多様体の法方向の正の基底の持ち上げを続けて、出発点の不安定多様体の正の基底となる向きを交叉に入れる。法方向の向きは到着点の不安定多様体の向きから流れで運んだものとする。
+>
+> 非パラメータ化下降軌道 $\gamma$ の符号を
+
+$$
+\epsilon(\gamma)=
+\begin{cases}
+1 & \text{交叉の向きと負勾配の向きが一致},\\
+-1 & \text{両者が逆向き}
+\end{cases}
+$$
+
+> と定める。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-mors12-trajectory-sign -->
