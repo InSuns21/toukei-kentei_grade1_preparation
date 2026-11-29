@@ -6,9 +6,9 @@
 
 ## 1. 有限段と大域障害を区別する
 
-数体 $F$ と楕円曲線 $E/F$ を固定する。$\bar F$ は代数閉包、$F_v$ は素点 $v$ での完備化、$G_F$ は絶対Galois群である。
+数体 $F$ と楕円曲線 $E/F$ を固定する。$\bar F$ は代数閉包、$F_v$ は素点 $v$ での完備化、$G_F=\operatorname{Gal}(\bar F/F)$ は絶対Galois群である。各 $v$ について $\bar F$ から $\overline{F_v}$ への埋め込みを固定し、それに対応する局所制限を用いる。
 
-[連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) を $H^i(F,M)$ と略記する。$D=\operatorname{Sha}(E/F)$ は [楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) における、全局所制限で零になる大域一次類の群である。整数 $n$ に対して
+[連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) を $H^i(F,M)=H^i(G_F,M)$ と略記する。局所でも $G_{F_v}$ を用いて同様に書く。係数が楕円曲線の場合は離散加群 $E(\bar F)$（局所では $E(\overline{F_v})$）を意味する。$D=\operatorname{Sha}(E/F)$ は [楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) における、全局所制限で零になる大域一次類の群である。整数 $n$ に対して
 
 $$
 D[n]=\{x\in D:nx=0\}
@@ -25,7 +25,7 @@ $$
 
 を与える。左端は有理点の割り算の情報、右端は局所で消える大域障害である。有限係数Selmer群の有限性はIWA18で引用した数体の算術の結果であり、右端はその商なので有限になる。
 
-数体版のMordell–Weil定理（Silverman, The Arithmetic of Elliptic Curves, 第2版, Chapter VIII, Theorem 6.7）を外部入力として用いる。有理数体の場合は [Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) で学んだ。一般数体でも $E(F)\simeq\mathbb Z^r\oplus T$ と書ける。$T$ は有限位数点の群であり、自由部分の生成元数 $r$ を階数とする。$n$ 倍写像は両成分に別々に作用するので
+数体版のMordell–Weil定理（Silverman, The Arithmetic of Elliptic Curves, 第2版, Chapter VIII, Theorem 6.7）を外部入力として用いる。有理数体の場合は [Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) で学んだ。一般数体でも有限生成性と [有限生成Abel群の構造定理](../../MOD/MOD2/index.md#thm-mod2-fg-abelian) により $E(F)\simeq\mathbb Z^r\oplus T$ と書ける。$T$ は有限位数点の群であり、自由部分の生成元数 $r$ を階数とする。$n$ 倍写像は両成分に別々に作用するので
 
 $$
 E(F)/nE(F)\simeq(\mathbb Z/n\mathbb Z)^r\oplus T/nT.
@@ -37,7 +37,7 @@ $$
 |\operatorname{Sel}_n(E/F)|=n^r|T[n]||D[n]|.
 $$
 
-例えば $n=3$、階数1、$T[3]=0$、Selmer群の位数27というデータなら $|D[3]|=27/3=9$。これは $D$ 全体の位数ではない。各段の有限性の反例は [GCO7の有限係数の例](../GCO7/index.md) でも見た $\mathbb Z[1/p]/\mathbb Z$ である。
+例えば $n=3$、階数1、$T[3]=0$、Selmer群の位数27というデータなら $|D[3]|=27/3=9$。これは $D$ 全体の位数ではない。各段の有限性の反例は [GCO7の演習B04（有限係数と全体の有限性）](../GCO7/index.md) でも見た $\mathbb Z[1/p]/\mathbb Z$ である。
 
 ## 2. 根基と可除部分
 
@@ -58,7 +58,7 @@ $$
 
 任意の元を $a/3^j+\mathbb Z$ と書く。
 
-正整数 $m=3^s u$（$3\nmid u$）に対し、$ub\equiv a\pmod{3^j}$ となる整数 $b$ が存在する。
+正整数 $m=3^s u$（$s\ge0,\ 3\nmid u$）に対し、$\gcd(u,3^j)=1$ なので整数 $h,k$ を $hu+k3^j=1$ と選べる。$b=ha$ と置くと $ub=a-k3^ja\equiv a\pmod{3^j}$ となる。
 
 $y=b/3^{j+s}+\mathbb Z$ と置けば $my=ub/3^j+\mathbb Z=a/3^j+\mathbb Z$。
 
@@ -67,7 +67,7 @@ $y=b/3^{j+s}+\mathbb Z$ と置けば $my=ub/3^j+\mathbb Z=a/3^j+\mathbb Z$。
 一方、有限群 $C$ では $|C|C=0$ なので可除部分群は零群だけである。
 <!-- definition-example-end -->
 
-次に、双加法写像で全ての相手に対して値が零となる元を調べる。GCO5では有限群の直交補を扱ったが、ここでは群が有限とは限らない。
+次に、双加法写像（各変数を別々に固定したとき群準同型となる写像）で全ての相手に対して値が零となる元を調べる。[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) を群全体に対して取ると根基になる。ここでは群が有限とは限らない。自分自身との値が常に零になる性質を交代性と呼ぶ。
 
 <a id="def-gco8-radical"></a>
 
@@ -84,14 +84,35 @@ $$
 > である。両者が零なら非退化、任意の $x$ で $b(x,x)=0$ なら交代的という。
 <!-- formal-statement-end -->
 
-交代的なら $b(x+y,x+y)=0$ を展開して $b(x,y)+b(y,x)=0$ を得る。この反対称性により左右根基が一致する。逆向きには $2b(x,x)=0$ までしか言えず、2で消える非零値があり得る。
+交代的なら双加法性により
+
+$$
+0=b(x+y,x+y)=b(x,x)+b(x,y)+b(y,x)+b(y,y).
+$$
+
+両端の自己ペアリングが零なので $b(x,y)+b(y,x)=0$（反対称性）を得る。この反対称性により左右根基が一致する。逆向きには $2b(x,x)=0$ までしか言えず、2で消える非零値があり得る。
 
 <!-- definition-example-start: def-gco8-radical -->
 **定義の確認**：$B=(\mathbb Z/4\mathbb Z)^2$ とし、
 $$
 b((a,c),(u,w))=(aw-cu)/4+\mathbb Z
 $$
-とする。各代表に4の倍数を加えても値の差は整数で、双加法性は分子の展開から従う。自己との値は $(ac-ca)/4=0$。$x=(a,c)$ が左根基なら $y=(0,1),(1,0)$ を代入して $a/4=-c/4=0$ が必要だから $a=c=0$（剰余類として）。反対称性から右根基も零。従って非退化かつ交代的である。
+とする。座標 $a,c,u,w$ は法4の整数剰余類の代表である。例えば $a$ を $a+4k$ に替えると値は整数 $kw$ だけ変わるので同じ剰余類になる。他の三座標でも差は整数である。分子の分配則で各変数について加法性が成り立つ。自己との値は $(ac-ca)/4+\mathbb Z=0+\mathbb Z$ である。
+
+任意の相手は $y=u(1,0)+w(0,1)$ と書け、双加法性から
+
+$$
+b(x,y)=u\,b(x,(1,0))+w\,b(x,(0,1)).
+$$
+
+従って全ての相手との値が零である条件は、この二つの生成元との値が零であることと同値である。$x=(a,c)$ に対して
+
+$$
+b(x,(1,0))=-c/4+\mathbb Z,\qquad
+b(x,(0,1))=a/4+\mathbb Z.
+$$
+
+両方が零となるのは $4\mid a,\ 4\mid c$ のとき、すなわち $x=0$ のときだけである。反対称性から右根基も零。従って非退化かつ交代的である。
 <!-- definition-example-end -->
 
 ねじれ群（各元がある正整数倍で零となる群）の上では可除部分群はどんな双加法ペアリングからも検出できない。実際、$x\in B_{\rm div}$、$my=0$ に対して $x=mz$ を可除部分群の中で解けば $b(x,y)=b(z,my)=0$。右側も同じ計算で零となる。逆包含は一般のペアリングには成立せず、算術双対の定理が必要である。
@@ -100,11 +121,11 @@ $$
 
 ### 3.1 局所で消える類から二次の局所類を作る
 
-$D$ はねじれ群である。実際、一次余サイクルは連続で値域が離散なので、零の逆像である開部分群上で消える。その部分群の有限指数倍で元の類が零になることは [余制限と制限の合成](../GCO1/index.md#thm-gco1-transfer-composition) から従う。
+$D$ はねじれ群である。実際、$x\in D$ を表す一次余サイクル $z:G_F\to E(\bar F)$ は連続で値域が離散である。零の逆像は開集合であり、余サイクル式 $z(gh)=z(g)+g z(h)$ と $z(1)=0$ から積と逆元で閉じるので開部分群である。そこへの制限は零となる。その部分群の有限指数倍で元の類が零になることは [余制限と制限の合成](../GCO1/index.md#thm-gco1-transfer-composition) から従う。
 
-二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。Kummer完全列は標数0で任意の正整数 $m$ に対して成立する。標数0なので $m$ 倍写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。$a_v,b_v$ は局所への制限を表す。
+二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。Kummer完全列は標数0で任意の正整数 $m$ に対して成立する。標数0なので $m$ 倍写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。$a_v,b_v$ は局所への制限を表す。ここから $a,b$ はペアリングそのものではなく一次余サイクルの名前として用いる。$d$ は微分積分の微分ではなく [Galois余鎖の微分](../GCO1/index.md#def-gco1-cochains) であり、例えば零次余鎖 $P$ に対し $(dP)(g)=gP-P$、一次余鎖 $s$ に対し $(ds)(g,h)=g s(h)-s(gh)+s(g)$ である。添字 $v$ は局所制限を表し、$d$ と制限は可換である（[制限写像](../GCO1/index.md#thm-gco1-restriction)）。
 
-以下は Poonen–Stoll, [The Cassels–Tate pairing on polarized abelian varieties](https://math.mit.edu/~poonen/papers/sha.pdf), Annals of Mathematics 150 (1999), §12.2, pp.1143–1144 のWeilペアリングによる構成を楕円曲線に適用したもの。Weilペアリング $e_m:E[m]\times E[m]\to\mu_m$ はGalois作用と両立する完全な交代的双加法写像（値域では乗法）であるという事実をここでは引用する。$\smile$ はこれを係数の写像として用いた [Galois余鎖のカップ積](../GCO5/index.md#def-gco5-cup) を表し、乗法群 $\bar F^\times$ の演算も計算中は加法表記にする。
+以下は Poonen–Stoll, [The Cassels–Tate pairing on polarized abelian varieties](https://math.mit.edu/~poonen/papers/sha.pdf), Annals of Mathematics 150 (1999), §12.2, pp.1143–1144 のWeilペアリングによる構成を楕円曲線に適用したもの。$\mu_m=\{\zeta\in\bar F^\times:\zeta^m=1\}$ は [1のべき根の群](../GCO4/index.md#def-gco4-roots) である。Weilペアリング $e_m:E[m]\times E[m]\to\mu_m$ はGalois作用と両立する完全な交代的双加法写像（値域では乗法）であるという事実をここでは引用する。完全とは各側から他方の $\mu_m$ 値指標群への写像が同型となることをいう。符号は引用文献のWeilペアリングの規約を採用する。$\smile$ はこれを係数の写像として用いた [Galois余鎖のカップ積](../GCO5/index.md#def-gco5-cup) を表し、乗法群 $\bar F^\times$ の演算も計算中は加法表記にする。
 
 1. $m s=a$ となる連続一次余鎖 $s$ を $E[m^2]$ に値を取るように選ぶ。$a$ の有限値域上で点ごとの持ち上げを選べば連続になる。$m\,ds=da=0$ だから $ds$ は $E[m]$ 値である。
 2. $ds\smile b$ は三次余サイクルである。実際 [カップ積の微分則](../GCO5/index.md#thm-gco5-leibniz) により $d(ds\smile b)=d^2s\smile b+ds\smile db=0$。数体について $H^3(F,\bar F^\times)=0$ という外部結果を用い、二次余鎖 $\epsilon$ を $d\epsilon=ds\smile b$ となるように取る。
@@ -115,7 +136,18 @@ $$
 c_v=(s_v-r_v)\smile b_v-\epsilon_v.
 $$
 
-微分則で $dc_v=ds_v\smile b_v-d\epsilon_v=0$ となる。従って $c_v$ は局所Brauer類を与える（[Brauer群と二次Galoisコホモロジーの同定](../GCO4/index.md#thm-gco4-brauer-cohomology)）。有限素点では [局所不変写像](../GCO4/index.md#thm-gco4-local-invariant)、無限素点では [無限素点修正局所項](../GCO6/index.md#def-gco6-modified) で用いた不変写像で数値にし、全素点で足す：
+$dr_v=d^2Q_v=0$、$db_v=0$ である。[カップ積の微分則](../GCO5/index.md#thm-gco5-leibniz) を次数1の $s_v-r_v$ と $b_v$ に適用すると
+
+$$
+\begin{aligned}
+dc_v
+&=(ds_v-dr_v)\smile b_v
+ -(s_v-r_v)\smile db_v-d\epsilon_v\\
+&=ds_v\smile b_v-(ds\smile b)_v=0.
+\end{aligned}
+$$
+
+ここでは $s_v$ 単独ではなく差 $s_v-r_v$ が $E[m]$ 値であることを使った。従って $c_v$ は局所Brauer類を与える（[Brauer群と二次Galoisコホモロジーの同定](../GCO4/index.md#thm-gco4-brauer-cohomology)）。有限素点では [局所不変写像](../GCO4/index.md#thm-gco4-local-invariant)、無限素点では [無限素点修正局所項](../GCO6/index.md#def-gco6-modified) で用いた不変写像で数値にし、全素点で足す：
 
 $$
 \langle x,y\rangle_{\rm CT}
@@ -149,7 +181,11 @@ $$
 \epsilon'=\epsilon+t\smile b
 $$
 
-と選べば $c'_v=c_v$ である。ここでは $a,b$ の持ち上げの変更や $m$ の変更を含む一般の構成全体は証明せず、上記文献 §12.2 に委ねる。
+と選ぶ。[カップ積の微分則](../GCO5/index.md#thm-gco5-leibniz) と $db=0$ により $d\epsilon'=ds\smile b+dt\smile b=ds'\smile b$ なので許される補正である。さらに
+
+$$
+c'_v-c_v=t_v\smile b_v-(t\smile b)_v=0.
+$$ここでは $a,b$ の持ち上げの変更や $m$ の変更を含む一般の構成全体は証明せず、上記文献 §12.2 に委ねる。
 
 ### 3.3 何が非退化性を保証するのか
 
@@ -167,13 +203,13 @@ $$
 > を与え、その左右根基はいずれも最大可除部分群 $D_{\rm div}$ に一致する。従って $D/D_{\rm div}$ 上に非退化交代ペアリングが誘導される。
 <!-- formal-statement-end -->
 
-出典：Milne, [Arithmetic Duality Theorems](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf), 第2版 (2006), Chapter I §6, Theorem 6.26(a)（各素数成分の根基）、Poonen–Stoll (1999), §1 および §5, Theorem 5, Corollary 7（交代性の条件）。深い根基の等式と交代性を外部定理として用いる。ねじれ可換群は素数べきで消える成分の直和であり、互いに異なる素数成分の間の値は互いに素な整数倍でともに消えるため零である。従って各素数成分の根基の等式から全体の等式が従う。商への降下は、代表を $x+u,y+w$（$u,w$ は根基）に変えたとき増える三項 $b(u,y),b(x,w),b(u,w)$ がすべて零であることから確認できる。商で全ての相手に対して値が零なら元は根基に属するので商では零となる。
+出典：Milne, [Arithmetic Duality Theorems](https://math.stanford.edu/~conrad/BSDseminar/refs/MilneADT.pdf), 第2版 (2006), Chapter I §6, Theorem 6.26(a)（各素数成分の根基）、Poonen–Stoll (1999), §1 および §5, Theorem 5, Corollary 7（交代性の条件）。深い根基の等式と交代性を外部定理として用いる。ねじれ可換群は素数べきで消える成分の直和であり、互いに異なる素数成分の間の値は互いに素な整数倍でともに消えるため零である。従って各素数成分の根基の直和が全体の根基となる。最大可除部分群についても同じ分解が成立する。可除部分群を各素数成分へ射影すると、任意の倍数写像が射影と可換なので像は可除である。逆に各成分の可除部分群の直和は、有限個の非零成分ごとに割り算をすれば可除である。これで各素数成分の根基の等式から全体の等式が従う。商への降下は、代表を $x+u,y+w$（$u,w$ は根基）に変えたとき増える三項 $b(u,y),b(x,w),b(u,w)$ がすべて零であることから確認できる。商で全ての相手に対して値が零なら元は根基に属するので商では零となる。
 
 一般のアーベル多様体 $A$（射影的な代数群の高次元版）では相手は双対アーベル多様体 $A^\vee$ である。主偏極とはこの双対への同型を与える偏極（豊富な因子から幾何学的に得られる写像）である。主偏極だけでは誘導された自己ペアリングの交代性は保証されない。偏極が $F$ 上の因子から来ることは十分条件で、楕円曲線では有理原点の因子がそれを与える。一般の主偏極の場合には反対称性はあっても2で消える自己との値が残り得る（同文献 §5–6）。本講の平方数の結論を一般の主偏極へ無条件に拡張しない。
 
 ## 4. 有限完全交代ペアリングから平方数を導く
 
-有限可換群の場合、非退化なら完全である。実際、左側から指標群への写像は単射であり、指標群の位数は元の群の位数と等しい（[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) の指標群の議論）。有限集合の同位数の単射は全射である。右側も同じ理由で同型となる。
+有限可換群 $B$ に対し指標群 $B^*=\operatorname{Hom}(B,\mathbb Q/\mathbb Z)$ は加法的な指標全体の群である。完全とは $x\mapsto b(x,-)$ と $y\mapsto b(-,y)$ がともに $B$ から $B^*$ への同型となることをいう。ここで $-$ は指標の引数を動かす位置である。[ペアリングの根基と交代性](#def-gco8-radical) の左右根基はそれぞれこの写像の核だから、有限可換群の場合、非退化なら完全である。実際、左側から指標群への写像は単射であり、指標群の位数は元の群の位数と等しい（[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) の指標群の議論）。有限集合の同位数の単射は全射である。右側も同じ理由で同型となる。
 
 <a id="thm-gco8-square"></a>
 
@@ -188,7 +224,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$B=0$ なら位数1で空の直和とする。そうでない場合、[有限生成Abel群の構造定理](../../MOD/MOD2/index.md#thm-mod2-fg-abelian) による有限可換群の巡回群分解から、全ての元の位数の公倍数である群の指数 $n$ を位数に持つ元 $x$ が取れる（各素数の最大のべき位数の元を足せば、その位数はそれらの互いに素な位数の積となる）。
+$B=0$ なら位数1で空の直和とする。そうでない場合、[有限生成Abel群の構造定理](../../MOD/MOD2/index.md#thm-mod2-fg-abelian) による有限可換群の巡回群分解から、全ての元の位数の最小公倍数である群の指数 $n$ を位数に持つ元 $x$ が取れる（各素数の最大のべき位数の元を足せば、その位数はそれらの互いに素な位数の積となる）。
 
 完全性で $x\mapsto b(x,-)$ は同型なので、指標 $b(x,-)$ も位数 $n$ を持つ。
 
@@ -295,7 +331,7 @@ $$
 とする。$x=(1,0,0,0),y=(0,1,0,0)$ に対して $H=\langle x,y\rangle$ と $H^\perp$ を求め、$z=(3,2,1,1)$ を分解せよ。
 
 <!-- solution-start -->
-**詳細解答。** 各座標の法に従う代表変更は値を整数だけ変え、双加法的で自己との値は零である。各標準生成元を相手に取ると $a/4,-c/4,d/2,-e/2$ が得られるので根基は零、有限だから完全である。
+**詳細解答。** 各座標の法に従う代表変更は値を整数だけ変え、双加法的で自己との値は零である。第2節の [根基の定義](#def-gco8-radical) と同じく、任意の相手は四つの標準生成元の整数係数の和だから、各生成元との値だけを調べれば十分である。相手を第1、第2、第3、第4成分の生成元とすると順に $-c/4,a/4,-e/2,d/2$（整数を法とする）が得られる。これらが全て零なら各座標はその法で零なので根基は零、有限だから完全である。
 
 [有限完全交代ペアリングの位数平方性](#thm-gco8-square) の証明の手順を用いる。$b(x,y)=1/4$、$H$ は最初の二成分全体で位数16。次の二つの値を調べる。
 
@@ -337,7 +373,7 @@ $$
 r'_v-r_v=d(Q'_v-Q_v)
 $$
 
-は $U$ のKummer類を表す。$[b_v]$ も $y_v=0$ と局所Kummer完全列からKummer像の元。二次余鎖の式を引くと
+は $U$ のKummer類を表す。$[b_v]$ も $y_v=0$ と [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の局所版の完全性からKummer像の元である。二次余鎖の式を引くと
 
 $$
 c'_v-c_v=-(r'_v-r_v)\smile b_v.
@@ -363,9 +399,7 @@ $$
 $D_0=\mathbb Z[1/3]/\mathbb Z$ とし、その上の任意の双加法写像 $D_0\times D_0\to\mathbb Q/\mathbb Z$ が零であることを示せ。全ての $D_0[3^j]$ の位数と $D_0$ の有限性も判定せよ。
 
 <!-- solution-start -->
-**詳細解答。
-
-** 第2節の [最大可除部分群](#def-gco8-divisible) の直接例から $D_0$ は可除。
+**詳細解答。** 第2節の [最大可除部分群](#def-gco8-divisible) の直接例から $D_0$ は可除。
 
 任意の $y$ はある $3^j$ 倍で零となる。
 
