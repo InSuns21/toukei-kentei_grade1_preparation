@@ -1,0 +1,41 @@
+chapter: RCG5
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG4]
+forward_references: []
+concepts:
+  - id: geometry.injectivity-radius
+    name: 単射半径
+    kind: definition
+    introduction: formal
+    requires: [geometry.exponential-map]
+  - id: geometry.conjugate-radius
+    name: 共役半径
+    kind: definition
+    introduction: formal
+    requires: [geometry.conjugate-exponential-singularity]
+  - id: geometry.injectivity-radius-cut-locus
+    name: 単射半径と最近の切断点
+    kind: proposition
+    introduction: formal
+    requires: [geometry.injectivity-radius, geometry.cut-time, geometry.distance-smoothness-off-cut-locus, geometry.hopf-rinow-theorem]
+  - id: geometry.geodesic-loop
+    name: 測地ループ
+    kind: definition
+    introduction: formal
+    requires: [geometry.geodesic]
+  - id: geometry.klingenberg-injectivity-radius
+    name: Klingenberg 型の単射半径と測地ループの関係
+    kind: lemma
+    introduction: formal
+    requires: [geometry.injectivity-radius-cut-locus, geometry.conjugate-radius, geometry.geodesic-loop, geometry.gauss-lemma, geometry.distance-smoothness-off-cut-locus]
+  - id: geometry.local-injectivity-radius-estimate
+    name: Cheeger–Gromov–Taylor 型の局所単射半径下界
+    kind: theorem
+    introduction: formal
+    requires: [geometry.klingenberg-injectivity-radius, geometry.conjugate-radius-curvature-upper-bound, geometry.laplacian-comparison, geometry.geodesic-polar-volume-formula, geometry.gauss-lemma]
+  - id: geometry.uniform-injectivity-radius-lower-bound
+    name: 体積下界から一様な単射半径下界
+    kind: corollary
+    introduction: formal
+    requires: [geometry.local-injectivity-radius-estimate, geometry.volume-lower-bound-propagation, geometry.ricci-curvature]
