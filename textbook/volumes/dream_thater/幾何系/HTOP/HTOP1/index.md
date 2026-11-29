@@ -171,7 +171,13 @@ $$
 
 ## 3. 三種類の写像と境界
 
-$A$ 内の球面を $X$ 内の球面とみなす操作、$X$ 内の球面を上面だけ動かしてよい写像とみなす操作、相対写像の上面を取り出す操作を順に考えます。ここで $\pi_0(Y,y)$ は $Y$ の道連結成分の集合（道で結べる点を同一視した集合）で、$y$ の属する成分を基点とします。$i:A\hookrightarrow X$ を包含とし、$i_*$ は包含との合成が類に誘導する写像、$j_*$ は同じ代表写像を相対類として読む写像です。添字 $*$ は類に誘導する写像を表し、第2節の連結積とは異なります。$\partial$ はここでは微分ではなく、上面を取り出す写像です。
+$A$ 内の球面を $X$ 内の球面とみなす操作、$X$ 内の球面を上面だけ動かしてよい写像とみなす操作、相対写像の上面を取り出す操作を順に考えます。
+
+ここで $\pi_0(Y,y)$ は $Y$ の道連結成分の集合（道で結べる点を同一視した集合）で、$y$ の属する成分を基点とします。
+
+$i:A\hookrightarrow X$ を包含とし、$i_*$ は包含との合成が類に誘導する写像、$j_*$ は同じ代表写像を相対類として読む写像です。
+
+添字 $*$ は類に誘導する写像を表し、第2節の連結積とは異なります。$\partial$ はここでは微分ではなく、上面を取り出す写像です。
 
 <a id="def-htop1-boundary"></a>
 
@@ -324,7 +330,11 @@ $$
 
 第3節の写像の境界 $\gamma$ は、[円周の被覆写像](../../ATOP/ATOP5/index.md#prop-atop5-circle-cover) に対して $u\mapsto u$ を持上げに持ちます。[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number) はその終点と始点の差 $1-0=1$ なので、この相対類は生成元です。相対類は円板内の塗りつぶし方を記録していますが、この場合は境界の巻き数だけで完全に決まります。
 
-より一般に、$X$ が基点を固定して収縮できる（点 $\{a\}$ が [強変形レトラクト](../../ATOP/ATOP3/index.md#def-atop3-strong-deformation-retract) である）なら、その収縮を任意の絶対写像に合成することで $\pi_n(X,a)$ はすべて自明群です。$n\ge2$ では [対のホモトピー長完全列](#thm-htop1-exact) の完全性から $\ker\partial=\{e\}$、$\operatorname{im}\partial=\pi_{n-1}(A,a)$ となり、境界写像は $\pi_n(X,A,a)$ から $\pi_{n-1}(A,a)$ への同型になります。
+より一般に、$X$ が基点を固定して収縮できる（点 $\{a\}$ が [強変形レトラクト](../../ATOP/ATOP3/index.md#def-atop3-strong-deformation-retract) である）なら、その収縮を任意の絶対写像に合成することで $\pi_n(X,a)$ はすべて自明群です。
+
+$n\ge2$ では [対のホモトピー長完全列](#thm-htop1-exact) の完全性から $\ker\partial=\{e\}$、$\operatorname{im}\partial=\pi_{n-1}(A,a)$ となり。
+
+境界写像は $\pi_n(X,A,a)$ から $\pi_{n-1}(A,a)$ への同型になります。
 
 例えば平面内で二つの円が一点 $a$ で接する部分空間 $A$ を取ります。これは [円周の花束](../../ATOP/ATOP8/index.md#def-atop8-bouquet) で、[花束の基本群](../../ATOP/ATOP8/index.md#thm-atop8-bouquet-group) により二生成元 $p,q$ の自由群です。[自由群の既約語の一意性](../../ATOP/ATOP8/index.md#prop-atop8-reduced-word) から $pq$ と $qp$ は異なります。
 
@@ -351,7 +361,13 @@ $$
 > 絶対類では全境界を $\lambda(s)$ に送る条件を用い、道は対象空間内に取る。
 <!-- formal-statement-end -->
 
-この定義で族が存在すること、結果が一意に定まることを確かめる必要があります。$n=1$ の相対類なら $\lambda$ の逆走を元の道の前に連結すればよいと予想できます。二つの道を順にたどる連結 $\lambda*\mu$ は [道の連結・逆走・定値道](../../ATOP/ATOP4/index.md#def-atop4-path-operations) の約束に従います。右作用とは、類 $c$ とループの類 $g$ に対し $c\cdot g$ を定め、$c\cdot e=c$ と $(c\cdot g)\cdot h=c\cdot(gh)$ を満たす操作です。ここでは $c\cdot[\lambda]=T_\lambda(c)$ と置きます。
+この定義で族が存在すること、結果が一意に定まることを確かめる必要があります。$n=1$ の相対類なら $\lambda$ の逆走を元の道の前に連結すればよいと予想できます。
+
+二つの道を順にたどる連結 $\lambda*\mu$ は [道の連結・逆走・定値道](../../ATOP/ATOP4/index.md#def-atop4-path-operations) の約束に従います。
+
+右作用とは、類 $c$ とループの類 $g$ に対し $c\cdot g$ を定め、$c\cdot e=c$ と $(c\cdot g)\cdot h=c\cdot(gh)$ を満たす操作です。
+
+ここでは $c\cdot[\lambda]=T_\lambda(c)$ と置きます。
 
 <!-- definition-example-start: def-htop1-transport -->
 **定義の確認**
@@ -418,7 +434,11 @@ $$
 
 従って $f_1$ と $W_\varepsilon(f_0,\lambda)$ は基点 $b$ の下で同値です。
 
-固定基点ホモトピー $H(z,s)$ が二つの代表元を結ぶなら、各時刻の写像 $H(-,s)$ に幅 $\varepsilon$ の同じ帯を貼ります。貼り合わせの境界値は常に $a$ なので、$W_\varepsilon(H(-,s),\lambda)$ は基点 $b$ を固定するホモトピーです。また [道ホモトピー](../../ATOP/ATOP4/index.md#def-atop4-path-homotopy) で両端を固定した道の族を $\lambda_s$ とすれば、$W_\varepsilon(f,\lambda_s)$ も同様に連続で、固定面の値は常に $b$ です。従って結果は道ホモトピー類だけに依存します。
+固定基点ホモトピー $H(z,s)$ が二つの代表元を結ぶなら、各時刻の写像 $H(-,s)$ に幅 $\varepsilon$ の同じ帯を貼ります。貼り合わせの境界値は常に $a$ なので、$W_\varepsilon(H(-,s),\lambda)$ は基点 $b$ を固定するホモトピーです。
+
+また [道ホモトピー](../../ATOP/ATOP4/index.md#def-atop4-path-homotopy) で両端を固定した道の族を $\lambda_s$ とすれば、$W_\varepsilon(f,\lambda_s)$ も同様に連続で、固定面の値は常に $b$ です。
+
+従って結果は道ホモトピー類だけに依存します。
 
 二つの基点変更の族を時間方向に連結すると基点は $\lambda*\mu$ に沿って動きます。一意性から $T_{\lambda*\mu}=T_\mu T_\lambda$ です。定値道では定値の族を選べるので恒等写像、道と逆走の連結は [道ホモトピー類の演算律](../../ATOP/ATOP4/index.md#thm-atop4-path-laws) で定値道に変形できるので逆写像が存在します。積が定まる次数では二つの動く族を各半立方体に貼り合わせると、積の動く族になります。従って積を保存します。定値写像を $\lambda(s)$ に沿って動かす族は定値類を定値類に送ります。
 
@@ -456,7 +476,15 @@ $$
 \|f\|^2=(1-t)^2+t^2+2t(1-t)\cos(4\pi u)\le1.
 $$
 
-従って円板内の写像であり、$t=0$ と $u=0,1$ では $a$ です。上面の値は円周上なので相対写像です。[境界写像](#def-htop1-boundary) は上面を取ります。円周のループは $\alpha(u)=(\cos(4\pi u),\sin(4\pi u))$ です。[円周の被覆写像](../../ATOP/ATOP5/index.md#prop-atop5-circle-cover) $p(v)=(\cos(2\pi v),\sin(2\pi v))$ に対して、$\widetilde\alpha(u)=2u$ と置けば $p(\widetilde\alpha(u))=\alpha(u)$、$\widetilde\alpha(0)=0$ です。従って [道の持上げ](../../ATOP/ATOP5/index.md#thm-atop5-path-lifting) の一意性から初期値0の持上げはこれであり、[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number) は $\widetilde\alpha(1)-\widetilde\alpha(0)=2$ です。
+従って円板内の写像であり、$t=0$ と $u=0,1$ では $a$ です。上面の値は円周上なので相対写像です。
+
+[境界写像](#def-htop1-boundary) は上面を取ります。円周のループは $\alpha(u)=(\cos(4\pi u),\sin(4\pi u))$ です。
+
+[円周の被覆写像](../../ATOP/ATOP5/index.md#prop-atop5-circle-cover) $p(v)=(\cos(2\pi v),\sin(2\pi v))$ に対して、$\widetilde\alpha(u)=2u$ と置けば $p(\widetilde\alpha(u))=\alpha(u)$、$\widetilde\alpha(0)=0$ です。
+
+従って [道の持上げ](../../ATOP/ATOP5/index.md#thm-atop5-path-lifting) の一意性から初期値0の持上げはこれであり。
+
+[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number) は $\widetilde\alpha(1)-\widetilde\alpha(0)=2$ です。
 <!-- solution-end -->
 
 ### 演習 HTOP1-A3：相対逆元
