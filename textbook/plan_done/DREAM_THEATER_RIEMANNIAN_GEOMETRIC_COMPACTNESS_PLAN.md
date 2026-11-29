@@ -48,6 +48,6 @@ GEO/GA/GPDE/VARから先行可。RFLの比較・非崩壊・コンパクト性�
 
 - RCG1–8 の章本文・chapter.yaml・knowledge.yaml と系列 manifest を確認。全8講 completed、knowledge coverage complete、公開目次に全8講の実在リンク、全67演習（A32/B27/C8）と詳細解答を確認した。
 - RCG1–7 の追跡査読記録: [RCG1 #5132](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5132)、[RCG2 #5144](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5144)、[RCG3 #5151](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5151)、[RCG4 #5157](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5157)、[RCG5 #5166](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5166)、[RCG6 #5176](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5176)、[RCG7 #5183](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5183)。現行本文と査読headのblobを比較し、RCG3・7の後続差分は記法・表示・説明の補足で主要主張・演習IDを保持していることを確認した。
-- RCG8 の追跡監査で曲率の定数倍変換、単射半径、基点正規化、比較写像と崩壊例および全8解答を検算し、初出記号、成分計算、偏微分、積接続、参照の説明を補強した（同一担当者の査読）。
+- [RCG8 の追跡監査・系列完了PR #5197](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5197) で曲率の定数倍変換、単射半径、基点正規化、比較写像と崩壊例および全8解答を検算し、初出記号、成分計算、偏微分、積接続、参照の説明を補強した（同一担当者の査読）。
 - RCG4 の体積比較・倍率、RCG5 の非崩壊と単射半径、RCG7 の滑らかなコンパクト性と RCG8 の正規化を接続する。RFL1/14 への入力はこれらの仮定付き結果であり、Ricciフローの発展方程式・Shi評価・時空間コンパクト性はRFL側の責務とする。
 - PLANの移動と系列manifest、横断ルート、依存マップの直接参照の更新は同じPRとし、必須CI通過をマージ条件とする。外部入力の原典全証明の第三者再査読は実施していない。
