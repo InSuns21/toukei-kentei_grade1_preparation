@@ -1,0 +1,47 @@
+chapter: MORS10
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS9, ATOP42]
+forward_references: []
+concepts:
+  - id: mors.trajectory-order-obstruction
+    name: 下降軌道による臨界値順序の制約
+    kind: proposition
+    introduction: formal
+    requires: [mors.gradient-like-vector-field, geometry.manifold-chain-rule]
+  - id: mors.local-critical-value-reordering
+    name: 独立な領域での臨界値交換
+    kind: theorem
+    introduction: formal
+    requires: [mors.trajectory-order-obstruction, mors.morse-function, mors.critical-hessian]
+  - id: mors.handle-commutation
+    name: ベルト球を避ける付着の交換
+    kind: theorem
+    introduction: formal
+    requires: [mors.handle-boundary-surgery, mors.belt-sphere, mors.attaching-sphere, mors.isotopy-extension-theorem]
+  - id: mors.handle-slide
+    name: ハンドルスライド
+    aliases: [handle slide]
+    kind: definition
+    introduction: formal
+    requires: [mors.handle, mors.attaching-sphere, mors.normal-framing, mors.isotopy]
+  - id: mors.handle-slide-invariance
+    name: ハンドルスライドによる付着の保存
+    kind: theorem
+    introduction: formal
+    requires: [mors.handle-slide, mors.handle-boundary-surgery, mors.isotopy-extension-theorem]
+  - id: mors.handle-intersection-matrix
+    name: ハンドルの交叉行列
+    kind: definition
+    introduction: formal
+    requires: [mors.belt-sphere, mors.attaching-sphere, atop.complementary-transverse-intersection-sign]
+  - id: mors.slide-homology-addition
+    name: スライドによる付着球のホモロジー類の加法
+    kind: proposition
+    introduction: formal
+    requires: [mors.handle-slide, mors.handle-boundary-surgery, atop.homological-intersection-pairing]
+  - id: mors.slide-intersection-matrix
+    name: ハンドルスライドと交叉行列の基本変形
+    kind: theorem
+    introduction: formal
+    requires: [mors.handle-intersection-matrix, mors.slide-homology-addition, mors.dual-handle, atop.transverse-intersection-cup]
