@@ -2,7 +2,7 @@ id: FFT16
 title: "行列pencil・円分拡大と独立入力上の多項式評価"
 volume: foundations
 status: supplementary
-prerequisites: [FFT15, TSP5]
+prerequisites: [FFT15, TSP5, SQC5]
 official_scope: []
 learning_objectives:
   - 行列pencilの行方向と配列方向の作用を区別できる
