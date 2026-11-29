@@ -328,7 +328,7 @@ $B$ でのHurewicz写像は単射だから $y=\sum_\beta l_\beta w_\beta$ です
 <a id="thm-htop6-hurewicz"></a>
 
 <!-- formal-statement-start -->
-> **定理（Hurewicz定理）**
+> **定理（絶対Hurewicz定理）**
 > $n\ge2$ とし、道連結なCW複体 $X$ が $(n-1)$ 連結であるとする。このとき
 >
 $$
@@ -360,11 +360,11 @@ $$
 H_2(\mathbb CP^2)=\mathbb Z,\qquad H_4(\mathbb CP^2)=\mathbb Z.
 $$
 
-$n=2$ のHurewicz定理で $\pi_2(\mathbb CP^2)=\mathbb Z$ です。$S^2$ と二次の群は一致しますが、$H_4(S^2)=0$ なのでホモトピー同値ではありません。最初の次数が同じだけでは全体の形は決まりません。
+$n=2$ の [絶対Hurewicz定理](#thm-htop6-hurewicz)で $\pi_2(\mathbb CP^2)=\mathbb Z$ です。$S^2$ と二次の群は一致しますが、$H_4(S^2)=0$ なのでホモトピー同値ではありません。最初の次数が同じだけでは全体の形は決まりません。
 
 ## 5. ホモロジーだけで写像を判定する
 
-単連結なCW複体間の写像がホモロジー群の同型を誘導しているとします。相対Hurewicz定理を写像円柱へ適用すると、全ての相対ホモトピー群が消えることを低次から帰納できます。
+単連結なCW複体間の写像がホモロジー群の同型を誘導しているとします。[単連結な部分空間に対する相対Hurewicz定理](#thm-htop6-relative-hurewicz) を写像円柱へ適用すると、全ての相対ホモトピー群が消えることを低次から帰納できます。
 
 <a id="cor-htop6-homological-whitehead"></a>
 
@@ -393,7 +393,7 @@ $$
 
 で左の $i_*$ は全射、右は単射なので $H_j(M_f,X)=0$ です。次数0でも両空間が道連結なので相対群は零です。
 
-両空間は単連結で道連結なので、対のホモトピー長完全列から相対一次は自明です。$k\ge2$ とし、相対次数 $1,\ldots,k-1$ が自明と仮定します。対 $(M_f,X)$ に [単連結な部分空間に対する相対Hurewicz定理](#thm-htop6-relative-hurewicz) を $n=k$ で適用すると
+両空間は単連結で道連結なので、[対のホモトピー長完全列](../HTOP1/index.md#thm-htop1-exact) から相対一次は自明です。$k\ge2$ とし、相対次数 $1,\ldots,k-1$ が自明と仮定します。対 $(M_f,X)$ に [単連結な部分空間に対する相対Hurewicz定理](#thm-htop6-relative-hurewicz) を $n=k$ で適用すると
 
 $$
 \pi_k(M_f,X)\cong H_k(M_f,X)=0.
@@ -441,7 +441,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$X$ は単連結なので $\pi_1(X)=0$ です。$2\le j<n$ で $\pi_i(X)=0$ が $1\le i<j$ について分かっているとします。[Hurewicz定理](#thm-htop6-hurewicz) の $n$ を $j$ として適用すると
+$X$ は単連結なので $\pi_1(X)=0$ です。$2\le j<n$ で $\pi_i(X)=0$ が $1\le i<j$ について分かっているとします。[絶対Hurewicz定理](#thm-htop6-hurewicz) の $n$ を $j$ として適用すると
 
 $$
 \pi_j(X)\cong H_j(X)=0.
@@ -474,7 +474,7 @@ $S^5$ の $\pi_1,\pi_2,\pi_3,\pi_4,\pi_5$ を求め、最後の群の生成元�
 <!-- solution-start -->
 **詳細解答**
 
-0次骨格は一点、1次から4次骨格も同じ一点です。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により $1\le i\le4$ の球面写像は基点固定で一点へ変形できるので $\pi_i=0$ です。従って4連結であり [Hurewicz定理](#thm-htop6-hurewicz) の $n=5$ を適用できます。胞体鎖群は次数0,5で $\mathbb Z$、他で零なので $H_5=\mathbb Z$。恒等写像の像は向きの生成元であるため、$\pi_5=\mathbb Z[\mathrm{id}]$ です。
+0次骨格は一点、1次から4次骨格も同じ一点です。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により $1\le i\le4$ の球面写像は基点固定で一点へ変形できるので $\pi_i=0$ です。従って4連結であり [絶対Hurewicz定理](#thm-htop6-hurewicz) の $n=5$ を適用できます。胞体鎖群は次数0,5で $\mathbb Z$、他で零なので $H_5=\mathbb Z$。恒等写像の像は向きの生成元であるため、$\pi_5=\mathbb Z[\mathrm{id}]$ です。
 <!-- solution-end -->
 
 ### 演習 HTOP6-A2：自然性と符号
@@ -485,7 +485,7 @@ $S^2$ の基点を固定する一座標反射 $r$ に対し $\pi_2$ 上の作用
 <!-- solution-start -->
 **詳細解答**
 
-$S^2$ は単連結であり、[Hurewicz定理](#thm-htop6-hurewicz) で $h_2$ は同型です。[反射と対蹠写像の写像度](../../ATOP/ATOP23/index.md#thm-atop23-reflection-antipodal) により $H_2(r)$ は $-1$ 倍です。[Hurewicz準同型の性質](#prop-htop6-hurewicz-properties) に従うと
+$S^2$ は単連結であり、[絶対Hurewicz定理](#thm-htop6-hurewicz) で $h_2$ は同型です。[反射と対蹠写像の写像度](../../ATOP/ATOP23/index.md#thm-atop23-reflection-antipodal) により $H_2(r)$ は $-1$ 倍です。[Hurewicz準同型の性質](#prop-htop6-hurewicz-properties) に従うと
 
 $$
 h_2(r_*[\mathrm{id}])=H_2(r)(u_2)=-u_2.
@@ -513,7 +513,7 @@ $S^3$ に4胞体を境界の恒等写像で貼った対です。[相対胞体の
 <!-- solution-start -->
 **詳細解答**
 
-まず $\pi_1=0$。$n=2$ の [Hurewicz定理](#thm-htop6-hurewicz) により $\pi_2\cong H_2=0$。これで2連結なので $n=3$ を適用し $\pi_3\cong H_3=0$。これで3連結となったので $n=4$ を適用し $\pi_4\cong H_4=\mathbb Z^2$ です。最初から $n=4$ を適用すると2次と3次の仮定が未確認になるため、この順が必要です。
+まず $\pi_1=0$。$n=2$ の [絶対Hurewicz定理](#thm-htop6-hurewicz) により $\pi_2\cong H_2=0$。これで2連結なので $n=3$ を適用し $\pi_3\cong H_3=0$。これで3連結となったので $n=4$ を適用し $\pi_4\cong H_4=\mathbb Z^2$ です。最初から $n=4$ を適用すると2次と3次の仮定が未確認になるため、この順が必要です。
 <!-- solution-end -->
 
 ### 演習 HTOP6-B1：付着写像の次数
@@ -531,7 +531,7 @@ C_3=\mathbb Z\xrightarrow{\times6}C_2=\mathbb Z
 \xrightarrow{0}C_1=0.
 $$
 
-従って $H_2=\ker d_2/\operatorname{im}d_3=\mathbb Z/6\mathbb Z$、$H_3=\ker d_3=0$ です。一次骨格が一点なので胞体近似により単連結です。[Hurewicz定理](#thm-htop6-hurewicz) の $n=2$ で $\pi_2=\mathbb Z/6\mathbb Z$ となります。特性写像の境界によって二次生成元の6倍が零になる関係と一致します。
+従って $H_2=\ker d_2/\operatorname{im}d_3=\mathbb Z/6\mathbb Z$、$H_3=\ker d_3=0$ です。一次骨格が一点なので胞体近似により単連結です。[絶対Hurewicz定理](#thm-htop6-hurewicz) の $n=2$ で $\pi_2=\mathbb Z/6\mathbb Z$ となります。特性写像の境界によって二次生成元の6倍が零になる関係と一致します。
 <!-- solution-end -->
 
 ### 演習 HTOP6-B2：二つの生成元と二つの関係
@@ -554,7 +554,7 @@ $$
 \begin{pmatrix}2&1\\0&3\end{pmatrix}.
 $$
 
-関係 $e_1+3e_2=0$ から $e_1=-3e_2$、$2e_1=0$ から $6e_2=0$。逆に $e_1\mapsto-3,\ e_2\mapsto1$ とする $\mathbb Z/6\mathbb Z$ への写像は両関係を消すので、$e_2$ の位数はちょうど6です。$d_3=0$ だから $H_3\cong\mathbb Z/6\mathbb Z$、[Hurewicz定理](#thm-htop6-hurewicz) により $\pi_3$ も同じです。$d_4(x,y)=(2x+y,3y)$ が零なら $3y=0$ より $y=0$、次いで $2x=0$ より $x=0$。上の次数の胞体もないので $H_4=0$ です。
+関係 $e_1+3e_2=0$ から $e_1=-3e_2$、$2e_1=0$ から $6e_2=0$。逆に $e_1\mapsto-3,\ e_2\mapsto1$ とする $\mathbb Z/6\mathbb Z$ への写像は両関係を消すので、$e_2$ の位数はちょうど6です。$d_3=0$ だから $H_3\cong\mathbb Z/6\mathbb Z$、[絶対Hurewicz定理](#thm-htop6-hurewicz) により $\pi_3$ も同じです。$d_4(x,y)=(2x+y,3y)$ が零なら $3y=0$ より $y=0$、次いで $2x=0$ より $x=0$。上の次数の胞体もないので $H_4=0$ です。
 <!-- solution-end -->
 
 ### 演習 HTOP6-B3：ホモロジー同値の次数
@@ -586,7 +586,7 @@ $\mathbb CP^2$ に対し $S^2$ の包含 $j$ は $\pi_2$ 上の同型を誘導�
 <!-- solution-start -->
 **詳細解答**
 
-本文の胞体構造では $S^2=\mathbb CP^1$ は2次骨格であり、包含は二次胞体を同じ向きの二次胞体へ送ります。両者の $d_2,d_3$ は零なので $H_2(j)$ は $\mathbb Z\to\mathbb Z$ の恒等写像です。どちらも一次骨格が一点で単連結です。[Hurewicz定理](#thm-htop6-hurewicz) と [Hurewicz準同型の性質](#prop-htop6-hurewicz-properties) から $j_*=h_{2,\mathbb CP^2}^{-1}H_2(j)h_{2,S^2}$ は同型です。一方 $H_4(S^2)=0$、$H_4(\mathbb CP^2)=\mathbb Z$ なので、ホモトピー同値ならホモロジー群が同型になるという条件に反します。
+本文の胞体構造では $S^2=\mathbb CP^1$ は2次骨格であり、包含は二次胞体を同じ向きの二次胞体へ送ります。両者の $d_2,d_3$ は零なので $H_2(j)$ は $\mathbb Z\to\mathbb Z$ の恒等写像です。どちらも一次骨格が一点で単連結です。[絶対Hurewicz定理](#thm-htop6-hurewicz) と [Hurewicz準同型の性質](#prop-htop6-hurewicz-properties) から $j_*=h_{2,\mathbb CP^2}^{-1}H_2(j)h_{2,S^2}$ は同型です。一方 $H_4(S^2)=0$、$H_4(\mathbb CP^2)=\mathbb Z$ なので、ホモトピー同値ならホモロジー群が同型になるという条件に反します。
 <!-- solution-end -->
 
 ### 演習 HTOP6-C1：球面判定と可縮性の比較
@@ -605,7 +605,7 @@ $X$ を空でない単連結CW複体とする。
 
 (1) 点 $a$ への包含 $p:\{a\}\to X$ を取ります。道連結性から $H_0(p)$ は整数生成元を点の類へ送る同型、正次数では仮定により零群間の同型です。[単連結CW複体のホモロジー同値判定](#cor-htop6-homological-whitehead) により $p$ はホモトピー同値です。その逆は一点への写像なので、合成 $X\to\{a\}\to X$ は定値であり恒等写像とホモトピックです。従って可縮です。
 
-(2) $n=2$ の [Hurewicz定理](#thm-htop6-hurewicz) により $\pi_2=H_2=0$。
+(2) $n=2$ の [絶対Hurewicz定理](#thm-htop6-hurewicz) により $\pi_2=H_2=0$。
 
 よって2連結であり $n=3$ で $\pi_3\cong H_3=\mathbb Z$。
 
@@ -617,7 +617,7 @@ $H_3(f)$ は球面の生成元を $u$ へ送るので同型です。
 
 従って [単連結ホモロジー球面の判定](#thm-htop6-homology-sphere) の構成通り $f$ はホモトピー同値です。
 
-(3) [次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1=0$ から得られるのは $\pi_1/[\pi_1,\pi_1]=0$ です。商が自明でも元の群が自明とは限りません。[群の可換化](../../ATOP/ATOP12/index.md#def-atop12-abelianization) では、全ての交換子を含む最小の正規部分群で割ります。その部分群が元の非自明な群全体であれば、商は自明です。従って $n=2$ のHurewicz定理の仮定 $\pi_1=0$ が確認できず、写像円柱の相対版でも部分空間の単連結性が確認できません。帰納を始めるための情報が不足します。
+(3) [次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1=0$ から得られるのは $\pi_1/[\pi_1,\pi_1]=0$ です。商が自明でも元の群が自明とは限りません。[群の可換化](../../ATOP/ATOP12/index.md#def-atop12-abelianization) では、全ての交換子を含む最小の正規部分群で割ります。その部分群が元の非自明な群全体であれば、商は自明です。従って $n=2$ の [絶対Hurewicz定理](#thm-htop6-hurewicz)の仮定 $\pi_1=0$ が確認できず、写像円柱の相対版でも部分空間の単連結性が確認できません。帰納を始めるための情報が不足します。
 <!-- solution-end -->
 
 ## 8. まとめと次講
