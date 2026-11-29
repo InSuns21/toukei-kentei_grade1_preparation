@@ -110,14 +110,23 @@ $$
 <!-- formal-statement-start -->
 > **命題（カウント係数の次数評価）**
 >
-> 上記の素数 $\ell$、クエリ変数、シフト $\beta$ に対する $C_{j,h}$ と整数 $u$ を用いて、$h\ge0$ に対し
+> 素数 $\ell$、複素原始 $\ell$ 乗根 $\zeta$、整数 $m\ge2$、整数 $u$、シフト $\beta\in\{0,\ldots,\ell-1\}^m$ を固定する。変数 $X_{j,a}$ は $1\le j\le m,\ 1\le a<\ell$ を走り、$X_{j,0}=1$ とする。$R_\ell=\mathbb Z[1/\ell,\zeta]$ とし、
+>
+> 各 $j$ について $C_{j,0}=1$、$1\le r<\ell$ では
+
+$$
+C_{j,r}=\sum_{b=0}^{\ell-1}\binom br
+\frac1\ell\sum_{a=0}^{\ell-1}\zeta^{a(\beta_j-b)}X_{j,a}
+$$
+
+> とする。$h\ge0$ に対し
 
 $$
 L_h(X)=[T^h](1+T)^{-u}
 \prod_{j=1}^m\left(\sum_{r=0}^{\ell-1} C_{j,r}T^r\right)
 $$
 
-> と定める。$L_h$ は $R_\ell$ 係数の多項式で全次数は高々 $h$ である。任意の可換 $R_\ell$ 代数における指定の代入 $X_{j,a}=\zeta^{ak_j}$ では
+> と定める。$L_h$ は $R_\ell$ 係数の多項式で全次数は高々 $h$ である。任意の可換 $R_\ell$ 代数において整数指数組 $k\in\{0,\ldots,\ell-1\}^m$ に対して $X_{j,a}=\zeta^{ak_j}$ を代入すると
 
 $$
 L_h(\zeta^{ak_j})=[T^h](1+T)^{c-u},
@@ -183,7 +192,7 @@ $$
 >
 > 素数 $\ell$、複素原始 $\ell$ 乗根 $\zeta$、整数 $m\ge2$、整数区間 $[u,v]$（$u\le v$）を固定し、$D=v-u$ とする。$R_\ell=\mathbb Z[1/\ell,\zeta]$ とする。
 > 各シフト $\beta\in\{0,\ldots,\ell-1\}^m$ に対し、$R_\ell$ 係数で変数 $X_{j,a}$（$1\le j\le m,\ 1\le a<\ell$）の全次数が高々 $D$ の多項式 $P_\beta$ が存在する。
-> 任意の可換 $R_\ell$ 代数で、整数指数組 $k\in\{0,\ldots,\ell-1\}^m$ に対する代入を行い、シフト付き整数カウント $c$ が $u\le c\le v$ を満たすなら
+> 任意の可換 $R_\ell$ 代数で、整数指数組 $k\in\{0,\ldots,\ell-1\}^m$ に対し $X_{j,a}=\zeta^{ak_j}$ を代入する。$b_j$ を $k_j+\beta_j$ の $\ell$ を法とする最小非負剰余とし、整数 $c=\sum_j b_j$ が $u\le c\le v$ を満たすなら
 
 $$
 P_\beta(\zeta^{ak_j})=\prod_{j=1}^m\zeta^{k_j}
