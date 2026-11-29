@@ -10,9 +10,21 @@
 
 [GEO15 の切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とします。$0<t<c_p(u)$ では [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) が使え、$\nabla r(\gamma(t))=\dot\gamma(t)$ です。
 
-放射方向に直交する空間を $N_t=\dot\gamma(t)^\perp$ とします。$N_0=u^\perp$ の正規直交基底を平行移動して $E_1(t),\ldots,E_d(t)$ を作ります。[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry) と[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)により、各時刻でこれは $N_t$ の正規直交基底です。以後、$N_t$ のベクトルをこの基底で列ベクトルとして表します。基底の共変微分は0なので、共変微分は成分の通常の微分になります。
+放射方向に直交する空間を $N_t=\dot\gamma(t)^\perp$ とします。
 
-$R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での $d\times d$ 行列です。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により出力は $N_t$ に属し、$R_t$ は対称です。[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に $\dot\gamma$ を加えた正規直交基底を代入すると
+$N_0=u^\perp$ の正規直交基底を平行移動して $E_1(t),\ldots,E_d(t)$ を作ります。
+
+[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry) と[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)により、各時刻でこれは $N_t$ の正規直交基底です。
+
+以後、$N_t$ のベクトルをこの基底で列ベクトルとして表します。
+
+基底の共変微分は0なので、共変微分は成分の通常の微分になります。
+
+$R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での $d\times d$ 行列です。
+
+[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により出力は $N_t$ に属し、$R_t$ は対称です。
+
+[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に $\dot\gamma$ を加えた正規直交基底を代入すると
 
 $$
 \operatorname{tr}R_t
@@ -28,7 +40,11 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（放射 Jacobi テンソル）**
-> $n\ge2$ 次元 Riemann 多様体の単位速測地線 $\gamma:[0,T]\to M$ に沿う法空間 $\dot\gamma(t)^\perp$ の平行正規直交基底を取る。$d=n-1$、$R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での行列とする。次の行列初期値問題の解 $J$ を放射 Jacobi テンソルとする。
+> $n\ge2$ 次元 Riemann 多様体の単位速測地線 $\gamma:[0,T]\to M$ に沿う法空間 $\dot\gamma(t)^\perp$ の平行正規直交基底を取る。
+>
+> $d=n-1$、$R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での行列とする。
+>
+> 次の行列初期値問題の解 $J$ を放射 Jacobi テンソルとする。
 >
 $$
 J''+R_t J=0,\qquad J(0)=0,\qquad J'(0)=I_d.
@@ -37,7 +53,11 @@ $$
 > 各列は $N_t$ に値を持つ Jacobi 場の成分を表す。
 <!-- formal-statement-end -->
 
-各列について線形二階常微分方程式の初期値一意性が使えるので、この行列は一意に定まります。任意の初期微分 $w\in N_0$ の成分を $v$ と書くと、対応する場の成分は $J(t)v$ です。実際、その初期値は0、初期微分は $I_d v=v$ で、方程式も線形性により成立します。
+各列について線形二階常微分方程式の初期値一意性が使えるので、この行列は一意に定まります。
+
+任意の初期微分 $w\in N_0$ の成分を $v$ と書くと、対応する場の成分は $J(t)v$ です。
+
+実際、その初期値は0、初期微分は $I_d v=v$ で、方程式も線形性により成立します。
 
 <!-- definition-example-start: def-rcg3-jacobi-tensor -->
 **定義の確認**：Euclid 空間では $R_t=0$ なので $J(t)=tI_d$ です。$J''=0$、$J(0)=0$、$J'(0)=I_d$ を全て満たします。例えば三次元で $u=(0,0,1)$、$w=(a,b,0)$ とすると $J(t)$ の作用は $(ta,tb,0)$ です。これは $\gamma_s(t)=t(u+sw)$ を $s=0$ で微分した結果でもあります。
@@ -45,7 +65,19 @@ $$
 
 [GEO17 の指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) から、基底による同一視を戻すと $J(t)v$ は $(d\exp_p)_{tu}(tw)$ の成分です。
 
-[GEO17 の共役点](../../GEO/GEO17/index.md#def-geo17-conjugate) が生じるとは、両端が0である非零 Jacobi 場が存在することです。その放射成分を $h=g(Y,\dot\gamma)$ と置きます。測地線方程式から $h''=g(Y'',\dot\gamma)$、Jacobi 方程式と曲率の反対称性から $h''=-g(R(Y,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。両端が0なら一次関数 $h$ は恒等的に0です。従ってその場は法方向にあり、初期微分は非零です。逆に $J(t)v=0$ となる非零 $v$ があれば、初期微分が $v$ である非零の場が両端で0です。こうして $J(t)$ の非可逆性と共役点の存在が同値になります。
+[GEO17 の共役点](../../GEO/GEO17/index.md#def-geo17-conjugate) が生じるとは、両端が0である非零 Jacobi 場が存在することです。
+
+その放射成分を $h=g(Y,\dot\gamma)$ と置きます。
+
+測地線方程式から $h''=g(Y'',\dot\gamma)$、Jacobi 方程式と曲率の反対称性から $h''=-g(R(Y,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
+
+両端が0なら一次関数 $h$ は恒等的に0です。
+
+従ってその場は法方向にあり、初期微分は非零です。
+
+逆に $J(t)v=0$ となる非零 $v$ があれば、初期微分が $v$ である非零の場が両端で0です。
+
+こうして $J(t)$ の非可逆性と共役点の存在が同値になります。
 
 特に $0<t<c_p(u)$ では共役点がないことが [距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) の証明で示されているので、$J(t)$ は可逆です。切断時刻と最初の共役時刻は必ずしも一致しません。
 
@@ -137,7 +169,13 @@ $J''=-R_tJ$ を代入すれば $S'=-R_t-S^2$ となります。
 
 ## 3. 距離の Laplace--Beltrami 作用素と Ricci 曲率
 
-$0<t<c_p(u)$ で、$X\in N_t$ の成分を $x$ とします。[距離 Hessian の指数形式表示](../RCG2/index.md#prop-rcg2-hessian-index) の証明では、始点0、終点 $X$ の Jacobi 場 $Y$ に対して $\nabla_X\nabla r=Y'(t)$ が示されました。ここでは $Y$ の成分は時刻 $\tau$ で $J(\tau)J(t)^{-1}x$ です。よって $Y'(t)$ の成分は $S(t)x$ です。
+$0<t<c_p(u)$ で、$X\in N_t$ の成分を $x$ とします。
+
+[距離 Hessian の指数形式表示](../RCG2/index.md#prop-rcg2-hessian-index) の証明では、始点0、終点 $X$ の Jacobi 場 $Y$ に対して $\nabla_X\nabla r=Y'(t)$ が示されました。
+
+ここでは $Y$ の成分は時刻 $\tau$ で $J(\tau)J(t)^{-1}x$ です。
+
+よって $Y'(t)$ の成分は $S(t)x$ です。
 
 $Y$ と混同しないよう、任意の別の法ベクトル $Z$ の成分を $z$ と書くと、[距離関数の Hessian](../RCG2/index.md#def-rcg2-distance-hessian) の定義により
 
@@ -147,7 +185,13 @@ $$
 
 半径方向の Hessian は0なので、全接空間での Hessian の跡は $S$ の跡です。
 
-[GEO12 の Laplace--Beltrami 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) は $\Delta_g f=\operatorname{div}_g\nabla f$ でした。この発散が共変微分の跡であることを確認します。向きは局所的に選べば十分です。局所正規直交標構 $e_1,\ldots,e_n$ を向きに整合させると体積形式 $\mu$ は $\mu(e_1,\ldots,e_n)=1$ を満たします。
+[GEO12 の Laplace--Beltrami 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) は $\Delta_g f=\operatorname{div}_g\nabla f$ でした。
+
+この発散が共変微分の跡であることを確認します。
+
+向きは局所的に選べば十分です。
+
+局所正規直交標構 $e_1,\ldots,e_n$ を向きに整合させると体積形式 $\mu$ は $\mu(e_1,\ldots,e_n)=1$ を満たします。
 
 ベクトル場 $V$ による [Lie 微分](../../GEO/GEO7/index.md#def-geo7-lie-derivative) をこの標構で評価すると
 
@@ -174,7 +218,11 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（跡 Riccati 不等式）**
-> 連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体で、点 $p$ からの単位速放射測地線 $\gamma$ の切断時刻より前の正の時刻を考える。$r=d_g(p,\cdot)$、$m(t)=\Delta_g r(\gamma(t))$、$d=n-1$ とし、$S$ を放射 Jacobi テンソルの対数微分とする。このとき
+> 連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体で、点 $p$ からの単位速放射測地線 $\gamma$ の切断時刻より前の正の時刻を考える。
+>
+> $r=d_g(p,\cdot)$、$m(t)=\Delta_g r(\gamma(t))$、$d=n-1$ とし、$S$ を放射 Jacobi テンソルの対数微分とする。
+>
+> このとき
 >
 $$
 m'=-\operatorname{tr}(S^2)-\operatorname{Ric}(\dot\gamma,\dot\gamma)
@@ -215,7 +263,11 @@ $$
 これは跡に対する Cauchy--Schwarz の不等式を、等号条件も分かる形で書いたものです。全ての二乗が0になるのは $S=(m/d)I_d$ のときに限ります。跡の等式へ代入すれば所望の不等式です。
 <!-- proof-end -->
 
-Ricci 曲率が下から抑えられていれば、方向ごとの曲率を知らなくても $m$ を支配する微分不等式が得られます。ただし $t=0$ では $J(0)=0$ なので $S$ や $m$ に有限の初期値を与えることはできません。始点近くの発散の仕方を合わせて比較する必要があります。
+Ricci 曲率が下から抑えられていれば、方向ごとの曲率を知らなくても $m$ を支配する微分不等式が得られます。
+
+ただし $t=0$ では $J(0)=0$ なので $S$ や $m$ に有限の初期値を与えることはできません。
+
+始点近くの発散の仕方を合わせて比較する必要があります。
 
 ## 4. 特異な初期条件から Laplace 比較を導く
 
@@ -237,7 +289,11 @@ $$
 S(t)=\frac1tI_d+O(t),\qquad m(t)=\frac dt+O(t).
 $$
 
-模型の [比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) $s_k$ は $s_k''+ks_k=0$、$s_k(0)=0$、$s_k'(0)=1$ の解です。$s_k>0$ の区間では $b_k=s_k'/s_k$ と置けます。商の微分から $b_k'=-k-b_k^2$、始点近くでは $b_k=1/t+O(t)$ です。
+模型の [比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) $s_k$ は $s_k''+ks_k=0$、$s_k(0)=0$、$s_k'(0)=1$ の解です。
+
+$s_k>0$ の区間では $b_k=s_k'/s_k$ と置けます。
+
+商の微分から $b_k'=-k-b_k^2$、始点近くでは $b_k=1/t+O(t)$ です。
 
 <a id="thm-rcg3-laplacian-comparison"></a>
 
@@ -313,7 +369,15 @@ $$
 (s^2w)'=-s^2(w^2/d+E).
 $$
 
-$w(L)=0$ なら、始点での積の極限も0なので、単調な $s^2w$ は $(0,L]$ で恒等的に0です。$s>0$ だから $w=0$、さらに $E=0$。従って全区間で $S=bI_d$ と $\operatorname{Ric}(\dot\gamma,\dot\gamma)=dk$ が成立します。[行列 Riccati 方程式](#prop-rcg3-matrix-riccati) に代入すると $R_t=-(b'+b^2)I_d=kI_d$ です。これは一本の放射測地線に沿う結論であり、多様体全体が定曲率とは限りません。
+$w(L)=0$ なら、始点での積の極限も0なので、単調な $s^2w$ は $(0,L]$ で恒等的に0です。
+
+$s>0$ だから $w=0$、さらに $E=0$。
+
+従って全区間で $S=bI_d$ と $\operatorname{Ric}(\dot\gamma,\dot\gamma)=dk$ が成立します。
+
+[行列 Riccati 方程式](#prop-rcg3-matrix-riccati) に代入すると $R_t=-(b'+b^2)I_d=kI_d$ です。
+
+これは一本の放射測地線に沿う結論であり、多様体全体が定曲率とは限りません。
 
 ## 5. 三つの模型と体積への接続
 
@@ -327,7 +391,13 @@ $w(L)=0$ なら、始点での積の極限も0なので、単調な $s^2w$ は $
 
 $a>0$ とします。標準球面では $0<t<\pi a$、標準双曲空間および Euclid 空間では $0<t<\infty$ です。球面では赤道で跡が0となり、南極へ近づくと負に発散します。双曲空間では遠方でも $d/a$ に近づきます。
 
-法方向の単位立方体を $J$ がどれだけ拡大するかは $\det J$ で測れます。始点近くで $\det J/t^d\to1$ で、切断時刻より前に行列は退化しないので $\det J>0$ です。次講ではこの量を極座標での体積密度として使います。今回は演習で、その対数微分が $m$ になる理由と比較の帰結を確かめます。
+法方向の単位立方体を $J$ がどれだけ拡大するかは $\det J$ で測れます。
+
+始点近くで $\det J/t^d\to1$ で、切断時刻より前に行列は退化しないので $\det J>0$ です。
+
+次講ではこの量を極座標での体積密度として使います。
+
+今回は演習で、その対数微分が $m$ になる理由と比較の帰結を確かめます。
 
 ## 6. 演習
 
@@ -339,7 +409,13 @@ $a>0$ とします。標準球面では $0<t<\pi a$、標準双曲空間およ�
 四次元 Euclid 空間で放射 Jacobi テンソルを求め、法方向の初期微分の成分 $(2,-1,3)^{\mathsf T}$ に対応する場の時刻 $2$ での成分と変化率を計算せよ。
 
 <!-- solution-start -->
-$d=3$、$R_t=0$ なので [放射 Jacobi テンソルの定義](#def-rcg3-jacobi-tensor) は $J''=0$、$J(0)=0$、$J'(0)=I_3$。積分して $J'=I_3$、$J=tI_3$ です。$v=(2,-1,3)^{\mathsf T}$ に対して $J(2)v=2v=(4,-2,6)^{\mathsf T}$、$J'(2)v=v$。また $S(2)=I_3/2$ を現在の成分に掛けても $(2,-1,3)^{\mathsf T}$ が得られます。
+$d=3$、$R_t=0$ なので [放射 Jacobi テンソルの定義](#def-rcg3-jacobi-tensor) は $J''=0$、$J(0)=0$、$J'(0)=I_3$。
+
+積分して $J'=I_3$、$J=tI_3$ です。
+
+$v=(2,-1,3)^{\mathsf T}$ に対して $J(2)v=2v=(4,-2,6)^{\mathsf T}$、$J'(2)v=v$。
+
+また $S(2)=I_3/2$ を現在の成分に掛けても $(2,-1,3)^{\mathsf T}$ が得られます。
 <!-- solution-end -->
 
 <a id="ex-rcg3-a02"></a>
@@ -350,7 +426,13 @@ $d=3$、$R_t=0$ なので [放射 Jacobi テンソルの定義](#def-rcg3-jacobi
 半径2の標準三次元球面上で点 $p$ を固定する。$r=d_g(p,\cdot)$ とし、$p$ からの単位速放射測地線に沿って $t=\pi/2$ と $t=3\pi/2$ における $S$ と $\Delta_g r$ を求めよ。
 
 <!-- solution-start -->
-$d=2$、$k=1/4$、切断時刻は $2\pi$ なので両点で [対数微分](#def-rcg3-radial-shape-operator) が距離 Hessian を表します。$J=2\sin(t/2)I_2$、$J'=\cos(t/2)I_2$ より $S=\frac12\cot(t/2)I_2$。$t=\pi/2$ なら $\cot(\pi/4)=1$ なので $S=I_2/2$、跡は1。$t=3\pi/2$ なら $\cot(3\pi/4)=-1$ なので $S=-I_2/2$、跡は $-1$ です。
+$d=2$、$k=1/4$、切断時刻は $2\pi$ なので両点で [対数微分](#def-rcg3-radial-shape-operator) が距離 Hessian を表します。
+
+$J=2\sin(t/2)I_2$、$J'=\cos(t/2)I_2$ より $S=\frac12\cot(t/2)I_2$。
+
+$t=\pi/2$ なら $\cot(\pi/4)=1$ なので $S=I_2/2$、跡は1。
+
+$t=3\pi/2$ なら $\cot(3\pi/4)=-1$ なので $S=-I_2/2$、跡は $-1$ です。
 <!-- solution-end -->
 
 <a id="ex-rcg3-a03"></a>
@@ -384,7 +466,13 @@ $$
 S^2=\begin{pmatrix}10&2\\2&2\end{pmatrix}
 $$
 
-なので $\operatorname{tr}(S^2)=12$、$m^2/d=4/2=2$。差は10です。[跡 Riccati 不等式](#prop-rcg3-trace-riccati) の証明の二乗和でも $(3-1)^2+(-1-1)^2+1^2+1^2=10$ となります。跡が同じ $I_2$ と比較すると、方向ごとの不均一さが二乗和を増加させています。
+なので $\operatorname{tr}(S^2)=12$、$m^2/d=4/2=2$。
+
+差は10です。
+
+[跡 Riccati 不等式](#prop-rcg3-trace-riccati) の証明の二乗和でも $(3-1)^2+(-1-1)^2+1^2+1^2=10$ となります。
+
+跡が同じ $I_2$ と比較すると、方向ごとの不均一さが二乗和を増加させています。
 <!-- solution-end -->
 
 <a id="ex-rcg3-b01"></a>
@@ -395,9 +483,23 @@ $$
 半径 $a>0$ の円と実直線の平坦円柱を考える。点 $p$ から円周方向に単位速で進む測地線の $J$ と $S$ を求め、時刻 $\pi a$ で $S$ は定義できるが距離 Hessian は定義できない理由を述べよ。
 
 <!-- solution-start -->
-局所的に円弧長と高さを座標とすれば計量は $dx^2+dy^2$ なので曲率0、$d=1$ です。[放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) は $J(t)=t$、[対数微分](#def-rcg3-radial-shape-operator) は $S=1/t$。よって $\pi a$ でも非退化で $S=1/(\pi a)$ です。
+局所的に円弧長と高さを座標とすれば計量は $dx^2+dy^2$ なので曲率0、$d=1$ です。
 
-円周の反対側へは時計回り・反時計回りの二経路がそれぞれ長さ $\pi a$ で到達します。円弧長の座標を実数へ持ち上げると、到達点の可能な差は $(2j+1)\pi a$、$j\in\mathbb Z$ であり、絶対値の最小は $\pi a$ です。高さの変化を加えても長さは短くなりません。従って両者は最短です。[切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) の議論により、この二本の終速度が反対なので距離は微分可能でありません。Jacobi テンソルは一本の測地線の局所的なずれを記述し、別の最短測地線との合流を検出するものではないため、可逆性だけでは Hessian との同一視はできません。
+[放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) は $J(t)=t$、[対数微分](#def-rcg3-radial-shape-operator) は $S=1/t$。
+
+よって $\pi a$ でも非退化で $S=1/(\pi a)$ です。
+
+円周の反対側へは時計回り・反時計回りの二経路がそれぞれ長さ $\pi a$ で到達します。
+
+円弧長の座標を実数へ持ち上げると、到達点の可能な差は $(2j+1)\pi a$、$j\in\mathbb Z$ であり、絶対値の最小は $\pi a$ です。
+
+高さの変化を加えても長さは短くなりません。
+
+従って両者は最短です。
+
+[切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) の議論により、この二本の終速度が反対なので距離は微分可能でありません。
+
+Jacobi テンソルは一本の測地線の局所的なずれを記述し、別の最短測地線との合流を検出するものではないため、可逆性だけでは Hessian との同一視はできません。
 <!-- solution-end -->
 
 <a id="ex-rcg3-b02"></a>
@@ -444,7 +546,13 @@ $$
 
 - Level: B
 
-単位二次元球面と実直線の積に積計量を入れる。放射方向を球面の単位接ベクトルとし、曲率行列、$J$、$S$、$m$ を求めよ。放射測地線の始点からの距離を $r$ とする。$0<t<\pi$ で、$k=1/2$ の Laplace 比較は使えるが、同じ $k$ の断面曲率下界を仮定する Hessian 比較は使えないことを説明せよ。
+単位二次元球面と実直線の積に積計量を入れる。
+
+放射方向を球面の単位接ベクトルとし、曲率行列、$J$、$S$、$m$ を求めよ。
+
+放射測地線の始点からの距離を $r$ とする。
+
+$0<t<\pi$ で、$k=1/2$ の Laplace 比較は使えるが、同じ $k$ の断面曲率下界を仮定する Hessian 比較は使えないことを説明せよ。
 
 <!-- solution-start -->
 [RCG1 の積計量の曲率](../RCG1/index.md#ref-rcg1-product-curvature) より、球面内の法方向の曲率は1、直線方向との混合平面は0。平行基底をこの順で取ると $R_t=\operatorname{diag}(1,0)$ です。[放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) の各成分の初期値問題を解くと
@@ -485,7 +593,7 @@ $$
 J(t+h)=\bigl(I_d+hJ'(t)J(t)^{-1}+o(h)\bigr)J(t).
 $$
 
-行列式の置換展開で、単位行列からの一次の寄与は対角成分を一つ選ぶ場合だけです。非恒等置換は少なくとも二つの非対角成分を選ぶため二次以上です。従って任意の行列 $A$ に対して $\det(I_d+hA+o(h))=1+h\operatorname{tr}A+o(h)$ となります。行列式の積の公式を使うと
+行列式の置換展開で、単位行列からの一次の寄与は対角成分を一つ選ぶ場合だけです。非恒等置換は少なくとも二つの非対角成分を選ぶため二次以上です。従って任意の行列 $A$ に対して $\det(I_d+hA+o(h))=1+h\operatorname{tr}A+o(h)$ となります。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) を使うと
 
 $$
 D(t+h)=D(t)(1+h\operatorname{tr}S(t)+o(h)).
@@ -499,7 +607,11 @@ $$
 (\log Q)'=m-ds_k'/s_k\le0.
 $$
 
-最後の不等式は [Laplace 比較定理](#thm-rcg3-laplacian-comparison) を各 $t\le L$ に適用したものです。よって $Q'=Q(\log Q)'\le0$。$D/t^d\to1$、$s_k/t\to1$ から $Q(t)\to1$ と分かり、任意の正の時刻で $Q\le1$ です。
+最後の不等式は [Laplace 比較定理](#thm-rcg3-laplacian-comparison) を各 $t\le L$ に適用したものです。
+
+よって $Q'=Q(\log Q)'\le0$。
+
+$D/t^d\to1$、$s_k/t\to1$ から $Q(t)\to1$ と分かり、任意の正の時刻で $Q\le1$ です。
 
 (3) $Q(L)=1$ なら単調性と初期極限から $Q\equiv1$。従って $(\log Q)'=0$、$m=db_k$ です。[跡 Riccati 不等式](#prop-rcg3-trace-riccati) の証明に戻ると
 
