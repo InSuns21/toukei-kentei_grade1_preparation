@@ -6,6 +6,7 @@ forward_references: []
 concepts:
   - id: atop.loop-winding-number
     name: 巻き数
+    aliases: [円周ループの巻き数]
     kind: definition
     introduction: formal
     requires: [atop.loop, atop.circle-cover, atop.path-lifting]

@@ -1,0 +1,26 @@
+id: M3T4
+title: "sphere theorem・loop theoremの正確な適用（外部定理）"
+volume: foundations
+status: supplementary
+prerequisites: [M3T3, HTOP3]
+official_scope: []
+learning_objectives:
+  - 球面写像と埋め込み球面の違いを説明できる
+  - 球面定理を向き付け可能な閉3多様体に適用し既約性との関係を証明できる
+  - 圧縮円板の条件を具体例で確認できる
+  - ループ定理と境界包含の核の非自明性を結び付けられる
+  - 絶対二次ホモトピー群と境界の基本群の核を区別できる
+definitions:
+  - { id: M3T4-DEF-01, name: "本質的球面" }
+  - { id: M3T4-DEF-02, name: "圧縮円板" }
+theorems:
+  - { id: M3T4-THM-01, name: "球面定理" }
+  - { id: M3T4-PROP-02, name: "既約多様体の第二ホモトピー群の消滅" }
+  - { id: M3T4-THM-03, name: "ループ定理" }
+  - { id: M3T4-PROP-04, name: "境界包含の非単射性と圧縮円板" }
+canonical_examples: [S2×S1, 充実トーラス, T2×I]
+problem_patterns: [M3T4-A1, M3T4-A2, M3T4-A3, M3T4-A4, M3T4-B1, M3T4-B2, M3T4-B3, M3T4-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

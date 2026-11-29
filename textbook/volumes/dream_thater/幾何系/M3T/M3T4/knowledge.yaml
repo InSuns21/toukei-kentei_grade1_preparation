@@ -1,0 +1,36 @@
+chapter: M3T4
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T3, HTOP3]
+forward_references: []
+concepts:
+  - id: m3t.essential-sphere
+    name: "本質的球面"
+    kind: definition
+    introduction: formal
+    requires: [m3t.closed-three-manifold, htop.absolute]
+  - id: m3t.sphere-theorem
+    name: "球面定理"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.essential-sphere, geometry.manifold-orientation]
+  - id: m3t.irreducible-pi2
+    name: "既約多様体の第二ホモトピー群の消滅"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.sphere-theorem, m3t.irreducible]
+  - id: m3t.compressing-disk
+    name: "圧縮円板"
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, atop.fundamental-group]
+  - id: m3t.loop-theorem
+    name: "ループ定理"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.compressing-disk, atop.induced-fundamental-group-homomorphism]
+  - id: m3t.compression-kernel
+    name: "境界包含の非単射性と圧縮円板"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.loop-theorem, atop.basepoint-change]
