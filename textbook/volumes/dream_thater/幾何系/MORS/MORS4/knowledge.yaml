@@ -1,0 +1,57 @@
+chapter: MORS4
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS3, GEO2, GEO3, GEO4, GEO5, GEO8, GEO12, GEO14]
+forward_references: []
+concepts:
+  - id: mors.normal-bundle
+    name: 法束
+    kind: definition
+    introduction: formal
+    requires: [geometry.embedded-submanifold, geometry.riemannian-metric, geometry.vector-bundle]
+  - id: mors.normal-bundle-local-trivialization
+    name: 法束の局所自明化
+    kind: proposition
+    introduction: formal
+    requires: [mors.normal-bundle, geometry.submanifold-inclusion-tangent]
+  - id: mors.tubular-neighborhood
+    name: 管状近傍
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-bundle]
+  - id: mors.zero-section-shrinking
+    name: 零切断の近傍の縮小
+    kind: lemma
+    introduction: formal
+    requires: [geometry.vector-bundle, geometry.compact-exhaustion, geometry.partition-of-unity-existence]
+  - id: mors.tubular-neighborhood-theorem
+    name: 管状近傍定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.tubular-neighborhood, mors.normal-bundle-local-trivialization, mors.zero-section-shrinking, geometry.exponential-map, geometry.exponential-map-origin-differential]
+  - id: mors.tubular-neighborhood-retraction
+    name: 管状近傍から部分多様体への収縮
+    kind: proposition
+    introduction: formal
+    requires: [mors.tubular-neighborhood-theorem]
+  - id: mors.normal-framing
+    name: 法束の標構
+    aliases: [framing]
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-bundle]
+  - id: mors.framing-product
+    name: 法束の標構と積表示
+    kind: proposition
+    introduction: formal
+    requires: [mors.normal-framing, mors.tubular-neighborhood-theorem]
+  - id: mors.collar
+    name: 滑らかなカラー近傍
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, geometry.boundary-submanifold]
+  - id: mors.collar-theorem
+    name: 滑らかなカラー近傍定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.collar, mors.zero-section-shrinking, geometry.boundary-chart-invariance, geometry.partition-of-unity-existence, geometry.maximal-flow-local-group-law]

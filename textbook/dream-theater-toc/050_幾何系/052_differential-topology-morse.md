@@ -4,3 +4,4 @@
 1. [MORS1 正則値・Sardの定理・一般位置の入口](textbook/volumes/dream_thater/幾何系/MORS/MORS1/index.md)
 1. [MORS2 横断性・相対横断性と交叉次元の公式](textbook/volumes/dream_thater/幾何系/MORS/MORS2/index.md)
 1. [MORS3 埋込み・はめ込み・Whitney の埋め込み定理の役割](textbook/volumes/dream_thater/幾何系/MORS/MORS3/index.md)
+1. [MORS4 管状近傍・法束・framing・collar](textbook/volumes/dream_thater/幾何系/MORS/MORS4/index.md)
