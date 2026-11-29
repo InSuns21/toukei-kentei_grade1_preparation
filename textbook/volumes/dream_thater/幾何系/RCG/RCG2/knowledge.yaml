@@ -1,0 +1,26 @@
+chapter: RCG2
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG1, GEO18]
+forward_references: []
+concepts:
+  - id: geometry.distance-smoothness-off-cut-locus
+    name: 切断点集合の外での距離の滑らかさ
+    kind: theorem
+    introduction: formal
+    requires: [geometry.cut-locus, geometry.hopf-rinow-theorem, geometry.minimizing-broken-geodesic-no-corner, geometry.conjugate-exponential-singularity, geometry.interior-conjugate-destroys-local-minimality, geometry.gauss-lemma]
+  - id: geometry.distance-hessian
+    name: 距離関数の Hessian
+    kind: definition
+    introduction: formal
+    requires: [geometry.distance-smoothness-off-cut-locus, geometry.riemannian-gradient, geometry.tensor-covariant-derivative]
+  - id: geometry.distance-hessian-index-form
+    name: 距離 Hessian の指数形式表示
+    kind: proposition
+    introduction: formal
+    requires: [geometry.distance-hessian, geometry.exponential-differential-jacobi, geometry.index-form-positive-before-conjugate, geometry.variation-covariant-derivative-commutation]
+  - id: geometry.hessian-comparison
+    name: Hessian 比較定理
+    kind: theorem
+    introduction: formal
+    requires: [geometry.distance-hessian-index-form, geometry.comparison-function, geometry.sectional-curvature]

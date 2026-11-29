@@ -1,0 +1,24 @@
+id: "RCG2"
+title: "測地線・距離関数・cut locusの障害とHessian比較"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG1, GEO18]
+official_scope: []
+learning_objectives:
+  - 切断点集合の外で距離が滑らかになる理由を最短初速度のコンパクト性と指数写像から証明できる
+  - 距離関数の Hessian の半径方向が消えることを説明できる
+  - Jacobi 場と指数形式から距離 Hessian の表示および最小性を導ける
+  - 断面曲率の上下界から Hessian 比較を証明し球面と双曲空間で検算できる
+  - 切断点と共役点の違いを平坦円柱で説明し非正曲率での距離二乗の凸性を導ける
+definitions:
+  - { id: RCG2-DEF-01, name: "距離関数の Hessian" }
+theorems:
+  - { id: RCG2-THM-01, name: "切断点集合の外での距離の滑らかさ" }
+  - { id: RCG2-PROP-01, name: "距離 Hessian の指数形式表示" }
+  - { id: RCG2-THM-02, name: "Hessian 比較定理" }
+canonical_examples: [Euclid 空間, 標準球面の対蹠点, 双曲空間, 平坦円柱]
+problem_patterns: [RCG2-EUCLID, RCG2-SPHERE, RCG2-HYPERBOLIC, RCG2-CYLINDER, RCG2-INDEX-UPPER, RCG2-INDEX-LOWER, RCG2-CUT-REGULARITY, RCG2-DISTANCE-CONVEXITY]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6.0, exercises: 4.0, review: 0.5 }
