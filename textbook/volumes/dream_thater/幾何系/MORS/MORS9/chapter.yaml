@@ -1,0 +1,26 @@
+id: MORS9
+title: "ハンドルの双対性・belt sphere・境界の手術"
+volume: foundations
+status: supplementary
+prerequisites: [MORS8]
+official_scope: []
+learning_objectives:
+  - 付着面と残る面および付着球とベルト球の次元を計算できる
+  - Morse 関数の反転による指数の変化を証明できる
+  - 因子交換で双対ハンドルと二つの球面を同定できる
+  - 付着の標構と境界の手術の貼り合わせを説明できる
+  - 三次元の具体例と逆向きの手術を再構成できる
+definitions:
+  - { id: MORS9-DEF-01, name: 付着球 }
+  - { id: MORS9-DEF-02, name: ベルト球 }
+  - { id: MORS9-DEF-03, name: 境界の手術 }
+theorems:
+  - { id: MORS9-THM-01, name: Morse 指数の反転 }
+  - { id: MORS9-PROP-01, name: 双対ハンドル }
+  - { id: MORS9-THM-02, name: ハンドル付着と境界の手術 }
+canonical_examples: [三次元指数1の球面と円筒, 球面からトーラスへの手術, 端の指数]
+problem_patterns: [MORS9-A01, MORS9-A02, MORS9-A03, MORS9-A04, MORS9-B01, MORS9-B02, MORS9-B03, MORS9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
