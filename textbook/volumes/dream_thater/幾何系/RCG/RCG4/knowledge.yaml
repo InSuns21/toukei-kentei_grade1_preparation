@@ -13,7 +13,7 @@ concepts:
     name: 測地極座標の体積積分公式
     kind: proposition
     introduction: formal
-    requires: [geometry.radial-volume-density, geometry.riemannian-volume-coordinate, geometry.distance-smoothness-off-cut-locus, geometry.exponential-differential-jacobi, geometry.gauss-lemma, measure.tonelli-theorem]
+    requires: [geometry.radial-volume-density, geometry.riemannian-volume-coordinate, geometry.distance-smoothness-off-cut-locus, geometry.exponential-differential-jacobi, geometry.gauss-lemma, measure.section-measure-formula, measure.tonelli-theorem]
   - id: geometry.bishop-gromov-volume-comparison
     name: Bishop–Gromov 体積比較定理
     kind: theorem
@@ -28,4 +28,4 @@ concepts:
     name: 計量の定数倍と球体積比
     kind: proposition
     introduction: formal
-    requires: [geometry.riemannian-curve-length, geometry.riemannian-volume-coordinate, geometry.ricci-curvature, geometry.comparison-function]
+    requires: [geometry.riemannian-curve-length, geometry.riemannian-volume-coordinate, geometry.ricci-curvature, geometry.riemann-curvature-operator, geometry.levi-civita-christoffel-formula, geometry.comparison-function]
