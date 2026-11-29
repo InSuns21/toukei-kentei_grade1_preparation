@@ -1,0 +1,21 @@
+chapter: FFT27
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT24, FFT25, FFT26]
+forward_references: []
+concepts:
+  - id: finite-fourier.axis-fiber
+    name: 直積配列の軸ファイバー
+    kind: definition
+    introduction: formal
+    requires: [tensor.kronecker-product]
+  - id: finite-fourier.axis-synchronization
+    name: 軸操作列の補助座標共有と同期
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.axis-fiber, finite-fourier.restored-workspace, finite-fourier.layer-synchronization]
+  - id: finite-fourier.synchronized-gate-bound
+    name: 同期後の線形ゲート数評価
+    kind: corollary
+    introduction: formal
+    requires: [finite-fourier.axis-synchronization, finite-fourier.shear-power-bound, finite-fourier.binary-linear-circuit]
