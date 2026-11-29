@@ -1,0 +1,31 @@
+id: MORS12
+title: "Morse 複体・Morse–Smale 横断性・境界の二乗零"
+volume: foundations
+status: supplementary
+prerequisites: [MORS11, ATOP16]
+official_scope: []
+learning_objectives:
+  - 負勾配流の安定・不安定多様体と指数による次元を説明できる
+  - Morse–Smale 条件を確認し非パラメータ化下降軌道空間の次元を導ける
+  - 不安定多様体の向きから符号付き下降軌道数と境界行列を計算できる
+  - 低次元のコンパクト化と接着の入力を区別し境界の二乗零を証明できる
+  - 円周とトーラスで Morse 複体およびホモロジー群を計算できる
+definitions:
+  - { id: MORS12-DEF-01, name: 安定多様体と不安定多様体 }
+  - { id: MORS12-DEF-02, name: Morse–Smale 条件 }
+  - { id: MORS12-DEF-03, name: 非パラメータ化下降軌道空間 }
+  - { id: MORS12-DEF-04, name: 下降軌道の符号 }
+  - { id: MORS12-DEF-05, name: Morse 鎖群と Morse 境界作用素 }
+  - { id: MORS12-DEF-06, name: Morse 複体と Morse ホモロジー群 }
+theorems:
+  - { id: MORS12-THM-04, name: Morse 負勾配流の安定多様体定理 }
+  - { id: MORS12-THM-05, name: Morse–Smale の正則化定理 }
+  - { id: MORS12-THM-01, name: 下降軌道空間の次元 }
+  - { id: MORS12-THM-02, name: 低次元下降軌道空間のコンパクト化 }
+  - { id: MORS12-THM-03, name: Morse 境界の二乗零 }
+canonical_examples: [円周の二軌道, トーラスの積流, 四臨界点の円周]
+problem_patterns: [MORS12-A01, MORS12-A02, MORS12-A03, MORS12-A04, MORS12-B01, MORS12-B02, MORS12-B03, MORS12-B04, MORS12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 2 }

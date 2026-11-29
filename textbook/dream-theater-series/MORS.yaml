@@ -15,6 +15,6 @@ chapters:
   - { id: MORS9, path: textbook/volumes/dream_thater/幾何系/MORS/MORS9, status: completed, title: "ハンドルの双対性・belt sphere・境界の手術" }
   - { id: MORS10, path: textbook/volumes/dream_thater/幾何系/MORS/MORS10, status: completed, title: "臨界値の並べ替え・handle slide・交叉行列" }
   - { id: MORS11, path: textbook/volumes/dream_thater/幾何系/MORS/MORS11, status: completed, title: "ハンドルの生成・相殺定理と幾何的交叉条件" }
-  - { id: MORS12, path: textbook/volumes/dream_thater/幾何系/MORS/MORS12, status: planned, title: "Morse 複体・Morse–Smale 横断性・境界の二乗零" }
+  - { id: MORS12, path: textbook/volumes/dream_thater/幾何系/MORS/MORS12, status: completed, title: "Morse 複体・Morse–Smale 横断性・境界の二乗零" }
   - { id: MORS13, path: textbook/volumes/dream_thater/幾何系/MORS/MORS13, status: planned, title: "Morse ホモロジーと胞体／特異ホモロジーの比較・Morse 不等式" }
   - { id: MORS14, path: textbook/volumes/dream_thater/幾何系/MORS/MORS14, status: planned, title: "Whitney disk・framing・Whitney trick と次元制約" }
