@@ -2,7 +2,13 @@
 
 前講では [Morse 境界作用素](../MORS12/index.md#def-mors12-morse-chain) を作り、その二乗が零になることを示しました。しかし、この計算から得られる群が多様体自身の穴を測ることはまだ証明していません。今回は、ハンドルの芯を胞体に置き換え、下降軌道の数と胞体の付着係数を結び付けます。その後、境界行列を完全に計算しなくても臨界点の個数を制約できることを示します。
 
-以下、$M$ はコンパクトで境界のない滑らかな $n$ 次元多様体とし、[Morse–Smale 条件](../MORS12/index.md#def-mors12-morse-smale) を満たす組 $(f,g)$ を固定します。ここで $f$ は [Morse 関数](../MORS6/index.md#def-mors6-morse-function)、$g$ は [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。$X=-\nabla_g f$ は負勾配ベクトル場、$\lambda(p)$ は臨界点 $p$ の指数、すなわち [臨界点での Hessian](../MORS6/index.md#def-mors6-critical-hessian) が負定値となる部分空間の最大次元です。各 [不安定多様体](../MORS12/index.md#def-mors12-stable-unstable) の向きも固定します。特に $M$ 全体の向きは仮定しません。
+以下、$M$ はコンパクトで境界のない滑らかな $n$ 次元多様体とし、[Morse–Smale 条件](../MORS12/index.md#def-mors12-morse-smale) を満たす組 $(f,g)$ を固定します。
+
+ここで $f$ は [Morse 関数](../MORS6/index.md#def-mors6-morse-function)、$g$ は [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。
+
+$X=-\nabla_g f$ は負勾配ベクトル場、$\lambda(p)$ は臨界点 $p$ の指数、すなわち [臨界点での Hessian](../MORS6/index.md#def-mors6-critical-hessian) が負定値となる部分空間の最大次元です。
+
+各 [不安定多様体](../MORS12/index.md#def-mors12-stable-unstable) の向きも固定します。特に $M$ 全体の向きは仮定しません。
 
 ## 1. ハンドルの厚みを忘れて芯を見る
 
@@ -69,7 +75,7 @@ $$
 
 この幾何学的入力は Lizhen Qin, [An application of topological equivalence to Morse theory](https://arxiv.org/abs/1102.2838v2), arXiv v2 の Theorems 7.8, 8.1(2)（終点評価と向き）を引用します。前講の低次元軌道空間のコンパクト化だけでは、任意の指数の不安定多様体全体の円板性は従いません。一般の計量に対するこの構成には、流れの位相的同値による局所模型への還元と多段の折れた軌道の解析が必要です。
 
-適用条件を確認します。コンパクト性から $f$ は固有写像（コンパクト集合の逆像がコンパクト）で、下に有界です。$\phi_t(x)$ は初期点 $x$ を固定して時刻 $t$ だけを動かす負勾配流です。軌道が臨界点でないとき、[多様体上の連鎖律](../../GEO/GEO2/index.md#thm-geo2-composition-differential) と [勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) から
+適用条件を確認します。コンパクト性から $f$ は固有写像（コンパクト集合の逆像がコンパクト）で、下に有界です。$\phi_t(x)$ は初期点 $x$ を固定して時刻 $t$ だけを動かす負勾配流です。軌道が臨界点でないとき、まず [多様体上の連鎖律](../../GEO/GEO2/index.md#thm-geo2-composition-differential) を適用します。次に [勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) を用いて、微分を計量による内積で表します。
 
 $$
 \frac{d}{dt}f(\phi_t(x))
@@ -232,7 +238,7 @@ $$
 
 ## 4. 臨界点の数だけでどこまで分かるか
 
-ここからは行列を有理数上で考えます。$m_k$ を指数 $k$ の臨界点数とし、範囲外では零とします。指数 $k$ の臨界点を $p_1,\ldots,p_{m_k}$、指数 $k-1$ の臨界点を $q_1,\ldots,q_{m_{k-1}}$ と順序付けます。$D_k$ をこの順序の基底に関する Morse 境界行列とすると、[Morse 境界の定義](../MORS12/index.md#def-mors12-morse-chain) より
+ここからは行列を有理数上で考えます。$m_k$ を指数 $k$ の臨界点数とし、範囲外では零とします。指数 $k$ の臨界点を $p_1,\ldots,p_{m_k}$、指数 $k-1$ の臨界点を $q_1,\ldots,q_{m_{k-1}}$ と順序付けます。$D_k$ をこの順序の基底に関する Morse 境界行列とすると、[Morse 境界作用素](../MORS12/index.md#def-mors12-morse-chain) の定義に従って、
 
 $$
 \partial_k p_j=\sum_{i=1}^{m_{k-1}}n(p_j,q_i)q_i.
