@@ -1,0 +1,21 @@
+id: FFT19
+title: "同時スペクトル修復の定理と奇標数での交換"
+volume: foundations
+status: supplementary
+prerequisites: [FFT16, FFT17, FFT18]
+official_scope: []
+learning_objectives:
+  - 予測とHermite修復を合成して同時スペクトル修復を証明できる
+  - 一括幅・円分拡大・pencil段数・表の幅を区別して評価できる
+  - 奇標数で独立な住所交換の共通スペクトル座標を構成できる
+  - 有限自由拡大から元の環への基底展開と変換率を計算できる
+definitions: []
+theorems:
+  - { id: FFT19-THM-01, name: 同時スペクトル修復 }
+  - { id: FFT19-COR-01, name: 奇標数における同時住所交換 }
+canonical_examples: [和差座標による交換, 係数展開と一括処理幅]
+problem_patterns: [FFT19-A01, FFT19-A02, FFT19-A03, FFT19-A04, FFT19-B01, FFT19-B02, FFT19-B03, FFT19-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

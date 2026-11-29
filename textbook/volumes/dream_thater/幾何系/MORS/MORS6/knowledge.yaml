@@ -1,0 +1,31 @@
+chapter: MORS6
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS1, VAR12]
+forward_references: []
+concepts:
+  - id: mors.critical-hessian
+    name: 臨界点における Hessian
+    kind: definition
+    introduction: formal
+    requires: [analysis.hessian, analysis.mixed-partials-symmetry, geometry.critical-point, geometry.tangent-space, analysis.multivariable-chain-rule]
+  - id: mors.nondegenerate-critical-point
+    name: 非退化臨界点
+    kind: definition
+    introduction: formal
+    requires: [mors.critical-hessian, calculus-of-variations.morse-nullity]
+  - id: mors.morse-function
+    name: Morse 関数
+    kind: definition
+    introduction: formal
+    requires: [mors.nondegenerate-critical-point]
+  - id: mors.morse-lemma
+    name: Morse 補題
+    kind: theorem
+    introduction: formal
+    requires: [mors.nondegenerate-critical-point, calculus-of-variations.morse-index, analysis.inverse-function-theorem]
+  - id: mors.isolated-nondegenerate-critical-point
+    name: 非退化臨界点の孤立性
+    kind: proposition
+    introduction: formal
+    requires: [mors.morse-lemma]
