@@ -1,7 +1,7 @@
 chapter: ETO1
 scope: dream-theater
 coverage: complete
-prerequisites: [AG3-12, CATB5-02]
+prerequisites: [AG3-12]
 forward_references: []
 concepts:
   - id: etale.unramified-algebra

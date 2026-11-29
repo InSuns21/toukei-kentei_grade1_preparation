@@ -2,7 +2,7 @@ id: "ETO1"
 title: "エタール射と標準例・Zariskiとの差"
 volume: "foundations"
 status: supplementary
-prerequisites: [AG3-12, CATB5-02]
+prerequisites: [AG3-12]
 official_scope: []
 learning_objectives:
   - 有限表示・平坦性・非分岐性を区別しエタール射を定義できる
