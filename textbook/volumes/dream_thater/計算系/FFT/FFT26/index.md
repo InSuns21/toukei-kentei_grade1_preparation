@@ -21,7 +21,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-fft26-restored-workspace -->
-**定義の確認**：有理数体で $a=m=1,T=(2)$ とする。$z\gets z+x$、$x\gets2x$、$z\gets z-x/2$ の順に行う。最初の値を $x_0,z_0$ とすると、各段の値は
+**定義の確認**：記号 $\gets$ は右辺を更新直前の値で計算し、左辺の座標に代入することを表す。有理数体で $a=m=1,T=(2)$ とする。$z\gets z+x$、$x\gets2x$、$z\gets z-x/2$ の順に行う。最初の値を $x_0,z_0$ とすると、各段の値は
 
 $$
 (x_0,z_0+x_0),\quad (2x_0,z_0+x_0),\quad(2x_0,z_0)
