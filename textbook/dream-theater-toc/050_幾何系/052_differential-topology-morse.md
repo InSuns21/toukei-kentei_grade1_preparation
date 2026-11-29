@@ -10,3 +10,4 @@
 1. [MORS7 勾配型ベクトル場・正則レベル間の積構造](textbook/volumes/dream_thater/幾何系/MORS/MORS7/index.md)
 1. [MORS8 臨界値を跨ぐハンドル付着の局所証明](textbook/volumes/dream_thater/幾何系/MORS/MORS8/index.md)
 1. [MORS9 ハンドルの双対性・belt sphere・境界の手術](textbook/volumes/dream_thater/幾何系/MORS/MORS9/index.md)
+1. [MORS10 臨界値の並べ替え・handle slide・交叉行列](textbook/volumes/dream_thater/幾何系/MORS/MORS10/index.md)
