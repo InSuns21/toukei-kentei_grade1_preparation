@@ -22,7 +22,15 @@ $$
 
 [曲率作用素と Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature) に従い、$R_g(X,Y)Z$ は接ベクトルを返す作用素、$\operatorname{Rm}_g(X,Y,Z,W)=g(R_g(X,Y)Z,W)$ は4つの共変添字を持つテンソルとします。添字を下げるときには計量を1回掛けるので、両者の成分は同じ倍率では変わりません。
 
-$m$ 階共変微分 $\nabla^m\operatorname{Rm}_g$ は $4+m$ 個の共変添字を持ちます。ノルムは $g$ の正規直交基底 $e_1,\ldots,e_n$ で全成分の二乗を足して平方根を取るものです。従って曲率そのものだけでなく微分方向の長さの単位も考慮する必要があります。
+[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) を $m$ 回繰り返したものを $(\nabla^g)^m\operatorname{Rm}_g$ と書きます（$m=0$ は元のテンソル）。接続を省略して $\nabla^m\operatorname{Rm}_g$ とも書きます。各微分で方向を表す共変添字が一つ増えるため、共変添字は計 $4+m$ 個です。
+
+点ごとに $g$ の正規直交基底 $e_1,\ldots,e_n$ を取り、共変 $r$ 階テンソル $T$ の成分を $T_{i_1\cdots i_r}=T(e_{i_1},\ldots,e_{i_r})$ とします。そのノルムは
+
+$$
+|T|_g^2=\sum_{i_1,\ldots,i_r=1}^{n}T_{i_1\cdots i_r}^2
+$$
+
+です。以後、$K_g$、$\operatorname{Ric}_g$、$\operatorname{Scal}_g$ はそれぞれ [断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)、[Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を表します。従って曲率そのものだけでなく微分方向の長さの単位も考慮する必要があります。
 
 <a id="prop-rcg8-curvature-derivative-scaling"></a>
 
@@ -51,7 +59,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に $h_{ij}=cg_{ij}$、$h^{ij}=c^{-1}g^{ij}$ を入れます。
+局所座標 $(x^1,\ldots,x^n)$ を固定します。$\partial_i=\partial/\partial x^i$ は他の座標を固定して微分する演算子、$g_{ij}=g(\partial_i,\partial_j)$、$(g^{ij})$ は計量行列 $G=(g_{ij})$ の逆行列です。以下、繰り返す上下の添字 $\ell$ は $1$ から $n$ まで和を取ります。行列の積 $(cG)(c^{-1}G^{-1})=I$ から $h^{ij}=c^{-1}g^{ij}$ です。$c$ は座標に依存しないので $\partial_i(cg_{jk})=c\partial_i g_{jk}$ となります。
+
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) にこれらを入れます。
 
 $$
 \Gamma(h)^k_{ij}
@@ -92,7 +102,7 @@ $$
 
 ## 2. 拡大しても短い周期が消えるとは限らない
 
-曲率だけを正規化しても、座標を取れる範囲が小さければ滑らかな極限は得られません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) は指数写像が微分同相になる接空間の球の半径の上限です。そこで単射半径の変換も調べます。
+曲率だけを正規化しても、座標を取れる範囲が小さければ滑らかな極限は得られません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) $i_g(p)$ は、点 $p$ での [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) が像への微分同相になる接空間の $g$ 開球の半径の上限です。そこで単射半径の変換も調べます。
 
 <a id="prop-rcg8-injectivity-scaling"></a>
 
@@ -116,11 +126,11 @@ $$
 $|v|_h=\sqrt c\,|v|_g$ から、接空間の $h$ 半径 $r$ の開球は $g$ 半径 $r/\sqrt c$ の開球と同じ集合です。[単射半径の定義](../RCG5/index.md#def-rcg5-injectivity-radius) における指数写像が微分同相となる半径の集合も $\sqrt c$ 倍され、その上限を取れば結論となります。
 <!-- proof-end -->
 
-円周 $L$ の平坦円柱 $(\mathbb R/L\mathbb Z)\times\mathbb R$ では指数写像が平面からの商写像で、最短の非零周期が $L$ なので単射半径は $L/2$ です。$c$ 倍した計量では周期の長さが $\sqrt c L$、単射半径が $\sqrt c L/2$ になります。
+円周 $L>0$ の平坦円柱 $(\mathbb R/L\mathbb Z)\times\mathbb R$ では、基点を $([0],0)$ とすると指数写像は $(u,v)\mapsto([u],v)$ です。ここで $[u]$ は $u$ を周期 $L$ で同一視した点です。局所微分は恒等であり、二つの入力が同じ像を持つのは差が $(kL,0)$（整数 $k$）のときです。半径 $L/2$ の開球内の二点の距離は $L$ 未満なので単射ですが、それより大きい球では $(L/2,0)$ と $(-L/2,0)$ が衝突します。[単射半径の定義](../RCG5/index.md#def-rcg5-injectivity-radius) から $i_g(p)=L/2$ です。$c$ 倍した計量では周期の長さが $\sqrt c L$、単射半径が $\sqrt c L/2$ になります。
 
 ## 3. 曲率で観察尺度を決める
 
-点 $p$ の曲率ノルムが $Q=|\operatorname{Rm}_g|(p)>0$ のとき、倍率 $c=Q$ を選べばその点の曲率ノルムは1になります。この操作を曲率正規化と呼びます。$Q^{-1/2}$ は元の計量で曲率の大きさから決めた長さの尺度です。
+基点付き多様体 $(M,g,p)$ は多様体・計量と観察の中心となる点 $p\in M$ の組です。点 $p$ の曲率ノルムが $Q=|\operatorname{Rm}_g|_g(p)>0$ のとき、[曲率と曲率導関数の定数倍変換](#prop-rcg8-curvature-derivative-scaling) の $m=0$ に倍率 $c=Q$ を代入すれば、その点の曲率ノルムは1になります。この操作を曲率正規化と呼びます。$Q^{-1/2}$ は元の計量で曲率の大きさから決めた長さの尺度です。
 
 <a id="def-rcg8-curvature-normalization"></a>
 
@@ -131,7 +141,23 @@ $|v|_h=\sqrt c\,|v|_g$ から、接空間の $h$ 半径 $r$ の開球は $g$ 半
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg8-curvature-normalization -->
-**定義の確認**：半径 $1/2$ の標準二次元球面では断面曲率は4です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) を正規直交基底で評価すると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=4$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-4$ で、残りは0です。従って $Q=\sqrt{4\cdot4^2}=8>0$。任意の基点を保って $h=8g$ と取ると [曲率の変換式](#prop-rcg8-curvature-derivative-scaling) によりノルムは $8/8=1$ です。倍率8は正の定数なので計量の正定値性も完備性も保たれます。
+**定義の確認**：半径 $1/2$ の標準二次元球面では断面曲率は4です。基点 $p$ の接空間の正規直交基底 $e_1,e_2$ を取り、曲率ノルムを計算するために [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の各引数に基底を代入します。
+
+$$
+\operatorname{Rm}_{abcd}
+=4(\delta_{bc}\delta_{ad}-\delta_{ac}\delta_{bd}),
+\qquad a,b,c,d\in\{1,2\}.
+$$
+
+ここで $\delta_{ab}$ は $a=b$ のとき1、そうでなければ0です。$a=b$ または $c=d$ では差が0で、残る四成分は
+
+$$
+\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=4,
+\qquad
+\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-4.
+$$
+
+したがって第1節で定めたノルムの二乗和から $Q=\sqrt{4\cdot4^2}=8>0$ です。任意の基点を保って $h=8g$ と取ると [曲率の変換式](#prop-rcg8-curvature-derivative-scaling) によりノルムは $8/8=1$ です。倍率8は正の定数なので計量の正定値性も完備性も保たれます。
 <!-- definition-example-end -->
 
 断面曲率を1にする倍率と曲率テンソル全体のノルムを1にする倍率は一般に異なります。曲率0の点では上の操作は定義できませんが、別の正の長さ尺度による拡大はできます。
@@ -152,7 +178,7 @@ $$
 > が全ての $j$ で成り立つとする。このとき $(M_j,Q_jg_j,p_j)$ は基点付き滑らかに収束する部分列を持ち、その極限 $(M_\infty,h_\infty,p_\infty)$ は $|\operatorname{Rm}_{h_\infty}|_{h_\infty}(p_\infty)=1$ を満たす。
 <!-- formal-statement-end -->
 
-見取り図は、正規化後に前講の仮定を一つずつ確認し、収束した計量から曲率ノルムの値を読み取ることです。$Q_j$ 自身が発散することは仮定していません。
+見取り図は、正規化後に前講の仮定を一つずつ確認し、収束した計量から曲率ノルムの値を読み取ることです。$Q_j$ 自身が発散することは仮定していません。ここで滑らかな収束とは [基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) のことで、極限側の増大する開集合から各多様体へ基点を保つ埋込みを作り、引き戻し計量を局所的に全階微分まで収束させるものです。
 
 <!-- proof-start -->
 ### 証明
@@ -187,7 +213,14 @@ $$
 \Phi_j(x)=(x,\sqrt{j^2-|x|^2})
 $$
 
-は北極を保ち、最初の $n$ 座標への射影が逆写像なので像への微分同相です。最後の成分の偏微分は $-x_a/\sqrt{j^2-|x|^2}$ です。従って引き戻し計量の成分は
+は北極を保ち、最初の $n$ 座標への射影が逆写像なので像への微分同相です。ここで $x_a$ は Euclid 座標の第 $a$ 成分です（先の上付き座標 $x^a$ と同じ値）。$j$ と他の座標を固定して最後の成分を微分すると
+
+$$
+\partial_a\sqrt{j^2-|x|^2}
+=\frac{-2x_a}{2\sqrt{j^2-|x|^2}}.
+$$
+
+$\partial_a\Phi_j$ の最初の $n$ 成分は第 $a$ 標準基底ベクトルです。球面の誘導計量を引き戻すとは、これらの微分ベクトルの Euclid 内積を取ることです。従って
 
 $$
 (\Phi_j^*g_j)_{ab}=\delta_{ab}+
@@ -200,7 +233,7 @@ $$
 t F_{ab}(t,x),\qquad F_{ab}(t,x)=\frac{x_ax_b}{1-t|x|^2}
 $$
 
-と書きます。$0\le t\le 1/(4(R+1)^2)$、$|x|\le R$ のコンパクトな範囲では分母が正で、任意の $x$ 偏微分が連続かつ有界です。従って各階の差は $t$ と共に一様に0へ収束します。$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は平面です。
+と書きます。$0\le t\le 1/(4(R+1)^2)$、$|x|\le R$ のコンパクトな範囲では分母が正です。$t$ は固定し、任意の多重指数 $\beta$ に対して $x$ だけを微分した $\partial_x^\beta F_{ab}(t,x)$ は連続かつ有界です。したがって差の各微分は $t\partial_x^\beta F_{ab}(t,x)$ となります。従って各階の差は $t$ と共に一様に0へ収束します。$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は平面です。
 
 ### 円柱で周期を観察する
 
@@ -210,7 +243,7 @@ $$
 \Psi_j(x,y)=([x/\sqrt{c_j}],y/\sqrt{c_j})
 $$
 
-とすれば、同じ像となる二点は $y$ が等しく $x$ の差が $\sqrt{c_j}L$ の整数倍です。開球の直径は $\sqrt{c_j}L/2$ なので差は0です。写像は局所微分同相で、引き戻しは $c_j(c_j^{-1}dx^2+c_j^{-1}dy^2)=dx^2+dy^2$。従って平面への滑らかな収束です。曲率は拡大前から0ですが、単射半径が無限大へ向かうことで有限範囲に周期が見えなくなります。
+とすれば、同じ像となる二点は $y$ が等しく $x$ の差が $\sqrt{c_j}L$ の整数倍です。開球の直径は高々 $2r_j\le\sqrt{c_j}L/2$ なので差は0です。写像は局所微分同相で、引き戻しは $c_j(c_j^{-1}dx^2+c_j^{-1}dy^2)=dx^2+dy^2$。従って平面への滑らかな収束です。曲率は拡大前から0ですが、単射半径が無限大へ向かうことで有限範囲に周期が見えなくなります。
 
 逆に、円周 $L_j=j^{-2}$、高さ方向が長さ1の円である平坦トーラスを $c_j=j^2$ 倍しても、短い円周は $j^{-1}$ にしかならず、単射半径は $1/(2j)\to0$ です。新しい全体積は $j^2\cdot j^{-2}=1$ ですが、固定半径 $R$ の球は短い円全体と長い円上の長さ高々 $2R$ の弧の積に含まれるため、面積は高々 $2R/j$ です。
 
@@ -284,7 +317,7 @@ $$
 
 - Level: B
 
-連結完備な境界なしの滑らかな $n\ge2$ 次元基点付き Riemann 多様体列で $Q_j>0$、$|\operatorname{Rm}_{g_j}|\le C Q_j$、$V^{g_j}_{p_j}(Q_j^{-1/2})\ge vQ_j^{-n/2}$（$C,v>0$）とする。$h_j=Q_jg_j$ の基点単射半径に一様な正の下界があることを示せ。
+連結完備な境界なしの滑らかな $n\ge2$ 次元基点付き Riemann 多様体列で 正の尺度 $Q_j>0$、全点で $|\operatorname{Rm}_{g_j}|_{g_j}\le C Q_j$、$V^{g_j}_{p_j}(Q_j^{-1/2})\ge vQ_j^{-n/2}$（$C,v>0$）とする。$h_j=Q_jg_j$ の基点単射半径に一様な正の下界があることを示せ。
 
 <!-- solution-start -->
 [体積の変換](../RCG4/index.md#prop-rcg4-volume-scaling) に $\lambda=\sqrt{Q_j}$ を入れると
@@ -327,7 +360,15 @@ $\alpha=4$ なら $L_j=1$、全ての円柱は同じ長さ1の円と直線の積
 3. 三次元の滑らかな極限がないことを示せ。
 
 <!-- solution-start -->
-(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れると混合係数は0、各ブロック内の係数はその因子の接続係数です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の偏微分項は異なる因子の方向で微分すると0、二次積も異なる因子の係数を縮約すると0です。従って曲率の混合成分は0です。円には局所弧長座標を使えば計量係数1で接続係数0となり、円の曲率成分も0です。
+(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れます。球面座標を $x^1,x^2$、円の局所弧長座標を $z$ とすれば、計量行列と逆行列はいずれもブロック対角であり、例えば
+
+$$
+\Gamma^a_{bz}
+=\frac12 g^{ad}(\partial_b g_{zd}+\partial_z g_{bd}-\partial_d g_{bz})
+=0
+$$
+
+です（$a,b,d$ は球面添字）。同じ理由で $\Gamma^z_{ab}$ と $\Gamma^a_{zz}$ も0で、各ブロック内の係数はその因子の接続係数です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の偏微分項は異なる因子の方向で微分すると0、二次積も異なる因子の係数を縮約すると0です。従って曲率の混合成分は0です。円には局所弧長座標を使えば計量係数1で接続係数0となり、円の曲率成分も0です。
 
 球面の [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の公式は計量の二次積であり、断面曲率1は定数です。[Levi-Civita 接続の計量両立性](../../GEO/GEO13/index.md#def-geo13-levi-civita) により $\nabla g=0$ です。積の微分則で計量の二次積を微分すると各項が0になるため球面の曲率の共変微分も0です。積接続は各因子を保つため積の曲率も平行、全ての正階導関数が0です。積の正規直交基底の最初の二方向を球面、第三方向を円に取ると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=1$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-1$、残りは0なので $|\operatorname{Rm}_{k_j}|_{k_j}=2$ です。
 
@@ -339,7 +380,7 @@ $$
 \quad(m\ge1).
 $$
 
-(2) $Q_j=2j^2$ なので正規化後の計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。円方向に反対向きの速度で半周進むと、球面座標を変えず同じ終点に着きます。積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
+(2) $Q_j=2j^2>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) による計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。円方向に反対向きの速度で半周進むと、球面座標を変えず同じ終点に着きます。積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
 
 $$
 0\le i_{h_j}(p_j)\le\frac{\sqrt2}{2j}\longrightarrow0.
