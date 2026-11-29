@@ -27,3 +27,4 @@
 24. [FFT24 せん断行列のテンソル冪と固定基数による回路構成](textbook/volumes/dream_thater/計算系/FFT/FFT24/index.md)
 25. [FFT25 等比格子上の評価・補間とNewton分解](textbook/volumes/dream_thater/計算系/FFT/FFT25/index.md)
 26. [FFT26 使用中の補助座標を復元するToeplitz・等比評価の操作列](textbook/volumes/dream_thater/計算系/FFT/FFT26/index.md)
+27. [FFT27 軸ファイバー間の補助座標の借用と操作列の同期](textbook/volumes/dream_thater/計算系/FFT/FFT27/index.md)

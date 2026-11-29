@@ -1,7 +1,7 @@
 version: 1
 id: RCG
 title: "Riemann幾何・幾何解析のコンパクト性"
-plan: textbook/plans_progress/DREAM_THEATER_RIEMANNIAN_GEOMETRIC_COMPACTNESS_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_RIEMANNIAN_GEOMETRIC_COMPACTNESS_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: RCG1, path: textbook/volumes/dream_thater/幾何系/RCG/RCG1, status: completed, title: "曲率テンソル・Ricci・断面曲率の規約と次元3の恒等式" }
