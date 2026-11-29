@@ -1,0 +1,26 @@
+chapter: MORS7
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS6, GEO5, GEO12]
+forward_references: []
+concepts:
+  - id: mors.gradient-like-vector-field
+    name: 勾配型ベクトル場
+    kind: definition
+    introduction: formal
+    requires: [geometry.smooth-vector-field, mors.morse-function, mors.morse-lemma, geometry.function-differential]
+  - id: mors.gradient-like-vector-field-existence
+    name: 勾配型ベクトル場の存在
+    kind: theorem
+    introduction: formal
+    requires: [mors.gradient-like-vector-field, mors.isolated-nondegenerate-critical-point, geometry.riemannian-gradient, geometry.riemannian-metric-existence, geometry.partition-of-unity-existence]
+  - id: mors.flow-value-normalization
+    name: 値による流れの時間正規化
+    kind: proposition
+    introduction: formal
+    requires: [geometry.maximal-flow, geometry.maximal-integral-curve-existence, geometry.manifold-chain-rule]
+  - id: mors.regular-band-product
+    name: 正則レベル間の積構造
+    kind: theorem
+    introduction: formal
+    requires: [mors.flow-value-normalization, geometry.riemannian-gradient, geometry.riemannian-metric-existence, geometry.maximal-flow-local-group-law, geometry.regular-value-theorem, geometry.submersion-local-normal-form, geometry.manifold-with-boundary, geometry.diffeomorphism]
