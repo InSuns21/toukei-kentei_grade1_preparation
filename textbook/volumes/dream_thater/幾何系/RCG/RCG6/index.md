@@ -4,7 +4,15 @@
 
 [RCG5の単射半径下界](../RCG5/index.md#cor-rcg5-uniform-injectivity)は、曲率の上下界と体積下界から、正規座標を使える大きさを保証しました。一方、方程式の解や計量の収束を調べるには、座標でのノルム比較と係数の微分の評価が必要です。例えば平面を激しく伸縮する座標で表すと、曲率は0のままなのに計量の座標成分の微分は大きくなります。
 
-本講では、実数値関数を扱い、$(M,g)$ を滑らかな境界なしの $n\ge2$ 次元 Riemann 多様体とします。座標を $x=(x^1,\ldots,x^n):U\to D\subset\mathbb R^n$、[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)の座標基底 $e_i=\partial/\partial x^i$ における成分を $g_{ij}=g(e_i,e_j)$、計量行列を $G=(g_{ij})$、その逆行列を $(g^{ij})$ とします。関数の座標表示の偏微分は $\partial_i=\partial/\partial x^i$ と略記し、他の座標変数を固定します。$\partial v=(\partial_1v,\ldots,\partial_nv)$ は Euclid 座標での偏微分の配列です。添字は1から $n$ まで、縮約する添字は和を取り、必要に応じて和を明記します。
+本講では、実数値関数を扱い、$(M,g)$ を滑らかな境界なしの $n\ge2$ 次元 Riemann 多様体とします。座標を
+
+$$
+x=(x^1,\ldots,x^n):U\to D\subset\mathbb R^n
+$$
+
+とします。[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)の座標基底 $e_i=\partial/\partial x^i$ における成分を $g_{ij}=g(e_i,e_j)$、計量行列を $G=(g_{ij})$、その逆行列を $(g^{ij})$ とします。
+
+関数の座標表示の偏微分は $\partial_i=\partial/\partial x^i$ と略記し、他の座標変数を固定します。$\partial v=(\partial_1v,\ldots,\partial_nv)$ は Euclid 座標での偏微分の配列です。添字は1から $n$ まで、縮約する添字は和を取り、必要に応じて和を明記します。
 
 接ベクトルの成分を $\xi=(\xi^i)$ とすると、その長さの二乗は $g_{ij}\xi^i\xi^j$ です。座標上の Euclid 長さとこの長さの比を両側から押さえる条件を
 
@@ -33,7 +41,9 @@ $$
 Q^{-n/2}\le\rho\le Q^{n/2}.
 $$
 
-すなわち関数の積分と微分のノルムを同時に比較できます。以下の $L^p_g$ は体積 $dV_g$ によるノルム、添字 $e$ は Euclid の体積と長さによるノルムです。ベクトル場のノルムでは各点の計量による長さを積分します。$C_c^\infty(U)$ は $U$ の内部にコンパクトな台を持つ滑らかな関数の空間、$p^*=np/(n-p)$ は [Sobolev 共役指数](../../../解析系/GPDE/GPDE5/index.md#def-gpde5-sobolev-conjugate)です。
+すなわち関数の積分と微分のノルムを同時に比較できます。以下の $L^p_g$ は体積 $dV_g$ によるノルム、添字 $e$ は Euclid の体積と長さによるノルムです。ベクトル場のノルムでは各点の計量による長さを積分します。
+
+$C_c^\infty(U)$ は $U$ の内部にコンパクトな台を持つ滑らかな関数の空間、$p^*=np/(n-p)$ は [Sobolev 共役指数](../../../解析系/GPDE/GPDE5/index.md#def-gpde5-sobolev-conjugate)です。
 
 <a id="thm-rcg6-local-sobolev"></a>
 
@@ -79,7 +89,9 @@ $$
 
 $n\ge3$ なら $p=2$ を選んで指数 $2n/(n-2)$ を得ます。$n=2$ ではこの代入は許されません。例えば $p=4/3$ なら $p^*=4$ です。いずれも台の条件が重要であり、有限体積の領域で定数関数まで許せば勾配だけによる評価は成立しません。
 
-座標像が Euclid 球 $B_e(0,r)$ を含むとします。$B_e(0,r/2)$ 上で1、球 $B_e(0,r)$ にコンパクト台を持つ滑らかな関数 $0\le\chi\le1$ を、固定した単位球上の関数の拡大縮小で取ります。$|\partial\chi|\le c/r$ です。$u$ が球全体で滑らかなら積 $\chi u$ に[局所Sobolev不等式](#thm-rcg6-local-sobolev)を適用でき、
+座標像が Euclid 球 $B_e(0,r)$ を含むとします。$B_e(0,r/2)$ 上で1、球 $B_e(0,r)$ にコンパクト台を持つ滑らかな関数 $0\le\chi\le1$ を、固定した単位球上の関数の拡大縮小で取ります。$|\partial\chi|\le c/r$ です。
+
+$u$ が球全体で滑らかなら積 $\chi u$ に[局所Sobolev不等式](#thm-rcg6-local-sobolev)を適用でき、
 
 $$
 \|u\|_{L^{p^*}_g(B_e(0,r/2))}
@@ -104,7 +116,14 @@ $$
 =r^{n/p-1}\|\partial v\|_{L^p(B_e(0,1))}.
 $$
 
-ここでは $r>0$ とし、$L^p$ と $\partial$ は Euclid のものです。連鎖律 $\partial_{y^i}v(y)=r(\partial_{x^i}u)(ry)$ と体積変換 $dx=r^n dy$ を使いました。二つの指数は一致します。切断で現れる $r^{-1}\|u\|_{L^p}$ も同じ指数を持ちます。半径が縮むとこの低階項が大きくなるのは、解析のスケールを揃えるためです。
+ここでは $r>0$ とし、$L^p$ と $\partial$ は Euclid のものです。次の連鎖律と体積変換を使いました。
+
+$$
+\partial_{y^i}v(y)=r(\partial_{x^i}u)(ry),
+\qquad dx=r^n dy.
+$$
+
+二つの指数は一致します。切断で現れる $r^{-1}\|u\|_{L^p}$ も同じ指数を持ちます。半径が縮むとこの低階項が大きくなるのは、解析のスケールを揃えるためです。
 
 ## 2. 体積と境界面積
 
@@ -136,11 +155,21 @@ $$
 
 と置きます。$t=0$ で接方向と法線方向を独立に写します。[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)を境界の局所パラメータと $t$ に適用し、境界のコンパクト性を使うと、十分小さい共通の幅で一対一な境界近傍を与えます。
 
-もし幅を0に近づけても衝突が続けば、二つの境界点は同一点へ近づき、その点の局所逆の一意性に反します。体積要素は $J(z,t)dS_e(z)dt$ となり、$J(z,0)=1$ です。実際、$t=0$ では正規直交接基底の各ベクトルと単位法線がそのまま微分写像の列になるため、体積の倍率は1です。幅は $\overline F$ の外側への帯が $D$ に収まるようにも選びます。
+もし幅を0に近づけても衝突が続けば、二つの境界点は同一点へ近づき、その点の局所逆の一意性に反します。
+
+体積要素は $J(z,t)dS_e(z)dt$ となり、$J(z,0)=1$ です。実際、$t=0$ では正規直交接基底の各ベクトルと単位法線がそのまま微分写像の列になるため、体積の倍率は1です。幅は $\overline F$ の外側への帯が $D$ に収まるようにも選びます。
 
 滑らかな単調減少関数 $\eta$ を、$s\le0$ で1、$s\ge1$ で0となるよう選びます。$F$ 内で1、外側の幅 $\varepsilon$ の帯で $\eta(t/\varepsilon)$、それ以外で0となる $v_\varepsilon$ は滑らかなコンパクト台を持ちます。
 
-逆写像の距離パラメータを $t=t(x)$ と書くと、$t$ の勾配は $\nu(z)$ です。実際、接ベクトル $w$ に対し $d_z\Phi(w)=w+t\,d\nu_z(w)$ であり、$|\nu|^2=1$ を微分すると $d\nu_z(w)$ も $\nu(z)$ と直交します。一方、$z$ を固定した偏微分は $\partial_t\Phi=\nu(z)$ です。従って $dt$ は接方向の像で0、法線方向で1となります。
+逆写像の距離パラメータを $t=t(x)$ と書くと、$t$ の勾配は $\nu(z)$ です。実際、接ベクトル $w$ に対し 接方向の微分は
+
+$$
+d_z\Phi(w)=w+t\,d\nu_z(w)
+$$
+
+であり、$|\nu|^2=1$ を微分すると $d\nu_z(w)$ も $\nu(z)$ と直交します。
+
+一方、$z$ を固定した偏微分は $\partial_t\Phi=\nu(z)$ です。従って $dt$ は接方向の像で0、法線方向で1となります。
 
 $\eta'$ は一変数関数 $\eta$ の通常の導関数です。連鎖律で
 
@@ -155,7 +184,9 @@ $$
 =\int_{\partial F}\int_0^1|\eta'(s)|J(z,\varepsilon s)\,ds\,dS_e.
 $$
 
-$J(z,\varepsilon s)\to1$ はコンパクト性から一様で、単調性より $\int_0^1|\eta'(s)|\,ds=\eta(0)-\eta(1)=1$ です。この積分では $s$ を動かしています。よって右辺は $\operatorname{Area}_e(\partial F)$ へ収束します。関数自身はほとんど至るところで指示関数へ収束し、共通の有界な台と上界1を持つので、$L^{n/(n-1)}$ ノルムは $\operatorname{Vol}_e(F)^{(n-1)/n}$ へ収束します。
+$J(z,\varepsilon s)\to1$ はコンパクト性から一様で、単調性より $\int_0^1|\eta'(s)|\,ds=\eta(0)-\eta(1)=1$ です。この積分では $s$ を動かしています。よって右辺は $\operatorname{Area}_e(\partial F)$ へ収束します。
+
+関数自身はほとんど至るところで指示関数へ収束し、共通の有界な台と上界1を持つので、$L^{n/(n-1)}$ ノルムは $\operatorname{Vol}_e(F)^{(n-1)/n}$ へ収束します。
 
 [W11 Sobolev 不等式](../../../解析系/GPDE/GPDE5/index.md#thm-gpde5-w11-sobolev)を各 $v_\varepsilon$ に適用して極限を取ります。体積比較より
 
@@ -184,7 +215,15 @@ $$
 
 ## 3. 座標関数を方程式で選ぶ
 
-局所座標は単に点へ番号を付ける道具ですが、その番号自身に方程式を課すと計量の方程式が簡単になります。[Laplace–Beltrami 作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)を使い、符号を $\Delta_g=\operatorname{div}_g\nabla_g$ とします。$\Delta_g f=\rho^{-1}\partial_i(\rho g^{ij}\partial_j f)$ です。$\Gamma^k_{ij}$ は [Levi-Civita 接続の Christoffel 係数](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)です。関数 $f$ の Hessian は二階の共変微分で、その成分は $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ です。関数が調和であるとは $\Delta_g f=0$ を満たすことです。座標としての微分同相性に加え、各成分がこの方程式を満たすものを選びます。
+局所座標は単に点へ番号を付ける道具ですが、その番号自身に方程式を課すと計量の方程式が簡単になります。[Laplace–Beltrami 作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)を使い、符号を $\Delta_g=\operatorname{div}_g\nabla_g$ とします。具体的には
+
+$$
+\Delta_g f=\rho^{-1}\partial_i(\rho g^{ij}\partial_j f).
+$$
+
+$\Gamma^k_{ij}$ は [Levi-Civita 接続の Christoffel 係数](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)です。関数 $f$ の Hessian は二階の共変微分で、その成分は $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ です。
+
+関数が調和であるとは $\Delta_g f=0$ を満たすことです。座標としての微分同相性に加え、各成分がこの方程式を満たすものを選びます。
 
 <a id="def-rcg6-harmonic-coordinates"></a>
 
@@ -201,7 +240,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg6-harmonic-coordinates -->
-**定義の確認**：Euclid 空間の標準座標 $x^k(y)=y^k$ は恒等写像なので開集合上の滑らかな微分同相です。標準座標基底の内積は $g_{ij}=\delta_{ij}$（添字が等しいとき1、異なるとき0）なので $G=I$、$G^{-1}=I$、$\rho=1$ です。[Laplace–Beltrami の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)に代入すると
+**定義の確認**：Euclid 空間の標準座標 $x^k(y)=y^k$ は恒等写像なので開集合上の滑らかな微分同相です。
+
+標準座標基底の内積は $g_{ij}=\delta_{ij}$（添字が等しいとき1、異なるとき0）なので $G=I$、$G^{-1}=I$、$\rho=1$ です。[Laplace–Beltrami の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)に代入すると
 
 $$
 \Delta_g f=\sum_i\partial_i^2 f.
@@ -210,7 +251,9 @@ $$
 全ての $i,k$ で $\partial_i x^k=\delta_i^k$ は定数であり、$\partial_i^2 x^k=0$ です。従って全座標関数が調和です。
 <!-- definition-example-end -->
 
-同じ Euclid 平面でも $y^1=x^1+(x^1)^3$、$y^j=x^j$（$j>1$）は調和座標ではありません。第一成分の微分は $1+3(x^1)^2>0$、両端で無限大と負の無限大に向かうので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)により滑らかな逆を持つ座標ですが、$\Delta_e y^1=6x^1$ です。曲率が0でも任意の座標が調和になるわけではありません。
+同じ Euclid 平面でも $y^1=x^1+(x^1)^3$、$y^j=x^j$（$j>1$）は調和座標ではありません。
+
+第一成分の微分は $1+3(x^1)^2>0$、両端で無限大と負の無限大に向かうので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)により滑らかな逆を持つ座標ですが、$\Delta_e y^1=6x^1$ です。曲率が0でも任意の座標が調和になるわけではありません。
 
 <a id="prop-rcg6-harmonic-gauge"></a>
 
@@ -287,7 +330,15 @@ $$
 > を満たす。$P_{ij}$ は計量と逆計量の成分を係数とし、計量の一階微分について二次の式である。
 <!-- formal-statement-end -->
 
-最高階微分を含む部分を主部といい、ここでは各成分に共通の係数行列 $(g^{ab})$ が現れます。$Q^{-1}I\le G\le QI$ なら、主部を $-2$ 倍して係数行列を $(g^{ab})$ としたとき、その二次形式は $Q^{-1}|\xi|^2$ 以上、$Q|\xi|^2$ 以下になります。このように正の共通定数で挟めることが [一様楕円性](../../../解析系/GPDE/GPDE8/index.md#def-gpde8-uniform-ellipticity)です。
+最高階微分を含む部分を主部といい、ここでは各成分に共通の係数行列 $(g^{ab})$ が現れます。
+
+$Q^{-1}I\le G\le QI$ なら、主部を $-2$ 倍して係数行列を $(g^{ab})$ としたとき、その二次形式は
+
+$$
+Q^{-1}|\xi|^2\le g^{ab}\xi_a\xi_b\le Q|\xi|^2
+$$
+
+を満たします。このように正の共通定数で挟めることが [一様楕円性](../../../解析系/GPDE/GPDE8/index.md#def-gpde8-uniform-ellipticity)です。
 
 <!-- proof-start -->
 ### 証明
@@ -377,7 +428,21 @@ $$
 
 点ごとに調和座標があっても、その大きさが多様体の列に沿って0へ縮むと、共通の領域で計量を比較できません。そこで計量の正定値性だけでなく、一階微分の大きさと連続性も半径に合わせて測ります。
 
-点 $p$ を中心とする開距離球 $B_g(p,r)=\{q:d_g(p,q)<r\}$ を考えます。$d_g$ は [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance)です。[調和座標](#def-rcg6-harmonic-coordinates)をこの球全体で取れることに加え、計量成分とその一階微分を制御したいと考えます。座標像 $D$ 上の関数 $f$ に対し、$\|f\|_\infty$ を絶対値の上限、$0<\alpha<1$ に対し $[f]_\alpha=\sup_{x,y\in D,\ x\ne y}|f(x)-f(y)|/|x-y|^\alpha$ を Hölder 半ノルムとします。行列や一階微分の配列については各成分の最大を取ります。この半ノルムは、二点が近づくと値の差がどれだけ速く小さくなるかを測ります。
+点 $p$ を中心とする開距離球
+
+$$
+B_g(p,r)=\{q:d_g(p,q)<r\}
+$$
+
+を考えます。$d_g$ は [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance)です。[調和座標](#def-rcg6-harmonic-coordinates)をこの球全体で取れることに加え、計量成分とその一階微分を制御したいと考えます。
+
+座標像 $D$ 上の関数 $f$ に対し、$\|f\|_\infty$ を絶対値の上限、$0<\alpha<1$ に対し Hölder 半ノルムを
+
+$$
+[f]_\alpha=\sup_{\substack{x,y\in D\\x\ne y}}\frac{|f(x)-f(y)|}{|x-y|^\alpha}
+$$
+
+とします。行列や一階微分の配列については各成分の最大を取ります。この半ノルムは、二点が近づくと値の差がどれだけ速く小さくなるかを測ります。
 
 <a id="def-rcg6-harmonic-radius"></a>
 
@@ -398,7 +463,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg6-harmonic-radius -->
-**定義の確認**：Euclid 空間で任意の $r>0$ に対して平行移動した標準座標 $x(y)=y-p$ は球全体を Euclid 球へ微分同相に写します。[調和座標の定義](#def-rcg6-harmonic-coordinates)の条件は全成分で満たされ、$x(p)=0$ です。平行移動の座標微分は恒等行列なので、座標基底の内積は変わらず $G=I$ です。全ての $\xi$ で $g_{ij}\xi^i\xi^j=|\xi|^2$ となり、$Q>1$ から両側の行列不等式が成立します。各成分は定数なので $\partial G=0$、任意の異なる二点でその差も0です。したがって両微分項の和は $0\le Q-1$ です。よって全ての正の半径が候補となり、$r_h(p)=\infty$ です。
+**定義の確認**：Euclid 空間で任意の $r>0$ に対して平行移動した標準座標 $x(y)=y-p$ は球全体を Euclid 球へ微分同相に写します。[調和座標の定義](#def-rcg6-harmonic-coordinates)の条件は全成分で満たされ、$x(p)=0$ です。
+
+平行移動の座標微分は恒等行列なので、座標基底の内積は変わらず $G=I$ です。全ての $\xi$ で
+
+$$
+g_{ij}\xi^i\xi^j=|\xi|^2
+$$
+
+となり、$Q>1$ から両側の行列不等式が成立します。
+
+各成分は定数なので $\partial G=0$、任意の異なる二点でその差も0です。したがって両微分項の和は $0\le Q-1$ です。よって全ての正の半径が候補となり、$r_h(p)=\infty$ です。
 <!-- definition-example-end -->
 
 一方、平坦円柱の薄い円周方向では、半径が大きくなると座標の位相的障害や微分の評価が問題になります。曲率の小ささだけから一様な調和半径を得るのは危険です。
@@ -425,7 +500,9 @@ $$
 
 この定理の完全証明には、調和座標の構成、半径を正規化した極限の解析と剛性論が必要です。本講では上記文献の定理を入力とし、単射半径から座標半径が得られる点と、その後の楕円評価を扱います。点での曲率評価だけでは仮定を満たしません。
 
-例えば全点で $|K|\le K_*$、全ての単位球の体積が $v_*>0$ 以上の族なら、[RCG5の一様単射半径下界](../RCG5/index.md#cor-rcg5-uniform-injectivity)を全点へ適用して共通の $i_0>0$ を得ます。任意の単位ベクトル $v$ に対し、$e_1=v$ を含む正規直交基底で [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)を展開すると
+例えば全点で $|K|\le K_*$、全ての単位球の体積が $v_*>0$ 以上の族なら、[RCG5の一様単射半径下界](../RCG5/index.md#cor-rcg5-uniform-injectivity)を全点へ適用して共通の $i_0>0$ を得ます。
+
+任意の単位ベクトル $v$ に対し、$e_1=v$ を含む正規直交基底で [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)を展開すると
 
 $$
 \operatorname{Ric}(v,v)=\sum_{a=2}^n K(e_a,v).
@@ -509,9 +586,17 @@ $$
 
 従って $f$ の $L^2(B_e(0,2s))$ ノルムは $n,Q,L,K_0,s$ のみに依存する上界を持ちます。
 
-$A$ は対称で固有値が $[Q^{-1},Q]$ に入り、球が凸なので導関数の上界は Lipschitz 定数を与えます。$u$ の $H^1$ ノルムも $|u|\le Q$ と $|\partial u|\le \sqrt n L$ から一様有界です。滑らかな関数なのでコンパクト台の試験関数との部分積分によって発散形の弱方程式を満たします。
+$A$ は対称で固有値が $[Q^{-1},Q]$ に入り、球が凸なので導関数の上界は Lipschitz 定数を与えます。
 
-そこで[局所 Lipschitz 係数の内部 H2 正則性](../../../解析系/GPDE/GPDE9/index.md#thm-gpde9-lipschitz-coefficient-h2)を $\Omega=B_e(0,2s)$、$V=B_e(0,3s/2)$、$U=B_e(0,s)$、上の $A,f,u$ に適用します。$\overline U\subset V$、$\overline V\subset\Omega$ であり、同定理の評価は
+$u$ の $H^1$ ノルムも $|u|\le Q$ と $|\partial u|\le \sqrt n L$ から一様有界です。滑らかな関数なのでコンパクト台の試験関数との部分積分によって発散形の弱方程式を満たします。
+
+そこで[局所 Lipschitz 係数の内部 H2 正則性](../../../解析系/GPDE/GPDE9/index.md#thm-gpde9-lipschitz-coefficient-h2)を上の $A,f,u$ と
+
+$$
+\Omega=B_e(0,2s),\quad V=B_e(0,3s/2),\quad U=B_e(0,s)
+$$
+
+に適用します。$\overline U\subset V$、$\overline V\subset\Omega$ であり、同定理の評価は
 
 $$
 \|u\|_{H^2(U)}\le C(\|u\|_{L^2(V)}+\|f\|_{L^2(V)})
@@ -520,7 +605,9 @@ $$
 です。定数は次元、楕円性、係数の Lipschitz 上界と球の選び方に依存します。全ての量が指定の定数で制御されているため結論を得ます。
 <!-- proof-end -->
 
-調和半径の共通下界があれば、半径 $r<r_0$ の座標を取り、$s=r/(4\sqrt Q)$ とすれば上の命題を使えます。$L=(Q-1)/r$ とできるためです。$H^2$ 評価だけで任意の次元の滑らかな収束は結論できません。より高階の評価には Ricci の微分の評価や高階の楕円正則性が必要です。例えば Einstein 計量の方程式 $\operatorname{Ric}=\lambda g$（$\lambda$ は定数）では右辺も計量から決まるため、追加の正則性を得るための方程式が閉じています。
+調和半径の共通下界があれば、半径 $r<r_0$ の座標を取り、$s=r/(4\sqrt Q)$ とすれば上の命題を使えます。$L=(Q-1)/r$ とできるためです。
+
+$H^2$ 評価だけで任意の次元の滑らかな収束は結論できません。より高階の評価には Ricci の微分の評価や高階の楕円正則性が必要です。例えば Einstein 計量の方程式 $\operatorname{Ric}=\lambda g$（$\lambda$ は定数）では右辺も計量から決まるため、追加の正則性を得るための方程式が閉じています。
 
 ## 7. 演習
 
@@ -635,7 +722,9 @@ $$
 =a^{-1-\alpha}[\partial_x G]_\alpha.
 $$
 
-後者では一階微分の倍率 $a^{-1}$ に加え、二点間の新座標での距離が $a$ 倍になるため、Hölder 半ノルムの分母が $a^\alpha$ 倍になる。[調和半径の定義](#def-rcg6-harmonic-radius)の各重みを $ar$ で評価すると元の値に等しい。逆向きにも $1/a$ で同じ対応が成立するので $\widetilde r_h(p)=ar_h(p)$ である。
+後者では一階微分の倍率 $a^{-1}$ に加え、二点間の新座標での距離が $a$ 倍になるため、Hölder 半ノルムの分母が $a^\alpha$ 倍になる。
+
+[調和半径の定義](#def-rcg6-harmonic-radius)の各重みを $ar$ で評価すると元の値に等しい。逆向きにも $1/a$ で同じ対応が成立するので $\widetilde r_h(p)=ar_h(p)$ である。
 <!-- solution-end -->
 
 <a id="ex-rcg6-b01"></a>
@@ -710,7 +799,9 @@ Euclid 空間で $y^1=x^1+\varepsilon\sin(kx^1)/k$、$y^j=x^j$（$j>1$）とす�
 <!-- solution-start -->
 **詳細解答**
 
-$d y^1/d x^1=b=1+\varepsilon\cos(kx^1)$ は正で、写像は両端で無限大と負の無限大へ向かうので滑らかな大域座標である。$b>0$ なので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)の逆写像の微分公式から $dx^1/dy^1=b^{-1}$ である。座標変換の連鎖律により $dx^1=b^{-1}dy^1$ と書ける。これは微分形式の関係であって、微分記号を形式的に割ったものではない。Euclid 計量を新座標で表すと
+$d y^1/d x^1=b=1+\varepsilon\cos(kx^1)$ は正で、写像は両端で無限大と負の無限大へ向かうので滑らかな大域座標である。
+
+$b>0$ なので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)の逆写像の微分公式から $dx^1/dy^1=b^{-1}$ である。座標変換の連鎖律により $dx^1=b^{-1}dy^1$ と書ける。これは微分形式の関係であって、微分記号を形式的に割ったものではない。Euclid 計量を新座標で表すと
 
 $$
 g=b^{-2}\,dy^1\otimes dy^1+\sum_{j=2}^n dy^j\otimes dy^j.
@@ -726,7 +817,9 @@ $$
 =\frac{2\varepsilon k\sin(kx^1)}{b^4}.
 $$
 
-$x^1=\pi/(2k)$ なら $b=1$、$\sin(kx^1)=1$ なので微分は $2\varepsilon k$ となり上界が発散する。曲率は座標の変更では変わらず0である。第一座標関数の Euclid Laplacian は $-\varepsilon k\sin(kx^1)$ なので、この座標は[調和座標](#def-rcg6-harmonic-coordinates)ではない。計量の点ごとの比較だけでは微分の評価が得られない。
+$x^1=\pi/(2k)$ なら $b=1$、$\sin(kx^1)=1$ なので微分は $2\varepsilon k$ となり上界が発散する。
+
+曲率は座標の変更では変わらず0である。第一座標関数の Euclid Laplacian は $-\varepsilon k\sin(kx^1)$ なので、この座標は[調和座標](#def-rcg6-harmonic-coordinates)ではない。計量の点ごとの比較だけでは微分の評価が得られない。
 <!-- solution-end -->
 
 <a id="ex-rcg6-c01"></a>
@@ -735,12 +828,16 @@ $x^1=\pi/(2k)$ なら $b=1$、$\sin(kx^1)=1$ なので微分は $2\varepsilon k$
 
 - Level: C
 
-$n\ge3$ の連結完備な境界なしの滑らかな Riemann 多様体の族が、全点で共通の $|K|\le K_*$ と $\operatorname{Vol}_g(B_g(p,1))\ge v_*>0$ を満たすとする。固定した $Q>1$、$0<\alpha<1$ に対し、各点の調和座標の共通半径、局所 $L^{2n/(n-2)}$ 評価、計量成分の内部 $H^2$ 評価を順に得よ。基点だけの体積下界を仮定した場合と区別せよ。
+$n\ge3$ の連結完備な境界なしの滑らかな Riemann 多様体の族が、全点で共通の $|K|\le K_*$ と $\operatorname{Vol}_g(B_g(p,1))\ge v_*>0$ を満たすとする。
+
+固定した $Q>1$、$0<\alpha<1$ に対し、各点の調和座標の共通半径、局所 $L^{2n/(n-2)}$ 評価、計量成分の内部 $H^2$ 評価を順に得よ。基点だけの体積下界を仮定した場合と区別せよ。
 
 <!-- solution-start -->
 **詳細解答**
 
-まず [RCG5の体積下界から一様な単射半径下界](../RCG5/index.md#cor-rcg5-uniform-injectivity)を各点に適用する。$K_*=0$ なら $t=1$、正なら $t=\min\{1,\pi/(16\sqrt{K_*})\}$ と選ぶ。模型球体積を $v_{-K_*}$ と書けば
+まず [RCG5の体積下界から一様な単射半径下界](../RCG5/index.md#cor-rcg5-uniform-injectivity)を各点に適用する。
+
+$K_*=0$ なら $t=1$、正なら $t=\min\{1,\pi/(16\sqrt{K_*})\}$ と選ぶ。模型球体積を $v_{-K_*}$ と書けば
 
 $$
 w=v_*\frac{v_{-K_*}(t)}{v_{-K_*}(1)},\qquad
