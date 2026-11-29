@@ -1,0 +1,25 @@
+id: FFT26
+title: "使用中の補助座標を復元するToeplitz・等比評価の操作列"
+volume: foundations
+status: supplementary
+prerequisites: [FFT25, ACOMP21]
+official_scope: []
+learning_objectives:
+  - 任意の初期値を持つ補助座標の復元条件を説明できる
+  - 四更新で線形写像の合成を加算できる
+  - 巡回行列のFourier対角化からToeplitz加算の層数と座標数を評価できる
+  - 切断級数の係数漸化式から共役分解を導ける
+  - 二配列のブロック積からLemma 6.3を証明し評価と補間へ適用できる
+definitions:
+  - { id: FFT26-DEF-01, name: 補助座標を復元する操作列 }
+theorems:
+  - { id: FFT26-PROP-01, name: 補助座標を復元する合成加算 }
+  - { id: FFT26-PROP-02, name: 巡回行列を経由するToeplitz加算 }
+  - { id: FFT26-LEM-01, name: 切断級数の共役分解 }
+  - { id: FFT26-LEM-02, name: 使用中の補助座標を用いる一因子の操作列 }
+canonical_examples: [任意初期値の復元, 巡回埋め込み, 切断級数の共役, 二配列の符号付き交換]
+problem_patterns: [FFT26-A01, FFT26-A02, FFT26-A03, FFT26-A04, FFT26-B01, FFT26-B02, FFT26-B03, FFT26-B04, FFT26-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
