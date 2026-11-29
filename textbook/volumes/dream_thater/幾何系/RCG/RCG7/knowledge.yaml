@@ -1,7 +1,7 @@
 chapter: RCG7
 scope: dream-theater
 coverage: complete
-prerequisites: [RCG6]
+prerequisites: [RCG6, RA8]
 forward_references: []
 concepts:
   - id: geometric-analysis.pointed-smooth-cheeger-gromov-convergence
@@ -28,7 +28,7 @@ concepts:
     name: 基点付き滑らかな幾何的コンパクト性
     kind: theorem
     introduction: formal
-    requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, geometric-analysis.normal-coordinate-derivative-bounds, geometric-analysis.pointed-local-cover-control, geometry.hopf-rinow-theorem, geometry.partition-of-unity-existence]
+    requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, geometric-analysis.normal-coordinate-derivative-bounds, geometric-analysis.pointed-local-cover-control, geometry.hopf-rinow-theorem, geometry.partition-of-unity-existence, analysis.arzela-ascoli]
   - id: geometric-analysis.gromov-hausdorff-distance
     name: Gromov–Hausdorff 距離
     kind: definition

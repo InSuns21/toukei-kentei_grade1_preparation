@@ -2,7 +2,7 @@ id: "RCG7"
 title: "pointed Cheeger–Gromov収束・幾何的コンパクト性"
 volume: "foundations"
 status: supplementary
-prerequisites: [RCG6]
+prerequisites: [RCG6, RA8]
 official_scope: []
 learning_objectives:
   - 基点付き滑らかなCheeger–Gromov収束の比較写像と引き戻しを説明できる
