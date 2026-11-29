@@ -1,0 +1,46 @@
+chapter: RCG6
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG5, GA3]
+forward_references: []
+concepts:
+  - id: geometric-analysis.local-metric-sobolev
+    name: 計量比較による局所Sobolev不等式
+    kind: theorem
+    introduction: formal
+    requires: [sobolev.inequality-rd, geometry.riemannian-gradient-coordinate, geometry.riemannian-volume-coordinate]
+  - id: geometric-analysis.local-metric-isoperimetry
+    name: 計量比較による局所等周不等式
+    kind: corollary
+    introduction: formal
+    requires: [sobolev.w11-inequality-rd, geometry.riemannian-volume-coordinate]
+  - id: geometric-analysis.harmonic-coordinates
+    name: 調和座標
+    kind: definition
+    introduction: formal
+    requires: [geometry.coordinate-chart, geometry.laplace-beltrami]
+  - id: geometric-analysis.harmonic-coordinate-connection
+    name: 調和座標条件の接続係数表示
+    kind: proposition
+    introduction: formal
+    requires: [geometric-analysis.harmonic-coordinates, geometry.christoffel-coefficients]
+  - id: geometric-analysis.harmonic-coordinate-ricci
+    name: 調和座標におけるRicci曲率の主部
+    kind: theorem
+    introduction: formal
+    requires: [geometric-analysis.harmonic-coordinate-connection, geometry.ricci-curvature, geometry.levi-civita-christoffel-formula]
+  - id: geometric-analysis.harmonic-radius
+    name: 調和半径
+    kind: definition
+    introduction: formal
+    requires: [geometric-analysis.harmonic-coordinates, geometry.riemannian-distance]
+  - id: geometric-analysis.harmonic-radius-lower-bound
+    name: Ricci曲率と単射半径による調和半径下界
+    kind: theorem
+    introduction: formal
+    requires: [geometric-analysis.harmonic-radius, geometry.injectivity-radius, geometry.ricci-curvature]
+  - id: geometric-analysis.harmonic-coordinate-metric-h2
+    name: 調和座標における計量の内部H2評価
+    kind: proposition
+    introduction: formal
+    requires: [geometric-analysis.harmonic-coordinate-ricci, pde.lipschitz-coefficient-interior-h2]
