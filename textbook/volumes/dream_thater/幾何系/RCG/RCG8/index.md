@@ -162,6 +162,8 @@ $$
 
 断面曲率を1にする倍率と曲率テンソル全体のノルムを1にする倍率は一般に異なります。曲率0の点では上の操作は定義できませんが、別の正の長さ尺度による拡大はできます。
 
+以下で使う滑らかな収束とは [基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) のことで、極限側の増大する開集合から各多様体へ基点を保つ埋込みを作り、引き戻し計量を局所的に全階微分まで収束させるものです。
+
 <a id="cor-rcg8-normalized-compactness"></a>
 
 <!-- formal-statement-start -->
@@ -178,7 +180,7 @@ $$
 > が全ての $j$ で成り立つとする。このとき $(M_j,Q_jg_j,p_j)$ は基点付き滑らかに収束する部分列を持ち、その極限 $(M_\infty,h_\infty,p_\infty)$ は $|\operatorname{Rm}_{h_\infty}|_{h_\infty}(p_\infty)=1$ を満たす。
 <!-- formal-statement-end -->
 
-見取り図は、正規化後に前講の仮定を一つずつ確認し、収束した計量から曲率ノルムの値を読み取ることです。$Q_j$ 自身が発散することは仮定していません。ここで滑らかな収束とは [基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) のことで、極限側の増大する開集合から各多様体へ基点を保つ埋込みを作り、引き戻し計量を局所的に全階微分まで収束させるものです。
+見取り図は、正規化後に前講の仮定を一つずつ確認し、収束した計量から曲率ノルムの値を読み取ることです。$Q_j$ 自身が発散することは仮定していません。
 
 <!-- proof-start -->
 ### 証明
@@ -190,7 +192,7 @@ $$
 \le Q_j^{-1-m/2} C_m Q_j^{1+m/2}=C_m.
 $$
 
-従って [基点付き滑らかな幾何的コンパクト性](../RCG7/index.md#thm-rcg7-pointed-compactness) を列 $(M_j,h_j,p_j)$ に適用できます。得られた比較写像を $\Phi_j$ とすると $\Phi_j(p_\infty)=p_j$ です。[引き戻し計量の収束と幾何量](../RCG7/index.md#prop-rcg7-local-geometric-convergence) から基点の曲率成分と逆計量が収束し、その有限回の縮約で作るノルムの二乗も収束します。
+従って [基点付き滑らかな幾何的コンパクト性](../RCG7/index.md#thm-rcg7-pointed-compactness) を列 $(M_j,h_j,p_j)$ に適用できます。得られた部分列を添字 $j$ で付け直し、その比較写像を $\Phi_j$ とすると $\Phi_j(p_\infty)=p_j$ です。[引き戻し計量の収束と幾何量](../RCG7/index.md#prop-rcg7-local-geometric-convergence) から基点の曲率成分と逆計量が収束し、その有限回の縮約で作るノルムの二乗も収束します。
 
 $$
 |\operatorname{Rm}_{h_\infty}|_{h_\infty}(p_\infty)
@@ -213,7 +215,7 @@ $$
 \Phi_j(x)=(x,\sqrt{j^2-|x|^2})
 $$
 
-は北極を保ち、最初の $n$ 座標への射影が逆写像なので像への微分同相です。ここで $x_a$ は Euclid 座標の第 $a$ 成分です（先の上付き座標 $x^a$ と同じ値）。$j$ と他の座標を固定して最後の成分を微分すると
+は北極を保ち、最初の $n$ 座標への射影が逆写像なので像への微分同相です。ここで $x_a$ は Euclid 座標の第 $a$ 成分です（この標準座標では上付き座標 $x^a$ と同じ値）。$j$ と他の座標を固定して最後の成分を微分すると
 
 $$
 \partial_a\sqrt{j^2-|x|^2}
@@ -233,7 +235,7 @@ $$
 t F_{ab}(t,x),\qquad F_{ab}(t,x)=\frac{x_ax_b}{1-t|x|^2}
 $$
 
-と書きます。$0\le t\le 1/(4(R+1)^2)$、$|x|\le R$ のコンパクトな範囲では分母が正です。$t$ は固定し、任意の多重指数 $\beta$ に対して $x$ だけを微分した $\partial_x^\beta F_{ab}(t,x)$ は連続かつ有界です。したがって差の各微分は $t\partial_x^\beta F_{ab}(t,x)$ となります。従って各階の差は $t$ と共に一様に0へ収束します。$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は平面です。
+と書きます。$0\le t\le 1/(4(R+1)^2)$、$|x|\le R$ のコンパクトな範囲では分母が正です。$t$ は固定し、任意の多重指数 $\beta=(\beta_1,\ldots,\beta_n)$（各成分は非負整数）に対して各 $x_a$ で $\beta_a$ 回微分した $\partial_x^\beta F_{ab}(t,x)$ は連続かつ有界です。したがって差の各微分は $t\partial_x^\beta F_{ab}(t,x)$ となります。従って各階の差は $t$ と共に一様に0へ収束します。$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は $n$ 次元 Euclid 空間です。
 
 ### 円柱で周期を観察する
 
@@ -292,7 +294,7 @@ $$
 断面曲率 $-3$ の二次元完備多様体で、曲率正規化後の断面曲率と曲率ノルムを求めよ。
 
 <!-- solution-start -->
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から正規直交基底で $\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=-3$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=3$、残りは0です。$Q=\sqrt{4\cdot9}=6>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ です。[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から $K_h=-3/6=-1/2$、曲率ノルムは $6/6=1$ です。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から正規直交基底で $\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=-3$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=3$、残りは0です。第3節の定義例と同じく $\operatorname{Rm}_{abcd}=-3(\delta_{bc}\delta_{ad}-\delta_{ac}\delta_{bd})$ の二乗和を取ります。従って $Q=\sqrt{4\cdot9}=6>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ です。[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から $K_h=-3/6=-1/2$、曲率ノルムは $6/6=1$ です。
 <!-- solution-end -->
 
 <a id="ex-rcg8-b01"></a>
@@ -360,7 +362,7 @@ $\alpha=4$ なら $L_j=1$、全ての円柱は同じ長さ1の円と直線の積
 3. 三次元の滑らかな極限がないことを示せ。
 
 <!-- solution-start -->
-(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れます。球面座標を $x^1,x^2$、円の局所弧長座標を $z$ とすれば、計量行列と逆行列はいずれもブロック対角であり、例えば
+(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れます。球面座標を $x^1,x^2$、円の局所弧長座標を $z$ とし、この段落では $g_{ab}$ を積計量 $k_j$ の座標成分（$g^{ab}$ は逆行列の成分）と書きます。計量行列と逆行列はいずれもブロック対角であり、例えば
 
 $$
 \Gamma^a_{bz}
@@ -370,7 +372,7 @@ $$
 
 です（$a,b,d$ は球面添字）。同じ理由で $\Gamma^z_{ab}$ と $\Gamma^a_{zz}$ も0で、各ブロック内の係数はその因子の接続係数です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の偏微分項は異なる因子の方向で微分すると0、二次積も異なる因子の係数を縮約すると0です。従って曲率の混合成分は0です。円には局所弧長座標を使えば計量係数1で接続係数0となり、円の曲率成分も0です。
 
-球面の [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の公式は計量の二次積であり、断面曲率1は定数です。[Levi-Civita 接続の計量両立性](../../GEO/GEO13/index.md#def-geo13-levi-civita) により $\nabla g=0$ です。積の微分則で計量の二次積を微分すると各項が0になるため球面の曲率の共変微分も0です。積接続は各因子を保つため積の曲率も平行、全ての正階導関数が0です。積の正規直交基底の最初の二方向を球面、第三方向を円に取ると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=1$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-1$、残りは0なので $|\operatorname{Rm}_{k_j}|_{k_j}=2$ です。
+球面の [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の公式は計量の二次積であり、断面曲率1は定数です。[Levi-Civita 接続の計量両立性](../../GEO/GEO13/index.md#def-geo13-levi-civita) により球面の計量の共変微分は0です。積の微分則で計量の二次積を微分すると各項が0になるため球面の曲率の共変微分も0です。積接続は各因子を保つため積の曲率も平行、全ての正階導関数が0です。積の正規直交基底の最初の二方向を球面、第三方向を円に取ると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=1$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-1$、残りは0なので $|\operatorname{Rm}_{k_j}|_{k_j}=2$ です。
 
 [曲率導関数の変換](#prop-rcg8-curvature-derivative-scaling) に $c=j^{-2}$ を入れると
 
@@ -380,7 +382,7 @@ $$
 \quad(m\ge1).
 $$
 
-(2) $Q_j=2j^2>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) による計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。円方向に反対向きの速度で半周進むと、球面座標を変えず同じ終点に着きます。積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
+(2) $Q_j=2j^2>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) による計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。基点での円方向の $h_j$ 単位ベクトルを $u$ とすると、初速度 $\pm(\sqrt2/(2j))u$ の二つの測地線は時刻1までに反対向きに半周進み、球面座標を変えず同じ終点に着きます。積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
 
 $$
 0\le i_{h_j}(p_j)\le\frac{\sqrt2}{2j}\longrightarrow0.
