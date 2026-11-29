@@ -18,8 +18,8 @@ theorems:
   - { id: RCG4-COR-01, name: 体積下界の小半径への伝播 }
   - { id: RCG4-PROP-02, name: 計量の定数倍と球体積比 }
 canonical_examples: [Euclid 空間, 標準球面, 標準双曲空間, 平坦円柱]
-problem_patterns: [RCG4-A01, RCG4-A02, RCG4-A03, RCG4-A04, RCG4-B01, RCG4-B02, RCG4-B03, RCG4-C01]
+problem_patterns: [RCG4-A01, RCG4-A02, RCG4-A03, RCG4-A04, RCG4-B01, RCG4-B02, RCG4-B03, RCG4-B04, RCG4-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 6, exercises: 4, review: 1 }
