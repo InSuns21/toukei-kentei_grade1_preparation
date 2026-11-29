@@ -13,7 +13,7 @@ concepts:
     name: 標数別の根を含む体拡大の次数評価
     kind: proposition
     introduction: formal
-    requires: []
+    requires: [finite-fourier.primitive-root, algebra.field-characteristic, algebra.finite-abelian-maximal-element-order, algebra.finite-field-existence-uniqueness, algebra.finite-field-multiplicative-group-cyclic, algebra.lagrange-theorem, algebra.splitting-field-existence]
   - id: finite-fourier.prime-axis-sizing
     name: 素数軸と再帰サイズの選定
     kind: theorem
