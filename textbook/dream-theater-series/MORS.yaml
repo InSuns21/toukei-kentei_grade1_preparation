@@ -11,7 +11,7 @@ chapters:
   - { id: MORS5, path: textbook/volumes/dream_thater/幾何系/MORS/MORS5, status: completed, title: "isotopy extension・境界と角の平滑化" }
   - { id: MORS6, path: textbook/volumes/dream_thater/幾何系/MORS/MORS6, status: completed, title: "Morse 関数・非退化臨界点・Morse 補題の証明" }
   - { id: MORS7, path: textbook/volumes/dream_thater/幾何系/MORS/MORS7, status: completed, title: "勾配型ベクトル場・正則レベル間の積構造" }
-  - { id: MORS8, path: textbook/volumes/dream_thater/幾何系/MORS/MORS8, status: planned, title: "臨界値を跨ぐハンドル付着の局所証明" }
+  - { id: MORS8, path: textbook/volumes/dream_thater/幾何系/MORS/MORS8, status: completed, title: "臨界値を跨ぐハンドル付着の局所証明" }
   - { id: MORS9, path: textbook/volumes/dream_thater/幾何系/MORS/MORS9, status: planned, title: "ハンドルの双対性・belt sphere・境界の手術" }
   - { id: MORS10, path: textbook/volumes/dream_thater/幾何系/MORS/MORS10, status: planned, title: "臨界値の並べ替え・handle slide・交叉行列" }
   - { id: MORS11, path: textbook/volumes/dream_thater/幾何系/MORS/MORS11, status: planned, title: "ハンドルの生成・相殺定理と幾何的交叉条件" }

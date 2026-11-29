@@ -1,0 +1,26 @@
+chapter: MORS8
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS5, MORS6, MORS7]
+forward_references: []
+concepts:
+  - id: mors.handle
+    name: ハンドル
+    kind: definition
+    introduction: formal
+    requires: [mors.manifold-with-corners, geometry.manifold-with-boundary]
+  - id: mors.local-morse-handle
+    name: Morse 座標の局所ハンドル
+    kind: proposition
+    introduction: formal
+    requires: [mors.handle, mors.morse-lemma, geometry.diffeomorphism, geometry.regular-value-theorem]
+  - id: mors.outward-handle-rounding
+    name: 接合部の外向き平滑化
+    kind: proposition
+    introduction: formal
+    requires: [mors.local-morse-handle, mors.double-corner-rounding, mors.gradient-like-vector-field, geometry.submersion-local-normal-form]
+  - id: mors.handle-attachment
+    name: 臨界値を跨ぐハンドル付着
+    kind: theorem
+    introduction: formal
+    requires: [mors.local-morse-handle, mors.outward-handle-rounding, mors.gradient-like-vector-field-existence, mors.flow-value-normalization, geometry.maximal-flow, geometry.maximal-flow-local-group-law, analysis.inverse-function-theorem]

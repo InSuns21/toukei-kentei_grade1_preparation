@@ -1,0 +1,24 @@
+id: MORS8
+title: "臨界値を跨ぐハンドル付着の局所証明"
+volume: foundations
+status: supplementary
+prerequisites: [MORS5, MORS6, MORS7]
+official_scope: []
+learning_objectives:
+  - 指数と円板の積および付着領域の次元を対応させられる
+  - Morse 座標の局所ハンドルと付着領域を明示的な微分同相で同定できる
+  - 接合部の丸めと勾配型ベクトル場の外向き性を検算できる
+  - コンパクトな残余領域の流れと襟の伸縮からハンドル付着定理を証明できる
+  - 指数0・1・2の変化と非退化性およびコンパクト性の役割を説明できる
+definitions:
+  - { id: MORS8-DEF-01, name: ハンドル }
+theorems:
+  - { id: MORS8-PROP-01, name: Morse 座標の局所ハンドル }
+  - { id: MORS8-PROP-02, name: 接合部の外向き平滑化 }
+  - { id: MORS8-THM-01, name: 臨界値を跨ぐハンドル付着 }
+canonical_examples: [二次元の指数0・1・2の断面, 球面の高さ, 不適切な長方形, 鞍点の流れ]
+problem_patterns: [MORS8-A01, MORS8-A02, MORS8-A03, MORS8-A04, MORS8-B01, MORS8-B02, MORS8-B03, MORS8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

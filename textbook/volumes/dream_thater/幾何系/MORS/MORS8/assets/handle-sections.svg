@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" data-layout-lint="strict" role="img">
+  <title>Two-dimensional handles of index zero, one and two</title>
+  <desc>Three different quadratic models: a new disk, a bridge attached along two opposite arcs, and a disk filling a circular hole. Hatching marks the lower sublevel, gray fill the added handle, and dashed curves the attaching region.</desc>
+  <defs><pattern id="old" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8 L8 0" stroke="#555" stroke-width="1.2"/></pattern></defs>
+  <rect width="600" height="176" fill="white"/>
+  <g fill="white" stroke="#999" stroke-width="1"><rect x="28" y="42" width="144" height="106"/><rect x="228" y="42" width="144" height="106"/><rect x="428" y="42" width="144" height="106"/></g>
+  <g fill="#222" font-family="sans-serif" font-size="20" text-anchor="middle"><text x="100" y="27">k = 0</text><text x="300" y="27">k = 1</text><text x="500" y="27">k = 2</text></g>
+  <circle cx="100" cy="95" r="24" fill="#ccc" stroke="#222" stroke-width="2"/>
+  <g fill="url(#old)"><path d="M228 42 H228.65 L232.12 47 L240 59 L246.33 71 L250.52 83 L252 95 L250.52 107 L246.33 119 L240 131 L232.12 143 L228.65 148 H228 Z"/><path d="M372 42 H371.35 L367.88 47 L360 59 L353.67 71 L349.48 83 L348 95 L349.48 107 L353.67 119 L360 131 L367.88 143 L371.35 148 H372 Z"/></g>
+  <path d="M246.33 71 H353.67 L349.48 83 L348 95 L349.48 107 L353.67 119 H246.33 L250.52 107 L252 95 L250.52 83 Z" fill="#ccc"/>
+  <path d="M246.33 71 H353.67 M246.33 119 H353.67" fill="none" stroke="#222" stroke-width="2"/>
+  <g fill="none" stroke="#222" stroke-width="2.5" stroke-dasharray="5 4" data-series-group="attaching" data-series-label="attaching"><path d="M246.33 71 L250.52 83 L252 95 L250.52 107 L246.33 119"/><path d="M353.67 71 L349.48 83 L348 95 L349.48 107 L353.67 119"/></g>
+  <rect x="428" y="42" width="144" height="106" fill="url(#old)"/>
+  <circle cx="500" cy="95" r="48" fill="#ccc" stroke="#222" stroke-width="2.5" stroke-dasharray="5 4"/>
+</svg>

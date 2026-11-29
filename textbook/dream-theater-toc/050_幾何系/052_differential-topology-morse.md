@@ -8,3 +8,4 @@
 1. [MORS5 isotopy extension・境界と角の平滑化](textbook/volumes/dream_thater/幾何系/MORS/MORS5/index.md)
 1. [MORS6 Morse 関数・非退化臨界点・Morse 補題の証明](textbook/volumes/dream_thater/幾何系/MORS/MORS6/index.md)
 1. [MORS7 勾配型ベクトル場・正則レベル間の積構造](textbook/volumes/dream_thater/幾何系/MORS/MORS7/index.md)
+1. [MORS8 臨界値を跨ぐハンドル付着の局所証明](textbook/volumes/dream_thater/幾何系/MORS/MORS8/index.md)
