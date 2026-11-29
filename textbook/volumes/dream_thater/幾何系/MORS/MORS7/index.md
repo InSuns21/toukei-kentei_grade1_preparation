@@ -143,7 +143,7 @@ $$
 
 臨界点がない開集合 $U$ に注目します。ここでは Morse 関数であることも不要で、滑らかな $f$ の微分が各点で零でないことだけを使います。$X$ を値が増える方向に選んでも、点によって増加率が異なります。
 
-そこで速度をその増加率で割ります。新しい場の[最大流](../../GEO/GEO5/index.md#def-geo5-maximal-flow)を $\Phi(t,q)=\Phi_t(q)$ と書きます。$q$ を固定した曲線の時刻微分は $\partial\Phi(t,q)/\partial t=V_{\Phi_t(q)}$ です。下付きの $t$ は微分ではなく、流れの時刻を指定します。
+そこで速度をその増加率で割った場を $V$ と書きます。この場の[最大流](../../GEO/GEO5/index.md#def-geo5-maximal-flow)を $\Phi(t,q)=\Phi_t(q)$ と書きます。$q$ を固定した曲線の時刻微分は $\partial\Phi(t,q)/\partial t=V_{\Phi_t(q)}$ です。下付きの $t$ は微分ではなく、流れの時刻を指定します。
 
 <a id="prop-mors7-normalization"></a>
 
@@ -285,7 +285,7 @@ $W$ が空なら両辺は空です。$W$ が空でないなら上の $G$ によ�
 
 ## 5. 球面の高さを実際に運ぶ
 
-単位球面 $S^2$ で $f(p)=z$ とし、$p=(x,y,z)$、$e_3=(0,0,1)$ と書きます。[正則レベル集合の接空間](../../GEO/GEO3/index.md#thm-geo3-level-tangent-kernel)から球面の接空間を求めます。球面は $h(p)=|p|^2$ のレベル $h=1$ で、この上では $dh_p(w)=2p\cdot w$、特に $dh_p(p)=2\ne0$ なので1は正則値です。従って $T_pS^2=\{w:p\cdot w=0\}$ です。球面に周囲の Euclid 内積を制限した計量を使います。
+単位球面 $S^2$ で $f(p)=z$ とし、$p=(x,y,z)$、$e_3=(0,0,1)$ と書きます。球面の接空間を求めます。球面は $h(p)=|p|^2$ のレベル $h=1$ で、この上では $dh_p(w)=2p\cdot w$、特に $dh_p(p)=2\ne0$ なので1は正則値です。[正則レベル集合の接空間](../../GEO/GEO3/index.md#thm-geo3-level-tangent-kernel)により $T_pS^2=\{w:p\cdot w=0\}$ です。球面に周囲の Euclid 内積を制限した計量を使います。
 
 $e_3-zp$ は $p$ との内積が $z-z=0$ なので接ベクトルです。任意の接ベクトル $w$ について
 
@@ -377,7 +377,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$df=e^x dx$ で、勾配は $X=e^x\partial_x$ です。$df(X)=e^{2x}>0$ なので[時間正規化](#prop-mors7-normalization)から $V=e^{-x}\partial_x$ です。方程式は $x'=e^{-x}$ なので
+$df=e^x dx$ で、[勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate)を Euclid 計量（計量行列は単位行列）に適用すると勾配は $X=e^x\partial_x$ です。$df(X)=e^{2x}>0$ なので[時間正規化](#prop-mors7-normalization)から $V=e^{-x}\partial_x$ です。方程式は $x'=e^{-x}$ なので
 
 $$
 \frac{d}{dt}e^{x(t)}=e^{x(t)}x'(t)=1.
@@ -398,7 +398,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-[時間正規化](#prop-mors7-normalization)により高さが時間だけ増えるので必要時間は $3/5$ です。第5節の式で $a=0,s=3/5$ とすると
+[時間正規化](#prop-mors7-normalization)により高さが時間だけ増えるので必要時間は $3/5$ です。第5節で確認した水平成分と $\sqrt{1-z^2}$ の比が一定という性質から、水平成分の倍率は
 
 $$
 r(s)=\sqrt{1-9/25}=4/5.
@@ -470,7 +470,7 @@ $$
 V=\partial_x+\frac{1-\rho}{2-\rho}y\partial_y.
 $$
 
-$\rho=1/2$ の場合、比は $(1/2)/(3/2)=1/3$ なので $x'=1,y'=y/3$ です。初期点 $(x_0,y_0)$ からの解は
+$\rho=1/2$ の場合、比は $(1/2)/(3/2)=1/3$ なので $x'=1,y'=y/3$ です。前者を積分し、後者では $d(e^{-t/3}y(t))/dt=0$ を使います。初期点 $(x_0,y_0)$ からの解は
 
 $$
 \Phi_t(x_0,y_0)=(x_0+t,y_0e^{t/3}).
@@ -497,19 +497,19 @@ $$
 df=2x\,dx+2y\,dy
 $$
 
-なので帯に臨界点はありません。勾配は $X=(2x,2y)$ です。これを微分に代入すると
+なので帯に臨界点はありません。[勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate)を Euclid 計量に適用すると $X=(2x,2y)$ です。これを微分に代入すると
 
 $$
 df(X)=4(x^2+y^2).
 $$
 
-よって
+よって[時間正規化](#prop-mors7-normalization)により
 
 $$
 V=\frac{(x,y)}{2(x^2+y^2)}.
 $$
 
-初期点 $p\in L_1$ の解を $\gamma(t)=\sqrt{1+t}\,p$ と置くと、$|\gamma(t)|^2=1+t$ であり、
+初期点 $p\in L_1$ では[時間正規化](#prop-mors7-normalization)により $|\gamma(t)|^2=1+t$ です。方程式は $\gamma'=\gamma/(2(1+t))$ となり、$d((1+t)^{-1/2}\gamma(t))/dt=0$ です。初期値から $\gamma(t)=\sqrt{1+t}\,p$（$t>-1$）を得ます。この解では、$|\gamma(t)|^2=1+t$ であり、
 
 $$
 \gamma'(t)=\frac{p}{2\sqrt{1+t}}
