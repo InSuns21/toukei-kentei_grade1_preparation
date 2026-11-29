@@ -1,0 +1,45 @@
+id: "CYC1"
+title: "サイクル群・次元／余次元・有理同値・Chow群"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - AG1-09
+  - AG2-07
+  - AG3-04
+  - AG3-13
+  - CATB1-05
+official_scope: []
+learning_objectives:
+  - 次元別のサイクル群を構成し純次元の場合の余次元添字へ変換できる
+  - 一次元Noether局所整域で商の有限長と長さの加法性を証明できる
+  - 特異点でも長さによる位数を定義し代表独立性と加法性を証明できる
+  - 因子の有限性を示し有理同値とChow群を構成できる
+  - アフィン直線と射影直線の零次元Chow群を計算し次数保存の違いを説明できる
+definitions:
+  - { id: CYC1-DEF-00, name: 整スキームの関数体と有理関数 }
+  - { id: CYC1-DEF-01, name: 代数的サイクルとサイクル群 }
+  - { id: CYC1-DEF-02, name: 長さによる位数 }
+  - { id: CYC1-DEF-03, name: 整部分スキーム上の関数の因子 }
+  - { id: CYC1-DEF-04, name: 有理同値とChow群 }
+theorems:
+  - { id: CYC1-LEM-01, name: 一次元Noether局所整域の商の長さ }
+  - { id: CYC1-PROP-01, name: 長さによる位数の代表独立性と加法性 }
+  - { id: CYC1-PROP-02, name: 因子の有限性と加法性 }
+  - { id: CYC1-THM-01, name: アフィン直線と射影直線の零次元Chow群 }
+canonical_examples:
+  - 平面の座標軸と原点のサイクル
+  - 尖点の局所環で長さの差により位数を計算
+  - アフィン直線と射影直線の因子とChow群
+problem_patterns:
+  - CYC1-A1
+  - CYC1-A2
+  - CYC1-A3
+  - CYC1-A4
+  - CYC1-B1
+  - CYC1-B2
+  - CYC1-B3
+  - CYC1-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 7, review: 4 }

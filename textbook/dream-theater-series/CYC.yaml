@@ -1,0 +1,55 @@
+version: 1
+id: CYC
+title: "交叉理論と代数的サイクル"
+plan: textbook/plans_progress/DREAM_THEATER_INTERSECTION_THEORY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: CYC1
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC1
+    status: completed
+    title: "サイクル群・次元／余次元・有理同値・Chow群"
+  - id: CYC2
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC2
+    status: planned
+    title: "主因子とCH^1・Picの同一視・滑らかさの必要性"
+  - id: CYC3
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC3
+    status: planned
+    title: "固有pushforward・平坦pullback・次数と射影公式"
+  - id: CYC4
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC4
+    status: planned
+    title: "局所化完全列とホモトピー不変性の主張・計算"
+  - id: CYC5
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC5
+    status: planned
+    title: "Cartier因子との交叉・AG3-13の局所長から一般構成"
+  - id: CYC6
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC6
+    status: planned
+    title: "ベクトル束・射影束公式・ChowのChern類"
+  - id: CYC7
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC7
+    status: planned
+    title: "正則埋込み・法束・正規錐"
+  - id: CYC8
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC8
+    status: planned
+    title: "変形による法錐とGysin写像の構成"
+  - id: CYC9
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC9
+    status: planned
+    title: "対角埋込みによる滑らかな多様体の交叉積・余次元"
+  - id: CYC10
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC10
+    status: planned
+    title: "複素サイクルの基本類・Gysin・cycle class写像と積の整合性"
+  - id: CYC11
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC11
+    status: planned
+    title: "代数的／ホモロジー的／数値的同値と対応の合成"
+  - id: CYC12
+    path: textbook/volumes/dream_thater/代数系/CYC/CYC12
+    status: planned
+    title: "射影空間・積・曲面・blow-upのChowとコホモロジー比較"

@@ -33,9 +33,10 @@ concepts:
     introduction: formal
     requires: [representation.su2-orthogonal, representation.pauli-product, lie.exponential-map]
   - id: representation.su2-kernel-surjectivity
-    name: 像と核
+    name: SU(2)の共役作用の像と核
     kind: theorem
     introduction: formal
+    introduction_aliases: ["定理（像と核）"]
     requires: [representation.su2-axis-angle, representation.su2-orthogonal]
   - id: representation.su2-so3-double-cover
     name: SU(2)からSO(3)への二重被覆
