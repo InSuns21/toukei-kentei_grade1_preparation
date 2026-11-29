@@ -69,7 +69,7 @@ $$
 
 その放射成分を $h=g(Y,\dot\gamma)$ と置きます。
 
-測地線方程式から $h''=g(Y'',\dot\gamma)$、Jacobi 方程式と曲率の反対称性から $h''=-g(R(Y,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
+[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)から $h''=g(Y'',\dot\gamma)$、Jacobi 方程式と曲率の反対称性から $h''=-g(R(Y,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
 
 両端が0なら一次関数 $h$ は恒等的に0です。
 
@@ -104,7 +104,7 @@ $$
 **定義の確認**：Euclid 空間では $t>0$ で $J=tI_d$ が可逆であり、$J'=I_d$、$J^{-1}=t^{-1}I_d$ です。よって $S=t^{-1}I_d$。現在のずれ $x$ の変化率は $x/t$ となり、初期微分 $v$ に一致します。
 <!-- definition-example-end -->
 
-この行列が対称になることは後で和を評価するときに重要です。さらに、もとの Jacobi 方程式を使えば逆行列の微分から一階の方程式が得られます。
+この行列が対称になることは後で和を評価するときに重要です。さらに、もとの [Jacobi 方程式](../../GEO/GEO17/index.md#thm-geo17-geodesic-variation-jacobi) を使えば逆行列の微分から一階の方程式が得られます。
 
 <a id="prop-rcg3-matrix-riccati"></a>
 
