@@ -46,7 +46,7 @@ $(0,2)$ も段1で零なので零類です。一方、$\overline1$ は段1以降
 
 <!-- formal-statement-start -->
 > **定理（直極限の構成と普遍性）**
-> [可換群の列の直極限](#def-htop9-sequential-colimit) $L=\varinjlim G_n$ は、定義の関係と加法によって定まる可換群である。準同型 $i_n:G_n\to L,\ i_n(a)=[n,a]$ は $i_{n+1}\circ u_n=i_n$ を満たす。
+> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$（各 $u_n:G_n\to G_{n+1}$ は準同型）を与える。[可換群の列の直極限](#def-htop9-sequential-colimit) $L=\varinjlim G_n$ は、定義の関係と加法によって定まる可換群である。準同型 $i_n:G_n\to L,\ i_n(a)=[n,a]$ は $i_{n+1}\circ u_n=i_n$ を満たす。
 > 可換群 $H$ と準同型 $h_n:G_n\to H$ が $h_{n+1}\circ u_n=h_n$ を満たすなら、すべての $n$ で $h\circ i_n=h_n$ となる準同型 $h:L\to H$ がただ一つ存在する。
 <!-- formal-statement-end -->
 
@@ -102,7 +102,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（直極限の末尾と安定化）**
-> 可換群の列 $(G_n,u_n)_{n\ge N}$ の直極限を $L$ とする。整数 $d\ge N$ に対し、$n\ge d$ の部分列の直極限から $L$ への、代表をそのまま送る自然な準同型は同型である。
+> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$（各 $u_n:G_n\to G_{n+1}$ は準同型）を与え、その直極限を $L$ とする。整数 $d\ge N$ に対し、$n\ge d$ の部分列の直極限から $L$ への、代表をそのまま送る自然な準同型は同型である。
 > さらに、すべての $n\ge d$ で $u_n$ が同型なら、$i_d:G_d\to L$ も同型である。
 <!-- formal-statement-end -->
 
@@ -148,13 +148,13 @@ $$
 <!-- definition-example-start: def-htop9-stable-sphere-group -->
 **定義の確認**：$k=0$ では $N(0)=2$ です。各段は $\pi_n(S^n)$ であり、懸垂すると $\pi_{n+1}(S^{n+1})$ に入るので次数差は保たれます。群は全て可換で、懸垂は準同型です。
 
-$\mathrm{id}_{S^n}$ は $S^n$ の恒等写像です。$[z,t]\mapsto[z,t]$ なので、懸垂した恒等写像も標準の同一視の下で恒等写像です。
+$\mathrm{id}_{S^n}$ は $S^n$ の恒等写像です。被約懸垂の商の点 $[z,t]$（$z\in S^n,t\in[0,1]$）は $[z,t]\mapsto[z,t]$ と移るので、懸垂した恒等写像も標準の同一視の下で恒等写像です。
 
 $$
 E_n([\mathrm{id}_{S^n}])=[\mathrm{id}_{S^{n+1}}].
 $$
 
-したがって直極限の一致条件により $[n,[\mathrm{id}_{S^n}]]=[n+1,[\mathrm{id}_{S^{n+1}}]]$ です。従って同じ直極限の元を表します。$N(k)$ をさらに大きく選んでも、[直極限の末尾と安定化](#thm-htop9-colimit-tail) により同じ群を得ます。
+したがって直極限の一致条件により $[n,[\mathrm{id}_{S^n}]]=[n+1,[\mathrm{id}_{S^{n+1}}]]$ です。$N(k)$ をさらに大きく選んでも、[直極限の末尾と安定化](#thm-htop9-colimit-tail) により自然に同型な群を得ます。
 <!-- definition-example-end -->
 
 <a id="thm-htop9-stable-sphere-range"></a>
@@ -236,7 +236,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（逐次スペクトル）**
-> 各整数 $n\ge0$ に基点付きCW複体 $X_n$ を与え、基点付き連続写像
+> 各整数 $n\ge0$ に基点を0胞体に取ったCW複体 $X_n$ を与え、基点付き連続写像
 
 $$
 \sigma_n:\Sigma X_n\longrightarrow X_{n+1}
@@ -255,12 +255,12 @@ $$
 =\partial I^{n+1}
 $$
 
-に対応します。従って懸垂の商は $S^{n+1}$ と同一視できます。従って構造写像は連続で基点を保ち、各段に必要なデータが揃います。この列を球面スペクトルといいます。
+に対応します。従って懸垂の商は $S^{n+1}$ と同一視できます。この同一視は同相であり、構造写像は連続で基点を保ち、各段に必要なデータが揃います。この列を球面スペクトルといいます。
 <!-- definition-example-end -->
 
 例えば基点付きCW複体 $Y$ から $X_n=\Sigma^n Y$ とします。ここで $\Sigma^0Y=Y$、$\Sigma^{n+1}Y=\Sigma(\Sigma^nY)$ です。[被約懸垂](../HTOP7/index.md#def-htop7-suspension) のCW構造では、基点以外の胞体が区間の内部との積で次の次元の胞体になり、基点は0胞体です。したがって各段は基点付きCW複体で、構造写像を反復懸垂の同一視にすれば逐次スペクトルができます。これが $Y$ の懸垂スペクトルです。球面スペクトルは $Y=S^0$ の場合です。
 
-各段でホモトピー類の代表 $f:S^{n+k}\to X_n$ を取り、懸垂した後に構造写像を合成すれば次の段の代表
+整数 $k$ を固定し、$n\ge N(k)=\max(2,2-k)$ の各段でホモトピー類の代表 $f:S^{n+k}\to X_n$ を取り、懸垂した後に構造写像を合成すれば次の段の代表
 
 $$
 S^{n+k+1}\xrightarrow{\Sigma f}
@@ -273,7 +273,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（逐次スペクトルのホモトピー群）**
-> 逐次スペクトル $X=(X_n,\sigma_n)$ と整数 $k$ に対し、$N=\max(2,2-k)$ とする。$n\ge N$ の群 $G_n=\pi_{n+k}(X_n)$ を準同型
+> 逐次スペクトル $X=(X_n,\sigma_n)$ と整数 $k$ に対し、$N=\max(2,2-k)$ とする。$n\ge N$ の群 $G_n=\pi_{n+k}(X_n)$ を準同型 $u_n:G_n\to G_{n+1}$
 
 $$
 u_n([f])=[\sigma_n\circ\Sigma f]
@@ -434,7 +434,7 @@ $$
 
 各段の空間がCW複体で、いずれの構造写像も連続で基点を保つため両方とも[逐次スペクトル](#def-htop9-sequential-spectrum) です。任意の整数 $k$ で $d=\max(3,N(k))$ を取ります。段 $n\ge d$ では空間も構造写像も一致し、[逐次スペクトルのホモトピー群](#def-htop9-spectrum-homotopy) を定義する可換群の列も同一です。[直極限の末尾と安定化](#thm-htop9-colimit-tail) によってそれぞれの直極限はその末尾の直極限と同型なので、$\pi_k(X)\cong\pi_k(Y)$ です。
 
-$k=0$ で段2の元を $a=[\mathrm{id}_{S^2}]$ とします。$X$ では $u_2(a)=[\mathrm{id}_{S^3}]$ です。これは [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) の球面の例で得た $\pi_3(S^3)$ の生成元です。$S^3$ は2連結で、$h_3([\mathrm{id}_{S^3}])=H_3(\mathrm{id}_{S^3})(z)=z$（$z$ は $H_3(S^3)$ の生成元）となるためです。さらに[安定球面群の計算範囲](#thm-htop9-stable-sphere-range) の同型により安定な群 $\mathbb Z$ の生成元です。
+$k=0$ で段2の元を $a=[\mathrm{id}_{S^2}]$ とします。$X$ では $u_2(a)=[\mathrm{id}_{S^3}]$ です。これは [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) の球面の例で得た $\pi_3(S^3)$ の生成元です。$S^3$ は2連結で、$h_3([\mathrm{id}_{S^3}])=H_3(\mathrm{id}_{S^3})(z)=z$（$z$ は $H_3(S^3)$ の生成元）となるためです。さらに [安定球面群の計算範囲](#thm-htop9-stable-sphere-range) の同型により安定な群 $\mathbb Z$ の生成元です。
 
 $Y$ では $u_2(a)=0$ なので $[2,a]=[3,0]$ は零です。
 
