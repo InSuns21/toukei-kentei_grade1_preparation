@@ -31,7 +31,7 @@ chapters:
     title: "大域Poitou–Tate完全列・局所条件・直交補空間"
   - id: GCO7
     path: textbook/volumes/dream_thater/代数系/GCO/GCO7
-    status: planned
+    status: completed
     title: "Selmer構造の比較・有限性・Euler特性"
   - id: GCO8
     path: textbook/volumes/dream_thater/代数系/GCO/GCO8
