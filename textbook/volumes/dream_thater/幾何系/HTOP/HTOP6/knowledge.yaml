@@ -35,7 +35,7 @@ concepts:
     introduction: formal
     requires: [htop.connected-cw-model, htop.relative-cell-layer, htop.hurewicz-map-properties, htop.naturality, atop.relative-long-exact-naturality, atop.exact-sequence-central-comparison]
   - id: htop.hurewicz-theorem
-    name: Hurewicz定理
+    name: 絶対Hurewicz定理
     kind: theorem
     introduction: formal
     requires: [htop.relative-hurewicz, htop.connectivity, atop.reduced-singular-homology, htop.hurewicz-map]
