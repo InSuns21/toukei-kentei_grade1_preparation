@@ -1,0 +1,25 @@
+id: MORS13
+title: "Morse ホモロジーと胞体／特異ホモロジーの比較・Morse 不等式"
+volume: foundations
+status: supplementary
+prerequisites: [MORS12, ATOP22]
+official_scope: []
+learning_objectives:
+  - ハンドルの相対群を芯の円板対に還元できる
+  - 不安定多様体のコンパクト化と指数順の胞体分解を説明できる
+  - 符号付き下降軌道数と胞体境界の係数を比較できる
+  - 整数 Morse ホモロジーと特異ホモロジーの比較を導ける
+  - 階数恒等式から弱・強 Morse 不等式と Euler 標数の等式を導ける
+definitions: []
+theorems:
+  - { id: MORS13-THM-01, name: 不安定多様体の円板コンパクト化 }
+  - { id: MORS13-THM-02, name: 下降流による胞体分解 }
+  - { id: MORS13-THM-03, name: Morse ホモロジーと特異ホモロジーの比較 }
+  - { id: MORS13-THM-04, name: Morse 鎖群の階数恒等式 }
+  - { id: MORS13-THM-05, name: Morse 不等式 }
+canonical_examples: [ハンドルの芯, 円周, トーラス, 実射影平面]
+problem_patterns: [MORS13-A01, MORS13-A02, MORS13-A03, MORS13-A04, MORS13-B01, MORS13-B02, MORS13-B03, MORS13-B04, MORS13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
