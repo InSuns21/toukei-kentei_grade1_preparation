@@ -369,9 +369,9 @@ $K=\mathbb Q_3$、自明作用の $M=\mathbb Z/4\mathbb Z$ とする。$\phi([1]
 <!-- solution-start -->
 **詳細解答。** [有限Galois加群のCartier双対](#def-gco5-cartier-dual) の作用により $g^{-1}[j]=[j]$ だから
 
-$
+$$
 (g\phi)([j])=g(i^j)=(-i)^j.
-$
+$$
 
 従って $[2]$ で $-1$、$[3]$ で $i$。$[1]$ の像は $-i$ なので $\phi$ とは異なる。$(-i)^4=1$ であり、剰余類を変えても値は変わらない。
 <!-- solution-end -->
@@ -487,9 +487,9 @@ $K/\mathbb Q_p$ を有限拡大、$n=6$ とする。非分岐指標 $\chi$ と�
 <!-- solution-start -->
 **詳細解答。** [非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) から
 
-$
+$$
 \langle2\chi,j\kappa(\pi)\rangle=2j/6+\mathbb Z.
-$
+$$
 
 生成元 $2\chi$ で零ならその倍数全てで零であり、条件は $3\mid j$。$j$ は法6なので $j=0,3$。直交補は $\langle3\kappa(\pi)\rangle$ で位数2。
 
@@ -519,9 +519,9 @@ $$
 
 第2問。[非分岐指標とKummer類の局所ペアリング](#thm-gco5-unramified-pairing) を単元 $u$ に適用すると
 
-$
+$$
 \langle\chi,\kappa(u)\rangle=v_K(u)/n+\mathbb Z=0.
-$
+$$
 
 双加法性により $\langle\chi\rangle\subseteq U^\perp$。指標 $\chi$ は生成元値が1であり、自明作用なので余境界は零。よって位数 $n$ の元である。
 
@@ -533,9 +533,9 @@ $$
 
 第3問。[完全ペアリングの直交補の位数と二重直交補](#thm-gco5-annihilator-size) を用いて
 
-$
+$$
 L^\perp=(U^\perp)^\perp=U.
-$
+$$
 
 零部分群の直交補は $B$ 全体だから、双対条件は $B$ から $U$ に縮まり、その指数は $[B:U]=n$。第一群で増えた位数の因子 $|L|=n$ と一致する。この対応は単元群の具体的な構造を分類しなくても求められる。
 <!-- solution-end -->
