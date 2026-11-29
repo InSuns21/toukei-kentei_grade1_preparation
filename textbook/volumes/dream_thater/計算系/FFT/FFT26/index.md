@@ -12,11 +12,11 @@
 > **定義（補助座標を復元する操作列）**
 >
 > $T$ を体 $E$ 上の可逆な $a$ 次行列とし、$m\ge0$ とする。$a+m$ 座標上の操作列が、任意の $x\in E^a,z\in E^m$ に対して
->
+
 $$
 (x,z)\mapsto(Tx,z)
 $$
->
+
 > と作用するとき、補助座標を復元する操作列という。作用行列は直和 $T\oplus I_m$ である。
 <!-- formal-statement-end -->
 
@@ -42,14 +42,14 @@ $$
 > **命題（補助座標を復元する合成加算）**
 >
 > 体 $E$ 上で $A_1:E^a\to E^b$、$A_2:E^b\to E^c$ を線形写像とする。$x,z,y$ をそれぞれ長さ $a,b,c$ の互いに素な配列とする。次の四更新は
->
-$
+
+$$
 \begin{gathered}
 z\gets z+A_1x,\qquad y\gets y+A_2z,\\
 z\gets z-A_1x,\qquad y\gets y-A_2z.
 \end{gathered}
-$
->
+$$
+
 > の順に実行したとき、任意の初期値に対して $(x,z,y)\mapsto(x,z,y+A_2A_1x)$ となる。
 <!-- formal-statement-end -->
 
@@ -161,17 +161,17 @@ $J(1,2)^{\mathsf T}=(1,2,0,0)^{\mathsf T}$ に対し $LJx=(8,9,10,3)^{\mathsf T}
 > **補題（切断級数の共役分解）**
 >
 > 体 $E$、整数 $a\ge1$、$u\in E^\times$ に対し、$u^i\ne1$（$1\le i<a$）とする。$h\in E[X]/(X^a)$ は定数項1の元とする。このとき定数項1の元 $f$ で
->
+
 $$
 f(uX)=h(X)f(X)\pmod{X^a}
 $$
->
+
 > を満たすものが一意に存在する。$S$ を $f$ の乗算行列、$T$ を $h$ の乗算行列とすれば
->
+
 $$
 T=D_uSD_u^{-1}S^{-1}
 $$
->
+
 > が成立する。
 <!-- formal-statement-end -->
 
