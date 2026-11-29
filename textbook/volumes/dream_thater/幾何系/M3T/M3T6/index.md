@@ -128,7 +128,12 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（Dehn手術）**
-> 連結閉向き付き滑らかな3多様体 $M$ の埋め込み円周 $K$ に中実トーラス型の積近傍 $N(K)$ と境界座標を選ぶ。補空間 $X=M\setminus\operatorname{int}N(K)$ が連結であるとき、$X$ を指定した斜率で Dehn充填する操作を Dehn手術という。
+> 連結閉向き付き滑らかな3多様体 $M$ の埋め込み円周 $K$ に中実トーラス型の積近傍 $N(K)$ と境界座標を選ぶ。
+> 補空間を
+$
+X=M\setminus\operatorname{int}N(K)
+$
+> とする。$X$ が連結であるとき、指定した斜率でこれを Dehn充填する操作を Dehn手術という。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-m3t6-dehn-surgery -->
