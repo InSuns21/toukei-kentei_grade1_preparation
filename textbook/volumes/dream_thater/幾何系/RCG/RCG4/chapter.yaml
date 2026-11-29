@@ -1,0 +1,25 @@
+id: "RCG4"
+title: "Bishop–Gromov体積比較・スケールと下限"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG3, F0-00D2C]
+official_scope: []
+learning_objectives:
+  - 放射 Jacobi テンソルの行列式から測地極座標の体積要素を導ける
+  - 切断点集合の零測度性と切断時刻を含む体積積分を証明できる
+  - Laplace 比較と方向平均から Bishop–Gromov 体積比較定理と局所等号条件を導ける
+  - 大きい球の体積下界を小さい球と近傍の中心へ移せる
+  - 計量の定数倍による球体積と Ricci 下界と模型体積比の変換を計算できる
+definitions:
+  - { id: RCG4-DEF-01, name: 放射体積密度 }
+theorems:
+  - { id: RCG4-PROP-01, name: 測地極座標の体積積分公式 }
+  - { id: RCG4-THM-01, name: Bishop–Gromov 体積比較定理 }
+  - { id: RCG4-COR-01, name: 体積下界の小半径への伝播 }
+  - { id: RCG4-PROP-02, name: 計量の定数倍と球体積比 }
+canonical_examples: [Euclid 空間, 標準球面, 標準双曲空間, 平坦円柱]
+problem_patterns: [RCG4-A01, RCG4-A02, RCG4-A03, RCG4-A04, RCG4-B01, RCG4-B02, RCG4-B03, RCG4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 1 }
