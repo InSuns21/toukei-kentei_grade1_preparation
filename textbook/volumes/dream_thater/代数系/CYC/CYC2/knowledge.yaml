@@ -1,0 +1,44 @@
+chapter: CYC2
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC1
+  - AG3-12
+forward_references: []
+concepts:
+  - id: intersection-theory.codim-one-chow-divisor
+    name: 余次元1のChow群の因子表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（余次元1のChow群の因子表示）"]
+    requires: [intersection-theory.rational-equivalence, intersection-theory.divisor-finite]
+  - id: intersection-theory.cartier-cycle
+    name: Cartier因子の余次元1サイクル
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（Cartier因子の余次元1サイクル）"]
+    requires: [algebraic-geometry.cartier-divisor, intersection-theory.length-order, intersection-theory.divisor-finite]
+  - id: intersection-theory.local-ufd-order
+    name: 局所UFDでの因子と素元の指数
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所UFDでの因子と素元の指数）"]
+    requires: [intersection-theory.local-length, intersection-theory.length-order]
+  - id: intersection-theory.locally-factorial-cartier-weil
+    name: 局所階乗的整多様体のCartier因子とWeil因子
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（局所階乗的整多様体のCartier因子とWeil因子）"]
+    requires: [intersection-theory.local-ufd-order, intersection-theory.cartier-cycle]
+  - id: intersection-theory.chow-pic
+    name: 滑らかな整多様体の余次元1Chow群とPicard群
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（滑らかな整多様体の余次元1Chow群とPicard群）"]
+    requires: [intersection-theory.locally-factorial-cartier-weil, intersection-theory.codim-one-chow-divisor, algebraic-geometry.cartier-picard, algebraic-geometry.smooth-algebra]
+  - id: intersection-theory.cone-non-cartier
+    name: 二次円錐の非CartierなWeil因子
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（二次円錐の非CartierなWeil因子）"]
+    requires: [intersection-theory.cartier-cycle, intersection-theory.codim-one-chow-divisor, algebraic-geometry.cartier-picard]

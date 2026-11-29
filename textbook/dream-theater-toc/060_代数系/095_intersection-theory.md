@@ -2,4 +2,5 @@
 ### 交叉理論と代数的サイクル
 
 1. [CYC1 サイクル群・次元／余次元・有理同値・Chow群](textbook/volumes/dream_thater/代数系/CYC/CYC1/index.md)
+2. [CYC2 主因子とCH^1・Picの同一視・滑らかさの必要性](textbook/volumes/dream_thater/代数系/CYC/CYC2/index.md)
 

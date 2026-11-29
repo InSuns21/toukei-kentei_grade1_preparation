@@ -1,0 +1,38 @@
+id: "CYC2"
+title: "主因子とCH^1・Picの同一視・滑らかさの必要性"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC1
+  - AG3-12
+learning_objectives:
+  - 余次元1の有理同値を主因子による商として説明できる
+  - Cartier因子からWeil因子への写像を長さで構成できる
+  - 局所階乗性からCartier因子とWeil因子の同型を証明できる
+  - 線束と因子類を対応させ射影直線の具体例を計算できる
+  - 二次円錐で非Cartierな因子とChow類の障害を説明できる
+official_scope: []
+definitions: []
+theorems:
+  - { id: CYC2-PROP-01, name: 余次元1のChow群の因子表示 }
+  - { id: CYC2-PROP-02, name: Cartier因子の余次元1サイクル }
+  - { id: CYC2-LEM-01, name: 局所UFDでの因子と素元の指数 }
+  - { id: CYC2-THM-01, name: 局所階乗的整多様体のCartier因子とWeil因子 }
+  - { id: CYC2-THM-02, name: 滑らかな整多様体の余次元1Chow群とPicard群 }
+  - { id: CYC2-PROP-03, name: 二次円錐の非CartierなWeil因子 }
+canonical_examples:
+  - 射影直線の因子とO(d)
+  - 二次円錐の位数2の因子類
+problem_patterns:
+  - CYC2-A1
+  - CYC2-A2
+  - CYC2-A3
+  - CYC2-A4
+  - CYC2-B1
+  - CYC2-B2
+  - CYC2-B3
+  - CYC2-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 7, review: 4 }
