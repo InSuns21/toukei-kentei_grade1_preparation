@@ -62,7 +62,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（ラベル方向の双線形形式）**
 >
-> 素数 $\ell$、整数 $L\ge\ell,\ q\ge2$ に対して上記の語集合を取り、有限体 $\mathbb F_\ell$ 上の対称行列を
+> 素数 $\ell$、整数 $L\ge\ell,\ q\ge2$ に対して語集合 $\mathcal V=\{0,\ldots,q-1\}^L$ と Hamming 距離 $\Delta$ を取り、有限体 $\mathbb F_\ell$ 上の対称行列を
 
 $$
 \Gamma_{vw}=1-\Delta(v,w)^{\ell-1}
@@ -126,7 +126,7 @@ $\mathbb F_\ell^{\mathcal V}$ 上で $\langle x,y\rangle=x^\mathsf T\Gamma y$ �
 <!-- formal-statement-start -->
 > **定理（単位行列の直交矩形分解）**
 >
-> 素数 $\ell$、$L\ge\ell$、$q=2^b$、$b\ge1$ とし、$t=\lfloor L/\ell\rfloor$ とする。上記のラベル集合の単位行列は $\mathbb Z[1/\ell]$ 係数の矩形の和として表せる。
+> 素数 $\ell$、$L\ge\ell$、$q=2^b$、$b\ge1$ とし、$t=\lfloor L/\ell\rfloor$ とする。語集合 $\mathcal V=\{0,\ldots,q-1\}^L$ の単位行列は $\mathbb Z[1/\ell]$ 係数の矩形の和として表せる。
 > 有料矩形の個数は高々
 
 $$
@@ -383,15 +383,15 @@ $q=4$ の文字を2ビットで表す。入力文字 $01$ に対して異なる�
 - Level: A
 - ID: FFT21-A04
 
-$\ell=3,m=10,D=5,R=8,q=4,L=3$ とする。有料矩形の上界とその処理の一行平均呼出し数の上界を求めよ。
+$\ell=3,m=10,R=8,q=4,L=3$ とする。方向空間の次元を $D$ と書いたまま、有料矩形の上界とその処理の一行平均呼出し数の上界を求めよ。
 
 <!-- solution-start -->
 ##### 詳細解答
 
-$t=\lfloor3/3\rfloor=1$。有料矩形は高々 $1+3\cdot4=13$。各 $j,a$ の矩形ごとに $2DR=80$ 回で、$m(\ell-1)=20$ 個の組がある。全行数は $Rq^L=8\cdot64=512$ なので
+$t=\lfloor3/3\rfloor=1$。有料矩形は高々 $1+3\cdot4=13$。各 $j,a$ の矩形ごとに $2DR=16D$ 回で、$m(\ell-1)=20$ 個の組がある。全行数は $Rq^L=8\cdot64=512$ なので
 
 $$
-\frac{80\cdot20\cdot13}{512}=\frac{325}{8}
+\frac{16D\cdot20\cdot13}{512}=\frac{65D}{8}
 $$
 
 以下である。無料端点や修復用の変換はこの値に含めていない。
