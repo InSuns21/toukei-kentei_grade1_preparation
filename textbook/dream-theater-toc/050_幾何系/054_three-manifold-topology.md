@@ -6,3 +6,4 @@
 3. [M3T3 連結和・分離2球面・prime／irreducibleの違い](textbook/volumes/dream_thater/幾何系/M3T/M3T3/index.md)
 4. [M3T4 sphere theorem・loop theoremの正確な適用（外部定理）](textbook/volumes/dream_thater/幾何系/M3T/M3T4/index.md)
 5. [M3T5 prime分解・有限性・一意性の証明の骨格](textbook/volumes/dream_thater/幾何系/M3T/M3T5/index.md)
+6. [M3T6 Dehn surgery・solid torus・lens spaceの計算](textbook/volumes/dream_thater/幾何系/M3T/M3T6/index.md)
