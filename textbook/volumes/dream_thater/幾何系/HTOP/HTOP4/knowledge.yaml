@@ -1,0 +1,56 @@
+chapter: HTOP4
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP22, HTOP1]
+forward_references: []
+concepts:
+  - id: htop.cw-complex
+    name: CW複体
+    kind: definition
+    introduction: formal
+    requires: [atop.finite-cw-complex]
+  - id: htop.relative-cw-pair
+    name: 相対CW対
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex, atop.space-pair]
+  - id: htop.cw-subcomplex
+    name: CW部分複体
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex]
+  - id: htop.cw-compact-subset
+    name: CW複体のコンパクト部分集合
+    kind: lemma
+    introduction: formal
+    requires: [htop.cw-subcomplex]
+  - id: htop.cw-homotopy-extension
+    name: 相対CW対のホモトピー拡張性
+    kind: theorem
+    introduction: formal
+    requires: [htop.relative-cw-pair, atop.path-homotopy]
+  - id: htop.disk-cell-pushing
+    name: 円板写像の骨格への変形
+    kind: lemma
+    introduction: formal
+    requires: [htop.cw-compact-subset, htop.cw-homotopy-extension]
+  - id: htop.cellular-map
+    name: 胞体写像
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex]
+  - id: htop.cellular-approximation
+    name: 胞体近似定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.cellular-map, htop.disk-cell-pushing, htop.cw-homotopy-extension]
+  - id: htop.relative-cell-vanishing
+    name: 相対胞体の次元と相対群の消滅
+    kind: theorem
+    introduction: formal
+    requires: [htop.disk-cell-pushing, htop.relative, htop.cw-subcomplex]
+  - id: htop.cw-approximation
+    name: CW近似定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.cw-compact-subset, htop.cellular-approximation, htop.group, htop.action]
