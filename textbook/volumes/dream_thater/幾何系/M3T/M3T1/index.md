@@ -46,7 +46,25 @@ $$
 
 ここで空間に埋め込んだときの周囲との境目と、多様体自身の境界を混同しないようにしましょう。例えば $S^3$ は $\mathbb R^4$ の部分集合として内部が空ですが、多様体としての境界は空です。
 
-[境界座標変換は境界を保つ](../../GEO/GEO8/index.md#lem-geo8-boundary-chart-invariance) ことは滑らかな座標について既習です。位相だけでも境界を識別できます。点 $p$ を除いた対の相対ホモロジーである [局所ホモロジー群](../../ATOP/ATOP25/index.md#def-atop25-local-homology) を整数係数で用いると、[Euclid 空間の局所ホモロジー](../../ATOP/ATOP25/index.md#thm-atop25-euclidean) と [半空間の局所ホモロジー](../../ATOP/ATOP25/index.md#thm-atop25-halfspace) から、3次元の内点では $L_3(M,p)\cong\mathbb Z$、境界点では $L_3(M,p)=0$ です。ここで $L_k(M,p)=H_k(M,M\setminus\{p\};\mathbb Z)$ は点 $p$ における $k$ 次局所ホモロジー群です。ATOP25 の半空間は最後の座標が非負ですが、$(s,u,w)\mapsto(u,w,-s)$ は逆を持つ線形写像で、平面 $s=0$ を境界平面へ送ります。[局所ホモロジーの近傍不変性](../../ATOP/ATOP25/index.md#thm-atop25-neighborhood) を座標近傍と模型の両方に適用しているので、これは空間全体の形に依存しません。[局所群の同相不変性](../../ATOP/ATOP25/index.md#atop25-homeomorphism-invariance) により同相写像は局所群の同型を誘導するため、境界点を内点へ送ることはできません。
+[境界座標変換は境界を保つ](../../GEO/GEO8/index.md#lem-geo8-boundary-chart-invariance) ことは滑らかな座標について既習です。位相だけでも境界を識別できます。点 $p$ を除いた対の相対ホモロジーである [局所ホモロジー群](../../ATOP/ATOP25/index.md#def-atop25-local-homology) を整数係数で用います。点 $p$ における $k$ 次局所ホモロジー群は
+
+$$
+L_k(M,p)=H_k(M,M\setminus\{p\};\mathbb Z)
+$$
+
+です。ATOP25 の半空間は最後の座標が非負ですが、$(s,u,w)\mapsto(u,w,-s)$ は逆 $(a,b,c)\mapsto(-c,a,b)$ を持つ線形写像で、平面 $s=0$ を境界平面へ送ります。
+
+[局所ホモロジーの近傍不変性](../../ATOP/ATOP25/index.md#thm-atop25-neighborhood) を座標近傍と模型の両方に適用すると、$L_3(M,p)$ は座標模型における局所群と同型です。[Euclid 空間の局所ホモロジー](../../ATOP/ATOP25/index.md#thm-atop25-euclidean) と [半空間の局所ホモロジー](../../ATOP/ATOP25/index.md#thm-atop25-halfspace) から
+
+$$
+L_3(M,p)\cong
+\begin{cases}
+\mathbb Z & \text{内点},\\
+0 & \text{境界点}
+\end{cases}
+$$
+
+となります。これは空間全体の形に依存しません。[局所群の同相不変性](../../ATOP/ATOP25/index.md#atop25-homeomorphism-invariance) により同相写像は局所群の同型を誘導するため、境界点を内点へ送ることはできません。
 
 ## 2. 四面体の集合から3次元空間を作る
 
@@ -249,7 +267,7 @@ $$
 \sum_{w}x_we_w\longmapsto\sum_{w}x_we_{\pi(w)}
 $$
 
-です。座標の非負性と総和1を保ち、支持集合を対応する面へ移します。逆は $\pi^{-1}$ による同じ操作なので連続であり、各単体をアフィン全単射で写します。[区分線形同相写像](#def-m3t1-pl-homeomorphism) の条件を満たします。全頂点について成立するため条件を満たします。
+です。座標の非負性と総和1を保ち、支持集合を対応する面へ移します。逆は $\pi^{-1}$ による同じ操作なので連続であり、各単体をアフィン全単射で写します。[区分線形同相写像](#def-m3t1-pl-homeomorphism) の条件が全頂点について成立します。
 <!-- definition-example-end -->
 
 [標準単体の境界の球面表示](#prop-m3t1-simplex-boundary-sphere) と [3次元の頂点リンクによる十分条件](#thm-m3t1-link-test) から、閉組合せ3多様体の実現は閉3多様体です。この組合せ表示が与える区分線形な構造を PL 構造として扱います。一般の境界付きの場合には頂点リンクに PL 円板も許す必要がありますが、本講の外部定理は閉の場合に限定します。
