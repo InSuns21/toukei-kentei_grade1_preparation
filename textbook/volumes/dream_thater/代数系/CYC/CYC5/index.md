@@ -8,9 +8,19 @@
 
 ## 1. 線束による次元を下げる演算
 
-[Cartier因子](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor) は局所的な非零因子の比で表され、重なり上で方程式の比が単元になります。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) $L=\mathcal O_X(D)$ は局所方程式 $h$ に対して $1/h$ を基底とする線束です。$D$ が有効なら $h$ 自身が非零因子で、切断 $1=h(1/h)$ の零点が $D$ です。
+[Cartier因子](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor) は局所的な非零因子の比で表され、重なり上で方程式の比が単元になります。
 
-線束 $L$ は各点の近くで階数1の自由加群となる層です。整閉部分スキーム $V$ に制限した線束の生成点で非零ベクトルを選ぶと、$k(V)$ 上の一次元ベクトル空間の非零元、すなわち非零有理切断 $s$ が得られます。$V$ の余次元1部分 $P$ の生成点 $\eta_P$ で基底 $e_P$ を選び、$s=a_Pe_P$ と書きます。$a_P$ は $k(V)^*$ の元です。
+[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) $L=\mathcal O_X(D)$ は局所方程式 $h$ に対して $1/h$ を基底とする線束です。
+
+$D$ が有効なら $h$ 自身が非零因子で、切断 $1=h(1/h)$ の零点が $D$ です。
+
+線束 $L$ は各点の近くで階数1の自由加群となる層です。
+
+整閉部分スキーム $V$ に制限した線束の生成点で非零ベクトルを選ぶと、$k(V)$ 上の一次元ベクトル空間の非零元、すなわち非零有理切断 $s$ が得られます。
+
+$V$ の余次元1部分 $P$ の生成点 $\eta_P$ で基底 $e_P$ を選び、$s=a_Pe_P$ と書きます。
+
+$a_P$ は $k(V)^*$ の元です。
 
 [長さによる位数](../CYC1/index.md#def-cyc1-length-order) を $B_P=\mathcal O_{V,\eta_P}$ に適用します。$a_P=b/c$ と書くと
 
@@ -43,7 +53,17 @@ $$
 [有理同値とChow群](../CYC1/index.md#def-cyc1-rational-equivalence) では右辺の包含による像が零です。従って出力の類は選択によらず、定義はサイクル群からの準同型になります。入力をChow類に替えられることは第3節で証明します。これは前講までの $D_L$ と同じ構成です。
 
 <!-- definition-example-start: def-cyc5-line-intersection -->
-**定義の確認**。$X=V=\mathbb P^1_k$、$L=\mathcal O(1)$ とします。同次座標 $[S:T]$ の切断 $T$ は $S\ne0$ で基底 $S$ に対して係数 $t=T/S$、$T\ne0$ で基底 $T$ に対して係数1です。原点の局所環 $k[t]_{(t)}$ では商 $k[t]_{(t)}/(t)=k$ の長さが1、他の点では係数が単元です。従って $D_L([\mathbb P^1])=\overline{[0]}$ です。切断 $S$ を選ぶと無限遠の係数 $S/T$ が一次零点を持つので $\overline{[\infty]}$ になります。差は $\operatorname{div}(t)=[0]-[\infty]$ により零です。
+**定義の確認**。$X=V=\mathbb P^1_k$、$L=\mathcal O(1)$ とします。
+
+同次座標 $[S:T]$ の切断 $T$ は $S\ne0$ で基底 $S$ に対して係数 $t=T/S$、$T\ne0$ で基底 $T$ に対して係数1です。
+
+原点の局所環 $k[t]_{(t)}$ では商 $k[t]_{(t)}/(t)=k$ の長さが1、他の点では係数が単元です。
+
+従って $D_L([\mathbb P^1])=\overline{[0]}$ です。
+
+切断 $S$ を選ぶと無限遠の係数 $S/T$ が一次零点を持つので $\overline{[\infty]}$ になります。
+
+差は $\operatorname{div}(t)=[0]-[\infty]$ により零です。
 <!-- definition-example-end -->
 
 ## 2. 方程式を制限する場合と、制限できない場合
@@ -67,7 +87,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-標準切断 $1$ を $V$ に制限します。$V$ の生成点は $D$ の外にあるので、その制限は非零有理切断です。局所基底 $1/h$ を $V$ へ制限すると、係数は $h$ の像です。$V$ は整なのでこの像は非零因子です。$B=\mathcal O_{V,\eta_P}$ では [長さによる位数](../CYC1/index.md#def-cyc1-length-order) により
+標準切断 $1$ を $V$ に制限します。$V$ の生成点は $D$ の外にあるので、その制限は非零有理切断です。
+
+局所基底 $1/h$ を $V$ へ制限すると、係数は $h$ の像です。$V$ は整なのでこの像は非零因子です。
+
+$B=\mathcal O_{V,\eta_P}$ では [長さによる位数](../CYC1/index.md#def-cyc1-length-order) により
 
 $$
 \operatorname{ord}_B(h)=\ell_B(B/hB)-\ell_B(B/B)
@@ -83,7 +107,11 @@ $$
 0\subset (x^{m-1})\subset\cdots\subset (x)\subset k[x]/(x^m)
 $$
 
-の各商は $k$ です。従って局所長は $m$ です。これは [孤立交点の局所交叉重複度](../../AG/AG3-13/index.md#def-ag3-13-local-intersection) の商環 $k[x,y]_{(x,y)}/(y,y-x^m)$ と同じです。横断する $m=1$ と接する $m=2$ の違いが係数として残ります。アフィン平面の $CH_0$ 自体は零なので、局所係数と最終的な類を区別しましょう。
+の各商は $k$ です。従って局所長は $m$ です。これは [孤立交点の局所交叉重複度](../../AG/AG3-13/index.md#def-ag3-13-local-intersection) の商環 $k[x,y]_{(x,y)}/(y,y-x^m)$ と同じです。
+
+横断する $m=1$ と接する $m=2$ の違いが係数として残ります。
+
+[アフィン空間のChow群](../CYC4/index.md#cor-cyc4-affine-chow) によりアフィン平面の $CH_0$ 自体は零なので、局所係数と最終的な類を区別しましょう。
 
 一方、$X=\mathbb P^2$、$D=V=H$ を直線とします。標準切断は $H$ 上で零ですが、$L|_H=\mathcal O_H(1)$ には別の非零切断があります。$H\simeq\mathbb P^1$ 上で第1節の計算を適用すれば
 
@@ -102,7 +130,9 @@ $$
 
 ### 局所代数から借りる結果
 
-一次元Noether局所整域 $B$ の分数体を $K$、剰余体を $\kappa$ とします。[Stacks Project, §42.5, Lemma 42.5.2](https://stacks.math.columbia.edu/tag/0EAH) の tame symbol（剰余体に値を取る乗法的な記号）を $\partial_B(a,b)\in\kappa^*$ と書きます。各変数について乗法的で、単元 $u$ に対して
+一次元Noether局所整域 $B$ の分数体を $K$、剰余体を $\kappa$ とします。
+
+[Stacks Project, §42.5, Lemma 42.5.2](https://stacks.math.columbia.edu/tag/0EAH) の tame symbol（剰余体に値を取る乗法的な記号）を $\partial_B(a,b)\in\kappa^*$ と書きます。各変数について乗法的で、単元 $u$ に対して
 
 $$
 \partial_B(u,b)=\bar u^{\operatorname{ord}_B(b)},
@@ -170,7 +200,20 @@ $$
 F=\sum_i\operatorname{div}_{P_i}(\partial_{B_i}(a_i,b_i))
 $$
 
-と等しいことを示します。余次元2部分 $Q$ を固定し、$A=\mathcal O_{W,\eta_Q}$ を取ります。有限型整スキームの次元公式により $A$ の次元は2です。$A$ 上の $L,M$ の基底 $e,h$ で $s=ae,t=bh$ と書きます。$Q\subset P_i$ なら $P_i$ は $A$ の高さ1素イデアル $\mathfrak p_i$ に対応し $B_i=A_{\mathfrak p_i}$ です。この局所環の単元 $u_i,v_i$ により
+と等しいことを示します。余次元2部分 $Q$ を固定し、$A=\mathcal O_{W,\eta_Q}$ を取ります。$W$ のアフィン開を $\operatorname{Spec}R$ とし、$Q$ に対応する素イデアルを $\mathfrak q$ とします。体上有限型整域では [Stacks Project, Lemma 10.116.3](https://stacks.math.columbia.edu/tag/00P1) により
+
+$$
+\dim R_{\mathfrak q}
+=\dim R-\dim(R/\mathfrak q)=n-(n-2)=2.
+$$
+
+従って $A$ は二次元です。
+
+$A$ 上の $L,M$ の基底 $e,h$ で $s=ae,t=bh$ と書きます。
+
+$Q\subset P_i$ なら $P_i$ は $A$ の高さ1素イデアル $\mathfrak p_i$ に対応し $B_i=A_{\mathfrak p_i}$ です。
+
+この局所環の単元 $u_i,v_i$ により
 
 $$
 e_i=u_i e,\quad h_i=v_i h,\qquad
@@ -200,7 +243,11 @@ F_Q=E_Q+
 \operatorname{ord}_{A/\mathfrak p_i}(\partial_{B_i}(a,b)).
 $$
 
-列挙していない高さ1素点では $a,b$ は単元なので補った項は零です。引用した二次元局所環の相互律で最後の和が零になります。従って任意の $Q$ で $F_Q=E_Q$、つまり $E=F$ です。$F$ は [有理同値](../CYC1/index.md#def-cyc1-rational-equivalence) の生成関係の和なのでそのChow類は零です。これが主張する交叉の対称性です。
+列挙していない高さ1素点では $a,b$ は単元なので補った項は零です。引用した二次元局所環の相互律で最後の和が零になります。
+
+従って任意の $Q$ で $F_Q=E_Q$、つまり $E=F$ です。
+
+$F$ は [有理同値とChow群](../CYC1/index.md#def-cyc1-rational-equivalence) の生成関係の和なのでそのChow類は零です。これが主張する交叉の対称性です。
 <!-- proof-end -->
 
 この証明は片方の線束が自明でも成立します。ここが入力の有理同値を処理する鍵です。
@@ -221,7 +268,7 @@ $$
 
 $d=0$ なら行き先は零群です。$d\ge1$ とし、関係部分群の生成元 $i_*\operatorname{div}_W(f)$ を取ります。$i:W\hookrightarrow X$ は $d+1$ 次元の整閉部分スキーム、$f\in k(W)^*$ です。
 
-[線束の因子版射影公式](../CYC3/index.md#thm-cyc3-projection) を包含 $i$ と $L$ に適用すると
+[線束による因子版射影公式](../CYC3/index.md#thm-cyc3-projection) を包含 $i$ と $L$ に適用すると
 
 $$
 D_L(i_*\operatorname{div}_W(f))
@@ -262,16 +309,16 @@ $$
 
 生成元 $[V]$ で確認します。$L|_V,M|_V$ の非零有理切断を取り、局所係数を $a,b$ とするとテンソル積の係数 $ab$ の位数は $\operatorname{ord}(a)+\operatorname{ord}(b)$ です。各余次元1成分でこれを適用し、類を取れば第一式を得ます。
 
-$d\ge2$ のとき、包含 $i:V\hookrightarrow X$ に [因子版射影公式](../CYC3/index.md#thm-cyc3-projection) を適用すると
+$d\ge2$ のとき、包含 $i:V\hookrightarrow X$ は固有です。[線束による因子版射影公式](../CYC3/index.md#thm-cyc3-projection) をこの射に適用すると
 
 $$
 D_LD_M(\overline{[V]})
 =i_*D_{L|_V}(\operatorname{div}_{M|_V}(t)).
 $$
 
-[因子交叉の対称性](#thm-cyc5-two-divisors) で $L,M$ を交換でき、再び射影公式により $D_MD_L(\overline{[V]})$ を得ます。$d<2$ では両辺零です。
+[因子交叉の対称性](#thm-cyc5-two-divisors) で $L,M$ を交換でき、再び [線束による因子版射影公式](../CYC3/index.md#thm-cyc3-projection) を適用して $D_MD_L(\overline{[V]})$ を得ます。$d<2$ では両辺零です。
 
-第三式は [サイクル入力に対する因子版射影公式](../CYC3/index.md#thm-cyc3-projection) を使います。[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational) および [交叉のChow群への降下](#thm-cyc5-rational) により両辺とも入力のChow類だけで決まります。任意の類のサイクル代表に既習公式を適用すればよいことが分かります。
+第三式については、まずサイクル代表を考えます。[線束による因子版射影公式](../CYC3/index.md#thm-cyc3-projection) がその代表に適用できます。[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational) および [交叉のChow群への降下](#thm-cyc5-rational) により両辺とも入力のChow類だけで決まります。任意の類のサイクル代表に既習公式を適用すればよいことが分かります。
 <!-- proof-end -->
 
 $L\otimes L^{-1}\simeq\mathcal O_X$ から $D_{L^{-1}}=-D_L$ です。以降 $D_L$ を線束の第一Chern類の作用 $c_1(L)\cap-$ とも書きます。これは次数を1下げる演算であり、任意のサイクル同士の交叉積はまだ構成していません。
@@ -290,7 +337,11 @@ $L\otimes L^{-1}\simeq\mathcal O_X$ から $D_{L^{-1}}=-D_L$ です。以降 $D_
 <!-- solution-start -->
 ### 詳細解答
 
-$V$ の局所環は $k[x]_{(x)}$、制限方程式は $-x^4$ です。[局所長表示](#prop-cyc5-local-length) の商は $k[x]/(x^4)$ と同型です。$1,x,x^2,x^3$ が基底で、冪イデアルによる濾過の四商が各 $k$ なので長さ4です。原点の係数は4です。
+$V$ の局所環は $k[x]_{(x)}$、制限方程式は $-x^4$ です。
+
+[局所長表示](#prop-cyc5-local-length) の商は $k[x]/(x^4)$ と同型です。
+
+$1,x,x^2,x^3$ が基底で、冪イデアルによる濾過の四商が各 $k$ なので長さ4です。原点の係数は4です。
 <!-- solution-end -->
 
 ### A2. 零と極
@@ -303,7 +354,11 @@ $\mathbb P^1$ 上の $\mathcal O(-3)$ について $D_L([\mathbb P^1])$ を求�
 <!-- solution-start -->
 ### 詳細解答
 
-有理切断 $1/T^3$ を選びます。$S\ne0$ では基底 $1/S^3$ に対する係数は $t^{-3}$、$T\ne0$ では1です。原点で分子の長さ0、分母 $t^3$ の商の長さ3、他の点では位数零です。[線束との交叉演算](#def-cyc5-line-intersection) から $-3\overline{[0]}$ です。
+有理切断 $1/T^3$ を選びます。$S\ne0$ では基底 $1/S^3$ に対する係数は $t^{-3}$、$T\ne0$ では1です。
+
+原点で分子の長さ0、分母 $t^3$ の商の長さ3、他の点では位数零です。
+
+[線束との交叉演算](#def-cyc5-line-intersection) から $-3\overline{[0]}$ です。
 <!-- solution-end -->
 
 ### A3. 自己交叉と重複
@@ -316,7 +371,13 @@ $\mathbb P^2$ の直線 $H$ に対し、$D_{\mathcal O(2H)}([H])$ を求めよ�
 <!-- solution-start -->
 ### 詳細解答
 
-$H\simeq\mathbb P^1$ 上の制限線束は $\mathcal O_H(2)$ です。標準切断をそのまま制限すると零なので、$H$ の座標 $[S:T]$ で $T^2$ を選びます。有限チャートでは係数 $t^2$、無限遠では1です。原点の商 $k[t]_{(t)}/(t^2)$ の長さ2より、[線束との交叉演算](#def-cyc5-line-intersection) は $2\overline{[0]}$ です。
+$H\simeq\mathbb P^1$ 上の制限線束は $\mathcal O_H(2)$ です。
+
+標準切断をそのまま制限すると零なので、$H$ の座標 $[S:T]$ で $T^2$ を選びます。
+
+有限チャートでは係数 $t^2$、無限遠では1です。
+
+原点の商 $k[t]_{(t)}/(t^2)$ の長さ2より、[線束との交叉演算](#def-cyc5-line-intersection) は $2\overline{[0]}$ です。
 <!-- solution-end -->
 
 ### A4. 局所相互律の符号
@@ -342,9 +403,13 @@ $X=\mathbb A^2$、$V=V(y)$、$D=V(x(x-1)^2)$ とする。局所長のサイク�
 <!-- solution-start -->
 ### 詳細解答
 
-$V$ の座標は $x$ です。原点で $(x-1)^2$ は単元なので商は $k[x]_{(x)}/(x)$、長さ1です。$x=1$ では $x$ が単元で商は $k[x]_{(x-1)}/((x-1)^2)$、長さ2です。[局所長表示](#prop-cyc5-local-length) のサイクルは $[0]+2[1]$（点は $V$ 上）です。
+$V$ の座標は $x$ です。原点で $(x-1)^2$ は単元なので商は $k[x]_{(x)}/(x)$、長さ1です。
 
-関数 $g=x(x-1)^2$ の因子がこのサイクルそのものなので、[有理同値](../CYC1/index.md#def-cyc1-rational-equivalence) により $X$ に送った類は零です。また $D$ は主因子なので付随線束は自明、[Chow群への降下](#thm-cyc5-rational) の零作用とも一致します。
+$x=1$ では $x$ が単元で商は $k[x]_{(x-1)}/((x-1)^2)$、長さ2です。
+
+[局所長表示](#prop-cyc5-local-length) のサイクルは $[0]+2[1]$（点は $V$ 上）です。
+
+関数 $g=x(x-1)^2$ の因子がこのサイクルそのものなので、[有理同値とChow群](../CYC1/index.md#def-cyc1-rational-equivalence) により $X$ に送った類は零です。また $D$ は主因子なので付随線束は自明、[Chow群への降下](#thm-cyc5-rational) の零作用とも一致します。
 <!-- solution-end -->
 
 ### B2. 二つの因子の順序
@@ -374,7 +439,13 @@ $X=\mathbb P^2$、異なる直線 $H,H'$ とし、$L=\mathcal O(H)$ とする。
 
 $H,H'$ の方程式を $h,h'$ とすると比 $h/h'$ は有理関数で、位数は $H$ で1、$H'$ で $-1$、他で零です。従って差は有理同値で零です。
 
-交点を $p$ とすると、$H'$ 上の $h$ は非零切断で $p$ で一次零点を持つため [局所長表示](#prop-cyc5-local-length) から $\overline{[p]}$ です。$H$ 上では $h'$ を $\mathcal O_H(1)$ の切断として選べば、同じ点 $p$ で一次零点を持ち、他に零点はありません。従って [線束との交叉演算](#def-cyc5-line-intersection) でこちらも $\overline{[p]}$ です。差は零で [Chow群への降下](#thm-cyc5-rational) を具体的に確認できました。
+交点を $p$ とすると、$H'$ 上の $h$ は非零切断で $p$ で一次零点を持つため [局所長表示](#prop-cyc5-local-length) から $\overline{[p]}$ です。
+
+$H$ 上では $h'$ を $\mathcal O_H(1)$ の切断として選べば、同じ点 $p$ で一次零点を持ち、他に零点はありません。
+
+従って [線束との交叉演算](#def-cyc5-line-intersection) でこちらも $\overline{[p]}$ です。
+
+差は零で [Chow群への降下](#thm-cyc5-rational) を具体的に確認できました。
 <!-- solution-end -->
 
 ### C1. 射影公式と含有成分
@@ -387,7 +458,13 @@ $X=\mathbb P^1_u\times\mathbb P^1_v$、$Y=\mathbb P^1_t$、$f(u,v)=u^3$ とす�
 <!-- solution-start -->
 ### 詳細解答
 
-第一射影は射影射、三乗写像は有限射なので合成 $f$ は固有です。$H$ は $Y$ を支配し $[k(u):k(u^3)]=3$ です（$1,u,u^2$ が基底）。$F$ は点へ縮約されます。[固有pushforward](../CYC3/index.md#def-cyc3-push) で $f_*\alpha=6[Y]$ です。
+第一射影は射影射、三乗写像は有限射なので合成 $f$ は固有です。
+
+$H$ は $Y$ を支配し $[k(u):k(u^3)]=3$ です（$1,u,u^2$ が基底）。
+
+$F$ は点へ縮約されます。
+
+[固有pushforward](../CYC3/index.md#def-cyc3-push) で $f_*\alpha=6[Y]$ です。
 
 $Y$ の $N$ に切断 $T^2$ を選ぶと、係数 $t^2$ の原点での長さが2、無限遠では係数1なので $D_N(f_*\alpha)=12\overline{[0]}$ です。
 
