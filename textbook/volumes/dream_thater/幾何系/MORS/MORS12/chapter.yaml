@@ -18,6 +18,8 @@ definitions:
   - { id: MORS12-DEF-05, name: Morse 鎖群と Morse 境界作用素 }
   - { id: MORS12-DEF-06, name: Morse 複体と Morse ホモロジー群 }
 theorems:
+  - { id: MORS12-THM-04, name: Morse 負勾配流の安定多様体定理 }
+  - { id: MORS12-THM-05, name: Morse–Smale の正則化定理 }
   - { id: MORS12-THM-01, name: 下降軌道空間の次元 }
   - { id: MORS12-THM-02, name: 低次元下降軌道空間のコンパクト化 }
   - { id: MORS12-THM-03, name: Morse 境界の二乗零 }

@@ -16,11 +16,21 @@ concepts:
     introduction: formal
     introduction_aliases: ["定義（安定多様体と不安定多様体）"]
     requires: [mors.morse-function, geometry.riemannian-gradient, geometry.maximal-flow]
+  - id: mors.gradient-stable-manifold-theorem
+    name: Morse 負勾配流の安定多様体定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.stable-manifold, mors.unstable-manifold, mors.nondegenerate-critical-point]
   - id: mors.morse-smale-condition
     name: Morse–Smale 条件
     kind: definition
     introduction: formal
     requires: [mors.stable-manifold, mors.unstable-manifold, mors.transverse-intersection]
+  - id: mors.morse-smale-regularization
+    name: Morse–Smale の正則化定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.morse-smale-condition, mors.parametric-transversality]
   - id: mors.unparametrized-trajectory-space
     name: 非パラメータ化下降軌道空間
     kind: definition
@@ -30,7 +40,7 @@ concepts:
     name: 下降軌道空間の次元
     kind: theorem
     introduction: formal
-    requires: [mors.unparametrized-trajectory-space, mors.transverse-intersection-dimension, geometry.regular-value-theorem]
+    requires: [mors.unparametrized-trajectory-space, mors.gradient-stable-manifold-theorem, mors.transverse-intersection-dimension, geometry.regular-value-theorem]
   - id: mors.trajectory-sign
     name: 下降軌道の符号
     kind: definition
