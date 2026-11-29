@@ -2,7 +2,7 @@ id: MORS2
 title: "横断性・相対横断性と交叉次元の公式"
 volume: foundations
 status: supplementary
-prerequisites: [MORS1, GEO3, GEO8]
+prerequisites: [MORS1, GEO3, GEO8, GEO9]
 official_scope: []
 learning_objectives:
   - 接空間の和と局所方程式の微分の全射性から横断性を判定できる
