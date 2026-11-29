@@ -1,0 +1,25 @@
+id: FFT23
+title: "Walsh変換のビット配置と正規化回路の安定性"
+volume: foundations
+status: supplementary
+prerequisites: [FFT22]
+official_scope: []
+learning_objectives:
+  - スロット内の選択ビットに作用する住所変換と零補充の費用を説明できる
+  - 偶数幅の正規化四点変換を計算しノルム保存を確認できる
+  - 軸呼出しの正規化係数を相殺して固定有限係数の回路を構成できる
+  - 直和と積の作用素誤差を区別し誤差再帰を閉じられる
+  - 奇数幅の係数体と一般DFTへの適用限界を説明できる
+definitions:
+  - { id: FFT23-DEF-01, name: Euclid作用素ノルムによる回路誤差 }
+theorems:
+  - { id: FFT23-THM-01, name: 選択ビット上の一括Walsh変換 }
+  - { id: FFT23-THM-02, name: 偶数幅の正規化Walsh回路 }
+  - { id: FFT23-LEM-01, name: 固定段数の積と独立部分配列の誤差評価 }
+  - { id: FFT23-THM-03, name: 正規化Walsh回路の誤差上界 }
+canonical_examples: [選択ビットの加算, 正規化四点変換, 直和の作用素誤差]
+problem_patterns: [FFT23-A01, FFT23-A02, FFT23-A03, FFT23-A04, FFT23-B01, FFT23-B02, FFT23-B03, FFT23-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
