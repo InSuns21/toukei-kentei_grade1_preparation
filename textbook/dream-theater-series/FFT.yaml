@@ -126,7 +126,7 @@ chapters:
     title: "基礎体上のjet乗算・平行移動、係数表現・二変数から一変数へ、標数0でのshiftと階乗、Lemma 7.2。"
   - id: FFT31
     path: textbook/volumes/dream_thater/計算系/FFT/FFT31
-    status: planned
+    status: completed
     title: "正標数の分裂軸による乗算、標数0のprime cyclic algebraのbinomial座標（Lemma 7.3）・基底変換とCRT、具体的な$p=3$。"
   - id: FFT32
     path: textbook/volumes/dream_thater/計算系/FFT/FFT32
