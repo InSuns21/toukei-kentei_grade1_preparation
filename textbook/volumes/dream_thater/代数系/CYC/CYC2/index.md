@@ -140,7 +140,7 @@ $$
 
 まず任意の点 $x\in X$ を取り、$A=\mathcal O_{X,x}$ とします。$x$ を含む余次元1の整閉部分スキーム $V$ は $A$ の高さ1の素イデアル $\mathfrak p_V$ に対応します。これは $x$ のアフィン近傍で、$x$ の素イデアルに含まれる素イデアルを局所化する対応で、高さ1の鎖も保存します。その生成点での局所環は $A_{\mathfrak p_V}$ です。
 
-Weil因子 $D=\sum_V n_V[V]$ を取ります。[局所UFDの補題](#lem-cyc2-local-ufd)により、$x$ を含む台の成分ごとに $\mathfrak p_V=(\pi_V)$ と書き、
+Weil因子 $D=\sum_V n_V[V]$ を取ります。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)により、$x$ を含む台の成分ごとに $\mathfrak p_V=(\pi_V)$ と書き、
 $$
 f_x=\prod_{V\ni x}\pi_V^{n_V}\in K^\times
 $$
@@ -148,7 +148,7 @@ $$
 
 [因子の有限性](../CYC1/index.md#prop-cyc1-divisor-finite)により $\operatorname{div}_X(f_x)-D$ は有限台で、上の計算からその各成分は $x$ を含みません。それらの閉集合を全て除いた開近傍 $U_x$ では $\operatorname{div}(f_x)$ と $D$ の制限が一致します。
 
-重なり $U_x\cap U_y$ の任意の点 $z$ について、比 $f_x/f_y$ は $\mathcal O_{X,z}$ の全高さ1の点で位数零です。[局所UFDの補題](#lem-cyc2-local-ufd)よりこの比はその局所環の単元です。比と逆数が全点で正則なので重なり上の正則単元となり、Cartier因子の貼り合わせ条件を満たします。[Cartier因子の余次元1サイクル](#prop-cyc2-cartier-cycle)による像は $D$ です。これで全射性が示されました。
+重なり $U_x\cap U_y$ の任意の点 $z$ について、比 $f_x/f_y$ は $\mathcal O_{X,z}$ の全高さ1の点で位数零です。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)よりこの比はその局所環の単元です。比と逆数が全点で正則なので重なり上の正則単元となり、Cartier因子の貼り合わせ条件を満たします。[Cartier因子の余次元1サイクル](#prop-cyc2-cartier-cycle)による像は $D$ です。これで全射性が示されました。
 
 単射性では $c((U_i,f_i))=0$ とします。各 $z\in U_i$ について $\mathcal O_{X,z}$ の全高さ1で $f_i$ の位数は零です。同じ補題により $f_i$ はその局所環で単元となります。各 $U_i$ 上で正則単元なので局所方程式を $1$ に置き換えられ、因子は零です。主因子の対応は[先の命題](#prop-cyc2-cartier-cycle)で示した通りです。
 <!-- proof-end -->
@@ -199,7 +199,11 @@ $3[P_\infty]$ は $S\ne0$ 上で局所方程式 $1$、$T\ne0$ 上で $z^3$ で�
 
 $R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v)$ とします。$R$ を $k[s,t]$ の部分環 $k[s^2,st,t^2]$ と同一視します。実際、$u=s^2,v=st,w=t^2$ と代入すると関係式が成立します。$v^2=uw$ で整理した単項式 $u^a w^b$ と $u^a v w^b$ は互いに異なる単項式 $s^{2a}t^{2b}$ と $s^{2a+1}t^{2b+1}$ に写るため、他の関係式はなく単射です。従って $R$ は整域です。
 
-整域が正規であるとは、その分数体の中で元の環係数のモニック多項式を満たす元が全て元の環に属することです。この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。$q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じモニック方程式を $k[s,t]$ 上で満たします。多項式環はUFDなので正規です（既約な分母の素元があればモニック方程式の最高次項を分母で払ったときその素元が分子を割ってしまう矛盾が生じます）。従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
+整域が正規であるとは、その分数体の中の[整元](../../AG/AG1-06/index.md#def-ag1-06-integral-element)が全て元の環に属することです。つまり $q$ が元の環の係数 $a_i$ に対して
+$
+q^m+a_{m-1}q^{m-1}+\cdots+a_0=0,\qquad m\ge1
+$
+を満たせば $q$ は元の環に属します。この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。$q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じ整方程式を $k[s,t]$ 上で満たします。多項式環はUFDなので正規です（既約な分母の素元があれば整方程式の最高次項を分母で払ったときその素元が分子を割ってしまう矛盾が生じます）。従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
 
 原点では極大イデアル $\mathfrak m=(u,v,w)$ に対し、$\mathfrak m/\mathfrak m^2$ に $u,v,w$ の独立な3つの像があり、局所環の次元は2です。実際、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により $\dim R=2$ です。素イデアル鎖 $(0)\subsetneq(u,v)\subsetneq\mathfrak m$ が原点の局所環にも残るので、その次元も2です。原点の局所環は正則でなく、従って滑らかではありません。
 
@@ -207,7 +211,15 @@ $R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v
 
 <!-- formal-statement-start -->
 > **命題（二次円錐の非CartierなWeil因子）**
-> $X=\operatorname{Spec}k[u,v,w]/(uw-v^2)$、$L=V(u,v)$ とする。Weil因子 $[L]$ は原点の近傍でCartier因子のサイクルとして表せない。一方 $2[L]=\operatorname{div}_X(u)$ である。特に $\operatorname{Pic}(X)\to CH^1(X)$ は全射でなく、$[L]$ のChow類は位数2の元である。
+> $k=\mathbb C$ とし、二次円錐とその上の直線を
+$
+X=\operatorname{Spec}(k[u,v,w]/(uw-v^2)),\qquad L=V(u,v)
+$
+> とする。Weil因子 $[L]$ は原点の近傍でCartier因子のサイクルとして表せない。一方、
+$
+2[L]=\operatorname{div}_X(u)
+$
+> が成り立つ。特に $\operatorname{Pic}(X)\to CH^1(X)$ は全射でなく、$[L]$ のChow類は位数2の元である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -224,7 +236,7 @@ $$
 
 以下では正規Noether整域 $A$ はその分数体の中で全高さ1の局所環の共通部分に一致し、これらの高さ1局所環は離散付値環（非零分数が局所パラメータの整数冪と単元の積に一意分解される環）であるという結果を使います。[Stacks Project, Lemma 15.24.18, Tag 0AVB](https://stacks.math.columbia.edu/tag/0AVB) を $M=A$ に適用した場合と、その証明で用いる正規性の高さ1での性質です。特に全高さ1で位数零の分数 $b$ は $b$ と $1/b$ が各局所環に入るため $A^\times$ に属します。
 
-$A=R_{\mathfrak m}$ とします。$R$ が正規であることは上で確認しました。局所化も正規です。実際、局所化環上の整方程式の係数の分母を共通の元 $d\notin\mathfrak m$ で払えば、$dq$ に対する $R$ 上のモニック方程式が得られるので $dq\in R$、従って $q\in A$ です。
+$A=R_{\mathfrak m}$ とします。$R$ が正規であることは上で確認しました。局所化も正規です。実際、局所化環上の整方程式の係数の分母を共通の元 $d\notin\mathfrak m$ で払えば、$dq$ に対する $R$ 上の整方程式が得られるので $dq\in R$、従って $q\in A$ です。
 
 仮に原点を含む開集合上のCartier因子の局所方程式 $f$ が $[L]$ を与えるとします。$A$ の高さ1の点は原点を含む曲線の生成点に対応し、どれもその開集合に入ります。各点で[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity)を使うと、$f^2/u$ の位数は $L$ で $2\cdot1-2=0$、他の点でも $0$ です。従って $a=f^2/u\in A^\times$ です。$f$ は $T^2-au=0$ を満たすので正規性から $f\in A$ です。$f^2=au\in\mathfrak m A$ なので $f\in\mathfrak m A$、ゆえに $f^2\in\mathfrak m^2 A$ です。しかし $a$ は単元で、$u\notin\mathfrak m^2 A$（定義関係は次数2であり一次の関係はない）なので $au\notin\mathfrak m^2 A$ です。矛盾です。
 
@@ -251,7 +263,7 @@ $\mathbb A^2$ 上の $f=x^3/y^2$ の因子とChow類を求めよ。
 <!-- solution-start -->
 ### 詳細解答
 
-$(x)$ の局所環で $y$ は単元、$(y)$ の局所環で $x$ は単元です。[局所UFDの補題](#lem-cyc2-local-ufd)よりそれぞれ位数 $3,-2$、他では零です。
+$(x)$ の局所環で $y$ は単元、$(y)$ の局所環で $x$ は単元です。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)よりそれぞれ位数 $3,-2$、他では零です。
 $$
 \operatorname{div}(f)=3[V(x)]-2[V(y)].
 $$
@@ -281,7 +293,7 @@ $A=k[x,y]_{(x,y)}$ で $f=x^2(1+y)/(x+y)^3$ の全高さ1の位数を求めよ�
 <!-- solution-start -->
 ### 詳細解答
 
-$1+y$ は原点で値1なので単元です。$x$ と $x+y$ はそれぞれ素元であり、同伴ではありません。実際、$(x)$ で $x+y$ の像は $y\ne0$ です。[局所UFDの補題](#lem-cyc2-local-ufd)から $(x)$ で2、$(x+y)$ で $-3$、それ以外で零です。
+$1+y$ は原点で値1なので単元です。$x$ と $x+y$ はそれぞれ素元であり、同伴ではありません。実際、$(x)$ で $x+y$ の像は $y\ne0$ です。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から $(x)$ で2、$(x+y)$ で $-3$、それ以外で零です。
 <!-- solution-end -->
 
 ### A4. 円錐上の別の曲線
@@ -307,7 +319,7 @@ $M$ の生成点では $u$ は単元で $w=v^2/u$ です。$R[u^{-1}]=k[u,u^{-1}
 <!-- solution-start -->
 ### 詳細解答
 
-$k[x,y]$ はUFDです。高さ1の素イデアル $\mathfrak p$ は非零元の素元分解からある素元 $p$ を含みます。高さ1なので $(0)\subsetneq(p)\subseteq\mathfrak p$ の最後は等号です。従って任意の因子は $\sum_i n_i[V(p_i)]$ と書けます。$f=\prod_i p_i^{n_i}$ を取れば、各生成点で該当する $p_i$ のみが非単元となり、[局所UFDの補題](#lem-cyc2-local-ufd)から位数は $n_i$ です。他の生成点では全て単元です。よって任意の因子は $\operatorname{div}(f)$ であり $CH^1(\mathbb A^2)=0$ です。各局所環もUFDなので[Cartier因子とWeil因子の同型](#thm-cyc2-cartier-weil)と[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により $\operatorname{Pic}(\mathbb A^2)=0$ です。
+$k[x,y]$ はUFDです。高さ1の素イデアル $\mathfrak p$ は非零元の素元分解からある素元 $p$ を含みます。高さ1なので $(0)\subsetneq(p)\subseteq\mathfrak p$ の最後は等号です。従って任意の因子は $\sum_i n_i[V(p_i)]$ と書けます。$f=\prod_i p_i^{n_i}$ を取れば、各生成点で該当する $p_i$ のみが非単元となり、[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から位数は $n_i$ です。他の生成点では全て単元です。よって任意の因子は $\operatorname{div}(f)$ であり $CH^1(\mathbb A^2)=0$ です。各局所環もUFDなので[Cartier因子とWeil因子の同型](#thm-cyc2-cartier-weil)と[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)により $\operatorname{Pic}(\mathbb A^2)=0$ です。
 <!-- solution-end -->
 
 ### B2. 線形同値と局所基底
