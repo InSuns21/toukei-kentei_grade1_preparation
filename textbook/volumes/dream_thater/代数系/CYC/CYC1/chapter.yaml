@@ -7,6 +7,7 @@ prerequisites:
   - AG2-07
   - AG3-04
   - AG3-13
+  - CATB1-05
 official_scope: []
 learning_objectives:
   - 次元別のサイクル群を構成し純次元の場合の余次元添字へ変換できる
@@ -15,6 +16,7 @@ learning_objectives:
   - 因子の有限性を示し有理同値とChow群を構成できる
   - アフィン直線と射影直線の零次元Chow群を計算し次数保存の違いを説明できる
 definitions:
+  - { id: CYC1-DEF-00, name: 整スキームの関数体と有理関数 }
   - { id: CYC1-DEF-01, name: 代数的サイクルとサイクル群 }
   - { id: CYC1-DEF-02, name: 長さによる位数 }
   - { id: CYC1-DEF-03, name: 整部分スキーム上の関数の因子 }
