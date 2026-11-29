@@ -21,6 +21,7 @@ concepts:
     requires: [atop.homotopy]
   - id: htop.pointed-mapping-cone
     name: 基点付き写像錐
+    aliases: [写像錐]
     kind: definition
     introduction: formal
     requires: [htop.reduced-cone]
