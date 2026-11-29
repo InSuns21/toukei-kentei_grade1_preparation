@@ -258,7 +258,7 @@ $$
 J_F(0)=0,\qquad J_F(L)=(d\exp_p)_{Lu}v'(0)=X.
 $$
 
-端点条件の一意性から $J_F=J$ です。$s$ が十分小さければ $v(s)$ は第1節の逆写像の定義域 $U$ に属し、各終点までの放射測地線は最短です。[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の勾配公式より $\partial_t F(s,L)=\nabla r(F(s,L))$ です。以下の $D/\partial s,D/\partial t$ はそれぞれ他方を固定した曲線に沿う共変微分です。
+端点条件の一意性から $J_F=J$ です。$s$ が十分小さければ $v(s)$ は第1節の逆写像の定義域 $U$ に属し、各終点までの放射測地線は最短です。[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)により $\partial_t F(s,L)=\nabla r(F(s,L))$ です。以下の $D/\partial s,D/\partial t$ はそれぞれ他方を固定した曲線に沿う共変微分です。
 
 捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
 
