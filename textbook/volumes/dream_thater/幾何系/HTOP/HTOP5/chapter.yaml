@@ -1,0 +1,29 @@
+id: HTOP5
+title: "Whitehead定理・弱ホモトピー同値"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP1, HTOP4]
+official_scope: []
+learning_objectives:
+  - 弱ホモトピー同値の成分と全基点の群同型の条件を判定できる
+  - 写像円柱の構成と胞体写像に対するCW構造を説明できる
+  - 長完全列から弱同値な包含の相対類が自明となる理由を導ける
+  - 境界固定変形とホモトピー拡張性から相対CW対の強変形レトラクトを構成できる
+  - Whitehead定理を証明して適用し、CW仮定の必要性を反例で説明できる
+definitions:
+  - { id: HTOP5-DEF-01, name: 弱ホモトピー同値 }
+  - { id: HTOP5-DEF-02, name: 写像円柱 }
+theorems:
+  - { id: HTOP5-PROP-01, name: ホモトピー同値から弱ホモトピー同値 }
+  - { id: HTOP5-PROP-02, name: 写像円柱の変形レトラクト }
+  - { id: HTOP5-LEM-01, name: 胞体写像の写像円柱 }
+  - { id: HTOP5-LEM-02, name: 弱同値な包含の相対類 }
+  - { id: HTOP5-LEM-03, name: 円板の境界固定変形 }
+  - { id: HTOP5-THM-01, name: 相対CW対の変形レトラクト判定 }
+  - { id: HTOP5-THM-02, name: Whitehead定理 }
+canonical_examples: [一点の区間への包含, 二点から一点への写像円柱, 収束列と離散空間]
+problem_patterns: [HTOP5-A1, HTOP5-A2, HTOP5-A3, HTOP5-A4, HTOP5-B1, HTOP5-B2, HTOP5-B3, HTOP5-B4, HTOP5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 3, review: 2 }
