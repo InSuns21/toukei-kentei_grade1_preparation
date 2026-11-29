@@ -1,0 +1,49 @@
+chapter: M3T6
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T5, ATOP26]
+forward_references: []
+concepts:
+  - id: m3t.slope
+    name: "境界トーラスの斜率"
+    kind: definition
+    introduction: formal
+    requires: [m3t.meridian-longitude, atop.fundamental-group-structure]
+  - id: m3t.slope-gluing-matrix
+    name: "斜率を実現する貼付行列"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.slope]
+  - id: m3t.dehn-filling
+    name: "Dehn充填"
+    aliases: ["Dehn filling"]
+    kind: definition
+    introduction: formal
+    requires: [m3t.slope-gluing-matrix, m3t.handlebody]
+  - id: m3t.filling-independence
+    name: "線形貼付の選択独立性"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.dehn-filling]
+  - id: m3t.dehn-surgery
+    name: "Dehn手術"
+    aliases: ["Dehn surgery"]
+    kind: definition
+    introduction: formal
+    requires: [m3t.dehn-filling, m3t.closed-three-manifold]
+  - id: m3t.filling-group
+    name: "Dehn充填の基本群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.dehn-filling, m3t.handlebody-group, m3t.group-normal-closure, atop.van-kampen, atop.deformation-fundamental-group]
+  - id: m3t.lens-space
+    name: "レンズ空間"
+    aliases: ["lens space"]
+    kind: definition
+    introduction: formal
+    requires: [m3t.dehn-filling, m3t.filling-independence]
+  - id: m3t.lens-invariants
+    name: "レンズ空間の基本群と第1ホモロジー群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.lens-space, m3t.filling-group, m3t.meridian-longitude, atop.first-hurewicz-theorem]
