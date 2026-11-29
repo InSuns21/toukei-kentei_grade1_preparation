@@ -1,0 +1,22 @@
+id: HTOP11
+title: "Serreスペクトル系列と球面ファイブレーションの例"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP2, HTOP3, HTOP10, ATOP22, ATOP26, ATOP29]
+official_scope: []
+learning_objectives:
+  - ファイバーのホモロジー係数系の自明性を判定できる
+  - ホモロジーSerreスペクトル系列の仮定と第2ページ・収束を説明できる
+  - 球面ファイブレーションの微分の候補を添字で絞り核と余核を計算できる
+  - Hopf束と積束を比較し最終ページからの拡大の分裂性を判定できる
+definitions:
+  - { id: HTOP11-DEF-01, name: ファイバーのホモロジー係数系 }
+theorems:
+  - { id: HTOP11-THM-01, name: ホモロジーSerreスペクトル系列 }
+  - { id: HTOP11-PROP-01, name: 球面ファイブレーションの微分と収束 }
+canonical_examples: [Hopfファイブレーション, 積束, 反射で接着した円周束, 実射影平面上の非分裂拡大]
+problem_patterns: [HTOP11-A1, HTOP11-A2, HTOP11-A3, HTOP11-A4, HTOP11-B1, HTOP11-B2, HTOP11-B3, HTOP11-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

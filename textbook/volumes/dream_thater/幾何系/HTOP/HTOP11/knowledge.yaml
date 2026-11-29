@@ -1,0 +1,21 @@
+chapter: HTOP11
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP2, HTOP3, HTOP10, ATOP22, ATOP26, ATOP29]
+forward_references: []
+concepts:
+  - id: htop.fiber-homology-local-system
+    name: ファイバーのホモロジー係数系
+    kind: definition
+    introduction: formal
+    requires: [htop.serre-fibration, atop.singular-homology, atop.path-homotopy, atop.induced-singular-homology-map]
+  - id: htop.serre-homology-spectral-sequence
+    name: ホモロジーSerreスペクトル系列
+    kind: theorem
+    introduction: formal
+    requires: [htop.fiber-homology-local-system, atop.finite-cw-complex, htop.spectral-sequence-page-transition, htop.bounded-filtration-convergence]
+  - id: htop.sphere-fibration-differential
+    name: 球面ファイブレーションの微分と収束
+    kind: proposition
+    introduction: formal
+    requires: [htop.serre-homology-spectral-sequence, atop.cellular-homology, atop.homology-universal-coefficient, htop.spectral-sequence-extension-problem]

@@ -14,7 +14,7 @@ chapters:
   - { id: HTOP8, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP8, status: completed, title: "Blakers–MasseyとFreudenthal懸垂定理の適用条件" }
   - { id: HTOP9, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP9, status: completed, title: "安定ホモトピー群・スペクトルの入口" }
   - { id: HTOP10, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP10, status: completed, title: "スペクトル系列のフィルトレーション・収束・低次数計算" }
-  - { id: HTOP11, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP11, status: planned, title: "Serreスペクトル系列と球面ファイブレーションの例" }
+  - { id: HTOP11, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP11, status: completed, title: "Serreスペクトル系列と球面ファイブレーションの例" }
   - { id: HTOP12, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP12, status: planned, title: "Eilenberg–Mac Lane空間・Postnikov塔" }
   - { id: HTOP13, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP13, status: planned, title: "ベクトル束の分類空間・安定束・KO理論の入口" }
   - { id: HTOP14, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP14, status: planned, title: "J準同型・安定ホモトピーと球面の微分構造への接続" }
