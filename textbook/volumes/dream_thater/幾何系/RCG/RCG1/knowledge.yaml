@@ -1,0 +1,16 @@
+chapter: RCG1
+scope: dream-theater
+coverage: complete
+prerequisites: [GEO16]
+forward_references: []
+concepts:
+  - id: geometry.three-dimensional-curvature-reconstruction
+    name: 3次元の曲率復元公式
+    kind: theorem
+    introduction: formal
+    requires: [geometry.riemann-curvature-symmetries, geometry.ricci-curvature, geometry.ricci-symmetry, geometry.scalar-curvature, geometry.riemannian-metric]
+  - id: geometry.three-dimensional-curvature-norm-identity
+    name: 3次元の曲率ノルム恒等式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.three-dimensional-curvature-reconstruction]
