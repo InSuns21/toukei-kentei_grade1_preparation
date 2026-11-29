@@ -1,0 +1,26 @@
+id: FFT24
+title: "せん断行列のテンソル冪と固定基数による回路構成"
+volume: foundations
+status: supplementary
+prerequisites: [FFT19, FFT22]
+official_scope: []
+learning_objectives:
+  - 単位せん断とテンソル冪を具体的な座標で計算できる
+  - 標数に応じて固定Fourierブロックから単位せん断を構成できる
+  - ブロックの個数と総次元から対数指数上界を導ける
+  - 拡大次数を一様に抑えて線形ゲートを基礎体へ降下できる
+  - モノミアル層とせん断層の同期・反転および固定基数の操作列を説明できる
+definitions:
+  - { id: FFT24-DEF-01, name: 単位せん断 }
+  - { id: FFT24-DEF-02, name: モノミアル層・せん断層・操作列 }
+theorems:
+  - { id: FFT24-LEM-01, name: 固定Fourierブロックによる単位せん断の生成 }
+  - { id: FFT24-LEM-02, name: せん断テンソル冪の対数指数上界 }
+  - { id: FFT24-PROP-01, name: 操作列の同期と反転 }
+  - { id: FFT24-PROP-02, name: 固定基数Fourier変換の短い操作列 }
+canonical_examples: [二軸のせん断, 二次のFourierブロック, 三進ブロックの次元]
+problem_patterns: [FFT24-A01, FFT24-A02, FFT24-A03, FFT24-A04, FFT24-B01, FFT24-B02, FFT24-B03, FFT24-B04, FFT24-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

@@ -98,7 +98,7 @@ chapters:
     title: "Walsh変換のbit layout・偶数幅・正規化4点蝶、Proposition 5.2の係数集合と誤差蓄積。一般DFTの安定性への外挿禁止。"
   - id: FFT24
     path: textbook/volumes/dream_thater/計算系/FFT/FFT24
-    status: planned
+    status: completed
     title: "shearのテンソル冪・置換・固定radix、標数2でradix3を選ぶ理由と基礎体への降下（Lemma 6.1）。"
   - id: FFT25
     path: textbook/volumes/dream_thater/計算系/FFT/FFT25
