@@ -5,4 +5,5 @@
 2. [CYC2 主因子とCH^1・Picの同一視・滑らかさの必要性](textbook/volumes/dream_thater/代数系/CYC/CYC2/index.md)
 3. [CYC3 固有pushforward・平坦pullback・次数と射影公式](textbook/volumes/dream_thater/代数系/CYC/CYC3/index.md)
 4. [CYC4 局所化完全列とホモトピー不変性の主張・計算](textbook/volumes/dream_thater/代数系/CYC/CYC4/index.md)
+5. [CYC5 Cartier因子との交叉・AG3-13の局所長から一般構成](textbook/volumes/dream_thater/代数系/CYC/CYC5/index.md)
 
