@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import {chapterPathsFromIndex, courseForChapterId} from './lib/dream-theater-chapter-paths.mjs';
 import {
   assembleDreamTheaterContents,
   discoverDreamTheaterChapters,
@@ -28,6 +29,18 @@ const writeFacade = (links) => {
 };
 
 try {
+  assert.equal(courseForChapterId('M3T1'), 'M3T');
+  assert.equal(courseForChapterId('M3T12'), 'M3T');
+  assert.equal(courseForChapterId('M4T1'), 'M4T');
+  assert.equal(courseForChapterId('CAT1-01'), 'CAT');
+  assert.equal(courseForChapterId('U3-01'), 'U');
+  assert.equal(courseForChapterId('GEO3A'), 'GEO');
+  assert.equal(courseForChapterId('F0-00A'), 'F0');
+  const m = 'textbook/volumes/dream_thater/幾何系/M3T/M3T1/index.md';
+  const mIndex = {sections: [{name: '幾何系', paths: [m]}]};
+  assert.equal(chapterPathsFromIndex(mIndex).get('M3T1'), m);
+  assert.throws(() => chapterPathsFromIndex({sections: [{name: '幾何系',
+    paths: [m.replace('/M3T/', '/M/')]}]}), /Invalid canonical chapter path/);
   for (const target of [a, b, c]) write(target, '# Test\n');
   writeFacade(`1. [X2](${b})\n2. [X1](${a})`);
   assert.equal(readDreamTheaterContents(root), facade(`1. [X2](${b})\n2. [X1](${a})`));
