@@ -27,7 +27,7 @@ L_v^\perp=\{z\in\mathcal H_v^1(M^D):
  \langle l,z\rangle_v=0\ \text{for all }l\in L_v\}.
 $$
 
-S外の非分岐条件とは[非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) に属することであり、大域群 $H_S^1(M)$ から来る類は自動的に満たす。
+$v\notin S$ では局所類が[非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) に属することを要求する。大域群 $H_S^1(M)$ から来る類はこの条件を自動的に満たす。
 
 <a id="def-gco7-structure"></a>
 
@@ -356,7 +356,16 @@ $$
 
 有限素点の二次と一次の位数比は [有限係数の低次Euler特性](#def-gco7-euler) の定義を変形すると $\chi_v(M)/|H^0(F_v,M)|$ である。
 
-実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) を用いる。非自明元を $c$、ノルムを $N=1+c$、差を $D=c-1$ とすれば、次数2は $\ker D/NM$、次数1は $\ker N/DM$ である。Herbrand商が1ということはこの二群の位数比が1という意味なので $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。
+実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) を用いる。
+
+非自明元を $c$、ノルムを $N=1+c$、差を $D=c-1$ とすれば、
+
+$$
+\mathcal H_v^2(M)=\ker D/NM,\qquad
+\mathcal H_v^1(M)=\ker N/DM.
+$$
+
+Herbrand商が1ということはこの二群の位数比が1という意味なので、両者は同じ位数を持つ。
 
 複素素点では両者とも零群で位数1である。
 
@@ -383,7 +392,17 @@ $$
 
 $F=\mathbb Q$、$S=\{2,\infty\}$、$M=\mu_2$ とする。$M^D$ も自明作用の位数2の加群である。有限素点2の条件は全体、実素点の条件は零とする。
 
-[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) によれば大域一次類は平方類である。[第一次のinflation–restriction完全列](../GCO2/index.md#thm-gco2-inflation-restriction) により $H_S^1(M)$ はS外の惰性群で消える指標と同定される。奇素点 $p$ では非零元を $p^j u$（単元 $u$）と書く。剰余標数は2でないから、$u$ の剰余類を $\bar u$ とし、有限剰余体拡大で $X^2-\bar u$ の根を取る。$\bar u\ne0$ なので根も非零であり、$X$ に関する導関数 $2X$ が根で非零であることから [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で非分岐拡大へ持ち上げられる。$j$ が偶数なら $p^{j/2}$ を掛ければ平方根も非分岐拡大に入る。逆に非分岐拡大の付値は整数値のままなので、平方根があれば $j$ は偶数でなければならない。Kummer類の惰性群への制限が零であることと平方根が非分岐拡大に属することの対応は [非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) の後の議論による。
+[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) によれば大域一次類は平方類である。[第一次のinflation–restriction完全列](../GCO2/index.md#thm-gco2-inflation-restriction) により $H_S^1(M)$ はS外の惰性群で消える指標と同定される。
+
+奇素点 $p$ では非零元を $p^j u$（単元 $u$）と書く。
+
+剰余標数は2でないから、$u$ の剰余類を $\bar u$ とし、有限剰余体拡大で $X^2-\bar u$ の根を取る。$\bar u\ne0$ なので根も非零である。
+
+$X$ に関する導関数 $2X$ が根で非零であることから [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で非分岐拡大へ持ち上げられる。
+
+$j$ が偶数なら $p^{j/2}$ を掛ければ平方根も非分岐拡大に入る。逆に非分岐拡大の付値は整数値のままなので、平方根があれば $j$ は偶数でなければならない。
+
+Kummer類の惰性群への制限が零であることと平方根が非分岐拡大に属することの対応は [非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) の後の議論による。
 
 よってS外で非分岐という条件は奇素数の付値が偶数であることと同値である。素因数分解で平方を除けば代表は $1,-1,2,-2$ の四つ。実素点で平方となるのは正の $1,2$ だけなので元のSelmer群の位数は2である。
 
@@ -397,7 +416,7 @@ $$
 
 直接計算と一致する。実素点で通常の不変元を修正次数0に機械的に置き換えてよいわけではない。例えば奇数位数の自明作用では修正次数0は零群だが不変元は係数全体である。
 
-楕円曲線では[IWA18の有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) は、素数 $p$ と整数 $m\geq1$ について、有理点群の商 $E(F)/p^m E(F)$ と Tate–Shafarevich群の $p^m$ 倍で零になる部分 $\operatorname{Sha}(E/F)[p^m]$ を結ぶ。本講の有限性や位数比はその有限係数の範囲の情報であり、$\operatorname{Sha}(E/F)$ 全体の有限性やBSD予想を証明するものではない。
+楕円曲線についての[IWA18の有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) は、素数 $p$ と整数 $m\geq1$ について、有理点群の商 $E(F)/p^m E(F)$ と Tate–Shafarevich群の $p^m$ 倍で零になる部分 $\operatorname{Sha}(E/F)[p^m]$ を結ぶ。本講の有限性や位数比はその有限係数の範囲の情報であり、$\operatorname{Sha}(E/F)$ 全体の有限性やBSD予想を証明するものではない。
 
 ## 7. 演習
 
