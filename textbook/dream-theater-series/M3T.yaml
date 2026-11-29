@@ -1,0 +1,18 @@
+version: 1
+id: M3T
+title: "3次元多様体論"
+plan: textbook/plans_progress/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - { id: M3T1, path: textbook/volumes/dream_thater/幾何系/M3T/M3T1, status: completed, title: "滑らかな閉3多様体・三角形分割・PL／smooth境界" }
+  - { id: M3T2, path: textbook/volumes/dream_thater/幾何系/M3T/M3T2, status: planned, title: "handlebody・Heegaard分解・基本群の表示" }
+  - { id: M3T3, path: textbook/volumes/dream_thater/幾何系/M3T/M3T3, status: planned, title: "連結和・分離2球面・prime／irreducibleの違い" }
+  - { id: M3T4, path: textbook/volumes/dream_thater/幾何系/M3T/M3T4, status: planned, title: "sphere theorem・loop theoremの正確な適用（外部定理）" }
+  - { id: M3T5, path: textbook/volumes/dream_thater/幾何系/M3T/M3T5, status: planned, title: "prime分解・有限性・一意性の証明の骨格" }
+  - { id: M3T6, path: textbook/volumes/dream_thater/幾何系/M3T/M3T6, status: planned, title: "Dehn surgery・solid torus・lens spaceの計算" }
+  - { id: M3T7, path: textbook/volumes/dream_thater/幾何系/M3T/M3T7, status: planned, title: "被覆・球面空間形・有限群作用" }
+  - { id: M3T8, path: textbook/volumes/dream_thater/幾何系/M3T/M3T8, status: planned, title: "3次元の八幾何と幾何構造の例" }
+  - { id: M3T9, path: textbook/volumes/dream_thater/幾何系/M3T/M3T9, status: planned, title: "compressible／incompressible torusとJSJの位置付け" }
+  - { id: M3T10, path: textbook/volumes/dream_thater/幾何系/M3T/M3T10, status: planned, title: "首の切断・球でcap・連結和の逆操作" }
+  - { id: M3T11, path: textbook/volumes/dream_thater/幾何系/M3T/M3T11, status: planned, title: "単連結・H2・pi2とS2掃引族への位相的準備" }
+  - { id: M3T12, path: textbook/volumes/dream_thater/幾何系/M3T/M3T12, status: planned, title: "手術後消滅から初期多様体の連結和を復元し単連結で結論" }
