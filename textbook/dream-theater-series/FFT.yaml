@@ -86,7 +86,7 @@ chapters:
     title: "addressの二分・補助軸・query積、有限体の直交和を展開して積の核から $D_\\ell^{\\otimes k}$ を取り出す。"
   - id: FFT21
     path: textbook/volumes/dream_thater/計算系/FFT/FFT21
-    status: planned
+    status: completed
     title: "行のrouting・free/charged rectangleの分解、部分変換・complementを用いた再帰呼出数、indexと線形演算の費用。"
   - id: FFT22
     path: textbook/volumes/dream_thater/計算系/FFT/FFT22
