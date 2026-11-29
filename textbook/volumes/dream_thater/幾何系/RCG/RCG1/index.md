@@ -10,7 +10,7 @@
 
 ### 符号と縮約を固定する
 
-$(M,g)$ を $n\ge2$ 次元の Riemann 多様体、$\nabla$ をその [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)とします。[曲率作用素・Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature)の規約をそのまま使います。
+$(M,g)$ を $n\ge2$ 次元の [Riemann 多様体](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)、$\nabla$ をその [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)とします。[曲率作用素・Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature)の規約をそのまま使います。まず $X,Y,Z,W$ は滑らかなベクトル場とし、$\nabla_X$ は $X$ 方向の共変微分、$[X,Y]$ は [Lie 括弧](../../GEO/GEO5/index.md#def-geo5-lie-bracket)です。
 
 $$
 R(X,Y)Z=\nabla_X\nabla_Y Z-\nabla_Y\nabla_X Z-\nabla_{[X,Y]}Z,
@@ -20,14 +20,14 @@ $$
 \operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W).
 $$
 
-点 $p$ で正規直交基底 $e_1,\ldots,e_n$ を選びます。[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)は二次元部分空間 $\sigma=\operatorname{span}\{u,v\}$ に対し
+[曲率作用素のテンソル性](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)により、これらの値は点 $p$ での接ベクトルだけで決まります。以下、同じ記号でその点での曲率を表し、$g$ も $g_p$ を表すものとします。点 $p$ で正規直交基底 $e_1,\ldots,e_n$ を選びます。和の添字は特に断らない限り $1$ から $n$ までです。[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)は二次元部分空間 $\sigma=\operatorname{span}\{u,v\}$ に対し
 
 $$
 K(\sigma)=\frac{\operatorname{Rm}(u,v,v,u)}
 {g(u,u)g(v,v)-g(u,v)^2}
 $$
 
-です。$u,v$ は一次独立なので分母は正です。直交単位ベクトルなら分母は1になります。一方、[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)は
+です。$u,v$ は一次独立なので [Cauchy--Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)の等号は成立せず、分母は正です。[断面曲率の基底不変性](../../GEO/GEO16/index.md#prop-geo16-sectional-basis-invariance)により、平面の基底の取り方に依存しません。直交単位ベクトルなら分母は1になります。一方、[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)は
 
 $$
 \operatorname{Ric}(Y,Z)=\sum_i\operatorname{Rm}(e_i,Y,Z,e_i),
@@ -45,17 +45,32 @@ $$
 
 $S$ は断面曲率の単なる平均ではなく、各平面を二度数えた和です。
 
-例として、半径 $a>0$ の標準球面では [定断面曲率空間の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)に $c=1/a^2$ を入れると
+例として、半径 $a>0$ の標準球面 $S^n(a)$ には Euclid 空間からの誘導計量を入れます。外向き単位法線に関する第二基本形式は $-g/a$ なので、[Gauss 方程式の内在表示](../../GEO/GEO16/index.md#prop-geo16-gauss-intrinsic)から、すべての断面曲率は $1/a^2$ です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)に $c=1/a^2$ を入れると
 
 $$
 R(X,Y)Z=a^{-2}\bigl(g(Y,Z)X-g(X,Z)Y\bigr).
 $$
 
-直交単位ベクトル $u,v$ なら $R(u,v)v=a^{-2}u$ なので $K=a^{-2}$、上の和から $\operatorname{Ric}=(n-1)a^{-2}g$、$S=n(n-1)a^{-2}$ です。もし $R$ の定義だけを逆符号に変えると、この三つの符号がすべて逆転します。添字順も固定する必要があります。例えば $g(R(u,v)u,v)=-K$ です。
+直交単位ベクトル $u,v$ なら $R(u,v)v=a^{-2}u$ なので $K=a^{-2}$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)に同じ曲率を代入して
+
+$$
+\operatorname{Ric}=(n-1)a^{-2}g,\qquad S=n(n-1)a^{-2}
+$$
+
+を得ます。もし $R$ の定義だけを逆符号に変えると、この三つの符号がすべて逆転します。添字順も固定する必要があります。例えば $g(R(u,v)u,v)=-K$ です。
+
+<a id="ref-rcg1-curvature-matrix"></a>
 
 ## 2. 三つの平面から全成分へ
 
-ここからは一点の3次元接空間 $T_pM$ を考えます。$\rho_{ij}=\operatorname{Ric}(e_i,e_j)$ と書きます。まず対角成分だけを眺めると
+ここからは一点の3次元接空間 $T_pM$ を考え、正規直交基底の添字は $1,2,3$ を走ります。$\rho_{ij}=\operatorname{Ric}(e_i,e_j)$ と書き、$\rho=(\rho_{ij})$ をその基底に関する Ricci 曲率の行列とします。[Ricci 曲率の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric)と双線形性により、$Y=\sum_i y_i e_i$、$Z=\sum_j z_j e_j$ なら
+
+$$
+\operatorname{Ric}(Y,Z)=\sum_{i,j}y_i\rho_{ij}z_j
+=y^{\mathsf T}\rho z.
+$$
+
+ここで $y,z$ は成分を並べた列ベクトル、$\mathsf T$ は転置です。従って $\rho$ は対称行列であり、行列による二次形式の計算は元の Ricci 曲率の値を計算することにほかなりません。まず対角成分だけを眺めると
 
 $$
 \begin{aligned}
@@ -123,7 +138,7 @@ S/2-\rho_{11}&-\rho_{12}&-\rho_{13}\\
 \end{pmatrix}.
 $$
 
-これは $C=(S/2)I-\rho$ です。両方とも対称 $3\times3$ 行列なので、6個の成分ですべてを記述できます。
+これは $C=(S/2)I-\rho$ です。$I$ は $3\times3$ の単位行列です。両方とも対称 $3\times3$ 行列なので、6個の成分ですべてを記述できます。
 
 任意のベクトル $u=\sum_i u_i e_i$、$v=\sum_i v_i e_i$ に対して
 
@@ -135,7 +150,7 @@ u_1v_2-u_2v_1
 \end{pmatrix}
 $$
 
-と置きます。曲率テンソルの多重線形性で分子を展開し、最初の二添字と最後の二添字をそれぞれまとめると
+と置きます。各 $w_a$ は向き付きの組 $P_a=(i,j)$ に対応する $u_iv_j-u_jv_i$ です。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により、最初の二変数の展開で $(i,j)$ と $(j,i)$ をまとめると係数は $w_a$ になります。最後の二変数では $P_b=(k,\ell)$ に対して引数を $(e_\ell,e_k)$ の順で記録したので、係数は $v_\ell u_k-v_k u_\ell=w_b$ です。したがって
 
 $$
 \begin{aligned}
@@ -252,10 +267,12 @@ $$
 
 と定めます。この計量は両因子の計量が滑らかなので滑らかです。また非零の $(X,s)$ に対して $g((X,s),(X,s))$は $g_{S^2(a)}(X,X)+s^2>0$ なので正定値です。直線方向を含む平面の曲率がなぜ0になるかを、計量から確認します。
 
-一般に二つの Riemann 多様体の直積にこのような計量を入れ、第一因子の座標を $x^i$、第二因子の座標を $y^\alpha$ とすると、計量行列は
+対称性・双線形性も両因子の内積から従うため、[Riemann 計量の定義](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)の全条件を満たします。
+
+一般に二つの Riemann 多様体の直積にこのような計量を入れ、第一因子の座標を $x^i$、第二因子の座標を $y^\alpha$ とします。合わせた座標を $z^A$ と書き、$\partial_A=\partial/\partial z^A$、$g_{AB}=g(\partial_A,\partial_B)$ と置きます。異なる因子の座標ベクトルは $(X,0)$ と $(0,V)$ なので内積は0です。従って計量行列 $G=(g_{AB})$ は
 
 $$
-g=\begin{pmatrix}g^{(1)}(x)&0\\0&g^{(2)}(y)\end{pmatrix}.
+G=\begin{pmatrix}G^{(1)}(x)&0\\0&G^{(2)}(y)\end{pmatrix}.
 $$
 
 [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)により
@@ -265,9 +282,16 @@ $$
 (\partial_B g_{CD}+\partial_C g_{BD}-\partial_D g_{BC}).
 $$
 
-ここでは $A,B,C,D$ は両方の座標を走る添字です。逆行列もブロック対角です。例えば $A=i,B=j,C=\alpha$ なら $D$ は第一因子の添字のみで、$g_{\alpha D}=g_{j\alpha}=0$、$\partial_\alpha g_{jD}=0$ なので $\Gamma^i_{j\alpha}=0$ です。$A=\alpha,B=i,C=j$ の場合も $D$ は第二因子のみで、最初の二項は混合成分の微分、最後は $\partial_D g_{ij}=0$ です。第一因子と第二因子を交換しても同じ理由で0になります。全添字が同じ因子ならその因子の接続係数が残ります。
+ここでは $A,B,C,D$ は両方の座標を走る添字で、$g^{AD}$ は $G^{-1}$ の成分です。各因子の計量行列は正定値なので可逆であり、逆行列もブロック対角です。偏微分 $\partial_A$ は他の座標を固定した微分です。例えば $\partial_\alpha g_{ij}$ は $y^\alpha$ で第一因子の計量成分を微分するため0です。例えば $A=i,B=j,C=\alpha$ なら $D$ は第一因子の添字のみで、$g_{\alpha D}=g_{j\alpha}=0$、$\partial_\alpha g_{jD}=0$ なので $\Gamma^i_{j\alpha}=0$ です。$A=\alpha,B=i,C=j$ の場合も $D$ は第二因子のみで、最初の二項は混合成分の微分、最後は $\partial_D g_{ij}=0$ です。第一因子と第二因子を交換しても同じ理由で0になります。全添字が同じ因子ならその因子の接続係数が残ります。
 
-[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)では $\partial_B\Gamma^A_{CD}$ 型の項と $\Gamma\Gamma$ 型の項が現れます。混合添字を含む微分項は、混合係数そのものが0か、別因子の座標微分なので0です。積の項は二つの接続係数が共通の縮約添字を持つため、両方が非零なら全添字が同じ因子に属します。従って混合曲率成分はすべて0で、同じ因子の成分はその因子の曲率成分です。任意の接ベクトルへの多重線形性により
+[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)では、$R(\partial_B,\partial_C)\partial_D=\sum_A R^A{}_{DBC}\partial_A$ と書くと
+
+$$
+R^A{}_{DBC}=\partial_B\Gamma^A_{CD}-\partial_C\Gamma^A_{BD}
++\sum_E(\Gamma^E_{CD}\Gamma^A_{BE}-\Gamma^E_{BD}\Gamma^A_{CE}).
+$$
+
+ここで $E$ も両因子の添字を走ります。混合添字を含む微分項は、混合係数そのものが0か、別因子の座標微分なので0です。積の項は二つの接続係数が共通の縮約添字を持つため、両方が非零なら全添字が同じ因子に属します。従って混合曲率成分はすべて0で、同じ因子の成分はその因子の曲率成分です。任意の接ベクトルへの多重線形性により
 
 $$
 R((X,U),(Y,V))(Z,W)
@@ -336,7 +360,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-3次元では $C$ の各成分が最初の組の向き2通り、最後の組の向き2通りに現れ、符号を除いて同じ値です。同じ添字を含む組は0なので
+[第2節の行列表示](#ref-rcg1-curvature-matrix)を用います。3次元では $C$ の各成分が最初の組の向き2通り、最後の組の向き2通りに現れ、符号を除いて同じ値です。同じ添字を含む組は0なので
 
 $$
 \begin{aligned}
@@ -432,7 +456,11 @@ $$
 正規直交基底で $\rho_{12}=-2$、$\rho_{13}=3$、$\rho_{23}=1$ とする。$\operatorname{Rm}(e_3,e_1,e_2,e_3)$ と $\operatorname{Rm}(e_2,e_3,e_2,e_1)$ を求めよ。
 
 <!-- solution-start -->
-第一の成分は $\rho_{12}$ の縮約で消えずに残る唯一の項なので $-2$。実際、$i=1,2$ では一組に同一添字がある。第二の成分は
+[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)と[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)から、$\rho_{12}$ の縮約では $i=1,2$ の項が0になる。従って
+
+$$
+\rho_{12}=\operatorname{Rm}(e_3,e_1,e_2,e_3)=-2.
+$$第二の成分は
 
 $$
 \begin{aligned}
@@ -453,7 +481,23 @@ $$
 $S^2(2)\times\mathbb R$ に第4節の計量を入れる。直線方向の単位ベクトルを $e_3$、球面側を $e_1,e_2$ とする。$S$ と三つの座標平面の断面曲率を求めよ。また法ベクトルが $(e_1+e_3)/\sqrt2$ の平面の断面曲率を求めよ。
 
 <!-- solution-start -->
-球面の曲率は $c=1/4$。[積計量の曲率計算](#ref-rcg1-product-curvature)で $K_{12}=1/4$、$K_{23}=K_{31}=0$ なので $S=2(1/4)=1/2$。Ricci の行列は $\operatorname{diag}(1/4,1/4,0)$ であり、$n=(e_1+e_3)/\sqrt2$ に対して $\operatorname{Ric}(n,n)=(1/2)(1/4+0)=1/8$。 [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から $K=S/2-\operatorname{Ric}(n,n)=1/4-1/8=1/8$。
+球面の曲率は $c=1/4$。[積計量の曲率計算](#ref-rcg1-product-curvature)により
+
+$$
+K_{12}=1/4,\quad K_{23}=K_{31}=0,\quad S=2(1/4)=1/2.
+$$
+
+Ricci の行列は $\rho=\operatorname{diag}(1/4,1/4,0)$ である。法ベクトル $n=(e_1+e_3)/\sqrt2$ は単位ベクトルなので、[行列による Ricci 曲率の計算](#ref-rcg1-curvature-matrix)から
+
+$$
+\operatorname{Ric}(n,n)=\tfrac12(1/4+0)=1/8.
+$$
+
+[3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から
+
+$$
+K=S/2-\operatorname{Ric}(n,n)=1/4-1/8=1/8.
+$$
 <!-- solution-end -->
 
 <a id="ex-rcg1-b01"></a>
@@ -484,7 +528,7 @@ $$
 C=4I-\rho=\begin{pmatrix}1&-1&0\\-1&1&0\\0&0&2\end{pmatrix}.
 $$
 
-第2節の $w$ に $u=(0,0,1)$、$v=(1,-1,0)/\sqrt2$ を入れると $w=(1,1,0)/\sqrt2$。従って $w^{\mathsf T}w=1$、$Cw=0$ となり $K=w^{\mathsf T}Cw=0$。対角値だけならこの平面の曲率を1と誤認してしまう。
+[第2節の行列表示](#ref-rcg1-curvature-matrix)の $w$ に $u=(0,0,1)$、$v=(1,-1,0)/\sqrt2$ を入れると $w=(1,1,0)/\sqrt2$。従って $w^{\mathsf T}w=1$、$Cw=0$ となり $K=w^{\mathsf T}Cw=0$。対角値だけならこの平面の曲率を1と誤認してしまう。
 <!-- solution-end -->
 
 <a id="ex-rcg1-b02"></a>
@@ -495,7 +539,7 @@ $$
 [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)の右辺を $F$ とする。正規直交基底を用いて $\sum_iF(e_i,Y,Z,e_i)=\operatorname{Ric}(Y,Z)$ を直接確かめよ。
 
 <!-- solution-start -->
-第一項の和は $\sum_i\rho_{ii}g(Y,Z)=Sg(Y,Z)$、第二項は $3\operatorname{Ric}(Y,Z)$ である。第三項は $-\sum_i\operatorname{Ric}(e_i,Z)g(Y,e_i)=-\operatorname{Ric}(Y,Z)$。これは $Y=\sum_i g(Y,e_i)e_i$ と双線形性から従う。第四項も $Z=\sum_i g(Z,e_i)e_i$ を代入して $-\operatorname{Ric}(Y,Z)$。最後の括弧の和は
+$Y,Z$ を固定し、添字 $i$ だけを $1,2,3$ と動かす。第一項の和は $\sum_i\rho_{ii}g(Y,Z)=Sg(Y,Z)$、第二項は $3\operatorname{Ric}(Y,Z)$ である。第三項は $-\sum_i\operatorname{Ric}(e_i,Z)g(Y,e_i)=-\operatorname{Ric}(Y,Z)$。これは $Y=\sum_i g(Y,e_i)e_i$ と双線形性から従う。第四項も $Z=\sum_i g(Z,e_i)e_i$ を代入して $-\operatorname{Ric}(Y,Z)$。最後の括弧の和は
 
 $$
 \sum_i(g(e_i,e_i)g(Y,Z)-g(e_i,Z)g(Y,e_i))=2g(Y,Z).
@@ -519,7 +563,13 @@ $$
 ある3次元接空間で Ricci 曲率の行列が $\operatorname{diag}(1,1,4)$ であるとする。任意の方向で Ricci 曲率が正であることを確認し、負の断面曲率の平面を求めよ。また、単位法ベクトルで表示した断面曲率の取り得る範囲を求めよ。
 
 <!-- solution-start -->
-非零ベクトル $x$ の成分を $x_i$ とすると $\operatorname{Ric}(x,x)=x_1^2+x_2^2+4x_3^2>0$。$S=6$ なので [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から $K_{12}=3-4=-1$、$K_{23}=K_{31}=3-1=2$。
+非零ベクトル $x$ の成分を $x_i$ とすると [行列による Ricci 曲率の計算](#ref-rcg1-curvature-matrix)から
+
+$$
+\operatorname{Ric}(x,x)=x_1^2+x_2^2+4x_3^2>0.
+$$
+
+少なくとも一つの成分が非零で、係数がすべて正なので不等号は厳密である。$S=6$ なので [3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)から $K_{12}=3-4=-1$、$K_{23}=K_{31}=3-1=2$。
 
 任意の単位法ベクトル $n$ について $n_1^2+n_2^2=1-n_3^2$ を使うと
 
@@ -540,7 +590,7 @@ $0\le n_3^2\le1$ なので $-1\le K\le2$。任意の $q\in[0,1]$ に対し $n=\s
 <!-- solution-start -->
 $S=10$、$|\operatorname{Ric}|^2=2^2+3^2+5^2=38$。[3次元の曲率ノルム恒等式](#prop-rcg1-curvature-norm)では $|\operatorname{Rm}|^2=4\cdot38-100=52$。
 
-一方、第2節の $C=(S/2)I-\rho$ は $\operatorname{diag}(3,2,0)$ となる。各非零成分は $\operatorname{Rm}$ の四成分に符号を除いて現れるので $|\operatorname{Rm}|^2=4(3^2+2^2)=52$。両計算が一致する。
+一方、[第2節の行列表示](#ref-rcg1-curvature-matrix)の $C=(S/2)I-\rho$ は $\operatorname{diag}(3,2,0)$ となる。各非零成分は $\operatorname{Rm}$ の四成分に符号を除いて現れるので $|\operatorname{Rm}|^2=4(3^2+2^2)=52$。両計算が一致する。
 <!-- solution-end -->
 
 <a id="ex-rcg1-c01"></a>
