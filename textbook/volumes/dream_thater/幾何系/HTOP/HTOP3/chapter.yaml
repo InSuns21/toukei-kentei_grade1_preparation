@@ -2,7 +2,7 @@ id: HTOP3
 title: "Hopfファイブレーションと球面の低次ホモトピー群"
 volume: foundations
 status: supplementary
-prerequisites: [HTOP2, ATOP23]
+prerequisites: [HTOP2, ATOP23, GBG2, MORS1]
 official_scope: []
 learning_objectives:
   - Hopf写像の値域と局所積表示を検証できる
@@ -11,7 +11,7 @@ learning_objectives:
   - 長完全列から二次元球面の一次から三次の群と生成元を計算できる
   - 円板の持上げと接続写像で巻き数を計算できる
 definitions:
-  - { id: HTOP3-DEF-01, name: Hopf写像 }
+  - { id: HTOP3-DEF-01, name: Hopf写像の基点付き表示 }
 theorems:
   - { id: HTOP3-THM-01, name: Hopfファイブレーション }
   - { id: HTOP3-LEM-01, name: 球面写像の基点固定滑らか近似 }
