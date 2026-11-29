@@ -353,7 +353,7 @@ $S^2\ge0$ でありノルムは非負なので、平方根を取れば $|\operat
 
 例えば第4節の球面と直線の積では、$c=1/a^2$ とすると $|\operatorname{Ric}|^2=2c^2$、$S^2=4c^2$ なので $|\operatorname{Rm}|^2=4c^2$ です。球面側の一つの平面に対応する4個の成分だけが非零で、それぞれの絶対値が $c$ であることからも一致します。
 
-逆向きも縮約に対する Cauchy--Schwarz の不等式から
+逆向きも縮約に対する [Cauchy--Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 \begin{aligned}
