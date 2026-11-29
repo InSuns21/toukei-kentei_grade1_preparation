@@ -125,7 +125,7 @@ $X$ 上の有限エタール被覆を対象とし、$X$ への射と可換な射
 <!-- formal-statement-start -->
 > **定義（ファイバー関手）**
 >
-> 幾何点 $\bar x:\operatorname{Spec}\Omega\to X$ に対し、$X$ 上の有限エタール被覆 $Y$ を次の有限集合に送る関手を定める。
+> 幾何点 $\bar x$ の係数体を $\Omega$ とする。$X$ 上の有限エタール被覆 $Y$ を次の有限集合に送る関手を定める。
 
 $$
 F_{\bar x}(Y)=\operatorname{Hom}_X(\operatorname{Spec}\Omega,Y).
@@ -474,13 +474,13 @@ $
 p\circ s=\operatorname{id}_{\operatorname{Spec}k}.
 $
 
-基本群の射は被覆の引戻しを通じて定まり、二回の引戻しは合成の引戻しと一致する。従って $(p\circ s)_*=p_*\circ s_*$ である。[体上の有限エタール被覆と Galois 集合の対応](#thm-eto2-field-galois-sets)と第5節のエタール基本群の同定により $\pi_1(\operatorname{Spec}k)=G_k$ だから
+エタール基本群の射は被覆の引戻しを通じて定まり、二回の引戻しは合成の引戻しと一致する。従って $(p\circ s)_*=p_*\circ s_*$ である。[体上の有限エタール被覆と Galois 集合の対応](#thm-eto2-field-galois-sets)と第5節のエタール基本群の同定により $\pi_1(\operatorname{Spec}k)=G_k$ だから
 
 $
 p_*\circ s_*=\operatorname{id}_{G_k}.
 $
 
-よって $s_*:G_k\to\pi_1(X,\bar x)$ は右逆写像である。[基本群の幾何・算術完全列](#thm-eto2-arithmetic-exact)の右の全射は、この有理点を選ぶことで分裂する。分裂しても二つの群が直積になるとは限らない。$s_*(G_k)$ による核への共役作用が非自明な場合があるからである。
+よって $s_*:G_k\to\pi_1(X,\bar x)$ は右逆写像である。[エタール基本群の幾何・算術完全列](#thm-eto2-arithmetic-exact)の右の全射は、この有理点を選ぶことで分裂する。分裂しても二つの群が直積になるとは限らない。$s_*(G_k)$ による核への共役作用が非自明な場合があるからである。
 <!-- solution-end -->
 
 ### ETO2-C1 点数から被覆を復元する
