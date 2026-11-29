@@ -89,7 +89,7 @@ $$
 
 **定義の確認**。 恒等環準同型 $A\to A$ は変数も関係式も不要な有限表示です。
 
-任意の単射 $u:N'\to N$ を $A$ とテンソル積すると、次の自然同型が得られます。
+任意の単射 $u:N'\to N$ を $A$ とテンソル積します。各テンソル積から $v\otimes a\mapsto av$ と写すと、次の加群同型が得られます。逆向きは $v\mapsto v\otimes1$ です。
 
 $$
 N'\otimes_A A\simeq N',\qquad N\otimes_A A\simeq N.
@@ -259,7 +259,7 @@ $\theta$ と $\theta+\epsilon$ は異なるため非分岐ではありません�
 
 今度は $a$ を定数でなくパラメータ $s$ にします。$A=k[s]$、$B=A[T]/(T^2-s)$、標数は $2$ でないとします。$B$ は $A$ 上自由ですが、$\theta=0$ の点では微分係数が零になります。
 
-[主開集合](../../AG/AG1-04/index.md#def-ag1-04-principal-open) $D(s)$ に制限すると、基底環は $A_s$、全空間の環は $B_s$ です。
+[主開集合](../../AG/AG1-04/index.md#def-ag1-04-principal-open) $D(s)$ に制限すると、射は $\operatorname{Spec}B_s\to\operatorname{Spec}A_s$ になります。
 
 $2\theta$ の逆元 $\theta/(2s)$ が得られ、[標準エタール表示の判定](#thm-eto1-standard-etale)によりエタールです。
 
@@ -308,7 +308,7 @@ $L\to C/I$ を制限してまず $K_1\to C$ を作り、それを構造写像と
 
 $\operatorname{Spec}\mathbb Q$ には空集合と全体しか開集合がありません。従って Zariski 開集合に制限しても $T^2=2$ の根は存在しません。しかし $L=\mathbb Q[T]/(T^2-2)$ は体であり、上の計算から $\operatorname{Spec}L\to\operatorname{Spec}\mathbb Q$ はエタールです。$L$ 上では $\theta^2=2$ が成立します。
 
-さらに $L$ に[基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)します。[多項式表示と方程式](../../AG/AG3-05/index.md#prop-ag3-05-equation)で係数を $\mathbb Q$ から $L$ へ移すと
+さらに $\operatorname{Spec}L\to\operatorname{Spec}\mathbb Q$ に沿う[スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)を行います。[多項式表示と方程式](../../AG/AG3-05/index.md#prop-ag3-05-equation)で係数を $\mathbb Q$ から $L$ へ移すと
 
 $$
 L\otimes_{\mathbb Q}L
@@ -522,7 +522,7 @@ $k$ を標数 $2$ でない体とし、$A=k[s]$、$B=A[T]/(T^2-s^2)$ とする�
 <!-- solution-start -->
 **詳細解答**
 
-**平坦性（設問1）。** [標準エタール表示の判定の証明](#thm-eto1-standard-etale)のモニック多項式による割り算で $1,\theta$ が基底なので $B\simeq A^2$、従って平坦である。
+**平坦性（設問1）。** [標準エタール表示の判定の証明](#thm-eto1-standard-etale)で確認した首係数が $1$ の多項式による余りの一意性から、$1,\theta$ が基底なので $B\simeq A^2$、従って平坦である。
 
 **エタールとなる開集合（設問2）。** $s$ を逆にできる環では
 
