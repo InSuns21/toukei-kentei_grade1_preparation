@@ -138,14 +138,24 @@ $$
 
 もし幅を0に近づけても衝突が続けば、二つの境界点は同一点へ近づき、その点の局所逆の一意性に反します。体積要素は $J(z,t)dS_e(z)dt$ となり、$J(z,0)=1$ です。実際、$t=0$ では正規直交接基底の各ベクトルと単位法線がそのまま微分写像の列になるため、体積の倍率は1です。幅は $\overline F$ の外側への帯が $D$ に収まるようにも選びます。
 
-滑らかな単調減少関数 $\eta$ を、$s\le0$ で1、$s\ge1$ で0となるよう選びます。$F$ 内で1、外側の幅 $\varepsilon$ の帯で $\eta(t/\varepsilon)$、それ以外で0となる $v_\varepsilon$ は滑らかなコンパクト台を持ちます。逆写像の距離パラメータを $t=t(x)$ と書くと、$t$ の勾配は $\nu(z)$ です。実際、接ベクトル $w$ に対し $d_z\Phi(w)=w+t\,d\nu_z(w)$ であり、$|\nu|^2=1$ を微分すると $d\nu_z(w)$ も $\nu(z)$ と直交します。一方、$z$ を固定した偏微分は $\partial_t\Phi=\nu(z)$ です。従って $dt$ は接方向の像で0、法線方向で1となります。連鎖律で $\partial v_\varepsilon=\varepsilon^{-1}\eta'(t/\varepsilon)\nu(z)$ となり、$t=\varepsilon s$ の置換積分で $dt=\varepsilon ds$ となります。従って
+滑らかな単調減少関数 $\eta$ を、$s\le0$ で1、$s\ge1$ で0となるよう選びます。$F$ 内で1、外側の幅 $\varepsilon$ の帯で $\eta(t/\varepsilon)$、それ以外で0となる $v_\varepsilon$ は滑らかなコンパクト台を持ちます。
+
+逆写像の距離パラメータを $t=t(x)$ と書くと、$t$ の勾配は $\nu(z)$ です。実際、接ベクトル $w$ に対し $d_z\Phi(w)=w+t\,d\nu_z(w)$ であり、$|\nu|^2=1$ を微分すると $d\nu_z(w)$ も $\nu(z)$ と直交します。一方、$z$ を固定した偏微分は $\partial_t\Phi=\nu(z)$ です。従って $dt$ は接方向の像で0、法線方向で1となります。
+
+$\eta'$ は一変数関数 $\eta$ の通常の導関数です。連鎖律で
+
+$$
+\partial v_\varepsilon=\varepsilon^{-1}\eta'(t/\varepsilon)\nu(z)
+$$
+
+となり、$t=\varepsilon s$ の置換積分で $dt=\varepsilon ds$ となります。従って
 
 $$
 \int_{\mathbb R^n}|\partial v_\varepsilon|\,dx
 =\int_{\partial F}\int_0^1|\eta'(s)|J(z,\varepsilon s)\,ds\,dS_e.
 $$
 
-$J(z,\varepsilon s)\to1$ はコンパクト性から一様で、単調性より $\int_0^1|\eta'(s)|\,ds=\eta(0)-\eta(1)=1$ です。ここでプライムは一変数 $s$ による通常の導関数です。よって右辺は $\operatorname{Area}_e(\partial F)$ へ収束します。関数自身はほとんど至るところで指示関数へ収束し、共通の有界な台と上界1を持つので、$L^{n/(n-1)}$ ノルムは $\operatorname{Vol}_e(F)^{(n-1)/n}$ へ収束します。
+$J(z,\varepsilon s)\to1$ はコンパクト性から一様で、単調性より $\int_0^1|\eta'(s)|\,ds=\eta(0)-\eta(1)=1$ です。この積分では $s$ を動かしています。よって右辺は $\operatorname{Area}_e(\partial F)$ へ収束します。関数自身はほとんど至るところで指示関数へ収束し、共通の有界な台と上界1を持つので、$L^{n/(n-1)}$ ノルムは $\operatorname{Vol}_e(F)^{(n-1)/n}$ へ収束します。
 
 [W11 Sobolev 不等式](../../../解析系/GPDE/GPDE5/index.md#thm-gpde5-w11-sobolev)を各 $v_\varepsilon$ に適用して極限を取ります。体積比較より
 
@@ -200,7 +210,7 @@ $$
 全ての $i,k$ で $\partial_i x^k=\delta_i^k$ は定数であり、$\partial_i^2 x^k=0$ です。従って全座標関数が調和です。
 <!-- definition-example-end -->
 
-同じ平面でも $y^1=x^1+(x^1)^3$、$y^j=x^j$（$j>1$）は調和座標ではありません。第一成分の微分は $1+3(x^1)^2>0$、両端で無限大と負の無限大に向かうので滑らかな逆を持つ座標ですが、$\Delta_e y^1=6x^1$ です。曲率が0でも任意の座標が調和になるわけではありません。
+同じ Euclid 平面でも $y^1=x^1+(x^1)^3$、$y^j=x^j$（$j>1$）は調和座標ではありません。第一成分の微分は $1+3(x^1)^2>0$、両端で無限大と負の無限大に向かうので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)により滑らかな逆を持つ座標ですが、$\Delta_e y^1=6x^1$ です。曲率が0でも任意の座標が調和になるわけではありません。
 
 <a id="prop-rcg6-harmonic-gauge"></a>
 
@@ -242,7 +252,9 @@ $$
 $$
 0=\nabla_i g^{ik}
 =\partial_i g^{ik}+\Gamma^i_{ia}g^{ak}+\Gamma^k_{ia}g^{ia}.
-$$従って発散形の座標表示に現れる一次係数は
+$$
+
+従って発散形の座標表示に現れる一次係数は
 
 $$
 \rho^{-1}\partial_i(\rho g^{ik})
@@ -275,7 +287,7 @@ $$
 > を満たす。$P_{ij}$ は計量と逆計量の成分を係数とし、計量の一階微分について二次の式である。
 <!-- formal-statement-end -->
 
-最高階微分を含む部分を主部といい、ここでは各成分に共通の係数行列 $(g^{ab})$ が現れます。$Q^{-1}I\le G\le QI$ なら主部の符号を反転して正の係数行列にしたとき、その二次形式は $Q^{-1}|\xi|^2$ 以上、$Q|\xi|^2$ 以下になります。このように正の共通定数で挟めることが一様楕円性です。
+最高階微分を含む部分を主部といい、ここでは各成分に共通の係数行列 $(g^{ab})$ が現れます。$Q^{-1}I\le G\le QI$ なら、主部を $-2$ 倍して係数行列を $(g^{ab})$ としたとき、その二次形式は $Q^{-1}|\xi|^2$ 以上、$Q|\xi|^2$ 以下になります。このように正の共通定数で挟めることが [一様楕円性](../../../解析系/GPDE/GPDE8/index.md#def-gpde8-uniform-ellipticity)です。
 
 <!-- proof-start -->
 ### 証明
@@ -575,7 +587,7 @@ $$
 \begin{pmatrix}1+2x^1&-2x^2\\0&1\end{pmatrix}
 $$
 
-である。原点で行列式は1なので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)により原点近傍で微分同相となる。Euclid Laplacian を各成分へ適用すると
+である。この行列の $(i,j)$ 成分は $\partial y^i/\partial x^j$ であり、座標変換の微分を表す。原点で行列式は1、従って微分が可逆なので[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)により原点近傍で微分同相となる。Euclid Laplacian を各成分へ適用すると
 
 $$
 \Delta_e y^1=2-2=0,\qquad \Delta_e y^2=0.
@@ -714,7 +726,7 @@ $$
 =\frac{2\varepsilon k\sin(kx^1)}{b^4}.
 $$
 
-$x^1=\pi/(2k)$ なら $b=1$、$\sin(kx^1)=1$ なので微分は $2\varepsilon k$ となり上界が発散する。曲率は座標の変更では変わらず0である。第一座標関数の Laplacian は $-\varepsilon k\sin(kx^1)$ なのでこの座標は調和でない。計量の点ごとの比較だけでは微分の評価が得られない。
+$x^1=\pi/(2k)$ なら $b=1$、$\sin(kx^1)=1$ なので微分は $2\varepsilon k$ となり上界が発散する。曲率は座標の変更では変わらず0である。第一座標関数の Euclid Laplacian は $-\varepsilon k\sin(kx^1)$ なので、この座標は[調和座標](#def-rcg6-harmonic-coordinates)ではない。計量の点ごとの比較だけでは微分の評価が得られない。
 <!-- solution-end -->
 
 <a id="ex-rcg6-c01"></a>
