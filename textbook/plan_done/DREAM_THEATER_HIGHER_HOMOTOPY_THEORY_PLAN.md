@@ -6,7 +6,7 @@
 
 入口候補: ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分。
 
-[ATOP](../plan_done/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)の該当章を先に確認。HTOP6を[M3T](../plans/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)11の入力とし、HTOP1–6を[CBO](../plans/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)へ、HTOP7–14を[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)へ接続。
+[ATOP](../plan_done/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md)の該当章を先に確認。HTOP6を[M3T](../plans_progress/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)11の入力とし、HTOP1–6を[CBO](../plans/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)へ、HTOP7–14を[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)へ接続。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
@@ -55,3 +55,34 @@
 HTOP1：実装対象。円板と境界円の巻き数計算のため ATOP6、相対二次の非可換例のため ATOP8 を直接前提に追加し、ATOP5 は ATOP6 の依存から到達する。
 
 初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+
+
+## 系列完了記録（2026-11-30）
+
+HTOP1–14 の全講実装・追跡監査PRのマージを確認。manifest の全14講 completed、実在する各 index.md / chapter.yaml / knowledge.yaml の章ID・直接 prerequisite の一致、科目別公開目次14項目の一致を確認した。実本文の演習ID・解答markerの数は次表のとおりで、chapter.yaml の exercise_counts と一致する。HTOP1–14 の現行本文 blob は各追跡監査PRの最終headの本文と一致する。数理・読者粒度査読の詳細は各PRを正本とする。
+
+| 講義 | 追跡監査PR | A | B | C | 詳細解答 |
+|---|---|---:|---:|---:|---:|
+| HTOP1 | [#5084](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5084) | 4 | 3 | 1 | 8 |
+| HTOP2 | [#5095](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5095) | 4 | 3 | 1 | 8 |
+| HTOP3 | [#5099](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5099) | 4 | 3 | 1 | 8 |
+| HTOP4 | [#5107](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5107) | 4 | 4 | 1 | 9 |
+| HTOP5 | [#5116](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5116) | 4 | 5 | 1 | 10 |
+| HTOP6 | [#5124](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5124) | 4 | 4 | 1 | 9 |
+| HTOP7 | [#5131](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5131) | 4 | 4 | 1 | 9 |
+| HTOP8 | [#5139](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5139) | 4 | 4 | 1 | 9 |
+| HTOP9 | [#5149](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5149) | 4 | 3 | 1 | 8 |
+| HTOP10 | [#5155](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5155) | 4 | 3 | 1 | 8 |
+| HTOP11 | [#5164](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5164) | 4 | 3 | 1 | 8 |
+| HTOP12 | [#5173](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5173) | 4 | 3 | 1 | 8 |
+| HTOP13 | [#5182](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5182) | 4 | 3 | 1 | 8 |
+| HTOP14 | [#5192](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5192) | 4 | 3 | 1 | 8 |
+| 合計 | 14講 | 56 | 48 | 14 | 118 |
+
+HTOP1 の残存CI不合格（数式密度5段落）は #5084 で修正し、全5件のCI成功後にマージ。HTOP14 のループ積の誤式と滑らかな法フレーム・安定化の適用条件を #5192 で修正し、全5件のCI成功後にマージした。HTOP1の基点変更・群構造・絶対群の使用条件は HTOP14 の修正後本文との整合を確認した。
+
+図の企画は、HTOP1の固定辺模式図・条件表、HTOP2の持上げ可換図式、HTOP3の局所積表示、HTOP4の骨格模式図と表、HTOP5の写像円柱の構成説明、HTOP8の安定範囲表、HTOP10–11の添字・ページの表、HTOP12の塔の図式など、実本文の数式・文字図・表・具体例で実現している。独立SVGファイルを要求する設計ではなく、今回新規画像・SVGの追加はない。各章の数理査読は既存PRを再利用したもので、系列全14講の全証明を今回改めて独立再証明したものではない。外部入力の原典全証明、第三者独立査読、公開サイト全ページの実ブラウザ再目視は実施していない。
+
+完了移動では HTOP manifest と一般化Poincaré横断ルート、M3T、CBO、SURG の直接PLANリンクを同期する。別系列の講義status・計画内容は変更しない。共通ルーターの設定は変更不要。
+
+全体CI初回のテキスト検証では別系列MORS14 B02の制御文字2箇所で不合格となった。mainでTeXコマンドの復元済みblob（ff6bd1c083f55d0f6a7ad69f63a042d0e3d02d80）を確認したため、HTOP側は別系列本文を変更せず統合CIを再実行する。
