@@ -27,7 +27,7 @@ chapters:
     title: "局所Tate双対性と有限加群のpairing"
   - id: GCO6
     path: textbook/volumes/dream_thater/代数系/GCO/GCO6
-    status: planned
+    status: completed
     title: "大域Poitou–Tate完全列・局所条件・直交補空間"
   - id: GCO7
     path: textbook/volumes/dream_thater/代数系/GCO/GCO7
