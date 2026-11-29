@@ -11,7 +11,7 @@ chapters:
   - { id: HTOP5, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP5, status: completed, title: "Whitehead定理・弱ホモトピー同値" }
   - { id: HTOP6, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP6, status: completed, title: "Hurewicz定理と単連結ホモロジー球面の判定" }
   - { id: HTOP7, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP7, status: completed, title: "ホモトピー余ファイブレーション・写像錐・懸垂" }
-  - { id: HTOP8, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP8, status: planned, title: "Blakers–MasseyとFreudenthal懸垂定理の適用条件" }
+  - { id: HTOP8, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP8, status: completed, title: "Blakers–MasseyとFreudenthal懸垂定理の適用条件" }
   - { id: HTOP9, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP9, status: planned, title: "安定ホモトピー群・スペクトルの入口" }
   - { id: HTOP10, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP10, status: planned, title: "スペクトル系列のフィルトレーション・収束・低次数計算" }
   - { id: HTOP11, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP11, status: planned, title: "Serreスペクトル系列と球面ファイブレーションの例" }
