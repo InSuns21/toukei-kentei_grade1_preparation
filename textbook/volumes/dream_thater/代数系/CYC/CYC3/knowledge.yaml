@@ -1,0 +1,75 @@
+chapter: CYC3
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC1
+  - CYC2
+  - AG3-12
+forward_references: []
+concepts:
+  - id: intersection-theory.proper
+    name: 固有射
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（固有射）"]
+    requires: [algebraic-geometry.scheme, algebraic-geometry.fiber-product]
+  - id: intersection-theory.proper-pushforward
+    name: 固有pushforward
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（固有pushforward）"]
+    requires: [intersection-theory.cycle, intersection-theory.proper, algebraic-geometry.dimension-transcendence]
+  - id: intersection-theory.push-composition
+    name: 固有pushforwardの合成
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（固有pushforwardの合成）"]
+    requires: [intersection-theory.proper-pushforward]
+  - id: intersection-theory.fundamental-cycle
+    name: スキームの基本サイクル
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（スキームの基本サイクル）"]
+    requires: [intersection-theory.cycle, intersection-theory.local-length]
+  - id: intersection-theory.flat-pullback
+    name: 平坦pullback
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（平坦pullback）"]
+    requires: [intersection-theory.fundamental-cycle, algebraic-geometry.flat-morphism, algebraic-geometry.fiber-product]
+  - id: intersection-theory.push-rational
+    name: 固有pushforwardと有理同値
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（固有pushforwardと有理同値）"]
+    requires: [intersection-theory.proper-pushforward, intersection-theory.rational-equivalence]
+  - id: intersection-theory.multiplicity-length
+    name: 一次元局所環の重複度付き長さ
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（一次元局所環の重複度付き長さ）"]
+    requires: [intersection-theory.local-length, intersection-theory.fundamental-cycle]
+  - id: intersection-theory.pull-rational
+    name: 平坦pullbackと有理同値
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平坦pullbackと有理同値）"]
+    requires: [intersection-theory.flat-pullback, intersection-theory.rational-equivalence, intersection-theory.multiplicity-length]
+  - id: intersection-theory.zero-cycle-degree
+    name: 零次元サイクルの次数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（零次元サイクルの次数）"]
+    requires: [intersection-theory.proper-pushforward, intersection-theory.push-rational]
+  - id: intersection-theory.degree-pull-push
+    name: 有限局所自由射の押し戻し
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有限局所自由射の押し戻し）"]
+    requires: [intersection-theory.flat-pullback, intersection-theory.proper-pushforward]
+  - id: intersection-theory.divisor-projection-formula
+    name: 線束による因子版射影公式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線束による因子版射影公式）"]
+    requires: [intersection-theory.push-rational, intersection-theory.cartier-cycle]
