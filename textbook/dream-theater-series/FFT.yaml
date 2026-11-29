@@ -90,7 +90,7 @@ chapters:
     title: "行のrouting・free/charged rectangleの分解、部分変換・complementを用いた再帰呼出数、indexと線形演算の費用。"
   - id: FFT22
     path: textbook/volumes/dream_thater/計算系/FFT/FFT22
-    status: planned
+    status: completed
     title: "batchのpacking・padding・定数選択、再帰不等式で任意の $\\alpha>1/2$ の上界、有限自由拡大から $R_\\ell$ へ戻す費用（Theorem 5.1）。"
   - id: FFT23
     path: textbook/volumes/dream_thater/計算系/FFT/FFT23

@@ -1,0 +1,23 @@
+id: FFT22
+title: "一括Fourier変換の詰め込みと再帰による対数指数の上界"
+volume: foundations
+status: supplementary
+prerequisites: [FFT21]
+official_scope: []
+learning_objectives:
+  - 次元と呼出し数の評価から固定幅一括処理の厳密な節約を導ける
+  - 有限自由円分拡大の基底展開で独立入力数と呼出し数が同じ倍率になることを説明できる
+  - 残りの桁を使って一括処理を詰め込み、零補充と残余桁の費用を評価できる
+  - 一要素当たりの再帰不等式を導出し強い帰納法で対数指数の上界を証明できる
+  - 環演算と住所語のモデルおよび上界の量化を説明できる
+definitions: []
+theorems:
+  - { id: FFT22-THM-01, name: 固定幅一括処理の厳密な呼出し節約 }
+  - { id: FFT22-LEM-01, name: 一括処理への詰め込みと零補充 }
+  - { id: FFT22-THM-02, name: 固定素数基数Fourier変換の対数指数上界 }
+canonical_examples: [一軸呼出し, 複素係数の基底展開, 零補充]
+problem_patterns: [FFT22-A01, FFT22-A02, FFT22-A03, FFT22-A04, FFT22-B01, FFT22-B02, FFT22-B03, FFT22-B04, FFT22-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

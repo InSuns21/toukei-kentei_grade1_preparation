@@ -1,0 +1,21 @@
+chapter: FFT22
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT21]
+forward_references: []
+concepts:
+  - id: finite-fourier.fixed-batch-saving
+    name: 固定幅一括処理の厳密な呼出し節約
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.label-pairing, finite-fourier.pencil-call-cost, finite-fourier.simultaneous-spectral-repair, finite-fourier.product-fourier-kernel, finite-fourier.cyclotomic-basis-unit-differences]
+  - id: finite-fourier.batch-padding
+    name: 一括処理への詰め込みと零補充
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.fixed-batch-saving]
+  - id: finite-fourier.prime-radix-log-exponent
+    name: 固定素数基数Fourier変換の対数指数上界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.fixed-batch-saving, finite-fourier.batch-padding, finite-fourier.binary-linear-circuit]
