@@ -1,0 +1,27 @@
+id: GCO5
+title: "局所Tate双対性と有限加群のpairing"
+volume: foundations
+status: supplementary
+prerequisites: [GCO4, CATB7-05]
+official_scope: []
+learning_objectives:
+  - 有限Galois加群のCartier双対の作用と評価写像の同変性を確認する
+  - Galois余鎖のカップ積を計算し微分則と代表非依存性を証明する
+  - 局所Tate双対性の仮定と完全性を説明し零次と二次の関係を計算する
+  - 非分岐指標とKummer類の局所ペアリングを巡回代数から計算する
+  - 完全ペアリングに関する直交補と二重直交補を計算し局所条件の比較に適用する
+definitions:
+  - { id: GCO5-DEF-01, name: "有限Galois加群のCartier双対" }
+  - { id: GCO5-DEF-02, name: "Galois余鎖のカップ積" }
+  - { id: GCO5-DEF-03, name: "有限群のペアリングに関する直交補" }
+theorems:
+  - { id: GCO5-THM-01, name: "Galois余鎖のカップ積の微分則" }
+  - { id: GCO5-THM-02, name: "局所Tate双対性" }
+  - { id: GCO5-PROP-03, name: "非分岐指標とKummer類の局所ペアリング" }
+  - { id: GCO5-THM-04, name: "完全ペアリングの直交補の位数と二重直交補" }
+canonical_examples: [自明作用の巡回加群のCartier双対, 非自明作用のカップ積, 一様化元と非分岐指標, 有限巡回群の直交補]
+problem_patterns: [GCO5-A01, GCO5-A02, GCO5-A03, GCO5-A04, GCO5-B01, GCO5-B02, GCO5-B03, GCO5-B04, GCO5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 2 }
