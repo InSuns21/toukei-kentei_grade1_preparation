@@ -214,9 +214,14 @@ $0<t<c_p(u)$ で、$X\in N_t$ の成分を $x$ とします。
 
 [距離 Hessian の指数形式表示](../RCG2/index.md#prop-rcg2-hessian-index) の証明では、始点0、終点 $X$ の Jacobi 場 $Y$ に対して $\nabla_X\nabla r=Y'(t)$ が示されました。
 
-ここでは $Y$ の成分は時刻 $\tau$ で $J(\tau)J(t)^{-1}x$ です。
+ここでは終点時刻 $t$ と終値の成分 $x$ を固定し、曲線上の変数を $\tau\in[0,t]$ とします。第1節の初期値問題の一意性から、場 $Y$ の成分は $y(\tau)=J(\tau)J(t)^{-1}x$ です。実際 $y(0)=0$、$y(t)=x$ を満たします。
 
-よって $Y'(t)$ の成分は $S(t)x$ です。
+$\tau$ だけを微分してから $\tau=t$ と置けば、$Y'(t)$ の成分は
+
+$$
+\left.\frac{dy}{d\tau}\right|_{\tau=t}
+=J'(t)J(t)^{-1}x=S(t)x.
+$$
 
 $Y$ と混同しないよう、任意の別の法ベクトル $Z$ の成分を $z$ と書くと、[距離関数の Hessian](../RCG2/index.md#def-rcg2-distance-hessian) の定義により
 
@@ -303,9 +308,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[行列 Riccati 方程式](#prop-rcg3-matrix-riccati) の跡を取り、第1節の $\operatorname{tr}R_t=\operatorname{Ric}(\dot\gamma,\dot\gamma)$ を使うと最初の等式を得ます。
+[行列 Riccati 方程式](#prop-rcg3-matrix-riccati) の跡を取ります。跡は有限個の対角成分の和なので微分と交換でき、[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) から第1節で得た縮約式を代入すると
 
-$S$ は対称なので
+$$
+m'=\operatorname{tr}S'
+=-\operatorname{tr}(S^2)-\operatorname{Ric}(\dot\gamma,\dot\gamma).
+$$
+
+[行列 Riccati 方程式の命題](#prop-rcg3-matrix-riccati) で示したように $S$ は対称なので
 
 $$
 \operatorname{tr}(S^2)=\sum_{i,j=1}^d S_{ij}^2.
@@ -416,13 +426,17 @@ $$
 (s^2w)'=s^2(w'+2bw)\le -s^2w^2/d\le0.
 $$
 
-任意の $0<\varepsilon<L$ について積分すると
+任意の $0<\varepsilon<L$ について、この閉区間では $J$ が可逆で $s$ も正なので積の微分は連続です。積分すると
 
 $$
 s(L)^2w(L)\le s(\varepsilon)^2w(\varepsilon).
 $$
 
-始点で $w=O(t)$、$s=t+O(t^3)$ なので右辺は $O(\varepsilon^3)$。$\varepsilon\downarrow0$ とすれば $s(L)^2w(L)\le0$。$s(L)>0$ なので $w(L)\le0$、すなわち $m(L)\le db(L)$ です。
+始点で $w=O(t)$、$s=t+O(t^3)$ なので右辺は $O(\varepsilon^3)$。$\varepsilon\downarrow0$ とすれば $s(L)^2w(L)\le0$ です。$s(L)>0$ なので
+
+$$
+w(L)\le0,\qquad m(L)\le db(L).
+$$
 <!-- proof-end -->
 
 等号の仕組みも確認できます。非負の量
@@ -450,7 +464,13 @@ $s>0$ だから $w=0$、さらに $E=0$。
 
 ## 5. 三つの模型と体積への接続
 
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) により、定曲率 $k$ なら $R_t=kI_d$ です。[放射 Jacobi テンソルの定義](#def-rcg3-jacobi-tensor) に $J=s_k I_d$ を代入すると、方程式と二つの初期条件を満たします。一意性からこれが解です。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) により、定曲率 $k$ なら $R_t=kI_d$ です。[放射 Jacobi テンソルの定義](#def-rcg3-jacobi-tensor) に $J=s_k I_d$ を代入すると、方程式と二つの初期条件を満たします。一意性からこれが解です。模型関数が正の区間では $J^{-1}=s_k^{-1}I_d$ なので [対数微分](#def-rcg3-radial-shape-operator) を取ると
+
+$$
+S=\frac{s_k'}{s_k}I_d,\qquad m=d\frac{s_k'}{s_k}.
+$$
+
+[GEO18 の比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) の三つの式を代入すれば次の表になります。
 
 | 曲率 $k$ | $J(t)$ | $S(t)$ | $\Delta_g r$ |
 |---|---|---|---|
@@ -462,7 +482,7 @@ $a>0$ とします。標準球面では $0<t<\pi a$、標準双曲空間およ�
 
 法方向の基底を辺とする単位立方体を $J$ がどれだけ拡大するかは、行列式 $\det J$ の絶対値で測れます。
 
-始点近くで $\det J/t^d\to1$ で、切断時刻より前に行列は退化しないので $\det J>0$ です。
+第4節の $J/t\to I_d$ から行列式の連続性で $\det J/t^d\to1$ です。切断時刻より前では $J$ は可逆なので [行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) により $\det J$ は0にならず、始点近くで正であることから全区間で正です。
 
 次講ではこの量を極座標での体積密度として使います。
 
@@ -495,13 +515,27 @@ $v=(2,-1,3)^{\mathsf T}$ に対して $J(2)v=2v=(4,-2,6)^{\mathsf T}$、$J'(2)v=
 半径2の標準三次元球面上で点 $p$ を固定する。$r=d_g(p,\cdot)$ とし、$p$ からの単位速放射測地線に沿って $t=\pi/2$ と $t=3\pi/2$ における $S$ と $\Delta_g r$ を求めよ。
 
 <!-- solution-start -->
-$d=2$、$k=1/4$、切断時刻は $2\pi$ なので両点で [対数微分](#def-rcg3-radial-shape-operator) が距離 Hessian を表します。
+$d=2$、$k=1/4$ です。切断時刻は球面の対蹠点に到達する $2\pi$ なので、両時刻は切断時刻より前です。[距離 Hessian の指数形式表示](../RCG2/index.md#prop-rcg2-hessian-index) と第3節の跡表示が使えます。
 
-$J=2\sin(t/2)I_2$、$J'=\cos(t/2)I_2$ より $S=\frac12\cot(t/2)I_2$。
+第5節の模型の解を [対数微分](#def-rcg3-radial-shape-operator) に代入して
 
-$t=\pi/2$ なら $\cot(\pi/4)=1$ なので $S=I_2/2$、跡は1。
+$$
+J=2\sin(t/2)I_2,\qquad J'=\cos(t/2)I_2,
+$$
 
-$t=3\pi/2$ なら $\cot(3\pi/4)=-1$ なので $S=-I_2/2$、跡は $-1$ です。
+$$
+S=\frac12\cot(t/2)I_2.
+$$
+
+$t=\pi/2$ では $\cot(\pi/4)=1$、$t=3\pi/2$ では $\cot(3\pi/4)=-1$ です。従って
+
+$$
+S(\pi/2)=I_2/2,\qquad \Delta_g r(\gamma(\pi/2))=1,
+$$
+
+$$
+S(3\pi/2)=-I_2/2,\qquad \Delta_g r(\gamma(3\pi/2))=-1.
+$$
 <!-- solution-end -->
 
 <a id="ex-rcg3-a03"></a>
@@ -657,7 +691,14 @@ $0<t<\pi$ では両対角成分が非零なので $J$ は可逆です。[対数�
 $$
 S=J'J^{-1}=\operatorname{diag}(\cot t,1/t),
 \qquad m=\operatorname{tr}S=\cot t+1/t.
-$$この区間で球面測地線は一意な最短測地線で、積でも直線方向に余計に動いて短くなることはありません。切断時刻は $\pi$ です。
+$$この区間で球面測地線は一意な最短測地線です。積の任意の競合曲線を $(\alpha(\tau),z(\tau))$ と書けば、その長さは
+
+$$
+\int \sqrt{|\dot\alpha|^2+|\dot z|^2}\,d\tau
+\ge \int |\dot\alpha|\,d\tau\ge t.
+$$
+
+等号なら直線成分は一定で、球面成分は最短曲線です。従って積でも最短測地線は一意です。$t=\pi$ で球面は対蹠点となり、それより先では球面上で短い経路を取れるので、積の切断時刻も $\pi$ です。
 
 $d=2$、$\operatorname{Ric}(\dot\gamma,\dot\gamma)=1=dk$ で、模型の正の区間は $0<t<\sqrt2\pi$。従って [Laplace 比較定理](#thm-rcg3-laplacian-comparison) を使えます。
 
