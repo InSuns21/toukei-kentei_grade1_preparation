@@ -10,7 +10,9 @@
 
 ### 符号と縮約を固定する
 
-$(M,g)$ を $n\ge2$ 次元の [Riemann 多様体](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)、$\nabla$ をその [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)とします。[曲率作用素・Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature)の規約をそのまま使います。まず $X,Y,Z,W$ は滑らかなベクトル場とし、$\nabla_X$ は $X$ 方向の共変微分、$[X,Y]$ は [Lie 括弧](../../GEO/GEO5/index.md#def-geo5-lie-bracket)です。
+$(M,g)$ を $n\ge2$ 次元の [Riemann 多様体](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)、$\nabla$ をその [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)とします。
+
+[曲率作用素・Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature)の規約をそのまま使います。まず $X,Y,Z,W$ は滑らかなベクトル場とします。$\nabla_X$ は $X$ 方向の共変微分、$[X,Y]$ は [Lie 括弧](../../GEO/GEO5/index.md#def-geo5-lie-bracket)です。
 
 $$
 R(X,Y)Z=\nabla_X\nabla_Y Z-\nabla_Y\nabla_X Z-\nabla_{[X,Y]}Z,
@@ -20,7 +22,11 @@ $$
 \operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W).
 $$
 
-[曲率作用素のテンソル性](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)により、これらの値は点 $p$ での接ベクトルだけで決まります。以下、同じ記号でその点での曲率を表し、$g$ も $g_p$ を表すものとします。点 $p$ で正規直交基底 $e_1,\ldots,e_n$ を選びます。和の添字は特に断らない限り $1$ から $n$ までです。[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)は二次元部分空間 $\sigma=\operatorname{span}\{u,v\}$ に対し
+[曲率作用素のテンソル性](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)により、これらの値は点 $p$ での接ベクトルだけで決まります。以下、同じ記号でその点での曲率を表し、$g$ も $g_p$ を表すものとします。
+
+点 $p$ で正規直交基底 $e_1,\ldots,e_n$ を選びます。和の添字は特に断らない限り $1$ から $n$ までです。
+
+[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)は二次元部分空間 $\sigma=\operatorname{span}\{u,v\}$ に対し
 
 $$
 K(\sigma)=\frac{\operatorname{Rm}(u,v,v,u)}
@@ -282,7 +288,47 @@ $$
 (\partial_B g_{CD}+\partial_C g_{BD}-\partial_D g_{BC}).
 $$
 
-ここでは $A,B,C,D$ は両方の座標を走る添字で、$g^{AD}$ は $G^{-1}$ の成分です。$\Gamma^A_{BC}$ は $\nabla_{\partial_B}\partial_C$ の $\partial_A$ 成分を表します。各因子の計量行列は正定値なので可逆であり、逆行列もブロック対角です。偏微分 $\partial_A$ は他の座標を固定した微分です。例えば $\partial_\alpha g_{ij}$ は $y^\alpha$ で第一因子の計量成分を微分するため0です。例えば $A=i,B=j,C=\alpha$ なら $D$ は第一因子の添字のみで、$g_{\alpha D}=g_{j\alpha}=0$、$\partial_\alpha g_{jD}=0$ なので $\Gamma^i_{j\alpha}=0$ です。$A=\alpha,B=i,C=j$ の場合も $D$ は第二因子のみで、最初の二項は混合成分の微分、最後は $\partial_D g_{ij}=0$ です。下の二添字については Christoffel 係数公式の対称性があるので、$B,C$ を交換した場合も0です。第一因子と第二因子を交換しても同じ理由で0になります。全添字が同じ因子ならその因子の接続係数が残ります。
+ここでは $A,B,C,D$ は両方の座標を走る添字で、$g^{AD}$ は逆行列の成分です。各因子の計量行列は正定値なので可逆であり、
+
+$$
+G^{-1}=\begin{pmatrix}(G^{(1)})^{-1}&0\\0&(G^{(2)})^{-1}\end{pmatrix}.
+$$
+
+接続係数の意味は
+
+$$
+\nabla_{\partial_B}\partial_C=\sum_A\Gamma^A_{BC}\partial_A
+$$
+
+です。偏微分は他の座標を固定した微分です。例えば第一因子の計量成分を第二因子の座標 $y^\alpha$ で微分すると
+
+$$
+\partial_\alpha g_{ij}=0.
+$$
+
+まず上の添字が第一因子、下の添字が異なる因子の場合を計算します。逆行列の混合成分は0なので、和は第一因子の添字 $k$ だけに限られます。
+
+$$
+\begin{aligned}
+\Gamma^i_{j\alpha}
+&=\frac12\sum_k g^{ik}
+(\partial_j g_{\alpha k}+\partial_\alpha g_{jk}-\partial_k g_{j\alpha})\\
+&=0.
+\end{aligned}
+$$
+
+第一・第三項は混合計量成分が恒等的に0であり、第二項は別因子の座標微分なので0です。
+
+上の添字が第二因子、下の添字がともに第一因子の場合も、第二因子の添字 $\beta$ についてだけ和を取ります。
+
+$$
+\Gamma^\alpha_{ij}
+=\frac12\sum_\beta g^{\alpha\beta}
+(\partial_i g_{j\beta}+\partial_j g_{i\beta}-\partial_\beta g_{ij})
+=0.
+$$
+
+最初の二項は混合成分の微分、最後は別因子の座標微分です。下の二添字を交換しても Christoffel 係数公式の対称性から0です。第一因子と第二因子を交換しても同じ理由で0になります。全添字が同じ因子ならその因子の接続係数が残ります。
 
 [曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)では、$R(\partial_B,\partial_C)\partial_D=\sum_A R^A{}_{DBC}\partial_A$ と書くと
 
