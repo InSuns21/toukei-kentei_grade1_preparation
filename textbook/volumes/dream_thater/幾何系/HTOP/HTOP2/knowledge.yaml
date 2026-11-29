@@ -1,0 +1,54 @@
+chapter: HTOP2
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP1, ATOP5]
+forward_references: []
+concepts:
+  - id: htop.fiber
+    name: ファイバー
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
+  - id: htop.total-space
+    name: 全空間
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
+  - id: htop.base-space
+    name: 底空間
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
+  - id: htop.serre-fibration
+    name: Serreファイブレーション
+    kind: definition
+    introduction: formal
+    requires: [atop.lift, atop.path-homotopy]
+  - id: htop.horn-lifting
+    name: 固定面付き持上げ
+    kind: lemma
+    introduction: formal
+    requires: [htop.serre-fibration, htop.relative]
+  - id: htop.local-product-lifting
+    name: 局所積表示からの持上げ性
+    kind: theorem
+    introduction: formal
+    requires: [htop.serre-fibration, atop.lebesgue-number, atop.covering-map-recap]
+  - id: htop.fibration-relative-isomorphism
+    name: ファイブレーションの相対類と底空間
+    kind: theorem
+    introduction: formal
+    requires: [htop.horn-lifting, htop.relative, htop.absolute, htop.group]
+  - id: htop.fibration-connecting
+    name: ファイブレーションの接続写像
+    kind: definition
+    introduction: formal
+    requires: [htop.fibration-relative-isomorphism, htop.boundary]
+  - id: htop.fibration-long-exact
+    name: ファイブレーションのホモトピー長完全列
+    kind: theorem
+    introduction: formal
+    requires: [htop.fibration-connecting, htop.exact]
