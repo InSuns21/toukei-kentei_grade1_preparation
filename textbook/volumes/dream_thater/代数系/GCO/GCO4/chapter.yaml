@@ -1,0 +1,29 @@
+id: GCO4
+title: "Kummer理論・Brauer群・局所不変写像"
+volume: foundations
+status: supplementary
+prerequisites: [GCO3, ANF15]
+official_scope: []
+learning_objectives:
+  - べき根のずれから乗法群のKummer同型を構成しHilbert 90を用いて全射性を証明する
+  - 中心単純代数のBrauer群と二次Galoisコホモロジーの対応を説明する
+  - 巡回代数の余サイクルを構成しノルム商との同型を証明する
+  - 非分岐巡回代数の局所不変量を算術的Frobeniusの規約で計算する
+  - 制限と余制限の規格化を区別し分解条件を判定する
+definitions:
+  - { id: GCO4-DEF-01, name: "1のn乗根のGalois加群" }
+  - { id: GCO4-DEF-02, name: "中心単純代数" }
+  - { id: GCO4-DEF-03, name: "Brauer群" }
+  - { id: GCO4-DEF-04, name: "巡回代数" }
+theorems:
+  - { id: GCO4-THM-01, name: "乗法群のKummer同型" }
+  - { id: GCO4-THM-02, name: "Brauer群と二次Galoisコホモロジーの同定" }
+  - { id: GCO4-THM-03, name: "巡回代数とノルム商" }
+  - { id: GCO4-THM-04, name: "局所不変写像" }
+  - { id: GCO4-PROP-05, name: "局所不変写像と余制限" }
+canonical_examples: [有理数の平方類, 行列代数の零類, 非分岐二次巡回代数, 局所次数倍と余制限]
+problem_patterns: [GCO4-A01, GCO4-A02, GCO4-A03, GCO4-A04, GCO4-B01, GCO4-B02, GCO4-B03, GCO4-B04, GCO4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 2 }
