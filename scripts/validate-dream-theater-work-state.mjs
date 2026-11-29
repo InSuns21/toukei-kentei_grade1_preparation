@@ -4,18 +4,13 @@ import os from 'node:os';
 import path from 'node:path';
 import YAML from 'yaml';
 
-// A series name can contain an internal digit (M3T, M4T, ...).
-// Preserve the existing leading-letter convention for legacy mixed manifests,
-// e.g. CAT1-01 -> CAT and U3-01 -> U. Only accept a digit-containing
-// series prefix when it is the declared manifest ID followed by a lecture number.
+import {courseForChapterId} from './lib/dream-theater-chapter-paths.mjs';
+
+// Match the public path rule and require an internal-digit course prefix to
+// belong to the declared series (rather than silently accepting a typo).
 function courseFor(id, seriesId) {
-  if (id.startsWith('F0-')) return 'F0';
-  if (typeof seriesId === 'string' &&
-      /^[A-Z]+[0-9]+[A-Z][A-Z0-9]*$/.test(seriesId) &&
-      id.startsWith(seriesId) && /^[0-9]+$/.test(id.slice(seriesId.length))) {
-    return seriesId;
-  }
-  return /^[A-Z]+/.exec(id)?.[0] ?? '';
+  const course = courseForChapterId(id);
+  return /[0-9][A-Z]/.test(course) && course !== seriesId ? null : course;
 }
 
 // The shared router contains configuration only; each series manifest owns progress.
@@ -139,7 +134,7 @@ function selfTest() {
   assert.equal(courseFor('U3-01', 'U3'), 'U');
   assert.equal(courseFor('GEO3A', 'GEO'), 'GEO');
   assert.equal(courseFor('F0-00A', 'F0'), 'F0');
-  assert.equal(courseFor('M3T1', 'M4T'), 'M');
+  assert.equal(courseFor('M3T1', 'M4T'), null);
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dt-series-router-'));
   const write = (file, content) => {
     const full = path.join(root, file);
