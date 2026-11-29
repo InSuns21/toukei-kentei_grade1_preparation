@@ -72,7 +72,20 @@ $$
 
 ここで $q\ge1$ なので各 $q^j$ を $q^{\ell-1}$ で上から抑えた。$\gamma<1$ より $D/m\to0$。軸数 $A=2(m+D-1)$ は $A/m\to2$ を満たす。
 
-各ラベルで [専用・補助軸クエリ](../FFT20/index.md#def-fft20-address-query) を $m$ 個、補助軸を片側 $D-1$ 本として作る。$d=m+D-1$ とすれば全軸数は $A=2d$。共通座標変換は $\mathcal S=D_\ell^{\otimes Af}$ であり、各クエリは対角位相行列 $M_j$ により $Q_j=\mathcal S^{-1}M_j\mathcal S$ と表される。位相は $\ell$ 乗根なので [共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) の条件を満たす。
+各ラベルで [専用・補助軸クエリ](../FFT20/index.md#def-fft20-address-query) を $m$ 個、補助軸を片側 $D-1$ 本として作る。片側の軸数と全軸数は
+
+$$
+d=m+D-1,\qquad A=2d
+$$
+
+となる。共通座標変換と、対角位相行列 $M_j$ による各クエリの表示は
+
+$$
+\mathcal S=D_\ell^{\otimes Af},\qquad
+Q_j=\mathcal S^{-1}M_j\mathcal S
+$$
+
+である。位相は $\ell$ 乗根なので [共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) の条件を満たす。
 
 [同時スペクトル修復](../FFT19/index.md#thm-fft19-simultaneous-repair) をこの系に適用する。各ラベルの一括幅 $R$ と [素数冪の有限自由円分拡大](../FFT16/index.md#def-fft16-cyclotomic-extension)（元の環上の固定有限基底で各元を一意に表せる環拡大）は $\ell,m$ にだけ依存する。行番号の固定係数行列とクエリの冪の線形結合を一段とする [クエリの行列ペンシル](../FFT16/index.md#def-fft16-pencil) の段数は $O_\ell(\sqrt{m\log_2(2m)})$ である。
 
@@ -110,9 +123,11 @@ m^{1/2+\delta}\sqrt{\log_2(2m)}+Am^{-3}
 \right).
 $$
 
-これを $A^\theta$ で割る。$A/m\to2$ かつ $1/2+\delta-\theta<0$ だから第一項の比は0に収束する。第二項の比も $A=O(m)$ より0に収束する。従って合同条件を満たす十分大きい $m$ で、全段の呼出し数を $Rq^L A^\theta$ より小さくする一様な上界が得られる。呼出し数は整数なので、その上界の床を $\sigma_0$ としてよい（必要なら上界を正に取る）。ここで $m,L,q,D,R,A$ と $\sigma_0$ は固定する。これらを決める計算は $f$ に依存しない。
+これを $A^\theta$ で割る。$A/m\to2$ かつ $1/2+\delta-\theta<0$ だから第一項の比は0に収束する。第二項の比も $A=O(m)$ より0に収束する。従って合同条件を満たす十分大きい $m$ で、全段の呼出し数を $Rq^L A^\theta$ より小さくする一様な上界が得られる。呼出し数は整数なので、その上界の床を $\sigma_0$ としてよい（必要なら上界を1以上に取る）。
 
-[クエリ積からのテンソル冪Fourier変換](../FFT20/index.md#thm-fft20-product-fourier) を $d=m+D-1$、$A=2d$ として適用する。$m\equiv1\pmod\ell$ を満たしているので、積 $F=Q_1\cdots Q_m$ と対角位相写像 $L_{\rm ph}$（FFT20の $L$）、半分交換 $P$ について
+ここで $m,L,q,D,R,A$ と $\sigma_0$ は固定する。これらを決める計算は $f$ に依存しない。
+
+[クエリ積からのテンソル冪Fourier変換](../FFT20/index.md#thm-fft20-product-fourier) を $d=m+D-1$、$A=2d$ として適用する。$m\equiv1\pmod\ell$ を満たしている。積を $F=Q_1\cdots Q_m$ とし、対角位相写像 $L_{\rm ph}$（FFT20の $L$）と半分交換 $P$ を用いると
 
 $$
 F=\ell^{-df}L_{\rm ph}P D_\ell^{\otimes Af}L_{\rm ph}
@@ -146,7 +161,17 @@ $$
 固定個数の行に対する線形演算、対角倍、住所の置換は [ペンシル一段の軸変換呼出し数](../FFT21/index.md#thm-fft21-pencil-cost) の住所評価により $O_{\ell,\theta}(\ell^{Af})$ で済む。基底展開は定数倍、正規化の冪は反復二乗法で $O(1+\log f)$ 回で構成できるので同じ評価に吸収される。以上の有限表、根の冪、行列、整数の選択は全て有限の計算で構成できる。必要なら $\theta$ より小さい有理数を選んで節約を作れば、実数の比較を計算機の入力に要求する必要もない。
 <!-- proof-end -->
 
-例えば $\ell=2$ で拡大環が $\mathbb Z[1/2,i]$ なら、$\zeta=-1$、$i^2=-1$ である。任意の元は $a+bi$（$a,b\in\mathbb Z[1/2]$）に整理でき、実部と虚部がともに0なら $a=b=0$ なので表示は一意である。これが有限自由基底 $1,i$ の条件を確認する。$i(a+bi)=-b+ai$ なので、基底における係数倍は $(a,b)\mapsto(-b,a)$。一桁の有限Fourier変換は
+例えば $\ell=2$ で拡大環が $\mathbb Z[1/2,i]$ なら、$\zeta=-1$、$i^2=-1$ である。
+
+任意の元は $a+bi$（$a,b\in\mathbb Z[1/2]$）に整理でき、実部と虚部がともに0なら $a=b=0$ なので表示は一意である。これが有限自由基底 $1,i$ の条件を確認する。係数倍は
+
+$$
+i(a+bi)=-b+ai
+\quad\Longrightarrow\quad
+(a,b)\mapsto(-b,a)
+$$
+
+となる。一桁の有限Fourier変換は
 
 $$
 (a+bi,c+di)\mapsto
