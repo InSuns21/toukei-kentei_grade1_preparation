@@ -8,7 +8,11 @@
 
 例えば平面の円板の面積は $\pi R^2$、半径1の球面上の測地円板の面積は $2\pi(1-\cos R)$（$0<R<\pi$）です。球面では遠くへ進むと経線が再び集まり、最後には反対側の極へ到達します。極座標の積分をそのまま無限に続けることはできません。平坦な円柱でも、曲率は0なのに円周を半周した点で最短経路が合流します。
 
-以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では係数 $\sqrt{\det(g_{ij})}$ （正の値）を Lebesgue 測度に掛けて体積を測ります。座標を $x$ から $y$ に替え、$A=(\partial x^i/\partial y^j)$ とすると計量行列は $G_y=A^{\mathsf T}G_xA$ です。従って
+以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。
+
+$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では係数 $\sqrt{\det(g_{ij})}$ （正の値）を Lebesgue 測度に掛けて体積を測ります。
+
+座標を $x$ から $y$ に替え、それぞれの計量行列を $G_x,G_y$、座標変換の微分行列を $A=(\partial x^i/\partial y^j)$ とします。計量の双線形性により $G_y=A^{\mathsf T}G_xA$ です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) により
 
 $$
 \sqrt{\det G_y}=|\det A|\sqrt{\det G_x}.
@@ -22,13 +26,15 @@ $S_p=\{u\in T_pM:g_p(u,u)=1\}$ は接空間の単位球面です。接空間の�
 
 放射測地線 $\gamma_u(t)=\exp_p(tu)$ を考えます。[切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とします。これは放射測地線が最短であり続ける時刻の上限で、無限大も許します。有限の切断時刻で到達する点全体が [切断点集合](../../GEO/GEO15/index.md#def-geo15-cut-point-locus) です。まず $0<t<c_p(u)$ に限定します。この区間では共役点がなく、指数写像が退化しないことを [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) で確認しました。
 
-角度を微小に変化させたときのずれは、前講の [放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) $J_u(t)$ で表せます。初期法空間 $u^\perp$ の正規直交基底 $w_1,\ldots,w_d$ を放射測地線に沿って平行移動した基底を $E_1(t),\ldots,E_d(t)$ とします。これらは速度に直交する法空間の正規直交基底です。角度の初期変化 $w=\sum_i v_iw_i$ に対応する Jacobi 場の成分は $J_u(t)v$ なので、実際の接ベクトルは
+角度を微小に変化させたときのずれは、前講の [放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) $J_u(t)$ で表せます。
+
+初期法空間 $u^\perp$ の正規直交基底 $w_1,\ldots,w_d$ を放射測地線に沿って平行移動した基底を $E_1(t),\ldots,E_d(t)$ とします。これらは速度に直交する法空間の正規直交基底です。角度の初期変化 $w=\sum_i v_iw_i$ の成分を $v=(v_1,\ldots,v_d)^{\mathsf T}$ とします。対応する Jacobi 場の成分は $J_u(t)v$ なので、実際の接ベクトルは
 
 $$
 Y_w(t)=\sum_{j=1}^d(J_u(t)v)_jE_j(t).
 $$
 
-ここで $v=(v_1,\ldots,v_d)^{\mathsf T}$ です。つまり $J_u(t)$ の第 $i$ 列は初期変化 $w_i$ に対応する場の成分です。角度方向の小さな平行六面体の体積倍率は、この正規直交基底での行列式の絶対値で測れます。以下、プライムは $u$ を固定した時刻 $t$ に関する微分、$\dot\gamma_u=d\gamma_u/dt$ は測地線の速度を表します。
+つまり $J_u(t)$ の第 $i$ 列は初期変化 $w_i$ に対応する場の成分です。角度方向の小さな平行六面体の体積倍率は、この正規直交基底での行列式の絶対値で測れます。以下、プライムは $u$ を固定した時刻 $t$ に関する微分、$\dot\gamma_u=d\gamma_u/dt$ は測地線の速度を表します。
 
 <a id="def-rcg4-polar-density"></a>
 
@@ -51,7 +57,17 @@ $$
 \qquad(t\downarrow0).
 $$
 
-切断時刻の手前では $J_u$ は可逆であり、[行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) よりその行列式は0になりません。始点近くで正なので連続性から全区間で $D_p>0$ です。初期法基底を直交行列 $O$ で取り替えると、平行基底も同じ $O$ で変わり、新しい行列は $O^{\mathsf T}J_u O$ になります。その行列式は $\det(O)^2\det J_u=\det J_u$ なので定義は基底に依存しません。
+切断時刻の手前では $J_u$ は可逆であり、[行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) よりその行列式は0になりません。始点近くで正なので連続性から全区間で $D_p>0$ です。
+
+初期法基底を直交行列 $O$ で取り替えると、平行基底も同じ $O$ で変わります。新しい基底での初期成分 $v_{\rm new}$ は旧基底では $Ov_{\rm new}$ であり、場の旧成分は $J_u Ov_{\rm new}$ です。これを新基底の成分へ戻すと $O^{\mathsf T}J_u Ov_{\rm new}$ になります。
+
+[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と $O^{\mathsf T}O=I_d$ から
+
+$$
+\det(O^{\mathsf T}J_u O)=\det(O)^2\det J_u=\det J_u.
+$$
+
+従って定義は基底に依存しません。
 
 <!-- definition-example-start: def-rcg4-polar-density -->
 **定義の確認**
@@ -98,7 +114,7 @@ $$
 
 $U=\{(t,u):0<t<c_p(u)\}$ と置きます。[距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) とその証明から、$F|_U$ は基点と切断点集合を除いた開集合への全単射であり、各点の近傍で滑らかな逆を持ちます。実際、最短初速度が一意で指数写像の微分が可逆な点では、近傍の最短初速度も局所逆写像から得られます。この近傍の初速度はすべて切断時刻より前なので、$U$ 自身も開集合です。局所逆をつなげれば $F|_U$ は微分同相です。
 
-**体積要素。** $u$ で球面に接する正規直交基底を $w_1,\ldots,w_d$ とします。球面接空間は $u^\perp$ です。$u$ を固定して $t$ で微分すると $\partial_t F(t,u)=\dot\gamma_u(t)$ です。一方、$t$ を固定して角度方向 $w_i$ に微分すると、[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) により、角度方向の微分は
+**体積要素。** $u$ で球面に接する正規直交基底を $w_1,\ldots,w_d$ とします。球面接空間は $u^\perp$ です。$u$ を固定して $t$ で微分すると $\partial_t F(t,u)=\dot\gamma_u(t)$ です。一方、$t$ を固定した角度方向の微分は、[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) により
 
 $$
 dF_{(t,u)}(0,w_i)=(d\exp_p)_{tu}(tw_i).
@@ -212,7 +228,16 @@ $$
 <!-- proof-start -->
 ### 証明
 
-**方向ごとの密度比較。** $0<t<\min(c_p(u),L_k)$ では $D_p>0$ です。[RCG3 の行列式の対数微分の計算](../RCG3/index.md#ex-rcg3-c01) により $(\log D_p)'=\operatorname{tr}S=\Delta_g r$ です。ここで $S=J_u'J_u^{-1}$ は [放射 Jacobi テンソルの対数微分](../RCG3/index.md#def-rcg3-radial-shape-operator)、$r=d_g(p,\cdot)$ は点を変数とする距離関数です。$\Delta_g r$ は $\gamma_u(t)$ で評価した Laplace–Beltrami 作用素の値を略記しています。一方、$(\log D_p)'=\partial_t\log D_p(t,u)$ は方向 $u$ を固定した一変数微分です。
+**方向ごとの密度比較。** $0<t<\min(c_p(u),L_k)$ では $D_p>0$ です。$S=J_u'J_u^{-1}$ は [放射 Jacobi テンソルの対数微分](../RCG3/index.md#def-rcg3-radial-shape-operator)、$r=d_g(p,\cdot)$ は点を変数とする距離関数です。
+
+[RCG3 の行列式の対数微分の計算](../RCG3/index.md#ex-rcg3-c01) と距離 Hessian の跡表示により
+
+$$
+\partial_t\log D_p(t,u)=\operatorname{tr}S(t)
+=(\Delta_g r)(\gamma_u(t)).
+$$
+
+左辺は方向 $u$ を固定した時刻微分であり、右辺は点を変数とする Laplace–Beltrami 作用素を放射測地線上で評価した値です。以下、これらをそれぞれ $(\log D_p)'$、$\Delta_g r$ と略記します。
 
 [Laplace 比較定理](../RCG3/index.md#thm-rcg3-laplacian-comparison) を各時刻 $t$ に適用します。速度は単位長なので仮定から $\operatorname{Ric}(\dot\gamma_u,\dot\gamma_u)\ge dk$ です。よって
 
@@ -398,12 +423,29 @@ $$
 
 従って $\operatorname{Ric}_{\widetilde g}\ge dk g=(dk/\lambda^2)\widetilde g$ です。
 
-模型の比較関数について $\widetilde s(t)=\lambda s_k(t/\lambda)$ と置きます。微分して $\widetilde s'(t)=s_k'(t/\lambda)$、さらに $\widetilde s''(t)=s_k''(t/\lambda)/\lambda$ です。元の方程式 $s_k''=-ks_k$ を代入すると $\widetilde s''=-(k/\lambda^2)\widetilde s$。初期条件は0と1なので一意性から $\widetilde s=s_{k/\lambda^2}$ です。
-
-$t=\lambda z$ で模型球体積の積分を変数変換します。正曲率の場合の上端も $L_{k/\lambda^2}=\lambda L_k$ になるため、
+模型の [比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) について $\widetilde s(t)=\lambda s_k(t/\lambda)$ と置きます。$\lambda$ は定数で、連鎖律により
 
 $$
-v_{k/\lambda^2}(R)=\lambda^n v_k(R/\lambda).
+\widetilde s'(t)=\lambda s_k'(t/\lambda)\frac1\lambda=s_k'(t/\lambda),
+\qquad
+\widetilde s''(t)=\frac1\lambda s_k''(t/\lambda).
+$$
+
+元の方程式 $s_k''=-ks_k$ を代入すると
+
+$$
+\widetilde s''(t)=-\frac{k}{\lambda}s_k(t/\lambda)
+=-\frac{k}{\lambda^2}\widetilde s(t).
+$$
+
+初期条件も $\widetilde s(0)=0$、$\widetilde s'(0)=1$ なので一意性から $\widetilde s=s_{k/\lambda^2}$ です。
+
+$t=\lambda z$ で模型球体積の積分を変数変換します。$\lambda>0$ なので単調な変数変換であり、$dt=\lambda\,dz$ です。正曲率の場合の上端も $L_{k/\lambda^2}=\lambda L_k$ になるため、
+
+$$
+v_{k/\lambda^2}(R)
+=\omega_d\lambda^{d+1}\int_0^{\min(R/\lambda,L_k)}s_k(z)^d\,dz
+=\lambda^n v_k(R/\lambda).
 $$
 
 球体積の変換式をこの式で割ると最後の等式が得られます。
