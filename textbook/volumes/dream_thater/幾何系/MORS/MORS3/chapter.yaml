@@ -1,0 +1,26 @@
+id: MORS3
+title: "埋込み・はめ込み・Whitney の埋め込み定理の役割"
+volume: foundations
+status: supplementary
+prerequisites: [MORS2, GEO3]
+official_scope: []
+learning_objectives:
+  - はめ込み・単射はめ込み・埋め込みの違いを微分と逆写像から判定できる
+  - 固有性とコンパクト性を利用して単射はめ込みから埋め込みを得られる
+  - 埋め込みの像の部分多様体構造と接空間を導ける
+  - Whitney の弱定理と強定理の仮定・次元・存在主張を区別できる
+  - 異なる二点の一致集合の横断性と次元を計算できる
+definitions:
+  - { id: MORS3-DEF-01, name: 固有写像 }
+theorems:
+  - { id: MORS3-THM-01, name: 固有な単射はめ込みは埋め込み }
+  - { id: MORS3-THM-02, name: 埋め込みの像 }
+  - { id: MORS3-THM-03, name: Whitney の弱埋め込み定理 }
+  - { id: MORS3-THM-04, name: Whitney の強埋め込み定理 }
+  - { id: MORS3-THM-05, name: 異なる二点の一致集合の次元 }
+canonical_examples: [放物線のグラフ, 8の字曲線, 非固有な単射はめ込み, 球面の埋め込み]
+problem_patterns: [MORS3-A01, MORS3-A02, MORS3-A03, MORS3-A04, MORS3-B01, MORS3-B02, MORS3-B03, MORS3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
