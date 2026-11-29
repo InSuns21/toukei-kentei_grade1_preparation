@@ -1,0 +1,45 @@
+id: "CYC3"
+title: "固有pushforward・平坦pullback・次数と射影公式"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC1
+  - CYC2
+  - AG3-12
+official_scope: []
+learning_objectives:
+  - 固有射によるサイクルの像の次元と関数体次数を計算できる
+  - 平坦射の相対次元と逆像の局所長を計算できる
+  - 両演算が有理同値に降りる論証を再構成できる
+  - 零次元サイクルの次数と有限局所自由射の押し戻しを計算できる
+  - 線束による因子版射影公式を次元落ちも含めて証明できる
+definitions:
+  - { id: CYC3-DEF-01, name: 固有射 }
+  - { id: CYC3-DEF-02, name: 固有pushforward }
+  - { id: CYC3-DEF-03, name: スキームの基本サイクル }
+  - { id: CYC3-DEF-04, name: 平坦pullback }
+  - { id: CYC3-DEF-05, name: 零次元サイクルの次数 }
+theorems:
+  - { id: CYC3-PROP-01, name: 固有pushforwardの合成 }
+  - { id: CYC3-THM-01, name: 固有pushforwardと有理同値 }
+  - { id: CYC3-LEM-01, name: 一次元局所環の重複度付き長さ }
+  - { id: CYC3-THM-02, name: 平坦pullbackと有理同値 }
+  - { id: CYC3-PROP-02, name: 有限局所自由射の押し戻し }
+  - { id: CYC3-THM-03, name: 線束による因子版射影公式 }
+canonical_examples:
+  - 射影直線の二乗写像と重複度
+  - 平坦な節点ファイバー
+  - 縮約成分を含む因子版射影公式
+problem_patterns:
+  - CYC3-A1
+  - CYC3-A2
+  - CYC3-A3
+  - CYC3-A4
+  - CYC3-B1
+  - CYC3-B2
+  - CYC3-B3
+  - CYC3-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 12, exercises: 7, review: 4 }
