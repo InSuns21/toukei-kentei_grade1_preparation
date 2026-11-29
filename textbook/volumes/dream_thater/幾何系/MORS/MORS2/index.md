@@ -25,7 +25,10 @@ $$
 > $M$ に境界がある場合も全接空間を使って同じ条件を定義し、境界制限については $T_p\partial M$ を定義域の接空間として別に判定する。
 <!-- formal-statement-end -->
 
-例えば $f(t)=(t,t^2)$ と $Z=\{(x,0):x\in\mathbb R\}$ では、逆像は $t=0$ のみです。[曲線から接ベクトルを得る方法](../../GEO/GEO2/index.md#thm-geo2-curve-derivation-equivalence) を使うと $df_0(v)=(v,0)$、$T_{(0,0)}Z=\mathbb R(1,0)$ なので和は一次元で、平面全体に達しません。$g(t)=(t,t)$ なら逆像はやはり $0$ ですが、
+<!-- definition-example-start: def-mors2-transversality -->
+**定義の確認**
+
+滑らかな写像 $f,g:\mathbb R\to\mathbb R^2$ を考えます。例えば $f(t)=(t,t^2)$ と $Z=\{(x,0):x\in\mathbb R\}$ では、逆像は $t=0$ のみです。[曲線から接ベクトルを得る方法](../../GEO/GEO2/index.md#thm-geo2-curve-derivation-equivalence) を使うと $df_0(v)=(v,0)$、$T_{(0,0)}Z=\mathbb R(1,0)$ なので和は一次元で、平面全体に達しません。$g(t)=(t,t)$ なら逆像はやはり $0$ ですが、
 
 $$
 dg_0(v)=(v,v),\qquad
@@ -33,6 +36,7 @@ dg_0(v)=(v,v),\qquad
 $$
 
 となり、任意の平面ベクトルを和で表せます。したがって $g\pitchfork Z$ です。点 $Z=\{q\}$ では接空間が零なので横断性は微分の全射性、すなわち [正則値](../../GEO/GEO3/index.md#def-geo3-regular-critical) の条件に戻ります。
+<!-- definition-example-end -->
 
 ## 2. 逆像の余次元と接空間
 
@@ -112,7 +116,22 @@ $$
 > を満たすとき、$A$ と $B$ は横断的に交わるという。
 <!-- formal-statement-end -->
 
-三次元空間で $A=\{z=0\}$、$B=\{x=0\}$ を考えます。交点上で $T_pA$ は $e_1,e_2$、$T_pB$ は $e_2,e_3$ が張ります（$e_i$ は標準基底）。和は三次元全体、共通部分は $e_2$ が張る直線です。実際、交叉は $y$ 軸です。
+<!-- definition-example-start: def-mors2-transverse-intersection -->
+**定義の確認**
+
+三次元空間で $A=\{z=0\}$、$B=\{x=0\}$ を考えます。両方とも座標平面なので境界のない埋め込み部分多様体です。共通点はすべて $p=(0,y,0)$ の形です。
+
+$e_i$ を標準基底とすると、各共通点で
+
+$$
+T_pA=\operatorname{span}(e_1,e_2),\qquad
+T_pB=\operatorname{span}(e_2,e_3)
+$$
+
+です。これは平面内の座標方向に沿う曲線の速度から得られます。任意の $(u,v,w)\in\mathbb R^3$ は $(u,v,0)+(0,0,w)$ と分解でき、第一項は前者、第二項は後者の接空間に属します。
+
+よって接空間の和は周囲全体であり、すべての共通点で横断性が成立します。共通部分は $e_2$ が張る直線です。実際、交叉は $y$ 軸です。
+<!-- definition-example-end -->
 
 <a id="thm-mors2-intersection-dimension"></a>
 
