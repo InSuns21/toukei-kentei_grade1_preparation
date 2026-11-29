@@ -301,7 +301,7 @@ $c\notin E_{\mathrm{int}}\cup E_{\partial}$ なら、内部のすべての逆像
 - Level: A
 - 狙い: 臨界点を計算してから像を取る。
 
-$f:\mathbb R\to\mathbb R$、$f(x)=x^3-x$ の臨界点と臨界値をすべて求め、正則値の集合を示せ。
+$f:\mathbb R\to\mathbb R$、$f(x)=x^3-x$ について、臨界点をすべて求めよ。さらにそれらの像から臨界値を決定し、正則値の集合を示せ。
 
 <!-- solution-start -->
 **詳細解答**
