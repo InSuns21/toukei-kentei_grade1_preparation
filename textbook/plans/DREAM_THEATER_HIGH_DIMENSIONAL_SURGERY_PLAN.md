@@ -6,7 +6,7 @@
 
 入口候補: CBO、HTOP7–14、GBG20–24（特性類）。
 
-[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)・[HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)の必要箇所を利用。SURG1–4は全CBOを待たずframing等から先行可。n=5、TOP/PL/DIFFを区別。
+[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)・[HTOP](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)の必要箇所を利用。SURG1–4は全CBOを待たずframing等から先行可。n=5、TOP/PL/DIFFを区別。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
