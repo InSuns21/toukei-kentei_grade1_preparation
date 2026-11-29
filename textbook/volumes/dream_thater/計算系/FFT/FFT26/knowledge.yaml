@@ -1,0 +1,31 @@
+chapter: FFT26
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT25, ACOMP21, MMX6]
+forward_references: []
+concepts:
+  - id: finite-fourier.restored-workspace
+    name: 補助座標を復元する操作列
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.composed-addition
+    name: 補助座標を復元する合成加算
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.restored-workspace]
+  - id: finite-fourier.toeplitz-addition
+    name: 巡回行列を経由するToeplitz加算
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.composed-addition]
+  - id: finite-fourier.series-conjugacy
+    name: 切断級数の共役分解
+    kind: lemma
+    introduction: formal
+    requires: [algebraic-complexity.power-series, matrix-exponent.truncated-polynomial, finite-fourier.triangular-toeplitz-inverse]
+  - id: finite-fourier.occupied-workspace-factor
+    name: 使用中の補助座標を用いる一因子の操作列
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.toeplitz-addition, finite-fourier.series-conjugacy, finite-fourier.geometric-newton-factorization]

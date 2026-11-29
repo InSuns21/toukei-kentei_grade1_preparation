@@ -1,0 +1,31 @@
+chapter: MORS13
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS12, ATOP22]
+forward_references: []
+concepts:
+  - id: mors.unstable-disk-compactification
+    name: 不安定多様体の円板コンパクト化
+    kind: theorem
+    introduction: formal
+    requires: [mors.unstable-manifold, mors.morse-smale-condition, mors.trajectory-sign]
+  - id: mors.flow-cell-decomposition
+    name: 下降流による胞体分解
+    kind: theorem
+    introduction: formal
+    requires: [mors.unstable-disk-compactification, mors.trajectory-space-dimension, atop.finite-cw-complex]
+  - id: mors.morse-singular-comparison
+    name: Morse ホモロジーと特異ホモロジーの比較
+    kind: theorem
+    introduction: formal
+    requires: [mors.flow-cell-decomposition, mors.morse-homology, atop.cellular-incidence, atop.cellular-homology]
+  - id: mors.morse-rank-identity
+    name: Morse 鎖群の階数恒等式
+    kind: theorem
+    introduction: formal
+    requires: [mors.morse-singular-comparison, mors.morse-boundary-square-zero]
+  - id: mors.morse-inequalities
+    name: Morse 不等式
+    kind: theorem
+    introduction: formal
+    requires: [mors.morse-rank-identity, mors.morse-smale-regularization, atop.cellular-euler-characteristic]

@@ -106,7 +106,7 @@ chapters:
     title: "等比格子上の評価・Newton基底・Vandermondeと三角Toeplitzへの分解（Lemma 6.2）、逆変換の積の順序。"
   - id: FFT26
     path: textbook/volumes/dream_thater/計算系/FFT/FFT26
-    status: planned
+    status: completed
     title: "短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。"
   - id: FFT27
     path: textbook/volumes/dream_thater/計算系/FFT/FFT27

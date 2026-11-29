@@ -13,3 +13,4 @@
 1. [MORS10 臨界値の並べ替え・handle slide・交叉行列](textbook/volumes/dream_thater/幾何系/MORS/MORS10/index.md)
 1. [MORS11 ハンドルの生成・相殺定理と幾何的交叉条件](textbook/volumes/dream_thater/幾何系/MORS/MORS11/index.md)
 1. [MORS12 Morse 複体・Morse–Smale 横断性・境界の二乗零](textbook/volumes/dream_thater/幾何系/MORS/MORS12/index.md)
+1. [MORS13 Morse ホモロジーと胞体／特異ホモロジーの比較・Morse 不等式](textbook/volumes/dream_thater/幾何系/MORS/MORS13/index.md)
