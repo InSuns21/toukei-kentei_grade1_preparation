@@ -405,9 +405,11 @@ $X=\operatorname{Spec}\mathbb R$ とする。任意の有限エタール実代�
 **詳細解答**
 
 複素共役 $c$ は実数を固定するので $c\circ u$ も実代数準同型である。$c^2=1$ から、この操作は各ファイバー上の全単射である。被覆間の射に対応する環準同型を $b:D\to B$ とすると、誘導される写像は $u\mapsto u\circ b$ である。
+
 $$
 c\circ(u\circ b)=(c\circ u)\circ b.
 $$
+
 従って[エタール基本群の定義](#def-eto2-fundamental-group)の自然性を満たす。二回の合成は恒等族で、$B=\mathbb C$ では二つの埋め込みを交換するので恒等族ではない。位数は $2$ である。
 <!-- solution-end -->
 
@@ -467,13 +469,17 @@ $X$ を幾何的に連結な有限型 $k$-スキームとし、$k$-有理点 $s:
 **詳細解答**
 
 代数閉包 $K$ に対し $\operatorname{Spec}K\to\operatorname{Spec}k$ を基点とし、その $s$ による合成を $X$ の基点とする。$s$ は $k$ 上の射なので
+
 $$
 p\circ s=\operatorname{id}_{\operatorname{Spec}k}.
 $$
+
 エタール基本群の射は被覆の引戻しを通じて定まり、二回の引戻しは合成の引戻しと一致する。従って $(p\circ s)_*=p_*\circ s_*$ である。[体上の有限エタール被覆と Galois 集合の対応](#thm-eto2-field-galois-sets)と第5節のエタール基本群の同定により $\pi_1(\operatorname{Spec}k)=G_k$ だから
+
 $$
 p_*\circ s_*=\operatorname{id}_{G_k}.
 $$
+
 よって $s_*:G_k\to\pi_1(X,\bar x)$ は右逆写像である。[エタール基本群の幾何・算術完全列](#thm-eto2-arithmetic-exact)の右の全射は、この有理点を選ぶことで分裂する。分裂しても二つの群が直積になるとは限らない。$s_*(G_k)$ による核への共役作用が非自明な場合があるからである。
 <!-- solution-end -->
 
