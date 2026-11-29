@@ -22,7 +22,7 @@ $$
 
 単体の面は同じ部分空間に入るため境界は段を増やしません。底空間の次元を $D$ とすれば $p<0$ で零、$p\ge D$ で全体です。
 
-従って [有界増大フィルトレーション付き鎖複体](../HTOP10/index.md#def-htop10-filtered-complex) が得られます。[スペクトル系列の定義](../HTOP10/index.md#def-htop10-spectral-sequence)では全次数を $n=p+q$ と書き、$E^r_{p,q}$ の上付き $r$ はページ番号です。第0ページの商 $C_n(X_p)/C_n(X_{p-1})$ は対 $(X_p,X_{p-1})$ の[相対鎖群](../../ATOP/ATOP18/index.md#def-atop18-relative-chain)です。第0ページの微分は誘導された境界なので、[ページ移行](../HTOP10/index.md#thm-htop10-page-transition)と[相対ホモロジーの定義](../../ATOP/ATOP18/index.md#def-atop18-relative-homology)から第1ページは
+従って [有界増大フィルトレーション付き鎖複体](../HTOP10/index.md#def-htop10-filtered-complex) が得られます。[スペクトル系列の定義](../HTOP10/index.md#def-htop10-spectral-sequence)では全次数を $n=p+q$ と書き、$E^r_{p,q}$ の上付き $r$ はページ番号です。第0ページの商 $C_n(X_p)/C_n(X_{p-1})$ は対 $(X_p,X_{p-1})$ の[相対鎖群](../../ATOP/ATOP18/index.md#def-atop18-relative-chain)です。第0ページの微分は誘導された境界です。[スペクトル系列のページ移行](../HTOP10/index.md#thm-htop10-page-transition)により、第1ページはこの鎖複体のホモロジーです。[相対ホモロジーの定義](../../ATOP/ATOP18/index.md#def-atop18-relative-homology)に従って書けば
 
 $$
 E^1_{p,q}=H_{p+q}(X_p,X_{p-1};\mathbb Z).
@@ -304,7 +304,7 @@ $$
 \pi_1(S^2)=0\to\pi_1(X)\xrightarrow{g_*}\pi_1(S^1)\to\pi_0(S^2)
 $$
 
-の最後の集合は一点なので完全性から $g_*$ は全射、左端が零なので核も零です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)は整数群です。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1(X)\cong\mathbb Z$ です。さらに[次数1の Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により $H_1(g)$ も同型です。もとの円周ファイバーの正の生成ループ $z(t)=e^{2\pi it}$ に $g$ を合成すると $e^{4\pi it}$ となり、[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)は2です。従って同型 $H_1(g)$ で中央を整数群と同一視すると、ファイバー包含の誘導準同型は2倍です。従って上の短完全列は
+の最後の集合は一点なので完全性から $g_*$ は全射、左端が零なので核も零です。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)は整数群です。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1(X)\cong\mathbb Z$ です。さらに[次数1の Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により $H_1(g)$ も同型です。もとの円周ファイバーの正の生成ループ $z(t)=e^{2\pi it}$ に $g$ を合成すると $e^{4\pi it}$ となり、[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)の計算で用いた被覆 $\mathbb R\to S^1,\ u\mapsto e^{2\pi iu}$ では、このループの持上げは $u(t)=2t$ であり、始点0から終点2まで進みます。従って基本群の正の生成元の2倍です。従って同型 $H_1(g)$ で中央を整数群と同一視すると、ファイバー包含の誘導準同型は2倍です。従って上の短完全列は
 
 $$
 0\to\mathbb Z\xrightarrow{\times2}\mathbb Z
@@ -478,11 +478,19 @@ $$
 
 全次数1ではどちらにも $0\to\mathbb Z\to H_1\to\mathbb Z/2\mathbb Z\to0$ がある。積束の場合は底への射影に切断 $b\mapsto(b,1)$ がある。別の方法で中央を確認すると、積空間のループと端点固定ホモトピーは各座標のループとホモトピーに分解するので $\pi_1(\mathbb{RP}^2\times S^1)\cong\pi_1(\mathbb{RP}^2)\times\pi_1(S^1)$。
 
-[群の可換化](../../ATOP/ATOP12/index.md#def-atop12-abelianization)で割る交換子部分群も各因子の交換子部分群の直積である（直積での交換子は成分ごとの交換子であり、片側を単位元に選べば各因子の交換子を独立に得る）。従って可換化も各因子の可換化の直積である。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) を各因子と積へ適用すれば $H_1\cong\mathbb Z/2\mathbb Z\oplus\mathbb Z$。ファイバーの像は後者の因子なので商への射影は前者を切断とする。
+各因子の基本群への射影と包含を考える。積の任意のループの類は第一因子と第二因子の包含像の積である。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one)によりループの類から第1ホモロジー群への写像は全射である。
+
+従って二つの包含が誘導する準同型を足した写像
+
+$$
+H_1(\mathbb{RP}^2)\oplus H_1(S^1)\to H_1(\mathbb{RP}^2\times S^1)
+$$
+
+は全射である。各射影と対応する包含の合成は恒等写像、異なる因子の包含との合成は定値写像である。誘導準同型の合成則より二つの射影を並べた写像は左逆であり、単射性も従う。よって $H_1\cong\mathbb Z/2\mathbb Z\oplus\mathbb Z$。ファイバーの像は後者の因子なので商への射影は前者を切断とする。
 
 商空間では $g([x,z])=z^2$ が $S^2$ をファイバーとする局所積であった。[ファイブレーションのホモトピー長完全列](../HTOP2/index.md#thm-htop2-long-exact) により $\pi_1(X)\to\pi_1(S^1)$ は同型、[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) により $H_1(X)\cong\mathbb Z$。
 
-第5節と同様、0次骨格の逆像は円周ファイバーであり、$H_1(S^1)\to F_0H_1(X)\cong\mathbb Z$ は全射なので同型である。ファイバーを含めて $g$ を合成すると生成ループ $e^{2\pi it}$ は $e^{4\pi it}$ に移る。[巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)が2であることと[Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により左の包含に対応する準同型は2倍となる。整数群に位数2の元はないので分裂しない。同じ最終ページであっても次数1の群は異なる。
+第5節と同様、0次骨格の逆像は円周ファイバーであり、$H_1(S^1)\to F_0H_1(X)\cong\mathbb Z$ は全射なので同型である。ファイバーを含めて $g$ を合成すると生成ループ $e^{2\pi it}$ は $e^{4\pi it}$ に移る。第5節で確認したように、円周の被覆への持上げは $t\mapsto 2t$ なので基本群の生成元の2倍である。[Hurewicz 同型の自然性](../../ATOP/ATOP26/index.md#prop-atop26-naturality)により左の包含に対応する準同型は2倍となる。整数群に位数2の元はないので分裂しない。同じ最終ページであっても次数1の群は異なる。
 <!-- solution-end -->
 
 ## 7. 次に学ぶこと
