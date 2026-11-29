@@ -1,0 +1,30 @@
+id: MORS4
+title: "管状近傍・法束・framing・collar"
+volume: foundations
+status: supplementary
+prerequisites: [MORS3, GEO2, GEO3, GEO4, GEO5, GEO8, GEO12, GEO14]
+official_scope: []
+learning_objectives:
+  - 法空間の直交補空間表示と法束の局所自明化を導ける
+  - 法指数写像の零切断での微分と近傍縮小による管状近傍定理を証明できる
+  - 管状近傍の収縮を構成し一様な幅が存在しない場合を説明できる
+  - 法束の標構と積表示の同値性および非自明な法束の例を説明できる
+  - 内向きベクトル場の流れからカラー近傍を構成できる
+definitions:
+  - { id: MORS4-DEF-01, name: 法束 }
+  - { id: MORS4-DEF-02, name: 管状近傍 }
+  - { id: MORS4-DEF-03, name: "法束の標構（framing）" }
+  - { id: MORS4-DEF-04, name: "カラー近傍（collar）" }
+theorems:
+  - { id: MORS4-THM-01, name: 法束の局所自明化 }
+  - { id: MORS4-THM-02, name: 零切断の近傍の縮小 }
+  - { id: MORS4-THM-03, name: 管状近傍定理 }
+  - { id: MORS4-THM-04, name: 管状近傍から部分多様体への収縮 }
+  - { id: MORS4-THM-05, name: 法束の標構と積表示 }
+  - { id: MORS4-THM-06, name: カラー近傍定理 }
+canonical_examples: [円周の法束, 球面の管状近傍, Möbius 帯の中心円, 円板のカラー近傍, 円周の三次元管状近傍]
+problem_patterns: [MORS4-A01, MORS4-A02, MORS4-A03, MORS4-A04, MORS4-B01, MORS4-B02, MORS4-B03, MORS4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
