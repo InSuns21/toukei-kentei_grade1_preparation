@@ -24,8 +24,13 @@ concepts:
     kind: definition
     introduction: formal
     requires: [number-theory.gco6-poitou-tate]
+  - id: number-theory.gco7-euler-formulas
+    name: "Tateの局所・大域Euler特性公式"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco7-euler, number-theory.gco6-s]
   - id: number-theory.gco7-wiles
     name: "Greenberg–WilesのSelmer位数比公式"
     kind: theorem
     introduction: formal
-    requires: [number-theory.gco7-structure, number-theory.gco7-euler, number-theory.gco6-poitou-tate, number-theory.gco6-selmer-image, number-theory.gco3-finite-module]
+    requires: [number-theory.gco7-structure, number-theory.gco7-euler, number-theory.gco7-euler-formulas, number-theory.gco6-poitou-tate, number-theory.gco6-selmer-image, number-theory.gco3-finite-module]
