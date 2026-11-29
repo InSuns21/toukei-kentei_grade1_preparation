@@ -8,3 +8,4 @@
 5. [RCG5 単射半径・共役半径・Cheeger型下界の証明責務](textbook/volumes/dream_thater/幾何系/RCG/RCG5/index.md)
 6. [RCG6 局所Sobolev・等周・調和座標と正則性](textbook/volumes/dream_thater/幾何系/RCG/RCG6/index.md)
 7. [RCG7 pointed Cheeger–Gromov収束・幾何的コンパクト性](textbook/volumes/dream_thater/幾何系/RCG/RCG7/index.md)
+8. [RCG8 スケール変換・曲率導関数・pointed極限の例](textbook/volumes/dream_thater/幾何系/RCG/RCG8/index.md)
