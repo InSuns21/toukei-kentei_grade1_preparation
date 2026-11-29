@@ -2,7 +2,7 @@ id: HTOP13
 title: "ベクトル束の分類空間・安定束・KO理論の入口"
 volume: foundations
 status: supplementary
-prerequisites: [GBG4, HTOP4, HTOP9]
+prerequisites: [GBG4, HTOP4, HTOP9, LIE3, GEO2]
 official_scope: []
 learning_objectives:
   - Grassmann多様体の射影表示と同語反復束の局所自明化を説明できる

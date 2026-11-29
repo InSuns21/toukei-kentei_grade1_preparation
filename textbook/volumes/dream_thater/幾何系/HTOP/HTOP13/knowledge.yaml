@@ -1,7 +1,7 @@
 chapter: HTOP13
 scope: dream-theater
 coverage: complete
-prerequisites: [GBG4, HTOP4, HTOP9]
+prerequisites: [GBG4, HTOP4, HTOP9, LIE3, GEO2]
 forward_references: []
 concepts:
   - id: htop.grassmannian
@@ -13,7 +13,7 @@ concepts:
     name: Grassmann多様体の同語反復束
     kind: definition
     introduction: formal
-    requires: [htop.grassmannian, gauge.associated-vector-bundle]
+    requires: [htop.grassmannian, geometry.vector-bundle]
   - id: htop.bundle-classification
     name: ベクトル束のGrassmann分類
     kind: theorem
