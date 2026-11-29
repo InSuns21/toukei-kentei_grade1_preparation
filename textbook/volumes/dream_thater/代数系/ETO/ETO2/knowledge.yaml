@@ -1,7 +1,7 @@
 chapter: ETO2
 scope: dream-theater
 coverage: complete
-prerequisites: [ETO1, FLD4]
+prerequisites: [ETO1, FLD4, CAT1-09, CATB1-05]
 forward_references: []
 concepts:
   - id: etale.finite-etale-cover
@@ -40,7 +40,7 @@ concepts:
     introduction: formal
     requires: [etale.fiber-functor]
   - id: etale.galois-category-classification
-    name: "有限エタール被覆の基本群による分類"
+    name: "有限エタール被覆のエタール基本群による分類"
     kind: theorem
     introduction: formal
     requires: [etale.etale-fundamental-group]
@@ -50,7 +50,7 @@ concepts:
     introduction: formal
     requires: [etale.etale-fundamental-group, algebraic-geometry.base-change]
   - id: etale.arithmetic-fundamental-exact-sequence
-    name: "基本群の幾何・算術完全列"
+    name: "エタール基本群の幾何・算術完全列"
     kind: theorem
     introduction: formal
     requires: [etale.geometric-fundamental-group, etale.absolute-galois-group, etale.galois-category-classification]
