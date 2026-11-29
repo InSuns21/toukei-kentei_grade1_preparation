@@ -6,7 +6,13 @@
 
 曲率の値が分かっても、点からの距離をそのまま二階微分できるとは限りません。球面の北極から南極へはどの経線でも同じ長さで到達できます。このような点を除いた領域で、距離の二階微分が断面曲率とどう結び付くかを調べます。
 
-以下、$(M,g)$ は連結、完備、境界なしの $n\ge2$ 次元 Riemann 多様体、$p\in M$、$r(q)=d(p,q)$ とします。接続と曲率の符号は [RCG1](../RCG1/index.md) と同じです。$u$ は $T_pM$ の単位ベクトル、$\gamma_u(t)=\exp_p(tu)$ は単位速測地線です。[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow)により指数写像は全域定義され、任意の点へ最短測地線が届きます。
+以下、$(M,g)$ は連結、完備、境界なしの $n\ge2$ 次元 Riemann 多様体、$p\in M$、$r(q)=d(p,q)$ とします。
+
+接続と曲率の符号は [RCG1](../RCG1/index.md) と同じです。
+
+$u$ は $T_pM$ の単位ベクトル、$\gamma_u(t)=\exp_p(tu)$ は単位速測地線です。
+
+[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow)により指数写像は全域定義され、任意の点へ最短測地線が届きます。
 
 [GEO15 の切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) $c_p(u)$ は $\gamma_u$ が最短である時刻の上限です。途中で最短でなくなると、その先も最短でない（短い経路を途中まで使えば全体を短縮できる）ので、最短である時刻は区間をなします。距離の連続性から有限の上限時刻でも最短です。[切断点集合](../../GEO/GEO15/index.md#def-geo15-cut-point-locus) $\operatorname{Cut}(p)$ は有限の切断時刻に到達する点の集合です。
 
@@ -31,11 +37,25 @@
 <!-- proof-start -->
 ### 証明
 
-$q$ が切断点でないとし、最短測地線の初速度を $u$ とします。$L\le c_p(u)$ であり、等号なら切断点なので $L<c_p(u)$ です。$L<T<c_p(u)$ を取ります。別の最短測地線が $q$ に到達するなら、それに $\gamma_u|_{[L,T]}$ をつなぐと長さ $T=d(p,\gamma_u(T))$ の最短曲線になります。[最短な区分的測地線に角はない](../../GEO/GEO15/index.md#lem-geo15-no-corner)ので接続点の速度は一致し、[測地線の初期値一意性](../../GEO/GEO14/index.md#thm-geo14-geodesic-existence)により逆向きに解けば二本は一致します。
+$q$ が切断点でないとし、最短測地線の初速度を $u$ とします。
+
+$L\le c_p(u)$ であり、等号なら切断点なので $L<c_p(u)$ です。
+
+$L<T<c_p(u)$ を取ります。
+
+別の最短測地線が $q$ に到達するなら、それに $\gamma_u|_{[L,T]}$ をつなぐと長さ $T=d(p,\gamma_u(T))$ の最短曲線になります。
+
+[最短な区分的測地線に角はない](../../GEO/GEO15/index.md#lem-geo15-no-corner)ので接続点の速度は一致し、[測地線の初期値一意性](../../GEO/GEO14/index.md#thm-geo14-geodesic-existence)により逆向きに解けば二本は一致します。
 
 [区間内部の共役点は局所最短性を壊す定理](../../GEO/GEO17/index.md#thm-geo17-interior-conjugate-not-minimizing)を $[0,T]$ に適用すると、$0<t\le L$ に共役点はありません。[共役点と指数写像の微分の退化](../../GEO/GEO17/index.md#thm-geo17-conjugate-exp)から $(d\exp_p)_{Lu}$ は可逆です。
 
-逆に条件2を仮定します。逆関数定理で $Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。$V$ を縮めると、近傍の点への最短初速度（時刻1の指数写像への入力）はすべて $U$ に入ります。これを否定すると $q_j\to q$ と $v_j\notin U$ で
+逆に条件2を仮定します。
+
+逆関数定理で $Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。
+
+$V$ を縮めると、近傍の点への最短初速度（時刻1の指数写像への入力）はすべて $U$ に入ります。
+
+これを否定すると $q_j\to q$ と $v_j\notin U$ で
 
 $$
 \exp_p(v_j)=q_j,\qquad |v_j|=d(p,q_j)
@@ -49,7 +69,17 @@ $$
 
 最短性と一意性から $v_*=Lu\in U$ です。これは $v_j\notin U$ と矛盾します。
 
-したがって近傍では $r(y)=|\psi(y)|$ です。$U$ は原点を除くように取れるのでこれは滑らかです。また小さい $\varepsilon>0$ について $(L+\varepsilon)u\in U$、$\gamma_u(L+\varepsilon)\in V$ です。その点への最短初速度は逆写像で一意に $(L+\varepsilon)u$ となり、距離は $L+\varepsilon$ です。よって $L<c_p(u)$ です。他の方向の切断点として $q$ が表されるなら、そこでの放射測地線も長さ $L$ の最短測地線であるため、一意性から同じ方向となり矛盾します。
+したがって近傍では $r(y)=|\psi(y)|$ です。
+
+$U$ は原点を除くように取れるのでこれは滑らかです。
+
+また小さい $\varepsilon>0$ について $(L+\varepsilon)u\in U$、$\gamma_u(L+\varepsilon)\in V$ です。
+
+その点への最短初速度は逆写像で一意に $(L+\varepsilon)u$ となり、距離は $L+\varepsilon$ です。
+
+よって $L<c_p(u)$ です。
+
+他の方向の切断点として $q$ が表されるなら、そこでの放射測地線も長さ $L$ の最短測地線であるため、一意性から同じ方向となり矛盾します。
 
 勾配を求めます。[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)により、$y=\exp_p(v)$ で $v=\psi(y)$、$w\in T_pM$ とすると
 
@@ -58,12 +88,28 @@ g\bigl(\dot\gamma_{v/|v|}(|v|),(d\exp_p)_v w\bigr)
 =\frac{g_p(v,w)}{|v|}.
 $$
 
-右辺は $|v|$ の方向微分なので $dr_y((d\exp_p)_v w)$ に等しいです。$(d\exp_p)_v$ は可逆で任意の接ベクトルをこの形で書けるため、[Riemannian 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient)から $\nabla r(y)=\dot\gamma_{v/|v|}(|v|)$ です。
+右辺は $|v|$ の方向微分なので $dr_y((d\exp_p)_v w)$ に等しいです。
+
+$(d\exp_p)_v$ は可逆で任意の接ベクトルをこの形で書けるため、[Riemannian 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient)から $\nabla r(y)=\dot\gamma_{v/|v|}(|v|)$ です。
 <!-- proof-end -->
 
-この定理は切断点が「複数の最短測地線」または「最短測地線の終点での指数写像の退化」の少なくとも一方を持つことも示します。前者では距離は微分可能でありません。実際、任意の最短測地線 $\eta$ について $r(\eta(L-h))=L-h$ なので、微分可能なら $dr_q(\dot\eta(L))=1$ です。三角不等式から $r$ は 1-Lipschitz（距離の差の絶対値が点間距離以下）であり、微分可能なら $|\nabla r|\le1$ です。従って $\nabla r=\dot\eta(L)$ がすべての最短測地線に必要となり、速度の一意性に反します。
+この定理は切断点が「複数の最短測地線」または「最短測地線の終点での指数写像の退化」の少なくとも一方を持つことも示します。
 
-後者で最短測地線が一意の場合にも、$q$ の近傍で $r$ が滑らかとはなりません。もし滑らかなら近傍の各点 $y$ で最短測地線の終速度が $\nabla r(y)$ に一致します。そこで $y$ を初期点、$-\nabla r(y)$ を初速度として時間 $r(y)$ だけ逆に進み、終速度の符号を反転して $r(y)$ 倍すると、$T_pM$ に値を取る滑らかな最短初速度写像 $v(y)$ が得られます（測地線の滑らかな初期値依存）。$\exp_p(v(y))=y$ なので微分すると $(d\exp_p)_{v(q)}dv_q=I$、同次元だから指数写像の微分は可逆となり矛盾します。
+前者では距離は微分可能でありません。
+
+実際、任意の最短測地線 $\eta$ について $r(\eta(L-h))=L-h$ なので、微分可能なら $dr_q(\dot\eta(L))=1$ です。
+
+三角不等式から $r$ は 1-Lipschitz（距離の差の絶対値が点間距離以下）であり、微分可能なら $|\nabla r|\le1$ です。
+
+従って $\nabla r=\dot\eta(L)$ がすべての最短測地線に必要となり、速度の一意性に反します。
+
+後者で最短測地線が一意の場合にも、$q$ の近傍で $r$ が滑らかとはなりません。
+
+もし滑らかなら近傍の各点 $y$ で最短測地線の終速度が $\nabla r(y)$ に一致します。
+
+そこで $y$ を初期点、$-\nabla r(y)$ を初速度として時間 $r(y)$ だけ逆に進み、終速度の符号を反転して $r(y)$ 倍すると、$T_pM$ に値を取る滑らかな最短初速度写像 $v(y)$ が得られます（測地線の滑らかな初期値依存）。
+
+$\exp_p(v(y))=y$ なので微分すると $(d\exp_p)_{v(q)}dv_q=I$、同次元だから指数写像の微分は可逆となり矛盾します。
 
 ## 2. 距離の二階微分を測る
 
@@ -149,9 +195,25 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の証明により、$[0,L]$ の始点を除いて共役点はありません。[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi)により、$J(0)=0$ の初期微分 $J'(0)=w$ から終値への写像は $w\mapsto (d\exp_p)_{Lu}(Lw)$ です。$L>0$、指数写像の微分が可逆なので所望の $w$ が一意に決まります。$h(t)=g(J,\dot\gamma)$ とおくと測地線方程式、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。$h(0)=h(L)=0$ だから $h\equiv0$ です。
+[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)の証明により、$[0,L]$ の始点を除いて共役点はありません。
 
-局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。各終点で $\partial_t F(s,L)=\nabla r(F(s,L))$ です。捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
+[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi)により、$J(0)=0$ の初期微分 $J'(0)=w$ から終値への写像は $w\mapsto (d\exp_p)_{Lu}(Lw)$ です。
+
+$L>0$、指数写像の微分が可逆なので所望の $w$ が一意に決まります。
+
+$h(t)=g(J,\dot\gamma)$ とおくと測地線方程式、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
+
+$h(0)=h(L)=0$ だから $h\equiv0$ です。
+
+局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。
+
+[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。
+
+$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。
+
+各終点で $\partial_t F(s,L)=\nabla r(F(s,L))$ です。
+
+捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
 
 $$
 \nabla_X\nabla r=\left.\frac D{\partial s}\partial_tF(s,L)\right|_{s=0}
@@ -178,7 +240,13 @@ $$
 
 ## 4. 曲率の上限・下限を二階微分の評価へ変える
 
-[GEO18 の比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) $s_k$ は $s_k''+ks_k=0,\ s_k(0)=0,\ s_k'(0)=1$ を満たし、$k>0$ なら $\sin(\sqrt{k}t)/\sqrt{k}$、$k=0$ なら $t$、$k<0$ なら $\sinh(\sqrt{-k}t)/\sqrt{-k}$ です。$s_k$ が正である区間で $b_k(t)=s_k'(t)/s_k(t)$ と書きます。曲率が一定なら法方向の Jacobi 場はこの関数で書け、端点の微分と値の比が Hessian に現れます。一般の場合は指数形式の最小性で比較します。
+[GEO18 の比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) $s_k$ は $s_k''+ks_k=0,\ s_k(0)=0,\ s_k'(0)=1$ を満たし、$k>0$ なら $\sin(\sqrt{k}t)/\sqrt{k}$、$k=0$ なら $t$、$k<0$ なら $\sinh(\sqrt{-k}t)/\sqrt{-k}$ です。
+
+$s_k$ が正である区間で $b_k(t)=s_k'(t)/s_k(t)$ と書きます。
+
+曲率が一定なら法方向の Jacobi 場はこの関数で書け、端点の微分と値の比が Hessian に現れます。
+
+一般の場合は指数形式の最小性で比較します。
 
 <a id="thm-rcg2-hessian-comparison"></a>
 
@@ -200,7 +268,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-半径方向の Hessian は0なので $X\perp\dot\gamma(L)$ としてよいです。$X=0$ は自明とし、$X$ を平行移動して $E(L)=X$ の平行場 $E$ を得ます。[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry)により $|E|=|X|$、$E\perp\dot\gamma$ が保たれます。
+半径方向の Hessian は0なので $X\perp\dot\gamma(L)$ としてよいです。
+
+$X=0$ は自明とし、$X$ を平行移動して $E(L)=X$ の平行場 $E$ を得ます。
+
+[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry)により $|E|=|X|$、$E\perp\dot\gamma$ が保たれます。
 
 曲率下界 $K\ge k$ の場合、$f(t)=s_k(t)/s_k(L)$ とし、$V=fE$ を試験場とします。$V(0)=0,V(L)=X$、$V'=f'E$ であり、
 
@@ -251,7 +323,11 @@ $$
 
 ## 5. 球面と双曲空間：距離球面の広がり方
 
-半径 $a$ の標準球面では $k=1/a^2$ で、北極からの距離 $L$ は南極に達するまで $0<L<\pi a$ です。南極へは異なる経線がすべて長さ $\pi a$ で届き、最短性の一意性が失われます。また [球面の対蹠点は共役点](../../GEO/GEO17/index.md#prop-geo17-sphere-conjugate)なので指数写像も退化します。
+半径 $a$ の標準球面では $k=1/a^2$ で、北極からの距離 $L$ は南極に達するまで $0<L<\pi a$ です。
+
+南極へは異なる経線がすべて長さ $\pi a$ で届き、最短性の一意性が失われます。
+
+また [球面の対蹠点は共役点](../../GEO/GEO17/index.md#prop-geo17-sphere-conjugate)なので指数写像も退化します。
 
 ![北極から南極への二本の半大円と切断点](cut-locus.svg)
 
@@ -341,7 +417,13 @@ $$
 r(q)=\min_{m\in\mathbb Z}\sqrt{a^2(\theta+2m\pi)^2+z^2}.
 $$
 
-$\theta=\pi$ では $m=0,-1$ が同じ最小値を与え、二本の異なる最短測地線が届きます。他の角度では最小の $m$ は一意です。平坦なので Jacobi 方程式は平行標構で $J''=0$ となり、両端0なら $J=0$ です。従って共役点はなく、[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)から切断点集合は $\theta=\pi$ の直線です。
+$\theta=\pi$ では $m=0,-1$ が同じ最小値を与え、二本の異なる最短測地線が届きます。
+
+他の角度では最小の $m$ は一意です。
+
+平坦なので Jacobi 方程式は平行標構で $J''=0$ となり、両端0なら $J=0$ です。
+
+従って共役点はなく、[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)から切断点集合は $\theta=\pi$ の直線です。
 <!-- solution-end -->
 
 <a id="ex-rcg2-b01"></a>
@@ -395,7 +477,15 @@ $$
 完備多様体で $q\ne p$ への最短測地線が一意とする。$q_j\to q$、$\exp_p(v_j)=q_j$、$|v_j|=d(p,q_j)$ とするとき $v_j\to v$（$v$ は $q$ への最短初速度）を証明せよ。指数写像の微分の可逆性は必要か。
 
 <!-- solution-start -->
-三角不等式で $||v_j|-|v||\le d(q_j,q)\to0$ なので $v_j$ は有界です。収束しないならある $\varepsilon>0$ と部分列で $|v_j-v|\ge\varepsilon$ となります。有限次元の閉有界球はコンパクトなのでさらに部分列 $v_j\to v_*$ が取れます。連続性で $\exp_p(v_*)=q,|v_*|=d(p,q)$ ですから $v_*$ は最短初速度です。一意性から $v_*=v$ となり、距離が $\varepsilon$ 以上という条件と矛盾します。
+三角不等式で $||v_j|-|v||\le d(q_j,q)\to0$ なので $v_j$ は有界です。
+
+収束しないならある $\varepsilon>0$ と部分列で $|v_j-v|\ge\varepsilon$ となります。
+
+有限次元の閉有界球はコンパクトなのでさらに部分列 $v_j\to v_*$ が取れます。
+
+連続性で $\exp_p(v_*)=q,|v_*|=d(p,q)$ ですから $v_*$ は最短初速度です。
+
+一意性から $v_*=v$ となり、距離が $\varepsilon$ 以上という条件と矛盾します。
 
 可逆性はこの連続性の証明には不要です。しかし局所逆写像の滑らかさを得るには必要であり、[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)では両条件を使います。
 <!-- solution-end -->
@@ -426,7 +516,9 @@ $$
 \operatorname{Hess}h(X,X)\ge dr(X)^2+|X|^2-dr(X)^2=|X|^2.
 $$
 
-$p$ の正規座標 $v$ では [正規球での基点からの距離](../../GEO/GEO14/index.md#cor-geo14-normal-distance)により $h=\sum_i(v^i)^2/2$ です。従って $p$ でも滑らかで、勾配が0なので接続による補正項が消え、Hessian は $g_p$ に等しいです。
+$p$ の正規座標 $v$ では [正規球での基点からの距離](../../GEO/GEO14/index.md#cor-geo14-normal-distance)により $h=\sum_i(v^i)^2/2$ です。
+
+従って $p$ でも滑らかで、勾配が0なので接続による補正項が消え、Hessian は $g_p$ に等しいです。
 
 $F(t)=h(\eta(t))$ とすれば測地線方程式 $\nabla_{\dot\eta}\dot\eta=0$ から
 
