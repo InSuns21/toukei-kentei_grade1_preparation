@@ -17,7 +17,8 @@ definitions:
 theorems:
   - { id: GCO7-THM-01, name: "Selmer構造の比較完全列" }
   - { id: GCO7-PROP-02, name: "Selmer構造の相対位数公式" }
-  - { id: GCO7-THM-03, name: "Greenberg–WilesのSelmer位数比公式" }
+  - { id: GCO7-THM-03, name: "Tateの局所・大域Euler特性公式" }
+  - { id: GCO7-THM-04, name: "Greenberg–WilesのSelmer位数比公式" }
 canonical_examples: [有限群の障害写像, 2進平方類とEuler特性, 有理数体の2次係数Selmer群]
 problem_patterns: [GCO7-A01, GCO7-A02, GCO7-A03, GCO7-A04, GCO7-B01, GCO7-B02, GCO7-B03, GCO7-B04, GCO7-C01]
 past_exam_alignment: []
