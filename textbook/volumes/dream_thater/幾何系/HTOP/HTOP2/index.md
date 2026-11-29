@@ -635,12 +635,12 @@ $$
 
 従って基点固定で縮みます。
 
-従って $\pi_n(F)$ と $\pi_{n-1}(F)$ は $n\ge2$ で自明群です。
+従って $n\ge2$ では $\pi_n(F,e)$ と $\pi_{n-1}(F,e)$ は自明群です。
 
 [ファイブレーションのホモトピー長完全列](#thm-htop2-long-exact) では
 
 $$
-1\to\pi_n(S^1\times I)\xrightarrow{p_*}\pi_n(S^1)\to1.
+1\to\pi_n(S^1\times I,e)\xrightarrow{p_*}\pi_n(S^1,b)\to1.
 $$
 
 完全性によって $p_*$ は単射かつ全射です。[円周の高次ホモトピー群の消滅](#ref-htop2-circle-higher-groups)を適用すると、求める群は自明群です。
@@ -655,7 +655,9 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-[被覆写像の定義](../../ATOP/ATOP5/index.md#def-atop5-covering-map) の均等被覆近傍 $U$ では、各シート $V_\lambda$ に対し $p|_{V_\lambda}$ が同相です。シートの添字集合を離散空間 $K$ として
+$b=p(e)$、$F=p^{-1}(\{b\})$ と置きます。
+
+[被覆写像の定義](../../ATOP/ATOP5/index.md#def-atop5-covering-map) の $b$ を含む均等被覆近傍 $U$ では、各シート $V_\lambda$ に対し $p|_{V_\lambda}$ が同相です。シートの添字集合を離散空間 $K$ として
 
 $$
 \phi:p^{-1}(U)\to U\times K,\qquad
@@ -678,7 +680,7 @@ $$
 1\to\pi_n(E,e)\xrightarrow{p_*}\pi_n(B,b)\to1.
 $$
 
-左端で核が自明、右端で像が全体と分かるので同型です。$n=1$ では $\pi_1(F,e)=1$ から $\ker p_*=1$ ですが、次は成分集合であり一般には全射とは限りません。例えば円周の実直線による被覆では $\pi_1(\mathbb R)=1$ ですが、[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) は $\pi_1(S^1)\cong\mathbb Z$ です。
+左端で核が自明、右端で像が全体と分かるので同型です。$n=1$ では $\pi_1(F,e)=1$ から $\ker p_*=1$ ですが、次は成分集合であり一般には全射とは限りません。例えば円周の実直線による被覆では $\pi_1(\mathbb R,0)=1$ ですが、[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) は $\pi_1(S^1,(1,0))\cong\mathbb Z$ です。
 <!-- solution-end -->
 
 ### 演習 HTOP2-B3：一次の接続写像
@@ -690,7 +692,7 @@ $p:E\to B$ がSerreファイブレーションで、$E$ が道連結、$e\in E$ 
 <!-- solution-start -->
 **詳細解答**
 
-道連結性により $e$ から $x$ への道 $\alpha:I\to E$ が存在します。$p\alpha(0)=p(e)=b$、$p\alpha(1)=p(x)=b$ なので $p\alpha$ は底空間のループです。
+$b=p(e)$ と置きます。道連結性により $e$ から $x$ への道 $\alpha:I\to E$ が存在します。$p\alpha(0)=p(e)=b$、$p\alpha(1)=p(x)=b$ なので $p\alpha$ は底空間のループです。
 
 $\alpha$ は $J_1=\{0\}$ で $e$、上面 $\{1\}$ で $F$ に入る相対代表元です。
 
@@ -721,7 +723,7 @@ $n\ge2$ の $\delta_n$ が群同型であることと、$\delta_1$ が全射で�
 <!-- solution-start -->
 **詳細解答**
 
-絶対代表元 $f:I^j\to E$ に対し $C(f(u),s)$ は初期時刻で $f$、最終時刻で定値 $e$ となります。
+$b=p(e)$、$F=p^{-1}(\{b\})$ と置きます。整数 $j\ge1$ の絶対代表元 $f:I^j\to E$ に対し $C(f(u),s)$ は初期時刻で $f$、最終時刻で定値 $e$ となります。
 
 境界では常に $C(e,s)=e$ なので、全境界固定のホモトピーです。
 
