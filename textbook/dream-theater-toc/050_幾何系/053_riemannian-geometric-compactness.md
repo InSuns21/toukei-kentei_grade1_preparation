@@ -5,3 +5,4 @@
 2. [RCG2 測地線・距離関数・cut locusの障害とHessian比較](textbook/volumes/dream_thater/幾何系/RCG/RCG2/index.md)
 3. [RCG3 Jacobi場とRiccati方程式・Laplace比較](textbook/volumes/dream_thater/幾何系/RCG/RCG3/index.md)
 4. [RCG4 Bishop–Gromov体積比較・スケールと下限](textbook/volumes/dream_thater/幾何系/RCG/RCG4/index.md)
+5. [RCG5 単射半径・共役半径・Cheeger型下界の証明責務](textbook/volumes/dream_thater/幾何系/RCG/RCG5/index.md)
