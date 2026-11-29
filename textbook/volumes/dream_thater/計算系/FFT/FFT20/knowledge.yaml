@@ -1,0 +1,31 @@
+chapter: FFT20
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT2, FFT19]
+forward_references: []
+concepts:
+  - id: finite-fourier.address-query
+    name: 専用・補助軸クエリ
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.common-spectral-query, finite-fourier.character-table-product, finite-fourier.group-inversion]
+  - id: finite-fourier.product-phase
+    name: クエリ積の全軸位相
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.address-query, finite-fourier.query-product-spectrum]
+  - id: finite-fourier.pair-phase-kernel
+    name: 一桁対の位相作用の核
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.group-inversion]
+  - id: finite-fourier.product-fourier-kernel
+    name: クエリ積からのテンソル冪Fourier変換
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.product-phase, finite-fourier.pair-phase-kernel]
+  - id: finite-fourier.active-query-kernel
+    name: 専用・補助軸上のクエリ冪の核
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.address-query, finite-fourier.pair-phase-kernel]

@@ -20,3 +20,4 @@
 17. [FFT17 線形チェックによる例外行の復元・Vandermonde部分行列](textbook/volumes/dream_thater/計算系/FFT/FFT17/index.md)
 18. [FFT18 Hermite型の二重零点と全行の厳密修復](textbook/volumes/dream_thater/計算系/FFT/FFT18/index.md)
 19. [FFT19 同時スペクトル修復の定理と奇標数での交換](textbook/volumes/dream_thater/計算系/FFT/FFT19/index.md)
+20. [FFT20 住所の二分とクエリ積によるFourier核の構成](textbook/volumes/dream_thater/計算系/FFT/FFT20/index.md)
