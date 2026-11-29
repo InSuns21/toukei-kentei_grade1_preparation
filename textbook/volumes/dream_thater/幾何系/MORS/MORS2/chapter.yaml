@@ -21,8 +21,8 @@ theorems:
   - { id: MORS2-THM-04, name: パラメータ付き横断性 }
   - { id: MORS2-THM-05, name: 相対横断性の拡張定理 }
 canonical_examples: [直線と放物線, 二平面の交叉, 閉円板の線分, 放物線の摂動, 両端を固定する摂動]
-problem_patterns: [MORS2-A01, MORS2-A02, MORS2-A03, MORS2-A04, MORS2-B01, MORS2-B02, MORS2-B03, MORS2-C01]
+problem_patterns: [MORS2-A01, MORS2-A02, MORS2-A03, MORS2-A04, MORS2-B01, MORS2-B02, MORS2-B03, MORS2-B04, MORS2-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 1 }
