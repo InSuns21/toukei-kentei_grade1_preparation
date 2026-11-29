@@ -1,14 +1,14 @@
 chapter: M3T2
 scope: dream-theater
 coverage: complete
-prerequisites: [M3T1, ATOP8]
+prerequisites: [M3T1, ATOP8, MORS8]
 forward_references: []
 concepts:
   - id: m3t.handlebody
     name: "ハンドル体"
     kind: definition
     introduction: formal
-    requires: [geometry.manifold-with-boundary, geometry.manifold-orientation]
+    requires: [geometry.manifold-with-boundary, geometry.manifold-orientation, mors.handle]
   - id: m3t.disk-system
     name: "完全円板系"
     kind: definition
@@ -24,11 +24,17 @@ concepts:
     kind: definition
     introduction: formal
     requires: [m3t.handlebody, atop.loop]
+  - id: m3t.group-normal-closure
+    name: "群の正規閉包"
+    aliases: ["正規閉包"]
+    kind: definition
+    introduction: formal
+    requires: [atop.group-presentation, algebra.group]
   - id: m3t.boundary-kernel
     name: "ハンドル体の境界包含の核"
     kind: theorem
     introduction: formal
-    requires: [m3t.disk-system, atop.van-kampen, atop.deformation-fundamental-group]
+    requires: [m3t.disk-system, m3t.group-normal-closure, atop.van-kampen, atop.deformation-fundamental-group]
   - id: m3t.heegaard
     name: "Heegaard分解"
     kind: definition

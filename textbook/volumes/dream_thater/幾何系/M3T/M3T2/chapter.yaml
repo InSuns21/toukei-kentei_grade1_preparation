@@ -2,7 +2,7 @@ id: M3T2
 title: "ハンドル体・Heegaard分解・基本群の表示"
 volume: foundations
 status: supplementary
-prerequisites: [M3T1, ATOP8]
+prerequisites: [M3T1, ATOP8, MORS8]
 official_scope: []
 learning_objectives:
   - ハンドル体と完全円板系を具体的に構成できる
@@ -16,6 +16,7 @@ definitions:
   - { id: M3T2-DEF-02, name: "完全円板系" }
   - { id: M3T2-DEF-03, name: "子午線と経度方向の曲線" }
   - { id: M3T2-DEF-04, name: "Heegaard分解" }
+  - { id: M3T2-DEF-05, name: "群の正規閉包" }
 theorems:
   - { id: M3T2-THM-01, name: "ハンドル体の基本群" }
   - { id: M3T2-THM-02, name: "ハンドル体の境界包含の核" }
