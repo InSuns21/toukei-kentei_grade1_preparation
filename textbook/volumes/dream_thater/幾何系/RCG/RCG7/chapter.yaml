@@ -1,0 +1,25 @@
+id: "RCG7"
+title: "pointed Cheeger–Gromov収束・幾何的コンパクト性"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG6]
+official_scope: []
+learning_objectives:
+  - 基点付き滑らかなCheeger–Gromov収束の比較写像と引き戻しを説明できる
+  - 曲率導関数から正規座標の計量の全階評価を導ける
+  - 基点の単射半径と体積比較から局所単射半径と被覆数を制御できる
+  - 距離極限、座標成分の対角抽出、座標変換と比較写像の貼り合わせを再構成できる
+  - 拡大球面と円柱の滑らかな極限を計算し崩壊するトーラスの距離極限と区別できる
+definitions:
+  - { id: RCG7-DEF-01, name: 基点付き滑らかな Cheeger–Gromov 収束 }
+theorems:
+  - { id: RCG7-PROP-01, name: 引き戻し計量の収束と幾何量 }
+  - { id: RCG7-LEM-01, name: 曲率導関数による正規座標の全階評価 }
+  - { id: RCG7-PROP-02, name: 基点の非崩壊から局所被覆の一様制御 }
+  - { id: RCG7-THM-01, name: 基点付き滑らかな幾何的コンパクト性 }
+canonical_examples: [拡大球面, 拡大円柱, 崩壊平坦トーラス]
+problem_patterns: [RCG7-A01, RCG7-A02, RCG7-A03, RCG7-A04, RCG7-B01, RCG7-B02, RCG7-B03, RCG7-B04, RCG7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 5, review: 2 }

@@ -1,0 +1,31 @@
+chapter: RCG7
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG6]
+forward_references: []
+concepts:
+  - id: geometric-analysis.pointed-smooth-cheeger-gromov-convergence
+    name: 基点付き滑らかな Cheeger–Gromov 収束
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric, geometry.riemannian-metric-completeness]
+  - id: geometric-analysis.smooth-metric-geometric-convergence
+    name: 引き戻し計量の収束と幾何量
+    kind: proposition
+    introduction: formal
+    requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, geometry.riemannian-curve-length, geometry.riemannian-volume-coordinate, geometry.tensor-covariant-derivative-coordinate]
+  - id: geometric-analysis.normal-coordinate-derivative-bounds
+    name: 曲率導関数による正規座標の全階評価
+    kind: lemma
+    introduction: formal
+    requires: [geometry.normal-coordinates, geometry.injectivity-radius, geometry.parallel-transport-isometry, geometry.exponential-differential-jacobi, geometry.tensor-covariant-derivative-coordinate]
+  - id: geometric-analysis.pointed-local-cover-control
+    name: 基点の非崩壊から局所被覆の一様制御
+    kind: proposition
+    introduction: formal
+    requires: [geometric-analysis.normal-coordinate-derivative-bounds, geometry.uniform-injectivity-radius-lower-bound, geometry.bishop-gromov-volume-comparison]
+  - id: geometric-analysis.pointed-smooth-geometric-compactness
+    name: 基点付き滑らかな幾何的コンパクト性
+    kind: theorem
+    introduction: formal
+    requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, geometric-analysis.normal-coordinate-derivative-bounds, geometric-analysis.pointed-local-cover-control, geometry.hopf-rinow-theorem, geometry.partition-of-unity-existence]

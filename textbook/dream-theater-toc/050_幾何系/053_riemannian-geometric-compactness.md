@@ -7,3 +7,4 @@
 4. [RCG4 Bishop–Gromov体積比較・スケールと下限](textbook/volumes/dream_thater/幾何系/RCG/RCG4/index.md)
 5. [RCG5 単射半径・共役半径・Cheeger型下界の証明責務](textbook/volumes/dream_thater/幾何系/RCG/RCG5/index.md)
 6. [RCG6 局所Sobolev・等周・調和座標と正則性](textbook/volumes/dream_thater/幾何系/RCG/RCG6/index.md)
+7. [RCG7 pointed Cheeger–Gromov収束・幾何的コンパクト性](textbook/volumes/dream_thater/幾何系/RCG/RCG7/index.md)
