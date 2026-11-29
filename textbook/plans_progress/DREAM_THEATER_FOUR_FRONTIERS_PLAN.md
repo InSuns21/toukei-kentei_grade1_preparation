@@ -56,7 +56,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 
 | 系列 | 内容 | 講数 | 直接の入口候補 |
 |---|---|---:|---|
-| ATOP | [位相幾何学 I–III（独立PLAN）](DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md) | 42 | TOP1–7、抽象代数、FIX1、MOD2、CATB7/GEO（必要箇所） |
+| ATOP | [位相幾何学 I–III（独立PLAN）](../plan_done/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md) | 42 | TOP1–7、抽象代数、FIX1、MOD2、CATB7/GEO（必要箇所） |
 | [GCO](DREAM_THEATER_GALOIS_COHOMOLOGY_DUALITY_PLAN.md) | 算術コホモロジーと双対性 | 8 | ANF9–21、IWA18、CATB7-01〜05 |
 | [ETO](../plans/DREAM_THEATER_ETALE_COHOMOLOGY_PLAN.md) | エタールコホモロジー・有限体ゼータ（共有発展） | 12 | AG3、CATB5、CATB7、GCO1–4、ATOP16–22,28–37,41–42（比較の箇所） |
 | [BSD](../plans/DREAM_THEATER_BSD_CONJECTURE_PLAN.md) | 楕円曲線の算術とBSD予想 | 20 | EC1–11、MF4–8、AFR必要箇所、ANF、IWA18、GCO |
