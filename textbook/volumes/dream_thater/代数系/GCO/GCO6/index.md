@@ -223,7 +223,7 @@ $$
 M\longrightarrow (M^D)^D,\qquad m\longmapsto(\phi\mapsto\phi(m)).
 $$
 
-非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になる。評価写像を $\operatorname{ev}$ と書く。Cartier 双対の Galois 作用の式を代入すると
+非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になる。評価写像を $\operatorname{ev}$ と書く。[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-dual) の Galois 作用の式を代入すると
 
 $$
 (g\operatorname{ev}(m))(\phi)
