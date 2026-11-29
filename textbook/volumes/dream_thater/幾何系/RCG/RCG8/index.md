@@ -29,7 +29,7 @@ $m$ 階共変微分 $\nabla^m\operatorname{Rm}_g$ は $4+m$ 個の共変添字�
 <!-- formal-statement-start -->
 > **命題（曲率と曲率導関数の定数倍変換）**
 >
-> 上の多様体と定数 $c>0$ に対し $h=cg$ とする。任意の点、任意の二次元接平面 $\sigma$、非負整数 $m$ について
+> 連結完備な境界なしの滑らかな $n\ge2$ 次元 Riemann 多様体 $(M,g)$ と定数 $c>0$ に対し $h=cg$ とする。$\operatorname{Rm}$ は4共変添字の曲率テンソル、$R$ は曲率作用素とする。任意の点、任意の二次元接平面 $\sigma$、非負整数 $m$ について
 >
 $$
 \nabla^h=\nabla^g,\qquad R_h=R_g,\qquad
@@ -86,14 +86,14 @@ $$
 
 ## 2. 拡大しても短い周期が消えるとは限らない
 
-曲率だけを正規化しても、座標を取れる範囲が小さければ滑らかな極限は得られません。そこで単射半径の変換も調べます。
+曲率だけを正規化しても、座標を取れる範囲が小さければ滑らかな極限は得られません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) は指数写像が微分同相になる接空間の球の半径の上限です。そこで単射半径の変換も調べます。
 
 <a id="prop-rcg8-injectivity-scaling"></a>
 
 <!-- formal-statement-start -->
 > **命題（単射半径の定数倍変換）**
 >
-> 上の多様体の任意の点 $p$ と $h=cg$ に対し
+> 連結完備な境界なしの滑らかな Riemann 多様体 $(M,g)$ の任意の点 $p$ と定数 $c>0$ に対し $h=cg$ とすると
 >
 $$
 i_h(p)=\sqrt c\,i_g(p)
@@ -125,7 +125,7 @@ $|v|_h=\sqrt c\,|v|_g$ から、接空間の $h$ 半径 $r$ の開球は $g$ 半
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg8-curvature-normalization -->
-**定義の確認**：半径 $1/2$ の標準二次元球面では断面曲率は4です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) を正規直交基底で評価すると、非零の曲率成分は4個あり各絶対値は4です。従って $Q=\sqrt{4\cdot4^2}=8>0$。任意の基点を保って $h=8g$ と取ると [曲率の変換式](#prop-rcg8-curvature-derivative-scaling) によりノルムは $8/8=1$ です。倍率8は正の定数なので計量の正定値性も完備性も保たれます。
+**定義の確認**：半径 $1/2$ の標準二次元球面では断面曲率は4です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) を正規直交基底で評価すると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=4$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-4$ で、残りは0です。従って $Q=\sqrt{4\cdot4^2}=8>0$。任意の基点を保って $h=8g$ と取ると [曲率の変換式](#prop-rcg8-curvature-derivative-scaling) によりノルムは $8/8=1$ です。倍率8は正の定数なので計量の正定値性も完備性も保たれます。
 <!-- definition-example-end -->
 
 断面曲率を1にする倍率と曲率テンソル全体のノルムを1にする倍率は一般に異なります。曲率0の点では上の操作は定義できませんが、別の正の長さ尺度による拡大はできます。
@@ -198,7 +198,7 @@ $$
 
 ### 円柱で周期を観察する
 
-固定した円周 $L>0$ の平坦円柱の計量を $c_jg$、$c_j\to\infty$ とすると、物理的な円周は $\sqrt{c_j}L$ です。$U_j=B_e(0,\sqrt{c_j}L/4)$（必要なら $c_j$ が増大する部分列を取る）上で
+固定した円周 $L>0$ の平坦円柱の計量を $c_jg$、$c_j\to\infty$ とすると、物理的な円周は $\sqrt{c_j}L$ です。$r_j=(L/4)\inf_{k\ge j}\sqrt{c_k}$ と置くと、$r_j$ は正で非減少、無限大へ向かいます。$U_j=B_e(0,r_j)$ 上で
 
 $$
 \Psi_j(x,y)=([x/\sqrt{c_j}],y/\sqrt{c_j})
@@ -253,7 +253,7 @@ $$
 断面曲率 $-3$ の二次元完備多様体で、曲率正規化後の断面曲率と曲率ノルムを求めよ。
 
 <!-- solution-start -->
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から正規直交基底で非零成分は4個で絶対値は3です。$Q=\sqrt{4\cdot9}=6>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ です。[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から $K_h=-3/6=-1/2$、曲率ノルムは $6/6=1$ です。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から正規直交基底で $\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=-3$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=3$、残りは0です。$Q=\sqrt{4\cdot9}=6>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ です。[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から $K_h=-3/6=-1/2$、曲率ノルムは $6/6=1$ です。
 <!-- solution-end -->
 
 <a id="ex-rcg8-b01"></a>
@@ -317,9 +317,9 @@ $\alpha=4$ なら $L_j=1$、全ての円柱は同じ長さ1の円と直線の積
 単位標準二次元球面 $S^2$ と円周 $j^{-1}$ の円の積に標準積計量 $k_j$ を入れ、$g_j=j^{-2}k_j$ とする。基点は任意に固定する。(1) $g_j$ の曲率ノルムと全ての正階曲率導関数を求めよ。(2) 曲率正規化を行い、正規化後の単射半径が0に近づくことを示せ。(3) 三次元の滑らかな極限がないことを示せ。
 
 <!-- solution-start -->
-(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れると混合係数は0、各ブロック内の係数はその因子の接続係数です。曲率も混合成分は0で、円の成分は0です。
+(1) 積座標では計量行列は球面ブロックと円のブロックからなり、球面の成分は円の座標に依存せず、円の成分も球面座標に依存しません。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に入れると混合係数は0、各ブロック内の係数はその因子の接続係数です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の偏微分項は異なる因子の方向で微分すると0、二次積も異なる因子の係数を縮約すると0です。従って曲率の混合成分は0です。円には局所弧長座標を使えば計量係数1で接続係数0となり、円の曲率成分も0です。
 
-球面の [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の公式は計量の二次積であり、断面曲率1は定数です。接続が計量と両立するのでその共変微分は0です。積接続は各因子を保つため積の曲率も平行、全ての正階導関数が0です。積の正規直交基底では非零成分4個の絶対値が1なので $|\operatorname{Rm}_{k_j}|_{k_j}=2$ です。
+球面の [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) の公式は計量の二次積であり、断面曲率1は定数です。[Levi-Civita 接続の計量両立性](../../GEO/GEO13/index.md#def-geo13-levi-civita) により $\nabla g=0$ です。積の微分則で計量の二次積を微分すると各項が0になるため球面の曲率の共変微分も0です。積接続は各因子を保つため積の曲率も平行、全ての正階導関数が0です。積の正規直交基底の最初の二方向を球面、第三方向を円に取ると、$\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=1$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=-1$、残りは0なので $|\operatorname{Rm}_{k_j}|_{k_j}=2$ です。
 
 [曲率導関数の変換](#prop-rcg8-curvature-derivative-scaling) に $c=j^{-2}$ を入れると
 
@@ -335,7 +335,7 @@ $$
 0\le i_{h_j}(p_j)\le\frac{\sqrt2}{2j}\longrightarrow0.
 $$
 
-(3) 球面の面積は $4\pi$、元の積の体積は $4\pi/j$。新しい三次元の体積は
+(3) 球面の面積は $4\pi$、積計量では行列式が二つのブロックの行列式の積になるので元の積の体積は $4\pi/j$。[計量の定数倍と球体積比](../RCG4/index.md#prop-rcg4-volume-scaling) により新しい三次元の体積は
 
 $$
 \operatorname{Vol}_{h_j}(M_j)=2^{3/2}\frac{4\pi}{j}\to0.
