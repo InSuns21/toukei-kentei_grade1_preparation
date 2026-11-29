@@ -29,3 +29,8 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, geometric-analysis.normal-coordinate-derivative-bounds, geometric-analysis.pointed-local-cover-control, geometry.hopf-rinow-theorem, geometry.partition-of-unity-existence]
+  - id: geometric-analysis.gromov-hausdorff-distance
+    name: Gromov–Hausdorff 距離
+    kind: definition
+    introduction: formal
+    requires: []

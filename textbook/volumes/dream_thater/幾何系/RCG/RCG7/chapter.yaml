@@ -12,6 +12,7 @@ learning_objectives:
   - 拡大球面と円柱の滑らかな極限を計算し崩壊するトーラスの距離極限と区別できる
 definitions:
   - { id: RCG7-DEF-01, name: 基点付き滑らかな Cheeger–Gromov 収束 }
+  - { id: RCG7-DEF-02, name: Gromov–Hausdorff 距離 }
 theorems:
   - { id: RCG7-PROP-01, name: 引き戻し計量の収束と幾何量 }
   - { id: RCG7-LEM-01, name: 曲率導関数による正規座標の全階評価 }
