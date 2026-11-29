@@ -292,7 +292,7 @@ $W$ を有限個のアフィンチャートで覆います。各非空チャー�
 <!-- proof-end -->
 
 <!-- definition-example-start: def-cyc1-cycle-divisor -->
-**定義の確認**。 $X=\mathbb A^2_k$、$W=X$、$f=x^2/y$ とします。[位数の命題](#prop-cyc1-order-additivity) の局所パラメータの場合を使って各係数を求めます。
+**定義の確認**。 $X=\mathbb A^2_k$、$W=X$、$f=x^2/y$ とします。[長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) の局所パラメータの場合を使って各係数を求めます。
 
 $V(x)$ の生成点では $y$ が単元で極大イデアルは $x$ で生成されるため位数2です。$V(y)$ の生成点では $x$ が単元、極大イデアルは $y$ で生成されるため位数は $-1$ です。
 
@@ -328,7 +328,7 @@ $$
 <!-- definition-example-start: def-cyc1-rational-equivalence -->
 **定義の確認**。 $X=\mathbb A^2$ の直線 $W=V(y)$ を考えます。座標環は $k[x,y]/(y)=k[x]$ なので整域であり、次元は1です。
 
-$W$ 上の関数 $x/(x-1)$ に [位数の命題](#prop-cyc1-order-additivity) を適用します。$x=0$ の点 $P$ では位数1、$x=1$ の点 $Q$ では位数 $-1$、他の点では位数0です。従って
+$W$ 上の関数 $x/(x-1)$ の位数を求めます。[長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) の局所パラメータの場合が使えます。$x=0$ の点 $P$ では位数1、$x=1$ の点 $Q$ では位数 $-1$、他の点では位数0です。従って
 
 $$
 \operatorname{div}_W(x/(x-1))=[P]-[Q].
@@ -368,7 +368,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$k[t]$ の極大イデアルは既約多項式で生成され、$k$ は代数閉体なので既約多項式は一次です。従って有限閉点は全て $t=a$ の形です。局所環 $k[t]_{(t-a)}$ の極大イデアルは $t-a$ で生成されるので [位数の命題](#prop-cyc1-order-additivity) により $\operatorname{ord}_a(t-a)=1$ です。他の有限点で $t-a$ は単元です。
+$k[t]$ の極大イデアルは既約多項式で生成され、$k$ は代数閉体なので既約多項式は一次です。従って有限閉点は全て $t=a$ の形です。局所環 $k[t]_{(t-a)}$ の極大イデアルは $t-a$ で生成されるので [長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) により $\operatorname{ord}_a(t-a)=1$ です。他の有限点で $t-a$ は単元です。
 
 $$
 \operatorname{div}_{\mathbb A^1}(t-a)=[a].
@@ -401,7 +401,7 @@ $$
 =\sum_{a\in F}m_a[a]-\left(\sum_{a\in F}m_a\right)[\infty].
 $$
 
-係数和は零です。射影直線の一次元整閉部分スキームは全体だけなので $R_0$ はこの形の因子で生成されます。次数は [有理同値とChow群の定義](#def-cyc1-rational-equivalence) により商に降ります。実際、代表が $R_0$ の元だけ変わっても係数和は変わりません。$[\infty]$ の類を1に送るので全射です。
+係数和は零です。射影直線の一次元整閉部分スキームは全体だけなので $R_0$ はこの形の因子で生成されます。次数は [有理同値とChow群](#def-cyc1-rational-equivalence) により商に降ります。実際、代表が $R_0$ の元だけ変わっても係数和は変わりません。$[\infty]$ の類を1に送るので全射です。
 
 逆に任意のサイクル $\alpha=\sum_a n_a[a]+n_\infty[\infty]$ から $\deg(\alpha)[\infty]$ を引くと
 
@@ -459,7 +459,7 @@ $\mathbb P^1$ 上で $f=(t-2)^3/(t+1)$ の因子を求めよ。
 <!-- solution-start -->
 ### 詳細解答
 
-[位数の命題](#prop-cyc1-order-additivity) により、$t=2$ では分母は単元、分子は局所パラメータの三乗なので位数3です。$t=-1$ では分子は単元で位数 $-1$ です。無限遠では
+[長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) により、$t=2$ では分母は単元、分子は局所パラメータの三乗なので位数3です。$t=-1$ では分子は単元で位数 $-1$ です。無限遠では
 $$
 f=s^{-2}(1-2s)^3/(1+s)
 $$
@@ -484,7 +484,7 @@ $$
 $$
 g=\frac{t^2}{(t-1)(t-3)^2}
 $$
-の有限点 $0,1,3$ における位数は [位数の命題](#prop-cyc1-order-additivity) により順に $2,-1,-2$ です。無限遠では $s=1/t$ を代入すると
+の有限点 $0,1,3$ における位数は [長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) により順に $2,-1,-2$ です。無限遠では $s=1/t$ を代入すると
 $$
 g=\frac{s}{(1-s)(1-3s)^2}.
 $$
@@ -526,7 +526,7 @@ $\mathbb A^2$ の点 $P=(1,2)$ と $Q=(3,5)$ の差が有理同値で零とな�
 $$
 f=\frac{x-1}{x-3}\in k(W)^\times.
 $$
-[位数の命題](#prop-cyc1-order-additivity) により、$P$ では分母が $-2$ で単元、局所パラメータ $x-1$ の位数1、$Q$ では分子が2で単元、局所パラメータ $x-3$ の逆数の位数 $-1$ です。他の点では両方が単元です。従って [有理同値の定義](#def-cyc1-rational-equivalence) により $[P]-[Q]=\operatorname{div}_W(f)$ は $R_0(\mathbb A^2)$ に属します。
+[長さによる位数の代表独立性と加法性](#prop-cyc1-order-additivity) により、$P$ では分母が $-2$ で単元、局所パラメータ $x-1$ の位数1、$Q$ では分子が2で単元、局所パラメータ $x-3$ の逆数の位数 $-1$ です。他の点では両方が単元です。従って [有理同値の定義](#def-cyc1-rational-equivalence) により $[P]-[Q]=\operatorname{div}_W(f)$ は $R_0(\mathbb A^2)$ に属します。
 <!-- solution-end -->
 
 ### B3. 尖点の重複度
@@ -586,7 +586,7 @@ $$
 \rho(\operatorname{div}_{\mathbb P^1}(f))
 =\operatorname{div}_{U}(f).
 $$
-両曲線とも一次元整閉部分スキームは全体だけなので $\rho(R_0(\mathbb P^1))\subset R_0(U)$ です。従って [Chow群の定義](#def-cyc1-rational-equivalence) により、代表の差が $R_0$ に属するとき制限の差も $R_0$ に属し、準同型 $\bar\rho:CH_0(\mathbb P^1)\to CH_0(U)$ が誘導されます。
+両曲線とも一次元整閉部分スキームは全体だけなので $\rho(R_0(\mathbb P^1))\subset R_0(U)$ です。従って [有理同値とChow群](#def-cyc1-rational-equivalence) により、代表の差が $R_0$ に属するとき制限の差も $R_0$ に属し、準同型 $\bar\rho:CH_0(\mathbb P^1)\to CH_0(U)$ が誘導されます。
 
 [アフィン直線と射影直線の零次元Chow群](#thm-cyc1-line-chow)から $CH_0(U)=0$ なので誘導写像の核は $CH_0(\mathbb P^1)$ 全体です。その定理の証明で任意のサイクルの類は $\deg(D)[\infty]$ に等しいことを確認したので、核は $[\infty]$ の類が生成する無限巡回群です。
 
