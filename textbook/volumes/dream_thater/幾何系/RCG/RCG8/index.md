@@ -70,8 +70,14 @@ $$
 =\operatorname{Ric}_g(X,Y).
 $$
 
-さらに $\sum_i\operatorname{Ric}_h(\tilde e_i,\tilde e_i)
-=c^{-1}\sum_i\operatorname{Ric}_g(e_i,e_i)$ です。
+さらにスカラー曲率を計算すると、
+
+$$
+\sum_i\operatorname{Ric}_h(\tilde e_i,\tilde e_i)
+=c^{-1}\sum_i\operatorname{Ric}_g(e_i,e_i)
+$$
+
+となります。
 
 接続は共通で $c$ は定数なので、[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) の線形性を繰り返し使うと $(\nabla^h)^m\operatorname{Rm}_h=c(\nabla^g)^m\operatorname{Rm}_g$。$4+m$ 個の各引数に $\tilde e_i=c^{-1/2}e_i$ を入れると各成分の倍率は
 
