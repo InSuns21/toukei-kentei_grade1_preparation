@@ -23,7 +23,7 @@ chapters:
     title: "局所化完全列とホモトピー不変性の主張・計算"
   - id: CYC5
     path: textbook/volumes/dream_thater/代数系/CYC/CYC5
-    status: planned
+    status: completed
     title: "Cartier因子との交叉・AG3-13の局所長から一般構成"
   - id: CYC6
     path: textbook/volumes/dream_thater/代数系/CYC/CYC6
