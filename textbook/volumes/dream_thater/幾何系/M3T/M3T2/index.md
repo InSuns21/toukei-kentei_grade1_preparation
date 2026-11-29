@@ -253,7 +253,7 @@ $$
 
 により半径 $1/2$ の球面（$S^2$ と同相）に強変形レトラクトする。
 
-$S^2$ の北極を除いた部分と南極を除いた部分は立体射影でそれぞれ $\mathbb R^2$ と同相であり、交わりは弧状連結である。[van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) の両側の群が一元群なので $\pi_1(S^2)=1$ である。球殻も一元群を持つ。基点を交わりの半径 $1/2$ の球面に置いて定理を適用し、外側の開集合内の道で境界上の $b$ へ [基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) する。よって同定した開被覆に再び [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用すると、外側の開集合から $H$ への包含は基本群の同型を誘導する。
+$S^2$ の北極を除いた部分と南極を除いた部分は立体射影でそれぞれ $\mathbb R^2$ と同相であり、交わりは弧状連結である。[van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) の両側の群が一元群なので $\pi_1(S^2)=1$ である。球殻も一元群を持つ。交わりの半径 $1/2$ の球面上に基点を選び、同定した開被覆に再び [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用する。外側の群と一元群の自由積を自明な関係で割るだけなので、外側の開集合から $H$ への包含は基本群の同型を誘導する。外側の開集合内の道で境界上の $b$ へ [基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) しても、包含は道をそのまま $H$ 内の道に送るため、この同型性は保たれる。
 
 以上を合成すると境界包含は所望の商写像となる。
 <!-- proof-end -->
@@ -423,7 +423,7 @@ $$
 (z,w)\longmapsto(z,(1-u)w+u)
 $$
 
-で恒等写像から $s\circ p$ に移る。円板の凸性により全過程が $V$ 内に留まり、$(1,1)$ は固定される。第2節と同じ [誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism) の計算で $p_*s_*$ と $s_*p_*$ は恒等となるので、$p_*$ は同型である。
+で恒等写像から $s\circ p$ に移る。円板の凸性により全過程が $V$ 内に留まり、$(1,1)$ は固定される。[ハンドル体の基本群の証明](#thm-m3t2-handlebody-group) と同じ [誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism) の計算で $p_*s_*$ と $s_*p_*$ は恒等となるので、$p_*$ は同型である。
 
 射影した道は $e^{6\pi it}$ で、その角度の変化は $6\pi=3(2\pi)$ である。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) により巻き数3、すなわち $x^3$ を表す。第二成分の巻き数 $-2$ は円板方向なので関係しない。
 <!-- solution-end -->
@@ -479,7 +479,7 @@ $S^1\times D^2$ はコンパクトだが境界 $S^1\times S^1$ があり、$\mat
 
 $\gamma(t)=\gamma(s)$ なら $p(t-s),q(t-s)$ は整数である。互いに素なので整数 $a,b$ があり $ap+bq=1$ となる。従って $t-s=a p(t-s)+b q(t-s)$ は整数である。よって $t,s$ を円周 $\mathbb R/\mathbb Z$ 上で考えると同じ点である。円周はコンパクト、トーラスは Hausdorff なので [コンパクト空間から Hausdorff 空間への連続全単射](../../../基礎科目/TOP/TOP2/index.md#thm-top2-compact-hausdorff-bijection) を像への写像に適用できる。従って連続単射は像への同相写像となる。従って円周の埋め込みである。
 
-第一の中実トーラスから芯への射影は第一成分である。A2と同じ基点固定のホモトピーにより射影は基本群の同型を誘導する。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) を射影した道に適用すると巻き数 $p$、関係語は $x^p$ である。[Heegaard分解からの群表示](#thm-m3t2-heegaard-presentation) より
+第一の中実トーラスから芯への射影は第一成分である。A2で用いた基点固定のホモトピー $(z,w)\mapsto(z,(1-u)w+u)$（$0\le u\le1$）により、射影は基本群の同型を誘導する。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) を射影した道に適用すると巻き数 $p$、関係語は $x^p$ である。[Heegaard分解からの群表示](#thm-m3t2-heegaard-presentation) より
 
 $$
 \pi_1(M)\cong\langle x\mid x^p=1\rangle.
@@ -499,7 +499,7 @@ $$
 
 切断球体を $D^3$ とする。二つずつ同一視する円板はすべて外周 $r=1$ にある。半径変形 $(r,v)\mapsto((1-u)r+u,v)$ は $r=1$ を点ごとに固定するので、同一視される二点の像は同一視されたままである。従って商上の連続な変形になる。終点の像は外周の商、すなわち元の境界と切断円板の和である。
 
-小球を戻すときには外側 $r>1/3$ と内側 $r<2/3$ の開被覆を取る。交わりは球殻であり、$r\mapsto(1-u)r+u/2$（$0\le u\le1$）によって半径 $1/2$ の球面、すなわち $S^2$ と同相な部分空間に強変形レトラクトする。交わりに基点を選んで定理を適用し、必要に応じて外側の道で元の基点へ変更する。北極・南極を除く二つの開集合を使う [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) により、$S^2$ の基本群は一元群である（各開集合は平面と同相、交わりは弧状連結）。内側の開球も可縮なので一元群。この小球と外側の開集合による被覆に [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用すると、外側の群 $G$ と内側の群 $1$ の自由積を交わりの像で割るが、交わりも一元群なので $G*1\cong G$ が残る。これが [ハンドル体の境界包含の核](#thm-m3t2-boundary-kernel) の球体を戻す段階である。
+小球を戻すときには外側 $r>1/3$ と内側 $r<2/3$ の開被覆を取る。交わりは球殻であり、$r\mapsto(1-u)r+u/2$（$0\le u\le1$）によって半径 $1/2$ の球面、すなわち $S^2$ と同相な部分空間に強変形レトラクトする。交わりに基点を選んで定理を適用し、必要に応じて外側の道で元の基点へ [基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) する。北極・南極を除く二つの開集合を使う [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) により、$S^2$ の基本群は一元群である（各開集合は平面と同相、交わりは弧状連結）。内側の開球も可縮なので一元群。この小球と外側の開集合による被覆に [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用すると、外側の群 $G$ と内側の群 $1$ の自由積を交わりの像で割るが、交わりも一元群なので $G*1\cong G$ が残る。これが [ハンドル体の境界包含の核](#thm-m3t2-boundary-kernel) の球体を戻す段階である。
 <!-- solution-end -->
 
 ### 演習 M3T2-B3：二つの関係語からの消去
@@ -532,12 +532,12 @@ $$
 
 (2) $Q=G/\langle\!\langle i(\ker j)\rangle\!\rangle$ とし、$P\cong Q$ を二つの写像を構成して示せ。
 
-(3) 全射条件を外すと (1) が一般には成立しないことを、$L=G=1,\ K=\mathbb Z$ で示せ。
+(3) 全射条件を外すと (1) が一般には成立しないことを、$L=G=1,\ K=\mathbb Z$ で示せ。ここで群の記号 $1$ は一元群を表す。
 
 <!-- solution-start -->
 **詳細解答**
 
-(1) $P$ は $G,K$ の像によって生成される。任意の $k\in K$ に対して、全射性により $\ell\in L$ を $j(\ell)=k$ となるように選べる。$P$ の関係式から $k=i(\ell)$ であるため、$P$ は $G$ の像だけで生成される。
+(1) $P$ は [自由積](../../ATOP/ATOP7/index.md#def-atop7-free-product) の商群なので $G,K$ の像によって生成される。任意の $k\in K$ に対して、全射性により $\ell\in L$ を $j(\ell)=k$ となるように選べる。$P$ の関係式から $k=i(\ell)$ であるため、$P$ は $G$ の像だけで生成される。
 
 (2) $\ell\in\ker j$ なら $j(\ell)=1$ なので、$P$ では $i(\ell)=1$ となる。よって $G\to P$ の核は $i(\ker j)$ の正規閉包を含む。商の写像 $f:Q\to P$ を得る。
 
