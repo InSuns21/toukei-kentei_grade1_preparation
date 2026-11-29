@@ -154,7 +154,7 @@ $$
 対称性と双線形性が直接確認でき、半径方向では0、直交方向の単位ベクトルでは $1/r$ になります。
 <!-- definition-example-end -->
 
-一般にも前定理より $|\nabla r|^2=1$ なので、任意の $X$ に対して
+一般にも[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)より $|\nabla r|^2=1$ なので、任意の $X$ に対して
 
 $$
 0=X|\nabla r|^2=2g(\nabla_X\nabla r,\nabla r)
@@ -526,7 +526,17 @@ $$
 F''(t)=\operatorname{Hess}h(\dot\eta,\dot\eta)\ge1.
 $$
 
-$G(t)=F(t)-t^2/2$ は $G''\ge0$ の凸関数なので、端点を結ぶ直線の下にあります。すなわち
+$G(t)=F(t)-t^2/2$ と置くと $G''\ge0$ なので $G'$ は単調非減少です。$0<t<T$ では
+
+$
+\frac{G(t)-G(0)}{t}
+=\frac1t\int_0^t G'(s)\,ds
+\le G'(t)
+\le\frac1{T-t}\int_t^T G'(s)\,ds
+=\frac{G(T)-G(t)}{T-t}.
+$
+
+正の $t(T-t)$ を掛けて移項すると $TG(t)\le(T-t)G(0)+tG(T)$ です。両端でも等号で成立します。定義を代入すると
 
 $$
 F(t)-t^2/2\le(1-t/T)F(0)+(t/T)(F(T)-T^2/2).
