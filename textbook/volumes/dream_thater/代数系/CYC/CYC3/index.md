@@ -24,7 +24,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-cyc3-proper -->
-**定義の確認。** $Y=\operatorname{Spec} k[t]$、$X=\operatorname{Spec} k[t]/(t)$ の閉埋込みを考えます。座標環の全射なので有限型です。対角は同型（したがって閉埋込み）で、任意の基底変換でも閉埋込みになります。
+**定義の確認**。 $Y=\operatorname{Spec} k[t]$、$X=\operatorname{Spec} k[t]/(t)$ の閉埋込みを考えます。座標環の全射なので有限型です。対角は同型（したがって閉埋込み）で、任意の基底変換でも閉埋込みになります。
 
 実際、アフィン基底 $\operatorname{Spec} B\to Y$ では引き戻しは $\operatorname{Spec}(B/tB)\to\operatorname{Spec} B$ であり、像は閉集合 $V(tB)$ です。一般の基底もアフィン開で確認できます。従って固有です。
 <!-- definition-example-end -->
@@ -55,7 +55,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-cyc3-push -->
-**定義の確認。** $f:\mathbb P^1\to\mathbb P^1$ を $[S:T]\mapsto[S^2:T^2]$ とします。両座標が同時に零にならないので射です。有限チャートでは $t=u^2$、無限遠チャートでは $1/t=(1/u)^2$ です。
+**定義の確認**。 $f:\mathbb P^1\to\mathbb P^1$ を $[S:T]\mapsto[S^2:T^2]$ とします。両座標が同時に零にならないので射です。有限チャートでは $t=u^2$、無限遠チャートでは $1/t=(1/u)^2$ です。
 
 両チャートで座標環は基底 $1,u$（無限遠では $1,1/u$）を持つ階数2の自由加群なので有限射、従って固有です。$k(t)\subset k(u)$ の拡大次数は2です。実際 $U^2-t$ は $k(t)$ 上既約です。
 
@@ -113,7 +113,7 @@ $$
 生成点の局所環は零次元Noether局所環です。唯一の素イデアルである極大イデアルは冪零であり、その冪で環を濾過すると各商は剰余体上有限次元なので長さは有限です。Noether空間の既約成分は有限個です。
 
 <!-- definition-example-start: def-cyc3-fundamental-cycle -->
-**定義の確認。** $T=\operatorname{Spec}k[u]/(u^2)$ は唯一の既約成分 $P=V(u)$ を持ち、局所環は $B=k[u]/(u^2)$ そのものです。$0\subset (u)\subset B$ の二つの商はともに $k$ なので $\ell_B(B)=2$、従って $[T]_0=2[P]$ です。
+**定義の確認**。 $T=\operatorname{Spec}k[u]/(u^2)$ は唯一の既約成分 $P=V(u)$ を持ち、局所環は $B=k[u]/(u^2)$ そのものです。$0\subset (u)\subset B$ の二つの商はともに $k$ なので $\ell_B(B)=2$、従って $[T]_0=2[P]$ です。
 <!-- definition-example-end -->
 
 逆像を作るために、[平坦射](../../AG/AG3-12/index.md#def-ag3-12-flat-morphism)を思い出します。平坦性はテンソル積で単射を壊さない条件です。
@@ -134,7 +134,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-cyc3-pull -->
-**定義の確認。** $f:\mathbb A^1\to\mathbb A^1$、$t=u^2$ では $k[u]=k[t]\oplus k[t]u$ が自由なので[平坦加群](../../AG/AG3-12/index.md#def-ag3-12-flat-module)です。任意の基底点のファイバーは剰余体上の二次モニック多項式の商で零次元です。従って相対次元0です。
+**定義の確認**。 $f:\mathbb A^1\to\mathbb A^1$、$t=u^2$ では $k[u]=k[t]\oplus k[t]u$ が自由なので[平坦加群](../../AG/AG3-12/index.md#def-ag3-12-flat-module)です。任意の基底点のファイバーは剰余体上の二次モニック多項式の商で零次元です。従って相対次元0です。
 
 [アフィンファイバー積](../../AG/AG3-05/index.md#thm-ag3-05-affine-product)により点 $t=a$ の逆像の環は $k[u]/(u^2-a)$ です。$a\ne0$ なら二つの異なる根を $\pm b$ として、互いに素な一次式の商の直積 $k\times k$ になり、各長さは1です。
 
@@ -145,7 +145,7 @@ f^*[a]=[b]+[-b]\quad(a=b^2\ne0),
 $$
 <!-- definition-example-end -->
 
-また射影 $\mathbb A^1\times Y\to Y$ は自由多項式環から平坦で、相対次元1です。点の逆像は直線、曲線の逆像は曲面となります。押し出しは次元添字を保ち、引き戻しは相対次元だけ上げることに注意します。
+また射影 $\mathbb A^1\times Y\to Y$ は自由多項式環から平坦で、相対次元1です。点の逆像は直線、曲線の逆像は曲面となります。固有pushforwardは次元添字を保ち、引き戻しは相対次元だけ上げることに注意します。
 
 ## 3. 有理同値を保つ理由
 
@@ -191,7 +191,7 @@ $$
 p_*\operatorname{div}_V(h)
 =\operatorname{div}_W(N_{k(V)/k(W)}h).
 $$
-右辺は $R_d(Y)$ の生成元です。$\dim W<d$ なら因子の各成分の像の次元が $d$ 未満なので押し出しは零です。
+右辺は $R_d(Y)$ の生成元です。$\dim W<d$ なら因子の各成分の像の次元が $d$ 未満なので固有pushforwardは零です。
 
 残る $\dim W=d$ の場合、$K=k(W)$ とし、$W$ の生成点上のファイバー $C=V\times_W\operatorname{Spec}K$ を取ります。アフィン局所では $W$ の座標環の非零元をすべて逆にした局所化で、$V$ が整で支配的なので $C$ は整です。$k(C)=k(V)$、超越次数の塔から
 $$
@@ -206,7 +206,7 @@ $$
 上記固有曲線の結果を使いました。いずれの場合も生成元が $R_d(Y)$ に入ります。線形性から $f_*R_d(X)\subset R_d(Y)$ であり、代表の差が関係部分群に入れば像の差も関係部分群に入るので商への準同型が定義できます。
 <!-- proof-end -->
 
-例えば $t=u^2$ の射影直線で $\operatorname{div}(u)=[0]-[\infty]$ を押し出すと $[0]-[\infty]=\operatorname{div}(-t)$ です。全曲線の次数2を点の押し出し係数に誤って掛けないことが重要です。
+例えば $t=u^2$ の射影直線で $\operatorname{div}(u)=[0]-[\infty]$ を押し出すと $[0]-[\infty]=\operatorname{div}(-t)$ です。全曲線の次数2を点の固有pushforward係数に誤って掛けないことが重要です。
 
 ### 平坦射の場合の局所計算
 
@@ -321,7 +321,7 @@ $$
 
 ## 4. 次数はどの空間で定義されるか
 
-点を一つの点へ送るとき、押し出しの係数は剰余体の次数になります。固有スキーム上でこれを足すと、Chow類の整数値の不変量が得られます。この重み付き係数和を定義します。
+点を一つの点へ送るとき、固有pushforwardの係数は剰余体の次数になります。固有スキーム上でこれを足すと、Chow類の整数値の不変量が得られます。この重み付き係数和を定義します。
 
 <a id="def-cyc3-degree"></a>
 
@@ -335,7 +335,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-cyc3-degree -->
-**定義の確認。** $k=\mathbb R$、$X=\mathbb P^1_{\mathbb R}$ とします。$t^2+1=0$ は実数上既約なので剰余体 $\mathbb C$ を持つ閉点 $P$ です。
+**定義の確認**。 $k=\mathbb R$、$X=\mathbb P^1_{\mathbb R}$ とします。$t^2+1=0$ は実数上既約なので剰余体 $\mathbb C$ を持つ閉点 $P$ です。
 
 無限遠点 $Q$ の剰余体は $\mathbb R$ です。$\alpha=3[P]-[Q]$ の次数は $3\cdot2-1\cdot1=5$ です。代数閉体ではすべての閉点の剰余体次数が1になります。
 <!-- definition-example-end -->
@@ -443,9 +443,9 @@ $\dim W<d$ の場合、右辺は零です。左辺では $s$ が生成点の近�
 
 例題の体は特記しない限り $k=\mathbb C$ とします。
 
-### A1. 次元落ちと押し出し
+### A1. 次元落ちと固有pushforward
 
-射影 $\pi:\mathbb P^1\times\mathbb P^1\to\mathbb P^1$ を第一成分への射とする。$H=\mathbb P^1\times\{0\}$、$F=\{0\}\times\mathbb P^1$ のサイクル $3[H]-2[F]$ の押し出しを求めよ。
+射影 $\pi:\mathbb P^1\times\mathbb P^1\to\mathbb P^1$ を第一成分への射とする。$H=\mathbb P^1\times\{0\}$、$F=\{0\}\times\mathbb P^1$ のサイクル $3[H]-2[F]$ の固有pushforwardを求めよ。
 
 - Level: A
 - ID: CYC3-A1
@@ -482,7 +482,7 @@ $$
 
 ### A3. ノルムの符号
 
-$L=k(u)$、$K=k(t)$、$t=u^2$ とする。$u-1$ のノルムと、射影直線での因子の押し出しを計算せよ。
+$L=k(u)$、$K=k(t)$、$t=u^2$ とする。$u-1$ のノルムと、射影直線での因子の固有pushforwardを計算せよ。
 
 - Level: A
 - ID: CYC3-A3
@@ -566,7 +566,7 @@ $t=u^2$ の射影直線間の射に対し、$\alpha=[0]+2[1]-[\infty]$ につい
 $$
 f^*\alpha=2[0]+2[1]+2[-1]-2[\infty].
 $$
-点の押し出しでは剰余体次数はいずれも1で、$1,-1$ はともに $1$ へ写るので
+点の固有pushforwardでは剰余体次数はいずれも1で、$1,-1$ はともに $1$ へ写るので
 $$
 f_*f^*\alpha=2[0]+4[1]-2[\infty]=2\alpha.
 $$
