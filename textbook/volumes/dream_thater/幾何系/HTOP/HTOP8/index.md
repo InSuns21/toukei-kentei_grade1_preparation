@@ -70,7 +70,7 @@ $$
 G([z,t],s)=[F(z,s),t]
 $$
 
-と置きます。$z=*$ または $t=0,1$ では常に基点となるので、商の同一視を保ちます。[基点付き写像錐の構成](../HTOP7/index.md#def-htop7-mapping-cone) で用いた商写像と区間の積が商写像になる性質により、$G$ は連続です。$G(-,0)=\Sigma f$、$G(-,1)=\Sigma g$ なので $E_q$ は代表に依存しません。
+と置きます。$z=*$ または $t=0,1$ では常に基点となるので、商の同一視を保ちます。[被約錐の構成](../HTOP7/index.md#def-htop7-reduced-cone) の直前で証明した、商写像と区間の積が商写像になる性質により、$G$ は連続です。$G(-,0)=\Sigma f$、$G(-,1)=\Sigma g$ なので $E_q$ は代表に依存しません。
 
 [ホモトピー類の群構造](../HTOP1/index.md#thm-htop1-group) の積を立方体の第1座標での連結とすると、懸垂で追加する座標は第 $q+1$ 座標です。立方体の座標を $u=(u_1,\ldots,u_q)\in I^q$ とし、球面への商を通して $f(u),g(u)$ と書きます。二つの代表 $f,g$ の連結を懸垂した代表は
 
@@ -91,7 +91,7 @@ $$
 
 従っていずれも基点を固定して可縮で、交わりは中央の $X$ です。HTOP7の [被約錐](../HTOP7/index.md#def-htop7-reduced-cone) の座標を $\tau$ とすると、下側は $\tau=1-2t$、上側は $\tau=2t-1$ に対応します。各場合で中央が底面 $\tau=0$、潰された端が $\tau=1$ です。
 
-中央の $X$ には元の胞体構造を入れます。[写像錐のCW構造](../HTOP7/index.md#def-htop7-mapping-cone) と同じく、基点以外の開 $n$ 胞体 $e^n$ ごとに、下側には $e^n\times(0,1/2)$、上側には $e^n\times(1/2,1)$ を開 $(n+1)$ 胞体として加えます。各特性円板の境界は中央の胞体・基点・低次の柱に入ります。片側の柱の閉包が反対側の柱の内部に入ることはありません。従って両側と中央は [CW部分複体](../HTOP4/index.md#def-htop4-subcomplex) であり、切除定理の分解条件を満たします。
+中央の $X$ には元の胞体構造を入れます。[被約懸垂](../HTOP7/index.md#def-htop7-suspension) に続く第3節の錐のCW構造と同じく、基点以外の開 $n$ 胞体 $e^n$ ごとに、下側には $e^n\times(0,1/2)$、上側には $e^n\times(1/2,1)$ を開 $(n+1)$ 胞体として加えます。各特性円板の境界は中央の胞体・基点・低次の柱に入ります。片側の柱の閉包が反対側の柱の内部に入ることはありません。従って両側と中央は [CW部分複体](../HTOP4/index.md#def-htop4-subcomplex) であり、切除定理の分解条件を満たします。
 
 <a id="thm-htop8-freudenthal"></a>
 
@@ -278,7 +278,7 @@ $X$ が道連結なCW複体であることだけが分かっている。懸垂�
 <!-- solution-start -->
 **詳細解答**
 
-$X$ は0連結です。[Freudenthal懸垂定理](#thm-htop8-freudenthal) に $r=0$ を代入すると、正次数で $q\le0$ を満たすものはなく、$q=1$ の全射だけが保証されます。[ホモトピー類の群構造](../HTOP1/index.md#thm-htop1-group) によると $\pi_2(\Sigma X)$ は可換群です。非可換群から可換群への全射は可能であり、すべての交換子は単位元へ移ります。単射は要求されていません。
+$X$ は0連結です。[Freudenthal懸垂定理](#thm-htop8-freudenthal) に $r=0$ を代入すると、正次数で $q\le0$ を満たすものはなく、$q=1$ の全射だけが保証されます。[ホモトピー類の群構造](../HTOP1/index.md#thm-htop1-group) によると $\pi_2(\Sigma X)$ は可換群です。非可換群から可換群への全射は可能であり、始域の元 $a,b$ に対し、交換子 $aba^{-1}b^{-1}$ は準同型によって $E_1(a)E_1(b)E_1(a)^{-1}E_1(b)^{-1}$ へ移ります。終域は可換なのでこれは単位元です。単射は要求されていません。
 <!-- solution-end -->
 
 ### 演習 HTOP8-B1：非対称な連結性
@@ -313,10 +313,10 @@ $X$ が3連結なCW複体とする。$(CX,X)$ の連結性を長完全列で確�
 [被約錐](../HTOP7/index.md#def-htop7-reduced-cone) $CX$ は基点固定で可縮なので [対のホモトピー長完全列](../HTOP1/index.md#thm-htop1-exact) で、$j\ge2$ に対し
 
 $$
-0\to\pi_j(CX,X)\to\pi_{j-1}(X)\to0
+0\to\pi_j(CX,X)\xrightarrow{\partial}\pi_{j-1}(X)\to0
 $$
 
-が完全です。$j=2,3,4$ では右の群が零です。相対一次も $X$ の道連結性から自明です。従って対は4連結です。
+が完全です。$j=2,3,4$ では右の群が零です。相対一次は $\pi_1(CX)\to\pi_1(CX,X)\to\pi_0(X)$ の両端が一点なので自明です。従って対は4連結です。
 
 両側にこの値を使うと、[ホモトピー切除定理](#thm-htop8-blakers-massey) の閾値は $j=8$ です。[Freudenthal懸垂定理](#thm-htop8-freudenthal) の比較では $j=q+1$ ですから、境界は $q=7$、同型は $q\le6$ です。
 <!-- solution-end -->
@@ -339,7 +339,7 @@ $\pi_3(S^2)\cong\mathbb Z$ と $\pi_4(S^3)\cong\mathbb Z/2\mathbb Z$ を用い�
 
 - Level: B
 
-$S^3$ の [写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が5の基点付き自己写像の [被約写像錐](../HTOP7/index.md#def-htop7-mapping-cone) を $M$ とする。$\pi_3(M)$ と $\pi_4(\Sigma M)$ を求めよ。懸垂が同型と保証される範囲も答えよ。
+$S^3$ の [写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が5の基点付き自己写像の [被約写像錐](../HTOP7/index.md#def-htop7-mapping-cone) を $M$ とする（前講で扱った [Moore空間](../HTOP7/index.md#def-htop7-moore-space) の一例）。$\pi_3(M)$ と $\pi_4(\Sigma M)$ を求めよ。懸垂が同型と保証される範囲も答えよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -352,7 +352,7 @@ $$
 \cong\mathbb Z/5\mathbb Z.
 $$
 
-$M$ は0,3,4次の胞体からなり道連結です。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) を基点固定の $S^1,S^2$ からの写像に使うと、像を一点である対応する骨格へ変形できるので2連結です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) で $\pi_3(M)\cong\mathbb Z/5\mathbb Z$ となります。
+また $d_4$ は単射なので4次のホモロジーは零です。他の正次数にも胞体がなく、$M$ は道連結なので被約0次群も零です。$M$ は0,3,4次の胞体からなり道連結です。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) を基点固定の $S^1,S^2$ からの写像に使うと、像を一点である対応する骨格へ変形できるので2連結です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) で $\pi_3(M)\cong\mathbb Z/5\mathbb Z$ となります。
 
 [Freudenthal懸垂定理](#thm-htop8-freudenthal) に $r=2$ を入れると $1\le q\le4$ で同型、$q=5$ で全射です。特に $q=3$ で同型なので $\pi_4(\Sigma M)\cong\mathbb Z/5\mathbb Z$ です。
 <!-- solution-end -->
