@@ -1,0 +1,26 @@
+id: FFT21
+title: "行の経路割当と矩形分解によるFourier呼出しの共有"
+volume: foundations
+status: supplementary
+prerequisites: [FFT20]
+official_scope: []
+learning_objectives:
+  - ラベルごとの座標置換を含む経路割当で非対角の作用が相殺されることを説明できる
+  - Hamming距離の行列の階数と双線形形式を構成できる
+  - 整数距離の多項式から有料矩形と無料矩形の分解を導出できる
+  - 補空間と双対基底を使って端点の部分変換を共有できる
+  - ペンシルの呼出し数と住所計算の費用を別々に評価できる
+definitions:
+  - { id: FFT21-DEF-01, name: 経路割当の矩形 }
+  - { id: FFT21-DEF-02, name: 無料矩形と有料矩形 }
+theorems:
+  - { id: FFT21-THM-01, name: ラベル方向の双線形形式 }
+  - { id: FFT21-THM-02, name: 単位行列の直交矩形分解 }
+  - { id: FFT21-THM-03, name: 無料矩形の端点部分変換 }
+  - { id: FFT21-THM-04, name: ペンシル一段の軸変換呼出し数 }
+canonical_examples: [二ラベルの相殺, 二進語の偶奇による方向, 退化部分空間の双対基底]
+problem_patterns: [FFT21-A01, FFT21-A02, FFT21-A03, FFT21-A04, FFT21-B01, FFT21-B02, FFT21-B03, FFT21-B04, FFT21-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
