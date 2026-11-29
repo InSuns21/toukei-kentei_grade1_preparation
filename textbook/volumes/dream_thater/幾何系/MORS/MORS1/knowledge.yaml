@@ -1,0 +1,37 @@
+chapter: MORS1
+scope: dream-theater
+coverage: complete
+prerequisites: [GEO3, GEO8, F0-00D2]
+forward_references: []
+concepts:
+  - id: mors.chart-null-set
+    name: 多様体上の測度零集合
+    kind: definition
+    introduction: formal
+    requires: [geometry.smooth-manifold, geometry.coordinate-chart, measure.null-set]
+  - id: mors.null-coordinate-invariance
+    name: 座標変換による測度零の保存
+    kind: proposition
+    introduction: formal
+    requires: [mors.chart-null-set, geometry.smooth-map]
+  - id: mors.sard-theorem
+    name: Sard の定理
+    kind: theorem
+    aliases: [Sardの定理, Sard theorem, Morse–Sard theorem]
+    introduction: formal
+    requires: [mors.chart-null-set, mors.null-coordinate-invariance, geometry.critical-value]
+  - id: mors.dense-regular-values
+    name: 正則値の稠密性
+    kind: corollary
+    introduction: formal
+    requires: [mors.sard-theorem, geometry.regular-value]
+  - id: mors.boundary-regular-level
+    name: 境界付き多様体の正則レベル
+    kind: theorem
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, geometry.boundary-submanifold, geometry.regular-value-theorem, geometry.regular-level-tangent-kernel, analysis.inverse-function-theorem]
+  - id: mors.common-regular-values
+    name: 内部と境界の共通正則値
+    kind: corollary
+    introduction: formal
+    requires: [mors.sard-theorem, mors.dense-regular-values, geometry.boundary-submanifold, geometry.regular-value]

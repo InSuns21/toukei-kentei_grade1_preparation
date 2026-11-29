@@ -1,0 +1,26 @@
+id: MORS1
+title: "正則値・Sardの定理・一般位置の入口"
+volume: foundations
+status: supplementary
+prerequisites: [GEO3, GEO8, F0-00D2]
+official_scope: []
+learning_objectives:
+  - 正則点・臨界点・正則値・臨界値を区別し球面の高さで微分の全射性を確認できる
+  - 独立な列を選んで正則レベルの局所座標を構成し次元と接空間を求められる
+  - 座標での測度零の意味と座標変換不変性を説明できる
+  - Sard の定理の微分可能性条件を確認し正則値の稠密性と非空性・開性の違いを説明できる
+  - 境界制限の全射性を用いて境界付き正則レベルを構成しその境界を計算できる
+definitions:
+  - { id: MORS1-DEF-01, name: 多様体上の測度零集合 }
+theorems:
+  - { id: MORS1-PROP-01, name: 座標変換による測度零の保存 }
+  - { id: MORS1-THM-01, name: Sard の定理 }
+  - { id: MORS1-COR-01, name: 正則値の稠密性 }
+  - { id: MORS1-THM-02, name: 境界付き多様体の正則レベル }
+  - { id: MORS1-COR-02, name: 内部と境界の共通正則値 }
+canonical_examples: [球面の高さ, 円周の有限集合, 閉円板の射影, 円板内の円周の一部]
+problem_patterns: [MORS1-A01, MORS1-A02, MORS1-A03, MORS1-A04, MORS1-B01, MORS1-B02, MORS1-B03, MORS1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
