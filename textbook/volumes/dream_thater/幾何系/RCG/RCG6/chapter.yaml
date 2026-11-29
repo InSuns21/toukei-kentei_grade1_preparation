@@ -1,0 +1,29 @@
+id: "RCG6"
+title: "局所Sobolev・等周・調和座標と正則性"
+volume: "foundations"
+status: supplementary
+prerequisites: [RCG5, GA3]
+official_scope: []
+learning_objectives:
+  - 計量比較から体積密度と勾配の評価を導き局所Sobolev不等式とスケールを説明できる
+  - 境界近傍での指示関数近似から局所等周不等式を導ける
+  - 座標関数のLaplacianを計算し調和座標条件を判定できる
+  - Ricci曲率の二階微分主部を調和座標条件の微分から導ける
+  - 調和半径のスケールと一様下界の仮定を検証できる
+  - 調和座標のRicci方程式を発散形に直し内部H2評価を適用できる
+definitions:
+  - { id: RCG6-DEF-01, name: 調和座標 }
+  - { id: RCG6-DEF-02, name: 調和半径 }
+theorems:
+  - { id: RCG6-THM-01, name: 計量比較による局所Sobolev不等式 }
+  - { id: RCG6-COR-01, name: 計量比較による局所等周不等式 }
+  - { id: RCG6-PROP-01, name: 調和座標条件の接続係数表示 }
+  - { id: RCG6-THM-02, name: 調和座標におけるRicci曲率の主部 }
+  - { id: RCG6-THM-03, name: Ricci曲率と単射半径による調和半径下界 }
+  - { id: RCG6-PROP-02, name: 調和座標における計量の内部H2評価 }
+canonical_examples: [Euclid座標, 平坦円柱, 二次元共形計量, 高周波の非調和座標]
+problem_patterns: [RCG6-A01, RCG6-A02, RCG6-A03, RCG6-A04, RCG6-B01, RCG6-B02, RCG6-B03, RCG6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 1.5 }
