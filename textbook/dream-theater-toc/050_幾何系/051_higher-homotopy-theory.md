@@ -14,3 +14,4 @@
 11. [HTOP11 Serreスペクトル系列と球面ファイブレーションの例](textbook/volumes/dream_thater/幾何系/HTOP/HTOP11/index.md)
 12. [HTOP12 Eilenberg–Mac Lane空間・Postnikov塔](textbook/volumes/dream_thater/幾何系/HTOP/HTOP12/index.md)
 13. [HTOP13 ベクトル束の分類空間・安定束・KO理論の入口](textbook/volumes/dream_thater/幾何系/HTOP/HTOP13/index.md)
+14. [HTOP14 J準同型・安定ホモトピーと球面の微分構造への接続](textbook/volumes/dream_thater/幾何系/HTOP/HTOP14/index.md)

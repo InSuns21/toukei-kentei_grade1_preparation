@@ -1,0 +1,56 @@
+chapter: HTOP14
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP9, HTOP13, LIE3, HTOP1, HTOP7, HTOP8, MORS4, IWA14]
+forward_references: []
+concepts:
+  - id: htop.orthogonal-sphere-action
+    name: 直交作用の球面写像族
+    kind: definition
+    introduction: formal
+    requires: [lie.special-orthogonal-group]
+  - id: htop.orthogonal-action-compatibility
+    name: 直交作用の連続性と安定化
+    kind: theorem
+    introduction: formal
+    requires: [htop.orthogonal-sphere-action, htop.reduced-suspension]
+  - id: htop.mapping-adjunction
+    name: 定値写像を基点とする写像族の球面表示
+    kind: theorem
+    introduction: formal
+    requires: [htop.absolute, htop.group]
+  - id: htop.finite-j
+    name: 有限段のJ準同型
+    kind: definition
+    introduction: formal
+    requires: [htop.orthogonal-sphere-action, htop.mapping-adjunction, htop.transport]
+  - id: htop.j-compatibility
+    name: J準同型の加法性と懸垂整合性
+    kind: theorem
+    introduction: formal
+    requires: [htop.finite-j, htop.orthogonal-action-compatibility, htop.mapping-adjunction, htop.action, htop.suspension-map]
+  - id: htop.stable-j
+    name: 安定J準同型
+    kind: definition
+    introduction: formal
+    requires: [htop.finite-j, htop.stable-sphere-group, htop.sequential-group-colimit]
+  - id: htop.stable-j-well-defined
+    name: 安定J準同型の代表独立性
+    kind: theorem
+    introduction: formal
+    requires: [htop.stable-j, htop.j-compatibility, htop.sequential-group-colimit]
+  - id: htop.image-j
+    name: 安定J準同型の像の計算
+    kind: theorem
+    introduction: formal
+    requires: [htop.stable-j, number-theory.iwa14-bernoulli]
+  - id: htop.stable-normal-framing
+    name: 法束の安定フレーム付け
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-framing, htop.stable-bundle-equivalence]
+  - id: htop.framing-change
+    name: フレーム変更とJ準同型の像
+    kind: theorem
+    introduction: formal
+    requires: [htop.stable-normal-framing, htop.stable-j, mors.framing-product]
