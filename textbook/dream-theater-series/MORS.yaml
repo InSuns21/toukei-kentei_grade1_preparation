@@ -9,7 +9,7 @@ chapters:
   - { id: MORS3, path: textbook/volumes/dream_thater/幾何系/MORS/MORS3, status: completed, title: "埋込み・はめ込み・Whitney の埋め込み定理の役割" }
   - { id: MORS4, path: textbook/volumes/dream_thater/幾何系/MORS/MORS4, status: completed, title: "管状近傍・法束・framing・collar" }
   - { id: MORS5, path: textbook/volumes/dream_thater/幾何系/MORS/MORS5, status: completed, title: "isotopy extension・境界と角の平滑化" }
-  - { id: MORS6, path: textbook/volumes/dream_thater/幾何系/MORS/MORS6, status: planned, title: "Morse 関数・非退化臨界点・Morse 補題の証明" }
+  - { id: MORS6, path: textbook/volumes/dream_thater/幾何系/MORS/MORS6, status: completed, title: "Morse 関数・非退化臨界点・Morse 補題の証明" }
   - { id: MORS7, path: textbook/volumes/dream_thater/幾何系/MORS/MORS7, status: planned, title: "勾配型ベクトル場・正則レベル間の積構造" }
   - { id: MORS8, path: textbook/volumes/dream_thater/幾何系/MORS/MORS8, status: planned, title: "臨界値を跨ぐハンドル付着の局所証明" }
   - { id: MORS9, path: textbook/volumes/dream_thater/幾何系/MORS/MORS9, status: planned, title: "ハンドルの双対性・belt sphere・境界の手術" }
