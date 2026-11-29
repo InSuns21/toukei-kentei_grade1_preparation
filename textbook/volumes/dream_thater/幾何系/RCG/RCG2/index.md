@@ -49,11 +49,11 @@ $L<T<c_p(u)$ を取ります。
 
 [最短な区分的測地線に角はない](../../GEO/GEO15/index.md#lem-geo15-no-corner)ので接続点の速度は一致し、[測地線の初期値一意性](../../GEO/GEO14/index.md#thm-geo14-geodesic-existence)により逆向きに解けば二本は一致します。
 
-[区間内部の共役点は局所最短性を壊す定理](../../GEO/GEO17/index.md#thm-geo17-interior-conjugate-not-minimizing)を $[0,T]$ に適用すると、$0<t\le L$ に共役点はありません。[共役点と指数写像の微分の退化](../../GEO/GEO17/index.md#thm-geo17-conjugate-exp)から $(d\exp_p)_{Lu}$ は可逆です。
+[共役点](../../GEO/GEO17/index.md#def-geo17-conjugate)とは、始点と終点の両方で消える非零の [Jacobi 場](../../GEO/GEO17/index.md#def-geo17-jacobi)（測地線の変分を記述する場）が存在する点です。[区間内部の共役点は局所最短性を壊す定理](../../GEO/GEO17/index.md#thm-geo17-interior-conjugate-not-minimizing)を $[0,T]$ に適用すると、$0<t\le L$ に共役点はありません。[共役点と指数写像の微分の退化](../../GEO/GEO17/index.md#thm-geo17-conjugate-exp)から $(d\exp_p)_{Lu}$ は可逆です。
 
 逆に条件2を仮定します。
 
-滑らかな指数写像の微分が可逆なので、局所座標で [逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)を適用すると、 $Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。
+滑らかな指数写像の微分が可逆なので、局所座標で [逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)を適用すると、$Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。
 
 $V$ を縮めると、近傍の点への最短初速度（時刻1の指数写像への入力）はすべて $U$ に入ります。
 
@@ -369,7 +369,7 @@ $$
 (w_i'-bw_i)^2+(bw_i^2)'=(w_i')^2-kw_i^2.
 $$
 
-$t=0$ の近くでは $s_k=t+O(t^3),s_k'=1+O(t^2)$ より $b=1/t+O(t)$、$w_i=O(t)$ だから $bw_i^2\to0$。終端でも $w_i(L)=0$ です。まず $\varepsilon>0$ として $[\varepsilon,L]$ で積分すると
+$t=0$ の近くでは比較関数の Taylor 展開 $s_k=t+O(t^3),s_k'=1+O(t^2)$ より $b=1/t+O(t)$、$w_i=O(t)$ だから $bw_i^2\to0$。終端でも $w_i(L)=0$ です。まず $\varepsilon>0$ として $[\varepsilon,L]$ で積分すると
 
 $$
 \int_\varepsilon^L((w_i')^2-kw_i^2)\,dt
@@ -430,7 +430,7 @@ $$
 $\mathbb R^2$ で $p=0,q=(3,4),X=(1,2)$ とする。$dr_q(X)$ と $\operatorname{Hess}r(X,X)$ を求めよ。
 
 <!-- solution-start -->
-$r(q)=5,\nabla r=(3/5,4/5)$ なので $dr(X)=3/5+8/5=11/5$。第2節の Euclid の式に $|X|^2=5$ を入れると
+$r(q)=5,\nabla r=(3/5,4/5)$ なので $dr(X)=3/5+8/5=11/5$。[距離 Hessian の定義と Euclid の確認例](#def-rcg2-distance-hessian)の式に $|X|^2=5$ を入れると
 
 $$
 \operatorname{Hess}r(X,X)=\frac15(5-121/25)=\frac4{125}.
@@ -479,7 +479,7 @@ $$
 円周長 $2\pi a$ の円と直線の積に標準積計量を入れ、点 $p=(0,0)$ から $q=(\theta,z)$ への距離を求めよ。角度は $\theta$ を $2\pi$ 周期で同一視する。
 
 <!-- solution-start -->
-円周座標を実数へ持ち上げると計量は $a^2d\theta^2+dz^2$ です。$p$ からの各曲線は始点 $(0,0)$、終点 $(\theta+2m\pi,z)$ の曲線として持ち上がり、長さを保ちます。平面での最短経路は線分であり、各線分を円柱へ戻せます。したがって
+円周座標を実数へ持ち上げると計量は $a^2d\theta^2+dz^2$ です。円周の被覆写像 $(\theta,z)\mapsto(\theta\bmod 2\pi,z)$ は局所的に等長です。$p$ からの各区分的に滑らかな曲線は始点 $(0,0)$、終点 $(\theta+2m\pi,z)$ の曲線として持ち上がり、長さを保ちます（曲線を局所的に角度が連続に選べる小区間に分け、前の区間の終角度と一致するよう $2\pi$ の整数倍を足せば持ち上がります）。平面での最短経路は線分であり、各線分を円柱へ戻せます。したがって
 
 $$
 r(q)=\min_{m\in\mathbb Z}\sqrt{a^2(\theta+2m\pi)^2+z^2}.
@@ -487,9 +487,9 @@ $$
 
 $\theta=\pi$ では $m=0,-1$ が同じ最小値を与え、二本の異なる最短測地線が届きます。
 
-他の角度では最小の $m$ は一意です。
+角度の代表元を $-\pi<\theta\le\pi$ と選ぶと、$-\pi<\theta<\pi$ では $m=0$ が一意な最小値を与えます。
 
-平坦なので Jacobi 方程式は平行標構で $J''=0$ となり、両端0なら $J=0$ です。
+平坦なので [Jacobi 方程式](../../GEO/GEO17/index.md#def-geo17-jacobi)は平行標構で $J''=0$ となります。各成分は $A_it+B_i$ であり、両端0なら $B_i=0$、$L A_i=0$、$L>0$ より $A_i=0$ です。従って $J=0$ です。
 
 従って共役点はなく、[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)から切断点集合は $\theta=\pi$ の直線です。
 <!-- solution-end -->
@@ -572,7 +572,7 @@ $$
 を導け（$T>0$）。
 
 <!-- solution-start -->
-[Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard)から指数写像は大域微分同相です。[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)により $r$ は $p$ を除いて滑らかです。積の微分から $\nabla h=r\nabla r$ なので
+[Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard)から指数写像は大域微分同相です。[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)により $r$ は $p$ を除いて滑らかです。一般の滑らかな関数にも [Hessian の定義](#def-rcg2-distance-hessian)と同じ式 $\operatorname{Hess}h(X,Y)=g(\nabla_X\nabla h,Y)$ を使います。積の微分から $\nabla h=r\nabla r$ であり、$\nabla_X(r\nabla r)=dr(X)\nabla r+r\nabla_X\nabla r$ なので
 
 $$
 \operatorname{Hess}h(X,X)=dr(X)^2+r\operatorname{Hess}r(X,X).
