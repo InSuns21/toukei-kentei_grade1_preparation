@@ -1,7 +1,7 @@
 chapter: FFT16
 scope: dream-theater
 coverage: complete
-prerequisites: [FFT15, TSP5]
+prerequisites: [FFT15, TSP5, SQC5]
 forward_references: []
 concepts:
   - id: finite-fourier.query-matrix-pencil
@@ -18,7 +18,7 @@ concepts:
     name: 円分拡大の基底と根の差
     kind: proposition
     introduction: formal
-    requires: [finite-fourier.prime-power-cyclotomic-extension]
+    requires: [finite-fourier.prime-power-cyclotomic-extension, geometry.cyclotomic-polynomial, geometry.cyclotomic-irreducibility, algebra.tower-law]
   - id: finite-fourier.root-commuting-power
     name: 根で交換する行列の冪
     kind: lemma
