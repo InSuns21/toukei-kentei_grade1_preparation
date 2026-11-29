@@ -29,7 +29,7 @@ concepts:
     name: 境界の手術
     kind: definition
     introduction: formal
-    requires: [mors.handle, mors.attaching-sphere, mors.belt-sphere, mors.framing]
+    requires: [mors.handle, mors.attaching-sphere, mors.belt-sphere, mors.normal-framing]
   - id: mors.handle-boundary-surgery
     name: ハンドル付着と境界の手術
     kind: theorem
