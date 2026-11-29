@@ -9,3 +9,4 @@
 6. [HTOP6 Hurewicz定理と単連結ホモロジー球面の判定](textbook/volumes/dream_thater/幾何系/HTOP/HTOP6/index.md)
 7. [HTOP7 ホモトピー余ファイブレーション・写像錐・懸垂](textbook/volumes/dream_thater/幾何系/HTOP/HTOP7/index.md)
 8. [HTOP8 Blakers–MasseyとFreudenthal懸垂定理の適用条件](textbook/volumes/dream_thater/幾何系/HTOP/HTOP8/index.md)
+9. [HTOP9 安定ホモトピー群・スペクトルの入口](textbook/volumes/dream_thater/幾何系/HTOP/HTOP9/index.md)
