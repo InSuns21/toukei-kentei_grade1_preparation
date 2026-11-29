@@ -1,0 +1,36 @@
+chapter: HTOP10
+scope: dream-theater
+coverage: complete
+prerequisites: [CATB7-01, ATOP29, HTOP9]
+forward_references: []
+concepts:
+  - id: htop.bounded-filtered-complex
+    name: 有界増大フィルトレーション付き鎖複体
+    kind: definition
+    introduction: formal
+    requires: [category.cochain-complex]
+  - id: htop.associated-graded-complex
+    name: 随伴次数複体
+    kind: definition
+    introduction: formal
+    requires: [htop.bounded-filtered-complex]
+  - id: htop.filtered-spectral-sequence
+    name: フィルトレーションからのスペクトル系列
+    kind: definition
+    introduction: formal
+    requires: [htop.associated-graded-complex, category.cochain-cohomology]
+  - id: htop.spectral-sequence-page-transition
+    name: スペクトル系列のページ移行
+    kind: theorem
+    introduction: formal
+    requires: [htop.filtered-spectral-sequence]
+  - id: htop.bounded-filtration-convergence
+    name: 有界フィルトレーションの収束
+    kind: theorem
+    introduction: formal
+    requires: [htop.spectral-sequence-page-transition]
+  - id: htop.spectral-sequence-extension-problem
+    name: スペクトル系列の拡大問題
+    kind: definition
+    introduction: formal
+    requires: [htop.bounded-filtration-convergence, category.exact-sequence]
