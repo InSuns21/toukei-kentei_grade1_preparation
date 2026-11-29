@@ -28,3 +28,4 @@
 25. [FFT25 等比格子上の評価・補間とNewton分解](textbook/volumes/dream_thater/計算系/FFT/FFT25/index.md)
 26. [FFT26 使用中の補助座標を復元するToeplitz・等比評価の操作列](textbook/volumes/dream_thater/計算系/FFT/FFT26/index.md)
 27. [FFT27 軸ファイバー間の補助座標の借用と操作列の同期](textbook/volumes/dream_thater/計算系/FFT/FFT27/index.md)
+28. [FFT28 有限拡大・切断多項式・巡回代数への三軸格納](textbook/volumes/dream_thater/計算系/FFT/FFT28/index.md)

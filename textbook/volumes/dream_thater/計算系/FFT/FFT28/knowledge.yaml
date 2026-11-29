@@ -1,0 +1,21 @@
+chapter: FFT28
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT4, FFT27]
+forward_references: []
+concepts:
+  - id: finite-fourier.packed-algebra
+    name: 三軸格納代数
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.cyclic-convolution]
+  - id: finite-fourier.three-axis-packing
+    name: 三軸格納による通常の多項式乗算
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.packed-algebra, finite-fourier.zero-padding-multiplication, finite-fourier.axis-fiber]
+  - id: finite-fourier.jet-length-selection
+    name: 切断長の整数選択
+    kind: proposition
+    introduction: formal
+    requires: []
