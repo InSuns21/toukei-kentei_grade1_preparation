@@ -1,7 +1,7 @@
 # DREAM THEATER 有限Fourier変換・高速アルゴリズム・計算量の最適対数指数（FFT1〜FFT36）
 
 構成確定日: 2026-11-28 JST  
-状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜15を実装、FFT16〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
+状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜16を実装、FFT17〜36はplanned。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
 系列ID: FFT（実装前に全章IDと配置を再照合）。分類: 計算系・独立研究講読。
 
 ## 1. 中心問いと到達点
@@ -61,7 +61,7 @@
 | --- | --- | --- |
 | FFT14 | 固定素数radix、共通固有基底・可換query、全shiftを均等割当する理由と整数countの集中幅・例外率。 | FFT2,5、HDP1、§4.1 |
 | FFT15 | 指示関数の文字展開、二項係数の形式級数、整数係数の補間でLemma 4.2を示す。標数が次数以下でも成立する理由。 | FFT14、ACOMP21、§4.1 |
-| FFT16 | 行列pencilの定義、有限自由円分拡大、行列冪による多項式のfull-rate評価と独立入力を維持するLemma 4.3。 | FFT15、TSP5、§4.2 |
+| FFT16 | 行列pencilの定義、有限自由円分拡大、行列冪による多項式のfull-rate評価と独立入力を維持するLemma 4.3。 | FFT15、TSP5、SQC5（円分多項式の既約性）、§4.2 |
 | FFT17 | 例外行を線形チェックから復元する符号・Vandermonde部分行列・周波数依存の例外集合、rank条件の小例。 | FFT14–16、§4.3 |
 | FFT18 | 一次予測では固定liftができない理由、Hermite型の二重零点、Lemma 4.4の二つの変換と補正行列を全展開。 | FFT17、§4.3 |
 | FFT19 | Theorem 4.1を組み立て、batch幅・修復率・pencil段数・基底変換・係数環を台帳化。奇標数でのswap（Cor.4.5）と停止線。 | FFT16–18、§4 |

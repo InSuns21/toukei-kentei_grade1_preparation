@@ -1,0 +1,25 @@
+id: FFT16
+title: "行列pencil・円分拡大と独立入力上の多項式評価"
+volume: foundations
+status: supplementary
+prerequisites: [FFT15, TSP5, SQC5]
+official_scope: []
+learning_objectives:
+  - 行列pencilの行方向と配列方向の作用を区別できる
+  - 素数冪の円分拡大の基底と根の差の可逆性を証明できる
+  - 根で交換する行列の冪の混合項消去を導ける
+  - 行列冪で多項式を評価し独立な全入力行を保持する構成を説明できる
+definitions:
+  - { id: FFT16-DEF-01, name: クエリの行列pencil }
+  - { id: FFT16-DEF-02, name: 素数冪の有限自由円分拡大 }
+theorems:
+  - { id: FFT16-PROP-01, name: 円分拡大の基底と根の差 }
+  - { id: FFT16-LEM-01, name: 根で交換する行列の冪 }
+  - { id: FFT16-LEM-02, name: 行列冪による多項式評価 }
+  - { id: FFT16-PROP-02, name: 独立入力を保持する一括予測 }
+canonical_examples: [二行のクエリ積, 二次円分拡大, 二項の四行評価]
+problem_patterns: [FFT16-A01, FFT16-A02, FFT16-A03, FFT16-A04, FFT16-B01, FFT16-B02, FFT16-B03, FFT16-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

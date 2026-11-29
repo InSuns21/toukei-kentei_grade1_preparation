@@ -1,0 +1,36 @@
+chapter: FFT16
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT15, TSP5, SQC5]
+forward_references: []
+concepts:
+  - id: finite-fourier.query-matrix-pencil
+    name: クエリの行列pencil
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.common-spectral-query, tensor.kronecker-product]
+  - id: finite-fourier.prime-power-cyclotomic-extension
+    name: 素数冪の有限自由円分拡大
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.primitive-root]
+  - id: finite-fourier.cyclotomic-basis-unit-differences
+    name: 円分拡大の基底と根の差
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.prime-power-cyclotomic-extension, geometry.cyclotomic-polynomial, geometry.cyclotomic-irreducibility, algebra.tower-law]
+  - id: finite-fourier.root-commuting-power
+    name: 根で交換する行列の冪
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.prime-power-cyclotomic-extension]
+  - id: finite-fourier.matrix-power-evaluation
+    name: 行列冪による多項式評価
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.root-commuting-power, tensor.kronecker-product]
+  - id: finite-fourier.full-rate-predictor
+    name: 独立入力を保持する一括予測
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.query-matrix-pencil, finite-fourier.cyclotomic-basis-unit-differences, finite-fourier.matrix-power-evaluation, finite-fourier.integral-count-interpolation, finite-fourier.shift-count-window]
