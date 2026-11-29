@@ -2,3 +2,4 @@
 ### エタールコホモロジー・有限体ゼータ
 
 1. [ETO1 エタール射と標準例・Zariskiとの差](textbook/volumes/dream_thater/代数系/ETO/ETO1/index.md)
+2. [ETO2 有限エタール被覆・幾何的基本群とGalois作用](textbook/volumes/dream_thater/代数系/ETO/ETO2/index.md)

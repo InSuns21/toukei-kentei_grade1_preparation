@@ -1,0 +1,56 @@
+chapter: ETO2
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO1, FLD4, CAT1-09, CATB1-05]
+forward_references: []
+concepts:
+  - id: etale.finite-etale-cover
+    name: "有限エタール被覆"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-morphism, algebraic-geometry.module-finite-algebra]
+  - id: etale.finite-etale-field-algebra
+    name: "体上の有限エタール代数の分類"
+    kind: theorem
+    introduction: formal
+    requires: [etale.finite-etale-cover, algebra.separable-extension, etale.etale-base-change]
+  - id: etale.geometric-point
+    name: "幾何点"
+    kind: definition
+    introduction: formal
+    requires: [algebra.algebraic-closure, algebraic-geometry.scheme]
+  - id: etale.fiber-functor
+    name: "ファイバー関手"
+    kind: definition
+    introduction: formal
+    requires: [etale.geometric-point, etale.finite-etale-cover, algebraic-geometry.scheme-fiber, etale.finite-etale-field-algebra]
+  - id: etale.absolute-galois-group
+    name: "絶対 Galois 群"
+    kind: definition
+    introduction: formal
+    requires: [algebra.galois-group, algebra.separable-extension]
+  - id: etale.field-galois-set-equivalence
+    name: "体上の有限エタール被覆と Galois 集合の対応"
+    kind: theorem
+    introduction: formal
+    requires: [etale.absolute-galois-group, etale.finite-etale-field-algebra, algebra.fundamental-theorem-finite-galois]
+  - id: etale.etale-fundamental-group
+    name: "エタール基本群"
+    kind: definition
+    introduction: formal
+    requires: [etale.fiber-functor]
+  - id: etale.galois-category-classification
+    name: "有限エタール被覆のエタール基本群による分類"
+    kind: theorem
+    introduction: formal
+    requires: [etale.etale-fundamental-group]
+  - id: etale.geometric-fundamental-group
+    name: "幾何的基本群"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-fundamental-group, algebraic-geometry.base-change]
+  - id: etale.arithmetic-fundamental-exact-sequence
+    name: "エタール基本群の幾何・算術完全列"
+    kind: theorem
+    introduction: formal
+    requires: [etale.geometric-fundamental-group, etale.absolute-galois-group, etale.galois-category-classification]
