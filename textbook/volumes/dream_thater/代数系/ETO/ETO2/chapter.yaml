@@ -1,0 +1,31 @@
+id: "ETO2"
+title: "有限エタール被覆・幾何的基本群とGalois作用"
+volume: "foundations"
+status: supplementary
+prerequisites: [ETO1, FLD4]
+official_scope: []
+learning_objectives:
+  - 有限エタール被覆を定義し開埋込みとの違いを説明できる
+  - 体上の有限エタール代数を有限分離拡大の直積に分類できる
+  - 幾何点とファイバー関手を定義し自然な置換を具体例で確認できる
+  - 絶対Galois群の有限連続作用と体上の被覆の圏同値を証明できる
+  - 有限体のFrobenius軌道から有理点数と被覆を復元できる
+  - 幾何・算術基本群の完全列の仮定と非幾何連結反例を説明できる
+definitions:
+  - { id: ETO2-DEF-01, name: "有限エタール被覆" }
+  - { id: ETO2-DEF-02, name: "幾何点" }
+  - { id: ETO2-DEF-03, name: "ファイバー関手" }
+  - { id: ETO2-DEF-04, name: "絶対 Galois 群" }
+  - { id: ETO2-DEF-05, name: "エタール基本群" }
+  - { id: ETO2-DEF-06, name: "幾何的基本群" }
+theorems:
+  - { id: ETO2-THM-01, name: "体上の有限エタール代数の分類" }
+  - { id: ETO2-THM-02, name: "体上の有限エタール被覆と Galois 集合の対応" }
+  - { id: ETO2-THM-03, name: "有限エタール被覆の基本群による分類" }
+  - { id: ETO2-THM-04, name: "基本群の幾何・算術完全列" }
+canonical_examples: [実数体の共役作用, 有限体のFrobenius軌道, 非幾何連結な有限体拡大]
+problem_patterns: [ETO2-A1, ETO2-A2, ETO2-A3, ETO2-A4, ETO2-B1, ETO2-B2, ETO2-B3, ETO2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
