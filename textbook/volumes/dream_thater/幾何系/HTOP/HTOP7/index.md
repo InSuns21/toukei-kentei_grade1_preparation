@@ -163,6 +163,8 @@ $$
 
 従って $B\subset C_f$ はCW部分複体です。$CA$、$\Sigma A$ もこの構成でそれぞれ恒等写像、底面を一点に貼る場合としてCW構造を持ちます。
 
+基点固定の [ホモトピー同値](../../ATOP/ATOP2/index.md#def-atop2-homotopy-equivalence) とは、基点を保つ逆向きの写像が存在し、両合成がそれぞれの恒等写像に基点固定でホモトピックになることです。次の補題では収縮を延長してこの逆向きの写像を作ります。
+
 <a id="lem-htop7-collapse"></a>
 
 <!-- formal-statement-start -->
@@ -412,7 +414,7 @@ $$
 
 ## 6. 写像度から整数の剰余群を作る
 
-球面 $S^n$ の基点付き自己写像 $f_m$ で [球面の写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が $m\in\mathbb Z$ のものを考えます。$n\ge2$ とします。
+球面 $S^n$ の基点付き自己写像 $f_m$ で [球面の写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が $m\in\mathbb Z$ のものを考えます。$n\ge2$ とします。[高次の連結性](../HTOP6/index.md#def-htop6-connectivity) の意味で $(n-1)$ 連結とは、道連結で、次数 $1$ から $n-1$ までのホモトピー群が自明であることです。以下の $\widetilde H_k(-;\mathbb Z)$ は [被約特異ホモロジー群](../../ATOP/ATOP17/index.md#def-atop17-reduced-homology) を表し、正次数では通常のホモロジー、道連結空間の0次では零です。
 
 存在は [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) から確認できます。[相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) を一点と一枚の $n$ 胞体からなる $S^n$ に適用すれば、$S^n$ は $(n-1)$ 連結です。
 
@@ -462,7 +464,7 @@ $$
 
 [写像度の基本性質](../../ATOP/ATOP23/index.md#thm-atop23-degree-properties) から合成の次数は $m$ です。
 
-この有限CW複体の $n$ 次胞体は一枚だけであり、その基底を $e$、新しい $(n+1)$ 次胞体の基底を $E$ とします。従って [胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) にこの付着写像を代入すると $d_{n+1}(E)=me$ です。$n\ge2$ なので $n-1$ 次の胞体はなく $d_n=0$ です。基点の0次成分を除くと、非零の胞体鎖群は
+この有限CW複体の $n$ 次胞体は一枚だけであり、その基底を $e$、新しい $(n+1)$ 次胞体の基底を $E$ とします。従って [胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) にこの付着写像を代入すると $d_{n+1}(E)=me$ です。$n\ge2$ なので $n-1$ 次の胞体はなく $d_n=0$ です。ここで $d_k$ は [胞体境界](../../ATOP/ATOP22/index.md#def-atop22-cellular-chain) の次数 $k$ から $k-1$ への準同型です。基点の0次成分を除くと、非零の胞体鎖群は
 
 $$
 0\longrightarrow \mathbb ZE
@@ -486,7 +488,7 @@ $$
 さらに $C_{f_m}$ は基点から $n,n+1$ 次の胞体のみを付けたCW複体です。[相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) または [胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) により、$1\le k<n$ の球面写像は基点へ変形できます。従って $(n-1)$ 連結です。[絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) の次数 $n$ の同型に今得たホモロジー群を入れると $\pi_n\cong\mathbb Z/m\mathbb Z$ です。
 <!-- proof-end -->
 
-この構成では、$m\ne0$ なら整数の $m$ 倍写像の核が零になるため、被約ホモロジーが次数 $n$ だけに集中します。このような空間を一般の可換群について考えます。被約ホモロジーは [被約特異ホモロジー群](../../ATOP/ATOP17/index.md#def-atop17-reduced-homology) の意味であり、単連結性は道連結かつ基本群が自明であることです。
+この構成では、$m\ne0$ なら整数の $m$ 倍写像の核が零になるため、被約ホモロジーは次数 $n$ 以外では全て零になります。このような空間を一般の可換群について考えます。被約ホモロジーは [被約特異ホモロジー群](../../ATOP/ATOP17/index.md#def-atop17-reduced-homology) の意味であり、単連結性は道連結かつ基本群が自明であることです。
 
 <a id="def-htop7-moore-space"></a>
 
