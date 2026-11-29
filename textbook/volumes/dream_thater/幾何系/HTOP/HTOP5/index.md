@@ -564,7 +564,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$q$ はCW近似定理により成分の全単射と全次数の群同型を誘導します。[ホモトピー同値から弱ホモトピー同値](#prop-htop5-homotopy-implies-weak) により $h$ も同じ性質を持ちます。従って $hq$ は成分で全単射の合成を、各 $x\in K$ と $n\ge1$ について
+$q$ は[CW近似定理](../HTOP4/index.md#thm-htop4-cw-approximation)により成分の全単射と全次数の群同型を誘導します。[ホモトピー同値から弱ホモトピー同値](#prop-htop5-homotopy-implies-weak) により $h$ も同じ性質を持ちます。従って $hq$ は成分で全単射の合成を、各 $x\in K$ と $n\ge1$ について
 
 $$
 \pi_n(K,x)\xrightarrow{q_*}\pi_n(Z,q(x))
