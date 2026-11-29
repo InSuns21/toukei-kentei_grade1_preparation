@@ -8,15 +8,33 @@
 
 例えば平面の円板の面積は $\pi R^2$、半径1の球面上の測地円板の面積は $2\pi(1-\cos R)$（$0<R<\pi$）です。球面では遠くへ進むと経線が再び集まり、最後には反対側の極へ到達します。極座標の積分をそのまま無限に続けることはできません。平坦な円柱でも、曲率は0なのに円周を半周した点で最短経路が合流します。
 
-以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では係数 $\sqrt{\det(g_{ij})}$ （正の値）を Lebesgue 測度に掛けて体積を測ります。向き付け不可能な多様体でも絶対値を用いるこの密度は座標間で整合します。$d=n-1$ と略記します。
+以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。
 
-$S_p=\{u\in T_pM:g_p(u,u)=1\}$ は接空間の単位球面です。接空間の内積が誘導する球面の面積要素を $d\sigma(u)$、その全面積を $\omega_d$ とします。ここで $\omega_d$ は球面の面積であり、単位球の体積ではありません。
+$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では係数 $\sqrt{\det(g_{ij})}$ （正の値）を Lebesgue 測度に掛けて体積を測ります。
+
+座標を $x$ から $y$ に替え、それぞれの計量行列を $G_x,G_y$、座標変換の微分行列を $A=(\partial x^i/\partial y^j)$ とします。計量の双線形性により $G_y=A^{\mathsf T}G_xA$ です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) により
+
+$$
+\sqrt{\det G_y}=|\det A|\sqrt{\det G_x}.
+$$
+
+通常の積分の変数変換で現れる Jacobian の絶対値と一致するので、向き付け不可能な多様体でも、局所座標での Riemann 体積の積分は座標間で整合します。$d=n-1$ と略記します。
+
+$S_p=\{u\in T_pM:g_p(u,u)=1\}$ は接空間の単位球面です。接空間の内積が誘導する球面の面積要素を $d\sigma(u)$、その面積測度を $\sigma$、全面積を $\omega_d=\sigma(S_p)$ とします。ここで $\omega_d$ は球面の面積であり、単位球の体積ではありません。
 
 ## 2. 極座標の体積密度
 
-放射測地線 $\gamma_u(t)=\exp_p(tu)$ を考えます。[切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とし、まず $0<t<c_p(u)$ に限定します。この区間では共役点がなく、指数写像が退化しないことを [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) で確認しました。
+放射測地線 $\gamma_u(t)=\exp_p(tu)$ を考えます。[切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とします。これは放射測地線が最短であり続ける時刻の上限で、無限大も許します。有限の切断時刻で到達する点全体が [切断点集合](../../GEO/GEO15/index.md#def-geo15-cut-point-locus) です。まず $0<t<c_p(u)$ に限定します。この区間では共役点がなく、指数写像が退化しないことを [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) で確認しました。
 
-角度を微小に変化させたときのずれは、前講の [放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) $J_u(t)$ で表せます。角度方向の小さな平行六面体の体積を何倍にするかは、その行列式で測れます。
+角度を微小に変化させたときのずれは、前講の [放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) $J_u(t)$ で表せます。
+
+初期法空間 $u^\perp$ の正規直交基底 $w_1,\ldots,w_d$ を放射測地線に沿って平行移動した基底を $E_1(t),\ldots,E_d(t)$ とします。これらは速度に直交する法空間の正規直交基底です。角度の初期変化 $w=\sum_i v_iw_i$ の成分を $v=(v_1,\ldots,v_d)^{\mathsf T}$ とします。対応する Jacobi 場の成分は $J_u(t)v$ なので、実際の接ベクトルは
+
+$$
+Y_w(t)=\sum_{j=1}^d(J_u(t)v)_jE_j(t).
+$$
+
+つまり $J_u(t)$ の第 $i$ 列は初期変化 $w_i$ に対応する場の成分です。角度方向の小さな平行六面体の体積倍率は、この正規直交基底での行列式の絶対値で測れます。以下、プライムは $u$ を固定した時刻 $t$ に関する微分、$\dot\gamma_u=d\gamma_u/dt$ は測地線の速度を表します。
 
 <a id="def-rcg4-polar-density"></a>
 
@@ -32,12 +50,41 @@ $$
 > である。
 <!-- formal-statement-end -->
 
-初期条件から $J_u(t)/t\to I_d$ なので $D_p(t,u)/t^d\to1$ です。切断時刻の手前では $J_u$ は可逆であり、連続性から $D_p>0$ です。初期法基底を直交行列 $O$ で取り替えると、平行基底も同じ $O$ で変わり、新しい行列は $O^{\mathsf T}J_u O$ になります。その行列式は $\det(O)^2\det J_u=\det J_u$ なので定義は基底に依存しません。
+初期条件 $J_u(0)=0$、$J_u'(0)=I_d$（$d$ 次単位行列）から $J_u(t)/t\to I_d$ です。行列式の連続性と各列から $t$ をくくり出す性質により
+
+$$
+\frac{D_p(t,u)}{t^d}=\det(J_u(t)/t)\longrightarrow1
+\qquad(t\downarrow0).
+$$
+
+切断時刻の手前では $J_u$ は可逆であり、[行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) よりその行列式は0になりません。始点近くで正なので連続性から全区間で $D_p>0$ です。
+
+初期法基底を直交行列 $O$ で取り替えると、平行基底も同じ $O$ で変わります。新しい基底での初期成分 $v_{\rm new}$ は旧基底では $Ov_{\rm new}$ であり、場の旧成分は $J_u Ov_{\rm new}$ です。これを新基底の成分へ戻すと $O^{\mathsf T}J_u Ov_{\rm new}$ になります。
+
+[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と $O^{\mathsf T}O=I_d$ から
+
+$$
+\det(O^{\mathsf T}J_u O)=\det(O)^2\det J_u=\det J_u.
+$$
+
+従って定義は基底に依存しません。
 
 <!-- definition-example-start: def-rcg4-polar-density -->
 **定義の確認**
 
-三次元 Euclid 空間で点 $p=0$、任意の単位初速度 $u$ を取ります。直線 $tu$ はすべての $t>0$ で最短なので切断時刻は無限大です。曲率行列は0で、Jacobi 初期値問題は $J''=0$、$J(0)=0$、$J'(0)=I_2$ です。よって $J=tI_2$ となり、$D_p(t,u)=t^2$。角度方向の二つの長さがともに $t$ 倍になるので、その面積倍率が $t^2$ になることに対応します。
+三次元 Euclid 空間で点 $p=0$、任意の単位初速度 $u$ を取ります。直線 $tu$ はすべての $t>0$ で最短なので切断時刻は無限大です。初期法空間の正規直交基底を $w_1,w_2$ とすれば、Euclid 空間では同じベクトルが時刻 $t$ の平行基底です。曲率行列は0で、[放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) の初期値問題は
+
+$$
+J''=0,\qquad J(0)=0,\qquad J'(0)=I_2.
+$$
+
+各成分を積分して $J'=I_2$、さらに $J=tI_2$ を得ます。初期変化 $w_i$ に対応する場は $tw_i$ で、二辺は長さ $t$、互いに直交します。従って行列の対角成分はともに $t$ であり、
+
+$$
+D_p(t,u)=\det(tI_2)=t^2>0
+$$
+
+となります。定義域は全ての $t>0$ で、この面積倍率は基底の選び方によらないことも分かります。
 <!-- definition-example-end -->
 
 放射体積密度を実際の体積要素へ結び付けます。
@@ -67,13 +114,21 @@ $$
 
 $U=\{(t,u):0<t<c_p(u)\}$ と置きます。[距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) とその証明から、$F|_U$ は基点と切断点集合を除いた開集合への全単射であり、各点の近傍で滑らかな逆を持ちます。実際、最短初速度が一意で指数写像の微分が可逆な点では、近傍の最短初速度も局所逆写像から得られます。この近傍の初速度はすべて切断時刻より前なので、$U$ 自身も開集合です。局所逆をつなげれば $F|_U$ は微分同相です。
 
-**体積要素。** $u$ で球面に接する正規直交基底を $w_1,\ldots,w_d$ とします。球面接空間は $u^\perp$ です。$\partial_t F=\dot\gamma_u(t)$ であり、[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) により、角度方向の微分は
+**体積要素。** $u$ で球面に接する正規直交基底を $w_1,\ldots,w_d$ とします。球面接空間は $u^\perp$ です。$u$ を固定して $t$ で微分すると $\partial_t F(t,u)=\dot\gamma_u(t)$ です。一方、$t$ を固定した角度方向の微分は、[指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) により
 
 $$
 dF_{(t,u)}(0,w_i)=(d\exp_p)_{tu}(tw_i).
 $$
 
-これは法空間の平行正規直交基底では $J_u(t)e_i$ と表示されます。$e_i$ は $\mathbb R^d$ の標準基底です。[指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma) により角度方向は半径方向と直交し、半径方向は長さ1です。従って引き戻した計量の行列は
+これは法空間の平行正規直交基底では $J_u(t)e_i$ と表示されます。$e_i$ は $\mathbb R^d$ の標準基底です。[指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma) により角度方向は半径方向と直交し、半径方向は長さ1です。角度方向の第 $i$ 列と第 $j$ 列の内積は、法空間の正規直交基底で計算すると
+
+$$
+g(dF(0,w_i),dF(0,w_j))
+=\sum_{\ell=1}^d (J_u)_{\ell i}(J_u)_{\ell j}
+=(J_u^{\mathsf T}J_u)_{ij}.
+$$
+
+従って引き戻した計量の行列は
 
 $$
 \begin{pmatrix}
@@ -147,7 +202,7 @@ $$
 
 となります。正曲率の模型では反対側の極で積分を止めます。$k=0$ なら $v_0(R)=\omega_d R^n/n$ です。
 
-曲率下界は放射方向の Ricci 曲率だけでなく、全点の全接ベクトルに対して仮定します。すなわち $\operatorname{Ric}_g(X,X)\ge dk\,g(X,X)$ です。
+[Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) は曲率作用素の跡から得られる二変数の共変テンソルです。曲率下界は放射方向の Ricci 曲率だけでなく、全点の全接ベクトルに対して仮定します。すなわち $\operatorname{Ric}_g(X,X)\ge dk\,g(X,X)$ です。
 
 <a id="thm-rcg4-bishop-gromov"></a>
 
@@ -173,7 +228,16 @@ $$
 <!-- proof-start -->
 ### 証明
 
-**方向ごとの密度比較。** $0<t<\min(c_p(u),L_k)$ では $D_p>0$ です。[RCG3 の行列式の対数微分の計算](../RCG3/index.md#ex-rcg3-c01) により $(\log D_p)'=\operatorname{tr}S=\Delta_g r$ です。ここで $S=J_u'J_u^{-1}$、$r=d_g(p,\cdot)$ です。
+**方向ごとの密度比較。** $0<t<\min(c_p(u),L_k)$ では $D_p>0$ です。$S=J_u'J_u^{-1}$ は [放射 Jacobi テンソルの対数微分](../RCG3/index.md#def-rcg3-radial-shape-operator)、$r=d_g(p,\cdot)$ は点を変数とする距離関数です。
+
+[RCG3 の行列式の対数微分の計算](../RCG3/index.md#ex-rcg3-c01) と距離 Hessian の跡表示により
+
+$$
+\partial_t\log D_p(t,u)=\operatorname{tr}S(t)
+=(\Delta_g r)(\gamma_u(t)).
+$$
+
+左辺は方向 $u$ を固定した時刻微分であり、右辺は点を変数とする Laplace–Beltrami 作用素を放射測地線上で評価した値です。以下、これらをそれぞれ $(\log D_p)'$、$\Delta_g r$ と略記します。
 
 [Laplace 比較定理](../RCG3/index.md#thm-rcg3-laplacian-comparison) を各時刻 $t$ に適用します。速度は単位長なので仮定から $\operatorname{Ric}(\dot\gamma_u,\dot\gamma_u)\ge dk$ です。よって
 
@@ -219,7 +283,7 @@ $$
 
 $I(r)I(R)>0$ で割れば体積比の非増加性を得ます。この議論では $h$ の微分可能性は要求していません。上界1は $h\le1$ を積分すれば得られます。
 
-任意の正半径の球は基点の小さい座標近傍を含むため体積は正です。
+任意の正半径の球は基点の小さい座標近傍を含み、正の体積密度を積分するため体積は正です。
 
 また各方向で $Q(t,u)\to1$、$0\le Q\le1$ です。球面の面積は有限で $Q$ を定数1で支配できるので、[Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01) により $h(t)\to1$ です。
 
@@ -243,13 +307,19 @@ $$
 
 次に $0<t<R$ ではすべての方向で $Q$ は滑らかです。もしある点で $Q<1$ なら連続性から近傍で $1-Q$ が正の定数以上となり、再び欠損積分が正となります。従って全点で $Q=1$ です。
 
-対数微分を取ると $\Delta_g r=ds_k'/s_k$。前講の [Laplace 比較定理の等号の場合](../RCG3/index.md#thm-rcg3-laplacian-comparison) により各方向の対数微分は $S=(s_k'/s_k)I_d$ です。従って
+各方向で $D_p=s_k^d$ の対数微分を取ると $\Delta_g r=ds_k'/s_k$ です。任意の $0<t<R$ を終点として、前講の [Laplace 比較定理の等号の場合](../RCG3/index.md#thm-rcg3-laplacian-comparison) を適用すると
+
+$$
+S(t)=\frac{s_k'(t)}{s_k(t)}I_d.
+$$
+
+$S=J_u'J_u^{-1}$ の右から $J_u$ を掛ければ $J_u'=(s_k'/s_k)J_u$ です。$s_k>0$ なので商を微分でき、
 
 $$
 (J_u/s_k)'=J_u'/s_k-J_u s_k'/s_k^2=0.
 $$
 
-始点で $J_u/s_k\to I_d$ なので $J_u=s_k I_d$ が得られます。第2節の体積倍率を求めた計量行列に代入すると、極座標の計量全体は
+始点で $J_u/s_k\to I_d$ なので $J_u=s_k I_d$ が得られます。[測地極座標の体積積分公式の証明](#prop-rcg4-polar-volume) で求めた計量行列に代入すると、極座標の計量全体は
 
 $$
 dt^2+s_k(t)^2g_{S_p}.
@@ -353,18 +423,35 @@ $$
 
 従って $\operatorname{Ric}_{\widetilde g}\ge dk g=(dk/\lambda^2)\widetilde g$ です。
 
-模型の比較関数について $\widetilde s(t)=\lambda s_k(t/\lambda)$ と置きます。微分して $\widetilde s'(t)=s_k'(t/\lambda)$、さらに $\widetilde s''(t)=s_k''(t/\lambda)/\lambda$ です。元の方程式 $s_k''=-ks_k$ を代入すると $\widetilde s''=-(k/\lambda^2)\widetilde s$。初期条件は0と1なので一意性から $\widetilde s=s_{k/\lambda^2}$ です。
-
-$t=\lambda z$ で模型球体積の積分を変数変換します。正曲率の場合の上端も $L_{k/\lambda^2}=\lambda L_k$ になるため、
+模型の [比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) について $\widetilde s(t)=\lambda s_k(t/\lambda)$ と置きます。$\lambda$ は定数で、連鎖律により
 
 $$
-v_{k/\lambda^2}(R)=\lambda^n v_k(R/\lambda).
+\widetilde s'(t)=\lambda s_k'(t/\lambda)\frac1\lambda=s_k'(t/\lambda),
+\qquad
+\widetilde s''(t)=\frac1\lambda s_k''(t/\lambda).
+$$
+
+元の方程式 $s_k''=-ks_k$ を代入すると
+
+$$
+\widetilde s''(t)=-\frac{k}{\lambda}s_k(t/\lambda)
+=-\frac{k}{\lambda^2}\widetilde s(t).
+$$
+
+初期条件も $\widetilde s(0)=0$、$\widetilde s'(0)=1$ なので一意性から $\widetilde s=s_{k/\lambda^2}$ です。
+
+$t=\lambda z$ で模型球体積の積分を変数変換します。$\lambda>0$ なので単調な変数変換であり、$dt=\lambda\,dz$ です。正曲率の場合の上端も $L_{k/\lambda^2}=\lambda L_k$ になるため、
+
+$$
+v_{k/\lambda^2}(R)
+=\omega_d\lambda^{d+1}\int_0^{\min(R/\lambda,L_k)}s_k(z)^d\,dz
+=\lambda^n v_k(R/\lambda).
 $$
 
 球体積の変換式をこの式で割ると最後の等式が得られます。
 <!-- proof-end -->
 
-例えば半径1の球を長さの倍率2で拡大すれば、半径は2、断面曲率は $1/4$ になります。二次元なら同じ対応領域の面積は4倍です。半径 $r$ の球を単位球に正規化するときは $\lambda=1/r$ を選びます。新しい計量は $r^{-2}g$ で、単位球の体積は $r^{-n}V_p^g(r)$ です。この比が小さくならないことが後のコンパクト性の議論で重要になります。
+例えば半径1の標準球面を長さの倍率2で拡大すれば、半径は2、断面曲率は $1/4$ になります。二次元なら同じ対応領域の面積は4倍です。半径 $r$ の球を単位球に正規化するときは $\lambda=1/r$ を選びます。新しい計量は $r^{-2}g$ で、単位球の体積は $r^{-n}V_p^g(r)$ です。この比が小さくならないことが後のコンパクト性の議論で重要になります。
 
 ## 6. 演習
 
@@ -429,7 +516,7 @@ $\cosh(2R)=1+2R^2+O(R^4)$ を代入すると $v_{-4}(R)=\pi R^2+O(R^4)$。従っ
 
 - Level: A
 
-完備な四次元 Riemann 多様体で $\operatorname{Ric}\ge0$、$V_p(4)\ge16$ とする。$V_p(1)$ の下界を求めよ。
+連結完備な境界なしの四次元 Riemann 多様体で $\operatorname{Ric}\ge0$、$V_p(4)\ge16$ とする。$V_p(1)$ の下界を求めよ。
 
 <!-- solution-start -->
 曲率下界の模型は $k=0$ です。四次元なので $v_0(r)/v_0(R)=(r/R)^4$。[体積下界の小半径への伝播](#cor-rcg4-volume-lower-bound) で $r=1,R=4,v_*=16$ を代入すれば
@@ -464,7 +551,7 @@ $$
 
 - Level: B
 
-連結完備な三次元 Riemann 多様体で $\operatorname{Ric}\ge0$、$V_p(2)\ge4$、$d_g(p,q)\le1$ とする。$V_q(1/2)$ を下から評価せよ。
+連結完備な境界なしの三次元 Riemann 多様体で $\operatorname{Ric}\ge0$、$V_p(2)\ge4$、$d_g(p,q)\le1$ とする。$V_q(1/2)$ を下から評価せよ。
 
 <!-- solution-start -->
 $x\in B_g(p,2)$ なら三角不等式から
@@ -533,7 +620,13 @@ $$
 =\frac12\int_0^{2\pi}(2+\cos\theta)^2\,d\theta.
 $$
 
-二乗を展開すると $4+4\cos\theta+\cos^2\theta$。一周期で $\cos\theta$ の積分は0、$\cos^2\theta=(1+\cos2\theta)/2$ の積分は $\pi$ です。従って答えは $(8\pi+\pi)/2=9\pi/2$。切断時刻を無視した場合の積分は $2\pi\cdot 3^2/2=9\pi$ となり、二倍に過大評価されます。
+二乗を展開すると $4+4\cos\theta+\cos^2\theta$ です。一周期で $\cos\theta$ の積分は0、$\cos^2\theta=(1+\cos2\theta)/2$ の積分は $\pi$ です。従って
+
+$$
+\frac12(4\cdot2\pi+0+\pi)=\frac{9\pi}{2}.
+$$
+
+切断時刻を無視した場合の積分は $2\pi\cdot 3^2/2=9\pi$ となり、二倍に過大評価されます。
 <!-- solution-end -->
 
 <a id="ex-rcg4-c01"></a>
@@ -557,13 +650,13 @@ $$
 
 $h$ は非増加で $t<s$ なので被積分関数は非負です。$w$ は正ですから $h(t)=h(s)$ が積測度に関してほとんど至る所で成立します。
 
-[Fubini の定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) により、ある $s_0\in(r,R)$ を固定しても $h(t)=h(s_0)$ がほとんどすべての $t\in(0,r)$ で成立します。その定数を $b$ とします。
+$h$ は単調で可測なので、等号を満たさない組の集合も可測です。この集合の積測度は0であり、[切断測度公式](../../../解析系/F0/F0-00D2C/index.md#lem-section-measure) により、ほとんど全ての $s$ についてその切断の長さは0です。従ってある $s_0\in(r,R)$ を固定しても $h(t)=h(s_0)$ がほとんどすべての $t\in(0,r)$ で成立します。その定数を $b$ とします。
 
-逆順の積分では、ほとんどすべての $s\in(r,R)$ についてほとんどすべての $t\in(0,r)$ に対して $h(s)=h(t)$ので、$h(s)=b$ です。よって $(0,R)$ のほとんど至る所で一定です。
+切断測度公式を反対の変数についても適用できます。上で求めた定数との一致は、ほとんどすべての $s\in(r,R)$ について、$h(s)=h(t)$ を満たす $t$ の集合と $h(t)=b$ を満たす $t$ の集合がともに $(0,r)$ の全測度を持つことから従います。両者の共通部分は空でないため $h(s)=b$ です。よって $(0,R)$ のほとんど至る所で一定です。
 
 (2) 第3節の初期極限 $h(t)\to1$ を用います。$h(t)=b$ を満たす時刻を各 $(0,\min(r,1/j))$ から一つずつ取れば、それらは0に近づくので $b=1$ です。体積積分公式の分子と分母が一致し $V_p(R)=v_k(R)$。[Bishop–Gromov 体積比較定理の等号条件](#thm-rcg4-bishop-gromov) により、半径 $R$ の開球は模型球と等長です。
 
-(3) 円柱を弧長座標で平面へ持ち上げます。中心の持ち上げを原点に取り、円周方向の周期は $2\pi a$ です。半径 $R<\pi a$ の円板内の点は円周方向の座標差が絶対値で $2R<2\pi a$ なので、異なる二点が同一視されません。また原点からの距離は、周期方向の他の持ち上げの方が長いので Euclid 距離と一致します。従ってこの円板から円柱の距離球への写像は全単射で、局所計量 $dx^2+dy^2$ を保つため等長です。体積比は1です。
+(3) 円柱を弧長座標で平面へ持ち上げます。中心の持ち上げを原点に取り、円周方向の周期は $2\pi a$ です。半径 $R<\pi a$ の円板内の点は円周方向の座標差が絶対値で $2R<2\pi a$ なので、異なる二点が同一視されません。また原点からの距離は、周期方向の他の持ち上げの方が長いので Euclid 距離と一致します。従ってこの円板から円柱の距離球への写像は全単射で、局所計量 $dx^2+dy^2$ を保つため、誘導 Riemann 計量に関して等長です。体積比は1です。
 
 一方、円柱全体の半径 $T$ の球の体積は高さ差 $T$ 未満の帯の面積 $4\pi a T$ 以下です。Euclid 平面の球の面積は $\pi T^2$ であり、$T>4a$ では後者の方が大きくなります。等長写像なら距離球とその面積を保存するため、全体は等長になりません。
 <!-- solution-end -->
