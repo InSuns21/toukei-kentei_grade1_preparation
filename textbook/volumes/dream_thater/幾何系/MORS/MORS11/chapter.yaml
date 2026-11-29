@@ -1,0 +1,23 @@
+id: MORS11
+title: "ハンドルの生成・相殺定理と幾何的交叉条件"
+volume: foundations
+status: supplementary
+prerequisites: [MORS10]
+official_scope: []
+learning_objectives:
+  - 隣接する指数の付着球とベルト球の次元と一点横断条件を判定できる
+  - 一点横断交叉の付着領域をグラフの平坦化と半径方向の押し出しで標準化できる
+  - 二つのハンドルの積模型と古い境界への接合面を同定し相殺の仕組みを説明できる
+  - 臨界点対の生成模型の臨界点・指数・臨界値・下降軌道を計算できる
+  - 代数的交叉数と幾何的交点の個数を区別し相殺の仮定を確認できる
+definitions:
+  - { id: MORS11-DEF-01, name: 幾何的相殺対 }
+theorems:
+  - { id: MORS11-THM-01, name: ハンドル相殺定理 }
+  - { id: MORS11-PROP-01, name: 臨界点対の生成の局所模型 }
+canonical_examples: [三次元の橋と円, 二つのハンドルの積模型, 三次の生成模型, トーラスの三交点]
+problem_patterns: [MORS11-A01, MORS11-A02, MORS11-A03, MORS11-A04, MORS11-B01, MORS11-B02, MORS11-B03, MORS11-B04, MORS11-B05, MORS11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
