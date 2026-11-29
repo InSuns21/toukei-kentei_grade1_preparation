@@ -18,7 +18,7 @@ definitions:
 theorems:
   - { id: M3T1-THM-01, name: "3次元の頂点リンクによる十分条件" }
   - { id: M3T1-PROP-02, name: "標準単体の境界の球面表示" }
-  - { id: M3T1-THM-03, name: "Moise の定理と3次元の滑らか化" }
+  - { id: M3T1-THM-03, name: "Moise の定理" }
 canonical_examples: [四面体境界, 4単体境界, 中実トーラス, 一頂点で接する二四面体]
 problem_patterns: [M3T1-A1, M3T1-A2, M3T1-A3, M3T1-A4, M3T1-B1, M3T1-B2, M3T1-B3, M3T1-B4, M3T1-C1]
 past_exam_alignment: []

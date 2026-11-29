@@ -4,6 +4,20 @@ import os from 'node:os';
 import path from 'node:path';
 import YAML from 'yaml';
 
+// A series name can contain an internal digit (M3T, M4T, ...).
+// Preserve the existing leading-letter convention for legacy mixed manifests,
+// e.g. CAT1-01 -> CAT and U3-01 -> U. Only accept a digit-containing
+// series prefix when it is the declared manifest ID followed by a lecture number.
+function courseFor(id, seriesId) {
+  if (id.startsWith('F0-')) return 'F0';
+  if (typeof seriesId === 'string' &&
+      /^[A-Z]+[0-9]+[A-Z][A-Z0-9]*$/.test(seriesId) &&
+      id.startsWith(seriesId) && /^[0-9]+$/.test(id.slice(seriesId.length))) {
+    return seriesId;
+  }
+  return /^[A-Z]+/.exec(id)?.[0] ?? '';
+}
+
 // The shared router contains configuration only; each series manifest owns progress.
 function validate(root) {
   const errors = [];
@@ -97,7 +111,7 @@ function validate(root) {
       const categorizedParts = typeof chapter.path === 'string' ? chapter.path.split('/') : [];
       const categorizedPath = categorizedParts.length === 6 &&
         categorizedParts.slice(0, 3).join('/') === categorizedRoot &&
-        categorizedParts[3].trim() !== '' && categorizedParts[4] === (id.startsWith('F0-') ? 'F0' : (/^[A-Z]+/.exec(id)?.[0] ?? '')) && categorizedParts[5] === id;
+        categorizedParts[3].trim() !== '' && categorizedParts[4] === courseFor(id, series.id) && categorizedParts[5] === id;
       if ((chapterRoot === categorizedRoot && !categorizedPath) ||
           (chapterRoot !== categorizedRoot && chapter.path !== legacyPath && !categorizedPath)) {
         fail(label + id + ': chapter path does not match legacy or category/course/ID layout');
@@ -118,6 +132,14 @@ function validate(root) {
 }
 
 function selfTest() {
+  assert.equal(courseFor('M3T1', 'M3T'), 'M3T');
+  assert.equal(courseFor('M3T12', 'M3T'), 'M3T');
+  assert.equal(courseFor('M4T1', 'M4T'), 'M4T');
+  assert.equal(courseFor('CAT1-01', 'CAT'), 'CAT');
+  assert.equal(courseFor('U3-01', 'U3'), 'U');
+  assert.equal(courseFor('GEO3A', 'GEO'), 'GEO');
+  assert.equal(courseFor('F0-00A', 'F0'), 'F0');
+  assert.equal(courseFor('M3T1', 'M4T'), 'M');
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dt-series-router-'));
   const write = (file, content) => {
     const full = path.join(root, file);
@@ -172,6 +194,21 @@ function selfTest() {
     write('textbook/dream-theater-series/A.yaml', manifest('A', ['planned', 'completed'], 'textbook/plans_progress/A.md'));
     assert(validate(root).errors.some(e => e.includes('completed chapter follows a planned chapter')));
     write('textbook/dream-theater-series/A.yaml', manifest('A', ['completed', 'completed'], 'textbook/plan_done/A.md'));
+    // Internal-digit series must be accepted at the exact series path.
+    const nestedM = YAML.parse(manifest('M3T', ['completed', 'planned'], 'textbook/plans_progress/M3T.md'));
+    nestedM.chapter_root = 'textbook/volumes/dream_thater';
+    for (const ch of nestedM.chapters) {
+      ch.path = 'textbook/volumes/dream_thater/幾何系/M3T/' + ch.id;
+    }
+    fs.mkdirSync(path.join(root, nestedM.chapters[0].path), { recursive: true });
+    write('textbook/plans_progress/M3T.md', 'M3T2');
+    write('textbook/dream-theater-series/M3T.yaml', YAML.stringify(nestedM));
+    assert.deepEqual(validate(root).errors, []);
+    nestedM.chapters[1].path = 'textbook/volumes/dream_thater/幾何系/M/M3T2';
+    write('textbook/dream-theater-series/M3T.yaml', YAML.stringify(nestedM));
+    assert(validate(root).errors.some(e => e.includes('M3T2: chapter path does not match')));
+    nestedM.chapters[1].path = 'textbook/volumes/dream_thater/幾何系/M3T/M3T2';
+    write('textbook/dream-theater-series/M3T.yaml', YAML.stringify(nestedM));
     const currentWork = fs.readFileSync(path.join(root, 'textbook/dream-theater-work.yaml'), 'utf8');
     write('textbook/dream-theater-work.yaml', currentWork + 'active_series: A\n');
     assert(validate(root).errors.some(e => e.includes('legacy singleton field')));

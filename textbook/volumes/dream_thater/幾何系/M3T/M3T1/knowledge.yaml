@@ -30,7 +30,7 @@ concepts:
     introduction: formal
     requires: [atop.simplex-link, m3t.pl-homeomorphism]
   - id: m3t.moise
-    name: "Moise の定理と3次元の滑らか化"
+    name: "Moise の定理"
     kind: theorem
     introduction: formal
     requires: [m3t.closed-three-manifold, m3t.combinatorial-three, geometry.diffeomorphism]
