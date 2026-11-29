@@ -388,7 +388,7 @@ M_\varepsilon=(\mathbb R/\varepsilon\mathbb Z)\times(\mathbb R/\mathbb Z),
 \qquad 0<\varepsilon<1
 $$
 
-では断面曲率は0、全体積は $\varepsilon$ です。指数写像は円柱と同じ局所測地線方程式から格子で割る写像になります。
+では断面曲率は0、全体積は $\varepsilon$ です。指数写像は円柱と同じ局所[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)から格子で割る写像になります。
 
 非零格子ベクトル $(\varepsilon m,k)$（$m,k$ は整数）の長さの二乗は
 
