@@ -110,7 +110,7 @@ chapters:
     title: "短いFourier wordを用いたToeplitz/幾何評価・scratch復元、三角Toeplitzの形式級数共役、Lemma 6.3の条件。"
   - id: FFT27
     path: textbook/volumes/dream_thater/計算系/FFT/FFT27
-    status: planned
+    status: completed
     title: "fiber間でscratchを借りる操作、word同期（Lemma 6.4）のアドレス・メモリ・ゲートの台帳、異なる軸長の積。"
   - id: FFT28
     path: textbook/volumes/dream_thater/計算系/FFT/FFT28
