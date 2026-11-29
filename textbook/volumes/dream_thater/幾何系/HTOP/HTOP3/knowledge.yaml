@@ -1,0 +1,36 @@
+chapter: HTOP3
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP2, ATOP23]
+forward_references: []
+concepts:
+  - id: htop.hopf-map
+    name: Hopf写像
+    kind: definition
+    introduction: formal
+    requires: [htop.fiber]
+  - id: htop.hopf-fibration
+    name: Hopfファイブレーション
+    kind: theorem
+    introduction: formal
+    requires: [htop.hopf-map, htop.local-product-lifting]
+  - id: htop.sphere-based-smoothing
+    name: 球面写像の基点固定滑らか近似
+    kind: lemma
+    introduction: formal
+    requires: [htop.absolute, geometry.smooth-map]
+  - id: htop.sphere-low-homotopy
+    name: 球面の次元未満のホモトピー群
+    kind: theorem
+    introduction: formal
+    requires: [htop.sphere-based-smoothing, geometry.critical-point, htop.group]
+  - id: htop.s3-degree-group
+    name: 三次元球面の自己写像のホモトピー群
+    kind: theorem
+    introduction: formal
+    requires: [htop.sphere-based-smoothing, atop.sphere-map-degree, atop.local-degree-sum, atop.regular-value-degree, htop.group]
+  - id: htop.hopf-low-groups
+    name: Hopf写像による球面の低次群の計算
+    kind: theorem
+    introduction: formal
+    requires: [htop.hopf-fibration, htop.sphere-low-homotopy, htop.s3-degree-group, htop.fibration-long-exact]
