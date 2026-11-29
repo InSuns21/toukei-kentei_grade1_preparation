@@ -195,7 +195,7 @@ $$
 
 断面曲率を1にする倍率と曲率テンソル全体のノルムを1にする倍率は一般に異なります。曲率0の点では上の操作は定義できませんが、別の正の長さ尺度による拡大はできます。
 
-以下で使う滑らかな収束とは [基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) のことで、極限側の増大する開集合から各多様体へ基点を保つ埋込みを作り、引き戻し計量を局所的に全階微分まで収束させるものです。
+以下では [基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) を使います。極限側の増大する開集合から各多様体へ基点を保つ埋込みを作り、引き戻し計量を局所的に全階微分まで収束させることが必要です。
 
 <a id="cor-rcg8-normalized-compactness"></a>
 
