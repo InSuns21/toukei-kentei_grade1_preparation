@@ -1,0 +1,31 @@
+chapter: M3T5
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T4]
+forward_references: []
+concepts:
+  - id: m3t.prime-decomposition
+    name: "素分解"
+    kind: definition
+    introduction: formal
+    requires: [m3t.connected-sum, m3t.prime]
+  - id: m3t.hom-count-product
+    name: "連結和の準同型数の積公式"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.heegaard-existence, m3t.heegaard-presentation, m3t.connected-sum-group, atop.free-product-universal-property]
+  - id: m3t.kneser-finiteness
+    name: "Kneserの有限性"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.separating-sphere, m3t.moise, m3t.hom-count-product]
+  - id: m3t.prime-existence
+    name: "素分解の存在"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.prime-decomposition, m3t.kneser-finiteness, m3t.product-prime]
+  - id: m3t.prime-uniqueness
+    name: "Milnorの素分解の一意性"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.prime-decomposition, m3t.irreducible, m3t.product-prime, m3t.hom-count-product, m3t.alexander-sphere]
