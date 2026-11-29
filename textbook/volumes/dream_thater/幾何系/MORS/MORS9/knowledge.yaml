@@ -1,0 +1,37 @@
+chapter: MORS9
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS8]
+forward_references: []
+concepts:
+  - id: mors.attaching-sphere
+    name: 付着球
+    kind: definition
+    introduction: formal
+    requires: [mors.handle]
+  - id: mors.belt-sphere
+    name: ベルト球
+    aliases: [belt sphere]
+    kind: definition
+    introduction: formal
+    requires: [mors.handle]
+  - id: mors.reverse-index
+    name: Morse 指数の反転
+    kind: theorem
+    introduction: formal
+    requires: [mors.morse-function, mors.critical-hessian, mors.morse-lemma]
+  - id: mors.dual-handle
+    name: 双対ハンドル
+    kind: proposition
+    introduction: formal
+    requires: [mors.handle, mors.attaching-sphere, mors.belt-sphere]
+  - id: mors.boundary-surgery
+    name: 境界の手術
+    kind: definition
+    introduction: formal
+    requires: [mors.handle, mors.attaching-sphere, mors.belt-sphere, mors.framing]
+  - id: mors.handle-boundary-surgery
+    name: ハンドル付着と境界の手術
+    kind: theorem
+    introduction: formal
+    requires: [mors.boundary-surgery, mors.dual-handle, mors.double-corner-rounding]
