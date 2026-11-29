@@ -1,7 +1,7 @@
 version: 1
 id: HTOP
 title: "高次ホモトピー理論"
-plan: textbook/plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: HTOP1, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP1, status: completed, title: "相対ホモトピー群・完全列・基点と作用" }

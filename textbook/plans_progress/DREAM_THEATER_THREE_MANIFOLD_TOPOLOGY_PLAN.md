@@ -25,7 +25,7 @@
 
 3次元多様体の分解・手術の位相とPCPに必要な単連結性保存、掃引族のホモトピー入力を閉じる。Moise・sphere/loop theoremの引用条件を記録。
 
-ATOPの早い章から先行可能。M3T11では[HTOP6](DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)の高次Hurewicz（2連結時のπ₃≅H₃）が必要。ATOP26の次数1とは別。PCP24–30の位相入力。
+ATOPの早い章から先行可能。M3T11では[HTOP6](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)の高次Hurewicz（2連結時のπ₃≅H₃）が必要。ATOP26の次数1とは別。PCP24–30の位相入力。
 
 ## 3. 文献と割付け
 
