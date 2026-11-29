@@ -137,7 +137,7 @@ $$
 $X$ と $Y$ を交換した差は $[X,Y]r-(\nabla_XY-\nabla_YX)r=0$（捩率0）なので対称です。各入力に関する関数倍の余分な微分項は相殺されるので点ごとの双線形形式です。
 
 <!-- definition-example-start: def-rcg2-distance-hessian -->
-**定義の確認：Euclid 空間。** $p=0$、$x\ne0$ で $r=|x|$、$\partial_i r=x_i/r$ です。標準座標の接続係数は0なので
+**定義の確認**：Euclid 空間。 $p=0$、$x\ne0$ で $r=|x|$、$\partial_i r=x_i/r$ です。標準座標の接続係数は0なので
 
 $$
 \partial_j\partial_i r
