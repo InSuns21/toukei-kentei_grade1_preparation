@@ -1,0 +1,77 @@
+chapter: HTOP7
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP6]
+forward_references: []
+concepts:
+  - id: htop.cofibration
+    name: 余ファイブレーション
+    kind: definition
+    introduction: formal
+    requires: [atop.relative-homotopy]
+  - id: htop.cw-cofibration
+    name: CW部分複体の包含は余ファイブレーション
+    kind: theorem
+    introduction: formal
+    requires: [htop.cofibration, htop.cw-homotopy-extension, htop.cw-subcomplex]
+  - id: htop.reduced-cone
+    name: 被約錐
+    kind: definition
+    introduction: formal
+    requires: [atop.homotopy]
+  - id: htop.pointed-mapping-cone
+    name: 基点付き写像錐
+    aliases: [写像錐]
+    kind: definition
+    introduction: formal
+    requires: [htop.reduced-cone]
+  - id: htop.reduced-suspension
+    name: 被約懸垂
+    kind: definition
+    introduction: formal
+    requires: [htop.reduced-cone]
+  - id: htop.contractible-subcomplex-quotient
+    name: 可縮なCW部分複体の商
+    kind: lemma
+    introduction: formal
+    requires: [htop.cw-cofibration, atop.contractibility, atop.homotopy-equivalence]
+  - id: htop.inclusion-cone-quotient
+    name: 包含の写像錐と商の比較
+    kind: theorem
+    introduction: formal
+    requires: [htop.pointed-mapping-cone, htop.contractible-subcomplex-quotient]
+  - id: htop.cone-exactness
+    name: 写像錐による完全性
+    kind: theorem
+    introduction: formal
+    requires: [htop.pointed-mapping-cone, htop.reduced-suspension, htop.cw-cofibration]
+  - id: htop.double-cone
+    name: 二重写像錐の比較
+    kind: proposition
+    introduction: formal
+    requires: [htop.cone-exactness, htop.contractible-subcomplex-quotient]
+  - id: htop.puppe-sequence
+    name: Puppe列
+    kind: theorem
+    introduction: formal
+    requires: [htop.cone-exactness, htop.double-cone, htop.reduced-suspension]
+  - id: htop.suspension-group
+    name: 懸垂からの写像類の群構造
+    kind: theorem
+    introduction: formal
+    requires: [htop.reduced-suspension, htop.group]
+  - id: htop.homotopy-cofibration
+    name: ホモトピー余ファイブレーション
+    kind: definition
+    introduction: formal
+    requires: [htop.pointed-mapping-cone, atop.homotopy-equivalence]
+  - id: htop.degree-cone-homology
+    name: 次数写像の錐のホモロジー
+    kind: theorem
+    introduction: formal
+    requires: [htop.pointed-mapping-cone, atop.cellular-incidence, atop.cellular-homology, atop.sphere-map-degree, atop.local-degree-sum, htop.hurewicz-theorem, htop.relative-cell-vanishing]
+  - id: htop.moore-space
+    name: Moore空間
+    kind: definition
+    introduction: formal
+    requires: [htop.degree-cone-homology, atop.reduced-singular-homology]

@@ -1,0 +1,34 @@
+id: HTOP7
+title: "ホモトピー余ファイブレーション・写像錐・懸垂"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP6]
+official_scope: []
+learning_objectives:
+  - 余ファイブレーションの延長条件を確認しCW部分複体に適用できる
+  - 被約錐と写像錐と被約懸垂を商空間として構成し包含の場合の商と比較できる
+  - 写像錐の完全性を零ホモトピーの貼り合わせと拡張から証明できる
+  - 二重写像錐からPuppe列を構成し反転と群になる懸垂次数を区別できる
+  - 次数写像の錐の胞体境界を計算しMoore空間の条件を検証できる
+definitions:
+  - { id: HTOP7-DEF-01, name: 余ファイブレーション }
+  - { id: HTOP7-DEF-02, name: 被約錐 }
+  - { id: HTOP7-DEF-03, name: 基点付き写像錐 }
+  - { id: HTOP7-DEF-04, name: 被約懸垂 }
+  - { id: HTOP7-DEF-05, name: ホモトピー余ファイブレーション }
+  - { id: HTOP7-DEF-06, name: Moore空間 }
+theorems:
+  - { id: HTOP7-THM-01, name: CW部分複体の包含は余ファイブレーション }
+  - { id: HTOP7-LEM-02, name: 可縮なCW部分複体の商 }
+  - { id: HTOP7-THM-03, name: 包含の写像錐と商の比較 }
+  - { id: HTOP7-THM-04, name: 写像錐による完全性 }
+  - { id: HTOP7-PROP-05, name: 二重写像錐の比較 }
+  - { id: HTOP7-THM-06, name: Puppe列 }
+  - { id: HTOP7-THM-07, name: 懸垂からの写像類の群構造 }
+  - { id: HTOP7-THM-08, name: 次数写像の錐のホモロジー }
+canonical_examples: [区間と端点, 零次球面の被約懸垂, 境界包含の写像錐, 次数写像の錐]
+problem_patterns: [HTOP7-A1, HTOP7-A2, HTOP7-A3, HTOP7-A4, HTOP7-B1, HTOP7-B2, HTOP7-B3, HTOP7-B4, HTOP7-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }
