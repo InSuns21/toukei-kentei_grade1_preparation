@@ -8,9 +8,11 @@
 
 以下、$(M,g)$ は連結、完備、境界なしの $n\ge2$ 次元 Riemann 多様体、$p\in M$、$r(q)=d(p,q)$ とします。
 
-接続と曲率の符号は [RCG1](../RCG1/index.md) と同じです。
+$d$ は [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance)、完備とはこの距離に関する完備性です。$|v|=\sqrt{g(v,v)}$ は接ベクトルの長さです。[Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) $\nabla$ を用い、曲率作用素の符号は [GEO16 の定義](../../GEO/GEO16/index.md#def-geo16-curvature)および RCG1 と同じです。
 
-$u$ は $T_pM$ の単位ベクトル、$\gamma_u(t)=\exp_p(tu)$ は単位速測地線です。
+$u$ は $T_pM$ の単位ベクトル、$\gamma_u(t)=\exp_p(tu)$ は [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map)で表した単位速測地線です。$\dot\gamma_u=d\gamma_u/dt$ は速度です。[最短測地線](../../GEO/GEO15/index.md#def-geo15-minimizing-geodesic)とは長さが端点間の距離に等しい測地線です。
+
+$(d\exp_p)_v$ は $T_v(T_pM)$ を $T_pM$ と同一視した指数写像の微分 $T_pM\to T_{\exp_p(v)}M$ です。$dr_q$ は $r$ が微分可能な点 $q$ での微分、$\nabla r=\operatorname{grad}_g r$ は [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient)で、$g(\nabla r,X)=dr(X)$ を満たします。接続の記号 $\nabla_X$ とは作用対象が異なります。
 
 [Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow)により指数写像は全域定義され、任意の点へ最短測地線が届きます。
 
@@ -51,7 +53,7 @@ $L<T<c_p(u)$ を取ります。
 
 逆に条件2を仮定します。
 
-逆関数定理で $Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。
+滑らかな指数写像の微分が可逆なので、局所座標で [逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function)を適用すると、 $Lu$ の開近傍 $U$ と $q$ の開近傍 $V$ の間に指数写像の滑らかな逆写像 $\psi$ が得られます。
 
 $V$ を縮めると、近傍の点への最短初速度（時刻1の指数写像への入力）はすべて $U$ に入ります。
 
@@ -81,6 +83,8 @@ $U$ は原点を除くように取れるのでこれは滑らかです。
 
 他の方向の切断点として $q$ が表されるなら、そこでの放射測地線も長さ $L$ の最短測地線であるため、一意性から同じ方向となり矛盾します。
 
+同じ逆写像の近傍 $V$ では、最短初速度がすべて $U$ に入り、$\exp_p|_U$ の微分は可逆です。よって $V$ 内の各点は条件2を満たします。$V$ を基点 $p$ を含まないように取れば、示した同値性により $M\setminus(\{p\}\cup\operatorname{Cut}(p))$ は開集合です。
+
 勾配を求めます。[指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)により、$y=\exp_p(v)$ で $v=\psi(y)$、$w\in T_pM$ とすると
 
 $$
@@ -88,7 +92,7 @@ g\bigl(\dot\gamma_{v/|v|}(|v|),(d\exp_p)_v w\bigr)
 =\frac{g_p(v,w)}{|v|}.
 $$
 
-右辺は $|v|$ の方向微分なので $dr_y((d\exp_p)_v w)$ に等しいです。
+Gauss の補題の $(d\exp_p)_v v=|v|\dot\gamma_{v/|v|}(|v|)$ を使い、両辺を $|v|$ で割った式です。右辺はノルムの点 $v$ での方向微分です。局所的に $r\circ\exp_p(v)=|v|$ なので、連鎖律により $dr_y((d\exp_p)_v w)$ に等しいです。
 
 $(d\exp_p)_v$ は可逆で任意の接ベクトルをこの形で書けるため、[Riemannian 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient)から $\nabla r(y)=\dot\gamma_{v/|v|}(|v|)$ です。
 <!-- proof-end -->
@@ -101,13 +105,19 @@ $(d\exp_p)_v$ は可逆で任意の接ベクトルをこの形で書けるため
 
 三角不等式から $r$ は 1-Lipschitz（距離の差の絶対値が点間距離以下）であり、微分可能なら $|\nabla r|\le1$ です。
 
-従って $\nabla r=\dot\eta(L)$ がすべての最短測地線に必要となり、速度の一意性に反します。
+従って $g(\nabla r,\dot\eta(L))=1$、$|\dot\eta(L)|=1$ なので
+
+$$
+|\nabla r-\dot\eta(L)|^2=|\nabla r|^2+1-2\le0.
+$$
+
+よって $\nabla r=\dot\eta(L)$ がすべての最短測地線に必要となります。[測地線の初期値一意性](../../GEO/GEO14/index.md#thm-geo14-geodesic-existence)により終点から逆向きに解けば二本は一致し、矛盾します。
 
 後者で最短測地線が一意の場合にも、$q$ の近傍で $r$ が滑らかとはなりません。
 
 もし滑らかなら近傍の各点 $y$ で最短測地線の終速度が $\nabla r(y)$ に一致します。
 
-そこで $y$ を初期点、$-\nabla r(y)$ を初速度として時間 $r(y)$ だけ逆に進み、終速度の符号を反転して $r(y)$ 倍すると、$T_pM$ に値を取る滑らかな最短初速度写像 $v(y)$ が得られます（測地線の滑らかな初期値依存）。
+そこで $y$ を初期点、$-\nabla r(y)$ を初速度として時間 $r(y)$ だけ逆に進み、終速度の符号を反転して $r(y)$ 倍すると、$T_pM$ に値を取る滑らかな最短初速度写像 $v(y)$ が得られます（[測地線の滑らかな初期値依存](../../GEO/GEO14/index.md#thm-geo14-geodesic-existence)）。
 
 $\exp_p(v(y))=y$ なので微分すると $(d\exp_p)_{v(q)}dv_q=I$、同次元だから指数写像の微分は可逆となり矛盾します。
 
@@ -115,11 +125,13 @@ $\exp_p(v(y))=y$ なので微分すると $(d\exp_p)_{v(q)}dv_q=I$、同次元�
 
 距離の勾配は放射方向を向きます。距離球面に接する方向へ動いたとき、この勾配がどの程度回転するかを測れば距離球面の広がり方が分かります。
 
+[距離の滑らかさの定理](#thm-rcg2-distance-regularity)により、その領域で $\nabla r$ は滑らかなベクトル場です。[Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)で方向 $X$ に共変微分し、$Y$ との内積を取ります。各点の二つの接ベクトルに実数を割り当てる実双線形形式（各入力について線形な形式）が得られます。
+
 <a id="def-rcg2-distance-hessian"></a>
 
 <!-- formal-statement-start -->
 > **定義（距離関数の Hessian）**
-> 連結完備な境界なし Riemann 多様体 $(M,g)$ の点 $p$ からの距離 $r=d(p,\cdot)$ を、開集合 $M\setminus(\{p\}\cup\operatorname{Cut}(p))$ 上で考える。Levi-Civita 接続を $\nabla$ とし、接ベクトル $X,Y$ に対して
+> 連結完備な境界なし Riemann 多様体 $(M,g)$ の点 $p$ からの距離 $r=d(p,\cdot)$ を、開集合 $M\setminus(\{p\}\cup\operatorname{Cut}(p))$ 上で考える。Levi-Civita 接続を $\nabla$ とし、各点 $q$ の接ベクトル $X,Y\in T_qM$ に対して（$\nabla_X\nabla r$ は点 $q$ での共変微分）
 >
 $$
 \operatorname{Hess}r(X,Y)=g(\nabla_X\nabla r,Y)
@@ -134,24 +146,48 @@ $$
 \operatorname{Hess}r(X,Y)=X(Yr)-(\nabla_XY)r.
 $$
 
-$X$ と $Y$ を交換した差は $[X,Y]r-(\nabla_XY-\nabla_YX)r=0$（捩率0）なので対称です。各入力に関する関数倍の余分な微分項は相殺されるので点ごとの双線形形式です。
+右辺では $X,Y$ を局所ベクトル場に延長します。交換した差は
+
+$$
+[X,Y]r-(\nabla_XY-\nabla_YX)r=0
+$$
+
+です。[Levi-Civita 接続の捩率0条件](../../GEO/GEO13/index.md#def-geo13-levi-civita)を使ったので対称です。元の定義の $\nabla_X\nabla r$ は $X$ に関して点ごとに線形であり、計量 $g$ は両入力について線形なので、延長に依存せず実双線形形式となります。
 
 <!-- definition-example-start: def-rcg2-distance-hessian -->
-**定義の確認**：Euclid 空間。 $p=0$、$x\ne0$ で $r=|x|$、$\partial_i r=x_i/r$ です。標準座標の接続係数は0なので
+**定義の確認**：Euclid 空間 $\mathbb R^n$。$p=0$、標準座標 $x=(x_1,\ldots,x_n)\ne0$ とし、$r=(\sum_i x_i^2)^{1/2}$ とします。$e_i$ は標準正規直交基底の第 $i$ ベクトル、$\partial_i=\partial/\partial x_i$ は他の座標を固定して $x_i$ だけを微分する演算子です。添字 $i,j$ は $1,\ldots,n$ を走り、$\delta_{ij}$ は $i=j$ なら1、それ以外は0です。
+
+標準座標では計量成分 $g_{ij}=\delta_{ij}$ が一定なので、[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)より $\nabla_{e_j}e_i=0$ です。したがって Hessian の定義から得た式により
+
+$$
+\operatorname{Hess}r(e_j,e_i)
+=e_j(e_i r)-(\nabla_{e_j}e_i)r
+=\partial_j\partial_i r.
+$$
+
+連鎖律で $\partial_i r=x_i/r$ を得て、商の微分から
 
 $$
 \partial_j\partial_i r
+=\frac{\delta_{ij}}r-\frac{x_i}{r^2}\frac{x_j}r
 =\frac{\delta_{ij}}r-\frac{x_ix_j}{r^3}.
 $$
 
-任意のベクトル $X,Y$ へ代入すると
+$X=\sum_j X_j e_j$、$Y=\sum_i Y_i e_i$ と展開すると、双線形性より
+
+$$
+\operatorname{Hess}r(X,Y)
+=\sum_{j,i}X_jY_i\operatorname{Hess}r(e_j,e_i)
+$$
+
+なので、Euclid 内積を $\langle\cdot,\cdot\rangle$ と書けば
 
 $$
 \operatorname{Hess}r(X,Y)
 =\frac{\langle X,Y\rangle-\langle X,x/r\rangle\langle Y,x/r\rangle}{r}.
 $$
 
-対称性と双線形性が直接確認でき、半径方向では0、直交方向の単位ベクトルでは $1/r$ になります。
+両項は各入力に線形であり、$X,Y$ を交換しても同じなので対称性と実双線形性が直接確認できます。単位放射ベクトル $e_r=x/r$ を一方に入れると分子は $\langle e_r,Y\rangle-\langle e_r,e_r\rangle\langle Y,e_r\rangle=0$ です。$X=Y$ が $e_r$ に直交する単位ベクトルなら分子は $1-0=1$ となり、値は $1/r$ です。
 <!-- definition-example-end -->
 
 一般にも[切断点集合の外での距離の滑らかさ](#thm-rcg2-distance-regularity)より $|\nabla r|^2=1$ なので、任意の $X$ に対して
@@ -165,7 +201,7 @@ $$
 
 ## 3. Jacobi 場で二階微分を端点へ運ぶ
 
-距離球面上で終点を動かし、それに対応する放射測地線全体を動かします。変分ベクトル場は [GEO17 の Jacobi 場](../../GEO/GEO17/index.md#def-geo17-jacobi)であり、測地線に沿う共変微分をプライムで書けば
+距離球面上で終点を動かし、それに対応する放射測地線全体を動かします。[測地線変分からの Jacobi 方程式](../../GEO/GEO17/index.md#thm-geo17-geodesic-variation-jacobi)により、その変分ベクトル場は [Jacobi 場](../../GEO/GEO17/index.md#def-geo17-jacobi)です。[曲線に沿う共変微分](../../GEO/GEO13/index.md#def-geo13-curve-covariant-derivative)を $J'=DJ/dt=\nabla_{\dot\gamma}J$、$J''=D(J')/dt$ と書きます。スカラー関数のプライムは通常の $t$ 微分です。Jacobi 場は
 
 $$
 J''+R(J,\dot\gamma)\dot\gamma=0
@@ -177,7 +213,7 @@ $$
 I(V,W)=\int_0^L\{g(V',W')-g(R(V,\dot\gamma)\dot\gamma,W)\}\,dt
 $$
 
-です。これは [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation)で得た二次形式を双線形化したもので、ここでは終点が動く場にも積分式を使います。
+です。これは [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation)で得た二次形式を双線形化したもので、GEO17 では両端が0の場について定義しましたが、ここでは終点が動く連続で区分的に滑らかな場にも同じ積分式を使います。
 
 <a id="prop-rcg2-hessian-index"></a>
 
@@ -201,17 +237,28 @@ $$
 
 $L>0$、指数写像の微分が可逆なので所望の $w$ が一意に決まります。
 
-$h(t)=g(J,\dot\gamma)$ とおくと[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
+$h(t)=g(J,\dot\gamma)$ とおきます。[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)より $D\dot\gamma/dt=0$ です。[計量両立性による内積の微分](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry)を二回使い、Jacobi 方程式と [曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)から
+
+$$
+h'=g(J',\dot\gamma),\qquad
+h''=g(J'',\dot\gamma)=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0
+$$
+
+を得ます。
 
 $h(0)=h(L)=0$ だから $h\equiv0$ です。
 
-局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。
+$u=\dot\gamma(0)$ とし、第1節の [距離の滑らかさの定理](#thm-rcg2-distance-regularity)の局所逆写像 $\psi$ に対応させ、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。ここで $v'(0)=dv/ds(0)$ は固定ベクトル空間 $T_pM$ での通常の $s$ 微分です。
 
 [指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。
 
-$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。
+$F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分です。$\partial_tF$ は $s$ を固定した速度、$\partial_sF$ は $t$ を固定した変分方向の接ベクトルです。[測地線変分からの Jacobi 方程式](../../GEO/GEO17/index.md#thm-geo17-geodesic-variation-jacobi)により $J_F(t)=\partial_sF(0,t)$ は Jacobi 場で、
 
-各終点で $\partial_t F(s,L)=\nabla r(F(s,L))$ です。
+$$
+J_F(0)=0,\qquad J_F(L)=(d\exp_p)_{Lu}v'(0)=X.
+$$
+
+端点条件の一意性から $J_F=J$ です。$s$ が十分小さければ $v(s)$ は第1節の逆写像の定義域 $U$ に属し、各終点までの放射測地線は最短です。[距離の勾配の公式](#thm-rcg2-distance-regularity)より $\partial_t F(s,L)=\nabla r(F(s,L))$ です。以下の $D/\partial s,D/\partial t$ はそれぞれ他方を固定した曲線に沿う共変微分です。
 
 捩率0による [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation)から
 
@@ -221,14 +268,14 @@ $$
 =J'(L).
 $$
 
-さらに計量両立性で部分積分すると
+さらに [計量両立性による内積の微分](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry)から $d\,g(J',W)/dt=g(J'',W)+g(J',W')$ です。区分的に滑らかな $W$ では各区間で部分積分し、連続性で内部境界項を相殺すると
 
 $$
 I(J,W)=[g(J',W)]_0^L-\int_0^L g(J''+R(J,\dot\gamma)\dot\gamma,W)\,dt
 =[g(J',W)]_0^L.
 $$
 
-$W=J$ なら $I(J,J)=g(J'(L),X)$、$W=V-J$ なら両端0なので $I(J,W)=0$ です。曲率テンソルの対称性により $I$ は対称だから
+$W=J$ なら $I(J,J)=g(J'(L),X)$、$W=V-J$ なら両端0なので $I(J,W)=0$ です。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)より $g(R(V,\dot\gamma)\dot\gamma,W)=g(R(W,\dot\gamma)\dot\gamma,V)$ となり $I$ は対称だから
 
 $$
 I(V,V)=I(J,J)+2I(J,W)+I(W,W)
@@ -243,6 +290,14 @@ $$
 [GEO18 の比較関数](../../GEO/GEO18/index.md#def-geo18-model-space) $s_k$ は $s_k''+ks_k=0,\ s_k(0)=0,\ s_k'(0)=1$ を満たし、$k>0$ なら $\sin(\sqrt{k}t)/\sqrt{k}$、$k=0$ なら $t$、$k<0$ なら $\sinh(\sqrt{-k}t)/\sqrt{-k}$ です。
 
 $s_k$ が正である区間で $b_k(t)=s_k'(t)/s_k(t)$ と書きます。
+
+法方向とは放射測地線の速度 $\dot\gamma$ に直交する方向です。[断面曲率の定義](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)から、非零の法方向ベクトル $V$ と単位速度 $\dot\gamma$ の張る平面 $\sigma$ について
+
+$$
+g(R(V,\dot\gamma)\dot\gamma,V)=K(\sigma)|V|^2
+$$
+
+となります。この等式が曲率の上下界を指数形式へ移す根拠です。$V=0$ なら曲率項は0です。
 
 曲率が一定なら法方向の Jacobi 場はこの関数で書け、端点の微分と値の比が Hessian に現れます。
 
@@ -289,7 +344,7 @@ $$
 
 $f''=-kf$ なので $(ff')'=(f')^2-kf^2$ です。$f(0)=0,f(L)=1,f'(L)=b_k(L)$ より積分は $b_k(L)$ となります。
 
-曲率上界 $K\le k$ の場合は端点 $X$ の Jacobi 場 $J$ を使います。法方向の平行正規直交標構 $E_1,\dots,E_{n-1}$ を取り、$J=\sum_i x_iE_i$ と書くと
+曲率上界 $K\le k$ の場合は端点 $X$ の Jacobi 場 $J$ を使います。終点での法方向空間の正規直交基底を [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport)して平行正規直交標構 $E_1(t),\dots,E_{n-1}(t)$ を取ります。$E_i'=0$ なので $J=\sum_i x_i(t)E_i(t)$ と展開すると $J'=\sum_i x_i'(t)E_i(t)$ です。ここで $x_i'=dx_i/dt$ はスカラー成分の微分です。よって $|J'|^2=\sum_i(x_i')^2$、$|J|^2=\sum_i x_i^2$ となり
 
 $$
 I(J,J)\ge\int_0^L\sum_i((x_i')^2-kx_i^2)\,dt.
@@ -302,13 +357,26 @@ $$
 =[f'w_i]_0^L-\int_0^L(f''+kf)w_i\,dt=0.
 $$
 
-残りの積分は非負です。実際、$0<t\le L$ で $b=b_k$ とすると $b'=-k-b^2$ なので
+残りの積分は非負です。実際、$0<t\le L$ で $b=b_k$ とすると $s_k>0$ だから商の微分により
+
+$$
+b'=\frac{s_k''s_k-(s_k')^2}{s_k^2}=-k-b^2.
+$$
+
+この式で平方を展開すると
 
 $$
 (w_i'-bw_i)^2+(bw_i^2)'=(w_i')^2-kw_i^2.
 $$
 
-$t=0$ の近くでは $s_k=t+O(t^3),s_k'=1+O(t^2)$ より $b=1/t+O(t)$、$w_i=O(t)$ だから $bw_i^2\to0$。終端でも $w_i(L)=0$ です。よって $\int_0^L((w_i')^2-kw_i^2)\,dt\ge0$。以上から
+$t=0$ の近くでは $s_k=t+O(t^3),s_k'=1+O(t^2)$ より $b=1/t+O(t)$、$w_i=O(t)$ だから $bw_i^2\to0$。終端でも $w_i(L)=0$ です。まず $\varepsilon>0$ として $[\varepsilon,L]$ で積分すると
+
+$$
+\int_\varepsilon^L((w_i')^2-kw_i^2)\,dt
+=\int_\varepsilon^L(w_i'-bw_i)^2\,dt-b(\varepsilon)w_i(\varepsilon)^2.
+$$
+
+右辺の平方積分は非負で、境界項は $\varepsilon\downarrow0$ で0に収束します。左辺の被積分関数は $0$ でも連続なので極限が取れます。よって $\int_0^L((w_i')^2-kw_i^2)\,dt\ge0$。以上から
 
 $$
 \operatorname{Hess}r(X,X)=I(J,J)
@@ -516,14 +584,16 @@ $$
 \operatorname{Hess}h(X,X)\ge dr(X)^2+|X|^2-dr(X)^2=|X|^2.
 $$
 
-$p$ の正規座標 $v$ では [正規球での基点からの距離](../../GEO/GEO14/index.md#cor-geo14-normal-distance)により $h=\sum_i(v^i)^2/2$ です。
+$p$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) $v$ では [正規球での基点からの距離](../../GEO/GEO14/index.md#cor-geo14-normal-distance)により $h=\sum_i(v^i)^2/2$ です。
 
-従って $p$ でも滑らかで、勾配が0なので接続による補正項が消え、Hessian は $g_p$ に等しいです。
+従って $p$ でも滑らかです。原点 $v=0$ では $\partial_i h=v^i=0$、$\partial_j\partial_i h=\delta_{ij}$ です。Hessian の定義から得た第2節の式で接続の補正項 $(\nabla_{\partial_j}\partial_i)h$ は0なので、正規直交基底に関する成分が $\delta_{ij}$、すなわち Hessian は $g_p$ に等しいです。
 
-$F(t)=h(\eta(t))$ とすれば[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation) $\nabla_{\dot\eta}\dot\eta=0$ から
+$F(t)=h(\eta(t))$ と置きます。$F'=g(\nabla h,\dot\eta)$ を $t$ で微分し、計量両立性と [測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation) $\nabla_{\dot\eta}\dot\eta=0$ を使うと
 
 $$
-F''(t)=\operatorname{Hess}h(\dot\eta,\dot\eta)\ge1.
+F''(t)=g(\nabla_{\dot\eta}\nabla h,\dot\eta)
++g(\nabla h,\nabla_{\dot\eta}\dot\eta)
+=\operatorname{Hess}h(\dot\eta,\dot\eta)\ge1.
 $$
 
 $G(t)=F(t)-t^2/2$ と置くと $G''\ge0$ なので $G'$ は単調非減少です。$0<t<T$ では
