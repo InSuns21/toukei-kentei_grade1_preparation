@@ -66,7 +66,7 @@ chapters:
     title: "指示関数の文字展開、二項係数の形式級数、整数係数の補間でLemma 4.2を示す。標数が次数以下でも成立する理由。"
   - id: FFT16
     path: textbook/volumes/dream_thater/計算系/FFT/FFT16
-    status: planned
+    status: completed
     title: "行列pencilの定義、有限自由円分拡大、行列冪による多項式のfull-rate評価と独立入力を維持するLemma 4.3。"
   - id: FFT17
     path: textbook/volumes/dream_thater/計算系/FFT/FFT17
