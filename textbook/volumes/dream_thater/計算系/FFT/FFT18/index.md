@@ -63,6 +63,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-fft18-double-zero -->
+**定義の確認**
+
 例えば $\mathbb Z/15\mathbb Z$ で $f(y)=2y^2-4y+2$、$z=1$ とする。ここでは $A$ に零因子があるが、展開により
 
 $$
