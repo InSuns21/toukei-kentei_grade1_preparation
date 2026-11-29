@@ -1,0 +1,29 @@
+id: M3T2
+title: "ハンドル体・Heegaard分解・基本群の表示"
+volume: foundations
+status: supplementary
+prerequisites: [M3T1, ATOP8]
+official_scope: []
+learning_objectives:
+  - ハンドル体と完全円板系を具体的に構成できる
+  - ハンドル体の基本群が自由群となることをホモトピーから証明できる
+  - 子午線と経度方向の曲線が内部で表す元を区別できる
+  - 完全円板系から境界包含の全射性と核を証明できる
+  - Heegaard分解の定義と存在定理の適用範囲を説明できる
+  - van Kampen定理から貼付曲線による群表示を導き計算できる
+definitions:
+  - { id: M3T2-DEF-01, name: "ハンドル体" }
+  - { id: M3T2-DEF-02, name: "完全円板系" }
+  - { id: M3T2-DEF-03, name: "子午線と経度方向の曲線" }
+  - { id: M3T2-DEF-04, name: "Heegaard分解" }
+theorems:
+  - { id: M3T2-THM-01, name: "ハンドル体の基本群" }
+  - { id: M3T2-THM-02, name: "ハンドル体の境界包含の核" }
+  - { id: M3T2-THM-03, name: "Heegaard分解の存在" }
+  - { id: M3T2-THM-04, name: "Heegaard分解からの群表示" }
+canonical_examples: [中実トーラス, 種数2のハンドル体, S3, S2×S1]
+problem_patterns: [M3T2-A1, M3T2-A2, M3T2-A3, M3T2-A4, M3T2-B1, M3T2-B2, M3T2-B3, M3T2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

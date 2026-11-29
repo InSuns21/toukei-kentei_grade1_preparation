@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" data-layout-lint="strict" role="img" aria-labelledby="title desc">
+  <title id="title">境界トーラスの二方向</title>
+  <desc id="desc">座標正方形の左右と上下の対辺をそれぞれ同一視する。横の実線 lambda は中実トーラスの円周方向、縦の破線 mu は円板の境界方向を表す。中央の基点で交わる。</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3 L0 6 Z" fill="#475569"/></marker></defs>
+  <rect width="360" height="280" fill="#ffffff"/>
+  <rect x="75" y="35" width="200" height="200" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M110 35 H140"/><path d="M110 235 H140"/>
+    <path d="M75 210 V180"/><path d="M275 210 V180"/>
+  </g>
+  <path d="M75 135 H275" fill="none" stroke="#126b95" stroke-width="4" data-series-group="loops" data-series-label="longitude"/>
+  <path d="M175 235 V35" fill="none" stroke="#a14e16" stroke-width="4" stroke-dasharray="9 5" data-series-group="loops" data-series-label="meridian"/>
+  <circle cx="175" cy="135" r="4.5" fill="#111827"/>
+  <g font-family="sans-serif" font-size="17" fill="#111827">
+    <text x="185" y="156">b</text><text x="286" y="141">λ</text><text x="184" y="24">μ</text>
+    <text x="168" y="262" text-anchor="middle">θ</text><text x="52" y="132" text-anchor="middle">φ</text>
+  </g>
+</svg>

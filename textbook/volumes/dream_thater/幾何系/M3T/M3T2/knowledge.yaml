@@ -1,0 +1,46 @@
+chapter: M3T2
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T1, ATOP8]
+forward_references: []
+concepts:
+  - id: m3t.handlebody
+    name: "ハンドル体"
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, geometry.manifold-orientation]
+  - id: m3t.disk-system
+    name: "完全円板系"
+    kind: definition
+    introduction: formal
+    requires: [m3t.handlebody]
+  - id: m3t.handlebody-group
+    name: "ハンドル体の基本群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.handlebody, atop.bouquet-fundamental-group, atop.induced-fundamental-group-homomorphism, atop.basepoint-change]
+  - id: m3t.meridian-longitude
+    name: "子午線と経度方向の曲線"
+    kind: definition
+    introduction: formal
+    requires: [m3t.handlebody, atop.loop]
+  - id: m3t.boundary-kernel
+    name: "ハンドル体の境界包含の核"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.disk-system, atop.van-kampen, atop.deformation-fundamental-group]
+  - id: m3t.heegaard
+    name: "Heegaard分解"
+    kind: definition
+    introduction: formal
+    requires: [m3t.handlebody, m3t.closed-three-manifold, geometry.boundary-orientation]
+  - id: m3t.heegaard-existence
+    name: "Heegaard分解の存在"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.heegaard, m3t.moise]
+  - id: m3t.heegaard-presentation
+    name: "Heegaard分解からの群表示"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.heegaard, m3t.handlebody-group, m3t.boundary-kernel, atop.van-kampen, atop.group-presentation]
