@@ -1,0 +1,24 @@
+id: HTOP10
+title: "スペクトル系列のフィルトレーション・収束・低次数計算"
+volume: foundations
+status: supplementary
+prerequisites: [CATB7-01, ATOP29, HTOP9]
+official_scope: []
+learning_objectives:
+  - 有界増大フィルトレーションの条件を検証し随伴次数複体を計算できる
+  - 代表元によるページと微分の構成を再現し微分の二重次数を判定できる
+  - ページ移行と有界フィルトレーションの収束を証明できる
+  - 第1微分と第2微分を計算し拡大問題を判別できる
+definitions:
+  - { id: HTOP10-DEF-01, name: 有界増大フィルトレーション付き鎖複体 }
+  - { id: HTOP10-DEF-02, name: 随伴次数複体 }
+  - { id: HTOP10-DEF-03, name: フィルトレーションからのスペクトル系列 }
+theorems:
+  - { id: HTOP10-THM-01, name: スペクトル系列のページ移行 }
+  - { id: HTOP10-THM-02, name: 有界フィルトレーションの収束 }
+canonical_examples: [二段のフィルトレーション, 第2微分, 分裂しない拡大]
+problem_patterns: [HTOP10-A1, HTOP10-A2, HTOP10-A3, HTOP10-A4, HTOP10-B1, HTOP10-B2, HTOP10-B3, HTOP10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
