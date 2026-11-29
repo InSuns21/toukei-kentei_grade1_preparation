@@ -1,0 +1,30 @@
+id: HTOP6
+title: "Hurewicz定理と単連結ホモロジー球面の判定"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP5, ATOP26, ATOP23]
+official_scope: []
+learning_objectives:
+  - 絶対・相対Hurewicz準同型を構成して自然性と加法性を説明できる
+  - 連結性に適合するCW模型を構成し一層の胞体の生成元を確認できる
+  - 胞体の生成元と付着写像による関係からHurewicz定理を導出できる
+  - 写像円柱と相対Hurewicz定理を用いてホモロジー同値を判定できる
+  - 単連結ホモロジー球面で球面写像を構成しホモトピー同値を証明できる
+definitions:
+  - { id: HTOP6-DEF-01, name: Hurewicz準同型 }
+  - { id: HTOP6-DEF-02, name: 高次の連結性 }
+  - { id: HTOP6-DEF-03, name: 整数ホモロジー球面 }
+theorems:
+  - { id: HTOP6-PROP-01, name: Hurewicz準同型の性質 }
+  - { id: HTOP6-LEM-01, name: 連結性に適合するCW模型 }
+  - { id: HTOP6-LEM-02, name: 一層の相対胞体とHurewicz写像 }
+  - { id: HTOP6-THM-01, name: 単連結な部分空間に対する相対Hurewicz定理 }
+  - { id: HTOP6-THM-02, name: Hurewicz定理 }
+  - { id: HTOP6-COR-01, name: 単連結CW複体のホモロジー同値判定 }
+  - { id: HTOP6-THM-03, name: 単連結ホモロジー球面の判定 }
+canonical_examples: [球面の最初のホモトピー群, 円板対, 複素射影平面, 球面と区間の積]
+problem_patterns: [HTOP6-A1, HTOP6-A2, HTOP6-A3, HTOP6-A4, HTOP6-B1, HTOP6-B2, HTOP6-B3, HTOP6-B4, HTOP6-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }
