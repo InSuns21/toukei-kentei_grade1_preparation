@@ -1,0 +1,21 @@
+chapter: MORS11
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS10]
+forward_references: []
+concepts:
+  - id: mors.geometric-cancelling-pair
+    name: 幾何的相殺対
+    kind: definition
+    introduction: formal
+    requires: [mors.handle, mors.attaching-sphere, mors.belt-sphere]
+  - id: mors.handle-cancellation
+    name: ハンドル相殺定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.geometric-cancelling-pair, mors.handle-commutation, mors.isotopy-extension-theorem, mors.double-corner-rounding, analysis.inverse-function-theorem]
+  - id: mors.birth-death-model
+    name: 臨界点対の生成の局所模型
+    kind: proposition
+    introduction: formal
+    requires: [mors.critical-hessian, mors.morse-function]
