@@ -81,7 +81,7 @@ $U$ は原点を除くように取れるのでこれは滑らかです。
 
 他の方向の切断点として $q$ が表されるなら、そこでの放射測地線も長さ $L$ の最短測地線であるため、一意性から同じ方向となり矛盾します。
 
-勾配を求めます。[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)により、$y=\exp_p(v)$ で $v=\psi(y)$、$w\in T_pM$ とすると
+勾配を求めます。[指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)により、$y=\exp_p(v)$ で $v=\psi(y)$、$w\in T_pM$ とすると
 
 $$
 g\bigl(\dot\gamma_{v/|v|}(|v|),(d\exp_p)_v w\bigr)
@@ -201,13 +201,13 @@ $$
 
 $L>0$、指数写像の微分が可逆なので所望の $w$ が一意に決まります。
 
-$h(t)=g(J,\dot\gamma)$ とおくと測地線方程式、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
+$h(t)=g(J,\dot\gamma)$ とおくと[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)、Jacobi 方程式、[曲率テンソルの反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により $h''=-g(R(J,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。
 
 $h(0)=h(L)=0$ だから $h\equiv0$ です。
 
 局所逆写像 $\psi$ を用い、$|v(s)|=L$、$v(0)=Lu$、$v'(0)= (d\exp_p)_{Lu}^{-1}X$ の曲線を取ります。
 
-[Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。
+[指数写像に関する Gauss の補題](../../GEO/GEO14/index.md#thm-geo14-gauss-lemma)で $g(v(0),v'(0))=0$ なのでこれは接空間の半径 $L$ の球面に接する速度であり、例えば $v(s)=L(Lu+sv'(0))/|Lu+sv'(0)|$ と構成できます。
 
 $F(s,t)=\exp_p(tv(s)/L)$ は単位速測地線の変分で、その変分場は端点条件を満たすため $J$ です。
 
@@ -520,7 +520,7 @@ $p$ の正規座標 $v$ では [正規球での基点からの距離](../../GEO/
 
 従って $p$ でも滑らかで、勾配が0なので接続による補正項が消え、Hessian は $g_p$ に等しいです。
 
-$F(t)=h(\eta(t))$ とすれば測地線方程式 $\nabla_{\dot\eta}\dot\eta=0$ から
+$F(t)=h(\eta(t))$ とすれば[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation) $\nabla_{\dot\eta}\dot\eta=0$ から
 
 $$
 F''(t)=\operatorname{Hess}h(\dot\eta,\dot\eta)\ge1.
