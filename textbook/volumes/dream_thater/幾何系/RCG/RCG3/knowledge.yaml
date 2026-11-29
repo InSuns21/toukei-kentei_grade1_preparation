@@ -1,0 +1,31 @@
+chapter: RCG3
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG2]
+forward_references: []
+concepts:
+  - id: geometry.radial-jacobi-tensor
+    name: 放射 Jacobi テンソル
+    kind: definition
+    introduction: formal
+    requires: [geometry.jacobi-field, geometry.jacobi-equation, geometry.exponential-differential-jacobi, geometry.conjugate-point, geometry.distance-smoothness-off-cut-locus]
+  - id: geometry.radial-jacobi-logarithmic-derivative
+    name: 放射 Jacobi テンソルの対数微分
+    kind: definition
+    introduction: formal
+    requires: [geometry.radial-jacobi-tensor]
+  - id: geometry.matrix-riccati-equation
+    name: 行列 Riccati 方程式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.radial-jacobi-logarithmic-derivative, geometry.riemann-curvature-symmetries]
+  - id: geometry.trace-riccati-inequality
+    name: 跡 Riccati 不等式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.matrix-riccati-equation, geometry.distance-hessian-index-form, geometry.laplace-beltrami, geometry.ricci-curvature]
+  - id: geometry.laplacian-comparison
+    name: Laplace 比較定理
+    kind: theorem
+    introduction: formal
+    requires: [geometry.trace-riccati-inequality, geometry.comparison-function]
