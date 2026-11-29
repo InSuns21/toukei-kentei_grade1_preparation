@@ -14,7 +14,13 @@ $$
 
 整数と $\zeta$ の冪と $\ell$ の逆元だけから係数を構成します。
 
-可換 $R_\ell$ 代数 $A$ とは、ここでは単位元を保つ[環準同型](../../../代数系/RNG/RNG1/index.md#def-rng1-ring-homomorphism) $R_\ell\to A$ が指定された[可換環](../../../代数系/RNG/RNG1/index.md#def-rng1-ring)です。係数の像も同じ記号で書きます。例えば $\ell=2$ では $\zeta=-1$、$R_2=\mathbb Z[1/2]$ です。[有限体](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) $\mathbb F_3=\mathbb Z/3\mathbb Z$ で係数を計算できるか確かめます。整数 $a$ の法3での剰余類を $\bar a$ と書きます。$\bar 2\cdot\bar 2=1$ なので、係数写像の候補は
+可換 $R_\ell$ 代数 $A$ とは、ここでは単位元を保つ[環準同型](../../../代数系/RNG/RNG1/index.md#def-rng1-ring-homomorphism) $R_\ell\to A$ が指定された[可換環](../../../代数系/RNG/RNG1/index.md#def-rng1-ring)です。係数の像も同じ記号で書きます。
+
+例えば $\ell=2$ では $\zeta=-1$、$R_2=\mathbb Z[1/2]$ です。
+
+[有限体](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) $\mathbb F_3=\mathbb Z/3\mathbb Z$ で係数を計算できるか確かめます。
+
+整数 $a$ の法3での剰余類を $\bar a$ と書きます。$\bar 2\cdot\bar 2=1$ なので、係数写像の候補は
 
 $$
 \varphi(a/2^n)=\bar a\,\bar 2^{-n}=\bar a\,\bar 2^n
@@ -47,13 +53,32 @@ $$
 
 [シフト付き整数カウント](../FFT14/index.md#def-fft14-shift-count) に従い、$b_j$ は $k_j+\beta_j$ を $\ell$ で割った最小非負剰余、$c=\sum_{j=1}^m b_j$ は普通の整数です。
 
-後で一段の演算にクエリの固定冪を使えるように、$q_j^a$ に対応する記号 $X_{j,a}$（$1\le j\le m,\ 1\le a<\ell$）を別々の変数として扱います。ここで $a$ は冪の指数です。$X$ はこれら全変数の組を表し、$F(\zeta^{ak_j})$ は多項式 $F(X)$ の全変数に対応する値を一斉に代入した結果を意味します。多項式の全次数は単項式に現れる変数の指数の和の最大値です。定数の次数は高々0、零多項式の次数はどの非負整数以下ともみなします。評価時にだけ $X_{j,a}=q_j^a$ を代入します。$X_{j,0}=1$ は変数ではありません。
+後で一段の演算にクエリの固定冪を使えるように、$q_j^a$ に対応する記号 $X_{j,a}$ を別々の変数として扱います。添字の範囲は
+
+$$
+1\le j\le m,\qquad 1\le a<\ell
+$$
+
+です。ここで $a$ は冪の指数であり、$X$ はこれら全変数の組を表します。
+
+多項式の全次数は単項式に現れる変数の指数の和の最大値です。定数の次数は高々0、零多項式の次数はどの非負整数以下ともみなします。
+
+評価時にだけ $X_{j,a}=q_j^a$ を代入します。$F(\zeta^{ak_j})$ は多項式 $F(X)$ の全変数に対応する値を一斉に代入した結果を意味します。$X_{j,0}=1$ は変数ではありません。
 
 例えば $\ell=3$ で $X_{1,2}+X_{2,1}$ の全次数は1です。評価後の $q_1^2+q_2$ を $q_1,q_2$ の多項式として数える次数2とは区別します。
 
 ## 2. 文字の和で桁を取り出す
 
-ある桁が $b$ かどうかを表す値（指示関数）は、一致するとき1、そうでないとき0です。各桁を整数として取り出す必要はありません。有限個の[文字](../FFT1/index.md#def-fft1-multiplicative-character)の和を使ってこの値を表現できます。具体的には巡回群 $\mathbb Z/\ell\mathbb Z$ の文字 $r\mapsto\zeta^{ar}$ を $a=0,\ldots,\ell-1$ について足します。候補の桁 $b$ と実際の剰余 $b_j$ の一致を、指数差 $k_j+\beta_j-b$ が $\ell$ の倍数になるかで判定します。
+ある桁が $b$ かどうかを表す値（指示関数）は、一致するとき1、そうでないとき0です。各桁を整数として取り出す必要はありません。有限個の[文字](../FFT1/index.md#def-fft1-multiplicative-character)の和を使ってこの値を表現できます。具体的には巡回群の文字
+
+$$
+\mathbb Z/\ell\mathbb Z\longrightarrow\mathbb C^\times,\qquad
+r\longmapsto\zeta^{ar}\quad(a=0,\ldots,\ell-1)
+$$
+
+を足します。ここで $\mathbb C^\times$ は非零複素数の乗法群です。
+
+候補の桁 $b$ と実際の剰余 $b_j$ の一致を、指数差 $k_j+\beta_j-b$ が $\ell$ の倍数になるかで判定します。
 
 <a id="lem-fft15-digit-indicator"></a>
 
