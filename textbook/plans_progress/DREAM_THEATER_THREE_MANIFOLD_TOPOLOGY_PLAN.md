@@ -1,6 +1,6 @@
 # DREAM THEATER — M3T — 3次元多様体論（12講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。実装着手済。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -8,7 +8,7 @@
 
 | 講 | 中心問い・題名 | 直接前提候補 | 導入順・主要証明・引用境界 | 代表例・演習・図の企画 |
 |---|---|---|---|---|
-| M3T1 | 滑らかな閉3多様体・三角形分割・PL／smooth境界 | ATOP10–12、GEO1–3 | 閉滑らか3多様体、三角形分割・頂点link。MoiseのPL/smooth関係は引用、境界と閉を区別。 | 四面体境界、solid torus、頂点link図。 |
+| M3T1 | 滑らかな閉3多様体・三角形分割・PL／smooth境界 | ATOP10、ATOP25、GEO8 | 閉滑らか3多様体、三角形分割・頂点link。MoiseのPL/smooth関係は引用、境界と閉を区別。 | 四面体境界、solid torus、頂点link図。 |
 | M3T2 | handlebody・Heegaard分解・基本群の表示 | M3T1、ATOP7–9 | handlebodyと自由群、Heegaard分解の存在入力、van Kampenで貼付曲線から群表示。 | S³・S²×S¹、meridian/longitude図。 |
 | M3T3 | 連結和・分離2球面・prime／irreducibleの違い | M3T2、ATOP7/34–37 | 連結和と分離球、van Kampenで自由積、primeとirreducibleを区別。 | S²×S¹の非分離球、切断図。 |
 | M3T4 | sphere theorem・loop theoremの正確な適用（外部定理） | M3T3、ATOPの基本群 | sphere theorem・loop theoremを向き付け・境界条件付きで引用。π2からessential sphere、圧縮円板への論理。 | handlebodyの圧縮円板、S²×S¹の球。 |
@@ -18,7 +18,7 @@
 | M3T8 | 3次元の八幾何と幾何構造の例 | M3T7、GEOの曲率 | Thurston八幾何の模型・等長作用・コンパクト商、局所幾何と大域位相。幾何化を前提にしない。 | 球、双曲、S²×R、Nil/Solの模型。 |
 | M3T9 | compressible／incompressible torusとJSJの位置付け | M3T4/6/8 | 圧縮可能トーラス・π1単射、JSJ定理の仮定を引用。有限消滅と長時間幾何化の境界。 | solid torusとT³のトーラス、切断図。 |
 | M3T10 | 首の切断・球でcap・連結和の逆操作 | M3T3/5 | S²の管状近傍を切断しcap。分離時の連結和と非分離時のS²×S¹因子を向き付け条件下で復元。 | 首を切る図、自由積とZ因子。 |
-| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 | M3T1/3/4、ATOPのホモロジー・双対、HTOP6（未実装） | 単連結閉向き付き3多様体のH2=0を双対性から示し、HTOP6のHurewiczでπ2≅H2、2連結からπ3≅H3を導く。非自明な掃引族の入口。 | S³のπ2とπ3の違い、掃引族と懸垂の図。 |
+| M3T11 | 単連結・H2・pi2とS2掃引族への位相的準備 | M3T1/3/4、ATOPのホモロジー・双対、HTOP6（実装済） | 単連結閉向き付き3多様体のH2=0を双対性から示し、HTOP6のHurewiczでπ2≅H2、2連結からπ3≅H3を導く。非自明な掃引族の入口。 | S³のπ2とπ3の違い、掃引族と懸垂の図。 |
 | M3T12 | 手術後消滅から初期多様体の連結和を復元し単連結で結論 | M3T7/10–11 | 有限手術とdiscardの逆操作。許された成分の分類を入力とする条件付き位相補題として証明しPCPへの循環を作らない。 | 球面空間形・S²×S¹の自由積、単連結なら各因子S³。 |
 
 ## 2. 証明契約・依存
