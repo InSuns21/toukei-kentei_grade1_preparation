@@ -6,7 +6,7 @@
 
 ## 1. 局所条件の強弱と有限性
 
-数体 $F$ の絶対Galois群を $G_F=\operatorname{Gal}(\overline F/F)$、素点 $v$ での完備化を $F_v$ と書く。位数 $n$ の有限の[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) $M$ を固定する。
+数体 $F$ の代数閉包を $\overline F$、絶対Galois群を $G_F=\operatorname{Gal}(\overline F/F)$、素点 $v$ での完備化を $F_v$ と書く。位数 $n$ の有限の[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) $M$ を固定する。
 
 [S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ を選ぶ。
 
@@ -20,7 +20,7 @@ $M^D$ は[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-
 
 一つの係数に対して複数の局所条件を使い分けるため、条件の組自体に名前を付ける。各 $v\in S$ で局所ペアリング $\langle-,-\rangle_v$ は前講の次数1の完全ペアリングである（有限素点では[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality)、無限素点では[無限素点修正局所項](../GCO6/index.md#def-gco6-modified) に続く構成）。
 
-双対側には[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) を用いる。すなわち
+各 $v$ で部分群 $L_v\subseteq\mathcal H_v^1(M)$ を選ぶ。双対側には[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) を用いる。すなわち
 
 $$
 L_v^\perp=\{z\in\mathcal H_v^1(M^D):
@@ -43,7 +43,7 @@ L_v\subseteq\mathcal H_v^1(M)
 $$
 > をSelmer構造とする。S外では非分岐条件を課す。
 >
-> $\mathcal L\leq\mathcal R$ とは全素点 $v\in S$ で $L_v\subseteq R_v$ となることをいう。
+> $\mathcal R=(R_v)_{v\in S}$ もSelmer構造とするとき、$\mathcal L\leq\mathcal R$ とは全素点 $v\in S$ で $L_v\subseteq R_v$ となることをいう。
 >
 > 双対構造 $\mathcal L^\perp$ は $M^D$ 上の局所ペアリングによる直交補 $L_v^\perp$ の組である。
 <!-- formal-statement-end -->
@@ -60,16 +60,16 @@ $$
 <!-- definition-example-start: def-gco7-structure -->
 **定義の確認**：一次局所群が二つとも $\mathbb F_3$ となる有限群模型で考える。各成分のペアリングを $ab/3+\mathbb Z$ とする。$a,b$ は $\mathbb F_3$ の元の整数代表で、代表を3の倍数だけ変えても値は整数だけ変わる。この写像は双加法的で、相手に1を取れば非零元を検出できるので完全である。$L_1=0,L_2=\mathbb F_3$、$R_1=R_2=\mathbb F_3$ とすれば零群と全体はいずれも部分群で、両成分で包含が成り立つ。
 
-直交補は各条件の全元 $a$ に対し $ab/3$ が整数になるかを調べる。零条件では $a=0$ だけなので任意の $b$ が許される。全体条件では $a=1$ を取ると $3\mid b$ が必要であり、そのとき任意の $a$ で値が零になる。従って第1成分では $0^\perp=\mathbb F_3$、第2成分では $\mathbb F_3^\perp=0$ である。従って $L^\perp=\mathbb F_3\times0$、$R^\perp=0\times0$ である。元の条件の拡大は双対条件の縮小になる。
+直交補は各条件の全元 $a$ に対し $ab/3$ が整数になるかを調べる。零条件では $a=0$ だけなので任意の $b$ が許される。全体条件では $a=1$ を取ると $3\mid b$ が必要であり、そのとき任意の $a$ で値が零になる。第1成分では $0^\perp=\mathbb F_3$、第2成分では $\mathbb F_3^\perp=0$ である。従って $L^\perp=\mathbb F_3\times0$、$R^\perp=0\times0$ である。元の条件の拡大は双対条件の縮小になる。
 <!-- definition-example-end -->
 
 [有限SのPoitou–Tate九項完全列](../GCO6/index.md#thm-gco6-poitou-tate) に含まれる有限性により $H_S^1(M)$ と $H_S^1(M^D)$ は有限である。従って任意のSelmer構造の群はこれらの部分群なので有限である。局所条件を課したこと自体が有限性を証明したのではなく、大域群の有限性を使っている。
 
-また、$\mathcal L\leq\mathcal R$ なら $\lambda(x)\in L$ から $\lambda(x)\in R$ が従うため $H_{\mathcal L}(M)\subseteq H_{\mathcal R}(M)$ である。双対側では包含が逆になる。
+また、$R=\prod_{v\in S}R_v$ と書く。$\mathcal L\leq\mathcal R$ なら $\lambda(x)\in L$ から $\lambda(x)\in R$ が従うため $H_{\mathcal L}(M)\subseteq H_{\mathcal R}(M)$ である。双対側では包含が逆になる。
 
 ## 2. 比較完全列
 
-局所条件を緩めて $R/L$ の元を指定できるようになっても、すべての元が大域から来るわけではない。双対条件を満たす大域類に対して局所ペアリングを取れば、その障害を指標として記録できる。
+局所条件を緩めると、新たに許される条件を商群 $R/L$（$R$ の元を $L$ の分だけ同一視した群）で測れる。しかしすべての元が大域から来るわけではない。双対条件を満たす大域類に対して局所ペアリングを取れば、その障害を指標として記録できる。
 
 有限可換群 $C$ の指標群を $C^*=\operatorname{Hom}(C,\mathbb Q/\mathbb Z)$ とする。これは [Pontryagin双対](../../IWA/IWA18/index.md#def-iwa18-pontryagin) の有限群の場合であり、係数のCartier双対とは区別する。$A=P_S^1(M), B=P_S^1(M^D)$ とし、局所ペアリングの総和を
 
@@ -78,7 +78,7 @@ b(a,z)=\sum_{v\in S}\langle a_v,z_v\rangle_v
 \qquad(a\in A,\ z\in B)
 $$
 
-と書く。前講の [局所条件の直積の直交補](../GCO6/index.md#thm-gco6-product-annihilator) と同じ完全ペアリングであり、$A\simeq B^*$、$B\simeq A^*$ である。
+と書く。前講の [局所条件の直積の直交補](../GCO6/index.md#thm-gco6-product-annihilator) と同じ完全ペアリング $B_1$ である。完全性とはここでは、$a\mapsto b(a,-)$ と $z\mapsto b(-,z)$ がそれぞれ同型 $A\simeq B^*$、$B\simeq A^*$ を与えることをいう。
 
 <a id="thm-gco7-comparison"></a>
 
@@ -354,9 +354,9 @@ $$
  \frac{|P_S^2(M)|}{|P_S^1(M)|}|L|.
 $$
 
-有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。
+有限素点の二次と一次の位数比は [有限係数の低次Euler特性](#def-gco7-euler) の定義を変形すると $\chi_v(M)/|H^0(F_v,M)|$ である。
 
-実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。
+実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) を用いる。非自明元を $c$、ノルムを $N=1+c$、差を $D=c-1$ とすれば、次数2は $\ker D/NM$、次数1は $\ker N/DM$ である。Herbrand商が1ということはこの二群の位数比が1という意味なので $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。
 
 複素素点では両者とも零群で位数1である。
 
@@ -383,7 +383,7 @@ $$
 
 $F=\mathbb Q$、$S=\{2,\infty\}$、$M=\mu_2$ とする。$M^D$ も自明作用の位数2の加群である。有限素点2の条件は全体、実素点の条件は零とする。
 
-[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) によれば大域一次類は平方類である。[第一次のinflation–restriction完全列](../GCO2/index.md#thm-gco2-inflation-restriction) により $H_S^1(M)$ はS外の惰性群で消える指標と同定される。奇素点 $p$ では非零元を $p^j u$（単元 $u$）と書く。剰余標数は2でないから、有限剰余体拡大で $X^2-\bar u$ の根を取り、導関数 $2X$ が根で非零であることから [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で非分岐拡大へ持ち上げられる。$j$ が偶数なら $p^{j/2}$ を掛ければ平方根も非分岐拡大に入る。逆に非分岐拡大の付値は整数値のままなので、平方根があれば $j$ は偶数でなければならない。Kummer類の惰性群への制限が零であることと平方根が非分岐拡大に属することの対応は [非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) の後の議論による。
+[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) によれば大域一次類は平方類である。[第一次のinflation–restriction完全列](../GCO2/index.md#thm-gco2-inflation-restriction) により $H_S^1(M)$ はS外の惰性群で消える指標と同定される。奇素点 $p$ では非零元を $p^j u$（単元 $u$）と書く。剰余標数は2でないから、$u$ の剰余類を $\bar u$ とし、有限剰余体拡大で $X^2-\bar u$ の根を取る。$\bar u\ne0$ なので根も非零であり、$X$ に関する導関数 $2X$ が根で非零であることから [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で非分岐拡大へ持ち上げられる。$j$ が偶数なら $p^{j/2}$ を掛ければ平方根も非分岐拡大に入る。逆に非分岐拡大の付値は整数値のままなので、平方根があれば $j$ は偶数でなければならない。Kummer類の惰性群への制限が零であることと平方根が非分岐拡大に属することの対応は [非分岐一次コホモロジー](../GCO6/index.md#def-gco6-unramified) の後の議論による。
 
 よってS外で非分岐という条件は奇素数の付値が偶数であることと同値である。素因数分解で平方を除けば代表は $1,-1,2,-2$ の四つ。実素点で平方となるのは正の $1,2$ だけなので元のSelmer群の位数は2である。
 
@@ -397,7 +397,7 @@ $$
 
 直接計算と一致する。実素点で通常の不変元を修正次数0に機械的に置き換えてよいわけではない。例えば奇数位数の自明作用では修正次数0は零群だが不変元は係数全体である。
 
-楕円曲線では[IWA18の有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) が $E(F)/p^m E(F)$ と $\operatorname{Sha}(E/F)[p^m]$ を結ぶ。本講の有限性や位数比はその有限係数の範囲の情報であり、$\operatorname{Sha}(E/F)$ 全体の有限性やBSD予想を証明するものではない。
+楕円曲線では[IWA18の有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) は、素数 $p$ と整数 $m\geq1$ について、有理点群の商 $E(F)/p^m E(F)$ と Tate–Shafarevich群の $p^m$ 倍で零になる部分 $\operatorname{Sha}(E/F)[p^m]$ を結ぶ。本講の有限性や位数比はその有限係数の範囲の情報であり、$\operatorname{Sha}(E/F)$ 全体の有限性やBSD予想を証明するものではない。
 
 ## 7. 演習
 
