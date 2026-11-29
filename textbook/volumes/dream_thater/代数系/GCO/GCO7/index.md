@@ -6,9 +6,17 @@
 
 ## 1. 局所条件の強弱と有限性
 
-数体 $F$、位数 $n$ の有限連続 $G_F$ 加群 $M$ を固定する。[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ を選ぶ。すなわち全無限素点、$n$ を割る素数の上の素点、係数の分岐素点、少なくとも一つの有限素点を含める。
+数体 $F$、位数 $n$ の有限連続 $G_F$ 加群 $M$ を固定する。
 
-$M^D$ は[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-dual) とする。前講の記法で大域群を $H_S^i(M)$、[無限素点修正局所項](../GCO6/index.md#def-gco6-modified) を $\mathcal H_v^i(M)$、その有限直積を $P_S^i(M)$ と書く。特に一次の局所項は普通の一次群に一致する。
+[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ を選ぶ。
+
+すなわち全無限素点、$n$ を割る素数の上の素点、係数の分岐素点、少なくとも一つの有限素点を含める。
+
+$M^D$ は[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-dual) とする。
+
+前講の記法で大域群を $H_S^i(M)$、[無限素点修正局所項](../GCO6/index.md#def-gco6-modified) を $\mathcal H_v^i(M)$、その有限直積を $P_S^i(M)$ と書く。
+
+特に一次の局所項は普通の一次群に一致する。
 
 一つの係数に対して複数の局所条件を使い分けるため、条件の組自体に名前を付ける。双対側の条件には、局所ペアリングで元の条件をすべて消す部分群を取る。
 
@@ -82,7 +90,11 @@ $$
 
 $\beta$ の定義では代表を $r+l$ に変えると値の差は $b(l,\lambda_{M^D}^1(z))$ となる。$z$ の局所化は $L^\perp$ に入るので差は零。双加法性から $\beta$ は準同型である。
 
-$U=\operatorname{im}\lambda$、$V=\operatorname{im}\lambda_{M^D}^1$ とおく。[大域局所化像の相互直交性](../GCO6/index.md#thm-gco6-image) により $U=V^\perp$ である。[局所条件群の核と像](../GCO6/index.md#thm-gco6-selmer-image) の像の等式を双対側に適用すると、$H_{\mathcal L^\perp}(M^D)$ の局所化像は $V\cap L^\perp$ である。
+$U=\operatorname{im}\lambda$、$V=\operatorname{im}\lambda_{M^D}^1$ とおく。
+
+[大域局所化像の相互直交性](../GCO6/index.md#thm-gco6-image) により $U=V^\perp$ である。
+
+[局所条件群の核と像](../GCO6/index.md#thm-gco6-selmer-image) の像の等式を双対側に適用すると、$H_{\mathcal L^\perp}(M^D)$ の局所化像は $V\cap L^\perp$ である。
 
 [完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) によって
 
@@ -105,7 +117,11 @@ $$
 
 を用いる。核はちょうど $H_{\mathcal R^\perp}(M^D)$ である。$\ker\rho$ の指標 $f$ は核で零だから $t$ の像上の指標 $\bar f(t(z))=f(z)$ に降りる。$t(z)=t(z')$ なら $z-z'$ が核に入るため、この定義は代表によらない。
 
-有限群の指標の延長性（[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) の証明）により $\bar f$ を $L^\perp/R^\perp$ 全体へ延長する。商写像で引き戻した指標は $L^\perp$ 上で定まり $R^\perp$ 上で零である。さらに $B$ 全体へ延長し、完全性によって $b(r,-)$ と表す。
+有限群の指標の延長性（[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) の証明）により $\bar f$ を $L^\perp/R^\perp$ 全体へ延長する。
+
+商写像で引き戻した指標は $L^\perp$ 上で定まり $R^\perp$ 上で零である。
+
+さらに $B$ 全体へ延長し、完全性によって $b(r,-)$ と表す。
 
 $R^\perp$ 上で零であるから $r\in(R^\perp)^\perp=R$。従って $f(z)=b(r,\lambda_{M^D}^1(z))$、すなわち $f=\beta(r+L)$ である。
 
@@ -145,7 +161,13 @@ $|R/L|=|R|/|L|=\prod_v |R_v|/|L_v|$ へ代入すると主張を得る。
 
 例えば一箇所の条件を指数5だけ拡大した場合、両方の位数比は正整数で積が5だから、$(5,1)$ または $(1,5)$ である。どちらかは局所化像に依存する。
 
-模型として $A=B=\mathbb F_5^2$、内積を5で割るペアリング、$U=\langle(1,1)\rangle$ とする。直交補は $V=\langle(1,-1)\rangle$。両方の大域局所化写像は単射とし、$L=0$、$R=\langle(1,0)\rangle$ とする。$U\cap R=0$ なので元の群は増えない。$V\cap L^\perp=V$、$R^\perp=\langle(0,1)\rangle$ と $V$ の交差は零だから双対群は位数5から1に減る。実際 $b((a,0),(t,-t))=at/5+\mathbb Z$ なので障害写像は同型である。これは算術上の実在例を仮定しない有限群模型である。
+模型として $A=B=\mathbb F_5^2$、内積を5で割るペアリング、$U=\langle(1,1)\rangle$ とする。
+
+直交補は $V=\langle(1,-1)\rangle$。両方の大域局所化写像は単射とし、$L=0$、$R=\langle(1,0)\rangle$ とする。$U\cap R=0$ なので元の群は増えない。
+
+$V\cap L^\perp=V$、$R^\perp=\langle(0,1)\rangle$ と $V$ の交差は零だから双対群は位数5から1に減る。
+
+実際 $b((a,0),(t,-t))=at/5+\mathbb Z$ なので障害写像は同型である。これは算術上の実在例を仮定しない有限群模型である。
 
 ## 4. Euler特性の数値
 
@@ -166,7 +188,20 @@ $$
 <!-- definition-example-start: def-gco7-euler -->
 **定義の確認**： 局所体 $F_v=\mathbb Q_2$、自明作用の $M=\mathbb Z/2\mathbb Z$ では固定元が2個ある。[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) の次数2を用いると双対係数も自明作用の位数2なので二次群の位数は2。
 
-一次群は[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) により平方類である。付値の偶奇に2通り、奇数単元の法8の剰余に4通りある。奇数の平方は法8で1となり、逆に法8で1の2進単元は平方である。後者は、奇数 $x$ が $x^2\equiv u\bmod 2^k$ ($k\ge3$) を満たすとき、$x$ または $x+2^{k-1}$ の平方が法 $2^{k+1}$ で $u$ と一致することから従う。平方の差は法 $2^{k+1}$ で $2^kx$、従って $2^k$ であり、一方を選べる。この反復で選ぶ奇数列は2進Cauchy列になり平方根へ収束する。
+一次群は[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) により平方類である。付値の偶奇に2通り、奇数単元の法8の剰余に4通りある。
+
+奇数の平方は法8で1となる。逆に $u\equiv1\bmod8$ の2進単元が平方であることを示そう。
+
+まず $x=1$ は $x^2\equiv u\bmod8$ を満たす。奇数 $x$ が法 $2^k$ ($k\ge3$) で平方根を与えるとする。候補を $x$ と $x+2^{k-1}$ にすると、平方の差は
+
+$$
+(x+2^{k-1})^2-x^2
+=2^kx+2^{2k-2}\equiv2^k\bmod 2^{k+1}.
+$$
+
+ここで $2k-2\ge k+1$ かつ $x$ は奇数である。両候補の平方は法 $2^k$ で $u$ に等しいが、法 $2^{k+1}$ では異なる。よって一方だけが $u$ と一致する。
+
+この選択を繰り返すと各段の根の差は $2^{k-1}$ の倍数であり、奇数列は2進Cauchy列になる。完備性と乗法の連続性により極限は $u$ の平方根である。
 
 よって一次群の位数は $2\cdot4=8$、三群は有限で、$\chi_v=2\cdot2/8=1/2$ である。
 <!-- definition-example-end -->
@@ -246,7 +281,9 @@ $$
 |H_{\mathcal L^\perp}(M^D)|=|K_D||V\cap L^\perp|.
 $$
 
-$V\cap L^\perp=(U+L)^\perp$ であり、[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) によりその位数は $|A|/|U+L|$ である。加法写像 $U\times L\to U+L$ の核は $(u,-u)$ ($u\in U\cap L$) の組だから
+$V\cap L^\perp=(U+L)^\perp$ であり、[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) によりその位数は $|A|/|U+L|$ である。
+
+加法写像 $U\times L\to U+L$ の核は $(u,-u)$ ($u\in U\cap L$) の組だから
 
 $$
 |U\cap L|=\frac{|U||L|}{|U+L|}.
@@ -282,9 +319,15 @@ $$
  \frac{|P_S^2(M)|}{|P_S^1(M)|}|L|.
 $$
 
-有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。複素素点では両者とも零群で位数1である。
+有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。
 
-[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) から第4節で得た $\chi_S(M)$ の積表示を分母へ入れると、各有限素点の $\chi_v(M)$ が打ち消される。各無限素点では $1/|H^0(F_v,M)|$ が残る。最後に $|L|=\prod_v |L_v|$ を代入すると主張の式となる。
+実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。
+
+複素素点では両者とも零群で位数1である。
+
+[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) から第4節で得た $\chi_S(M)$ の積表示を分母へ入れると、各有限素点の $\chi_v(M)$ が打ち消される。
+
+各無限素点では $1/|H^0(F_v,M)|$ が残る。最後に $|L|=\prod_v |L_v|$ を代入すると主張の式となる。
 <!-- proof-end -->
 
 特に $\mathbb F_p$ 線形の係数と局所条件の場合、位数は $p$ のべきなので底 $p$ の対数を取れば次元差の公式になる。ただし一般の有限加群では位数比を用い、次元は定義しない。
@@ -338,7 +381,9 @@ $A=B=\mathbb F_7^2$ とし、内積を7で割ったペアリングを使う。$L
 位数9の係数、有限素点で $|H^0|=1, |H^2|=9$ とする。剰余体の位数3、整数付値 $\operatorname{ord}_v(3)=1$ とする。[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) を使って一次群の位数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) は $\chi_v=3^{-2}=1/9$ を与える。[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $1\cdot9/|H^1|=1/9$、従って $|H^1|=9\cdot9=81$ である。
+**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、[Tateの局所・大域Euler特性公式](#thm-gco7-euler-formulas) は $\chi_v=3^{-2}=1/9$ を与える。
+
+[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $1\cdot9/|H^1|=1/9$、従って $|H^1|=9\cdot9=81$ である。
 <!-- solution-end -->
 
 ### GCO7-A04 実素点の不変元
@@ -358,7 +403,13 @@ $A=B=\mathbb F_7^2$ とし、内積を7で割ったペアリングを使う。$L
 $A=B=\mathbb F_5^2$ の標準内積ペアリング模型で、大域像 $U=\langle(1,0)\rangle$、$V=U^\perp$、双方の局所化は単射とする。$L=0$、$R=\langle(1,0)\rangle$ の比較完全列の各群の位数と $\beta$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $V=\langle(0,1)\rangle$、$L^\perp=B$、$R^\perp=V$。元の群は $U\cap L=0$ から $U\cap R=U$ へ変わり位数1から5。双対群は $V\cap B=V$ と $V\cap V=V$ なのでともに位数5。[Selmer構造の比較完全列](#thm-gco7-comparison) の非端点の位数は順に $1,5,5,5,5$。$\alpha$ は同型、$\beta((a,0)+L)((0,t))=0$、$\rho$ は恒等写像で完全性を直接確認できる。
+**詳細解答。** $V=\langle(0,1)\rangle$、$L^\perp=B$、$R^\perp=V$。元の群は $U\cap L=0$ から $U\cap R=U$ へ変わり位数1から5。
+
+双対群は $V\cap B=V$ と $V\cap V=V$ なのでともに位数5。
+
+[Selmer構造の比較完全列](#thm-gco7-comparison) の非端点の位数は順に $1,5,5,5,5$。
+
+$\alpha$ は同型、$\beta((a,0)+L)((0,t))=0$、$\rho$ は恒等写像で完全性を直接確認できる。
 <!-- solution-end -->
 
 ### GCO7-B02 相対位数から障害を数える
@@ -368,7 +419,11 @@ $A=B=\mathbb F_5^2$ の標準内積ペアリング模型で、大域像 $U=\lang
 $\mathcal L\leq\mathcal R$ で二つの素点の指数がそれぞれ4と8、他は1とする。元のSelmer群は位数8から32へ増えた。双対群の縮小指数と比較完全列の $\beta$ の像の位数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 局所商の位数は $4\cdot8=32$、元の群の拡大指数は $32/8=4$。[Selmer構造の相対位数公式](#thm-gco7-relative) により双対側の縮小指数は $32/4=8$。比較完全列で $\ker\beta=\operatorname{im}\alpha$ の位数は4なので $\beta$ の像も $32/4=8$。32個の局所商の元のうち4個だけが持ち上がる。
+**詳細解答。** 局所商の位数は $4\cdot8=32$、元の群の拡大指数は $32/8=4$。
+
+[Selmer構造の相対位数公式](#thm-gco7-relative) により双対側の縮小指数は $32/4=8$。
+
+比較完全列で $\ker\beta=\operatorname{im}\alpha$ の位数は4なので $\beta$ の像も $32/4=8$。32個の局所商の元のうち4個だけが持ち上がる。
 <!-- solution-end -->
 
 ### GCO7-B03 大域Euler特性
@@ -388,7 +443,11 @@ $F$ が実二次体で自明作用の $M=\mathbb Z/5\mathbb Z$ のとき、大�
 すべての整数 $m\ge1$ について $D[3^m]$ が有限となる無限可換群 $D$ の例を挙げ、有限係数Selmer群の有限性だけから無限係数の有限性を導けない理由を説明せよ。
 
 <!-- solution-start -->
-**詳細解答。** $D=\mathbb Z[1/3]/\mathbb Z$ とする。$a/3^k+\mathbb Z$ が $3^m$ 倍で零なら $3^m a/3^k$ が整数なので、分母を約分した表示で分母は $3^m$ の約数になる。従って $D[3^m]=(3^{-m}\mathbb Z)/\mathbb Z$ で位数 $3^m$。一方 $1/3^m+\mathbb Z$ は位数 $3^m$ を持つため $D$ は無限である。有限係数の各群が有限であっても、位数の一様な制御なしにその合併の有限性を結論できない。
+**詳細解答。** $D=\mathbb Z[1/3]/\mathbb Z$ とする。$a/3^k+\mathbb Z$ が $3^m$ 倍で零なら $3^m a/3^k$ が整数なので、分母を約分した表示で分母は $3^m$ の約数になる。
+
+従って $D[3^m]=(3^{-m}\mathbb Z)/\mathbb Z$ で位数 $3^m$。
+
+一方 $1/3^m+\mathbb Z$ は位数 $3^m$ を持つため $D$ は無限である。有限係数の各群が有限であっても、位数の一様な制御なしにその合併の有限性を結論できない。
 <!-- solution-end -->
 
 ### GCO7-C01 実素点の条件を緩める
@@ -404,7 +463,9 @@ $F$ が実二次体で自明作用の $M=\mathbb Z/5\mathbb Z$ のとき、大�
 
 [Selmer構造の比較完全列](#thm-gco7-comparison) では $\alpha$ の像は零群で、$\beta$ は単射。従って障害写像の像の位数は2であり、非零局所商の元は大域から持ち上がらない。[Selmer構造の相対位数公式](#thm-gco7-relative) は $1/1\cdot4/2=2$。
 
-[Greenberg–WilesのSelmer位数比公式](#thm-gco7-wiles) では大域比は1、2の通常不変元の位数は2、実素点でも2。$\mathcal L$ の右辺は $1\cdot(1/2)(1/2)=1/4$、$\mathcal R$ の右辺は $1\cdot(1/2)(2/2)=1/2$ で、直接計算の $1/4,1/2$ と一致する。
+[Greenberg–WilesのSelmer位数比公式](#thm-gco7-wiles) では大域比は1、2の通常不変元の位数は2、実素点でも2。
+
+$\mathcal L$ の右辺は $1\cdot(1/2)(1/2)=1/4$、$\mathcal R$ の右辺は $1\cdot(1/2)(2/2)=1/2$ で、直接計算の $1/4,1/2$ と一致する。
 <!-- solution-end -->
 
 ## 8. 次講への接続
