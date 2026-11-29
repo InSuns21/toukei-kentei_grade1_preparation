@@ -207,7 +207,7 @@ $$
 $$
 \operatorname{hofib}(f)=
 > \{(b,\gamma)\mid b\in B,\ \gamma:[0,1]\to Y,
-> \ \gamma(0)=y_0,\ \gamma(1)=f(b)\}
+\ \gamma(0)=y_0,\ \gamma(1)=f(b)\}
 $$
 >
 > とし、直積の部分空間位相と基点 $(b_0,\mathrm{const}_{y_0})$ を入れる。
