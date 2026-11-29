@@ -1,0 +1,30 @@
+id: HTOP12
+title: "Eilenberg–Mac Lane空間・Postnikov塔"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP4, HTOP5, HTOP6, HTOP11, ATOP28, ATOP29, CM1-10]
+official_scope: []
+learning_objectives:
+  - Eilenberg–Mac Lane空間のホモトピー群の条件を確認できる
+  - 胞体付着によるPostnikov切断の構成と群の保存を説明できる
+  - コホモロジーの表現定理を適用できる
+  - 切断間の写像とホモトピーファイバーの群を導出できる
+  - k不変量の次数と持上げ判定および接着情報の必要性を説明できる
+definitions:
+  - { id: HTOP12-DEF-01, name: Eilenberg–Mac Lane空間 }
+  - { id: HTOP12-DEF-02, name: Postnikov切断 }
+  - { id: HTOP12-DEF-03, name: Postnikov塔 }
+  - { id: HTOP12-DEF-04, name: ホモトピーファイバー }
+  - { id: HTOP12-DEF-05, name: Postnikovのk不変量 }
+theorems:
+  - { id: HTOP12-THM-01, name: Postnikov切断の胞体構成 }
+  - { id: HTOP12-THM-02, name: コホモロジーの表現定理 }
+  - { id: HTOP12-PROP-01, name: 切断間の写像の構成 }
+  - { id: HTOP12-PROP-02, name: Postnikov塔の一段のファイバー }
+  - { id: HTOP12-PROP-03, name: k不変量による持上げ判定 }
+canonical_examples: [円周, 無限複素射影空間, 球面の第三Postnikov切断]
+problem_patterns: [HTOP12-A1, HTOP12-A2, HTOP12-A3, HTOP12-A4, HTOP12-B1, HTOP12-B2, HTOP12-B3, HTOP12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

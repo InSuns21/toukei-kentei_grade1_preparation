@@ -1,0 +1,56 @@
+chapter: HTOP12
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP4, HTOP5, HTOP6, HTOP11, ATOP28, ATOP29, CM1-10]
+forward_references: []
+concepts:
+  - id: htop.eilenberg-mac-lane-space
+    name: Eilenberg–Mac Lane空間
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex, htop.absolute, htop.group]
+  - id: htop.postnikov-section
+    name: Postnikov切断
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex, htop.absolute]
+  - id: htop.postnikov-cell-construction
+    name: Postnikov切断の胞体構成
+    kind: theorem
+    introduction: formal
+    requires: [htop.postnikov-section, htop.relative-cell-vanishing, htop.exact, htop.cw-compact-subset]
+  - id: htop.cohomology-representability
+    name: コホモロジーの表現定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.eilenberg-mac-lane-space, atop.singular-cohomology, atop.induced-singular-cohomology-map]
+  - id: htop.postnikov-tower
+    name: Postnikov塔
+    kind: definition
+    introduction: formal
+    requires: [htop.postnikov-section]
+  - id: htop.postnikov-tower-maps
+    name: 切断間の写像の構成
+    kind: proposition
+    introduction: formal
+    requires: [htop.postnikov-tower, htop.postnikov-cell-construction]
+  - id: htop.homotopy-fiber
+    name: ホモトピーファイバー
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, htop.serre-fibration]
+  - id: htop.postnikov-layer-fiber
+    name: Postnikov塔の一段のファイバー
+    kind: proposition
+    introduction: formal
+    requires: [htop.postnikov-tower, htop.homotopy-fiber, htop.eilenberg-mac-lane-space, htop.cw-approximation]
+  - id: htop.postnikov-k-invariant
+    name: Postnikovのk不変量
+    kind: definition
+    introduction: formal
+    requires: [htop.postnikov-layer-fiber, htop.cohomology-representability, htop.action]
+  - id: htop.postnikov-lift-criterion
+    name: k不変量による持上げ判定
+    kind: proposition
+    introduction: formal
+    requires: [htop.postnikov-k-invariant, htop.homotopy-fiber, htop.cohomology-representability, atop.induced-singular-cohomology-map]
