@@ -1,0 +1,21 @@
+chapter: FFT18
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT17]
+forward_references: []
+concepts:
+  - id: finite-fourier.double-zero-condition
+    name: 多項式の二重零点条件
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.hermite-predictor-polynomial
+    name: Hermite型の予測多項式補正
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.double-zero-condition]
+  - id: finite-fourier.full-rate-hermite-repair
+    name: 全行入力を保持するHermite修復
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.hermite-predictor-polynomial, finite-fourier.vandermonde-unit-check, finite-fourier.spectral-error-recovery]
