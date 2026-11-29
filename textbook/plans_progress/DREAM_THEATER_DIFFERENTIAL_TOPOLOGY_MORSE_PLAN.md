@@ -1,12 +1,12 @@
 # DREAM THEATER — MORS — 微分トポロジー・Morse理論・ハンドル（14講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。実装進行中。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
 入口候補: GEO1–9、ATOP1–3,10–22,26（必要箇所）、VAR11–12（変分法の既習部分）。
 
-GEOの直接前提が揃えばMORS1から先行可。交叉・Morse複体はATOPの対応章を待つ。[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)、[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、[TOP4D](DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)へ接続。
+GEOの直接前提が揃えばMORS1から先行可。交叉・Morse複体はATOPの対応章を待つ。[CBO](../plans/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)、[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、[TOP4D](../plans/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)へ接続。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
@@ -14,7 +14,7 @@ GEOの直接前提が揃えばMORS1から先行可。交叉・Morse複体はATOP
 
 | 講義ID | 中心問い | 直接前提候補 | 導入順・核心証明・引用境界 | 代表例・演習・図の企画 |
 |---|---|---|---|---|
-| MORS1 | 正則値・Sard定理・一般位置の仮定 | GEO3等 | 正則値定理を座標で確認しSardの測度零・滑らかさ条件を引用。境界版を区別 | 球面の高さ、臨界値 |
+| MORS1 | 正則値・Sard定理・一般位置の仮定 | GEO3, GEO8, F0-00D2 | 正則値定理を座標で確認しSardの測度零・滑らかさ条件を引用。境界版を区別 | 球面の高さ、臨界値 |
 | MORS2 | 横断性・相対横断性と交叉次元の公式 | MORS1,GEO接空間 | 横断性を接空間の和で定義し逆像の余次元を証明、相対横断性の引用条件を固定 | 平面内の交差と接触、交叉次元図 |
 | MORS3 | 埋込み・浸入・Whitney埋込み定理の役割 | MORS2 | 浸入・埋込み・単射浸入の違いを例で確認、Whitney定理の次元とコンパクト性条件を引用 | 8の字、非固有浸入 |
 | MORS4 | 管状近傍・法束・framing・collar | MORS3,GEO/GBG束 | 法束と指数写像の管状近傍、framingの意味、collarの境界条件を示す | 円周の法束、円筒の襟 |
@@ -52,4 +52,4 @@ GEOの直接前提が揃えばMORS1から先行可。交叉・Morse複体はATOP
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+初回実装に伴い plans_progress へ移動。進捗は [MORS 系列 manifest](../dream-theater-series/MORS.yaml) を正本とする。未実装章は公開目次へ登録しない。
