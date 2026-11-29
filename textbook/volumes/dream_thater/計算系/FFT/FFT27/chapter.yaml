@@ -1,0 +1,22 @@
+id: FFT27
+title: "軸ファイバー間の補助座標の借用と操作列の同期"
+volume: foundations
+status: supplementary
+prerequisites: [FFT24, FFT25, FFT26]
+official_scope: []
+learning_objectives:
+  - 直積配列の住所と軸ファイバーを計算できる
+  - 任意の初期値の復元条件を使い変換済みのファイバーから補助座標を借りられる
+  - 軸とファイバーを分割しLemma 6.4の両場合の座標数と層数を証明できる
+  - 同期した操作列のゲート数を評価し異なる長さの軸に適用できる
+definitions:
+  - { id: FFT27-DEF-01, name: 直積配列の軸ファイバー }
+theorems:
+  - { id: FFT27-LEM-01, name: 軸操作列の補助座標共有と同期 }
+  - { id: FFT27-COR-01, name: 同期後の線形ゲート数評価 }
+canonical_examples: [混合基数住所, 変換済みファイバーの借用, 軸のまとまりの分割, 異なる長さの等比評価]
+problem_patterns: [FFT27-A01, FFT27-A02, FFT27-A03, FFT27-A04, FFT27-B01, FFT27-B02, FFT27-B03, FFT27-B04, FFT27-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2.5, exercises: 3, review: 1 }
