@@ -33,7 +33,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（計量比較による局所Sobolev不等式）**
 >
-> 上の計量比較を満たす座標近傍 $U$ を取る。$1\le p<n$、$p^*=np/(n-p)$ とする。任意の $u\in C_c^\infty(U)$ に対し、次が成り立つ。
+> 滑らかな $n\ge2$ 次元 Riemann 多様体の座標近傍 $U$ を取り、計量行列 $G$ が $Q\ge1$ に対して $Q^{-1}I\le G\le QI$ を満たすとする。$1\le p<n$、$p^*=np/(n-p)$ とする。任意の $u\in C_c^\infty(U)$ に対し、次が成り立つ。
 
 $$
 \|u\|_{L^{p^*}_g(U)}
@@ -72,7 +72,7 @@ $$
 
 $n\ge3$ なら $p=2$ を選んで指数 $2n/(n-2)$ を得ます。$n=2$ ではこの代入は許されません。例えば $p=4/3$ なら $p^*=4$ です。いずれも台の条件が重要であり、有限体積の領域で定数関数まで許せば勾配だけによる評価は成立しません。
 
-座標像が Euclid 球 $B_e(0,r)$ を含むとします。$B_e(0,r/2)$ 上で1、球 $B_e(0,r)$ の外で0となる滑らかな関数 $\chi$ を、固定した単位球上の関数の拡大縮小で取ります。$|\partial\chi|\le c/r$ です。$u$ が球全体で滑らかなら積 $\chi u$ に上の定理を適用でき、
+座標像が Euclid 球 $B_e(0,r)$ を含むとします。$B_e(0,r/2)$ 上で1、球 $B_e(0,r)$ にコンパクト台を持つ滑らかな関数 $\chi$ を、固定した単位球上の関数の拡大縮小で取ります。$|\partial\chi|\le c/r$ です。$u$ が球全体で滑らかなら積 $\chi u$ に上の定理を適用でき、
 
 $$
 \|u\|_{L^{p^*}_g(B_e(0,r/2))}
@@ -108,7 +108,7 @@ $$
 <!-- formal-statement-start -->
 > **系（計量比較による局所等周不等式）**
 >
-> $Q^{-1}I\le G\le QI$ を満たす座標近傍 $U$ 内に、閉包がコンパクトに含まれる滑らかな境界を持つ開領域 $E$ を取る。このとき
+> 滑らかな $n\ge2$ 次元 Riemann 多様体の、$Q\ge1$ に対して $Q^{-1}I\le G\le QI$ を満たす座標近傍 $U$ 内に、閉包がコンパクトに含まれる滑らかな境界を持つ開領域 $E$ を取る。このとき
 
 $$
 \operatorname{Vol}_g(E)^{(n-1)/n}
@@ -153,7 +153,7 @@ $$
 
 ## 3. 座標関数を方程式で選ぶ
 
-局所座標は単に点へ番号を付ける道具ですが、その番号自身に方程式を課すと計量の方程式が簡単になります。[Laplace–Beltrami 作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)を使い、符号を $\Delta_g=\operatorname{div}_g\nabla_g$ とします。関数 $f$ の Hessian の成分は $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ です。$\Gamma^k_{ij}$ は Levi-Civita 接続の Christoffel 記号です。
+局所座標は単に点へ番号を付ける道具ですが、その番号自身に方程式を課すと計量の方程式が簡単になります。[Laplace–Beltrami 作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)を使い、符号を $\Delta_g=\operatorname{div}_g\nabla_g$ とします。関数 $f$ の Hessian の成分は $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ です。$\Gamma^k_{ij}$ は [Levi-Civita 接続の Christoffel 係数](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)です。
 
 <a id="def-rcg6-harmonic-coordinates"></a>
 
@@ -197,7 +197,15 @@ $$
 \Delta_g x^k=-g^{ij}\Gamma^k_{ij}.
 $$
 
-最後の等式は Hessian の計量による跡です。全ての $k$ で左辺が0であることと右辺が0であることは同値です。
+最後の等式は Hessian の計量による跡です。実際、$\rho=\sqrt{\det G}$ の微分は $\partial_i\rho=\rho\Gamma^a_{ia}$ であり、計量両立性を逆計量に適用すると $\partial_i g^{ik}=-\Gamma^i_{ia}g^{ak}-\Gamma^k_{ia}g^{ia}$ です。従って発散形の座標表示に現れる一次係数は
+
+$$
+\rho^{-1}\partial_i(\rho g^{ik})
+=\Gamma^a_{ia}g^{ik}+\partial_i g^{ik}
+=-g^{ia}\Gamma^k_{ia}.
+$$
+
+これでも同じ式を得ます。全ての $k$ で左辺が0であることと右辺が0であることは同値です。
 <!-- proof-end -->
 
 この条件は接続係数一つ一つが0という意味ではなく、計量で縮約した $n$ 個の条件です。
@@ -234,7 +242,7 @@ L_{bij}=g_{bk}\Gamma^k_{ij}
 =\tfrac12(\partial_i g_{bj}+\partial_j g_{bi}-\partial_b g_{ij})
 $$
 
-と書きます。これは計量整合性と接続の対称性から得られる Christoffel 公式です。Ricci 成分は
+と書きます。これは計量整合性と接続の対称性から得られる [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)です。Ricci 成分は
 
 $$
 \operatorname{Ric}_{ij}
@@ -368,7 +376,7 @@ Ricci を対角化すれば各固有値の絶対値は $(n-1)K_*$ 以下であ�
 
 ### 座標球と距離球の関係
 
-上の条件を半径 $r$ で満たす座標では、その像 $D$ は $B_e(0,r/\sqrt Q)$ を含みます。実際、原点から長さ $r/\sqrt Q$ 未満の Euclid 線分を取ります。途中まで逆座標で持ち上げると、計量比較により曲線の長さは $\sqrt Q$ 倍以下、従って全体でも $r$ 未満です。もし線分が途中で $D$ を出るなら、その直前までの持ち上げは長さの残りが0へ収束する Cauchy 曲線となります。完備性で得る極限の距離は $r$ 未満なのでまだ座標近傍内にあり、逆座標を続けられます。矛盾です。
+多様体が完備であり、上の条件を半径 $r$ で満たす座標を取ったとき、その像 $D$ は $B_e(0,r/\sqrt Q)$ を含みます。実際、原点から長さ $r/\sqrt Q$ 未満の Euclid 線分を取ります。途中まで逆座標で持ち上げると、計量比較により曲線の長さは $\sqrt Q$ 倍以下、従って全体でも $r$ 未満です。もし線分が途中で $D$ を出るなら、その直前までの持ち上げは長さの残りが0へ収束する Cauchy 曲線となります。完備性で得る極限の距離は $r$ 未満なのでまだ座標近傍内にあり、逆座標を続けられます。矛盾です。
 
 この共通 Euclid 球の内部で、前半の局所 Sobolev 不等式を同じ $Q$ で使えます。
 
@@ -415,7 +423,13 @@ $$
 
 $A$ は対称で固有値が $[Q^{-1},Q]$ に入り、球が凸なので導関数の上界は Lipschitz 定数を与えます。$u$ の $H^1$ ノルムも $|u|\le Q$ と $|\partial u|\le \sqrt n L$ から一様有界です。滑らかな関数なのでコンパクト台の試験関数との部分積分によって発散形の弱方程式を満たします。
 
-そこで[局所 Lipschitz 係数の内部 H2 正則性](../../../解析系/GPDE/GPDE9/index.md#thm-gpde9-lipschitz-coefficient-h2)を外球 $B_e(0,2s)$、内球 $B_e(0,s)$、上の $A,f,u$ に適用します。その評価定数は次元、楕円性、係数の Lipschitz 上界と二球の間隔に依存し、右辺は $u$ の $H^1$ ノルムと $f$ の $L^2$ ノルムで押さえられます。全ての量が指定の定数で制御されているため結論を得ます。
+そこで[局所 Lipschitz 係数の内部 H2 正則性](../../../解析系/GPDE/GPDE9/index.md#thm-gpde9-lipschitz-coefficient-h2)を $\Omega=B_e(0,2s)$、$V=B_e(0,3s/2)$、$U=B_e(0,s)$、上の $A,f,u$ に適用します。$\overline U\subset V$、$\overline V\subset\Omega$ であり、同定理の評価は
+
+$$
+\|u\|_{H^2(U)}\le C(\|u\|_{L^2(V)}+\|f\|_{L^2(V)})
+$$
+
+です。定数は次元、楕円性、係数の Lipschitz 上界と球の選び方に依存します。全ての量が指定の定数で制御されているため結論を得ます。
 <!-- proof-end -->
 
 調和半径の共通下界があれば、半径 $r<r_0$ の座標を取り、$s=r/(4\sqrt Q)$ とすれば上の命題を使えます。$L=(Q-1)/r$ とできるためです。$H^2$ 評価だけで任意の次元の滑らかな収束は結論できません。より高階の評価には Ricci の微分の評価や高階の楕円正則性が必要です。例えば Einstein 計量の方程式 $\operatorname{Ric}=\lambda g$（$\lambda$ は定数）では右辺も計量から決まるため、追加の正則性を得るための方程式が閉じています。
@@ -505,7 +519,15 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-曲線長は $a$ 倍となるため距離球の半径も $a$ 倍になる。Laplace 作用素は $\Delta_{\widetilde g}=a^{-2}\Delta_g$ なので $\Delta_{\widetilde g}(ax^k)=a^{-1}\Delta_g x^k=0$。成分は $\widetilde G(\widetilde x)=G(\widetilde x/a)$ である。計量の倍率 $a^2$ と二つの座標基底の倍率 $a^{-1}$ が打ち消し合うからである。よって行列比較は不変で
+曲線長は $a$ 倍となるため距離球の半径も $a$ 倍になる。元の座標で $\widetilde g^{ij}=a^{-2}g^{ij}$、$\widetilde\rho=a^n\rho$ である。[Laplacian の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)へ代入すると
+
+$$
+\Delta_{\widetilde g}v
+=(a^n\rho)^{-1}\partial_i(a^{n-2}\rho g^{ij}\partial_jv)
+=a^{-2}\Delta_gv.
+$$
+
+従って $\Delta_{\widetilde g}(ax^k)=a^{-1}\Delta_g x^k=0$。成分は $\widetilde G(\widetilde x)=G(\widetilde x/a)$ である。計量の倍率 $a^2$ と二つの座標基底の倍率 $a^{-1}$ が打ち消し合うからである。よって行列比較は不変で
 
 $$
 \|\partial_{\widetilde x}\widetilde G\|_\infty
