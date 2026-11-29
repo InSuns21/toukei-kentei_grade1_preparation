@@ -1,0 +1,28 @@
+id: MORS10
+title: "臨界値の並べ替え・handle slide・交叉行列"
+volume: foundations
+status: supplementary
+prerequisites: [MORS9, ATOP42]
+official_scope: []
+learning_objectives:
+  - 下降軌道の制約と独立な台での臨界値交換の十分条件を証明できる
+  - ベルト球を避ける付着の半径方向の押し出しと順序交換を再構成できる
+  - 標構付きハンドルスライドと付着多様体の保存を説明できる
+  - 符号付き交叉行列の行と列の基本変形を導出できる
+  - 代数的交叉数と幾何的交点の条件および双対基底の変換を区別できる
+definitions:
+  - { id: MORS10-DEF-01, name: ハンドルスライド }
+  - { id: MORS10-DEF-02, name: ハンドルの交叉行列 }
+theorems:
+  - { id: MORS10-PROP-01, name: 下降軌道による臨界値順序の制約 }
+  - { id: MORS10-THM-01, name: 独立な領域での臨界値交換 }
+  - { id: MORS10-THM-02, name: ベルト球を避ける付着の交換 }
+  - { id: MORS10-THM-03, name: ハンドルスライドによる付着の保存 }
+  - { id: MORS10-PROP-02, name: スライドによる付着球のホモロジー類の加法 }
+  - { id: MORS10-THM-04, name: ハンドルスライドと交叉行列の基本変形 }
+canonical_examples: [独立な台の臨界値交換, 四次元の帯による円の接続, 球面の積の交叉, 整数行列の基本変形]
+problem_patterns: [MORS10-A01, MORS10-A02, MORS10-A03, MORS10-A04, MORS10-B01, MORS10-B02, MORS10-B03, MORS10-B04, MORS10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
