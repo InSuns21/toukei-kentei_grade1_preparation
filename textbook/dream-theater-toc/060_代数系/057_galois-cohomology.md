@@ -5,3 +5,4 @@
 2. [GCO2 inflation–restrictionとHochschild–Serre低次列](textbook/volumes/dream_thater/代数系/GCO/GCO2/index.md)
 3. [GCO3 Tateコホモロジー・Herbrand商・局所例](textbook/volumes/dream_thater/代数系/GCO/GCO3/index.md)
 4. [GCO4 Kummer理論・Brauer群・局所不変写像](textbook/volumes/dream_thater/代数系/GCO/GCO4/index.md)
+5. [GCO5 局所Tate双対性と有限加群のpairing](textbook/volumes/dream_thater/代数系/GCO/GCO5/index.md)
