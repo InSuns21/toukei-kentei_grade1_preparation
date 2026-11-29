@@ -74,7 +74,7 @@ chapters:
     title: "例外行を線形チェックから復元する符号・Vandermonde部分行列・周波数依存の例外集合、rank条件の小例。"
   - id: FFT18
     path: textbook/volumes/dream_thater/計算系/FFT/FFT18
-    status: planned
+    status: completed
     title: "一次予測では固定liftができない理由、Hermite型の二重零点、Lemma 4.4の二つの変換と補正行列を全展開。"
   - id: FFT19
     path: textbook/volumes/dream_thater/計算系/FFT/FFT19
