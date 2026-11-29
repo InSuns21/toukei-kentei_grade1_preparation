@@ -19,7 +19,7 @@ chapters:
     title: "Tateコホモロジー・Herbrand商・局所例"
   - id: GCO4
     path: textbook/volumes/dream_thater/代数系/GCO/GCO4
-    status: planned
+    status: completed
     title: "Kummer理論・Brauer群・局所不変写像"
   - id: GCO5
     path: textbook/volumes/dream_thater/代数系/GCO/GCO5
