@@ -24,7 +24,7 @@
 
 <!-- definition-example-end -->
 
-被覆の公理を確認します。恒等射の像は全体です。被覆を $V\to U$ に沿って引き戻すと、[エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change)により $V\times_U U_i\to V$ はエタールです。
+被覆の公理を確認します。恒等射の像は全体です。被覆を $V\to U$ に沿って引き戻すと、[エタール射の引き戻しによる保存](../ETO1/index.md#prop-eto1-base-change)により $V\times_U U_i\to V$ はエタールです。
 
 点 $v\in V$ の像を $u$ とし、その上の点 $u_i\in U_i$ を取ります。[アフィンファイバー積の構成](../../AG/AG3-05/index.md#thm-ag3-05-affine-product)により、この二点の上には次の環のスペクトルから得る点があります。
 
@@ -250,7 +250,7 @@ $$
 
 例えば $X=\operatorname{Spec}k[t]$ では、$t=0$ の点と $t$ が単元となる開部分を分けられます。こうした有限個の部分ごとの振る舞いを記録するのが構成可能性です。ここでは Noetherian スキーム（有限個のアフィン開で覆え、各座標環の任意のイデアルが有限生成であるもの）に限定します。
 
-任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはスキームの射に付随する逆像層です。一般構成は Stacks Project, [The étale topos §59.21](https://stacks.math.columbia.edu/tag/04HP) を引用し、本講で必要なのはエタール対象 $Y$ の場合です。このとき [スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change) によって
+任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはスキームの射に付随する逆像層です。一般構成は Stacks Project, [The étale topos §59.21](https://stacks.math.columbia.edu/tag/04HP) を引用し、本講で必要なのはエタール対象 $Y$ の場合です。このとき [スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change) によって
 
 $$
 i^{-1}h_Y\simeq h_{Y\times_X Z}.
@@ -272,7 +272,7 @@ $$
 
 **定義の確認。** $X=\operatorname{Spec}k[t]$、$Y=D(t)$ とし、開埋込みが表す層 $h_Y$ を取ります。分割は $D(t)$ と閉点 $Z=V(t)=\operatorname{Spec}k$ の二つです。
 
-前者への[スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)では $Y\times_X D(t)=D(t)$、後者では
+前者への[スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change)では $Y\times_X D(t)=D(t)$、後者では
 
 $$
 k[t,t^{-1}]\otimes_{k[t]}k
@@ -410,7 +410,11 @@ $Y\to X$ はエタールとする。同じ幾何点 $\bar x$ の二近傍で切�
 <!-- solution-start -->
 **詳細解答**
 
-$W=U\times_X V$ とその幾何点 $(\bar u,\bar v)$ を取る。$W$ は[エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change)と合成でエタール。二写像 $s p_1,t p_2$ による $W\to Y\times_X Y$ を作る。対角射はエタール射の性質から開埋込みであるため、その逆像 $W'$ は開部分。持ち上げでは二写像が同じなので $W'$ は指定幾何点を含む。$W'\to U,V$ は持ち上げを保存し、切断がそこで一致するため[茎の定義](#def-eto3-geometric-stalk)から同値である。
+$W=U\times_X V$ とその幾何点 $(\bar u,\bar v)$ を取る。$W$ は[エタール射の引き戻しによる保存](../ETO1/index.md#prop-eto1-base-change)と合成でエタール。
+
+二写像 $s p_1,t p_2$ によって $W\to Y\times_X Y$ を作る。対角射はエタール射の性質から開埋込みであるため、その逆像 $W'$ は開部分である。
+
+持ち上げでは二写像が同じなので $W'$ は指定幾何点を含む。$W'\to U,V$ は持ち上げを保存し、切断がそこで一致するため[茎の定義](#def-eto3-geometric-stalk)から同値である。
 <!-- solution-end -->
 
 ### ETO3-C1 二つの部分での構成可能性
@@ -438,7 +442,7 @@ $$
 
 実際 $2\theta$ が単元なので二根は単元差を持ち、任意の組 $(a,b)$ に対し $(a+b)/2+(a-b)S/(2\theta)$ が指定の評価を与える。評価の核は二つの互いに素な一次因子の積のイデアルなので同型。したがって $Y$ 上では二元定数層になる。
 
-$V(t)$ では $t=0$ と $t^{-1}t=1$ が両立しないので[スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)を行った環は零環、従って空スキームを表す層、すなわち空集合の定数層になる。
+$V(t)$ では $t=0$ と $t^{-1}t=1$ が両立しないので[スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change)を行った環は零環、従って空スキームを表す層、すなわち空集合の定数層になる。
 
 設問3。[エタール対象が表す層の茎](#prop-eto3-representable-stalk)から $D(t)$ の幾何点では $t$ の値 $c\ne0$ に対し $T^2=c$ の二つの異なる根があり、茎は二元。$V(t)$ では空集合である。有限局所定数な二部分は互いに素で全体を覆い、局所閉であるから[構成可能エタール層](#def-eto3-constructible)である。
 
