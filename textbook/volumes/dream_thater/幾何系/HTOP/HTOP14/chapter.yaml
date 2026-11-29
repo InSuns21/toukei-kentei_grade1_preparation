@@ -2,7 +2,7 @@ id: HTOP14
 title: "J準同型・安定ホモトピーと球面の微分構造への接続"
 volume: foundations
 status: supplementary
-prerequisites: [HTOP9, HTOP13, LIE3, HTOP1, HTOP7, HTOP8]
+prerequisites: [HTOP9, HTOP13, LIE3, HTOP1, HTOP7, HTOP8, MORS4, IWA14]
 official_scope: []
 learning_objectives:
   - 直交群の一点コンパクト化への作用と懸垂の整合性を示せる

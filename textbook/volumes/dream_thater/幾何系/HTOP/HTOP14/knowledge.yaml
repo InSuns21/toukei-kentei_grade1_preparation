@@ -1,7 +1,7 @@
 chapter: HTOP14
 scope: dream-theater
 coverage: complete
-prerequisites: [HTOP9, HTOP13, LIE3, HTOP1, HTOP7, HTOP8]
+prerequisites: [HTOP9, HTOP13, LIE3, HTOP1, HTOP7, HTOP8, MORS4, IWA14]
 forward_references: []
 concepts:
   - id: htop.orthogonal-sphere-action
@@ -43,14 +43,14 @@ concepts:
     name: 安定J準同型の像の計算
     kind: theorem
     introduction: formal
-    requires: [htop.stable-j]
+    requires: [htop.stable-j, number-theory.iwa14-bernoulli]
   - id: htop.stable-normal-framing
     name: 法束の安定フレーム付け
     kind: definition
     introduction: formal
-    requires: [geometry.vector-bundle, htop.stable-bundle-equivalence]
+    requires: [mors.normal-framing, htop.stable-bundle-equivalence]
   - id: htop.framing-change
     name: フレーム変更とJ準同型の像
     kind: theorem
     introduction: formal
-    requires: [htop.stable-normal-framing, htop.stable-j]
+    requires: [htop.stable-normal-framing, htop.stable-j, mors.framing-product]
