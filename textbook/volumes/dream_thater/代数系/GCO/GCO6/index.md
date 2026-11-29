@@ -199,7 +199,7 @@ $$
 \mathbb R^\times/N\mathbb C^\times=\mathbb R^\times/\mathbb R_{>0}.
 $$
 
-実素点の不変写像は $-1$ の類を $1/2+\mathbb Z$ に送る。
+実素点の局所不変写像は $-1$ の類を $1/2+\mathbb Z$ に送る。
 
 実素点の修正群のカップ積による完全性は Milne I §2 Theorem 2.13(a) を引用する。有限素点では[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) を用い、複素素点では両群とも零である。
 
@@ -223,7 +223,7 @@ $$
 M\longrightarrow (M^D)^D,\qquad m\longmapsto(\phi\mapsto\phi(m)).
 $$
 
-非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になる。評価写像を $\operatorname{ev}$ と書けば、作用の定義から
+非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になる。評価写像を $\operatorname{ev}$ と書く。Cartier 双対の Galois 作用の式を代入すると
 
 $$
 (g\operatorname{ev}(m))(\phi)
