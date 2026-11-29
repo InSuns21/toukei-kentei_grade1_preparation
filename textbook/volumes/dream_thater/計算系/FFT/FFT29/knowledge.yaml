@@ -1,0 +1,21 @@
+chapter: FFT29
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT28, FLD3]
+forward_references: []
+concepts:
+  - id: finite-fourier.shifted-prime-selection
+    name: 小さい素因数を持つシフト素数の選定
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: finite-fourier.root-extension-bound
+    name: 標数別の根を含む体拡大の次数評価
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: finite-fourier.prime-axis-sizing
+    name: 素数軸と再帰サイズの選定
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.shifted-prime-selection, finite-fourier.root-extension-bound, finite-fourier.jet-length-selection]
