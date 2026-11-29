@@ -27,7 +27,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco4-roots -->
-**定義の確認。** $K=\mathbb Q$、$n=4$ なら $\mu_4=\{1,i,-1,-i\}$。積と逆元で閉じ、各元を固定する部分群は有限拡大 $\mathbb Q(i)$ の固定群を含むので開である。複素共役は $i\mapsto-i$ と作用する。従って係数群は巡回群だが作用は自明とは限らない。
+**定義の確認**： $K=\mathbb Q$、$n=4$ なら $\mu_4=\{1,i,-1,-i\}$。積と逆元で閉じ、各元を固定する部分群は有限拡大 $\mathbb Q(i)$ の固定群を含むので開である。複素共役は $i\mapsto-i$ と作用する。従って係数群は巡回群だが作用は自明とは限らない。
 <!-- definition-example-end -->
 
 $a\in K^\times$ の $n$ 乗根 $b$ を選ぶ。$g(a)=a$ だから $g(b)/b$ は $\mu_n$ に属する。これを一次の類へ送ると、$b$ の選び方も $a$ に $n$ 乗元を掛けた違いも忘れることができる。
@@ -97,7 +97,7 @@ $c(g)^n=1$ より $g(b^n)=b^n$、従って $a=b^n\in K^\times$。これが求め
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco4-central-simple -->
-**定義の確認。** $A=M_2(K)$ は次元4で、行列積は結合的、単位元は $I_2$。$E_{ij}$ を位置 $(i,j)$ だけ1の行列とする。
+**定義の確認**： $A=M_2(K)$ は次元4で、行列積は結合的、単位元は $I_2$。$E_{ij}$ を位置 $(i,j)$ だけ1の行列とする。
 
 $E_{11}$ と可換なら非対角成分が零、さらに $E_{12}$ と可換なら対角成分が等しいので中心は $KI_2$。
 
@@ -128,7 +128,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco4-brauer -->
-**定義の確認。** $M_2(K)$ と $K$ は $r=1,s=2$ で同値なので同じ零類である。
+**定義の確認**： $M_2(K)$ と $K$ は $r=1,s=2$ で同値なので同じ零類である。
 
 $M_2(K)\otimes_K M_3(K)\simeq M_6(K)$ は基底 $E_{ij}\otimes E_{kl}$ を行列単位 $E_{(i,k),(j,l)}$ に送る同型であり、積の添字条件も一致する。よって零類同士の和も零類。
 
@@ -184,7 +184,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco4-cyclic-algebra -->
-**定義の確認。** $E=\mathbb Q_3(i)$、$i^2=-1$、$s(i)=-i$、$a=3$ とする。$E\oplus Eu$ に $u^2=3,ui=-iu$ を入れる。積は
+**定義の確認**： $E=\mathbb Q_3(i)$、$i^2=-1$、$s(i)=-i$、$a=3$ とする。$E\oplus Eu$ に $u^2=3,ui=-iu$ を入れる。積は
 $$
 (x+yu)(z+wu)=xz+3y s(w)+(xw+y s(z))u.
 $$
@@ -258,13 +258,15 @@ $$
 以上と [二次Galoisコホモロジーとの同定](#thm-gco4-brauer-cohomology) により結論を得る。
 <!-- proof-end -->
 
-$K=\mathbb Q_3$、$E=K(i)$ は非分岐二次拡大である。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) から $N(E^\times)=3^{2\mathbb Z}\mathbb Z_3^\times$。従って $a=3$ の代数の類は非零、$a=9$ の類は零、$a=2$ の類も零である。一次の Hilbert 90 の消滅と二次の非零類は矛盾しない。
+$K=\mathbb Q_3$、$E=K(i)$ は [非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) の例にある非分岐二次拡大である。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) から $N(E^\times)=3^{2\mathbb Z}\mathbb Z_3^\times$。従って $a=3$ の代数の類は非零、$a=9$ の類は零、$a=2$ の類も零である。一次の Hilbert 90 の消滅と二次の非零類は矛盾しない。
 
 ## 4. 局所体で二次の障害を一つの数にする
 
 以下、局所体は有限剰余体を持つ非 Archimedes 完備離散付値体とする。付値 $v_K:K^\times\to\mathbb Z$ は一様化元 $\pi_K$ に対し $v_K(\pi_K)=1$ と正規化する。有理数を整数の差で同一視した加法群 $\mathbb Q/\mathbb Z$ では、例えば $1/3$ と $4/3$ は同じ元であり、$1/3$ の位数は3である。
 
-非分岐 $d$ 次拡大では [算術的 Frobenius](../../ANF/ANF15/index.md#def-anf15-arithmetic-frobenius) が標準の生成元であり、ノルム商は付値を $d$ で割った余りで判定できる。従って巡回代数の類に $v_K(a)/d$ を対応させたい。
+$K/\mathbb Q_p$ が有限拡大なら、[非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により非分岐 $d$ 次拡大には標準の生成元がある。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) では付値を $d$ で割った余りが障害を表した。
+
+従って巡回代数の類に $v_K(a)/d$ を対応させたい。次の外部定理は正標数の局所体も含み、この対応を Brauer 群全体へ拡張する。
 
 <a id="thm-gco4-local-invariant"></a>
 
@@ -304,7 +306,15 @@ $$
 =v_K(a)\left\lfloor\frac{i+j}d\right\rfloor.
 $$
 
-従って $F$ での値は $v_K(a)/d+\mathbb Z$ になる。非分岐ノルム商により、$a$ をノルム倍してもこの値は変わらず、零になる条件もノルム条件に一致する。一般の局所体上の全 Brauer 類が非分岐層から来ることは引用定理の深い部分であり、有限巡回群の周期性だけからは従わない。
+従って $F$ での値は $v_K(a)/d+\mathbb Z$ になる。非分岐拡大では $v_E|_K=v_K$ であり、$b\in E^\times$ の各共役の付値は等しい。従って
+
+$$
+v_K(N_{E/K}(b))=\sum_{j=0}^{d-1}v_E(F^j(b))=d\,v_E(b).
+$$
+
+よって $a$ をノルム倍しても値は変わらない。逆に値が零なら、引用した同型の単射性により Brauer 類は零であり、[巡回代数とノルム商](#thm-gco4-cyclic-norm) により $a$ はノルムである。
+
+一般の局所体上の全 Brauer 類が非分岐層から来ることは引用定理の深い部分であり、有限巡回群の周期性だけからは従わない。
 
 <a id="thm-gco4-corestriction"></a>
 
@@ -444,14 +454,14 @@ $L/K$ が次数6の有限分離局所拡大で、$\operatorname{inv}_K(\alpha)=5
 <!-- solution-start -->
 **詳細解答。** [局所不変写像](#thm-gco4-local-invariant) より制限は $6\cdot5/12=5/2=1/2+\mathbb Z$。[局所不変写像と余制限](#thm-gco4-corestriction) より余制限も $1/2+\mathbb Z$。
 
-制限の核は $6r\in\mathbb Z$ となる剰余類全体、すなわち $j/6+\mathbb Z$（$j=0,\ldots,5$）の6元である。余制限は不変写像の下で恒等だから単射かつ全射である。
+制限の核は $6r\in\mathbb Z$ となる剰余類全体、すなわち $j/6+\mathbb Z$（$j=0,\ldots,5$）の6元である。余制限は [局所不変写像](#thm-gco4-local-invariant) による座標表示では恒等写像なので、単射かつ全射である。
 <!-- solution-end -->
 
 ### GCO4-C01 ノルム商・局所不変量・塔の整合性
 
 - Level: C
 
-$K$ を非 Archimedes 局所体、$E/K$ を非分岐12次拡大、$F$ を算術的 Frobenius とし、$a=\pi_K^8u$（$u$ は単元）とする。$\alpha=[(E/K,F,a)]$ とおく。
+$K/\mathbb Q_p$ を有限拡大、$E/K$ を非分岐12次拡大、$F$ を算術的 Frobenius とし、$a=\pi_K^8u$（$u$ は単元）とする。$\alpha=[(E/K,F,a)]$ とおく。
 
 1. $\alpha$ の局所不変量と位数を求め、$a$ がノルムか判定せよ。
 2. $L/K$ を非分岐4次拡大、$T/L$ を非分岐3次拡大とするとき、各制限の不変量を求めよ。
