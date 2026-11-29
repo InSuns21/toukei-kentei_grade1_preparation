@@ -8,7 +8,7 @@
 
 例えば平面の円板の面積は $\pi R^2$、半径1の球面上の測地円板の面積は $2\pi(1-\cos R)$（$0<R<\pi$）です。球面では遠くへ進むと経線が再び集まり、最後には反対側の極へ到達します。極座標の積分をそのまま無限に続けることはできません。平坦な円柱でも、曲率は0なのに円周を半周した点で最短経路が合流します。
 
-以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では正の密度 $\sqrt{\det(g_{ij})}$ を Lebesgue 測度に掛けて体積を測ります。向き付け不可能な多様体でも絶対値を用いるこの密度は座標間で整合します。$d=n-1$ と略記します。
+以下、$(M,g)$ は連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$p\in M$ を固定します。$B_g(p,R)=\{q:d_g(p,q)<R\}$ は開距離球、$V_p(R)$ はその Riemann 体積です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) に従い、局所座標では係数 $\sqrt{\det(g_{ij})}$ （正の値）を Lebesgue 測度に掛けて体積を測ります。向き付け不可能な多様体でも絶対値を用いるこの密度は座標間で整合します。$d=n-1$ と略記します。
 
 $S_p=\{u\in T_pM:g_p(u,u)=1\}$ は接空間の単位球面です。接空間の内積が誘導する球面の面積要素を $d\sigma(u)$、その全面積を $\omega_d$ とします。ここで $\omega_d$ は球面の面積であり、単位球の体積ではありません。
 
@@ -97,13 +97,13 @@ $$
 G=\{(t,u):0<t=c_p(u)<\infty\}
 $$
 
-も Borel 集合です。各 $u$ に対する $t$ の切片は空集合または一点なので、一次元 Lebesgue 測度は0です。[Tonelli の定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) を $G$ の指示関数に適用します。球面の面積測度は有限、半直線の Lebesgue 測度は $\sigma$ 有限なので積測度を作れます。結果は
+も Borel 集合です。各 $u$ に対する切断 $G_u=\{t:(t,u)\in G\}$ は空集合または一点なので、一次元 Lebesgue 測度 $\mathcal L^1(G_u)$ は0です。球面の面積測度は有限、半直線の Lebesgue 測度は $\sigma$ 有限なので積測度を作れます。[切断測度公式](../../../解析系/F0/F0-00D2C/index.md#lem-section-measure) を適用すると
 
 $$
-\int_{S_p}\int_0^\infty {\bf1}_G(t,u)\,dt\,d\sigma(u)=0.
+(\mathcal L^1\times\sigma)(G)=\int_{S_p}\mathcal L^1(G_u)\,d\sigma(u)=0.
 $$
 
-この零集合を $F$ で写しても体積は0である理由を補います。滑らかな写像を始域・終域の局所座標で表し、始域の小さい閉立方体上に制限すれば微分が有界です。線分に沿って積分すると、座標表示はある有限定数 $L$ の Lipschitz 写像になります（距離を高々 $L$ 倍に伸ばすという意味です）。
+この零集合を $F$ で写しても体積は0である理由を補います。滑らかな写像を始域・終域の局所座標で表し、始域の小さい閉立方体上に制限すれば微分が有界です。線分に沿って積分すると、座標表示はある有限定数 $L\ge1$ の Lipschitz 写像になります（距離を高々 $L$ 倍に伸ばすという意味です）。
 
 零集合を一辺 $a_j$ の立方体で覆い、$\sum_j a_j^n$ を任意に小さくできます。各立方体の像の直径は高々 $L\sqrt n\,a_j$ なので、一辺 $2L\sqrt n\,a_j$ の立方体で覆えます。像を覆う体積の和は
 
@@ -139,7 +139,7 @@ $$
 
 定断面曲率 $k$ の標準模型は、$k>0$ では半径 $1/\sqrt{k}$ の球面、$k=0$ では Euclid 空間、$k<0$ では単連結の標準双曲空間です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) によって $R_t=kI_d$ なので、[放射 Jacobi テンソルの定義](../RCG3/index.md#def-rcg3-jacobi-tensor) の初期値問題に $J=s_k I_d$ を代入すると方程式と両初期条件を満たします。解の一意性からこれが模型のテンソルです。
 
-球面の最短測地線は大円の短い方の弧なので、切断時刻は反対側の極に達する $L_k$ です。Euclid 空間は直線が常に最短、双曲空間は [Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard) と最短測地線の存在から全方向で切断時刻が無限大です。その模型の球体積は [極座標の体積積分公式](#prop-rcg4-polar-volume) によって
+球面の最短測地線は大円の短い方の弧なので、切断時刻は反対側の極に達する $L_k$ です。Euclid 空間は直線が常に最短、双曲空間は [Cartan--Hadamard の定理](../../GEO/GEO18/index.md#thm-geo18-cartan-hadamard) と最短測地線の存在から全方向で切断時刻が無限大です。その模型の球体積は [測地極座標の体積積分公式](#prop-rcg4-polar-volume) によって
 
 $$
 v_k(R)=\omega_d\int_0^{\min(R,L_k)}s_k(t)^d\,dt
@@ -196,7 +196,7 @@ $$
 
 と置きます。切断時刻で正から0への落ち込みしかないので、各方向で $Q$ は非増加かつ $0\le Q\le1$ です。定義により可測です。
 
-**球体積比。** $h(t)=\omega_d^{-1}\int_{S_p}Q(t,u)\,d\sigma(u)$ と置きます。点ごとの不等式を積分すれば $h$ は非増加かつ $0\le h\le1$ です。$0<R<L_k$ では [極座標の体積積分公式](#prop-rcg4-polar-volume) によって
+**球体積比。** $h(t)=\omega_d^{-1}\int_{S_p}Q(t,u)\,d\sigma(u)$ と置きます。点ごとの不等式を積分すれば $h$ は非増加かつ $0\le h\le1$ です。$0<R<L_k$ では [測地極座標の体積積分公式](#prop-rcg4-polar-volume) によって
 
 $$
 \frac{V_p(R)}{v_k(R)}
@@ -338,7 +338,7 @@ $$
 
 [Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) によれば、計量の行列式は $\lambda^{2n}$ 倍、体積密度は $\lambda^n$ 倍です。同じ集合上で積分すれば体積の式が従います。
 
-[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) で逆計量の係数は $\lambda^{-2}$ 倍、計量の各偏微分は $\lambda^2$ 倍になります。二つの倍率が相殺するので接続は不変です。[曲率作用素の定義](../../GEO/GEO16/index.md#def-geo16-curvature) により曲率作用素 $R(X,Y)Z$ も不変です。
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) で逆計量の係数は $\lambda^{-2}$ 倍、計量の各偏微分は $\lambda^2$ 倍になります。二つの倍率が相殺するので接続は不変です。[Riemann 曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) により曲率作用素 $R(X,Y)Z$ も不変です。
 
 $g$ の正規直交基底を $e_i$ とすると $\widetilde e_i=e_i/\lambda$ は $\widetilde g$ の正規直交基底です。[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) にこれを代入すると
 
@@ -376,7 +376,7 @@ $$
 四次元 Euclid 空間の単位三次元球面の面積を $\omega_3=2\pi^2$ として、放射体積密度と半径2の球体積を求めよ。
 
 <!-- solution-start -->
-$d=3$ で曲率行列は0です。[放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) は $J=tI_3$ なので [放射体積密度](#def-rcg4-polar-density) は $D_p=t^3$。切断時刻は無限大です。[極座標の体積積分公式](#prop-rcg4-polar-volume) から
+$d=3$ で曲率行列は0です。[放射 Jacobi テンソル](../RCG3/index.md#def-rcg3-jacobi-tensor) は $J=tI_3$ なので [放射体積密度](#def-rcg4-polar-density) は $D_p=t^3$。切断時刻は無限大です。[測地極座標の体積積分公式](#prop-rcg4-polar-volume) から
 
 $$
 V_p(2)=2\pi^2\int_0^2 t^3\,dt
@@ -394,7 +394,9 @@ $$
 半径2の標準二次元球面で、中心を一点に固定する。半径 $\pi$ と $3\pi$ の開距離球の面積を求めよ。
 
 <!-- solution-start -->
-$k=1/4$、$d=1$、切断時刻は反対側の極へ達する $2\pi$ です。$s_k(t)=2\sin(t/2)$ なので [極座標の体積積分公式](#prop-rcg4-polar-volume) により $R\le2\pi$ では
+$k=1/4$、$d=1$、切断時刻は反対側の極へ達する $2\pi$ です。$s_k(t)=2\sin(t/2)$ です。
+
+[測地極座標の体積積分公式](#prop-rcg4-polar-volume) により $R\le2\pi$ では
 
 $$
 V_p(R)=2\pi\int_0^R 2\sin(t/2)\,dt
@@ -412,7 +414,7 @@ $R=\pi$ なら $8\pi$。$R=3\pi$ では上端を $2\pi$ に止めるので $V_p(
 断面曲率 $-4$ の標準双曲面の半径 $R>0$ の球体積を求め、小半径で Euclid 面積との比が1に近づくことを示せ。
 
 <!-- solution-start -->
-$d=1$、比較関数は $s_{-4}(t)=\sinh(2t)/2$ で、切断時刻は無限大です。[極座標の体積積分公式](#prop-rcg4-polar-volume) より
+$d=1$、比較関数は $s_{-4}(t)=\sinh(2t)/2$ で、切断時刻は無限大です。[測地極座標の体積積分公式](#prop-rcg4-polar-volume) より
 
 $$
 v_{-4}(R)=2\pi\int_0^R \frac{\sinh(2t)}2\,dt
@@ -517,10 +519,10 @@ $$
 2. 密度 $D=t$ を $0<t<c(\theta)$ で使うとき、半径3までの積分値を求めよ。
 
 <!-- solution-start -->
-(1) $c$ は連続なのでグラフは Borel 可測です。各 $\theta$ に対する時刻の切片は一点 $\{2+\cos\theta\}$ で長さ0です。非負の指示関数に [Tonelli の定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) を適用すれば
+(1) $c$ は連続なのでグラフは Borel 可測です。各 $\theta$ に対する切断 $G_\theta=\{2+\cos\theta\}$ は一点なので長さ0です。[切断測度公式](../../../解析系/F0/F0-00D2C/index.md#lem-section-measure) を適用すれば
 
 $$
-\int_0^{2\pi}\int_0^\infty {\bf1}_G(t,\theta)\,dt\,d\theta
+\mathcal L^2(G)=\int_0^{2\pi}\mathcal L^1(G_\theta)\,d\theta
 =\int_0^{2\pi}0\,d\theta=0.
 $$
 
@@ -553,7 +555,11 @@ $$
 (h(t)-h(s))w(t)w(s)\,ds\,dt=0.
 $$
 
-$h$ は非増加で $t<s$ なので被積分関数は非負です。$w$ は正ですから $h(t)=h(s)$ が積測度に関してほとんど至る所で成立します。[Fubini の定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) により、ある $s_0\in(r,R)$ を固定しても $h(t)=h(s_0)$ がほとんどすべての $t\in(0,r)$ で成立します。その定数を $b$ とします。逆順の積分では、ほとんどすべての $s\in(r,R)$ についてほとんどすべての $t\in(0,r)$ と等しいので、$h(s)=b$ です。よって $(0,R)$ のほとんど至る所で一定です。
+$h$ は非増加で $t<s$ なので被積分関数は非負です。$w$ は正ですから $h(t)=h(s)$ が積測度に関してほとんど至る所で成立します。
+
+[Fubini の定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) により、ある $s_0\in(r,R)$ を固定しても $h(t)=h(s_0)$ がほとんどすべての $t\in(0,r)$ で成立します。その定数を $b$ とします。
+
+逆順の積分では、ほとんどすべての $s\in(r,R)$ についてほとんどすべての $t\in(0,r)$ に対して $h(s)=h(t)$ので、$h(s)=b$ です。よって $(0,R)$ のほとんど至る所で一定です。
 
 (2) 第3節の初期極限 $h(t)\to1$ を用います。$h(t)=b$ を満たす時刻を各 $(0,\min(r,1/j))$ から一つずつ取れば、それらは0に近づくので $b=1$ です。体積積分公式の分子と分母が一致し $V_p(R)=v_k(R)$。[Bishop–Gromov 体積比較定理の等号条件](#thm-rcg4-bishop-gromov) により、半径 $R$ の開球は模型球と等長です。
 
