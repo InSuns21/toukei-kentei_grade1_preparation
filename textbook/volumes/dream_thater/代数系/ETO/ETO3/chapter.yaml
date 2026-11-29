@@ -1,0 +1,29 @@
+id: "ETO3"
+title: "小エタールsite・層・構成可能層"
+volume: "foundations"
+status: supplementary
+prerequisites: [ETO2, CATB5-04]
+official_scope: []
+learning_objectives:
+  - 小エタールsiteの対象・射・被覆を定義し被覆の安定性を説明できる
+  - ファイバー積を用いたエタール被覆による層条件を証明し根の貼り合わせを計算できる
+  - 幾何点での茎を共通細分から構成しエタール対象が表す層の茎を計算できる
+  - 幾何点の茎による層の同型判定を適用できる
+  - 定数層と有限局所定数層を区別し根の層の局所定数性を確認できる
+  - 構成可能エタール層を有限分割で判定し局所定数性との違いを説明できる
+definitions:
+  - { id: ETO3-DEF-01, name: "小エタールsite" }
+  - { id: ETO3-DEF-02, name: "エタール層の幾何点での茎" }
+  - { id: ETO3-DEF-03, name: "エタール定数層" }
+  - { id: ETO3-DEF-04, name: "有限局所定数エタール層" }
+  - { id: ETO3-DEF-05, name: "構成可能エタール層" }
+theorems:
+  - { id: ETO3-THM-01, name: "エタール被覆による層条件" }
+  - { id: ETO3-THM-02, name: "エタール対象が表す層の茎" }
+  - { id: ETO3-THM-03, name: "幾何点の茎による層の同型判定" }
+canonical_examples: [平方根の貼り合わせ, 非連結な対象上の定数層, 開部分が表す構成可能層]
+problem_patterns: [ETO3-A1, ETO3-A2, ETO3-A3, ETO3-A4, ETO3-A5, ETO3-B1, ETO3-B2, ETO3-B3, ETO3-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 5, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 2 }
