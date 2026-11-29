@@ -1,0 +1,30 @@
+id: HTOP13
+title: "ベクトル束の分類空間・安定束・KO理論の入口"
+volume: foundations
+status: supplementary
+prerequisites: [GBG4, HTOP4, HTOP9]
+official_scope: []
+learning_objectives:
+  - Grassmann多様体の射影表示と同語反復束の局所自明化を説明できる
+  - 分類写像と補束の構成を導出できる
+  - 安定同値と束の差の群構造を証明できる
+  - 被約群と階数の直和分解を導出できる
+  - 円周上の実束と複素束を比較してKO群とK群を計算できる
+definitions:
+  - { id: HTOP13-DEF-01, name: Grassmann多様体 }
+  - { id: HTOP13-DEF-02, name: Grassmann多様体の同語反復束 }
+  - { id: HTOP13-DEF-03, name: ベクトル束の安定同値 }
+  - { id: HTOP13-DEF-04, name: ベクトル束のGrothendieck群とKO群 }
+theorems:
+  - { id: HTOP13-THM-01, name: ベクトル束のGrassmann分類 }
+  - { id: HTOP13-THM-02, name: ベクトル束の自明束内の補束 }
+  - { id: HTOP13-THM-03, name: 束の差の群構造 }
+  - { id: HTOP13-THM-04, name: 安定束と被約群の対応 }
+  - { id: HTOP13-THM-05, name: 円周上のベクトル束の分類 }
+  - { id: HTOP13-THM-06, name: 円周のKO群とK群 }
+canonical_examples: [直交射影, Möbius直線束, 円周のKO群]
+problem_patterns: [HTOP13-A1, HTOP13-A2, HTOP13-A3, HTOP13-A4, HTOP13-B1, HTOP13-B2, HTOP13-B3, HTOP13-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
