@@ -13,19 +13,29 @@ $$
 
 ## 1. 行列を使ってクエリをまとめる
 
-素数 $\ell$ と複素原始 $\ell$ 乗根 $\zeta$ を固定し、$R_\ell=\mathbb Z[1/\ell,\zeta]$ とします。可換 $R_\ell$ 代数 $A$ 上で、有限添字集合 $E$ により添字付けられた配列を一行とします。$N=|E|$ と書きます。
+素数 $\ell$ と複素 [原始 $\ell$ 乗根](../FFT1/index.md#def-fft1-primitive-root) $\zeta$ を固定し、$R_\ell=\mathbb Z[1/\ell,\zeta]$ とします。[共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) と同じ係数環を使います。可換 $R_\ell$ 代数 $A$ とは、単位元を保つ環準同型 $R_\ell\to A$ が指定された可換環です。係数の像も同じ記号で書きます。
+
+有限非空添字集合 $E$ により添字付けられた配列を一行とし、$N=|E|$ と書きます。
 
 [共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) の設定を引き継ぎます。可逆な線形変換 $\mathcal S$ によって各 $Q_j$ が同時に対角表示され、周波数 $\nu$ における倍率が $q_j(\nu)=\zeta^{k_j(\nu)}$ であるとします。$W$ 行の入力を $X=(X_1,\ldots,X_W)$ とし、各 $X_i$ は $A^N$ の任意の元です。
 
 各行にクエリを作用させ、それから行同士を固定係数で混ぜる一段の演算として扱います。行方向と配列方向の作用を分けて指定できる行列が必要です。原論文では、この一段を pencil stage と呼んでいます。$I_N$ は配列添字側の恒等行列です。
+
+ここで行列のKronecker積を導入します。[テンソルのKronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) では二つの基底番号を組にして係数を掛けました。本講の $\otimes$ は、その係数表示を可換環上の行列にも用いる記法です。$B$ が $W$ 次、$C$ が $N$ 次の正方行列なら、行・列をそれぞれ $(i,e),(r,f)$ と番号付けし、
+
+$$
+(B\otimes C)_{(i,e),(r,f)}=B_{ir}C_{ef}
+$$
+
+と定めます。従って $(i,r)$ ブロックは $B_{ir}C$ であり、全体は $WN$ 次です。体上のテンソルの定理を一般の環へ仮定なしに移すのではなく、この成分式を使います。
 
 <a id="def-fft16-pencil"></a>
 
 <!-- formal-statement-start -->
 > **定義（クエリの行列pencil）**
 >
-> 可換環 $A$ 上の $N$ 次正方行列 $Q_1,\ldots,Q_m$、整数 $\ell\ge2$、正整数 $W$ をとる。
-> 行係数行列 $A_0,A_{ja}$ を $W$ 次正方行列とする。クエリの行列pencil は次の $WN$ 次正方行列である。
+> 単位元を持つ可換環 $A$、正整数 $N,m,W$、整数 $\ell\ge2$ をとり、$Q_1,\ldots,Q_m$ を $A$ 上の $N$ 次正方行列とする。
+> 行係数行列 $A_0,A_{ja}$（$1\le j\le m,\ 1\le a<\ell$）を $A$ 上の $W$ 次正方行列とする。クエリの行列pencil は次の $WN$ 次正方行列である。
 
 $$
 M=A_0\otimes I_N+
@@ -33,7 +43,7 @@ M=A_0\otimes I_N+
 $$
 <!-- formal-statement-end -->
 
-ここで二つの行列の積記号 $\otimes$ は [テンソルのKronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) に対応するブロック行列を表します。$(i,r)$ ブロックは係数 $(A_{ja})_{ir}$ を $Q_j^a$ に掛けたものです。このため第 $i$ 出力行は
+上の成分式により、第 $i$ 出力行は
 
 $$
 (MX)_i=\sum_{r=1}^W(A_0)_{ir}X_r
@@ -52,7 +62,7 @@ A_1=\begin{pmatrix}0&0\\1&0\end{pmatrix},
 \qquad A_2=\begin{pmatrix}0&1\\0&0\end{pmatrix}
 $$
 
-を $A_{11},A_{21}$ とし、$A_0=0$ とします。このとき $M(X_1,X_2)=(Q_2X_2,Q_1X_1)$ です。再び作用させると $(Q_2Q_1X_1,Q_1Q_2X_2)$ になります。共通スペクトル座標での積の倍率は可換なので、両行が $Q_1Q_2$ を受け取ります。
+を $A_{11},A_{21}$ とし、$A_0=0$ とします。各係数は $A$ の元です。
 
 $Q_1,Q_2$ は配列側の $N$ 次正方行列であり、上の行係数は両方とも2次正方行列です。$\ell=2$ なので和に現れる指数は $a=1$ だけです。実際、定義の式に代入すれば
 
@@ -60,18 +70,43 @@ $$
 M=\begin{pmatrix}0&Q_2\\Q_1&0\end{pmatrix}
 $$
 
-となり、全体のサイズは $2N$ 次です。このブロック表示から、上で求めた各行への作用も確認できます。
-<!-- definition-example-end -->
-
-一般に $\widehat X_i=\mathcal SX_i$ とおくと、線形性と $\mathcal S Q_j^a\mathcal S^{-1}$ の対角性から
+となり、全体のサイズは $2N$ 次です。このブロック行列を入力に掛けると、
 
 $$
-\widehat{MX}_i(\nu)
+MX=\begin{pmatrix}Q_2X_2\\Q_1X_1\end{pmatrix},
+\qquad M^2X=\begin{pmatrix}Q_2Q_1X_1\\Q_1Q_2X_2\end{pmatrix}.
+$$
+
+さらに第1節の共通スペクトル座標の仮定の下では、[クエリ積のスペクトル表示](../FFT14/index.md#prop-fft14-product) により $Q_2Q_1=Q_1Q_2$ です。したがって両行が $Q_1Q_2$ を受け取ります。この可換性はpencilの定義そのものの条件ではありません。
+<!-- definition-example-end -->
+
+一般に $\widehat X_i=\mathcal SX_i$ と書き、$\widehat{(MX)_i}=\mathcal S((MX)_i)$ とします。[共通スペクトル座標を持つクエリ系](../FFT14/index.md#def-fft14-query-system) の定義を $a$ 回繰り返せば
+
+$$
+(\mathcal S Q_j^a X_r)_\nu=q_j(\nu)^a\widehat X_r(\nu).
+$$
+
+ここで $\nu$ を固定し、行番号 $r$ について和を取ると、線形性から
+
+$$
+\widehat{(MX)_i}(\nu)
 =\sum_r\left((A_0)_{ir}
 +\sum_{j,a}(A_{ja})_{ir}q_j(\nu)^a\right)\widehat X_r(\nu).
 $$
 
-従って変数 $x_{ja}$ のアフィン一次式（定数項と一次項だけを持つ式）の行列 $L(x)=A_0+\sum_{j,a}A_{ja}x_{ja}$ を一つ作れば、その行列に対応する pencil の繰返しは、各周波数で $L(q)^b$ の作用になります。
+FFT15の変数 $X_{j,a}$ を本講では $x_{ja}$ と書きます。行入力 $X_i$ との混同を避けるためです。これらの変数のアフィン一次式（定数項と一次項だけを持つ式）の行列
+
+$$
+L(x)=A_0+\sum_{j=1}^m\sum_{a=1}^{\ell-1}A_{ja}x_{ja}
+$$
+
+を作ります。$q(\nu)$ は $q_j(\nu)$ だけでなく、代入に使う全ての成分 $(q_j(\nu)^a)_{j,a}$ をまとめた記号とします。行方向の列ベクトルを $\widehat X(\nu)=(\widehat X_i(\nu))_{i=1}^W$ とすれば、上式は $\widehat{MX}(\nu)=L(q(\nu))\widehat X(\nu)$ を意味します。従って正整数 $b$ 回の繰返しは
+
+$$
+\widehat{M^bX}(\nu)=L(q(\nu))^b\widehat X(\nu)
+$$
+
+となります。
 
 ## 2. 必要な根を有限自由拡大で用意する
 
@@ -84,7 +119,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（素数冪の有限自由円分拡大）**
 >
-> $\ell$ を素数、$\zeta$ を複素原始 $\ell$ 乗根とし、$t\ge1$ とする。$d=\ell^{t-1}$ とおき、$\eta^d=\zeta$ を満たす複素原始 $\ell^t$ 乗根 $\eta$ を選ぶ。
+> $\ell$ を素数、$\zeta$ を複素原始 $\ell$ 乗根とし、$t\ge1$ を整数とする。$d=\ell^{t-1}$、$R_\ell=\mathbb Z[1/\ell,\zeta]$ とおき、$\eta^d=\zeta$ を満たす複素原始 $\ell^t$ 乗根 $\eta$ を選ぶ。
 
 $$
 R'=\mathbb Z[1/\ell,\eta]=R_\ell[\eta].
@@ -101,7 +136,7 @@ $$
 ここで $\ell=2$ は素数、$d=2$ であり、$\zeta=-1$ の位数は2です。$\eta=i$ は4乗で1となり、1乗・2乗・3乗では1になりません。さらに $\eta^d=-1=\zeta$ です。したがって根に関する全条件を満たし、拡大は $\mathbb Z[1/2,i]$ です。
 <!-- definition-example-end -->
 
-一般にも同じように一意な座標を取れます。さらに $b=\ell^a$、$1\le a\le t$ なら $\xi=\eta^{\ell^{t-a}}$ が必要な根になります。
+この根は一般にも選べます。$\zeta=\exp(2\pi i k/\ell)$（$1\le k<\ell$）と書き、$\eta=\exp(2\pi i k/\ell^t)$ とすれば $\eta^d=\zeta$ です。$\ell$ が素数なので $k$ と $\ell^t$ は互いに素であり、[原始根の位数の判定](../../../幾何系/SQC/SQC5/index.md#def-sqc5-primitive-root) から $\eta$ の位数は $\ell^t$ です。さらに $b=\ell^a$、$1\le a\le t$ なら $\xi=\eta^{\ell^{t-a}}$ の位数は $b$ です。
 
 <a id="prop-fft16-cyclotomic-basis"></a>
 
@@ -162,7 +197,7 @@ $$
 A'=A[Y]/(Y^d-\zeta)
 $$
 
-を使います。右辺の多項式はモニックなので、割り算の余りによって $1,Y,\ldots,Y^{d-1}$ が $A$ 上の基底になります。
+を使います。右辺の多項式はモニック（最高次係数が1）です。次数 $d$ 以上の項は $Y^d=\zeta$ を使って順に下げられます。一方、次数が $d$ 未満の二つの余りの差が $(Y^d-\zeta)g(Y)$ だとすると、$g\ne0$ なら積の最高次係数は $g$ の最高次係数そのものであり、次数は $d+\deg g$ です。これは余りの差の次数に矛盾します。従って余りは一意で、$1,Y,\ldots,Y^{d-1}$（ここでは商環での像）が $A$ 上の基底になります。
 
 $R'\to A'$ は係数を移して $\eta$ を $Y$ に送る環準同型です。この操作を係数環の変更（base change）といいます。恒等式と単元の逆元がそのまま移るので、標数の小さい環でも分母を新たに割る必要はありません。
 
@@ -207,7 +242,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-整数係数多項式 $G_{n,r}(X)$ を $G_{0,0}=1$、範囲外は零とし、
+非負整数 $n$ と整数 $r$ に対し、$G_{n,r}(X)$ を不定元 $X$ の整数係数多項式とします。この $X$ は第1節の行入力とは別です。$G_{0,0}=1$、$r<0$ または $r>n$ では零とし、
 
 $$
 G_{n+1,r}(X)=X^r G_{n,r}(X)+G_{n,r-1}(X)
@@ -290,14 +325,21 @@ $$
 
 と書けます。$\lambda_{ir}$ はアフィン一次式です。
 
-多項式環を係数とする自由加群の基底 $e_0,\ldots,e_{b-1}$ に対して
+多項式環 $R_\ell[\xi][x_{ja}]$（一般の変数の場合も同様）を係数とする自由加群の標準基底 $e_0,\ldots,e_{b-1}$ に対して、次の行列をその基底への作用で定めます。$r+1\bmod b$ は $r+1$ の $b$ を法とする最小非負剰余です。
 
 $$
 S_i e_r=\lambda_{ir}e_{r+1\bmod b},
 \qquad Ze_r=\xi^r e_r
 $$
 
-と置きます。$b$ 回の作用で全ての因子を一度ずつ通り、基底位置が元に戻るため
+と置きます。$1\le k\le b$ 回作用させると
+
+$$
+S_i^k e_r=
+\left(\prod_{s=0}^{k-1}\lambda_{i,(r+s)\bmod b}\right)e_{(r+k)\bmod b}.
+$$
+
+$b$ 回の作用で全ての因子を一度ずつ通り、係数は可換であり、基底位置が元に戻るため
 
 $$
 S_i^b=\left(\prod_{r=0}^{b-1}\lambda_{ir}\right)I_b,
@@ -313,7 +355,15 @@ T_i=Z^{\otimes(i-1)}\otimes S_i\otimes I_b^{\otimes(h-i)},
 \qquad L=\sum_{i=1}^h T_i
 $$
 
-を作ります。$T_i$ は第 $i$ 軸だけを進め、前の軸の座標から $\xi^{r_1+\cdots+r_{i-1}}$ を掛けるので、成分はアフィン一次式のままです。
+を作ります。ここで $Z^{\otimes 0}$ や $I_b^{\otimes 0}$ はその因子を省く意味です。第1節の行列Kronecker積の成分式により、組 $(r_1,\ldots,r_h)$ に対応する標準基底 $e_{\boldsymbol r}$ への作用は
+
+$$
+T_i e_{\boldsymbol r}=
+\xi^{r_1+\cdots+r_{i-1}}\lambda_{ir_i}
+e_{(r_1,\ldots,(r_i+1)\bmod b,\ldots,r_h)}.
+$$
+
+従って第 $i$ 軸だけが進み、成分はアフィン一次式のままです。
 
 $i<j$ について $T_jT_i$ と $T_iT_j$ を比較します。異なる軸の作用は互いに独立です。第 $i$ 軸の積だけが $ZS_i$ と $S_iZ$ で異なり、第 $j$ 軸では両方とも $S_j$、その他の軸では $Z^2,Z,I_b$ のいずれかで一致します。従って
 
@@ -353,7 +403,7 @@ $$
 > 各周波数で真の積と異なる行は、[シフトカウントの集中区間](../FFT14/index.md#thm-fft14-count-window) の区間 $[u,v]$ を用いた場合、高々 $s=\lfloor W/(2m^3)\rfloor$ 行である。
 <!-- formal-statement-end -->
 
-ここで独立とは確率的独立ではなく、各入力行を任意に選べることです。例えば $L^b=pI_4$ なら入力を $(a,b,c,d)$ としたとき出力は $(pa,pb,pc,pd)$ です。最初の成分だけに入力を置く必要はありません。この性質が full-rate（全行を有効入力として使うこと）です。
+ここで独立とは確率的独立ではなく、各入力行を任意に選べることです。例えば $L^b=pI_4$ なら入力を $(v_1,v_2,v_3,v_4)$ としたとき出力は $(pv_1,pv_2,pv_3,pv_4)$ です。最初の成分だけに入力を置く必要はありません。この性質が full-rate（全行を有効入力として使うこと）です。
 
 <!-- proof-start -->
 ### 証明
@@ -372,7 +422,7 @@ $$
 
 係数環には $b$ 乗根が必要です。$b=\ell^a$ とし、$t\ge a$ かつ $\ell^t\ge W$ を選びます。[円分拡大の基底と根の差](#prop-fft16-cyclotomic-basis) により $R'$ は必要な根を含み、後の修復で使う $W$ 個の根の差も単元です。元の係数環が $A$ なら $A'=A[Y]/(Y^{\ell^{t-1}}-\zeta)$ に係数を移します。
 
-固定した $\nu$ で区間外となるシフトの割合は、[均等シフトによる独立一様な桁](../FFT14/index.md#prop-fft14-uniform-shift) と [シフトカウントの集中区間](../FFT14/index.md#thm-fft14-count-window) により高々 $1/(2m^3)$ です。各シフトに同数 $n$ の行があるので、区間外の行数は高々 $W/(2m^3)$、整数であることから高々 $s$ です。区間内なら [整数カウントの補間](../FFT15/index.md#lem-fft15-integral-interpolation) が真の倍率を返します。
+固定した $\nu$ で [シフト付き整数カウント](../FFT14/index.md#def-fft14-shift-count) $c(k(\nu),\beta)$ が区間外となるシフトの割合は、[均等シフトによる独立一様な桁](../FFT14/index.md#prop-fft14-uniform-shift) と [シフトカウントの集中区間](../FFT14/index.md#thm-fft14-count-window) により高々 $1/(2m^3)$ です。各シフトに同数 $n$ の行があるので、区間外の行数は高々 $W/(2m^3)$、整数であることから高々 $s$ です。区間内なら [整数カウントの補間](../FFT15/index.md#lem-fft15-integral-interpolation) が真の倍率を返します。
 <!-- proof-end -->
 
 最小冪の選び方から $b<\ell\max(2,D)$（$\max(2,D)$ が冪そのものでも成立）です。[シフトカウントの集中区間](../FFT14/index.md#thm-fft14-count-window) の幅は $D=O_\ell(\sqrt{m\log(2m)})$ なので、この一括予測は $O_\ell(\sqrt{m\log(2m)})$ 段で実行できます。下付き $\ell$ は隠れた定数が $\ell$ に依存してよいことを表します。例外の位置は周波数によって変わるため、次講では少数の行にまとめた線形チェックから例外を取り出す方法を学びます。
@@ -406,7 +456,24 @@ $b=3$、$S e_0=xe_1,S e_1=ye_2,S e_2=2e_0$、$Ze_r=\xi^r e_r$ とし $\xi^3=1$ �
 <!-- solution-start -->
 ##### 詳細解答
 
-$e_0$ は $xe_1, xye_2,2xye_0$ と移る。$e_1$ は $ye_2,2ye_0,2xye_1$、$e_2$ は $2e_0,2xe_1,2xye_2$ と移る。従って $S^3=2xyI_3$。端点では $ZSe_2=2e_0$、$\xi SZe_2=\xi^3 2e_0=2e_0$ となる。指数を法3で戻しても交換関係は壊れない。
+各標準基底の移動を順に追う。
+
+$$
+\begin{gathered}
+e_0\longmapsto xe_1\longmapsto xye_2\longmapsto 2xye_0,\\
+e_1\longmapsto ye_2\longmapsto 2ye_0\longmapsto 2xye_1,\\
+e_2\longmapsto 2e_0\longmapsto 2xe_1\longmapsto 2xye_2.
+\end{gathered}
+$$
+
+従って $S^3=2xyI_3$。端点では
+
+$$
+ZSe_2=2e_0,\qquad
+\xi SZe_2=\xi^3 2e_0=2e_0.
+$$
+
+指数を法3で戻しても交換関係は壊れない。
 <!-- solution-end -->
 
 <a id="ex-fft16-a03"></a>
@@ -498,7 +565,17 @@ S_1=\begin{pmatrix}0&0&1\\x&0&0\\0&x&0\end{pmatrix},
 \quad S_2=\begin{pmatrix}0&0&1\\y&0&0\\0&1&0\end{pmatrix}.
 $$
 
-$Z=\operatorname{diag}(1,\xi,\xi^2)$ とおく。$ZS_1=\xi S_1Z$ は各基底の移動先での位相の比が $\xi$ であることから従う。$U=S_1\otimes I_3,V=Z\otimes S_2$ なら $VU=\xi UV$。[A03 の順序付き展開](#ex-fft16-a03) で混合項の係数はともに $1+\xi+\xi^2=0$ となる。$S_1^3=x^2I_3,S_2^3=yI_3,Z^3=I_3$ だから $(U+V)^3=(x^2+y)I_9$。整数3を係数として割る操作は使っていない。
+$Z=\operatorname{diag}(1,\xi,\xi^2)$ とおく。各標準基底での作用は
+
+$$
+\begin{gathered}
+ZS_1e_0=\xi xe_1=\xi S_1Ze_0,\\
+ZS_1e_1=\xi^2 xe_2=\xi S_1Ze_1,\\
+ZS_1e_2=e_0=\xi^3 e_0=\xi S_1Ze_2.
+\end{gathered}
+$$
+
+従って $ZS_1=\xi S_1Z$。変数 $x$ が零でも成立し、係数で割る必要はない。$U=S_1\otimes I_3,V=Z\otimes S_2$ なら $VU=\xi UV$。[根で交換する行列の冪](#lem-fft16-potter) の証明の順序付き展開（[A03](#ex-fft16-a03) の三乗計算）で、混合項の係数はともに $1+\xi+\xi^2=0$ となる。$S_1^3=x^2I_3,S_2^3=yI_3,Z^3=I_3$ だから $(U+V)^3=(x^2+y)I_9$。整数3を係数として割る操作は使っていない。
 <!-- solution-end -->
 
 <a id="ex-fft16-b03"></a>
@@ -534,7 +611,20 @@ $\ell=2,m=3$ とし、観察用の区間 $[1,2]$ を用いる。シフト $\beta
 <!-- solution-start -->
 ##### 詳細解答
 
-[整数カウントによる積の倍率](../FFT14/index.md#prop-fft14-shift-identity) に従い $b_j$ を $k_j+\beta_j$ の最小非負剰余とする。$(-1)^{b_j}=(-1)^{\beta_j}x_j$ だから $b_j=(1-(-1)^{\beta_j}x_j)/2$。$c=\sum_jb_j$ とすると、$c=1,2$ で $(-1)^c=2c-3$ である。従って予測多項式は
+[シフト付き整数カウント](../FFT14/index.md#def-fft14-shift-count) の $b_j$ は $k_j+\beta_j$ の法2の最小非負剰余である。$b_j$ が0または1なので $(-1)^{b_j}=1-2b_j$ であり、係数環 $R_2$ では2が可逆である。従って
+
+$$
+1-2b_j=(-1)^{\beta_j}x_j,\qquad
+b_j=\frac{1-(-1)^{\beta_j}x_j}{2}
+$$
+
+と表せる。ここで左辺の桁やカウントは整数として選び、係数環の式ではその像を用いる。$c=\sum_j b_j$ とすると、
+
+$$
+2c-3=-\sum_{j=1}^3(-1)^{\beta_j}x_j.
+$$
+
+$c=1$ で $2c-3=-1$、$c=2$ で $2c-3=1$ なので、区間内で $(-1)^c=2c-3$ である。[整数カウントによる積の倍率](../FFT14/index.md#prop-fft14-shift-identity) により、真の倍率は $(-1)^{c-\sum_j\beta_j}$ となる。従って予測多項式は
 
 $$
 P_\beta(x)=(-1)^{\sum_j\beta_j}(2c-3)
