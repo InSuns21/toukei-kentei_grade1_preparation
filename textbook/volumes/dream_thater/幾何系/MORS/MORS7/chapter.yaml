@@ -1,0 +1,24 @@
+id: MORS7
+title: "勾配型ベクトル場・正則レベル間の積構造"
+volume: foundations
+status: supplementary
+prerequisites: [MORS6, GEO5, GEO12]
+official_scope: []
+learning_objectives:
+  - Morse 座標で勾配型ベクトル場の条件と局所積分曲線を確認できる
+  - 勾配と 1 の分割を用いて勾配型ベクトル場を構成できる
+  - 時間正規化によって関数値を時間と一致させることができる
+  - コンパクトな正則帯上で流れの必要存在時間と積写像の逆を証明できる
+  - 球面と円環の流れを計算しコンパクト性のない場合の破綻を説明できる
+definitions:
+  - { id: MORS7-DEF-01, name: 勾配型ベクトル場 }
+theorems:
+  - { id: MORS7-THM-01, name: 勾配型ベクトル場の存在 }
+  - { id: MORS7-PROP-01, name: 値による流れの時間正規化 }
+  - { id: MORS7-THM-02, name: 正則レベル間の積構造 }
+canonical_examples: [Morse 座標の鞍点の流れ, 球面の高さの帯, 原点を除いた平面, 円環の積構造]
+problem_patterns: [MORS7-A01, MORS7-A02, MORS7-A03, MORS7-A04, MORS7-B01, MORS7-B02, MORS7-B03, MORS7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
