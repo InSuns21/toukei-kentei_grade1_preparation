@@ -1,7 +1,7 @@
 chapter: FFT26
 scope: dream-theater
 coverage: complete
-prerequisites: [FFT25, ACOMP21]
+prerequisites: [FFT25, ACOMP21, MMX6]
 forward_references: []
 concepts:
   - id: finite-fourier.restored-workspace
@@ -23,7 +23,7 @@ concepts:
     name: 切断級数の共役分解
     kind: lemma
     introduction: formal
-    requires: [algebraic-complexity.power-series, finite-fourier.triangular-toeplitz-inverse]
+    requires: [algebraic-complexity.power-series, matrix-exponent.truncated-polynomial, finite-fourier.triangular-toeplitz-inverse]
   - id: finite-fourier.occupied-workspace-factor
     name: 使用中の補助座標を用いる一因子の操作列
     kind: lemma
