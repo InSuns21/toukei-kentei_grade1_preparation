@@ -16,8 +16,8 @@ theorems:
   - { id: MORS11-THM-01, name: ハンドル相殺定理 }
   - { id: MORS11-PROP-01, name: 臨界点対の生成の局所模型 }
 canonical_examples: [三次元の橋と円, 二つのハンドルの積模型, 三次の生成模型, トーラスの三交点]
-problem_patterns: [MORS11-A01, MORS11-A02, MORS11-A03, MORS11-A04, MORS11-B01, MORS11-B02, MORS11-B03, MORS11-B04, MORS11-C01]
+problem_patterns: [MORS11-A01, MORS11-A02, MORS11-A03, MORS11-A04, MORS11-B01, MORS11-B02, MORS11-B03, MORS11-B04, MORS11-B05, MORS11-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 2 }
