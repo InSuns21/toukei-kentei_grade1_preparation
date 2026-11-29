@@ -6,11 +6,15 @@
 
 ## 1. 有限個の素点を残す
 
-数体 $F$ の代数閉包を $\overline F$、絶対 Galois 群を $G_F=\operatorname{Gal}(\overline F/F)$ とする。素点 $v$ における完備化を $F_v$ と書く。$H^i(G,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) であり、$H^i(F_v,M)$ は $H^i(G_{F_v},M)$ の略記である。
+数体 $F$ の代数閉包を $\overline F$、絶対 Galois 群を $G_F=\operatorname{Gal}(\overline F/F)$ とする。素点 $v$ における完備化を $F_v$ と書く。
+
+$H^i(G,M)$ は [連続群コホモロジー](../GCO1/index.md#def-gco1-cohomology) であり、$H^i(F_v,M)$ は $H^i(G_{F_v},M)$ の略記である。
 
 有限素点では、局所絶対 Galois 群 $G_v=G_{F_v}$ から剰余体の絶対 Galois 群への写像の核 $I_v$ が惰性群である。惰性群が自明に作用する係数を非分岐係数という。
 
-有限の[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) $M$ を取り、$n=|M|$ とする。[有限作用の有限商への因子化](../GCO1/index.md#thm-gco1-finite-factor) により、$M$ の作用はある有限 Galois 拡大の Galois 群を経由する。その拡大の分岐素点は有限個である。惰性群が $M$ に非自明に作用する有限素点を $M$ の分岐素点と呼び、これらと位数に関係する素点をまとめて次の有限集合を選ぶ。
+有限の[離散連続Galois加群](../GCO1/index.md#def-gco1-discrete-module) $M$ を取り、$n=|M|$ とする。[有限作用の有限商への因子化](../GCO1/index.md#thm-gco1-finite-factor) により、$M$ の作用はある有限 Galois 拡大の Galois 群を経由する。その拡大の分岐素点は有限個である。
+
+惰性群が $M$ に非自明に作用する有限素点を $M$ の分岐素点と呼び、これらと位数に関係する素点をまとめて次の有限集合を選ぶ。
 
 <a id="def-gco6-s"></a>
 
@@ -28,7 +32,15 @@ $$
 
 係数の作用を定める有限Galois拡大は $F_S$ に含まれるので、$M$ はこの商群の加群になる。[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-dual) $M^D$ もそうである。
 
-実際、$v\notin S$ では剰余標数が $n$ を割らず、$n$ 乗単位根は非分岐拡大に入る。ここで $\mu_n$ は [1の $n$ 乗根](../GCO4/index.md#def-gco4-roots) の群である。剰余体の有限拡大で $X^n-1$ を分解させると、各根 $\bar r$ は非零であり、導関数 $n\bar r^{n-1}$ も非零である。対応する非分岐局所拡大で [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) を適用すれば全根が持ち上がる。
+実際、$v\notin S$ では剰余標数が $n$ を割らず、$n$ 乗単位根は非分岐拡大に入る。ここで $\mu_n$ は [1の $n$ 乗根](../GCO4/index.md#def-gco4-roots) の群である。
+
+剰余体の有限拡大で $X^n-1$ を分解させると、各根 $\bar r$ は非零である。変数 $X$ に関する導関数も各根で
+
+$$
+n\bar r^{n-1}\ne 0
+$$
+
+を満たす。対応する非分岐局所拡大で [単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) を適用すれば全根が持ち上がる。
 
 従って惰性群は $M$ と $\mu_n$ の双方に自明に作用し、双対への作用は
 
@@ -41,7 +53,11 @@ $$
 <!-- definition-example-start: def-gco6-s -->
 **定義の確認**： $F=\mathbb Q$、自明作用の $M=\mathbb Z/3\mathbb Z$、$S=\{3,\infty\}$ とする。位数を割る素数は3のみ、分岐する係数素点はなく、無限素点も含む。$M$ の作用は自明だから $G_{\mathbb Q,S}$ を経由する。
 
-双対は $\phi\mapsto\phi(1)$ により $\mu_3$ と同一視できる。逆に $\zeta\in\mu_3$ から $\phi(k)=\zeta^k$ が定まり、自明作用の係数ではこの対応は Galois 作用とも両立する。原始3乗根の最小多項式 $X^2+X+1$ の判別式は $1-4=-3$ で、上の単純根の議論により3以外の有限素点で非分岐である。3では $\mathbb Q_3(\sqrt{-3})$ は分岐する。実際、正規化した3進付値を延長すると $\sqrt{-3}$ の付値は $1/2$ となり、非分岐拡大の整数値群には入らない。
+双対は $\phi\mapsto\phi(1)$ により $\mu_3$ と同一視できる。逆に $\zeta\in\mu_3$ から $\phi(k)=\zeta^k$ が定まり、自明作用の係数ではこの対応は Galois 作用とも両立する。
+
+原始3乗根の最小多項式 $X^2+X+1$ の判別式は $1-4=-3$ で、上の単純根の議論により3以外の有限素点で非分岐である。
+
+3では $\mathbb Q_3(\sqrt{-3})$ は分岐する。実際、正規化した3進付値を延長すると $\sqrt{-3}$ の付値は $1/2$ となり、非分岐拡大の整数値群には入らない。
 
 $S=\{\infty\}$ では位数を割る素点3が欠け、双対の作用をこの商で扱えない。
 <!-- definition-example-end -->
@@ -71,7 +87,9 @@ $$
 <!-- definition-example-start: def-gco6-unramified -->
 **定義の確認**： $M=\mathbb Z/3\mathbb Z$ が自明作用、$F_v=\mathbb Q_7$ とする。一次余サイクルは連続準同型で余境界は零である。
 
-$G_v/I_v$ は剰余体の絶対Galois群である。[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により各次数 $d$ の有限非分岐拡大の群は $\mathbb Z/d\mathbb Z$ で、算術的 Frobenius が生成元になる。これらを逆極限で合わせた群が $\widehat{\mathbb Z}$ であり、Frobenius が位相的生成元（その整数冪が稠密）となる。
+$G_v/I_v$ は剰余体の絶対Galois群である。[非分岐局所拡大のFrobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により各次数 $d$ の有限非分岐拡大の群は $\mathbb Z/d\mathbb Z$ で、算術的 Frobenius が生成元になる。
+
+これらを逆極限で合わせた群が $\widehat{\mathbb Z}$ であり、Frobenius が位相的生成元（その整数冪が稠密）となる。
 
 生成元を1へ送る準同型は法3の有限商を経由して連続で、惰性群上では零。生成元の値は0,1,2の三通りで、それぞれ異なるため $H^1_{\mathrm{ur}}$ は位数3である。
 <!-- definition-example-end -->
@@ -98,9 +116,23 @@ $S$ を固定した本講の完全列の局所項は $S$ 上の有限直積で�
 
 例えば自明作用の $\mathbb Z/n\mathbb Z$ の非分岐指標と $\mu_n$ の単元Kummer類の対応は[非分岐指標とKummer類の局所ペアリング](../GCO5/index.md#thm-gco5-unramified-pairing) で付値0を代入して確認できる。
 
-この対応の根拠は [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) である。$a\in F_v^\times$、$\alpha^n=a$ とすると $\kappa(a)$ は余サイクル $g\mapsto g(\alpha)/\alpha$ の類である。$I_v$ は $\mu_n$ に自明に作用するので、$I_v$ 上の余境界は自明である。従って [非分岐一次コホモロジー](#def-gco6-unramified) の核による判定は、すべての $g\in I_v$ について $g(\alpha)=\alpha$ となること、すなわち $\alpha$ が最大非分岐拡大に属することと同値である。
+この対応の根拠は [乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) である。$a\in F_v^\times$ に対し $\alpha^n=a$ となる根を選ぶと、Kummer 類は次の余サイクルの類である。
 
-単元 $a$ なら剰余体を有限拡大して $X^n-\bar a$ の根を取り、剰余標数が $n$ を割らないため単純根の Hensel の補題で非分岐拡大に根を持ち上げられる。逆に非分岐拡大に根 $\alpha$ があると、正規化付値 $v_v$ の値群は $\mathbb Z$ のままなので
+$$
+\kappa(a)=[g\mapsto g(\alpha)/\alpha].
+$$
+
+$I_v$ は $\mu_n$ に自明に作用するので、惰性群上の余境界は自明である。従って [非分岐一次コホモロジー](#def-gco6-unramified) の核による判定は
+
+$$
+g(\alpha)=\alpha\qquad(g\in I_v)
+$$
+
+と同値である。つまり根 $\alpha$ が最大非分岐拡大に属するかを調べればよい。
+
+単元 $a$ なら剰余体を有限拡大して $X^n-\bar a$ の根を取り、剰余標数が $n$ を割らないため単純根の Hensel の補題で非分岐拡大に根を持ち上げられる。
+
+逆に非分岐拡大に根 $\alpha$ があると、正規化付値 $v_v$ の値群は $\mathbb Z$ のままなので
 
 $$
 v_v(a)=n v_v(\alpha)=nm,\qquad m\in\mathbb Z.
@@ -159,7 +191,15 @@ $$
 次数0の局所化で固定元2を送るとノルム像に入るため零となる。複素素点なら修正前の次数0は位数4、修正後は零群である。
 <!-- definition-example-end -->
 
-実素点では Brauer 類の局所不変量を定めるために $H^2(\mathbb R,\mathbb C^\times)\simeq \frac12\mathbb Z/\mathbb Z$ を用いる。[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) でこの群は $\mathbb R^\times/N\mathbb C^\times=\mathbb R^\times/\mathbb R_{>0}$ となり、$-1$ の類を $1/2+\mathbb Z$ に送る。
+実素点では Brauer 類の局所不変量を定めるために $H^2(\mathbb R,\mathbb C^\times)\simeq \frac12\mathbb Z/\mathbb Z$ を用いる。
+
+[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) でこの群は次の商になる。
+
+$$
+\mathbb R^\times/N\mathbb C^\times=\mathbb R^\times/\mathbb R_{>0}.
+$$
+
+実素点の不変写像は $-1$ の類を $1/2+\mathbb Z$ に送る。
 
 実素点の修正群のカップ積による完全性は Milne I §2 Theorem 2.13(a) を引用する。有限素点では[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) を用い、複素素点では両群とも零である。
 
@@ -175,7 +215,24 @@ $$
 
 ## 4. 大域双対を完全列として読む
 
-ここから $C^*=\operatorname{Hom}(C,\mathbb Q/\mathbb Z)$ は有限可換群 $C$ の指標群（[Pontryagin双対](../../IWA/IWA18/index.md#def-iwa18-pontryagin) の有限群の場合）を意味する。係数の Cartier 双対 $M^D$ と区別する。なお Cartier 二重双対では評価 $m\mapsto(\phi\mapsto\phi(m))$ によって $M\simeq (M^D)^D$ と同一視する。非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になり、評価は Galois 作用とも両立する。IWA18の[Poitou–Tate双対の核の対応](../../IWA/IWA18/index.md#thm-iwa18-poitou-tate) では奇素数係数について、局所化の核と双対係数の核の関係を学んだ。ここでは偶数位数にも拡張し、局所化の像まで決定する。
+ここから $C^*=\operatorname{Hom}(C,\mathbb Q/\mathbb Z)$ は有限可換群 $C$ の指標群（[Pontryagin双対](../../IWA/IWA18/index.md#def-iwa18-pontryagin) の有限群の場合）を意味する。係数の Cartier 双対 $M^D$ と区別する。
+
+Cartier 二重双対では次の評価写像によって同一視する。
+
+$$
+M\longrightarrow (M^D)^D,\qquad m\longmapsto(\phi\mapsto\phi(m)).
+$$
+
+非零の $m$ を検出する指標が有限可換群の巡回因子上に存在し、$\mu_n$ に値を取るため評価は単射である。両群の位数は等しいので同型になる。評価写像を $\operatorname{ev}$ と書けば、作用の定義から
+
+$$
+(g\operatorname{ev}(m))(\phi)
+=g((g^{-1}\phi)(m))=\phi(gm)=\operatorname{ev}(gm)(\phi)
+$$
+
+となるので、Galois 作用とも両立する。
+
+IWA18の[Poitou–Tate双対の核の対応](../../IWA/IWA18/index.md#thm-iwa18-poitou-tate) では奇素数係数について、局所化の核と双対係数の核の関係を学んだ。ここでは偶数位数にも拡張し、局所化の像まで決定する。
 
 局所類の組 $a$ から大域双対係数の類を測る指標を作る。
 $$
@@ -460,7 +517,15 @@ $F=\mathbb Q,M=\mu_5,S=\{5,11,19,\infty\}$ とする。有限素点の二次局�
 $A=B=\mathbb F_7^3$、$B_1(a,b)=(a_1b_1+a_2b_2+a_3b_3)/7+\mathbb Z$ とする。大域像の模型 $U=\langle(1,2,0),(0,1,1)\rangle$ の直交補と、その直交補の直交補を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 標準基底を $e_1,e_2,e_3$ とすると、$B_1(e_j,b)=b_j/7+\mathbb Z$ である。ここでは有限体の元を整数代表で表しており、代表を7だけ変えても値は変わらない。従ってすべての $e_j$ との値が零なら $b=0$。反対側についても同様に座標を検出でき、有限群の指標群との対応は完全である。[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) の条件は生成元二つに対する
+**詳細解答。** 標準基底を $e_1,e_2,e_3$ とすると
+
+$$
+B_1(e_j,b)=b_j/7+\mathbb Z
+$$
+
+である。ここでは有限体の元を整数代表で表しており、代表を7だけ変えても値は変わらない。従ってすべての $e_j$ との値が零なら $b=0$。反対側についても同様に座標を検出でき、有限群の指標群との対応は完全である。
+
+[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) の条件は生成元二つに対する
 $$
 b_1+2b_2=0,\qquad b_2+b_3=0
 $$
