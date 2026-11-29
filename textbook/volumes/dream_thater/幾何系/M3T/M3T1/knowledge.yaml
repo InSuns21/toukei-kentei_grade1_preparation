@@ -1,0 +1,36 @@
+chapter: M3T1
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP10, ATOP25, GEO8]
+forward_references: []
+concepts:
+  - id: m3t.closed-three-manifold
+    name: "閉3多様体"
+    kind: definition
+    introduction: formal
+    requires: [geometry.smooth-manifold, geometry.manifold-with-boundary]
+  - id: m3t.link-test
+    name: "3次元の頂点リンクによる十分条件"
+    kind: theorem
+    introduction: formal
+    requires: [atop.vertex-link-neighborhood, atop.realization-intersection, m3t.closed-three-manifold]
+  - id: m3t.simplex-boundary-sphere
+    name: "標準単体の境界の球面表示"
+    kind: proposition
+    introduction: formal
+    requires: [fixedpoint.standard-simplex, topology.homeomorphism]
+  - id: m3t.pl-homeomorphism
+    name: "区分線形同相写像"
+    kind: definition
+    introduction: formal
+    requires: [atop.geometric-simplicial-complex, topology.homeomorphism]
+  - id: m3t.combinatorial-three
+    name: "閉組合せ3多様体"
+    kind: definition
+    introduction: formal
+    requires: [atop.simplex-link, m3t.pl-homeomorphism]
+  - id: m3t.moise
+    name: "Moise の定理"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.closed-three-manifold, m3t.combinatorial-three, geometry.diffeomorphism]

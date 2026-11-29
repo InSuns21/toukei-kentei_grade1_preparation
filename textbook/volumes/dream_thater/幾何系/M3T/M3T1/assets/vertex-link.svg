@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" role="img" aria-labelledby="title desc" data-layout-lint="strict">
+  <title id="title">四面体の境界を表す頂点リンク</title>
+  <desc id="desc">a,b,c,d の4頂点、6辺からなる四面体の投影。破線は奥の辺。面abc、abd、acd、bcdをすべて含む。</desc>
+  <g fill="none" stroke="#486d95" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M220 38 L75 232 L365 232 Z" fill="#e1edf7"/>
+    <path d="M220 38 L238 158 L75 232 M238 158 L365 232" stroke-dasharray="7 5"/>
+  </g>
+  <g fill="#173a60">
+    <circle cx="220" cy="38" r="4"/><circle cx="75" cy="232" r="4"/><circle cx="365" cy="232" r="4"/><circle cx="238" cy="158" r="4"/>
+  </g>
+  <g font-family="sans-serif" font-size="18" fill="#173a60" text-anchor="middle">
+    <text x="220" y="22">a</text><text x="58" y="252">b</text><text x="382" y="252">c</text><text x="264" y="150">d</text>
+    <text x="220" y="280" font-size="16">abc, abd, acd, bcd</text>
+  </g>
+</svg>
