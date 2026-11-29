@@ -6,7 +6,7 @@
 
 入口候補: MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所）。
 
-[MORS](../plans_progress/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)14の次元制約と[HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)1–6を確認。W≥6、境界≥5、n≥6の球面に適用。n=5は[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)12の別責務。
+[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)14の次元制約と[HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)1–6を確認。W≥6、境界≥5、n≥6の球面に適用。ただし MORS14 の十分条件は付着球・ベルト球がともに3次元以上であり、中間境界が5次元の場合や片方が2次元の場合を含まない。これら余次元2の事例で必要となる補集合の基本群・円板と標構の処理は CBO6 で別途証明する。n=5は[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)12の別責務。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
@@ -19,7 +19,7 @@
 | CBO3 | 単連結h-cobordismの相対鎖複体・acyclic性 | CBO2,HTOP5–6,ATOP18 | 包含の同値から相対鎖のacyclic性、単連結CW対での逆向きの条件 | 短完全な自由鎖の計算 |
 | CBO4 | 低指数ハンドルの消去・連結性の制御 | CBO2–3,MORS11,14 | 0/1・双対低指数の除去に必要な連結性と幾何的手順を示す | ハンドル次数の台帳 |
 | CBO5 | 交叉行列を単位行列へ：整数基本変形とhandle slide | CBO3–4,MORS10 | 自由Z鎖の分裂と基底変更を導出しslideに対応付ける | Smith標準形、相殺可能な行列 |
-| CBO6 | Whitney trickで代数的交叉を幾何的交叉にする条件 | CBO5,MORS14 | 代数交叉の逆符号対にWhitney円板を作る条件、framingと内部の回避を確認 | 交点対消去、Wの次元を追う |
+| CBO6 | Whitney trickで代数的交叉を幾何的交叉にする条件 | CBO5,MORS14 | 代数交叉の逆符号対にWhitney円板を作る条件、framingと内部の回避を確認。MORS14の両球3次元以上と余次元2の事例を区別し、後者に必要な補集合の基本群・円板の処理を証明 | 交点対消去、Wの次元を追う |
 | CBO7 | 相殺の実行とSmaleのh-cobordism定理（Wの次元6以上） | CBO4–6,MORS11 | 低指数除去→行列単位化→幾何交叉→相殺→積を証明。W≥6を各段で確認 | 相対ハンドル台帳、5次元への誤適用 |
 | CBO8 | 非単連結の場合：群環の交叉係数と基点の道 | CBO2,5,ATOP4–9 | 基点への道と群環係数、向きと群元積の規約を定め交叉行列を計算 | Z[π]の係数変更 |
 | CBO9 | Whitehead torsion・K1・Wh群と計算例 | CBO8,CATB7 | 基底付きacyclic複体のtorsion、K₁とWhへの商、基底変更公式を導出 | 単位行列と非自明候補の差 |

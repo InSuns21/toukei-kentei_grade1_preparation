@@ -1,6 +1,6 @@
 # DREAM THEATER — MORS — 微分トポロジー・Morse理論・ハンドル（14講）
 
-2026-11-29 分冊・詳細設計。実装進行中。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。全14講の実装・追跡監査と系列完了処理を実施。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
@@ -46,10 +46,19 @@ GEOの直接前提が揃えばMORS1から先行可。交叉・Morse複体はATOP
 ## 完成判定と執筆時の検証
 
 - 実装時に直接前提の本文・chapter.yaml・knowledge.yaml・実在アンカーを照合し、未完成結果を使わない。定義の導入順・直接例・核心証明・適用条件を確認し、必要なら講数を増減し理由を記録する。
-- 外部入力は対象・仮定・結論・出典（版・節・定理番号）・適用箇所を明示し、自力証明と区別する。文献の公開目次・概要を基にした設計であり全原典の証明査読は未完了。
+- 外部入力は対象・仮定・結論・出典（版・節・定理番号）・適用箇所を明示し、自力証明と区別する。設計時点の文献調査は公開目次・概要を中心とする。各実装章の引用境界と適用条件は各章の本文・査読記録を参照する。外部引用定理そのものの独立再証明は本系列の完了条件には含めない。
 - 各講はLevel A 4、B 3、C 1以上、全問詳細解答。実装と数理・読者粒度査読、必要な図の表示確認、公開目次、knowledge、CIを同時に整合させる。[執筆規約](../DREAM_THEATER_AUTHORING_STANDARD.md)を正本とする。
 - 本系列の全講と系列内の証明・依存・公開監査が完了した時だけplan_doneへ移動する。横断ルートの別系列の完成を一律の条件にしないが、実際の直接依存・接続定理は確認する。
 
 ## 状態管理
 
-初回実装に伴い plans_progress へ移動。進捗は [MORS 系列 manifest](../dream-theater-series/MORS.yaml) を正本とする。未実装章は公開目次へ登録しない。
+初回実装に伴い plans_progress へ移動し、全講の完了処理に伴い plan_done へ移動。進捗は [MORS 系列 manifest](../dream-theater-series/MORS.yaml) を正本とする。未実装章は公開目次へ登録しない。
+
+## 系列完了記録（2026-11-30）
+
+- MORS1–14 の実章・chapter metadata・公開科目目次と系列 manifest の14件を照合。全講 completed、後続 planned なし。実本文の演習は A56 / B52 / C14 の計122題、解答開始・終了 marker 各122。各講 A4/B3/C1 以上。章内・MORS系列内 anchor 参照372件を機械照合し欠落・先行章からの逆参照なし。
+- MORS1–13 の個別追跡監査は [MORS1 #5090](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5090)、[MORS2 #5100](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5100)、[MORS3 #5106](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5106)、[MORS4 #5117](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5117)、[MORS5 #5125](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5125)、[MORS6 #5137](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5137)、[MORS7 #5140](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5140)、[MORS8 #5147](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5147)、[MORS9 #5158](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5158)、[MORS10 #5163](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5163)、[MORS11 #5174](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5174)、[MORS12 #5180](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5180)、[MORS13 #5196](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5196) の merged PR を再利用。今回のブランチ上の13本文 blob が各監査最終headの本文 blob と一致することを確認。再監査したと称さず、これらの証拠を系列横断照合に使用する。MORS14 の全件追跡監査と局所修正は本移動のPR本文を参照。
+- 系列内の証明接続：MORS1→2 の正則値・横断逆像、2→3→4→5 の埋め込み・法束・イソトピー、6→7→8 の Morse 局所形と正則帯、8→9→10→11 のハンドル付着・双対・交叉・相殺、12→13 の境界・ホモロジー比較、14→11 の幾何的一点条件の適用を区別。MORS14 は MORS11 の証明を逆向きに使うのではなく、相殺定理の仮定を作る方法を後から与える。
+- CBOへの接続は中間境界次元 d=n−1、p=k、q=n−k−1、p,q≥3 の十分条件（n≥7 かつ 3≤k≤n−4）。余次元2を含む h-cobordism の境界事例は CBO6 の責務とし、MORS14 から一般の n≥6 の結論を誤推論しない。TOP4Dでは d=4 の一般位置の障害を使用する。
+- manifest の plan と横断ルート・依存マップ・CBO・TOP4D の直接参照を同じPRで更新。共通 routing と公開目次の章順は維持。CIは本移動のPR統合結果で確認する。
+- 査読主体は各PRの記録に従う。今回の系列横断確認とMORS14監査は同一ChatGPT担当者であり、第三者独立査読ではない。実ブラウザでの目視は今回未実施（新規図・SVG変更なし）。外部引用の一般位置・適合化の原証明全件の再証明は範囲外。

@@ -49,7 +49,7 @@
 | 系列 | 内容 | 講数 | 主な入口 |
 |---|---|---:|---|
 | [HTOP](../plans_progress/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md) | 高次ホモトピー理論 | 14 | ATOP1–42（独立PLAN、必要箇所のみ）、CATB7必要部分 |
-| [MORS](../plans_progress/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md) | 微分トポロジー・Morse理論・ハンドル | 14 | GEO1–9、ATOP1–3,10–22,26（必要箇所）、VAR11–12（変分法の既習部分） |
+| [MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md) | 微分トポロジー・Morse理論・ハンドル | 14 | GEO1–9、ATOP1–3,10–22,26（必要箇所）、VAR11–12（変分法の既習部分） |
 | [CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md) | コボルディズムとh/s-cobordism | 12 | MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所） |
 | [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
 | [TOP4D](DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
