@@ -1,0 +1,26 @@
+chapter: RCG8
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG7]
+forward_references: []
+concepts:
+  - id: geometric-analysis.curvature-derivative-metric-scaling
+    name: 曲率と曲率導関数の定数倍変換
+    kind: proposition
+    introduction: formal
+    requires: [geometry.metric-scaling-volume-ratio, geometry.levi-civita-christoffel-formula, geometry.riemann-curvature-tensor, geometry.tensor-covariant-derivative, geometry.sectional-curvature, geometry.ricci-curvature, geometry.scalar-curvature]
+  - id: geometric-analysis.injectivity-radius-metric-scaling
+    name: 単射半径の定数倍変換
+    kind: proposition
+    introduction: formal
+    requires: [geometric-analysis.curvature-derivative-metric-scaling, geometry.injectivity-radius, geometry.exponential-map]
+  - id: geometric-analysis.pointed-curvature-normalization
+    name: 基点での曲率正規化
+    kind: definition
+    introduction: formal
+    requires: [geometric-analysis.curvature-derivative-metric-scaling, geometry.riemann-curvature-tensor]
+  - id: geometric-analysis.curvature-normalized-smooth-compactness
+    name: 曲率正規化列の滑らかな部分極限
+    kind: corollary
+    introduction: formal
+    requires: [geometric-analysis.pointed-curvature-normalization, geometric-analysis.injectivity-radius-metric-scaling, geometric-analysis.pointed-smooth-geometric-compactness, geometric-analysis.smooth-metric-geometric-convergence]
