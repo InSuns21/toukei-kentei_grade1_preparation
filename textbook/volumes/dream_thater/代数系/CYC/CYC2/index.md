@@ -218,9 +218,9 @@ $3[P_\infty]$ は $S\ne0$ 上で局所方程式 $1$、$T\ne0$ 上で $z^3$ で�
 $R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v)$ とします。$R$ を $k[s,t]$ の部分環 $k[s^2,st,t^2]$ と同一視します。実際、$u=s^2,v=st,w=t^2$ と代入すると関係式が成立します。$v^2=uw$ で整理した単項式 $u^a w^b$ と $u^a v w^b$ は互いに異なる単項式 $s^{2a}t^{2b}$ と $s^{2a+1}t^{2b+1}$ に写るため、他の関係式はなく単射です。従って $R$ は整域です。
 
 整域が正規であるとは、その分数体の中の[整元](../../AG/AG1-06/index.md#def-ag1-06-integral-element)が全て元の環に属することです。つまり $q$ が元の環の係数 $a_i$ に対して
-$
+$$
 q^m+a_{m-1}q^{m-1}+\cdots+a_0=0,\qquad m\ge1
-$
+$$
 を満たせば $q$ は元の環に属します。
 
 この例の $R$ は正規です。$R$ は $(s,t)\mapsto(-s,-t)$ で不変な多項式の環です。なぜなら不変な単項式は全次数が偶数で、両指数が偶数または両方奇数の場合に限られるからです。
@@ -238,13 +238,13 @@ $q\in\operatorname{Frac}(R)$ が $R$ 上整なら、同じ整方程式を $k[s,t
 <!-- formal-statement-start -->
 > **命題（二次円錐の非CartierなWeil因子）**
 > $k=\mathbb C$ とし、二次円錐とその上の直線を
-$
+$$
 X=\operatorname{Spec}(k[u,v,w]/(uw-v^2)),\qquad L=V(u,v)
-$
+$$
 > とする。Weil因子 $[L]$ は原点の近傍でCartier因子のサイクルとして表せない。一方、
-$
+$$
 2[L]=\operatorname{div}_X(u)
-$
+$$
 > が成り立つ。特に $\operatorname{Pic}(X)\to CH^1(X)$ は全射でなく、$[L]$ のChow類は位数2の元である。
 <!-- formal-statement-end -->
 
