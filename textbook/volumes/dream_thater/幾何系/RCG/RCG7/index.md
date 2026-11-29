@@ -40,7 +40,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rcg7-pointed-smooth-convergence -->
-**定義の確認**：$M_j=\mathbb R^n$、$g_j=4I$、$p_j=0$ とし、極限候補を $(\mathbb R^n,I,0)$ とします。$U_j=B_e(0,j)$ と $\Phi_j(x)=x/2$ を取ります。開球は増大し全コンパクト集合を最終的に含み、$\Phi_j$ は半径 $j/2$ の開球への微分同相で原点を保ちます。標準座標で微分は $I/2$ なので、先ほどの引き戻し行列の公式から
+**定義の確認**：$M_j=\mathbb R^n$、$g_j=4I$、$p_j=0$ とし、極限候補を $(\mathbb R^n,I,0)$ とします。$U_j=B_e(0,j)$ と $\Phi_j(x)=x/2$ を取ります。開球は増大し全コンパクト集合を最終的に含み、$\Phi_j$ は半径 $j/2$ の開球への微分同相で原点を保ちます。標準座標で微分は $I/2$ です。像側の計量行列 $4I$ と微分を引き戻しの成分表示に直接代入すると
 
 $$
 \Phi_j^*(4I)=(I/2)^T(4I)(I/2)=I.
@@ -88,7 +88,7 @@ $$
 \le\sqrt{1+\epsilon_j}L_{g_\infty}(\gamma).
 $$
 
-$g_\infty$ 正規直交基底での $h_j$ の固有値は全て $[1-\epsilon_j,1+\epsilon_j]$ 内です。[体積密度の公式](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate)によれば体積密度の比はその積の平方根です。向きが指定されない場合にも、座標変換の Jacobian の絶対値で変換する正の密度として積分します。各固有値を $\lambda_i$ とすると
+$g_\infty$ 正規直交基底での $h_j$ の固有値は全て $[1-\epsilon_j,1+\epsilon_j]$ 内です。[体積密度の公式](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate)によれば体積密度の比はその積の平方根です。多様体の向きが指定されない場合にも、座標変換では Jacobian の絶対値を用いるので、体積は各座標の $\sqrt{\det G}$ を積分して求められます。各固有値を $\lambda_i$ とすると
 
 $$
 (1-\epsilon_j)^{n/2}
@@ -632,7 +632,7 @@ $$
 <!-- solution-start -->
 平面の格子は $(2m/j,3k)$（$m,k$ は整数）です。非零格子ベクトルの長さは $2/j$ 以上で、$(m,k)=(1,0)$ で等号です。開球内の二点が同じ商の点を表すには差が非零格子ベクトルである必要があるため、半径 $1/j$ までは単射、それを超えると $(\pm1/j,0)$ が衝突します。
 
-[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) は $1/j$。基本長方形の面積は $(2/j)3=6/j$ です。局所座標で計量が恒等行列なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量偏微分は全て0です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の接続係数の微分と積も全て0です。単射半径下界がなく、[滑らかな幾何的コンパクト性の定理](#thm-rcg7-pointed-compactness) は適用できません。
+[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) は $1/j$。基本長方形の面積は $(2/j)3=6/j$ です。局所座標で計量が恒等行列なので [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量偏微分は全て0です。[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の接続係数の微分と積も全て0です。単射半径下界がなく、[滑らかな幾何的コンパクト性の定理](#thm-rcg7-pointed-compactness) は適用できません。
 <!-- solution-end -->
 
 <a id="ex-rcg7-b01"></a>
@@ -730,7 +730,7 @@ $$
 平坦円柱 $M_j=(\mathbb R/(2\pi j)\mathbb Z)\times\mathbb R$ に積計量を入れ、基点を $([0],0)$ とする。幾何的コンパクト性の仮定を検証し、さらに定理に頼らず具体的な埋込みで平面への収束を示せ。有限範囲に限定する理由も述べよ。
 
 <!-- solution-start -->
-局所座標は平面の座標と同じ計量であり、[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数は0、[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) から曲率は0です。零テンソルの共変微分は全て0です。完備性は、二点間距離が円周方向の最短円弧長と直線方向の差の二乗和の平方根であることから、各方向の Cauchy 列が収束することで確認できます。
+局所座標は平面の座標と同じ計量であり、[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数は0、[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) から曲率は0です。零テンソルの共変微分は全て0です。完備性は、二点間距離が円周方向の最短円弧長と直線方向の差の二乗和の平方根であることから、各方向の Cauchy 列が収束することで確認できます。
 
 指数写像は平面から円柱への商写像です。非零の格子差は $(2\pi jm,0)$（非零整数 $m$）であり、その最小長は $2\pi j$。半径 $\pi j$ 以下の開球の二点の差はこれより短く、半径 $\pi j$ を超えると $(\pi j,0)$ と $(-\pi j,0)$ が衝突します。
 
