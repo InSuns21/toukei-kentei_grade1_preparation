@@ -1,0 +1,25 @@
+id: M3T5
+title: "prime分解・有限性・一意性の証明の骨格"
+volume: foundations
+status: supplementary
+prerequisites: [M3T4]
+official_scope: []
+learning_objectives:
+  - 素分解の定義と単位因子の除外を説明できる
+  - 非分離球面から得る因子数を有限生成群から評価できる
+  - Kneserの有限性の仮定と正規曲面の複雑度の役割を説明できる
+  - 有限性から素分解の存在を導ける
+  - 交差円の除去と共通の追加切断から一意性の骨格を説明できる
+definitions:
+  - { id: M3T5-DEF-01, name: "素分解" }
+theorems:
+  - { id: M3T5-PROP-01, name: "連結和の準同型数の積公式" }
+  - { id: M3T5-THM-01, name: "Kneserの有限性" }
+  - { id: M3T5-THM-02, name: "素分解の存在" }
+  - { id: M3T5-THM-03, name: "Milnorの素分解の一意性" }
+canonical_examples: [S2×S1, 平行球面, 素因子の多重集合]
+problem_patterns: [M3T5-A1, M3T5-A2, M3T5-A3, M3T5-A4, M3T5-B1, M3T5-B2, M3T5-B3, M3T5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
