@@ -6,7 +6,13 @@
 
 前講の [Hessian 比較定理](../RCG2/index.md#thm-rcg2-hessian-comparison) では、放射方向を含む全ての平面の断面曲率に下界を要求しました。しかし体積の増え方を調べたいなら、各方向の二階微分を別々に知る必要はありません。その和を直接評価できないでしょうか。
 
-連結完備で境界のない $n\ge2$ 次元 Riemann 多様体 $(M,g)$ の点 $p$ と単位ベクトル $u\in T_pM$ を固定します。[指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) により $\gamma(t)=\exp_p(tu)$ とし、$\dot\gamma=d\gamma/dt$ はその速度、$d=n-1$ と書きます。ここで $d$ は次元を表す整数であり、距離関数は $r(q)=d_g(p,q)$ と表記します。$d_g$ は [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance)、完備性はこの距離に関するものです。接続 $\nabla$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) とし、関数 $r$ に対する $\nabla r$ は [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient) を表します。
+連結完備で境界のない $n\ge2$ 次元 Riemann 多様体 $(M,g)$ の点 $p$ と単位ベクトル $u\in T_pM$ を固定します。
+
+[指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) により $\gamma(t)=\exp_p(tu)$ とし、$\dot\gamma=d\gamma/dt$ はその速度です。
+
+$d=n-1$ と書きます。ここで $d$ は次元を表す整数であり、距離関数は $r(q)=d_g(p,q)$ と表記します。$d_g$ は [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance)、完備性はこの距離に関するものです。
+
+接続 $\nabla$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) とし、関数 $r$ に対する $\nabla r$ は [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient) を表します。
 
 [GEO15 の切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とします。$0<t<c_p(u)$ では [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) が使え、$\nabla r(\gamma(t))=\dot\gamma(t)$ です。
 
@@ -118,7 +124,15 @@ $$
 
 ## 2. 二階の方程式から一階の方程式へ
 
-$J$ は初速度のずれを現在のずれに変換します。現在のずれを入力として、その変化率を直接出力できる行列が欲しくなります。現在の成分が $x=Jv$ なら、初期微分の成分 $v$ を固定したまま微分すると変化率は $J'v$ です。$J$ が可逆な時刻では $v=J^{-1}x$ を代入できるため、変化率は $J'J^{-1}x$ となります。これをスカラーの対数微分 $f'/f$（$f>0$ なら $(\log f)'$）に対応させ、行列の対数微分と呼びます。
+$J$ は初速度のずれを現在のずれに変換します。現在のずれを入力として、その変化率を直接出力できる行列が欲しくなります。現在の成分が $x=Jv$ なら、初期微分の成分 $v$ を固定したまま微分すると変化率は $J'v$ です。
+
+$J$ が可逆な時刻では $v=J^{-1}x$ を代入できるため、変化率は
+
+$$
+J'v=J'J^{-1}x
+$$
+
+となります。これをスカラーの対数微分 $f'/f$（$f>0$ なら $(\log f)'$）に対応させ、行列の対数微分と呼びます。
 
 <a id="def-rcg3-radial-shape-operator"></a>
 
@@ -243,9 +257,15 @@ Hessian の対称性により半径方向の行・列は0です。全接空間�
 
 向きは局所的に選べば十分です。
 
-局所正規直交標構 $e_1,\ldots,e_n$ を向きに整合させると [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) $\mu$ は $\mu(e_1,\ldots,e_n)=1$ を満たします。ここで $i$ は全接空間の基底の添字なので $1,\ldots,n$ を走ります。局所の向きを反転させても発散の定義式の両辺で $\mu$ の符号が変わるだけなので、発散は向きによらない量です。
+局所正規直交標構 $e_1,\ldots,e_n$ を向きに整合させると [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) $\mu$ は $\mu(e_1,\ldots,e_n)=1$ を満たします。
 
-ベクトル場 $V$ による [Lie 微分](../../GEO/GEO7/index.md#def-geo7-lie-derivative) をこの標構で評価します。$V$ の局所流を $\Phi_\sigma$ とし、$\sigma$ は放射測地線の時刻 $t$ とは別の流れの変数です。点 $q$ を固定したまま引き戻しを $\sigma=0$ で微分します。[流れによる Lie 括弧の解釈](../../GEO/GEO5/index.md#thm-geo5-bracket-flow) から、$\mu(e_1,\ldots,e_n)$ の引き戻しを微分すると
+ここで $i$ は全接空間の基底の添字なので $1,\ldots,n$ を走ります。局所の向きを反転させても発散の定義式の両辺で $\mu$ の符号が変わるだけなので、発散は向きによらない量です。
+
+ベクトル場 $V$ による [Lie 微分](../../GEO/GEO7/index.md#def-geo7-lie-derivative) をこの標構で評価します。
+
+$V$ の局所流を $\Phi_\sigma$ とし、$\sigma$ は放射測地線の時刻 $t$ とは別の流れの変数です。点 $q$ を固定したまま引き戻しを $\sigma=0$ で微分します。
+
+[流れによる Lie 括弧の解釈](../../GEO/GEO5/index.md#thm-geo5-bracket-flow) から、$\mu(e_1,\ldots,e_n)$ の引き戻しを微分すると
 
 $$
 V(\mu(e_1,\ldots,e_n))
@@ -594,7 +614,11 @@ $$
 半径 $a>0$ の円と実直線の平坦円柱を考える。点 $p$ から円周方向に単位速で進む測地線の $J$ と $S$ を求め、時刻 $\pi a$ で $S$ は定義できるが距離 Hessian は定義できない理由を述べよ。
 
 <!-- solution-start -->
-局所的に円弧長 $x$ と高さ $y$ を座標とすれば計量は $dx^2+dy^2$ です。計量成分は一定なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) より接続係数は全て0、[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) により曲率も0です。次元は2なので $d=1$ です。
+局所的に円弧長 $x$ と高さ $y$ を座標とすれば計量は $dx^2+dy^2$ です。計量成分は一定です。
+
+[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) にこの計量を代入すると、計量成分の偏微分がすべて0なので接続係数もすべて0です。
+
+[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) にこれらの係数を代入すると曲率も0です。次元は2なので $d=1$ です。
 
 [放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) は $J(t)=t$、[対数微分](#def-rcg3-radial-shape-operator) は $S=1/t$。
 
@@ -721,7 +745,9 @@ $$
 3. 時刻 $L$ で比が1なら、全区間で $R_t=kI_d$ であることを示せ。
 
 <!-- solution-start -->
-(1) 第4節の $J=t(I_d+O(t^2))$ より $D/t^d\to1$ です。従って十分小さい正の時刻で $D>0$。切断時刻より前では [距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) の証明により共役点がなく、$J$ は可逆です。[行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) により $D$ は0にならず、連続性から符号は変わりません。
+(1) 第4節の $J=t(I_d+O(t^2))$ より $D/t^d\to1$ です。従って十分小さい正の時刻で $D>0$。切断時刻より前では [距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) の証明により共役点がなく、$J$ は可逆です。
+
+[行列式と可逆性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) により $D$ は0にならず、連続性から符号は変わりません。
 
 固定した $t$ で時刻の増分 $h$ を0へ近づけます。$o(h)$ は各成分を $h$ で割ると0へ収束する剰余を表します。$J(t+h)=J(t)+hJ'(t)+o(h)$ と展開すると
 
