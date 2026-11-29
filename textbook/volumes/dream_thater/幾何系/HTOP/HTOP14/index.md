@@ -182,7 +182,7 @@ $$
 > が成立する。
 <!-- formal-statement-end -->
 
-写像族を連結する座標と、懸垂で追加する座標を別に取ったので、基点を修正する操作も懸垂と両立します。
+写像族を連結する座標と、懸垂で追加する座標を別に取ったので、基点を修正する操作も懸垂と両立します。なお $T_n$ は成分を移すホモトピー同値です。逆向きには $f\mapsto f*e_n$ を使います。三つの写像を連結するとき、分割点を連続に動かして括弧の付け方を変えられます。すると往復部分 $e_n^{-}*e_n$ または $e_n*e_n^{-}$ を縮約できます。残る定値部分の長さを0にすれば元の $f$ に戻ります。これらの変形は写像とパラメータについて連続であり、写像空間上のホモトピーを与えます。
 
 <!-- proof-start -->
 ### 証明
@@ -304,7 +304,7 @@ $$
 > - 残る $k\equiv2,4,5,6\pmod8$ では零群。
 <!-- formal-statement-end -->
 
-外部入力です。Adamsの計算とAdams予想の解決を用いた像の定理であり、証明は本講で扱う範囲を越えます。出典は Adams, *On the groups J(X). IV* (1966) と Quillen, *The Adams conjecture* (1971)、定理のまとめは Ji, *The J-homomorphism*, Theorem 2.1（そこでは偶数番のBernoulli数を番号付けし直しています）です。本講の定義は作用を恒等写像から平行移動する表示であり、文献のHopf構成による表示と安定化後に一致するという標準的な同定も外部入力とします。球面の座標順による全体の符号差は像を変えません。
+外部入力です。Adamsの計算とAdams予想の解決を用いた像の定理であり、証明は本講で扱う範囲を越えます。出典は Adams, *On the groups J(X). IV* (1966) と Quillen, *The Adams conjecture* (1971)、定理のまとめは Ji, *The J-homomorphism*, Theorem 2.1（そこでは偶数番のBernoulli数を番号付けし直しています）です。本講の定義は作用を恒等写像の成分から定値写像の成分へ移す表示です。QuickのLecture 30およびMathewのDefinition 1はこの写像空間による定義を採用しています。球面の座標順による全体の符号差は像を変えません。
 
 例えば $k=3$ では $r=1$ なので $B_2/(4\cdot1)=1/24$、従って像は位数24です。$k=7$ では $B_4=-1/30$ なので $B_4/8=-1/240$、位数240です。$k=1$ では位数2であり、[最初の二つの安定球面群の計算](../HTOP9/index.md#ref-htop9-low-stems)による $\pi_1^S\cong\mathbb Z/2\mathbb Z$ と合わせれば、この次数では全射です。像の位数を知ることだけでは一般の終域の群全体は決まりません。
 
@@ -519,7 +519,9 @@ $$
 ## 参考文献
 
 - J. F. Adams, [On the groups J(X). IV](https://doi.org/10.1016/0040-9383(66)90004-8), Topology 5 (1966), 21–71.
-- D. Quillen, [The Adams conjecture](https://doi.org/10.1016/0040-9383(71)90011-5), Topology 10 (1971), 67–80.
+- D. Quillen, [The Adams conjecture](https://doi.org/10.1016/0040-9383(71)90018-8), Topology 10 (1971), 67–80.
+- Gereon Quick, [The J-homomorphism and the e-invariant](https://ncatlab.org/nlab/files/QuickEInvariantAndJHomomorphism.pdf), Lecture 30.
+- Akhil Mathew, [Notes on the J-homomorphism](https://math.uchicago.edu/~amathew/j.pdf), Definition 1.
 - Caleb Ji, [The J-homomorphism](https://www.math.columbia.edu/~calebji/J-homomorphism.pdf), Theorem 2.1.
 - M. A. Kervaire and J. W. Milnor, [Groups of Homotopy Spheres: I](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/kervaire-milnor.pdf), Annals of Mathematics 77 (1963), 504–537, §3–4.
 - J. Milnor, *Topology from the Differentiable Viewpoint*, Princeton University Press, §7（フレーム付きコボルディズムと崩壊構成）。
