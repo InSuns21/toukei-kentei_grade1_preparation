@@ -46,7 +46,14 @@ $(0,2)$ も段1で零なので零類です。一方、$\overline1$ は段1以降
 
 <!-- formal-statement-start -->
 > **定理（直極限の構成と普遍性）**
-> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$（各 $u_n:G_n\to G_{n+1}$ は準同型）を与える。[可換群の列の直極限](#def-htop9-sequential-colimit) $L=\varinjlim G_n$ は、定義の関係と加法によって定まる可換群である。準同型 $i_n:G_n\to L,\ i_n(a)=[n,a]$ は $i_{n+1}\circ u_n=i_n$ を満たす。
+> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$ を与える。各 $u_n:G_n\to G_{n+1}$ は準同型とする。
+> [可換群の列の直極限](#def-htop9-sequential-colimit) $L=\varinjlim G_n$ は、定義の関係と加法によって定まる可換群である。準同型
+
+$$
+i_n:G_n\to L,\qquad i_n(a)=[n,a]
+$$
+
+> は $i_{n+1}\circ u_n=i_n$ を満たす。
 > 可換群 $H$ と準同型 $h_n:G_n\to H$ が $h_{n+1}\circ u_n=h_n$ を満たすなら、すべての $n$ で $h\circ i_n=h_n$ となる準同型 $h:L\to H$ がただ一つ存在する。
 <!-- formal-statement-end -->
 
@@ -102,7 +109,13 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（直極限の末尾と安定化）**
-> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$（各 $u_n:G_n\to G_{n+1}$ は準同型）を与え、その直極限を $L$ とする。整数 $d\ge N$ に対し、$n\ge d$ の部分列の直極限から $L$ への、代表をそのまま送る自然な準同型は同型である。
+> 非負整数 $N$ と可換群の列 $(G_n,u_n)_{n\ge N}$ を与える。各 $u_n:G_n\to G_{n+1}$ は準同型とし、その直極限を $L$ とする。
+> 整数 $d\ge N$ に対し、次の自然な準同型（代表をそのまま送る写像）は同型である。
+
+$$
+\varinjlim_{n\ge d}G_n\longrightarrow L
+$$
+
 > さらに、すべての $n\ge d$ で $u_n$ が同型なら、$i_d:G_d\to L$ も同型である。
 <!-- formal-statement-end -->
 
