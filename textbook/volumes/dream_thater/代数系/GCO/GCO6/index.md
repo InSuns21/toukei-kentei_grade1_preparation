@@ -2,7 +2,7 @@
 
 前講では、一つの局所体の二つの一次類から有理数の整数剰余類を作った。今度は数体の複数の完備化で同時に条件を指定したい。各局所条件を満たす元を自由に選べても、その組が一つの大域類から来るとは限らない。局所値の総和を用いて、この障害を検出しよう。
 
-直接前提：[GCO5](../GCO5/index.md)、[IWA18](../../IWA/IWA18/index.md)、[ANF20](../../ANF/ANF20/index.md)。以下では有限係数・数体の場合を扱う。
+直接前提：[GCO2](../GCO2/index.md)、[GCO5](../GCO5/index.md)、[IWA18](../../IWA/IWA18/index.md)、[ANF20](../../ANF/ANF20/index.md)。以下では有限係数・数体の場合を扱う。
 
 ## 1. 有限個の素点を残す
 
@@ -117,7 +117,7 @@ $$
 **定義の確認**：実素点で自明作用の $M=\mathbb Z/4\mathbb Z$ を取る。$N$ は2倍、$(c-1)M=0$、固定元は全体である。従って $\widehat H^0=M/2M\simeq\mathbb Z/2\mathbb Z$、$\widehat H^1=\{0,2\}\simeq\mathbb Z/2\mathbb Z$、$\widehat H^2=M/2M$。次数0の局所化で固定元2を送るとノルム像に入るため零となる。複素素点なら修正前の次数0は位数4、修正後は零群である。
 <!-- definition-example-end -->
 
-実素点の不変写像は $H^2(\mathbb R,\mathbb C^\times)\simeq \frac12\mathbb Z/\mathbb Z$ を用いる。巡回群の周期性でこの群は $\mathbb R^\times/N\mathbb C^\times=\mathbb R^\times/\mathbb R_{>0}$ となり、$-1$ の類を $1/2+\mathbb Z$ に送る。実素点の修正群のカップ積による完全性は Milne I §2 Theorem 2.13(a) を引用する。有限素点では[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) を用い、複素素点では両群とも零である。
+実素点では Brauer 類の局所不変量を定めるために $H^2(\mathbb R,\mathbb C^\times)\simeq \frac12\mathbb Z/\mathbb Z$ を用いる。[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) でこの群は $\mathbb R^\times/N\mathbb C^\times=\mathbb R^\times/\mathbb R_{>0}$ となり、$-1$ の類を $1/2+\mathbb Z$ に送る。実素点の修正群のカップ積による完全性は Milne I §2 Theorem 2.13(a) を引用する。有限素点では[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) を用い、複素素点では両群とも零である。
 
 各素点のペアリングを $\langle a,b\rangle_v$ と書くと
 $$
@@ -146,7 +146,7 @@ $$
 >
 > 数体 $F$ と有限連続 $G_F$ 加群 $M$ を取る。有限集合 $S$ は全無限素点、係数の分岐素点、$|M|$ を割る素数の上の全素点、少なくとも一つの有限素点を含むとする。
 >
-> 大域群 $H_S^i(M)$ と無限素点修正局所項 $P_S^i(M)$ は有限であり、$i=1,2$ について完全な双対
+> $i=0,1,2$ に対して大域群 $H_S^i(M)$ と無限素点修正局所項 $P_S^i(M)$ は有限であり、$i=1,2$ について完全な双対
 $$
 K_S^i(M)\simeq K_S^{3-i}(M^D)^*
 $$
@@ -224,7 +224,7 @@ $$
 \forall z\in H_S^{2-i}(M^D),\quad
  B_i(a,\lambda_{M^D}^{2-i}(z))=0
 $$
-と同値である。$z$ を動かして得られる局所化全体は $\operatorname{im}\lambda_{M^D}^{2-i}$ だから、この条件は[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) の定義そのものである。従って $\ker\gamma_i=(\operatorname{im}\lambda_{M^D}^{2-i})^\perp$。 [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の局所項の完全性を代入すれば結論を得る。二重直交補の公式により逆側の像も第一の像の直交補になる。
+と同値である。$z$ を動かして得られる局所化全体は $\operatorname{im}\lambda_{M^D}^{2-i}$ だから、この条件は[有限群のペアリングに関する直交補](../GCO5/index.md#def-gco5-annihilator) の定義そのものである。従って $\ker\gamma_i=(\operatorname{im}\lambda_{M^D}^{2-i})^\perp$。 [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の局所項の完全性を代入すれば結論を得る。[完全ペアリングの直交補の位数と二重直交補](../GCO5/index.md#thm-gco5-annihilator-size) により逆側の像も第一の像の直交補になる。
 <!-- proof-end -->
 
 特に $x\in H_S^1(M),z\in H_S^1(M^D)$ なら
@@ -253,7 +253,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（局所条件の直積の直交補）**
 >
-> 有限SのPoitou–Tate九項完全列の仮定の下、$L=\prod_{v\in S}L_v$ ならば
+> [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の仮定の下、各 $v\in S$ で $L_v\subseteq\mathcal H_v^1(M)$ を部分群とし、$L=\prod_{v\in S}L_v$ と置く。このとき
 $$
 L^\perp=\prod_{v\in S}L_v^\perp,\qquad
 |L|\cdot |L^\perp|=|P_S^1(M)|.
@@ -277,7 +277,7 @@ $b\in L^\perp$ とし、素点 $w$ と任意の $l_w\in L_w$ を選ぶ。他の�
 <!-- formal-statement-start -->
 > **命題（局所条件群の核と像）**
 >
-> 有限SのPoitou–Tate九項完全列の仮定の下、$L\subseteq A=P_S^1(M)$、$U=\operatorname{im}\lambda_M^1$、$V=\operatorname{im}\lambda_{M^D}^1$ とする。$H_L=(\lambda_M^1)^{-1}(L)$ なら
+> [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の仮定の下、$A=P_S^1(M)$、$B=P_S^1(M^D)$、部分群 $L\subseteq A$、$U=\operatorname{im}\lambda_M^1$、$V=\operatorname{im}\lambda_{M^D}^1$ とする。$H_L=(\lambda_M^1)^{-1}(L)$ なら
 $$
 0\to K_S^1(M)\to H_L\xrightarrow{\lambda_M^1} U\cap L\to0,
 $$
@@ -292,7 +292,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$K_S^1(M)$ の局所化は零だから $H_L$ に含まれる。$H_L$ 上での局所化の核はもとの核と同じである。像が $U\cap L$ に含まれるのは定義から従う。逆に $a\in U\cap L$ は $U$ の元だからある $x$ の局所化であり、$a\in L$ なのでその $x$ は $H_L$ に入る。従って短完全列を得て、各ファイバーが核の剰余類であることから
+$K_S^1(M)$ の局所化は零だから $H_L$ に含まれる。$H_L$ 上での局所化の核はもとの核と同じである。像が $U\cap L$ に含まれるのは定義から従う。逆に $a\in U\cap L$ は $U$ の元だからある $x$ の局所化であり、$a\in L$ なのでその $x$ は $H_L$ に入る。従って短完全列を得て、像の各元の逆像が核の剰余類であることから
 $$
 |H_L|=|K_S^1(M)|\,|U\cap L|.
 $$
@@ -308,7 +308,7 @@ $$
 $$
 |U\cap L|=\frac{|B|}{|V+L^\perp|}
 $$
-となり、先のファイバーの式に代入して結論を得る。
+となり、先の位数の式に代入して結論を得る。
 <!-- proof-end -->
 
 例えば $A=B=\mathbb F_5^2$ とし、ペアリングは内積を5で割って整数剰余類を取る模型とする。$U=\langle(1,2)\rangle$ なら $V=\{(b_1,b_2):b_1+2b_2=0\}=\langle(3,1)\rangle$。局所条件を $L=\langle(1,0)\rangle$ とすると $U\cap L=0$ なので大域条件群は核だけである。双対側でも $L^\perp=\langle(0,1)\rangle$、$V+L^\perp=B$ だから比は1。$L=A$ に広げると $L^\perp=0$ となり、比は $25/5=5$ に増える。ここで有限次元模型は実際の数体の局所化像を指定したものではなく、完全性から従う計算を切り出したものである。
@@ -393,10 +393,10 @@ $D$ では生成元 $(1,1)$ により条件は $b_1+b_2=0\bmod8$。従って $D^
 
 - Level: B
 
-有限SのPoitou–Tate九項完全列の仮定の下、$|H_S^1(M^D)|=3^5$、$|\operatorname{im}\lambda_{M^D}^1|=3^3$、$|H_S^2(M)|=3^4$ とする。$|\operatorname{coker}\gamma_1|$ と $|\operatorname{im}\lambda_M^2|$ を求めよ。
+[有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の仮定の下、$|H_S^1(M^D)|=3^5$、$|\operatorname{im}\lambda_{M^D}^1|=3^3$、$|H_S^2(M)|=3^4$ とする。$|\operatorname{coker}\gamma_1|$ と $|\operatorname{im}\lambda_M^2|$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 局所化のファイバーは核の剰余類なので $|K_S^1(M^D)|=3^5/3^3=3^2$。 [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の連結写像 $\delta_1$ は $\ker\delta_1=\operatorname{im}\gamma_1$、$\operatorname{im}\delta_1=K_S^2(M)$ を満たす。従って余核は $K_S^2(M)$ と同型である。核の双対性により $K_S^2(M)\simeq K_S^1(M^D)^*$ なので位数 $3^2$。よって
+**詳細解答。** 局所化像の各元の逆像は核の剰余類なので $|K_S^1(M^D)|=3^5/3^3=3^2$。 [有限SのPoitou–Tate九項完全列](#thm-gco6-poitou-tate) の連結写像 $\delta_1$ は $\ker\delta_1=\operatorname{im}\gamma_1$、$\operatorname{im}\delta_1=K_S^2(M)$ を満たす。従って余核は $K_S^2(M)$ と同型である。核の双対性により $K_S^2(M)\simeq K_S^1(M^D)^*$ なので位数 $3^2$。よって
 $$
 |\operatorname{im}\lambda_M^2|
 =|H_S^2(M)|/|K_S^2(M)|=3^4/3^2=9.

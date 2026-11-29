@@ -1,7 +1,7 @@
 chapter: GCO6
 scope: dream-theater
 coverage: complete
-prerequisites: [GCO5, IWA18, ANF20]
+prerequisites: [GCO2, GCO5, IWA18, ANF20]
 forward_references: []
 concepts:
   - id: number-theory.gco6-s
@@ -13,7 +13,7 @@ concepts:
     name: "非分岐一次コホモロジー"
     kind: definition
     introduction: formal
-    requires: [number-theory.gco2-inflation, number-theory.gco1-cohomology]
+    requires: [number-theory.gco2-inflation, number-theory.gco2-inflation-restriction, number-theory.gco1-cohomology]
   - id: number-theory.gco6-modified
     name: "無限素点修正局所項"
     kind: definition

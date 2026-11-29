@@ -2,7 +2,7 @@ id: GCO6
 title: "大域Poitou–Tate完全列・局所条件・直交補空間"
 volume: foundations
 status: supplementary
-prerequisites: [GCO5, IWA18, ANF20]
+prerequisites: [GCO2, GCO5, IWA18, ANF20]
 official_scope: []
 learning_objectives:
   - 有限集合Sと非分岐一次コホモロジーおよび制限付き直積を区別する
