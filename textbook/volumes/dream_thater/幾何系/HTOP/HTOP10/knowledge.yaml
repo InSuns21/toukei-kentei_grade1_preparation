@@ -29,3 +29,8 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [htop.spectral-sequence-page-transition]
+  - id: htop.spectral-sequence-extension-problem
+    name: スペクトル系列の拡大問題
+    kind: definition
+    introduction: formal
+    requires: [htop.bounded-filtration-convergence, category.exact-sequence]
