@@ -1,0 +1,22 @@
+id: FFT28
+title: "有限拡大・切断多項式・巡回多項式剰余環への三軸格納"
+volume: foundations
+status: supplementary
+prerequisites: [FFT4, FFT27]
+official_scope: []
+learning_objectives:
+  - 有限拡大・切断多項式・巡回多項式剰余環の三軸の基底と簡約規則を説明できる
+  - 混合基数住所を復元し入力容量と各軸の余白を検証できる
+  - 三軸格納による通常の多項式乗算を証明し桁上がりを含む係数回収を計算できる
+  - 切断長の整数選択と格納・回収の線形費用を評価できる
+definitions:
+  - { id: FFT28-DEF-01, name: 三軸格納代数 }
+theorems:
+  - { id: FFT28-THM-01, name: 三軸格納による通常の多項式乗算 }
+  - { id: FFT28-PROP-01, name: 切断長の整数選択 }
+canonical_examples: [三軸の簡約, 混合基数住所, 桁上がりによる衝突, 切断長の選択]
+problem_patterns: [FFT28-A01, FFT28-A02, FFT28-A03, FFT28-A04, FFT28-B01, FFT28-B02, FFT28-B03, FFT28-B04, FFT28-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 2.5, review: 1 }

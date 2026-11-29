@@ -114,7 +114,7 @@ chapters:
     title: "fiber間でscratchを借りる操作、word同期（Lemma 6.4）のアドレス・メモリ・ゲートの台帳、異なる軸長の積。"
   - id: FFT28
     path: textbook/volumes/dream_thater/計算系/FFT/FFT28
-    status: planned
+    status: completed
     title: "有限拡大・jet・巡回代数の三軸packing、折り返し回避とcarryを含むgather、$8n\\le erN\\le9n$ の選択。"
   - id: FFT29
     path: textbook/volumes/dream_thater/計算系/FFT/FFT29
