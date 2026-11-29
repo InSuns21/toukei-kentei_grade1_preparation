@@ -10,7 +10,7 @@
 
 [GEO15 の切断時刻](../../GEO/GEO15/index.md#def-geo15-cut-time) を $c_p(u)$ とします。$0<t<c_p(u)$ では [切断点集合の外での距離の滑らかさ](../RCG2/index.md#thm-rcg2-distance-regularity) が使え、$\nabla r(\gamma(t))=\dot\gamma(t)$ です。
 
-放射方向に直交する空間を $N_t=\dot\gamma(t)^\perp$ とします。$N_0=u^\perp$ の正規直交基底を平行移動して $E_1(t),\ldots,E_d(t)$ を作ります。[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry) と測地線方程式により、各時刻でこれは $N_t$ の正規直交基底です。以後、$N_t$ のベクトルをこの基底で列ベクトルとして表します。基底の共変微分は0なので、共変微分は成分の通常の微分になります。
+放射方向に直交する空間を $N_t=\dot\gamma(t)^\perp$ とします。$N_0=u^\perp$ の正規直交基底を平行移動して $E_1(t),\ldots,E_d(t)$ を作ります。[平行移動の等長性](../../GEO/GEO13/index.md#prop-geo13-parallel-isometry) と[測地線方程式](../../GEO/GEO14/index.md#prop-geo14-geodesic-equation)により、各時刻でこれは $N_t$ の正規直交基底です。以後、$N_t$ のベクトルをこの基底で列ベクトルとして表します。基底の共変微分は0なので、共変微分は成分の通常の微分になります。
 
 $R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での $d\times d$ 行列です。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により出力は $N_t$ に属し、$R_t$ は対称です。[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に $\dot\gamma$ を加えた正規直交基底を代入すると
 
@@ -28,7 +28,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（放射 Jacobi テンソル）**
-> 単位速測地線 $\gamma$ の法空間に沿う平行正規直交基底で、曲率作用素の行列を $R_t$ とする。次の行列初期値問題の解 $J$ を放射 Jacobi テンソルとする。
+> $n\ge2$ 次元 Riemann 多様体の単位速測地線 $\gamma:[0,T]\to M$ に沿う法空間 $\dot\gamma(t)^\perp$ の平行正規直交基底を取る。$d=n-1$、$R_t$ は $X\mapsto R(X,\dot\gamma)\dot\gamma$ のこの基底での行列とする。次の行列初期値問題の解 $J$ を放射 Jacobi テンソルとする。
 >
 $$
 J''+R_t J=0,\qquad J(0)=0,\qquad J'(0)=I_d.
@@ -45,7 +45,7 @@ $$
 
 [GEO17 の指数写像の微分と Jacobi 場](../../GEO/GEO17/index.md#prop-geo17-exp-jacobi) から、基底による同一視を戻すと $J(t)v$ は $(d\exp_p)_{tu}(tw)$ の成分です。
 
-[GEO17 の共役点](../../GEO/GEO17/index.md#def-geo17-conjugate) が生じるとは、両端が0である非零 Jacobi 場が存在することです。その放射成分 $h=g(Y,\dot\gamma)$ は $h''=0$ で、両端が0なら恒等的に0です。従ってその場は法方向にあり、初期微分は非零です。逆に $J(t)v=0$ となる非零 $v$ があれば、初期微分が $v$ である非零の場が両端で0です。こうして $J(t)$ の非可逆性と共役点の存在が同値になります。
+[GEO17 の共役点](../../GEO/GEO17/index.md#def-geo17-conjugate) が生じるとは、両端が0である非零 Jacobi 場が存在することです。その放射成分を $h=g(Y,\dot\gamma)$ と置きます。測地線方程式から $h''=g(Y'',\dot\gamma)$、Jacobi 方程式と曲率の反対称性から $h''=-g(R(Y,\dot\gamma)\dot\gamma,\dot\gamma)=0$ です。両端が0なら一次関数 $h$ は恒等的に0です。従ってその場は法方向にあり、初期微分は非零です。逆に $J(t)v=0$ となる非零 $v$ があれば、初期微分が $v$ である非零の場が両端で0です。こうして $J(t)$ の非可逆性と共役点の存在が同値になります。
 
 特に $0<t<c_p(u)$ では共役点がないことが [距離の滑らかさの定理](../RCG2/index.md#thm-rcg2-distance-regularity) の証明で示されているので、$J(t)$ は可逆です。切断時刻と最初の共役時刻は必ずしも一致しません。
 
@@ -149,7 +149,7 @@ $$
 
 [GEO12 の Laplace--Beltrami 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) は $\Delta_g f=\operatorname{div}_g\nabla f$ でした。この発散が共変微分の跡であることを確認します。向きは局所的に選べば十分です。局所正規直交標構 $e_1,\ldots,e_n$ を向きに整合させると体積形式 $\mu$ は $\mu(e_1,\ldots,e_n)=1$ を満たします。
 
-ベクトル場 $V$ による Lie 微分をこの標構で評価すると
+ベクトル場 $V$ による [Lie 微分](../../GEO/GEO7/index.md#def-geo7-lie-derivative) をこの標構で評価すると
 
 $$
 (\mathcal L_V\mu)(e_1,\ldots,e_n)
@@ -347,7 +347,7 @@ $d=3$、$R_t=0$ なので [放射 Jacobi テンソルの定義](#def-rcg3-jacobi
 
 - Level: A
 
-半径2の標準三次元球面上で $t=\pi/2$ と $t=3\pi/2$ における $S$ と $\Delta_g r$ を求めよ。
+半径2の標準三次元球面上で点 $p$ を固定する。$r=d_g(p,\cdot)$ とし、$p$ からの単位速放射測地線に沿って $t=\pi/2$ と $t=3\pi/2$ における $S$ と $\Delta_g r$ を求めよ。
 
 <!-- solution-start -->
 $d=2$、$k=1/4$、切断時刻は $2\pi$ なので両点で [対数微分](#def-rcg3-radial-shape-operator) が距離 Hessian を表します。$J=2\sin(t/2)I_2$、$J'=\cos(t/2)I_2$ より $S=\frac12\cot(t/2)I_2$。$t=\pi/2$ なら $\cot(\pi/4)=1$ なので $S=I_2/2$、跡は1。$t=3\pi/2$ なら $\cot(3\pi/4)=-1$ なので $S=-I_2/2$、跡は $-1$ です。
@@ -392,7 +392,7 @@ $$
 
 - Level: B
 
-半径 $a>0$ の円と実直線の平坦円柱を考える。円周方向に単位速で進む測地線の $J$ と $S$ を求め、時刻 $\pi a$ で $S$ は定義できるが距離 Hessian は定義できない理由を述べよ。
+半径 $a>0$ の円と実直線の平坦円柱を考える。点 $p$ から円周方向に単位速で進む測地線の $J$ と $S$ を求め、時刻 $\pi a$ で $S$ は定義できるが距離 Hessian は定義できない理由を述べよ。
 
 <!-- solution-start -->
 局所的に円弧長と高さを座標とすれば計量は $dx^2+dy^2$ なので曲率0、$d=1$ です。[放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) は $J(t)=t$、[対数微分](#def-rcg3-radial-shape-operator) は $S=1/t$。よって $\pi a$ でも非退化で $S=1/(\pi a)$ です。
@@ -444,7 +444,7 @@ $$
 
 - Level: B
 
-単位二次元球面と実直線の積に積計量を入れる。放射方向を球面の単位接ベクトルとし、曲率行列、$J$、$S$、$m$ を求めよ。$0<t<\pi$ で、$k=1/2$ の Laplace 比較は使えるが、同じ $k$ の断面曲率下界を仮定する Hessian 比較は使えないことを説明せよ。
+単位二次元球面と実直線の積に積計量を入れる。放射方向を球面の単位接ベクトルとし、曲率行列、$J$、$S$、$m$ を求めよ。放射測地線の始点からの距離を $r$ とする。$0<t<\pi$ で、$k=1/2$ の Laplace 比較は使えるが、同じ $k$ の断面曲率下界を仮定する Hessian 比較は使えないことを説明せよ。
 
 <!-- solution-start -->
 [RCG1 の積計量の曲率](../RCG1/index.md#ref-rcg1-product-curvature) より、球面内の法方向の曲率は1、直線方向との混合平面は0。平行基底をこの順で取ると $R_t=\operatorname{diag}(1,0)$ です。[放射 Jacobi テンソル](#def-rcg3-jacobi-tensor) の各成分の初期値問題を解くと
@@ -456,7 +456,7 @@ $$
 
 $0<t<\pi$ では両対角成分が非零なので $S=\operatorname{diag}(\cot t,1/t)$、$m=\cot t+1/t$。この区間で球面測地線は一意な最短測地線で、積でも直線方向に余計に動いて短くなることはありません。切断時刻は $\pi$ です。
 
-$ d=2$、$\operatorname{Ric}(\dot\gamma,\dot\gamma)=1=dk$ で、模型の正の区間は $0<t<\sqrt2\pi$。従って [Laplace 比較定理](#thm-rcg3-laplacian-comparison) を使えます。
+$d=2$、$\operatorname{Ric}(\dot\gamma,\dot\gamma)=1=dk$ で、模型の正の区間は $0<t<\sqrt2\pi$。従って [Laplace 比較定理](#thm-rcg3-laplacian-comparison) を使えます。
 
 $$
 \cot t+1/t\le\sqrt2\cot(t/\sqrt2).
