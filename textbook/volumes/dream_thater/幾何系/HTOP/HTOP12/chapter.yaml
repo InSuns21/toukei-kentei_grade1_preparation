@@ -2,7 +2,7 @@ id: HTOP12
 title: "Eilenberg–Mac Lane空間・Postnikov塔"
 volume: foundations
 status: supplementary
-prerequisites: [HTOP4, HTOP5, HTOP6, HTOP11, ATOP28, ATOP29]
+prerequisites: [HTOP4, HTOP5, HTOP6, HTOP11, ATOP28, ATOP29, CM1-10]
 official_scope: []
 learning_objectives:
   - Eilenberg–Mac Lane空間のホモトピー群の条件を確認できる
