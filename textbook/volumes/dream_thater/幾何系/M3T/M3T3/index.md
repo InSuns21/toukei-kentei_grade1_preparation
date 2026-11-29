@@ -104,7 +104,7 @@ $$
 
 $B$ の境界に積近傍 $S^2\times(-\epsilon,\epsilon)$ を取り、負側を $B$ の内部、正側を $P$ の内部とする。$U=\operatorname{int}_M P\cup(S^2\times(-\epsilon,\epsilon))$、$V=\operatorname{int}_M B\cup(S^2\times(-\epsilon,\epsilon))$ と置く。$U,V$ は開集合で $M=U\cup V$、$U\cap V=S^2\times(-\epsilon,\epsilon)$ である。
 
-$U$ の負座標を $t\mapsto(1-u)t$（$0\le u\le1$）で0へ押し、その他を固定すれば $P$ への強変形レトラクトとなる。$V$ も正座標を0へ押して $B$ に変形できる。交わりは両側を0へ押して $S^2$ に変形できる。各集合は弧状連結である。
+$U$ の負座標を $t\mapsto(1-u)t$（$0\le u\le1$）で0へ押し、その他を固定すれば $P$ への強変形レトラクトとなる。$V$ も正座標を0へ押して $B$ に変形できる。交わりは両側を0へ押して $S^2$ に変形できる。$P$ は第1節の連結性の議論と局所弧状連結性から弧状連結であり、$B,S^2$ も弧状連結なので各開集合と交わりは弧状連結である。
 
 まず $b\in S^2$ を選ぶ。[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) で各基本群を同定し、[van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用すると
 
@@ -114,7 +114,7 @@ $$
 \langle\!\langle i(\ell)j(\ell)^{-1}:\ell\in\pi_1(S^2,b)\rangle\!\rangle .
 $$
 
-ここで $i,j$ は両側への包含が誘導する写像である。球体は可縮なので $\pi_1(B,b)=1$、また上で示したように $\pi_1(S^2,b)=1$ である。従って関係式は自明元のみで、右辺は $\pi_1(P,b)*1\cong\pi_1(P,b)$ となる。自由積の第一因子への写像はもとの包含が誘導する写像なので、この同型は包含によるものである。一般の $b\in P$ には $P$ 内の道で [基本群の基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) を適用する。包含はその道も保つので結論が成立する。
+ここで $i,j$ は両側への包含が誘導する写像である。球体は可縮なので [可縮空間は単連結](../../ATOP/ATOP4/index.md#prop-atop4-contractible-simply-connected) により $\pi_1(B,b)=1$、また上で示したように $\pi_1(S^2,b)=1$ である。従って関係式は自明元のみで、右辺は $\pi_1(P,b)*1\cong\pi_1(P,b)$ となる。自由積の第一因子への写像はもとの包含が誘導する写像なので、この同型は包含によるものである。一般の $b\in P$ には $P$ 内の道で [基本群の基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) を適用する。包含はその道も保つので結論が成立する。
 <!-- proof-end -->
 
 <a id="thm-m3t3-sum-group"></a>
@@ -137,7 +137,7 @@ $$
 
 第1節の $P,Q$ を使う。貼付球面の座標 $t$ の負側を $P$、正側を $Q$ とする。$P$ の内部と積近傍の和を $U$、$Q$ の内部と積近傍の和を $V$ とすれば、二つの開集合は連結和を覆い、交わりは積近傍である。正座標だけを0へ押す変形で $U$ は $P$ に、負座標だけを0へ押す変形で $V$ は $Q$ に、両側を押す変形で交わりは $S^2$ に強変形レトラクトする。
 
-三集合の弧状連結性と共通基点を確認したので [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用できる。$G=\pi_1(P)$、$K=\pi_1(Q)$ と書くと、$\pi_1(S^2)=1$ により
+三集合の弧状連結性と共通基点を確認し、[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) で各群を同定したので [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用できる。$G=\pi_1(P)$、$K=\pi_1(Q)$ と書くと、$\pi_1(S^2)=1$ により
 
 $$
 \pi_1(M\#N)\cong (G*K)/\langle\!\langle 1\rangle\!\rangle=G*K .
@@ -217,18 +217,18 @@ $M\cong P\#Q$ を任意の分解とし、その貼付球面を $S$ とする。�
 <a id="thm-m3t3-alexander-sphere"></a>
 
 <!-- formal-statement-start -->
-> **定理（Alexander の球面定理：引用）**
+> **定理（Alexander の定理：引用）**
 > $\mathbb R^3$ 内の任意の滑らかに埋め込まれた2球面は、滑らかに埋め込まれた閉3球体の境界である。
 <!-- formal-statement-end -->
 
 出典：[Hatcher, Notes on Basic 3-Manifold Topology, Chapter 1, §1.1, Theorem 1.1](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=2)。同書 pp.2–5 の証明を引用し、本講では証明しません。この定理は滑らかな埋め込みに対する主張です。
 
-$S^3$ 内の任意の滑らかな球面 $S$ について、球面外の点 $p$ を選ぶと、$S^3\setminus\{p\}$ は立体射影により $\mathbb R^3$ と微分同相です。射影先で [Alexander の球面定理](#thm-m3t3-alexander-sphere) を適用して球体を得て、逆射影で $S^3$ 内へ戻せば $S$ を境界とする球体が得られます。よって $S^3$ は既約で、[既約なら素](#prop-m3t3-irreducible-prime) により素です。
+$S^3$ 内の任意の滑らかな球面 $S$ について、球面外の点 $p$ を選ぶと、$S^3\setminus\{p\}$ は立体射影により $\mathbb R^3$ と微分同相です。射影先で [Alexander の定理](#thm-m3t3-alexander-sphere) を適用して球体を得て、逆射影で $S^3$ 内へ戻せば $S$ を境界とする球体が得られます。よって $S^3$ は既約で、[既約なら素](#prop-m3t3-irreducible-prime) により素です。
 
 <a id="prop-m3t3-product-prime"></a>
 
 <!-- formal-statement-start -->
-> **命題（$S^2\times S^1$ は素だが既約でない）**
+> **命題（球面と円周の積の素性と非既約性）**
 > 積の向きを持つ連結閉滑らかな3多様体 $X=S^2\times S^1$ は素多様体であり、既約多様体ではない。
 <!-- formal-statement-end -->
 
@@ -268,12 +268,12 @@ $$
 
 $P$ の基点 $b$ の上の一点 $\widetilde b$ を選ぶ。各 $x\in P$ へ $P$ 内の道を取り、$\widetilde b$ からの持上げの終点を $s(x)$ と定める。[閉じた持上げの判定](../../ATOP/ATOP9/index.md#thm-atop9-closed-lift) により、二つの道の一方を他方の逆走と連結したループは $\pi_1(P)=1$ なのでその持上げは閉じる。道の持上げの一意性から両道の持上げの終点は一致し、$s$ は良定義である。被覆の局所逆写像と一致するので $s$ は滑らかで、$p\circ s$ は $P$ の包含である。従って $s$ は単射であり、コンパクトな $P$ から Hausdorff 空間への埋め込みで、局所的には境界も含め微分同相の制限である。
 
-こうして $\widetilde P=s(P)\subset\mathbb R^3\setminus\{0\}$ は境界が滑らかな球面であるコンパクトな3次元の領域となった。$\partial\widetilde P$ に [Alexander の球面定理](#thm-m3t3-alexander-sphere) を適用し、境界が一致する球体 $D$ を $\mathbb R^3$ 内に得る。[Jordan–Brouwer分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) により補集合には二つの成分があり、一方は $\operatorname{int}D$、他方は非有界である。$\operatorname{int}\widetilde P$ は弧状連結で、球面を除いた空間で開かつ閉である。コンパクト性により非有界な成分ではありえず、$\operatorname{int}\widetilde P=\operatorname{int}D$ となる。境界も等しいため $\widetilde P=D$ である。
+こうして $\widetilde P=s(P)\subset\mathbb R^3\setminus\{0\}$ は境界が滑らかな球面であるコンパクトな3次元の領域となった。$\partial\widetilde P$ に [Alexander の定理](#thm-m3t3-alexander-sphere) を適用し、境界が一致する球体 $D$ を $\mathbb R^3$ 内に得る。[Jordan–Brouwer分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) により補集合には二つの成分があり、一方は $\operatorname{int}D$、他方は非有界である。$\operatorname{int}\widetilde P$ は弧状連結で、球面を除いた空間で開かつ閉である。コンパクト性により非有界な成分ではありえず、$\operatorname{int}\widetilde P=\operatorname{int}D$ となる。境界も等しいため $\widetilde P=D$ である。
 
 従って $P$ は球体であり、球体を付け戻した $M$ は第1節の半球の貼付と境界写像の延長によって $S^3$ と微分同相である。任意の分解で少なくとも一方が $S^3$ なので $X$ は素である。
 <!-- proof-end -->
 
-この証明で用いたのは Alexander の定理であって、単連結な閉3多様体を分類する定理ではありません。向き付け可能な場合、素だが既約でないものは実はこの積だけです（[Hatcher, 同書 Proposition 1.4, p.6](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=7)）。その一般的な逆向きの議論に必要な非分離球面の切断と復元は後の講義で扱います。
+この証明で用いたのは Alexander の定理であって、単連結な閉3多様体を分類する定理ではありません。向き付け可能な場合、素だが既約でないものは実はこの積だけです（[Hatcher, 同書 Proposition 1.4, p.6](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=7)）。その一般的な逆向きの議論に必要な非分離球面の切断と復元は後の講義で扱います。ここで引用する Alexander の定理は、次講の球面定理（sphere theorem）とは別の定理です。
 
 | 多様体 | 素 | 既約 | 判定の根拠 |
 |---|---|---|---|
@@ -332,7 +332,7 @@ $X$ は連結閉滑らかな3多様体である。除去する球体は滑らか
 <!-- solution-start -->
 **詳細解答**
 
-[既約なら素](#prop-m3t3-irreducible-prime) の対偶は「素でなければ既約でない」である。従って前者はありえない。後者は元の命題の逆でも対偶でもなく、一般に偽である。[積の素性と非既約性](#prop-m3t3-product-prime) により $S^2\times S^1$ が反例となる。非分離球面は球体を囲まないが、二つの因子を分ける球面でもないことが、逆が失敗する幾何学的な理由である。
+[既約なら素](#prop-m3t3-irreducible-prime) の対偶は「素でなければ既約でない」である。従って前者はありえない。後者は元の命題の逆でも対偶でもなく、一般に偽である。[球面と円周の積の素性と非既約性](#prop-m3t3-product-prime) により $S^2\times S^1$ が反例となる。非分離球面は球体を囲まないが、二つの因子を分ける球面でもないことが、逆が失敗する幾何学的な理由である。
 <!-- solution-end -->
 
 ### 演習 M3T3-B1：三つの因子
@@ -400,9 +400,9 @@ $P$ を $X=S^2\times S^1$ 内のコンパクト連結滑らかな3次元部分�
 
 (1) $x_0\in P$ とその上の点 $\widetilde x_0$ を固定する。$x_0$ から $x$ までの二つの道 $\alpha,\beta$ を $P$ 内に取ると、$\alpha*\beta^{-1}$ は $P$ 内で自明なループである。[閉じた持上げの判定](../../ATOP/ATOP9/index.md#thm-atop9-closed-lift) からその持上げは閉じる。道の持上げの一意性により $\alpha,\beta$ の持上げは同じ終点を持つ。その終点を $s(x)$ とすれば、局所逆写像により連続で滑らかな写像 $s$ が定まる。$p(s(x))=x$ なので単射であり、コンパクト性から像への同相、局所逆写像の制限なので滑らかな埋め込みである。
 
-(2) $(u,t)\mapsto e^t u$ で $\mathbb R^3\setminus\{0\}$ に移す。像 $K$ はコンパクトで境界が滑らかな球面である。[Alexander の球面定理](#thm-m3t3-alexander-sphere) で同じ境界を持つ球体 $D$ が存在する。[Jordan–Brouwer分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) で境界の補集合は二成分となる。$K$ の内部は補集合内で開かつ閉、連結かつ有界なので、有界成分 $\operatorname{int}D$ と一致する。両者の境界が一致するから $K=D$ であり、$P$ も球体である。
+(2) $(u,t)\mapsto e^t u$ で $\mathbb R^3\setminus\{0\}$ に移す。像 $K$ はコンパクトで境界が滑らかな球面である。[Alexander の定理](#thm-m3t3-alexander-sphere) で同じ境界を持つ球体 $D$ が存在する。[Jordan–Brouwer分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) で境界の補集合は二成分となる。$K$ の内部は補集合内で開かつ閉、連結かつ有界なので、有界成分 $\operatorname{int}D$ と一致する。両者の境界が一致するから $K=D$ であり、$P$ も球体である。
 
-(3) $u_0\in S^2$ とし、円周方向のループ $\gamma(v)=(u_0,e^{2\pi iv})$（$0\le v\le1$）を考える。$(u_0,0)$ からの持上げは $(u_0,v)$ で、終点は $(u_0,1)$ である。これは出発点と異なる。もし $P$ がこのループを含むなら、その包含を持ち上げる写像 $s$ は同じ基点を異なる二点へ送ることを強いられて矛盾する。従って (1) の道に依らない終点の構成は一般の $P$ には使えない。単連結性は持上げの良定義性に効いている。
+(3) $u_0\in S^2$ とし、円周方向のループ $\gamma(v)=(u_0,e^{2\pi iv})$（$0\le v\le1$）を考える。$(u_0,0)$ からの持上げは $(u_0,v)$ で、終点は $(u_0,1)$ である。これは出発点と異なる。例えばこのループと交わらない小球体を $X$ から除いた空間 $P$ は境界が球面であり、このループを含む。もしその包含を持ち上げる写像 $s$ が存在するなら、$s$ は同じ基点を異なる二点へ送ることを強いられて矛盾する。従って (1) の道に依らない終点の構成は一般の $P$ には使えない。単連結性は持上げの良定義性に効いている。
 <!-- solution-end -->
 
 ## 7. まとめ

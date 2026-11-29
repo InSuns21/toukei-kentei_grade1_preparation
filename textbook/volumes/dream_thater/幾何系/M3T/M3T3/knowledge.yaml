@@ -47,13 +47,12 @@ concepts:
     introduction: formal
     requires: [m3t.prime, m3t.irreducible, m3t.separating-sphere]
   - id: m3t.alexander-sphere
-    name: "Alexander の球面定理"
+    name: "Alexander の定理"
     kind: theorem
     introduction: formal
     requires: [m3t.closed-three-manifold]
   - id: m3t.product-prime
-    name: "S2×S1 の素性と非既約性"
+    name: "球面と円周の積の素性と非既約性"
     kind: proposition
     introduction: formal
-    introduction_aliases: ["は素だが既約でない"]
     requires: [m3t.prime, m3t.irreducible, m3t.nonseparating-sphere, m3t.connected-sum-group, m3t.alexander-sphere, atop.closed-lift-criterion, atop.jordan-brouwer-separation, atop.free-group-normal-form, m3t.heegaard-presentation]
