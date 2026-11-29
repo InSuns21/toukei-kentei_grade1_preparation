@@ -414,7 +414,11 @@ $$
 
 ## 6. 写像度から整数の剰余群を作る
 
-球面 $S^n$ の基点付き自己写像 $f_m$ で [球面の写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が $m\in\mathbb Z$ のものを考えます。$n\ge2$ とします。[高次の連結性](../HTOP6/index.md#def-htop6-connectivity) の意味で $(n-1)$ 連結とは、道連結で、次数 $1$ から $n-1$ までのホモトピー群が自明であることです。以下の $\widetilde H_k(-;\mathbb Z)$ は [被約特異ホモロジー群](../../ATOP/ATOP17/index.md#def-atop17-reduced-homology) を表し、正次数では通常のホモロジー、道連結空間の0次では零です。
+球面 $S^n$ の基点付き自己写像 $f_m$ で [球面の写像度](../../ATOP/ATOP23/index.md#def-atop23-degree) が $m\in\mathbb Z$ のものを考えます。$n\ge2$ とします。
+
+[高次の連結性](../HTOP6/index.md#def-htop6-connectivity) の意味で $(n-1)$ 連結とは、道連結で、次数 $1$ から $n-1$ までのホモトピー群が自明であることです。
+
+以下の $\widetilde H_k(-;\mathbb Z)$ は [被約特異ホモロジー群](../../ATOP/ATOP17/index.md#def-atop17-reduced-homology) を表し、正次数では通常のホモロジー、道連結空間の0次では零です。
 
 存在は [絶対Hurewicz定理](../HTOP6/index.md#thm-htop6-hurewicz) から確認できます。[相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) を一点と一枚の $n$ 胞体からなる $S^n$ に適用すれば、$S^n$ は $(n-1)$ 連結です。
 
@@ -464,7 +468,15 @@ $$
 
 [写像度の基本性質](../../ATOP/ATOP23/index.md#thm-atop23-degree-properties) から合成の次数は $m$ です。
 
-この有限CW複体の $n$ 次胞体は一枚だけであり、その基底を $e$、新しい $(n+1)$ 次胞体の基底を $E$ とします。従って [胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) にこの付着写像を代入すると $d_{n+1}(E)=me$ です。$n\ge2$ なので $n-1$ 次の胞体はなく $d_n=0$ です。ここで $d_k$ は [胞体境界](../../ATOP/ATOP22/index.md#def-atop22-cellular-chain) の次数 $k$ から $k-1$ への準同型です。基点の0次成分を除くと、非零の胞体鎖群は
+この有限CW複体の $n$ 次胞体は一枚だけであり、その基底を $e$、新しい $(n+1)$ 次胞体の基底を $E$ とします。
+
+$d_k$ は [胞体境界](../../ATOP/ATOP22/index.md#def-atop22-cellular-chain) の次数 $k$ から $k-1$ への準同型です。[胞体境界の係数公式](../../ATOP/ATOP22/index.md#thm-atop22-incidence) に付着写像を代入すると
+
+$$
+d_{n+1}(E)=me.
+$$
+
+$n\ge2$ なので $n-1$ 次の胞体はなく $d_n=0$ です。基点の0次成分を除くと、非零の胞体鎖群は
 
 $$
 0\longrightarrow \mathbb ZE
@@ -578,7 +590,17 @@ $$
 
 と定められます。底面で二つの式が一致し、錐の基点の同一視も保つので連続です。$vj=g$ です。
 
-一般の終域 $Z$ では、完全性は $\operatorname{im}j^*=(f^*)^{-1}(0)$ を与えます。従って全射の必要十分条件は全ての $[g]\in[B,Z]_*$ に対し $[gf]=0$ となることです。例えば $f$ 自体が基点固定で零ホモトピックなら、その零ホモトピーに $g$ を合成すれば条件が成立します。反対に $A=B=Z=S^1$、$f=\mathrm{id}$ では $f^*$ は恒等であり、恒等写像の類は零でありません（[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)）。従って $j^*$ の像は定値写像の類だけで、全射ではありません。
+一般の終域 $Z$ では、[写像錐による完全性](#thm-htop7-cone-exact) は
+
+$$
+\operatorname{im}j^*=(f^*)^{-1}(0)
+$$
+
+を与えます。従って全射の必要十分条件は全ての $[g]\in[B,Z]_*$ に対し $[gf]=0$ となることです。
+
+例えば $f$ 自体が基点固定で零ホモトピックなら、その零ホモトピーに $g$ を合成すれば条件が成立します。
+
+反対に $A=B=Z=S^1$、$f=\mathrm{id}$ では $f^*$ は恒等であり、恒等写像の類は零でありません（[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)）。従って $j^*$ の像は定値写像の類だけで、全射ではありません。
 <!-- solution-end -->
 
 ### 演習 HTOP7-B2：二重錐の符号
