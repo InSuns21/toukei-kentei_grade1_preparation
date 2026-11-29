@@ -1,0 +1,38 @@
+chapter: CYC5
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC4
+  - AG3-13
+forward_references: []
+concepts:
+  - id: intersection-theory.line-bundle-intersection
+    name: 線束との交叉演算
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（線束との交叉演算）"]
+    requires: [intersection-theory.cartier-cycle, intersection-theory.length-order, intersection-theory.rational-equivalence, algebraic-geometry.cartier-picard]
+  - id: intersection-theory.effective-cartier-local-length
+    name: 有効Cartier因子との交叉の局所長表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有効Cartier因子との交叉の局所長表示）"]
+    requires: [intersection-theory.line-bundle-intersection, algebraic-geometry.local-intersection-multiplicity, intersection-theory.local-length]
+  - id: intersection-theory.divisor-intersection-symmetry
+    name: 二つの線束の因子交叉の対称性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二つの線束の因子交叉の対称性）"]
+    requires: [intersection-theory.line-bundle-intersection, intersection-theory.length-order, intersection-theory.rational-equivalence]
+  - id: intersection-theory.line-intersection-descent
+    name: 線束との交叉のChow群への降下
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線束との交叉のChow群への降下）"]
+    requires: [intersection-theory.divisor-intersection-symmetry, intersection-theory.divisor-projection-formula, intersection-theory.rational-equivalence]
+  - id: intersection-theory.line-intersection-operations
+    name: 線束との交叉演算の加法性・可換性・射影公式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（線束との交叉演算の加法性・可換性・射影公式）"]
+    requires: [intersection-theory.line-intersection-descent, intersection-theory.divisor-intersection-symmetry, intersection-theory.divisor-projection-formula, intersection-theory.push-rational]

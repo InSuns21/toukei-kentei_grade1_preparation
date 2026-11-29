@@ -1,0 +1,39 @@
+id: "CYC5"
+title: "Cartier因子との交叉・AG3-13の局所長から一般構成"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC4
+  - AG3-13
+official_scope: []
+learning_objectives:
+  - 線束の非零有理切断から交叉演算を構成し選択独立性を示せる
+  - 有効Cartier因子との交叉を局所長で計算し含有成分の自己交叉と区別できる
+  - 二次元局所環の相互律から二つの線束の因子交叉の対称性を導ける
+  - 主因子の消失を証明し交叉演算がChow群へ降下することを示せる
+  - 加法性・可換性・射影公式を計算に適用できる
+definitions:
+  - { id: CYC5-DEF-01, name: 線束との交叉演算 }
+theorems:
+  - { id: CYC5-PROP-01, name: 有効Cartier因子との交叉の局所長表示 }
+  - { id: CYC5-THM-01, name: 二つの線束の因子交叉の対称性 }
+  - { id: CYC5-THM-02, name: 線束との交叉のChow群への降下 }
+  - { id: CYC5-PROP-02, name: 線束との交叉演算の加法性・可換性・射影公式 }
+canonical_examples:
+  - 接触次数と局所商環の長さ
+  - 射影平面の直線の自己交叉
+  - 双対線束の負の交叉
+  - 二次元局所環での相互律
+problem_patterns:
+  - CYC5-A1
+  - CYC5-A2
+  - CYC5-A3
+  - CYC5-A4
+  - CYC5-B1
+  - CYC5-B2
+  - CYC5-B3
+  - CYC5-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 6, review: 4 }
