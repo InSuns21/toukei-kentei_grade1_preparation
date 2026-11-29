@@ -62,7 +62,7 @@ chapters:
     title: "固定素数radix、共通固有基底・可換query、全shiftを均等割当する理由と整数countの集中幅・例外率。"
   - id: FFT15
     path: textbook/volumes/dream_thater/計算系/FFT/FFT15
-    status: planned
+    status: completed
     title: "指示関数の文字展開、二項係数の形式級数、整数係数の補間でLemma 4.2を示す。標数が次数以下でも成立する理由。"
   - id: FFT16
     path: textbook/volumes/dream_thater/計算系/FFT/FFT16
