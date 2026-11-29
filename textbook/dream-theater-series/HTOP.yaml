@@ -7,7 +7,7 @@ chapters:
   - { id: HTOP1, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP1, status: completed, title: "相対ホモトピー群・完全列・基点と作用" }
   - { id: HTOP2, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP2, status: completed, title: "ファイブレーションとホモトピー持上げ・長完全列" }
   - { id: HTOP3, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP3, status: completed, title: "Hopfファイブレーションと球面の低次ホモトピー群" }
-  - { id: HTOP4, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP4, status: planned, title: "CW近似・胞体近似・相対CW対" }
+  - { id: HTOP4, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP4, status: completed, title: "CW近似・胞体近似・相対CW対" }
   - { id: HTOP5, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP5, status: planned, title: "Whitehead定理・弱ホモトピー同値" }
   - { id: HTOP6, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP6, status: planned, title: "Hurewicz定理と単連結ホモロジー球面の判定" }
   - { id: HTOP7, path: textbook/volumes/dream_thater/幾何系/HTOP/HTOP7, status: planned, title: "ホモトピー余ファイブレーション・写像錐・懸垂" }
