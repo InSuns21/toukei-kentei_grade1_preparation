@@ -25,6 +25,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-fft30-multiplication-envelope -->
+**定義の確認**
+
 例えば、長さ1では二つの独立変数の積に1ゲートを要する。長さ2では4回の係数乗算と1回の加算で積を求められるため $M_K(2)\le5$ である。従って $\mu_K(1)=2$、$2\le\mu_K(2)\le1+5/2$ となる。これは最小回路を具体的に知らなくても使える評価である。
 <!-- definition-example-end -->
 
