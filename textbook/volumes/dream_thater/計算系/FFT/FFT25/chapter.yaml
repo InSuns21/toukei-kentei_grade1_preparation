@@ -1,0 +1,25 @@
+id: FFT25
+title: "等比格子上の評価・補間とNewton分解"
+volume: foundations
+status: supplementary
+prerequisites: [FFT4, FFT24]
+official_scope: []
+learning_objectives:
+  - 等比格子上の評価行列と相異なる点の条件を説明できる
+  - Newton基底の係数変換と評価行列を具体的に構成できる
+  - 三角Toeplitz行列と切断多項式乗算の関係および逆元を導ける
+  - Newton分解の成分公式と三角分解の一意性からLemma 6.2を証明できる
+  - 五因子の作用順を追って評価と補間を計算できる
+definitions:
+  - { id: FFT25-DEF-01, name: 等比格子上の評価行列 }
+  - { id: FFT25-DEF-02, name: 等比格子のNewton基底 }
+  - { id: FFT25-DEF-03, name: 三角Toeplitz行列 }
+theorems:
+  - { id: FFT25-PROP-01, name: 三角Toeplitz行列の逆 }
+  - { id: FFT25-LEM-01, name: 等比格子のNewton分解 }
+canonical_examples: [有理数体上の三点評価, Newton基底の評価, 三角Toeplitz逆元, 五因子による補間]
+problem_patterns: [FFT25-A01, FFT25-A02, FFT25-A03, FFT25-A04, FFT25-B01, FFT25-B02, FFT25-B03, FFT25-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2.5, exercises: 2.5, review: 0.5 }
