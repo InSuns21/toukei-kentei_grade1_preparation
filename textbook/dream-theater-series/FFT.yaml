@@ -82,7 +82,7 @@ chapters:
     title: "Theorem 4.1を組み立て、batch幅・修復率・pencil段数・基底変換・係数環を台帳化。奇標数でのswap（Cor.4.5）と停止線。"
   - id: FFT20
     path: textbook/volumes/dream_thater/計算系/FFT/FFT20
-    status: planned
+    status: completed
     title: "addressの二分・補助軸・query積、有限体の直交和を展開して積の核から $D_\\ell^{\\otimes k}$ を取り出す。"
   - id: FFT21
     path: textbook/volumes/dream_thater/計算系/FFT/FFT21

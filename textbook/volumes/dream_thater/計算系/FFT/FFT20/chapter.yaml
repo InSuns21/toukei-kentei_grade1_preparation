@@ -1,0 +1,24 @@
+id: FFT20
+title: "住所の二分とクエリ積によるFourier核の構成"
+volume: foundations
+status: supplementary
+prerequisites: [FFT2, FFT19]
+official_scope: []
+learning_objectives:
+  - 住所を専用軸と補助軸に分け全クエリの指数を計算できる
+  - 有限体の直交和から一桁対の核を導出できる
+  - 位相と住所交換によりクエリ積をテンソル冪Fourier変換に戻せる
+  - クエリ冪の作用軸と一括修復の呼出し費用を区別できる
+definitions:
+  - { id: FFT20-DEF-01, name: 専用・補助軸クエリ }
+theorems:
+  - { id: FFT20-PROP-01, name: クエリ積の全軸位相 }
+  - { id: FFT20-LEM-01, name: 一桁対の位相作用の核 }
+  - { id: FFT20-THM-01, name: クエリ積からのテンソル冪Fourier変換 }
+  - { id: FFT20-PROP-02, name: 専用・補助軸上のクエリ冪の核 }
+canonical_examples: [二進住所の作用軸, 三進一桁対の核, 四点局所核の位相補正]
+problem_patterns: [FFT20-A01, FFT20-A02, FFT20-A03, FFT20-A04, FFT20-B01, FFT20-B02, FFT20-B03, FFT20-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

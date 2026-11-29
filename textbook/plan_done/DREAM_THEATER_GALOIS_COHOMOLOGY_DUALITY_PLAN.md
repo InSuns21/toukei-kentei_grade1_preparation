@@ -1,6 +1,6 @@
 # DREAM THEATER — GCO — 算術コホモロジーと双対性（8講）
 
-2026-11-29 分冊。実装着手済。進捗は[系列manifest](../dream-theater-series/GCO.yaml)を正本とする。 元の[FOUR FRONTIERS横断ルート](DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊・全8講実装完了。進捗は[系列manifest](../dream-theater-series/GCO.yaml)を正本とする。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -54,4 +54,25 @@ IWA18の既出連続H¹/H²・Kummer・Selmerを再定義せず、BSD9/10/17–1
 
 ## 状態管理
 
-初回実装により着手済。次講・完了位置はmanifestから導出し、他系列の実装を待たない。
+2026-11-29 完了。GCO1–8 は全講 completed、予定講義の残りなし。系列固有の実装・追跡監査と依存・公開索引確認を完了し、本計画を plan_done に移動する。FOUR FRONTIERS 全体、BSD・ETO・RHP 等の別系列の完了を意味しない。
+
+### 完了時の確認記録
+
+基準 main: `62504c6543db559d58b94874fddf77152466e569`。全8講の本文がそれぞれの追跡監査PRの最終headと同一blobであることを確認。以下のPRは全件マージ済みで、各最終headの教材・Pages・用語・演習・概念の5 workflow がすべて成功。
+
+| 講 | 追跡監査PR | formal statement | Level A/B/C | 詳細解答 |
+|---|---|---:|---:|---:|
+| GCO1 | [#5069](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5069) | 13 | 4/4/2 | 10 |
+| GCO2 | [#5075](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5075) | 8 | 4/4/1 | 9 |
+| GCO3 | [#5083](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5083) | 8 | 4/4/1 | 9 |
+| GCO4 | [#5093](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5093) | 9 | 4/4/1 | 9 |
+| GCO5 | [#5101](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5101) | 7 | 4/4/1 | 9 |
+| GCO6 | [#5111](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5111) | 7 | 4/4/1 | 9 |
+| GCO7 | [#5115](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5115) | 6 | 4/4/1 | 9 |
+| GCO8 | [#5122](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5122) | 5 | 4/4/1 | 9 |
+| 計 | 8件 | 63 | 32/32/9 | 73 |
+
+- 全章の chapter.yaml / knowledge.yaml の直接prerequisites 一致、coverage: complete、演習数と実本文の一致を確認。外部直接前提 ANF14/15/20、IWA18、EC9、CATB7-02/05 は完成済み。
+- 系列内の異なる章への明示stable anchor参照138箇所は全て実在し、後続章への依存逆転なし。GCO1–3 の余鎖・移送・Tate周期性、GCO4–5 のKummer・Brauer・局所双対、GCO6–8 のPoitou–Tate・Selmer比較・Cassels–Tateと平方性の接続を、各章の主要結果・監査記録で照合。
+- 公開目次 `textbook/dream-theater-toc/060_代数系/057_galois-cohomology.md` に全8講が実在パスで順に登録済み。全章の追跡監査でPages assembly成功。今回の移動PRでも検証する。
+- 深い算術定理の原典全証明の再証明は当初の引用境界外。既存の章別数学・読者粒度監査の記録を利用した系列完了確認であり、今回新たな全73題の独立再計算や第三者査読、実ブラウザ目視を実施したという意味ではない。図・ラボの追加変更なし。

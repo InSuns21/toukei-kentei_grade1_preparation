@@ -1,0 +1,27 @@
+chapter: HTOP8
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP7, HTOP3]
+forward_references: []
+concepts:
+  - id: htop.blakers-massey
+    name: Blakers–Masseyのホモトピー切除定理
+    aliases: [ホモトピー切除定理]
+    kind: theorem
+    introduction: formal
+    requires: [htop.relative, htop.connectivity, htop.cw-subcomplex]
+  - id: htop.suspension-map
+    name: 懸垂準同型
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, htop.group, htop.reduced-suspension]
+  - id: htop.freudenthal
+    name: Freudenthal懸垂定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.blakers-massey, htop.suspension-map, htop.reduced-cone, htop.exact]
+  - id: htop.sphere-stable-range
+    name: 球面の懸垂安定範囲
+    kind: corollary
+    introduction: formal
+    requires: [htop.freudenthal, htop.cellular-approximation, htop.hurewicz-theorem]

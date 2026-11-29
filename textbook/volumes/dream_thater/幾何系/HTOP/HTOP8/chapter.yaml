@@ -1,0 +1,23 @@
+id: HTOP8
+title: "Blakers–MasseyとFreudenthal懸垂定理の適用条件"
+volume: foundations
+status: supplementary
+prerequisites: [HTOP7, HTOP3]
+official_scope: []
+learning_objectives:
+  - ホモトピー切除定理の対の連結性と同型全射の範囲を確認できる
+  - 懸垂準同型を代表写像から構成し群演算との整合を説明できる
+  - 二つの錐と相対群の完全列からFreudenthalの次数条件を導出できる
+  - 球面の固定次数差の安定範囲と全射境界を区別し反例を説明できる
+definitions:
+  - { id: HTOP8-DEF-01, name: 懸垂準同型 }
+theorems:
+  - { id: HTOP8-THM-01, name: Blakers–Masseyのホモトピー切除定理 }
+  - { id: HTOP8-THM-02, name: Freudenthal懸垂定理 }
+  - { id: HTOP8-COR-03, name: 球面の懸垂安定範囲 }
+canonical_examples: [二つの円板による球面, 恒等写像の懸垂, 二次球面の全射境界]
+problem_patterns: [HTOP8-A1, HTOP8-A2, HTOP8-A3, HTOP8-A4, HTOP8-B1, HTOP8-B2, HTOP8-B3, HTOP8-B4, HTOP8-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
