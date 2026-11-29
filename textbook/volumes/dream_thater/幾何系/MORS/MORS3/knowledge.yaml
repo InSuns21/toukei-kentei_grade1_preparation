@@ -1,0 +1,36 @@
+chapter: MORS3
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS2, GEO3]
+forward_references: []
+concepts:
+  - id: mors.proper-map
+    name: 固有写像
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: mors.proper-injective-immersion
+    name: 固有な単射はめ込みは埋め込み
+    kind: proposition
+    introduction: formal
+    requires: [mors.proper-map, geometry.immersion, geometry.embedding]
+  - id: mors.embedded-image
+    name: 埋め込みの像
+    kind: proposition
+    introduction: formal
+    requires: [geometry.embedding, geometry.immersion-local-normal-form, geometry.embedded-submanifold, geometry.submanifold-inclusion-tangent]
+  - id: mors.whitney-weak-embedding
+    name: Whitney の弱埋め込み定理
+    kind: theorem
+    introduction: formal
+    requires: [mors.proper-map, geometry.embedding]
+  - id: mors.whitney-strong-embedding
+    name: Whitney の強埋め込み定理
+    kind: theorem
+    introduction: formal
+    requires: [geometry.embedding]
+  - id: mors.double-point-dimension
+    name: 異なる二点の一致集合の次元
+    kind: proposition
+    introduction: formal
+    requires: [mors.transversality, mors.transverse-preimage]
