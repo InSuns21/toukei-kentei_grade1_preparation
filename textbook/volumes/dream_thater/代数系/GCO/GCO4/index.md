@@ -33,7 +33,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco4-roots -->
-**定義の確認**： $K=\mathbb Q$、$n=4$ なら $\mu_4=\{1,i,-1,-i\}$。$i^j i^k=i^{j+k}$、$(i^j)^{-1}=i^{-j}$（指数は法4で読める）なので積と逆元で閉じる。自己同型は $z^4=1$ を保存するため群自己同型として作用する。各元の固定群は有限 Galois 拡大 $\mathbb Q(i)/\mathbb Q$ に対応する開部分群 $G_{\mathbb Q(i)}$ を含むので開である。複素共役は $i\mapsto-i$ と作用する。従って係数群は巡回群だが作用は自明とは限らない。
+**定義の確認**： $K=\mathbb Q$、$n=4$ なら $\mu_4=\{1,i,-1,-i\}$。指数は法4で読めるので、
+
+$$
+i^j i^k=i^{j+k},\qquad (i^j)^{-1}=i^{-j}
+$$
+
+により積と逆元で閉じる。
+
+自己同型は $z^4=1$ を保存するため群自己同型として作用する。各元の固定群は有限 Galois 拡大 $\mathbb Q(i)/\mathbb Q$ に対応する開部分群 $G_{\mathbb Q(i)}$ を含むので開である。複素共役は $i\mapsto-i$ と作用する。従って係数群は巡回群だが作用は自明とは限らない。
 <!-- definition-example-end -->
 
 $a\in K^\times$ の $n$ 乗根 $b$ を選ぶ。$g(a)=a$ だから $(g(b)/b)^n=g(a)/a=1$ となり、$g(b)/b$ は $\mu_n$ に属する。これを一次の類へ送ると、$b$ の選び方も $a$ に $n$ 乗元を掛けた違いも忘れることができる。
@@ -206,7 +214,13 @@ $$
 
 ## 3. 巡回代数とノルム商
 
-$E/K$ を有限巡回 Galois 拡大、$s$ を Galois 群の生成元、$d=[E:K]$ を拡大次数とする（ここで整数 $d$ は余鎖微分の記号とは別物である）。ノルムは $N_{E/K}(b)=\prod_{j=0}^{d-1}s^j(b)$ と書く。次数1では $E=K$ であり、以下の構成は $u=a$ と読む。生成元に対応する記号 $u$ を用い、$u$ が係数を通過するとき $s$ が作用し、$d$ 回掛けると $a\in K^\times$ に戻る代数を作る。
+$E/K$ を有限巡回 Galois 拡大、$s$ を Galois 群の生成元、$d=[E:K]$ を拡大次数とする（ここで整数 $d$ は余鎖微分の記号とは別物である）。ノルムは
+
+$$
+N_{E/K}(b)=\prod_{j=0}^{d-1}s^j(b)
+$$
+
+と書く。生成元に対応する記号 $u$ を用い、$u$ が係数を通過するとき $s$ が作用し、$d$ 回掛けると $a\in K^\times$ に戻る代数を作る。次数1では $E=K$ であり、以下の構成は $u=a$ と読む。
 
 <a id="def-gco4-cyclic-algebra"></a>
 
@@ -227,7 +241,15 @@ $$
 $$
 (x+yu)(z+wu)=xz+3y s(w)+(xw+y s(z))u.
 $$
-係数は全て $E$ にあり閉じている。単位元は $1+0u$ である。$u^2i=3i$ と $u(ui)=u(-iu)=iu^2=3i$ が一致する。一般の結合則は直後の定理の証明で、全基底元について確かめる。$[E:K]=2$ は $X^2+1$ が $\mathbb F_3$ に根を持たず $\mathbb Q_3$ 上でも既約なことから従う（根があれば付値0で、その剰余が根になる）。従って $1,i,u,iu$ は $K$ 基底で、この代数の $K$ 次元は4である。
+係数は全て $E$ にあり閉じている。単位元は $1+0u$ である。
+
+$$
+u^2i=3i,\qquad u(ui)=u(-iu)=iu^2=3i
+$$
+
+が一致する。一般の結合則は直後の定理の証明で、全基底元について確かめる。
+
+$[E:K]=2$ は $X^2+1$ が $\mathbb F_3$ に根を持たず $\mathbb Q_3$ 上でも既約なことから従う（根があれば付値0で、その剰余が根になる）。従って $1,i,u,iu$ は $K$ 基底で、この代数の $K$ 次元は4である。
 <!-- definition-example-end -->
 
 <a id="thm-gco4-cyclic-norm"></a>
@@ -307,7 +329,15 @@ $K=\mathbb Q_3$、$E=K(i)$ は [非分岐局所拡大の Frobenius](../../ANF/AN
 
 ## 4. 局所体で二次の障害を一つの数にする
 
-以下、局所体は有限剰余体を持つ非 Archimedes 完備離散付値体とする。標数0の局所体について学んだ [一様化元と正規化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) と同じ規約で、付値 $v_K:K^\times\to\mathbb Z$ は一様化元 $\pi_K$ に対し $v_K(\pi_K)=1$ と正規化する。$\mathcal O_K$ は付値環（零と付値が非負の元）、$\mathcal O_K^\times$ はその単元群（付値0の元）である。有理数を整数の差で同一視した加法群 $\mathbb Q/\mathbb Z$ では、例えば $1/3$ と $4/3$ は同じ元であり、$1/3$ の位数は3である。
+以下、局所体は有限剰余体を持つ非 Archimedes 完備離散付値体とする。標数0の局所体について学んだ [一様化元と正規化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) と同じ規約で、付値は次のように正規化する。
+
+$$
+v_K:K^\times\to\mathbb Z,\qquad v_K(\pi_K)=1.
+$$
+
+ここで $\pi_K$ は一様化元、$\mathcal O_K$ は付値環（零と付値が非負の元）、$\mathcal O_K^\times$ はその単元群（付値0の元）である。
+
+有理数を整数の差で同一視した加法群 $\mathbb Q/\mathbb Z$ では、例えば $1/3$ と $4/3$ は同じ元であり、$1/3$ の位数は3である。
 
 剰余体の位数を $q$ とすると、剰余体上の $q$ 乗写像を誘導する自己同型が算術的 Frobenius である。$K/\mathbb Q_p$ が有限拡大なら、[非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により非分岐 $d$ 次拡大には標準の生成元がある。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) では付値を $d$ で割った余りが障害を表した。
 
@@ -540,7 +570,11 @@ $$
 
 第3問。[局所不変写像と余制限](#thm-gco4-corestriction) より余制限の不変量は $2/3+\mathbb Z$。これは元の不変量と等しいが、一般に合成は恒等ではない。本例では $4\alpha-\alpha=3\alpha=0$ だから一致する。
 
-第4問。[Galois対応](../../FLD/FLD4/index.md#thm-fld4-fundamental-galois) により巡回群 $\langle F\rangle$ の位数3の部分群 $\langle F^4\rangle$ の固定体は次数4の中間体である。非分岐拡大の一意性から $L$ をこの固定体として取れる。$E/L$ の次数は3で、剰余体の位数が $|k_L|=|k_K|^4$ なので [非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により算術的 Frobenius は $F^4$ である。$\operatorname{Gal}(E/L)=\langle F^4\rangle$ への桁上がり余サイクルの制限では $i=4i',j=4j'$（$0\le i',j'<3$）だから
+第4問。[Galois対応](../../FLD/FLD4/index.md#thm-fld4-fundamental-galois) により巡回群 $\langle F\rangle$ の位数3の部分群 $\langle F^4\rangle$ の固定体は次数4の中間体である。非分岐拡大の一意性から $L$ をこの固定体として取れる。
+
+$E/L$ の次数は3で、剰余体の位数が $|k_L|=|k_K|^4$ なので [非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により算術的 Frobenius は $F^4$ である。
+
+従って $\operatorname{Gal}(E/L)=\langle F^4\rangle$ への桁上がり余サイクルの制限では $i=4i',j=4j'$（$0\le i',j'<3$）だから
 $$
 \left\lfloor\frac{4i'+4j'}{12}\right\rfloor
 =\left\lfloor\frac{i'+j'}3\right\rfloor.
