@@ -123,9 +123,33 @@ $$
 
 $D$ はねじれ群である。実際、$x\in D$ を表す一次余サイクル $z:G_F\to E(\bar F)$ は連続で値域が離散である。零の逆像は開集合であり、余サイクル式 $z(gh)=z(g)+g z(h)$ と $z(1)=0$ から積と逆元で閉じるので開部分群である。そこへの制限は零となる。その部分群の有限指数倍で元の類が零になることは [余制限と制限の合成](../GCO1/index.md#thm-gco1-transfer-composition) から従う。
 
-二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。Kummer完全列は標数0で任意の正整数 $m$ に対して成立する。標数0なので $m$ 倍写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。$a_v,b_v$ は局所への制限を表す。ここから $a,b$ はペアリングそのものではなく一次余サイクルの名前として用いる。$d$ は微分積分の微分ではなく [Galois余鎖の微分](../GCO1/index.md#def-gco1-cochains) であり、例えば零次余鎖 $P$ に対し $(dP)(g)=gP-P$、一次余鎖 $s$ に対し $(ds)(g,h)=g s(h)-s(gh)+s(g)$ である。添字 $v$ は局所制限を表し、$d$ と制限は可換である（[制限写像](../GCO1/index.md#thm-gco1-restriction)）。
+二つの類 $x,y\in D$ に対し、両方を消す正整数 $m$ を選ぶ。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) により $E[m]$ 値の一次余サイクル $a,b$ に持ち上げられる。
 
-以下は Poonen–Stoll, [The Cassels–Tate pairing on polarized abelian varieties](https://math.mit.edu/~poonen/papers/sha.pdf), Annals of Mathematics 150 (1999), §12.2, pp.1143–1144 のWeilペアリングによる構成を楕円曲線に適用したもの。$\mu_m=\{\zeta\in\bar F^\times:\zeta^m=1\}$ は [1のべき根の群](../GCO4/index.md#def-gco4-roots) である。Weilペアリング $e_m:E[m]\times E[m]\to\mu_m$ はGalois作用と両立する完全な交代的双加法写像（値域では乗法）であるという事実をここでは引用する。完全とは各側から他方の $\mu_m$ 値指標群への写像が同型となることをいう。符号は引用文献のWeilペアリングの規約を採用する。$\smile$ はこれを係数の写像として用いた [Galois余鎖のカップ積](../GCO5/index.md#def-gco5-cup) を表し、乗法群 $\bar F^\times$ の演算も計算中は加法表記にする。
+Kummer完全列は標数0で任意の正整数 $m$ に対して成立する。このとき倍数写像は代数閉包上で全射である（[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure)）。
+
+ここから $a,b$ は一次余サイクルの名前として用いる。添字 $v$ は局所制限を表し、例えば $a_v,b_v$ はそれぞれの局所余サイクルである。
+
+$d$ は微分積分の微分ではなく [Galois余鎖の微分](../GCO1/index.md#def-gco1-cochains) である。零次余鎖 $P$ の微分は
+
+$$
+(dP)(g)=gP-P.
+$$
+
+一次余鎖 $s$ の微分は
+
+$$
+(ds)(g,h)=g s(h)-s(gh)+s(g).
+$$
+
+ここで $g,h$ は大域または局所のGalois群の元であり、$d$ と局所制限は可換である（[制限写像](../GCO1/index.md#thm-gco1-restriction)）。
+
+以下は Poonen–Stoll, [The Cassels–Tate pairing on polarized abelian varieties](https://math.mit.edu/~poonen/papers/sha.pdf), Annals of Mathematics 150 (1999), §12.2, pp.1143–1144 のWeilペアリングによる構成を楕円曲線に適用したもの。$\mu_m=\{\zeta\in\bar F^\times:\zeta^m=1\}$ は [1のべき根の群](../GCO4/index.md#def-gco4-roots) である。
+
+Weilペアリング $e_m:E[m]\times E[m]\to\mu_m$ はGalois作用と両立する完全な交代的双加法写像（値域では乗法）であるという事実をここでは引用する。
+
+完全とは各側から他方の $\mu_m$ 値指標群への写像が同型となることをいう。符号は引用文献のWeilペアリングの規約を採用する。
+
+$\smile$ はこれを係数の写像として用いた [Galois余鎖のカップ積](../GCO5/index.md#def-gco5-cup) を表し、乗法群 $\bar F^\times$ の演算も計算中は加法表記にする。
 
 1. $m s=a$ となる連続一次余鎖 $s$ を $E[m^2]$ に値を取るように選ぶ。$a$ の有限値域上で点ごとの持ち上げを選べば連続になる。$m\,ds=da=0$ だから $ds$ は $E[m]$ 値である。
 2. $ds\smile b$ は三次余サイクルである。実際 [カップ積の微分則](../GCO5/index.md#thm-gco5-leibniz) により $d(ds\smile b)=d^2s\smile b+ds\smile db=0$。数体について $H^3(F,\bar F^\times)=0$ という外部結果を用い、二次余鎖 $\epsilon$ を $d\epsilon=ds\smile b$ となるように取る。
