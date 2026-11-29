@@ -11,6 +11,7 @@ learning_objectives:
   - 接続写像を定義しファイバーの長完全列の完全性を導ける
   - 積と被覆のホモトピー群を計算し低次数の成分集合を区別できる
 definitions:
+  - { id: HTOP2-DEF-00, name: ファイバー・全空間・底空間 }
   - { id: HTOP2-DEF-01, name: Serreファイブレーション }
   - { id: HTOP2-DEF-02, name: ファイブレーションの接続写像 }
 theorems:

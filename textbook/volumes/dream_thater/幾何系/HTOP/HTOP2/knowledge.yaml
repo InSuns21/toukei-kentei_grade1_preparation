@@ -4,6 +4,24 @@ coverage: complete
 prerequisites: [HTOP1, ATOP5]
 forward_references: []
 concepts:
+  - id: htop.fiber
+    name: ファイバー
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
+  - id: htop.total-space
+    name: 全空間
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
+  - id: htop.base-space
+    name: 底空間
+    kind: definition
+    introduction: formal
+    introduction_aliases: [ファイバー・全空間・底空間]
+    requires: [topology.topological-continuous-map]
   - id: htop.serre-fibration
     name: Serreファイブレーション
     kind: definition
