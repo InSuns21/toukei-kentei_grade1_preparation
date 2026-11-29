@@ -11,7 +11,8 @@ learning_objectives:
   - 局所化列の左端の単射性が一般には成立しない理由を説明できる
   - ベクトル束のホモトピー不変性の次元移動と証明入力を説明できる
   - アフィン空間と射影空間のChow群を計算できる
-definitions: []
+definitions:
+  - { id: CYC4-DEF-01, name: 代数的ベクトル束 }
 theorems:
   - { id: CYC4-THM-01, name: サイクル群の局所化短完全列 }
   - { id: CYC4-THM-02, name: Chow群の局所化完全列 }
