@@ -20,7 +20,7 @@
 
 <!-- definition-example-start: def-eto3-small-etale-site -->
 
-**定義の確認。** $X=\operatorname{Spec}\mathbb Q$、$L=\mathbb Q(\sqrt2)$、$U=\operatorname{Spec}L$ とします。$T^2-2$ の導関数 $2T$ は $L$ で単元なので、[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale)から $U\to X$ はエタールです。両スキームの点は一つずつなので像は全体、従って一つの射だけで被覆になります。恒等射と $L$ の共役から得る自己射はどちらも $X$ 上の射です。
+**定義の確認**。 $X=\operatorname{Spec}\mathbb Q$、$L=\mathbb Q(\sqrt2)$、$U=\operatorname{Spec}L$ とします。$T^2-2$ の導関数 $2T$ は $L$ で単元なので、[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale)から $U\to X$ はエタールです。両スキームの点は一つずつなので像は全体、従って一つの射だけで被覆になります。恒等射と $L$ の共役から得る自己射はどちらも $X$ 上の射です。
 
 <!-- definition-example-end -->
 
@@ -158,7 +158,7 @@ $$
 
 <!-- definition-example-start: def-eto3-geometric-stalk -->
 
-**定義の確認。** $X=\operatorname{Spec}\mathbb Q$、$\Omega=\overline{\mathbb Q}$ とし、上の根の層 $h_Y$ を考えます。$\theta\in\Omega$ を選んで $L\hookrightarrow\Omega$ を固定します。$(Y,\bar u)$ の恒等射は茎の元を与え、評価すると $\theta$ です。共役射を切断に選ぶと $-\theta$ です。どの共通の細分でも幾何点での評価は保存されるので、この二元は同値になりません。一方、別の近傍で同じ値 $\theta$ を取る根は、次の命題のように共通の細分で一致します。
+**定義の確認**。 $X=\operatorname{Spec}\mathbb Q$、$\Omega=\overline{\mathbb Q}$ とし、上の根の層 $h_Y$ を考えます。$\theta\in\Omega$ を選んで $L\hookrightarrow\Omega$ を固定します。$(Y,\bar u)$ の恒等射は茎の元を与え、評価すると $\theta$ です。共役射を切断に選ぶと $-\theta$ です。どの共通の細分でも幾何点での評価は保存されるので、この二元は同値になりません。一方、別の近傍で同じ値 $\theta$ を取る根は、次の命題のように共通の細分で一致します。
 
 <!-- definition-example-end -->
 
@@ -217,7 +217,7 @@ $$
 
 <!-- definition-example-start: def-eto3-constant-sheaf -->
 
-**定義の確認。** $M=\{0,1\}$、$U=X\amalg X$、$X=\operatorname{Spec}k$ とします。二成分上ではそれぞれ二通りで、交差は空です。[エタール被覆による層条件](#thm-eto3-cover-sheaf-test)により二成分の値が独立に貼り合わされ、切断は $(0,0),(0,1),(1,0),(1,1)$ の四つです。定数前層の $M$ からは対角の二つしか出ません。層化が不足する二つの切断を補います。
+**定義の確認**。 $M=\{0,1\}$、$U=X\amalg X$、$X=\operatorname{Spec}k$ とします。二成分上ではそれぞれ二通りで、交差は空です。[エタール被覆による層条件](#thm-eto3-cover-sheaf-test)により二成分の値が独立に貼り合わされ、切断は $(0,0),(0,1),(1,0),(1,1)$ の四つです。定数前層の $M$ からは対角の二つしか出ません。層化が不足する二つの切断を補います。
 
 <!-- definition-example-end -->
 
@@ -233,7 +233,7 @@ $$
 
 <!-- definition-example-start: def-eto3-locally-constant -->
 
-**定義の確認。** $X=\operatorname{Spec}\mathbb Q$ の根の層 $h_Y$ では $V=Y=\operatorname{Spec}L$ がエタール被覆です。第3節の環の分解から $Y\times_X V\simeq V\amalg V$ です。任意の $V$ 上の対象 $W$ で
+**定義の確認**。 $X=\operatorname{Spec}\mathbb Q$ の根の層 $h_Y$ では $V=Y=\operatorname{Spec}L$ がエタール被覆です。第3節の環の分解から $Y\times_X V\simeq V\amalg V$ です。任意の $V$ 上の対象 $W$ で
 
 $$
 \operatorname{Hom}_X(W,Y)
@@ -270,7 +270,7 @@ $$
 
 <!-- definition-example-start: def-eto3-constructible -->
 
-**定義の確認。** $X=\operatorname{Spec}k[t]$、$Y=D(t)$ とし、開埋込みが表す層 $h_Y$ を取ります。分割は $D(t)$ と閉点 $Z=V(t)=\operatorname{Spec}k$ の二つです。
+**定義の確認**。 $X=\operatorname{Spec}k[t]$、$Y=D(t)$ とし、開埋込みが表す層 $h_Y$ を取ります。分割は $D(t)$ と閉点 $Z=V(t)=\operatorname{Spec}k$ の二つです。
 
 前者への[スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change)では $Y\times_X D(t)=D(t)$、後者では
 
