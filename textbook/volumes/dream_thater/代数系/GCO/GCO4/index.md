@@ -206,7 +206,7 @@ $$
 
 ## 3. 巡回代数とノルム商
 
-$E/K$ を有限巡回 Galois 拡大、$s$ を Galois 群の生成元、$d=[E:K]$ を拡大次数とする（ここで整数 $d$ は余鎖微分の記号とは別物である）。ノルムは $N_{E/K}(b)=\prod_{j=0}^{d-1}s^j(b)$ と書く。生成元に対応する記号 $u$ を用い、$u$ が係数を通過するとき $s$ が作用し、$d$ 回掛けると $a\in K^\times$ に戻る代数を作る。
+$E/K$ を有限巡回 Galois 拡大、$s$ を Galois 群の生成元、$d=[E:K]$ を拡大次数とする（ここで整数 $d$ は余鎖微分の記号とは別物である）。ノルムは $N_{E/K}(b)=\prod_{j=0}^{d-1}s^j(b)$ と書く。次数1では $E=K$ であり、以下の構成は $u=a$ と読む。生成元に対応する記号 $u$ を用い、$u$ が係数を通過するとき $s$ が作用し、$d$ 回掛けると $a\in K^\times$ に戻る代数を作る。
 
 <a id="def-gco4-cyclic-algebra"></a>
 
@@ -307,9 +307,9 @@ $K=\mathbb Q_3$、$E=K(i)$ は [非分岐局所拡大の Frobenius](../../ANF/AN
 
 ## 4. 局所体で二次の障害を一つの数にする
 
-以下、局所体は有限剰余体を持つ非 Archimedes 完備離散付値体とする。[一様化元と正規化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) に従い、付値 $v_K:K^\times\to\mathbb Z$ は一様化元 $\pi_K$ に対し $v_K(\pi_K)=1$ と正規化する。$\mathcal O_K$ は付値環（零と付値が非負の元）、$\mathcal O_K^\times$ はその単元群（付値0の元）である。有理数を整数の差で同一視した加法群 $\mathbb Q/\mathbb Z$ では、例えば $1/3$ と $4/3$ は同じ元であり、$1/3$ の位数は3である。
+以下、局所体は有限剰余体を持つ非 Archimedes 完備離散付値体とする。標数0の局所体について学んだ [一様化元と正規化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) と同じ規約で、付値 $v_K:K^\times\to\mathbb Z$ は一様化元 $\pi_K$ に対し $v_K(\pi_K)=1$ と正規化する。$\mathcal O_K$ は付値環（零と付値が非負の元）、$\mathcal O_K^\times$ はその単元群（付値0の元）である。有理数を整数の差で同一視した加法群 $\mathbb Q/\mathbb Z$ では、例えば $1/3$ と $4/3$ は同じ元であり、$1/3$ の位数は3である。
 
-$K/\mathbb Q_p$ が有限拡大なら、[非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により非分岐 $d$ 次拡大には標準の生成元がある。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) では付値を $d$ で割った余りが障害を表した。
+剰余体の位数を $q$ とすると、剰余体上の $q$ 乗写像を誘導する自己同型が算術的 Frobenius である。$K/\mathbb Q_p$ が有限拡大なら、[非分岐局所拡大の Frobenius](../../ANF/ANF15/index.md#prop-anf15-frobenius-lift) により非分岐 $d$ 次拡大には標準の生成元がある。[非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) では付値を $d$ で割った余りが障害を表した。
 
 従って巡回代数の類に $v_K(a)/d$ を対応させたい。次の外部定理は正標数の局所体も含み、この対応を Brauer 群全体へ拡張する。
 
@@ -353,7 +353,7 @@ $$
 =v_K(a)\left\lfloor\frac{i+j}d\right\rfloor.
 $$
 
-この微分は整数値であり、別の持ち上げとの差は整数値一次余鎖なので、微分の差は整数値の余境界になる。従って対応する二次類は持ち上げに依存しない。引用した局所不変写像の構成ではこの一次類を $F$ で評価するので、$F$ での値は $v_K(a)/d+\mathbb Z$ になる。非分岐拡大では $v_E|_K=v_K$ であり、$b\in E^\times$ の各共役の付値は等しい。従って
+この微分は整数値であり、別の持ち上げとの差は整数値一次余鎖なので、微分の差は整数値の余境界になる。従って対応する二次類は持ち上げに依存しない。引用した局所不変写像の構成ではこの一次類を $F$ で評価するので、$F$ での値は $v_K(a)/d+\mathbb Z$ になる。非分岐拡大では $v_E|_K=v_K$ であり、$b\in E^\times$ の各共役の付値は等しい（標数0の場合は [非分岐ノルム商](../../ANF/ANF15/index.md#prop-anf15-unramified-norm-quotient) の証明と同じ計算である）。従って
 
 $$
 v_K(N_{E/K}(b))=\sum_{j=0}^{d-1}v_E(F^j(b))=d\,v_E(b).
@@ -362,6 +362,8 @@ $$
 よって $a$ をノルム倍しても値は変わらない。逆に値が零なら、引用した同型の単射性により Brauer 類は零であり、[巡回代数とノルム商](#thm-gco4-cyclic-norm) により $a$ はノルムである。
 
 一般の局所体上の全 Brauer 類が非分岐層から来ることは引用定理の深い部分であり、有限巡回群の周期性だけからは従わない。
+
+ここで $\operatorname{cor}_{L/K}:\operatorname{Br}(L)\to\operatorname{Br}(K)$ は [二次Galoisコホモロジーとの同定](#thm-gco4-brauer-cohomology) を通じて [余制限の余鎖写像](../GCO1/index.md#def-gco1-transfer) が誘導する準同型を指す。制限の向きとは逆だが、一般に逆写像ではない。
 
 <a id="thm-gco4-corestriction"></a>
 
@@ -378,7 +380,7 @@ $$
 > を満たす。
 <!-- formal-statement-end -->
 
-ここで $\operatorname{cor}_{L/K}:\operatorname{Br}(L)\to\operatorname{Br}(K)$ は [二次Galoisコホモロジーとの同定](#thm-gco4-brauer-cohomology) を通じて [余制限の余鎖写像](../GCO1/index.md#def-gco1-transfer) が誘導する準同型を指す。制限の向きとは逆だが、一般に逆写像ではない。余制限では次数をさらに掛けない。制限と余制限の合成が次数倍になることを、制限の全射性と組み合わせれば確認できる。
+余制限では次数をさらに掛けない。制限と余制限の合成が次数倍になることを、制限の全射性と組み合わせれば確認できる。
 
 <!-- proof-start -->
 ### 証明
@@ -408,7 +410,14 @@ $$
 $a\in K^\times$、$b^n=a$ とする。$z\in\mu_n$ を用いて根を $bz$ に変えるとき、余サイクルの比を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $g(bz)/(bz)=(g(b)/b)(g(z)/z)$ だから比は $g(z)/z$。これは係数 $\mu_n$ の一次余境界である。[乗法群のKummer同型](#thm-gco4-kummer) の類は変わらない。
+**詳細解答。** $c(g)=g(b)/b$、$c'(g)=g(bz)/(bz)$ と置くと、
+
+$$
+c'(g)=\frac{g(b)}b\frac{g(z)}z,\qquad
+\frac{c'(g)}{c(g)}=\frac{g(z)}z.
+$$
+
+これは係数 $\mu_n$ の一次余境界である。[乗法群のKummer同型](#thm-gco4-kummer) の類は変わらない。
 <!-- solution-end -->
 
 ### GCO4-A02 有理数の平方類
