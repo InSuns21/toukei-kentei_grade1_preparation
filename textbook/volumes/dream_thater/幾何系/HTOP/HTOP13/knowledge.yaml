@@ -1,0 +1,56 @@
+chapter: HTOP13
+scope: dream-theater
+coverage: complete
+prerequisites: [GBG4, HTOP4, HTOP9, LIE3, GEO2]
+forward_references: []
+concepts:
+  - id: htop.grassmannian
+    name: Grassmann多様体
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: htop.tautological-bundle
+    name: Grassmann多様体の同語反復束
+    kind: definition
+    introduction: formal
+    requires: [htop.grassmannian, geometry.vector-bundle]
+  - id: htop.bundle-classification
+    name: ベクトル束のGrassmann分類
+    kind: theorem
+    introduction: formal
+    requires: [htop.tautological-bundle, htop.cw-complex]
+  - id: htop.bundle-complement
+    name: ベクトル束の自明束内の補束
+    kind: theorem
+    introduction: formal
+    requires: [htop.bundle-classification, htop.tautological-bundle]
+  - id: htop.stable-bundle-equivalence
+    name: ベクトル束の安定同値
+    kind: definition
+    introduction: formal
+    requires: [htop.bundle-complement]
+  - id: htop.bundle-grothendieck-group
+    name: ベクトル束のGrothendieck群とKO群
+    kind: definition
+    introduction: formal
+    requires: [htop.stable-bundle-equivalence]
+  - id: htop.bundle-difference-group
+    name: 束の差の群構造
+    kind: theorem
+    introduction: formal
+    requires: [htop.bundle-grothendieck-group]
+  - id: htop.reduced-ko-stable-bundles
+    name: 安定束と被約群の対応
+    kind: theorem
+    introduction: formal
+    requires: [htop.bundle-difference-group, htop.bundle-complement, htop.stable-bundle-equivalence]
+  - id: htop.circle-bundle-classification
+    name: 円周上のベクトル束の分類
+    kind: theorem
+    introduction: formal
+    requires: [htop.bundle-classification]
+  - id: htop.circle-ko
+    name: 円周のKO群とK群
+    kind: theorem
+    introduction: formal
+    requires: [htop.circle-bundle-classification, htop.reduced-ko-stable-bundles]

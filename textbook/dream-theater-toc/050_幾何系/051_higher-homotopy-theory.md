@@ -13,3 +13,4 @@
 10. [HTOP10 スペクトル系列のフィルトレーション・収束・低次数計算](textbook/volumes/dream_thater/幾何系/HTOP/HTOP10/index.md)
 11. [HTOP11 Serreスペクトル系列と球面ファイブレーションの例](textbook/volumes/dream_thater/幾何系/HTOP/HTOP11/index.md)
 12. [HTOP12 Eilenberg–Mac Lane空間・Postnikov塔](textbook/volumes/dream_thater/幾何系/HTOP/HTOP12/index.md)
+13. [HTOP13 ベクトル束の分類空間・安定束・KO理論の入口](textbook/volumes/dream_thater/幾何系/HTOP/HTOP13/index.md)
