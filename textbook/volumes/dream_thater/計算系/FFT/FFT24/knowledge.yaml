@@ -1,0 +1,36 @@
+chapter: FFT24
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT19, FFT22]
+forward_references: []
+concepts:
+  - id: finite-fourier.unit-shear
+    name: 単位せん断
+    kind: definition
+    introduction: formal
+    requires: [tensor.kronecker-product]
+  - id: finite-fourier.fixed-fourier-shear
+    name: 固定Fourierブロックによる単位せん断の生成
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.unit-shear, finite-fourier.group-inversion]
+  - id: finite-fourier.shear-power-bound
+    name: せん断テンソル冪の対数指数上界
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.fixed-fourier-shear, finite-fourier.prime-radix-log-exponent, finite-fourier.binary-linear-circuit]
+  - id: finite-fourier.layer-word
+    name: モノミアル層・せん断層・操作列
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.unit-shear]
+  - id: finite-fourier.layer-synchronization
+    name: 操作列の同期と反転
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.layer-word]
+  - id: finite-fourier.radix-word
+    name: 固定基数Fourier変換の短い操作列
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.layer-synchronization, finite-fourier.cooley-tukey, finite-fourier.group-inversion]
