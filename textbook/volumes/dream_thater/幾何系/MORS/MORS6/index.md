@@ -27,7 +27,7 @@ $$
 +\sum_i(\partial_i g)(\psi)\partial_b\partial_a\psi_i.
 $$
 
-原点では $Dg(0)=0$ により後半の和が消えます。[Jacobian 行列](../../../基礎科目/RA/RA6/index.md#def-ra6-jacobian) $J=D\psi(0)$ の成分は $J_{ia}=\partial_a\psi_i(0)$ です。新座標の Hessian の $(a,b)$ 成分は
+原点では $Dg(0)=0$ により後半の和が消えます。$g$ は滑らかなので [混合偏微分の交換](../../../基礎科目/RA/RA6/index.md#thm-ra6-mixed-partials) が成り立ち、$H_{ij}=H_{ji}$ です。[Jacobian 行列](../../../基礎科目/RA/RA6/index.md#def-ra6-jacobian) $J=D\psi(0)$ の成分は $J_{ia}=\partial_a\psi_i(0)$ です。新座標の Hessian の $(a,b)$ 成分は
 
 $$
 \sum_{i,j}J_{ia}H_{ij}J_{jb}
@@ -40,7 +40,7 @@ $$
 u^{\mathsf T}(J^{\mathsf T}HJ)v=(Ju)^{\mathsf T}H(Jv).
 $$
 
-従って二本の接ベクトルに対する値は座標に依存しません。[混合偏微分の交換](../../../基礎科目/RA/RA6/index.md#thm-ra6-mixed-partials) により $H$ は対称です。
+従って二本の接ベクトルに対する値は座標に依存しません。
 
 ここで、二つの接ベクトルのそれぞれについて線形な実数値の写像を双線形形式と呼びます。さらに二つの引数を交換しても値が同じなら対称です（[対称双線形形式とその指数](../../../解析系/VAR/VAR12/index.md#def-var12-index-nullity)）。接空間の座標基底を $e_i$ とし、$u=\sum_i U_i e_i$、$v=\sum_j V_j e_j$ と書けば、行列 $H$ が定める形式は
 
@@ -432,9 +432,9 @@ $$
 H(x,y)=\begin{pmatrix}6x&0\\0&2\end{pmatrix}.
 $$
 
-$(1,0)$ では二次形式は $6u^2+2v^2$ で、零でない方向すべてに正、行列も可逆です。従って指数0です。
+$(1,0)$ では二次形式は $6u^2+2v^2$ で、零でない方向すべてに正、行列も可逆です。従って [Morse指数の定義](../../../解析系/VAR/VAR12/index.md#def-var12-index-nullity) から指数0です。
 
-$(-1,0)$ では $-6u^2+2v^2$ で行列式は $-12\ne0$ です。$u$ 軸は負、平面全体は $v$ 軸の正方向を含むため指数1です。[非退化臨界点](#def-mors6-nondegenerate) の条件を両点で満たすので Morse 関数です。
+$(-1,0)$ では $-6u^2+2v^2$ で行列式は $-12\ne0$ です。$u$ 軸は負、平面全体は $v$ 軸の正方向を含むため指数1です。[非退化臨界点](#def-mors6-nondegenerate) の条件を両点で満たし、他に臨界点はないので [Morse 関数](#def-mors6-morse-function) です。
 <!-- solution-end -->
 
 <a id="ex-mors6-a02"></a>
@@ -459,7 +459,7 @@ $$
 
 一方、任意の $V=(c,d)$ に対し $B(U,V)=ad+bc$ です。
 
-$V=(0,1)$ と $(1,0)$ を順に取ると、核に属するには $a=0,b=0$ が必要です。逆に零ベクトルは核に属します。従って核は零であり、原点は非退化です。
+$V=(0,1)$ と $(1,0)$ を順に取ると、核に属するには $a=0,b=0$ が必要です。逆に零ベクトルは核に属します。従って核は零であり、[非退化臨界点の定義](#def-mors6-nondegenerate) から原点は非退化です。
 <!-- solution-end -->
 
 <a id="ex-mors6-a03"></a>
@@ -492,7 +492,7 @@ J^{\mathsf T}HJ
 =\begin{pmatrix}2&2\\2&-2\end{pmatrix}=K.
 $$
 
-$\det J=1$ なので座標変換は可逆です。従って旧座標での二次形式の負部分空間と新座標での負部分空間は $J$ で一対一に対応し、次元も保存されます。
+$\det J=1$ なので座標変換は可逆です。旧座標での二次形式を $Q_{\mathrm{old}}$、新座標での二次形式を $Q_{\mathrm{new}}$ とすると $Q_{\mathrm{new}}(U)=Q_{\mathrm{old}}(JU)$ です。従って旧座標での二次形式の負部分空間と新座標での負部分空間は $J$ で一対一に対応し、次元も保存されます。
 <!-- solution-end -->
 
 <a id="ex-mors6-a04"></a>
@@ -507,7 +507,7 @@ $f(u,v)=5-u^2-v^2$ の原点の指数を求め、値が $5-\delta,5,5+\delta$ �
 <!-- solution-start -->
 **詳細解答**
 
-一次偏微分は $-2u,-2v$ で、原点は臨界点です。Hessian は $\operatorname{diag}(-2,-2)$ で可逆、二次形式は平面上のすべての非零ベクトルで負なので指数2です。方程式を変形すると
+一次偏微分は $-2u,-2v$ で、原点は臨界点です。Hessian は $\operatorname{diag}(-2,-2)$ で可逆、二次形式は平面上のすべての非零ベクトルで負なので [Morse指数](../../../解析系/VAR/VAR12/index.md#def-var12-index-nullity) は2です。方程式を変形すると
 
 $$
 u^2+v^2=5-f(u,v).
@@ -528,7 +528,13 @@ $f(x,y)=x^2+2x^2y-y^2$ の原点を標準形に直せ。逆写像または逆関
 <!-- solution-start -->
 **詳細解答**
 
-一次偏微分は $2x+4xy,2x^2-2y$ で原点で零です。二階偏微分を原点で評価すると Hessian は $\operatorname{diag}(2,-2)$ なので非退化で指数1です。
+一次偏微分は $2x+4xy,2x^2-2y$ で原点で零です。二階偏微分を並べると
+
+$$
+H(x,y)=\begin{pmatrix}2+4y&4x\\4x&-2\end{pmatrix}.
+$$
+
+原点では $\operatorname{diag}(2,-2)$ なので [非退化](#def-mors6-nondegenerate) で、負になる直線が存在し平面全体は負定値でないため指数1です。
 
 $y$ の項を平方完成します。$-y^2+2x^2y=-(y-x^2)^2+x^4$ なので
 
