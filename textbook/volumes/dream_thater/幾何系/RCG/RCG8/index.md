@@ -59,7 +59,24 @@ $$
 <!-- proof-start -->
 ### 証明
 
-局所座標 $(x^1,\ldots,x^n)$ を固定します。$\partial_i=\partial/\partial x^i$ は他の座標を固定して微分する演算子、$g_{ij}=g(\partial_i,\partial_j)$、$(g^{ij})$ は計量行列 $G=(g_{ij})$ の逆行列です。以下、繰り返す上下の添字 $\ell$ は $1$ から $n$ まで和を取ります。行列の積 $(cG)(c^{-1}G^{-1})=I$ から $h^{ij}=c^{-1}g^{ij}$ です。$c$ は座標に依存しないので $\partial_i(cg_{jk})=c\partial_i g_{jk}$ となります。
+局所座標 $(x^1,\ldots,x^n)$ を固定します。$\partial_i=\partial/\partial x^i$ は他の座標を固定して微分する演算子です。
+
+計量行列とその逆行列の成分を
+
+$$
+G=(g_{ij}),\qquad g_{ij}=g(\partial_i,\partial_j),\qquad G^{-1}=(g^{ij})
+$$
+
+とします。以下、繰り返す上下の添字は $1$ から $n$ まで和を取ります。
+
+行列の積 $(cG)(c^{-1}G^{-1})=I$ と、倍率 $c$ が座標に依存しないことから
+
+$$
+h^{ij}=c^{-1}g^{ij},\qquad
+\partial_i h_{jk}=c\partial_i g_{jk}
+$$
+
+となります。
 
 [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) にこれらを入れます。
 
@@ -126,7 +143,23 @@ $$
 $|v|_h=\sqrt c\,|v|_g$ から、接空間の $h$ 半径 $r$ の開球は $g$ 半径 $r/\sqrt c$ の開球と同じ集合です。[単射半径の定義](../RCG5/index.md#def-rcg5-injectivity-radius) における指数写像が微分同相となる半径の集合も $\sqrt c$ 倍され、その上限を取れば結論となります。
 <!-- proof-end -->
 
-円周 $L>0$ の平坦円柱 $(\mathbb R/L\mathbb Z)\times\mathbb R$ では、基点を $([0],0)$ とすると指数写像は $(u,v)\mapsto([u],v)$ です。ここで $[u]$ は $u$ を周期 $L$ で同一視した点です。局所微分は恒等であり、二つの入力が同じ像を持つのは差が $(kL,0)$（整数 $k$）のときです。半径 $L/2$ の開球内の二点の距離は $L$ 未満なので単射ですが、それより大きい球では $(L/2,0)$ と $(-L/2,0)$ が衝突します。[単射半径の定義](../RCG5/index.md#def-rcg5-injectivity-radius) から $i_g(p)=L/2$ です。$c$ 倍した計量では周期の長さが $\sqrt c L$、単射半径が $\sqrt c L/2$ になります。
+円周 $L>0$ の平坦円柱 $(\mathbb R/L\mathbb Z)\times\mathbb R$ を考えます。基点を $([0],0)$ とすると指数写像は
+
+$$
+(u,v)\longmapsto([u],v)
+$$
+
+です。ここで $[u]$ は $u$ を周期 $L$ で同一視した点です。局所微分は恒等であり、二つの入力が同じ像を持つのは差が $(kL,0)$（整数 $k$）のときです。
+
+半径 $L/2$ の開球内の二点の距離は $L$ 未満なので単射です。それより大きい球では二つの入力
+
+$$
+(L/2,0),\qquad (-L/2,0)
+$$
+
+が衝突します。[単射半径の定義](../RCG5/index.md#def-rcg5-injectivity-radius) から $i_g(p)=L/2$ です。
+
+$c$ 倍した計量では周期の長さが $\sqrt c L$、単射半径が $\sqrt c L/2$ になります。
 
 ## 3. 曲率で観察尺度を決める
 
@@ -235,7 +268,21 @@ $$
 t F_{ab}(t,x),\qquad F_{ab}(t,x)=\frac{x_ax_b}{1-t|x|^2}
 $$
 
-と書きます。$0\le t\le 1/(4(R+1)^2)$、$|x|\le R$ のコンパクトな範囲では分母が正です。$t$ は固定し、任意の多重指数 $\beta=(\beta_1,\ldots,\beta_n)$（各成分は非負整数）に対して各 $x_a$ で $\beta_a$ 回微分した $\partial_x^\beta F_{ab}(t,x)$ は連続かつ有界です。したがって差の各微分は $t\partial_x^\beta F_{ab}(t,x)$ となります。従って各階の差は $t$ と共に一様に0へ収束します。$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は $n$ 次元 Euclid 空間です。
+と書きます。次のコンパクトな範囲では分母が正です。
+
+$$
+0\le t\le \frac{1}{4(R+1)^2},\qquad |x|\le R
+$$
+
+$t$ は固定し、任意の多重指数 $\beta=(\beta_1,\ldots,\beta_n)$（各成分は非負整数）を取ります。各 $x_a$ で $\beta_a$ 回微分した関数は連続かつ有界です。したがって差の各微分
+
+$$
+\partial_x^\beta(tF_{ab}(t,x))=t\partial_x^\beta F_{ab}(t,x)
+$$
+
+は $t$ と共に一様に0へ収束します。
+
+$U_j$ は増大し任意のコンパクト集合を最終的に含み、両計量は完備です。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が満たされ、極限は $n$ 次元 Euclid 空間です。
 
 ### 円柱で周期を観察する
 
@@ -272,7 +319,21 @@ $$
 ある点で曲率ノルム、1階、2階の導関数ノルムがそれぞれ $16,32,64$ とする。$h=4g$ ではどうなるか。
 
 <!-- solution-start -->
-[曲率導関数の変換](#prop-rcg8-curvature-derivative-scaling) で $c=4$ とします。$m=0$ は倍率 $4^{-1}=1/4$、$m=1$ は $4^{-3/2}=1/8$、$m=2$ は $4^{-2}=1/16$ です。従って新しいノルムは順に $16/4=4$、$32/8=4$、$64/16=4$ です。
+[曲率導関数の変換](#prop-rcg8-curvature-derivative-scaling) で $c=4$ とします。微分階数0、1、2の倍率は順に
+
+$$
+4^{-1}=\frac14,\qquad
+4^{-3/2}=\frac18,\qquad
+4^{-2}=\frac1{16}
+$$
+
+です。従って新しいノルムは
+
+$$
+16/4=4,\qquad 32/8=4,\qquad 64/16=4
+$$
+
+です。
 <!-- solution-end -->
 
 <a id="ex-rcg8-a03"></a>
@@ -294,7 +355,28 @@ $$
 断面曲率 $-3$ の二次元完備多様体で、曲率正規化後の断面曲率と曲率ノルムを求めよ。
 
 <!-- solution-start -->
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から正規直交基底で $\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=-3$、$\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=3$、残りは0です。第3節の定義例と同じく $\operatorname{Rm}_{abcd}=-3(\delta_{bc}\delta_{ad}-\delta_{ac}\delta_{bd})$ の二乗和を取ります。従って $Q=\sqrt{4\cdot9}=6>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ です。[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から $K_h=-3/6=-1/2$、曲率ノルムは $6/6=1$ です。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) から、第3節の定義例と同じく正規直交基底で
+
+$$
+\operatorname{Rm}_{abcd}=-3(\delta_{bc}\delta_{ad}-\delta_{ac}\delta_{bd})
+$$
+
+となります。非零成分は
+
+$$
+\operatorname{Rm}_{1221}=\operatorname{Rm}_{2112}=-3,\qquad
+\operatorname{Rm}_{1212}=\operatorname{Rm}_{2121}=3
+$$
+
+の四つなので、二乗和から $Q=\sqrt{4\cdot9}=6>0$ です。[基点での曲率正規化](#def-rcg8-curvature-normalization) は $h=6g$ となります。
+
+[曲率の変換](#prop-rcg8-curvature-derivative-scaling) から正規化後は
+
+$$
+K_h=-3/6=-1/2,\qquad |\operatorname{Rm}_h|_h=6/6=1
+$$
+
+です。
 <!-- solution-end -->
 
 <a id="ex-rcg8-b01"></a>
@@ -347,7 +429,17 @@ $$
 
 で等長な微分同相が得られます。周期 $j^{-2}$ はちょうど $L_j$ に移り、微分は $j^{\alpha/2}I$ なので標準積計量の引き戻しは $j^\alpha I$ です。
 
-$\alpha=4$ なら $L_j=1$、全ての円柱は同じ長さ1の円と直線の積に等長であり、基点を原点に取れば定数列の極限です。$\alpha>4$ なら $L_j\to\infty$。平面の開球 $B_e(0,L_j/4)$ から新円柱へ $(x,y)\mapsto([x],y)$ と写します。球内の横方向の差は $L_j/2$ 未満なので周期による衝突はなく、微分は恒等、引き戻し計量も恒等です。領域は増大して全コンパクト集合を覆い、基点と完備性も保ちます。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が成立し、平面が極限となります。
+$\alpha=4$ なら $L_j=1$ です。全ての円柱は同じ長さ1の円と直線の積に等長であり、基点を原点に取れば定数列の極限です。
+
+$\alpha>4$ なら $L_j\to\infty$ です。平面の開球 $B_e(0,L_j/4)$ から新円柱へ
+
+$$
+(x,y)\longmapsto([x],y)
+$$
+
+と写します。球内の横方向の差は $L_j/2$ 未満なので周期による衝突はなく、微分は恒等、引き戻し計量も恒等です。
+
+領域は増大して全コンパクト集合を覆い、基点と完備性も保ちます。[基点付き滑らかな Cheeger–Gromov 収束](../RCG7/index.md#def-rcg7-pointed-smooth-convergence) の全条件が成立し、平面が極限となります。
 <!-- solution-end -->
 
 <a id="ex-rcg8-c01"></a>
@@ -382,7 +474,17 @@ $$
 \quad(m\ge1).
 $$
 
-(2) $Q_j=2j^2>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) による計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。基点での円方向の $h_j$ 単位ベクトルを $u$ とすると、初速度 $\pm(\sqrt2/(2j))u$ の二つの測地線は時刻1までに反対向きに半周進み、球面座標を変えず同じ終点に着きます。積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
+(2) $Q_j=2j^2>0$ なので [基点での曲率正規化](#def-rcg8-curvature-normalization) による計量は $h_j=Q_jg_j=2k_j$ です。円の長さは $\sqrt2/j$ になります。
+
+基点での円方向の $h_j$ 単位ベクトルを $u$ とすると、初速度
+
+$$
+\pm\frac{\sqrt2}{2j}u
+$$
+
+の二つの測地線は時刻1までに反対向きに半周進み、球面座標を変えず同じ終点に着きます。
+
+積接続の分離からこれらは測地線なので、指数写像はその二つの速度を含む開球上では単射ではありません。[単射半径](../RCG5/index.md#def-rcg5-injectivity-radius) の定義から
 
 $$
 0\le i_{h_j}(p_j)\le\frac{\sqrt2}{2j}\longrightarrow0.
