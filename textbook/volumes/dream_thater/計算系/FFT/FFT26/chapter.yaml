@@ -2,7 +2,7 @@ id: FFT26
 title: "使用中の補助座標を復元するToeplitz・等比評価の操作列"
 volume: foundations
 status: supplementary
-prerequisites: [FFT25, ACOMP21]
+prerequisites: [FFT25, ACOMP21, MMX6]
 official_scope: []
 learning_objectives:
   - 任意の初期値を持つ補助座標の復元条件を説明できる
