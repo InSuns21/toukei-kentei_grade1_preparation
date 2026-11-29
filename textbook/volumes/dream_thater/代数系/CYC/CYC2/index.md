@@ -32,7 +32,15 @@ $$
 従って像は既に部分群であり、これで割ると結論を得ます。
 <!-- proof-end -->
 
-例えば $\mathbb A^2$ の座標軸 $V(x)$ は関数 $x$ の因子です。生成点 $(x)$ の局所環 $k[x,y]_{(x)}$ では $x$ が極大イデアルを生成し、商は剰余体 $k(y)$ なので長さ1です。[長さによる位数](../CYC1/index.md#def-cyc1-length-order)は分母 $1$ の長さを引いて $1-0=1$ となります。他の余次元1の点では $x$ は単元です。従って $[V(x)]$ はChow群では零になりますが、サイクルそのものは零ではありません。
+例えば $\mathbb A^2$ の座標軸 $V(x)$ は関数 $x$ の因子です。生成点 $(x)$ の局所環 $k[x,y]_{(x)}$ では $x$ が極大イデアルを生成し、商は剰余体 $k(y)$ なので長さ1です。
+
+[長さによる位数](../CYC1/index.md#def-cyc1-length-order)は分母 $1$ の長さを引いて
+
+$$
+\operatorname{ord}_{k[x,y]_{(x)}}(x)=1-0=1
+$$
+
+となります。他の余次元1の点では $x$ は単元です。従って $[V(x)]$ はChow群では零になりますが、サイクルそのものは零ではありません。
 
 ## 2. 局所方程式と線束をつなぐ
 
@@ -104,7 +112,9 @@ $$
 <!-- definition-example-start: def-cyc2-locally-factorial -->
 **定義の確認**。$B=k[x,y]$ とすると、アフィン平面の任意の点は素イデアル $\mathfrak p\subset B$ に対応します。[素スペクトルの局所環付き空間性](../../AG/AG3-03/index.md#thm-ag3-03-affine-lrs)により、調べるべき局所環は $B_{\mathfrak p}$ です。
 
-体 $k$ はUFDなので、[一意分解整域上の多項式環](../../RNG/RNG4/index.md#thm-rng4-ufd-polynomial)を二度適用すると $B$ もUFDです。任意の非零元 $a/b\in B_{\mathfrak p}$（$b\notin\mathfrak p$）の分子を素元分解すると、$\mathfrak p$ に属さない素元と分母は局所化で単元になります。残る素元 $\pi\in\mathfrak p$ は局所化後も素元です。実際、$(\pi)\subseteq\mathfrak p$ なので、その商 $B/(\pi)$ の局所化は非零の整域です。従って
+体 $k$ はUFDなので、[一意分解整域上の多項式環](../../RNG/RNG4/index.md#thm-rng4-ufd-polynomial)を二度適用すると $B$ もUFDです。任意の非零元 $a/b\in B_{\mathfrak p}$（$b\notin\mathfrak p$）の分子を素元分解すると、$\mathfrak p$ に属さない素元と分母は局所化で単元になります。残る素元 $\pi\in\mathfrak p$ は局所化後も素元です。
+
+実際、$(\pi)\subseteq\mathfrak p$ なので、その商 $B/(\pi)$ の局所化は非零の整域です。従って
 
 $$
 a/b=u\prod_{\pi\in\mathfrak p}\pi^{e_\pi},
@@ -130,7 +140,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-高さ1の素イデアル $\mathfrak p$ に非零元を一つ取り、素元分解します。素イデアル性から一つの素元 $\pi$ が $\mathfrak p$ に属し、$(0)\subsetneq(\pi)\subseteq\mathfrak p$ です。高さ1なので後者は等号です。逆に素元の生成するイデアルの高さは1です。もし $(0)\subsetneq\mathfrak q\subsetneq(\pi)$ なら、同じ分解で $\mathfrak q$ に入る素元が存在し、それは $\pi$ の倍数なので $\pi$ と同伴となり矛盾します。
+高さ1の素イデアル $\mathfrak p$ に非零元を一つ取り、素元分解します。素イデアル性から一つの素元 $\pi$ が $\mathfrak p$ に属し、$(0)\subsetneq(\pi)\subseteq\mathfrak p$ です。高さ1なので後者は等号です。逆に素元の生成するイデアルの高さは1です。
+
+もし $(0)\subsetneq\mathfrak q\subsetneq(\pi)$ なら、同じ分解で $\mathfrak q$ に入る素元が存在し、それは $\pi$ の倍数なので $\pi$ と同伴となり矛盾します。
 
 任意の非零分数 $f$ は分子と分母の素元分解の差を取って
 $$
@@ -212,7 +224,15 @@ $$
 
 ## 4. 射影直線で両側を同時に計算する
 
-[射影空間の標準アフィンチャート](../../AG/AG2-01/index.md#def-ag2-01-standard-charts)に従い、$\mathbb P^1$ の斉次座標を $[S:T]$ とします。$U_S=\{S\ne0\}$ では $t=T/S$、$U_T=\{T\ne0\}$ では $z=S/T$ を座標とし、重なりでは $tz=1$ です。二つの因子の差が主因子なら線形同値と呼びます。$P_a=[1:a]$、$P_\infty=[0:1]$ とします。[前講の直線のChow群](../CYC1/index.md#thm-cyc1-line-chow)から $CH^1(\mathbb P^1)=CH_0(\mathbb P^1)\simeq\mathbb Z$ です。例えば
+[射影空間の標準アフィンチャート](../../AG/AG2-01/index.md#def-ag2-01-standard-charts)に従い、$\mathbb P^1$ の斉次座標を $[S:T]$ とします。$U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ での座標とその関係は
+
+$$
+t=T/S,\qquad z=S/T,\qquad tz=1\quad\text{（重なり上）}
+$$
+
+です。二つの因子の差が主因子なら線形同値と呼びます。$P_a=[1:a]$、$P_\infty=[0:1]$ とします。
+
+[前講の直線のChow群](../CYC1/index.md#thm-cyc1-line-chow)から $CH^1(\mathbb P^1)=CH_0(\mathbb P^1)\simeq\mathbb Z$ です。例えば
 $$
 D=2[P_1]-[P_0]+2[P_\infty].
 $$
@@ -226,13 +246,19 @@ $z=0$ で分子は単元なので、[局所UFDでの因子と素元の指数](#l
 $$
 D-\operatorname{div}(f)=3[P_\infty].
 $$
-$3[P_\infty]$ は $S\ne0$ 上で局所方程式 $1$、$T\ne0$ 上で $z^3$ です。重なりで比は $t^3$ となり正則単元です。付随層の基底も $e_T=t^3e_S$ を満たします。[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)と照合して $\mathcal O(D)\simeq\mathcal O(3)$ と分かります。
+$3[P_\infty]$ は $S\ne0$ 上で局所方程式 $1$、$T\ne0$ 上で $z^3$ です。重なりで比は $t^3$ となり正則単元です。
+
+付随層の基底も $e_T=t^3e_S$ を満たします。[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)と照合して $\mathcal O(D)\simeq\mathcal O(3)$ と分かります。
 
 ## 5. 特異曲面で失敗する理由
 
 [AG2-07](../../AG/AG2-07/index.md)の二次円錐の例では、被約な曲線のイデアルが原点で一元生成できない障害を見ました。ここではさらに、極を許す局所方程式を使っても、係数1のWeil因子に対応するCartier因子が存在しないことを示します。
 
-$R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v)$ とします。$R$ を $k[s,t]$ の部分環 $k[s^2,st,t^2]$ と同一視します。実際、$u=s^2,v=st,w=t^2$ と代入すると関係式が成立します。$v^2=uw$ で整理した単項式 $u^a w^b$ と $u^a v w^b$ は互いに異なる単項式 $s^{2a}t^{2b}$ と $s^{2a+1}t^{2b+1}$ に写るため、他の関係式はなく単射です。従って $R$ は整域です。
+$R=k[u,v,w]/(uw-v^2)$、$X=\operatorname{Spec}R$、$O=(0,0,0)$ とし、$L=V(u,v)$ とします。
+
+$R$ を $k[s,t]$ の部分環 $k[s^2,st,t^2]$ と同一視します。実際、$u=s^2,v=st,w=t^2$ と代入すると関係式が成立します。
+
+$v^2=uw$ で整理した単項式 $u^a w^b$ と $u^a v w^b$ は互いに異なる単項式 $s^{2a}t^{2b}$ と $s^{2a+1}t^{2b+1}$ に写るため、他の関係式はなく単射です。従って $R$ は整域です。
 
 整域が正規であるとは、その分数体の中の[整元](../../AG/AG1-06/index.md#def-ag1-06-integral-element)が全て元の環に属することです。つまり $q$ が元の環の係数 $a_i$ に対して
 $$
@@ -254,7 +280,17 @@ $$
 
 従って $q\in k[s,t]$ です。また分数表示が不変なので $q$ は不変多項式、ゆえに $q\in R$ です。
 
-原点では極大イデアル $\mathfrak m=(u,v,w)$ に対し、$\mathfrak m/\mathfrak m^2$ に $u,v,w$ の独立な3つの像があり、局所環の次元は2です。[正則局所環と埋め込み次元](../../AG/AG2-11/index.md#def-ag2-11-regular-local)の条件を調べるため、剰余体上の次元とKrull次元を別々に計算します。定義関係 $uw-v^2$ は次数2なので、$u,v,w$ の一次結合が $\mathfrak m^2$ に入るのは全係数が零の場合だけです。局所化後も分母は原点で非零の定数項を持つので、この一次の独立性は保たれます。実際、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により $\dim R=2$ です。素イデアル鎖 $(0)\subsetneq(u,v)\subsetneq\mathfrak m$ が原点の局所環にも残るので、その次元も2です。原点の局所環は正則でなく、従って滑らかではありません。
+[正則局所環と埋め込み次元](../../AG/AG2-11/index.md#def-ag2-11-regular-local)の条件を調べるため、原点の剰余体上の次元とKrull次元を別々に計算します。極大イデアルを $\mathfrak m=(u,v,w)$ とします。
+
+定義関係 $uw-v^2$ は次数2なので、$u,v,w$ の一次結合が $\mathfrak m^2$ に入るのは全係数が零の場合だけです。局所化後も分母は原点で非零の定数項を持つので、この一次の独立性は保たれます。従って $\mathfrak m A/\mathfrak m^2 A$ の剰余体上の次元は3です（ここで $A=R_{\mathfrak m}$）。
+
+一方、$u,w$ は代数的独立で $v$ はその上代数的なので[次元と超越次数](../../AG/AG1-09/index.md#thm-ag1-09-dimension-trdeg)により $\dim R=2$ です。素イデアル鎖
+
+$$
+(0)\subsetneq(u,v)\subsetneq\mathfrak m
+$$
+
+が原点の局所環にも残るので、$\dim A=2$ です。埋め込み次元3とKrull次元2が一致しないため、原点の局所環は正則でなく、従って滑らかではありません。
 
 <a id="prop-cyc2-cone-obstruction"></a>
 
@@ -273,17 +309,25 @@ $$
 
 ### 証明の見取り図
 
-$L$ の生成点では $w$ が単元なので $u=v^2/w$ となり、$u$ は二重に消えます。もし $[L]$ が一つの有理関数 $f$ で表せれば $f^2/u$ は全余次元1で位数零になります。正規性からそれは原点でも単元となり、$f^2$ と $u$ の消え方に矛盾が生じます。
+$L$ の生成点では $w$ が単元なので $u=v^2/w$ となり、$u$ は二重に消えます。
+
+もし $[L]$ が一つの有理関数 $f$ で表せれば $f^2/u$ は全余次元1で位数零になります。正規性からそれは原点でも単元となり、$f^2$ と $u$ の消え方に矛盾が生じます。
 
 <!-- proof-start -->
 ### 証明
 
-$R/(u,v)=k[w]$ なので $L$ は次元1の整閉部分スキームです。$u=0$ なら $v^2=0$ となり、$u$ が消える余次元1の成分は $L$ のみです。生成点 $(u,v)$ の局所環では $w$ は単元であり、$w$ を逆にした環は $k[w,w^{-1},v]$ です。この環を $(v)$ で局所化すると極大イデアルは $v$ で生成されます。$u=v^2/w$ より位数は2、従って
+$R/(u,v)=k[w]$ なので $L$ は次元1の整閉部分スキームです。$u=0$ なら $v^2=0$ となり、$u$ が消える余次元1の成分は $L$ のみです。
+
+生成点 $(u,v)$ の局所環では $w$ は単元であり、$w$ を逆にした環は $k[w,w^{-1},v]$ です。この環を $(v)$ で局所化すると極大イデアルは $v$ で生成されます。
+
+$u=v^2/w$ より位数は2、従って
 $$
 \operatorname{div}_X(u)=2[L].
 $$
 
-以下では正規Noether整域 $A$ はその分数体の中で全高さ1の局所環の共通部分に一致し、これらの高さ1局所環は離散付値環（非零分数が局所パラメータの整数冪と単元の積に一意分解される環）であるという結果を使います。[Stacks Project, Lemma 15.24.18, Tag 0AVB](https://stacks.math.columbia.edu/tag/0AVB) を $M=A$ に適用します。$A$ は自身の上で自由階数1なので、二重双対への自然写像が同型（反射的）という同補題の条件を満たします。その証明で用いる正規性の高さ1での性質により各高さ1局所環は離散付値環です。特に全高さ1で位数零の分数 $b$ は $b$ と $1/b$ が各局所環に入るため $A^\times$ に属します。
+以下では正規Noether整域 $A$ はその分数体の中で全高さ1の局所環の共通部分に一致し、これらの高さ1局所環は離散付値環（非零分数が局所パラメータの整数冪と単元の積に一意分解される環）であるという結果を使います。[Stacks Project, Lemma 15.24.18, Tag 0AVB](https://stacks.math.columbia.edu/tag/0AVB) を $M=A$ に適用します。$A$ は自身の上で自由階数1なので、二重双対への自然写像が同型（反射的）という同補題の条件を満たします。その証明で用いる正規性の高さ1での性質により各高さ1局所環は離散付値環です。
+
+特に全高さ1で位数零の分数 $b$ は $b$ と $1/b$ が各局所環に入るため $A^\times$ に属します。
 
 $A=R_{\mathfrak m}$ とします。$R$ が正規であることは上で確認しました。局所化も正規です。実際、局所化環上の整方程式 $q^m+\sum_{i=0}^{m-1}c_iq^i=0$ の係数 $c_i\in A$ の共通分母を $d\notin\mathfrak m$ と取ります。すると
 
@@ -347,7 +391,15 @@ $\mathbb P^1$ 上の $-2[P_\infty]$ を局所方程式で表し、付随層の�
 <!-- solution-start -->
 ### 詳細解答
 
-$U_S$ 上では $1$、$U_T$ 上では $z^{-2}$ を選びます。重なりで $z$ は正則単元なので比 $z^2$ も単元です。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle)の局所基底は $e_S=1,e_T=z^2$ ですから $e_T=t^{-2}e_S$ となります。[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)の遷移関数と一致し $\mathcal O(-2)$ です。
+$U_S$ 上では $1$、$U_T$ 上では $z^{-2}$ を選びます。重なりで $z$ は正則単元なので比 $z^2$ も単元です。
+
+[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle)の局所基底とその変換は
+
+$$
+e_S=1,\qquad e_T=z^2=t^{-2}e_S.
+$$
+
+[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)の遷移関数と一致し $\mathcal O(-2)$ です。
 <!-- solution-end -->
 
 ### A3. 局所分解
@@ -360,7 +412,15 @@ $A=k[x,y]_{(x,y)}$ で $f=x^2(1+y)/(x+y)^3$ の全高さ1の位数を求めよ�
 <!-- solution-start -->
 ### 詳細解答
 
-$1+y$ は原点で値1なので単元です。$k[x,y]/(x)=k[y]$、$k[x,y]/(x+y)\simeq k[y]$ は整域です。[素元と素主イデアル](../../RNG/RNG3/index.md#prop-rng3-prime-element-ideal)より $x$ と $x+y$ は素元で、原点で局所化した後もそれぞれの商は $k[y]_{(y)}$ なので素元です。同伴なら $(x)$ で $x+y$ の像が零になるはずですが、その像は $y\ne0$ です。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から $(x)$ で2、$(x+y)$ で $-3$、それ以外で零です。
+$1+y$ は原点で値1なので単元です。また商環
+
+$$
+k[x,y]/(x)=k[y],\qquad k[x,y]/(x+y)\simeq k[y]
+$$
+
+は整域です。[素元と素主イデアル](../../RNG/RNG3/index.md#prop-rng3-prime-element-ideal)より $x$ と $x+y$ は素元で、原点で局所化した後もそれぞれの商は $k[y]_{(y)}$ なので素元です。
+
+同伴なら $(x)$ で $x+y$ の像が零になるはずですが、その像は $y\ne0$ です。[局所UFDでの因子と素元の指数](#lem-cyc2-local-ufd)から $(x)$ で2、$(x+y)$ で $-3$、それ以外で零です。
 <!-- solution-end -->
 
 ### A4. 円錐上の別の曲線
@@ -373,7 +433,23 @@ $1+y$ は原点で値1なので単元です。$k[x,y]/(x)=k[y]$、$k[x,y]/(x+y)\
 <!-- solution-start -->
 ### 詳細解答
 
-$M$ の生成点では $u$ は単元で $w=v^2/u$ です。$R[u^{-1}]=k[u,u^{-1},v]$ の $(v)$ での局所環で $v$ の位数は1、従って $w$ の位数は2です。$w=0$ の台は $M$ のみなので $\operatorname{div}(w)=2[M]$ です。$v=0$ では $uw=0$ となり成分は $L,M$ の二つです。[二次円錐の非CartierなWeil因子](#prop-cyc2-cone-obstruction)の証明で $L$ の生成点の極大イデアルが $v$ で生成されることを確認したので、そこでも $v$ の位数は1です。従って $\operatorname{div}(v)=[L]+[M]$ です。
+$M$ の生成点では $u$ は単元なので
+
+$$
+R[u^{-1}]=k[u,u^{-1},v],\qquad w=v^2/u
+$$
+
+です。この環の $(v)$ での局所環では $v$ の位数は1、従って $w$ の位数は2です。$w=0$ の台は $M$ のみなので
+
+$$
+\operatorname{div}(w)=2[M].
+$$
+
+$v=0$ では $uw=0$ となり成分は $L,M$ の二つです。[二次円錐の非CartierなWeil因子](#prop-cyc2-cone-obstruction)の証明で $L$ の生成点の極大イデアルが $v$ で生成されることを確認したので、そこでも $v$ の位数は1です。従って
+
+$$
+\operatorname{div}(v)=[L]+[M].
+$$
 <!-- solution-end -->
 
 ### B1. アフィン平面の二つの群
@@ -415,7 +491,9 @@ $f=(t-2)^3/(t-1)^2$ は有限点で位数 $3,-2$、他の有限点では零で�
 $$
 f=z^{-1}\frac{(1-2z)^3}{(1-z)^2}
 $$
-なので位数は $-1$ です。従って $D-\operatorname{div}(f)=-[P_\infty]$ です。[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)によって $\mathcal O(D)\simeq\mathcal O(-[P_\infty])$ です。局所方程式 $1,z^{-1}$ の[付随層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle)の基底は $1,z$ であり $e_T=t^{-1}e_S$ なので、[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)により $\mathcal O(-1)$ となります。
+なので位数は $-1$ です。従って $D-\operatorname{div}(f)=-[P_\infty]$ です。[Cartier因子類と可逆層](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)によって $\mathcal O(D)\simeq\mathcal O(-[P_\infty])$ です。
+
+局所方程式 $1,z^{-1}$ の[付随層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle)の基底は $1,z$ であり $e_T=t^{-1}e_S$ なので、[射影空間のO(d)](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf)により $\mathcal O(-1)$ となります。
 <!-- solution-end -->
 
 ### B3. 円錐での主因子の関係
@@ -445,7 +523,9 @@ $\mathbb P^1$ 上で局所基底 $e_T=t^2e_S$ を持つ線束を考える。非�
 <!-- solution-start -->
 ### 詳細解答
 
-$s$ の $U_S$ 上の係数は1です。$U_T$ では $s=t^{-2}e_T=z^2e_T$ なので係数は $z^2$ です。比 $1/z^2=t^2$ は重なりで単元となり、Cartier因子を与えます。[Cartier因子の余次元1サイクル](#prop-cyc2-cartier-cycle)を適用すると、無限遠で $z^2$ の位数は2、有限点では係数1の位数は零なので、対応するWeil因子は $2[P_\infty]$ です。
+$s$ の $U_S$ 上の係数は1です。$U_T$ では $s=t^{-2}e_T=z^2e_T$ なので係数は $z^2$ です。比 $1/z^2=t^2$ は重なりで単元となり、Cartier因子を与えます。
+
+[Cartier因子の余次元1サイクル](#prop-cyc2-cartier-cycle)を適用すると、無限遠で $z^2$ の位数は2、有限点では係数1の位数は零なので、対応するWeil因子は $2[P_\infty]$ です。
 
 $s'$ の $U_S$ 上の係数は $t(t-1)$、$U_T$ 上では
 $$
