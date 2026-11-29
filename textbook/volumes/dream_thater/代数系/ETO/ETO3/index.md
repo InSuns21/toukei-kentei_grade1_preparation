@@ -24,7 +24,17 @@
 
 <!-- definition-example-end -->
 
-被覆の公理を確認します。恒等射の像は全体です。被覆を $V\to U$ に沿って引き戻すと、[エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change)により $V\times_U U_i\to V$ はエタールです。点 $v\in V$ の像を $u$ とし、$u$ 上の点 $u_i\in U_i$ を取ります。ファイバー積には $\kappa(v)\otimes_{\kappa(u)}\kappa(u_i)$ の素イデアルから得る点があります。このテンソル積は体上の非零ベクトル空間同士のテンソル積なので非零環です。従って $v$ も被覆されます。また各 $U_i$ を被覆する族を合成すれば各 $u\in U$ はまずある $U_i$、次にその被覆の点から来るため再び被覆になります。これら三条件から被覆篩は Grothendieck 位相をなします（[Grothendieck位相とsite](../../../基礎論系/CATB/CATB5-02/index.md#def-catb5-02-grothendieck-topology)の局所性は、被覆族の各射上で選んだ被覆を合成すれば従います）。
+被覆の公理を確認します。恒等射の像は全体です。被覆を $V\to U$ に沿って引き戻すと、[エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change)により $V\times_U U_i\to V$ はエタールです。
+
+点 $v\in V$ の像を $u$ とし、その上の点 $u_i\in U_i$ を取ります。[アフィンファイバー積の構成](../../AG/AG3-05/index.md#thm-ag3-05-affine-product)により、この二点の上には次の環のスペクトルから得る点があります。
+
+$$
+\kappa(v)\otimes_{\kappa(u)}\kappa(u_i).
+$$
+
+このテンソル積は体上の非零ベクトル空間同士のテンソル積なので非零環です。従って $v$ も被覆されます。
+
+また各 $U_i$ を被覆する族を合成すれば、各 $u\in U$ はまずある $U_i$、次にその被覆の点から来るため再び被覆になります。これら三条件から被覆篩は Grothendieck 位相をなします（[Grothendieck位相とsite](../../../基礎論系/CATB/CATB5-02/index.md#def-catb5-02-grothendieck-topology)の局所性は、被覆族の各射上で選んだ被覆を合成すれば従います）。
 
 ## 2. 局所切断を貼り合わせる
 
@@ -76,7 +86,23 @@ $$
 
 従って生成篩の整合条件と同値です。層ならすべての被覆生成篩で一意に貼り合わせられます。
 
-逆に表示した条件を仮定し、任意の被覆篩 $R$ とその整合族を取ります。$R$ が含む被覆族で一意に貼り合わせて $s\in F(U)$ を得ます。任意の $f:V\to U$ が $R$ に属するとき、$V\times_U U_i$ は $V$ の被覆です。各 $W_i=V\times_U U_i$ の射影を $q_i:W_i\to V$、$r_i:W_i\to U_i$ と書くと、$fq_i=u_ir_i$ です。元の整合族を $(a_g)_{g\in R}$ とすれば $F(q_i)a_f=a_{fq_i}=F(r_i)a_{u_i}$。一方 $F(q_i)F(f)s=F(r_i)F(u_i)s=F(r_i)a_{u_i}$ です。従ってその射影に沿う制限では $F(f)s$ と元の整合族の $f$ 成分が一致します。仮定の単射性により $F(f)s$ はその成分に等しい。よって $s$ は $R$ 全体を貼り合わせ、一意性も被覆族での一意性から従います。
+逆に表示した条件を仮定し、任意の被覆篩 $R$ とその整合族を取ります。$R$ が含む被覆族で一意に貼り合わせて $s\in F(U)$ を得ます。
+
+任意の $f:V\to U$ が $R$ に属するとき、$W_i=V\times_U U_i$ は $V$ の被覆です。射影を $q_i:W_i\to V$、$r_i:W_i\to U_i$ と書くと、$fq_i=u_ir_i$ です。
+
+元の整合族を $(a_g)_{g\in R}$ とすれば
+
+$$
+F(q_i)a_f=a_{fq_i}=F(r_i)a_{u_i}.
+$$
+
+一方、反変性と貼り合わせの条件から
+
+$$
+F(q_i)F(f)s=F(r_i)F(u_i)s=F(r_i)a_{u_i}.
+$$
+
+従ってその射影に沿う制限では $F(f)s$ と元の整合族の $f$ 成分が一致します。仮定の単射性により $F(f)s=a_f$ です。よって $s$ は $R$ 全体を貼り合わせ、一意性も被覆族での一意性から従います。
 
 空被覆では整合族は空の族一つだけなので $F(\varnothing)$ は一元集合となります。
 <!-- proof-end -->
@@ -218,13 +244,19 @@ $$
 
 <!-- definition-example-end -->
 
-一般に有限エタール射が表す層は有限局所定数で、逆も成立します（Stacks Project, [Lemma 59.64.4](https://stacks.math.columbia.edu/tag/03RV)）。この一般の降下定理は引用し、前講の基本群による有限被覆の分類が有限局所定数層の分類にもなることを得ます。
+一般に有限エタール射が表す層は有限局所定数で、逆も成立します（Stacks Project, [Lemma 59.64.4](https://stacks.math.columbia.edu/tag/03RV)）。この一般の降下定理は引用し、前講の[有限エタール被覆のエタール基本群による分類](../ETO2/index.md#thm-eto2-galois-category)が有限局所定数層の分類にもなることを得ます。
 
 ## 6. 場所ごとに根の個数が変わるとき
 
 例えば $X=\operatorname{Spec}k[t]$ では、$t=0$ の点と $t$ が単元となる開部分を分けられます。こうした有限個の部分ごとの振る舞いを記録するのが構成可能性です。ここでは Noetherian スキーム（有限個のアフィン開で覆え、各座標環の任意のイデアルが有限生成であるもの）に限定します。
 
-任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはエタールsiteの基底変換に付随する逆像層です。一般構成は Stacks Project, [The étale topos §59.21](https://stacks.math.columbia.edu/tag/04HP) を引用し、本講ではエタール対象が表す層に対する公式 $i^{-1}h_Y\simeq h_{Y\times_X Z}$ を使います。茎は $Z$ の幾何点を $X$ の幾何点として評価したものに一致します（Stacks Project, [Neighborhoods, stalks and points §59.29](https://stacks.math.columbia.edu/tag/03PN)）。
+任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはスキームの射に付随する逆像層です。一般構成は Stacks Project, [The étale topos §59.21](https://stacks.math.columbia.edu/tag/04HP) を引用し、本講で必要なのはエタール対象 $Y$ の場合です。このとき [スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change) によって
+
+$$
+i^{-1}h_Y\simeq h_{Y\times_X Z}.
+$$
+
+という同型が得られます。茎は $Z$ の幾何点を $X$ の幾何点として評価したものに一致します（Stacks Project, [Neighborhoods, stalks and points §59.29](https://stacks.math.columbia.edu/tag/03PN)）。
 
 <a id="def-eto3-constructible"></a>
 
@@ -240,7 +272,7 @@ $$
 
 **定義の確認。** $X=\operatorname{Spec}k[t]$、$Y=D(t)$ とし、開埋込みが表す層 $h_Y$ を取ります。分割は $D(t)$ と閉点 $Z=V(t)=\operatorname{Spec}k$ の二つです。
 
-前者への基底変換では $Y\times_X D(t)=D(t)$、後者では
+前者への[スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)では $Y\times_X D(t)=D(t)$、後者では
 
 $$
 k[t,t^{-1}]\otimes_{k[t]}k
@@ -266,7 +298,15 @@ $X=\operatorname{Spec}\mathbb R$ に対し、$\operatorname{Spec}\mathbb C\to X$
 <!-- solution-start -->
 **詳細解答**
 
-$\mathbb C=\mathbb R[T]/(T^2+1)$ と書ける。$T$ の像を $i$ とすれば $(2i)(-i/2)=1$。従って[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale)によりエタール。両者は体のスペクトルで各一点、射の像が全体なので[小エタールsiteの定義](#def-eto3-small-etale-site)の被覆となる。$X$ の非空開集合は $X$ 自身だけで、その構造環は $\mathbb R$ であり $\mathbb C$ にはならない。
+$\mathbb C=\mathbb R[T]/(T^2+1)$ と書ける。$T$ の像を $i$ とすれば
+
+$$
+(2i)(-i/2)=1.
+$$
+
+従って[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale)によりエタール。両者は体のスペクトルで各一点、射の像が全体なので[小エタールsiteの定義](#def-eto3-small-etale-site)の被覆となる。
+
+$X$ の非空開集合は $X$ 自身だけで、その構造環は $\mathbb R$ であり $\mathbb C$ にはならない。
 <!-- solution-end -->
 
 ### ETO3-A2 空の対象
@@ -370,7 +410,7 @@ $Y\to X$ はエタールとする。同じ幾何点 $\bar x$ の二近傍で切�
 <!-- solution-start -->
 **詳細解答**
 
-$W=U\times_X V$ とその幾何点 $(\bar u,\bar v)$ を取る。$W$ は基底変換と合成でエタール。二写像 $s p_1,t p_2$ による $W\to Y\times_X Y$ を作る。対角射はエタール射の性質から開埋込みであるため、その逆像 $W'$ は開部分。持ち上げでは二写像が同じなので $W'$ は指定幾何点を含む。$W'\to U,V$ は持ち上げを保存し、切断がそこで一致するため[茎の定義](#def-eto3-geometric-stalk)から同値である。
+$W=U\times_X V$ とその幾何点 $(\bar u,\bar v)$ を取る。$W$ は[エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change)と合成でエタール。二写像 $s p_1,t p_2$ による $W\to Y\times_X Y$ を作る。対角射はエタール射の性質から開埋込みであるため、その逆像 $W'$ は開部分。持ち上げでは二写像が同じなので $W'$ は指定幾何点を含む。$W'\to U,V$ は持ち上げを保存し、切断がそこで一致するため[茎の定義](#def-eto3-geometric-stalk)から同値である。
 <!-- solution-end -->
 
 ### ETO3-C1 二つの部分での構成可能性
@@ -398,7 +438,7 @@ $$
 
 実際 $2\theta$ が単元なので二根は単元差を持ち、任意の組 $(a,b)$ に対し $(a+b)/2+(a-b)S/(2\theta)$ が指定の評価を与える。評価の核は二つの互いに素な一次因子の積のイデアルなので同型。したがって $Y$ 上では二元定数層になる。
 
-$V(t)$ では $t=0$ と $t^{-1}t=1$ が両立しないので基底変換した環は零環、従って空スキームを表す層、すなわち空集合の定数層になる。
+$V(t)$ では $t=0$ と $t^{-1}t=1$ が両立しないので[スキームの基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)を行った環は零環、従って空スキームを表す層、すなわち空集合の定数層になる。
 
 設問3。[エタール対象が表す層の茎](#prop-eto3-representable-stalk)から $D(t)$ の幾何点では $t$ の値 $c\ne0$ に対し $T^2=c$ の二つの異なる根があり、茎は二元。$V(t)$ では空集合である。有限局所定数な二部分は互いに素で全体を覆い、局所閉であるから[構成可能エタール層](#def-eto3-constructible)である。
 
