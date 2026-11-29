@@ -1,0 +1,41 @@
+chapter: GCO5
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO4, CATB7-05]
+forward_references: []
+concepts:
+  - id: number-theory.gco5-cartier-dual
+    name: "有限Galois加群のCartier双対"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module, number-theory.gco4-roots]
+  - id: number-theory.gco5-cup
+    name: "Galois余鎖のカップ積"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-cochains]
+  - id: number-theory.gco5-leibniz
+    name: "Galois余鎖のカップ積の微分則"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco5-cup, number-theory.gco1-homogeneous-isomorphism, number-theory.gco1-cohomology]
+  - id: number-theory.gco5-local-duality
+    name: "局所Tate双対性"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco5-cartier-dual, number-theory.gco5-leibniz, number-theory.gco4-brauer-cohomology, number-theory.gco4-local-invariant]
+  - id: number-theory.gco5-unramified-pairing
+    name: "非分岐指標とKummer類の局所ペアリング"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco5-local-duality, number-theory.gco4-kummer, number-theory.gco4-cyclic-norm, number-theory.arithmetic-frobenius]
+  - id: number-theory.gco5-annihilator
+    name: "有限群のペアリングに関する直交補"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: number-theory.gco5-annihilator-size
+    name: "完全ペアリングの直交補の位数と二重直交補"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco5-annihilator, category.divisible-injective-abelian-group]

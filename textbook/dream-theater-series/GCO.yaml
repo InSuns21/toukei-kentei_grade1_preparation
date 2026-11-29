@@ -23,7 +23,7 @@ chapters:
     title: "Kummer理論・Brauer群・局所不変写像"
   - id: GCO5
     path: textbook/volumes/dream_thater/代数系/GCO/GCO5
-    status: planned
+    status: completed
     title: "局所Tate双対性と有限加群のpairing"
   - id: GCO6
     path: textbook/volumes/dream_thater/代数系/GCO/GCO6
