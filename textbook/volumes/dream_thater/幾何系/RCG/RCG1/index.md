@@ -91,7 +91,7 @@ $$
 
 と置きます。最後の二つを逆順にしたので対角成分が $K_{23},K_{31},K_{12}$ になります。対交換と二回の符号反転により $C_{ab}=C_{ba}$ です。
 
-混合成分を求めるため、まず $\rho_{12}$ を縮約の定義から計算します。
+混合成分を求めるため、まず [Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)の定義に $Y=e_1$、$Z=e_2$ を代入して $\rho_{12}$ を計算します。
 
 $$
 \begin{aligned}
@@ -258,7 +258,7 @@ $$
 g=\begin{pmatrix}g^{(1)}(x)&0\\0&g^{(2)}(y)\end{pmatrix}.
 $$
 
-[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)により
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)により
 
 $$
 \Gamma^A_{BC}=\frac12\sum_D g^{AD}
@@ -376,7 +376,35 @@ $$
 半径2の3次元標準球面で、直交単位ベクトル $u,v$ に対して $R(u,v)v$、$\operatorname{Rm}(u,v,u,v)$、$K$、$\operatorname{Ric}$、$S$ を求めよ。
 
 <!-- solution-start -->
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)に $c=1/4$ を代入する。$g(u,v)=0$、$g(v,v)=1$ より $R(u,v)v=u/4$。一方 $R(u,v)u=-v/4$ なので $\operatorname{Rm}(u,v,u,v)=-1/4$ である。[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)の分子は逆順の $\operatorname{Rm}(u,v,v,u)=1/4$、分母は1なので $K=1/4$。任意の方向に直交する二方向があり、[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)から $\operatorname{Ric}=2(1/4)g=g/2$、$S=3/2$ である。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)に $c=1/4$ を代入する。直交する単位ベクトルなので
+
+$$
+g(u,v)=0,\qquad g(u,u)=g(v,v)=1.
+$$
+
+したがって
+
+$$
+R(u,v)v=\frac14u,\qquad R(u,v)u=-\frac14v.
+$$
+
+内積を取ると
+
+$$
+\operatorname{Rm}(u,v,u,v)=-\frac14.
+$$
+
+[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)の分子は最後の二引数が逆順である。分母は1なので
+
+$$
+K=\operatorname{Rm}(u,v,v,u)=\frac14.
+$$
+
+任意の方向に直交する二方向があり、[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)から
+
+$$
+\operatorname{Ric}=2\cdot\frac14 g=\frac12g,\qquad S=\frac32.
+$$
 <!-- solution-end -->
 
 <a id="ex-rcg1-a02"></a>
@@ -520,7 +548,9 @@ $S=10$、$|\operatorname{Ric}|^2=2^2+3^2+5^2=38$。[3次元の曲率ノルム恒
 
 - Level: C
 
-(1) 3次元接空間で $\operatorname{Ric}=0$ なら $\operatorname{Rm}=0$ を示せ。 (2) $a,b>0$ とし、$S^2(a)\times S^2(b)$ の積計量で $\operatorname{Ric}$、$S$ を求めよ。 (3) この積と4次元標準球面が、各接空間を正規直交基底で同一視したとき同じ Ricci 曲率を持つための条件を求めよ。その条件下でも Riemann 曲率テンソルが異なることを示せ。
+1. 3次元接空間で $\operatorname{Ric}=0$ なら $\operatorname{Rm}=0$ を示せ。
+2. $a,b>0$ とし、$S^2(a)\times S^2(b)$ の積計量で $\operatorname{Ric}$、$S$ を求めよ。
+3. この積と4次元標準球面が、各接空間を正規直交基底で同一視したとき同じ Ricci 曲率を持つための条件を求めよ。その条件下でも Riemann 曲率テンソルが異なることを示せ。
 
 <!-- solution-start -->
 (1) $\operatorname{Ric}=0$ ならその縮約 $S=0$ である。[3次元の曲率復元公式](#thm-rcg1-three-dimensional-curvature)の右辺の五項がすべて0となるので任意の四つのベクトルに対して $\operatorname{Rm}=0$。
