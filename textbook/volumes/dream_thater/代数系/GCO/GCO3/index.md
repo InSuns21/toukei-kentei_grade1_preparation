@@ -123,7 +123,11 @@ $$
 
 群環 $R=\mathbb Z[G]$ は $1,s,\ldots,s^{n-1}$ を整数係数の基底とし、積は群の積を線形に拡張した環である。増大写像 $\epsilon:R\to\mathbb Z$ は係数の和を取る。$\mathbb Z$ には自明作用を入れる。
 
-まず各非負整数 $j$ に $P_j=R$ を置く。鎖複体の境界 $\partial_j:P_j\to P_{j-1}$（$j\ge1$）は次数を1下げ、$j$ が奇数なら右から $D$、偶数なら右から $N$ を掛ける。$\partial_0=\epsilon:P_0\to\mathbb Z$ は増大写像である。ここで群環内の $D,N$ は前節の作用素を与える元であり、例えば $Dm=(s-1)m$ は群環の左作用である。この境界は左 $R$ 線形である。次の列が完全であることを確認する。
+まず各非負整数 $j$ に $P_j=R$ を置く。鎖複体の境界 $\partial_j:P_j\to P_{j-1}$（$j\ge1$）は次数を1下げ、$j$ が奇数なら右から $D$、偶数なら右から $N$ を掛ける。$\partial_0=\epsilon:P_0\to\mathbb Z$ は増大写像である。
+
+ここで群環内の $D,N$ は前節の作用素を与える元であり、例えば $Dm=(s-1)m$ は群環の左作用である。この境界は左 $R$ 線形である。
+
+次の列が完全であることを確認する。
 
 $$
 \cdots\xrightarrow{D}R\xrightarrow{N}R
@@ -158,7 +162,16 @@ $$
 $$
 次数0では $\partial_1(1,x_0)=(x_0)-(1)$、$h_{-1}(1)=(1)$ と置けば同式が成立する。従ってこの増大複体も完全である。挿入は $R$ 線形でなくても完全性の確認には十分である。
 
-ここまでの二列は、各非負次数が自由 $R$ 加群で、増大先 $\mathbb Z$ まで完全な鎖複体である。このような列を自由分解と呼ぶ。二つの自由分解 $P_\bullet,B_\bullet$ の間に、増大先の恒等写像と整合する鎖写像（境界と可換な次数ごとの $R$ 線形写像）を作れる理由を確認する。以下では $\partial$ は始域・終域それぞれの境界を型に応じて表す。次数0では基底の像を増大写像で持ち上げる。次数 $j$ までの持ち上げが済んだとき、次数 $j+1$ の基底 $e$ の境界の像 $f_j(\partial e)$ はサイクルである。行き先の完全性から、それを境界に持つ元を選び $f_{j+1}(e)$ と置き、$R$ 線形に延長する。逆方向も同じ手順で作る。
+ここまでの二列は、各非負次数が自由 $R$ 加群で、増大先 $\mathbb Z$ まで完全な鎖複体である。このような列を自由分解と呼ぶ。
+
+二つの自由分解 $P_\bullet,B_\bullet$ の間に、増大先の恒等写像と整合する鎖写像（境界と可換な次数ごとの $R$ 線形写像）を作れる理由を確認する。以下では $\partial$ は始域・終域それぞれの境界を型に応じて表す。
+
+次数0では基底の像を増大写像で持ち上げる。次数 $j$ までの持ち上げが済んだとき、次数 $j+1$ の基底 $e$ を取る。鎖写像の条件から
+$$
+\partial_j f_j(\partial_{j+1}e)
+=f_{j-1}(\partial_j\partial_{j+1}e)=0.
+$$
+従って境界の像はサイクルである（$j=0$ では増大写像との可換性を使う）。行き先の完全性から、その元を境界に持つ元を選び $f_{j+1}(e)$ と置き、$R$ 線形に延長する。逆方向も同じ手順で作る。
 
 さらに同じ増大写像を持つ二つの鎖写像 $f,f'$ の差は鎖ホモトピーで消える。次数0の差は増大写像の核にあるので、基底ごとに境界で持ち上げて $H_0$ を選ぶ。増大先で $H_{-1}=0$ と置くと $f_0-f'_0=\partial_1H_0$ である。帰納的に $j\ge1$ で $H_{j-1}$ まで選んで
 
@@ -176,7 +189,15 @@ $$
 
 完全性により各基底の $u_j$ を持ち上げて $H_j$ を選ぶと $f_j-f'_j=\partial_{j+1}H_j+H_{j-1}\partial_j$ となる。よって両方向の合成は恒等写像と鎖ホモトピー同値である。
 
-$\operatorname{Hom}_R(X,M)$ は $R$ 線形写像 $X\to M$ 全体の加法群である。鎖複体の各次数 $X_j$ にこれを適用して余鎖複体を作る。余鎖微分は $\varphi\mapsto\varphi\circ\partial_{j+1}$ で、次数を1増やす。$B_j$ は点列を基底とするため、$R$ 線形写像 $B_j\to M$ は基底上の同変な値の指定、すなわち [同次連続コチェイン](../GCO1/index.md#def-gco1-homogeneous) と一対一に対応する。削除の交代和との前合成はその余鎖微分に一致する。鎖写像 $f,f':P_\bullet\to B_\bullet$ について、$B_j$ 上の余サイクル $\varphi$ は $\varphi\partial_{j+1}=0$ を満たすから
+$\operatorname{Hom}_R(X,M)$ は $R$ 線形写像 $X\to M$ 全体の加法群である。鎖複体の各次数 $X_j$ にこれを適用して余鎖複体を作る。余鎖微分は
+$$
+\varphi\longmapsto\varphi\circ\partial_{j+1}
+$$
+で、次数を1増やす。
+
+$B_j$ は点列を基底とするため、$R$ 線形写像 $B_j\to M$ は基底上の同変な値の指定、すなわち [同次連続コチェイン](../GCO1/index.md#def-gco1-homogeneous) と一対一に対応する。削除の交代和との前合成はその余鎖微分に一致する。
+
+鎖写像 $f,f':P_\bullet\to B_\bullet$ について、$B_j$ 上の余サイクル $\varphi$ は $\varphi\partial_{j+1}=0$ を満たすから
 $$
 \varphi f_j-\varphi f'_j
 =\varphi\partial_{j+1}H_j+\varphi H_{j-1}\partial_j
@@ -257,7 +278,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco3-herbrand -->
-**定義の確認**。 $C_2$ の自明作用の $\mathbb Z$ では $D=0,N=2$ 倍。偶数群は $\mathbb Z/2\mathbb Z$、奇数群は零で、両群は有限。従って $h_G(\mathbb Z)=2/1=2$。符号作用の $\mathbb Z$ では $D$ は $-2$ 倍、$N$ は零写像なので偶数群は零、奇数群は $\mathbb Z/2\mathbb Z$ となる。従って $h_G(\mathbb Z)=1/2$。係数群自体が無限でも商は定義できる。
+**定義の確認**。 $C_2$ の自明作用の $\mathbb Z$ では $D=0,N=2$ 倍。偶数群は $\mathbb Z/2\mathbb Z$、奇数群は零で、両群は有限。従って $h_G(\mathbb Z)=2/1=2$。
+
+符号作用の $\mathbb Z$ では $D$ は $-2$ 倍、$N$ は零写像なので偶数群は零、奇数群は $\mathbb Z/2\mathbb Z$ となる。従って $h_G(\mathbb Z)=1/2$。係数群自体が無限でも商は定義できる。
 <!-- definition-example-end -->
 
 <a id="thm-gco3-herbrand-multiplicative"></a>
@@ -338,7 +361,11 @@ $$
 
 [巡回型 Hilbert の定理90](../../ANF/ANF14/index.md#thm-anf14-cyclic90) により、ノルム1の元は $s(b)/b$ の形で書ける（逆比の流儀なら $b$ を逆元に取り替える）。従って $\ker N=DM$ であり、[巡回群の周期性](#thm-gco3-periodicity) により $\widehat H^1(G,L^\times)=0$（自明群）となる。
 
-$K=\mathbb Q_3$、$L=K(i)$、$i^2=-1$ の場合を見よう。法3で $x^2+1$ は根を持たない。もし $\mathbb Q_3$ に根があれば、その二乗は単元 $-1$ なので根も単元であり、法3に還元して矛盾する。従って二次式は $\mathbb Q_3$ 上既約で $[L:K]=2$ である。$i$ はモニックな整数係数多項式の根なので整数環 $\mathcal O_L$ に属する。その剰余 $\bar i$ は法3の既約式 $X^2+1$ を満たすから、剰余体は $\mathbb F_3(\bar i)\simeq\mathbb F_9$ を含む。従って剰余次数 $f\ge2$ であり、[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) から
+$K=\mathbb Q_3$、$L=K(i)$、$i^2=-1$ の場合を見よう。法3で $x^2+1$ は根を持たない。
+
+もし $\mathbb Q_3$ に根があれば、その二乗は単元 $-1$ なので根も単元であり、法3に還元して矛盾する。従って二次式は $\mathbb Q_3$ 上既約で $[L:K]=2$ である。
+
+$i$ はモニックな整数係数多項式の根なので整数環 $\mathcal O_L$ に属する。その剰余 $\bar i$ は法3の既約式 $X^2+1$ を満たすから、剰余体は $\mathbb F_3(\bar i)\simeq\mathbb F_9$ を含む。従って剰余次数 $f\ge2$ であり、[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) から
 $$
 ef=[L:K]=2,\qquad e=1,\quad f=2.
 $$
@@ -370,7 +397,9 @@ $C_4$ が $M=\mathbb Z/6\mathbb Z$ に自明に作用する。$D,N$ の核・像
 $$
 \ker D=M,\qquad DM=0.
 $$
-$4m=0$（法6）は $6\mid4m$、すなわち $3\mid m$ と同値だから $\ker N=\{0,3\}$。$m=0,1,\ldots,5$ を $4m$ に代入した像は順に $0,4,2,0,4,2$ だから $NM=\{0,2,4\}$。[Tateコホモロジーの次数0と負1](#def-gco3-tate-low) に代入すると $\widehat H^0=M/\{0,2,4\}$ は位数2、$\widehat H^{-1}=\{0,3\}$ も位数2である。
+$4m=0$（法6）は $6\mid4m$、すなわち $3\mid m$ と同値だから $\ker N=\{0,3\}$。$m=0,1,\ldots,5$ を $4m$ に代入した像は順に $0,4,2,0,4,2$ だから $NM=\{0,2,4\}$。
+
+[Tateコホモロジーの次数0と負1](#def-gco3-tate-low) に代入すると $\widehat H^0=M/\{0,2,4\}$ は位数2、$\widehat H^{-1}=\{0,3\}$ も位数2である。
 <!-- solution-end -->
 
 ### GCO3-A02 符号作用の整数係数
@@ -440,7 +469,11 @@ $$
 $C_3$ の自明作用の短完全列 $0\to\mathbb Z\xrightarrow{3}\mathbb Z\to\mathbb Z/3\mathbb Z\to0$ で、$\delta^1$ を計算せよ。なぜ $\delta^0$ は零か。
 
 <!-- solution-start -->
-**詳細解答。** $D=0,N=3$ 倍なので、商の奇数群は $\mathbb Z/3\mathbb Z$。類 $[k]$ を中央の整数 $k$ に持ち上げると $d^1 k=3k$。左の包含は3倍だから $i^{-1}(3k)=k$。左の偶数群は $\mathbb Z/3\mathbb Z$ なので $\delta^1[k]=[k]$ となる。持ち上げを $k+3t$ に変えても左の類は $[k+3t]=[k]$ で同じ。
+**詳細解答。** $D=0,N=3$ 倍なので、商の奇数群は $\mathbb Z/3\mathbb Z$。類 $[k]$ を中央の整数 $k$ に持ち上げると $d^1 k=3k$。左の包含は3倍だから $i^{-1}(3k)=k$。左の偶数群は $\mathbb Z/3\mathbb Z$ なので
+$$
+\delta^1[k]=[k].
+$$
+持ち上げを $k+3t$ に変えても左の類は $[k+3t]=[k]$ で同じ。
 $\delta^0$ では微分 $D=0$ なのでどの持ち上げでも左の元は零。これは [巡回群Tateコホモロジーの六項完全列](#thm-gco3-six-term) の接続の構成そのものである。
 <!-- solution-end -->
 
@@ -486,7 +519,13 @@ $L/K$ を $\mathbb Q_3$ 上の非分岐二次拡大（$K=\mathbb Q_3$）とし�
 (2) 固定元は $K^\times$。[非分岐局所拡大のノルム・跡](../../ANF/ANF12/index.md#thm-anf12-unramified-norm) によりノルム群は $3^{2\mathbb Z}\mathbb Z_3^\times$。付値の偶奇で割ると $\widehat H^0(G,L^\times)\simeq\mathbb Z/2\mathbb Z$。
 [巡回型 Hilbert の定理90](../../ANF/ANF14/index.md#thm-anf14-cyclic90) によりノルム1の元は全て $s(b)/b$ の形であり、奇数群は零。従って $h_G(L^\times)=2$。
 
-(3) $U_K=\mathbb Z_3^\times$ とする。$U_L^G=U_L\cap K^\times=U_K$（非分岐なので $v_L$ の $K$ への制限は $v_3$）であり、[非分岐局所拡大のノルム・跡](../../ANF/ANF12/index.md#thm-anf12-unramified-norm) は単元のノルムが $U_K$ 全体になることも与えるので零次は零。$u\in U_L$ で $N(u)=1$ なら [巡回型 Hilbert の定理90](../../ANF/ANF14/index.md#thm-anf14-cyclic90) により $u=s(b)/b$。$b=3^k w$（$w\in U_L$）と分解すれば
+(3) $U_K=\mathbb Z_3^\times$ とする。非分岐なので $v_L$ の $K$ への制限は $v_3$ であり、
+$$
+U_L^G=U_L\cap K^\times=U_K.
+$$
+[非分岐局所拡大のノルム・跡](../../ANF/ANF12/index.md#thm-anf12-unramified-norm) は単元のノルムが $U_K$ 全体になることも与えるので零次は零。
+
+$u\in U_L$ で $N(u)=1$ なら [巡回型 Hilbert の定理90](../../ANF/ANF14/index.md#thm-anf14-cyclic90) により $u=s(b)/b$。$b=3^k w$（$w\in U_L$）と分解すれば
 $$
 u=\frac{s(3^k)s(w)}{3^k w}=\frac{s(w)}{w}.
 $$
