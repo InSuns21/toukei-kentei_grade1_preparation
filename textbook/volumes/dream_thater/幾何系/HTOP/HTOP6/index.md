@@ -18,7 +18,15 @@ $m\ge1$ で $H_m(S^m)\cong\mathbb Z$、また $0<i<m$ と $i>m$ で $H_i(S^m)=0$
 
 球面の写像で生成元を移す操作によって、ホモトピー類を整数係数ホモロジーの類へ対応させる準同型を構成します。ここで $H_m(f)$ は [特異ホモロジーの誘導準同型](../../ATOP/ATOP16/index.md#thm-atop16-induced-homology) であり、$[f]$ は基点固定ホモトピー類です。
 
-[相対ホモトピー群](../HTOP1/index.md#def-htop1-relative) では、$I=[0,1]$、上面 $F=I^{m-1}\times\{1\}$、残りの面の和 $J$ として、代表 $g:I^m\to X$ は $g(F)\subset A$、$g(J)=\{a\}$ を満たします。従って全境界は $A$ に入り、[相対ホモロジーの誘導準同型](../../ATOP/ATOP18/index.md#thm-atop18-relative-map) を適用できます。$I^m$ の向きを標準座標順とし、$v_m\in H_m(I^m,\partial I^m)$ をその生成元とします。商 $I^m/\partial I^m\cong S^m$ で対応する向きの $u_m$ を選びます。
+[相対ホモトピー群](../HTOP1/index.md#def-htop1-relative) では、$I=[0,1]$、上面 $F=I^{m-1}\times\{1\}$、残りの面の和 $J$ とします。代表 $g:I^m\to X$ は
+
+$$
+g(F)\subset A,\qquad g(J)=\{a\}
+$$
+
+を満たします。従って全境界は $A$ に入り、[相対ホモロジーの誘導準同型](../../ATOP/ATOP18/index.md#thm-atop18-relative-map) を適用できます。
+
+$I^m$ の向きを標準座標順とし、$v_m\in H_m(I^m,\partial I^m)$ をその生成元とします。商 $I^m/\partial I^m\cong S^m$ で対応する向きの $u_m$ を選びます。
 
 <a id="def-htop6-hurewicz-map"></a>
 
@@ -43,7 +51,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-htop6-hurewicz-map -->
-**定義の確認**：$X=S^2$ で恒等写像を取ると、基点を保ち、連続で、誘導写像も恒等です。従って $h_2([\mathrm{id}])=u_2$ となります。定値写像は一点を経由し、$H_2(\{a\})=0$ なので零へ移ります。相対版では $(X,A)=(D^2,S^1)$ とします。[相対ホモトピー群の円板表示](../HTOP1/index.md#def-htop1-relative) に従い、商 $I^2/J$ を円板 $D^2$ と向きを保って同一視し、商写像を $g$ とします。$g(J)=\{a\}$、$g(F)\subset S^1$ なので相対類を定めます。円板表示の恒等写像に対応し、円板の内部では向きを保つ同相です。境界をさらに全て潰すと同じ球面商になるため、$g$ は相対ホモロジーの生成元を円板対の正の生成元へ送ります。
+**定義の確認**：$X=S^2$ で恒等写像を取ると、基点を保ち、連続で、誘導写像も恒等です。従って $h_2([\mathrm{id}])=u_2$ となります。定値写像は一点を経由し、$H_2(\{a\})=0$ なので零へ移ります。
+
+相対版では $(X,A)=(D^2,S^1)$ とします。[相対ホモトピー群の円板表示](../HTOP1/index.md#def-htop1-relative) に従い、商 $I^2/J$ を円板 $D^2$ と向きを保って同一視し、商写像を $g$ とします。
+
+$$
+g(J)=\{a\},\qquad g(F)\subset S^1
+$$
+
+なので相対類を定めます。円板表示の恒等写像に対応し、円板の内部では向きを保つ同相です。境界をさらに全て潰すと同じ球面商になるため、$g$ は相対ホモロジーの生成元を円板対の正の生成元へ送ります。
 <!-- definition-example-end -->
 
 <a id="prop-htop6-hurewicz-properties"></a>
@@ -91,7 +107,15 @@ $$
 \delta_m([g_\#c])=[g_\#\partial c].
 $$
 
-[相対ホモトピーの境界写像](../HTOP1/index.md#def-htop1-boundary) は $u\mapsto g(u,1)$ の類です。上面の外向き法線は第 $m$ 標準基底であり、それを第1位置へ移すには $m-1$ 回の交換が必要です。従って上面の境界向きは $u$ の標準座標順に対して $(-1)^{m-1}$ 倍です。点の正次数ホモロジーは零であり、$H_0(\{a\})\to H_0(A)$ は点の属する道連結成分の基底への包含なので単射です。[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) により $H_{m-1}(A)\to H_{m-1}(A,\{a\})$ は同型です。その相対鎖では $J$ の像が零になります。
+[相対ホモトピーの境界写像](../HTOP1/index.md#def-htop1-boundary) は $u\mapsto g(u,1)$ の類です。上面の外向き法線は第 $m$ 標準基底であり、それを第1位置へ移すには $m-1$ 回の交換が必要です。従って上面の境界向きは標準座標順に対して $(-1)^{m-1}$ 倍です。
+
+点の正次数ホモロジーは零であり、$H_0(\{a\})\to H_0(A)$ は点の属する道連結成分の基底への包含なので単射です。[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) により
+
+$$
+H_{m-1}(A)\xrightarrow{\ \cong\ }H_{m-1}(A,\{a\})
+$$
+
+です。その相対鎖では $J$ の像が零になります。
 
 上面の標準向きの鎖を $c_F$ とします。その境界は $J$ に入るので、像の鎖は点を法とする相対サイクルです。以下の等式は一旦 $H_{m-1}(A,\{a\})$ で読み、上の同型で絶対群へ戻すものとします。
 
@@ -147,7 +171,21 @@ $$
 
 次数 $j<n-1$ では [相対胞体の次元と相対群の消滅](../HTOP4/index.md#thm-htop4-relative-vanishing) を $(K,A)$ に適用し、対の長完全列の前後二項が消えることから $A\to K$ は同型です。従って $q_*$ も同型です。$j=n-1$ では $A\to X$ が全射なので $q_*$ は全射です。$j\ge n$ では基点付き球面写像 $S^j\to X$ を円板商で表した $v$ と定値の $u$ の組が $j$ 次段階に入るので全射です。
 
-$j\ge n-1$ で $q_*[f]=0$ とします。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) を基点の部分複体を固定して適用し、 $f$ を $K^j$ に値を取る基点付き写像 $g$ へ変形します。$K^j\subset K_j$（$j=n-1$ なら $K^j\subset A$）です。$qg$ の零ホモトピーを円板の半径方向へ書き直すと $v:D^{j+1}\to X$ で $v|_{S^j}=qg$ が得られます。$(g,v)$ は $(j+1)$ 次段階の組なので $g$ は $K$ で円板に延長されます。円板の境界点 $b$ を基点として、その延長 $\Phi$ から $G(z,t)=\Phi((1-t)z+tb)$ とすれば基点固定の零ホモトピーです。これで単射性も成立します。
+$j\ge n-1$ で $q_*[f]=0$ とします。[胞体近似定理](../HTOP4/index.md#thm-htop4-cellular-approximation) を基点の部分複体を固定して適用し、$f$ を $K^j$ に値を取る基点付き写像 $g$ へ変形します。
+
+骨格と相対的な段階の包含は $K^j\subset K_j$ です（$j=n-1$ なら $K^j\subset A$）。$qg$ の零ホモトピーを円板の半径方向へ書き直すと
+
+$$
+v:D^{j+1}\to X,\qquad v|_{S^j}=qg
+$$
+
+が得られます。$(g,v)$ は $(j+1)$ 次段階の組なので $g$ は $K$ で円板に延長されます。円板の境界点 $b$ を基点として、その延長を $\Phi$ とすれば
+
+$$
+G(z,t)=\Phi((1-t)z+tb)
+$$
+
+が基点固定の零ホモトピーです。これで単射性も成立します。
 
 $K$ は道連結な $A$ に正次元の円板を貼っているので道連結です。任意の基点への同型の移行には [基点変更と基本群の作用](../HTOP1/index.md#thm-htop1-action) を使います。従って $q$ は [弱ホモトピー同値](../HTOP5/index.md#def-htop5-weak-equivalence) であり、両空間はCW複体なので [Whitehead定理](../HTOP5/index.md#thm-htop5-whitehead) によりホモトピー同値です。
 <!-- proof-end -->
@@ -598,7 +636,27 @@ $$
 \begin{pmatrix}2&1\\0&3\end{pmatrix}.
 $$
 
-関係 $e_1+3e_2=0$ から $e_1=-3e_2$、$2e_1=0$ から $6e_2=0$。逆に $e_1\mapsto-3,\ e_2\mapsto1$ とする $\mathbb Z/6\mathbb Z$ への写像は両関係を消すので、$e_2$ の位数はちょうど6です。二次鎖群が零なので $d_3=0$ です。[胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で $H_3=\ker d_3/\operatorname{im}d_4\cong\mathbb Z/6\mathbb Z$、[絶対Hurewicz定理](#thm-htop6-hurewicz) により $\pi_3$ も同じです。$d_4(x,y)=(2x+y,3y)$ が零なら $3y=0$ より $y=0$、次いで $2x=0$ より $x=0$。上の次数の胞体もないので $H_4=0$ です。
+関係 $e_1+3e_2=0$ から $e_1=-3e_2$、$2e_1=0$ から $6e_2=0$ です。逆に
+
+$$
+e_1\mapsto-3,\qquad e_2\mapsto1
+$$
+
+とする $\mathbb Z/6\mathbb Z$ への写像は両関係を消すので、$e_2$ の位数はちょうど6です。二次鎖群が零なので $d_3=0$ です。[胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で
+
+$$
+H_3=\ker d_3/\operatorname{im}d_4\cong\mathbb Z/6\mathbb Z
+$$
+
+となり、[絶対Hurewicz定理](#thm-htop6-hurewicz) により $\pi_3$ も同じです。
+
+一方、核を求めるには次の連立方程式を解きます。
+
+$$
+d_4(x,y)=(2x+y,3y)=(0,0).
+$$
+
+$3y=0$ より $y=0$、次いで $2x=0$ より $x=0$。上の次数の胞体もないので $H_4=0$ です。
 <!-- solution-end -->
 
 ### 演習 HTOP6-B3：ホモロジー同値の次数
