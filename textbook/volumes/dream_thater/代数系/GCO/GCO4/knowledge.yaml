@@ -1,0 +1,51 @@
+chapter: GCO4
+scope: dream-theater
+coverage: complete
+prerequisites: [GCO3, ANF15]
+forward_references: []
+concepts:
+  - id: number-theory.gco4-roots
+    name: "1のn乗根のGalois加群"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco1-discrete-module]
+  - id: number-theory.gco4-kummer
+    name: "乗法群のKummer同型"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco4-roots, number-theory.gco1-cohomology]
+  - id: number-theory.gco4-central-simple
+    name: "中心単純代数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: number-theory.gco4-brauer
+    name: "Brauer群"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco4-central-simple]
+  - id: number-theory.gco4-brauer-cohomology
+    name: "Brauer群と二次Galoisコホモロジーの同定"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco4-brauer, number-theory.gco1-cohomology]
+  - id: number-theory.gco4-cyclic-algebra
+    name: "巡回代数"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco4-central-simple]
+  - id: number-theory.gco4-cyclic-norm
+    name: "巡回代数とノルム商"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco4-cyclic-algebra, number-theory.gco4-brauer-cohomology, number-theory.gco3-periodicity]
+  - id: number-theory.gco4-local-invariant
+    name: "局所不変写像"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco4-cyclic-norm, number-theory.unramified-norm-quotient, number-theory.arithmetic-frobenius]
+  - id: number-theory.gco4-corestriction
+    name: "局所不変写像と余制限"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco4-local-invariant, number-theory.gco1-transfer-composition]
