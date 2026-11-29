@@ -1,0 +1,21 @@
+id: FFT31
+title: "正標数の分裂軸と素数巡回代数の二項式座標"
+volume: foundations
+status: supplementary
+prerequisites: [FFT27, FFT29, FFT30]
+official_scope: []
+learning_objectives:
+  - 素数巡回軸の住所分解と正標数での評価による積を再現できる
+  - 素数巡回代数の固有基底から二項式座標の同型と逆変換を導ける
+  - 全軸のブロック幅と同期後の基礎体上の費用を評価できる
+definitions: []
+theorems:
+  - { id: FFT31-PROP-01, name: 分裂巡回軸の乗算費用 }
+  - { id: FFT31-LEM-01, name: 素数巡回代数の二項式座標 }
+  - { id: FFT31-PROP-02, name: 素数軸の二項式ブロック分解 }
+canonical_examples: [正標数の3点評価, 有理数体の3点二項式座標, 直積ブロックの幅]
+problem_patterns: [FFT31-A01, FFT31-A02, FFT31-A03, FFT31-A04, FFT31-B01, FFT31-B02, FFT31-B03, FFT31-B04, FFT31-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }

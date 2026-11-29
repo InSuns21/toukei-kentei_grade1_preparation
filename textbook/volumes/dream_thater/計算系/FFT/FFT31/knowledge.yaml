@@ -1,0 +1,21 @@
+chapter: FFT31
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT27, FFT29, FFT30]
+forward_references: []
+concepts:
+  - id: finite-fourier.split-cyclic-multiplication
+    name: 分裂巡回軸の乗算費用
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.axis-synchronization, finite-fourier.jet-multiplication, finite-fourier.shear-power-bound]
+  - id: finite-fourier.prime-binomial-coordinates
+    name: 素数巡回代数の二項式座標
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.primitive-root, finite-fourier.restored-workspace, algebra.finite-field-multiplicative-group-cyclic]
+  - id: finite-fourier.binomial-block-decomposition
+    name: 素数軸の二項式ブロック分解
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.prime-binomial-coordinates, finite-fourier.split-cyclic-multiplication, finite-fourier.axis-synchronization]

@@ -31,3 +31,4 @@
 28. [FFT28 有限拡大・切断多項式・巡回多項式剰余環への三軸格納](textbook/volumes/dream_thater/計算系/FFT/FFT28/index.md)
 29. [FFT29 素数軸の選定・体拡大と再帰サイズの制御](textbook/volumes/dream_thater/計算系/FFT/FFT29/index.md)
 30. [FFT30 切断係数の高速乗算と多項式の平行移動](textbook/volumes/dream_thater/計算系/FFT/FFT30/index.md)
+31. [FFT31 正標数の分裂軸と素数巡回代数の二項式座標](textbook/volumes/dream_thater/計算系/FFT/FFT31/index.md)
