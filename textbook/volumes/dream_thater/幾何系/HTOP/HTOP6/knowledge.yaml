@@ -2,7 +2,7 @@ chapter: HTOP6
 scope: dream-theater
 coverage: complete
 prerequisites: [HTOP5, ATOP26, ATOP23]
-forward_references: []
+forward_references: [category.mapping-cone]
 concepts:
   - id: htop.hurewicz-map
     name: Hurewicz準同型
