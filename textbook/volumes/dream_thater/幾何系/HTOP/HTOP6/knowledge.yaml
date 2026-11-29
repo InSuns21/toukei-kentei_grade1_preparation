@@ -1,0 +1,56 @@
+chapter: HTOP6
+scope: dream-theater
+coverage: complete
+prerequisites: [HTOP5, ATOP26, ATOP23]
+forward_references: []
+concepts:
+  - id: htop.hurewicz-map
+    name: Hurewicz準同型
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, htop.relative, atop.disk-relative-homology, atop.relative-induced-map, atop.induced-singular-homology-map]
+  - id: htop.hurewicz-map-properties
+    name: Hurewicz準同型の性質
+    kind: proposition
+    introduction: formal
+    requires: [htop.hurewicz-map, htop.group, htop.boundary, atop.homotopy-invariance, atop.prism-identity, atop.relative-connecting-homomorphism, atop.first-hurewicz-map]
+  - id: htop.connectivity
+    name: 高次の連結性
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, htop.relative, topology.simply-connected, topology.path-connected-space]
+  - id: htop.connected-cw-model
+    name: 連結性に適合するCW模型
+    kind: lemma
+    introduction: formal
+    requires: [htop.connectivity, htop.exact, htop.cw-approximation, htop.cellular-approximation, htop.relative-cell-vanishing, htop.whitehead-theorem]
+  - id: htop.relative-cell-layer
+    name: 一層の相対胞体とHurewicz写像
+    kind: lemma
+    introduction: formal
+    requires: [htop.hurewicz-map-properties, htop.relative-cw-pair, htop.disk-cell-pushing, htop.cw-compact-subset, htop.action, htop.exact, atop.cell-relative-decomposition, atop.excision]
+  - id: htop.relative-hurewicz
+    name: 単連結な部分空間に対する相対Hurewicz定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.connected-cw-model, htop.relative-cell-layer, htop.hurewicz-map-properties, htop.naturality, atop.relative-long-exact-naturality, atop.exact-sequence-central-comparison]
+  - id: htop.hurewicz-theorem
+    name: Hurewicz定理
+    kind: theorem
+    introduction: formal
+    requires: [htop.relative-hurewicz, htop.connectivity, atop.reduced-singular-homology, htop.hurewicz-map]
+  - id: htop.homological-whitehead
+    name: 単連結CW複体のホモロジー同値判定
+    kind: corollary
+    introduction: formal
+    requires: [htop.relative-hurewicz, htop.mapping-cylinder-cw, htop.mapping-cylinder-retraction, htop.whitehead-theorem, atop.relative-long-exact-sequence]
+  - id: htop.homology-sphere
+    name: 整数ホモロジー球面
+    kind: definition
+    introduction: formal
+    requires: [htop.cw-complex, atop.singular-homology]
+  - id: htop.homology-sphere-criterion
+    name: 単連結ホモロジー球面の判定
+    kind: theorem
+    introduction: formal
+    requires: [htop.homology-sphere, htop.hurewicz-theorem, htop.homological-whitehead]
