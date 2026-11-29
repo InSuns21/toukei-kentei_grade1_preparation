@@ -17,7 +17,7 @@ $M^D$ は[有限Galois加群のCartier双対](../GCO5/index.md#def-gco5-cartier-
 <!-- formal-statement-start -->
 > **定義（有限係数のSelmer構造）**
 >
-> 上記の $F,M,S$ に対し、各 $v\in S$ の部分群 $L_v\subseteq\mathcal H_v^1(M)$ の組 $\mathcal L=(L_v)_{v\in S}$ をSelmer構造とする。S外では非分岐条件を課す。
+> 数体 $F$ と有限連続 $G_F$ 加群 $M$、[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ に対し、各 $v\in S$ の部分群 $L_v\subseteq\mathcal H_v^1(M)$ の組 $\mathcal L=(L_v)_{v\in S}$ をSelmer構造とする。S外では非分岐条件を課す。
 >
 > $\mathcal L\leq\mathcal R$ とは全 $v\in S$ で $L_v\subseteq R_v$ となることをいう。双対構造 $\mathcal L^\perp$ は $M^D$ 上の局所直交補 $L_v^\perp$ の組である。
 <!-- formal-statement-end -->
@@ -147,7 +147,7 @@ $|R/L|=|R|/|L|=\prod_v |R_v|/|L_v|$ へ代入すると主張を得る。
 <!-- formal-statement-start -->
 > **定義（有限係数の低次Euler特性）**
 >
-> 上記の有限係数 $M$ と集合 $S$ に対し
+> 数体 $F$、有限連続 $G_F$ 加群 $M$、[S外非分岐Galois群](../GCO6/index.md#def-gco6-s) の仮定を満たす有限集合 $S$ に対し
 $$
 \chi_S(M)=\frac{|H_S^0(M)||H_S^2(M)|}{|H_S^1(M)|}
 $$
@@ -155,7 +155,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-gco7-euler -->
-**定義の確認**： $F=\mathbb Q_2$、自明作用の $M=\mathbb Z/2\mathbb Z$ では固定元が2個ある。[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) の次数2を用いると双対係数も自明作用の位数2なので二次群の位数は2。
+**定義の確認**： 局所体 $F_v=\mathbb Q_2$、自明作用の $M=\mathbb Z/2\mathbb Z$ では固定元が2個ある。[局所Tate双対性](../GCO5/index.md#thm-gco5-local-duality) の次数2を用いると双対係数も自明作用の位数2なので二次群の位数は2。
 
 一次群は[乗法群のKummer同型](../GCO4/index.md#thm-gco4-kummer) により平方類である。付値の偶奇に2通り、奇数単元の法8の剰余に4通りある。奇数の平方は法8で1となり、逆に法8で1の2進単元は平方である。後者は、奇数 $x$ が $x^2\equiv u\bmod 2^k$ ($k\ge3$) を満たすとき、$x$ または $x+2^{k-1}$ の平方が法 $2^{k+1}$ で $u$ と一致することから従う。平方の差は法 $2^{k+1}$ で $2^kx$、従って $2^k$ であり、一方を選べる。この反復で選ぶ奇数列は2進Cauchy列になり平方根へ収束する。
 
@@ -258,7 +258,7 @@ $$
  \frac{|P_S^2(M)|}{|P_S^1(M)|}|L|.
 $$
 
-有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#prop-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。複素素点では両者とも零群で位数1である。
+有限素点の二次と一次の位数比は $\chi_v(M)/|H^0(F_v,M)|$ である。実素点では $G_v$ が位数2の巡回群なので[有限加群のHerbrand商は1](../GCO3/index.md#thm-gco3-finite-module) と[巡回群のTateコホモロジーの周期性](../GCO3/index.md#thm-gco3-periodicity) により $\mathcal H_v^2$ と $\mathcal H_v^1$ は同じ位数を持つ。複素素点では両者とも零群で位数1である。
 
 第4節で得た $\chi_S(M)$ の積表示を分母へ入れると、各有限素点の $\chi_v(M)$ が打ち消される。各無限素点では $1/|H^0(F_v,M)|$ が残る。最後に $|L|=\prod_v |L_v|$ を代入すると主張の式となる。
 <!-- proof-end -->
@@ -311,10 +311,10 @@ $A=B=\mathbb F_7^2$ とし、内積を7で割ったペアリングを使う。$L
 
 - Level: A
 
-位数9の係数、有限素点で $|H^0|=3, |H^2|=9$ とする。剰余体の位数3、整数付値 $\operatorname{ord}_v(3)=1$ の場合の一次群の位数を第4節の局所公式から求めよ。
+位数9の係数、有限素点で $|H^0|=1, |H^2|=9$ とする。剰余体の位数3、整数付値 $\operatorname{ord}_v(3)=1$ の場合の一次群の位数を第4節の局所公式から求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、局所公式は $\chi_v=3^{-2}=1/9$ を与える。[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $3\cdot9/|H^1|=1/9$、従って $|H^1|=27\cdot9=243$ である。
+**詳細解答。** $n=9$ なので $\operatorname{ord}_v(n)=2$、局所公式は $\chi_v=3^{-2}=1/9$ を与える。[有限係数の低次Euler特性](#def-gco7-euler) の定義に代入すると $1\cdot9/|H^1|=1/9$、従って $|H^1|=9\cdot9=81$ である。
 <!-- solution-end -->
 
 ### GCO7-A04 実素点の不変元
