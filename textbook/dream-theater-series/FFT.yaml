@@ -58,7 +58,7 @@ chapters:
     title: "feedbackの一意解と時間展開（Lemma 3.3）、rank予算・行support・小さいNの処理、Theorem 1.2の矛盾からTheorem 1.1下界。"
   - id: FFT14
     path: textbook/volumes/dream_thater/計算系/FFT/FFT14
-    status: planned
+    status: completed
     title: "固定素数radix、共通固有基底・可換query、全shiftを均等割当する理由と整数countの集中幅・例外率。"
   - id: FFT15
     path: textbook/volumes/dream_thater/計算系/FFT/FFT15
