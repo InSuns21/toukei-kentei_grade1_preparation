@@ -58,8 +58,15 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [mors.morse-boundary, mors.low-dimensional-trajectory-compactification]
+  - id: mors.morse-complex
+    name: Morse 複体
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Morse 複体と Morse ホモロジー群）"]
+    requires: [mors.morse-boundary-square-zero]
   - id: mors.morse-homology
     name: Morse ホモロジー群
     kind: definition
     introduction: formal
-    requires: [mors.morse-boundary-square-zero, algebra.quotient-module]
+    introduction_aliases: ["定義（Morse 複体と Morse ホモロジー群）"]
+    requires: [mors.morse-complex, algebra.quotient-module]

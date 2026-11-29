@@ -16,7 +16,7 @@ definitions:
   - { id: MORS12-DEF-03, name: 非パラメータ化下降軌道空間 }
   - { id: MORS12-DEF-04, name: 下降軌道の符号 }
   - { id: MORS12-DEF-05, name: Morse 鎖群と Morse 境界作用素 }
-  - { id: MORS12-DEF-06, name: Morse ホモロジー群 }
+  - { id: MORS12-DEF-06, name: Morse 複体と Morse ホモロジー群 }
 theorems:
   - { id: MORS12-THM-01, name: 下降軌道空間の次元 }
   - { id: MORS12-THM-02, name: 低次元下降軌道空間のコンパクト化 }
