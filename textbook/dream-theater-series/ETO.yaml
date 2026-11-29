@@ -1,0 +1,55 @@
+version: 1
+id: ETO
+title: "エタールコホモロジー・有限体ゼータ"
+plan: textbook/plans_progress/DREAM_THEATER_ETALE_COHOMOLOGY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: ETO1
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO1
+    status: completed
+    title: "エタール射と標準例・Zariskiとの差"
+  - id: ETO2
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO2
+    status: planned
+    title: "有限エタール被覆・幾何的基本群とGalois作用"
+  - id: ETO3
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO3
+    status: planned
+    title: "小エタールsite・層・構成可能層"
+  - id: ETO4
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO4
+    status: planned
+    title: "導来大域切断・有限係数の計算・長完全列"
+  - id: ETO5
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO5
+    status: planned
+    title: "Kummer列・Pic・Brauer・Tate twist"
+  - id: ETO6
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO6
+    status: planned
+    title: "固有基底変換・滑らかな基底変換の主張と適用条件"
+  - id: ETO7
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO7
+    status: planned
+    title: "有限体のFrobenius・幾何的／算術的規約"
+  - id: ETO8
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO8
+    status: planned
+    title: "l進系・逆極限・曲線のコホモロジー"
+  - id: ETO9
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO9
+    status: planned
+    title: "Poincaré双対性・Künneth・cycle class比較"
+  - id: ETO10
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO10
+    status: planned
+    title: "Lefschetz跡公式と点数の導出"
+  - id: ETO11
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO11
+    status: planned
+    title: "曲線のWeil予想：Jacobian・Frobenius・正値性による証明"
+  - id: ETO12
+    path: textbook/volumes/dream_thater/代数系/ETO/ETO12
+    status: planned
+    title: "高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界"

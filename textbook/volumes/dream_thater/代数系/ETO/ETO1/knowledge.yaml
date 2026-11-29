@@ -1,0 +1,36 @@
+chapter: ETO1
+scope: dream-theater
+coverage: complete
+prerequisites: [AG3-12]
+forward_references: []
+concepts:
+  - id: etale.unramified-algebra
+    name: "非分岐代数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（非分岐代数）"]
+    requires: [algebraic-geometry.smooth-algebra]
+  - id: etale.etale-morphism
+    name: "エタール射"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（エタール射）"]
+    requires: [algebraic-geometry.flat-module, etale.unramified-algebra, algebraic-geometry.scheme]
+  - id: etale.standard-etale-algebra
+    name: "標準エタール代数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（標準エタール代数）"]
+    requires: [etale.etale-morphism]
+  - id: etale.standard-etale-criterion
+    name: "標準エタール表示の判定"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（標準エタール表示の判定）"]
+    requires: [etale.standard-etale-algebra]
+  - id: etale.etale-base-change
+    name: "エタール代数の基底変換"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（エタール代数の基底変換）"]
+    requires: [etale.etale-morphism, algebraic-geometry.flat-base-change]
