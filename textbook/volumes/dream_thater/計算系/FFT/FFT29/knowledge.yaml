@@ -4,11 +4,21 @@ coverage: complete
 prerequisites: [FFT28, FLD3]
 forward_references: []
 concepts:
+  - id: finite-fourier.bombieri-vinogradov-input
+    name: Bombieri–Vinogradovの定理の使用形
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: finite-fourier.mertens-prime-reciprocal-sum
+    name: Mertensの素数逆数和の定理
+    kind: theorem
+    introduction: formal
+    requires: []
   - id: finite-fourier.shifted-prime-selection
     name: 小さい素因数を持つシフト素数の選定
     kind: lemma
     introduction: formal
-    requires: []
+    requires: [finite-fourier.bombieri-vinogradov-input, finite-fourier.mertens-prime-reciprocal-sum]
   - id: finite-fourier.root-extension-bound
     name: 標数別の根を含む体拡大の次数評価
     kind: proposition
