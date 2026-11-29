@@ -1,0 +1,22 @@
+id: FFT17
+title: "線形チェックによる例外行の復元・Vandermonde部分行列"
+volume: foundations
+status: supplementary
+prerequisites: [FFT16]
+official_scope: []
+learning_objectives:
+  - 既知の例外位置と未知の誤差値を区別できる
+  - 節点の差が単元である場合のVandermonde部分行列の可逆性を証明できる
+  - 少数のチェック行の座標変換から周波数ごとの誤差を復元できる
+  - 周波数依存の復元と固定行列による候補位置の指定を区別できる
+definitions:
+  - { id: FFT17-DEF-01, name: 例外行の線形チェック }
+theorems:
+  - { id: FFT17-PROP-01, name: Vandermondeチェックの単元差条件 }
+  - { id: FFT17-PROP-02, name: 少数チェックからのスペクトル誤差復元 }
+canonical_examples: [四行の二消失, 零因子を持つ環, 周波数ごとの候補位置]
+problem_patterns: [FFT17-A01, FFT17-A02, FFT17-A03, FFT17-A04, FFT17-B01, FFT17-B02, FFT17-B03, FFT17-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 2, review: 1 }
