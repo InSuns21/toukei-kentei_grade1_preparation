@@ -1,0 +1,46 @@
+chapter: ETO3
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO2, CATB5-04]
+forward_references: []
+concepts:
+  - id: etale.small-etale-site
+    name: "小エタールsite"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-morphism, category.site, algebraic-geometry.fiber-product]
+  - id: etale.cover-sheaf-condition
+    name: "エタール被覆による層条件"
+    kind: theorem
+    introduction: formal
+    requires: [etale.small-etale-site, category.site-sheaf, category.generated-sieve-matching-test]
+  - id: etale.geometric-stalk
+    name: "エタール層の幾何点での茎"
+    kind: definition
+    introduction: formal
+    requires: [etale.small-etale-site, etale.geometric-point, category.site-sheaf]
+  - id: etale.representable-stalk
+    name: "エタール対象が表す層の茎"
+    kind: proposition
+    introduction: formal
+    requires: [etale.geometric-stalk, algebraic-geometry.fiber-product]
+  - id: etale.geometric-stalk-detection
+    name: "幾何点の茎による層の同型判定"
+    kind: theorem
+    introduction: formal
+    requires: [etale.geometric-stalk]
+  - id: etale.constant-sheaf
+    name: "エタール定数層"
+    kind: definition
+    introduction: formal
+    requires: [etale.small-etale-site, category.double-plus-sheaf]
+  - id: etale.finite-locally-constant-sheaf
+    name: "有限局所定数エタール層"
+    kind: definition
+    introduction: formal
+    requires: [etale.constant-sheaf, etale.cover-sheaf-condition]
+  - id: etale.constructible-sheaf
+    name: "構成可能エタール層"
+    kind: definition
+    introduction: formal
+    requires: [etale.finite-locally-constant-sheaf, algebraic-geometry.base-change]
