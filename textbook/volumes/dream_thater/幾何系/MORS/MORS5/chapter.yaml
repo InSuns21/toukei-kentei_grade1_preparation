@@ -1,0 +1,28 @@
+id: MORS5
+title: "isotopy extension・境界と角の平滑化"
+volume: foundations
+status: supplementary
+prerequisites: [MORS4, MORS3, GEO1, GEO3, GEO4, GEO5, GEO8]
+official_scope: []
+learning_objectives:
+  - イソトピーとアンビエント・イソトピーの相違を具体例で説明できる
+  - 時間依存ベクトル場の一様にコンパクトな台から流れの全時刻存在と逆写像を導ける
+  - 変形の軌跡上の速度を局所延長してイソトピー拡張定理を証明できる
+  - 角付き多様体の局所模型と角の深さの座標不変性を説明できる
+  - 二重角の局所平滑化を構成し正方形の四隅に適用できる
+definitions:
+  - { id: MORS5-DEF-01, name: イソトピー }
+  - { id: MORS5-DEF-02, name: アンビエント・イソトピー }
+  - { id: MORS5-DEF-03, name: 時間依存ベクトル場 }
+  - { id: MORS5-DEF-04, name: 角付き多様体 }
+theorems:
+  - { id: MORS5-THM-01, name: 一様にコンパクトな台を持つ時間依存ベクトル場の流れ }
+  - { id: MORS5-THM-02, name: "イソトピー拡張定理：コンパクトな始域" }
+  - { id: MORS5-THM-03, name: 角の深さの座標不変性 }
+  - { id: MORS5-THM-04, name: 二重角の局所平滑化 }
+canonical_examples: [円板内の弧の変形, 平面のせん断写像, 非コンパクトな始域での拡張の失敗, 正方形の角, 第一象限の局所平滑化]
+problem_patterns: [MORS5-A01, MORS5-A02, MORS5-A03, MORS5-A04, MORS5-B01, MORS5-B02, MORS5-B03, MORS5-B04, MORS5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

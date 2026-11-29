@@ -1,0 +1,49 @@
+chapter: MORS5
+scope: dream-theater
+coverage: complete
+prerequisites: [MORS4, MORS3, GEO1, GEO3, GEO4, GEO5, GEO8]
+forward_references: []
+concepts:
+  - id: mors.isotopy
+    name: イソトピー
+    aliases: [isotopy]
+    kind: definition
+    introduction: formal
+    requires: [geometry.embedding, geometry.manifold-with-boundary]
+  - id: mors.ambient-isotopy
+    name: アンビエント・イソトピー
+    aliases: [ambient isotopy]
+    kind: definition
+    introduction: formal
+    requires: [mors.isotopy, geometry.diffeomorphism]
+  - id: mors.time-dependent-vector-field
+    name: 時間依存ベクトル場
+    kind: definition
+    introduction: formal
+    requires: [geometry.smooth-vector-field, geometry.manifold-with-boundary]
+  - id: mors.compactly-supported-time-dependent-flow
+    name: 一様にコンパクトな台を持つ時間依存ベクトル場の流れ
+    kind: lemma
+    introduction: formal
+    requires: [mors.time-dependent-vector-field, geometry.local-integral-curve-existence-uniqueness, geometry.flow-smooth-dependence]
+  - id: mors.isotopy-extension-theorem
+    name: イソトピー拡張定理
+    introduction_aliases: ["イソトピー拡張定理：コンパクトな始域"]
+    kind: theorem
+    introduction: formal
+    requires: [mors.isotopy, mors.ambient-isotopy, mors.compactly-supported-time-dependent-flow, geometry.partition-of-unity-existence, geometry.smooth-localization, geometry.product-manifold]
+  - id: mors.manifold-with-corners
+    name: 角付き多様体
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, geometry.smooth-atlas]
+  - id: mors.corner-depth-invariance
+    name: 角の深さの座標不変性
+    kind: proposition
+    introduction: formal
+    requires: [mors.manifold-with-corners]
+  - id: mors.double-corner-rounding
+    name: 二重角の局所平滑化
+    kind: proposition
+    introduction: formal
+    requires: [mors.manifold-with-corners, geometry.bump-function, geometry.manifold-with-boundary]
