@@ -1,0 +1,36 @@
+chapter: FFT21
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT20]
+forward_references: []
+concepts:
+  - id: finite-fourier.routing-rectangle
+    name: 経路割当の矩形
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.address-query]
+  - id: finite-fourier.label-pairing
+    name: ラベル方向の双線形形式
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: finite-fourier.free-charged-rectangle
+    name: 無料矩形と有料矩形
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.routing-rectangle, finite-fourier.label-pairing]
+  - id: finite-fourier.rectangle-decomposition
+    name: 単位行列の直交矩形分解
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.free-charged-rectangle, finite-fourier.label-pairing]
+  - id: finite-fourier.endpoint-sharing
+    name: 無料矩形の端点部分変換
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.free-charged-rectangle, finite-fourier.active-query-kernel]
+  - id: finite-fourier.pencil-call-cost
+    name: ペンシル一段の軸変換呼出し数
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.rectangle-decomposition, finite-fourier.endpoint-sharing, finite-fourier.active-query-kernel]
