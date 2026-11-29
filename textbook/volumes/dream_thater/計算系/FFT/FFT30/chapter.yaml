@@ -1,0 +1,22 @@
+id: FFT30
+title: "切断係数の高速乗算と多項式の平行移動"
+volume: foundations
+status: supplementary
+prerequisites: [FFT29, ACOMP4, ACOMP5, FFT5]
+official_scope: []
+learning_objectives:
+  - 係数長と乗算費用の包絡を使って異なる長さの積を集計できる
+  - 二変数の格納と逆順係数の剰余から切断係数の乗算費用を導ける
+  - 階乗と添字反転から平行移動の費用を導き標数の条件を説明できる
+definitions:
+  - { id: FFT30-DEF-01, name: 多項式乗算費用の包絡 }
+theorems:
+  - { id: FFT30-LEM-01, name: 逆順係数によるモニック剰余 }
+  - { id: FFT30-LEM-02, name: 切断係数の基礎体上の乗算 }
+  - { id: FFT30-LEM-03, name: 階乗による多項式の平行移動 }
+canonical_examples: [二変数係数の格納, 逆順係数の剰余, 平行移動の畳み込み]
+problem_patterns: [FFT30-A01, FFT30-A02, FFT30-A03, FFT30-A04, FFT30-B01, FFT30-B02, FFT30-B03, FFT30-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 2, review: 1 }
