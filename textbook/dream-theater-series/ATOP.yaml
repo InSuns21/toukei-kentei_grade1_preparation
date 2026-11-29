@@ -1,7 +1,7 @@
 version: 1
 id: ATOP
 title: "位相幾何学 I–III"
-plan: textbook/plans_progress/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: ATOP1, path: textbook/volumes/dream_thater/幾何系/ATOP/ATOP1, status: completed, title: "図形を位相的に見る：同相・商・局所模型" }
