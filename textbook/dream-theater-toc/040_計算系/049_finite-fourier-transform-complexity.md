@@ -30,3 +30,4 @@
 27. [FFT27 軸ファイバー間の補助座標の借用と操作列の同期](textbook/volumes/dream_thater/計算系/FFT/FFT27/index.md)
 28. [FFT28 有限拡大・切断多項式・巡回多項式剰余環への三軸格納](textbook/volumes/dream_thater/計算系/FFT/FFT28/index.md)
 29. [FFT29 素数軸の選定・体拡大と再帰サイズの制御](textbook/volumes/dream_thater/計算系/FFT/FFT29/index.md)
+30. [FFT30 切断係数の高速乗算と多項式の平行移動](textbook/volumes/dream_thater/計算系/FFT/FFT30/index.md)

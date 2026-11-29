@@ -122,7 +122,7 @@ chapters:
     title: "素数軸の選定・拡大次数・根の確保、標数による場合分けと $\\log(6er)$ の劣線形評価。必要な数論補題の入力を明示。"
   - id: FFT30
     path: textbook/volumes/dream_thater/計算系/FFT/FFT30
-    status: planned
+    status: completed
     title: "基礎体上のjet乗算・平行移動、係数表現・二変数から一変数へ、標数0でのshiftと階乗、Lemma 7.2。"
   - id: FFT31
     path: textbook/volumes/dream_thater/計算系/FFT/FFT31
