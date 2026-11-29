@@ -13,6 +13,7 @@ learning_objectives:
 definitions:
   - { id: M3T5-DEF-01, name: "素分解" }
 theorems:
+  - { id: M3T5-PROP-01, name: "連結和の準同型数の積公式" }
   - { id: M3T5-THM-01, name: "Kneserの有限性" }
   - { id: M3T5-THM-02, name: "素分解の存在" }
   - { id: M3T5-THM-03, name: "Milnorの素分解の一意性" }
