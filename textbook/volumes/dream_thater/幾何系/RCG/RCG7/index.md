@@ -14,7 +14,7 @@ $$
 (\Phi^*g)_x(v,w)=g_{\Phi(x)}(d\Phi_x v,d\Phi_x w).
 $$
 
-固定された座標 $x^a$ と像側の座標 $y^i$ を用います。$\partial_a=\partial/\partial x^a$ とし、$\Phi^i=y^i\circ\Phi$ を像側の第 $i$ 座標成分とします。$\partial_a\Phi^i$ は $x^a$ だけを変化させた偏微分です。以下、上下に反復する添字は $1$ から $n$ まで和を取ります。
+固定された座標 $x^a$ と像側の座標 $y^i$ を用います。$\partial_a=\partial/\partial x^a$ とし、$\Phi^i=y^i\circ\Phi$ を像側の第 $i$ 座標成分とします。$\partial_a\Phi^i$ は $x^a$ だけを変化させた偏微分です。以下、座標成分の積では上下に反復する添字について $1$ から $n$ まで和を取ります。
 
 [微分の座標表示](../../GEO/GEO2/index.md#thm-geo2-differential-coordinate) により $d\Phi_x(\partial_a)=\sum_i(\partial_a\Phi^i)\partial/\partial y^i$ です。この二つの基底ベクトルの像を引き戻しの定義に代入すると、成分は
 
@@ -94,7 +94,9 @@ $$
 (1-\epsilon_j)^{n/2}
 \le \sqrt{\lambda_1\cdots\lambda_n}
 \le (1+\epsilon_j)^{n/2}.
-$$積分して体積の収束を得ます。
+$$
+
+積分して体積の収束を得ます。
 
 逆行列は余因子と行列式の商であり、分母はコンパクト集合上で0から離れています。従って逆行列も全階で収束します。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)から接続係数が収束し、[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate)からその一階微分と二次積で作る曲率成分も収束します。[テンソルの共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate)では偏微分と各添字への接続係数の作用を足すので、任意回繰り返しても収束します。引き戻した接続は捩率0かつ引き戻し計量と両立するため、[Levi-Civita 接続の一意性](../../GEO/GEO13/index.md#thm-geo13-levi-civita-existence)により $h_j$ の接続です。従ってこの計算は元の幾何量の引き戻しを計算しています。
 <!-- proof-end -->
@@ -438,7 +440,7 @@ $$
   +\chi_V(x)\psi_a^{-1}(x)\right)
 $$
 
-とします。と定めます。$V$ の座標像は凸な Euclid 球であり、二つの座標値はともにその中にあるため、重みが非負で和が1の平均も座標内です。$\operatorname{supp}\chi_V$ の外では $P_j$ のみ、$\operatorname{supp}\chi_U$ の外では $\psi_{j,a}\circ\psi_a^{-1}$ のみを使います。これらの開領域と $L$ の近傍は $W$ を覆い、重なる部分では上の式が対応する元の写像と一致するので、逆写像の定義域外で式を評価することなく滑らかな写像が得られます。基点を含む既存領域内の小さい閉近傍を選び、そこで $\chi_U=1$ となるよう分割を選びます。
+と定めます。$V$ の座標像は凸な Euclid 球であり、二つの座標値はともにその中にあるため、重みが非負で和が1の平均も座標内です。$\operatorname{supp}\chi_V$ の外では $P_j$ のみ、$\operatorname{supp}\chi_U$ の外では $\psi_{j,a}\circ\psi_a^{-1}$ のみを使います。これらの開領域と $L$ の近傍は $W$ を覆い、重なる部分では上の式が対応する元の写像と一致するので、逆写像の定義域外で式を評価することなく滑らかな写像が得られます。基点を含む既存領域内の小さい閉近傍を選び、そこで $\chi_U=1$ となるよう分割を選びます。
 
 この式を新座標 $y=\psi_a^{-1}(x)$ で見ると、括弧内と $y$ の差は
 
