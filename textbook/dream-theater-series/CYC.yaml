@@ -27,7 +27,7 @@ chapters:
     title: "Cartier因子との交叉・AG3-13の局所長から一般構成"
   - id: CYC6
     path: textbook/volumes/dream_thater/代数系/CYC/CYC6
-    status: planned
+    status: completed
     title: "ベクトル束・射影束公式・ChowのChern類"
   - id: CYC7
     path: textbook/volumes/dream_thater/代数系/CYC/CYC7
