@@ -1,0 +1,50 @@
+chapter: CYC6
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC5
+  - GBG23
+forward_references: []
+concepts:
+  - id: intersection-theory.quotient-projective-bundle
+    name: 商直線の射影束
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（商直線の射影束）"]
+    requires: [intersection-theory.algebraic-vector-bundle]
+  - id: intersection-theory.projective-bundle-fiber-degree
+    name: 射影束のファイバー次数
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（射影束のファイバー次数）"]
+    requires: [intersection-theory.quotient-projective-bundle, intersection-theory.line-intersection-operations, intersection-theory.chow-localization]
+  - id: intersection-theory.chow-projective-bundle-formula
+    name: Chow群の射影束公式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Chow群の射影束公式）"]
+    requires: [intersection-theory.projective-bundle-fiber-degree, intersection-theory.chow-homotopy, intersection-theory.chow-localization]
+  - id: intersection-theory.chow-chern-action
+    name: ChowのChern類の作用
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ChowのChern類の作用）"]
+    requires: [intersection-theory.chow-projective-bundle-formula, intersection-theory.line-intersection-descent]
+  - id: intersection-theory.chern-flat-naturality
+    name: ChowのChern演算と平坦pullback
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（ChowのChern演算と平坦pullback）"]
+    requires: [intersection-theory.chow-chern-action, intersection-theory.flat-pullback]
+  - id: intersection-theory.chern-line-filtration
+    name: 線束の濾過によるChern多項式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線束の濾過によるChern多項式）"]
+    requires: [intersection-theory.chow-chern-action, intersection-theory.line-intersection-operations, intersection-theory.effective-cartier-local-length]
+  - id: intersection-theory.chow-whitney-formula
+    name: Whitney和公式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Whitney和公式）"]
+    requires: [intersection-theory.chern-line-filtration, intersection-theory.chern-flat-naturality, intersection-theory.projective-bundle-fiber-degree]
