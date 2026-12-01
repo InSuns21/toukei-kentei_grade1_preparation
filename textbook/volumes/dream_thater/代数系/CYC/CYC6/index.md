@@ -33,7 +33,7 @@ $$
 階数1の $E=L$ なら非零な商は全て同型なので、$\mathbb P(L)=X$ です。標準全射は同じ階数1の束の間の全射であり、局所的な係数は単元です。従って $\mathcal O_{\mathbb P(L)}(1)\simeq L$ になります。
 <!-- definition-example-end -->
 
-本講は商の規約に統一します。部分直線を集める規約では同じ空間を $\mathbb P(E^\vee)$ として記述します。部分直線そのものの束は商規約の $\mathcal O(1)$ に対応する線束の双対なので、第一Chern演算の符号が反転します。[加法性](../CYC5/index.md#prop-cyc5-operations)から $D_{L^\vee}=-D_L$ であるためです。
+本講は商の規約に統一します。部分直線を集める規約では同じ空間を $\mathbb P(E^\vee)$ として記述します。部分直線そのものの束は商規約の $\mathcal O(1)$ に対応する線束の双対なので、第一Chern演算の符号が反転します。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から $D_{L^\vee}=-D_L$ であるためです。
 
 射 $\pi$ は局所的に射影空間の射影なので固有かつ平坦で相対次元 $r-1$ です（固有性は [Stacks Project, Lemma 29.44.5](https://stacks.math.columbia.edu/tag/01W7) の局所射影射の固有性による。平坦性は標準アフィンチャートの多項式環の自由性による）。したがって[固有pushforward](../CYC3/index.md#def-cyc3-push)と[平坦pullback](../CYC3/index.md#def-cyc3-pull)を使えます。
 
@@ -70,7 +70,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-サイクルの生成元 $[V]$ に対して示せば十分です。$\pi^*[V]=[\mathbb P(E|_V)]$ です。これは局所積が整であり、生成点での長さが1だからです。[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)で $V$ 上の束に制限して計算し、最後に $X$ へ押し出せます。
+サイクルの生成元 $[V]$ に対して示せば十分です。$\pi^*[V]=[\mathbb P(E|_V)]$ です。これは局所積が整であり、生成点での長さが1だからです。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)で $V$ 上の束に制限して計算し、最後に $X$ へ押し出せます。
 
 $j<r-1$ では交叉後の次元は $d+r-1-j>d$ です。像は $V$ に含まれるので、全成分が次元落ちします。[固有pushforwardの定義](../CYC3/index.md#def-cyc3-push)から零です。
 
@@ -110,7 +110,7 @@ $$
 \gamma=\sum_{j=0}^{r-2}\xi_H^j\pi_H^*\delta_j,
 \qquad \xi_H=D_{\mathcal O_H(1)},
 $$
-と書けます。$H$ は座標一つの零点で、$\pi^*\delta_j$ の各整生成元に対する[局所長表示](../CYC5/index.md#prop-cyc5-local-length)は係数1です。従って $i_*\pi_H^*\delta_j=\xi\pi^*\delta_j$。さらに[線束演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
+と書けます。$H$ は座標一つの零点で、$\pi^*\delta_j$ の各整生成元に対する[局所長表示](../CYC5/index.md#prop-cyc5-local-length)は係数1です。従って $i_*\pi_H^*\delta_j=\xi\pi^*\delta_j$。さらに[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から
 $$
 i_*\gamma=\sum_{j=0}^{r-2}\xi^{j+1}\pi^*\delta_j.
 $$
@@ -120,7 +120,7 @@ $\alpha_{j+1}=\delta_j$ とすれば必要な表示が得られます。
 
 $U$ 上の全射性により $\beta$ の制限は $\sum_j\xi_U^j\pi_U^*a_j$ と書けます。[局所化完全列](../CYC4/index.md#thm-cyc4-localization)で各 $a_j$ を $X$ 上の $\alpha_j$ へ持ち上げます。$\beta-\sum_j\xi^j\pi^*\alpha_j$ は制限が零なので、同じ完全列を射影束上で使うと、$\mathbb P(E|_Z)$ 上の $\gamma$ の押し出しになります。
 
-$\dim Z<\dim X$ だから帰納法で $\gamma=\sum_j\xi_Z^j\pi_Z^*b_j$ と書けます。$i:Z\hookrightarrow X$、$I:\mathbb P(E|_Z)\hookrightarrow\mathbb P(E)$ とすると、前述の固有・平坦の両立性と[射影公式](../CYC5/index.md#prop-cyc5-operations)から
+$\dim Z<\dim X$ だから帰納法で $\gamma=\sum_j\xi_Z^j\pi_Z^*b_j$ と書けます。$i:Z\hookrightarrow X$、$I:\mathbb P(E|_Z)\hookrightarrow\mathbb P(E)$ とします。前述の固有・平坦の両立性を適用し、次の等式では[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から
 $$
 I_*(\xi_Z^j\pi_Z^*b_j)
 =\xi^j I_*\pi_Z^*b_j
@@ -161,7 +161,7 @@ $$
 $$
 D_L\alpha-c_1(L)\alpha=0
 $$
-となり、全ての入力に対し $c_1(L)=D_L$ が一意に決まります。例えば $X=\mathbb P^1$、$L=\mathcal O(2)$ なら [線束演算の加法性](../CYC5/index.md#prop-cyc5-operations)を適用して $c_1(L)[X]=2[p]$ です。$c_2(L)$ は階数より大きいので零です。
+となり、全ての入力に対し $c_1(L)=D_L$ が一意に決まります。例えば $X=\mathbb P^1$、$L=\mathcal O(2)$ なら [線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を適用して $c_1(L)[X]=2[p]$ です。$c_2(L)$ は階数より大きいので零です。
 <!-- definition-example-end -->
 
 射影束公式の単射性は、係数を取り違えていないか判定するためにも使えます。
@@ -219,13 +219,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\ell_j=D_{L_j}$ と置きます。[線束演算の可換性](../CYC5/index.md#prop-cyc5-operations)によりこれらは可換です。$r=1$ の場合は[Chern類の定義の確認](#def-cyc6-chow-chern)で示しました。
+$\ell_j=D_{L_j}$ と置きます。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)によりこれらは可換です。$r=1$ の場合は[Chern類の定義の確認](#def-cyc6-chow-chern)で示しました。
 
-$r\ge2$ とし $L=L_1$、$Q=E/L$、$i:\mathbb P(Q)\hookrightarrow\mathbb P(E)$、$\rho:\mathbb P(Q)\to X$ とします。$\xi_Q=D_{\mathcal O_{\mathbb P(Q)}(1)}$ です。前述の切断を $\pi^*[V]$ の台に制限すると、各自明化で座標一つの超平面を切り出し、局所長は1です。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)と[加法性](../CYC5/index.md#prop-cyc5-operations)により、任意の $\alpha$ について
+$r\ge2$ とし $L=L_1$、$Q=E/L$、$i:\mathbb P(Q)\hookrightarrow\mathbb P(E)$、$\rho:\mathbb P(Q)\to X$ とします。$\xi_Q=D_{\mathcal O_{\mathbb P(Q)}(1)}$ です。前述の切断を $\pi^*[V]$ の台に制限すると、各自明化で座標一つの超平面を切り出し、局所長は1です。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)と[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)により、任意の $\alpha$ について
 $$
 (\xi-D_{\pi^*L})\pi^*\alpha=i_*\rho^*\alpha.
 $$
-$\mathbb P(Q)$ 上への商線束の制限は $\mathcal O_{\mathbb P(Q)}(1)$ なので、[射影公式](../CYC5/index.md#prop-cyc5-operations)を各残りの線束に適用すると
+$\mathbb P(Q)$ 上への商線束の制限は $\mathcal O_{\mathbb P(Q)}(1)$ なので、[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を各残りの線束に適用すると
 $$
 \prod_{j=2}^r(\xi-D_{\pi^*L_j})i_*\rho^*\alpha
 =i_*\prod_{j=2}^r(\xi_Q-D_{\rho^*L_j})\rho^*\alpha.
@@ -243,7 +243,7 @@ $$
 e_i=\sum_{1\le j_1<\cdots<j_i\le r}
 \ell_{j_1}\cdots\ell_{j_i}.
 $$
-[Chern類の定義](#def-cyc6-chow-chern)の係数の一意性により $c_i(E)=e_i$ です。この係数を多項式にまとめると結論になります。
+[ChowのChern類の作用](#def-cyc6-chow-chern)の係数の一意性により $c_i(E)=e_i$ です。この係数を多項式にまとめると結論になります。
 <!-- proof-end -->
 
 例えば $E=L\oplus M$ の場合、$c_1(E)=D_L+D_M$、$c_2(E)=D_LD_M$ です。直和でなくても上の濾過があれば同じ式が成り立つのが重要です。
@@ -288,13 +288,13 @@ $$
 
 ## 5. 計算：符号と押し出し
 
-$X=\mathbb P^2_k$、$h=D_{\mathcal O_X(1)}$、$E=\mathcal O_X(a)\oplus\mathcal O_X(b)$ とします。整数 $a,b$ は負でも構いません。[加法性と双対の公式](../CYC5/index.md#prop-cyc5-operations)から $D_{\mathcal O(a)}=ah$、$D_{\mathcal O(b)}=bh$ です。[Whitney和公式](#thm-cyc6-whitney)に代入して
+$X=\mathbb P^2_k$、$h=D_{\mathcal O_X(1)}$、$E=\mathcal O_X(a)\oplus\mathcal O_X(b)$ とします。整数 $a,b$ は負でも構いません。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から $D_{\mathcal O(a)}=ah$、$D_{\mathcal O(b)}=bh$ です。[Whitney和公式](#thm-cyc6-whitney)に代入して
 $$
 c_t(E)=1+(a+b)ht+ab h^2t^2.
 $$
 $h[X]$ は直線の類、$h^2[X]$ は一点の類で、$h^3[X]=0$ です。例えば $a=2,b=-1$ なら $c_1(E)[X]=[H]$、$c_2(E)[X]=-2[p]$ です。負の係数もChow群では許されます。
 
-一般の階数2の束について、[Chern類の定義](#def-cyc6-chow-chern)は
+一般の階数2の束について、[ChowのChern類の作用](#def-cyc6-chow-chern)は
 $$
 \xi^2\pi^*\alpha
 =\xi\pi^*(c_1(E)\alpha)-\pi^*(c_2(E)\alpha)
@@ -332,7 +332,7 @@ $$
 
 各ファイバーが一次元なので、一次元への全射は同型です。[商直線の射影束](#def-cyc6-quotient-projective-bundle)では行き先の同型で割るため選択は一つです。従って $\pi=\mathrm{id}_X$ です。標準全射 $L\to\mathcal O(1)$ は局所的に単元倍であり同型です。
 
-[Chern類の定義](#def-cyc6-chow-chern)で $r=1$ とすると $\xi\alpha-c_1(L)\alpha=0$。$\xi=D_L$ なので $c_1(L)=D_L$ であり、負号は付きません。
+[ChowのChern類の作用](#def-cyc6-chow-chern)で $r=1$ とすると $\xi\alpha-c_1(L)\alpha=0$。$\xi=D_L$ なので $c_1(L)=D_L$ であり、負号は付きません。
 <!-- solution-end -->
 
 ### A2. 射影平面ファイバー
@@ -375,7 +375,7 @@ $X=\mathbb P^2$、$E=\mathcal O(3)\oplus\mathcal O(-2)$ とする。$c_1(E)[X]$ 
 <!-- solution-start -->
 ### 詳細解答
 
-[線束演算の加法性](../CYC5/index.md#prop-cyc5-operations)で二つの第一Chern演算は $3h,-2h$ です。[Whitney和公式](#thm-cyc6-whitney)で
+[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)で二つの第一Chern演算は $3h,-2h$ です。[Whitney和公式](#thm-cyc6-whitney)で
 $$
 (1+3ht)(1-2ht)=1+ht-6h^2t^2.
 $$
@@ -409,7 +409,7 @@ $X=\mathbb P^3$、$E=\mathcal O(1)\oplus\mathcal O(2)\oplus\mathcal O(-1)$ と�
 <!-- solution-start -->
 ### 詳細解答
 
-[Whitney和公式](#thm-cyc6-whitney)を二回適用し、[線束演算の加法性](../CYC5/index.md#prop-cyc5-operations)で
+[Whitney和公式](#thm-cyc6-whitney)を二回適用し、[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)で
 $$
 \begin{aligned}
 c_t(E)&=(1+ht)(1+2ht)(1-ht)\\
@@ -417,7 +417,7 @@ c_t(E)&=(1+ht)(1+2ht)(1-ht)\\
 &=1+2ht-h^2t^2-2h^3t^3.
 \end{aligned}
 $$
-[Chern類の定義](#def-cyc6-chow-chern)は $\xi^3\pi^*\alpha-\xi^2\pi^*(c_1\alpha)+\xi\pi^*(c_2\alpha)-\pi^*(c_3\alpha)=0$ です。従って $\alpha=[X]$ で
+[ChowのChern類の作用](#def-cyc6-chow-chern)は $\xi^3\pi^*\alpha-\xi^2\pi^*(c_1\alpha)+\xi\pi^*(c_2\alpha)-\pi^*(c_3\alpha)=0$ です。従って $\alpha=[X]$ で
 $$
 \xi^3\pi^*[X]=2\xi^2\pi^*(h[X])+\xi\pi^*(h^2[X])-2\pi^*(h^3[X]).
 $$
@@ -449,11 +449,11 @@ $X=\mathbb P^3$、$E=\mathcal O(2)\oplus\mathcal O(-1)$ とする。$\pi:\mathbb
 <!-- solution-start -->
 ### 詳細解答
 
-[Whitney和公式](#thm-cyc6-whitney)と[線束演算の加法性](../CYC5/index.md#prop-cyc5-operations)から
+[Whitney和公式](#thm-cyc6-whitney)と[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から
 $$
 c_t(E)=(1+2ht)(1-ht)=1+ht-2h^2t^2.
 $$
-したがって $c_1(E)=h$、$c_2(E)=-2h^2$ です。任意の $\alpha$ に対し[Chern類の定義](#def-cyc6-chow-chern)から
+したがって $c_1(E)=h$、$c_2(E)=-2h^2$ です。任意の $\alpha$ を取ります。[ChowのChern類の作用](#def-cyc6-chow-chern)の定義から
 $$
 \xi^2\pi^*\alpha=\xi\pi^*(h\alpha)+2\pi^*(h^2\alpha).
 $$
@@ -476,4 +476,4 @@ $$
 
 ## 7. 次講への接続
 
-射影束の引き戻しが単射であることと、Chern演算の関係式を得ました。次講では部分スキームの近くの方向を記録する法束・正規錐を構成します。後の交叉演算では、幾何学的な交わりが期待次元を超える場合にも、束の情報が補正項を与えます。
+射影束の引き戻しが単射であることと、Chern演算の関係式を得ました。次講では部分スキームの近くの方向を記録するために、定義イデアルの冪の列から新たな空間を構成します。後の交叉演算では、幾何学的な交わりが期待次元を超える場合にも、束の情報が補正項を与えます。
