@@ -4,7 +4,15 @@
 
 直接前提：[CYC4](../CYC4/index.md)、[AG3-13](../../AG/AG3-13/index.md)。CYC1–3の結果も使います。
 
-以下、$X$ は体 $k$ 上有限型の分離スキーム、整閉部分スキームには被約構造を入れます。[サイクル群](../CYC1/index.md#def-cyc1-cycle) $Z_d(X)$ の生成元を $[V]$、[Chow群](../CYC1/index.md#def-cyc1-rational-equivalence) $CH_d(X)$ におけるサイクル $\alpha$ の類を $\overline{\alpha}$ と書きます。包含 $i$ による $i_*$ は [固有pushforward](../CYC3/index.md#def-cyc3-push) です。具体例では特記しない限り $k=\mathbb C$ とします。負の添字の群は零とします。
+以下、$X$ は体 $k$ 上有限型の分離スキーム、整閉部分スキームには被約構造を入れます。
+
+[サイクル群](../CYC1/index.md#def-cyc1-cycle) $Z_d(X)$ の生成元を $[V]$、[Chow群](../CYC1/index.md#def-cyc1-rational-equivalence) $CH_d(X)$ におけるサイクル $\alpha$ の類を $\overline{\alpha}$ と書きます。
+
+包含 $i$ による $i_*$ は [固有pushforward](../CYC3/index.md#def-cyc3-push) です。
+
+具体例では特記しない限り $k=\mathbb C$ とします。
+
+負の添字の群は零とします。
 
 ## 1. 線束による次元を下げる演算
 
@@ -16,11 +24,11 @@ $D$ が有効なら $h$ 自身が非零因子で、切断 $1=h(1/h)$ の零点�
 
 線束 $L$ は各点の近くで階数1の自由加群となる [可逆層](../../AG/AG2-06/index.md#def-ag2-06-invertible-sheaf) です。$L|_V$ は包含による引き戻しで、局所基底は制限後も基底になります。
 
-$d\ge1$ 次元の整閉部分スキーム $V$ に制限した線束の生成点で非零ベクトルを選ぶと、$k(V)$ 上の一次元ベクトル空間の非零元、すなわち非零有理切断 $s$ が得られます。
+$d\ge1$ 次元の整閉部分スキーム $V$ の [関数体](../CYC1/index.md#def-cyc1-rational-function) を $k(V)$ とします。制限線束の生成点で非零ベクトルを選ぶと、$k(V)$ 上の一次元ベクトル空間の非零元、すなわち非零有理切断 $s$ が得られます。
 
 $V$ の余次元1部分 $P$ の生成点 $\eta_P$ で基底 $e_P$ を選び、$s=a_Pe_P$ と書きます。
 
-$k(V)$ は $V$ の [関数体](../CYC1/index.md#def-cyc1-rational-function)、$*$ は非零元の乗法群を表すので $a_P\in k(V)^*$ です。
+$*$ は非零元の乗法群を表すので $a_P\in k(V)^*$ です。
 
 [長さによる位数](../CYC1/index.md#def-cyc1-length-order) を $B_P=\mathcal O_{V,\eta_P}$ に適用します。これは一次元Noether局所整域です。$\ell_{B_P}$ は $B_P$ 加群の長さとし、非零元 $b,c\in B_P$ で $a_P=b/c$ と書くと
 
@@ -51,7 +59,7 @@ $$
 > と置く。$d=0$ では零とし、$Z_d(X)$ に整数線形に拡張する。Cartier因子 $D$ との交叉は $D_{\mathcal O_X(D)}$ で表す。
 <!-- formal-statement-end -->
 
-切断 $s'$ も非零なら $s'=fs$ となる $f\in k(V)^*$ が一意に存在します。各 $P$ で $s'=fa_Pe_P$ となるので、[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity) により差の係数は $\operatorname{ord}_{B_P}(f)$ です。[関数の因子](../CYC1/index.md#def-cyc1-cycle-divisor) の定義から
+切断 $s'$ も非零なら $s'=fs$ となる $f\in k(V)^*$ が一意に存在します。各 $P$ で $s'=fa_Pe_P$ となるので、[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity) により差の係数は $\operatorname{ord}_{B_P}(f)$ です。[整部分スキーム上の関数の因子](../CYC1/index.md#def-cyc1-cycle-divisor) はこの係数を持つサイクルなので
 
 $$
 \operatorname{div}_{L|_V}(s')-\operatorname{div}_{L|_V}(s)
@@ -63,7 +71,17 @@ $$
 <!-- definition-example-start: def-cyc5-line-intersection -->
 **定義の確認**。$X=V=\mathbb P^1_k$、$L=\mathcal O(1)$ とします。
 
-同次座標 $[S:T]$ の標準チャートを $U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ とし、座標をそれぞれ $t=T/S$、$w=S/T$ とします。原点 $0=[1:0]$、無限遠 $\infty=[0:1]$ です。[$\mathcal O(1)$ の局所基底](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) を $e_S,e_T$（略記 $S,T$）とすると、重なりで $e_T=t e_S$ です。[斉次式から作る大域切断](../../AG/AG2-06/index.md#prop-ag2-06-homogeneous-sections) $s_T$ は
+同次座標 $[S:T]$ の標準チャートを $U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ とし、座標をそれぞれ $t=T/S$、$w=S/T$ とします。
+
+原点 $0=[1:0]$、無限遠 $\infty=[0:1]$ です。
+
+[$\mathcal O(1)$ の局所基底](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) を $e_S,e_T$（略記 $S,T$）とすると、重なりで
+
+$$
+e_T=t e_S
+$$
+
+です。[斉次式から作る大域切断](../../AG/AG2-06/index.md#prop-ag2-06-homogeneous-sections) $s_T$ は
 
 $$
 s_T|_{U_S}=t e_S,\qquad s_T|_{U_T}=e_T.
@@ -77,7 +95,11 @@ $$
 
 切断 $S$ を選ぶと無限遠の係数 $S/T$ が一次零点を持つので $\overline{[\infty]}$ になります。
 
-切断の比は $s_T/s_S=t$ です。$0$ で $t$ の位数は1、$\infty$ では $t=1/w$ なので位数は $-1$ です。[有理同値](../CYC1/index.md#def-cyc1-rational-equivalence) により $\operatorname{div}_{\mathbb P^1}(t)=[0]-[\infty]$ の類は零で、切断の選択独立性を確認できます。
+切断の比は $s_T/s_S=t$ です。
+
+$0$ で $t$ の位数は1、$\infty$ では $t=1/w$ なので位数は $-1$ です。
+
+[有理同値](../CYC1/index.md#def-cyc1-rational-equivalence) により $\operatorname{div}_{\mathbb P^1}(t)=[0]-[\infty]$ の類は零で、切断の選択独立性を確認できます。
 <!-- definition-example-end -->
 
 ## 2. 方程式を制限する場合と、制限できない場合
@@ -103,7 +125,15 @@ $$
 
 標準切断 $1$ を $V$ に制限します。$V$ の生成点は $D$ の外にあるので、その制限は非零有理切断です。
 
-局所基底 $1/h$ を $V$ へ制限した基底を $e$ とします。方程式の $V$ 上の像を $h_V$ と書くと、制限切断は $h_Ve$ です。$e$ は線束の基底であって、零点で $h_V$ の逆元を環の中に取る操作ではありません。$V\not\subset |D|$ なので $h_V$ は生成点で非零であり、整域である $V$ の局所環でも非零因子です。以下の商では $h_V$ を略して $h$ と書きます。
+局所基底 $1/h$ を $V$ へ制限した基底を $e$ とします。
+
+方程式の $V$ 上の像を $h_V$ と書くと、制限切断は $h_Ve$ です。
+
+$e$ は線束の基底であって、零点で $h_V$ の逆元を環の中に取る操作ではありません。
+
+$V\not\subset |D|$ なので $h_V$ は生成点で非零であり、整域である $V$ の局所環でも非零因子です。
+
+以下の商では $h_V$ を略して $h$ と書きます。
 
 $B=\mathcal O_{V,\eta_P}$ では [長さによる位数](../CYC1/index.md#def-cyc1-length-order) により
 
@@ -115,7 +145,17 @@ $$
 $P$ が交叉の台の外なら $h$ は単元で長さ零です。台の各既約成分は非零主イデアルの極小素点なので、高さは1以下です。整域で $h\ne0$ なので零素イデアルではなく、高さはちょうど1です（[Krullの主イデアル定理](https://stacks.math.columbia.edu/tag/00KV)）。従って上式を全成分について足し、[線束との交叉演算](#def-cyc5-line-intersection) に代入すれば結論を得ます。
 <!-- proof-end -->
 
-整数 $m\ge1$ とし、$X=\mathbb A^2$、$V=V(y)$、$D=V(y-x^m)$ とします。$V(g)$ は方程式 $g=0$ の閉部分スキームです。$y-x^m$ は整域 $k[x,y]$ の非零元、制限 $-x^m$ も非零なので命題の仮定を満たします。原点で $B=k[x]_{(x)}$、$h=-x^m$ です。商 $k[x]/(x^m)$ では原点で消えない多項式は定数項が非零であり、有限幾何級数で逆元を持つので局所化は商を変えません。商の濾過
+整数 $m\ge1$ とし、$X=\mathbb A^2$、$V=V(y)$、$D=V(y-x^m)$ とします。
+
+$V(g)$ は方程式 $g=0$ の閉部分スキームです。
+
+$y-x^m$ は整域 $k[x,y]$ の非零元、制限 $-x^m$ も非零なので命題の仮定を満たします。
+
+原点で $B=k[x]_{(x)}$、$h=-x^m$ です。
+
+商 $k[x]/(x^m)$ では原点で消えない多項式は定数項が非零であり、有限幾何級数で逆元を持つので局所化は商を変えません。
+
+商の濾過
 
 $$
 0\subset (x^{m-1})\subset\cdots\subset (x)\subset k[x]/(x^m)
@@ -127,7 +167,17 @@ $$
 
 [アフィン空間のChow群](../CYC4/index.md#cor-cyc4-affine-chow) によりアフィン平面の $CH_0$ 自体は零なので、局所係数と最終的な類を区別しましょう。
 
-一方、$X=\mathbb P^2$、$D=V=H$ を直線とします。標準切断は $H$ 上で零です。$H$ の一次斉次方程式を $h$ とすると、チャート $X_i\ne0$ での局所方程式は $h/X_i$ です。付随線束の基底 $X_i/h$ の変換比は $X_j/X_i$ なので、[$\mathcal O(1)$ の定義](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) と一致します。直線 $H$ を射影直線として座標化しても同じ変換則が成り立ち、$L|_H\simeq\mathcal O_H(1)$ には別の非零切断があります。$H\simeq\mathbb P^1$ 上で第1節の計算を適用すれば
+一方、$X=\mathbb P^2$、$D=V=H$ を直線とします。標準切断は $H$ 上で零です。
+
+$H$ の一次斉次方程式を $h$ とすると、チャート $X_i\ne0$ での局所方程式は $h/X_i$ です。付随線束の基底には次の関係があります。
+
+$$
+\frac{X_j}{h}=\frac{X_j}{X_i}\frac{X_i}{h}.
+$$
+
+この変換比は [$\mathcal O(1)$ の定義](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) と一致します。
+
+直線 $H$ を射影直線として座標化しても同じ変換則が成り立ち、$L|_H\simeq\mathcal O_H(1)$ には別の非零切断があります。$H\simeq\mathbb P^1$ 上で第1節の計算を適用すれば
 
 $$
 D_{\mathcal O_X(H)}([H])=\overline{[p]},
@@ -136,7 +186,15 @@ $$
 
 これが直線の自己交叉です。直線を自身と交わらせても、交叉の類は零次元になります。
 
-負の交叉もあります。[$\mathcal O(1)$ の双対](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) が $\mathcal O(-1)$ です。$1/T$ は $s_T$ に値1を返す双対有理切断を表します。$s_T=t e_S$ なので双対基底 $e_S^\vee$（略記 $1/S$）に対する係数は $t^{-1}$ です。原点で極の位数1、無限遠では係数1なので因子は $-[0]$ になります。
+負の交叉もあります。
+
+[$\mathcal O(1)$ の双対](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) が $\mathcal O(-1)$ です。
+
+$1/T$ は $s_T$ に値1を返す双対有理切断を表します。
+
+$s_T=t e_S$ なので双対基底 $e_S^\vee$（略記 $1/S$）に対する係数は $t^{-1}$ です。
+
+原点で極の位数1、無限遠では係数1なので因子は $-[0]$ になります。
 
 ## 3. 入力の有理同値を保つ仕組み
 
@@ -162,7 +220,7 @@ $$
 
 例えば $B=k[t]_{(t)}$ で $a=2t^2,b=t^3$（$k=\mathbb C$）なら $m=2,n=3$、$u=2,v=1$ なので値は8です。一般の一次元局所整域に対する構成は上記文献に委ねます。滑らかでない部分スキーム上でも適用するため、離散付値環だけに限定しません。
 
-もう一つの入力は [Stacks Project, Lemma 42.6.3](https://stacks.math.columbia.edu/tag/0EAX) です。二次元Noether局所整域 $A$ とその分数体の非零元 $a,b$ に対し
+もう一つの入力は [Stacks Project, Lemma 42.6.3](https://stacks.math.columbia.edu/tag/0EAX) です。$\operatorname{ht}\mathfrak p$ は素イデアルの高さ（その下の素イデアル鎖の最大長）です。二次元Noether局所整域 $A$ とその分数体の非零元 $a,b$ に対し
 
 $$
 \sum_{\operatorname{ht}\mathfrak p=1}
@@ -170,9 +228,13 @@ $$
 (\partial_{A_{\mathfrak p}}(a,b))=0.
 $$
 
-$\operatorname{ht}\mathfrak p$ は素イデアルの高さ（その下の素イデアル鎖の最大長）です。$A/\mathfrak p$ は一次元局所整域で、$\kappa(\mathfrak p)=\operatorname{Frac}(A/\mathfrak p)$ が $A_{\mathfrak p}$ の剰余体です。したがって記号の値に $A/\mathfrak p$ での位数を適用できます。両方の関数が単元である素点で記号は1なので、有限和です。これら二つの局所代数の結果を引用し、以下で大域的な交叉の等式を導きます。引用する局所相互律は、交叉演算の存在を仮定せずに証明される環論の結果です。
+$A/\mathfrak p$ は一次元局所整域で、$\kappa(\mathfrak p)=\operatorname{Frac}(A/\mathfrak p)$ が $A_{\mathfrak p}$ の剰余体です。したがって記号の値に $A/\mathfrak p$ での位数を適用できます。両方の関数が単元である素点で記号は1なので、有限和です。これら二つの局所代数の結果を引用し、以下で大域的な交叉の等式を導きます。引用する局所相互律は、交叉演算の存在を仮定せずに証明される環論の結果です。
 
-例として $A=k[x,y]_{(x,y)}$、$a=x$、$b=y$ とします。$(x)$ では $m=1,n=0$ なので記号は $1/y$、$(y)$ では $m=0,n=1$ なので $x$ です。剰余環での位数は $-1$ と $1$ で、和は零です。
+例として $A=k[x,y]_{(x,y)}$、$a=x$、$b=y$ とします。
+
+$(x)$ では $m=1,n=0$ なので記号は $1/y$、$(y)$ では $m=0,n=1$ なので $x$ です。
+
+剰余環での位数は $-1$ と $1$ で、和は零です。
 
 <a id="thm-cyc5-two-divisors"></a>
 
@@ -191,7 +253,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$s,t$ のいずれかが基底にならない余次元1部分を有限個集めて $P_i$ とします（位数が零でも基底でなければ含めます）。$P_i$ の生成点を $\eta_i$、$B_i=\mathcal O_{W,\eta_i}$ とし、$L,M$ の $B_i$ 上の基底 $e_i,h_i$ を選びます。
+$s,t$ のいずれかが基底にならない余次元1部分を有限個集めて $P_i$ とします（位数が零でも基底でなければ含めます）。
+
+$P_i$ の生成点を $\eta_i$、$B_i=\mathcal O_{W,\eta_i}$ とし、$L,M$ の $B_i$ 上の基底 $e_i,h_i$ を選びます。
 
 $$
 s=a_i e_i,\qquad t=b_i h_i,\qquad
@@ -234,7 +298,9 @@ e_i=u_i e,\quad h_i=v_i h,\qquad
 a_i=a/u_i,\quad b_i=b/v_i.
 $$
 
-$\bar e,\bar h$ は $Q$ の近傍で基底なので、$\bar h_i=\bar v_i\bar h$ と $\bar e_i=\bar u_i\bar e$ の局所係数はそれぞれ $\bar v_i,\bar u_i$ です。$P_i$ の $Q$ での局所環は $A/\mathfrak p_i$ なので、[線束の因子サイクルの構成](#def-cyc5-line-intersection) による $E$ の $Q$ 係数は
+$\bar e,\bar h$ は $Q$ の近傍で基底なので、$\bar h_i=\bar v_i\bar h$ と $\bar e_i=\bar u_i\bar e$ の局所係数はそれぞれ $\bar v_i,\bar u_i$ です。
+
+$P_i$ の $Q$ での局所環は $A/\mathfrak p_i$ なので、[線束の因子サイクルの構成](#def-cyc5-line-intersection) による $E$ の $Q$ 係数は
 
 $$
 E_Q=\sum_{Q\subset P_i}
@@ -349,7 +415,9 @@ $$
 第三式については、まずサイクル代表を考えます。[線束による因子版射影公式](../CYC3/index.md#thm-cyc3-projection) がその代表に適用できます。[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational) および [交叉のChow群への降下](#thm-cyc5-rational) により両辺とも入力のChow類だけで決まります。任意の類のサイクル代表に既習公式を適用すればよいことが分かります。
 <!-- proof-end -->
 
-双対線束 $L^{-1}$ の基底は $L$ の基底に値1を返す双対基底です。評価による同型 $L\otimes L^{-1}\simeq\mathcal O_X$ に [加法性](#prop-cyc5-operations) と [自明線束の零作用](#thm-cyc5-rational) を適用すると $D_{L^{-1}}=-D_L$ です。以降 $D_L$ を線束の第一Chern類の作用 $c_1(L)\cap-$ とも書き、空欄にChow類 $\alpha$ を入れた $c_1(L)\cap\alpha$ は $D_L(\alpha)$ を表します。これは次数を1下げる演算であり、任意のサイクル同士の交叉積はまだ構成していません。
+双対線束 $L^{-1}$ の基底は $L$ の基底に値1を返す双対基底です。評価による同型 $L\otimes L^{-1}\simeq\mathcal O_X$ に [線束との交叉演算の加法性・可換性・射影公式](#prop-cyc5-operations) の第一式と [自明線束の零作用](#thm-cyc5-rational) を適用すると $D_{L^{-1}}=-D_L$ です。
+
+以降 $D_L$ を線束の第一Chern類の作用 $c_1(L)\cap-$ とも書き、空欄にChow類 $\alpha$ を入れた $c_1(L)\cap\alpha$ は $D_L(\alpha)$ を表します。これは次数を1下げる演算であり、任意のサイクル同士の交叉積はまだ構成していません。
 
 ## 5. 演習
 
@@ -462,9 +530,29 @@ $\mathbb P^2$ の直線 $H$ に対して $D_{\mathcal O(2H)}D_{\mathcal O(3H)}([
 <!-- solution-start -->
 ### 詳細解答
 
-$H$ の一次斉次方程式を $h=0$ とします。$\mathcal O(3H)$ の標準切断はチャート $X_i\ne0$ で $(h/X_i)^3$ を局所係数とします。$H$ の生成点では $h/X_i$ は一次の局所方程式なので、[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity) からその三乗の位数は3、他の余次元1点では単元で位数零です。従って因子は $3[H]$ です。$H$ 上の $\mathcal O(2H)$ の制限は $\mathcal O_H(2)$ で、A3の長さ計算により $2\overline{[p]}$ です。線形性から最初の順序は $3\cdot2\overline{[p]}$ です。
+$H$ の一次斉次方程式を $h=0$ とします。
 
-逆順では局所係数 $(h/X_i)^2$ により $2[H]$、その上の $\mathcal O_H(3)$ では係数 $t^3$ の商の長さ3なので $2\cdot3\overline{[p]}$ です。どちらも $6\overline{[p]}$ で [可換性](#prop-cyc5-operations) を確認できます。
+$\mathcal O(3H)$ の標準切断はチャート $X_i\ne0$ で $(h/X_i)^3$ を局所係数とします。
+
+$H$ の生成点では $h/X_i$ は一次の局所方程式なので、[位数の加法性](../CYC1/index.md#prop-cyc1-order-additivity) からその三乗の位数は3、他の余次元1点では単元で位数零です。
+
+従って因子は $3[H]$ です。
+
+$H$ 上の $\mathcal O(2H)$ の制限は $\mathcal O_H(2)$ で、A3の長さ計算により $2\overline{[p]}$ です。線形性から最初の順序は
+
+$$
+D_{\mathcal O(2H)}D_{\mathcal O(3H)}([\mathbb P^2])
+=3\cdot2\overline{[p]}.
+$$
+
+逆順では局所係数 $(h/X_i)^2$ により因子は $2[H]$ です。その上の $\mathcal O_H(3)$ では係数 $t^3$ の商の長さが3なので
+
+$$
+D_{\mathcal O(3H)}D_{\mathcal O(2H)}([\mathbb P^2])
+=2\cdot3\overline{[p]}.
+$$
+
+どちらも $6\overline{[p]}$ で [可換性](#prop-cyc5-operations) を確認できます。
 <!-- solution-end -->
 
 ### B3. 有理同値な直線
@@ -490,7 +578,11 @@ $H$ 上では $h'$ を $\mathcal O_H(1)$ の切断として選べば、同じ点
 
 ### C1. 射影公式と含有成分
 
-$X=\mathbb P^1_u\times\mathbb P^1_v$、$Y=\mathbb P^1_t$、$f(u,v)=u^3$ とする。$N=\mathcal O_Y(2)$、$H=\mathbb P^1_u\times\{1\}$、$F=\{0\}\times\mathbb P^1_v$ とし、$\alpha=2[H]-3[F]$ を取る。両順序の交叉と固有pushforwardを求めよ。
+$X=\mathbb P^1_u\times\mathbb P^1_v$、$Y=\mathbb P^1_t$、$f(u,v)=u^3$ とする。
+
+$N=\mathcal O_Y(2)$、$H=\mathbb P^1_u\times\{1\}$、$F=\{0\}\times\mathbb P^1_v$ とし、$\alpha=2[H]-3[F]$ を取る。
+
+両順序の交叉と固有pushforwardを求めよ。
 
 - Level: C
 - ID: CYC5-C1
@@ -498,9 +590,25 @@ $X=\mathbb P^1_u\times\mathbb P^1_v$、$Y=\mathbb P^1_t$、$f(u,v)=u^3$ とす�
 <!-- solution-start -->
 ### 詳細解答
 
-座標 $u,t$ はそれぞれの射影直線の有限チャートの座標です。三乗写像は同次座標で $[S:T]\mapsto[S^3:T^3]$ と表され、逆座標のチャートでも三乗写像です。各チャートで $k[u]$ は $k[t]$（$t=u^3$）上 $1,u,u^2$ を基底とする自由加群です。多項式の指数を3で割った余りごとに分ければ生成され、異なる余りの冪は重ならないので独立です。従って三乗写像は有限射です。第一射影は射影射で、両方とも [固有射](../CYC3/index.md#def-cyc3-proper) なので合成 $f$ も固有です。
+座標 $u,t$ はそれぞれの射影直線の有限チャートの座標です。
 
-$H$ は $Y$ を支配します。多項式の分解を $k(t)$ 上に移すと $k(u)$ の基底も $1,u,u^2$ です。実際、係数の分母を払えば独立性は上の多項式の場合に帰着し、$k(t)[u]$ は有限次元の整域なので体、従って $k(u)$ に一致します。よって $[k(u):k(u^3)]=3$ です。
+三乗写像は同次座標で $[S:T]\mapsto[S^3:T^3]$ と表され、逆座標のチャートでも三乗写像です。
+
+各チャートで $k[u]$ は $k[t]$（$t=u^3$）上 $1,u,u^2$ を基底とする自由加群です。
+
+多項式の指数を3で割った余りごとに分ければ生成され、異なる余りの冪は重ならないので独立です。
+
+従って三乗写像は有限射です。
+
+第一射影は射影射で、両方とも [固有射](../CYC3/index.md#def-cyc3-proper) なので合成 $f$ も固有です。
+
+$H$ は $Y$ を支配します。
+
+多項式の分解を $k(t)$ 上に移すと $k(u)$ の基底も $1,u,u^2$ です。
+
+実際、係数の分母を払えば独立性は上の多項式の場合に帰着し、$k(t)[u]$ は有限次元の整域なので体、従って $k(u)$ に一致します。
+
+よって $[k(u):k(u^3)]=3$ です。
 
 $F$ は点へ縮約されます。
 
