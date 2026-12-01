@@ -19,7 +19,7 @@ chapters:
     title: "小エタールsite・層・構成可能層"
   - id: ETO4
     path: textbook/volumes/dream_thater/代数系/ETO/ETO4
-    status: planned
+    status: completed
     title: "導来大域切断・有限係数の計算・長完全列"
   - id: ETO5
     path: textbook/volumes/dream_thater/代数系/ETO/ETO5
