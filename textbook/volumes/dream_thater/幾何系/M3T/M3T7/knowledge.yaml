@@ -1,0 +1,41 @@
+chapter: M3T7
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T6, ATOP9]
+forward_references: []
+concepts:
+  - id: m3t.free-finite-action
+    name: "自由な有限群作用"
+    kind: definition
+    introduction: formal
+    requires: [algebra.group-action, geometry.diffeomorphism]
+  - id: m3t.free-finite-quotient
+    name: "自由な有限群作用の商と被覆"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.free-finite-action, algebra.group-action-orbit, topology.quotient-topology-map, topology.covering-map, geometry.smooth-atlas, geometry.oriented-atlas]
+  - id: m3t.free-quotient-pi1
+    name: "単連結空間の自由有限群商の基本群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.free-finite-quotient, atop.universal-cover, atop.path-lifting, atop.lift-endpoint-invariance, atop.deck-transformation, atop.lift-uniqueness]
+  - id: m3t.spherical-space-form
+    name: "3次元球面空間形"
+    kind: definition
+    introduction: formal
+    requires: [m3t.free-finite-action, geometry.sphere-smooth-structure, geometry.manifold-orientation]
+  - id: m3t.spherical-pi1
+    name: "球面空間形の基本群と単連結性"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.spherical-space-form, m3t.free-quotient-pi1, m3t.closed-three-manifold, atop.van-kampen, atop.contractible-simply-connected]
+  - id: m3t.cyclic-action-free
+    name: "対角回転の自由性判定"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.free-finite-action, algebra.cyclic-group]
+  - id: m3t.lens-quotient
+    name: "レンズ空間の球面商表示"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.cyclic-action-free, m3t.spherical-space-form, m3t.lens-space, m3t.filling-independence, m3t.meridian-longitude]
