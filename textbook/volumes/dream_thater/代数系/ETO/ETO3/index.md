@@ -272,13 +272,13 @@ $$
 
 例えば $X=\operatorname{Spec}k[t]$ では、$t=0$ の点と $t$ が単元となる開部分を分けられます。こうした有限個の部分ごとの振る舞いを記録するのが構成可能性です。ここでは Noetherian スキーム（有限個のアフィン開で覆え、それらの座標環が[Noether環](../../AG/AG1-05/index.md#def-ag1-05-noetherian-ring)、すなわち[任意のイデアルが有限生成](../../AG/AG1-05/index.md#prop-ag1-05-acc-finite-generation)であるもの）に限定します。
 
-任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはスキームの射に付随する逆像層です。一般構成は Stacks Project, [The étale topos §59.21](https://stacks.math.columbia.edu/tag/04HP) を引用し、本講で必要なのはエタール対象 $Y$ の場合です。このとき [スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change) によって
+任意の部分スキーム $i:Z\to X$ に層を引き戻す操作を $i^{-1}F$ と書きます。これはスキームの射に付随する逆像層です。一般構成は Stacks Project, [Inverse image §59.36](https://stacks.math.columbia.edu/tag/03PZ) を引用し、本講で必要なのはエタール対象 $Y$ の場合です。[Lemma 59.36.2(4)](https://stacks.math.columbia.edu/tag/03Q1) を適用すると、表現対象は [スキームの引き戻し](../../AG/AG3-05/index.md#def-ag3-05-base-change) で与えられ、
 
 $$
 i^{-1}h_Y\simeq h_{Y\times_X Z}.
 $$
 
-という同型が得られます。右辺の $h$ は基底 $Z$ 上の表現可能層を意味します。$i^{-1}$ は層の逆像を表し、切断集合の単純な逆像ではありません。茎は $Z$ の幾何点を $X$ の幾何点として評価したものに一致します（Stacks Project, [Neighborhoods, stalks and points §59.29](https://stacks.math.columbia.edu/tag/03PN)）。
+という同型が得られます。右辺の $h$ は基底 $Z$ 上の表現可能層を意味します。$i^{-1}$ は層の逆像を表し、切断集合の単純な逆像ではありません。[Lemma 59.36.2(3)](https://stacks.math.columbia.edu/tag/03Q1) により、$Z$ の幾何点 $\bar z$ での茎は $(i^{-1}F)_{\bar z}\simeq F_{i\circ\bar z}$ となります。
 
 局所閉部分とは開部分と閉部分の交差として表される部分です。そのような部分にスキーム構造を入れた局所閉部分スキームを使い、台空間を分割します。
 
