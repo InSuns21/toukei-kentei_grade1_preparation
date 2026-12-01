@@ -23,4 +23,4 @@ concepts:
     name: 固定畳み込みとToeplitz行列の線形回路上界
     kind: corollary
     introduction: formal
-    requires: [finite-fourier.formal-polynomial-multiplication-bound]
+    requires: [finite-fourier.formal-polynomial-multiplication-bound, finite-fourier.linear-part-extraction]
