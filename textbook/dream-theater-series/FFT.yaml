@@ -130,7 +130,7 @@ chapters:
     title: "正標数の分裂軸による乗算、標数0のprime cyclic algebraのbinomial座標（Lemma 7.3）・基底変換とCRT、具体的な$p=3$。"
   - id: FFT32
     path: textbook/volumes/dream_thater/計算系/FFT/FFT32
-    status: planned
+    status: completed
     title: "共通変形パラメータによるsplit blockの乗算（Lemma 7.4）、jet長と復元次数、費用再帰を閉じTheorem 7.1・Corollary 7.5を導く。"
   - id: FFT33
     path: textbook/volumes/dream_thater/計算系/FFT/FFT33
