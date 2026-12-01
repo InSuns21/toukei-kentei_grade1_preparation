@@ -1,0 +1,46 @@
+chapter: ETO4
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO3, CATB7-05, GCO1]
+forward_references: []
+concepts:
+  - id: etale.global-sections
+    name: "エタール大域切断関手"
+    kind: definition
+    introduction: formal
+    requires: [etale.small-etale-site, category.site-sheaf]
+  - id: etale.global-sections-left-exact
+    name: "大域切断の左完全性"
+    kind: proposition
+    introduction: formal
+    requires: [etale.global-sections, category.exact-sequence, category.kernel]
+  - id: etale.etale-cohomology
+    name: "エタールコホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [etale.global-sections-left-exact, category.injective-resolution, category.derived-functor, category.derived-well-defined]
+  - id: etale.cohomology-long-exact
+    name: "エタールコホモロジーの長完全列"
+    kind: theorem
+    introduction: formal
+    requires: [etale.etale-cohomology, category.injective, category.exact-sequence]
+  - id: etale.cech-complex
+    name: "エタール被覆のČech複体"
+    kind: definition
+    introduction: formal
+    requires: [etale.cover-sheaf-condition, category.cochain-complex, algebraic-geometry.fiber-product]
+  - id: etale.cech-comparison
+    name: "Čechコホモロジーとエタールコホモロジーの比較"
+    kind: theorem
+    introduction: formal
+    requires: [etale.cech-complex, etale.etale-cohomology]
+  - id: etale.field-cohomology-comparison
+    name: "体のエタールコホモロジーとGaloisコホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [etale.etale-cohomology, etale.geometric-stalk, number-theory.gco1-discrete-module, number-theory.gco1-cohomology]
+  - id: etale.finite-field-low-cohomology
+    name: "有限体の有限係数の低次コホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [etale.field-cohomology-comparison, number-theory.gco1-cochains]
