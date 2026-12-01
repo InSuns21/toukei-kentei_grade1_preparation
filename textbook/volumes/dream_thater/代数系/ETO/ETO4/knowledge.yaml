@@ -10,7 +10,7 @@ concepts:
     introduction: formal
     requires: [etale.small-etale-site, category.site-sheaf]
   - id: etale.global-sections-left-exact
-    name: "大域切断の左完全性"
+    name: "エタール大域切断の左完全性"
     kind: proposition
     introduction: formal
     requires: [etale.global-sections, category.exact-sequence, category.kernel]
