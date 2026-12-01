@@ -20,7 +20,7 @@
 
 <!-- definition-example-start: def-eto3-small-etale-site -->
 
-**定義の確認**。 $X=\operatorname{Spec}\mathbb Q$、$L=\mathbb Q(\theta)$、$\theta=\sqrt2$、$U=\operatorname{Spec}L$ とします。環の包含 $\mathbb Q\to L$ に対応する射が $U\to X$ です。$L=\mathbb Q[T]/(T^2-2)$ で、$T$ の像は $\theta$ です。モニック多項式 $T^2-2$ を $T$ で微分し、商環で評価すると
+**定義の確認**。 $X=\operatorname{Spec}\mathbb Q$、$L=\mathbb Q(\theta)$、$\theta=\sqrt2$、$U=\operatorname{Spec}L$ とします。環の包含 $\mathbb Q\to L$ に対応する射が $U\to X$ です。$L=\mathbb Q[T]/(T^2-2)$ で、$T$ の像は $\theta$ です。多項式 $T^2-2$ の最高次係数は $1$ です。$T$ で微分し、商環で評価すると
 
 $$
 (2\theta)(\theta/4)=1.
@@ -162,7 +162,7 @@ $$
 
 Zariski の近傍では $\operatorname{Spec}\mathbb Q$ の一点を細かくできません。そこで[幾何点](../ETO2/index.md#def-eto2-geometric-point) $\bar x:\operatorname{Spec}\Omega\to X$（ここでは $\Omega$ を代数閉体とする）を持ち上げたエタール近傍を考えます。近傍 $(U,\bar u)$ とは $U\to X$ がエタールで、$\bar u:\operatorname{Spec}\Omega\to U$ の合成が $\bar x$ となるものです。近傍を細かくする射は持ち上げも保存します。
 
-二つの近傍 $(U,\bar u),(V,\bar v)$ には、[ファイバー積の普遍性](../../AG/AG3-05/index.md#def-ag3-05-fiber-product)から共通の細分 $(U\times_X V,(\bar u,\bar v))$ があります。ファイバー積は基底変換と合成によりエタールです。二つの平行な近傍の射が持ち上げで一致するなら、その一致する場所へさらに制限できます。対象 $Y\to X$ の対角射とは、恒等射の組から得る $\Delta_Y:Y\to Y\times_X Y$ です。二射の一致を調べるには、それらの組からこの対角射を引き戻します。エタール射の対角射は開埋込みなので、その場所はエタール近傍です。この対角射の性質は Stacks Project [Étale morphisms §29.37](https://stacks.math.columbia.edu/tag/02GH) を参照してください。
+二つの近傍 $(U,\bar u),(V,\bar v)$ には、[ファイバー積の普遍性](../../AG/AG3-05/index.md#def-ag3-05-fiber-product)から共通の細分 $(U\times_X V,(\bar u,\bar v))$ があります。射影 $U\times_X V\to U$ は[エタール射の基底変換](../ETO1/index.md#prop-eto1-base-change)によりエタールであり、$U\to X$ との合成もエタールです。二つの平行な近傍の射が持ち上げで一致するなら、その一致する場所へさらに制限できます。対象 $Y\to X$ の対角射とは、恒等射の組から得る $\Delta_Y:Y\to Y\times_X Y$ です。二射の一致を調べるには、それらの組からこの対角射を引き戻します。エタール射の対角射は開埋込みなので、その場所はエタール近傍です。この対角射の性質は Stacks Project [Étale morphisms §29.37](https://stacks.math.columbia.edu/tag/02GH) を参照してください。
 
 切断の組を共通細分上で比較します。反射性・対称性は恒等射と二近傍の交換から従います。推移性について、第一・第二の代表が近傍 $W$ で一致し、第二・第三の代表が近傍 $W'$ で一致するとします。第二の近傍を $V$ とすれば、$W\times_V W'$ に両方の持ち上げが入り、その上で第二の切断への二つの制限は合成則によって一致します。従って第一・第三の切断もそこで一致します。このように共通細分での一致は同値関係になります。
 
@@ -506,7 +506,7 @@ $$
 B\otimes_A\kappa(x)\simeq\kappa(x)[T]/(T^2-c).
 $$
 
-モニック二次式による商なので基底 $1,T$ を持つ非零環であり、素点が存在する。各 $x$ に対してファイバーが非空なので全射、従ってエタール被覆である。この被覆に沿う[アフィンファイバー積の構成](../../AG/AG3-05/index.md#thm-ag3-05-affine-product)から
+二次式の最高次係数は $1$ なので、割り算により剰余の次数は $1$ 以下となる。非零の倍数の次数は $2$ 以上だから、基底 $1,T$ を持つ非零環であり、素点が存在する。各 $x$ に対してファイバーが非空なので全射、従ってエタール被覆である。この被覆に沿う[アフィンファイバー積の構成](../../AG/AG3-05/index.md#thm-ag3-05-affine-product)から
 
 $$
 B\otimes_A B
