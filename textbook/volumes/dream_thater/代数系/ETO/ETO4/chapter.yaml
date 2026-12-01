@@ -15,7 +15,7 @@ definitions:
   - { id: ETO4-DEF-02, name: "エタールコホモロジー" }
   - { id: ETO4-DEF-03, name: "エタール被覆のČech複体" }
 theorems:
-  - { id: ETO4-THM-01, name: "大域切断の左完全性" }
+  - { id: ETO4-THM-01, name: "エタール大域切断の左完全性" }
   - { id: ETO4-THM-02, name: "エタールコホモロジーの長完全列" }
   - { id: ETO4-THM-03, name: "Čechコホモロジーとエタールコホモロジーの比較" }
   - { id: ETO4-THM-04, name: "体のエタールコホモロジーとGaloisコホモロジー" }
