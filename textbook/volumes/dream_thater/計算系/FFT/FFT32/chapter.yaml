@@ -1,0 +1,23 @@
+id: FFT32
+title: "共通変形パラメータによる二項式ブロックの積と多項式乗算の上界"
+volume: foundations
+status: supplementary
+prerequisites: [FFT30, FFT31]
+official_scope: []
+learning_objectives:
+  - 切断係数の定数項1の根を係数比較で構成し端点の同型を検証できる
+  - 共通変形による積の次数評価と全係数の復元を再現できる
+  - ブロック幅と切断長から基礎体上の費用を評価し再帰を閉じられる
+  - 固定畳み込みとToeplitz行列の線形回路上界を導ける
+definitions: []
+theorems:
+  - { id: FFT32-LEM-01, name: 定数項1の切断多項式の根 }
+  - { id: FFT32-LEM-02, name: 共通変形による二項式ブロックの乗算 }
+  - { id: FFT32-THM-01, name: 任意の体上の形式的多項式乗算の上界 }
+  - { id: FFT32-COR-01, name: 固定畳み込みとToeplitz行列の線形回路上界 }
+canonical_examples: [一軸の変形, 切断多項式の平方根, 展開点の移動, Toeplitzの二行]
+problem_patterns: [FFT32-A01, FFT32-A02, FFT32-A03, FFT32-A04, FFT32-B01, FFT32-B02, FFT32-B03, FFT32-B04, FFT32-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2.5, review: 1 }

@@ -1,0 +1,26 @@
+chapter: FFT32
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT30, FFT31]
+forward_references: []
+concepts:
+  - id: finite-fourier.truncated-unit-root
+    name: 定数項1の切断多項式の根
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.packed-algebra]
+  - id: finite-fourier.split-block-deformation
+    name: 共通変形による二項式ブロックの乗算
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.truncated-unit-root, finite-fourier.binomial-block-decomposition, finite-fourier.factorial-polynomial-shift]
+  - id: finite-fourier.formal-polynomial-multiplication-bound
+    name: 任意の体上の形式的多項式乗算の上界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.split-block-deformation, finite-fourier.split-cyclic-multiplication, finite-fourier.three-axis-packing, finite-fourier.prime-axis-sizing, finite-fourier.multiplication-cost-envelope]
+  - id: finite-fourier.fixed-convolution-toeplitz-bound
+    name: 固定畳み込みとToeplitz行列の線形回路上界
+    kind: corollary
+    introduction: formal
+    requires: [finite-fourier.formal-polynomial-multiplication-bound]
