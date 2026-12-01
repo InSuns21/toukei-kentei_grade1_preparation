@@ -1,0 +1,28 @@
+id: "ETO4"
+title: "導来大域切断・有限係数の計算・長完全列"
+volume: foundations
+status: supplementary
+prerequisites: [ETO3, CATB7-05, GCO1]
+official_scope: []
+learning_objectives:
+  - アーベル群のエタール層の大域切断が左完全であることを証明する
+  - 入射分解で導来大域切断とエタールコホモロジーを構成する
+  - 長完全列の接続写像と大域切断の持ち上げ障害を説明する
+  - Čech微分を計算し比較定理の消滅条件と反例を説明する
+  - 体の場合のGaloisコホモロジーとの同定を使い有限体の0次と1次を計算する
+definitions:
+  - { id: ETO4-DEF-01, name: "エタール大域切断関手" }
+  - { id: ETO4-DEF-02, name: "エタールコホモロジー" }
+  - { id: ETO4-DEF-03, name: "エタール被覆のČech複体" }
+theorems:
+  - { id: ETO4-THM-01, name: "大域切断の左完全性" }
+  - { id: ETO4-THM-02, name: "エタールコホモロジーの長完全列" }
+  - { id: ETO4-THM-03, name: "Čechコホモロジーとエタールコホモロジーの比較" }
+  - { id: ETO4-THM-04, name: "体のエタールコホモロジーとGaloisコホモロジー" }
+  - { id: ETO4-THM-05, name: "有限体の有限係数の低次コホモロジー" }
+canonical_examples: [代数閉体の入射分解, 有限体の符号反転作用, 恒等被覆の比較失敗, 非分裂作用の接続写像]
+problem_patterns: [ETO4-A1, ETO4-A2, ETO4-A3, ETO4-A4, ETO4-A5, ETO4-B1, ETO4-B2, ETO4-B3, ETO4-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 5, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
