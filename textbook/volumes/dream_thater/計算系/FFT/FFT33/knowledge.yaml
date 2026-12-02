@@ -1,0 +1,31 @@
+chapter: FFT33
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT27, FFT32]
+forward_references: []
+concepts:
+  - id: finite-fourier.grid-auxiliary-length
+    name: 短い互いに素な補助Fourier長の選定
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.occupied-workspace-factor, finite-fourier.good-factorization]
+  - id: finite-fourier.grid-extension-capacity
+    name: 補助根の体拡大と格納容量
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.grid-auxiliary-length, finite-fourier.primitive-root]
+  - id: finite-fourier.grid-short-word
+    name: 小さい軸のまとまりの短い操作列
+    kind: proposition
+    introduction: formal
+    requires: [finite-fourier.grid-extension-capacity, finite-fourier.radix-word, finite-fourier.occupied-workspace-factor, finite-fourier.axis-synchronization]
+  - id: finite-fourier.extension-fixed-scalar-cost
+    name: 拡大体の固定係数倍の線形ゲート費用
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.fixed-convolution-toeplitz-bound]
+  - id: finite-fourier.geometric-grid-bound
+    name: 等比格子と三角Toeplitz因子のテンソル積の上界
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.grid-short-word, finite-fourier.extension-fixed-scalar-cost, finite-fourier.geometric-newton-factorization, finite-fourier.shear-power-bound]
