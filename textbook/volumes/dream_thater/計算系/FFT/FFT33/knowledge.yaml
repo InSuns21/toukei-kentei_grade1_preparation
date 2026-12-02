@@ -8,7 +8,7 @@ concepts:
     name: 短い互いに素な補助Fourier長の選定
     kind: lemma
     introduction: formal
-    requires: [finite-fourier.occupied-workspace-factor, finite-fourier.good-factorization]
+    requires: []
   - id: finite-fourier.grid-extension-capacity
     name: 補助根の体拡大と格納容量
     kind: lemma
@@ -18,7 +18,7 @@ concepts:
     name: 小さい軸のまとまりの短い操作列
     kind: proposition
     introduction: formal
-    requires: [finite-fourier.grid-extension-capacity, finite-fourier.radix-word, finite-fourier.occupied-workspace-factor, finite-fourier.axis-synchronization]
+    requires: [finite-fourier.grid-extension-capacity, finite-fourier.radix-word, finite-fourier.occupied-workspace-factor, finite-fourier.axis-synchronization, finite-fourier.good-factorization]
   - id: finite-fourier.extension-fixed-scalar-cost
     name: 拡大体の固定係数倍の線形ゲート費用
     kind: lemma
