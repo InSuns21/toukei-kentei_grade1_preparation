@@ -31,7 +31,7 @@ chapters:
     title: "ベクトル束・射影束公式・ChowのChern類"
   - id: CYC7
     path: textbook/volumes/dream_thater/代数系/CYC/CYC7
-    status: planned
+    status: completed
     title: "正則埋込み・法束・正規錐"
   - id: CYC8
     path: textbook/volumes/dream_thater/代数系/CYC/CYC8

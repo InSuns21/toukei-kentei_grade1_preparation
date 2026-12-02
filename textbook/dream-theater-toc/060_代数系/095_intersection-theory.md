@@ -7,4 +7,4 @@
 4. [CYC4 局所化完全列とホモトピー不変性の主張・計算](textbook/volumes/dream_thater/代数系/CYC/CYC4/index.md)
 5. [CYC5 Cartier因子との交叉・AG3-13の局所長から一般構成](textbook/volumes/dream_thater/代数系/CYC/CYC5/index.md)
 6. [CYC6 ベクトル束・射影束公式・ChowのChern類](textbook/volumes/dream_thater/代数系/CYC/CYC6/index.md)
-
+7. [CYC7 正則埋込み・法束・正規錐](textbook/volumes/dream_thater/代数系/CYC/CYC7/index.md)
