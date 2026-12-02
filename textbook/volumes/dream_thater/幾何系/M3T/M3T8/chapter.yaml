@@ -23,8 +23,8 @@ theorems:
   - { id: M3T8-THM-03, name: "Nil の左移動と整数群によるコンパクト商" }
   - { id: M3T8-THM-04, name: "Sol のトーラス束によるコンパクト商" }
 canonical_examples: [平坦トーラス, 球面と円周の直積, Nilの整数群商, Solのトーラス束]
-problem_patterns: [M3T8-A1, M3T8-A2, M3T8-A3, M3T8-A4, M3T8-B1, M3T8-B2, M3T8-B3, M3T8-B4, M3T8-C1]
+problem_patterns: [M3T8-A1, M3T8-A2, M3T8-A3, M3T8-A4, M3T8-A5, M3T8-B1, M3T8-B2, M3T8-B3, M3T8-B4, M3T8-C1]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 5, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 7, exercises: 4, review: 1 }
