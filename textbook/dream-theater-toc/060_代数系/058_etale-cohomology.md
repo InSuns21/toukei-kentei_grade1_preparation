@@ -5,3 +5,4 @@
 2. [ETO2 有限エタール被覆・幾何的基本群とGalois作用](textbook/volumes/dream_thater/代数系/ETO/ETO2/index.md)
 3. [ETO3 小エタールsite・層・構成可能層](textbook/volumes/dream_thater/代数系/ETO/ETO3/index.md)
 4. [ETO4 導来大域切断・有限係数の計算・長完全列](textbook/volumes/dream_thater/代数系/ETO/ETO4/index.md)
+5. [ETO5 Kummer列・Pic・Brauer・Tate twist](textbook/volumes/dream_thater/代数系/ETO/ETO5/index.md)
