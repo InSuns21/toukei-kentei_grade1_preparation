@@ -1,0 +1,24 @@
+id: FFT33
+title: "等比格子と三角Toeplitz因子のテンソル積に対する対数指数上界"
+volume: foundations
+status: supplementary
+prerequisites: [FFT27, FFT32]
+official_scope: []
+learning_objectives:
+  - 大小の軸を分割し補助Fourier長を互いに素な短い因子から構成できる
+  - 補助根を含む拡大体の次数を独立配列数以下に評価できる
+  - 操作列を二段階で同期し固定係数倍とせん断層の基礎体上の費用を評価できる
+  - 任意の指数が二分の一より大きい場合のテンソル積の上界を証明できる
+definitions: []
+theorems:
+  - { id: FFT33-LEM-01, name: 短い互いに素な補助Fourier長の選定 }
+  - { id: FFT33-LEM-02, name: 補助根の体拡大と格納容量 }
+  - { id: FFT33-PROP-01, name: 小さい軸のまとまりの短い操作列 }
+  - { id: FFT33-LEM-03, name: 拡大体の固定係数倍の線形ゲート費用 }
+  - { id: FFT33-THM-01, name: 等比格子と三角Toeplitz因子のテンソル積の上界 }
+canonical_examples: [大小の軸の分割, 補助長99, 原始297乗根, 複素数への二入力格納, 逆順の商]
+problem_patterns: [FFT33-A01, FFT33-A02, FFT33-A03, FFT33-A04, FFT33-B01, FFT33-B02, FFT33-B03, FFT33-B04, FFT33-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
