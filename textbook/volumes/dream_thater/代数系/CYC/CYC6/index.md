@@ -4,7 +4,7 @@
 
 直接前提：[CYC5](../CYC5/index.md)、[GBG23](../../../幾何系/GBG/GBG23/index.md)（最後の比較）。
 
-$X$ は体 $k$ 上有限型の分離スキームとし、束は一定の階数を持つ代数的ベクトル束です。
+$X$ は体 $k$ 上有限型の分離スキームとし、束は一定の階数 $r$（ファイバーの次元）を持つ代数的ベクトル束です。特に断らない限り射の始域・終域も有限型分離 $k$-スキームとします。
 
 $CH_d(X)$ は[Chow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、負の次元では零です。
 
@@ -69,9 +69,9 @@ $$
 階数1の $E=L$ なら非零な商は全て同型なので、$\mathbb P(L)=X$ です。標準全射は同じ階数1の束の間の全射であり、局所的な係数は単元です。従って $\mathcal O_{\mathbb P(L)}(1)\simeq L$ になります。
 <!-- definition-example-end -->
 
-本講は商の規約に統一します。$E^\vee$ は各ファイバーの線形写像を値域の体に取る双対束です。商 $E_x\twoheadrightarrow Q$ の双対は部分直線 $Q^\vee\hookrightarrow E_x^\vee$ です。このため同じ射影束を $E^\vee$ の部分直線を集める規約でも記述できます。部分直線そのものの束は商線束の双対 $\mathcal O(1)^\vee$ なので、線束との交叉演算の符号が反転します。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から $D_{L^\vee}=-D_L$ であるためです。
+本講は商の規約に統一します。$E^\vee$ は各ファイバー $E_x$ の双対空間 $\operatorname{Hom}_{\kappa(x)}(E_x,\kappa(x))$ をファイバーに持つ双対束です。商 $E_x\twoheadrightarrow Q$ の双対は部分直線 $Q^\vee\hookrightarrow E_x^\vee$ です。このため同じ射影束を $E^\vee$ の部分直線を集める規約でも記述できます。部分直線そのものの束は商線束の双対 $\mathcal O(1)^\vee$ なので、線束との交叉演算の符号が反転します。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から $D_{L^\vee}=-D_L$ であるためです。
 
-射 $\pi$ は局所的に射影空間の射影なので固有かつ平坦で相対次元 $r-1$ です（固有性は [Stacks Project, Lemma 29.44.5](https://stacks.math.columbia.edu/tag/01W7) の局所射影射の固有性による。平坦性は標準アフィンチャートの多項式環の自由性による）。したがって[固有pushforward](../CYC3/index.md#def-cyc3-push)と[平坦pullback](../CYC3/index.md#def-cyc3-pull)を使えます。
+射 $\pi$ は局所的に射影空間の射影なので固有かつ平坦で相対次元 $r-1$ です（固有性は [Stacks Project, Lemma 29.44.5](https://stacks.math.columbia.edu/tag/01WC) の局所射影射の固有性による。平坦性は標準アフィンチャートの多項式環の自由性による）。したがって[固有pushforward](../CYC3/index.md#def-cyc3-push)と[平坦pullback](../CYC3/index.md#def-cyc3-pull)を使えます。
 
 以下 $\mathcal O(1)$ は基底の射影空間のねじれ層ではなく、特に断らない限り $\mathcal O_{\mathbb P(E)}(1)$ を表します。$\xi=D_{\mathcal O_{\mathbb P(E)}(1)}$ は射影束のChow群の次元を一つ下げる演算です。局所的な商座標 $a_i$ は基底 $e_i$ の像として商線束の切断を与え、その零点は座標超平面です。従ってファイバー上での $\xi$ は超平面との交叉を表します。
 
@@ -87,7 +87,7 @@ $$
 $$
 g^*D_L=D_{g^*L}g^*
 $$
-です。前者は逆像の重複度と体次数の両立性、後者は線束の有理切断の因子と平坦な逆像の両立性です。両式はサイクルの次元添字に平坦射の相対次元を加えるもので、一般の交叉積の存在は仮定していません。さらに一定相対次元の平坦射 $u:A\to B$、$v:B\to C$ について、[Stacks Project, Lemma 42.14.3](https://stacks.math.columbia.edu/tag/02RA) により $(v\circ u)^*=u^*v^*$ であり、相対次元は加算されます。これらの等式は[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational)および[平坦pullbackと有理同値](../CYC3/index.md#thm-cyc3-pull-rational)によりChow群でも使えます。
+です。前者は逆像の重複度と体次数の両立性、後者は線束の有理切断の因子と平坦な逆像の両立性です。両式はサイクルの次元添字に平坦射の相対次元を加えるもので、一般の交叉積の存在は仮定していません。さらに一定相対次元の平坦射 $u:A\to B$、$v:B\to C$ について、[Stacks Project, Lemma 42.14.3](https://stacks.math.columbia.edu/tag/02RD) により $(v\circ u)^*=u^*v^*$ であり、相対次元は加算されます。これらの等式は[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational)および[平坦pullbackと有理同値](../CYC3/index.md#thm-cyc3-pull-rational)によりChow群でも使えます。
 
 <a id="lem-cyc6-fiber-push"></a>
 
@@ -243,11 +243,15 @@ D_L\alpha-c_1(L)\alpha=0
 $$
 となり、全ての入力に対し $c_1(L)=D_L$ が一意に決まります。
 
-例えば $X=\mathbb P^1$、$L=\mathcal O(2)$ なら [線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を適用して $c_1(L)[X]=2[p]$ です。
+例えば $X=\mathbb P^1$、$L=\mathcal O(2)$ なら [ねじれ層のテンソル積と双対](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) により $L=\mathcal O(1)^{\otimes2}$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations) と座標切断の零点の局所長1から
+$$
+c_1(L)[X]=2D_{\mathcal O(1)}[X]=2[p]
+$$
+です。ここで $p$ は座標で指定される $k$ 有理点です。
 
 $c_2(L)$ は階数より大きいので零です。
 
-階数2の自明束でも係数の判定を確認できます。$E=\mathcal O_X^2$ なら二つの座標切断の零点は互いに素な超平面です。最初の交叉は $\xi\pi^*[V]=[V\times\{[1:0]\}]$（[局所長表示](../CYC5/index.md#prop-cyc5-local-length)で係数1）、二番目の切断はその上で消えず線束を自明化するので $\xi^2\pi^*[V]=0$（[線束との交叉のChow群への降下](../CYC5/index.md#thm-cyc5-rational)の自明線束の零作用）。整数線形に拡張すれば任意の $\alpha$ について $\xi^2\pi^*\alpha=0$ です。定義式から
+階数2の自明束でも係数の判定を確認できます。$E=\mathcal O_X^2$ なら二つの座標切断の零点は互いに素な超平面です。まず $a_2=0$ を選ぶと $\xi\pi^*[V]=[V\times\{[1:0]\}]$（[局所長表示](../CYC5/index.md#prop-cyc5-local-length)で係数1）、二番目の座標切断（$a_1$）はその上で消えず線束を自明化するので $\xi^2\pi^*[V]=0$（[線束との交叉のChow群への降下](../CYC5/index.md#thm-cyc5-rational)の自明線束の零作用）。整数線形に拡張すれば任意の $\alpha$ について $\xi^2\pi^*\alpha=0$ です。定義式から
 $$
 \xi\pi^*(c_1(E)\alpha)-\pi^*(c_2(E)\alpha)=0.
 $$
@@ -270,7 +274,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-局所自明化で確認すると $\mathbb P(f^*E)=Y\times_X\mathbb P(E)$ であり、商線束は元の商線束の引き戻しです。誘導射を $F:\mathbb P(f^*E)\to\mathbb P(E)$、射影を $\pi'$、商線束演算を $\xi'$ とします。[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RA)と[線束演算との両立性](https://stacks.math.columbia.edu/tag/02SS)により
+局所自明化で確認すると $\mathbb P(f^*E)=Y\times_X\mathbb P(E)$ であり、商線束は元の商線束の引き戻しです。誘導射を $F:\mathbb P(f^*E)\to\mathbb P(E)$、射影を $\pi'$、商線束演算を $\xi'$ とします。[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)と[線束演算との両立性](https://stacks.math.columbia.edu/tag/02SS)により
 $$
 F^*\xi^{r-i}\pi^*(c_i(E)\alpha)
 =(\xi')^{r-i}(\pi')^*(f^*c_i(E)\alpha).
@@ -351,7 +355,7 @@ $$
 \prod_{j=2}^r(\xi-D_{\pi^*L_j})i_*\rho^*\alpha
 =i_*\prod_{j=2}^r(\xi_Q-D_{\rho^*L_j})\rho^*\alpha.
 $$
-$Q$ は $L_2,\ldots,L_r$ を商とする濾過を持ちます。帰納法でそのChern多項式は対応する積です。$i$ 個の線束演算の積の和を $e_i^{Q}$（$e_0^Q=\mathrm{id}$）と書けば、帰納法により $e_i^Q=c_i(Q)$ です。[線束演算と平坦引き戻しとの両立性](https://stacks.math.columbia.edu/tag/02SS)を使い、残りの積を展開すると
+$Q$ は $L_2,\ldots,L_r$ を商とする濾過を持ちます。帰納法でそのChern多項式は対応する積です。$L_2,\ldots,L_r$ から異なる $i$ 個を選んだ線束演算の積を全て足したものを $e_i^{Q}$（$e_0^Q=\mathrm{id}$）と書けば、帰納法により $e_i^Q=c_i(Q)$ です。[線束演算と平坦引き戻しとの両立性](https://stacks.math.columbia.edu/tag/02SS)を使い、残りの積を展開すると
 $$
 \begin{aligned}
 \prod_{j=2}^r(\xi_Q-D_{\rho^*L_j})\rho^*\alpha
@@ -418,7 +422,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$E'$ と $E''$ の両方が濾過を持つように、まず $E'$ の旗束、次にその上へ引き戻した $E''$ の旗束を作ります。階数0ならその段は不要です。合成 $q:Y\to X$ は[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RA)により一定相対次元の平坦射であり、各段の[ファイバー次数](#lem-cyc6-fiber-push)が左逆を与えるので $q^*$ は単射です。
+$E'$ と $E''$ の両方が濾過を持つように、まず $E'$ の旗束、次にその上へ引き戻した $E''$ の旗束を作ります。階数0ならその段は不要です。合成 $q:Y\to X$ は[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)により一定相対次元の平坦射であり、各段の[ファイバー次数](#lem-cyc6-fiber-push)が左逆を与えるので $q^*$ は単射です。
 
 短完全列は局所的に分裂しているので引き戻しても完全です。
 
@@ -428,7 +432,7 @@ $q^*E'$ の濾過を先に取り、続いて $q^*E''$ の濾過の各部分束�
 
 従って $q^*E$ は二つの濾過をつないだ濾過を持ちます。
 
-[線束の濾過による公式](#thm-cyc6-line-filtration)を三つの束に適用すると、$c_t(q^*E)$ は二つの線束演算の積を連結した多項式になり、
+[線束の濾過による公式](#thm-cyc6-line-filtration)を三つの束に適用すると、$c_t(q^*E)$ は二つの濾過の線束演算を順に並べた積になり、
 $$
 c_t(q^*E)=c_t(q^*E')c_t(q^*E'')
 $$
