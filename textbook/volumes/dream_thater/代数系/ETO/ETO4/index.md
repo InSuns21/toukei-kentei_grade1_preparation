@@ -77,7 +77,7 @@ $$
 
 <!-- definition-example-start: def-eto4-etale-cohomology -->
 
-**定義の確認**。$X=\operatorname{Spec}k$、$k$ を代数閉体とします。[エタール射の局所標準形](../ETO1/index.md#thm-eto1-standard-etale) とその証明で用いた局所表示を使うと、各点は有限エタール $k$-代数のスペクトルの開近傍に入ります。[体上の有限エタール代数の分類](../ETO2/index.md#thm-eto2-field-algebra) により、その近傍は $\operatorname{Spec}k$ の有限個のコピーです。従って各点は開で、任意のエタール対象 $U$ は点の直和（無限個でもよい）です。[層条件](../ETO3/index.md#thm-eto3-cover-sheaf-test) では異なる点の交差が空なので、切断は各点の値の直積になります。
+**定義の確認**。$X=\operatorname{Spec}k$、$k$ を代数閉体とします。エタール射の局所標準形（Stacks Project, [Lemma 29.37.14](https://stacks.math.columbia.edu/tag/02GH)）と [標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) を使うと、各点は有限エタール $k$-代数のスペクトルの開近傍に入ります。[体上の有限エタール代数の分類](../ETO2/index.md#thm-eto2-field-algebra) により、その近傍は $\operatorname{Spec}k$ の有限個のコピーです。従って各点は開で、任意のエタール対象 $U$ は点の直和（無限個でもよい）です。[層条件](../ETO3/index.md#thm-eto3-cover-sheaf-test) では異なる点の交差が空なので、切断は各点の値の直積になります。
 
 $$
 F(U)\simeq\prod_{u\in U}F(X).
@@ -224,7 +224,7 @@ $$
 
 とします。横に一段進むと縦の符号が逆になるため、二つの混合項が相殺して $D^2=0$ です。
 
-横に先に計算すると、各 $I^q$ は入射層なので上記 Lemma 21.10.2 により横のコホモロジーは $p=0$ の $I^q(X)$ のみです。縦に先に計算すると、エタール対象 $V$ 上の制限は入射性を保つ（Stacks Project, [§21.7](https://stacks.math.columbia.edu/tag/03AX)）ので、$I^\bullet(V)$ のコホモロジーは $H^q_{\mathrm{et}}(V,F|_V)$ です。アーベル群の直積は核と像を成分ごとに取れるため、仮定により縦の正次数は零、次数0は $\check C^p(\mathcal U,F)$ です。
+横に先に計算すると、各 $I^q$ は入射層なので上記 Lemma 21.10.2 により横のコホモロジーは $p=0$ の $I^q(X)$ のみです。縦に先に計算すると、エタール対象 $V$ 上の制限は入射性を保つ（Stacks Project, [Lemma 21.7.1](https://stacks.math.columbia.edu/tag/03F3)）ので、$I^\bullet(V)$ のコホモロジーは $H^q_{\mathrm{et}}(V,F|_V)$ です。アーベル群の直積は核と像を成分ごとに取れるため、仮定により縦の正次数は零、次数0は $\check C^p(\mathcal U,F)$ です。
 
 従って増大射による二つの複体の写像
 
