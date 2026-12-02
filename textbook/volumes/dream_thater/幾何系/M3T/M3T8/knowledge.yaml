@@ -1,0 +1,51 @@
+chapter: M3T8
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T7, GEO15, GEO16]
+forward_references: []
+concepts:
+  - id: m3t.homogeneous-model
+    name: "完備単連結な等質模型"
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-manifold, geometry.riemannian-isometry, geometry.riemannian-metric-completeness, topology.simply-connected]
+  - id: m3t.geometric-quotient
+    name: "模型の幾何的商"
+    kind: definition
+    introduction: formal
+    requires: [m3t.homogeneous-model, algebra.group-action, topology.compact-space, topology.quotient-topology-map]
+  - id: m3t.metric-quotient
+    name: "幾何的商の計量と基本群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.geometric-quotient, m3t.free-finite-quotient, atop.universal-cover, atop.path-lifting, atop.lift-endpoint-invariance, geometry.riemannian-distance-topology]
+  - id: m3t.eight-geometries
+    name: "Thurston の八幾何の分類"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.homogeneous-model, m3t.geometric-quotient]
+  - id: m3t.product-curvature
+    name: "直積模型の断面曲率"
+    kind: proposition
+    introduction: formal
+    requires: [geometry.sectional-curvature, geometry.riemann-curvature-operator, geometry.riemannian-metric]
+  - id: m3t.nil-model
+    name: "Nil 模型"
+    kind: definition
+    introduction: formal
+    requires: [m3t.homogeneous-model, algebra.group, geometry.riemannian-metric]
+  - id: m3t.nil-compact-quotient
+    name: "Nil の左移動と整数群によるコンパクト商"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.nil-model, m3t.geometric-quotient]
+  - id: m3t.sol-model
+    name: "Sol 模型"
+    kind: definition
+    introduction: formal
+    requires: [m3t.homogeneous-model, algebra.group, geometry.riemannian-metric]
+  - id: m3t.sol-compact-quotient
+    name: "Sol のトーラス束によるコンパクト商"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.sol-model, m3t.geometric-quotient]
