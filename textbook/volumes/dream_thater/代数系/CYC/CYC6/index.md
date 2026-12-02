@@ -22,7 +22,7 @@ $D_L^j$ はその $j$ 回の合成（零回は恒等写像）を意味します�
 
 点 $x\in X$ の[剰余体](../../AG/AG3-01/index.md#def-ag3-01-residue-field)を $\kappa(x)$ と書きます。$E_x$ はこの講では層の茎ではなく、その茎を $\kappa(x)$ 上へ移したファイバー（階数 $r$ のベクトル空間）を表します。各点で $E_x$ から $\kappa(x)$ 上の一次元空間への全射を考えます。
 
-商直線とはその全射の行き先であり、行き先の同型で移り合う全射は同じ選択です。
+商直線とはその全射の行き先であり、行き先の同型で移り合う全射は同じ選択です。ここではまず $\kappa(x)$ 有理点を説明しています。射影空間をスキームとして作ると、任意の体拡大 $K/\kappa(x)$ 上でも、$E_x\otimes_{\kappa(x)}K$ から $K$ 上の商直線への全射を同じ同次座標で表せます。
 
 局所基底 $e_1,\ldots,e_r$ に対し、商直線の基底 $q$ を一つ選び、全射 $u$ の値を $u(e_j)=a_jq$ と書きます。ファイバーの元 $v=\sum_j v_je_j$ に対し
 $$
@@ -36,7 +36,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（商直線の射影束）**
-> $X$ 上の階数 $r\ge1$ の代数的ベクトル束 $E$ に対し、各局所自明化 $U$ の上で $U\times\mathbb P^{r-1}_k$ を取り、基底変換に対応する商直線の座標変換で貼り合わせた束を $\pi:\mathbb P(E)\to X$ と呼ぶ。各点が選んだ商直線をファイバーに持つ線束を $\mathcal O_{\mathbb P(E)}(1)$ とし、標準全射を
+> $X$ 上の階数 $r\ge1$ の代数的ベクトル束 $E$ に対し、各局所自明化 $U$ の上で $U\times\mathbb P^{r-1}_k$ を取り、基底変換に対応する商直線の座標変換で貼り合わせた束を $\pi:\mathbb P(E)\to X$ と呼ぶ。点 $y\in\mathbb P(E)$ が選んだ $\kappa(y)$ 上の商直線をファイバーに持つ線束を $\mathcal O_{\mathbb P(E)}(1)$ とし、標準全射を
 $$
 \pi^*E\twoheadrightarrow\mathcal O_{\mathbb P(E)}(1)
 $$
@@ -87,7 +87,7 @@ $$
 $$
 g^*D_L=D_{g^*L}g^*
 $$
-です。前者は逆像の重複度と体次数の両立性、後者は線束の有理切断の因子と平坦な逆像の両立性です。両式はサイクルの次元添字に平坦射の相対次元を加えるもので、一般の交叉積の存在は仮定していません。さらに一定相対次元の平坦射 $u:A\to B$、$v:B\to C$ について、[Stacks Project, Lemma 42.14.3](https://stacks.math.columbia.edu/tag/02RD) により $(v\circ u)^*=u^*v^*$ であり、相対次元は加算されます。これらの等式は[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational)および[平坦pullbackと有理同値](../CYC3/index.md#thm-cyc3-pull-rational)によりChow群でも使えます。
+です。前者は逆像の重複度と体次数の両立性、後者は線束の有理切断の因子と平坦な逆像の両立性です。平坦射の相対次元を $s$ とすると、次元 $d$ の入力に対する第一式の出力は $CH_{d+s}(X')$、第二式の出力は $CH_{d+s-1}(X')$ です。第二式では線束との交叉が次元をさらに一つ下げます。一般の交叉積の存在は仮定していません。さらに一定相対次元の平坦射 $u:A\to B$、$v:B\to C$ について、[Stacks Project, Lemma 42.14.3](https://stacks.math.columbia.edu/tag/02RD) により $(v\circ u)^*=u^*v^*$ であり、相対次元は加算されます。これらの等式は[固有pushforwardと有理同値](../CYC3/index.md#thm-cyc3-push-rational)および[平坦pullbackと有理同値](../CYC3/index.md#thm-cyc3-pull-rational)によりChow群でも使えます。
 
 <a id="lem-cyc6-fiber-push"></a>
 
@@ -274,7 +274,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-局所自明化で確認すると $\mathbb P(f^*E)=Y\times_X\mathbb P(E)$ であり、商線束は元の商線束の引き戻しです。誘導射を $F:\mathbb P(f^*E)\to\mathbb P(E)$、射影を $\pi'$、商線束演算を $\xi'$ とします。[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)と[線束演算との両立性](https://stacks.math.columbia.edu/tag/02SS)により
+局所自明化で確認すると $\mathbb P(f^*E)=Y\times_X\mathbb P(E)$ であり、商線束は元の商線束の引き戻しです。引き戻し先では同じ商座標を使い、貼り合わせ行列の係数のみを $f$ に沿って引き戻すためです。誘導射を $F:\mathbb P(f^*E)\to\mathbb P(E)$、射影を $\pi'$、商線束演算を $\xi'$ とします。[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)と[線束演算との両立性](https://stacks.math.columbia.edu/tag/02SS)により
 $$
 F^*\xi^{r-i}\pi^*(c_i(E)\alpha)
 =(\xi')^{r-i}(\pi')^*(f^*c_i(E)\alpha).
@@ -422,7 +422,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$E'$ と $E''$ の両方が濾過を持つように、まず $E'$ の旗束、次にその上へ引き戻した $E''$ の旗束を作ります。階数0ならその段は不要です。合成 $q:Y\to X$ は[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)により一定相対次元の平坦射であり、各段の[ファイバー次数](#lem-cyc6-fiber-push)が左逆を与えるので $q^*$ は単射です。
+$E'$ と $E''$ の両方が濾過を持つように、まず $E'$ の旗束、次にその上へ引き戻した $E''$ の旗束を作ります。階数0または1ならその段は不要です。階数0の束のChern多項式は定義により $1$ であり、濾過の積を空積とすれば同じ式が成り立ちます。合成 $q:Y\to X$ は[平坦引き戻しの合成](https://stacks.math.columbia.edu/tag/02RD)により一定相対次元の平坦射であり、各段の[ファイバー次数](#lem-cyc6-fiber-push)が左逆を与えるので $q^*$ は単射です。
 
 短完全列は局所的に分裂しているので引き戻しても完全です。
 
@@ -432,7 +432,7 @@ $q^*E'$ の濾過を先に取り、続いて $q^*E''$ の濾過の各部分束�
 
 従って $q^*E$ は二つの濾過をつないだ濾過を持ちます。
 
-[線束の濾過による公式](#thm-cyc6-line-filtration)を三つの束に適用すると、$c_t(q^*E)$ は二つの濾過の線束演算を順に並べた積になり、
+正の階数の束には[線束の濾過による公式](#thm-cyc6-line-filtration)を適用し、階数0の束には上の空積の規約を使うと、$c_t(q^*E)$ は二つの濾過の線束演算を順に並べた積になり、
 $$
 c_t(q^*E)=c_t(q^*E')c_t(q^*E'')
 $$
