@@ -28,7 +28,22 @@ $$
 <!-- definition-example-start: def-m3t7-free-finite-action -->
 **定義の確認**
 
-$X=S^3=\{x\in\mathbb R^4:\|x\|=1\}$ とし、実4次元空間の標準基底に関する単位行列を $I$ と書き、$G=\{I,-I\}$ を行列の積で群とします。球面の滑らかな構造は[球面の標準滑らかな構造](../../GEO/GEO1/index.md#prop-geo1-sphere-smooth)によります。$I$ は恒等写像で、$(-I)^2=I$ です。列ベクトル $x$ に対して作用を行列積 $gx$ で定めます。$\|gx\|=\|x\|=1$ なので球面を球面へ送り、$Ix=x$ と $(gh)x=g(hx)$ が成立します。各行列は滑らかな線形写像で、自分自身が逆写像なので球面への制限も微分同相です。
+実4次元空間の標準基底に関する単位行列を $I$ と書き、次の球面と行列群を考えます。
+
+$$
+X=S^3=\{x\in\mathbb R^4:\|x\|=1\},
+\qquad G=\{I,-I\}.
+$$
+
+球面の滑らかな構造は[球面の標準滑らかな構造](../../GEO/GEO1/index.md#prop-geo1-sphere-smooth)によります。$I$ は恒等写像で、$(-I)^2=I$ なので行列の積で二元群になります。
+
+列ベクトル $x$ に対して作用を行列積 $gx$ で定めます。$\|gx\|=\|x\|=1$ なので球面を球面へ送ります。また
+
+$$
+Ix=x,\qquad (gh)x=g(hx)
+$$
+
+が成立します。各行列は滑らかな線形写像で、自分自身が逆写像なので球面への制限も微分同相です。
 
 非単位元が点を固定すると $-x=x$、すなわち $x=0$ となりますが、$0$ は球面に含まれません。従って自由です。
 <!-- definition-example-end -->
@@ -196,7 +211,15 @@ $$
 $$
 \langle Au,Av\rangle=(Au)^{\mathsf T}Av=u^{\mathsf T}A^{\mathsf T}Av
 $$
-となります。従って $A^{\mathsf T}A=I$ なら内積を保ちます。逆に内積を保つなら標準基底の各対を $u,v$ に代入して $A^{\mathsf T}A=I$ を得ます。さらに [ベクトル空間の向き](../../GEO/GEO8/index.md#def-geo8-vector-space-orientation) の判定により $\det A=1$ なら周囲の実4次元空間の向きも保ちます。この二条件を満たす行列全体を特殊直交群 $SO(4)$ と書きます。積と逆行列も二条件を満たすので群です。
+となります。従って $A^{\mathsf T}A=I$ なら内積を保ちます。逆に内積を保つなら標準基底の各対を $u,v$ に代入して $A^{\mathsf T}A=I$ を得ます。
+
+さらに [ベクトル空間の向き](../../GEO/GEO8/index.md#def-geo8-vector-space-orientation) の判定により $\det A=1$ なら周囲の実4次元空間の向きも保ちます。本講ではこの二条件を満たす実行列の集合を
+
+$$
+SO(4)=\{A\in\mathbb R^{4\times4}:A^{\mathsf T}A=I,\ \det A=1\}
+$$
+
+と書きます。単位行列を含み、積と逆行列も二条件を満たすので、行列の積に関して群です。
 
 球面の向きは[境界向き](../../GEO/GEO8/index.md#def-geo8-boundary-orientation)の規約で、外向き法線 $x$ と接空間の基底の順序から決めるので、$A$ が $x$ を $Ax$ に送るとき接空間の向きも保ちます。
 
@@ -284,7 +307,7 @@ R_\theta=
 \sin\theta&\cos\theta
 \end{pmatrix}.
 $$
-実際、積の実部と虚部は $x\cos\theta-y\sin\theta$ と $x\sin\theta+y\cos\theta$ です。$R_\theta^{\mathsf T}R_\theta=I_2$、$\det R_\theta=\cos^2\theta+\sin^2\theta=1$ なので、二つの回転を対角ブロックとする実4次行列 $T$ は $SO(4)$ に属します。
+実際、積の実部と虚部は $x\cos\theta-y\sin\theta$ と $x\sin\theta+y\cos\theta$ です。2次単位行列を $I_2$ と書くと $R_\theta^{\mathsf T}R_\theta=I_2$、$\det R_\theta=\cos^2\theta+\sin^2\theta=1$ なので、二つの回転を対角ブロックとする実4次行列 $T$ は $SO(4)$ に属します。
 
 $T^p=I$ であり、第1成分により $T^k=I$ なら $p$ は $k$ を割り切るので、生成する群 $G$ の位数は $p$ です。
 
