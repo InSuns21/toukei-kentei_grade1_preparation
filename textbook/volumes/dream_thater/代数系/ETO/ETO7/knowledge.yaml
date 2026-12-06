@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [ETO5, ETO2]
 forward_references: []
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
 concepts:
   - id: etale.field-frobenii
     name: "有限体の算術・幾何Frobenius"
