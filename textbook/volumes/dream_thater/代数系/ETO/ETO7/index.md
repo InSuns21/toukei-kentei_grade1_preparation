@@ -8,7 +8,11 @@
 
 [相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により有限拡大 $\mathbb F_{q^d}$ 上で $q$ 乗写像は位数 $d$ の自己同型です。任意の $a\in K$ は有限拡大に属し、それらの上の写像は制限と両立するので、合併 $K$ 上でも自己同型になります。
 
-[有限体拡大は分離的かつ正規](../../FLD/FLD3/index.md#cor-fld3-finite-extension-separable-normal) なので、ここでは分離閉包と代数閉包 $K$ が一致します。[絶対 Galois 群](../ETO2/index.md#def-eto2-absolute-galois) の元、すなわち $k$ を各点で固定する $K$ の体自己同型として、その写像と逆写像を区別します。写像の積 $\sigma\tau$ は $\sigma\circ\tau$（右から先に作用）、冪は写像の反復を表します。
+[有限体拡大は分離的かつ正規](../../FLD/FLD3/index.md#cor-fld3-finite-extension-separable-normal) なので、ここでは分離閉包と代数閉包 $K$ が一致します。
+
+[絶対 Galois 群](../ETO2/index.md#def-eto2-absolute-galois) の元、すなわち $k$ を各点で固定する $K$ の体自己同型として、その写像と逆写像を区別します。
+
+写像の積 $\sigma\tau$ は $\sigma\circ\tau$（右から先に作用）、冪は写像の反復を表します。
 
 <a id="def-eto7-field-frobenii"></a>
 
@@ -29,7 +33,19 @@ $$
 u^4=u^2+u,\qquad (u^2+u)^2=u^4+u^2=u.
 $$
 
-従って $\phi_2(u)=u^2$、$\gamma_2(u)=u^2+u$。二つの写像は係数0,1を固定し、和・積を保つ体自己同型です。$E$ の各元は一意に $a+bu+cu^2$（$a,b,c\in\mathbb F_2$）と書けるので、係数と $u$ での値が決まれば写像全体が決まります。上の計算から $\phi_2(\gamma_2(u))=u$ となり、全単射性と合わせて二つの制限が互いに逆であることが分かります。しかも $u^2$ と $u^2+u$ は異なるので同じ写像ではありません。$u$ の軌道は $u,u^2,u^2+u$ の三元からなります。
+従って
+
+$$
+\phi_2(u)=u^2,\qquad \gamma_2(u)=u^2+u.
+$$
+
+二つの写像は係数0,1を固定し、和・積を保つ体自己同型です。$E$ の各元は一意に $a+bu+cu^2$（$a,b,c\in\mathbb F_2$）と書けるので、係数と $u$ での値が決まれば写像全体が決まります。
+
+上の計算から $\phi_2(\gamma_2(u))=u$ となり、全単射性と合わせて二つの制限が互いに逆であることが分かります。しかも $u^2$ と $u^2+u$ は異なるので同じ写像ではありません。軌道は次の三元からなります。
+
+$$
+u\longmapsto u^2\longmapsto u^2+u\longmapsto u.
+$$
 <!-- definition-example-end -->
 
 次数2の拡大上だけなら自己同型の位数が2で逆元と一致します。このため、次数2の例だけでは二つの規約の取り違えを発見できません。
@@ -63,7 +79,11 @@ $a$ に $q$ 乗写像を $m$ 回作用させると、帰納的に $(a^{q^{m-1}})
 
 ## 2. 点を動かすスキームの射
 
-体自己同型とは別に、$k$ 上のスキーム $X$ 自身にも $q$ 乗から生じる射があります。アフィン開集合 $\operatorname{Spec} A$ では $a\mapsto a^q$ が環準同型です。[アフィンスキームの射と環準同型の対応](../../AG/AG3-03/index.md#thm-ag3-03-affine-fully-faithful) では、射 $g$ が誘導する環写像を $g^\sharp$ と書き、矢印が逆向きになります。[基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change) により係数を $k$ から $K$ へ移すと、[アフィンスキームのファイバー積](../../AG/AG3-05/index.md#thm-ag3-05-affine-product) から環は $A\otimes_k K$ になります。
+体自己同型とは別に、$k$ 上のスキーム $X$ 自身にも $q$ 乗から生じる射があります。アフィン開集合 $\operatorname{Spec} A$ では $a\mapsto a^q$ が環準同型です。
+
+[アフィンスキームの射と環準同型の対応](../../AG/AG3-03/index.md#thm-ag3-03-affine-fully-faithful) では、射 $g$ が誘導する環写像を $g^\sharp$ と書き、矢印が逆向きになります。
+
+[基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change) により係数を $k$ から $K$ へ移すと、[アフィンスキームのファイバー積](../../AG/AG3-05/index.md#thm-ag3-05-affine-product) から環は $A\otimes_k K$ になります。
 
 標数 $p$ で二項係数が消えることを $f$ 回使うと $(a+b)^q=a^q+b^q$、また $(ab)^q=a^qb^q$ です。$k$ の元は固定されるため $k$-代数準同型になります。
 
@@ -82,7 +102,9 @@ F^\sharp(a\otimes c)=a^q\otimes c
 $$
 <!-- formal-statement-end -->
 
-貼り合わせが可能な理由は、局所化で $(a/s)^q=a^q/s^q$ となり、素イデアル $\mathfrak p$ に対し $a^q\in\mathfrak p$ と $a\in\mathfrak p$ が同値なので各開集合を保つためです。基底変換の環表示は $k$ の元の $q$ 乗が元と等しいことからテンソル積上で定まります。
+貼り合わせが可能な理由は、局所化で $(a/s)^q=a^q/s^q$ となり、素イデアル $\mathfrak p$ に対し $a^q\in\mathfrak p$ と $a\in\mathfrak p$ が同値なので各開集合を保つためです。
+
+基底変換の環表示は $k$ の元の $q$ 乗が元と等しいことからテンソル積上で定まります。
 
 <!-- definition-example-start: def-eto7-scheme-frobenius -->
 **定義の確認**。$X=\mathbb A^1_k=\operatorname{Spec}k[t]$ とします。基底変換した環 $K[t]$ において
@@ -120,7 +142,9 @@ $$
 > を与える。
 <!-- formal-statement-end -->
 
-ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。$X(K)$ は $X_K$ の $K$-値点と同一視し、$F^m(x)$ は $F^m\circ x$ を表します。有限型ならアフィン開集合で有限個の座標を使えます。固定されるとは、それぞれの座標が $q^m$ 乗で固定されることです。
+ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。特に $X(K)$ は基底変換後のスキームの $K$-値点と同一視します。
+
+$F^m(x)$ は $F^m\circ x$ を表します。有限型ならアフィン開集合で有限個の座標を使えます。固定されるとは、それぞれの座標が $q^m$ 乗で固定されることです。
 
 <!-- proof-start -->
 ### 証明
@@ -131,7 +155,9 @@ $$
 a\longmapsto h(a^{q^m})=h(a)^{q^m}.
 $$
 
-従って固定点であることは全ての $a\in A$ について $h(a)^{q^m}=h(a)$ となることと同値です。[有限体拡大でのFrobeniusの冪](#prop-eto7-extension-power) により、これは $h(A)\subset k_m$ と同値です。$h$ の値域を $k_m$ に制限した準同型は一意であり、逆にその準同型を $K$ へ合成すれば固定点になります。
+従って固定点であることは全ての $a\in A$ について $h(a)^{q^m}=h(a)$ となることと同値です。
+
+[有限体拡大でのFrobeniusの冪](#prop-eto7-extension-power) により、これは $h(A)\subset k_m$ と同値です。$h$ の値域を $k_m$ に制限した準同型は一意であり、逆にその準同型を $K$ へ合成すれば固定点になります。
 
 一般の $X$ では点の像を含むアフィン開集合を取ります。体に値を持つ点は像を含む任意の開集合を経由します。スペクトルの点と環準同型の対応は、アフィン開集合に制限して用いています。上で作った $k_m$ に値を持つ点の像も同じ素イデアル（準同型の核）なので、二つの開集合から得た点は交わりのアフィン近傍で一致します。従って局所の対応が全体でも一意に定まります。
 <!-- proof-end -->
@@ -142,7 +168,9 @@ $$
 
 有限型スキームの閉点 $P$（一点集合が閉集合になる点）の [剰余体](../../AG/AG3-01/index.md#def-ag3-01-residue-field) $\kappa(P)$ は基底体の有限拡大です（Zariski の補題、[Stacks Project, Theorem 10.34.1 (1)](https://stacks.math.columbia.edu/tag/00FV)）。アフィン開で見ると、点は極大イデアルに対応し、その商が有限生成の体だからです。ここで閉点の次数を $d=[\kappa(P):k]$ と書きます。
 
-次数 $d$ の閉点が $K$ に値を持つ点にどう分かれるかは、[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) で扱った埋め込みの集合で計算できます。ただし一般の $X$ 自身が有限エタールという仮定は置きません。閉点を表す $\operatorname{Spec}\kappa(P)$ に限ってこの計算を行います。
+次数 $d$ の閉点が $K$ に値を持つ点にどう分かれるかは、[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) で扱った埋め込みの集合で計算できます。
+
+ただし一般の $X$ 自身が有限エタールという仮定は置きません。閉点を表す $\operatorname{Spec}\kappa(P)$ に限ってこの計算を行います。
 
 <a id="thm-eto7-closed-point-count"></a>
 
@@ -165,9 +193,13 @@ $$
 
 体 $K$ に値を持つ点の像は閉点です。実際、アフィン開で $A$ の有限個の生成元の像は有限拡大に含まれるので、$h(A)$ は有限整域で体です。従って核は極大イデアルです。任意の像を含むアフィン開で閉点となるため、全体でも閉点です。
 
-像を $P$ に固定すれば、[体値点と素点](../../AG/AG3-01/index.md#prop-ag3-01-field-points) により、点は $\kappa(P)\to K$ の $k$-埋め込みと一対一に対応します。アフィン開で核が $\mathfrak p$ のとき、$A\to A/\mathfrak p=\kappa(P)\hookrightarrow K$ と分解するためです。
+像を $P$ に固定すれば、[体値点と素点](../../AG/AG3-01/index.md#prop-ag3-01-field-points) により、点は $\kappa(P)\to K$ の $k$-埋め込みと一対一に対応します。
 
-$\kappa(P)$ は $\mathbb F_{q^d}$ と同型で、[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) と [有限 Galois 拡大の Galois 群の位数](../../FLD/FLD4/index.md#cor-fld4-galois-order-degree) から埋め込みは $d$ 個あり、任意の一つに $\phi_q$ の $0,\ldots,d-1$ 乗を合成して全てを得ます。従って長さ $d$ の軌道です。
+アフィン開で核が $\mathfrak p$ のとき、$A\to A/\mathfrak p=\kappa(P)\hookrightarrow K$ と分解するためです。
+
+$\kappa(P)$ は $\mathbb F_{q^d}$ と同型で、[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) と [有限 Galois 拡大の Galois 群の位数](../../FLD/FLD4/index.md#cor-fld4-galois-order-degree) から埋め込みは $d$ 個あります。
+
+任意の一つに $\phi_q$ の $0,\ldots,d-1$ 乗を合成して全てを得ます。従って長さ $d$ の軌道です。
 
 $F^m$ はこの軌道を $m$ 個分ずらします。$d\mid m$ なら全点、そうでなければ一点も固定しません。[Frobeniusの固定点と有理点](#thm-eto7-rational-fixed) によって各軌道の寄与を足せば公式が従います。
 
@@ -202,7 +234,13 @@ $$
 
 従って $P^*e_i=e_{i-1}$。点を前へ動かしても、関数の支持は後ろへ動きます。ここでは有限個の座標からなる加群だけを用いており、測度や確率の構造は不要です。これが反変性です。
 
-$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考えます。$R$ は係数環、$\underline R$ はそれに対応する [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) です。有限個の点の非交和なら各成分で一つの値を選べるので、零次コホモロジー（大域切断）は上の関数加群になります。一般のアーベル群のエタール層 $\mathcal F$ も考え、基底変換の射を $\pi:X_K\to X$、逆像層を $\mathcal F_K=\pi^{-1}\mathcal F$ と書きます。射 $g$ によるコホモロジーの引き戻し $g^*$ は、一般には係数も $g^{-1}\mathcal F_K$ に移すことに注意します。
+$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考えます。$R$ は係数環、$\underline R$ はそれに対応する [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) です。
+
+有限個の点の非交和なら各成分で一つの値を選べるので、零次コホモロジー（大域切断）は上の関数加群になります。
+
+一般のアーベル群のエタール層 $\mathcal F$ も考え、基底変換の射を $\pi:X_K\to X$、逆像層を $\mathcal F_K=\pi^{-1}\mathcal F$ と書きます。
+
+射 $g$ によるコホモロジーの引き戻し $g^*$ は、一般には係数も $g^{-1}\mathcal F_K$ に移すことに注意します。
 
 $\sigma\in G_k$ に対し $s_\sigma=\mathrm{id}_X\times\operatorname{Spec}(\sigma)$ と置きます。アフィン開の環上では $a\otimes c\mapsto a\otimes\sigma(c)$ です。体の自己同型は環の矢印であり、スペクトルの矢印とは逆順です。
 
@@ -234,7 +272,11 @@ $$
 恒等元は恒等写像になり、$\sigma^{-1}$ の作用が逆写像になるので群作用です。
 
 <!-- definition-example-start: def-eto7-galois-action -->
-**定義の確認**。$X=\operatorname{Spec}\mathbb F_{q^3}$ とし、定数係数 $R$ を取ります。[体上の有限エタール代数の分類](../ETO2/index.md#thm-eto2-field-algebra) と [体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により、$K$ 上では三つの点に分かれます。一つの $k$-埋め込み $h_0:\mathbb F_{q^3}\hookrightarrow K$ を選び、三点を $h_j=\phi_q^j\circ h_0$（$j$ は法3）で番号付けします。$s_{\phi_q}$ は $K$ 上の射ではないので、ここでは三つの連結成分の置換を考えます。
+**定義の確認**。$X=\operatorname{Spec}\mathbb F_{q^3}$ とし、定数係数 $R$ を取ります。[体上の有限エタール代数の分類](../ETO2/index.md#thm-eto2-field-algebra) と [体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により、$K$ 上では三つの点に分かれます。
+
+一つの $k$-埋め込み $h_0:\mathbb F_{q^3}\hookrightarrow K$ を選び、三点を $h_j=\phi_q^j\circ h_0$（$j$ は法3）で番号付けします。
+
+$s_{\phi_q}$ は $K$ 上の射ではないので、ここでは三つの連結成分の置換を考えます。
 
 成分 $h_j$ の評価準同型は $a\otimes c\mapsto h_j(a)c$ です。これに環写像 $s_{\phi_q}^\sharp$ を前合成すると $h_j(a)\phi_q(c)$ となります。一般の環の元は有限和 $\sum_r a_r\otimes c_r$ です。評価の結果に体自己同型 $\phi_q^{-1}$ を施しても零かどうかは変わらず、
 
@@ -245,7 +287,15 @@ $$
 
 右辺は成分 $h_{j-1}$ での評価です。従って二つの評価準同型の核が一致します。よって成分は $j\mapsto j-1$ です。
 
-零次群 $R^3$ 上の引き戻しでは、成分の置換 $j\mapsto j-1$ に対して $(s_{\phi_q}^*e_i)(h_j)=e_i(h_{j-1})$ となります。これは $j=i+1$ のときだけ1なので、標準基底 $e_i$ が $e_{i+1}$ に移ります。恒等元は全ての $e_j$ を固定し、$\phi_q$ の三乗は全ての $e_j$ を元に戻します。一般の $\sigma$ もこの三次拡大への制限で決まり、合成は添字の加算になるため上の左作用の条件を満たします。
+零次群 $R^3$ 上の引き戻しでは、成分の置換 $j\mapsto j-1$ に対して
+
+$$
+(s_{\phi_q}^*e_i)(h_j)=e_i(h_{j-1})
+$$
+
+となります。これは $j=i+1$ のときだけ1なので、標準基底 $e_i$ が $e_{i+1}$ に移ります。
+
+恒等元は全ての基底を固定し、$\phi_q$ の三乗は全ての基底を元に戻します。一般の $\sigma$ もこの三次拡大への制限で決まり、合成は添字の加算になるため上の左作用の条件を満たします。
 <!-- definition-example-end -->
 
 ### 4.1 幾何 Frobenius の作用と射の比較
@@ -338,7 +388,9 @@ $$
 $\mathbb F_3$ の三次拡大上で $\phi_3$ の逆元を冪で表せ。$\phi_3^2$ の逆元も求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[有限体の算術・幾何Frobenius](#def-eto7-field-frobenii) と [相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により $\phi_3$ の位数は3である。従って $\phi_3\phi_3^2=\phi_3^3=1$、逆元は $\phi_3^2$、すなわち $a\mapsto a^9$。$\phi_3^2$ の逆元は $\phi_3$ である。
+**詳細解答**。[有限体の算術・幾何Frobenius](#def-eto7-field-frobenii) と [相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により $\phi_3$ の位数は3である。
+
+従って $\phi_3\phi_3^2=\phi_3^3=1$、逆元は $\phi_3^2$、すなわち $a\mapsto a^9$。$\phi_3^2$ の逆元は $\phi_3$ である。
 
 ここでは三次拡大に制限した等式であり、代数閉包全体で $\phi_3^3=1$ とはならない。
 <!-- solution-end -->
@@ -479,7 +531,13 @@ $k=\mathbb F_2$、$X=\operatorname{Spec}\mathbb F_4\amalg\operatorname{Spec}\mat
 <!-- solution-start -->
 **詳細解答**。設問1。[閉点の次数別点数公式](#thm-eto7-closed-point-count) から $b_2=b_3=1$、他は0。$N_m=2\mathbf1_{2\mid m}+3\mathbf1_{3\mid m}$ なので順に $0,2,3,5$。
 
-設問2。[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により有限分離拡大は $K$ 上で埋め込みに対応する点に分かれる。[エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) の切断は成分ごとの値で決まるので、零次群は2点上の関数と3点上の関数の直和 $R^2\oplus R^3$。各軌道で埋め込み $h_0$ を一つ選び、点を $h_j=\phi_2^j\circ h_0$ で番号付けする（各軌道で添字は法 $d$）。点の写像 $F$ は $j\mapsto j+1$ である。各点に対応する標準基底を取ると [Frobenius射の引き戻しと幾何Galois作用](#thm-eto7-geometric-action) および引き戻しの計算から、幾何の作用は各軌道の基底ベクトルを $e_j\mapsto e_{j-1}$ に送る。従って行列は
+設問2。[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により有限分離拡大は $K$ 上で埋め込みに対応する点に分かれる。
+
+[エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) の切断は成分ごとの値で決まるので、零次群は2点上の関数と3点上の関数の直和 $R^2\oplus R^3$。
+
+各軌道で埋め込み $h_0$ を一つ選び、点を $h_j=\phi_2^j\circ h_0$ で番号付けする（各軌道で添字は法 $d$）。点の写像 $F$ は $j\mapsto j+1$ である。
+
+各点に対応する標準基底を取ると [Frobenius射の引き戻しと幾何Galois作用](#thm-eto7-geometric-action) および引き戻しの計算から、幾何の作用は各軌道の基底ベクトルを $e_j\mapsto e_{j-1}$ に送る。従って行列は
 
 $$
 D=\begin{pmatrix}P_2&0\\0&P_3\end{pmatrix},\quad
@@ -489,7 +547,13 @@ $$
 
 $P_d^m$ は各基底を $m$ 個分後ろに送る。$d\mid m$ なら恒等行列で跡 $d$、そうでなければ対角成分は全部0。よって $\operatorname{Tr}D^m$ は $N_m$ の法7での値で、四つの場合は $0,2,3,5$。
 
-設問3。各点の茎に同じ原始7乗根による基底を選ぶ。算術の係数作用は [有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) により2倍であり、幾何は4倍。各成分での切断を原始7乗根の指数 $v_j\in R$ で記す。[幾何ファイバーのGalois作用](#def-eto7-galois-action) の定義例で見たように、$s_{\phi_2}$ は成分 $j$ を $j-1$ に送る。従って成分 $j$ に引き戻される値は $v_{j-1}$ であり、その茎の元 $\zeta^{v_{j-1}}$ に体自己同型 $\phi_2$ を作用させると $\zeta^{2v_{j-1}}$ になる。算術の作用はこの二つを合成したものである。逆作用では成分の向きと係数の倍率をともに逆にする。
+設問3。各点の茎に同じ原始7乗根による基底を選ぶ。算術の係数作用は [有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) により2倍であり、幾何は4倍。
+
+各成分での切断を原始7乗根の指数 $v_j\in R$ で記す。[幾何ファイバーのGalois作用](#def-eto7-galois-action) の定義例で見たように、$s_{\phi_2}$ は成分 $j$ を $j-1$ に送る。
+
+従って成分 $j$ に引き戻される値は $v_{j-1}$ であり、その茎の元 $\zeta^{v_{j-1}}$ に体自己同型 $\phi_2$ を作用させると $\zeta^{2v_{j-1}}$ になる。
+
+算術の作用はこの二つを合成したものである。逆作用では成分の向きと係数の倍率をともに逆にする。
 
 $$
 \begin{aligned}
