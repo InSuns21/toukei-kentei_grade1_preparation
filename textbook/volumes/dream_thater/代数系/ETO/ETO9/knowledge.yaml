@@ -1,0 +1,51 @@
+chapter: ETO9
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO8, CYC10]
+forward_references: []
+concepts:
+  - id: etale.cup-product-properties
+    name: "エタールcup積の基本性質"
+    kind: theorem
+    introduction: formal
+    requires: [etale.l-adic-cohomology, etale.tate-twist, atop.cup-graded-commutativity]
+  - id: etale.compact-support-cohomology
+    name: "エタール固有支持コホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [etale.l-adic-cohomology, atop.compactly-supported-cohomology]
+  - id: etale.poincare-duality
+    name: "エタールPoincaré双対性"
+    kind: theorem
+    introduction: formal
+    requires: [etale.compact-support-cohomology, etale.cup-product-properties, atop.poincare-duality]
+  - id: etale.frobenius-dual-matrix
+    name: "Frobeniusと双対行列"
+    kind: proposition
+    introduction: formal
+    requires: [etale.poincare-duality, etale.frobenius-twist, etale.cup-product-properties]
+  - id: etale.kunneth-formula
+    name: "エタールKünneth公式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.cup-product-properties, atop.cohomology-kunneth]
+  - id: etale.exterior-product-sign
+    name: "エタール外積の積公式"
+    kind: proposition
+    introduction: formal
+    requires: [etale.kunneth-formula, etale.cup-product-properties]
+  - id: etale.cycle-class-map
+    name: "エタールサイクル類写像"
+    kind: theorem
+    introduction: formal
+    requires: [etale.first-chern, etale.poincare-duality, etale.cup-product-properties]
+  - id: etale.cycle-trace-evaluation
+    name: "サイクル類とトレースの評価公式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.cycle-class-map, etale.poincare-duality]
+  - id: etale.diagonal-class-expansion
+    name: "エタール対角類の双対基底展開"
+    kind: proposition
+    introduction: formal
+    requires: [etale.cycle-trace-evaluation, etale.exterior-product-sign, etale.poincare-duality]
