@@ -369,7 +369,7 @@ $$
 
 整閉部分 $V$ の類を入力にしたとき、$V$ が $D$ に含まれなければ $D$ の方程式の制限は非零因子です。引き戻しの錐は階数1の法束全体なので、Gysinの結果はその零スキームの基本サイクルです。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)が与える $c_1(L)[V]$ と一致します。
 
-$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。それは $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
+$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。それは $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
 <!-- proof-end -->
 
 ## 6. 二つの射影曲面の環
@@ -571,7 +571,7 @@ $X=\mathbb P^2_k$、$D=V(X_0)$、$H=[D]$ とする。$H^2$ を (i) 代表の直�
 
 [Cartier因子と交叉積](#prop-cyc9-divisor-product)を適用します。
 
-[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
+[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)から
 
 $$
 H^2=c_1(\mathcal O_X(1))h_*[D]
