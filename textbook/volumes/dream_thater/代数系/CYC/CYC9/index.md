@@ -569,7 +569,9 @@ $X=\mathbb P^2_k$、$D=V(X_0)$、$H=[D]$ とする。$H^2$ を (i) 代表の直�
 
 (ii) $h:D\hookrightarrow X$ とします。$\mathcal O_X(D)=\mathcal O_X(1)$ なので、その制限は $\mathcal O_D(1)$ です。
 
-[Cartier因子と交叉積](#prop-cyc9-divisor-product)を適用します。次に[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
+[Cartier因子と交叉積](#prop-cyc9-divisor-product)を適用します。
+
+[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
 
 $$
 H^2=c_1(\mathcal O_X(1))h_*[D]
@@ -583,6 +585,6 @@ $D\simeq\mathbb P^1$ 上の座標切断 $X_1$ の零点は $P$ で、$X_2\ne0$ �
 
 ## 8. 次講への接続
 
-外積と対角のGysin写像で交叉積が定まり、余次元を次数とする可換環が得られました。積の値は有理同値で決まり、集合として交わる部分の次元や点数だけでは決まりません。次講では複素数体上で、これを位相的な基本類とコホモロジーの積へ結び付けます。
+外積と対角のGysin写像で交叉積が定まり、余次元を次数とする可換環が得られました。積の値は有理同値で決まり、集合として交わる部分の次元や点数だけでは決まりません。次講では複素数体上で、交叉積とコホモロジーの積の関係を学びます。
 
 参考：W. Fulton, *Intersection Theory*, 2nd ed., Springer, 1998, §1.10, §6.2, §6.4–6.5, §8.1–8.3。一般のGysin写像の整合性は本文で番号を指定して引用した。[Stacks Project §42.61](https://stacks.math.columbia.edu/tag/0FBU)、[§42.62](https://stacks.math.columbia.edu/tag/0FC0) も外積・対角による構成を扱う。
