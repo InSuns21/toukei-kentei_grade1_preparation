@@ -20,10 +20,10 @@ $$
 > を対応させ、制限を正則関数の引き戻しとする層を $\mathbb G_m$ と書く。
 <!-- formal-statement-end -->
 
-正則関数がエタール被覆で一意に降下することは構造層の層条件です（Stacks Project, [§59.23](https://stacks.math.columbia.edu/tag/03P2)）。整合する単元族を貼るとき、逆元族も整合するため貼り合わされ、積は局所的に1、従って大域でも1となります。
+正則関数がエタール被覆で一意に降下することは構造層の層条件です（Stacks Project, [Theorem 59.22.4](https://stacks.math.columbia.edu/tag/03P2) の証明の次数0の部分）。整合する単元族を貼るとき、逆元族も整合するため貼り合わされ、積は局所的に1、従って大域でも1となります。
 
 <!-- definition-example-start: def-eto5-multiplicative-group -->
-**定義の確認**。$U=\operatorname{Spec}k[t,t^{-1}]$ では単元は $ct^m$（$c\in k^\times,\ m\in\mathbb Z$）です。Laurent 多項式の積では最低指数と最高指数がそれぞれ足されるので、積が1なら両因子の最高指数と最低指数の差が0でなければなりません。積は $ct^m\cdot dt^r=cdt^{m+r}$、逆元は $c^{-1}t^{-m}$。$t\mapsto s^2$ という引き戻しでは $ct^m\mapsto cs^{2m}$ となり、積と逆元を保ちます。
+**定義の確認**。$k$ を体、$t$ を不定元として $U=\operatorname{Spec}k[t,t^{-1}]$ では単元は $ct^m$（$c\in k^\times,\ m\in\mathbb Z$）です。Laurent 多項式の積では最低指数と最高指数がそれぞれ足されるので、積が1なら両因子の最高指数と最低指数の差が0でなければなりません。積は $ct^m\cdot dt^r=cdt^{m+r}$、逆元は $c^{-1}t^{-m}$。$s$ を別の不定元として、環準同型 $k[t,t^{-1}]\to k[s,s^{-1}]$、$t\mapsto s^2$ を考えます。対応するスキームの射は逆向きです（この例を小エタールsite の射として使うなら $\operatorname{char}k\ne2$ とします）。この引き戻しでは $ct^m\mapsto cs^{2m}$ となり、積と逆元を保ちます。
 <!-- definition-example-end -->
 
 $n\geq1$ とします。根同士の比は $n$ 乗すると1になります。このような単元だけを集めます。
@@ -41,10 +41,10 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto5-roots-of-unity -->
-**定義の確認**。$X=\operatorname{Spec}\mathbb R$、$n=4$ とすると $X$ での値は $\{1,-1\}$、$U=\operatorname{Spec}\mathbb C$ では $\{1,i,-1,-i\}$。後者は $i^a i^b=i^{a+b}$、$(i^a)^{-1}=i^{-a}$ で閉じています。$U$ は有限分離拡大から来るエタール対象であり、複素共役の引き戻しで $i$ は $-i$ に移り、4乗して1という条件は保存されます。
+**定義の確認**。$X=\operatorname{Spec}\mathbb R$、$n=4$ とすると $X$ での値は $\{1,-1\}$、$U=\operatorname{Spec}\mathbb C$ では $\{1,i,-1,-i\}$。後者は $i^a i^b=i^{a+b}$、$(i^a)^{-1}=i^{-a}$ で閉じています。$U$ は [体上の有限エタール代数の分類](../ETO2/index.md#thm-eto2-field-algebra) により有限分離拡大から来るエタール対象であり、複素共役の引き戻しで $i$ は $-i$ に移り、4乗して1という条件は保存されます。
 <!-- definition-example-end -->
 
-体のスペクトルでの幾何点の茎は、$n$ が体で可逆なら [1のn乗根のGalois加群](../../GCO/GCO4/index.md#def-gco4-roots) です。茎が巡回群であっても、元の体で全ての根が見えるとは限りません。
+体のスペクトルでの [幾何点の茎](../ETO3/index.md#def-eto3-geometric-stalk) は、$n$ が体で可逆なら [1のn乗根のGalois加群](../../GCO/GCO4/index.md#def-gco4-roots) です。茎が巡回群であっても、元の体で全ての根が見えるとは限りません。
 
 ## 2. Kummer列の完全性
 
@@ -76,9 +76,16 @@ $$
 B=A[T]/(T^n-a),\qquad t=T\bmod(T^n-a)
 $$
 
-と置きます。$t^{-1}=a^{-1}t^{n-1}$ なので $t$ は単元であり、導関数 $nt^{n-1}$ の逆元は $n^{-1}(t^{-1})^{n-1}$ です。従って [標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) により $\operatorname{Spec}B\to\operatorname{Spec}A$ はエタールです。
+と置きます。多項式 $F(T)=T^n-a$ の形式微分では係数環 $A$ を固定して不定元 $T$ だけを微分します。$F'(T)=nT^{n-1}$ で、その $B$ における像が $nt^{n-1}$ です。$t^n=a$ から
 
-モニック多項式による除法で $B$ は $1,t,\ldots,t^{n-1}$ を基底とする自由加群です。各素点の剰余体 $\kappa$ 上で $B\otimes_A\kappa=\kappa[T]/(T^n-\bar a)$ は次元 $n$ の非零環で、極大イデアルを持ちます。従って各素点の上に点があり、射は全射です。
+$$
+t(a^{-1}t^{n-1})=1,\qquad
+(nt^{n-1})n^{-1}(t^{-1})^{n-1}=1
+$$
+
+となるので、$t$ と微分係数はいずれも単元です。従って [標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) により $\operatorname{Spec}B\to\operatorname{Spec}A$ はエタールです。
+
+[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) の証明と同じく、モニック多項式による除法で $B$ は $1,t,\ldots,t^{n-1}$ を基底とする自由加群です。各素点の剰余体 $\kappa$ 上で $B\otimes_A\kappa=\kappa[T]/(T^n-\bar a)$ は次元 $n$ の非零環で、極大イデアルを持ちます。従って各素点の上に点があり、射は全射です。
 
 この被覆で $a$ の引き戻しは $t^n$ となります。各アフィン開に同じ操作を施せば $U$ のエタール被覆で根が得られます。層の全射性の局所判定（[大域切断の左完全性の前提](../ETO4/index.md#prop-eto4-left-exact)）から右端まで完全です。
 <!-- proof-end -->
@@ -99,13 +106,13 @@ $$
 
 [可逆層](../../AG/AG2-06/index.md#def-ag2-06-invertible-sheaf) は Zariski 局所で階数1の自由加群となる構造層加群でした。その同型類をテンソル積で足す群が Picard 群 $\operatorname{Pic}(X)$ です（[Cartier因子類と可逆層の同型類](../../AG/AG2-07/index.md#thm-ag2-07-cartier-picard)）。ここでは一般のスキームでもこの可逆層による意味で使います。単位元は $\mathcal O_X$、逆元は双対層です。
 
-可逆層の局所基底 $e_i$ を選ぶと、重なりで $e_j=g_{ij}e_i$ と書けます。三重の重なりでは $g_{ik}=g_{ij}g_{jk}$ です。基底を $e'_i=h_i e_i$ に変えると
+[エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) の次数 $j$ の群を $H^j_{\mathrm{et}}(X,F)$ と書きます。[遷移関数](../../AG/AG2-06/index.md#def-ag2-06-transition-functions) による可逆層の表示を思い出しましょう。可逆層の局所基底 $e_i$ を選ぶと、重なりで $e_j=g_{ij}e_i$ と書けます。三重の重なりでは $g_{ik}=g_{ij}g_{jk}$ です。基底を $e'_i=h_i e_i$ に変えると
 
 $$
 g'_{ij}=h_jh_i^{-1}g_{ij}.
 $$
 
-この差は乗法表示の Čech 余境界です。従って可逆層は単元の1次コホモロジーに対応するはずです。
+係数のずれ $g'_{ij}g_{ij}^{-1}=h_jh_i^{-1}$ は [Čech 複体](../ETO4/index.md#def-eto4-cech-complex) の0次微分 $h_j-h_i$ を乗法で書いたものです。従って可逆層は単元の1次コホモロジーに対応するはずです。
 
 <a id="thm-eto5-picard-comparison"></a>
 
@@ -121,7 +128,9 @@ $$
 
 引用：Stacks Project, [Theorem 59.24.1](https://stacks.math.columbia.edu/tag/03P7) および [Lemma 21.6.1](https://stacks.math.columbia.edu/tag/040D)。この同定の一般部分には、1次コホモロジーによる局所自明な主斉次空間（局所的に群自身と同じ形を持つ空間）の分類と、エタール被覆による準連接加群の有効降下が必要です。後者はエタール局所の階数1の自由加群と整合する遷移写像から、元のスキーム上の可逆層を復元する定理です。
 
-具体的な対応は上の遷移関数によって与えられます。[遷移関数による可逆層の構成](../../AG/AG2-06/index.md#prop-ag2-06-gluing-transitions) により Zariski 被覆での逆構成は既習です。テンソル積の基底 $e_i\otimes f_i$ は遷移関数 $g_{ij}k_{ij}$ を持つため、同定は群演算と両立します。任意の固定被覆の Čech コホモロジーが導来関手と全次数で一致すると仮定しているわけではありません。
+具体的には、可逆層の局所基底全体を集めた層を考えます。局所基底 $e$ と別の局所基底 $e'$ に対し、一意の単元 $g$ があって $e'=ge$ となります。従ってこれは $\mathbb G_m$ が自由かつ推移的に作用する局所非空の層（$\mathbb G_m$ 主斉次空間）です。引用した分類によりその同型類が1次の類を定めます。
+
+逆に主斉次空間の局所切断 $e_i$ を選べば、重なりの一意な単元 $g_{ij}$ は $e_k=g_{jk}e_j=g_{jk}g_{ij}e_i$ からコサイクル条件を満たします。この単元倍で各局所自由階数1の加群を同一視し、引用した有効降下を適用して可逆層を得ます。元の主斉次空間の局所切断は復元した可逆層の局所基底に対応し、重なりの単元も一致するため二つの構成は互いに逆です。[遷移関数による可逆層の構成](../../AG/AG2-06/index.md#prop-ag2-06-gluing-transitions) により Zariski 被覆での逆構成は既習です。テンソル積の基底 $e_i\otimes f_i$ は遷移関数 $g_{ij}k_{ij}$ を持つため、同定は群演算と両立します。任意の固定被覆の Čech コホモロジーが導来関手と全次数で一致すると仮定しているわけではありません。
 
 ## 4. 二次の障害と二つの短完全列
 
@@ -143,8 +152,10 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto5-cohomological-brauer -->
-**定義の確認**。$X=\operatorname{Spec}\mathbb R$ では [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) により、二次群は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ です。ノルムは $a^2+b^2>0$、任意の正実数 $r$ は $\sqrt r$ のノルムなので商は符号群 $\{1,-1\}$。非自明な類は2倍で零となり、全群が捩れ部分です。従って $\operatorname{Br}'(X)\simeq\mathbb Z/2\mathbb Z$ です。
+**定義の確認**。$X=\operatorname{Spec}\mathbb R$ では [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を適用します。$\mathbb C/\mathbb R$ は複素共役が生成する次数2の巡回 Galois 拡大で、$\mathbb C$ は代数閉体なのでその Brauer 群は零です。従って相対 Brauer 群は $\operatorname{Br}(\mathbb R)$ 全体に等しく、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) を通じて二次群は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となります。ノルムは $a^2+b^2>0$、任意の正実数 $r$ は $\sqrt r$ のノルムなので商は符号群 $\{1,-1\}$。非自明な類は2倍で零となり、全群が捩れ部分です。従って $\operatorname{Br}'(X)\simeq\mathbb Z/2\mathbb Z$ です。
 <!-- definition-example-end -->
+
+可逆層の $n$ 重テンソル積に対応するのは Picard 群の $n$ 倍写像です。[Kummer完全列](#thm-eto5-kummer-sequence) の接続写像は、その $n$ 倍の像で割った群から二次群への写像を誘導します。この誘導写像を $c_{1,n}$ と書き、後で可逆層ごとの第一Chern類として定義します。
 
 <a id="thm-eto5-kummer-cohomology"></a>
 
@@ -171,7 +182,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[エタールKummer完全列](#thm-eto5-kummer-sequence) に [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) を適用します。$H^j$ は $H^j_{\mathrm{et}}(X,-)$ の略です。得られる部分は
+[エタールKummer完全列](#thm-eto5-kummer-sequence) に [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) を適用します。$H^j(F)$ は $H^j_{\mathrm{et}}(X,F)$ の略です。次数0では乗法表示なので矢印の $n$ は $a\mapsto a^n$、正次数では同じ層準同型が誘導する加法表示の $n$ 倍です。得られる部分は
 
 $$
 \mathbb G_m(X)\xrightarrow{n}\mathbb G_m(X)
@@ -212,7 +223,7 @@ $$
 > と定める。
 <!-- formal-statement-end -->
 
-これは $\mathcal L$ が別の可逆層の $n$ 乗となる場合に限り零です。局所遷移関数 $g_{ij}$ に局所的な根 $b_{ij}$ を選ぶと、三重の重なりで $b_{ij}b_{jk}b_{ik}^{-1}$ の $n$ 乗は1です。このずれが接続写像の局所的な意味です。根の選択には重なりの追加のエタール被覆が必要なことがあり、固定被覆の Čech 2次群だけで一般の接続写像を計算できるとは限りません。
+[Kummer列の低次コホモロジー](#thm-eto5-kummer-cohomology) の第二列で $\delta^1$ の核は $n\operatorname{Pic}(X)$ でした。従って $c_{1,n}(\mathcal L)=0$ は $[\mathcal L]=n[\mathcal M]$ となる可逆層 $\mathcal M$ があること、すなわち $\mathcal L\simeq\mathcal M^{\otimes n}$ と同値です。局所遷移関数 $g_{ij}$ に局所的な根 $b_{ij}$ を選ぶと、三重の重なりで $b_{ij}b_{jk}b_{ik}^{-1}$ の $n$ 乗は1です。このずれが接続写像の局所的な意味です。根の選択には重なりの追加のエタール被覆が必要なことがあり、固定被覆の Čech 2次群だけで一般の接続写像を計算できるとは限りません。
 
 <!-- definition-example-start: def-eto5-first-chern -->
 **定義の確認**。$X=\mathbb P^1_{\mathbb C}$、$n=3$ とします。[射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard) は $\mathbb Z$ で $\mathcal O(1)$ が生成元です。従って $\delta^1([\mathcal O(d)])=d\,\delta^1([\mathcal O(1)])$。上の短完全列の単射から $\delta^1([\mathcal O(1)])$ は位数3です。$d=2$ なら非零、$d=6$ なら $\mathcal O(6)=\mathcal O(2)^{\otimes3}$ なので零となり、定義の障害の意味を確認できます。
@@ -224,24 +235,30 @@ $$
 
 ## 5. Azumaya代数との比較
 
-体の中心単純代数は分離拡大で行列代数になります。これをスキームに移すため、局所的に行列代数となる構造層代数を考えます。
+[体の中心単純代数](../../GCO/GCO4/index.md#def-gco4-central-simple) は有限分離拡大で行列代数になります。これをスキームに移すため、局所的に行列代数となる構造層代数を考えます。$\mathcal O_X$ 代数は各開集合で $\mathcal O_X$ の切断を中心に持つ結合的な代数で、制限は積と単位元を保ちます。射 $f:U\to X$ に沿った代数の引き戻し $f^*\mathcal A$ は $f^{-1}\mathcal A$ の係数を $f^{-1}\mathcal O_X$ から $\mathcal O_U$ へ拡大したものです。以下の $\operatorname{End}(\mathcal E)$ は局所的な構造層線形自己準同型の層で、積は写像の合成です。
 
 <a id="def-eto5-azumaya"></a>
 
 <!-- formal-statement-start -->
 > **定義（Azumaya代数）**
 >
-> スキーム $X$ 上の単位元付き結合的 $\mathcal O_X$ 代数 $\mathcal A$ がエタール被覆 $(U_i\to X)$ 上で、ある正整数 $r_i$ に対して
+> スキーム $X$ 上の単位元付き結合的 $\mathcal O_X$ 代数 $\mathcal A$ がエタール被覆 $(f_i:U_i\to X)$ 上で、ある正整数 $r_i$ に対して
 
 $$
-\mathcal A|_{U_i}\simeq M_{r_i}(\mathcal O_{U_i})
+f_i^*\mathcal A\simeq M_{r_i}(\mathcal O_{U_i})
 $$
 
 > と代数として同型となるとき、Azumaya代数という。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto5-azumaya -->
-**定義の確認**。$\mathcal E=\mathcal O_X^{\oplus2}$ とし $\mathcal A=\operatorname{End}(\mathcal E)$ とします。各開集合で二つの基底への像を列に並べると $2$ 行 $2$ 列の行列になり、合成は行列積、恒等写像は単位行列です。恒等射 $X\to X$ 自身がエタール被覆で、そこで $\mathcal A=M_2(\mathcal O_X)$ なので全条件を満たします。
+**定義の確認**。$\mathcal E=\mathcal O_X^{\oplus2}$ とし $\mathcal A=\operatorname{End}(\mathcal E)$ とします。任意の開集合 $V$ で標準基底を $e_1,e_2$ とし、線形写像 $u$ に対して $u(e_j)=\sum_{i=1}^2 a_{ij}e_i$ と書きます。係数 $a_{ij}\in\mathcal O_X(V)$ を第 $j$ 列に並べた行列は $u$ を一意に定め、逆に任意の行列から線形写像を作れます。別の写像 $v$ の係数を $b_{ij}$ とすれば
+
+$$
+(u\circ v)(e_j)=\sum_{i=1}^2\left(\sum_{k=1}^2 a_{ik}b_{kj}\right)e_i.
+$$
+
+従って合成は行列積、恒等写像は単位行列です。この表示は開集合への制限とも交換します。恒等射 $X\to X$ 自身がエタール被覆で、そこで $\mathcal A=M_2(\mathcal O_X)$ なので全条件を満たします。
 <!-- definition-example-end -->
 
 有限局所自由で各点の階数が正の構造層加群 $\mathcal E,\mathcal F$ による行列代数の付加を許し、$\mathcal A\otimes\operatorname{End}(\mathcal E)\simeq\mathcal B\otimes\operatorname{End}(\mathcal F)$ なら同じ類とします。
@@ -284,7 +301,20 @@ $$
 > がある。さらに $X$ が分離的で豊富な可逆層を持つなら、この単射は同型である。
 <!-- formal-statement-end -->
 
-引用：Stacks Project §59.62（単射と捩れ性）、Colliot-Thélène–Skorobogatov, *The Brauer–Grothendieck Group* (2021), Theorem 3.3.2（Gabber の定理）。比較の全射性の証明は本講では引用します。準コンパクト性によって行列サイズが局所的に有限個の値しか取らず、各サイズでの捩れ性から全体の類も有限位数となります。具体的には行列代数の局所同型を行列による共役として持ち上げ、三重の重なりでスカラーのずれを取るのが二次類の構成です。サイズ $r$ での行列式はスカラー $\lambda$ に対して $\det(\lambda I_r)=\lambda^r$ なので、その二次類が $r$ 倍で消える機構が見えます。
+引用：Stacks Project §59.62（単射と捩れ性）、Colliot-Thélène–Skorobogatov, *The Brauer–Grothendieck Group* (2021), Theorem 3.3.2（Gabber の定理）。比較の全射性の証明は本講では引用します。準コンパクト性によって行列サイズが局所的に有限個の値しか取らず、各サイズでの捩れ性から全体の類も有限位数となります。具体的には同じサイズ $r$ の局所行列代数を貼る際の自己同型を、必要ならさらに局所化して可逆行列 $P_{ij}$ による共役 $M\mapsto P_{ij}MP_{ij}^{-1}$ として表します（局所的な持ち上げの存在は引用定理の一部です）。ここで $I_r$ は単位行列です。三重の重なりで共役の合成が一致するので、持ち上げのずれはスカラー行列になります。
+
+$$
+P_{ij}P_{jk}P_{ik}^{-1}=\lambda_{ijk}I_r.
+$$
+
+行列式を取ると
+
+$$
+\lambda_{ijk}^r
+=\det(P_{ij})\det(P_{jk})\det(P_{ik})^{-1}.
+$$
+
+右辺は行列式を並べた1次のデータの乗法的な余境界です。従ってスカラーのずれで表される二次類の $r$ 倍は零になります。これは局所データによる捩れ性の説明であり、任意の固定被覆で二次コホモロジーを計算できることを仮定していません。
 
 体の場合は [GCO4のBrauer群](../../GCO/GCO4/index.md#def-gco4-brauer) に戻り、[二次Galoisコホモロジーとの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) と一致します。一般のスキームでは $H^2(\mathbb G_m)$ 全体、捩れ部分、Azumaya代数の群を区別します。比較定理の仮定を確認せずに三者を等号で結ぶことはできません。
 
@@ -300,7 +330,7 @@ $$
 
 とすると、$T^d=1$ の商環で $Q(T)=n/d$ は単元なので二因子の生成するイデアルは全体です。中国剰余定理により対応する環は直積に分かれます。幾何ファイバーに原始根があるため、残りの部分は全射です。
 
-このため $\mu_n$ は定数環の層 $\mathbb Z/n\mathbb Z$ 上の局所自由階数1の加群の層です。ただし大域的に原始根が選べるとは限りません。
+このため $\mu_n$ は [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) としての環 $R=\underline{\mathbb Z/n\mathbb Z}$ 上の局所自由階数1の加群の層です。ここで加群の加法は根の積、スカラー $[a]$ の作用は $z\mapsto z^a$ です。$z^n=1$ なので $a$ を $n$ の倍数だけ変えても同じ作用になります。原始根 $\zeta$ のある被覆では、局所定数ラベル $[a]$ を $\zeta^a$ に送る層の射が各幾何点で全単射です。[幾何点の茎による層の同型判定](../ETO3/index.md#thm-eto3-geometric-stalk-detection) により、この射は $R$ 加群の層の同型です。ただし大域的に原始根が選べるとは限りません。
 
 その作用を保ったままテンソル積を取ります。負の指数には双対、すなわち定数環への線形写像の層を使います。
 
@@ -325,6 +355,8 @@ $$
 
 局所基底を一つ取ればテンソル積も双対も階数1です。積の指数を加えると作用の倍率が掛かり、双対では倍率が逆数になります。
 
+有限体 $\mathbb F_q$ では [有限体の有限係数の低次コホモロジー](../ETO4/index.md#thm-eto4-finite-field-low) と同じく、算術 Frobenius $\phi$ は分離閉包の元を $x\mapsto x^q$ に送ります。各係数の茎で誘導される自己同型を $T$ と書きます。
+
 <!-- definition-example-start: def-eto5-tate-twist -->
 **定義の確認**。$X=\operatorname{Spec}\mathbb F_5$、$n=3$ とします。幾何点で原始3乗根 $\zeta$ を基底とすれば、$\zeta^a$ を $a\in\mathbb Z/3\mathbb Z$ と同一視できます。算術 Frobenius は $\zeta\mapsto\zeta^5=\zeta^2$ なので倍率は2。二重テンソル積の基底 $\zeta\otimes\zeta$ の倍率は $2\cdot2=1\bmod3$ です。双対の基底 $\lambda(\zeta)=1$ には逆作用 $\lambda\mapsto\lambda\circ T^{-1}$ が入り、倍率は $2^{-1}=2\bmod3$ です。0次 twist の倍率は1で、1次 twist と異なります。
 <!-- definition-example-end -->
@@ -334,7 +366,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（有限体上のTate twistの作用と低次群）**
 >
-> $X=\operatorname{Spec}\mathbb F_q$、$n\geq2$、$\gcd(q,n)=1$ とする。整数 $r$ に対し $R(r)$ の幾何点の茎で算術 Frobenius は $q^r$ 倍として作用する。従って $M=\mathbb Z/n\mathbb Z$ とおくと
+> $X=\operatorname{Spec}\mathbb F_q$、$n\geq2$、$\gcd(q,n)=1$ とする。整数 $r$ に対し $R(r)$ の幾何点の茎で算術 Frobenius は $q^r$ 倍として作用する。従って原始根による座標を選び $M=\mathbb Z/n\mathbb Z$ とおくと（負の $r$ では法 $n$ の逆元の冪を取る）
 
 $$
 H^0_{\mathrm{et}}(X,R(r))\simeq\ker(q^r-1:M\to M),
@@ -352,7 +384,7 @@ $$
 
 原始根 $\zeta$ を選ぶと $a\mapsto\zeta^a$ は群同型で、算術 Frobenius は $\zeta^a\mapsto\zeta^{qa}$。従って1次 twist の倍率は $q$。純テンソルの各因子に $q$ を掛けるので正の $r$ では倍率は $q^r$ です。双対作用は $\lambda\mapsto\lambda\circ T^{-1}$ なので負の $r$ では法 $n$ での逆数の冪となります。$q$ は法 $n$ で単元であり、この操作は可能です。0次では自明作用です。
 
-茎は有限群であり、[有限体の有限係数の低次コホモロジー](../ETO4/index.md#thm-eto4-finite-field-low) に $T=q^r$ を代入して二式を得ます。原始根を変えると座標は単元倍で変わりますが、$q^r$ 倍写像と可換なので核と余核の記述は変わりません。
+茎は有限群であり、[有限体の有限係数の低次コホモロジー](../ETO4/index.md#thm-eto4-finite-field-low) に $T=q^r$ を代入して二式を得ます。原始根を変えると座標は単元倍で変わります。その座標変換は $q^r$ 倍写像と可換なので核・余核の同型型は変わりません。ただし一般の twist の茎から $M$ への同型自体が原始根の選択によらないという意味ではありません。
 <!-- proof-end -->
 
 例えば $q=7,n=4,r=1$ では $q-1=6\equiv2\bmod4$、核は $\{0,2\}$、像も $\{0,2\}$ で両次数は $\mathbb Z/2\mathbb Z$。$r=2$ なら $49-1\equiv0\bmod4$ で両次数は $\mathbb Z/4\mathbb Z$ です。幾何的 Frobenius は算術的 Frobenius の逆なので倍率も逆になります。根の群を単に定数係数と置き換えると、この差が失われます。
@@ -368,7 +400,7 @@ $A=\mathbb F_5[t,t^{-1}]$、$n=3$ とする。$t$ の3乗根を与えるエタ�
 <!-- solution-start -->
 **詳細解答**
 
-$B=A[s]/(s^3-t)$ と置く。$s^{-1}=t^{-1}s^2$、$3^{-1}=2$（法5）なので
+新しい不定元を $S$ とし、$B=A[S]/(S^3-t)$、$s=S\bmod(S^3-t)$ と置く。$t$ を係数として固定した形式微分は $3S^2$、その $B$ での像は $3s^2$ である。$s^3=t$ から $s^{-1}=t^{-1}s^2$、$3^{-1}=2$（法5）なので
 
 $$
 (3s^2)^{-1}=2s^{-2}=2t^{-1}s.
@@ -436,7 +468,7 @@ $M_2(\mathcal O_X)$ と $M_5(\mathcal O_X)$ が同じ Azumaya Brauer 類にな�
 
 - Level: B
 
-体 $K$ で $n$ が可逆とする。$a\in K^\times$、$b^n=a$ とし、$g$ を絶対 Galois 群の元とする。$g(b)/b$ が1次コサイクルを定めること、根の変更で類が変わらないことを示し、Kummer列の接続写像との関係を説明せよ。
+体 $K$ で正整数 $n$ が可逆とする。$a\in K^\times$、分離閉包 $K^s$ 内の根 $b^n=a$ を取り、$g$ を絶対 Galois 群 $G_K=\operatorname{Gal}(K^s/K)$ の元とする。$g(b)/b$ が1次コサイクルを定めること、根の変更で類が変わらないことを示し、Kummer列の接続写像との関係を説明せよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -448,13 +480,13 @@ c(g)g(c(h))=\frac{g(b)}b\frac{gh(b)}{g(b)}
 =c(gh).
 $$
 
-$b$ は有限分離拡大の元なので有限 Galois 拡大での値を通じて連続である。別の根 $bz$（$z^n=1$）では
+$T^n-a$ は根で微分係数が非零なので分離多項式であり、その有限 Galois 分解体 $E/K$ を選べる。$c(g)$ は $g$ の $E$ への制限だけで決まり、有限離散商 $\operatorname{Gal}(E/K)$ を経由するため連続である。別の根 $bz$（$z^n=1$）では
 
 $$
 c'(g)=c(g)g(z)/z,
 $$
 
-となり差は余境界。これは [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) の同定のもとで、$n$ 乗写像の持ち上げ $b$ に余鎖微分を取ったものである。従って [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) の接続写像 $\delta^0(a)$ に対応し、[乗法群のKummer同型](../../GCO/GCO4/index.md#thm-gco4-kummer) を回復する。
+となる。[乗法群のKummer同型](../../GCO/GCO4/index.md#thm-gco4-kummer) の証明と同じく、比 $c'(g)c(g)^{-1}=g(z)/z$ は0次余鎖 $z$ の乗法的余境界なので1次の類は変わらない。これは [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) の同定のもとで、$n$ 乗写像の持ち上げ $b$ に余鎖微分を取ったものである。従って [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) の接続写像 $\delta^0(a)$ に対応し、[乗法群のKummer同型](../../GCO/GCO4/index.md#thm-gco4-kummer) を回復する。
 <!-- solution-end -->
 
 ### ETO5-B2 有限体とねじり
@@ -480,16 +512,16 @@ $n=4$ が可逆なスキームで $\operatorname{Pic}(X)\simeq\mathbb Z\oplus\ma
 <!-- solution-start -->
 **詳細解答**
 
-$4\operatorname{Pic}(X)=4\mathbb Z\oplus0$ なので商は $\mathbb Z/4\mathbb Z\oplus\mathbb Z/2\mathbb Z$、位数8。[Kummer列の低次コホモロジー](#thm-eto5-kummer-cohomology) による短完全列の全射の各ファイバーは核の剰余類で8元を持つ。従って中央は $8\cdot2=16$ 元である。
+$A=\mathbb Z/4\mathbb Z\oplus\mathbb Z/2\mathbb Z$ と置く。$4\operatorname{Pic}(X)=4\mathbb Z\oplus0$ なので商は $\mathbb Z/4\mathbb Z\oplus\mathbb Z/2\mathbb Z$、位数8。[Kummer列の低次コホモロジー](#thm-eto5-kummer-cohomology) による短完全列の全射の各ファイバーは核の剰余類で8元を持つ。従って中央は $8\cdot2=16$ 元である。
 
-係数 $\mu_4$ は4倍で零になるため、コホモロジーも4倍で零になる。この制約の下でも、抽象群の短完全列として分裂例 $A\oplus\mathbb Z/2\mathbb Z$（$A=\mathbb Z/4\mathbb Z\oplus\mathbb Z/2\mathbb Z$）と、非分裂例 $\mathbb Z/4\mathbb Z\oplus\mathbb Z/4\mathbb Z$ がある。後者では包含 $(a,b)\mapsto(a,2b)$、商写像 $(x,y)\mapsto y\bmod2$ とすれば完全だが、商の生成元の持ち上げは第2成分が奇数なので位数4となり、位数2の持ち上げがない。従って与えられた群と位数だけでは分裂を結論できない（これらの抽象例のスキームによる実現は主張していない）。
+係数 $\mu_4$ は4倍で零になるため、コホモロジーも4倍で零になる。この制約の下でも、抽象群の短完全列として分裂例 $A\oplus\mathbb Z/2\mathbb Z$ と、非分裂例 $\mathbb Z/4\mathbb Z\oplus\mathbb Z/4\mathbb Z$ がある。後者では包含 $(a,b)\mapsto(a,2b)$、商写像 $(x,y)\mapsto y\bmod2$ とすれば完全である。実際、包含の像は第2成分が偶数の組全体で、これは商写像の核である。商写像は $(0,1)$ を非零類へ送るため全射である。しかし商の生成元の持ち上げは第2成分が奇数なので位数4となり、位数2の持ち上げがない。従って与えられた群と位数だけでは分裂を結論できない（これらの抽象例のスキームによる実現は主張していない）。
 <!-- solution-end -->
 
 ### ETO5-C1 二つの基底スキームでの障害
 
 - Level: C
 
-$n=2$ とする。
+$n=2$ とする。以下 $H^j(Z,F)$ はスキーム $Z$ 上の $H^j_{\mathrm{et}}(Z,F)$ を表す。
 
 1. $X=\operatorname{Spec}\mathbb R$ の Picard 群、$H^1(X,\mu_2)$、$H^2(X,\mu_2)$ を求めよ。
 2. $Y=\mathbb P^1_{\mathbb C}$ で同じ三つの群を求めよ。ただし Stacks Project Lemma 59.69.1 の滑らかな射影連結曲線の2次群の定理を使用してよい。
@@ -500,7 +532,7 @@ $n=2$ とする。
 
 設問1。体上の階数1の加群は自由なので $\operatorname{Pic}(X)=0$。$2$ は可逆で、[Kummer列の低次コホモロジー](#thm-eto5-kummer-cohomology) の第一列より $H^1(X,\mu_2)\simeq\mathbb R^\times/(\mathbb R^\times)^2\simeq\mathbb Z/2\mathbb Z$。
 
-[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) により二次の乗法群係数は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$。ノルムは $z\bar z>0$ で、全ての正実数は平方根のノルムである。商は符号群で全元が2捩れなので $\operatorname{Br}'(X)[2]\simeq\mathbb Z/2\mathbb Z$。第二列は
+[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を使う。$\mathbb C/\mathbb R$ は次数2の巡回拡大、$\operatorname{Br}(\mathbb C)=0$ なので相対 Brauer 群は全体であり、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) により二次の乗法群係数は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となる。ノルムは $z\bar z>0$ で、全ての正実数は平方根のノルムである。商は符号群で全元が2捩れなので $\operatorname{Br}'(X)[2]\simeq\mathbb Z/2\mathbb Z$。第二列は
 
 $$
 0\to0\to H^2(X,\mu_2)\to\mathbb Z/2\mathbb Z\to0.
