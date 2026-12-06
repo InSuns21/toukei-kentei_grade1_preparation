@@ -1,0 +1,26 @@
+chapter: M3T12
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T7, M3T10, M3T11]
+forward_references: []
+concepts:
+  - id: m3t.extinction-record
+    name: "有限消滅記録"
+    kind: definition
+    introduction: formal
+    requires: [m3t.sphere-cut-cap, m3t.closed-three-manifold]
+  - id: m3t.extinction-reconstruction
+    name: "有限消滅記録からの連結和復元"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.extinction-record, m3t.multiple-sphere-reconstruction, m3t.sphere-cut-components]
+  - id: m3t.simple-extinction-record
+    name: "単連結な初期多様体の消滅記録"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.extinction-reconstruction, m3t.connected-sum-group, atop.free-product-universal-property, m3t.product-prime]
+  - id: m3t.conditional-sphere-reconstruction
+    name: "有限消滅から球面への条件付き復元"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.simple-extinction-record, m3t.spherical-space-form, m3t.spherical-pi1]
