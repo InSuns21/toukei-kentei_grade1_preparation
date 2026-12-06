@@ -1,0 +1,57 @@
+chapter: CYC8
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC4
+  - CYC7
+  - AG3-09
+forward_references: []
+concepts:
+  - id: intersection-theory.deformation-normal-cone
+    name: 正規錐への変形空間
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正規錐への変形空間）"]
+    requires: [intersection-theory.normal-cone, algebraic-geometry.scheme-gluing]
+  - id: intersection-theory.deformation-fibers
+    name: 変形空間の開部分と特殊ファイバー
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（変形空間の開部分と特殊ファイバー）"]
+    requires: [intersection-theory.deformation-normal-cone, intersection-theory.associated-graded]
+  - id: intersection-theory.deformation-blowup-chart
+    name: ブローアップの変形チャート
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（ブローアップの変形チャート）"]
+    requires: [intersection-theory.deformation-normal-cone, algebraic-geometry.proj-standard-open-affine]
+  - id: intersection-theory.chow-specialization
+    name: Chow群の特殊化写像
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Chow群の特殊化写像）"]
+    requires: [intersection-theory.deformation-fibers, intersection-theory.chow-localization, intersection-theory.flat-pullback]
+  - id: intersection-theory.specialization-well-defined
+    name: 特殊化写像の代表元独立性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（特殊化写像の代表元独立性）"]
+    requires: [intersection-theory.chow-specialization, intersection-theory.chow-localization, intersection-theory.fundamental-cycle]
+  - id: intersection-theory.base-change-cone-embedding
+    name: 基底変換後の正規錐の埋込み
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（基底変換後の正規錐の埋込み）"]
+    requires: [intersection-theory.normal-bundle-is-cone, intersection-theory.regular-graded, intersection-theory.normal-cone]
+  - id: intersection-theory.refined-gysin
+    name: refined Gysin写像
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（refined Gysin写像）"]
+    requires: [intersection-theory.specialization-well-defined, intersection-theory.base-change-cone-embedding, intersection-theory.chow-homotopy, intersection-theory.push-rational]
+  - id: intersection-theory.line-zero-section-self-intersection
+    name: 線束の零切断の自己交叉
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（線束の零切断の自己交叉）"]
+    requires: [intersection-theory.refined-gysin, intersection-theory.chow-chern-action, intersection-theory.chern-flat-naturality, intersection-theory.effective-cartier-local-length]
