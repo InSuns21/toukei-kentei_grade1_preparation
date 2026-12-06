@@ -36,11 +36,11 @@ $$
 > **定義（Mittag–Leffler条件）**
 >
 > アーベル群の逆系 $(A_n,u_n)_{n\ge1}$ が Mittag–Leffler 条件を満たすとは、各 $n$ に対してある $N\ge n$ が存在し、全ての $m\ge N$ について
->
-$$
+
+$
 \operatorname{im}u_{n,m}=\operatorname{im}u_{n,N}
-$$
->
+$
+
 > が成立することをいう。
 <!-- formal-statement-end -->
 
@@ -62,16 +62,16 @@ $$
 > **定義（可算逆系の差写像と一次導来逆極限）**
 >
 > アーベル群の逆系 $(A_n,u_n)_{n\ge1}$ について準同型 $D_A$ と群 $\varprojlim^1 A_n$ を
->
-$$
+
+$
 D_A:\prod_n A_n\longrightarrow\prod_n A_n,
 \qquad (a_n)\longmapsto(a_n-u_n(a_{n+1}))_n,
 $$
->
-$$
+
+$
 \varprojlim\nolimits^1 A_n=\operatorname{coker}D_A
-$$
->
+$
+
 > とする。この余核は逆極限関手の一次右導来関手に一致する。
 <!-- formal-statement-end -->
 
@@ -87,8 +87,8 @@ $$
 > **定理（Mittag–Leffler条件による一次導来逆極限の消滅）**
 >
 > アーベル群の可算逆系 $(A_n,u_n)_{n\ge1}$ が Mittag–Leffler 条件を満たせば
->
-$$
+
+$
 \varprojlim\nolimits^1 A_n=0.
 $$
 <!-- formal-statement-end -->
@@ -133,11 +133,11 @@ $$
 > **定理（逆極限の短完全性の十分条件）**
 >
 > 各段の短完全列 $0\to A_n\to B_n\to C_n\to0$ が逆系の遷移写像と可換であり、$(A_n)$ が Mittag–Leffler 条件を満たすとする。このとき
->
-$$
+
+$
 0\to\varprojlim A_n\to\varprojlim B_n\to\varprojlim C_n\to0
-$$
->
+$
+
 > は完全である。
 <!-- formal-statement-end -->
 
@@ -171,16 +171,16 @@ $X$ を $K$ 上のスキームとします。[エタールコホモロジー](..
 > **定義（l進エタールコホモロジー）**
 >
 > $X$ を標数 $p$ の代数閉体上のスキーム、$\ell$ を $p$ と異なる素数、$i\ge0$ とする。$r=0,1,-1$ について、上記の係数還元写像を用いて
->
-$$
+
+$
 H^i(X,\mathbb Z_\ell(r))=\varprojlim_n H^i_{\mathrm{et}}(X,R_n(r)),
 $$
->
-$$
+
+$
 H^i(X,\mathbb Q_\ell(r))=
 H^i(X,\mathbb Z_\ell(r))\otimes_{\mathbb Z_\ell}\mathbb Q_\ell
-$$
->
+$
+
 > とする。$r=0$ は通常の定数係数を表す。
 <!-- formal-statement-end -->
 
@@ -192,7 +192,7 @@ $\mathbb Z_\ell$ の作用は、互換列 $z=(z_n)$ とコホモロジー類の�
 
 ### 3.1 導来逆極限を使う理由
 
-有限係数のコホモロジーを求める前に極限を取ってもよいのでしょうか。ここでは層の普通の逆極限とそのコホモロジーを同一視しません。有限段階で大域切断を導来し、その複体を導来逆極限に移します。
+有限係数のコホモロジーを求める前に極限を取ってもよいのでしょうか。ここでは層の普通の逆極限とそのコホモロジーを同一視しません。有限段階で大域切断を導来し、その複体を導来逆極限に移します。ここで $R\varprojlim$ は逆極限関手の右導来関手を複体に適用したものです。
 
 <a id="thm-eto8-milnor"></a>
 
@@ -200,13 +200,13 @@ $\mathbb Z_\ell$ の作用は、互換列 $z=(z_n)$ とコホモロジー類の�
 > **定理（導来逆極限のコホモロジー完全列）**
 >
 > アーベル群のコチェイン複体の可算逆系 $(C_n^\bullet)$ と整数 $i$ に対して
->
-$$
+
+$
 0\to\varprojlim\nolimits^1 H^{i-1}(C_n^\bullet)
 \to H^i(R\varprojlim C_n^\bullet)
 \to\varprojlim H^i(C_n^\bullet)\to0
-$$
->
+$
+
 > が自然に完全である。
 <!-- formal-statement-end -->
 
@@ -240,7 +240,7 @@ $$
 
 $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pic}^0(\bar C)$ は [Picard群](../ETO5/index.md#thm-eto5-picard-comparison) のうち次数0の直線束の同型類からなる部分群です。加法表記では $[m]$ は $m$ 倍写像、$G[m]$ は群 $G$ の $m$ 倍で零になる元の部分群です。
 
-次数0の直線束を点として扱う代数多様体が Jacobian $J$ です。ここでは、滑らかな幾何的連結射影曲線 $C/k$ に対し、$J=\operatorname{Pic}^0_{C/k}$ が次元 $g$ のアーベル多様体（滑らかで固有かつ幾何的連結な代数群）となり、$J(K)=\operatorname{Pic}^0(\bar C)$ であるという存在・比較定理を引用します。[Stacks Project §44.6, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0B9R) および [§59.69](https://stacks.math.columbia.edu/tag/03RN) が出典です。幾何的連結かつ滑らかなので $\bar C$ は既約であり、この適用条件を満たします。
+次数0の直線束を点として扱う代数多様体が Jacobian $J$ です。ここでは $\bar C$ の Jacobian $J=\operatorname{Pic}^0_{\bar C/K}$ が次元 $g$ のアーベル多様体（滑らかで固有かつ連結な代数群）となり、$J(K)=\operatorname{Pic}^0(\bar C)$ であるという存在・比較定理を引用します。$C$ が $k$ 上で定義されているため、右辺には Galois 作用があり、これを左辺にも移します。[Stacks Project §44.6, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0B9R) および [§59.69](https://stacks.math.columbia.edu/tag/03RN) が出典です。$\bar C$ は滑らかで連結なので既約であり、代数閉体上では閉点が $K$ 有理点なので、引用した Picard スキームの定理の有理点の仮定も満たします。
 
 <a id="thm-eto8-finite-curve"></a>
 
@@ -248,16 +248,16 @@ $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pi
 > **定理（滑らかな射影曲線の有限係数コホモロジー）**
 >
 > 上記の $C/k$ と $\ell\ne p$、$n\ge1$ に対して、$R_n(1)=\mu_{\ell^n}$ について自然な同型
->
-$$
+
+$
 H^0_{\mathrm{et}}(\bar C,R_n(1))=\mu_{\ell^n}(K),
 $$
->
-$$
+
+$
 H^1_{\mathrm{et}}(\bar C,R_n(1))=J(K)[\ell^n],
 \qquad H^2_{\mathrm{et}}(\bar C,R_n(1))\simeq R_n
-$$
->
+$
+
 > があり、$i\ge3$ では $H^i_{\mathrm{et}}(\bar C,R_n(1))=0$ である。次数2の同型は直線束の Chern 類をその次数の剰余へ送る。さらに $J(K)[\ell^n]\simeq R_n^{2g}$ である。
 <!-- formal-statement-end -->
 
@@ -293,21 +293,21 @@ $\ell^n$ 倍で零となる点を各段に取り、$\ell$ 倍によって前の�
 > **定義（Jacobianのl進Tate加群）**
 >
 > $J$ を上記の曲線の Jacobian とする。$\ell\ne p$ に対して
->
-$$
+
+$
 T_\ell J=\varprojlim_n J(K)[\ell^n],
 \qquad u_n=[\ell],
 $$
->
-$$
+
+$
 V_\ell J=T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Q_\ell
-$$
->
+$
+
 > とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto8-jacobian-tate -->
-**定義の確認**。種数1の曲線の Jacobian では有限係数の定理により $J(K)[\ell]\simeq R_1^2$。下の議論で基底 $P_n,Q_n$ を $[\ell]P_{n+1}=P_n$、$[\ell]Q_{n+1}=Q_n$ と選べることを示します。このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。種数0では各段が零群なので極限も零群です。
+**定義の確認**。種数1の曲線の Jacobian では [有限係数の曲線計算](#thm-eto8-finite-curve) により $J(K)[\ell^n]\simeq R_n^2$ です。$[\ell]$ の核は $\ell^n R_{n+1}^2$ と同型で $\ell^2$ 元なので、像は $\ell^{2(n+1)}/\ell^2=\ell^{2n}$ 元。下の群の全元が像に入ります。第1段で基底 $P_1,Q_1$ を選び、全射性により $[\ell]P_{n+1}=P_n$、$[\ell]Q_{n+1}=Q_n$ となるように順次持ち上げます。このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。種数0では各段が零群なので極限も零群です。
 <!-- definition-example-end -->
 
 <a id="thm-eto8-curve-ranks"></a>
@@ -316,24 +316,24 @@ $$
 > **定理（曲線のl進コホモロジーとTate加群の比較）**
 >
 > $C/k$ を滑らかな幾何的連結射影曲線、$g$ を種数、$J$ を Jacobian、$\ell\ne p$ とする。このとき
->
-$$
+
+$
 H^1(\bar C,\mathbb Z_\ell(1))\simeq T_\ell J
 \simeq\mathbb Z_\ell^{2g},
 $$
->
-$$
+
+$
 H^1(\bar C,\mathbb Q_\ell(1))\simeq V_\ell J.
-$$
->
+$
+
 > 最初の同型および有理係数での比較は Galois 作用と可換である。定数係数の群は
->
-$$
+
+$
 H^0(\bar C,\mathbb Q_\ell)=\mathbb Q_\ell,
 \qquad H^2(\bar C,\mathbb Q_\ell)\simeq\mathbb Q_\ell(-1),
 $$
->
-$$
+
+$
 \dim_{\mathbb Q_\ell}H^1(\bar C,\mathbb Q_\ell)=2g,
 \qquad H^i(\bar C,\mathbb Q_\ell)=0\quad(i\ge3).
 $$
@@ -373,7 +373,7 @@ $$
 
 定数係数への変換には原始 $\ell^n$ 乗根 $\zeta_n$ を、$\zeta_{n+1}^\ell=\zeta_n$ となるよう選びます。初めに原始 $\ell$ 乗根を選び、その根を順に $\ell$ 乗して得られるように持ち上げれば、位数は毎回ちょうど $\ell$ 倍となります。$R_n\to\mu_{\ell^n}$、$a\mapsto\zeta_n^a$ は係数層の同型で、遷移写像と可換です。従って次数1の定数係数でも極限は同じ階数です。ただしこの同型は根の選択に依存します。
 
-次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。この変換は、選んだ根で $R_n(1)$ を自由階数1に表示してから、その双対と評価写像を取れば確認できます。係数還元と評価写像が可換なので、極限でも同じ関係を得ます。ここで $\mathbb Z_\ell(-1)=\varprojlim R_n(-1)$、$\mathbb Q_\ell(-1)=\mathbb Z_\ell(-1)\otimes\mathbb Q_\ell$ です。次数3以上は各段が零なので極限も零です。
+次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。次数1でも同じ係数変換で $H^1(\bar C,\mathbb Z_\ell)\simeq T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Z_\ell(-1)$ を得ます。この変換は、選んだ根で $R_n(1)$ を自由階数1に表示してから、その双対と評価写像を取れば確認できます。係数還元と評価写像が可換なので、極限でも同じ関係を得ます。ここで $\mathbb Z_\ell(-1)=\varprojlim R_n(-1)$、$\mathbb Q_\ell(-1)=\mathbb Z_\ell(-1)\otimes\mathbb Q_\ell$ です。次数3以上は各段が零なので極限も零です。
 <!-- proof-end -->
 
 この定理では次数1の twist を忘れないことが重要です。$T_\ell J$ と自然に比較するのは $H^1(\bar C,\mathbb Z_\ell(1))$ であって、定数係数の $H^1$ ではありません。
@@ -436,7 +436,7 @@ $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_
 ### ETO8-A4 曲線の次元
 - Level: A
 
-標数7の体上の滑らかな幾何的連結平面五次曲線について $\ell=3$ とする。種数と各次数の $\mathbb Q_3$ 係数の次元を求めよ。
+有限体 $\mathbb F_7$ 上の滑らかな幾何的連結平面五次曲線について $\ell=3$ とする。種数と各次数の $\mathbb Q_3$ 係数の次元を求めよ。
 
 <!-- solution-start -->
 **詳細解答**。[滑らかな平面曲線の種数公式](../../AG/AG3-11/index.md#cor-ag3-11-plane-genus) に $d=5$ を入れると $g=(5-1)(5-2)/2=6$。平面曲線は射影的で $3\ne7$ なので [曲線のl進コホモロジーとTate加群の比較](#thm-eto8-curve-ranks) が使えます。$b_0=b_2=1$、$b_1=2g=12$、$i\ge3$ で $b_i=0$ です。
