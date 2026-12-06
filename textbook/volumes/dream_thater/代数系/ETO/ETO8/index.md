@@ -380,7 +380,17 @@ $$
 
 このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。
 
-例えば $z=\ell$ を作用させた列は $(\ell P_n+2\ell Q_n)_n$ で、互換性を保ちます。さらに $[\ell]^{n-1}P_n=P_1\ne0$ かつ $\ell^nP_n=0$ なので $P_n$ の位数は $\ell^n$ です。従って $P=(P_n)_n$ はどの $\ell^s$（$s\ge0$）でも消えません。実際 $n>s$ の成分 $\ell^s P_n$ は非零です。従って $\ell$ を可逆にした $V_\ell J$ でも $P\otimes1$ は非零です。種数0では各段が零群なので極限も有理化も零群です。
+例えば $z=\ell$ を作用させた列は $(\ell P_n+2\ell Q_n)_n$ で、互換性を保ちます。
+
+さらに
+
+$$
+[\ell]^{n-1}P_n=P_1\ne0,\qquad \ell^nP_n=0
+$$
+
+なので $P_n$ の位数は $\ell^n$ です。従って $P=(P_n)_n$ はどの $\ell^s$（$s\ge0$）でも消えません。実際 $n>s$ の成分 $\ell^s P_n$ は非零です。
+
+従って $\ell$ を可逆にした $V_\ell J$ でも $P\otimes1$ は非零です。種数0では各段が零群なので極限も有理化も零群です。
 <!-- definition-example-end -->
 
 <a id="thm-eto8-curve-ranks"></a>
@@ -464,7 +474,15 @@ $$
 
 ## 5. Frobenius の作用と二つの曲線
 
-[有限体の算術・幾何Frobenius](../ETO7/index.md#def-eto7-field-frobenii) を思い出します。算術 Frobenius $\phi_q$ は $K$ 上の $q$ 乗写像、幾何 Frobenius $\gamma_q$ はその逆です。[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) により $R_n(r)$ 上で算術 Frobenius の倍率は $q^r$ です。従って幾何 Frobenius は $R_n(1)$ に $q^{-1}$ 倍、$R_n(-1)$ に $q$ 倍として作用します。$q$ は $\ell$ と互いに素なので各段で逆元が存在し、還元も可換です。極限および $\mathbb Q_\ell$ への拡大で同じ倍率を得ます。
+[有限体の算術・幾何Frobenius](../ETO7/index.md#def-eto7-field-frobenii) を思い出します。算術 Frobenius $\phi_q$ は $K$ 上の $q$ 乗写像、幾何 Frobenius $\gamma_q$ はその逆です。
+
+[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) により $R_n(r)$ 上で算術作用の倍率は $q^r$ です。従って幾何作用は次の倍率になります。
+
+$$
+R_n(1):\ q^{-1},\qquad R_n(-1):\ q.
+$$
+
+$q$ は $\ell$ と互いに素なので各段で逆元が存在し、還元も可換です。極限および $\mathbb Q_\ell$ への拡大で同じ倍率を得ます。
 
 [Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) は定数係数で両者が一致することを保証します。
 
