@@ -209,14 +209,22 @@ P:I^3\to S^2\times I,\qquad
 P(x,y,t)=(p(x,y),t)
 $$
 
-はコンパクト空間から Hausdorff 空間への連続全射なので商写像である。$P$ の各ファイバーは、$u\ne u_0$ では一点、$u=u_0$ では $\partial I^2\times\{t\}$ である。後者では $K=b$ で一定である。従って $K=F\circ P$ を満たす写像 $F$ が一意に定まり、商写像の定義から連続である。$K$ の境界条件より $F$ も両端と基点軌跡で $b$ となる。
+はコンパクト空間から Hausdorff 空間への連続全射なので商写像である。
+
+$P$ の各ファイバーは、$u\ne u_0$ では一点、$u=u_0$ では $\partial I^2\times\{t\}$ である。後者では $K=b$ で一定である。
+
+従って $K=F\circ P$ を満たす写像 $F$ が一意に定まり、商写像の定義から連続である。
+
+$K$ の境界条件より $F$ も両端と基点軌跡で $b$ となる。
 
 この二つの構成は互いに逆である。変形時刻 $s$ を加えた場合にも $P\times\operatorname{id}_I$ はコンパクト空間から Hausdorff 空間への連続全射なので商写像である。各 $s$ で固定条件が保たれるため、同じ構成が変形を双方向に対応させる。
 
 よって変形類の集合に全単射が誘導される。$K$ が定値写像である場合は $F$ も定値族であるため、零元との対応も成立する。
 <!-- proof-end -->
 
-幾何的には、この議論は $S^2$ の被約懸垂が $S^3$ と同相になることを示しています。実際、$P$ による立方体境界の像は両端と基点軌跡の和集合であり、その外では $P$ は一対一です。従って境界を潰した商同士の連続全単射が得られます。両端と軌跡を潰した商はコンパクト Hausdorff 空間なので、これは同相写像です。
+幾何的には、この議論は $S^2$ の被約懸垂が $S^3$ と同相になることを示しています。
+
+実際、$P$ による立方体境界の像は両端と基点軌跡の和集合であり、その外では $P$ は一対一です。従って境界を潰した商同士の連続全単射が得られます。両端と軌跡を潰した商はコンパクト Hausdorff 空間なので、これは同相写像です。
 
 ### 具体例：標準3球面の掃引
 
@@ -304,7 +312,21 @@ $M$ を連結閉向き付き滑らか3多様体とする。$H^1(M)=0$ と仮定�
 <!-- solution-start -->
 **詳細解答**
 
-[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の仮定である閉性と向き付けを満たす。次元3で次数1を選ぶと $H_2(M)\cong H^1(M)=0$ となる。次数0を選ぶと $H_3(M)\cong H^0(M)$ となる。連結多様体は道連結なので定数整数値の0コサイクルが $H^0(M)\cong\mathbb Z$ を与える。従って $H_3(M)\cong\mathbb Z$ で、その生成元は $[M]$ である。
+[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の仮定である閉性と向き付けを満たす。次元3で次数1を選ぶと
+
+$$
+H_2(M)\cong H^1(M)=0
+$$
+
+となる。次数0を選ぶと
+
+$$
+H_3(M)\cong H^0(M)
+$$
+
+となる。
+
+連結多様体は道連結なので定数整数値の0コサイクルが $H^0(M)\cong\mathbb Z$ を与える。従って $H_3(M)\cong\mathbb Z$ で、その生成元は $[M]$ である。
 <!-- solution-end -->
 
 ### 演習 M3T11-A3：二度の Hurewicz 適用
@@ -340,7 +362,9 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$\theta=t(1-t)u_1$ と置く。二乗和が $\cos^2\theta+\sin^2\theta=1$ なので像は $S^3$ に入る。連続関数の合成なので族は連続である。両端時刻では $\theta=0$、基点では $u_1=0$ なので $F=b$ となる。[基点付き2球面掃引族](#def-m3t11-sweepout) の条件をすべて満たす。
+$\theta=t(1-t)u_1$ と置く。二乗和が $\cos^2\theta+\sin^2\theta=1$ なので像は $S^3$ に入る。連続関数の合成なので族は連続である。
+
+両端時刻では $\theta=0$、基点では $u_1=0$ なので $F=b$ となる。[基点付き2球面掃引族](#def-m3t11-sweepout) の条件をすべて満たす。
 
 $$
 G(u,t,s)=(\cos((1-s)\theta),\sin((1-s)\theta),0,0)
@@ -364,7 +388,27 @@ $$
 R((u,r),s)=(u,(1-s)r)
 $$
 
-は $s=0$ で恒等、$s=1$ で $S^2\times\{0\}$ に入り、その部分空間を全時刻で固定する。従って [変形レトラクトによるホモトピー同値](../../ATOP/ATOP3/index.md#thm-atop3-deformation-equivalence) により $X$ は $S^2$ とホモトピー同値である。[球面の次元未満のホモトピー群](../../HTOP/HTOP3/index.md#thm-htop3-low-sphere) より $S^2$ は単連結である。0胞体と2胞体のCW構造から [胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で $H_2(S^2)=\mathbb Z$ となる。[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) と [特異ホモロジーのホモトピー不変性](../../ATOP/ATOP17/index.md#thm-atop17-homotopy-invariance) より、$X$ は単連結で $H_2(X)\cong\mathbb Z$ である。
+は $s=0$ で恒等、$s=1$ で $S^2\times\{0\}$ に入り、その部分空間を全時刻で固定する。
+
+従って [変形レトラクトによるホモトピー同値](../../ATOP/ATOP3/index.md#thm-atop3-deformation-equivalence) により $X$ は $S^2$ とホモトピー同値である。
+
+[球面の次元未満のホモトピー群](../../HTOP/HTOP3/index.md#thm-htop3-low-sphere) より $S^2$ は単連結である。
+
+0胞体と2胞体のCW構造から [胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で
+
+$$
+H_2(S^2)=\mathbb Z
+$$
+
+となる。
+
+[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) と [特異ホモロジーのホモトピー不変性](../../ATOP/ATOP17/index.md#thm-atop17-homotopy-invariance) より、$X$ は単連結であり、
+
+$$
+H_2(X)\cong\mathbb Z
+$$
+
+となる。
 
 $S^2$ に [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) を次数2で適用すると $\pi_2(S^2)\cong\mathbb Z$ である。上の基点固定変形から $\pi_2(X)\cong\mathbb Z$ となる。
 
