@@ -10,7 +10,7 @@
 
 単位元を $e$ とすると $ex=x$、$(gh)x=g(hx)$ です。
 
-滑らかな多様体 $X$ 上では、各写像 $x\mapsto gx$ が[微分同相](../../GEO/GEO1/index.md#def-geo1-diffeomorphism)である場合を考えます。逆は $x\mapsto g^{-1}x$ です。
+[滑らかな構造](../../GEO/GEO1/index.md#def-geo1-smooth-structure)を持つ多様体 $X$ 上では、各写像 $x\mapsto gx$ が[微分同相](../../GEO/GEO1/index.md#def-geo1-diffeomorphism)である場合を考えます。逆は $x\mapsto g^{-1}x$ です。
 
 点 $x$ とその移り先 $gx$ を同一視したいのですが、ある点だけが非単位元で固定されると、その近傍の同一視の仕方が他の場所と変わります。これを避ける条件が自由性です。
 
@@ -28,7 +28,22 @@ $$
 <!-- definition-example-start: def-m3t7-free-finite-action -->
 **定義の確認**
 
-$X=S^3=\{x\in\mathbb R^4:\|x\|=1\}$ とし、$G=\{I,-I\}$ を行列の積で群とします。球面の滑らかな構造は[球面の標準滑らかな構造](../../GEO/GEO1/index.md#prop-geo1-sphere-smooth)によります。$I$ は恒等写像で、$(-I)^2=I$ です。各行列はノルムを保つ滑らかな写像であり、自分自身が逆写像です。
+実4次元空間の標準基底に関する単位行列を $I$ と書き、次の球面と行列群を考えます。
+
+$$
+X=S^3=\{x\in\mathbb R^4:\|x\|=1\},
+\qquad G=\{I,-I\}.
+$$
+
+球面の滑らかな構造は[球面の標準滑らかな構造](../../GEO/GEO1/index.md#prop-geo1-sphere-smooth)によります。$I$ は恒等写像で、$(-I)^2=I$ なので行列の積で二元群になります。
+
+列ベクトル $x$ に対して作用を行列積 $gx$ で定めます。$\|gx\|=\|x\|=1$ なので球面を球面へ送ります。また
+
+$$
+Ix=x,\qquad (gh)x=g(hx)
+$$
+
+が成立します。各行列は滑らかな線形写像で、自分自身が逆写像なので球面への制限も微分同相です。
 
 非単位元が点を固定すると $-x=x$、すなわち $x=0$ となりますが、$0$ は球面に含まれません。従って自由です。
 <!-- definition-example-end -->
@@ -43,7 +58,7 @@ $X=S^3=\{x\in\mathbb R^4:\|x\|=1\}$ とし、$G=\{I,-I\}$ を行列の積で群�
 
 ## 2. 商空間はなぜ多様体になるか
 
-軌道の点数が一定というだけでは、まだ被覆であることを証明していません。一つの点の周りで、軌道上の他の点の近傍と重ならない小さな開集合を選びます。[被覆写像](../../ATOP/ATOP5/index.md#def-atop5-covering-map)のシートを、このような開集合の移し先として構成します。
+軌道の点数が一定というだけでは、まだ被覆であることを証明していません。一つの点の周りで、軌道上の他の点の近傍と重ならない小さな開集合を選びます。[被覆写像](../../ATOP/ATOP5/index.md#def-atop5-covering-map)のシートを、このような開集合の移し先として構成します。商の滑らかさは[滑らかなアトラス](../../GEO/GEO1/index.md#def-geo1-smooth-atlas)で、向きは[向き付けられたアトラス](../../GEO/GEO8/index.md#def-geo8-oriented-atlas)で判定します。
 
 <a id="thm-m3t7-free-quotient"></a>
 
@@ -137,7 +152,7 @@ $$
 
 [自由な有限群作用の商と被覆](#thm-m3t7-free-quotient)から $\pi$ は被覆であり、$X$ は単連結なので[普遍被覆の定義](../../ATOP/ATOP9/index.md#def-atop9-universal-cover)を満たす。
 
-ループ $\alpha$ を[道の持上げ](../../ATOP/ATOP5/index.md#thm-atop5-path-lifting)により $x_0$ から持ち上げる。
+ループ $\alpha:[0,1]\to X/G$ を[道の持上げ](../../ATOP/ATOP5/index.md#thm-atop5-path-lifting)により $x_0$ から持ち上げ、その道を $\widetilde\alpha$ と書く。
 
 終点は $y_0$ の上なので一意な $g$ により $gx_0$ と書ける。[持上げの終点不変性](../../ATOP/ATOP5/index.md#cor-atop5-endpoint-invariance)から $g$ はループのホモトピー類だけで決まる。
 
@@ -147,7 +162,7 @@ $$
 
 $\alpha*\beta$ の持上げは、まず $\widetilde\alpha$ を進み、次いで $g\widetilde\beta$ を進む道である。
 
-後者の始点は $gx_0$、その射影は $\beta$ なので、持上げの一意性で確定する。その終点は $g(hx_0)=(gh)x_0$ だから
+後者の始点は $gx_0$、その射影は $\beta$ なので、[道の持上げの一意性](../../ATOP/ATOP5/index.md#thm-atop5-path-lifting)で確定する。その終点は $g(hx_0)=(gh)x_0$ だから
 
 $$
 \Phi([\alpha][\beta])=gh
@@ -167,7 +182,7 @@ $D$ と $x\mapsto gx$ は $\pi$ の二つの持上げで、連結な $X$ の一�
 [連結空間上の持上げの一意性](../../ATOP/ATOP5/index.md#lem-atop5-lift-uniqueness)より全点で一致する。従って $g\mapsto (x\mapsto gx)$ はデッキ変換群への全単射な準同型である。
 <!-- proof-end -->
 
-単連結性を外すと、終点から群元を読む写像が全射であっても、閉じた持上げを縮める段階が使えません。例えば円周の $p$ 枚被覆 $z\mapsto z^p$ では、底の基本群は無限巡回群であり、終点を読む写像は整数を $p$ で割った余りへ送る写像です。
+単連結性を外すと、終点から群元を読む写像が全射であっても、閉じた持上げを縮める段階が使えません。例えば円周の $p$ 枚被覆 $z\mapsto z^p$ では、底の基本群は[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle)により無限巡回群であり、終点を読む写像は整数を $p$ で割った余りへ送る写像です。
 
 ## 4. 球面空間形
 
@@ -192,7 +207,19 @@ $$
 
 共通部分は $U$ の座標では $\mathbb R^3\setminus\{0\}$ となり、任意の二点を原点を避けた折れ線で結べます。従って[van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen)をこの二開集合と共通部分の基点に適用すると、二つの自明群の自由積の商なので $\pi_1(S^3)=\{1\}$ です。二開集合は弧状連結で共通部分が空でないため球面全体も弧状連結です。従って任意の基点で基本群が自明となります。
 
-ここからは点の同一視に加えて、球面上の長さと角度を保ちます。実4次正方行列 $A$ が $A^{\mathsf T}A=I$ を満たせば内積を保ち、$\det A=1$ なら周囲の実4次元空間の向きも保ちます。このような行列全体を $SO(4)$ と書きます。
+ここからは点の同一視に加えて、球面上の長さと角度を保ちます。実4次正方行列 $A$ は標準基底で表した線形写像であり、$A^{\mathsf T}$ は転置行列です。列ベクトル $u,v$ の標準内積について
+$$
+\langle Au,Av\rangle=(Au)^{\mathsf T}Av=u^{\mathsf T}A^{\mathsf T}Av
+$$
+となります。従って $A^{\mathsf T}A=I$ なら内積を保ちます。逆に内積を保つなら標準基底の各対を $u,v$ に代入して $A^{\mathsf T}A=I$ を得ます。
+
+さらに [ベクトル空間の向き](../../GEO/GEO8/index.md#def-geo8-vector-space-orientation) の判定により $\det A=1$ なら周囲の実4次元空間の向きも保ちます。本講ではこの二条件を満たす実行列の集合を
+
+$$
+SO(4)=\{A\in\mathbb R^{4\times4}:A^{\mathsf T}A=I,\ \det A=1\}
+$$
+
+と書きます。単位行列を含み、積と逆行列も二条件を満たすので、行列の積に関して群です。
 
 球面の向きは[境界向き](../../GEO/GEO8/index.md#def-geo8-boundary-orientation)の規約で、外向き法線 $x$ と接空間の基底の順序から決めるので、$A$ が $x$ を $Ax$ に送るとき接空間の向きも保ちます。
 
@@ -206,7 +233,7 @@ $$
 <!-- definition-example-start: def-m3t7-spherical-space-form -->
 **定義の確認**
 
-$G=\{I,-I\}$ は有限部分群であり、$(-I)^{\mathsf T}(-I)=I$、$\det(-I)=(-1)^4=1$ なので $SO(4)$ に含まれます。第1節で自由性を確認しました。従って $S^3/G$ は球面空間形です。
+$G=\{I,-I\}$ は有限部分群であり、$(-I)^{\mathsf T}(-I)=I$、$\det(-I)=(-1)^4=1$ なので $SO(4)$ に含まれます。[自由な有限群作用の定義](#def-m3t7-free-finite-action)の確認で球面上の作用と自由性を確認しました。従って $S^3/G$ は球面空間形です。
 
 一つの実1次元線形部分空間には単位ベクトルがちょうど二つ、$x,-x$ あります。よってこの商は $\mathbb R^4$ の原点を通る直線全体である実射影空間 $\mathbb{RP}^3$ です。
 
@@ -214,6 +241,8 @@ $G=\{I,-I\}$ は有限部分群であり、$(-I)^{\mathsf T}(-I)=I$、$\det(-I)=
 
 例えば $x_i>0$ のとき、比の組から $(x_i,x_j)$ を $x_i=1/\sqrt{1+\sum_{j\ne i}(x_j/x_i)^2}$ によって復元できるため、上で作った滑らかな構造とも一致します。
 <!-- definition-example-end -->
+
+ここで用いる [閉3多様体](../M3T1/index.md#def-m3t1-closed-three-manifold) は非空・コンパクト・境界なしという条件を持つ3次元多様体で、連結性と向きは別に確かめます。
 
 <a id="thm-m3t7-spherical-pi1"></a>
 
@@ -243,9 +272,18 @@ $$
 
 特に $\pi_1(\mathbb{RP}^3)\cong\mathbb Z/2\mathbb Z$ です。球面の局所的な計量は商にも移ります。
 
-$y=\pi(x)$ とし、$y$ での接ベクトル $v,w$ を一つのシートに持ち上げたものを $\widetilde v,\widetilde w$ とすると、内積を $\langle\widetilde v,\widetilde w\rangle_{\mathbb R^4}$ で定められます。
+$y=\pi(x)$ とし、$y$ での接ベクトル $v,w\in T_yM$ を取ります。[滑らかな写像の微分](../../GEO/GEO2/index.md#def-geo2-differential)を $d\pi_x:T_xS^3\to T_yM$ と書きます。射影はシート上で微分同相なので、[多様体上の連鎖律](../../GEO/GEO2/index.md#thm-geo2-composition-differential)を局所逆写像との合成に適用すると $d\pi_x$ は線形同型です。そこで
+$$
+\widetilde v=(d\pi_x)^{-1}v,\qquad
+\widetilde w=(d\pi_x)^{-1}w
+$$
+と持ち上げ、球面の接ベクトルを実4次元の速度ベクトルと見て内積を $\langle\widetilde v,\widetilde w\rangle_{\mathbb R^4}$ で定めます。
 
-別のシートでは持上げが $g\widetilde v,g\widetilde w$ に変わるだけで、
+別のシートの点を $gx$ とします。$\pi\circ g=\pi$ に連鎖律を適用すると
+$$
+d\pi_{gx}\circ dg_x=d\pi_x
+$$
+です。$g$ は線形写像の制限なので、[微分は曲線の速度を送る](../../GEO/GEO2/index.md#prop-geo2-differential-curves)ことから $dg_x(\widetilde v)=g\widetilde v$ です。従って持上げが $g\widetilde v,g\widetilde w$ に変わるだけで、
 
 $$
 \langle g\widetilde v,g\widetilde w\rangle
@@ -259,9 +297,17 @@ $$
 
 ## 5. 巡回群作用を計算し、貼付模型と結び付ける
 
-$\mathbb R^4=\mathbb C^2$ と同一視します。$p\ge2$ を整数、$a$ を整数とし、$\zeta=e^{2\pi i/p}$ と置きます。
+$(x_1,x_2,x_3,x_4)\mapsto(z_1,z_2)=(x_1+\mathrm i x_2,x_3+\mathrm i x_4)$ により $\mathbb R^4=\mathbb C^2$ と同一視します。$\mathrm i$ は虚数単位で、球面の条件は $|z_1|^2+|z_2|^2=1$ です。$p\ge2$ を整数、$a$ を整数とし、$\zeta=e^{2\pi i/p}$ と置きます。
 
-行列 $T=\operatorname{diag}(\zeta,\zeta^a)$ は二つの実平面での回転なので内積を保ち、各回転の実行列式は1、全体も1です。
+行列 $T=\operatorname{diag}(\zeta,\zeta^a)$ は二つの複素座標をそれぞれ回転させる対角行列です。複素数 $z=x+\mathrm i y$ に $e^{\mathrm i\theta}$ を掛ける写像の実行列は
+$$
+R_\theta=
+\begin{pmatrix}
+\cos\theta&-\sin\theta\\
+\sin\theta&\cos\theta
+\end{pmatrix}.
+$$
+実際、積の実部と虚部は $x\cos\theta-y\sin\theta$ と $x\sin\theta+y\cos\theta$ です。2次単位行列を $I_2$ と書くと $R_\theta^{\mathsf T}R_\theta=I_2$、$\det R_\theta=\cos^2\theta+\sin^2\theta=1$ なので、二つの回転を対角ブロックとする実4次行列 $T$ は $SO(4)$ に属します。
 
 $T^p=I$ であり、第1成分により $T^k=I$ なら $p$ は $k$ を割り切るので、生成する群 $G$ の位数は $p$ です。
 
@@ -388,7 +434,18 @@ $$
 
 従って第2領域の子午線 $(m',l')=(t,0)$ は第1領域の $(-at,pt)$ に送られる。これは斜率 $-a\mu+p\lambda$ である。
 
-境界の両側では横断座標として $s=|z_2|^2-1/2$ を使える。$s$ は境界で0となり、各側で $|W|^2=1+2s$、$|W'|^2=1-2s$ である。境界付近では円板の半径が正なので、この座標と偏角による貼付は滑らかである。従って得た二つの中実トーラスの線形貼付は前講の滑らかな貼付模型に一致する。
+境界の両側では横断座標として $s=|z_2|^2-1/2$ を使える。$s$ は境界で0となり、各側で $|W|^2=1+2s$、$|W'|^2=1-2s$ である。両複素座標が非零である境界付近では、偏角と $s$ が滑らかな局所座標を与える。有限群は偏角だけを平行移動し $s$ を保つため、商でも境界の角度座標と $s$ を使える。
+
+ただし滑らかな貼付を確認するには、前講の [Dehn充填](../M3T6/index.md#def-m3t6-dehn-filling) の積近傍の規約と横断座標を合わせる必要がある。第2領域の円板の半径を $\rho'=|W'|$ とすると、内向き座標は
+$$
+1-\rho'=1-\sqrt{1-2s}.
+$$
+第1領域では $s\le0$ であるから、その内向き座標を $\sqrt{1-2s}-1$ と選ぶ。これは半径 $\rho=|W|$ で書けば $\sqrt{2-\rho^2}-1$ であり、境界付近で非負かつ境界で0になる。第1領域の内向き座標に負号を付けて第2領域の座標とつなぐと、両側で同じ式
+$$
+h(s)=1-\sqrt{1-2s},\qquad
+h'(s)=(1-2s)^{-1/2}
+$$
+を得る。$h'(0)=1$ で、逆写像は $s=h-h^2/2$ だから境界をまたぐ滑らかな座標となる。これは前講の $L(1,0)$ の貼付と同じ積近傍の選択であり、角度の貼付行列と合わせて滑らかな貼付模型が一致する。
 
 [線形貼付の選択独立性](../M3T6/index.md#prop-m3t6-filling-independence)より第2列の選び方によらず $L(p,-a)$ を得る。
 <!-- proof-end -->
@@ -574,9 +631,19 @@ $Gx$ の上の点は $H T^k x$ である。
 <!-- solution-start -->
 **詳細解答**
 
-球面の接空間は $x_0$ と直交するベクトル全体である。実際、球面上の曲線 $c(t)$ に対し $c(t)^{\mathsf T}c(t)=1$ を微分すると $c(0)^{\mathsf T}c'(0)=0$。
+球面の接空間は $x_0$ と直交するベクトル全体である。実際、$c(0)=x_0$ を満たす球面上の滑らかな曲線 $c(t)$ を取る。[曲線が定める微分作用素](../../GEO/GEO2/index.md#def-geo2-curve-tangent)の速度表示を使い、$c'(t)=dc/dt$ は各成分を曲線の実変数 $t$ で微分したものとする。$c(t)^{\mathsf T}c(t)=1$ を積の微分で計算すると
+$$
+0=\frac{d}{dt}(c(t)^{\mathsf T}c(t))
+=2c(t)^{\mathsf T}c'(t).
+$$
+$t=0$ を代入すると $x_0^{\mathsf T}c'(0)=0$ となる。
 
-逆に $u\perp x_0$ なら $c(t)=(x_0+tu)/\|x_0+tu\|$ は球面上の曲線で、$\|x_0+tu\|=\sqrt{1+t^2\|u\|^2}$ を微分して $c'(0)=u$ と確認できる。両ベクトルの第1成分が0なので接ベクトルである。射影は[自由な有限群作用の商と被覆](#thm-m3t7-free-quotient)により各シート上で微分同相なので、射影の微分によって商の接ベクトルを定められる。
+逆に $u\perp x_0$ なら $c(t)=(x_0+tu)/\|x_0+tu\|$ は球面上の曲線である。$u$ は固定して $t$ を動かす。直交性から $\|x_0+tu\|=\sqrt{1+t^2\|u\|^2}$ であり分母は正である。連鎖律と積の微分から
+$$
+c'(t)=\frac{u}{\sqrt{1+t^2\|u\|^2}}
+-\frac{(x_0+tu)t\|u\|^2}{(1+t^2\|u\|^2)^{3/2}}
+$$
+を得る。$t=0$ を代入すると $c'(0)=u$ となる。両ベクトルの第1成分が0なので接ベクトルである。射影は[自由な有限群作用の商と被覆](#thm-m3t7-free-quotient)により各シート上で微分同相なので、射影の微分によって商の接ベクトルを定められる。
 
 第4節で定めた商の内積は
 
@@ -629,7 +696,7 @@ $$
 
 この道は第1の中実トーラスの商の座標で $Z=u^7=e^{2\pi it}$、$W=0$ となり、芯を一周する。従って前講の貼付模型での芯の生成元 $c$ に対応する。
 
-貼付の子午線の像は $-3\mu+7\lambda$ であり、補空間の子午線は縮み経度方向が $c$ となるから、新しい関係は $c^7=1$ である。[Dehn充填の基本群](../M3T6/index.md#thm-m3t6-filling-group)により $\langle c\mid c^7=1\rangle\cong\mathbb Z/7\mathbb Z$。群の位数だけでなく具体的な生成元の対応も得られた。
+貼付の子午線の像は $-3\mu+7\lambda$ であり、第1の中実トーラスの子午線は円板で縮み、[子午線と経度方向の曲線](../M3T2/index.md#def-m3t2-meridian-longitude)の経度方向が $c$ となるから、新しい関係は $c^7=1$ である。[Dehn充填の基本群](../M3T6/index.md#thm-m3t6-filling-group)により $\langle c\mid c^7=1\rangle\cong\mathbb Z/7\mathbb Z$。群の位数だけでなく具体的な生成元の対応も得られた。
 <!-- solution-end -->
 
 ## 8. まとめと次講への接続
