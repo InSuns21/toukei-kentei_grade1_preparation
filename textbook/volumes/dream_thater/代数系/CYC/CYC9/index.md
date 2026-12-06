@@ -173,7 +173,7 @@ $$
 =A[t,I/t]\otimes_kB.
 $$
 
-各 $t$ の次数成分を比較しても一致します。従って $t=0$ の特殊ファイバーは元の正規錐の $Z$ との積です。特殊化した基本サイクルも積に対応します（純次元スキームへの特殊化は Fulton, Example 6.2.1、外積との整合性は同 Example 6.5.2）。法束 $E$ の射影を $q:E\to S\times_TY$ とすると、積側の束射影は $q\times\operatorname{id}_Z$ です。任意の $u\in CH_{d-r}(S\times_TY)$ に対し、平坦pullbackと外積の定義から
+各 $t$ の次数成分を比較しても一致します。従って $t=0$ の特殊ファイバーは元の正規錐の $Z$ との積です。特殊化した基本サイクルも積に対応します（純次元スキームへの特殊化は Fulton, Example 6.2.1、外積との整合性は同 Example 6.5.2）。法束 $E$ の射影を $q:E\to S\times_TY$ とすると、積側の束射影は $q\times\operatorname{id}_Z$ です。任意の $u\in CH_{d-r}(S\times_TY)$ に対し、[平坦pullback](../CYC3/index.md#def-cyc3-pull)で各サイクルの逆像とその生成点の長さを求め、[Chow群の外積](#def-cyc9-exterior-product)で積を取ると
 
 $$
 (q\times\operatorname{id}_Z)^*(u\times b)=q^*u\times b.
