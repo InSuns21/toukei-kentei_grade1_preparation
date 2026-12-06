@@ -146,5 +146,5 @@ chapters:
     title: "実験：古典FFT/NTT・直接行列積との厳密比較、予測・修復の小規模核の一致検査、数値誤差・準備・メモリ・SIMD/GPU・bit complexityの限界。FFT畳み込み・PDE・画像/GIS・暗号の適用条件、実測と漸近比を分離。"
   - id: FFT36
     path: textbook/volumes/dream_thater/計算系/FFT/FFT36
-    status: planned
+    status: completed
     title: "研究証明監査：原論文の定理・補題台帳、companionの入力、Leanの単独・batch上下界・公理・固定版・独立kernel照合、未確認項目・$\\epsilon=0$ 問題・MMX/EOM/整数乗算とのモデル比較。"

@@ -1,0 +1,6 @@
+chapter: FFT36
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT13, FFT22, FFT32, FFT34, FFT35, FML5, FML6, FML7]
+forward_references: []
+concepts: []

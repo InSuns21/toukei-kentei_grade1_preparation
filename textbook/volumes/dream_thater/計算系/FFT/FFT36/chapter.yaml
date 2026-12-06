@@ -1,0 +1,20 @@
+id: FFT36
+title: "有限Fourier変換の研究証明を読む――定理・形式化・計算モデル"
+volume: foundations
+status: supplementary
+prerequisites: [FFT13, FFT22, FFT32, FFT34, FFT35, FML5, FML6, FML7]
+official_scope: []
+learning_objectives:
+  - 原論文の定理・補題の論証と外部入力を対応づけられる
+  - 単独・一括・頑健下界のLeanの量化と計算モデルを照合できる
+  - 固定版・許容公理・実際の公理・独立カーネルの検証を区別できる
+  - 一括Fourier下界から形式多項式乗算下界への移送を再現できる
+  - 対数指数の端点と別の計算モデルへの移行条件を説明できる
+definitions: []
+theorems: []
+canonical_examples: [法7の混合順逆変換, 二範囲の頑健定数, 多項式乗算への移送, 端点の反例]
+problem_patterns: [FFT36-A01, FFT36-A02, FFT36-A03, FFT36-A04, FFT36-B01, FFT36-B02, FFT36-B03, FFT36-B04, FFT36-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
