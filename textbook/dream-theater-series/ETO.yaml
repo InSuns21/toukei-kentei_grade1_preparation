@@ -31,7 +31,7 @@ chapters:
     title: "固有基底変換・滑らかな基底変換の主張と適用条件"
   - id: ETO7
     path: textbook/volumes/dream_thater/代数系/ETO/ETO7
-    status: planned
+    status: completed
     title: "有限体のFrobenius・幾何的／算術的規約"
   - id: ETO8
     path: textbook/volumes/dream_thater/代数系/ETO/ETO8

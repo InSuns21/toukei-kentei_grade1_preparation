@@ -1,0 +1,43 @@
+chapter: ETO7
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO5, ETO2]
+forward_references: []
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+concepts:
+  - id: etale.field-frobenii
+    name: "有限体の算術・幾何Frobenius"
+    kind: definition
+    introduction: formal
+    requires: [etale.absolute-galois-group, algebra.relative-frobenius-automorphism]
+  - id: etale.frobenius-extension-power
+    name: "有限体拡大でのFrobeniusの冪"
+    kind: proposition
+    introduction: formal
+    requires: [etale.field-frobenii, algebra.finite-field-root-set]
+  - id: etale.finite-field-scheme-frobenius
+    name: "有限体上のFrobenius射"
+    kind: definition
+    introduction: formal
+    requires: [algebra.frobenius-map, algebraic-geometry.scheme, algebraic-geometry.base-change]
+  - id: etale.frobenius-rational-fixed
+    name: "Frobeniusの固定点と有理点"
+    kind: theorem
+    introduction: formal
+    requires: [etale.finite-field-scheme-frobenius, etale.frobenius-extension-power]
+  - id: etale.closed-point-count
+    name: "閉点の次数別点数公式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.frobenius-rational-fixed, etale.field-galois-set-equivalence]
+  - id: etale.geometric-fiber-galois-action
+    name: "幾何ファイバーのGalois作用"
+    kind: definition
+    introduction: formal
+    requires: [etale.absolute-galois-group, etale.etale-cohomology, algebraic-geometry.base-change]
+  - id: etale.frobenius-geometric-action
+    name: "Frobenius射の引き戻しと幾何Galois作用"
+    kind: theorem
+    introduction: formal
+    requires: [etale.geometric-fiber-galois-action, etale.finite-field-scheme-frobenius, etale.frobenius-extension-power]

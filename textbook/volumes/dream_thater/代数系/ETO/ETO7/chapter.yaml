@@ -1,0 +1,27 @@
+id: "ETO7"
+title: "有限体のFrobenius・幾何的／算術的規約"
+volume: foundations
+status: supplementary
+prerequisites: [ETO5, ETO2]
+official_scope: []
+learning_objectives:
+  - 算術Frobeniusと幾何Frobeniusを区別し有限体拡大での冪を計算する
+  - スキームのFrobenius射と代数閉包上の絶対Frobeniusを環表示で区別する
+  - 閉点の次数から有理点数を導出し逆に閉点数を求める
+  - 幾何ファイバーのGalois作用の合成順序と定数係数の引き戻しの比較を説明する
+  - 有限係数のTate twistの算術・幾何作用と有限集合での跡を計算する
+definitions:
+  - { id: ETO7-DEF-01, name: "有限体の算術・幾何Frobenius" }
+  - { id: ETO7-DEF-02, name: "有限体上のFrobenius射" }
+  - { id: ETO7-DEF-03, name: "幾何ファイバーのGalois作用" }
+theorems:
+  - { id: ETO7-PROP-01, name: "有限体拡大でのFrobeniusの冪" }
+  - { id: ETO7-THM-01, name: "Frobeniusの固定点と有理点" }
+  - { id: ETO7-THM-02, name: "閉点の次数別点数公式" }
+  - { id: ETO7-THM-03, name: "Frobenius射の引き戻しと幾何Galois作用" }
+canonical_examples: [三次有限体拡大, アフィン直線のFrobenius射, 次数別閉点, 三点の関数空間の標準基底, 有限係数のTate twist]
+problem_patterns: [ETO7-A1, ETO7-A2, ETO7-A3, ETO7-A4, ETO7-B1, ETO7-B2, ETO7-B3, ETO7-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
