@@ -2,9 +2,13 @@
 
 二つの曲線を交わらせると、横断する場合には点が得られます。しかし同じ曲線を二度使うと、集合の交叉は曲線のままです。[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)は、実際の交叉の次元ではなく、元の正則埋込みの長さに従って次元を下げます。本講ではこの演算を対角埋込みに適用し、同じ空間のサイクルを掛ける方法を構成します。
 
-直接前提：[CYC8](../CYC8/index.md)。その先行講座であるCYC1–7、AG3-12の結果も以下で利用します。
+直接前提：[CYC8](../CYC8/index.md)、[CAT2-02](../../../基礎論系/CAT/CAT2-02/index.md)。その先行講座であるCYC1–7、AG3-12の結果も以下で利用します。
 
-以下、$k$ は任意の体、すべてのスキームは $k$ 上有限型かつ分離とします。$X$ が滑らかというときは、構造射がアフィン開上で[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)を満たすことを指します。特に $X$ が純次元 $n$ なら、全ての既約成分の次元が $n$ です。$CH_d$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。
+以下、$k$ は任意の体、すべてのスキームは $k$ 上有限型かつ分離とします。
+
+$X$ が滑らかというときは、構造射がアフィン開上で[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)を満たすことを指します。特に $X$ が純次元 $n$ なら、全ての既約成分の次元が $n$ です。
+
+$CH_d$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。
 
 ## 1. まず別々の空間で積を作る
 
@@ -72,22 +76,17 @@ $j$ は固有で、閉埋込みなので各生成点の体拡大次数は1です
 
 同じ空間 $X$ の二つの点の組を作り、二つの座標が一致する部分を切り出します。この操作は集合だけでなくスキームの射として記述します。
 
-<a id="def-cyc9-diagonal"></a>
-
-<!-- formal-statement-start -->
-> **定義（対角射）**
-> $k$ 上有限型分離スキーム $X$ の二つの射影を $p_1,p_2:X\times_kX\to X$ とする。対角射 $\Delta:X\to X\times_kX$ は
+[対角射](../../../基礎論系/CAT/CAT2-02/index.md#def-cat2-02-diagonal) を体上のスキームの圏で用います。二つの射影を $p_1,p_2:X\times_k X\to X$ とすると、積の普遍性によって
 
 $$
 p_1\circ\Delta=p_2\circ\Delta=\operatorname{id}_X
 $$
 
-> を満たす唯一の射である。分離性により閉埋込みである。
-<!-- formal-statement-end -->
+を満たす射 $\Delta:X\to X\times_k X$ が一意に存在します。分離性によりこの射は閉埋込みです。
 
-<!-- definition-example-start: def-cyc9-diagonal -->
-**定義の確認**。$X=\mathbb A^2_k$ では積の座標を $(x_1,x_2,y_1,y_2)$ とします。対角射の環の写像は $x_i,y_i$ をともに $x_i$ に送ります。したがって二つの射影との合成は恒等射です。写像は全射で、核は $(y_1-x_1,y_2-x_2)$ です。積の普遍性からこのような射は一意であり、閉埋込みであることも確認できます。
-<!-- definition-example-end -->
+例えば $X=\mathbb A_k^2$ では積の座標を $(x_1,x_2,y_1,y_2)$ とします。環の写像は $x_i,y_i$ をともに $x_i$ に送るので、二つの射影との合成は恒等射です。
+
+この環の写像は全射で、核は $(y_1-x_1,y_2-x_2)$ です。従ってこの場合も閉埋込みであることを直接確認できます。
 
 <a id="prop-cyc9-regular-diagonal"></a>
 
@@ -98,7 +97,7 @@ $$
 
 ### 証明の見取り図
 
-アフィン空間では差を取る座標変換で対角を座標部分空間にできます。一般の滑らかな空間でも、滑らかな射の切断に関する局所定理により同じ長さを得ます。
+アフィン空間では差を取る座標変換で対角を座標部分空間にできます。一般の場合は、滑らかな射の切断が相対次元だけの長さを持つ正則埋込みになるという事実を使います。
 
 <!-- proof-start -->
 ### 証明
@@ -108,9 +107,17 @@ $$
 一般の場合は滑らかな相対次元 $n$ の分離射の切断が長さ $n$ の正則埋込みであるという局所定理を用います（[Stacks Project, Lemma 37.62.18](https://stacks.math.columbia.edu/tag/0FDP) と同証明が参照する切断の定理）。第一射影 $p_1:X\times X\to X$ は構造射 $X\to\operatorname{Spec}k$ の基底変換です。[滑らかさの基底変換による保存](../../AG/AG3-12/index.md#prop-ag3-12-smooth-base-change)により滑らかで、各幾何学的ファイバーは次元 $n$ です。$\Delta$ は $p_1$ の切断なので、上の局所定理が適用されます。
 <!-- proof-end -->
 
-滑らかさを失うとこの議論は使えません。例えば $X=V(xy)\subset\mathbb A^2$ の原点で、積の環は $k[x,y,u,v]/(xy,uv)$ です。対角のイデアルは $(u-x,v-y)$ で、原点の極大イデアルを $\mathfrak m$、対角のイデアルを $I$ とします。$I\subset\mathfrak m$ なので $\mathfrak m I\subset\mathfrak m^2$ です。$u-x,v-y$ の像は $\mathfrak m/\mathfrak m^2$ で一次独立です（環の関係式 $xy,uv$ はともに二次）。従って $I/\mathfrak m I$ でも独立で、局所イデアルの最小生成元数は2です。ところが対角の次元は1、積の次元は2です。余次元1の正則埋込みなら局所的に一本で生成されるので、ここでは対角は正則埋込みではありません。
+滑らかさを失うとこの議論は使えません。例えば $X=V(xy)\subset\mathbb A^2$ の原点で、積の環は $k[x,y,u,v]/(xy,uv)$ です。
 
-### 2.1 Gysin写像を続けて使うための定理
+対角のイデアルは $(u-x,v-y)$ で、原点の極大イデアルを $\mathfrak m$、対角のイデアルを $I$ とします。
+
+$I\subset\mathfrak m$ なので $\mathfrak m I\subset\mathfrak m^2$ です。$u-x,v-y$ の像は $\mathfrak m/\mathfrak m^2$ で一次独立です（環の関係式 $xy,uv$ はともに二次）。
+
+従って $I/\mathfrak m I$ でも独立で、局所イデアルの最小生成元数は2です。
+
+ところが対角の次元は1、積の次元は2です。余次元1の正則埋込みなら局所的に一本で生成されるので、ここでは対角は正則埋込みではありません。
+
+### 2.1 Gysin写像を続けて使う条件
 
 前講の構成は一つの正則埋込みに対するものでした。二つの埋込みを続けて使うには、変形して得た類を別のGysin写像に渡してよいことが必要です。ここでは次の一般定理を入力として使います。証明には二重の変形やブローアップによる因子への還元が必要であり、一つの変形空間だけを構成した前講から自動的に従うわけではありません。
 
@@ -120,14 +127,14 @@ $$
 > **定理（refined Gysin写像の整合性）**
 > 有限型分離 $k$-スキーム間の正則閉埋込みに対するrefined Gysin写像について、次が成立する。
 >
-> 1. 正則閉埋込み $i:S\hookrightarrow T$、射 $Y\to T$ と固有射 $g:Y'\to Y$ を取る。$g_S:S\times_TY'\to S\times_TY$ を誘導される固有射とすると、任意の $a\in CH_d(Y')$ に対し
+> (i) 正則閉埋込み $i:S\hookrightarrow T$、射 $Y\to T$ と固有射 $g:Y'\to Y$ を取る。$g_S:S\times_TY'\to S\times_TY$ を誘導される固有射とすると、任意の $a\in CH_d(Y')$ に対し
 
 $$
 i^!g_*a=(g_S)_*i^!a.
 $$
 
 > 二つの $i^!$ はそれぞれ $Y$ と $Y'$ の上で構成する。
-> 2. 正則閉埋込み $i:S\hookrightarrow T$、$j:T\hookrightarrow U$ の合成に対し、任意の $Y\to U$ の上で
+> (ii) 正則閉埋込み $i:S\hookrightarrow T$、$j:T\hookrightarrow U$ の合成に対し、任意の $Y\to U$ の上で
 
 $$
 (j\circ i)^!=i^!\circ j^!
@@ -135,7 +142,7 @@ $$
 
 > が成立する。右辺の各写像の基底は順にファイバー積で引き戻す。
 >
-> 3. 正則閉埋込み $i:S\hookrightarrow T$、任意の $Y\to T$ と有限型分離 $k$-スキーム $Z$ に対して
+> (iii) 正則閉埋込み $i:S\hookrightarrow T$、任意の $Y\to T$ と有限型分離 $k$-スキーム $Z$ に対して
 
 $$
 (i\times\operatorname{id}_Z)^!(a\times b)
@@ -181,7 +188,15 @@ $$
 [外積の有理同値との両立](#thm-cyc9-exterior-descent)と[滑らかなスキームの対角の正則性](#prop-cyc9-regular-diagonal)により、入力の類だけで出力が決まります。$d=n-p,e=n-q$ を代入すると出力の次元は $n-p-q$ で、余次元は $p+q$ です。
 
 <!-- definition-example-start: def-cyc9-intersection-product -->
-**定義の確認**。$X=\mathbb P^2$、$L=V(X_0)$、$M=V(X_1)$ とします。交わる点 $P=[0:0:1]$ の近傍の座標は $x=X_0/X_2,y=X_1/X_2$ です。$L\times M$ はこの近傍で座標 $(y,x')$ を持ち、対角の二つの式は $x'=0,-y=0$ に制限されます。これらは正則列です。正規錐は点上の二次元ベクトル空間で、元の対角の法束への写像はこの二つの独立な座標による同型です。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)および[特殊化の計算](../CYC8/index.md#thm-cyc8-specialization)から特殊化したサイクルは階数2の束の基本サイクルです。束のpullbackの逆を取ると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
+**定義の確認**。$X=\mathbb P^2$、$L=V(X_0)$、$M=V(X_1)$ とします。
+
+交わる点 $P=[0:0:1]$ の近傍の座標は $x=X_0/X_2,y=X_1/X_2$ です。
+
+$L\times M$ はこの近傍で座標 $(y,x')$ を持ち、対角の二つの式は $x'=0,-y=0$ に制限されます。これらは正則列です。
+
+正規錐は点上の二次元ベクトル空間で、元の対角の法束への写像はこの二つの独立な座標による同型です。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)および[特殊化の計算](../CYC8/index.md#thm-cyc8-specialization)から特殊化したサイクルは階数2の束の基本サイクルです。
+
+束のpullbackの逆を取ると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
 <!-- definition-example-end -->
 
 ## 4. 三重積で括弧の違いを調べる
@@ -198,7 +213,7 @@ $$
 CH^*(X)=\bigoplus_{p=0}^n CH^p(X)
 $$
 
-> は対角による交叉積を乗法とし、基本類 $[X]\in CH^0(X)$ を単位元とする可換結合的な次数付き環になる。可換性は符号なしの通常の可換性である。
+> は対角による交叉積を乗法とし、基本サイクルのChow類 $[X]\in CH^0(X)$ を単位元とする可換結合的な次数付き環になる。可換性は符号なしの通常の可換性である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -263,7 +278,17 @@ $$
 
 よって結合則が $CH_{d+e+f-2n}(X)$ で成立します。
 
-最後に $V\subset X$ を次元 $d$ の整閉部分とします。$[V]\times[X]$ は $V\times X$ の基本サイクルの押し出しです（$V\times X$ は純次元 $d+n$）。対角を $V\times X$ に引き戻した閉部分は、$V\hookrightarrow X$ のグラフ $V\hookrightarrow V\times X$ です。第一射影 $V\times X\to V$ は滑らかな相対次元 $n$ の射なので、その切断であるグラフは長さ $n$ の正則埋込みです。その余法層は対角の余法層を $V$ に引き戻したものと一致します。実際、両方とも第二座標を第一座標に一致させる局所方程式で生成され、元の余法層からの全射（[基底変換後の正規錐の埋込み](../CYC8/index.md#prop-cyc8-cone-embedding)の証明の一次成分）は階数 $n$ の自由加群間の全射なので同型です。
+最後に $V\subset X$ を次元 $d$ の整閉部分とします。
+
+$[V]\times[X]$ は $V\times X$ の基本サイクルの押し出しです（$V\times X$ は純次元 $d+n$）。
+
+対角を $V\times X$ に引き戻した閉部分は、$V\hookrightarrow X$ のグラフ $V\hookrightarrow V\times X$ です。
+
+第一射影 $V\times X\to V$ は滑らかな相対次元 $n$ の射なので、その切断であるグラフは長さ $n$ の正則埋込みです。
+
+その余法層は対角の余法層を $V$ に引き戻したものと一致します。
+
+実際、両方とも第二座標を第一座標に一致させる局所方程式で生成され、元の余法層からの全射（[基底変換後の正規錐の埋込み](../CYC8/index.md#prop-cyc8-cone-embedding)の証明の一次成分）は階数 $n$ の自由加群間の全射なので同型です。
 
 従って正規錐は対角の引き戻し法束全体であり、その基本サイクルは $V$ の平坦pullbackです。特殊化が基本サイクルをこの錐の基本サイクルに移すことは、整成分ごとに[特殊化写像](../CYC8/index.md#thm-cyc8-specialization)を適用し、生成点の長さを加えることで得られます（一般の純次元スキームについて Fulton, Example 6.2.1）。束の逆pullbackを取ると $[V]$ に戻ります。整合性の第一の式で $V$ から $X$ へ押し出して
 
@@ -332,7 +357,11 @@ $$
 
 $h:D\hookrightarrow X$ は長さ1の正則埋込みです。$h\times\operatorname{id}_X$ と $\Delta$ のファイバー積は $D$ であり、そこへの二つの順番のrefined Gysin写像は一致します。これは Fulton, *Intersection Theory*, Theorem 6.4（任意の二つの正則埋込みのrefined Gysin写像の可換性）を $X\times X$ 上のこの二つの埋込みに適用したものです。
 
-[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の外積の式を $[X]\times\alpha$ に適用すると、最初に $h\times\operatorname{id}_X$ で引き戻した類は $[D]\times\alpha$（$D\times X$ 上）です。ここで $h^![X]=[D]$ は、正則埋込み自身への特殊化で錐が法束全体となることから従います。次に対角で引き戻して $D$ 上の類を得ます。逆の順番では先に $\Delta^!([X]\times\alpha)=\alpha$（[Chow環の単位元](#thm-cyc9-chow-ring)）、次に $h^!\alpha$ を得ます。固有押し出しとの整合性から
+[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の外積の式を $[X]\times\alpha$ に適用すると、最初に $h\times\operatorname{id}_X$ で引き戻した類は $[D]\times\alpha$（$D\times X$ 上）です。
+
+ここで $h^![X]=[D]$ は、正則埋込み自身への特殊化で錐が法束全体となることから従います。次に対角で引き戻して $D$ 上の類を得ます。
+
+逆の順番では先に $\Delta^!([X]\times\alpha)=\alpha$（[Chow環の単位元](#thm-cyc9-chow-ring)）、次に $h^!\alpha$ を得ます。固有押し出しとの整合性から
 
 $$
 [D]\cdot\alpha=h_*h^!\alpha.
@@ -404,7 +433,17 @@ $\mathbb A^3_k$ の対角のイデアルを求め、長さ3の正則列で生成
 <!-- solution-start -->
 ### 詳細解答
 
-積の環は $k[x_1,x_2,x_3,y_1,y_2,y_3]$ です。[対角射の定義](#def-cyc9-diagonal)から $y_i$ は $x_i$ に写るので、核は $u_i=y_i-x_i$ の三つで生成されます。実際、$y_i=x_i+u_i$ による逆変換で環は $k[x_1,x_2,x_3,u_1,u_2,u_3]$ です。$u_1$ はこの整域の非零因子、$u_2$ は $u_1$ で割った商の多項式環の非零因子、$u_3$ は $u_1,u_2$ で割った商の多項式環の非零因子です。最後の商は $k[x_1,x_2,x_3]$ なので零環ではありません。[正則埋込みの定義](../CYC7/index.md#def-cyc7-regular-immersion)が成立します。
+積の環は $k[x_1,x_2,x_3,y_1,y_2,y_3]$ です。[対角射の定義](../../../基礎論系/CAT/CAT2-02/index.md#def-cat2-02-diagonal)から $y_i$ は $x_i$ に写るので、核は $u_i=y_i-x_i$ の三つで生成されます。
+
+実際、$y_i=x_i+u_i$ による逆変換で環は $k[x_1,x_2,x_3,u_1,u_2,u_3]$ です。
+
+$u_1$ はこの整域の非零因子です。
+
+$u_2$ は $u_1$ で割った商の多項式環の非零因子です。
+
+$u_3$ は $u_1,u_2$ で割った商の多項式環の非零因子です。
+
+最後の商は $k[x_1,x_2,x_3]$ なので零環ではありません。[正則埋込みの定義](../CYC7/index.md#def-cyc7-regular-immersion)が成立します。
 <!-- solution-end -->
 
 ### A3. 射影平面での積
@@ -520,9 +559,17 @@ $X=\mathbb P^2_k$、$D=V(X_0)$、$H=[D]$ とする。$H^2$ を (i) 代表の直�
 <!-- solution-start -->
 ### 詳細解答
 
-(i) $M=V(X_1)$ とします。有理関数 $X_1/X_0$ の因子は $M-D$ なので、$[M]=[D]$ です。[対角による交叉積](#def-cyc9-intersection-product)は類だけに依存するため $H^2=[D]\cdot[M]$ です。点 $P=[0:0:1]$ のアフィン近傍では $D\times M$ の環が $k[y,x']$、対角の式が $x',-y$ です。順次商は $k[y]$ と $k$ であり正則列です。最後の商の長さは1なので[正則な引き戻しにおける交叉の基本サイクル](#prop-cyc9-regular-restriction)から $H^2=[P]$ です。
+(i) $M=V(X_1)$ とします。有理関数 $X_1/X_0$ の因子は $M-D$ なので、$[M]=[D]$ です。
 
-(ii) $h:D\hookrightarrow X$ とします。$\mathcal O_X(D)=\mathcal O_X(1)$ なので、その制限は $\mathcal O_D(1)$ です。[Cartier因子と交叉積](#prop-cyc9-divisor-product)と[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
+[対角による交叉積](#def-cyc9-intersection-product)は類だけに依存するため $H^2=[D]\cdot[M]$ です。
+
+点 $P=[0:0:1]$ のアフィン近傍では $D\times M$ の環が $k[y,x']$、対角の式が $x',-y$ です。
+
+順次商は $k[y]$ と $k$ であり正則列です。最後の商の長さは1なので[正則な引き戻しにおける交叉の基本サイクル](#prop-cyc9-regular-restriction)から $H^2=[P]$ です。
+
+(ii) $h:D\hookrightarrow X$ とします。$\mathcal O_X(D)=\mathcal O_X(1)$ なので、その制限は $\mathcal O_D(1)$ です。
+
+[Cartier因子と交叉積](#prop-cyc9-divisor-product)を適用します。次に[線束との交叉演算の射影公式](../CYC5/index.md#prop-cyc5-operations)から
 
 $$
 H^2=c_1(\mathcal O_X(1))h_*[D]
