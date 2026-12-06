@@ -1,0 +1,22 @@
+id: FFT34
+title: "有限可換群のFourier変換と形式的多項式乗算の最適対数指数"
+volume: foundations
+status: supplementary
+prerequisites: [FFT2, FFT4, FFT5, FFT13, FFT33]
+official_scope: []
+learning_objectives:
+  - 巡回因子の根と等比評価行列を対応させ順逆変換の一様上界を導ける
+  - 一括下界と上界から対数指数を確定し端点の上界と区別できる
+  - 整数指数の恒等式から固定多項式積の係数として巡回変換を抽出できる
+  - 標数を避ける長さの選択と全変数の一次成分抽出から形式的多項式乗算の一括下界を証明できる
+definitions: []
+theorems:
+  - { id: FFT34-THM-01, name: 有限Fourier変換の一括対数指数 }
+  - { id: FFT34-LEM-01, name: 固定多項式積からの巡回Fourier変換の抽出 }
+  - { id: FFT34-COR-01, name: 独立な形式的多項式乗算の対数指数 }
+canonical_examples: [C2とC3の直積, F7上の3点変換, 指数の端点, F2上の形式多項式]
+problem_patterns: [FFT34-A01, FFT34-A02, FFT34-A03, FFT34-A04, FFT34-B01, FFT34-B02, FFT34-B03, FFT34-B04, FFT34-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2.5, exercises: 2.5, review: 1 }

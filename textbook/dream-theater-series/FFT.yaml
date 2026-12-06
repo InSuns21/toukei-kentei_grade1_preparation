@@ -138,7 +138,7 @@ chapters:
     title: "geometric grid・大軸と小軸のgrouping、補助Fourier長の根・標数回避・体拡大・同期wordの費用を証明しTheorem 8.1。"
   - id: FFT34
     path: textbook/volumes/dream_thater/計算系/FFT/FFT34
-    status: planned
+    status: completed
     title: "任意有限Abel群の順逆変換の上界をTheorem 8.1から導きFFT13の下界と合成。Bluestein固定入力への特殊化と一次成分抽出でCor.8.2のbatch下界、全定数の量化。"
   - id: FFT35
     path: textbook/volumes/dream_thater/計算系/FFT/FFT35

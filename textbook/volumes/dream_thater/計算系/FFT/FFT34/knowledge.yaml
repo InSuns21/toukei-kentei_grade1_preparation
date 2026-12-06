@@ -1,0 +1,21 @@
+chapter: FFT34
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT2, FFT4, FFT5, FFT13, FFT33]
+forward_references: []
+concepts:
+  - id: finite-fourier.batch-fourier-exponent
+    name: 有限Fourier変換の一括対数指数
+    kind: theorem
+    introduction: formal
+    requires: [finite-fourier.character-table-product, finite-fourier.group-inversion, finite-fourier.geometric-grid-bound, finite-fourier.batch-circuit-lower-bound, finite-fourier.logarithmic-exponent]
+  - id: finite-fourier.chirp-product-extraction
+    name: 固定多項式積からの巡回Fourier変換の抽出
+    kind: lemma
+    introduction: formal
+    requires: [finite-fourier.bluestein, finite-fourier.primitive-root]
+  - id: finite-fourier.formal-convolution-exponent
+    name: 独立な形式的多項式乗算の対数指数
+    kind: corollary
+    introduction: formal
+    requires: [finite-fourier.chirp-product-extraction, finite-fourier.formal-polynomial-multiplication-bound, finite-fourier.linear-part-extraction, finite-fourier.batch-circuit-lower-bound, finite-fourier.splitting-condition]
