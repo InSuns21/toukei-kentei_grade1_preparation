@@ -230,9 +230,9 @@ $$
 
 アーベル群の層を定数環層 $\underline{\mathbb Z}$ の加群とみなし、Stacks Project の [Lemma 21.7.1](https://stacks.math.columbia.edu/tag/03F3) を適用すると、制限は完全で入射性を保つので、次の同型が得られます。
 
-$
+$$
 H^q(I^\bullet(V))\simeq H^q_{\mathrm{et}}(V,F|_V).
-$
+$$
 
 アーベル群の直積は核と像を成分ごとに取れるため、仮定により縦の正次数は零、次数0は $\check C^p(\mathcal U,F)$ です。
 
@@ -271,9 +271,9 @@ $$
 
 特に固定元 $c\in C^{G_k}$ の持ち上げ $b\in B$ では、[0次のコチェイン微分](../../GCO/GCO1/index.md#def-gco1-cochains) によって得られる写像
 
-$
+$$
 g\longmapsto gb-b
-$
+$$
 
 は $A$ に値を持ち、この類が $\delta^0(c)$ です。
 
