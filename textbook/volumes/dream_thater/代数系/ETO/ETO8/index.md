@@ -54,7 +54,7 @@ $$
 
 ### 2.1 持ち上げの障害を表す群
 
-積の元 $(a_n)$ が互換条件をどれだけ外れているかを、差の写像で測ります。逆極限はこの写像の核です。右側の余核は、指定した差を実現できるかどうかを測ります。
+積の元 $(a_n)$ が互換条件をどれだけ外れているかを、差の写像で測ります。逆極限はこの写像の核です。右側の余核は、指定した差を実現できるかどうかを測ります。[左右導来関手](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-derived-functor) の意味でこの余核が一次右導来関手に一致することを利用します。
 
 <a id="def-eto8-lim-one"></a>
 
@@ -159,7 +159,7 @@ $$
 
 仮定を落とした反例を見ます。$0\to 2^n\mathbb Z\to\mathbb Z\to\mathbb Z/2^n\mathbb Z\to0$ を包含、恒等、剰余の遷移写像でつなぎます。左の極限は $\bigcap_n2^n\mathbb Z=0$、中央の極限は $\mathbb Z$、右は $\mathbb Z_2$ です。
 
-右側の互換列として $c_n=\sum_{0\le 2j<n}2^{2j}\pmod{2^n}$ を取ります。法 $2^n$ で $3c_n\equiv-1$ です。整数 $a$ が全段でこの列を表すなら $3a+1$ が全ての $2^n$ で割り切れるため $3a+1=0$、しかし整数解はありません。左の像は安定せず、中央から右への極限の写像は全射になりません。
+右側の互換列として $c_n=\sum_{0\le 2j<n}2^{2j}\pmod{2^n}$ を取ります。法 $2^n$ で $3c_n\equiv-1$ です。実際、和の項数を $h=\lceil n/2\rceil$ とすれば $3\sum_{j=0}^{h-1}4^j=4^h-1$ であり、$2h\ge n$ だからです。整数 $a$ が全段でこの列を表すなら $3a+1$ が全ての $2^n$ で割り切れるため $3a+1=0$、しかし整数解はありません。左の像は安定せず、中央から右への極限の写像は全射になりません。
 
 ## 3. 有限係数のコホモロジーから l進係数へ
 
@@ -247,14 +247,14 @@ $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pi
 <!-- formal-statement-start -->
 > **定理（滑らかな射影曲線の有限係数コホモロジー）**
 >
-> 上記の $C/k$ と $\ell\ne p$、$n\ge1$ に対して、$R_n(1)=\mu_{\ell^n}$ について自然な同型
+> $C$ を標数 $p$ の有限体 $k$ 上の滑らかな幾何的連結射影曲線、$\bar C$ を代数閉包 $K$ への基底変換、$g$ を種数、$J$ をその Jacobian とする。$\ell\ne p$ を素数、$n\ge1$ とし、$R_n(1)=\mu_{\ell^n}$ とする。このとき自然な同型
 
 $$
 H^0_{\mathrm{et}}(\bar C,R_n(1))=\mu_{\ell^n}(K),
 $$
 
 $$
-H^1_{\mathrm{et}}(\bar C,R_n(1))=J(K)[\ell^n],
+H^1_{\mathrm{et}}(\bar C,R_n(1))\simeq J(K)[\ell^n],
 \qquad H^2_{\mathrm{et}}(\bar C,R_n(1))\simeq R_n
 $$
 
@@ -268,7 +268,7 @@ $$
 
 $H^0(\bar C,\mathbb G_m)=K^\times$ です。固有で連結な滑らかな曲線の正則関数は定数であり、その非零元が単元になります。$K$ は代数閉体なので全ての単元に $\ell^n$ 乗根が存在します。
 
-Kummer列の低次完全列を $m=\ell^n$ で使うと
+[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) を $m=\ell^n$ で使うと
 
 $$
 0\to K^\times/(K^\times)^m
@@ -278,9 +278,9 @@ $$
 
 左項は零です。また $m[L]=0$ なら $m\deg L=0$ であり $\deg L\in\mathbb Z$ なので $\deg L=0$ です。従って右項は $J(K)[m]$ と一致します。
 
-$m=\ell^{n+1}$ から $\ell^n$ への Kummer列の写像では、左の根の群に $\ell$ 乗、中央の $\mathbb G_m$ に $\ell$ 乗、右の $\mathbb G_m$ に恒等写像を置きます。中央の元 $z$ を二つの経路で写すと、いずれも $z^{\ell^{n+1}}$ になります。よって図式が可換です。$H^1(\mathbb G_m)=\operatorname{Pic}(\bar C)$ の同一視では中央の $\ell$ 乗が直線束の $\ell$ 倍に対応するため、上の同型の遷移写像は $[\ell]:J(K)[\ell^{n+1}]\to J(K)[\ell^n]$ です。
+$m=\ell^{n+1}$ から $\ell^n$ への Kummer列の写像では、左の根の群に $\ell$ 乗、中央の $\mathbb G_m$ に $\ell$ 乗、右の $\mathbb G_m$ に恒等写像を置きます。中央の元 $z$ を二つの経路で写すと、いずれも $z^{\ell^{n+1}}$ になります。よって図式が可換です。[Picard群とエタール1次コホモロジー](../ETO5/index.md#thm-eto5-picard-comparison) の同一視では中央の $\ell$ 乗が直線束の $\ell$ 倍に対応するため、上の同型の遷移写像は $[\ell]:J(K)[\ell^{n+1}]\to J(K)[\ell^n]$ です。
 
-次数2では右側の $\mathbb G_m$ の恒等写像により、Chern 類を作る $\operatorname{Pic}(\bar C)/\ell^{n+1}\operatorname{Pic}(\bar C)$ から下の段への写像は自然な商写像です。引用定理で次数2は次数の剰余と一致するので遷移写像は $R_{n+1}\to R_n$ です。いずれも体の自己同型による作用と可換です。
+次数2では右側の $\mathbb G_m$ の恒等写像により、[有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) を作る $\operatorname{Pic}(\bar C)/\ell^{n+1}\operatorname{Pic}(\bar C)$ から下の段への写像は自然な商写像です。引用定理で次数2は次数の剰余と一致するので遷移写像は $R_{n+1}\to R_n$ です。いずれも体の自己同型による作用と可換です。
 <!-- proof-end -->
 
 ### 4.1 Tate 加群と自由基底
@@ -292,7 +292,7 @@ $\ell^n$ 倍で零となる点を各段に取り、$\ell$ 倍によって前の�
 <!-- formal-statement-start -->
 > **定義（Jacobianのl進Tate加群）**
 >
-> $J$ を上記の曲線の Jacobian とする。$\ell\ne p$ に対して
+> $J$ を標数 $p$ の代数閉体 $K$ 上の滑らかな連結射影曲線の Jacobian とする。$\ell\ne p$ を素数として
 
 $$
 T_\ell J=\varprojlim_n J(K)[\ell^n],
@@ -315,7 +315,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（曲線のl進コホモロジーとTate加群の比較）**
 >
-> $C/k$ を滑らかな幾何的連結射影曲線、$g$ を種数、$J$ を Jacobian、$\ell\ne p$ とする。このとき
+> $C/k$ を有限体 $k$（標数 $p$）上の滑らかな幾何的連結射影曲線、$\bar C$ を代数閉包への基底変換、$g$ を種数、$J$ をその Jacobian、$\ell\ne p$ を素数とする。このとき
 
 $$
 H^1(\bar C,\mathbb Z_\ell(1))\simeq T_\ell J
@@ -373,16 +373,27 @@ $$
 
 定数係数への変換には原始 $\ell^n$ 乗根 $\zeta_n$ を、$\zeta_{n+1}^\ell=\zeta_n$ となるよう選びます。初めに原始 $\ell$ 乗根を選び、その根を順に $\ell$ 乗して得られるように持ち上げれば、位数は毎回ちょうど $\ell$ 倍となります。$R_n\to\mu_{\ell^n}$、$a\mapsto\zeta_n^a$ は係数層の同型で、遷移写像と可換です。従って次数1の定数係数でも極限は同じ階数です。ただしこの同型は根の選択に依存します。
 
-次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。次数1でも同じ係数変換で $H^1(\bar C,\mathbb Z_\ell)\simeq T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Z_\ell(-1)$ を得ます。この変換は、選んだ根で $R_n(1)$ を自由階数1に表示してから、その双対と評価写像を取れば確認できます。係数還元と評価写像が可換なので、極限でも同じ関係を得ます。ここで $\mathbb Z_\ell(-1)=\varprojlim R_n(-1)$、$\mathbb Q_\ell(-1)=\mathbb Z_\ell(-1)\otimes\mathbb Q_\ell$ です。次数3以上は各段が零なので極限も零です。
+次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。次数1でも同じ係数変換で 次の同型を得ます。
+
+$$
+H^1(\bar C,\mathbb Z_\ell)\simeq T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Z_\ell(-1).
+$$
+より詳しくは、有限段で係数の双対との評価から次の写像を得ます。
+
+$$
+H^i(\bar C,R_n(1))\otimes_{R_n}R_n(-1)\longrightarrow H^i(\bar C,R_n).
+$$
+
+原始根を選ぶと $R_n(1)$ と双対は共に自由階数1の定数層であり、この写像は基底と双対基底で表示すれば恒等写像です。評価そのものは基底に依存せず Galois 作用と可換です。係数還元も評価と可換であり、互換な原始根による座標では逆極限とこの階数1のテンソル積の交換は座標ごとの恒等写像になります。従って極限でも同型で、さらに有理係数へ移せます。ここで $\mathbb Z_\ell(-1)=\varprojlim R_n(-1)$、$\mathbb Q_\ell(-1)=\mathbb Z_\ell(-1)\otimes\mathbb Q_\ell$ です。次数3以上は各段が零なので極限も零です。
 <!-- proof-end -->
 
 この定理では次数1の twist を忘れないことが重要です。$T_\ell J$ と自然に比較するのは $H^1(\bar C,\mathbb Z_\ell(1))$ であって、定数係数の $H^1$ ではありません。
 
 ## 5. Frobenius の作用と二つの曲線
 
-[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) と [Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) により、幾何 Frobenius $\gamma_q$ は $R_n(1)$ に $q^{-1}$ 倍、$R_n(-1)$ に $q$ 倍として作用します。$q$ は $\ell$ と互いに素なので各段で逆元が存在し、還元も可換です。極限および $\mathbb Q_\ell$ への拡大で同じ倍率を得ます。
+[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) により算術 Frobenius の倍率は $q^r$ です。幾何 Frobenius $\gamma_q$ はその逆元なので $R_n(1)$ に $q^{-1}$ 倍、$R_n(-1)$ に $q$ 倍として作用します。$q$ は $\ell$ と互いに素なので各段で逆元が存在し、還元も可換です。極限および $\mathbb Q_\ell$ への拡大で同じ倍率を得ます。
 
-$H^0$ の定数係数では作用は恒等、$H^2$ の定数係数では $q$ 倍です。$H^1$ では Jacobian の等分点に対する算術 Frobenius の作用を $M$ とすれば、twist 付き群の幾何作用は $M^{-1}$、定数係数の幾何作用は twist を外して $qM^{-1}$ になります。後者は $q$ 倍を掛ける理由が負の twist にあることを明示しています。
+[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) は定数係数で両者が一致することを保証します。$H^0$ の定数係数では作用は恒等、$H^2$ の定数係数では $q$ 倍です。$H^1$ では Jacobian の Tate 加群から得た $V_\ell J$ 上の算術 Frobenius の行列を $M$ とすれば、twist 付き群の幾何作用は $M^{-1}$、定数係数の幾何作用は twist を外して $qM^{-1}$ になります。後者は $q$ 倍を掛ける理由が負の twist にあることを明示しています。
 
 [曲線のl進コホモロジーとTate加群の比較](#thm-eto8-curve-ranks) から、各次数のベクトル空間の次元（Betti 数）は次のとおりです。
 
@@ -440,10 +451,10 @@ $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_
 
 - Level: A
 
-有限体 $\mathbb F_7$ 上の滑らかな幾何的連結平面五次曲線について $\ell=3$ とする。種数と各次数の $\mathbb Q_3$ 係数の次元を求めよ。
+有限体 $\mathbb F_7$ 上の滑らかな幾何的連結平面五次曲線について $\ell=3$ とする。代数閉包に基底変換した曲線の種数と各次数の $\mathbb Q_3$ 係数の次元を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[滑らかな平面曲線の種数公式](../../AG/AG3-11/index.md#cor-ag3-11-plane-genus) に $d=5$ を入れると $g=(5-1)(5-2)/2=6$。平面曲線は射影的で $3\ne7$ なので [曲線のl進コホモロジーとTate加群の比較](#thm-eto8-curve-ranks) が使えます。$b_0=b_2=1$、$b_1=2g=12$、$i\ge3$ で $b_i=0$ です。
+**詳細解答**。[滑らかな平面曲線の種数公式](../../AG/AG3-11/index.md#cor-ag3-11-plane-genus) に $d=5$ を入れると $g=(5-1)(5-2)/2=6$。平面曲線は射影的であり、代数閉包へ基底変換した曲線も滑らかで連結、また $3\ne7$ なので [曲線のl進コホモロジーとTate加群の比較](#thm-eto8-curve-ranks) が使えます。$b_0=b_2=1$、$b_1=2g=12$、$i\ge3$ で $b_i=0$ です。
 <!-- solution-end -->
 
 <a id="eto8-b1"></a>
