@@ -4,6 +4,7 @@ coverage: complete
 prerequisites:
   - CYC6
   - AG2-10
+  - CATB8-02
 forward_references: []
 concepts:
   - id: intersection-theory.regular-sequence
@@ -23,13 +24,13 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（イデアルの随伴次数環）"]
-    requires: [algebraic-geometry.conormal-and-normal-sheaf]
+    requires: [algebraic-geometry.conormal-and-normal-sheaf, category.graded-algebra]
   - id: intersection-theory.symmetric-algebra
     name: 加群の対称代数
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（加群の対称代数）"]
-    requires: [algebraic-geometry.conormal-and-normal-sheaf]
+    requires: [algebraic-geometry.conormal-and-normal-sheaf, category.graded-algebra]
   - id: intersection-theory.graded-surjection
     name: 余法加群から随伴次数環への全射
     kind: proposition
