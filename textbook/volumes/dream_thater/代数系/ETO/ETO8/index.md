@@ -273,7 +273,7 @@ $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pi
 
 ここでは $\bar C$ の Jacobian $J=\operatorname{Pic}^0_{\bar C/K}$ が次元 $g$ のアーベル多様体（滑らかで固有かつ連結な代数群）となり、$J(K)=\operatorname{Pic}^0(\bar C)$ であるという存在・比較定理を引用します。
 
-$C$ が $k$ 上で定義されているため、右辺には Galois 作用があり、これを左辺にも移します。
+$C$ が $k$ 上で定義されているため、右辺には [幾何ファイバーのGalois作用](../ETO7/index.md#def-eto7-galois-action) に対応する体の自己同型による直線束の作用があり、これを左辺にも移します。
 
 [Stacks Project §44.6, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0B9R) および [§59.69](https://stacks.math.columbia.edu/tag/03RN) が出典です。
 
@@ -380,7 +380,7 @@ $$
 
 このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。
 
-例えば $z=\ell$ を作用させた列は $(\ell P_n+2\ell Q_n)_n$ で、互換性を保ちます。さらに $P=(P_n)_n$ は各 $P_n$ の位数が $\ell^n$ なので、どの $\ell^s$（$s\ge0$）でも消えません。実際 $n>s$ の成分 $\ell^s P_n$ は非零です。従って $\ell$ を可逆にした $V_\ell J$ でも $P\otimes1$ は非零です。種数0では各段が零群なので極限も有理化も零群です。
+例えば $z=\ell$ を作用させた列は $(\ell P_n+2\ell Q_n)_n$ で、互換性を保ちます。さらに $[\ell]^{n-1}P_n=P_1\ne0$ かつ $\ell^nP_n=0$ なので $P_n$ の位数は $\ell^n$ です。従って $P=(P_n)_n$ はどの $\ell^s$（$s\ge0$）でも消えません。実際 $n>s$ の成分 $\ell^s P_n$ は非零です。従って $\ell$ を可逆にした $V_\ell J$ でも $P\otimes1$ は非零です。種数0では各段が零群なので極限も有理化も零群です。
 <!-- definition-example-end -->
 
 <a id="thm-eto8-curve-ranks"></a>
@@ -446,7 +446,7 @@ $$
 
 定数係数への変換には原始 $\ell^n$ 乗根 $\zeta_n$ を、$\zeta_{n+1}^\ell=\zeta_n$ となるよう選びます。初めに原始 $\ell$ 乗根を選び、代数閉体で $\zeta_{n+1}^{\ell}=\zeta_n$ を満たす根を順次選びます。すると $\zeta_{n+1}^{\ell^{n+1}}=1$ ですが $\zeta_{n+1}^{\ell^n}=\zeta_n^{\ell^{n-1}}\ne1$ なので、位数はちょうど $\ell^{n+1}$ です。$R_n\to\mu_{\ell^n}$、$a\mapsto\zeta_n^a$ は係数層の同型で、遷移写像と可換です。従って次数1の定数係数でも極限は同じ階数です。ただしこの同型は根の選択に依存します。
 
-次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。次数1でも同じ係数変換で 次の同型を得ます。
+次数0の定数層の切断は連結性により $R_n$、遷移は剰余です。次数2の twist 付きの群は [有限係数の曲線計算](#thm-eto8-finite-curve) により次数の剰余で $R_n$ に同一視され、Galois 作用は自明です。twist を外す操作は $R_n(-1)$ をテンソル積することなので、次数2の定数係数群は $R_n(-1)$ になります。次数1でも同じ係数変換で次の同型を得ます。
 
 $$
 H^1(\bar C,\mathbb Z_\ell)\simeq T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Z_\ell(-1).
