@@ -27,7 +27,13 @@ $$
 <!-- definition-example-start: def-m3t9-compressible-torus -->
 **定義の確認**
 
-$M=S^1\times S^2$ とし、$S^2$ の赤道を $C$、閉北半球を $H$ とする。$T=S^1\times C$ は内部のトーラスである。$D^2$ から $H$ への滑らかな微分同相を $h$ として $d(w)=(1,h(w))$ と置く。第2成分が微分同相なので埋め込みで、$h(w)\in C$ と $w\in\partial D^2$ は同値である。横断性を調べるため、点 $w\in\partial D^2$ での[微分](../../GEO/GEO2/index.md#def-geo2-differential)を $d_*$ と書く（写像 $d$ の点 $w$ における微分で、接ベクトルに作用する）。$T_wD^2$ は境界点でも2次元接空間である。[直積の接空間](../../GEO/GEO2/index.md#prop-geo2-product-tangent)と $h$ の微分の可逆性から、赤道上では
+$M=S^1\times S^2$ とし、$S^2$ の赤道を $C$、閉北半球を $H$ とする。$T=S^1\times C$ は内部のトーラスである。$D^2$ から $H$ への滑らかな微分同相を $h$ として $d(w)=(1,h(w))$ と置く。
+
+第2成分が微分同相なので埋め込みで、$h(w)\in C$ と $w\in\partial D^2$ は同値である。
+
+横断性を調べるため、点 $w\in\partial D^2$ での[微分](../../GEO/GEO2/index.md#def-geo2-differential)を $d_*$ と書く（写像 $d$ の点 $w$ における微分で、接ベクトルに作用する）。
+
+$T_wD^2$ は境界点でも2次元接空間である。[直積の接空間](../../GEO/GEO2/index.md#prop-geo2-product-tangent)と $h$ の微分の可逆性から、赤道上では
 
 $$
 \begin{gathered}
@@ -158,7 +164,15 @@ $$
 <!-- definition-example-start: def-m3t9-boundary-parallel -->
 **定義の確認**
 
-$N=T^2\times[0,1]$、$T=T^2\times\{1/2\}$ とする。$F(x,s)=(x,s/2)$ は像への逆 $(x,t)\mapsto(x,2t)$ を持つ。積の接空間で $(v,a)$ を $(v,a/2)$ に送る微分は核が零で階数3なので、滑らかな埋め込みである。両端の像は指定した境界と内部トーラスになり、$s=0$ の場合に限って $F(x,s)\in\partial N$ となる。従って $T$ は境界平行である。座標射影 $r(x,t)=(x,1/2)$ は包含 $j:T\hookrightarrow N$ の左逆、すなわち $r\circ j=\operatorname{id}_T$ である。基点を $T$ 上に取ると[基本群の誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism)の合成則から $r_*j_*=\operatorname{id}_{\pi_1(T)}$ となり、$j_*$ は単射でもある。
+$N=T^2\times[0,1]$、$T=T^2\times\{1/2\}$ とする。
+
+$F(x,s)=(x,s/2)$ は像への逆 $(x,t)\mapsto(x,2t)$ を持つ。積の接空間で $(v,a)$ を $(v,a/2)$ に送る微分は核が零で階数3なので、滑らかな埋め込みである。
+
+両端の像は指定した境界と内部トーラスになり、$s=0$ の場合に限って $F(x,s)\in\partial N$ となる。従って $T$ は境界平行である。
+
+座標射影 $r(x,t)=(x,1/2)$ は包含 $j:T\hookrightarrow N$ の左逆、すなわち $r\circ j=\operatorname{id}_T$ である。
+
+基点を $T$ 上に取ると[基本群の誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism)の合成則から $r_*j_*=\operatorname{id}_{\pi_1(T)}$ となり、$j_*$ は単射でもある。
 <!-- definition-example-end -->
 
 ここで境界平行でない非圧縮トーラスが残っていない部分をアトロイダルと呼ぶ。本講ではこのトーラスに関する条件を定義とし、[既約性](../M3T3/index.md#def-m3t3-irreducible)（内部の各2球面が3球体を囲むこと）は別の仮定として扱う。文献によっては既約性も定義に含める。
@@ -215,7 +229,11 @@ $$
 <!-- definition-example-start: def-m3t9-seifert -->
 **定義の確認**
 
-$N=T^3=T^2\times S^1$ を $\{x\}\times S^1$（$x\in T^2$）に分割する。異なる $x$ の円周は交わらず、全点がいずれかに属する。各 $x$ の円板座標近傍 $U$ を取ると $U\times S^1$ は円板と円周の積で、円周を固定された円板座標の繊維へ送る。これは $p=0,q=1$ の模型である。境界はないので境界の条件は不要であり、$T^3$ は Seifert 繊維多様体である。
+$N=T^3=T^2\times S^1$ を $\{x\}\times S^1$（$x\in T^2$）に分割する。異なる $x$ の円周は交わらず、全点がいずれかに属する。
+
+各 $x$ の円板座標近傍 $U$ を取ると $U\times S^1$ は円板と円周の積で、円周を固定された円板座標の繊維へ送る。これは $p=0,q=1$ の模型である。
+
+境界はないので境界の条件は不要であり、$T^3$ は Seifert 繊維多様体である。
 <!-- definition-example-end -->
 
 $T^3$ は閉多様体なので境界平行なトーラスは存在しない。第2節の非圧縮トーラスがあるためアトロイダルではない。しかし Seifert 繊維多様体である。この例が、全ての非圧縮トーラスを切る必要はない理由を示している。
@@ -295,7 +313,11 @@ $N=T^2\times[0,1]$、$T=T^2\times\{3/4\}$ とする。$T$ は非圧縮か。境�
 <!-- solution-start -->
 **詳細解答**
 
-$r(x,t)=(x,3/4)$ は包含 $j:T\hookrightarrow N$ の左逆である。基点を $T$ 上に取ると[基本群の誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism)の合成則から $r_*j_*=\operatorname{id}_{\pi_1(T)}$ であり、$j_*(a)=j_*(b)$ なら $a=b$ となる。[トーラスの非圧縮性と基本群の単射性](#prop-m3t9-torus-injection)から非圧縮である。$F(x,s)=(x,3s/4)$ は逆を像上で $(x,t)\mapsto(x,4t/3)$ と書け、微分 $(v,a)\mapsto(v,3a/4)$ は核が零なので埋め込みである。$s=0$ の像は境界 $T^2\times\{0\}$、$s=1$ の像は $T$ で、$s=0$ のみが境界へ写る。従って[境界平行なトーラス](#def-m3t9-boundary-parallel)でもある。
+$r(x,t)=(x,3/4)$ は包含 $j:T\hookrightarrow N$ の左逆である。基点を $T$ 上に取ると[基本群の誘導準同型](../../ATOP/ATOP4/index.md#thm-atop4-induced-homomorphism)の合成則から $r_*j_*=\operatorname{id}_{\pi_1(T)}$ であり、$j_*(a)=j_*(b)$ なら $a=b$ となる。[トーラスの非圧縮性と基本群の単射性](#prop-m3t9-torus-injection)から非圧縮である。
+
+$F(x,s)=(x,3s/4)$ は逆を像上で $(x,t)\mapsto(x,4t/3)$ と書け、微分 $(v,a)\mapsto(v,3a/4)$ は核が零なので埋め込みである。
+
+$s=0$ の像は境界 $T^2\times\{0\}$、$s=1$ の像は $T$ で、$s=0$ のみが境界へ写る。従って[境界平行なトーラス](#def-m3t9-boundary-parallel)でもある。
 <!-- solution-end -->
 
 ### 演習 M3T9-A4：有限な基本群
@@ -353,7 +375,11 @@ $p=2,q=5$ とする。$g^k$ が固定点を持たないことを $1\le k<5$ で�
 <!-- solution-start -->
 **詳細解答**
 
-第2座標は $e^{2\pi ik/5}u$ となり、$u\in S^1$ は零でない。$1\le k<5$ では係数が1でないため固定点は存在しない。第1座標が元に戻るには $e^{4\pi ik/5}z=z$ が必要である。$z\ne0$ なら $5\mid2k$、すなわち $5\mid k$ なので最小の正の周期は5。$z=0$ なら任意の $k$ で一致し周期は1である。従って商の中心の円周だけが例外繊維となる。これは円板座標の周期の比較であり、全空間上の作用の固定点があるという意味ではない。
+第2座標は $e^{2\pi ik/5}u$ となり、$u\in S^1$ は零でない。$1\le k<5$ では係数が1でないため固定点は存在しない。
+
+第1座標が元に戻るには $e^{4\pi ik/5}z=z$ が必要である。$z\ne0$ なら $5\mid2k$、すなわち $5\mid k$ なので最小の正の周期は5。
+
+$z=0$ なら任意の $k$ で一致し周期は1である。従って商の中心の円周だけが例外繊維となる。これは円板座標の周期の比較であり、全空間上の作用の固定点があるという意味ではない。
 <!-- solution-end -->
 
 ### 演習 M3T9-C1：分解の選択
@@ -402,7 +428,15 @@ $$
 
 であり行列式は1である。従って両方の作用は向きを保つので、商は閉向き付き多様体である。普遍被覆はともに $\mathbb R^3$ である。任意の埋め込み2球面は、球面の単連結性と[道の持上げの終点不変性](../../ATOP/ATOP5/index.md#cor-atop5-endpoint-invariance)によって被覆へ持ち上がる。実際、球面上の基点から各点へ道を取り、その持上げの終点を選べば、道の選択によらず局所的にはシートの逆写像になる。持ち上げた球面は埋め込みで、異なる群元による移動像とは交わらない。
 
-[Alexander の定理](../M3T3/index.md#thm-m3t3-alexander-sphere)により持上げた球面は閉3球体 $B$ を囲む。もし非単位元 $\gamma$ に対して $B$ と $\gamma B$ が交われば、境界が互いに素なので [Jordan–Brouwer 分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) により一方が他方の内部に含まれる。例えば $\gamma B\subset\operatorname{int}B$ なら、任意の正整数 $n$ で $\gamma^nB\subset B$ となる。逆の包含なら $\gamma^{-1}$ について同じ議論を行う。平行移動群の非単位元は無限位数である。Nil の整数群でも $a,b$ のどちらかが非零なら $\gamma^n$ の第1、第2座標は $(na,nb)$ なので単位元にならず、両方零なら $c\ne0$ で第3座標は $nc$ になる。従って無限個の異なる群元がコンパクト集合 $B$ をそれ自身と交わらせることになり、第8講の有限交差条件に反する。従って全ての非単位元について $B\cap\gamma B=\varnothing$ である。球体上で商射影は単射となり、局所微分同相でもあるから、元の球面を境界とする埋め込み3球体が得られる。これで両者の既約性が確認できた。
+[Alexander の定理](../M3T3/index.md#thm-m3t3-alexander-sphere)により持上げた球面は閉3球体 $B$ を囲む。もし非単位元 $\gamma$ に対して $B$ と $\gamma B$ が交われば、境界が互いに素なので [Jordan–Brouwer 分離定理](../../ATOP/ATOP39/index.md#thm-atop39-jordan-brouwer) により一方が他方の内部に含まれる。
+
+例えば $\gamma B\subset\operatorname{int}B$ なら、任意の正整数 $n$ で $\gamma^nB\subset B$ となる。逆の包含なら $\gamma^{-1}$ について同じ議論を行う。
+
+平行移動群の非単位元は無限位数である。Nil の整数群でも $a,b$ のどちらかが非零なら $\gamma^n$ の第1、第2座標は $(na,nb)$ なので単位元にならず、両方零なら $c\ne0$ で第3座標は $nc$ になる。
+
+従って無限個の異なる群元がコンパクト集合 $B$ をそれ自身と交わらせることになり、第8講の有限交差条件に反する。
+
+従って全ての非単位元について $B\cap\gamma B=\varnothing$ である。球体上で商射影は単射となり、局所微分同相でもあるから、元の球面を境界とする埋め込み3球体が得られる。これで両者の既約性が確認できた。
 
 両者は非圧縮トーラスを持つ Seifert 繊維多様体だが、一方は Euclid 幾何、他方は Nil 幾何の例である。
 <!-- solution-end -->
