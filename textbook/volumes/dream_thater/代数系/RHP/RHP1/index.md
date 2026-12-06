@@ -6,7 +6,15 @@
 
 ## 1. ζの極・零点と命題の範囲
 
-$s=\sigma+it$ と書きます。[ζの定義](../../../解析系/CA/CA12/index.md#def-ca12-riemann-zeta)では $\sigma>1$ で $\zeta(s)=\sum_{n\ge1}n^{-s}$ です。[有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)により全平面で $1$ だけに単純極を持ち、留数は $1$ です。例えば $\zeta(2)>1$ なので $2$ は零点ではありません。一方、[自明零点](../../../解析系/CA/CA12/index.md#cor-ca12-trivial-zeros)は $-2,-4,\ldots$ です。
+$s=\sigma+it$ と書きます。[ζの定義](../../../解析系/CA/CA12/index.md#def-ca12-riemann-zeta)によれば、$\sigma>1$ では
+
+$$
+\zeta(s)=\sum_{n\ge1}n^{-s}.
+$$
+
+[有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)により全平面で $1$ だけに単純極を持ち、留数は $1$ です。
+
+例えば $\zeta(2)>1$ なので $2$ は零点ではありません。一方、[自明零点](../../../解析系/CA/CA12/index.md#cor-ca12-trivial-zeros)は $-2,-4,\ldots$ です。
 
 [非自明零点の位置と対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)により、残る零点は $0<\sigma<1$ にあり、$\rho,1-\rho,\bar\rho,1-\bar\rho$ の間で対称です。例えば仮に $\rho=3/5+2i$ が零点なら $2/5+2i$ も零点です。対称性だけでは $3/5=1/2$ にはなりません。
 
@@ -32,7 +40,13 @@ $$
 <!-- formal-statement-start -->
 > **定理（原始Dirichlet L関数の古典的関数等式）**
 >
-> $q>1$、$\chi$ を法 $q$ の原始Dirichlet文字、$a$ をその偶奇とする。上の完成関数 $\Lambda(s,\chi)$ は全平面に整関数として延長され、
+> $q>1$、$\chi$ を法 $q$ の原始Dirichlet文字、$a\in\{0,1\}$ を $\chi(-1)=(-1)^a$ で定める。$\operatorname{Re}s>1$ で
+
+$
+\Lambda(s,\chi)=(q/\pi)^{(s+a)/2}\Gamma((s+a)/2)L(s,\chi)
+$
+
+と定めた完成関数は全平面に整関数として延長され、
 
 $$
 \Lambda(s,\chi)=\varepsilon_\chi
@@ -232,7 +246,7 @@ L(s,\chi)=L(s,\chi^\ast)
 (1-\chi^\ast(p)p^{-s}).
 $$
 
-有限積が全関数であるため、この式で原始L関数の有理型接続を非原始文字へ移せます。余分な局所因子の零点がどこにあるかを計算しましょう。
+余分な局所因子はそれぞれ全関数で、個数も有限です。従って、この式で原始L関数の有理型接続を非原始文字へ移せます。余分な局所因子の零点がどこにあるかを計算しましょう。
 
 <a id="prop-rhp1-imprimitive-strip"></a>
 
@@ -304,10 +318,18 @@ $1+3^{-s}$ は $s=(2k+1)\pi i/\log3$ で零になります。これらは臨界�
 
 (2)から(3)：$1/2<\sigma<1$ では仮定により零点がなく、$\sigma>1$ では [Euler積](../../ANT/ANT3/index.md#thm-ant3-l-euler)、$\sigma=1$ では[直線上の非零性](#thm-rhp1-dirichlet-boundary)を使います。
 
-(3)から(1)：原始文字の臨界帯内の零点 $\rho$ を取ります。$\operatorname{Re}\rho>1/2$ は(3)に反します。$\operatorname{Re}\rho<1/2$ なら[原始非主文字の零点反射](#thm-rhp1-primitive-zero-classification)（法 $1$ なら[ζの零点対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)）により $1-\bar\rho$ は同じ文字の零点です。その実部は $1-\operatorname{Re}\rho>1/2$ で、しかも $0<\operatorname{Re}(1-\bar\rho)<1$ なので例外の極ではありません。これも(3)と矛盾します。残る可能性は $\operatorname{Re}\rho=1/2$ です。
+(3)から(1)：原始文字の臨界帯内の零点 $\rho$ を取ります。$\operatorname{Re}\rho>1/2$ は(3)に反します。
+
+$\operatorname{Re}\rho<1/2$ なら[原始非主文字の零点反射](#thm-rhp1-primitive-zero-classification)（法 $1$ なら[ζの零点対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)）により $1-\bar\rho$ は同じ文字の零点です。その実部は
+
+$$
+1/2<\operatorname{Re}(1-\bar\rho)=1-\operatorname{Re}\rho<1
+$$
+
+なので例外の極ではありません。これも(3)と矛盾します。残る可能性は $\operatorname{Re}\rho=1/2$ です。
 <!-- proof-end -->
 
-この証明は三つの命題の論理的な関係を示したものであり、そのいずれかを新たに無条件で証明したのではありません。固定版 Main.lean は右半平面版を New.grh に、帯全体の版を New.zeros_on_line New.grh に結び付けています。元の証明の機械検証報告は [Waterlooの独立検証](https://mrubinst.github.io/grh-lean-verification/) と [MITの独立検証](https://math.mit.edu/~drew/grh/) を参照してください。本講では主不等式から New.grh へ至る内部の証明はまだ再構成していません。
+この証明は三つの命題の論理的な関係を示したものであり、そのいずれかを新たに無条件で証明したのではありません。固定版 Main.lean は右半平面版を New.grh に、帯全体の版を New.zeros_on_line New.grh に結び付けています。元の証明の機械検証報告は [Waterlooの独立検証](https://mrubinst.github.io/grh-lean-verification/) と [MITの独立検証](https://math.mit.edu/~drew/grh/) を参照してください。New.grh の内部の証明（主不等式を出発点とする論証）は後の講義で扱います。
 
 ## 6. Abel数体のDedekindゼータへの帰結
 
@@ -340,13 +362,43 @@ $$
 
 したがって各 $\psi$ をこの写像に合成して法 $m$ の文字を得ます。それを最小の法に降下させて $\chi_\psi$ とします。自明な $\psi$ だけが法 $1$ の文字に対応します（全射性を使用）。同じ対応は [AFR10の有限位数指標](../../AFR/AFR10/index.md#def-afr10-hecke-character)の記法では大域Artin積と $\psi$ の合成であり、有限素点の単数上で自明かどうかで導手の素因子が決まります。
 
-$p$ を任意の有理素数とし、その上の素イデアルを一つ選びます。分解群 $D$ はこの素イデアルを固定する $G$ の部分群、惰性群 $I$ は剰余体に恒等的に作用する $D$ の部分群です。[惰性群の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)により $D/I$ は剰余体のGalois群で、算術的Frobenius $F$（剰余体の $p$ 乗写像）で生成されます。その位数を $f$、$|I|=e$、$[G:D]=g$ とします。Abel性により素イデアルの選択で部分群は変わりません。[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity)から $|G|=efg$ です。
+$p$ を任意の有理素数とし、その上の素イデアルを一つ選びます。分解群 $D$ はこの素イデアルを固定する $G$ の部分群、惰性群 $I$ は剰余体に恒等的に作用する $D$ の部分群です。
 
-[局所相互法則](../../ANF/ANF17/index.md#thm-anf17-local-reciprocity)を $K$ の選んだ完備化と $\mathbb Q_p$ に適用します。局所写像は $\mathbb Q_p^\times$ から $D$ への全射で、非分岐部分への制限では単数が恒等元、$p$ が $F$ に写ります。従って単数の像は $I$ に含まれます。逆に $h\in I$ を取って局所全射性から原像 $p^ku$ を選ぶと、剰余体への作用は $F^k=1$ なので $f\mid k$ です。単数の像と惰性群の等しさは次でも直接分かります。局所全射の核はノルム群であり、拡大体の一様化元のノルムの $p$ 進付値は $f$ です（[局所ノルムの付値公式](../../ANF/ANF12/index.md#prop-anf12-norm-valuation)）。よって付値 $k$ のノルムを掛けて原像の付値を零にでき、$h$ は単数の像です。
+[ANF13の惰性群と剰余体のGalois群の対応](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)により、$D/I$ は剰余体のGalois群です。算術的Frobenius $F$（剰余体の $p$ 乗写像）で生成されます。次のように記号を置きます。
+
+$$
+f=\operatorname{ord}(F),\qquad e=|I|,\qquad g=[G:D].
+$$
+
+Abel性により素イデアルの選択で部分群は変わりません。[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity)から $|G|=efg$ です。
+
+[局所相互法則](../../ANF/ANF17/index.md#thm-anf17-local-reciprocity)を $K$ の選んだ完備化と $\mathbb Q_p$ に適用します。局所写像は $\mathbb Q_p^\times$ から $D$ への全射です。
+
+非分岐部分への制限では単数が恒等元、$p$ が $F$ に写ります。従って単数の像は $I$ に含まれます。
+
+逆に $h\in I$ を取ります。写像が全射なので、原像を $p^ku$（$u$ は単数）と書けます。剰余体への作用は $F^k=1$ なので $f\mid k$ です。
+
+この写像の核はノルム群です。拡大体の一様化元 $\pi_K$ のノルムの $p$ 進付値は $f$ です（[局所ノルムの付値公式](../../ANF/ANF12/index.md#prop-anf12-norm-valuation)）。従って
+
+$$
+v_p\bigl(p^ku\,N(\pi_K)^{-k/f}\bigr)=k-(k/f)f=0.
+$$
+
+この元は単数で、ノルム因子は核に入るので像は依然として $h$ です。これで単数の像と惰性群の一致が分かります。
 
 従って $\chi_\psi$ の $p$ 因子は、$\psi|_I\ne1$ なら $1$（導手が $p$ で割れる）、$\psi|_I=1$ なら $(1-\psi(F)p^{-s})^{-1}$ です。ここで後者の $\psi(F)$ は $D/I$ から $G/I$ に入れた $F$ の値を表します。大域Artin積の対角有理数上の自明性と算術的Frobenius規約により、$p$ が導手と互いに素な場合の原始Dirichlet文字の値はこの値に等しくなります。
 
-$H=G/I$ は位数 $fg$ の有限Abel群で、$F$ は位数 $f$ です。$H$ の全複素文字による $F$ の評価は、$f$ 次の各単位根をちょうど $g$ 回ずつ取ります。これを確かめるため $H$ を有限巡回群の直積に分解すると、その文字は各巡回成分の生成元へ任意の対応する単位根を割り当てて得られます。$F$ の各成分の位数の最小公倍数が $f$ なので、評価の像は $f$ 次単位根群全体です。文字の総数は $|H|=fg$ であるため、評価準同型の各繊維の大きさは $g$ です。
+$H=G/I$ は位数 $fg$ の有限Abel群で、$F$ は位数 $f$ です。$H$ の全複素文字による $F$ の評価は、$f$ 次の各単位根をちょうど $g$ 回ずつ取ります。
+
+これを確かめるため $H$ を有限巡回群の直積に分解します。その文字は各巡回成分の生成元へ任意の対応する単位根を割り当てて得られます。
+
+$F$ の各成分の位数の最小公倍数が $f$ なので、評価の像は $f$ 次単位根群全体です。文字の総数は $|H|=fg$ です。評価準同型の各繊維の大きさは
+
+$$
+|\widehat H|/f=fg/f=g
+$$
+
+となります。
 
 変数 $X=p^{-s}$ を用い、$f$ 次単位根 $\omega$ について $\prod_{\omega^f=1}(1-\omega X)=1-X^f$ であることから
 
@@ -399,7 +451,17 @@ $s=-6,0,1,2,1/2+10i$ を、自明零点、極、非零と確定する点、臨�
 - ID: RHP1-A2
 
 <!-- solution-start -->
-**詳細解答。** 法 $5$ の単数群で平方剰余の集合 $\{1,4\}$ は指数 $2$ の部分群です。商の二元を $1,-1$ に対応させているので乗法性が成立します。法 $5$ の真の正の約数は $1$ のみで、$\chi(2)=-1$ だから法 $1$ から誘導されません。[原始文字の定義](../../ANT/ANT3/index.md#def-ant3-primitive)から原始です。$\chi(-1)=\chi(4)=1$ なので $a=0$ です。[零点分類](#thm-rhp1-primitive-zero-classification)に $n=0,1,2$ を代入すると $0,-2,-4$ であり、すべて単純零点です。
+**詳細解答。** 法 $5$ の単数群で平方剰余の集合 $\{1,4\}$ は指数 $2$ の部分群です。商の二元を $1,-1$ に対応させているので乗法性が成立します。
+
+法 $5$ の真の正の約数は $1$ のみで、$\chi(2)=-1$ だから法 $1$ から誘導されません。[原始文字の定義](../../ANT/ANT3/index.md#def-ant3-primitive)から原始です。
+
+$\chi(-1)=\chi(4)=1$ なので $a=0$ です。[零点分類](#thm-rhp1-primitive-zero-classification)に $n=0,1,2$ を代入すると
+
+$$
+s=-2n=0,-2,-4
+$$
+
+となり、すべて単純零点です。
 <!-- solution-end -->
 
 <a id="ex-rhp1-a3"></a>
@@ -432,7 +494,7 @@ $$
 - ID: RHP1-A4
 
 <!-- solution-start -->
-**詳細解答。** 法 $6$ の素因子は $2,3$ で、導手 $1$ の文字はどちらにも値 $1$ を取ります。[有限Euler因子の公式](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)により
+**詳細解答。** 法 $6$ の素因子は $2,3$ で、導手 $1$ の文字はどちらにも値 $1$ を取ります。[誘導文字とL関数のEuler因子](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)により
 
 $$
 L(s,\chi)=(1-2^{-s})(1-3^{-s})\zeta(s).
@@ -453,7 +515,27 @@ $s=1$ で有限積は $(1-1/2)(1-1/3)=1/3$ で非零です。ζは留数 $1$ の
 - ID: RHP1-B1
 
 <!-- solution-start -->
-**詳細解答。** $2$ は法 $5$ の単数群の生成元で、$2^2=4\equiv-1$、$\chi(-1)=i^2=-1$ です。真の約数は $1$ だけで非主文字なので原始です。$\rho$ は開いた臨界帯にあります。[零点分類と反射](#thm-rhp1-primitive-zero-classification)により、共役文字の零点は $\bar\rho=2/7-3i$ と $1-\rho=5/7-3i$ です。後者を共役にすると元の文字の零点 $1-\bar\rho=5/7+3i$ が得られます。この実部は $1/2$ より大きいので、仮定した零点が実在すれば右半平面版GRHに反します。$1-\rho$ が元の文字の零点であるとはこの論証だけではいえません。
+**詳細解答。** $2$ は法 $5$ の単数群の生成元です。
+
+$$
+2^2=4\equiv-1\pmod5,\qquad \chi(-1)=i^2=-1.
+$$
+
+真の約数は $1$ だけで非主文字なので原始です。
+
+$\rho$ は開いた臨界帯にあります。[零点分類と反射](#thm-rhp1-primitive-zero-classification)により、共役文字の零点は
+
+$$
+\bar\rho=2/7-3i,\qquad 1-\rho=5/7-3i
+$$
+
+です。後者を共役にすると元の文字の零点が得られます。
+
+$$
+1-\bar\rho=5/7+3i.
+$$
+
+この実部は $1/2$ より大きいので、仮定した零点が実在すれば右半平面版GRHに反します。$1-\rho$ が元の文字の零点であるとはこの論証だけではいえません。
 <!-- solution-end -->
 
 <a id="ex-rhp1-b2"></a>
@@ -466,7 +548,29 @@ $s=1$ で有限積は $(1-1/2)(1-1/3)=1/3$ で非零です。ζは留数 $1$ の
 - ID: RHP1-B2
 
 <!-- solution-start -->
-**詳細解答。** $20$ を割り $4$ を割らない素数は $5$ のみです。$\chi_4(5)=\chi_4(1)=1$ なので[有限Euler因子](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)は $1-5^{-s}$ です。$5^{-s}=1$ は絶対値から $5^{-\sigma}=1$、従って $\sigma=0$ を要求し、偏角から $-t\log5=2\pi k$ を要求します。全解は $s=2\pi ik/\log5$（$k\in\mathbb Z$、符号を取り替えても同じ集合）です。導関数は $(\log5)5^{-s}=\log5\ne0$ なので因子の各零点は単純です。臨界帯の点では因子は正則かつ非零です。原始L関数が $(s-\rho)^m h(s)$ と局所表示できるなら、積でも $h(\rho)(1-5^{-\rho})\ne0$ なので位数は $m$ のままです。
+**詳細解答。** $20$ を割り $4$ を割らない素数は $5$ のみです。$\chi_4(5)=\chi_4(1)=1$ なので[有限Euler因子](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)は $1-5^{-s}$ です。
+
+$5^{-s}=1$ の絶対値と偏角を比較すると
+
+$$
+5^{-\sigma}=1,\qquad -t\log5=2\pi k
+$$
+
+となります。従って $\sigma=0$ で、全解は
+
+$$
+s=2\pi ik/\log5,\qquad k\in\mathbb Z
+$$
+
+です（整数の符号を取り替えても同じ集合）。導関数は各零点で $(\log5)5^{-s}=\log5\ne0$ なので因子の各零点は単純です。
+
+臨界帯の点では因子は正則かつ非零です。原始L関数の局所表示を
+
+$$
+L(s,\chi_4)=(s-\rho)^m h(s),\qquad h(\rho)\ne0
+$$
+
+と書くと、積でも $h(\rho)(1-5^{-\rho})\ne0$ なので位数は $m$ のままです。
 <!-- solution-end -->
 
 <a id="ex-rhp1-b3"></a>
@@ -515,7 +619,13 @@ $t\ne0$、$L(1+it,\chi)$ が二重零点と仮定する。第3節の非負多項
 - ID: RHP1-C1
 
 <!-- solution-start -->
-**詳細解答。** $K$ の判別式は $-4$ であり、[二次体の分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)により、$2$ は分岐して上にノルム $2$ の素イデアルが一つ、$p\equiv1$ は完全分裂してノルム $p$ の素イデアルが二つ、$p\equiv3$ は惰性でノルム $p^2$ の素イデアルが一つあります。従って [DedekindのEuler積](../../ANF/ANF8/index.md#prop-anf8-euler-product)の各因子は順に
+**詳細解答。** $K$ の判別式は $-4$ です。[二次体の分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)により次の三つの場合があります。
+
+- $2$ は分岐し、上にノルム $2$ の素イデアルが一つあります。
+- $p\equiv1\pmod4$ は完全分裂し、ノルム $p$ の素イデアルが二つあります。
+- $p\equiv3\pmod4$ は惰性で、ノルム $p^2$ の素イデアルが一つあります。
+
+従って [DedekindのEuler積](../../ANF/ANF8/index.md#prop-anf8-euler-product)の各因子は順に
 
 $$
 (1-2^{-s})^{-1},\quad
