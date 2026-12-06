@@ -1,9 +1,9 @@
 # DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP34）
 
 設計初版: 2026-11-23 JST / 文献更新: 2026-11-28 JST（Yu自然言語版・Lean対応表・第三者再ビルド報告、Sernau短縮Lean二版、Adriazola、Rubinstein）  
-状態: **未着手・計画上34講**（独立研究講読）。章本文・`chapter.yaml`・`knowledge.yaml`・系列manifestは未作成。証明の自然言語化の進展で講義数を変更してよい。  
+状態: **進行中・計画上34講**（独立研究講読）。RHP1の章本文・`chapter.yaml`・`knowledge.yaml`を追加し、系列manifestで進捗を管理する。証明の自然言語化の進展で講義数を変更してよい。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
-履修ルート: [岩澤理論・保型表現・RH研究ルート](DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
+履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
 ## 1. 独立34講が必要な理由
 
@@ -143,7 +143,7 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 
 ## 3. 全34講の中心問いと証明責務
 
-初版の1〜5講の解析的出口を保ち、旧6〜23講を再配置・分割する。RHPは未着手でmanifestが未作成なので、実装済み章のIDは改名しない。以下の節番号はAdriazola 11/24固定版、H番号はRubinstein v2である。
+初版の1〜5講の解析的出口を保ち、旧6〜23講を再配置・分割する。RHPは系列manifestの章IDを正本とし、実装済み章のIDは改名しない。以下の節番号はAdriazola 11/24固定版、H番号はRubinstein v2である。
 
 **第I部：解析的還元（RHP1〜5）**
 
@@ -243,6 +243,6 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 
 ## 6. 状態と今後の更新
 
-RHPは設計改訂のみで未着手のためplansに保持。着手時にplans_progressへ移動し、RHP.yamlにRHP1〜34をplannedとして登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
+RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜34を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
 
 **現行34講（11/28改訂でも維持）**。短縮版は同じ定理の形式証明と読解資料なので、追加の数学的中心問いが確定するまでは講数を増やさず、各講の証明ゲートを強化する。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。全体講数はANF22+IWA20+AFR24+RHP34=100講。
