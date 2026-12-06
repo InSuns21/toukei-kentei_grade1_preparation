@@ -8,11 +8,11 @@
 
 $X$ が滑らかというときは、構造射がアフィン開上で[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)を満たすことを指します。特に $X$ が純次元 $n$ なら、全ての既約成分の次元が $n$ です。
 
-$CH_d$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。
+$Z_d(X)$ は $d$ 次元の整閉部分スキームを生成元とする[サイクル群](../CYC1/index.md#def-cyc1-cycle)、$CH_d(X)$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。$[V]$ はサイクルまたはそのChow類を表し、どちらの群で計算しているかを文脈で指定します。添字は次元です。積 $\times_k$ は体 $k$ 上のファイバー積であり、以下ではスキームの積の添字 $k$ を省くことがあります。
 
 ## 1. まず別々の空間で積を作る
 
-$V\subset X$ と $W\subset Y$ を整閉部分スキームとします。$V\times_k W$ は点の組を記録する空間です。体が代数閉体でないとき、この積は整とは限りません。そこで既約成分ごとに生成点の局所環の長さを付ける[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)を用います。
+$V\subset X$ と $W\subset Y$ を整閉部分スキームとします。$V\times_k W$ は点の組を記録する空間です。体が代数閉体でないとき、この積は整とは限りません。そこで既約成分ごとに生成点の局所環の長さを付ける[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)を用います。二つのサイクルを別の空間で掛けるこの演算を外積と呼びます。まず $Z_d(X),Z_e(Y)$ 上で構成し、第1節の定理で商に降下することを示します。テンソル積 $\otimes_{\mathbb Z}$ は、両変数について整数線形な演算を一つの群準同型として表すためのものです。
 
 <a id="def-cyc9-exterior-product"></a>
 
@@ -44,7 +44,7 @@ $$
 \simeq \mathbb C\times\mathbb C.
 $$
 
-二つの成分はそれぞれ長さ1の零次元成分なので、外積は二点の和です。整な積と決めつけてはいけません。
+最初の同型では第二の因子の虚数単位を $z$ に対応させます。$z^2+1=(z-i)(z+i)$ の二因子は差 $2i$ が単元なので互いに素であり、二番目の同型が得られます。二つの成分の生成点の局所環はそれぞれ $\mathbb C$ で長さ1です。従って外積は二点の和です。整な積と決めつけてはいけません。
 <!-- definition-example-end -->
 
 <a id="thm-cyc9-exterior-descent"></a>
@@ -56,7 +56,7 @@ $$
 
 ### 証明の見取り図
 
-一方の因子を固定すると、外積は平坦な射影による引き戻しと閉埋込みによる押し出しです。この二つはすでに有理同値を保つことを証明しました。
+一方の因子を固定すると、外積は平坦な射影による引き戻しと閉埋込みによる押し出しです。記号 $p^*$ は[平坦pullback](../CYC3/index.md#def-cyc3-pull)、$j_*$ は[固有pushforward](../CYC3/index.md#def-cyc3-push)を表します。この二つが有理同値を保つことを使います。
 
 <!-- proof-start -->
 ### 証明
@@ -82,7 +82,7 @@ $$
 p_1\circ\Delta=p_2\circ\Delta=\operatorname{id}_X
 $$
 
-を満たす射 $\Delta:X\to X\times_k X$ が一意に存在します。分離性によりこの射は閉埋込みです。
+を満たす射 $\Delta:X\to X\times_k X$ が一意に存在します。分離性によりこの射は閉埋込みです。さらに、その定義イデアルが各点の近傍で長さ $n$ の[正則列](../CYC7/index.md#def-cyc7-regular-sequence)で生成されるなら、[正則埋込み](../CYC7/index.md#def-cyc7-regular-immersion)となります。正則列かどうかは、各方程式を加える直前の商環上でその元による乗法が単射か、最後の商が零環でないかで判定します。
 
 例えば $X=\mathbb A_k^2$ では積の座標を $(x_1,x_2,y_1,y_2)$ とします。環の写像は $x_i,y_i$ をともに $x_i$ に送るので、二つの射影との合成は恒等射です。
 
@@ -104,7 +104,7 @@ $$
 
 アフィン空間 $\mathbb A^n$ では $u_i=y_i-x_i$ と置きます。逆変換は $y_i=x_i+u_i$ ですから、積の環は $k[x_1,\ldots,x_n,u_1,\ldots,u_n]$ です。$u_1,\ldots,u_n$ を順に零とした商は残りの変数の多項式環で、次に割る変数は非零因子です。[正則埋込みの定義](../CYC7/index.md#def-cyc7-regular-immersion)を満たします。
 
-一般の場合は滑らかな相対次元 $n$ の分離射の切断が長さ $n$ の正則埋込みであるという局所定理を用います（[Stacks Project, Lemma 37.62.18](https://stacks.math.columbia.edu/tag/0FDP) と同証明が参照する切断の定理）。第一射影 $p_1:X\times X\to X$ は構造射 $X\to\operatorname{Spec}k$ の基底変換です。[滑らかさの基底変換による保存](../../AG/AG3-12/index.md#prop-ag3-12-smooth-base-change)により滑らかで、各幾何学的ファイバーは次元 $n$ です。$\Delta$ は $p_1$ の切断なので、上の局所定理が適用されます。
+一般の場合は滑らかな相対次元 $n$ の分離射の切断が長さ $n$ の正則埋込みであるという局所定理を用います（[Stacks Project, Lemma 31.23.8](https://stacks.math.columbia.edu/tag/067R)、[Lemma 37.62.18](https://stacks.math.columbia.edu/tag/0FDP)）。第一射影 $p_1:X\times X\to X$ は構造射 $X\to\operatorname{Spec}k$ の基底変換です。[滑らかさの基底変換による保存](../../AG/AG3-12/index.md#prop-ag3-12-smooth-base-change)により滑らかで、各幾何学的ファイバーは次元 $n$ です。$\Delta$ は $p_1$ の切断なので、上の局所定理が適用されます。
 <!-- proof-end -->
 
 滑らかさを失うとこの議論は使えません。例えば $X=V(xy)\subset\mathbb A^2$ の原点で、積の環は $k[x,y,u,v]/(xy,uv)$ です。
@@ -119,7 +119,13 @@ $I\subset\mathfrak m$ なので $\mathfrak m I\subset\mathfrak m^2$ です。$u-
 
 ### 2.1 Gysin写像を続けて使う条件
 
-前講の構成は一つの正則埋込みに対するものでした。二つの埋込みを続けて使うには、変形して得た類を別のGysin写像に渡してよいことが必要です。ここでは次の一般定理を入力として使います。証明には二重の変形やブローアップによる因子への還元が必要であり、一つの変形空間だけを構成した前講から自動的に従うわけではありません。
+前講の構成は一つの正則埋込みに対するものでした。長さ $r$ の正則埋込み $i:S\hookrightarrow T$ と射 $f:Y\to T$ に対し、[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)を
+
+$$
+i_f^!:CH_d(Y)\longrightarrow CH_{d-r}(S\times_TY)
+$$
+
+と書きます。本講では基底の射 $f$ が文脈で指定されているとき、恒等射でない場合も $i^!$ と略します。右肩の $!$ は階数 $r$ の法束の逆pullbackを含む演算であり、通常の平坦pullbackの $*$ とは異なります。二つの埋込みを続けて使うには、変形して得た類を別のGysin写像に渡してよいことが必要です。ここでは次の一般定理を入力として使います。証明には二重の変形やブローアップによる因子への還元が必要であり、一つの変形空間だけを構成した前講から自動的に従うわけではありません。
 
 <a id="thm-cyc9-gysin-compatibility"></a>
 
@@ -134,13 +140,13 @@ i^!g_*a=(g_S)_*i^!a.
 $$
 
 > 二つの $i^!$ はそれぞれ $Y$ と $Y'$ の上で構成する。
-> (ii) 正則閉埋込み $i:S\hookrightarrow T$、$j:T\hookrightarrow U$ の合成に対し、任意の $Y\to U$ の上で
+> (ii) 正則閉埋込み $i:S\hookrightarrow T$、$j:T\hookrightarrow U$ の合成は正則閉埋込みで、長さは二つの長さの和である。任意の $Y\to U$ の上で
 
 $$
 (j\circ i)^!=i^!\circ j^!
 $$
 
-> が成立する。右辺の各写像の基底は順にファイバー積で引き戻す。
+> が成立する。$i,j$ の長さを $r,s$ とすると、右辺では $CH_d(Y)$ から $CH_{d-s}(T\times_UY)$ を経て $CH_{d-r-s}(S\times_UY)$ に移る。
 >
 > (iii) 正則閉埋込み $i:S\hookrightarrow T$、任意の $Y\to T$ と有限型分離 $k$-スキーム $Z$ に対して
 
@@ -154,14 +160,22 @@ $$
 
 出典は Fulton, *Intersection Theory*, 2nd ed., Springer, 1998, Theorem 6.2(a), Theorem 6.5, Example 6.5.2 です。本講ではこの一般定理自体の証明を引用に留め、以下の環の公理の導出を証明します。固有押し出しとの整合性により、$V\times W$ のような閉部分上の変形で求めた局所的な類を $X$ の類へ押し出せます。
 
-第三の式の機構を局所環で見ると、$Y=\operatorname{Spec}A$、引き戻したイデアルが $I$、$Z=\operatorname{Spec}B$ なら、体上のテンソル積は完全なので
+第三の式の機構を局所環で見ます。まず $a=[Y],b=[Z]$ が整スキームの基本類の場合を考えます。一般のサイクルは整閉部分の類の和なので、各部分への制限と第一の式による押し出し、外積の加法性でこの場合に帰着します。
+
+$Y=\operatorname{Spec}A$、引き戻したイデアルが $I$、$Z=\operatorname{Spec}B$ とします。$t$ は[法錐への変形](../CYC8/index.md#def-cyc8-deformation)のパラメータで、$A[t,I/t]$ は $A[t,t^{-1}]$ の中で $A,t$ と $a/t$（$a\in I$）が生成する部分環です。体上のテンソル積は完全なので
 
 $$
 (A\otimes_kB)[t,(I\otimes_kB)/t]
 =A[t,I/t]\otimes_kB.
 $$
 
-各 $t$ の次数成分を比較しても一致します。従って特殊ファイバーは元の正規錐の $Z$ との積です。法束も同じ階数で引き戻され、束射影によるpullbackの逆は外積と両立します。これが第三の式の理由です。
+各 $t$ の次数成分を比較しても一致します。従って $t=0$ の特殊ファイバーは元の正規錐の $Z$ との積です。特殊化した基本サイクルも積に対応します（純次元スキームへの特殊化は Fulton, Example 6.2.1、外積との整合性は同 Example 6.5.2）。法束 $E$ の射影を $q:E\to S\times_TY$ とすると、積側の束射影は $q\times\operatorname{id}_Z$ です。平坦pullbackと外積の定義から
+
+$$
+(q\times\operatorname{id}_Z)^*(u\times b)=q^*u\times b.
+$$
+
+[Chow群のホモトピー不変性](../CYC4/index.md#thm-cyc4-homotopy)により両方の束射影のpullbackは同型なので、逆写像も外積と両立します。これが第三の式の最後の段階です。
 
 ## 3. 交叉積を定める
 
@@ -192,11 +206,13 @@ $$
 
 交わる点 $P=[0:0:1]$ の近傍の座標は $x=X_0/X_2,y=X_1/X_2$ です。
 
-$L\times M$ はこの近傍で座標 $(y,x')$ を持ち、対角の二つの式は $x'=0,-y=0$ に制限されます。これらは正則列です。
+積の第二因子の座標を $x',y'$ とします（プライムは第二因子の印で微分ではありません）。対角の方程式は $x'-x,y'-y$ です。$L$ では $x=0$、$M$ では $y'=0$ なので、$L\times M$ の座標環 $R=k[y,x']$ に制限すると $x',-y$ になります。
 
-正規錐は点上の二次元ベクトル空間で、元の対角の法束への写像はこの二つの独立な座標による同型です。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)および[特殊化の計算](../CYC8/index.md#thm-cyc8-specialization)から特殊化したサイクルは階数2の束の基本サイクルです。
+[正則列の定義](../CYC7/index.md#def-cyc7-regular-sequence)に従い、$x'$ は $R$ の非零因子、$-y$ は $R/(x')=k[y]$ の非零因子です。最後の商は $R/(x',-y)=k$ で零環ではありません。従って長さ2の正則列であり、交叉は長さ1の点 $P$ です。
 
-束のpullbackの逆を取ると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
+$J=(x',-y)$ と置くと、[正則列の随伴次数環](../CYC7/index.md#thm-cyc7-regular-graded)から $J/J^2$ の基底は $x'+J^2,-y+J^2$ です。対角の余法層の基底 $x'-x,y'-y$ の類を制限するとこの基底に一致するので、余法層の写像は同型です。双対を取った法束の写像も同型で、正規錐は点上の二次元ベクトル空間になります。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)および[特殊化の計算](../CYC8/index.md#thm-cyc8-specialization)から特殊化したサイクルは階数2の束の基本サイクルです。
+
+この束の射影 $q$ では $q^*[P]=[\mathbb A^2_k]$ です。[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)の最後の段階で $(q^*)^{-1}$ を作用させると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
 <!-- definition-example-end -->
 
 ## 4. 三重積で括弧の違いを調べる
@@ -320,7 +336,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-引き戻した対角のイデアルを $J$ とします。仮定により $T\hookrightarrow Y$ は長さ $n$ の正則埋込みです。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)から正規錐は階数 $n$ の束になります。元の対角の法束の引き戻しへの閉埋込みは、双方の余法層の局所的な基底が同じ $n$ 本の方程式の像で与えられるため同型です。従って $q:C_{T/Y}\to T$ を射影として
+引き戻した対角のイデアルを $J$ とします。仮定により $T\hookrightarrow Y$ は長さ $n$ の正則埋込みです。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)から正規錐は階数 $n$ の束になります。対角のイデアルを $I$ とすると、[基底変換後の正規錐の埋込み](../CYC8/index.md#prop-cyc8-cone-embedding)の次数1の写像は $(I/I^2)|_T\to J/J^2$ です。双方の局所的な基底は同じ $n$ 本の方程式の像で与えられるので、この写像は同型です。双対を取って法束への閉埋込みも同型になります。従って $q:C_{T/Y}\to T$ を射影として
 
 $$
 [C_{T/Y}]=q^*[T].
@@ -339,7 +355,7 @@ $$
 
 ### 5.2 同じ因子を二度使う場合
 
-二つの部分が一致すると、引き戻した方程式が正則列であるとは限りません。その場合も、Cartier因子なら以前の線束を用いる演算が使えます。
+二つの部分が一致すると、引き戻した方程式が正則列であるとは限りません。その場合も、Cartier因子なら以前の線束を用いる演算が使えます。有効Cartier因子 $D$ は局所的に一つの正則な非零因子で定義される閉部分であり、付随する線束は $\mathcal O_X(D)$ です（[線束との交叉演算](../CYC5/index.md#def-cyc5-line-intersection)の導入）。$c_1(L)\alpha$ はCYC5で $D_L(\alpha)$ と書いた演算、すなわち[Chowの第一Chern演算](../CYC6/index.md#def-cyc6-chow-chern)です。非被約な $D$ でも $[D]$ は長さを含む基本サイクルです。
 
 <a id="prop-cyc9-divisor-product"></a>
 
@@ -367,9 +383,9 @@ $$
 [D]\cdot\alpha=h_*h^!\alpha.
 $$
 
-整閉部分 $V$ の類を入力にしたとき、$V$ が $D$ に含まれなければ $D$ の方程式の制限は非零因子です。引き戻しの錐は階数1の法束全体なので、Gysinの結果はその零スキームの基本サイクルです。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)が与える $c_1(L)[V]$ と一致します。
+整閉部分 $V$ の類を入力にします。$d=0$ なら両辺は負の次元のChow群に属するので零です。以下 $d\ge1$ とします。$V$ が $D$ に含まれなければ $D$ の方程式の制限は非零因子です。引き戻しの錐は階数1の法束全体なので、Gysinの結果はその零スキームの基本サイクルです。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)が与える $c_1(L)[V]$ と一致します。
 
-$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。それは $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
+$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。局所方程式 $h$ に対して $1/h$ が $L$ の基底、$h$ の $I/I^2$ における類が余法層の基底であり、重なりで両者の変換係数は互いに逆です。従って法束 $N_{D/X}$ は $L|_D$ と一致し、錐 $V$ は $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
 <!-- proof-end -->
 
 ## 6. 二つの射影曲面の環
@@ -389,9 +405,9 @@ $$
 
 ### 6.2 射影直線の積
 
-$X=\mathbb P^1\times\mathbb P^1$、$P,Q$ を $k$ 有理点とし、$A=[P\times\mathbb P^1]$、$B=[\mathbb P^1\times Q]$ とします。第一因子の点を別の有理点に移せば二つのファイバーは空の交叉となり、点の有理同値は[外積の有理同値との両立](#thm-cyc9-exterior-descent)で保たれるので $A^2=0$ です。第二因子でも同様に、異なる二点のファイバーが交わらず $B^2=0$ です。
+$X=\mathbb P^1\times\mathbb P^1$、$P,Q$ を $k$ 有理点とし、$A=[P\times\mathbb P^1]$、$B=[\mathbb P^1\times Q]$ とします。[射影空間のChow群](../CYC4/index.md#thm-cyc4-projective-chow)より、射影直線上の任意の二つの有理点は有理同値です。第一因子の点を別の有理点に移せば二つのファイバーは空の交叉となり、点の有理同値は[外積の有理同値との両立](#thm-cyc9-exterior-descent)で保たれるので $A^2=0$ です。第二因子でも同様に、異なる二点のファイバーが交わらず $B^2=0$ です。
 
-$A,B$ の台の交叉は $(P,Q)$ だけです。そこでは第一座標と第二座標がそれぞれ独立に零となり、二つの対角条件を台の積へ制限すると二変数の座標正則列になります。[正則な引き戻しにおける交叉の基本サイクル](#prop-cyc9-regular-restriction)により $AB=[(P,Q)]$ です。
+$A,B$ の台の交叉は $(P,Q)$ だけです。$P,Q$ の近傍でそれぞれ $P,Q$ を零とするアフィン座標を $x,y$ とし、第二の $X$ の座標を $x',y'$ とします。$A$ の台では $x=0$、$B$ の台では $y'=0$ なので、台の積の環は $k[y,x']$ です。対角条件は $x',-y$ となり、順に割った商は $k[y],k$ です。各元がその直前の整域で非零因子で、最後の商が零環でないため長さ2の正則列です。[正則な引き戻しにおける交叉の基本サイクル](#prop-cyc9-regular-restriction)により $AB=[(P,Q)]$ です。
 
 $X$ は $\mathbb P^1$ 上の自明階数2の束の射影束でもあります。[Chow群の射影束公式](../CYC6/index.md#thm-cyc6-projective-bundle-formula)から基底の $[\mathbb P^1],[P]$ のpullbackと、それに商線束の第一Chern演算を一度作用させた類が加法群の基底になります。pullbackはそれぞれ $[X],A$ です。商線束は第二因子からの $\mathcal O(1)$ の引き戻しなので、第二因子の一点を切り出す切断を取り、[Cartier因子と交叉積](#prop-cyc9-divisor-product)から残る二類は $B,AB$ です。従って
 
@@ -456,7 +472,7 @@ $\mathbb P^2_k$ の直線の類を $H$ とする。$(2+3H)(1-2H+H^2)$ を余次�
 <!-- solution-start -->
 ### 詳細解答
 
-第6節の環表示で $H^3=0$ です。[Chow環の構造](#thm-cyc9-chow-ring)の双線形性から
+第6.1節の環表示で $H^3=0$ です。ここで整数は単位元 $[X]$ の整数倍、$H^2$ は交叉積を表します。$X=\mathbb P^2_k$、$P$ は $k$ 有理点です。[Chow環の構造](#thm-cyc9-chow-ring)の双線形性から
 
 $$
 (2+3H)(1-2H+H^2)
@@ -495,7 +511,7 @@ $X$ を滑らかな純次元3、$\alpha,\beta,\gamma\in CH^1(X)$ とする。三
 <!-- solution-start -->
 ### 詳細解答
 
-各入力は $CH_2(X)$ に属し、三重外積 $A$ は $CH_6(X^3)$ に属します。$i_{12},i_{23}:X^2\hookrightarrow X^3$ を第4節の写像とすると、いずれも長さ3です。
+各入力は $CH_2(X)$ に属します。[外積の有理同値との両立](#thm-cyc9-exterior-descent)により、三重外積 $A=\alpha\times\beta\times\gamma$ は $CH_6(X^3)$ に属します。$i_{12},i_{23}:X^2\hookrightarrow X^3$ を第4節の写像とすると、いずれも長さ3です。
 
 $$
 CH_6(X^3)\xrightarrow{i_{12}^!}CH_3(X^2)
@@ -536,7 +552,7 @@ $X=\mathbb P^1\times\mathbb P^1$ の第6節の $A,B$ について、$(2A+3B)^2$ 
 <!-- solution-start -->
 ### 詳細解答
 
-$A^2=B^2=0$、$AB=BA=[(P,Q)]$ です。[Chow環の構造](#thm-cyc9-chow-ring)から
+第6.2節で求めた積は $A^2=B^2=0$、$AB=BA=[(P,Q)]$ です。[Chow環の構造](#thm-cyc9-chow-ring)から
 
 $$
 (2A+3B)^2=4A^2+12AB+9B^2=12[(P,Q)],
@@ -578,7 +594,7 @@ H^2=c_1(\mathcal O_X(1))h_*[D]
 =h_*\big(c_1(\mathcal O_D(1))[D]\big).
 $$
 
-$D\simeq\mathbb P^1$ 上の座標切断 $X_1$ の零点は $P$ で、$X_2\ne0$ の局所座標 $X_1/X_2$ で位数1です。局所環をこの座標で割った商は $k$ です。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)から $c_1(\mathcal O_D(1))[D]=[P]$ となり、押し出して同じ結論を得ます。
+$D\simeq\mathbb P^1$ 上の座標切断 $X_1$ の零点は $P$ です。$X_2\ne0$ の開集合では $X_2$ が $\mathcal O_D(1)$ の局所基底となるので、切断の係数は局所座標 $X_1/X_2$ で位数1です。局所環をこの座標で割った商は $k$ です。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)から $c_1(\mathcal O_D(1))[D]=[P]$ となり、押し出して同じ結論を得ます。
 
 一方 $D\times D$ の近傍では $x=x'=0$ です。対角の二本の式 $x'-x,y'-y$ は $0,y'-y$ へ制限されます。零は非零因子ではないので二本の正則列にはなりません。実際の交叉は次元1で、期待する次元0とは異なります。法束内の錐から束pullbackの逆を取る仕組みが必要であり、単に交叉スキームの基本サイクルを答えとすることはできません。
 <!-- solution-end -->
