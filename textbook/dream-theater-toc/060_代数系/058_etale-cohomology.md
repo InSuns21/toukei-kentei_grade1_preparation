@@ -7,3 +7,4 @@
 4. [ETO4 導来大域切断・有限係数の計算・長完全列](textbook/volumes/dream_thater/代数系/ETO/ETO4/index.md)
 5. [ETO5 Kummer列・Pic・Brauer・Tate twist](textbook/volumes/dream_thater/代数系/ETO/ETO5/index.md)
 6. [ETO6 固有基底変換・滑らかな基底変換の主張と適用条件](textbook/volumes/dream_thater/代数系/ETO/ETO6/index.md)
+7. [ETO7 有限体のFrobenius・幾何的／算術的規約](textbook/volumes/dream_thater/代数系/ETO/ETO7/index.md)
