@@ -599,7 +599,7 @@ $A=\begin{pmatrix}3&2\\1&1\end{pmatrix}$ に対して、固有値を求め、対
 
 $$
 \det(tI-A)=(t-3)(t-1)-2=t^2-4t+1.
-$
+$$
 
 根は $2-\sqrt3,2+\sqrt3$ で、積は1。$\lambda=2+\sqrt3$、$h=\log\lambda>0$。固有値 $\mu$ に対し第二行から $x+(1-\mu)y=0$、従って $(\mu-1,1)^{\mathsf T}$ が固有ベクトルとなる。第一行でも $3(\mu-1)+2=\mu(\mu-1)$ は $\mu^2-4\mu+1=0$ により成立する。二固有値に対応するこれらの列を並べた $P$ は行列式 $(2-\sqrt3)-(2+\sqrt3)=-2\sqrt3\ne0$ である。$D=P^{-1}AP$ と $L=P^{-1}\mathbb Z^2$ に対し、$A^{-1}=\begin{pmatrix}1&-2\\-1&3\end{pmatrix}$ も整数係数だから
 
