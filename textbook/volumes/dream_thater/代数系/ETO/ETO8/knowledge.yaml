@@ -2,6 +2,8 @@ chapter: ETO8
 scope: dream-theater
 coverage: complete
 prerequisites: [ETO7, ETO6, AG3-11, ANF9, CAT2-04]
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
 forward_references: []
 concepts:
   - id: etale.mittag-leffler
