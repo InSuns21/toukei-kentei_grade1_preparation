@@ -21,8 +21,8 @@ theorems:
   - { id: ETO9-THM-06, name: "エタールサイクル類写像" }
   - { id: ETO9-THM-07, name: "エタール対角類の双対基底展開" }
 canonical_examples: [射影直線の積, アフィン直線, 二点を除いた射影直線, 対角線]
-problem_patterns: [ETO9-A1, ETO9-A2, ETO9-A3, ETO9-A4, ETO9-B1, ETO9-B2, ETO9-B3, ETO9-B4, ETO9-C1]
+problem_patterns: [ETO9-A1, ETO9-A2, ETO9-A3, ETO9-A4, ETO9-B1, ETO9-B2, ETO9-B3, ETO9-B4, ETO9-B5, ETO9-C1]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 7, exercises: 5, review: 2 }
