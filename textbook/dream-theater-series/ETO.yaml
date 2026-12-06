@@ -35,7 +35,7 @@ chapters:
     title: "有限体のFrobenius・幾何的／算術的規約"
   - id: ETO8
     path: textbook/volumes/dream_thater/代数系/ETO/ETO8
-    status: planned
+    status: completed
     title: "l進系・逆極限・曲線のコホモロジー"
   - id: ETO9
     path: textbook/volumes/dream_thater/代数系/ETO/ETO9

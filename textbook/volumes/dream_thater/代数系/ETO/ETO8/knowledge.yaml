@@ -1,0 +1,53 @@
+chapter: ETO8
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO7, ETO6, AG3-11, ANF9, CAT2-04]
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+forward_references: []
+concepts:
+  - id: etale.mittag-leffler
+    name: "Mittag–Leffler条件"
+    kind: definition
+    introduction: formal
+    requires: [category.limit-from-products-equalizers]
+  - id: etale.derived-limit-one
+    name: "可算逆系の差写像と一次導来逆極限"
+    kind: definition
+    introduction: formal
+    requires: [category.derived-functor, category.limit-from-products-equalizers]
+  - id: etale.ml-vanishing
+    name: "Mittag–Leffler条件による一次導来逆極限の消滅"
+    kind: theorem
+    introduction: formal
+    requires: [etale.mittag-leffler, etale.derived-limit-one]
+  - id: etale.limit-exactness
+    name: "逆極限の短完全性の十分条件"
+    kind: theorem
+    introduction: formal
+    requires: [etale.ml-vanishing, category.exact-sequence]
+  - id: etale.l-adic-cohomology
+    name: "l進エタールコホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-cohomology, etale.tate-twist, number-theory.p-adic-inverse-limit-isomorphism]
+  - id: etale.derived-limit-cohomology
+    name: "導来逆極限のコホモロジー完全列"
+    kind: theorem
+    introduction: formal
+    requires: [etale.derived-limit-one, category.derived-functor, category.cochain-cohomology]
+  - id: etale.finite-curve-cohomology
+    name: "滑らかな射影曲線の有限係数コホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [algebraic-geometry.curve-genus, etale.kummer-cohomology, etale.tate-twist]
+  - id: etale.jacobian-tate-module
+    name: "Jacobianのl進Tate加群"
+    kind: definition
+    introduction: formal
+    requires: [etale.finite-curve-cohomology, number-theory.p-adic-inverse-limit-isomorphism]
+  - id: etale.adic-curve-cohomology
+    name: "曲線のl進コホモロジーとTate加群の比較"
+    kind: theorem
+    introduction: formal
+    requires: [etale.l-adic-cohomology, etale.finite-curve-cohomology, etale.jacobian-tate-module, etale.geometric-fiber-galois-action]
