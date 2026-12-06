@@ -1,0 +1,21 @@
+id: FFT35
+title: "古典FFT・NTTと予測修復の再現実験"
+volume: foundations
+status: supplementary
+prerequisites: [FFT3, FFT4, FFT18, FFT23, FFT34]
+official_scope: []
+learning_objectives:
+  - 古典FFTと直接法の演算数を再帰から比較できる
+  - 有限体でNTTと逆変換と畳み込みを厳密に検算できる
+  - 予測修復の小規模核をチェックから構成し基底入力で検査できる
+  - 最大成分差と実測時間と回路ゲート数を区別できる
+  - 応用の変換長と境界条件と係数表現の費用を判断できる
+definitions:
+  - { id: FFT35-DEF-01, name: 変換出力の最大成分差 }
+theorems: []
+canonical_examples: [法17のNTT, 二周波数のHermite修復, 複素数の時間と誤差]
+problem_patterns: [FFT35-A01, FFT35-A02, FFT35-A03, FFT35-A04, FFT35-B01, FFT35-B02, FFT35-B03, FFT35-B04, FFT35-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 2, review: 1 }

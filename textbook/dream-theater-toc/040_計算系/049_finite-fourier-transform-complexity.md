@@ -35,3 +35,4 @@
 32. [FFT32 共通変形パラメータによる二項式ブロックの積と多項式乗算の上界](textbook/volumes/dream_thater/計算系/FFT/FFT32/index.md)
 33. [FFT33 等比格子と三角Toeplitz因子のテンソル積に対する対数指数上界](textbook/volumes/dream_thater/計算系/FFT/FFT33/index.md)
 34. [FFT34 有限可換群のFourier変換と形式的多項式乗算の最適対数指数](textbook/volumes/dream_thater/計算系/FFT/FFT34/index.md)
+35. [FFT35 古典FFT・NTTと予測修復の再現実験](textbook/volumes/dream_thater/計算系/FFT/FFT35/index.md)
