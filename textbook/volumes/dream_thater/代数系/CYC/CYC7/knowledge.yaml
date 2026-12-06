@@ -1,0 +1,57 @@
+chapter: CYC7
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC6
+  - AG2-10
+  - CATB8-02
+forward_references: []
+concepts:
+  - id: intersection-theory.regular-sequence
+    name: 正則列
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正則列）"]
+    requires: [algebraic-geometry.coordinate-ring]
+  - id: intersection-theory.regular-immersion
+    name: 正則埋込み
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正則埋込み）"]
+    requires: [intersection-theory.regular-sequence, algebraic-geometry.quotient-spectrum-image]
+  - id: intersection-theory.associated-graded
+    name: イデアルの随伴次数環
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（イデアルの随伴次数環）"]
+    requires: [algebraic-geometry.conormal-and-normal-sheaf, category.graded-algebra]
+  - id: intersection-theory.symmetric-algebra
+    name: 加群の対称代数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（加群の対称代数）"]
+    requires: [algebraic-geometry.conormal-and-normal-sheaf, category.graded-algebra]
+  - id: intersection-theory.graded-surjection
+    name: 余法加群から随伴次数環への全射
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（余法加群から随伴次数環への全射）"]
+    requires: [intersection-theory.associated-graded, intersection-theory.symmetric-algebra]
+  - id: intersection-theory.regular-graded
+    name: 正則列の随伴次数環
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（正則列の随伴次数環）"]
+    requires: [intersection-theory.regular-sequence, intersection-theory.associated-graded]
+  - id: intersection-theory.normal-cone
+    name: 正規錐
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正規錐）"]
+    requires: [intersection-theory.associated-graded, algebraic-geometry.scheme-gluing]
+  - id: intersection-theory.normal-bundle-is-cone
+    name: 正則埋込みの正規錐と法束
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（正則埋込みの正規錐と法束）"]
+    requires: [intersection-theory.regular-immersion, intersection-theory.regular-graded, intersection-theory.normal-cone, intersection-theory.graded-surjection, algebraic-geometry.conormal-and-normal-sheaf, intersection-theory.algebraic-vector-bundle]
