@@ -4,6 +4,7 @@ volume: "foundations"
 status: supplementary
 prerequisites:
   - CYC8
+  - CAT2-02
 official_scope: []
 learning_objectives:
   - 基本サイクルと平坦pullbackを使い外積をChow群上に構成できる
@@ -13,7 +14,6 @@ learning_objectives:
   - 射影平面と射影直線の積のChow環を計算できる
 definitions:
   - { id: CYC9-DEF-01, name: Chow群の外積 }
-  - { id: CYC9-DEF-02, name: 対角射 }
   - { id: CYC9-DEF-03, name: 対角による交叉積 }
 theorems:
   - { id: CYC9-THM-01, name: 外積の有理同値との両立 }
