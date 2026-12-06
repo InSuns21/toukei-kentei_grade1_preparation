@@ -6,7 +6,7 @@ FFT1からFFT35までで、文字表、幾何的な下界、予測と厳密修�
 
 [有限Fourier変換の一括対数指数](../FFT34/index.md#thm-fft34-fourier-exponent) の対象は、位数 $N\ge2$ の有限可換群 $G_1,\ldots,G_J$（$J\ge1$）の順変換または正規化逆変換の直和 $T$ である。
 
-各群の位数 $N$ は元の個数であり、[有限可換群の指数](../FFT2/index.md#def-fft2-group-exponent) は全ての元を消す最小の正整数である。例えば巡回群 $C_m=\mathbb Z/m\mathbb Z$ の位数と指数はともに $m$ である。体 $K$ で $N1_K$ が可逆で、各群の指数 $e$ に対し、乗法位数がちょうど $e$ の原始 $e$ 乗根が $K$ に存在すると仮定する。以後、整数を体の元として使うときはその整数倍の $1_K$ を意味する。
+各群の位数 $N$ は元の個数であり、[有限可換群の指数](../FFT2/index.md#def-fft2-group-exponent) は全ての元を消す最小の正整数である。例えば巡回群 $C_m=\mathbb Z/m\mathbb Z$ の位数と指数はともに $m$ である。体 $K$ で $N1_K$ が可逆で、各群の指数 $e$ に対し、乗法位数がちょうど $e$ の原始 $e$ 乗根が $K$ に存在すると仮定する。以後、整数 $a$ を体の元として使うときは $a1_K$ を意味する。
 
 $C_K(T)$ は [二入力線形回路](../FFT5/index.md#def-fft5-binary-linear-circuit) の二入力線形ゲート $au+bv$ の最小個数であり、出力で一つの値を選んでスカラー倍することや零を指定することは無料である。係数は体から自由に選べる。対数は底2とする。
 
@@ -70,14 +70,14 @@ $i=k$ なら3、$i-k\equiv1$ なら $1+2+4=0$、$i-k\equiv2$ なら $1+4+2=0$（
 
 下界側で用いる [幾何論文](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/) は、有限次元平面での価格の存在・共有ラベル・距離に応じた価格・局所的な縮約等を供給する。単に行列の階数を使う下界ではない。価格を用いる各操作の仮定は FFT7–12 で確認する。上界側では予測の例外を許したまま出力するのではなく、修復で全入力の正確な出力を保証する。固定素数の構成の定数と任意群に対する一様定数の間を、同期、乗算、等比格子の構成でつなぐ。これらの依存を省略すると主定理の量化が変わってしまう。
 
-[有限Fourier変換の頑健下界](../FFT13/index.md#thm-fft13-robust) では $h=JN$ とし、[二入力フィードバック線形系](../FFT13/index.md#def-fft13-feedback) の伝達行列（入力から出力への線形写像の行列表現）に低階数補正 $B$ と疎な補正 $Z$ を加える。$B,Z$ はともに $h$ 次正方行列、$c,\beta,\eta$ は正の絶対定数である。代数閉包上で三者の和のZariski閉包（その集合上で消える全多項式が消える点の集合）をとり、
+[有限Fourier変換の頑健下界](../FFT13/index.md#thm-fft13-robust) では $h=JN$ とし、[二入力フィードバック線形系](../FFT13/index.md#def-fft13-feedback) の伝達行列（入力から出力への線形写像の行列表現）に低階数補正 $B$ と疎な補正 $Z$ を加える。$B,Z$ はともに $h$ 次正方行列、$c,\beta,\eta$ は正の絶対定数である。$k$ を $K$ の代数閉包とし、$s$ を状態数の上限とする。$\operatorname{rank}B$ は列空間の次元、support $\operatorname{supp}Z$ は非零成分の添字の集合であり、ブロック外も含む。$k$ 上で三者の和のZariski閉包（その集合上で消える全多項式が消える点の集合）をとり、
 
 $$
 \operatorname{rank}B\le\beta h,\qquad
 |\operatorname{supp}Z|\le\eta h2^{\sqrt{\log_2N}/8}
 $$
 
-を課す。support は行列全体の非零成分の個数であり、ブロック外も含む。この閉包に $T$ が属すれば状態数 $s$ は $c h\sqrt{\log_2N}$ 以上となる。
+を課す。$|\operatorname{supp}Z|$ は行列全体の非零成分の個数である。この閉包に $T$ が属すれば状態数 $s$ は $c h\sqrt{\log_2N}$ 以上となる。
 
 通常の回路のゲートを、参照されるゲートが必ず参照するゲートより先に来る順（トポロジカル順）に並べる。FFT13 の記号に合わせ、状態 $v\in k^s$ と入力 $x\in k^h$ の関係を $v=Cv+Ax$ と書く。$C$ は $s\times s$ の状態間係数行列、$A$ は $s\times h$ の入力係数行列である。$k$ は $K$ の代数閉包で、元の係数をそのまま使える。$C_{ij}=0$（$j\ge i$）なので、$C^s$ の各項が非零になるには $s+1$ 個の狭義減少する添字が必要だが、添字は $1,\ldots,s$ に限られる。従って $C^s=0$（$s\ge1$）。
 
@@ -105,7 +105,7 @@ $$
 
 単独の定義では $c$ の存在が $\epsilon$、$C$、体・群の選択より前にある。
 
-一括の定義では $c,\beta,\eta$ がそれらより前に置かれ、$h=Jn$、$l=\sqrt{\log_2n}$、疎補正の予算 $\eta h2^{l/8}$ が明示される。
+一括の定義では $c,\beta,\eta$ がそれらより前に置かれ、$h=Jn$（Lean の $n$ は第1節の $N$）、$l=\sqrt{\log_2n}$、疎補正の予算 $\eta h2^{l/8}$ が明示される。
 
 ここで Lean の $B$ は長さ $J$ の群ブロックの族を表す（第2節の補正行列 $B$ とは別の記号）。各ブロックの点・周波数の両方に長さ $n$ の座標の全単射を要求する。この座標化は適格体での文字の列挙を使う。
 
@@ -134,11 +134,15 @@ $$
 
 ~~~lean
 import OAI.LinearAlgebra.FiniteFourier.Main
+import OAI.LinearAlgebra.FiniteFourier.IntegralConvolutionTheorem
 
+#print axioms OAI.ExactFourier.main_theorem
 #print axioms OAI.LinearAlgebra.FiniteFourier.fourierComplexity
 #print axioms OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity
 #print axioms OAI.LinearAlgebra.FiniteFourier.integralConvolutionBound
 ~~~
+
+ExactFourier.json の theorem_names は単独・一括の定理および OAI.ExactFourier.main_theorem の3件であり、integralConvolutionBound はこの比較設定の対象外である。上の公理検査を追加で行うことと、その乗算定理について比較用の型・参照定義を照合することは別である。
 
 比較用READMEに従い comparator、landrun、lean4export を準備し、lean ディレクトリで固定依存の解決・取得後に lake env comparator ComparatorChallenges/ExactFourier.json を実行する。依存の更新が固定版を変えないかも確認する。さらに [複数カーネルによる受入条件](../../FML/FML6/index.md#def-fml6-multikernel) に従って同じ命題と証明を独立の検査器で検証し、その版、実行出力、実際の公理を保存する。ここでは再ビルド、推移的な全 sorry の検査、公理出力の取得、独立カーネルの実行を行っていない。上表のいずれについても独立受入済みとはしない。原稿の全証明の独立査読や外部の査読完了もこの記録からは確認できない。
 
@@ -150,11 +154,11 @@ import OAI.LinearAlgebra.FiniteFourier.Main
 
 長さ $m$ を $\lfloor n/2\rfloor$ と $\lfloor n/2\rfloor-1$ のうち体で非零な方とする。
 
-連続整数なので両方が標数で割り切れることはない。$m\ge n/2-3/2\ge n/4$、$2m-1\le n$。
+標数0ではどちらも非零であり、正標数では連続整数を同じ素数が両方割ることはない。$m\ge n/2-3/2\ge n/4$、$2m-1\le n$。
 
 したがって $m\ge2$ で $m1_K\ne0$ であり、[有限Fourier変換の根の存在条件](../FFT2/index.md#thm-fft2-splitting-condition) を $C_m$ に適用すると、有限拡大体 $E/K$ に原始 $m$ 乗根 $q$ を選べる。
 
-次に [固定多項式積からの巡回Fourier変換の抽出](../FFT34/index.md#lem-fft34-chirp-product) を再計算する。整数 $b(t)=t(t-1)/2$ を使い、
+次に [固定多項式積からの巡回Fourier変換の抽出](../FFT34/index.md#lem-fft34-chirp-product) を再計算する。任意の整数 $t$ に対して整数 $b(t)=t(t-1)/2$ を定める。連続する二整数の積は偶数なので、この割り算は体の中の除算ではない。
 
 $$
 b(i)+b(-j)-b(i-j)=ij
@@ -248,14 +252,14 @@ $$
 
 $t\to\infty$ で定数項は零へ、最後の対数の比は1へ収束する。下極限は $1/2$ 以上、上極限は任意の $\epsilon>0$ に対し $1/2+\epsilon$ 以下である。よって正規化した対数の極限は $1/2$ である。これは端点 $\epsilon=0$ の上界とは別である。
 
-例えば $t=\log_2N$ と置き、候補費用を $F(N)=N\sqrt t\log_2(1+t)$ とする。任意の $\epsilon>0$ に対し、$u=\ln(1+t)$ と置くと
+例えば $t=\log_2N$ と置き、候補費用を $F(N)=N\sqrt t\log_2(1+t)$ とする。任意の $\epsilon>0$ に対し、自然対数 $\ln$ を使って $u=\ln(1+t)$ と置くと
 
 $$
 \frac{\log_2(1+t)}{(1+t)^\epsilon}
 =\frac{u e^{-\epsilon u}}{\ln2}.
 $$
 
-$\ln$ は自然対数である。$\epsilon>0$ を固定し、関数 $g(u)=ue^{-\epsilon u}$ を $u\ge0$ 上で考える。積の微分と連鎖律により
+$\epsilon>0$ を固定し、関数 $g(u)=ue^{-\epsilon u}$ を $u\ge0$ 上で考える。積の微分と連鎖律により
 
 $$
 \frac{dg}{du}
