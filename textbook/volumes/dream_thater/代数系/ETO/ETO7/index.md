@@ -126,7 +126,9 @@ $F$ はその基底変換であって、$X_K$ の構造層の全元を $q$ 乗�
 
 [Stacks Project §33.36](https://stacks.math.columbia.edu/tag/0CC6)、[§64.3](https://stacks.math.columbia.edu/tag/03SL) では後者と区別して $F$ に対応する射を幾何 Frobenius の射と呼んでいます。
 
-ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。$X(K)$ は $X_K$ の $K$-値点と同一視し、$F^m(x)$ は $F^m\circ x$ を表します。
+ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。特に $X(K)$ は基底変換後のスキームの $K$-値点と同一視します。
+
+$F^m(x)$ は $F^m\circ x$ を表します。
 
 <a id="thm-eto7-rational-fixed"></a>
 
@@ -142,9 +144,7 @@ $$
 > を与える。
 <!-- formal-statement-end -->
 
-ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。特に $X(K)$ は基底変換後のスキームの $K$-値点と同一視します。
-
-$F^m(x)$ は $F^m\circ x$ を表します。有限型ならアフィン開集合で有限個の座標を使えます。固定されるとは、それぞれの座標が $q^m$ 乗で固定されることです。
+有限型ならアフィン開集合で有限個の座標を使えます。固定されるとは、それぞれの座標が $q^m$ 乗で固定されることです。
 
 <!-- proof-start -->
 ### 証明
@@ -260,7 +260,9 @@ $$
 > と定める。係数の同一視は $s_\sigma$ と $X_K\to X$ の合成が $X_K\to X$ に等しいことから得る。
 <!-- formal-statement-end -->
 
-左作用であることを確かめます。$\pi\circ s_\sigma=\pi$ なので $s_\sigma^{-1}\mathcal F_K\simeq\mathcal F_K$ です。この同一視は逆像の合成則から得るため、$\sigma,\tau$ の合成とも両立します。環の合成順序から $s_{\sigma\tau}=s_\tau\circ s_\sigma$ であり、引き戻しの反変性から
+左作用であることを確かめます。$\pi\circ s_\sigma=\pi$ なので $s_\sigma^{-1}\mathcal F_K\simeq\mathcal F_K$ です。この同一視は逆像の合成則から得るため、$\sigma,\tau$ の合成とも両立します。
+
+環の合成順序から $s_{\sigma\tau}=s_\tau\circ s_\sigma$ であり、引き戻しの反変性から
 
 $$
 \rho_i(\sigma\tau)
@@ -278,7 +280,9 @@ $$
 
 $s_{\phi_q}$ は $K$ 上の射ではないので、ここでは三つの連結成分の置換を考えます。
 
-成分 $h_j$ の評価準同型は $a\otimes c\mapsto h_j(a)c$ です。これに環写像 $s_{\phi_q}^\sharp$ を前合成すると $h_j(a)\phi_q(c)$ となります。一般の環の元は有限和 $\sum_r a_r\otimes c_r$ です。評価の結果に体自己同型 $\phi_q^{-1}$ を施しても零かどうかは変わらず、
+成分 $h_j$ の評価準同型は $a\otimes c\mapsto h_j(a)c$ です。これに環写像 $s_{\phi_q}^\sharp$ を前合成すると $h_j(a)\phi_q(c)$ となります。
+
+一般の環の元は有限和 $\sum_r a_r\otimes c_r$ です。評価の結果に体自己同型 $\phi_q^{-1}$ を施しても零かどうかは変わらず、
 
 $$
 \phi_q^{-1}\left(\sum_r h_j(a_r)\phi_q(c_r)\right)
@@ -551,7 +555,13 @@ $P_d^m$ は各基底を $m$ 個分後ろに送る。$d\mid m$ なら恒等行列
 
 各成分での切断を原始7乗根の指数 $v_j\in R$ で記す。[幾何ファイバーのGalois作用](#def-eto7-galois-action) の定義例で見たように、$s_{\phi_2}$ は成分 $j$ を $j-1$ に送る。
 
-従って成分 $j$ に引き戻される値は $v_{j-1}$ であり、その茎の元 $\zeta^{v_{j-1}}$ に体自己同型 $\phi_2$ を作用させると $\zeta^{2v_{j-1}}$ になる。
+従って成分 $j$ に引き戻される値は $v_{j-1}$ である。その茎の元に体自己同型を作用させると
+
+$$
+\phi_2(\zeta^{v_{j-1}})=\zeta^{2v_{j-1}}
+$$
+
+となる。
 
 算術の作用はこの二つを合成したものである。逆作用では成分の向きと係数の倍率をともに逆にする。
 
