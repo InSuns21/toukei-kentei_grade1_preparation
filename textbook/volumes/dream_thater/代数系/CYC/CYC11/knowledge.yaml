@@ -1,0 +1,60 @@
+chapter: CYC11
+scope: dream-theater
+coverage: complete
+prerequisites: [CYC9, CYC10]
+forward_references: []
+concepts:
+  - id: intersection-theory.cyc-algebraic-equivalence
+    name: "代数的同値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（代数的同値）"]
+    requires: [intersection-theory.refined-gysin, intersection-theory.rational-equivalence]
+  - id: intersection-theory.cyc-homological-equivalence
+    name: "ホモロジー的同値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ホモロジー的同値）"]
+    requires: [intersection-theory.cyc-cycle-class-map]
+  - id: intersection-theory.cyc-numerical-equivalence
+    name: "数値的同値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（数値的同値）"]
+    requires: [intersection-theory.cyc-intersection-product, intersection-theory.zero-cycle-degree]
+  - id: intersection-theory.cyc-equivalence-chain
+    name: "サイクルの同値関係の含意"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（サイクルの同値関係の含意）"]
+    requires: [intersection-theory.cyc-algebraic-equivalence, intersection-theory.cyc-homological-equivalence, intersection-theory.cyc-numerical-equivalence, intersection-theory.cyc-gysin-comparison, intersection-theory.cyc-class-ring-map]
+  - id: intersection-theory.cyc-correspondence
+    name: "次数零の代数的対応"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（次数零の代数的対応）"]
+    requires: [intersection-theory.rational-equivalence]
+  - id: intersection-theory.cyc-composition
+    name: "対応の合成"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（対応の合成）"]
+    requires: [intersection-theory.cyc-correspondence, intersection-theory.flat-pullback, intersection-theory.proper-pushforward, intersection-theory.cyc-intersection-product]
+  - id: intersection-theory.cyc-associativity
+    name: "対応の合成の結合律"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（対応の合成の結合律）"]
+    requires: [intersection-theory.cyc-composition, intersection-theory.cyc-chow-ring, intersection-theory.push-composition]
+  - id: intersection-theory.cyc-diagonal-identity
+    name: "対角対応の恒等性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（対角対応の恒等性）"]
+    requires: [intersection-theory.cyc-composition, intersection-theory.cyc-regular-diagonal, intersection-theory.cyc-regular-restriction]
+  - id: intersection-theory.cyc-line-composition
+    name: "射影直線の対応の合成計算"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（射影直線の対応の合成計算）"]
+    requires: [intersection-theory.cyc-composition, intersection-theory.line-chow]

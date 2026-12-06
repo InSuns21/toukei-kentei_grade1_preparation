@@ -47,7 +47,7 @@ chapters:
     title: "複素サイクルの基本類・Gysin・cycle class写像と積の整合性"
   - id: CYC11
     path: textbook/volumes/dream_thater/代数系/CYC/CYC11
-    status: planned
+    status: completed
     title: "代数的／ホモロジー的／数値的同値と対応の合成"
   - id: CYC12
     path: textbook/volumes/dream_thater/代数系/CYC/CYC12
