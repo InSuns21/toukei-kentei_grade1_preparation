@@ -250,7 +250,7 @@ $$
 <!-- proof-end -->
 
 <!-- definition-example-start: def-cyc8-specialization -->
-**定義の確認**。平面の原点の変形 $x=tu,\ y=tv$ で、曲線 $V(y-x^2)$ を取ります。$t\ne0$ では
+**定義の確認**。平面の原点の変形 $x=tu,\ y=tv$ で、曲線 $V=V(y-x^2)$ を取ります。$t\ne0$ では
 
 $$
 tv-t^2u^2=0
