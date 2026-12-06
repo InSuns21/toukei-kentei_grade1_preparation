@@ -21,7 +21,7 @@ k[t,x]/(x^2-t)\otimes_{k[t]}k
 \simeq k[x]/(x^2-a).
 $$
 
-$a=0$ なら二重の原点、$a=1$ かつ標数が2でなければ相異なる二点です。基底を変えることは、方程式の係数を変えることに対応します。
+$a=0$ なら非被約な一点、$a=1$ かつ標数が2でなければ相異なる二点です。基底を変えることは、方程式の係数を変えることに対応します。
 
 アーベル群のエタール層 $\mathcal F$ も移す必要があります。逆像層 $g'^{-1}\mathcal F$ は、元の層の局所切断を新しいスキームに制限して層化したものです。構造層加群のテンソル積を伴う引き戻しとは区別します。幾何点 $\bar x'$ の茎は $\mathcal F_{g'(\bar x')}$ と同型で、逆像は完全です（Stacks Project, [§59.29](https://stacks.math.columbia.edu/tag/03PN), [§59.36](https://stacks.math.columbia.edu/tag/03PZ)）。例えば定数層の逆像は同じ群の定数層です。茎での完全性を使うのは [幾何点の茎による層の同型判定](../ETO3/index.md#thm-eto3-geometric-stalk-detection) と整合します。
 
@@ -77,7 +77,7 @@ $$
 **定義の確認**。$f=\operatorname{id}_S$ の場合は各次数で $f_*I^j=I^j$ です。入射分解の完全性から $q>0$ では $\ker d^q=\operatorname{im}d^{q-1}$。従って $R^qf_*\mathcal F=0$ となり、$q=0$ では $\ker d^0$ が $\mathcal F$ です。
 <!-- definition-example-end -->
 
-一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [§59.45](https://stacks.math.columbia.edu/tag/04DY) および [§59.53](https://stacks.math.columbia.edu/tag/03Q7)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
+一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [§59.45](https://stacks.math.columbia.edu/tag/03Q7) および [§59.53](https://stacks.math.columbia.edu/tag/03Q7)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
 
 幾何点での茎は層化によって変わらないため、[エタール層の幾何点での茎](../ETO3/index.md#def-eto3-geometric-stalk) の定義から
 
@@ -225,7 +225,7 @@ $$
 > は同型である。
 <!-- formal-statement-end -->
 
-引用：Stacks Project, [Theorem 59.89.2 (0EYU)](https://stacks.math.columbia.edu/tag/0EYU) の固定 $n$ 版。一般証明では滑らかな射をエタール局所でアフィン空間への射に還元し、曲線方向のコホモロジーと入射層の非輪状性を調べます。この理論の証明は原典に委ね、ここでは適用を学びます。
+引用：Stacks Project, [Theorem 59.89.2 (0EYU)](https://stacks.math.columbia.edu/tag/0EYU) の固定 $n$ 版。一般証明では滑らかな射をエタール局所でアフィン空間への射に還元し、曲線方向のコホモロジーと逆像を取った入射層の高次直像の消滅を調べます。この理論の証明は原典に委ね、ここでは適用を学びます。
 
 | 条件 | 固有基底変換 | 滑らかな基底変換 |
 |---|---|---|
@@ -315,7 +315,7 @@ $$
 
 - Level: A
 
-標数3の代数閉体 $k$ 上で係数を $\underline{\mathbb Z/3\mathbb Z}$ とする。族 $\mathbb P^1_S\to S$ の任意の基底への移し替えに固有基底変換を適用できるか。滑らかな基底変換の本講の条件は満たすか。
+標数3の代数閉体 $k$ と空でない $k$-スキーム $S$ を取り、係数を $\underline{\mathbb Z/3\mathbb Z}$ とする。族 $\mathbb P^1_S\to S$ の任意の基底への移し替えに固有基底変換を適用できるか。滑らかな基底変換の本講の条件は満たすか。
 
 <!-- solution-start -->
 **詳細解答**。射影直線の射は固有、係数は3倍で零となる捩れ層である。[固有基底変換定理](#thm-eto6-proper-base-change) は可逆性を要求しないため、任意の基底への移し替えに適用できる。一方 $3=0$ が $k$ で成立するので、3は非零の局所環で単元ではない。[滑らかな基底変換定理](#thm-eto6-smooth-base-change) の係数条件は満たさない。固有性による同型が失われるわけではない。
