@@ -163,7 +163,15 @@ $$
 
 ## 3. 有限係数のコホモロジーから l進係数へ
 
-$X$ を $K$ 上のスキームとします。[エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を $R_n$ の定数層について計算できます。係数の還元 $R_{n+1}\to R_n$ はコホモロジーにも準同型を与えます。$R_n$ の代わりに [有限係数のTate twist](../ETO5/index.md#def-eto5-tate-twist) $R_n(1)=\mu_{\ell^n}$ を使う場合、遷移写像は根を $\ell$ 乗する写像です。$R_n(-1)$ は $R_n(1)$ の $R_n$ 線形双対であり、遷移写像は双対加群を法 $\ell^n$ に還元することで定めます。
+$X$ を $K$ 上のスキームとします。
+
+[エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を $R_n$ の定数層について計算できます。
+
+係数の還元 $R_{n+1}\to R_n$ はコホモロジーにも準同型を与えます。
+
+$R_n$ の代わりに [有限係数のTate twist](../ETO5/index.md#def-eto5-tate-twist) $R_n(1)=\mu_{\ell^n}$ を使う場合、遷移写像は根を $\ell$ 乗する写像です。
+
+$R_n(-1)$ は $R_n(1)$ の $R_n$ 線形双対であり、遷移写像は双対加群を法 $\ell^n$ に還元することで定めます。
 
 <a id="def-eto8-adic-cohomology"></a>
 
@@ -240,7 +248,15 @@ $$
 
 $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pic}^0(\bar C)$ は [Picard群](../ETO5/index.md#thm-eto5-picard-comparison) のうち次数0の直線束の同型類からなる部分群です。加法表記では $[m]$ は $m$ 倍写像、$G[m]$ は群 $G$ の $m$ 倍で零になる元の部分群です。
 
-次数0の直線束を点として扱う代数多様体が Jacobian $J$ です。ここでは $\bar C$ の Jacobian $J=\operatorname{Pic}^0_{\bar C/K}$ が次元 $g$ のアーベル多様体（滑らかで固有かつ連結な代数群）となり、$J(K)=\operatorname{Pic}^0(\bar C)$ であるという存在・比較定理を引用します。$C$ が $k$ 上で定義されているため、右辺には Galois 作用があり、これを左辺にも移します。[Stacks Project §44.6, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0B9R) および [§59.69](https://stacks.math.columbia.edu/tag/03RN) が出典です。$\bar C$ は滑らかで連結なので既約であり、代数閉体上では閉点が $K$ 有理点なので、引用した Picard スキームの定理の有理点の仮定も満たします。
+次数0の直線束を点として扱う代数多様体が Jacobian $J$ です。
+
+ここでは $\bar C$ の Jacobian $J=\operatorname{Pic}^0_{\bar C/K}$ が次元 $g$ のアーベル多様体（滑らかで固有かつ連結な代数群）となり、$J(K)=\operatorname{Pic}^0(\bar C)$ であるという存在・比較定理を引用します。
+
+$C$ が $k$ 上で定義されているため、右辺には Galois 作用があり、これを左辺にも移します。
+
+[Stacks Project §44.6, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0B9R) および [§59.69](https://stacks.math.columbia.edu/tag/03RN) が出典です。
+
+$\bar C$ は滑らかで連結なので既約であり、代数閉体上では閉点が $K$ 有理点なので、引用した Picard スキームの定理の有理点の仮定も満たします。
 
 <a id="thm-eto8-finite-curve"></a>
 
@@ -278,7 +294,13 @@ $$
 
 左項は零です。また $m[L]=0$ なら $m\deg L=0$ であり $\deg L\in\mathbb Z$ なので $\deg L=0$ です。従って右項は $J(K)[m]$ と一致します。
 
-$m=\ell^{n+1}$ から $\ell^n$ への Kummer列の写像では、左の根の群に $\ell$ 乗、中央の $\mathbb G_m$ に $\ell$ 乗、右の $\mathbb G_m$ に恒等写像を置きます。中央の元 $z$ を二つの経路で写すと、いずれも $z^{\ell^{n+1}}$ になります。よって図式が可換です。[Picard群とエタール1次コホモロジー](../ETO5/index.md#thm-eto5-picard-comparison) の同一視では中央の $\ell$ 乗が直線束の $\ell$ 倍に対応するため、上の同型の遷移写像は $[\ell]:J(K)[\ell^{n+1}]\to J(K)[\ell^n]$ です。
+$m=\ell^{n+1}$ から $\ell^n$ への Kummer列の写像では、左の根の群に $\ell$ 乗、中央の $\mathbb G_m$ に $\ell$ 乗、右の $\mathbb G_m$ に恒等写像を置きます。
+
+中央の元 $z$ を二つの経路で写すと、いずれも $z^{\ell^{n+1}}$ になります。
+
+よって図式が可換です。
+
+[Picard群とエタール1次コホモロジー](../ETO5/index.md#thm-eto5-picard-comparison) の同一視では中央の $\ell$ 乗が直線束の $\ell$ 倍に対応するため、上の同型の遷移写像は $[\ell]:J(K)[\ell^{n+1}]\to J(K)[\ell^n]$ です。
 
 次数2では右側の $\mathbb G_m$ の恒等写像により、[有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) を作る $\operatorname{Pic}(\bar C)/\ell^{n+1}\operatorname{Pic}(\bar C)$ から下の段への写像は自然な商写像です。引用定理で次数2は次数の剰余と一致するので遷移写像は $R_{n+1}\to R_n$ です。いずれも体の自己同型による作用と可換です。
 <!-- proof-end -->
@@ -307,7 +329,19 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto8-jacobian-tate -->
-**定義の確認**。種数1の曲線の Jacobian では [有限係数の曲線計算](#thm-eto8-finite-curve) により $J(K)[\ell^n]\simeq R_n^2$ です。$[\ell]$ の核は $\ell^n R_{n+1}^2$ と同型で $\ell^2$ 元なので、像は $\ell^{2(n+1)}/\ell^2=\ell^{2n}$ 元。下の群の全元が像に入ります。第1段で基底 $P_1,Q_1$ を選び、全射性により $[\ell]P_{n+1}=P_n$、$[\ell]Q_{n+1}=Q_n$ となるように順次持ち上げます。このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。種数0では各段が零群なので極限も零群です。
+**定義の確認**。
+
+種数1の曲線の Jacobian では [有限係数の曲線計算](#thm-eto8-finite-curve) により $J(K)[\ell^n]\simeq R_n^2$ です。
+
+$[\ell]$ の核は $\ell^n R_{n+1}^2$ と同型で $\ell^2$ 元なので、像は $\ell^{2(n+1)}/\ell^2=\ell^{2n}$ 元。
+
+下の群の全元が像に入ります。
+
+第1段で基底 $P_1,Q_1$ を選び、全射性により $[\ell]P_{n+1}=P_n$、$[\ell]Q_{n+1}=Q_n$ となるように順次持ち上げます。
+
+このとき例えば $a=(P_n+2Q_n)_n$ は各段で $\ell^n(P_n+2Q_n)=0$、かつ $[\ell](P_{n+1}+2Q_{n+1})=P_n+2Q_n$ を満たすので Tate 加群の元です。
+
+種数0では各段が零群なので極限も零群です。
 <!-- definition-example-end -->
 
 <a id="thm-eto8-curve-ranks"></a>
@@ -393,7 +427,13 @@ $$
 
 [有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) により算術 Frobenius の倍率は $q^r$ です。幾何 Frobenius $\gamma_q$ はその逆元なので $R_n(1)$ に $q^{-1}$ 倍、$R_n(-1)$ に $q$ 倍として作用します。$q$ は $\ell$ と互いに素なので各段で逆元が存在し、還元も可換です。極限および $\mathbb Q_\ell$ への拡大で同じ倍率を得ます。
 
-[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) は定数係数で両者が一致することを保証します。$H^0$ の定数係数では作用は恒等、$H^2$ の定数係数では $q$ 倍です。$H^1$ では Jacobian の Tate 加群から得た $V_\ell J$ 上の算術 Frobenius の行列を $M$ とすれば、twist 付き群の幾何作用は $M^{-1}$、定数係数の幾何作用は twist を外して $qM^{-1}$ になります。後者は $q$ 倍を掛ける理由が負の twist にあることを明示しています。
+[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) は定数係数で両者が一致することを保証します。
+
+$H^0$ の定数係数では作用は恒等、$H^2$ の定数係数では $q$ 倍です。
+
+$H^1$ では Jacobian の Tate 加群から得た $V_\ell J$ 上の算術 Frobenius の行列を $M$ とすれば、twist 付き群の幾何作用は $M^{-1}$、定数係数の幾何作用は twist を外して $qM^{-1}$ になります。
+
+後者は $q$ 倍を掛ける理由が負の twist にあることを明示しています。
 
 [曲線のl進コホモロジーとTate加群の比較](#thm-eto8-curve-ranks) から、各次数のベクトル空間の次元（Betti 数）は次のとおりです。
 
@@ -490,7 +530,21 @@ $0\to3^n\mathbb Z\to\mathbb Z\to\mathbb Z/3^n\mathbb Z\to0$ の逆系を本文�
 滑らかな幾何的連結射影曲線を代数閉体 $K$ 上で考え、$\ell$ を標数と異なる素数とする。二段の Kummer列の写像を使い、$H^1(\mu_{\ell^{n+1}})\to H^1(\mu_{\ell^n})$ が Picard 群の等分点では $\ell$ 倍となり、$H^2$ の次数表示では剰余写像となることを説明せよ。
 
 <!-- solution-start -->
-**詳細解答**。[エタールKummer完全列](../ETO5/index.md#thm-eto5-kummer-sequence) の上段の $\ell^{n+1}$ 乗、下段の $\ell^n$ 乗に対し、左と中央を $\ell$ 乗、右を恒等とします。中央から右へは $(z^\ell)^{\ell^n}=z^{\ell^{n+1}}$ なので可換です。$K^\times$ の全元が任意の $\ell^n$ 乗根を持つので、[曲線の有限係数計算](#thm-eto8-finite-curve) の次数1の同型は中央の $H^1(\mathbb G_m)$ への写像から得られます。この中央での $\ell$ 乗は直線束のテンソル $\ell$ 乗、すなわち Picard 群の $\ell$ 倍です。次数2の群を作る接続写像の出発点は右の $H^1(\mathbb G_m)$ です。右では恒等なので直線束の次数 $d$ は $d\bmod\ell^{n+1}$ から $d\bmod\ell^n$ へ移ります。引用定理によってこれが次数2の遷移写像です。
+**詳細解答**。
+
+[エタールKummer完全列](../ETO5/index.md#thm-eto5-kummer-sequence) の上段の $\ell^{n+1}$ 乗、下段の $\ell^n$ 乗に対し、左と中央を $\ell$ 乗、右を恒等とします。
+
+中央から右へは $(z^\ell)^{\ell^n}=z^{\ell^{n+1}}$ なので可換です。
+
+$K^\times$ の全元が任意の $\ell^n$ 乗根を持つので、[曲線の有限係数計算](#thm-eto8-finite-curve) の次数1の同型は中央の $H^1(\mathbb G_m)$ への写像から得られます。
+
+この中央での $\ell$ 乗は直線束のテンソル $\ell$ 乗、すなわち Picard 群の $\ell$ 倍です。
+
+次数2の群を作る接続写像の出発点は右の $H^1(\mathbb G_m)$ です。
+
+右では恒等なので直線束の次数 $d$ は $d\bmod\ell^{n+1}$ から $d\bmod\ell^n$ へ移ります。
+
+引用定理によってこれが次数2の遷移写像です。
 <!-- solution-end -->
 
 <a id="eto8-b4"></a>
