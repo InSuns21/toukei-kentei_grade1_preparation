@@ -1,0 +1,39 @@
+id: "CYC10"
+title: "複素サイクルの基本類・Gysin・cycle class写像と積の整合性"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC9
+  - ATOP42
+  - CAG1-02
+official_scope: []
+learning_objectives:
+  - 複素向きが座標変換で保存される理由を実行列式から証明できる
+  - 特異部分の次元評価と局所有限ホモロジーの完全列から基本類の延長を説明できる
+  - グラフの閉包とファイバー比較から有理同値が基本類で消える理由を説明できる
+  - Gysin比較とPoincaré双対性からサイクル類写像の型と積の整合性を導出できる
+  - 射影平面の曲線の次数と射影直線の積の交叉を計算できる
+definitions:
+  - { id: CYC10-DEF-01, name: 複素向き }
+  - { id: CYC10-DEF-05, name: 局所有限ホモロジー }
+  - { id: CYC10-DEF-02, name: 複素サイクルの基本類 }
+  - { id: CYC10-DEF-03, name: サイクル類写像 }
+  - { id: CYC10-DEF-04, name: 位相的refined Gysin写像 }
+theorems:
+  - { id: CYC10-PROP-01, name: 複素向きの整合性 }
+  - { id: CYC10-THM-01, name: 特異部分を越える基本類の延長 }
+  - { id: CYC10-THM-02, name: 基本類の有理同値への降下 }
+  - { id: CYC10-THM-03, name: 代数的Gysin写像と位相的Gysin写像の比較 }
+  - { id: CYC10-THM-04, name: サイクル類写像の積との両立 }
+  - { id: CYC10-PROP-02, name: 射影平面の曲線のサイクル類 }
+canonical_examples:
+  - 複素基底変換の実行列式
+  - 節点を持つ整射影曲線の基本類
+  - 二重直線の重複度
+  - 射影平面の曲線の次数
+  - 射影直線の積の対角
+problem_patterns: [CYC10-A1, CYC10-A2, CYC10-A3, CYC10-A4, CYC10-B1, CYC10-B2, CYC10-B3, CYC10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 3 }
