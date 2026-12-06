@@ -35,7 +35,7 @@ chapters:
     title: "正則埋込み・法束・正規錐"
   - id: CYC8
     path: textbook/volumes/dream_thater/代数系/CYC/CYC8
-    status: planned
+    status: completed
     title: "変形による法錐とGysin写像の構成"
   - id: CYC9
     path: textbook/volumes/dream_thater/代数系/CYC/CYC9
