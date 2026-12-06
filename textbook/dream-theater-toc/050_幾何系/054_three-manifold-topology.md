@@ -8,3 +8,4 @@
 5. [M3T5 prime分解・有限性・一意性の証明の骨格](textbook/volumes/dream_thater/幾何系/M3T/M3T5/index.md)
 6. [M3T6 Dehn surgery・solid torus・lens spaceの計算](textbook/volumes/dream_thater/幾何系/M3T/M3T6/index.md)
 7. [M3T7 被覆・球面空間形・有限群作用](textbook/volumes/dream_thater/幾何系/M3T/M3T7/index.md)
+8. [M3T8 3次元の八幾何と幾何構造の例](textbook/volumes/dream_thater/幾何系/M3T/M3T8/index.md)
