@@ -3,6 +3,7 @@ scope: dream-theater
 coverage: complete
 prerequisites:
   - CYC8
+  - CAT2-02
 forward_references: []
 concepts:
   - id: intersection-theory.cyc-exterior-product
@@ -17,18 +18,12 @@ concepts:
     introduction: formal
     introduction_aliases: ["定理（外積の有理同値との両立）"]
     requires: [intersection-theory.cyc-exterior-product, intersection-theory.push-rational, intersection-theory.pull-rational]
-  - id: intersection-theory.cyc-diagonal
-    name: 対角射
-    kind: definition
-    introduction: formal
-    introduction_aliases: ["定義（対角射）"]
-    requires: [algebraic-geometry.fiber-product]
   - id: intersection-theory.cyc-regular-diagonal
     name: 滑らかなスキームの対角の正則性
     kind: proposition
     introduction: formal
     introduction_aliases: ["命題（滑らかなスキームの対角の正則性）"]
-    requires: [intersection-theory.cyc-diagonal, intersection-theory.regular-immersion, algebraic-geometry.smooth-base-change]
+    requires: [category.diagonal-morphism, intersection-theory.regular-immersion, algebraic-geometry.smooth-base-change]
   - id: intersection-theory.cyc-gysin-compatibility
     name: refined Gysin写像の整合性
     kind: theorem
