@@ -4,7 +4,9 @@
 
 ## 1. 体の上の二つの向き
 
-以下、$q=p^f$（$p$ は素数、$f\ge1$）、$k=\mathbb F_q$、$K=\overline{k}$ とします。[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により有限拡大 $\mathbb F_{q^d}$ 上で $q$ 乗写像は位数 $d$ の自己同型です。任意の $a\in K$ は有限拡大に属し、それらの上の写像は制限と両立するので、合併 $K$ 上でも自己同型になります。
+以下、$q=p^f$（$p$ は素数、$f\ge1$）、$k=\mathbb F_q$、$K=\overline{k}$ とします。
+
+[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により有限拡大 $\mathbb F_{q^d}$ 上で $q$ 乗写像は位数 $d$ の自己同型です。任意の $a\in K$ は有限拡大に属し、それらの上の写像は制限と両立するので、合併 $K$ 上でも自己同型になります。
 
 [絶対 Galois 群](../ETO2/index.md#def-eto2-absolute-galois) の元として、その写像と逆写像を区別します。
 
@@ -54,12 +56,16 @@ $$
 
 $a$ に $q$ 乗写像を $m$ 回作用させると、帰納的に $(a^{q^{m-1}})^q=a^{q^m}$ となります。逆写像を取ると二番目の等式を得ます。
 
-固定元は多項式 $T^{q^m}-T$ の根です。$k_m$ の全元が根であり、この多項式は次数 $q^m$ なのでそれ以外の根を持ちません。一般に全単射 $g$ について $g(a)=a$ と $g^{-1}(a)=a$ は、両辺へ $g$ または $g^{-1}$ を施せば同値です。従って逆元の固定体も $k_m$ です。
+固定元は多項式 $T^{q^m}-T$ の根です。$k_m$ の全元が根であり、この多項式は次数 $q^m$ なのでそれ以外の根を持ちません。
+
+一般に全単射 $g$ について $g(a)=a$ と $g^{-1}(a)=a$ は、両辺へ $g$ または $g^{-1}$ を施せば同値です。従って逆元の固定体も $k_m$ です。
 <!-- proof-end -->
 
 ## 2. 点を動かすスキームの射
 
-体自己同型とは別に、$k$ 上のスキーム $X$ 自身にも $q$ 乗から生じる射があります。アフィン開集合 $\operatorname{Spec} A$ では $a\mapsto a^q$ が環準同型です。標数 $p$ で二項係数が消えることを $f$ 回使うと $(a+b)^q=a^q+b^q$、また $(ab)^q=a^qb^q$ です。$k$ の元は固定されるため $k$-代数準同型になります。
+体自己同型とは別に、$k$ 上のスキーム $X$ 自身にも $q$ 乗から生じる射があります。アフィン開集合 $\operatorname{Spec} A$ では $a\mapsto a^q$ が環準同型です。
+
+標数 $p$ で二項係数が消えることを $f$ 回使うと $(a+b)^q=a^q+b^q$、また $(ab)^q=a^qb^q$ です。$k$ の元は固定されるため $k$-代数準同型になります。
 
 <a id="def-eto7-scheme-frobenius"></a>
 
@@ -85,10 +91,18 @@ $$
 F^\sharp\left(\sum_j c_j t^j\right)=\sum_j c_j t^{qj}.
 $$
 
-これは係数を固定し、変数を $t^q$ に送る $K$-代数準同型です。$c_j$ を $q$ 乗しないことに注意します。点 $\alpha\in K$ は評価準同型 $t\mapsto\alpha$ で表され、その準同型と $F^\sharp$ の合成では $t\mapsto\alpha^q$ です。従って $F$ は点を $\alpha^q$ に送ります。一方、$t$ は $F^\sharp$ の像にないため $F$ はスキームの同型ではありません。幾何点の集合上で全単射であることとは別の性質です。
+これは係数を固定し、変数を $t^q$ に送る $K$-代数準同型です。$c_j$ を $q$ 乗しないことに注意します。
+
+点 $\alpha\in K$ は評価準同型 $t\mapsto\alpha$ で表され、その準同型と $F^\sharp$ の合成では $t\mapsto\alpha^q$ です。従って $F$ は点を $\alpha^q$ に送ります。
+
+一方、$t$ は $F^\sharp$ の像にないため $F$ はスキームの同型ではありません。幾何点の集合上で全単射であることとは別の性質です。
 <!-- definition-example-end -->
 
-ここでの $F_X$ は $p$ 乗を $f$ 回反復した絶対 Frobenius（構造層の元を $p$ 乗する射）です。$F$ はその基底変換であって、$X_K$ の構造層の全元を $q$ 乗する射とは異なります。[Stacks Project §33.36](https://stacks.math.columbia.edu/tag/0CC6)、[§64.3](https://stacks.math.columbia.edu/tag/03SL) では後者と区別して $F$ に対応する射を幾何 Frobenius の射と呼んでいます。
+ここでの $F_X$ は $p$ 乗を $f$ 回反復した絶対 Frobenius（構造層の元を $p$ 乗する射）です。
+
+$F$ はその基底変換であって、$X_K$ の構造層の全元を $q$ 乗する射とは異なります。
+
+[Stacks Project §33.36](https://stacks.math.columbia.edu/tag/0CC6)、[§64.3](https://stacks.math.columbia.edu/tag/03SL) では後者と区別して $F$ に対応する射を幾何 Frobenius の射と呼んでいます。
 
 <a id="thm-eto7-rational-fixed"></a>
 
@@ -149,9 +163,13 @@ $$
 
 体 $K$ に値を持つ点の像は閉点です。実際、アフィン開で $A$ の有限個の生成元の像は有限拡大に含まれるので、$h(A)$ は有限整域で体です。従って核は極大イデアルです。任意の像を含むアフィン開で閉点となるため、全体でも閉点です。
 
-像を $P$ に固定すれば、点は $\kappa(P)\to K$ の $k$-埋め込みと一対一に対応します。$\kappa(P)$ は $\mathbb F_{q^d}$ と同型で、[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) と有限 Galois 拡大の次数から埋め込みは $d$ 個あり、任意の一つに $\phi_q$ の $0,\ldots,d-1$ 乗を合成して全てを得ます。従って長さ $d$ の軌道です。
+像を $P$ に固定すれば、点は $\kappa(P)\to K$ の $k$-埋め込みと一対一に対応します。
 
-$F^m$ はこの軌道を $m$ 個分ずらします。$d\mid m$ なら全点、そうでなければ一点も固定しません。[Frobeniusの固定点と有理点](#thm-eto7-rational-fixed) によって各軌道の寄与を足せば公式が従います。有限型性により有限個のアフィン開で覆え、各開の有理点は有限個の座標の選択で決まるので $N_m$ は有限です。$d b_d\le N_d$ から $b_d$ も有限です。
+$\kappa(P)$ は $\mathbb F_{q^d}$ と同型で、[相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) と有限 Galois 拡大の次数から埋め込みは $d$ 個あり、任意の一つに $\phi_q$ の $0,\ldots,d-1$ 乗を合成して全てを得ます。従って長さ $d$ の軌道です。
+
+$F^m$ はこの軌道を $m$ 個分ずらします。$d\mid m$ なら全点、そうでなければ一点も固定しません。[Frobeniusの固定点と有理点](#thm-eto7-rational-fixed) によって各軌道の寄与を足せば公式が従います。
+
+有限型性により有限個のアフィン開で覆え、各開の有理点は有限個の座標の選択で決まるので $N_m$ は有限です。$d b_d\le N_d$ から $b_d$ も有限です。
 <!-- proof-end -->
 
 例えば $\mathbb A^1_{\mathbb F_2}$ では $N_1=2,N_2=4,N_3=8$。公式に順に代入すると
@@ -182,7 +200,9 @@ $
 
 従って $P^*e_i=e_{i-1}$。点を前へ動かしても、関数の支持は後ろへ動きます。ここでは有限個の座標からなる加群だけを用いており、測度や確率の構造は不要です。これが反変性です。
 
-$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考え、まず定数係数 $R=\mathbb Z/n\mathbb Z$（$n\ge2$）に限定します。$\sigma\in G_k$ に対し $s_\sigma=\mathrm{id}_X\times\operatorname{Spec}(\sigma)$ と置きます。アフィン開の環上では $a\otimes c\mapsto a\otimes\sigma(c)$ です。体の自己同型は環の矢印であり、スペクトルの矢印とは逆順です。
+$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考え、まず定数係数 $R=\mathbb Z/n\mathbb Z$（$n\ge2$）に限定します。
+
+$\sigma\in G_k$ に対し $s_\sigma=\mathrm{id}_X\times\operatorname{Spec}(\sigma)$ と置きます。アフィン開の環上では $a\otimes c\mapsto a\otimes\sigma(c)$ です。体の自己同型は環の矢印であり、スペクトルの矢印とは逆順です。
 
 <a id="def-eto7-galois-action"></a>
 
@@ -212,7 +232,9 @@ $$
 恒等元は恒等写像になり、$\sigma^{-1}$ の作用が逆写像になるので群作用です。
 
 <!-- definition-example-start: def-eto7-galois-action -->
-**定義の確認**。$X=\operatorname{Spec}\mathbb F_{q^3}$ とし、定数係数 $R$ を取ります。$K$ 上の三点を $h_j=\phi_q^j\circ h_0$ で番号付けします。$s_{\phi_q}$ は $K$ 上の射ではないので、ここでは三つの連結成分の置換を考えます。成分 $h_j$ の評価準同型は $a\otimes c\mapsto h_j(a)c$ です。これに環写像 $s_{\phi_q}^\sharp$ を前合成すると $h_j(a)\phi_q(c)$ となります。その核は
+**定義の確認**。$X=\operatorname{Spec}\mathbb F_{q^3}$ とし、定数係数 $R$ を取ります。$K$ 上の三点を $h_j=\phi_q^j\circ h_0$ で番号付けします。$s_{\phi_q}$ は $K$ 上の射ではないので、ここでは三つの連結成分の置換を考えます。
+
+成分 $h_j$ の評価準同型は $a\otimes c\mapsto h_j(a)c$ です。これに環写像 $s_{\phi_q}^\sharp$ を前合成すると $h_j(a)\phi_q(c)$ となります。その核は
 
 $$
 \phi_q^{-1}(h_j(a))c=h_{j-1}(a)c
@@ -261,7 +283,9 @@ $$
 
 ここで $F_{X_K,p}$ は $X_K$ の絶対 $p$ 乗 Frobenius です。
 
-[Stacks Project, Theorem 64.3.3](https://stacks.math.columbia.edu/tag/03SN) を用います。これは標数 $p$ の任意のスキームにおいて、定数係数 $\mathbb Z/n\mathbb Z$ のエタールコホモロジー上で絶対 $p$ 乗 Frobenius の引き戻しが恒等写像となる定理です。根拠はエタール射 $U\to X_K$ に対して相対 Frobenius $U\to U\times_{X_K,F_{X_K,p}}X_K$ が同型になることです（[Stacks Project §41.14](https://stacks.math.columbia.edu/tag/025F)）。ここではこの同型とsite上のコホモロジーへの比較を引用します。$X_K$ は標数 $p$ で係数も定数層なので適用条件を満たします。
+[Stacks Project, Theorem 64.3.3](https://stacks.math.columbia.edu/tag/03SN) を用います。これは標数 $p$ の任意のスキームにおいて、定数係数 $\mathbb Z/n\mathbb Z$ のエタールコホモロジー上で絶対 $p$ 乗 Frobenius の引き戻しが恒等写像となる定理です。
+
+根拠はエタール射 $U\to X_K$ に対して相対 Frobenius $U\to U\times_{X_K,F_{X_K,p}}X_K$ が同型になることです（[Stacks Project §41.14](https://stacks.math.columbia.edu/tag/025F)）。ここではこの同型とsite上のコホモロジーへの比較を引用します。$X_K$ は標数 $p$ で係数も定数層なので適用条件を満たします。
 
 反変性を合成に適用すると
 
@@ -277,7 +301,9 @@ $\rho_i(\phi_q)$ は自己同型なので左から逆写像を合成すれば求
 
 ## 5. Tate twist で向きを検算する
 
-$\ell$ を $p$ と異なる素数、$R=\mathbb Z/\ell\mathbb Z$ とします。[有限係数のTate twist](../ETO5/index.md#def-eto5-tate-twist) の $R(1)$ の幾何点の茎は $\mu_\ell(K)$ です。原始 $\ell$ 乗根 $\zeta$ を選ぶと、$\zeta^a$ を $a\in R$ と同一視できます。
+$\ell$ を $p$ と異なる素数、$R=\mathbb Z/\ell\mathbb Z$ とします。[有限係数のTate twist](../ETO5/index.md#def-eto5-tate-twist) の $R(1)$ の幾何点の茎は $\mu_\ell(K)$ です。
+
+原始 $\ell$ 乗根 $\zeta$ を選ぶと、$\zeta^a$ を $a\in R$ と同一視できます。
 
 [有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) では算術 Frobenius が $q^r$ 倍であることを導きました。幾何 Frobenius は逆元なので、拡大体 $k_m$ 上では
 
@@ -309,7 +335,9 @@ $$
 $\mathbb F_3$ の三次拡大上で $\phi_3$ の逆元を冪で表せ。$\phi_3^2$ の逆元も求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[有限体の算術・幾何Frobenius](#def-eto7-field-frobenii) と [相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により $\phi_3$ の位数は3である。従って $\phi_3\phi_3^2=\phi_3^3=1$、逆元は $\phi_3^2$、すなわち $a\mapsto a^9$。$\phi_3^2$ の逆元は $\phi_3$ である。ここでは三次拡大に制限した等式であり、代数閉包全体で $\phi_3^3=1$ とはならない。
+**詳細解答**。[有限体の算術・幾何Frobenius](#def-eto7-field-frobenii) と [相対 Frobenius 自己同型](../../FLD/FLD3/index.md#thm-fld3-relative-frobenius) により $\phi_3$ の位数は3である。従って $\phi_3\phi_3^2=\phi_3^3=1$、逆元は $\phi_3^2$、すなわち $a\mapsto a^9$。$\phi_3^2$ の逆元は $\phi_3$ である。
+
+ここでは三次拡大に制限した等式であり、代数閉包全体で $\phi_3^3=1$ とはならない。
 <!-- solution-end -->
 
 <a id="eto7-a2"></a>
@@ -358,7 +386,9 @@ $m=1$ は両方0、2は第1項のみ、3は第2項のみ、6は両方である�
 $q=3,\ell=7$、twist $R(1),R(-1)$ に対して算術・幾何 Frobenius の倍率を求めよ。さらに $m=2$ での幾何の倍率を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) から $r=1$ の算術は3、$r=-1$ は $3^{-1}=5$（$3\cdot5=15\equiv1$）。幾何は逆なので順に5,3。$m=2$ は [有限体拡大でのFrobeniusの冪](#prop-eto7-extension-power) により二乗し、$25\equiv4$、$9\equiv2$。
+**詳細解答**。[有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) から $r=1$ の算術は3、$r=-1$ は $3^{-1}=5$（$3\cdot5=15\equiv1$）。幾何は逆なので順に5,3。
+
+$m=2$ は [有限体拡大でのFrobeniusの冪](#prop-eto7-extension-power) により二乗し、$25\equiv4$、$9\equiv2$。
 <!-- solution-end -->
 
 <a id="eto7-b1"></a>
@@ -426,7 +456,9 @@ $$
 T^{-1}-1=-(T-1)T^{-1}.
 $$
 
-$T^{-1}$ は全射なので右辺の像は $-(T-1)M=(T-1)M$（部分群は符号反転で不変）。従って [有限体の有限係数の低次コホモロジー](../ETO4/index.md#thm-eto4-finite-field-low) の核と商は逆の生成元を用いても同じである。ただし1次の類をコチェインの値で表す同一視まで同じとは限らない。具体例では $T-1=1$、$T^{-1}-1=4-1=3$ がいずれも法7の単元なので核は零、像は全群。
+$T^{-1}$ は全射なので右辺の像は $-(T-1)M=(T-1)M$（部分群は符号反転で不変）。従って [有限体の有限係数の低次コホモロジー](../ETO4/index.md#thm-eto4-finite-field-low) の核と商は逆の生成元を用いても同じである。ただし1次の類をコチェインの値で表す同一視まで同じとは限らない。
+
+具体例では $T-1=1$、$T^{-1}-1=4-1=3$ がいずれも法7の単元なので核は零、像は全群。
 <!-- solution-end -->
 
 <a id="eto7-c1"></a>
@@ -454,7 +486,16 @@ $$
 
 $P_d^m$ は各基底を $m$ 個分後ろに送る。$d\mid m$ なら恒等行列で跡 $d$、そうでなければ対角成分は全部0。よって $\operatorname{Tr}D^m$ は $N_m$ の法7での値で、四つの場合は $0,2,3,5$。
 
-設問3。各点の茎に同じ原始7乗根による基底を選ぶ。算術の係数作用は [有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) により2倍であり、幾何は4倍。各成分での切断を原始7乗根の指数 $v_j\in R$ で記すと、算術の作用は成分の引き戻し $j\mapsto j-1$ と係数への2倍から $(\rho(\phi_2)v)_j=2v_{j-1}$ となる。逆作用では $(\rho(\phi_2^{-1})v)_j=4v_{j+1}$ となり、実際に合成すれば $2\cdot4v_j=v_j$（法7）である。従って幾何の作用は $e_i\mapsto4e_{i-1}$ であり、行列は $4D$。その $m$ 乗は $4^mD^m$ となる。
+設問3。各点の茎に同じ原始7乗根による基底を選ぶ。算術の係数作用は [有限体上のTate twistの作用と低次群](../ETO5/index.md#prop-eto5-frobenius-twist) により2倍であり、幾何は4倍。各成分での切断を原始7乗根の指数 $v_j\in R$ で記すと、算術の作用は成分の引き戻しと係数への2倍を合成したものである。逆作用では成分の向きと係数の倍率をともに逆にする。
+
+$
+\begin{aligned}
+(\rho(\phi_2)v)_j&=2v_{j-1},\\
+(\rho(\phi_2^{-1})v)_j&=4v_{j+1}.
+\end{aligned}
+$
+
+実際に合成すれば $2\cdot4v_j=v_j$（法7）である。従って幾何の作用は $e_i\mapsto4e_{i-1}$ であり、行列は $4D$。その $m$ 乗は $4^mD^m$ となる。
 
 $$
 \begin{aligned}
