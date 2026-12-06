@@ -15,6 +15,7 @@ learning_objectives:
   - 射影平面の曲線の次数と射影直線の積の交叉を計算できる
 definitions:
   - { id: CYC10-DEF-01, name: 複素向き }
+  - { id: CYC10-DEF-05, name: 局所有限ホモロジー }
   - { id: CYC10-DEF-02, name: 複素サイクルの基本類 }
   - { id: CYC10-DEF-03, name: サイクル類写像 }
   - { id: CYC10-DEF-04, name: 位相的refined Gysin写像 }
