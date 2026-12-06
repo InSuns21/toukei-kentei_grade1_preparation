@@ -214,7 +214,13 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-[有限消滅記録からの連結和復元](#thm-m3t12-extinction-reconstruction) の成分数の計算で $a=3,r=2$ とする。初期成分数は1、最終成分数は0なので $0=1+3-d$ より $d=4$。全切断数は $k=3+2=5$ である。逆算すると $k-d+1=5-4+1=2$ となり非分離切断数と一致する。
+[有限消滅記録からの連結和復元](#thm-m3t12-extinction-reconstruction) の成分数の計算で $a=3,r=2$ とする。初期成分数は1、最終成分数は0なので
+
+$$
+0=1+3-d,\qquad d=4.
+$$
+
+全切断数は $k=3+2=5$ である。逆算すると $k-d+1=5-4+1=2$ となり非分離切断数と一致する。
 <!-- solution-end -->
 
 ### 演習 M3T12-A2：消滅する積多様体
@@ -236,7 +242,21 @@ $Q=S^2\times S^1$ を円周上の一点に対応する球面で切り、充填�
 <!-- solution-start -->
 **詳細解答**
 
-[自由積の普遍性](../../ATOP/ATOP7/index.md#prop-atop7-free-product-property) において $A$ 上の恒等写像と $B$ 上の自明準同型を選び、$p_A:A*B\to A$ を作る。自然な写像 $\iota_A:A\to A*B$ に対し $p_A\iota_A=\operatorname{id}_A$ である。$A*B=1$ なので任意の $a\in A$ は $a=p_A(\iota_A(a))=p_A(1)=1_A$ となる。$B$ については $A$ 上を自明、$B$ 上を恒等と選ぶと $b=p_B(\iota_B(b))=1_B$。従って両群は自明である。
+[自由積の普遍性](../../ATOP/ATOP7/index.md#prop-atop7-free-product-property) において $A$ 上の恒等写像と $B$ 上の自明準同型を選ぶと、射影 $p_A:A*B\to A$ が得られる。自然な写像 $\iota_A:A\to A*B$ との合成は恒等写像である。
+
+$A*B=1$ なので任意の $a\in A$ に対して
+
+$$
+a=p_A(\iota_A(a))=p_A(1)=1_A.
+$$
+
+$B$ については $A$ 上を自明、$B$ 上を恒等と選ぶ。任意の $b\in B$ に対して
+
+$$
+b=p_B(\iota_B(b))=p_B(1)=1_B.
+$$
+
+従って両群は自明である。
 <!-- solution-end -->
 
 ### 演習 M3T12-A4：球面商を一つ廃棄
@@ -258,7 +278,21 @@ $M$ を分離切断して $X,Y$ を得る。$X$ を廃棄し、次に $Y$ を非
 <!-- solution-start -->
 **詳細解答**
 
-[分離球面の切断の逆操作](../M3T10/index.md#thm-m3t10-separating-reconstruction) を最初の切断に適用して $M\cong X\#Y$。$X$ の廃棄は $X$ を廃棄リストへ移すだけなので記録全体の連結和は $X\#Y$ のままである。[非分離球面の切断の逆操作](../M3T10/index.md#thm-m3t10-nonseparating-reconstruction) により $Y\cong Z\#Q$。従って $M\cong X\#Z\#Q$ であり、$Z$ の廃棄後も同じである。残存成分数は $1,2,1,1,0$ と変わる。
+[分離球面の切断の逆操作](../M3T10/index.md#thm-m3t10-separating-reconstruction) を最初の切断に適用すると
+
+$$
+M\cong X\#Y.
+$$
+
+$X$ の廃棄は廃棄リストへの移動なので、記録全体の連結和は変わらない。
+
+次に [非分離球面の切断の逆操作](../M3T10/index.md#thm-m3t10-nonseparating-reconstruction) により $Y\cong Z\#Q$ となる。従って
+
+$$
+M\cong X\#Z\#Q.
+$$
+
+$Z$ の廃棄後もこの式は変わらない。残存成分数は順に1, 2, 1, 1, 0となる。
 
 [連結和の基本群](../M3T3/index.md#thm-m3t3-sum-group) を二回適用すると $\pi_1(M)\cong(\pi_1(X)*\pi_1(Z))*\mathbb Z$ となる。最後の整数群への射影は全射なので初期多様体は単連結でない。
 <!-- solution-end -->
