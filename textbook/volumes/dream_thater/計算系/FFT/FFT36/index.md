@@ -4,7 +4,11 @@ FFT1からFFT35までで、文字表、幾何的な下界、予測と厳密修�
 
 ## 1. 何を比較するのか
 
-[有限Fourier変換の一括対数指数](../FFT34/index.md#thm-fft34-fourier-exponent) の対象は、位数 $N\ge2$ の有限可換群 $G_1,\ldots,G_J$（$J\ge1$）の順変換または正規化逆変換の直和 $T$ である。体 $K$ で $N$ が可逆で、各群の指数に等しい位数の原始根が存在すると仮定する。$C_K(T)$ は二入力線形ゲート $au+bv$ の最小個数であり、出力で一つの値を選んでスカラー倍することや零を指定することは無料である。係数は体から自由に選べる。対数は底2とする。
+[有限Fourier変換の一括対数指数](../FFT34/index.md#thm-fft34-fourier-exponent) の対象は、位数 $N\ge2$ の有限可換群 $G_1,\ldots,G_J$（$J\ge1$）の順変換または正規化逆変換の直和 $T$ である。
+
+体 $K$ で $N$ が可逆で、各群の指数に等しい位数の原始根が存在すると仮定する。
+
+$C_K(T)$ は二入力線形ゲート $au+bv$ の最小個数であり、出力で一つの値を選んでスカラー倍することや零を指定することは無料である。係数は体から自由に選べる。対数は底2とする。
 
 原論文 Theorem 1.1 の量化の順番は
 
@@ -28,7 +32,11 @@ $$
 D=\begin{pmatrix}1&1&1\\1&2&4\\1&4&2\end{pmatrix}
 $$
 
-とすると、[有限可換群の文字の直交性と反転](../FFT2/index.md#thm-fft2-group-inversion) により逆変換は $5D'$ である。$D'$ は $D$ の根を $4=2^{-1}$ に替えた行列である。$DD'$ の対角成分は3、非対角成分は $1+2+4=0$（法7）だから $D(5D')=I_3$。順逆を混ぜた $T=D\oplus5D'$ は6次行列である。内部で6個の入力を混ぜる回路も下界の対象になる。単独変換だけに関する命題ではこの最後の条件を保証できない。
+とすると、[有限可換群の文字の直交性と反転](../FFT2/index.md#thm-fft2-group-inversion) により逆変換は $5D'$ である。$D'$ は $D$ の根を $4=2^{-1}$ に替えた行列である。
+
+$DD'$ の対角成分は3、非対角成分は $1+2+4=0$（法7）だから $D(5D')=I_3$。
+
+順逆を混ぜた $T=D\oplus5D'$ は6次行列である。内部で6個の入力を混ぜる回路も下界の対象になる。単独変換だけに関する命題ではこの最後の条件を保証できない。
 
 ## 2. 原論文の論証をたどる
 
@@ -60,7 +68,9 @@ $$
 |\operatorname{supp}Z|\le\eta h2^{\sqrt{\log_2N}/8}
 $$
 
-を課す。support は行列全体の非零成分の個数であり、ブロック外も含む。この閉包に $T$ が属すれば状態数 $s$ は $c h\sqrt{\log_2N}$ 以上となる。通常の回路をトポロジカル順に状態にすれば状態間係数行列 $A$ は狭義下三角で、$A^s=0$（$s\ge1$）。したがって
+を課す。support は行列全体の非零成分の個数であり、ブロック外も含む。この閉包に $T$ が属すれば状態数 $s$ は $c h\sqrt{\log_2N}$ 以上となる。
+
+通常の回路をトポロジカル順に状態にすれば状態間係数行列 $A$ は狭義下三角で、$A^s=0$（$s\ge1$）。したがって
 
 $$
 (I-A)(I+A+\cdots+A^{s-1})=I-A^s=I
@@ -84,7 +94,13 @@ $$
 | FourierComplexityTheorem | 単独順逆の上下界と幾何的フィードバック下界 |
 | BatchedFourierComplexityTheorem | 一括の上下界と同時誤差つき頑健下界 |
 
-単独の定義では $c$ の存在が $\epsilon$、$C$、体・群の選択より前にある。一括の定義では $c,\beta,\eta$ がそれらより前に置かれ、$h=Jn$、$l=\sqrt{\log_2n}$、疎補正の予算 $\eta h2^{l/8}$ が明示される。$B$ の型は長さ $J$ の群ブロックの族であり、各ブロックの点・周波数の両方に長さ $n$ の座標の全単射を要求する。この座標化は適格体での文字の列挙を使う。これらは原稿 Theorems 1.1–1.2 の主要な量化・モデル・予算と対応する。ただし定義の同値性の機械的証明をここで行ったわけではない。
+単独の定義では $c$ の存在が $\epsilon$、$C$、体・群の選択より前にある。
+
+一括の定義では $c,\beta,\eta$ がそれらより前に置かれ、$h=Jn$、$l=\sqrt{\log_2n}$、疎補正の予算 $\eta h2^{l/8}$ が明示される。
+
+$B$ の型は長さ $J$ の群ブロックの族であり、各ブロックの点・周波数の両方に長さ $n$ の座標の全単射を要求する。この座標化は適格体での文字の列挙を使う。
+
+これらは原稿 Theorems 1.1–1.2 の主要な量化・モデル・予算と対応する。ただし定義の同値性の機械的証明をここで行ったわけではない。
 
 比較用ファイルの fourierComplexity と batchedFourierComplexity の本体は sorry である。これは比較対象の型を与える課題ファイルであって、解答の証明項とは別である。[ExactFourier.json](https://github.com/mathcommunity/oai-math-revised/blob/a6ec047dee309f5e1348a0815e3249617edf8870/lean/ComparatorChallenges/ExactFourier.json) は解答モジュールを OAI.LinearAlgebra.FiniteFourier.Main と指定する。[Main.lean](https://github.com/mathcommunity/oai-math-revised/blob/a6ec047dee309f5e1348a0815e3249617edf8870/lean/OAI/LinearAlgebra/FiniteFourier/Main.lean) は単独の結論を上下界から組み立て、[BatchedTheorem.lean](https://github.com/mathcommunity/oai-math-revised/blob/a6ec047dee309f5e1348a0815e3249617edf8870/lean/OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean) は大きな位数の結果と小さな位数の結果を正の定数の最小値によって合成する。
 
@@ -121,7 +137,11 @@ import OAI.LinearAlgebra.FiniteFourier.Main
 
 [独立な形式的多項式乗算の対数指数](../FFT34/index.md#cor-fft34-convolution-exponent) の下界は、単独Fourier回路の下界を掛け算のゲート数へ置き換えるだけでは得られない。次の四段階を確認する。
 
-まず体 $K$、長さ $n\ge8$、独立な積の組数 $J\ge1$ を固定し、長さ $m$ を $\lfloor n/2\rfloor$ と $\lfloor n/2\rfloor-1$ のうち体で非零な方とする。連続整数なので両方が標数で割り切れることはない。$m\ge n/2-3/2\ge n/4$、$2m-1\le n$。したがって有限拡大体 $E$ に原始 $m$ 乗根 $q$ を選べる。
+まず体 $K$、長さ $n\ge8$、独立な積の組数 $J\ge1$ を固定し、長さ $m$ を $\lfloor n/2\rfloor$ と $\lfloor n/2\rfloor-1$ のうち体で非零な方とする。
+
+連続整数なので両方が標数で割り切れることはない。$m\ge n/2-3/2\ge n/4$、$2m-1\le n$。
+
+したがって有限拡大体 $E$ に原始 $m$ 乗根 $q$ を選べる。
 
 次に [固定多項式積からの巡回Fourier変換の抽出](../FFT34/index.md#lem-fft34-chirp-product) を再計算する。整数 $b(t)=t(t-1)/2$ を使い、
 
@@ -139,7 +159,13 @@ $$
 
 とすれば、$0\le i<m$ に対し $q^{b(i)}[X^{m-1+i}](HY_\nu)$ は $\sum_jq^{ij}x_{\nu,j}$ になる。$H$ の次数は $2m-2<n$ なので元の乗算の入力に収まる。
 
-さらに元の算術回路の全変数について、[算術回路の一次成分の線形ゲート化](../FFT5/index.md#thm-fft5-linear-part) を行う。積 $uv$ について $u=u_0+u_1+u_{\ge2}$、$v=v_0+v_1+v_{\ge2}$ と分ければ一次成分は $u_0v_1+v_0u_1$ であり一つの二入力線形ゲートで得られる。和・差も一つで済む。入出力のスカラー倍はゲート係数または無料の出力に吸収する。従って、元の回路が $s$ ゲートなら全 $J$ ブロックを同時に処理する $s$ 以下の線形回路が得られる。
+さらに元の算術回路の全変数について、[算術回路の一次成分の線形ゲート化](../FFT5/index.md#thm-fft5-linear-part) を行う。
+
+積 $uv$ について $u=u_0+u_1+u_{\ge2}$、$v=v_0+v_1+v_{\ge2}$ と分ければ一次成分は $u_0v_1+v_0u_1$ であり一つの二入力線形ゲートで得られる。
+
+和・差も一つで済む。入出力のスカラー倍はゲート係数または無料の出力に吸収する。
+
+従って、元の回路が $s$ ゲートなら全 $J$ ブロックを同時に処理する $s$ 以下の線形回路が得られる。
 
 最後に [有限Fourier変換の一括線形回路下界](../FFT13/index.md#cor-fft13-batch-lower) を拡大体 $E$、位数 $m$ に適用する。拡大次数はゲート数に掛けない。下界のために元の形式等式を拡大体へ移しただけだからである。$\log_2m\ge\log_2n-2\ge(\log_2n)/3$ なので
 
@@ -148,18 +174,28 @@ s\ge cJm\sqrt{\log_2m}
 \ge \frac{c}{4\sqrt3}Jn\sqrt{\log_2n}.
 $$
 
-$2\le n<8$ では各組の $2n-1$ 個の出力は互いに素な非空の単項式集合を持つ二次式である。入力や定数ではなく、互いに非零スカラー倍でもないので $J(2n-1)$ 個以上の異なるゲート出力が必要である。従って $s\ge Jn\ge Jn\sqrt{\log_2n}/\sqrt{\log_2 7}$。二範囲の正の定数の最小値を使えばよい。この検算は乗算への移送を閉じるが、その入力である頑健下界の全証明を再検証したという意味ではない。
+$2\le n<8$ では各組の $2n-1$ 個の出力は互いに素な非空の単項式集合を持つ二次式である。入力や定数ではなく、互いに非零スカラー倍でもないので $J(2n-1)$ 個以上の異なるゲート出力が必要である。
+
+従って $s\ge Jn\ge Jn\sqrt{\log_2n}/\sqrt{\log_2 7}$。
+
+二範囲の正の定数の最小値を使えばよい。この検算は乗算への移送を閉じるが、その入力である頑健下界の全証明を再検証したという意味ではない。
 
 ## 5. 指数の確定と残された問題
 
-[対数指数の計算](../FFT34/index.md#thm-fft34-fourier-exponent) では、上界が任意の正の $\epsilon$ で成立することから指数の極限が $1/2$ になる。端点の上界とは別である。例えば $t=\log_2N$ と置き、候補費用を $F(N)=N\sqrt t\log_2(1+t)$ とする。任意の $\epsilon>0$ に対し、$u=\ln(1+t)$ と置くと
+[対数指数の計算](../FFT34/index.md#thm-fft34-fourier-exponent) では、上界が任意の正の $\epsilon$ で成立することから指数の極限が $1/2$ になる。端点の上界とは別である。
+
+例えば $t=\log_2N$ と置き、候補費用を $F(N)=N\sqrt t\log_2(1+t)$ とする。任意の $\epsilon>0$ に対し、$u=\ln(1+t)$ と置くと
 
 $$
 \frac{\log_2(1+t)}{(1+t)^\epsilon}
 =\frac{u e^{-\epsilon u}}{\ln2}.
 $$
 
-$u e^{-\epsilon u}$ の微分は $(1-\epsilon u)e^{-\epsilon u}$ なので最大値は $1/(e\epsilon)$。よって $F(N)$ は $N(1+t)^{1/2+\epsilon}$ の定数倍で抑えられる。一方、$F(N)/(N\sqrt t)=\log_2(1+t)$ は発散する。この例は実際の最小回路費用を特定していないが、正の余裕を持つ上界族から端点の上界を論理的に導けないことを示す。
+$u e^{-\epsilon u}$ の微分は $(1-\epsilon u)e^{-\epsilon u}$ なので最大値は $1/(e\epsilon)$。よって $F(N)$ は $N(1+t)^{1/2+\epsilon}$ の定数倍で抑えられる。
+
+一方、$F(N)/(N\sqrt t)=\log_2(1+t)$ は発散する。
+
+この例は実際の最小回路費用を特定していないが、正の余裕を持つ上界族から端点の上界を論理的に導けないことを示す。
 
 研究の結論を別分野へ移す際も費用の単位を合わせる必要がある。
 
@@ -172,7 +208,13 @@ $u e^{-\epsilon u}$ の微分は $(1-\epsilon u)e^{-\epsilon u}$ なので最大
 | 整数乗算 on tapes | 固定の多テープTuring機械、ビット時間。下界には Weak ETH という3-SATの計算困難性の仮説を課す |
 | EOMでの研究評価 | 自然言語、定理の型、証明項、公理、再現の記録を区別する横断的な視点 |
 
-整数の桁は形式多項式の係数と同じでない。例えば二進整数 $3\cdot3=9$ は $(11)_2(11)_2=(1001)_2$ である。形式積 $(1+X)^2=1+2X+X^2$ に $X=2$ を代入して9になるが、係数2を桁としてそのまま出力することはできない。桁上がり・係数のビット表現・メモリの移動を扱う必要がある。[整数乗算の論文](https://mathcommunity.github.io/oai-math-revised/papers/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/) と [行列積の論文](https://mathcommunity.github.io/oai-math-revised/papers/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) は独立の結果である。
+整数の桁は形式多項式の係数と同じでない。例えば二進整数 $3\cdot3=9$ は $(11)_2(11)_2=(1001)_2$ である。
+
+形式積 $(1+X)^2=1+2X+X^2$ に $X=2$ を代入して9になるが、係数2を桁としてそのまま出力することはできない。
+
+桁上がり・係数のビット表現・メモリの移動を扱う必要がある。
+
+[整数乗算の論文](https://mathcommunity.github.io/oai-math-revised/papers/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/) と [行列積の論文](https://mathcommunity.github.io/oai-math-revised/papers/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/) は独立の結果である。
 
 また [FFT35](../FFT35/index.md) の実験で厳密なNTTや小規模修復が一致しても、新方式が全長で実装され高速化したことにはならない。係数の準備、丸め、記憶、並列化を含む性能は別の問いである。
 
@@ -219,7 +261,11 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-前者の順序は $\forall\epsilon\ \exists C_\epsilon\ \forall K,G$、後者は $\forall\epsilon\ \forall K\ \exists C_{\epsilon,K}\ \forall G$。前者が成り立てば後者では $C_{\epsilon,K}=C_\epsilon$ とすればよい。逆は一般には従わない。例えば添字 $k\ge1$ に対して定数 $C_k=k$ が存在しても、全 $k$ について $k\le C$ を満たす有限の $C$ はない。定数の一様性は独立の論証を要する。
+前者の順序は $\forall\epsilon\ \exists C_\epsilon\ \forall K,G$、後者は $\forall\epsilon\ \forall K\ \exists C_{\epsilon,K}\ \forall G$。
+
+前者が成り立てば後者では $C_{\epsilon,K}=C_\epsilon$ とすればよい。逆は一般には従わない。
+
+例えば添字 $k\ge1$ に対して定数 $C_k=k$ が存在しても、全 $k$ について $k\le C$ を満たす有限の $C$ はない。定数の一様性は独立の論証を要する。
 <!-- solution-end -->
 
 <a id="ex-fft36-a04"></a>
@@ -245,7 +291,13 @@ $K=\mathbb F_2$、$n=12$、$J=3$ とする。第4節の方法で $m$ を選び�
 <!-- solution-start -->
 **詳細解答**
 
-$\lfloor12/2\rfloor=6$ は標数2で零、5は非零なので $m=5$。$2m-1=9\le12$ で固定入力の次数は8、可変入力の次数は4。例えば $\mathbb F_{16}$ の乗法群の位数は15で5を約数に持ち、原始5乗根を含む。第4節の [固定多項式積からの巡回Fourier変換の抽出](../FFT34/index.md#lem-fft34-chirp-product) と一次成分抽出を3組に同時適用すれば、15入力の一括変換を元の算術ゲート数以下で計算できる。[一括線形回路下界](../FFT13/index.md#cor-fft13-batch-lower) により $s\ge15c\sqrt{\log_2 5}$。体の拡大は形式等式を保存するためで、拡大次数を掛ける必要はない。
+$\lfloor12/2\rfloor=6$ は標数2で零、5は非零なので $m=5$。$2m-1=9\le12$ で固定入力の次数は8、可変入力の次数は4。
+
+例えば $\mathbb F_{16}$ の乗法群の位数は15で5を約数に持ち、原始5乗根を含む。
+
+第4節の [固定多項式積からの巡回Fourier変換の抽出](../FFT34/index.md#lem-fft34-chirp-product) と一次成分抽出を3組に同時適用すれば、15入力の一括変換を元の算術ゲート数以下で計算できる。
+
+[一括線形回路下界](../FFT13/index.md#cor-fft13-batch-lower) により $s\ge15c\sqrt{\log_2 5}$。体の拡大は形式等式を保存するためで、拡大次数を掛ける必要はない。
 <!-- solution-end -->
 
 <a id="ex-fft36-b02"></a>
@@ -277,7 +329,13 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$c=1/16,\ \beta=1/10,\ \eta=1/8$ と取る。新しい階数・support予算はどちらの範囲でも元の予算以下である。補正可能な和の集合を $S$、各範囲で元の集合を $S_i$ とすれば $S\subseteq S_i$。$S_i$ 上で消える任意の多項式は $S$ 上でも消えるため、$S$ の閉包の点は $S_i$ の閉包にも属する。従って元の下界 $s\ge c_i h\sqrt{\log_2N}$ が適用でき、$c_i\ge c$ より新しい下界も成立する。
+$c=1/16,\ \beta=1/10,\ \eta=1/8$ と取る。新しい階数・support予算はどちらの範囲でも元の予算以下である。
+
+補正可能な和の集合を $S$、各範囲で元の集合を $S_i$ とすれば $S\subseteq S_i$。
+
+$S_i$ 上で消える任意の多項式は $S$ 上でも消えるため、$S$ の閉包の点は $S_i$ の閉包にも属する。
+
+従って元の下界 $s\ge c_i h\sqrt{\log_2N}$ が適用でき、$c_i\ge c$ より新しい下界も成立する。
 <!-- solution-end -->
 
 <a id="ex-fft36-b04"></a>
@@ -311,7 +369,9 @@ $$
 
 まず [複数カーネルによる受入条件](../../FML/FML6/index.md#def-fml6-multikernel) に従えば、指定された一括の定理について型と許可公理の条件を満たす証明が受理されたといえる。$J=1$ とすれば単独順逆の上下界もその数学的特殊化で得られる。ただし単独用の別の証明項を再実行したことにはならない。
 
-次に [独立な形式的多項式乗算の対数指数](../FFT34/index.md#cor-fft34-convolution-exponent) の下界への自然言語での移送を確認する。$n\ge8$ で $m\ge n/4$ を標数を避けて選び、原始根を含む拡大体へ移す。固定入力への特殊化と全変数の一次成分抽出で $J$ 個の長さ $m$ の変換を $s$ 以下の線形ゲートで計算できる。従って
+次に [独立な形式的多項式乗算の対数指数](../FFT34/index.md#cor-fft34-convolution-exponent) の下界への自然言語での移送を確認する。$n\ge8$ で $m\ge n/4$ を標数を避けて選び、原始根を含む拡大体へ移す。
+
+固定入力への特殊化と全変数の一次成分抽出で $J$ 個の長さ $m$ の変換を $s$ 以下の線形ゲートで計算できる。従って
 
 $$
 s\ge cJm\sqrt{\log_2m}
