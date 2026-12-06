@@ -1,0 +1,29 @@
+id: ETO8
+title: "l進系・逆極限・曲線のコホモロジー"
+volume: foundations
+status: supplementary
+prerequisites: [ETO7, ETO6, AG3-11, ANF9, CAT2-04]
+official_scope: []
+learning_objectives:
+  - 有限係数の遷移写像と互換列からl進係数を構成する
+  - Mittag–Leffler条件と一次導来逆極限の消滅を証明し逆極限の完全性の失敗例を計算する
+  - 導来逆極限のコホモロジー完全列を導出し有限係数での適用条件を確認する
+  - 曲線の有限係数のKummer比較からJacobianのTate加群との同型と階数を導出する
+  - 曲線のBetti数とFrobenius作用のtwistの向きを計算する
+definitions:
+  - { id: ETO8-DEF-01, name: "Mittag–Leffler条件" }
+  - { id: ETO8-DEF-02, name: "可算逆系の差写像と一次導来逆極限" }
+  - { id: ETO8-DEF-03, name: "l進エタールコホモロジー" }
+  - { id: ETO8-DEF-04, name: "Jacobianのl進Tate加群" }
+theorems:
+  - { id: ETO8-THM-01, name: "Mittag–Leffler条件による一次導来逆極限の消滅" }
+  - { id: ETO8-THM-02, name: "逆極限の短完全性の十分条件" }
+  - { id: ETO8-THM-03, name: "導来逆極限のコホモロジー完全列" }
+  - { id: ETO8-THM-04, name: "滑らかな射影曲線の有限係数コホモロジー" }
+  - { id: ETO8-THM-05, name: "曲線のl進コホモロジーとTate加群の比較" }
+canonical_examples: [互換な剰余列, 有限群の非全射逆系, 整数の非完全な逆極限, 射影直線, 楕円曲線, 平面四次曲線]
+problem_patterns: [ETO8-A1, ETO8-A2, ETO8-A3, ETO8-A4, ETO8-B1, ETO8-B2, ETO8-B3, ETO8-B4, ETO8-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }
