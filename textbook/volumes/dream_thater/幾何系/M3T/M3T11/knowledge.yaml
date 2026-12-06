@@ -1,0 +1,31 @@
+chapter: M3T11
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T4, ATOP36, HTOP7]
+forward_references: []
+concepts:
+  - id: m3t.simply-connected-homology
+    name: "単連結閉3多様体の整数ホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.closed-three-manifold, atop.first-hurewicz-theorem, atop.cohomology-universal-coefficient, atop.poincare-duality, m3t.moise, atop.cellular-homology]
+  - id: m3t.simply-connected-low-homotopy
+    name: "単連結閉3多様体の第二・第三ホモトピー群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.simply-connected-homology, htop.connectivity, htop.hurewicz-theorem, htop.hurewicz-map]
+  - id: m3t.based-sphere-sweepout
+    name: "基点付き2球面掃引族"
+    kind: definition
+    introduction: formal
+    requires: [htop.absolute, atop.homotopy]
+  - id: m3t.sweepout-third-homotopy
+    name: "基点付き2球面掃引族と第三ホモトピー群"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.based-sphere-sweepout, htop.absolute, htop.reduced-suspension]
+  - id: m3t.nontrivial-sphere-sweepout
+    name: "単連結閉3多様体の非自明な2球面掃引族"
+    kind: corollary
+    introduction: formal
+    requires: [m3t.simply-connected-low-homotopy, m3t.sweepout-third-homotopy]
