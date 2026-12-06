@@ -54,7 +54,11 @@ $$
 
 ## 2. 補助Fourier長を短い互いに素な因子から作る
 
-[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) では軸長 $a$ に対して $2a\le b\le6a$ のFourier長 $b$ が必要である。単純に $b$ を2冪などにすると操作列の長さが $O(\log a)$ になり得る。長さを $O(1+\log t)$ にしたいので、$b$ を短い互いに素な因子へ分ける。ここで体の[標数](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) が正なら素数 $p$ である。$p$ の倍数を避け、$p$ と互いに素な長さを選ぶ理由は第3節で根の重複を調べると分かる。
+[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) では軸長 $a$ に対して $2a\le b\le6a$ のFourier長 $b$ が必要である。
+
+単純に $b$ を2冪などにすると操作列の長さが $O(\log a)$ になり得る。長さを $O(1+\log t)$ にしたいので、$b$ を短い互いに素な因子へ分ける。
+
+体の[標数](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) が正なら素数 $p$ である。$p$ の倍数を避ける理由は第3節で根の重複を調べると分かる。
 
 <a id="lem-fft33-auxiliary-length"></a>
 
@@ -140,7 +144,11 @@ $P$ の素因数は互いに異なり $\ell$ とも異なるので、それら�
 
 ## 3. 必要な根と独立配列の容量
 
-一まとまりの全ての補助長を一つの体に用意する。必要な長さの最小公倍数を $M$ とすれば、[原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の定義に従う原始 $M$ 乗根（$M$ 乗で初めて1に戻る元）の適切な冪からすべての根が得られる。$K(\zeta_M)$ は $K$ と $\zeta_M$ を含む最小の体（[単純拡大](../../../代数系/FLD/FLD1/index.md#def-fld1-simple-extension)）である。次数 $[E:K]$ は $E$ を $K$ 上のベクトル空間と見た次元を表す。ただし拡大次数が独立配列数を超えると、拡大体の座標が余り、費用が増えてしまう。
+一まとまりの全ての補助長を一つの体に用意する。必要な長さの最小公倍数を $M$ とすれば、[原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の定義に従う原始 $M$ 乗根（$M$ 乗で初めて1に戻る元）の適切な冪からすべての根が得られる。
+
+$K(\zeta_M)$ は $K$ と $\zeta_M$ を含む最小の体（[単純拡大](../../../代数系/FLD/FLD1/index.md#def-fld1-simple-extension)）である。
+
+次数 $[E:K]$ は $E$ を $K$ 上のベクトル空間と見た次元を表す。ただし拡大次数が独立配列数を超えると、拡大体の座標が余り、費用が増えてしまう。
 
 <a id="lem-fft33-extension-capacity"></a>
 
@@ -242,7 +250,21 @@ $$
 
 の列がある。補助座標を必要としないので復元条件も満たす。
 
-$F_d$ 自体は[等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation) である。原始 $d$ 乗根 $\omega$ に対し、$\omega^i=\omega^j$（$0\le i<j<d$）なら $\omega^{j-i}=1$ となり、原始根の条件に反する。従って節点は相異なる。$2d\le s_d<6d$、$E$ に原始 $s_d$ 乗根が存在するから[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) を $a=d,b=s_d,C=1$ として適用できる。得られる $F_d\oplus I$ の列は $O(d)$ 座標、長さ $O(1+\log t)$ である。
+$F_d$ 自体は[等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation) である。原始 $d$ 乗根 $\omega$ に対し、
+
+$$
+\omega^i=\omega^j,\qquad 0\le i<j<d
+$$
+
+なら $\omega^{j-i}=1$ となり、原始根の条件に反する。従って節点は相異なる。
+
+$2d\le s_d<6d$ であり、$E$ に原始 $s_d$ 乗根が存在する。[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) を
+
+$$
+a=d,\qquad b=s_d,\qquad C=1
+$$
+
+として適用できる。得られる $F_d\oplus I$ の列は $O(d)$ 座標、長さ $O(1+\log t)$ である。
 
 次に $b=b_a$ を固定し、原始 $b$ 乗根を $\eta$ とする。因子 $d\in D_a$ ごとに $\eta^{b/d}$ を $F_d$ の根として選ぶ。入力番号は $j\equiv\sum_d(b/d)u_d\pmod b$、出力番号は $k\equiv v_d\pmod d$ と取る（$0\le u_d,v_d<d$）。入力番号の一致を法 $d$ で見れば $(b/d)(u_d-u_d')\equiv0$ となり、$\gcd(b/d,d)=1$ なので $u_d=u_d'$。出力番号の一致条件も全ての $d$ で同じ剰余なら差が $b$ の倍数となる。組の個数はいずれも $b$ だから全単射である。
 
@@ -406,7 +428,22 @@ $$
 
 ここでは $e\le h\le N$ を用いた。
 
-[モノミアル層・せん断層・操作列](../FFT24/index.md#def-fft24-layer-word) の定義に従い、せん断層のブロックを $v$ で番号付けし、その長さを $2^{j_v}$ とすると $\sum_v2^{j_v}=S$、$j_v\le\log_2 S\le\log_2 C+t$ である。$U=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ のテンソル冪は整数0、1だけで構成されるので、体の素体を通じて $K$ 上の係数とみなせる。従って $e$ 個の基底座標ごとに独立に作用する。[せん断テンソル冪の対数指数上界](../FFT24/index.md#lem-fft24-shear-power) を各基底座標・各ブロックに適用し、全 $J$ 回分を足すと
+[モノミアル層・せん断層・操作列](../FFT24/index.md#def-fft24-layer-word) の定義に従い、せん断層のブロックを $v$ で番号付けし、その長さを $2^{j_v}$ とする。全体の座標数は $S$ なので、
+
+$$
+\sum_v2^{j_v}=S,\qquad
+j_v\le\log_2 S\le\log_2 C+t
+$$
+
+である。行列
+
+$$
+U=\begin{pmatrix}1&1\\0&1\end{pmatrix}
+$$
+
+のテンソル冪は整数0、1だけで構成されるので、体の素体を通じて $K$ 上の係数とみなせる。従って $e$ 個の基底座標ごとに独立に作用する。
+
+[せん断テンソル冪の対数指数上界](../FFT24/index.md#lem-fft24-shear-power) を各基底座標・各ブロックに適用し、全 $J$ 回分を足すと
 
 $$
 \begin{aligned}
@@ -479,7 +516,48 @@ $$
 <!-- solution-start -->
 ##### 詳細解答
 
-$10=2\cdot5$、$20=2^2\cdot5$、$32=2^5$ なので $M=2^5\cdot5=160$。標数3と互いに素である。[補助根の体拡大と格納容量](#lem-fft33-extension-capacity) の根の構成により原始160乗根 $\zeta$ を含む体で $\zeta^{16},\zeta^8,\zeta^5$ が各注文に対応する。例えば $\zeta^{16}$ の $j$ 乗が1となるのは $160\mid16j$、すなわち $10\mid j$ の場合だけである。$\zeta^8$ と $\zeta^5$ についても、それぞれ $160\mid8j$ と $160\mid5j$ を整数で約分すると $20\mid j$ と $32\mid j$ になる。長さ12を注文すると標数3では $X^{12}-1=(X^4-1)^3$。体には非零の冪零元がないから、$\xi^{12}=1$ なら $(\xi^4-1)^3=0$、従って $\xi^4=1$ となり、原始12乗根は存在しない。
+各長さの素因数分解は
+
+$$
+10=2\cdot5,\qquad 20=2^2\cdot5,\qquad 32=2^5
+$$
+
+なので $M=2^5\cdot5=160$。標数3と互いに素である。[補助根の体拡大と格納容量](#lem-fft33-extension-capacity) の根の構成により、原始160乗根 $\zeta$ を含む体で各注文に対応する根は
+
+$$
+\zeta^{16},\quad \zeta^8,\quad \zeta^5
+$$
+
+となる。例えば最初の根の位数を求めるとき、正の整数 $j$ について
+
+$$
+(\zeta^{16})^j=1
+\iff 160\mid16j
+\iff 10\mid j
+$$
+
+であるから位数は10となる。同様に残りの根についても
+
+$$
+160\mid8j\iff20\mid j,\qquad
+160\mid5j\iff32\mid j
+$$
+
+なので位数はそれぞれ20、32となる。
+
+長さ12を注文すると標数3では
+
+$$
+X^{12}-1=(X^4-1)^3
+$$
+
+である。体には非零の冪零元がないから、
+
+$$
+\xi^{12}=1\implies(\xi^4-1)^3=0\implies\xi^4=1
+$$
+
+となり、原始12乗根は存在しない。
 <!-- solution-end -->
 
 <a id="ex-fft33-a04"></a>
