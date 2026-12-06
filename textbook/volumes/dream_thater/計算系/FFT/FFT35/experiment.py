@@ -85,7 +85,9 @@ def main():
             x = [[Q(int((j, l) == (i, k))) for l in range(2)] for j in range(3)]
             assert repair(x, p, z) == [row[::-1] for row in x]
     x = [[Q(1), Q(2)], [Q(3), Q(4)], [Q(5), Q(6)]]
-    print('repair', repair(x, p, z))
+    repaired = repair(x, p, z)
+    assert repaired == [row[::-1] for row in x]
+    print('repair', repaired)
     for n in (16, 64, 256):
         x = [complex((j % 7)-3, (j % 5)-2) for j in range(n)]
         w = [cmath.exp(2j*math.pi*k/n) for k in range(n)]
