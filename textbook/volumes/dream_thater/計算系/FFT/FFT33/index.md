@@ -54,7 +54,7 @@ $$
 
 ## 2. 補助Fourier長を短い互いに素な因子から作る
 
-[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) では軸長 $a$ に対して $2a\le b\le6a$ のFourier長 $b$ が必要である。単純に $b$ を2冪などにすると操作列の長さが $O(\log a)$ になり得る。長さを $O(1+\log t)$ にしたいので、$b$ を短い互いに素な因子へ分ける。ここで体の[標数](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) が正なら素数 $p$ である。$p$ を割り切る長さではなく、$p$ と互いに素な長さを選ぶ理由は第3節で根の重複を調べると分かる。
+[使用中の補助座標を用いる一因子の操作列](../FFT26/index.md#lem-fft26-occupied-workspace) では軸長 $a$ に対して $2a\le b\le6a$ のFourier長 $b$ が必要である。単純に $b$ を2冪などにすると操作列の長さが $O(\log a)$ になり得る。長さを $O(1+\log t)$ にしたいので、$b$ を短い互いに素な因子へ分ける。ここで体の[標数](../../../代数系/FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) が正なら素数 $p$ である。$p$ の倍数を避け、$p$ と互いに素な長さを選ぶ理由は第3節で根の重複を調べると分かる。
 
 <a id="lem-fft33-auxiliary-length"></a>
 
@@ -176,7 +176,21 @@ $$
 M\le18t^2\prod_{i=1}^k b_{a_i}\le18t^2B^4.
 $$
 
-正標数では $M$ は標数と互いに素である。標数0も含め $M1_K\ne0$ が成立する。ここで $1_K$ は体の乗法単位元であり、$M1_K$ はその $M$ 回の和である。[分解体の存在](../../../代数系/FLD/FLD2/index.md#thm-fld2-splitting-field-existence) により $X^M-1$ の全根を含む体を取れる。多項式 $f(X)=X^M-1$ を変数 $X$ で形式微分すると $f'(X)=(M1_K)X^{M-1}$ となる。これは係数ごとに $X^j$ を $jX^{j-1}$ に移す代数的操作で、実数上の極限を必要としない。根 $\xi$ は $\xi^M=1$ より非零なので、$f'(\xi)=(M1_K)\xi^{M-1}\ne0$ である。[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) より相異なる根は $M$ 個である。
+正標数では $M$ は標数と互いに素である。標数0も含め $M1_K\ne0$ が成立する。ここで $1_K$ は体の乗法単位元であり、$M1_K$ はその $M$ 回の和である。[分解体の存在](../../../代数系/FLD/FLD2/index.md#thm-fld2-splitting-field-existence) により $X^M-1$ の全根を含む体を取れる。
+
+多項式 $f(X)=X^M-1$ を変数 $X$ で形式微分する。これは定数項を0に、各正次数の単項式 $a_jX^j$ を $(j1_K)a_jX^{j-1}$ に移す代数的操作で、実数上の極限を必要としない。ここでは
+
+$$
+f'(X)=(M1_K)X^{M-1}
+$$
+
+となる。根 $\xi$ は $\xi^M=1$ より非零なので、
+
+$$
+f'(\xi)=(M1_K)\xi^{M-1}\ne0
+$$
+
+である。[重根の形式微分判定](../../../代数系/FLD/FLD2/index.md#thm-fld2-repeated-root-gcd) より相異なる根は $M$ 個である。
 
 根全体は積と逆元に閉じ、1を含む。有限可換群なので[有限可換群の最大位数元](../../../代数系/FLD/FLD3/index.md#lem-fld3-maximal-order-element) により最大位数 $u$ の元を選ぶと全根が $X^u-1$ の根となる。次数による根の個数の上界から $M\le u$、その元の冪は全て元の根集合に属するから $u\le M$。従って $u=M$ の元 $\zeta_M$ が得られる。[原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の条件を満たす。
 
