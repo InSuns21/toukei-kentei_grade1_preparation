@@ -27,7 +27,7 @@ chapters:
     title: "Kummer列・Pic・Brauer・Tate twist"
   - id: ETO6
     path: textbook/volumes/dream_thater/代数系/ETO/ETO6
-    status: planned
+    status: completed
     title: "固有基底変換・滑らかな基底変換の主張と適用条件"
   - id: ETO7
     path: textbook/volumes/dream_thater/代数系/ETO/ETO7

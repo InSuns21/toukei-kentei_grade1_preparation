@@ -1,0 +1,26 @@
+id: "ETO6"
+title: "固有基底変換・滑らかな基底変換の主張と適用条件"
+volume: foundations
+status: supplementary
+prerequisites: [ETO5, CYC3]
+official_scope: []
+learning_objectives:
+  - 族の基底変換と係数の逆像を区別し高次直像と比較写像を構成する
+  - 固有基底変換と滑らかな基底変換の仮定および矢印の役割を判定する
+  - 固有射の高次直像の茎を幾何ファイバーのコホモロジーと同定する
+  - 射影直線の族で茎を計算し局所定数性との違いを説明する
+  - 開曲線の退化と標数pの係数による基底変換の失敗を検算する
+definitions:
+  - { id: ETO6-DEF-01, name: "エタール層の直像" }
+  - { id: ETO6-DEF-02, name: "エタール層の高次直像" }
+  - { id: ETO6-DEF-03, name: "エタールコホモロジーの基底変換写像" }
+theorems:
+  - { id: ETO6-THM-01, name: "固有基底変換定理" }
+  - { id: ETO6-PROP-01, name: "固有射の幾何ファイバーと茎の同定" }
+  - { id: ETO6-THM-02, name: "滑らかな基底変換定理" }
+canonical_examples: [有限個の点の族, 射影直線の族, 開曲線の退化, Artin–Schreier類]
+problem_patterns: [ETO6-A1, ETO6-A2, ETO6-A3, ETO6-A4, ETO6-B1, ETO6-B2, ETO6-B3, ETO6-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }

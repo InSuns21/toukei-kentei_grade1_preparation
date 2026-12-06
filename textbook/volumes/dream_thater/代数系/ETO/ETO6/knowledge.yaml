@@ -1,0 +1,39 @@
+chapter: ETO6
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO5, CYC3]
+# この章ではスキームのファイバー積による基底変換のみを扱う。
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+forward_references: []
+concepts:
+  - id: etale.direct-image
+    name: "エタール層の直像"
+    kind: definition
+    introduction: formal
+    requires: [etale.small-etale-site, etale.cover-sheaf-condition, algebraic-geometry.base-change]
+  - id: etale.higher-direct-image
+    name: "エタール層の高次直像"
+    kind: definition
+    introduction: formal
+    requires: [etale.direct-image, etale.etale-cohomology, category.derived-functor]
+  - id: etale.base-change-map
+    name: "エタールコホモロジーの基底変換写像"
+    kind: definition
+    introduction: formal
+    requires: [etale.higher-direct-image, algebraic-geometry.base-change]
+  - id: etale.proper-base-change
+    name: "固有基底変換定理"
+    kind: theorem
+    introduction: formal
+    requires: [etale.base-change-map, intersection-theory.proper]
+  - id: etale.fiber-stalk
+    name: "固有射の幾何ファイバーと茎の同定"
+    kind: proposition
+    introduction: formal
+    requires: [etale.proper-base-change, etale.geometric-stalk, etale.field-cohomology-comparison]
+  - id: etale.smooth-base-change
+    name: "滑らかな基底変換定理"
+    kind: theorem
+    introduction: formal
+    requires: [etale.base-change-map, algebraic-geometry.smooth-algebra]

@@ -56,9 +56,11 @@ for (const relPath of pagePaths) {
     ancestors: new Set(),
     source: scanSource && fs.existsSync(fullPath) ? fs.readFileSync(fullPath, 'utf8') : '',
     localAliases: new Map(),
+    contextualAliasBindings: new Map(),
   };
   if (fs.existsSync(knowledgePath)) {
     const doc = YAML.parse(fs.readFileSync(knowledgePath, 'utf8')) ?? {};
+    page.contextualAliasBindings = new Map(Object.entries(doc.contextual_alias_bindings ?? {}).map(([alias, id]) => [normalizeAlias(alias), String(id)]));
     page.prerequisites = [...new Set((doc.prerequisites ?? []).map(String))];
     page.forwardReferences = new Set((doc.forward_references ?? []).map(String));
     page.concepts = (doc.concepts ?? []).map((raw, order) => normalizeConcept(raw, id, order));
@@ -81,6 +83,21 @@ for (const relPath of pagePaths) {
 
 const ancestorCache = new Map();
 for (const page of pages.values()) page.ancestors = collectAncestors(page.id, new Set());
+
+// A chapter may explicitly select a meaning of a globally contextual alias.
+// Require an existing reachable owner; never waive unresolved dependencies.
+for (const page of pages.values()) {
+  for (const [alias, id] of page.contextualAliasBindings) {
+    const owners = aliasOwners.get(alias) ?? [];
+    if (!contextualAliases.has(alias) || !owners.some((owner) =>
+        owner.id === id && page.ancestors.has(owner.page.id))) {
+      findings.push({
+        severity: 'ERROR', file: page.knowledgeRel, line: 1,
+        message: `Invalid contextual_alias_bindings: ${alias} -> ${id} (must be a registered contextual alias and a reachable owner).`,
+      });
+    }
+  }
+}
 
 const baseAliasOwners = changed.base ? loadBaseAliasOwners(changed.base) : new Map();
 
@@ -222,6 +239,11 @@ function resolveAliasOwners(page, alias, owners, lineNumber) {
   const reachable = dedupeOwners(
     owners.filter((owner) => owner.page.id !== page.id && page.ancestors.has(owner.page.id))
   );
+  const boundId = page.contextualAliasBindings?.get(alias);
+  if (boundId) {
+    const bound = reachable.filter((owner) => owner.id === boundId);
+    if (bound.length === 1) return { status: 'resolved', owners: bound };
+  }
   if (reachable.length <= 1) return { status: reachable.length === 1 ? 'resolved' : 'unresolved', owners: reachable };
   return { status: 'ambiguous', owners: reachable };
 }
@@ -563,6 +585,11 @@ function runSelfTest() {
     if (!hasUnshadowedAmbiguousAlias(page, '特異点', '特異点', owners, 1, aliasMap, cache)) {
       failures.push('standalone ambiguous alias must remain detectable');
     }
+    page.contextualAliasBindings = new Map([['特異点', geoOwner.id]]);
+    const bound = resolveAliasOwners(page, '特異点', owners, 1);
+    if (bound.status !== 'resolved' || bound.owners[0].id !== geoOwner.id) failures.push('explicit contextual alias binding');
+    page.contextualAliasBindings.set('特異点', 'nonexistent');
+    if (resolveAliasOwners(page, '特異点', owners, 1).status !== 'ambiguous') failures.push('invalid binding must not resolve ambiguity');
   }
 
   if (failures.length) {
