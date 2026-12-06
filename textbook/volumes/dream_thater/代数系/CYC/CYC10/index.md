@@ -6,7 +6,7 @@
 
 ## 1. 複素次元から実次元へ
 
-複素座標 $z_j=x_j+iy_j$ の順序を使えば、複素 $d$ 次元の滑らかな空間に実 $2d$ 次元の向きを指定できます。ここで重要なのは座標を取り替えても向きが逆にならないことです。複素基底を実基底へ展開し、旧実基底に対する新実基底の座標列を並べた基底変換行列の行列式が正かどうかで判定します。
+複素座標 $z_j=x_j+iy_j$ の順序を使えば、複素 $d$ 次元の滑らかな空間に実 $2d$ 次元の向きを指定できます。ここで重要なのは座標を取り替えても向きが逆にならないことです。複素基底を実基底へ展開し、旧実基底に対する新実基底の座標列を並べた実基底の取り替えを表す行列の行列式が正かどうかで判定します。
 
 <a id="def-cyc10-complex-orientation"></a>
 
@@ -180,7 +180,15 @@ $V^{an}$ はコンパクトなので左側の $H_{2d}^{BM}(V^{an})$ は通常の
 以下の二つの比較事実を Fulton, §19.1（特に固有射との両立および Lemma 19.1.3）から用います。
 
 - [固有射のサイクルの押し出し](../CYC3/index.md#def-cyc3-push)を用いると、射影スキーム間の固有射 $g:T\to X$ とサイクル $z$ について $c_X(g_*z)=g_*c_T(z)$。等次元の支配射では一般点上の写像度が関数体の拡大次数に等しく、次元が落ちれば像の閉部分の該当ホモロジーが消え、そこを経由する押し出しが零になります。
-- 整な射影多様体 $T$ から滑らかな射影曲線 $B$ への支配射 $f$ に対し、点 $b$ のファイバーの基本サイクルを $[T_b]$ とすると、その $T$ 内のホモロジー類は $f^*\eta_b\frown[T]_{\mathrm{top}}$ です。ここで $\eta_b\in H^2(B^{an})$ は点の双対類（[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の逆で点のホモロジー類を移したもの）であり、$f^*$ は解析化した射によるコホモロジーの引き戻し、$\frown$ は[cap積](../../../幾何系/ATOP/ATOP35/index.md#def-atop35-cap)です。非被約ファイバーも長さの係数を持ちます。局所モデル $t=z^m$ では小円上の写像が $m$ 回巻くため係数 $m$ が現れます。一般の特異ファイバーについての比較補題は引用とし、次の降下の論証を示します。
+- 整な射影多様体 $T$ から滑らかな射影曲線 $B$ への支配射 $f$ に対し、点 $b$ のファイバーの基本サイクルを $[T_b]$ とすると、その $T$ 内のホモロジー類は
+
+  $$
+  f^*\eta_b\frown[T]_{\mathrm{top}}
+  $$
+
+  です。ここで $\eta_b\in H^2(B^{an})$ は点の双対類（[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の逆で点のホモロジー類を移したもの）であり、$f^*$ は解析化した射によるコホモロジーの引き戻し、$\frown$ は[cap積](../../../幾何系/ATOP/ATOP35/index.md#def-atop35-cap)です。
+
+  非被約ファイバーも長さの係数を持ちます。局所モデル $t=z^m$ では小円上の写像が $m$ 回巻くため係数 $m$ が現れます。一般の特異ファイバーについての比較補題は引用とし、次の降下の論証を示します。
 
 <a id="thm-cyc10-rational-descent"></a>
 
@@ -264,7 +272,15 @@ $$
 
 ### 4.1 Gysin写像はどちらの次元を下げるか
 
-滑らかな複素射影多様体 $Y$ の滑らかな閉部分 $S$ の一定の複素余次元を $r$ とします。まず $r>0$ の場合を考えます。位相側では法方向の実次元 $2r$ を使います。[部分多様体の相対双対類](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)は小さな法円板で評価が1となる類 $u_i\in H^{2r}(Y^{an},Y^{an}\setminus S^{an})$ を与えます。射影スキームからの射 $f:T\to Y$ を取り、$T_S=S\times_Y T$ とします。この射に沿って相対類を引き戻し、その後に cap 積を取ります。
+滑らかな複素射影多様体 $Y$ の滑らかな閉部分 $S$ の一定の複素余次元を $r$ とします。まず $r>0$ の場合を考えます。位相側では法方向の実次元 $2r$ を使います。[部分多様体の相対双対類](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)は小さな法円板で評価が1となる類
+
+$$
+u_i\in H^{2r}(Y^{an},Y^{an}\setminus S^{an})
+$$
+
+を与えます。
+
+射影スキームからの射 $f:T\to Y$ を取り、$T_S=S\times_Y T$ とします。この射に沿って相対類を引き戻し、その後に cap 積を取ります。
 
 支持付きcap積は相対コホモロジー類と局所有限ホモロジーの組から閉集合上の局所有限ホモロジー類を作る演算であり、ここでは Fulton, §19.1 の演算と自然性を使います。ここでは $f^{-1}(S^{an})=T_S^{an}$ なので、相対コホモロジーの引き戻しの型は
 
@@ -507,7 +523,15 @@ $\mathbb P^2$ 上の直線 $L$ の二重化 $D$ と $L$ は同じ点集合を持
 <!-- solution-start -->
 **詳細解答**
 
-$L$ の生成点で局所方程式を $u=0$ とすれば $D$ は $u^2=0$ です。$D$ の生成点の局所環は $R/(u^2)$（$R=\mathcal O_{\mathbb P^2,\eta_L}$、$u$ はその一様化元）です。$0\subset (u)/(u^2)\subset R/(u^2)$ の二つの商はともに剰余体 $R/(u)$ と同型なので長さ2です。[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)は $[D]=2[L]$。定義から $\operatorname{cl}([D])=2h$、$\operatorname{cl}([L])=h$ です。
+$L$ の生成点で局所方程式を $u=0$ とすれば $D$ は $u^2=0$ です。$R=\mathcal O_{\mathbb P^2,\eta_L}$（$\eta_L$ は直線の生成点）と置きます。$u$ はその局所方程式であり、$D$ の生成点の局所環は $R/(u^2)$ です。組成列
+
+$$
+0\subset (u)/(u^2)\subset R/(u^2)
+$$
+
+の二つの商はともに剰余体 $R/(u)$ と同型なので長さ2です。
+
+[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)は $[D]=2[L]$。定義から $\operatorname{cl}([D])=2h$、$\operatorname{cl}([L])=h$ です。
 
 [積との両立](#thm-cyc10-ring-map)によって $D$ と $M$ の交叉類の像は $2h^2$、$L$ と $M$ では $h^2$ です。基本類への評価はそれぞれ2と1。位相空間が同じでもサイクルの係数を落とせないと分かります。
 <!-- solution-end -->
@@ -543,7 +567,9 @@ $X=\mathbb P^1\times\mathbb P^1$ とし、$A=[P\times\mathbb P^1]$、$B=[\mathbb
 <!-- solution-start -->
 **詳細解答**
 
-$A,B$ はそれぞれ一方の点の逆像です。法円板は対応する因子の小円板なので、[相対双対類の復元](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)から $\operatorname{cl}(A)=u$、$\operatorname{cl}(B)=v$ です。[射影直線のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では $h^2=0$ なので[cup積の自然性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-naturality)から $u^2=v^2=0$。二つの因子は一点で横断し、[複素向きの整合性](#prop-cyc10-orientation)で符号は正なので、[横断交叉とcup積の一致](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-geometric-intersection)により $uv$ の評価は1です。
+$A,B$ はそれぞれ一方の点の逆像です。法円板は対応する因子の小円板なので、[相対双対類の復元](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)から $\operatorname{cl}(A)=u$、$\operatorname{cl}(B)=v$ です。
+
+[射影直線のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では $h^2=0$ なので[cup積の自然性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-naturality)から $u^2=v^2=0$。二つの因子は一点で横断し、[複素向きの整合性](#prop-cyc10-orientation)で符号は正なので、[横断交叉とcup積の一致](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-geometric-intersection)により $uv$ の評価は1です。
 
 [積との両立](#thm-cyc10-ring-map)により
 
