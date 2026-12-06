@@ -1,0 +1,26 @@
+id: M3T9
+title: "compressible／incompressible torusとJSJの位置付け"
+volume: foundations
+status: supplementary
+prerequisites: [M3T4, M3T6, M3T8]
+official_scope: []
+learning_objectives:
+  - 内部トーラスの圧縮円板と基本群の単射性を結び付けられる
+  - 充実トーラスと3次元トーラスの包含を巻き数で判定できる
+  - トーラス切断と境界平行性を具体例で説明できる
+  - JSJ定理の仮定・極小性・二種類の部分を説明できる
+  - JSJ分解と幾何化および有限時間消滅の違いを区別できる
+definitions:
+  - { id: M3T9-DEF-01, name: "圧縮可能トーラス・非圧縮トーラス" }
+  - { id: M3T9-DEF-02, name: "境界平行なトーラス" }
+  - { id: M3T9-DEF-03, name: "アトロイダル多様体" }
+  - { id: M3T9-DEF-04, name: "Seifert 繊維多様体" }
+theorems:
+  - { id: M3T9-PROP-01, name: "トーラスの非圧縮性と基本群の単射性" }
+  - { id: M3T9-THM-01, name: "JSJ トーラス分解" }
+canonical_examples: [充実トーラスの圧縮円板, 3次元トーラスの非圧縮トーラス, トーラスと区間の積]
+problem_patterns: [M3T9-A1, M3T9-A2, M3T9-A3, M3T9-A4, M3T9-B1, M3T9-B2, M3T9-B3, M3T9-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
