@@ -1,7 +1,7 @@
 chapter: ETO9
 scope: dream-theater
 coverage: complete
-prerequisites: [ETO8, ATOP36]
+prerequisites: [ETO8, CYC10]
 forward_references: []
 concepts:
   - id: etale.cup-product-properties
@@ -39,8 +39,13 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [etale.first-chern, etale.poincare-duality, etale.cup-product-properties]
+  - id: etale.cycle-trace-evaluation
+    name: "サイクル類とトレースの評価公式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.cycle-class-map, etale.poincare-duality]
   - id: etale.diagonal-class-expansion
     name: "エタール対角類の双対基底展開"
     kind: proposition
     introduction: formal
-    requires: [etale.cycle-class-map, etale.exterior-product-sign, etale.poincare-duality]
+    requires: [etale.cycle-trace-evaluation, etale.exterior-product-sign, etale.poincare-duality]
