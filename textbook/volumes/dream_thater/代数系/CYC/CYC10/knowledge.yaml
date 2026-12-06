@@ -19,12 +19,19 @@ concepts:
     introduction: formal
     introduction_aliases: ["命題（複素向きの整合性）"]
     requires: [intersection-theory.cyc-complex-orientation, atop.complementary-transverse-intersection-sign]
+  - id: intersection-theory.cyc-locally-finite-homology
+    name: 局所有限ホモロジー
+    kind: definition
+    introduction: formal
+    aliases: ["Borel–Mooreホモロジー"]
+    introduction_aliases: ["定義（局所有限ホモロジー）"]
+    requires: []
   - id: intersection-theory.cyc-complex-fundamental-class
     name: 複素サイクルの基本類
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（複素サイクルの基本類）"]
-    requires: [intersection-theory.cyc-complex-orientation, atop.fundamental-class-existence, intersection-theory.cycle, complex-algebraic-geometry.analytification-functor]
+    requires: [intersection-theory.cyc-locally-finite-homology, intersection-theory.cyc-complex-orientation, atop.fundamental-class-existence, intersection-theory.cycle, complex-algebraic-geometry.analytification-functor]
   - id: intersection-theory.cyc-fundamental-extension
     name: 特異部分を越える基本類の延長
     kind: theorem
