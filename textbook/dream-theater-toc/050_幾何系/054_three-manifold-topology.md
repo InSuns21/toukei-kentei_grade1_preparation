@@ -12,3 +12,4 @@
 9. [M3T9 compressible／incompressible torusとJSJの位置付け](textbook/volumes/dream_thater/幾何系/M3T/M3T9/index.md)
 10. [M3T10 首の切断・球でcap・連結和の逆操作](textbook/volumes/dream_thater/幾何系/M3T/M3T10/index.md)
 11. [M3T11 単連結・H2・pi2とS2掃引族への位相的準備](textbook/volumes/dream_thater/幾何系/M3T/M3T11/index.md)
+12. [M3T12 手術後消滅から初期多様体の連結和を復元し単連結で結論](textbook/volumes/dream_thater/幾何系/M3T/M3T12/index.md)

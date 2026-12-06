@@ -1,0 +1,24 @@
+id: M3T12
+title: "手術後消滅から初期多様体の連結和を復元し単連結で結論"
+volume: foundations
+status: supplementary
+prerequisites: [M3T7, M3T10, M3T11]
+official_scope: []
+learning_objectives:
+  - 有限消滅記録の操作と廃棄成分を区別できる
+  - 各段階の連結和を保存する不変量から復元公式を証明できる
+  - 成分数と切断数から非分離切断数を計算できる
+  - 自由積への因子の単射性から単連結性の保存を示せる
+  - 廃棄成分の分類を仮定した球面への復元を証明し循環論法を避けられる
+definitions:
+  - { id: M3T12-DEF-01, name: "有限消滅記録" }
+theorems:
+  - { id: M3T12-THM-01, name: "有限消滅記録からの連結和復元" }
+  - { id: M3T12-THM-02, name: "単連結な初期多様体の消滅記録" }
+  - { id: M3T12-THM-03, name: "有限消滅から球面への条件付き復元" }
+canonical_examples: [球面と円周の積の消滅, 赤道切断, 実射影空間の廃棄]
+problem_patterns: [M3T12-A1, M3T12-A2, M3T12-A3, M3T12-A4, M3T12-B1, M3T12-B2, M3T12-B3, M3T12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
