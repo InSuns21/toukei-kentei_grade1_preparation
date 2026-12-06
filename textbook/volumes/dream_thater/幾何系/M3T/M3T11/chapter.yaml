@@ -1,0 +1,24 @@
+id: M3T11
+title: "単連結・H2・pi2とS2掃引族への位相的準備"
+volume: foundations
+status: supplementary
+prerequisites: [M3T4, ATOP36, HTOP7]
+official_scope: []
+learning_objectives:
+  - 単連結閉向き付き3多様体の整数ホモロジーを双対性と普遍係数定理から導ける
+  - Hurewicz定理を次数2と3に順次適用できる
+  - 基点付き2球面掃引族を構成し第三ホモトピー群との対応を説明できる
+  - 各時刻の零ホモトピーと族全体の非自明性を区別できる
+definitions:
+  - { id: M3T11-DEF-01, name: "基点付き2球面掃引族" }
+theorems:
+  - { id: M3T11-THM-01, name: "単連結閉3多様体の整数ホモロジー" }
+  - { id: M3T11-THM-02, name: "単連結閉3多様体の第二・第三ホモトピー群" }
+  - { id: M3T11-THM-03, name: "基点付き2球面掃引族と第三ホモトピー群" }
+  - { id: M3T11-COR-01, name: "単連結閉3多様体の非自明な2球面掃引族" }
+canonical_examples: [標準3球面の掃引, 自明な球面写像族, 非コンパクトな球面と直線の積]
+problem_patterns: [M3T11-A1, M3T11-A2, M3T11-A3, M3T11-A4, M3T11-B1, M3T11-B2, M3T11-B3, M3T11-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
