@@ -1,7 +1,7 @@
 # DREAM THEATER 有限Fourier変換・高速アルゴリズム・計算量の最適対数指数（FFT1〜FFT36）
 
 構成確定日: 2026-11-28 JST  
-状態: **進行中・全36講の設計確定**（既存前提およびEOM横断講を含まない）。FFT1〜36の教材を実装。全予定講義は終了。系列横断の再現検証・公開確認の残作業は末尾に記載。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
+状態: **done（全36講の実装・個別追跡監査・教材系列横断監査・公開確認完了）**（既存前提およびEOM横断講を含まない）。外部研究の独立受入は別判定（第8節）。進捗の正本は `textbook/dream-theater-series/FFT.yaml`。  
 系列ID: FFT（実装前に全章IDと配置を再照合）。分類: 計算系・独立研究講読。
 
 ## 1. 中心問いと到達点
@@ -144,4 +144,101 @@
 
 - 全36講の予定教材を実装。FFT36 は原稿の定理・補題と担当講の対応、固定コミット a6ec047dee309f5e1348a0815e3249617edf8870 の比較命題・解答モジュール・許容公理・scope のソース照合、乗算下界への移送の独立再計算、モデル比較、端点の反例を担当する。
 - 公開形式化の実際の推移的依存公理、sorryAx の有無、固定版の再ビルド・Comparator 実行・独立 kernel の受入は未確認。公開原稿の全証明・companion の全入力の独立再計算と外部査読完了も未確認。多項式乗算の下界は scope 上未形式化、Walsh 安定性の形式化は未確認。未確認事項を実施済みとしない。
-- PLAN は引き続き plans_progress に置く。第6節の系列横断監査および公開確認の完了が確認できた後にのみ plan_done へ移す。次の予定講義はない。
+- FFT36実装時点ではPLANをplans_progressに保持した。第6節の系列横断監査および公開確認は第8節に記録する。次の予定講義はない。
+
+
+## 8. 系列横断査読・完了記録（2026-12-07 JST）
+
+対象基点: `afdc6727bed9d4bae514515ed00300a112183457`（FFT36の追跡監査マージ後）。全36件の追跡監査PRの本文と merged 状態を取得し、最終版の本文blob SHAを基点の実ファイルと照合した。35件は各PRのheadから取得、FFT13は旧headが404のためPR #5081の files API の最終blobで照合し、36/36一致。以下の監査記録の主要証明・全演習詳細解答の再計算と修正後の別観点再読を再利用する。本横断作業は同一ChatGPT担当者による適用条件・証明責務・公開状態の照合であり、全36講を今回あらためて全件再証明したことや第三者独立査読を意味しない。
+
+| 講義 | マージ済み個別追跡監査 | A/B/C | 詳細解答数 |
+| --- | --- | --- | --- |
+| FFT1 | [#4994](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/4994) | 4/4/1 | 9 |
+| FFT2 | [#5006](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5006) | 4/4/1 | 9 |
+| FFT3 | [#5011](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5011) | 4/3/1 | 8 |
+| FFT4 | [#5018](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5018) | 4/3/1 | 8 |
+| FFT5 | [#5026](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5026) | 4/3/1 | 8 |
+| FFT6 | [#5033](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5033) | 4/3/1 | 8 |
+| FFT7 | [#5041](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5041) | 4/3/1 | 8 |
+| FFT8 | [#5051](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5051) | 4/3/1 | 8 |
+| FFT9 | [#5057](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5057) | 4/3/1 | 8 |
+| FFT10 | [#5060](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5060) | 4/3/1 | 8 |
+| FFT11 | [#5068](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5068) | 4/3/1 | 8 |
+| FFT12 | [#5076](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5076) | 4/3/1 | 8 |
+| FFT13 | [#5081](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5081) | 4/3/1 | 8 |
+| FFT14 | [#5092](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5092) | 4/3/1 | 8 |
+| FFT15 | [#5098](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5098) | 4/3/1 | 8 |
+| FFT16 | [#5108](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5108) | 4/3/1 | 8 |
+| FFT17 | [#5114](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5114) | 4/3/1 | 8 |
+| FFT18 | [#5123](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5123) | 4/3/1 | 8 |
+| FFT19 | [#5133](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5133) | 4/3/1 | 8 |
+| FFT20 | [#5141](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5141) | 4/3/1 | 8 |
+| FFT21 | [#5148](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5148) | 4/4/1 | 9 |
+| FFT22 | [#5156](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5156) | 4/4/1 | 9 |
+| FFT23 | [#5165](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5165) | 4/3/1 | 8 |
+| FFT24 | [#5171](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5171) | 4/4/1 | 9 |
+| FFT25 | [#5181](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5181) | 4/3/1 | 8 |
+| FFT26 | [#5191](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5191) | 4/4/1 | 9 |
+| FFT27 | [#5203](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5203) | 4/4/1 | 9 |
+| FFT28 | [#5210](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5210) | 4/4/1 | 9 |
+| FFT29 | [#5219](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5219) | 4/4/1 | 9 |
+| FFT30 | [#5225](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5225) | 4/3/1 | 8 |
+| FFT31 | [#5231](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5231) | 4/4/1 | 9 |
+| FFT32 | [#5241](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5241) | 4/4/1 | 9 |
+| FFT33 | [#5249](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5249) | 4/4/1 | 9 |
+| FFT34 | [#5257](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5257) | 4/4/1 | 9 |
+| FFT35 | [#5266](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5266) | 4/4/1 | 9 |
+| FFT36 | [#5277](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5277) | 4/4/1 | 9 |
+
+全36講の実本文にA144/B123/C36、計303題・303詳細解答（最低288題以上）。36組の index.md / chapter.yaml / knowledge.yaml が実在し、全36講のmanifest statusはcompleted、科目別公開目次はFFT1〜36を通算順に掲載。既存の依存は下記の接続および現行mainの構造・knowledge DAG検証で照合した。
+
+### 原稿の証明責務台帳（固定版）
+
+原稿のTeX（intro/geometry/quotient/repair/kernel/binary/layers/packing/grids）を公開リポジトリ [a6ec047d](https://github.com/mathcommunity/oai-math-revised/tree/a6ec047dee309f5e1348a0815e3249617edf8870) で取得し、27の定理・補題・命題・系のラベルを担当講の実在anchorと照合した。以下は原稿の責務と教材の対応であり、外部入力の独立証明受入を認定する表ではない。
+
+| 原稿の結果・ラベル | 担当講・主な結果anchor |
+| --- | --- |
+| Thm 1.1 `thm:main` | FFT34#thm-fft34-fourier-exponent |
+| Thm 1.2 `bch:uniform-robust` | FFT13#thm-fft13-robust |
+| Thm 2.1 `geo:spectrum` | FFT7#thm-fft7-spectral-plane |
+| Thm 2.2 `geo:saturation` | FFT8#thm-fft8-rectangle-upper, FFT10#thm-fft10-character-price |
+| Lemma 2.3 `geo:swap` | FFT9#lem-fft9-two-phase-swap |
+| Prop 2.4 `geo:first-phase` | FFT10#prop-fft10-first-phase |
+| Lemma 3.1 `bch:projected-list` | FFT11#lem-fft11-projected-list |
+| Lemma 3.2 `bch:quotient-test` | FFT12#lem-fft12-batch-quotient |
+| Lemma 3.3 `bch:time-expansion` | FFT13#lem-fft13-time-expansion |
+| Thm 4.1 `thm:repair` | FFT19#thm-fft19-simultaneous-repair |
+| Lemma 4.2 `lem:count-predict` | FFT15#lem-fft15-integral-interpolation |
+| Lemma 4.3 `lem:matrix-root` | FFT16#lem-fft16-matrix-evaluation |
+| Lemma 4.4 `lem:hermite-repair` | FFT18#lem-fft18-full-rate-hermite-repair |
+| Cor 4.5 `cor:swap-repair` | FFT19#cor-fft19-odd-swaps |
+| Thm 5.1 `thm:kernel` | FFT22#thm-fft22-prime-radix |
+| Prop 5.2 `prop:binary-template` | FFT23#thm-fft23-normalized-circuit, #thm-fft23-walsh-stability |
+| Lemma 6.1 `lem:shear` | FFT24#lem-fft24-shear-power |
+| Lemma 6.2 `up:newton-lemma` | FFT25#lem-fft25-newton-factorization |
+| Lemma 6.3 `up:toeplitz` | FFT26#lem-fft26-occupied-workspace |
+| Lemma 6.4 `up:fibers` | FFT27#lem-fft27-axis-synchronization |
+| Thm 7.1 `thm:conv` | FFT32#thm-fft32-polynomial-multiplication |
+| Lemma 7.2 `poly:lem:descent-jet-cost` | FFT30#lem-fft30-jet-multiplication, #lem-fft30-polynomial-shift |
+| Lemma 7.3 `poly:lem:descent-prime` | FFT31#lem-fft31-prime-binomial |
+| Lemma 7.4 `poly:lem:descent-deform` | FFT32#lem-fft32-split-block |
+| Cor 7.5 `cor:toe` | FFT32#cor-fft32-fixed-convolution |
+| Thm 8.1 `up:grid` | FFT33#thm-fft33-geometric-grid-bound |
+| Cor 8.2 `cor:conv-exponent` | FFT34#cor-fft34-convolution-exponent |
+
+### 適用条件・依存接続の横断確認
+
+- FFT1–6 → FFT13/34：FFT2の群指数・分裂条件と文字表を使う。群の位数が体で可逆で原始根が存在すること、順逆の正規化を区別。FFT5の二入力線形回路とFFT6の係数制限つき古典下界を混同しない。
+- FFT7–13：companionの `thm:flats`（任意の体上の任意正整数次元のspectral flat存在）を固定版intro.texで確認。FFT7はMMX8–10の共通ラベル・整合価格・合同不変価格と平面半周長へ接続し、原稿の `geo:spectrum` の四条件を扱う。2地点のrankから多地点の同一スペクトル点の存在を自動推論しない。FFT12のACOMP22/AG1-07と行空間商、FFT13のfeedback・全体の階数/support予算を接続。通常回路の狭義下三角状態行列Cに対し C^s=0 なので (I−C)Σ C^r=I。補正を零とする特殊化で一括下界を得る（個別下界の単純和ではない）。
+- FFT14–23：HDP1の集中評価を整数countへ適用し、FFT15の整数補間は標数に依存する除算を避ける。FFT16はSQC5の円分拡大を使い、FFT17–19は例外を既知の集合として復元し全入力で厳密な結果を得る。FFT22は固定素数・固定余裕の定数と有限自由拡大からの降下を扱い、FFT23は正規化Walshの限定された係数・丸めモデルを扱う。小規模予測修復実験を漸近節約・安定性一般化の証明にしない。
+- FFT24–34：標数2での別radix、FFT25の等比点の相異性、FFT26のACOMP21/MMX6の切断環・補助座標復元、FFT27の同期を前提としてFFT28–32のpacking・標数別split・再帰を接続する。FFT29のFLD3を根の選択に使う。FFT33はFFT27/32を前提とし、FFT34はFFT13/33を合わせるので一般Fourier上界を先に用いて乗算上界を循環証明しない。FFT34/36の乗算下界は形式係数を計算する除算なし回路に限る。n≥8で m≥n/4 かつ 2m−1≤n、整数chirpの b(i)+b(−j)−b(i−j)=ij、全入力の一次成分抽出により cJn√(log₂ n)/(4√3) の下界。小さいnは異なる次数・ブロックの単項式supportによる J(2n−1) 個の出力から補う。対数指数1/2と端点上界は別。
+- FFT35→36：有限長の観測は研究の一様上界とは別。FFT36はFML5–7の命題・証拠・kernelの区別を使い、外部研究結果を他の計算モデルへ無条件に移さない。
+
+### 実験・形式化・公開
+
+- FFT35 experiment.py（blob `39317b44d8ea0ccfd21b489d6325cdc61f04a557`）をGitHub取得内容からローカルに復元し、git hash-objectで同じblob SHAを確認してPython実行。全assert成功：NTT4/8/16と逆変換、法17の畳み込み (4,13,5,15)、6基底と具体入力の修復 ((2,1),(4,3),(6,5))。複素DFT長16/64/256の直接法との差は最大2.85e−13、往復差は最大2.0e−15（両方1e−8未満）。新方式全体の実装・性能検証ではない。
+- FFT36の固定版 Lean ソース・scope note・toolchain・Mathlib revisionを再取得。ExactFourier.jsonの比較対象は OAI.ExactFourier.main_theorem、fourierComplexity、batchedFourierComplexity の3件。integralConvolutionBound は別定理でこの比較対象に含まれない。family 379/130 の公開scope上、多項式乗算の下界は未形式化、Walsh安定性は未確認。許容公理と実際の使用公理は別。FFT34/36の下界移送の教材内検算は別に実施。
+- FFT36 #5277 初回math-layout検査の3件を段落・別行数式で補正し、最終head `4ece4af058d669a627a0cfa0e0011f950be11354` の教材・Pages組立・演習・用語・概念CIは全5件成功。mainの後続コミット `4a3e11aafcf88a7c22cd38a76976cefc71f32f57` はFFT本文を変更せず、[Validate textbook](https://github.com/InSuns21/toukei-kentei_grade1_preparation/actions/runs/47704909010) で公開目次・routing・構造・knowledge DAG・数学・形式参照の全体検証成功。[Pages](https://github.com/InSuns21/toukei-kentei_grade1_preparation/actions/runs/47704909091) は全体組立、deploy、変更公開パスsmoke test成功。先行deployのキャンセルは後続mainで解消。実ブラウザ目視と全36ページの個別HTTP再取得は未実施。
+- 残る外部研究検証: 実際の推移的公理出力、sorryAxの有無、外部Leanのクリーン再ビルド、Comparator・独立kernelの実行、原論文とcompanion全証明の独立再構成・第三者査読完了は未確認。これらは教材に境界として明記し、独立した外部研究受入を教材完了と同一視しない。第5節の範囲・未確認事項の記録は維持する。
+
+第6節の系列横断確認を以上の範囲で完了し、教材PLANをplan_doneへ移動する。全36講完了のmanifestのplan参照を同時更新する。共通ルーターは汎用のまま、公開目次・本文・既存依存は変更しない。移動PRのCIで最終確認する。次の予定講義はない。

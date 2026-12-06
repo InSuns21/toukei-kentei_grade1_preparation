@@ -1,7 +1,7 @@
 version: 1
 id: FFT
 title: "有限Fourier変換・高速アルゴリズム・計算量の最適対数指数"
-plan: textbook/plans_progress/DREAM_THEATER_FINITE_FOURIER_TRANSFORM_COMPLEXITY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_FINITE_FOURIER_TRANSFORM_COMPLEXITY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - id: FFT1
