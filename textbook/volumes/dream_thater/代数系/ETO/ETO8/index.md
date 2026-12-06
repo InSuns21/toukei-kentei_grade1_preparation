@@ -37,9 +37,9 @@ $$
 >
 > アーベル群の逆系 $(A_n,u_n)_{n\ge1}$ が Mittag–Leffler 条件を満たすとは、各 $n$ に対してある $N\ge n$ が存在し、全ての $m\ge N$ について
 
-$
+$$
 \operatorname{im}u_{n,m}=\operatorname{im}u_{n,N}
-$
+$$
 
 > が成立することをいう。
 <!-- formal-statement-end -->
@@ -63,14 +63,14 @@ $
 >
 > アーベル群の逆系 $(A_n,u_n)_{n\ge1}$ について準同型 $D_A$ と群 $\varprojlim^1 A_n$ を
 
-$
+$$
 D_A:\prod_n A_n\longrightarrow\prod_n A_n,
 \qquad (a_n)\longmapsto(a_n-u_n(a_{n+1}))_n,
 $$
 
-$
+$$
 \varprojlim\nolimits^1 A_n=\operatorname{coker}D_A
-$
+$$
 
 > とする。この余核は逆極限関手の一次右導来関手に一致する。
 <!-- formal-statement-end -->
@@ -88,7 +88,7 @@ $
 >
 > アーベル群の可算逆系 $(A_n,u_n)_{n\ge1}$ が Mittag–Leffler 条件を満たせば
 
-$
+$$
 \varprojlim\nolimits^1 A_n=0.
 $$
 <!-- formal-statement-end -->
@@ -134,9 +134,9 @@ $$
 >
 > 各段の短完全列 $0\to A_n\to B_n\to C_n\to0$ が逆系の遷移写像と可換であり、$(A_n)$ が Mittag–Leffler 条件を満たすとする。このとき
 
-$
+$$
 0\to\varprojlim A_n\to\varprojlim B_n\to\varprojlim C_n\to0
-$
+$$
 
 > は完全である。
 <!-- formal-statement-end -->
@@ -172,14 +172,14 @@ $X$ を $K$ 上のスキームとします。[エタールコホモロジー](..
 >
 > $X$ を標数 $p$ の代数閉体上のスキーム、$\ell$ を $p$ と異なる素数、$i\ge0$ とする。$r=0,1,-1$ について、上記の係数還元写像を用いて
 
-$
+$$
 H^i(X,\mathbb Z_\ell(r))=\varprojlim_n H^i_{\mathrm{et}}(X,R_n(r)),
 $$
 
-$
+$$
 H^i(X,\mathbb Q_\ell(r))=
 H^i(X,\mathbb Z_\ell(r))\otimes_{\mathbb Z_\ell}\mathbb Q_\ell
-$
+$$
 
 > とする。$r=0$ は通常の定数係数を表す。
 <!-- formal-statement-end -->
@@ -201,11 +201,11 @@ $\mathbb Z_\ell$ の作用は、互換列 $z=(z_n)$ とコホモロジー類の�
 >
 > アーベル群のコチェイン複体の可算逆系 $(C_n^\bullet)$ と整数 $i$ に対して
 
-$
+$$
 0\to\varprojlim\nolimits^1 H^{i-1}(C_n^\bullet)
 \to H^i(R\varprojlim C_n^\bullet)
 \to\varprojlim H^i(C_n^\bullet)\to0
-$
+$$
 
 > が自然に完全である。
 <!-- formal-statement-end -->
@@ -249,14 +249,14 @@ $H^1$ の構造を知るために直線束を利用します。$\operatorname{Pi
 >
 > 上記の $C/k$ と $\ell\ne p$、$n\ge1$ に対して、$R_n(1)=\mu_{\ell^n}$ について自然な同型
 
-$
+$$
 H^0_{\mathrm{et}}(\bar C,R_n(1))=\mu_{\ell^n}(K),
 $$
 
-$
+$$
 H^1_{\mathrm{et}}(\bar C,R_n(1))=J(K)[\ell^n],
 \qquad H^2_{\mathrm{et}}(\bar C,R_n(1))\simeq R_n
-$
+$$
 
 > があり、$i\ge3$ では $H^i_{\mathrm{et}}(\bar C,R_n(1))=0$ である。次数2の同型は直線束の Chern 類をその次数の剰余へ送る。さらに $J(K)[\ell^n]\simeq R_n^{2g}$ である。
 <!-- formal-statement-end -->
@@ -294,14 +294,14 @@ $\ell^n$ 倍で零となる点を各段に取り、$\ell$ 倍によって前の�
 >
 > $J$ を上記の曲線の Jacobian とする。$\ell\ne p$ に対して
 
-$
+$$
 T_\ell J=\varprojlim_n J(K)[\ell^n],
 \qquad u_n=[\ell],
 $$
 
-$
+$$
 V_\ell J=T_\ell J\otimes_{\mathbb Z_\ell}\mathbb Q_\ell
-$
+$$
 
 > とする。
 <!-- formal-statement-end -->
@@ -317,23 +317,23 @@ $
 >
 > $C/k$ を滑らかな幾何的連結射影曲線、$g$ を種数、$J$ を Jacobian、$\ell\ne p$ とする。このとき
 
-$
+$$
 H^1(\bar C,\mathbb Z_\ell(1))\simeq T_\ell J
 \simeq\mathbb Z_\ell^{2g},
 $$
 
-$
+$$
 H^1(\bar C,\mathbb Q_\ell(1))\simeq V_\ell J.
-$
+$$
 
 > 最初の同型および有理係数での比較は Galois 作用と可換である。定数係数の群は
 
-$
+$$
 H^0(\bar C,\mathbb Q_\ell)=\mathbb Q_\ell,
 \qquad H^2(\bar C,\mathbb Q_\ell)\simeq\mathbb Q_\ell(-1),
 $$
 
-$
+$$
 \dim_{\mathbb Q_\ell}H^1(\bar C,\mathbb Q_\ell)=2g,
 \qquad H^i(\bar C,\mathbb Q_\ell)=0\quad(i\ge3).
 $$
@@ -401,6 +401,7 @@ $H^0$ の定数係数では作用は恒等、$H^2$ の定数係数では $q$ 倍
 <a id="eto8-a1"></a>
 
 ### ETO8-A1 互換な剰余
+
 - Level: A
 
 $\ell=5$ とする。$-3$ の法 $5,25,125$ の非負最小代表を求め、互換性を確認せよ。
@@ -412,6 +413,7 @@ $\ell=5$ とする。$-3$ の法 $5,25,125$ の非負最小代表を求め、互
 <a id="eto8-a2"></a>
 
 ### ETO8-A2 像の安定
+
 - Level: A
 
 全段 $A_n=\mathbb Z/8\mathbb Z$、$u_n(a)=2a$ とする。$n$ を固定したときの像を列挙し、Mittag–Leffler 条件と逆極限を調べよ。
@@ -423,6 +425,7 @@ $\ell=5$ とする。$-3$ の法 $5,25,125$ の非負最小代表を求め、互
 <a id="eto8-a3"></a>
 
 ### ETO8-A3 係数の順序
+
 - Level: A
 
 $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_n)\otimes_{\mathbb Z_\ell}\mathbb Q_\ell$ を求め、各段を先に $\mathbb Q_\ell$ にテンソル積する場合と比較せよ。
@@ -434,6 +437,7 @@ $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_
 <a id="eto8-a4"></a>
 
 ### ETO8-A4 曲線の次元
+
 - Level: A
 
 有限体 $\mathbb F_7$ 上の滑らかな幾何的連結平面五次曲線について $\ell=3$ とする。種数と各次数の $\mathbb Q_3$ 係数の次元を求めよ。
@@ -445,6 +449,7 @@ $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_
 <a id="eto8-b1"></a>
 
 ### ETO8-B1 差写像を直接解く
+
 - Level: B
 
 全段 $A_n=\mathbb Z/8\mathbb Z$、$u_n=2$ とし、任意の列 $b=(b_n)$ について $D_A(a)=b$ の解を具体式で与えよ。
@@ -456,6 +461,7 @@ $M_n=R_n^2$ を剰余写像でつなぐ。$\varprojlim M_n$ と $(\varprojlim M_
 <a id="eto8-b2"></a>
 
 ### ETO8-B2 逆極限の失敗
+
 - Level: B
 
 $0\to3^n\mathbb Z\to\mathbb Z\to\mathbb Z/3^n\mathbb Z\to0$ の逆系を本文の2進の場合と同じ遷移写像で作る。互換列 $c_n=\sum_{j=0}^{n-1}3^j\bmod3^n$ が中央の極限から持ち上がらないこと、および左の系が Mittag–Leffler 条件を満たさないことを示せ。
@@ -467,6 +473,7 @@ $0\to3^n\mathbb Z\to\mathbb Z\to\mathbb Z/3^n\mathbb Z\to0$ の逆系を本文�
 <a id="eto8-b3"></a>
 
 ### ETO8-B3 Kummer列の遷移写像
+
 - Level: B
 
 滑らかな幾何的連結射影曲線を代数閉体 $K$ 上で考え、$\ell$ を標数と異なる素数とする。二段の Kummer列の写像を使い、$H^1(\mu_{\ell^{n+1}})\to H^1(\mu_{\ell^n})$ が Picard 群の等分点では $\ell$ 倍となり、$H^2$ の次数表示では剰余写像となることを説明せよ。
@@ -478,6 +485,7 @@ $0\to3^n\mathbb Z\to\mathbb Z\to\mathbb Z/3^n\mathbb Z\to0$ の逆系を本文�
 <a id="eto8-b4"></a>
 
 ### ETO8-B4 Frobenius と twist
+
 - Level: B
 
 $q=5,\ell=3$ とする。法27で幾何 Frobenius の $R_3(1)$ と $R_3(-1)$ への作用を求めよ。それぞれの法9への還元も確認せよ。
@@ -489,6 +497,7 @@ $q=5,\ell=3$ とする。法27で幾何 Frobenius の $R_3(1)$ と $R_3(-1)$ へ
 <a id="eto8-c1"></a>
 
 ### ETO8-C1 曲線の有限係数と極限
+
 - Level: C
 
 $k=\mathbb F_7$ 上の滑らかな幾何的連結射影曲線 $C$ の種数を2とし、$\ell=3$ とする。
