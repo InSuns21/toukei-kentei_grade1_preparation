@@ -23,7 +23,7 @@ $$
 正則関数がエタール被覆で一意に降下することは構造層の層条件です（Stacks Project, [Theorem 59.22.4](https://stacks.math.columbia.edu/tag/03P2) の証明の次数0の部分）。整合する単元族を貼るとき、逆元族も整合するため貼り合わされ、積は局所的に1、従って大域でも1となります。
 
 <!-- definition-example-start: def-eto5-multiplicative-group -->
-**定義の確認**。$k$ を体、$t$ を不定元として $U=\operatorname{Spec}k[t,t^{-1}]$ では単元は $ct^m$（$c\in k^\times,\ m\in\mathbb Z$）です。Laurent 多項式の積では最低指数と最高指数がそれぞれ足されるので、積が1なら両因子の最高指数と最低指数の差が0でなければなりません。積は $ct^m\cdot dt^r=cdt^{m+r}$、逆元は $c^{-1}t^{-m}$。$s$ を別の不定元として、環準同型 $k[t,t^{-1}]\to k[s,s^{-1}]$、$t\mapsto s^2$ を考えます。対応するスキームの射は逆向きです（この例を小エタールsite の射として使うなら $\operatorname{char}k\ne2$ とします）。この引き戻しでは $ct^m\mapsto cs^{2m}$ となり、積と逆元を保ちます。
+**定義の確認**。$k$ を体、$t$ を不定元として $U=\operatorname{Spec}k[t,t^{-1}]$ では単元は $ct^m$（$c\in k^\times,\ m\in\mathbb Z$）です。Laurent 多項式の積では最低指数と最高指数がそれぞれ足されるので、積が1なら両因子の最高指数と最低指数の差が0でなければなりません。積は $ct^m\cdot dt^r=cdt^{m+r}$、逆元は $c^{-1}t^{-m}$。$s$ を別の不定元として、環準同型 $k[t,t^{-1}]\to k[s,s^{-1}]$、$t\mapsto s^2$ を考えます。対応するスキームの射は逆向きです。小エタールsite 上の例として $X=U$ と置き、$U$ の恒等射を対象とします。さらに $\operatorname{char}k\ne2$ なら $S^2-t$ の形式微分 $2s$ が可逆なので、[標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) により $\operatorname{Spec}k[s,s^{-1}]\to U$ も対象となります。この引き戻しでは $ct^m\mapsto cs^{2m}$ となり、積と逆元を保ちます。
 <!-- definition-example-end -->
 
 $n\geq1$ とします。根同士の比は $n$ 乗すると1になります。このような単元だけを集めます。
@@ -152,7 +152,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-eto5-cohomological-brauer -->
-**定義の確認**。$X=\operatorname{Spec}\mathbb R$ では [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を適用します。$\mathbb C/\mathbb R$ は複素共役が生成する次数2の巡回 Galois 拡大で、$\mathbb C$ は代数閉体なのでその Brauer 群は零です。従って相対 Brauer 群は $\operatorname{Br}(\mathbb R)$ 全体に等しく、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) を通じて二次群は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となります。ノルムは $a^2+b^2>0$、任意の正実数 $r$ は $\sqrt r$ のノルムなので商は符号群 $\{1,-1\}$。非自明な類は2倍で零となり、全群が捩れ部分です。従って $\operatorname{Br}'(X)\simeq\mathbb Z/2\mathbb Z$ です。
+**定義の確認**。$X=\operatorname{Spec}\mathbb R$ では [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を適用します。$\mathbb C/\mathbb R$ は複素共役が生成する次数2の巡回 Galois 拡大で、$\mathbb C$ は代数閉体なので絶対 Galois 群は自明です。[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) により $\operatorname{Br}(\mathbb C)=H^2(\{1\},\mathbb C^\times)=0$ です。従って相対 Brauer 群は $\operatorname{Br}(\mathbb R)$ 全体に等しく、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) を通じて二次群は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となります。ノルムは $a^2+b^2>0$、任意の正実数 $r$ は $\sqrt r$ のノルムなので商は符号群 $\{1,-1\}$。非自明な類は2倍で零となり、全群が捩れ部分です。従って $\operatorname{Br}'(X)\simeq\mathbb Z/2\mathbb Z$ です。
 <!-- definition-example-end -->
 
 可逆層の $n$ 重テンソル積に対応するのは Picard 群の $n$ 倍写像です。[Kummer完全列](#thm-eto5-kummer-sequence) の接続写像は、その $n$ 倍の像で割った群から二次群への写像を誘導します。この誘導写像を $c_{1,n}$ と書き、後で可逆層ごとの第一Chern類として定義します。
@@ -400,7 +400,7 @@ $A=\mathbb F_5[t,t^{-1}]$、$n=3$ とする。$t$ の3乗根を与えるエタ�
 <!-- solution-start -->
 **詳細解答**
 
-新しい不定元を $S$ とし、$B=A[S]/(S^3-t)$、$s=S\bmod(S^3-t)$ と置く。$t$ を係数として固定した形式微分は $3S^2$、その $B$ での像は $3s^2$ である。$s^3=t$ から $s^{-1}=t^{-1}s^2$、$3^{-1}=2$（法5）なので
+新しい不定元を $S$ とし、$B=A[S]/(S^3-t)$、$s=S\bmod(S^3-t)$ と置く。$t$ を係数として固定し $S$ で取る形式微分は $3S^2$、その $B$ での像は $3s^2$ である。$s^3=t$ から $s^{-1}=t^{-1}s^2$、$3^{-1}=2$（法5）なので
 
 $$
 (3s^2)^{-1}=2s^{-2}=2t^{-1}s.
@@ -480,7 +480,7 @@ c(g)g(c(h))=\frac{g(b)}b\frac{gh(b)}{g(b)}
 =c(gh).
 $$
 
-$T^n-a$ は根で微分係数が非零なので分離多項式であり、その有限 Galois 分解体 $E/K$ を選べる。$c(g)$ は $g$ の $E$ への制限だけで決まり、有限離散商 $\operatorname{Gal}(E/K)$ を経由するため連続である。別の根 $bz$（$z^n=1$）では
+多項式 $T^n-a$（$T$ は不定元）は根で形式微分 $nT^{n-1}$ の値が非零なので分離多項式であり、その有限 Galois 分解体 $E/K$ を選べる。$c(g)$ は $g$ の $E$ への制限だけで決まり、有限離散商 $\operatorname{Gal}(E/K)$ を経由するため連続である。別の根 $bz$（$z^n=1$）では
 
 $$
 c'(g)=c(g)g(z)/z,
@@ -532,7 +532,7 @@ $n=2$ とする。以下 $H^j(Z,F)$ はスキーム $Z$ 上の $H^j_{\mathrm{et}
 
 設問1。体上の階数1の加群は自由なので $\operatorname{Pic}(X)=0$。$2$ は可逆で、[Kummer列の低次コホモロジー](#thm-eto5-kummer-cohomology) の第一列より $H^1(X,\mu_2)\simeq\mathbb R^\times/(\mathbb R^\times)^2\simeq\mathbb Z/2\mathbb Z$。
 
-[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を使う。$\mathbb C/\mathbb R$ は次数2の巡回拡大、$\operatorname{Br}(\mathbb C)=0$ なので相対 Brauer 群は全体であり、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) により二次の乗法群係数は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となる。ノルムは $z\bar z>0$ で、全ての正実数は平方根のノルムである。商は符号群で全元が2捩れなので $\operatorname{Br}'(X)[2]\simeq\mathbb Z/2\mathbb Z$。第二列は
+[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) と [巡回代数とノルム商](../../GCO/GCO4/index.md#thm-gco4-cyclic-norm) を使う。$\mathbb C/\mathbb R$ は次数2の巡回拡大である。第4節の [コホモロジー的Brauer群](#def-eto5-cohomological-brauer) の例で確認したように $\operatorname{Br}(\mathbb C)=0$ なので相対 Brauer 群は全体であり、[Brauer群と二次Galoisコホモロジーの同定](../../GCO/GCO4/index.md#thm-gco4-brauer-cohomology) により二次の乗法群係数は $\mathbb R^\times/N_{\mathbb C/\mathbb R}(\mathbb C^\times)$ となる。ノルムは $z\bar z>0$ で、全ての正実数は平方根のノルムである。商は符号群で全元が2捩れなので $\operatorname{Br}'(X)[2]\simeq\mathbb Z/2\mathbb Z$。第二列は
 
 $$
 0\to0\to H^2(X,\mu_2)\to\mathbb Z/2\mathbb Z\to0.
