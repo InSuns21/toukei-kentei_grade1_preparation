@@ -8,3 +8,4 @@
 5. [CYC5 Cartier因子との交叉・AG3-13の局所長から一般構成](textbook/volumes/dream_thater/代数系/CYC/CYC5/index.md)
 6. [CYC6 ベクトル束・射影束公式・ChowのChern類](textbook/volumes/dream_thater/代数系/CYC/CYC6/index.md)
 7. [CYC7 正則埋込み・法束・正規錐](textbook/volumes/dream_thater/代数系/CYC/CYC7/index.md)
+8. [CYC8 変形による法錐とGysin写像の構成](textbook/volumes/dream_thater/代数系/CYC/CYC8/index.md)
