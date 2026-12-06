@@ -8,9 +8,9 @@
 
 ## 1. 単連結性から2次ホモロジーへ
 
-$M$ は単連結で向き付きの [閉3多様体](../M3T1/index.md#def-m3t1-closed-three-manifold) とします。本講では滑らかなものを扱い、基点 $b\in M$ を固定します。単連結とは道連結かつ基本群が自明なことです。閉とはコンパクトで境界がないことでした。
+$M$ は単連結で向き付きの [閉3多様体](../M3T1/index.md#def-m3t1-closed-three-manifold) とします。本講では滑らかなものを扱い、基点 $b\in M$ を固定します。[単連結性](../../ATOP/ATOP4/index.md#def-atop4-simply-connected) は道連結かつ基本群が自明なことです。閉とはコンパクトで境界がないことでした。
 
-基本群が零なら1次の穴がなくなると期待できます。しかし、2次の穴については基本群だけから直ちには判定できません。例えば $S^2$ は単連結でも $H_2(S^2)=\mathbb Z$ です。閉向き付き3次元という条件を使うのが次の結果です。
+基本群が零なら1次の穴がなくなると期待できます。しかし、2次の穴については基本群だけから直ちには判定できません。例えば $S^2$ は [球面の次元未満のホモトピー群](../../HTOP/HTOP3/index.md#thm-htop3-low-sphere) により単連結でも $H_2(S^2)=\mathbb Z$ です。閉向き付き3次元という条件を使うのが次の結果です。向きに対応する3次ホモロジー類を [基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class) といい、$[M]$ と書きます。
 
 <a id="thm-m3t11-homology"></a>
 
@@ -34,13 +34,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$M$ は道連結なので $H_0(M)\cong\mathbb Z$ である。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) を $X=M$ に適用すると、基本群の可換化が1次ホモロジーとなる。
+$M$ は道連結なので [0次特異ホモロジーと道連結成分](../../ATOP/ATOP16/index.md#thm-atop16-h0-path-components) により $H_0(M)\cong\mathbb Z$ である。[次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) を $X=M$ に適用すると、基本群の可換化が1次ホモロジーとなる。
 
 $$
 H_1(M)\cong\pi_1(M,b)_{\mathrm{ab}}=0.
 $$
 
-特異鎖群は特異単体を基底とする自由アーベル群である。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) において次数 $n=1$、係数群 $G=\mathbb Z$ とすると、短完全列は
+[特異鎖群](../../ATOP/ATOP16/index.md#def-atop16-singular-chains) は特異単体を基底とする自由アーベル群である。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) において次数 $n=1$、係数群 $G=\mathbb Z$ とすると、短完全列は
 
 $$
 \begin{gathered}
@@ -353,7 +353,7 @@ $$
 
 - Level: B
 
-$X=S^2\times\mathbb R$ とする。$X$ が単連結な向き付き3多様体であることを確認し、$H_2(X)$ と $\pi_2(X)$ を求めよ。第1節の定理が適用できない理由を述べよ。
+$X=S^2\times\mathbb R$ とし、基点を $(u_0,0)$ とする。$X$ が単連結な向き付き3多様体であることを確認し、$H_2(X)$ と $\pi_2(X)$ を求めよ。第1節の定理が適用できない理由を述べよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -364,7 +364,7 @@ $$
 R((u,r),s)=(u,(1-s)r)
 $$
 
-は $s=0$ で恒等、$s=1$ で $S^2\times\{0\}$ に入り、その部分空間を全時刻で固定する。従って $X$ は $S^2$ とホモトピー同値である。$S^2$ は単連結であり、0胞体と2胞体のCW構造から $H_2(S^2)=\mathbb Z$ となる。ホモトピー同値で基本群・ホモロジー群は保存されるので、$X$ は単連結で $H_2(X)\cong\mathbb Z$ である。
+は $s=0$ で恒等、$s=1$ で $S^2\times\{0\}$ に入り、その部分空間を全時刻で固定する。従って [変形レトラクトによるホモトピー同値](../../ATOP/ATOP3/index.md#thm-atop3-deformation-equivalence) により $X$ は $S^2$ とホモトピー同値である。[球面の次元未満のホモトピー群](../../HTOP/HTOP3/index.md#thm-htop3-low-sphere) より $S^2$ は単連結である。0胞体と2胞体のCW構造から [胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で $H_2(S^2)=\mathbb Z$ となる。[強変形レトラクトと基本群](../../ATOP/ATOP4/index.md#prop-atop4-deformation-fundamental-group) と [特異ホモロジーのホモトピー不変性](../../ATOP/ATOP17/index.md#thm-atop17-homotopy-invariance) より、$X$ は単連結で $H_2(X)\cong\mathbb Z$ である。
 
 $S^2$ に [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) を次数2で適用すると $\pi_2(S^2)\cong\mathbb Z$ である。上の基点固定変形から $\pi_2(X)\cong\mathbb Z$ となる。
 
@@ -375,7 +375,7 @@ $X$ は非コンパクトで閉多様体ではない。[Poincaré双対性](../.
 
 - Level: B
 
-$p:I^2\to S^2$ は境界を $u_0$ へ潰し、内部を $S^2\setminus\{u_0\}$ へ同相に写す商写像とする。連続写像 $K:I^3\to M$ は全境界を $b$ に送る。$K$ から掃引族 $F$ を一意に構成せよ。連続性の根拠を示せ。
+$(M,b)$ を基点付き空間とする。$p:I^2\to S^2$ は境界を $u_0$ へ潰し、内部を $S^2\setminus\{u_0\}$ へ同相に写す商写像とする。連続写像 $K:I^3\to M$ は全境界を $b$ に送る。$K$ から掃引族 $F$ を一意に構成せよ。連続性の根拠を示せ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -397,14 +397,14 @@ $$
 
 - Level: B
 
-$M$ は単連結閉向き付き滑らか3多様体、$f:S^3\to M$ は基点付きで $f_*[S^3]=[M]$ を満たすとする。$g:S^3\to S^3$ は基点付きで $g_*[S^3]=k[S^3]$ を満たすとする。ただし $k$ は整数である。$f\circ g$ が零ホモトピーである条件を求めよ。
+$M$ は単連結閉向き付き滑らか3多様体、$f:S^3\to M$ は基点付きで $f_*[S^3]=[M]$ を満たすとする。$g:S^3\to S^3$ は基点付きで $g_*[S^3]=k[S^3]$ を満たすとする。ただし $k$ は整数である。$f\circ g$ が基点固定で零ホモトピーである条件を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
 [Hurewicz準同型](../../HTOP/HTOP6/index.md#def-htop6-hurewicz-map) は球面の基本類の像を取る。[単連結閉3多様体の第二・第三ホモトピー群](#thm-m3t11-low-homotopy) により $h_3$ は同型である。
 
-誘導準同型の関手性と加法性から
+[特異ホモロジーの誘導準同型](../../ATOP/ATOP16/index.md#thm-atop16-induced-homology) の関手性と加法性から
 
 $$
 \begin{aligned}
@@ -445,7 +445,7 @@ $$
 
 を得る。
 
-[Moise の定理](../M3T1/index.md#thm-m3t1-moise) により有限CW構造を取れる。単連結なので [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) の次数2から $\pi_2(M,b)=H_2(M)=0$、従って次数3でも同型を適用できる。
+[Moise の定理](../M3T1/index.md#thm-m3t1-moise) により有限CW構造を取れる。単連結なので [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) の次数2から $\pi_2(M,b)\cong H_2(M)=0$、従って次数3でも同型を適用できる。
 
 1. 各 $t$ で $F(-,t)$ は基点を $b$ へ送るので $\pi_2(M,b)$ の元を定める。群が零なのでその元は定値写像の類と一致する。
 2. [基点付き2球面掃引族と第三ホモトピー群](#thm-m3t11-sweep-correspondence) より、族の変形で定値族へ移れることと $[f]=0$ は同値である。3次の Hurewicz 同型によって
