@@ -215,14 +215,22 @@ $$
 <!-- formal-statement-end -->
 
 ここで $c_1$ は [有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) の互換列から得る有理 $\ell$ 進版です。一般の構成と有理同値・交叉との整合は Milne v2.21 §23–24 を引用します。
-<a id="ref-eto9-cycle-evaluation"></a>
+滑らかな閉部分多様体の類を作る局所的な写像（Gysin写像）とトレースの整合性を利用すると、部分多様体の類を掛けることと、そこへ制限することが対応します。
 
-滑らかな閉部分多様体の類を作る局所的な写像（Gysin写像）とトレースの整合性を用いると、固有の滑らかな $Z$ に対して包含 $\iota:Z\hookrightarrow X$ と補次数の類 $\eta$ について次の評価公式も得られます（同書 §16, §23–24）。
+<a id="thm-eto9-cycle-evaluation"></a>
+
+<!-- formal-statement-start -->
+> **定理（サイクル類とトレースの評価公式）**
+>
+> 代数閉体 $K$ 上の滑らかな連結射影多様体 $X$ の次元を $d$ とし、滑らかな連結閉部分多様体 $\iota:Z\hookrightarrow X$ の次元を $m$ とする。$\ell\ne\operatorname{char}K$、$L=\mathbb Q_\ell$ とする。任意の $\eta\in H^{2m}(X,L(m))$ について
 
 $$
 \operatorname{Tr}_X(\operatorname{cl}_X(Z)\cup\eta)
 =\operatorname{Tr}_Z(\iota^*\eta).
 $$
+<!-- formal-statement-end -->
+
+これは Milne v2.21 §16, §23–24 の Gysin 写像と射影公式・トレースの整合性を引用したものです。余次元 $d-m$ の類との積は $H^{2d}(X,L(d))$ に入ります。
 
 この式の左辺の積は次数 $2\dim X$、ねじり $\dim X$ となるように $\eta$ を選びます。次節の対角線がその例です。
 
@@ -248,7 +256,7 @@ $$
 
 ### 4.2 複素多様体の場合の比較
 
-$K=\mathbb C$ であれば $X(\mathbb C)$ に通常の複素位相を入れることができます。比較定理（Milne v2.21 §21 Theorem 21.1）は、滑らかな複素射影多様体について任意の有限定数係数 $R_n$ のエタール群と特異コホモロジー群を自然に同一視します。積との整合性もあります。互換な原始根 $\exp(2\pi\mathrm{i}/\ell^n)$ を使って twist を自明化すると、余次元 $r$ のサイクルの類は通常の複素向きで正規化した位相的な類に対応します（同書 §23–24）。特に閉点の類は最高次で積分値1となります。
+$K=\mathbb C$ であれば $X(\mathbb C)$ に通常の複素位相を入れることができます。比較定理（Milne v2.21 §21 Theorem 21.1）は、滑らかな複素射影多様体について任意の有限定数係数 $R_n$ のエタール群と特異コホモロジー群を自然に同一視します。積との整合性もあります。互換な原始根 $\exp(2\pi\mathrm{i}/\ell^n)$ を使って twist を自明化すると、余次元 $r$ のサイクルの類は[複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation) で正規化した [位相的なサイクル類](../../CYC/CYC10/index.md#def-cyc10-cycle-class)に対応します（同書 §23–24）。特に閉点の類は最高次で積分値1となります。
 
 有限段階の比較は係数還元と可換です。従って各段の同型の逆写像も還元と可換であり、互換列に成分ごとに適用すると逆極限の同型になります。さらに $L$ へ係数拡大して有理 $\ell$ 進版を得ます。正標数では複素点の空間を一般に作れないので、この比較を使って双対性を証明したことにはなりません。
 
@@ -304,7 +312,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-任意の $a\in H^j(X,L)$、$b\in H^{2d-j}(X,L(d))$ で対角類と $a\boxtimes b$ の積を評価します。[サイクル類とトレースの評価公式](#ref-eto9-cycle-evaluation) から
+任意の $a\in H^j(X,L)$、$b\in H^{2d-j}(X,L(d))$ で対角類と $a\boxtimes b$ の積を評価します。[サイクル類とトレースの評価公式](#thm-eto9-cycle-evaluation) から
 
 $$
 \operatorname{Tr}_{X\times X}(\operatorname{cl}(\Delta)\cup(a\boxtimes b))
@@ -474,7 +482,7 @@ $$
 $X=\mathbb P^1_{\mathbb C}$ とし、$D$ を異なる二つの複素点の和から第三の点を引いた因子とする。$D$ のエタールサイクル類のトレースを求め、複素位相での比較を説明せよ。また正標数でも比較定理そのものをそのまま使えるか答えよ。
 
 <!-- solution-start -->
-**詳細解答**。各点は余次元1で、その類は [エタールサイクル類写像](#thm-eto9-cycle) によって $H^2(X,L(1))$ に属し、トレース1に正規化される。加法性から $1+1-1=1$。この群は一次元であり、点の類を $h$ とすれば $\operatorname{cl}(D)=h+h-h=h$。同じ定理によって $c_1(\mathcal O_X(D))=\operatorname{cl}(D)$。第4.2節の比較定理では各有限係数でエタール群と特異コホモロジー群を対応させ、互換な原始根でねじりを自明化する。点の類は複素向きで評価値1の類に対応するため、差し引きの結果も1である。正標数では一般に複素点空間を構成できないため、この比較定理を直接使えない。サイクル類写像とエタール双対性は標数と異なる $\ell$ で使える。
+**詳細解答**。各点は余次元1で、その類は [エタールサイクル類写像](#thm-eto9-cycle) によって $H^2(X,L(1))$ に属し、トレース1に正規化される。加法性から $1+1-1=1$。この群は一次元であり、点の類を $h$ とすれば $\operatorname{cl}(D)=h+h-h=h$。同じ定理によって $c_1(\mathcal O_X(D))=\operatorname{cl}(D)$。第4.2節の比較定理では各有限係数でエタール群と特異コホモロジー群を対応させ、互換な原始根でねじりを自明化する。点の類は [複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation) で評価値1の類に対応するため、差し引きの結果も1である。正標数では一般に複素点空間を構成できないため、この比較定理を直接使えない。サイクル類写像とエタール双対性は標数と異なる $\ell$ で使える。
 <!-- solution-end -->
 
 <a id="eto9-c1"></a>
@@ -494,7 +502,7 @@ $S=\mathbb P^1\times\mathbb P^1$、$u,v$ を本文と同じ類、$\Delta$ を対
 **詳細解答**。
 
 1. $\Delta$ の次元は1、$S$ の次元は2なので余次元1。[エタールサイクル類写像](#thm-eto9-cycle) により類は $H^2(S,L(1))$ にあり、[エタールKünneth公式](#thm-eto9-kunneth) でこの空間は $u,v$ を基底とする。
-2. 包含 $\iota:\Delta\hookrightarrow S$ の後に各射影を合成すると、$\Delta\simeq\mathbb P^1$ の恒等写像になる。従って $\iota^*u=h$、$\iota^*v=h$。第4節の評価公式から $\operatorname{Tr}_S((au+bv)u)=\operatorname{Tr}_{\Delta}(h)=1$。左辺は $b$ である。同様に $v$ を掛けた評価は $a=1$ を与える。従って対角類は $u+v$。
+2. 包含 $\iota:\Delta\hookrightarrow S$ の後に各射影を合成すると、$\Delta\simeq\mathbb P^1$ の恒等写像になる。従って $\iota^*u=h$、$\iota^*v=h$。[サイクル類とトレースの評価公式](#thm-eto9-cycle-evaluation)から $\operatorname{Tr}_S((au+bv)u)=\operatorname{Tr}_{\Delta}(h)=1$。左辺は $b$ である。同様に $v$ を掛けた評価は $a=1$ を与える。従って対角類は $u+v$。
 3. $(u+v)^2=u^2+uv+vu+v^2=2uv$。閉点の類 $uv$ のトレースは1なので答えは2。
 4. [曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) で射影直線の定数係数の次数2は $L(-1)$、次数0は $L$ である。[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) より幾何 Frobenius は各因子の次数2で $q$ 倍、次数0で1倍。[エタールKünneth公式](#thm-eto9-kunneth) の Galois 整合性により次数2は $(2,0)$ と $(0,2)$ の二成分で、各々 $q\cdot1=q$ 倍、行列は $qI_2$。次数4は $(2,2)$ のみなので $q^2$ 倍となる。最高次のねじり付き群 $H^4(S,L(2))$ ではさらに $q^{-2}$ を掛けて作用は恒等となり、トレースが Galois 作用を保つことと整合する。
 <!-- solution-end -->
