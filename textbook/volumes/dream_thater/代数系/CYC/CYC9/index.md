@@ -8,11 +8,15 @@
 
 $X$ が滑らかというときは、構造射がアフィン開上で[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)を満たすことを指します。特に $X$ が純次元 $n$ なら、全ての既約成分の次元が $n$ です。
 
-$Z_d(X)$ は $d$ 次元の整閉部分スキームを生成元とする[サイクル群](../CYC1/index.md#def-cyc1-cycle)、$CH_d(X)$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。$[V]$ はサイクルまたはそのChow類を表し、どちらの群で計算しているかを文脈で指定します。添字は次元です。積 $\times_k$ は体 $k$ 上のファイバー積であり、以下ではスキームの積の添字 $k$ を省くことがあります。
+$Z_d(X)$ は $d$ 次元の整閉部分スキームを生成元とする[サイクル群](../CYC1/index.md#def-cyc1-cycle)、$CH_d(X)$ は[有理同値で割ったChow群](../CYC1/index.md#def-cyc1-rational-equivalence)で、$d<0$ のとき零です。
+
+$[V]$ はサイクルまたはそのChow類を表し、どちらの群で計算しているかを文脈で指定します。添字は次元です。積 $\times_k$ は体 $k$ 上のファイバー積であり、以下ではスキームの積の添字 $k$ を省くことがあります。
 
 ## 1. まず別々の空間で積を作る
 
-$V\subset X$ と $W\subset Y$ を整閉部分スキームとします。$V\times_k W$ は点の組を記録する空間です。体が代数閉体でないとき、この積は整とは限りません。そこで既約成分ごとに生成点の局所環の長さを付ける[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)を用います。二つのサイクルを別の空間で掛けるこの演算を外積と呼びます。まず $Z_d(X),Z_e(Y)$ 上で構成し、第1節の定理で商に降下することを示します。テンソル積 $\otimes_{\mathbb Z}$ は、両変数について整数線形な演算を一つの群準同型として表すためのものです。
+$V\subset X$ と $W\subset Y$ を整閉部分スキームとします。$V\times_k W$ は点の組を記録する空間です。体が代数閉体でないとき、この積は整とは限りません。そこで既約成分ごとに生成点の局所環の長さを付ける[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)を用います。
+
+二つのサイクルを別の空間で掛けるこの演算を外積と呼びます。次元 $d,e$ のサイクルについて、まず $Z_d(X),Z_e(Y)$ 上で構成し、第1節の定理で商に降下することを示します。テンソル積 $\otimes_{\mathbb Z}$ は、両変数について整数線形な演算を一つの群準同型として表すためのものです。
 
 <a id="def-cyc9-exterior-product"></a>
 
@@ -169,7 +173,7 @@ $$
 =A[t,I/t]\otimes_kB.
 $$
 
-各 $t$ の次数成分を比較しても一致します。従って $t=0$ の特殊ファイバーは元の正規錐の $Z$ との積です。特殊化した基本サイクルも積に対応します（純次元スキームへの特殊化は Fulton, Example 6.2.1、外積との整合性は同 Example 6.5.2）。法束 $E$ の射影を $q:E\to S\times_TY$ とすると、積側の束射影は $q\times\operatorname{id}_Z$ です。平坦pullbackと外積の定義から
+各 $t$ の次数成分を比較しても一致します。従って $t=0$ の特殊ファイバーは元の正規錐の $Z$ との積です。特殊化した基本サイクルも積に対応します（純次元スキームへの特殊化は Fulton, Example 6.2.1、外積との整合性は同 Example 6.5.2）。法束 $E$ の射影を $q:E\to S\times_TY$ とすると、積側の束射影は $q\times\operatorname{id}_Z$ です。任意の $u\in CH_{d-r}(S\times_TY)$ に対し、平坦pullbackと外積の定義から
 
 $$
 (q\times\operatorname{id}_Z)^*(u\times b)=q^*u\times b.
@@ -212,7 +216,7 @@ $$
 
 $J=(x',-y)$ と置くと、[正則列の随伴次数環](../CYC7/index.md#thm-cyc7-regular-graded)から $J/J^2$ の基底は $x'+J^2,-y+J^2$ です。対角の余法層の基底 $x'-x,y'-y$ の類を制限するとこの基底に一致するので、余法層の写像は同型です。双対を取った法束の写像も同型で、正規錐は点上の二次元ベクトル空間になります。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)および[特殊化の計算](../CYC8/index.md#thm-cyc8-specialization)から特殊化したサイクルは階数2の束の基本サイクルです。
 
-この束の射影 $q$ では $q^*[P]=[\mathbb A^2_k]$ です。[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)の最後の段階で $(q^*)^{-1}$ を作用させると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
+この束の射影 $q$ では、点から階数2の束への[平坦pullback](../CYC3/index.md#def-cyc3-pull)により $q^*[P]=[\mathbb A^2_k]$ です。[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)の最後の段階で $(q^*)^{-1}$ を作用させると $[P]$ になります。[refined Gysin写像の整合性](#thm-cyc9-gysin-compatibility)の第一の式で閉埋込みによる押し出しを行い、 $[L]\cdot[M]=[P]$ と得ます。
 <!-- definition-example-end -->
 
 ## 4. 三重積で括弧の違いを調べる
@@ -336,7 +340,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-引き戻した対角のイデアルを $J$ とします。仮定により $T\hookrightarrow Y$ は長さ $n$ の正則埋込みです。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)から正規錐は階数 $n$ の束になります。対角のイデアルを $I$ とすると、[基底変換後の正規錐の埋込み](../CYC8/index.md#prop-cyc8-cone-embedding)の次数1の写像は $(I/I^2)|_T\to J/J^2$ です。双方の局所的な基底は同じ $n$ 本の方程式の像で与えられるので、この写像は同型です。双対を取って法束への閉埋込みも同型になります。従って $q:C_{T/Y}\to T$ を射影として
+引き戻した対角のイデアルを $J$ とします。仮定により $T\hookrightarrow Y$ は長さ $n$ の正則埋込みです。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle)から正規錐は階数 $n$ の束になります。対角のイデアルを $I$ とすると、[基底変換後の正規錐の埋込み](../CYC8/index.md#prop-cyc8-cone-embedding)の次数1の写像は $(I/I^2)|_T\to J/J^2$ です。双方の局所的な基底は同じ $n$ 本の方程式の像で与えられるので、この写像は同型です。双対を取って法束への閉埋込みも同型になります。従って $q:C_{T/Y}\to T$ を束の射影として
 
 $$
 [C_{T/Y}]=q^*[T].
@@ -385,7 +389,7 @@ $$
 
 整閉部分 $V$ の類を入力にします。$d=0$ なら両辺は負の次元のChow群に属するので零です。以下 $d\ge1$ とします。$V$ が $D$ に含まれなければ $D$ の方程式の制限は非零因子です。引き戻しの錐は階数1の法束全体なので、Gysinの結果はその零スキームの基本サイクルです。[有効Cartier因子との交叉の局所長表示](../CYC5/index.md#prop-cyc5-local-length)が与える $c_1(L)[V]$ と一致します。
 
-$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。局所方程式 $h$ に対して $1/h$ が $L$ の基底、$h$ の $I/I^2$ における類が余法層の基底であり、重なりで両者の変換係数は互いに逆です。従って法束 $N_{D/X}$ は $L|_D$ と一致し、錐 $V$ は $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
+$V$ が $D$ に含まれるなら、制限されたイデアルは零なので錐は $V$ 自身です。$I$ を $D$ の定義イデアル層とします。局所方程式 $g$ に対して $1/g$ が $L$ の基底、$g$ の $I/I^2$ における類が余法層の基底です。別の局所方程式 $\widetilde g=v g$（$v$ は単元）では、線束の基底は $v^{-1}/g$、余法層の基底は $v(g+I^2)$ になります。従って両者の変換係数は互いに逆です。従って法束 $N_{D/X}$ は $L|_D$ と一致し、錐 $V$ は $L|_V$ の零切断として入ります。[線束の零切断の自己交叉](../CYC8/index.md#prop-cyc8-line-self-intersection)の計算で、束pullbackの逆を取ると $c_1(L|_V)[V]$ です。[線束との交叉演算の加法性・可換性・射影公式](../CYC5/index.md#prop-cyc5-operations)を包含 $V\hookrightarrow X$ に適用して押し出すと $c_1(L)[V]$ になります。整サイクルの生成性と加法性で結論を得ます。
 <!-- proof-end -->
 
 ## 6. 二つの射影曲面の環
