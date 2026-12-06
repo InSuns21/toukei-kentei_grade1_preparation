@@ -2,7 +2,7 @@ id: M3T8
 title: "3次元の八幾何と幾何構造の例"
 volume: foundations
 status: supplementary
-prerequisites: [M3T7, GEO15, GEO16]
+prerequisites: [M3T7, GEO15, GEO16, LIE4]
 official_scope: []
 learning_objectives:
   - 完備単連結な等質模型と自由な等長作用による商の条件を説明できる

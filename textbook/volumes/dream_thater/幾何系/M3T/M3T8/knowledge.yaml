@@ -1,7 +1,7 @@
 chapter: M3T8
 scope: dream-theater
 coverage: complete
-prerequisites: [M3T7, GEO15, GEO16]
+prerequisites: [M3T7, GEO15, GEO16, LIE4]
 forward_references: []
 concepts:
   - id: m3t.homogeneous-model
@@ -23,7 +23,7 @@ concepts:
     name: "Thurston の八幾何の分類"
     kind: theorem
     introduction: formal
-    requires: [m3t.homogeneous-model, m3t.geometric-quotient]
+    requires: [m3t.homogeneous-model, m3t.geometric-quotient, lie.smooth-action]
   - id: m3t.product-curvature
     name: "直積模型の断面曲率"
     kind: proposition
