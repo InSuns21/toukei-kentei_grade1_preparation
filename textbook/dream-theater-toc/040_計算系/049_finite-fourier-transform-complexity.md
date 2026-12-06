@@ -36,3 +36,4 @@
 33. [FFT33 等比格子と三角Toeplitz因子のテンソル積に対する対数指数上界](textbook/volumes/dream_thater/計算系/FFT/FFT33/index.md)
 34. [FFT34 有限可換群のFourier変換と形式的多項式乗算の最適対数指数](textbook/volumes/dream_thater/計算系/FFT/FFT34/index.md)
 35. [FFT35 古典FFT・NTTと予測修復の再現実験](textbook/volumes/dream_thater/計算系/FFT/FFT35/index.md)
+36. [FFT36 有限Fourier変換の研究証明を読む――定理・形式化・計算モデル](textbook/volumes/dream_thater/計算系/FFT/FFT36/index.md)
