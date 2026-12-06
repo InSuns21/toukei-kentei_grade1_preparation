@@ -221,7 +221,7 @@ $p_{13}$ はこの曲線を $P\times Z$ に同型で写すため、体拡大次�
 
 ## 4. 括弧と恒等操作
 
-合成を繰り返す場合に必要な演算を先に確認します。以下の射影の公式は Fulton, *Intersection Theory*, 2nd ed., Proposition 1.7（スキームの[基底変換](../../AG/AG3-05/index.md#def-ag3-05-base-change)における固有押し出しと平坦引き戻しの交換）、Chapter 8 §8.1（滑らかな多様体の交叉積と射影公式）に基づきます。射影 $q:M\times N\to M$ の $N$ は滑らかで射影的なので $q$ は固有かつ平坦です。
+合成を繰り返す場合に必要な演算を先に確認します。以下の射影の公式は Fulton, *Intersection Theory*, 2nd ed., Proposition 1.7（固有押し出しと平坦引き戻しの交換公式）、Chapter 8 §8.1（滑らかな多様体の交叉積と射影公式）に基づきます。射影 $q:M\times N\to M$ の $N$ は滑らかで射影的なので $q$ は固有かつ平坦です。
 
 $$
 q_*(u\cdot q^*v)=q_*u\cdot v.
