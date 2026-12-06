@@ -4,7 +4,13 @@
 
 第4講では [本質的球面](../M3T4/index.md#def-m3t4-essential-sphere) を、埋め込み球面の写像が基点を固定したまま定値写像に変形できないという条件で調べました。今度は逆に、どの2球面写像も零に変形できる状況を考えます。それでも、2球面を時間とともに動かすと、族全体としては零に変形できないことがあります。この違いが3次元多様体の掃引に重要です。
 
-以下、係数を明記しないホモロジー・コホモロジーは整数係数の特異理論とし、$I=[0,1]$ とします。$H_k(X)$ は $k$ 次ホモロジー、$H^k(X)$ は $k$ 次コホモロジーを表し、連続写像 $f:X\to Y$ による [誘導準同型](../../ATOP/ATOP16/index.md#thm-atop16-induced-homology) を $f_*:H_k(X)\to H_k(Y)$ と書きます。
+以下、係数を明記しないホモロジー・コホモロジーは整数係数の特異理論とし、$I=[0,1]$ とします。$H_k(X)$ は $k$ 次ホモロジー、$H^k(X)$ は $k$ 次コホモロジーを表します。連続写像 $f:X\to Y$ による [誘導準同型](../../ATOP/ATOP16/index.md#thm-atop16-induced-homology) は
+
+$$
+f_*:H_k(X)\to H_k(Y)
+$$
+
+と書きます。
 
 ## 1. 単連結性から2次ホモロジーへ
 
@@ -51,7 +57,13 @@ $$
 \end{gathered}
 $$
 
-左端の Ext 群は $H_0(M)\cong\mathbb Z$ が自由なので零である。実際、自由分解の次数0に $P_0=\mathbb Z$、次数1以上に $P_i=0$ を取る。$\operatorname{Hom}(-,\mathbb Z)$ を適用したコチェイン複体の次数1の群は $\operatorname{Hom}(P_1,\mathbb Z)=0$ なので、その一次コホモロジーである Ext 群も零となる。右端の Hom 群も $H_1(M)=0$ から零である。完全性より $H^1(M)=0$ となる。
+左端の Ext 群は $H_0(M)\cong\mathbb Z$ が自由なので零である。実際、自由分解の次数0に $P_0=\mathbb Z$、次数1以上に $P_i=0$ を取る。各次数に $\operatorname{Hom}(-,\mathbb Z)$ を適用したコチェイン複体の次数1の群は零である。従ってその一次コホモロジーも零となる。
+
+$$
+\operatorname{Ext}^1_{\mathbb Z}(\mathbb Z,\mathbb Z)=0.
+$$
+
+右端の Hom 群も $H_1(M)=0$ から零である。完全性より $H^1(M)=0$ となる。
 
 $M$ は境界がなくコンパクトで整数係数の向きを持つ。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の次元 $n=3$、次数 $p=1$ の同型は
 
@@ -218,7 +230,15 @@ P:I^3\to S^2\times I,\qquad
 P(x,y,t)=(p(x,y),t)
 $$
 
-はコンパクト空間から Hausdorff 空間への連続全射である。閉集合の像がコンパクト、従って [Hausdorff空間では閉集合](../../../基礎科目/TOP/TOP2/index.md#lem-top2-compact-subset-closed) となるため閉写像である。全射なので、$P^{-1}(U)$ が開なら補集合の像 $P(I^3\setminus P^{-1}(U))=(S^2\times I)\setminus U$ が閉となり、$U$ は開である。従って [商写像](../../../基礎科目/TOP/TOP1/index.md#def-top1-quotient-topology) である。
+はコンパクト空間から Hausdorff 空間への連続全射である。閉集合の像がコンパクト、従って [Hausdorff空間では閉集合](../../../基礎科目/TOP/TOP2/index.md#lem-top2-compact-subset-closed) となるため閉写像である。
+
+値域の部分集合 $U\subseteq S^2\times I$ について $P^{-1}(U)$ が開なら、その補集合の像は閉である。全射性から
+
+$$
+P(I^3\setminus P^{-1}(U))=(S^2\times I)\setminus U
+$$
+
+なので、$U$ は開である。逆向きは $P$ の連続性から成り立つ。従って [商写像](../../../基礎科目/TOP/TOP1/index.md#def-top1-quotient-topology) である。
 
 $P$ の各ファイバーは、$u\ne u_0$ では一点、$u=u_0$ では $\partial I^2\times\{t\}$ である。後者では $K=b$ で一定である。
 
@@ -226,7 +246,15 @@ $P$ の各ファイバーは、$u\ne u_0$ では一点、$u=u_0$ では $\partia
 
 $K$ の境界条件より $F$ も両端と基点軌跡で $b$ となる。
 
-この二つの構成は互いに逆である。変形時刻 $s$ を加えた場合にも $P\times\operatorname{id}_I$ はコンパクト空間から Hausdorff 空間への連続全射なので商写像である。各 $s$ で固定条件が保たれるため、同じ構成が変形を双方向に対応させる。
+この二つの構成は互いに逆である。族の変形 $G$ からは
+
+$$
+L(x,y,t,s)=G(p(x,y),t,s)
+$$
+
+を作る。各 $s$ で立方体の全境界が $b$ へ送られ、変形の始点と終点は対応する代表写像となる。
+
+逆に立方体の全境界を固定する変形 $L$ は $P\times\operatorname{id}_I$ の各ファイバーで一定である。この積写像もコンパクト空間から Hausdorff 空間への連続全射なので、先ほどの閉写像の議論により商写像である。[商写像の普遍性](../../../基礎科目/TOP/TOP1/index.md#thm-top1-quotient-universal) から $L=G\circ(P\times\operatorname{id}_I)$ を満たす連続な $G$ が一意に得られ、全射性により変形の始点・終点と固定条件が保たれる。
 
 よって変形類の集合に全単射が誘導される。$K$ が定値写像である場合は $F$ も定値族であるため、零元との対応も成立する。
 <!-- proof-end -->
@@ -256,7 +284,14 @@ $$
 4\|v\|^2+(\|v\|^2-1)^2=(1+\|v\|^2)^2
 $$
 
-なので像は確かに $S^3$ に入ります。境界へ近づくと少なくとも一つの正接が発散し、$\|v\|\to\infty$ となるので第1〜3座標は0へ、第4座標は1へ近づきます。従って境界上も連続です。
+なので像は確かに $S^3$ に入ります。境界のどの点に近づいても少なくとも一つの座標の正接の絶対値が発散し、$r=\|v\|\to\infty$ となります。最初の3座標のノルムと第4座標の1との差の絶対値はそれぞれ
+
+$$
+\frac{2r}{1+r^2}\to0,\qquad
+\frac{2}{1+r^2}\to0
+$$
+
+なので、境界に近づくと像は $b$ に収束します。従って境界上も連続です。
 
 内部では $v$ が $\mathbb R^3$ 全体を一対一に動き、逆立体射影は北極以外と一対一に対応します。境界を一点に潰した商はコンパクトであり、$S^3$ は Hausdorff です。[コンパクト空間からHausdorff空間への連続全単射](../../../基礎科目/TOP/TOP2/index.md#thm-top2-compact-hausdorff-bijection) により、誘導写像は同相です。
 
@@ -419,7 +454,11 @@ $$
 
 となる。
 
-$S^2$ に [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) を次数2で適用すると $\pi_2(S^2)\cong\mathbb Z$ である。上の基点固定変形から $\pi_2(X)\cong\mathbb Z$ となる。
+$S^2$ は単連結CW複体なので [絶対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-hurewicz) を次数2で適用できる。上の強変形レトラクトの包含・レトラクションを基点付き球面写像と合成すると、互いに逆のホモトピー類の対応を得る。従って
+
+$$
+\pi_2(X)\cong\pi_2(S^2)\cong H_2(S^2)\cong\mathbb Z.
+$$
 
 $X$ は非コンパクトで閉多様体ではない。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) は一般の非コンパクト多様体ではコンパクト支持コホモロジーを用いるため、通常の $H^1(X)=0$ から $H_2(X)=0$ と推論できない。
 <!-- solution-end -->
@@ -443,7 +482,7 @@ $$
 P^{-1}(F^{-1}(U))=K^{-1}(U)
 $$
 
-は開である。$P$ が商写像なので $F^{-1}(U)$ も開であり、$F$ は連続である。$t=0,1$ では立方体境界上の値だから $F(u,t)=b$ となる。基点条件と合わせて掃引族を得た。$P$ の全射性より同じ $K$ を与える $F$ は他にない。
+は開である。[商写像の定義](../../../基礎科目/TOP/TOP1/index.md#def-top1-quotient-topology) により $F^{-1}(U)$ も開であり、$F$ は連続である。$t=0,1$ では立方体境界上の値だから $F(u,t)=b$ となる。基点条件と合わせて掃引族を得た。$P$ の全射性より同じ $K$ を与える $F$ は他にない。
 <!-- solution-end -->
 
 ### 演習 M3T11-B3：第三ホモトピー群の生成元の倍数
@@ -484,7 +523,7 @@ $M$ を単連結閉向き付き滑らか3多様体とし、基点 $b\in M$ を�
 <!-- solution-start -->
 **詳細解答**
 
-まず単連結性から [次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) によって $H_1(M)=0$ である。道連結性で $H_0(M)=\mathbb Z$ となる。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の次数1の列は
+まず単連結性から [次数1の Hurewicz 定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one) によって $H_1(M)=0$ である。[0次特異ホモロジーと道連結成分](../../ATOP/ATOP16/index.md#thm-atop16-h0-path-components) により $H_0(M)\cong\mathbb Z$ となる。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の次数1の列では、自由群に対する Ext と零群からの Hom がともに零なので、
 
 $$
 0\to0\to H^1(M)\to0\to0
