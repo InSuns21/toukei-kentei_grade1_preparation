@@ -77,7 +77,7 @@ $$
 **定義の確認**。$f=\operatorname{id}_S$ の場合は各次数で $f_*I^j=I^j$ です。入射分解の完全性から $q>0$ では $\ker d^q=\operatorname{im}d^{q-1}$。従って $R^qf_*\mathcal F=0$ となり、$q=0$ では $\ker d^0$ が $\mathcal F$ です。
 <!-- definition-example-end -->
 
-一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [§59.45](https://stacks.math.columbia.edu/tag/03Q7) および [§59.53](https://stacks.math.columbia.edu/tag/03Q7)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
+一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [高次直像の茎に関する節](https://stacks.math.columbia.edu/tag/03Q7)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
 
 幾何点での茎は層化によって変わらないため、[エタール層の幾何点での茎](../ETO3/index.md#def-eto3-geometric-stalk) の定義から
 
@@ -115,7 +115,7 @@ $$
 
 ## 4. 固有な族なら任意の基底へ移せる
 
-射 $f$ が固有であるとは、有限型、分離的、普遍閉であることです。有限型は局所的に有限個の代数生成元で記述でき、射が準コンパクトであること、分離的とは対角射が閉埋込みであること、普遍閉とは任意の基底への移し替えの後も閉集合を閉集合に写すことです。射影的な射、例えば $\mathbb P^1_S\to S$ や有限射は固有です（Stacks Project, [§29.41](https://stacks.math.columbia.edu/tag/01W0)）。普遍閉性の仮定は、点を取り出すときに族の一部が境界から逃げる現象を制御します。
+[固有射](../../CYC/CYC3/index.md#def-cyc3-proper) とは、有限型、分離的、普遍閉であることです。有限型は局所的に有限個の代数生成元で記述でき、射が準コンパクトであること、分離的とは対角射が閉埋込みであること、普遍閉とは任意の基底への移し替えの後も閉集合を閉集合に写すことです。射影的な射、例えば $\mathbb P^1_S\to S$ や有限射は固有です（Stacks Project, [§29.42](https://stacks.math.columbia.edu/tag/01W0)）。普遍閉性の仮定は、点を取り出すときに族の一部が境界から逃げる現象を制御します。
 
 係数の茎の各元がある正整数倍で零になるとき、アーベル群の層を捩れ層といいます。特に固定した整数 $n\geq1$ が層全体を零にするなら捩れ層です。
 
@@ -250,7 +250,7 @@ $$
 
 のスペクトルなので空です。従って空の図形上の零次コホモロジーは零群です。
 
-一方、$A=\mathbb Z/n\mathbb Z$ とし、$j_*\underline A$ の原点での茎を考えます。$1\in A$ による定数切断がどのエタール近傍でも零にならないことを確認します。原点を通るエタール近傍 $U\to S$ は開写像です（Stacks Project, [§29.36](https://stacks.math.columbia.edu/tag/02GH)）。その像は原点を含む開集合であり、$D(t)$ と交わります。従って $U\times_S X$ は空でなく、定数切断 $1$ と $0$ は異なります。よって茎に非零元が残ります。
+一方、$A=\mathbb Z/n\mathbb Z$ とし、$j_*\underline A$ の原点での茎を考えます。$1\in A$ による定数切断がどのエタール近傍でも零にならないことを確認します。原点を通るエタール近傍 $U\to S$ は開写像です（Stacks Project, [エタール射の開性](https://stacks.math.columbia.edu/tag/02GH)）。その像は原点を含む開集合であり、$D(t)$ と交わります。従って $U\times_S X$ は空でなく、定数切断 $1$ と $0$ は異なります。よって茎に非零元が残ります。
 
 $$
 (j_*\underline A)_{\bar 0}\ne0,\qquad

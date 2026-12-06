@@ -1,7 +1,10 @@
 chapter: ETO6
 scope: dream-theater
 coverage: complete
-prerequisites: [ETO5]
+prerequisites: [ETO5, CYC3]
+# この章ではスキームのファイバー積による基底変換のみを扱う。
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
 forward_references: []
 concepts:
   - id: etale.direct-image
@@ -23,7 +26,7 @@ concepts:
     name: "固有基底変換定理"
     kind: theorem
     introduction: formal
-    requires: [etale.base-change-map]
+    requires: [etale.base-change-map, intersection-theory.proper]
   - id: etale.fiber-stalk
     name: "固有射の幾何ファイバーと茎の同定"
     kind: proposition

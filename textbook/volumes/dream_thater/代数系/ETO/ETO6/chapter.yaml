@@ -2,7 +2,7 @@ id: "ETO6"
 title: "固有基底変換・滑らかな基底変換の主張と適用条件"
 volume: foundations
 status: supplementary
-prerequisites: [ETO5]
+prerequisites: [ETO5, CYC3]
 official_scope: []
 learning_objectives:
   - 族の基底変換と係数の逆像を区別し高次直像と比較写像を構成する
