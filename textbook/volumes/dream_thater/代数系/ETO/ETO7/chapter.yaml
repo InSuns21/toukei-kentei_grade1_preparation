@@ -19,7 +19,7 @@ theorems:
   - { id: ETO7-THM-01, name: "Frobeniusの固定点と有理点" }
   - { id: ETO7-THM-02, name: "閉点の次数別点数公式" }
   - { id: ETO7-THM-03, name: "Frobenius射の引き戻しと幾何Galois作用" }
-canonical_examples: [三次有限体拡大, アフィン直線のFrobenius射, 次数別閉点, 三点の指示関数, 有限係数のTate twist]
+canonical_examples: [三次有限体拡大, アフィン直線のFrobenius射, 次数別閉点, 三点の関数空間の標準基底, 有限係数のTate twist]
 problem_patterns: [ETO7-A1, ETO7-A2, ETO7-A3, ETO7-A4, ETO7-B1, ETO7-B2, ETO7-B3, ETO7-C1]
 past_exam_alignment: []
 integrated_exam_problems: []
