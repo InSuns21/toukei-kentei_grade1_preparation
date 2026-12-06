@@ -1,0 +1,43 @@
+id: "CYC9"
+title: "対角埋込みによる滑らかな多様体の交叉積・余次元"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - CYC8
+official_scope: []
+learning_objectives:
+  - 基本サイクルと平坦pullbackを使い外積をChow群上に構成できる
+  - 滑らかなスキームの対角の正則性と交叉積の余次元を説明できる
+  - refined Gysin写像の整合性から可換性・結合性・単位元を導出できる
+  - 正則な引き戻しと非横断な自己交叉を区別し計算できる
+  - 射影平面と射影直線の積のChow環を計算できる
+definitions:
+  - { id: CYC9-DEF-01, name: Chow群の外積 }
+  - { id: CYC9-DEF-02, name: 対角射 }
+  - { id: CYC9-DEF-03, name: 対角による交叉積 }
+theorems:
+  - { id: CYC9-THM-01, name: 外積の有理同値との両立 }
+  - { id: CYC9-PROP-02, name: 滑らかなスキームの対角の正則性 }
+  - { id: CYC9-THM-03, name: refined Gysin写像の整合性 }
+  - { id: CYC9-THM-04, name: Chow環の構造 }
+  - { id: CYC9-PROP-05, name: 正則な引き戻しにおける交叉の基本サイクル }
+  - { id: CYC9-PROP-06, name: Cartier因子と交叉積 }
+canonical_examples:
+  - 外積の非整な例
+  - アフィン空間の対角
+  - 射影平面の直線の自己交叉
+  - 射影直線の積のChow環
+  - 接触重複度と周囲のChow類
+problem_patterns:
+  - CYC9-A1
+  - CYC9-A2
+  - CYC9-A3
+  - CYC9-A4
+  - CYC9-B1
+  - CYC9-B2
+  - CYC9-B3
+  - CYC9-C1
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 6, review: 3 }
