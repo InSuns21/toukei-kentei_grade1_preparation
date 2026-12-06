@@ -1,0 +1,70 @@
+chapter: CYC10
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - CYC9
+  - ATOP42
+  - CAG1-02
+forward_references: []
+concepts:
+  - id: intersection-theory.cyc-complex-orientation
+    name: 複素向き
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（複素向き）"]
+    requires: [atop.manifold-orientation]
+  - id: intersection-theory.cyc-complex-orientation-consistency
+    name: 複素向きの整合性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（複素向きの整合性）"]
+    requires: [intersection-theory.cyc-complex-orientation, atop.complementary-transverse-intersection-sign]
+  - id: intersection-theory.cyc-complex-fundamental-class
+    name: 複素サイクルの基本類
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（複素サイクルの基本類）"]
+    requires: [intersection-theory.cyc-complex-orientation, atop.fundamental-class-existence, intersection-theory.cycle, complex-algebraic-geometry.analytification-functor]
+  - id: intersection-theory.cyc-fundamental-extension
+    name: 特異部分を越える基本類の延長
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（特異部分を越える基本類の延長）"]
+    requires: [intersection-theory.cyc-complex-fundamental-class, intersection-theory.cyc-complex-orientation-consistency]
+  - id: intersection-theory.cyc-class-rational-descent
+    name: 基本類の有理同値への降下
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（基本類の有理同値への降下）"]
+    requires: [intersection-theory.cyc-fundamental-extension, intersection-theory.rational-equivalence, intersection-theory.proper-pushforward, atop.complex-projective-cohomology-ring]
+  - id: intersection-theory.cyc-cycle-class-map
+    name: サイクル類写像
+    kind: definition
+    introduction: formal
+    aliases: ["cycle class写像"]
+    introduction_aliases: ["定義（サイクル類写像）"]
+    requires: [intersection-theory.cyc-class-rational-descent, atop.poincare-duality]
+  - id: intersection-theory.cyc-topological-gysin
+    name: 位相的refined Gysin写像
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（位相的refined Gysin写像）"]
+    requires: [atop.submanifold-relative-dual-existence, intersection-theory.cyc-complex-orientation]
+  - id: intersection-theory.cyc-gysin-comparison
+    name: 代数的Gysin写像と位相的Gysin写像の比較
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（代数的Gysin写像と位相的Gysin写像の比較）"]
+    requires: [intersection-theory.cyc-topological-gysin, intersection-theory.refined-gysin, intersection-theory.cyc-class-rational-descent]
+  - id: intersection-theory.cyc-class-ring-map
+    name: サイクル類写像の積との両立
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（サイクル類写像の積との両立）"]
+    requires: [intersection-theory.cyc-cycle-class-map, intersection-theory.cyc-gysin-comparison, intersection-theory.cyc-chow-ring, atop.cup-naturality]
+  - id: intersection-theory.cyc-plane-curve-class
+    name: 射影平面の曲線のサイクル類
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（射影平面の曲線のサイクル類）"]
+    requires: [intersection-theory.cyc-class-ring-map, intersection-theory.zero-cycle-degree, atop.complex-projective-cohomology-ring]
