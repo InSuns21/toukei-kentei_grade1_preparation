@@ -1,0 +1,31 @@
+chapter: M3T10
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T5]
+forward_references: []
+concepts:
+  - id: m3t.sphere-cut-cap
+    name: "球面切断と球体充填"
+    kind: definition
+    introduction: formal
+    requires: [m3t.closed-three-manifold, m3t.connected-sum, geometry.boundary-orientation]
+  - id: m3t.sphere-cut-components
+    name: "球面切断の成分数"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.sphere-cut-cap, m3t.separating-sphere, m3t.nonseparating-sphere]
+  - id: m3t.separating-reconstruction
+    name: "分離球面の切断の逆操作"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.sphere-cut-components, m3t.connected-sum]
+  - id: m3t.nonseparating-reconstruction
+    name: "非分離球面の切断の逆操作"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.sphere-cut-components, m3t.connected-sum, geometry.boundary-orientation]
+  - id: m3t.multiple-sphere-reconstruction
+    name: "有限球面系の復元"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.separating-reconstruction, m3t.nonseparating-reconstruction]
