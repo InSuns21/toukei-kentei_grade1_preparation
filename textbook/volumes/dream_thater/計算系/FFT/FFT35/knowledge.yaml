@@ -1,0 +1,11 @@
+chapter: FFT35
+scope: dream-theater
+coverage: complete
+prerequisites: [FFT3, FFT4, FFT18, FFT23, FFT34]
+forward_references: []
+concepts:
+  - id: finite-fourier.transform-output-max-difference
+    name: 変換出力の最大成分差
+    kind: definition
+    introduction: formal
+    requires: [finite-fourier.cyclic-transform]

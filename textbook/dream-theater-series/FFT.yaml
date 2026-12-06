@@ -142,7 +142,7 @@ chapters:
     title: "任意有限Abel群の順逆変換の上界をTheorem 8.1から導きFFT13の下界と合成。Bluestein固定入力への特殊化と一次成分抽出でCor.8.2のbatch下界、全定数の量化。"
   - id: FFT35
     path: textbook/volumes/dream_thater/計算系/FFT/FFT35
-    status: planned
+    status: completed
     title: "実験：古典FFT/NTT・直接行列積との厳密比較、予測・修復の小規模核の一致検査、数値誤差・準備・メモリ・SIMD/GPU・bit complexityの限界。FFT畳み込み・PDE・画像/GIS・暗号の適用条件、実測と漸近比を分離。"
   - id: FFT36
     path: textbook/volumes/dream_thater/計算系/FFT/FFT36
