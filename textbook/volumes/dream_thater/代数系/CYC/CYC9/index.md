@@ -108,7 +108,7 @@ $$
 一般の場合は滑らかな相対次元 $n$ の分離射の切断が長さ $n$ の正則埋込みであるという局所定理を用います（[Stacks Project, Lemma 37.62.18](https://stacks.math.columbia.edu/tag/0FDP) と同証明が参照する切断の定理）。第一射影 $p_1:X\times X\to X$ は構造射 $X\to\operatorname{Spec}k$ の基底変換です。[滑らかさの基底変換による保存](../../AG/AG3-12/index.md#prop-ag3-12-smooth-base-change)により滑らかで、各幾何学的ファイバーは次元 $n$ です。$\Delta$ は $p_1$ の切断なので、上の局所定理が適用されます。
 <!-- proof-end -->
 
-滑らかさを失うとこの議論は使えません。例えば $X=V(xy)\subset\mathbb A^2$ の原点で、積の環は $k[x,y,u,v]/(xy,uv)$ です。対角のイデアルは $(u-x,v-y)$ で、一次の関係は原点で消えます。実際、その生成元をそれぞれ次数1の剰余へ移すと独立で、局所イデアルの最小生成元数は2です（積の極大イデアルの二乗には一次式がないため）。ところが対角の次元は1、積の次元は2です。余次元1の正則埋込みなら局所的に一本で生成されるので、ここでは対角は正則埋込みではありません。
+滑らかさを失うとこの議論は使えません。例えば $X=V(xy)\subset\mathbb A^2$ の原点で、積の環は $k[x,y,u,v]/(xy,uv)$ です。対角のイデアルは $(u-x,v-y)$ で、原点の極大イデアルを $\mathfrak m$、対角のイデアルを $I$ とします。$I\subset\mathfrak m$ なので $\mathfrak m I\subset\mathfrak m^2$ です。$u-x,v-y$ の像は $\mathfrak m/\mathfrak m^2$ で一次独立です（環の関係式 $xy,uv$ はともに二次）。従って $I/\mathfrak m I$ でも独立で、局所イデアルの最小生成元数は2です。ところが対角の次元は1、積の次元は2です。余次元1の正則埋込みなら局所的に一本で生成されるので、ここでは対角は正則埋込みではありません。
 
 ### 2.1 Gysin写像を続けて使うための定理
 
@@ -120,7 +120,13 @@ $$
 > **定理（refined Gysin写像の整合性）**
 > 有限型分離 $k$-スキーム間の正則閉埋込みに対するrefined Gysin写像について、次が成立する。
 >
-> 1. 任意の基底変換の上で、誘導される固有射の押し出しと可換である。
+> 1. 正則閉埋込み $i:S\hookrightarrow T$、射 $Y\to T$ と固有射 $g:Y'\to Y$ を取る。$g_S:S\times_TY'\to S\times_TY$ を誘導される固有射とすると、任意の $a\in CH_d(Y')$ に対し
+
+$$
+i^!g_*a=(g_S)_*i^!a.
+$$
+
+> 二つの $i^!$ はそれぞれ $Y$ と $Y'$ の上で構成する。
 > 2. 正則閉埋込み $i:S\hookrightarrow T$、$j:T\hookrightarrow U$ の合成に対し、任意の $Y\to U$ の上で
 
 $$
@@ -136,7 +142,7 @@ $$
 =i^!a\times b
 $$
 
-> が成立する。ここで $a\in CH_d(Y)$、$b\in CH_e(Z)$ であり、左辺は $Y\times Z\to T\times Z$ に沿う写像とする。
+> が成立する。ここで $a\in CH_d(Y)$、$b\in CH_e(Z)$ である。左辺は $Y\times Z\to T\times Z$ に沿う写像とし、値は $CH_{d+e-r}((S\times_TY)\times Z)$ に属する（$r$ は $i$ の長さ）。
 <!-- formal-statement-end -->
 
 出典は Fulton, *Intersection Theory*, 2nd ed., Springer, 1998, Theorem 6.2(a), Theorem 6.5, Example 6.5.2 です。本講ではこの一般定理自体の証明を引用に留め、以下の環の公理の導出を証明します。固有押し出しとの整合性により、$V\times W$ のような閉部分上の変形で求めた局所的な類を $X$ の類へ押し出せます。
