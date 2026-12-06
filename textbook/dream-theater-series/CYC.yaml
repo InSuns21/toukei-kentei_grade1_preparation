@@ -39,7 +39,7 @@ chapters:
     title: "変形による法錐とGysin写像の構成"
   - id: CYC9
     path: textbook/volumes/dream_thater/代数系/CYC/CYC9
-    status: planned
+    status: completed
     title: "対角埋込みによる滑らかな多様体の交叉積・余次元"
   - id: CYC10
     path: textbook/volumes/dream_thater/代数系/CYC/CYC10
