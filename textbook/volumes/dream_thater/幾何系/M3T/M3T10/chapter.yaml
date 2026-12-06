@@ -1,0 +1,25 @@
+id: M3T10
+title: "首の切断・球でcap・連結和の逆操作"
+volume: foundations
+status: supplementary
+prerequisites: [M3T5]
+official_scope: []
+learning_objectives:
+  - 球面の積近傍を切断し境界を球体で充填できる
+  - 分離球面と非分離球面の切断後の成分数を判定できる
+  - 分離時の連結和と非分離時の積因子の復元公式を証明できる
+  - 基本群の自由積から単連結性の保存を説明できる
+  - 有限球面系の切断枚数と成分数から積因子数を計算できる
+definitions:
+  - { id: M3T10-DEF-01, name: "球面切断と球体充填" }
+theorems:
+  - { id: M3T10-PROP-01, name: "球面切断の成分数" }
+  - { id: M3T10-THM-01, name: "分離球面の切断の逆操作" }
+  - { id: M3T10-THM-02, name: "非分離球面の切断の逆操作" }
+  - { id: M3T10-THM-03, name: "有限球面系の復元" }
+canonical_examples: [S3の赤道, S2×S1の球面, 平行球面]
+problem_patterns: [M3T10-A1, M3T10-A2, M3T10-A3, M3T10-A4, M3T10-B1, M3T10-B2, M3T10-B3, M3T10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

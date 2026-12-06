@@ -14,7 +14,7 @@ S'&\xrightarrow{g}&S
 \end{array}
 $$
 
-例えば $S=\operatorname{Spec}k[t]$、$X=\operatorname{Spec}k[t,x]/(x^2-t)$、$S'=\operatorname{Spec}k$、$g$ を $t\mapsto a$ から来る射とします。[ファイバーの計算法](../../AG/AG3-05/index.md#prop-ag3-05-fiber-coordinate) により
+例えば体 $k$ と元 $a\in k$ に対し、$S=\operatorname{Spec}k[t]$、$X=\operatorname{Spec}k[t,x]/(x^2-t)$、$S'=\operatorname{Spec}k$ とし、$g$ を $t\mapsto a$ から来る射とします。[ファイバーの計算法](../../AG/AG3-05/index.md#prop-ag3-05-fiber-coordinate) により
 
 $$
 k[t,x]/(x^2-t)\otimes_{k[t]}k
@@ -23,11 +23,20 @@ $$
 
 $a=0$ なら非被約な一点、$a=1$ かつ標数が2でなければ相異なる二点です。基底を変えることは、方程式の係数を変えることに対応します。
 
-アーベル群のエタール層 $\mathcal F$ も移す必要があります。逆像層 $g'^{-1}\mathcal F$ は、元の層の局所切断を新しいスキームに制限して層化したものです。構造層加群のテンソル積を伴う引き戻しとは区別します。幾何点 $\bar x'$ の茎は $\mathcal F_{g'(\bar x')}$ と同型で、逆像は完全です（Stacks Project, [§59.29](https://stacks.math.columbia.edu/tag/03PN), [§59.36](https://stacks.math.columbia.edu/tag/03PZ)）。例えば定数層の逆像は同じ群の定数層です。茎での完全性を使うのは [幾何点の茎による層の同型判定](../ETO3/index.md#thm-eto3-geometric-stalk-detection) と整合します。
+アーベル群のエタール層 $\mathcal F$ も移す必要があります。逆像層 $g'^{-1}\mathcal F$ は、元の層の局所切断を新しいスキームに引き戻して層化したものです。構造層加群のテンソル積を伴う引き戻しとは区別します。一般のスキームの射 $h:Y\to Z$ に対し、$h^{-1}$ は $Z$ 上の層から $Y$ 上の層への逆像関手を表します。
+
+[幾何点](../ETO2/index.md#def-eto2-geometric-point) $\bar y:\operatorname{Spec}\Omega\to Y$ で [茎](../ETO3/index.md#def-eto3-geometric-stalk) を取ると、次の同型があります（Stacks Project, [§59.36](https://stacks.math.columbia.edu/tag/03PZ)）。
+
+$$
+(h^{-1}\mathcal F)_{\bar y}\simeq
+\mathcal F_{h\circ\bar y}.
+$$
+
+ここでは $\mathcal F$ は $Z$ 上の層です。逆像は完全です。例えば [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) の逆像は同じ群の定数層です。エタール対象への逆像と幾何ファイバーへの逆像はいずれも制限と呼び、$\mathcal F|_Y=h^{-1}\mathcal F$ とも書きます。一般の射 $h$ の場合、これは部分集合への単なる制限ではありません。
 
 ## 2. 族全体のコホモロジーを層にする
 
-各エタール近傍 $U\to S$ について $X_U=X\times_S U$ を作ります。$X_U\to X$ は [エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change) によりエタールです。まず $X_U$ 上の切断を集めることで、基底の上に層を作ります。
+[小エタールsite](../ETO3/index.md#def-eto3-small-etale-site) の各対象 $U\to S$ について $X_U=X\times_S U$ を作ります。$X_U\to X$ は [エタール代数の基底変換](../ETO1/index.md#prop-eto1-base-change) によりエタールです。まず $X_U$ 上の切断を集めることで、基底の上に層を作ります。
 
 <a id="def-eto6-direct-image"></a>
 
@@ -46,7 +55,7 @@ $$
 $U$ のエタール被覆を $X_U$ に引き戻すとエタール被覆になるので、[エタール被覆による層条件](../ETO3/index.md#thm-eto3-cover-sheaf-test) が直像にも成立します。
 
 <!-- definition-example-start: def-eto6-direct-image -->
-**定義の確認**。$X=S\amalg S$ とし、$f$ は各成分上で恒等射とします。群 $A$ の定数層を $\underline A$ と書きます。$X_U=U\amalg U$ なので
+**定義の確認**。$X=S\amalg S$ とし、$f$ は各成分上で恒等射とします。群 $A$ の定数層を $\underline A$ と書きます。ここでは直和の各成分上の定数層は $S$ 上の定数層と同じであり、式の右辺の $\underline A(U)$ は $S$ 上の定数層の切断です。$X_U=U\amalg U$ なので
 
 $$
 (f_*\underline A)(U)=\underline A(U)\times\underline A(U).
@@ -55,7 +64,11 @@ $$
 制限は成分ごとに行います。被覆上で整合する二組の切断はそれぞれ一意に貼り合わさるため、確かに層です。$S$ が代数閉体のスペクトルなら $S$ における値は $A^2$ です。
 <!-- definition-example-end -->
 
-[エタール大域切断の左完全性](../ETO4/index.md#prop-eto4-left-exact) と同じく、直像は左完全です。実際、層の核は各対象で核を取って作れるので、直像は核を保ちます。全射は局所での持ち上げを要求するため、一般には保たれません。そこで [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) と同じ入射分解の操作を、直像に適用します。
+[エタール大域切断の左完全性](../ETO4/index.md#prop-eto4-left-exact) と同じく、直像は左完全です。実際、層の核は各対象で核を取って作れるので、直像は核を保ちます。全射は局所での持ち上げを要求するため、一般には保たれません。
+
+そこで [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) と同じ [入射分解](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-injective-resolution) の操作を、直像に適用します。十分な入射対象があるので分解を選べます。
+
+分解の微分を $d_I^j:I^j\to I^{j+1}$、直像に誘導される微分を $d^j=f_*d_I^j$ と書きます。$j$ は複体の次数であり、座標による微分ではありません。負次数の項は零とし、$\mathcal H^q$ は層としての核を像で割る操作です。
 
 <a id="def-eto6-higher-direct-image"></a>
 
@@ -71,13 +84,23 @@ $$
 > と定める。ここで層のコホモロジーとは微分の核を一つ前の微分の像で割った層である。
 <!-- formal-statement-end -->
 
-直像の左完全性により $R^0f_*\mathcal F=f_*\mathcal F$ です。入射分解の選択に依存しないことは導来関手の構成によります。
+直像の左完全性により $R^0f_*\mathcal F=f_*\mathcal F$ です。実際、$0\to f_*\mathcal F\to f_*I^0\to f_*I^1$ が完全で、負次数の項は零です。入射分解の選択に依存しないことは [右導来関手](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-derived-functor) の構成によります。
 
 <!-- definition-example-start: def-eto6-higher-direct-image -->
-**定義の確認**。$f=\operatorname{id}_S$ の場合は各次数で $f_*I^j=I^j$ です。入射分解の完全性から $q>0$ では $\ker d^q=\operatorname{im}d^{q-1}$。従って $R^qf_*\mathcal F=0$ となり、$q=0$ では $\ker d^0$ が $\mathcal F$ です。
+**定義の確認**。$f=\operatorname{id}_S$ の場合は各次数で $f_*I^j=I^j$、$d^j=d_I^j$ です。入射分解の完全性から
+
+$$
+\mathcal H^q(I^\bullet)=
+\begin{cases}
+\ker d_I^0\simeq\mathcal F & q=0,\\
+\ker d_I^q/\operatorname{im}d_I^{q-1}=0 & q>0.
+\end{cases}
+$$
+
+従って恒等射の高次直像は正次数で零です。
 <!-- definition-example-end -->
 
-一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [高次直像の茎に関する節](https://stacks.math.columbia.edu/tag/03Q7)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
+一般に $R^q f_*\mathcal F$ は、各エタール対象 $U\to S$ に群 $H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})$ を対応させる前層の層化です（Stacks Project, [Lemma 59.51.6](https://stacks.math.columbia.edu/tag/03Q8)）。$q=0$ では直像の定義に戻ります。高次では層化が必要であり、任意の $U$ で層の切断と元のコホモロジー群が等しいとは限りません。
 
 幾何点での茎は層化によって変わらないため、[エタール層の幾何点での茎](../ETO3/index.md#def-eto3-geometric-stalk) の定義から
 
@@ -90,7 +113,21 @@ $$
 
 ## 3. 比較写像の向き
 
-エタール対象を引き戻すとコホモロジー類も引き戻せます。例えば $U\to S$ の上の類は $U'=U\times_S S'$ の上に移り、さらに任意の $U'$ のエタール近傍に制限できます。この操作は近傍を縮める制限と可換です。逆像の層化と高次直像の層化により、自然な比較写像が得られます。
+エタール対象を引き戻すとコホモロジー類も引き戻せます。幾何点 $\bar s'$ の像を $\bar s=g\circ\bar s'$ と書きます。$\bar s$ のエタール近傍 $(U,\bar u)$ に対し、次のファイバー積を作ります。
+
+$$
+U'=U\times_S S',\qquad X'_{U'}=X'\times_{S'}U'.
+$$
+
+$U'$ は $\bar s'$ のエタール近傍になり、$X'_{U'}$ から $X_U$ への射 $h_U$ ができます。そこで局所的に
+
+$$
+H^q_{\mathrm{et}}(X_U,\mathcal F|_{X_U})
+\xrightarrow{h_U^*}
+H^q_{\mathrm{et}}(X'_{U'},(g'^{-1}\mathcal F)|_{X'_{U'}})
+$$
+
+と引き戻します。矢印上の $h_U^*$ は逆像層の操作から誘導されるコホモロジーの写像を表し、射 $h_U$ の逆写像ではありません。近傍をさらに細分したときも、射の合成に沿った引き戻しは順番に引き戻す操作と一致します。従って近傍ごとの写像は層化と両立し、次の自然な比較写像が得られます。
 
 <a id="def-eto6-base-change-map"></a>
 
@@ -111,13 +148,13 @@ $$
 **定義の確認**。$f$ が恒等射なら $f'$ も恒等射です。[エタール層の高次直像](#def-eto6-higher-direct-image) の計算を使うと、$q=0$ で両辺は $g^{-1}\mathcal F$、写像は恒等射です。$q>0$ で両辺は零層なので唯一の射です。いずれも引き戻しから得られ、同型です。
 <!-- definition-example-end -->
 
-自然性と一般の構成は Stacks Project, [§59.91, Remark 59.91.5](https://stacks.math.columbia.edu/tag/095S) に従います。比較写像は常に定義されますが、同型性は別の主張です。
+自然性と一般の構成は Stacks Project, [§59.91, 式 (59.91.5.2)–(59.91.5.3)](https://stacks.math.columbia.edu/tag/095S) に従います。比較写像は常に定義されますが、同型性は別の主張です。
 
 ## 4. 固有な族なら任意の基底へ移せる
 
 [固有射](../../CYC/CYC3/index.md#def-cyc3-proper) とは、有限型、分離的、普遍閉であることです。有限型は局所的に有限個の代数生成元で記述でき、射が準コンパクトであること、分離的とは対角射が閉埋込みであること、普遍閉とは任意の基底への移し替えの後も閉集合を閉集合に写すことです。射影的な射、例えば $\mathbb P^1_S\to S$ や有限射は固有です（Stacks Project, [§29.42](https://stacks.math.columbia.edu/tag/01W0)）。普遍閉性の仮定は、点を取り出すときに族の一部が境界から逃げる現象を制御します。
 
-係数の茎の各元がある正整数倍で零になるとき、アーベル群の層を捩れ層といいます。特に固定した整数 $n\geq1$ が層全体を零にするなら捩れ層です。
+係数の茎の各元がある正整数倍で零になるとき、アーベル群の層を捩れ層といいます。特に固定した整数 $n\geq1$ が層全体を零にするなら捩れ層です。$n$ が $S$ 上で可逆とは、各点の局所環で $n\cdot1$ が単元となることです。係数が $n$ 倍で零になる条件とは別の条件です。
 
 <a id="thm-eto6-proper-base-change"></a>
 
@@ -134,7 +171,7 @@ $$
 > は同型である。
 <!-- formal-statement-end -->
 
-引用：Stacks Project, [Theorem 59.91.11 (095T)](https://stacks.math.columbia.edu/tag/095T)。一般証明には厳密Hensel局所環（分離的な根の持ち上げが可能で、剰余体が分離閉体である局所環）上への還元、射影直線上のコホモロジーの制御、一般の固有射への還元が必要です。本講では定理を入力として、その帰結と仮定を計算します。有限係数の位数が基底で可逆であるという条件は、この定理にはありません。
+引用：Stacks Project, [Theorem 59.91.11 (095T)](https://stacks.math.columbia.edu/tag/095T)。原典は導来直像の比較が同型であることを示しています。逆像が完全なので次数 $q$ のコホモロジー層を取ると上の主張になります。一般証明には厳密Hensel局所環（分離的な根の持ち上げが可能で、剰余体が分離閉体である局所環）上への還元、射影直線上のコホモロジーの制御、一般の固有射への還元が必要です。本講では定理を入力として、その帰結と仮定を計算します。有限係数の位数が基底で可逆であるという条件は、この定理にはありません。
 
 ### 幾何ファイバーの計算へ
 
@@ -165,7 +202,7 @@ $$
 \simeq R^q(f_{\bar s})_*g'^{-1}\mathcal F.
 $$
 
-代数閉体の小エタールsite 上のアーベル群の層はアーベル群に対応し、大域切断は完全です（[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) の背景にある体の層の同値で、Galois群は自明）。左辺の大域切断は元の層の $\bar s$ での茎です。
+代数閉体の小エタールsite 上のアーベル群の層はアーベル群に対応し、大域切断は完全です（[体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) の圏の同値で、Galois群は自明）。$\operatorname{Spec}\Omega$ の恒等幾何点で茎を取ることは大域切断を取ることと一致します。第1節の逆像の茎の同型を $h=\bar s$ に適用すると、左辺の大域切断は元の層の $\bar s$ での茎です。
 
 右辺の大域切断を計算するために $\mathcal F|_{X_{\bar s}}\to J^\bullet$ を入射分解とします。大域切断が完全なので層のコホモロジーと交換でき、
 
@@ -179,9 +216,22 @@ $$
 
 ### 射影直線の族
 
-$f:\mathbb P^1_S\to S$ とし、$n$ は $S$ で可逆、係数は [1のn乗根のエタール層](../ETO5/index.md#def-eto5-roots-of-unity) $\mu_n$ とします。これは $n$ で零になる捩れ層で、$f$ は射影的なので固有です。任意の $\bar s$ に対して幾何ファイバーは $\mathbb P^1_\Omega$ です。
+$f:\mathbb P^1_S\to S$ とし、$n$ は $S$ で可逆、係数は [1のn乗根のエタール層](../ETO5/index.md#def-eto5-roots-of-unity) $\mu_n$ とします。これは $n$ で零になる捩れ層で、$f$ は射影的なので固有です。
 
-[射影直線上のO(d)の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-p1-sections) を $d=0$ に適用すると大域単元は $\Omega^\times$。[射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard) は $\mathbb Z$ です。[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) の第一列に代入すると
+任意の幾何点 $\bar s$ で幾何ファイバーは $\mathbb P^1_\Omega$ です。係数も引き戻します。1のn乗根を表すスキームは局所的に座標環の関係式 $T^n-1=0$ で与えられ、その関係式は基底変換で保たれます。従って幾何ファイバーへの逆像もその上の1のn乗根の層です。同じ記号 $\mu_n$ を用います。
+
+ここで係数体 $\Omega$ は任意の代数閉体であり、複素数体とは限りません。複素数体上で学んだ [射影直線上のO(d)の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-p1-sections) と同じ二つのアフィン開を用いて、任意の体で大域正則関数を計算します。
+
+座標 $z$ と $w=1/z$ の二つの開上では、それぞれ $\Omega[z]$ と $\Omega[w]$ の元です。重なりの環 $\Omega[z,z^{-1}]$ で一致するためには正の冪と負の冪がいずれも消える必要があります。
+
+$$
+\Omega[z]\cap\Omega[z^{-1}]=\Omega
+\quad\text{（共通の Laurent 多項式環の中で）}.
+$$
+
+したがって大域単元は $\Omega^\times$ です。さらに [射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard) の任意の体への拡張として、Stacks Project の [Lemma 31.29.5](https://stacks.math.columbia.edu/tag/0BXJ) を用います。体は一意分解整域なので適用でき、$d\mapsto[\mathcal O(d)]$ が $\mathbb Z$ から Picard 群への同型になります。
+
+[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) の第一列に代入します。以下で $\mathbb Z[n]=\{m\in\mathbb Z:nm=0\}$ です。
 
 $$
 0\to \Omega^\times/(\Omega^\times)^n
@@ -189,7 +239,20 @@ $$
 \to \mathbb Z[n]\to0.
 $$
 
-代数閉性から左端は零、整数群に非零の捩れ元はないので右端も零です。従って $H^1=0$。さらに滑らかな射影曲線の有限係数計算（Stacks Project, [Lemma 59.69.1 (03RQ)](https://stacks.math.columbia.edu/tag/03RQ)）から二次群は $\mathbb Z/n\mathbb Z$、三次以上は零です。二次群の生成元は [有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) の $c_{1,n}(\mathcal O(1))$ です。実際 Kummer列の第二列により $\mathbb Z/n\mathbb Z$ が二次群に単射となり、両群の位数が同じなので全射でもあります。
+代数閉性から左端は零、整数群に非零の捩れ元はないので右端も零です。従って $H^1_{\mathrm{et}}(\mathbb P^1_\Omega,\mu_n)=0$。
+
+さらに $\mathbb P^1_\Omega$ は代数閉体上の滑らかな射影曲線で、$n$ は可逆なので有限係数計算（Stacks Project, [Lemma 59.69.1 (03RQ)](https://stacks.math.columbia.edu/tag/03RQ)）から二次群は $\mathbb Z/n\mathbb Z$、三次以上は零です。
+
+[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) の第二列の単射は
+
+$$
+\mathbb Z/n\mathbb Z
+\longrightarrow H^2_{\mathrm{et}}(\mathbb P^1_\Omega,\mu_n),
+\qquad
+[d]\longmapsto c_{1,n}(\mathcal O(d)).
+$$
+
+両群の位数が $n$ なのでこの単射は全射でもあります。従って [有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) の $c_{1,n}(\mathcal O(1))$ が生成元です。零次群は $\mu_n(\Omega)$ です。実際、正則単元は定数であり、その $n$ 乗が1になるものを取ります。
 
 [固有射の幾何ファイバーと茎の同定](#prop-eto6-fiber-stalk) から
 
@@ -235,7 +298,16 @@ $$
 
 右列は $f$ が滑らかなら任意の $g$ に沿って交換できるという主張ではありません。滑らかさを要求する矢印の位置が重要です。
 
-例えば $S=\mathbb A^1_k$、$X=D(t)$、$f$ を開埋込みとし、$S'=\mathbb A^1_S$、$g$ を射影とします。$f$ は主開埋込みなのでアフィンかつ分離的、従って準コンパクト・準分離的です。$g$ は上の持ち上げ条件を満たします。$\operatorname{char}k\nmid n$ なら $\underline{\mathbb Z/n\mathbb Z}$ を係数に取り、滑らかな基底変換定理を使えます。ここで $f$ は固有ではありません。
+例えば体 $k$ と正整数 $n$ に対し、基底と族を次のように取ります。
+
+$$
+S=\mathbb A^1_k,\qquad X=D(t),\qquad
+S'=\mathbb A^1_S.
+$$
+
+$f$ は主開埋込みなのでアフィンかつ分離的、従って準コンパクト・準分離的です。$g$ は射影で、上の持ち上げ条件を満たします。
+
+$n$ が体 $k$ で非零（正標数 $p$ なら $p\nmid n$、標数0なら任意の正整数）であれば可逆です。従って係数を $\underline{\mathbb Z/n\mathbb Z}$ として [滑らかな基底変換定理](#thm-eto6-smooth-base-change) を使えます。この族の射 $f$ は固有ではありません。
 
 ## 6. 条件を外すと何が壊れるか
 
@@ -261,7 +333,20 @@ $$
 H^0_{\mathrm{et}}(X_{\bar 0},\underline A)=0.
 $$
 
-原点への射は滑らかでもありません。例えば $k[t]\to k$ の上で $t$ を $\epsilon$ に送る $k[\epsilon]/(\epsilon^2)$ を取ると、$t$ を零に送る商環への写像はその基底代数写像に沿って持ち上がりません。従って二つの定理のどちらも適用できません。開曲線の族では、近傍で存在する成分が特定の点で消えることがあるのです。
+原点への射は滑らかでもありません。[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra) の持ち上げ条件を次の環で調べます。
+
+$$
+R=k[t],\quad B=k=R/(t),\quad
+C=k[\epsilon]/(\epsilon^2),\quad I=(\epsilon).
+$$
+
+$C$ には $t\mapsto\epsilon$ で $R$-代数構造を入れます。$C/I=k$ への恒等写像は $R$-代数写像ですが、その持ち上げ $\varphi:B\to C$ が存在すれば
+
+$$
+0=\varphi(0)=\varphi(t\bmod(t))=\epsilon
+$$
+
+となり、$\epsilon\ne0$ に反します。従って二つの定理のどちらも適用できません。開曲線の族では、近傍で存在する成分が特定の点で消えることがあるのです。
 
 ### 標数と係数の衝突
 
@@ -274,7 +359,27 @@ $$
 \xrightarrow{z\mapsto z^p-z}\mathbb G_a\to0
 $$
 
-は完全です。核は $Z^p-Z=\prod_{a\in\mathbb F_p}(Z-a)$ の相異なる根からなり、局所定数です。全射性は任意の局所関数 $b$ に対して $Z^p-Z-b$ を根とする有限自由被覆を作れば分かります。導関数は $-1$ なので [標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) が使えます。アフィン上の $\mathbb G_a$ の高次コホモロジーは零です（Stacks Project, [§59.63](https://stacks.math.columbia.edu/tag/0A3J)）。従って [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) から任意の体 $L$（標数 $p$）について
+は完全です。まず $z\mapsto z^p-z$ は標数 $p$ で加法的です。核は $Z^p-Z=\prod_{a\in\mathbb F_p}(Z-a)$ の相異なる根に対応します。異なる根の差が単元なので中国剰余定理により、この多項式の根を表すスキームは $p$ 個の基底のコピーの直和です。その切断は局所定数の $\mathbb F_p$ 値となります。
+
+全射性はアフィンなエタール対象 $\operatorname{Spec}R$ 上の関数 $b\in R$ ごとに調べます。多項式 $P(Z)=Z^p-Z-b$ について $Z$ を変数、$b$ を固定した係数として形式微分すると
+
+$$
+P'(Z)=pZ^{p-1}-1=-1.
+$$
+
+$P$ はモニックで、$P'$ が商環の単元なので [標準エタール表示の判定](../ETO1/index.md#thm-eto1-standard-etale) が使えます。
+
+商環 $R[Z]/(P)$ は $1,Z,\ldots,Z^{p-1}$ を基底とする階数 $p$ の自由加群です。各点の剰余体へ移しても、次数 $p$ のモニック多項式による非零の商環となるため、各ファイバーは空でありません。従ってこのエタール射は全射で、そこで $Z$ の類が $b$ の局所的な逆像になります。
+
+アフィン上の $\mathbb G_a$ の高次コホモロジーは零です（Stacks Project, [§59.63](https://stacks.math.columbia.edu/tag/0A3J)）。任意の標数 $p$ の体 $L$ について [エタールコホモロジーの長完全列](../ETO4/index.md#thm-eto4-long-exact) の該当部分は
+
+$$
+L[x]\xrightarrow{h\mapsto h^p-h}L[x]
+\longrightarrow H^1_{\mathrm{et}}(\mathbb A^1_L,\underline{\mathbb F_p})
+\longrightarrow H^1_{\mathrm{et}}(\mathbb A^1_L,\mathbb G_a)=0.
+$$
+
+完全性から
 
 $$
 H^1_{\mathrm{et}}(\mathbb A^1_L,\underline{\mathbb F_p})
@@ -283,7 +388,20 @@ $$
 
 を得ます。右辺は加法群としての商です。
 
-$S'=\mathbb A^1_k$ の幾何的生成点の体を $\Omega=\overline{k(t)}$ とします。左辺の直像を引き戻した層は定数層で、茎は $k[x]$ の上の商です。右辺の茎には族全体の方程式 $z^p-z=tx$ から来る類があります。もしその類が左辺の像なら、幾何ファイバーに制限したとき、ある $a(x)\in k[x]$ に対し
+$S'=\mathbb A^1_k$ の幾何的生成点の体を $\Omega=\overline{k(t)}$ とします。ここで $t$ は $k$ 上超越的です。
+
+$S=\operatorname{Spec}k$ 上の層は [体のエタールコホモロジーとGaloisコホモロジー](../ETO4/index.md#thm-eto4-field-comparison) の同値により定数層です。第2節の層化の公式を代数閉体の点で用いると、高次直像の値は
+
+$$
+\Gamma(S,R^1f_*\underline{\mathbb F_p})
+\simeq H^1_{\mathrm{et}}(\mathbb A^1_k,\underline{\mathbb F_p}).
+$$
+
+従って左辺の茎は $k[x]$ 上の加法群の商です。
+
+一方、$f'$ の全空間は $\operatorname{Spec}k[t,x]$ です。方程式 $z^p-z=tx$ の局所解の差は $\mathbb F_p$ 値です。Artin–Schreier 列の接続写像でこの方程式に対応するコホモロジー類を作り、第2節の層化の公式でその切断を幾何的生成点の茎に送ります。
+
+第3節の比較写像の構成から、左辺の元をこの茎に送り、さらに幾何ファイバーへ引き戻す操作は、係数の包含 $k[x]\to\Omega[x]$ で多項式を移す操作と一致します。従って $tx$ の類が左辺の像なら、ある $a(x)\in k[x]$ に対し
 
 $$
 tx-a(x)=h(x)^p-h(x),\qquad h(x)\in\Omega[x]
@@ -296,9 +414,11 @@ $$
 =cx^{pm}-c^{1/p}x^m.
 $$
 
-$k$ は完全なので係数の根は $k$ にあります。消した項より低い次数の項だけが加わるため、最高次の該当項から順次消す操作は有限回で止まります。定数項も $k$ の Artin–Schreier 写像の像です。
+$k$ は代数閉体なので係数の根は $k$ にあります。消した項より低い次数の項だけが加わるため、最高次の該当項から順次消す操作は有限回で止まります。定数項も $k$ の Artin–Schreier 写像の像です。
 
-こうして正の指数が全て $p$ の倍数でない代表元を取れます。左辺の一次の係数は $t-a_1\ne0$ なので非定数であり、最高次数は $p$ で割れません。
+$a$ を $a-(v^p-v)$ に替えるたびに右辺の $h$ を $h+v$ に替えれば等式は保たれます。
+
+こうして正の指数が全て $p$ の倍数でない代表元を取れます。$a_1$ を $a(x)$ の一次の係数（一次項がなければ0）とすると、左辺の一次の係数は $t-a_1\ne0$ なので非定数であり、最高次数は $p$ で割れません。
 
 一方、$h$ が非定数なら右辺の最高次数は $p\deg h$、定数なら右辺も定数です。矛盾です。
 
@@ -374,7 +494,11 @@ $$
 \simeq\mathbb C[t,t^{-1},u].
 $$
 
-したがって $X'=D(t)\times\mathbb A^1_{\mathbb C}$ である。$f$ はアフィンの開埋込みで準コンパクトかつ分離的。$g$ の環は多項式環で、平方零の商環における変数 $u$ の像は任意に持ち上げられる。有限表示でもあるので [有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra) を満たす。5は $\mathbb C$ で可逆だから [滑らかな基底変換定理](#thm-eto6-smooth-base-change) を使える。$f(X)=D(t)$ は閉集合でないため $f$ は固有でない。
+したがって $X'=D(t)\times\mathbb A^1_{\mathbb C}$ である。$f$ はアフィンの開埋込みで準コンパクトかつ分離的。分離性から対角射は閉埋込みなので準コンパクトであり、$f$ は準分離的でもある。
+
+$g$ に対応する環準同型は $\mathbb C[t]\to\mathbb C[t,u]$ で、平方零の商環における変数 $u$ の像は任意に持ち上げられる。有限表示でもあるので [有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra) を満たす。
+
+5は $\mathbb C$ で可逆だから [滑らかな基底変換定理](#thm-eto6-smooth-base-change) を使える。一方、$f(X)=D(t)$ は閉集合でないため $f$ は [固有射](../../CYC/CYC3/index.md#def-cyc3-proper) ではない。
 <!-- solution-end -->
 
 <a id="eto6-b1"></a>
@@ -388,7 +512,7 @@ $f:\mathbb P^1_{\mathbb C[t]}\to\operatorname{Spec}\mathbb C[t]$、係数 $\mu_6
 <!-- solution-start -->
 **詳細解答**。射は射影的で固有、$\mu_6$ は6で零になる。[固有射の幾何ファイバーと茎の同定](#prop-eto6-fiber-stalk) により幾何ファイバー $\mathbb P^1_\Omega$ で計算する。
 
-大域単元は $\Omega^\times$（[射影直線上のO(d)の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-p1-sections)）、Picard群は $\mathbb Z$（[射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard)）。[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) から
+第4節の任意の体に対する計算より大域単元は $\Omega^\times$、Picard群は $\mathbb Z$ で、$\mathcal O(1)$ が生成元である。$\Omega$ は代数閉体で標数0なので6が可逆であり、[Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) から
 
 $$
 0\to \Omega^\times/(\Omega^\times)^6
@@ -396,7 +520,14 @@ $$
 \to\mathbb Z[6]\to0.
 $$
 
-両端が零なので一次の茎は零。二次は本文で用いた [滑らかな射影曲線の計算](https://stacks.math.columbia.edu/tag/03RQ) と Kummer列の単射を合わせて $\mathbb Z/6\mathbb Z$ であり、$\mathcal O(1)$ の類が生成元である。$\mathcal O(4)$ の類はその4倍。$4m=0\bmod6$ は $3\mid m$ と同値なので位数は3である。
+両端が零なので一次の茎は零。二次は本文で用いた [滑らかな射影曲線の計算](https://stacks.math.columbia.edu/tag/03RQ) と [Kummer列の低次コホモロジー](../ETO5/index.md#thm-eto5-kummer-cohomology) の単射を合わせて $\mathbb Z/6\mathbb Z$ であり、$\mathcal O(1)$ の類が生成元である。接続写像は群準同型なので $\mathcal O(4)=\mathcal O(1)^{\otimes4}$ の類はその4倍。正整数 $m$ がこの類を零にする条件は
+
+$$
+6\mid4m\ \Longleftrightarrow\ 3\mid2m
+\ \Longleftrightarrow\ 3\mid m.
+$$
+
+最小の正整数は3なので、位数は3である。
 <!-- solution-end -->
 
 <a id="eto6-b2"></a>
@@ -410,7 +541,7 @@ $S=\mathbb A^1_{\mathbb C}$、$X=D(t)$、$j:X\to S$、$A=\mathbb Z/2\mathbb Z$ �
 <!-- solution-start -->
 **詳細解答**。原点へ制限すると $t=0$ と $t$ が単元である条件を同時に課すため環は零環。従ってファイバーは空で、比較写像の右辺は零群。
 
-左辺は $(j_*\underline A)_{\bar0}$ である。[エタール層の直像](#def-eto6-direct-image) と [エタール層の幾何点での茎](../ETO3/index.md#def-eto3-geometric-stalk) によれば、定数切断 $1$ の類が零になるには原点を通るあるエタール近傍に制限したとき零にならなければならない。エタール射は開写像なので、その近傍の像は原点の開近傍であり、$D(t)$ と交わる。従って引き戻された開集合は空ではなく、定数切断 $1$ は非零である。どの近傍でも零にならず、非零の茎の元が零へ写る。よって単射でない。
+左辺は $(j_*\underline A)_{\bar0}$ である。[エタール層の直像](#def-eto6-direct-image) と [エタール層の幾何点での茎](../ETO3/index.md#def-eto3-geometric-stalk) によれば、定数切断 $1$ の類が零になるには原点を通るあるエタール近傍に制限したとき零にならなければならない。エタール射は [開写像](https://stacks.math.columbia.edu/tag/02GH) なので、その近傍の像は原点の開近傍であり、$D(t)$ と交わる。従って引き戻された開集合は空ではなく、定数切断 $1$ は非零である。どの近傍でも零にならず、非零の茎の元が零へ写る。よって単射でない。
 <!-- solution-end -->
 
 <a id="eto6-b3"></a>
@@ -424,9 +555,17 @@ $k$ を標数2の代数閉体、$\Omega=\overline{k(t)}$ とする。Artin–Sch
 <!-- solution-start -->
 **詳細解答**。像に含まれれば $tx-a(x)=h(x)^2-h(x)$ となる $a\in k[x]$、$h\in\Omega[x]$ がある。
 
-$a$ に偶数指数 $2m>0$ の項 $cx^{2m}$ があれば、$b^2=c$ となる $b\in k$ を選び、$(bx^m)^2-bx^m$ を引くとその項が消え、より低い次数の項だけが加わる。偶数指数の最大のものから繰り返せば有限回で正の偶数指数の項はなくなる。定数は $k$ の Artin–Schreier 写像の像なので消せる。
+$a$ に偶数指数 $2m>0$ の項 $cx^{2m}$ があれば、$b^2=c$ となる $b\in k$ を選ぶ。次の多項式を引くとその項が消え、より低い次数の項だけが加わる。
 
-こうして $a$ を正の奇数指数だけの多項式としてよい。$tx-a$ の $x$ の係数は $t-a_1\ne0$（$t$ は $k$ 上超越的）なので非定数で、最高次数は奇数。一方 $h$ が非定数なら $h^2-h$ の最高次数は $2\deg h$ で偶数。$h$ が定数なら右辺も定数。どちらも矛盾する。このため標数2では滑らかな基底変換の位数条件を捨てられない。
+$$
+(bx^m)^2-bx^m=cx^{2m}-bx^m.
+$$
+
+偶数指数の最大のものから繰り返せば有限回で正の偶数指数の項はなくなる。定数は $k$ の Artin–Schreier 写像の像なので消せる。$a$ から $v^2-v$ を引くときは $h$ に $v$ を加えるので、出発点の等式は保たれる。
+
+こうして $a$ を正の奇数指数だけの多項式としてよい。$tx-a$ の一次の係数は $t-a_1\ne0$（$t$ は $k$ 上超越的）なので非定数で、最高次数は奇数。
+
+一方、$h$ が非定数なら $h^2-h$ の最高次数は $2\deg h$ で偶数。$h$ が定数なら右辺も定数。どちらも矛盾する。このため標数2では滑らかな基底変換の位数条件を捨てられない。
 <!-- solution-end -->
 
 <a id="eto6-c1"></a>
@@ -442,7 +581,16 @@ $S=\mathbb A^1_{\mathbb C}$、$X=\operatorname{Spec}\mathbb C[t,x]/(x^2-t)$、$f
 3. $f_*\underline A$ が有限局所定数層ではないことを示せ。
 
 <!-- solution-start -->
-**詳細解答**。設問1。$x^2=t$ の関係を用いると各元を $b(t)+c(t)x$ の形にできる。モニック多項式による除法の余りが一意なので $1,x$ は $\mathbb C[t]$ 上の基底である。従って座標環は有限自由加群で $f$ は有限射、従って固有である。係数は5倍で零になるので [固有基底変換定理](#thm-eto6-proper-base-change) の仮定を満たす。
+**詳細解答**。設問1。$x^2=t$ の関係を用いると各元を $b(t)+c(t)x$ の形にできる。モニック多項式による除法の余りが一意なので、加群として
+
+$$
+\mathbb C[t,x]/(x^2-t)
+=\mathbb C[t]\oplus \mathbb C[t]x.
+$$
+
+任意の主開 $D(h)$ に制限しても局所化した環は $\mathbb C[t]_h$ 上の基底 $1,x$ を持つ。従って [有限射の定義](../ETO2/index.md#def-eto2-finite-etale) の有限生成加群条件を満たし、$f$ は有限射、従って [固有射](../../CYC/CYC3/index.md#def-cyc3-proper) である。
+
+係数は5倍で零になるので [固有基底変換定理](#thm-eto6-proper-base-change) の仮定を満たす。
 
 設問2。[固有射の幾何ファイバーと茎の同定](#prop-eto6-fiber-stalk) を $q=0$ に適用する。
 
@@ -453,7 +601,11 @@ $$
 
 $a\ne0$ なら $\alpha^2=a$ となる $\alpha\ne0$ を選べ、因子 $x-\alpha,x+\alpha$ は互いに素である。環は $\mathbb C\times\mathbb C$、零次群は $A^2$。$a=0$ なら唯一の素点を持つ環 $\mathbb C[x]/(x^2)$ なので零次群は $A$。
 
-設問3。[有限局所定数エタール層](../ETO3/index.md#def-eto3-locally-constant) なら原点のエタール近傍上で有限定数層となる。その近傍の原点を含む連結成分を取ってよい（ここでは有限型の複素曲線のエタール近傍を選べるので連結成分は開）。エタール射の像は開なので非零の閉点を含む。この成分上の定数層の茎は全て同じ位数を持つはずである。しかし原点上の茎は位数5、非零点上の茎は位数25で矛盾する。従って有限局所定数でない。
+設問3。[有限局所定数エタール層](../ETO3/index.md#def-eto3-locally-constant) なら原点を持ち上げるエタール近傍 $U\to S$ があり、そこである固定した有限集合 $M$ の定数層となる。
+
+エタール射は [開写像](https://stacks.math.columbia.edu/tag/02GH) なので、その像は原点の開近傍であり非零の閉点 $a$ を含む。その点の逆像から幾何点を選ぶと、第1節の逆像の茎の同型により、原点上と $a$ 上の両方の茎が $M$ に同型となるはずである。
+
+しかし位数は原点上で5、非零点上で25なので矛盾する。従って有限局所定数でない。
 
 固有基底変換が保証したのは各点での二通りの計算の一致であり、点を変えても群が一定という性質ではない。
 <!-- solution-end -->
