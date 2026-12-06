@@ -11,3 +11,4 @@
 8. [CYC8 変形による法錐とGysin写像の構成](textbook/volumes/dream_thater/代数系/CYC/CYC8/index.md)
 9. [CYC9 対角埋込みによる滑らかな多様体の交叉積・余次元](textbook/volumes/dream_thater/代数系/CYC/CYC9/index.md)
 10. [CYC10 複素サイクルの基本類・Gysin・cycle class写像と積の整合性](textbook/volumes/dream_thater/代数系/CYC/CYC10/index.md)
+11. [CYC11 代数的／ホモロジー的／数値的同値と対応の合成](textbook/volumes/dream_thater/代数系/CYC/CYC11/index.md)
