@@ -39,7 +39,7 @@ chapters:
     title: "l進系・逆極限・曲線のコホモロジー"
   - id: ETO9
     path: textbook/volumes/dream_thater/代数系/ETO/ETO9
-    status: planned
+    status: completed
     title: "Poincaré双対性・Künneth・cycle class比較"
   - id: ETO10
     path: textbook/volumes/dream_thater/代数系/ETO/ETO10
