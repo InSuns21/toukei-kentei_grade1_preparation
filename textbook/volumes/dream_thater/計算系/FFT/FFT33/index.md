@@ -6,7 +6,11 @@
 
 ## 1. 軸を大きさで分ける
 
-軸長を $a_1,\ldots,a_r\ge2$、全座標数を $N=\prod_i a_i$ とする。対数は底2、$t=\lceil\log_2 N\rceil$ と置く。各軸には[等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation) とその逆、または可逆な[三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz) のいずれか $T_i$ が与えられる。評価行列 $V_a(q)$ の成分は $q^{jk}$（$0\le j,k<a$）であり、節点 $1,q,\ldots,q^{a-1}$ は相異なる。
+軸長を $a_1,\ldots,a_r\ge2$、全座標数を $N=\prod_i a_i$ とする。対数は底2、$t=\lceil\log_2 N\rceil$ と置く。
+
+各軸には[等比格子上の評価行列](../FFT25/index.md#def-fft25-geometric-evaluation) とその逆、または可逆な[三角Toeplitz行列](../FFT25/index.md#def-fft25-triangular-toeplitz) のいずれか $T_i$ が与えられる。
+
+評価行列 $V_a(q)$ の成分は $q^{jk}$（$0\le j,k<a$）であり、節点 $1,q,\ldots,q^{a-1}$ は相異なる。
 
 たとえば有理数体で $a_1=2,a_2=3$、$q_1=2$ とし、第二軸を下三角Toeplitz行列にすると、
 
@@ -55,7 +59,7 @@ $$
 
 ### 証明の見取り図
 
-$t$ から $t^2$ の間の素数を順に掛けて $2a$ を越える直前で止める。最後の不足分だけを $\ell$ 冪で埋める。素数の供給は原論文では素数定理から得ているが、ここでは中央二項係数を使って必要な弱い評価だけを示す。
+$t$ から $t^2$ の間の素数を順に掛けて $2a$ を越える直前で止める。最後の不足分だけを $\ell$ 冪で埋める。素数が十分にあることを示すため、中央二項係数を使って必要な弱い評価だけを示す。
 
 <!-- proof-start -->
 ### 証明
@@ -150,7 +154,9 @@ $$
 
 根全体は積と逆元に閉じ、1を含む。有限可換群なので[有限可換群の最大位数元](../../../代数系/FLD/FLD3/index.md#lem-fld3-maximal-order-element) により最大位数 $u$ の元を選ぶと全根が $X^u-1$ の根となる。次数による根の個数の上界から $M\le u$、その元の冪は全て元の根集合に属するから $u\le M$。従って $u=M$ の元 $\zeta_M$ が得られる。[原始1のN乗根](../FFT1/index.md#def-fft1-primitive-root) の条件を満たす。
 
-任意の注文長 $v\mid M$ に対し $(\zeta_M^{M/v})^j=1$ は $M\mid (M/v)j$ と同値であり、さらに $v\mid j$ と同値である。従って $\zeta_M^{M/v}$ の位数は $v$。また[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $\zeta_M$ の最小多項式は $X^M-1$ を割り、[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) から $e\le M$ である。
+任意の注文長 $v\mid M$ に対し $(\zeta_M^{M/v})^j=1$ は $M\mid (M/v)j$ と同値であり、さらに $v\mid j$ と同値である。従って $\zeta_M^{M/v}$ の位数は $v$。
+
+また[代数的元の最小多項式の存在・一意性と既約性](../../../代数系/FLD/FLD1/index.md#thm-fld1-minimal-polynomial) により $\zeta_M$ の最小多項式は $X^M-1$ を割り、[単純代数拡大の次数公式](../../../代数系/FLD/FLD1/index.md#cor-fld1-simple-extension-degree) から $e\le M$ である。
 
 最後の不等式は
 
@@ -172,12 +178,18 @@ $$
 <!-- formal-statement-start -->
 > **命題（小さい軸のまとまりの短い操作列）**
 >
-> [補助根の体拡大と格納容量](#lem-fft33-extension-capacity) の軸のまとまりと拡大体 $E$ を取る。各 $T_i$ は $K$ 上の相異なる節点を持つ等比評価行列、その逆、または可逆な三角Toeplitz行列とする。$T=\bigotimes_i T_i$ に対し、任意の補助座標の初期値 $z$ を復元する作用 $(x,z)\mapsto(Tx,z)$ を持つ $E$ 上の操作列が存在する。全座標数は $O(B)$、操作列の長さは $O(1+\log_2 t)$ である。定数は体・軸数・行列の成分に依存しない。
+> [補助根の体拡大と格納容量](#lem-fft33-extension-capacity) の軸のまとまりと拡大体 $E$ を取る。
+>
+> 各 $T_i$ は $K$ 上の相異なる節点を持つ等比評価行列、その逆、または可逆な三角Toeplitz行列とする。
+>
+> $T=\bigotimes_i T_i$ に対し、任意の補助座標の初期値 $z$ を復元する作用 $(x,z)\mapsto(Tx,z)$ を持つ $E$ 上の操作列が存在する。
+>
+> 全座標数は $O(B)$、操作列の長さは $O(1+\log_2 t)$ である。定数は体・軸数・行列の成分に依存しない。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
 
-短い基数冪のFourier変換から因子 $d$ の変換を作り、それらを同期して長さ $b_a$ を作る。さらに本来の長さ $a$ へ戻して全軸を同期する。補助座標が復元されるので、各同期で他のファイバーを借用できる。
+短い固定基数の巡回Fourier変換から因子 $d$ の変換を作り、それらを同期して長さ $b_a$ を作る。さらに本来の長さ $a$ へ戻して全軸を同期する。補助座標が復元されるので、各同期で他のファイバーを借用できる。
 
 <!-- proof-start -->
 ### 証明
@@ -207,7 +219,7 @@ $$
 最後に同じ[軸操作列の補助座標共有と同期](../FFT27/index.md#lem-fft27-axis-synchronization) を今度はまとまり内の全 $T_i$ に適用する。座標上界の定数と層数上界の定数は先の構成で共通に取れており、全体の積は $B$ なので $O(B)$ 座標と $O(1+\log t)$ 層が得られる。補助座標上の作用は恒等である。
 <!-- proof-end -->
 
-この構成で短い軸を個別に順に処理する必要がなくなった。例えば補助長99は11点と9点の変換の積であり、27点の基数3の列からそれぞれの因子の列を作る。元の長さ30の行列の実装に戻った後も、他の小さい軸と同期できる。
+この構成で短い軸を個別に順に処理する必要がなくなった。例えば補助長99は11点と9点の変換の積であり、27点のradix-3操作列からそれぞれの因子の列を作る。元の長さ30の行列の実装に戻った後も、他の小さい軸と同期できる。
 
 ## 5. 拡大体の座標を独立入力に割り当てる
 
@@ -569,4 +581,4 @@ $$
 
 ## 参考文献
 
-- OpenAI, [The logarithmic exponent of finite Fourier transforms](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/grids.tex), 2026, §8, Theorem 8.1。補助長の素数供給には原論文の素数定理に代えて中央二項係数の初等的評価を用いた。
+- OpenAI, [The logarithmic exponent of finite Fourier transforms](https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/grids.tex), 2026, §8, Theorem 8.1。補助長の素数供給には中央二項係数の初等的評価を用いた。
