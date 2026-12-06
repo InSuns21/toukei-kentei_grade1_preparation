@@ -6,7 +6,7 @@
 
 ## 1. 複素次元から実次元へ
 
-複素座標 $z_j=x_j+iy_j$ の順序を使えば、複素 $d$ 次元の滑らかな空間に実 $2d$ 次元の向きを指定できます。ここで重要なのは座標を取り替えても向きが逆にならないことです。
+複素座標 $z_j=x_j+iy_j$ の順序を使えば、複素 $d$ 次元の滑らかな空間に実 $2d$ 次元の向きを指定できます。ここで重要なのは座標を取り替えても向きが逆にならないことです。複素基底を実基底へ展開し、旧実基底に対する新実基底の座標列を並べた基底変換行列の行列式が正かどうかで判定します。
 
 <a id="def-cyc10-complex-orientation"></a>
 
@@ -22,7 +22,20 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-cyc10-complex-orientation -->
-**定義の確認**。複素直線で基底 $1$ を $2+i$ に替えます。実基底 $(1,i)$ に関して新しい二列は $(2,1)^t$ と $(-1,2)^t$ です。行列式は $2\cdot2-(-1)\cdot1=5>0$ なので同じ向きです。
+**定義の確認**。複素直線で基底 $1$ を $2+i$ に替えます。新しい複素基底は非零です。対応する実基底の二つのベクトルは
+
+$$
+2+i=2\cdot1+1\cdot i,\qquad i(2+i)=-1\cdot1+2\cdot i.
+$$
+
+旧実基底 $(1,i)$ に対する係数を列に並べると、
+
+$$
+\begin{pmatrix}2&-1\\1&2\end{pmatrix},\qquad
+\det=2\cdot2-(-1)\cdot1=5>0.
+$$
+
+非零行列式により実基底であることが分かり、正符号により同じ向きと判定できます。
 <!-- definition-example-end -->
 
 <a id="prop-cyc10-orientation"></a>
@@ -37,13 +50,31 @@ $$
 <!-- proof-start -->
 ### 証明
 
-複素基底の変換を $A=B+iC$ とし、実座標を実部全体・虚部全体の順に並べると、対応する行列は
+複素基底の変換を可逆な $d\times d$ 複素行列 $A=B+iC$（$B,C$ は実行列）とします。複素座標 $z=x+iy$（$x,y\in\mathbb R^d$）に作用させると
+
+$$
+Az=(Bx-Cy)+i(Cx+By).
+$$
+
+従って実座標を実部全体・虚部全体の順に並べると、対応する行列は
 
 $$
 R(A)=\begin{pmatrix}B&-C\\C&B\end{pmatrix}.
 $$
 
-複素化した実座標 $(x,y)$ を $(x+iy,x-iy)$ に移す可逆変換で $R(A)$ は $\operatorname{diag}(A,\bar A)$ に共役です。ゆえに
+ここから行列式を求める間だけ $x,y$ の成分を複素数に拡張します。$w_+=x+iy$、$w_-=x-iy$ と置くと、
+
+$$
+x=(w_++w_-)/2,\qquad y=(w_+-w_-)/(2i)
+$$
+
+なのでこの座標変換は可逆です。$R(A)$ による新座標を $x'=Bx-Cy$、$y'=Cx+By$ と書けば、
+
+$$
+x'+iy'=A(x+iy),\qquad x'-iy'=\bar A(x-iy).
+$$
+
+ここで $\bar A=B-iC$ は成分ごとの複素共役です。従って新座標での行列は $\operatorname{diag}(A,\bar A)$（二つの対角ブロック）となります。実行列の行列式は複素数上で計算しても同じ値なので、
 
 $$
 \det_{\mathbb R} R(A)=\det_{\mathbb C} A\,\overline{\det_{\mathbb C}A}=|\det_{\mathbb C}A|^2>0.
@@ -58,13 +89,13 @@ $$
 
 滑らかなコンパクト多様体には[基本類の存在一意性](../../../幾何系/ATOP/ATOP34/index.md#thm-atop34-fundamental-class)があります。しかし特異曲線では特異点を取り除くと非コンパクトになり、通常の有限鎖では曲線全体を表せなくなります。
 
-ここで無限個の単体を許し、各コンパクト集合と交わる単体は有限個という条件を課した鎖を使います。
+ここで通常の[特異鎖群](../../../幾何系/ATOP/ATOP16/index.md#def-atop16-singular-chains)を拡張し、無限個の単体を許しながら各コンパクト集合と交わる単体は有限個という条件を課した鎖を使います。
 
 <a id="def-cyc10-bm-homology"></a>
 
 <!-- formal-statement-start -->
 > **定義（局所有限ホモロジー）**
-> 局所コンパクトな複素代数集合の位相空間 $T$ 上の局所有限特異鎖群を $C_j^{\mathrm{lf}}(T)$ とする。元は特異 $j$ 単体の整数係数の形式和で、各コンパクト集合と交わる非零係数の単体は有限個である。通常の境界演算 $\partial_j$ を各単体に適用し、
+> 局所コンパクトな Hausdorff 空間 $T$（ここでは主に複素代数集合の解析化）上の局所有限特異鎖群を $C_j^{\mathrm{lf}}(T)$ とする。元は特異 $j$ 単体の整数係数の形式和で、各コンパクト集合と交わる非零係数の単体は有限個である。通常の境界演算 $\partial_j$ を各単体に適用し、
 >
 $$
 H_j^{BM}(T)=\ker\partial_j/\operatorname{im}\partial_{j+1}
@@ -91,13 +122,13 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（複素サイクルの基本類）**
-> 整な複素射影多様体 $V$ の複素次元を $d$ とし、滑らかな部分を $U$ とする。複素向きによる $U^{an}$ の局所有限基本類を制限として持つ唯一の類
+> 整な複素射影多様体 $V$ の複素次元を $d$ とし、滑らかな部分を $U$ とする。複素向きによる $U^{an}$ の局所有限基本類を制限として持つ唯一の類（存在と一意性は直後の定理で示す）
 >
 $$
 [V]_{\mathrm{top}}\in H_{2d}(V^{an};\mathbb Z)
 $$
 
-> を $V$ の基本類とする。射影スキーム $X$ 上の $d$ 次元サイクル $z=\sum_i m_i[V_i]$ に対して、包含 $j_i:V_i^{an}\hookrightarrow X^{an}$ を用い、
+> を $V$ の基本類とする。射影スキーム $X$ 上の $d$ 次元[サイクル](../CYC1/index.md#def-cyc1-cycle) $z=\sum_i m_i[V_i]$ に対して、包含 $j_i:V_i^{an}\hookrightarrow X^{an}$ を用い、
 >
 $$
 c_X(z)=\sum_i m_i(j_i)_*[V_i]_{\mathrm{top}}
@@ -148,8 +179,8 @@ $V^{an}$ はコンパクトなので左側の $H_{2d}^{BM}(V^{an})$ は通常の
 
 以下の二つの比較事実を Fulton, §19.1（特に固有射との両立および Lemma 19.1.3）から用います。
 
-- 固有射 $g:T\to X$ とサイクル $z$ について $c_X(g_*z)=g_*c_T(z)$。等次元の支配射では一般点上の写像度が関数体の拡大次数に等しく、次元が落ちれば像の閉部分の該当ホモロジーが消え、そこを経由する押し出しが零になります。
-- 整な射影多様体 $T$ から滑らかな射影曲線 $B$ への支配射 $f$ に対し、点 $b$ のファイバーの基本サイクルを $[T_b]$ とすると、その $T$ 内のホモロジー類は $f^*\eta_b\frown[T]_{\mathrm{top}}$ です。ここで $\eta_b\in H^2(B^{an})$ は点の双対類です。非被約ファイバーも長さの係数を持ちます。局所モデル $t=z^m$ では小円上の写像が $m$ 回巻くため係数 $m$ が現れます。一般の特異ファイバーについての比較補題は引用とし、次の降下の論証を示します。
+- [固有射のサイクルの押し出し](../CYC3/index.md#def-cyc3-push)を用いると、射影スキーム間の固有射 $g:T\to X$ とサイクル $z$ について $c_X(g_*z)=g_*c_T(z)$。等次元の支配射では一般点上の写像度が関数体の拡大次数に等しく、次元が落ちれば像の閉部分の該当ホモロジーが消え、そこを経由する押し出しが零になります。
+- 整な射影多様体 $T$ から滑らかな射影曲線 $B$ への支配射 $f$ に対し、点 $b$ のファイバーの基本サイクルを $[T_b]$ とすると、その $T$ 内のホモロジー類は $f^*\eta_b\frown[T]_{\mathrm{top}}$ です。ここで $\eta_b\in H^2(B^{an})$ は点の双対類（[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の逆で点のホモロジー類を移したもの）であり、$f^*$ は解析化した射によるコホモロジーの引き戻し、$\frown$ は[cap積](../../../幾何系/ATOP/ATOP35/index.md#def-atop35-cap)です。非被約ファイバーも長さの係数を持ちます。局所モデル $t=z^m$ では小円上の写像が $m$ 回巻くため係数 $m$ が現れます。一般の特異ファイバーについての比較補題は引用とし、次の降下の論証を示します。
 
 <a id="thm-cyc10-rational-descent"></a>
 
@@ -197,13 +228,13 @@ D_X:H^j(X^{an})\xrightarrow{\sim}H_{2n-j}(X^{an}),\qquad
 D_X(u)=u\frown[X]_{\mathrm{top}}
 $$
 
-が得られます。従って $d=n-p$ 次元のサイクルは $2(n-d)=2p$ 次数のコホモロジー類に移ります。
+が得られます。ここで $H_j$ はホモロジー、$H^j$ はコホモロジーの次数を表し、係数を省略した場合は整数係数です。負次数の群は零とします。従って $d=n-p$ 次元のサイクルは $2(n-d)=2p$ 次数のコホモロジー類に移ります。
 
 <a id="def-cyc10-cycle-class"></a>
 
 <!-- formal-statement-start -->
 > **定義（サイクル類写像）**
-> 滑らかな連結複素射影多様体 $X$ の複素次元を $n$ とする。余次元 $p$ に対し、サイクル類写像（cycle class写像）を
+> 滑らかな連結複素射影多様体 $X$ の複素次元を $n$ とする。整数 $0\le p\le n$ に対し、サイクル類写像（cycle class写像）を
 >
 $$
 \operatorname{cl}_X:CH^p(X)=CH_{n-p}(X)\longrightarrow H^{2p}(X^{an};\mathbb Z),
@@ -233,9 +264,16 @@ $$
 
 ### 4.1 Gysin写像はどちらの次元を下げるか
 
-滑らかな複素多様体 $Y$ の滑らかな閉部分 $S$ の複素余次元を $r$ とします。位相側では法方向の実次元 $2r$ を使います。[部分多様体の相対双対類](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)は小さな法円板で評価が1となる類 $u_i\in H^{2r}(Y^{an},Y^{an}\setminus S^{an})$ を与えます。任意の射に沿ってこの相対類を引き戻し、その後に cap 積を取ることができます。
+滑らかな複素射影多様体 $Y$ の滑らかな閉部分 $S$ の一定の複素余次元を $r$ とします。まず $r>0$ の場合を考えます。位相側では法方向の実次元 $2r$ を使います。[部分多様体の相対双対類](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)は小さな法円板で評価が1となる類 $u_i\in H^{2r}(Y^{an},Y^{an}\setminus S^{an})$ を与えます。任意の射に沿ってこの相対類を引き戻し、その後に cap 積を取ることができます。
 
-支持付きcap積は相対コホモロジー類と局所有限ホモロジーの組から閉集合上の局所有限ホモロジー類を作る演算であり、ここでは Fulton, §19.1 の演算と自然性を使います。全空間に押し出すと通常のcap積になります。
+支持付きcap積は相対コホモロジー類と局所有限ホモロジーの組から閉集合上の局所有限ホモロジー類を作る演算であり、ここでは Fulton, §19.1 の演算と自然性を使います。ここでは $f^{-1}(S^{an})=T_S^{an}$ なので、相対コホモロジーの引き戻しの型は
+
+$$
+f^*:H^{2r}(Y^{an},Y^{an}\setminus S^{an})
+\to H^{2r}(T^{an},T^{an}\setminus T_S^{an})
+$$
+
+です（$f$ は解析化した連続写像も表します）。全空間に押し出すと通常のcap積になります。$r=0$ なら $S$ は $Y$ の開閉部分であり、相対類は $S$ 上で1、補集合上で0となる0次類とします。この場合のGysin写像は対応する開閉部分への制限です。
 
 <a id="def-cyc10-top-gysin"></a>
 
@@ -262,7 +300,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（代数的Gysin写像と位相的Gysin写像の比較）**
-> 滑らかな複素射影多様体間の余次元 $r$ の閉埋込み $i:S\hookrightarrow Y$、射影スキームからの射 $T\to Y$ を取る。$T_S=S\times_Y T$ とし、$a\in CH_d(T)$ とする。次式は $H_{2d-2r}(T_S^{an})$ で成立する。
+> 滑らかな複素射影多様体間の一定の複素余次元 $r$ の閉埋込み $i:S\hookrightarrow Y$、射影スキームからの射 $T\to Y$ を取る。代数側の $i^!$ は[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)、位相側は直前の[定義](#def-cyc10-top-gysin)による。$T_S=S\times_Y T$ とし、$a\in CH_d(T)$ とする。次式は $H_{2d-2r}(T_S^{an})$ で成立する。
 >
 $$
 c_{T_S}(i^!a)=i_{\mathrm{top}}^!c_T(a).
@@ -271,15 +309,21 @@ $$
 
 この定理は Fulton, *Intersection Theory*, 2nd ed., §19.2, Theorem 19.2 の滑らかな埋込みの場合です。代数側の $i^!$ は[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin)です。一般の比較証明は法錐への変形と局所有限ホモロジーの特殊化の比較を要するので引用します。代数側の変形は元の部分の類を法錐へ移し、束の引き戻しを逆にします。位相側で対応する法方向の演算が相対双対類とのcap積です。交叉が横断しないときにも定理を使用できる点が本質です。
 
-$T=Y$ で $S,Y$ が滑らかな場合、任意の $b=D_Y(v)$ に対し、cap積の自然性と結合性、および相対双対類による基本類の復元から
+$T=Y$ で $S,Y$ が滑らかな場合、任意の $b=D_Y(v)$ に対し、[cap積の自然性](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-naturality)と支持付きcap積の結合性、および[相対双対類による基本類の復元](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)（正余次元の場合）から
 
 $$
 i_{\mathrm{top}}^!b
 =u_i\frown(v\frown[Y]_{\mathrm{top}})
-=i^*v\frown[S]_{\mathrm{top}}=D_S(i^*v).
+=i^*v\frown(u_i\frown[Y]_{\mathrm{top}}).
 $$
 
-$u_i$ は偶数次数なので順序交換の符号は正です。つまりホモロジーでは $2r$ 次数下がりますが、双対で見れば通常の引き戻しは次数を変えません。ここで引用した一般比較は、この滑らかな場合の計算だけからは従いません。
+支持付きcap積 $u_i\frown[Y]_{\mathrm{top}}$ は $S$ 上の基本類そのものです。従って
+
+$$
+i_{\mathrm{top}}^!b=i^*v\frown[S]_{\mathrm{top}}=D_S(i^*v).
+$$
+
+$u_i$ は偶数次数なので順序交換の符号は正です。つまりホモロジーでは $2r$ 次数下がりますが、双対で見れば通常の引き戻しは次数を変えません。余次元0でも開閉部分への制限で同じ式が成り立ちます。ここで引用した一般比較は、この滑らかな場合の計算だけからは従いません。
 
 ### 4.2 対角に適用する
 
@@ -302,7 +346,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$u=\operatorname{cl}_X(a)$、$v=\operatorname{cl}_X(b)$ と置きます。複素多様体の積の向きは因子の向きを並べたものです。整部分の滑らかな部分で局所有限基本類の外積が積の基本類となり、特異部分を越える延長の一意性と固有包含への自然性から、任意のサイクルの外積について
+$u=\operatorname{cl}_X(a)$、$v=\operatorname{cl}_X(b)$ と置きます。複素多様体の積の向きは因子の向きを並べたものです。整部分の滑らかな部分で局所有限基本類の外積が積の基本類となり、[特異部分を越える延長の一意性](#thm-cyc10-fundamental-class)と[固有包含への自然性](#thm-cyc10-rational-descent)から、任意のサイクルの外積について
 
 $$
 c_{X\times X}(a\times b)=c_X(a)\times c_X(b).
@@ -382,7 +426,14 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-新しい実基底は $(-3+4i,-4-3i)$ なので列を並べると
+新しい複素基底は非零であり、
+
+$$
+-3+4i=-3\cdot1+4\cdot i,\qquad
+i(-3+4i)=-4\cdot1-3\cdot i.
+$$
+
+旧実基底 $(1,i)$ に対する係数を列として並べると
 
 $$
 \begin{pmatrix}-3&-4\\4&-3\end{pmatrix}.
@@ -397,7 +448,7 @@ $$
 
 - Level: A
 
-滑らかな複素射影5次元多様体内の複素2次元の整部分の基本類とサイクル類の次数を求めよ。
+滑らかな連結複素射影5次元多様体内の複素2次元の整部分の基本類とサイクル類の次数を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -442,7 +493,7 @@ $$
 r=s^{-1}\frac{(1-s)^3}{(1+2s)^2}.
 $$
 
-右の分数は $s=0$ で1なので極の位数1です。因子は $3[1]-2[-2]-[\infty]$。各点の双対類は同じ $h\in H^2(\mathbb P^{1,an})$ なので像は $(3-2-1)h=0$ です。[有理同値への降下](#thm-cyc10-rational-descent)を具体的に確認しました。
+右の分数は $s=0$ で1なので極の位数1です。従って[主因子](../CYC1/index.md#def-cyc1-cycle-divisor)は $3[1]-2[-2]-[\infty]$。各点の双対類は[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)により同じ $h\in H^2(\mathbb P^{1,an})$ なので像は $(3-2-1)h=0$ です。[有理同値への降下](#thm-cyc10-rational-descent)を具体的に確認しました。
 <!-- solution-end -->
 
 <a id="ex-cyc10-b1"></a>
@@ -456,7 +507,7 @@ $\mathbb P^2$ 上の直線 $L$ の二重化 $D$ と $L$ は同じ点集合を持
 <!-- solution-start -->
 **詳細解答**
 
-$L$ の生成点で局所方程式を $u=0$ とすれば $D$ は $u^2=0$ です。$D$ の生成点の局所環は剰余体上で $1,u$ に対応する二段の組成列を持つので長さ2です。[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)は $[D]=2[L]$。定義から $\operatorname{cl}([D])=2h$、$\operatorname{cl}([L])=h$ です。
+$L$ の生成点で局所方程式を $u=0$ とすれば $D$ は $u^2=0$ です。$D$ の生成点の局所環は$R/(u^2)$（$R=\mathcal O_{\mathbb P^2,\eta_L}$、$u$ はその一様化元）です。$0\subset (u)/(u^2)\subset R/(u^2)$ の二つの商はともに剰余体 $R/(u)$ と同型なので長さ2です。[基本サイクル](../CYC3/index.md#def-cyc3-fundamental-cycle)は $[D]=2[L]$。定義から $\operatorname{cl}([D])=2h$、$\operatorname{cl}([L])=h$ です。
 
 [積との両立](#thm-cyc10-ring-map)によって $D$ と $M$ の交叉類の像は $2h^2$、$L$ と $M$ では $h^2$ です。基本類への評価はそれぞれ2と1。位相空間が同じでもサイクルの係数を落とせないと分かります。
 <!-- solution-end -->
@@ -492,7 +543,7 @@ $X=\mathbb P^1\times\mathbb P^1$ とし、$A=[P\times\mathbb P^1]$、$B=[\mathbb
 <!-- solution-start -->
 **詳細解答**
 
-$A,B$ はそれぞれ一方の点の逆像です。法円板は対応する因子の小円板なので、[相対双対類の復元](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)から $\operatorname{cl}(A)=u$、$\operatorname{cl}(B)=v$ です。射影直線では $h^2=0$ なので[cup積の自然性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-naturality)から $u^2=v^2=0$。二つの因子は一点で横断し、符号は正なので $uv$ の評価は1です。
+$A,B$ はそれぞれ一方の点の逆像です。法円板は対応する因子の小円板なので、[相対双対類の復元](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)から $\operatorname{cl}(A)=u$、$\operatorname{cl}(B)=v$ です。[射影直線のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では $h^2=0$ なので[cup積の自然性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-naturality)から $u^2=v^2=0$。二つの因子は一点で横断し、[複素向きの整合性](#prop-cyc10-orientation)で符号は正なので、[横断交叉とcup積の一致](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-geometric-intersection)により $uv$ の評価は1です。
 
 [積との両立](#thm-cyc10-ring-map)により
 
@@ -500,7 +551,7 @@ $$
 (2u+3v)(4u-v)=8u^2-2uv+12vu-3v^2=10uv.
 $$
 
-$u,v$ の次数は2で $vu=uv$。基本類への評価は10、従って次数も10です。
+$u,v$ の次数は2で、[次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)の符号は $(-1)^{2\cdot2}=1$、従って $vu=uv$。基本類への評価は10、従って次数も10です。
 <!-- solution-end -->
 
 <a id="ex-cyc10-c1"></a>
@@ -516,13 +567,18 @@ $X=\mathbb P^1$ とし、$X\times X$ の対角を $\Delta$ とする。$u,v$ を
 
 [コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)では各因子のコホモロジーは自由なので $H^2(X\times X)=\mathbb Zu\oplus\mathbb Zv$ です。$\operatorname{cl}([\Delta])=au+bv$ と置きます。
 
-対角と $P\times X$ は $(P,P)$ で横断します。接空間で対角方向は $(w,w)$、第一座標固定方向は $(0,z)$ です。和が零なら $w=0$、続いて $z=0$、両者は複素1次元なので直和が周囲全体です。従って交点の符号は正で、[横断交叉とcup積の一致](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-geometric-intersection)から
+対角と $P\times X$ は $(P,P)$ で横断します。接空間で対角方向は $(w,w)$、第一座標固定方向は $(0,z)$ です。和が零なら $w=0$、続いて $z=0$、両者は複素1次元なので直和が周囲全体です。従って[複素向きの整合性](#prop-cyc10-orientation)で交点の符号は正で、[横断交叉とcup積の一致](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-geometric-intersection)から
 
 $$
 1=\langle(au+bv)u,[X\times X]_{\mathrm{top}}\rangle=b.
 $$
 
-ここで $u^2=0$、$uv$ の評価は1です。$X\times Q$ との交叉も $(Q,Q)$ で横断します（方向 $(w,w)$ と $(z,0)$ の直和）。同じ評価を $v$ に対して行うと $1=a$。従って $\operatorname{cl}([\Delta])=u+v$ です。
+ここで $u^2=0$、$uv$ の評価は1です（[B3の計算](#ex-cyc10-b3)）。$X\times Q$ との交叉も $(Q,Q)$ で横断します（方向 $(w,w)$ と $(z,0)$ の直和）。こちらも交点符号は正です。今度は $v$ を掛けると、
+
+$$
+1=\langle(au+bv)v,[X\times X]_{\mathrm{top}}\rangle
+=a\langle uv,[X\times X]_{\mathrm{top}}\rangle=a.
+$$従って $\operatorname{cl}([\Delta])=u+v$ です。
 
 [積との両立](#thm-cyc10-ring-map)を対角の自己交叉に使うと
 
