@@ -104,6 +104,8 @@ $F$ はその基底変換であって、$X_K$ の構造層の全元を $q$ 乗�
 
 [Stacks Project §33.36](https://stacks.math.columbia.edu/tag/0CC6)、[§64.3](https://stacks.math.columbia.edu/tag/03SL) では後者と区別して $F$ に対応する射を幾何 Frobenius の射と呼んでいます。
 
+ここで $X(L)$ は体拡大 $L/k$ に対する $k$-射 $\operatorname{Spec}L\to X$ の集合です。$X(K)$ は $X_K$ の $K$-値点と同一視し、$F^m(x)$ は $F^m\circ x$ を表します。
+
 <a id="thm-eto7-rational-fixed"></a>
 
 <!-- formal-statement-start -->
@@ -200,7 +202,7 @@ $$
 
 従って $P^*e_i=e_{i-1}$。点を前へ動かしても、関数の支持は後ろへ動きます。ここでは有限個の座標からなる加群だけを用いており、測度や確率の構造は不要です。これが反変性です。
 
-$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考えます。$R$ は係数環、$\underline R$ はそれに対応する [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) です。有限個の点の非交和なら各成分で一つの値を選べるので、零次コホモロジー（大域切断）は上の関数加群になります。一般のアーベル群のエタール層 $\mathcal F$ も考え、構造射ではなく基底変換の射を $\pi:X_K\to X$、逆像層を $\mathcal F_K=\pi^{-1}\mathcal F$ と書きます。射 $g$ によるコホモロジーの引き戻し $g^*$ は、一般には係数も $g^{-1}\mathcal F_K$ に移すことに注意します。
+$X_K$ で [エタールコホモロジー](../ETO4/index.md#def-eto4-etale-cohomology) を考えます。$R$ は係数環、$\underline R$ はそれに対応する [エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) です。有限個の点の非交和なら各成分で一つの値を選べるので、零次コホモロジー（大域切断）は上の関数加群になります。一般のアーベル群のエタール層 $\mathcal F$ も考え、基底変換の射を $\pi:X_K\to X$、逆像層を $\mathcal F_K=\pi^{-1}\mathcal F$ と書きます。射 $g$ によるコホモロジーの引き戻し $g^*$ は、一般には係数も $g^{-1}\mathcal F_K$ に移すことに注意します。
 
 $\sigma\in G_k$ に対し $s_\sigma=\mathrm{id}_X\times\operatorname{Spec}(\sigma)$ と置きます。アフィン開の環上では $a\otimes c\mapsto a\otimes\sigma(c)$ です。体の自己同型は環の矢印であり、スペクトルの矢印とは逆順です。
 
@@ -477,7 +479,7 @@ $k=\mathbb F_2$、$X=\operatorname{Spec}\mathbb F_4\amalg\operatorname{Spec}\mat
 <!-- solution-start -->
 **詳細解答**。設問1。[閉点の次数別点数公式](#thm-eto7-closed-point-count) から $b_2=b_3=1$、他は0。$N_m=2\mathbf1_{2\mid m}+3\mathbf1_{3\mid m}$ なので順に $0,2,3,5$。
 
-設問2。[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により有限分離拡大は $K$ 上で埋め込みに対応する点に分かれる。[エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) の切断は成分ごとの値で決まるので、零次群は2点上の関数と3点上の関数の直和 $R^2\oplus R^3$。各軌道の点を埋め込み $h_j=\phi_2^j\circ h_0$ で番号付けする（各軌道で添字は法 $d$）。点の写像 $F$ は $j\mapsto j+1$ である。各点に対応する標準基底を取ると [Frobenius射の引き戻しと幾何Galois作用](#thm-eto7-geometric-action) および引き戻しの計算から、幾何の作用は各軌道内で添字を1減らす。従って行列は
+設問2。[体上の有限エタール被覆と Galois 集合の対応](../ETO2/index.md#thm-eto2-field-galois-sets) により有限分離拡大は $K$ 上で埋め込みに対応する点に分かれる。[エタール定数層](../ETO3/index.md#def-eto3-constant-sheaf) の切断は成分ごとの値で決まるので、零次群は2点上の関数と3点上の関数の直和 $R^2\oplus R^3$。各軌道で埋め込み $h_0$ を一つ選び、点を $h_j=\phi_2^j\circ h_0$ で番号付けする（各軌道で添字は法 $d$）。点の写像 $F$ は $j\mapsto j+1$ である。各点に対応する標準基底を取ると [Frobenius射の引き戻しと幾何Galois作用](#thm-eto7-geometric-action) および引き戻しの計算から、幾何の作用は各軌道の基底ベクトルを $e_j\mapsto e_{j-1}$ に送る。従って行列は
 
 $$
 D=\begin{pmatrix}P_2&0\\0&P_3\end{pmatrix},\quad
