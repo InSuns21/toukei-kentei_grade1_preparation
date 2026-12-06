@@ -9,3 +9,4 @@
 6. [M3T6 Dehn surgery・solid torus・lens spaceの計算](textbook/volumes/dream_thater/幾何系/M3T/M3T6/index.md)
 7. [M3T7 被覆・球面空間形・有限群作用](textbook/volumes/dream_thater/幾何系/M3T/M3T7/index.md)
 8. [M3T8 3次元の八幾何と幾何構造の例](textbook/volumes/dream_thater/幾何系/M3T/M3T8/index.md)
+9. [M3T9 compressible／incompressible torusとJSJの位置付け](textbook/volumes/dream_thater/幾何系/M3T/M3T9/index.md)

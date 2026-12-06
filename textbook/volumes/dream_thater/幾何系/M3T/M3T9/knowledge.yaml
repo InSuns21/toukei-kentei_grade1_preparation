@@ -1,0 +1,43 @@
+chapter: M3T9
+scope: dream-theater
+coverage: complete
+prerequisites: [M3T4, M3T6, M3T8]
+forward_references: []
+concepts:
+  - id: m3t.compressible-torus
+    name: "圧縮可能トーラス"
+    introduction_aliases: ["圧縮可能トーラス・非圧縮トーラス"]
+    kind: definition
+    introduction: formal
+    requires: [m3t.compressing-disk, m3t.closed-three-manifold]
+  - id: m3t.incompressible-torus
+    name: "非圧縮トーラス"
+    introduction_aliases: ["圧縮可能トーラス・非圧縮トーラス"]
+    kind: definition
+    introduction: formal
+    requires: [m3t.compressible-torus]
+  - id: m3t.torus-injection
+    name: "トーラスの非圧縮性と基本群の単射性"
+    kind: proposition
+    introduction: formal
+    requires: [m3t.incompressible-torus, m3t.loop-theorem, m3t.compression-kernel]
+  - id: m3t.boundary-parallel-torus
+    name: "境界平行なトーラス"
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary]
+  - id: m3t.atoroidal
+    name: "アトロイダル多様体"
+    kind: definition
+    introduction: formal
+    requires: [m3t.incompressible-torus, m3t.boundary-parallel-torus]
+  - id: m3t.seifert-fibered
+    name: "Seifert 繊維多様体"
+    kind: definition
+    introduction: formal
+    requires: [m3t.free-finite-quotient, algebra.group-action]
+  - id: m3t.jsj-decomposition
+    name: "JSJ トーラス分解"
+    kind: theorem
+    introduction: formal
+    requires: [m3t.irreducible, m3t.incompressible-torus, m3t.atoroidal, m3t.seifert-fibered]
