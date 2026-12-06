@@ -1,0 +1,36 @@
+chapter: RHP1
+scope: dream-theater
+coverage: complete
+prerequisites: [ANT8, AFR10, ANF22, ANF8]
+forward_references: []
+concepts:
+  - id: rh-proof-study.primitive-dirichlet-functional-equation
+    name: 原始Dirichlet L関数の古典的関数等式
+    kind: theorem
+    introduction: formal
+    requires: [analytic-number-theory.gauss-transform, analytic-number-theory.gauss-magnitude, automorphic-forms.completed-hecke-l-functional-equation, analytic-number-theory.dirichlet-l-function]
+  - id: rh-proof-study.dirichlet-boundary-nonvanishing
+    name: Dirichlet L関数の直線上の非零性
+    kind: theorem
+    introduction: formal
+    requires: [analytic-number-theory.l-euler, analytic-number-theory.l-continuation]
+  - id: rh-proof-study.primitive-dirichlet-zero-classification
+    name: 原始非主文字の零点分類と反射
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.primitive-dirichlet-functional-equation, rh-proof-study.dirichlet-boundary-nonvanishing]
+  - id: rh-proof-study.imprimitive-zero-preservation
+    name: 原始化による正の半平面の零点保存
+    kind: proposition
+    introduction: formal
+    requires: [analytic-number-theory.induced-l-factor, analytic-number-theory.primitive-character]
+  - id: rh-proof-study.grh-equivalent-statements
+    name: Dirichlet GRHの三つの定式化の同値性
+    kind: proposition
+    introduction: formal
+    requires: [analytic-number-theory.dirichlet-grh, rh-proof-study.imprimitive-zero-preservation, rh-proof-study.primitive-dirichlet-zero-classification, analytic-number-theory.zero-symmetry]
+  - id: rh-proof-study.abelian-dedekind-zeta-grh
+    name: Abel数体のゼータ分解とGRHからの帰結
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.dedekind-zeta-euler-product, number-theory.kronecker-weber-class-field-route, number-theory.local-inertia-exact-sequence, rh-proof-study.grh-equivalent-statements]

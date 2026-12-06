@@ -1,0 +1,26 @@
+id: "RHP1"
+title: "RH・Dirichlet GRHの零点主張と原始化"
+volume: "foundations"
+status: supplementary
+prerequisites: [ANT8, AFR10, ANF22, ANF8]
+official_scope: []
+learning_objectives:
+  - ζと原始Dirichlet L関数の極・自明零点・臨界帯を区別できる
+  - Gauss変換とMellin積分から原始文字の関数等式を導出できる
+  - 非原始文字の有限Euler因子と零点位数の保存を証明できる
+  - 右半平面版・臨界帯版・原始文字版のGRHの同値性を証明できる
+  - Abel数体のゼータの局所因子を比較しGRHからの帰結を説明できる
+definitions: []
+theorems:
+  - { id: RHP1-THM-01, name: "原始Dirichlet L関数の古典的関数等式" }
+  - { id: RHP1-THM-02, name: "Dirichlet L関数の直線上の非零性" }
+  - { id: RHP1-THM-03, name: "原始非主文字の零点分類と反射" }
+  - { id: RHP1-PROP-01, name: "原始化による正の半平面の零点保存" }
+  - { id: RHP1-PROP-02, name: "Dirichlet GRHの三つの定式化の同値性" }
+  - { id: RHP1-THM-04, name: "Abel数体のゼータ分解とGRHからの帰結" }
+canonical_examples: ["法4の奇文字の反射定数", "偶文字と奇文字の自明零点", "法12の有限Euler因子", "ガウス数体のゼータ分解"]
+problem_patterns: [RHP1-A1, RHP1-A2, RHP1-A3, RHP1-A4, RHP1-B1, RHP1-B2, RHP1-B3, RHP1-B4, RHP1-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

@@ -1,0 +1,143 @@
+version: 1
+id: RHP
+title: "Riemann予想・Dirichlet GRH形式証明の数学的再構成"
+plan: textbook/plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: RHP1
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP1
+    status: completed
+    title: "RH・Dirichlet GRHの零点主張と原始化"
+  - id: RHP2
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP2
+    status: planned
+    title: "重み付き素数冪和とMellin・Perron反転"
+  - id: RHP3
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP3
+    status: planned
+    title: "Landauの符号定理と片側零点判定"
+  - id: RHP4
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP4
+    status: planned
+    title: "主不等式(M)と補助評価(B)/(C)"
+  - id: RHP5
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP5
+    status: planned
+    title: "算術的Stepanov法の利得と損失"
+  - id: RHP6
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP6
+    status: planned
+    title: "補助CM数体と惰性素数"
+  - id: RHP7
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP7
+    status: planned
+    title: "算術的対象と評価写像"
+  - id: RHP8
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP8
+    status: planned
+    title: "レムニスケートの具体計算"
+  - id: RHP9
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP9
+    status: planned
+    title: "高さ2の形式群と局所消失"
+  - id: RHP10
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP10
+    status: planned
+    title: "Weil表現とtheta核の整数構造"
+  - id: RHP11
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP11
+    status: planned
+    title: "奇数位置と反復theta lift"
+  - id: RHP12
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP12
+    status: planned
+    title: "局所鎖と周期写像の整除性"
+  - id: RHP13
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP13
+    status: planned
+    title: "Hecke作用素の非退化性と余長"
+  - id: RHP14
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP14
+    status: planned
+    title: "非退化性の三つの評価機構"
+  - id: RHP15
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP15
+    status: planned
+    title: "Hecke損失と格子の余長"
+  - id: RHP16
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP16
+    status: planned
+    title: "Bessel–Poincaré級数と周期写像"
+  - id: RHP17
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP17
+    status: planned
+    title: "ほぼ直交性と次元評価"
+  - id: RHP18
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP18
+    status: planned
+    title: "Hermitian格子のArakelov次数と傾き"
+  - id: RHP19
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP19
+    status: planned
+    title: "平均傾き不等式と素数の利得"
+  - id: RHP20
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP20
+    status: planned
+    title: "theta核と周期写像の高さ"
+  - id: RHP21
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP21
+    status: planned
+    title: "深いレベルの共体積の一様評価"
+  - id: RHP22
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP22
+    status: planned
+    title: "局所次数と補助素点の誤差"
+  - id: RHP23
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP23
+    status: planned
+    title: "固有射影と合同欠陥"
+  - id: RHP24
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP24
+    status: planned
+    title: "Tate twistとGalois表現の局所大域問題"
+  - id: RHP25
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP25
+    status: planned
+    title: "円分塔とSelmer窓"
+  - id: RHP26
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP26
+    status: planned
+    title: "階数4の例外的Galois表現"
+  - id: RHP27
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP27
+    status: planned
+    title: "基底変換と古典的保型点"
+  - id: RHP28
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP28
+    status: planned
+    title: "H²の位数・生成元数・指数"
+  - id: RHP29
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP29
+    status: planned
+    title: "整数ホモロジーとK理論の指数評価"
+  - id: RHP30
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP30
+    status: planned
+    title: "体・素数・重み・節点の選択"
+  - id: RHP31
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP31
+    status: planned
+    title: "七つの会計条件とTheorem A"
+  - id: RHP32
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP32
+    status: planned
+    title: "13仮定と最終証明責務"
+  - id: RHP33
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP33
+    status: planned
+    title: "外部定理と原典の仮定"
+  - id: RHP34
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP34
+    status: planned
+    title: "形式証明と人間向け証明責務の照合"
