@@ -1,0 +1,32 @@
+id: "ETO5"
+title: "Kummer列・Pic・Brauer・Tate twist"
+volume: foundations
+status: supplementary
+prerequisites: [ETO4, GCO4, AG2-07]
+official_scope: []
+learning_objectives:
+  - 単元のn乗根のエタール局所構成によりKummer列の短完全性を証明する
+  - Picard群の1次コホモロジー表示とKummer列の低次完全列を導出する
+  - 有限係数の第一Chern類を計算し直線束の根の障害を判定する
+  - コホモロジー的Brauer群とAzumaya Brauer群の比較条件を説明する
+  - 有限係数のTate twistの算術Frobenius作用と低次群を計算する
+definitions:
+  - { id: ETO5-DEF-01, name: "エタール乗法群の層" }
+  - { id: ETO5-DEF-02, name: "1のn乗根のエタール層" }
+  - { id: ETO5-DEF-03, name: "コホモロジー的Brauer群" }
+  - { id: ETO5-DEF-04, name: "有限係数の第一Chern類" }
+  - { id: ETO5-DEF-05, name: "Azumaya代数" }
+  - { id: ETO5-DEF-06, name: "スキームのAzumaya Brauer群" }
+  - { id: ETO5-DEF-07, name: "有限係数のTate twist" }
+theorems:
+  - { id: ETO5-THM-01, name: "エタールKummer完全列" }
+  - { id: ETO5-THM-02, name: "Picard群とエタール1次コホモロジー" }
+  - { id: ETO5-THM-03, name: "Kummer列の低次コホモロジー" }
+  - { id: ETO5-THM-04, name: "Azumaya Brauer群の比較" }
+  - { id: ETO5-THM-05, name: "有限体上のTate twistの作用と低次群" }
+canonical_examples: [単元の局所根, 射影直線の第一Chern類, 実数体のBrauer群, 有限体のTate twist]
+problem_patterns: [ETO5-A1, ETO5-A2, ETO5-A3, ETO5-A4, ETO5-A5, ETO5-B1, ETO5-B2, ETO5-B3, ETO5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 5, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }

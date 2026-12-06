@@ -1,0 +1,66 @@
+chapter: ETO5
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO4, GCO4, AG2-07]
+forward_references: []
+concepts:
+  - id: etale.multiplicative-group
+    name: "エタール乗法群の層"
+    kind: definition
+    introduction: formal
+    requires: [etale.small-etale-site, category.site-sheaf]
+  - id: etale.roots-of-unity
+    name: "1のn乗根のエタール層"
+    kind: definition
+    introduction: formal
+    requires: [etale.multiplicative-group]
+  - id: etale.kummer-sequence
+    name: "エタールKummer完全列"
+    kind: theorem
+    introduction: formal
+    requires: [etale.roots-of-unity, etale.standard-etale-criterion, etale.cohomology-long-exact]
+  - id: etale.picard-comparison
+    name: "Picard群とエタール1次コホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [etale.multiplicative-group, etale.etale-cohomology, algebraic-geometry.cartier-picard]
+  - id: etale.cohomological-brauer
+    name: "コホモロジー的Brauer群"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-cohomology, etale.multiplicative-group]
+  - id: etale.kummer-cohomology
+    name: "Kummer列の低次コホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [etale.kummer-sequence, etale.picard-comparison, etale.cohomological-brauer, etale.cohomology-long-exact]
+  - id: etale.first-chern
+    name: "有限係数の第一Chern類"
+    kind: definition
+    introduction: formal
+    requires: [etale.kummer-cohomology]
+  - id: etale.azumaya
+    name: "Azumaya代数"
+    kind: definition
+    introduction: formal
+    requires: [etale.etale-morphism]
+  - id: etale.azumaya-brauer
+    name: "スキームのAzumaya Brauer群"
+    kind: definition
+    introduction: formal
+    requires: [etale.azumaya]
+  - id: etale.brauer-comparison
+    name: "Azumaya Brauer群の比較"
+    kind: theorem
+    introduction: formal
+    requires: [etale.azumaya-brauer, etale.cohomological-brauer]
+  - id: etale.tate-twist
+    name: "有限係数のTate twist"
+    kind: definition
+    introduction: formal
+    requires: [etale.roots-of-unity]
+  - id: etale.frobenius-twist
+    name: "有限体上のTate twistの作用と低次群"
+    kind: proposition
+    introduction: formal
+    requires: [etale.tate-twist, etale.finite-field-low-cohomology]
