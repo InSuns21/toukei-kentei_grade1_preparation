@@ -1,0 +1,41 @@
+chapter: RHP4
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP3, NA1]
+forward_references: []
+concepts:
+  - id: rh-proof-study.centered-smoothed-character-sum
+    name: 原始文字の中心化平滑和
+    kind: definition
+    introduction: formal
+    requires: [analytic-number-theory.character-log-derivative, rh-proof-study.dirichlet-boundary-nonvanishing]
+  - id: rh-proof-study.two-quadratic-twist-remainder
+    name: 二つの二次文字による素数冪余項
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.quadratic-residue-prime-power-weight]
+  - id: rh-proof-study.short-scale-estimate-b
+    name: 短いスケールの補助素数評価 B
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.reciprocal-weight-perron, number-theory.chebyshev-two-sided, numerical.absolute-relative-error]
+  - id: rh-proof-study.large-scale-estimate-c
+    name: 大きなスケールの一様余項評価 C
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.primitive-dirichlet-zero-classification, analytic-number-theory.zero-symmetry]
+  - id: rh-proof-study.quadratic-weight-table
+    name: 二次文字付き重み表
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.two-quadratic-twist-remainder]
+  - id: rh-proof-study.main-inequality-reduction
+    name: 主不等式から片側余項評価への還元
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.quadratic-weight-table, rh-proof-study.short-scale-estimate-b, rh-proof-study.large-scale-estimate-c]
+  - id: rh-proof-study.interval-one-sided-criterion
+    name: 区間版の片側零点不存在判定
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.weighted-remainder-mellin]

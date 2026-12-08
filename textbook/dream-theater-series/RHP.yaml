@@ -19,7 +19,7 @@ chapters:
     title: "Landauの符号定理と片側零点判定"
   - id: RHP4
     path: textbook/volumes/dream_thater/代数系/RHP/RHP4
-    status: planned
+    status: completed
     title: "主不等式(M)と補助評価(B)/(C)"
   - id: RHP5
     path: textbook/volumes/dream_thater/代数系/RHP/RHP5
