@@ -6,7 +6,15 @@
 
 曲率は座標の選び方に依存しません。しかし計量の成分は座標によって変わります。たとえば Euclid 平面をせん断しても、引き戻した計量は一般に単位行列ではなくなる一方、曲率は依然として零です。この自由度が計量の方程式の最高階微分にどう現れるか調べます。
 
-以下、$M$ は境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。時間依存の場合は滑らかな計量族を仮定します。座標は固定し、添字は $1,\ldots,n$ を走り、上下の同じ添字について総和を取ります。$\partial_i=\partial/\partial x^i$ は空間微分、$\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間微分です。$g_{ij}=g(\partial_i,\partial_j)$、$g^{ij}$ はその逆行列の成分です。以下、$\nabla_i$ は $g$ の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による共変微分の成分を表します。二階共変微分には第一微分の添字への接続作用も含めます。$F(g)=-2\operatorname{Ric}(g)$ とおくと、[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow)は $\partial_t g=F(g)$ です。
+以下、$M$ は境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) です。時間依存の場合は滑らかな計量族を仮定します。
+
+座標は固定し、添字は $1,\ldots,n$ を走り、上下の同じ添字について総和を取ります。
+
+$\partial_i=\partial/\partial x^i$ は空間微分、$\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間微分です。$g_{ij}=g(\partial_i,\partial_j)$、$g^{ij}$ はその逆行列の成分です。
+
+以下、$\nabla_i$ は $g$ の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による共変微分の成分を表します。二階共変微分には第一微分の添字への接続作用も含めます。
+
+$F(g)=-2\operatorname{Ric}(g)$ とおくと、[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow)は $\partial_t g=F(g)$ です。
 
 ## 2. 微分同相による引き戻し
 
@@ -152,10 +160,10 @@ $$
 
 [捩率零](../../GEO/GEO13/index.md#def-geo13-torsion) による $\Gamma^a_{ik}=\Gamma^a_{ki}$ と、[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) の座標表示を使います。
 
-$
+$$
 0=\nabla_k g_{ij}
 =\partial_k g_{ij}-\Gamma^a_{ki}g_{aj}-\Gamma^a_{kj}g_{ia}.
-$
+$$
 
 したがって括弧は $\partial_k g_{ij}$ に等しく、引き戻しを微分した式と一致します。
 <!-- proof-end -->
@@ -172,7 +180,9 @@ $s=0$ の変分の成分は $h_{12}=h_{21}=1$、$h_{11}=h_{22}=0$ です。実�
 
 曲率発展は時間に沿う変化でした。今度は背景計量 $g$ を固定し、別の変数 $s$ で計量を $g+sh$ と変えます。$h$ は滑らかな対称2共変テンソルです。局所的に $s$ が十分小さいと計量は正定値です（点の近傍を相対コンパクトに縮めれば一様に小さな $s$ を選べます）。
 
-線形化 $DF_g[h]=\left.\frac{d}{ds}\right|_{s=0}F(g+sh)$ は $s=0$ での $F(g+sh)$ の微分です。$h$ は [計量の変分](../RFL2/index.md#def-rfl2-metric-variation) に相当します。$\operatorname{tr}_g h=g^{ab}h_{ab}$ は計量で縮約したトレース、$h_j{}^a=g^{ab}h_{jb}$ は一つの添字を上げた成分です。曲率が計量の二階微分までに依存するので、線形化は $h$ の二階までの線形微分作用素になります。
+線形化 $DF_g[h]=\left.\frac{d}{ds}\right|_{s=0}F(g+sh)$ は $s=0$ での $F(g+sh)$ の微分です。$h$ は [計量の変分](../RFL2/index.md#def-rfl2-metric-variation) に相当します。
+
+$\operatorname{tr}_g h=g^{ab}h_{ab}$ は計量で縮約したトレース、$h_j{}^a=g^{ab}h_{jb}$ は一つの添字を上げた成分です。曲率が計量の二階微分までに依存するので、線形化は $h$ の二階までの線形微分作用素になります。
 
 <a id="prop-rfl4-linearization"></a>
 
@@ -231,7 +241,11 @@ $$
 
 ## 5. 最高階部分を一点で調べる
 
-位置によって係数が変わる二階微分作用素でも、一点で係数を固定すると、最高階の部分が振動にどう作用するか調べられます。平坦背景で $h(x)=H\exp(\mathrm{i}\xi_a x^a)$ とおけば一階微分は $\mathrm{i}\xi_a$ 倍、二階微分は $-\xi_a\xi_b$ 倍です。ここで $H$ は定数の対称行列、$\xi=\xi_a dx^a$ は実共変ベクトル、$\mathrm{i}^2=-1$ は虚数単位です（添字 $i$ とは別です）。$H_{ab}$ は振幅テンソルの成分で、座標ベクトル $u,v$ への評価は $H(u,v)=H_{ab}u^av^b$ です。実部を取れば実テンソルの振動になります。
+位置によって係数が変わる二階微分作用素でも、一点で係数を固定すると、最高階の部分が振動にどう作用するか調べられます。平坦背景で $h(x)=H\exp(\mathrm{i}\xi_a x^a)$ とおけば一階微分は $\mathrm{i}\xi_a$ 倍、二階微分は $-\xi_a\xi_b$ 倍です。
+
+ここで $H$ は定数の対称行列、$\xi=\xi_a dx^a$ は実共変ベクトル、$\mathrm{i}^2=-1$ は虚数単位です（添字 $i$ とは別です）。
+
+$H_{ab}$ は振幅テンソルの成分で、座標ベクトル $u,v$ への評価は $H(u,v)=H_{ab}u^av^b$ です。実部を取れば実テンソルの振動になります。
 
 一般の背景でも一点の計量で内積を測り、最高階部分だけをこの置換で調べます。
 
@@ -246,18 +260,18 @@ $$
 <!-- definition-example-start: def-rfl4-fourier-symbol -->
 **定義の確認**：Euclid 平面の座標で $\xi=dx$（成分 $(1,0)$）とします。対称テンソルの任意の振幅を
 
-$
+$$
 H=\begin{pmatrix}a&b\\b&c\end{pmatrix}
-$
+$$
 
 とし、$h=H\cos x$ とおきます。$\partial_x^2 h=-H\cos x$、混合微分と $\partial_y^2 h$ は零です。[線形化の式](#prop-rfl4-linearization) において Euclid 計量の逆行列は単位行列なので、共変微分は偏微分、トレースは $a+c$ です。四項の $\cos x$ の係数は順に
 
-$
+$$
 -\begin{pmatrix}a&b\\b&c\end{pmatrix},\quad
 -\begin{pmatrix}a+c&0\\0&0\end{pmatrix},\quad
 \begin{pmatrix}a&b\\0&0\end{pmatrix},\quad
 \begin{pmatrix}a&0\\b&0\end{pmatrix}.
-$
+$$
 
 従って $S_g(\xi)H=\operatorname{diag}(-c,-c)$ です。任意の実数 $a,b,c$ に対して出力は対称で、成分は $a,b,c$ の線形関数です。例えば $a=b=0,c=1$ なら出力は $\operatorname{diag}(-1,-1)$ になります。これで対称テンソル空間から同じ空間への線形写像であることが確認できました。零階・一階の項は定義上この写像に入れません。
 <!-- definition-example-end -->
@@ -335,7 +349,17 @@ $$
 
 この記号は通常のテンソル内積について自己共役とは限りません。例えば $n=2$、$q=1$、$H=\operatorname{diag}(-2,1)$ なら $S_g(\xi)H=\operatorname{diag}(-1,-1)$ で、内積は $2-1=1>0$ です。固有値が非正という事実から、元の内積での二次形式が非正だと結論してはいけません。
 
-平坦背景で実振動 $h(t,x)=H(t)\cos(\xi_a x^a)$ を考えます。ここで $H'=dH/dt$ は時間だけに依存する振幅の微分で、$\partial_t h=H'\cos(\xi_a x^a)$ です。[主記号の定理](#thm-rfl4-symbol) と平坦背景での定数係数の線形化から $DF_g[h]=(S_g(\xi)H)\cos(\xi_a x^a)$ です。余弦が1になる点で比較すると $H'=S_g(\xi)H$ となります。直和分解で核成分を $K$、残りを $E$ とすれば $K'=0$、$E'=-qE$ です。積の微分で $(e^{qt}E)'=e^{qt}(E'+qE)=0$ となるので、初期値 $K_0,E_0$ から
+平坦背景で実振動 $h(t,x)=H(t)\cos(\xi_a x^a)$ を考えます。
+
+ここで $H'=dH/dt$ は時間だけに依存する振幅の微分で、$\partial_t h=H'\cos(\xi_a x^a)$ です。[主記号の定理](#thm-rfl4-symbol) と平坦背景での定数係数の線形化から $DF_g[h]=(S_g(\xi)H)\cos(\xi_a x^a)$ です。余弦が1になる点で比較すると $H'=S_g(\xi)H$ となります。
+
+直和分解で核成分を $K$、残りを $E$ とすれば $K'=0$、$E'=-qE$ です。積の微分で
+
+$$
+(e^{qt}E)'=e^{qt}(E'+qE)=0
+$$
+
+となるので、初期値 $K_0,E_0$ から
 
 $$
 H(t)=K_0+e^{-qt}E_0
@@ -345,13 +369,34 @@ $$
 
 <a id="rfl4-time-dependent-pullback"></a>
 
-時間依存の滑らかな微分同相族 $\phi_t$ を使う場合は、固定した $\phi$ とは異なり追加項が現れます。$X_t=(\partial_t\phi_t)\circ\phi_t^{-1}$ とおけば、短い時間差で $\phi_{t+\varepsilon}=\psi_\varepsilon\circ\phi_t$、$\psi_0=\mathrm{id}$、$\partial_\varepsilon\psi_0=X_t$ です。引き戻しの合成順序は逆なので $\phi_{t+\varepsilon}^*g(t+\varepsilon)=\phi_t^*(\psi_\varepsilon^*g(t+\varepsilon))$ です。ここで $t$ を固定して $\varepsilon$ で微分します。$\psi_\varepsilon$ は自律的な流れとは限りませんが、$\varepsilon=0$ の座標での引き戻しの三因子の微分は [計量の変分](#prop-rfl4-metric-lie-variation) の証明と同じで、速度 $X_t$ のみで決まります。計量の時間変化も加えると
+時間依存の滑らかな微分同相族 $\phi_t$ を使う場合は、固定した $\phi$ とは異なり追加項が現れます。生成ベクトル場を
 
-$
+$$
+X_t=(\partial_t\phi_t)\circ\phi_t^{-1}
+$$
+
+とおきます。短い時間差に対し
+
+$$
+\psi_\varepsilon=\phi_{t+\varepsilon}\circ\phi_t^{-1},
+\qquad \psi_0=\mathrm{id},\qquad
+\left.\partial_\varepsilon\psi_\varepsilon\right|_0=X_t
+$$
+
+です。引き戻しの合成順序は逆なので
+
+$$
+\phi_{t+\varepsilon}^*g(t+\varepsilon)
+=\phi_t^*(\psi_\varepsilon^*g(t+\varepsilon)).
+$$
+
+ここで $t$ を固定して $\varepsilon$ で微分します。$\psi_\varepsilon$ は自律的な流れとは限りませんが、$\varepsilon=0$ の座標での引き戻しの三因子の微分は [計量の変分](#prop-rfl4-metric-lie-variation) の証明と同じで、速度 $X_t$ のみで決まります。計量の時間変化も加えると
+
+$$
 \left.\frac{d}{d\varepsilon}\right|_0
 \psi_\varepsilon^*g(t+\varepsilon)
 =\mathcal L_{X_t}g(t)+\partial_tg(t).
-$
+$$
 
 外側の $\phi_t^*$ は $\varepsilon$ に依存しないので
 
@@ -379,7 +424,7 @@ $$
 G=\begin{pmatrix}4&2\\2&2\end{pmatrix}.
 $$
 
-非零ベクトル $(a,b)$ に対し二次形式は $(2a+b)^2+b^2$ で、零なら $b=0$、さらに $a=0$ となるため正です。元の計量は平坦であり、[微分同相共変性](#prop-rfl4-ricci-naturality)から Ricci 曲率は零です。行列が定数なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により接続係数が零となることでも確認できます。
+非零ベクトル $(a,b)$ に対し二次形式は $(2a+b)^2+b^2$ で、零なら $b=0$、さらに $a=0$ となるため正です。元の計量は平坦であり、[微分同相共変性](#prop-rfl4-ricci-naturality)から Ricci 曲率は零です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) を使っても確認できます。行列が定数なので空間微分はすべて零で、接続係数も零です。
 <!-- solution-end -->
 
 <a id="ex-rfl4-a02"></a>
@@ -407,7 +452,9 @@ $$
 任意の Riemann 計量 $g$ について $h=3g$ とする。$DF_g[h]$ を求め、曲率の縮約からも確認せよ。
 
 <!-- solution-start -->
-[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) から $\nabla h=3\nabla g=0$ で、トレースも $3n$ という定数です。[線形化の式](#prop-rfl4-linearization)の四項は全て零です。別に $g_s=(1+3s)g$ とおくと $s>-1/3$ で正定値です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)では逆計量の倍率 $(1+3s)^{-1}$ と空間微分の倍率 $1+3s$ が相殺し、接続も $R^a{}_{iaj}$ も変化しません。従って Ricci の微分は零です。
+[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) から $\nabla h=3\nabla g=0$ で、トレースも $3n$ という定数です。[線形化の式](#prop-rfl4-linearization)の四項は全て零です。
+
+別に $g_s=(1+3s)g$ とおくと $s>-1/3$ で正定値です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)では逆計量の倍率 $(1+3s)^{-1}$ と空間微分の倍率 $1+3s$ が相殺し、接続も $R^a{}_{iaj}$ も変化しません。従って Ricci の微分は零です。
 <!-- solution-end -->
 
 <a id="ex-rfl4-a04"></a>
