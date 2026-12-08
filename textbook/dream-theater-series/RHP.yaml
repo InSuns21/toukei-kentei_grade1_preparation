@@ -23,7 +23,7 @@ chapters:
     title: "主不等式(M)と補助評価(B)/(C)"
   - id: RHP5
     path: textbook/volumes/dream_thater/代数系/RHP/RHP5
-    status: planned
+    status: completed
     title: "算術的Stepanov法の利得と損失"
   - id: RHP6
     path: textbook/volumes/dream_thater/代数系/RHP/RHP6
