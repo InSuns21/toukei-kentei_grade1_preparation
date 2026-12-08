@@ -1,0 +1,26 @@
+id: ETO12
+title: "高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界"
+volume: foundations
+status: supplementary
+prerequisites: [ETO9, ETO10, ETO11]
+official_scope: []
+learning_objectives:
+  - 純粋な重みとTate twistの関係および相反根の絶対値を計算する
+  - Weil予想の四項を区別し双対性から関数等式と純性から点数評価を導出する
+  - Deligneの証明の入力を識別し直積の増幅から中間次数の純性を導出する
+  - 射影平面と曲線の積のゼータを計算する
+  - Tate類の固定部分と代数的サイクルの全射性を区別し数体のRHとの適用範囲を説明する
+definitions:
+  - { id: ETO12-DEF-01, name: "有限体Frobeniusの純粋な重み" }
+  - { id: ETO12-DEF-02, name: "有限体上のTate類の空間" }
+theorems:
+  - { id: ETO12-THM-01, name: "Deligneの純性定理" }
+  - { id: ETO12-THM-02, name: "高次元有限体ゼータの関数等式" }
+  - { id: ETO12-THM-03, name: "高次元の点数誤差評価" }
+  - { id: ETO12-THM-04, name: "直積による中間次数の純性の導出" }
+canonical_examples: [重みと行列式の反例, 射影平面, 楕円曲線二本の積, 射影平面のTate類]
+problem_patterns: [ETO12-A1, ETO12-A2, ETO12-A3, ETO12-A4, ETO12-B1, ETO12-B2, ETO12-B3, ETO12-B4, ETO12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
