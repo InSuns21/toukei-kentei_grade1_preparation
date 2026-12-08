@@ -45,7 +45,7 @@ concepts:
     introduction: formal
     requires: [elliptic-curve.tate-galois-representation, elliptic-curve.good-reduction, number-theory.local-inertia-exact-sequence]
   - id: elliptic-curve.tate-frobenius-polynomial
-    name: "良還元Frobeniusの特性多項式"
+    name: "良還元Frobenius行列の特性多項式"
     kind: theorem
     introduction: formal
-    requires: [elliptic-curve.tate-good-reduction-unramified, elliptic-curve.tate-determinant, elliptic-curve.frobenius-polynomial, number-theory.arithmetic-frobenius]
+    requires: [elliptic-curve.tate-good-reduction-unramified, elliptic-curve.tate-determinant, elliptic-curve.frobenius-polynomial, number-theory.arithmetic-frobenius, linear.characteristic-polynomial]
