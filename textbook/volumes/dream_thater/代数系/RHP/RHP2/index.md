@@ -10,7 +10,7 @@ $\chi_K(n)=(n/d)$ は [Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-s
 
 [乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
 
-$\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となるvon Mangoldt関数です。従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
+[von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) $\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となる算術関数です。従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
 
 <a id="def-rhp2-weight"></a>
 
@@ -108,7 +108,7 @@ $$
 \sum_{\psi\in\widehat U_q}(\psi(n)-\psi(n)\chi_K(n)).
 $$
 
-文字の絶対値は $1$ 以下であり、$\sigma>1$ では $\sum\Lambda(n)n^{-\sigma}$ が収束します。有限文字和と絶対収束級数を交換し、[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)を各文字に適用します。
+文字の絶対値は $1$ 以下であり、$\sigma>1$ では $\sum\Lambda(n)n^{-\sigma}$ が収束します。有限文字和と絶対収束級数を交換し、法が2以上なら[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)を各文字に適用します。法1の唯一の文字の場合は[ζの対数微分とvon Mangoldt級数](../../ANT/ANT5/index.md#thm-ant5-logarithmic-derivative)が同じ等式を与えます。
 
 $$
 \sum_{n\ge1}\Lambda(n)\psi(n)n^{-s}
@@ -287,7 +287,9 @@ $$
 \end{aligned}
 $$
 
-$E_\eta$ は [Euler積の非零性](../../ANT/ANT3/index.md#thm-ant3-l-euler)と[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)から、$\operatorname{Re}s\ge1$ で非零です。主文字の $1$ も上で確認した積により非零です。
+$\operatorname{Re}s>1$ では、法2以上なら [Dirichlet L関数のEuler積](../../ANT/ANT3/index.md#thm-ant3-l-euler)、法1なら [ζのEuler積](../../../解析系/CA/CA12/index.md#thm-ca12-euler-product)から、$E_\eta$ は非零です。
+
+境界については [RHP1の非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)を用います。主文字の $s=1$ も上で確認した積により非零です。
 
 従ってその対数微分の有限和である $G_q$ は、この半平面の各点の近傍で正則です。
 
