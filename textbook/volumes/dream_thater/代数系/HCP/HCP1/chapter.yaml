@@ -5,6 +5,7 @@ status: supplementary
 prerequisites:
   - HOD1-15
   - CYC10
+  - KAH1-14
 official_scope: []
 learning_objectives:
   - 有理Hodge類とHodgeフィルトレーションの判定を共役条件から導く

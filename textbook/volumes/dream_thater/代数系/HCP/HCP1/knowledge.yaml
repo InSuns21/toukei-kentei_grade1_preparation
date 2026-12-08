@@ -4,6 +4,7 @@ coverage: complete
 prerequisites:
   - HOD1-15
   - CYC10
+  - KAH1-14
 forward_references: []
 concepts:
   - id: hodge-conjecture.rational-filtration-test
