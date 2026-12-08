@@ -478,7 +478,7 @@ $X=\mathbb P^2\times\mathbb P^3$ の余次元3の有理Hodge類の基底と、�
 | $uv^2$ | $\mathbb P^1\times\mathbb P^1$ |
 | $u^2v$ | $\{\mathrm{pt}\}\times\mathbb P^2$ |
 
-である。各サイクルは複素次元2なので全体の次元5との差は3である。全ての基底元が代数的で、全二次換算次数6を張るため、これらは有理Hodge類の基底でもある。
+である。各サイクルは複素次元2なので全体の次元5との差は3である。全ての基底元が代数的で、六次コホモロジーを張るため、これらは有理Hodge類の基底でもある。
 <!-- solution-end -->
 
 <a id="ex-hcp5-a2"></a>
@@ -659,7 +659,7 @@ $$
 
 - Level: C
 
-$X=E_i\times E_i$ で $u,v$ を水平・垂直因子の類（順に第一・第二の点類の引き戻し）とし、$\delta=\operatorname{cl}_{\mathbb Q}([\Delta])$、$\gamma=\operatorname{cl}_{\mathbb Q}([\Gamma_i])$ とする。
+$X=E_i\times E_i$ で $u,v$ を垂直・水平因子の類（順に第一・第二の点類の引き戻し）とし、$\delta=\operatorname{cl}_{\mathbb Q}([\Delta])$、$\gamma=\operatorname{cl}_{\mathbb Q}([\Gamma_i])$ とする。
 
 1. 混合成分の基底を $a\boxtimes a,a\boxtimes b,b\boxtimes a,b\boxtimes b$ として $\delta-u-v$、$\gamma-u-v$ を表せ。
 2. 基底 $(u,v,\delta,\gamma)$ の交叉行列を求めよ。
