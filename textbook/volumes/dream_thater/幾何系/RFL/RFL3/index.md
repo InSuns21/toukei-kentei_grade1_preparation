@@ -16,7 +16,9 @@ $$
 
 固定座標では $e_i=\partial_i=\partial/\partial x^i$、一点の計算ではその時刻の正規直交基底を使います。添字は $1,\ldots,n$ を走り、明示的な和を除いて上下に一度ずつ現れる添字は Einstein の総和規約で縮約します。$g_{ij}=g(e_i,e_j)$、$g^{ij}$ はその逆行列の成分です。
 
-$\partial_t=\partial/\partial t$ は空間点と時間に依存しない座標基底を固定した微分です。時間だけの関数 $c(t)$ では $c'=dc/dt=\partial_t c$ と書きます。時間とともに基底を動かす場合には基底の微分も加わるため、第5節で区別します。GEO16 の添字順では $P_{ijkl}=R_{klij}$ です。[Riemann 曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により、最初と最後の添字対それぞれで反対称、対の交換で対称です。[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)をそれぞれ $H$ と $S$ で表します。
+$\partial_t=\partial/\partial t$ は空間点と時間に依存しない座標基底を固定した微分です。時間だけの関数 $c(t)$ では $c'=dc/dt=\partial_t c$ と書きます。時間とともに基底を動かす場合には基底の微分も加わるため、第5節で区別します。
+
+GEO16 の添字順では $P_{ijkl}=R_{klij}$ です。[Riemann 曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により、最初と最後の添字対それぞれで反対称、対の交換で対称です。[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)をそれぞれ $H$ と $S$ で表します。
 
 $$
 H_{jl}=g^{ik}P_{ijkl},\qquad S=g^{jl}H_{jl}.
@@ -24,7 +26,9 @@ $$
 
 ここで $H$ は計量の変分ではなく Ricci 曲率です。[断面曲率の定義](../../GEO/GEO16/index.md#def-geo16-sectional-curvature)の分母 $g(e_i,e_i)g(e_j,e_j)-g(e_i,e_j)^2$ は直交単位ベクトル（$i\ne j$）なら1です。よって $P_{ijij}$ がその平面の断面曲率であり、単位球面では1です。
 
-空間微分は各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) $\nabla$ で行います。$\nabla_a$ は $e_a$ 方向の共変微分です。テンソル $T$ に対して二階共変微分の最初の二添字を縮約した演算を $\Delta T=g^{ab}\nabla_a\nabla_b T$ と書きます。ここで二階微分には第一微分の微分方向の添字への接続も含めます。関数ならこれは Laplace 作用素で、Euclid 座標では二階偏微分の和です。以下、一点での縮約計算はその時刻の正規直交基底で行い、縮約添字の和を明示します。
+空間微分は各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) $\nabla$ で行います。$\nabla_a$ は $e_a$ 方向の共変微分です。テンソル $T$ に対して二階共変微分の最初の二添字を縮約した演算を $\Delta T=g^{ab}\nabla_a\nabla_b T$ と書きます。
+
+ここで二階微分には第一微分の微分方向の添字への接続も含めます。関数ならこれは Laplace 作用素で、Euclid 座標では二階偏微分の和です。以下、一点での縮約計算はその時刻の正規直交基底で行い、縮約添字の和を明示します。
 
 ## 2. 曲率の変分と空間微分の交換
 
@@ -75,9 +79,19 @@ $$
 $i,j$ を交換した式を引くと、[捩率ゼロ](../../GEO/GEO13/index.md#def-geo13-torsion)による $\Gamma^a_{ij}=\Gamma^a_{ji}$ で第三項が消え、残る六項は時間微分の式と一致します。
 <!-- proof-end -->
 
-例えば $g(t)=c(t)g_0$（$c(t)>0$）なら変分は $h=(c'/c)g$ です。[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility)により $\nabla g=0$ で、$c'/c$ は空間的に一定なので $\nabla h=0$。[接続変分公式](../RFL2/index.md#prop-rfl2-connection-variation)に代入すれば $A=0$ です。すると1反変3共変の曲率成分は不変ですが、添字を下げた $P$ には計量の変化が残ります。
+例えば $g(t)=c(t)g_0$（$c(t)>0$）なら変分は
 
-次に二階微分の順序を交換する道具を作ります。$m$ 共変テンソルは $m$ 個のベクトルを入力とする多重線形形式です。その微分は[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative)に従い各入力の微分を補正します。記号 $[\nabla_i,\nabla_j]$ は $\nabla_i\nabla_j-\nabla_j\nabla_i$ を表します。ベクトルに対する交換の差は曲率です。共変テンソルでは各入力方向に曲率が作用し、符号が反転します。
+$$
+h=\partial_t g=c'g_0=(c'/c)g.
+$$
+
+[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility)により $\nabla g=0$ で、$c'/c$ は空間的に一定なので $\nabla h=0$ です。
+
+[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)に代入すれば $A=0$ です。すると1反変3共変の曲率成分は不変ですが、添字を下げた $P$ には計量の変化が残ります。
+
+次に二階微分の順序を交換する道具を作ります。$m$ 共変テンソルは $m$ 個のベクトルを入力とする多重線形形式です。その微分は[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative)に従い各入力の微分を補正します。
+
+記号 $[\nabla_i,\nabla_j]$ は $\nabla_i\nabla_j-\nabla_j\nabla_i$ を表します。ベクトルに対する交換の差は曲率です。共変テンソルでは各入力方向に曲率が作用し、符号が反転します。
 
 <a id="prop-rfl3-covariant-commutator"></a>
 
@@ -98,7 +112,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-点の近傍でベクトル場 $v_1,\ldots,v_m$ を取り、関数 $f=T(v_1,\ldots,v_m)$ を作ります。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate)の積の規則を二回使います。方向を $X,Y$ とすると、二階微分には $T$ の二階微分、$v_s$ の二階微分、異なる因子を一回ずつ微分する項が現れます。$X,Y$ の順を交換して引くと、最後の種類の項は同じ組が逆順で現れて消えます。
+点の近傍でベクトル場 $v_1,\ldots,v_m$ を取り、関数 $f=T(v_1,\ldots,v_m)$ を作ります。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate)の積の規則を二回使います。
+
+方向を $X,Y$ とすると、二階微分には $T$ の二階微分、$v_s$ の二階微分、異なる因子を一回ずつ微分する項が現れます。$X,Y$ の順を交換して引くと、最後の種類の項は同じ組が逆順で現れて消えます。
 
 関数では [Lie 括弧の定義](../../GEO/GEO5/index.md#def-geo5-lie-bracket)から $XYf-YXf-[X,Y]f=0$ です。従って Lie 括弧方向の微分も引けば、
 
@@ -296,7 +312,9 @@ $$
 
 ## 5. 正規直交枠を計量に合わせて動かす
 
-固定座標の基底は計量が縮めば単位長でなくなります。断面曲率を比較するには、毎時刻の正規直交基底で曲率を読むと便利です。$H^\sharp$ は $g(H^\sharp v,w)=H(v,w)$ を任意の接ベクトル $v,w$ について満たす線形写像とします。[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)の正定値性により計量行列は可逆です。$H^\sharp e_j=\sum_i M^i{}_j e_i$ とおいて $v=e_j,w=e_k$ を代入すると
+固定座標の基底は計量が縮めば単位長でなくなります。断面曲率を比較するには、毎時刻の正規直交基底で曲率を読むと便利です。
+
+$H^\sharp$ は $g(H^\sharp v,w)=H(v,w)$ を任意の接ベクトル $v,w$ について満たす線形写像とします。[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)の正定値性により計量行列は可逆です。$H^\sharp e_j=\sum_i M^i{}_j e_i$ とおいて $v=e_j,w=e_k$ を代入すると
 
 $$
 \sum_i g_{ki}M^i{}_j=H_{jk}=H_{kj}.
@@ -331,12 +349,18 @@ $$
 +g(e_i,H^\sharp e_j)=0.
 $$
 
-最後の二項は $H^\sharp$ の定義と $H$ の対称性により、それぞれ $H(e_i,e_j)$ と $H(e_j,e_i)=H(e_i,e_j)$ です。初期内積が Kronecker のデルタ $\delta_{ij}$（$i=j$ なら1、それ以外なら0）なので全時刻で保たれ、正規直交性から線形独立で次元 $n$ 個の基底となります。
+最後の二項は $H^\sharp$ の定義と $H$ の対称性により、それぞれ $H(e_i,e_j)$ と $H(e_j,e_i)=H(e_i,e_j)$ です。
+
+初期内積が Kronecker のデルタ $\delta_{ij}$（$i=j$ なら1、それ以外なら0）なので全時刻で保たれ、正規直交性から線形独立で次元 $n$ 個の基底となります。
 <!-- proof-end -->
 
 単位球面の定数倍解では $H^\sharp=(n-1)c^{-1}I$ です。$e_i=c^{-1/2}e_i(0)$ とすれば微分は $(n-1)c^{-3/2}e_i(0)$ となり、輸送方程式と一致します。固定ベクトルの長さは縮み、動く枠のベクトルの座標成分は増えます。
 
-この枠での $P_{ijkl}(t)$ は一点で $P(t)(e_i(t),e_j(t),e_k(t),e_l(t))$ を評価した値です（$P$ の引数順は第1節の成分順）。$d/dt$ は時間依存の四つの入力も含めた微分です。固定座標の $\partial_t P$ と区別します。この枠で曲率の成分を読み直すと、計量変分に由来する一次の作用が消えて曲率同士の積が残ります。各時刻における $\Delta P$ はテンソルの二階共変微分を枠で評価したもので、枠の成分を普通に二回偏微分したものではありません。
+この枠での $P_{ijkl}(t)$ は一点で $P(t)(e_i(t),e_j(t),e_k(t),e_l(t))$ を評価した値です（$P$ の引数順は第1節の成分順）。
+
+$d/dt$ は時間依存の四つの入力も含めた微分です。固定座標の $\partial_t P$ と区別します。
+
+この枠で曲率の成分を読み直すと、計量変分に由来する一次の作用が消えて曲率同士の積が残ります。各時刻における $\Delta P$ はテンソルの二階共変微分を枠で評価したもので、枠の成分を普通に二回偏微分したものではありません。
 
 <a id="thm-rfl3-moving-curvature"></a>
 
@@ -458,7 +482,9 @@ $$
 
 ### 5.1 曲率の行列と二次項の照合
 
-[RCG1 の曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)と対応させるため、$i<j$、$k<l$ の対を添字にした行列 $B_{ij,kl}=P_{ijkl}$ を作ります。向きを持つ二平面の基底の符号を反転すると対応成分の符号も反転します。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により実対称行列です。$B$ は $n(n-1)/2$ 次の正方行列で、行列積の定義により
+[RCG1 の曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)と対応させるため、$i<j$、$k<l$ の対を添字にした行列 $B_{ij,kl}=P_{ijkl}$ を作ります。向きを持つ二平面の基底の符号を反転すると対応成分の符号も反転します。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により実対称行列です。
+
+$B$ は $n(n-1)/2$ 次の正方行列で、行列積の定義により
 
 $$
 (B^2)_{ij,kl}=\sum_{p<a}B_{ij,pa}B_{pa,kl}
@@ -483,7 +509,17 @@ $$
 
 第一の和は $p=a$ が $1,2$ 以外のときだけ寄与し、第二の積は $(p,a)=(2,1)$ と $(1,2)$ を同時に要求するため0です。空間的に一定なら $\Delta P=0$。従って $K'=2(n-1)K^2$ であり、定数倍解の $K=K_0/(1-2(n-1)K_0t)$ と一致します。
 
-3次元では [RCG1 の曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)と同じ向き付きの対 $23,31,12$ を使います。先ほどの $13$ を $31$ に替えると対応する行と列の符号が反転するだけです。この基底で $B$ が対角である場合を考え、対角成分（各座標平面の断面曲率）を順に $x,y,z$ とします。$12,12$ 成分の第一項は $2z^2$。第二項の第一の積は $p=a=3$ のとき $P_{1313}P_{2323}=yx$ であり、第二の積は上の定曲率計算と同じ添字条件で0です。従って二次反応項は $2(z^2+xy)$ です。対を循環させると
+3次元では [RCG1 の曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)と同じ向き付きの対 $23,31,12$ を使います。先ほどの $13$ を $31$ に替えると対応する行と列の符号が反転するだけです。
+
+この基底で $B$ が対角である場合を考え、対角成分（各座標平面の断面曲率）を順に $x,y,z$ とします。
+
+$12,12$ 成分の第一項は $2z^2$ です。第二項の第一の積は $p=a=3$ のときだけ非零となり、
+
+$$
+P_{1313}P_{2323}=yx
+$$
+
+です。第二の積は上の定曲率計算と同じ添字条件で0です。従って二次反応項は $2(z^2+xy)$ です。対を循環させると
 
 $$
 Q_x=2(x^2+yz),\quad Q_y=2(y^2+zx),\quad Q_z=2(z^2+xy).
@@ -501,7 +537,9 @@ $$
 単位球面上の滑らかな計量族 $g(t)=c(t)g_0$（$c>0$、空間的に一定）で、固定座標の $R^k{}_{lij}$、$P_{ijkl}$ の時間微分を求めよ。
 
 <!-- solution-start -->
-[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)で $h=c'g_0=(c'/c)g$ は空間共変微分0なので $A=0$。[Riemann 曲率作用素の時間変分](#prop-rfl3-curvature-variation)により $\partial_t R^k{}_{lij}=0$。従って固定座標の $P_{ijkl}=c(t)(P_0)_{ijkl}$ を微分して
+[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)で $h=c'g_0=(c'/c)g$ は空間共変微分0なので $A=0$。
+
+[Riemann 曲率作用素の時間変分](#prop-rfl3-curvature-variation)により $\partial_t R^k{}_{lij}=0$。従って固定座標の $P_{ijkl}=c(t)(P_0)_{ijkl}$ を微分して
 
 $$
 \partial_t P_{ijkl}=c'(t)(P_0)_{ijkl}=(c'/c)P_{ijkl}.
@@ -518,7 +556,9 @@ $$
 連結な $n>2$ 次元の滑らかな Riemann 多様体で $H=f g$ とする。$f=S/n$ は滑らかである。$f$ が空間的に一定であることを示せ。
 
 <!-- solution-start -->
-計量両立性より $\nabla_p H_{jp}=(\nabla_p f)g_{jp}$（和はこの段階で取らない）。正規直交基底で $p$ を和にすると $\nabla_j f$ です。$S=nf$ だから [Ricci フローで用いる Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)を使うと
+計量両立性より $\nabla_p H_{jp}=(\nabla_p f)g_{jp}$（和はこの段階で取らない）。正規直交基底で $p$ を和にすると $\nabla_j f$ です。
+
+$S=nf$ だから [Ricci フローで用いる Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)を使うと
 
 $$
 \nabla_j f=\tfrac n2\nabla_j f.
@@ -552,7 +592,15 @@ $$
 単位3次元球面からのフローで $g(t)=(1-4t)g_0$ とする。初期単位ベクトル $v_0$ を枠の輸送で動かした $v(t)$ と、$g(t)(v(t),v(t))$ を求めよ。
 
 <!-- solution-start -->
-$0\le t<1/4$ で $c=1-4t>0$。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)で Ricci 曲率は $2g_0$ なので $H^\sharp=(2/c)I$。[Ricci フローに沿う正規直交枠の輸送](#prop-rfl3-moving-frame)の線形方程式は $\dot v=(2/c)v$。$v=c^{-1/2}v_0$ と置くと $\dot v=2c^{-3/2}v_0=(2/c)v$、初期値も合います。従って
+$0\le t<1/4$ で $c=1-4t>0$。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)で Ricci 曲率は $2g_0$ なので $H^\sharp=(2/c)I$。[Ricci フローに沿う正規直交枠の輸送](#prop-rfl3-moving-frame)の線形方程式は $\dot v=(2/c)v$ です。
+
+$v=c^{-1/2}v_0$ と置くと
+
+$$
+\dot v=2c^{-3/2}v_0=(2/c)v
+$$
+
+となり、初期値も合います。従って
 
 $$
 g(t)(v,v)=c\cdot c^{-1}g_0(v_0,v_0)=1.
@@ -567,7 +615,9 @@ $$
 2次元の Ricci フローで断面曲率を $K$ とする。$K$ の発展式を導き、空間的に一定の初期曲率 $K_0=-1$ の定曲率解で照合せよ。
 
 <!-- solution-start -->
-[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)と同じ一点の曲率計算により、2次元では各点の唯一の平面の曲率 $K$ に対して $H=Kg$、$S=2K$ です。$K$ が場所によって変化してもこの点ごとの縮約は成り立ちます。正規直交基底では $|H|_g^2=2K^2$。従って [非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)から
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)と同じ一点の曲率計算により、2次元では各点の唯一の平面の曲率 $K$ に対して $H=Kg$、$S=2K$ です。$K$ が場所によって変化してもこの点ごとの縮約は成り立ちます。
+
+正規直交基底では $|H|_g^2=2K^2$。従って [非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)から
 
 $$
 2\partial_t K=2\Delta K+4K^2,
@@ -616,7 +666,9 @@ Q_x=2(1+6)=14,\quad Q_y=2(4-3)=2,
 \quad Q_z=2(9-2)=14.
 $$
 
-[RCG1 の曲率行列と Ricci 曲率の対応](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)より、Ricci の対角成分は $(y+z,z+x,x+y)=(5,2,1)$。従って $S=8$、$|H|^2=25+4+1=30$。[非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)の反応は $60$ です。一方 $S=2(x+y+z)$ だから曲率行列からの反応は $2(14+2+14)=60$ となり一致します。
+[RCG1 の曲率行列と Ricci 曲率の対応](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)より、Ricci の対角成分は $(y+z,z+x,x+y)=(5,2,1)$。従って $S=8$、$|H|^2=25+4+1=30$。
+
+[非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)の反応は $60$ です。一方 $S=2(x+y+z)$ だから曲率行列からの反応は $2(14+2+14)=60$ となり一致します。
 <!-- solution-end -->
 
 <a id="ex-rfl3-c01"></a>
@@ -633,7 +685,7 @@ $$
 K_1=c_1^{-1},\qquad K_2=(4c_2)^{-1}.
 $$
 
-[Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow)で接続と曲率は因子ごとに分かれます。異なる因子に属する座標平面の曲率は0です。各因子に [定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)を適用すると、因子に適合した正規直交基底の Ricci 対角成分は $(K_1,K_1,2K_2,2K_2,2K_2)$。従って
+[Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow)で接続と曲率は因子ごとに分かれます。異なる因子に属する座標平面の曲率は0です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)によれば、各因子に適合した正規直交基底の Ricci 対角成分は $(K_1,K_1,2K_2,2K_2,2K_2)$。従って
 
 $$
 S=2K_1+6K_2,\qquad |H|^2=2K_1^2+12K_2^2.
@@ -650,7 +702,9 @@ $$
 
 が因子内の成分で成立します。混合成分はどちらも0なので固定座標の時間微分は0です。
 
-[Ricci フローの動く正規直交枠における曲率発展式](#thm-rfl3-moving-curvature)では因子内の断面曲率成分について、和は純粋な因子内の添字だけが寄与します。第5.1節の定曲率計算を $n=d_m$、$K=K_m$ として各因子内で適用すると、第一の二次項は $2K_m^2$、第二の二次項は $2(d_m-2)K_m^2$ です。したがって
+[Ricci フローの動く正規直交枠における曲率発展式](#thm-rfl3-moving-curvature)では因子内の断面曲率成分について、和は純粋な因子内の添字だけが寄与します。
+
+第5.1節の定曲率計算を $n=d_m$、$K=K_m$ として各因子内で適用すると、第一の二次項は $2K_m^2$、第二の二次項は $2(d_m-2)K_m^2$ です。したがって
 
 $$
 K_m'=2K_m^2+2(d_m-2)K_m^2
