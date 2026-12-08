@@ -43,7 +43,7 @@ $$
 <a id="prop-rfl2-inverse-variation"></a>
 
 <!-- formal-statement-start -->
-> **命題（逆計量の変分）**
+> **命題（Riemann 逆計量の時間微分）**
 >
 > 滑らかな Riemann 計量族 $g(t)$ の変分を $h=\partial_t g$ とする。逆計量の時間微分は
 
@@ -94,7 +94,7 @@ $h$ の計量に関するトレースを $\operatorname{tr}_g h=g^{ij}h_{ij}$ �
 <a id="prop-rfl2-volume-variation"></a>
 
 <!-- formal-statement-start -->
-> **命題（体積要素の変分）**
+> **命題（Riemann 体積要素の時間微分）**
 >
 > 滑らかな Riemann 計量族 $g(t)$ の変分を $h=\partial_t g$ とすると、
 
@@ -276,7 +276,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[逆計量の変分](#prop-rfl2-inverse-variation) に $h=-2\operatorname{Ric}$ を入れると $-g^{ia}g^{jb}(-2\operatorname{Ric}_{ab})=2\operatorname{Ric}^{ij}$ です。[体積要素の変分](#prop-rfl2-volume-variation) では
+[Riemann 逆計量の時間微分](#prop-rfl2-inverse-variation) に $h=-2\operatorname{Ric}$ を入れると $-g^{ia}g^{jb}(-2\operatorname{Ric}_{ab})=2\operatorname{Ric}^{ij}$ です。[Riemann 体積要素の時間微分](#prop-rfl2-volume-variation) では
 
 $$
 \tfrac12 g^{ij}h_{ij}
@@ -329,7 +329,7 @@ $$
 v^TGv=2(v^1+tv^2/2)^2+(3-t^2/2)(v^2)^2>0
 $$
 
-が非零ベクトルについて成り立ちます。$t=0$ で $G^{-1}=\operatorname{diag}(1/2,1/3)$、$H_{12}=H_{21}=1$、対角成分は0です。[逆計量の変分](#prop-rfl2-inverse-variation) の行列表示 $-G^{-1}HG^{-1}$ を計算すると
+が非零ベクトルについて成り立ちます。$t=0$ で $G^{-1}=\operatorname{diag}(1/2,1/3)$、$H_{12}=H_{21}=1$、対角成分は0です。[Riemann 逆計量の時間微分](#prop-rfl2-inverse-variation) の行列表示 $-G^{-1}HG^{-1}$ を計算すると
 
 $$
 -\begin{pmatrix}0&1/2\\1/3&0\end{pmatrix}
@@ -346,7 +346,7 @@ $$
 $G(t)=\operatorname{diag}(4+2t,1-t)$ とする。$t=0$ で体積密度とその時間微分を求めよ。
 
 <!-- solution-start -->
-$-2<t<1$ で対角成分は正です。初期密度は $\sqrt{4\cdot1}=2$、$H=\operatorname{diag}(2,-1)$ です。[体積要素の変分](#prop-rfl2-volume-variation) のトレースは $2/4-1=-1/2$。従って微分は $(1/2)(-1/2)2=-1/2$ です。直接確認すると
+$-2<t<1$ で対角成分は正です。初期密度は $\sqrt{4\cdot1}=2$、$H=\operatorname{diag}(2,-1)$ です。[Riemann 体積要素の時間微分](#prop-rfl2-volume-variation) のトレースは $2/4-1=-1/2$。従って微分は $(1/2)(-1/2)2=-1/2$ です。直接確認すると
 
 $$
 \sqrt{\det G(t)}=\sqrt{4-2t-2t^2},
@@ -363,7 +363,7 @@ $$
 Euclid 平面で $g(t)=\operatorname{diag}(e^t,e^{-t})$ とする。体積密度と Christoffel 係数の時間微分を求めよ。
 
 <!-- solution-start -->
-対角成分は正で滑らかです。$h=\operatorname{diag}(e^t,-e^{-t})$ なので $\operatorname{tr}_g h=1-1=0$。[体積要素の変分](#prop-rfl2-volume-variation) により体積密度は不変で、初期値1に等しくなります。
+対角成分は正で滑らかです。$h=\operatorname{diag}(e^t,-e^{-t})$ なので $\operatorname{tr}_g h=1-1=0$。[Riemann 体積要素の時間微分](#prop-rfl2-volume-variation) により体積密度は不変で、初期値1に等しくなります。
 
 成分が空間的に一定なので [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から全係数は0です。$h$ も空間的に一定で共変微分は0となり、[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) から全係数の時間微分も0です。
 <!-- solution-end -->
@@ -393,7 +393,7 @@ $$
 Euclid 平面で $g(t)=e^{2ty^2}(dx^2+dy^2)$ とする。$t=0$ で逆計量、体積密度、全 Christoffel 係数の時間微分を求めよ。
 
 <!-- solution-start -->
-指数関数が正なので全時刻で計量です。$t=0$ では $g_{ij}=\delta_{ij}$、$h_{ij}=2y^2\delta_{ij}$。[逆計量の変分](#prop-rfl2-inverse-variation) から $\partial_tg^{ij}=-2y^2\delta_{ij}$。[体積要素の変分](#prop-rfl2-volume-variation) では $\operatorname{tr}_g h=4y^2$、初期密度1なので密度の微分は $2y^2$ です。
+指数関数が正なので全時刻で計量です。$t=0$ では $g_{ij}=\delta_{ij}$、$h_{ij}=2y^2\delta_{ij}$。[Riemann 逆計量の時間微分](#prop-rfl2-inverse-variation) から $\partial_tg^{ij}=-2y^2\delta_{ij}$。[Riemann 体積要素の時間微分](#prop-rfl2-volume-variation) では $\operatorname{tr}_g h=4y^2$、初期密度1なので密度の微分は $2y^2$ です。
 
 初期接続は Euclid 接続なので $\nabla_1h_{ij}=0$、$\nabla_2h_{ij}=4y\delta_{ij}$。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
 
@@ -439,7 +439,7 @@ $$
 滑らかな2共変テンソル族 $T(t)$ の計量トレース $g^{ij}T_{ij}$ の微分を求めよ。特に $T=g$ のとき0となることを確かめよ。
 
 <!-- solution-start -->
-積の微分と [逆計量の変分](#prop-rfl2-inverse-variation) により
+積の微分と [Riemann 逆計量の時間微分](#prop-rfl2-inverse-variation) により
 
 $$
 \partial_t(g^{ij}T_{ij})
