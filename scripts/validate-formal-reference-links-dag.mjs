@@ -94,7 +94,22 @@ function testFormalReferenceGate() {
   if (!missing?.error?.includes('not a user-facing')) throw new Error('Missing target was not rejected');
   const ordinary = check('../CMP3/index.md');
   if (ordinary !== null) throw new Error('Ordinary chapter link should not be treated as a formal reference');
-  console.log('Formal reference gate self-test passed: typo, valid anchor, missing target, ordinary link.');
+  const mwPage = { fullPath: target, path: 'EC6/index.md' };
+  const mw = normalizeConcept({ id: 'mw', name: 'Mordell–Weil定理', kind: 'theorem' }, mwPage, 0);
+  const weak = normalizeConcept({ id: 'weak-mw', name: '一般の弱Mordell–Weil定理', kind: 'theorem' }, mwPage, 1);
+  const mwMarkdown = [
+    '<a id="thm-weak-mw"></a>', '> **定理（一般の弱Mordell–Weil定理）**', '',
+    '<a id="thm-mw"></a>', '> **定理（Mordell–Weil定理）**',
+  ].join('\n');
+  const mwContents = new Map([[target, mwMarkdown]]);
+  const mwCache = new Map();
+  if (deriveCanonicalReference(mw, mwContents, mwCache)?.fragment !== 'thm-mw') {
+    throw new Error('Exact theorem name lost to a longer weak theorem label');
+  }
+  if (deriveCanonicalReference(weak, mwContents, mwCache)?.fragment !== 'thm-weak-mw') {
+    throw new Error('Weak theorem should keep its own anchor');
+  }
+  console.log('Formal reference gate self-test passed: typo, valid anchor, missing target, ordinary link, exact name tie-break.');
 }
 
 function explicitAnchors(markdown) {
@@ -244,7 +259,7 @@ function deriveCanonicalReference(concept, contents, anchorCandidateCache) {
   let bestScore = -Infinity;
   for (const candidate of candidates) {
     const score = scoreAnchorCandidate(candidate, concept, aliases);
-    if (score > bestScore) { best = candidate; bestScore = score; }
+    if (score > bestScore || (score === bestScore && best && exactDeclarationName(candidate, concept) && !exactDeclarationName(best, concept))) { best = candidate; bestScore = score; }
   }
   if (best && bestScore > 0) {
     return { target: concept.page.fullPath, targetRel: concept.page.path, fragment: best.fragment, anchorLine: best.line, score: bestScore };
@@ -259,6 +274,14 @@ function deriveCanonicalReference(concept, contents, anchorCandidateCache) {
   }
   const chosen = nearby.filter((item) => item.line <= intro).at(-1) ?? null;
   return chosen ? { target: concept.page.fullPath, targetRel: concept.page.path, fragment: chosen.fragment, anchorLine: chosen.line, score: 1 } : null;
+}
+
+// Prefer the exact formal label when substring-based scores tie (e.g. a
+// theorem name contained within the name of its weak version).
+function exactDeclarationName(candidate, concept) {
+  const label = normalizeSemantic(candidate.declaration);
+  const match = label.match(/^(?:定義|定理|補題|命題|系)[（(](.*)[）)]$/u);
+  return !!match && match[1] === normalizeSemantic(concept.name);
 }
 
 function scoreAnchorCandidate(candidate, concept, aliases) {

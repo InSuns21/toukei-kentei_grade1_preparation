@@ -1,0 +1,29 @@
+id: BSD2
+title: "正準高さの二次性・双線形化・高さ行列（EC5–6との差分）"
+volume: foundations
+status: supplementary
+prerequisites: [BSD1, EC5, EC6]
+official_scope: []
+learning_objectives:
+  - 二点の高さの比較と和差の高さの一様評価を同次式と約分の制御から証明する
+  - 倍加極限から平行四辺形則と整数倍の二次性を導く
+  - 偏極の双線形性と有限位数点に対する消滅を証明する
+  - 自由部分上の高さ行列の実正定値性を有界高さの有限性から導く
+  - 整数基底変換と部分群指数によるレギュレータの補正を計算する
+definitions: []
+theorems:
+  - { id: BSD2-LEM-01, name: "二点の高さの比較" }
+  - { id: BSD2-LEM-02, name: "和差の高さの一様評価" }
+  - { id: BSD2-THM-01, name: "正規高さの平行四辺形則と二次性" }
+  - { id: BSD2-THM-02, name: "高さペアリングの双線形性" }
+  - { id: BSD2-THM-03, name: "高さ行列の正定値性" }
+  - { id: BSD2-THM-04, name: "レギュレータの基底変換と指数公式" }
+canonical_examples:
+  - 和差の同次二次式と無限遠点
+  - 高さの整数倍と有限位数点による平行移動
+  - 階数2の整数基底変換と指数2の補正
+problem_patterns: [BSD2-A1, BSD2-A2, BSD2-A3, BSD2-A4, BSD2-B1, BSD2-B2, BSD2-B3, BSD2-B4, BSD2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 6, review: 4 }
