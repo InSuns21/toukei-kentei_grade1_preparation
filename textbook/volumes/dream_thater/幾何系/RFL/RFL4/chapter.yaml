@@ -1,0 +1,24 @@
+id: RFL4
+title: "微分同相不変性と弱放物性"
+volume: foundations
+status: supplementary
+prerequisites: [RFL3]
+official_scope: []
+learning_objectives:
+  - 微分同相による Ricci 曲率の共変性を接続と縮約から導出できる
+  - 計量の Lie 微分と時間依存引き戻しの追加項を計算できる
+  - 接続と曲率の変分から Ricci フロー作用素を線形化できる
+  - Fourier 主記号の核と固有空間を導出し平坦背景の振幅発展を解ける
+definitions:
+  - { id: RFL4-DEF-01, name: "Ricci フロー線形化の Fourier 規約による主記号" }
+theorems:
+  - { id: RFL4-PROP-01, name: "Ricci フロー作用素の微分同相共変性" }
+  - { id: RFL4-PROP-02, name: "微分同相に沿う計量の変分" }
+  - { id: RFL4-PROP-03, name: "Ricci フロー作用素の線形化" }
+  - { id: RFL4-THM-04, name: "Ricci フロー線形化の主記号と核" }
+canonical_examples: [平坦計量のせん断, 共形方向の主記号, 時間依存引き戻し, 平坦背景の振幅発展]
+problem_patterns: [RFL4-A01, RFL4-A02, RFL4-A03, RFL4-A04, RFL4-B01, RFL4-B02, RFL4-B03, RFL4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
