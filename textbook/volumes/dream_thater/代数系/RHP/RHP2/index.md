@@ -8,7 +8,7 @@
 
 $\chi_K(n)=(n/d)$ は [Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)で定める二次文字です。値は平方剰余で $1$、平方非剰余で $-1$、法の倍数で零です。
 
-[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
+[Dirichlet文字の定義](../../ANT/ANT3/index.md#def-ant3-character)では、法の単数群上の乗法的な指標を非単数上で零に延長します。Legendre 記号は法 $d$ で周期的であり、非零剰余上では値が $\pm1$、$d$ の倍数上では零です。[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)と $\chi_K(1)=1$ を合わせると、法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
 
 [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) $\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となる算術関数です。従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
 
@@ -49,7 +49,7 @@ $$
 となります。3は剰余類の条件を満たさず、4は二次文字が1、10は素数冪でないため、それぞれ別の因子が零になります。
 <!-- definition-example-end -->
 
-法 $q$ の全Dirichlet文字の集合を $\widehat U_q$、その個数を [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi)と書きます。
+法 $q\ge2$ の単数群を $U_q=(\mathbb Z/q\mathbb Z)^\times$ と書き、その全Dirichlet文字の集合を $\widehat U_q$ とします。[文字の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality)によりその個数は [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi) です。単数上で常に $1$ を取る文字が[主文字](../../ANT/ANT3/index.md#def-ant3-principal)です。法 $1$ では $\varphi(1)=1$ であり、全整数上で $1$ を取る唯一の文字を主文字とします。
 
 $\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で
 
@@ -57,11 +57,13 @@ $$
 n\equiv1\pmod q,\qquad n\bmod d\text{ は非零平方非剰余}
 $$
 
-となる整数を取れば、この積は $-1$ です。よってどの $\psi$ に対しても積は非主文字です。
+となる整数を取れば、$n$ は $qd$ と互いに素で $\psi(n)=1$、$\chi_K(n)=-1$ です。したがって積は $-1$ となり、どの $\psi$ に対しても積は非主文字です。法 $1$ の場合も、法 $d$ の非零平方非剰余を一つ取れば同じ結論になります。
 
 一方、$\widehat U_q$ には主文字がちょうど一つあります。この非対称性が主項を一つだけ生みます。
 
 ## 2. Dirichlet級数と極の除去
+
+以下、$d,q$ は固定し、$s$ を複素変数とします。正実数 $u$ の複素冪は $u^s=e^{s\log u}$ と定め、$\log u$ は自然対数です。[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)を $L(s,\eta)$ と書き、プライムは文字 $\eta$ を固定した $s$ による複素微分を表します。対数微分 $L'/L(s,\eta)$ は $L'(s,\eta)/L(s,\eta)$ を意味し、分母が非零の点で定義されます。法 $1$ では $L(s,1)=\zeta(s)$ です。
 
 重みを複素変数の関数へ移すため
 
@@ -94,7 +96,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[既約剰余類の指示関数](../../ANT/ANT3/index.md#cor-ant3-residue-projector)で剰余類を $1$ に取れば、$\psi(1)=1$ なので
+$q\ge2$ では [既約剰余類の指示関数](../../ANT/ANT3/index.md#cor-ant3-residue-projector)で剰余類を $1$ に取れば、$\psi(1)=1$ なので
 
 $$
 \mathbf1_{n\equiv1\pmod q}
@@ -130,15 +132,17 @@ L(s,\eta),&\eta\text{ が非主文字}
 \end{cases}
 $$
 
-とします。これはGamma因子を掛ける完成関数ではありません。[RHP1の原始化](../RHP1/index.md#prop-rhp1-imprimitive-strip)で用いた有限Euler因子表示と[原始非主文字の整関数性](../RHP1/index.md#thm-rhp1-primitive-reflection)から、非主文字の場合は整関数です。主文字なら[ζの有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)で得られる単純極を消した整関数に有限Euler因子を掛けたものです。
+とします。これはGamma因子を掛ける完成関数ではありません。[誘導文字の有限Euler因子表示](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)と[原始非主文字の整関数性](../RHP1/index.md#thm-rhp1-primitive-reflection)から、非主文字の場合は整関数です。主文字なら[ζの有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)で得られる単純極を消した整関数に有限Euler因子を掛けたものです。
 
-特に主文字 $\eta$ の法を $m$ とすると
+特に主文字 $\eta$ の法を $m$ とすると、[主文字のEuler積表示](../../ANT/ANT3/index.md#thm-ant3-l-euler)とζの $1$ での留数が $1$ であることから（法 $1$ では空積を用います）、
 
 $$
 E_\eta(1)=\prod_{p\mid m}(1-p^{-1})>0.
 $$
 
 法 $1$ の空積は $1$ です。非主文字も [RHP1の直線上の非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $E_\eta(1)\ne0$ です。
+
+これらの整関数の対数微分を文字ごとに足し合わせ、主文字の極から来る補正を定数として分けます。$E_\eta'/E_\eta$ も $s$ による微分の商です。次の $S_r$ は整数 $n$ についての有限和で、$r$ は $0,1$ の二通り、$x$ は和の上限となる実数です。その差から対数主項と定数を引いたものを余項と呼びます。主項の係数と定数を選ぶ理由は次節で積分して確かめます。
 
 <a id="def-rhp2-remainder"></a>
 
@@ -177,14 +181,32 @@ S_0(x)-S_1(x)
 $$
 
 <!-- definition-example-start: def-rhp2-remainder -->
-**定義の確認**。先ほどの法7と法3を用い、$x=10$ とします。法の条件を満たし、実変数は1以上です。非零の重みは7の項だけなので、二つの和は
+**定義の確認**。先ほどの法7と法3を用い、$x=10$ とします。法の条件を満たし、実変数は1以上です。$1\le n\le10$ で $n\equiv1\pmod3$ を満たす候補は $1,4,7,10$ です。[重みの定義](#def-rhp2-weight)に従うと $1,10$ は素数冪でなく、$4$ は平方剰余、$7$ は法 $7$ の倍数なので、非零の重みは7の項だけです。二つの和は
 
 $$
 S_0(10)=\frac{\log7}{7},\qquad
 S_1(10)=\frac{\log7}{10}.
 $$
 
-法3の文字は主文字と非主文字の二つであり、$\varphi(3)=2$ です。両文字を添字とする対数微分は $s=1$ で定義できることを上で確認しました。従って $c_3=\operatorname{Re}G_3(1)$ は有限の実数です。定義の各項を代入すると
+法3の文字は主文字と非主文字の二つであり、$\varphi(3)=2$ です。主文字を $\psi_0$、非主文字を $\psi_1$ とすると、法3の単数は $1,2$ で $2^2\equiv1\pmod3$ です。$\psi_0(2)=1$、$\psi_1(2)=-1$ が二通りの選択です。$n=13$ では両文字が $1$、$\chi_K(13)=-1$ なので、積文字はいずれも非主文字です。主文字については
+
+$$
+E_{\psi_0}(1)=1-1/3=2/3
+$$
+
+であり、残る三つの整関数も[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)で $1$ において非零です。よって四つの対数微分を $s=1$ で評価でき、
+
+$$
+c_3=\frac12\operatorname{Re}
+\left(
+\frac{E'_{\psi_0\chi_K}}{E_{\psi_0\chi_K}}(1)
++\frac{E'_{\psi_1\chi_K}}{E_{\psi_1\chi_K}}(1)
+-\frac{E'_{\psi_0}}{E_{\psi_0}}(1)
+-\frac{E'_{\psi_1}}{E_{\psi_1}}(1)-1
+\right)
+$$
+
+は有限の実数です。ここでは定数を数値近似せず、定義できることと各項の代入を確認します。定義の各項を代入すると
 
 $$
 R_3(10)=\frac{3\log7}{70}-\frac{\log10}{2}-c_3.
@@ -195,7 +217,14 @@ $$
 
 ## 3. Mellin積分で余項の変換を求める
 
-今度は和から積分へ移ります。変数を $x=e^v$ とすると、$x$ の冪は $v$ の指数関数に変わります。これによりMellin型の積分をLaplace型の積分として扱えます。
+今度は和から積分へ移ります。変数を $x=e^v$ とすると、$x\ge1$ は $v\ge0$ に対応し、$dx=e^v\,dv$ です。実変数の置換積分により
+
+$$
+\int_1^\infty R_q(x)x^{-s}\,dx
+=\int_0^\infty R_q(e^v)e^{(1-s)v}\,dv
+$$
+
+となります（広義積分ではまず有限上端で置換し、収束を確認して極限を取ります）。これによりMellin型の積分をLaplace型の積分として扱えます。
 
 <a id="thm-rhp2-mellin"></a>
 
@@ -223,7 +252,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$L(s,\eta)=E_\eta(s)/(s-1)$ が主文字の場合の式です。微分して割ると
+$L(s,\eta)=E_\eta(s)/(s-1)$ が主文字の場合の式です。$s$ で微分すると、主文字の場合 $L'=E_\eta'/(s-1)-E_\eta/(s-1)^2$ です。$L$ で割って符号を反転すると（非主文字では $L=E_\eta$ を用います）、
 
 $$
 -\frac{L'}{L}(s,\eta)
@@ -325,7 +354,7 @@ $$
 
 法 $q>1$ では主文字の有限Euler因子も残るため、この式をそのまま使うことはできません。
 
-実変数上の粗い評価も求めておきます。整数 $N\ge1$ について $\sum_{n\le N}\Lambda(n)\lfloor N/n\rfloor=\log(N!)$ です。各 $k\le N$ の素因数分解から $\sum_{n\mid k}\Lambda(n)=\log k$ を得て、$k$ で足せばこの式になります。$N/n\le2\lfloor N/n\rfloor$ より
+実変数上の粗い評価も求めておきます。整数 $N\ge1$ について $\sum_{n\le N}\Lambda(n)\lfloor N/n\rfloor=\log(N!)$ です。[対数の約数和と階乗恒等式](../../NT/NT8/index.md#prop-nt8-von-mangoldt-divisor-sum)を用いています。各 $k\le N$ の素因数分解から $\sum_{n\mid k}\Lambda(n)=\log k$ を得て、$k$ で足せばこの式になります。$N/n\le2\lfloor N/n\rfloor$ より
 
 $$
 \sum_{n\le N}\frac{\Lambda(n)}{n}
@@ -373,7 +402,7 @@ n^{-s}x^{s-1}
 =\frac1n(x/n)^{s-1}.
 $$
 
-縦線上の絶対値を足した積分は
+縦線を $s=b+it$（$t$ は実変数）と表し、$ds=i\,dt$ とします。縦線上の絶対値を足した積分は
 
 $$
 \frac{x^{b-1}D_q(b)}{2\pi}
@@ -382,7 +411,7 @@ $$
 
 です。分母は有限区間で非零、無限遠では $t^2$ の大きさを持つので、和と積分を交換できます。
 
-[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。
+[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。$du=ds$、$s(s-1)=u(u+1)$ です。以下の $\int_{(b)}$ は実部 $b$ の縦線を下から上へ積分する略記です。
 
 $$
 \frac1{2\pi i}\int_{(b)}
@@ -399,7 +428,7 @@ $$
 g_q(s)=\frac{G_q(s)/s-c_q}{s-1}
 $$
 
-と書きます。整関数 $E$ が $\rho$ で位数 $m$ の零点を持つとは、局所的に $E(s)=(s-\rho)^m h(s)$、$h(\rho)\ne0$ と書けることです。非零点では $m=0$ とします。この分解を微分すると $E'/E$ の留数が $m$ になるので、差を取る順序が重要です。
+と書きます。[留数](../../../解析系/CA/CA4/index.md#def-ca4-residue)はLaurent展開の $(s-\rho)^{-1}$ の係数です。整関数 $E$ が $\rho$ で位数 $m$ の零点を持つとは、局所的に $E(s)=(s-\rho)^m h(s)$、$h(\rho)\ne0$ と書けることです。非零点では $m=0$ とします。この整数を $\operatorname{ord}_\rho E$ と書きます。[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue)により $E'/E$ の留数が $m$ になるので、差を取る順序が重要です。
 
 <a id="thm-rhp2-residue"></a>
 
@@ -410,7 +439,7 @@ $$
 >
 > 上で定義した $g_q$ は全平面へ有理型に延長され、$\operatorname{Re}\rho>0$ の各点では高々単純極を持つ。
 >
-> $s=1$ は除去可能であり、$\rho\ne1$ での留数（$g_q$ が $\rho$ で正則なら零）は
+> $s=1$ は除去可能であり、$\operatorname{Re}\rho>0,\ \rho\ne1$ での留数（$g_q$ が $\rho$ で正則なら零）は
 
 $$
 \operatorname{Res}_{s=\rho}g_q(s)
@@ -548,7 +577,12 @@ S_0=\frac{2\log3}{3}+\frac{2\log5}{5},
 \qquad S_1=\frac{2\log3+2\log5}{5}.
 $$
 
-差は $4\log3/15$ です。$n=x=5$ の項は相殺されるので、端点でも和は連続です。
+差を取ると
+
+$$
+S_0-S_1=2\log3\left(\frac13-\frac15\right)
+=\frac{4\log3}{15}.
+$$$n=x=5$ の項は相殺されるので、端点でも和は連続です。
 <!-- solution-end -->
 
 <a id="ex-rhp2-a3"></a>
@@ -655,7 +689,7 @@ $$
 
 #### C1. 主項と零点項を同じ積分から読む
 
-$0<a<\beta<1<b$、$T>|\gamma|$ とする。有限長方形の境界に極がなく、内部の $H_x$ の極が $1$ と $\rho=\beta+i\gamma$、その共役（$\gamma\ne0$）だけであると仮定する。$g_q$ の $\rho$ での留数を $A$ とするとき、右辺の縦線積分を主項、振動項、残る境界積分に分解せよ。
+$x\ge1$、$0<a<\beta<1<b$、$T>|\gamma|$ とする。有限長方形の境界に極がなく、内部の $H_x$ の極が $1$ と $\rho=\beta+i\gamma$、その共役（$\gamma\ne0$）だけであると仮定する。$g_q$ の $\rho$ での留数を $A$ とするとき、右辺の縦線積分を主項、振動項、残る境界積分に分解せよ。
 
 - Level: C
 - ID: RHP2-C1
@@ -677,7 +711,7 @@ $$
 D_q(\bar s)=\overline{D_q(s)}
 $$
 
-であり、有理型接続の一意性から全平面でも成立します。$G_q,g_q$ も同じ対称性を持ち、複素共役 $\bar\rho$ における留数は $\bar A$ です。
+であり、[恒等定理](../../../解析系/CA/CA3/index.md#thm-ca3-isolated-zeros-identity)による有理型接続の一意性から全平面でも成立します。$G_q,g_q$ も同じ対称性を持ち、複素共役 $\bar\rho$ における留数は $\bar A$ です。
 
 二点の寄与の和は
 
