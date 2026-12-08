@@ -4,7 +4,17 @@
 
 [前講の主記号と核](../RFL4/index.md#thm-rfl4-symbol)では、Ricci フローの計量の変化に減衰しないゲージ方向が現れました。これは座標変換に由来する自由度です。曲率を変えずにこの方向を制御できれば、計量の方程式を成分ごとの熱方程式に近づけられます。
 
-以下、境界のない滑らかな $n$ 次元多様体 $M$（$n\ge2$）上で、滑らかな時間依存の Riemann 計量 $g$ と時間に依存しない滑らかな Riemann 計量 $\bar g$ を考えます。$\bar g$ は座標の基準を与える背景計量です。両者の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) を $\nabla,\bar\nabla$、[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) を $\Gamma^k_{ij},\bar\Gamma^k_{ij}$ とします。固定座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$ とし、$g_{ij}=g(\partial_i,\partial_j)$、$(g^{ij})=(g_{ij})^{-1}$ と書きます。上下に繰り返す添字は $1$ から $n$ まで和を取り、$\partial_t$ は空間座標を固定した時間微分を表します。
+以下、境界のない滑らかな $n$ 次元多様体 $M$（$n\ge2$）上で、滑らかな時間依存の Riemann 計量 $g$ と時間に依存しない滑らかな Riemann 計量 $\bar g$ を考えます。$\bar g$ は座標の基準を与える背景計量です。
+
+両者の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) を $\nabla,\bar\nabla$、[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) を $\Gamma^k_{ij},\bar\Gamma^k_{ij}$ とします。
+
+固定座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$ とし とします。計量の成分と逆行列は次の記号で表します。
+
+$
+g_{ij}=g(\partial_i,\partial_j),\qquad (g^{ij})=(g_{ij})^{-1}.
+$
+
+上下に繰り返す添字は $1$ から $n$ まで和を取り、$\partial_t$ は空間座標を固定した時間微分を表します。
 
 同じ計量でも座標を変えれば接続係数の数値は変わります。しかし、二つの接続の差なら幾何学的な量になります。その差を逆計量で縮約すると、計量の一階微分を含むベクトル場が得られます。これを時間依存の座標変換に用いるのが DeTurck の方法です。
 
@@ -512,7 +522,17 @@ $$
 
 分母を微分すると $\partial_x a=2a^2$、$\partial_t a=2a^2$ です。よって $W=\partial_x$ は一定です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) の座標表示から、$W$ の成分の微分が零なので $\mathcal L_Wg=(\partial_x a)dx^2$ です。これは $\partial_tg=(\partial_t a)dx^2$ と一致します。従ってRicci–DeTurck 方程式を満たします。
 
-次に [DeTurck 復元](#thm-rfl5-pullback) の ODE は $\dot\phi_t^1=-1$、$\dot\phi_t^2=0$、$\phi_0(x,y)=(x,y)$ です。積分して $\phi_t(x,y)=(x-t,y)$ となります。例えば共通の定義域を $U=\{(x,y):|x|<1\}$、時間を $0\le t<1/2$ とすれば $g(t)$ は $U$ 上で定義されます。始点を $V=\{(x,y):|x|<1/2\}$ に制限すると $\phi_t(V)\subset U$ です。逆写像は像 $\phi_t(V)$ 上で $(u,v)\mapsto(u+t,v)$ となり、時間ごとの微分同相 $V\to\phi_t(V)$ です。定理の引き戻しの計算はこの局所設定でも成り立ちます。
+次に [DeTurck 復元](#thm-rfl5-pullback)  の ODE と初期条件は
+
+$
+\dot\phi_t^1=-1,\qquad\dot\phi_t^2=0,\qquad\phi_0(x,y)=(x,y).
+$
+
+積分して $\phi_t(x,y)=(x-t,y)$ となります。
+
+例えば共通の定義域を $U=\{(x,y):|x|<1\}$、時間を $0\le t<1/2$ とすれば $g(t)$ は $U$ 上で定義されます。
+
+始点を $V=\{(x,y):|x|<1/2\}$ に制限すると $\phi_t(V)\subset U$ です。逆写像は像 $\phi_t(V)$ 上で $(u,v)\mapsto(u+t,v)$ となり、時間ごとの微分同相 $V\to\phi_t(V)$ です。定理の引き戻しの計算はこの局所設定でも成り立ちます。
 
 固定時刻の空間微分は $d(x-t)=dx$ です。引き戻した計量は
 
