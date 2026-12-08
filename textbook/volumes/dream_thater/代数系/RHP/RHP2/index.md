@@ -23,7 +23,7 @@ $$
 > と定義する。指示関数は条件成立時に $1$、不成立時に $0$ である。
 <!-- formal-statement-end -->
 
-法 $1$ では全整数が条件を満たします。法 $q$ が一般の場合にも重みは実数で $0\le\lambda_{d,q}(n)\le2\log n$ です。$p=d$ の冪は二倍ではなく一倍になる点に注意します。
+法 $1$ では全整数が条件を満たします。法 $q$ が一般の場合にも重みは実数で $0\le\lambda_{d,q}(n)\le2\log n$ です。$p=d$ の冪は剰余類条件を満たせば二倍ではなく一倍になる点に注意します。
 
 例として $d=7,q=3$ とします。法 $7$ の非零平方剰余は $1,2,4$ です。次の表で、素数冪であること、剰余類、二次文字の値を順に確かめます。
 
@@ -35,7 +35,7 @@ $$
 | $10$ | $0$ | $1$ | $-1$ | $0$ |
 | $13$ | $\log13$ | $1$ | $-1$ | $2\log13$ |
 
-法 $q$ の全Dirichlet文字の集合を $\widehat U_q$、その個数を $\varphi(q)$（法 $q$ の単数群の位数）と書きます。$\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。中国剰余定理で $n\equiv1\pmod q$ かつ $n\bmod d$ が非零平方非剰余となる整数を取れば、この積は $-1$ です。よってどの $\psi$ に対しても積は非主文字です。一方、$\widehat U_q$ には主文字がちょうど一つあります。この非対称性が主項を一つだけ生みます。
+法 $q$ の全Dirichlet文字の集合を $\widehat U_q$、その個数を [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi)と書きます。$\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で $n\equiv1\pmod q$ かつ $n\bmod d$ が非零平方非剰余となる整数を取れば、この積は $-1$ です。よってどの $\psi$ に対しても積は非主文字です。一方、$\widehat U_q$ には主文字がちょうど一つあります。この非対称性が主項を一つだけ生みます。
 
 ## 2. Dirichlet級数と極の除去
 
@@ -106,7 +106,7 @@ L(s,\eta),&\eta\text{ が非主文字}
 \end{cases}
 $$
 
-とします。これはGamma因子を掛ける完成関数ではありません。[RHP1の原始化](../RHP1/index.md#prop-rhp1-imprimitive-strip)で用いた有限Euler因子表示と[原始非主文字の整関数性](../RHP1/index.md#thm-rhp1-primitive-reflection)から、非主文字の場合は整関数です。主文字ならζの単純極を消した整関数に有限Euler因子を掛けたものです。
+とします。これはGamma因子を掛ける完成関数ではありません。[RHP1の原始化](../RHP1/index.md#prop-rhp1-imprimitive-strip)で用いた有限Euler因子表示と[原始非主文字の整関数性](../RHP1/index.md#thm-rhp1-primitive-reflection)から、非主文字の場合は整関数です。主文字なら[ζの有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)で得られる単純極を消した整関数に有限Euler因子を掛けたものです。
 
 特に主文字 $\eta$ の法を $m$ とすると
 
@@ -253,6 +253,27 @@ $E_\eta$ は [Euler積の非零性](../../ANT/ANT3/index.md#thm-ant3-l-euler)と
 実数 $\sigma>1$ では $D_q(\sigma)$ が実数なので、第一式から $G_q(\sigma)$ も実数です。連続性により $\sigma\downarrow1$ の極限は実数で、$G_q(1)=c_q$ を得ます。
 <!-- proof-end -->
 
+法 $1$ の定数を明示しておきます。$h>0$ について
+
+$
+\zeta(1+h)-\frac1h
+=\sum_{n\ge1}\left(n^{-1-h}-\int_n^{n+1}u^{-1-h}\,du\right).
+$
+
+$0<h\le1$ では各差は非負で、平均値評価により $2n^{-2}$ 以下です。従って $h\downarrow0$ で項別に極限を取れます。有限和の極限は $\sum_{n=1}^N1/n-\log(N+1)$ なので、$N\to\infty$ で [Euler定数](../../ANT/ANT1/index.md#def-ant1-euler-constant) $\gamma$ を得ます。有理型接続から
+
+$
+\zeta(1+h)=h^{-1}+\gamma+O(h).
+$
+
+よって $E_1(s)=(s-1)\zeta(s)$ の対数微分は $s=1$ で $\gamma$ となります。法 $1$ では文字が一つだけなので [余項の定義](#def-rhp2-remainder)から
+
+$
+c_1=\operatorname{Re}\frac{L'}{L}(1,\chi_K)-\gamma-1.
+$
+
+法 $q>1$ では主文字の有限Euler因子も残るため、この式をそのまま使うことはできません。
+
 実変数上の粗い評価も求めておきます。整数 $N\ge1$ について $\sum_{n\le N}\Lambda(n)\lfloor N/n\rfloor=\log(N!)$ です。各 $k\le N$ の素因数分解から $\sum_{n\mid k}\Lambda(n)=\log k$ を得て、$k$ で足せばこの式になります。$N/n\le2\lfloor N/n\rfloor$ より
 
 $$
@@ -286,6 +307,10 @@ D_q(s)\frac{x^{s-1}}{s(s-1)}\,ds.
 $$
 
 <!-- formal-statement-end -->
+
+### 証明の見取り図
+
+各項から逆数重みを分離し、縦線積分の絶対収束を確かめてから既習の反転核を適用します。
 
 <!-- proof-start -->
 ### 証明
@@ -498,7 +523,7 @@ $q=4,d=7$ とする。法 $4$ の二文字を $\psi_0,\psi_1$ とし、積文字
 <!-- solution-start -->
 **詳細解答。** $n=5$ は $1\pmod4$、法 $7$ では平方非剰余 $5$ です。両文字とも $\psi_j(5)=1$ なので $\psi_j(5)\chi_K(5)=-1$ です。$5$ は $28$ と互いに素であり、主文字なら値 $1$ のはずです。従って両方とも非主文字です。
 
-[文字平均表示](#prop-rhp2-dirichlet-series)には主文字 $\psi_0$ の $-L'/L$ だけが単純極を持って現れ、その留数はA3の計算で $1$ です。他は[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $1$ で正則です。$\varphi(4)=2$ で割るので留数は $1/2$ です。
+[文字平均表示](#prop-rhp2-dirichlet-series)には主文字 $\psi_0$ の $-L'/L$ だけが単純極を持って現れ、その留数は[A3の計算](#ex-rhp2-a3)で $1$ です。他は[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $1$ で正則です。$\varphi(4)=2$ で割るので留数は $1/2$ です。
 <!-- solution-end -->
 
 <a id="ex-rhp2-b2"></a>
@@ -511,7 +536,7 @@ $\operatorname{Re}s>1$ で $S_0-S_1$ の変換を各和から計算し、$R_q$ �
 - ID: RHP2-B2
 
 <!-- solution-start -->
-**詳細解答。** A4の積分を各 $n$ に適用します。絶対値を積分した和は $D_q(\sigma)/(\sigma+r-1)<\infty$ なので交換できます。$r=0$ の変換は $D_q(s)/(s-1)$、$r=1$ の変換は $D_q(s)/s$ です。差は
+**詳細解答。** [A4の積分](#ex-rhp2-a4)を各 $n$ に適用します。絶対値を積分した和は $D_q(\sigma)/(\sigma+r-1)<\infty$ なので交換できます。$r=0$ の変換は $D_q(s)/(s-1)$、$r=1$ の変換は $D_q(s)/s$ です。差は
 
 $$
 \frac{D_q(s)}{s(s-1)}
@@ -585,3 +610,15 @@ $$
 余項の積分変換が零点の総位数の差を記録することを確かめました。次講では、実数上で留数が非負となる条件と余項の片側上界を組み合わせ、積文字の零点と元の文字の零点の相殺を避ける方法を学びます。
 
 研究講読の記号は [Ye Yu の固定版 Part 1 §2.1](https://github.com/sdyy1990/riemann-hypothesis/blob/5edf43ce39c068fec64e0cc122e9cbdcec343b24/GRH_Proof_EN.md#21-weighted-prime-power-remainders-and-the-mellin-representation) の $\lambda_{d,q},S_r,G_q,c_q,R_q$ に対応します。本講はその解析的等式と留数を古典的な道具から導出したものです。算術的な主不等式や二次文字を選ぶ零点密度評価はここでは使用していません。
+
+可読版Leanの固定コミットにある [PrimeError.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Zeros/PrimeError.lean) では、以下の名前で対応する対象が定義・証明されています。
+
+| 本講の対象 | Leanの名前 |
+|---|---|
+| $\lambda_{d,q},S_r$ | New.lambdaKResidueClass, New.lambdaKSum |
+| $G_q,R_q$ | New.logDerivMean, New.primeRemainder |
+| 級数の主極分離 | New.LSeries_lambdaKResidueClass_eq_add_logDerivMean |
+| 余項の積分 | New.integral_primeRemainder |
+| 零点留数 | New.isPolar_primeRemainder |
+
+Leanの積分補題は $\operatorname{Re}s>2$ を仮定し、最後の極の命題では $d\equiv7\pmod8$ を課しています。本講では重みの対数上界と絶対収束級数から直接積分を正当化したため、積分は $\operatorname{Re}s>1$ で成立し、極の計算には奇素数という仮定で十分です。Perron反転は零点が素数側へ現れる仕組みを理解するための別の導出であり、上記Leanの積分補題と同じ証明手順だとは主張しません。
