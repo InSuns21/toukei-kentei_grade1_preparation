@@ -4,7 +4,15 @@
 
 RCGでは一つの計量を与え、曲率から距離や体積を比較しました。しかし、曲率が場所や方向によって異なる空間を、もっと扱いやすい幾何へ変形したい場合はどうすればよいでしょうか。Hamiltonの方法は、多様体そのものではなく計量を時間とともに変えることです。曲率の高い方向で長さの二乗を速く減らすという規則から、空間の変形を追います。
 
-滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします（積の因子としては1次元も扱います）。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。時間に依存しない局所座標 $(x^1,\ldots,x^n)$ で、座標基底を $\partial_i=\partial/\partial x^i$、計量成分を $g_{ij}(t,x)=g(t)_x(\partial_i,\partial_j)$ と書きます。$\partial_t g=\partial g/\partial t$ は点と接ベクトルを固定して時間微分した双線形形式です。固定した点 $p$ と $v,w\in T_pM$ では
+滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします（積の因子としては1次元も扱います）。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。
+
+時間に依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、座標基底を $\partial_i=\partial/\partial x^i$ とします。計量成分は、この基底の二つのベクトルに計量を評価した値です。
+
+$$
+g_{ij}(t,x)=g(t)_x(\partial_i,\partial_j).
+$$
+
+$\partial_t g=\partial g/\partial t$ は点と接ベクトルを固定して時間微分した双線形形式です。固定した点 $p$ と $v,w\in T_pM$ では
 
 $$
 (\partial_t g)_p(v,w)=\frac{d}{dt}\bigl(g(t)_p(v,w)\bigr).
@@ -140,7 +148,15 @@ $$
 
 ### 2.1 丸い球面はいつ消滅するか
 
-半径 $a>0$ の標準球面の計量を $g_0=a^2g_{\mathrm{unit}}$ と書きます。ここで $g_{\mathrm{unit}}$ は単位 $n$ 次元球面の標準計量です。写像 $p\mapsto ap$ の微分は接ベクトルを $a$ 倍するので、[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) により半径 $a$ の球面の計量を単位球面上へ移すと $a^2g_{\mathrm{unit}}$ になります。球面は連結・完備で境界がありません。単位球面の断面曲率は1なので、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により初期断面曲率は $1/a^2$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
+半径 $a>0$ の標準球面の計量を単位球面上へ移して考えます。単位 $n$ 次元球面の標準計量を $g_{\mathrm{unit}}$ とします。写像 $p\mapsto ap$ の微分は接ベクトルを $a$ 倍するので、[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) により初期計量は
+
+$$
+g_0=a^2g_{\mathrm{unit}}
+$$
+
+となります。球面は連結・完備で境界がありません。単位球面の断面曲率は1なので、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により初期断面曲率は $1/a^2$ です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
 
 $$
 g(t)=\bigl(a^2-2(n-1)t\bigr)g_{\mathrm{unit}}.
