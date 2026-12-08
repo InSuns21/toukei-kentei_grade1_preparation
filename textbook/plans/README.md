@@ -101,9 +101,9 @@
 
 ### 現代数理暗号理論（2026-12-09追加）
 
-[横断履修ルート（106講、5系列7部）](DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。設計確定・未着手。共通鍵・公開鍵・署名・暗号プロトコルはMCR、格子・耐量子方式はPQC、ゼロ知識・簡潔証明はZKP、秘密計算・FHEはMPC、量子暗号はQCRが正本を担当する。既存数学の所有権は変更しない。
+[横断履修ルート（106講、5系列7部）](DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。設計確定。MCRは進行中、他の4系列は未着手。共通鍵・公開鍵・署名・暗号プロトコルはMCR、格子・耐量子方式はPQC、ゼロ知識・簡潔証明はZKP、秘密計算・FHEはMPC、量子暗号はQCRが正本を担当する。既存数学の所有権は変更しない。
 
-| MCR | [現代暗号理論 I・II・III](DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
+| MCR | [現代暗号理論 I・II・III](../plans_progress/DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
 | PQC | [耐量子計算機暗号](DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
 | ZKP | [ゼロ知識証明・証明システム](DREAM_THEATER_ZERO_KNOWLEDGE_PROOF_SYSTEMS_PLAN.md) | 16 | ZKP1–ZKP16 |
 | MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |

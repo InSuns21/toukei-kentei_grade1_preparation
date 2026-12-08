@@ -1,6 +1,6 @@
 # DREAM THEATER 現代暗号理論 I・II・III（MCR1–MCR40・全40講）
 
-設計確定: 2026-12-09。状態: 未着手。横断履修ルート: [現代数理暗号理論](./DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
+設計確定: 2026-12-09。状態: 進行中（MCR1を実装、残りMCR2–40）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
 
 ## 中心問い・前提・文献
 
@@ -67,7 +67,7 @@ Boneh–Shoup [v0.6](https://toc.cryptobook.us/) I–III、[Katz–Lindell 改�
 
 ## 執筆・完了ゲート
 
-- 設計のみ、未着手。章IDは予約候補で、着手前に実在ID・DAG・直接prerequisiteの章本文とstable anchorを照合する。章・manifest・公開目次は未作成。初回着手時にPLANをplans_progressへ移し、系列manifestを初期化して参照を同時更新する。
+- MCR1から実装を開始。系列manifestを進捗の正本とし、各講の着手前に実在ID・DAG・直接prerequisiteの章本文とstable anchorを照合する。
 - 各講の主要定義は動機→定義→具体例→反例→定理→証明→演習の順を基本とする。安全性ゲームではセキュリティパラメータ、入力・乱数・敵対者の計算量、oracleの問い合わせ制約、確率空間、advantageの規約、正当性誤差を明記する。帰着は敵対者を実際に構成して分布・成功確率・計算量・損失を検算する。
 - 既存の定理は使用箇所で実在stable anchorを参照。前提章の全講必修化を避ける。困難性仮定、証明済み帰着、理想モデル、標準化済み仕様、実装上の仮定を区別する。外部の深い定理（HILL・一般PCP・Regevの全帰着等）を完全証明と称さない。黒箱は正確な定理・仮定・原典・利用範囲と未展開部分を明示し、本講の中心構成の証明を置換しない。
 - 各講は最低A4/B3/C1の独自演習と全詳細解答。例：小さな有限群・有限体、ゲームのhybrid、正当性計算、仮定を落とした反例、帰着の再構成。全証明・全演習の再計算、完成稿の別観点再読、初出・リンク・DAG監査を実施する。規格や研究の状態は執筆時に再確認する。

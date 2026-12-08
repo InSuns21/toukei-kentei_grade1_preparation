@@ -1,0 +1,167 @@
+version: 1
+id: MCR
+title: "現代暗号理論 I・II・III"
+plan: textbook/plans_progress/DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: MCR1
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR1
+    status: completed
+    title: "暗号の構文・敵対者・安全性パラメータ"
+  - id: MCR2
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR2
+    status: planned
+    title: "完全秘匿性"
+  - id: MCR3
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR3
+    status: planned
+    title: "統計距離・最小エントロピー・抽出"
+  - id: MCR4
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR4
+    status: planned
+    title: "計算量的識別不可能性とゲーム"
+  - id: MCR5
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR5
+    status: planned
+    title: "一方向関数とhard-core bit"
+  - id: MCR6
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR6
+    status: planned
+    title: "擬似乱数生成器"
+  - id: MCR7
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR7
+    status: planned
+    title: "擬似乱数関数"
+  - id: MCR8
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR8
+    status: planned
+    title: "擬似乱数置換"
+  - id: MCR9
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR9
+    status: planned
+    title: "ブロック暗号の代数"
+  - id: MCR10
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR10
+    status: planned
+    title: "ストリーム暗号"
+  - id: MCR11
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR11
+    status: planned
+    title: "選択平文攻撃と対称暗号"
+  - id: MCR12
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR12
+    status: planned
+    title: "暗号利用モード"
+  - id: MCR13
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR13
+    status: planned
+    title: "ユニバーサルハッシュと認証"
+  - id: MCR14
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR14
+    status: planned
+    title: "メッセージ認証符号"
+  - id: MCR15
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR15
+    status: planned
+    title: "耐衝突ハッシュ"
+  - id: MCR16
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR16
+    status: planned
+    title: "ハッシュの構成と応用"
+  - id: MCR17
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR17
+    status: planned
+    title: "認証付き暗号"
+  - id: MCR18
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR18
+    status: planned
+    title: "AEADとnonce誤用"
+  - id: MCR19
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR19
+    status: planned
+    title: "鍵導出・エントロピー源"
+  - id: MCR20
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR20
+    status: planned
+    title: "ランダムオラクルと安全性評価"
+  - id: MCR21
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR21
+    status: planned
+    title: "数論アルゴリズムと素数生成"
+  - id: MCR22
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR22
+    status: planned
+    title: "素因数分解とRSA仮定"
+  - id: MCR23
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR23
+    status: planned
+    title: "離散対数の計算量"
+  - id: MCR24
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR24
+    status: planned
+    title: "Diffie–Hellman鍵共有"
+  - id: MCR25
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR25
+    status: planned
+    title: "RSAとtrapdoor permutation"
+  - id: MCR26
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR26
+    status: planned
+    title: "ElGamal公開鍵暗号"
+  - id: MCR27
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR27
+    status: planned
+    title: "KEM・DEMとハイブリッド暗号"
+  - id: MCR28
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR28
+    status: planned
+    title: "選択暗号文安全性"
+  - id: MCR29
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR29
+    status: planned
+    title: "CCA安全な構成"
+  - id: MCR30
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR30
+    status: planned
+    title: "デジタル署名"
+  - id: MCR31
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR31
+    status: planned
+    title: "一方向関数からの署名"
+  - id: MCR32
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR32
+    status: planned
+    title: "Schnorr・DSA系署名"
+  - id: MCR33
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR33
+    status: planned
+    title: "楕円曲線暗号"
+  - id: MCR34
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR34
+    status: planned
+    title: "双線形写像とpairing"
+  - id: MCR35
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR35
+    status: planned
+    title: "BLS署名と集約"
+  - id: MCR36
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR36
+    status: planned
+    title: "IDベース・属性ベース暗号"
+  - id: MCR37
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR37
+    status: planned
+    title: "コミットメント"
+  - id: MCR38
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR38
+    status: planned
+    title: "認証付き鍵交換"
+  - id: MCR39
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR39
+    status: planned
+    title: "PKI・TLS 1.3・暗号プロトコル"
+  - id: MCR40
+    path: textbook/volumes/dream_thater/計算系/MCR/MCR40
+    status: planned
+    title: "具体的安全性・実装・統合演習"

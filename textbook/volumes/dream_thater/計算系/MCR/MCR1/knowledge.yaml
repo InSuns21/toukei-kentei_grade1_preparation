@@ -1,0 +1,41 @@
+chapter: MCR1
+scope: dream-theater
+coverage: complete
+prerequisites: [F0-00P3, CPLX20]
+forward_references: []
+concepts:
+  - id: cryptography.security-parameter
+    name: 安全性パラメータ
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（安全性パラメータ）"]
+  - id: cryptography.symmetric-encryption
+    name: 共通鍵暗号の構文
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（共通鍵暗号の構文）"]
+    requires: [cryptography.security-parameter, prob.independent-events]
+  - id: cryptography.correctness
+    name: 暗号方式の正当性
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（暗号方式の正当性）"]
+    requires: [cryptography.symmetric-encryption]
+  - id: cryptography.adversary-experiment
+    name: 一暗号文の二択実験
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（一暗号文の二択実験）"]
+    requires: [cryptography.symmetric-encryption, prob.independent-events]
+  - id: cryptography.disjoint-supports
+    name: 完全正当性と暗号文候補の分離
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（完全正当性と暗号文候補の分離）"]
+    requires: [cryptography.correctness, prob.independent-events]
+  - id: cryptography.equal-distributions-guessing
+    name: 同一の暗号文分布と二択の成功確率
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（同一の暗号文分布と二択の成功確率）"]
+    requires: [cryptography.adversary-experiment]

@@ -1,10 +1,10 @@
 # DREAM THEATER 現代数理暗号理論：横断履修ルート（全106講）
 
-2026-12-09 設計確定・全系列未着手。学部後半から修士課程・博士初期の研究講読へ。安全性の定義・帰着・数学的構成・具体的評価を自力で再現する。既存章は新規講数に計上しない。各独立科目が本文・証明・演習を所有し、本PLANは履修接続と総合到達判定を担当する。
+2026-12-09 設計確定。MCRは進行中、他の4系列は未着手。学部後半から修士課程・博士初期の研究講読へ。安全性の定義・帰着・数学的構成・具体的評価を自力で再現する。既存章は新規講数に計上しない。各独立科目が本文・証明・演習を所有し、本PLANは履修接続と総合到達判定を担当する。
 
 | 系列 | 正本PLAN | 新規講数 | ID |
 |---|---|---:|---|
-| MCR | [現代暗号理論 I・II・III](DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
+| MCR | [現代暗号理論 I・II・III](../plans_progress/DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
 | PQC | [耐量子計算機暗号](DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
 | ZKP | [ゼロ知識証明・証明システム](DREAM_THEATER_ZERO_KNOWLEDGE_PROOF_SYSTEMS_PLAN.md) | 16 | ZKP1–ZKP16 |
 | MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |
