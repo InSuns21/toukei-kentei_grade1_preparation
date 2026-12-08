@@ -4,9 +4,13 @@
 
 [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) は計量の時間微分を指定します。しかし、曲率を計算するには逆計量や接続が必要です。計量の変化だけからそれらの変化を求めましょう。まず Ricci フローに限らない計量族を扱い、最後に方程式を代入します。
 
-固定した境界なしの滑らかな $n$ 次元多様体 $M$（$n\ge2$）上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族 $g(t)$ を考えます。時間は開区間 $I$ に属し、局所座標 $x^1,\ldots,x^n$ は時間に依存しないものとします。以下、点と座標ベクトルを固定して時間微分し、添字は $1$ から $n$、上下に重複する添字について和を取ります。$g^{ij}$ は行列 $(g_{ij})$ の逆行列の成分、$\delta_i^j$ は Kronecker のデルタです。
+固定した境界なしの滑らかな多様体 $M$ 上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族を $g(t)$ とします。次元は $n\ge2$、時間は開区間 $I$ に属します。
 
-計量の変分とは、この族の瞬間的な変化率です。例えば $g(t)=(1+t)g_0$ なら、$t>-1$ で正定値性を保ち、変化率は $g_0$ です。
+局所座標 $x^1,\ldots,x^n$ は時間に依存しないものとします。点と座標ベクトルを固定して時間微分します。[Einstein の総和規約と自由添字・ダミー添字](../../VC/VC7/index.md#def-vc7-einstein) の記法を、ここでは上下の添字に用います。添字の範囲は三次元に限定せず $1$ から $n$ とし、一つの項で同じ添字が上下に一度ずつ現れれば和を取ります。
+
+$g^{ij}$ は行列 $(g_{ij})$ の逆行列の成分です。$\delta_i^j$ は $i=j$ なら1、それ以外なら0となる Kronecker のデルタです。
+
+この族の瞬間的な変化率を計算の出発点にします。例えば $g(t)=(1+t)g_0$ なら、$t>-1$ で正定値性を保ち、変化率は $g_0$ です。
 
 <a id="def-rfl2-metric-variation"></a>
 
@@ -68,7 +72,7 @@ $$
 =-g^{ia}h_{aj}g^{jk}.
 $$
 
-逆行列は対称なので右辺の $g^{jk}=g^{kj}$ と書けます。自由添字 $k$ を $j$ に、縮約添字を $b$ に取り直せば主張を得ます。
+逆行列は対称なので右辺の $g^{jk}=g^{kj}$ と書けます。和を取る添字を先に $b$ に、自由添字 $k$ を $j$ に取り直せば主張を得ます。
 <!-- proof-end -->
 
 例えば先ほどの対角計量の逆行列は $\operatorname{diag}((1+t)^{-1},(2-t)^{-1})$ です。その時間微分は対角成分がそれぞれ $-(1+t)^{-2}$ と $(2-t)^{-2}$。命題に $h_{11}=1,\ h_{22}=-1$ を代入しても一致します。計量成分を縮める方向では、その逆の成分は増大します。
@@ -113,14 +117,14 @@ G(t+s)=G+sH+o(s)
 =G(I_n+sG^{-1}H+o(s)).
 $$
 
-ここで $o(s)$ は各成分を $s$ で割ると0に収束する行列です。行列式は各列について線形なので、$I_n+sB+o(s)$ の行列式の一次項は、恒等行列の一列だけを $B$ の対応する列に置換した行列式の和です。第 $j$ 列を置換したとき、残りの列が標準基底なので非零の寄与は $B_{jj}$ のみです。よって
+ここで $o(s)$ は各成分を $s$ で割ると0に収束する行列です。[行列式の交代多重線形性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-alternating-multilinear) により、行列式は各列について線形なので、$I_n+sB+o(s)$ の行列式の一次項は、恒等行列の一列だけを $B$ の対応する列に置換した行列式の和です。第 $j$ 列を置換したとき、残りの列が標準基底なので非零の寄与は $B_{jj}$ のみです。よって
 
 $$
 \det(I_n+sB+o(s))
 =1+s\sum_j B_{jj}+o(s).
 $$
 
-$B=G^{-1}H$ を代入し、行列式の積の法則を使うと
+$B=G^{-1}H$ を代入し、[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) を使うと
 
 $$
 \partial_t\det G
@@ -162,7 +166,7 @@ $$
 <a id="prop-rfl2-connection-variation"></a>
 
 <!-- formal-statement-start -->
-> **命題（Levi-Civita 接続の変分）**
+> **命題（Riemann 計量族の接続変分）**
 >
 > 滑らかな Riemann 計量族 $g(t)$ の変分を $h=\partial_tg$ とし、各時刻の Levi-Civita 接続の係数を $\Gamma^k_{ij}$ とする。時間に依存しない座標では
 
@@ -225,7 +229,7 @@ $g^{k\ell}$ を掛けて $\ell$ について縮約すると、$g^{k\ell}g_{\ell 
 
 ### 4.1 空間的に異なる伸縮の例
 
-$\mathbb R^2$ の座標 $(x,y)$ で $g(t)=e^{2tx}(dx^2+dy^2)$ とします。指数は正なので全時刻で正定値です。$t=0$ では Euclid 計量で、係数は0です。変分は $h_{ij}=2x\delta_{ij}$。従って $\nabla_1h_{ij}=2\delta_{ij}$、$\nabla_2h_{ij}=0$ です。[Levi-Civita 接続の変分](#prop-rfl2-connection-variation) に代入すると
+$\mathbb R^2$ の座標 $(x,y)$ で $g(t)=e^{2tx}(dx^2+dy^2)$ とします。指数は正なので全時刻で正定値です。$t=0$ では Euclid 計量で、係数は0です。変分は $h_{ij}=2x\delta_{ij}$。従って $\nabla_1h_{ij}=2\delta_{ij}$、$\nabla_2h_{ij}=0$ です。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
 
 $$
 A^1_{11}=1,\qquad A^1_{22}=-1,\qquad
@@ -279,7 +283,7 @@ $$
 =-g^{ij}\operatorname{Ric}_{ij}=-S.
 $$
 
-[Levi-Civita 接続の変分](#prop-rfl2-connection-variation) では $\nabla_i h_{j\ell}=-2\nabla_i\operatorname{Ric}_{j\ell}$ なので、係数 $1/2$ と $-2$ が掛け合わさって $-1$ になります。
+[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) では $\nabla_i h_{j\ell}=-2\nabla_i\operatorname{Ric}_{j\ell}$ なので、係数 $1/2$ と $-2$ が掛け合わさって $-1$ になります。
 <!-- proof-end -->
 
 正のスカラー曲率を持つ点では、その瞬間の体積密度が減少します。負の点では増加します。曲率が混在する場合に全体の体積がどちらへ動くかは積分で決まります。
@@ -361,7 +365,7 @@ Euclid 平面で $g(t)=\operatorname{diag}(e^t,e^{-t})$ とする。体積密度
 <!-- solution-start -->
 対角成分は正で滑らかです。$h=\operatorname{diag}(e^t,-e^{-t})$ なので $\operatorname{tr}_g h=1-1=0$。[体積要素の変分](#prop-rfl2-volume-variation) により体積密度は不変で、初期値1に等しくなります。
 
-成分が空間的に一定なので [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から全係数は0です。$h$ も空間的に一定で共変微分は0となり、[Levi-Civita 接続の変分](#prop-rfl2-connection-variation) から全係数の時間微分も0です。
+成分が空間的に一定なので [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から全係数は0です。$h$ も空間的に一定で共変微分は0となり、[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) から全係数の時間微分も0です。
 <!-- solution-end -->
 
 <a id="ex-rfl2-a04"></a>
@@ -391,7 +395,7 @@ Euclid 平面で $g(t)=e^{2ty^2}(dx^2+dy^2)$ とする。$t=0$ で逆計量、�
 <!-- solution-start -->
 指数関数が正なので全時刻で計量です。$t=0$ では $g_{ij}=\delta_{ij}$、$h_{ij}=2y^2\delta_{ij}$。[逆計量の変分](#prop-rfl2-inverse-variation) から $\partial_tg^{ij}=-2y^2\delta_{ij}$。[体積要素の変分](#prop-rfl2-volume-variation) では $\operatorname{tr}_g h=4y^2$、初期密度1なので密度の微分は $2y^2$ です。
 
-初期接続は Euclid 接続なので $\nabla_1h_{ij}=0$、$\nabla_2h_{ij}=4y\delta_{ij}$。[Levi-Civita 接続の変分](#prop-rfl2-connection-variation) に代入すると
+初期接続は Euclid 接続なので $\nabla_1h_{ij}=0$、$\nabla_2h_{ij}=4y\delta_{ij}$。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
 
 $$
 A^k_{ij}=2y(\delta_{i2}\delta_{jk}
