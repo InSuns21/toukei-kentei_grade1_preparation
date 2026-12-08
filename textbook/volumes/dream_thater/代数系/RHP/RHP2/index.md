@@ -8,9 +8,13 @@
 
 $\chi_K(n)=(n/d)$ は [Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)で定める二次文字です。値は平方剰余で $1$、平方非剰余で $-1$、法の倍数で零です。
 
-[Dirichlet文字の定義](../../ANT/ANT3/index.md#def-ant3-character)では、法の単数群上の乗法的な指標を非単数上で零に延長します。Legendre 記号は法 $d$ で周期的であり、非零剰余上では値が $\pm1$、$d$ の倍数上では零です。[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)と $\chi_K(1)=1$ を合わせると、法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
+[Dirichlet文字の定義](../../ANT/ANT3/index.md#def-ant3-character)では、法の単数群上の乗法的な指標を非単数上で零に延長します。Legendre 記号は法 $d$ で周期的であり、非零剰余上では値が $\pm1$、$d$ の倍数上では零です。
 
-[von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) $\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となる算術関数です。従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
+[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)と $\chi_K(1)=1$ を合わせると、法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
+
+[von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) $\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となる算術関数です。
+
+従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
 
 <a id="def-rhp2-weight"></a>
 
@@ -49,7 +53,11 @@ $$
 となります。3は剰余類の条件を満たさず、4は二次文字が1、10は素数冪でないため、それぞれ別の因子が零になります。
 <!-- definition-example-end -->
 
-法 $q\ge2$ の単数群を $U_q=(\mathbb Z/q\mathbb Z)^\times$ と書き、その全Dirichlet文字の集合を $\widehat U_q$ とします。[文字の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality)によりその個数は [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi) です。単数上で常に $1$ を取る文字が[主文字](../../ANT/ANT3/index.md#def-ant3-principal)です。法 $1$ では $\varphi(1)=1$ であり、全整数上で $1$ を取る唯一の文字を主文字とします。
+法 $q\ge2$ の単数群を $U_q=(\mathbb Z/q\mathbb Z)^\times$ と書き、その全Dirichlet文字の集合を $\widehat U_q$ とします。[文字の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality)により、その個数は [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi) です。
+
+単数上で常に $1$ を取る文字が[主文字](../../ANT/ANT3/index.md#def-ant3-principal)です。
+
+法 $1$ では $\varphi(1)=1$ であり、全整数上で $1$ を取る唯一の文字を主文字とします。
 
 $\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で
 
@@ -63,7 +71,21 @@ $$
 
 ## 2. Dirichlet級数と極の除去
 
-以下、$d,q$ は固定し、$s$ を複素変数とします。正実数 $u$ の複素冪は $u^s=e^{s\log u}$ と定め、$\log u$ は自然対数です。[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)を $L(s,\eta)$ と書き、プライムは文字 $\eta$ を固定した $s$ による複素微分を表します。対数微分 $L'/L(s,\eta)$ は $L'(s,\eta)/L(s,\eta)$ を意味し、分母が非零の点で定義されます。法 $1$ では $L(s,1)=\zeta(s)$ です。
+以下、$d,q$ は固定し、$s$ を複素変数とします。正実数 $u$ の複素冪を
+
+$$
+u^s=e^{s\log u}
+$$
+
+と定めます。ここで $\log u$ は自然対数です。
+
+[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)を $L(s,\eta)$ と書き、プライムは文字 $\eta$ を固定した $s$ による複素微分を表します。対数微分は
+
+$$
+\frac{L'}L(s,\eta)=\frac{L'(s,\eta)}{L(s,\eta)}
+$$
+
+を意味し、分母が非零の点で定義されます。法 $1$ では $L(s,1)=\zeta(s)$ です。
 
 重みを複素変数の関数へ移すため
 
@@ -134,7 +156,7 @@ $$
 
 とします。これはGamma因子を掛ける完成関数ではありません。[誘導文字の有限Euler因子表示](../../ANT/ANT8/index.md#prop-ant8-induced-l-factor)と[原始非主文字の整関数性](../RHP1/index.md#thm-rhp1-primitive-reflection)から、非主文字の場合は整関数です。主文字なら[ζの有理型解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)で得られる単純極を消した整関数に有限Euler因子を掛けたものです。
 
-特に主文字 $\eta$ の法を $m$ とすると、[主文字のEuler積表示](../../ANT/ANT3/index.md#thm-ant3-l-euler)とζの $1$ での留数が $1$ であることから（法 $1$ では空積を用います）、
+主文字 $\eta$ の法を $m$ とします。[主文字のEuler積表示](../../ANT/ANT3/index.md#thm-ant3-l-euler)とζの $1$ での留数が $1$ であることから、
 
 $$
 E_\eta(1)=\prod_{p\mid m}(1-p^{-1})>0.
@@ -142,7 +164,11 @@ $$
 
 法 $1$ の空積は $1$ です。非主文字も [RHP1の直線上の非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $E_\eta(1)\ne0$ です。
 
-これらの整関数の対数微分を文字ごとに足し合わせ、主文字の極から来る補正を定数として分けます。$E_\eta'/E_\eta$ も $s$ による微分の商です。次の $S_r$ は整数 $n$ についての有限和で、$r$ は $0,1$ の二通り、$x$ は和の上限となる実数です。その差から対数主項と定数を引いたものを余項と呼びます。主項の係数と定数を選ぶ理由は次節で積分して確かめます。
+これらの整関数の対数微分を文字ごとに足し合わせ、主文字の極から来る補正を定数として分けます。$E_\eta'/E_\eta$ も $s$ による微分の商です。
+
+次の $S_r$ は整数 $n$ についての有限和で、$r$ は $0,1$ の二通り、$x$ は和の上限となる実数です。
+
+その差から対数主項と定数を引いたものを余項と呼びます。主項の係数と定数を選ぶ理由は次節で積分して確かめます。
 
 <a id="def-rhp2-remainder"></a>
 
@@ -181,14 +207,26 @@ S_0(x)-S_1(x)
 $$
 
 <!-- definition-example-start: def-rhp2-remainder -->
-**定義の確認**。先ほどの法7と法3を用い、$x=10$ とします。法の条件を満たし、実変数は1以上です。$1\le n\le10$ で $n\equiv1\pmod3$ を満たす候補は $1,4,7,10$ です。[重みの定義](#def-rhp2-weight)に従うと $1,10$ は素数冪でなく、$4$ は平方剰余、$7$ は法 $7$ の倍数なので、非零の重みは7の項だけです。二つの和は
+**定義の確認**。先ほどの法7と法3を用い、$x=10$ とします。法の条件を満たし、実変数は1以上です。
+
+$1\le n\le10$ で $n\equiv1\pmod3$ を満たす候補は $1,4,7,10$ です。
+
+[重みの定義](#def-rhp2-weight)に従うと、1と10は素数冪でなく、4は平方剰余、7は法7の倍数なので、非零の重みは7の項だけです。二つの和は
 
 $$
 S_0(10)=\frac{\log7}{7},\qquad
 S_1(10)=\frac{\log7}{10}.
 $$
 
-法3の文字は主文字と非主文字の二つであり、$\varphi(3)=2$ です。主文字を $\psi_0$、非主文字を $\psi_1$ とすると、法3の単数は $1,2$ で $2^2\equiv1\pmod3$ です。$\psi_0(2)=1$、$\psi_1(2)=-1$ が二通りの選択です。$n=13$ では両文字が $1$、$\chi_K(13)=-1$ なので、積文字はいずれも非主文字です。主文字については
+法3の文字は主文字と非主文字の二つであり、$\varphi(3)=2$ です。主文字を $\psi_0$、非主文字を $\psi_1$ とします。
+
+法3の単数は1と2で、$2^2\equiv1\pmod3$ です。従って単数群の指標として可能な値は
+
+$$
+\psi_0(2)=1,\qquad\psi_1(2)=-1
+$$
+
+の二通りです。$n=13$ では両文字が $1$、$\chi_K(13)=-1$ なので、積文字はいずれも非主文字です。主文字については
 
 $$
 E_{\psi_0}(1)=1-1/3=2/3
@@ -354,7 +392,15 @@ $$
 
 法 $q>1$ では主文字の有限Euler因子も残るため、この式をそのまま使うことはできません。
 
-実変数上の粗い評価も求めておきます。整数 $N\ge1$ について $\sum_{n\le N}\Lambda(n)\lfloor N/n\rfloor=\log(N!)$ です。[対数の約数和と階乗恒等式](../../NT/NT8/index.md#prop-nt8-von-mangoldt-divisor-sum)を用いています。各 $k\le N$ の素因数分解から $\sum_{n\mid k}\Lambda(n)=\log k$ を得て、$k$ で足せばこの式になります。$N/n\le2\lfloor N/n\rfloor$ より
+実変数上の粗い評価も求めておきます。[対数の約数和と階乗恒等式](../../NT/NT8/index.md#prop-nt8-von-mangoldt-divisor-sum)により、整数 $N\ge1$ について
+
+$$
+\sum_{n\le N}\Lambda(n)\lfloor N/n\rfloor=\log(N!)
+$$
+
+です。各 $k\le N$ の素因数分解から $\sum_{n\mid k}\Lambda(n)=\log k$ を得て、$k$ で足せばこの式になります。
+
+$N/n\le2\lfloor N/n\rfloor$ より
 
 $$
 \sum_{n\le N}\frac{\Lambda(n)}{n}
@@ -411,7 +457,13 @@ $$
 
 です。分母は有限区間で非零、無限遠では $t^2$ の大きさを持つので、和と積分を交換できます。
 
-[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。$du=ds$、$s(s-1)=u(u+1)$ です。以下の $\int_{(b)}$ は実部 $b$ の縦線を下から上へ積分する略記です。
+[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。
+
+$$
+du=ds,\qquad s(s-1)=u(u+1).
+$$
+
+以下の $\int_{(b)}$ は実部 $b$ の縦線を下から上へ積分する略記です。
 
 $$
 \frac1{2\pi i}\int_{(b)}
@@ -428,7 +480,17 @@ $$
 g_q(s)=\frac{G_q(s)/s-c_q}{s-1}
 $$
 
-と書きます。[留数](../../../解析系/CA/CA4/index.md#def-ca4-residue)はLaurent展開の $(s-\rho)^{-1}$ の係数です。整関数 $E$ が $\rho$ で位数 $m$ の零点を持つとは、局所的に $E(s)=(s-\rho)^m h(s)$、$h(\rho)\ne0$ と書けることです。非零点では $m=0$ とします。この整数を $\operatorname{ord}_\rho E$ と書きます。[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue)により $E'/E$ の留数が $m$ になるので、差を取る順序が重要です。
+と書きます。[留数](../../../解析系/CA/CA4/index.md#def-ca4-residue)はLaurent展開の $(s-\rho)^{-1}$ の係数です。
+
+整関数 $E$ が $\rho$ で位数 $m$ の零点を持つとは、局所的に
+
+$$
+E(s)=(s-\rho)^m h(s),\qquad h(\rho)\ne0
+$$
+
+と書けることです。非零点では $m=0$ とします。この整数を $\operatorname{ord}_\rho E$ と書きます。
+
+[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue)により $E'/E$ の留数が $m$ になるので、差を取る順序が重要です。
 
 <a id="thm-rhp2-residue"></a>
 
