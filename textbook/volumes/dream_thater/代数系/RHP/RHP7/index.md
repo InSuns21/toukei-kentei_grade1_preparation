@@ -18,7 +18,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-cm-hermitian -->
-**定義の確認。** $E=\mathbb Q(i)$、$X=E^2$、$h(x,y)=\bar x_1y_1+2\bar x_2y_2$ とします。第二変数の加法と係数倍について分配法則から線形です。共役を取ると $h(y,x)$ になり、すべての $y$ で零なら $y=(1,0),(0,1)$ を入れて $\bar x_1=2\bar x_2=0$、従って $x=0$ です。
+**定義の確認。** $E=\mathbb Q(i)$、$X=E^2$、$h(x,y)=\bar x_1y_1+2\bar x_2y_2$ とします。第二変数について任意の $a,b\in E$ と $y,z\in X$ に対し
+$$
+h(x,ay+bz)=a(\bar x_1y_1+2\bar x_2y_2)+b(\bar x_1z_1+2\bar x_2z_2).
+$$
+右辺は $ah(x,y)+bh(x,z)$ です。共役を取ると $h(y,x)$ になり、すべての $y$ で零なら $y=(1,0),(0,1)$ を入れて $\bar x_1=2\bar x_2=0$、従って $x=0$ です。
 <!-- definition-example-end -->
 
 第一変数は共役線形です。基底 $e_i$ で $x=\sum_i x_i e_i$、$y=\sum_j y_j e_j$ と書き、$J_{ij}=h(e_i,e_j)$ と置けば、
@@ -121,7 +125,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$[E:\mathbb Q]=2s$、$\dim_E X=n$ とします。[整数環の有限生成性と整数基底](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $O$ は有限生成自由 $\mathbb Z$ 加群です。$L$ の有限個の $O$ 生成元の座標の分母を共通の正整数 $D$ で払えば $L\subset D^{-1}O^n$。整数基底を $b_1,\ldots,b_{2s}$、全埋め込みを $\sigma_1,\ldots,\sigma_{2s}$ とし、$C_{ij}=\sigma_i(b_j)$ と置きます。[埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas)から
+$[E:\mathbb Q]=2s$、$\dim_E X=n$ とします。[整数環の有限生成性と整数基底](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $O$ は有限生成自由 $\mathbb Z$ 加群です。
+
+$L$ の有限個の $O$ 生成元の座標の分母を共通の正整数 $D$ で払えば、
+$$
+L\subset D^{-1}O^n.
+$$
+整数基底を $b_1,\ldots,b_{2s}$、全埋め込みを $\sigma_1,\ldots,\sigma_{2s}$ とし、$C_{ij}=\sigma_i(b_j)$ と置きます。[埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas)から
 $$
 (C^TC)_{ij}=\sum_{\ell=1}^{2s}\sigma_\ell(b_i b_j)
 =\operatorname{Tr}_{E/\mathbb Q}(b_i b_j).
@@ -135,7 +145,9 @@ $$
 は実 $2sn$ 次元空間の正定値ノルムの二乗です。有界な球には $D^{-1}O^n$ の点が有限個しか入りません。$L$ の $O$ 生成元を $v_1,\ldots,v_\ell$ とすると、等長写像 $g$ は各 $v_i$ を同じ長さの格子点に送るので候補は有限個。生成元は $X$ を張るため、その像で $g$ は一意に定まり、群は有限です。
 <!-- proof-end -->
 
-安定化群の有限性だけから類集合の有限性は従いません。定値ユニタリ群の類数有限性という大域的定理を用いると、固定した種の $Z(X)$ が有限となります（Rubinstein v2 §III.10、引用 C5）。本講の以下では類集合が有限である場合を入力とし、その上の計算を証明します。幾何学的には、適切な CM アーベル多様体 $A_0$ が選ばれたとき、格子 $L$ に対応する $L\otimes_O A_0$ を用いて零次元の Shimura集合として読むことができます。テンソルによる多様体の構成・偏極の存在はここでは入力です。
+安定化群の有限性だけから類集合の有限性は従いません。Rubinstein v2 §III.10 の引用 C5 は、固定した種の類数が有限であるという大域的結果です。本講の以下では $Z(X)$ が有限である場合を入力とし、その上の計算を証明します。
+
+幾何学的には、適切な CM アーベル多様体 $A_0$ が選ばれたとき、格子 $L$ に対応する $L\otimes_O A_0$ を用いて零次元の Shimura集合として読むことができます。テンソルによる多様体の構成・偏極の存在はここでは入力です。
 
 ## 4. 重み付き形式と有限核
 
@@ -208,7 +220,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-finite-kernel -->
-**定義の確認。** 始域の二つの固定空間、終域の一つの固定空間を全て $\mathbb C$ とする有限集合の模型で、位数を $2,4$、核を $K_{11}=6,K_{12}=4$ とします。各核は複素数倍で線形で、終域の固定空間に入ります。入力 $(2,3)$ に対して $\Theta(2,3)=6\cdot2/2+4\cdot3/4=9$。入力を二つ足した場合も各成分の分配法則により像が加わります。
+**定義の確認。** 始域の二つの固定空間、終域の一つの固定空間を全て $\mathbb C$ とする有限集合の模型で、位数を $2,4$、核を $K_{11}=6,K_{12}=4$ とします。各核は複素数倍で線形で、終域の固定空間に入ります。
+
+入力 $(2,3)$ に対して
+$$
+\Theta(2,3)=6\cdot2/2+4\cdot3/4=9.
+$$
+一般の入力に対して $\Theta(x,y)=3x+y$ です。従って
+$$
+\Theta(ax+bu,ay+bv)=a(3x+y)+b(3u+v).
+$$
+これで線形性も確認できます。
 <!-- definition-example-end -->
 
 実際の theta 核は任意の数ではなく、二格子の組から作った theta 関数の原点での高次係数に由来します。次節でその係数を読む操作を確認します。
@@ -234,7 +256,7 @@ $$
 
 標数0では $\partial^\alpha f(0)=\alpha!c_\alpha$ です。各変数の微分を $\alpha_i$ 回施すと $z_i^{\beta_i}$ は $\beta_i<\alpha_i$ なら零、$\beta_i>\alpha_i$ なら原点で零、$\beta_i=\alpha_i$ なら $\alpha_i!$ になるためです。係数と微分値の整除性を混同できません。例えば $f(z)=z^p$ で素数 $p$ に対し係数は1、$p$ 階微分値は $p!$ で $p$ の倍数です。
 
-原典の幾何的構成では格子 $L,L'$ の間の $O$ 線形写像の加群から CM アーベル多様体を作り、適切に正規化された theta 関数を選びます。そのジェットの重み成分を $K_{ji}$ に対応させます。重み成分への射影、正規化、整性は追加の数学的入力であり、ジェットを定義しただけでは成立しません。
+原典の幾何的構成では格子 $L,L'$ の間の $O$ 線形写像の加群から CM アーベル多様体を作り、適切に正規化された theta 関数を選びます。Adriazola 固定版 §7.1 はこの加群に分数イデアルによる補正を施し、各複素埋め込みで行列空間へ移して theta 関数の周期格子を作ります。例えば自由標準格子 $L=O^n,L'=O^{n'}$ の間の写像は、基底の像が任意の $O$ 係数列となるので $n'\times n$ の $O$ 係数行列と同一視できます。実際の補正後の周期格子の自己双対性と核の変換則は別の証明責務です。そのジェットの重み成分を $K_{ji}$ に対応させます。重み成分への射影、正規化、整性は追加の数学的入力であり、ジェットを定義しただけでは成立しません。
 
 ## 6. 二つの空間鎖と周期
 
@@ -318,7 +340,19 @@ $$
 $$
 P(T_u\phi,F)=B_u(\phi,D(F))
 $$
-を入力にします。$B_u$ は下段の Bessel 型周期です。右辺が $D(F)=0$ のとき零なので全ての $\phi$ に対して $\widetilde e_u(F)(\phi)=0$。従って [評価の持ち上げ独立性](#thm-rhp7-descend) により $\widetilde e_u$ は $e_u:S\to N_u^\vee$ に降ります。[seesaw identity](../../AFR/AFR21/index.md#thm-afr21-seesaw-identity) は整合する核と絶対可積分性の下で二つの周期を比較する機構ですが、今回の全鎖に必要な一致と全射性は別途確立すべき入力です。$m=2$ の幾何的な点評価の解釈を、一般の $m$ で正則関数の値を取るだけの操作へ置き換えてはいけません。
+を入力にします。$B_u$ は下段の Bessel 型周期です。$D(F)=0$ なら右辺は零なので、任意の試験形式 $\phi$ について
+$$
+\widetilde e_u(F)(\phi)=0.
+$$
+従って [評価の持ち上げ独立性](#thm-rhp7-descend) により評価は
+$$
+e_u:S\to N_u^\vee
+$$
+に降ります。
+
+[seesaw identity](../../AFR/AFR21/index.md#thm-afr21-seesaw-identity) は整合する核と絶対可積分性の下で二つの周期を比較する機構です。ただし今回の全鎖に必要な一致と全射性は別途確立すべき入力です。
+
+$m=2$ の幾何的な点評価の解釈を、一般の $m$ で正則関数の値を取るだけの操作へ置き換えてはいけません。
 
 ## 7. 整数構造と評価の利得
 
@@ -345,7 +379,7 @@ $$
 
 ### 証明の見取り図
 
-各段で割れる因子を合成すると積になります。その後、整数値のペアリングによって試験形式の双対格子に移し、持ち上げ独立性を使います。
+各段で割れる因子を合成すると積になります。その後、整数値のペアリングによって試験形式上の整数値線形汎関数からなる値の格子へ移し、持ち上げ独立性を使います。ここでの双対は係数体上の線形汎関数で定義しており、実 Euclid 空間で内積により定義する双対とは設定が異なります。
 
 <!-- proof-start -->
 ### 証明
@@ -502,7 +536,19 @@ $D:\mathbb Q^3\to\mathbb Q^2$、$D(x,y,z)=(x,y)$ とし、$\widetilde e(x,y,z)=2
 $$
 P(BA\phi,F)=6s(x+y)+12tz.
 $$
-よって双対基底で $\widetilde e(F)=(6(x+y),12z)^T$。$\ker D=\{(x,-x,0):x\in\mathbb Q\}$ でこのベクトルは0となるので、[評価の持ち上げ独立性](#thm-rhp7-descend)より $e(u,v)=(6u,12v)$。任意の $(u,v)\in\mathbb Z^2$ は $D(u,0,v)$ なので $R=\mathbb Z^2$。像は $6\mathbb Z\oplus12\mathbb Z$ であり $6N^\vee$ に含まれますが $12N^\vee$ には含まれません（$(6,0)$）。[評価像の整除性の合成](#thm-rhp7-integrality)による積の保証 $2\cdot3=6$ はここでは鋭いです。また $e$ は有理数上単射ですが $N^\vee$ 上への全射ではありません。整数構造の整除性と有理数上の階数は別の性質です。
+よって双対基底で
+$$
+\widetilde e(F)=(6(x+y),12z)^T.
+$$
+$\ker D=\{(x,-x,0):x\in\mathbb Q\}$ でこのベクトルは0となるので、[評価の持ち上げ独立性](#thm-rhp7-descend)より
+$$
+e(u,v)=(6u,12v).
+$$
+任意の $(u,v)\in\mathbb Z^2$ は $D(u,0,v)$ なので $R=\mathbb Z^2$。
+
+像は $6\mathbb Z\oplus12\mathbb Z$ であり $6N^\vee$ に含まれますが $12N^\vee$ には含まれません（$(6,0)$）。[評価像の整除性の合成](#thm-rhp7-integrality)による積の保証 $2\cdot3=6$ はここでは鋭いです。
+
+また $e$ は有理数上単射ですが $N^\vee$ 上への全射ではありません。整数構造の整除性と有理数上の階数は別の性質です。
 <!-- solution-end -->
 
 ## 9. 次講への橋
@@ -512,5 +558,6 @@ $$
 ### 参考文献
 
 - [Rubinstein v2, §III.10（2026-11-22）](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf)
+- [Adriazola 11/24固定版 §7.1（sec7_chain.tex, sec:fock）](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec7_chain.tex)
 - [Arakelov-theoretic perspective, §3](https://hexagonmath.org/pdf/2611.00833v1)
 - [Ye Yu, GRH Proof EN, 固定版 §3](https://github.com/sdyy1990/riemann-hypothesis/blob/5edf43ce39c068fec64e0cc122e9cbdcec343b24/GRH_Proof_EN.md)
