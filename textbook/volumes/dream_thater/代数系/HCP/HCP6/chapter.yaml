@@ -1,0 +1,26 @@
+id: "HCP6"
+title: "K3曲面のPicard格子・有理(1,1)とHodge数の区別"
+volume: foundations
+status: supplementary
+prerequisites: [HCP5, HCP3, HOD1-13, CYG1-05]
+official_scope: []
+learning_objectives:
+  - 射影K3曲面の基本不変量からHodge数を復元する
+  - 指数完全列とLefschetz定理からPicard群の整数像と有理化を導く
+  - Picard数と複素Hodge数の相違を四次曲面の具体例で説明する
+  - Hodge指数定理でPicard格子の符号と非退化性を証明する
+  - 超越格子の階数・符号を導き有理直交直和と整数直和を区別する
+definitions:
+  - { id: HCP6-DEF-02, name: K3曲面のPicard格子とPicard数 }
+  - { id: HCP6-DEF-03, name: K3曲面の超越格子 }
+theorems:
+  - { id: HCP6-PROP-01, name: 射影K3曲面のHodge数 }
+  - { id: HCP6-THM-01, name: "K3曲面の整数・有理Hodge類とPicard群" }
+  - { id: HCP6-THM-02, name: Picard格子の符号 }
+  - { id: HCP6-PROP-02, name: 超越格子の階数と符号 }
+canonical_examples: [非常に一般の四次曲面, Fermat四次曲面, 双曲平面の整数直交補]
+problem_patterns: [HCP6-A1, HCP6-A2, HCP6-A3, HCP6-A4, HCP6-B1, HCP6-B2, HCP6-B3, HCP6-B4, HCP6-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }

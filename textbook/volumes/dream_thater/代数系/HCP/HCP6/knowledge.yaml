@@ -1,0 +1,42 @@
+chapter: HCP6
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP5, HCP3, HOD1-13, CYG1-05]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.k3-hodge-numbers
+    name: 射影K3曲面のHodge数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（射影K3曲面のHodge数）"]
+    requires: [cyg.k3-surface, hodge.kahler-hodge-decomposition, hodge.hodge-conjugation-symmetry, atop.poincare-duality]
+  - id: hodge-conjecture.k3-picard-lattice
+    name: K3曲面のPicard格子とPicard数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（K3曲面のPicard格子とPicard数）"]
+    requires: [cyg.k3-surface]
+  - id: hodge-conjecture.k3-picard-hodge-classes
+    name: K3曲面の整数・有理Hodge類とPicard群
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（K3曲面の整数・有理Hodge類とPicard群）"]
+    requires: [hodge-conjecture.k3-picard-lattice, hodge-conjecture.k3-hodge-numbers, hodge-conjecture.lefschetz-11, hodge-conjecture.first-chern-obstruction-fibers]
+  - id: hodge-conjecture.k3-picard-signature
+    name: Picard格子の符号
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Picard格子の符号）"]
+    requires: [hodge-conjecture.k3-picard-hodge-classes, hodge.hodge-index-surface]
+  - id: hodge-conjecture.k3-transcendental-lattice
+    name: K3曲面の超越格子
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（K3曲面の超越格子）"]
+    requires: [hodge-conjecture.k3-picard-signature]
+  - id: hodge-conjecture.k3-transcendental-signature
+    name: 超越格子の階数と符号
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（超越格子の階数と符号）"]
+    requires: [hodge-conjecture.k3-transcendental-lattice, hodge-conjecture.k3-picard-signature, hodge.surface-full-intersection-signature]
