@@ -8,7 +8,17 @@ $k=\mathbb F_q$（$q$ は素数冪）、$K=\bar k$（代数閉包）、$\ell\nmi
 
 [有限体上のFrobenius射](../ETO7/index.md#def-eto7-scheme-frobenius) の $K$ への基底変換を $F$ とします。座標を $q$ 乗する射です。[Frobeniusの固定点と有理点](../ETO7/index.md#thm-eto7-rational-fixed) によると $F^m$ の幾何的固定点は $X(\mathbb F_{q^m})$ です。その個数を $N_m$ とします。
 
-一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) を考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。次数 $i$ の空間 $V_i=H^i(\bar X,L)$ 上の引き戻し $F^*:V_i\to V_i$ を考えます。各 $V_i$ の基底を固定し、この線形写像の行列を $A_i$ とします。$b_i=\dim_L V_i$ とすれば $A_i$ は $b_i\times b_i$ 行列です。[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
+一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) を考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。
+
+次数 $i$ の空間とその次元を
+
+$$
+V_i=H^i(\bar X,L),\qquad b_i=\dim_L V_i
+$$
+
+と置きます。引き戻し $F^*:V_i\to V_i$ の行列を、各空間の固定した基底に関して $A_i$ とします。これは $b_i\times b_i$ 行列です。
+
+[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
 
 線形写像の跡 $\operatorname{tr}$ は行列の対角成分の和であり、基底に依存しません。例えば有限集合の関数空間で置換が基底を入れ替えると、対角成分は固定された基底で1、その他で0です。従って跡は固定点数です。正次元の場合は各次数の跡を交代符号で加えます。
 
@@ -297,7 +307,23 @@ $$
 
 次数1の幾何 Frobenius 行列を $A$ とします。[有限体上のLefschetz跡公式](#thm-eto10-trace) の $m=1$ から $N_1=1-\operatorname{tr}A+q$、従って $\operatorname{tr}A=a$ です。
 
-[エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) と [エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) により、最高次の定数係数の生成元 $\omega\in H^2(\bar E,L)$ を固定すると、$x\cup y=B(x,y)\omega$ によって $H^1(\bar E,L)$ 上の双線形形式 $B$ が定まります。双対性のねじり $L(1)$ は一次元なので、係数をねじらない場合も積は非退化です。また次数1の交換符号は $-1$ であり、$x\cup x=-x\cup x$ から $x\cup x=0$ です（$L$ の標数は0）。従って $B$ は交代形式で、任意の非零 $x$ に対してある $y$ が存在し $B(x,y)\ne0$ となります。正定値性を要求しているわけではありません。
+[エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) と [エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) により、最高次の定数係数の生成元 $\omega\in H^2(\bar E,L)$ を固定すると、
+
+$$
+x\cup y=B(x,y)\omega
+$$
+
+によって $H^1(\bar E,L)$ 上の双線形形式 $B$ が定まります。双対性のねじり $L(1)$ は一次元なので、係数をねじらない場合も積は非退化です。
+
+また次数1の交換符号は $-1$ であり、$L$ の標数は0なので
+
+$$
+x\cup x=-x\cup x
+\quad\Longrightarrow\quad
+x\cup x=0.
+$$
+
+従って $B$ は交代形式です。非退化性とは、任意の非零 $x$ に対してある $y$ が存在し $B(x,y)\ne0$ となることです。正定値性を要求しているわけではありません。
 
 基底 $e,f$ を $e\cup f=\omega$ となるよう選びます。これは任意の非零 $e$ に対し完全性で $f$ を選び、積が生成元になるようスカラー倍すれば可能です。
 
