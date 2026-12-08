@@ -1,7 +1,7 @@
 chapter: RHP4
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP3]
+prerequisites: [RHP3, NA1]
 forward_references: []
 concepts:
   - id: rh-proof-study.centered-smoothed-character-sum
@@ -18,7 +18,7 @@ concepts:
     name: 短いスケールの補助素数評価 B
     kind: theorem
     introduction: formal
-    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.reciprocal-weight-perron, number-theory.chebyshev-two-sided]
+    requires: [rh-proof-study.centered-smoothed-character-sum, rh-proof-study.reciprocal-weight-perron, number-theory.chebyshev-two-sided, numerical.absolute-relative-error]
   - id: rh-proof-study.large-scale-estimate-c
     name: 大きなスケールの一様余項評価 C
     kind: theorem
