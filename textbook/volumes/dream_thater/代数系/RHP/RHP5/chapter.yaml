@@ -2,7 +2,7 @@ id: "RHP5"
 title: "算術的Stepanov法の利得と損失"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP4, ANF9, FLD2]
+prerequisites: [RHP4, ANF9, FLD2, COMB2]
 official_scope: []
 learning_objectives:
   - 階乗と二項係数の素数付値を倍数の計数から導出できる
