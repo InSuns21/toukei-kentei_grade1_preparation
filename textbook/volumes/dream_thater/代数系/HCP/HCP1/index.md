@@ -4,7 +4,13 @@ Hodge理論では、複素係数コホモロジーを正則方向と反正則方
 
 直接前提：[HOD1-15](../../../幾何系/HOD/HOD1-15/index.md)、[CYC10](../../CYC/CYC10/index.md)、[KAH1-14](../../../幾何系/KAH/KAH1-14/index.md)。
 
-以下、$X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$、$p$ は $0\le p\le n$ の整数とする。$\mathbb P^N$ は複素射影空間を表す。$H^k(X;R)$ は解析化した空間の特異コホモロジー（係数 $R$）とする。$n\ge1$ なら射影空間のFubini–Study形式を制限すると[射影的複素多様体のKähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction)が得られ、$X$ はコンパクトKähler多様体である。$n=0$ では連結性から $X$ は一点であり、零次元のKähler条件を満たす。
+以下、$X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$、$p$ は $0\le p\le n$ の整数とする。
+
+$\mathbb P^N$ は複素射影空間を表す。$H^k(X;R)$ は解析化した空間の特異コホモロジー（係数 $R$）とする。
+
+$n\ge1$ なら射影空間のFubini–Study形式を制限すると[射影的複素多様体のKähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction)が得られ、$X$ はコンパクトKähler多様体である。
+
+$n=0$ では連結性から $X$ は一点であり、零次元のKähler条件を満たす。
 
 ## 1. 有理性と複素型の二つの条件
 
@@ -14,7 +20,13 @@ $$
 H^{2p}(X;\mathbb C)=\bigoplus_{a+b=2p}H^{a,b}(X),\qquad \overline{H^{a,b}}=H^{b,a}.
 $$
 
-[有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により、係数の拡大で $H^{2p}(X;\mathbb Q)$ を左辺に埋め込む。有理元 $v$ は $v\otimes1$ に対応するので、複素共役は $\bar v=v$ となる。ここで $H^{a,b}$ は $(a,b)$ 型の調和代表を持つコホモロジー類の部分空間である。一方、整数係数群のtorsion（ある非零整数倍で零になる元）は有理化で消えるので、整数係数群そのものを複素係数群の部分群とはみなさない。
+[有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により、係数の拡大で $H^{2p}(X;\mathbb Q)$ を左辺に埋め込む。
+
+有理元 $v$ は $v\otimes1$ に対応するので、複素共役は $\bar v=v$ となる。
+
+ここで $H^{a,b}$ は $(a,b)$ 型の調和代表を持つコホモロジー類の部分空間である。
+
+一方、整数係数群のtorsion（ある非零整数倍で零になる元）は有理化で消えるので、整数係数群そのものを複素係数群の部分群とはみなさない。
 
 [有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の全体を以下の記号で表す。
 
@@ -55,7 +67,11 @@ $$
 
 ## 2. Tate twist：重さをずらして型を比較する
 
-余次元 $p$ のサイクル類は[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)によって次数 $2p$ に入る。すべての $p$ で同じ型 $(0,0)$ を探す形にすると、Hodge構造を保つ有理線形写像として統一的に扱える。そのために型の添字を一緒にずらす操作をTate twistという。[純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge)の有理空間 $V$ の複素化を $V_{\mathbb C}=V\otimes_{\mathbb Q}\mathbb C$、元の型別成分を $V^{a,b}$ と書く。重さ $k$ とは非零型の添字和 $a+b=k$ のことである。
+余次元 $p$ のサイクル類は[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)によって次数 $2p$ に入る。
+
+すべての $p$ で同じ型 $(0,0)$ を探す形にすると、Hodge構造を保つ有理線形写像として統一的に扱える。そのために型の添字を一緒にずらす操作をTate twistという。
+
+[純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge)の有理空間 $V$ の複素化を $V_{\mathbb C}=V\otimes_{\mathbb Q}\mathbb C$、元の型別成分を $V^{a,b}$ と書く。重さ $k$ とは非零型の添字和 $a+b=k$ のことである。
 
 <a id="def-hcp1-tate-twist"></a>
 
@@ -73,7 +89,9 @@ $$
 ここではTate twistの符号を重さが $2m$ 減る規約に固定する。文献によって符号を逆に採る場合がある。例えば $\mathbb Q(-1)$ は重さ2、型 $(1,1)$ の直線である。有理直線の基底を1とした抽象的な模型を用いる。比較同型の別の規格化では $\mathbb Q(m)$ を $(2\pi i)^m\mathbb Q$ と表すが、本講では有理基底の選択と型の移動を分離する。
 
 <!-- definition-example-start: def-hcp1-tate-twist -->
-**定義の確認**。[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $V=H^2(\mathbb P^1;\mathbb Q)$ の複素化は型 $(1,1)$ の1次元空間である。点のサイクル類を $h$ とすると、[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)により $\int_{\mathbb P^1}h=1$ で非零なので $V=\mathbb Qh$、$V_{\mathbb C}=\mathbb Ch$ である。$m=1$ のとき
+**定義の確認**。[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $V=H^2(\mathbb P^1;\mathbb Q)$ の複素化は型 $(1,1)$ の1次元空間である。
+
+点のサイクル類を $h$ とすると、[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)により $\int_{\mathbb P^1}h=1$ で非零なので $V=\mathbb Qh$、$V_{\mathbb C}=\mathbb Ch$ である。$m=1$ のとき
 
 $$
 V(1)^{0,0}=V^{1,1}=\mathbb Ch,\qquad
@@ -104,7 +122,9 @@ $$
 
 従って $H^{2p}(X;\mathbb Q)(p)$ の型 $(0,0)$ の有理元は、元の $\operatorname{Hdg}^p(X)$ と同じ有理元である。
 
-有理線形写像の中で型を保つものだけを選びたい。これを純Hodge構造の射という。$f_{\mathbb C}=f\otimes\mathrm{id}_{\mathbb C}$ は複素線形拡張、すなわち $v\otimes\lambda$ を $f(v)\otimes\lambda$ に送る写像である。次の記号 $\operatorname{Hom}_{\mathrm{HS}}$ はそのような射の全体を表す。加法と有理スカラー倍で型保存条件が維持されるので有理ベクトル空間になる。
+有理線形写像の中で型を保つものだけを選びたい。これを純Hodge構造の射という。$f_{\mathbb C}=f\otimes\mathrm{id}_{\mathbb C}$ は複素線形拡張、すなわち $v\otimes\lambda$ を $f(v)\otimes\lambda$ に送る写像である。
+
+次の記号 $\operatorname{Hom}_{\mathrm{HS}}$ はそのような射の全体を表す。加法と有理スカラー倍で型保存条件が維持されるので有理ベクトル空間になる。
 
 <a id="def-hcp1-hodge-morphism"></a>
 
@@ -120,7 +140,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp1-hodge-morphism -->
-**定義の確認**。$V=\mathbb Q(0)$、$W=H^2(\mathbb P^1;\mathbb Q)(1)$ として、点の双対類を $h$ とする。[Tate twistの定義](#def-hcp1-tate-twist)より両者の重さは0である。$f(t)=2th$（$t\in\mathbb Q$）は有理線形で、その複素線形拡張は
+**定義の確認**。$V=\mathbb Q(0)$、$W=H^2(\mathbb P^1;\mathbb Q)(1)$ として、点の双対類を $h$ とする。[Tate twistの定義](#def-hcp1-tate-twist)より両者の重さは0である。
+
+$f(t)=2th$（$t\in\mathbb Q$）は有理線形で、その複素線形拡張は
 
 $$
 f_{\mathbb C}(\lambda\cdot1)=2\lambda h\in W^{0,0}
@@ -156,7 +178,17 @@ $f$ は有理線形なので $f(t)=tf(1)$。従って1での評価は単射で�
 
 ## 3. 代数的サイクルがHodge類を与える理由
 
-[代数的サイクル](../../CYC/CYC1/index.md#def-cyc1-cycle)の生成元となる整閉部分多様体とは、整（既約かつ被約）な閉部分多様体のことであり、正規性を要求しない。複素余次元 $p$ の整閉部分多様体 $Z$ を、サイクルとしては $[Z]$ と書く。[有理同値とChow群](../../CYC/CYC1/index.md#def-cyc1-rational-equivalence)により、余次元 $p$ のサイクルを有理同値で割った群が $CH^p(X)$ である。[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)は $[Z]$ を実余次元 $2p$ のPoincaré双対類に移す。整数係数の写像を有理係数に拡張し、$CH^p(X)_{\mathbb Q}=CH^p(X)\otimes_{\mathbb Z}\mathbb Q$ と書く。拡張した写像を $\operatorname{cl}_{\mathbb Q}$ とする。以下、サイクルとそのChow類は文脈に応じて同じ $[Z]$ で表す。
+[代数的サイクル](../../CYC/CYC1/index.md#def-cyc1-cycle)の生成元となる整閉部分多様体とは、整（既約かつ被約）な閉部分多様体のことであり、正規性を要求しない。
+
+複素余次元 $p$ の整閉部分多様体 $Z$ を、サイクルとしては $[Z]$ と書く。
+
+[有理同値とChow群](../../CYC/CYC1/index.md#def-cyc1-rational-equivalence)により、余次元 $p$ のサイクルを有理同値で割った群が $CH^p(X)$ である。
+
+[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)は $[Z]$ を実余次元 $2p$ のPoincaré双対類に移す。
+
+整数係数の写像を有理係数に拡張し、$CH^p(X)_{\mathbb Q}=CH^p(X)\otimes_{\mathbb Z}\mathbb Q$ と書く。拡張した写像を $\operatorname{cl}_{\mathbb Q}$ とする。
+
+以下、サイクルとそのChow類は文脈に応じて同じ $[Z]$ で表す。
 
 滑らかな $Z$ では正則座標によって、$Z$ に制限した微分形式の正則・反正則方向は各々高々 $n-p$ 個である。これが型を制限する。特異な $Z$ にも対応するため、以下で特異点解消の存在だけを外部入力とする。
 
@@ -184,9 +216,19 @@ $$
 
 まず整な $Z\subset X$ を一つ取る。$d=n-p$ とし、上記の解消 $\pi$ と包含 $j:Z\hookrightarrow X$ の合成を $f=j\circ\pi$ とする。$\widetilde Z$ の複素次元は $d$ である。$Z$ が滑らかなら $\pi=\mathrm{id}$ としてよい。
 
-固有双有理射は関数体の拡大次数が1なので、[固有射のサイクルの押し出し](../../CYC/CYC3/index.md#def-cyc3-push)から $\pi_*[\widetilde Z]=[Z]$ である。ここで $\pi_*$ は代数的サイクルの押し出しである。次に $[Z]_{\mathrm{top}}$ を[複素サイクルの基本類](../../CYC/CYC10/index.md#def-cyc10-fundamental-class)とし、[基本類の固有射との両立](../../CYC/CYC10/index.md#thm-cyc10-rational-descent)を $\pi$ に適用すると $\pi_*[\widetilde Z]_{\mathrm{top}}=[Z]_{\mathrm{top}}$。従って $f_*[\widetilde Z]_{\mathrm{top}}=j_*[Z]_{\mathrm{top}}$ である。[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)で $c=\operatorname{cl}_{\mathbb Q}([Z])$ と置く。$c$ は整数係数類の像なので有理である。
+固有双有理射は関数体の拡大次数が1なので、[固有射のサイクルの押し出し](../../CYC/CYC3/index.md#def-cyc3-push)から $\pi_*[\widetilde Z]=[Z]$ である。ここで $\pi_*$ は代数的サイクルの押し出しである。
 
-次数 $2d$ の閉複素形式 $\eta$ を取る。$[\eta]$ はde Rham類を特異コホモロジーと同定したもの、$\smile$ はcup積、$\langle e,b\rangle$ はコホモロジー類 $e$ のホモロジー類 $b$ への評価である。まずサイクル類の定義と[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)から
+次に $[Z]_{\mathrm{top}}$ を[複素サイクルの基本類](../../CYC/CYC10/index.md#def-cyc10-fundamental-class)とし、[基本類の固有射との両立](../../CYC/CYC10/index.md#thm-cyc10-rational-descent)を $\pi$ に適用すると $\pi_*[\widetilde Z]_{\mathrm{top}}=[Z]_{\mathrm{top}}$。
+
+従って $f_*[\widetilde Z]_{\mathrm{top}}=j_*[Z]_{\mathrm{top}}$ である。
+
+[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)で $c=\operatorname{cl}_{\mathbb Q}([Z])$ と置く。$c$ は整数係数類の像なので有理である。
+
+次数 $2d$ の閉複素形式 $\eta$ を取る。
+
+$[\eta]$ はde Rham類を特異コホモロジーと同定したもの、$\smile$ はcup積、$\langle e,b\rangle$ はコホモロジー類 $e$ のホモロジー類 $b$ への評価である。
+
+まずサイクル類の定義と[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)から
 
 $$
 c\frown[X]_{\mathrm{top}}=f_*[\widetilde Z]_{\mathrm{top}}.
@@ -224,7 +266,11 @@ $$
 \int_X c_{a,b}\smile e=\int_X c\smile e=0.
 $$
 
-さらに $c_{a,b}$ と補型以外の次数 $2d$ の類との積分も同じ型の計算で零となる。[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)で任意の次数 $2d$ の類は型別成分の和になるから、$c_{a,b}$ は全ての補次数の類との積分が零である。ここで[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の同型は、コンパクト滑らかな多様体の有限三角形分割の鎖・余鎖と複素数への係数拡大（平坦性）により複素係数でも同型となる。[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)と組み合わせれば、補次数のcup積の評価は非退化である。従って $c_{a,b}=0$ と結論する。
+さらに $c_{a,b}$ と補型以外の次数 $2d$ の類との積分も同じ型の計算で零となる。[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)で任意の次数 $2d$ の類は型別成分の和になるから、$c_{a,b}$ は全ての補次数の類との積分が零である。
+
+ここで[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の同型は、コンパクト滑らかな多様体の有限三角形分割の鎖・余鎖と複素数への係数拡大（平坦性）により複素係数でも同型となる。
+
+[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)と組み合わせれば、補次数のcup積の評価は非退化である。従って $c_{a,b}=0$ と結論する。
 
 これで $a\ne b$ の成分が全て消え、$a+b=2p$ なので残るのは $c_{p,p}$ だけとなる。有理性と合わせて $c\in\operatorname{Hdg}^p(X)$ である。
 
@@ -377,7 +423,18 @@ $h$ を $\mathbb P^1$ の一点の双対類とし、$f(1)=\frac32 h$ で定め�
 <!-- solution-start -->
 ### 詳細解答
 
-[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $h$ は $(1,1)$ 型で、[Tate twistの定義](#def-hcp1-tate-twist)によってtwist後は $(0,0)$ 型、重さ0となる。始域も重さ0である。$f(t)=\frac32 th$（$t\in\mathbb Q$）は有理線形であり、複素化すると $f_{\mathbb C}(\lambda)=\frac32\lambda h$（$\lambda\in\mathbb C$）となり、唯一の非零型 $(0,0)$ を $(0,0)$ へ写す。他の型は始域が零だから、[有理純Hodge構造の射](#def-hcp1-hodge-morphism)の全条件を満たす。
+[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $h$ は $(1,1)$ 型で、[Tate twistの定義](#def-hcp1-tate-twist)によってtwist後は $(0,0)$ 型、重さ0となる。
+
+始域も重さ0である。$f(t)=\frac32 th$（$t\in\mathbb Q$）は有理線形であり、複素化すると
+
+$$
+f_{\mathbb C}(\lambda)=\frac32\lambda h
+\qquad(\lambda\in\mathbb C)
+$$
+
+となり、唯一の非零型 $(0,0)$ を $(0,0)$ へ写す。
+
+他の型は始域が零だから、[有理純Hodge構造の射](#def-hcp1-hodge-morphism)の全条件を満たす。
 <!-- solution-end -->
 
 <a id="ex-hcp1-a4"></a>
@@ -448,7 +505,9 @@ $$
 =\operatorname{cl}(8[Z_1]-15[Z_2]).
 $$
 
-従って $12a$ は整数サイクルの類である。これは有理係数に移した等式であり、元の整数係数群のtorsionは検出しない。また整数係数のサイクル類の像が12で割れるとは限らない。例えば整数群 $\mathbb Z$ の部分群 $2\mathbb Z$ は2を含むが1を含まない。従って分母払いだけでは $a$ の整数サイクルによる表示は結論できない。実際、射影直線の同じ点を $Z_1=Z_2=P$ として選べば $a=(2/3-5/4)h=-7h/12$。点の整数サイクル類は整数倍の $h$ なので、これは整数サイクル類の有理像に入らない。
+従って $12a$ は整数サイクルの類である。これは有理係数に移した等式であり、元の整数係数群のtorsionは検出しない。また整数係数のサイクル類の像が12で割れるとは限らない。例えば整数群 $\mathbb Z$ の部分群 $2\mathbb Z$ は2を含むが1を含まない。従って分母払いだけでは $a$ の整数サイクルによる表示は結論できない。
+
+実際、射影直線の同じ点を $Z_1=Z_2=P$ として選べば $a=(2/3-5/4)h=-7h/12$。点の整数サイクル類は整数倍の $h$ なので、これは整数サイクル類の有理像に入らない。
 <!-- solution-end -->
 
 ### Level C
