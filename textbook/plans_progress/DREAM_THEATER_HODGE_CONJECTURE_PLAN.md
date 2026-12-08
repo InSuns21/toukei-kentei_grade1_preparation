@@ -1,6 +1,6 @@
 # DREAM THEATER — HCP — Hodge予想と発展Hodge理論（12講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。第1講実装・系列進行中。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -46,4 +46,6 @@ HCP9–10の周期写像はDEF1-12/13を参照。HCP4は後半に依存しない
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+初回実装に伴い本PLANをplans_progressへ移動し、系列manifestとHCP1の公開目次を登録した。進捗の正本は [HCP.yaml](../dream-theater-series/HCP.yaml)。未実装章は公開目次に登録しない。
+
+HCP1では既出の有理Hodge類・純Hodge構造を再利用し、CYC10・HOD1-15・KAH1-14を直接前提とした（HOD1-11/13はHOD1-15から到達可能）。特異サイクルの型の証明はArapura §5の解消方針に従い、特異点解消の存在を引用し、双対性と型別積分による核心を示す。予想の記述はDeligne §1と照合した。

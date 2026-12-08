@@ -1,0 +1,45 @@
+chapter: HCP1
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - HOD1-15
+  - CYC10
+  - KAH1-14
+forward_references: []
+concepts:
+  - id: hodge-conjecture.rational-filtration-test
+    name: 有理Hodge類のフィルトレーション判定
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有理Hodge類のフィルトレーション判定）"]
+    requires: [hodge.rational-hodge-class, hodge.hodge-filtration]
+  - id: hodge-conjecture.hodge-tate-twist
+    name: 有理Hodge構造のTate twist
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有理Hodge構造のTate twist）"]
+    requires: [hodge.pure-hodge-structure]
+  - id: hodge-conjecture.hodge-morphism
+    name: 有理純Hodge構造の射
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有理純Hodge構造の射）"]
+    requires: [hodge.pure-hodge-structure]
+  - id: hodge-conjecture.hodge-hom-description
+    name: Tate twistによる有理Hodge類の表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（Tate twistによる有理Hodge類の表示）"]
+    requires: [hodge-conjecture.hodge-tate-twist, hodge-conjecture.hodge-morphism, hodge.rational-hodge-class]
+  - id: hodge-conjecture.cycle-hodge-type
+    name: 代数的サイクル類のHodge型
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（代数的サイクル類のHodge型）"]
+    requires: [intersection-theory.cyc-cycle-class-map, intersection-theory.cyc-class-rational-descent, hodge.rational-hodge-class, hodge.kahler-hodge-decomposition, atop.poincare-duality]
+  - id: hodge-conjecture.equivalent-formulations
+    name: Hodge予想の同値定式化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（Hodge予想の同値定式化）"]
+    requires: [hodge-conjecture.cycle-hodge-type, hodge-conjecture.hodge-hom-description]
