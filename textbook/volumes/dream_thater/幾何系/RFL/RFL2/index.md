@@ -104,7 +104,15 @@ $$
 dV_g=\sqrt{\det(g_{ij})}\,dx^1\wedge\cdots\wedge dx^n.
 $$
 
-向きを選べない多様体でも、座標の体積密度 $\sqrt{\det(g_{ij})}\,|dx^1\cdots dx^n|$ を使えば積分できます。座標変換の行列を $J=(\partial x^i/\partial y^\alpha)$ とすると $\widetilde G=J^TGJ$ です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置と行列式](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) から $\sqrt{\det\widetilde G}=|\det J|\sqrt{\det G}$ となり、座標変換に伴う積分の絶対 Jacobian と一致します。以後 $dV_g$ はこの正の体積要素を表し、向き付きの場合は正向きの体積形式としても読めます。
+向きを選べない多様体でも、座標の体積密度 $\sqrt{\det(g_{ij})}\,|dx^1\cdots dx^n|$ を使えば積分できます。座標変換の行列を $J=(\partial x^i/\partial y^\alpha)$ とすると、先ほどの成分変換は $\widetilde G=J^TGJ$ です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置と行列式](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) により
+
+$$
+\det\widetilde G=(\det J)^2\det G,
+\qquad
+\sqrt{\det\widetilde G}=|\det J|\sqrt{\det G}.
+$$
+
+座標変換は微分同相なので $J$ は可逆です。この密度の変換係数は座標変換に伴う積分の絶対 Jacobian と一致します。以後 $dV_g$ はこの正の体積要素を表し、向き付きの場合は正向きの体積形式としても読めます。
 
 $h$ の計量に関するトレースを $\operatorname{tr}_g h=g^{ij}h_{ij}$ と書きます。正規直交基底では対角成分の和です。
 
@@ -253,7 +261,14 @@ A^1_{11}=1,\qquad A^1_{22}=-1,\qquad
 A^2_{12}=A^2_{21}=1.
 $$
 
-例えば $A^1_{22}=(0+0-2)/2=-1$ です。他の成分は0です。直接 [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に代入しても
+例えば $A^1_{22}=(0+0-2)/2=-1$ です。$k=1,2$ について全成分を判定するには、$x^1=x,\ x^2=y$ として上の公式を
+
+$$
+A^k_{ij}=\delta_{i1}\delta_{jk}
++\delta_{j1}\delta_{ik}-\delta_{k1}\delta_{ij}
+$$
+
+と書けばよく、列挙したもの以外は0となります。直接 [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に代入しても
 
 $$
 \Gamma^1_{22}=-\tfrac12 e^{-2tx}\partial_x(e^{2tx})=-t
@@ -412,7 +427,7 @@ Euclid 平面で $g(t)=e^{2ty^2}(dx^2+dy^2)$ とする。$t=0$ で逆計量、�
 <!-- solution-start -->
 指数関数が正なので全時刻で計量です。$t=0$ では $g_{ij}=\delta_{ij}$、$h_{ij}=2y^2\delta_{ij}$。[Riemann 逆計量の時間微分](#prop-rfl2-inverse-variation) から $\partial_tg^{ij}=-2y^2\delta_{ij}$。[Riemann 体積要素の時間微分](#prop-rfl2-volume-variation) では $\operatorname{tr}_g h=4y^2$、初期密度1なので密度の微分は $2y^2$ です。
 
-初期接続は Euclid 接続なので $\nabla_1h_{ij}=0$、$\nabla_2h_{ij}=4y\delta_{ij}$。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
+初期接続は [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により全係数が0となる Euclid 接続なので $\nabla_1h_{ij}=0$、$\nabla_2h_{ij}=4y\delta_{ij}$。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
 
 $$
 A^k_{ij}=2y(\delta_{i2}\delta_{jk}
@@ -466,7 +481,7 @@ $$
 
 $T=g$ を代入すると $g^{jb}g_{ij}=\delta_i^b$ なので第一項は $-g^{ba}h_{ab}$、第二項は $g^{ij}h_{ij}$。縮約添字を取り直し対称性を使うと打ち消し合います。実際 $g^{ij}g_{ij}=n$ は定数です。
 
-Ricci フローで $T=\operatorname{Ric}$ とすれば
+[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) で $T=\operatorname{Ric}$ とすれば
 
 $$
 \partial_t S=2\operatorname{Ric}^{ij}\operatorname{Ric}_{ij}
@@ -490,7 +505,7 @@ $$
 c_1(t)=1-2t,\qquad c_2(t)=1-t.
 $$
 
-第二因子は $n=3$、初期断面曲率 $1/4$ なので Ricci の比例係数は $2/4=1/2$ です。第一因子の係数は1です。両倍率が正である共通の時間範囲は $0\le t<1/2$。
+第二因子は $n=3$、初期断面曲率 $1/4$ なので Ricci の比例係数は $2/4=1/2$ です。第一因子の係数は1です。初期時刻から前進する解で、両倍率が正である共通の時間範囲は $0\le t<1/2$。
 
 各因子のスカラー曲率は [定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) より
 
