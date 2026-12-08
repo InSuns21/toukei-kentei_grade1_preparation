@@ -6,3 +6,4 @@
 3. [RFL3 曲率テンソル・Ricci・スカラー曲率の発展](textbook/volumes/dream_thater/幾何系/RFL/RFL3/index.md)
 4. [RFL4 微分同相不変性と弱放物性](textbook/volumes/dream_thater/幾何系/RFL/RFL4/index.md)
 5. [RFL5 DeTurck trick・strict parabolicity](textbook/volumes/dream_thater/幾何系/RFL/RFL5/index.md)
+6. [RFL6 短時間存在と一意性：準線形放物系の入力と復元](textbook/volumes/dream_thater/幾何系/RFL/RFL6/index.md)

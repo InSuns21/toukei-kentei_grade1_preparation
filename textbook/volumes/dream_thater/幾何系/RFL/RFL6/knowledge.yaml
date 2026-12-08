@@ -1,0 +1,36 @@
+chapter: RFL6
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL5, GA8, EVOL6]
+forward_references: []
+concepts:
+  - id: ricci-flow.quasilinear-parabolic-input
+    name: 準線形放物系の短時間存在入力
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.deturck-strict-parabolicity]
+  - id: ricci-flow.deturck-short-time-existence
+    name: Ricci–DeTurck 方程式の短時間存在
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.quasilinear-parabolic-input, ricci-flow.deturck-principal-part]
+  - id: ricci-flow.short-time-existence
+    name: 閉多様体上のRicciフローの短時間存在
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.deturck-short-time-existence, ricci-flow.deturck-reconstruction]
+  - id: ricci-flow.heat-gauge
+    name: 恒等写像からの熱流ゲージ
+    kind: lemma
+    introduction: formal
+    requires: [ricci-flow.quasilinear-parabolic-input, geometric-analysis.tension-field]
+  - id: ricci-flow.heat-gauge-transform
+    name: 熱流ゲージによるRicci–DeTurck 変換
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.heat-gauge, ricci-flow.deturck-vector, ricci-flow.deturck-reconstruction]
+  - id: ricci-flow.uniqueness
+    name: 閉多様体上のRicciフローの一意性
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.heat-gauge-transform, ricci-flow.deturck-short-time-existence]

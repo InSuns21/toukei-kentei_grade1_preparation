@@ -1,0 +1,25 @@
+id: RFL6
+title: "短時間存在と一意性：準線形放物系の入力と復元"
+volume: foundations
+status: supplementary
+prerequisites: [RFL5, GA8, EVOL6]
+official_scope: []
+learning_objectives:
+  - 正定値初期計量の近傍で一様な主部評価を得て準線形放物系の存在定理を適用できる
+  - 半線形発展方程式の局所存在定理との仮定の差を説明できる
+  - DeTurck復元を使って閉多様体のRicciフローの短時間存在を証明できる
+  - 調和写像熱流の張力場と微分同相性を確認しRicciフローの一意性を導ける
+definitions: []
+theorems:
+  - { id: RFL6-THM-01, name: "準線形放物系の短時間存在入力" }
+  - { id: RFL6-THM-02, name: "Ricci–DeTurck 方程式の短時間存在" }
+  - { id: RFL6-THM-03, name: "閉多様体上のRicciフローの短時間存在" }
+  - { id: RFL6-LEM-01, name: "恒等写像からの熱流ゲージ" }
+  - { id: RFL6-PROP-01, name: "熱流ゲージによるRicci–DeTurck 変換" }
+  - { id: RFL6-THM-04, name: "閉多様体上のRicciフローの一意性" }
+canonical_examples: [正定値行列の開近傍, 平坦トーラス, 恒等写像の張力場, 非コンパクト上の不完全な流れ]
+problem_patterns: [RFL6-A01, RFL6-A02, RFL6-A03, RFL6-A04, RFL6-B01, RFL6-B02, RFL6-B03, RFL6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
