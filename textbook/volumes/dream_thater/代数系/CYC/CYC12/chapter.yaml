@@ -1,0 +1,25 @@
+id: "CYC12"
+title: "射影空間・積・曲面・blow-upのChowとコホモロジー比較"
+volume: foundations
+status: supplementary
+prerequisites: [CYC11]
+official_scope: []
+learning_objectives:
+  - 射影束公式から射影空間の積のChow環を計算し整数係数コホモロジーとの比較を証明する
+  - ブローアップの局所チャートと例外因子の法束の符号を説明する
+  - 局所化・射影束公式・超過交叉公式から滑らかな中心のブローアップのChow分解を証明する
+  - 射影平面の一点ブローアップの交叉環と整数係数コホモロジーを計算する
+  - 積曲面と複数点のブローアップの交叉数を計算し整数基底の検査を行う
+definitions:
+  - { id: CYC12-DEF-01, name: "ブローアップの例外因子" }
+theorems:
+  - { id: CYC12-THM-01, name: "射影空間の積のChow環と比較" }
+  - { id: CYC12-PROP-01, name: "例外因子の法束" }
+  - { id: CYC12-THM-02, name: "滑らかな中心のブローアップのChow分解" }
+  - { id: CYC12-THM-03, name: "射影平面の一点ブローアップの交叉環" }
+canonical_examples: [射影空間の積, 原点のブローアップ, 射影平面の一点ブローアップ, 積曲面の交叉行列]
+problem_patterns: [CYC12-A1, CYC12-A2, CYC12-A3, CYC12-A4, CYC12-B1, CYC12-B2, CYC12-B3, CYC12-B4, CYC12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }
