@@ -147,6 +147,22 @@ $$
 
 [有限体の算術・幾何Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) のうち、ここでは $F:a\mapsto a^p$ の算術Frobeniusを用います。有限体上のスキームの幾何学的点に座標を $p$ 乗する作用を誘導します。固定部分の記号 $S^F$ は、作用する集合 $S$ のうち $F(s)=s$ となる元の集合を表します。
 
+固定成分の中で点を探すには、Frobeniusによるずれを打ち消す方程式を解く必要があります。次の有限体上の定理がそのための道具です。
+
+<a id="thm-bsd5-lang"></a>
+
+<!-- formal-statement-start -->
+> **定理（連結可換群に対するLangの定理）**
+> $k$ を有限体、$G/k$ を滑らかで幾何学的連結な有限型の可換群スキームとする。算術Frobeniusの作用を $F$ とすると、次の写像は全射である。
+
+$$
+G(\bar k)\longrightarrow G(\bar k),\qquad
+Q\longmapsto F(Q)-Q.
+$$
+<!-- formal-statement-end -->
+
+これは Lang の定理の可換群の場合を引用したものです。出典は S. Lang, *Algebraic Groups over Finite Fields*, American Journal of Mathematics 78 (1956), 555–563, Theorem 1 です。ここでは定理の証明ではなく、成分の代表元を固定点に補正する用途に集中します。例えば加法群なら $F(Q)-Q=Q^p-Q$ であり、任意の $D\in\bar k$ に対して多項式 $X^p-X-D$ は代数閉包に根を持つので確かに全射です。
+
 <a id="thm-bsd5-tamagawa-components"></a>
 
 <!-- formal-statement-start -->
@@ -168,7 +184,7 @@ $$
 
 ### 証明の見取り図
 
-滑らかさで剰余体上の点を整環上の点へ持ち上げ、有限体上の連結群に対するLangの定理で固定成分内に有理点を見つけます。後者は、Frobeniusによる点のずれを恒等成分内で補正できるという定理です。この二つの全射性と、恒等成分に入ることの意味を合わせます。
+滑らかさで剰余体上の点を整環上の点へ持ち上げ、[連結可換群に対するLangの定理](#thm-bsd5-lang) で固定成分内に有理点を見つけます。後者は、Frobeniusによる点のずれを恒等成分内で補正できるという定理です。この二つの全射性と、恒等成分に入ることの意味を合わせます。
 
 <!-- proof-start -->
 ### 証明
@@ -189,7 +205,7 @@ $$
 D=F(P)-P\in H(\bar k).
 $$
 
-ここで有限体上の滑らかな幾何学的連結群 $G$ に対し、$g\mapsto g^{-1}F(g)$ が $G(\bar k)$ 上全射であるというLangの定理を用います。出典は S. Lang, *Algebraic Groups over Finite Fields*, American Journal of Mathematics 78 (1956), 555–563, Theorem 1 です。$G=\mathcal N_k^0$ は滑らかで幾何学的連結な有限型の可換群なので適用でき、加法記法では $Q\mapsto F(Q)-Q$ の全射性です。
+[連結可換群に対するLangの定理](#thm-bsd5-lang) を $G=\mathcal N_k^0$ に適用します。恒等成分は滑らかで幾何学的連結な有限型の可換群なので、その仮定を満たします。
 
 従って $F(Q)-Q=D$ となる $Q\in H(\bar k)$ を選べます。すると
 
@@ -424,7 +440,7 @@ $P$ が特殊ファイバーのあるFrobenius固定成分上の幾何学的点�
 
 成分が固定されるので $F(P)$ と $P$ は同じ剰余類に属し、$D=F(P)-P\in H(\bar k)$。
 
-[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components) の証明と同じように、恒等成分 $H$ にLangの定理を適用する。$Q\in H(\bar k)$ を $F(Q)-Q=D$ が成立するように選べる。
+[連結可換群に対するLangの定理](#thm-bsd5-lang) を適用する。恒等成分は滑らかで幾何学的連結な有限型の可換群である。$Q\in H(\bar k)$ を $F(Q)-Q=D$ が成立するように選べる。
 
 すると $F(P-Q)=P+D-(Q+D)=P-Q$。
 
