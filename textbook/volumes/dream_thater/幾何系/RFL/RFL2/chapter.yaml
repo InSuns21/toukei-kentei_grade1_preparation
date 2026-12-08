@@ -1,0 +1,24 @@
+id: RFL2
+title: "逆計量・体積要素・接続の変分"
+volume: foundations
+status: supplementary
+prerequisites: [RFL1, VC7]
+official_scope: []
+learning_objectives:
+  - 固定座標で計量の変分と逆計量の微分を導出できる
+  - 行列式の一次変化からRiemann 体積要素の時間微分を証明できる
+  - 計量両立性と捩率ゼロから接続の変分を導出できる
+  - Ricciフローへ代入し定曲率解と積計量で照合できる
+definitions:
+  - { id: RFL2-DEF-01, name: "計量の変分" }
+theorems:
+  - { id: RFL2-PROP-01, name: "Riemann 逆計量の時間微分" }
+  - { id: RFL2-PROP-02, name: "Riemann 体積要素の時間微分" }
+  - { id: RFL2-PROP-03, name: "Riemann 計量族の接続変分" }
+  - { id: RFL2-COR-01, name: "Ricci フローにおける変分公式" }
+canonical_examples: [対角計量の変化, 位置依存の伸縮, 丸い球面]
+problem_patterns: [RFL2-A01, RFL2-A02, RFL2-A03, RFL2-A04, RFL2-B01, RFL2-B02, RFL2-B03, RFL2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

@@ -1,0 +1,31 @@
+chapter: RFL2
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL1, VC7]
+forward_references: []
+concepts:
+  - id: ricci-flow.metric-variation
+    name: 計量の変分
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric]
+  - id: ricci-flow.inverse-metric-variation
+    name: Riemann 逆計量の時間微分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.metric-variation]
+  - id: ricci-flow.volume-variation
+    name: Riemann 体積要素の時間微分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.metric-variation, geometry.riemannian-volume-coordinate, linear.determinant-alternating-multilinear, linear.determinant-multiplicativity]
+  - id: ricci-flow.connection-variation
+    name: Riemann 計量族の接続変分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.metric-variation, geometry.levi-civita-connection, geometry.connection-difference-tensor, geometry.tensor-covariant-derivative-coordinate]
+  - id: ricci-flow.flow-variations
+    name: Ricci フローにおける変分公式
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.unnormalized, ricci-flow.inverse-metric-variation, ricci-flow.volume-variation, ricci-flow.connection-variation]
