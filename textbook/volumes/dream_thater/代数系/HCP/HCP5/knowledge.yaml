@@ -1,0 +1,30 @@
+chapter: HCP5
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP4, CYC12, ATOP9, ATOP32, CAG1-09]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.curve-product-hodge-decomposition
+    name: 曲線積の二次Hodge類の分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（曲線積の二次Hodge類の分解）"]
+    requires: [atop.cohomology-kunneth, hodge.kahler-hodge-decomposition, hodge.rational-hodge-class, atop.poincare-duality]
+  - id: hodge-conjecture.mixed-hodge-hom
+    name: 混合Hodge類と型保存写像
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（混合Hodge類と型保存写像）"]
+    requires: [hodge-conjecture.curve-product-hodge-decomposition, atop.poincare-duality, atop.cup-graded-commutativity]
+  - id: hodge-conjecture.curve-graph-class
+    name: 曲線のグラフのサイクル類
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（曲線のグラフのサイクル類）"]
+    requires: [hodge-conjecture.mixed-hodge-hom, intersection-theory.cyc-cycle-class-map, atop.poincare-duality, atop.cup-graded-commutativity, complex-algebraic-geometry.projective-holomorphic-morphism-algebraicity]
+  - id: hodge-conjecture.curve-product-jacobian-hom
+    name: 曲線積の混合Hodge類とJacobian間の準同型
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（曲線積の混合Hodge類とJacobian間の準同型）"]
+    requires: [hodge-conjecture.mixed-hodge-hom, atop.cohomology-universal-coefficient, atop.universal-cover-existence, complex-algebraic-geometry.projective-holomorphic-morphism-algebraicity]
