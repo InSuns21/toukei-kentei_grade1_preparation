@@ -1,0 +1,29 @@
+id: BSD4
+title: "最小Weierstrassモデル・Kodaira型・Tate algorithmの例"
+volume: foundations
+status: supplementary
+prerequisites: [BSD3, EC9, ANF9]
+official_scope: []
+learning_objectives:
+  - 局所整モデルと最小判別式指数の意味を説明する
+  - pが5以上の短い整モデルの最小性を必要十分条件から判定する
+  - 判別式と不変量および特異点の接線から還元型と分裂性を判定する
+  - 最小判別式指数とj不変量からKodaira型を計算する
+  - 剰余標数2と3で短い形の判定を適用できない理由を具体的に示す
+definitions:
+  - { id: BSD4-DEF-01, name: "Kodaira型" }
+theorems:
+  - { id: BSD4-PROP-01, name: "短い整モデルの最小性判定" }
+  - { id: BSD4-PROP-02, name: "最小短形の還元判定" }
+  - { id: BSD4-THM-01, name: "Tate algorithmの付値判定" }
+canonical_examples:
+  - 5進短形の二段階最小化
+  - 同じ判別式指数で異なる節点の分裂性
+  - 尖点に還元する三つのKodaira型
+  - 判別式指数12以上の最小モデルと星付き型
+  - 剰余標数2と3での一般形による縮小
+problem_patterns: [BSD4-A1, BSD4-A2, BSD4-A3, BSD4-A4, BSD4-B1, BSD4-B2, BSD4-B3, BSD4-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }

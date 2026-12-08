@@ -1,0 +1,26 @@
+chapter: BSD4
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD3, EC9, ANF9]
+forward_references: []
+concepts:
+  - id: elliptic-curve.short-integral-minimality
+    name: 短い整モデルの最小性判定
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.minimal-model, elliptic-curve.short-weierstrass, elliptic-curve.admissible-transformation, number-theory.p-adic-dvr]
+  - id: elliptic-curve.short-minimal-reduction-test
+    name: 最小短形の還元判定
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.short-integral-minimality, elliptic-curve.reduction-types, elliptic-curve.discriminant-criterion]
+  - id: elliptic-curve.kodaira-type
+    name: Kodaira型
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.reduction-types, elliptic-curve.minimal-model]
+  - id: elliptic-curve.tate-algorithm-valuation-test
+    name: Tate algorithmの付値判定
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.kodaira-type, elliptic-curve.short-minimal-reduction-test, elliptic-curve.weierstrass-invariants]
