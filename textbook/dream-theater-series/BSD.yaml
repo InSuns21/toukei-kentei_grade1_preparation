@@ -11,7 +11,7 @@ chapters:
     title: "弱BSD予想と精密BSD予想：中心零点と算術因子"
   - id: BSD2
     path: textbook/volumes/dream_thater/代数系/BSD/BSD2
-    status: planned
+    status: completed
     title: "正準高さの二次性・双線形化・高さ行列（EC5–6との差分）"
   - id: BSD3
     path: textbook/volumes/dream_thater/代数系/BSD/BSD3

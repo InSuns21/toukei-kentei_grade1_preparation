@@ -1,0 +1,36 @@
+chapter: BSD2
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD1, EC5, EC6]
+forward_references: []
+concepts:
+  - id: elliptic-curve.pair-height-comparison
+    name: "二点の高さの比較"
+    kind: lemma
+    introduction: formal
+    requires: [elliptic-curve.rational-log-height]
+  - id: elliptic-curve.addition-height-bound
+    name: "和差の高さの一様評価"
+    kind: lemma
+    introduction: formal
+    requires: [elliptic-curve.pair-height-comparison, elliptic-curve.doubling-height-bound, elliptic-curve.chord-tangent-addition]
+  - id: elliptic-curve.canonical-height-quadratic
+    name: "正規高さの平行四辺形則と二次性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.addition-height-bound, elliptic-curve.canonical-height-torsion]
+  - id: elliptic-curve.height-pairing-bilinear
+    name: "高さペアリングの双線形性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.canonical-height-quadratic, elliptic-curve.bsd-regulator]
+  - id: elliptic-curve.height-matrix-positive
+    name: "高さ行列の正定値性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.height-pairing-bilinear, elliptic-curve.general-mw, elliptic-curve.bounded-height-finiteness]
+  - id: elliptic-curve.regulator-index
+    name: "レギュレータの基底変換と指数公式"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.height-matrix-positive, elliptic-curve.bsd-regulator]
