@@ -434,7 +434,7 @@ v_p(q^e!)=\sum_{j=1}^{2e}p^{2e-j}
 $$
 これと $d_e$ の差は $(q^e-1)/(q-1)-e=1+q+\cdots+q^{e-1}-e\ge0$。従って $q^e!/p^{d_e}$ は整数です。各次数に寄与する $e$ は有限個であり、次数 $n-1$ までの $H$ が整数環上の Hurwitz級数なら [Hurwitz級数の演算閉性](#lem-rhp8-hurwitz-closure) によって $H^{q^e}/q^e!$ の次数 $n$ の微分値は整数です。この値は $H$ の次数 $n$ の項を使わないので帰納法で $H$ 自身の微分値の整数性が従います。
 
-[レムニスケートの整係数座標変換](#lem-rhp8-integral-coordinate) より $s(z)=U(b(z))$、$U(T)=\sum_{j\ge1}u_jT^j$ で $u_j\in B$、偶数 $j$ では $u_j=0$。$b(z)=\tau^{-1}H(\tau z)$ と書き、$H(x)^j/j!=\sum h_{j,n}x^n/n!$ と置くと $h_{j,n}\in\mathbb Z$、$h_{j,n}=0$ となるのは、次の条件を満たさない場合です： $n\ge j$ かつ $n\equiv j\bmod(q-1)$。したがって
+[レムニスケートの整係数座標変換](#lem-rhp8-integral-coordinate) より $s(z)=U(b(z))$、$U(T)=\sum_{j\ge1}u_jT^j$ で $u_j\in B$、偶数 $j$ では $u_j=0$。$b(z)=\tau^{-1}H(\tau z)$ と書き、$H(x)^j/j!=\sum h_{j,n}x^n/n!$ と置くと $h_{j,n}\in\mathbb Z$、$n<j$ または $n\not\equiv j\bmod(q-1)$ なら $h_{j,n}=0$ です。したがって
 $$
 A_n=\sum_{\substack{1\le j\le n\\j\equiv n\bmod(q-1)}}
  u_jj!\,p^{p(n-j)/(q-1)}h_{j,n}.
