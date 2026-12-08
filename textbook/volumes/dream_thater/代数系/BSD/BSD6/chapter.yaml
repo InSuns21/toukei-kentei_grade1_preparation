@@ -2,7 +2,7 @@ id: BSD6
 title: "Tate曲線・分裂乗法的還元・局所高さの検算"
 volume: foundations
 status: supplementary
-prerequisites: [BSD5, BSD3, ANF9]
+prerequisites: [BSD5, BSD3, ANF9, IWA14]
 official_scope: []
 learning_objectives:
   - Tate曲線の係数級数と一様化の仮定を確認する
@@ -12,7 +12,6 @@ learning_objectives:
   - 補正前後の高さと倍加式を検算する
 definitions:
   - { id: BSD6-DEF-01, name: "Tate曲線" }
-  - { id: BSD6-DEF-02, name: "第2 Bernoulli多項式" }
 theorems:
   - { id: BSD6-THM-01, name: "Tate一様化定理" }
   - { id: BSD6-PROP-01, name: "Tate曲線の不変量と還元" }

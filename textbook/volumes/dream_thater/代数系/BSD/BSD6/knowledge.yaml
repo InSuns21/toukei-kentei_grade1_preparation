@@ -1,7 +1,7 @@
 chapter: BSD6
 scope: dream-theater
 coverage: complete
-prerequisites: [BSD5, BSD3, ANF9]
+prerequisites: [BSD5, BSD3, ANF9, IWA14]
 forward_references: []
 concepts:
   - id: elliptic-curve.tate-curve
@@ -28,4 +28,4 @@ concepts:
     name: "Tate曲線のBSD規約局所高さ"
     kind: proposition
     introduction: formal
-    requires: [elliptic-curve.tate-valuation-component, elliptic-curve.local-height]
+    requires: [elliptic-curve.tate-valuation-component, elliptic-curve.local-height, number-theory.iwa14-bernoulli-polynomial]
