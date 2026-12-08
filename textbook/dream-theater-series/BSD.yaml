@@ -35,7 +35,7 @@ chapters:
     title: "Néron微分・実周期・複素周期・積分の規格化"
   - id: BSD8
     path: textbook/volumes/dream_thater/代数系/BSD/BSD8
-    status: planned
+    status: completed
     title: "Tate module・Weil pairing・局所Galois表現"
   - id: BSD9
     path: textbook/volumes/dream_thater/代数系/BSD/BSD9
