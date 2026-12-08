@@ -1,0 +1,31 @@
+chapter: RFL5
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL4]
+forward_references: []
+concepts:
+  - id: ricci-flow.deturck-vector
+    name: DeTurck ベクトル場
+    kind: definition
+    introduction: formal
+    requires: [geometry.connection-difference-tensor, geometry.levi-civita-connection]
+  - id: ricci-flow.deturck-flow
+    name: Ricci–DeTurck フロー
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.deturck-vector, ricci-flow.unnormalized, ricci-flow.metric-lie-variation]
+  - id: ricci-flow.deturck-principal-part
+    name: Ricci–DeTurck 作用素の主部
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.deturck-flow, ricci-flow.operator-linearization, ricci-flow.fourier-principal-symbol, ricci-flow.connection-variation, ricci-flow.inverse-metric-variation]
+  - id: ricci-flow.deturck-strict-parabolicity
+    name: Ricci–DeTurck 系の狭義放物性
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.deturck-principal-part]
+  - id: ricci-flow.deturck-reconstruction
+    name: DeTurck 復元
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.deturck-flow, ricci-flow.diffeomorphism-naturality, ricci-flow.metric-lie-variation]

@@ -1,0 +1,24 @@
+id: RFL5
+title: "DeTurck trick・strict parabolicity"
+volume: foundations
+status: supplementary
+prerequisites: [RFL4]
+official_scope: []
+learning_objectives:
+  - 背景接続との差を縮約して DeTurck ベクトル場を構成できる
+  - Ricci–DeTurck 作用素の主部を線形化から導出できる
+  - 狭義放物性と固定背景に関する一様評価を区別できる
+  - 負のベクトル場の流れによる Ricci フローの復元を導出できる
+definitions:
+  - { id: RFL5-DEF-01, name: "DeTurck ベクトル場" }
+  - { id: RFL5-DEF-02, name: "Ricci–DeTurck フロー" }
+  - { id: RFL5-DEF-03, name: "Ricci–DeTurck 系の狭義放物性" }
+theorems:
+  - { id: RFL5-THM-01, name: "Ricci–DeTurck 作用素の主部" }
+  - { id: RFL5-THM-02, name: "DeTurck 復元" }
+canonical_examples: [非一定計量の接続差, 平坦背景の熱方程式, 純ゲージ振幅の減衰, 局所的な座標復元]
+problem_patterns: [RFL5-A01, RFL5-A02, RFL5-A03, RFL5-A04, RFL5-B01, RFL5-B02, RFL5-B03, RFL5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
