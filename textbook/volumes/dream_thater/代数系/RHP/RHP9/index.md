@@ -4,7 +4,13 @@
 
 [RHP8](../RHP8/index.md) では特定のレムニスケートの微分値を調べた。一般のCM楕円曲線では、同じ係数公式を期待することはできない。そこで原点近傍の加法を形式級数として取り出し、変数を適切な大きさに変える。さらに、整係数化を妨げる指数部を特定し、方向を選んでそれを消す。
 
-本講では奇素数 $p$ が虚二次体 $K$ で惰性である場合を主に扱う。$q=p^2$ とする。[RHP6のFrobeniusの偶奇](../RHP6/index.md#prop-rhp6-frobenius-parity) により、この場合の剰余体 $\mathbb F_q$ 上では $a\mapsto a^p$ が複素共役に対応する。$p$ 進付値は $v(p)=1$ に規格化し、$v(0)=+\infty$ とする（[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation)）。必要に応じて $\mathbb Q_p$ の代数拡大を含む付値体 $C$ に移り、$\mathcal O=\{a\in C:v(a)\ge0\}$ とする。$\bmod p$ は $p\mathcal O$ を法とする合同であり、分岐拡大では極大イデアルを法とする合同とは異なる。
+本講では奇素数 $p$ が虚二次体 $K$ で惰性である場合を主に扱う。$q=p^2$ とする。[RHP6のFrobeniusの偶奇](../RHP6/index.md#prop-rhp6-frobenius-parity) により、剰余体 $\mathbb F_q$ 上では $a\mapsto a^p$ が複素共役に対応する。
+
+[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) は $v(p)=1$ に規格化し、$v(0)=+\infty$ とする。必要に応じて $\mathbb Q_p$ の代数拡大を含む付値体 $C$ に移る。その付値環を
+$
+\mathcal O=\{a\in C:v(a)\ge0\}
+$
+とする。$\bmod p$ は $p\mathcal O$ を法とする合同であり、分岐拡大では極大イデアルを法とする合同とは異なる。
 
 以下の級数は形式級数であり、変数について解析的収束を仮定しない。定数項が零の級数への代入、指数、対数は各次数の有限和で定める。
 
@@ -344,7 +350,13 @@ $$
 | [FrobeniusCongruence.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean)、New.CMLattice.exists_negLogTheta_frobenius_congruence | 第5節(ii) の入力。単元係数には同ファイルの norm_coeff_taylorVia_translatedX_eq_one が別途必要。 |
 | [Exponent.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Derivatives/FormalGroup/Exponent.lean)、New.CMLattice.exists_exponent_tsum | 惰性素数の場合の奇数シフト表示を第5節で代数的に導出。分岐素数の場合の異なる尺度は扱っていない。 |
 
-形式群の高さから直接、シグマ関数の全ての係数の整除性が出るわけではない。必要なのは、(1) CMに適合する整係数座標、(2) シグマ関数の合同、(3) 多変数の核の方向条件である。第5節は (1)(2) を入力とする導出、第6節は (3) の下での付値評価である。後続の核・行列式方向への適用にはさらに整数構造と写像の同定が必要となる。
+形式群の高さから直接、シグマ関数の全ての係数の整除性が出るわけではない。必要な条件は次の三つである。
+
+- CMに適合する整係数座標。
+- シグマ関数の合同。
+- 多変数の核の方向条件。
+
+第5節では前二者を入力として指数表示を導出し、第6節では最後の条件の下で付値を評価した。後続の核・行列式方向への適用にはさらに整数構造と写像の同定が必要となる。
 
 ## 8. 演習
 
