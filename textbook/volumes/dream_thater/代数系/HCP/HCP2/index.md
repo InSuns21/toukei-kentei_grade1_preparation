@@ -191,7 +191,7 @@ $$
 
 $M=\mathbb{CP}^1$ の二つのチャート $U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ に $z=T/S$、$w=S/T$ を置く。重なりで $w=1/z$。線束 $L$ がこの二つのチャート上で正則枠を持ち、$e_T=e_S g(z)$ とする。
 
-円周 $|z|=1$ を反時計回りに回ったとき、非零の複素数 $g(z)$ が原点の周りを何回回るかを巻き数という。整数性は経路上で対数を連続に持ち上げ、始点と終点の差を $2\pi i$ で割ることで分かる。全円周に単一の対数があるとは仮定しない。
+円周 $|z|=1$ を反時計回りに回ったとき、非零の複素数 $g(z)$ を $g(z)/|g(z)|$ に正規化すると円周上のループになる。その[円周ループの巻き数](../../../幾何系/ATOP/ATOP6/index.md#def-atop6-winding-number)は、原点の周りを正味何周するかを表す。経路上で複素対数を連続に持ち上げると実部は始点と終点で一致するため、その差を $2\pi i$ で割った値は位相的な持上げの端点差と一致する。全円周に単一の対数があるとは仮定しない。
 
 <a id="prop-hcp2-winding"></a>
 
@@ -247,7 +247,7 @@ $$
 
 ### 5.1 $\mathcal O(d)$ の計算と分類
 
-[CAG1-10で確認した解析化後の遷移関数](../../CAG/CAG1-10/index.md#prop-cag1-10-divisor)では、$\mathcal O(d)$ の枠は $e_T=z^d e_S$ を満たす。任意の整数 $d$ で重なり上 $z\ne0$ だから $g=z^d$ は正則かつ零を持たず、$g'/g=d/z$。従って[巻き数の公式](#prop-hcp2-winding)に代入すると
+[CAG1-10で確認した解析化後の遷移関数](../../CAG/CAG1-10/index.md#prop-cag1-10-divisor)では、$\mathcal O(d)$ の枠は $e_T=z^d e_S$ を満たす。任意の整数 $d$ で重なり上 $z\ne0$ だから $g=z^d$ は正則かつ零を持たず、$g'/g=d/z$。従って[射影直線の遷移関数によるChern数](#prop-hcp2-winding)に代入すると
 
 $$
 \langle c_1(\mathcal O(d)),[M]\rangle
@@ -256,7 +256,7 @@ $$
 
 特に普遍線束 $\mathcal O(-1)$ は $-1$、その双対 $\mathcal O(1)$ は $+1$ である。[複素射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)により $H^2(M;\mathbb Z)=\mathbb Z h$、ここで $h$ は点の双対類で $\langle h,[M]\rangle=1$。従って $c_1(\mathcal O(d))=dh$ となる。
 
-この場合には第一Chern類が分類を完結させる。[射影直線の層コホモロジー](../../AG/AG3-08/index.md#thm-ag3-08-p1-cohomology)と[GAGAのコホモロジー比較](../../CAG/CAG1-05/index.md#thm-cag1-05-gaga-cohomology)を構造層に適用すると $H^1(M,\mathcal O_M)=H^2(M,\mathcal O_M)=0$。よって[存在障害と逆像の命題](#prop-hcp2-obstruction-fibers)から $c_1$ は同型である。[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)と[代数的な射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard)で得た分類と一致した。
+この場合には第一Chern類が分類を完結させる。[射影直線の層コホモロジー](../../AG/AG3-08/index.md#thm-ag3-08-p1-cohomology)と[GAGAのコホモロジー比較](../../CAG/CAG1-05/index.md#thm-cag1-05-gaga-cohomology)を構造層に適用すると $H^1(M,\mathcal O_M)=H^2(M,\mathcal O_M)=0$。よって[第一Chern類の存在障害と逆像](#prop-hcp2-obstruction-fibers)から $c_1$ は同型である。[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)と[代数的な射影直線のPicard群](../../AG/AG2-07/index.md#thm-ag2-07-p1-picard)で得た分類と一致した。
 
 二枚だけの被覆では相異なる三添字の交叉が存在しないが、それを理由に $c_1=0$ としてはならない。二重重なりは $\mathbb C^\times$ であり、$z^d$ は $d\ne0$ のとき重なり全体で正則対数を持たない。指数完全列の局所持ち上げはさらに細分した被覆で行う必要がある。
 
@@ -335,7 +335,7 @@ $\mathbb{CP}^1$ 上で $L=\mathcal O(-2)$、$K=\mathcal O(5)$ とする。$L\oti
 <!-- solution-start -->
 ### 詳細解答
 
-第3節のテンソル積・双対の遷移則から $g_L=z^{-2}$、$g_{K^\vee}=(z^5)^{-1}=z^{-5}$ なので積は $z^{-7}$。[巻き数の公式](#prop-hcp2-winding)へ代入すると
+第3節のテンソル積・双対の遷移則から $g_L=z^{-2}$、$g_{K^\vee}=(z^5)^{-1}=z^{-5}$ なので積は $z^{-7}$。[射影直線の遷移関数によるChern数](#prop-hcp2-winding)へ代入すると
 
 $$
 \frac1{2\pi i}\int_{|z|=1}\frac{-7}{z}\,dz=-7.
@@ -390,7 +390,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[存在障害と逆像の命題](#prop-hcp2-obstruction-fibers)で $\operatorname{im}c_1=\ker\iota_2$ なので、条件を満たす $\alpha$ には少なくとも一つの逆像 $L$ がある。二つの逆像 $L,L'$ を取ると $c_1(L'\otimes L^\vee)=\alpha-\alpha=0$。仮定により $H^1(M,\mathcal O_M)/\operatorname{im}\iota_1=0$ だから $\ker c_1=0$。従って $L'\otimes L^\vee$ は自明束で $L'\simeq L$。
+[第一Chern類の存在障害と逆像](#prop-hcp2-obstruction-fibers)で $\operatorname{im}c_1=\ker\iota_2$ なので、条件を満たす $\alpha$ には少なくとも一つの逆像 $L$ がある。二つの逆像 $L,L'$ を取ると $c_1(L'\otimes L^\vee)=\alpha-\alpha=0$。仮定により $H^1(M,\mathcal O_M)/\operatorname{im}\iota_1=0$ だから $\ker c_1=0$。従って $L'\otimes L^\vee$ は自明束で $L'\simeq L$。
 
 $H^2(M,\mathcal O_M)=0$ だけなら右側の核が整数二次群の全体となるため全射性は出るが、左側の商群が零とは限らない。例えば[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)と自明束は異なる逆像を与える。実際、複素次元1のこのトーラスには[曲線上のDolbeault解消](../../CAG/CAG1-12/index.md#prop-cag1-12-dolbeault-resolution) $0\to\mathcal O_M\to\mathcal A^{0,0}_M\to\mathcal A^{0,1}_M\to0$ がある。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)から $H^1(M,\mathcal A^{0,1}_M)=H^2(M,\mathcal A^{0,0}_M)=0$ であり、長完全列のこれらの間に挟まれた $H^2(M,\mathcal O_M)$ も零となる。従ってこの例は全射だが単射ではない。
 <!-- solution-end -->
@@ -406,7 +406,7 @@ $\mathbb{CP}^1$ の二チャートの重なりで $g(z)=z^4e^{z+1/z}$ として�
 <!-- solution-start -->
 ### 詳細解答
 
-$z\ne0$ で両因子は正則かつ非零であり、逆向きの遷移を $1/g$ とすれば[正則線束の貼り合わせ](../../../幾何系/CM/CM2-06/index.md#thm-cm2-06-gluing)の条件を満たす。[巻き数の公式](#prop-hcp2-winding)に必要な対数微分は
+$z\ne0$ で両因子は正則かつ非零であり、逆向きの遷移を $1/g$ とすれば[正則線束の貼り合わせ](../../../幾何系/CM/CM2-06/index.md#thm-cm2-06-gluing)の条件を満たす。[射影直線の遷移関数によるChern数](#prop-hcp2-winding)に必要な対数微分は
 
 $$
 \frac{g'}g=\frac4z+1-\frac1{z^2}.
@@ -446,7 +446,7 @@ $$
 \iota_2(m u+n v)=ma.
 $$
 
-$a\ne0$ より $ma=0$ は $m=0$ と同値。[存在障害と逆像の命題](#prop-hcp2-obstruction-fibers)を適用すると、正則線束から来るのは $0,v,2v$ の三つの整数類である。
+$a\ne0$ より $ma=0$ は $m=0$ と同値。[第一Chern類の存在障害と逆像](#prop-hcp2-obstruction-fibers)を適用すると、正則線束から来るのは $0,v,2v$ の三つの整数類である。
 
 2. 第一Chern類の加法性を二度使うと
 
