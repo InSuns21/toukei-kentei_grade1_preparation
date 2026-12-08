@@ -125,6 +125,8 @@ $$
 
 ## 4. 尺度を選び直す
 
+対数の係数に分母が現れるため、元の変数のままでは整係数性を期待できない。そこで変数を縮める量を決め、微分で得る階乗の付値からその縮小の費用を差し引く。二つの数を区別すると、後で微分次数に比例する利得を計算できる。
+
 <a id="def-rhp9-local-scale"></a>
 
 <!-- formal-statement-start -->
@@ -270,7 +272,7 @@ $2i$ と $2j+1$ の小さい方を $k$、差の絶対値を $e$ とすると $e$
 
 一変数の指数部は一般には零ではない。複数の変数からなる核では、方向を制限して指数の問題部分を $p$ の倍数にする。以下はその仕組みを、多変数の核に必要な条件を分離して示したものである。
 
-まず $U\in p\mathcal O[[\boldsymbol z]]$ かつ $U(0)=0$ とする。$v(c_\varpi)=1/(p-1)-1$ だから $c_\varpi U$ の各係数の付値は $1/(p-1)$ 以上である。[階乗の付値公式](../RHP5/index.md#thm-rhp5-binomial-valuation) から $v(n!)=\sum_{j\ge1}\lfloor n/p^j\rfloor\le n/(p-1)$。従って指数の各項 $(c_\varpi U)^n/n!$ は整係数である。この議論は有限次数ごとの和で成立する。
+まず $U\in p\mathcal O[[\boldsymbol z]]$ かつ $U(0)=0$ とする。$v(c_\varpi)=1/(p-1)-1$ だから $c_\varpi U$ の各係数の付値は $1/(p-1)$ 以上である。[二項係数の素数付値公式の証明](../RHP5/index.md#thm-rhp5-binomial-valuation) から $v(n!)=\sum_{j\ge1}\lfloor n/p^j\rfloor\le n/(p-1)$。従って指数の各項 $(c_\varpi U)^n/n!$ は整係数である。この議論は有限次数ごとの和で成立する。
 
 例えば $\mathbb F_q$ 上のベクトル $u_j=(u_{ja})_{a=1}^m$ と非負整数 $m_j$ が $\sum_j m_j u_{ja}\overline{u_{jb}}=\delta_{ab}$ を満たすとする。$\ell_j(\boldsymbol z)=\sum_a\overline{u_{ja}}z_a$ と書く。奇数 $e$ では $(\overline{u_{ja}})^{p^e}=u_{ja}$ なので
 $$
