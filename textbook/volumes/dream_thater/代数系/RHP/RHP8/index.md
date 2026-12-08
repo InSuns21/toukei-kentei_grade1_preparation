@@ -64,7 +64,7 @@ $$
 X'=\frac{dX}{du}=-2x^{-3}\frac{dx}{du}=-2x^{-3}y=2Y.
 $$
 
-この座標変換は大域的な一対一対応ではありません。像で $X\ne0$ なら $x^2=1/X$ の二つの平方根から一つを選び、$y=-Yx^3$ と復元できます。原点近くのパラメータについては $x=s(u)\sim u$ という枝を選びます。ここで $x\mapsto ix,\ y\mapsto y$ は四次曲線の方程式を保ち、三次曲線上の $(X,Y)\mapsto(-X,iY)$ に対応します。三次曲線上のこの写像は群の原点（無限遠点）を保ち、その二乗は $(X,Y)\mapsto(X,-Y)$ です。[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication)との関係を次節で具体化します。
+この座標変換は大域的な一対一対応ではありません。像で $X\ne0$ なら $x^2=1/X$ の二つの平方根から一つを選び、$y=-Yx^3$ と復元できます。$Y^2=X^3-X$ から $y^2=(X^3-X)/X^3=1-x^4$ となるため、復元した点も四次曲線上にあります。原点近くのパラメータについては $x=s(u)\sim u$ という枝を選びます。ここで $x\mapsto ix,\ y\mapsto y$ は四次曲線の方程式を保ち、三次曲線上の $(X,Y)\mapsto(-X,iY)$ に対応します。三次曲線上のこの写像は群の原点（無限遠点）を保ち、その二乗は $(X,Y)\mapsto(X,-Y)$ です。[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication)との関係を次節で具体化します。
 
 ## 2. 正方格子から極の場所を決める
 
@@ -429,7 +429,15 @@ $$
 
 分母については $k+j=P(p+1)w/4-1$。$k$ の $P$ での余りを $k_0$ とすると $j$ の余りは $P-1-k_0$。周期式と反転の式により $k!_p j!_p\equiv\pm1\pmod P$、従ってその平方は1に合同です。すべてを合わせると
 $$
-\kappa_k\equiv-p\kappa_{k'}\pmod {p^a}.
+(2j+1)4^{k'-k}
+\frac{(2k)!_p(2j)!_p}{(k!_p j!_p)^2}
+\equiv(-1/2)\cdot1\cdot2=-1\pmod P.
+$$
+
+$p\kappa_{k'}$ を掛けると、$\kappa_{k'}\in B$ と $pP=p^a$ により
+
+$$
+\kappa_k+p\kappa_{k'}\in p\kappa_{k'}P B\subseteq p^a B.
 $$
 $\ell(t)+p^{-1}\ell(t^q)$ の $t^m$ の係数は $a\ge2$ の場合 $(\kappa_k+p\kappa_{k'})/m$ なので $B$ に属します。$m\not\equiv1\pmod4$ では $q\equiv1\pmod4$ より両方の寄与は零です。これで全次数が処理されました。
 <!-- proof-end -->
@@ -452,7 +460,7 @@ $\ell(U)=L$ を一係数ずつ解きます。法 $p$ での $q$ 乗と変数の 
 <!-- proof-start -->
 ### 証明
 
-この証明では $[t^m]$ を通常の冪級数係数、$U'(0)$ を $T$ に関する形式微分の定数項とします。$\phi(t)=\ell(t)+\ell(t^q)/p$ は [レムニスケート逆積分の合同式](#lem-rhp8-log-congruence) より $B[[t]]$ の元で線形項1。$\ell_m=[t^m]\ell$ とすると $\phi_m=[t^m]\phi$ と書けば $\ell_m=\phi_m-p^{-1}\ell_{m/q}$（$q\nmid m$ では第二項0）。従って正整数 $m$ について $q^e\mid m,\ q^{e+1}\nmid m$ なら
+この証明では $[t^m]$ を通常の冪級数係数、$U'(0)$ を $T$ に関する形式微分の定数項とします。$\phi(t)=\ell(t)+\ell(t^q)/p$ は [レムニスケート逆積分の合同式](#lem-rhp8-log-congruence) より $B[[t]]$ の元で線形項1。$\ell_m=[t^m]\ell,\ \phi_m=[t^m]\phi$ と書けば $\ell_m=\phi_m-p^{-1}\ell_{m/q}$（$q\nmid m$ では第二項0）。従って正整数 $m$ について $q^e\mid m,\ q^{e+1}\nmid m$ なら
 
 $$
 \ell_m=\sum_{r=0}^{e}(-1)^rp^{-r}\phi_{m/q^r},
@@ -465,7 +473,7 @@ $$
 $$
 A^m-B_1^m\in p^{1+h}B[[T]].
 $$
-$q^e\mid m$ なら $h\ge2e$。従って $\ell_m(A^m-B_1^m)$ は $pB[[T]]$ に入り、各係数で有限和を取ることにより $\ell(A)-\ell(B_1)\in pB[[T]]$ です。
+$q^e\mid m$ なら $h\ge2e$。従って $\ell_m(A^m-B_1^m)$ は $p^{1+h-e}B[[T]]\subseteq pB[[T]]$ に入り、各係数で有限和を取ることにより $\ell(A)-\ell(B_1)\in pB[[T]]$ です。
 
 $U=T+\sum_{n\ge2}u_nT^n$ とし、$n$ 未満の係数が $B$ に属すると仮定します。$V$ を次数 $n-1$ までの切断とします。従って $U-V=u_nT^n+O(T^{n+1})$ です。この節の $O(T^m)$ は次数 $m$ 未満の係数がすべて0であることを意味し、解析的収束は仮定しません。$\phi$ の線形項が1、$q>1$ なので法 $T^{n+1}$ で
 $$
