@@ -47,7 +47,7 @@ chapters:
     title: "Lefschetz跡公式と点数の導出"
   - id: ETO11
     path: textbook/volumes/dream_thater/代数系/ETO/ETO11
-    status: planned
+    status: completed
     title: "曲線のWeil予想：Jacobian・Frobenius・正値性による証明"
   - id: ETO12
     path: textbook/volumes/dream_thater/代数系/ETO/ETO12
