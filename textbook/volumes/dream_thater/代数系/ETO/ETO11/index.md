@@ -213,7 +213,7 @@ $$
 $$
 正値性により $\|z\|^2>0$ なので $|\beta|^2=q$。
 
-次に、有理基底での $L_\pi$ の特性多項式を $f(X)\in\mathbb Q[X]$ とします。Cayley–Hamilton の定理により $f(L_\pi)=0$。
+次に、有理基底での $L_\pi$ の特性多項式を $f(X)\in\mathbb Q[X]$ とします。[Cayley–Hamilton の定理](../../../基礎科目/LA/LA4/index.md#thm-la4-cayley-hamilton) により $f(L_\pi)=0$。
 
 $D$ の単位元 $1$ に作用させると $L_\pi^j(1)=\pi^j$ なので $f(\pi)=0$ です。
 
