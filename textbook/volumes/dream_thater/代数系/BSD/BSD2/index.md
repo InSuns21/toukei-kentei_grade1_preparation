@@ -293,7 +293,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[和差の高さの一様評価](#lem-bsd2-addition-height)に $2^jP,2^jQ$ を代入します。[群の可換性](../../EC/EC2/index.md#prop-ec2-basic-laws)と[結合法則](../../EC/EC2/index.md#thm-ec2-associativity)によりその和差は $2^j(P\pm Q)$ です。式を $4^j$ で割ると誤差は $K_E4^{-j}$ 以下になります。四つの高さの項はそれぞれ[正規高さの定義](../../EC/EC5/index.md#def-ec5-canonical-height)から $H=2\widehat h$ に対応する極限に収束します。従って $j\to\infty$ で平行四辺形則が従います。
+[和差の高さの一様評価](#lem-bsd2-addition-height)に $2^jP,2^jQ$ を代入します。[単位元・逆元・可換性](../../EC/EC2/index.md#prop-ec2-basic-laws)で得た可換性により、加える点の順序を入れ替えられます。[割線・接線加法の結合法則](../../EC/EC2/index.md#thm-ec2-associativity)を用いると、同じ和を繰り返す形に括弧をまとめられます。従って
+
+$$
+2^jP\pm 2^jQ=2^j(P\pm Q).
+$
+
+式を $4^j$ で割ると誤差は $K_E4^{-j}$ 以下になります。四つの高さの項はそれぞれ[正規高さの定義](../../EC/EC5/index.md#def-ec5-canonical-height)から $H=2\widehat h$ に対応する極限に収束します。従って $j\to\infty$ で平行四辺形則が従います。
 
 $Q=P$ の場合は $H(2P)=4H(P)$ です。一般に $(nP,P)$ を代入すれば
 
