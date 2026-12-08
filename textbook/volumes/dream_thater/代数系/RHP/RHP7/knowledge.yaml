@@ -1,0 +1,66 @@
+chapter: RHP7
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP6, AFR21, ANF1]
+forward_references: []
+concepts:
+  - id: rh-proof-study.cm-hermitian-space
+    name: "CM数体上のHermitian空間"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.cm-field]
+  - id: rh-proof-study.hermitian-lattice-dual
+    name: "Hermitian格子とその双対"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.cm-hermitian-space, number-theory.ring-of-integers]
+  - id: rh-proof-study.definite-lattice-class-set
+    name: "定値Hermitian格子の類集合"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.hermitian-lattice-dual]
+  - id: rh-proof-study.weighted-lattice-forms
+    name: "格子類上の重み付き形式"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.definite-lattice-class-set]
+  - id: rh-proof-study.finite-kernel-map
+    name: "有限類集合間の核写像"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.weighted-lattice-forms]
+  - id: rh-proof-study.formal-taylor-jet
+    name: "形式的Taylorジェット"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.free-lattice-dual-matrix
+    name: "自由格子の双対の行列表示"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.hermitian-lattice-dual]
+  - id: rh-proof-study.finite-lattice-stabilizer
+    name: "総正定値格子の安定化群の有限性"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.definite-lattice-class-set, number-theory.integral-basis]
+  - id: rh-proof-study.weighted-form-fixed-space
+    name: "重み付き形式の固定部分空間表示"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-lattice-forms]
+  - id: rh-proof-study.evaluation-chain-rank
+    name: "二つの空間鎖の次元差"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.evaluation-descent
+    name: "評価の持ち上げ独立性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.finite-kernel-map]
+  - id: rh-proof-study.evaluation-image-divisibility
+    name: "評価像の整除性の合成"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.evaluation-descent]

@@ -31,7 +31,7 @@ chapters:
     title: "補助CM数体と惰性素数"
   - id: RHP7
     path: textbook/volumes/dream_thater/代数系/RHP/RHP7
-    status: planned
+    status: completed
     title: "算術的対象と評価写像"
   - id: RHP8
     path: textbook/volumes/dream_thater/代数系/RHP/RHP8
