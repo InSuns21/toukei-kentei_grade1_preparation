@@ -264,7 +264,7 @@ $$
 
 元の基底を $\lambda_1,\lambda_2$ とし、$\alpha=a\lambda_1+d\lambda_2$ と書きます。
 
-互いに素な $a,d$ について整数 $h,k$ を $ah+dk=1$ となるよう選び、$\beta=-k\lambda_1+h\lambda_2$ とすれば基底変換の行列式は1です。
+互いに素な $a,d$ について整数 $h,k$ を $ah+dk=1$ となるよう選び、$\beta=-k\lambda_1+h\lambda_2$ とすれば格子の基底を取り替える整数係数行列の行列式は1です。
 
 逆行列も整数係数なので $\alpha,\beta$ は格子の基底になります。符号を変えて $\operatorname{Im}\beta=b>0$ とします。
 
