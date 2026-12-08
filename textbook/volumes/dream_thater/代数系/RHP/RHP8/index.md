@@ -22,7 +22,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp8-lemniscate-sine -->
-**定義の確認。** 原点での被積分関数は $1+t^4/2+O(t^8)$ なので $\ell(t)=t+t^5/10+O(t^9)$。$s(u)=u-u^5/10+O(u^9)$ とすれば代入により $s(u)+s(u)^5/10=u+O(u^9)$ です。積分の端点1では $1-t^4=(1-t)(1+t+t^2+t^3)$ なので被積分関数は $(1-t)^{-1/2}$ 以下、積分は有限です。
+**定義の確認**。 原点での被積分関数は $1+t^4/2+O(t^8)$ なので $\ell(t)=t+t^5/10+O(t^9)$。$s(u)=u-u^5/10+O(u^9)$ とすれば代入により $s(u)+s(u)^5/10=u+O(u^9)$ です。積分の端点1では $1-t^4=(1-t)(1+t+t^2+t^3)$ なので被積分関数は $(1-t)^{-1/2}$ 以下、積分は有限です。
 <!-- definition-example-end -->
 
 $\ell(s(u))=u$ を微分すると $s'(u)/\sqrt{1-s(u)^4}=1$ となり、
@@ -102,7 +102,7 @@ $u_0$ の単純極の留数を $r$ とすると、微分方程式の最高位の
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp8-hurwitz-series -->
-**定義の確認。** $\exp(u)$ の各 $a_n$ は1なので $\mathbb Z$ 上の Hurwitz級数です。一方、$(\exp(u)-1)/u$ の $a_n$ は $1/(n+1)$。$n=1$ で $1/2$ となるため整数環上の条件を満たしません。
+**定義の確認**。 $\exp(u)$ の各 $a_n$ は1なので $\mathbb Z$ 上の Hurwitz級数です。一方、$(\exp(u)-1)/u$ の $a_n$ は $1/(n+1)$。$n=1$ で $1/2$ となるため整数環上の条件を満たしません。
 <!-- definition-example-end -->
 
 <a id="lem-rhp8-hurwitz-closure"></a>
@@ -188,7 +188,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp8-gaussian-theta -->
-**定義の確認。** $|z|\le M$ とします。各項の絶対値は、$|\lambda|\ge2M/\pi$ なら
+**定義の確認**。 $|z|\le M$ とします。各項の絶対値は、$|\lambda|\ge2M/\pi$ なら
 $$
 \left|e^{-\pi|\lambda|^2+\lambda z}\right|
 \le e^{-\pi|\lambda|^2+M|\lambda|}
