@@ -1,0 +1,41 @@
+chapter: BSD3
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD2, ANF9]
+forward_references: []
+concepts:
+  - id: number-theory.rational-product-formula
+    name: 有理数の積公式
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.p-adic-absolute-value]
+  - id: elliptic-curve.projective-height-local-sum
+    name: 有理射影高さの素点分解
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.rational-log-height, number-theory.rational-product-formula]
+  - id: elliptic-curve.local-doubling-error
+    name: 素点別倍加誤差の有界性
+    kind: lemma
+    introduction: formal
+    requires: [elliptic-curve.doubling-height-bound, elliptic-curve.discriminant-criterion, number-theory.p-adic-inverse-limit-isomorphism]
+  - id: elliptic-curve.local-height
+    name: 局所高さ
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.local-doubling-error, elliptic-curve.canonical-height, elliptic-curve.weierstrass-invariants]
+  - id: elliptic-curve.local-height-good-model
+    name: 良いモデルでの局所高さの公式
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.local-height, elliptic-curve.local-doubling-error]
+  - id: elliptic-curve.global-height-local-sum
+    name: 局所高さの大域和
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.projective-height-local-sum, elliptic-curve.local-height-good-model, elliptic-curve.canonical-height-quadratic]
+  - id: elliptic-curve.local-height-model-change
+    name: 局所高さの座標変換則
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.local-height, elliptic-curve.admissible-transformation, elliptic-curve.global-height-local-sum]

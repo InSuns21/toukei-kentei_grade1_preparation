@@ -15,7 +15,7 @@ chapters:
     title: "正準高さの二次性・双線形化・高さ行列（EC5–6との差分）"
   - id: BSD3
     path: textbook/volumes/dream_thater/代数系/BSD/BSD3
-    status: planned
+    status: completed
     title: "局所高さ・大域高さの分解と規格化"
   - id: BSD4
     path: textbook/volumes/dream_thater/代数系/BSD/BSD4

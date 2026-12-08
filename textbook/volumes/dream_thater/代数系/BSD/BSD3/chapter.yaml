@@ -1,0 +1,31 @@
+id: BSD3
+title: "局所高さ・大域高さの分解と規格化"
+volume: foundations
+status: supplementary
+prerequisites: [BSD2, ANF9]
+official_scope: []
+learning_objectives:
+  - 有理数の積公式から射影高さの素点分解を導く
+  - 同次倍加式から局所高さの級数と誤差評価を導き規格化を区別する
+  - 良いモデルでの局所高さを分母から計算する
+  - 有限個以外の消滅を示し大域高さの局所分解を証明する
+  - Weierstrass座標変換での局所値と判別式補正を検算する
+definitions:
+  - { id: BSD3-DEF-01, name: "局所高さ" }
+theorems:
+  - { id: BSD3-PROP-03, name: "有理数の積公式" }
+  - { id: BSD3-PROP-01, name: "有理射影高さの素点分解" }
+  - { id: BSD3-LEM-01, name: "素点別倍加誤差の有界性" }
+  - { id: BSD3-PROP-02, name: "良いモデルでの局所高さの公式" }
+  - { id: BSD3-THM-01, name: "局所高さの大域和" }
+  - { id: BSD3-THM-02, name: "局所高さの座標変換則" }
+canonical_examples:
+  - 129/100の有理射影高さの素点分解
+  - 良還元素数5における倍加による分母の増加
+  - 有限位数点の実素点と2進素点の相殺
+  - Weierstrassモデルの尺度変更と判別式補正
+problem_patterns: [BSD3-A1, BSD3-A2, BSD3-A3, BSD3-A4, BSD3-B1, BSD3-B2, BSD3-B3, BSD3-B4, BSD3-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
