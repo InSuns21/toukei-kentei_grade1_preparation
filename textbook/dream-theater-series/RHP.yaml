@@ -35,7 +35,7 @@ chapters:
     title: "算術的対象と評価写像"
   - id: RHP8
     path: textbook/volumes/dream_thater/代数系/RHP/RHP8
-    status: planned
+    status: completed
     title: "レムニスケートの具体計算"
   - id: RHP9
     path: textbook/volumes/dream_thater/代数系/RHP/RHP9
