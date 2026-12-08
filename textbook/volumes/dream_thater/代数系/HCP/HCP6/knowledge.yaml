@@ -1,27 +1,21 @@
 chapter: HCP6
 scope: dream-theater
 coverage: complete
-prerequisites: [HCP5, HCP3, HOD1-13]
+prerequisites: [HCP5, HCP3, HOD1-13, CYG1-05]
 forward_references: []
 concepts:
-  - id: hodge-conjecture.projective-k3-surface
-    name: 射影K3曲面
-    kind: definition
-    introduction: formal
-    introduction_aliases: ["定義（射影K3曲面）"]
-    requires: []
   - id: hodge-conjecture.k3-hodge-numbers
     name: 射影K3曲面のHodge数
     kind: proposition
     introduction: formal
     introduction_aliases: ["命題（射影K3曲面のHodge数）"]
-    requires: [hodge-conjecture.projective-k3-surface, hodge.kahler-hodge-decomposition, hodge.hodge-conjugation-symmetry, atop.poincare-duality]
+    requires: [cyg.k3-surface, hodge.kahler-hodge-decomposition, hodge.hodge-conjugation-symmetry, atop.poincare-duality]
   - id: hodge-conjecture.k3-picard-lattice
     name: K3曲面のPicard格子とPicard数
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（K3曲面のPicard格子とPicard数）"]
-    requires: [hodge-conjecture.projective-k3-surface]
+    requires: [cyg.k3-surface]
   - id: hodge-conjecture.k3-picard-hodge-classes
     name: K3曲面の整数・有理Hodge類とPicard群
     kind: theorem
