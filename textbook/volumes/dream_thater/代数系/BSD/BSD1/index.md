@@ -101,7 +101,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd1-real-period -->
-**定義の確認。** $E:y^2=x^3-x$ は判別式 $64=2^6$ を持ちます。各素数で判別式の指数は12未満なので、許容変換による指数の12単位の減少は非負性に反します（[局所最小整モデル](../../EC/EC9/index.md#def-ec9-minimal-model)）。したがってこの整数式は大域最小です。微分は $dx/(2y)$。実点の $x$ の範囲は $[-1,0]$ と $[1,\infty)$ で、後者には無限遠点も加わります。上下の枝で $|y|=\sqrt{x^3-x}$ なので、両枝の積分を足すと
+**定義の確認**。 $E:y^2=x^3-x$ は判別式 $64=2^6$ を持ちます。各素数で判別式の指数は12未満なので、許容変換による指数の12単位の減少は非負性に反します（[局所最小整モデル](../../EC/EC9/index.md#def-ec9-minimal-model)）。したがってこの整数式は大域最小です。微分は $dx/(2y)$。実点の $x$ の範囲は $[-1,0]$ と $[1,\infty)$ で、後者には無限遠点も加わります。上下の枝で $|y|=\sqrt{x^3-x}$ なので、両枝の積分を足すと
 
 $$
 \Omega_E=
@@ -136,7 +136,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd1-regulator -->
-**定義の確認。** $y^2=x^3-x$ は第1節のとおり自由部分が零なので基底は空集合、$R_E=1$ です。階数1で生成元 $P$ の高さが $\widehat h(P)=h>0$ であれば、[正規高さの倍加則](../../EC/EC5/index.md#thm-ec5-canonical-height)より $H(2P)=4H(P)$ なので
+**定義の確認**。 $y^2=x^3-x$ は第1節のとおり自由部分が零なので基底は空集合、$R_E=1$ です。階数1で生成元 $P$ の高さが $\widehat h(P)=h>0$ であれば、[正規高さの倍加則](../../EC/EC5/index.md#thm-ec5-canonical-height)より $H(2P)=4H(P)$ なので
 
 $$
 B(P,P)=\frac{4H(P)-2H(P)}2=H(P)=2h.
@@ -165,7 +165,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd1-tamagawa -->
-**定義の確認。** $y^2=x^3-x$ は $p=3$ で判別式 $64$ が単元なので[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)により還元曲線の全点が非特異です。したがって $E_0(\mathbb Q_3)=E(\mathbb Q_3)$、商は一元で $c_3=1$。同じ理由で奇素数ではすべて1です。$p=2$ の指数はこの判定だけからは求まりません。
+**定義の確認**。 $y^2=x^3-x$ は $p=3$ で判別式 $64$ が単元なので[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)により還元曲線の全点が非特異です。したがって $E_0(\mathbb Q_3)=E(\mathbb Q_3)$、商は一元で $c_3=1$。同じ理由で奇素数ではすべて1です。$p=2$ の指数はこの判定だけからは求まりません。
 <!-- definition-example-end -->
 
 良い還元の素数で常に $c_p=1$ となり、悪い還元の素数は整数判別式の素因数に限られるので、積 $\prod_p c_p$ は有限個の1以外の因子の積です。導手の指数とも有限体上の点数とも異なる量です。
