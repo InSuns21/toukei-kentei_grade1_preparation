@@ -2,7 +2,7 @@ id: BSD1
 title: "弱BSD予想と精密BSD予想：中心零点と算術因子"
 volume: foundations
 status: supplementary
-prerequisites: [EC11, IWA18]
+prerequisites: [EC11, IWA18, CATB1-05]
 official_scope: []
 learning_objectives:
   - 代数的rankと解析的rankを区別して弱BSD予想を述べる

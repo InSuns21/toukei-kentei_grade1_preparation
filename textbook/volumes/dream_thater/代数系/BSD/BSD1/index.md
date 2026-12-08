@@ -114,13 +114,13 @@ $$
 
 ### 3.2 レギュレータ：自由部分を測る
 
-[正規高さ](../../EC/EC5/index.md#def-ec5-canonical-height)はEC5で $2\widehat h(P)=h_x(P)+O_E(1)$ となる規格化でした。BSD式の高さはその2倍 $H(P)=2\widehat h(P)$ を使います。一般の $E/\mathbb Q$ も短Weierstrass表示を選んで測れます（座標変更で有理数の対数的高さの差は有界で、極限では消えます）。高さの二次性、偏極による双線形性、自由部分上の正定値性はBSD2で証明する性質であり、本講でその証明を仮定なしに済ませたわけではありません。
+[正規高さ](../../EC/EC5/index.md#def-ec5-canonical-height)はEC5で $2\widehat h(P)=h_x(P)+O_E(1)$ となる規格化でした。BSD式の高さはその2倍 $H(P)=2\widehat h(P)$ を使います。一般の $E/\mathbb Q$ も短Weierstrass表示を選んで測れます（座標変更で有理数の対数的高さの差は有界で、極限では消えます）。高さの二次性、偏極による双線形性、自由部分上の正定値性は証明済みの性質です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VIII.9）。本講ではこれらを引用し、代表元や基底に依存しないことを含めてBSD2で証明します。
 
 <a id="def-bsd1-regulator"></a>
 
 <!-- formal-statement-start -->
 > **定義（BSDのレギュレータ）**
-> $E/\mathbb Q$ の自由部分 $E(\mathbb Q)/T$ の整数基底を $P_1,\ldots,P_r$ とし、各点を有理点で代表させる。$H=2\widehat h$ として高さのペアリングを
+> $E/\mathbb Q$ の有限位数部分群を $T=E(\mathbb Q)_{\mathrm{tors}}$ とし、自由部分 $E(\mathbb Q)/T$ の整数基底を $P_1,\ldots,P_r$ とし、各点を有理点で代表させる。$H=2\widehat h$ として高さのペアリングを
 
 $$
 B(P,Q)=\frac{H(P+Q)-H(P)-H(Q)}2
@@ -182,7 +182,7 @@ $$
 \to\operatorname{Sha}(E/\mathbb Q)[2]\to0.
 $$
 
-例えば $E(\mathbb Q)/2E(\mathbb Q)$ が4元でSelmer群が8元と判明した場合、完全性から2-torsion部分 $\operatorname{Sha}[2]$ は2元です。ただしこれは完全列の数え上げを説明する条件付きの例であり、特定曲線でこの数値が実現するとは主張しません。有限係数の情報は群全体の有限性や位数を決めません。BSD9–10で計算と有限性の区別を掘り下げます。
+ここで[完全列の定義](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-exact)によれば、各中間群で直前の写像の像が直後の写像の核に一致します。例えば $E(\mathbb Q)/2E(\mathbb Q)$ が4元でSelmer群が8元と判明した場合、完全性から2-torsion部分 $\operatorname{Sha}[2]$ は2元です。ただしこれは完全列の数え上げを説明する条件付きの例であり、特定曲線でこの数値が実現するとは主張しません。有限係数の情報は群全体の有限性や位数を決めません。BSD9–10で計算と有限性の区別を掘り下げます。
 
 ### 3.5 有理有限位数点
 
