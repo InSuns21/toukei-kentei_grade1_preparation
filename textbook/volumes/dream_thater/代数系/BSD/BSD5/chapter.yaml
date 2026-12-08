@@ -1,0 +1,33 @@
+id: BSD5
+title: "Néronモデル・成分群・Tamagawa数"
+volume: foundations
+status: supplementary
+prerequisites: [BSD4, AG3-12, ETO7]
+official_scope: []
+learning_objectives:
+  - Néron写像性質と最小正則モデルとの関係を説明する
+  - 延長の一意性からモデルの一意性と局所点の同型を導く
+  - 幾何学的連結成分と有限エタール成分群を区別する
+  - 滑らかな持ち上げとLangの定理から局所Tamagawa数の表示を導く
+  - 乗法的還元の分裂性とFrobenius作用からTamagawa数を計算する
+  - 判別式指数・導手指数・成分群の点数を区別する
+definitions:
+  - { id: BSD5-DEF-01, name: "Néronモデル" }
+  - { id: BSD5-DEF-02, name: "Néron成分群" }
+theorems:
+  - { id: BSD5-THM-01, name: "楕円曲線のNéronモデルと正則モデル" }
+  - { id: BSD5-PROP-01, name: "Néronモデルの一意性と切断" }
+  - { id: BSD5-THM-04, name: "連結可換群に対するLangの定理" }
+  - { id: BSD5-THM-02, name: "成分群によるTamagawa数の表示" }
+  - { id: BSD5-THM-03, name: "乗法的還元の幾何学的成分群" }
+  - { id: BSD5-PROP-02, name: "乗法的還元のTamagawa数の計算" }
+canonical_examples:
+  - 良い還元のNéronモデル
+  - I5の環状成分とFrobenius固定点
+  - 5進分裂・非分裂乗法的還元の曲線族
+  - II型の一元成分群
+problem_patterns: [BSD5-A1, BSD5-A2, BSD5-A3, BSD5-A4, BSD5-B1, BSD5-B2, BSD5-B3, BSD5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }
