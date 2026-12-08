@@ -4,7 +4,11 @@
 
 ## 1. 二つの条件を同時に課す重み
 
-奇素数 $d$ と正整数 $q$ を固定し、$\gcd(d,q)=1$ とします。$\chi_K(n)=(n/d)$ は [Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)で定める二次文字です。値は平方剰余で $1$、平方非剰余で $-1$、$d$ の倍数で $0$ です。[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
+奇素数 $d$ と正整数 $q$ を固定し、$\gcd(d,q)=1$ とします。
+
+$\chi_K(n)=(n/d)$ は [Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)で定める二次文字です。値は平方剰余で $1$、平方非剰余で $-1$、法の倍数で零です。
+
+[乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から法 $d$ のDirichlet文字となります。以下の解析には奇素数であれば十分ですが、後続の算術的構成では $d\equiv7\pmod8$ の場合が使われます。
 
 $\Lambda(n)$ は素数冪 $n=p^k$（$k\ge1$）で $\log p$、それ以外で零となるvon Mangoldt関数です。従って $1-\chi_K(n)$ を掛けると、平方非剰余の素数冪を二倍し、平方剰余を消します。さらに剰余類 $1$ に制限します。
 
@@ -35,7 +39,17 @@ $$
 | $10$ | $0$ | $1$ | $-1$ | $0$ |
 | $13$ | $\log13$ | $1$ | $-1$ | $2\log13$ |
 
-法 $q$ の全Dirichlet文字の集合を $\widehat U_q$、その個数を [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi)と書きます。$\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で $n\equiv1\pmod q$ かつ $n\bmod d$ が非零平方非剰余となる整数を取れば、この積は $-1$ です。よってどの $\psi$ に対しても積は非主文字です。一方、$\widehat U_q$ には主文字がちょうど一つあります。この非対称性が主項を一つだけ生みます。
+法 $q$ の全Dirichlet文字の集合を $\widehat U_q$、その個数を [$\varphi(q)$（Eulerのφ関数）](../../NT/NT2/index.md#def-nt2-euler-phi)と書きます。
+
+$\psi\chi_K$ は整数上の積で、法 $qd$ の文字です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で
+
+$$
+n\equiv1\pmod q,\qquad n\bmod d\text{ は非零平方非剰余}
+$$
+
+となる整数を取れば、この積は $-1$ です。よってどの $\psi$ に対しても積は非主文字です。
+
+一方、$\widehat U_q$ には主文字がちょうど一つあります。この非対称性が主項を一つだけ生みます。
 
 ## 2. Dirichlet級数と極の除去
 
@@ -248,7 +262,9 @@ $$
 \end{aligned}
 $$
 
-$E_\eta$ は [Euler積の非零性](../../ANT/ANT3/index.md#thm-ant3-l-euler)と[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)から、$\operatorname{Re}s\ge1$ で非零です。主文字の $1$ も上で確認した積により非零です。従ってその対数微分の有限和である $G_q$ は、この半平面の各点の近傍で正則です。
+$E_\eta$ は [Euler積の非零性](../../ANT/ANT3/index.md#thm-ant3-l-euler)と[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)から、$\operatorname{Re}s\ge1$ で非零です。主文字の $1$ も上で確認した積により非零です。
+
+従ってその対数微分の有限和である $G_q$ は、この半平面の各点の近傍で正則です。
 
 実数 $\sigma>1$ では $D_q(\sigma)$ が実数なので、第一式から $G_q(\sigma)$ も実数です。連続性により $\sigma\downarrow1$ の極限は実数で、$G_q(1)=c_q$ を得ます。
 <!-- proof-end -->
@@ -260,7 +276,15 @@ $
 =\sum_{n\ge1}\left(n^{-1-h}-\int_n^{n+1}u^{-1-h}\,du\right).
 $
 
-$0<h\le1$ では各差は非負で、平均値評価により $2n^{-2}$ 以下です。従って $h\downarrow0$ で項別に極限を取れます。有限和の極限は $\sum_{n=1}^N1/n-\log(N+1)$ なので、$N\to\infty$ で [Euler定数](../../ANT/ANT1/index.md#def-ant1-euler-constant) $\gamma$ を得ます。有理型接続から
+$0<h\le1$ では各差は非負で、平均値評価により $2n^{-2}$ 以下です。従って $h\downarrow0$ で項別に極限を取れます。
+
+最初の $N$ 項の極限は
+
+$$
+\sum_{n=1}^N\frac1n-\log(N+1)
+$$
+
+なので、$N\to\infty$ で [Euler定数](../../ANT/ANT1/index.md#def-ant1-euler-constant) $\gamma$ を得ます。有理型接続から
 
 $
 \zeta(1+h)=h^{-1}+\gamma+O(h).
@@ -329,7 +353,9 @@ $$
 \int_{\mathbb R}\frac{dt}{|(b+it)(b-1+it)|}<\infty
 $$
 
-です。分母は有限区間で非零、無限遠では $t^2$ の大きさを持つので、和と積分を交換できます。[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。
+です。分母は有限区間で非零、無限遠では $t^2$ の大きさを持つので、和と積分を交換できます。
+
+[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel)に $y=x/n$、積分変数 $u=s-1$、縦線実部 $b-1>0$ を代入します。
 
 $$
 \frac1{2\pi i}\int_{(b)}
@@ -353,7 +379,11 @@ $$
 <!-- formal-statement-start -->
 > **定理（重み付き余項変換の零点留数）**
 >
-> 奇素数 $d$、正整数 $q$、$\gcd(d,q)=1$ とする。上で定義した $g_q$ は全平面へ有理型に延長され、$\operatorname{Re}\rho>0$ の各点では高々単純極を持つ。$s=1$ は除去可能であり、$\rho\ne1$ での留数（正則点では零）は
+> 奇素数 $d$、正整数 $q$、$\gcd(d,q)=1$ とする。
+>
+> 上で定義した $g_q$ は全平面へ有理型に延長され、$\operatorname{Re}\rho>0$ の各点では高々単純極を持つ。
+>
+> $s=1$ は除去可能であり、$\rho\ne1$ での留数（$g_q$ が $\rho$ で正則なら零）は
 
 $$
 \operatorname{Res}_{s=\rho}g_q(s)
@@ -391,7 +421,15 @@ $$
 
 分子と分母の符号を同時に反転すれば求める式です。
 
-$s=1$ では [Mellin表示](#thm-rhp2-mellin)から $G_q$ が正則で $G_q(1)=c_q$ です。Taylor展開で $G_q(s)/s=c_q+(G_q'(1)-c_q)(s-1)+O((s-1)^2)$ なので、$g_q$ の極は除去可能で、その値は $G_q'(1)-c_q$ です。$s=0$ は本定理の半平面に含めていません。
+$s=1$ では [Mellin表示](#thm-rhp2-mellin)から $G_q$ が正則で $G_q(1)=c_q$ です。Taylor展開で
+
+$$
+\frac{G_q(s)}s=c_q+(G_q'(1)-c_q)(s-1)+O((s-1)^2)
+$$
+
+となるので、$g_q$ の極は除去可能で、その値は $G_q'(1)-c_q$ です。
+
+$s=0$ は本定理の半平面に含めていません。
 <!-- proof-end -->
 
 例えば実数 $\rho\in(1/2,1)$ で元の文字に位数 $2$ の零点があり、ほかの元の文字も積文字も非零なら、留数は $2/[\varphi(q)\rho(1-\rho)]>0$ です。逆に積文字だけの零点なら負になります。両側に同じ総位数の零点があると留数は零になり、極が消えます。零点が存在しないことと、差の留数が消えることは同値ではありません。
@@ -447,7 +485,23 @@ $d=7,q=3$ のとき $1\le n\le14$ で非零の重みを全て求めよ。
 - ID: RHP2-A1
 
 <!-- solution-start -->
-**詳細解答。** $n\equiv1\pmod3$ の候補は $1,4,7,10,13$ です。$1,10$ は素数冪でないので零です。$4$ は平方剰余なので $1-\chi_K(4)=0$、$7$ は $\chi_K(7)=0$、$13$ は余り $6$ が平方非剰余なので $\chi_K(13)=-1$ です。[重みの定義](#def-rhp2-weight)から非零項は $\lambda_{7,3}(7)=\log7$ と $\lambda_{7,3}(13)=2\log13$ だけです。
+**詳細解答。** $n\equiv1\pmod3$ の候補は $1,4,7,10,13$ です。$1,10$ は素数冪でないので零です。
+
+残りの候補では、法7の平方剰余が $1,2,4$ であることから次の値を得ます。
+
+| $n$ | $\chi_K(n)$ | $1-\chi_K(n)$ |
+|---|---|---|
+| $4$ | $1$ | $0$ |
+| $7$ | $0$ | $1$ |
+| $13$ | $-1$ | $2$ |
+
+[重みの定義](#def-rhp2-weight)から非零項は
+
+$$
+\lambda_{7,3}(7)=\log7,\qquad \lambda_{7,3}(13)=2\log13
+$$
+
+だけです。
 <!-- solution-end -->
 
 <a id="ex-rhp2-a2"></a>
@@ -523,7 +577,9 @@ $q=4,d=7$ とする。法 $4$ の二文字を $\psi_0,\psi_1$ とし、積文字
 <!-- solution-start -->
 **詳細解答。** $n=5$ は $1\pmod4$、法 $7$ では平方非剰余 $5$ です。両文字とも $\psi_j(5)=1$ なので $\psi_j(5)\chi_K(5)=-1$ です。$5$ は $28$ と互いに素であり、主文字なら値 $1$ のはずです。従って両方とも非主文字です。
 
-[文字平均表示](#prop-rhp2-dirichlet-series)には主文字 $\psi_0$ の $-L'/L$ だけが単純極を持って現れ、その留数は[A3の計算](#ex-rhp2-a3)で $1$ です。他は[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $1$ で正則です。$\varphi(4)=2$ で割るので留数は $1/2$ です。
+[文字平均表示](#prop-rhp2-dirichlet-series)には主文字 $\psi_0$ の $-L'/L$ だけが単純極を持って現れ、その留数は[A3の計算](#ex-rhp2-a3)で $1$ です。
+
+他は[RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)により $1$ で正則です。$\varphi(4)=2$ で割るので留数は $1/2$ です。
 <!-- solution-end -->
 
 <a id="ex-rhp2-b2"></a>
@@ -580,7 +636,21 @@ $0<a<\beta<1<b$、$T>|\gamma|$ とする。有限長方形の境界に極がな�
 <!-- solution-start -->
 **詳細解答。** まず [Mellin表示](#thm-rhp2-mellin)から $H_x(s)=x^{s-1}[\varphi(q)^{-1}(s-1)^{-2}+G_q(s)/(s(s-1))]$ です。$h=s-1$ と置いて $x^h=1+h\log x+O(h^2)$、$G_q(1+h)=c_q+O(h)$ を代入すると、$h^{-1}$ の係数は $\log x/\varphi(q)+c_q$ です。
 
-$\rho$ では $H_x-x^{s-1}g_q$ は正則です。その差は $x^{s-1}[\varphi(q)^{-1}(s-1)^{-2}+c_q/(s-1)]$ だからです。従って $\rho$ での留数は $x^{\rho-1}A$ です。$D_q$ は絶対収束域で実係数を持つため $D_q(\bar s)=\overline{D_q(s)}$ で、有理型関数としても一致します。$G_q,g_q$ も同じ対称性を持ち、共役点の留数は $\bar A$ です。
+$\rho$ では $H_x-x^{s-1}g_q$ は正則です。その差は
+
+$$
+x^{s-1}\left[\frac{1}{\varphi(q)(s-1)^2}+\frac{c_q}{s-1}\right]
+$$
+
+だからです。従って $\rho$ での留数は $x^{\rho-1}A$ です。
+
+$D_q$ は絶対収束域で実係数を持つため
+
+$$
+D_q(\bar s)=\overline{D_q(s)}
+$$
+
+であり、有理型接続の一意性から全平面でも成立します。$G_q,g_q$ も同じ対称性を持ち、複素共役 $\bar\rho$ における留数は $\bar A$ です。
 
 二点の寄与の和は
 
