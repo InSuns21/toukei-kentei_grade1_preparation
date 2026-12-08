@@ -1,0 +1,24 @@
+id: RFL1
+title: "Ricciフロー・定曲率空間・積計量・スケール"
+volume: foundations
+status: supplementary
+prerequisites: [RCG8]
+official_scope: []
+learning_objectives:
+  - 計量の時間微分とRicci曲率を区別し発展方程式を説明できる
+  - Einstein計量から定数倍解を導出し球面の消滅時刻と負曲率の拡大を計算できる
+  - 積の曲率の縮約から直積解を証明し円柱の方向別曲率を計算できる
+  - 放物スケール変換を導出し特異時刻近くの曲率と時間を正規化できる
+definitions:
+  - { id: RFL1-DEF-01, name: "非正規化 Ricci フロー" }
+  - { id: RFL1-DEF-02, name: "Einstein 計量" }
+theorems:
+  - { id: RFL1-PROP-01, name: "Einstein 計量からの定数倍解" }
+  - { id: RFL1-PROP-02, name: "Ricci フローの直積解" }
+  - { id: RFL1-PROP-03, name: "Ricci フローの放物スケール変換" }
+canonical_examples: [丸い球面, 負の定断面曲率空間, Euclid空間, 縮小円柱]
+problem_patterns: [RFL1-A01, RFL1-A02, RFL1-A03, RFL1-A04, RFL1-B01, RFL1-B02, RFL1-B03, RFL1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
