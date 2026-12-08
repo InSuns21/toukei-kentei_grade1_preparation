@@ -149,7 +149,7 @@ $$
 
 本節では Rubinstein v2 §III.1 の Q1–Q4 を次の形で引用します。零点を $\rho=\beta+it$（$\beta,t$ は実数）と表し、$\sigma$ は一般の複素変数の実部とします。導手は[原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)を与える最小の法です。$\varphi(l)$ は[Eulerのトーシェント関数](../../NT/NT2/index.md#def-nt2-euler-phi)、$(b,l)$ は最大公約数、$\ll$ と $O$ は絶対値を定数倍で抑える記号です。添字を付けた場合はそのパラメータへの依存を許します。定数は一様で、これらの深い解析的定理自体の証明はここでは行いません。
 
-- Q1（Landau–Page 型零点不存在領域）：法 $l\ge2$ の文字の $L$ 関数の族には $\beta>1-c_1/\log(l(|t|+3))$ に高々一つの例外があり、その場合は実非主文字の単純実零点 $\beta_1$ で、$1-\beta_1\gg1/l$。共通の法へ誘導しても正の半平面で零点は保存されます。
+- Q1（Landau–Page 型零点不存在領域）：法 $l\ge2$ の文字の $L$ 関数の族には $\beta\ge1-c_1/\log(l(|t|+3))$ に高々一つの例外があり、その場合は実非主文字の単純実零点 $\beta_1$ で、$1-\beta_1\gg1/l$。共通の法へ誘導しても正の半平面で零点は保存されます。
 - Q2（Thorner–Zaman の相対誤差付き算術級数素数定理）：$l\ge2$、$(b,l)=1$、$v\ge l^{12}$ として、素数の対数重み付き和は
 
 $$
@@ -429,7 +429,13 @@ $$
 
 この項は $O(Y^{3\epsilon/4})$、第二項は指数的に小さく、第三項は $O(Y^{-J}\log Y)$。従って十分大な $Y$ で $Y^J|T_\chi(Z)|\le Y^\epsilon$。
 
-また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。よって $|T_\chi(w)|\ll1$。Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。すると
+また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。よって $|T_\chi(w)|\ll1$。Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。具体的には Q2 と素数冪の余剰寄与から、ある $c>0$ について
+
+$$
+\psi_1(v)=v+O\bigl(v e^{-c\sqrt{\log v}}\bigr)
+$$
+
+となります。部分和公式にこの式を代入すれば、主項の積分は $\int_1^w du/u=\log w$、誤差の積分は $u=e^t$ により $\int_0^\infty e^{-c\sqrt t}dt<\infty$ で抑えられます。従って係数1の評価が得られます。すると
 
 $$
 |c_\chi|\le1000\log\log Q+O(1)
@@ -886,7 +892,14 @@ F(s)=-\frac{\zeta'(s)}{s(s-1)\zeta(s)}
 -\frac1{(s-1)^2}+\frac{1+\gamma}{s-1}.
 $$
 
-$s=1$ の二重極と単純極は第1節と同じ Laurent 展開で相殺します。他の正の半平面の極はζの零点 $\rho$ に由来します。局所的に $\zeta(s)=(s-\rho)^\ell h(s)$（$h$ は正則、$h(\rho)\ne0$）と書けるので、[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue) の計算と同じく
+$s=1$ では、第1節の Laurent 展開に $h=s-1$ を代入し、$1/s=1-h+O(h^2)$ と展開すると
+
+$$
+-\frac{\zeta'(s)}{s(s-1)\zeta(s)}
+=\frac1{h^2}-\frac{1+\gamma}{h}+O(1).
+$$
+
+従って $F$ の二重極と単純極は相殺します。他の正の半平面の極はζの零点 $\rho$ に由来します。局所的に $\zeta(s)=(s-\rho)^\ell h(s)$（$h$ は正則、$h(\rho)\ne0$）と書けるので、[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue) の計算と同じく
 
 $$
 \frac{\zeta'(s)}{\zeta(s)}
@@ -1139,7 +1152,7 @@ $$
 0\le(a/r-b)_+-(a/r-w)_+\le\Delta.
 $$
 
-$r>a/b$ では両方とも0です。係数は $2\Lambda(r)$ 以下なので [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) により和の差は $O(x\Delta)$。主項は $\mu a\log(a/w)+aC_i$ であり、$aC_i$ は不変です。残る差は
+$r>a/b$ では両方とも0です。係数は $2\Lambda(r)$ 以下なので [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と [素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error) から第2節で得た $\psi_1(v)=O(v)$ により和の差は $O(x\Delta)$。主項は $\mu a\log(a/w)+aC_i$ であり、$aC_i$ は不変です。残る差は
 
 $$
 \mu a|\log(w/b)|=\mu a\log(1+\Delta/b)
