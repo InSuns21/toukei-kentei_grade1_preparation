@@ -1,0 +1,26 @@
+id: "RHP3"
+title: "Landauの符号定理と片側零点判定"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP2, ANT4]
+official_scope: []
+learning_objectives:
+  - 非負積分の収束横座標と境界の特異性をTaylor展開から証明できる
+  - 片側Landau補題の留数条件と単純極条件の役割を説明できる
+  - 二次捻りの個数評価から任意の有限高さで補助素数を選べる
+  - 余項の片側評価と零点位数の差から零点不存在を導出できる
+  - 整数上の評価を実数上へ拡張し指数の余裕を会計できる
+definitions:
+  - { id: RHP3-DEF-01, name: "非負積分の収束横座標" }
+theorems:
+  - { id: RHP3-THM-01, name: "非負積分の収束境界の特異性" }
+  - { id: RHP3-THM-02, name: "片側Landau補題" }
+  - { id: RHP3-THM-03, name: "二次捻りによる有限高さの零点分離" }
+  - { id: RHP3-THM-04, name: "片側余項上界による零点不存在判定" }
+  - { id: RHP3-PROP-01, name: "余項の整数評価から実数評価への拡張" }
+canonical_examples: ["指数関数の収束境界", "負留数と二重極の反例", "法8での個数指数", "整数から実数への指数吸収"]
+problem_patterns: [RHP3-A1, RHP3-A2, RHP3-A3, RHP3-A4, RHP3-B1, RHP3-B2, RHP3-B3, RHP3-B4, RHP3-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
