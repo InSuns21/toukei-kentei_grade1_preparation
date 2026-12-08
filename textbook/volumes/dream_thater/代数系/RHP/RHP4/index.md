@@ -6,7 +6,15 @@
 
 ## 1. 平滑化和と中心化
 
-[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。以下 $\chi$ は原始Dirichlet文字で、法1の文字を $1$ とします。和から極に由来する項と一次の定数項を引き、零点の影響を取り出します。
+[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。
+
+$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。
+
+以下 $\chi$ は[原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)で、法1の文字を $1$ とします。
+
+$L(s,\chi)$ は[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)（法1では $\zeta(s)$）、$L'(s,\chi)$ は文字を固定して複素変数 $s$ について微分したものです。
+
+和の添字 $r$ は正整数を走り、$\log$ は自然対数です。和から極に由来する項と一次の定数項を引き、零点の影響を取り出します。
 
 <a id="def-rhp4-centered-sum"></a>
 
@@ -33,7 +41,23 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp4-centered-sum -->
-**定義の確認**。 法1の文字では $y=3$ のとき、$r=2$ の項だけが非零なので $S_1(3)=\tfrac12\log2$、従って $G(3)=\tfrac12\log2-3\log3+3(1+\gamma)$ です。法3の非自明な原始文字 $\chi$ なら $\chi(2)=-1$ なので $S_\chi(3)=-\tfrac12\log2$、$G_\chi(3)=-\tfrac12\log2+3c_\chi$ です。後者の $c_\chi$ は境界非零性によって有限であり、極のない文字に $y\log y$ を引く必要はありません。
+**定義の確認**。 法1の文字はすべての整数で値1です。法3の非主文字 $\chi$ は剰余類1, 2, 0でそれぞれ値1, -1, 0を取ります。法3は素数なので、真の約数は1だけです。$\chi(2)=-1$ であるため法1から誘導されず、原始です。
+
+$y=3$ では $r=1$ の von Mangoldt 関数は零、$r=3$ の重みは $3/3-1=0$ です。従って残る $r=2$ の係数を代入して
+
+$$
+S_1(3)=\tfrac12\log2,\qquad
+S_\chi(3)=-\tfrac12\log2.
+$$
+
+中心化の定義に戻ると
+
+$$
+G(3)=\tfrac12\log2-3\log3+3(1+\gamma),
+\qquad G_\chi(3)=-\tfrac12\log2+3c_\chi.
+$$
+
+後者の $c_\chi$ は[境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary)によって有限であり、極のない文字に $y\log y$ を引く必要はありません。
 <!-- definition-example-end -->
 
 実際、$\psi_\chi(u)=\sum_{r\le u}\Lambda(r)\chi(r)$、$\delta_\chi=\mathbf1_{\chi=1}$ と置くと、各 $r\le y$ で $y\int_r^y u^{-2}du=y/r-1$ です。有限和を積分へ戻して
@@ -42,7 +66,13 @@ $$
 S_\chi(y)=y\int_1^y\psi_\chi(u)\frac{du}{u^2}.
 $$
 
-古典的な素数分布の評価を後で示すと、$\psi_\chi(u)-\delta_\chi u$ を $u^{-2}$ 倍した積分は絶対収束します。$\sigma>1$ で項別積分すれば
+古典的な素数分布の評価を後で示すと、$\psi_\chi(u)-\delta_\chi u$ を $u^{-2}$ 倍した積分は絶対収束します。実変数 $\sigma>1$ を固定します。$\sum_r\Lambda(r)r^{-\sigma}$ が収束するため、各項の積分
+
+$$
+\int_r^\infty u^{-\sigma-1}du=\frac{r^{-\sigma}}{\sigma}
+$$
+
+を足す操作は絶対収束します。[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)（法1は ζ の対数微分）と $\int_1^\infty u^{-\sigma}du=1/(\sigma-1)$ から
 
 $$
 \int_1^\infty(\psi_\chi(u)-\delta_\chi u)u^{-\sigma-1}du
@@ -58,7 +88,13 @@ $$
 
 この積分表示の収束と一様性は第3節で正当化します。ここで $G$ は $y$ を掛けた規格化であり、RHP2 の $R_q$ とは異なります。
 
-奇素数 $q,d$ は異なり、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ とします。$\chi_q,\chi_d$ を Legendre 記号、$\eta=\chi_q\chi_d$ とします。互いに素な法の原始文字の積なので $\eta$ は原始非自明です。
+奇素数 $q,d$ は異なり、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ とします。
+
+$\chi_q,\chi_d$ を各法の[Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)、$\eta=\chi_q\chi_d$ を点ごとの積とします。
+
+Legendre 記号は、法を割る整数で0、非零平方で1、それ以外で -1 となる二次文字です。各文字は素数法の非主文字なので原始です。
+
+中国剰余定理で法 $qd$ の単数群は二つの素数法の単数群の積になります。$\eta$ は両方の成分で非自明なので、法1、法 $q$、法 $d$ のいずれからも誘導されず原始非自明です。
 
 平方剰余を $q$ で、平方非剰余を $d$ で選び、二つの二次文字を同時に使う余項を作ります。
 
@@ -82,7 +118,33 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp4-two-twist-remainder -->
-**定義の確認**。 $q=3,d=23,y=8$ では合同条件がすべて成立します。$r=2,4,8$ は法23の平方、$r=3$ も法23の平方なので第二因子が零です。$r=5$ は法3で非平方なので第一因子が零です。$r=7$ は法3で平方、法23で非平方なので二因子はともに2です。従って $S_{3,23}(8)=4\log7/7$、$R_{3,23}(8)=4\log7/7-8\log8+8(1+\gamma+c_{\chi_3}-c_{\chi_{23}}-c_\eta)$ です。三つの文字はいずれも原始非自明で定数項は有限です。
+**定義の確認**。 $q=3,d=23,y=8$ と取ります。3, 23 は異なる奇素数で、
+
+$$
+3\equiv3\pmod8,\quad 23\equiv7\pmod{16},\quad 3\mid24
+$$
+
+が成立します。法23の非零平方は $j=1,\ldots,11$ の $j^2$ の余りを取ればすべて得られます（残りの非零元はそれらの負元です）。
+
+$$
+\{1,2,3,4,6,8,9,12,13,16,18\}.
+$$
+
+従って、素数冪 $r=2,3,4,8$ は法23の平方なので第二因子が零です。$r=5$ は法3で非平方なので第一因子が零です。残る $r=7$ は法3で平方、法23で非平方なので二因子はともに2です。それ以外は $\Lambda(r)=0$ です。ゆえに
+
+$$
+S_{3,23}(8)=4\log7(8/7-1)=4\log7/7.
+$$
+
+$$
+\begin{aligned}
+R_{3,23}(8)
+&=4\log7/7-8\log8\\
+&\quad+8(1+\gamma+c_{\chi_3}-c_{\chi_{23}}-c_\eta).
+\end{aligned}
+$$
+
+三つの文字は直前の原始性の論証を満たし、定数項は有限です。
 <!-- definition-example-end -->
 
 四項へ展開すると $S_{q,d}=S_1+S_{\chi_q}-S_{\chi_d}-S_\eta$ です。定数項も同じ符号で組み合わせて
@@ -99,9 +161,9 @@ $$
 
 ### 引用する古典的入力
 
-本節では Rubinstein v2 §III.1 の Q1–Q4 を次の形で引用します。定数は一様で、$\Lambda$ の上界と異なり、これらの深い解析的定理自体の証明はここでは行いません。
+本節では Rubinstein v2 §III.1 の Q1–Q4 を次の形で引用します。零点を $\rho=\beta+it$（$\beta,t$ は実数）と表し、$\sigma$ は一般の複素変数の実部とします。導手は[原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)を与える最小の法です。$\varphi(l)$ は[Eulerのトーシェント関数](../../NT/NT2/index.md#def-nt2-euler-phi)、$(b,l)$ は最大公約数、$\ll$ と $O$ は絶対値を定数倍で抑える記号です。添字を付けた場合はそのパラメータへの依存を許します。定数は一様で、これらの深い解析的定理自体の証明はここでは行いません。
 
-- Q1（Landau–Page 型零点不存在領域）：法 $l\ge2$ の文字の $L$ 関数の族には $\beta>1-c_1/\log(l(|t|+3))$ に高々一つの例外があり、その場合は実非主文字の単純実零点 $\beta_1$ で、$1-\beta_1\gg1/l$。共通の法へ誘導しても正の半平面で零点は保存されます。
+- Q1（Landau–Page 型零点不存在領域）：法 $l\ge2$ の文字の $L$ 関数の族には $\beta\ge1-c_1/\log(l(|t|+3))$ に高々一つの例外があり、その場合は実非主文字の単純実零点 $\beta_1$ で、$1-\beta_1\gg1/l$。共通の法へ誘導しても正の半平面で零点は保存されます。
 - Q2（Thorner–Zaman の相対誤差付き算術級数素数定理）：$l\ge2$、$(b,l)=1$、$v\ge l^{12}$ として、素数の対数重み付き和は
 
 $$
@@ -119,7 +181,7 @@ $$
 - Q3（Montgomery の零点密度評価の弱い形）：導手が $Q$ 以下の原始文字で、$\beta>1-1/400,\ |t|\le Q$ に零点を持つものの個数は $O(Q^{1/4})$。
 - Q4（零点不存在長方形内の対数微分）：原始非自明文字の導手が $Q$ 以下で Q3 の領域に零点がないなら、$0<\omega<1/400$ を固定し、$\sigma\ge1-1/400+\omega,\ |t|\le Q-1$ で $|L'/L(\sigma+it,\chi)|\ll_\omega\log Q$。
 
-ここで導手は [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)を与える最小の法です。$\ll$ と $O$ は絶対値を定数倍で抑える記号で、添字を付けた場合はそのパラメータへの依存を許します。Q2 の出典は [Thorner–Zaman, Refinements to the prime number theorem for arithmetic progressions, Corollary 1.4](https://arxiv.org/abs/2108.10878)、Q3 は Montgomery, Topics in Multiplicative Number Theory, Theorem 12.2、Q4 は Titchmarsh §3.9 および Montgomery–Vaughan Lemma 6.3 です（v2 の引用に従う）。
+Q1 と Q2 の例外は同じ零点不存在領域（Thorner–Zaman の導入部の定数 $c_1=1/13$）で判定します。Q2 の出典は [Thorner–Zaman, Refinements to the prime number theorem for arithmetic progressions, Corollary 1.4・Remark 1.5](https://arxiv.org/abs/2108.10878)、Q3 は Montgomery, Topics in Multiplicative Number Theory, Theorem 12.2、Q4 は Titchmarsh §3.9 および Montgomery–Vaughan Lemma 6.3 です（v2 の引用に従う）。
 
 <a id="thm-rhp4-estimate-b"></a>
 
@@ -198,7 +260,13 @@ $$
 A_b'(v)=\frac{1-\chi_1(b)v^{\beta_1-1}}{\varphi(l)}.
 $$
 
-これは $\chi_1(b)=1$ の場合に単調増加し、それ以外は $1/\varphi(l)$ 以上 $2/\varphi(l)$ 以下です。例外項の符号が正のとき、$h=1-\beta_1>0$ とおくと $A_b(U)\le U A_b'(U)$ です。
+これは $\chi_1(b)=1$ の場合に単調増加し、それ以外は $1/\varphi(l)$ 以上 $2/\varphi(l)$ 以下です。$\chi_1(b)=1$（例外項を主項から引く場合）には、$h=1-\beta_1>0$ とおくと
+
+$$
+A_b(U)=\frac{U-U^{\beta_1}/\beta_1}{\varphi(l)}
+\le\frac{U-U^{\beta_1}}{\varphi(l)}
+=U A_b'(U).
+$$
 
 また $\log(U/2)\ge\frac12\log U$ より、$1-e^{-v}$ の凹性を用いて
 
@@ -212,7 +280,7 @@ $$
 I_b\ge U A_b'(U)/(4\log U).
 $$
 
-符号が負または例外がない場合も
+$\chi_1(b)=-1$ または例外がない場合も
 
 $$
 A_b(U)\ll U/\varphi(l),\qquad I_b\gg U/(\varphi(l)\log U)
@@ -228,7 +296,7 @@ $$
 
 が十分大な $Y$ で成立します。最後は $\log l_0/\log U\le4/(\log Y)^2$ によります。
 
-次に奇平方自由整数 $1<s\le Z^2$、$(s,l_0)=1$ を固定します。平方自由とは素因数の指数がすべて1以下であることです。$(p/s)$ は Jacobi 記号（各素因数に対する Legendre 記号の積）とします。法 $l=l_0s$ に細分化して上の候補数公式を適用します。この範囲では $\log l\le\log l_0+800J\log Y$ なので $\log U/\log l\gg(\log Y)^2$、特に $\sqrt U\ge l^{12}$。任意の固定 $K>0$ に対して $k_*\ll_K Y^{-K-2}$ です。
+次に奇平方自由整数 $1<s\le Z^2$、$(s,l_0)=1$ を固定します。平方自由とは素因数の指数がすべて1以下であることです。$(p/s)$ は [Jacobi 記号](../../NT/NT3/index.md#def-nt3-jacobi)（各素因数に対する Legendre 記号の積）とします。法 $l=l_0s$ に細分化して上の候補数公式を適用します。この範囲では $\log l\le\log l_0+800J\log Y$ なので $\log U/\log l\gg(\log Y)^2$、特に $\sqrt U\ge l^{12}$。任意の固定 $K>0$ に対して $k_*\ll_K Y^{-K-2}$ です。
 
 中国剰余定理で $b\equiv a_0\pmod{l_0}$ の各類の $s$ 成分が独立に走るので、$\sum_b(b/s)=0$。例外項も $\sum_b(b/s)\chi_1(b)=0$ なら消えます。これが非零なのは、$\chi_1$ の $s$ 成分が二次文字 $(\cdot/s)$ と一致する場合だけです（有限群の[指標の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality)）。この場合 $\sum_b\chi_1(b)=0$ なので、候補数の主項全体では例外項が消えます。
 
@@ -304,8 +372,14 @@ $$
 \sum_{p\in\mathcal P}|W(y,p)|^2\ll y\log y\,|\mathcal P|.
 $$
 
-**区間全体で良い素数を残す。** $W$ は $y$ の連続区分線形関数で、整数端点を除く導関数は
-$W'(y,p)=\sum_{y<r\le Z}\Lambda(r)\kappa(r)(r/p)/r$ です。$yW'$ に上の二乗平均を適用できます（係数を $r>y$ に制限するだけ）ので $\sum_p|W'(y,p)|^2\ll |\mathcal P|\log y/y$。
+**区間全体で良い素数を残す。** 素数 $p$ と打切り $Z$ を固定し、実変数 $y$ を動かします。$W$ は連続区分線形関数なので絶対連続です。各項の $\min(1,y/r)$ は $y<r$ で傾き $1/r$、$y>r$ で傾き0となります。整数端点を除いて
+
+$$
+W'(y,p)=\frac{\partial W}{\partial y}(y,p)
+=\sum_{y<r\le Z}\frac{\Lambda(r)\kappa(r)(r/p)}r.
+$$
+
+$yW'$ に上の二乗平均を適用できます（係数を $r>y$ に制限するだけ）ので $\sum_p|W'(y,p)|^2\ll |\mathcal P|\log y/y$。
 
 区間 $I=[V,\min(2V,Y^J)]$ を取り、積分した導関数に Cauchy–Schwarz を使えば
 
@@ -329,14 +403,28 @@ G_\chi(w+h)-G_\chi(w)=-h T_\chi(w)+
 \sum_{w<r\le w+h}\Lambda(r)\chi(r)((w+h)/r-1).
 $$
 
-後者の絶対値は $(h+1)h\log(2w)/w$ 以下です。一方 [逆数重み付きPerron反転](../RHP2/index.md#prop-rhp2-perron) を文字付き級数に適用すると
+後者の絶対値は $(h+1)h\log(2w)/w$ 以下です。一方、[一次平滑化の反転核](../../ANT/ANT7/index.md#lem-ant7-perron-kernel) を文字付き級数に適用します。[RHP2の逆数重み付きPerron反転の証明](../RHP2/index.md#prop-rhp2-perron) と同じく、実部2の縦線では絶対収束するので和と積分を交換できます。積分変数を $u=s-1$ とすると
+
+$$
+\begin{aligned}
+\frac1{2\pi i}\int_{2-i\infty}^{2+i\infty}
+\frac{(y/r)^s}{s(s-1)}\,ds
+&=\frac{y/r}{2\pi i}
+\int_{1-i\infty}^{1+i\infty}
+\frac{(y/r)^u}{u(u+1)}\,du\\
+&=(y/r)\max(1-r/y,0)\\
+&=\max(y/r-1,0).
+\end{aligned}
+$$
+
+従って
 
 $$
 G_\chi(y)-yc_\chi=\frac1{2\pi i}\int_{2-i\infty}^{2+i\infty}
 -\frac{L'}{L}(s,\chi)\frac{y^s}{s(s-1)}ds.
 $$
 
-高さ $Q/2$ までを $\sigma_1=1-1/400+\omega$ へ移します（$Q\ge4$、$0<\omega\le1/800$）。$s=1$ の留数は $-yc_\chi$ なので左辺の補正と相殺します。新縦線上で
+高さ $Q/2$ までを $\sigma_1=1-1/400+\omega$ へ移します（$Q\ge4$、$0<\omega\le1/800$）。$s=1$ の留数は $-yc_\chi$ なので左辺の補正と相殺します。実際、$L(1,\chi)\ne0$ で $y^s/s$ は $s=1$ で正則ですから、積分核に $s-1$ を掛けて $s=1$ を代入すると $-yL'(1,\chi)/L(1,\chi)=-yc_\chi$ です。新縦線上で
 $(w+h)^s-w^s=w^s\int_0^\nu s(1+u)^{s-1}du$
 を用いると、絶対値は $O(\nu |s|w^{\sigma_1})$。Q4 と $1/|s-1|$ の高さ方向積分 $O_\omega(\log Q)$ から差の縦線部分は $O_\omega(\nu w^{\sigma_1}(\log Q)^2)$。横線は $|s(s-1)|\gg Q^2$、長さ $O(1)$、$|y^s|\ll w^2$、残した縦線は絶対収束域の対数微分の上界と $\int_{Q/2}^\infty t^{-2}dt=2/Q$ を使い、合わせて $O_\omega(w^2\log Q/Q)$。差商を $h$ で割れば
 
@@ -347,9 +435,29 @@ $$
 +\frac{(\nu w+1)\log(2w)}w .
 $$
 
-$Y^{\epsilon/6}\le\log Q\le Y^{\epsilon/4}$ の場合、$w=Z=Y^{400J}$、$\nu=Y^{-2J}$、$\omega=\epsilon/(1600J)$ と置きます。第一項に $Y^J$ を掛けたものは $O(Y^{\epsilon/2+\epsilon/4})$、第二項は指数的に小さく、第三項は $O(Y^{-J}\log Y)$。従って十分大な $Y$ で $Y^J|T_\chi(Z)|\le Y^\epsilon$。
+$Y^{\epsilon/6}\le\log Q\le Y^{\epsilon/4}$ の場合、$w=Z=Y^{400J}$、$\nu=Y^{-2J}$、$\omega=\epsilon/(1600J)$ と置きます。第一項に $Y^J$ を掛けると、$400J\omega=\epsilon/4$ なので
 
-また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。よって $|T_\chi(w)|\ll1$。Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。すると
+$$
+Y^J(\log Q)^2 Z^{-1/400+\omega}
+\le Y^{J+\epsilon/2-J+\epsilon/4}
+=Y^{3\epsilon/4}.
+$$
+
+この項は $O(Y^{3\epsilon/4})$、第二項は指数的に小さく、第三項は $O(Y^{-J}\log Y)$。従って十分大な $Y$ で $Y^J|T_\chi(Z)|\le Y^\epsilon$。
+
+また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。
+
+よって $|T_\chi(w)|\ll1$。
+
+Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。
+
+具体的には Q2 と[素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error)から、ある $c>0$ について
+
+$$
+\psi_1(v)=v+O\bigl(v e^{-c\sqrt{\log v}}\bigr)
+$$
+
+となります。部分和公式にこの式を代入すれば、主項の積分は $\int_1^w du/u=\log w$、誤差の積分は $u=e^t$ により $\int_0^\infty e^{-c\sqrt t}dt<\infty$ で抑えられます。従って係数1の評価が得られます。すると
 
 $$
 |c_\chi|\le1000\log\log Q+O(1)
@@ -407,7 +515,7 @@ $$
 
 Rubinstein v2 §III.2 の Z1–Z3 を使います。以下の零点は臨界帯内にあり、重複度を数えます。$\chi$ は導手 $N$ の原始文字（$N=1$ も含む）です。
 
-- Z1：$\beta>1-c_4/\log(N(|t|+2))$ で零点があるなら実非主文字の実零点に限る。
+- Z1：$\rho=\beta+it$ に対し $\beta>1-c_4/\log(N(|t|+2))$ で零点があるなら実非主文字の実零点に限る。
 - Z2：$|\operatorname{Im}\rho-t|\le1$ にある零点の個数は $O(\log(N(|t|+2)))$。
 - Z3：$2\le T\le u$ で次の打切り明示公式が成立する。
 
@@ -420,7 +528,7 @@ $$
 \end{aligned}
 $$
 
-Z1–Z3 は Montgomery–Vaughan, Multiplicative Number Theory I, Theorems 11.3, 10.17, 12.5, 12.10 および Corollary 12.11 後の議論から v2 が引用した形です。明示公式とは素数冪の和を零点の寄与に分解する等式です。Q1–Q4 と同じく、ここではこれらを外部の古典定理として使用します。
+Z1–Z3 は Montgomery–Vaughan, Multiplicative Number Theory I, Theorems 11.3, 10.17, 12.5, 12.10 および Corollary 12.11 後の議論から v2 が引用した形です。明示公式とは素数冪の和を零点の寄与に分解する等式です。$\psi_\chi$ と $\delta_\chi$ は第1節の定義（それぞれ文字付き素数冪和と法1の指示関数）を用います。Q1–Q4 と同じく、ここではこれらを外部の古典定理として使用します。
 
 <a id="thm-rhp4-estimate-c"></a>
 
@@ -504,7 +612,7 @@ $$
 \qquad(v+\lambda)^2\le4v^2.
 $$
 
-第1節の積分表示に代入し $u=e^v$ と変数変換すると
+第1節の積分表示に代入します。$u=e^v$ は $v\ge V=\log y$ で単調増加し、$du=e^v\,dv=u\,dv$ なので、$\psi_\chi(u)-\delta_\chi u$ の評価に含まれる因子 $u$ と合わせて $u\cdot u^{-2}du=dv$ になります。従って
 
 $$
 \frac{|G_\chi(y)|}{y}
@@ -522,7 +630,13 @@ $e^{-(c'/4)V^{39/100}}\int_0^\infty v^2e^{-(c'/4)v^{39/100}}dv$
 
 これから $\epsilon$ を固定し $x$ を十分大きく取ります。$n$ は $x^{2+8\epsilon}\le n\le2x^{2+8\epsilon}$ を満たす2の冪、$N_0=4n$ とします。この範囲に2の冪が一つ以上存在するのは、隣り合う2の冪の比が2だからです。
 
-奇数の剰余類を符号 $\pm1$ で同一視した群 $H=(\mathbb Z/N_0\mathbb Z)^\times/\{1,-1\}$ を用います。$N_0$ の単数群の位数は $2n$、$\{1,-1\}$ は位数2なので $|H|=n$ です。奇数 $r$ の属する類を $[r]$ と表します。列は $H$ の元、行は $\chi_q(r)$ の値が $-1,1$ のどちらかで区別します。各素数冪には非負の係数があり、表の一つのセルへ寄与します。
+奇数の剰余類を符号 $\pm1$ で同一視した群 $H=(\mathbb Z/N_0\mathbb Z)^\times/\{1,-1\}$ を用います。
+
+$(\mathbb Z/N_0\mathbb Z)^\times$ は[単数群](../../NT/NT2/index.md#def-nt2-unit-group)です。$N_0$ は2の冪なので奇数の剰余類がちょうど単数となり、符号同一視の後も乗法が定まります。
+
+$N_0$ の単数群の位数は $2n$、$\{1,-1\}$ は位数2なので $|H|=n$ です。
+
+奇数 $r$ の属する類を $[r]$ と表します。列は $H$ の元、行は $\chi_q(r)$ の値が $-1,1$ のどちらかで区別します。各素数冪には非負の係数があり、表の一つのセルへ寄与します。
 
 <a id="def-rhp4-weight-table"></a>
 
@@ -545,7 +659,18 @@ $$
 > と定める。和は上記の奇素数冪全体について取る。
 <!-- formal-statement-end -->
 
-正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。$q,d\equiv3\pmod4$ と $d\equiv-1\pmod q$ に[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)を使うと $\chi_d(q)=-(d/q)=-(-1/q)=1$。また $d\equiv7\pmod8$ なので $\chi_d(2)=1$。従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
+正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。
+
+$q,d\equiv3\pmod4$ かつ $d\equiv-1\pmod q$ です。[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)と[平方剰余の第一補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)を順に適用すると、
+
+$$
+\chi_d(q)=-\left(\frac{d}{q}\right)
+=-\left(\frac{-1}{q}\right)=1.
+$$
+
+また $d\equiv7\pmod8$ です。[平方剰余の第二補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $\chi_d(2)=1$ を得ます。
+
+従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
 
 <!-- definition-example-start: def-rhp4-weight-table -->
 **定義の確認**。 $q=3,d=23,n=2,t=[1]$ とします。合同条件は
@@ -556,13 +681,13 @@ $$
 
 です。法8の単数は $1,3,5,7$、符号で同一視すると $[1]=\{1,7\}$ と $[3]=\{3,5\}$ の二列です。
 
-$p=5$ は法3で非平方、法23でも非平方です。法23の非零平方は
+$p=5$ は法3で非平方、第1節の法23の非零平方一覧にもないので $\chi_3(5)=\chi_{23}(5)=-1$ です。
 
-$$
-\{1,2,3,4,6,8,9,12,13,16,18\}
-$$
+[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から両方の文字は $5^2$ で値1になります。また $\chi_3(23)=-1$、$\chi_{23}(23)=0$ です。
 
-だからです。従って各冪の行・列・係数は次の通りです。
+列は $t=[1]$ なので $5\equiv-3$、$25\equiv1$、$23\equiv-1$（法8）の同一視で判定します。
+
+これらを定義の三つの式へ代入すると、各冪の行・列・係数は次の通りです。
 
 | 冪 | 行 | 列 | 係数 |
 | --- | --- | --- | --- |
@@ -585,7 +710,15 @@ $$
 P(a,w,t)=\sum_i w_i S_i(a/w_i)
 $$
 
-です。以下 $a/w_i\ge1$ とします。$\widehat H$ を $H$ の指標全体とすると、[指標の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality) により、奇数で $q$ を割らない $r$ に対し
+です。以下 $a/w_i\ge1$ とします。$\widehat H$ を $H$ の指標（乗法を複素数の乗法へ写す準同型）全体とします。これは法 $4n$ の文字のうち $\xi(-1)=1$ のものと対応します。[指標の直交関係](../../ANT/ANT3/index.md#thm-ant3-orthogonality) を群 $H$ に適用すれば、列の指示関数は
+
+$$
+\mathbf1_{t[r]=s}
+=\frac1n\sum_{\xi\in\widehat H}
+\overline{\xi(t^{-1}s)}\xi([r]).
+$$
+
+奇数で $q$ を割らない素数冪 $r$ では $\chi_q(r)=\pm1$ なので、行の指示関数は $(1+(2v-1)\chi_q(r))/2$ です。これと列の指示関数、$c(r)/\Lambda(r)=1-\chi_d(r)$ を掛けて
 
 $$
 \frac{c(r)}{\Lambda(r)}\mathbf1_{(v(r),s(r))=i}
@@ -680,7 +813,7 @@ $h/n\ge x^{-\epsilon/8}/2$、$\delta\ge x^{-\epsilon}$ なので、それぞれ�
 <!-- formal-statement-start -->
 > **定理（主不等式から片側余項評価への還元）**
 >
-> 固定した $0<\epsilon<1/52$ と十分大な $x$ に対し、第4・5節の $q,d,n,T,T_2,a_t,w_{u,j},m,k$ が上記条件を満たすとする。同じ $q,d$ で $y=x$ における B の三文字の評価、同じ $q,d,N_0=4n$ で C の評価、および (M) を仮定する。このとき
+> 固定した $0<\epsilon<1/52$ と十分大な $x$ に対し、第4・5節の $q,d,n,T,T_2,a_t,w_{u,j},m,k$ が上記条件を満たすとする。同じ $q,d$ で $y=x$ における [B](#thm-rhp4-estimate-b) の三文字 $\chi_q,\chi_d,\eta$ の $G_\chi$ と $c_\chi$ の評価、同じ $q,d,N_0=4n$ で [C](#thm-rhp4-estimate-c) の評価、および (M) を仮定する。このとき
 
 $$
 \begin{aligned}
@@ -713,14 +846,20 @@ $$
 =\frac{\delta b}{2}R_{q,d}(a_t/b).
 $$
 
-次に、選択セルの実際の重み $w=b+\Delta$ に戻します。$0\le\Delta\ll b/(nx^2)$ です。正の部分関数は Lipschitz 定数1であり、$w\ge b$ なので $r>a_t/b$ なら両方の値は0です。従って
+次に、選択セルの実際の重み $w=b+\Delta$ に戻します。$0\le\Delta\ll b/(nx^2)$ です。正の部分関数 $z\mapsto z_+$ は $|z_+-z'_+|\le |z-z'|$ を満たし（双方非負なら等号、双方非正なら左辺0、異符号なら非負側の絶対値以下）、$w\ge b$ なので $r>a_t/b$ なら両方の値は0です。従って
 
 $$
 |wS_i(a_t/w)-bS_i(a_t/b)|
 \le 2\Delta\sum_{r\le a_t/b}\Lambda(r)\ll x\Delta.
 $$
 
-最後は [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) です。セル主項では $a_t C_i$ が不変、対数項の差は $\mu a_t\log(w/b)\le \mu a_t\Delta/b\ll x\Delta$。よって余項の差も $O(x\Delta)$ です。各表の選択セルは $n\delta$ 個なので、その合計は $O(\delta b/x)$、全表で平均し $D$ で割れば $O(1/x)$ です。
+最後は第2節で [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と[素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error)から導いた $\psi_1(v)=O(v)$ です。
+
+セル主項では $a_t C_i$ が不変、対数項の差は $\mu a_t\log(w/b)\le \mu a_t\Delta/b\ll x\Delta$。
+
+よって余項の差も $O(x\Delta)$ です。
+
+各表の選択セルは $n\delta$ 個なので、その合計は $O(\delta b/x)$、全表で平均し $D$ で割れば $O(1/x)$ です。
 
 非選択セルでは [大きなスケールの一様余項評価 C](#thm-rhp4-estimate-c) を $y=a_t/w$ に適用します。文字展開の係数絶対値和が2以下なので
 
@@ -760,7 +899,7 @@ m=x^{1/2+O(\epsilon)},\quad
 \frac{k}{n^2}\ll x^{1/2+O(\epsilon)}.
 $$
 
-具体的に最後は $k\le x^{9/2+C_k\epsilon}$、$n\ge x^{2+8\epsilon}$ から $k/n^2\le x^{1/2+(C_k-16)\epsilon}$ です。従って (M) の上界は $x^{1/2+C'\epsilon}$ の定数倍で抑えられます。第1節の恒等式を $G$ について解いて、[短いスケールの補助素数評価 B](#thm-rhp4-estimate-b) を使うと
+具体的に最後は $k\le x^{9/2+C_k\epsilon}$、$n\ge x^{2+8\epsilon}$ から $k/n^2\le x^{1/2+(C_k-16)\epsilon}$ です。従って (M) の上界は $x^{1/2+C'\epsilon}$ の定数倍で抑えられます。[二つの二次文字による素数冪余項](#def-rhp4-two-twist-remainder) の直後の恒等式を $G$ について解いて、[短いスケールの補助素数評価 B](#thm-rhp4-estimate-b) を使うと
 
 $$
 G(x)=R_{q,d}(x)-G_{\chi_q}(x)+G_{\chi_d}(x)+G_\eta(x)
@@ -797,14 +936,28 @@ $$
 F(s)=\int_1^\infty G(x)x^{-s-1}dx.
 $$
 
-[逆数重み付きPerron反転](../RHP2/index.md#prop-rhp2-perron) の核と同じ計算を項別に行います。$\int_r^\infty(x/r-1)x^{-s-1}dx=r^{-s}/(s(s-1))$ であり、絶対収束域では $\sum_r\Lambda(r)r^{-\operatorname{Re}s}$ が収束します。$\int_1^\infty x^{-s}\log x\,dx=1/(s-1)^2$ なので
+[原始文字の中心化平滑和](#def-rhp4-centered-sum) の定義に戻り、[RHP2のMellin表示](../RHP2/index.md#thm-rhp2-mellin) と同じ積分計算を項別に行います。$\int_r^\infty(x/r-1)x^{-s-1}dx=r^{-s}/(s(s-1))$ であり、絶対収束域では $\sum_r\Lambda(r)r^{-\operatorname{Re}s}$ が収束します。$\int_1^\infty x^{-s}\log x\,dx=1/(s-1)^2$ なので
 
 $$
 F(s)=-\frac{\zeta'(s)}{s(s-1)\zeta(s)}
 -\frac1{(s-1)^2}+\frac{1+\gamma}{s-1}.
 $$
 
-$s=1$ の二重極と単純極は第1節と同じ Laurent 展開で相殺します。他の正の半平面の極はζの零点 $\rho$ に由来する単純極で、零点位数 $\ell\ge1$ に対して留数は
+$s=1$ では、第1節の Laurent 展開に $h=s-1$ を代入し、$1/s=1-h+O(h^2)$ と展開すると
+
+$$
+-\frac{\zeta'(s)}{s(s-1)\zeta(s)}
+=\frac1{h^2}-\frac{1+\gamma}{h}+O(1).
+$$
+
+従って $F$ の二重極と単純極は相殺します。他の正の半平面の極はζの零点 $\rho$ に由来します。局所的に $\zeta(s)=(s-\rho)^\ell h(s)$（$h$ は正則、$h(\rho)\ne0$）と書けるので、[対数微分の留数](../../../解析系/CA/CA4/index.md#lem-ca4-log-derivative-residue) の計算と同じく
+
+$$
+\frac{\zeta'(s)}{\zeta(s)}
+=\frac{\ell}{s-\rho}+\frac{h'(s)}{h(s)}.
+$$
+
+$\rho\ne0,1$ なので単純極となり、零点位数 $\ell\ge1$ に対して留数は
 
 $$
 -\ell/(\rho(\rho-1))\ne0
@@ -816,11 +969,11 @@ $$
 \sum_{r\ge1}(-1)^{r-1}r^{-s}=(1-2^{1-s})\zeta(s)
 $$
 
-の左辺が正（隣り合う項の差が正）です。等式は絶対収束域で偶数項を分け、交代級数の正の半平面への解析接続を用いて得ます。係数 $1-2^{1-s}$ は負なので ζ は負です。
+の左辺が正（隣り合う項の差が正）です。等式は絶対収束域で偶数項を分け、[交代Dirichlet級数の正則性](../../../解析系/CA/CA12/index.md#prop-ca12-eta-holomorphic)を用いて得ます。係数 $1-2^{1-s}$ は負なので ζ は負です。
 
-従ってこれらの極は非実点です。$\operatorname{Re}s\ge1$ の非零性は [RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary) と Euler 積に従います。
+従ってこれらの極は非実点です。$\operatorname{Re}s\ge1$ の非零性は [RHP1の境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary) と [Euler積](../../../解析系/CA/CA12/index.md#thm-ca12-euler-product) に従います。
 
-$u=\log x$、$g(u)=G(e^u)$ とします。粗い評価 $|g(u)|\ll e^{2u}$ が成り立ちます。実際、Chebyshev 上界と部分和により $|G(x)|\ll x(1+\log x)$ です。実数 $\sigma>2$ と非負整数 $j$ に対し
+$u=\log x$、$g(u)=G(e^u)$ とします。粗い評価 $|g(u)|\ll e^{2u}$ が成り立ちます。実際、Chebyshev 上界と部分和により $|G(x)|\ll x(1+\log x)$ です。実数 $\sigma>2$ と非負整数 $j$ に対し、$F^{(j)}$ は複素変数 $s$ での $j$ 階微分（$j=0$ は $F$ 自身）です。$x=e^u$ の置換では $dx=e^u du$ なので $x^{-s-1}dx=e^{-su}du$。さらに $s$ で微分するたびに $e^{-su}$ から $-u$ が一つ出ることを使うと
 
 $$
 A_j(\sigma+it)=\frac{(-1)^j F^{(j)}(\sigma+it)}{j!}
@@ -924,7 +1077,17 @@ $q=3,d=23,n=2,t=[1]$ とする。$r=7,7^2,23$ の行・列・係数を求めよ�
 - ID: RHP4-A1
 
 <!-- solution-start -->
-**詳細解答。** [二次文字付き重み表](#def-rhp4-weight-table) の定義に従います。$7\equiv1\pmod3$ なので行1、$7\equiv-1\pmod8$ なので列 $[1]$。法23の非零平方は第4節の一覧に7を含まないため $\chi_{23}(7)=-1$、係数 $2\log7$ です。$49\equiv1\pmod3$、$49\equiv1\pmod8$ で行1列 $[1]$、$\chi_{23}(49)=(-1)^2=1$ なので係数0。$23\equiv2\pmod3$、$23\equiv-1\pmod8$ で行0列 $[1]$、$\chi_{23}(23)=0$ だから係数 $\log23$ です。
+**詳細解答。** [二次文字付き重み表](#def-rhp4-weight-table) の定義に従います。$r=7$ は法3で1、法8で -1 に合同です。第1節の[二つの二次文字による素数冪余項の定義例](#def-rhp4-two-twist-remainder) にある非零平方の一覧に7は含まれないので、$\chi_{23}(7)=-1$ です。
+
+$r=49$ は法3、法8でともに1に合同で、[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative) により $\chi_{23}(49)=(-1)^2=1$ です。
+
+$r=23$ は法3で2、法8で -1 に合同です。法23では0なので $\chi_{23}(23)=0$ です。以上の判定値を行・列・係数の式へそれぞれ代入すれば、次の表になります。
+
+| 冪 | 行 | 列 | 係数 |
+| --- | --- | --- | --- |
+| $7$ | 1 | $[1]$ | $2\log7$ |
+| $49$ | 1 | $[1]$ | $0$ |
+| $23$ | 0 | $[1]$ | $\log23$ |
 <!-- solution-end -->
 
 <a id="ex-rhp4-a2"></a>
@@ -950,7 +1113,14 @@ $q=3,d=23,n=2,t=[1]$ とする。$r=7,7^2,23$ の行・列・係数を求めよ�
 - ID: RHP4-A3
 
 <!-- solution-start -->
-**詳細解答。** $R_{q,d}=G+G_{\chi_q}-G_{\chi_d}-G_\eta$ なので $G=R_{q,d}-G_{\chi_q}+G_{\chi_d}+G_\eta=R_{q,d}+3+4-2$。従って $G\le15$ です。$R_{q,d}$ の下界がないので、この情報だけでは $G$ の下界は得られません。上界の不等号から絶対値の上界へ変えてはいけません。
+**詳細解答。** [二つの二次文字による素数冪余項](#def-rhp4-two-twist-remainder) の直後の恒等式を $G$ について解き、与えられた三文字の値を代入します。
+
+$$
+G=R_{q,d}-G_{\chi_q}+G_{\chi_d}+G_\eta
+=R_{q,d}+3+4-2\le15.
+$$
+
+$R_{q,d}$ の下界がないので、この情報だけでは $G$ の下界は得られません。上界の不等号から絶対値の上界へ変えてはいけません。
 <!-- solution-end -->
 
 <a id="ex-rhp4-a4"></a>
@@ -1039,7 +1209,13 @@ $a/b\in[x-1,x+1]$、$w=b+\Delta$、$0\le\Delta\le b/(nx^2)$ とする。選択�
 - ID: RHP4-B3
 
 <!-- solution-start -->
-**詳細解答。** 各項の正の部分は $\Delta$ だけ変化し、$r>a/b$ は両方で0です。係数は $2\Lambda(r)$ 以下なので [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) により和の差は $O(x\Delta)$。主項は $\mu a\log(a/w)+aC_i$ であり、$aC_i$ は不変です。残る差は
+**詳細解答。** [主不等式から片側余項評価への還元](#thm-rhp4-main-to-remainder) の証明と同じく、正の部分の差をまず評価します。$w=b+\Delta$ で $\Delta\ge0$ なので
+
+$$
+0\le(a/r-b)_+-(a/r-w)_+\le\Delta.
+$$
+
+$r>a/b$ では両方とも0です。係数は $2\Lambda(r)$ 以下なので [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と [素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error) から第2節で得た $\psi_1(v)=O(v)$ により和の差は $O(x\Delta)$。主項は $\mu a\log(a/w)+aC_i$ であり、$aC_i$ は不変です。残る差は
 
 $$
 \mu a|\log(w/b)|=\mu a\log(1+\Delta/b)
@@ -1059,7 +1235,18 @@ $$
 - ID: RHP4-B4
 
 <!-- solution-start -->
-**詳細解答。** $z=au$ と置くと正規化積分は $\int_0^\infty z^j e^{-z}dz/j!$。部分積分の反復で分子は $j!$ です。指数の期待値も同じ変数により $\int_0^\infty z^j e^{-(1-t)z}dz/j!=(1-t)^{-j-1}$。$t=1/2$ を選べば、Markov の不等式で
+**詳細解答。** $z=au$ と置くと正規化積分は $\int_0^\infty z^j e^{-z}dz/j!$。部分積分の反復で分子は $j!$ です。指数の期待値も同じ変数により、$t<1$ なので $\lambda=1-t>0$ と置いて $v=\lambda z$ へ変換できます。
+
+$$
+\begin{aligned}
+\mathbb E[e^{taW}]
+&=\frac1{j!}\int_0^\infty z^j e^{-(1-t)z}dz\\
+&=\frac{\lambda^{-j-1}}{j!}\int_0^\infty v^j e^{-v}dv
+=(1-t)^{-j-1}.
+\end{aligned}
+$$
+
+$t=1/2$ を選べば、Markov の不等式で
 
 $$
 \Pr(aW\ge 2(j+1))\le e^{-(j+1)}\mathbb E[e^{aW/2}]
@@ -1081,7 +1268,7 @@ $2/e<1$ であるため微分回数に関して指数減衰します。
 - ID: RHP4-C1
 
 <!-- solution-start -->
-**詳細解答。** $\theta\ge1$ なら Euler 積と境界非零性で従うので $1/2<\theta<1$ とします。$C_*=\max(C',1/2)$ として $0<\epsilon<(\theta-1/2)/C_*$ を十分小さく選びます。四項の恒等式を $G$ について解き、三つの絶対値で評価すると
+**詳細解答。** $\theta\ge1$ なら Euler 積と境界非零性で従うので $1/2<\theta<1$ とします。$C_*=\max(C',1/2)$ として $0<\epsilon<(\theta-1/2)/C_*$ を十分小さく選びます。[二つの二次文字による素数冪余項](#def-rhp4-two-twist-remainder) の四項の恒等式を $G$ について解き、三つの絶対値で評価すると
 
 $$
 G(x)\le K_\epsilon x^{1/2+C'\epsilon}+3x^{1/2+\epsilon/2}
