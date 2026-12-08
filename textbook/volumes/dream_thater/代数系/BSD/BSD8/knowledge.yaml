@@ -3,6 +3,9 @@ scope: dream-theater
 coverage: complete
 prerequisites: [EC7, EC8, EC9, GCO1, GCO4, IWA1]
 forward_references: []
+# 本講では線形代数の行列式による定義のみを用いる。
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 concepts:
   - id: elliptic-curve.tate-module
     name: "Tate加群"
