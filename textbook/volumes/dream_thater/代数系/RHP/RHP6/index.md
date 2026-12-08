@@ -15,9 +15,7 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp6-cm-field -->
-**定義の確認。
-
-** $K=\mathbb Q(\sqrt{-7})$ を取ります。
+**定義の確認**：$K=\mathbb Q(\sqrt{-7})$ を取ります。
 
 $\mathbb Q$ の埋め込みは恒等写像で総実です。
 
@@ -455,9 +453,7 @@ $d=7,q=3$ の場合、$[E:K]$ と $E^+$ を求めよ。
 - ID: RHP6-A4
 
 <!-- solution-start -->
-**詳細解答。
-
-** $\gcd(7,3)=1$ なので[補助円分 CM数体の埋め込み](#thm-rhp6-cyclotomic-cm)から $[E:K]=\varphi(3)=2$、$[E:\mathbb Q]=4$ です。
+**詳細解答。** $\gcd(7,3)=1$ なので[補助円分 CM数体の埋め込み](#thm-rhp6-cyclotomic-cm)から $[E:K]=\varphi(3)=2$、$[E:\mathbb Q]=4$ です。
 
 $\zeta_3=(-1+\sqrt{-3})/2$ なので $E=\mathbb Q(\sqrt{-7},\sqrt{-3})$。
 
@@ -495,9 +491,7 @@ $d=7,q=7$ とすると $[K(\zeta_7):K]=\varphi(7)$ が成り立たないこと�
 - ID: RHP6-B2
 
 <!-- solution-start -->
-**詳細解答。
-
-** 第5節の Gauss 和の計算で $G^2=-7$、$G\in\mathbb Q(\zeta_7)$ を得ました。
+**詳細解答。** 第5節の Gauss 和の計算で $G^2=-7$、$G\in\mathbb Q(\zeta_7)$ を得ました。
 
 従って $K\subset\mathbb Q(\zeta_7)$、$E=\mathbb Q(\zeta_7)$ です。
 
