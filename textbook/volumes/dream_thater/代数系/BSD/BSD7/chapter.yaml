@@ -1,0 +1,30 @@
+id: BSD7
+title: "Néron微分・実周期・複素周期・積分の規格化"
+volume: foundations
+status: supplementary
+prerequisites: [BSD5, EC3]
+official_scope: []
+learning_objectives:
+  - 最小整モデルの微分が各有限素点で生成元となることを確認する
+  - Weierstrass座標変換による微分の尺度を計算する
+  - 実根の個数と全実点上の周期積分を結び付ける
+  - 共役不変な複素格子から実成分数と複素周期面積を導く
+  - 基本周期とManin定数を区別する
+definitions:
+  - { id: BSD7-DEF-01, name: "Néron微分" }
+  - { id: BSD7-DEF-02, name: "複素周期面積" }
+theorems:
+  - { id: BSD7-PROP-01, name: "最小モデルからのNéron微分" }
+  - { id: BSD7-PROP-02, name: "Weierstrass微分の尺度変換" }
+  - { id: BSD7-PROP-03, name: "実周期の根による積分表示" }
+  - { id: BSD7-PROP-04, name: "実成分数と格子の基本周期" }
+  - { id: BSD7-PROP-05, name: "複素周期面積の格子表示" }
+canonical_examples:
+  - 最小曲線 y²=x³−x のNéron微分
+  - 一根型と三根型の実周期
+  - 共役不変な二種類の格子
+problem_patterns: [BSD7-A1, BSD7-A2, BSD7-A3, BSD7-A4, BSD7-B1, BSD7-B2, BSD7-B3, BSD7-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
