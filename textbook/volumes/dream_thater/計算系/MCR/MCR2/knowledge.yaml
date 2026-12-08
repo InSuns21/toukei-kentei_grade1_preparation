@@ -1,0 +1,37 @@
+chapter: MCR2
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR1]
+forward_references: []
+concepts:
+  - id: cryptography.perfect-secrecy
+    name: 完全秘匿性
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（完全秘匿性）"]
+    requires: [cryptography.symmetric-encryption, prob.independent-events]
+  - id: cryptography.perfect-secrecy-equivalence
+    name: Shannonの完全秘匿性の同値条件
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Shannonの完全秘匿性の同値条件）"]
+    requires: [cryptography.perfect-secrecy]
+  - id: cryptography.one-time-pad
+    name: ワンタイムパッド
+    aliases: [OTP]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ワンタイムパッド）"]
+    requires: [cryptography.symmetric-encryption, prob.independent-events]
+  - id: cryptography.one-time-pad-secrecy
+    name: ワンタイムパッドの正当性と完全秘匿性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ワンタイムパッドの正当性と完全秘匿性）"]
+    requires: [cryptography.one-time-pad, cryptography.correctness, cryptography.perfect-secrecy-equivalence]
+  - id: cryptography.perfect-secrecy-key-bound
+    name: 完全秘匿性の鍵空間下界
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（完全秘匿性の鍵空間下界）"]
+    requires: [cryptography.perfect-secrecy-equivalence, cryptography.disjoint-supports]

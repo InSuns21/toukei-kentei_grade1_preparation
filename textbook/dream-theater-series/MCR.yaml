@@ -11,7 +11,7 @@ chapters:
     title: "暗号の構文・敵対者・安全性パラメータ"
   - id: MCR2
     path: textbook/volumes/dream_thater/計算系/MCR/MCR2
-    status: planned
+    status: completed
     title: "完全秘匿性"
   - id: MCR3
     path: textbook/volumes/dream_thater/計算系/MCR/MCR3

@@ -1,0 +1,25 @@
+id: MCR2
+title: "完全秘匿性"
+volume: foundations
+status: supplementary
+prerequisites: [MCR1]
+official_scope: []
+learning_objectives:
+  - 観測前後の平文分布を比較し完全秘匿性の量化条件と零確率の扱いを説明できる
+  - Shannonの完全秘匿性の同値条件と二択実験との関係を有限確率で証明できる
+  - ワンタイムパッドの完全正当性と完全秘匿性を証明できる
+  - 完全正当性を仮定した鍵空間下界を暗号化乱数付きの場合も証明できる
+  - 一様な周辺分布と固定平文ごとの分布を区別し独立な鍵と鍵再利用時の共同観測を比較できる
+definitions:
+  - { id: MCR2-DEF-01, name: "完全秘匿性" }
+  - { id: MCR2-DEF-02, name: "ワンタイムパッド" }
+theorems:
+  - { id: MCR2-THM-01, name: "Shannonの完全秘匿性の同値条件" }
+  - { id: MCR2-THM-02, name: "ワンタイムパッドの正当性と完全秘匿性" }
+  - { id: MCR2-THM-03, name: "完全秘匿性の鍵空間下界" }
+canonical_examples: [公平なビット鍵, 偏ったビット鍵, ワンタイムパッド, 鍵再利用]
+problem_patterns: [MCR2-A01, MCR2-A02, MCR2-A03, MCR2-A04, MCR2-B01, MCR2-B02, MCR2-B03, MCR2-B04, MCR2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
