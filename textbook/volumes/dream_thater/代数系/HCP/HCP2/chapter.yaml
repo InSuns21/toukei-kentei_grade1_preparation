@@ -5,6 +5,7 @@ status: supplementary
 prerequisites:
   - HCP1
   - CAG1-10
+  - CAG1-12
 official_scope: []
 learning_objectives:
   - 正規化した複素指数関数の核と局所全射性を計算し大域切断の全射性と区別する

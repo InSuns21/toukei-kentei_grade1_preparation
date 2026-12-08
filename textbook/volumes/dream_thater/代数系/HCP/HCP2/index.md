@@ -2,7 +2,7 @@
 
 ## 1. 二次の整数類を線束から取り出す
 
-[前講のHodge予想の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)では、余次元1の代数的サイクルが二次の有理Hodge類を与えることを学んだ。逆向きに二次の類から因子を作りたい。そのためにはまず、整数係数コホモロジーのどの元が線束に由来するのかを判定する必要がある。
+[前講のサイクル類の型の定理](../HCP1/index.md#thm-hcp1-cycle-type)では、余次元1の代数的サイクルが二次の有理Hodge類を与えることを学んだ。逆向きに二次の類から因子を作りたい。そのためにはまず、整数係数コホモロジーのどの元が線束に由来するのかを判定する必要がある。
 
 複素多様体 $M$ 上の[正則線束](../../../幾何系/CM/CM2-06/index.md#def-cm2-06-holomorphic-line-bundle)は局所的には $U_i\times\mathbb C$ だが、重なりで非零正則関数を掛けて貼り合わせる。各 $U_i$ で正則枠 $e_i$ を選び、$e_j=e_i g_{ij}$ と書く。この向きを全講で固定する。[遷移関数と余輪条件](../../../幾何系/CM/CM2-06/index.md#def-cm2-06-transition-cocycle)によれば
 
@@ -134,7 +134,7 @@ $$
 \xrightarrow{\iota_2}H^2(M,\mathcal O_M).
 $$
 
-連結準同型とは、余輪を直前の層のコチェインに局所的に持ち上げ、その微分を核の層の余輪として読む写像である。ここでは $g_{ij}$ を $\ell_{ij}$ へ持ち上げ、$\delta\ell=n$ を取るので、上の $c_1$ はまさにこの連結準同型になる（[局所持ち上げと連結準同型](../../AG/AG3-08/index.md#prop-ag3-08-connecting-cech)および[指数完全列](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)）。
+連結準同型とは、余輪を直前の層のコチェインに局所的に持ち上げ、その微分を核の層の余輪として読む写像である。ここでは $g_{ij}$ を $\ell_{ij}$ へ持ち上げ、$\delta\ell=n$ を取るので、上の $c_1$ はまさにこの連結準同型になる。持ち上げ、微分、核へ戻す手順は[局所持ち上げと連結準同型](../../AG/AG3-08/index.md#prop-ag3-08-connecting-cech)の証明と同じであるが、ここではアフィンスキームの仮定を適用せず、[解析的指数完全列](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)の連結準同型の同定を用いる。
 
 ある整数類が線束から来るかどうかという問いと、その線束が一意に決まるかどうかという問いは、完全列の別々の箇所に現れる。
 
@@ -185,7 +185,7 @@ $$
 - $H^2(M,\mathcal O_M)=0$ なら $c_1$ は全射。
 - $\alpha$ がtorsion（ある正整数 $m$ で $m\alpha=0$）なら、$\iota_2(\alpha)=0$。実際、$m\iota_2(\alpha)=\iota_2(m\alpha)=0$ であり、$H^2(M,\mathcal O_M)$ は複素ベクトル空間なので $m$ で割れる。
 
-従ってtorsionを含む整数類を最初から実係数化すると、線束の存在判定に必要な整数情報を失う場合がある。一方、第一Chern類が零でも正則に自明とは限らない。[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)がその例である。
+従ってtorsion類はすべて線束から来るが、実係数化すると非零のtorsionと零を区別できない。一方、第一Chern類が零でも正則に自明とは限らない。[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)がその例である。
 
 ## 5. 射影直線で符号と正規化を決める
 
@@ -197,7 +197,7 @@ $M=\mathbb{CP}^1$ の二つのチャート $U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ に
 
 <!-- formal-statement-start -->
 > **命題（射影直線の遷移関数によるChern数）**
-> 上記の二チャート上の正則枠を持つ正則線束 $L$ に対して、複素向きでの第一Chern数は
+> $\mathbb{CP}^1$ 上の正則線束 $L$ が標準チャート $S\ne0,T\ne0$ で正則枠 $e_S,e_T$ を持ち、$z=T/S$ の座標で $e_T=e_Sg(z)$ とする。このとき複素向きでの第一Chern数は
 >
 $$
 \langle c_1(L),[\mathbb{CP}^1]\rangle
@@ -392,7 +392,7 @@ $$
 
 [存在障害と逆像の命題](#prop-hcp2-obstruction-fibers)で $\operatorname{im}c_1=\ker\iota_2$ なので、条件を満たす $\alpha$ には少なくとも一つの逆像 $L$ がある。二つの逆像 $L,L'$ を取ると $c_1(L'\otimes L^\vee)=\alpha-\alpha=0$。仮定により $H^1(M,\mathcal O_M)/\operatorname{im}\iota_1=0$ だから $\ker c_1=0$。従って $L'\otimes L^\vee$ は自明束で $L'\simeq L$。
 
-$H^2(M,\mathcal O_M)=0$ だけなら右側の核が整数二次群の全体となるため全射性は出るが、左側の商群が零とは限らない。例えば[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)と自明束は異なる逆像を与える。コンパクト複素曲線では $H^2(M,\mathcal O_M)=0$ であることも[Dolbeault複体](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-cohomology)による次数2の反正則形式が零という計算から分かる。
+$H^2(M,\mathcal O_M)=0$ だけなら右側の核が整数二次群の全体となるため全射性は出るが、左側の商群が零とは限らない。例えば[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)と自明束は異なる逆像を与える。実際、複素次元1のこのトーラスには[曲線上のDolbeault解消](../../CAG/CAG1-12/index.md#prop-cag1-12-dolbeault-resolution) $0\to\mathcal O_M\to\mathcal A^{0,0}_M\to\mathcal A^{0,1}_M\to0$ がある。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)から $H^1(M,\mathcal A^{0,1}_M)=H^2(M,\mathcal A^{0,0}_M)=0$ であり、長完全列のこれらの間に挟まれた $H^2(M,\mathcal O_M)$ も零となる。従ってこの例は全射だが単射ではない。
 <!-- solution-end -->
 
 <a id="ex-hcp2-b3"></a>

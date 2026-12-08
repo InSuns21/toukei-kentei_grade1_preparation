@@ -4,6 +4,7 @@ coverage: complete
 prerequisites:
   - HCP1
   - CAG1-10
+  - CAG1-12
 forward_references: []
 concepts:
   - id: hodge-conjecture.first-chern-obstruction-fibers
