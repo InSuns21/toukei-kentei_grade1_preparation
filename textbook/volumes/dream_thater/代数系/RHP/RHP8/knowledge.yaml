@@ -1,0 +1,61 @@
+chapter: RHP8
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP7, EC3]
+forward_references: []
+concepts:
+  - id: rh-proof-study.lemniscate-sine
+    name: "レムニスケート正弦"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.lemniscate-poles
+    name: "レムニスケート正弦の極と対称性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-sine, complex-analysis.weierstrass-p, complex-analysis.weierstrass-differential-equation, complex-analysis.weierstrass-scaling, complex-analysis.weierstrass-half-period-critical-points, elliptic-curve.complex-multiplication]
+  - id: rh-proof-study.hurwitz-series
+    name: "Hurwitz級数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.hurwitz-series-closure
+    name: "Hurwitz級数の演算閉性"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.hurwitz-series]
+  - id: rh-proof-study.lemniscate-derivative-integers
+    name: "レムニスケート微分値の整数性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-sine, rh-proof-study.lemniscate-poles]
+  - id: rh-proof-study.gaussian-theta-moments
+    name: "Gaussian格子のtheta級数とモーメント"
+    kind: definition
+    introduction: formal
+    requires: [complex-analysis.lattice-point-quadratic-count]
+  - id: rh-proof-study.gaussian-theta-normalization
+    name: "Gaussian格子モーメントの規格化"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.gaussian-theta-moments, rh-proof-study.lemniscate-poles, rh-proof-study.lemniscate-derivative-integers, rh-proof-study.hurwitz-series-closure]
+  - id: rh-proof-study.lemniscate-size
+    name: "最短極によるレムニスケート係数の評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-poles]
+  - id: rh-proof-study.lemniscate-log-congruence
+    name: "レムニスケート逆積分の合同式"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-sine]
+  - id: rh-proof-study.lemniscate-integral-coordinate
+    name: "レムニスケートの整係数座標変換"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-log-congruence]
+  - id: rh-proof-study.lemniscate-inert-divisibility
+    name: "惰性素数でのレムニスケート微分値の下界"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lemniscate-integral-coordinate, rh-proof-study.hurwitz-series-closure, rh-proof-study.binomial-prime-valuation]
