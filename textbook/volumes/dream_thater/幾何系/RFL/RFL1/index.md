@@ -4,7 +4,21 @@
 
 RCGでは一つの計量を与え、曲率から距離や体積を比較しました。しかし、曲率が場所や方向によって異なる空間を、もっと扱いやすい幾何へ変形したい場合はどうすればよいでしょうか。Hamiltonの方法は、多様体そのものではなく計量を時間とともに変えることです。曲率の高い方向で長さの二乗を速く減らすという規則から、空間の変形を追います。
 
-滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします（積の因子としては1次元も扱います）。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。時間に依存しない局所座標で成分を $g_{ij}(t,x)$ と書けば、$\partial_t g$ は点と接ベクトルを固定して時間微分した双線形形式です。空間方向の微分とは区別します。
+滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします（積の因子としては1次元も扱います）。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。
+
+時間に依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、座標基底を $\partial_i=\partial/\partial x^i$ とします。計量成分は、この基底の二つのベクトルに計量を評価した値です。
+
+$$
+g_{ij}(t,x)=g(t)_x(\partial_i,\partial_j).
+$$
+
+$\partial_t g=\partial g/\partial t$ は点と接ベクトルを固定して時間微分した双線形形式です。固定した点 $p$ と $v,w\in T_pM$ では
+
+$$
+(\partial_t g)_p(v,w)=\frac{d}{dt}\bigl(g(t)_p(v,w)\bigr).
+$$
+
+左辺はテンソル場の時間偏微分、右辺は時間だけの実数値関数の常微分です。空間方向の微分 $\partial_i$ とは区別します。実数値関数 $c(t)$ の導関数は $c'(t)=dc/dt$ とも書きます。
 
 曲率の符号は [GEO16の曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) に従います。各時刻の正規直交基底を $e_1,\ldots,e_n$ とすると、[Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) は
 
@@ -16,7 +30,7 @@ $$
 S_g=\sum_{i=1}^n\operatorname{Ric}_g(e_i,e_i).
 $$
 
-ここで $R_g$ は計量 $g$ の曲率作用素、$S_g$ はスカラー曲率です。[Ricci 曲率の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、Ricci 曲率は対称な2共変テンソルなので、計量の時間微分と等置できます。
+ここで $Y,Z$ は同じ点の接ベクトル、$R_g$ は計量 $g$ の曲率作用素、$S_g$ はスカラー曲率です（GEO16 の $\operatorname{Scal}$ と同じ量です）。[Ricci 曲率の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、Ricci 曲率は対称な2共変テンソルなので、計量の時間微分と等置できます。
 
 空間の大きさを保つための補正項を加えない、最も基本的な発展方程式を考えます。
 
@@ -37,7 +51,13 @@ $$
 以下、単に Ricci フローという場合はこの方程式を指します。時刻区間が端点を含むときはそこで片側の時間微分を取ります。
 
 <!-- definition-example-start: def-rfl1-ricci-flow -->
-**定義の確認**：例えば Euclid 空間で $g(t)=\sum_i dx^i\otimes dx^i$ とすると、成分は空間にも時間にも依存しません。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量成分の微分が全て0なので接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0、したがって Ricci 曲率も0です。計量は滑らかで、任意の非零接ベクトル $v$ に対し $g(t)(v,v)=\sum_i(v^i)^2>0$。左辺も0なので全時刻で方程式を満たします。
+**定義の確認**：例えば境界のない $\mathbb R^n$ の標準座標で、座標基底に双対な1形式 $dx^i$ を用いて $g(t)=\sum_{i=1}^n dx^i\otimes dx^i$ と置きます。$v=\sum_i v^i\partial_i$ なら $dx^i(v)=v^i$ なので
+
+$$
+g(t)(v,w)=\sum_{i=1}^n v^i w^i.
+$$
+
+これは対称で双線形です。計量成分 $g_{ij}$ は $i=j$ なら1、そうでなければ0であり、空間にも時間にも依存しません。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量成分の微分が全て0なので接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0なので $R_g=0$ です。上の [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) の各項が0となり、$\operatorname{Ric}_g=0$ です。計量は滑らかで、任意の非零接ベクトル $v$ に対し $g(t)(v,v)=\sum_i(v^i)^2>0$。左辺も0なので全時刻で方程式を満たします。
 <!-- definition-example-end -->
 
 一般には固定した非零ベクトル $v$ に対し
@@ -67,7 +87,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rfl1-einstein-metric -->
-**定義の確認**：例えばすべての二次元接平面で同じ定数 $k$ を [断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) に持つ計量を考えます。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により
+**定義の確認**：例えばすべての点の二次元接平面で同じ定数 $k$ を [断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) に持つ $n\ge2$ 次元の Riemann 計量を考えます。以下、平面の断面曲率を $K$ と書き、定断面曲率の場合は $K=k$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により
 
 $$
 \operatorname{Ric}_{g_0}=(n-1)k g_0.
@@ -115,14 +135,28 @@ $$
 c'(t)=-2\lambda,\qquad c(0)=1.
 $$
 
-両辺を $0$ から $t$ まで積分して $c(t)-1=-2\lambda t$。従って任意の定数倍解はこの式となります。逆にこの $c(t)$ を選べば、正値の時間範囲で滑らかな計量を定め、上の代入を逆に辿って方程式と初期条件を満たします。
+両辺を $0$ から $t$ まで積分すると
+
+$$
+c(t)-c(0)=\int_0^t c'(u)\,du=-2\lambda t.
+$$
+
+初期条件 $c(0)=1$ を使います。従って任意の定数倍解はこの式となります。逆にこの $c(t)$ を選べば、正値の時間範囲で滑らかな計量を定め、上の代入を逆に辿って方程式と初期条件を満たします。
 <!-- proof-end -->
 
 この一意性は定数倍という形に制限したものです。任意の初期計量についての短時間存在と一意性は第6講で扱います。
 
 ### 2.1 丸い球面はいつ消滅するか
 
-半径 $a>0$ の標準球面の計量を $g_0=a^2g_{\mathrm{unit}}$ と書きます。これは半径 $a$ の球面を単位球面上へ引き戻した計量です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
+半径 $a>0$ の標準球面の計量を単位球面上へ移して考えます。単位 $n$ 次元球面の標準計量を $g_{\mathrm{unit}}$ とします。写像 $p\mapsto ap$ の微分は接ベクトルを $a$ 倍するので、[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) により初期計量は
+
+$$
+g_0=a^2g_{\mathrm{unit}}
+$$
+
+となります。球面は連結・完備で境界がありません。単位球面の断面曲率は1なので、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により初期断面曲率は $1/a^2$ です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
 
 $$
 g(t)=\bigl(a^2-2(n-1)t\bigr)g_{\mathrm{unit}}.
@@ -135,7 +169,7 @@ a(t)=\sqrt{a^2-2(n-1)t},\qquad
 T=\frac{a^2}{2(n-1)}.
 $$
 
-[計量の定数倍と球体積比](../../RCG/RCG4/index.md#prop-rcg4-volume-scaling) で長さの倍率は $a(t)/a$、体積の倍率はその $n$ 乗です。全ての長さは0へ向かいますが、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により
+[計量の定数倍と球体積比](../../RCG/RCG4/index.md#prop-rcg4-volume-scaling) で長さの倍率は $a(t)/a$、体積の倍率はその $n$ 乗です。固定した曲線の長さは0へ向かいますが、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により
 
 $$
 K(t)=\frac{1}{a^2-2(n-1)t},\qquad
@@ -227,7 +261,12 @@ g(t)=A(t)g_{\mathrm{unit}}\oplus dz^2,\qquad
 A(t)=a^2-2(m-1)t.
 $$
 
-時間範囲は $0\le t<T=a^2/[2(m-1)]$ です。球面の半径は $\sqrt{A(t)}$、直線方向の長さは不変です。[積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) から、球面に含まれる接平面の断面曲率は $1/A(t)$、直線方向と球面方向で張られる平面の曲率は0です。これを縮約すると
+時間範囲は $0\le t<T=a^2/[2(m-1)]$ です。球面の半径は $\sqrt{A(t)}$、直線方向の長さは不変です。[積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) から、球面に含まれる接平面の断面曲率は $1/A(t)$、直線方向と球面方向で張られる平面の曲率は0です。球面側の正規直交基底を $e_1,\ldots,e_m$、直線側の単位ベクトルを $e_{m+1}$ とします。[Ricci 曲率・スカラー曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) では、各 $i\le m$ について他の $m-1$ 個の球面方向だけが寄与します。直線方向の寄与は0なので
+
+$$
+\operatorname{Ric}_g(e_i,e_i)=\frac{m-1}{A(t)}\quad(1\le i\le m),
+\qquad \operatorname{Ric}_g(e_{m+1},e_{m+1})=0,
+$$
 
 $$
 S(t)=\frac{m(m-1)}{A(t)}.
@@ -239,7 +278,7 @@ $$
 
 ## 4. 空間と時間を一緒に拡大する
 
-曲率が大きい時刻の周囲を拡大して観察するには、計量の倍率だけでなく時間の目盛も変える必要があります。計量を $c>0$ 倍すると長さは $\sqrt c$ 倍になり、曲率は $1/c$ 倍になります。一方で Ricci 曲率を2共変テンソルとして見ると変わりません。この不一致を時間の取り直しで調整します。
+曲率が大きい時刻の周囲を拡大して観察するには、計量の倍率だけでなく時間の目盛も変える必要があります。[計量の定数倍と距離](../../RCG/RCG4/index.md#prop-rcg4-volume-scaling) および [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により、計量を $c>0$ 倍すると長さは $\sqrt c$ 倍になり、断面曲率とスカラー曲率は $1/c$ 倍になります。一方で Ricci 曲率を2共変テンソルとして見ると変わりません。この不一致を時間の取り直しで調整します。
 
 <a id="prop-rfl1-parabolic-scaling"></a>
 
@@ -295,7 +334,14 @@ $$
 
 時間範囲は $0\le3/8+s/4<1/2$、すなわち $-3/2\le s<1/2$。新しい時刻0では断面曲率が1です。元の残り時間 $1/8$ は新しい時刻では $1/2$ になりました。曲率の大きさと時刻の幅を同時に揃える手法を、後の特異点解析に用います。
 
-計量だけを $c$ 倍した族 $h(t)=cg(t)$ は一般には解になりません。左辺は $-2c\operatorname{Ric}_g$、必要な右辺は $-2\operatorname{Ric}_g$ なので、$c\ne1$ かつ Ricci 曲率が0でない場所では一致しません。
+計量だけを $c$ 倍した族 $h(t)=cg(t)$ は一般には解になりません。[Ricci フローの方程式](#def-rfl1-ricci-flow) と [Ricci 曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から
+
+$$
+\partial_t h=c\partial_t g=-2c\operatorname{Ric}_g,\qquad
+-2\operatorname{Ric}_h=-2\operatorname{Ric}_g.
+$$
+
+したがって、$c\ne1$ かつ Ricci 曲率が0でない場所では一致しません。
 
 ## 5. 演習
 
@@ -313,7 +359,13 @@ $$
 \frac{d}{dt}L^2=-2\operatorname{Ric}_g(v,v)=-12.
 $$
 
-長さはその時刻で2なので正です。連鎖律により $2LL'=-12$、従って $L'=-12/4=-3$ です。ベクトルを固定したため、ベクトル自体の時間微分は生じません。
+長さはその時刻で2なので正です。$L'=dL/dt$ と書き、連鎖律を用いると
+
+$$
+\frac{d}{dt}(L(t)^2)=2L(t)L'(t)=-12.
+$$
+
+従って $L'=-12/(2\cdot2)=-3$ です。ベクトルを固定したため、ベクトル自体の時間微分は生じません。
 <!-- solution-end -->
 
 <a id="ex-rfl1-a02"></a>
@@ -339,7 +391,7 @@ $9-6t>0$ より $0\le t<3/2$。$t=1$ で倍率は3なので半径は $\sqrt3$、
 
 - Level: A
 
-完備な3次元の定断面曲率 $-2$ の計量 $g_0$ から始まる定数倍解を求め、$t=1/4$ での曲率を計算せよ。
+連結完備な境界なしの3次元多様体上の定断面曲率 $-2$ の計量 $g_0$ から始まる定数倍解を求め、$t=1/4$ での曲率を計算せよ。
 
 <!-- solution-start -->
 [定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\lambda=(3-1)(-2)=-4$。[定数倍解](#prop-rfl1-einstein-flow) を適用すると
@@ -373,7 +425,7 @@ $16-4t>0$ より $0\le t<4$。$t=3$ では球面計量の倍率は4、半径は2
 
 - Level: B
 
-各時刻で完備な Ricci フロー $g(t)$ から $h(s)=c g(t_0+ds)$ を作る。$c,d>0$ とする。元の時間区間に収まる新しい時刻の範囲で、少なくとも一つの対応する時刻・点で Ricci 曲率が非零なら、$h$ が解であるための必要十分条件は $cd=1$ であることを示せ。
+連結な境界なしの $n\ge2$ 次元多様体上の各時刻で完備な Ricci フロー $g(t)$ から $h(s)=c g(t_0+ds)$ を作る。$c,d>0$ とする。元の時間区間に収まる新しい時刻の範囲で、少なくとも一つの対応する時刻・点で Ricci 曲率が非零なら、$h$ が解であるための必要十分条件は $cd=1$ であることを示せ。
 
 <!-- solution-start -->
 $t=t_0+ds$ とします。連鎖律と [方程式](#def-rfl1-ricci-flow) により
@@ -415,7 +467,7 @@ $$
 
 - Level: B
 
-半径 $a>0$ の標準 $n$ 次元球面から始まる定数倍解を $g(t)$ とし、$0<t_0<T=a^2/[2(n-1)]$ とする。時刻 $t_0$ の断面曲率を $c$ として放物スケール変換した解を求めよ。新しい時刻の範囲と曲率が1になる時刻、残り時間を示せ。
+半径 $a>0$ の標準 $n\ge2$ 次元球面から始まる定数倍解を $g(t)$ とし、$0<t_0<T=a^2/[2(n-1)]$ とする。時刻 $t_0$ の断面曲率を $c$ として放物スケール変換した解を求めよ。新しい時刻の範囲と曲率が1になる時刻、残り時間を示せ。
 
 <!-- solution-start -->
 [定数倍解](#prop-rfl1-einstein-flow) と球面の曲率から
@@ -442,7 +494,7 @@ $$
 
 - Level: C
 
-$M=S^m\times\mathbb R$、$m\ge2$ 上の円柱解 $g(t)=A(t)g_{\mathrm{unit}}\oplus dz^2$ を考える。$A(t)=a^2-2(m-1)t$、$0\le t<T=a^2/[2(m-1)]$ とする。$t_j\uparrow T$（各 $t_j\ge0$）、$c_j=1/A(t_j)$ と置く。
+$M=S^m\times\mathbb R$、$m\ge2$、$a>0$ とし、円柱解 $g(t)=A(t)g_{\mathrm{unit}}\oplus dz^2$ を考える。$A(t)=a^2-2(m-1)t$、$0\le t<T=a^2/[2(m-1)]$ とする。$t_j\uparrow T$（各 $t_j\ge0$）、$c_j=1/A(t_j)$ と置く。
 
 1. $\widetilde g_j(s)=c_jg(t_j+s/c_j)$ の計量と時間範囲を求めよ。
 2. 写像 $F_j(p,y)=(p,y/\sqrt{c_j})$ を使い、引き戻した計量を計算せよ。
@@ -470,7 +522,14 @@ $$
 
 $t_j\to T>0$、$A_j\to0$ なので左端は $-\infty$ へ向かいます。
 
-(2) $F_j$ は正の定数による直線座標変換なので滑らかな逆写像 $(p,z)\mapsto(p,\sqrt{c_j}z)$ を持ちます。球面座標は不変で、$z=y/\sqrt{c_j}$ の微分は $dz=dy/\sqrt{c_j}$。よって [Riemann 等長写像の定義にある引き戻しの式](../../GEO/GEO12/index.md#def-geo12-isometry) を接ベクトルへ適用して
+(2) $F_j$ は正の定数による直線座標変換なので滑らかな逆写像 $(p,z)\mapsto(p,\sqrt{c_j}z)$ を持ちます。球面座標は不変です。直線座標 $z=y/\sqrt{c_j}$ の導関数は $dz/dy=1/\sqrt{c_j}$ なので、接ベクトル $(X,u\partial_y)$ は微分 $dF_j$ によって $(X,(u/\sqrt{c_j})\partial_z)$ に移ります。1形式の引き戻しは接ベクトルにこの微分を作用させて評価するため
+
+$$
+(F_j^*dz)(X,u\partial_y)=u/\sqrt{c_j}
+=(dy/\sqrt{c_j})(X,u\partial_y).
+$$
+
+つまり $F_j^*dz=dy/\sqrt{c_j}$ です。よって [Riemann 等長写像の定義にある引き戻しの式](../../GEO/GEO12/index.md#def-geo12-isometry) を接ベクトルへ適用して
 
 $$
 c_jF_j^*(dz^2)=c_j(dy/\sqrt{c_j})^2=dy^2.
@@ -485,7 +544,7 @@ $$
 
 この式は $j$ に依存しません。任意の固定した $s<1/[2(m-1)]$ では十分大きい $j$ について定義され、同じ円柱計量になります。
 
-(3) 時刻0では球面因子は単位球面です。[積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により球面方向の接平面で $K=1$、直線方向を含む混合平面で $K=0$ です。球面方向の Ricci 成分はそれぞれ $m-1$、直線方向は0。よって
+(3) 時刻0では球面因子は単位球面です。[積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により球面方向の接平面で $K=1$、直線方向と球面方向で張られる混合平面で $K=0$ です（任意の傾いた平面がこの二種類に限られるわけではありません）。球面方向の Ricci 成分はそれぞれ $m-1$、直線方向は0。よって
 
 $$
 S_{\mathrm{cylinder}}=m(m-1).
