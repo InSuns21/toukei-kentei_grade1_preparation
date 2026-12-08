@@ -14,6 +14,7 @@ definitions:
   - { id: ETO11-DEF-01, name: "アーベル多様体の偏極" }
   - { id: ETO11-DEF-02, name: "Rosati対合" }
 theorems:
+  - { id: ETO11-THM-06, name: "アーベル多様体のTate表現と特性多項式" }
   - { id: ETO11-THM-01, name: "Rosati正値性" }
   - { id: ETO11-THM-02, name: "FrobeniusとRosati随伴の積" }
   - { id: ETO11-THM-03, name: "Frobenius固有値の絶対値" }
