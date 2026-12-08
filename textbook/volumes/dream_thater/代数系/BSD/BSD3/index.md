@@ -24,7 +24,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-非零有理数は $a=\pm\prod_p p^{e_p}$ と書け、非零指数は有限個です。[p進絶対値の定義](../../ANF/ANF9/index.md#def-anf9-p-adic-absolute)により
+非零有理数は $a=\pm\prod_p p^{e_p}$ と書け、非零指数は有限個です。[p進絶対値と距離](../../ANF/ANF9/index.md#def-anf9-p-adic-absolute)により
 
 $$
 \log|a|_\infty=\sum_p e_p\log p,\qquad
