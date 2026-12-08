@@ -265,6 +265,23 @@ $$
 
 [平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)を適用すると内側は符号を除いて先の $(p/s)$ の和です。ここで $s$ は $rr'$ の奇数指数の素因数のうち $l_0$ を割らない奇素数の積です。符号および $2,l_0$ の素因数から来る値は固定剰余類上で一定です。
 
+ここで以降の粗い和の評価を確認します。[Chebyshev 型の上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と [素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error) を加えると
+
+$$
+\sum_{r\le v}\Lambda(r)=\psi_1(v)
+\le 5v\log2+\sqrt v\log v\lfloor\log_2v\rfloor=O(v)
+$$
+
+です。最後は $(\log v)^2/\sqrt v$ が有界であることによります。部分和公式で
+
+$$
+\sum_{r\le v}\frac{\Lambda(r)}r
+=\frac{\psi_1(v)}v+\int_1^v\frac{\psi_1(u)}{u^2}du
+=O(1+\log v)
+$$
+
+も得られます。この二つを本講の粗い上界として使います。
+
 各素数 $h$ について $\sigma_h=\sum_{h^e\le Z}c_{h^e}(y)$ と書きます。$h\le y$ なら $h^e\le y$ の寄与は $\log y$ 以下、残りは等比級数から $2\log h$ 以下。$h>y$ なら $\sigma_h\le2y\log h/h$。従って
 
 $$
