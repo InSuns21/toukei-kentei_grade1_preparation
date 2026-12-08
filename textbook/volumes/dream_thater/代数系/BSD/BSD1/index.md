@@ -2,7 +2,7 @@
 
 ## 1. 有理点を数える代わりに何を測るか
 
-楕円曲線 $E/\mathbb Q$ の有理点群には、有限位数点と無限に増殖する点があります。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw)によって
+楕円曲線 $E/\mathbb Q$ の有理点群には、有限回の加法で単位元（無限遠点）$O$ に戻る[有限位数点](../../EC/EC5/index.md#def-ec5-rational-torsion)と、無限位数点があります。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw)によって
 
 $$
 E(\mathbb Q)\simeq\mathbb Z^r\oplus T,\qquad
@@ -11,19 +11,21 @@ $$
 
 と書けます。$r$ は代数的rank、$t=\#T$ は有限位数点の個数です。$r=0$ なら有理点は有限個、$r>0$ なら一つの無限位数点の整数倍だけでも無限個あります。
 
-例えば $E:y^2=x^3-x$ では、[EC6の降下法](../../EC/EC6/index.md#thm-ec6-special-weak-mw)と[有限生成性](../../EC/EC6/index.md#thm-ec6-general-mw)を使って EC6 第6節で $E(\mathbb Q)=\{O,(-1,0),(0,0),(1,0)\}$ と決定しました。この場合 $r=0,t=4$ です。
+例えば $E:y^2=x^3-x$ では、[EC6の降下法](../../EC/EC6/index.md#thm-ec6-special-weak-mw)と[有限生成性](../../EC/EC6/index.md#thm-ec6-general-mw)を使って EC6 第6節（[有理2位数点を持つ曲線のMordell–Weil定理](../../EC/EC6/index.md#cor-ec6-rational-two-torsion-mw)の適用例）で $E(\mathbb Q)=\{O,(-1,0),(0,0),(1,0)\}$ と決定しました。この場合 $r=0,t=4$ です。
 
-別の測り方が[Hasse–Weil L関数](../../EC/EC10/index.md#def-ec10-hasse-weil-l)です。良い還元の素数 $p$ では $a_p=p+1-\#E(\mathbb F_p)$ を用い、
+別の測り方が[Hasse–Weil L関数](../../EC/EC10/index.md#def-ec10-hasse-weil-l)です。素数 $p$ での[良い還元](../../EC/EC9/index.md#def-ec9-good-reduction)とは、適切な整モデルを法 $p$ で還元しても非特異であることです。この場合、有限体 $\mathbb F_p$ 上の点の個数（無限遠点を含む）を $\#E(\mathbb F_p)$ と書き、$a_p=p+1-\#E(\mathbb F_p)$ と置きます。局所因子は
 
 $$
 L_p(E,s)=(1-a_pp^{-s}+p^{1-2s})^{-1}.
 $$
 
-この局所因子と悪い素数の因子を掛け合わせ、まず $\operatorname{Re}s>3/2$ で $L(E,s)$ を得ます。[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)によって全平面へ延長された関数を中心 $s=1$ で調べます。中心点は最初のEuler積の収束域の外なので、単に $s=1$ を各因子へ代入して積を計算する方法ではありません。
+この局所因子と悪い素数の因子を掛け合わせます。[Euler積の絶対収束と正則性](../../EC/EC10/index.md#thm-ec10-absolute-convergence)により、複素変数 $s$ の実部が $3/2$ より大きい半平面で $L(E,s)$ が得られます。[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)によって全平面へ延長された関数を中心 $s=1$ で調べます。中心点は最初のEuler積の収束域の外なので、単に $s=1$ を各因子へ代入して積を計算する方法ではありません。
 
 ## 2. 零点の位数とTaylor先頭係数
 
-[解析的rank](../../EC/EC10/index.md#def-ec10-analytic-rank) $m$ は中心での零点の位数です。$L(E,s)$ は恒等的に零ではありません（実数 $s$ が十分大きければ絶対収束するEuler積は零でない）。したがって有限の $m\ge0$ が存在します。
+[解析的rank](../../EC/EC10/index.md#def-ec10-analytic-rank) $m$ は中心での零点の位数です。$L(E,s)$ は[絶対収束域で零点を持たない](../../EC/EC10/index.md#thm-ec10-absolute-convergence)ため、恒等的に零ではありません。[零点の孤立性と一致の定理](../../../解析系/CA/CA3/index.md#thm-ca3-isolated-zeros-identity)を全平面上の正則関数 $L(E,s)$ に適用すると、有限の零点次数 $m\ge0$ が存在します。
+
+一般の正則関数 $f(s)$ についても、$\operatorname{ord}_{s=1}f$ は中心 $s=1$ でのTaylor展開の最初の非零係数の次数を表します。$u=s-1$ は中心からのずれ、$f^{(k)}$ は $s$ に関する $k$ 階導関数（$k=0$ なら $f$ 自身）です。$f'$, $f''$, $f'''$ はそれぞれ1、2、3階の同じ微分を表します。$s=1+u$ と置けば $ds/du=1$ なので、連鎖律により $f(1+u)$ の $u$ に関する各階の微分は対応する $f^{(k)}(1+u)$ になります。
 
 <a id="prop-bsd1-leading-coefficient"></a>
 
@@ -43,7 +45,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-正則性により、ある半径 $\rho>0$ で
+[正則関数のTaylor展開](../../../解析系/CA/CA3/index.md#thm-ca3-taylor)により、ある半径 $\rho>0$ で
 
 $$
 f(1+u)=\sum_{k=m}^{\infty}b_ku^k,\qquad
@@ -85,7 +87,13 @@ $$
 y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6
 $$
 
-とします。微分 $\omega=dx/(2y+a_1x+a_3)$ は分母が零の点でも別の局所座標で延長され、曲線上で零を持たない不変微分です。大域最小モデルから得るこの微分が符号を除いてNéron微分です。実点全体にわたりその絶対値を積分します。微分の延長とモデル変更の規格化はBSD7で扱います。
+とします。曲線上の微分とは、局所座標に沿った微小変位を測る1次微分形式です。方程式の左辺から右辺を引いた関数を $F(x,y)$ とします。曲線に沿って $F(x,y)=0$ を微分すると
+
+$$
+F_x\,dx+F_y\,dy=0,\qquad F_y=2y+a_1x+a_3.
+$$
+
+ここで $F_x,F_y$ はもう一方の座標を固定した偏導関数です。$F_y\ne0$ の場所では $\omega=dx/F_y$、$F_x\ne0$ の場所では $\omega=-dy/F_x$ と書けます。両方が非零なら上の式で一致します。有限点では非特異性により少なくとも一方を使えます。この微分は無限遠点でも正則に延長され、曲線上で零を持たず、点の加法による平行移動で不変です。大域最小モデルから得るこの微分が符号を除いてNéron微分です。これらの一般的事実は引用（Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves*, Chapter IV）とし、詳細はBSD7で扱います。局所的に実変数 $t$ で $\omega=g(t)\,dt$ と書けば、$|\omega|$ は $|g(t)|\,|dt|$ という向きによらない積分の密度です。これを実点全体で積分します。
 
 <a id="def-bsd1-real-period"></a>
 
@@ -101,7 +109,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd1-real-period -->
-**定義の確認**。 $E:y^2=x^3-x$ は判別式 $64=2^6$ を持ちます。各素数で判別式の指数は12未満なので、許容変換による指数の12単位の減少は非負性に反します（[局所最小整モデル](../../EC/EC9/index.md#def-ec9-minimal-model)）。したがってこの整数式は大域最小です。微分は $dx/(2y)$。実点の $x$ の範囲は $[-1,0]$ と $[1,\infty)$ で、後者には無限遠点も加わります。上下の枝で $|y|=\sqrt{x^3-x}$ なので、両枝の積分を足すと
+**定義の確認**。 $E:y^2=x^3-x$ を考えます。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)の短い式の公式から
+
+$$
+\Delta=-16(4(-1)^3+27\cdot0^2)=64=2^6.
+$$
+
+非零なので[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion)を満たします。$v_p(\Delta)$ は判別式に含まれる素数 $p$ の指数で、$p=2$ では6、他では0です。各指数は非負で12未満なので、[最小判別式による良い還元判定の後半](../../EC/EC9/index.md#prop-ec9-minimal-criterion)（許容変換では指数が12の整数倍だけ変わる）からこの整数モデルは全素数で最小、すなわち大域最小です。
+
+このモデルでは $a_1=a_3=0$ なので $\omega_E=dx/(2y)$ です。実点の条件は $x(x-1)(x+1)\ge0$ です。三つの単根 $-1,0,1$ で符号が交替するため、有限実点の $x$ の範囲は $[-1,0]$ と $[1,\infty)$ です。後者には無限遠点も加わります。各区間の内部で $x$ を局所変数に取り、上下の枝 $y=\pm\sqrt{x^3-x}$ を代入すると、各枝の密度は $dx/(2\sqrt{x^3-x})$（$x$ の増加向きに積分）です。二枝分を足すと係数 $1/2$ が消えるので
 
 $$
 \Omega_E=
@@ -109,12 +125,23 @@ $$
 +\int_{1}^{\infty}\frac{dx}{\sqrt{x^3-x}}.
 $$
 
-端点の単根近くでは被積分関数は距離の $-1/2$ 乗程度、無限遠では $x^{-3/2}$ 程度なので、両積分は有限で正です。片方だけでは全実点の周期を測れません。
+単根 $a$ の近くでは $x^3-x=(x-a)q_a(x)$ となり、$q_a(a)\ne0$ です。十分近い範囲で $|q_a(x)|\ge c>0$ なので被積分関数は $c^{-1/2}|x-a|^{-1/2}$ 以下です。この上界は端点まで積分できます。無限遠でも $x\ge2$ なら $x^3-x\ge x^3/2$ なので $\sqrt2 x^{-3/2}$ で抑えられます。両積分は有限で正です。片方だけでは全実点の周期を測れません。
 <!-- definition-example-end -->
 
 ### 3.2 レギュレータ：自由部分を測る
 
-[正規高さ](../../EC/EC5/index.md#def-ec5-canonical-height)はEC5で $2\widehat h(P)=h_x(P)+O_E(1)$ となる規格化でした。BSD式の高さはその2倍 $H(P)=2\widehat h(P)$ を使います。一般の $E/\mathbb Q$ も短Weierstrass表示を選んで測れます（座標変更で有理数の対数的高さの差は有界で、極限では消えます）。高さの二次性、偏極による双線形性、自由部分上の正定値性は証明済みの性質です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VIII.9）。本講ではこれらを引用し、代表元や基底に依存しないことを含めてBSD2で証明します。
+[正規高さ](../../EC/EC5/index.md#def-ec5-canonical-height)はEC5で、有理点の $x$ 座標の対数的高さ $h_x$ について
+
+$$
+2\widehat h(P)=\lim_{n\to\infty}4^{-n}h_x([2^n]P)
+=h_x(P)+O_E(1)
+$$
+
+となる規格化でした。$[2^n]P$ は点の $2^n$ 倍、$O_E(1)$ は点 $P$ によらず曲線に依存する定数で絶対値が抑えられる誤差です。BSD式ではこの2倍の高さ $H(P)=2\widehat h(P)$ を使います。一般の $E/\mathbb Q$ も[短Weierstrass形](../../EC/EC1/index.md#thm-ec1-short-form)を取り、分母をスケーリングで払ってEC5の整数係数の設定に移せます。[許容変換](../../EC/EC1/index.md#prop-ec1-admissible-change)では $x$ 座標は非零の有理数倍と有理数の加算で変わります。固定した有理数係数のこの変換とその逆変換は分子・分母の最大値を高々定数倍にするため、対数的高さの差は有界で、$4^{-n}$ 倍した極限では消えます。
+
+高さ $H$ は二次形式として振る舞い、二つの点を足した高さから交差項を取り出す偏極によって対称なペアリングが得られます。各引数について加法的で整数倍を外に出せるため、自由部分の整数基底を用いて実係数に拡張すると[実双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)になります。さらに自由部分を実係数で拡張した空間で、非零のベクトル $v$ に対し $B(v,v)>0$ となる（正定値である）こと、有限位数点を加えても値が変わらないことは正規高さ理論の引用結果です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VIII.9）。BSD2でこの性質と基底不変性の理由を詳しく学びます。
+
+自由部分 $E(\mathbb Q)/T$ は $\mathbb Z^r$ と同型なので、整数基底とは各元が一意的に整数係数の和 $\sum_{i=1}^r n_iP_i$ として表せる基底です。有限位数点の違いはペアリングの値に影響しないので、商の基底から有理点の代表を選んで計算できます。
 
 <a id="def-bsd1-regulator"></a>
 
@@ -135,6 +162,14 @@ $$
 > であり、$r=0$ の場合は空行列式 $R_E=1$ とする。
 <!-- formal-statement-end -->
 
+高さ行列 $A=(B(P_i,P_j))_{1\le i,j\le r}$ の行番号 $i$ と列番号 $j$ は基底の添字です。[双線形形式の行列表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)のように、自由部分を実係数で拡張した空間で $v=\sum_i x_iP_i$、$w=\sum_j y_jP_j$ とすると
+
+$$
+B(v,w)=\sum_{i=1}^r\sum_{j=1}^r x_i y_j B(P_i,P_j)=x^{\mathsf T}Ay.
+$$
+
+ここで $x,y$ は基底座標を並べた列ベクトル、上付きの $\mathsf T$ は転置です。正定値性は $x^{\mathsf T}Ax>0$ がすべての非零実座標 $x$ で成立することと同値です。レギュレータの正値性と基底不変性は高さ理論の引用結果を用い、詳しい証明はBSD2で扱います。
+
 <!-- definition-example-start: def-bsd1-regulator -->
 **定義の確認**。 $y^2=x^3-x$ は第1節のとおり自由部分が零なので基底は空集合、$R_E=1$ です。階数1で生成元 $P$ の高さが $\widehat h(P)=h>0$ であれば、[正規高さの倍加則](../../EC/EC5/index.md#thm-ec5-canonical-height)より $H(2P)=4H(P)$ なので
 
@@ -142,14 +177,14 @@ $$
 B(P,P)=\frac{4H(P)-2H(P)}2=H(P)=2h.
 $$
 
-ゆえに $R_E=2h$。この数値の計算は高さ $h$ を既知とした条件付きの確認です。
+行列は $1\times1$ の $(2h)$ です。任意の非零実座標 $x$ に対する値 $2hx^2$ は正で、整数基底の変更 $P\mapsto-P$ でも変わりません。従って $R_E=2h>0$ です。この数値の計算は基底と高さ $h$ を既知とした条件付きの確認です。
 <!-- definition-example-end -->
 
 EC5の高さそのものを同じ偏極式に入れると行列の各要素が半分になり、階数 $r$ では行列式が $2^{-r}$ 倍になります。規約を混ぜてはいけません。[LMFDBの高さ規約](https://www.lmfdb.org/knowledge/show/ec.canonical_height)と[SageMathの点の高さの説明](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_point.html)も参照してください。
 
 ### 3.3 Tamagawa数：悪い還元で失う情報
 
-素数 $p$ に対し $\mathbb Q_p$ は $p$ 進完備化、$\mathbb F_p$ は剰余体です。局所最小整モデルで $p$ 進点を還元すると、悪い還元では特異点へ移る点が生じます。非特異点へ還元される部分群を $E_0(\mathbb Q_p)$ とします。この部分群性と有限指数性は局所モデル理論の事実です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VII.2, VII.6）。BSD4–5でモデルと成分の構造を学び直します。
+素数 $p$ に対し $\mathbb Q_p$ は $p$ 進完備化、$\mathbb F_p$ は剰余体です。[局所最小整モデル](../../EC/EC9/index.md#def-ec9-minimal-model)の射影座標を、すべて $p$ 進整数で少なくとも一つが単元となるように同じ非零定数でスケーリングして法 $p$ で還元します。悪い還元では還元曲線に特異点があり、そこへ移る $p$ 進点があり得ます。非特異点へ還元される部分群を $E_0(\mathbb Q_p)$ とします。指数 $[G:H]$ は部分群 $H$ の剰余類の個数で、ここでは還元後に非特異となる点で割った商群の元の個数です。この部分群性と有限指数性は局所モデル理論の事実です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VII.2, VII.6）。BSD4–5でモデルと成分の構造を学び直します。
 
 <a id="def-bsd1-tamagawa"></a>
 
@@ -174,7 +209,7 @@ $$
 
 [IWA18のTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) $\operatorname{Sha}(E/\mathbb Q)$ は、すべての完備化 $\mathbb Q_v$（実数も含む）への制限で零となる $E$ の大域1次Galoisコホモロジー類の群です。局所では零でも大域で零とは限らないことを記録します。群が有限ならその位数を $S_E$ とします。零群の位数は0ではなく1です。
 
-[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)を $n=2$ に適用すると
+[有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer)は、各完備化での局所Kummer条件を満たす有限係数のコホモロジー類からなる群です。加法群 $G$ に対して $G[2]=\{a\in G:2a=0\}$ は2倍で零になる元の部分群、$2G=\{2a:a\in G\}$ は2倍写像の像です。$G[2]$ と $G/2G$ は定義が異なります。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)を数体 $F=\mathbb Q$、素数 $p=2$、指数 $m=1$、従って $n=2$ に適用すると
 
 $$
 0\to E(\mathbb Q)/2E(\mathbb Q)
@@ -182,7 +217,7 @@ $$
 \to\operatorname{Sha}(E/\mathbb Q)[2]\to0.
 $$
 
-ここで[完全列の定義](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-exact)によれば、各中間群で直前の写像の像が直後の写像の核に一致します。例えば $E(\mathbb Q)/2E(\mathbb Q)$ が4元でSelmer群が8元と判明した場合、完全性から2-torsion部分 $\operatorname{Sha}[2]$ は2元です。ただしこれは完全列の数え上げを説明する条件付きの例であり、特定曲線でこの数値が実現するとは主張しません。有限係数の情報は群全体の有限性や位数を決めません。BSD9–10で計算と有限性の区別を掘り下げます。
+ここで[完全列の定義](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-exact)によれば、各中間群で直前の写像の像が直後の写像の核に一致します。[短完全列の特徴づけ](../../../基礎論系/CATB/CATB1-05/index.md#thm-catb1-05-short-exact-test)により、中央から右への写像は全射で、その核は左の商群と同型です。例えば左の商群が4元でSelmer群が8元なら、全射の各ファイバーは核の剰余類なので4元ずつあります。したがって $\#\operatorname{Sha}[2]=8/4=2$ です。ただしこれは完全列の数え上げを説明する条件付きの例であり、特定曲線でこの数値が実現するとは主張しません。有限係数の情報は群全体の有限性や位数を決めません。BSD9–10で計算と有限性の区別を掘り下げます。
 
 ### 3.5 有理有限位数点
 
@@ -200,9 +235,20 @@ $$
 \prod_p c_p}{t^2}.
 $$
 
-右辺の各因子は正なので、有限性を含むこの極限式は弱BSDの階数一致も含意します。左辺は完成L関数ではなく $L(E,s)$ 自身です。[Taylor先頭係数の取り出し](#prop-bsd1-leading-coefficient)によって階数の一致を仮定すれば左辺は $L^{(r)}(E,1)/r!$ です。
+右辺の各因子は正なので、有限性を含むこの極限式は弱BSDの階数一致も含意します。左辺は[完成L関数](../../EC/EC10/index.md#thm-ec10-modularity-consequences)（ガンマ因子や導手の因子を掛けた関数）ではなく $L(E,s)$ 自身です。$L^{(r)}(E,1)$ は曲線 $E$ を固定して複素変数 $s$ について $r$ 回微分し、$s=1$ に代入した値です。以後 $L(1+u)$、$L''(1)$ などは同じ $E$ を省略した記法とします。[Taylor先頭係数の取り出し](#prop-bsd1-leading-coefficient)によって階数の一致を仮定すれば左辺は $L^{(r)}(E,1)/r!$ です。
 
-階数0なら $R_E=1$ で $L(E,1)=\Omega_E S_E\prod_p c_p/t^2$、階数1なら $L'(E,1)=\Omega_E R_E S_E\prod_p c_p/t^2$ です。階数2では左辺が $L''(E,1)/2$ になります。ここでの等式はすべて精密予想の主張であり、階数が0または1というだけで全因子を含む精密式が自動的に証明されるわけではありません。解析的階数0・1の場合の階数一致とSha有限性はBSD19で、精密式の既知の範囲はBSD20で扱います。
+階数0、1、2の場合の対応を並べます。
+
+$$
+\begin{array}{c|c|c}
+r & \text{先頭係数} & \text{算術側}\\ \hline
+0 & L(E,1) & \Omega_E S_E\prod_p c_p/t^2\\
+1 & L'(E,1) & \Omega_E R_E S_E\prod_p c_p/t^2\\
+2 & L''(E,1)/2 & \Omega_E R_E S_E\prod_p c_p/t^2
+\end{array}
+$$
+
+階数0では $R_E=1$ を用い、階数2では $2!=2$ で割ります。ここでの等式はすべて精密予想の主張であり、階数が0または1というだけで全因子を含む精密式が自動的に証明されるわけではありません。解析的階数0・1の場合の階数一致とSha有限性はBSD19で、精密式の既知の範囲はBSD20で扱います。
 
 <a id="prop-bsd1-nonzero-limit"></a>
 
@@ -222,7 +268,20 @@ $$
 \frac{f(1+u)}{u^r}=u^{m-r}(b_m+u g(u))
 $$
 
-と書け、$g$ は $u=0$ の近傍で正則、$b_m\ne0$ です。$m>r$ なら極限は零です。$m<r$ なら十分小さい $u$ で $|b_m+ug(u)|\ge |b_m|/2$ なので絶対値は $|u|^{m-r}|b_m|/2$ 以上となって発散します。有限かつ非零という仮定から残るのは $m=r$ だけです。
+と書け、$g$ は $u=0$ の近傍で正則、$b_m\ne0$ です。$m>r$ なら極限は零です。$m<r$ なら $ug(u)\to0$ なので、十分小さい非零の $u$ に対して $|ug(u)|\le|b_m|/2$ が成立します。逆三角不等式により
+
+$$
+|b_m+ug(u)|\ge |b_m|-|ug(u)|\ge |b_m|/2.
+$$
+
+よって
+
+$$
+\left|\frac{f(1+u)}{u^r}\right|
+\ge \frac{|b_m|}{2|u|^{r-m}}\longrightarrow\infty.
+$$
+
+この場合は有限極限を持ちません。有限かつ非零という仮定から残るのは $m=r$ だけです。
 <!-- proof-end -->
 
 したがって精密式を有限の正の右辺との等式として証明できれば、階数の予想も同時に従います。逆方向では零点次数だけから係数の値は分からず、例えば $u^2$ と $3u^2$ は同じ次数を持ちます。
@@ -308,7 +367,15 @@ $$
 I=\int_1^\infty\frac{dx}{\sqrt{x(x-1)(x+1)}}.
 $$
 
-$1<x\le2$ では $x(x+1)\ge2$ だから被積分関数は $1/\sqrt{2(x-1)}$ 以下です。その積分は $\sqrt2$。$x\ge2$ では $x-1\ge x/2$、$x+1\ge x$ なので被積分関数は $\sqrt2 x^{-3/2}$ 以下です。この上界の積分は
+$1<x\le2$ では $x(x+1)\ge2$ なので
+
+$$
+\int_1^2\frac{dx}{\sqrt{x(x-1)(x+1)}}
+\le\int_1^2\frac{dx}{\sqrt{2(x-1)}}
+=\left[\sqrt{2(x-1)}\right]_1^2=\sqrt2.
+$$
+
+左端は広義積分として評価しています。$x\ge2$ では $x-1\ge x/2$、$x+1\ge x$ なので被積分関数は $\sqrt2 x^{-3/2}$ 以下です。この上界の積分は
 
 $$
 \int_2^\infty\sqrt2 x^{-3/2}\,dx
@@ -330,7 +397,7 @@ $E(\mathbb Q)\simeq\mathbb Z^2\oplus\mathbb Z/4\mathbb Z$ と $\#\operatorname{S
 
 自由部分の2倍商は $(\mathbb Z/2\mathbb Z)^2$。有限部分の2倍像は $\{0,2\}$ なのでその商は2元です。従って $\#(E(\mathbb Q)/2E(\mathbb Q))=4\cdot2=8$。
 
-[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)で右への全射の核がこの8元の群なので、各ファイバーは8元です。よって $\#\operatorname{Sha}[2]=32/8=4$。これは2で消える元の個数だけであり、高い2べき位数の元や奇素数成分を数えていないため、全体の位数・有限性はこれだけで決まりません。
+[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)を $p=2,m=1$ に適用すると、右への全射 $\pi$ の核がこの8元の群です。任意の像 $a$ の一つの逆像を $b$ とすれば、$\pi(x)=a$ は $\pi(x-b)=0$ と同値です。逆像全体は $b+\ker\pi$ なので8元です。よって $\#\operatorname{Sha}[2]=32/8=4$。これは2で消える元の個数だけであり、高い2べき位数の元や奇素数成分を数えていないため、全体の位数・有限性はこれだけで決まりません。
 <!-- solution-end -->
 
 ### B3. 階数2の高さ規約
@@ -355,10 +422,11 @@ $$
 2M=\begin{pmatrix}6&2\\2&4\end{pmatrix}.
 $$
 
-任意の実数 $x,y$ に対して二次式は
+ここで $x,y$ は楕円曲線の座標ではなく、自由部分の基底に関する実係数です。[高さ行列の定義](#def-bsd1-regulator)の後で導いた座標表示を、$v=w=xP_1+yP_2$ に適用します。正定値性を調べるには、任意の実数 $x,y$ に対して
 
 $$
-6x^2+4xy+4y^2
+B(v,v)=(x\ \ y)\begin{pmatrix}6&2\\2&4\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}
+=6x^2+4xy+4y^2
 =6(x+y/3)^2+\frac{10}{3}y^2.
 $$
 
@@ -375,7 +443,7 @@ $(x,y)\ne(0,0)$ では正なので正定値です。[BSDのレギュレータ](#
 <!-- solution-start -->
 ### 詳細解答
 
-最初の非零項の次数は2なので解析的rankは2。与えられた代数的rankも2であり、[弱BSD予想](#ref-bsd1-weak)の階数条件には合っています。
+ここで $O(u^3)$ は $u=0$ の近傍で絶対値が $C|u|^3$ 以下となる誤差項です。$u=s-1$ なので $u\to0$ が中心への極限に対応します。正則な $L(E,s)$ のTaylor展開の最初の非零項の次数は2なので解析的rankは2。与えられた代数的rankも2であり、[弱BSD予想](#ref-bsd1-weak)の階数条件には合っています。
 
 [Taylor先頭係数の取り出し](#prop-bsd1-leading-coefficient)によって中心での規格化極限は20で、$L''(1)=40$ です。$S=\#\operatorname{Sha}$ と置き、[精密BSD予想](#ref-bsd1-refined)の成立を仮定すると
 
