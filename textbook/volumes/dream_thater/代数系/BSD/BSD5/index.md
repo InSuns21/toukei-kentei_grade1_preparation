@@ -300,7 +300,9 @@ $$
 
 $4r^3$ は5の単元なので $v(\Delta)=n$ です。$A$ は単元だから[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小です。
 
-還元の右辺は $(x-r)^2(x+2r)$ となり、$X=x-r$ によって節点の二次部分は $y^2-3rX^2$ になります。$k^	imes$ の平方は $1,4$ なので、$r=1$ なら $3r=3$ は非平方、$r=2$ なら $3r=6\equiv1$ は平方です。
+還元の右辺は $(x-r)^2(x+2r)$ となり、$X=x-r$ によって節点の二次部分は $y^2-3rX^2$ になります。
+
+$k^	imes$ の平方は $1,4$ なので、$r=1$ なら $3r=3$ は非平方、$r=2$ なら $3r=6\equiv1$ は平方です。
 
 [最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)より、それぞれ非分裂・分裂の $I_n$ です。
 
