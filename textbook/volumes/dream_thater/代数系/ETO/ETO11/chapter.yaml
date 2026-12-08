@@ -1,0 +1,28 @@
+id: ETO11
+title: "曲線のWeil予想：Jacobian・Frobenius・正値性による証明"
+volume: foundations
+status: supplementary
+prerequisites: [ETO8, ETO9, ETO10, EC8]
+official_scope: []
+learning_objectives:
+  - Jacobianの偏極とRosati対合を説明し整数倍の随伴を計算する
+  - Weil pairingからFrobeniusと随伴の積を導出する
+  - Rosati正値性を実係数へ延長し左乗算から複素固有値の絶対値を導出する
+  - Tate加群と次数1の幾何作用を比較し曲線のWeil境界とゼータ零点を求める
+  - 双対性から相反性と関数等式を導出し点数の候補を検査する
+definitions:
+  - { id: ETO11-DEF-01, name: "アーベル多様体の偏極" }
+  - { id: ETO11-DEF-02, name: "Rosati対合" }
+theorems:
+  - { id: ETO11-THM-06, name: "アーベル多様体のTate表現と特性多項式" }
+  - { id: ETO11-THM-01, name: "Rosati正値性" }
+  - { id: ETO11-THM-02, name: "FrobeniusとRosati随伴の積" }
+  - { id: ETO11-THM-03, name: "Frobenius固有値の絶対値" }
+  - { id: ETO11-THM-04, name: "曲線のWeil境界とゼータ零点" }
+  - { id: ETO11-THM-05, name: "曲線ゼータの関数等式" }
+canonical_examples: [楕円曲線の主偏極, 整数倍のRosati随伴, 交代形式の反例, 有限体5上の楕円曲線, 種数2の候補多項式]
+problem_patterns: [ETO11-A1, ETO11-A2, ETO11-A3, ETO11-A4, ETO11-B1, ETO11-B2, ETO11-B3, ETO11-B4, ETO11-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 2 }

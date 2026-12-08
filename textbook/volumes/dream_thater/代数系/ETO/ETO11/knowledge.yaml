@@ -1,0 +1,48 @@
+chapter: ETO11
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO8, ETO9, ETO10, EC8]
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
+forward_references: []
+concepts:
+  - id: etale.polarization
+    name: "アーベル多様体の偏極"
+    kind: definition
+    introduction: formal
+    requires: [etale.jacobian-tate-module, elliptic-curve.pic-zero-group]
+  - id: etale.rosati
+    name: "Rosati対合"
+    kind: definition
+    introduction: formal
+    requires: [etale.polarization]
+  - id: etale.abelian-tate-representation
+    name: "アーベル多様体のTate表現と特性多項式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.jacobian-tate-module]
+  - id: etale.rosati-positive
+    name: "Rosati正値性"
+    kind: theorem
+    introduction: formal
+    requires: [etale.rosati, etale.abelian-tate-representation]
+  - id: etale.frobenius-adjoint
+    name: "FrobeniusとRosati随伴の積"
+    kind: theorem
+    introduction: formal
+    requires: [etale.rosati, etale.frobenius-twist, etale.abelian-tate-representation]
+  - id: etale.frobenius-absolute-value
+    name: "Frobenius固有値の絶対値"
+    kind: theorem
+    introduction: formal
+    requires: [etale.rosati-positive, etale.frobenius-adjoint, etale.abelian-tate-representation]
+  - id: etale.curve-weil
+    name: "曲線のWeil境界とゼータ零点"
+    kind: theorem
+    introduction: formal
+    requires: [etale.frobenius-absolute-value, etale.adic-curve-cohomology, etale.zeta-rationality, etale.finite-field-lefschetz-trace, etale.abelian-tate-representation]
+  - id: etale.curve-functional-equation
+    name: "曲線ゼータの関数等式"
+    kind: proposition
+    introduction: formal
+    requires: [etale.curve-weil, etale.poincare-duality, etale.cup-product-properties]
