@@ -11,7 +11,7 @@ chapters:
     title: "RH・Dirichlet GRHの零点主張と原始化"
   - id: RHP2
     path: textbook/volumes/dream_thater/代数系/RHP/RHP2
-    status: planned
+    status: completed
     title: "重み付き素数冪和とMellin・Perron反転"
   - id: RHP3
     path: textbook/volumes/dream_thater/代数系/RHP/RHP3

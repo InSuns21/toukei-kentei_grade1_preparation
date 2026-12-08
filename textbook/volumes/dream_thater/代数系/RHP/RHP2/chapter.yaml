@@ -1,0 +1,25 @@
+id: "RHP2"
+title: "重み付き素数冪和とMellin・Perron反転"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP1]
+official_scope: []
+learning_objectives:
+  - 二次文字と剰余類による非負の素数冪重みを計算できる
+  - 文字平均と対数微分から主文字の極を分離できる
+  - Mellin積分とPerron反転の収束条件を検証して余項を導出できる
+  - 零点の位数差から留数を計算し主項と零点項を区別できる
+definitions:
+  - { id: RHP2-DEF-01, name: "二次文字と剰余類で選ぶ素数冪重み" }
+  - { id: RHP2-DEF-02, name: "主項を除いた素数冪余項" }
+theorems:
+  - { id: RHP2-PROP-01, name: "重み付き級数の文字平均表示" }
+  - { id: RHP2-THM-01, name: "重み付き余項のMellin表示" }
+  - { id: RHP2-PROP-02, name: "逆数重み付きPerron反転" }
+  - { id: RHP2-THM-02, name: "重み付き余項変換の零点留数" }
+canonical_examples: ["法7と法3の重み", "主文字の極除去", "零点位数差と符号"]
+problem_patterns: [RHP2-A1, RHP2-A2, RHP2-A3, RHP2-A4, RHP2-B1, RHP2-B2, RHP2-B3, RHP2-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
