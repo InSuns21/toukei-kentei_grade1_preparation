@@ -1,0 +1,39 @@
+chapter: ETO10
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO7, ETO8, ETO9]
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+  特性多項式: linear.characteristic-polynomial
+forward_references: []
+concepts:
+  - id: etale.finite-field-lefschetz-trace
+    name: "有限体上のLefschetz跡公式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.frobenius-geometric-action, etale.frobenius-rational-fixed, etale.diagonal-class-expansion]
+  - id: etale.finite-field-zeta
+    name: "有限体上のゼータ関数"
+    kind: definition
+    introduction: formal
+    requires: [etale.frobenius-rational-fixed]
+  - id: etale.zeta-euler-product
+    name: "有限体ゼータのEuler積"
+    kind: proposition
+    introduction: formal
+    requires: [etale.finite-field-zeta, etale.closed-point-count]
+  - id: etale.trace-log-determinant
+    name: "跡と行列式の形式的対数恒等式"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: etale.zeta-rationality
+    name: "有限体ゼータの行列式表示と有理性"
+    kind: theorem
+    introduction: formal
+    requires: [etale.finite-field-lefschetz-trace, etale.finite-field-zeta, etale.trace-log-determinant]
+  - id: etale.elliptic-zeta-recurrence
+    name: "楕円曲線のゼータと点数漸化式"
+    kind: theorem
+    introduction: formal
+    requires: [etale.zeta-rationality, etale.adic-curve-cohomology, etale.poincare-duality, etale.cup-product-properties]

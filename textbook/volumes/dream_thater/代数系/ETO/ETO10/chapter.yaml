@@ -1,0 +1,25 @@
+id: ETO10
+title: "Lefschetz跡公式と点数の導出"
+volume: foundations
+status: supplementary
+prerequisites: [ETO7, ETO8, ETO9]
+official_scope: []
+learning_objectives:
+  - 幾何Frobeniusの冪とLefschetz跡公式から点数を求め交代符号を説明する
+  - 形式的冪級数としてゼータ関数を定義し閉点によるEuler積を導出する
+  - 跡と行列式の形式的対数恒等式を証明し有理性を導出する
+  - 双対性を用いて楕円曲線のFrobeniusの行列式を求め点数漸化式を導出する
+definitions:
+  - { id: ETO10-DEF-01, name: "有限体上のゼータ関数" }
+theorems:
+  - { id: ETO10-THM-01, name: "有限体上のLefschetz跡公式" }
+  - { id: ETO10-THM-02, name: "有限体ゼータのEuler積" }
+  - { id: ETO10-THM-03, name: "跡と行列式の形式的対数恒等式" }
+  - { id: ETO10-THM-04, name: "有限体ゼータの行列式表示と有理性" }
+  - { id: ETO10-THM-05, name: "楕円曲線のゼータと点数漸化式" }
+canonical_examples: [有限体上の点, アフィン直線, 射影直線, 楕円曲線, 非対角化行列]
+problem_patterns: [ETO10-A1, ETO10-A2, ETO10-A3, ETO10-A4, ETO10-B1, ETO10-B2, ETO10-B3, ETO10-B4, ETO10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
