@@ -17,6 +17,7 @@ definitions:
 theorems:
   - { id: BSD5-THM-01, name: "楕円曲線のNéronモデルと正則モデル" }
   - { id: BSD5-PROP-01, name: "Néronモデルの一意性と切断" }
+  - { id: BSD5-THM-04, name: "連結可換群に対するLangの定理" }
   - { id: BSD5-THM-02, name: "成分群によるTamagawa数の表示" }
   - { id: BSD5-THM-03, name: "乗法的還元の幾何学的成分群" }
   - { id: BSD5-PROP-02, name: "乗法的還元のTamagawa数の計算" }
