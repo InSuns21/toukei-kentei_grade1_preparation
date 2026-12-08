@@ -6,7 +6,14 @@
 
 ## 1. 平滑化和と中心化
 
-[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。以下 $\chi$ は原始Dirichlet文字で、法1の文字を $1$ とします。$y\ge1$ に対して
+[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。以下 $\chi$ は原始Dirichlet文字で、法1の文字を $1$ とします。和から極に由来する項と一次の定数項を引き、零点の影響を取り出します。
+
+<a id="def-rhp4-centered-sum"></a>
+
+<!-- formal-statement-start -->
+> **定義（原始文字の中心化平滑和）**
+>
+> 原始Dirichlet文字 $\chi$ と実数 $y\ge1$ に対して
 
 $$
 S_\chi(y)=\sum_{r\le y}\Lambda(r)\chi(r)(y/r-1),
@@ -22,7 +29,14 @@ G(y)=G_1(y)&=S_1(y)-y\log y+(1+\gamma)y
 \end{aligned}
 $$
 
-と書きます。実際、$\psi_\chi(u)=\sum_{r\le u}\Lambda(r)\chi(r)$、$\delta_\chi=\mathbf1_{\chi=1}$ と置くと、各 $r\le y$ で $y\int_r^y u^{-2}du=y/r-1$ です。有限和を積分へ戻して
+と定める。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-rhp4-centered-sum -->
+**定義の確認。** 法1の文字では $y=3$ のとき、$r=2$ の項だけが非零なので $S_1(3)=\tfrac12\log2$、従って $G(3)=\tfrac12\log2-3\log3+3(1+\gamma)$ です。法3の非自明な原始文字 $\chi$ なら $\chi(2)=-1$ なので $S_\chi(3)=-\tfrac12\log2$、$G_\chi(3)=-\tfrac12\log2+3c_\chi$ です。後者の $c_\chi$ は境界非零性によって有限であり、極のない文字に $y\log y$ を引く必要はありません。
+<!-- definition-example-end -->
+
+実際、$\psi_\chi(u)=\sum_{r\le u}\Lambda(r)\chi(r)$、$\delta_\chi=\mathbf1_{\chi=1}$ と置くと、各 $r\le y$ で $y\int_r^y u^{-2}du=y/r-1$ です。有限和を積分へ戻して
 
 $$
 S_\chi(y)=y\int_1^y\psi_\chi(u)\frac{du}{u^2}.
@@ -46,7 +60,14 @@ $$
 
 奇素数 $q,d$ は異なり、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ とします。$\chi_q,\chi_d$ を Legendre 記号、$\eta=\chi_q\chi_d$ とします。互いに素な法の原始文字の積なので $\eta$ は原始非自明です。
 
-平方剰余を $q$ で、平方非剰余を $d$ で選び、次の一つの和を作ります。
+平方剰余を $q$ で、平方非剰余を $d$ で選び、二つの二次文字を同時に使う余項を作ります。
+
+<a id="def-rhp4-two-twist-remainder"></a>
+
+<!-- formal-statement-start -->
+> **定義（二つの二次文字による素数冪余項）**
+>
+> 異なる奇素数 $q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ に対し、$\chi_q,\chi_d$ は各法の Legendre 記号、$\eta=\chi_q\chi_d$ とする。実数 $y\ge1$ について
 
 $$
 \begin{aligned}
@@ -56,6 +77,13 @@ R_{q,d}(y)&=S_{q,d}(y)-y\log y\\
 &\qquad +(1+\gamma+c_{\chi_q}-c_{\chi_d}-c_\eta)y.
 \end{aligned}
 $$
+
+と定める。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-rhp4-two-twist-remainder -->
+**定義の確認。** $q=3,d=23,y=8$ では合同条件がすべて成立します。$r=2,4,8$ は法23の平方、$r=3$ も法23の平方なので第二因子が零です。$r=5$ は法3で非平方なので第一因子が零です。$r=7$ は法3で平方、法23で非平方なので二因子はともに2です。従って $S_{3,23}(8)=4\log7/7$、$R_{3,23}(8)=4\log7/7-8\log8+8(1+\gamma+c_{\chi_3}-c_{\chi_{23}}-c_\eta)$ です。三つの文字はいずれも原始非自明で定数項は有限です。
+<!-- definition-example-end -->
 
 四項へ展開すると $S_{q,d}=S_1+S_{\chi_q}-S_{\chi_d}-S_\eta$ です。定数項も同じ符号で組み合わせて
 
