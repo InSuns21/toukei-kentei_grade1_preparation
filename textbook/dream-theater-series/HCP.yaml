@@ -11,7 +11,7 @@ chapters:
     title: "有理Hodge類・Tate twist・Hodge予想の同値定式化"
   - id: HCP2
     path: textbook/volumes/dream_thater/代数系/HCP/HCP2
-    status: planned
+    status: completed
     title: "指数完全列・Picard群・第一Chern類"
   - id: HCP3
     path: textbook/volumes/dream_thater/代数系/HCP/HCP3
