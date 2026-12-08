@@ -1,0 +1,27 @@
+id: "RHP4"
+title: "主不等式(M)と補助評価(B)/(C)"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP3]
+official_scope: []
+learning_objectives:
+  - 中心化した平滑和と二つの二次文字による余項の関係を導出できる
+  - 補助評価Bの候補数・二乗平均・一様化・尾部評価を再構成できる
+  - 補助評価Cを零点不存在領域と明示公式から導出できる
+  - 重み表の文字展開と主不等式の規格化から片側余項上界を導出できる
+  - 区間版の片側零点判定と供給条件から条件付きでRHを導ける
+definitions:
+  - { id: RHP4-DEF-01, name: "原始文字の中心化平滑和" }
+  - { id: RHP4-DEF-02, name: "二つの二次文字による素数冪余項" }
+  - { id: RHP4-DEF-03, name: "二次文字付き重み表" }
+theorems:
+  - { id: RHP4-THM-01, name: "短いスケールの補助素数評価 B" }
+  - { id: RHP4-THM-02, name: "大きなスケールの一様余項評価 C" }
+  - { id: RHP4-THM-03, name: "主不等式から片側余項評価への還元" }
+  - { id: RHP4-THM-04, name: "区間版の片側零点不存在判定" }
+canonical_examples: ["法3の非自明文字の中心化", "法3と法23の余項", "法8の二次文字付き重み表"]
+problem_patterns: [RHP4-A1, RHP4-A2, RHP4-A3, RHP4-A4, RHP4-B1, RHP4-B2, RHP4-B3, RHP4-B4, RHP4-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 4, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
