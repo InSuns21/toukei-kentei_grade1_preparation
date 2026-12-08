@@ -1,0 +1,41 @@
+chapter: RFL3
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL2, RCG1]
+forward_references: []
+concepts:
+  - id: ricci-flow.curvature-variation
+    name: Riemann 曲率作用素の時間変分
+    kind: proposition
+    introduction: formal
+    requires: [geometry.curvature-tensoriality-coordinate, ricci-flow.connection-variation]
+  - id: ricci-flow.covariant-commutator
+    name: 共変テンソルの曲率交換公式
+    kind: proposition
+    introduction: formal
+    requires: [geometry.riemann-curvature-operator, geometry.tensor-covariant-derivative]
+  - id: ricci-flow.contracted-bianchi
+    name: Ricci フローで用いる Bianchi 恒等式の縮約
+    kind: proposition
+    introduction: formal
+    requires: [geometry.second-bianchi-identity, geometry.ricci-curvature, geometry.ricci-symmetry]
+  - id: ricci-flow.ricci-evolution
+    name: 非正規化 Ricci フローの Ricci 曲率発展式
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.curvature-variation, ricci-flow.covariant-commutator, ricci-flow.contracted-bianchi, ricci-flow.flow-variations]
+  - id: ricci-flow.scalar-evolution
+    name: 非正規化 Ricci フローのスカラー曲率発展式
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.ricci-evolution, ricci-flow.flow-variations, geometry.scalar-curvature]
+  - id: ricci-flow.moving-frame
+    name: Ricci フローに沿う正規直交枠の輸送
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.riemannian-metric]
+  - id: ricci-flow.moving-curvature
+    name: Ricci フローの動く正規直交枠における曲率発展式
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.curvature-variation, ricci-flow.covariant-commutator, ricci-flow.contracted-bianchi, ricci-flow.flow-variations, ricci-flow.moving-frame, geometry.first-bianchi-identity]

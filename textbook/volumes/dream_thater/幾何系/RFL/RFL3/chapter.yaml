@@ -1,0 +1,26 @@
+id: RFL3
+title: "曲率テンソル・Ricci・スカラー曲率の発展"
+volume: foundations
+status: supplementary
+prerequisites: [RFL2, RCG1]
+official_scope: []
+learning_objectives:
+  - 接続の変分から曲率作用素の時間変分を導出できる
+  - Bianchi 恒等式の縮約と共変微分の交換を計算できる
+  - 固定座標の Ricci 曲率とスカラー曲率の発展式を導出できる
+  - 動く正規直交枠の曲率発展と二次反応を導出し球面と積で照合できる
+definitions: []
+theorems:
+  - { id: RFL3-PROP-01, name: "Riemann 曲率作用素の時間変分" }
+  - { id: RFL3-PROP-02, name: "共変テンソルの曲率交換公式" }
+  - { id: RFL3-PROP-03, name: "Ricci フローで用いる Bianchi 恒等式の縮約" }
+  - { id: RFL3-THM-04, name: "非正規化 Ricci フローの Ricci 曲率発展式" }
+  - { id: RFL3-THM-05, name: "非正規化 Ricci フローのスカラー曲率発展式" }
+  - { id: RFL3-PROP-06, name: "Ricci フローに沿う正規直交枠の輸送" }
+  - { id: RFL3-THM-07, name: "Ricci フローの動く正規直交枠における曲率発展式" }
+canonical_examples: [定数倍計量, 丸い球面, 球面と直線の積, 二つの球面の積]
+problem_patterns: [RFL3-A01, RFL3-A02, RFL3-A03, RFL3-A04, RFL3-B01, RFL3-B02, RFL3-B03, RFL3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
