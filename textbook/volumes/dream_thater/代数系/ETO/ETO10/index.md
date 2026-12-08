@@ -302,9 +302,15 @@ $$
 $Ae=ue+vf$、$Af=we+zf$ と置きます。列を基底元の像の座標として並べれば、行列と交代形式の判定は次のようにつながります。
 
 $$
-A=\begin{pmatrix}u&w\\v&z\end{pmatrix},
-\qquad
-(Ae)\cup(Af)=uw(e\cup e)+uz(e\cup f)+vw(f\cup e)+vz(f\cup f).
+A=\begin{pmatrix}u&w\\v&z\end{pmatrix}.
+$$
+
+$$
+\begin{aligned}
+(Ae)\cup(Af)
+&=uw(e\cup e)+uz(e\cup f)\\
+&\quad+vw(f\cup e)+vz(f\cup f).
+\end{aligned}
 $$
 
 交代性により第一・第四項は零で、$f\cup e=-e\cup f$ です。引き戻しが積を保つので
@@ -561,11 +567,11 @@ $\mathbb F_5$ 上の [具体例の楕円曲線](#ref-eto10-elliptic-example) を
    これは直積の点数の積に一致する。$S_2=-6$ より $m=2$ では $(1+25)(1+25+6)=26\cdot32=832$。
 3. [楕円曲線のゼータと点数漸化式](#thm-eto10-elliptic) により $\det(I-tA)=1-2t+5t^2$。次数3の作用は $5A$ なので、その因子は $\det(I-t(5A))=\det(I-(5t)A)$ である。従って $t$ を $5t$ に替えて
 
-$$
-1-2(5t)+5(5t)^2=1-10t+125t^2
-$$
+   $$
+   1-2(5t)+5(5t)^2=1-10t+125t^2.
+   $$
 
-を得る。偶数次の因子は順に $1-t,(1-5t)^2,1-25t$。[有限体ゼータの行列式表示と有理性](#thm-eto10-rationality) から
+   この多項式が次数3の因子である。偶数次の因子は順に $1-t,(1-5t)^2,1-25t$。[有限体ゼータの行列式表示と有理性](#thm-eto10-rationality) から
 
    $$
    Z(X,t)=
