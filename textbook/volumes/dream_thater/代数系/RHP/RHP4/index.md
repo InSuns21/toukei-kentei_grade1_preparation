@@ -363,7 +363,9 @@ $$
 $$
 W'(y,p)=\frac{\partial W}{\partial y}(y,p)
 =\sum_{y<r\le Z}\frac{\Lambda(r)\kappa(r)(r/p)}r.
-$$$yW'$ に上の二乗平均を適用できます（係数を $r>y$ に制限するだけ）ので $\sum_p|W'(y,p)|^2\ll |\mathcal P|\log y/y$。
+$$
+
+$yW'$ に上の二乗平均を適用できます（係数を $r>y$ に制限するだけ）ので $\sum_p|W'(y,p)|^2\ll |\mathcal P|\log y/y$。
 
 区間 $I=[V,\min(2V,Y^J)]$ を取り、積分した導関数に Cauchy–Schwarz を使えば
 
@@ -1067,7 +1069,9 @@ $r=23$ は法3で2、法8で -1 に合同です。法23では0なので $\chi_{2
 $$
 G=R_{q,d}-G_{\chi_q}+G_{\chi_d}+G_\eta
 =R_{q,d}+3+4-2\le15.
-$$$R_{q,d}$ の下界がないので、この情報だけでは $G$ の下界は得られません。上界の不等号から絶対値の上界へ変えてはいけません。
+$$
+
+$R_{q,d}$ の下界がないので、この情報だけでは $G$ の下界は得られません。上界の不等号から絶対値の上界へ変えてはいけません。
 <!-- solution-end -->
 
 <a id="ex-rhp4-a4"></a>
@@ -1191,7 +1195,9 @@ $$
 &=\frac{\lambda^{-j-1}}{j!}\int_0^\infty v^j e^{-v}dv
 =(1-t)^{-j-1}.
 \end{aligned}
-$$$t=1/2$ を選べば、Markov の不等式で
+$$
+
+$t=1/2$ を選べば、Markov の不等式で
 
 $$
 \Pr(aW\ge 2(j+1))\le e^{-(j+1)}\mathbb E[e^{aW/2}]
