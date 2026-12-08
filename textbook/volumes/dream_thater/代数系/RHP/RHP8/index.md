@@ -68,7 +68,7 @@ $$
 
 ## 2. 正方格子から極の場所を決める
 
-原点の Taylor 展開だけでは収束半径を決定できません。そこで $X$ を [Weierstrass wp 関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) として構成します。$\mathbb Z[i]=\{a+bi:a,b\in\mathbb Z\}$ は Gaussian 整数の正方格子です。$g_2,g_3$ は格子に付随する [Eisenstein 不変量](../../../解析系/CA/CA9/index.md#def-ca9-eisenstein-invariants) で、$\wp$ の微分方程式の係数を決めます。ここでいう有理型関数とは [極以外では正則な関数](../../../解析系/CA/CA4/index.md#def-ca4-meromorphic) であり、留数は [Laurent 展開の次数 $-1$ の係数](../../../解析系/CA/CA4/index.md#def-ca4-residue) です。
+原点の Taylor 展開だけでは収束半径を決定できません。そこで $X$ を [Weierstrass wp 関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) として構成します。$\mathbb Z[i]=\{a+bi:a,b\in\mathbb Z\}$ は Gaussian 整数の正方格子です。$g_2,g_3$ は格子に付随する [Eisenstein 不変量](../../../解析系/CA/CA9/index.md#def-ca9-eisenstein-invariants) で、$\wp$ の微分方程式の係数を決めます。[有理型関数](../../../解析系/CA/CA4/index.md#def-ca4-meromorphic) は 極以外では正則な関数 であり、留数は [Laurent 展開の次数 $-1$ の係数](../../../解析系/CA/CA4/index.md#def-ca4-residue) です。
 
 <a id="thm-rhp8-poles"></a>
 
@@ -136,7 +136,7 @@ $u_0$ の単純極の留数を $r$ とすると、微分方程式の最高位の
 
 ## 3. 微分値が整数になる仕組み
 
-通常の Taylor 係数には分母が現れても、原点での微分値は整数となる場合があります。解析的な収束とは切り離して、形式的冪級数（各次数の係数だけを順に計算する級数）を扱います。標数0の体では正整数の倍数の1が0にならないので階乗で割れます。ここではその体と同じ1を持つ部分環 $B$ に微分値に相当する係数が入ることを条件にします。
+通常の Taylor 係数には分母が現れても、原点での微分値は整数となる場合があります。収束するかどうかとは切り離して、形式的冪級数（各次数の係数だけを順に計算する級数）を扱います。標数0の体では正整数の倍数の1が0にならないので階乗で割れます。ここではその体と同じ1を持つ部分環 $B$ に微分値に相当する係数が入ることを条件にします。
 
 <a id="def-rhp8-hurwitz-series"></a>
 
@@ -450,7 +450,15 @@ $\ell(t)+p^{-1}\ell(t^q)$ の $t^m$ の係数は $a\ge2$ の場合 $(\kappa_k+p\
 
 <!-- formal-statement-start -->
 > **補題（レムニスケートの整係数座標変換）**
-> $p\equiv3\pmod4$ を素数、$q=p^2$、$B=\mathbb Z_{(p)}$ とする。[レムニスケート正弦](#def-rhp8-lemniscate-sine) の原点での Taylor 級数を $s$ とし、$L(T)=\sum_{e\ge0}(-1)^ep^{-e}T^{q^e}$ とすると $U=s\circ L$ は奇級数で $U\in B[[T]]$、$U'(0)=1$ である。
+> $p\equiv3\pmod4$ を満たす素数 $p$ に対し、$q=p^2$、$B=\mathbb Z_{(p)}$ とする。[レムニスケート正弦](#def-rhp8-lemniscate-sine) の原点での Taylor 級数を $s$ とする。
+$$
+L(T)=\sum_{e\ge0}(-1)^ep^{-e}T^{q^e}
+$$
+> と置く。このとき $U=s\circ L$ は奇級数であり、
+$$
+U\in B[[T]],\qquad U'(0)=1
+$$
+> が成立する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -517,7 +525,7 @@ b(z)=z-\sum_{e\ge1}(-1)^ep^{-e}b(z)^{q^e}
 $$
 を満たします。次数帰納法から $b$ の非零項の次数は $1\bmod(q-1)$ に限られます。実際、$q^e$ 個のそのような次数の和は $q^e\equiv1\bmod(q-1)$。$q^e\ge2$ なので右辺の次数 $n$ は $b$ の次数 $n$ 未満だけで決まります。
 
-この節では新たに $H(x)=\tau b(x/\tau)$ と置きます（第5節の極を除いた関数とは別です）。$L(b(x/\tau))=x/\tau$ に $\tau$ を掛け、$b(x/\tau)=H(x)/\tau$ を各項に代入すると、係数は有理数（非零次数 $n$ では $\tau^{1-n}$ が整数冪の $p$）であり
+この節では新たに $H(x)=\tau b(x/\tau)$ と置きます（第5節で使った $H$ とは別です）。$L(b(x/\tau))=x/\tau$ に $\tau$ を掛け、$b(x/\tau)=H(x)/\tau$ を各項に代入すると、係数は有理数（非零次数 $n$ では $\tau^{1-n}$ が整数冪の $p$）であり
 $$
 H=x-\sum_{e\ge1}\frac{(-1)^e}{p^{d_e}}H^{q^e},
 \qquad d_e=e+\frac{p(q^e-1)}{q-1}.
