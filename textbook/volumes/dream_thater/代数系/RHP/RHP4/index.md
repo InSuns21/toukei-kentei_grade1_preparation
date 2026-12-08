@@ -445,7 +445,7 @@ $$
 
 この項は $O(Y^{3\epsilon/4})$、第二項は指数的に小さく、第三項は $O(Y^{-J}\log Y)$。従って十分大な $Y$ で $Y^J|T_\chi(Z)|\le Y^\epsilon$。
 
-また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。よって $|T_\chi(w)|\ll1$。Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。具体的には Q2 と素数冪の余剰寄与から、ある $c>0$ について
+また $\log Q\le3z'$ なら、$w=(\log Q)^{1000}$、$\nu=(\log Q)^{-5}$、$\omega=1/4000$ で第一項は $(\log Q)^{-1/4}$、第二・第三項も有界です。よって $|T_\chi(w)|\ll1$。Chebyshev 上界と部分和から $\sum_{r\le w}\Lambda(r)/r\ll\log w$ ですが、係数1が必要なのでここだけ固定の法1に対する古典的素数定理の誤差付き形 $\sum_{r\le w}\Lambda(r)/r=\log w+O(1)$ を使います（Q2 を法2で適用して2の冪を足しても従います）。具体的には Q2 と[素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error)から、ある $c>0$ について
 
 $$
 \psi_1(v)=v+O\bigl(v e^{-c\sqrt{\log v}}\bigr)
@@ -847,7 +847,7 @@ $$
 \le 2\Delta\sum_{r\le a_t/b}\Lambda(r)\ll x\Delta.
 $$
 
-最後は第2節で [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と素数冪の余剰寄与から導いた $\psi_1(v)=O(v)$ です。セル主項では $a_t C_i$ が不変、対数項の差は $\mu a_t\log(w/b)\le \mu a_t\Delta/b\ll x\Delta$。よって余項の差も $O(x\Delta)$ です。各表の選択セルは $n\delta$ 個なので、その合計は $O(\delta b/x)$、全表で平均し $D$ で割れば $O(1/x)$ です。
+最後は第2節で [Chebyshev型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper) と[素数冪の余剰寄与](../../NT/NT8/index.md#lem-nt8-prime-powers-error)から導いた $\psi_1(v)=O(v)$ です。セル主項では $a_t C_i$ が不変、対数項の差は $\mu a_t\log(w/b)\le \mu a_t\Delta/b\ll x\Delta$。よって余項の差も $O(x\Delta)$ です。各表の選択セルは $n\delta$ 個なので、その合計は $O(\delta b/x)$、全表で平均し $D$ で割れば $O(1/x)$ です。
 
 非選択セルでは [大きなスケールの一様余項評価 C](#thm-rhp4-estimate-c) を $y=a_t/w$ に適用します。文字展開の係数絶対値和が2以下なので
 
