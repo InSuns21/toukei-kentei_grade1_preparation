@@ -2,13 +2,23 @@
 
 有限体上の方程式を一つずつ解いて点数を数えることはできます。しかし拡大次数 $m$ が大きくなると、候補は急増します。前講で扱った対角線と双対性を使うと、この点数を有限個の行列の冪の跡から得られます。本講ではさらに、無限個の点数を一つの有理関数へまとめます。
 
-$k=\mathbb F_q$（$q$ は素数冪）、$K=\bar k$、$\ell\nmid q$ を素数、$L=\mathbb Q_\ell$ とします。$X$ は $k$ 上の多様体、$\bar X=X_K$ と書きます。
+$k=\mathbb F_q$（$q$ は素数冪）、$K=\bar k$（代数閉包）、$\ell\nmid q$ を素数、$L=\mathbb Q_\ell$ とします。$X$ は $k$ 上の多様体、$\bar X=X_K$ は $K$ への基底変換です。$\#S$ は有限集合 $S$ の要素数を表します。
 
 ## 1. 固定点から交代和へ
 
 [有限体上のFrobenius射](../ETO7/index.md#def-eto7-scheme-frobenius) の $K$ への基底変換を $F$ とします。座標を $q$ 乗する射です。[Frobeniusの固定点と有理点](../ETO7/index.md#thm-eto7-rational-fixed) によると $F^m$ の幾何的固定点は $X(\mathbb F_{q^m})$ です。その個数を $N_m$ とします。
 
-一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) を考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。次数 $i$ の空間への $F^*$ の作用を $A_i$ とします。[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
+一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) を考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。
+
+次数 $i$ の空間とその次元を
+
+$$
+V_i=H^i(\bar X,L),\qquad b_i=\dim_L V_i
+$$
+
+と置きます。引き戻し $F^*:V_i\to V_i$ の行列を、各空間の固定した基底に関して $A_i$ とします。これは $b_i\times b_i$ 行列です。
+
+[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
 
 線形写像の跡 $\operatorname{tr}$ は行列の対角成分の和であり、基底に依存しません。例えば有限集合の関数空間で置換が基底を入れ替えると、対角成分は固定された基底で1、その他で0です。従って跡は固定点数です。正次元の場合は各次数の跡を交代符号で加えます。
 
@@ -31,6 +41,16 @@ $$
 
 写像 $f=F^m$ のグラフ $\Gamma_f$ は $x\mapsto(x,f(x))$ の像です。グラフと対角線の交点は固定点です。接空間上で $df=0$（標数 $p$ において $q^m$ 乗の微分が零）なので、グラフの接空間は $(v,0)$、対角線の接空間は $(w,w)$ の形です。両者の共通部分は零で、次元の和は $2d$ です。したがって横断的に交わり、各固定点の交叉の重複度は1です。
 
+ここで $\Delta$ は対角線、$\iota_f:\bar X\to\bar X\times\bar X$ はグラフへの埋め込みです。$\operatorname{cl}$ は [エタールサイクル類写像](../ETO9/index.md#thm-eto9-cycle)、$\operatorname{Tr}$ は [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) の最高次のトレース写像で、行列の跡 $\operatorname{tr}$ とは区別します。
+
+$e_{ia}$（$1\le a\le b_i$）を $V_i$ の基底とし、$f_{ia}$ を補次数 $2d-i$、ねじり $d$ の双対基底とします。すなわち $\operatorname{Tr}_{\bar X}(e_{ia}\cup f_{ib})=\delta_{ab}$ です。ここで $\delta_{ab}$ は $a=b$ のとき1、そうでなければ0です。
+
+[エタールKünneth公式](../ETO9/index.md#thm-eto9-kunneth) の外積は、二つの射影 $p_1,p_2$ を用いて $u\boxtimes v=p_1^*u\cup p_2^*v$ と表されます。$p_1\circ\iota_f=\operatorname{id}$、$p_2\circ\iota_f=f$ なので、[エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) により
+
+$$
+\iota_f^*(f_{ia}\boxtimes e_{ia})=f_{ia}\cup f^*e_{ia}.
+$$
+
 [サイクル類とトレースの評価公式](../ETO9/index.md#thm-eto9-cycle-evaluation) をグラフの埋め込みに、[エタール対角類の双対基底展開](../ETO9/index.md#prop-eto9-diagonal) を対角線に適用すると、
 
 $$
@@ -42,15 +62,53 @@ N_m
 \end{aligned}
 $$
 
-ここで $e_{ia}$ は次数 $i$ の基底、$f_{ia}$ は $\operatorname{Tr}(e_{ia}\cup f_{ib})=\delta_{ab}$ を満たす補次数・ねじり $d$ の双対基底です。最初の等号は [エタールサイクル類写像](../ETO9/index.md#thm-eto9-cycle) の横断交叉と点の評価によります。
+積の空間の次元は $2d$ で、両サイクル類の積は次数 $4d$、ねじり $2d$ の最高次の類です。最初の等号は [エタールサイクル類写像](../ETO9/index.md#thm-eto9-cycle) の横断交叉と点の評価によります。
 
-行列の成分を $(A_i^m)_{ba}$ とすれば $f^*e_{ia}=\sum_b(A_i^m)_{ba}e_{ib}$ です。[エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) で順序を交換すると $(-1)^{i(2d-i)}=(-1)^i$ が付きます。従って各項は $(-1)^i(A_i^m)_{aa}$ です。足し合わせると跡公式の右辺になります。一般の交叉理論や跡公式の構成は引用の範囲とし、ここでは先行講の定理からこの横断的な場合の符号を再構成しました。
+行列の成分を $(A_i^m)_{ba}$ とすれば $f^*e_{ia}=\sum_b(A_i^m)_{ba}e_{ib}$ です。[エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) で順序を交換すると $(-1)^{i(2d-i)}=(-1)^i$ が付きます。従って、双対基底の評価条件を使うと
+
+$$
+\begin{aligned}
+\operatorname{Tr}_{\bar X}(f_{ia}\cup f^*e_{ia})
+&=(-1)^i\sum_b(A_i^m)_{ba}\delta_{ba}\\
+&=(-1)^i(A_i^m)_{aa}.
+\end{aligned}
+$$
+
+足し合わせると跡公式の右辺になります。一般の交叉理論や跡公式の構成は引用の範囲とし、ここでは先行講の定理からこの横断的な場合の符号を再構成しました。
+
+<a id="ref-eto10-compact-trace"></a>
 
 固有でない滑らかな準射影多様体では、一般の Grothendieck–Lefschetz 跡公式（SGA 4½, Rapport, formule des traces）の定数係数版で普通の群を [エタール固有支持コホモロジー](../ETO9/index.md#def-eto9-compact) に取り替えます。例えば $\mathbb A^1_k$ では [アフィン直線の計算](../ETO9/index.md#ref-eto9-localization) より $H_c^2=L(-1)$ のみが非零です。幾何 Frobenius は [有限体上のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) により $q$ 倍なので跡は $q^m$ です。普通の群は次数0の $L$ だけで、誤って使うと1になります。固有性を外すと支持の条件が必要です。
 
 ## 2. 点数を一つの級数にまとめる
 
-点数列を記録するために変数 $t$ を導入します。以下の級数は解析的な収束を要求しない形式的冪級数です。標数0の体上で定数項が零の級数 $u$ に対して $\exp u=\sum_{j\ge0}u^j/j!$、$\log(1+u)=\sum_{j\ge1}(-1)^{j+1}u^j/j$ を使います。各係数に寄与する項は有限個です。両者は互いに逆で、形式微分により通常の指数・対数の積の法則も成り立ちます。例えば $(\log(1+u))'=u'/(1+u)$ となるため、積の対数と対数の和は微分と定数項が一致します。
+点数列を記録するために変数 $t$ を導入します。標数0の体 $M$ に対して $M[[t]]$ は係数が $M$ に属する形式的冪級数の環であり、解析的な収束を要求しません。$tM[[t]]$ は定数項が零の級数、$1+tM[[t]]$ は定数項が1の級数の集合です。前者の任意の級数 $u=u(t)$ に対して
+
+$$
+\exp u=\sum_{j\ge0}\frac{u^j}{j!},
+\qquad
+\log(1+u)=\sum_{j\ge1}\frac{(-1)^{j+1}u^j}{j}
+$$
+
+と定めます。$u^j$ の $t$ の最低次数は少なくとも $j$ なので、各係数に寄与する項は有限個です。
+
+プライムは変数 $t$ に関する形式微分を表し、$u(t)=\sum_{n\ge1}u_nt^n$ なら
+
+$$
+u'=\frac{du}{dt}=\sum_{n\ge1}nu_nt^{n-1}.
+$$
+
+積の微分則から $(u^j)'=ju^{j-1}u'$ です。これを対数の定義に代入すると
+
+$$
+\begin{aligned}
+(\log(1+u))'
+&=u'\sum_{j\ge1}(-1)^{j+1}u^{j-1}\\
+&=\frac{u'}{1+u}.
+\end{aligned}
+$$
+
+最後の等号は形式的な等比級数で、$1+u$ は定数項が1なので逆元を持ちます。指数についても項別に微分すると $(\exp u)'=u'\exp u$ です。標数0では微分が零の級数は定数ですから、$\log(\exp u)$ と $u$ は微分も定数項も一致します。逆向きも、$\exp(\log(1+u))/(1+u)$ を微分すると零となり、定数項が1なので成立します。積の対数と対数の和も積の微分則から微分と定数項が一致します。
 
 <a id="def-eto10-zeta"></a>
 
@@ -75,7 +133,7 @@ $$
 指数を取ると $Z(X,t)=1/(1-t)=1+t+t^2+\cdots$ となり、定数項1の有理係数の形式的冪級数です。定義の条件を直接確認できました。
 <!-- definition-example-end -->
 
-閉点を一つずつ用いて同じ級数を作ることもできます。次数 $d$ の閉点は拡大次数が $d$ の倍数のときに $d$ 個の点を与えました。
+閉点を一つずつ用いて同じ級数を作ることもできます。[閉点の次数別点数公式](../ETO7/index.md#thm-eto7-closed-point-count) では、閉点 $P$ の剰余体 $\kappa(P)$ の拡大次数 $d=[\kappa(P):k]$ が $m$ を割るとき、その閉点が $d$ 個の $\mathbb F_{q^m}$ 有理点を与えます。
 
 <a id="prop-eto10-euler"></a>
 
@@ -112,7 +170,7 @@ $$
 
 ## 3. 冪の跡から行列式へ
 
-行列 $A$ の跡 $\operatorname{tr}(A^m)$ を毎回求める代わりに、有限次数の多項式 $\det(I-tA)$ を用います。
+行列 $A$ の跡 $\operatorname{tr}(A^m)$ を毎回求める代わりに、有限次数の多項式 $\det(I-tA)$ を用います。ここで $I$ は $A$ と同じ大きさの単位行列、$\det$ は行列式です。この多項式は $t=0$ で $\det I=1$ となるため、前節の形式的対数を取れます。
 
 <a id="prop-eto10-logdet"></a>
 
@@ -249,9 +307,41 @@ $$
 
 次数1の幾何 Frobenius 行列を $A$ とします。[有限体上のLefschetz跡公式](#thm-eto10-trace) の $m=1$ から $N_1=1-\operatorname{tr}A+q$、従って $\operatorname{tr}A=a$ です。
 
-[エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) と [エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) により、最高次の定数係数の生成元を固定すると、次数1の積は完全な交代形式です。基底 $e,f$ を $e\cup f$ が生成元となるよう選びます。これは任意の非零 $e$ に対し完全性で $f$ を選び、積が生成元になるようスカラー倍すれば可能です。
+[エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) と [エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) により、最高次の定数係数の生成元 $\omega\in H^2(\bar E,L)$ を固定すると、
 
-$Ae=ue+vf$、$Af=we+zf$ と置きます。引き戻しが積を保つので
+$$
+x\cup y=B(x,y)\omega
+$$
+
+によって $H^1(\bar E,L)$ 上の双線形形式 $B$ が定まります。双対性のねじり $L(1)$ は一次元なので、係数をねじらない場合も積は非退化です。
+
+また次数1の交換符号は $-1$ であり、$L$ の標数は0なので
+
+$$
+x\cup x=-x\cup x
+\quad\Longrightarrow\quad
+x\cup x=0.
+$$
+
+従って $B$ は交代形式です。非退化性とは、任意の非零 $x$ に対してある $y$ が存在し $B(x,y)\ne0$ となることです。正定値性を要求しているわけではありません。
+
+基底 $e,f$ を $e\cup f=\omega$ となるよう選びます。これは任意の非零 $e$ に対し完全性で $f$ を選び、積が生成元になるようスカラー倍すれば可能です。
+
+$Ae=ue+vf$、$Af=we+zf$ と置きます。列を基底元の像の座標として並べれば、行列と交代形式の判定は次のようにつながります。
+
+$$
+A=\begin{pmatrix}u&w\\v&z\end{pmatrix}.
+$$
+
+$$
+\begin{aligned}
+(Ae)\cup(Af)
+&=uw(e\cup e)+uz(e\cup f)\\
+&\quad+vw(f\cup e)+vz(f\cup f).
+\end{aligned}
+$$
+
+交代性により第一・第四項は零で、$f\cup e=-e\cup f$ です。引き戻しが積を保つので
 
 $$
 (Ae)\cup(Af)=(uz-vw)e\cup f
@@ -260,7 +350,14 @@ $$
 
 最後の等号は最高次が $L(-1)$ であることと [有限体上のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) によります。従って $\det A=uz-vw=q$ です。
 
-代数閉包上の二つの固有値を $\alpha,\beta$ とすれば、特性多項式は $x^2-ax+q$ で、$\alpha+\beta=a,\alpha\beta=q$ です。三角化を用いた [跡と行列式の形式的対数恒等式](#prop-eto10-logdet) の証明と同様に $S_m=\operatorname{tr}(A^m)=\alpha^m+\beta^m$ です。根の方程式にそれぞれ $\alpha^{m-2},\beta^{m-2}$ を掛けて加えると漸化式が従います。初期値は $S_0=2,S_1=a$ です。
+代数閉包上の二つの固有値を $\alpha,\beta$ とすれば、特性多項式は $x^2-ax+q$ で、$\alpha+\beta=a,\alpha\beta=q$ です。三角化を用いた [跡と行列式の形式的対数恒等式](#prop-eto10-logdet) の証明と同様に $S_m=\operatorname{tr}(A^m)=\alpha^m+\beta^m$ です。$m\ge2$ では、根の方程式 $\alpha^2-a\alpha+q=0$、$\beta^2-a\beta+q=0$ にそれぞれ $\alpha^{m-2},\beta^{m-2}$ を掛けて加えます。
+
+$$
+\alpha^m+\beta^m
+=a(\alpha^{m-1}+\beta^{m-1})-q(\alpha^{m-2}+\beta^{m-2}).
+$$
+
+これが $S_m=aS_{m-1}-qS_{m-2}$ です。初期値は $S_0=2,S_1=a$ です。
 
 [有限体上のLefschetz跡公式](#thm-eto10-trace) に代入して点数を得ます。さらに [有限体ゼータの行列式表示と有理性](#thm-eto10-rationality) の奇数次因子は
 
@@ -278,7 +375,14 @@ $$
 
 $E:y^2=x^3+x$ の射影閉包を考えます。標数5では右辺の根は $0,2,3$ で、導関数 $3x^2+1$ はこれらでそれぞれ $1,3,3$ となり零ではありません。
 
-アフィン部の特異点があるなら $2y=0$ と $3x^2+1=0$ および方程式が同時成立する必要があるため、特異点はありません。
+アフィン方程式の左辺を $G(x,y)=y^2-x^3-x$ とします。偏微分では他方の変数を固定するので
+
+$$
+\frac{\partial G}{\partial y}=2y,\qquad
+\frac{\partial G}{\partial x}=-(3x^2+1).
+$$
+
+アフィン部の特異点では $G=0$ と両偏微分の消滅が同時に必要です。標数5では $2y=0$ から $y=0$、さらに $G=0$ から $x^3+x=0$ となります。しかしその三つの根では上で計算したとおり $3x^2+1$ は零ではないため、代数閉包上にも特異点はありません。
 
 射影方程式は
 
@@ -288,7 +392,7 @@ Y^2Z=X^3+XZ^2
 
 $$
 
-で、無限遠点は $[0:1:0]$ のみです。左辺から右辺を引いた多項式の $Z$ 微分は $Y^2-2XZ$ で、この点で1です。従って射影閉包は代数閉包上でも滑らかです（アフィン部の根は既に全て列挙済みです）。
+で、無限遠点は $[0:1:0]$ のみです。左辺から右辺を引いた斉次多項式を $G_h(X,Y,Z)$ とすると、$X,Y$ を固定した偏微分は $\partial G_h/\partial Z=Y^2-2XZ$ で、この点で1です。従って射影閉包は代数閉包上でも滑らかです（アフィン部の根は既に全て列挙済みです）。
 
 滑らかな平面三次曲線は幾何的連結です（代数閉包上で複数の成分があれば射影平面内で交わり、交点は特異点となります）。[滑らかな平面曲線の種数公式](../../AG/AG3-11/index.md#cor-ag3-11-plane-genus) に次数3を代入すると種数は $(3-1)(3-2)/2=1$ です。この有理点を原点に取れます。
 
@@ -376,7 +480,7 @@ $$
 $\mathbb A^1_{\mathbb F_3}$ の拡大次数2の点数を固有支持の群から求めよ。普通の群を使うとどこで失敗するか。
 
 <!-- solution-start -->
-**詳細解答**。[アフィン直線の計算](../ETO9/index.md#ref-eto9-localization) より $H_c^2=L(-1)$ のみが非零である。[有限体上のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) で幾何 Frobenius は3倍、二乗の跡は9。次数2の符号は正なので一般の固有支持の跡公式による答えは9である。普通の群では $H^0=L$ のみが非零で跡は1になる。非固有の場合に必要な支持条件を落としたことが原因である。
+**詳細解答**。[アフィン直線の計算](../ETO9/index.md#ref-eto9-localization) より $H_c^2=L(-1)$ のみが非零である。[有限体上のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) で幾何 Frobenius は3倍、二乗の跡は9。次数2の符号は正なので[一般の固有支持の跡公式](#ref-eto10-compact-trace) による答えは9である。普通の群では $H^0=L$ のみが非零で跡は1になる。非固有の場合に必要な支持条件を落としたことが原因である。
 <!-- solution-end -->
 
 <a id="eto10-b1"></a>
@@ -489,7 +593,13 @@ $\mathbb F_5$ 上の [具体例の楕円曲線](#ref-eto10-elliptic-example) を
    $$
 
    これは直積の点数の積に一致する。$S_2=-6$ より $m=2$ では $(1+25)(1+25+6)=26\cdot32=832$。
-3. [楕円曲線のゼータと点数漸化式](#thm-eto10-elliptic) により $\det(I-tA)=1-2t+5t^2$。次数3の因子は $t$ を $5t$ に替えた $1-10t+125t^2$ である。偶数次の因子は順に $1-t,(1-5t)^2,1-25t$。[有限体ゼータの行列式表示と有理性](#thm-eto10-rationality) から
+3. [楕円曲線のゼータと点数漸化式](#thm-eto10-elliptic) により $\det(I-tA)=1-2t+5t^2$。次数3の作用は $5A$ なので、その因子は $\det(I-t(5A))=\det(I-(5t)A)$ である。従って $t$ を $5t$ に替えて
+
+   $$
+   1-2(5t)+5(5t)^2=1-10t+125t^2.
+   $$
+
+   この多項式が次数3の因子である。偶数次の因子は順に $1-t,(1-5t)^2,1-25t$。[有限体ゼータの行列式表示と有理性](#thm-eto10-rationality) から
 
    $$
    Z(X,t)=
