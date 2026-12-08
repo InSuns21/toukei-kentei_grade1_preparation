@@ -108,7 +108,7 @@ d&\equiv7\pmod{16},&
 \end{aligned}
 $$
 
-> $q,d$ は $M_0$ と互いに素で、$q$ および $Y^{\epsilon/5}$ 以下の全奇素数は $d+1$ を割る。法 $8M_0$ の任意の原始文字 $\xi$（導手が $8M_0$ を割るものを含む）と $(i,j)\in\{0,1\}^2\setminus\{(0,0)\}$ に対し、原始積文字 $\chi=\xi\chi_q^i\chi_d^j$ は全 $Y\le y\le Y^J$ で
+> $q,d$ は $M_0$ と互いに素で、$q$ および $Y^{\epsilon/5}$ 以下の全奇素数は $d+1$ を割る。導手が $8M_0$ を割る任意の原始文字 $\xi$（法1の文字を含む）と $(i,j)\in\{0,1\}^2\setminus\{(0,0)\}$ に対し、原始積文字 $\chi=\xi\chi_q^i\chi_d^j$ は全 $Y\le y\le Y^J$ で
 
 $$
 |G_\chi(y)|\le y^{1/2+\epsilon/2},
@@ -158,7 +158,7 @@ k_*\ll \exp(-c_3\log U/\log l)+\exp(-c_3\sqrt{\log U}).
 $$
 
 実際、対数重み付き和を $\Theta(v)$ とすると、候補数は
-$\Theta(U)/\log U-\Theta(\sqrt U)/\log\sqrt U+\int_{\sqrt U}^U\Theta(v)/(v(\log v)^2)dv$ です。$\Theta=A_b$ の部分を積分 by parts すれば $I_b$ になり、残りは $O(k_* A_b(U)/\log U)$。$A_b'(v)=(1-\chi_1(b)v^{\beta_1-1})/\varphi(l)$ は $\chi_1(b)=1$ の場合に単調増加、それ以外の場合は $1/\varphi(l)$ 以上 $2/\varphi(l)$ 以下です。従って $A_b(U)\ll\log U\, I_b$ であり、相対誤差の式を得ます。例外実零点について Q1 の下界 $1-\beta_1\gg1/l_0$ を使うと、$l=l_0$ で $v\in[U/2,U]$ のとき $1-v^{\beta_1-1}\gg 1/l_0$ です。ゆえに
+$\Theta(U)/\log U-\Theta(\sqrt U)/\log\sqrt U+\int_{\sqrt U}^U\Theta(v)/(v(\log v)^2)dv$ です。$\Theta=A_b$ の部分を部分積分 すれば $I_b$ になり、残りは $O(k_* A_b(U)/\log U)$。$A_b'(v)=(1-\chi_1(b)v^{\beta_1-1})/\varphi(l)$ は $\chi_1(b)=1$ の場合に単調増加、それ以外の場合は $1/\varphi(l)$ 以上 $2/\varphi(l)$ 以下です。例外項の符号が正のとき、$h=1-\beta_1>0$ とおくと $A_b(U)\le U A_b'(U)$ です。また $\log(U/2)\ge\frac12\log U$ より $1-e^{-h\log(U/2)}\ge(1-e^{-h\log U})/2$（$1-e^{-v}$ の凹性）です。従って $[U/2,U]$ では $A_b'(v)\ge A_b'(U)/2$、ゆえに $I_b\ge U A_b'(U)/(4\log U)$ です。符号が負または例外がない場合も $A_b(U)\ll U/\varphi(l)$ と $I_b\gg U/(\varphi(l)\log U)$ から同じ比較が従います。従って $A_b(U)\ll\log U\, I_b$ であり、相対誤差の式を得ます。例外実零点について Q1 の下界 $1-\beta_1\gg1/l_0$ を使うと、$l=l_0$ で $v\in[U/2,U]$ のとき $1-v^{\beta_1-1}\gg 1/l_0$ です。ゆえに
 
 $$
 |\mathcal P|\gg \frac{U}{l_0^2\log U}\ge U^{9/10}
@@ -300,7 +300,7 @@ $$
 l_0=16q\prod_{3\le p\le z,\ p\text{ 素数}}p,\qquad U=e^{z'},\qquad F=8M_0e^z
 $$
 
-とし、中国剰余定理で $a_0\equiv7\pmod{16}$、$a_0\equiv-1$ を他の素因数に対して課します。$q>z$ なので互いに素な法の組です。$\Xi$ は先の各 $\xi$ と $\xi\chi_q$ の集合です。[Chebyshev 型上界](../../NT/NT8/index.md#thm-nt8-chebyshev-upper)のうち $\sum_{p\le z}\log p\le3z$ を用いると（または Q2 の法2の漸近式から $2z$ 以下として）、十分大な $Y$ で $\log l_0\le4z$ となります。従って $\log U\ge(\log Y)^2\log l_0/4$。小素因数は $z<Y^{1/4}$、大素因数は $q>Z^2$、$F\le\sqrt U$、$\log(FU)\le Y^{\epsilon/4}$ です。よって同じ議論で $d$ を選べます。各文字の箱の高さは一回目が $8M_0e^z$、二回目が $8M_0e^{z+z'}$ であり、定数項の評価に必要な $\log Q\le3z'$ も成り立ちます。二素数は十分大きいので $M_0$ を割らず、所要の全条件が従います。
+とし、中国剰余定理で $a_0\equiv7\pmod{16}$、$a_0\equiv-1$ を他の素因数に対して課します。$q>z$ なので互いに素な法の組です。$\Xi$ は先の各 $\xi$ と $\xi\chi_q$ の集合です。Q2 を法2に適用し、素数2の寄与を加えると $\sum_{p\le z}\log p\le2z$ となるので、十分大な $Y$ で $\log l_0\le4z$ となります。従って $\log U\ge(\log Y)^2\log l_0/4$。小素因数は $z<Y^{1/4}$、大素因数は $q>Z^2$、$F\le\sqrt U$、$\log(FU)\le Y^{\epsilon/4}$ です。よって同じ議論で $d$ を選べます。各文字の箱の高さは一回目が $8M_0e^z$、二回目が $8M_0e^{z+z'}$ であり、定数項の評価に必要な $\log Q\le3z'$ も成り立ちます。二素数は十分大きいので $M_0$ を割らず、所要の全条件が従います。
 <!-- proof-end -->
 
 例えば $M_0=1$ で $\xi=1$ を選ぶと、三つの文字 $\chi_q,\chi_d,\eta$ が同時に短いスケールで小さいという (B) を得ます。ここで導手の対数が $Y$ の正の冪であり、$y$ の対数よりずっと大きいことに注意します。固定した文字に対する全域上界ではありません。
@@ -366,7 +366,7 @@ $$
 
 を得ます。実際、これより右に零点があれば Z1 により実非主文字の実零点ですが、右辺の幅は $c_0$ 以下に選んであるので矛盾します。
 
-関数等式による [零点の反射](../RHP1/index.md#thm-rhp1-primitive-zero-classification)（法1ではζの関数等式）を反対側に適用すると、$|t|\le2$ なら $\beta\gg1/\lambda$、従って $1/|\rho|\ll\lambda$。Z2 によりこの範囲は $O(\lambda)$ 個なので低い零点の逆数和は $O(\lambda^2)$。$j\le |t|<j+1$、$j\ge2$ では $1/|\rho|\le1/j$、零点個数は $O(\lambda+\log(j+3))$ です。これを $j\le T$ まで足して、調和級数と積分比較により
+関数等式による [零点の反射](../RHP1/index.md#thm-rhp1-primitive-zero-classification)（法1では[ζの零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)）を反対側に適用すると、$|t|\le2$ なら $\beta\gg1/\lambda$、従って $1/|\rho|\ll\lambda$。Z2 によりこの範囲は $O(\lambda)$ 個なので低い零点の逆数和は $O(\lambda^2)$。$j\le |t|<j+1$、$j\ge2$ では $1/|\rho|\le1/j$、零点個数は $O(\lambda+\log(j+3))$ です。これを $j\le T$ まで足して、調和級数と積分比較により
 
 $$
 \sum_{|\operatorname{Im}\rho|<T}\frac1{|\rho|}
@@ -551,11 +551,11 @@ $h/n\ge x^{-\epsilon/8}/2$、$\delta\ge x^{-\epsilon}$ なので、それぞれ�
 $$
 \begin{aligned}
 R_{q,d}(x)&\le E/D+O_\epsilon(1+\log x),\\
-G(x)&\ll_\epsilon x^{1/2+C'\epsilon}\quad\text{（上からの評価）}
+G(x)&\le C_\epsilon x^{1/2+C'\epsilon}
 \end{aligned}
 $$
 
-> が成立する。第二式は $G(x)\le C_\epsilon x^{1/2+C'\epsilon}$ の意味であり、$|G(x)|$ の上界を主張しない。$C'$ は絶対定数である。
+> が成立する。第二式は片側上界であり、$|G(x)|$ の上界を主張しない。$C'$ は絶対定数である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -728,7 +728,7 @@ $d_*<r_*<\sigma-\theta$ なので、両辺を $d_*^{-j-1}$ で割ると、右辺
 
 最後にスケールの供給条件を明示します。これは (M) の一つのスケールにおける証明とは別です。固定した十分小さな任意の $\epsilon>0$ について、任意に大きな $Z_0$ があり、**全ての** $x\in[Z_0,Z_0^{3/2}]$ に対して、第5節の (M) のデータが存在すると仮定します。しかも各 $x$ で用いる同じ補助素数 $q,d$ は、ある $Y$、$x^{1/J}\le Y\le x$（$J$ は $\epsilon$ のみに依存）に対して [B](#thm-rhp4-estimate-b) の条件を満たすものとします。$Y,q,d$ は $x$ ごとに変化してよく、$C,C'$ と上界の定数は $x$ に依存しないことが必要です。
 
-この供給条件により [C](#thm-rhp4-estimate-c) の仮定も同じ $q,d$ で成立し、[主不等式から片側余項評価への還元](#thm-rhp4-main-to-remainder) によって全ての区間上で $G(x)\le C_\epsilon x^{1/2+C'\epsilon}$。任意の $\theta\in(1/2,1)$ を固定し、$1/2+C'\epsilon<\theta$ となるよう $\epsilon$ を先に選びます。次に $Z_0$ を十分大きく取って定数 $C_\epsilon$ を指数の差で吸収すると、全 $x\in[Z_0,Z_0^{3/2}]$ で $G(x)\le x^\theta$ となります。[区間版の片側零点不存在判定](#thm-rhp4-interval-landau) から ζ の零点は $\operatorname{Re}s>\theta$ にありません。$\theta$ は任意なので実部 $1/2$ より右に非自明零点はなく、ζ の関数等式による反射対称性で RH が従います。
+この供給条件により [C](#thm-rhp4-estimate-c) の仮定も同じ $q,d$ で成立し、[主不等式から片側余項評価への還元](#thm-rhp4-main-to-remainder) によって全ての区間上で $G(x)\le C_\epsilon x^{1/2+C'\epsilon}$。任意の $\theta\in(1/2,1)$ を固定し、$1/2+C'\epsilon<\theta$ となるよう $\epsilon$ を先に選びます。次に $Z_0$ を十分大きく取って定数 $C_\epsilon$ を指数の差で吸収すると、全 $x\in[Z_0,Z_0^{3/2}]$ で $G(x)\le x^\theta$ となります。[区間版の片側零点不存在判定](#thm-rhp4-interval-landau) から ζ の零点は $\operatorname{Re}s>\theta$ にありません。$\theta$ は任意なので実部 $1/2$ より右に非自明零点はなく、[ζ の零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)で RH が従います。
 
 これは (M) と供給条件から RH への論証であって、(M) 自体と供給条件の証明ではありません。v2 では §III.11 の H0–H11 が一スケールの (M) の証明責務、H12 が区間全体での供給責務です。
 
@@ -811,7 +811,7 @@ $\epsilon>0$ なので $1/2+\epsilon$ が他の指数より大きく、$x>1$ で
 
 #### B1. 二乗平均から全区間へ
 
-有限集合 $\mathcal P$ の各元に絶対連続関数 $W_p$ が対応し、$V\le y\le2V$ で $\sum_p |W_p(V)|^2\le C V\log V\,|\mathcal P|$ および $\sum_p |W'_p(y)|^2\le C|\mathcal P|\log(2V)/V$ とする。$\max_{y\in[V,2V]}|W_p(y)|>V^{1/2+\tau}/2$ となる元の割合を評価し、$V=2^aY$ について合計せよ。
+有限非空集合 $\mathcal P$、$Y\ge2$、$\tau>0$ とする。各元に絶対連続関数 $W_p$ が対応し、$V\le y\le2V$ で $\sum_p |W_p(V)|^2\le C V\log V\,|\mathcal P|$ および $\sum_p |W'_p(y)|^2\le C|\mathcal P|\log(2V)/V$ とする。$\max_{y\in[V,2V]}|W_p(y)|>V^{1/2+\tau}/2$ となる元の割合を評価し、$V=2^aY$ について合計せよ。
 
 - Level: B
 - ID: RHP4-B1
@@ -918,7 +918,7 @@ G(x)\le K_\epsilon x^{1/2+C'\epsilon}+3x^{1/2+\epsilon/2}
 \le (K_\epsilon+3)x^{1/2+C_*\epsilon}.
 $$
 
-$\theta-1/2-C_*\epsilon>0$ なので $Z_0^{\theta-1/2-C_*\epsilon}\ge K_\epsilon+3$ となる十分大な $Z_0$ を選べます。区間内の全 $x\ge Z_0$ で定数が吸収され $G(x)\le x^\theta$。このような区間は任意に遠くへ選べるので [区間版の片側零点不存在判定](#thm-rhp4-interval-landau) の仮定を満たし、$\operatorname{Re}\rho>\theta$ に零点はありません。$\theta$ を $1/2$ に近づけ、関数等式による反射対称性を使えば RH です。
+$\theta-1/2-C_*\epsilon>0$ なので $Z_0^{\theta-1/2-C_*\epsilon}\ge K_\epsilon+3$ となる十分大な $Z_0$ を選べます。区間内の全 $x\ge Z_0$ で定数が吸収され $G(x)\le x^\theta$。このような区間は任意に遠くへ選べるので [区間版の片側零点不存在判定](#thm-rhp4-interval-landau) の仮定を満たし、$\operatorname{Re}\rho>\theta$ に零点はありません。$\theta$ を $1/2$ に近づけ、[ζ の零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry)を使えば RH です。
 
 (a) 一点だけでは、対数変数上の核が集中する全区間で $\max(g,0)$ を $e^{\theta u}$ 以下に抑えられません。その点の積分への寄与は零であり、区間外の粗い上界しか使えなくなります。(b) 例えば $K_\epsilon(x)=x$ なら $x^{\theta-1/2-C_*\epsilon}$ はこの係数を吸収できないため、定数の吸収段階が失敗します。従ってデータの存在の量化と定数の一様性は別の条件として必要です。
 <!-- solution-end -->
