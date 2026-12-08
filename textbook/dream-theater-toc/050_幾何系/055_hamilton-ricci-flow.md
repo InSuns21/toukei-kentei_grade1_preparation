@@ -5,3 +5,4 @@
 2. [RFL2 逆計量・体積要素・接続の変分](textbook/volumes/dream_thater/幾何系/RFL/RFL2/index.md)
 3. [RFL3 曲率テンソル・Ricci・スカラー曲率の発展](textbook/volumes/dream_thater/幾何系/RFL/RFL3/index.md)
 4. [RFL4 微分同相不変性と弱放物性](textbook/volumes/dream_thater/幾何系/RFL/RFL4/index.md)
+5. [RFL5 DeTurck trick・strict parabolicity](textbook/volumes/dream_thater/幾何系/RFL/RFL5/index.md)
