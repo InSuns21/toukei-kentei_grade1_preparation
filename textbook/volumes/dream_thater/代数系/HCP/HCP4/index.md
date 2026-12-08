@@ -8,7 +8,15 @@
 
 $H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。
 
-$n\ge1$ の場合は射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。$n=0$ では連結な $M$ は一点であり、複素零次群は $(0,0)$ 型、他の次数は零である。
+$n\ge1$ の場合は射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。
+
+$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、添字の範囲は
+
+$$
+0\le a,b\le n
+$$
+
+である。$n=0$ では連結な $M$ は一点であり、複素零次群は $(0,0)$ 型、他の次数は零である。
 
 [有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により有理係数群をその中に埋め込む。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を
 
@@ -26,7 +34,15 @@ $n\ge1$ のとき射影埋込み $i:X\hookrightarrow\mathbb P^N_{\mathbb C}$ を
 
 $D\in CH^1(X)$ を、この束の因子の類とする。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)より $\operatorname{cl}_{\mathbb Q}(D)=h$ である。
 
-[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より $h$ は有理 $(1,1)$ 類である。以下 $L(a)=h\smile a$ と書き、$L^m$ は $m$ 回の合成（$m\ge0$ は整数）、$h^m$ は $m$ 回のcup積とする。$L^0$ は恒等写像、$h^0=1$ である。従って
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より $h$ は有理 $(1,1)$ 類である。以下、超平面類によるcup積を
+
+$$
+L(a)=h\smile a
+$$
+
+と書く。非負整数 $m$ に対して $L^m$ はこの写像の反復合成、$h^m$ は超平面類の反復cup積とする。零回の場合は $L^0$ が恒等写像、$h^0=1$ が単位元である。
+
+従って
 
 $$
 L^m:H^k\longrightarrow H^{k+2m},
@@ -75,7 +91,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により、$\omega=i^*\omega_{\mathrm{FS}}$ はKähler基本形式であり、比較同型の下で（$a_{\mathbb C}$ は有理類 $a$ の複素係数像、$[\eta]_d$ は閉微分形式 $\eta$ のde Rham類を表す）
+[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により、$\omega=i^*\omega_{\mathrm{FS}}$ はKähler基本形式である。
+
+ここで $a_{\mathbb C}$ は有理類 $a$ の複素係数像、$[\eta]_d$ は閉微分形式 $\eta$ のde Rham類を表す。比較同型の下で
 
 $$
 h_{\mathbb C}=[\omega/(2\pi)]_d.
@@ -103,7 +121,9 @@ $$
 L^ma=\sum_i\left(\sum_j A_{ij}x_j\right)f_i.
 $$
 
-到着空間の元を $b=\sum_i y_if_i$ と書く。従って逆像の存在と一意性は座標列の方程式 $Ax=y$ の可解性と一意性に一致する。複素化してもこれらは基底のままであり、行列は同じ $A$ である。複素係数上で同型なので $\det A\ne0$ である。$\operatorname{adj}(A)$ を余因子行列の転置（随伴行列）とすれば
+到着空間の元を $b=\sum_i y_if_i$ と書く。従って逆像の存在と一意性は座標列の方程式 $Ax=y$ の可解性と一意性に一致する。複素化してもこれらは基底のままであり、行列は同じ $A$ である。
+
+複素係数上で同型なので $\det A\ne0$ である。$\operatorname{adj}(A)$ を余因子行列の転置（随伴行列）とすれば
 
 $$
 A^{-1}=\frac{\operatorname{adj}(A)}{\det A}
@@ -125,7 +145,11 @@ $$
 全次数での複素単射性から $\alpha_{\mathbb C}=\gamma$ である。従って $\alpha$ は有理かつ $(p,p)$ 型であり、所望の全射性が従う。
 <!-- proof-end -->
 
-この議論では複素係数での逆写像を任意に選んだのではない。有理行列の逆を取ったうえで、その複素像の型を確認した。任意に選んだKähler類ではこの有理性は保証されない。例えば射影直線上で規格化された $h$ の代わりに $\sqrt{2}h$ を使うと、正の定数倍なのでKähler性は保たれるが、$1$ の像は $\sqrt{2}h$ となる。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)より $h$ は有理二次群の基底なので、この像は有理類ではない。
+この議論では複素係数での逆写像を任意に選んだのではない。有理行列の逆を取ったうえで、その複素像の型を確認した。任意に選んだKähler類ではこの有理性は保証されない。
+
+例えば射影直線上で規格化された $h$ の代わりに $\sqrt{2}h$ を使うと、正の定数倍なのでKähler性は保たれるが、$1$ の像は $\sqrt{2}h$ となる。
+
+[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)より $h$ は有理二次群の基底なので、この像は有理類ではない。
 
 ## 3. Hodge類を戻せたら、サイクルも前へ送る
 
@@ -203,7 +227,9 @@ $$
 
 $n=0$ ではこれで全余次元が終了する。
 
-$n\ge1$ とする。$M$ は閉連結実 $2n$ 次元多様体であり、[複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation)を持つ。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)をまず整数係数で適用する。コンパクト滑らかな多様体は有限三角形分割を持ち、その有限自由鎖・余鎖複体を $\mathbb Q$ へ係数拡大できる。$\mathbb Q$ は $\mathbb Z$ の局所化なのでテンソル積は完全であり、ホモロジー・コホモロジーと可換である。cap積も係数拡大と両立するため、有理係数でも
+$n\ge1$ とする。$M$ は閉連結実 $2n$ 次元多様体であり、[複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation)を持つ。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)をまず整数係数で適用する。
+
+コンパクト滑らかな多様体は有限三角形分割を持ち、その有限自由鎖・余鎖複体を $\mathbb Q$ へ係数拡大できる。$\mathbb Q$ は $\mathbb Z$ の局所化なのでテンソル積は完全であり、ホモロジー・コホモロジーと可換である。cap積も係数拡大と両立するため、有理係数でも
 
 $$
 H^{2n}(X;\mathbb Q)\cong H_0(M;\mathbb Q)
@@ -214,7 +240,7 @@ $$
 
 [サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)はこの双対写像の逆で点の類を作るため、$\operatorname{cl}_{\mathbb Q}([P])$ が最上次数を生成する。
 
-[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の型の添字はともに $n$ 以下で和が $2n$ なので、最上次数は $(n,n)$ 型のみである。従って余次元 $n$ も全射である。
+[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)によれば、最上次数では二つの型の添字がともに複素次元以下で、その和が実次元に等しい。よって $(n,n)$ 型のみである。従って余次元 $n$ も全射である。
 
 余次元1は[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)で成立する。
 
@@ -254,7 +280,13 @@ $z=-7D/3$ と選べば $Dz=-7D^2/3$ となる。
 
 複素次元4で $k=2$ を選ぶと、Hard Lefschetzの指数は $4-2=2$ である。従って同型は $L^2:H^2\to H^6$ であり、$H^4$ への全射性を主張していない。$k=4$ なら指数は零なので $L^0:H^4\to H^4$ は恒等写像である。
 
-[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)は $k\le n$ のとき $L_H^{n-k+1}$ の核である。ここでは $n=k=4$ なので指数は1であり、有理係数版を $P^4_{\mathbb Q}=\ker(L:H^4(X;\mathbb Q)\to H^6(X;\mathbb Q))$ と置く。規格化で非零定数を掛けても核は同じである。この場合には中央次数の分解を直接導ける。
+[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)は $k\le n$ のとき $L_H^{n-k+1}$ の核である。ここでは $n=k=4$ なので指数は1であり、有理係数版を
+
+$$
+P^4_{\mathbb Q}=\ker(L:H^4(X;\mathbb Q)\to H^6(X;\mathbb Q))
+$$
+
+と置く。規格化で非零定数を掛けても核は同じである。この場合には中央次数の分解を直接導ける。
 
 <a id="prop-hcp4-middle-obstruction"></a>
 
@@ -299,7 +331,13 @@ $$
 
 [射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と[有限型コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)の有理係数版により $u^3=v^3=0$、四次群の基底は $u^2,uv,v^2$ となる。
 
-Segre埋込みは二因子の斉次座標 $[x_i]$、$[y_j]$ から $[x_i y_j]$ を作る写像である。座標が非零の開集合の間で超平面束の局所枠を替えると、比 $(x_{i'}y_{j'})/(x_i y_j)$ は二因子の比の積になる。従って超平面束は両因子の超平面束の引き戻しのテンソル積である。[解析的指数完全列と第一Chern類](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)の群準同型性により $h=u+v$ となる。
+Segre埋込みは二因子の斉次座標 $[x_i]$、$[y_j]$ から $[x_i y_j]$ を作る写像である。座標が非零の開集合の間で超平面束の局所枠を替えると、対応する比は
+
+$$
+\frac{x_{i'}y_{j'}}{x_i y_j}=\frac{x_{i'}}{x_i}\frac{y_{j'}}{y_j}
+$$
+
+となる。従って超平面束は両因子の超平面束の引き戻しのテンソル積である。[解析的指数完全列と第一Chern類](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)の群準同型性により $h=u+v$ となる。
 
 $u,v$ はいずれも次数2なので [cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)の符号は $(-1)^{2\cdot2}=1$ である。以下の多項式計算ではこの可換性を使う。積を展開すると
 
@@ -307,7 +345,15 @@ $$
 (u+v)(u^2-uv+v^2)=u^3+v^3=0.
 $$
 
-$\gamma=u^2-uv+v^2$ は基底係数から非零である。二因子の超平面因子の引き戻しの類を $U,V$ とすれば $u=\operatorname{cl}_{\mathbb Q}(U)$、$v=\operatorname{cl}_{\mathbb Q}(V)$ である。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)から
+$\gamma=u^2-uv+v^2$ は基底係数から非零である。
+
+二因子の超平面因子の引き戻しの類を $U,V$ とすれば
+
+$$
+u=\operatorname{cl}_{\mathbb Q}(U),\qquad v=\operatorname{cl}_{\mathbb Q}(V)
+$$
+
+である。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)から
 
 $$
 \gamma=\operatorname{cl}_{\mathbb Q}(U^2-UV+V^2).
@@ -532,7 +578,9 @@ $$
 \operatorname{cl}_{\mathbb Q}(Dz)=h\smile\alpha=\beta.
 $$
 
-$Dz$ の余次元は3である。一方、$p=1$ では指数は $5-2=3$、到着余次元は4である。$L^2$ で余次元3へ写すことはできても、その全射性は [超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の結論ではない。
+$Dz$ の余次元は3である。一方、$p=1$ では指数は $5-2=3$、到着余次元は4である。
+
+$L^2$ で余次元3へ写すことはできても、その全射性は [超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の結論ではない。
 <!-- solution-end -->
 
 ### Level C
