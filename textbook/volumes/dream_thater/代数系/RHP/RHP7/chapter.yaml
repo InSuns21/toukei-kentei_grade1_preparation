@@ -1,0 +1,31 @@
+id: "RHP7"
+title: "算術的対象と評価写像"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP6, AFR21, ANF1]
+official_scope: []
+learning_objectives:
+  - CM数体上のHermitian形式と双対格子の行列表示から自己双対性を判定する
+  - 格子類・安定化群・重み・レベルから有限類集合上の形式と核写像を構成する
+  - 二つの空間鎖の次元と周期による評価写像の型を追跡する
+  - 持ち上げ独立性と整数構造・整除性を条件付きで導出し実在の仮定を区別する
+definitions:
+  - { id: RHP7-DEF-01, name: "CM数体上のHermitian空間" }
+  - { id: RHP7-DEF-02, name: "Hermitian格子とその双対" }
+  - { id: RHP7-DEF-03, name: "定値Hermitian格子の類集合" }
+  - { id: RHP7-DEF-04, name: "格子類上の重み付き形式" }
+  - { id: RHP7-DEF-05, name: "有限類集合間の核写像" }
+  - { id: RHP7-DEF-06, name: "形式的Taylorジェット" }
+theorems:
+  - { id: RHP7-THM-01, name: "自由格子の双対の行列表示" }
+  - { id: RHP7-THM-02, name: "総正定値格子の安定化群の有限性" }
+  - { id: RHP7-THM-03, name: "重み付き形式の固定部分空間表示" }
+  - { id: RHP7-THM-04, name: "二つの空間鎖の次元差" }
+  - { id: RHP7-THM-05, name: "評価の持ち上げ独立性" }
+  - { id: RHP7-THM-06, name: "評価像の整除性の合成" }
+canonical_examples: ["Gaussian整数環の自己双対格子", "レベル標識と安定化群", "二段の有限核", "持ち上げ独立性と整除性"]
+problem_patterns: [RHP7-A1, RHP7-A2, RHP7-A3, RHP7-A4, RHP7-B1, RHP7-B2, RHP7-B3, RHP7-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
