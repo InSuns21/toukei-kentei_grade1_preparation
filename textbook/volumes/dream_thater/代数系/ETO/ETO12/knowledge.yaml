@@ -1,0 +1,36 @@
+chapter: ETO12
+scope: dream-theater
+coverage: complete
+prerequisites: [ETO9, ETO10, ETO11]
+forward_references: []
+concepts:
+  - id: etale.frobenius-pure-weight
+    name: "有限体Frobeniusの純粋な重み"
+    kind: definition
+    introduction: formal
+    requires: [etale.frobenius-geometric-action, etale.l-adic-cohomology]
+  - id: etale.deligne-purity
+    name: "Deligneの純性定理"
+    kind: theorem
+    introduction: formal
+    requires: [etale.frobenius-pure-weight, etale.zeta-rationality]
+  - id: etale.higher-weil-functional-equation
+    name: "高次元有限体ゼータの関数等式"
+    kind: proposition
+    introduction: formal
+    requires: [etale.zeta-rationality, etale.frobenius-dual-matrix]
+  - id: etale.higher-weil-point-bound
+    name: "高次元の点数誤差評価"
+    kind: theorem
+    introduction: formal
+    requires: [etale.deligne-purity, etale.finite-field-lefschetz-trace, etale.poincare-duality]
+  - id: etale.weil-product-amplification
+    name: "直積による中間次数の純性の導出"
+    kind: proposition
+    introduction: formal
+    requires: [etale.frobenius-pure-weight, etale.kunneth-formula]
+  - id: etale.finite-field-tate-classes
+    name: "有限体上のTate類の空間"
+    kind: definition
+    introduction: formal
+    requires: [etale.cycle-class-map, etale.tate-twist, etale.frobenius-geometric-action]

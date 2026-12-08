@@ -51,5 +51,5 @@ chapters:
     title: "曲線のWeil予想：Jacobian・Frobenius・正値性による証明"
   - id: ETO12
     path: textbook/volumes/dream_thater/代数系/ETO/ETO12
-    status: planned
+    status: completed
     title: "高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界"

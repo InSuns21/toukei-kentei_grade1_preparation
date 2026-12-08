@@ -12,3 +12,4 @@
 9. [ETO9 Poincaré双対性・Künneth・cycle class比較](textbook/volumes/dream_thater/代数系/ETO/ETO9/index.md)
 10. [ETO10 Lefschetz跡公式と点数の導出](textbook/volumes/dream_thater/代数系/ETO/ETO10/index.md)
 11. [ETO11 曲線のWeil予想：Jacobian・Frobenius・正値性による証明](textbook/volumes/dream_thater/代数系/ETO/ETO11/index.md)
+12. [ETO12 高次元Weil予想の定理とDeligneの証明構造・Tate予想／RHPへの境界](textbook/volumes/dream_thater/代数系/ETO/ETO12/index.md)
