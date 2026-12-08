@@ -93,7 +93,7 @@ $$
 <!-- definition-example-start: def-hcp1-tate-twist -->
 **定義の確認**。[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $V=H^2(\mathbb P^1;\mathbb Q)$ の複素化は型 $(1,1)$ の1次元空間である。
 
-点のサイクル類を $h$ とすると、[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)により $\int_{\mathbb P^1}h=1$ で非零なので $V=\mathbb Qh$、$V_{\mathbb C}=\mathbb Ch$ である。$m=1$ のとき
+点のサイクル類を $h$ とすると、[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)により $\int_{\mathbb P^1}h=1$ で非零なので $V=\mathbb Qh$、$V_{\mathbb C}=\mathbb Ch$ である。$m=1$ のとき
 
 $$
 V(1)^{0,0}=V^{1,1}=\mathbb Ch,\qquad
@@ -142,7 +142,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp1-hodge-morphism -->
-**定義の確認**。$V=\mathbb Q(0)$、$W=H^2(\mathbb P^1;\mathbb Q)(1)$ として、点の双対類を $h$ とする。[Tate twistの定義](#def-hcp1-tate-twist)より両者の重さは0である。
+**定義の確認**。$V=\mathbb Q(0)$、$W=H^2(\mathbb P^1;\mathbb Q)(1)$ として、点の双対類を $h$ とする。[有理Hodge構造のTate twist](#def-hcp1-tate-twist)より両者の重さは0である。
 
 $f(t)=2th$（$t\in\mathbb Q$）は有理線形で、その複素線形拡張は
 
@@ -228,7 +228,7 @@ $Z$ が滑らかなら $\pi=\mathrm{id}$ としてよい。
 
 従って $f_*[\widetilde Z]_{\mathrm{top}}=j_*[Z]_{\mathrm{top}}$ である。
 
-[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)で $c=\operatorname{cl}_{\mathbb Q}([Z])$ と置く。$c$ は整数係数類の像なので有理である。
+[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)で $c=\operatorname{cl}_{\mathbb Q}([Z])$ と置く。$c$ は整数係数類の像なので有理である。
 
 次数 $2d$ の閉複素形式 $\eta$ を取る。
 
@@ -362,7 +362,7 @@ $C$ を複素次元1の滑らかな連結射影曲線とする。[Hodge分解](.
 | 1 | $h^{1,0}=g$、$h^{0,1}=g$ |
 | 2 | $h^{1,1}=1$ |
 
-余次元0では $[C]$ の双対類が1、余次元1では点 $P$ の双対類 $u$ が $\int_C u=1$ を満たす正の生成元である（[サイクル類の定義](../../CYC/CYC10/index.md#def-cyc10-cycle-class)）。従って各次数の有理Hodge類は $q[C]$ または $q[P]$ の像として表せる。曲線については全ての余次元で予想の条件が成立する。
+余次元0では $[C]$ の双対類が1、余次元1では点 $P$ の双対類 $u$ が $\int_C u=1$ を満たす正の生成元である（[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)）。従って各次数の有理Hodge類は $q[C]$ または $q[P]$ の像として表せる。曲線については全ての余次元で予想の条件が成立する。
 
 ### 5.2 射影直線の積
 
@@ -443,7 +443,7 @@ $h$ を $\mathbb P^1$ の一点の双対類とし、$f(1)=\frac32 h$ で定め�
 <!-- solution-start -->
 ### 詳細解答
 
-[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $h$ は $(1,1)$ 型で、[Tate twistの定義](#def-hcp1-tate-twist)によってtwist後は $(0,0)$ 型、重さ0となる。
+[射影直線のHodge型](../../../幾何系/HOD/HOD1-09/index.md#prop-hod1-09-projective-line)より $h$ は $(1,1)$ 型で、[有理Hodge構造のTate twist](#def-hcp1-tate-twist)によってtwist後は $(0,0)$ 型、重さ0となる。
 
 始域も重さ0である。$f(t)=\frac32 th$（$t\in\mathbb Q$）は有理線形であり、複素化すると
 
