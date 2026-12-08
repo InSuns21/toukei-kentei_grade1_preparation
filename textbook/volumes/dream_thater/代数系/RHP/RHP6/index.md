@@ -15,10 +15,24 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp6-cm-field -->
-**定義の確認。** $K=\mathbb Q(\sqrt{-7})$ を取ります。$\mathbb Q$ の埋め込みは恒等写像で総実です。$X^2+7$ は実根を持たず有理数上既約なので $[K:\mathbb Q]=2$ です。どの埋め込みも $\sqrt{-7}$ を $\pm i\sqrt7$ に送るため像は実数に含まれません。したがって $K$ は CM数体です。複素共役 $c$ は $\sqrt{-7}\mapsto-\sqrt{-7}$ と作用し、固定される元は $a+b\sqrt{-7}$ のうち $b=0$ のもの、つまり $\mathbb Q$ です。
+**定義の確認。
+
+** $K=\mathbb Q(\sqrt{-7})$ を取ります。
+
+$\mathbb Q$ の埋め込みは恒等写像で総実です。
+
+$X^2+7$ は実根を持たず有理数上既約なので $[K:\mathbb Q]=2$ です。
+
+どの埋め込みも $\sqrt{-7}$ を $\pm i\sqrt7$ に送るため像は実数に含まれません。
+
+したがって $K$ は CM数体です。
+
+複素共役 $c$ は $\sqrt{-7}\mapsto-\sqrt{-7}$ と作用し、固定される元は $a+b\sqrt{-7}$ のうち $b=0$ のもの、つまり $\mathbb Q$ です。
 <!-- definition-example-end -->
 
-以下、$d\equiv7\pmod8$ を満たす素数 $d$ を取り $K=\mathbb Q(\sqrt{-d})$ とします。[二次体の判別式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant)より $-d\equiv1\pmod4$ なので
+以下、$d\equiv7\pmod8$ を満たす素数 $d$ を取り $K=\mathbb Q(\sqrt{-d})$ とします。
+
+[二次体の判別式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant)より $-d\equiv1\pmod4$ なので
 
 $$
 \mathcal O_K=\mathbb Z[(1+\sqrt{-d})/2],\qquad D_K=-d.
@@ -26,7 +40,11 @@ $$
 
 ## 2. 二次文字が分解を検出する
 
-[Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)を使って $\chi_K(n)=(n/d)$ と置きます。法 $d$ で非零平方なら1、非平方なら $-1$、$d$ の倍数なら0です。ここでいう素数の惰性とは、[完全分裂・惰性・分岐](../../ANF/ANF4/index.md#def-anf4-splitting-types)のうち $(p)$ が素イデアルのまま残り、剰余次数が2となる場合です。
+[Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)を使って $\chi_K(n)=(n/d)$ と置きます。
+
+法 $d$ で非零平方なら1、非平方なら $-1$、$d$ の倍数なら0です。
+
+ここでいう素数の惰性とは、[完全分裂・惰性・分岐](../../ANF/ANF4/index.md#def-anf4-splitting-types)のうち $(p)$ が素イデアルのまま残り、剰余次数が2となる場合です。
 
 <a id="thm-rhp6-character-splitting"></a>
 
@@ -67,16 +85,30 @@ $$
 \end{aligned}
 $$
 
-最後は $(d-1)/2$ が奇数なので、符号二つの積が1になるためです。[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)を $D_K=-d$ に適用すると、値1なら完全分裂、値 $-1$ なら惰性です。$p=d$ では判別式が零となり分岐、文字の値も0です。
+最後は $(d-1)/2$ が奇数なので、符号二つの積が1になるためです。
+
+[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)を $D_K=-d$ に適用すると、値1なら完全分裂、値 $-1$ なら惰性です。
+
+$p=d$ では判別式が零となり分岐、文字の値も0です。
 
 $p=2$ の場合は $D_K\equiv1\pmod8$ なので完全分裂します。一方、[第二補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)より $(2/d)=1$ です。これで全素数を尽くしました。
 <!-- proof-end -->
 
-例えば $d=7$ の非零平方は $1,2,4$ です。$2$ は分裂、$3$ は惰性、$7$ は分岐、$11$ は法7で4なので分裂します。$p=3$ の剰余体は9元、$p=7$ の剰余体は7元であり、どちらも素イデアルが一つというだけでは同じ現象ではありません。
+例えば $d=7$ の非零平方は $1,2,4$ です。
+
+$2$ は分裂、$3$ は惰性、$7$ は分岐、$11$ は法7で4なので分裂します。
+
+$p=3$ の剰余体は9元、$p=7$ の剰余体は7元であり、どちらも素イデアルが一つというだけでは同じ現象ではありません。
 
 ## 3. Frobenius は奇数回で共役を残す
 
-素数 $p\ne d$ とその上の素イデアル $\mathfrak p$ を取ります。剰余体の $p$ 乗写像 $\bar z\mapsto\bar z^p$ を算術的 Frobenius と呼びます。非分岐の場合、局所体の自己同型へ一意に持ち上がります（[惰性群と剰余次数の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)）。二次体では素数が分裂するか惰性かによって、この作用は恒等または複素共役になります。
+素数 $p\ne d$ とその上の素イデアル $\mathfrak p$ を取ります。
+
+剰余体の $p$ 乗写像 $\bar z\mapsto\bar z^p$ を算術的 Frobenius と呼びます。
+
+非分岐の場合、局所体の自己同型へ一意に持ち上がります（[惰性群と剰余次数の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)）。
+
+二次体では素数が分裂するか惰性かによって、この作用は恒等または複素共役になります。
 
 <a id="prop-rhp6-frobenius-parity"></a>
 
@@ -106,7 +138,11 @@ $$
 
 [二次文字による補助体の素数選択](#thm-rhp6-character-splitting)により分裂の場合は局所次数1です。したがって Frobenius は恒等写像です。惰性の場合は局所次数2、分岐指数1、剰余次数2です。[惰性群と剰余次数の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)で惰性群の位数は1、剰余体の Galois 群は $p$ 乗写像が生成する位数2の群です。大域の複素共役は唯一の非自明な自己同型であり、惰性の素イデアルを固定するため局所体に作用します。従って持ち上げられた非自明な元は $c$ です。
 
-[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)より $\chi_K(p^h)=\chi_K(p)^h$ です。値1なら全ての冪で1、値 $-1$ なら奇数冪で $-1$、偶数冪で1です。$c^2=1$ も同じ偶奇を持ちます。
+[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)より $\chi_K(p^h)=\chi_K(p)^h$ です。
+
+値1なら全ての冪で1、値 $-1$ なら奇数冪で $-1$、偶数冪で1です。
+
+$c^2=1$ も同じ偶奇を持ちます。
 <!-- proof-end -->
 
 $d=7,p=3$ では $\sqrt{-7}$ の剰余を $u$ とすると $u^2=-7=2$（法3）です。従って $u^3=2u=-u$、$u^9=(-u)^3=u$。実際に一回では共役、二回では恒等となります。分岐する $p=d$ ではこの非分岐の持ち上げを適用できません。$\chi_K(d^h)=0$ は別に処理します。
@@ -162,11 +198,21 @@ $$
 =\tfrac{14}{3}\log3+2\log5+\tfrac37\log7.
 $$
 
-$g(n)=\mathbf1_{n\equiv1\pmod q}$ とすれば剰余類を限定した重みになります。[RHP4の重み表](../RHP4/index.md#def-rhp4-weight-table)では $g$ が行・列の選択、$w$ がセルごとの正の重みです。セルが有限個なら最小の重みを $w_*$ に取れます。係数2はこの文字の差から生じたものであり、個々の局所評価写像の消失度が既に2倍と証明されたわけではありません。
+$g(n)=\mathbf1_{n\equiv1\pmod q}$ とすれば剰余類を限定した重みになります。
+
+[RHP4の重み表](../RHP4/index.md#def-rhp4-weight-table)では $g$ が行・列の選択、$w$ がセルごとの正の重みです。
+
+セルが有限個なら最小の重みを $w_*$ に取れます。
+
+係数2はこの文字の差から生じたものであり、個々の局所評価写像の消失度が既に2倍と証明されたわけではありません。
 
 ## 5. 円分 CM数体を作る
 
-後続では $K$ だけでなく、1の原始 $q$ 乗根 $\zeta_q=\exp(2\pi i/q)$ を添加した $E=K(\zeta_q)$ を用います。円分体を加えると、重みを割り当てる埋め込みの集合を合同類でラベル付けできます。ここでは $q$ と $d$ が互いに素という条件が重要になります。
+後続では $K$ だけでなく、1の原始 $q$ 乗根 $\zeta_q=\exp(2\pi i/q)$ を添加した $E=K(\zeta_q)$ を用います。
+
+円分体を加えると、重みを割り当てる埋め込みの集合を合同類でラベル付けできます。
+
+ここでは $q$ と $d$ が互いに素という条件が重要になります。
 
 <a id="thm-rhp6-cyclotomic-cm"></a>
 
@@ -186,12 +232,20 @@ $$
 
 ### 証明の見取り図
 
-まず二次 Gauss 和を計算し、$K$ を $d$ 次円分体に入れます。互いに素な二つの円分体の合成体の次数を比較して $K$ と $q$ 次円分体が独立であることを確かめます。最後に複素共役の固定体が総実であることを確認します。
+まず二次 Gauss 和を計算し、$K$ を $d$ 次円分体に入れます。
+
+互いに素な二つの円分体の合成体の次数を比較して $K$ と $q$ 次円分体が独立であることを確かめます。
+
+最後に複素共役の固定体が総実であることを確認します。
 
 <!-- proof-start -->
 ### 証明
 
-$\eta=\zeta_d$、$\chi(n)=(n/d)$ として $G=\sum_{a=1}^{d-1}\chi(a)\eta^a$ を考えます。非零平方と非平方の個数はそれぞれ $(d-1)/2$ なので $\sum_{a=1}^{d-1}\chi(a)=0$ です。添字を $a=-b$ と置き換え、[第一補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)で $\chi(-1)=-1$ を使うと $\overline G=-G$ です。
+$\eta=\zeta_d$、$\chi(n)=(n/d)$ として $G=\sum_{a=1}^{d-1}\chi(a)\eta^a$ を考えます。
+
+非零平方と非平方の個数はそれぞれ $(d-1)/2$ なので $\sum_{a=1}^{d-1}\chi(a)=0$ です。
+
+添字を $a=-b$ と置き換え、[第一補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)で $\chi(-1)=-1$ を使うと $\overline G=-G$ です。
 
 一方、$|G|^2$ の二重和で $a=tb$（法 $d$）と置き換えると、$b$ は非零なので $t$ も非零の全剰余類を走ります。乗法性と $\chi(b)^2=1$ より
 
@@ -207,29 +261,61 @@ $$
 
 内側の和は $t=1$ で $d-1$、それ以外では等比級数 $\sum_{b=0}^{d-1}\eta^{(t-1)b}=0$ から $-1$ です。従って $G^2=-d$ であり $K\subset\mathbb Q(\eta)$ です。
 
-$A=\mathbb Q(\eta)$、$B=\mathbb Q(\zeta_q)$ と書きます。$\eta=\zeta_{dq}^{q}$、$\zeta_q=\zeta_{dq}^{d}$ であり、$u q+v d=1$ となる整数 $u,v$ が存在するので $\zeta_{dq}=\eta^u\zeta_q^v$ です。よって合成体 $AB=\mathbb Q(\zeta_{dq})$ です。[円分多項式の既約性](../../../幾何系/SQC/SQC5/index.md#thm-sqc5-cyclotomic-irreducibility)より
+$A=\mathbb Q(\eta)$、$B=\mathbb Q(\zeta_q)$ と書きます。
+
+$\eta=\zeta_{dq}^{q}$、$\zeta_q=\zeta_{dq}^{d}$ であり、$u q+v d=1$ となる整数 $u,v$ が存在するので $\zeta_{dq}=\eta^u\zeta_q^v$ です。
+
+よって合成体 $AB=\mathbb Q(\zeta_{dq})$ です。
+
+[円分多項式の既約性](../../../幾何系/SQC/SQC5/index.md#thm-sqc5-cyclotomic-irreducibility)より
 
 $$
 [AB:\mathbb Q]=\varphi(dq)=\varphi(d)\varphi(q)=[A:\mathbb Q][B:\mathbb Q].
 $$
 
-ここで $\varphi(n)$ は法 $n$ の単数の個数です。中央の等式は中国剰余定理で法 $dq$ の単数が法 $d$ と法 $q$ の単数の組に対応することによります。従って $[AB:B]=[A:\mathbb Q]$ です。もし $K\subset B$ なら $K$ 上の $A$ の基底が $B$ 上で $AB$ を張り、$[AB:B]\le[A:K]=[A:\mathbb Q]/2$ となって矛盾します。従って $X^2+d$ は $B$ 上も既約で、$[E:B]=2$。塔の次数公式から
+ここで $\varphi(n)$ は法 $n$ の単数の個数です。
+
+中央の等式は中国剰余定理で法 $dq$ の単数が法 $d$ と法 $q$ の単数の組に対応することによります。
+
+従って $[AB:B]=[A:\mathbb Q]$ です。
+
+もし $K\subset B$ なら $K$ 上の $A$ の基底が $B$ 上で $AB$ を張り、$[AB:B]\le[A:K]=[A:\mathbb Q]/2$ となって矛盾します。
+
+従って $X^2+d$ は $B$ 上も既約で、$[E:B]=2$。
+
+塔の次数公式から
 
 $$
 [E:K]=[E:\mathbb Q]/2=[B:\mathbb Q]=\varphi(q).
 $$
 
-$\zeta_q$ の $K$ 上の最小多項式は次数 $\varphi(q)$ の円分多項式そのものです。根 $\zeta_q^a$（$\gcd(a,q)=1$）は全て $E$ 内にあり、相異なるので $E/K$ は Galois 拡大で、各自己同型は $\zeta_q\mapsto\zeta_q^a$ で決まります。合成は指数の乗法となり、主張の群同型を得ます。
+$\zeta_q$ の $K$ 上の最小多項式は次数 $\varphi(q)$ の円分多項式そのものです。
 
-$E$ は $K$ と $B$ の合成なので $\mathbb Q$ 上も Galois で、制限写像 $\operatorname{Gal}(E/\mathbb Q)\to\operatorname{Gal}(K/\mathbb Q)\times\operatorname{Gal}(B/\mathbb Q)$ は単射です。両群の位数は $2\varphi(q)$ なので全射でもあります。[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)は可換であり、$E/\mathbb Q$ の Galois 群も可換です。
+根 $\zeta_q^a$（$\gcd(a,q)=1$）は全て $E$ 内にあり、相異なるので $E/K$ は Galois 拡大で、各自己同型は $\zeta_q\mapsto\zeta_q^a$ で決まります。
 
-複素共役 $c$ は $K$ 上で非自明なので位数2です。[有限 Galois 理論の基本定理](../../FLD/FLD4/index.md#thm-fld4-fundamental-galois)から固定体 $E^+$ は $[E:E^+]=2$ を満たします。任意の埋め込み $\sigma:E\to\mathbb C$ は Galois 性により自己同型とみなせ、任意の $x\in E^+$ に対して
+合成は指数の乗法となり、主張の群同型を得ます。
+
+$E$ は $K$ と $B$ の合成なので $\mathbb Q$ 上も Galois で、制限写像 $\operatorname{Gal}(E/\mathbb Q)\to\operatorname{Gal}(K/\mathbb Q)\times\operatorname{Gal}(B/\mathbb Q)$ は単射です。
+
+両群の位数は $2\varphi(q)$ なので全射でもあります。
+
+[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)は可換であり、$E/\mathbb Q$ の Galois 群も可換です。
+
+複素共役 $c$ は $K$ 上で非自明なので位数2です。
+
+[有限 Galois 理論の基本定理](../../FLD/FLD4/index.md#thm-fld4-fundamental-galois)から固定体 $E^+$ は $[E:E^+]=2$ を満たします。
+
+任意の埋め込み $\sigma:E\to\mathbb C$ は Galois 性により自己同型とみなせ、任意の $x\in E^+$ に対して
 
 $$
 \overline{\sigma(x)}=c\sigma(x)=\sigma c(x)=\sigma(x).
 $$
 
-従って $E^+$ のどの埋め込みも全ての元を実数へ送ります（$E^+$ の埋め込みは $E$ に延長できます）。$E$ 自体は虚二次体 $K$ を含むため総虚です。[CM数体](#def-rhp6-cm-field)の条件を満たします。
+従って $E^+$ のどの埋め込みも全ての元を実数へ送ります（$E^+$ の埋め込みは $E$ に延長できます）。
+
+$E$ 自体は虚二次体 $K$ を含むため総虚です。
+
+[CM数体](#def-rhp6-cm-field)の条件を満たします。
 
 任意の複素埋め込み $\sigma$ の共役 $c\sigma$ は $K$ 上で反対の埋め込みを誘導するため、各対のちょうど一方が固定した $K$ の埋め込みを延長します。
 <!-- proof-end -->
@@ -246,7 +332,13 @@ $$
 
 ## 6. 実際の補助体に課される合同条件
 
-Ye Yu の [固定版 Part 1 §3.1](https://github.com/sdyy1990/riemann-hypothesis/blob/5edf43ce39c068fec64e0cc122e9cbdcec343b24/GRH_Proof_EN.md) では正整数 $q_0$ と素数 $d$ に $18480\mid q_0,\ q_0\mid2(d+1),\ q_0\nmid d+1$ を課します。$18480=16\cdot3\cdot5\cdot7\cdot11$ です。$q_0=2m_0$ と書くと $m_0\mid d+1$、$(d+1)/m_0$ は奇数なので $d\equiv m_0-1\pmod{q_0}$ です。特に $8\mid d+1$、$d\equiv7\pmod8$ となります。
+Ye Yu の [固定版 Part 1 §3.1](https://github.com/sdyy1990/riemann-hypothesis/blob/5edf43ce39c068fec64e0cc122e9cbdcec343b24/GRH_Proof_EN.md) では正整数 $q_0$ と素数 $d$ に $18480\mid q_0,\ q_0\mid2(d+1),\ q_0\nmid d+1$ を課します。
+
+$18480=16\cdot3\cdot5\cdot7\cdot11$ です。
+
+$q_0=2m_0$ と書くと $m_0\mid d+1$、$(d+1)/m_0$ は奇数なので $d\equiv m_0-1\pmod{q_0}$ です。
+
+特に $8\mid d+1$、$d\equiv7\pmod8$ となります。
 
 <a id="prop-rhp6-auxiliary-modulus"></a>
 
@@ -286,7 +378,13 @@ $$
 
 $q_0\le2(d+1)$ より $d\ge9239>11$ です。$d\mid q_0$ なら $d\mid2(d+1)$ から $d\mid2$ となり矛盾します。$T$ の素因数は2,3のみで、どちらも $q_0$ を割ります。従って $q_1$ と $q_0$ の素因数集合は一致し、$d\nmid q_1$ です。
 
-奇素数 $p\mid q_0$ なら $p\mid d+1$、従って $-d\equiv1\pmod p$ です。[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)から完全分裂します。2も $d\equiv7\pmod8$ と[二次文字による補助体の素数選択](#thm-rhp6-character-splitting)から完全分裂します。2,3,5,7,11 が $q_0$ を割るため非分裂素数は13以上です。
+奇素数 $p\mid q_0$ なら $p\mid d+1$、従って $-d\equiv1\pmod p$ です。
+
+[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)から完全分裂します。
+
+2も $d\equiv7\pmod8$ と[二次文字による補助体の素数選択](#thm-rhp6-character-splitting)から完全分裂します。
+
+2,3,5,7,11 が $q_0$ を割るため非分裂素数は13以上です。
 
 $q_0=\prod_p p^{e_p}$、$T=\prod_p p^{t_p}$ と書き、$t_p>0$ なら $e_p>0$ です。法 $p^e$ の単数は全 $p^e$ 個から $p$ の倍数 $p^{e-1}$ 個を除いたものなので $\varphi(p^e)=p^e(1-1/p)$。中国剰余定理で単数を数えると
 
@@ -357,7 +455,15 @@ $d=7,q=3$ の場合、$[E:K]$ と $E^+$ を求めよ。
 - ID: RHP6-A4
 
 <!-- solution-start -->
-**詳細解答。** $\gcd(7,3)=1$ なので[補助円分 CM数体の埋め込み](#thm-rhp6-cyclotomic-cm)から $[E:K]=\varphi(3)=2$、$[E:\mathbb Q]=4$ です。$\zeta_3=(-1+\sqrt{-3})/2$ なので $E=\mathbb Q(\sqrt{-7},\sqrt{-3})$。積 $\sqrt{-7}\sqrt{-3}$ は $\pm\sqrt{21}$ で共役に固定されます。$\sqrt{21}$ は有理数でないため $\mathbb Q(\sqrt{21})$ の次数は2であり、$E^+$ も次数2なので両者は一致します。
+**詳細解答。
+
+** $\gcd(7,3)=1$ なので[補助円分 CM数体の埋め込み](#thm-rhp6-cyclotomic-cm)から $[E:K]=\varphi(3)=2$、$[E:\mathbb Q]=4$ です。
+
+$\zeta_3=(-1+\sqrt{-3})/2$ なので $E=\mathbb Q(\sqrt{-7},\sqrt{-3})$。
+
+積 $\sqrt{-7}\sqrt{-3}$ は $\pm\sqrt{21}$ で共役に固定されます。
+
+$\sqrt{21}$ は有理数でないため $\mathbb Q(\sqrt{21})$ の次数は2であり、$E^+$ も次数2なので両者は一致します。
 <!-- solution-end -->
 
 ### Level B：論証を再構成する
@@ -389,7 +495,19 @@ $d=7,q=7$ とすると $[K(\zeta_7):K]=\varphi(7)$ が成り立たないこと�
 - ID: RHP6-B2
 
 <!-- solution-start -->
-**詳細解答。** 第5節の Gauss 和の計算で $G^2=-7$、$G\in\mathbb Q(\zeta_7)$ を得ました。従って $K\subset\mathbb Q(\zeta_7)$、$E=\mathbb Q(\zeta_7)$ です。[円分多項式の既約性](../../../幾何系/SQC/SQC5/index.md#thm-sqc5-cyclotomic-irreducibility)より $[E:\mathbb Q]=6$。塔の次数公式で $[E:K]=6/2=3$ となり $\varphi(7)=6$ とは異なります。第5節の証明では $\gcd(q,d)=1$ から $\varphi(dq)=\varphi(d)\varphi(q)$ を使いましたが、ここでは $\varphi(49)=42\ne36$ です。埋め込みのラベルを全単数群から選ぶ論証はその箇所で壊れます。
+**詳細解答。
+
+** 第5節の Gauss 和の計算で $G^2=-7$、$G\in\mathbb Q(\zeta_7)$ を得ました。
+
+従って $K\subset\mathbb Q(\zeta_7)$、$E=\mathbb Q(\zeta_7)$ です。
+
+[円分多項式の既約性](../../../幾何系/SQC/SQC5/index.md#thm-sqc5-cyclotomic-irreducibility)より $[E:\mathbb Q]=6$。
+
+塔の次数公式で $[E:K]=6/2=3$ となり $\varphi(7)=6$ とは異なります。
+
+第5節の証明では $\gcd(q,d)=1$ から $\varphi(dq)=\varphi(d)\varphi(q)$ を使いましたが、ここでは $\varphi(49)=42\ne36$ です。
+
+埋め込みのラベルを全単数群から選ぶ論証はその箇所で壊れます。
 <!-- solution-end -->
 
 <a id="ex-rhp6-b3"></a>
@@ -407,7 +525,11 @@ $$
 \varphi(q_0)=8\cdot2\cdot4\cdot6\cdot10=3840,\qquad
 \varphi(q_1)=3840\cdot486=1866240.
 $$
-$q_1$ の素因数は2,3,5,7,11のみです。奇素因数 $p$ では $p\mid d+1$ なので $-d\equiv1\pmod p$、また $8\mid d+1$ なので2でも判別式が法8で1になります。[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)から全て完全分裂です。
+$q_1$ の素因数は2,3,5,7,11のみです。
+
+奇素因数 $p$ では $p\mid d+1$ なので $-d\equiv1\pmod p$、また $8\mid d+1$ なので2でも判別式が法8で1になります。
+
+[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)から全て完全分裂です。
 <!-- solution-end -->
 
 ### Level C：重みと埋め込みの接続
