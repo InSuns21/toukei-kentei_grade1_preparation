@@ -4,7 +4,24 @@
 
 [BSD5の成分群によるTamagawa数の表示](../BSD5/index.md#thm-bsd5-tamagawa-components)は局所点が属する成分を数えました。しかし、個々の点がどの成分へ落ちるか、そこで高さがどれだけ変わるかはまだ計算していません。本講では分裂乗法的還元の場合に、点の加法を数の乗法で表します。
 
-素数 $p$ を固定し、[p進数体のCauchy完備化](../../ANF/ANF9/index.md#def-anf9-completion)で得た $K=\mathbb Q_p$ を使います。[p進付値と絶対値](../../ANF/ANF9/index.md#def-anf9-p-adic-absolute)を $v=v_p$、$v(p)=1$、$|a|_p=p^{-v(a)}$、$v(0)=+\infty$ と書きます（$|0|_p=0$）。[p進整数環の単元とイデアル](../../ANF/ANF9/index.md#prop-anf9-dvr-structure)に従い、$R=\mathbb Z_p=\{a\in K:v(a)\ge0\}$、$k=R/pR=\mathbb F_p$ とします。単元は付値0の元で、$\bar a$ は $a\in R$ の $k$ への還元を表します。以下の $q$ は剰余体の位数ではなく、$0<|q|_p<1$ を満たす曲線のパラメータです。
+素数 $p$ を固定し、[p進数体のCauchy完備化](../../ANF/ANF9/index.md#def-anf9-completion)で得た $K=\mathbb Q_p$ を使います。[p進付値と絶対値](../../ANF/ANF9/index.md#def-anf9-p-adic-absolute)の記法を
+
+$$
+v=v_p,\quad v(p)=1,\quad |a|_p=p^{-v(a)}
+$$
+
+とします。零では $v(0)=+\infty,\ |0|_p=0$ とします。
+
+[p進整数環の単元とイデアル](../../ANF/ANF9/index.md#prop-anf9-dvr-structure)に従い、整数環と剰余体を
+
+$$
+R=\mathbb Z_p=\{a\in K:v(a)\ge0\},\qquad
+k=R/pR=\mathbb F_p
+$$
+
+とします。単元は付値0の元で、$\bar a$ は $a\in R$ の $k$ への還元を表します。
+
+以下の $q$ は剰余体の位数ではなく、$0<|q|_p<1$ を満たす曲線のパラメータです。
 
 複素数体では格子によって点を表しましたが、ここでは $q$ の整数乗で割り算しても同じ点となる仕組みを使います。収束の向きは実数の大小ではなくp進付値で判断します。
 
@@ -76,7 +93,19 @@ f(t^{-1})=\frac{t^{-1}}{(1-t^{-1})^2}
 =\frac{t}{(t-1)^2}=f(t)
 $$
 
-です。$u\notin q^{\mathbb Z}$ なので全項の分母は非零です。$m\to+\infty$ では $v(q^mu)=mn+v(u)\to+\infty$、$m\to-\infty$ では $v((q^mu)^{-1})=-mn-v(u)\to+\infty$ です。ここで $n=v(q)$ としました。$v(t)>0$ なら $v(1-t)=0$ なので $v(f(t))=v(t)$ です。従って両側の尾部の付値は無限大に向かい、非Archimedes三角不等式と完備性により収束します。添字を一つずらすと有限部分和の差は端の項だけで、その差は極限で零となります。従って $u$ と $qu$ の $x$ 座標は一致します。点そのものの一致は一様化定理の群同型によります。
+です。$u\notin q^{\mathbb Z}$ なので全項の分母は非零です。$n=v(q)$ と置くと、両側の添字に対して
+
+$$
+v(q^mu)=mn+v(u)\longrightarrow+\infty\quad(m\to+\infty),
+$$
+
+$$
+v((q^mu)^{-1})=-mn-v(u)\longrightarrow+\infty\quad(m\to-\infty).
+$$
+
+$v(t)>0$ なら $v(1-t)=0$ なので $v(f(t))=v(t)$ です。従って両側の尾部の付値は無限大に向かい、非Archimedes三角不等式と完備性により収束します。
+
+添字を一つずらすと有限部分和の差は端の項だけで、その差は極限で零となります。従って $u$ と $qu$ の $x$ 座標は一致します。点そのものの一致は一様化定理の群同型によります。
 
 <!-- definition-example-start: def-bsd6-tate-curve -->
 **定義の確認**　$p=5,q=5^3$ とします。
@@ -226,7 +255,11 @@ $$
 
 ## 5. 成分の位置と局所高さ
 
-[BSD3の局所高さの定義](../BSD3/index.md#def-bsd3-local-height)は大域高さ $H=2\widehat h$ に合わせ、補正前 $L_p$ と判別式補正後 $\lambda_p$ を区別しました。本講ではこの規約のまま、成分を表す整数 $i$ を $n$ で割って $r=i/n$ とします。代表を $0\le i<n$ に調整しているので $0\le r<1$ です。以降の $\log$ は実数の自然対数で、$p$ 進絶対値を実数に変換して用います。成分の環を長さ1の円周とみなしたときの位置です。
+[BSD3の局所高さの定義](../BSD3/index.md#def-bsd3-local-height)は大域高さ $H=2\widehat h$ に合わせ、補正前 $L_p$ と判別式補正後 $\lambda_p$ を区別しました。
+
+本講ではこの規約のまま、成分を表す整数 $i$ を $n$ で割って $r=i/n$ とします。代表を $0\le i<n$ に調整しているので $0\le r<1$ です。これは成分の環を長さ1の円周とみなしたときの位置です。
+
+以降の $\log$ は実数の自然対数で、実数値のp進絶対値に適用します。
 
 [Bernoulli多項式](../../IWA/IWA14/index.md#def-iwa14-bernoulli-polynomial) のうち、本講で必要なのは第2次の明示式だけです。岩澤理論の測度・合同の議論を使う必要はありません。
 
@@ -462,7 +495,17 @@ $p=7,q=7^4$、$u=7^3,w=1+7,z=1+7^2$ とする。各点とその2倍の成分、�
 | $8,64$ | 0 | $2$ | $8/3$ |
 | $50,2500$ | 0 | $4$ | $14/3$ |
 
-$w=8$ の点 $P$ については [Tate一様化定理](#thm-bsd6-tate-uniformization) の座標式の $m=0$ の項が付値 $-2$、残りが正なので $v(x)=-2$。[付値による成分群表示](#prop-bsd6-valuation-component) の証明と同じ判定で、方程式の右辺は付値 $-6$、$v(y)\ge-2$ なら左辺は $-4$ 以上となって矛盾します。従って $2v(y)=-6$、すなわち $v(y)=-3$。$7$ は奇素数なので $v(2y+x)=-3$。[Tate曲線の不変量と還元](#prop-bsd6-invariants)より $v(\Delta)=4$ です。$8,64$ はどちらも付値0で1ではないので $q^{\mathbb Z}$ に属さず、$P,2P$ は有限点です。
+$w=8$ の点 $P$ については [Tate一様化定理](#thm-bsd6-tate-uniformization) の座標式の $m=0$ の項が付値 $-2$、残りが正なので $v(x)=-2$ です。
+
+[付値による成分群表示](#prop-bsd6-valuation-component) の証明と同じ判定で、方程式の右辺は付値 $-6$ です。$v(y)\ge-2$ なら左辺は $-4$ 以上となって矛盾します。従って
+
+$$
+2v(y)=-6,\qquad v(y)=-3.
+$$
+
+7は奇素数なので $v(2y+x)=-3$ です。[Tate曲線の不変量と還元](#prop-bsd6-invariants) より $v(\Delta)=4$ です。
+
+8と64はどちらも付値0で1ではないので $q^{\mathbb Z}$ に属さず、$P,2P$ は有限点です。
 
 [BSD3の倍加式](../BSD3/index.md#def-bsd3-local-height)の右辺を $\log7$ で割ると
 
