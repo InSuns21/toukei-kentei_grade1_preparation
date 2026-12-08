@@ -6,7 +6,7 @@
 
 以下、$X$ は空でない滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$、$M=X^{\mathrm{an}}$ とする。
 
-$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。
+$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。$n\ge1$ の場合は射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。$n=0$ では連結な $M$ は一点であり、複素零次群は $(0,0)$ 型、他の次数は零である。
 
 [有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により有理係数群をその中に埋め込む。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を
 
