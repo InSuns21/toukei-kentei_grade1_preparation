@@ -1,14 +1,14 @@
 chapter: RHP5
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP4, ANF9, FLD2]
+prerequisites: [RHP4, ANF9, FLD2, COMB2]
 forward_references: []
 concepts:
   - id: rh-proof-study.binomial-prime-valuation
     name: 二項係数の素数付値公式
     kind: theorem
     introduction: formal
-    requires: [number-theory.valuation-product-sum]
+    requires: [number-theory.valuation-product-sum, combinatorics.binomial-count]
   - id: rh-proof-study.finite-field-vanishing-budget
     name: 有限体の重複度による点数上界
     kind: theorem
