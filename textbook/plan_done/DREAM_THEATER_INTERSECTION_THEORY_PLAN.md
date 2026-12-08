@@ -52,8 +52,8 @@ AG3-13の局所長を再利用し、ATOPの積・双対の必要章を確認。H
 
 **状態：done。** CYC1–12の全12講が実装済み。予定講義は終了した。系列manifestを進捗の正本とする。
 
-- 系列manifest、各講の本文・chapter.yaml・knowledge.yaml（計36ファイル）、科目別公開目次12項目を照合。全97題（A48/B37/C12）に詳細解答があり、各講で最低数A4/B3/C1を満たす。本文のformal statement 94件、proof block 55件、solution block 97件を確認した。CYC内および同一章への明示的な参照リンク526箇所の対象アンカーが実在し、系列内の他章への参照はすべて先行講である。
-- CYC1–11の追跡監査、CYC12の区分C新規執筆時の全件査読を下記のマージ済みPRで確認。各PRのマージコミット時の本文blobと完了処理開始時の本文blobが全12講で一致し、各PR最終headの5系統のCI（textbook、concepts、exercises、terminology、Pages assembly）も成功を確認した。既存査読を再利用し、完了処理で全証明を改めて独立再証明したとはしない。
+- 系列manifest、各講の本文・chapter.yaml・knowledge.yaml（計36ファイル）、科目別公開目次12項目を照合。全97題（A48/B37/C12）に詳細解答があり、各講で最低数A4/B3/C1を満たす。本文のformal statement 94件、proof block 55件、solution block 97件を確認した。CYC内および同一章への明示的な参照リンク534箇所の対象アンカーが実在し、系列内の他章への参照はすべて先行講である。
+- CYC1–12の追跡監査（CYC12は区分C新規執筆時の全件査読も実施）を下記のマージ済みPRで確認。各PRのマージコミット時の本文blobと完了処理時点の現行本文blobが全12講で一致し、各PR最終headの5系統のCI（textbook、concepts、exercises、terminology、Pages assembly）も成功を確認した。既存査読を再利用し、完了処理で全証明を改めて独立再証明したとはしない。
 
 | 講 | 査読記録 |
 |---|---|
@@ -68,7 +68,7 @@ AG3-13の局所長を再利用し、ATOPの積・双対の必要章を確認。H
 | CYC9 | [#5263](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5263)（追跡監査） |
 | CYC10 | [#5272](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5272)（追跡監査） |
 | CYC11 | [#5280](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5280)（追跡監査） |
-| CYC12 | [#5286](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5286)（新規執筆・区分C） |
+| CYC12 | [#5293](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5293)（追跡監査）、[#5286](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5286)（新規執筆・区分C） |
 
 ### 系列内の証明・依存と接続の監査
 
@@ -79,3 +79,5 @@ AG3-13の局所長を再利用し、ATOPの積・双対の必要章を確認。H
 - HCPへの接続：現行HCP PLANのHCP1・4はCYC10のサイクル類写像とCYC9の積、HCP5はCYC12の射影空間・積・曲面の具体計算、HCP7・8はCYC10–11のホモロジー的同値・代数的同値を前提とする。CYCは整数係数特異コホモロジーへの写像・環準同型性と同値関係を担当し、(p,p)型の証明、Hodge予想、Abel–Jacobi写像、Griffiths群、曲線積のJacobian間Homの追加理論はHCP側の責務とする。HCPの未実装をCYCの完了条件とはしない。
 - 外部入力（一般のホモトピー不変性、局所代数の相互律、一般のGysin整合性・比較、超過交叉公式等）は該当講に出典・適用箇所と引用境界を明示する。原典の全一般性の独立再証明は本PLANの対象外。第三者独立査読・実ブラウザ全ページの再目視は本完了処理では実施していない。新規図・SVGおよび講義本文の変更なし。公開確認は目次とマージ済みPages assembly検証に基づく。
 - 本PLANをplan_doneへ移動し、CYC manifestのplanとFOUR FRONTIERSの参照を同期する。共通ルーター、他系列status、公開目次、章本文、knowledge DAGは変更しない。
+
+- 完了処理中に並行マージされたCYC12追跡監査 #5293 を取り込んで査読証拠を更新した。現行本文と同PRマージ時blobは一致し、最終head 95d90405aa5f89e75092e4ae38b70e4a5a707931 の5 CIが成功。一般曲面の次数評価の参照・法束の導入・整数基底の中間式を補強したことを確認し、CYC12の現行47件の系列内・同章参照を再照合した。講義数、演習数、formal statement・proof block数は不変。
