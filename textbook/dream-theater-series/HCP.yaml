@@ -23,7 +23,7 @@ chapters:
     title: "Hard Lefschetzで複素次元3以下の全余次元を証明"
   - id: HCP5
     path: textbook/volumes/dream_thater/代数系/HCP/HCP5
-    status: planned
+    status: completed
     title: "曲線の積・射影空間・曲面の例と具体cycle class"
   - id: HCP6
     path: textbook/volumes/dream_thater/代数系/HCP/HCP6

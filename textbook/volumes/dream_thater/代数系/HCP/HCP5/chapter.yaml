@@ -1,0 +1,25 @@
+id: "HCP5"
+title: "曲線の積・射影空間・曲面の例と具体cycle class"
+volume: foundations
+status: supplementary
+prerequisites: [HCP4, CYC12, ATOP9, ATOP32, CAG1-09]
+official_scope: []
+learning_objectives:
+  - 射影空間の積とブローアップ曲面で具体的な代数的サイクルとその交叉数を計算する
+  - Künneth分解とHodge型の加法性で曲線積の二次Hodge類を分解する
+  - 非退化な交代形式を用いて混合Hodge類と有理型保存写像を対応させる
+  - 曲線のグラフおよび対角のサイクル類と自己交叉を導出する
+  - 周期格子と分母払いからJacobian間の準同型との対応を説明する
+  - 楕円曲線の積の具体計算で有理Hodge類の次元と複素Hodge数を区別する
+definitions: []
+theorems:
+  - { id: HCP5-PROP-01, name: 曲線積の二次Hodge類の分解 }
+  - { id: HCP5-PROP-02, name: 混合Hodge類と型保存写像 }
+  - { id: HCP5-PROP-03, name: 曲線のグラフのサイクル類 }
+  - { id: HCP5-THM-01, name: 曲線積の混合Hodge類とJacobian間の準同型 }
+canonical_examples: [射影空間の積, 射影平面の一点ブローアップ, 曲線の対角, 正方格子と異なる周期の楕円曲線積]
+problem_patterns: [HCP5-A1, HCP5-A2, HCP5-A3, HCP5-A4, HCP5-B1, HCP5-B2, HCP5-B3, HCP5-B4, HCP5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 6, review: 3 }
