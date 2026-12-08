@@ -19,7 +19,7 @@ chapters:
     title: "局所高さ・大域高さの分解と規格化"
   - id: BSD4
     path: textbook/volumes/dream_thater/代数系/BSD/BSD4
-    status: planned
+    status: completed
     title: "最小Weierstrassモデル・Kodaira型・Tate algorithmの例"
   - id: BSD5
     path: textbook/volumes/dream_thater/代数系/BSD/BSD5
