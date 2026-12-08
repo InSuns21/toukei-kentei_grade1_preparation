@@ -194,7 +194,11 @@ $$
 点 $(P,Q)$ の類は次元0、余次元2の成分に属するので、次数零の対応として使う類ではありません。
 <!-- definition-example-end -->
 
-以下で $\alpha:X\to Y$ と書くときは射そのものではなく $\alpha\in\operatorname{Corr}(X,Y)$ の型を表します。二つの対応 $\alpha:X\to Y$、$\beta:Y\to Z$ をつなぐには、同じ中間点 $y$ を使います。三重積 $X\times Y\times Z$ に両方を [平坦pullback](../CYC3/index.md#def-cyc3-pull) で引き戻して [交叉積](../CYC9/index.md#def-cyc9-intersection-product) を取り、中間座標を忘れる [固有pushforward](../CYC3/index.md#def-cyc3-push) を行います。上付きの $*$ は引き戻し、下付きの $*$ は押し出しを表します。
+以下で $\alpha:X\to Y$ と書くときは射そのものではなく $\alpha\in\operatorname{Corr}(X,Y)$ の型を表します。
+
+二つの対応 $\alpha:X\to Y$、$\beta:Y\to Z$ をつなぐには、同じ中間点 $y$ を使います。三重積 $X\times Y\times Z$ に両方を [平坦pullback](../CYC3/index.md#def-cyc3-pull) で引き戻して [交叉積](../CYC9/index.md#def-cyc9-intersection-product) を取ります。
+
+最後に中間座標を忘れる [固有pushforward](../CYC3/index.md#def-cyc3-push) を行います。上付きの $*$ は引き戻し、下付きの $*$ は押し出しを表します。
 
 <a id="def-cyc11-composition"></a>
 
@@ -220,7 +224,11 @@ $X\times Z$ の次元は $n+l$ だから余次元 $n$ です。三つの演算�
 <!-- definition-example-start: def-cyc11-composition -->
 **定義の確認**。全因子を $\mathbb P^1$ とし、$\alpha=[P\times Y]$、$\beta=[Q\times Z]$ とします。
 
-引き戻した台は $P\times Y\times Z$ と $X\times Q\times Z$ です。第一・第二因子の点で零になる局所パラメータをそれぞれ $x,y$ とすると、二つの台のイデアルは $(x),(y)$ です。$x$ で割った商でも $y$ は非零因子であり、$(x,y)$ による商は第三因子の局所環です。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) により交叉は $P\times Q\times Z$ の係数1の類になります。
+引き戻した台は $P\times Y\times Z$ と $X\times Q\times Z$ です。第一・第二因子の点で零になる局所パラメータをそれぞれ $x,y$ とすると、二つの台のイデアルは $(x),(y)$ です。
+
+積空間の局所環を $R$ とすると、$R/(x)$ でも $y$ は非零因子であり、$R/(x,y)$ は第三因子の局所環です。
+
+従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) により交叉は $P\times Q\times Z$ の係数1の類になります。
 
 $p_{13}$ はこの曲線を $P\times Z$ に同型で写すため、体拡大次数は1です。従って $\beta\circ\alpha=[P\times Z]$ は余次元1の対応です。
 <!-- definition-example-end -->
@@ -340,7 +348,15 @@ $\alpha$ の整部分の代表 $V\subset X\times Y$ を取ります。
 
 $p_{23}^{-1}V=X\times V$ への $j$ の引き戻しは $V\to X\times V$ のグラフです。
 
-射影 $X\times V\to V$ は相対次元 $n$ の滑らかな射です。滑らかな射の切断は正則埋込みになります。具体的には $X$ の滑らかな局所座標を $x_1,\ldots,x_n$、$V$ の第一座標への射を $g$ とすると、グラフの近傍では方程式は $x_i-x_i(g(v))=0$ です。滑らかな射のエタール局所座標では、これらは相対座標の平行移動により座標変数そのものとなり、順に非零因子です。$V$ が特異でもこの議論は成立します。従ってグラフは長さ $n$ の正則埋込みであり、引き戻した対角の方程式の像はグラフのイデアル $J$ の $J/J^2$ の基底です。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle) により法束も一致します。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) を適用すると
+射影 $X\times V\to V$ は相対次元 $n$ の滑らかな射です。滑らかな射の切断は正則埋込みになります。具体的には $X$ の滑らかな局所座標を $x_1,\ldots,x_n$、$V$ の第一座標への射を $g$ とすると、グラフの近傍では方程式は
+
+$$
+x_i-x_i(g(v))=0\qquad(1\le i\le n)
+$$
+
+です。滑らかな射のエタール局所座標では、これらは相対座標の平行移動により座標変数そのものとなり、順に非零因子です。$V$ が特異でもこの議論は成立します。
+
+従ってグラフは長さ $n$ の正則埋込みです。引き戻した対角の方程式の像はグラフのイデアル $J$ の $J/J^2$ の基底です。[正則埋込みの正規錐と法束](../CYC7/index.md#thm-cyc7-normal-bundle) により法束も一致します。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) を適用すると
 
 $$
 p_{12}^*[\Delta_X]\cdot p_{23}^*[V]=j_*[V].
