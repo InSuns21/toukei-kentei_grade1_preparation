@@ -1,0 +1,43 @@
+chapter: BSD5
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD4, AG3-12, ETO7]
+forward_references: []
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+concepts:
+  - id: elliptic-curve.neron-model
+    name: "Néronモデル"
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.smooth-algebra, algebraic-geometry.scheme-fiber]
+  - id: elliptic-curve.neron-model-existence
+    name: "楕円曲線のNéronモデルと正則モデル"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.neron-model, elliptic-curve.kodaira-type]
+  - id: elliptic-curve.neron-model-sections
+    name: "Néronモデルの一意性と切断"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.neron-model-existence, elliptic-curve.bsd-tamagawa]
+  - id: elliptic-curve.neron-component-group
+    name: "Néron成分群"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.neron-model-existence, etale.field-galois-set-equivalence]
+  - id: elliptic-curve.tamagawa-component-formula
+    name: "成分群によるTamagawa数の表示"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.neron-component-group, elliptic-curve.neron-model-sections, etale.frobenius-rational-fixed, elliptic-curve.bsd-tamagawa]
+  - id: elliptic-curve.multiplicative-component-group
+    name: "乗法的還元の幾何学的成分群"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.neron-component-group, elliptic-curve.kodaira-type]
+  - id: elliptic-curve.multiplicative-tamagawa
+    name: "乗法的還元のTamagawa数の計算"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.multiplicative-component-group, elliptic-curve.tamagawa-component-formula, elliptic-curve.reduction-types]
