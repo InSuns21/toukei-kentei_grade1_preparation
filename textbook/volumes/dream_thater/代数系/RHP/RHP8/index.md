@@ -68,7 +68,7 @@ $$
 
 ## 2. 正方格子から極の場所を決める
 
-原点の Taylor 展開だけでは収束半径を決定できません。そこで $X$ を [Weierstrass wp 関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) として構成します。$\mathbb Z[i]=\{a+bi:a,b\in\mathbb Z\}$ は Gaussian 整数の正方格子です。$g_2,g_3$ は格子に付随する [Eisenstein 不変量](../../../解析系/CA/CA9/index.md#def-ca9-eisenstein-invariants) で、$\wp$ の微分方程式の係数を決めます。[有理型関数](../../../解析系/CA/CA4/index.md#def-ca4-meromorphic) は 極以外では正則な関数 であり、留数は [Laurent 展開の次数 $-1$ の係数](../../../解析系/CA/CA4/index.md#def-ca4-residue) です。
+原点の Taylor 展開だけでは収束半径を決定できません。そこで $X$ を [Weierstrass wp 関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) として構成します。$\mathbb Z[i]=\{a+bi:a,b\in\mathbb Z\}$ は Gaussian 整数の正方格子です。$g_2,g_3$ は格子に付随する [Eisenstein 不変量](../../../解析系/CA/CA9/index.md#def-ca9-eisenstein-invariants) で、$\wp$ の微分方程式の係数を決めます。[有理型関数](../../../解析系/CA/CA4/index.md#def-ca4-meromorphic) は極以外では正則な関数であり、留数は [Laurent 展開の次数 $-1$ の係数](../../../解析系/CA/CA4/index.md#def-ca4-residue) です。
 
 <a id="thm-rhp8-poles"></a>
 
@@ -127,7 +127,25 @@ $u\uparrow a$ とすれば定義で示した積分の有限性により $a=\ell(
 
 平方根の一意性から $s(iu)=is(u)$、$s(-u)=-s(u)$、$s(\bar u)=\overline{s(u)}$。また $s(u+\varpi)/s(u)$ は平方が1の有理型関数だから定数であり、$u=-\varpi/2$ を入れると $-1$。回転の式により虚軸方向でも符号が反転します。
 
-$u_0$ の単純極の留数を $r$ とすると、微分方程式の最高位の係数は $r^2=-r^4$、従って $r=\pm i$。実数 $t$ に対し $b(t)=s((1+i)t)/(1+i)$ と置くと、共役と回転の式により実数値で、$b(0)=0,b'(0)=1$。ここで $b'(t)=s'((1+i)t)$ です。$(1+i)^4=-4$ を代入すると $b'^2=1+4b^4$ となるので $0<t<\varpi/2$ で $b'>0$ です。$b(t)$ は $t=\varpi/2$ に単純極を持ち、正の値から発散します。主要項は $r/(2i(t-\varpi/2))$ です。$t-\varpi/2<0$ だから $r=-i$ と分かります。各平行移動で符号が反転するので一般の留数も得られます。
+$u_0$ の単純極の留数を $r$ とすると、微分方程式の最高位の係数は $r^2=-r^4$、従って $r=\pm i$ です。実数 $t$ に対して
+
+$$
+b(t)=\frac{s((1+i)t)}{1+i}
+$$
+
+と置くと、共役と回転の式により実数値で、$b(0)=0,b'(0)=1$ です。ここで $b'(t)=s'((1+i)t)$ なので、$(1+i)^4=-4$ より
+
+$$
+b'(t)^2=1+4b(t)^4.
+$$
+
+従って $0<t<\varpi/2$ で $b'>0$ です。$b(t)$ は $t=\varpi/2$ に単純極を持ち、正の値から発散します。その主要項は
+
+$$
+\frac{r}{2i(t-\varpi/2)}
+$$
+
+です。$t-\varpi/2<0$ だから $r=-i$ と分かります。各平行移動で符号が反転するので一般の留数も得られます。
 <!-- proof-end -->
 
 最も近い極は $\varpi(\pm1\pm i)/2$ の4点です。その距離は $R=\varpi/\sqrt2$、次の極までの距離は $\sqrt5R$。また $\mathcal P$ は $\wp$ の周期格子であって、$s$ 自体の周期格子と同一ではありません。例えば $\varpi$ の平行移動は符号を反転させます。
@@ -200,7 +218,23 @@ g'(x)=s'(x/\mu),\qquad
 g''(x)=\mu^{-1}s''(x/\mu)
 =-2\mu^{-4}g(x)^3=\tfrac12g(x)^3.
 $$
-$g=\sum G_nx^n/n!$ と書くと $G_0=0,G_1=1$、$G_{4k+1}=(-4)^{-k}A_{4k+1}$ です。$G_{n+2}$ の漸化式は上の三重和の $-2$ を $1/2$ に変えたものです。非零の寄与は $a,b,c\ge1$ に限られます。添字がすべて異なる項は6通りの順列で同じ値を取ります。二つ以上が等しい場合は、例えば $a=b$ とすると多項係数に $\binom{2a}{a}=2\binom{2a-1}{a-1}$ が因子として現れます。よって帰納仮定で各 $G_j$ が非負整数なら三重和は偶数の非負整数です。$k\ge1$ では $n=4k-1$ と置いて $(a,b,c)=(1,1,4k-3)$ の項が正となるため $G_{4k+1}>0$ も帰納的に従います。
+$g=\sum G_nx^n/n!$ と書くと
+
+$$
+G_0=0,\quad G_1=1,\quad G_{4k+1}=(-4)^{-k}A_{4k+1}.
+$$
+
+$G_{n+2}$ の漸化式は上の三重和の $-2$ を $1/2$ に変えたものです。非零の寄与は $a,b,c\ge1$ に限られます。添字がすべて異なる項は6通りの順列で同じ値を取ります。
+
+二つ以上が等しい場合は、例えば $a=b$ とすると多項係数に
+
+$$
+\binom{2a}{a}=2\binom{2a-1}{a-1}
+$$
+
+が因子として現れます。よって帰納仮定で各 $G_j$ が非負整数なら三重和は偶数の非負整数です。
+
+$k\ge1$ では $n=4k-1$ と置いて $(a,b,c)=(1,1,4k-3)$ の項が正となるため、$G_{4k+1}>0$ も帰納的に従います。
 <!-- proof-end -->
 
 例えば $A_5=-2\cdot3!=-12$。$A_9$ は $n=7$ の和で $(1,1,5)$ の三通りだけから
@@ -301,7 +335,19 @@ $$
 \Theta(z+2\pi)=e^{\pi+z}\Theta(z),\quad
 \Theta(z+2\pi i)=e^{\pi-iz}\Theta(z).
 $$
-後者では $\theta(iz-2\pi)=e^{\pi-iz}\theta(iz)$ を用いました。従って $(\Psi'/\Psi)'$ は $\mathcal P$ 周期です。零点は $u_0+\mathcal P$ にあり二位ですから、零点 $v$ の近くで $\Psi=(u-v)^2h_v$（$h_v(v)\ne0$）と書くと $(\Psi'/\Psi)'=-2/(u-v)^2+(h_v'/h_v)'$。一方 [レムニスケート正弦の極と対称性](#thm-rhp8-poles) から $s(u)=r/(u-v)+c+O(u-v)$、$r^2=-1$ です。$s''=-2s^3$ で $(u-v)^{-2}$ の係数を比較すると $0=-6r^2c$ なので $c=0$。よって $2s^2$ の主部も $-2/(u-v)^2$ のみです。
+後者では $\theta(iz-2\pi)=e^{\pi-iz}\theta(iz)$ を用いました。従って $(\Psi'/\Psi)'$ は $\mathcal P$ 周期です。零点は $u_0+\mathcal P$ にあり二位ですから、零点 $v$ の近くで $\Psi=(u-v)^2h_v$（$h_v(v)\ne0$）と書くと
+
+$$
+(\Psi'/\Psi)'=-\frac{2}{(u-v)^2}+(h_v'/h_v)'.
+$$
+
+一方 [レムニスケート正弦の極と対称性](#thm-rhp8-poles) から
+
+$$
+s(u)=\frac{r}{u-v}+c+O(u-v),\qquad r^2=-1.
+$$
+
+$s''=-2s^3$ で $(u-v)^{-2}$ の係数を比較すると $0=-6r^2c$ なので $c=0$ です。よって $2s^2$ の主部も $-2/(u-v)^2$ のみです。
 
 差 $(\Psi'/\Psi)'-2s^2$ は極のない楕円関数であり、[非定数楕円関数は極を持つ](../../../解析系/CA/CA9/index.md#cor-ca9-nonconstant-has-pole) から定数です。$\Theta$ は回転で不変であるため $\Theta'(0)=\Theta''(0)=0$、$s(0)=0$。差を原点で評価すると0。従って原点近くで対数を二回積分し、初期値 $\Psi(0)=T_0,\Psi'(0)=0$ を使えば第一式が得られます。
 
@@ -358,7 +404,13 @@ $$
 $$
 H(u)=s(u)-\sum_{j=0}^3\frac{-i(-1)^j}{u-P_j}
 $$
-は $|u|<\sqrt5R$ で正則。$r=CR$ と置くと $H$ は閉円板 $|u|\le r$ の近傍で正則だから [Cauchy評価](../../../解析系/CA/CA3/index.md#thm-ca3-cauchy-estimate) より $|[u^n]H|\le\max_{|u|=r}|H(u)|r^{-n}$ です。ここで $[u^n]$ は普通の冪級数係数を表します。Hurwitz級数の係数とは $A_n=n![u^n]s$ の関係にあります。
+は $|u|<\sqrt5R$ で正則です。$r=CR$ と置くと $H$ は閉円板 $|u|\le r$ の近傍で正則だから、[Cauchy評価](../../../解析系/CA/CA3/index.md#thm-ca3-cauchy-estimate) より
+
+$$
+|[u^n]H|\le\max_{|u|=r}|H(u)|r^{-n}.
+$$
+
+ここで $[u^n]$ は普通の冪級数係数を表します。Hurwitz級数の係数とは $A_n=n![u^n]s$ の関係にあります。
 
 各主部は $|u|<R$ で幾何級数展開でき、$u^n$ の係数は $i(-1)^jP_j^{-n-1}$。$n=4k+1$ なら $i^{-j(n+1)}=(-1)^j$ で4項すべてが $iu_0^{-n-1}$ に等しい。$u_0=Re^{i\pi/4}$ を代入すると
 $$
@@ -371,7 +423,17 @@ $n=5$ では $A_5/5!=-1/10$、$R\approx1.8541$ による主項は約 $-0.0985$�
 
 ## 6. 惰性素数の利得を具体的に計算する
 
-[RHP6の二次文字による補助体の素数選択](../RHP6/index.md#thm-rhp6-character-splitting) により、$\mathbb Q(i)$ で惰性となる奇素数は $p\equiv3\pmod4$ です。[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を有理数へ拡張した $v_p$ を用い、$v_p(0)=+\infty$ とします。[局所化整数環](../../ANF/ANF9/index.md#def-anf9-localized-integers) $B=\mathbb Z_{(p)}=\{a/b:a,b\in\mathbb Z,\ p\nmid b\}$ は $v_p\ge0$ の有理数からなる環です。以下の $B[[t]]$ は $B$ の元を係数とする形式的冪級数の環であり、合同式は各係数についての合同式です。普通の Taylor 係数に分母があっても、適切な座標に換えた後に微分すれば利得が得られます。
+[RHP6の二次文字による補助体の素数選択](../RHP6/index.md#thm-rhp6-character-splitting) により、$\mathbb Q(i)$ で惰性となる奇素数は $p\equiv3\pmod4$ です。
+
+[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を有理数へ拡張した $v_p$ を用い、$v_p(0)=+\infty$ とします。[局所化整数環](../../ANF/ANF9/index.md#def-anf9-localized-integers) を
+
+$$
+B=\mathbb Z_{(p)}=\{a/b:a,b\in\mathbb Z,\ p\nmid b\}
+$$
+
+とします。これは $v_p\ge0$ の有理数からなる環です。以下の $B[[t]]$ は $B$ の元を係数とする形式的冪級数の環であり、合同式は各係数についての合同式です。
+
+普通の Taylor 係数に分母があっても、適切な座標に換えた後に微分すれば利得が得られます。
 
 まず逆積分の係数 $\kappa_k$ の合同式を確認します。$N!_p$ は $1$ から $N$ までのうち $p$ で割れない整数だけを掛けた積（空積は1）とします。
 
@@ -477,7 +539,19 @@ $$
 
 です。
 
-定数項0の $A,B_1\in B[[T]]$ が $A\equiv B_1\pmod p$ を満たすとします。二項展開より $A^p-B_1^p\in p^2 B[[T]]$。より一般に $C-D\in p^dB[[T]]$（$d\ge1$）なら $C^p-D^p\in p^{d+1}B[[T]]$ です。中間の二項係数は $p$ の倍数、最後の項は $p^{dp}$ を含みます。$m=p^h m_0$（$p\nmid m_0$）とし、まず $m_0$ 乗の差に $p$ が残ることを因数分解で確認してから $h$ 回 $p$ 乗すると
+定数項0の $A,B_1\in B[[T]]$ が $A\equiv B_1\pmod p$ を満たすとします。二項展開より
+
+$$
+A^p-B_1^p\in p^2B[[T]].
+$$
+
+より一般に、$C-D\in p^dB[[T]]$（$d\ge1$）なら
+
+$$
+C^p-D^p\in p^{d+1}B[[T]].
+$$
+
+中間の二項係数は $p$ の倍数、最後の項は $p^{dp}$ を含みます。$m=p^h m_0$（$p\nmid m_0$）とし、まず $m_0$ 乗の差に $p$ が残ることを因数分解で確認してから $h$ 回 $p$ 乗すると
 $$
 A^m-B_1^m\in p^{1+h}B[[T]].
 $$
@@ -488,7 +562,25 @@ $$
 L=\ell(U)=\phi(U)-p^{-1}\ell(U^q)
  \equiv\phi(V)+u_nT^n-p^{-1}\ell(V^q).
 $$
-[局所化整数環の剰余環](../../ANF/ANF9/index.md#lem-anf9-localized-quotients) $B/pB=\mathbb F_p$ では $V(T)^q\equiv V(T^q)$ です。これは二項係数の消失と各係数の $q$ 乗が元の係数に等しいことによります。先ほどの差の評価を適用すると $\ell(V^q)=\ell(V(T^q))+pW$（$W\in B[[T]]$）。また $V(T^q)$ と $U(T^q)$ は法 $T^{n+1}$ で一致するため $\ell(V(T^q))\equiv L(T^q)$ です。従って
+[局所化整数環の剰余環](../../ANF/ANF9/index.md#lem-anf9-localized-quotients) $B/pB=\mathbb F_p$ では
+
+$$
+V(T)^q\equiv V(T^q)\pmod p.
+$$
+
+これは二項係数の消失と各係数の $q$ 乗が元の係数に等しいことによります。先ほどの差の評価を適用すると
+
+$$
+\ell(V^q)=\ell(V(T^q))+pW,\qquad W\in B[[T]].
+$$
+
+また $V(T^q)$ と $U(T^q)$ は法 $T^{n+1}$ で一致するため
+
+$$
+\ell(V(T^q))\equiv L(T^q)\pmod{T^{n+1}}.
+$$
+
+従って
 $$
 u_nT^n\equiv L+p^{-1}L(T^q)-\phi(V)+W
 =T-\phi(V)+W\pmod{T^{n+1}}.
@@ -537,7 +629,19 @@ v_p(q^e!)=\sum_{j=1}^{2e}p^{2e-j}
 $$
 これと $d_e$ の差は $(q^e-1)/(q-1)-e=1+q+\cdots+q^{e-1}-e\ge0$。従って $q^e!/p^{d_e}$ は整数です。各次数に寄与する $e$ は有限個であり、次数 $n-1$ までの $H$ が整数環上の Hurwitz級数なら [Hurwitz級数の演算閉性](#lem-rhp8-hurwitz-closure) によって $H^{q^e}/q^e!$ の次数 $n$ の微分値は整数です。この値は $H$ の次数 $n$ の項を使わないので帰納法で $H$ 自身の微分値の整数性が従います。
 
-[レムニスケートの整係数座標変換](#lem-rhp8-integral-coordinate) より $U=s\circ L$ と $L\circ b=\mathrm{id}$ から $s(z)=U(b(z))$、$U(T)=\sum_{j\ge1}u_jT^j$ で $u_j\in B$、偶数 $j$ では $u_j=0$。$b(z)=\tau^{-1}H(\tau z)$ と書き、$H(x)^j/j!=\sum h_{j,n}x^n/n!$ と置くと $h_{j,n}\in\mathbb Z$、$n<j$ または $n\not\equiv j\bmod(q-1)$ なら $h_{j,n}=0$ です。したがって
+[レムニスケートの整係数座標変換](#lem-rhp8-integral-coordinate) より $U=s\circ L$ と $L\circ b=\mathrm{id}$ から
+
+$$
+s(z)=U(b(z)),\qquad U(T)=\sum_{j\ge1}u_jT^j.
+$$
+
+ここで $u_j\in B$、偶数 $j$ では $u_j=0$ です。$b(z)=\tau^{-1}H(\tau z)$ と書き、
+
+$$
+\frac{H(x)^j}{j!}=\sum_{n\ge0}h_{j,n}\frac{x^n}{n!}
+$$
+
+と置くと $h_{j,n}\in\mathbb Z$ です。$n<j$ または $n\not\equiv j\bmod(q-1)$ なら $h_{j,n}=0$ です。したがって
 $$
 A_n=\sum_{\substack{1\le j\le n\\j\equiv n\bmod(q-1)}}
  u_jj!\,p^{p(n-j)/(q-1)}h_{j,n}.
