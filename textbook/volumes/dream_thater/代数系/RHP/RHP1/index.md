@@ -6,7 +6,7 @@
 
 ## 1. ζの極・零点と命題の範囲
 
-$s=\sigma+it$ と書きます。[Riemann ζ関数](../../../解析系/CA/CA12/index.md#def-ca12-riemann-zeta)は、$\sigma>1$ では
+$s=\sigma+it$ と書き、$\sigma,t$ は実数とします。正の実数 $x$ の複素冪は $x^s=\exp(s\log x)$（$\log$ は実自然対数）です。臨界帯は $0<\sigma<1$、臨界線は $\sigma=1/2$ を指します。[Riemann ζ関数](../../../解析系/CA/CA12/index.md#def-ca12-riemann-zeta)は、$\sigma>1$ では
 
 $$
 \zeta(s)=\sum_{n\ge1}n^{-s}.
@@ -22,18 +22,30 @@ RHの量化は「すべての非自明零点について」であって、臨界
 
 ## 2. 原始文字と完成関数
 
-[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character)は法 $q$ の単数群の乗法指標を非単数で零としたものです。法 $1$ では全整数で値 $1$ の唯一の文字を許し、そのL関数はζです。[誘導文字と原始文字](../../ANT/ANT3/index.md#def-ant3-primitive)の定義に従い、小さい法から誘導されない文字を原始とします。
+[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character)は法 $q$ の単数群の乗法指標を非単数で零としたものです。法 $q\ge2$ の単数上では、群の元の位数を $d$ とすれば $\chi(n)^d=1$ となるので $|\chi(n)|=1$ です。[主文字](../../ANT/ANT3/index.md#def-ant3-principal)はすべての単数で $1$、非単数で $0$ を取る文字です。法 $1$ では全整数で値 $1$ の唯一の文字を許し、この文字は主文字かつ原始文字です。法 $q\ge2$ では [Dirichlet L関数の定義](../../ANT/ANT3/index.md#def-ant3-l-function)により
 
-$\chi(-1)^2=\chi(1)=1$ なので、偶奇 $a\in\{0,1\}$ を $\chi(-1)=(-1)^a$ で定められます。例えば法 $4$ の奇数上で $1,-1$ を取る文字 $\chi_4$ は $a=1$ です。法 $5$ の二次文字は $-1\equiv4=2^2$ で値 $1$ なので $a=0$ です。
+$$
+L(s,\chi)=\sum_{n\ge1}\chi(n)n^{-s}
+\qquad(\sigma>1)
+$$
 
-原始文字のL関数を左半平面へ反射するには、元の級数のままでは足りません。導手 $q$ と偶奇を反映する因子を掛け、次の完成関数を用います（[完成Hecke L関数の関数等式](../../AFR/AFR10/index.md#thm-afr10-completed-l)の古典的な規格化）。
+とします。法 $1$ にも同じ式を用いると $L(s,\chi)=\zeta(s)$ となります。以後 $\bar\chi(n)=\overline{\chi(n)}$、$\chi^2(n)=\chi(n)^2$ と書き、どちらも同じ法の文字です。[誘導文字と原始文字](../../ANT/ANT3/index.md#def-ant3-primitive)の定義に従い、小さい法から誘導されない文字を原始とします。
+
+$\chi(-1)^2=\chi(1)=1$ なので、偶奇 $a\in\{0,1\}$ を $\chi(-1)=(-1)^a$ で定められます。例えば [法4の文字](../../ANT/ANT3/index.md#def-ant3-character) $\chi_4$ は剰余類 $1,3$ でそれぞれ $1,-1$、偶数で $0$ です。単数群で $3^2\equiv1\pmod4$ かつ $(-1)^2=1$ なので乗法性が成立します。法 $1,2$ では単数上の値は常に $1$ であり、$\chi_4(3)=-1$ なのでどちらからも誘導されず原始です。$\chi_4(-1)=-1$ より $a=1$ です。法 $5$ の二次文字は $-1\equiv4=2^2$ で値 $1$ なので $a=0$ です。
+
+原始文字のL関数を左半平面へ反射するには、元の級数のままでは足りません。原始文字の法 $q$ を導手と呼びます。[Gamma関数](../../../解析系/CA/CA11/index.md#def-ca11-gamma-function)と導手・偶奇を反映する因子を掛け、次の完成関数を用います（[完成Hecke L関数の関数等式](../../AFR/AFR10/index.md#thm-afr10-completed-l)の規格化に、$s$ に依存しない係数 $q^{a/2}$ を掛けたもの）。
 
 $$
 \Lambda(s,\chi)=(q/\pi)^{(s+a)/2}
 \Gamma((s+a)/2)L(s,\chi).
 $$
 
-法 $q>1$ の原始文字は非主文字です。主文字なら法 $1$ から誘導されるからです。完成関数はこの場合に整関数となります。以下では、既習のGauss変換とFourier解析によって、導手の冪と反射定数まで計算します。
+法 $q>1$ の原始文字は非主文字です。主文字なら法 $1$ から誘導されるからです。完成関数はこの場合に整関数（全複素平面で正則な関数）となります。[Gauss和](../../ANT/ANT3/index.md#def-ant3-gauss-sum) $\tau(\chi)$ は一周期の文字値に複素指数を掛けて足したものです。
+
+$$
+\tau(\chi)=\sum_{r=1}^q\chi(r)e^{2\pi ir/q}.
+$$
+以下では、既習のGauss変換とFourier解析によって、導手の冪と反射定数まで計算します。
 
 <a id="thm-rhp1-primitive-reflection"></a>
 
@@ -66,14 +78,39 @@ Gaussianの周期化を法 $q$ の剰余類ごとに行い、各Fourier係数に
 <!-- proof-start -->
 ### 証明
 
-$t>0$ に対し $g_t(x)=x^a e^{-\pi tx^2/q}$、$\widehat g_t(y)=\int_{\mathbb R}g_t(x)e^{-2\pi ixy}\,dx$ とします。[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform)で指数の係数を $\pi t/q$、周波数を $2\pi y$ に取ると
+ここから証明内の $t>0$ は $s$ の虚部ではなく独立な実数の積分パラメータです。$x$ を実積分変数、$y$ を実周波数として、
+
+$$
+g_t(x)=x^a e^{-\pi tx^2/q},
+\qquad
+\widehat g_t(y)=\int_{\mathbb R}g_t(x)e^{-2\pi ixy}\,dx
+$$
+
+とします。$a=0$ では $x^0=1$ とします。[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform)で指数の係数を $\pi t/q$、周波数を $2\pi y$ に取ると
 
 $$
 \widehat{e^{-\pi tx^2/q}}(y)
 =(q/t)^{1/2}e^{-\pi qy^2/t}.
 $$
 
-$a=1$ の場合、積分の $y$ 微分は $|x|e^{-\pi tx^2/q}$ による可積分な優関数を持ちます。従って微分して $-1/(2\pi i)$ を掛ければ
+$a=1$ の場合は $x$ を掛ける操作を周波数 $y$ の微分に移します。$t,x$ を固定した積分核の $y$ 微分の絶対値は $2\pi|x|e^{-\pi tx^2/q}$ 以下で可積分です。[優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01)を差商に適用して積分の下で微分すると
+
+$$
+\begin{aligned}
+\frac{d}{dy}\widehat{e^{-\pi tx^2/q}}(y)
+&=-2\pi i\int_{\mathbb R}x e^{-\pi tx^2/q}e^{-2\pi ixy}\,dx\\
+&=-2\pi i\widehat g_t(y).
+\end{aligned}
+$$
+
+一方、Gaussian変換を連鎖律で微分すると
+
+$$
+\frac{d}{dy}\bigl((q/t)^{1/2}e^{-\pi qy^2/t}\bigr)
+=-2\pi(q/t)^{3/2}y e^{-\pi qy^2/t}.
+$$
+
+両式を等置して $-2\pi i$ で割り、$1/i=-i$ を使えば
 
 $$
 \widehat g_t(y)=
@@ -134,7 +171,7 @@ $$
 =\Lambda(s,\chi).
 $$
 
-両端の指数減衰は $s$ の任意のコンパクト集合上で冪および $\log t$ の任意の固定冪を上回るので、積分は全平面で正則です。$0<t<1$ の部分に変換式を代入して $u=1/t$ と置くと
+両端の指数減衰は $s$ の任意のコンパクト集合上で冪および $\log t$ の任意の固定冪を上回るので、積分は全平面で正則です。$0<t<1$ の部分に変換式を代入します。$u=1/t$ は正の実数上で可逆で、逆関数 $t=1/u$ の導関数は $dt/du=-u^{-2}$ です。置換積分により $dt/t=-du/u$ となり、積分端点は $\infty$ から $1$ へ逆転します。また
 
 $$
 t^{-a-1/2}t^{(s+a)/2}
@@ -177,7 +214,14 @@ $t\ne0$ の零点を仮定し、Euler積から非負の余弦多項式を作り�
 
 $t=0$、非主文字の場合は[ANT4の境界非零性](../../ANT/ANT4/index.md#thm-ant4-l-one-nonzero)を使います。主文字の場合は[主L関数の極](../../ANT/ANT3/index.md#thm-ant3-l-continuation)（法 $1$ はζ）なので対象外です。
 
-$t\ne0$ とし、$\sigma>1$ で [Euler積](../../ANT/ANT3/index.md#thm-ant3-l-euler) の対数の実部を取ります。$z=\chi(p)^k e^{-ikt\log p}$ とすれば、$p\nmid q$ では $|z|=1$ であり、
+ここでは再び $s=\sigma+it$ とし、$t\ne0$ を固定します。$\sigma>1$ で [Dirichlet L関数のEuler積](../../ANT/ANT3/index.md#thm-ant3-l-euler)（法 $q\ge2$）および [ζのEuler積](../../../解析系/CA/CA12/index.md#thm-ca12-euler-product)（法 $1$ も含む）を使います。$p$ は素数、$k$ は正整数です。$|w|<1$ で $-\log(1-w)=\sum_{k\ge1}w^k/k$ の実部を取ると $-\log|1-w|$ となります。$w=\chi(p)p^{-\sigma-it}$ を代入すると
+
+$$
+\log|L(\sigma+it,\chi)|
+=\sum_p\sum_{k\ge1}\frac{\operatorname{Re}(\chi(p)^k e^{-ikt\log p})}{kp^{k\sigma}}.
+$$
+
+絶対値の総和は $\sum_p p^{-\sigma}/(1-p^{-\sigma})$ 以下で有限です。$\chi^2,2t$ についても同じ式を、ζについては係数 $1$、虚部 $0$ の式を使います。$z=\chi(p)^k e^{-ikt\log p}$ とすれば、$p\nmid q$ では $|z|=1$ であり、
 
 $$
 3+4\operatorname{Re}z+\operatorname{Re}(z^2)
@@ -191,7 +235,7 @@ $$
 |L(\sigma+2it,\chi^2)|\bigr)\ge0.
 $$
 
-$L$ は $\sigma>0$ で主文字の $s=1$ を除いて正則です（[ANT3の解析接続](../../ANT/ANT3/index.md#thm-ant3-l-continuation)）。もし $L(1+it,\chi)=0$ なら、その零点の位数 $m$ は $m\ge1$ で、$h=\sigma-1\downarrow0$ に対し $|L(1+h+it,\chi)|=O(h^m)$ です。$\zeta(1+h)=O(h^{-1})$ であり、$1+2it\ne1$ だから $L(1+h+2it,\chi^2)=O(1)$ です。
+$L$ は $\sigma>0$ で主文字の $s=1$ を除いて正則です（法 $q\ge2$ は [ANT3の解析接続](../../ANT/ANT3/index.md#thm-ant3-l-continuation)、法 $1$ は [ζの解析接続](../../../解析系/CA/CA12/index.md#thm-ca12-meromorphic-continuation)）。もし $L(1+it,\chi)=0$ なら、その零点の位数 $m$ は $m\ge1$ で、$h=\sigma-1\downarrow0$ に対し $|L(1+h+it,\chi)|=O(h^m)$ です。$\zeta(1+h)=O(h^{-1})$ であり、$1+2it\ne1$ だから $L(1+h+2it,\chi^2)=O(1)$ です。
 
 従って対数の中の積は $O(h^{4m-3})\to0$ となります。一方で不等式により積は $1$ 以上です。矛盾から主張が従います。
 <!-- proof-end -->
@@ -265,7 +309,7 @@ $$
 |\chi^\ast(p)p^{-s}|=p^{-\sigma}.
 $$
 
-$\sigma>0$ でこれは $1$ 未満ですから $1-\chi^\ast(p)p^{-s}\ne0$ です。これらの因子はすべて正則かつ非零なので、ある点 $s_0$ の局所表示 $(s-s_0)^m h(s)$（$h(s_0)\ne0$、$m<0$ なら極）に掛けても指数 $m$ を変えません。
+$\sigma>0$ でこれは $1$ 未満ですから $1-\chi^\ast(p)p^{-s}\ne0$ です。法 $q=1$ では $f=1$ で追加因子が空積 $1$ となり、零点保存はそのまま成立します。これらの因子はすべて正則かつ非零なので、ある点 $s_0$ の局所表示 $(s-s_0)^m h(s)$（$h(s_0)\ne0$、$m<0$ なら極）に掛けても指数 $m$ を変えません。
 
 具体的に $\chi^\ast(p)=e^{i\theta}$ とおけば因子が零になる条件は
 
@@ -316,7 +360,7 @@ $1+3^{-s}$ は $s=(2k+1)\pi i/\log3$ で零になります。これらは臨界�
 
 (1)から(2)：任意の文字を原始文字から誘導し、[正の半平面の零点保存](#prop-rhp1-imprimitive-strip)を臨界帯に適用します。原始文字の零点だから仮定(1)により実部 $1/2$ です。(2)から(1)は対象を制限すれば従います。
 
-(2)から(3)：$1/2<\sigma<1$ では仮定により零点がなく、$\sigma>1$ では [Euler積](../../ANT/ANT3/index.md#thm-ant3-l-euler)、$\sigma=1$ では[直線上の非零性](#thm-rhp1-dirichlet-boundary)を使います。
+(2)から(3)：$1/2<\sigma<1$ では仮定により零点がなく、$\sigma>1$ では [Dirichlet L関数のEuler積](../../ANT/ANT3/index.md#thm-ant3-l-euler)（法 $q\ge2$）または [ζのEuler積](../../../解析系/CA/CA12/index.md#thm-ca12-euler-product)（法 $1$）、$\sigma=1$ では[直線上の非零性](#thm-rhp1-dirichlet-boundary)を使います。
 
 (3)から(1)：原始文字の臨界帯内の零点 $\rho$ を取ります。$\operatorname{Re}\rho>1/2$ は(3)に反します。
 
@@ -335,7 +379,7 @@ $$
 
 有限Galois拡大 $K/\mathbb Q$ がAbel拡大であるとは、そのGalois群 $G$ が可換であることです。[Dedekindゼータ関数](../../ANF/ANF8/index.md#def-anf8-dedekind-zeta)は非零整イデアルのノルムに関する級数で、$\sigma>1$ では[素イデアルごとのEuler積](../../ANF/ANF8/index.md#prop-anf8-euler-product)を持ちます。
 
-有限Abel群の文字は複素数値の群準同型です。大域類体論により各文字を有理数体の有限位数指標へ引き戻すことができ、原始Dirichlet文字に対応します。この対応が分岐素数の因子にも整合することを確認します。
+有限Abel群の文字は $G$ から非零複素数の乗法群 $\mathbb C^\times$ への群準同型です。文字全体を $\widehat G$ と書きます。大域類体論により各文字を有理数体の有限位数指標へ引き戻すことができ、原始Dirichlet文字に対応します。この対応が分岐素数の因子にも整合することを確認します。
 
 <a id="thm-rhp1-abelian-zeta"></a>
 
@@ -360,7 +404,7 @@ $$
 
 [Kronecker–Weber定理](../../ANF/ANF22/index.md#thm-anf22-kronecker-weber-route)によって $K$ はある円分体に含まれます。[大域Artin相互法則](../../ANF/ANF20/index.md#thm-anf20-global-reciprocity)と[剰余類群への下降判定](../../ANF/ANF21/index.md#prop-anf21-descent-criterion)から、Artin写像はある法 $m$ の有限剰余類群を経由して $G$ へ全射します。
 
-したがって各 $\psi$ をこの写像に合成して法 $m$ の文字を得ます。それを最小の法に降下させて $\chi_\psi$ とします。自明な $\psi$ だけが法 $1$ の文字に対応します（全射性を使用）。同じ対応は [AFR10の有限位数指標](../../AFR/AFR10/index.md#def-afr10-hecke-character)の記法では大域Artin積と $\psi$ の合成であり、有限素点の単数上で自明かどうかで導手の素因子が決まります。
+したがって各 $\psi$ をこの写像に合成して法 $m$ の文字を得ます。それを最小の法に降下させて $\chi_\psi$ とします。自明な $\psi$ だけが法 $1$ の文字に対応します（全射性を使用）。同じ対応を [AFR10の有限位数指標](../../AFR/AFR10/index.md#def-afr10-hecke-character)の記法で見ると、大域Artin積と $\psi$ の合成はイデール上の指標です。その $p$ 成分を $\lambda_p$ と書きます。連続な有限位数指標なので $\lambda_p$ は十分深い主単数群 $1+p^n\mathbb Z_p$ 上で自明です。単数群 $\mathbb Z_p^\times$ 上で自明なら $n_p=0$、そうでなければ自明になる最小の $n\ge1$ を $n_p$ とすると、導手は $N=\prod_p p^{n_p}$ です。[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で各単数群の指標を法 $N$ の指標へまとめ、逆指標を取るとAFR10の原始Dirichlet文字への対応が得られます。各指数の最小性から法を $N/p$ へ縮められないため原始性が従います。
 
 $p$ を任意の有理素数とし、その上の素イデアルを一つ選びます。分解群 $D$ はこの素イデアルを固定する $G$ の部分群、惰性群 $I$ は剰余体に恒等的に作用する $D$ の部分群です。
 
@@ -386,7 +430,13 @@ $$
 
 この元は単数で、ノルム因子は核に入るので像は依然として $h$ です。これで単数の像と惰性群の一致が分かります。
 
-従って $\chi_\psi$ の $p$ 因子は、$\psi|_I\ne1$ なら $1$（導手が $p$ で割れる）、$\psi|_I=1$ なら $(1-\psi(F)p^{-s})^{-1}$ です。ここで後者の $\psi(F)$ は $D/I$ から $G/I$ に入れた $F$ の値を表します。大域Artin積の対角有理数上の自明性と算術的Frobenius規約により、$p$ が導手と互いに素な場合の原始Dirichlet文字の値はこの値に等しくなります。
+従って $\chi_\psi$ の $p$ 因子は、$\psi|_I\ne1$ なら $1$（導手が $p$ で割れる）、$\psi|_I=1$ なら $(1-\psi(F)p^{-s})^{-1}$ です。ここで後者の $\psi(F)$ は $D/I$ から $G/I$ に入れた $F$ の値を表します。この値の一致を確認します。$p\nmid N$ なら $\lambda_p$ は単数上で自明です。$p$ 成分だけを $p$ とするイデールを対角有理数 $p$ で割ると、$p$ 成分は $1$、導手に関係する各素数 $\ell$ の単数成分は $p^{-1}$ になります。対角有理数上で指標は自明で、正の実成分も自明なので、AFR10の逆指標への対応から
+
+$$
+\lambda_p(p)=\chi_\psi(p).
+$$
+
+局所相互法則の算術的Frobenius規約では、$\psi|_I=1$ のとき左辺は $\psi(F)$ です。これで分岐素数を含めた局所因子が確定します。
 
 $H=G/I$ は位数 $fg$ の有限Abel群で、$F$ は位数 $f$ です。$H$ の全複素文字による $F$ の評価は、$f$ 次の各単位根をちょうど $g$ 回ずつ取ります。
 
@@ -583,7 +633,7 @@ $a=1$ とする。$\theta_\chi(t)=\varepsilon t^{-3/2}\theta_{\bar\chi}(1/t)$ �
 - ID: RHP1-B3
 
 <!-- solution-start -->
-**詳細解答。** [古典的関数等式の導出](#thm-rhp1-primitive-reflection)で使った変換式を代入し、冪を合わせると $-3/2+(s+1)/2=(s-2)/2$ です。$u=1/t$ では $dt/t=-du/u$ で、積分端点は $\infty$ から $1$ へ逆転します。よって
+**詳細解答。** [古典的関数等式の導出](#thm-rhp1-primitive-reflection)で使った変換式を代入し、冪を合わせると $-3/2+(s+1)/2=(s-2)/2$ です。$u=1/t$ では $t=1/u$、$dt/du=-u^{-2}$（$u>0$）です。置換積分で $dt/t=-du/u$ となり、積分端点は $\infty$ から $1$ へ逆転します。よって
 
 $$
 \int_0^1\theta_\chi(t)t^{(s+1)/2}\frac{dt}{t}
