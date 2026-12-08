@@ -135,7 +135,7 @@ $$
 \operatorname{Re}\operatorname{Res}_{s=x}g(s)\ge0
 $$
 
-> とする（正則点での留数は零）。このとき $g$ は $\operatorname{Re}s>\beta$ 全体で正則である。
+> とする（極でない点での留数は零）。このとき $g$ は $\operatorname{Re}s>\beta$ 全体で正則である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -180,7 +180,11 @@ $$
 
 ## 3. 二次文字を選んで相殺を避ける
 
-法 $q$ の[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character) $\psi$ と奇素数 $d$ に対して、$d$ と $q$ が互いに素なら $n\mapsto\psi(n)(n/d)$ は法 $qd$ の文字です。ここで $(n/d)$ は[Legendre記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)です。これは[RHP2の重み](../RHP2/index.md#def-rhp2-weight)に現れる積文字で、二次捻りともいいます。
+法 $q$ の[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character) $\psi$ と、$q$ に互いに素な奇素数 $d$ を取ります。[Legendre記号](../../NT/NT3/index.md#def-nt3-legendre-symbol) を用いると、法 $qd$ の文字
+$$
+n\longmapsto \psi(n)\left(\frac nd\right)
+$$
+が得られます。これは[RHP2の重み](../RHP2/index.md#def-rhp2-weight)に現れる積文字で、二次捻りともいいます。
 
 [RHP2の零点留数](../RHP2/index.md#thm-rhp2-residue)の分子は、元の文字の零点位数の総和から積文字の零点位数の総和を引いたものです。元の文字の零点を調べたいときには、積文字が同じ範囲に零点を持たないように選ぶ必要があります。
 
@@ -215,7 +219,7 @@ $$
 =(-d/n_{\mathrm{odd}})
 $$
 
-となります。右辺は[Jacobi記号](../../NT/NT3/index.md#def-nt3-jacobi)で、分母が1の場合は空積の1です。[2の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $(2/d)=1$ です。$n_{\mathrm{odd}}$ と $d$ が互いに素な場合、[Jacobi記号の相互法則](../../NT/NT3/index.md#prop-nt3-jacobi-laws)で
+となります。右辺は[Jacobi記号](../../NT/NT3/index.md#def-nt3-jacobi)で、分母が1の場合は空積の1です。[平方剰余の第二補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $(2/d)=1$ です。$n_{\mathrm{odd}}$ と $d$ が互いに素な場合、[Jacobi記号の相互法則](../../NT/NT3/index.md#prop-nt3-jacobi-laws)で
 
 $$
 (n_{\mathrm{odd}}/d)
@@ -258,7 +262,17 @@ $$
 
 $\beta\ge1$ の場合は $\beta'=3/4$ の結果から範囲を狭めればよいので、$1/2<\beta<1$ とします。$8\mid q$、$d\equiv d_0\pmod q$ から $d\equiv7\pmod8$ かつ $\gcd(q,d)=1$ です。
 
-法 $q$ の文字 $\psi$ を誘導する原始文字 $\psi_*$ の法を $M\mid q$ とします。$\gcd(M,d)=1$ なので、原始文字 $\psi_*$ と法 $d$ の原始二次文字の積は法 $Md$ の原始文字です。実際、[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で単数群を法 $M$ と法 $d$ の直積に分けます。真の約数 $D\mid Md$ は $D=D_1D_2$、$D_1\mid M$、$D_2\mid d$ と書け、少なくとも一方は真の約数です。積文字が法 $D$ から誘導されるなら、片方の座標を1に固定した制限もそれぞれ法 $D_1$、法 $D_2$ から誘導されます。法 $M$ の原始性、法 $d$ の非主文字（$d$ は素数なので真の約数は1のみ）の原始性に反します。二次文字は非主なので積文字も非主です。
+法 $q$ の文字 $\psi$ を誘導する原始文字 $\psi_*$ の法を $M\mid q$ とします。$\gcd(M,d)=1$ なので、原始文字 $\psi_*$ と法 $d$ の原始二次文字の積は法 $Md$ の原始文字です。
+
+実際、[中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)で単数群を法 $M$ と法 $d$ の直積に分けます。真の約数 $D$ が $Md$ を割るなら
+$$
+D=D_1D_2,\qquad D_1\mid M,\qquad D_2\mid d
+$$
+と書け、少なくとも一方は真の約数です。
+
+積文字が法 $D$ から誘導されると仮定します。第二座標を1に固定すると、第一座標の文字 $\psi_*$ が法 $D_1$ から誘導されることになります。同様に第一座標を1に固定すると、二次文字が法 $D_2$ から誘導されることになります。
+
+少なくとも一方の法が真の約数であるため、いずれかの原始性に反します。法 $d$ の二次文字は非主文字であり、素数法の真の約数は1のみなので原始文字です。第二座標に非主文字が残るため、積文字も非主です。
 
 $\psi(\cdot/d)$ はこの原始文字から法 $qd$ へ誘導されます。[原始化による零点保存](../RHP1/index.md#prop-rhp1-imprimitive-strip)より、実部が正の点では二つのL関数の零点位数は一致します。特に $W_{\beta,H}$ での零点の有無は同じです。
 
@@ -331,7 +345,7 @@ $$
 f(v)\le (e^v)^{\beta-1}=e^{(\beta-1)v}.
 $$
 
-[RHP2の零点留数の定理](../RHP2/index.md#thm-rhp2-residue)により、$g_q$ は正の半平面へ有理型延長され、高々単純極を持ちます。選んだ $d$ の積文字は調査範囲内で非零なので、$\operatorname{Re}s>\beta$、$|\operatorname{Im}s|\le H$、$s\ne1$ では
+[重み付き余項変換の零点留数](../RHP2/index.md#thm-rhp2-residue)により、$g_q$ は正の半平面へ有理型延長され、高々単純極を持ちます。選んだ $d$ の積文字は調査範囲内で非零なので、$\operatorname{Re}s>\beta$、$|\operatorname{Im}s|\le H$、$s\ne1$ では
 
 $$
 \operatorname{Res}_{z=s}g_q(z)
@@ -363,7 +377,7 @@ $$
 
 ## 5. 整数上の片側評価を実数へ広げる
 
-後続の算術的構成では整数を切断点として評価する方が自然です。片側Landau補題には全実数上の評価が必要なので、その隙間を埋めます。
+後続の算術的構成では整数で和を打ち切って評価する方が自然です。片側Landau補題には全実数上の評価が必要なので、その隙間を埋めます。
 
 まず [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) の和 $P(t)=\sum_{n\le t}\Lambda(n)$ に $P(t)\le6t$ という初歩的な評価を用意します。
 
@@ -411,7 +425,7 @@ $$
 
 ### 証明の見取り図
 
-余項の差を素数冪の計数誤差の積分で表すと、単位幅を移動しても変化は $O(1/y)$ に限られます。整数上の指数評価と合わせ、余分な定数を小さな指数 $\epsilon$ で吸収します。
+余項の差を素数冪の計数誤差の積分で表すと、単位幅を移動しても変化は $O(1/y)$ に限られます。整数上の冪による上界と合わせ、余分な定数を小さな指数 $\epsilon$ で吸収します。
 
 <!-- proof-start -->
 ### 証明
