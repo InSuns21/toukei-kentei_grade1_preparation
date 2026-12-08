@@ -6,7 +6,7 @@
 
 入口候補: MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較）。
 
-[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)・[M3T](DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)の必要章からTOP4D1–6を先行可。[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)と[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)の高次元理論は比較として利用。TOP4D13–18はgood groupと幾何的双対の条件を保持。Kirby図は向き・framing・線種・before/afterを明示し、絵だけで相殺を主張しない。
+[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)・[M3T](../plan_done/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)の必要章からTOP4D1–6を先行可。[CBO](DREAM_THEATER_COBORDISM_THEORY_PLAN.md)と[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)の高次元理論は比較として利用。TOP4D13–18はgood groupと幾何的双対の条件を保持。Kirby図は向き・framing・線種・before/afterを明示し、絵だけで相殺を主張しない。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 

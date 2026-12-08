@@ -63,7 +63,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 | [CYC](DREAM_THEATER_INTERSECTION_THEORY_PLAN.md) | 交叉理論と代数的サイクル | 12 | AG2–3、CAG、ATOP28–37,41–42、GBG20–24 |
 | [HCP](../plans/DREAM_THEATER_HODGE_CONJECTURE_PLAN.md) | Hodge予想と発展Hodge理論 | 12 | HOD1、CAG1-05〜10、CYC、ATOP、DEF1-12〜13（変動のみ） |
 | [RCG](../plan_done/DREAM_THEATER_RIEMANNIAN_GEOMETRIC_COMPACTNESS_PLAN.md) | Riemann幾何・幾何解析のコンパクト性 | 8 | GEO12–19、GA1–7、VAR4–8、GPDE、NPCGは必要箇所のみ |
-| [M3T](../plans_progress/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md) | 3次元多様体論 | 12 | ATOP、GEO1–9 |
+| [M3T](../plan_done/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md) | 3次元多様体論 | 12 | ATOP、GEO1–9 |
 | [RFL](../plans/DREAM_THEATER_HAMILTON_RICCI_FLOW_PLAN.md) | HamiltonのRicciフロー | 16 | RCG、GA、EVOL、GPDE、NPDE4–7 |
 | [PCP](../plans/DREAM_THEATER_PERELMAN_POINCARE_PLAN.md) | PerelmanのRicciフローとPoincaré予想 | 30 | RFL、M3T、VAR、GA、RCG |
 | | **新設合計** | **172** | 共有発展ETO12を含む |
@@ -88,7 +88,7 @@ ANT/ANF/MF/EC/AFR/IWA → RHP（既存34）
 ```
 
 - ATOPは独立PLANのmanifestに従う。GCO1、RCG1、BSD1–7は必要な完成前提の本文・定理を照合した後に先行着手できる。ATOP29でExt/Torを使う際はCATB7-05の完成を確認し、Torが不足するならATOP29で必要な分解・Torの定義と計算を所有する。GCO1–4とETO1–3は独立する範囲を切り、まだ存在しない章からの逆参照を禁止。
-- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。[一般化Poincaré PLAN](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)の[HTOP6](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)が高次Hurewiczの正本であり、実装・追跡監査は完了済み。M3T11はその本文と適用条件を照合する（ATOP26の次数1と混同しない）。代替で先行する必要が生じた場合は両PLANで証明責務を整理し、無断で重複実装しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
+- M3Tの早い講はATOP1–12の該当講で着手可。M3T11ではπ2≅H2に加え、2連結の場合のπ3≅H3が掃引族に必要。[一般化Poincaré PLAN](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)の[HTOP6](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)が高次Hurewiczの正本であり、実装・追跡監査は完了済み。M3T11ではその本文と適用条件を照合済み（ATOP26の次数1と混同しない）。代替で先行する必要が生じた場合は両PLANで証明責務を整理し、無断で重複実装しない。PCPの解析部分はM3T全講を待たなくてよい。消滅の結論だけM3T11–12を必須とする。RFL6の準線形放物系は既存半線形EVOL6と同一視せず、局所存在定理の具体的仮定と証明責務を別記。
 - GCOとBSDの早い実曲線・モデル講を並行実施可。BSD18/19はGCOの双対・局所条件とBSD12–17を必要とする。ETOはBSD階数0/1定理の必須全履修にしない。
 - RHP1–23は既存planの着手順維持。RHP24–25ではGCO1–7を補強参照、RHP28ではETO5/9等を必要に応じ参照。ただしこれらを根拠に高ランク局所大域対応や未解決の研究補題を証明済み扱いしない。RHPの今の34講を止めず、既存の直接前提・条件付き研究講読の境界を保持。実際に依存する章が完成した時点でRHP planの直接参照を最小差分で追記。
 - HCP9–10の周期写像はDEF1-12/13へリンク。HCP4の低次元証明はHCP9以降を必要としない。HCP12のモチーフ・Tate予想の一般理論は発展先で、全講義化は本planの外。
