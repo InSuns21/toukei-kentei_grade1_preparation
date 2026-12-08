@@ -43,7 +43,7 @@ chapters:
     title: "Poincaré双対性・Künneth・cycle class比較"
   - id: ETO10
     path: textbook/volumes/dream_thater/代数系/ETO/ETO10
-    status: planned
+    status: completed
     title: "Lefschetz跡公式と点数の導出"
   - id: ETO11
     path: textbook/volumes/dream_thater/代数系/ETO/ETO11

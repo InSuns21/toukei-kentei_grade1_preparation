@@ -10,3 +10,4 @@
 7. [ETO7 有限体のFrobenius・幾何的／算術的規約](textbook/volumes/dream_thater/代数系/ETO/ETO7/index.md)
 8. [ETO8 l進系・逆極限・曲線のコホモロジー](textbook/volumes/dream_thater/代数系/ETO/ETO8/index.md)
 9. [ETO9 Poincaré双対性・Künneth・cycle class比較](textbook/volumes/dream_thater/代数系/ETO/ETO9/index.md)
+10. [ETO10 Lefschetz跡公式と点数の導出](textbook/volumes/dream_thater/代数系/ETO/ETO10/index.md)
