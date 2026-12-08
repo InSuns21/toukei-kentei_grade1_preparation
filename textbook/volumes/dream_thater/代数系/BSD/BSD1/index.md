@@ -93,7 +93,7 @@ $$
 F_x\,dx+F_y\,dy=0,\qquad F_y=2y+a_1x+a_3.
 $$
 
-ここで $F_x,F_y$ はもう一方の座標を固定した偏導関数です。$F_y\ne0$ の場所では $\omega=dx/F_y$、$F_x\ne0$ の場所では $\omega=-dy/F_x$ と書けます。両方が非零なら上の式で一致します。有限点では非特異性により少なくとも一方を使えます。この微分は無限遠点でも正則に延長され、曲線上で零を持たず、点の加法による平行移動で不変です。大域最小モデルから得るこの微分が符号を除いてNéron微分です。これらの一般的事実は引用（Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves*, Chapter IV）とし、詳細はBSD7で扱います。局所的に実変数 $t$ で $\omega=g(t)\,dt$ と書けば、$|\omega|$ は $|g(t)|\,|dt|$ という向きによらない積分の密度です。これを実点全体で積分します。
+ここで $F_x,F_y$ はもう一方の座標を固定した偏導関数です。$F_y\ne0$ の場所では $\omega=dx/F_y$、$F_x\ne0$ の場所では $\omega=-dy/F_x$ と書けます。両方が非零なら上の式で一致します。有限点では[非特異性の判定](../../EC/EC1/index.md#def-ec1-geometrically-smooth)により少なくとも一方を使えます。この微分は無限遠点でも正則に延長され、曲線上で零を持たず、点の加法による平行移動で不変です。大域最小モデルから得るこの微分が符号を除いてNéron微分です。これらの一般的事実は引用（Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves*, Chapter IV）とし、詳細はBSD7で扱います。局所的な実変数 $\tau$ で $\omega=g(\tau)\,d\tau$ と書けば、$|\omega|$ は $|g(\tau)|\,|d\tau|$ という向きによらない積分の密度です。これを実点全体で積分します。
 
 <a id="def-bsd1-real-period"></a>
 
@@ -139,9 +139,11 @@ $$
 
 となる規格化でした。$[2^n]P$ は点の $2^n$ 倍、$O_E(1)$ は点 $P$ によらず曲線に依存する定数で絶対値が抑えられる誤差です。BSD式ではこの2倍の高さ $H(P)=2\widehat h(P)$ を使います。一般の $E/\mathbb Q$ も[短Weierstrass形](../../EC/EC1/index.md#thm-ec1-short-form)を取り、分母をスケーリングで払ってEC5の整数係数の設定に移せます。[許容変換](../../EC/EC1/index.md#prop-ec1-admissible-change)では $x$ 座標は非零の有理数倍と有理数の加算で変わります。固定した有理数係数のこの変換とその逆変換は分子・分母の最大値を高々定数倍にするため、対数的高さの差は有界で、$4^{-n}$ 倍した極限では消えます。
 
-高さ $H$ は二次形式として振る舞い、二つの点を足した高さから交差項を取り出す偏極によって対称なペアリングが得られます。各引数について加法的で整数倍を外に出せるため、自由部分の整数基底を用いて実係数に拡張すると[実双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)になります。さらに自由部分を実係数で拡張した空間で、非零のベクトル $v$ に対し $B(v,v)>0$ となる（正定値である）こと、有限位数点を加えても値が変わらないことは正規高さ理論の引用結果です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VIII.9）。BSD2でこの性質と基底不変性の理由を詳しく学びます。
+自由部分 $E(\mathbb Q)/T$ は $\mathbb Z^r$ と同型なので、整数基底 $P_1,\ldots,P_r$ とは各元が一意的に整数係数の和 $\sum_{i=1}^r n_iP_i$ として表せる基底です。商の基底から有理点の代表を選びます。
 
-自由部分 $E(\mathbb Q)/T$ は $\mathbb Z^r$ と同型なので、整数基底とは各元が一意的に整数係数の和 $\sum_{i=1}^r n_iP_i$ として表せる基底です。有限位数点の違いはペアリングの値に影響しないので、商の基底から有理点の代表を選んで計算できます。
+高さ $H$ は二次形式として振る舞い、二つの点 $P,Q$ を足した高さから交差項を取り出す偏極によって対称なペアリング $B(P,Q)$（次の定義の式）が得られます。各引数について加法的で整数倍を外に出せるため、自由部分の整数基底を用いて実係数に拡張すると[実双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)になります。さらに自由部分を実係数で拡張した空間で、非零のベクトル $v$ に対し $B(v,v)>0$ となる（正定値である）こと、有限位数点を加えても値が変わらないことは正規高さ理論の引用結果です（Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., VIII.9）。BSD2でこの性質と基底不変性の理由を詳しく学びます。
+
+このため代表の選び方に依存せずペアリングを計算できます。
 
 <a id="def-bsd1-regulator"></a>
 
@@ -168,7 +170,7 @@ $$
 B(v,w)=\sum_{i=1}^r\sum_{j=1}^r x_i y_j B(P_i,P_j)=x^{\mathsf T}Ay.
 $$
 
-ここで $x,y$ は基底座標を並べた列ベクトル、上付きの $\mathsf T$ は転置です。正定値性は $x^{\mathsf T}Ax>0$ がすべての非零実座標 $x$ で成立することと同値です。レギュレータの正値性と基底不変性は高さ理論の引用結果を用い、詳しい証明はBSD2で扱います。
+ここで $x,y$ は基底座標を並べた列ベクトル、上付きの $\mathsf T$ は転置です。正定値性は $x^{\mathsf T}Ax>0$ がすべての非零実座標 $x$ で成立することと同値です。このとき $A$ の核に非零の $x$ があれば $x^{\mathsf T}Ax=0$ となって矛盾します。$r>0$ では対称正定値行列 $A$ の行列式は正です。実際、$0\le\lambda\le1$ に対して $(1-\lambda)I_r+\lambda A$ も正定値なので核は零、[行列式による可逆性判定](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible)により行列式は零になりません。行列式は成分の多項式で連続であり、$\lambda=0$ で1なので $\lambda=1$ でも正です。基底不変性については高さ理論の引用結果を用い、詳しい証明はBSD2で扱います。
 
 <!-- definition-example-start: def-bsd1-regulator -->
 **定義の確認**。 $y^2=x^3-x$ は第1節のとおり自由部分が零なので基底は空集合、$R_E=1$ です。階数1で生成元 $P$ の高さが $\widehat h(P)=h>0$ であれば、[正規高さの倍加則](../../EC/EC5/index.md#thm-ec5-canonical-height)より $H(2P)=4H(P)$ なので
@@ -180,7 +182,7 @@ $$
 行列は $1\times1$ の $(2h)$ です。任意の非零実座標 $x$ に対する値 $2hx^2$ は正で、整数基底の変更 $P\mapsto-P$ でも変わりません。従って $R_E=2h>0$ です。この数値の計算は基底と高さ $h$ を既知とした条件付きの確認です。
 <!-- definition-example-end -->
 
-EC5の高さそのものを同じ偏極式に入れると行列の各要素が半分になり、階数 $r$ では行列式が $2^{-r}$ 倍になります。規約を混ぜてはいけません。[LMFDBの高さ規約](https://www.lmfdb.org/knowledge/show/ec.canonical_height)と[SageMathの点の高さの説明](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_point.html)も参照してください。
+EC5の高さそのものを同じ偏極式に入れると行列の各要素が半分になります。[行列式の交代多重線形性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-alternating-multilinear)により、各列から $1/2$ を取り出せるので、階数 $r$ では行列式が $2^{-r}$ 倍になります。規約を混ぜてはいけません。[LMFDBの高さ規約](https://www.lmfdb.org/knowledge/show/ec.canonical_height)と[SageMathの点の高さの説明](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_point.html)も参照してください。
 
 ### 3.3 Tamagawa数：悪い還元で失う情報
 
@@ -209,7 +211,7 @@ $$
 
 [IWA18のTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) $\operatorname{Sha}(E/\mathbb Q)$ は、すべての完備化 $\mathbb Q_v$（実数も含む）への制限で零となる $E$ の大域1次Galoisコホモロジー類の群です。局所では零でも大域で零とは限らないことを記録します。群が有限ならその位数を $S_E$ とします。零群の位数は0ではなく1です。
 
-[有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer)は、各完備化での局所Kummer条件を満たす有限係数のコホモロジー類からなる群です。加法群 $G$ に対して $G[2]=\{a\in G:2a=0\}$ は2倍で零になる元の部分群、$2G=\{2a:a\in G\}$ は2倍写像の像です。$G[2]$ と $G/2G$ は定義が異なります。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)を数体 $F=\mathbb Q$、素数 $p=2$、指数 $m=1$、従って $n=2$ に適用すると
+[有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer)は、各完備化での局所Kummer条件を満たす有限係数のコホモロジー類からなる群です。ここで局所Kummer条件とは、局所の点を等分して得られる[局所Kummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer)の像に制限類が入ることです。加法群 $G$ に対して $G[2]=\{a\in G:2a=0\}$ は2倍で零になる元の部分群、$2G=\{2a:a\in G\}$ は2倍写像の像です。$G[2]$ と $G/2G$ は定義が異なります。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact)を数体 $F=\mathbb Q$、素数 $p=2$、指数 $m=1$、従って $n=2$ に適用すると
 
 $$
 0\to E(\mathbb Q)/2E(\mathbb Q)
@@ -235,7 +237,7 @@ $$
 \prod_p c_p}{t^2}.
 $$
 
-右辺の各因子は正なので、有限性を含むこの極限式は弱BSDの階数一致も含意します。左辺は[完成L関数](../../EC/EC10/index.md#thm-ec10-modularity-consequences)（ガンマ因子や導手の因子を掛けた関数）ではなく $L(E,s)$ 自身です。$L^{(r)}(E,1)$ は曲線 $E$ を固定して複素変数 $s$ について $r$ 回微分し、$s=1$ に代入した値です。以後 $L(1+u)$、$L''(1)$ などは同じ $E$ を省略した記法とします。[Taylor先頭係数の取り出し](#prop-bsd1-leading-coefficient)によって階数の一致を仮定すれば左辺は $L^{(r)}(E,1)/r!$ です。
+右辺では実周期とレギュレータは正、Shaの位数（有限性を仮定）と局所指数と有限位数部分群の位数は正整数です。したがってこの極限式は弱BSDの階数一致も含意します（後の[非零の規格化極限と零点次数](#prop-bsd1-nonzero-limit)で示します）。左辺は[完成L関数](../../EC/EC10/index.md#thm-ec10-modularity-consequences)（ガンマ因子や導手の因子を掛けた関数）ではなく $L(E,s)$ 自身です。$L^{(r)}(E,1)$ は曲線 $E$ を固定して複素変数 $s$ について $r$ 回微分し、$s=1$ に代入した値です。以後 $L(1+u)$、$L''(1)$ などは同じ $E$ を省略した記法とします。[Taylor先頭係数の取り出し](#prop-bsd1-leading-coefficient)によって階数の一致を仮定すれば左辺は $L^{(r)}(E,1)/r!$ です。
 
 階数0、1、2の場合の対応を並べます。
 
@@ -361,7 +363,7 @@ $E:y^2=x^3-x$ の $x\ge1$ の部分に無限遠点を加えた成分で、$|\ome
 <!-- solution-start -->
 ### 詳細解答
 
-[実周期の定義](#def-bsd1-real-period)で $\omega_E=dx/(2y)$。$x>1$ で $y=\pm\sqrt{x(x-1)(x+1)}$ の二枝があるので合計は
+第3.1節で確かめた大域最小モデルを用い、[実周期の定義](#def-bsd1-real-period)で $\omega_E=dx/(2y)$。$x>1$ で $y=\pm\sqrt{x(x-1)(x+1)}$ の二枝があるので合計は
 
 $$
 I=\int_1^\infty\frac{dx}{\sqrt{x(x-1)(x+1)}}.
@@ -416,18 +418,27 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-$H=2\widehat h$ の偏極も元の2倍なので、BSD規約では
+[BSDのレギュレータ](#def-bsd1-regulator)の偏極式に $H=2\widehat h$ を代入すると、基底の各組 $(P_i,P_j)$ について
+
+$$
+B(P_i,P_j)=2\frac{\widehat h(P_i+P_j)-\widehat h(P_i)-\widehat h(P_j)}2=2M_{ij}.
+$$
+
+したがってBSD規約では
 
 $$
 2M=\begin{pmatrix}6&2\\2&4\end{pmatrix}.
 $$
 
-ここで $x,y$ は楕円曲線の座標ではなく、自由部分の基底に関する実係数です。[高さ行列の定義](#def-bsd1-regulator)の後で導いた座標表示を、$v=w=xP_1+yP_2$ に適用します。正定値性を調べるには、任意の実数 $x,y$ に対して
+ここで $x,y$ は楕円曲線の座標ではなく、自由部分の基底に関する実係数です。[高さ行列の定義](#def-bsd1-regulator)の後で導いた座標表示を、$v=w=xP_1+yP_2$ に適用します。正定値性を調べるには、任意の実数 $x,y$ に対する次の値を調べます。
 
 $$
 B(v,v)=(x\ \ y)\begin{pmatrix}6&2\\2&4\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}
-=6x^2+4xy+4y^2
-=6(x+y/3)^2+\frac{10}{3}y^2.
+=6x^2+4xy+4y^2.
+$$
+
+$$
+6x^2+4xy+4y^2=6(x+y/3)^2+\frac{10}{3}y^2.
 $$
 
 $(x,y)\ne(0,0)$ では正なので正定値です。[BSDのレギュレータ](#def-bsd1-regulator)は $6\cdot4-2^2=20$。元の行列式 $3\cdot2-1=5$ の4倍となり、$2^r=4$ の変換を確認できます。
