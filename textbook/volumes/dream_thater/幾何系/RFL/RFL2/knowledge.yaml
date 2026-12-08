@@ -1,7 +1,7 @@
 chapter: RFL2
 scope: dream-theater
 coverage: complete
-prerequisites: [RFL1]
+prerequisites: [RFL1, VC7]
 forward_references: []
 concepts:
   - id: ricci-flow.metric-variation
@@ -18,9 +18,9 @@ concepts:
     name: 体積要素の変分
     kind: proposition
     introduction: formal
-    requires: [ricci-flow.metric-variation, geometry.riemannian-volume-coordinate]
+    requires: [ricci-flow.metric-variation, geometry.riemannian-volume-coordinate, linear.determinant-alternating-multilinear, linear.determinant-multiplicativity]
   - id: ricci-flow.connection-variation
-    name: Levi-Civita 接続の変分
+    name: Riemann 計量族の接続変分
     kind: proposition
     introduction: formal
     requires: [ricci-flow.metric-variation, geometry.levi-civita-connection, geometry.connection-difference-tensor, geometry.tensor-covariant-derivative-coordinate]
