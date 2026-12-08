@@ -1,0 +1,32 @@
+id: BSD8
+title: "Tate module・Weil pairing・局所Galois表現"
+volume: foundations
+status: supplementary
+prerequisites: [EC7, EC8, EC9, GCO1, GCO4, IWA1]
+official_scope: []
+learning_objectives:
+  - ねじれ点の互換基底を構成してTate加群の階数と有限商を証明する
+  - 有限段のGalois作用を基底の像から行列に表示する
+  - Weilペアリングの構成と双線形性・交代性・非退化性・互換性を導く
+  - Galois作用と円分指標の行列式等式を導く
+  - 良還元で非分岐となる条件を区別し点数からFrobeniusの特性多項式を求める
+definitions:
+  - { id: BSD8-DEF-01, name: "Tate加群" }
+  - { id: BSD8-DEF-02, name: "Tate加群のGalois表現" }
+  - { id: BSD8-DEF-03, name: "Weilペアリング" }
+  - { id: BSD8-DEF-04, name: "円分指標" }
+theorems:
+  - { id: BSD8-THM-01, name: "Tate加群の階数と有限商" }
+  - { id: BSD8-THM-02, name: "Weilペアリングの性質" }
+  - { id: BSD8-THM-03, name: "Galois表現の行列式と円分指標" }
+  - { id: BSD8-THM-04, name: "良還元におけるTate加群の非分岐性" }
+  - { id: BSD8-THM-05, name: "良還元Frobeniusの特性多項式" }
+canonical_examples:
+  - 複素格子の互換基底と複素共役
+  - 有理2位数点のGalois作用
+  - y²=x³−x のWeilペアリングと有限体上の点数
+problem_patterns: [BSD8-A1, BSD8-A2, BSD8-A3, BSD8-A4, BSD8-B1, BSD8-B2, BSD8-B3, BSD8-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 2 }
