@@ -251,7 +251,23 @@ $$
 一方 $\int_C j^*(x\boxtimes y)=\int_C x\,f^*y$ である。従って全ての $x,y$ について $\int_C x(T_t(y)-f^*y)=0$。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の非退化性から $T_t=f^*$ である。前節の同型の単射性によって $t=t_f$ が従う。
 <!-- proof-end -->
 
-特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。$V_C$ の次元を $2g$ とする。[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)と複素共役から $g=\dim_{\mathbb C}H^{1,0}(C)$ である。交代形式の非退化性により、$\int_C a_i b_j=\delta_{ij}$、$\int_C a_i a_j=\int_C b_i b_j=0$ となる有理基底 $a_1,b_1,\dots,a_g,b_g$ を取れる。実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
+特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。
+
+$V_C$ の次元を $2g$ とする。[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)と複素共役から
+
+$$
+g=\dim_{\mathbb C}H^{1,0}(C)
+$$
+
+である。交代形式の非退化性により、有理基底 $a_1,b_1,\dots,a_g,b_g$ を
+
+$$
+\int_C a_i b_j=\delta_{ij},\qquad \int_C a_i a_j=\int_C b_i b_j=0
+$$
+
+となるように取れる。
+
+実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
 
 任意の $y=\sum_i(r_i a_i+s_i b_i)$ について
 
