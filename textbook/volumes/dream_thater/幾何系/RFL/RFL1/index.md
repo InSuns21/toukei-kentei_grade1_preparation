@@ -4,7 +4,7 @@
 
 RCGでは一つの計量を与え、曲率から距離や体積を比較しました。しかし、曲率が場所や方向によって異なる空間を、もっと扱いやすい幾何へ変形したい場合はどうすればよいでしょうか。Hamiltonの方法は、多様体そのものではなく計量を時間とともに変えることです。曲率の高い方向で長さの二乗を速く減らすという規則から、空間の変形を追います。
 
-滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。時間に依存しない局所座標で成分を $g_{ij}(t,x)$ と書けば、$\partial_t g$ は点と接ベクトルを固定して時間微分した双線形形式です。空間方向の微分とは区別します。
+滑らかな境界なしの連結多様体 $M$ を固定し、次元を $n\ge2$ とします（積の因子としては1次元も扱います）。各時刻 $t$ の [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g(t)$ は、各点の接空間上の正定値対称双線形形式です。時間に依存しない局所座標で成分を $g_{ij}(t,x)$ と書けば、$\partial_t g$ は点と接ベクトルを固定して時間微分した双線形形式です。空間方向の微分とは区別します。
 
 曲率の符号は [GEO16の曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) に従います。各時刻の正規直交基底を $e_1,\ldots,e_n$ とすると、[Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) は
 
@@ -16,7 +16,7 @@ $$
 S_g=\sum_{i=1}^n\operatorname{Ric}_g(e_i,e_i).
 $$
 
-ここで $R_g$ は計量 $g$ の曲率作用素、$S_g$ はスカラー曲率です。Ricci 曲率は対称な2共変テンソルなので、計量の時間微分と等置できます。
+ここで $R_g$ は計量 $g$ の曲率作用素、$S_g$ はスカラー曲率です。[Ricci 曲率の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、Ricci 曲率は対称な2共変テンソルなので、計量の時間微分と等置できます。
 
 空間の大きさを保つための補正項を加えない、最も基本的な発展方程式を考えます。
 
@@ -36,7 +36,9 @@ $$
 
 以下、単に Ricci フローという場合はこの方程式を指します。時刻区間が端点を含むときはそこで片側の時間微分を取ります。
 
-例えば Euclid 空間で $g(t)=\sum_i dx^i\otimes dx^i$ とすると、成分は空間にも時間にも依存しません。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量成分の微分が全て0なので接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0、したがって Ricci 曲率も0です。計量は滑らかで、任意の非零接ベクトル $v$ に対し $g(t)(v,v)=\sum_i(v^i)^2>0$。左辺も0なので全時刻で方程式を満たします。
+<!-- definition-example-start: def-rfl1-ricci-flow -->
+**定義の確認**：例えば Euclid 空間で $g(t)=\sum_i dx^i\otimes dx^i$ とすると、成分は空間にも時間にも依存しません。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の計量成分の微分が全て0なので接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0、したがって Ricci 曲率も0です。計量は滑らかで、任意の非零接ベクトル $v$ に対し $g(t)(v,v)=\sum_i(v^i)^2>0$。左辺も0なので全時刻で方程式を満たします。
+<!-- definition-example-end -->
 
 一般には固定した非零ベクトル $v$ に対し
 
@@ -64,13 +66,15 @@ $$
 > が全ての点で成り立つとき、$g_0$ を Einstein 計量という。$\lambda$ はその比例定数である。
 <!-- formal-statement-end -->
 
-例えばすべての二次元接平面で同じ定数 $k$ を [断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) に持つ計量を考えます。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により
+<!-- definition-example-start: def-rfl1-einstein-metric -->
+**定義の確認**：例えばすべての二次元接平面で同じ定数 $k$ を [断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) に持つ計量を考えます。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により
 
 $$
 \operatorname{Ric}_{g_0}=(n-1)k g_0.
 $$
 
 これは全点の双線形形式の等式であり、$\lambda=(n-1)k$ は空間的に一定です。よって Einstein 計量の条件を満たします。特に単位球面では $k=1$ なので $\lambda=n-1$ です。
+<!-- definition-example-end -->
 
 計量の倍率を $c(t)$ とし、初期値を $c(0)=1$ にします。計量が正定値であるためには $c(t)>0$ が必要です。この形の解では、各時刻に [曲率と曲率導関数の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を適用するのが鍵となります。Ricci 曲率は2共変テンソルとしては倍率を変えても同じです。
 
@@ -79,7 +83,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（Einstein 計量からの定数倍解）**
 >
-> $(M,g_0)$ を連結完備な境界なしの Riemann 多様体とし、$\operatorname{Ric}_{g_0}=\lambda g_0$ を満たす定数 $\lambda\in\mathbb R$ が存在するとする。$t\ge0$ で $1-2\lambda t>0$ の範囲において
+> $(M,g_0)$ を連結完備な境界なしの $n\ge2$ 次元 Riemann 多様体とし、$\operatorname{Ric}_{g_0}=\lambda g_0$ を満たす定数 $\lambda\in\mathbb R$ が存在するとする。$t\ge0$ で $1-2\lambda t>0$ の範囲において
 
 $$
 g(t)=(1-2\lambda t)g_0
@@ -242,7 +246,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（Ricci フローの放物スケール変換）**
 >
-> $I$ を時間区間とし、連結完備な境界なしの Riemann 多様体上の Ricci フロー $g(t)$ が各時刻で完備であるとする。$t_0\in I$ と定数 $c>0$ を選ぶ。新しい時刻 $s$ の範囲を
+> $I$ を時間区間とし、連結な境界なしの $n\ge2$ 次元 Riemann 多様体上の Ricci フロー $g(t)$ が各時刻で完備であるとする。$t_0\in I$ と定数 $c>0$ を選ぶ。新しい時刻 $s$ の範囲を
 
 $$
 J=\{s\in\mathbb R:t_0+s/c\in I\}
@@ -369,7 +373,7 @@ $16-4t>0$ より $0\le t<4$。$t=3$ では球面計量の倍率は4、半径は2
 
 - Level: B
 
-各時刻で完備な Ricci フロー $g(t)$ から $h(s)=c g(t_0+ds)$ を作る。$c,d>0$ とする。元の時間区間に収まる範囲で、少なくとも一つの時刻・点で Ricci 曲率が非零なら、$h$ が解であるための必要十分条件は $cd=1$ であることを示せ。
+各時刻で完備な Ricci フロー $g(t)$ から $h(s)=c g(t_0+ds)$ を作る。$c,d>0$ とする。元の時間区間に収まる新しい時刻の範囲で、少なくとも一つの対応する時刻・点で Ricci 曲率が非零なら、$h$ が解であるための必要十分条件は $cd=1$ であることを示せ。
 
 <!-- solution-start -->
 $t=t_0+ds$ とします。連鎖律と [方程式](#def-rfl1-ricci-flow) により
@@ -466,7 +470,7 @@ $$
 
 $t_j\to T>0$、$A_j\to0$ なので左端は $-\infty$ へ向かいます。
 
-(2) $F_j$ は正の定数による直線座標変換なので滑らかな逆写像 $(p,z)\mapsto(p,\sqrt{c_j}z)$ を持ちます。球面座標は不変で、$z=y/\sqrt{c_j}$ の微分は $dz=dy/\sqrt{c_j}$。よって [計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) を接ベクトルへ適用して
+(2) $F_j$ は正の定数による直線座標変換なので滑らかな逆写像 $(p,z)\mapsto(p,\sqrt{c_j}z)$ を持ちます。球面座標は不変で、$z=y/\sqrt{c_j}$ の微分は $dz=dy/\sqrt{c_j}$。よって [Riemann 等長写像の定義にある引き戻しの式](../../GEO/GEO12/index.md#def-geo12-isometry) を接ベクトルへ適用して
 
 $$
 c_jF_j^*(dz^2)=c_j(dy/\sqrt{c_j})^2=dy^2.
