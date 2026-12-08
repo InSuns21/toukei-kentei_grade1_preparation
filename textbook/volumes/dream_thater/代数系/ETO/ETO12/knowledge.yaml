@@ -2,6 +2,8 @@ chapter: ETO12
 scope: dream-theater
 coverage: complete
 prerequisites: [ETO9, ETO10, ETO11]
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 forward_references: []
 concepts:
   - id: etale.frobenius-pure-weight
