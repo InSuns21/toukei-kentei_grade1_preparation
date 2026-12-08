@@ -18,7 +18,7 @@ Boneh–Shoup [v0.6](https://toc.cryptobook.us/) I–III、[Katz–Lindell 改�
 | MCR2 完全秘匿性 | Shannonの完全秘匿性の同値条件、OTPの証明、鍵空間下界と再利用反例 |
 | MCR3 統計距離・最小エントロピー・抽出 | 全変動距離の識別特徴付け、2-universal hashing と leftover hash lemma（有限版）の証明 |
 | MCR4 計算量的識別不可能性とゲーム | PPT・negligible・advantage・hybridの定量評価、最悪時と平均時の区別 |
-| MCR5 一方向関数とhard-core bit | 一方向性のゲーム、Goldreich–Levinの復元の核心、P≠NPからの非含意（既知の含意関係と未解決性） |
+| MCR5 一方向関数とhard-core bit | 一方向性のゲーム、Goldreich–Levinの復元の核心、OWFの存在はP≠NPを含意するが、逆の含意は未解決であることを区別 |
 | MCR6 擬似乱数生成器 | stretch・識別ゲーム・反復拡張のhybrid、OWF→PRGの一般定理はHILLの条件・原典・未展開部分を明示 |
 | MCR7 擬似乱数関数 | GGM木構成とhybrid帰着、問い合わせ数による損失 |
 | MCR8 擬似乱数置換 | Feistel構成の可逆性、3-round PRPの証明、強PRPとの差と4-round結果 |
