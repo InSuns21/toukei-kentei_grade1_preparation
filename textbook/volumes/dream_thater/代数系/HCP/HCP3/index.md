@@ -18,7 +18,7 @@ $$
 
 この等式は、型を取り出す操作がコホモロジー類の写像を作るための鍵である。
 
-[CAG1-12のDolbeault解消と比較](../../CAG/CAG1-12/index.md#thm-cag1-12-dolbeault-isomorphism)と同じ方法で、正則関数層の二次コホモロジーを[Dolbeaultコホモロジー](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-cohomology) $H_{\bar\partial}^{0,2}(M)$ と同定する。すなわち閉 $(0,2)$ 形式を $\bar\partial$ 完全形式による差で割った群である。次に[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の調和代表による同型で $H^{0,2}(M)$ に移す。この合成同型を $\Phi:H^2(M,\mathcal O_M)\to H^{0,2}(M)$ と書く。
+[曲線の場合のDolbeault比較](../../CAG/CAG1-12/index.md#thm-cag1-12-dolbeault-isomorphism)と同じ方法で、正則関数層の二次コホモロジーを[Dolbeaultコホモロジー](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-cohomology) $H_{\bar\partial}^{0,2}(M)$ と同定する。すなわち閉 $(0,2)$ 形式を $\bar\partial$ 完全形式による差で割った群である。次に[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の調和代表による同型で $H^{0,2}(M)$ に移す。この合成同型を $\Phi:H^2(M,\mathcal O_M)\to H^{0,2}(M)$ と書く。
 
 <a id="prop-hcp3-obstruction-projection"></a>
 
@@ -125,7 +125,7 @@ $$
 
 ## 4. 射影性を使って代数的サイクルに戻す
 
-ここから $X$ を滑らかな連結複素射影多様体、$M=X^{\mathrm{an}}$ とする。$n=\dim_{\mathbb C}X$ と置く。$n=0$ なら $X$ は一点で、二次群も余次元1のサイクル群も零なので以下の二つの主張は自明に成立する。以下は $n\ge1$ とする。[射影埋め込みからKähler形式を作る定理](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により $M$ はコンパクトKählerである。従って前節で得た正則線束は、[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)により代数的線束の解析化になる。
+ここから $X$ を滑らかな連結複素射影多様体、$M=X^{\mathrm{an}}$ とする。$n=\dim_{\mathbb C}X$ と置く。$n=0$ なら $X$ は一点で、二次群も余次元1のサイクル群（該当する部分多様体がないため零とする）も零なので以下の二つの主張は自明に成立する。以下は $n\ge1$ とする。[射影埋め込みからKähler形式を作る定理](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により $M$ はコンパクトKählerである。従って前節で得た正則線束は、[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)により代数的線束の解析化になる。
 
 しかし代数的線束が得られただけでは、Hodge予想に必要なサイクル類との比較は終わっていない。線束の有理切断（一般点での線束の元）から[Cartier因子](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)を作り、その零・極の位数と位相的第一Chern類を結び付ける。整数係数の余次元1サイクルとは既約な余次元1部分多様体の有限整数線形結合である。その[サイクル類](../../CYC/CYC10/index.md#def-cyc10-cycle-class)は基本類のPoincaré双対であり、整数係数で比較する。
 
@@ -214,7 +214,7 @@ $$
 は同型で、開集合への制限と可換である。これはコンパクト支持コホモロジーと通常ホモロジーの双対性とは異なる形である。従って $H^2(M;\mathbb Z)\to H^2(U;\mathbb Z)$ も同型、特に単射である。従って $U$ 上で一致した二つの類は $M$ 上でも一致する。$D$ のサイクル類は[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)で定義した基本類の双対であるから、結論が得られる。
 <!-- proof-end -->
 
-ここで相対第一Chern類の構成、局所有限版の双対性とThom同型は、非コンパクト多様体・支持付きコホモロジーに対する標準形を用いた。これらの一般証明は本講の範囲外であり、前者は Fulton, *Intersection Theory*, §19.1、後者は Bott–Tu, *Differential Forms in Algebraic Topology*, §6 を参照できる。
+ここで相対第一Chern類の構成、局所有限版の双対性と整数係数Thom同型は、非コンパクト多様体・支持付きコホモロジーに対する標準形を用いた。一般証明は本講の範囲外である。局所有限版の双対性については Fulton, *Intersection Theory*, §19.1 を参照できる。相対第一Chern類は複素線束を向き付き実階数2の束とみなした相対Euler類（非零枠を指定したEuler類）として構成でき、法円板での評価は上の貼り合わせ計算による。
 
 ## 5. 余次元1の有理Hodge予想
 
