@@ -291,7 +291,7 @@ $$
 
 前節の $T_t$ は一次群の写像だった。一次群とその型を一つの幾何的対象にまとめると、どの混合類が存在するかを曲線の間の関係として理解できる。
 
-滑らかな連結複素射影曲線 $C$ に対し、$U_C=H^{1,0}(C)$ を正則微分形式の空間と同一視する（曲線上の正則一次形式は閉じており、[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の $(1,0)$ 成分を与える）。$U_C^*$ はその複素線形双対である。各整数一次ホモロジー類 $\gamma$ は周期積分
+滑らかな連結複素射影曲線 $C$ に対し、$U_C=H^{1,0}(C)$ を正則微分形式の空間と同一視する（曲線上の正則一次形式は閉じており、[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の $(1,0)$ 成分を与える）。$U_C^*$ はその複素線形双対である。各整数一次ホモロジー類 $\gamma$ は閉曲線に沿う積分
 
 $$
 \omega\longmapsto\int_\gamma\omega
@@ -301,7 +301,7 @@ $$
 
 <a id="ref-hcp5-jacobian-period"></a>
 
-ここで古典的Jacobian理論の入力を用いる。滑らかな連結複素射影曲線では、周期写像は $H_1(C;\mathbb Z)$ を格子 $\Lambda_C$ と同一視し、
+ここで古典的Jacobian理論の入力を用いる。滑らかな連結複素射影曲線では、上の積分で定めた準同型は $H_1(C;\mathbb Z)$ を格子 $\Lambda_C$ と同一視し、
 
 $$
 J(C)=U_C^*/\Lambda_C
@@ -364,7 +364,21 @@ $$
 
 が代表元によらず定まる。複素線形性から正則で、加法も保存する。[射影多様体間の正則写像の代数性](../../CAG/CAG1-09/index.md#thm-cag1-09-morphism-algebraic)を上で引用した射影的Jacobianに適用すると、$\varphi$ は代数的な群準同型となる。$T$ には $\varphi/N$ を有理化した準同型群の元として対応させる。
 
-逆に正則群準同型 $\varphi$ を取る。$q_C:U_C^*\to J(C)$、$q_D:U_D^*\to J(D)$ を商写像とする。格子は離散なので各点の十分小さい近傍が格子移動による別の近傍と交わらず、商写像は被覆写像である。$U_C^*$ は単連結なので、$\varphi\circ q_C$ は原点を原点へ写す持ち上げ $F:U_C^*\to U_D^*$ を持つ（[普遍被覆の存在と因子化](../../../幾何系/ATOP/ATOP9/index.md#thm-atop9-universal-existence)の持ち上げ性）。局所的に $q_D$ は双正則なので、$F$ も正則である。
+逆に正則群準同型 $\varphi$ を取る。商写像を
+
+$$
+q_C:U_C^*\to J(C),\qquad q_D:U_D^*\to J(D)
+$$
+
+とする。格子は離散なので各点の十分小さい近傍が格子移動による別の近傍と交わらず、商写像は被覆写像である。
+
+$U_C^*$ は単連結なので、[普遍被覆の存在と因子化](../../../幾何系/ATOP/ATOP9/index.md#thm-atop9-universal-existence)の持ち上げ性により、$\varphi\circ q_C$ は原点を原点へ写す持ち上げ
+
+$$
+F:U_C^*\to U_D^*
+$$
+
+を持つ。局所的に $q_D$ は双正則なので、$F$ も正則である。
 
 $$
 F(z+w)-F(z)-F(w)\in\Lambda_D
@@ -387,9 +401,49 @@ $$
 
 ## 7. 楕円曲線の積で有理条件を実際に解く
 
-$\tau\in\mathbb C$、$\operatorname{Im}\tau>0$ に対して $E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ と書く。ここではこの一次元複素トーラスが滑らかな複素射影曲線となる古典的な事実を使う。具体的には格子の順序付き基底 $1,\tau$ に対する交代形式 $B(1,\tau)=1$ を実線形に拡張すると、$B(z,w)=\operatorname{Im}(\overline z w)/\operatorname{Im}\tau$ となる。格子の元 $z=m+n\tau,w=p+q\tau$ について $B(z,w)=mq-np\in\mathbb Z$ であり、$B(iz,iw)=B(z,w)$、$B(z,iz)=|z|^2/\operatorname{Im}\tau>0$（$z\ne0$）を満たすため、複素トーラスの射影性の判定（Riemannの定理、Milne, [Introduction to Shimura Varieties](https://jmilne.org/math/articles/2005aX.pdf), §6, p.71, Theorem 6.7）を適用できる。
+複素数 $\tau$ の虚部を正とする。一次元複素トーラス
 
-$z=x+\tau y$ とし $a=[dx],b=[dy]$ と置く。$x,y$ を整数だけ変える格子移動の下で微分形式は不変であり、各周期に対する積分は順に $(1,0)$ と $(0,1)$ となる。従って $a,b$ は有理一次群の基底である（[トーラスの整数係数コホモロジー環](../../../幾何系/ATOP/ATOP32/index.md#thm-atop32-torus-ring)）。複素向きは $\operatorname{Im}\tau>0$ により $dx\wedge dy$ の向きと一致し、基本平行四辺形での積分は1である。
+$$
+E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)
+$$
+
+が滑らかな複素射影曲線となる古典的な事実を使う。
+
+具体的には格子の順序付き基底 $1,\tau$ に対する交代形式 $B(1,\tau)=1$ を実線形に拡張すると、
+
+$$
+B(z,w)=\frac{\operatorname{Im}(\overline z w)}{\operatorname{Im}\tau}
+$$
+
+となる。格子の元を整数 $m,n,p,q$ によって表すと、
+
+$$
+z=m+n\tau,\qquad w=p+q\tau,\qquad B(z,w)=mq-np\in\mathbb Z
+$$
+
+となる。また複素構造との両立性と正値性は、
+
+$$
+B(iz,iw)=B(z,w),\qquad B(z,iz)=\frac{|z|^2}{\operatorname{Im}\tau}>0\quad(z\ne0)
+$$
+
+で確認できる。したがって複素トーラスの射影性の判定（Riemannの定理、Milne, [Introduction to Shimura Varieties](https://jmilne.org/math/articles/2005aX.pdf), §6, p.71, Theorem 6.7）を適用できる。
+
+実座標と一次コホモロジー類を
+
+$$
+z=x+\tau y,\qquad a=[dx],\qquad b=[dy]
+$$
+
+と置く。$x,y$ を整数だけ変える格子移動の下で微分形式は不変であり、各周期に対する積分は順に $(1,0)$ と $(0,1)$ となる。
+
+従って $a,b$ は有理一次群の基底である（[トーラスの整数係数コホモロジー環](../../../幾何系/ATOP/ATOP32/index.md#thm-atop32-torus-ring)）。複素向きは $\operatorname{Im}\tau>0$ により $dx\wedge dy$ の向きと一致する。実座標の単位正方形が境界の同一視によってトーラスを覆うため、積分は
+
+$$
+\int_0^1\int_0^1 dx\,dy=1
+$$
+
+となる。
 
 $$
 \int_{E_\tau} ab=1,\qquad
@@ -729,4 +783,4 @@ $$
 
 この講では射影空間の積では全コホモロジーが代数的であることを具体的な線形部分空間で確認した。曲線の積では混合Hodge類を型保存の有理行列として計算し、対角やグラフからその実現例を得た。
 
-特に $h^{1,1}=4$ が同じ二つの積で、有理Hodge類の次元が4と2に分かれた。次講のK3曲面ではこの違いが中心となる。複素Hodge数が大きいということと、代数的因子の独立な類を多数取れるということは同じではない。
+特に $h^{1,1}=4$ が同じ二つの積で、有理Hodge類の次元が4と2に分かれた。次講ではこの違いが中心となる。複素Hodge数が大きいということと、代数的因子の独立な類を多数取れるということは同じではない。
