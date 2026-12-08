@@ -10,7 +10,13 @@ $v=v_p$ は $v(p)=1$ と規格化し、$\bar k$ は $k$ の代数閉包です。
 
 [点上のファイバーと幾何学的ファイバー](../../AG/AG3-05/index.md#def-ag3-05-fiber)に従い、$R$ 上のスキーム $\mathcal X$ に対し、分数体・剰余体への基底変換をそれぞれ $\mathcal X_K,\mathcal X_k$ と書きます。
 
-前者が一般ファイバー、後者が特殊ファイバーです。$\mathcal X(\!R)$ は $R$ 上の切断、すなわち $\operatorname{Spec}R\to\mathcal X$ という $R$ 上の射の集合です。一般に $\operatorname{Hom}_R(T,\mathcal X)$ は基底 $\operatorname{Spec}R$ への構造射と可換な射の集合を表します。$\operatorname{Hom}_K$ も同様に $K$ 上の射の集合です。体拡大 $L/k$ に対して $\mathcal X_k(L)$ は $L$ に値を持つ点の集合とします。
+前者が一般ファイバー、後者が特殊ファイバーです。
+
+$\mathcal X(\!R)$ は $R$ 上の切断、すなわち $\operatorname{Spec}R\to\mathcal X$ という $R$ 上の射の集合です。
+
+一般に $\operatorname{Hom}_R(T,\mathcal X)$ は基底 $\operatorname{Spec}R$ への構造射と可換な射の集合を表します。$\operatorname{Hom}_K$ も同様に $K$ 上の射の集合です。
+
+体拡大 $L/k$ に対して $\mathcal X_k(L)$ は $L$ に値を持つ点の集合とします。
 
 群スキームは、群演算・逆元・単位元がそれぞれ積スキームからの射、自己射、基底からの切断として与えられ、群の公理が射の等式として成立するスキームです。従って任意の基底変換後にも群演算を使えます。
 
@@ -18,7 +24,9 @@ $v=v_p$ は $v(p)=1$ と規格化し、$\bar k$ は $k$ の代数閉包です。
 
 分離性は相対対角射が閉埋め込みであることをいい、異なる切断が一般ファイバー上で一致するような非分離的な貼り合わせを排除します。
 
-最小Weierstrassモデル $\mathcal W$ は射影的なので、$K$ 上の点は整射影座標を選ぶことによって $R$ 上の切断になります。しかし特殊ファイバーに特異点があると、滑らかな部分 $\mathcal W^{\rm sm}$ にはその切断が入らないことがあります。上付きの $\rm sm$ は、基底 $R$ への射が滑らかとなる点全体の開部分を表します。そこで、滑らかさを保ちながら、全ての局所点だけでなく滑らかな族からの射も収容するモデルを求めます。
+最小Weierstrassモデル $\mathcal W$ は射影的なので、$K$ 上の点は整射影座標を選ぶことによって $R$ 上の切断になります。しかし特殊ファイバーに特異点があると、滑らかな部分 $\mathcal W^{\rm sm}$ にはその切断が入らないことがあります。
+
+上付きの $\rm sm$ は、基底 $R$ への射が滑らかとなる点全体の開部分を表します。そこで、滑らかさを保ちながら、全ての局所点だけでなく滑らかな族からの射も収容するモデルを求めます。
 
 <a id="def-bsd5-neron-model"></a>
 
@@ -38,7 +46,9 @@ $$
 
 ここで固有モデルとは、基底上で分離的・有限型かつ任意の基底変換後に閉集合を閉集合へ写すモデルです。[BSD4のKodaira型](../BSD4/index.md#def-bsd4-kodaira-type) で扱った最小正則モデルはそのような曲面のモデルです。
 
-連結成分は連結な部分のうち極大なものです。ここでは有限型のスキームなので連結成分は有限個で、それぞれ開かつ閉です。特殊ファイバーを代数閉包へ移してから単位元を含む連結成分を選びます。この成分は単位元を固定するGalois作用で保たれるため $k$ 上に降り、その $k$ 上のモデルを $\mathcal N_k^0$ と書きます。以下ではこの恒等成分と一般ファイバー全体を合わせた開部分 $\mathcal N^0$ が重要です。
+連結成分は連結な部分のうち極大なものです。ここでは有限型のスキームなので連結成分は有限個で、それぞれ開かつ閉です。
+
+特殊ファイバーを代数閉包へ移してから単位元を含む連結成分を選びます。この成分は単位元を固定するGalois作用で保たれるため $k$ 上に降り、その $k$ 上のモデルを $\mathcal N_k^0$ と書きます。以下ではこの恒等成分と一般ファイバー全体を合わせた開部分 $\mathcal N^0$ が重要です。
 
 <a id="thm-bsd5-neron-existence"></a>
 
@@ -158,7 +168,13 @@ $$
 
 注意したいのは、一般の商について $k$ 上の点を取る操作が自動的に全射性を保存するわけではないことです。成分がGaloisで固定されても、その成分上の点が固定されるとはまだ限りません。ここでは有限体と連結群の性質を使って、この問題を解消します。
 
-[有限体の算術・幾何Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) のうち、$k=\mathbb F_p$ では $a\mapsto a^p$ の算術Frobeniusを用います。以下、一般の有限体 $k=\mathbb F_q$ では $q=\#k$ とし、$a\mapsto a^q$ を用います。これが幾何学的点の集合に誘導する作用を $F$ と書きます。[有限体上のFrobenius射](../../ETO/ETO7/index.md#def-eto7-scheme-frobenius) の幾何学的点への作用も同じであり、$k$ 上で定義された方程式の座標を $q$ 乗するものです。点の集合の作用と基底変換したスキーム上の射の区別には注意します。固定部分の記号 $S^F$ は、作用する集合 $S$ のうち $F(s)=s$ となる元の集合を表します。
+[有限体の算術・幾何Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) のうち、$k=\mathbb F_p$ では $a\mapsto a^p$ の算術Frobeniusを用います。
+
+以下、一般の有限体 $k=\mathbb F_q$ では $q=\#k$ とし、$a\mapsto a^q$ を用います。これが幾何学的点の集合に誘導する作用を $F$ と書きます。
+
+[有限体上のFrobenius射](../../ETO/ETO7/index.md#def-eto7-scheme-frobenius) の幾何学的点への作用も同じであり、$k$ 上で定義された方程式の座標を $q$ 乗するものです。点の集合の作用と基底変換したスキーム上の射の区別には注意します。
+
+固定部分の記号 $S^F$ は、作用する集合 $S$ のうち $F(s)=s$ となる元の集合を表します。
 
 固定成分の中で点を探すには、Frobeniusによるずれを打ち消す方程式を解く必要があります。次の有限体上の定理がそのための道具です。
 
@@ -230,7 +246,11 @@ $$
 
 逆極限の添字 $m$ は法 $p^m$ の精度です。各 $b\in B$ の像の列を取ると、この逆極限への準同型 $B\to R$ が得られ、和と積は各成分で保存されます。対応する $U(R)$ の点が $P_1$ を持ち上げます。
 
-次に $\mathcal N_k(k)\to\Phi(k)$ の全射性を示します。[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)から $\Phi(k)=\Phi(\bar k)^F$ です。$\phi\in\Phi(k)$ を取り、[Néron成分群](#def-bsd5-component-group) の商写像を $\pi:\mathcal N_k(\bar k)\to\Phi(\bar k)$ と書きます。$\pi(P)=\phi$ となる代表 $P\in\mathcal N_k(\bar k)$ を一つ選びます。$\pi$ は $k$ 上の射から誘導され、$F$ と可換なので
+次に $\mathcal N_k(k)\to\Phi(k)$ の全射性を示します。[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)から $\Phi(k)=\Phi(\bar k)^F$ です。
+
+$\phi\in\Phi(k)$ を取り、[Néron成分群](#def-bsd5-component-group) の商写像を $\pi:\mathcal N_k(\bar k)\to\Phi(\bar k)$ と書きます。
+
+$\pi(P)=\phi$ となる代表 $P\in\mathcal N_k(\bar k)$ を一つ選びます。$\pi$ は $k$ 上の射から誘導され、$F$ と可換なので
 
 $$
 \pi(F(P)-P)=F(\phi)-\phi=0.
@@ -392,7 +412,11 @@ $$
 \Delta=-16\cdot27\cdot25,\qquad c_4=-48A=0.
 $$
 
-従って $v_5(\Delta)=2$ です。$v_5(B)=1<6$ なので [短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality) より最小です。[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)によれば $II$ 型。最小正則モデルの特殊ファイバーは尖点を持つ一成分で、滑らかな開部分は幾何学的に連結です。[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)から成分群は一元群、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_5=1$ です。
+従って $v_5(\Delta)=2$ です。$v_5(B)=1<6$ なので [短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality) より最小です。
+
+[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)によれば $II$ 型。最小正則モデルの特殊ファイバーは尖点を持つ一成分で、滑らかな開部分は幾何学的に連結です。
+
+[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)から成分群は一元群、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_5=1$ です。
 
 [乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa) の仮定は乗法的還元です。加法的還元はこの仮定を満たしません。星付き型では重複度もあり、単純な環状配置ではありません。一般の成分の分裂判定にはTate algorithmの成分構成が必要です。
 
