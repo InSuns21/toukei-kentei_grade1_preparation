@@ -33,7 +33,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp4-centered-sum -->
-**定義の確認。** 法1の文字では $y=3$ のとき、$r=2$ の項だけが非零なので $S_1(3)=\tfrac12\log2$、従って $G(3)=\tfrac12\log2-3\log3+3(1+\gamma)$ です。法3の非自明な原始文字 $\chi$ なら $\chi(2)=-1$ なので $S_\chi(3)=-\tfrac12\log2$、$G_\chi(3)=-\tfrac12\log2+3c_\chi$ です。後者の $c_\chi$ は境界非零性によって有限であり、極のない文字に $y\log y$ を引く必要はありません。
+**定義の確認**。 法1の文字では $y=3$ のとき、$r=2$ の項だけが非零なので $S_1(3)=\tfrac12\log2$、従って $G(3)=\tfrac12\log2-3\log3+3(1+\gamma)$ です。法3の非自明な原始文字 $\chi$ なら $\chi(2)=-1$ なので $S_\chi(3)=-\tfrac12\log2$、$G_\chi(3)=-\tfrac12\log2+3c_\chi$ です。後者の $c_\chi$ は境界非零性によって有限であり、極のない文字に $y\log y$ を引く必要はありません。
 <!-- definition-example-end -->
 
 実際、$\psi_\chi(u)=\sum_{r\le u}\Lambda(r)\chi(r)$、$\delta_\chi=\mathbf1_{\chi=1}$ と置くと、各 $r\le y$ で $y\int_r^y u^{-2}du=y/r-1$ です。有限和を積分へ戻して
@@ -82,7 +82,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp4-two-twist-remainder -->
-**定義の確認。** $q=3,d=23,y=8$ では合同条件がすべて成立します。$r=2,4,8$ は法23の平方、$r=3$ も法23の平方なので第二因子が零です。$r=5$ は法3で非平方なので第一因子が零です。$r=7$ は法3で平方、法23で非平方なので二因子はともに2です。従って $S_{3,23}(8)=4\log7/7$、$R_{3,23}(8)=4\log7/7-8\log8+8(1+\gamma+c_{\chi_3}-c_{\chi_{23}}-c_\eta)$ です。三つの文字はいずれも原始非自明で定数項は有限です。
+**定義の確認**。 $q=3,d=23,y=8$ では合同条件がすべて成立します。$r=2,4,8$ は法23の平方、$r=3$ も法23の平方なので第二因子が零です。$r=5$ は法3で非平方なので第一因子が零です。$r=7$ は法3で平方、法23で非平方なので二因子はともに2です。従って $S_{3,23}(8)=4\log7/7$、$R_{3,23}(8)=4\log7/7-8\log8+8(1+\gamma+c_{\chi_3}-c_{\chi_{23}}-c_\eta)$ です。三つの文字はいずれも原始非自明で定数項は有限です。
 <!-- definition-example-end -->
 
 四項へ展開すると $S_{q,d}=S_1+S_{\chi_q}-S_{\chi_d}-S_\eta$ です。定数項も同じ符号で組み合わせて
@@ -548,7 +548,7 @@ $$
 正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。$q,d\equiv3\pmod4$ と $d\equiv-1\pmod q$ に[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)を使うと $\chi_d(q)=-(d/q)=-(-1/q)=1$。また $d\equiv7\pmod8$ なので $\chi_d(2)=1$。従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
 
 <!-- definition-example-start: def-rhp4-weight-table -->
-**定義の確認。** $q=3,d=23,n=2,t=[1]$ とします。合同条件は
+**定義の確認**。 $q=3,d=23,n=2,t=[1]$ とします。合同条件は
 
 $$
 23\equiv7\pmod{16},\qquad 3\mid24,\qquad 3\equiv3\pmod8
