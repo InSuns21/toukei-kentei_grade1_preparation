@@ -6,7 +6,7 @@
 
 以下、$X$ は空でない滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$、$M=X^{\mathrm{an}}$ とする。
 
-$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。複素係数群はde Rham比較を通してHodge分解を持つ。
+$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。
 
 [有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により有理係数群をその中に埋め込む。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を
 
@@ -14,13 +14,13 @@ $$
 \operatorname{Hdg}^p(X)=H^{2p}(X;\mathbb Q)\cap H^{p,p}(M)
 $$
 
-と書く。また $CH^p(X)_{\mathbb Q}=CH_{n-p}(X)\otimes_{\mathbb Z}\mathbb Q$ とし、[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)を有理係数へ拡張したものを $\operatorname{cl}_{\mathbb Q}$ とする。積の記号はChow環では交叉積、コホモロジーではcup積を表す。
+と書く（$0\le p\le n$ は整数）。また [Chow環](../../CYC/CYC9/index.md#thm-cyc9-chow-ring)の余次元 $p$ の部分を有理化して $CH^p(X)_{\mathbb Q}=CH_{n-p}(X)\otimes_{\mathbb Z}\mathbb Q$ とし、[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)を有理係数へ拡張したものを $\operatorname{cl}_{\mathbb Q}$ とする。積の記号はChow環では交叉積、コホモロジーでは [cup積](../../../幾何系/ATOP/ATOP31/index.md#def-atop31-cup)を表す。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $\operatorname{cl}_{\mathbb Q}$ の像は $\operatorname{Hdg}^p(X)$ に含まれる。[Hodge予想の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)に従い、余次元 $p$ の有理Hodge予想が成立するとはこの写像が全射であることをいう。
 
 $n\ge1$ のとき射影埋込み $i:X\hookrightarrow\mathbb P^N_{\mathbb C}$ を選び、超平面束の制限の第一Chern類の有理像を $h=c_1(i^*\mathcal O(1))_{\mathbb Q}$ とする。
 
 $D\in CH^1(X)$ を、この束の因子の類とする。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)より $\operatorname{cl}_{\mathbb Q}(D)=h$ である。
 
-以下 $L(a)=h\smile a$ と書く。
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より $h$ は有理 $(1,1)$ 類である。以下 $L(a)=h\smile a$ と書き、$L^m$ は $m$ 回の合成（$m\ge0$ は整数）、$h^m$ は $m$ 回のcup積とする。$L^0$ は恒等写像、$h^0=1$ である。従って $L^m:H^k\to H^{k+2m}$ であり、結合律から $L^ma=h^m\smile a$ となる。係数を省いた $H^k$ は文脈で指定した係数体の群を表す。
 
 例えば $X=\mathbb P^3$ では、二つの異なる座標超平面は横断して直線になる。[射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では
 
@@ -57,12 +57,12 @@ $$
 
 ### 証明の見取り図
 
-まず $h$ とKähler基本形式の類との規格化を確かめる。次に有理基底で行列を表し、複素化後の同型から有理係数上の同型を得る。最後に型別同型を使い、有理逆像の型を確定する。
+まず [射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)で $h$ とKähler基本形式の類との規格化を確かめる。次に有理基底で行列を表し、複素化後の [Hard Lefschetz同型](../../../幾何系/HOD/HOD1-11/index.md#thm-hod1-11-hard-lefschetz)から有理係数上の同型を得る。最後に [型別Hard Lefschetz同型](../../../幾何系/HOD/HOD1-11/index.md#prop-hod1-11-type-refinement)を使い、有理逆像の型を確定する。
 
 <!-- proof-start -->
 ### 証明
 
-[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により、$\omega=i^*\omega_{\mathrm{FS}}$ はKähler基本形式であり、比較同型の下で
+[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により、$\omega=i^*\omega_{\mathrm{FS}}$ はKähler基本形式であり、比較同型の下で（$a_{\mathbb C}$ は有理類 $a$ の複素係数像、$[\eta]_d$ は閉微分形式 $\eta$ のde Rham類を表す）
 
 $$
 h_{\mathbb C}=[\omega/(2\pi)]_d.
@@ -78,7 +78,13 @@ $T_\omega^m$ は同型であり、係数 $(2\pi)^{-m}$ は非零なので、右�
 
 $h$ が有理類なので $L^m$ 自身は有理線形である。両側の有限次元有理ベクトル空間の複素化は同次元であるから、もとの有理次元も等しい。両側が零空間の場合は唯一の写像が同型である。
 
-それ以外では有理基底を選び、$L^m$ の行列を $A$ とする。複素化の行列も同じ $A$ だから $\det A\ne0$ である。従って
+それ以外では両側の共通次元を $r>0$ とし、定義域の有理基底を $e_1,\ldots,e_r$、到着空間の有理基底を $f_1,\ldots,f_r$ とする。$L^me_j=\sum_i A_{ij}f_i$ で行列 $A$ を定めれば、$a=\sum_j x_je_j$ に対し
+
+$$
+L^ma=\sum_i\left(\sum_j A_{ij}x_j\right)f_i.
+$$
+
+従って逆像の存在と一意性は座標列の方程式 $Ax=y$ の可解性と一意性に一致する。複素化してもこれらは基底のままであり、行列は同じ $A$ である。複素係数上で同型なので $\det A\ne0$ である。$\operatorname{adj}(A)$ を余因子行列の転置（随伴行列）とすれば
 
 $$
 A^{-1}=\frac{\operatorname{adj}(A)}{\det A}
@@ -100,7 +106,7 @@ $$
 全次数での複素単射性から $\alpha_{\mathbb C}=\gamma$ である。従って $\alpha$ は有理かつ $(p,p)$ 型であり、所望の全射性が従う。
 <!-- proof-end -->
 
-この議論では複素係数での逆写像を任意に選んだのではない。有理行列の逆を取ったうえで、その複素像の型を確認した。任意に選んだKähler類ではこの有理性は保証されない。例えば射影直線上で規格化された $h$ の代わりに $\sqrt{2}h$ を使うと、$1$ の像は有理類でなくなる。
+この議論では複素係数での逆写像を任意に選んだのではない。有理行列の逆を取ったうえで、その複素像の型を確認した。任意に選んだKähler類ではこの有理性は保証されない。例えば射影直線上で規格化された $h$ の代わりに $\sqrt{2}h$ を使うと、正の定数倍なのでKähler性は保たれるが、$1$ の像は $\sqrt{2}h$ となる。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)より $h$ は有理二次群の基底なので、この像は有理類ではない。
 
 ## 3. Hodge類を戻せたら、サイクルも前へ送る
 
@@ -115,7 +121,7 @@ $$
 
 ### 証明の見取り図
 
-$\beta$ を高余次元の有理Hodge類とする。[超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の逆で低余次元の類 $\alpha$ を求める。低余次元の予想で $\alpha$ を実現するサイクルを選び、超平面と必要回数だけ掛ける。
+$\beta$ を高余次元の有理Hodge類とする。[超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の逆で低余次元の類 $\alpha$ を求める。低余次元の予想で $\alpha$ を実現するサイクルを選び、[Chow環の積](../../CYC/CYC9/index.md#thm-cyc9-chow-ring)で超平面と必要回数だけ掛ける。
 
 <!-- proof-start -->
 ### 証明
@@ -178,7 +184,7 @@ $$
 
 $n=0$ ではこれで全余次元が終了する。
 
-$n\ge1$ とする。$M$ は閉連結実 $2n$ 次元多様体であり、[複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation)を持つ。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)より
+$n\ge1$ とする。$M$ は閉連結実 $2n$ 次元多様体であり、[複素向き](../../CYC/CYC10/index.md#def-cyc10-complex-orientation)を持つ。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)をまず整数係数で適用する。コンパクト滑らかな多様体は有限三角形分割を持ち、その有限自由鎖・余鎖複体を $\mathbb Q$ へ係数拡大できる。$\mathbb Q$ は $\mathbb Z$ の局所化なのでテンソル積は完全であり、ホモロジー・コホモロジーと可換である。cap積も係数拡大と両立するため、有理係数でも
 
 $$
 H^{2n}(X;\mathbb Q)\cong H_0(M;\mathbb Q)
@@ -189,7 +195,7 @@ $$
 
 [サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)はこの双対写像の逆で点の類を作るため、$\operatorname{cl}_{\mathbb Q}([P])$ が最上次数を生成する。
 
-型の添字はともに $n$ 以下で和が $2n$ なので、最上次数は $(n,n)$ 型のみである。従って余次元 $n$ も全射である。
+[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の型の添字はともに $n$ 以下で和が $2n$ なので、最上次数は $(n,n)$ 型のみである。従って余次元 $n$ も全射である。
 
 余次元1は[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)で成立する。
 
@@ -201,7 +207,7 @@ $$
 
 その逆像 $\alpha=L^{-1}\beta$ は有理 $(1,1)$ 類である。
 
-余次元1の定理で $z\in CH^1(X)_{\mathbb Q}$ を取り、$\operatorname{cl}_{\mathbb Q}(z)=\alpha$ とする。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)で
+[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)で $z\in CH^1(X)_{\mathbb Q}$ を取り、$\operatorname{cl}_{\mathbb Q}(z)=\alpha$ とする。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)で
 
 $$
 \operatorname{cl}_{\mathbb Q}(Dz)=h\smile\alpha=\beta.
@@ -223,13 +229,13 @@ $$
 
 $z=-7D/3$ と選べば $Dz=-7D^2/3$ となる。
 
-二つの横断する座標超平面の交叉は直線で、交叉重複度は1だから $D^2$ は直線のChow類である。負の有理係数を認めることが、この例でも必要になる。
+二つの異なる超平面は線形形式の比を主因子として同じChow類 $D$ を持つ。[Cartier因子と交叉積](../../CYC/CYC9/index.md#prop-cyc9-divisor-product)で、その二つの横断する座標超平面の交叉は直線となる。局所方程式は独立な座標であり、制限した方程式の零点の重複度は1だから $D^2$ は直線のChow類である。負の有理係数を認めることが、この例でも必要になる。
 
 ## 5. 次元4の中央に何が残るか
 
 複素次元4で $k=2$ を選ぶと、Hard Lefschetzの指数は $4-2=2$ である。従って同型は $L^2:H^2\to H^6$ であり、$H^4$ への全射性を主張していない。$k=4$ なら指数は零なので $L^0:H^4\to H^4$ は恒等写像である。
 
-[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)の定義に従い、中央次数で $P^4_{\mathbb Q}=\ker(L:H^4(X;\mathbb Q)\to H^6(X;\mathbb Q))$ と置く。規格化で非零定数を掛けても核は同じである。この場合には中央次数の分解を直接導ける。
+[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)は $k\le n$ のとき $L_H^{n-k+1}$ の核である。ここでは $n=k=4$ なので指数は1であり、有理係数版を $P^4_{\mathbb Q}=\ker(L:H^4(X;\mathbb Q)\to H^6(X;\mathbb Q))$ と置く。規格化で非零定数を掛けても核は同じである。この場合には中央次数の分解を直接導ける。
 
 <a id="prop-hcp4-middle-obstruction"></a>
 
@@ -274,13 +280,21 @@ $$
 
 [射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と[有限型コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)の有理係数版により $u^3=v^3=0$、四次群の基底は $u^2,uv,v^2$ となる。
 
-Segre埋込みは二因子の斉次座標の積を座標に取るので、超平面束は両因子の超平面束の引き戻しのテンソル積になる。第一Chern類の加法性から $h=u+v$。積を展開すると
+Segre埋込みは二因子の斉次座標 $[x_i]$、$[y_j]$ から $[x_i y_j]$ を作る写像である。座標が非零の開集合の間で超平面束の局所枠を替えると、比 $(x_{i'}y_{j'})/(x_i y_j)$ は二因子の比の積になる。従って超平面束は両因子の超平面束の引き戻しのテンソル積である。[解析的指数完全列と第一Chern類](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)の群準同型性により $h=u+v$ となる。
+
+$u,v$ はいずれも次数2なので [cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)の符号は $(-1)^{2\cdot2}=1$ である。以下の多項式計算ではこの可換性を使う。積を展開すると
 
 $$
 (u+v)(u^2-uv+v^2)=u^3+v^3=0.
 $$
 
-$\gamma=u^2-uv+v^2$ は基底係数から非零であり、各項が代数的サイクル類なので有理 $(2,2)$ 型である。従って原始類は実際に存在し、しかもこの例では代数的である。四次元一般についてこの命題が残したのは原始類の代数性という問いであって、原始類の非存在や非代数性という主張ではない。
+$\gamma=u^2-uv+v^2$ は基底係数から非零である。二因子の超平面因子の引き戻しの類を $U,V$ とすれば $u=\operatorname{cl}_{\mathbb Q}(U)$、$v=\operatorname{cl}_{\mathbb Q}(V)$ である。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)から
+
+$$
+\gamma=\operatorname{cl}_{\mathbb Q}(U^2-UV+V^2).
+$$
+
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より有理 $(2,2)$ 型であり、上の $L\gamma=0$ と合わせて原始Hodge類の条件を満たす。従って原始類は実際に存在し、しかもこの例では代数的である。四次元一般についてこの命題が残したのは原始類の代数性という問いであって、原始類の非存在や非代数性という主張ではない。
 
 ## 6. 演習
 
@@ -320,7 +334,7 @@ $\gamma=u^2-uv+v^2$ は基底係数から非零であり、各項が代数的サ
 <!-- solution-start -->
 ### 詳細解答
 
-cup積は両線形なので係数を各因子から取り出せる。従って
+第2節の [超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の規格化を使う。cup積は両線形なので係数を各因子から取り出せる。従って
 
 $$
 (L^3(1))_{\mathbb C}
@@ -372,7 +386,7 @@ $X=\mathbb P^3$、$h$ を超平面類とする。$\beta=11h^2/5$ の $L$ によ�
 
 $\alpha=ah$ と置くと $L\alpha=ah^2$。係数比較で $a=11/5$ を得る。
 
-超平面のChow類を $D$ とすれば、横断する二つの超平面の交叉である直線 $\ell$ の類が $D^2$ である。従って
+超平面のChow類を $D$ とすれば、[Cartier因子と交叉積](../../CYC/CYC9/index.md#prop-cyc9-divisor-product)により横断する二つの超平面の交叉である直線 $\ell$ の類が $D^2$ である。[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)から
 
 $$
 \operatorname{cl}_{\mathbb Q}((11/5)[\ell])=(11/5)h^2.
@@ -392,7 +406,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-基底の像を列に並べると行列は
+入力を $ae_1+be_2$ と置くと、線形性により像は $(2a+b)f_1+(a+2b)f_2$ となる。従って入力と出力の座標列を結ぶ行列は
 
 $$
 A=\begin{pmatrix}2&1\\1&2\end{pmatrix},
@@ -405,7 +419,7 @@ $$
 A^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
 $$
 
-$f_1$ の座標列 $(1,0)^t$ を掛けると $\alpha=(2e_1-e_2)/3$ を得る。実際、
+$f_1$ の座標列 $(1,0)^t$（上付き $t$ は転置） を掛けると $\alpha=(2e_1-e_2)/3$ を得る。実際、
 
 $$
 L\alpha=\frac{2(2f_1+f_2)-(f_1+2f_2)}3=f_1
@@ -431,7 +445,7 @@ $$
 \alpha_{\mathbb C}=\alpha^{2,0}+\alpha^{1,1}+\alpha^{0,2}
 $$
 
-と分ける。超平面類は $(1,1)$ 型であるから像の型は順に $(3,1),(2,2),(1,3)$ である。
+と分ける。[型別Hard Lefschetz同型](../../../幾何系/HOD/HOD1-11/index.md#prop-hod1-11-type-refinement)を $n=3,k=2$ に適用すると、規格化された超平面類は $(1,1)$ 型なので像の型は順に $(3,1),(2,2),(1,3)$ である。
 
 目標の型が $(2,2)$ だけであることと直和性から
 
@@ -455,7 +469,7 @@ $X=\mathbb P^2\times\mathbb P^2$ とし、二因子の超平面類を $u,v$、$h
 <!-- solution-start -->
 ### 詳細解答
 
-関係式 $u^3=v^3=0$ を使うと
+第5節と同じ積空間である。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と [Künneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)から関係式 $u^3=v^3=0$ を使うと
 
 $$
 Lu^2=u^2v,\quad L(uv)=u^2v+uv^2,\quad Lv^2=uv^2.
@@ -475,7 +489,7 @@ $$
 \begin{pmatrix}1&0\\1&1\\0&1\end{pmatrix}.
 $$
 
-階数は2で到着空間は3次元だから全射でない。実際、像の係数は $(a,a+b,b)$ であり、核の基底の係数 $(1,-1,1)$ はこの形ではない。
+第一列と第二列は一次独立（第一・第三成分を見れば係数が両方零に限る）なので階数は2である。到着空間は3次元だから全射でない。実際、像の係数は $(a,a+b,b)$ であり、核の基底の係数 $(1,-1,1)$ はこの形ではない。
 <!-- solution-end -->
 
 <a id="ex-hcp4-b4"></a>
@@ -499,7 +513,7 @@ $$
 \operatorname{cl}_{\mathbb Q}(Dz)=h\smile\alpha=\beta.
 $$
 
-$Dz$ の余次元は3である。一方、$p=1$ では指数は $5-2=3$、到着余次元は4である。$L^2$ で余次元3へ写すことはできても、その全射性はHard Lefschetz定理の結論ではない。
+$Dz$ の余次元は3である。一方、$p=1$ では指数は $5-2=3$、到着余次元は4である。$L^2$ で余次元3へ写すことはできても、その全射性は [超平面類による有理Lefschetz同型](#prop-hcp4-rational-lefschetz)の結論ではない。
 <!-- solution-end -->
 
 ### Level C
@@ -519,10 +533,12 @@ $X=\mathbb P^2\times\mathbb P^2$ とし、超平面類 $u,v$ に対して $u^3=v
 <!-- solution-start -->
 ### 詳細解答
 
-1. $L$ は $u+v$ との積なので
+1. 第5節と同じく [射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と [Künneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)で積を計算する。$L$ は $u+v$ との積なので
 
 $$
-L\beta=3u^2v-2uv^2.
+L\beta=(u+v)(2u^2+uv-3v^2)
+=2u^3+3u^2v-2uv^2-3v^3
+=3u^2v-2uv^2.
 $$
 
 また $h^2=u^2+2uv+v^2$ から
@@ -531,7 +547,12 @@ $$
 L^2u=2u^2v+uv^2,\qquad L^2v=u^2v+2uv^2.
 $$
 
-よって行列は $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ で行列式は3である。
+基底 $u,v$ の像を指定された六次群の基底で座標化し、列に並べると
+
+$$
+A=\begin{pmatrix}2&1\\1&2\end{pmatrix},
+\qquad \det A=4-1=3\ne0.
+$$
 
 2. $\alpha=au+bv$ と置く。係数比較で $2a+b=3$、$a+2b=-2$ を得る。第一式を2倍して第二式を引くと $3a=8$、従って $a=8/3$、$b=3-16/3=-7/3$ となる。
 
