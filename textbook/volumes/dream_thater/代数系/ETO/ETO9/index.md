@@ -10,6 +10,29 @@
 
 ねじりの整数 $r$ はコホモロジーの次数 $i$ とは別です。負の次数の群は零とします。
 
+前講の構成は $r=0,1,-1$ を中心に扱いました。本講では $n\ge1$、$R_n=\mathbb Z/\ell^n\mathbb Z$ とし、[有限係数のTate twist](../ETO5/index.md#def-eto5-tate-twist) の正のテンソル冪と負の双対を全整数 $r$ に用います。有限係数の群には $H^i_{\mathrm{et}}$、有理係数の群には $H^i$ と書きます。
+
+互換な原始 $\ell^n$ 乗根を選ぶと、各 $R_n(r)$ は階数1の定数層と同一視でき、遷移写像は剰余になります。正の冪では基底のテンソル冪、負の冪では双対基底を選ぶためです。従って全整数 $r$ について
+
+$$
+L(r)=\left(\varprojlim_n R_n(r)\right)\otimes_{\mathbb Z_\ell}L,
+$$
+
+$$
+H^i(X,L(r))=
+\left(\varprojlim_n H^i_{\mathrm{et}}(X,R_n(r))\right)
+\otimes_{\mathbb Z_\ell}L
+$$
+
+と置けます。ここで最初の式の係数は幾何点での値です。有限段の評価・テンソル積の写像は係数還元と可換で、選んだ基底では通常の剰余と積になります。そのため極限と有理化の後も
+
+$$
+L(r)\otimes_L L(s)\simeq L(r+s),\qquad
+H^i(X,L(r))\simeq H^i(X,L)\otimes_L L(r)
+$$
+
+が成り立ちます。次元はねじりで変わりませんが、有限体上の Galois 作用を考えるとねじりは省略できません。
+
 ## 1. 積と支持
 
 位相幾何学の [cup積](../../../幾何系/ATOP/ATOP31/index.md#def-atop31-cup) は二つの類から次数の和の類を作りました。エタールの場合にも層のテンソル積から対応する演算が得られます。以下の積の存在と性質は Milne, [Lectures on Etale Cohomology, v2.21 (2013)](https://www.jmilne.org/math/CourseNotes/LEC.pdf) §22 の入力です。
@@ -33,11 +56,13 @@ $$
 $$
 <!-- formal-statement-end -->
 
+以下、類の積だけを扱う式では $\alpha\beta=\alpha\cup\beta$、$\alpha^2=\alpha\cup\alpha$ とも書きます。射 $f$ に対して $f^*$ はコホモロジーの引き戻しで、$X$ 上の類を $f$ の始域上の類へ移す写像です。
+
 積のねじりが $r+s$ となるのは、係数の評価 $L(r)\otimes_L L(s)\simeq L(r+s)$ によります。一次の類 $\alpha$ なら $\alpha\cup\alpha=-\alpha\cup\alpha$ となり、$L$ は標数0なので $2$ で割って $\alpha\cup\alpha=0$ を得ます。$\ell=2$ でもこれは有理係数なので成立します。
 
 次に固有でない空間を扱うために、境界で消える条件を導入します。位相幾何の [コンパクト支持コホモロジー](../../../幾何系/ATOP/ATOP36/index.md#def-atop36-compact-cohomology) に対応する道具ですが、ここでは代数的な固有化を使います。
 
-滑らかな準射影多様体 $U$ を開部分として含む固有多様体 $\widetilde U$ を取り、開埋め込みを $j$ とします。例えば $U=\mathbb A^1$ なら $\widetilde U=\mathbb P^1$ と取れます。
+滑らかな準射影多様体 $U$ は射影空間の局所閉部分として埋め込めるので、その閉包を取れば $U$ を開部分として含む固有多様体 $\widetilde U$ が得られます。このような固有化の開埋め込みを $j$ とします。例えば $U=\mathbb A^1$ なら $\widetilde U=\mathbb P^1$ と取れます。
 
 有限係数の層を開部分ではそのまま、境界の幾何点での茎を零にするよう延長する層を $j_!$ で表します。
 
@@ -49,7 +74,7 @@ $$
 > 代数閉体 $K$ 上の滑らかな準射影多様体 $U$ の固有化を $j:U\hookrightarrow\widetilde U$ とする。$\ell\ne\operatorname{char}K$ を素数、$R_n=\mathbb Z/\ell^n\mathbb Z$ とする。有限係数の固有支持の群を
 
 $$
-H_c^i(U,R_n(r))=H^i(\widetilde U,j_!R_n(r))
+H_c^i(U,R_n(r))=H^i_{\mathrm{et}}(\widetilde U,j_!R_n(r))
 $$
 
 > とし、互換な係数還元に関する逆極限を取って
@@ -63,7 +88,7 @@ $$
 > とする。ここで $L=\mathbb Q_\ell$ である。
 <!-- formal-statement-end -->
 
-固有化への非依存性、有限係数群の有限性、開部分と閉部分に関する完全列、および普通の群との混合積は Milne §18–19, §22, §24 の定理を用います。
+固有化への非依存性、有限係数群の有限性、開部分と閉部分に関する完全列、および普通の群との混合積は Milne §18–19, §22, §24 の定理を用います。混合積とは、普通の群の類と固有支持の群の類を掛けて固有支持の群に入れる積で、次数とねじりは普通のcup積と同じく加えます。有限段では各群が有限なので逆系は [Mittag–Leffler条件による消滅](../ETO8/index.md#thm-eto8-ml-vanishing) の条件を満たします。これにより有限係数の完全列は逆極限で完全性を保ち、さらに局所化による $L$ への係数拡大も完全性を保ちます。
 
 <!-- definition-example-start: def-eto9-compact -->
 **定義の確認**。$U=\operatorname{Spec}K$ とすれば固有なので固有化を $j=\mathrm{id}$ と選べます。ゼロ延長は恒等です。次数0の有限係数群は $R_n$ で、還元写像の逆極限は $\mathbb Z_\ell$ です。これを $L$ にテンソル積すると $L$ になります。
@@ -109,20 +134,30 @@ $$
 
 固有の $X$ では両方が普通の群です。$b_i=\dim_L H^i(X,L)$ と置くと、完全性から $H^{2d-i}(X,L(d))$ は $H^i(X,L)$ の双対と同型です。ねじりは一次元空間とのテンソル積なので次元を変えず、$b_i=b_{2d-i}$ を得ます。
 
-例えば $X=\mathbb P^1$ では [曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) により $H^0=L$、$H^1=0$、$H^2(L(1))=L$ です。
+ここで、有限体上に定義されているとは限らない曲線の計算も確認しておきます。任意の代数閉体 $K$ 上の滑らかな連結射影曲線 $C$ の種数を $g$ とすると、[Stacks Project, Lemma 59.69.1](https://stacks.math.columbia.edu/tag/03RQ) は有限係数で次数 $0,1,2$ の群がそれぞれ $R_n,R_n^{2g},R_n$、高次では零となることを与えます。これは [前講の有限係数の曲線計算](../ETO8/index.md#thm-eto8-finite-curve) の出典そのものです。
+
+次数1の twist 付きの群は Jacobian の $\ell^n$ 等分点群で、係数還元は $[\ell]$ に対応します。[曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) の互換基底の構成は等分点群の位数と $[\ell]$ の全射性だけを使うので、この代数閉体上でも同じように適用できます。従って逆極限は階数 $2g$ の自由 $\mathbb Z_\ell$ 加群、有理化は次元 $2g$ の空間です。次数0は定数類、次数2はこの節の双対性とトレースで決まるので、任意の代数閉体上で次元列は
+
+$$
+(b_0,b_1,b_2)=(1,2g,1)
+$$
+
+となります。有限体上の Galois 作用まで含める場合は前講の定理の有限体という仮定を用います。
+
+例えば $X=\mathbb P^1$ は種数0なので $H^0(X,L)=L$、$H^1(X,L)=0$、$H^2(X,L(1))\simeq L$ です。
 
 点の類 $h$ を $\operatorname{Tr}_X(h)=1$ と選べば $1\cup h=h$ で、次数0と2の完全性を基底の積で直接確認できます。次数1は零空間同士で完全です。
 
 ### 2.1 Frobenius の行列の関係
 
-有限体上の滑らかな幾何的連結射影多様体 $X$ を考え、$F$ は [幾何Frobeniusの作用](../ETO7/index.md#thm-eto7-geometric-action) とします。次の式は後で最高次と反対側の次数の固有値を結び付けるために使います。
+有限体上の滑らかな幾何的連結射影多様体 $X$ を考え、$F$ は [幾何Frobeniusの作用](../ETO7/index.md#thm-eto7-geometric-action) とします。次の式は後で最高次と反対側の次数の固有値を結び付けるために使います。最高次の定数係数群の生成元を $t$ と選ぶと、二つの基底が双対であるとは、各基底元の積が $e_a\cup f_b=\delta_{ab}t$ となることです。ここで $\delta_{ab}$ は $a=b$ なら1、異なれば0です。完全性があるため一方の基底に対してこの条件を満たす他方の基底が一意に定まります。
 
 <a id="prop-eto9-frobenius-dual"></a>
 
 <!-- formal-statement-start -->
 > **命題（Frobeniusと双対行列）**
 >
-> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数、$L=\mathbb Q_\ell$ とする。$\bar X=X_{\overline{\mathbb F_q}}$ の定数係数の次数 $i$ と $2d-i$ の群を双対基底で表示する。幾何 Frobenius の行列をそれぞれ $A,B$ とすると
+> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数、$L=\mathbb Q_\ell$ とする。$\bar X=X_{\overline{\mathbb F_q}}$ の定数係数の次数 $0\le i\le 2d$ と $2d-i$ の群を双対基底で表示する。幾何 Frobenius の行列をそれぞれ $A,B$ とすると
 
 $$
 A^{\mathsf T}B=q^d I,\qquad B=q^d(A^{\mathsf T})^{-1}.
@@ -136,7 +171,7 @@ $$
 
 [エタールPoincaré双対性](#thm-eto9-duality) と $H_c=H$ により、最高次の定数係数群は $L(-d)$ と同型です。
 
-[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) から幾何 Frobenius は $L(-d)$ に $q^d$ 倍で作用します。
+[有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) で算術 Frobenius は $R_n(-d)$ に $q^{-d}$ 倍で作用します。幾何 Frobenius はその逆なので $q^d$ 倍であり、互換な作用を逆極限と有理化に移して $L(-d)$ でも同じ倍率を得ます。
 
 生成元 $t$ を固定し、基底 $e_a,f_b$ を $e_a\cup f_b=\delta_{ab}t$ となるように選びます。完全性から各 $f_b$ が一意に存在します。[エタールcup積の基本性質](#thm-eto9-cup) により
 
@@ -144,13 +179,18 @@ $$
 F(e_a)\cup F(f_b)=F(e_a\cup f_b)=q^d\delta_{ab}t.
 $$
 
-一方 $F(e_a)=\sum_u A_{ua}e_u$、$F(f_b)=\sum_v B_{vb}f_v$ を代入すると
+二つの群の共通次元を $N$ とし、列番号を作用前の基底元、行番号を作用後の係数とします。すなわち $F(e_a)=\sum_{u=1}^N A_{ua}e_u$、$F(f_b)=\sum_{v=1}^N B_{vb}f_v$ です。双線形性と双対基底の条件から
 
 $$
-F(e_a)\cup F(f_b)=\sum_u A_{ua}B_{ub}t.
+\begin{gathered}
+F(e_a)\cup F(f_b)
+=\sum_{u,v=1}^N A_{ua}B_{vb}(e_u\cup f_v)\\
+=\sum_{u,v=1}^N A_{ua}B_{vb}\delta_{uv}t
+=\sum_{u=1}^N A_{ua}B_{ub}t.
+\end{gathered}
 $$
 
-係数の比較から $A^{\mathsf T}B=q^d I$。Galois 群の元の作用は可逆なので逆行列を掛けて結論を得ます。
+$t$ の係数は $(A^{\mathsf T}B)_{ab}$ です。従って全ての $a,b$ で $q^d\delta_{ab}$ と一致し、$A^{\mathsf T}B=q^d I$ を得ます。Galois 群の元の作用は可逆なので、左から $(A^{\mathsf T})^{-1}$ を掛ければ結論になります。
 <!-- proof-end -->
 
 曲線なら $d=1$ です。例えば次数1とその双対における固有値は代数閉包上で $\lambda$ と $q/\lambda$ に対応します。ただし双対性だけから絶対値が $\sqrt q$ であるとは結論できません。
@@ -180,7 +220,7 @@ $$
 > 各因子を整数 $r,s$ だけねじった場合、同型の右辺の係数は $L(r+s)$ となる。有限体上で定義された因子の場合は Galois 作用と可換である。
 <!-- formal-statement-end -->
 
-Milne v2.21 §22 Theorem 22.1 とその有理 $\ell$ 進版を引用します。係数が体 $L$ なのでテンソル積は完全であり、整数係数で問題となる Tor 項は現れません。
+Milne v2.21 §22 Theorems 22.1, 22.4 を引用します。整数 $\ell$ 進係数では外積の写像は単射で、余核に Tor（テンソル積の完全性の失敗を測る群）が現れます。$L$ への係数拡大は $\ell$ を可逆にする局所化なので完全で、有限生成 $\mathbb Z_\ell$ 加群の Tor 項はねじれ部分であり有理化により消えます。こうして有理係数では外積が同型になります。
 
 <a id="prop-eto9-exterior-sign"></a>
 
@@ -220,14 +260,14 @@ $$
 
 滑らかな多様体 $X$ の中に既約閉部分多様体 $Z$ があるとします。余次元 $r=\dim X-\dim Z$ の部分多様体を整数係数で有限個足し合わせた形式和 $\sum_j m_j[Z_j]$ が代数的サイクルです。
 
-例えば曲線上の点は余次元1、曲面上の点は余次元2です。部分多様体の幾何的な位置をコホモロジーの類として扱うために次の写像を用います。
+例えば曲線上の点は余次元1、曲面上の点は余次元2です。有理同値とは、余次元 $r-1$ の部分多様体上の非零有理関数の零点・極を位数付きで足し合わせた主因子による差を許す同値関係です。Cartier 因子 $D$ は局所的な非零有理関数で記述される因子で、対応する直線束を $\mathcal O_X(D)$ と書きます。$c_1$ は [有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) の互換列から得る有理 $\ell$ 進版です。部分多様体の幾何的な位置をコホモロジーの類として扱うために次の写像を用います。
 
 <a id="thm-eto9-cycle"></a>
 
 <!-- formal-statement-start -->
 > **定理（エタールサイクル類写像）**
 >
-> $K$ を代数閉体、$X$ を滑らかな射影 $K$ 多様体、$\ell\ne\operatorname{char}K$ を素数、$L=\mathbb Q_\ell$ とする。余次元 $r$ の代数的サイクルの群から加法的な写像
+> $K$ を代数閉体、$X$ を滑らかな射影 $K$ 多様体、$\ell\ne\operatorname{char}K$ を素数、$L=\mathbb Q_\ell$ とする。$0\le r\le \dim X$ とし、余次元 $r$ の代数的サイクルの群から加法的な写像
 
 $$
 \operatorname{cl}_X:Z^r(X)\longrightarrow H^{2r}(X,L(r))
@@ -238,8 +278,9 @@ $$
 > Cartier 因子 $D$ については $\operatorname{cl}_X(D)=c_1(\mathcal O_X(D))$ である。$X$ が連結なら閉点の類のトレースは $1$ である。
 <!-- formal-statement-end -->
 
-ここで $c_1$ は [有限係数の第一Chern類](../ETO5/index.md#def-eto5-first-chern) の互換列から得る有理 $\ell$ 進版です。一般の構成と有理同値・交叉との整合は Milne v2.21 §23–24 を引用します。
-滑らかな閉部分多様体の類を作る局所的な写像（Gysin写像）とトレースの整合性を利用すると、部分多様体の類を掛けることと、そこへ制限することが対応します。
+一般の構成と有理同値・交叉との整合は Milne v2.21 §23–24 を引用します。同じ構成は滑らかな射による引き戻しとも整合します。特に積の射影による点の類の引き戻しは、その点を固定した因子の類です。
+
+滑らかな閉部分多様体の包含 $\iota:Z\hookrightarrow X$ の余次元を $c$ とすると、Gysin写像 $\iota_*$ は $Z$ 上の類を $X$ 上の次数が $2c$、ねじりが $c$ だけ大きい類へ移す写像です。単位類 $1$ を移したものが $\operatorname{cl}_X(Z)$ です。トレースとの整合性を利用すると、部分多様体の類を掛けることと、そこへ制限することが対応します。
 
 <a id="thm-eto9-cycle-evaluation"></a>
 
@@ -254,7 +295,19 @@ $$
 $$
 <!-- formal-statement-end -->
 
-これは Milne v2.21 §16, §23–24 の Gysin 写像と射影公式・トレースの整合性を引用したものです。余次元 $d-m$ の類との積は $H^{2d}(X,L(d))$ に入ります。
+これは Milne v2.21 §16, §23–24（特に Remark 24.2）の Gysin 写像の性質から得られます。$c=d-m$ として、射影公式は $\iota_*(1\cup\iota^*\eta)=\iota_*(1)\cup\eta$ です。ここで $\iota^*\eta$ は $H^{2m}(Z,L(m))$ にあり、Gysin 写像によって次数 $2m+2c=2d$、ねじり $m+c=d$ の群に入ります。
+
+トレースとの整合性 $\operatorname{Tr}_X(\iota_*\xi)=\operatorname{Tr}_Z(\xi)$ をこの最高次の $\xi=\iota^*\eta$ に適用すると
+
+$$
+\begin{gathered}
+\operatorname{Tr}_X(\operatorname{cl}_X(Z)\cup\eta)
+=\operatorname{Tr}_X(\iota_*(1\cup\iota^*\eta))\\
+=\operatorname{Tr}_Z(\iota^*\eta)
+\end{gathered}
+$$
+
+となります。
 
 この式の左辺の積は次数 $2\dim X$、ねじり $\dim X$ となるように $\eta$ を選びます。次節の対角線がその例です。
 
@@ -262,7 +315,7 @@ $$
 
 ### 4.1 射影直線二本の積
 
-$S=\mathbb P^1\times\mathbb P^1$ とします。点の類 $h\in H^2(\mathbb P^1,L(1))$ を取り、$u=p_1^*h$、$v=p_2^*h$ とします。[エタールKünneth公式](#thm-eto9-kunneth) によって $u,v$ は $H^2(S,L(1))$ の基底です。
+$S=\mathbb P^1\times\mathbb P^1$ とします。点 $P$ の類 $h=\operatorname{cl}(P)\in H^2(\mathbb P^1,L(1))$ を取り、第一・第二射影 $p_1,p_2$ で $u=p_1^*h$、$v=p_2^*h$ とします。[エタールサイクル類写像](#thm-eto9-cycle) の引き戻しとの整合性から、$u$ は $\{P\}\times\mathbb P^1$、$v$ は $\mathbb P^1\times\{P\}$ の類です。[エタールKünneth公式](#thm-eto9-kunneth) によって $u,v$ は $H^2(S,L(1))$ の基底です。
 
 引き戻しが積を保つので $u^2=p_1^*(h^2)$ です。ところが $H^4(\mathbb P^1,L(2))=0$ なので $h^2=0$。同じ計算で $v^2=0$ です。
 
@@ -270,17 +323,26 @@ $S=\mathbb P^1\times\mathbb P^1$ とします。点の類 $h\in H^2(\mathbb P^1,
 
 [エタールサイクル類写像](#thm-eto9-cycle) から $uv$ はその点の類で、$\operatorname{Tr}_S(uv)=1$ です。
 
-したがって中間次数の双対性を表す行列は
+中間次数の双対性で確認するのは、各 $w\in H^2(S,L(1))$ が相手の類に対する線形汎関数を一意に定め、全ての線形汎関数がこの形で得られることです。$w=au+bv$、相手を $cu+ev$ とすると、双線形性と次数2の可換性から
 
 $$
-\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+(au+bv)(cu+ev)=ac u^2+ae uv+bc vu+be v^2=(ae+bc)uv.
 $$
 
-これは行・列の順を $u,v$ として各積のトレースを並べたものです。行列式が $-1$ であるため核は零、二次元空間からその双対への写像は同型となり、完全性を直接確認できました。より一般に $a,b,c,e\in L$ とすれば
+従って積のトレースは $ae+bc$ です。基底 $u,v$ における双対空間の座標は、汎関数を $u,v$ で評価した二つの値なので
 
 $$
-\operatorname{Tr}_S((au+bv)(cu+ev))=ae+bc.
+w\longmapsto
+\begin{pmatrix}
+\operatorname{Tr}_S(uw)\\
+\operatorname{Tr}_S(vw)
+\end{pmatrix}
+=
+\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\begin{pmatrix}a\\b\end{pmatrix}.
 $$
+
+行列式が $-1$ であり、実際に値 $(x,y)$ を指定すると $a=y,b=x$ が一意に得られます。積は対称なので反対側の写像にも同じ確認が適用でき、[エタールPoincaré双対性](#thm-eto9-duality) の完全性を直接再現できました。
 
 ### 4.2 複素多様体の場合の比較
 
@@ -310,7 +372,7 @@ $$
 0\to H_c^2(U,L)\to L(-1)\to0.
 $$
 
-したがって $H_c^2(U,L)=L(-1)$ で、次数3以上は零です。ここでは [曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) を射影直線に、代数閉体の点の計算を境界に用いました。
+したがって $H_c^2(U,L)=L(-1)$ で、次数3以上は零です。ここでは第2節の任意の代数閉体上の曲線の計算を射影直線に、[固有支持の定義の確認](#def-eto9-compact) で得た点の計算を境界に用いました。
 
 [エタールPoincaré双対性](#thm-eto9-duality) で $d=1$ とすると $H^i(U,L)$ は $H_c^{2-i}(U,L(1))$ の双対なので、普通の群は $H^0=L$、正の次数で零です。
 
@@ -362,13 +424,13 @@ $$
 =(-1)^{ij}(f_{ic}\cup a)\boxtimes(e_{ic}\cup b).
 $$
 
-両因子の次数の和はそれぞれ $2d-i+j$、$i+2d-j$ です。$i\ne j$ なら一方が $2d$ を超えるので零です。
+両因子の次数の和はそれぞれ $2d-i+j$、$i+2d-j$ です。$i<j$ なら第一因子が、$i>j$ なら第二因子が $2d$ を超えます。[エタールPoincaré双対性](#thm-eto9-duality) の高次消滅により、その項は零です。
 
 $i=j$ の項は、[エタールcup積の基本性質](#thm-eto9-cup) により $f_{jc}\cup a=(-1)^{j(2d-j)}a\cup f_{jc}=(-1)^j a\cup f_{jc}$。
 
 外積の符号も $(-1)^{j^2}=(-1)^j$ なので積は正になります。
 
-最高次の外積のトレースは各因子のトレースの積です。実際、それぞれの最高次の twist 付き群は一次元で、点の類を基底とすれば外積は積の点の類となり両辺とも1です。双線形性から一般にも成り立ちます。
+最高次の外積のトレースは各因子のトレースの積です。実際、それぞれの最高次の twist 付き群は一次元です。点 $P,Q$ の類を基底に取り、積の射影で引き戻すと $P\times X$ と $X\times Q$ の類です。この二つは一点 $(P,Q)$ で横断的に交わるので、[エタールサイクル類写像](#thm-eto9-cycle) の積との整合性から外積はその点の類となり、両辺とも1です。双線形性から一般にも成り立ちます。
 
 従って候補の評価は
 
@@ -414,7 +476,13 @@ $$
 $S=\mathbb P^1\times\mathbb P^1$ で本文の $u,v$ を用いる。$(2u+3v)(5u-v)$ のトレースを求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[射影直線の積の計算](#ref-eto9-p1-product) で求めた $u^2=v^2=0$、$\operatorname{Tr}_S(uv)=1$ を使う。次数2の積は [エタールcup積の基本性質](#thm-eto9-cup) により可換である。展開すると $10u^2-2uv+15vu-3v^2=13uv$、よってトレースは13。
+**詳細解答**。[射影直線の積の計算](#ref-eto9-p1-product) で求めた $u^2=v^2=0$、$\operatorname{Tr}_S(uv)=1$ を使う。次数2の積は [エタールcup積の基本性質](#thm-eto9-cup) により可換である。展開すると
+
+$$
+(2u+3v)(5u-v)=10u^2-2uv+15vu-3v^2=13uv.
+$$
+
+よってトレースは13。
 <!-- solution-end -->
 
 <a id="eto9-a3"></a>
@@ -454,7 +522,7 @@ $S=\mathbb P^1\times\mathbb P^1$ で本文の $u,v$ を用いる。$(2u+3v)(5u-v
 代数閉体上の滑らかな連結射影曲線 $C,D$ の種数を $g,h$ とする。$C\times D$ の全 Betti 数を求め、双対性と整合することを確認せよ。
 
 <!-- solution-start -->
-**詳細解答**。[曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) から各因子の次元列は $(1,2g,1)$、$(1,2h,1)$。
+**詳細解答**。第2節で [曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) の構成を任意の代数閉体に適用して得た次元列は、各因子で $(1,2g,1)$、$(1,2h,1)$。
 
 [エタールKünneth公式](#thm-eto9-kunneth) によって次数 $n$ の次元は $\sum_{i+j=n}b_i(C)b_j(D)$ である。よって
 
@@ -486,7 +554,7 @@ $$
 \to H_c^1(U,L)\to0.
 $$
 
-中央の写像は単射、余核は $(x,y)\mapsto y-x$ により $L$ と同型なので $H_c^0=0,H_c^1=L$。
+中央の写像は単射である。写像 $(x,y)\mapsto y-x$ は全射で核が対角部分空間 $\{(x,x):x\in L\}$ なので、その余核は $L$ と同型である。従って $H_c^0=0$、$H_c^1=L$。
 
 続く部分は $0\to H_c^2(U,L)\to L(-1)\to0$ だから $H_c^2=L(-1)$、以後は零。
 
@@ -510,7 +578,16 @@ $$
 (A^{\mathsf T})^{-1}=\frac16\begin{pmatrix}3&0\\-1&2\end{pmatrix}.
 $$
 
-両者の積を取ると対角成分が6、非対角成分が0（全体を6で割る）なので逆行列である。$q^d=25$ より
+実際、
+
+$$
+\begin{pmatrix}2&0\\1&3\end{pmatrix}
+\frac16\begin{pmatrix}3&0\\-1&2\end{pmatrix}
+=\frac16\begin{pmatrix}6&0\\3-3&6\end{pmatrix}
+=I_2
+$$
+
+なので逆行列である。$q^d=25$ より
 
 $$
 B=\frac{25}{6}\begin{pmatrix}3&0\\-1&2\end{pmatrix}.
@@ -528,7 +605,13 @@ $$
 [射影直線の積の計算](#ref-eto9-p1-product) の $S$ で基底 $u,v$ に対し、双対基底を求めよ。また $w=u+v$ の平方と $z=u-v$ の平方のトレースを求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$u$ と $au+bv$ の積のトレースは $b$、$v$ との積は $a$。よって第一の双対基底元は $b=1,a=0$ を満たす $v$。第二は $b=0,a=1$ を満たす $u$。平方は $w^2=u^2+2uv+v^2=2uv$、$z^2=u^2-2uv+v^2=-2uv$。点のトレースが1なのでそれぞれ $2,-2$ となる。
+**詳細解答**。[射影直線の積の計算](#ref-eto9-p1-product) で得た完全な対の座標表示から、$u$ と $au+bv$ の積のトレースは $b$、$v$ との積のトレースは $a$。よって第一の双対基底元は $b=1,a=0$ を満たす $v$。第二は $b=0,a=1$ を満たす $u$。[エタールcup積の基本性質](#thm-eto9-cup) で偶数次の積は可換なので、平方は
+
+$$
+w^2=u^2+2uv+v^2=2uv,\qquad
+z^2=u^2-2uv+v^2=-2uv.
+$$
+点のトレースが1なのでそれぞれ $2,-2$ となる。
 <!-- solution-end -->
 
 <a id="eto9-b5"></a>
@@ -572,7 +655,14 @@ $S=\mathbb P^1\times\mathbb P^1$、$u,v$ を本文と同じ類、$\Delta$ を対
 
    [サイクル類とトレースの評価公式](#thm-eto9-cycle-evaluation) から $\operatorname{Tr}_S((au+bv)u)=\operatorname{Tr}_{\Delta}(h)=1$。
 
-   左辺は $b$ である。同様に $v$ を掛けた評価は $a=1$ を与える。従って対角類は $u+v$。
+   [射影直線の積の計算](#ref-eto9-p1-product) より左辺は $\operatorname{Tr}_S(au^2+bvu)=b$ である。$v$ を掛けたときも
+
+   $$
+   \operatorname{Tr}_S(auv+bv^2)=a
+   =\operatorname{Tr}_\Delta(\iota^*v)=1
+   $$
+
+   となる。従って対角類は $u+v$。
 3. $(u+v)^2=u^2+uv+vu+v^2=2uv$。閉点の類 $uv$ のトレースは1なので答えは2。
 4. [曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) で射影直線の定数係数の次数2は $L(-1)$、次数0は $L$ である。
 
