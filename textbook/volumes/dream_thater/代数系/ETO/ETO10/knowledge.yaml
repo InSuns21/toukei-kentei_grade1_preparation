@@ -2,6 +2,9 @@ chapter: ETO10
 scope: dream-theater
 coverage: complete
 prerequisites: [ETO7, ETO8, ETO9]
+contextual_alias_bindings:
+  基底変換: algebraic-geometry.base-change
+  特性多項式: linear.characteristic-polynomial
 forward_references: []
 concepts:
   - id: etale.finite-field-lefschetz-trace
