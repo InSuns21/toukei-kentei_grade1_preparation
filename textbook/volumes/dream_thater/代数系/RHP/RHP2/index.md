@@ -271,10 +271,10 @@ $E_\eta$ は [Euler積の非零性](../../ANT/ANT3/index.md#thm-ant3-l-euler)と
 
 法 $1$ の定数を明示しておきます。$h>0$ について
 
-$
+$$
 \zeta(1+h)-\frac1h
 =\sum_{n\ge1}\left(n^{-1-h}-\int_n^{n+1}u^{-1-h}\,du\right).
-$
+$$
 
 $0<h\le1$ では各差は非負で、平均値評価により $2n^{-2}$ 以下です。従って $h\downarrow0$ で項別に極限を取れます。
 
@@ -286,15 +286,15 @@ $$
 
 なので、$N\to\infty$ で [Euler定数](../../ANT/ANT1/index.md#def-ant1-euler-constant) $\gamma$ を得ます。有理型接続から
 
-$
+$$
 \zeta(1+h)=h^{-1}+\gamma+O(h).
-$
+$$
 
 よって $E_1(s)=(s-1)\zeta(s)$ の対数微分は $s=1$ で $\gamma$ となります。法 $1$ では文字が一つだけなので [余項の定義](#def-rhp2-remainder)から
 
-$
+$$
 c_1=\operatorname{Re}\frac{L'}{L}(1,\chi_K)-\gamma-1.
-$
+$$
 
 法 $q>1$ では主文字の有限Euler因子も残るため、この式をそのまま使うことはできません。
 
