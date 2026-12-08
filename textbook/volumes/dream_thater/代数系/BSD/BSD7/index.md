@@ -22,7 +22,7 @@ $F_y=2y+a_1x+a_3$ です。[短いWeierstrass形への変換](../../EC/EC1/index
 
 ## 2. 整モデルが微分の尺度を固定する
 
-素数 $p$ に対し $R=\mathbb Z_p$、$K=\mathbb Q_p$ とします。[Néronモデル](../BSD5/index.md#def-bsd5-neron-model)を $\mathcal N/R$ とし、単位元の切断を $e$ と書きます。相対微分形式の単位元での値 $e^*\Omega^1_{\mathcal N/R}$ は、基底の方向を除いた曲線方向の余接空間の整環版です。滑らかな相対次元1の群なので階数1の自由 $R$ 加群になります。平行移動によって単位元での値から曲線上の不変微分を復元できます。
+素数 $p$ に対し $R=\mathbb Z_p$、$K=\mathbb Q_p$ とします。[Néronモデル](../BSD5/index.md#def-bsd5-neron-model)を $\mathcal N/R$ とし、単位元の切断を $e$ と書きます。相対微分形式の単位元での値 $e^*\Omega^1_{\mathcal N/R}$ は、相対微分形式を単位元の切断に沿って引き戻した $R$ 加群です。基底環の元の微分は零とし、曲線方向の微分だけを残します。滑らかな相対次元1の群なので階数1の自由 $R$ 加群になります。平行移動によって単位元での値から曲線上の不変微分を復元できます。
 
 <a id="def-bsd7-neron-differential"></a>
 
@@ -236,7 +236,7 @@ $$
 
 格子は実平面を張るので実部が非零の格子点 $\lambda$ が存在します。$\lambda+\bar\lambda$ は非零の実格子点です。離散性により正の実格子点には最小値 $\alpha$ が存在し、整数除法により全ての実格子点は $\alpha$ の整数倍です。
 
-任意の格子基底における $\alpha$ の整数係数は互いに素です。共通因子 $d>1$ があれば $\alpha/d$ がより小さい正の実格子点になってしまうためです。Bézoutの等式でその係数ベクトルを整数行列式1の基底に延長できるので、$\alpha$ とある $\beta$ が格子の基底になります。符号を変えて $\operatorname{Im}\beta=b>0$ とします。
+任意の格子基底における $\alpha$ の整数係数は互いに素です。共通因子 $d>1$ があれば $\alpha/d$ がより小さい正の実格子点になってしまうためです。元の基底を $\lambda_1,\lambda_2$ とし、$\alpha=a\lambda_1+d\lambda_2$ と書きます。互いに素な $a,d$ について整数 $h,k$ を $ah+dk=1$ となるよう選び、$\beta=-k\lambda_1+h\lambda_2$ とすれば基底変換の行列式は1です。逆行列も整数係数なので $\alpha,\beta$ は格子の基底になります。符号を変えて $\operatorname{Im}\beta=b>0$ とします。
 
 $\beta+\bar\beta$ は実格子点なので $\beta+\bar\beta=m\alpha$。従って $\operatorname{Re}\beta=m\alpha/2$。$\beta$ に $\alpha$ の整数倍を加減すれば実部は0または $\alpha/2$ になります。
 
@@ -268,7 +268,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd7-complex-period-area -->
-$\omega=dz$ とすれば $(i/2)dz\wedge d\bar z=dx\wedge dy$。例えば基底 $1,2i$ の基本領域は幅1、高さ2なので積分値は2です。複素向きに関して正の面積となります。
+$\omega=dz$ とすれば $(i/2)dz\wedge d\bar z=dx\wedge dy$。例えば基底 $1,2i$ の基本領域は幅1、高さ2なので積分値は2です。座標 $(x,y)$ の順で積分した正の面積となります。
 <!-- definition-example-end -->
 
 <a id="prop-bsd7-complex-area"></a>
