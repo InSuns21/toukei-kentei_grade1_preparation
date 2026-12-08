@@ -1,0 +1,31 @@
+chapter: RFL4
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL3]
+forward_references: []
+concepts:
+  - id: ricci-flow.diffeomorphism-naturality
+    name: Ricci フロー作用素の微分同相共変性
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.levi-civita-existence-uniqueness, geometry.riemann-curvature-operator, geometry.ricci-curvature]
+  - id: ricci-flow.metric-lie-variation
+    name: 微分同相に沿う計量の変分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.metric-variation, geometry.tensor-covariant-derivative-coordinate, geometry.metric-compatible-connection]
+  - id: ricci-flow.operator-linearization
+    name: Ricci フロー作用素の線形化
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.connection-variation, ricci-flow.curvature-variation, geometry.ricci-curvature]
+  - id: ricci-flow.fourier-principal-symbol
+    name: Ricci フロー線形化の Fourier 規約による主記号
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.operator-linearization]
+  - id: ricci-flow.symbol-kernel
+    name: Ricci フロー線形化の主記号と核
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.fourier-principal-symbol, ricci-flow.metric-lie-variation]
