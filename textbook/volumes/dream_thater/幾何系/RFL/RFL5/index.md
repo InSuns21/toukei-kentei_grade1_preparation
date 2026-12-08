@@ -8,11 +8,11 @@
 
 両者の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) を $\nabla,\bar\nabla$、[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) を $\Gamma^k_{ij},\bar\Gamma^k_{ij}$ とします。
 
-固定座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$ とし とします。計量の成分と逆行列は次の記号で表します。
+固定座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$ とします。計量の成分と逆行列は次の記号で表します。
 
-$
+$$
 g_{ij}=g(\partial_i,\partial_j),\qquad (g^{ij})=(g_{ij})^{-1}.
-$
+$$
 
 上下に繰り返す添字は $1$ から $n$ まで和を取り、$\partial_t$ は空間座標を固定した時間微分を表します。
 
@@ -522,11 +522,11 @@ $$
 
 分母を微分すると $\partial_x a=2a^2$、$\partial_t a=2a^2$ です。よって $W=\partial_x$ は一定です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) の座標表示から、$W$ の成分の微分が零なので $\mathcal L_Wg=(\partial_x a)dx^2$ です。これは $\partial_tg=(\partial_t a)dx^2$ と一致します。従ってRicci–DeTurck 方程式を満たします。
 
-次に [DeTurck 復元](#thm-rfl5-pullback)  の ODE と初期条件は
+次に [DeTurck 復元](#thm-rfl5-pullback) の ODE と初期条件は
 
-$
+$$
 \dot\phi_t^1=-1,\qquad\dot\phi_t^2=0,\qquad\phi_0(x,y)=(x,y).
-$
+$$
 
 積分して $\phi_t(x,y)=(x-t,y)$ となります。
 
