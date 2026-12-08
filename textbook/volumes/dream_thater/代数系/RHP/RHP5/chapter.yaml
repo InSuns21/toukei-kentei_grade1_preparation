@@ -16,8 +16,8 @@ theorems:
   - { id: RHP5-THM-03, name: "整除性の対数会計" }
   - { id: RHP5-THM-04, name: "共通項を消去する会計模型" }
 canonical_examples: ["二項係数210の3進付値", "有限体の全点で二重消失", "整数72の対数会計", "二点の重み付き会計"]
-problem_patterns: [RHP5-A1, RHP5-A2, RHP5-A3, RHP5-A4, RHP5-B1, RHP5-B2, RHP5-B3, RHP5-C1]
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+problem_patterns: [RHP5-A1, RHP5-A2, RHP5-A3, RHP5-A4, RHP5-B1, RHP5-B2, RHP5-B3, RHP5-B4, RHP5-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 3, exercises: 3, review: 1 }
 past_exam_alignment: []
 integrated_exam_problems: []
