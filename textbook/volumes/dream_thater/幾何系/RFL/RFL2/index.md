@@ -2,7 +2,7 @@
 
 ## 1. 計量が動くと何が動くか
 
-[Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) は計量の時間微分を指定します。しかし、曲率を計算するには逆計量や接続が必要です。計量の変化だけからそれらの変化を求めましょう。まず Ricci フローに限らない計量族を扱い、最後に方程式を代入します。
+[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) は計量の時間微分を指定します。しかし、曲率を計算するには逆計量や接続が必要です。計量の変化だけからそれらの変化を求めましょう。まず Ricci フローに限らない計量族を扱い、最後に方程式を代入します。
 
 固定した境界なしの滑らかな $n$ 次元多様体 $M$（$n\ge2$）上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族 $g(t)$ を考えます。時間は開区間 $I$ に属し、局所座標 $x^1,\ldots,x^n$ は時間に依存しないものとします。以下、点と座標ベクトルを固定して時間微分し、添字は $1$ から $n$、上下に重複する添字について和を取ります。$g^{ij}$ は行列 $(g_{ij})$ の逆行列の成分、$\delta_i^j$ は Kronecker のデルタです。
 
@@ -182,7 +182,7 @@ $$
 
 [二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) なので、$(\nabla(t+s)-\nabla(t))/s$ は $s\ne0$ に対してテンソルです。成分の極限 $A^k_{ij}=\partial_t\Gamma^k_{ij}$ も同じ線形変換則を満たします。滑らかさは [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から従います。
 
-捩率0より $\Gamma^k_{ij}=\Gamma^k_{ji}$ なので $A^k_{ij}=A^k_{ji}$。また [計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) を座標で書くと
+捩率0より $\Gamma^k_{ij}=\Gamma^k_{ji}$ なので $A^k_{ij}=A^k_{ji}$。また [計量両立接続](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) の計量両立性 を座標で書くと
 
 $$
 0=\partial_i g_{j\ell}
@@ -295,7 +295,7 @@ $$
 
 ### 5.1 縮小する丸い球面での照合
 
-[RFL1の Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により、単位球面では $g(t)=c(t)g_0$、$c=1-2(n-1)t>0$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $S=n(n-1)/c$ です。
+[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により、単位球面では $g(t)=c(t)g_0$、$c=1-2(n-1)t>0$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $S=n(n-1)/c$ です。
 
 逆行列は $c^{-1}g_0^{-1}$ なので、その微分は $2(n-1)c^{-2}g_0^{-1}$。一方 $\operatorname{Ric}_g=(n-1)g_0$ なので、二つの添字を上げると同じ係数 $(n-1)c^{-2}$ が出ます。
 
@@ -455,14 +455,14 @@ $$
 <!-- solution-end -->
 
 <a id="ex-rfl2-c01"></a>
-### RFL2-C01 二つの球面の積と体積の停止
+### RFL2-C01 二つの球面の積の体積発展
 
 - Level: C
 
 単位2次元球面と半径2の標準3次元球面の積に、初期積計量から始まる非正規化 Ricci フローを考える。共通の存在時間範囲、体積の初期相対変化率、接続の時間微分を求めよ。さらに全体積を初期体積 $V_0$ と時間で表し、直接微分して体積発展式を照合せよ。
 
 <!-- solution-start -->
-[RFL1の Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) と [Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow) により、二因子の初期計量からの倍率は
+[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) と [Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow) により、二因子の初期計量からの倍率は
 
 $$
 c_1(t)=1-2t,\qquad c_2(t)=1-t.
