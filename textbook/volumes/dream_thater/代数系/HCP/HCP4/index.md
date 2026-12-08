@@ -6,7 +6,9 @@
 
 以下、$X$ は空でない滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$、$M=X^{\mathrm{an}}$ とする。
 
-$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。$n\ge1$ の場合は射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。$n=0$ では連結な $M$ は一点であり、複素零次群は $(0,0)$ 型、他の次数は零である。
+$H^k(X;K)$ は $M$ の係数体 $K$ の特異コホモロジーである。係数体 $K$ はここでは $\mathbb Q$ または $\mathbb C$ である。
+
+$n\ge1$ の場合は射影埋込みから得られるKähler構造（[射影的複素多様体の整数型Kähler類](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)）の下で、複素係数群はde Rham比較を通して[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を持つ。$H^{a,b}(M)$ はその $a+b$ 次の $(a,b)$ 型部分空間であり、$0\le a,b\le n$ である。$n=0$ では連結な $M$ は一点であり、複素零次群は $(0,0)$ 型、他の次数は零である。
 
 [有理コホモロジーの複素化](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-rational-complexification)により有理係数群をその中に埋め込む。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を
 
@@ -14,13 +16,24 @@ $$
 \operatorname{Hdg}^p(X)=H^{2p}(X;\mathbb Q)\cap H^{p,p}(M)
 $$
 
-と書く（$0\le p\le n$ は整数）。また [Chow環](../../CYC/CYC9/index.md#thm-cyc9-chow-ring)の余次元 $p$ の部分を有理化して $CH^p(X)_{\mathbb Q}=CH_{n-p}(X)\otimes_{\mathbb Z}\mathbb Q$ とし、[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)を有理係数へ拡張したものを $\operatorname{cl}_{\mathbb Q}$ とする。積の記号はChow環では交叉積、コホモロジーでは [cup積](../../../幾何系/ATOP/ATOP31/index.md#def-atop31-cup)を表す。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $\operatorname{cl}_{\mathbb Q}$ の像は $\operatorname{Hdg}^p(X)$ に含まれる。[Hodge予想の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)に従い、余次元 $p$ の有理Hodge予想が成立するとはこの写像が全射であることをいう。
+と書く（$0\le p\le n$ は整数）。
+
+また [Chow環](../../CYC/CYC9/index.md#thm-cyc9-chow-ring)の余次元 $p$ の部分を有理化して $CH^p(X)_{\mathbb Q}=CH_{n-p}(X)\otimes_{\mathbb Z}\mathbb Q$ とし、[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)を有理係数へ拡張したものを $\operatorname{cl}_{\mathbb Q}$ とする。積の記号はChow環では交叉積、コホモロジーでは [cup積](../../../幾何系/ATOP/ATOP31/index.md#def-atop31-cup)を表す。
+
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $\operatorname{cl}_{\mathbb Q}$ の像は $\operatorname{Hdg}^p(X)$ に含まれる。[Hodge予想の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)に従い、余次元 $p$ の有理Hodge予想が成立するとはこの写像が全射であることをいう。
 
 $n\ge1$ のとき射影埋込み $i:X\hookrightarrow\mathbb P^N_{\mathbb C}$ を選び、超平面束の制限の第一Chern類の有理像を $h=c_1(i^*\mathcal O(1))_{\mathbb Q}$ とする。
 
 $D\in CH^1(X)$ を、この束の因子の類とする。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)より $\operatorname{cl}_{\mathbb Q}(D)=h$ である。
 
-[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より $h$ は有理 $(1,1)$ 類である。以下 $L(a)=h\smile a$ と書き、$L^m$ は $m$ 回の合成（$m\ge0$ は整数）、$h^m$ は $m$ 回のcup積とする。$L^0$ は恒等写像、$h^0=1$ である。従って $L^m:H^k\to H^{k+2m}$ であり、結合律から $L^ma=h^m\smile a$ となる。係数を省いた $H^k$ は文脈で指定した係数体の群を表す。
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)より $h$ は有理 $(1,1)$ 類である。以下 $L(a)=h\smile a$ と書き、$L^m$ は $m$ 回の合成（$m\ge0$ は整数）、$h^m$ は $m$ 回のcup積とする。$L^0$ は恒等写像、$h^0=1$ である。従って
+
+$$
+L^m:H^k\longrightarrow H^{k+2m},
+\qquad L^ma=h^m\smile a
+$$
+
+となる（[cup積の結合律と単位元](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-assoc-unit)）。係数を省いた $H^k$ は文脈で指定した係数体の群を表す。
 
 例えば $X=\mathbb P^3$ では、二つの異なる座標超平面は横断して直線になる。[射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では
 
@@ -78,13 +91,19 @@ $T_\omega^m$ は同型であり、係数 $(2\pi)^{-m}$ は非零なので、右�
 
 $h$ が有理類なので $L^m$ 自身は有理線形である。両側の有限次元有理ベクトル空間の複素化は同次元であるから、もとの有理次元も等しい。両側が零空間の場合は唯一の写像が同型である。
 
-それ以外では両側の共通次元を $r>0$ とし、定義域の有理基底を $e_1,\ldots,e_r$、到着空間の有理基底を $f_1,\ldots,f_r$ とする。$L^me_j=\sum_i A_{ij}f_i$ で行列 $A$ を定めれば、$a=\sum_j x_je_j$ に対し
+それ以外では両側の共通次元を $r>0$ とし、定義域の有理基底を $e_1,\ldots,e_r$、到着空間の有理基底を $f_1,\ldots,f_r$ とする。
+
+$$
+L^me_j=\sum_{i=1}^r A_{ij}f_i
+$$
+
+で行列 $A$ を定めれば、$a=\sum_{j=1}^r x_je_j$ に対し
 
 $$
 L^ma=\sum_i\left(\sum_j A_{ij}x_j\right)f_i.
 $$
 
-従って逆像の存在と一意性は座標列の方程式 $Ax=y$ の可解性と一意性に一致する。複素化してもこれらは基底のままであり、行列は同じ $A$ である。複素係数上で同型なので $\det A\ne0$ である。$\operatorname{adj}(A)$ を余因子行列の転置（随伴行列）とすれば
+到着空間の元を $b=\sum_i y_if_i$ と書く。従って逆像の存在と一意性は座標列の方程式 $Ax=y$ の可解性と一意性に一致する。複素化してもこれらは基底のままであり、行列は同じ $A$ である。複素係数上で同型なので $\det A\ne0$ である。$\operatorname{adj}(A)$ を余因子行列の転置（随伴行列）とすれば
 
 $$
 A^{-1}=\frac{\operatorname{adj}(A)}{\det A}
@@ -419,7 +438,7 @@ $$
 A^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
 $$
 
-$f_1$ の座標列 $(1,0)^t$（上付き $t$ は転置） を掛けると $\alpha=(2e_1-e_2)/3$ を得る。実際、
+$f_1$ の座標列 $(1,0)^t$（上付き $t$ は転置）を掛けると $\alpha=(2e_1-e_2)/3$ を得る。実際、
 
 $$
 L\alpha=\frac{2(2f_1+f_2)-(f_1+2f_2)}3=f_1
