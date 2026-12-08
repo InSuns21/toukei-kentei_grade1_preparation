@@ -4,13 +4,19 @@
 
 [BSDの実周期](../BSD1/index.md#def-bsd1-real-period) は全実点上の積分です。複素一様化で曲線をトーラスにしても、トーラスの尺度を指定しなければ積分の数値は決まりません。BSD4–5で整モデルとNéronモデルを整備した理由がここで効きます。有限素点で微分の尺度を固定し、その微分を実数・複素数へ移して積分します。
 
-一般形を
+非特異な有理係数のWeierstrass方程式を
 
 $$
 E:y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6
 $$
 
-とし、左辺から右辺を引いた多項式を $F$ とします。曲線上で $F_xdx+F_ydy=0$ なので、有限点で
+とし、左辺から右辺を引いた多項式を $F(x,y)$ とします。$F_x=\partial F/\partial x$ は $y$ を固定して、$F_y=\partial F/\partial y$ は $x$ を固定して微分したものです。曲線に沿う局所変数を $q$ とすれば $F(x(q),y(q))=0$ なので、連鎖律により
+
+$$
+F_x\frac{dx}{dq}+F_y\frac{dy}{dq}=0.
+$$
+
+これは曲線上の微分形式の等式 $F_xdx+F_ydy=0$ を意味します。従って有限点で
 
 $$
 \omega=\frac{dx}{F_y}=-\frac{dy}{F_x}
@@ -22,7 +28,7 @@ $F_y=2y+a_1x+a_3$ です。
 
 [短いWeierstrass形への変換](../../EC/EC1/index.md#thm-ec1-short-form)では $Y=y+(a_1x+a_3)/2$ とし、さらに $x$ を定数だけ平行移動します。従って $\omega$ は短形の $dX/(2Y)$ になります。
 
-[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)の積分座標においてこれは $dz$ なので、複素曲線全体で零を持たず、加法で平行移動しても変わりません。有理係数の微分と加法についてのこの等式は複素数への拡大で成立するので、元の有理数体上でも成立します。
+[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)の積分座標 $z$ においてこれは $dz$ なので、複素曲線全体で零を持ちません。[群としての一様化](../../EC/EC3/index.md#thm-ec3-group-uniformization)では曲線の加法がトーラスの加法に対応します。定数 $z_0$ による平行移動の引き戻しは $d(z+z_0)=dz$ です。このように全ての点による平行移動で保存される微分を不変微分と呼びます。有理係数の微分と加法についてのこの等式は複素数への拡大で成立するので、元の有理数体上でも成立します。
 
 ## 2. 整モデルが微分の尺度を固定する
 
@@ -32,7 +38,7 @@ $F_y=2y+a_1x+a_3$ です。
 
 相対微分形式の単位元での値 $e^*\Omega^1_{\mathcal N/R}$ は、相対微分形式を単位元の切断に沿って引き戻した加群です。
 
-基底環の元の微分は零とし、曲線方向の微分だけを残します。滑らかな相対次元1の群なので階数1の自由 $R$ 加群になります。平行移動によって単位元での値から曲線上の不変微分を復元できます。
+基底環の元の微分は零とし、曲線方向の微分だけを残します。滑らかな相対次元1の群なので、この単位元での余接加群（微分の値が属する加群）は階数1の自由 $R$ 加群になります。平行移動によって単位元での値から曲線上の不変微分を復元できます。局所座標 $t$ に対して $dt$ が余接加群の基底なら、$a\,dt$ が生成元であるための必要十分条件は $a\in R^\times$、すなわち $a$ が $R$ で逆元を持つことです。実際、$dt=b(a\,dt)$ と書ける条件が $ba=1$ です。
 
 <a id="def-bsd7-neron-differential"></a>
 
@@ -72,19 +78,25 @@ $$
 
 右辺を左辺へ移した式の $w$ 微分は原点で1です。従って単位元の近くでは $t$ が相対局所座標です。
 
-形式的に $w=t^3v(t)$、$v(0)=1$、$v(t)\in R[[t]]$ と解けます。係数は左辺の $w$ の一次係数が1なので次数ごとに一意に決まります。特に
+$R[[t]]$ は $t$ の形式的冪級数の環です。$w(0)=0$ として方程式の係数を低次から比較すると、$t,t^2$ の係数は零、$t^3$ の係数は1、$t^4$ の係数は $a_1$ になります。以後も左辺の $w$ の係数が1なので順次一意に決まります。従って $w=t^3v(t)$、$v(0)=1$ と書け、特に
 
 $$
 v(t)=1+a_1t+O(t^2).
 $$
 
-微分の生成元を標数2でも確認するため、2で割らずに計算します。右辺を移した方程式を $G(t,w)=0$ と書き、
+ここで $O(t^2)$ は $t^2R[[t]]$ に属する項を表します。剰余標数2でも微分の生成元を確認するため、2で割らずに計算します。右辺を移した方程式を $G(t,w)=0$ と書き、$G_w=\partial G/\partial w$（$t$ を固定）とすると、
 
 $$
 G_w=1-a_1t-a_2t^2-2a_3w-2a_4tw-3a_6w^2.
 $$
 
-曲線上で $w'=-G_t/G_w$ です。すると
+曲線上では $w$ は $t$ の関数です。$w'=dw/dt$ と書き、$G_t=\partial G/\partial t$（$w$ を固定）とします。$G_w(0,0)=1$ なので原点の近傍では $G_w$ は単元です。$G(t,w(t))=0$ を $t$ で微分すると
+
+$$
+0=G_t+G_ww',\qquad w'=-\frac{G_t}{G_w}.
+$$
+
+商の微分を用いると
 
 $$
 dx=\frac{w-tw'}{w^2}\,dt,
@@ -98,11 +110,18 @@ $$
 wG_w+tG_t=w(-2+a_1t+a_3w).
 $$
 
-実際、左辺を展開すると $w-3t^3-2a_1tw-3a_2t^2w-2a_3w^2-3a_4tw^2-3a_6w^3$ であり、$3G=0$ を引けば右辺になります。従って一般ファイバー上で
+実際、左辺を展開すると $w-3t^3-2a_1tw-3a_2t^2w-2a_3w^2-3a_4tw^2-3a_6w^3$ であり、$3G=0$ を引けば右辺になります。従って一般ファイバーの $w\ne0$ かつ $-2+a_1t+a_3w\ne0$ の領域では
 
 $$
-\omega_E=\frac{dt}{G_w}.
+\begin{aligned}
+\omega_E
+&=\frac{w-tw'}{w(-2+a_1t+a_3w)}\,dt\\
+&=\frac{wG_w+tG_t}{G_ww(-2+a_1t+a_3w)}\,dt\\
+&=\frac{dt}{G_w}.
+\end{aligned}
 $$
+
+この等式により、元の分母が定義されない単位元にも右辺で正則に延長できます。
 
 右辺は $G_w(0,0)=1$ より単位元で整かつ生成元です。[Néronモデルと正則モデルの比較](../BSD5/index.md#thm-bsd5-neron-existence)によって最小Weierstrassモデルの滑らかな開部分は $\mathcal N^0$ と一致します。単位元はそこに属するので、この生成元は局所Néron微分を与えます。
 
@@ -110,9 +129,15 @@ $p$ は任意でした。別の大域Néron微分は不変微分の一次元性�
 <!-- proof-end -->
 
 <!-- definition-example-start: def-bsd7-neron-differential -->
-**定義の確認**。 $E:y^2=x^3-x$ では [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) により $\Delta=64$ です。全素数で判別式指数が12未満なので [最小モデルの判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) によって全素数で最小です。
+**定義の確認**。 $E:y^2=x^3-x$ では [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) に $A=-1,B=0$ を代入すると
 
-上の座標では $G=w-t^3+tw^2$ なので $G_w=1+2tw$。単位元で $dt/G_w$ の係数は1です。
+$$
+\Delta=-16(4A^3+27B^2)=64=2^6.
+$$
+
+[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion)より楕円曲線です。$v_p(\Delta)$ は判別式に含まれる素数 $p$ の指数で、2では6、他では0です。全素数で判別式指数が12未満なので [最小モデルの判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) によって全素数で最小です。
+
+[最小モデルからのNéron微分](#prop-bsd7-minimal-differential)の証明で用いた座標に係数を代入すると $G=w-t^3+tw^2$ なので $G_w=1+2tw$。単位元で $dt/G_w$ の係数は1です。これは $R$ の単元なので余接加群の生成元であり、第1節の議論により曲線上では非零不変微分です。
 
 従って $\omega_E=dx/(2y)$ は全ての素点で生成元を与え、定義を満たします。$2\omega_E$ は2進単位元での係数が2となり生成元ではありません。
 <!-- definition-example-end -->
@@ -123,7 +148,7 @@ $p$ は任意でした。別の大域Néron微分は不変微分の一次元性�
 
 <!-- formal-statement-start -->
 > **命題（Weierstrass微分の尺度変換）**
-> 標数0の体上で、二つのWeierstrass方程式が次の変換で結ばれるとする。
+> 標数0の体 $k$ 上で、二つの非特異なWeierstrass方程式が次の変換で結ばれるとする。$u,r,s,t\in k$ は定数とし、プライムは微分ではなく新座標・新方程式の印とする。
 
 $$
 x=u^2x'+r,\qquad y=u^3y'+su^2x'+t,\quad u\ne0.
@@ -231,7 +256,7 @@ $$
 
 [楕円曲線の周期格子](../../EC/EC3/index.md#def-ec3-period-lattice)を $\Lambda$ とし、実係数の微分 $\omega$ を使います。閉路を共役にすると積分も共役になるので $\bar\Lambda=\Lambda$ です。
 
-[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)で原点から積分した座標では $\omega$ が $dz$ に対応し、複素共役は $[z]\mapsto[\bar z]$ です。
+[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)で原点から積分した座標では $\omega$ が $dz$ に対応します。EC3の短形の微分と異なる非零不変微分でも、定数倍だけの違いなので積分座標と格子を同じ定数倍にすれば成り立ちます。実係数の微分では共役経路の積分が元の積分の共役となるため、複素共役は格子で割った点 $[z]\mapsto[\bar z]$ に対応します。
 
 <a id="prop-bsd7-real-lattice"></a>
 
@@ -264,9 +289,20 @@ $$
 
 元の基底を $\lambda_1,\lambda_2$ とし、$\alpha=a\lambda_1+d\lambda_2$ と書きます。
 
-互いに素な $a,d$ について整数 $h,k$ を $ah+dk=1$ となるよう選び、$\beta=-k\lambda_1+h\lambda_2$ とすれば格子の基底を取り替える整数係数行列の行列式は1です。
+互いに素な $a,d$ について整数 $h,k$ を $ah+dk=1$ となるよう選び、$\beta=-k\lambda_1+h\lambda_2$ とします。$\alpha,\beta$ が格子の基底となるには、元の基底を整数結合で復元できることも必要です。新旧の座標の関係は
 
-逆行列も整数係数なので $\alpha,\beta$ は格子の基底になります。符号を変えて $\operatorname{Im}\beta=b>0$ とします。
+$$
+(\alpha,\beta)=(\lambda_1,\lambda_2)
+\begin{pmatrix}a&-k\\d&h\end{pmatrix}.
+$$
+
+右の行列は行列式 $ah+dk=1$ を持ち、逆行列は
+
+$$
+\begin{pmatrix}h&k\\-d&a\end{pmatrix}.
+$$
+
+従って $\lambda_1=h\alpha-d\beta$、$\lambda_2=k\alpha+a\beta$ も整数結合です。両者は同じ格子を生成し、行列が可逆なので実線形独立でもあります。これで $\alpha,\beta$ は格子の基底になります。符号を変えて $\operatorname{Im}\beta=b>0$ とします。
 
 $\beta+\bar\beta$ は実格子点なので $\beta+\bar\beta=m\alpha$。従って $\operatorname{Re}\beta=m\alpha/2$。$\beta$ に $\alpha$ の整数倍を加減すれば実部は0または $\alpha/2$ になります。
 
@@ -281,7 +317,18 @@ $\beta+\bar\beta$ は実格子点なので $\beta+\bar\beta=m\alpha$。従って
 
 例えば $\Lambda=\mathbb Z+2i\mathbb Z$ なら $\alpha=1$ で実点の水平線は高さ0と1、全実周期は2です。$\Lambda=\mathbb Z+(1/2+2i)\mathbb Z$ では高さ0だけが残り、全実周期は1です。
 
-複素側には面積による規格化もあります。向きは複素座標 $z=x+iy$ の $(x,y)$ の順とし、次の量を明示して使います。
+複素側には面積による規格化もあります。ここで $z=x+iy$ の $x,y$ は積分座標の実部・虚部であって、Weierstrass方程式の座標ではありません。向きは $(x,y)$ の順とします。$\bar\omega$ は微分形式の複素共役、$\wedge$ は外積（1形式を入れ替えると符号が反転し、同じ1形式の外積は零）です。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)の積分座標で $\omega=dz=dx+i\,dy$ とすると
+
+$$
+\begin{aligned}
+dz\wedge d\bar z
+&=(dx+i\,dy)\wedge(dx-i\,dy)\\
+&=-i\,dx\wedge dy+i\,dy\wedge dx\\
+&=-2i\,dx\wedge dy.
+\end{aligned}
+$$
+
+従って $i/2$ を掛ければ通常の正の面積形式になります。これを曲線全体で積分した量を定義します。
 
 <a id="def-bsd7-complex-period-area"></a>
 
@@ -322,7 +369,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)により、基本領域上で $\omega=dz$ として積分できます。$z=s\lambda_1+t\lambda_2$、$0\le s,t<1$ と置きます。実座標のJacobianの行列は
+[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization)により、基本領域上で $\omega=dz$ として積分できます。$z=s\lambda_1+t\lambda_2$、$0\le s,t<1$ と置きます。$\lambda_j=a_j+ib_j$（$a_j,b_j$ は実数）と書けば $x=a_1s+a_2t,\ y=b_1s+b_2t$ です。この座標変換の面積倍率を求めるため、$(s,t)$ による $(x,y)$ の偏微分を並べたJacobian行列を作ります。行列は
 
 $$
 \begin{pmatrix}
@@ -331,7 +378,14 @@ $$
 \end{pmatrix}.
 $$
 
-行列式は $\operatorname{Im}(\bar\lambda_1\lambda_2)$。絶対値を取って単位正方形上で積分すれば公式を得ます。境界は面積0なので重複は積分に寄与しません。
+その行列式は $a_1b_2-a_2b_1$ です。一方
+
+$$
+\bar\lambda_1\lambda_2
+=(a_1a_2+b_1b_2)+i(a_1b_2-b_1a_2).
+$$
+
+従って行列式は $\operatorname{Im}(\bar\lambda_1\lambda_2)$。格子基底は実線形独立なので行列式は非零です。面積は向きによらないため、絶対値を取って単位正方形上で積分すれば公式を得ます。境界は面積0なので重複は積分に寄与しません。
 
 微分を替えれば
 
@@ -390,7 +444,7 @@ $$
 \Delta=-1+8-675-45=-713\ne0.
 $$
 
-よって曲線は非特異です。
+よって[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion)から曲線は非特異です。
 <!-- solution-end -->
 
 <a id="bsd7-a2"></a>
@@ -466,7 +520,7 @@ $E':y'^2=x'^3-x'$ と $E:y^2=x^3-81x$ を $x=9x',y=27y'$ で結ぶ。各方程�
 
 よって全実点の積分比は $1/3$、[複素周期面積の尺度変換](#prop-bsd7-complex-area)より面積比は $1/9$。
 
-$E'$ の判別式は64、$E$ の判別式は $3^{12}\cdot64$ です。後者は3で最小でなく、前者は全素数で指数12未満なので最小です。BSD式には $E'$ の微分による全実周期を用います。
+[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)と[座標変換による判別式の変換則](../../EC/EC1/index.md#prop-ec1-admissible-change)から $E'$ の判別式は64、$E$ の判別式は $3^{12}\cdot64$ です。$E'$ は3で指数0の整モデルなので $E$ は3で最小ではありません。$E'$ は全素数で指数12未満なので[最小モデルの判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)より大域最小です。BSD式には $E'$ の微分による全実周期を用います。
 <!-- solution-end -->
 
 <a id="bsd7-b2"></a>
