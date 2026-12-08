@@ -99,7 +99,7 @@ $$
 
 <!-- proof-end -->
 
-例えば $\phi(x,y)=(x+y,y)$ とし、Euclid 計量を引き戻すと $(dx+dy)^2+dy^2$ です。成分は非対角ですが、任意の非零 $(a,b)$ について $(a+b)^2+b^2>0$ です。成分が定数なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)から接続係数は零、曲率も零になります。元の平坦計量と引き戻した計量はいずれも時間一定の解です。
+例えば $\phi(x,y)=(x+y,y)$ とし、Euclid 計量を引き戻すと $(dx+dy)^2+dy^2$ です。成分は非対角ですが、任意の非零 $(a,b)$ について $(a+b)^2+b^2>0$ です。成分が定数なので [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)から接続係数は零、曲率も零になります。元の平坦計量と引き戻した計量はいずれも時間一定の解です。
 
 ## 3. 無限小の座標変換
 
@@ -375,7 +375,7 @@ $$
 任意の Riemann 計量 $g$ について $h=3g$ とする。$DF_g[h]$ を求め、曲率の縮約からも確認せよ。
 
 <!-- solution-start -->
-計量両立性から $\nabla h=3\nabla g=0$ で、トレースも $3n$ という定数です。[線形化の式](#prop-rfl4-linearization)の四項は全て零です。別に $g_s=(1+3s)g$ とおくと $s>-1/3$ で正定値です。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)では逆計量の倍率 $(1+3s)^{-1}$ と空間微分の倍率 $1+3s$ が相殺し、接続も $R^a{}_{iaj}$ も変化しません。従って Ricci の微分は零です。
+計量両立性から $\nabla h=3\nabla g=0$ で、トレースも $3n$ という定数です。[線形化の式](#prop-rfl4-linearization)の四項は全て零です。別に $g_s=(1+3s)g$ とおくと $s>-1/3$ で正定値です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)では逆計量の倍率 $(1+3s)^{-1}$ と空間微分の倍率 $1+3s$ が相殺し、接続も $R^a{}_{iaj}$ も変化しません。従って Ricci の微分は零です。
 <!-- solution-end -->
 
 <a id="ex-rfl4-a04"></a>
@@ -386,7 +386,7 @@ $$
 Euclid 平面で $\xi=(2,0)$、$H=\begin{pmatrix}3&1\\1&-2\end{pmatrix}$ とする。$S_g(\xi)H$ と核成分を求めよ。
 
 <!-- solution-start -->
-$q=4$、$T=(-2)$ です。[主記号と核の定理](#thm-rfl4-symbol)のブロック表示から
+$q=4$、$T=(-2)$ です。[Ricci フロー線形化の主記号と核](#thm-rfl4-symbol)のブロック表示から
 
 $$
 S_g(\xi)H=-4\begin{pmatrix}-2&0\\0&-2\end{pmatrix}
@@ -505,7 +505,7 @@ $$
 から $H(t)$ を求めよ。また消えない成分が実際にベクトル場から生じることを確認せよ。
 
 <!-- solution-start -->
-平坦背景なので接続係数は零で、線形化は二階偏微分だけです。$\cos(kx^1)$ の二階微分は $-k^2\cos(kx^1)$、他の方向の微分は零です。従って [主記号と核の定理](#thm-rfl4-symbol)を用いると振幅の方程式は $H'=S_g(\xi)H$ です。余弦が1になる点で両辺を比較すれば振幅の等式が従います。
+平坦背景なので接続係数は零で、線形化は二階偏微分だけです。$\cos(kx^1)$ の二階微分は $-k^2\cos(kx^1)$、他の方向の微分は零です。従って [Ricci フロー線形化の主記号と核](#thm-rfl4-symbol)を用いると振幅の方程式は $H'=S_g(\xi)H$ です。余弦が1になる点で両辺を比較すれば振幅の等式が従います。
 
 下右ブロックは
 
