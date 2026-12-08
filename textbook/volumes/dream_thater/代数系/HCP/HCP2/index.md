@@ -56,7 +56,7 @@ $$
 2\pi i\ell'(z)=\frac1z.
 $$
 
-単位円を $\gamma(t)=e^{it}$（$0\le t\le 2\pi$）で正向きに一周する。線積分では $z=\gamma(t)$、$dz=\gamma'(t)dt=ie^{it}dt$ と置く。連鎖律より
+単位円を $\gamma(t)=e^{it}$（$0\le t\le 2\pi$）で正向きに一周する。線積分では $z=\gamma(t)$ と置き、実変数 $t$ での導関数 $\gamma'(t)=ie^{it}$ によって $dz=\gamma'(t)dt$ と変換する。連鎖律より
 
 $$
 \frac{d}{dt}\ell(\gamma(t))=\ell'(\gamma(t))\gamma'(t).
@@ -208,7 +208,7 @@ $$
 
 $M=\mathbb{CP}^1$ の二つのチャート $U_S=\{S\ne0\}$、$U_T=\{T\ne0\}$ に $z=T/S$、$w=S/T$ を置く。重なりで $w=1/z$。線束 $L$ がこの二つのチャート上で正則枠を持ち、$e_T=e_S g(z)$ とする。
 
-複素向きは $z=x+iy$ の実座標 $(x,y)$ の順序で定める。この向きでの基本類を $[M]\in H_2(M;\mathbb Z)$ と書き、$\langle c_1(L),[M]\rangle$ は整数コホモロジー類を基本類に評価する第一Chern数である。円周 $|z|=1$ を反時計回りに回ったとき、非零の複素数 $g(z)$ を $g(z)/|g(z)|$ に正規化すると円周上のループになる。その[円周ループの巻き数](../../../幾何系/ATOP/ATOP6/index.md#def-atop6-winding-number)は、原点の周りを正味何周するかを表す。経路上で複素対数を連続に持ち上げると実部は始点と終点で一致するため、その差を $2\pi i$ で割った値は位相的な持上げの端点差と一致する。全円周に単一の対数があるとは仮定しない。具体的に $e^{b(t)}=g(e^{it})$ となる連続な持ち上げ $b(t)$ を区間 $[0,2\pi]$ 上で選ぶと、局所対数と定数だけ異なるため滑らかであり、
+複素向きは $z=x+iy$ の実座標 $(x,y)$ の順序で定める。この向きでの基本類（[複素射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)で用いた向き）を $[M]\in H_2(M;\mathbb Z)$ と書き、$\langle c_1(L),[M]\rangle$ は整数コホモロジー類を基本類に評価する第一Chern数である。円周 $|z|=1$ を反時計回りに回ったとき、非零の複素数 $g(z)$ を $g(z)/|g(z)|$ に正規化すると円周上のループになる。その[円周ループの巻き数](../../../幾何系/ATOP/ATOP6/index.md#def-atop6-winding-number)は、原点の周りを正味何周するかを表す。経路上で複素対数を連続に持ち上げると実部は始点と終点で一致するため、その差を $2\pi i$ で割った値は位相的な持上げの端点差と一致する。全円周に単一の対数があるとは仮定しない。具体的に $e^{b(t)}=g(e^{it})$ となる連続な持ち上げ $b(t)$ を区間 $[0,2\pi]$ 上で選ぶと、局所対数と定数だけ異なるため滑らかであり、
 
 $$
 b'(t)=\frac{g'(e^{it})}{g(e^{it})}ie^{it}.
@@ -364,7 +364,7 @@ $$
 \frac1{2\pi i}\int_{|z|=1}\frac{-7}{z}\,dz=-7.
 $$
 
-第一Chern類の加法性で $-2-5=-7$ と計算しても一致する。
+[整数第一Chern類の局所構成](../../../幾何系/KAH/KAH1-12/index.md#def-kah1-12-integral-first-chern)を用いた第3節の加法性で $-2-5=-7$ と計算しても一致する。
 <!-- solution-end -->
 
 ### Level B
@@ -415,7 +415,7 @@ $$
 
 [第一Chern類の存在障害と逆像](#prop-hcp2-obstruction-fibers)で $\operatorname{im}c_1=\ker\iota_2$ なので、条件を満たす $\alpha$ には少なくとも一つの逆像 $L$ がある。二つの逆像 $L,L'$ を取ると $c_1(L'\otimes L^\vee)=\alpha-\alpha=0$。仮定により $H^1(M,\mathcal O_M)/\operatorname{im}\iota_1=0$ だから $\ker c_1=0$。従って $L'\otimes L^\vee$ は自明束で $L'\simeq L$。
 
-$H^2(M,\mathcal O_M)=0$ だけなら右側の核が整数二次群の全体となるため全射性は出るが、左側の商群が零とは限らない。例えば[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)と自明束は異なる逆像を与える。実際、複素次元1のこのトーラスには[曲線上のDolbeault解消](../../CAG/CAG1-12/index.md#prop-cag1-12-dolbeault-resolution) $0\to\mathcal O_M\to\mathcal A^{0,0}_M\to\mathcal A^{0,1}_M\to0$ がある。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)から $H^1(M,\mathcal A^{0,1}_M)=H^2(M,\mathcal A^{0,0}_M)=0$ であり、長完全列のこれらの間に挟まれた $H^2(M,\mathcal O_M)$ も零となる。従ってこの例は全射だが単射ではない。
+$H^2(M,\mathcal O_M)=0$ だけなら右側の核が整数二次群の全体となるため全射性は出るが、左側の商群が零とは限らない。例えば[複素トーラスの正則非自明な滑らか自明束](../../CAG/CAG1-10/index.md#prop-cag1-10-flat-torus)と自明束は異なる逆像を与える。実際、複素次元1のこのトーラスには[曲線上のDolbeault解消](../../CAG/CAG1-12/index.md#prop-cag1-12-dolbeault-resolution) $0\to\mathcal O_M\to\mathcal A^{0,0}_M\to\mathcal A^{0,1}_M\to0$ がある。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)から $H^1(M,\mathcal A^{0,1}_M)=H^2(M,\mathcal A^{0,0}_M)=0$ であり、[長完全列](../../AG/AG3-08/index.md#thm-ag3-08-long-exact)のこれらの間に挟まれた $H^2(M,\mathcal O_M)$ も零となる。従ってこの例は全射だが単射ではない。
 <!-- solution-end -->
 
 <a id="ex-hcp2-b3"></a>
@@ -435,7 +435,13 @@ $$
 \frac{g'}g=\frac4z+1-\frac1{z^2}.
 $$
 
-積の微分で $g'=4z^3e^{z+1/z}+z^4e^{z+1/z}(1-z^{-2})$、$g\ne0$ で割った式である。後ろ二項は $\mathbb C^\times$ 上の一価正則関数 $z+1/z$ の導関数なので、円周上で連鎖律と微積分学の基本定理を使えば始点と終点の値の差となり、積分は零。第一項の積分は $8\pi i$ だから、$2\pi i$ で割ると4である。
+積と合成関数の微分で
+
+$$
+g'=4z^3e^{z+1/z}+z^4e^{z+1/z}(1-z^{-2}).
+$$
+
+これを $g\ne0$ で割った式である。後ろ二項は $\mathbb C^\times$ 上の一価正則関数 $z+1/z$ の導関数なので、円周上で連鎖律と微積分学の基本定理を使えば始点と終点の値の差となり、積分は零。第一項の積分は $8\pi i$ だから、$2\pi i$ で割ると4である。
 
 [枠変更の遷移則](../../../幾何系/CM/CM2-06/index.md#prop-cm2-06-frame-change)に従って $u_S=e^z$、$u_T=e^{-w}$ とする。どちらも各チャート全体で正則かつ非零。$w=1/z$ を用いると
 
