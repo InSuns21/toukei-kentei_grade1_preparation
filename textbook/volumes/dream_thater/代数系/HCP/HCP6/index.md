@@ -102,6 +102,14 @@ $$
 
 この像が本当に非退化な格子となることは第5節で証明する。まず像の要素を判定する方法を求める。
 
+<!-- definition-example-start: def-hcp6-picard-lattice -->
+**定義の確認（非常に一般の四次曲面）。** 第4節で明記する外部入力により、滑らかな非常に一般の四次曲面では超平面線束の類がPicard群を生成する。超平面類を $h$ とすると、二つの一般超平面との交わりは4点だから $I(h,h)=4$ である。
+
+従って $h$ は無限位数であり、第一Chern類の像は自由階数1の群 $\mathbb Z h$ になる。二つの元に制限した交叉形式は $I(mh,nh)=4mn$ であり、交叉行列 $(4)$ は非退化である。
+
+以上からこの曲面のPicard格子は階数1の偶格子であり、Picard数は1である。Hodge数20との比較は第4節で行う。
+<!-- definition-example-end -->
+
 <a id="thm-hcp6-picard-hodge"></a>
 
 <!-- formal-statement-start -->
@@ -244,6 +252,18 @@ $$
 <!-- formal-statement-end -->
 
 例えば $U$ で $h=e+2f$ とすれば $I(ae+bf,h)=2a+b$ なので、$\mathbb Z h$ の直交補は $\mathbb Z(e-2f)$ である。平方は $-4$ で非退化であり、これは直交補を整数方程式から取り出す手順の小さな模型である。
+
+<!-- definition-example-start: def-hcp6-transcendental-lattice -->
+**定義の確認（Picard数1の四次曲面）。** 第4節の非常に一般の四次曲面を取り、Picard格子の生成元を $h$ とする。任意の整数二次類 $t$ に対し、全ての整数 $m$ について $I(t,mh)=mI(t,h)$ となる。
+
+従って $t$ が超越格子に属することと $I(t,h)=0$ は同値である。例えば整数二次類 $a$ に対して $t=4a-I(a,h)h$ は整数二次類であり、
+
+$$
+I(t,h)=4I(a,h)-I(a,h)I(h,h)=0
+$$
+
+となるから超越格子に入る。一方 $I(h,h)=4$ なので $h$ 自身は入らない。ここでは定義の全称条件を一つの整数方程式に帰着した。階数と非退化性は次の命題で求める。
+<!-- definition-example-end -->
 
 <a id="prop-hcp6-transcendental-signature"></a>
 
