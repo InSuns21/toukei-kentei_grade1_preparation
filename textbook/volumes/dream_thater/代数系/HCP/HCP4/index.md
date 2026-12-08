@@ -199,7 +199,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（四次元の中央Hodge類の分解）**
-> $X$ を滑らかな連結複素射影四次元多様体とし、$L$ を射影埋込みから得た超平面類のcup積作用とする。$P^4_{\mathbb Q}$ を上記の核とすると
+> $X$ を滑らかな連結複素射影四次元多様体とし、$L$ を射影埋込みから得た超平面類のcup積作用とする。$M=X^{\mathrm{an}}$ とし、$P^4_{\mathbb Q}=\ker(L:H^4(X;\mathbb Q)\to H^6(X;\mathbb Q))$ とすると
 
 $$
 \operatorname{Hdg}^2(X)
@@ -207,7 +207,7 @@ $$
 \oplus(P^4_{\mathbb Q}\cap H^{2,2}(M)).
 $$
 
-> 左の直和成分は代数的サイクル類である。従って余次元2の有理Hodge予想は、右の原始成分のすべてが代数的サイクル類であることと同値である。
+> 第一の直和成分の全ての元は代数的サイクル類である。従って余次元2の有理Hodge予想は、第二の原始成分のすべてが代数的サイクル類であることと同値である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -234,7 +234,7 @@ $$
 [余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)により $\alpha=\operatorname{cl}_{\mathbb Q}(z)$ と書け、[サイクル類写像の積との両立](../../CYC/CYC10/index.md#thm-cyc10-ring-map)で $L\alpha=\operatorname{cl}_{\mathbb Q}(Dz)$。原始成分もすべて代数的なら両者の和は代数的である。逆に全Hodge類が代数的なら原始成分も当然代数的である。
 <!-- proof-end -->
 
-原始成分が存在すること自体は反例ではない。例えば $X=\mathbb P^2\times\mathbb P^2$ で二因子の超平面類を $u,v$ とする。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と有理係数のKünneth同型により $u^3=v^3=0$、四次群の基底は $u^2,uv,v^2$ となる。Segre埋込みの超平面束は $\mathcal O(1,1)$ なので $h=u+v$。積を展開すると
+原始成分が存在すること自体は反例ではない。例えば $X=\mathbb P^2\times\mathbb P^2$ で二因子の超平面類を $u,v$ とする。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と[有限型コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)の有理係数版により $u^3=v^3=0$、四次群の基底は $u^2,uv,v^2$ となる。Segre埋込みは二因子の斉次座標の積を座標に取るので、超平面束は両因子の超平面束の引き戻しのテンソル積になる。第一Chern類の加法性から $h=u+v$。積を展開すると
 
 $$
 (u+v)(u^2-uv+v^2)=u^3+v^3=0.
