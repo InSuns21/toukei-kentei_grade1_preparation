@@ -31,7 +31,7 @@ $$
 <!-- definition-example-start: def-rfl5-deturck-vector -->
 **定義の確認**：平面の座標 $(x,y)$ で $g=e^{2x}dx^2+dy^2$、$\bar g=dx^2+dy^2$ とします。$g$ の二次形式は $e^{2x}u^2+v^2$ で非零ベクトルに対して正、背景も正定値です。
 
-[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)に $g_{11}=e^{2x}$、$g_{22}=1$、$g_{12}=0$ を代入します。唯一の非零成分は
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel)に $g_{11}=e^{2x}$、$g_{22}=1$、$g_{12}=0$ を代入します。唯一の非零成分は
 
 $$
 \Gamma^1_{11}=\tfrac12 e^{-2x}\partial_x e^{2x}=1.
@@ -42,7 +42,7 @@ $$
 
 以後、$W$ はこの符号で固定します。文献によっては接続差の順序を逆にすることがあるので、方程式に加える Lie 微分の符号と組にして読む必要があります。
 
-## 3. 修正した方程式
+## 3. Lie 微分を加えた方程式
 
 前講の [微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation)によると、ベクトル場 $X$ が作る無限小の座標変換は $\mathcal L_Xg$ です。$W$ は $g$ の一階微分を含むので、$\mathcal L_Wg$ には計量の二階微分が現れます。これで Ricci フローの余分な二階微分項を相殺します。
 
@@ -100,7 +100,7 @@ DW_g[h]^k=-h^{ab}A^k_{ab}
 +g^{ab}D\Gamma_g[h]^k_{ab}.
 $$
 
-第一項は [逆計量の変分](../RFL2/index.md#prop-rfl2-inverse-variation) によるもので、$h^{ab}=g^{ai}g^{bj}h_{ij}$ です。第二項へ [接続変分公式](../RFL2/index.md#prop-rfl2-connection-variation) を代入します。
+第一項は [Riemann 逆計量の時間微分](../RFL2/index.md#prop-rfl2-inverse-variation) によるもので、$h^{ab}=g^{ai}g^{bj}h_{ij}$ です。第二項へ [Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation) を代入します。
 
 $$
 g^{ab}D\Gamma_g[h]^k_{ab}
@@ -123,7 +123,7 @@ D(\mathcal L_{W(g,\bar g)}g)[h]
 =\mathcal L_{DW_g[h]}g+\mathcal L_Wh.
 $$
 
-右辺第二項は $h$ の一階以下です。第一項に [計量の Lie 微分公式](../RFL4/index.md#prop-rfl4-metric-lie-variation) を使うと、二階部分は
+右辺第二項は $h$ の一階以下です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) を右辺第一項へ適用します。二階部分は
 
 $$
 \begin{gathered}
@@ -269,7 +269,7 @@ $$
 
 もし $\dot\phi_t=+W\circ\phi_t$ を選ぶと余分な項は消えず、引き戻しの内部に $2\mathcal L_Wg$ が残ります。背景の符号の約束と ODE の符号をセットで確認することが重要です。
 
-復元定理は修正方程式の解と微分同相族が存在する場合の主張です。閉多様体では滑らかな時間依存ベクトル場の流れを構成できることが次講の復元の入力になります。非コンパクトな多様体では、点ごとの局所流れがあることから全多様体で同じ時間区間の微分同相があるとは直ちにはいえません。
+復元定理は修正方程式の解と微分同相族が存在する場合の主張です。閉多様体での流れの構成は次講で扱います。非コンパクトな多様体では、点ごとの局所流れがあることから全多様体で同じ時間区間の微分同相があるとは直ちにはいえません。
 
 ## 6. 演習
 
@@ -281,7 +281,7 @@ $$
 $\mathbb R^2$ で $g=2dx^2+3dy^2$、$\bar g=dx^2+dy^2$ とする。$W$ を求め、時間一定の $g$ が Ricci–DeTurck フローの解であることを確認せよ。
 
 <!-- solution-start -->
-対角成分がともに正であるため正定値です。逆計量は $\operatorname{diag}(1/2,1/3)$ です。両計量は成分が定数であるため [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の全微分項は零です。[DeTurck ベクトル場](#def-rfl5-deturck-vector) は $W^k=g^{ab}(0-0)=0$ です。曲率も接続係数の微分と積がともに零となるので零です。従って [Ricci–DeTurck フロー](#def-rfl5-ricci-deturck) の右辺は零で、時間一定の左辺と一致します。
+対角成分がともに正であるため正定値です。逆計量は $\operatorname{diag}(1/2,1/3)$ です。両計量は成分が定数であるため [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の全微分項は零です。[DeTurck ベクトル場](#def-rfl5-deturck-vector) は $W^k=g^{ab}(0-0)=0$ です。曲率も接続係数の微分と積がともに零となるので零です。従って [Ricci–DeTurck フロー](#def-rfl5-ricci-deturck) の右辺は零で、時間一定の左辺と一致します。
 <!-- solution-end -->
 
 <a id="ex-rfl5-a02"></a>
@@ -292,7 +292,7 @@ $\mathbb R^2$ で $g=2dx^2+3dy^2$、$\bar g=dx^2+dy^2$ とする。$W$ を求め
 $\mathbb R^2$ で $g=dx^2+dy^2$、$\bar g=e^{2x}dx^2+dy^2$ とする。$W$ を計算せよ。
 
 <!-- solution-start -->
-二つの計量は正定値です。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) で $g$ の係数は全て零、背景では
+二つの計量は正定値です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) で $g$ の係数は全て零、背景では
 
 $$
 \bar\Gamma^1_{11}=\tfrac12 e^{-2x}(2e^{2x})=1
@@ -345,7 +345,7 @@ $$
 Euclid 平面で $h=\mathcal L_X\delta$、$X=\sin(2x)\partial_y$ とする。元の Ricci フローと Ricci–DeTurck フローの線形化で、この初期変分がどう発展するか求めよ。
 
 <!-- solution-start -->
-[計量の Lie 微分公式](../RFL4/index.md#prop-rfl4-metric-lie-variation) より $h_{11}=h_{22}=0$、$h_{12}=h_{21}=2\cos(2x)$ です。$\xi=(2,0)$、振幅 $H_0=\begin{pmatrix}0&2\\2&0\end{pmatrix}$ は下右成分が零であり、[Ricci フロー線形化の主記号と核](../RFL4/index.md#thm-rfl4-symbol) によって核に属します。平坦背景の線形化には低階項がないので元のフローの振幅は $H'=0$、従って $H(t)=H_0$ です。
+[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) より $h_{11}=h_{22}=0$、$h_{12}=h_{21}=2\cos(2x)$ です。$\xi=(2,0)$、振幅 $H_0=\begin{pmatrix}0&2\\2&0\end{pmatrix}$ は下右成分が零であり、[Ricci フロー線形化の主記号と核](../RFL4/index.md#thm-rfl4-symbol) によって核に属します。平坦背景の線形化には低階項がないので元のフローの振幅は $H'=0$、従って $H(t)=H_0$ です。
 
 一方、[Ricci–DeTurck 作用素の主部](#thm-rfl5-strict-parabolic) に平坦背景を代入すると熱方程式型で、$q=4$ です。振幅は $H'=-4H$ を満たします。積分因子 $e^{4t}$ を掛けると $(e^{4t}H)'=0$ となり、
 
@@ -364,7 +364,7 @@ $$
 Euclid $n$ 次元空間で $g_s=\delta+sf\delta$（局所的に正定値）、$\bar g=\delta$ とする。滑らかな関数 $f$ に対して $DW_\delta[f\delta]$ と Lie 微分の変分を求め、Ricci 項と合計せよ。
 
 <!-- solution-start -->
-平坦背景では接続差は零です。[接続変分公式](../RFL2/index.md#prop-rfl2-connection-variation) に $h=f\delta$ を入れて縮約すると、
+平坦背景では接続差は零です。[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation) に $h=f\delta$ を入れて縮約すると、
 
 $$
 \begin{gathered}
@@ -375,7 +375,7 @@ DW_\delta[h]^k
 \end{gathered}
 $$
 
-第一・第二項はそれぞれ $\partial_k f$、第三項は $-n\partial_k f$ を与えます。背景で $W=0$ なので $\mathcal L_Wh$ は零です。[計量の Lie 微分公式](../RFL4/index.md#prop-rfl4-metric-lie-variation) から残る変分は
+第一・第二項はそれぞれ $\partial_k f$、第三項は $-n\partial_k f$ を与えます。背景で $W=0$ なので $\mathcal L_Wh$ は零です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) から残る変分は
 
 $$
 (D\mathcal L_Wg[h])_{ij}=(2-n)\partial_i\partial_j f.
@@ -420,13 +420,13 @@ $q>0$ であり、振幅は $H'=qH$、すなわち $H(t)=e^{qt}H(0)$ と増大�
 2. 負の DeTurck ベクトル場の流れを計算し、引き戻した計量が時間一定になることを示せ。
 
 <!-- solution-start -->
-分母が正の領域では $a>0$ で計量は正定値です。逆計量は $\operatorname{diag}(1/a,1)$ です。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) によれば非零になり得るのは
+分母が正の領域では $a>0$ で計量は正定値です。逆計量は $\operatorname{diag}(1/a,1)$ です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) によれば非零になり得るのは
 
 $$
 \Gamma^1_{11}=\frac{\partial_x a}{2a}
 $$
 
-だけです。$y$ 方向の接続係数は全て零、残る係数は $y$ に依存しません。曲率作用素は座標基底について $R(\partial_x,\partial_y)$ を調べれば足り、この二つのベクトルの括弧は零です。$\nabla_{\partial_y}\partial_x=\nabla_{\partial_x}\partial_y=\nabla_{\partial_y}\partial_y=0$ なので、$\partial_x,\partial_y$ のいずれを入力しても二重共変微分の差が零になります。特に $\nabla_{\partial_y}(\Gamma^1_{11}\partial_x)=0$ です。従って曲率、Ricci 曲率は零です。
+だけです。$y$ 方向の接続係数は全て零、残る係数は $y$ に依存しません。[曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) は座標基底について $R(\partial_x,\partial_y)$ を調べれば足り、この二つのベクトルの括弧は零です。$\nabla_{\partial_y}\partial_x=\nabla_{\partial_x}\partial_y=\nabla_{\partial_y}\partial_y=0$ なので、$\partial_x,\partial_y$ のいずれを入力しても二重共変微分の差が零になります。特に $\nabla_{\partial_y}(\Gamma^1_{11}\partial_x)=0$ です。従って曲率、Ricci 曲率は零です。
 
 背景の係数は零なので [DeTurck ベクトル場](#def-rfl5-deturck-vector) は
 
@@ -434,7 +434,7 @@ $$
 W^1=\frac{\partial_x a}{2a^2},\qquad W^2=0.
 $$
 
-分母を微分すると $\partial_x a=2a^2$、$\partial_t a=2a^2$ です。よって $W=\partial_x$ は一定です。[計量の Lie 微分公式](../RFL4/index.md#prop-rfl4-metric-lie-variation) の座標表示から、$W$ の成分の微分が零なので $\mathcal L_Wg=(\partial_x a)dx^2$ です。これは $\partial_tg=(\partial_t a)dx^2$ と一致します。従って修正方程式を満たします。
+分母を微分すると $\partial_x a=2a^2$、$\partial_t a=2a^2$ です。よって $W=\partial_x$ は一定です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) の座標表示から、$W$ の成分の微分が零なので $\mathcal L_Wg=(\partial_x a)dx^2$ です。これは $\partial_tg=(\partial_t a)dx^2$ と一致します。従って修正方程式を満たします。
 
 次に [DeTurck 復元](#thm-rfl5-pullback) の ODE は $\dot\phi_t^1=-1$、$\dot\phi_t^2=0$、$\phi_0(x,y)=(x,y)$ です。積分して $\phi_t(x,y)=(x-t,y)$ となります。例えば $|x|<1/2,\ 0\le t<1/2$ なら写像先も計量の定義域内です。逆写像は $(u,v)\mapsto(u+t,v)$ で、時間ごとの局所微分同相です。
 
