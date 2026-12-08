@@ -1,0 +1,31 @@
+id: "RHP8"
+title: "レムニスケートの具体計算"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP7, EC3]
+official_scope: []
+learning_objectives:
+  - レムニスケート積分の逆関数と正方格子上の複素乗法を対応させる
+  - 微分値の整数性とGaussian格子モーメントの規格化を導出する
+  - 最近接極からTaylor係数の大きさを評価する
+  - 惰性素数での逆積分合同式から整係数座標変換と付値下界を証明する
+  - 素数ごとの利得と絶対値の評価を対数会計で結び付ける
+definitions:
+  - { id: RHP8-DEF-01, name: "レムニスケート正弦" }
+  - { id: RHP8-DEF-02, name: "Hurwitz級数" }
+  - { id: RHP8-DEF-03, name: "Gaussian格子のtheta級数とモーメント" }
+theorems:
+  - { id: RHP8-THM-01, name: "レムニスケート正弦の極と対称性" }
+  - { id: RHP8-THM-02, name: "Hurwitz級数の演算閉性" }
+  - { id: RHP8-THM-03, name: "レムニスケート微分値の整数性" }
+  - { id: RHP8-THM-04, name: "Gaussian格子モーメントの規格化" }
+  - { id: RHP8-THM-05, name: "最短極によるレムニスケート係数の評価" }
+  - { id: RHP8-THM-06, name: "レムニスケート逆積分の合同式" }
+  - { id: RHP8-THM-07, name: "レムニスケートの整係数座標変換" }
+  - { id: RHP8-THM-08, name: "惰性素数でのレムニスケート微分値の下界" }
+canonical_examples: ["四次曲線から三次曲線への変換", "微分値A5とA9", "正方格子のthetaモーメント", "惰性素数3での座標変換と付値"]
+problem_patterns: [RHP8-A1, RHP8-A2, RHP8-A3, RHP8-A4, RHP8-B1, RHP8-B2, RHP8-B3, RHP8-B4, RHP8-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
