@@ -4,11 +4,16 @@ coverage: complete
 prerequisites: [BSD2, ANF9]
 forward_references: []
 concepts:
+  - id: number-theory.rational-product-formula
+    name: 有理数の積公式
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.p-adic-absolute-value]
   - id: elliptic-curve.projective-height-local-sum
     name: 有理射影高さの素点分解
     kind: proposition
     introduction: formal
-    requires: [elliptic-curve.rational-log-height, number-theory.p-adic-absolute-value]
+    requires: [elliptic-curve.rational-log-height, number-theory.rational-product-formula]
   - id: elliptic-curve.local-doubling-error
     name: 素点別倍加誤差の有界性
     kind: lemma
