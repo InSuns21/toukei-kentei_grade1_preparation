@@ -15,7 +15,7 @@ chapters:
     title: "指数完全列・Picard群・第一Chern類"
   - id: HCP3
     path: textbook/volumes/dream_thater/代数系/HCP/HCP3
-    status: planned
+    status: completed
     title: "Lefschetz (1,1)定理：指数列・Hodge分解・GAGAで閉じる"
   - id: HCP4
     path: textbook/volumes/dream_thater/代数系/HCP/HCP4
