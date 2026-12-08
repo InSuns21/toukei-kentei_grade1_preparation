@@ -356,7 +356,7 @@ F(\lambda_\gamma)(\omega)
 =\int_{S_*\gamma}\omega,
 $$
 
-ここで $\lambda_\gamma\in\Lambda_C$ は周期積分による像である。従って $F(\Lambda_C)\subseteq\Lambda_D$ であり、商への写像
+ここで $\lambda_\gamma\in\Lambda_C$ は正則形式の積分で定めた像である。従って $F(\Lambda_C)\subseteq\Lambda_D$ であり、商への写像
 
 $$
 \varphi:J(C)\to J(D),\qquad [z]\mapsto[F(z)]
