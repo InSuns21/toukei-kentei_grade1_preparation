@@ -23,7 +23,7 @@ chapters:
     title: "最小Weierstrassモデル・Kodaira型・Tate algorithmの例"
   - id: BSD5
     path: textbook/volumes/dream_thater/代数系/BSD/BSD5
-    status: planned
+    status: completed
     title: "Néronモデル・成分群・Tamagawa数"
   - id: BSD6
     path: textbook/volumes/dream_thater/代数系/BSD/BSD6
