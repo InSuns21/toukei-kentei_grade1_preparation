@@ -42,7 +42,7 @@ $$
 存在・最小正則モデルの構成・滑らかな部分との同型は外部定理として用います。出典は Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (1994), Chapter IV, §§5–6（特に Theorem 6.1）、および [Snowden, Lecture 9: Néron models, Néron models of elliptic curves](https://public.websites.umich.edu/asnowden/teaching/2013/679/L09.html) です。ここでは特異点解消を最初から構成せず、得られたモデルの写像性質と成分から点の指数を導きます。
 
 <!-- definition-example-start: def-bsd5-neron-model -->
-**定義の確認**。$p=5$、$E:y^2=x^3+x+1$ を取ります。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)から $\Delta=-16(4+27)=-496$ は5の単元です。[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)によりこの式は最小で、特殊ファイバーも滑らかな射影三次曲線です。従ってこの良い還元モデルは最小正則固有モデルでもあり、[Néronモデルと正則モデルの定理](#thm-bsd5-neron-existence)より $\mathcal N=\mathcal W$ と取れます。滑らかさ・分離性・有限型・群構造を持ち、任意の滑らかな $T/R$ に対する延長の存在一意性は同定に使った引用定理が保証します。例えば $T=\operatorname{Spec}R$、$K$ 上の点 $(0,1)$ の延長は整座標 $(0,1)$ を持ち、還元は $(0,1)\in E(k)$ です。
+**定義の確認**。$p=5$、$E:y^2=x^3+x+1$ を取ります。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)から $\Delta=-16(4+27)=-496$ は5の単元です。[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)によりこの式は最小で、特殊ファイバーも滑らかな射影三次曲線です。従ってこの良い還元モデルは最小正則固有モデルでもあり、[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)より $\mathcal N=\mathcal W$ と取れます。滑らかさ・分離性・有限型・群構造を持ち、任意の滑らかな $T/R$ に対する延長の存在一意性は同定に使った引用定理が保証します。例えば $T=\operatorname{Spec}R$、$K$ 上の点 $(0,1)$ の延長は整座標 $(0,1)$ を持ち、還元は $(0,1)\in E(k)$ です。
 <!-- definition-example-end -->
 
 ## 2. 延長の一意性から二つの点群を得る
@@ -79,7 +79,7 @@ $$
 
 $T=\operatorname{Spec}R$ は恒等射により滑らかな $R$ スキームで、$T_K=\operatorname{Spec}K$ です。従って写像性質の両辺は $\mathcal N(R)$ と $E(K)$ になります。群演算は制限と可換なのでこの全単射は群同型です。
 
-[Néronモデルと正則モデルの定理](#thm-bsd5-neron-existence)より $\mathcal N^0=\mathcal W^{\rm sm}$ と同定できます。$\mathcal W$ の切断の一般点は既に滑らかなので、その切断が $\mathcal W^{\rm sm}$ へ入ることと特殊点で非特異部分へ入ることは同値です。後者が [局所Tamagawa数](../BSD1/index.md#def-bsd1-tamagawa) の $E_0(K)$ の条件であるため、第二の同型が従います。
+[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)より $\mathcal N^0=\mathcal W^{\rm sm}$ と同定できます。$\mathcal W$ の切断の一般点は既に滑らかなので、その切断が $\mathcal W^{\rm sm}$ へ入ることと特殊点で非特異部分へ入ることは同値です。後者が [局所Tamagawa数](../BSD1/index.md#def-bsd1-tamagawa) の $E_0(K)$ の条件であるため、第二の同型が従います。
 <!-- proof-end -->
 
 ## 3. 成分の集合に群構造を入れる
@@ -213,7 +213,7 @@ Frobeniusは恒等成分を固定します。節点の二方向を保つか交�
 <!-- proof-start -->
 ### 証明
 
-[乗法的還元の幾何学的成分群](#thm-bsd5-multiplicative-components)を使います。$n\ge3$ とします。原点 $O$ の整切断の還元は $k$ 上の点なので恒等成分 $0$ が固定されます。Frobeniusは成分の交差関係を保ちます。[乗法的還元・分裂性の定義](../../EC/EC9/index.md#def-ec9-reduction-types)より、分裂の場合は二方向がそれぞれ固定され、非分裂の場合は二方向が交換されます。従って $F(1)$ はそれぞれ $1$ と $n-1$ です。
+[乗法的還元の幾何学的成分群](#thm-bsd5-multiplicative-components)を使います。$n\ge3$ とします。原点 $O$ の整切断の還元は $k$ 上の点なので恒等成分 $0$ が固定されます。Frobeniusは成分の交差関係を保ちます。[乗法的還元・加法的還元・分裂性](../../EC/EC9/index.md#def-ec9-reduction-types)より、分裂の場合は二方向がそれぞれ固定され、非分裂の場合は二方向が交換されます。従って $F(1)$ はそれぞれ $1$ と $n-1$ です。
 
 $F$ は成分群の群自己同型であり、$1$ は生成元なので全ての $i$ に対し $F(i)=iF(1)$、すなわち $F(i)=i$ または $F(i)=-i$ です。$n=1,2$ では巡回群の自己同型は恒等写像だけで、負号写像も恒等写像に一致します。従って同じ式を使えます。
 
@@ -264,9 +264,9 @@ $4r^3$ は5の単元なので $v(\Delta)=n$ です。$A$ は単元だから[短�
 
 ### 4.2 加法的還元ではどうなるか
 
-$p=5$ の $y^2=x^3+5$ は $\Delta=-16\cdot27\cdot25$、$c_4=0$ で、指数2の最小モデルです。[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)によれば $II$ 型。最小正則モデルの特殊ファイバーは尖点を持つ一成分で、滑らかな開部分は幾何学的に連結です。[Néronモデルと正則モデルの定理](#thm-bsd5-neron-existence)から成分群は一元群、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_5=1$ です。
+$p=5$ の $y^2=x^3+5$ は $\Delta=-16\cdot27\cdot25$、$c_4=0$ で、指数2の最小モデルです。[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)によれば $II$ 型。最小正則モデルの特殊ファイバーは尖点を持つ一成分で、滑らかな開部分は幾何学的に連結です。[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)から成分群は一元群、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_5=1$ です。
 
-加法的還元全般に乗法的還元の公式を適用してはいけません。星付き型では重複度もあり、単純な環状配置ではありません。一般の成分の分裂判定にはTate algorithmの成分構成が必要です。
+[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa) の仮定は乗法的還元です。加法的還元はこの仮定を満たしません。星付き型では重複度もあり、単純な環状配置ではありません。一般の成分の分裂判定にはTate algorithmの成分構成が必要です。
 
 ## 5. 演習
 
@@ -293,7 +293,7 @@ $E/\mathbb Q_7:y^2=x^3-x$ の $c_7$ を求めよ。
 <!-- solution-start -->
 ### 詳細解答
 
-[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)より $\Delta=-16(4(-1)^3)=64$。$7\nmid64$ なので[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)から良い還元である。[Néronモデルと正則モデルの定理](#thm-bsd5-neron-existence)により特殊ファイバーは滑らかな楕円曲線で幾何学的連結。よって[Néron成分群](#def-bsd5-component-group)は一元群であり、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_7=1$。
+[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)より $\Delta=-16(4(-1)^3)=64$。$7\nmid64$ なので[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)から良い還元である。[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)により特殊ファイバーは滑らかな楕円曲線で幾何学的連結。よって[Néron成分群](#def-bsd5-component-group)は一元群であり、[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)から $c_7=1$。
 <!-- solution-end -->
 
 ### A3. 固定点の列挙
@@ -352,7 +352,7 @@ $P$ が特殊ファイバーのあるFrobenius固定成分上の幾何学的点�
 <!-- solution-start -->
 ### 詳細解答
 
-成分が固定されるので $F(P)$ と $P$ は同じ剰余類に属し、$D=F(P)-P\in H(\bar k)$。[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)の証明で用いたLangの定理から $F(Q)-Q=D$ と取れる。すると $F(P-Q)=P+D-(Q+D)=P-Q$。$P-Q$ の成分は $P$ と同じで、[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)より $k$ 上の点である。
+成分が固定されるので $F(P)$ と $P$ は同じ剰余類に属し、$D=F(P)-P\in H(\bar k)$。[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components) の証明と同じように、恒等成分 $H$ にLangの定理を適用する。$Q\in H(\bar k)$ を $F(Q)-Q=D$ が成立するように選べる。すると $F(P-Q)=P+D-(Q+D)=P-Q$。$P-Q$ の成分は $P$ と同じで、[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)より $k$ 上の点である。
 
 二つの $k$ 上の点を離散的に並べて加法を法2で定めた定数群 $\mathbb Z/2\mathbb Z$ では $F$ は恒等だから $F(Q)-Q=0$ で、$D=1$ を作れない。この群は幾何学的に二成分を持ち、Langの定理の連結性を満たしていない。
 <!-- solution-end -->
