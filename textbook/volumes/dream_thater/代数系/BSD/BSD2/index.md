@@ -297,7 +297,7 @@ $$
 
 $$
 2^jP\pm 2^jQ=2^j(P\pm Q).
-$
+$$
 
 式を $4^j$ で割ると誤差は $K_E4^{-j}$ 以下になります。四つの高さの項はそれぞれ[正規高さの定義](../../EC/EC5/index.md#def-ec5-canonical-height)から $H=2\widehat h$ に対応する極限に収束します。従って $j\to\infty$ で平行四辺形則が従います。
 
