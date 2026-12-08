@@ -122,7 +122,7 @@ $$
 
 ### 2.1 丸い球面はいつ消滅するか
 
-半径 $a>0$ の標準球面の計量を $g_0=a^2g_{\mathrm{unit}}$ と書きます。これは半径 $a$ の球面を単位球面上へ引き戻した計量です。[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
+半径 $a>0$ の標準球面の計量を $g_0=a^2g_{\mathrm{unit}}$ と書きます。これは半径 $a$ の球面を単位球面上へ引き戻した計量です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) による比例定数は $\lambda=(n-1)/a^2$ です。[定数倍解](#prop-rfl1-einstein-flow) に代入すると
 
 $$
 g(t)=\bigl(a^2-2(n-1)t\bigr)g_{\mathrm{unit}}.
@@ -146,7 +146,7 @@ $$
 
 ### 2.2 負曲率と零曲率
 
-完備な定断面曲率 $-1$ の計量 $g_0$ では、[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\lambda=-(n-1)$ です。[定数倍解](#prop-rfl1-einstein-flow) は
+完備な定断面曲率 $-1$ の計量 $g_0$ では、[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\lambda=-(n-1)$ です。[定数倍解](#prop-rfl1-einstein-flow) は
 
 $$
 g(t)=(1+2(n-1)t)g_0,\qquad
@@ -324,14 +324,14 @@ $$
 半径3の標準4次元球面から始まる定数倍解について、計量が正定値である時間範囲と、$t=1$ における半径・断面曲率・スカラー曲率を求めよ。
 
 <!-- solution-start -->
-[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) に $n=4,k=1/9$ を入れると $\lambda=3/9=1/3$。[定数倍解](#prop-rfl1-einstein-flow) は
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) に $n=4,k=1/9$ を入れると $\lambda=3/9=1/3$。[定数倍解](#prop-rfl1-einstein-flow) は
 
 $$
 g(t)=(1-2t/3)9g_{\mathrm{unit}}
 =(9-6t)g_{\mathrm{unit}}.
 $$
 
-$9-6t>0$ より $0\le t<3/2$。$t=1$ で倍率は3なので半径は $\sqrt3$、断面曲率は $1/3$ です。[縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $S=4\cdot3/3=4$ です。
+$9-6t>0$ より $0\le t<3/2$。$t=1$ で倍率は3なので半径は $\sqrt3$、断面曲率は $1/3$ です。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $S=4\cdot3/3=4$ です。
 <!-- solution-end -->
 
 <a id="ex-rfl1-a03"></a>
@@ -342,7 +342,7 @@ $9-6t>0$ より $0\le t<3/2$。$t=1$ で倍率は3なので半径は $\sqrt3$、
 完備な3次元の定断面曲率 $-2$ の計量 $g_0$ から始まる定数倍解を求め、$t=1/4$ での曲率を計算せよ。
 
 <!-- solution-start -->
-[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\lambda=(3-1)(-2)=-4$。[定数倍解](#prop-rfl1-einstein-flow) を適用すると
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\lambda=(3-1)(-2)=-4$。[定数倍解](#prop-rfl1-einstein-flow) を適用すると
 
 $$
 g(t)=(1+8t)g_0.
@@ -399,7 +399,7 @@ $$
 $S^2\times S^3$ の初期計量を $4g_{\mathrm{unit},2}\oplus 9g_{\mathrm{unit},3}$ とする。ここで添字は球面の次元を表す。直積解と最初に計量が退化する時刻、その直前における第二因子の半径の極限を求めよ。また、初期計量が Einstein 計量かを判定せよ。
 
 <!-- solution-start -->
-[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から初期の比例係数は第一因子で $1/4$、第二因子で $2/9$ です。[定数倍解](#prop-rfl1-einstein-flow) を各因子に適用して [直積解](#prop-rfl1-product-flow) を作ると
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から初期の比例係数は第一因子で $1/4$、第二因子で $2/9$ です。[定数倍解](#prop-rfl1-einstein-flow) を各因子に適用して [直積解](#prop-rfl1-product-flow) を作ると
 
 $$
 g(t)=(4-2t)g_{\mathrm{unit},2}\oplus(9-4t)g_{\mathrm{unit},3}.
@@ -491,7 +491,7 @@ $$
 S_{\mathrm{cylinder}}=m(m-1).
 $$
 
-全次元は $m+1$ です。同次元で断面曲率1の球面は [定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) によって
+全次元は $m+1$ です。同次元で断面曲率1の球面は [定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) によって
 
 $$
 S_{\mathrm{sphere}}=(m+1)m.
