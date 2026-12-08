@@ -1,0 +1,31 @@
+id: "HCP4"
+title: "Hard Lefschetzで複素次元3以下の全余次元を証明"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - HCP3
+  - HOD1-11
+  - HOD1-12
+  - CYC10
+  - KAH1-14
+official_scope: []
+learning_objectives:
+  - 超平面類の規格化と有理行列の可逆性から有理Lefschetz同型を導く
+  - 型別同型で有理Hodge類の逆像の型を判定する
+  - Chow環の交叉積により低余次元から高余次元へ代数的サイクルを移送する
+  - 複素次元3以下の全余次元について有理Hodge予想を証明する
+  - 複素次元4の中央Hodge類を分解し原始部分の課題を区別する
+definitions: []
+theorems:
+  - { id: HCP4-PROP-01, name: 超平面類による有理Lefschetz同型 }
+  - { id: HCP4-PROP-02, name: 余次元のLefschetz移送 }
+  - { id: HCP4-THM-01, name: 複素次元3以下の有理Hodge予想 }
+  - { id: HCP4-PROP-03, name: 四次元の中央Hodge類の分解 }
+canonical_examples:
+  - 射影三次元空間の超平面と直線
+  - 射影平面の積における原始四次類
+problem_patterns: [HCP4-A1, HCP4-A2, HCP4-A3, HCP4-A4, HCP4-B1, HCP4-B2, HCP4-B3, HCP4-B4, HCP4-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 6, review: 3 }

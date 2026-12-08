@@ -1,0 +1,35 @@
+chapter: HCP4
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - HCP3
+  - HOD1-11
+  - HOD1-12
+  - CYC10
+  - KAH1-14
+forward_references: []
+concepts:
+  - id: hodge-conjecture.rational-lefschetz-isomorphism
+    name: 超平面類による有理Lefschetz同型
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（超平面類による有理Lefschetz同型）"]
+    requires: [kahler.projective-integral-class, hodge.hard-lefschetz-theorem, hodge.hard-lefschetz-type, hodge.rational-hodge-class]
+  - id: hodge-conjecture.lefschetz-codimension-transfer
+    name: 余次元のLefschetz移送
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（余次元のLefschetz移送）"]
+    requires: [hodge-conjecture.rational-lefschetz-isomorphism, intersection-theory.cyc-class-ring-map, hodge-conjecture.equivalent-formulations]
+  - id: hodge-conjecture.low-dimensional-hodge
+    name: 複素次元3以下の有理Hodge予想
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（複素次元3以下の有理Hodge予想）"]
+    requires: [hodge-conjecture.lefschetz-codimension-transfer, hodge-conjecture.rational-divisor-surjectivity, atop.poincare-duality]
+  - id: hodge-conjecture.fourfold-middle-hodge
+    name: 四次元の中央Hodge類の分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（四次元の中央Hodge類の分解）"]
+    requires: [hodge-conjecture.rational-lefschetz-isomorphism, hodge.primitive-cohomology, hodge-conjecture.rational-divisor-surjectivity, intersection-theory.cyc-class-ring-map]
