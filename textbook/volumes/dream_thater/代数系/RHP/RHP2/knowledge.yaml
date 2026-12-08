@@ -1,0 +1,36 @@
+chapter: RHP2
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP1]
+forward_references: []
+concepts:
+  - id: rh-proof-study.quadratic-residue-prime-power-weight
+    name: 二次文字と剰余類で選ぶ素数冪重み
+    kind: definition
+    introduction: formal
+    requires: [number-theory.legendre-symbol, number-theory.von-mangoldt-function, analytic-number-theory.dirichlet-character]
+  - id: rh-proof-study.weighted-dirichlet-average
+    name: 重み付き級数の文字平均表示
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.quadratic-residue-prime-power-weight, analytic-number-theory.residue-projector, analytic-number-theory.character-log-derivative]
+  - id: rh-proof-study.weighted-prime-power-remainder
+    name: 主項を除いた素数冪余項
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.weighted-dirichlet-average, rh-proof-study.imprimitive-zero-preservation, rh-proof-study.dirichlet-boundary-nonvanishing]
+  - id: rh-proof-study.weighted-remainder-mellin
+    name: 重み付き余項のMellin表示
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.weighted-prime-power-remainder, rh-proof-study.weighted-dirichlet-average]
+  - id: rh-proof-study.reciprocal-weight-perron
+    name: 逆数重み付きPerron反転
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-dirichlet-average, rh-proof-study.weighted-prime-power-remainder, analytic-number-theory.perron-linear-kernel]
+  - id: rh-proof-study.weighted-remainder-pole-residue
+    name: 重み付き余項変換の零点留数
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.weighted-remainder-mellin, rh-proof-study.dirichlet-boundary-nonvanishing]

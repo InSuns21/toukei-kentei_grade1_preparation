@@ -2,3 +2,4 @@
 ### Riemann予想・Dirichlet GRH形式証明の数学的再構成
 
 1. [RHP1 RH・Dirichlet GRHの零点主張と原始化](textbook/volumes/dream_thater/代数系/RHP/RHP1/index.md)
+2. [RHP2 重み付き素数冪和とMellin・Perron反転](textbook/volumes/dream_thater/代数系/RHP/RHP2/index.md)
