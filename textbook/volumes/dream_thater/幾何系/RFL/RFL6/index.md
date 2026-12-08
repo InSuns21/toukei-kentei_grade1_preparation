@@ -29,15 +29,15 @@ $$
 <!-- formal-statement-start -->
 > **定理（準線形放物系の短時間存在入力）**
 >
-> 滑らかな閉多様体上の有限階数実ベクトル束の切断を未知量とする。初期切断 $u_0$ は滑らかとする。初期切断のグラフの開近傍で定義された二階準線形発展系が、局所表示で
->
-$$
+> 滑らかな閉多様体上の有限階数実ベクトル束の切断を未知量とする。初期切断 $u_0$ は滑らかとする。初期切断のグラフの開近傍で、初期時刻を含む時間区間に定義された二階準線形発展系が、局所表示で
+
+$
 \partial_t u^\alpha
 =a^{ij}(x,t,u)\partial_i\partial_j u^\alpha
 +F^\alpha(x,t,u,\partial u)
 $$
 
-> の形を持ち、係数が滑らかで、$a^{ij}$ が対称で一様正定値とする。するとある $T>0$ について、初期値 $u_0$ を持つ滑らかな解が $[0,T]$ 上に存在する。十分短い共通時間区間では同じ初期値を持つ滑らかな解は一致する。
+> の形を持ち、係数が滑らかで、$a^{ij}$ が対称で、固定背景計量に関して一様正定値とする。するとある $T>0$ について、初期値 $u_0$ を持つ滑らかな解が $[0,T]$ 上に存在する。十分短い共通時間区間では同じ初期値を持つ滑らかな解は一致する。
 <!-- formal-statement-end -->
 
 これは一般の放物型偏微分方程式論から引用する定理です。参照は P. Topping, [Lectures on the Ricci Flow](https://warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/rfnotes/), Cambridge University Press (2006), §§4.3–4.4（束上の準線形系と局所存在）、§5.2（Ricciフローへの適用）です。ここでは滑らかな係数・全成分に共通の正定値主部という十分条件に限定し、時間依存の滑らかな係数も許す通常の前向き初期値問題を用います。線形放物系の正則性評価と非線形局所構成を含む一般定理の証明は本講の範囲外です。
@@ -64,14 +64,16 @@ $$
 
 例えば $b=I$、$h=\operatorname{diag}(3/4,5/4)$ なら逆行列は $\operatorname{diag}(4/3,4/5)$ で、上の範囲に入ります。この評価は未知の解が存在したと仮定せず、初期値の開近傍で先に得られています。
 
+ここで $W(h,b)$ は前講の [DeTurck ベクトル場](../RFL5/index.md#def-rfl5-deturck-vector) です。背景は固定し、未知量は $h$ だけです。
+
 <a id="thm-rfl6-deturck-existence"></a>
 
 <!-- formal-statement-start -->
 > **定理（Ricci–DeTurck 方程式の短時間存在）**
 >
 > 滑らかな閉多様体上の滑らかな初期Riemann計量 $g_0$ に対し、背景を $b=g_0$ と固定する。ある $T>0$ と滑らかな正定値計量族 $h(t)$ が存在し、
->
-$$
+
+$
 \partial_t h=-2\operatorname{Ric}(h)+\mathcal L_{W(h,b)}h,
 \qquad h(0)=g_0
 $$
@@ -109,8 +111,8 @@ $$
 > **定理（閉多様体上のRicciフローの短時間存在）**
 >
 > 滑らかな閉多様体と滑らかな初期Riemann計量 $g_0$ に対し、ある $T>0$ と滑らかなRiemann計量族 $g(t)$ が存在し、
->
-$$
+
+$
 \partial_t g=-2\operatorname{Ric}(g),\qquad g(0)=g_0
 $$
 
@@ -177,15 +179,27 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず写像の近傍をベクトル束の切断で表します。背景の測地線を用いた指数写像 $\exp_x^b$ は零ベクトルで $\exp_x^b(0)=x$、ベクトル変数に関する微分が恒等です。そのため恒等写像に近い写像を $\psi(x)=\exp_x^b v(x)$ と表せます。逆関数定理とコンパクト性で零切断の共通の近傍を選べます。$v$ は接束 $TM$ の切断です。
+まず写像の近傍をベクトル束の切断で表します。背景の測地線を用いた [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) $\exp_x^b$ は零ベクトルで $\exp_x^b(0)=x$、[原点での微分](../../GEO/GEO14/index.md#prop-geo14-exp-smooth-origin) は恒等です。そのため恒等写像に近い写像を $\psi(x)=\exp_x^b v(x)$ と表せます。逆関数定理とコンパクト性で零切断の共通の近傍を選べます。$v$ は接束 $TM$ の切断です。
 
-局所表示を $E(x,v)=\exp_x^b v$ と書きます。$\partial_t\psi=E_v\partial_t v$ であり、二階空間微分のうち $v$ の二階微分を含む項は
+局所表示を $E(x,v)=\exp_x^b v$ と書きます。$E_i,E_{ij}$ は $v$ を固定した座標微分、$E_v,E_{iv},E_{vv}$ はベクトル変数についての微分を含む作用素です。連鎖律で
 
 $$
+\partial_t\psi=E_v\partial_t v,\qquad
+\partial_i\psi=E_i+E_v\partial_i v.
+$$
+
+もう一度空間微分すると
+
+$$
+\begin{gathered}
 \partial_i\partial_j\psi
-=E_v\partial_i\partial_j v
-+\text{一階以下の項}.
+=E_v\partial_i\partial_j v+E_{ij}\\
++E_{iv}\partial_jv+E_{jv}\partial_iv
++E_{vv}[\partial_iv,\partial_jv].
+\end{gathered}
 $$
+
+従って未知切断の二階微分を含む項は第一項だけです。
 
 $E_v$ は近傍で可逆です。張力場の座標式を代入して $E_v^{-1}$ を左から作用させると、$v$ の主部は $g^{ij}(t)\partial_i\partial_j v$ で、残りは滑らかな係数の低階項です。閉多様体と滑らかな正定値計量族のコンパクトな時空間領域から $g^{-1}$ の一様正定値性が従います。初期切断は $v(0)=0$ なので [準線形放物系の短時間存在入力](#thm-rfl6-parabolic-input) を適用できます。時間を縮めれば $v$ は零切断の近傍に留まり、$\psi=\exp^b v$ は写像熱流を満たします。
 
@@ -208,14 +222,14 @@ $h(t)=(\psi_t^{-1})^*g(t)$ と定めると、$g(t)=\psi_t^*h(t)$ です。$\psi_
 > **命題（熱流ゲージによるRicci–DeTurck 変換）**
 >
 > 滑らかなRicciフロー $g(t)$ に対し、固定背景 $b$ への調和写像熱流の解 $\psi_t$ が微分同相であるとする。$h=(\psi_t^{-1})^*g$ と置くと、
->
-$$
+
+$
 \partial_t\psi_t=-W(h,b)\circ\psi_t
 $$
 
 > であり、
->
-$$
+
+$
 \partial_t h=-2\operatorname{Ric}(h)+\mathcal L_{W(h,b)}h
 $$
 
@@ -386,7 +400,7 @@ $$
 
 - Level: B
 
-$\psi_t$ が微分同相族で $\partial_t\psi_t=-W_t\circ\psi_t$ を満たすとする。$\eta_t=\psi_t^{-1}$ の時間微分を $\eta_t,W_t$ で表せ。$W_t$ が平坦トーラス上の定ベクトル $w$ の場合に検算せよ。
+$\psi_t$ が微分同相族で $\partial_t\psi_t=-W_t\circ\psi_t$、$\psi_0=\mathrm{id}$ を満たすとする。$\eta_t=\psi_t^{-1}$ の時間微分を $\eta_t,W_t$ で表せ。$W_t$ が平坦トーラス上の定ベクトル $w$ の場合に検算せよ。
 
 <!-- solution-start -->
 $\psi_t(\eta_t(y))=y$ を固定した $y$ で微分します。連鎖律から
@@ -439,7 +453,29 @@ $$
 =\mathcal L_{W(g_0,b_1)-W(g_0,b_2)}g_0.
 $$
 
-このLie 微分が非零なら二解は初期時刻直後に異なります。背景を同じに固定した一意性を背景の異なる方程式に適用することはできません。
+このLie 微分が非零なら二解は初期時刻直後に異なります。具体的に周期 $2\pi$ の平坦二次元トーラスで
+
+$$
+g_0=b_1=dx^2+dy^2,\qquad
+b_2=e^{2\sin x}dx^2+dy^2
+$$
+
+とします。[Christoffel 記号の公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から $b_2$ の唯一の非零になり得る成分は
+
+$$
+\Gamma^1_{11}(b_2)
+=\tfrac12 e^{-2\sin x}\partial_x e^{2\sin x}
+=\cos x.
+$$
+
+初期計量の逆行列は単位行列なので、DeTurck ベクトル場は $W(g_0,b_1)=0$、$W(g_0,b_2)=-\cos x\,\partial_x$ です。[計量の Lie 微分](../RFL4/index.md#prop-rfl4-metric-lie-variation) の座標表示を使うと
+
+$$
+\bigl(\mathcal L_{\cos x\,\partial_x}g_0\bigr)_{11}
+=2\partial_x(\cos x)=-2\sin x.
+$$
+
+例えば $x=\pi/2$ で零ではなく、修正計量は一致しません。背景を同じに固定した一意性を背景の異なる方程式に適用することはできません。
 
 各 $h_i$ から速度 $-W(h_i,b_i)$ の常微分方程式を解いて $\phi_i(0)=\mathrm{id}$ とします。[DeTurck 復元](../RFL5/index.md#thm-rfl5-pullback)より
 
