@@ -76,7 +76,23 @@ $$
 
 [Jacobianのl進Tate加群](../ETO8/index.md#def-eto8-jacobian-tate)と同じ等分点の逆極限で、任意のアーベル多様体 $A/k$ の有理 Tate 加群 $V_\ell A$ を作ります。次元は $2\dim A$ です。自己準同型の各等分点群への作用は遷移写像と可換なので $D$ の線形表現を得ます。
 
-ここで次のアーベル多様体の基本定理を引用します（Milne, *The Riemann Hypothesis over Finite Fields*, 2015, §1, Proposition 1.26 およびその前の特性多項式の構成、Kedlaya 6.0.4, 6.0.10）。$D$ は有限次元有理代数で、$D\to\operatorname{End}_{\mathbb Q_\ell}(V_\ell A)$ は単射です。整数係数の自己準同型の特性多項式は $\mathbb Z$ 係数で $\ell$ に依存しません。従ってその作用の跡は整数であり、分母を払えば $D$ 上の跡 $\operatorname{Tr}(u)$ は有理数になります。
+この表現が自己準同型の情報を失わず、異なる素数で作った加群から同じ特性多項式を得られることが次の入力です。
+
+<a id="thm-eto11-tate-representation"></a>
+
+<!-- formal-statement-start -->
+> **定理（アーベル多様体のTate表現と特性多項式）**
+>
+> 体 $k$ 上の正次元アーベル多様体 $A$ に対して、$D=\operatorname{End}_k(A)\otimes_{\mathbb Z}\mathbb Q$ は有限次元有理代数である。$k$ で可逆な素数 $\ell$ に対し
+>
+$$
+D\longrightarrow\operatorname{End}_{\mathbb Q_\ell}(V_\ell A)
+$$
+>
+> は単射である。任意の $u\in\operatorname{End}_k(A)$ の Tate 加群上の特性多項式は整数係数であり、$\ell$ に依存しない。
+<!-- formal-statement-end -->
+
+これは Milne, *The Riemann Hypothesis over Finite Fields*, 2015, §1, Proposition 1.26 およびその前の特性多項式の構成、Kedlaya 6.0.4, 6.0.10 を引用したものです。整数係数の自己準同型の作用の跡は整数になります。有理自己準同型の場合も分母を払って整数係数の自己準同型に帰着できるので、その跡は有理数です。
 
 <a id="thm-eto11-rosati-positive"></a>
 
@@ -203,7 +219,7 @@ $D$ の単位元 $1$ に作用させると $L_\pi^j(1)=\pi^j$ なので $f(\pi)=
 
 Tate 加群への代数表現を適用しても $f(\pi|V_\ell A)=0$ が成立します。
 
-その Tate 加群上の特性多項式 $h(X)$ は §2.1 の引用定理により整数係数です。$\mathbb Q_\ell$ の代数閉包上の全固有値は $f$ の根です。
+その Tate 加群上の特性多項式 $h(X)$ は [アーベル多様体のTate表現と特性多項式](#thm-eto11-tate-representation)により整数係数です。$\mathbb Q_\ell$ の代数閉包上の全固有値は $f$ の根です。
 
 従って重複度を含めれば $h$ は $f^{2\dim A}$ を割ります。この割り算は有理数係数で行っても余りが零です（係数体の拡大で余りが変わらないため）。
 
@@ -246,7 +262,7 @@ $g>0$ の場合、[Frobenius固有値の絶対値](#thm-eto11-absolute-value) �
 
 比較の行列 $U=qM^{-1}$ の根を $\beta_j=q/\alpha_j$ と置くと $|\beta_j|=\sqrt q$ です。
 
-[FrobeniusとRosati随伴の積](#thm-eto11-frobenius-adjoint) により $qM^{-1}$ は整数係数の自己準同型 $V_q$ の作用なので、§2.1 の引用定理からその特性多項式は整数係数です。
+[FrobeniusとRosati随伴の積](#thm-eto11-frobenius-adjoint) により $qM^{-1}$ は整数係数の自己準同型 $V_q$ の作用なので、[アーベル多様体のTate表現と特性多項式](#thm-eto11-tate-representation)からその特性多項式は整数係数です。
 
 ゆえに $P(t)=\det(I-tU)$ も整数係数です。
 
