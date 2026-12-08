@@ -7,9 +7,9 @@
 本講では奇素数 $p$ が虚二次体 $K$ で惰性である場合を主に扱う。$q=p^2$ とする。[RHP6のFrobeniusの偶奇](../RHP6/index.md#prop-rhp6-frobenius-parity) により、剰余体 $\mathbb F_q$ 上では $a\mapsto a^p$ が複素共役に対応する。
 
 [p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) は $v(p)=1$ に規格化し、$v(0)=+\infty$ とする。必要に応じて $\mathbb Q_p$ の代数拡大を含む付値体 $C$ に移る。その付値環を
-$
+$$
 \mathcal O=\{a\in C:v(a)\ge0\}
-$
+$$
 とする。$\bmod p$ は $p\mathcal O$ を法とする合同であり、分岐拡大では極大イデアルを法とする合同とは異なる。
 
 以下の級数は形式級数であり、変数について解析的収束を仮定しない。定数項が零の級数への代入、指数、対数は各次数の有限和で定める。
@@ -33,7 +33,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp9-formal-height -->
-**定義の確認。** $F=X+Y+XY$ なら $1+F=(1+X)(1+Y)$ である。$Y=0$ で単位元、積の交換律と結合律から残りの条件が従う。帰納的に $1+[n]_F(X)=(1+X)^n$ だから、標数 $p$ では $[p]_F(X)=X^p$ となり高さ1である。$F=X+Y$ も四条件を満たすが $[p]_F=pX$ の還元が零なので高さは無限大となる。
+**定義の確認**。 $F=X+Y+XY$ なら $1+F=(1+X)(1+Y)$ である。$Y=0$ で単位元、積の交換律と結合律から残りの条件が従う。帰納的に $1+[n]_F(X)=(1+X)^n$ だから、標数 $p$ では $[p]_F(X)=X^p$ となり高さ1である。$F=X+Y$ も四条件を満たすが $[p]_F=pX$ の還元が零なので高さは無限大となる。
 <!-- definition-example-end -->
 
 高さ2のモデルでは、対数によって形式群の加法を通常の加法へ移す。この対数には $p^2$ の冪ごとに $p$ の分母が一つ増えるという特徴がある。
@@ -106,7 +106,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp9-reduced-sigma -->
-**定義の確認。** 正方格子 $\Lambda=\mathbb Z+i\mathbb Z$ で $t=1/2$ なら $2t=1$ は格子点だが $t$ は格子点ではない。従って $\theta_0(t)\ne0$ で定義でき、$\theta(0)=1$ である。一般に $\theta_0(w+\omega)=\chi(\omega)\exp((\pi/A)\bar\omega(w+\omega/2))\theta_0(w)$ で、$\chi(\omega)$ は $\omega\in2\Lambda$ なら1、それ以外なら $-1$ である。$2t\notin2\Lambda$ より $\theta_0(z-t)=-\exp(-2\pi\bar t z/A)\theta_0(z+t)$。$\theta_0$ の奇性を使えば $\theta(-z)=\theta(z)$ も確認できる。
+**定義の確認**。 正方格子 $\Lambda=\mathbb Z+i\mathbb Z$ で $t=1/2$ なら $2t=1$ は格子点だが $t$ は格子点ではない。従って $\theta_0(t)\ne0$ で定義でき、$\theta(0)=1$ である。一般に $\theta_0(w+\omega)=\chi(\omega)\exp((\pi/A)\bar\omega(w+\omega/2))\theta_0(w)$ で、$\chi(\omega)$ は $\omega\in2\Lambda$ なら1、それ以外なら $-1$ である。$2t\notin2\Lambda$ より $\theta_0(z-t)=-\exp(-2\pi\bar t z/A)\theta_0(z+t)$。$\theta_0$ の奇性を使えば $\theta(-z)=\theta(z)$ も確認できる。
 <!-- definition-example-end -->
 
 $g=-\log\theta$ とおくと $g(0)=0$ である。二回微分すると一次の補正指数は消え、
@@ -140,7 +140,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp9-local-scale -->
-**定義の確認。** $p=5$ のとき $\rho_5=1/24,\ \gamma_5=5/24$ であり、$\varpi^{24}=5$ の根を含む拡大を取れば $24v(\varpi)=1$。$v(c_\varpi)=6/24-1=-3/4$ である。尺度と利得は異なる数である。
+**定義の確認**。 $p=5$ のとき $\rho_5=1/24,\ \gamma_5=5/24$ であり、$\varpi^{24}=5$ の根を含む拡大を取れば $24v(\varpi)=1$。$v(c_\varpi)=6/24-1=-3/4$ である。尺度と利得は異なる数である。
 <!-- definition-example-end -->
 
 局所パラメータの $p$ 倍写像は、線形の部分と最初の単元係数をもつ非線形の部分からできている。両者が同じ付値を持つように尺度を選ぶ。
