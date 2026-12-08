@@ -51,5 +51,5 @@ chapters:
     title: "代数的／ホモロジー的／数値的同値と対応の合成"
   - id: CYC12
     path: textbook/volumes/dream_thater/代数系/CYC/CYC12
-    status: planned
+    status: completed
     title: "射影空間・積・曲面・blow-upのChowとコホモロジー比較"

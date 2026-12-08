@@ -1,0 +1,36 @@
+chapter: CYC12
+scope: dream-theater
+coverage: complete
+prerequisites: [CYC11]
+forward_references: []
+concepts:
+  - id: intersection-theory.cyc-projective-product-comparison
+    name: "射影空間の積のChow環と比較"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（射影空間の積のChow環と比較）"]
+    requires: [intersection-theory.projective-space-chow, intersection-theory.chow-projective-bundle-formula, intersection-theory.cyc-class-ring-map, atop.complex-projective-cohomology-ring, atop.cohomology-kunneth]
+  - id: intersection-theory.cyc-blowup-exceptional-divisor
+    name: "ブローアップの例外因子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ブローアップの例外因子）"]
+    requires: [intersection-theory.deformation-blowup-chart, intersection-theory.regular-immersion]
+  - id: intersection-theory.cyc-exceptional-normal
+    name: "例外因子の法束"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（例外因子の法束）"]
+    requires: [intersection-theory.cyc-blowup-exceptional-divisor, intersection-theory.regular-graded, intersection-theory.quotient-projective-bundle]
+  - id: intersection-theory.cyc-blowup-chow-decomposition
+    name: "滑らかな中心のブローアップのChow分解"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（滑らかな中心のブローアップのChow分解）"]
+    requires: [intersection-theory.cyc-exceptional-normal, intersection-theory.chow-localization, intersection-theory.chow-projective-bundle-formula, intersection-theory.projective-bundle-fiber-degree, intersection-theory.chow-whitney-formula, intersection-theory.refined-gysin]
+  - id: intersection-theory.cyc-plane-blowup-ring
+    name: "射影平面の一点ブローアップの交叉環"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（射影平面の一点ブローアップの交叉環）"]
+    requires: [intersection-theory.cyc-blowup-chow-decomposition, intersection-theory.cyc-exceptional-normal, intersection-theory.cyc-projective-product-comparison, intersection-theory.cyc-class-ring-map, atop.mayer-vietoris, atop.cohomology-universal-coefficient, atop.deformation-retract-equivalence, atop.poincare-duality]
