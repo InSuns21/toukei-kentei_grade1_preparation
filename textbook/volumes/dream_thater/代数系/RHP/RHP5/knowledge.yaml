@@ -1,0 +1,26 @@
+chapter: RHP5
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP4, ANF9, FLD2]
+forward_references: []
+concepts:
+  - id: rh-proof-study.binomial-prime-valuation
+    name: 二項係数の素数付値公式
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.valuation-product-sum]
+  - id: rh-proof-study.finite-field-vanishing-budget
+    name: 有限体の重複度による点数上界
+    kind: theorem
+    introduction: formal
+    requires: [algebra.polynomial-division-algorithm, number-theory.fermat-little-theorem]
+  - id: rh-proof-study.log-divisibility-budget
+    name: 整除性の対数会計
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.p-adic-valuation]
+  - id: rh-proof-study.accounting-model
+    name: 共通項を消去する会計模型
+    kind: theorem
+    introduction: formal
+    requires: []
