@@ -27,7 +27,7 @@ chapters:
     title: "曲線の積・射影空間・曲面の例と具体cycle class"
   - id: HCP6
     path: textbook/volumes/dream_thater/代数系/HCP/HCP6
-    status: planned
+    status: completed
     title: "K3曲面のPicard格子・有理(1,1)とHodge数の区別"
   - id: HCP7
     path: textbook/volumes/dream_thater/代数系/HCP/HCP7
