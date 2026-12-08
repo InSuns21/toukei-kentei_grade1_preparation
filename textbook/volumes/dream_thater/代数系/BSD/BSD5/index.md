@@ -4,11 +4,19 @@
 
 [BSD4のKodaira型](../BSD4/index.md#def-bsd4-kodaira-type)では、同じ節点を持つ還元でも最小正則モデルの成分の配置が異なりました。[BSD1の局所Tamagawa数](../BSD1/index.md#def-bsd1-tamagawa)は、非特異点へ還元される部分群の指数でした。本講では、この指数がどの成分を数えているのかを説明し、分裂性で数が変わる仕組みを導きます。
 
-素数 $p$ を固定し、$K=\mathbb Q_p$、$R=\mathbb Z_p$、$k=\mathbb F_p$ とします。$v=v_p$ は $v(p)=1$ と規格化し、$\bar k$ は $k$ の代数閉包です。$E/K$ は原点 $O$ を持つ楕円曲線です。
+素数 $p$ を固定し、$K=\mathbb Q_p$、$R=\mathbb Z_p$、$k=\mathbb F_p$ とします。
 
-[点上のファイバーと幾何学的ファイバー](../../AG/AG3-05/index.md#def-ag3-05-fiber)に従い、$R$ 上のスキーム $\mathcal X$ に対し、分数体・剰余体への基底変換をそれぞれ $\mathcal X_K,\mathcal X_k$ と書きます。前者が一般ファイバー、後者が特殊ファイバーです。$\mathcal X(\!R)$ は $R$ 上の切断、すなわち $\operatorname{Spec}R\to\mathcal X$ という $R$ 上の射の集合です。
+$v=v_p$ は $v(p)=1$ と規格化し、$\bar k$ は $k$ の代数閉包です。$E/K$ は原点 $O$ を持つ楕円曲線です。
 
-群スキームは、群演算・逆元・単位元がそれぞれ積スキームからの射、自己射、基底からの切断として与えられ、群の公理が射の等式として成立するスキームです。従って任意の基底変換後にも群演算を使えます。滑らかさは [有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra) の局所条件であり、平方零イデアルによる点の持ち上げが可能であることを要求します。特に特殊ファイバーは幾何学的に滑らかです。分離性は相対対角射が閉埋め込みであることをいい、異なる切断が一般ファイバー上で一致するような非分離的な貼り合わせを排除します。
+[点上のファイバーと幾何学的ファイバー](../../AG/AG3-05/index.md#def-ag3-05-fiber)に従い、$R$ 上のスキーム $\mathcal X$ に対し、分数体・剰余体への基底変換をそれぞれ $\mathcal X_K,\mathcal X_k$ と書きます。
+
+前者が一般ファイバー、後者が特殊ファイバーです。$\mathcal X(\!R)$ は $R$ 上の切断、すなわち $\operatorname{Spec}R\to\mathcal X$ という $R$ 上の射の集合です。
+
+群スキームは、群演算・逆元・単位元がそれぞれ積スキームからの射、自己射、基底からの切断として与えられ、群の公理が射の等式として成立するスキームです。従って任意の基底変換後にも群演算を使えます。
+
+滑らかさは [有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra) の局所条件であり、平方零イデアルによる点の持ち上げが可能であることを要求します。特に特殊ファイバーは幾何学的に滑らかです。
+
+分離性は相対対角射が閉埋め込みであることをいい、異なる切断が一般ファイバー上で一致するような非分離的な貼り合わせを排除します。
 
 最小Weierstrassモデル $\mathcal W$ は射影的なので、$K$ 上の点は整射影座標を選ぶことによって $R$ 上の切断になります。しかし特殊ファイバーに特異点があると、滑らかな部分 $\mathcal W^{\rm sm}$ にはその切断が入らないことがあります。そこで、滑らかさを保ちながら、全ての局所点だけでなく滑らかな族からの射も収容するモデルを求めます。
 
@@ -28,7 +36,9 @@ $$
 
 右辺は一般ファイバー上の射、左辺はその整環上への延長です。全射性が延長の存在、単射性が延長の一意性を表します。単に全ての点が延長するという主張より強い条件です。
 
-ここで固有モデルとは、基底上で分離的・有限型かつ任意の基底変換後に閉集合を閉集合へ写すモデルです。[BSD4のKodaira型](../BSD4/index.md#def-bsd4-kodaira-type) で扱った最小正則モデルはそのような曲面のモデルです。連結成分は連結な部分のうち極大なものです。特殊ファイバーを代数閉包へ移してから単位元を含む連結成分を選びます。この成分は単位元を固定するGalois作用で保たれるため $k$ 上に降り、その $k$ 上のモデルを $\mathcal N_k^0$ と書きます。以下ではこの恒等成分と一般ファイバー全体を合わせた開部分 $\mathcal N^0$ が重要です。
+ここで固有モデルとは、基底上で分離的・有限型かつ任意の基底変換後に閉集合を閉集合へ写すモデルです。[BSD4のKodaira型](../BSD4/index.md#def-bsd4-kodaira-type) で扱った最小正則モデルはそのような曲面のモデルです。
+
+連結成分は連結な部分のうち極大なものです。特殊ファイバーを代数閉包へ移してから単位元を含む連結成分を選びます。この成分は単位元を固定するGalois作用で保たれるため $k$ 上に降り、その $k$ 上のモデルを $\mathcal N_k^0$ と書きます。以下ではこの恒等成分と一般ファイバー全体を合わせた開部分 $\mathcal N^0$ が重要です。
 
 <a id="thm-bsd5-neron-existence"></a>
 
@@ -42,7 +52,13 @@ $$
 存在・最小正則モデルの構成・滑らかな部分との同型は外部定理として用います。出典は Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (1994), Chapter IV, §§5–6（特に Theorem 6.1）、および [Snowden, Lecture 9: Néron models, Néron models of elliptic curves](https://public.websites.umich.edu/asnowden/teaching/2013/679/L09.html) です。ここでは特異点解消を最初から構成せず、得られたモデルの写像性質と成分から点の指数を導きます。
 
 <!-- definition-example-start: def-bsd5-neron-model -->
-**定義の確認**。$p=5$、$E:y^2=x^3+x+1$ を取ります。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)から $\Delta=-16(4+27)=-496$ は5の単元です。[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)によりこの式は最小で、特殊ファイバーも滑らかな射影三次曲線です。従ってこの良い還元モデルは最小正則固有モデルでもあり、[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)より $\mathcal N=\mathcal W$ と取れます。滑らかさ・分離性・有限型・群構造を持ち、任意の滑らかな $T/R$ に対する延長の存在一意性は同定に使った引用定理が保証します。例えば $T=\operatorname{Spec}R$、$K$ 上の点 $(0,1)$ の延長は整座標 $(0,1)$ を持ち、還元は $(0,1)\in E(k)$ です。
+**定義の確認**。$p=5$、$E:y^2=x^3+x+1$ を取ります。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants)から $\Delta=-16(4+27)=-496$ は5の単元です。
+
+[良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion)によりこの式は最小で、特殊ファイバーも滑らかな射影三次曲線です。
+
+従ってこの良い還元モデルは最小正則固有モデルでもあり、[楕円曲線のNéronモデルと正則モデル](#thm-bsd5-neron-existence)より $\mathcal N=\mathcal W$ と取れます。滑らかさ・分離性・有限型・群構造を持ち、任意の滑らかな $T/R$ に対する延長の存在一意性は同定に使った引用定理が保証します。
+
+例えば $T=\operatorname{Spec}R$、$K$ 上の点 $(0,1)$ の延長は整座標 $(0,1)$ を持ち、還元は $(0,1)\in E(k)$ です。
 <!-- definition-example-end -->
 
 ## 2. 延長の一意性から二つの点群を得る
@@ -75,7 +91,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-二つのモデル $\mathcal N,\mathcal N'$ を取ります。[Néron写像性質](#def-bsd5-neron-model)で $T=\mathcal N$ として、一般ファイバーの恒等射を $f:\mathcal N\to\mathcal N'$ へ延長します。$T=\mathcal N'$ とすると逆方向の延長 $g$ を得ます。$g\circ f$ と $\operatorname{id}_{\mathcal N}$ は一般ファイバー上でともに恒等射なので単射性により等しく、$f\circ g=\operatorname{id}_{\mathcal N'}$ も同じ単射性から従います。群演算についても滑らかな $T=\mathcal N\times_R\mathcal N$ 上で二つの射が一般ファイバーで一致するので、$f$ は群演算を保ちます。
+二つのモデル $\mathcal N,\mathcal N'$ を取ります。[Néron写像性質](#def-bsd5-neron-model)で $T=\mathcal N$ として、一般ファイバーの恒等射を $f:\mathcal N\to\mathcal N'$ へ延長します。
+
+$T=\mathcal N'$ とすると逆方向の延長 $g$ を得ます。
+
+$g\circ f$ と $\operatorname{id}_{\mathcal N}$ は一般ファイバー上でともに恒等射なので単射性により等しく、$f\circ g=\operatorname{id}_{\mathcal N'}$ も同じ単射性から従います。
+
+群演算についても滑らかな $T=\mathcal N\times_R\mathcal N$ 上で二つの射が一般ファイバーで一致するので、$f$ は群演算を保ちます。
 
 $T=\operatorname{Spec}R$ は恒等射により滑らかな $R$ スキームで、$T_K=\operatorname{Spec}K$ です。従って写像性質の両辺は $\mathcal N(R)$ と $E(K)$ になります。群演算は制限と可換なのでこの全単射は群同型です。
 
@@ -84,9 +106,19 @@ $T=\operatorname{Spec}R$ は恒等射により滑らかな $R$ スキームで�
 
 ## 3. 成分の集合に群構造を入れる
 
-$\mathcal N_k$ は滑らかな群スキームです。代数閉包上の単位元を含む連結成分を $H=(\mathcal N_k^0)_{\bar k}$ とします。群の平行移動は同型射なので、ある点 $P\in\mathcal N_k(\bar k)$ を含む成分は $P+H$ です。実際、$P+H$ は連結であり、$P$ を含む任意の連結部分を $-P$ だけ移すと単位元を含むので $H$ に入ります。
+$\mathcal N_k$ は滑らかな群スキームです。代数閉包上の単位元を含む連結成分を $H=(\mathcal N_k^0)_{\bar k}$ とします。
 
-逆元写像は単位元を固定する同型なので $-H=H$。$Q\in H(\bar k)$ に対して $Q+H$ は $Q$ を含む成分、すなわち $H$ です。従って $H(\bar k)$ は部分群です。群演算は一般ファイバー上で可換であり、Néron写像性質の一意性を積スキームに適用すると $\mathcal N$ 上でも可換であるため、この部分群は正規です。従って、点を一つずつ区別せずに「どの成分にいるか」だけを記録しても群演算ができます。連結成分の数は有限型性から有限です。[体上の有限エタール被覆とGalois集合の対応](../../ETO/ETO2/index.md#thm-eto2-field-galois-sets)により、この有限集合とGalois作用は $k$ 上の有限エタールスキームに対応します。群演算もGalois作用と可換なので、その対応により群スキームになります。
+群の平行移動は同型射なので、ある点 $P\in\mathcal N_k(\bar k)$ を含む成分は $P+H$ です。
+
+実際、$P+H$ は連結であり、$P$ を含む任意の連結部分を $-P$ だけ移すと単位元を含むので $H$ に入ります。
+
+逆元写像は単位元を固定する同型なので $-H=H$。$Q\in H(\bar k)$ に対して $Q+H$ は $Q$ を含む成分、すなわち $H$ です。
+
+従って $H(\bar k)$ は部分群です。群演算は一般ファイバー上で可換であり、Néron写像性質の一意性を積スキームに適用すると $\mathcal N$ 上でも可換であるため、この部分群は正規です。
+
+従って、点を一つずつ区別せずに「どの成分にいるか」だけを記録しても群演算ができます。連結成分の数は有限型性から有限です。
+
+[体上の有限エタール被覆とGalois集合の対応](../../ETO/ETO2/index.md#thm-eto2-field-galois-sets)により、この有限集合とGalois作用は $k$ 上の有限エタールスキームに対応します。群演算もGalois作用と可換なので、その対応により群スキームになります。
 
 <a id="def-bsd5-component-group"></a>
 
@@ -141,7 +173,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず $\mathcal N(R)\to\mathcal N_k(k)$ が全射であることを示します。$P_1\in\mathcal N_k(k)$ を選び、その像の近傍のアフィンな滑らかな開集合 $U=\operatorname{Spec}B$ を取ります。$P_1$ は $R$ 代数準同型 $B\to R/pR$ に対応します。$m\ge1$ に対し、$R/p^{m+1}R$ から $R/p^mR$ への商写像の核は二乗零です。実際 $2m\ge m+1$ なので、核の元の積は $p^{m+1}$ で零になります。[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)の持ち上げ条件を順次適用して、互いに整合する $R$ 代数準同型 $B\to R/p^mR$ を構成できます。
+まず $\mathcal N(R)\to\mathcal N_k(k)$ が全射であることを示します。
+
+$P_1\in\mathcal N_k(k)$ を選び、その像の近傍のアフィンな滑らかな開集合 $U=\operatorname{Spec}B$ を取ります。$P_1$ は $R$ 代数準同型 $B\to R/pR$ に対応します。
+
+$m\ge1$ に対し、$R/p^{m+1}R$ から $R/p^mR$ への商写像の核は二乗零です。実際 $2m\ge m+1$ なので、核の元の積は $p^{m+1}$ で零になります。
+
+[有限表示代数の滑らかさ](../../AG/AG3-12/index.md#def-ag3-12-smooth-algebra)の持ち上げ条件を順次適用して、互いに整合する $R$ 代数準同型 $B\to R/p^mR$ を構成できます。
 
 $R$ は完備であるため $R=\varprojlim_m R/p^mR$ です。各 $b\in B$ の像の列を取ると、この逆極限への準同型 $B\to R$ が得られ、和と積は各成分で保存されます。対応する $U(R)$ の点が $P_1$ を持ち上げます。
 
@@ -213,9 +251,15 @@ Frobeniusは恒等成分を固定します。節点の二方向を保つか交�
 <!-- proof-start -->
 ### 証明
 
-[乗法的還元の幾何学的成分群](#thm-bsd5-multiplicative-components)を使います。$n\ge3$ とします。原点 $O$ の整切断の還元は $k$ 上の点なので恒等成分 $0$ が固定されます。Frobeniusは成分の交差関係を保ちます。[乗法的還元・加法的還元・分裂性](../../EC/EC9/index.md#def-ec9-reduction-types)より、分裂の場合は二方向がそれぞれ固定され、非分裂の場合は二方向が交換されます。従って $F(1)$ はそれぞれ $1$ と $n-1$ です。
+[乗法的還元の幾何学的成分群](#thm-bsd5-multiplicative-components)を使います。$n\ge3$ とします。
 
-$F$ は成分群の群自己同型であり、$1$ は生成元なので全ての $i$ に対し $F(i)=iF(1)$、すなわち $F(i)=i$ または $F(i)=-i$ です。$n=1,2$ では巡回群の自己同型は恒等写像だけで、負号写像も恒等写像に一致します。従って同じ式を使えます。
+原点 $O$ の整切断の還元は $k$ 上の点なので恒等成分 $0$ が固定されます。Frobeniusは成分の交差関係を保ちます。
+
+[乗法的還元・加法的還元・分裂性](../../EC/EC9/index.md#def-ec9-reduction-types)より、分裂の場合は二方向がそれぞれ固定され、非分裂の場合は二方向が交換されます。従って $F(1)$ はそれぞれ $1$ と $n-1$ です。
+
+$F$ は成分群の群自己同型であり、$1$ は生成元なので全ての $i$ に対し $F(i)=iF(1)$、すなわち $F(i)=i$ または $F(i)=-i$ です。
+
+$n=1,2$ では巡回群の自己同型は恒等写像だけで、負号写像も恒等写像に一致します。従って同じ式を使えます。
 
 [成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components)より、分裂の場合は全ての $n$ 元が固定されます。非分裂の場合は
 
@@ -223,10 +267,14 @@ $$
 i=-i\pmod n\quad\Longleftrightarrow\quad 2i=0\pmod n.
 $$
 
-$n$ が奇数なら2は法 $n$ で可逆なので $i=0$ のみです。$n=2m$ が偶数なら $2m\mid 2i$ は $m\mid i$ と同値で、$0\le i<2m$ の中では $0,m$ の二つです。いずれも解の個数は $\gcd(2,n)$ となります。
+$n$ が奇数なら2は法 $n$ で可逆なので $i=0$ のみです。
+
+$n=2m$ が偶数なら $2m\mid 2i$ は $m\mid i$ と同値で、$0\le i<2m$ の中では $0,m$ の二つです。いずれも解の個数は $\gcd(2,n)$ となります。
 <!-- proof-end -->
 
-$n=5$ の非分裂の場合は $1\leftrightarrow4$、$2\leftrightarrow3$、$0\leftrightarrow0$ です。$n=6$ なら $0$ と $3$ が固定されます。幾何学的成分の数 $n$ が大きくても、非分裂ならTamagawa数は1か2です。
+$n=5$ の非分裂の場合は $1\leftrightarrow4$、$2\leftrightarrow3$、$0\leftrightarrow0$ です。
+
+$n=6$ なら $0$ と $3$ が固定されます。幾何学的成分の数 $n$ が大きくても、非分裂ならTamagawa数は1か2です。
 
 ### 4.1 同じ型でTamagawa数が異なる曲線
 
@@ -250,7 +298,11 @@ $$
 \Delta=-16\cdot27\cdot5^n(4r^3+5^n).
 $$
 
-$4r^3$ は5の単元なので $v(\Delta)=n$ です。$A$ は単元だから[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小です。還元の右辺は $(x-r)^2(x+2r)$ となり、$X=x-r$ によって節点の二次部分は $y^2-3rX^2$ になります。$k^	imes$ の平方は $1,4$ なので、$r=1$ なら $3r=3$ は非平方、$r=2$ なら $3r=6\equiv1$ は平方です。[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)より、それぞれ非分裂・分裂の $I_n$ です。
+$4r^3$ は5の単元なので $v(\Delta)=n$ です。$A$ は単元だから[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小です。
+
+還元の右辺は $(x-r)^2(x+2r)$ となり、$X=x-r$ によって節点の二次部分は $y^2-3rX^2$ になります。$k^	imes$ の平方は $1,4$ なので、$r=1$ なら $3r=3$ は非平方、$r=2$ なら $3r=6\equiv1$ は平方です。
+
+[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)より、それぞれ非分裂・分裂の $I_n$ です。
 
 [乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)に代入します。
 
@@ -280,7 +332,13 @@ $E/K$ の二つのNéronモデル $\mathcal N_1,\mathcal N_2$ が与えられた
 <!-- solution-start -->
 ### 詳細解答
 
-[Néron写像性質](#def-bsd5-neron-model)で $T=\mathcal N_1$ とし、$\mathcal N_2$ を延長先に選べば恒等射の延長 $f$ を得る。逆に $T=\mathcal N_2$ とすれば $g$ を得る。$g f$ は一般ファイバーで恒等射なので $g f=\operatorname{id}$、同様に $f g=\operatorname{id}$。いずれも試験スキームが滑らかなので写像性質が適用できる。別の同型 $f'$ が恒等射を延長するなら単射性より $f'=f$ である。
+[Néron写像性質](#def-bsd5-neron-model)で $T=\mathcal N_1$ とし、$\mathcal N_2$ を延長先に選べば恒等射の延長 $f$ を得る。
+
+逆に $T=\mathcal N_2$ とすれば $g$ を得る。
+
+$g f$ は一般ファイバーで恒等射なので $g f=\operatorname{id}$、同様に $f g=\operatorname{id}$。いずれも試験スキームが滑らかなので写像性質が適用できる。
+
+別の同型 $f'$ が恒等射を延長するなら単射性より $f'=f$ である。
 <!-- solution-end -->
 
 ### A2. 良い還元の成分
@@ -306,7 +364,9 @@ $\Phi(\bar k)=\mathbb Z/8\mathbb Z$ で $F(i)=-i$ とする。$\Phi(k)$ の元�
 <!-- solution-start -->
 ### 詳細解答
 
-[Néron成分群](#def-bsd5-component-group)より $k$ 上の点は $F$ 固定点。$8\mid2i$ と $4\mid i$ は同値なので、代表 $0,\ldots,7$ の中では $0,4$ だけが解。$4+4=0$ であるため $\Phi(k)=\{0,4\}\simeq\mathbb Z/2\mathbb Z$ で位数2。
+[Néron成分群](#def-bsd5-component-group)より $k$ 上の点は $F$ 固定点。$8\mid2i$ と $4\mid i$ は同値なので、代表 $0,\ldots,7$ の中では $0,4$ だけが解。
+
+$4+4=0$ であるため $\Phi(k)=\{0,4\}\simeq\mathbb Z/2\mathbb Z$ で位数2。
 <!-- solution-end -->
 
 ### A4. 小さな環
@@ -339,7 +399,15 @@ $$
 =27\cdot125\cdot157.
 $$
 
-157は5の単元であるから $v(\Delta)=3$。$A$ も単元なので[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小。還元の多項式は $(x-2)^2(x+4)$ で、$X=x-2$ により $y^2=X^2(X+6)$。二次部分は $y^2-X^2=(y-X)(y+X)$ となり、二方向は $k$ 上で異なる。[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)により分裂 $I_3$。[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)を適用すれば $c_5=3$。
+157は5の単元であるから $v(\Delta)=3$。$A$ も単元なので[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小。
+
+還元の多項式は $(x-2)^2(x+4)$ で、$X=x-2$ により $y^2=X^2(X+6)$。
+
+二次部分は $y^2-X^2=(y-X)(y+X)$ となり、二方向は $k$ 上で異なる。
+
+[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)により分裂 $I_3$。
+
+[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)を適用すれば $c_5=3$。
 <!-- solution-end -->
 
 ### B2. 固定成分と固定点
@@ -352,7 +420,13 @@ $P$ が特殊ファイバーのあるFrobenius固定成分上の幾何学的点�
 <!-- solution-start -->
 ### 詳細解答
 
-成分が固定されるので $F(P)$ と $P$ は同じ剰余類に属し、$D=F(P)-P\in H(\bar k)$。[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components) の証明と同じように、恒等成分 $H$ にLangの定理を適用する。$Q\in H(\bar k)$ を $F(Q)-Q=D$ が成立するように選べる。すると $F(P-Q)=P+D-(Q+D)=P-Q$。$P-Q$ の成分は $P$ と同じで、[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)より $k$ 上の点である。
+成分が固定されるので $F(P)$ と $P$ は同じ剰余類に属し、$D=F(P)-P\in H(\bar k)$。
+
+[成分群によるTamagawa数の表示](#thm-bsd5-tamagawa-components) の証明と同じように、恒等成分 $H$ にLangの定理を適用する。$Q\in H(\bar k)$ を $F(Q)-Q=D$ が成立するように選べる。
+
+すると $F(P-Q)=P+D-(Q+D)=P-Q$。
+
+$P-Q$ の成分は $P$ と同じで、[Frobeniusの固定点と有理点](../../ETO/ETO7/index.md#thm-eto7-rational-fixed)より $k$ 上の点である。
 
 二つの $k$ 上の点を離散的に並べて加法を法2で定めた定数群 $\mathbb Z/2\mathbb Z$ では $F$ は恒等だから $F(Q)-Q=0$ で、$D=1$ を作れない。この群は幾何学的に二成分を持ち、Langの定理の連結性を満たしていない。
 <!-- solution-end -->
@@ -367,7 +441,11 @@ $P$ が特殊ファイバーのあるFrobenius固定成分上の幾何学的点�
 <!-- solution-start -->
 ### 詳細解答
 
-[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)により $F(i)=-i$。[有限体拡大でのFrobeniusの冪](../../ETO/ETO7/index.md#prop-eto7-extension-power)から $k_m$ の算術Frobeniusは $F^m$ で、その作用は $i\mapsto(-1)^mi$。$m$ 偶数なら全9元が固定される。$m$ 奇数なら $9\mid2i$ が必要で、2と9は互いに素なので $i=0$ のみ。従って
+[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)により $F(i)=-i$。
+
+[有限体拡大でのFrobeniusの冪](../../ETO/ETO7/index.md#prop-eto7-extension-power)から $k_m$ の算術Frobeniusは $F^m$ で、その作用は $i\mapsto(-1)^mi$。
+
+$m$ 偶数なら全9元が固定される。$m$ 奇数なら $9\mid2i$ が必要で、2と9は互いに素なので $i=0$ のみ。従って
 
 $$
 \#\Phi(k_m)=
@@ -404,11 +482,15 @@ $$
 
 629と657はいずれも5で割れない。$\Delta$ はそれぞれの式の $-16$ 倍であるから指数は両方4。$A=-3,-12$ は5の単元なので[短い整モデルの最小性判定](../BSD4/index.md#prop-bsd4-short-minimality)より最小。
 
-還元式は順に $(x-1)^2(x+2)$、$(x-2)^2(x+4)$ で、節点に移した二次部分は $y^2-3X^2$ と $y^2-6X^2$。5で3は非平方、6は1に合同だから平方。[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)から非分裂 $I_4$ と分裂 $I_4$ である。
+還元式は順に $(x-1)^2(x+2)$、$(x-2)^2(x+4)$ で、節点に移した二次部分は $y^2-3X^2$ と $y^2-6X^2$。5で3は非平方、6は1に合同だから平方。
+
+[最小短形の還元判定](../BSD4/index.md#prop-bsd4-reduction-test)と[Tate algorithmの付値判定](../BSD4/index.md#thm-bsd4-tate-table)から非分裂 $I_4$ と分裂 $I_4$ である。
 
 [還元型と局所導手指数の対応](../../EC/EC9/index.md#thm-ec9-local-conductor-types)を適用すると、乗法的還元はいずれも導手指数1である。
 
-[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)から幾何学的成分群は両方 $\mathbb Z/4\mathbb Z$ で、非分裂では $F(i)=-i$、分裂では $F(i)=i$。非分裂の固定点は $0,2$（$4mid2i$ と同値）、分裂の固定点は全4元。従って $c_5(E)=2$、$c_5(E')=4$。
+[乗法的還元のTamagawa数の計算](#prop-bsd5-multiplicative-tamagawa)から幾何学的成分群は両方 $\mathbb Z/4\mathbb Z$ で、非分裂では $F(i)=-i$、分裂では $F(i)=i$。
+
+非分裂の固定点は $0,2$（$4\mid2i$ と同値）、分裂の固定点は全4元。従って $c_5(E)=2$、$c_5(E')=4$。
 
 $\mathbb F_{25}$ 上では [有限体拡大でのFrobeniusの冪](../../ETO/ETO7/index.md#prop-eto7-extension-power) により $F^2$ が作用する。負号も恒等も二乗すると恒等だから、いずれの成分群にも4個の $\mathbb F_{25}$ 上の点がある。同じ判別式指数・導手指数でも局所Tamagawa数は異なり得る。
 <!-- solution-end -->
