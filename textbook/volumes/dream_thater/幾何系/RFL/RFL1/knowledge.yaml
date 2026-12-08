@@ -1,0 +1,31 @@
+chapter: RFL1
+scope: dream-theater
+coverage: complete
+prerequisites: [RCG8]
+forward_references: []
+concepts:
+  - id: ricci-flow.unnormalized
+    name: 非正規化 Ricci フロー
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric, geometry.ricci-curvature]
+  - id: geometry.einstein-metric
+    name: Einstein 計量
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric, geometry.ricci-curvature]
+  - id: ricci-flow.einstein-homothetic-solution
+    name: Einstein 計量からの定数倍解
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.einstein-metric, geometric-analysis.curvature-derivative-metric-scaling]
+  - id: ricci-flow.product-solution
+    name: Ricci フローの直積解
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.ricci-curvature]
+  - id: ricci-flow.parabolic-scaling
+    name: Ricci フローの放物スケール変換
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometric-analysis.curvature-derivative-metric-scaling]

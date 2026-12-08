@@ -1,6 +1,6 @@
 # DREAM THEATER — RFL — HamiltonのRicciフロー（16講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。実装着手済（2026-12-09）。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -50,4 +50,4 @@ RCGを前提とする。RFL6の準線形放物系は半線形EVOL6と区別し�
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+初回実装で本PLANをplans_progressへ移動し、系列manifestと実装章の公開目次を登録した。進捗は[系列manifest](../dream-theater-series/RFL.yaml)を参照する。未実装章の本文・公開目次・DAGの先行登録はしない。
