@@ -58,7 +58,7 @@ ANT+ANF+EC+MF+AFR+IWA+AG+CM+CAG+KAH1+HOD1+GA=207 completed chapters（12系列�
 |---|---|---:|---|
 | ATOP | [位相幾何学 I–III（独立PLAN）](../plan_done/DREAM_THEATER_ALGEBRAIC_TOPOLOGY_PLAN.md) | 42 | TOP1–7、抽象代数、FIX1、MOD2、CATB7/GEO（必要箇所） |
 | [GCO](../plan_done/DREAM_THEATER_GALOIS_COHOMOLOGY_DUALITY_PLAN.md) | 算術コホモロジーと双対性 | 8 | ANF9–21、IWA18、CATB7-01〜05 |
-| [ETO](../plans_progress/DREAM_THEATER_ETALE_COHOMOLOGY_PLAN.md) | エタールコホモロジー・有限体ゼータ（共有発展） | 12 | AG3、CATB5、CATB7、GCO1–4、ATOP16–22,28–37,41–42（比較の箇所） |
+| [ETO](../plan_done/DREAM_THEATER_ETALE_COHOMOLOGY_PLAN.md) | エタールコホモロジー・有限体ゼータ（共有発展） | 12 | AG3、CATB5、CATB7、GCO1–4、ATOP16–22,28–37,41–42（比較の箇所） |
 | [BSD](DREAM_THEATER_BSD_CONJECTURE_PLAN.md) | 楕円曲線の算術とBSD予想 | 20 | EC1–11、MF4–8、AFR必要箇所、ANF、IWA18、GCO |
 | [CYC](../plan_done/DREAM_THEATER_INTERSECTION_THEORY_PLAN.md) | 交叉理論と代数的サイクル | 12 | AG2–3、CAG、ATOP28–37,41–42、GBG20–24 |
 | [HCP](DREAM_THEATER_HODGE_CONJECTURE_PLAN.md) | Hodge予想と発展Hodge理論 | 12 | HOD1、CAG1-05〜10、CYC、ATOP、DEF1-12〜13（変動のみ） |
