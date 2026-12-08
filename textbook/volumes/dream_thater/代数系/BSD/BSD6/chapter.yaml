@@ -1,0 +1,29 @@
+id: BSD6
+title: "Tate曲線・分裂乗法的還元・局所高さの検算"
+volume: foundations
+status: supplementary
+prerequisites: [BSD5, BSD3, ANF9]
+official_scope: []
+learning_objectives:
+  - Tate曲線の係数級数と一様化の仮定を確認する
+  - 不変量と分裂乗法的還元を導く
+  - 付値から局所点の成分とTamagawa数を計算する
+  - Bernoulli多項式を使ってBSD規約の局所高さを計算する
+  - 補正前後の高さと倍加式を検算する
+definitions:
+  - { id: BSD6-DEF-01, name: "Tate曲線" }
+  - { id: BSD6-DEF-02, name: "第2 Bernoulli多項式" }
+theorems:
+  - { id: BSD6-THM-01, name: "Tate一様化定理" }
+  - { id: BSD6-PROP-01, name: "Tate曲線の不変量と還元" }
+  - { id: BSD6-PROP-02, name: "Tate曲線の付値による成分群表示" }
+  - { id: BSD6-PROP-03, name: "Tate曲線のBSD規約局所高さ" }
+canonical_examples:
+  - 5進Tate曲線の位数3の点
+  - 付値による成分の同定
+  - 成分別局所高さと倍加式
+problem_patterns: [BSD6-A1, BSD6-A2, BSD6-A3, BSD6-A4, BSD6-B1, BSD6-B2, BSD6-B3, BSD6-B4, BSD6-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }
