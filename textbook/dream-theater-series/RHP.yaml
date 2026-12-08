@@ -27,7 +27,7 @@ chapters:
     title: "算術的Stepanov法の利得と損失"
   - id: RHP6
     path: textbook/volumes/dream_thater/代数系/RHP/RHP6
-    status: planned
+    status: completed
     title: "補助CM数体と惰性素数"
   - id: RHP7
     path: textbook/volumes/dream_thater/代数系/RHP/RHP7

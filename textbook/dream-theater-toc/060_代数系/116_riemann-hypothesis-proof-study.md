@@ -6,3 +6,4 @@
 3. [RHP3 Landauの符号定理と片側零点判定](textbook/volumes/dream_thater/代数系/RHP/RHP3/index.md)
 4. [RHP4 主不等式(M)と補助評価(B)/(C)](textbook/volumes/dream_thater/代数系/RHP/RHP4/index.md)
 5. [RHP5 算術的Stepanov法の利得と損失](textbook/volumes/dream_thater/代数系/RHP/RHP5/index.md)
+6. [RHP6 補助CM数体と惰性素数](textbook/volumes/dream_thater/代数系/RHP/RHP6/index.md)
