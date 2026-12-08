@@ -2,7 +2,7 @@ id: "RHP4"
 title: "主不等式(M)と補助評価(B)/(C)"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP3]
+prerequisites: [RHP3, NA1]
 official_scope: []
 learning_objectives:
   - 中心化した平滑和と二つの二次文字による余項の関係を導出できる
