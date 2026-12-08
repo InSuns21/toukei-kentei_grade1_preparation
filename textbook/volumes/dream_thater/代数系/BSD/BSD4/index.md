@@ -273,7 +273,13 @@ $II$ は尖点を持つ既約曲線、$III$ は二成分が接し、$IV$ は三�
 
 <!-- formal-statement-start -->
 > **定理（Tate algorithmの付値判定）**
-> $p\ge5$ とし、$\mathbb Q_p$ 上の楕円曲線について最小整Weierstrassモデルを選ぶ。$d=v_p(\Delta)$、$w=v_p(j)=3v_p(c_4)-d$（$c_4=0$ なら $w=+\infty$）とするとKodaira型は次の表で決まる。
+> $p\ge5$ とし、$\mathbb Q_p$ 上の楕円曲線について最小整Weierstrassモデルを選ぶ。次の付値を用いる。
+
+$$
+d=v_p(\Delta),\qquad w=v_p(j)=3v_p(c_4)-d.
+$$
+
+> $c_4=0$ のときは $w=+\infty$ と読む。Kodaira型は次の表で決まる。
 
 | 条件 | Kodaira型 |
 | --- | --- |
