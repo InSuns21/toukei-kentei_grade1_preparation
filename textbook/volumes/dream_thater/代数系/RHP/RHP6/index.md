@@ -4,7 +4,7 @@
 
 ## 1. 虚二次体から補助数体へ
 
-数体の複素埋め込みは、有理数を固定して数体の元を複素数へ写す体の準同型です。すべての埋め込みの像が実数に入る数体を総実数体、実数に入る埋め込みが一つもない数体を総虚数体と呼びます。総実数体の二次拡大が総虚数体であれば、複素共役で対になる二つの埋め込みを一組として扱えます。
+数体の複素埋め込みは、有理数を固定して数体の元を複素数へ写す体の準同型です。どの複素埋め込みも数体の全元を実数へ送る場合を総実数体、実数体への埋め込みが一つも存在しない場合を総虚数体と呼びます。総実数体の二次拡大が総虚数体であれば、複素共役で対になる二つの埋め込みを一組として扱えます。
 
 <a id="def-rhp6-cm-field"></a>
 
@@ -33,7 +33,20 @@ $$
 <!-- formal-statement-start -->
 > **定理（二次文字による補助体の素数選択）**
 >
-> 素数 $d\equiv7\pmod8$、$K=\mathbb Q(\sqrt{-d})$、$\chi_K(n)=(n/d)$ とする。任意の有理素数 $p$ について、$\chi_K(p)=1,-1,0$ はそれぞれ $K$ における完全分裂、惰性、分岐に対応する。特に $2$ は完全分裂し、分岐する素数は $d$ のみである。
+> 素数 $d\equiv7\pmod8$ に対して $K=\mathbb Q(\sqrt{-d})$、$\chi_K(n)=(n/d)$ とする。
+>
+> 任意の有理素数 $p$ の分解型は次のように判定できる。
+
+$$
+\chi_K(p)=
+\begin{cases}
+1 & \text{完全分裂},\\
+-1 & \text{惰性},\\
+0 & \text{分岐}.
+\end{cases}
+$$
+
+> 特に $2$ は完全分裂し、分岐する素数は $d$ のみである。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -72,13 +85,14 @@ $p=2$ の場合は $D_K\equiv1\pmod8$ なので完全分裂します。一方、
 >
 > 上の $K$ と $p\ne d$ について、$K/\mathbb Q$ の算術的 Frobenius は $\chi_K(p)=1$ なら恒等写像、$\chi_K(p)=-1$ なら複素共役 $c$ である。任意の整数 $h\ge1$ について
 >
-> $$
-> 1-\chi_K(p^h)=
-> \begin{cases}
-> 2&\text{惰性かつ }h\text{ が奇数},\\
-> 0&\text{それ以外}
-> \end{cases}
-> $$
+
+$$
+1-\chi_K(p^h)=
+\begin{cases}
+2&\text{惰性かつ }h\text{ が奇数},\\
+0&\text{それ以外}
+\end{cases}
+$$
 >
 > であり、惰性の場合に限り奇数回の Frobenius が $c$ と一致する。
 <!-- formal-statement-end -->
@@ -108,16 +122,17 @@ $d=7,p=3$ では $\sqrt{-7}$ の剰余を $u$ とすると $u^2=-7=2$（法3）�
 >
 > 上の $K$、正実数 $a$、各整数 $n\ge2$ に対して $w(n)\ge w_*>0$ となる実数値関数 $w$、任意の複素数値関数 $g$ を取る。このとき
 >
-> $$
-> \begin{aligned}
-> &\sum_{n\ge2}\Lambda_K(n)g(n)(a/n-w(n))_+\\
-> &=2\sum_{\chi_K(p)=-1}\log p
-> \sum_{\substack{h\ge1\\h\text{ 奇数}}}
-> g(p^h)(a/p^h-w(p^h))_+\\
-> &\quad+\log d\sum_{h\ge1}
-> g(d^h)(a/d^h-w(d^h))_+ .
-> \end{aligned}
-> $$
+
+$$
+\begin{aligned}
+&\sum_{n\ge2}\Lambda_K(n)g(n)(a/n-w(n))_+\\
+&=2\sum_{\chi_K(p)=-1}\log p
+\sum_{\substack{h\ge1\\h\text{ 奇数}}}
+g(p^h)(a/p^h-w(p^h))_+\\
+&\quad+\log d\sum_{h\ge1}
+g(d^h)(a/d^h-w(d^h))_+ .
+\end{aligned}
+$$
 >
 > 全ての和は有限である。
 <!-- formal-statement-end -->
@@ -160,10 +175,11 @@ $g(n)=\mathbf1_{n\equiv1\pmod q}$ とすれば剰余類を限定した重みに�
 >
 > 素数 $d\equiv7\pmod8$、整数 $q\ge2$、$\gcd(q,d)=1$ とし、$K=\mathbb Q(\sqrt{-d})$、$E=K(\zeta_q)$ とする。$E$ は CM数体であり、
 >
-> $$
-> [E:K]=\varphi(q),\qquad
-> \operatorname{Gal}(E/K)\simeq(\mathbb Z/q\mathbb Z)^\times.
-> $$
+
+$$
+[E:K]=\varphi(q),\qquad
+\operatorname{Gal}(E/K)\simeq(\mathbb Z/q\mathbb Z)^\times.
+$$
 >
 > 固定した $K\subset\mathbb C$ の埋め込みを延長する $E$ の埋め込みは、複素共役で対にした全複素埋め込みからちょうど一つずつ選ぶ。
 <!-- formal-statement-end -->
@@ -237,11 +253,26 @@ Ye Yu の [固定版 Part 1 §3.1](https://github.com/sdyy1990/riemann-hypothesi
 <!-- formal-statement-start -->
 > **命題（補助円分法の素数は分裂する）**
 >
-> 正整数 $q_0$、素数 $d$ が $18480\mid q_0,\ q_0\mid2(d+1),\ q_0\nmid d+1$ を満たすとする。$s\ge1$ を整数、$T=3^{\lfloor\log_3 s\rfloor+5}2^s$、$q_1=q_0T$ とする。このとき $\gcd(q_1,d)=1$、$q_1$ を割る全素数は $K=\mathbb Q(\sqrt{-d})$ で完全分裂し、
+> 正整数 $q_0$、素数 $d$ が
+
+$$
+18480\mid q_0,\qquad q_0\mid2(d+1),\qquad q_0\nmid d+1
+$$
+
+> を満たすとする。整数 $s\ge1$ に対して
+
+$$
+T=3^{\lfloor\log_3 s\rfloor+5}2^s,\qquad q_1=q_0T
+$$
+
+> と置く。このとき $\gcd(q_1,d)=1$ である。
 >
-> $$
-> [K(\zeta_{q_1}):K]=\varphi(q_0)T .
-> $$
+> $q_1$ を割る全素数は $K=\mathbb Q(\sqrt{-d})$ で完全分裂し、
+>
+
+$$
+[K(\zeta_{q_1}):K]=\varphi(q_0)T .
+$$
 >
 > 惰性または分岐する素数は13以上である。
 <!-- formal-statement-end -->
