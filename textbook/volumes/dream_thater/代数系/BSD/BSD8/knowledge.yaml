@@ -1,0 +1,51 @@
+chapter: BSD8
+scope: dream-theater
+coverage: complete
+prerequisites: [EC7, EC8, EC9, GCO1, GCO4, IWA1]
+forward_references: []
+concepts:
+  - id: elliptic-curve.tate-module
+    name: "Tate加群"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.torsion-structure, number-theory.zp-residue-quotients]
+  - id: elliptic-curve.tate-module-rank
+    name: "Tate加群の階数と有限商"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.tate-module, elliptic-curve.torsion-structure]
+  - id: elliptic-curve.tate-galois-representation
+    name: "Tate加群のGalois表現"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.tate-module, number-theory.gco1-discrete-module]
+  - id: elliptic-curve.weil-pairing
+    name: "Weilペアリング"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.torsion-structure, elliptic-curve.pic-zero-group, number-theory.gco4-roots]
+  - id: elliptic-curve.weil-pairing-properties
+    name: "Weilペアリングの性質"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.weil-pairing, elliptic-curve.pic-zero-group, elliptic-curve.multiplication-degree]
+  - id: elliptic-curve.cyclotomic-character
+    name: "円分指標"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco4-roots, number-theory.zp-residue-quotients]
+  - id: elliptic-curve.tate-determinant
+    name: "Galois表現の行列式と円分指標"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.tate-galois-representation, elliptic-curve.weil-pairing-properties, elliptic-curve.cyclotomic-character]
+  - id: elliptic-curve.tate-good-reduction-unramified
+    name: "良還元におけるTate加群の非分岐性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.tate-galois-representation, elliptic-curve.good-reduction, number-theory.local-inertia-exact-sequence]
+  - id: elliptic-curve.tate-frobenius-polynomial
+    name: "良還元Frobeniusの特性多項式"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.tate-good-reduction-unramified, elliptic-curve.tate-determinant, elliptic-curve.frobenius-polynomial, number-theory.arithmetic-frobenius]
