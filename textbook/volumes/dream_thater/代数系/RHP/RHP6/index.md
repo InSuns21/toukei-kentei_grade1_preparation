@@ -213,7 +213,7 @@ $$
 [AB:\mathbb Q]=\varphi(dq)=\varphi(d)\varphi(q)=[A:\mathbb Q][B:\mathbb Q].
 $$
 
-中央の等式は中国剰余定理で法 $dq$ の単数が法 $d$ と法 $q$ の単数の組に対応することによります。従って $[AB:B]=[A:\mathbb Q]$ です。もし $K\subset B$ なら $K$ 上の $A$ の基底が $B$ 上で $AB$ を張り、$[AB:B]\le[A:K]=[A:\mathbb Q]/2$ となって矛盾します。従って $X^2+d$ は $B$ 上も既約で、$[E:B]=2$。塔の次数公式から
+ここで $\varphi(n)$ は法 $n$ の単数の個数です。中央の等式は中国剰余定理で法 $dq$ の単数が法 $d$ と法 $q$ の単数の組に対応することによります。従って $[AB:B]=[A:\mathbb Q]$ です。もし $K\subset B$ なら $K$ 上の $A$ の基底が $B$ 上で $AB$ を張り、$[AB:B]\le[A:K]=[A:\mathbb Q]/2$ となって矛盾します。従って $X^2+d$ は $B$ 上も既約で、$[E:B]=2$。塔の次数公式から
 
 $$
 [E:K]=[E:\mathbb Q]/2=[B:\mathbb Q]=\varphi(q).
