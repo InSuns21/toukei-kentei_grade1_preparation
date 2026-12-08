@@ -1,0 +1,23 @@
+id: "RHP5"
+title: "算術的Stepanov法の利得と損失"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP4, ANF9, FLD2]
+official_scope: []
+learning_objectives:
+  - 階乗と二項係数の素数付値を倍数の計数から導出できる
+  - 有限体の展開係数の消失から次数上界と非零解条件を導出できる
+  - 整除性の利得と損失を対数で会計し非零性の必要性を説明できる
+  - 共通項の消去と誤差の係数を追跡し反復回数の釣合いを計算できる
+definitions: []
+theorems:
+  - { id: RHP5-THM-01, name: "二項係数の素数付値公式" }
+  - { id: RHP5-THM-02, name: "有限体の重複度による点数上界" }
+  - { id: RHP5-THM-03, name: "整除性の対数会計" }
+  - { id: RHP5-THM-04, name: "共通項を消去する会計模型" }
+canonical_examples: ["二項係数210の3進付値", "有限体の全点で二重消失", "整数72の対数会計", "二点の重み付き会計"]
+problem_patterns: [RHP5-A1, RHP5-A2, RHP5-A3, RHP5-A4, RHP5-B1, RHP5-B2, RHP5-B3, RHP5-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
+past_exam_alignment: []
+integrated_exam_problems: []
