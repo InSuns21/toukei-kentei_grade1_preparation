@@ -6,7 +6,7 @@
 
 以下、$X,Y,Z,W$ は滑らかな連結複素射影多様体、次元はそれぞれ $n,m,l,s$ とします。係数は整数です。
 
-$CH^p(X)=0$ とするのは $p<0$ または $p>n$ の場合です。位相群は解析化に対する特異コホモロジーとします。
+$CH^p(X)=0$ とするのは $p<0$ または $p>n$ の場合です。$CH^p(X)=CH_{n-p}(X)$ と書き、閉部分の基本サイクルの Chow 類を $[V]$ と表します（[有理同値と Chow 群](../CYC1/index.md#def-cyc1-rational-equivalence)）。$X^{an}$ は解析化した位相空間、$H^j(X^{an};\mathbb Z)$ はその [特異コホモロジー](../../../幾何系/ATOP/ATOP28/index.md#def-atop28-cohomology) です。
 
 ## 1. 何を同じとみなすか
 
@@ -16,7 +16,7 @@ $CH^p(X)=0$ とするのは $p<0$ または $p>n$ の場合です。位相群は
 
 ### 1.1 曲線をパラメータにする
 
-滑らかな連結射影曲線 $B$ と点 $t\in B(\mathbb C)$ に対し、$i_t:X\to X\times B$ を $x\mapsto(x,t)$ とします。像は Cartier 因子であり、余次元1の正則埋込みです。
+滑らかな連結射影曲線 $B$ と点 $t\in B(\mathbb C)$ に対し、$i_t:X\to X\times B$ を $x\mapsto(x,t)$ とします。滑らかな曲線の点のイデアルは局所パラメータ1本で生成されます。積への引き戻しでも非零因子なので、像は Cartier 因子であり、[正則埋込み](../CYC7/index.md#def-cyc7-regular-immersion) の長さは1です。
 
 [refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin) による制限 $i_t^!$ は次元を1下げますが、周囲の次元も1下がるため余次元は保存します。
 
@@ -43,14 +43,20 @@ $$
 
 第二因子を $t$ に固定すると $(t,t)$ だけが残ります。
 
-局所座標 $x,y$ で対角の式は $x-y=0$、ファイバーの式は $y-t=0$ であり、対角の局所環では後者は局所パラメータです。したがって [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) の条件を満たし、長さは1です。
+$t$ の近傍で $t$ において零となる局所パラメータを選び、第一・第二因子でのその引き戻しを $x,y$ とします。対角への制限では $x=y$、ファイバーへの制限では $y=0$ です。従って対角の局所環 $\mathcal O_{C,t}$ でファイバーの方程式は局所パラメータ $y$ となり、
+
+$$
+\mathcal O_{C,t}/(y)\simeq\mathbb C
+$$
+
+です。$y$ は非零因子であり、商の長さは1です。[refined Gysin写像](../CYC8/index.md#def-cyc8-refined-gysin) の法錐はこの正則な引き戻しでは階数1の法束になり、束の引き戻しの逆写像はこの長さ1の基本サイクルを返します。
 
 $i_t^!\Gamma=[t]$、$i_u^!\Gamma=[u]$ なので任意の二点の差は $A^1(C)$ に属します。
 <!-- definition-example-end -->
 
 ### 1.2 位相で判定する
 
-前講では複素余次元 $p$ の類が実次数 $2p$ のコホモロジー類になります。その差が零かを検査します。
+前講の [サイクル類写像](../CYC10/index.md#def-cyc10-cycle-class) $\operatorname{cl}_X$ は複素余次元 $p$ の Chow 類を実次数 $2p$ のコホモロジー類に送る群準同型です。その差が零かを検査します。
 
 <a id="def-cyc11-homological-equivalence"></a>
 
@@ -148,7 +154,7 @@ $$
 \lambda:[0,1]\to B^{an},\qquad \lambda(0)=t,\quad\lambda(1)=u.
 $$
 
-$F(x,v)=(x,\lambda(v))$ は $i_t$ と $i_u$ のホモトピーです。ホモトピー不変性により両引き戻しは等しく、差のサイクル類は零です。
+$F(x,v)=(x,\lambda(v))$ は $i_t$ と $i_u$ のホモトピーです。[特異コホモロジーのホモトピー不変性](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-homotopy) により両引き戻しは等しく、差のサイクル類は零です。
 
 最後に $\operatorname{cl}_X(a-b)=0$ とします。任意の $\gamma\in CH^{n-p}(X)$ に対し [サイクル類写像の積との両立](../CYC10/index.md#thm-cyc10-ring-map) から
 
@@ -188,7 +194,7 @@ $$
 点 $(P,Q)$ 自体は次元0、余次元2なのでこの群の元ではありません。
 <!-- definition-example-end -->
 
-二つの対応 $\alpha:X\to Y$、$\beta:Y\to Z$ をつなぐには、同じ中間点 $y$ を使います。三重積 $X\times Y\times Z$ に両方を引き戻して交叉し、中間座標を忘れる押し出しを行います。
+以下で $\alpha:X\to Y$ と書くときは射そのものではなく $\alpha\in\operatorname{Corr}(X,Y)$ の型を表します。二つの対応 $\alpha:X\to Y$、$\beta:Y\to Z$ をつなぐには、同じ中間点 $y$ を使います。三重積 $X\times Y\times Z$ に両方を [平坦pullback](../CYC3/index.md#def-cyc3-pull) で引き戻して [交叉積](../CYC9/index.md#def-cyc9-intersection-product) を取り、中間座標を忘れる [固有pushforward](../CYC3/index.md#def-cyc3-push) を行います。上付きの $*$ は引き戻し、下付きの $*$ は押し出しを表します。
 
 <a id="def-cyc11-composition"></a>
 
@@ -214,7 +220,7 @@ $X\times Z$ の次元は $n+l$ だから余次元 $n$ です。三つの演算�
 <!-- definition-example-start: def-cyc11-composition -->
 **定義の確認**。全因子を $\mathbb P^1$ とし、$\alpha=[P\times Y]$、$\beta=[Q\times Z]$ とします。
 
-引き戻した台は $P\times Y\times Z$ と $X\times Q\times Z$ です。二つの点条件は異なる座標にあり局所的に独立なので交叉は $P\times Q\times Z$ の係数1の類になります。
+引き戻した台は $P\times Y\times Z$ と $X\times Q\times Z$ です。第一・第二因子の点で零になる局所パラメータをそれぞれ $x,y$ とすると、二つの台のイデアルは $(x),(y)$ です。$x$ で割った商でも $y$ は非零因子であり、$(x,y)$ による商は第三因子の局所環です。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) により交叉は $P\times Q\times Z$ の係数1の類になります。
 
 $p_{13}$ はこの曲線を $P\times Z$ に同型で写すため、体拡大次数は1です。従って $\beta\circ\alpha=[P\times Z]$ は余次元1の対応です。
 <!-- definition-example-end -->
@@ -227,7 +233,7 @@ $$
 q_*(u\cdot q^*v)=q_*u\cdot v.
 $$
 
-この式は [CYC9のGysinと固有射の整合性](../CYC9/index.md#thm-cyc9-gysin-compatibility) からも導けます。$u\times v$ を $(M\times N)\times M$ に置き、$M$ の二座標を一致させる正則閉埋込みを引き戻します。
+ここで $M$ も滑らかな連結複素射影多様体とし、$u,v$ はそれぞれ $M\times N,M$ の Chow 類です。この式は [CYC9のGysinと固有射の整合性](../CYC9/index.md#thm-cyc9-gysin-compatibility) からも導けます。$u\times v$ を $(M\times N)\times M$ に置き、$M$ の二座標を一致させる正則閉埋込みを引き戻します。
 
 引き戻した空間は $M\times N$ で、その Gysin は $u\cdot q^*v$ です（外積と Gysin の整合性および対角の合成則による）。
 
@@ -280,14 +286,26 @@ $$
 
 最後は [固有pushforwardの合成](../CYC3/index.md#prop-cyc3-push-compose) を $r_{14}q_{134}=q_{14}$ に適用しました。
 
-反対の括弧では $X\times Y\times W$ 上の射影を $h_{12},h_{24},h_{14}$ と書きます。今度は $Y\times W$ を底とする正方形から
+反対の括弧では $X\times Y\times W$ 上の射影を $h_{12},h_{24},h_{14}$ と書きます（添字は四重積の番号のままです）。今度は $Y\times W$ を底とする正方形から
 
 $$
 h_{24}^*(\gamma\circ\beta)
 =(q_{124})_*(q_{23}^*\beta\cdot q_{34}^*\gamma).
 $$
 
-従って射影公式を $q_{124}$ に適用して
+[対応の合成](#def-cyc11-composition) に代入して、射影公式を $q_{124}$ に適用します。
+
+$$
+(\gamma\circ\beta)\circ\alpha
+=(h_{14})_*\bigl(h_{12}^*\alpha\cdot(q_{124})_*(q_{23}^*\beta\cdot q_{34}^*\gamma)\bigr)
+$$
+
+$$
+=(h_{14})_*(q_{124})_*
+(q_{12}^*\alpha\cdot q_{23}^*\beta\cdot q_{34}^*\gamma)
+$$
+
+ここで $q_{124}^*h_{12}^*\alpha=q_{12}^*\alpha$ です。$h_{14}q_{124}=q_{14}$ と [固有pushforwardの合成](../CYC3/index.md#prop-cyc3-push-compose) から
 
 $$
 (\gamma\circ\beta)\circ\alpha
@@ -322,7 +340,7 @@ $\alpha$ の整部分の代表 $V\subset X\times Y$ を取ります。
 
 $p_{23}^{-1}V=X\times V$ への $j$ の引き戻しは $V\to X\times V$ のグラフです。
 
-射影 $X\times V\to V$ は相対次元 $n$ の滑らかな射なのでグラフの埋込みは長さ $n$ の正則埋込みで、法束は対角の法束の引き戻しです。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) を適用すると
+射影 $X\times V\to V$ は相対次元 $n$ の滑らかな射です。滑らかな射の切断は正則埋込みになります。具体的には $X$ の滑らかな局所座標を $x_1,\ldots,x_n$、$V$ の第一座標への射を $g$ とすると、グラフの近傍では方程式は $x_i-x_i(g(v))=0$ です。滑らかな射のエタール局所座標では、これらは相対座標の平行移動により座標変数そのものとなり、順に非零因子です。$V$ が特異でもこの議論は成立します。従ってグラフは長さ $n$ の正則埋込みであり、引き戻した対角の方程式が余接イデアルの基底になるので法束も一致します。従って [正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) を適用すると
 
 $$
 p_{12}^*[\Delta_X]\cdot p_{23}^*[V]=j_*[V].
@@ -334,7 +352,7 @@ $p_{13}j=\mathrm{id}_{X\times Y}$ なので $p_{13*}j_*[V]=[V]$ です。加法�
 
 $p_{23}^*[\Delta_Y]=k_*[X\times Y]$ であり、$p_{12}^{-1}V=V\times Y$ への引き戻しは $V$ の第二座標のグラフです。
 
-相対次元 $m$ の滑らかな射 $V\times Y\to V$ の切断なので正則性・法束の条件が満たされ、交叉は $k_*[V]$ です。$p_{13}k=\mathrm{id}$ より
+$V$ の第二座標への射を $g_Y$ とすると、$Y$ の局所座標 $y_1,\ldots,y_m$ について方程式は $y_i-y_i(g_Y(v))=0$ です。先ほどと同じ相対座標の平行移動により長さ $m$ の正則列となり、法束の条件も満たされます。[正則な引き戻しにおける交叉の基本サイクル](../CYC9/index.md#prop-cyc9-regular-restriction) から交叉は $k_*[V]$ です。$p_{13}k=\mathrm{id}$ より
 
 $$
 (p_{13})_*k_*[V]=[V].
@@ -347,7 +365,9 @@ $$
 
 $X=Y=Z=\mathbb P^1$ とし、点の類を $h$ とします。[射影直線の零次元Chow群](../CYC1/index.md#thm-cyc1-line-chow) では点の類は全て同じです。$h_i$ を三重積の第 $i$ 因子からの引き戻しとします。
 
-$h_i^2=0$ は $CH^2(\mathbb P^1)=0$ と射影の積の両立から従います。中間の点を固定した二つの場合は
+二重積では第一・第二因子からの点の引き戻しを $u,v$ と書きます。積空間を変えるときは $u,v$ はその空間の第一・第二因子を指します。
+
+$h_i^2=0$ は $CH^2(\mathbb P^1)=0$ と第4節で確認した射影の積の両立から従います。中間の点を固定した二つの場合は
 
 $$
 (p_{13})_*(h_1h_2)=h_1,\qquad (p_{13})_*(h_2h_3)=h_3
@@ -524,7 +544,18 @@ $\Delta=e+f$ とし、整数 $r\ge1$ について $(2e-3f)^{\circ r}$ を求め�
 
 [射影直線の対応の合成計算](#prop-cyc11-line-composition) において $e$ の係数は $(1,0)$、$f$ は $(0,1)$ です。
 
-係数ごとの積を取るので、$(1,0)(1,0)=(1,0)$、$(0,1)(0,1)=(0,1)$、異なる二組の積は $(0,0)$ となります。これが四つの等式です。
+ここで係数の組の積は対応の合成を表す成分ごとの積 $(a,b)(c,d)=(ac,bd)$ です。従って
+
+$$
+(1,0)(1,0)=(1,0),\qquad
+(0,1)(0,1)=(0,1),
+$$
+
+$$
+(1,0)(0,1)=(0,1)(1,0)=(0,0)
+$$
+
+となります。これが四つの等式です。
 
 $r=1$ では $2e-3f$ です。$r$ で $2^re+(-3)^rf$ が成立すると仮定します。[対応の結合律](#thm-cyc11-associativity) と双線形性によって
 
@@ -533,7 +564,7 @@ $$
 =2^{r+1}e+(-3)^{r+1}f
 $$
 
-となります。混合項は $e\circ f=f\circ e=0$ なので消えます。帰納法より全ての $r\ge1$ でこの式を得ます。
+となります。実際、混合項は $2(-3)^r(e\circ f)$ と $-3\cdot2^r(f\circ e)$ で、いずれも零です。帰納法より全ての $r\ge1$ でこの式を得ます。
 
 $\Delta=e+f$ の係数は $(1,1)$ なので左右どちらから合成しても係数は $(2^r,(-3)^r)$ のままです。[対角対応の恒等性](#thm-cyc11-diagonal-identity) の具体例になっています。
 <!-- solution-end -->
