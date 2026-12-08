@@ -19,7 +19,7 @@ chapters:
     title: "Lefschetz (1,1)定理：指数列・Hodge分解・GAGAで閉じる"
   - id: HCP4
     path: textbook/volumes/dream_thater/代数系/HCP/HCP4
-    status: planned
+    status: completed
     title: "Hard Lefschetzで複素次元3以下の全余次元を証明"
   - id: HCP5
     path: textbook/volumes/dream_thater/代数系/HCP/HCP5
