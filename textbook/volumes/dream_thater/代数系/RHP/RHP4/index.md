@@ -655,14 +655,14 @@ $$
 
 正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。
 
-$q,d\equiv3\pmod4$ かつ $d\equiv-1\pmod q$ です。[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)と[-1の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)を順に適用すると、
+$q,d\equiv3\pmod4$ かつ $d\equiv-1\pmod q$ です。[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)と[平方剰余の第一補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)を順に適用すると、
 
 $$
 \chi_d(q)=-\left(\frac{d}{q}\right)
 =-\left(\frac{-1}{q}\right)=1.
 $$
 
-また $d\equiv7\pmod8$ です。[2の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $\chi_d(2)=1$ を得ます。
+また $d\equiv7\pmod8$ です。[平方剰余の第二補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $\chi_d(2)=1$ を得ます。
 
 従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
 
