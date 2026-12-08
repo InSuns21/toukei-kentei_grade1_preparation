@@ -4,11 +4,19 @@
 
 [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) は計量の時間微分を指定します。しかし、曲率を計算するには逆計量や接続が必要です。計量の変化だけからそれらの変化を求めましょう。まず Ricci フローに限らない計量族を扱い、最後に方程式を代入します。
 
-固定した境界なしの滑らかな多様体 $M$ 上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族を $g(t)$ とします。次元は $n\ge2$、時間は開区間 $I$ に属します。
+固定した境界なしの滑らかな多様体 $M$ 上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族を $g(t)$ とします。次元は $n\ge2$、時間は開区間 $I$ に属します。初期時刻を端点とする解では、滑らかに端点まで延びる量の時間微分は片側微分として読みます。
 
 局所座標 $x^1,\ldots,x^n$ は時間に依存しないものとします。点と座標ベクトルを固定して時間微分します。[Einstein の総和規約と自由添字・ダミー添字](../../VC/VC7/index.md#def-vc7-einstein) の記法を、ここでは上下の添字に用います。添字の範囲は三次元に限定せず $1$ から $n$ とし、一つの項で同じ添字が上下に一度ずつ現れれば和を取ります。
 
-$g^{ij}$ は行列 $(g_{ij})$ の逆行列の成分です。$\delta_i^j$ は $i=j$ なら1、それ以外なら0となる Kronecker のデルタです。
+座標ベクトルを $e_i=\partial/\partial x^i$、計量の成分を $g_{ij}(t,x)=g(t)_x(e_i,e_j)$ と書きます。任意の接ベクトル $v=v^ie_i$ に対し、双線形性により
+
+$$
+g(t)_x(v,v)=g_{ij}(t,x)v^iv^j.
+$$
+
+したがって計量の対称性と正定値性は、座標基底での実対称行列 $(g_{ij})$ の対称性と正定値性に対応します。$g^{ij}$ はその逆行列の成分です。$\delta_i^j$ は $i=j$ なら1、それ以外なら0となる [Kronecker のデルタ](../../VC/VC7/index.md#def-vc7-delta) です。$\delta_{ij}$ も同じ数値を表し、Euclid 座標の単位行列の成分として用います。
+
+$\partial_t=\partial/\partial t$ は空間座標 $x$ を固定した時間微分、$\partial_i=\partial/\partial x^i$ は時刻を固定した空間微分です。時間だけの関数 $a(t)$ では $a'(t)=da/dt=\partial_t a$ と書けます。
 
 この族の瞬間的な変化率を計算の出発点にします。例えば $g(t)=(1+t)g_0$ なら、$t>-1$ で正定値性を保ち、変化率は $g_0$ です。
 
@@ -33,7 +41,16 @@ $$
 g(t)(v,v)=(1+t)(v^1)^2+(2-t)(v^2)^2>0.
 $$
 
-成分は滑らかで対称です。固定座標で微分すると $h_{11}=1,\ h_{22}=-1,\ h_{12}=h_{21}=0$。座標変換では時間に依存しない Jacobian の因子を通して微分するので、$h$ は $g$ と同じ2共変テンソルの変換則を満たします。$h$ 自体が正定値である必要はありません。
+成分は滑らかで対称です。固定座標で微分すると $h_{11}=1,\ h_{22}=-1,\ h_{12}=h_{21}=0$。一般に、時間に依存しない別の座標 $y^\alpha$ で $J^i{}_\alpha=\partial x^i/\partial y^\alpha$ とおけば、座標基底の変換と双線形性により
+
+$$
+\widetilde g_{\alpha\beta}=J^i{}_\alpha J^j{}_\beta g_{ij},
+\qquad
+\widetilde h_{\alpha\beta}
+=J^i{}_\alpha J^j{}_\beta h_{ij}.
+$$
+
+二式目は $\partial_t J^i{}_\alpha=0$ として一式目を時間微分した結果です。よって変分は座標の選び方によらない2共変テンソル場となります。また $g_{ij}=g_{ji}$ の微分から $h_{ij}=h_{ji}$、滑らかな計量族の微分から $h$ の滑らかさも従います。$h$ 自体が正定値である必要はありません。
 <!-- definition-example-end -->
 
 ## 2. 逆計量の変化
@@ -77,7 +94,7 @@ $$
 
 例えば先ほどの対角計量の逆行列は $\operatorname{diag}((1+t)^{-1},(2-t)^{-1})$ です。その時間微分は対角成分がそれぞれ $-(1+t)^{-2}$ と $(2-t)^{-2}$。命題に $h_{11}=1,\ h_{22}=-1$ を代入しても一致します。計量成分を縮める方向では、その逆の成分は増大します。
 
-以後 $h^{ij}=g^{ia}g^{jb}h_{ab}$ と書きます。これは $h$ の逆行列ではなく、二つの添字を現在の計量で上げたものです。
+以後、[計量による添字の上げ下げ](../../GEO/GEO12/index.md#def-geo12-musical) を二つの添字に適用して $h^{ij}=g^{ia}g^{jb}h_{ab}$ と書きます。これは $h$ の逆行列ではなく、二つの添字を現在の計量で上げたものです。
 
 ## 3. 体積要素の変化
 
@@ -87,7 +104,7 @@ $$
 dV_g=\sqrt{\det(g_{ij})}\,dx^1\wedge\cdots\wedge dx^n.
 $$
 
-向きを選べない多様体でも、座標の体積密度 $\sqrt{\det(g_{ij})}\,|dx^1\cdots dx^n|$ を使えば積分できます。座標変換の絶対 Jacobian が密度の変換を担います。以後 $dV_g$ はこの正の体積要素を表し、向き付きの場合は正向きの体積形式としても読めます。
+向きを選べない多様体でも、座標の体積密度 $\sqrt{\det(g_{ij})}\,|dx^1\cdots dx^n|$ を使えば積分できます。座標変換の行列を $J=(\partial x^i/\partial y^\alpha)$ とすると $\widetilde G=J^TGJ$ です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置と行列式](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) から $\sqrt{\det\widetilde G}=|\det J|\sqrt{\det G}$ となり、座標変換に伴う積分の絶対 Jacobian と一致します。以後 $dV_g$ はこの正の体積要素を表し、向き付きの場合は正向きの体積形式としても読めます。
 
 $h$ の計量に関するトレースを $\operatorname{tr}_g h=g^{ij}h_{ij}$ と書きます。正規直交基底では対角成分の和です。
 
@@ -152,7 +169,7 @@ $t=0$ では体積密度は $\sqrt2$、変化率は $\sqrt2/4$ です。一方�
 
 ## 4. 接続の変化
 
-各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) を $\nabla$ と書きます。[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) $\Gamma^k_{ij}$ は座標ベクトルの共変微分の成分です。係数そのものはテンソルの成分ではありませんが、接続の差はテンソルです。時間微分した接続も、差を時間差で割った極限なのでテンソルになります。
+各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) を $\nabla$ と書きます。[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) $\Gamma^k_{ij}$ は座標ベクトルの共変微分の成分です。係数そのものはテンソルの成分ではありませんが、[二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) です。時間微分した接続も、差を時間差で割った極限なのでテンソルになります。
 
 ここで $\nabla_i h_{jk}$ は現在の時刻の接続で空間方向に微分した成分です。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) によれば
 
@@ -186,7 +203,7 @@ $$
 
 [二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) なので、$(\nabla(t+s)-\nabla(t))/s$ は $s\ne0$ に対してテンソルです。成分の極限 $A^k_{ij}=\partial_t\Gamma^k_{ij}$ も同じ線形変換則を満たします。滑らかさは [Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から従います。
 
-捩率0より $\Gamma^k_{ij}=\Gamma^k_{ji}$ なので $A^k_{ij}=A^k_{ji}$。また [計量両立接続](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) の計量両立性 を座標で書くと
+[捩率](../../GEO/GEO13/index.md#def-geo13-torsion) は $T(X,Y)=\nabla_XY-\nabla_YX-[X,Y]$ です。座標ベクトルの Lie 括弧は0なので、捩率0から $\Gamma^k_{ij}=\Gamma^k_{ji}$、時間微分して $A^k_{ij}=A^k_{ji}$ となります。また [計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) を座標で書くと
 
 $$
 0=\partial_i g_{j\ell}
@@ -229,7 +246,7 @@ $g^{k\ell}$ を掛けて $\ell$ について縮約すると、$g^{k\ell}g_{\ell 
 
 ### 4.1 空間的に異なる伸縮の例
 
-$\mathbb R^2$ の座標 $(x,y)$ で $g(t)=e^{2tx}(dx^2+dy^2)$ とします。指数は正なので全時刻で正定値です。$t=0$ では Euclid 計量で、係数は0です。変分は $h_{ij}=2x\delta_{ij}$。従って $\nabla_1h_{ij}=2\delta_{ij}$、$\nabla_2h_{ij}=0$ です。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
+$\mathbb R^2$ の座標 $(x,y)$ で $g(t)=e^{2tx}(dx^2+dy^2)$ とします。指数は正なので全時刻で正定値です。$t=0$ では Euclid 計量で、係数は0です。一般の時刻では $h_{ij}=2xe^{2tx}\delta_{ij}$ なので、$t=0$ における変分は $h_{ij}=2x\delta_{ij}$ です。従って $\nabla_1h_{ij}=2\delta_{ij}$、$\nabla_2h_{ij}=0$ です。[Riemann 計量族の接続変分](#prop-rfl2-connection-variation) に代入すると
 
 $$
 A^1_{11}=1,\qquad A^1_{22}=-1,\qquad
@@ -415,17 +432,18 @@ $k=1$ なら $A^1_{11}=A^1_{22}=0$、$A^1_{12}=A^1_{21}=2y$。$k=2$ なら $A^2_
 一点の接空間で $g(t)$ と滑らかなベクトル族 $v(t)$ を考える。長さの二乗の微分を導き、$v(t)\ne0$ が常に単位ベクトルである場合の条件を求めよ。
 
 <!-- solution-start -->
-固定基底で $g(t)(v,v)=g_{ij}(t)v^i(t)v^j(t)$ と書いて積の微分を適用します。
+固定基底で $g(t)(v,v)=g_{ij}(t)v^i(t)v^j(t)$ と書きます。ここでは点を固定しているので全ての成分は時間だけの関数です。$\dot v^i=dv^i/dt$ とし、$\dot v$ を固定基底でこれらの成分を持つベクトルとします。積の微分を適用すると
 
 $$
-\partial_t(g_{ij}v^iv^j)
+\frac{d}{dt}(g_{ij}v^iv^j)
 =h_{ij}v^iv^j+g_{ij}\dot v^iv^j+g_{ij}v^i\dot v^j.
 $$
 
 計量の対称性から後ろ二項は等しいので、
 
 $$
-\partial_t g(v,v)=h(v,v)+2g(\dot v,v).
+\frac{d}{dt}\bigl(g(t)(v(t),v(t))\bigr)
+=h(v,v)+2g(\dot v,v).
 $$
 
 単位なら左辺は0、従って $g(\dot v,v)=-h(v,v)/2$ です。逆にこの条件が区間全体で成り立てば長さの二乗は一定で、初期値1なら全時刻で単位です。Ricci フローでは $h=-2\operatorname{Ric}$ なので $g(\dot v,v)=\operatorname{Ric}(v,v)$ となります。固定ベクトルの微分に余分な項がない理由も確認できます。
@@ -490,7 +508,7 @@ $$
 V(t)=V_0(1-2t)(1-t)^{3/2}.
 $$
 
-微分すると
+ここで $V'(t)=dV(t)/dt$ は全体積の時間微分です。積とべきの微分を用いると
 
 $$
 V'(t)=V_0\{-2(1-t)^{3/2}
