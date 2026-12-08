@@ -534,7 +534,7 @@ $X=\mathbb P^2\times\mathbb P^2$ とし、二因子の超平面類を $u,v$、$h
 <!-- solution-start -->
 ### 詳細解答
 
-第5節と同じ積空間である。[射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と [Künneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)から関係式 $u^3=v^3=0$ を使うと
+第5節と同じ積空間である。[射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)を各因子に適用すると、三乗は零になる。[有限型コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)の有理係数版は、各因子の基底の外積が積空間の基底になることを保証する。従って関係式 $u^3=v^3=0$ を使うと
 
 $$
 Lu^2=u^2v,\quad L(uv)=u^2v+uv^2,\quad Lv^2=uv^2.
@@ -600,7 +600,7 @@ $X=\mathbb P^2\times\mathbb P^2$ とし、超平面類 $u,v$ に対して $u^3=v
 <!-- solution-start -->
 ### 詳細解答
 
-1. 第5節と同じく [射影空間のコホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)と [Künneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)で積を計算する。$L$ は $u+v$ との積なので
+1. 第5節と同じく [射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)を各因子に適用すると、三乗は零になる。[有限型コホモロジーのKünneth公式](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)の有理係数版は、指定された積空間の基底を与える。$L$ は $u+v$ との積なので
 
 $$
 L\beta=(u+v)(2u^2+uv-3v^2)
