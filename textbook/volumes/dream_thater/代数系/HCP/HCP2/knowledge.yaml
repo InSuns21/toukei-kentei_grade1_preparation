@@ -1,0 +1,21 @@
+chapter: HCP2
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - HCP1
+  - CAG1-10
+  - CAG1-12
+forward_references: []
+concepts:
+  - id: hodge-conjecture.first-chern-obstruction-fibers
+    name: 第一Chern類の存在障害と逆像
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（第一Chern類の存在障害と逆像）"]
+    requires: [complex-algebraic-geometry.analytic-exponential-sequence, algebraic-geometry.sheaf-cohomology-les, kahler.integral-first-chern]
+  - id: hodge-conjecture.projective-line-chern-winding
+    name: 射影直線の遷移関数によるChern数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（射影直線の遷移関数によるChern数）"]
+    requires: [complex-manifolds.line-bundle-transition, complex-manifolds.chern-line-formula, kahler.first-chern-integrality]

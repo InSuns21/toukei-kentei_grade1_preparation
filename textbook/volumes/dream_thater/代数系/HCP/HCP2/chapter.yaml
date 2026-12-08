@@ -1,0 +1,30 @@
+id: "HCP2"
+title: "指数完全列・Picard群・第一Chern類"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - HCP1
+  - CAG1-10
+  - CAG1-12
+official_scope: []
+learning_objectives:
+  - 正規化した複素指数関数の核と局所全射性を計算し大域切断の全射性と区別する
+  - 正則線束の遷移余輪とPicard群の対応を枠変更で確認する
+  - 正規化対数から整数第一Chern類を構成し選択不変性と加法性を導く
+  - 長完全列から第一Chern類の存在障害と逆像の分類を証明する
+  - 射影直線の遷移関数から巻き数と第一Chern数の符号を計算する
+  - torsionの整数係数と実係数の差を説明する
+definitions: []
+theorems:
+  - { id: HCP2-PROP-01, name: 第一Chern類の存在障害と逆像 }
+  - { id: HCP2-PROP-02, name: 射影直線の遷移関数によるChern数 }
+canonical_examples:
+  - 穿孔複素平面上の大域対数の障害
+  - 三重重なりの正規化対数と整数余境界
+  - 射影直線のO(d)の第一Chern数
+  - torsionを含む整数類の存在判定
+problem_patterns: [HCP2-A1, HCP2-A2, HCP2-A3, HCP2-A4, HCP2-B1, HCP2-B2, HCP2-B3, HCP2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 2 }
