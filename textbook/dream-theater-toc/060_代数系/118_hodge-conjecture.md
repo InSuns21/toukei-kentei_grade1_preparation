@@ -1,0 +1,4 @@
+<a id="dt-subject-hodge-conjecture"></a>
+### Hodge予想と発展Hodge理論
+
+1. [HCP1 有理Hodge類・Tate twist・Hodge予想の同値定式化](textbook/volumes/dream_thater/代数系/HCP/HCP1/index.md)

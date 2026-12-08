@@ -1,0 +1,32 @@
+id: "HCP1"
+title: "有理Hodge類・Tate twist・Hodge予想の同値定式化"
+volume: "foundations"
+status: supplementary
+prerequisites:
+  - HOD1-15
+  - CYC10
+official_scope: []
+learning_objectives:
+  - 有理Hodge類とHodgeフィルトレーションの判定を共役条件から導く
+  - Tate twistの型・重さ・フィルトレーションの移動を計算する
+  - 有理純Hodge構造の射と有理Hodge類の評価同型を証明する
+  - 特異部分も含む代数的サイクル類の型を双対性と引き戻しから証明する
+  - Hodge予想の線形結合・全射・射の同値定式化を証明する
+  - 曲線と射影直線の積で全余次元の全射性を確認する
+definitions:
+  - { id: HCP1-DEF-01, name: 有理Hodge構造のTate twist }
+  - { id: HCP1-DEF-02, name: 有理純Hodge構造の射 }
+theorems:
+  - { id: HCP1-PROP-01, name: 有理Hodge類のフィルトレーション判定 }
+  - { id: HCP1-PROP-02, name: Tate twistによる有理Hodge類の表示 }
+  - { id: HCP1-THM-01, name: 代数的サイクル類のHodge型 }
+  - { id: HCP1-PROP-03, name: Hodge予想の同値定式化 }
+canonical_examples:
+  - 射影直線の二次Hodge構造のTate twist
+  - 滑らかな連結射影曲線の全余次元
+  - 射影直線の積のHodgeダイヤモンドとサイクル類
+problem_patterns: [HCP1-A1, HCP1-A2, HCP1-A3, HCP1-A4, HCP1-B1, HCP1-B2, HCP1-B3, HCP1-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 6, review: 3 }

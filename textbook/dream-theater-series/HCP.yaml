@@ -1,0 +1,55 @@
+version: 1
+id: HCP
+title: "Hodge予想と発展Hodge理論"
+plan: textbook/plans_progress/DREAM_THEATER_HODGE_CONJECTURE_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: HCP1
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP1
+    status: completed
+    title: "有理Hodge類・Tate twist・Hodge予想の同値定式化"
+  - id: HCP2
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP2
+    status: planned
+    title: "指数完全列・Picard群・第一Chern類"
+  - id: HCP3
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP3
+    status: planned
+    title: "Lefschetz (1,1)定理：指数列・Hodge分解・GAGAで閉じる"
+  - id: HCP4
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP4
+    status: planned
+    title: "Hard Lefschetzで複素次元3以下の全余次元を証明"
+  - id: HCP5
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP5
+    status: planned
+    title: "曲線の積・射影空間・曲面の例と具体cycle class"
+  - id: HCP6
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP6
+    status: planned
+    title: "K3曲面のPicard格子・有理(1,1)とHodge数の区別"
+  - id: HCP7
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP7
+    status: planned
+    title: "中間Jacobian・Abel–Jacobi写像と積分の周期"
+  - id: HCP8
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP8
+    status: planned
+    title: "Griffiths群・通常関数・有理同値より弱い不変量"
+  - id: HCP9
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP9
+    status: planned
+    title: "混合Hodge構造：重み・開曲線の具体例"
+  - id: HCP10
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP10
+    status: planned
+    title: "Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界"
+  - id: HCP11
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP11
+    status: planned
+    title: "整数Hodge予想の反例・torsionと有理係数の違い"
+  - id: HCP12
+    path: textbook/volumes/dream_thater/代数系/HCP/HCP12
+    status: planned
+    title: "次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性"
