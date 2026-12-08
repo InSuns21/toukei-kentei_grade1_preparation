@@ -1,0 +1,41 @@
+chapter: BSD7
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD5, EC3]
+forward_references: []
+concepts:
+  - id: elliptic-curve.neron-differential
+    name: "Néron微分"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.neron-model, elliptic-curve.minimal-model]
+  - id: elliptic-curve.minimal-model-differential
+    name: "最小モデルからのNéron微分"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.neron-differential, elliptic-curve.neron-model-existence]
+  - id: elliptic-curve.differential-scaling
+    name: "Weierstrass微分の尺度変換"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.admissible-transformation]
+  - id: elliptic-curve.real-period-integral
+    name: "実周期の根による積分表示"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd-real-period, elliptic-curve.inverse-uniformization]
+  - id: elliptic-curve.real-lattice-period
+    name: "実成分数と格子の基本周期"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.period-lattice, elliptic-curve.inverse-uniformization, elliptic-curve.real-period-integral]
+  - id: elliptic-curve.complex-period-area
+    name: "複素周期面積"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.period-lattice]
+  - id: elliptic-curve.complex-area-lattice
+    name: "複素周期面積の格子表示"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.complex-period-area, elliptic-curve.inverse-uniformization]
