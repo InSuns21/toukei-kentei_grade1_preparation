@@ -110,7 +110,7 @@ $$
 
 第一と第三の生成元は定義から $u,v$ である。これで有理分解が得られた。
 
-複素係数では[コンパクトKähler多様体のHodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を各因子と積に使える。閉じた純型の形式を各因子から引き戻してくさび積を取ると、閉じた $(p+r,q+s)$ 型の形式になる（正則射影は型を保存する）。Künneth同型でこれらの外積は全空間の基底を与え、Hodge型の直和性から型ごとの部分を尽くす。
+複素係数では[コンパクトKähler多様体のHodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)を各因子と積に使える。閉じた純型の形式を各因子から引き戻してくさび積を取ると、閉じた $(p+r,q+s)$ 型の形式になる（正則射影は型を保存する）。[Künneth同型](../../../幾何系/ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology)でこれらの外積は全空間の基底を与え、Hodge型の直和性から型ごとの部分を尽くす。
 
 点類 $u,v$ の型は $(1,1)$ である。混合成分の複素化は型の組合せで
 
@@ -139,7 +139,7 @@ $$
 B_D(b,y)=\int_D b\smile y
 $$
 
-がある。[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)から $B_D(b,y)=-B_D(y,b)$、Poincaré双対性から非退化である。非退化とは、全ての $y$ との値が零になる $b$ は零だけという意味である。
+がある。[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)から $B_D(b,y)=-B_D(y,b)$、[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)から非退化である。非退化とは、全ての $y$ との値が零になる $b$ は零だけという意味である。
 
 二つの一次類を掛けたテンソルを、第二因子の一次類とのこの積で第一因子の一次類へ変換する。これにより混合成分を行列で扱える。
 
@@ -248,10 +248,10 @@ $$
 \end{aligned}
 $$
 
-一方 $\int_C j^*(x\boxtimes y)=\int_C x\,f^*y$ である。従って全ての $x,y$ について $\int_C x(T_t(y)-f^*y)=0$。Poincaré双対性の非退化性から $T_t=f^*$ である。前節の同型の単射性によって $t=t_f$ が従う。
+一方 $\int_C j^*(x\boxtimes y)=\int_C x\,f^*y$ である。従って全ての $x,y$ について $\int_C x(T_t(y)-f^*y)=0$。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の非退化性から $T_t=f^*$ である。前節の同型の単射性によって $t=t_f$ が従う。
 <!-- proof-end -->
 
-特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。$V_C$ の次元を $2g$ とする。Hodge分解と複素共役から $g=\dim_{\mathbb C}H^{1,0}(C)$ である。交代形式の非退化性により、$\int_C a_i b_j=\delta_{ij}$、$\int_C a_i a_j=\int_C b_i b_j=0$ となる有理基底 $a_1,b_1,\dots,a_g,b_g$ を取れる。実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
+特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。$V_C$ の次元を $2g$ とする。[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)と複素共役から $g=\dim_{\mathbb C}H^{1,0}(C)$ である。交代形式の非退化性により、$\int_C a_i b_j=\delta_{ij}$、$\int_C a_i a_j=\int_C b_i b_j=0$ となる有理基底 $a_1,b_1,\dots,a_g,b_g$ を取れる。実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
 
 任意の $y=\sum_i(r_i a_i+s_i b_i)$ について
 
@@ -301,6 +301,8 @@ $$
 
 <a id="ref-hcp5-jacobian-period"></a>
 
+### Jacobianの周期格子表示（引用する定理）
+
 ここで古典的Jacobian理論の入力を用いる。滑らかな連結複素射影曲線では、上の積分で定めた準同型は $H_1(C;\mathbb Z)$ を格子 $\Lambda_C$ と同一視し、
 
 $$
@@ -348,7 +350,7 @@ $$
 F=(S^{1,0})^*:U_C^*\to U_D^*
 $$
 
-と置く。$S$ の整数格子上の写像をホモロジー側に双対化した写像を $S_*:H_1(C;\mathbb Z)\to H_1(D;\mathbb Z)$ とする。普遍係数定理と有限自由性によりこの双対が定まる。任意の整数一次ホモロジー類 $\gamma$ と $\omega\in U_D$ に対し、
+と置く。$S$ の整数格子上の写像をホモロジー側に双対化した写像を $S_*:H_1(C;\mathbb Z)\to H_1(D;\mathbb Z)$ とする。[コホモロジーの普遍係数定理](../../../幾何系/ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)と有限自由性によりこの双対が定まる。任意の整数一次ホモロジー類 $\gamma$ と $\omega\in U_D$ に対し、
 
 $$
 F(\lambda_\gamma)(\omega)
@@ -494,7 +496,7 @@ $$
 \mathbb Q\operatorname{cl}_{\mathbb Q}([\Gamma_i])
 $$
 
-であり、右辺は直和で次元4である。実際、混合部分へ射影すれば後二項は独立であり、前二項もKünneth分解から独立である。
+であり、右辺は直和で次元4である。実際、混合部分へ射影すれば後二項は独立であり、前二項も[曲線積の二次群のKünneth分解](#prop-hcp5-curve-product-hodge)から独立である。
 
 ### 7.2 複素次元が同じでも有理類の数が違う場合
 
