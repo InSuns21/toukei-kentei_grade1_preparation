@@ -158,7 +158,15 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$n,k$ を固定します。[暗号方式の正当性](#def-mcr1-correctness)より、各平文 $m$ について失敗確率は0です。もしある $r\in\mathcal R_n$ で復号に失敗するとします。$K=k$ を生成する乱数列の集合を $D_k=\{s\in\mathcal S_n:\operatorname{Gen}(1^n;s)=k\}$ と置きます。$S$ と $R$ の[独立性](../../../解析系/F0/F0-00P3/index.md#def-f0-00p3-independent-events)と一様性から、$|D_k|$ を集合の要素数として
+$n,k$ を固定します。[暗号方式の正当性](#def-mcr1-correctness)より、各平文 $m$ について失敗確率は0です。
+
+もしある $r\in\mathcal R_n$ で復号に失敗するとします。鍵 $k$ を生成する乱数列の集合を次のように置きます。
+
+$$
+D_k=\{s\in\mathcal S_n:\operatorname{Gen}(1^n;s)=k\}.
+$$
+
+$S$ と $R$ の[独立性](../../../解析系/F0/F0-00P3/index.md#def-f0-00p3-independent-events)と一様性から、$|D_k|$ を集合の要素数として
 
 $$
 \begin{aligned}
