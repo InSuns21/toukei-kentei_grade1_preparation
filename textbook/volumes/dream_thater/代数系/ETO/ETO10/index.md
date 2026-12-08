@@ -8,7 +8,7 @@ $k=\mathbb F_q$（$q$ は素数冪）、$K=\bar k$、$\ell\nmid q$ を素数、$
 
 [有限体上のFrobenius射](../ETO7/index.md#def-eto7-scheme-frobenius) の $K$ への基底変換を $F$ とします。座標を $q$ 乗する射です。[Frobeniusの固定点と有理点](../ETO7/index.md#thm-eto7-rational-fixed) によると $F^m$ の幾何的固定点は $X(\mathbb F_{q^m})$ です。その個数を $N_m$ とします。
 
-一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) はを考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。次数 $i$ の空間への $F^*$ の作用を $A_i$ とします。[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
+一方、[l進エタールコホモロジー](../ETO8/index.md#def-eto8-adic-cohomology) を考えます。滑らかな幾何的連結射影多様体では [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) により各群は有限次元です。次数 $i$ の空間への $F^*$ の作用を $A_i$ とします。[Frobenius射の引き戻しと幾何Galois作用](../ETO7/index.md#thm-eto7-geometric-action) の有限係数版を互換な逆極限、係数拡大に移すと、これは幾何 Frobenius の作用と一致します。引き戻しの合成則から $F^m$ の作用は $A_i^m$ です。
 
 線形写像の跡 $\operatorname{tr}$ は行列の対角成分の和であり、基底に依存しません。例えば有限集合の関数空間で置換が基底を入れ替えると、対角成分は固定された基底で1、その他で0です。従って跡は固定点数です。正次元の場合は各次数の跡を交代符号で加えます。
 
@@ -17,7 +17,7 @@ $k=\mathbb F_q$（$q$ は素数冪）、$K=\bar k$、$\ell\nmid q$ を素数、$
 <!-- formal-statement-start -->
 > **定理（有限体上のLefschetz跡公式）**
 >
-> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数とする。$A_i$ を $H^i(\bar X,\mathbb Q_\ell)$ 上の幾何 Frobenius の作用とする。任意の整数 $m\ge1$ について
+> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数とする。$\bar X=X_{\overline{\mathbb F_q}}$ とし、$A_i$ を $H^i(\bar X,\mathbb Q_\ell)$ 上の幾何 Frobenius の作用とする。任意の整数 $m\ge1$ について
 
 $$
 \# X(\mathbb F_{q^m})
@@ -163,7 +163,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（有限体ゼータの行列式表示と有理性）**
 >
-> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数とする。$A_i$ を $H^i(\bar X,\mathbb Q_\ell)$ 上の幾何 Frobenius の作用とし、$P_i(t)=\det(I-tA_i)$ と置く。すると
+> $X$ を $\mathbb F_q$ 上の滑らかな幾何的連結射影多様体、$d=\dim X$、$\ell\nmid q$ を素数とする。$\bar X=X_{\overline{\mathbb F_q}}$ とし、$A_i$ を $H^i(\bar X,\mathbb Q_\ell)$ 上の幾何 Frobenius の作用とし、$P_i(t)=\det(I-tA_i)$ と置く。すると
 
 $$
 Z(X,t)=\prod_{i=0}^{2d}P_i(t)^{(-1)^{i+1}}
