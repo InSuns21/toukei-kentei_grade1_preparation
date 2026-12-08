@@ -2,7 +2,7 @@ id: RFL2
 title: "逆計量・体積要素・接続の変分"
 volume: foundations
 status: supplementary
-prerequisites: [RFL1]
+prerequisites: [RFL1, VC7]
 official_scope: []
 learning_objectives:
   - 固定座標で計量の変分と逆計量の微分を導出できる
@@ -14,7 +14,7 @@ definitions:
 theorems:
   - { id: RFL2-PROP-01, name: "逆計量の変分" }
   - { id: RFL2-PROP-02, name: "体積要素の変分" }
-  - { id: RFL2-PROP-03, name: "Levi-Civita 接続の変分" }
+  - { id: RFL2-PROP-03, name: "Riemann 計量族の接続変分" }
   - { id: RFL2-COR-01, name: "Ricci フローにおける変分公式" }
 canonical_examples: [対角計量の変化, 位置依存の伸縮, 丸い球面]
 problem_patterns: [RFL2-A01, RFL2-A02, RFL2-A03, RFL2-A04, RFL2-B01, RFL2-B02, RFL2-B03, RFL2-C01]
