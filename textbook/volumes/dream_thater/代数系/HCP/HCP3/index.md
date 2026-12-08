@@ -144,11 +144,30 @@ $$
 <!-- proof-start -->
 ### 証明
 
-滑らかな連結多様体 $X$ は既約である。一般点の線束のファイバーは関数体上の一次元空間なので、非零有理切断 $s$ を一つ選ぶ。局所基底 $e_i$ で $s=f_i e_i$ と書けば、重なりで $e_j=g_{ij}e_i$ より $f_i=g_{ij}f_j$ となる。従って $f_i/f_j$ は単元で、[Cartier因子の定義](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)を満たす。付随層の局所基底 $1/f_i$ の遷移も $f_i/f_j=g_{ij}$ だから、[Cartier因子からの付随層](../../AG/AG2-07/index.md#prop-ag2-07-associated-gluing)を $L$ と同定できる。
+滑らかな連結多様体 $X$ は既約である。一般点の線束のファイバーは関数体上の一次元空間なので、非零有理切断 $s$ を一つ選ぶ。
+
+局所基底 $e_i$ で $s=f_i e_i$ と書く。重なりでの基底変換から
+
+$$
+e_j=g_{ij}e_i,\qquad f_i e_i=f_jg_{ij}e_i,
+\qquad \frac{f_i}{f_j}=g_{ij}.
+$$
+
+従って比は正則単元で、[Cartier因子の定義](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)を満たす。付随層の局所基底 $1/f_i$ も同じ遷移関数を持つので、[Cartier因子からの付随層](../../AG/AG2-07/index.md#prop-ag2-07-associated-gluing)を $L$ と同定できる。
 
 ここで局所方程式の零・極の位数を整数係数として数えたサイクルを $D=\sum_j m_j D_j$ とする。$D_j$ は相異なる既約な余次元1部分多様体であり、$m_j$ は負でもよい。滑らかさにより余次元1点の局所環は離散付値環で、位数が定義される。
 
-位相的比較には支持付きの第一Chern類を用いる。これは非零切断で自明化した部分上で零となる相対コホモロジー類であり、通常の第一Chern類へ写る。具体的に $S$ を $D_j$ の特異集合および異なる成分の交わりの和、$U=M\setminus S$ とする。$U$ 上では因子の台は互いに交わらない滑らかな複素超曲面である。各成分の近くで局所座標 $z$ を法方向に選ぶと切断の係数は $z^{m_j}u$（$u$ は非零正則関数）と書ける。因子の外で $s$ は非零正則枠となる。
+位相的比較には支持付きの第一Chern類を用いる。これは非零切断で自明化した部分上で零となる相対コホモロジー類であり、通常の第一Chern類へ写る。
+
+具体的に $S$ を各成分の特異集合および異なる成分の交わりの和とする。補集合 $U=M\setminus S$ 上では因子の台は互いに交わらない滑らかな複素超曲面である。
+
+各成分の近くで法方向の局所座標 $z$ を選ぶと、切断の係数は
+
+$$
+z^{m_j}u
+$$
+
+と書ける。ここで $u$ は非零正則関数である。因子の外で $s$ は非零正則枠となる。
 
 複素法円板の正向き境界上で、切断の係数を絶対値で割って円周への写像としたときの[円周ループの巻き数](../../../幾何系/ATOP/ATOP6/index.md#def-atop6-winding-number)は
 
@@ -222,7 +241,21 @@ $$
 
 ### 5.1 射影平面の例
 
-$X=\mathbb P^2_{\mathbb C}$ とする。[射影空間の整数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)より $H^2(X^{\mathrm{an}};\mathbb Z)=\mathbb Zh$ であり、$h$ は直線の双対類である。[サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)から $h$ は $(1,1)$ 型である。従って $\beta=-3h/2$ は有理Hodge類で、$2\beta=-3h$ を持つ代数的線束として $\mathcal O(-3)$ を取れる。直線 $H$ の負の三倍の因子 $D=-3H$ に対し
+$X=\mathbb P^2_{\mathbb C}$ とする。[射影空間の整数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)より
+
+$$
+H^2(X^{\mathrm{an}};\mathbb Z)=\mathbb Zh.
+$$
+
+ここで $h$ は直線の双対類である。[サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)から、この生成元は $(1,1)$ 型である。
+
+従って有理Hodge類 $\beta=-3h/2$ に対して
+
+$$
+2\beta=-3h=c_1(\mathcal O(-3))_{\mathbb Q}.
+$$
+
+直線 $H$ の負の三倍の因子 $D=-3H$ に対し
 
 $$
 \operatorname{cl}_{\mathbb Q}(D/2)=-\frac32h.
@@ -445,7 +478,17 @@ $$
 r_{\mathbb Q}(\alpha)=8r_{\mathbb Q}(u)-15r_{\mathbb Q}(v)=12\beta.
 $$
 
-2. 係数包含をさらに複素係数へ合成すると $r_{\mathbb C}(\alpha)=12\beta_{\mathbb C}$。仮定によりこれは $(1,1)$ 型である。$u,v$ のそれぞれの型については何も仮定していない。射影性・滑らかさから $X^{\mathrm{an}}$ はコンパクトKählerであるため[Lefschetz (1,1)定理](#thm-hcp3-lefschetz-11)で $c_1(K)=\alpha$ となる正則線束 $K$ が存在する。[GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)で代数的線束 $L$ に戻し、[因子のサイクル類と第一Chern類](#prop-hcp3-divisor-chern)で整数サイクル $D$ を取ると
+2. 係数包含をさらに複素係数へ合成すると
+
+$$
+r_{\mathbb C}(\alpha)=12\beta_{\mathbb C}\in H^{1,1}(M).
+$$
+
+この条件は仮定から従う。$u,v$ のそれぞれの型については何も仮定していない。
+
+射影性・滑らかさから $M=X^{\mathrm{an}}$ はコンパクトKählerである。[Lefschetz (1,1)定理](#thm-hcp3-lefschetz-11)で $c_1(K)=\alpha$ となる正則線束 $K$ が存在する。
+
+[GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)で代数的線束 $L$ に戻し、[因子のサイクル類と第一Chern類](#prop-hcp3-divisor-chern)で整数サイクル $D$ を取ると
 
 $$
 \operatorname{cl}_{\mathbb Q}(D)
