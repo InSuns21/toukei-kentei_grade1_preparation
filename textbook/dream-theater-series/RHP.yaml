@@ -15,7 +15,7 @@ chapters:
     title: "重み付き素数冪和とMellin・Perron反転"
   - id: RHP3
     path: textbook/volumes/dream_thater/代数系/RHP/RHP3
-    status: planned
+    status: completed
     title: "Landauの符号定理と片側零点判定"
   - id: RHP4
     path: textbook/volumes/dream_thater/代数系/RHP/RHP4
