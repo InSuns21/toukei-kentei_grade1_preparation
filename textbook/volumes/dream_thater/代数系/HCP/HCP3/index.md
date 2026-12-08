@@ -4,13 +4,35 @@
 
 [第一Chern類の存在障害と逆像](../HCP2/index.md#prop-hcp2-obstruction-fibers)によって、整数二次類が正則線束から来るかどうかは、正則関数層の二次コホモロジーへの写像で判定できるようになった。一方、[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)は複素化した類の型で判定する。二つの判定がどう一致するのかを調べると、余次元1のHodge予想に到達する。
 
-まず $M$ をコンパクトKähler多様体とする。$r_{\mathbb C}:H^2(M;\mathbb Z)\to H^2(M;\mathbb C)$ は係数包含に伴う写像である。$H^{p,q}(M)$ は[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand)を表す。多様体は境界なしとし、複素次元を超える型は零空間とする。$a^{p,q}=\operatorname{pr}^{p,q}(a)$ は二次類 $a$ のHodge分解における型別射影を表す。形式に同じ上付き添字を使うときは点ごとの型成分を表し、両者の対応には調和代表を用いる。$H^2(M,\mathcal O_M)$ は正則関数の層コホモロジーであり、ここではまだ $H^{0,2}(M)$ と同一視しない。
+まず $M$ をコンパクトKähler多様体とする。$r_{\mathbb C}:H^2(M;\mathbb Z)\to H^2(M;\mathbb C)$ は係数包含に伴う写像である。$H^{p,q}(M)$ は[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand)を表す。多様体は境界なしとし、複素次元を超える型は零空間とする。二次類 $a$ のHodge分解における型別射影を
+
+$$
+a^{p,q}=\operatorname{pr}^{p,q}(a)
+$$
+
+と書く。形式に同じ上付き添字を使うときは点ごとの型成分を表し、両者の対応には調和代表を用いる。$H^2(M,\mathcal O_M)$ は正則関数の層コホモロジーであり、ここではまだ $H^{0,2}(M)$ と同一視しない。
 
 ## 2. 整数類から正則関数層への写像
 
 局所定数の整数値関数を正則関数とみなす包含 $\underline{\mathbb Z}\to\mathcal O_M$ が、前講の障害写像 $\iota_2$ を誘導する。これを計算するには、層の写像を微分形式の複体へ持ち上げる。
 
-$\mathcal A^k$ を滑らかな複素係数 $k$ 形式の層、$\mathcal A^{0,k}$ を滑らかな $(0,k)$ 形式の層とする。形式の $(0,k)$ 成分を取る写像を $P_k$ と書く。[型別外微分の局所公式](../../../幾何系/CM/CM2-02/index.md#thm-cm2-02-local-formula)によると $d=\partial+\bar\partial$ である。$\partial$ は $(p,q)$ 形式を $(p+1,q)$ 型へ、$\bar\partial$ は $(p,q+1)$ 型へ移す。従って、$k$ 形式のうち $\partial$ を作用させた成分には必ず第一添字が1以上現れる。$\bar\partial$ を作用させた成分の第一添字は変わらない。従って
+$\mathcal A^k$ を滑らかな複素係数 $k$ 形式の層、$\mathcal A^{0,k}$ を滑らかな $(0,k)$ 形式の層とする。滑らかな $(p,q)$ 形式の層は一般に $\mathcal A^{p,q}$ と書く。形式の $(0,k)$ 成分を取る写像を $P_k$ と書く。
+
+[型別外微分の局所公式](../../../幾何系/CM/CM2-02/index.md#thm-cm2-02-local-formula)によると
+
+$$
+d=\partial+\bar\partial
+$$
+
+である。型別外微分の二つの作用素は、形式の型を次のように変える。
+
+$$
+\partial:\mathcal A^{p,q}\to\mathcal A^{p+1,q},
+\qquad
+\bar\partial:\mathcal A^{p,q}\to\mathcal A^{p,q+1}.
+$$
+
+従って外微分後に第一添字が零となる項は、もともと第一添字が零だった成分に $\bar\partial$ を作用させたものだけである。従って
 
 $$
 P_{k+1}(d\eta)=\bar\partial(P_k\eta).
@@ -18,7 +40,13 @@ $$
 
 この等式は、型を取り出す操作がコホモロジー類の写像を作るための鍵である。
 
-[曲線の場合のDolbeault比較](../../CAG/CAG1-12/index.md#thm-cag1-12-dolbeault-isomorphism)と同じ方法で、正則関数層の二次コホモロジーを[Dolbeaultコホモロジー](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-cohomology) $H_{\bar\partial}^{0,2}(M)$ と同定する。すなわち閉 $(0,2)$ 形式を $\bar\partial$ 完全形式による差で割った群である。次に[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の調和代表による同型で $H^{0,2}(M)$ に移す。この合成同型を $\Phi:H^2(M,\mathcal O_M)\to H^{0,2}(M)$ と書く。
+[曲線の場合のDolbeault比較](../../CAG/CAG1-12/index.md#thm-cag1-12-dolbeault-isomorphism)と同じ方法で、正則関数層の二次コホモロジーを[Dolbeaultコホモロジー](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-cohomology) $H_{\bar\partial}^{0,2}(M)$ と同定する。すなわち閉 $(0,2)$ 形式を $\bar\partial$ 完全形式による差で割った群である。次に[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の調和代表による同型で $H^{0,2}(M)$ に移す。この合成同型を
+
+$$
+\Phi:H^2(M,\mathcal O_M)\to H^{0,2}(M)
+$$
+
+と書く。
 
 <a id="prop-hcp3-obstruction-projection"></a>
 
@@ -54,7 +82,28 @@ $$
 \end{array}
 $$
 
-$P_0$ は恒等写像であり、左端の縦矢印は定数関数を正則関数として読む包含である。各形式の層は滑らかな1の分割を掛けられる細層である。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)により、この解消の大域切断複体で層コホモロジーを計算できる。定数層と特異コホモロジーの比較は前講と同じ自然な比較を使う。従って左端の包含の誘導写像は、複素係数de Rham類 $[\eta]_d$ を $[P_2\eta]_{\bar\partial}$ へ送る写像である。角括弧の下添字 $d,\bar\partial$ はどちらの微分に関するコホモロジー類かを指定する。実際 $d\eta=0$ なら $\bar\partial P_2\eta=0$ であり、代表を $\eta+d\xi$ に換えると像の差は $\bar\partial P_1\xi$ なので同じ類となる。
+$P_0$ は恒等写像であり、左端の縦矢印は定数関数を正則関数として読む包含である。各形式の層は滑らかな1の分割を掛けられる細層である。[細層の非巡回性](../../CAG/CAG1-12/index.md#lem-cag1-12-fine-acyclic)により、この解消の大域切断複体で層コホモロジーを計算できる。定数層と特異コホモロジーの比較は前講と同じ自然な比較を使う。
+
+従って左端の包含の誘導写像は
+
+$$
+[\eta]_d\longmapsto[P_2\eta]_{\bar\partial}
+$$
+
+となる。角括弧の下添字 $d,\bar\partial$ はどちらの微分に関するコホモロジー類かを指定する。実際、閉形式の像は次の通り閉形式である。
+
+$$
+d\eta=0\quad\Longrightarrow\quad
+\bar\partial P_2\eta=P_3(d\eta)=0.
+$$
+
+代表を $\eta+d\xi$ に換えても
+
+$$
+P_2(\eta+d\xi)-P_2\eta=\bar\partial P_1\xi
+$$
+
+だから像の類は変わらない。
 
 整数層の包含は $\underline{\mathbb Z}\to\underline{\mathbb C}\to\mathcal O_M$ と分解する。従って $\iota_2(\alpha)$ は $r_{\mathbb C}(\alpha)$ の任意の閉形式代表にこの操作を行った類となる。
 
@@ -155,7 +204,14 @@ e_j=g_{ij}e_i,\qquad f_i e_i=f_jg_{ij}e_i,
 \qquad \frac{f_i}{f_j}=g_{ij}.
 $$
 
-各 $f_i$ は非零有理関数であり、$g_{ij}$ は代数的線束の遷移関数だから比は重なりで正則単元である。従って、[Cartier因子の定義](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)を満たす。付随層の局所基底 $1/f_i$ も同じ遷移関数を持つので、[Cartier因子からの付随層](../../AG/AG2-07/index.md#prop-ag2-07-associated-gluing)を $L$ と同定できる。実際、$1/f_j=(f_i/f_j)(1/f_i)=g_{ij}(1/f_i)$ なので、局所基底 $1/f_i$ を $e_i$ に送る同型は重なりで一致する。
+各 $f_i$ は非零有理関数であり、$g_{ij}$ は代数的線束の遷移関数だから比は重なりで正則単元である。従って、[Cartier因子の定義](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor)を満たす。付随層の局所基底 $1/f_i$ も同じ遷移関数を持つので、[Cartier因子からの付随層](../../AG/AG2-07/index.md#prop-ag2-07-associated-gluing)を $L$ と同定できる。実際、
+
+$$
+\frac1{f_j}=\frac{f_i}{f_j}\frac1{f_i}
+=g_{ij}\frac1{f_i}
+$$
+
+なので、局所基底 $1/f_i$ を $e_i$ に送る同型は重なりで一致する。
 
 ここで局所方程式の零・極の位数を整数係数として数えたサイクルを $D=\sum_j m_j D_j$ とする。$D_j$ は相異なる既約な余次元1部分多様体であり、$m_j$ は負でもよい。滑らかさにより余次元1点の局所環は離散付値環で、位数が定義される。
 
@@ -191,7 +247,7 @@ $$
 
 相対第一Chern類の法円板上での評価はこの整数である。実際、境界の枠 $s=f e_i$ を外側の円板の枠とし、円板二枚を球面に貼り合わせる。内側の枠を $u e_i$ に取り替えると遷移関数は $z^{m_j}$ となる。これは $\mathbb C^\times$ 全体に延長するので射影直線の二つの標準チャートでの遷移関数としても使える。[射影直線の遷移関数によるChern数](../HCP2/index.md#prop-hcp2-winding)と同じ境界比較で評価が得られる。正の零点が正の係数になる。
 
-$Y_U=Y\cap U$、$N_j=D_j^{\mathrm{an}}\cap U$ と置く。各 $N_j$ は $U$ 内で閉じた埋め込み部分多様体で、法束は複素直線束なので実階数2の向き付き束である。ここでは非コンパクトな底空間にも適用できる整数係数Thom同型を用いる（閉多様体の場合の[相対双対類の構成](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)の一般形であり、その閉多様体の仮定を $U$ に課すわけではない）。
+$Y_U=Y\cap U$、$N_j=D_j^{\mathrm{an}}\cap U$ と置く。各 $N_j$ は $U$ 内で閉じた埋め込み部分多様体で、法束は複素直線束なので実階数2の向き付き束である。ここでは各部分多様体が非コンパクトであっても適用できる整数係数Thom同型を用いる（閉多様体の場合の[相対双対類の構成](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-relative-dual)の一般形であり、その閉多様体の仮定を $U$ に課すわけではない）。
 
 $$
 H^0(Y_U;\mathbb Z)\simeq H^2(U,U\setminus Y_U;\mathbb Z).
@@ -248,7 +304,13 @@ H^2(M;\mathbb Z)\otimes_{\mathbb Z}\mathbb Q
 \simeq H^2(M;\mathbb Q).
 $$
 
-係数包含に伴う写像を $r_{\mathbb Q}:H^2(M;\mathbb Z)\to H^2(M;\mathbb Q)$ とする。従って有理Hodge類 $\beta$ は有限個の整数類の有理線形結合で書ける。その係数の分母の公倍数 $N>0$ を選べば、ある $\alpha\in H^2(M;\mathbb Z)$ が存在して $r_{\mathbb Q}(\alpha)=N\beta$ となる。$\beta_{\mathbb C}$ を有理類 $\beta$ の複素係数像と書く。$\beta$ は $(1,1)$ 型なので
+係数包含に伴う写像を $r_{\mathbb Q}:H^2(M;\mathbb Z)\to H^2(M;\mathbb Q)$ とする。従って有理Hodge類 $\beta$ は有限個の整数類の有理線形結合で書ける。その係数の分母の公倍数 $N>0$ を選べば、ある整数類 $\alpha\in H^2(M;\mathbb Z)$ が存在して
+
+$$
+r_{\mathbb Q}(\alpha)=N\beta
+$$
+
+となる。$\beta_{\mathbb C}$ を有理類 $\beta$ の複素係数像と書く。$\beta$ は $(1,1)$ 型なので
 
 $$
 r_{\mathbb C}(\alpha)=N\beta_{\mathbb C}\in H^{1,1}(M).
@@ -392,7 +454,15 @@ $M=(\mathbb C/(\mathbb Z+i\mathbb Z))^2$、$z_j=x_j+iy_j$ とする。整数類 
 <!-- solution-start -->
 ### 詳細解答
 
-ここで $z_j$ は格子による商の局所複素座標、$x_j,y_j$ はその実部・虚部であり、微分 $dx_j,dy_j$ は格子平行移動に不変なので商上の大域1形式となる。各座標円周で対応する形式の周期は1、他の座標円周で0である。従って各 $dx_j,dy_j$ は対応する円周の整数一次類の実像であり、その外積は整数cup積の実像である。問題の角括弧はこの整数類を、計算ではその複素係数像のde Rham代表を表す。平坦計量では定数係数形式は閉かつ余閉である。[調和形式の型保存](../../../幾何系/HOD/HOD1-05/index.md#thm-hod1-05-harmonic-types)と[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)により、形式の型分解がそのままHodge型分解を与える。$dz_j=dx_j+i\,dy_j$ と $d\bar z_j=dx_j-i\,dy_j$ を足し引きして、
+ここで $z_j$ は格子による商の局所複素座標、$x_j,y_j$ はその実部・虚部であり、微分 $dx_j,dy_j$ は格子平行移動に不変なので商上の大域1形式となる。各座標円周で対応する形式の周期は1、他の座標円周で0である。従って各 $dx_j,dy_j$ は対応する円周の整数一次類の実像であり、その外積は整数cup積の実像である。問題の角括弧はこの整数類を、計算ではその複素係数像のde Rham代表を表す。平坦計量では定数係数形式は閉かつ余閉である。
+
+[調和形式の型保存](../../../幾何系/HOD/HOD1-05/index.md#thm-hod1-05-harmonic-types)と[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)により、形式の型分解がそのままHodge型分解を与える。次の座標微分の関係を足し引きする。
+
+$$
+dz_j=dx_j+i\,dy_j,\qquad d\bar z_j=dx_j-i\,dy_j.
+$$
+
+すると
 
 $$
 dx_j=\frac{dz_j+d\bar z_j}{2},
@@ -466,7 +536,16 @@ $H^1(M,\mathcal O_M)=0$ なら同命題の左端の商群は零であり、像�
 <!-- solution-start -->
 ### 詳細解答
 
-各成分の一般の滑らかな点で法座標を $z$ とすれば、係数は $z^3u_1$ または $z^{-2}u_2$ となる。接方向の座標は固定し、プライムは法座標 $z$ についての複素微分とする。各 $u_j$ は法円板上で非零正則だから正則対数があり、$u_j'/u_j=(\log u_j)'$ の積分は零である。[因子のサイクル類と第一Chern類](#prop-hcp3-divisor-chern)の証明と同様、境界の係数の対数微分は $3/z+u_1'/u_1$ または $-2/z+u_2'/u_2$ である。$z=\rho e^{it}$ と置くと $dz=iz\,dt$ なので、正向きの法円周の積分は
+各成分の一般の滑らかな点で法座標を $z$ とすれば、係数は $z^3u_1$ または $z^{-2}u_2$ となる。接方向の座標は固定し、プライムは法座標についての複素微分とする。
+
+各 $u_j$ は法円板上で非零正則だから正則対数があり、$u_j'/u_j=(\log u_j)'$ の積分は零である。[因子のサイクル類と第一Chern類](#prop-hcp3-divisor-chern)の証明と同様、境界の係数の対数微分はそれぞれ
+
+$$
+\frac3z+\frac{u_1'}{u_1},\qquad
+-\frac2z+\frac{u_2'}{u_2}
+$$
+
+である。$z=\rho e^{it}$ と置くと $dz=iz\,dt$ なので、正向きの法円周の積分は
 
 $$
 \frac1{2\pi i}\oint\frac3z\,dz=3,\qquad
