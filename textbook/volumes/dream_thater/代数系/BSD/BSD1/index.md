@@ -188,9 +188,9 @@ $$
 
 [有理torsion部分群](../../EC/EC5/index.md#def-ec5-rational-torsion)の位数 $t$ は精密式の分母に二乗で現れます。第1節の曲線なら $t=4$ なので $t^2=16$ です。自由部分のrankとこの有限群の位数は別々に扱います。
 
-## 4. 精密BSD予想と読み方
-
 <a id="ref-bsd1-refined"></a>
+
+## 4. 精密BSD予想と読み方
 
 精密BSD予想は、階数の一致に加え、$\operatorname{Sha}(E/\mathbb Q)$ の有限性と、次の等式を主張します。
 
