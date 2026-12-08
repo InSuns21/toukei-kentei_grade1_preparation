@@ -27,7 +27,7 @@ chapters:
     title: "Néronモデル・成分群・Tamagawa数"
   - id: BSD6
     path: textbook/volumes/dream_thater/代数系/BSD/BSD6
-    status: planned
+    status: completed
     title: "Tate曲線・分裂乗法的還元・局所高さの検算"
   - id: BSD7
     path: textbook/volumes/dream_thater/代数系/BSD/BSD7
