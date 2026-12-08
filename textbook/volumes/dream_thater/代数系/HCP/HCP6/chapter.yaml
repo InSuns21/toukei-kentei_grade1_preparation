@@ -2,7 +2,7 @@ id: "HCP6"
 title: "K3曲面のPicard格子・有理(1,1)とHodge数の区別"
 volume: foundations
 status: supplementary
-prerequisites: [HCP5, HCP3, HOD1-13]
+prerequisites: [HCP5, HCP3, HOD1-13, CYG1-05]
 official_scope: []
 learning_objectives:
   - 射影K3曲面の基本不変量からHodge数を復元する
@@ -11,7 +11,6 @@ learning_objectives:
   - Hodge指数定理でPicard格子の符号と非退化性を証明する
   - 超越格子の階数・符号を導き有理直交直和と整数直和を区別する
 definitions:
-  - { id: HCP6-DEF-01, name: 射影K3曲面 }
   - { id: HCP6-DEF-02, name: K3曲面のPicard格子とPicard数 }
   - { id: HCP6-DEF-03, name: K3曲面の超越格子 }
 theorems:
