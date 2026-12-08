@@ -26,11 +26,16 @@ concepts:
     kind: definition
     introduction: formal
     requires: [elliptic-curve.neron-model-existence, etale.field-galois-set-equivalence]
+  - id: algebraic-group.lang-commutative-surjectivity
+    name: "連結可換群に対するLangの定理"
+    kind: theorem
+    introduction: formal
+    requires: [algebraic-geometry.smooth-algebra, etale.field-frobenii]
   - id: elliptic-curve.tamagawa-component-formula
     name: "成分群によるTamagawa数の表示"
     kind: theorem
     introduction: formal
-    requires: [elliptic-curve.neron-component-group, elliptic-curve.neron-model-sections, etale.frobenius-rational-fixed, elliptic-curve.bsd-tamagawa]
+    requires: [elliptic-curve.neron-component-group, elliptic-curve.neron-model-sections, algebraic-group.lang-commutative-surjectivity, etale.frobenius-rational-fixed, elliptic-curve.bsd-tamagawa]
   - id: elliptic-curve.multiplicative-component-group
     name: "乗法的還元の幾何学的成分群"
     kind: theorem
