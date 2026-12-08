@@ -33,7 +33,13 @@ $$
 作用が定義できるのは、$a_{n+1}\equiv a_n\pmod{\ell^n}$ と $[\ell]P_{n+1}=P_n$ により $[\ell][a_{n+1}]P_{n+1}=[a_n]P_n$ となるからです。位相は各有限段を離散とした積位相の部分位相とし、有限個の成分を固定する条件で近傍を作ります。
 
 <!-- definition-example-start: def-bsd8-tate-module -->
-**定義の確認**。複素格子 $\Lambda=\mathbb Z+i\mathbb Z$ に対応する曲線を考えます。[複素一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で $E(\mathbb C)=\mathbb C/\Lambda$ と表示します。$\ell=2$ とし、$P_n=1/2^n+\Lambda$ と置きます。$2^nP_n=1+\Lambda=O$ であり、$2P_{n+1}=P_n$ です。従って列は $T_2E$ の元です。係数 $a=-1$ の剰余は $a_n=2^n-1$ で、$[a_n]P_n=-P_n$ となります。これに対して全ての段で $P_n=1/2+\Lambda$ と固定した列は $2P_2=O\ne P_1$ なので元になりません。
+**定義の確認**。複素格子 $\Lambda=\mathbb Z+i\mathbb Z$ に対応する曲線を考えます。[複素一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で $E(\mathbb C)=\mathbb C/\Lambda$ と表示します。
+
+$\ell=2$ とし、$P_n=1/2^n+\Lambda$ と置きます。$2^nP_n=1+\Lambda=O$ であり、$2P_{n+1}=P_n$ です。従って列は $T_2E$ の元です。
+
+係数 $a=-1$ の剰余は $a_n=2^n-1$ で、$[a_n]P_n=-P_n$ となります。
+
+これに対して全ての段で $P_n=1/2+\Lambda$ と固定した列は $2P_2=O\ne P_1$ なので元になりません。
 <!-- definition-example-end -->
 
 <a id="thm-bsd8-tate-rank"></a>
@@ -154,7 +160,7 @@ $$
 $S$ で平行移動しても $[m](X+S)=[m]X$ なので $g_T(X+S)$ と $g_T(X)$ の因子は同じです。その商は零も極も持たず定数になります。$g_T$ を定数倍しても商は変わりません。$S$ を $m$ 回加えると元の点 $X$ へ戻るため、その定数の $m$ 乗は1です。これで値が $\mu_m$ に入り、定義が選択に依存しないことまで分かりました。
 
 <!-- definition-example-start: def-bsd8-weil-pairing -->
-**定義の確認**。$T=O$ なら $D_O=0$ なので $g_O=1$ を取れ、任意の $S$ に対し $e_m(S,O)=1\in\mu_m$ です。非自明な例として $E:y^2=x^3-x$、$m=2$、$T=(0,0)$ を取ります。[倍数写像の次数の導出で用いた倍加公式](../../EC/EC4/index.md#thm-ec4-multiplication-degree) から
+**定義の確認**。$T=O$ なら $D_O=0$ なので $g_O=1$ を取れ、任意の $S$ に対し $e_m(S,O)=1\in\mu_m$ です。非自明な例として $E:y^2=x^3-x$、$m=2$、$T=(0,0)$ を取ります。点 $X=(x,y)$ の接線の傾きは $s=(3x^2-1)/(2y)$ です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) により $x([2]X)=s^2-2x$ なので
 
 $$
 x([2]X)=\frac{(x^2+1)^2}{4x(x^2-1)}=\left(\frac{x^2+1}{2y}\right)^2.
@@ -222,7 +228,17 @@ $$
 
 引き戻しは点の逆像が空でなく互いに素であるため因子上で単射です。$\operatorname{div}(h)=D_T$ となり、[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) より $T=O$ です。
 
-**交代性。** $T$ の位数を $d$ とします。$d\mid m$ です。ここで有限部分群による商の標準定理を使います：標数と互いに素な位数の有限部分群 $H$ に対し、核 $H$ の分離的同種写像 $\pi:E\to E/H$ が存在し、次数は $\#H$ です（Silverman, III.4, Corollary 4.12）。ここでは $H=\langle T\rangle$ とします。$[m]$ は $\pi$ を経由して $\psi:E/H\to E$ と分解されます。実際、$H$ の平行移動は $[m]$ を不変にし、次数 $d$ の商写像の関数体の像は $H$ の固定体なので、$[m]$ の座標関数はその固定体に入ります。$\psi$ は分離的で、その次数は $m^2/d$ です。
+**交代性。** $T$ の位数を $d$ とします。$d\mid m$ です。Silverman, III.4, Corollary 4.12 では、標数と互いに素な位数の有限部分群 $H$ に対し、核が $H$ の分離的同種写像
+
+$$
+\pi:E\to E/H
+$$
+
+が存在し、次数は $\#H$ であることが示されています。ここではこの存在結果を引用し、$H=\langle T\rangle$ とします。
+
+$[m]$ は $\pi$ を経由して $\psi:E/H\to E$ と分解されます。実際、$H$ の平行移動は $[m]$ を不変にします。次数 $d$ の商写像の関数体の像は $H$ の固定体なので、倍数写像の座標関数はその固定体に入ります。
+
+$\psi$ は分離的で、その次数は $m^2/d$ です。
 
 $[m]R=T$ とすると $\psi(\pi R)=T$。従って $\psi^{-1}(T)=\pi R+\ker\psi$ です。$\psi^*D_T$ の次数は0、点の和は
 
@@ -354,10 +370,12 @@ $$
 
 $\ell=p$ では一次係数が単元でなくなり、特殊ファイバーの $p$ べきねじれ点の個数も一般には一致しません。従ってこの議論は使えません。
 
+ここで [特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial) は線形代数の意味で使います。係数環を $\mathbb Z_\ell$ とし、二行二列の行列 $M$ に対しても同じ行列式 $\det(XI-M)$ を考えます。
+
 <a id="thm-bsd8-frobenius-matrix"></a>
 
 <!-- formal-statement-start -->
-> **定理（良還元Frobeniusの特性多項式）**
+> **定理（良還元Frobenius行列の特性多項式）**
 > $E/\mathbb Q_p$ は良い還元を持ち、$\ell\ne p$ とする。算術的 Frobenius の行列を $M=\rho_{E,\ell}(F_p)$ と置き、
 
 $$
@@ -379,7 +397,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[良還元におけるTate加群の非分岐性](#thm-bsd8-good-unramified) より、$M$ は還元曲線の $p$ 乗 Frobenius のTate加群上での行列です。剰余標数 $p$ と互いに素な $\ell^n$ 乗根も非分岐拡大に属し、還元で同じ位数を保ちます。これは多項式 $X^{\ell^n}-1$ の根が剰余体で単根であり[Henselの補題（単根）](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で一意に持ち上がるためです。算術的 Frobenius はその根を $p$ 乗した根へ送ります。従って $\chi_\ell(F_p)=p$。 [Galois表現の行列式と円分指標](#thm-bsd8-determinant) より $\det M=p$ です。
+[良還元におけるTate加群の非分岐性](#thm-bsd8-good-unramified) より、$M$ は還元曲線の $p$ 乗 Frobenius のTate加群上での行列です。
+
+剰余標数 $p$ と互いに素な $\ell^n$ 乗根も非分岐拡大に属し、還元で同じ位数を保ちます。これは多項式 $X^{\ell^n}-1$ の根が剰余体で単根であり[Henselの補題（単根）](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で一意に持ち上がるためです。
+
+算術的 Frobenius はその根を $p$ 乗した根へ送ります。従って $\chi_\ell(F_p)=p$。 [Galois表現の行列式と円分指標](#thm-bsd8-determinant) より $\det M=p$ です。
 
 [EC8のFrobeniusの二次関係式](../../EC/EC8/index.md#thm-ec8-frobenius-polynomial) を還元曲線の Frobenius $\pi$ に適用します。
 
@@ -401,14 +423,14 @@ $$
 
 です。例えば左上成分は $u^2+vw-(u+z)u+uz-vw=0$、右上は $uv+vz-(u+z)v=0$ となり、下二成分も $wu+zw-(u+z)w=0$ と $wv+z^2-(u+z)z+uz-vw=0$ です。
 
-$\det M=p$ を代入し、二つの式を引くと $(\operatorname{tr}M-a_p)M=0$。$p$ は $\mathbb Z_\ell$ の単元なので $M$ は可逆です。右から逆行列を掛けると $(\operatorname{tr}M-a_p)I=0$ となり、トレースが一致します。特性多項式の二行二列の展開から最後の式が従います。
+$\det M=p$ を代入し、二つの式を引くと $(\operatorname{tr}M-a_p)M=0$。$p$ は $\mathbb Z_\ell$ の単元なので $M$ は可逆です。右から逆行列を掛けると $(\operatorname{tr}M-a_p)I=0$ となり、トレースが一致します。行列式の二行二列の展開から最後の式が従います。
 <!-- proof-end -->
 
 ### 点数から行列を検算する
 
 $E:y^2=x^3-x$ は [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) より判別式64なので [良還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) により $p=5$ で良い還元です。法5で $x=0,1,2,3,4$ に対する $x^3-x$ は順に $0,0,1,4,0$。各値に対する $y$ の個数は $1,1,2,2,1$。無限遠点を加えると8点です。
 
-従って $a_5=5+1-8=-2$ で、$\ell\ne5$ のどのTate加群上でも算術的 Frobenius の特性多項式は $X^2+2X+5$。例えば $\ell=2$ では法2で $X^2+1=(X-1)^2$ となります。この曲線の全2位数点は有理なので、第1段の作用は実際に恒等行列です。ただし特性多項式だけから恒等行列とは判定できません。
+従って $a_5=5+1-8=-2$ で、$\ell\ne5$ のどのTate加群上でも算術的 Frobenius 行列の特性多項式は $X^2+2X+5$。例えば $\ell=2$ では法2で $X^2+1=(X-1)^2$ となります。この曲線の全2位数点は有理なので、第1段の作用は実際に恒等行列です。ただしこの多項式だけから恒等行列とは判定できません。
 
 幾何的 Frobenius（算術的 Frobenius の逆元）を用いる場合、行列は $M^{-1}$、行列式は $1/p$、トレースは $a_p/p$ です。これは二行二列の逆行列の対角成分を足すと $(u+z)/(uz-vw)$ になるためです。整数の $a_p,p$ を用いる本講では算術的 Frobenius に統一します。
 
@@ -494,7 +516,11 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[Weierstrass曲線上の反転](../../EC/EC2/index.md#def-ec2-inverse) により逆元は $(x,-y)$ なので有限の2位数点は $y=0$ を満たします。$x(x^2-3)=0$ より $V,U,W=(-\sqrt3,0)$ と原点の4個です。$U,V$ は相異なる非零点なので $\mathbb F_2$ 上の独立な基底です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) で直線 $y=0$ の三交点から $U+V+W=O$、$W=-W$ より $W=U+V$ です。
+[Weierstrass曲線上の反転](../../EC/EC2/index.md#def-ec2-inverse) により逆元は $(x,-y)$ なので有限の2位数点は $y=0$ を満たします。$x(x^2-3)=0$ より $V,U,W=(-\sqrt3,0)$ と原点の4個です。
+
+$U,V$ は相異なる非零点なので $\mathbb F_2$ 上の独立な基底です。
+
+[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) で直線 $y=0$ の三交点から $U+V+W=O$、$W=-W$ より $W=U+V$ です。
 
 全点の座標は $\mathbb Q(\sqrt3)$ に入り、$U$ の座標から逆に $\sqrt3$ が必要です。非自明な自己同型は $U\mapsto U+V,\ V\mapsto V$ なので行列は
 
@@ -533,14 +559,14 @@ $9\mid6k$ の最小正整数 $k$ は3なので、この値も位数3です。
 
 - Level: B
 
-$E:y^2=x^3-x$ の $p=3$ における点数を数え、$\ell=5$ のTate加群上で算術的および幾何的 Frobenius の特性多項式を求めよ。
+$E:y^2=x^3-x$ の $p=3$ における点数を数え、$\ell=5$ のTate加群上で算術的および幾何的 Frobenius 行列の特性多項式を求めよ。
 
 <!-- solution-start -->
 ### 詳細解答
 
 [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) から判別式は64で、3で単元なので [良還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) により良い還元です。$x=0,1,2$ について $x^3-x$ は法3で全て0。各 $x$ に対して $y=0$ の1個と、無限遠点を合わせて4点です。$a_3=3+1-4=0$。
 
-[良還元Frobeniusの特性多項式](#thm-bsd8-frobenius-matrix) より算術的 Frobenius の多項式は $X^2+3$ です。その行列の逆行列は行列式 $1/3$、トレース $0/3=0$ なので幾何的 Frobenius の多項式は $X^2+1/3$。$3$ は $\mathbb Z_5$ の単元で逆数が存在します。両者は異なるので向きの確認が必要です。
+[良還元Frobenius行列の特性多項式](#thm-bsd8-frobenius-matrix) より算術的 Frobenius の多項式は $X^2+3$ です。その行列の逆行列は行列式 $1/3$、トレース $0/3=0$ なので幾何的 Frobenius の多項式は $X^2+1/3$。$3$ は $\mathbb Z_5$ の単元で逆数が存在します。両者は異なるので向きの確認が必要です。
 <!-- solution-end -->
 
 <a id="bsd8-c1"></a>
@@ -552,7 +578,7 @@ $E:y^2=x^3-x$ の $p=3$ における点数を数え、$\ell=5$ のTate加群上�
 $E:y^2=x^3-x$ を $p=7$ で還元し、$\ell=3$ とする。次の問いに答えよ。
 
 1. 還元の良さを判定し、点数を直接数えよ。
-2. 算術的 Frobenius の特性多項式を求めよ。
+2. 算術的 Frobenius 行列の特性多項式を求めよ。
 3. その法3での行列の位数を決定せよ。
 4. $\mathbb F_{49}$ 上の点数を求め、トレースとの関係を確認せよ。
 
@@ -567,7 +593,7 @@ $$
 
 対応する $y$ の個数は $1,1,0,0,2,2,1$。和は7であり、無限遠点を加えると8点です。
 
-2. $\ell=3\ne7$ なので [良還元Frobeniusの特性多項式](#thm-bsd8-frobenius-matrix) を適用できます。$a_7=7+1-8=0$ より $X^2+7$ です。
+2. $\ell=3\ne7$ なので [良還元Frobenius行列の特性多項式](#thm-bsd8-frobenius-matrix) を適用できます。$a_7=7+1-8=0$ より $X^2+7$ です。
 
 3. 行列を $M$ とすれば $M^2+7I=0$。法3の行列を $\bar M$ とすると $\bar M^2=-I$。法3で $-I\ne I$ ですが $\bar M^4=I$ です。行列の位数は4の約数であり、1と2が除外されるので4です。
 
