@@ -10,7 +10,7 @@
 
 一般にアーベル多様体 $A$ の双対 $A^\vee$ は、代数的に自明な直線束（直線束の族を通じて自明な直線束と結ばれるもの）の同型類を表すアーベル多様体です。群準同型 $u:A\to B$ の双対 $u^\vee:B^\vee\to A^\vee$ は直線束の引き戻しで定まります。引き戻しの合成順が逆なので $(uv)^\vee=v^\vee u^\vee$ です。ここでは双対の存在、標準的な二重双対同型 $A\simeq A^{\vee\vee}$ を引用します。
 
-射影空間への埋め込みを与える直線束の正の冪を持つ直線束を豊富な直線束といいます。豊富な直線束 $\mathcal L$ があれば、点 $a$ による平行移動 $t_a(x)=x+a$ と元の直線束を比較できます。こうして $A$ と $A^\vee$ を関連付けるのが偏極です。有限核を持つ全射の群準同型を同種写像といいます。
+射影空間への埋め込みを与える直線束の正の冪を持つ直線束を豊富な直線束といいます。豊富な直線束 $\mathcal L$ があれば、点 $a$ による平行移動 $t_a(x)=x+a$ と元の直線束を比較できます。こうして $A$ と $A^\vee$ を関連付けるのが偏極です。有限な核スキームを持つ全射の群準同型を同種写像といいます。楕円曲線での[同種写像](../../EC/EC4/index.md#def-ec4-isogeny)の高次元版です。幾何点としての核が一点でも、非分離の場合には核スキームが自明とは限りません。
 
 <a id="def-eto11-polarization"></a>
 
@@ -27,16 +27,22 @@ $$
 <!-- definition-example-start: def-eto11-polarization -->
 **定義の確認**。楕円曲線 $E$ の原点を $O$ とし、$\mathcal L=\mathcal O_E([O])$ を取ります。次数1なので豊富です（曲線上では正次数の直線束は豊富）。
 
-$t_a^{-1}(O)=-a$ なので、写像は $a\mapsto[\mathcal O_E([-a]-[O])]$ です。
+$[P]$ を点 $P$ の因子、$\mathcal O_E(D)$ を因子 $D$ に対応する直線束とします。ここで $t_a^*$ は直線束の引き戻しです。$t_a$ は逆写像 $t_{-a}$ を持つので、点因子の引き戻しには重複度1で $-a$ が現れます。従って
 
-[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) による楕円曲線の点と次数0の直線束の対応 $b\mapsto[\mathcal O_E([b]-[O])]$ は群同型であるという Jacobian の種数1の比較を使うと、この写像はその同型と $a\mapsto-a$ の合成です。従って核は零、全射かつ同型であり、主偏極です。
+$$
+t_a^*\mathcal L=\mathcal O_E([-a]),\qquad
+t_a^*\mathcal L\otimes\mathcal L^{-1}
+=\mathcal O_E([-a]-[O]).
+$$
+
+[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) による楕円曲線の点と次数0の直線束の対応 $b\mapsto[\mathcal O_E([b]-[O])]$ は群同型であるという Jacobian の種数1の比較を使うと、この写像はその同型と $a\mapsto-a$ の合成です。ここで用いる種数1の比較は幾何点の群同型だけでなく、原点を持つ楕円曲線とその双対のアーベル多様体としての同型です。逆写像も射なので核スキームは自明、全射かつ同型であり、主偏極です。
 <!-- definition-example-end -->
 
 一般の Jacobian にも $k$ 上の標準主偏極があります。これは Jacobian の存在と偏極に関する外部定理です。以下ではこの構成の証明を引用し、偏極から固有値評価までを導出します。種数1の点の対応と一般の Jacobian の構成については Milne, *Abelian Varieties*, §6, Part III および [Kedlaya, Weil cohomology, 6.0.2](https://kskedlaya.org/weil-cohom/chapter-6.html) を参照してください。
 
 ## 2. 自己準同型の随伴を作る
 
-群準同型 $A\to A$ の集合は点ごとの加法と写像の合成を積として環 $\operatorname{End}_k(A)$ になります。整数 $n$ は $n$ 倍写像 $[n]$ として作用します。有理係数で線形結合できるように
+群準同型 $A\to A$ の集合は点ごとの加法と写像の合成を積として環 $\operatorname{End}_k(A)$ になります。整数 $n$ は $n$ 倍写像 $[n]$ として作用します。積 $uv$ は $u\circ v$（先に $v$、次に $u$）、$1=[1]$ は恒等写像です。有理係数で線形結合できるように
 $$
 D=\operatorname{End}_k(A)\otimes_{\mathbb Z}\mathbb Q
 $$
@@ -74,7 +80,14 @@ $$
 
 ### 2.1 正値性はどの空間で成立するのか
 
-[Jacobianのl進Tate加群](../ETO8/index.md#def-eto8-jacobian-tate)と同じ等分点の逆極限で、任意のアーベル多様体 $A/k$ の有理 Tate 加群 $V_\ell A$ を作ります。次元は $2\dim A$ です。自己準同型の各等分点群への作用は遷移写像と可換なので $D$ の線形表現を得ます。
+[Jacobianのl進Tate加群](../ETO8/index.md#def-eto8-jacobian-tate)と同じ等分点の逆極限で、任意のアーベル多様体 $A/k$ に対して
+
+$$
+T_\ell A=\varprojlim_n A(\bar k)[\ell^n],\qquad
+V_\ell A=T_\ell A\otimes_{\mathbb Z_\ell}\mathbb Q_\ell
+$$
+
+を作ります。遷移写像は $[\ell]$ です。$\ell$ は体 $k$ で可逆とし、等分点群の構造定理（Kedlaya 6.0.3–8）により次元は $2\dim A$ です。自己準同型の各等分点群への作用は遷移写像と可換なので $D$ の線形表現を得ます。
 
 この表現が自己準同型の情報を失わず、異なる素数で作った加群から同じ特性多項式を得られることが次の入力です。
 
@@ -92,7 +105,7 @@ $$
 > は単射である。任意の $u\in\operatorname{End}_k(A)$ の Tate 加群上の特性多項式は整数係数であり、$\ell$ に依存しない。
 <!-- formal-statement-end -->
 
-これは Milne, *The Riemann Hypothesis over Finite Fields*, 2015, §1, Proposition 1.26 およびその前の特性多項式の構成、Kedlaya 6.0.4, 6.0.10 を引用したものです。整数係数の自己準同型の作用の跡は整数になります。有理自己準同型の場合も分母を払って整数係数の自己準同型に帰着できるので、その跡は有理数です。
+これは Milne, *The Riemann Hypothesis over Finite Fields*, 2015, §1, Proposition 1.26 およびその前の特性多項式の構成、Kedlaya 6.0.4–5, 6.0.10 を引用したものです。整数係数の自己準同型の作用の跡は整数になります。有理自己準同型の場合も分母を払って整数係数の自己準同型に帰着できるので、その跡は有理数です。以下では自己準同型 $u$ の Tate 加群への線形作用を $\rho_\ell(u)$ と書き、$\operatorname{Tr}(u)=\operatorname{tr}(\rho_\ell(u))$ とします。すなわち自己準同型代数そのものの左乗算の跡ではありません。双線形とは各引数について線形、対称とは $B(u,v)=B(v,u)$、正定値とは非零の $u$ について $B(u,u)>0$ となることです。
 
 <a id="thm-eto11-rosati-positive"></a>
 
@@ -116,9 +129,9 @@ $$
 
 ## 3. Frobenius とその随伴
 
-$A$ を $k=\mathbb F_q$ 上のアーベル多様体とし、$\pi:A\to A$ を $q$ 乗 Frobenius 射とします。幾何点上では座標を $q$ 乗するので Tate 加群には算術 Frobenius として作用します。ここで必要な入力は、偏極が $k$ 上に定義されていることです。
+$A$ を $k=\mathbb F_q$ 上のアーベル多様体とし、$\pi:A\to A$ を [有限体上のFrobenius射](../ETO7/index.md#def-eto7-scheme-frobenius) とします。幾何点上では座標を $q$ 乗するので Tate 加群には算術 Frobenius $\sigma:a\mapsto a^q$ として作用します。以下、Tate 加群上で $\pi x$ と書けば $\rho_\ell(\pi)x$ の省略です。ここで必要な入力は、偏極が $k$ 上に定義されていることです。
 
-偏極付き Weil pairing は、Tate 加群の二つの元を $\mathbb Q_\ell(1)$ に移す双線形写像です。有限段階の等分点とその双対の評価写像から作られ、極限を取って有理係数に拡大します。以下ではその非退化性（全ての相手との値が零なら元は零）、交代性、$k$ 上の Galois 作用との可換性、および双対写像との随伴関係を引用します（Milne 同論文 Theorem 1.30 の証明）。値域の $\mathbb Q_\ell(1)$ 上の算術作用は [有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) を極限へ移すと $q$ 倍です。
+偏極付き Weil pairing は、Tate 加群の二つの元を $\mathbb Q_\ell(1)$ に移す双線形写像です。有限段階の等分点とその双対の評価写像から作られ、極限を取って有理係数に拡大します。以下ではその非退化性（全ての相手との値が零なら元は零）、交代性、$k$ 上の Galois 作用との可換性、および双対写像との随伴関係を引用します（Milne 同論文 Theorem 1.30 の証明）。交代性は $e(x,x)=0$ を意味し、正値性とは異なります。双対との随伴関係は、[Rosati対合](#def-eto11-rosati) によって $e(ux,y)=e(x,u^\dagger y)$ と書けます。値域の $\mathbb Q_\ell(1)$ 上の算術作用は [有限係数のTate twistの作用](../ETO5/index.md#prop-eto5-frobenius-twist) を極限へ移すと $q$ 倍です。
 
 <a id="thm-eto11-frobenius-adjoint"></a>
 
@@ -144,11 +157,11 @@ $$
 \begin{aligned}
 e(x,\pi^\dagger\pi y)
 &=e(\pi x,\pi y)\\
-&=\pi e(x,y)\\
+&=\sigma e(x,y)\\
 &=q e(x,y)=e(x,qy).
 \end{aligned}
 $$
-従って $e(x,(\pi^\dagger\pi-q)y)=0$ が全ての $x,y$ に成り立ちます。非退化性により $(\pi^\dagger\pi-q)y=0$。Tate 加群への表現の単射性から $D$ でも $\pi^\dagger\pi=[q]$ です。
+従って $e(x,(\pi^\dagger\pi-q)y)=0$ が全ての $x,y$ に成り立ちます。非退化性により $(\pi^\dagger\pi-q)y=0$。[アーベル多様体のTate表現と特性多項式](#thm-eto11-tate-representation) の単射性から $D$ でも $\pi^\dagger\pi=[q]$ です。
 
 有限次元代数 $D$ で $q^{-1}\pi^\dagger$ は $\pi$ の左逆です。左から $\pi$ を掛ける線形写像は単射（左逆がある）なので全射です。従って右逆も存在し、左逆と一致します。よって $\pi\pi^\dagger=[q]$ も成立します。
 <!-- proof-end -->
@@ -157,7 +170,7 @@ $q$ 乗 Frobenius に対応する Verschiebung（移送写像）$V_q:A\to A$ は
 
 $q=p^r$ では $r$ 段の相対移送写像の合成であり、$V_q\pi=[q]=\pi V_q$ を満たします。この存在はアーベル多様体の Frobenius と移送写像の標準定理として引用します。
 
-従って上の定理により $D$ では $V_q=q\pi^{-1}=\pi^\dagger$ です。Frobenius 自体が非分離でも有理自己準同型として逆を使えることと、射として逆同型を持つことは別です。
+従って上の定理により $D$ では $V_q=q\pi^{-1}=\pi^\dagger$ です（[FrobeniusとRosati随伴の積](#thm-eto11-frobenius-adjoint)）。Frobenius 自体が非分離でも有理自己準同型として逆を使えることと、射として逆同型を持つことは別です。
 
 ## 4. 正値性から複素固有値の絶対値へ
 
@@ -165,7 +178,14 @@ $q=p^r$ では $r$ 段の相対移送写像の合成であり、$V_q\pi=[q]=\pi 
 $$
 S=\begin{pmatrix}0&1\\-1&0\end{pmatrix}
 $$
-とすると、$M^{\mathsf T}SM=4S$ ですが固有値は1と4です。交代形式は正定値な内積ではないためです。そこで [Rosati正値性](#thm-eto11-rosati-positive) を使い、点の空間ではなく自己準同型の空間に正定値内積を作ります。
+とすると、列ベクトル $x,y$ に対する形式は $x^{\mathsf T}Sy$ であり、両方に $M$ を作用させると $x^{\mathsf T}M^{\mathsf T}SMy$ となります。実際、
+
+$$
+SM=\begin{pmatrix}0&4\\-1&0\end{pmatrix},\qquad
+M^{\mathsf T}SM=\begin{pmatrix}0&4\\-4&0\end{pmatrix}=4S.
+$$
+
+しかし固有値は1と4です。交代形式は正定値な内積ではないためです。そこで [Rosati正値性](#thm-eto11-rosati-positive) を使い、点の空間ではなく自己準同型の空間に正定値内積を作ります。
 
 <a id="thm-eto11-absolute-value"></a>
 
@@ -190,13 +210,19 @@ $D$ を有理自己準同型代数とし、$D_{\mathbb R}=D\otimes_{\mathbb Q}\m
 
 実数係数のベクトルは有理数係数のベクトルで近似できるので $B(x,x)\ge0$ です。
 
-さらに、有理基底の Gram 行列 $G$ は有理対称行列です。
+さらに、有理基底 $d_1,\ldots,d_n$ を選び、$G_{ij}=B(d_i,d_j)$ と置きます。これが Gram 行列です。$B$ の対称性と有理数値性から $G$ は有理対称行列です。$x=\sum_i a_i d_i$ なら双線形性により
+
+$$
+B(x,x)=\sum_{i,j}a_i a_jG_{ij}=a^{\mathsf T}Ga.
+$$
+
+従って元の形式の正値性を座標行列の正値性として判定できます。
 
 もし $G$ が特異なら有理数上の掃き出しによって非零の有理核ベクトル $w$ が得られ、$w^{\mathsf T}Gw=0$ となって正値性に反します。
 
-従って $G$ は非特異かつ半正定値であり、正定値です。
+従って $G$ は非特異かつ半正定値です。実対称行列の正規直交固有基底での固有値は半正定値性から非負、非特異性から非零です。全て正なので、任意の非零ベクトルの二次式も正となります。
 
-左乗算 $L_\pi(x)=\pi x$ を考えます。跡の巡回性と [FrobeniusとRosati随伴の積](#thm-eto11-frobenius-adjoint) を用いると
+左乗算 $L_\pi(x)=\pi x$ を考えます。[Rosati対合](#def-eto11-rosati) の積の反転則により $(\pi y)^\dagger=y^\dagger\pi^\dagger$ です。跡の巡回性と [FrobeniusとRosati随伴の積](#thm-eto11-frobenius-adjoint) を用いると
 $$
 \begin{aligned}
 B(L_\pi x,L_\pi y)
@@ -230,9 +256,15 @@ Tate 加群への代数表現を適用しても $f(\pi|V_\ell A)=0$ が成立し
 
 ## 5. 曲線の点数とゼータ関数
 
-$\pi$ を Jacobian の Frobenius とします。[曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) とその後の twist の計算により、$V_\ell J$ の算術作用を $M$ とすると、$H^1(\bar C,\mathbb Q_\ell)$ の幾何作用の行列は $U=qM^{-1}$ です。
+$\pi$ を Jacobian の Frobenius とします。[曲線のl進コホモロジーとTate加群の比較](../ETO8/index.md#thm-eto8-curve-ranks) とその後の twist の計算により、$V_\ell J$ の算術作用を $M$ とすると、$H^1(\bar C,\mathbb Q_\ell)$ の幾何作用の行列は $U=qM^{-1}$ です。具体的には $H^1(\bar C,\mathbb Q_\ell(1))\simeq V_\ell J$ なので、twist なしの群の算術作用は、twist の算術作用 $q$ を除いた $q^{-1}M$ です。[算術・幾何Frobeniusの規約](../ETO7/index.md#def-eto7-field-frobenii) に従って逆作用を取ると
 
-従って Tate 加群の複素固有値が $\alpha_j$ なら次数1の幾何作用の固有値は $q/\alpha_j$ です。前節の絶対値によってこれも $\sqrt q$ となります。
+$$
+U=(q^{-1}M)^{-1}=qM^{-1}.
+$$
+
+ここでは同型に対応する基底で両方の作用を表示しています。
+
+従って Tate 加群の複素固有値が $\alpha_j$ なら次数1の幾何作用の固有値は $q/\alpha_j$ です。[Frobenius固有値の絶対値](#thm-eto11-absolute-value) によってこれも $\sqrt q$ となります。
 
 <a id="thm-eto11-curve-weil"></a>
 
@@ -312,7 +344,14 @@ $$
 
 [エタールPoincaré双対性](../ETO9/index.md#thm-eto9-duality) と [エタールcup積の基本性質](../ETO9/index.md#thm-eto9-cup) を次数1に適用すると、非退化な交代形式（値域は次数2の一次元空間）が得られます。
 
-その値域の基底を選び、形式の行列を $S$ とします。幾何 Frobenius の次数2の作用は $q$ 倍であるため、cup 積との可換性から $U^{\mathsf T}SU=qS$。
+次数1の基底 $b_1,\ldots,b_{2g}$ と次数2の基底 $\eta$ を選び、$b_i\cup b_j=S_{ij}\eta$ と定めます。$x,y$ を次数1の類の座標列とすると、双線形性からその cup 積は $(x^{\mathsf T}Sy)\eta$ です。非退化性により $S$ は可逆です。幾何 Frobenius は次数1で $U$、次数2で $q$ 倍なので
+
+$$
+(x^{\mathsf T}U^{\mathsf T}SUy)\eta
+=q(x^{\mathsf T}Sy)\eta.
+$$
+
+全ての $x,y$ で成立するため、座標単位ベクトルを代入して $U^{\mathsf T}SU=qS$ を得ます。これは [Frobeniusと双対行列](../ETO9/index.md#prop-eto9-frobenius-dual) を同じ基底の形式行列で表した関係です。
 
 左から $S^{-1}$、右から $U^{-1}$ を掛けると $S^{-1}U^{\mathsf T}S=qU^{-1}$。
 
@@ -320,15 +359,21 @@ $$
 
 $g=0$ では空積により $P(t)=1$ であるため分子の等式は成立します。
 
-$g>0$ では、さらに形式を $\omega$ とすると $U^*\omega=q\omega$。
+$g>0$ では、交代形式を二次外積 $\omega$ とみなします。ここで $U^*$ は双対空間への引き戻しであり、$(U^*\omega)(x,y)=\omega(Ux,Uy)$ と定めます。従って $U^*\omega=q\omega$。
 
 非退化な交代形式には対をなす基底が存在し、その基底で $\omega=\sum_{i=1}^g e_i^*\wedge f_i^*$ と書けます。
 
-外積の $g$ 乗は $g!$ 倍の非零な最高次形式です。最高次の作用は行列式なので
+ここで $e_i^*,f_i^*$ は対をなす基底の双対基底です。同じ対の項を二度選ぶと外積が零になり、次数2の項同士は交換しても符号が変わらないので
+
+$$
+\omega^g=g!\,e_1^*\wedge f_1^*\wedge\cdots\wedge e_g^*\wedge f_g^*.
+$$
+
+係数体は標数0であり、右辺は非零な最高次形式です。最高次の作用は行列式なので
 $$
 (\det U)\omega^g=U^*(\omega^g)=q^g\omega^g.
 $$
-よって $\det U=q^g$ です。これらを使って
+よって $\det U=q^g$ です。[曲線のWeil境界とゼータ零点](#thm-eto11-curve-weil) の分子表示とこれらの関係を使って
 $$
 \begin{aligned}
 q^gt^{2g}P(1/(qt))
@@ -337,7 +382,17 @@ q^gt^{2g}P(1/(qt))
 &=P(t)
 \end{aligned}
 $$
-を得ます。最後の等号では積の定数因子が $q^g q^{-2g}\det U=1$ であることと相反根の対応を使いました。分母は変数を置換すると $(1-1/(qt))(1-1/t)=(1-t)(1-qt)/(qt^2)$。従って
+を得ます。最後の等号では積の定数因子が $q^g q^{-2g}\det U=1$ であることと相反根の対応を使いました。分母は変数を置換すると
+
+$$
+\begin{aligned}
+(1-1/(qt))(1-1/t)
+&=\frac{(qt-1)(t-1)}{qt^2}\\
+&=\frac{(1-t)(1-qt)}{qt^2}.
+\end{aligned}
+$$
+
+分子は $P(1/(qt))=q^{-g}t^{-2g}P(t)$ なので、分子をこの分母で割ると
 $$
 Z(C,1/(qt))=q^{1-g}t^{2-2g}Z(C,t).
 $$
@@ -355,7 +410,7 @@ $x=0,1,2,3,4$ で右辺は順に $1,3,1,1,4$、平方根の個数は $2,0,2,2,2$
 $$
 \beta_\pm=\frac{-3\pm i\sqrt{11}}2.
 $$
-絶対値の二乗は $(9+11)/4=5$。さらに $\beta_+^2+\beta_-^2=(-3)^2-2\cdot5=-1$ なので $N_2=1+25-(-1)=27$ です。Weil 境界は $|27-26|=1\le10$ となり、直接計数と一般定理を結び付けられます。
+絶対値の二乗は $(9+11)/4=5$。さらに $\beta_+^2+\beta_-^2=(-3)^2-2\cdot5=-1$ なので $N_2=1+25-(-1)=27$ です。Weil 境界は $|27-26|=1\le10$ となり、基礎体上での直接計数から拡大体上の点数を得られます。
 
 ## 6. 演習
 
@@ -368,7 +423,7 @@ $$
 偏極付き次元3のアーベル多様体に対し $u=[-2]$ とする。Rosati 随伴と $B(u,u)$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[Rosati対合](#def-eto11-rosati) では整数倍の双対は同じ整数倍で、偏極と可換なので $u^\dagger=[-2]$ です。積は $[4]$、Tate 加群の次元は6なので行列は $4I_6$。従って $B(u,u)=6\cdot4=24>0$ です。
+**詳細解答**。[Rosati対合](#def-eto11-rosati) では整数倍の双対は同じ整数倍で、偏極と可換なので $u^\dagger=[-2]$ です。積は $[4]$、Tate 加群の次元は6なので、任意の基底でその作用行列は $4I_6$（$I_6$ は6次単位行列）です。[Rosati正値性](#thm-eto11-rosati-positive) の形式はこの作用の跡を取ります。従って $B(u,u)=6\cdot4=24>0$ です。
 <!-- solution-end -->
 
 <a id="eto11-a2"></a>
@@ -380,7 +435,12 @@ $$
 $M=\operatorname{diag}(2,8)$、$S=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ とする。$M^{\mathsf T}SM$ と固有値の絶対値を計算し、$q=16$ の場合に正値性が必要な理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答**。$SM=\begin{pmatrix}0&8\\-2&0\end{pmatrix}$。左から $M^{\mathsf T}$ を掛けると $\begin{pmatrix}0&16\\-16&0\end{pmatrix}=16S$ です。しかし固有値は2と8で、どちらも4ではありません。交代形式では $x^{\mathsf T}Sx=0$ が全ての $x$ について成立するため、非零固有ベクトルの長さで割ることができません。
+**詳細解答**。両引数に $M$ を作用させた交代形式の行列は、列ベクトル表示から $M^{\mathsf T}SM$ です。
+
+$$
+SM=\begin{pmatrix}0&8\\-2&0\end{pmatrix},\qquad
+M^{\mathsf T}SM=\begin{pmatrix}0&16\\-16&0\end{pmatrix}=16S.
+$$しかし固有値は2と8で、どちらも4ではありません。交代形式では $x^{\mathsf T}Sx=0$ が全ての $x$ について成立するため、非零固有ベクトルの長さで割ることができません。
 <!-- solution-end -->
 
 <a id="eto11-a3"></a>
@@ -427,7 +487,7 @@ $m=2$ の中心は50、誤差は $4\cdot7=28$、従って $22\le N_2\le78$ で�
 
 - Level: B
 
-有限次元単位的有理代数 $D$ の元 $u$ に対し $L_u(x)=ux$ とする。$f(L_u)=0$ なら任意の単位的代数表現 $\rho:D\to\operatorname{End}(W)$ に対して $f(\rho(u))=0$ であることを示せ。$W$ は標数0の係数体上の有限次元空間とする。
+有限次元単位的有理代数 $D$ の元 $u$ に対し $L_u(x)=ux$ とする。$f\in\mathbb Q[X]$ が $f(L_u)=0$ を満たすなら任意の単位的有理代数表現 $\rho:D\to\operatorname{End}(W)$ に対して $f(\rho(u))=0$ であることを示せ。$W$ は標数0の係数体上の有限次元空間とする。
 
 <!-- solution-start -->
 **詳細解答**。$f(X)=\sum_{j=0}^n c_j X^j$ と書くと、$L_u^j(1)=u^j$ が帰納法で成立します。従って $0=f(L_u)(1)=\sum_j c_ju^j=f(u)$。表現は積・有理数倍・単位を保つから $\rho(f(u))=\sum_j c_j\rho(u)^j=f(\rho(u))=0$ です。$D$ の左乗算行列と $W$ の行列の次元は同じでなくても結論は成り立ちます。
@@ -489,9 +549,26 @@ $$
 u_m=2u_{m-1}-4u_{m-2},\qquad
 v_m=-3v_{m-1}-4v_{m-2}.
 $$
-初期値は $u_0=v_0=2,u_1=2,v_1=-3$。よって $u_2=4-8=-4$、$v_2=9-8=1$、$u_3=-8-8=-16$、$v_3=-3+12=9$。
+初期値は $u_0=v_0=2,u_1=2,v_1=-3$。漸化式の適用範囲は $m\ge2$ です。よって
 
-[有限体上のLefschetz跡公式](../ETO10/index.md#thm-eto10-trace) によりこの候補が実現した場合は $N_m=1+4^m-u_m-v_m$ なので $N_1=6$、$N_2=20$、$N_3=72$ です。
+$$
+\begin{aligned}
+u_2&=2\cdot2-4\cdot2=-4,\\
+v_2&=(-3)(-3)-4\cdot2=1,\\
+u_3&=2(-4)-4\cdot2=-16,\\
+v_3&=(-3)\cdot1-4(-3)=9.
+\end{aligned}
+$$
+
+[有限体上のLefschetz跡公式](../ETO10/index.md#thm-eto10-trace) によりこの候補が実現した場合は $N_m=1+4^m-u_m-v_m$ なので
+
+$$
+\begin{aligned}
+N_1&=1+4-2-(-3)=6,\\
+N_2&=1+16-(-4)-1=20,\\
+N_3&=1+64-(-16)-9=72.
+\end{aligned}
+$$
 
 中心 $1+4^m$ からの誤差は順に1,3,7であり、[曲線のWeil境界とゼータ零点](#thm-eto11-curve-weil) の上限8,16,32をいずれも満たします。
 
