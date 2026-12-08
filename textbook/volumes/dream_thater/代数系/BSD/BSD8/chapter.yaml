@@ -20,7 +20,7 @@ theorems:
   - { id: BSD8-THM-02, name: "Weilペアリングの性質" }
   - { id: BSD8-THM-03, name: "Galois表現の行列式と円分指標" }
   - { id: BSD8-THM-04, name: "良還元におけるTate加群の非分岐性" }
-  - { id: BSD8-THM-05, name: "良還元Frobeniusの特性多項式" }
+  - { id: BSD8-THM-05, name: "良還元Frobenius行列の特性多項式" }
 canonical_examples:
   - 複素格子の互換基底と複素共役
   - 有理2位数点のGalois作用
