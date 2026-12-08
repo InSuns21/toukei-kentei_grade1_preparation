@@ -18,7 +18,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-cm-hermitian -->
-**定義の確認。** $E=\mathbb Q(i)$、$X=E^2$、$h(x,y)=\bar x_1y_1+2\bar x_2y_2$ とします。第二変数について任意の $a,b\in E$ と $y,z\in X$ に対し
+**定義の確認**。 $E=\mathbb Q(i)$、$X=E^2$、$h(x,y)=\bar x_1y_1+2\bar x_2y_2$ とします。第二変数について任意の $a,b\in E$ と $y,z\in X$ に対し
 $$
 h(x,ay+bz)=a(\bar x_1y_1+2\bar x_2y_2)+b(\bar x_1z_1+2\bar x_2z_2).
 $$
@@ -59,7 +59,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-integral-dual -->
-**定義の確認。** $E=\mathbb Q(i)$ なら [二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) により $O=\mathbb Z[i]$。$X=E$、$h(x,y)=\bar xy$、$L=O$ は $1$ で生成され $E$ を張ります。$h(1,y)=y$ から双対の元は $O$ に属し、逆に $y\in O$ なら全 $x\in O$ で $\bar xy\in O$。従って $L=L^\#=O$ です。
+**定義の確認**。 $E=\mathbb Q(i)$ なら [二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) により $O=\mathbb Z[i]$。$X=E$、$h(x,y)=\bar xy$、$L=O$ は $1$ で生成され $E$ を張ります。$h(1,y)=y$ から双対の元は $O$ に属し、逆に $y\in O$ なら全 $x\in O$ で $\bar xy\in O$。従って $L=L^\#=O$ です。
 <!-- definition-example-end -->
 
 一般の格子は自由とは限りません。ここでは基底で計算できる自由格子の場合の判定法を確立します。
@@ -106,7 +106,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-class-set -->
-**定義の確認。** $E=\mathbb Q(i)$、$X=E$、$h(x,y)=\bar xy$、$L=O$ を含む種を取ります。前節で $L$ の自己双対性と正定値性を確認しました。$U(X)$ の元は $u\in E^\times$ による倍写像で、条件は $u\bar u=1$ です。$uL=L$ なら $u,u^{-1}\in O$。$u=a+bi$ と書けば $a^2+b^2=1$ なので $u=1,-1,i,-i$ に尽き、逆に四元とも条件を満たします。従って $[L]\in Z(X)$、$|\Gamma_L|=4$ です。
+**定義の確認**。 $E=\mathbb Q(i)$、$X=E$、$h(x,y)=\bar xy$、$L=O$ を含む種を取ります。前節で $L$ の自己双対性と正定値性を確認しました。$U(X)$ の元は $u\in E^\times$ による倍写像で、条件は $u\bar u=1$ です。$uL=L$ なら $u,u^{-1}\in O$。$u=a+bi$ と書けば $a^2+b^2=1$ なので $u=1,-1,i,-i$ に尽き、逆に四元とも条件を満たします。従って $[L]\in Z(X)$、$|\Gamma_L|=4$ です。
 <!-- definition-example-end -->
 
 レベルとはここでは合同条件を指定する追加データです。例えば $L/3L$ で $1$ の剰余類を標識にすると、保存条件は $u\equiv1\bmod3O$。上の四元でこれを満たすのは1だけです。格子は同じでも安定化群が変わります。これは保型形式で右不変性を指定する [レベル部分群](../../AFR/AFR15/index.md#def-afr15-level) と同じく、局所の合同情報を記録する仕組みです（群は異なります）。
@@ -165,7 +165,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-weighted-forms -->
-**定義の確認。** 前節の $L=O$ の一つの類に制限し、$W=\mathbb C$、$\rho(u)=u^4$ とします。これは積を保ち $|u|=1$ なら絶対値を保ちます。$\Gamma_L$ の全元で $u^4=1$ なので $\phi(gL)=g^4$ は代表元によらず定まります。実際、$g'L=gL$ なら $g^{-1}g'\in\Gamma_L$ で $(g')^4=g^4$。さらに $\phi(agL)=(ag)^4=a^4\phi(gL)$ です。
+**定義の確認**。 前節の $L=O$ の一つの類に制限し、$W=\mathbb C$、$\rho(u)=u^4$ とします。これは積を保ち $|u|=1$ なら絶対値を保ちます。$\Gamma_L$ の全元で $u^4=1$ なので $\phi(gL)=g^4$ は代表元によらず定まります。実際、$g'L=gL$ なら $g^{-1}g'\in\Gamma_L$ で $(g')^4=g^4$。さらに $\phi(agL)=(ag)^4=a^4\phi(gL)$ です。
 <!-- definition-example-end -->
 
 <a id="thm-rhp7-class-values"></a>
@@ -220,7 +220,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-finite-kernel -->
-**定義の確認。** 始域の二つの固定空間、終域の一つの固定空間を全て $\mathbb C$ とする有限集合の模型で、位数を $2,4$、核を $K_{11}=6,K_{12}=4$ とします。各核は複素数倍で線形で、終域の固定空間に入ります。
+**定義の確認**。 始域の二つの固定空間、終域の一つの固定空間を全て $\mathbb C$ とする有限集合の模型で、位数を $2,4$、核を $K_{11}=6,K_{12}=4$ とします。各核は複素数倍で線形で、終域の固定空間に入ります。
 
 入力 $(2,3)$ に対して
 $$
@@ -251,7 +251,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp7-jet -->
-**定義の確認。** $f=1+2z+3w+4zw+5z^3$ に $N=2$ を指定します。$1,z,w,zw$ の全次数は $0,1,1,2$、$z^3$ は3なので $j^2f=1+2z+3w+4zw$。差 $5z^3$ は次数3以上であり、定義の剰余類の条件も満たします。
+**定義の確認**。 $f=1+2z+3w+4zw+5z^3$ に $N=2$ を指定します。$1,z,w,zw$ の全次数は $0,1,1,2$、$z^3$ は3なので $j^2f=1+2z+3w+4zw$。差 $5z^3$ は次数3以上であり、定義の剰余類の条件も満たします。
 <!-- definition-example-end -->
 
 標数0では $\partial^\alpha f(0)=\alpha!c_\alpha$ です。各変数の微分を $\alpha_i$ 回施すと $z_i^{\beta_i}$ は $\beta_i<\alpha_i$ なら零、$\beta_i>\alpha_i$ なら原点で零、$\beta_i=\alpha_i$ なら $\alpha_i!$ になるためです。係数と微分値の整除性を混同できません。例えば $f(z)=z^p$ で素数 $p$ に対し係数は1、$p$ 階微分値は $p!$ で $p$ の倍数です。
@@ -417,7 +417,7 @@ Arakelov 補足 §3 の基底問題・seesaw の仮定、Rubinstein v2 §III.10 
 
 <a id="ex-rhp7-a1"></a>
 
-#### A1. 双対格子の計算
+#### A1. Hermitian格子の双対の計算
 
 $E=\mathbb Q(i)$、$O=\mathbb Z[i]$、$L=O^2$、$J=\operatorname{diag}(2,3)$ とする。$L^\#$ を求め、$L$ が整か自己双対か判定せよ。
 
@@ -553,7 +553,7 @@ $$
 
 ## 9. 次講への橋
 
-評価がどの格子からどの双対格子へ向かうか、何を証明すれば整数係数を保てるかを整理しました。次講ではレムニスケートの具体例に移り、局所係数の計算を実際に行います。
+評価がどの格子から整数値線形汎関数の格子へ向かうか、何を証明すれば整数係数を保てるかを整理しました。次講ではレムニスケートの具体例に移り、局所係数の計算を実際に行います。
 
 ### 参考文献
 

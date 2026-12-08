@@ -6,3 +6,4 @@
 3. [BSD3 局所高さ・大域高さの分解と規格化](textbook/volumes/dream_thater/代数系/BSD/BSD3/index.md)
 4. [BSD4 最小Weierstrassモデル・Kodaira型・Tate algorithmの例](textbook/volumes/dream_thater/代数系/BSD/BSD4/index.md)
 5. [BSD5 Néronモデル・成分群・Tamagawa数](textbook/volumes/dream_thater/代数系/BSD/BSD5/index.md)
+6. [BSD6 Tate曲線・分裂乗法的還元・局所高さの検算](textbook/volumes/dream_thater/代数系/BSD/BSD6/index.md)
