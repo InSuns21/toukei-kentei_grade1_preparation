@@ -212,7 +212,34 @@ $$
 
 $X^n$ は滑らかで幾何的連結かつ射影的であり、偶数 $n$ なら次元 $nd$ も偶数です。従って (7.1) がこの命題の仮定を満たします。これが原論文 (7.3) の増幅です。
 
-残る次数は、滑らかな超平面切断 $Y$ への制限が $i<d-1$ で同型、$i=d-1$ で単射となる弱Lefschetz定理（Deligne I §7、SGA 4 XIV (3.2)）を使います。必要なら有限体拡大を行って切断を選び、次数 $0<i<d$ では次元 $i$ まで繰り返します。次数0は幾何的連結性から定数類の一次元空間であり作用は恒等です。各単射は Frobenius と可換なので固有値は切断側の固有値に含まれます。[有限体拡大とFrobeniusの冪](../ETO7/index.md#prop-eto7-extension-power) により、拡大次数 $h$ では $q$ と $\alpha$ が $q^h$ と $\alpha^h$ に変わります。$\alpha^h$ が代数的なら $\alpha$ も代数的で、任意の複素埋め込みで $|\sigma(\alpha)^h|=(q^h)^{i/2}$ は $|\sigma(\alpha)|=q^{i/2}$ を与えます。$i>d$ は [Frobeniusと双対行列](../ETO9/index.md#prop-eto9-frobenius-dual) によって $2d-i<d$ の固有値 $\beta$ から $q^d/\beta$ を得て、その絶対値は $q^{d-(2d-i)/2}=q^{i/2}$ です。
+残る次数は弱Lefschetz定理（Deligne I §7、SGA 4 XIV (3.2)）を使って扱います。滑らかな超平面切断 $Y$ への制限写像は
+
+$$
+H^i(X_{\overline{\mathbb F}_q},\mathbb Q_\ell)
+\longrightarrow H^i(Y_{\overline{\mathbb F}_q},\mathbb Q_\ell)
+$$
+
+について、$i<d-1$ で同型、$i=d-1$ で単射です。必要なら有限体拡大を行って切断を選び、次数 $0<i<d$ では次元 $i$ まで繰り返します。次数0は幾何的連結性から定数類の一次元空間であり作用は恒等です。
+
+各単射は Frobenius と可換なので固有値は切断側の固有値に含まれます。[有限体拡大とFrobeniusの冪](../ETO7/index.md#prop-eto7-extension-power) により、拡大次数 $h$ では $q$ と $\alpha$ がそれぞれ $q^h$ と $\alpha^h$ に変わります。
+
+$\alpha^h$ が代数的なら $\alpha$ も代数的です。任意の複素埋め込みについて、中間次数で得た評価から
+
+$$
+|\sigma(\alpha)|^h=|\sigma(\alpha^h)|=(q^h)^{i/2},
+\qquad
+|\sigma(\alpha)|=q^{i/2}.
+$$
+
+最後に $i>d$ では [Frobeniusと双対行列](../ETO9/index.md#prop-eto9-frobenius-dual) によって、次数 $2d-i$ の固有値 $\beta$ から対応する固有値 $q^d/\beta$ を得ます。従って
+
+$$
+\left|\sigma\left(\frac{q^d}{\beta}\right)\right|
+=\frac{q^d}{q^{(2d-i)/2}}
+=q^{i/2}.
+$$
+
+以上で全次数の評価が得られます。
 
 原論文 (1.7) から (1.6) への最後の段階では、有理なゼータ関数の既約な分子・分母の根を絶対値 $q^{-i/2}$ で分類します。$q>1$ なので異なる次数の因子は互いに素です。全ての複素共役の絶対値が同じという条件は有理数上のGalois作用で保存されるため、次数ごとの因子は有理係数です。[有限体ゼータのEuler積](../ETO10/index.md#prop-eto10-euler) からゼータの展開係数は整数です。ここでFatouの補題（整数係数冪級数を表す有理関数の互いに素な整数係数分子・分母は、定数項1に正規化できる）とGaussの補題を使えば各因子も整数係数となります。ゼータとこの次数別分類は $\ell$ に依存しません。Fatouの補題を含むこの段階の詳細は原論文 (1.6) の直後を参照してください。
 
