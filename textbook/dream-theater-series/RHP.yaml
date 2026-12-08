@@ -39,7 +39,7 @@ chapters:
     title: "レムニスケートの具体計算"
   - id: RHP9
     path: textbook/volumes/dream_thater/代数系/RHP/RHP9
-    status: planned
+    status: completed
     title: "高さ2の形式群と局所消失"
   - id: RHP10
     path: textbook/volumes/dream_thater/代数系/RHP/RHP10

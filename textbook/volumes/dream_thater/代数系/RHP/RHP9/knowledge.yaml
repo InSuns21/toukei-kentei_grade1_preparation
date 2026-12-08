@@ -1,0 +1,41 @@
+chapter: RHP9
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP8]
+forward_references: []
+concepts:
+  - id: rh-proof-study.local-formal-height
+    name: "一変数形式群の高さ"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.p-adic-integers]
+  - id: rh-proof-study.height-two-log-model
+    name: "高さ2の対数モデル"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.local-formal-height]
+  - id: rh-proof-study.normalized-cm-sigma
+    name: "二分点で規格化したCMシグマ関数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.complex-multiplication]
+  - id: rh-proof-study.inert-local-scale
+    name: "惰性素数の局所尺度と利得"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.local-formal-height]
+  - id: rh-proof-study.scaled-formal-parameter
+    name: "形式座標の拡大と整係数化"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.inert-local-scale]
+  - id: rh-proof-study.odd-shift-support
+    name: "Frobenius合同から奇数シフトへ"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.scaled-formal-parameter, rh-proof-study.normalized-cm-sigma]
+  - id: rh-proof-study.local-jet-valuation
+    name: "指数部の局所消失とジェット付値"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.odd-shift-support, rh-proof-study.formal-taylor-jet, rh-proof-study.binomial-prime-valuation]

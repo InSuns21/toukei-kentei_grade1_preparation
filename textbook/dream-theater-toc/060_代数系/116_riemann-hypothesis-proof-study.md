@@ -9,3 +9,4 @@
 6. [RHP6 補助CM数体と惰性素数](textbook/volumes/dream_thater/代数系/RHP/RHP6/index.md)
 7. [RHP7 算術的対象と評価写像](textbook/volumes/dream_thater/代数系/RHP/RHP7/index.md)
 8. [RHP8 レムニスケートの具体計算](textbook/volumes/dream_thater/代数系/RHP/RHP8/index.md)
+9. [RHP9 高さ2の形式群と局所消失](textbook/volumes/dream_thater/代数系/RHP/RHP9/index.md)
