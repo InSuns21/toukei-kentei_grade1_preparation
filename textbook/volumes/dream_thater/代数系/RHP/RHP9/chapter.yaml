@@ -1,0 +1,26 @@
+id: "RHP9"
+title: "高さ2の形式群と局所消失"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP8]
+official_scope: []
+learning_objectives:
+  - 高さ2の対数から整係数の形式群則を構成する
+  - CMシグマ関数の規格化と形式座標の拡大を説明する
+  - Frobenius合同から奇数シフトの指数部を導出する
+  - 方向制限による局所消失とジェット付値の下界を計算する
+definitions:
+  - { id: RHP9-DEF-01, name: "一変数形式群の高さ" }
+  - { id: RHP9-DEF-02, name: "二分点で規格化したCMシグマ関数" }
+  - { id: RHP9-DEF-03, name: "惰性素数の局所尺度と利得" }
+theorems:
+  - { id: RHP9-THM-01, name: "高さ2の対数モデル" }
+  - { id: RHP9-THM-02, name: "形式座標の拡大と整係数化" }
+  - { id: RHP9-THM-03, name: "Frobenius合同から奇数シフトへ" }
+  - { id: RHP9-THM-04, name: "指数部の局所消失とジェット付値" }
+canonical_examples: ["高さ1と高さ2の比較", "p=5の方向制限とジェット付値"]
+problem_patterns: [RHP9-A1, RHP9-A2, RHP9-A3, RHP9-A4, RHP9-B1, RHP9-B2, RHP9-B3, RHP9-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
