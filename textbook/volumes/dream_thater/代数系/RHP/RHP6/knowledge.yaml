@@ -1,0 +1,36 @@
+chapter: RHP6
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP5, ANF4, ANF13, SQC5]
+forward_references: []
+concepts:
+  - id: rh-proof-study.cm-field
+    name: CM数体
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.character-splitting
+    name: 二次文字による補助体の素数選択
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.quadratic-prime-splitting, number-theory.quadratic-reciprocity, number-theory.quadratic-two-supplement]
+  - id: rh-proof-study.frobenius-parity
+    name: 二次体の Frobenius と冪の偶奇
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.character-splitting, number-theory.local-inertia-exact-sequence, number-theory.legendre-multiplicativity]
+  - id: rh-proof-study.weighted-inert-sum
+    name: 惰性素数冪と分岐素数冪の重み付き恒等式
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.frobenius-parity, rh-proof-study.quadratic-residue-prime-power-weight]
+  - id: rh-proof-study.cyclotomic-cm-embeddings
+    name: 補助円分 CM数体の埋め込み
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.cm-field, geometry.cyclotomic-irreducibility, geometry.cyclotomic-galois-group, number-theory.legendre-multiplicativity]
+  - id: rh-proof-study.auxiliary-modulus-splitting
+    name: 補助円分法の素数は分裂する
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.character-splitting, rh-proof-study.cyclotomic-cm-embeddings]
