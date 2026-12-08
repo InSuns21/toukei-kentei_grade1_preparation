@@ -13,7 +13,7 @@ concepts:
     name: 有限体の重複度による点数上界
     kind: theorem
     introduction: formal
-    requires: [algebra.polynomial-division-algorithm, number-theory.fermat-little-theorem]
+    requires: [algebra.polynomial-division-algorithm, algebra.root-multiplicity, number-theory.fermat-little-theorem]
   - id: rh-proof-study.log-divisibility-budget
     name: 整除性の対数会計
     kind: theorem
