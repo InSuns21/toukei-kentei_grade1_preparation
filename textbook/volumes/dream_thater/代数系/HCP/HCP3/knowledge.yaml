@@ -1,0 +1,34 @@
+chapter: HCP3
+scope: dream-theater
+coverage: complete
+prerequisites:
+  - HCP2
+  - HOD1-15
+  - CAG1-10
+  - CAG1-12
+forward_references: []
+concepts:
+  - id: hodge-conjecture.obstruction-hodge-projection
+    name: 障害写像とHodge射影
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（障害写像とHodge射影）"]
+    requires: [hodge-conjecture.first-chern-obstruction-fibers, hodge.kahler-hodge-decomposition]
+  - id: hodge-conjecture.lefschetz-11
+    name: "Lefschetz (1,1)定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Lefschetz (1,1)定理）"]
+    requires: [hodge-conjecture.obstruction-hodge-projection, hodge.hodge-conjugation-symmetry]
+  - id: hodge-conjecture.divisor-chern-comparison
+    name: 因子のサイクル類と第一Chern類
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（因子のサイクル類と第一Chern類）"]
+    requires: [intersection-theory.cyc-cycle-class-map, hodge-conjecture.projective-line-chern-winding]
+  - id: hodge-conjecture.rational-divisor-surjectivity
+    name: 余次元1の有理Hodge予想
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（余次元1の有理Hodge予想）"]
+    requires: [hodge-conjecture.lefschetz-11, hodge-conjecture.divisor-chern-comparison, hodge-conjecture.cycle-hodge-type]
