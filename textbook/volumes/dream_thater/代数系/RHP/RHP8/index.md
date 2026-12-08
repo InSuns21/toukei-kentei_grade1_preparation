@@ -67,7 +67,15 @@ $$
 
 $\Lambda=\lambda\mathbb Z[i]$、$\lambda>0$ と置きます。[格子のスケーリング則](../../../解析系/CA/CA9/index.md#prop-ca9-scaling)を $i\Lambda=\Lambda$ に適用すると $\wp(iu)=i^{-2}\wp(u)=-\wp(u)$、$g_3=i^{-6}g_3=-g_3$。従って $g_3=0$ です。共役が格子を保つので、級数の各項を共役に取ることにより $\wp(\bar u)=\overline{\wp(u)}$ です。
 
-$e=\wp(\lambda/2)$ は実数、$\wp(i\lambda/2)=-e$、対角半周期では $i(1+i)\lambda/2=(1+i)\lambda/2-\lambda$ なので $\wp((1+i)\lambda/2)=-\wp((1+i)\lambda/2)=0$。[三次多項式の非退化](../../../解析系/CA/CA9/index.md#thm-ca9-discriminant-nonzero)と [Weierstrass の微分方程式](../../../解析系/CA/CA9/index.md#thm-ca9-weierstrass-differential-equation)から $e,-e,0$ は相異なる根で $g_2=4e^2>0$ です。正の実軸では $\wp(u)=u^{-2}+O(u^2)$ から出発し、[半周期での導関数の零点](../../../解析系/CA/CA9/index.md#thm-ca9-half-period-critical-points)より $(0,\lambda/2)$ で導関数が消えません。従って減少し続けます。途中で最大の根 $|e|$ に達すれば微分方程式から導関数が零となるため、端点に至るまで $\wp>|e|$。よって $e=|e|>0$ です。尺度変更 $\lambda\mapsto e^{1/2}\lambda$ で半周期値は1になります。この尺度の格子を $\mathcal P'$ とします。
+$e=\wp(\lambda/2)$ は実数であり、回転則から $\wp(i\lambda/2)=-e$ です。対角半周期 $w=(1+i)\lambda/2$ では $iw=w-\lambda$ なので、周期性と回転則を順に適用すると
+$$
+\wp(w)=\wp(iw)=-\wp(w)=0
+$$
+です。[三次多項式の非退化](../../../解析系/CA/CA9/index.md#thm-ca9-discriminant-nonzero)と [Weierstrass の微分方程式](../../../解析系/CA/CA9/index.md#thm-ca9-weierstrass-differential-equation)から、三つの相異なる根は $e,-e,0$ であり、$g_2=4e^2>0$ です。
+
+正の実軸では $\wp(u)=u^{-2}+O(u^2)$ から出発します。[半周期での導関数の零点](../../../解析系/CA/CA9/index.md#thm-ca9-half-period-critical-points)より $(0,\lambda/2)$ では導関数が消えないため、減少し続けます。途中で最大の根 $|e|$ に達せば微分方程式から導関数が零となるため、端点までは $\wp(u)>|e|$。従って端点の値は $e=|e|>0$ です。
+
+尺度変更 $\lambda\mapsto e^{1/2}\lambda$ で半周期値は1になります。この尺度の格子を $\mathcal P'$ とします。
 
 $\wp$ の極は格子点で二位、零点は対角半周期で二位です。後者は $\wp'=0$ と [wp の二対一性](../../../解析系/CA/CA9/index.md#prop-ca9-degree-two-weierstrass) によります。ゆえに $f=1/\wp$ のすべての零点と極の位数は偶数です。零点・極を除いた平面で $f'/2f$ を積分して指数を取れば平方根を構成できます。閉路に沿う積分は [留数定理](../../../解析系/CA/CA4/index.md#thm-ca4-residue) により $2\pi i$ の整数倍（各留数は位数の半分）だから指数は一価です。局所的に偶数位の因子を平方根に取れるため、除いた点へ有理型に延長できます。原点で $1/\wp=u^2(1+O(u^4))$ なので符号を $s'(0)=1$ で固定します。
 
@@ -180,7 +188,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp8-gaussian-theta -->
-**定義の確認。** $|z|\le M$ で各項の絶対値は $e^{-\pi|\lambda|^2+M|\lambda|}$。$|\lambda|\ge2M/\pi$ なら $e^{-\pi|\lambda|^2/2}$ 以下です。次数 $n$ の微分後も $|\lambda|^n$ を掛けた同様の指数減衰で抑えられ、[格子点個数の二次評価](../../../解析系/CA/CA9/index.md#lem-ca9-lattice-point-count) によりコンパクト集合上で一様絶対収束します。従って整関数を定め、項別微分で $T_n=\sum_\lambda \lambda^ne^{-\pi|\lambda|^2}$ が得られます。$T_0>0$ であり、$\lambda\mapsto i\lambda$ は全格子点を置換するので $T_2=-T_2=0$ です。
+**定義の確認。** $|z|\le M$ とします。各項の絶対値は、$|\lambda|\ge2M/\pi$ なら
+$$
+\left|e^{-\pi|\lambda|^2+\lambda z}\right|
+\le e^{-\pi|\lambda|^2+M|\lambda|}
+\le e^{-\pi|\lambda|^2/2}
+$$
+です。次数 $n$ の微分後も $|\lambda|^n$ を掛けた同様の指数減衰で抑えられ、[格子点個数の二次評価](../../../解析系/CA/CA9/index.md#lem-ca9-lattice-point-count) によりコンパクト集合上で一様絶対収束します。従って整関数を定め、項別微分により
+$$
+T_n=\sum_{\lambda\in\mathbb Z[i]}\lambda^ne^{-\pi|\lambda|^2}
+$$
+を得ます。$T_0>0$ であり、$\lambda\mapsto i\lambda$ は全格子点を置換するので $T_2=-T_2=0$ です。
 <!-- definition-example-end -->
 
 次の等式は解析的に定義した正方格子上の級数を、整数の微分値を持つ級数へ変換します。$M(u)$ を $M''(u)=s(u)^2,\ M(0)=M'(0)=0$ で定まる原点近くの関数とします。
@@ -215,7 +233,15 @@ $$
 $$
 を得ます。前者は $-\pi a^2+2\pi a=-\pi(a-1)^2+\pi$ を使います。$\theta$ は偶関数で $\theta(0)>0$ なので恒等的に零ではありません。
 
-境界に零点を含まない辺長 $2\pi$ の正方形を一つ取り、$h=\theta'/\theta$ を反時計回りに積分します。水平方向の対辺は虚周期で相殺し、垂直方向は $h(z+2\pi)-h(z)=1$ から積分が $2\pi i$ です。[偏角原理](../../../解析系/CA/CA4/index.md#thm-ca4-argument-principle) より内部には重複度込みで零点が1個。$z_0=\pi(-1+i)$ で各項は $(-1)^ae^{-\pi a(a+1)}$ となり、$a\mapsto-1-a$ の組で互いに打ち消し合います。従って $z_0$ は零点、単純で、すべての零点はその $2\pi\mathbb Z[i]$ 平行移動です。実際、任意の零点類の代表を境界を避けた基本正方形に移せば上の個数評価に入ります。$\theta(iz)$ の零点類も $-iz_0=z_0+2\pi$ から同じです。
+境界に零点を含まない辺長 $2\pi$ の正方形を一つ取り、$h=\theta'/\theta$ を反時計回りに積分します。水平方向の対辺は虚周期で相殺し、垂直方向は $h(z+2\pi)-h(z)=1$ から積分が $2\pi i$ です。[偏角原理](../../../解析系/CA/CA4/index.md#thm-ca4-argument-principle) より内部には重複度込みで零点が1個あります。
+
+$z_0=\pi(-1+i)$ を代入すると、級数の各項は
+$$
+(-1)^ae^{-\pi a(a+1)}
+$$
+となり、$a\mapsto-1-a$ の組で互いに打ち消し合います。従って $z_0$ は単純零点で、すべての零点はその $2\pi\mathbb Z[i]$ 平行移動です。実際、任意の零点類の代表を境界を避けた基本正方形に移せば上の個数評価に入ります。
+
+$\theta(iz)$ の零点類も $-iz_0=z_0+2\pi$ から同じです。
 
 $\Psi(u)=\Theta(2\pi u/\varpi)$ とします。$\Theta$ の変換則は
 $$
