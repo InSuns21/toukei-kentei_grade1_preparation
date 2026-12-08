@@ -25,7 +25,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp3-abscissa -->
-**定義の確認。** $V=0$、$h(v)=e^{-v/4}$ とします。連続で非負であり、$\sigma=2$ では積分が有限です。一般には
+**定義の確認**。 $V=0$、$h(v)=e^{-v/4}$ とします。連続で非負であり、$\sigma=2$ では積分が有限です。一般には
 
 $$
 \int_0^\infty e^{(3/4-\sigma)v}\,dv
