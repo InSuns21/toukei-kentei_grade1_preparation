@@ -1,0 +1,87 @@
+version: 1
+id: BSD
+title: "楕円曲線の算術とBSD予想"
+plan: textbook/plans_progress/DREAM_THEATER_BSD_CONJECTURE_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: BSD1
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD1
+    status: completed
+    title: "弱BSD予想と精密BSD予想：中心零点と算術因子"
+  - id: BSD2
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD2
+    status: planned
+    title: "正準高さの二次性・双線形化・高さ行列（EC5–6との差分）"
+  - id: BSD3
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD3
+    status: planned
+    title: "局所高さ・大域高さの分解と規格化"
+  - id: BSD4
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD4
+    status: planned
+    title: "最小Weierstrassモデル・Kodaira型・Tate algorithmの例"
+  - id: BSD5
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD5
+    status: planned
+    title: "Néronモデル・成分群・Tamagawa数"
+  - id: BSD6
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD6
+    status: planned
+    title: "Tate曲線・分裂乗法的還元・局所高さの検算"
+  - id: BSD7
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD7
+    status: planned
+    title: "Néron微分・実周期・複素周期・積分の規格化"
+  - id: BSD8
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD8
+    status: planned
+    title: "Tate module・Weil pairing・局所Galois表現"
+  - id: BSD9
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD9
+    status: planned
+    title: "有限Selmerの具体計算・2-descentの局所条件"
+  - id: BSD10
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD10
+    status: planned
+    title: "Sha・Cassels–Tate双対・有限性と非退化性を区別"
+  - id: BSD11
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD11
+    status: planned
+    title: "completed L関数・関数等式・root number・解析的階数"
+  - id: BSD12
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD12
+    status: planned
+    title: "モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数"
+  - id: BSD13
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD13
+    status: planned
+    title: "CM点・環類体・Heegner仮定とCM reciprocity"
+  - id: BSD14
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD14
+    status: planned
+    title: "Heegner点のtrace・高さ・非零条件"
+  - id: BSD15
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD15
+    status: planned
+    title: "Rankin L関数と二次捻り・導関数の因子分解"
+  - id: BSD16
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD16
+    status: planned
+    title: "Gross–Zagier公式：規格化・外部定理・適用"
+  - id: BSD17
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD17
+    status: planned
+    title: "Kolyvagin類：補助素数・派生作用素・局所制限"
+  - id: BSD18
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD18
+    status: planned
+    title: "Euler系の関係式・Selmer階数制御・有限性への論理"
+  - id: BSD19
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD19
+    status: planned
+    title: "解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出"
+  - id: BSD20
+    path: textbook/volumes/dream_thater/代数系/BSD/BSD20
+    status: planned
+    title: "精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線"

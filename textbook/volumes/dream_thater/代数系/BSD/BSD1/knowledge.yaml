@@ -1,0 +1,31 @@
+chapter: BSD1
+scope: dream-theater
+coverage: complete
+prerequisites: [EC11, IWA18, CATB1-05]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd-leading-coefficient
+    name: "Taylor先頭係数の取り出し"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.analytic-rank]
+  - id: elliptic-curve.bsd-real-period
+    name: "BSDの実周期"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.minimal-model]
+  - id: elliptic-curve.bsd-regulator
+    name: "BSDのレギュレータ"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.canonical-height, elliptic-curve.general-mw]
+  - id: elliptic-curve.bsd-tamagawa
+    name: "局所Tamagawa数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.minimal-model, elliptic-curve.good-reduction]
+  - id: elliptic-curve.bsd-nonzero-limit
+    name: "非零の規格化極限と零点次数"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd-leading-coefficient]

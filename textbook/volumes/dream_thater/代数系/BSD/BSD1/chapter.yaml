@@ -1,0 +1,29 @@
+id: BSD1
+title: "弱BSD予想と精密BSD予想：中心零点と算術因子"
+volume: foundations
+status: supplementary
+prerequisites: [EC11, IWA18, CATB1-05]
+official_scope: []
+learning_objectives:
+  - 代数的rankと解析的rankを区別して弱BSD予想を述べる
+  - Taylor先頭係数を中心の微分と規格化極限から求める
+  - 実周期・高さ行列・局所Tamagawa数・Sha・有限位数点の役割を説明する
+  - EC5の高さ規約とBSDの高さ規約を変換する
+  - 精密BSDの条件付き計算と予想の論理的境界を区別する
+definitions:
+  - { id: BSD1-DEF-01, name: "BSDの実周期" }
+  - { id: BSD1-DEF-02, name: "BSDのレギュレータ" }
+  - { id: BSD1-DEF-03, name: "局所Tamagawa数" }
+theorems:
+  - { id: BSD1-PROP-01, name: "Taylor先頭係数の取り出し" }
+  - { id: BSD1-PROP-02, name: "非零の規格化極限と零点次数" }
+canonical_examples:
+  - y²=x³-xのrank0と全実周期
+  - 階数1の高さ規約変換
+  - 良い還元の局所指数
+  - Selmer完全列の位数計算
+problem_patterns: [BSD1-A1, BSD1-A2, BSD1-A3, BSD1-A4, BSD1-B1, BSD1-B2, BSD1-B3, BSD1-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }

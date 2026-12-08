@@ -1,6 +1,6 @@
 # DREAM THEATER — BSD — 楕円曲線の算術とBSD予想（20講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。2026-12-08 BSD1実装着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -54,4 +54,4 @@ GCOと早い実曲線・モデル講は並行可。BSD18/19はGCO双対・局所
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+BSD1の実装に伴い本PLANをplans_progressへ移動し、系列manifestと実装章の公開目次を登録する。後続の章・公開目次・knowledgeの先行登録はしない。
