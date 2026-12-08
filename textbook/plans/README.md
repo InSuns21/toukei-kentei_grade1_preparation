@@ -98,3 +98,13 @@
 ### 有限Fourier変換の計算量（2026-11-28追加）
 
 [FFT 全36講・有限Fourier変換／高速アルゴリズム／計算量の最適対数指数](../plans_progress/DREAM_THEATER_FINITE_FOURIER_TRANSFORM_COMPLEXITY_PLAN.md)（FFT1実装、FFT2–36予定）。ACOMP/TSP/HDPとMMX8–10の共通理論を再利用し、古典FFT・rank/supportの頑健下界・予測と厳密修復・任意体の多項式乗算・全長の上界を担当する。EOMとの横断比較はFFT36で扱い、EOMの現行講数は変更しない。
+
+### 現代数理暗号理論（2026-12-09追加）
+
+[横断履修ルート（106講、5系列7部）](DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。設計確定・未着手。共通鍵・公開鍵・署名・暗号プロトコルはMCR、格子・耐量子方式はPQC、ゼロ知識・簡潔証明はZKP、秘密計算・FHEはMPC、量子暗号はQCRが正本を担当する。既存数学の所有権は変更しない。
+
+| MCR | [現代暗号理論 I・II・III](DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
+| PQC | [耐量子計算機暗号](DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
+| ZKP | [ゼロ知識証明・証明システム](DREAM_THEATER_ZERO_KNOWLEDGE_PROOF_SYSTEMS_PLAN.md) | 16 | ZKP1–ZKP16 |
+| MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |
+| QCR | [量子暗号理論](DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 10 | QCR1–QCR10 |
