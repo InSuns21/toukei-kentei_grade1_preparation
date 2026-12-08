@@ -3,3 +3,4 @@
 
 1. [RHP1 RH・Dirichlet GRHの零点主張と原始化](textbook/volumes/dream_thater/代数系/RHP/RHP1/index.md)
 2. [RHP2 重み付き素数冪和とMellin・Perron反転](textbook/volumes/dream_thater/代数系/RHP/RHP2/index.md)
+3. [RHP3 Landauの符号定理と片側零点判定](textbook/volumes/dream_thater/代数系/RHP/RHP3/index.md)

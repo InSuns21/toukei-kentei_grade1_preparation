@@ -1,0 +1,36 @@
+chapter: RHP3
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP2, ANT4]
+forward_references: []
+concepts:
+  - id: rh-proof-study.positive-integral-abscissa
+    name: 非負積分の収束横座標
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.positive-integral-boundary-singularity
+    name: 非負積分の収束境界の特異性
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.positive-integral-abscissa]
+  - id: rh-proof-study.one-sided-landau
+    name: 片側Landau補題
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.positive-integral-boundary-singularity]
+  - id: rh-proof-study.quadratic-twist-window
+    name: 二次捻りによる有限高さの零点分離
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.quadratic-residue-prime-power-weight, rh-proof-study.imprimitive-zero-preservation, analytic-number-theory.residue-prime-reciprocals]
+  - id: rh-proof-study.one-sided-zero-free-criterion
+    name: 片側余項上界による零点不存在判定
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.one-sided-landau, rh-proof-study.quadratic-twist-window, rh-proof-study.weighted-remainder-mellin, rh-proof-study.weighted-remainder-pole-residue]
+  - id: rh-proof-study.discrete-remainder-extension
+    name: 余項の整数評価から実数評価への拡張
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-prime-power-remainder, number-theory.von-mangoldt-divisor-identity]
