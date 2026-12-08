@@ -6,7 +6,15 @@
 
 ## 1. 平滑化和と中心化
 
-[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。以下 $\chi$ は[原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)で、法1の文字を $1$ とします。$L(s,\chi)$ は[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)（法1では $\zeta(s)$）、$L'(s,\chi)$ は文字を固定して複素変数 $s$ について微分したものです。和の添字 $r$ は正整数を走り、$\log$ は自然対数です。和から極に由来する項と一次の定数項を引き、零点の影響を取り出します。
+[文字付きvon Mangoldt級数](../../ANT/ANT8/index.md#prop-ant8-character-log-derivative)と [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder)の計算を、和に $y$ を掛けた規格化で扱います。
+
+$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt)、$\gamma$ は Euler 定数です。
+
+以下 $\chi$ は[原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive)で、法1の文字を $1$ とします。
+
+$L(s,\chi)$ は[Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function)（法1では $\zeta(s)$）、$L'(s,\chi)$ は文字を固定して複素変数 $s$ について微分したものです。
+
+和の添字 $r$ は正整数を走り、$\log$ は自然対数です。和から極に由来する項と一次の定数項を引き、零点の影響を取り出します。
 
 <a id="def-rhp4-centered-sum"></a>
 
@@ -80,7 +88,13 @@ $$
 
 この積分表示の収束と一様性は第3節で正当化します。ここで $G$ は $y$ を掛けた規格化であり、RHP2 の $R_q$ とは異なります。
 
-奇素数 $q,d$ は異なり、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ とします。$\chi_q,\chi_d$ を各法の[Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)、$\eta=\chi_q\chi_d$ を点ごとの積とします。Legendre 記号は、法を割る整数で0、非零平方で1、それ以外で -1 となる二次文字です。各文字は素数法の非主文字なので原始です。中国剰余定理で法 $qd$ の単数群は二つの素数法の単数群の積になります。$\eta$ は両方の成分で非自明なので、法1、法 $q$、法 $d$ のいずれからも誘導されず原始非自明です。
+奇素数 $q,d$ は異なり、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ とします。
+
+$\chi_q,\chi_d$ を各法の[Legendre 記号](../../NT/NT3/index.md#def-nt3-legendre-symbol)、$\eta=\chi_q\chi_d$ を点ごとの積とします。
+
+Legendre 記号は、法を割る整数で0、非零平方で1、それ以外で -1 となる二次文字です。各文字は素数法の非主文字なので原始です。
+
+中国剰余定理で法 $qd$ の単数群は二つの素数法の単数群の積になります。$\eta$ は両方の成分で非自明なので、法1、法 $q$、法 $d$ のいずれからも誘導されず原始非自明です。
 
 平方剰余を $q$ で、平方非剰余を $d$ で選び、二つの二次文字を同時に使う余項を作ります。
 
@@ -610,7 +624,13 @@ $e^{-(c'/4)V^{39/100}}\int_0^\infty v^2e^{-(c'/4)v^{39/100}}dv$
 
 これから $\epsilon$ を固定し $x$ を十分大きく取ります。$n$ は $x^{2+8\epsilon}\le n\le2x^{2+8\epsilon}$ を満たす2の冪、$N_0=4n$ とします。この範囲に2の冪が一つ以上存在するのは、隣り合う2の冪の比が2だからです。
 
-奇数の剰余類を符号 $\pm1$ で同一視した群 $H=(\mathbb Z/N_0\mathbb Z)^\times/\{1,-1\}$ を用います。$(\mathbb Z/N_0\mathbb Z)^\times$ は[単数群](../../NT/NT2/index.md#def-nt2-unit-group)です。$N_0$ は2の冪なので奇数の剰余類がちょうど単数となり、符号同一視の後も乗法が定まります。$N_0$ の単数群の位数は $2n$、$\{1,-1\}$ は位数2なので $|H|=n$ です。奇数 $r$ の属する類を $[r]$ と表します。列は $H$ の元、行は $\chi_q(r)$ の値が $-1,1$ のどちらかで区別します。各素数冪には非負の係数があり、表の一つのセルへ寄与します。
+奇数の剰余類を符号 $\pm1$ で同一視した群 $H=(\mathbb Z/N_0\mathbb Z)^\times/\{1,-1\}$ を用います。
+
+$(\mathbb Z/N_0\mathbb Z)^\times$ は[単数群](../../NT/NT2/index.md#def-nt2-unit-group)です。$N_0$ は2の冪なので奇数の剰余類がちょうど単数となり、符号同一視の後も乗法が定まります。
+
+$N_0$ の単数群の位数は $2n$、$\{1,-1\}$ は位数2なので $|H|=n$ です。
+
+奇数 $r$ の属する類を $[r]$ と表します。列は $H$ の元、行は $\chi_q(r)$ の値が $-1,1$ のどちらかで区別します。各素数冪には非負の係数があり、表の一つのセルへ寄与します。
 
 <a id="def-rhp4-weight-table"></a>
 
@@ -633,7 +653,18 @@ $$
 > と定める。和は上記の奇素数冪全体について取る。
 <!-- formal-statement-end -->
 
-正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。$q,d\equiv3\pmod4$ と $d\equiv-1\pmod q$ に[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)を使うと $\chi_d(q)=-(d/q)=-(-1/q)=1$。ここでは[-1の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)を用いました。また $d\equiv7\pmod8$ なので[2の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $\chi_d(2)=1$。従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
+正の重みなので、各セルの和は $r<a/w_i$ で打ち切られ、全体も有限和です。
+
+$q,d\equiv3\pmod4$ かつ $d\equiv-1\pmod q$ です。[平方剰余の相互法則](../../NT/NT3/index.md#thm-nt3-quadratic-reciprocity)と[-1の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-minus-one)を順に適用すると、
+
+$$
+\chi_d(q)=-\left(\frac{d}{q}\right)
+=-\left(\frac{-1}{q}\right)=1.
+$$
+
+また $d\equiv7\pmod8$ です。[2の補充法則](../../NT/NT3/index.md#thm-nt3-supplement-two)から $\chi_d(2)=1$ を得ます。
+
+従って除いた2と $q$ の冪は、実は係数が零です。$p=d$ は除かず、係数は全ての冪で $\log d$ になります。
 
 <!-- definition-example-start: def-rhp4-weight-table -->
 **定義の確認**。 $q=3,d=23,n=2,t=[1]$ とします。合同条件は
@@ -644,7 +675,13 @@ $$
 
 です。法8の単数は $1,3,5,7$、符号で同一視すると $[1]=\{1,7\}$ と $[3]=\{3,5\}$ の二列です。
 
-$p=5$ は法3で非平方、第1節の法23の非零平方一覧にもないので $\chi_3(5)=\chi_{23}(5)=-1$ です。[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から両方の文字は $5^2$ で値1になります。また $\chi_3(23)=-1$、$\chi_{23}(23)=0$ です。列は $t=[1]$ なので $5\equiv-3$、$25\equiv1$、$23\equiv-1$（法8）の同一視で判定します。これらを定義の三つの式へ代入すると、各冪の行・列・係数は次の通りです。
+$p=5$ は法3で非平方、第1節の法23の非零平方一覧にもないので $\chi_3(5)=\chi_{23}(5)=-1$ です。
+
+[Legendre 記号の乗法性](../../NT/NT3/index.md#prop-nt3-legendre-multiplicative)から両方の文字は $5^2$ で値1になります。また $\chi_3(23)=-1$、$\chi_{23}(23)=0$ です。
+
+列は $t=[1]$ なので $5\equiv-3$、$25\equiv1$、$23\equiv-1$（法8）の同一視で判定します。
+
+これらを定義の三つの式へ代入すると、各冪の行・列・係数は次の通りです。
 
 | 冪 | 行 | 列 | 係数 |
 | --- | --- | --- | --- |
@@ -887,7 +924,7 @@ $$
 F(s)=\int_1^\infty G(x)x^{-s-1}dx.
 $$
 
-[中心化平滑和](#def-rhp4-centered-sum) の定義に戻り、[RHP2のMellin表示](../RHP2/index.md#thm-rhp2-mellin) と同じ積分計算を項別に行います。$\int_r^\infty(x/r-1)x^{-s-1}dx=r^{-s}/(s(s-1))$ であり、絶対収束域では $\sum_r\Lambda(r)r^{-\operatorname{Re}s}$ が収束します。$\int_1^\infty x^{-s}\log x\,dx=1/(s-1)^2$ なので
+[原始文字の中心化平滑和](#def-rhp4-centered-sum) の定義に戻り、[RHP2のMellin表示](../RHP2/index.md#thm-rhp2-mellin) と同じ積分計算を項別に行います。$\int_r^\infty(x/r-1)x^{-s-1}dx=r^{-s}/(s(s-1))$ であり、絶対収束域では $\sum_r\Lambda(r)r^{-\operatorname{Re}s}$ が収束します。$\int_1^\infty x^{-s}\log x\,dx=1/(s-1)^2$ なので
 
 $$
 F(s)=-\frac{\zeta'(s)}{s(s-1)\zeta(s)}
