@@ -10,12 +10,12 @@ concepts:
     introduction: formal
     requires: [geometry.riemannian-metric]
   - id: ricci-flow.inverse-metric-variation
-    name: 逆計量の変分
+    name: Riemann 逆計量の時間微分
     kind: proposition
     introduction: formal
     requires: [ricci-flow.metric-variation]
   - id: ricci-flow.volume-variation
-    name: 体積要素の変分
+    name: Riemann 体積要素の時間微分
     kind: proposition
     introduction: formal
     requires: [ricci-flow.metric-variation, geometry.riemannian-volume-coordinate, linear.determinant-alternating-multilinear, linear.determinant-multiplicativity]
