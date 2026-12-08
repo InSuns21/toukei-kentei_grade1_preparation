@@ -2,17 +2,17 @@
 
 ## 1. 接続の変化から曲率の変化へ
 
-前講の[接続変分](../RFL2/index.md#prop-rfl2-connection-variation)によって計量の変化を接続の変化に変換できました。今度は曲率の変化を計算します。曲率が空間的に一様なら普通の微分方程式ですが、一般には場所による変化もあるため、二階の空間微分が現れます。さらに計量自身が曲率によって動くため、曲率同士の積が現れます。
+前講の[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)によって計量の変化を接続の変化に変換できました。今度は曲率の変化を計算します。曲率が空間的に一様なら普通の微分方程式ですが、一般には場所による変化もあるため、二階の空間微分が現れます。さらに計量自身が曲率によって動くため、曲率同士の積が現れます。
 
 境界なしの滑らかな $n$ 次元多様体（$n\ge2$）上の開時間区間 $I$ における滑らかな[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow)を考えます。存在を仮定して発展式を求めます。存在定理はまだ使いません。
 
-[曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature)の符号を維持し、添字順を次で固定します。
+[曲率作用素・Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature)の符号を維持し、添字順を次で固定します。
 
 $$
 P_{ijkl}=g(R(e_i,e_j)e_l,e_k).
 $$
 
-固定座標では $e_i=\partial_i$、一点の計算では正規直交基底を使います。GEO16 の $R_{lkij}$ とは $P_{ijkl}=R_{klij}$ の関係にあります。[Riemann 曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により、最初と最後の添字対それぞれで反対称、対の交換で対称です。[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)をそれぞれ $H$ と $S$ で表します。
+固定座標では $e_i=\partial_i$、一点の計算では正規直交基底を使います。GEO16 の添字順では $P_{ijkl}=R_{klij}$ です。[Riemann 曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により、最初と最後の添字対それぞれで反対称、対の交換で対称です。[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)をそれぞれ $H$ と $S$ で表します。
 
 $$
 H_{jl}=g^{ik}P_{ijkl},\qquad S=g^{jl}H_{jl}.
@@ -24,7 +24,7 @@ $$
 
 ## 2. 曲率の変分と空間微分の交換
 
-時間に依存しない座標で $A^k_{ij}=\partial_t\Gamma^k_{ij}$ とします。前講でこれはテンソルであることを確かめました。
+時間に依存しない座標で $A^k_{ij}=\partial_t\Gamma^k_{ij}$ とします。[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)でこれはテンソルであることを確かめました。
 
 <a id="prop-rfl3-curvature-variation"></a>
 
@@ -73,7 +73,7 @@ $i,j$ を交換した式を引くと、捩率ゼロによる $\Gamma^a_{ij}=\Gam
 
 例えば空間的に一定の倍率で計量を変えると接続が不変なので $A=0$ です。すると1反変3共変の曲率成分は不変ですが、添字を下げた $P$ には計量の変化が残ります。
 
-次に二階微分の順序を交換する道具を作ります。ベクトルに対する交換の差は曲率です。共変テンソルでは各入力方向に曲率が作用し、符号が反転します。
+次に二階微分の順序を交換する道具を作ります。記号 $[\nabla_i,\nabla_j]$ は $\nabla_i\nabla_j-\nabla_j\nabla_i$ を表します。ベクトルに対する交換の差は曲率です。共変テンソルでは各入力方向に曲率が作用し、符号が反転します。
 
 <a id="prop-rfl3-covariant-commutator"></a>
 
@@ -94,7 +94,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-点の近傍でベクトル場 $v_1,\ldots,v_m$ を取り、関数 $f=T(v_1,\ldots,v_m)$ を作ります。[テンソルの共変微分](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate)の積の規則を二回使います。方向を $X,Y$ とすると、二階微分には $T$ の二階微分、$v_s$ の二階微分、異なる因子を一回ずつ微分する項が現れます。$X,Y$ の順を交換して引くと、最後の種類の項は同じ組が逆順で現れて消えます。
+点の近傍でベクトル場 $v_1,\ldots,v_m$ を取り、関数 $f=T(v_1,\ldots,v_m)$ を作ります。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate)の積の規則を二回使います。方向を $X,Y$ とすると、二階微分には $T$ の二階微分、$v_s$ の二階微分、異なる因子を一回ずつ微分する項が現れます。$X,Y$ の順を交換して引くと、最後の種類の項は同じ組が逆順で現れて消えます。
 
 関数では $XYf-YXf-[X,Y]f=0$ です。従って Lie 括弧方向の微分も引けば、
 
@@ -176,13 +176,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[曲率作用素の時間変分](#prop-rfl3-curvature-variation)を縮約すると
+[Riemann 曲率作用素の時間変分](#prop-rfl3-curvature-variation)を縮約すると
 
 $$
 \partial_t H_{jl}=\nabla_p A^p_{jl}-\nabla_j A^p_{pl}.
 $$
 
-[前講の Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations)から
+[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations)から
 
 $$
 A^p_{jl}=-g^{pa}(\nabla_j H_{la}+\nabla_l H_{ja}-\nabla_a H_{jl}).
@@ -210,7 +210,7 @@ $$
 -\sum_{p,a}P_{jpla}H_{pa}+\sum_a H_{ja}H_{al}.
 $$
 
-$j,l$ を交換して得るもう一つの交換子も、曲率の対交換対称性と $H$ の対称性により同じ値になります。交換後の微分は [Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)により
+$j,l$ を交換して得るもう一つの交換子も、曲率の対交換対称性と $H$ の対称性により同じ値になります。交換後の微分は [Ricci フローで用いる Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)により
 
 $$
 \sum_p\nabla_j\nabla_p H_{lp}=\tfrac12\nabla_j\nabla_l S,
@@ -250,7 +250,7 @@ $$
 \partial_t S=2H^{jl}H_{jl}+g^{jl}\partial_t H_{jl}.
 $$
 
-第二項を [Ricci 曲率発展式](#thm-rfl3-ricci-evolution)により評価します。正規直交基底で第一の二次項のトレースは
+第二項を [非正規化 Ricci フローの Ricci 曲率発展式](#thm-rfl3-ricci-evolution)により評価します。正規直交基底で第一の二次項のトレースは
 
 $$
 2\sum_{j,p,a}P_{jpja}H_{pa}
@@ -260,7 +260,7 @@ $$
 第二の二次項のトレースは $-2\sum_{j,a}H_{ja}H_{aj}=-2|H|_g^2$。両者は消えます。計量両立性により $g^{jl}\Delta H_{jl}=\Delta(g^{jl}H_{jl})=\Delta S$。従って結論を得ます。
 <!-- proof-end -->
 
-単位 $n$ 次元球面から始める[定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)では $c(t)=1-2(n-1)t>0$、$S=n(n-1)/c$ です。空間微分は0なので直接微分すると
+単位 $n$ 次元球面から始める[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)では $c(t)=1-2(n-1)t>0$、$S=n(n-1)/c$ です。空間微分は0なので直接微分すると
 
 $$
 S'=\frac{2n(n-1)^2}{c^2}=2|H|_g^2.
@@ -310,12 +310,11 @@ $$
 > 滑らかな非正規化 Ricci フローについて、各点の初期正規直交枠を $\dot e_i=H^\sharp e_i$ で輸送する。$P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ の枠成分は
 
 $$
-\frac d{dt}P_{ijkl}=(\Delta P)_{ijkl}
-+\sum_{p,a}P_{ijpa}P_{pakl}
-$$
-
-$$
-\qquad+2\sum_{p,a}(P_{ipka}P_{jpla}-P_{ipla}P_{jpka})
+\begin{aligned}
+\frac d{dt}P_{ijkl}={}&(\Delta P)_{ijkl}
++\sum_{p,a}P_{ijpa}P_{pakl}\\
+&+2\sum_{p,a}(P_{ipka}P_{jpla}-P_{ipla}P_{jpka}).
+\end{aligned}
 $$
 
 > を満たす。全添字はその時刻の正規直交枠で評価する。
@@ -326,7 +325,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-点と時刻を固定し、固定座標の基底がその時刻・その点で正規直交になるよう選びます。以下の和はすべて $1$ から $n$ です。まず固定基底で $P_{ijkl}=g_{kb}R^b{}_{lij}$ を微分します。[曲率作用素の時間変分](#prop-rfl3-curvature-variation)と[接続変分のフロー代入](../RFL2/index.md#cor-rfl2-flow-variations)から
+点と時刻を固定し、固定座標の基底がその時刻・その点で正規直交になるよう選びます。以下の和はすべて $1$ から $n$ です。まず固定基底で $P_{ijkl}=g_{kb}R^b{}_{lij}$ を微分します。[Riemann 曲率作用素の時間変分](#prop-rfl3-curvature-variation)と[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations)から
 
 $$
 \partial_t P_{ijkl}=-2\sum_a H_{ka}P_{ijal}
@@ -337,7 +336,7 @@ $$
 A_{jlk}=-\nabla_j H_{lk}-\nabla_l H_{jk}+\nabla_k H_{jl}.
 $$
 
-ここで $A_{jlk}=g_{kb}A^b_{jl}$ です。代入し、[Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)の第一式を使うと
+ここで $A_{jlk}=g_{kb}A^b_{jl}$ です。代入し、[Ricci フローで用いる Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)の第一式を使うと
 
 $$
 \partial_t P_{ijkl}=-2\sum_a H_{ka}P_{ijal}
@@ -409,7 +408,7 @@ $$
 
 が残ります。以上、固定基底の発展式には各入力に $-H^\sharp$ が作用する四項と、定理の二次項・拡散項があります。
 
-最後に[正規直交枠の輸送](#prop-rfl3-moving-frame)によって $e_i$ を動かして評価すると、多重線形性と積の微分により四つの入力に $+H^\sharp$ が作用する四項が追加されます。これらは固定基底の四項と一つずつ打ち消し合います。従って定理の式が成立します。
+最後に[Ricci フローに沿う正規直交枠の輸送](#prop-rfl3-moving-frame)によって $e_i$ を動かして評価すると、多重線形性と積の微分により四つの入力に $+H^\sharp$ が作用する四項が追加されます。これらは固定基底の四項と一つずつ打ち消し合います。従って定理の式が成立します。
 <!-- proof-end -->
 
 ### 5.1 曲率の行列と二次項の照合
@@ -450,7 +449,7 @@ $$
 単位球面上の計量族 $g(t)=c(t)g_0$（$c>0$、空間的に一定）で、固定座標の $R^k{}_{lij}$、$P_{ijkl}$ の時間微分を求めよ。
 
 <!-- solution-start -->
-[前講の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)で $h=c'g_0=(c'/c)g$ は空間共変微分0なので $A=0$。[曲率作用素の時間変分](#prop-rfl3-curvature-variation)により $\partial_t R^k{}_{lij}=0$。従って固定座標の $P_{ijkl}=c(t)(P_0)_{ijkl}$ を微分して
+[Riemann 計量族の接続変分](../RFL2/index.md#prop-rfl2-connection-variation)で $h=c'g_0=(c'/c)g$ は空間共変微分0なので $A=0$。[Riemann 曲率作用素の時間変分](#prop-rfl3-curvature-variation)により $\partial_t R^k{}_{lij}=0$。従って固定座標の $P_{ijkl}=c(t)(P_0)_{ijkl}$ を微分して
 
 $$
 \partial_t P_{ijkl}=c'(t)(P_0)_{ijkl}=(c'/c)P_{ijkl}.
@@ -467,7 +466,7 @@ $$
 連結な $n>2$ 次元 Riemann 多様体で $H=f g$ とする。$f$ が空間的に一定であることを示せ。
 
 <!-- solution-start -->
-計量両立性より $\nabla_p H_{jp}=(\nabla_p f)g_{jp}$（和はこの段階で取らない）。正規直交基底で $p$ を和にすると $\nabla_j f$ です。$S=nf$ だから [Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)を使うと
+計量両立性より $\nabla_p H_{jp}=(\nabla_p f)g_{jp}$（和はこの段階で取らない）。正規直交基底で $p$ を和にすると $\nabla_j f$ です。$S=nf$ だから [Ricci フローで用いる Bianchi 恒等式の縮約](#prop-rfl3-contracted-bianchi)を使うと
 
 $$
 \nabla_j f=\tfrac n2\nabla_j f.
@@ -484,7 +483,7 @@ $n>2$ より全ての方向で微分0。局所座標の小球で線分に沿っ�
 3次元 Ricci フローの一点で Ricci 曲率が正規直交基底で対角 $(2,-1,3)$、$\Delta S=-5$ とする。$S$ と $\partial_t S$ を求めよ。
 
 <!-- solution-start -->
-トレースは $S=2-1+3=4$、成分二乗和は $|H|_g^2=4+1+9=14$。[スカラー曲率発展式](#thm-rfl3-scalar-evolution)へ代入して
+トレースは $S=2-1+3=4$、成分二乗和は $|H|_g^2=4+1+9=14$。[非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)へ代入して
 
 $$
 \partial_t S=-5+2\cdot14=23.
@@ -501,7 +500,7 @@ $$
 単位3次元球面からのフローで $g(t)=(1-4t)g_0$ とする。初期単位ベクトル $v_0$ を枠の輸送で動かした $v(t)$ と、$g(t)(v(t),v(t))$ を求めよ。
 
 <!-- solution-start -->
-$0\le t<1/4$ で $c=1-4t>0$。Ricci 曲率は $2g_0$ なので $H^\sharp=(2/c)I$。[正規直交枠の輸送](#prop-rfl3-moving-frame)の線形方程式は $\dot v=(2/c)v$。$v=c^{-1/2}v_0$ と置くと $\dot v=2c^{-3/2}v_0=(2/c)v$、初期値も合います。従って
+$0\le t<1/4$ で $c=1-4t>0$。Ricci 曲率は $2g_0$ なので $H^\sharp=(2/c)I$。[Ricci フローに沿う正規直交枠の輸送](#prop-rfl3-moving-frame)の線形方程式は $\dot v=(2/c)v$。$v=c^{-1/2}v_0$ と置くと $\dot v=2c^{-3/2}v_0=(2/c)v$、初期値も合います。従って
 
 $$
 g(t)(v,v)=c\cdot c^{-1}g_0(v_0,v_0)=1.
@@ -516,14 +515,14 @@ $$
 2次元の Ricci フローで断面曲率を $K$ とする。$K$ の発展式を導き、空間的に一定の初期曲率 $K_0=-1$ の定曲率解で照合せよ。
 
 <!-- solution-start -->
-[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)と同じ一点の曲率計算により、2次元では各点の唯一の平面の曲率 $K$ に対して $H=Kg$、$S=2K$ です。$K$ が場所によって変化してもこの点ごとの縮約は成り立ちます。正規直交基底では $|H|_g^2=2K^2$。従って [スカラー曲率発展式](#thm-rfl3-scalar-evolution)から
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions)と同じ一点の曲率計算により、2次元では各点の唯一の平面の曲率 $K$ に対して $H=Kg$、$S=2K$ です。$K$ が場所によって変化してもこの点ごとの縮約は成り立ちます。正規直交基底では $|H|_g^2=2K^2$。従って [非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)から
 
 $$
 2\partial_t K=2\Delta K+4K^2,
 \qquad \partial_t K=\Delta K+2K^2.
 $$
 
-[定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)では $c=1+2t$、$K=-1/c$。$t\ge0$ で $c>0$、$\Delta K=0$ であり、直接微分は $2/(1+2t)^2=2K^2$ です。
+[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)では $c=1+2t$、$K=-1/c$。$t\ge0$ で $c>0$、$\Delta K=0$ であり、直接微分は $2/(1+2t)^2=2K^2$ です。
 <!-- solution-end -->
 
 <a id="ex-rfl3-b02"></a>
@@ -558,14 +557,14 @@ $$
 動く正規直交枠で曲率行列が対角で、その値が $(x,y,z)=(-1,2,3)$ とする。拡散項を除いた三成分の反応、スカラー曲率およびその反応を求めよ。
 
 <!-- solution-start -->
-[動く枠の曲率発展式](#thm-rfl3-moving-curvature)の対角反応は第5.1節の計算から
+[Ricci フローの動く正規直交枠における曲率発展式](#thm-rfl3-moving-curvature)の対角反応は第5.1節の計算から
 
 $$
 Q_x=2(1+6)=14,\quad Q_y=2(4-3)=2,
 \quad Q_z=2(9-2)=14.
 $$
 
-Ricci の対角成分は $(y+z,z+x,x+y)=(5,2,1)$。従って $S=8$、$|H|^2=25+4+1=30$。[スカラー曲率発展式](#thm-rfl3-scalar-evolution)の反応は $60$ です。一方 $S=2(x+y+z)$ だから曲率行列からの反応は $2(14+2+14)=60$ となり一致します。
+[RCG1 の曲率行列と Ricci 曲率の対応](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix)より、Ricci の対角成分は $(y+z,z+x,x+y)=(5,2,1)$。従って $S=8$、$|H|^2=25+4+1=30$。[非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)の反応は $60$ です。一方 $S=2(x+y+z)$ だから曲率行列からの反応は $2(14+2+14)=60$ となり一致します。
 <!-- solution-end -->
 
 <a id="ex-rfl3-c01"></a>
@@ -576,7 +575,7 @@ Ricci の対角成分は $(y+z,z+x,x+y)=(5,2,1)$。従って $S=8$、$|H|^2=25+4
 単位2次元球面と半径2の標準3次元球面の積の初期計量から、直積解を作る。存在する共通時間範囲、各因子の断面曲率、スカラー曲率、その時間微分を求め、固定座標の Ricci 発展式および動く枠の曲率発展式との一致を確認せよ。
 
 <!-- solution-start -->
-[定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)と[直積解](../RFL1/index.md#prop-rfl1-product-flow)により初期計量に対する倍率は $c_1=1-2t,c_2=1-t$。第二因子の初期 Ricci 比例係数は $(3-1)/4=1/2$ です。よって共通の範囲は $0\le t<1/2$ です。各因子の断面曲率は
+[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow)と[Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow)により初期計量に対する倍率は $c_1=1-2t,c_2=1-t$。第二因子の初期 Ricci 比例係数は $(3-1)/4=1/2$ です。よって共通の範囲は $0\le t<1/2$ です。各因子の断面曲率は
 
 $$
 K_1=c_1^{-1},\qquad K_2=(4c_2)^{-1}.
@@ -588,9 +587,9 @@ $$
 S=2K_1+6K_2,\qquad |H|^2=2K_1^2+12K_2^2.
 $$
 
-直接微分すると $K_1'=2K_1^2$、$K_2'=4K_2^2$ なので $S'=4K_1^2+24K_2^2=2|H|^2$。$S$ は空間的に一定で $\Delta S=0$ ですから [スカラー曲率発展式](#thm-rfl3-scalar-evolution)と一致します。
+直接微分すると $K_1'=2K_1^2$、$K_2'=4K_2^2$ なので $S'=4K_1^2+24K_2^2=2|H|^2$。$S$ は空間的に一定で $\Delta S=0$ ですから [非正規化 Ricci フローのスカラー曲率発展式](#thm-rfl3-scalar-evolution)と一致します。
 
-固定座標で Ricci 曲率は各因子の初期 Ricci 曲率の和で一定です。[Ricci 曲率発展式](#thm-rfl3-ricci-evolution)を確認すると、各因子は平行な計量の空間的定数倍なので $\Delta H=0$。第 $m$ 因子の Ricci 対角値を $\lambda=(d_m-1)K_m$ とすれば
+固定座標で Ricci 曲率は各因子の初期 Ricci 曲率の和で一定です。[非正規化 Ricci フローの Ricci 曲率発展式](#thm-rfl3-ricci-evolution)を確認すると、各因子は平行な計量の空間的定数倍なので $\Delta H=0$。第 $m$ 因子の Ricci 対角値を $\lambda=(d_m-1)K_m$ とすれば
 
 $$
 \sum_{p,a}P_{jpla}H_{pa}=\lambda H_{jl}
@@ -599,7 +598,7 @@ $$
 
 が因子内の成分で成立します。混合成分はどちらも0なので固定座標の時間微分は0です。
 
-[動く枠の曲率発展式](#thm-rfl3-moving-curvature)では因子内の断面曲率成分について、和は純粋な因子内の添字だけが寄与します。第一項の二次部分は $2K_m^2$、第二項は $2(d_m-2)K_m^2$。従って $K_m'=2(d_m-1)K_m^2$。混合平面 $i,j$ については $P_{ijpa}=0$ で、$P_{ipia}P_{jpja}$ は $p,a$ が両因子に属することを要求するため0、もう一方の積も混合成分なので0です。曲率テンソルは積の平行な計量から定数係数で作られるので $\Delta P=0$。これで混合曲率も0のままです。
+[Ricci フローの動く正規直交枠における曲率発展式](#thm-rfl3-moving-curvature)では因子内の断面曲率成分について、和は純粋な因子内の添字だけが寄与します。第一項の二次部分は $2K_m^2$、第二項は $2(d_m-2)K_m^2$。従って $K_m'=2(d_m-1)K_m^2$。混合平面 $i,j$ については $P_{ijpa}=0$ で、$P_{ipia}P_{jpja}$ は $p,a$ が両因子に属することを要求するため0、もう一方の積も混合成分なので0です。曲率テンソルは積の平行な計量から定数係数で作られるので $\Delta P=0$。これで混合曲率も0のままです。
 <!-- solution-end -->
 
 ## 7. 次講への接続
