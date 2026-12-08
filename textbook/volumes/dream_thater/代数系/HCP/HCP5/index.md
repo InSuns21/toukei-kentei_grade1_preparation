@@ -12,7 +12,7 @@
 
 ## 2. 全コホモロジーが代数的な例
 
-$X=\mathbb P^m\times\mathbb P^n$ とする。両因子の超平面類の引き戻しを $u,v$ とする（零次元因子では対応する類は零）。[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)から、奇数次数は零であり、
+非負整数 $m,n$ に対し $X=\mathbb P^m\times\mathbb P^n$ とする。両因子の超平面類の引き戻しを $u,v$ とする（零次元因子では対応する類は零）。[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)から、奇数次数は零であり、
 
 $$
 H^{2*}(X)=\mathbb Q[u,v]/(u^{m+1},v^{n+1})
@@ -67,7 +67,7 @@ $V_C=H^1(C)$、$V_D=H^1(D)$ と置く。$a\boxtimes b=p_C^*a\smile p_D^*b$ と�
 <!-- formal-statement-start -->
 > **命題（曲線積の二次Hodge類の分解）**
 >
-> $C,D$ を滑らかな連結複素射影曲線、$u,v$ を各点類の引き戻しとする。$V_C=H^1(C;\mathbb Q)$、$V_D=H^1(D;\mathbb Q)$ とする。外積による同一視の下で
+> $C,D$ を滑らかな連結複素射影曲線、$u,v$ を各点の双対類の対応する射影による引き戻しとする。$V_C=H^1(C;\mathbb Q)$、$V_D=H^1(D;\mathbb Q)$ とする。外積による同一視の下で
 
 $$
 H^2(C\times D;\mathbb Q)
@@ -170,7 +170,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$V_D$ の基底を $d_1,\dots,d_s$ とする。Poincaré双対性によって $b\mapsto B_D(b,-)$ は双対空間への同型なので、$B_D(d_i^\#,d_j)=\delta_{ij}$ となる $d_i^\#$ が一意に存在する。
+まず $(a,b)\mapsto(y\mapsto aB_D(b,y))$ は両変数について有理双線形なので、テンソル積の普遍性によって $t\mapsto T_t$ は表示の選び方によらず定まる。
+
+$V_D$ の基底を $d_1,\dots,d_s$ とする。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)によって $b\mapsto B_D(b,-)$ は双対空間への同型なので、$B_D(d_i^\#,d_j)=\delta_{ij}$ となる $d_i^\#$ が一意に存在する。
 
 任意の有理線形写像 $T:V_D\to V_C$ に対し
 
@@ -193,14 +195,14 @@ $$
 
 ## 5. 対角とグラフはどの類を与えるか
 
-$C\to D$ の非定数正則写像 $f$ のグラフ $\Gamma_f=\{(c,f(c)):c\in C\}$ は、[射影多様体間の正則写像の代数性](../../CAG/CAG1-09/index.md#thm-cag1-09-morphism-algebraic)から代数的な滑らかな曲線である。写像の次数 $d$ は最上次コホモロジーで $f^*\eta_D=d\eta_C$ となる数であり、非定数の場合は正整数である。定数写像には $d=0$ と置く。
+$C\to D$ の正則写像 $f$ のグラフ $\Gamma_f=\{(c,f(c)):c\in C\}$ は、[射影多様体間の正則写像の代数性](../../CAG/CAG1-09/index.md#thm-cag1-09-morphism-algebraic)から代数的な滑らかな曲線である。写像の次数 $d$ は最上次コホモロジーで $f^*\eta_D=d\eta_C$ となる数である。整数係数の点の双対類を使うと整数であり、定数写像では一次元曲線から一点を経由するため $d=0$ となる。正則写像の引き戻しは閉じた純型の微分形式を同じ型の閉形式へ移すので、$f^*:V_D\to V_C$ は型を保存する。
 
 <a id="prop-hcp5-graph-class"></a>
 
 <!-- formal-statement-start -->
 > **命題（曲線のグラフのサイクル類）**
 >
-> $C,D$ を滑らかな連結複素射影曲線、$f:C\to D$ を正則写像とする。$u,v$ を各点類の引き戻し、$d$ を $f$ の写像度とする。$t_f$ を[混合Hodge類と型保存写像](#prop-hcp5-mixed-hom)の同型で $f^*:H^1(D;\mathbb Q)\to H^1(C;\mathbb Q)$ に対応するテンソルとする。このとき
+> $C,D$ を滑らかな連結複素射影曲線、$f:C\to D$ を正則写像とする。$u,v$ を各点の双対類の引き戻し、$d$ を $f$ の写像度、$\Gamma_f$ を $f$ のグラフとする。$t_f$ を[混合Hodge類と型保存写像](#prop-hcp5-mixed-hom)の同型で $f^*:H^1(D;\mathbb Q)\to H^1(C;\mathbb Q)$ に対応するテンソルとする。このとき
 
 $$
 \operatorname{cl}_{\mathbb Q}([\Gamma_f])=du+v+t_f.
@@ -233,7 +235,7 @@ B=\int_C\eta_C=1,\qquad
 A=\int_Cf^*\eta_D=d.
 $$
 
-次に $x\in V_C,y\in V_D$ とし $w=x\boxtimes y$ とする。$t=\sum_i a_i\boxtimes b_i$ に対して、次数1の $b_i$ と $x$ を交換するため負号が出る。
+次に $x\in V_C,y\in V_D$ とし $w=x\boxtimes y$ とする。$t=\sum_i a_i\boxtimes b_i$ に対して、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)により、次数1の $b_i$ と $x$ を交換するため負号が出る。
 
 $$
 \begin{aligned}
@@ -249,7 +251,7 @@ $$
 一方 $\int_C j^*(x\boxtimes y)=\int_C x\,f^*y$ である。従って全ての $x,y$ について $\int_C x(T_t(y)-f^*y)=0$。Poincaré双対性の非退化性から $T_t=f^*$ である。前節の同型の単射性によって $t=t_f$ が従う。
 <!-- proof-end -->
 
-特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。$V_C$ の次元を $2g$ とする。交代形式の非退化性により、$\int_C a_i b_j=\delta_{ij}$、$\int_C a_i a_j=\int_C b_i b_j=0$ となる有理基底 $a_1,b_1,\dots,a_g,b_g$ を取れる。実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
+特に $C=D$、$f=1_C$ ならグラフは対角 $\Delta_C$ である。$V_C$ の次元を $2g$ とする。Hodge分解と複素共役から $g=\dim_{\mathbb C}H^{1,0}(C)$ である。交代形式の非退化性により、$\int_C a_i b_j=\delta_{ij}$、$\int_C a_i a_j=\int_C b_i b_j=0$ となる有理基底 $a_1,b_1,\dots,a_g,b_g$ を取れる。実際、非零 $a_1$ に対して積が非零の $b_1$ を選び、積が1になるよう定数倍する。この二次元部分は非退化なので直交補空間へ分解できる。同じ操作を補空間で繰り返すと基底を得る。
 
 任意の $y=\sum_i(r_i a_i+s_i b_i)$ について
 
@@ -289,7 +291,7 @@ $$
 
 前節の $T_t$ は一次群の写像だった。一次群とその型を一つの幾何的対象にまとめると、どの混合類が存在するかを曲線の間の関係として理解できる。
 
-滑らかな連結複素射影曲線 $C$ に対し、$U_C=H^{1,0}(C)$ を正則微分形式の空間とする。各整数一次ホモロジー類 $\gamma$ は周期積分
+滑らかな連結複素射影曲線 $C$ に対し、$U_C=H^{1,0}(C)$ を正則微分形式の空間と同一視する（曲線上の正則一次形式は閉じており、[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の $(1,0)$ 成分を与える）。$U_C^*$ はその複素線形双対である。各整数一次ホモロジー類 $\gamma$ は周期積分
 
 $$
 \omega\longmapsto\int_\gamma\omega
@@ -362,7 +364,7 @@ $$
 
 が代表元によらず定まる。複素線形性から正則で、加法も保存する。[射影多様体間の正則写像の代数性](../../CAG/CAG1-09/index.md#thm-cag1-09-morphism-algebraic)を上で引用した射影的Jacobianに適用すると、$\varphi$ は代数的な群準同型となる。$T$ には $\varphi/N$ を有理化した準同型群の元として対応させる。
 
-逆に正則群準同型 $\varphi$ を取る。商写像 $q_D:U_D^*\to J(D)$ は格子による被覆写像である。$U_C^*$ は単連結なので、$\varphi\circ q_C$ は原点を原点へ写す持ち上げ $F:U_C^*\to U_D^*$ を持つ（[普遍被覆の存在と因子化](../../../幾何系/ATOP/ATOP9/index.md#thm-atop9-universal-existence)の持ち上げ性）。局所的に $q_D$ は双正則なので、$F$ も正則である。
+逆に正則群準同型 $\varphi$ を取る。$q_C:U_C^*\to J(C)$、$q_D:U_D^*\to J(D)$ を商写像とする。格子は離散なので各点の十分小さい近傍が格子移動による別の近傍と交わらず、商写像は被覆写像である。$U_C^*$ は単連結なので、$\varphi\circ q_C$ は原点を原点へ写す持ち上げ $F:U_C^*\to U_D^*$ を持つ（[普遍被覆の存在と因子化](../../../幾何系/ATOP/ATOP9/index.md#thm-atop9-universal-existence)の持ち上げ性）。局所的に $q_D$ は双正則なので、$F$ も正則である。
 
 $$
 F(z+w)-F(z)-F(w)\in\Lambda_D
@@ -374,16 +376,18 @@ $$
 
 二つの構成は互いに逆である。第一の構成は元の整数格子写像から $F$ を作り、第二の構成は同じ $F$ の格子作用から元の写像を復元する。逆方向では、格子上の写像が同じ二つの複素線形写像は格子が実ベクトル空間を張るため一致する。よって整数準同型と整数型保存写像は加法群として同型である。
 
-この同型を有理化する。任意の有理型保存写像の分母を払えるので有理側で全射である。整数側が自由群の間の写像の部分群に埋め込まれているからtorsionはなく、有理化も単射である。分母を払う整数の選択に依存しないことも、この単射性から分かる。
+この同型を有理化する。任意の有理型保存写像の分母を払えるので有理側で全射である。有理化された整数写像を $S/N$ と表すと、それが有理写像として零なら $S=0$ である。従って有理化も単射である。別の分母 $M$ を使った整数写像 $S'=MT$ に対しては $MS=NS'$ が成立するため、対応する準同型も有理化すれば $\varphi/N=\varphi'/M$ となる。
 
 最初のテンソルとの同型を合成して主張を得る。水平・垂直の二成分の次元はそれぞれ1なので、前節の分解から次元公式が従う。
 <!-- proof-end -->
+
+例えば $C=D$ で $g>0$ とし、$T=(1/2)I$ を取る。これは型を保存するが整数格子は保たない。$N=2$ で分母を払うと $S=I$ となり、双対写像も恒等写像、商での準同型も $1_{J(C)}$ である。従って対応する有理準同型は $(1/2)1_{J(C)}$ であって、商トーラス上に一意な半分を選ぶ写像ではない。
 
 これは曲線の積の混合Hodge類を記述する結果であり、任意の高次元多様体のHodge類の記述ではない。曲線積の混合類が代数的因子の有理線形結合で表されること自体は[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)で既に保証されている。任意のJacobian間の準同型が元の二曲線間の単一の写像から来るとは限らないため、グラフだけで全てを生成すると主張する必要はない。
 
 ## 7. 楕円曲線の積で有理条件を実際に解く
 
-$\tau\in\mathbb C$、$\operatorname{Im}\tau>0$ に対して $E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ と書く。ここではこの一次元複素トーラスが滑らかな複素射影曲線となる古典的な事実を使う。具体的には格子の順序付き基底 $1,\tau$ に対する交代形式 $B(1,\tau)=1$ を実線形に拡張すると、$B(z,w)=\operatorname{Im}(\overline z w)/\operatorname{Im}\tau$ となる。これは $B(iz,iw)=B(z,w)$、$B(z,iz)>0$（$z\ne0$）を満たすため、複素トーラスの射影性の判定（Riemannの定理、Milne, [Complex Abelian Varieties](https://jmilne.org/math/articles/2005aX.pdf), §6, Theorem 6.7）を適用できる。
+$\tau\in\mathbb C$、$\operatorname{Im}\tau>0$ に対して $E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ と書く。ここではこの一次元複素トーラスが滑らかな複素射影曲線となる古典的な事実を使う。具体的には格子の順序付き基底 $1,\tau$ に対する交代形式 $B(1,\tau)=1$ を実線形に拡張すると、$B(z,w)=\operatorname{Im}(\overline z w)/\operatorname{Im}\tau$ となる。格子の元 $z=m+n\tau,w=p+q\tau$ について $B(z,w)=mq-np\in\mathbb Z$ であり、$B(iz,iw)=B(z,w)$、$B(z,iz)=|z|^2/\operatorname{Im}\tau>0$（$z\ne0$）を満たすため、複素トーラスの射影性の判定（Riemannの定理、Milne, [Introduction to Shimura Varieties](https://jmilne.org/math/articles/2005aX.pdf), §6, p.71, Theorem 6.7）を適用できる。
 
 $z=x+\tau y$ とし $a=[dx],b=[dy]$ と置く。$x,y$ を整数だけ変える格子移動の下で微分形式は不変であり、各周期に対する積分は順に $(1,0)$ と $(0,1)$ となる。従って $a,b$ は有理一次群の基底である（[トーラスの整数係数コホモロジー環](../../../幾何系/ATOP/ATOP32/index.md#thm-atop32-torus-ring)）。複素向きは $\operatorname{Im}\tau>0$ により $dx\wedge dy$ の向きと一致し、基本平行四辺形での積分は1である。
 
@@ -625,7 +629,7 @@ $$
 S(a+ib)=(1+2i)a+(-2+i)b=(1+2i)(a+ib).
 $$
 
-[曲線積の混合Hodge類とJacobian間の準同型](#thm-hcp5-jacobian-hom)の構成で、正則微分の複素双対上の写像は $1+2i$ 倍になる。周期格子 $\mathbb Z+i\mathbb Z$ はこの乗算で保たれるため、$[z]\mapsto[(1+2i)z]$ はJacobianの正則群準同型となる。求める有理準同型はこの準同型の $1/3$ 倍（準同型群を有理化した元）であり、商トーラス上で任意に点を3で割る写像を定めたわけではない。
+[曲線積の混合Hodge類とJacobian間の準同型](#thm-hcp5-jacobian-hom)の構成で、正則微分の複素双対上の写像は $1+2i$ 倍になる。正則形式 $dz$ の二つの基本周期は $1,i$ なので $J(E_i)$ の周期格子は $\mathbb Z+i\mathbb Z$ である。これはこの乗算で保たれるため、$[z]\mapsto[(1+2i)z]$ はJacobianの正則群準同型となる。求める有理準同型はこの準同型の $1/3$ 倍（準同型群を有理化した元）であり、商トーラス上で任意に点を3で割る写像を定めたわけではない。
 <!-- solution-end -->
 
 <a id="ex-hcp5-b4"></a>
@@ -659,7 +663,7 @@ $$
 
 - Level: C
 
-$X=E_i\times E_i$ で $u,v$ を垂直・水平因子の類（順に第一・第二の点類の引き戻し）とし、$\delta=\operatorname{cl}_{\mathbb Q}([\Delta])$、$\gamma=\operatorname{cl}_{\mathbb Q}([\Gamma_i])$ とする。
+$X=E_i\times E_i$ で $u,v$ を垂直・水平因子の類（順に第一・第二の点類の引き戻し）とし、$\delta=\operatorname{cl}_{\mathbb Q}([\Delta])$、$\gamma=\operatorname{cl}_{\mathbb Q}([\Gamma_i])$ とする。ここで $\Delta$ は対角、$\Gamma_i$ は $[z]\mapsto[iz]$ のグラフで、$a,b$ は第7節の周期座標の基底である。
 
 1. 混合成分の基底を $a\boxtimes a,a\boxtimes b,b\boxtimes a,b\boxtimes b$ として $\delta-u-v$、$\gamma-u-v$ を表せ。
 2. 基底 $(u,v,\delta,\gamma)$ の交叉行列を求めよ。
