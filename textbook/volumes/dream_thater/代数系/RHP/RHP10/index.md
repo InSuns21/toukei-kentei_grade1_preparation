@@ -193,7 +193,7 @@ $R$ は $\Lambda_2/L$ と $R\Lambda_2/RL$ の全単射を与えるので指数�
 
 ## 5. 測度を変えるとFourier変換の整数性が変わる
 
-[球のFourier変換](../../AFR/AFR9/index.md#thm-afr9-ball-transform) では双対格子と測度の積が現れた。最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。$dx$ は平行移動不変な測度で $\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。$\mathbf 1_L$ は集合 $L$ の指示関数である。
+[球のFourier変換](../../AFR/AFR9/index.md#thm-afr9-ball-transform) では加法指標を自明にする周波数の範囲と測度因子が現れた。最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。$dx$ は平行移動不変な測度で $\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。$\mathbf 1_L$ は集合 $L$ の指示関数である。
 
 <a id="thm-rhp10-local-fourier"></a>
 
@@ -230,7 +230,21 @@ $$
 
 $p=3,a=1$ なら $\widehat{\mathbf1_{3\mathbb Z_3}}$ の値は $1/3$ または0であり、もとの関数の値は整数でもFourier変換はそうならない。さらに二回変換すると $p^{-a}p^a\mathbf1_L=\mathbf1_L$ で、自己双対規格化が効いている。
 
-低ランクのPoisson計算として実変数のGauss関数 $f_t(x)=e^{-\pi tx^2}$ ($t>0$) を使う。[有理基本変換に対するtheta和の不変性](../../AFR/AFR19/index.md#thm-afr19-rational-invariance) と [複素theta級数の基本変換](../../AFR/AFR19/index.md#thm-afr19-theta) の背景にある計算を格子 $b\mathbb Z$ ($b>0$) に対して行う。標準Fourier変換で $\widehat f_t(y)=t^{-1/2}e^{-\pi y^2/t}$。[theta変換の証明](../../../解析系/CA/CA12/index.md#thm-ca12-theta-transformation) で用いた実Poisson和公式を $g(x)=f_t(bx)$ に適用する。積分で $u=bx$ と置くと $\widehat g(y)=b^{-1}\widehat f_t(y/b)$ なので
+低ランクのPoisson計算として、実変数のGauss関数 $f_t(x)=e^{-\pi tx^2}$ ($t>0$) を使う。[有理基本変換に対するtheta和の不変性](../../AFR/AFR19/index.md#thm-afr19-rational-invariance) と [複素theta級数の基本変換](../../AFR/AFR19/index.md#thm-afr19-theta) の背景にある計算を格子 $b\mathbb Z$ ($b>0$) に対して行う。
+
+標準Fourier変換では
+
+$$
+\widehat f_t(y)=t^{-1/2}e^{-\pi y^2/t}.
+$$
+
+[theta変換の証明](../../../解析系/CA/CA12/index.md#thm-ca12-theta-transformation) で用いた実Poisson和公式を $g(x)=f_t(bx)$ に適用する。積分で $u=bx$ と置くと
+
+$$
+\widehat g(y)=b^{-1}\widehat f_t(y/b).
+$$
+
+したがって
 
 $$
 \sum_{k\in\mathbb Z} e^{-\pi tb^2k^2}
@@ -332,9 +346,38 @@ $$
 交差項は $h(f+f'/2,f-f'/2)=-1/2+1/2=0$。従って $h(e_2,e_2)=-\kappa\sigma(\kappa)=1$ となる。基底の変換行列は $\begin{pmatrix}1&\kappa\\1/2&-\kappa/2\end{pmatrix}$ で、その行列式は $-\kappa$。$2$ は単元であり、逆行列も $R$ 係数を持つので同じ格子を張る。
 <!-- proof-end -->
 
-例えば $p=3$ で $R=\mathbb Z_3[i]$、$\sigma(i)=-i$ とする。$u^2=-2$ を満たす $u\in\mathbb Z_3$ は $u=1\bmod3$ から以下の持ち上げで得られる。$u_n^2+2\equiv0\pmod{3^n}$ と $u_n\equiv1\pmod3$ を満たす $u_n$ に対し $u_{n+1}=u_n+3^nt$ と置く。$u_{n+1}^2+2$ を $3^n$ で割って法3で見ると $(u_n^2+2)/3^n+2u_nt$ である。$2u_n$ は法3で可逆なので $t\in\{0,1,2\}$ を一意に選べる。$u_1=1$ からの互換列の極限 $u$ は $u^2+2=0$ を満たす。$\kappa=u+i$ ならノルムは $u^2+1=-1$ で、命題の条件を満たす。一般の不分岐二次拡大でノルム写像が単元上全射となることを固定稿は用いるが、命題では $\kappa$ の存在を仮定として明記した。
+例えば $p=3$ で $R=\mathbb Z_3[i]$、$\sigma(i)=-i$ とする。$u^2=-2$ を満たす $u\in\mathbb Z_3$ を以下の持ち上げで求める。
 
-固定稿 §8 の orthint では、代数的Taylor係数をもつtheta関数 $G$ を正規直交座標に移し、指数で補正した級数を $\Psi_G$ と書く。その二つの独立な変数組での積を、有限個の整係数級数の線形結合として表す段階がある。ここで各係数を $a_\mu$ とし、有限個の線形結合係数の付値の下界を $b$ とすると、積の係数 $a_\mu a_\nu$ は付値 $b$ 以上である。特に $\nu=\mu$ を取れば $2v(a_\mu)\ge b$ であるから、$v(a_\mu)\ge b/2$ が全ての $\mu$ に成立する。例えば $b=-6$ なら全係数の付値は $-3$ 以上となる。この段階では有限線形結合を実際に構成するtheta関数の張り合わせと一変数整係数化を入力とする。
+$$
+u_n^2+2\equiv0\pmod{3^n},\qquad u_n\equiv1\pmod3.
+$$
+
+この条件を満たす $u_n$ に対し $u_{n+1}=u_n+3^nt$ と置く。二乗して $3^n$ で割ると
+
+$$
+\frac{u_{n+1}^2+2}{3^n}
+=\frac{u_n^2+2}{3^n}+2u_nt+3^nt^2.
+$$
+
+最後の項は法3で零であり、$2u_n$ は法3で可逆なので $t\in\{0,1,2\}$ を一意に選べる。$u_1=1$ からの互換列の極限 $u$ は $u^2+2=0$ を満たす。
+
+$\kappa=u+i$ ならノルムは $u^2+1=-1$ で、命題の条件を満たす。一般の不分岐二次拡大でノルム写像が単元上全射となることを固定稿は用いるが、命題では $\kappa$ の存在を仮定として明記した。
+
+固定稿 §8 の orthint では、代数的Taylor係数をもつtheta関数 $G$ を正規直交座標に移し、指数で補正した級数を $\Psi_G$ と書く。その二つの独立な変数組での積を、有限個の整係数級数の線形結合として表す段階がある。
+
+ここで各係数を $a_\mu$ とし、有限個の線形結合係数の付値の下界を $b$ とする。非アルキメデス付値の和の不等式から積の各係数について
+
+$$
+v(a_\mu a_\nu)\ge b
+$$
+
+となる。特に $\nu=\mu$ を取れば
+
+$$
+2v(a_\mu)\ge b,\qquad v(a_\mu)\ge b/2.
+$$
+
+例えば $b=-6$ なら全係数の付値は $-3$ 以上となる。この段階では有限線形結合を実際に構成するtheta関数の張り合わせと一変数整係数化を入力とする。
 
 固定稿 §8 の kernel law はこの基底変換を、[高さ2の対数モデル](../RHP9/index.md#thm-rhp9-lt-model) と両立する形式座標の変換に適用する。ここで $T_i$ を定数項0の整係数級数、$A=\sum_i\Upsilon(T_i)$ を正規直交座標の指数部、$B=\sum_e\beta(x_e,y_e)$ を双曲座標の指数部とする。$\Upsilon,\beta$ は定数項0の形式級数で、具体的なCM構成は引用文献の入力である。
 
@@ -465,14 +508,28 @@ $\Lambda_1=\mathbb Z+i\mathbb Z$、$\Lambda_2=3\mathbb Z+(i/3)\mathbb Z$ とし�
 - ID: RHP10-B1
 
 <!-- solution-start -->
-**詳細解答。** 共通部分は $3\mathbb Z+i\mathbb Z$ で、両指数は3である。$\Lambda_1$ の座標では第一座標が3の倍数、$\Lambda_2$ では第二座標が3の倍数であり、両半指標はここで $(-1)^{3mn}$ に一致する。従って [格子間theta移送](#def-rhp10-lattice-intertwiner) が定義できる。剰余類は $0,i/3,2i/3$ で半指標は全て1。よって $I_{12}G=(G+U_{i/3}G+U_{2i/3}G)/\sqrt3$。虚軸上の元同士の $E_H$ は零なので $U_{i/3}I_{12}G=(U_{i/3}G+U_{2i/3}G+U_iG)/\sqrt3$。$\alpha_1(i)=1$ から $U_iG=G$。従って元の移送と一致する。
+**詳細解答。** 共通部分は $3\mathbb Z+i\mathbb Z$ で、両指数は3である。$\Lambda_1$ の座標では第一座標が3の倍数、$\Lambda_2$ では第二座標が3の倍数であり、両半指標はここで $(-1)^{3mn}$ に一致する。従って [格子間theta移送](#def-rhp10-lattice-intertwiner) が定義できる。
+
+剰余類は $0,i/3,2i/3$ で半指標は全て1。よって
+
+$$
+I_{12}G=\frac{G+U_{i/3}G+U_{2i/3}G}{\sqrt3}.
+$$
+
+虚軸上の元同士の $E_H$ は零なので
+
+$$
+U_{i/3}I_{12}G=\frac{U_{i/3}G+U_{2i/3}G+U_iG}{\sqrt3}.
+$$
+
+$\alpha_1(i)=1$ から $U_iG=G$。従って元の移送と一致する。
 <!-- solution-end -->
 
 <a id="ex-rhp10-b2"></a>
 
 #### B2. Poisson和と尺度
 
-$t=4,b=3$ に対して第5節のPoisson計算を行い、双対格子と先頭の定数を求めよ。さらに測度を2倍したFourier変換をそのまま同じPoisson公式に使うと何が壊れるか。
+$t=4,b=3$ に対して第5節のPoisson計算を行い、周波数側の格子と先頭の定数を求めよ。さらに測度を2倍したFourier変換をそのまま同じPoisson公式に使うと何が壊れるか。
 
 - Level: B
 - ID: RHP10-B2
