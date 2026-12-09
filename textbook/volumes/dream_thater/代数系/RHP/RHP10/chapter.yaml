@@ -2,7 +2,7 @@ id: "RHP10"
 title: "Weil表現とtheta核の整数構造"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP9, AFR19, AFR20]
+prerequisites: [RHP9]
 official_scope: []
 learning_objectives:
   - Fock移動の積と半指標の法則からtheta関数の変換則を導く
