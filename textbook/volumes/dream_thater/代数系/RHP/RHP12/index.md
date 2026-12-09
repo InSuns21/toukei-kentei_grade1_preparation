@@ -73,7 +73,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp12-local-chain -->
-**定義の確認。** $m=r=1$ とし、軌道と成分は一つとする。両段の集合と係数空間は
+**定義の確認**
+
+$m=r=1$ とし、軌道と成分は一つとする。両段の集合と係数空間は
 
 $$
 \mathcal L_j=\{A,B\},\qquad X_j=\mathbb Q_p
@@ -228,7 +230,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp12-orbit-data -->
-**定義の確認。** 一軌道、一段、一成分、一つの格子で、係数体は $\mathbb Q_p$、整数形式は両段とも $\mathbb Z_p$ とする。
+**定義の確認**
+
+一軌道、一段、一成分、一つの格子で、係数体は $\mathbb Q_p$、整数形式は両段とも $\mathbb Z_p$ とする。
 
 群は自明、$r=1$ とし、両型とも隣接先は自分自身、型1の指数は1、型0の指数は0。$K_0$ は $p^2$ 倍、分母1とする。
 
