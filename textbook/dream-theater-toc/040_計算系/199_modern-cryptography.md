@@ -3,3 +3,4 @@
 
 1. [MCR1 暗号の構文・敵対者・安全性パラメータ](textbook/volumes/dream_thater/計算系/MCR/MCR1/index.md)
 2. [MCR2 完全秘匿性](textbook/volumes/dream_thater/計算系/MCR/MCR2/index.md)
+3. [MCR3 統計距離・最小エントロピー・抽出](textbook/volumes/dream_thater/計算系/MCR/MCR3/index.md)
