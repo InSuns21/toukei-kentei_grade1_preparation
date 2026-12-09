@@ -242,16 +242,16 @@ $$
 
 具体的に $A,B$ を $M^A,M^B$ の複素側の像とし、$\Lambda$ を基準の格子、$e\in\Theta(\Lambda,\alpha)$ をその基底ベクトルとする。三つの格子上の半指標が共通部分で一致すると仮定する。固定稿の規格化では
 
-$
+$$
 G_c=\frac{\sum_{y\in B/(\Lambda\cap B)}\alpha(y)U_ye}
 {[\Lambda\cap A:\Lambda\cap A\cap B]}.
-$
+$$
 
 分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子なので $G_c\in\Theta(B,\alpha)$ となる。$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$m\in A\cap B$ なら $A_z=\alpha(z)U_z$ を格子 $A$ 上の作用として、$A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。半指標の条件に $x,-x$ を入れると $\alpha(-x)=\alpha(x)$ となるため、
 
-$
+$$
 \theta[c,x+m]=A_{-x}A_{-m}G_c=A_{-x}G_c=\theta[c,x].
-$
+$$
 
 従って周期的な係数 $\Xi$ と組み合わせた和は代表元に依存しない。分母は正の整数だが $p$ の倍数になり得るため、規格化後の付値は分子の整数性だけでは決まらない。§7 の式 datumkernel と stepkernel では、後者のTaylorジェットを取り、指標・枠・行列式因子を掛けて写像の成分を作る。有限和であることは収束を保証するが、規格化後の係数の整数性を保証しない。
 
