@@ -47,7 +47,7 @@ chapters:
     title: "Weil表現とtheta核の整数構造"
   - id: RHP11
     path: textbook/volumes/dream_thater/代数系/RHP/RHP11
-    status: planned
+    status: completed
     title: "奇数位置と反復theta lift"
   - id: RHP12
     path: textbook/volumes/dream_thater/代数系/RHP/RHP12
