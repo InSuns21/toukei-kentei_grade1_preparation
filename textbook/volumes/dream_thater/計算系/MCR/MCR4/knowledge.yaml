@@ -1,0 +1,47 @@
+chapter: MCR4
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR3, CPLX20]
+forward_references: []
+concepts:
+  - id: cryptography.negligible-function
+    name: "無視できる関数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（無視できる関数）"]
+  - id: cryptography.distinguishing-advantage
+    name: "識別優位性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（識別優位性）"]
+    requires: [cryptography.security-parameter, theoretical-computer-science.randomized-polynomial-machine]
+  - id: cryptography.computational-indistinguishability
+    name: "計算量的識別不可能性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（計算量的識別不可能性）"]
+    requires: [cryptography.negligible-function, cryptography.distinguishing-advantage]
+  - id: cryptography.game-success
+    name: "二世界ゲームと成功確率"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二世界ゲームと成功確率）"]
+    requires: [cryptography.distinguishing-advantage]
+  - id: cryptography.statistical-advantage-bound
+    name: "統計距離による識別優位性の上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（統計距離による識別優位性の上界）"]
+    requires: [cryptography.distance-contraction, cryptography.distinguishing-advantage, cryptography.computational-indistinguishability]
+  - id: cryptography.computational-postprocessing
+    name: "計算量的識別不可能性の保存"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（計算量的識別不可能性の保存）"]
+    requires: [cryptography.computational-indistinguishability]
+  - id: cryptography.hybrid-argument
+    name: "ハイブリッド論法"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ハイブリッド論法）"]
+    requires: [cryptography.distinguishing-advantage, cryptography.negligible-function]
