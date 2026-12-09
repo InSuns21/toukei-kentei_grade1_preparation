@@ -465,7 +465,7 @@ $p=7$ とする。$\rho_p,\gamma_p,v(c_\varpi)$ を求め、$v(pc_\varpi)=1/(p-1
 - ID: RHP9-A2
 
 <!-- solution-start -->
-**詳細解答。** [局所尺度と利得の定義](#def-rhp9-local-scale) より $p^2-1=48$ より $\rho_7=1/48$、$\gamma_7=7/48$。$v(c_\varpi)=8/48-1=1/6-1=-5/6$ である。$v(pc_\varpi)=1-5/6=1/6$ となり要求された値と一致する。
+**詳細解答。** [惰性素数の局所尺度と利得の定義](#def-rhp9-local-scale) より $p^2-1=48$ より $\rho_7=1/48$、$\gamma_7=7/48$。$v(c_\varpi)=8/48-1=1/6-1=-5/6$ である。$v(pc_\varpi)=1-5/6=1/6$ となり要求された値と一致する。
 <!-- solution-end -->
 
 <a id="ex-rhp9-a3"></a>
@@ -560,7 +560,7 @@ $$
 
 である。[B3の方向制限の計算](#ex-rhp9-b3) により $1+2^{5^e+1}\equiv0\pmod5$。すべての指数部の還元が消える。
 
-$v(c_\varpi)=-3/4$ で $U(B\boldsymbol w)$ は5の倍数だから、指数の中身の係数は付値 $1/4$ 以上である。[階乗の素数付値公式](../RHP5/index.md#thm-rhp5-binomial-valuation) より $v(n!)\le n/4$ なので指数級数は整係数、$W(B\boldsymbol w)$ も整係数である。従って $f(B\boldsymbol w)$ の $(26,5)$ 次係数 $a$ は
+$v(c_\varpi)=-3/4$ で $U(B\boldsymbol w)$ は5の倍数だから、指数の中身の係数は付値 $1/4$ 以上である。[二項係数の素数付値公式](../RHP5/index.md#thm-rhp5-binomial-valuation) より $v(n!)\le n/4$ なので指数級数は整係数、$W(B\boldsymbol w)$ も整係数である。従って $f(B\boldsymbol w)$ の $(26,5)$ 次係数 $a$ は
 
 $$
 v(a)\ge-(26+5)/24=-31/24
