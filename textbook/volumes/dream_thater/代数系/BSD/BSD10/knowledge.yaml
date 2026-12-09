@@ -1,0 +1,26 @@
+chapter: BSD10
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD9, GCO8, IWA18]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd10-primary
+    name: "Shaの素数成分"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.iwa18-elliptic-selmer]
+  - id: elliptic-curve.bsd10-stabilization
+    name: "素数成分の停止判定"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd10-primary]
+  - id: elliptic-curve.bsd10-primary-radical
+    name: "有限な一段からの素数成分の非退化判定"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd10-stabilization, number-theory.gco8-ct, number-theory.iwa18-selmer-exact]
+  - id: elliptic-curve.bsd10-truncated-radical
+    name: "有限完全交代ペアリングの有限段の根基"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco8-radical, number-theory.gco5-annihilator-size]

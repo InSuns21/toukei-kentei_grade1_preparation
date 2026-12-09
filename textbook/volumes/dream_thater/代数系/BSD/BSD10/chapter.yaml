@@ -1,0 +1,24 @@
+id: BSD10
+title: "Sha・Cassels–Tate双対・有限性と非退化性を区別"
+volume: foundations
+status: supplementary
+prerequisites: [BSD9, GCO8, IWA18]
+official_scope: []
+learning_objectives:
+  - 有限係数Selmer完全列から有限位数点と階数の寄与を除いてShaの有限段を計算する
+  - 素数成分の停止判定を証明して有限性と全体の有限性を区別する
+  - Cassels–Tateペアリングの根基と最大可除部分群の関係を素数成分に適用する
+  - 有限な素数成分の位数平方性と有限段の制限ペアリングの非退化性を区別する
+  - 複数段のSelmerデータから有限な素数成分の群構造を求める
+definitions:
+  - { id: BSD10-DEF-01, name: "Shaの素数成分" }
+theorems:
+  - { id: BSD10-THM-01, name: "素数成分の停止判定" }
+  - { id: BSD10-THM-02, name: "有限な一段からの素数成分の非退化判定" }
+  - { id: BSD10-THM-03, name: "有限完全交代ペアリングの有限段の根基" }
+canonical_examples: [BSD9の2素数成分の消滅, "有限交代群の3倍で消える段の根基", "複数段のSelmer位数からの群構造"]
+problem_patterns: [BSD10-A1, BSD10-A2, BSD10-A3, BSD10-A4, BSD10-B1, BSD10-B2, BSD10-B3, BSD10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
