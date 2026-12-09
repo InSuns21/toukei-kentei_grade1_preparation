@@ -4,7 +4,7 @@
 
 ## 1. 曲率の最小値をどう追うか
 
-[閉多様体上のRicciフローの短時間存在](../RFL6/index.md#thm-rfl6-existence)により、滑らかな初期計量から少なくとも短時間の解を得られます。ここから先は解が存在する区間で曲率を評価します。計量の方程式を直接解くのではなく、[非正規化 Ricci フローのスカラー曲率発展式](../RFL3/index.md#thm-rfl3-scalar-evolution)を使います。RFL3の記号 $S,H$ をここではそれぞれ [スカラー曲率と Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) $R,\operatorname{Ric}$ と書きます。$\Delta_{g(t)}$ は時刻 $t$ の計量に関する空間 Laplace 作用素であり、その座標表示を第2節で確認します。
+滑らかな閉多様体（コンパクトかつ境界なし）上の計量を考えます。[閉多様体上のRicciフローの短時間存在](../RFL6/index.md#thm-rfl6-existence)により、滑らかな初期計量から少なくとも短時間の解を得られます。ここから先は解が存在する区間で曲率を評価します。計量の方程式を直接解くのではなく、[非正規化 Ricci フローのスカラー曲率発展式](../RFL3/index.md#thm-rfl3-scalar-evolution)を使います。RFL3の記号 $S,H$ をここではそれぞれ [スカラー曲率と Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) $R,\operatorname{Ric}$ と書きます。$\Delta_{g(t)}$ は時刻 $t$ の計量に関する空間 Laplace 作用素であり、その座標表示を第2節で確認します。$\partial_t=\partial/\partial t$ は空間点を固定した時間微分です。
 
 $$
 \partial_t R=\Delta_{g(t)}R+2|\operatorname{Ric}|_{g(t)}^2.
@@ -28,7 +28,7 @@ $$
 \Delta_{g(t)}u=g^{ij}(t)(\nabla^2u)_{ij}.
 $$
 
-空間最大点 $p$ では、時刻 $t$ を固定して $\partial_k u(p,t)=0$ なので接続項が消えます。座標表示で $p$ の座標を $q$ とし、接ベクトル $v=v^i\partial_i$ に対して座標内の直線 $q+sv$ を取ります。十分小さい $s$ でこの直線上の関数は $s=0$ に最大値を持ち、連鎖律から
+空間最大点 $p$ では、時刻 $t$ を固定して $\partial_k u(p,t)=0$ なので接続項が消えます。座標表示で $p$ の座標を $q$ とし、接ベクトル $v=v^i\partial_i$ に対して座標内の直線 $q+s(v^1,\ldots,v^n)$（以下 $q+sv$ と略記） を取ります。十分小さい $s$ でこの直線上の関数は $s=0$ に最大値を持ち、一変数の二階微分が非正です。座標内の直線に沿って空間変数を微分すると
 
 $$
 \left.\frac{d^2}{ds^2}u(q+sv,t)\right|_{s=0}
@@ -181,7 +181,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)の定義を、その点の正規直交基底 $e_1,\ldots,e_n$ に適用します。成分を $h_{ij}=\operatorname{Ric}(e_i,e_j)$ とすると、計量成分は $\delta_{ij}$ なので
+[Ricci 曲率・スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)の定義を、その点の正規直交基底 $e_1,\ldots,e_n$ に適用します。成分を $h_{ij}=\operatorname{Ric}(e_i,e_j)$ とすると、計量成分は $\delta_{ij}$（Kronecker のデルタ、$i=j$ で1、それ以外で0）なので
 
 $$
 R=\sum_i h_{ii},\qquad
@@ -199,7 +199,7 @@ $$
 \end{aligned}
 $$
 
-左辺は非負です。左辺が0であるのは全成分が0の場合に限ります。$\delta_{ij}$ は $i=j$ で1、それ以外で0です。従って等号条件は、基底上で $h_{ij}=(R/n)\delta_{ij}$ が成り立つことです。任意の接ベクトル $v=\sum_i v^ie_i$、$w=\sum_j w^je_j$ に対して双線形性から
+左辺は非負です。左辺が0であるのは全成分が0の場合に限ります。従って等号条件は、基底上で $h_{ij}=(R/n)\delta_{ij}$ が成り立つことです。任意の接ベクトル $v=\sum_i v^ie_i$、$w=\sum_j w^je_j$ に対して双線形性から
 
 $$
 \operatorname{Ric}(v,w)
@@ -451,7 +451,9 @@ $$
 
 $$
 R'=\frac{dR}{dt}=-\frac{2c'}{c^2}=\frac4{c^2}.
-$$反応項と比較反応との差は
+$$
+
+反応項と比較反応との差は
 
 $$
 2|\operatorname{Ric}|_g^2-\frac23 R^2
