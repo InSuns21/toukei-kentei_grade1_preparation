@@ -1,7 +1,7 @@
 chapter: MCR3
 scope: dream-theater
 coverage: complete
-prerequisites: [MCR2, INFO1]
+prerequisites: [MCR2, INFO1, SGT6]
 forward_references: []
 concepts:
   - id: cryptography.statistical-distance
@@ -9,7 +9,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（統計距離）"]
-    aliases: ["全変動距離"]
+    requires: [spectral-graph.total-variation]
   - id: cryptography.distinguishing
     name: "統計距離の識別特徴付け"
     kind: theorem

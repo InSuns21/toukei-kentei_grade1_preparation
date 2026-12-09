@@ -2,7 +2,7 @@ id: MCR3
 title: "統計距離・最小エントロピー・抽出"
 volume: foundations
 status: supplementary
-prerequisites: [MCR2, INFO1]
+prerequisites: [MCR2, INFO1, SGT6]
 official_scope: []
 learning_objectives:
   - 統計距離と最大事象確率差および二択の最適成功確率の関係を証明できる
