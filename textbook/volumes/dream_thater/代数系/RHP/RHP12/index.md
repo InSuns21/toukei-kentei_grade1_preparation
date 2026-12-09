@@ -146,9 +146,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp12-entry-bound -->
-**定義の確認。
+**定義の確認**
 
-** 第2節の有限モデルでは $n=0$、全ての核は零または $p^3$ 倍で、全ての格子は $\mathbb Z_p$。
+第2節の有限モデルでは $n=0$、全ての核は零または $p^3$ 倍で、全ての格子は $\mathbb Z_p$。
 
 型0、型1のどちらで得られた $L''$ についても像は $p^3\mathbb Z_p$ に入るから $g=3$ が下界である。
 
