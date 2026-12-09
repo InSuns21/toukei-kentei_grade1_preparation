@@ -1,0 +1,24 @@
+id: RFL9
+title: "3次元曲率作用素とHamilton–Ivey pinching I"
+volume: foundations
+status: supplementary
+prerequisites: [RFL3, RFL7, RFL8, RCG1, F0-00F1]
+official_scope: []
+learning_objectives:
+  - 断面曲率尺度と2倍尺度の違いを確認し固有値とRicciの対応を計算できる
+  - 固有値反応方程式を導出し固有値の順序保存を証明できる
+  - 負の最小固有値とトレースの反応式および積の上下限を導出できる
+  - Hamilton–Ivey 領域の初期包含・凸性・対数評価を証明できる
+  - 対数障壁の時間微分と高曲率での負固有値の相対評価を導ける
+definitions:
+  - { id: RFL9-DEF-01, name: "Hamilton–Ivey 領域" }
+theorems:
+  - { id: RFL9-THM-01, name: "3次元曲率作用素の固有値反応方程式" }
+  - { id: RFL9-PROP-01, name: "負の最小固有値とトレースの反応" }
+  - { id: RFL9-THM-02, name: "Hamilton–Ivey 領域の初期包含・凸性・評価" }
+canonical_examples: [定断面曲率, 球面と直線の積, 混合符号の反応, 対数評価の領域]
+problem_patterns: [RFL9-A01, RFL9-A02, RFL9-A03, RFL9-A04, RFL9-B01, RFL9-B02, RFL9-B03, RFL9-B04, RFL9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
