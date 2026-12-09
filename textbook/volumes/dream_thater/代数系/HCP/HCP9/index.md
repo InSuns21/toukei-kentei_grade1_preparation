@@ -35,7 +35,7 @@ $$
 商の複素化は $W_{k,\mathbb C}/W_{k-1,\mathbb C}$ と同一視している。[Hodgeフィルトレーションの反対条件と型の復元](../../../幾何系/HOD/HOD1-15/index.md#thm-hod1-15-opposite-filtration)により、各商 $G=\operatorname{Gr}^W_kV_{\mathbb C}$ で $G=F^aG\oplus\overline{F^{k-a+1}G}$ が全ての $a$ について成り立つかを確認すればよい。
 
 <!-- definition-example-start: def-hcp9-mixed-hodge -->
-**定義の確認。** $V=\mathbb Q e\oplus\mathbb Q f\oplus\mathbb Q t$ とし、$W_0=0,\ W_1=\mathbb Q e+\mathbb Q f,\ W_2=V$ とする。以後 $W_k=0$（$k\le0$）、$W_k=V$（$k\ge2$）とする。複素部分空間を
+**定義の確認**。 $V=\mathbb Q e\oplus\mathbb Q f\oplus\mathbb Q t$ とし、$W_0=0,\ W_1=\mathbb Q e+\mathbb Q f,\ W_2=V$ とする。以後 $W_k=0$（$k\le0$）、$W_k=V$（$k\ge2$）とする。複素部分空間を
 
 $$
 F^0=V_{\mathbb C},\qquad F^1=\mathbb C(e+if)+\mathbb C(t+e),\qquad F^2=0
