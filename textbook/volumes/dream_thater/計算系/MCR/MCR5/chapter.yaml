@@ -1,0 +1,25 @@
+id: MCR5
+title: "一方向関数とhard-core bit"
+volume: foundations
+status: supplementary
+prerequisites: [MCR4, CPLX3, CPLX11]
+official_scope: []
+learning_objectives:
+  - 一方向性の平均時逆算ゲームを定義し、元入力の復元と逆像の探索を区別できる
+  - P=NPを仮定した先頭延長法で逆像を構成できる
+  - hard-core bitの予測条件と公開ビットの反例を説明できる
+  - Goldreich–Levinの復元で対ごとの独立性、票の分散、成功率と計算量を導出できる
+  - 予測困難性と計算量的識別不可能性を相互に帰着できる
+definitions:
+  - { id: MCR5-DEF-01, name: "一方向関数の逆算ゲーム" }
+  - { id: MCR5-DEF-02, name: "hard-core bit" }
+theorems:
+  - { id: MCR5-THM-01, name: "一方向関数の存在が含意する計算量の分離" }
+  - { id: MCR5-THM-02, name: "Goldreich–Levinの定理" }
+  - { id: MCR5-THM-03, name: "ビット予測と識別の同値性" }
+canonical_examples: [定数写像と逆像, 先頭延長法, 公開ビットの付加, 対ごとに独立な票]
+problem_patterns: [MCR5-A01, MCR5-A02, MCR5-A03, MCR5-A04, MCR5-B01, MCR5-B02, MCR5-B03, MCR5-B04, MCR5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

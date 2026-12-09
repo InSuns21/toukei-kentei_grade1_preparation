@@ -23,7 +23,7 @@ chapters:
     title: "計算量的識別不可能性とゲーム"
   - id: MCR5
     path: textbook/volumes/dream_thater/計算系/MCR/MCR5
-    status: planned
+    status: completed
     title: "一方向関数とhard-core bit"
   - id: MCR6
     path: textbook/volumes/dream_thater/計算系/MCR/MCR6
