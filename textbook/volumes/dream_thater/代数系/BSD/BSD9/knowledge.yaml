@@ -1,0 +1,31 @@
+chapter: BSD9
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD8, GCO4, GCO7, IWA18, EC6, ANF10]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd9-squareclass-triples
+    name: "2降下の平方類三つ組"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.gco4-kummer]
+  - id: elliptic-curve.bsd9-coordinate-kummer
+    name: "完全有理2位数点の場合のKummer座標表示"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd9-squareclass-triples, elliptic-curve.weil-pairing-properties, number-theory.iwa18-kummer-exact, number-theory.gco4-kummer]
+  - id: elliptic-curve.bsd9-local-quadrics
+    name: "2降下の局所可解条件"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd9-coordinate-kummer]
+  - id: elliptic-curve.bsd9-finite-local-tests
+    name: "完全有理2位数点の場合の有限局所判定"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd9-local-quadrics, elliptic-curve.s-squareclasses, number-theory.hensel-simple-root, number-theory.iwa18-elliptic-selmer]
+  - id: elliptic-curve.bsd9-rank-bound
+    name: "2-Selmer次元による階数上界"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd9-finite-local-tests, elliptic-curve.general-mw, number-theory.iwa18-selmer-exact]
