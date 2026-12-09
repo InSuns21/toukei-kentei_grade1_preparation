@@ -13,7 +13,7 @@
 | 非分裂乗法的 | $-1$ | $1+T$ |
 | 加法的 | $0$ | $1$ |
 
-[Hasse–Weil L関数の定義](../../EC/EC10/index.md#def-ec10-hasse-weil-l) と [絶対収束定理](../../EC/EC10/index.md#thm-ec10-absolute-convergence) により
+[Hasse–Weil L関数の定義](../../EC/EC10/index.md#def-ec10-hasse-weil-l) で局所因子を掛け合わせます。[Euler積の絶対収束と正則性](../../EC/EC10/index.md#thm-ec10-absolute-convergence) により
 
 $$
 L(E,s)=\prod_p P_p(p^{-s})^{-1},
@@ -440,7 +440,7 @@ $$
 
 <a id="bsd11-b3"></a>
 
-### B3. 符号と中心値の逆命題
+### B3. 符号から中心値を判定できるか
 
 - Level: B
 
