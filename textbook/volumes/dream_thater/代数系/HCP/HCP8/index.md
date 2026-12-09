@@ -34,7 +34,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp8-griffiths-group -->
-**定義の確認。** 滑らかな連結複素射影曲線 $C$ で $p=1$ とする。零サイクル $D=\sum_j m_j[P_j]$ の整数基本類は、点の共通の生成元に係数の総和を掛けたものである。従って $D$ が位相的に零となる条件は $\sum_j m_j=0$ である。点 $Q$ を固定すると
+**定義の確認**。 滑らかな連結複素射影曲線 $C$ で $p=1$ とする。零サイクル $D=\sum_j m_j[P_j]$ の整数基本類は、点の共通の生成元に係数の総和を掛けたものである。従って $D$ が位相的に零となる条件は $\sum_j m_j=0$ である。点 $Q$ を固定すると
 
 $$
 D=\sum_j m_j([P_j]-[Q]).
@@ -209,7 +209,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp8-normal-function -->
-**定義の確認。** 円板 $S=\{s\in\mathbb C:|s|<1/4\}$ 上で一定の楕円曲線 $E=\mathbb C/(\mathbb Z+i\mathbb Z)$ を取る。$O=[0]$、$P_s=[s]$ なら前講の [Abel–Jacobi写像](../HCP7/index.md#def-hcp7-abel-jacobi) は経路 $t\mapsto ts$ から
+**定義の確認**。 円板 $S=\{s\in\mathbb C:|s|<1/4\}$ 上で一定の楕円曲線 $E=\mathbb C/(\mathbb Z+i\mathbb Z)$ を取る。$O=[0]$、$P_s=[s]$ なら前講の [Abel–Jacobi写像](../HCP7/index.md#def-hcp7-abel-jacobi) は経路 $t\mapsto ts$ から
 
 $$
 \nu(s)=\left[\int_0^1s\,dt\right]=[s]
@@ -347,7 +347,7 @@ $$
 
 $$
 H^{2p-1}\times H^{2d+1}\longrightarrow\mathbb C,
-\qquad (\alpha,u)\longmapsto\int_X\alpha\wedge u.
+\qquad (\alpha,u)\longmapsto\int_Xu\wedge\alpha.
 $$
 
 型 $(r,2p-1-r)$ と型 $(a,2d+1-a)$ の積が最高次数の型になるには、第一添字の和が $n$ である必要がある。従って
