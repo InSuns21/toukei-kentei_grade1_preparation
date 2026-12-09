@@ -1,0 +1,16 @@
+chapter: BSD11
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD1, EC11, MF6, MF8]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd11-central-moments
+    name: "中心微分の積分表示"
+    kind: theorem
+    introduction: formal
+    requires: [modular-forms.l-functional-equation, modular-forms.mellin-l, elliptic-curve.l-functional-equation, modular-forms.modularity-theorem]
+  - id: elliptic-curve.bsd11-order-leading
+    name: "中心の次数・符号・先頭係数"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.analytic-rank, elliptic-curve.bsd-leading-coefficient, elliptic-curve.l-functional-equation]
