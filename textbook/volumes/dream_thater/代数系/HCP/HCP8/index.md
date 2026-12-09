@@ -64,7 +64,14 @@ $$
 <!-- formal-statement-start -->
 > **定理（Abel–Jacobi写像の商への降下）**
 >
-> 滑らかな連結複素射影多様体 $X$、余次元 $1\le p\le\dim X$ について、$M=CH^p(X)_{\rm hom}$、$A=A^p(X)$、$J=J^p(X)$ とする。$\phi:M\to J$ はChow群上のAbel–Jacobi写像、$K=\ker\phi$ とする。$B=\phi(A)$ とすると群準同型
+> 滑らかな連結複素射影多様体 $X$、余次元 $1\le p\le\dim X$ について、
+
+$$
+M=CH^p(X)_{\rm hom},\qquad A=A^p(X),\qquad J=J^p(X)
+$$
+
+> とする。$\phi:M\to J$ はChow群上のAbel–Jacobi写像、$K=\ker\phi$ とする。
+> $B=\phi(A)$ とすると群準同型
 
 $$
 \bar\phi:\operatorname{Griff}^p(X)\to J/B,
@@ -155,7 +162,19 @@ $$
 <!-- formal-statement-start -->
 > **定義（通常関数）**
 >
-> 複素多様体 $S$ 上に、重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ があり、上記の横断性を満たすとする。ファイバー $J_s=\mathcal H_s/(F^p_s+L_s)$ を持つ中間Jacobian族を取る。その正則切断 $\nu$ が、局所的な正則持ち上げ $\tilde\nu$ について
+> 複素多様体 $S$ 上に、重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ があり、各段で次の横断性を満たすとする。
+
+$$
+\nabla(F^a\mathcal H)\subseteq F^{a-1}\mathcal H\otimes\Omega_S^1.
+$$
+
+> 次のファイバーを持つ中間Jacobian族を取る。
+
+$$
+J_s=\mathcal H_s/(F^p_s+L_s).
+$$
+
+> その正則切断 $\nu$ が、局所的な正則持ち上げ $\tilde\nu$ について
 
 $$
 \nabla\tilde\nu\in F^{p-1}\mathcal H\otimes\Omega_S^1
@@ -183,7 +202,11 @@ $$
 <!-- formal-statement-start -->
 > **命題（通常関数の水平条件の独立性）**
 >
-> 複素多様体上の重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ が横断性を満たすとする。中間Jacobian族の正則切断 $\nu$ の局所正則持ち上げを二つ取る。一方の接続微分が $F^{p-1}\mathcal H\otimes\Omega_S^1$ に属するなら、他方も属する。
+> 複素多様体 $S$ 上の重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ が横断性を満たすとする。中間Jacobian族の正則切断 $\nu$ の局所正則持ち上げを二つ取る。一方の接続微分が次の部分束に属するなら、他方も属する。
+
+$$
+F^{p-1}\mathcal H\otimes\Omega_S^1.
+$$
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
