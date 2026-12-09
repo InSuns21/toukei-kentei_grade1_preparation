@@ -1,0 +1,25 @@
+id: "HCP8"
+title: "Griffiths群・通常関数・有理同値より弱い不変量"
+volume: foundations
+status: supplementary
+prerequisites: [HCP7, CYC11]
+official_scope: []
+learning_objectives:
+  - 整数ホモロジーで零なChow類と代数的同値で零な類からGriffiths群を構成する
+  - Abel–Jacobi写像の代数同値への降下の障害と値域を商にした写像の核を証明する
+  - 整数局所系と平坦接続およびHodgeフィルトレーションの横断性を入力として通常関数を定義する
+  - 水平条件が持ち上げに依存しないことを証明し非水平な正則切断を判定する
+  - 固定多様体上の滑らかなサイクル族の積分を微分し型の消滅から水平性を導く
+definitions:
+  - { id: HCP8-DEF-01, name: Griffiths群 }
+  - { id: HCP8-DEF-02, name: 通常関数 }
+theorems:
+  - { id: HCP8-THM-01, name: Abel–Jacobi写像の商への降下 }
+  - { id: HCP8-PROP-01, name: 通常関数の水平条件の独立性 }
+  - { id: HCP8-THM-02, name: 固定多様体上の滑らかな族の通常関数 }
+canonical_examples: [曲線のGriffiths群, 楕円曲線上の点差の周期, 重み3の非水平切断]
+problem_patterns: [HCP8-A1, HCP8-A2, HCP8-A3, HCP8-A4, HCP8-B1, HCP8-B2, HCP8-B3, HCP8-B4, HCP8-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }
