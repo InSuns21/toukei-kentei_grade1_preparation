@@ -1,0 +1,26 @@
+chapter: RFL9
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL1, RFL3, RFL7, RFL8, RCG1, F0-00F1]
+forward_references: []
+concepts:
+  - id: ricci-flow.three-dimensional-eigenvalue-reaction
+    name: 3次元曲率作用素の固有値反応方程式
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.moving-curvature, ricci-flow.three-dimensional-psd-preservation, geometry.three-dimensional-curvature-reconstruction, linear.spectral-theorem]
+  - id: ricci-flow.negative-minimum-reaction
+    name: 負の最小固有値とトレースの反応
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.three-dimensional-eigenvalue-reaction, ricci-flow.scalar-evolution]
+  - id: ricci-flow.hamilton-ivey-region
+    name: Hamilton–Ivey 領域
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.negative-minimum-reaction, linear.spectral-theorem, ricci-flow.parabolic-scaling]
+  - id: ricci-flow.hamilton-ivey-region-geometry
+    name: Hamilton–Ivey 領域の初期包含・凸性・評価
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.hamilton-ivey-region, ricci-flow.parallel-convex-set, linear.spectral-theorem]
