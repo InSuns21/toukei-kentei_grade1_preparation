@@ -1,0 +1,26 @@
+chapter: RFL7
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL3, RFL6, PDE3]
+forward_references: []
+concepts:
+  - id: ricci-flow.scalar-maximum-principle
+    name: 時間依存計量上のスカラー最大値原理
+    kind: theorem
+    introduction: formal
+    requires: [pde.pde3-maximum-principle, geometry.riemannian-metric]
+  - id: ricci-flow.scalar-ode-comparison
+    name: 時間依存計量上のスカラー ODE 比較
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.scalar-maximum-principle]
+  - id: ricci-flow.ricci-trace-bound
+    name: Ricci 曲率のトレース二乗評価
+    kind: lemma
+    introduction: formal
+    requires: [geometry.ricci-curvature, geometry.scalar-curvature]
+  - id: ricci-flow.scalar-curvature-lower-bound
+    name: Ricci フローのスカラー曲率下限
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.scalar-evolution, ricci-flow.ricci-trace-bound, ricci-flow.scalar-ode-comparison]
