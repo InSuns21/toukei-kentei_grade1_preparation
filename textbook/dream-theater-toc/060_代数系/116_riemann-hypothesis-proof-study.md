@@ -10,3 +10,4 @@
 7. [RHP7 算術的対象と評価写像](textbook/volumes/dream_thater/代数系/RHP/RHP7/index.md)
 8. [RHP8 レムニスケートの具体計算](textbook/volumes/dream_thater/代数系/RHP/RHP8/index.md)
 9. [RHP9 高さ2の形式群と局所消失](textbook/volumes/dream_thater/代数系/RHP/RHP9/index.md)
+10. [RHP10 Weil表現とtheta核の整数構造](textbook/volumes/dream_thater/代数系/RHP/RHP10/index.md)
