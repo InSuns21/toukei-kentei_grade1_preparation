@@ -29,11 +29,16 @@ concepts:
     kind: proposition
     introduction: formal
     requires: []
+  - id: rh-proof-study.step-character
+    name: "段階指標"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.position-weight]
   - id: rh-proof-study.character-valuation
     name: "段階指標の付値"
     kind: proposition
     introduction: formal
-    requires: [rh-proof-study.position-weight]
+    requires: [rh-proof-study.step-character]
   - id: rh-proof-study.lift-gain
     name: "有限類和の利得と鎖の合成"
     kind: theorem
