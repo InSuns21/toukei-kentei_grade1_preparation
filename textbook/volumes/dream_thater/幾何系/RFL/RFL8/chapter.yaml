@@ -2,7 +2,7 @@ id: RFL8
 title: "テンソル最大値原理・不変凸錐"
 volume: foundations
 status: supplementary
-prerequisites: [RFL3, RFL7, GEO14, F0-00F1, LA3E]
+prerequisites: [RFL3, RFL7, GEO14, F0-00F1, LA3E, OPT2]
 official_scope: []
 learning_objectives:
   - 平行移動で保存されるファイバー凸集合と法線条件を定義し具体例で判定できる
@@ -13,7 +13,6 @@ definitions:
   - { id: RFL8-DEF-01, name: "平行移動で保存されるファイバー凸集合" }
   - { id: RFL8-DEF-02, name: "ファイバー凸集合の外向き法線条件" }
 theorems:
-  - { id: RFL8-LEM-01, name: "閉凸集合の最近点と支持法線" }
   - { id: RFL8-THM-01, name: "Hamilton 型テンソル最大値原理" }
   - { id: RFL8-PROP-01, name: "半正定値錐の法線の判定" }
   - { id: RFL8-THM-02, name: "3次元 Ricci フローの非負曲率作用素の保存" }
