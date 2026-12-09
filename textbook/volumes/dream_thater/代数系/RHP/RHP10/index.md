@@ -26,7 +26,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp10-fock-translation -->
-**定義の確認。** $V=\mathbb C$、$H(z,w)=z\bar w$、$G=1$、$x=i$ なら $U_iG(z)=\exp(\pi iz-\pi/2)$ である。$H(z,i)=-iz$ は $z$ の一次式なので指数関数は全域正則である。$x=0$ では元の関数に戻る。一般にも固定した $x$ に対し $H(z,x)$ は複素線形なので正則性を保つ。
+**定義の確認**。 $V=\mathbb C$、$H(z,w)=z\bar w$、$G=1$、$x=i$ なら $U_iG(z)=\exp(\pi iz-\pi/2)$ である。$H(z,i)=-iz$ は $z$ の一次式なので指数関数は全域正則である。$x=0$ では元の関数に戻る。一般にも固定した $x$ に対し $H(z,x)$ は複素線形なので正則性を保つ。
 <!-- definition-example-end -->
 
 <a id="prop-rhp10-fock-product"></a>
@@ -93,7 +93,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp10-semicharacter -->
-**定義の確認。** $V=\mathbb C$、$H(z,w)=z\bar w$、$\Lambda=\mathbb Z+i\mathbb Z$ とする。$x=a+ib$ に対し $E_H(x,1)=b$、$E_H(x,i)=-a$ なので双対は $\Lambda$ 自身である。$m,n\in\mathbb Z$ に対し $\alpha(m+in)=(-1)^{mn}$ と取る。二元 $m+in,m'+in'$ について
+**定義の確認**。 $V=\mathbb C$、$H(z,w)=z\bar w$、$\Lambda=\mathbb Z+i\mathbb Z$ とする。$x=a+ib$ に対し $E_H(x,1)=b$、$E_H(x,i)=-a$ なので双対は $\Lambda$ 自身である。$m,n\in\mathbb Z$ に対し $\alpha(m+in)=(-1)^{mn}$ と取る。二元 $m+in,m'+in'$ について
 
 $$
 (m+m')(n+n')-mn-m'n'=mn'+m'n
@@ -116,10 +116,10 @@ $$
 
 よって $U_1G=U_iG=G$。格子上で $A_x=\alpha(x)U_x$ と置く。[Fock移動の積と交換因子](#prop-rhp10-fock-product) を適用すると、
 
-$
+$$
 A_xA_y=\alpha(x)\alpha(y)e^{-\pi iE_H(x,y)}U_{x+y}
 =\alpha(x+y)U_{x+y}=A_{x+y}.
-$
+$$
 
 ここで $E_H(x,y)$ は整数なので二つの符号 $e^{\pm\pi iE_H(x,y)}$ は等しい。したがって基底の二つの条件で全格子の条件が従う。
 <!-- definition-example-end -->
@@ -144,7 +144,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp10-lattice-intertwiner -->
-**定義の確認。** 前節の $\Lambda_1$ に対し $\Lambda_2=2\mathbb Z+(i/2)\mathbb Z$ とする。$E_H(a+ib,2)=2b$、$E_H(a+ib,i/2)=-a/2$ より双対条件は $a\in2\mathbb Z,\ b\in(1/2)\mathbb Z$ で、自己双対である。$\alpha_2(2m+in/2)=(-1)^{mn}$ は第3節と同じ交代形式の整数座標計算で半指標の法則を満たす。共通部分は $L=2\mathbb Z+i\mathbb Z$、両方の半指標はここで1となり一致する。指数は双方とも2である。従って
+**定義の確認**。 前節の $\Lambda_1$ に対し $\Lambda_2=2\mathbb Z+(i/2)\mathbb Z$ とする。$E_H(a+ib,2)=2b$、$E_H(a+ib,i/2)=-a/2$ より双対条件は $a\in2\mathbb Z,\ b\in(1/2)\mathbb Z$ で、自己双対である。$\alpha_2(2m+in/2)=(-1)^{mn}$ は第3節と同じ交代形式の整数座標計算で半指標の法則を満たす。共通部分は $L=2\mathbb Z+i\mathbb Z$、両方の半指標はここで1となり一致する。指数は双方とも2である。従って
 
 $$
 I_{12}G=2^{-1/2}(G+U_{i/2}G).
@@ -298,7 +298,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp10-bounded-kernel -->
-**定義の確認。** $F=p^{-2}+p^{-1}X+X^2$ なら $c=p^{-2}$ に対し $c^{-1}F=1+pX+p^2X^2$ の全係数が整係数となる。一方 $c_0=1$ では定数項が整係数でない。$G=\sum_{n\ge0}p^{-n}X^n$ では $v(p^{-n})=-n$ が任意の下界を下回るので、どの非零 $c$ でも整係数化できない。
+**定義の確認**。 $F=p^{-2}+p^{-1}X+X^2$ なら $c=p^{-2}$ に対し $c^{-1}F=1+pX+p^2X^2$ の全係数が整係数となる。一方 $c_0=1$ では定数項が整係数でない。$G=\sum_{n\ge0}p^{-n}X^n$ では $v(p^{-n})=-n$ が任意の下界を下回るので、どの非零 $c$ でも整係数化できない。
 <!-- definition-example-end -->
 
 核の有界性は係数を一様に抑えることであり、決められた規格化の整係数性とは違う。さらにtheta関数には指数因子が付くので、核そのものの有界性を主張する前に指数部を取り除く必要がある。
@@ -410,10 +410,10 @@ $$
 
 $T_i(0)=0$ なので固定全次数 $m$ の係数には $U_0$ の全次数 $m$ 以下の有限個の項しか寄与しない。各項は整係数の積と和であるから $U_0(T)\in\mathcal O[[X]]$。指数関数も定数項零の級数への代入として各係数が有限和となる。形式指数の積を展開すると、各全次数で有限個の項しか寄与しないため、二項展開により
 
-$
+$$
 e^Pe^Q=\sum_{n\ge0}\sum_{k=0}^{n}\frac{P^kQ^{n-k}}{k!(n-k)!}
 =\sum_{n\ge0}\frac{(P+Q)^n}{n!}
-$
+$$
 
 となる（$P,Q$ は定数項零）。これを $P=B-A,Q=A$ に適用して
 
