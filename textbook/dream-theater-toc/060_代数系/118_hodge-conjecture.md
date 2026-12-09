@@ -9,3 +9,4 @@
 6. [HCP6 K3曲面のPicard格子・有理(1,1)とHodge数の区別](textbook/volumes/dream_thater/代数系/HCP/HCP6/index.md)
 7. [HCP7 中間Jacobian・Abel–Jacobi写像と積分の周期](textbook/volumes/dream_thater/代数系/HCP/HCP7/index.md)
 8. [HCP8 Griffiths群・通常関数・有理同値より弱い不変量](textbook/volumes/dream_thater/代数系/HCP/HCP8/index.md)
+9. [HCP9 混合Hodge構造：重み・開曲線の具体例](textbook/volumes/dream_thater/代数系/HCP/HCP9/index.md)
