@@ -19,7 +19,7 @@ chapters:
     title: "統計距離・最小エントロピー・抽出"
   - id: MCR4
     path: textbook/volumes/dream_thater/計算系/MCR/MCR4
-    status: planned
+    status: completed
     title: "計算量的識別不可能性とゲーム"
   - id: MCR5
     path: textbook/volumes/dream_thater/計算系/MCR/MCR5
