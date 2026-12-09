@@ -1,6 +1,6 @@
 # RFL9 3次元曲率作用素とHamilton–Ivey pinching I
 
-前提：[RFL3 曲率発展](../RFL3/index.md)、[RFL7 スカラー最大値原理](../RFL7/index.md)、[RFL8 テンソル最大値原理](../RFL8/index.md)、[RCG1 3次元の曲率](../../RCG/RCG1/index.md)、[F0-00F1 スペクトル定理](../../../基礎科目/F0/F0-00F1/index.md)。
+前提：[RFL1 Ricci フローとスケール](../RFL1/index.md)、[RFL3 曲率発展](../RFL3/index.md)、[RFL7 スカラー最大値原理](../RFL7/index.md)、[RFL8 テンソル最大値原理](../RFL8/index.md)、[RCG1 3次元の曲率](../../RCG/RCG1/index.md)、[F0-00F1 スペクトル定理](../../../基礎科目/F0/F0-00F1/index.md)。
 
 ## 1. 負の曲率がある初期値をどう扱うか
 
@@ -105,7 +105,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（負の最小固有値とトレースの反応）**
 >
-> 3次元曲率作用素の固有値反応方程式を考える。$x\le y\le z$、$x<0$ の区間で $w=-x$、$q=y+z$、$p=yz$、$s=x+y+z$ とすると
+> 3次元曲率作用素の固有値反応方程式を考え、固有値を $x\le y\le z$、トレースを $s=x+y+z$ とする。$x<0$ の区間で $w=-x$、$q=y+z$、$p=yz$ とすると
 
 $$
 w'=-2(w^2+p),\qquad
@@ -167,7 +167,7 @@ $$
 
 ## 5. Hamilton–Ivey 領域を作る
 
-曲率の単位を正規化し、初期の最小固有値を全点で $x\ge-1$ と仮定します。ここでの $-1$ は断面曲率尺度であり、$2A$ の規約なら初期下限は $-2$ です。一般に $x\ge-K$（$K>0$）なら、計量を $K$ 倍し時刻を $K$ 倍する [RFL1 の Ricci フローのスケール変換](../RFL1/index.md#thm-rfl1-parabolic-scaling)で正規化できます。
+曲率の単位を正規化し、初期の最小固有値を全点で $x\ge-1$ と仮定します。ここでの $-1$ は断面曲率尺度であり、$2A$ の規約なら初期下限は $-2$ です。一般に $x\ge-K$（$K>0$）なら、計量を $K$ 倍し時刻を $K$ 倍する [RFL1 の Ricci フローのスケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling)で正規化できます。具体的には新しい時刻を $\tau=Kt$ とし、$\widetilde g(\tau)=Kg(\tau/K)$ と置きます。閉多様体の各連結成分は完備なのでこの変換を適用できます。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling)により新しい初期曲率の最小固有値は $x/K\ge-1$ となります。
 
 初期の $s$ は $-3$ 以上です。[RFL7 のスカラー曲率下限](../RFL7/index.md#thm-rfl7-scalar-lower-bound)に $n=3$、$S(0)\ge-6$ を代入すると、閉3次元多様体上の滑らかな Ricci フローに対し
 
@@ -264,7 +264,7 @@ $$
 \end{aligned}
 $$
 
-右辺は非負なので左辺の単位方向での最大と0の最大を取っても不等式が保たれます。よって $w$ は凸です。また単位方向での二次形式の差は行列差の Frobenius ノルム（全成分の二乗和の平方根）以下です。実際 $|v^{\mathsf T}(A-B)v|$ は成分ごとの Cauchy–Schwarz で
+右辺は非負なので左辺の単位方向での最大と0の最大を取っても不等式が保たれます。よって $w$ は凸です。また単位方向での二次形式の差は行列差の Frobenius ノルム（全成分の二乗和の平方根）以下です。実際 $|v^{\mathsf T}(A-B)v|$ は成分ごとの [Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で
 
 $$
 \left(\sum_{i,j}(A-B)_{ij}^2\right)^{1/2}
@@ -472,7 +472,7 @@ $$
 ### RFL9-C01 正のトレースと負の方向の尺度
 - Level: C
 
-$A_j$ を対称3次行列の列とし、$t_j\ge0$、$A_j\in\mathcal K_{t_j}$、$s_j=\operatorname{tr}A_j\to+\infty$ とする。$w_j=\max(0,-\lambda_{\min}(A_j))$ と置く。
+$A_j$ を対称3次行列の列とし、$t_j\ge0$、$A_j\in\mathcal K_{t_j}$、$s_j=\operatorname{tr}A_j\to+\infty$ とする。$w_j=\max(0,-\lambda_{\min}(A_j))$ と置く。ここで $\lambda_{\min}$ は最小固有値を表す。
 
 1. $s_j>0$ のとき、$w_j\le L$ なら $w_j/s_j\le L/s_j$ であることを示せ。
 2. $L>e^3$、$w_j>L$ のとき $w_j/s_j\le1/(\log L-3)$ を示せ。
