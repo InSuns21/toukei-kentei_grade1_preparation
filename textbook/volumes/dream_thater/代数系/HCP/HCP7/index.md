@@ -32,13 +32,19 @@ $$
 
 と置く。ここで $H^{a,b}$ は型 $(a,b)$ の調和代表を持つコホモロジー類の空間であり、第一添字 $a$ は正則方向、第二添字 $b$ は反正則方向の次数を表す。$F^r$ は第一添字が $r$ 以上の成分を集めた部分空間、$b_k(X)=\dim_{\mathbb C}V$ は第 $k$ Betti数、$\overline W$ は $W$ の各元の複素共役からなる部分空間である。$W^*=\operatorname{Hom}_{\mathbb C}(W,\mathbb C)$ は複素線形汎関数の空間である。
 
-閉じた整数 $k$ 鎖のホモロジー類 $c$ を一つ取る。閉形式で代表されたコホモロジー類 $u\in W$ に対する積分を
+[特異ホモロジー群](../../../幾何系/ATOP/ATOP16/index.md#def-atop16-singular-homology)の閉じた整数 $k$ 鎖の類 $c$ を一つ取る。境界作用素を $\partial$ と書く。閉形式で代表されたコホモロジー類 $u\in W$ に対する積分を
 
 $$
 L_c(u)=\int_c u
 $$
 
-と書く。ここで $\int_c u$ は、ホモロジー類 $c$ の積分可能な代表鎖上で、$u$ の閉微分形式の代表を積分する略記である。閉じた鎖なので、代表形式を完全形式だけ変えても[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により値は変わらない。鎖を境界 $\partial B$ だけ変えた場合も、閉代表 $\alpha$ に対して $\int_{\partial B}\alpha=\int_B\mathrm d\alpha=0$ となる。したがって $L_c$ は $W^*$ の元である。整数ホモロジーの像 $\Lambda=\{L_c:c\in H_k(X;\mathbb Z)\}$ が周期全体を表す。
+と書く。ここで $\int_c u$ は、ホモロジー類 $c$ の積分可能な代表鎖上で、$u$ の閉微分形式の代表を積分する略記である。閉じた鎖なので、代表形式を完全形式だけ変えても[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により値は変わらない。鎖を境界 $\partial B$ だけ変えた場合も、閉代表 $\alpha$ に対して
+
+$$
+\int_{\partial B}\alpha=\int_B\mathrm d\alpha=0
+$$
+
+となる。したがって $L_c$ は $W^*$ の元である。整数ホモロジーの像 $\Lambda=\{L_c:c\in H_k(X;\mathbb Z)\}$ が周期全体を表す。
 
 実ベクトル空間の実基底の整数係数線形結合全体を全格子という。複素ベクトル空間を実空間とみなして全格子で割った加法群は複素トーラスとなる。整数ホモロジーの周期像が実際に全格子になることを次の命題で確認する。
 
@@ -131,7 +137,7 @@ $$
 
 となる。
 
-汎関数 $L$ は $L(dz)$ で一意に決まる。実際、任意の $u\in W$ は $u=\lambda\,dz$ と書け、$L(u)=\lambda L(dz)$ だから $W^*\simeq\mathbb C$ である。二つの生成閉曲線で $dz$ を積分すると、それぞれ $1,\tau$ を得る。
+汎関数 $L$ は $L(dz)$ で一意に決まる。実際、任意の $u\in W$ は $u=\lambda\,dz$ と書け、$L(u)=\lambda L(dz)$ だから $W^*\simeq\mathbb C$ である。$dz=\mathrm d z$ は複素平面の座標 $z$ の外微分であり、格子平行移動で不変なので商上の一次形式を定める。二つの生成閉曲線の持ち上げ $z(t)=t$ と $z(t)=\tau t$（$0\le t\le1$）に対し、引き戻しは $z'(t)\,dt$ となるので積分はそれぞれ $1,\tau$ である。
 
 全格子の条件は、二つの周期が複素一次元空間を実二次元空間とみたときの実基底となることである。$\mathbb C$ の実基底 $(1,i)$ に関して $1=1\cdot1+0\cdot i$、$\tau=(\operatorname{Re}\tau)1+(\operatorname{Im}\tau)i$ と展開する。実数 $x,y$ に対し
 
@@ -184,14 +190,14 @@ $F^p$ の元を上半分の型の形式と積にすると正則次数が $n$ を
 <!-- proof-start -->
 ### 証明
 
-$V'=H^{2p-1}(X;\mathbb C)$ とする。$\smile$ はコホモロジーのcup積であり、de Rham表示では微分形式の外積に対応する。$\int_X$ は複素向きの基本類 $[X]$ による評価である。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の写像を $D(v)=v\frown[X]$ と書く。[cup積とcap積の評価関係](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-cup-evaluation)では $D(v)$ 上の $u$ の評価は $(v\smile u)([X])$ である。両者は奇数次数なので、次数付き可換性により $v\smile u=-u\smile v$ となる。従って本講の積の順序では $\operatorname{PD}(c)=-D^{-1}(c)$ と置けば
+$V'=H^{2p-1}(X;\mathbb C)$ とする。$\smile$ はコホモロジーのcup積であり、de Rham表示では微分形式の外積に対応する。$\int_X$ は複素向きの基本類 $[X]$ による評価である。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の写像を $D(v)=v\frown[X]$ と書く。[cup積とcap積の評価関係](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-cup-evaluation)では $D(v)$ 上の $u$ の評価は $(v\smile u)([X])$ である。両者は奇数次数なので、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)により $v\smile u=-u\smile v$ となる。従って本講の積の順序では $\operatorname{PD}(c)=-D^{-1}(c)$ と置けば
 
 $$
 \int_Xu\smile\operatorname{PD}(c)
 =\int_XD^{-1}(c)\smile u=\int_c u
 $$
 
-となる。この符号は整数群の像を変えない。写像 $T:V'\to W^*$ を
+となる。この式は整数類を複素係数に写したものにも成り立つ。この符号は整数群の像を変えない。写像 $T:V'\to W^*$ を
 
 $$
 T(v)(u)=\int_X u\smile v
@@ -213,7 +219,7 @@ $V'$ の次元は $b_k=2g$ であり、従って $\dim\ker T=g$。
 
 奇数次数 $2p-1$ の[Hodge分解の共役対称性](../../../幾何系/HOD/HOD1-07/index.md#thm-hod1-07-hodge-conjugation)でも共役は第一添字 $s\ge p$ の上半分と $s\le p-1$ の下半分を交換する。従って $\dim F^pV'=g$ であり、先ほどの包含と次元一致から $\ker T=F^pV'$ が従う。
 
-整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。まず核 $F^pV'$ で割り、その後整数像で割ると主張の同型になる。
+整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。$T$ の核が $F^pV'$ であり、整数像が $\Lambda$ に全射で写る。従って $v$ が $\Lambda$ へ写ることは、ある整数類 $v_{\mathbb Z}$ に対して $T(v-v_{\mathbb Z})=0$、すなわち $v-v_{\mathbb Z}\in F^pV'$ となることと同値である。よって $T$ が誘導する周期商の写像は全単射である。複素線形な $T$ に由来するので複素トーラスの同型となる。
 <!-- proof-end -->
 
 例えば $n=3,p=2$ なら $d=1$ で $k=3$。コホモロジー側も三次であり、$F^2=H^{3,0}\oplus H^{2,1}$ である。これに対し $n=4,p=3$ なら鎖の積分は三次、コホモロジー側は五次になる。添字 $p$ と $d$ を混ぜないことが重要である。
@@ -282,7 +288,7 @@ $$
 \eta^{j,\ell-j}=\bar\partial\beta_j
 $$
 
-となる。$\eta-\mathrm d\beta_j$ の第一次数 $j$ 成分は零であり、それより小さい成分もない。
+となる。$\mathrm d\beta_j=\partial\beta_j+\bar\partial\beta_j$ の二つの型はそれぞれ $(j+1,\ell-j-1)$ と $(j,\ell-j)$ である。従って $\eta-\mathrm d\beta_j$ の第一次数 $j$ 成分は $\eta^{j,\ell-j}-\bar\partial\beta_j=0$ であり、それより小さい成分もない。
 
 しかも $\eta-\mathrm d\beta_j=\mathrm d(\xi-\beta_j)$ は依然として完全である。
 
@@ -420,7 +426,7 @@ $$
 \operatorname{AJ}:CH^p(X)_{\rm hom}\longrightarrow J^p(X)
 $$
 
-が得られる。ここで $CH^p(X)_{ \rm hom}$ は[整数係数Chow群](../../CYC/CYC1/index.md#def-cyc1-rational-equivalence)の[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)の核である。本講で証明した境界鎖積分の構成と、この有理同値への降下の引用を区別する。
+が得られる。ここで $CH^p(X)_{\rm hom}$ は[整数係数Chow群](../../CYC/CYC1/index.md#def-cyc1-rational-equivalence)の[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)の核である。本講で証明した境界鎖積分の構成と、この有理同値への降下の引用を区別する。
 
 曲線の点差の非零例は、代数同値ならAbel–Jacobi値が零になるという推論が誤りであることも示す。実際、連結な曲線上では点は対角の族で代数同値になる（[代数的同値](../../CYC/CYC11/index.md#def-cyc11-algebraic-equivalence)）。しかし第5節の点差には非零のAbel–Jacobi値がある。次講ではこれらの同値関係と写像の核をさらに分けて扱う。
 
@@ -471,7 +477,7 @@ $E=\mathbb C/(\mathbb Z+2i\mathbb Z)$ とする。$Q=[i/2]$、$P=[1/4+i]$ を取
 <!-- solution-start -->
 ### 詳細解答
 
-$Q$ の持ち上げから $P$ の持ち上げへ向かう経路の持ち上げは $\gamma(t)=i/2+t(1/4+i/2)$（$0\le t\le1$）である。$dz$ の引き戻しは $\gamma'(t)\,dt=(1/4+i/2)\,dt$ であるから、その積分は
+$Q$ の持ち上げから $P$ の持ち上げへ向かう直線は $\gamma(t)=i/2+t(1/4+i/2)$（$0\le t\le1$）である。$dz$ の引き戻しは $\gamma'(t)\,dt=(1/4+i/2)\,dt$ であるから、その積分は
 
 $$
 \int_\gamma dz=\int_0^1\left(\frac14+\frac i2\right)\,dt=\frac14+\frac i2.
