@@ -1,0 +1,42 @@
+chapter: HCP7
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP1, CYC11, HOD1-09]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.odd-period-lattice
+    name: 奇数次数の周期格子
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（奇数次数の周期格子）"]
+    requires: [hodge.hodge-filtration, hodge.kahler-hodge-decomposition, hodge.hodge-conjugation-symmetry]
+  - id: hodge-conjecture.intermediate-jacobian
+    name: 中間Jacobian
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（中間Jacobian）"]
+    requires: [hodge-conjecture.odd-period-lattice]
+  - id: hodge-conjecture.cohomological-jacobian
+    name: 中間Jacobianのコホモロジー表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（中間Jacobianのコホモロジー表示）"]
+    requires: [hodge-conjecture.intermediate-jacobian, atop.poincare-duality, hodge.hodge-filtration]
+  - id: hodge-conjecture.filtered-primitive
+    name: フィルトレーションを保つ原始形式
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（フィルトレーションを保つ原始形式）"]
+    requires: [hodge.dolbeault-harmonic-representative, hodge.kahler-laplacian-equality, hodge.type-orthogonality]
+  - id: hodge-conjecture.chain-period-independence
+    name: 境界鎖積分と周期による不定性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（境界鎖積分と周期による不定性）"]
+    requires: [hodge-conjecture.filtered-primitive, hodge-conjecture.odd-period-lattice, intersection-theory.cyc-complex-fundamental-class, intersection-theory.cyc-homological-equivalence]
+  - id: hodge-conjecture.abel-jacobi-map
+    name: Abel–Jacobi写像
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Abel–Jacobi写像）"]
+    requires: [hodge-conjecture.intermediate-jacobian, hodge-conjecture.chain-period-independence]
