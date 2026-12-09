@@ -39,7 +39,7 @@ chapters:
     title: "Griffiths群・通常関数・有理同値より弱い不変量"
   - id: HCP9
     path: textbook/volumes/dream_thater/代数系/HCP/HCP9
-    status: planned
+    status: completed
     title: "混合Hodge構造：重み・開曲線の具体例"
   - id: HCP10
     path: textbook/volumes/dream_thater/代数系/HCP/HCP10

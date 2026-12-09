@@ -1,0 +1,24 @@
+id: HCP9
+title: "混合Hodge構造：重み・開曲線の具体例"
+volume: foundations
+status: supplementary
+prerequisites: [HCP1, ATOP19, ATOP22, ATOP28]
+official_scope: []
+learning_objectives:
+  - 重みフィルトレーションとHodgeフィルトレーションから混合Hodge構造を定義し各商の純性を判定する
+  - 切除と対の長完全列を双対化して開曲線の周期完全列を導く
+  - Deligneの定理を入力として開曲線の重み1と2の商および型別次元を計算する
+  - 対数的1形式の留数と周期の規格化を説明し射影直線の有理基底を構成する
+  - 二層模型で重みの商が同じでも有理分裂条件が異なることを証明する
+definitions:
+  - { id: HCP9-DEF-01, name: 有理混合Hodge構造 }
+theorems:
+  - { id: HCP9-THM-01, name: 開曲線の周期完全列 }
+  - { id: HCP9-THM-02, name: 開曲線の混合Hodge構造の重み }
+  - { id: HCP9-PROP-01, name: 二層模型の有理分裂条件 }
+canonical_examples: [重み1と2の三次元模型, 射影直線の穿孔と対数的1形式, 穿孔楕円曲線, 非分裂の二層模型]
+problem_patterns: [HCP9-A1, HCP9-A2, HCP9-A3, HCP9-A4, HCP9-B1, HCP9-B2, HCP9-B3, HCP9-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
