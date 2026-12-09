@@ -2,7 +2,7 @@ id: RFL9
 title: "3次元曲率作用素とHamilton–Ivey pinching I"
 volume: foundations
 status: supplementary
-prerequisites: [RFL3, RFL7, RFL8, RCG1, F0-00F1]
+prerequisites: [RFL1, RFL3, RFL7, RFL8, RCG1, F0-00F1]
 official_scope: []
 learning_objectives:
   - 断面曲率尺度と2倍尺度の違いを確認し固有値とRicciの対応を計算できる
