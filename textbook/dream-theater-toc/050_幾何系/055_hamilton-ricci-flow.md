@@ -9,3 +9,4 @@
 6. [RFL6 短時間存在と一意性：準線形放物系の入力と復元](textbook/volumes/dream_thater/幾何系/RFL/RFL6/index.md)
 7. [RFL7 スカラー最大値原理・曲率下限](textbook/volumes/dream_thater/幾何系/RFL/RFL7/index.md)
 8. [RFL8 テンソル最大値原理・不変凸錐](textbook/volumes/dream_thater/幾何系/RFL/RFL8/index.md)
+9. [RFL9 3次元曲率作用素とHamilton–Ivey pinching I](textbook/volumes/dream_thater/幾何系/RFL/RFL9/index.md)
