@@ -10,3 +10,4 @@
 7. [BSD7 Néron微分・実周期・複素周期・積分の規格化](textbook/volumes/dream_thater/代数系/BSD/BSD7/index.md)
 8. [BSD8 Tate module・Weil pairing・局所Galois表現](textbook/volumes/dream_thater/代数系/BSD/BSD8/index.md)
 9. [BSD9 有限Selmerの具体計算・2-descentの局所条件](textbook/volumes/dream_thater/代数系/BSD/BSD9/index.md)
+10. [BSD10 Sha・Cassels–Tate双対・有限性と非退化性を区別](textbook/volumes/dream_thater/代数系/BSD/BSD10/index.md)
