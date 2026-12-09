@@ -2,7 +2,7 @@ id: RFL8
 title: "テンソル最大値原理・不変凸錐"
 volume: foundations
 status: supplementary
-prerequisites: [RFL3, RFL7]
+prerequisites: [RFL3, RFL7, GEO14, F0-00F1, LA3E]
 official_scope: []
 learning_objectives:
   - 平行移動で保存されるファイバー凸集合と法線条件を定義し具体例で判定できる
