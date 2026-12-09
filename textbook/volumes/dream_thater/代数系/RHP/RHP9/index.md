@@ -138,7 +138,11 @@ g''(z)-g''(0)=x(z):=\wp_\Lambda(z+t)-\wp_\Lambda(t).
 $$
 これは複素側の恒等式である。$p$ 進側へ移すときは係数体と埋め込みを指定する必要がある。複素側の恒等式を係数体の埋め込みで移す場合は形式微分も係数ごとに移る。単に複素数として収束することから $p$ 進整係数性は従わない。
 
-以下では固定版の可読Lean証明で扱うCM格子の局所入力を明示して議論する。そこでは $K=\mathbb Q(\sqrt{-d})$、$d$ は $7\bmod 8$ の素数、$t$ は指定された二分点で、$\wp''(t)=2$ に規格化される。以下では格子の添字を省略し、$a_1$ は $a_1^2=12\wp(t)$ を満たす定数として選び、$y=(\wp'(z+t)-a_1x)/2$ とする。二分点は [半周期における $\wp'$ の零点](../../../解析系/CA/CA9/index.md#thm-ca9-half-period-critical-points) なので $\wp'(t)=0$ である。従って $x(0)=x'(0)=0$、規格化から $x''(0)=2$ であり、$y(0)=0$、
+以下では固定版の可読Lean証明で扱うCM格子の局所入力を明示して議論する。そこでは $K=\mathbb Q(\sqrt{-d})$、$d$ は $7\bmod 8$ の素数、$t$ は指定された二分点で、$\wp''(t)=2$ に規格化される。
+
+以下では格子の添字を省略し、$a_1$ は $a_1^2=12\wp(t)$ を満たす定数として選び、$y=(\wp'(z+t)-a_1x)/2$ とする。
+
+二分点は [半周期における $\wp'$ の零点](../../../解析系/CA/CA9/index.md#thm-ca9-half-period-critical-points) なので $\wp'(t)=0$ である。従って $x(0)=x'(0)=0$、規格化から $x''(0)=2$ であり、$y(0)=0$、
 
 $$
 y'(0)=\frac{\wp''(t)-a_1x'(0)}2=1
@@ -322,9 +326,32 @@ $$
 =\sum_{a,b}\left(\sum_jm_ju_{ja}\overline{u_{jb}}\right)z_a^{p^e}z_b
 =\sum_a z_a^{p^e+1}.
 $$
-ここではFrobeniusの加法性を使った。複数埋め込みをもつ場合には $e$ による相手の埋め込みの置換も含めた同種の係数合同が必要となる。上の一埋め込みの場合の行列恒等式だけでは、それを保証しない。またこの等式は $\mathbb F_q$ 上の計算である。分岐した付値環では剰余体上の零が必ずしも $p\mathcal O$ に属することを意味しない。例えば $\mathcal O$ が $p$ の平方根を含むなら $v(\sqrt p)=1/2$ で、剰余体では零だが法 $p$ では零ではない。以下の定理では法 $p$ の合同そのものを仮定する。
+ここではFrobeniusの加法性を使った。複数埋め込みをもつ場合には $e$ による相手の埋め込みの置換も含めた同種の係数合同が必要となる。上の一埋め込みの場合の行列恒等式だけでは、それを保証しない。
 
-方向制限とは、$l$ 個の変数 $\boldsymbol w=(w_1,\ldots,w_l)^{\mathsf T}$ から $m$ 個の変数 $\boldsymbol z$ への線形代入 $\boldsymbol z=B\boldsymbol w$ である。$M_{m\times l}(\mathcal O)$ は $\mathcal O$ 係数の $m$ 行 $l$ 列行列全体を表し、$z_a=\sum_{i=1}^l B_{ai}w_i$ となる。この代入で消失を判定した後、[形式的Taylorジェット](../RHP7/index.md#def-rhp7-jet) の係数と微分の対応を利用する。多重指数 $\alpha$ は非負整数の $l$ 組で、$\boldsymbol w^\alpha=\prod_i w_i^{\alpha_i}$、$\partial_{\boldsymbol w}^{\alpha}=\prod_i(\partial/\partial w_i)^{\alpha_i}$ と書く。各偏微分では他の変数を固定し、最後に全変数を0とする。
+またこの等式は $\mathbb F_q$ 上の計算である。分岐した付値環では剰余体上の零が必ずしも $p\mathcal O$ に属することを意味しない。例えば $\mathcal O$ が $p$ の平方根を含むなら
+
+$$
+v(\sqrt p)=1/2
+$$
+
+であり、剰余体では零だが法 $p$ では零ではない。以下の定理では法 $p$ の合同そのものを仮定する。
+
+方向制限とは、$l$ 個の変数 $\boldsymbol w=(w_1,\ldots,w_l)^{\mathsf T}$ から $m$ 個の変数 $\boldsymbol z$ への線形代入 $\boldsymbol z=B\boldsymbol w$ である。$M_{m\times l}(\mathcal O)$ は $\mathcal O$ 係数の $m$ 行 $l$ 列行列全体を表す。行列の積を成分で書くと
+
+$$
+z_a=\sum_{i=1}^l B_{ai}w_i
+$$
+
+となる。この代入で消失を判定した後、[形式的Taylorジェット](../RHP7/index.md#def-rhp7-jet) の係数と微分の対応を利用する。多重指数 $\alpha$ は非負整数の $l$ 組である。対応する単項式と微分演算子を
+
+$$
+\boldsymbol w^\alpha=\prod_{i=1}^l w_i^{\alpha_i},
+\qquad
+\partial_{\boldsymbol w}^{\alpha}
+=\prod_{i=1}^l(\partial/\partial w_i)^{\alpha_i}
+$$
+
+と書く。各偏微分では他の変数を固定し、最後に全変数を0とする。
 
 <a id="thm-rhp9-local-vanishing"></a>
 
@@ -525,7 +552,21 @@ $$
 - ID: RHP9-C1
 
 <!-- solution-start -->
-**詳細解答。** $B(w_1,w_2)^{\mathsf T}=(w_1,2w_1,w_2)^{\mathsf T}$ だから、[B3の方向制限の計算](#ex-rhp9-b3) により $1+2^{5^e+1}\equiv0\pmod5$。すべての指数部の還元が消える。$v(c_\varpi)=-3/4$ で $U(B\boldsymbol w)$ は5の倍数だから、指数の中身の係数は付値 $1/4$ 以上である。[階乗の素数付値公式](../RHP5/index.md#thm-rhp5-binomial-valuation) より $v(n!)\le n/4$ なので指数級数は整係数、$W(B\boldsymbol w)$ も整係数である。従って $f(B\boldsymbol w)$ の $(26,5)$ 次係数 $a$ は $v(a)\ge-(26+5)/24=-31/24$。
+**詳細解答。** 行列による変数代入は
+
+$$
+B(w_1,w_2)^{\mathsf T}=(w_1,2w_1,w_2)^{\mathsf T}
+$$
+
+である。[B3の方向制限の計算](#ex-rhp9-b3) により $1+2^{5^e+1}\equiv0\pmod5$。すべての指数部の還元が消える。
+
+$v(c_\varpi)=-3/4$ で $U(B\boldsymbol w)$ は5の倍数だから、指数の中身の係数は付値 $1/4$ 以上である。[階乗の素数付値公式](../RHP5/index.md#thm-rhp5-binomial-valuation) より $v(n!)\le n/4$ なので指数級数は整係数、$W(B\boldsymbol w)$ も整係数である。従って $f(B\boldsymbol w)$ の $(26,5)$ 次係数 $a$ は
+
+$$
+v(a)\ge-(26+5)/24=-31/24
+$$
+
+を満たす。
 
 階乗で直接計算すると $v(26!)=\lfloor26/5\rfloor+\lfloor26/25\rfloor=5+1=6$、$v(5!)=1$。[形式的Taylorジェットの係数表示](../RHP7/index.md#def-rhp7-jet) より、ジェットは $26!5!a$ だから $v(26!5!a)\ge7-31/24=137/24$。
 
