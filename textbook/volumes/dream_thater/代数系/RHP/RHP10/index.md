@@ -10,7 +10,7 @@
 
 $V=\mathbb C^d$ とし、$H$ は正定値Hermitian形式で第一変数を線形とする。例えば $H(z,w)=\sum_i z_i\bar w_i$ である。これは [CM数体上のHermitian空間](../RHP7/index.md#def-rhp7-cm-hermitian) の複素埋め込みで現れる形式である。虚部 $E_H=\operatorname{Im}H$ は実双線形で、$H(w,z)=\overline{H(z,w)}$ より交代形式となる。$E_H(z,w)=0$ が全ての $w$ について成立すれば $w=iz$ を入れて $H(z,z)=0$、従って $z=0$ である。
 
-正則関数とは複素微分可能な関数であり、ここでは $V$ 全体で正則な関数を扱う。単純な平行移動に指数因子を掛けると、合成が交代形式に支配される。
+ここでは $V$ 全体で正則な関数（各点の近傍で収束する複素多変数冪級数をもつ関数）を扱う。単純な平行移動に指数因子を掛けると、合成が交代形式に支配される。
 
 <a id="def-rhp10-fock-translation"></a>
 
@@ -223,7 +223,7 @@ $$
 
 $p=3,a=1$ なら $\widehat{\mathbf1_{3\mathbb Z_3}}$ の値は $1/3$ または0であり、もとの関数の値は整数でもFourier変換はそうならない。さらに二回変換すると $p^{-a}p^a\mathbf1_L=\mathbf1_L$ で、自己双対規格化が効いている。
 
-低ランクのPoisson計算として実変数のGauss関数 $f_t(x)=e^{-\pi tx^2}$ ($t>0$) を使う。[有理基本変換に対するtheta和の不変性](../../AFR/AFR19/index.md#thm-afr19-rational-invariance) と [複素theta級数の基本変換](../../AFR/AFR19/index.md#thm-afr19-theta) の背景にある計算を格子 $b\mathbb Z$ ($b>0$) に対して行う。標準Fourier変換で $\widehat f_t(y)=t^{-1/2}e^{-\pi y^2/t}$。Poisson和公式を $g(x)=f_t(bx)$ に適用する。積分で $u=bx$ と置くと $\widehat g(y)=b^{-1}\widehat f_t(y/b)$ なので
+低ランクのPoisson計算として実変数のGauss関数 $f_t(x)=e^{-\pi tx^2}$ ($t>0$) を使う。[有理基本変換に対するtheta和の不変性](../../AFR/AFR19/index.md#thm-afr19-rational-invariance) と [複素theta級数の基本変換](../../AFR/AFR19/index.md#thm-afr19-theta) の背景にある計算を格子 $b\mathbb Z$ ($b>0$) に対して行う。標準Fourier変換で $\widehat f_t(y)=t^{-1/2}e^{-\pi y^2/t}$。[theta変換の証明](../../../解析系/CA/CA12/index.md#thm-ca12-theta-transformation) で用いた実Poisson和公式を $g(x)=f_t(bx)$ に適用する。積分で $u=bx$ と置くと $\widehat g(y)=b^{-1}\widehat f_t(y/b)$ なので
 
 $$
 \sum_{k\in\mathbb Z} e^{-\pi tb^2k^2}
@@ -240,7 +240,20 @@ $$
 \theta[\Xi]=\sum_{x\in M^A/(M^A\cap M^B)}\Xi(x)\theta[c,x].
 $$
 
-各 $\theta[c,x]$ は移送した基底ベクトルのHeisenberg移動と位相補正で作る。§7 の式 datumkernel と stepkernel では、後者のTaylorジェットを取り、指標・枠・行列式因子を掛けて写像の成分を作る。有限和であることは収束を保証するが、規格化後の係数の整数性を保証しない。
+具体的に $A,B$ を $M^A,M^B$ の複素側の像とし、$\Lambda$ を基準の格子、$e\in\Theta(\Lambda,\alpha)$ をその基底ベクトルとする。三つの格子上の半指標が共通部分で一致すると仮定する。固定稿の規格化では
+
+$
+G_c=\frac{\sum_{y\in B/(\Lambda\cap B)}\alpha(y)U_ye}
+{[\Lambda\cap A:\Lambda\cap A\cap B]}.
+$
+
+分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子なので $G_c\in\Theta(B,\alpha)$ となる。$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$m\in A\cap B$ なら半指標付き作用 $A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。半指標の条件に $x,-x$ を入れると $\alpha(-x)=\alpha(x)$ となるため、
+
+$
+\theta[c,x+m]=A_{-x}A_{-m}G_c=A_{-x}G_c=\theta[c,x].
+$
+
+従って周期的な係数 $\Xi$ と組み合わせた和は代表元に依存しない。分母は正の整数だが $p$ の倍数になり得るため、規格化後の付値は分子の整数性だけでは決まらない。§7 の式 datumkernel と stepkernel では、後者のTaylorジェットを取り、指標・枠・行列式因子を掛けて写像の成分を作る。有限和であることは収束を保証するが、規格化後の係数の整数性を保証しない。
 
 局所側で、[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を $v(p)=1$ とする。付値環を $\mathcal O=\{a:v(a)\ge0\}$ と書く。$v(0)=+\infty$ とする。多変数形式級数に対する条件は係数ごとに判定する。
 
@@ -300,7 +313,9 @@ $$
 交差項は $h(f+f'/2,f-f'/2)=-1/2+1/2=0$。従って $h(e_2,e_2)=-\kappa\sigma(\kappa)=1$ となる。基底の変換行列は $\begin{pmatrix}1&\kappa\\1/2&-\kappa/2\end{pmatrix}$ で、その行列式は $-\kappa$。$2$ は単元であり、逆行列も $R$ 係数を持つので同じ格子を張る。
 <!-- proof-end -->
 
-例えば $p=3$ で $R=\mathbb Z_3[i]$、$\sigma(i)=-i$ とする。$u^2=-2$ を満たす $u\in\mathbb Z_3$ は $u=1\bmod3$ からHenselの補題で得られる（導関数 $2u$ が単元）。$\kappa=u+i$ ならノルムは $u^2+1=-1$ で、命題の条件を満たす。一般の不分岐二次拡大でノルム写像が単元上全射となることを固定稿は用いるが、命題では $\kappa$ の存在を仮定として明記した。
+例えば $p=3$ で $R=\mathbb Z_3[i]$、$\sigma(i)=-i$ とする。$u^2=-2$ を満たす $u\in\mathbb Z_3$ は $u=1\bmod3$ から以下の持ち上げで得られる。$u_n^2+2\equiv0\pmod{3^n}$ と $u_n\equiv1\pmod3$ を満たす $u_n$ に対し $u_{n+1}=u_n+3^nt$ と置く。$u_{n+1}^2+2$ を $3^n$ で割って法3で見ると $(u_n^2+2)/3^n+2u_nt$ である。$2u_n$ は法3で可逆なので $t\in\{0,1,2\}$ を一意に選べる。$u_1=1$ からの互換列の極限 $u$ は $u^2+2=0$ を満たす。$\kappa=u+i$ ならノルムは $u^2+1=-1$ で、命題の条件を満たす。一般の不分岐二次拡大でノルム写像が単元上全射となることを固定稿は用いるが、命題では $\kappa$ の存在を仮定として明記した。
+
+固定稿 §8 の orthint では、代数的Taylor係数をもつtheta関数 $G$ を正規直交座標に移し、指数で補正した級数を $\Psi_G$ と書く。その二つの独立な変数組での積を、有限個の整係数級数の線形結合として表す段階がある。ここで各係数を $a_\mu$ とし、有限個の線形結合係数の付値の下界を $b$ とすると、積の係数 $a_\mu a_\nu$ は付値 $b$ 以上である。特に $\nu=\mu$ を取れば $2v(a_\mu)\ge b$ であるから、$v(a_\mu)\ge b/2$ が全ての $\mu$ に成立する。例えば $b=-6$ なら全係数の付値は $-3$ 以上となる。この段階では有限線形結合を実際に構成するtheta関数の張り合わせと一変数整係数化を入力とする。
 
 固定稿 §8 の kernel law はこの基底変換を、[高さ2の対数モデル](../RHP9/index.md#thm-rhp9-lt-model) と両立する形式座標の変換に適用する。ここで $T_i$ を定数項0の整係数級数、$A=\sum_i\Upsilon(T_i)$ を正規直交座標の指数部、$B=\sum_e\beta(x_e,y_e)$ を双曲座標の指数部とする。$\Upsilon,\beta$ は定数項0の形式級数で、具体的なCM構成は引用文献の入力である。
 
@@ -308,7 +323,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（指数補正による核の整数構造の移送）**
-> 標数零の付値体 $C$ の付値環を $\mathcal O$ とし、$T=(T_1,\ldots,T_n)$ は変数 $X$ の定数項零の整係数級数の組とする。$A,B\in C[[X]]$ は定数項零とする。核 $\Theta\in C[[X]]$ について
+> 標数零の付値体 $C$ の付値環を $\mathcal O$ とする。$T_1,\ldots,T_n$ は変数組 $X$ の定数項零の整係数級数とする。$A,B\in C[[X]]$ は定数項零とする。核 $\Theta\in C[[X]]$ について
 
 $$
 c^{-1}e^A\Theta=U_0(T),\quad
@@ -354,7 +369,7 @@ $$
 | [§8 hypplane, kernellaw, kernelclass](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec8_kernel.tex) | 双曲基底の変換と指数補正の導出を再現。orthint、hypshape、ltiso の実際の仮定を一般の級数条件として分離。 |
 | [§11 r1:def:kseries, r1:def:lift](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec11_lifts.tex) | 規格化した核と写像の係数、二つの相殺する $p$ 冪を区別。次講以降で奇数位置と各段の整数構造を扱う。 |
 
-固定稿の kernel law の結論は非零 $c$ と整係数 $U$ の存在であり、全ての核に対してあらかじめ指定した単元 $c$ を与える主張ではない。正規化した核の整数性を反復写像に使う際には、その $c$ の制御と実際のジェットの方向を別途調べる必要がある。ここでの一般模型とLean宣言の逐語対応はまだ確定していない。
+固定稿の kernel law の結論は非零 $c$ と整係数 $U$ の存在であり、全ての核に対してあらかじめ指定した単元 $c$ を与える主張ではない。正規化した核の整数性を反復写像に使う際には、その $c$ の制御と実際のジェットの方向を別途調べる必要がある。ここで用いた一般の級数条件とLean宣言の逐語対応は確定していない。
 
 ## 9. 演習
 
