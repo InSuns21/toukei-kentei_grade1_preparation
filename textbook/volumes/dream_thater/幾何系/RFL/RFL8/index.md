@@ -306,7 +306,7 @@ $$
 
 ## 6. 3次元 Ricci フローへの適用
 
-[Ricci フローの動く正規直交枠における曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature)は拡散と二次反応の和でした。しかし $g(t)$ が変化するため、固定座標の成分にそのままテンソル最大値原理を使うと内積が時間に依存します。
+[Ricci フローの動く正規直交枠における曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature)は拡散と二次反応の和でした。しかし $g(t)$ が変化するため、固定座標の成分にそのまま[Hamilton 型テンソル最大値原理](#thm-rfl8-tensor-maximum)を使うと内積が時間に依存します。
 
 そこで各点の固定接空間に初期内積を入れ、[Ricci フローに沿う正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame)で時間依存の等長写像 $U_t:(T_xM,g(0))\to(T_xM,g(t))$ を作ります。これは初期ベクトル $v$ に対して線形 ODE $\partial_t(U_tv)=\operatorname{Ric}^{\sharp}(U_tv)$ を解いたものです。曲率を評価する四つの入力をすべて $U_t$ で移せば、時間微分は動く枠の微分と一致します。
 
@@ -357,7 +357,7 @@ $$
 
 向きを保つ直交変換 $O$ では組の係数は $O$ の小行列式（余因子）で変わります。
 
-その行列は [余因子行列の恒等式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-adjugate-identity)から $\det(O)O^{-\mathsf T}=O$ です。
+その行列は [余因子行列の基本恒等式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-adjugate-identity)から $\det(O)O^{-\mathsf T}=O$ です。
 
 固有基底の一つを符号反転すれば向きを合わせられ、核の指定方向は符号反転しても二次形式の値が変わりません。
 
