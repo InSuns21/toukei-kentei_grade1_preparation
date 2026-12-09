@@ -1,0 +1,41 @@
+chapter: RHP11
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP10]
+forward_references: []
+concepts:
+  - id: rh-proof-study.position-weight
+    name: "位置別モデル重み"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.cm-hermitian-space]
+  - id: rh-proof-study.minor-lattice
+    name: "小行列式による位置格子"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.position-weight]
+  - id: rh-proof-study.repeat-lift
+    name: "反復theta持ち上げ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.bounded-kernel-series]
+  - id: rh-proof-study.position-edge
+    name: "位置格子の基底独立性と辺の評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.minor-lattice]
+  - id: rh-proof-study.complement-minor
+    name: "逆行列の補小行列式"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.character-valuation
+    name: "段階指標の付値"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.position-weight]
+  - id: rh-proof-study.lift-gain
+    name: "有限類和の利得と鎖の合成"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.repeat-lift]
