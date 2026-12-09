@@ -1,0 +1,46 @@
+chapter: MCR3
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR2, INFO1]
+forward_references: []
+concepts:
+  - id: cryptography.statistical-distance
+    name: "統計距離"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（統計距離）"]
+    aliases: ["全変動距離"]
+  - id: cryptography.distinguishing
+    name: "統計距離の識別特徴付け"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（統計距離の識別特徴付け）"]
+    requires: ["cryptography.statistical-distance", "cryptography.adversary-experiment"]
+  - id: cryptography.distance-contraction
+    name: "統計距離の縮小性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（統計距離の縮小性）"]
+    requires: ["cryptography.statistical-distance"]
+  - id: cryptography.min-entropy
+    name: "最小エントロピー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（最小エントロピー）"]
+  - id: cryptography.collision-probability
+    name: "衝突確率"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（衝突確率）"]
+    requires: [prob.independent-events]
+  - id: cryptography.two-universal
+    name: "2-universal ハッシュ族"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（2-universal ハッシュ族）"]
+  - id: cryptography.leftover-hash
+    name: "leftover hash lemma、有限版"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（leftover hash lemma、有限版）"]
+    requires: ["cryptography.statistical-distance", "cryptography.min-entropy", "cryptography.collision-probability", "cryptography.two-universal"]

@@ -1,0 +1,28 @@
+id: MCR3
+title: "統計距離・最小エントロピー・抽出"
+volume: foundations
+status: supplementary
+prerequisites: [MCR2, INFO1]
+official_scope: []
+learning_objectives:
+  - 統計距離と最大事象確率差および二択の最適成功確率の関係を証明できる
+  - 同じ確率的加工による統計距離の縮小を証明できる
+  - 最小エントロピーと衝突確率を計算し最大点確率による上界を導ける
+  - 2-universal ハッシュ族の衝突条件を有限例で全入力対について確認できる
+  - 有限版 leftover hash lemma を二乗和と衝突確率から証明し出力長と誤差を評価できる
+  - 種を含む分布と周辺分布を区別し独立性の必要性を説明できる
+definitions:
+  - { id: MCR3-DEF-01, name: "統計距離" }
+  - { id: MCR3-DEF-02, name: "最小エントロピー" }
+  - { id: MCR3-DEF-03, name: "衝突確率" }
+  - { id: MCR3-DEF-04, name: "2-universal ハッシュ族" }
+theorems:
+  - { id: MCR3-THM-01, name: "統計距離の識別特徴付け" }
+  - { id: MCR3-THM-02, name: "統計距離の縮小性" }
+  - { id: MCR3-THM-03, name: "leftover hash lemma、有限版" }
+canonical_examples: [三点分布の識別, 偏った有限乱数源, ビット内積ハッシュ, 種と入力の依存反例]
+problem_patterns: [MCR3-A01, MCR3-A02, MCR3-A03, MCR3-A04, MCR3-B01, MCR3-B02, MCR3-B03, MCR3-B04, MCR3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
