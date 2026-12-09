@@ -1,0 +1,46 @@
+chapter: RHP12
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP11, RHP7]
+forward_references: []
+concepts:
+  - id: rh-proof-study.local-chain
+    name: "局所鎖データ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.repeat-lift]
+  - id: rh-proof-study.entry-bound
+    name: "局所鎖の核成分下界"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.local-chain]
+  - id: rh-proof-study.entry-to-lift
+    name: "核成分下界から一段の整除性"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.entry-bound]
+  - id: rh-proof-study.orbit-data
+    name: "局所鎖の軌道別利得と交換データ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.entry-bound]
+  - id: rh-proof-study.orbit-product
+    name: "軌道別作用素積の利得"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.orbit-data, rh-proof-study.entry-to-lift]
+  - id: rh-proof-study.chain-gain
+    name: "軌道別改善による鎖の整除性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.orbit-product]
+  - id: rh-proof-study.commutation-inversion
+    name: "一段交換式の反復と係数反転"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.local-chain]
+  - id: rh-proof-study.period-transfer
+    name: "局所鎖の周期付値への移送"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.chain-gain, rh-proof-study.evaluation-descent]

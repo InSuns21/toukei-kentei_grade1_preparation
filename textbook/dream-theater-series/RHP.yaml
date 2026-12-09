@@ -51,8 +51,8 @@ chapters:
     title: "奇数位置と反復theta lift"
   - id: RHP12
     path: textbook/volumes/dream_thater/代数系/RHP/RHP12
-    status: planned
-    title: "局所鎖と周期写像の整除性"
+    status: completed
+    title: "局所鎖と保型周期による評価の整除性"
   - id: RHP13
     path: textbook/volumes/dream_thater/代数系/RHP/RHP13
     status: planned
