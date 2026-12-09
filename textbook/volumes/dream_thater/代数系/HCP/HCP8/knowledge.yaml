@@ -1,0 +1,36 @@
+chapter: HCP8
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP7, CYC11]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.griffiths-group
+    name: Griffiths群
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Griffiths群）"]
+    requires: [intersection-theory.cyc-equivalence-chain, intersection-theory.cyc-algebraic-equivalence, intersection-theory.cyc-homological-equivalence]
+  - id: hodge-conjecture.reduced-abel-jacobi
+    name: Abel–Jacobi写像の商への降下
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Abel–Jacobi写像の商への降下）"]
+    requires: [hodge-conjecture.griffiths-group, hodge-conjecture.abel-jacobi-map]
+  - id: hodge-conjecture.normal-function
+    name: 通常関数
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（通常関数）"]
+    requires: [hodge-conjecture.cohomological-jacobian, hodge.hodge-filtration]
+  - id: hodge-conjecture.horizontal-lift-independence
+    name: 通常関数の水平条件の独立性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（通常関数の水平条件の独立性）"]
+    requires: [hodge-conjecture.normal-function]
+  - id: hodge-conjecture.fixed-family-normal-function
+    name: 固定多様体上の滑らかな族の通常関数
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（固定多様体上の滑らかな族の通常関数）"]
+    requires: [hodge-conjecture.horizontal-lift-independence, hodge-conjecture.abel-jacobi-map, hodge-conjecture.cohomological-jacobian, hodge.kahler-hodge-decomposition, atop.poincare-duality]
