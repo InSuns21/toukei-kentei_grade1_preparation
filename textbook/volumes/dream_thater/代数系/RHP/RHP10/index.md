@@ -70,7 +70,7 @@ $x,y$ を交換すると虚部の符号が変わるから交換因子が得ら�
 
 ## 3. 格子上の位相を打ち消す
 
-$V$ の実次元を $2d$ とし、その実基底の整数係数結合全体を格子 $\Lambda$ とする。交代形式での双対格子は $E_H(x,\Lambda)\subset\mathbb Z$ となる $x$ 全体である。これはHermitian形式そのもので取る双対とは異なる。自己双対なら $E_H(\Lambda,\Lambda)\subset\mathbb Z$ となるので、交換因子は1になる。しかし積の因子には符号が残る。これを補正する関数を導入する。
+$V$ の実次元を $2d$ とし、その実基底の整数係数結合全体を格子 $\Lambda$ とする。交代形式 $E_H$ に関する格子の双対は $E_H(x,\Lambda)\subset\mathbb Z$ となる $x$ 全体である。これはHermitian形式そのもので取る双対とは異なる。自己双対なら $E_H(\Lambda,\Lambda)\subset\mathbb Z$ となるので、交換因子は1になる。しかし積の因子には符号が残る。これを補正する関数を導入する。
 
 <a id="def-rhp10-semicharacter"></a>
 
@@ -114,7 +114,14 @@ $$
 G(z+i)=e^{-\pi iz+\pi/2}G(z).
 $$
 
-よって $U_1G=U_iG=G$。格子上で $A_x=\alpha(x)U_x$ とすると [積公式](#prop-rhp10-fock-product) より $A_xA_y=A_{x+y}$。したがって基底の二つの条件で全格子の条件が従う。
+よって $U_1G=U_iG=G$。格子上で $A_x=\alpha(x)U_x$ と置く。[Fock移動の積と交換因子](#prop-rhp10-fock-product) を適用すると、
+
+$
+A_xA_y=\alpha(x)\alpha(y)e^{-\pi iE_H(x,y)}U_{x+y}
+=\alpha(x+y)U_{x+y}=A_{x+y}.
+$
+
+ここで $E_H(x,y)$ は整数なので二つの符号 $e^{\pm\pi iE_H(x,y)}$ は等しい。したがって基底の二つの条件で全格子の条件が従う。
 <!-- definition-example-end -->
 
 固定稿で定める許容格子について $\Theta$ が一次元であること（W1）は深い外部入力である。上の例は非零元を具体的に作るが、一般の一次元性の証明ではない。
@@ -192,7 +199,7 @@ $R$ は $\Lambda_2/L$ と $R\Lambda_2/RL$ の全単射を与えるので指数�
 
 <!-- formal-statement-start -->
 > **定理（局所格子のFourier変換と測度因子）**
-> 上記の $\psi,dx$ に関し $a\in\mathbb Z$、$L=p^a\mathbb Z_p$ とする。Fourier変換の符号を負とすると
+> $\psi$ を $\mathbb Q_p$ 上の連続加法指標で、$\mathbb Z_p$ 上で自明、$p^{-1}\mathbb Z_p$ 上で非自明なものとする。$dx$ は $\operatorname{vol}(\mathbb Z_p)=1$ のHaar測度とする。整数 $a$ に対し $L=p^a\mathbb Z_p$ とする。Fourier変換の符号を負とすると
 
 $$
 \widehat{\mathbf1_L}(y)
@@ -358,7 +365,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$T_i(0)=0$ なので固定全次数 $m$ の係数には $U_0$ の全次数 $m$ 以下の有限個の項しか寄与しない。各項は整係数の積と和であるから $U_0(T)\in\mathcal O[[X]]$。指数関数も定数項零の級数への代入として各係数が有限和となる。可換環の形式指数の積公式を用いて
+$T_i(0)=0$ なので固定全次数 $m$ の係数には $U_0$ の全次数 $m$ 以下の有限個の項しか寄与しない。各項は整係数の積と和であるから $U_0(T)\in\mathcal O[[X]]$。指数関数も定数項零の級数への代入として各係数が有限和となる。形式指数の積を展開すると、各全次数で有限個の項しか寄与しないため、二項展開により
+
+$
+e^Pe^Q=\sum_{n\ge0}\sum_{k=0}^{n}\frac{P^kQ^{n-k}}{k!(n-k)!}
+=\sum_{n\ge0}\frac{(P+Q)^n}{n!}
+$
+
+となる（$P,Q$ は定数項零）。これを $P=B-A,Q=A$ に適用して
 
 $$
 c^{-1}e^B\Theta=e^{B-A}(c^{-1}e^A\Theta)
