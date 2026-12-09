@@ -1,0 +1,26 @@
+id: "RHP11"
+title: "奇数位置と反復theta lift"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP10]
+official_scope: []
+learning_objectives:
+  - 偶数位置と奇数位置のモデル重みを構成し位置格子の基底独立性と辺の評価を導く
+  - 逆行列の補小行列式と奇数位置の利得を計算する
+  - 段階指標の付値と行列式規格化の符号を導く
+  - 有限類和の分母と反復による利得を計算し真の核の条件を区別する
+definitions:
+  - { id: RHP11-DEF-01, name: "位置別モデル重み" }
+  - { id: RHP11-DEF-02, name: "小行列式による位置格子" }
+  - { id: RHP11-DEF-03, name: "反復theta持ち上げ" }
+theorems:
+  - { id: RHP11-THM-01, name: "位置格子の基底独立性と辺の評価" }
+  - { id: RHP11-PROP-01, name: "逆行列の補小行列式" }
+  - { id: RHP11-PROP-02, name: "段階指標の付値" }
+  - { id: RHP11-THM-02, name: "有限類和の利得と鎖の合成" }
+canonical_examples: ["双対重みと辺の尺度", "補小行列式の指数", "三段の鎖の利得"]
+problem_patterns: [RHP11-A1, RHP11-A2, RHP11-A3, RHP11-A4, RHP11-B1, RHP11-B2, RHP11-B3, RHP11-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
