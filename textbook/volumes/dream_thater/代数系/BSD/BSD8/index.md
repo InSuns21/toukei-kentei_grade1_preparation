@@ -2,19 +2,19 @@
 
 ## 1. 有限位数点を一段ずつつなぐ
 
-有限体上の点数は [EC7](../../EC/EC7/index.md) で数えました。今回は点数を作る Frobenius を、二次元の行列として読む方法を作ります。一つの素数の冪で消える点だけでは整数のトレースを復元できませんが、全ての冪を矛盾なくつなげれば進整数の行列が得られます。
+有限体上の点数は [EC7の有理点とFrobenius固定点](../../EC/EC7/index.md#thm-ec7-fixed-points) で数えました。今回は点数を作る Frobenius を、二次元の行列として読む方法を作ります。一つの素数の冪で消える点だけでは整数のトレースを復元できませんが、全ての冪を矛盾なくつなげれば$\ell$ 進整数の行列が得られます。
 
-体 $K$（標数0も許す）の標数と異なる素数 $\ell$ を固定し、分離閉包を $K^{\mathrm{sep}}$ とします。楕円曲線 $E/K$ の原点を $O$ とします。[n-torsion](../../EC/EC4/index.md#def-ec4-torsion) の定義により
+体 $K$（標数0も許す）の標数と異なる素数 $\ell$ を固定し、分離閉包を $K^{\mathrm{sep}}$ とします。楕円曲線 $E/K$ の原点を $O$、点 $P$ の整数 $m$ 倍を $[m]P$ と書きます。$n$ は1以上の整数です。[n-torsion](../../EC/EC4/index.md#def-ec4-torsion) の定義により
 
 $$
 E[\ell^n]=\{P\in E(K^{\mathrm{sep}}):[\ell^n]P=O\}.
 $$
 
-以降、整数倍を $[m]$ と書きます。[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure) より、この群は $(\mathbb Z/\ell^n\mathbb Z)^2$ と同型です。標数と互いに素な倍数写像は分離的なので、代数閉包で得られる点は分離閉包内にあります。
+[標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure) より、この群は $(\mathbb Z/\ell^n\mathbb Z)^2$ と同型です。標数と互いに素な倍数写像は [倍数写像の次数と分離性](../../EC/EC4/index.md#thm-ec4-multiplication-degree) により分離的で、各ねじれ点の座標は分離閉包内にあります。
 
 $n+1$ 段の点を $\ell$ 倍すると $n$ 段の点になります。実際、$[\ell^n]([\ell]P)=[\ell^{n+1}]P=O$ です。この写像の核は $E[\ell]$ で位数 $\ell^2$ なので、像の位数は $\ell^{2(n+1)}/\ell^2=\ell^{2n}$。従って像は $E[\ell^n]$ 全体です。
 
-各段を独立に選ぶのでなく、前の段へ戻る条件を課します。係数環 $\mathbb Z_\ell$ は [進整数の有限商](../../IWA/IWA1/index.md#prop-iwa1-residue-quotients) と同じく、互換な剰余類の列として扱います。
+各段を独立に選ぶのでなく、前の段へ戻る条件を課します。この互換な列全体を逆極限（記号 $\varprojlim$）と呼びます。係数環 $\mathbb Z_\ell$ は [進整数の有限商](../../IWA/IWA1/index.md#prop-iwa1-residue-quotients) と同じく、$a_{n+1}\equiv a_n\pmod{\ell^n}$ を満たす互換な剰余類 $a_n\in\mathbb Z/\ell^n\mathbb Z$ の列として扱います。整数倍が各段で定まるため、これらの係数列で点の列に作用できます。
 
 <a id="def-bsd8-tate-module"></a>
 
@@ -27,10 +27,17 @@ T_\ell E=\varprojlim_{n\ge1} E[\ell^n]
 =\{(P_n)_{n\ge1}:P_n\in E[\ell^n],\ [\ell]P_{n+1}=P_n\}
 $$
 
-> と定める。遷移写像は倍数写像 $[\ell]$ とする。加法は成分ごと、$\mathbb Z_\ell$ の元 $a=(a_n)_n$ の作用は $a(P_n)_n=([a_n]P_n)_n$ とする。
+> と定める。ここで $E[\ell^n]$ は $K^{\mathrm{sep}}$ 上の点からなる。遷移写像は倍数写像 $[\ell]$ とする。加法は成分ごと、$\mathbb Z_\ell$ の元 $a=(a_n)_n$ の作用は $a(P_n)_n=([a_n]P_n)_n$ とする。
 <!-- formal-statement-end -->
 
-作用が定義できるのは、$a_{n+1}\equiv a_n\pmod{\ell^n}$ と $[\ell]P_{n+1}=P_n$ により $[\ell][a_{n+1}]P_{n+1}=[a_n]P_n$ となるからです。位相は各有限段を離散とした積位相の部分位相とし、有限個の成分を固定する条件で近傍を作ります。
+作用が定義できるのは、剰余類の代表を変えても $[\ell^n]P_n=O$ なので $[a_n]P_n$ が変わらず、また
+
+$$
+[\ell][a_{n+1}]P_{n+1}
+=[a_{n+1}]P_n=[a_n]P_n
+$$
+
+となるからです。最後の等号に $a_{n+1}\equiv a_n\pmod{\ell^n}$ を使いました。加法や係数の積についての加群の公理は各段の整数倍の公理から成分ごとに従います。位相は各有限段を離散とした積位相の部分位相とし、有限個の成分を固定する条件で近傍を作ります。
 
 <!-- definition-example-start: def-bsd8-tate-module -->
 **定義の確認**。複素格子 $\Lambda=\mathbb Z+i\mathbb Z$ に対応する曲線を考えます。[複素一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で $E(\mathbb C)=\mathbb C/\Lambda$ と表示します。
@@ -87,7 +94,13 @@ $$
 
 $G_K=\operatorname{Gal}(K^{\mathrm{sep}}/K)$ は点の座標に作用します。曲線の方程式と群則は $K$ 上で定義されているので、$\sigma(P+Q)=\sigma P+\sigma Q$、$\sigma O=O$ です。従って各 $E[\ell^n]$ を保ちます。
 
-有限段では [離散連続Galois加群](../../GCO/GCO1/index.md#def-gco1-discrete-module) として扱えます。全点の座標を生成する有限分離拡大を取れば、これらの点を同時に固定する開部分群が得られます。次にその有限段の作用を互換に並べます。
+有限段では [離散連続Galois加群](../../GCO/GCO1/index.md#def-gco1-discrete-module) として扱えます。全点の座標を生成する有限分離拡大を取れば、これらの点を同時に固定する開部分群が得られます。次にその有限段の作用を互換に並べます。[Tate加群の階数と有限商](#thm-bsd8-tate-rank) により互換基底 $U,V$ を一組固定できます。$\sigma U=aU+cV,\ \sigma V=bU+dV$ と書けば、任意の係数 $x,y\in\mathbb Z_\ell$ に対し
+
+$$
+\sigma(xU+yV)=(ax+by)U+(cx+dy)V.
+$$
+
+従って作用を係数列で表す行列は $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ です。逆の作用 $\sigma^{-1}$ も同じ係数環上で表せるので、行列は可逆です。可逆な二行二列の行列全体を $\operatorname{GL}_2(\mathbb Z_\ell)$ と書き、有限段への還元で位相を定めます。
 
 <a id="def-bsd8-galois-representation"></a>
 
@@ -108,7 +121,7 @@ $$
 > と呼ぶ。行列は基底ベクトルの像を列に並べる約束とする。
 <!-- formal-statement-end -->
 
-$\sigma[\ell]P=[\ell]\sigma P$ なので作用後も互換列です。$\sigma^{-1}$ が逆写像を与え、加法と進整数作用を保ちます。各段の行列は次の段を法 $\ell^n$ で還元した行列に一致するため、有限段の核が開であることから逆極限の作用も連続です。基底を変えれば全行列が同時に共役変換され、トレースと行列式は変わりません。
+$\sigma[\ell]P=[\ell]\sigma P$ なので作用後も互換列です。$\sigma^{-1}$ が逆写像を与え、加法と進整数作用を保ちます。任意の互換列に対し $\sigma(\tau P_n)=(\sigma\tau)P_n$ なので $\rho_{E,\ell}(\sigma\tau)=\rho_{E,\ell}(\sigma)\rho_{E,\ell}(\tau)$ です。各段の行列は次の段を法 $\ell^n$ で還元した行列に一致するため、有限段の核が開であることから逆極限の作用も連続です。基底を変えれば全行列が同時に共役変換され、トレースと行列式は変わりません。
 
 <!-- definition-example-start: def-bsd8-galois-representation -->
 **定義の確認**。先ほどの複素格子の曲線を実数上で取り、複素共役が $z+\Lambda\mapsto\bar z+\Lambda$ となる一様化を使います。$U_n=1/2^n+\Lambda,\ V_n=i/2^n+\Lambda$ なら共役は $U_n$ を固定し、$V_n$ を $-V_n$ に写します。両方とも遷移条件を保つので全段に同時に作用します。従って複素共役の行列は $\operatorname{diag}(1,-1)$ で、その二乗は恒等行列、逆行列も自身です。有限段では係数を法 $2^n$ で還元します。$G_{\mathbb R}$ は二元の有限離散群なので連続性も満たします。
@@ -128,7 +141,16 @@ $$
 
 以下では $m\ge2$、$\operatorname{char}K\nmid m$ とし、必要な因子計算は代数閉包上で行います。分離閉包の自己同型は代数閉包に一意に延長されます。[1のn乗根のGalois加群](../../GCO/GCO4/index.md#def-gco4-roots) と同じく $\mu_m=\{\zeta:\zeta^m=1\}$ と書きます。
 
-$T\in E[m]$ に対し、点因子の差 $D_T=(T)-(O)$ を作ります。[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) より $mD_T$ は主因子です。さらに $[m]^*D_T$ も主因子です。実際、$[m]R=T$ を満たす点 $R$ を一つ取ると、$T$ の逆像は $R+E[m]$、$O$ の逆像は $E[m]$ です。分離的な倍数写像の繊維は全て重複度1であり、二つの点の和の差は $[m^2]R=[m]T=O$ になります。
+[有理関数と位数](../../EC/EC4/index.md#def-ec4-rational-function) の記法を用います。$(P)$ は点 $P$ を係数1で含む因子、$\operatorname{div}(g)$ は非零有理関数 $g$ の零点・極を位数付きで記録した主因子です。$[m]^*$ は点因子を倍数写像 $[m]$ の逆像（重複度付きの和）へ移す引き戻しです。関数の合成について $\operatorname{div}(h\circ[m])=[m]^*\operatorname{div}(h)$ が成り立ちます。局所座標で位数が写像の重複度倍になるためです。
+
+$T\in E[m]$ に対し、点因子の差 $D_T=(T)-(O)$ を作ります。[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) より $mD_T$ は主因子です。さらに $[m]^*D_T$ も主因子です。実際、$[m]R=T$ を満たす点 $R$ を一つ取ると、$T$ の逆像は $R+E[m]$、$O$ の逆像は $E[m]$ です。[倍数写像の次数と分離性](../../EC/EC4/index.md#thm-ec4-multiplication-degree) と [標数とtorsionの構造](../../EC/EC4/index.md#thm-ec4-torsion-structure) により、両繊維は重複度1の $m^2$ 点からなります。実際、平行移動で全ての繊維を移せるので各点の重複度は同じであり、全次数 $m^2$ と点数 $m^2$ が一致します。因子の次数は0で、群則による点の和の差は
+
+$$
+\sum_{A\in E[m]}(R+A)-\sum_{A\in E[m]}A
+=[m^2]R=[m]T=O.
+$$
+
+従って再び [次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) を適用できます。
 
 従って零でない有理関数 $g_T$ を
 
@@ -160,19 +182,36 @@ $$
 $S$ で平行移動しても $[m](X+S)=[m]X$ なので $g_T(X+S)$ と $g_T(X)$ の因子は同じです。その商は零も極も持たず定数になります。$g_T$ を定数倍しても商は変わりません。$S$ を $m$ 回加えると元の点 $X$ へ戻るため、その定数の $m$ 乗は1です。これで値が $\mu_m$ に入り、定義が選択に依存しないことまで分かりました。
 
 <!-- definition-example-start: def-bsd8-weil-pairing -->
-**定義の確認**。$T=O$ なら $D_O=0$ なので $g_O=1$ を取れ、任意の $S$ に対し $e_m(S,O)=1\in\mu_m$ です。非自明な例として $E:y^2=x^3-x$、$m=2$、$T=(0,0)$ を取ります。点 $X=(x,y)$ の接線の傾きは $s=(3x^2-1)/(2y)$ です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) により $x([2]X)=s^2-2x$ なので
+**定義の確認**。$T=O$ なら $D_O=0$ なので $g_O=1$ を取れ、任意の $S$ に対し $e_m(S,O)=1\in\mu_m$ です。非自明な例として標数0の体 $\mathbb C$ 上で $E:y^2=x^3-x$、$m=2$、$T=(0,0)$ を取ります。$X=(x,y)$ は計算用に動かす曲線上の点で、点の加法 $X+S$ の座標を $(x',y')$ と書きます（プライムは微分ではありません）。$y\ne0$ の一般点で曲線式を $x$ について微分すると $2y\,dy/dx=3x^2-1$ なので、接線の傾きは $s=(3x^2-1)/(2y)$ です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) により $x([2]X)=s^2-2x$ なので
 
 $$
-x([2]X)=\frac{(x^2+1)^2}{4x(x^2-1)}=\left(\frac{x^2+1}{2y}\right)^2.
+x([2]X)
+=\frac{(3x^2-1)^2-8x^2(x^2-1)}{4y^2}
+=\frac{(x^2+1)^2}{4y^2}
+=\left(\frac{x^2+1}{2y}\right)^2.
 $$
 
-$x$ は $T$ で2位の零点（$y$ が局所座標で $x=y^2/(x^2-1)$）、$O$ で2位の極を持つので、因子は $2(T)-2(O)$ です。従って上の平方の等式から $g_T=(x^2+1)/(2y)$ は求める因子を持ちます。$S=(1,0)$ による加法では割線の傾きが $y/(x-1)$ です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の式 $x'=s^2-x-1$、$y'=-y+s(x-x')$ に $s=y/(x-1)$ を代入し、$y^2=x(x-1)(x+1)$ を使うと
+$T$ では曲線式の $x$ 偏微分が非零なので $y$ が局所座標です。$x=y^2/(x^2-1)$ の分母は $T$ で $-1$ となり、$x$ の零点の位数は2です。$x=0$ となる有限点は $T$ だけです。$O$ では [複素一様化の局所座標](../../EC/EC3/index.md#thm-ec3-group-uniformization) の $t=-x/y$ を使い、$x$ は2位の極を持ちます。従って $\operatorname{div}(x)=2D_T$ です。上の平方の等式は曲線の有理関数の恒等式なので
+
+$$
+2\operatorname{div}\left(\frac{x^2+1}{2y}\right)
+=\operatorname{div}(x\circ[2])
+=2[2]^*D_T.
+$$
+
+因子は整数係数の形式和なので2を消去でき、$g_T=(x^2+1)/(2y)$ が [Weilペアリングの定義](#def-bsd8-weil-pairing) の条件を満たすことが確認できます。$S=(1,0)$ による加法では割線の傾きが $y/(x-1)$ です。[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の式 $x'=s^2-x-1$、$y'=-y+s(x-x')$ に $s=y/(x-1)$ を代入し、$y^2=x(x-1)(x+1)$ を使うと
 
 $$
 x'=\frac{x+1}{x-1},\qquad y'=-\frac{2y}{(x-1)^2}.
 $$
 
-よって $g_T(X+S)=-(x^2+1)/(2y)=-g_T(X)$。商は $-1\in\mu_2$ で、例えば $x=2,\ y=\sqrt6$ では両方の値が有限かつ非零です。計算を $g_T$ の定数倍で行っても答えは変わりません。
+実際、$x'=y^2/(x-1)^2-x-1=(x+1)/(x-1)$ であり、$x-x'=(x^2-2x-1)/(x-1)$ を $y'$ に代入すると上の式を得ます。さらに
+
+$$
+g_T(X+S)=
+\frac{(x+1)^2+(x-1)^2}{(x-1)^2}\frac{(x-1)^2}{-4y}
+=-\frac{x^2+1}{2y}=-g_T(X).
+$$商は $-1\in\mu_2$ で、例えば $x=2,\ y=\sqrt6$ では両方の値が有限かつ非零です。計算を $g_T$ の定数倍で行っても答えは変わりません。
 <!-- definition-example-end -->
 
 ここで積を使う双線形性とは、各変数の加法を値の乗法に送る性質です。交代性は $e_m(S,S)=1$、非退化性は全ての $T$ に対し値が1となる $S$ は $O$ だけという性質です。単なる基底依存の行列式と違い、Galois作用は値の根にも作用します。
@@ -220,7 +259,7 @@ $$
 
 となる非零定数 $c$ が存在します。$X$ と $X+S$ での商を取り、$[m](X+S)=[m]X$ を使うと $h$ と $c$ が消え、$e_m(S,T+T')=e_m(S,T)e_m(S,T')$ を得ます。
 
-**非退化性。** まず全ての $S$ に対し $e_m(S,T)=1$ と仮定します。これは $g_T$ が全ての $E[m]$ の平行移動で不変ということです。関数体の拡大 $\bar K(E)/[m]^*\bar K(E)$ は分離次数 $m^2$ で、相異なる $m^2$ 個の平行移動が下の関数体を固定します。従って拡大はGalois拡大であり、固定体は $[m]^*\bar K(E)$ です。$g_T=h\circ[m]$ と書けるので
+**非退化性。** まず全ての $S$ に対し $e_m(S,T)=1$ と仮定します。これは $g_T$ が全ての $E[m]$ の平行移動で不変ということです。代数閉包を $\bar K$ と書きます。[倍数写像の次数と分離性](../../EC/EC4/index.md#thm-ec4-multiplication-degree) より、関数体の拡大 $\bar K(E)/[m]^*\bar K(E)$ は分離次数 $m^2$ で、相異なる $m^2$ 個の平行移動が下の関数体を固定します。従って拡大はGalois拡大であり、固定体は $[m]^*\bar K(E)$ です。$g_T=h\circ[m]$ と書けるので
 
 $$
 [m]^*\operatorname{div}(h)=[m]^*D_T.
@@ -250,7 +289,7 @@ $$
 
 **Galois作用との両立。** $[m]$ と加法は $K$ 上で定義されるので、$\sigma(g_T)$ の因子は $[m]^*D_{\sigma T}$ です。従って $\sigma(g_T)$ は $g_{\sigma T}$ の非零定数倍です。商では定数倍が消え、$X$ を $\sigma X$ へ移して $e_m(\sigma S,\sigma T)=\sigma e_m(S,T)$ を得ます。
 
-**段の両立。** $T'=[a]T$ と置きます。$aD_T-D_{T'}$ は次数0で点の和が $[a]T-T'=O$ なので、[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) によりある $h$ の主因子です。$g_T$ を $ab$ 段の関数、$g_{T'}$ を $b$ 段の関数とすると
+**段の両立。** $T'=[a]T$ と置きます。$aD_T-D_{T'}$ は次数0で点の和が $[a]T-T'=O$ なので、[次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) によりある $h$ の主因子です。ここでは $b\ge2$ とし、$g_T$ を $ab$ 段の関数、$g_{T'}$ を $b$ 段の関数とします（同じ記号でも対応する倍数写像が違います）。$[b]\circ[a]=[ab]$ なので
 
 $$
 \operatorname{div}\left(\frac{g_T^a}{g_{T'}\circ[a]}\right)
@@ -260,7 +299,7 @@ $$
 従って $g_T^a=c(g_{T'}\circ[a])(h\circ[ab])$ と書けます。$X+S$ と $X$ での商を取れば $h\circ[ab]$ が消えます。残る商は $g_{T'}([a]X+[a]S)/g_{T'}([a]X)$ なので主張を得ます。$b=1$ なら $e_{ab}^a=e_a^a=1$ です。
 <!-- proof-end -->
 
-任意の基底 $U,V$ に対し $\zeta=e_m(U,V)$ は原始 $m$ 乗根になります。もし位数が $d<m$ なら、双線形性と交代性より $[d]U$ は全ての $[a]U+[b]V$ と値1を与えます。非退化性により $[d]U=O$ となりますが、$U$ の位数が $m$ なので矛盾です。
+[Weilペアリングの性質](#thm-bsd8-weil-properties) により、任意の基底 $U,V$ に対し $\zeta=e_m(U,V)$ は原始 $m$ 乗根になります。もし位数が $d<m$ なら、双線形性と交代性より $[d]U$ は全ての $[a]U+[b]V$ と値1を与えます。非退化性により $[d]U=O$ となりますが、$U$ の位数が $m$ なので矛盾です。
 
 この両立式を $a=\ell,\ b=\ell^n$ に適用すると、Tate加群の二つの元 $U=(U_n)_n,V=(V_n)_n$ に対し
 
@@ -274,7 +313,7 @@ $$
 
 ## 4. 行列式は円分指標になる
 
-1の冪根への作用を指数で記録します。各段で原始 $\ell^n$ 乗根 $\zeta_n$ を取り、$\zeta_{n+1}^{\ell}=\zeta_n$ と互換に選びます。$\sigma$ は原始根を原始根へ送るので、$\sigma(\zeta_n)=\zeta_n^{c_n(\sigma)}$ となる指数は法 $\ell^n$ の単元です。
+1の冪根への作用を指数で記録します。各段で原始 $\ell^n$ 乗根 $\zeta_n$（位数が $\ell^n$ の根）を取り、$\zeta_{n+1}^{\ell}=\zeta_n$ と互換に選びます。これは前節の互換基底のペアリングの値でも構成できます。$\sigma$ は原始根を原始根へ送るので、$\sigma(\zeta_n)=\zeta_n^{c_n(\sigma)}$ となる指数は法 $\ell^n$ の単元です。
 
 <a id="def-bsd8-cyclotomic-character"></a>
 
@@ -290,7 +329,14 @@ $$
 > を $\ell$ 進円分指標という。
 <!-- formal-statement-end -->
 
-原始根を $\zeta_n^u$（$u$ は単元）へ変えても、$\sigma(\zeta_n^u)=(\zeta_n^u)^{c_n(\sigma)}$ なので指数は不変です。両辺の $\ell$ 乗を取れば $c_{n+1}\equiv c_n\pmod{\ell^n}$ です。作用の合成は指数の積を与え、各有限段の核が開なので連続準同型です。
+原始根を $\zeta_n^u$（$u$ は単元）へ変えても、$\sigma(\zeta_n^u)=(\zeta_n^u)^{c_n(\sigma)}$ なので指数は不変です。$\sigma(\zeta_{n+1})=\zeta_{n+1}^{c_{n+1}(\sigma)}$ の両辺の $\ell$ 乗を取ると
+
+$$
+\sigma(\zeta_n)=\zeta_n^{c_{n+1}(\sigma)}
+=\zeta_n^{c_n(\sigma)}.
+$$
+
+$\zeta_n$ の位数から $c_{n+1}(\sigma)\equiv c_n(\sigma)\pmod{\ell^n}$ です。作用の合成では $\sigma(\tau\zeta_n)=\zeta_n^{c_n(\sigma)c_n(\tau)}$ となり、各有限段の核が開なので連続準同型です。
 
 <!-- definition-example-start: def-bsd8-cyclotomic-character -->
 **定義の確認**。$K=\mathbb R,\ \ell=2$ とし、$\zeta_n=\exp(2\pi i/2^n)$ と取ります。複素共役では $\bar\zeta_n=\zeta_n^{-1}$。指数は $2^n-1$ で各段の単元になり、互換条件も $2^{n+1}-1\equiv2^n-1\pmod{2^n}$ を満たします。従って $\chi_2$ の複素共役での値は $-1$ です。
@@ -399,7 +445,7 @@ $$
 
 [良還元におけるTate加群の非分岐性](#thm-bsd8-good-unramified) より、$M$ は還元曲線の $p$ 乗 Frobenius のTate加群上での行列です。
 
-剰余標数 $p$ と互いに素な $\ell^n$ 乗根も非分岐拡大に属し、還元で同じ位数を保ちます。これは多項式 $X^{\ell^n}-1$ の根が剰余体で単根であり[Henselの補題（単根）](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) で一意に持ち上がるためです。
+剰余標数 $p$ と互いに素な $\ell^n$ 乗根も非分岐拡大に属し、還元で同じ位数を保ちます。実際、剰余体の根 $u$ は $u^{\ell^n}=1$ なので $u\ne0$ であり、多項式 $X^{\ell^n}-1$ の導関数の値 $\ell^n u^{\ell^n-1}$ は $\ell\ne p$ により非零です。根を全て含む有限剰余体拡大に対応する非分岐局所拡大の整数環で [Henselの補題（単根）](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) を適用すると、各根が一意に持ち上がります。
 
 算術的 Frobenius はその根を $p$ 乗した根へ送ります。従って $\chi_\ell(F_p)=p$。 [Galois表現の行列式と円分指標](#thm-bsd8-determinant) より $\det M=p$ です。
 
@@ -409,7 +455,7 @@ $$
 \pi^2-[a_p]\pi+[p]=0.
 $$
 
-これを各 $E[\ell^n]$ への作用、次いで逆極限へ移すと
+これを [良還元におけるTate加群の非分岐性](#thm-bsd8-good-unramified) の同型で各 $\widetilde E[\ell^n]$ への作用から $E[\ell^n]$ へ移し、次いで逆極限を取ると
 
 $$
 M^2-a_pM+pI=0.
@@ -430,7 +476,7 @@ $\det M=p$ を代入し、二つの式を引くと $(\operatorname{tr}M-a_p)M=0$
 
 $E:y^2=x^3-x$ は [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) より判別式64なので [良還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) により $p=5$ で良い還元です。法5で $x=0,1,2,3,4$ に対する $x^3-x$ は順に $0,0,1,4,0$。各値に対する $y$ の個数は $1,1,2,2,1$。無限遠点を加えると8点です。
 
-従って $a_5=5+1-8=-2$ で、$\ell\ne5$ のどのTate加群上でも算術的 Frobenius 行列の特性多項式は $X^2+2X+5$。例えば $\ell=2$ では法2で $X^2+1=(X-1)^2$ となります。この曲線の全2位数点は有理なので、第1段の作用は実際に恒等行列です。ただしこの多項式だけから恒等行列とは判定できません。
+従って $a_5=5+1-8=-2$ で、$\ell\ne5$ のどのTate加群上でも算術的 Frobenius 行列の特性多項式は $X^2+2X+5$。例えば $\ell=2$ では法2で $X^2+1=(X-1)^2$ となります。この曲線の全2位数点は $O,(0,0),(1,0),(-1,0)$ と有理なので、第1段の作用は実際に恒等行列です。ただしこの多項式だけから恒等行列とは判定できません。
 
 幾何的 Frobenius（算術的 Frobenius の逆元）を用いる場合、行列は $M^{-1}$、行列式は $1/p$、トレースは $a_p/p$ です。これは二行二列の逆行列の対角成分を足すと $(u+z)/(uz-vw)$ になるためです。整数の $a_p,p$ を用いる本講では算術的 Frobenius に統一します。
 
@@ -482,7 +528,7 @@ e_5(2U+V,U+3V)
 =1^2\zeta^6\zeta^{-1}1^3=\zeta^5=1.
 $$
 
-二つ目の点は一つ目の3倍です。実際 $3(2U+V)=6U+3V=U+3V$。交代性からも同じ値になります。
+二つ目の点は一つ目の3倍です（係数は法5）。実際 $3(2U+V)=6U+3V=U+3V$。交代性からも同じ値になります。
 <!-- solution-end -->
 
 <a id="bsd8-a4"></a>
@@ -542,7 +588,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[Weilペアリングの性質](#thm-bsd8-weil-properties) の両立式に $a=b=3$ を適用すると $e_3(3U,3V)=\zeta^3$ です。$\zeta$ の位数は9なので、その3乗の位数は $9/3=3$ です。
+[Weilペアリングの性質](#thm-bsd8-weil-properties) の両立式に $a=b=3$ を適用すると $e_3(3U,3V)=\zeta^3$ です。$\zeta$ は基底のペアリングの値なので位数9です。$(\zeta^3)^k=1$ は $9\mid3k$ と同値で、最小正整数 $k$ は3です。
 
 $6U=2(3U)$ であるから双線形性により
 
@@ -585,7 +631,7 @@ $E:y^2=x^3-x$ を $p=7$ で還元し、$\ell=3$ とする。次の問いに答�
 <!-- solution-start -->
 ### 詳細解答
 
-1. 判別式は64で7に割り切れないので [良還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) より良い還元です。法7の平方は $0,1,2,4$。$x=0,1,2,3,4,5,6$ に対する $x^3-x$ は順に
+1. [Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) の式 $\Delta=-16(4A^3+27B^2)$ に $A=-1,\ B=0$ を代入すると判別式は64で7に割り切れないので [良還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) より良い還元です。法7の平方は $0,1,2,4$。$x=0,1,2,3,4,5,6$ に対する $x^3-x$ は順に
 
 $$
 0,\ 0,\ 6,\ 3,\ 4,\ 1,\ 0.
