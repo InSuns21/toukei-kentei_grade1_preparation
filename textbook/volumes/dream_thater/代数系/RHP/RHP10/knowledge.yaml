@@ -1,7 +1,7 @@
 chapter: RHP10
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP9, AFR19, AFR20]
+prerequisites: [RHP9]
 forward_references: []
 concepts:
   - id: rh-proof-study.fock-translation
