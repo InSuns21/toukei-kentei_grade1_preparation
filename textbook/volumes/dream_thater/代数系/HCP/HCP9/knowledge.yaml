@@ -1,0 +1,30 @@
+chapter: HCP9
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP1, ATOP19, ATOP22, ATOP28]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.mixed-hodge-structure
+    name: 有理混合Hodge構造
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有理混合Hodge構造）"]
+    requires: [hodge.pure-hodge-structure, hodge.hodge-filtration, hodge.opposite-filtration-reconstruction]
+  - id: hodge-conjecture.open-curve-period-sequence
+    name: 開曲線の周期完全列
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（開曲線の周期完全列）"]
+    requires: [atop.excision, atop.relative-long-exact-sequence, atop.field-cohomology-duality, atop.poincare-duality]
+  - id: hodge-conjecture.open-curve-weights
+    name: 開曲線の混合Hodge構造の重み
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（開曲線の混合Hodge構造の重み）"]
+    requires: [hodge-conjecture.mixed-hodge-structure, hodge-conjecture.open-curve-period-sequence, hodge-conjecture.hodge-tate-twist, hodge.kahler-pure-hodge-structure]
+  - id: hodge-conjecture.mixed-hodge-splitting-model
+    name: 二層模型の有理分裂条件
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（二層模型の有理分裂条件）"]
+    requires: [hodge-conjecture.mixed-hodge-structure]
