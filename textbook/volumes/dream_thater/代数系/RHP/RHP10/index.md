@@ -261,7 +261,19 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（核級数の有界整数構造）**
-> 付値体 $C$ 上の形式級数 $F=\sum_\alpha a_\alpha X^\alpha$ に対し、ある $c\in C^\times$ が存在して $c^{-1}F\in\mathcal O[[X]]$ となるとき、係数の付値が一様に下から有界であるという。指定された $c_0\in C^\times$ について $c_0^{-1}F\in\mathcal O[[X]]$ となる条件は、その規格化での整係数性という。
+> 付値体 $C$ の付値環を $\mathcal O$ とし、形式級数 $F=\sum_\alpha a_\alpha X^\alpha$ を取る。ある非零定数 $c\in C$ に対して
+
+$$
+c^{-1}F\in\mathcal O[[X]]
+$$
+
+> となるとき、係数の付値が一様に下から有界であるという。指定された非零定数 $c_0$ に対して
+
+$$
+c_0^{-1}F\in\mathcal O[[X]]
+$$
+
+> となる条件は、その規格化での整係数性という。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp10-bounded-kernel -->
