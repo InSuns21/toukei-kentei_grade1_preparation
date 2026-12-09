@@ -31,7 +31,7 @@ chapters:
     title: "K3曲面のPicard格子・有理(1,1)とHodge数の区別"
   - id: HCP7
     path: textbook/volumes/dream_thater/代数系/HCP/HCP7
-    status: planned
+    status: completed
     title: "中間Jacobian・Abel–Jacobi写像と積分の周期"
   - id: HCP8
     path: textbook/volumes/dream_thater/代数系/HCP/HCP8

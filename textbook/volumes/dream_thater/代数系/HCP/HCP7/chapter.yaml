@@ -1,0 +1,26 @@
+id: "HCP7"
+title: "中間Jacobian・Abel–Jacobi写像と積分の周期"
+volume: foundations
+status: supplementary
+prerequisites: [HCP1, CYC11, HOD1-09]
+official_scope: []
+learning_objectives:
+  - 奇数次数のHodge分解と実評価の非退化性から周期全格子を構成する
+  - 中間Jacobianの積分側表示とコホモロジー表示の同型を型と双対性で証明する
+  - フィルトレーションを保つ原始形式を最低型から構成する
+  - 境界鎖と代表形式の選択に依存しないAbel–Jacobi写像を証明し整数係数条件を説明する
+  - 楕円曲線の点差の周期商と位数を計算し有理同値と代数同値の違いを説明する
+definitions:
+  - { id: HCP7-DEF-01, name: 中間Jacobian }
+  - { id: HCP7-DEF-02, name: Abel–Jacobi写像 }
+theorems:
+  - { id: HCP7-PROP-01, name: 奇数次数の周期格子 }
+  - { id: HCP7-PROP-02, name: 中間Jacobianのコホモロジー表示 }
+  - { id: HCP7-LEM-01, name: フィルトレーションを保つ原始形式 }
+  - { id: HCP7-THM-01, name: 境界鎖積分と周期による不定性 }
+canonical_examples: [楕円曲線の周期全格子, 楕円曲線の点差, 奇数次数の双対な型]
+problem_patterns: [HCP7-A1, HCP7-A2, HCP7-A3, HCP7-A4, HCP7-B1, HCP7-B2, HCP7-B3, HCP7-B4, HCP7-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }
