@@ -7,3 +7,4 @@
 4. [HCP4 Hard Lefschetzで複素次元3以下の全余次元を証明](textbook/volumes/dream_thater/代数系/HCP/HCP4/index.md)
 5. [HCP5 曲線の積・射影空間・曲面の例と具体cycle class](textbook/volumes/dream_thater/代数系/HCP/HCP5/index.md)
 6. [HCP6 K3曲面のPicard格子・有理(1,1)とHodge数の区別](textbook/volumes/dream_thater/代数系/HCP/HCP6/index.md)
+7. [HCP7 中間Jacobian・Abel–Jacobi写像と積分の周期](textbook/volumes/dream_thater/代数系/HCP/HCP7/index.md)
