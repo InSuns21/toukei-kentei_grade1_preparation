@@ -10,7 +10,7 @@ chapters:
   - { id: RFL4, path: textbook/volumes/dream_thater/幾何系/RFL/RFL4, status: completed, title: "微分同相不変性と弱放物性" }
   - { id: RFL5, path: textbook/volumes/dream_thater/幾何系/RFL/RFL5, status: completed, title: "DeTurck trick・strict parabolicity" }
   - { id: RFL6, path: textbook/volumes/dream_thater/幾何系/RFL/RFL6, status: completed, title: "短時間存在と一意性：準線形放物系の入力と復元" }
-  - { id: RFL7, path: textbook/volumes/dream_thater/幾何系/RFL/RFL7, status: planned, title: "スカラー最大値原理・曲率下限" }
+  - { id: RFL7, path: textbook/volumes/dream_thater/幾何系/RFL/RFL7, status: completed, title: "スカラー最大値原理・曲率下限" }
   - { id: RFL8, path: textbook/volumes/dream_thater/幾何系/RFL/RFL8, status: planned, title: "テンソル最大値原理・不変凸錐" }
   - { id: RFL9, path: textbook/volumes/dream_thater/幾何系/RFL/RFL9, status: planned, title: "3次元曲率作用素とHamilton–Ivey pinching I" }
   - { id: RFL10, path: textbook/volumes/dream_thater/幾何系/RFL/RFL10, status: planned, title: "Hamilton–Ivey pinching II：ODE barrier・例外領域" }
