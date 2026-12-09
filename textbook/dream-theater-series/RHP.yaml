@@ -43,7 +43,7 @@ chapters:
     title: "高さ2の形式群と局所消失"
   - id: RHP10
     path: textbook/volumes/dream_thater/代数系/RHP/RHP10
-    status: planned
+    status: completed
     title: "Weil表現とtheta核の整数構造"
   - id: RHP11
     path: textbook/volumes/dream_thater/代数系/RHP/RHP11

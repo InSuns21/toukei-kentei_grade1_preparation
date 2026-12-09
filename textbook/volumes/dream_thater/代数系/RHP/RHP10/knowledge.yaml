@@ -1,0 +1,51 @@
+chapter: RHP10
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP9]
+forward_references: []
+concepts:
+  - id: rh-proof-study.fock-translation
+    name: "Fock模型のHeisenberg移動"
+    kind: definition
+    introduction: formal
+    requires: [automorphic-forms.weyl-action]
+  - id: rh-proof-study.theta-semicharacter
+    name: "格子の半指標とtheta関数空間"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.fock-translation, rh-proof-study.hermitian-lattice-dual]
+  - id: rh-proof-study.lattice-intertwiner
+    name: "格子間theta移送"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.theta-semicharacter]
+  - id: rh-proof-study.bounded-kernel-series
+    name: "核級数の有界整数構造"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.p-adic-integers]
+  - id: rh-proof-study.fock-product
+    name: "Fock移動の積と交換因子"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.fock-translation]
+  - id: rh-proof-study.lattice-intertwiner-covariance
+    name: "格子間移送の代表元独立性と共変性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lattice-intertwiner, rh-proof-study.fock-product]
+  - id: rh-proof-study.local-fourier-measure
+    name: "局所格子のFourier変換と測度因子"
+    kind: theorem
+    introduction: formal
+    requires: [automorphic-forms.p-adic-ball-transform]
+  - id: rh-proof-study.hyperbolic-basis
+    name: "双曲対から正規直交基底へ"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.cm-hermitian-space]
+  - id: rh-proof-study.kernel-law-transfer
+    name: "指数補正による核の整数構造の移送"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.bounded-kernel-series, rh-proof-study.height-two-log-model]
