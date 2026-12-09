@@ -1,5 +1,5 @@
 id: "RHP12"
-title: "局所鎖と周期写像の整除性"
+title: "局所鎖と保型周期による評価の整除性"
 volume: "foundations"
 status: supplementary
 prerequisites: [RHP11, RHP7]
@@ -8,7 +8,7 @@ learning_objectives:
   - 分岐した係数体での付値下界と局所鎖の核成分下界を定義し有限和の分母損失を計算する
   - 軌道別の改善と交換代価を区別して鎖の整除性を帰納法で導く
   - 一段交換式を反復し対称式の係数反転と規格化を計算する
-  - 鎖の利得を周期写像の付値へ移し降下条件と分母損失を確認する
+  - 鎖の利得を周期による評価の付値へ移し降下条件と分母損失を確認する
 definitions:
   - { id: RHP12-DEF-01, name: "局所鎖データ" }
   - { id: RHP12-DEF-02, name: "局所鎖の核成分下界" }
@@ -19,7 +19,7 @@ theorems:
   - { id: RHP12-THM-03, name: "軌道別改善による鎖の整除性" }
   - { id: RHP12-PROP-04, name: "一段交換式の反復と係数反転" }
   - { id: RHP12-PROP-05, name: "局所鎖の周期付値への移送" }
-canonical_examples: ["有限局所鎖", "二段の軌道別利得", "格子上の周期写像"]
+canonical_examples: ["有限局所鎖", "二段の軌道別利得", "格子上の周期による評価"]
 problem_patterns: [RHP12-A1, RHP12-A2, RHP12-A3, RHP12-A4, RHP12-B1, RHP12-B2, RHP12-B3, RHP12-B4, RHP12-C1]
 exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 6, exercises: 4, review: 2 }

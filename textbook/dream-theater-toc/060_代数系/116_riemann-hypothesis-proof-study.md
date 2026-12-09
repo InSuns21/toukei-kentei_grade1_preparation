@@ -12,4 +12,4 @@
 9. [RHP9 高さ2の形式群と局所消失](textbook/volumes/dream_thater/代数系/RHP/RHP9/index.md)
 10. [RHP10 Weil表現とtheta核の整数構造](textbook/volumes/dream_thater/代数系/RHP/RHP10/index.md)
 11. [RHP11 奇数位置と反復theta lift](textbook/volumes/dream_thater/代数系/RHP/RHP11/index.md)
-12. [RHP12 局所鎖と周期写像の整除性](textbook/volumes/dream_thater/代数系/RHP/RHP12/index.md)
+12. [RHP12 局所鎖と保型周期による評価の整除性](textbook/volumes/dream_thater/代数系/RHP/RHP12/index.md)
