@@ -39,7 +39,7 @@ chapters:
     title: "Tate module・Weil pairing・局所Galois表現"
   - id: BSD9
     path: textbook/volumes/dream_thater/代数系/BSD/BSD9
-    status: planned
+    status: completed
     title: "有限Selmerの具体計算・2-descentの局所条件"
   - id: BSD10
     path: textbook/volumes/dream_thater/代数系/BSD/BSD10
