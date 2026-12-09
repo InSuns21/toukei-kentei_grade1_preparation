@@ -8,7 +8,29 @@
 
 ## 2. 正則関数上の平行移動と位相
 
-$V=\mathbb C^d$ とし、$H$ は第一変数で複素線形、第二変数で共役線形、かつ $H(w,z)=\overline{H(z,w)}$ を満たすHermitian形式とする。正定値とは非零の $z$ に対して $H(z,z)>0$ となることである。例えば $H(z,w)=\sum_{j=1}^d z_j\bar w_j$ であり、棒は複素共役を表す。[CM数体上のHermitian空間](../RHP7/index.md#def-rhp7-cm-hermitian) では第二変数を線形としたので、正定値の複素埋め込みで得る形式を $h_{\mathbb C}$ と書けば、この講の規約は $H(z,w)=h_{\mathbb C}(w,z)$ に対応する。虚部 $E_H=\operatorname{Im}H$ は実双線形で、$H(w,z)=\overline{H(z,w)}$ より $E_H(w,z)=-E_H(z,w)$、特に $E_H(z,z)=0$ となる交代形式である。$E_H(z,w)=0$ が全ての $w$ について成立すれば $w=iz$ を入れると $H(z,iz)=-iH(z,z)$ なので $E_H(z,iz)=-H(z,z)=0$、従って $z=0$ である。これは [双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form) の実双線形形式 $E_H$ に対する判定である。
+$V=\mathbb C^d$ とし、$H$ は第一変数で複素線形、第二変数で共役線形、かつ $H(w,z)=\overline{H(z,w)}$ を満たすHermitian形式とする。正定値とは非零の $z$ に対して $H(z,z)>0$ となることである。例えば
+
+$$
+H(z,w)=\sum_{j=1}^d z_j\bar w_j
+$$
+
+であり、棒は複素共役を表す。
+
+[CM数体上のHermitian空間](../RHP7/index.md#def-rhp7-cm-hermitian) では第二変数を線形とした。正定値の複素埋め込みで得る形式を $h_{\mathbb C}$ と書けば、この講の規約は $H(z,w)=h_{\mathbb C}(w,z)$ に対応する。
+
+虚部 $E_H=\operatorname{Im}H$ は実双線形であり、Hermitian形式の共役対称性から
+
+$$
+E_H(w,z)=-E_H(z,w),\qquad E_H(z,z)=0
+$$
+
+となる交代形式である。$E_H(z,w)=0$ が全ての $w$ について成立すると仮定する。特に $w=iz$ に対して
+
+$$
+H(z,iz)=-iH(z,z),\qquad E_H(z,iz)=-H(z,z)=0
+$$
+
+となる。正定値性から $z=0$ である。これは [双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form) の実双線形形式への適用である。
 
 ここでは $V$ 全体で正則な関数（各点の近傍で収束する複素多変数冪級数をもつ関数）を扱う。単純な平行移動に指数因子を掛けると、合成が交代形式に支配される。Fock模型とはここでは正則関数を使う作用の模型を指す。$z$ は関数の変数、$x$ は固定した移動量であり、$U_xU_yG$ は先に $U_y$、次に $U_x$ を作用させる。
 
@@ -70,7 +92,15 @@ $x,y$ を交換すると虚部の符号が変わるから交換因子が得ら�
 
 ## 3. 格子上の位相を打ち消す
 
-$V$ の実次元を $2d$ とし、その実基底の整数係数結合全体を格子 $\Lambda$ とする。交代形式 $E_H$ に関する格子の双対は $E_H(x,\Lambda)\subset\mathbb Z$ となる $x$ 全体である。これは [Hermitian格子とその双対](../RHP7/index.md#def-rhp7-integral-dual) のように $h$ の値が数体の整数環に入ることを要求する双対とは異なる。$E_H$ の双対条件は実基底の各格子生成元に対して確認すれば十分である。実際、$\lambda=\sum_j m_j b_j$（$m_j\in\mathbb Z$）なら $E_H(x,\lambda)=\sum_j m_jE_H(x,b_j)$ となる。自己双対なら $E_H(\Lambda,\Lambda)\subset\mathbb Z$ となるので、交換因子は1になる。しかし積の因子には符号が残る。これを補正する関数を導入する。
+$V$ の実次元を $2d$ とし、その実基底の整数係数結合全体を格子 $\Lambda$ とする。交代形式 $E_H$ に関する格子の双対は $E_H(x,\Lambda)\subset\mathbb Z$ となる $x$ 全体である。これは [Hermitian格子とその双対](../RHP7/index.md#def-rhp7-integral-dual) のように $h$ の値が数体の整数環に入ることを要求する双対とは異なる。
+
+$E_H$ の双対条件は実基底の各格子生成元に対して確認すれば十分である。実際、基底を $b_1,\ldots,b_{2d}$ とすれば、格子元 $\lambda$ は整数 $m_j$ を用いて
+
+$$
+\lambda=\sum_j m_j b_j,\qquad E_H(x,\lambda)=\sum_j m_j E_H(x,b_j)
+$$
+
+と書ける。自己双対なら $E_H(\Lambda,\Lambda)\subset\mathbb Z$ となるので、交換因子は1になる。しかし積の因子には符号が残る。これを補正する関数を導入する。
 
 <a id="def-rhp10-semicharacter"></a>
 
@@ -208,7 +238,17 @@ $$
 
 ## 5. 測度を変えるとFourier変換の整数性が変わる
 
-[球のFourier変換](../../AFR/AFR9/index.md#thm-afr9-ball-transform) では加法指標を自明にする周波数の範囲と測度因子が現れた。加法指標とは加法群から複素単位円への連続準同型で、$\psi(x+y)=\psi(x)\psi(y)$ を満たす。最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。$dx$ は平行移動不変な測度で $\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。$\mathbf 1_L$ は集合 $L$ の指示関数である。Haar測度とはここで用いる平行移動不変な測度である。Fourier変換の帽子は $\widehat f(y)=\int f(x)\psi(-xy)\,dx$ を表し、積分変数は $x$、周波数 $y$ は固定する。既習の球の変換とは指標の符号が異なるが、原点中心の球の双対も符号反転で不変なので結論は同じである。
+[球のFourier変換](../../AFR/AFR9/index.md#thm-afr9-ball-transform) では加法指標を自明にする周波数の範囲と測度因子が現れた。加法指標とは加法群から複素単位円への連続準同型で、$\psi(x+y)=\psi(x)\psi(y)$ を満たす。
+
+最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。Haar測度とはここで用いる平行移動不変な測度である。これを $dx$ と書き、$\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。
+
+$\mathbf 1_L$ は集合 $L$ の指示関数である。Fourier変換の帽子は
+
+$$
+\widehat f(y)=\int f(x)\psi(-xy)\,dx
+$$
+
+を表す。積分変数は $x$、周波数 $y$ は固定する。既習の球の変換とは指標の符号が異なるが、原点中心の球の双対も符号反転で不変なので結論は同じである。
 
 <a id="thm-rhp10-local-fourier"></a>
 
@@ -284,7 +324,17 @@ G_c=\frac{\sum_{y\in B/(\Lambda\cap B)}\alpha(y)U_ye}
 {[\Lambda\cap A:\Lambda\cap A\cap B]}.
 $$
 
-分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子であり、分母は有限指数で非零なので、[格子間移送の代表元独立性と共変性](#thm-rhp10-intertwiner-covariance) より $G_c\in\Theta(B,\alpha)$ となる。$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$m\in A\cap B$ なら $A_z=\alpha(z)U_z$ を格子 $A$ 上の作用として、$A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。[半指標の条件](#def-rhp10-semicharacter) にまず $x=y=0$ を入れると $\alpha(0)=1$、次に $x,-x$ を入れると $E_H(x,-x)=0$ より $\alpha(x)\alpha(-x)=1$、従って $\alpha(-x)=\alpha(x)$ となる。[積公式](#prop-rhp10-fock-product) と半指標の法則で $A_{-(x+m)}=A_{-x}A_{-m}$ だから、
+分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子であり、分母は有限指数で非零なので、[格子間移送の代表元独立性と共変性](#thm-rhp10-intertwiner-covariance) より $G_c\in\Theta(B,\alpha)$ となる。
+
+$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$A_z=\alpha(z)U_z$ を格子 $A$ 上の作用とする。$m\in A\cap B$ なら $A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。
+
+[半指標の条件](#def-rhp10-semicharacter) にまず $x=y=0$ を入れると $\alpha(0)=1$ となる。次に $x,-x$ を入れると、交代形式の値が零なので
+
+$$
+\alpha(x)\alpha(-x)=1,\qquad \alpha(-x)=\alpha(x)
+$$
+
+を得る。[積公式](#prop-rhp10-fock-product) と半指標の法則で $A_{-(x+m)}=A_{-x}A_{-m}$ だから、
 
 $$
 \theta[c,x+m]=A_{-x}A_{-m}G_c=A_{-x}G_c=\theta[c,x].
@@ -292,7 +342,17 @@ $$
 
 従って周期的な係数 $\Xi$ と組み合わせた和は代表元に依存しない。分母は正の整数だが $p$ の倍数になり得るため、規格化後の付値は分子の整数性だけでは決まらない。§7 の式 datumkernel と stepkernel では、後者のTaylorジェットを取り、指標・枠・行列式因子を掛けて写像の成分を作る。有限和であることは収束を保証するが、規格化後の係数の整数性を保証しない。
 
-局所側で、[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を $v(p)=1$ とする。付値環を $\mathcal O=\{a:v(a)\ge0\}$ と書く。$v(0)=+\infty$ とする。以下 $C$ はこの付値を持つ体、$C^\times=C\setminus\{0\}$ とする。多変数形式級数に対する条件は係数ごとに判定する。$X=(X_1,\ldots,X_d)$ は形式変数組、$\alpha=(\alpha_1,\ldots,\alpha_d)$ は非負整数の多重指数（半指標とは別の記号）で、$X^\alpha=\prod_jX_j^{\alpha_j}$ と書く。$C[[X]]$ はこの形式級数環であり、$\mathcal O[[X]]$ は全係数が付値環に入る級数の全体である。非零の $c$ に対し $v(c^{-1}a_\alpha)=v(a_\alpha)-v(c)$ だから、全係数の付値が $v(c)$ 以上かを確認すればよい。
+局所側で、[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を $v(p)=1$ とする。付値環を $\mathcal O=\{a:v(a)\ge0\}$ と書く。$v(0)=+\infty$ とする。以下 $C$ はこの付値を持つ体、$C^\times=C\setminus\{0\}$ とする。
+
+多変数形式級数に対する条件は係数ごとに判定する。$X=(X_1,\ldots,X_d)$ は形式変数組、$\alpha=(\alpha_1,\ldots,\alpha_d)$ は非負整数の多重指数（半指標とは別の記号）で、$X^\alpha=\prod_jX_j^{\alpha_j}$ と書く。
+
+$C[[X]]$ はこの形式級数環であり、$\mathcal O[[X]]$ は全係数が付値環に入る級数の全体である。非零の $c$ に対し
+
+$$
+v(c^{-1}a_\alpha)=v(a_\alpha)-v(c)
+$$
+
+だから、全係数の付値が $v(c)$ 以上かを確認すればよい。
 
 <a id="def-rhp10-bounded-kernel"></a>
 
@@ -321,7 +381,15 @@ $$
 
 ## 7. 双曲基底で指数部を取り出す
 
-惰性奇素数 $p$ の局所二次不分岐拡大の整数環を $R$ とし、共役を $\sigma$ とする。不分岐二次拡大の意味は [高さ2の対数モデル](../RHP9/index.md#thm-rhp9-lt-model) の直前で導入した通りである。$R^\times$ は逆元も $R$ に属する単元の集合である。ここでも第一変数線形、第二変数 $\sigma$-共役線形のHermitian形式 $h$ を使う。$h(f,f)=h(f',f')=0$、$h(f,f')=1$ となる組を双曲対という。ここで長さ0とは自己内積が0という意味であり、正定値性は要求しない。
+惰性奇素数 $p$ の局所二次不分岐拡大の整数環を $R$ とし、共役を $\sigma$ とする。不分岐二次拡大の意味は [高さ2の対数モデル](../RHP9/index.md#thm-rhp9-lt-model) の直前で導入した通りである。$R^\times$ は逆元も $R$ に属する単元の集合である。
+
+ここでも第一変数線形、第二変数 $\sigma$-共役線形のHermitian形式 $h$ を使う。条件
+
+$$
+h(f,f)=h(f',f')=0,\qquad h(f,f')=1
+$$
+
+を満たす組を双曲対という。ここで長さ0とは自己内積が0という意味であり、正定値性は要求しない。
 
 [RHP7のHermitian格子の行列表示](../RHP7/index.md#thm-rhp7-dual-matrix) と同様に基底 $f,f'$ との内積を調べるが、この講では線形な変数が逆である。$u=af+bf'$、$w=cf+df'$ に対して
 $$
