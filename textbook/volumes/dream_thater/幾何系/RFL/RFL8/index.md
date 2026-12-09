@@ -69,7 +69,7 @@ $$
 
 $w\notin C$ なら [射影の変分不等式](../../../応用系/OPT/OPT2/index.md#thm-opt2-projection-variational-inequality)を $C$ に適用して最近点 $q$ を取ります。
 
-$\nu=w-q$ とすると $0,2q\in C$ なので、変分不等式に代入すると
+$\nu=w-q$ とすると $0,2q\in C$ なので、射影の変分不等式に代入すると
 
 $$
 \langle\nu,-q\rangle\le0,\qquad \langle\nu,q\rangle\le0.
