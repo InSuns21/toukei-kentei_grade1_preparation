@@ -8,3 +8,4 @@
 5. [HCP5 曲線の積・射影空間・曲面の例と具体cycle class](textbook/volumes/dream_thater/代数系/HCP/HCP5/index.md)
 6. [HCP6 K3曲面のPicard格子・有理(1,1)とHodge数の区別](textbook/volumes/dream_thater/代数系/HCP/HCP6/index.md)
 7. [HCP7 中間Jacobian・Abel–Jacobi写像と積分の周期](textbook/volumes/dream_thater/代数系/HCP/HCP7/index.md)
+8. [HCP8 Griffiths群・通常関数・有理同値より弱い不変量](textbook/volumes/dream_thater/代数系/HCP/HCP8/index.md)
