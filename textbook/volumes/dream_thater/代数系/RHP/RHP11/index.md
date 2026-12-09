@@ -270,7 +270,7 @@ $$
 =\frac{\det(D+zI)}{\det B(z)}.
 $$
 
-左辺の各逆行列成分は [随伴行列の恒等式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-adjugate-identity) により分母 $\det B(z)$ の有理関数となる。両辺は $z=0$ で分母が零にならないので代入できる。
+[余因子行列の基本恒等式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-adjugate-identity) により、左辺の各逆行列成分は分母 $\det B(z)$ の有理関数となる。両辺は $z=0$ で分母が零にならないので代入できる。
 
 $T=\{t_1<\cdots<t_k\}$ の第 $a$ 元を先頭から第 $a$ 番目へ移すには $t_a-a$ 回の隣接交換を要する。従って行の並べ替えの符号は $(-1)^{\sum T-k(k+1)/2}$、列側は $S$ について同形であり、積は $(-1)^{\sum S+\sum T}$。これを $\det B$ に代入する。$k=0,n$ の場合は[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative)から直接成立する。
 <!-- proof-end -->
