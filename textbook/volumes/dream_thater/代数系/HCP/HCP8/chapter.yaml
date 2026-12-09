@@ -2,12 +2,12 @@ id: "HCP8"
 title: "Griffiths群・通常関数・有理同値より弱い不変量"
 volume: foundations
 status: supplementary
-prerequisites: [HCP7, CYC11]
+prerequisites: [HCP7, CYC11, DEF1-13]
 official_scope: []
 learning_objectives:
   - 整数ホモロジーで零なChow類と代数的同値で零な類からGriffiths群を構成する
   - Abel–Jacobi写像の代数同値への降下の障害と値域を商にした写像の核を証明する
-  - 整数局所系と平坦接続およびHodgeフィルトレーションの横断性を入力として通常関数を定義する
+  - 整数局所系と平坦接続およびHodgeフィルトレーションのGriffiths横断性を入力として通常関数を定義する
   - 水平条件が持ち上げに依存しないことを証明し非水平な正則切断を判定する
   - 固定多様体上の滑らかなサイクル族の積分を微分し型の消滅から水平性を導く
 definitions:
