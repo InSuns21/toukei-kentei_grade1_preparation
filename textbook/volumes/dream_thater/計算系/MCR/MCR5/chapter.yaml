@@ -2,7 +2,7 @@ id: MCR5
 title: "一方向関数とhard-core bit"
 volume: foundations
 status: supplementary
-prerequisites: [MCR4, CPLX3]
+prerequisites: [MCR4, CPLX3, CPLX11]
 official_scope: []
 learning_objectives:
   - 一方向性の平均時逆算ゲームを定義し、元入力の復元と逆像の探索を区別できる
@@ -11,7 +11,7 @@ learning_objectives:
   - Goldreich–Levinの復元で対ごとの独立性、票の分散、成功率と計算量を導出できる
   - 予測困難性と計算量的識別不可能性を相互に帰着できる
 definitions:
-  - { id: MCR5-DEF-01, name: "一方向関数" }
+  - { id: MCR5-DEF-01, name: "一方向関数の逆算ゲーム" }
   - { id: MCR5-DEF-02, name: "hard-core bit" }
 theorems:
   - { id: MCR5-THM-01, name: "一方向関数の存在が含意する計算量の分離" }
