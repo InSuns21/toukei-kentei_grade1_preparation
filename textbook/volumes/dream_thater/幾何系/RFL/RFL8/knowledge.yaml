@@ -1,0 +1,31 @@
+chapter: RFL8
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL3, RFL7, GEO14, F0-00F1, LA3E, OPT2]
+forward_references: []
+concepts:
+  - id: ricci-flow.parallel-convex-set
+    name: 平行移動で保存されるファイバー凸集合
+    kind: definition
+    introduction: formal
+    requires: [geometry.parallel-transport, geometry.parallel-transport-isometry, convex.convex-set]
+  - id: ricci-flow.normal-cone-condition
+    name: ファイバー凸集合の外向き法線条件
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.parallel-convex-set, convex.supporting-hyperplane]
+  - id: ricci-flow.tensor-maximum-principle
+    name: Hamilton 型テンソル最大値原理
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.parallel-convex-set, ricci-flow.normal-cone-condition, optimization.finite-dimensional-convex-projection, optimization.projection-variational-inequality, ricci-flow.scalar-maximum-principle, geometry.normal-coordinate-properties]
+  - id: ricci-flow.psd-normal-criterion
+    name: 半正定値錐の法線の判定
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.normal-cone-condition, linear.positive-semidefinite-matrix, linear.spectral-theorem]
+  - id: ricci-flow.three-dimensional-psd-preservation
+    name: 3次元 Ricci フローの非負曲率作用素の保存
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.tensor-maximum-principle, ricci-flow.psd-normal-criterion, ricci-flow.moving-curvature, ricci-flow.moving-frame]
