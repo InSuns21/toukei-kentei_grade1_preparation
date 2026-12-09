@@ -240,7 +240,7 @@ $$
 
 [球のFourier変換](../../AFR/AFR9/index.md#thm-afr9-ball-transform) では加法指標を自明にする周波数の範囲と測度因子が現れた。加法指標とは加法群から複素単位円への連続準同型で、$\psi(x+y)=\psi(x)\psi(y)$ を満たす。
 
-最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。Haar測度とはここで用いる平行移動不変な測度である。これを $dx$ と書き、$\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。
+最小の例として $\mathbb Q_p$ 上の加法指標 $\psi$ を、$\mathbb Z_p$ 上で1だが $p^{-1}\mathbb Z_p$ 上では恒等的に1でないものとする。[p進加法Haar測度の規格化](../../AFR/AFR9/index.md#prop-afr9-local-measure) で構成した平行移動不変な測度を使う。これを $dx$ と書き、$\operatorname{vol}(\mathbb Z_p)=1$ と規格化する。
 
 $\mathbf 1_L$ は集合 $L$ の指示関数である。Fourier変換の帽子は
 
@@ -248,7 +248,7 @@ $$
 \widehat f(y)=\int f(x)\psi(-xy)\,dx
 $$
 
-を表す。積分変数は $x$、周波数 $y$ は固定する。既習の球の変換とは指標の符号が異なるが、原点中心の球の双対も符号反転で不変なので結論は同じである。
+を表す。積分変数は $x$、周波数 $y$ は固定する。AFR9では正符号の指標を使ったが、ここでは負符号を選ぶ。原点中心の球の双対は符号反転で不変なので変換結果は同じである。
 
 <a id="thm-rhp10-local-fourier"></a>
 
@@ -618,7 +618,7 @@ $$
 I_{12}G=\frac{G+U_{i/3}G+U_{2i/3}G}{\sqrt3}.
 $$
 
-$\alpha_2(i/3)=1$ なので $A_{i/3}=U_{i/3}$ である。虚軸上の元同士の $E_H$ は零なので [Fock移動の積公式](#prop-rhp10-fock-product) より
+$\alpha_2(i/3)=1$ なので $A_{i/3}=U_{i/3}$ である。[Fock移動の積と交換因子](#prop-rhp10-fock-product) を使う。虚軸上の元同士の $E_H$ は零だから、
 
 $$
 U_{i/3}I_{12}G=\frac{U_{i/3}G+U_{2i/3}G+U_iG}{\sqrt3}.
