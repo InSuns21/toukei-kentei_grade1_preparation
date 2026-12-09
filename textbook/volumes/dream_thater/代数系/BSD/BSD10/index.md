@@ -86,9 +86,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd10-primary -->
-**定義の確認。
-
-** 実際の曲線の群ではなく、有限群の模型 $D_0=\mathbb Z/12\mathbb Z$ で同じ操作を行います。
+**定義の確認**。 実際の曲線の群ではなく、有限群の模型 $D_0=\mathbb Z/12\mathbb Z$ で同じ操作を行います。
 
 $D_0[2]=\{0,6\}$、$D_0[4]=\{0,3,6,9\}$ です。
 
