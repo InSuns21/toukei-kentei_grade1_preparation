@@ -32,7 +32,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（統計距離による識別優位性の上界）"]
-    requires: [cryptography.distinguishing, cryptography.distinguishing-advantage]
+    requires: [cryptography.distance-contraction, cryptography.distinguishing-advantage, cryptography.computational-indistinguishability]
   - id: cryptography.computational-postprocessing
     name: "計算量的識別不可能性の保存"
     kind: theorem
