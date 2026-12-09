@@ -64,7 +64,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Abel–Jacobi写像の商への降下）**
 >
-> 滑らかな連結複素射影多様体 $X$、余次元 $1\le p\le\dim X$ について、上の $M,A,J,\phi$ を用いる。$B=\phi(A)$ とすると群準同型
+> 滑らかな連結複素射影多様体 $X$、余次元 $1\le p\le\dim X$ について、$M=CH^p(X)_{\rm hom}$、$A=A^p(X)$、$J=J^p(X)$ とする。$\phi:M\to J$ はChow群上のAbel–Jacobi写像、$K=\ker\phi$ とする。$B=\phi(A)$ とすると群準同型
 
 $$
 \bar\phi:\operatorname{Griff}^p(X)\to J/B,
@@ -137,16 +137,16 @@ $$
 
 局所の一定基底 $e_j$ について、$\sum_j f_je_j$ の微分を $\sum_j df_j\otimes e_j$ とする。基底変換が一定なら余分な微分項がないので、これは貼り合わさる。これを平坦接続 $\nabla$ と呼び、コホモロジーの族では Gauss–Manin 接続がこの役割を担う。
 
-束 $\mathcal H$ の降下列 $F^a\mathcal H$ は正則部分束とし、各ファイバーは重み $2p-1$ の整数Hodge構造、すなわち共役で型を入れ替える直和分解とその [Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration) を持つと仮定する。さらに
+束 $\mathcal H$ の降下列 $F^a\mathcal H$ は正則部分束とし、各ファイバーは重み $2p-1$ の整数Hodge構造、すなわち自由整数格子の有理化に [純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge) を与えたものとする。共役で型を入れ替える直和分解と、その [Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration) を持つと仮定する。さらに
 
 $$
 \nabla(F^a\mathcal H)\subseteq
 F^{a-1}\mathcal H\otimes\Omega_S^1
 $$
 
-を仮定する。$\Omega_S^1$ は正則一次形式の束である。この条件は微分でフィルトレーションの段が高々一つ下がるという意味で、Griffiths横断性と呼ばれる。幾何的な族からこの入力が得られる一般論は HCP10 で扱う。本講では仮定から従う性質を証明する。
+を仮定する。$\Omega_S^1$ は正則一次形式の束である。この条件は微分でフィルトレーションの段が高々一つ下がるという意味で、Griffiths横断性と呼ばれる。ここでいう包含は部分束の局所正則切断に対する条件である。幾何的な族からこの入力が得られる一般論は HCP10 で扱う。本講では仮定から従う性質を証明する。
 
-局所的な正則商束 $\mathcal H/F^p\mathcal H$ を、さらに $L$ の像による平行移動で割る。各ファイバーで奇数重みの共役分解により $F^p$ とその共役が相補的であるため、整数格子の像は全格子となる（[奇数次数の周期格子](../HCP7/index.md#prop-hcp7-period-lattice) と同じ実線形同型の論理）。実際 $H_{\mathbb R}\to H_{\mathbb C}/F^p$ の核は $F^p\cap\overline{F^p}=0$ であり、両実次元が等しい。局所的に格子の実基底は連続に変化するため、十分小さな近傍では非零の整数ベクトルの像の長さは一様に正の下限を持つ。したがって局所で正則商への持ち上げを取れる。
+局所的な正則商束 $\mathcal H/F^p\mathcal H$ を、さらに $L$ の像による平行移動で割る。各ファイバーで奇数重みの共役分解により $F^p$ とその共役が相補的であるため、整数格子の像は全格子となる（[奇数次数の周期格子](../HCP7/index.md#prop-hcp7-period-lattice) と同じ実線形同型の論理）。実際 $H_{\mathbb R}\to H_{\mathbb C}/F^p$ の核は $F^p\cap\overline{F^p}=0$ であり、両実次元が等しい。局所的に格子の実基底は連続に変化するため、十分小さな近傍では非零の整数ベクトルの像の長さは一様に正の下限を持つ。実際、実基底を列とする行列 $T_s$ は連続で可逆だから、近傍を縮めて逆行列の作用素ノルムを $C>0$ 以下に抑えられる。整数ベクトル $m\ne0$ に対して $1\le\|m\|\le C\|T_sm\|$ となる。したがって局所で正則商への持ち上げを取れる。
 
 このトーラス族を $J\to S$ と書く。各 $s$ に $J_s$ の一点を選び、局所持ち上げが正則であるような写像を正則切断という。さらにその微分が横断性に適合する場合に通常関数となる。
 
@@ -155,7 +155,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（通常関数）**
 >
-> 複素多様体 $S$ 上に、重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ があり、上記の横断性を満たすとする。対応する中間Jacobianの族の正則切断 $\nu$ が、局所的な正則持ち上げ $\tilde\nu$ について
+> 複素多様体 $S$ 上に、重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ があり、上記の横断性を満たすとする。ファイバー $J_s=\mathcal H_s/(F^p_s+L_s)$ を持つ中間Jacobian族を取る。その正則切断 $\nu$ が、局所的な正則持ち上げ $\tilde\nu$ について
 
 $$
 \nabla\tilde\nu\in F^{p-1}\mathcal H\otimes\Omega_S^1
@@ -183,7 +183,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（通常関数の水平条件の独立性）**
 >
-> 上の整数局所系と横断性を満たすHodge構造の族について、正則切断 $\nu$ の局所正則持ち上げを二つ取る。片方が通常関数の微分条件を満たすなら、他方も満たす。
+> 複素多様体上の重み $2p-1$ の整数Hodge構造の族 $(L,\mathcal H,F,\nabla)$ が横断性を満たすとする。中間Jacobian族の正則切断 $\nu$ の局所正則持ち上げを二つ取る。一方の接続微分が $F^{p-1}\mathcal H\otimes\Omega_S^1$ に属するなら、他方も属する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -227,7 +227,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（固定多様体上の滑らかな族の通常関数）**
 >
-> 滑らかな連結複素射影多様体 $X$、$1\le p\le\dim X$、原点を含む円板 $S$ とする。上記の滑らかな自明化を持つ、コンパクトな複素次元 $\dim X-p$ の部分多様体の正則な族 $Y_s$ に対し、
+> 滑らかな連結複素射影多様体 $X$、$1\le p\le\dim X$、原点を含む円板 $S$ とする。$X\times S$ の複素部分多様体 $\mathcal Y$ の第二因子への射影が正則沈め込みであるとする。各ファイバー $Y_s$ はコンパクトで複素次元 $\dim X-p$、滑らかな自明化 $Y_0\times S\simeq\mathcal Y$ が与えられているとする。このとき
 
 $$
 \nu(s)=\operatorname{AJ}(Y_s-Y_0)
@@ -252,7 +252,7 @@ $$
 =\int_0^1\left(\int_{Y_{\gamma(t)}}\iota_{V(t)}u\right)dt
 $$
 
-となる。左辺の引き戻しは写像 $(t,y)\mapsto f_{\gamma(t)}(y)$ による。$V(t)$ はその $t$ 方向の速度で、$\iota$ は形式の第一引数にベクトルを入れる操作である。向きは区間を先、$Y_0$ を後に取るので、境界は終点のファイバーから始点を引いたものになる。
+となる。左辺の引き戻しは写像 $(t,y)\mapsto f_{\gamma(t)}(y)$ による。実際、積の向きを表す基底 $(\partial_t,e_1,\ldots,e_{2d})$ に対し、引き戻しの評価は $u(V(t),df_{\gamma(t)}e_1,\ldots,df_{\gamma(t)}e_{2d})$ となる。この値が内側の積分の被積分形式である。$V(t)$ はその $t$ 方向の速度で、$\iota$ は形式の第一引数にベクトルを入れる操作である。向きは区間を先、$Y_0$ を後に取るので、境界は終点のファイバーから始点を引いたものになる。
 
 パラメータ内の二つの経路を端点固定で変形すると、その掃過鎖の差は変形で掃いた一つ高い次元の鎖の境界になる。$du=0$ なので [一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes) により積分差は零である。円板は凸なので直線と折れ線を端点固定で結べる。従って端点 $s$ の近くの短い経路を連結すれば、掃過積分 $I(s)(u)$ の微分は
 
@@ -323,7 +323,7 @@ $$
 =[1/2+i/4].
 $$
 
-正整数 $m$ 倍で周期格子に入る条件は $m/2,m/4$ がともに整数であることだから、最小の $m$ は4。点差は対角族により代数的同値で零である。非零のAbel–Jacobi値はこれと両立する。
+正整数 $m$ 倍で周期格子に入る条件は $m/2,m/4$ がともに整数であることだから、最小の $m$ は4。点差は [代数的同値](../../CYC/CYC11/index.md#def-cyc11-algebraic-equivalence) の対角族により零である。非零のAbel–Jacobi値はこれと両立する。
 <!-- solution-end -->
 
 <a id="ex-hcp8-a3"></a>
@@ -483,11 +483,11 @@ $$
 
 (3) 追加した点差の積分は $s$ なので $\operatorname{AJ}(D'_s)=[s]$。一定の重み1構造のコホモロジー側で座標1を代表する固定ベクトルを $v$ とすれば $sv$ は正則持ち上げである。微分 $v\,ds$ は $F^0=\mathcal H$ に属するので [通常関数](#def-hcp8-normal-function) である。
 
-(4) $0<|s|<1/8$ なら、非零の格子点の絶対値は少なくとも1なので $[s]\ne0$。前講第6節の有理同値への降下より $D'_s$ は有理同値で零ではない。一方、$D'_s$ は点差の整数線形結合だから $A^1(E)$ に属する。従って [Griffiths群](#def-hcp8-griffiths-group) の元は零である。この例は同じ因子について有理同値での非零性、代数的同値での零性、通常関数の非零性が同時に成立することを示す。
+(4) $0<|s|<1/8$ なら、非零の格子点の絶対値は少なくとも1なので $[s]\ne0$。[前講のAbel–Jacobi写像](../HCP7/index.md#def-hcp7-abel-jacobi) の第6節で引用した有理同値への降下より $D'_s$ は有理同値で零ではない。一方、$D'_s$ は点差の整数線形結合だから $A^1(E)$ に属する。従って [Griffiths群](#def-hcp8-griffiths-group) の元は零である。この例は同じ因子について有理同値での非零性、代数的同値での零性、通常関数の非零性が同時に成立することを示す。
 <!-- solution-end -->
 
 ## 7. 次講への接続
 
 閉じた射影多様体の純粋なHodge構造と周期の商から、サイクルの同値関係および族の微分条件を調べた。次講では開曲線などのコホモロジーで異なる重みが混ざる理由を学び、混合Hodge構造を導入する。
 
-参考文献：Claire Voisin, *Hodge Theory and Complex Algebraic Geometry II*, Cambridge University Press, 2003（代数的サイクルとAbel–Jacobi写像）； Phillip Griffiths, *On the periods of certain rational integrals: I, II*, Annals of Mathematics 90 (1969), 460–495, 496–541（周期の変動）。本講の水平性の証明は固定多様体上の滑らかな族に限定したものである。
+参考文献：Claire Voisin, *Hodge Theory and Complex Algebraic Geometry II*, Cambridge University Press, 2003（代数的サイクルとAbel–Jacobi写像）； Phillip A. Griffiths, *On the periods of certain rational integrals: I, II*, Annals of Mathematics 90 (1969), 460–495, 496–541（周期の変動）。本講の水平性の証明は固定多様体上の滑らかな族に限定したものである。
