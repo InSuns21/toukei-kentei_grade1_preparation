@@ -16,11 +16,15 @@ $$
 1\le p\le n,\qquad d=n-p,\qquad k=2d+1
 $$
 
-と固定する。整数係数の代数的サイクル $Z$ の実次元は $2d$ である。
+と固定する。[整数係数の代数的サイクル](../../CYC/CYC1/index.md#def-cyc1-cycle) $Z$ は複素次元 $d$ の既約閉部分多様体の有限整数線形結合であり、各成分の実次元は $2d$ である。
+
+以下、整数 $d=n-p$ と区別して、微分形式に作用する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)を $\mathrm d$ と書く。
+
+$H_j(X;R)$ と $H^j(X;R)$ は係数 $R$ の特異ホモロジーとコホモロジーである。
 
 [射影埋め込みからのKähler形式](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により $X$ はコンパクトKähler多様体として扱える。
 
-[CYC11のホモロジー的同値](../../CYC/CYC11/index.md#def-cyc11-homological-equivalence)に従い、本講では零性を整数係数で要求する。すなわち、基本類が $H_{2d}(X;\mathbb Z)$ で零となるものを扱う。有理係数だけで零となるねじれ類では、元のサイクルを境界とする整数鎖の存在は保証されない。
+[CYC11のホモロジー的同値](../../CYC/CYC11/index.md#def-cyc11-homological-equivalence)に従い、本講では零性を整数係数で要求する。すなわち、[複素サイクルの基本類](../../CYC/CYC10/index.md#def-cyc10-fundamental-class)が $H_{2d}(X;\mathbb Z)$ で零となるものを扱う。[整数係数のPoincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)により、これは余次元側のサイクル類が $H^{2p}(X;\mathbb Z)$ で零となる条件と同値である。有理係数だけで零となるねじれ類では、元のサイクルを境界とする整数鎖の存在は保証されない。
 
 ## 2. 奇数次数のHodge分解から周期の商へ
 
@@ -30,15 +34,29 @@ $$
 W=F^{d+1}V=\bigoplus_{a\ge d+1}H^{a,k-a}
 $$
 
-と置く。ここで第一添字 $a$ は正則方向の微分形式の次数を表す。$W^*=\operatorname{Hom}_{\mathbb C}(W,\mathbb C)$ は複素線形汎関数の空間である。
+と置く。
 
-閉じた整数 $k$ 鎖のホモロジー類 $c$ を一つ取る。閉形式で代表されたコホモロジー類 $u\in W$ に対する積分を
+ここで $H^{a,b}$ は型 $(a,b)$ の調和代表を持つコホモロジー類の空間であり、第一添字 $a$ は正則方向、第二添字 $b$ は反正則方向の次数を表す。
+
+$F^r$ は第一添字が $r$ 以上の成分を集めた部分空間、$b_k(X)=\dim_{\mathbb C}V$ は第 $k$ Betti数である。
+
+$\overline W$ は $W$ の各元の複素共役からなる部分空間である。
+
+$W^*=\operatorname{Hom}_{\mathbb C}(W,\mathbb C)$ は複素線形汎関数の空間である。
+
+[特異ホモロジー群](../../../幾何系/ATOP/ATOP16/index.md#def-atop16-singular-homology)の閉じた整数 $k$ 鎖の類 $c$ を一つ取る。境界作用素を $\partial$ と書く。閉形式で代表されたコホモロジー類 $u\in W$ に対する積分を
 
 $$
 L_c(u)=\int_c u
 $$
 
-と書く。閉じた鎖なので、代表形式を完全形式だけ変えても[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により値は変わらない。したがって $L_c$ は $W^*$ の元である。整数ホモロジーの像 $\Lambda=\{L_c:c\in H_k(X;\mathbb Z)\}$ が周期全体を表す。
+と書く。ここで $\int_c u$ は、ホモロジー類 $c$ の積分可能な代表鎖上で、$u$ の閉微分形式の代表を積分する略記である。閉じた鎖なので、代表形式を完全形式だけ変えても[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により値は変わらない。鎖を境界 $\partial B$ だけ変えた場合も、閉代表 $\alpha$ に対して
+
+$$
+\int_{\partial B}\alpha=\int_B\mathrm d\alpha=0
+$$
+
+となる。したがって $L_c$ は $W^*$ の元である。整数ホモロジーの像 $\Lambda=\{L_c:c\in H_k(X;\mathbb Z)\}$ が周期全体を表す。
 
 実ベクトル空間の実基底の整数係数線形結合全体を全格子という。複素ベクトル空間を実空間とみなして全格子で割った加法群は複素トーラスとなる。整数ホモロジーの周期像が実際に全格子になることを次の命題で確認する。
 
@@ -94,7 +112,7 @@ $$
 これが全格子である。ねじれ類は複素数への加法的評価で零となるため、格子を増やさない。
 <!-- proof-end -->
 
-格子が離散であることは、実基底による座標で $\mathbb Z^{2g}$ の点が互いに離れていることから分かる。また全ての実座標を整数だけずらして区間 $[0,1]$ に入れられるので、基本平行多面体の像が商全体を覆う。従ってこの商はコンパクトであり、格子の平行移動は正則だから複素トーラスとなる。
+格子が離散であることは、実基底による座標で $\mathbb Z^{2g}$ の点が互いに離れていることから分かる。また全ての実座標を整数だけずらして区間 $[0,1]$ に入れられるので、基本平行多面体の像が商全体を覆う。従ってこの商はコンパクトであり、格子の平行移動は正則だから複素トーラスとなる。この周期商を以下のように定義する。
 
 <a id="def-hcp7-intermediate-jacobian"></a>
 
@@ -131,13 +149,31 @@ $$
 
 となる。
 
-汎関数 $L$ は $L(dz)$ で一意に決まるので $W^*\simeq\mathbb C$。二つの生成閉曲線で $dz$ を積分すると、それぞれ $1,\tau$ を得る。実座標行列は
+汎関数 $L$ は $L(dz)$ で一意に決まる。実際、任意の $u\in W$ は $u=\lambda\,dz$ と書け、$L(u)=\lambda L(dz)$ だから $W^*\simeq\mathbb C$ である。
+
+$dz=\mathrm d z$ は複素平面の座標 $z$ の外微分であり、格子平行移動で不変なので商上の一次形式を定める。
+
+二つの生成閉曲線の持ち上げ $z(t)=t$ と $z(t)=\tau t$（$0\le t\le1$）に対し、引き戻しは $z'(t)\,dt$ となる。従って積分は
+
+$$
+\int_0^1dt=1,\qquad \int_0^1\tau\,dt=\tau
+$$
+
+である。
+
+全格子の条件は、二つの周期が複素一次元空間を実二次元空間とみたときの実基底となることである。$\mathbb C$ の実基底 $(1,i)$ に関して $1=1\cdot1+0\cdot i$、$\tau=(\operatorname{Re}\tau)1+(\operatorname{Im}\tau)i$ と展開する。実数 $x,y$ に対し
+
+$$
+x+y\tau=(x+y\operatorname{Re}\tau)+i\,y\operatorname{Im}\tau.
+$$
+
+従って周期の実線形結合を実部・虚部へ写す行列は
 
 $$
 \begin{pmatrix}1&\operatorname{Re}\tau\\0&\operatorname{Im}\tau\end{pmatrix}.
 $$
 
-行列式は $\operatorname{Im}\tau>0$ だから二つの周期は実独立で、実二次元全体を張る。従ってこの例では定義の周期格子が全格子になっており、
+虚部が零なら $y\operatorname{Im}\tau=0$ から $y=0$、実部が零なら $x=0$ となる。これは行列式が $\operatorname{Im}\tau>0$ であることによる可逆性と同じ判定である。二つの周期は実独立であり、実二次元全体を張る。整数閉曲線が二つの生成元の整数線形結合であることから、周期像はこの実基底の整数線形結合全体に等しい。従ってこの例では定義の周期格子が全格子になっており、
 
 $$
 J^1(E)=\mathbb C/(\mathbb Z+\tau\mathbb Z)=E
@@ -176,7 +212,28 @@ $F^p$ の元を上半分の型の形式と積にすると正則次数が $n$ を
 <!-- proof-start -->
 ### 証明
 
-$V'=H^{2p-1}(X;\mathbb C)$ とする。複素向きに関する双対性の規約を $\int_c u=\int_Xu\smile\operatorname{PD}(c)$ とし、写像 $T:V'\to W^*$ を
+$V'=H^{2p-1}(X;\mathbb C)$ とする。
+
+$\smile$ はコホモロジーのcup積であり、de Rham表示では微分形式の外積に対応する。$\int_X$ は複素向きの基本類 $[X]$ による評価である。
+
+[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の写像を $D(v)=v\frown[X]$ と書く。
+
+[cup積とcap積の評価関係](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-cup-evaluation)では $D(v)$ 上の $u$ の評価は $(v\smile u)([X])$ である。
+
+両者は奇数次数なので、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)により 次の符号が生じる。
+
+$$
+v\smile u=-u\smile v.
+$$
+
+従って本講の積の順序では $\operatorname{PD}(c)=-D^{-1}(c)$ と置けば
+
+$$
+\int_Xu\smile\operatorname{PD}(c)
+=\int_XD^{-1}(c)\smile u=\int_c u
+$$
+
+となる。この式は整数類を複素係数に写したものにも成り立つ。この符号は整数群の像を変えない。写像 $T:V'\to W^*$ を
 
 $$
 T(v)(u)=\int_X u\smile v
@@ -190,15 +247,29 @@ $$
 
 従って全ての型別積は正則次数が $n$ を超え、積分は零である。よって $F^pV'\subset\ker T$。
 
-一方、[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の非退化な複素評価対 $H^k\times V'\to\mathbb C$ により、$V'$ は $(H^k)^*$ に同型である。
+一方、有限CW複体の整数鎖・コチェイン複体を $\mathbb C$ へ係数拡張すると、ホモロジーとコホモロジーも係数拡張される（$\mathbb C$ は $\mathbb Z$ 上平坦であり、完全列を保存する）。cap積の式も係数拡張と両立するので、先ほどの整数係数の双対同型は複素係数でも同型を与える。
+
+これと[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)を組み合わせれば、$v$ を $\operatorname{PD}^{-1}(v)$ に送り、そのホモロジー類で $u$ を評価する写像は $V'$ から $(H^k(X;\mathbb C))^*$ への同型となる。
 
 任意の $W$ 上の汎関数は補空間 $\overline W$ 上で零と置けば $H^k$ 全体に延長できるので $T$ は全射である。
 
 $V'$ の次元は $b_k=2g$ であり、従って $\dim\ker T=g$。
 
-奇数次数 $2p-1$ のHodge分解でも共役は上半分と下半分を交換する。従って $\dim F^pV'=g$ であり、先ほどの包含と次元一致から $\ker T=F^pV'$ が従う。
+奇数次数 $2p-1$ の[Hodge分解の共役対称性](../../../幾何系/HOD/HOD1-07/index.md#thm-hod1-07-hodge-conjugation)でも共役は第一添字 $s\ge p$ の上半分と $s\le p-1$ の下半分を交換する。従って $\dim F^pV'=g$ であり、先ほどの包含と次元一致から $\ker T=F^pV'$ が従う。
 
-整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。まず核 $F^pV'$ で割り、その後整数像で割ると主張の同型になる。
+整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。
+
+$T$ の核が $F^pV'$ であり、整数像が $\Lambda$ に全射で写る。
+
+従って $v$ が $\Lambda$ へ写ることは、ある整数類 $v_{\mathbb Z}$ に対して次の同値な条件が成り立つことである。
+
+$$
+T(v-v_{\mathbb Z})=0
+\quad\Longleftrightarrow\quad
+v-v_{\mathbb Z}\in F^pV'.
+$$
+
+よって $T$ が誘導する周期商の写像は全単射である。複素線形な $T$ に由来するので複素トーラスの同型となる。
 <!-- proof-end -->
 
 例えば $n=3,p=2$ なら $d=1$ で $k=3$。コホモロジー側も三次であり、$F^2=H^{3,0}\oplus H^{2,1}$ である。これに対し $n=4,p=3$ なら鎖の積分は三次、コホモロジー側は五次になる。添字 $p$ と $d$ を混ぜないことが重要である。
@@ -216,17 +287,17 @@ $$
 \partial\Gamma=z
 $$
 
-を満たす整数 $(2d+1)$ 鎖 $\Gamma$ が存在する。閉じた鎖ではないので、任意の閉形式の代表で積分することはできない。実際、$d\beta$ を足せば
+を満たす整数 $(2d+1)$ 鎖 $\Gamma$ が存在する。閉じた鎖ではないので、任意の閉形式の代表で積分することはできない。実際、$\mathrm d\beta$ を足せば
 
 $$
-\int_\Gamma d\beta=\int_z\beta
+\int_\Gamma \mathrm d\beta=\int_z\beta
 $$
 
 となる。右辺が消える仕組みを作るため、$F^{d+1}$ に属する型だけを持つ代表を使う。
 
 $F^r A^\ell(X)$ は滑らかな複素 $\ell$ 形式のうち第一型次数が $r$ 以上の成分だけからなる部分空間とする。
 
-外微分は $\partial+\bar\partial$ なので、この部分空間を保存する。
+微分形式に作用する型別外微分 $\partial,\bar\partial$ はそれぞれ第一・第二型次数を一つ増やす。鎖に作用する境界記号 $\partial\Gamma$ とは別の作用素である。外微分は $\mathrm d=\partial+\bar\partial$ なので、この部分空間を保存する。$\mathrm d$ 完全とは滑らかな形式の外微分として書けることをいう。原始形式とは、その外微分が指定された形式になる一つ低い次数の形式である。
 
 $W$ の各元は[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition)の型別調和代表を足して閉じた $F^{d+1}A^k(X)$ の形式で代表できる。
 
@@ -235,10 +306,10 @@ $W$ の各元は[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-0
 <!-- formal-statement-start -->
 > **補題（フィルトレーションを保つ原始形式）**
 >
-> コンパクトKähler多様体 $X$ 上で $\alpha\in F^r A^\ell(X)$ が $d$ 完全とする。整数 $1\le r\le\ell$ に対し
+> コンパクトKähler多様体 $X$ 上で $\alpha\in F^r A^\ell(X)$ が $\mathrm d$ 完全とする。整数 $1\le r\le\ell$ に対し
 
 $$
-\alpha=d\beta,\qquad \beta\in F^r A^{\ell-1}(X)
+\alpha=\mathrm d\beta,\qquad \beta\in F^r A^{\ell-1}(X)
 $$
 
 > を満たす滑らかな形式 $\beta$ が存在する。
@@ -251,15 +322,15 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第一型次数が $j\ge r$ 未満の成分を持たない $d$ 完全形式 $\eta$ を考える。最初は $\eta=\alpha,j=r$ と取る。$d\eta=0$ の型 $(j,\ell-j+1)$ 成分は $\bar\partial\eta^{j,\ell-j}=0$ である。$\partial$ から同じ型を作るには第一次数 $j-1$ の成分が必要だが、それは零である。
+第一型次数が $j\ge r$ 未満の成分を持たない $\mathrm d$ 完全形式 $\eta$ を考える。最初は $\eta=\alpha,j=r$ と取る。$\mathrm d\eta=0$ の型 $(j,\ell-j+1)$ 成分は $\bar\partial\eta^{j,\ell-j}=0$ である。$\partial$ から同じ型を作るには第一次数 $j-1$ の成分が必要だが、それは零である。
 
-$\eta=d\xi$ と書けるので任意の調和 $\ell$ 形式 $h$ に対し
+$\langle\cdot,\cdot\rangle$ をKähler計量による形式の $L^2$ 内積、$\mathrm d^*$ を外微分の形式的随伴とする。調和形式 $h$ は $\mathrm d^*h=0$ を満たす。$\eta=\mathrm d\xi$ と書けるので任意の調和 $\ell$ 形式 $h$ に対し
 
 $$
-\langle\eta,h\rangle=\langle\xi,d^*h\rangle=0.
+\langle\eta,h\rangle=\langle\xi,\mathrm d^*h\rangle=0.
 $$
 
-型別成分が互いに直交し、Kähler多様体上のDolbeault調和形式は $d$ 調和でもあることから、$\eta^{j,\ell-j}$ は同じ型の全てのDolbeault調和形式と直交する。[Dolbeaultコホモロジーの調和代表](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-dolbeault-harmonic)により、そのDolbeault類は零である。
+[型別成分の直交性](../../../幾何系/HOD/HOD1-01/index.md#prop-hod1-01-type-orthogonality)と[Kähler上の三Laplacian一致](../../../幾何系/HOD/HOD1-05/index.md#thm-hod1-05-laplacian-equality)により、同じ型のDolbeault調和形式 $h$ は $\mathrm d$ 調和でもあり、$\langle\eta^{j,\ell-j},h\rangle=\langle\eta,h\rangle=0$ となる。従って、$\eta^{j,\ell-j}$ は同じ型の全てのDolbeault調和形式と直交する。[Dolbeaultコホモロジーの調和代表](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-dolbeault-harmonic)により、そのDolbeault類は零である。
 
 $\ell-j\ge1$ なら、ある型 $(j,\ell-j-1)$ の形式 $\beta_j$ が存在して
 
@@ -267,16 +338,16 @@ $$
 \eta^{j,\ell-j}=\bar\partial\beta_j
 $$
 
-となる。$\eta-d\beta_j$ の第一次数 $j$ 成分は零であり、それより小さい成分もない。
+となる。$\mathrm d\beta_j=\partial\beta_j+\bar\partial\beta_j$ の二つの型はそれぞれ $(j+1,\ell-j-1)$ と $(j,\ell-j)$ である。従って $\eta-\mathrm d\beta_j$ の第一次数 $j$ 成分は $\eta^{j,\ell-j}-\bar\partial\beta_j=0$ であり、それより小さい成分もない。
 
-しかも $\eta-d\beta_j=d(\xi-\beta_j)$ は依然として完全である。
+しかも $\eta-\mathrm d\beta_j=\mathrm d(\xi-\beta_j)$ は依然として完全である。
 
 $\ell-j=0$ なら負の第二次数の形式はないため、Dolbeault類が零であること自体が $\eta^{j,0}=0$ を意味する。このとき $\beta_j=0$ とする。
 
 この操作を $j=r,\ldots,\ell$ について行う。最後には全型が零となるので、各段階の等式を足すと
 
 $$
-\alpha=d\left(\sum_{j=r}^{\ell}\beta_j\right).
+\alpha=\mathrm d\left(\sum_{j=r}^{\ell}\beta_j\right).
 $$
 
 各 $\beta_j$ の第一次数は $j\ge r$ なので、和を $\beta$ とすれば条件を満たす。
@@ -313,12 +384,12 @@ $$
 <!-- proof-start -->
 ### 証明
 
-同じ $u$ を表す二つの閉じたフィルトレーション内の形式 $\alpha,\alpha'$ を取る。差は $d$ 完全で、やはり第一型次数が $d+1$ 以上である。
+同じ $u$ を表す二つの閉じたフィルトレーション内の形式 $\alpha,\alpha'$ を取る。差は $\mathrm d$ 完全で、やはり第一型次数が $d+1$ 以上である。
 
 [フィルトレーションを保つ原始形式](#lem-hcp7-filtered-primitive)から
 
 $$
-\alpha'-\alpha=d\beta,\qquad
+\alpha'-\alpha=\mathrm d\beta,\qquad
 \beta\in F^{d+1}A^{2d}(X).
 $$
 
@@ -332,7 +403,7 @@ $$
 
 $$
 \int_\Gamma\alpha'-\int_\Gamma\alpha
-=\int_\Gamma d\beta=\int_z\beta=0.
+=\int_\Gamma \mathrm d\beta=\int_z\beta=0.
 $$
 
 これで代表への非依存性が示された。代表を足したものは和の代表であり、複素定数倍も型の条件と閉性を保存するので、積分の線形性から $I_\Gamma\in W^*$ となる。
@@ -353,7 +424,7 @@ $$
 I_{\Gamma_1+\Gamma_2}=I_{\Gamma_1}+I_{\Gamma_2}.
 $$
 
-周期格子で割ってもこの等式は保たれるので加法性が従う。
+周期格子で割ってもこの等式は保たれるので加法性が従う。このように境界鎖の積分を周期商へ送る準同型が得られる。
 <!-- proof-end -->
 
 <a id="def-hcp7-abel-jacobi"></a>
@@ -379,7 +450,7 @@ $$
 
 連結な曲線では点の基本類は全て同じなので $P-Q\in Z^1_{\rm hom}(E)$。
 
-複素平面の線分 $t\mapsto t(1+i)/3$ を商へ写すと、向きは $Q$ から $P$ であり、その境界は $P-Q$ になる。
+複素平面の線分 $z(t)=t(1+i)/3$（$0\le t\le1$）を商へ写した鎖を $\Gamma$ とする。向きは $Q$ から $P$ であり、その境界は $P-Q$ になる。$dz$ は複素座標 $z$ の外微分 $\mathrm d z$ を表す。経路へ引き戻せば連鎖律から $dz=z'(t)\,dt$ となり、ここでは $z'(t)=(1+i)/3$ である。
 
 $$
 \int_\Gamma dz=\int_0^1\frac{1+i}{3}\,dt
@@ -405,7 +476,7 @@ $$
 \operatorname{AJ}:CH^p(X)_{\rm hom}\longrightarrow J^p(X)
 $$
 
-が得られる。ここで $CH^p(X)_{\rm hom}$ は整数係数Chow群のサイクル類写像の核である。本講で証明した境界鎖積分の構成と、この有理同値への降下の引用を区別する。
+が得られる。ここで $CH^p(X)_{\rm hom}$ は[整数係数Chow群](../../CYC/CYC1/index.md#def-cyc1-rational-equivalence)の[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)の核である。本講で証明した境界鎖積分の構成と、この有理同値への降下の引用を区別する。
 
 曲線の点差の非零例は、代数同値ならAbel–Jacobi値が零になるという推論が誤りであることも示す。実際、連結な曲線上では点は対角の族で代数同値になる（[代数的同値](../../CYC/CYC11/index.md#def-cyc11-algebraic-equivalence)）。しかし第5節の点差には非零のAbel–Jacobi値がある。次講ではこれらの同値関係と写像の核をさらに分けて扱う。
 
@@ -456,10 +527,10 @@ $E=\mathbb C/(\mathbb Z+2i\mathbb Z)$ とする。$Q=[i/2]$、$P=[1/4+i]$ を取
 <!-- solution-start -->
 ### 詳細解答
 
-$Q$ の持ち上げから $P$ の持ち上げへ向かう経路は $\gamma(t)=i/2+t(1/4+i/2)$ である。その積分は
+$Q$ の持ち上げから $P$ の持ち上げへ向かう直線は $\gamma(t)=i/2+t(1/4+i/2)$（$0\le t\le1$）である。$dz$ の引き戻しは $\gamma'(t)\,dt=(1/4+i/2)\,dt$ であるから、その積分は
 
 $$
-\int_\gamma dz=\frac14+\frac i2.
+\int_\gamma dz=\int_0^1\left(\frac14+\frac i2\right)\,dt=\frac14+\frac i2.
 $$
 
 従って [Abel–Jacobi写像](#def-hcp7-abel-jacobi)の値はこの複素数の周期格子による剰余類。
@@ -498,7 +569,7 @@ $E=\mathbb C/(\mathbb Z+\tau\mathbb Z)$、$\operatorname{Im}\tau>0$ とする。
 <!-- solution-start -->
 ### 詳細解答
 
-二つの経路は商へ写せばいずれも境界 $P-Q$ を持つ。第一の積分は $\int_0^1 z_0\,dt=z_0$。第二の積分は
+二つの経路は商へ写せばいずれも境界 $P-Q$ を持つ。持ち上げはそれぞれ $z_1(t)=tz_0$ と $z_2(t)=t(z_0+2-\tau)$（$0\le t\le1$）であり、$dz$ の引き戻しは $z_1'(t)\,dt,z_2'(t)\,dt$ である。第一の積分は $\int_0^1 z_0\,dt=z_0$。第二の積分は
 
 $$
 \int_0^1(z_0+2-\tau)\,dt=z_0+2-\tau.
@@ -520,9 +591,9 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-ここでは $d=4-2=2$、基本鎖の実次元は4、境界鎖の次数は5である。差 $\alpha'-\alpha$ は $d$ 完全で、可能な型は $(3,2),(4,1)$ のみである。
+ここでは $d=4-2=2$、基本鎖の実次元は4、境界鎖の次数は5である。差 $\alpha'-\alpha$ は $\mathrm d$ 完全で、可能な型は $(3,2),(4,1)$ のみである。
 
-[フィルトレーションを保つ原始形式](#lem-hcp7-filtered-primitive)を $\ell=5,r=3$ で適用すると、$\alpha'-\alpha=d\beta$ で $\beta\in F^3A^4$ を取れる。
+[フィルトレーションを保つ原始形式](#lem-hcp7-filtered-primitive)を $\ell=5,r=3$ で適用すると、$\alpha'-\alpha=\mathrm d\beta$ で $\beta\in F^3A^4$ を取れる。
 
 $\beta$ の型は $(3,1),(4,0)$ である。$Z$ の正則部分は複素二次元なので第一次数3、4の形式はどちらも引き戻しが零となる。
 
@@ -554,7 +625,13 @@ $$
 
 任意の複素数 $x+iy$ に対し $a=x,b=y$ を取れば全射であり、値が零なら $a=b=0$ なので単射である。
 
-この例では $e_1+i e_2$ と $e_1-i e_2$ の係数行列の行列式が $-2i\ne0$ なので、$V=W\oplus\overline W$ が成り立つ。これは[奇数次数の周期格子](#prop-hcp7-period-lattice)の直和条件に対応する。
+この例では複素基底 $(e_1,e_2)$ における $e_1+i e_2$ と $e_1-i e_2$ の座標を列に並べると
+
+$$
+\begin{pmatrix}1&1\\i&-i\end{pmatrix}
+$$
+
+となる。行列式は $-i-i=-2i\ne0$ であり、行列の二つの列は複素線形独立で全空間を張るので、$V=W\oplus\overline W$ が成り立つ。これは[奇数次数の周期格子](#prop-hcp7-period-lattice)の直和条件に対応する。
 
 一方 $W'$ の共役は $W'$ 自身である。制限値 $\lambda(e_1)=a$ は $b$ の情報を失うため核は $\lambda(e_1)=0$ の一次元空間となる。さらに像は複素一次元空間の実軸だけであり全射でもない。
 <!-- solution-end -->
@@ -607,7 +684,7 @@ $$
 \partial\Gamma=2(A-O)+(B-O)-(C-O)=Z.
 $$
 
-積分は線形だから
+各点の持ち上げを $w$ とすれば直線経路は $z(t)=tw$（$0\le t\le1$）であり、引き戻し $dz=w\,dt$ の積分は $w$ である。積分は線形だから
 
 $$
 \int_\Gamma dz
