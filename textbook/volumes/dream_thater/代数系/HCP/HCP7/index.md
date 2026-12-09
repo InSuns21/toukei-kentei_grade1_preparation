@@ -16,7 +16,11 @@ $$
 1\le p\le n,\qquad d=n-p,\qquad k=2d+1
 $$
 
-と固定する。[整数係数の代数的サイクル](../../CYC/CYC1/index.md#def-cyc1-cycle) $Z$ は複素次元 $d$ の既約閉部分多様体の有限整数線形結合であり、各成分の実次元は $2d$ である。以下、整数 $d=n-p$ と区別して、微分形式に作用する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)を $\mathrm d$ と書く。$H_j(X;R)$ と $H^j(X;R)$ は係数 $R$ の特異ホモロジーとコホモロジーである。
+と固定する。[整数係数の代数的サイクル](../../CYC/CYC1/index.md#def-cyc1-cycle) $Z$ は複素次元 $d$ の既約閉部分多様体の有限整数線形結合であり、各成分の実次元は $2d$ である。
+
+以下、整数 $d=n-p$ と区別して、微分形式に作用する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)を $\mathrm d$ と書く。
+
+$H_j(X;R)$ と $H^j(X;R)$ は係数 $R$ の特異ホモロジーとコホモロジーである。
 
 [射影埋め込みからのKähler形式](../../../幾何系/KAH/KAH1-14/index.md#thm-kah1-14-projective-integral)により $X$ はコンパクトKähler多様体として扱える。
 
@@ -30,7 +34,15 @@ $$
 W=F^{d+1}V=\bigoplus_{a\ge d+1}H^{a,k-a}
 $$
 
-と置く。ここで $H^{a,b}$ は型 $(a,b)$ の調和代表を持つコホモロジー類の空間であり、第一添字 $a$ は正則方向、第二添字 $b$ は反正則方向の次数を表す。$F^r$ は第一添字が $r$ 以上の成分を集めた部分空間、$b_k(X)=\dim_{\mathbb C}V$ は第 $k$ Betti数、$\overline W$ は $W$ の各元の複素共役からなる部分空間である。$W^*=\operatorname{Hom}_{\mathbb C}(W,\mathbb C)$ は複素線形汎関数の空間である。
+と置く。
+
+ここで $H^{a,b}$ は型 $(a,b)$ の調和代表を持つコホモロジー類の空間であり、第一添字 $a$ は正則方向、第二添字 $b$ は反正則方向の次数を表す。
+
+$F^r$ は第一添字が $r$ 以上の成分を集めた部分空間、$b_k(X)=\dim_{\mathbb C}V$ は第 $k$ Betti数である。
+
+$\overline W$ は $W$ の各元の複素共役からなる部分空間である。
+
+$W^*=\operatorname{Hom}_{\mathbb C}(W,\mathbb C)$ は複素線形汎関数の空間である。
 
 [特異ホモロジー群](../../../幾何系/ATOP/ATOP16/index.md#def-atop16-singular-homology)の閉じた整数 $k$ 鎖の類 $c$ を一つ取る。境界作用素を $\partial$ と書く。閉形式で代表されたコホモロジー類 $u\in W$ に対する積分を
 
@@ -100,7 +112,7 @@ $$
 これが全格子である。ねじれ類は複素数への加法的評価で零となるため、格子を増やさない。
 <!-- proof-end -->
 
-格子が離散であることは、実基底による座標で $\mathbb Z^{2g}$ の点が互いに離れていることから分かる。また全ての実座標を整数だけずらして区間 $[0,1]$ に入れられるので、基本平行多面体の像が商全体を覆う。従ってこの商はコンパクトであり、格子の平行移動は正則だから複素トーラスとなる。この周期商を余次元 $p$ の中間Jacobianと呼ぶ。
+格子が離散であることは、実基底による座標で $\mathbb Z^{2g}$ の点が互いに離れていることから分かる。また全ての実座標を整数だけずらして区間 $[0,1]$ に入れられるので、基本平行多面体の像が商全体を覆う。従ってこの商はコンパクトであり、格子の平行移動は正則だから複素トーラスとなる。この周期商を以下のように定義する。
 
 <a id="def-hcp7-intermediate-jacobian"></a>
 
@@ -137,7 +149,17 @@ $$
 
 となる。
 
-汎関数 $L$ は $L(dz)$ で一意に決まる。実際、任意の $u\in W$ は $u=\lambda\,dz$ と書け、$L(u)=\lambda L(dz)$ だから $W^*\simeq\mathbb C$ である。$dz=\mathrm d z$ は複素平面の座標 $z$ の外微分であり、格子平行移動で不変なので商上の一次形式を定める。二つの生成閉曲線の持ち上げ $z(t)=t$ と $z(t)=\tau t$（$0\le t\le1$）に対し、引き戻しは $z'(t)\,dt$ となるので積分はそれぞれ $1,\tau$ である。
+汎関数 $L$ は $L(dz)$ で一意に決まる。実際、任意の $u\in W$ は $u=\lambda\,dz$ と書け、$L(u)=\lambda L(dz)$ だから $W^*\simeq\mathbb C$ である。
+
+$dz=\mathrm d z$ は複素平面の座標 $z$ の外微分であり、格子平行移動で不変なので商上の一次形式を定める。
+
+二つの生成閉曲線の持ち上げ $z(t)=t$ と $z(t)=\tau t$（$0\le t\le1$）に対し、引き戻しは $z'(t)\,dt$ となる。従って積分は
+
+$$
+\int_0^1dt=1,\qquad \int_0^1\tau\,dt=\tau
+$$
+
+である。
 
 全格子の条件は、二つの周期が複素一次元空間を実二次元空間とみたときの実基底となることである。$\mathbb C$ の実基底 $(1,i)$ に関して $1=1\cdot1+0\cdot i$、$\tau=(\operatorname{Re}\tau)1+(\operatorname{Im}\tau)i$ と展開する。実数 $x,y$ に対し
 
@@ -190,7 +212,21 @@ $F^p$ の元を上半分の型の形式と積にすると正則次数が $n$ を
 <!-- proof-start -->
 ### 証明
 
-$V'=H^{2p-1}(X;\mathbb C)$ とする。$\smile$ はコホモロジーのcup積であり、de Rham表示では微分形式の外積に対応する。$\int_X$ は複素向きの基本類 $[X]$ による評価である。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の写像を $D(v)=v\frown[X]$ と書く。[cup積とcap積の評価関係](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-cup-evaluation)では $D(v)$ 上の $u$ の評価は $(v\smile u)([X])$ である。両者は奇数次数なので、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)により $v\smile u=-u\smile v$ となる。従って本講の積の順序では $\operatorname{PD}(c)=-D^{-1}(c)$ と置けば
+$V'=H^{2p-1}(X;\mathbb C)$ とする。
+
+$\smile$ はコホモロジーのcup積であり、de Rham表示では微分形式の外積に対応する。$\int_X$ は複素向きの基本類 $[X]$ による評価である。
+
+[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の整数係数の写像を $D(v)=v\frown[X]$ と書く。
+
+[cup積とcap積の評価関係](../../../幾何系/ATOP/ATOP35/index.md#thm-atop35-cup-evaluation)では $D(v)$ 上の $u$ の評価は $(v\smile u)([X])$ である。
+
+両者は奇数次数なので、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)により 次の符号が生じる。
+
+$$
+v\smile u=-u\smile v.
+$$
+
+従って本講の積の順序では $\operatorname{PD}(c)=-D^{-1}(c)$ と置けば
 
 $$
 \int_Xu\smile\operatorname{PD}(c)
@@ -211,7 +247,9 @@ $$
 
 従って全ての型別積は正則次数が $n$ を超え、積分は零である。よって $F^pV'\subset\ker T$。
 
-一方、有限CW複体の整数鎖・コチェイン複体を $\mathbb C$ へ係数拡張すると、ホモロジーとコホモロジーも係数拡張される（$\mathbb C$ は $\mathbb Z$ 上平坦であり、完全列を保存する）。cap積の式も係数拡張と両立するので、先ほどの整数係数の双対同型は複素係数でも同型を与える。これと[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)を組み合わせれば、$v$ を $\operatorname{PD}^{-1}(v)$ に送り、そのホモロジー類で $u$ を評価する写像は $V'$ から $(H^k(X;\mathbb C))^*$ への同型となる。
+一方、有限CW複体の整数鎖・コチェイン複体を $\mathbb C$ へ係数拡張すると、ホモロジーとコホモロジーも係数拡張される（$\mathbb C$ は $\mathbb Z$ 上平坦であり、完全列を保存する）。cap積の式も係数拡張と両立するので、先ほどの整数係数の双対同型は複素係数でも同型を与える。
+
+これと[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)を組み合わせれば、$v$ を $\operatorname{PD}^{-1}(v)$ に送り、そのホモロジー類で $u$ を評価する写像は $V'$ から $(H^k(X;\mathbb C))^*$ への同型となる。
 
 任意の $W$ 上の汎関数は補空間 $\overline W$ 上で零と置けば $H^k$ 全体に延長できるので $T$ は全射である。
 
@@ -219,7 +257,19 @@ $V'$ の次元は $b_k=2g$ であり、従って $\dim\ker T=g$。
 
 奇数次数 $2p-1$ の[Hodge分解の共役対称性](../../../幾何系/HOD/HOD1-07/index.md#thm-hod1-07-hodge-conjugation)でも共役は第一添字 $s\ge p$ の上半分と $s\le p-1$ の下半分を交換する。従って $\dim F^pV'=g$ であり、先ほどの包含と次元一致から $\ker T=F^pV'$ が従う。
 
-整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。$T$ の核が $F^pV'$ であり、整数像が $\Lambda$ に全射で写る。従って $v$ が $\Lambda$ へ写ることは、ある整数類 $v_{\mathbb Z}$ に対して $T(v-v_{\mathbb Z})=0$、すなわち $v-v_{\mathbb Z}\in F^pV'$ となることと同値である。よって $T$ が誘導する周期商の写像は全単射である。複素線形な $T$ に由来するので複素トーラスの同型となる。
+整数係数のPoincaré双対性は $H_k(X;\mathbb Z)$ と $H^{2p-1}(X;\mathbb Z)$ を結ぶ。定めた符号規約のもとで $T(\operatorname{PD}(c))(u)=L_c(u)$ なので、整数群の像はちょうど $\Lambda$ へ写る。
+
+$T$ の核が $F^pV'$ であり、整数像が $\Lambda$ に全射で写る。
+
+従って $v$ が $\Lambda$ へ写ることは、ある整数類 $v_{\mathbb Z}$ に対して次の同値な条件が成り立つことである。
+
+$$
+T(v-v_{\mathbb Z})=0
+\quad\Longleftrightarrow\quad
+v-v_{\mathbb Z}\in F^pV'.
+$$
+
+よって $T$ が誘導する周期商の写像は全単射である。複素線形な $T$ に由来するので複素トーラスの同型となる。
 <!-- proof-end -->
 
 例えば $n=3,p=2$ なら $d=1$ で $k=3$。コホモロジー側も三次であり、$F^2=H^{3,0}\oplus H^{2,1}$ である。これに対し $n=4,p=3$ なら鎖の積分は三次、コホモロジー側は五次になる。添字 $p$ と $d$ を混ぜないことが重要である。
@@ -374,7 +424,7 @@ $$
 I_{\Gamma_1+\Gamma_2}=I_{\Gamma_1}+I_{\Gamma_2}.
 $$
 
-周期格子で割ってもこの等式は保たれるので加法性が従う。このように境界鎖の積分を周期商へ送る準同型をAbel–Jacobi写像と呼ぶ。
+周期格子で割ってもこの等式は保たれるので加法性が従う。このように境界鎖の積分を周期商へ送る準同型が得られる。
 <!-- proof-end -->
 
 <a id="def-hcp7-abel-jacobi"></a>
@@ -581,7 +631,7 @@ $$
 \begin{pmatrix}1&1\\i&-i\end{pmatrix}
 $$
 
-となる。行列式は $-i-i=-2i\ne0$ であり、二つの生成ベクトルは複素線形独立で全空間を張るので、$V=W\oplus\overline W$ が成り立つ。これは[奇数次数の周期格子](#prop-hcp7-period-lattice)の直和条件に対応する。
+となる。行列式は $-i-i=-2i\ne0$ であり、行列の二つの列は複素線形独立で全空間を張るので、$V=W\oplus\overline W$ が成り立つ。これは[奇数次数の周期格子](#prop-hcp7-period-lattice)の直和条件に対応する。
 
 一方 $W'$ の共役は $W'$ 自身である。制限値 $\lambda(e_1)=a$ は $b$ の情報を失うため核は $\lambda(e_1)=0$ の一次元空間となる。さらに像は複素一次元空間の実軸だけであり全射でもない。
 <!-- solution-end -->
