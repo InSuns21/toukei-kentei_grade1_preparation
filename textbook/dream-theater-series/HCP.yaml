@@ -35,7 +35,7 @@ chapters:
     title: "中間Jacobian・Abel–Jacobi写像と積分の周期"
   - id: HCP8
     path: textbook/volumes/dream_thater/代数系/HCP/HCP8
-    status: planned
+    status: completed
     title: "Griffiths群・通常関数・有理同値より弱い不変量"
   - id: HCP9
     path: textbook/volumes/dream_thater/代数系/HCP/HCP9
