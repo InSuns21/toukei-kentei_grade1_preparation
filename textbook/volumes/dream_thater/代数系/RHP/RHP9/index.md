@@ -2,7 +2,7 @@
 
 ## 1. 係数の分母をどこで回収するのか
 
-[RHP8](../RHP8/index.md) では特定のレムニスケートの微分値を調べた。一般のCM楕円曲線では、同じ係数公式を期待することはできない。そこで原点近傍の加法を形式級数として取り出し、変数を適切な大きさに変える。さらに、整係数化を妨げる指数部を特定し、方向を選んでそれを消す。
+[RHP8](../RHP8/index.md) では特定のレムニスケートの微分値を調べた。一般の複素乗法（CM）を持つ楕円曲線では、同じ係数公式を期待することはできない。そこで原点近傍の加法を形式級数として取り出し、変数を適切な大きさに変える。さらに、整係数化を妨げる指数部を特定し、方向を選んでそれを消す。
 
 本講では奇素数 $p$ が虚二次体 $K$ で惰性である場合を主に扱う。$q=p^2$ とする。[RHP6のFrobeniusの偶奇](../RHP6/index.md#prop-rhp6-frobenius-parity) により、剰余体 $\mathbb F_q$ 上では $a\mapsto a^p$ が複素共役に対応する。
 
@@ -100,7 +100,7 @@ $$
 
 前節は一つのモデルであって、任意の曲線がこの座標を持つことを証明したわけではない。次は複素側の曲線と局所側の座標を結び付ける準備である。
 
-[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication) をもつ格子 $\Lambda\subset\mathbb C$ を考える。以下、CMは複素乗法を表す。古典的Weierstrassのシグマ関数 $\sigma_\Lambda$ は奇関数で、原点で $\sigma_\Lambda'(0)=1$、零点は格子点に限られる。ゼータ関数を $\zeta_\Lambda=\sigma_\Lambda'/\sigma_\Lambda$ とすると $\zeta_\Lambda'=-\wp_\Lambda$ である。ここでの $\wp_\Lambda$ は [Weierstrassの楕円関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) である。
+[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication) をもつ格子 $\Lambda\subset\mathbb C$ を考える。古典的Weierstrassのシグマ関数 $\sigma_\Lambda$ は奇関数で、原点で $\sigma_\Lambda'(0)=1$、零点は格子点に限られる。ゼータ関数を $\zeta_\Lambda=\sigma_\Lambda'/\sigma_\Lambda$ とすると $\zeta_\Lambda'=-\wp_\Lambda$ である。ここでの $\wp_\Lambda$ は [Weierstrassの楕円関数](../../../解析系/CA/CA9/index.md#def-ca9-weierstrass-p) である。
 
 古典的準周期公式を入力とする。正の向きの格子基底 $\omega_1,\omega_2$ と面積 $A=\operatorname{Im}(\bar\omega_1\omega_2)>0$ について、$\zeta_\Lambda(z+\omega)-\zeta_\Lambda(z)=\eta(\omega)$、$\eta(\omega_1)\omega_2-\eta(\omega_2)\omega_1=2\pi i$ である。$\eta$ は格子上加法的なので、実基底 $\omega_1,\omega_2$ に対し $\eta(u\omega_1+v\omega_2)=u\eta(\omega_1)+v\eta(\omega_2)$（$u,v\in\mathbb R$）と実線形に延長できる。共役を $\bar w$ と書く。実線形写像は $w$ と $\bar w$ の線形結合 $\eta(w)=s_2w+b\bar w$ で表せる。実際、$w=x+iy$ と書けば $\eta(w)=x\eta(1)+y\eta(i)$ であり、$x=(w+\bar w)/2$、$y=(w-\bar w)/(2i)$ を代入すればよい。Legendre関係に代入すると
 $$
@@ -136,7 +136,7 @@ $$
 g''(z)=\wp_\Lambda(z+t)+s_2,\qquad
 g''(z)-g''(0)=x(z):=\wp_\Lambda(z+t)-\wp_\Lambda(t).
 $$
-これは複素側の恒等式である。$p$ 進側へ移すときは係数体と埋め込みを指定する必要がある。単に複素数として収束することから $p$ 進整係数性は従わない。
+これは複素側の恒等式である。$p$ 進側へ移すときは係数体と埋め込みを指定する必要がある。複素側の恒等式を係数体の埋め込みで移す場合は形式微分も係数ごとに移る。単に複素数として収束することから $p$ 進整係数性は従わない。
 
 以下では固定版の可読Lean証明で扱うCM格子の局所入力を明示して議論する。そこでは $K=\mathbb Q(\sqrt{-d})$、$d$ は $7\bmod 8$ の素数、$t$ は指定された二分点で、$\wp''(t)=2$ に規格化される。以下では格子の添字を省略し、$a_1$ は $a_1^2=12\wp(t)$ を満たす定数として選び、$y=(\wp'(z+t)-a_1x)/2$ とする。二分点は [半周期における $\wp'$ の零点](../../../解析系/CA/CA9/index.md#thm-ca9-half-period-critical-points) なので $\wp'(t)=0$ である。従って $x(0)=x'(0)=0$、規格化から $x''(0)=2$ であり、$y(0)=0$、
 
@@ -238,7 +238,7 @@ $$
 $$
 の各項は $a\in\mu_{q-1}$ に対して $\mathcal A(aX,Y)=\mathcal A(X,a^pY)$ を満たす。実際 $a^{p^{2i}}=a$、$(a^p)^{p^{2j+1}}=a$ である。ただしこの形式的な等式だけでは、任意のCMシグマ関数の対数がこの形に分類されることは証明していない。
 
-ここでは可読Lean版に沿って、実際に必要な指数部の合同を、シグマ関数固有の入力から再構成する。形式級数 $f$ の $n$ 次係数を $f_n$ と書く。$T(\zeta z)=\zeta T(z)$ とし、前節の尺度を選んだとする。
+ここでは可読Lean版に沿って、実際に必要な指数部の合同を、シグマ関数固有の入力から再構成する。形式級数 $f$ の $n$ 次係数を $f_n$ と書く。ここからは $T(\zeta z)=\zeta T(z)$ とし、[形式座標の拡大と整係数化](#thm-rhp9-scaled-parameter) の尺度を選んだとする。
 
 <a id="thm-rhp9-odd-support"></a>
 
@@ -379,7 +379,7 @@ $$
 $$
 である。これは奇数シフトの幾何級数であり、後の局所鎖で現れる利得の原型となる。
 
-**方向制限の例。** $p=5$ として、指数部の還元が $\sum_{e\text{ 奇数}}\sum_j\lambda_{e,j}(z_1^{5^e+1}+z_2^{5^e+1})^{5^j}$ であるとする。$B=(1,2)^{\mathsf T}$ を取る。これは $z_1=w,z_2=2w$ という方向制限である。法5で $2^{5^e}\equiv2$ だから
+**方向制限の例。** $p=5$ として、指数部の還元が $\sum_{e\text{ 奇数}}\sum_j\lambda_{e,j}(z_1^{5^e+1}+z_2^{5^e+1})^{5^j}$ であるとする（$e$ は正の奇数、$j$ は非負整数、係数 $\lambda_{e,j}$ は整係数）。$B=(1,2)^{\mathsf T}$ を取る。これは $z_1=w,z_2=2w$ という方向制限である。法5で $2^{5^e}\equiv2$ だから
 
 $$
 z_1^{5^e+1}+z_2^{5^e+1}
@@ -499,7 +499,7 @@ $p=5$ とし $g''-g''(0)=x$、$[z^4]x=2$ とする。$v(g_6)$ と $\Xi_6$ を求
 
 #### B3. 共役による局所消失
 
-$p=5$ とし $\Gamma_e=z_1^{5^e+1}+z_2^{5^e+1}$、$e$ は正の奇数とする。$B=(1,2)^{\mathsf T}$ と $D=(1,1)^{\mathsf T}$ を代入して法5で比較せよ。$U\equiv\sum_{e,j}\lambda_{e,j}\Gamma_e^{5^j}\pmod5$ の場合に $B$ が消失条件を満たすことを示せ。
+$p=5$ とし $\Gamma_e=z_1^{5^e+1}+z_2^{5^e+1}$、$e$ は正の奇数とする。$B=(1,2)^{\mathsf T}$ と $D=(1,1)^{\mathsf T}$ を代入して法5で比較せよ。整係数の級数 $U$ が $U\equiv\sum_{e,j}\lambda_{e,j}\Gamma_e^{5^j}\pmod5$ を満たす場合に $B$ が消失条件を満たすことを示せ。
 
 - Level: B
 - ID: RHP9-B3
