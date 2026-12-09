@@ -12,11 +12,35 @@ $$
 
 右辺の二乗項は非負ですが、拡散項は一般の点では負にもなります。したがって各点の曲率の単調増加は結論できません。一方、空間最小点なら拡散項は非負です。最小点そのものは時刻とともに移り、最小値の関数も微分可能とは限りません。そこで滑らかな比較関数を用いて、最小値を直接微分せず下限を追跡します。
 
-以下、$M$ は空でない滑らかな閉多様体（コンパクトかつ境界なし）、$g(t)$ は $[0,T]$ 上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族とします。各計量は接空間上の正定値対称双線形形式です。$T>0$ とし、$u=u(x,t)$ の時間微分は空間点 $x$ を固定した $\partial_tu=\partial u/\partial t=u_t$ です。時間だけの関数 $y(t)$ では $y'=dy/dt=\partial_t y$ と書きます。端点では片側微分を使います。$\Delta$ と略記するときも、その時刻の計量 $g(t)$ を用います。
+以下、$M$ は空でない滑らかな閉多様体（コンパクトかつ境界なし）、$g(t)$ は $[0,T]$ 上の滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の族とします。各計量は接空間上の正定値対称双線形形式です。$T>0$ とします。
+
+関数 $u=u(x,t)$ の時間微分は空間点 $x$ を固定して行います。
+
+$$
+\partial_tu=\frac{\partial u}{\partial t}=u_t.
+$$
+
+時間だけに依存する関数 $y(t)$ では
+
+$$
+y'=\frac{dy}{dt}=\partial_t y
+$$
+
+と書きます。端点では片側微分を使います。$\Delta$ と略記するときも、その時刻の計量 $g(t)$ を用います。
 
 ## 2. 動く計量上での最大値原理
 
-時間に依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。$g_{ij}=g(t)(\partial_i,\partial_j)$ は計量行列の成分、$g^{ij}$ はその逆行列の成分です。添字は $1$ から $n$ を走り、上下に繰り返す添字は和を取ります。各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) の [Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) を $\Gamma^k_{ij}$ とします。関数 $u$ の微分 $du$ は成分 $\partial_j u$ の1形式なので、[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を $du$ に適用すると、二階共変微分の成分は
+時間に依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。計量行列の成分とその逆行列の成分を
+
+$$
+g_{ij}=g(t)(\partial_i,\partial_j),\qquad (g^{ij})=(g_{ij})^{-1}
+$$
+
+と書きます。添字は1から $n$ を走り、上下に繰り返す添字は和を取ります。
+
+各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) の [Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) を $\Gamma^k_{ij}$ とします。関数 $u$ の微分 $du$ は成分 $\partial_j u$ の1形式です。
+
+[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を $du$ に適用すると、二階共変微分の成分は
 
 $$
 (\nabla^2u)_{ij}=\partial_i\partial_j u-\Gamma^k_{ij}\partial_k u.
@@ -28,7 +52,15 @@ $$
 \Delta_{g(t)}u=g^{ij}(t)(\nabla^2u)_{ij}.
 $$
 
-空間最大点 $p$ では、時刻 $t$ を固定して $\partial_k u(p,t)=0$ なので接続項が消えます。座標表示で $p$ の座標を $q$ とし、接ベクトル $v=v^i\partial_i$ に対して座標内の直線 $q+s(v^1,\ldots,v^n)$（以下 $q+sv$ と略記） を取ります。十分小さい $s$ でこの直線上の関数は $s=0$ に最大値を持ち、一変数の二階微分が非正です。座標内の直線に沿って空間変数を微分すると
+空間最大点 $p$ では、時刻 $t$ を固定して $\partial_k u(p,t)=0$ なので接続項が消えます。
+
+座標表示で $p$ の座標を $q$ とし、接ベクトル $v=v^i\partial_i$ を取ります。座標内の直線
+
+$$
+q+s(v^1,\ldots,v^n)
+$$
+
+を以下では $q+sv$ と略記します。十分小さい $s$ でこの直線上の関数は $s=0$ に最大値を持ち、一変数の二階微分が非正です。座標内の直線に沿って空間変数を微分すると
 
 $$
 \left.\frac{d^2}{ds^2}u(q+sv,t)\right|_{s=0}
@@ -238,7 +270,7 @@ $$
 y'=\frac2n y^2,\qquad y(0)=r_0.
 $$
 
-$r_0=0$ なら $y=0$ は解です。$r_0\ne0$ では、初期値から連続性により少なくとも初期時刻の近くで $y\ne0$ です。この範囲で [連鎖律](../../../基礎科目/RA/RA3/index.md#prop-ra3-chain-rule) を実数引数の関数 $z\mapsto 1/z$ と時間関数 $y(t)$ の合成に適用すると
+$r_0=0$ なら $y=0$ は解です。$r_0\ne0$ では、初期値から連続性により少なくとも初期時刻の近くで $y\ne0$ です。この範囲で [連鎖律](../../../基礎科目/RA/RA3/index.md#prop-ra3-chain-rule) を実数引数の関数 $z\mapsto 1/z$ と時間だけに依存する関数 $y(t)$ の合成に適用すると
 
 $$
 (1/y)'=-y'/y^2=-2/n.
