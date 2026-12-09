@@ -1,0 +1,27 @@
+id: BSD9
+title: "有限Selmerの具体計算・2-descentの局所条件"
+volume: foundations
+status: supplementary
+prerequisites: [BSD8, GCO4, GCO7, IWA18, EC6, ANF10]
+official_scope: []
+learning_objectives:
+  - 完全有理2位数点のKummer像をWeilペアリングと平方類で表示する
+  - 原点と2位数点を含む局所可解条件を同次方程式で判定する
+  - 良い奇素数で局所像を偶数付値条件に置き換え有限候補を列挙する
+  - 実数体と2進体の条件から具体曲線のSelmer群を計算する
+  - 有限係数Selmer完全列から階数上界とShaの2倍で消える部分を求める
+definitions:
+  - { id: BSD9-DEF-01, name: "2降下の平方類三つ組" }
+theorems:
+  - { id: BSD9-THM-01, name: "完全有理2位数点の場合のKummer座標表示" }
+  - { id: BSD9-THM-02, name: "2降下の局所可解条件" }
+  - { id: BSD9-THM-03, name: "完全有理2位数点の場合の有限局所判定" }
+  - { id: BSD9-THM-04, name: "2-Selmer次元による階数上界" }
+canonical_examples:
+  - y²=x³−x の有限平方類と実・2進局所条件
+  - y²=x³−4x の局所像と剰余類の排除
+problem_patterns: [BSD9-A1, BSD9-A2, BSD9-A3, BSD9-A4, BSD9-B1, BSD9-B2, BSD9-B3, BSD9-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 2 }
