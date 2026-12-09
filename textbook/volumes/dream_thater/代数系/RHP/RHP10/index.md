@@ -33,7 +33,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（Fock移動の積と交換因子）**
-> 上の作用素について任意の $x,y\in V$ で
+> [Fock移動](#def-rhp10-fock-translation) と $E_H=\operatorname{Im}H$ について任意の $x,y\in V$ で
 
 $$
 U_xU_y=e^{-\pi iE_H(x,y)}U_{x+y},\qquad
@@ -117,7 +117,7 @@ $$
 よって $U_1G=U_iG=G$。格子上で $A_x=\alpha(x)U_x$ とすると [積公式](#prop-rhp10-fock-product) より $A_xA_y=A_{x+y}$。したがって基底の二つの条件で全格子の条件が従う。
 <!-- definition-example-end -->
 
-一般の自己双対格子で $\Theta$ が一次元であること（固定稿の W1）は深い外部入力である。上の例は非零元を具体的に作るが、一般の一次元性の証明ではない。
+固定稿で定める許容格子について $\Theta$ が一次元であること（W1）は深い外部入力である。上の例は非零元を具体的に作るが、一般の一次元性の証明ではない。
 
 ## 4. 格子の間を移る有限和
 
@@ -247,7 +247,7 @@ G_c=\frac{\sum_{y\in B/(\Lambda\cap B)}\alpha(y)U_ye}
 {[\Lambda\cap A:\Lambda\cap A\cap B]}.
 $
 
-分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子なので $G_c\in\Theta(B,\alpha)$ となる。$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$m\in A\cap B$ なら半指標付き作用 $A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。半指標の条件に $x,-x$ を入れると $\alpha(-x)=\alpha(x)$ となるため、
+分子は [格子間移送](#def-rhp10-lattice-intertwiner) の分子なので $G_c\in\Theta(B,\alpha)$ となる。$x$ を複素側の像と同一視して $\theta[c,x]=\alpha(x)U_{-x}G_c$ とする。$m\in A\cap B$ なら $A_z=\alpha(z)U_z$ を格子 $A$ 上の作用として、$A_{-m}=\alpha(-m)U_{-m}$ が $G_c$ を固定する。半指標の条件に $x,-x$ を入れると $\alpha(-x)=\alpha(x)$ となるため、
 
 $
 \theta[c,x+m]=A_{-x}A_{-m}G_c=A_{-x}G_c=\theta[c,x].
@@ -278,7 +278,7 @@ $
 
 <!-- formal-statement-start -->
 > **命題（双曲対から正規直交基底へ）**
-> $p$ を奇素数とし、$R,\sigma$ は上記の通りとする。$R$ 上の自由階数2のHermitian格子が基底 $f,f'$ を持ち、
+> $p$ を奇素数とし、$R$ を $\mathbb Q_p$ の不分岐二次拡大の整数環、$\sigma$ をその非自明な共役とする。$R$ 上の自由階数2のHermitian格子が基底 $f,f'$ を持ち、
 
 $$
 h(f,f)=h(f',f')=0,\quad h(f,f')=1
