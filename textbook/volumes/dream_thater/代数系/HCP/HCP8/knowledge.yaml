@@ -1,7 +1,7 @@
 chapter: HCP8
 scope: dream-theater
 coverage: complete
-prerequisites: [HCP7, CYC11]
+prerequisites: [HCP7, CYC11, DEF1-13]
 forward_references: []
 concepts:
   - id: hodge-conjecture.griffiths-group
@@ -21,7 +21,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（通常関数）"]
-    requires: [hodge-conjecture.cohomological-jacobian, hodge.hodge-filtration]
+    requires: [hodge-conjecture.cohomological-jacobian, hodge.hodge-filtration, deformation.griffiths-transversality]
   - id: hodge-conjecture.horizontal-lift-independence
     name: 通常関数の水平条件の独立性
     kind: proposition
