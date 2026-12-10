@@ -26,7 +26,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp10-integral-vhs -->
-**定義の確認。** 上半平面 $\mathbb H$ 上で $E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ を考える。実座標 $z=x+\tau y$ の二つの周期1の座標から $e=[dx],f=[dy]$ を取る。[楕円曲線族の周期写像](../../../幾何系/DEF/DEF1-13/index.md#prop-def1-13-elliptic-period) によりこれらは平坦な整数基底で、
+**定義の確認**。 上半平面 $\mathbb H$ 上で $E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ を考える。実座標 $z=x+\tau y$ の二つの周期1の座標から $e=[dx],f=[dy]$ を取る。[楕円曲線族の周期写像](../../../幾何系/DEF/DEF1-13/index.md#prop-def1-13-elliptic-period) によりこれらは平坦な整数基底で、
 
 $$
 F^1_\tau=\mathbb C(e+\tau f),\quad F^0_\tau=\mathbb C e+\mathbb C f,\quad F^2_\tau=0.
@@ -63,7 +63,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp10-local-hodge-locus -->
-**定義の確認。** 重さ0の定数構造 $L=\mathbb Z t,\ F^0=\mathbb C t,\ F^1=0$ を取る。$F^a$ は $a\le0$ で全体、$a\ge1$ で零であり、唯一の型は $(0,0)$。接続は係数の微分で横断性を満たす。$v=2t$ は平坦な有理切断で、すべての点で $F^0$ に入るので $Z_U(v)=U$ となる。次節では真に小さい集合になる例を計算する。
+**定義の確認**。 重さ0の定数構造 $L=\mathbb Z t,\ F^0=\mathbb C t,\ F^1=0$ を取る。$F^a$ は $a\le0$ で全体、$a\ge1$ で零であり、唯一の型は $(0,0)$。接続は係数の微分で横断性を満たす。$v=2t$ は平坦な有理切断で、すべての点で $F^0$ に入るので $Z_U(v)=U$ となる。次節では真に小さい集合になる例を計算する。
 <!-- definition-example-end -->
 
 次の命題の意味は、型判定を有限個の正則方程式へ変換できることである。
