@@ -114,7 +114,7 @@ $\iota^2=1$ は共役を2回作用させると恒等写像に戻ることを表�
 >
 > $E/\mathbb Q$ を楕円曲線、$K=\mathbb Q(\sqrt D)$ を二次体、$E^{(D)}$ を二次捻りとする（$D$ は平方因子を持たない整数で $D\ne0,1$）。$V=E(K)\otimes_{\mathbb Z}\mathbb Q$ とし、非自明な共役 $\iota$ の固有空間を $V^\pm$ とする。このとき
 >
-> $V^+=E(\mathbb Q)\otimes_{\mathbb Z}\mathbb Q$、$V^-\simeq E^{(D)}(\mathbb Q)\otimes_{\mathbb Z}\mathbb Q$ であり、
+> 自然な包含によって $V^+=E(\mathbb Q)\otimes_{\mathbb Z}\mathbb Q$ と同一視でき、$V^-\simeq E^{(D)}(\mathbb Q)\otimes_{\mathbb Z}\mathbb Q$ であり、
 >
 $$
 \operatorname{rank}E(K)=\operatorname{rank}E(\mathbb Q)+
@@ -227,7 +227,7 @@ $$
 \to X_F[2]\to0.
 $$
 
-有限係数Selmer群は数体上で有限です（[IWA18第6節](../../IWA/IWA18/index.md#thm-iwa18-finite-generation) の有限係数群に関する引用結果、および [BSD10第1節](../BSD10/index.md) の有限段の議論）。従ってその商 $X_F[2]$ は有限です。制限の像は $X_K$ の部分群であり、仮定より有限です。制限の各空でないファイバーは核の剰余類であるため
+有限係数Selmer群は数体上で有限です（[IWA18第6節の証明後の説明](../../IWA/IWA18/index.md#thm-iwa18-finite-generation) に記載された有限係数Selmer群の有限性の引用、および [BSD10第1節](../BSD10/index.md) の有限段の議論）。従ってその商 $X_F[2]$ は有限です。制限の像は $X_K$ の部分群であり、仮定より有限です。制限の各空でないファイバーは核の剰余類であるため
 
 $$
 \# X_F=\#\ker(\operatorname{res})\,\#\operatorname{im}(\operatorname{res})
@@ -263,7 +263,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。$m=\deg u$ とすると双対同種写像 $\widehat u$ との合成は $[m]$ です。[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$ で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。従って導手、解析的階数、関数等式の符号は共通です。
+モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。$m=\deg u$ とすると[双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) により、双対同種写像 $\widehat u$ との合成は $[m]$ です。[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$ で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。従って導手、解析的階数、関数等式の符号は共通です。
 
 [補助二次捻りによる単純零点](#prop-bsd19-complementary-twist) を $E_0$ に適用し、奇負基本判別式 $D<-4$ の $K$ を得ます。$L'(E_0/K,1)\ne0$ です。$E_0$ は最適曲線、$K$ は奇負基本判別式とHeegner仮定を満たします。最大整環（環類の導手1）に対応するCM点 $x_1$ と、無限遠カスプを原点へ送る最適写像 $\phi_0$ を使います。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により $H_1$ を環類体として
 
@@ -393,7 +393,7 @@ $$
 
 - Level: B
 
-$E:y^2=x^3-2$、$D=-1$、$K=\mathbb Q(i)$ とする。捻りの方程式を書き、$R=(-1,1)$ がその有理点であることを確認し、元の曲線上の像と共役を求めよ。
+$E:y^2=x^3-2$、$D=-1$、$K=\mathbb Q(i)$ とする。捻りの方程式を書き、$R=(-1,1)$ がその有理点であることを確認し、元の曲線上の像と共役を求めよ。ここで $i^2=-1$ とする。
 
 <!-- solution-start -->
 ### 詳細解答
@@ -477,7 +477,7 @@ $$
 L'(E/K,1)=L'(E,1)L(E^{(D)},1)\ne0.
 $$
 
-[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により同種な最適曲線 $E_0$ と写像 $u:E_0\to E$ を選びます。同種写像は有理Tate加群で同型を与えるので
+[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により同種な最適曲線 $E_0$ と写像 $u:E_0\to E$ を選びます。第6節の [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) の適用と同じく、同種写像は有理Tate加群でGalois同型を与えます。従って局所Euler因子が一致するため
 
 $$
 L'(E_0/K,1)=L'(E/K,1)\ne0.
