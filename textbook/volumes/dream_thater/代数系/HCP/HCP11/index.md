@@ -8,7 +8,7 @@
 
 以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$0\le p\le n$ とする。$H^k(X;R)$ は特異コホモロジーである。係数包含による写像を $r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q)$、$r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C)$ とする。
 
-アーベル群 $A$ のうちある正整数 $m$ で $ma=0$ となる元を捩れ元（torsion）と呼ぶ。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。$a\ne0$ でも $a\otimes1=0$ となり得る。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)の関係を使うと
+アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。$a\ne0$ でも $a\otimes1=0$ となり得る。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)の関係を使うと
 
 $$
 a\otimes1=(ma)\otimes(1/m)=0.
@@ -42,7 +42,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-コンパクト滑らかな多様体 $X$ は有限CW複体のホモトピー型を持つので、各整数ホモロジー群は有限生成である。$H_{-1}=0$ と置く。[コホモロジーの普遍係数定理](../../../幾何系/ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)を係数群 $R=\mathbb Z,\mathbb Q,\mathbb C$ に適用すると、係数変更に自然な短完全列
+コンパクト滑らかな多様体 $X$ は有限CW複体のホモトピー型を持つ（コンパクト滑らかな多様体の有限三角形分割を用いる。第4節の原論文 p.40 のRemarkも参照）。有限個のセルからなる鎖複体の各鎖群は有限階数自由アーベル群なので、そのホモロジー群は有限生成である。$H_{-1}=0$ と置く。[コホモロジーの普遍係数定理](../../../幾何系/ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)を係数群 $R=\mathbb Z,\mathbb Q,\mathbb C$ に適用すると、係数変更に自然な短完全列
 
 $$
 0\to\operatorname{Ext}^1_{\mathbb Z}(H_{k-1}(X;\mathbb Z),R)
@@ -147,7 +147,7 @@ $$
 
 例えば $L=\mathbb Z\oplus\mathbb Z/3\mathbb Z$、$I=2\mathbb Z\oplus0$ なら余核は $\mathbb Z/2\mathbb Z\oplus\mathbb Z/3\mathbb Z$ で6元。整数版の全射性は失敗するが、有理版に相当する条件は成立する。対して $L=\mathbb Z^2$、$I=\mathbb Z(1,0)$ では第二成分が自由なまま残るので有理化しても全射にならない。これらは群の模型であり、特定の射影多様体における実現を主張してはいない。
 
-余次元1では [Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)によって任意の整数Hodge類が正則線束の第一Chern類となり、射影GAGAで代数的線束に戻せる。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)を適用すると $I=L$ が整数係数で成立する。従って捩れの存在だけでは反例を作れない。
+余次元1では [Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)によって任意の整数Hodge類が正則線束の第一Chern類となり、[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)で代数的線束に戻せる。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)を適用すると $I=L$ が整数係数で成立する。従って捩れの存在だけでは反例を作れない。
 
 ## 4. Atiyah–Hirzebruchの反例
 
@@ -159,7 +159,7 @@ $$
 0\to\mathbb Z\xrightarrow{\ell}\mathbb Z\to\mathbb F_\ell\to0
 $$
 
-に由来する接続準同型 $\beta_\ell:H^j(X;\mathbb F_\ell)\to H^{j+1}(X;\mathbb Z)$ をBockstein準同型という。これは剰余係数の閉コチェインを整数コチェイン $c$ に持ち上げ、余境界が $\ell$ で割れることから $\delta c/\ell$ の類を取る操作である。別の持上げとの差は $\ell b$ なので $\delta b$ だけ像が変わり、代表変更でも余境界だけ変わる。$\ell\beta_\ell([c])=[\delta c]=0$ となるため、像は常に $\ell$ 倍で消える。
+に由来する接続準同型 $\beta_\ell:H^j(X;\mathbb F_\ell)\to H^{j+1}(X;\mathbb Z)$ をBockstein準同型という。これは剰余係数の閉コチェインを整数コチェイン $c$ に持ち上げ、余境界が $\ell$ で割れることから $\delta c/\ell$ の類を取る操作である。別の持上げとの差は $\ell b$ なので、割った余境界の差は $\delta b$ となる。代表を剰余係数の余境界 $\delta\bar v$ だけ変える場合、$\bar v$ の整数持上げ $v$ を選べば新しい持上げは $c+\delta v+\ell b$ と書け、$\delta^2=0$ から割った余境界の差はやはり $\delta b$ となる。$\ell\beta_\ell([c])=[\delta c]=0$ となるため、像は常に $\ell$ 倍で消える。
 
 原論文が用いるSteenrod演算は剰余係数のコホモロジー類から、より高い次数の類を作る自然な加法的演算である。奇素数 $\ell$ について第一簡約冪 $\mathcal P^1$ は次数を $2(\ell-1)$ 上げ、$\ell=2$ では $Sq^2$ が次数を2上げる。本講では演算の構成や一般公理を用いず、次の合成の始域・終域と引用定理のみを使う。
 
@@ -180,7 +180,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（Atiyah–Hirzebruchの位相的障害と捩れ反例）**
-> 滑らかな連結複素射影多様体 $X$ 上の整数係数代数的サイクル類 $\gamma\in H^{2p}(X;\mathbb Z)$ は、各素数 $\ell$ について $D_\ell(\gamma)=0$ を満たす。
+> 滑らかな連結複素射影多様体 $X$、整数 $0\le p\le\dim_{\mathbb C}X$ に対し、整数係数代数的サイクル類 $\gamma\in H^{2p}(X;\mathbb Z)$ は、各素数 $\ell$ について $D_\ell(\gamma)=0$ を満たす。
 >
 > 一方、各素数 $\ell$ に対して滑らかな連結複素射影多様体 $X$ と位数 $\ell$ の類 $\alpha\in H^4(X;\mathbb Z)$ が存在し、
 >
@@ -197,7 +197,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（捩れ反例と有理化）**
-> 上の定理で得た位数 $\ell$ の類 $\alpha\in H^4(X;\mathbb Z)$ は整数Hodge類だが、整数係数代数的サイクル類ではない。一方、その有理係数像は代数的サイクル類である。
+> 滑らかな連結複素射影多様体 $X$ と素数 $\ell$ に対し、位数 $\ell$ の類 $\alpha\in H^4(X;\mathbb Z)$ が $D_\ell(\alpha)\ne0$ を満たすとする。この類は整数Hodge類だが、整数係数代数的サイクル類ではない。一方、その有理係数像は代数的サイクル類である。
 <!-- formal-statement-end -->
 
 見取り図：型の条件と位相的障害は異なる係数で判定される。前者は捩れを見失うが後者は検出する。
@@ -207,7 +207,7 @@ $$
 
 $\ell\alpha=0$ だから $\ell r_{\mathbb C}(\alpha)=0$。複素ベクトル空間では $\ell$ 倍が可逆なので $r_{\mathbb C}(\alpha)=0\in H^{2,2}(X)$。従って[整数Hodge類](#def-hcp11-integral-class)の条件を満たす。
 
-もし $\alpha=\operatorname{cl}_{\mathbb Z}(z)$ なら [Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件により $D_\ell(\alpha)=0$ となる。これは存在部分の $D_\ell(\alpha)\ne0$ に矛盾する。従って整数版の全射性は成立しない。
+もし $\alpha=\operatorname{cl}_{\mathbb Z}(z)$ なら [Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件により $D_\ell(\alpha)=0$ となる。これは仮定 $D_\ell(\alpha)\ne0$ に矛盾する。従って整数版の全射性は成立しない。
 
 しかし $\ell r_{\mathbb Q}(\alpha)=r_{\mathbb Q}(\ell\alpha)=0$ であり、有理ベクトル空間で $\ell$ を割れば $r_{\mathbb Q}(\alpha)=0$。零有理サイクルの類がちょうどこれである。よってこの類は有理版の反例にはならない。
 <!-- proof-end -->
@@ -271,7 +271,7 @@ $m(2e+I)=0$ は $2m$ が6で割り切れることと同値なので、最小の�
 <!-- solution-start -->
 ### 詳細解答
 
-$3r_{\mathbb C}(\alpha)=r_{\mathbb C}(3\alpha)=0$ から $r_{\mathbb C}(\alpha)=0$。これは型 $(1,1)$ の部分空間に入る。[Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)を解析化したコンパクトKähler多様体に適用すると正則線束の第一Chern類として実現できる。射影GAGAにより代数的線束となり、[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)によって整数係数因子の類となる。従って実現できる。位数3という情報だけで非代数性は判定できない。
+$3r_{\mathbb C}(\alpha)=r_{\mathbb C}(3\alpha)=0$ から $r_{\mathbb C}(\alpha)=0$。これは型 $(1,1)$ の部分空間に入る。[Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)を解析化したコンパクトKähler多様体に適用すると正則線束の第一Chern類として実現できる。[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)により代数的線束となり、[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)によって整数係数因子の類となる。従って実現できる。位数3という情報だけで非代数性は判定できない。
 <!-- solution-end -->
 
 <a id="ex-hcp11-b1"></a>
