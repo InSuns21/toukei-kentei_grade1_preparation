@@ -183,7 +183,9 @@ $$
 d r_{\mathbb Q}(\alpha)
 =\sum_j b_j r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_j))
 =r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_0)).
-$$従って
+$$
+
+従って
 
 $$
 r_{\mathbb Q}(d\alpha-\operatorname{cl}_{\mathbb Z}(z_0))=0.
