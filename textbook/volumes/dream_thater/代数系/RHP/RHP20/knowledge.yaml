@@ -1,0 +1,36 @@
+chapter: RHP20
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP19, RHP16, RHP10]
+forward_references: []
+concepts:
+  - id: rh-proof-study.dual-metric-chain-height
+    name: "双対計量補正付き合成高さ"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.archimedean-map-height]
+  - id: rh-proof-study.discriminant-normalized-area
+    name: "判別式正規化面積"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.cm-normalized-area-mean
+    name: "CM正規化面積の平均"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.discriminant-normalized-area]
+  - id: rh-proof-study.gaussian-polynomial-norm
+    name: "Gaussian多項式ノルム"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.gaussian-monomial-factorial
+    name: "Gaussian単項式の階乗評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.gaussian-polynomial-norm]
+  - id: rh-proof-study.weber-mean-norm
+    name: "Weber値を用いた平均ノルム評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.cm-normalized-area-mean]
