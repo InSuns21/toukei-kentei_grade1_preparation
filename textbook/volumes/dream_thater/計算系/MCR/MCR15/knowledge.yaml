@@ -1,7 +1,7 @@
 chapter: MCR15
 scope: dream-theater
 coverage: complete
-prerequisites: [MCR14]
+prerequisites: [MCR14, RA3]
 forward_references: []
 concepts:
   - id: cryptography.preimage
@@ -33,7 +33,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（誕生日界）"]
-    requires: [cryptography.lazy-sampling-equivalence]
+    requires: [cryptography.lazy-sampling-equivalence, analysis.taylor-theorem]
   - id: cryptography.merkle-damgard
     name: "Merkle–Damgård構成"
     kind: definition
