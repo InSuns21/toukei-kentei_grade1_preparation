@@ -2,7 +2,7 @@ id: BSD15
 title: "Rankin L関数と二次捻り・導関数の因子分解"
 volume: foundations
 status: supplementary
-prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3]
+prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3, LREP4]
 official_scope: []
 learning_objectives:
   - 二次捻りの方程式と同型を構成しGalois作用の符号を導く
