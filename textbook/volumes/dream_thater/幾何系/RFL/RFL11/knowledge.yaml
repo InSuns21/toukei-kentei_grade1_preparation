@@ -14,6 +14,11 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [ricci-flow.first-derivative-evolution, ricci-flow.scalar-maximum-principle]
+  - id: ricci-flow.local-estimate-cutoff
+    name: 局所評価用の切り落とし関数
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric]
   - id: ricci-flow.bernstein-product
     name: 局所 Bernstein 積の不等式
     kind: lemma
@@ -23,12 +28,12 @@ concepts:
     name: 切り落とし関数による一次導関数評価
     kind: proposition
     introduction: formal
-    requires: [ricci-flow.bernstein-product, ricci-flow.scalar-maximum-principle]
+    requires: [ricci-flow.bernstein-product, ricci-flow.scalar-maximum-principle, ricci-flow.local-estimate-cutoff]
   - id: ricci-flow.distance-upper-support
     name: 動く距離の滑らかな上側評価
     kind: lemma
     introduction: formal
-    requires: [ricci-flow.unnormalized, geometry.distance-smoothness-off-cut-locus, geometry.variation-covariant-derivative-commutation]
+    requires: [ricci-flow.unnormalized, geometry.distance-smoothness-off-cut-locus, geometry.variation-covariant-derivative-commutation, geometry.energy-first-variation, geometry.hopf-rinow-theorem]
   - id: ricci-flow.shi-local-first
     name: "Shi の一次導関数評価：動く距離球"
     kind: theorem
