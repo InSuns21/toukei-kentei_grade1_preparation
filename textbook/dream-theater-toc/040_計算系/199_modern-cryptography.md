@@ -14,3 +14,4 @@
 11. [MCR11 選択平文攻撃と対称暗号](textbook/volumes/dream_thater/計算系/MCR/MCR11/index.md)
 12. [MCR12 暗号利用モード](textbook/volumes/dream_thater/計算系/MCR/MCR12/index.md)
 13. [MCR13 ユニバーサルハッシュと認証](textbook/volumes/dream_thater/計算系/MCR/MCR13/index.md)
+14. [MCR14 メッセージ認証符号](textbook/volumes/dream_thater/計算系/MCR/MCR14/index.md)
