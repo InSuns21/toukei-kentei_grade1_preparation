@@ -8,6 +8,7 @@ $M$ は連結な境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$
 
 $$
 \partial_t g(t)=-2\operatorname{Ric}(g(t)).
+
 $$
 
 ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。計量の完備性とは別の条件です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
@@ -15,6 +16,7 @@ $$
 $$
 (\mathcal L_X g)_{ij}=\nabla_iX_j+\nabla_jX_i,
 \qquad X_j=g_{jk}X^k.
+
 $$
 
 ここで $\nabla$ は $g$ の Levi-Civita 接続、重複添字は総和を表します。
@@ -25,10 +27,11 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（Ricci soliton）**  
-> 滑らかな Riemann 計量 $g$、滑らかなベクトル場 $X$、定数 $\lambda\in\mathbb R$ が
+> 境界なしの滑らかな多様体 $M$ 上の滑らかな Riemann 計量 $g$、滑らかなベクトル場 $X$、定数 $\lambda\in\mathbb R$ が
 
 $$
 \operatorname{Ric}(g)+\tfrac12\mathcal L_Xg=\lambda g
+
 $$
 
 > を満たすとき、$(M,g,X,\lambda)$ を Ricci soliton という。$\lambda>0$、$\lambda=0$、$\lambda<0$ の場合をそれぞれ縮小型、定常型、拡大型という。
@@ -43,6 +46,7 @@ $$
 $$
 (\nabla^2 f)_{ij}
 =\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f.
+
 $$
 
 Levi-Civita 接続は捩率を持たないので $\Gamma^k_{ij}=\Gamma^k_{ji}$、従って Hessian は対称です。$X=\operatorname{grad}_g f$ の下付き成分は $X_j=\partial_j f$ ですから、
@@ -51,18 +55,20 @@ $$
 \tfrac12(\mathcal L_Xg)_{ij}
 =\tfrac12(\nabla_i\partial_j f+\nabla_j\partial_i f)
 =(\nabla^2 f)_{ij}.
+
 $$
 
-この式が、ベクトル場の条件をスカラー関数の二階微分の条件へ変える橋です。
+この式が、ベクトル場の条件をスカラー関数の二階微分の条件へ変える橋です。特に勾配から生じる場合を勾配 Ricci soliton として扱います。
 
 <a id="def-rfl15-gradient-soliton"></a>
 
 <!-- formal-statement-start -->
 > **定義（勾配 Ricci soliton）**  
-> 滑らかな Riemann 計量 $g$、滑らかな実関数 $f$、定数 $\lambda$ が
+> 滑らかな多様体 $M$ 上の Riemann 計量 $g$、滑らかな実関数 $f$、実定数 $\lambda$ が
 
 $$
 \operatorname{Ric}(g)+\nabla^2 f=\lambda g
+
 $$
 
 > を満たすとき、$(M,g,f,\lambda)$ を勾配 Ricci soliton という。対応するベクトル場は $X=\operatorname{grad}_g f$ である。
@@ -80,10 +86,11 @@ Euclid 空間 $(\mathbb R^n,\delta)$ では接続係数と Ricci 曲率が0で�
 
 $$
 R+\Delta f=n\lambda.
+
 $$
 <!-- formal-statement-end -->
 
-両辺の共変2テンソルを逆計量 $g^{ij}$ で縮約します。左辺は $R+\Delta f$、右辺は $\lambda g^{ij}g_{ij}=n\lambda$ です。これはテンソル方程式から得られる必要条件で、一般には十分条件ではありません。例えば平面の $f=x^2-y^2$ は $\Delta f=0$ ですが Hessian は対角成分 $2,-2$ を持つので、$\lambda=0$ の勾配ソリトン方程式は成立しません。
+[勾配 Ricci soliton の方程式](#def-rfl15-gradient-soliton) の両辺の共変2テンソルを逆計量 $g^{ij}$ で縮約します。左辺は $R+\Delta f$、右辺は $\lambda g^{ij}g_{ij}=n\lambda$ です。これはテンソル方程式から得られる必要条件で、一般には十分条件ではありません。例えば平面の $f=x^2-y^2$ は $\Delta f=0$ ですが Hessian は対角成分 $2,-2$ を持つので、$\lambda=0$ の勾配ソリトン方程式は成立しません。
 
 ## 3. 静的方程式から時間発展を組み立てる
 
@@ -98,12 +105,14 @@ $$
 $$
 s(t)=\int_0^t\frac{du}{c(u)},\qquad
 \phi_t=\psi_{s(t)}
+
 $$
 
 > と置く。ここで $\psi_s$ は $X$ の流れである。このとき
 
 $$
 g(t)=c(t)\phi_t^*g
+
 $$
 
 > は $I$ 上の非正規化 Ricci フローで、$g(0)=g$ である。逆に、0を含む開区間上の Ricci フローが滑らかな正値関数 $a(t)$、滑らかな微分同相族 $\Phi_t$ を用いて $g(t)=a(t)\Phi_t^*g$ と書け、$a(0)=1$、$\Phi_0=\mathrm{id}$ なら、初期計量は $X=\partial_t\Phi_t|_{t=0}$、$\lambda=-a'(0)/2$ に対する Ricci soliton である。
@@ -120,6 +129,7 @@ $s'(t)=1/c(t)$ であり、流れの定義と連鎖律より
 
 $$
 \partial_t\phi_t(p)=\frac{X(\phi_t(p))}{c(t)}.
+
 $$
 
 [時間依存引き戻しの微分公式](../RFL4/index.md#rfl4-time-dependent-pullback) を時間に依存しないテンソル $g$ と生成ベクトル場 $X/c(t)$ に適用します。$c(t)$ は空間点に依存しないので、Lie 微分の空間微分で $c(t)$ の微分は出ません。
@@ -128,6 +138,7 @@ $$
 \frac{d}{dt}\phi_t^*g
 =\phi_t^*(\mathcal L_{X/c(t)}g)
 =\frac{1}{c(t)}\phi_t^*(\mathcal L_Xg).
+
 $$
 
 積の微分に代入すると
@@ -139,6 +150,7 @@ $$
 &=\phi_t^*(-2\lambda g+\mathcal L_Xg)\\
 &=-2\phi_t^*\operatorname{Ric}(g).
 \end{aligned}
+
 $$
 
 定数倍で接続係数は不変です。実際、計量の逆行列に $1/c$、空間微分に $c$ が掛かり相殺するためです。従って接続から作る $(1,3)$ 型曲率テンソルも、その添字を縮約した Ricci テンソルも不変です。[Ricci フロー作用素の微分同相共変性](../RFL4/index.md#prop-rfl4-ricci-naturality) と合わせて
@@ -147,6 +159,7 @@ $$
 \operatorname{Ric}(c(t)\phi_t^*g)
 =\operatorname{Ric}(\phi_t^*g)
 =\phi_t^*\operatorname{Ric}(g).
+
 $$
 
 これを上の時間微分へ代入すれば所望の方程式です。$c(0)=1$、$s(0)=0$、$\psi_0=\mathrm{id}$ から初期値も一致します。$X$ の完備性は全ての $t\in I$ で $\psi_{s(t)}$ が全域微分同相として存在することに使いました。
@@ -156,6 +169,7 @@ $$
 $$
 -2\operatorname{Ric}(g)
 =a'(0)g+\mathcal L_Xg.
+
 $$
 
 両辺を $-2$ で割り Lie 微分を左へ移すと $\operatorname{Ric}(g)+\tfrac12\mathcal L_Xg=-a'(0)g/2$ となります。この逆方向は $X$ の完備性を結論しません。
@@ -174,6 +188,7 @@ $f=\lambda|x|^2/2$ では $X(x)=\lambda x$ で、常微分方程式 $dx/ds=\lamb
 $$
 \phi_t(x)=c(t)^{-1/2}x,\qquad
 \phi_t^*\delta=c(t)^{-1}\delta.
+
 $$
 
 従って $g(t)=\delta$ です。$\lambda=0$ でも $X=0$、$c=1$ で同じ静止解になります。縮小型という分類はこのソリトンの表示に対するもので、計量が実際に縮むという意味ではありません。
@@ -185,12 +200,14 @@ $$
 $$
 \operatorname{Ric}(g_r)=(n-1)g_S
 =\frac{n-1}{r^2}g_r.
+
 $$
 
 $f$ を定数、$\lambda=(n-1)/r^2$ とすれば Hessian は0で、勾配ソリトン方程式が成立します。対応する $X=0$ は完備で $\phi_t=\mathrm{id}$ ですから、[自己相似解の構成](#thm-rfl15-self-similar) により
 
 $$
 g(t)=(r^2-2(n-1)t)g_S.
+
 $$
 
 半径は $\sqrt{r^2-2(n-1)t}$、断面曲率はその半径の二乗の逆数です。従って $T=r^2/[2(n-1)]$ で曲率が発散します。Gaussian 型と異なり、ここでは本当に有限時間特異点が生じます。
@@ -205,6 +222,7 @@ $$
 \operatorname{Ric}(g)+\nabla^2 f
 =(k-1)g_{S^k}+\lambda\delta
 =\lambda g.
+
 $$
 
 全ての方向で方程式を検証できました。$X=(0,\lambda z)$ の流れは $(p,e^{\lambda s}z)$ で全時刻に存在します。従って [自己相似解の構成](#thm-rfl15-self-similar) から
@@ -215,6 +233,7 @@ $$
 g(t)&=c(t)r^2g_{S^k}+\delta\\
 &=(r^2-2(k-1)t)g_{S^k}+\delta.
 \end{aligned}
+
 $$
 
 球面方向だけが縮み、直線方向の長さは変わりません。円柱はスケールと微分同相を両方使う必要性を示します。$t=0$ のスカラー曲率は $k(k-1)/r^2=k\lambda$、$\Delta f=(n-k)\lambda$ ですから [跡の恒等式](#prop-rfl15-trace) とも一致します。
@@ -261,10 +280,12 @@ $\lambda=-2$ の完備ベクトル場を持つソリトンについて、$c(t)$�
 **詳細解答**
 
 [自己相似解の構成](#thm-rfl15-self-similar) で $c(t)=1+4t$。正値条件は $t>-1/4$。積分を実行すると
+
 $$
 s(t)=\int_0^t\frac{du}{1+4u}=\frac14\log(1+4t).
+
 $$
-$ s'(t)=1/(1+4t)$、$s(0)=0$ も成立する。
+$s'(t)=1/(1+4t)$、$s(0)=0$ も成立する。
 <!-- solution-end -->
 
 <a id="ex-rfl15-a04"></a>
@@ -279,8 +300,10 @@ Euclid 平面上の $f=xy$ について、$\lambda=0$ の跡の恒等式と勾�
 **詳細解答**
 
 $\partial_xf=y$、$\partial_yf=x$ だから
+
 $$
 \nabla^2 f=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+
 $$
 $R=\Delta f=0$ なので [跡の恒等式](#prop-rfl15-trace) は成立する。しかし Ricci は0、Hessian の非対角成分は1で、$\lambda g=0$ と一致しない。縮約で消える成分があるため、跡だけでは十分でない。
 <!-- solution-end -->
@@ -291,18 +314,22 @@ $R=\Delta f=0$ なので [跡の恒等式](#prop-rfl15-trace) は成立する。
 
 - Level: B
 
-完備な $n$ 次元定断面曲率 $-1$ の計量 $h$ に定数ポテンシャルを入れる。型、自己相似解、時刻 $t$ の断面曲率を求めよ。
+完備な $n\ge2$ 次元定断面曲率 $-1$ の計量 $h$ に定数ポテンシャルを入れる。型、自己相似解、時刻 $t$ の断面曲率を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
 $\operatorname{Ric}(h)=-(n-1)h$、Hessian は0なので $\lambda=-(n-1)$ の拡大型である。$X=0$ は完備で、[自己相似解の構成](#thm-rfl15-self-similar) により
+
 $$
 g(t)=(1+2(n-1)t)h,\quad t>-\frac1{2(n-1)}.
+
 $$
-定数倍では接続は不変で曲率作用素の分子に倍率が1回、断面曲率の分母に2回掛かるから
+定数倍では接続は不変で断面曲率の分子（計量と曲率作用素の内積）に倍率が1回、分母に2回掛かるから
+
 $$
 K(t)=\frac{-1}{1+2(n-1)t}.
+
 $$
 $t\to+\infty$ では負の側から0へ近づく。
 <!-- solution-end -->
@@ -333,9 +360,11 @@ $d\Phi_t=e^{bt}I$ なので $\Phi_t^*\delta=e^{2bt}\delta$。従って $a(t)\Phi
 **詳細解答**
 
 空間一定の倍率なので接続は変わらず、共変 Hessian と共変 Ricci テンソルも不変である。よって
+
 $$
 \operatorname{Ric}(h)+\nabla_h^2 f
 =\lambda g=(\lambda/a)h.
+
 $$
 新しい定数は $\lambda/a$。任意の $Y$ について $h(a^{-1}\operatorname{grad}_g f,Y)=df(Y)$ だから新しい勾配は $a^{-1}\operatorname{grad}_g f$。$\lambda/a=1/2$ を解くと $a=2\lambda>0$。元の勾配場が完備なら、流れのパラメータを $s/a$ に変えるだけなので新しい勾配場も完備である。
 <!-- solution-end -->
@@ -366,22 +395,28 @@ $S^k\times S^\ell\times\mathbb R^m$（$k,\ell\ge2$、$m\ge1$）に計量 $r^2g_{
 **詳細解答**
 
 積接続では各因子への制限が各自の接続となり、混合曲率と混合 Hessian は0。[直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) で Ricci の三成分は $(k-1)g_{S^k}$、$(\ell-1)g_{S^\ell}$、0。Hessian の三成分は0、0、$\alpha\delta$。従って [勾配 Ricci soliton](#def-rfl15-gradient-soliton) の条件は
+
 $$
 k-1=\lambda r^2,\quad
 \ell-1=\lambda q^2,\quad
 \alpha=\lambda.
+
 $$
 三成分と混合成分を全て比較したので、これらは十分でもある。必要十分条件は
+
 $$
 \frac{k-1}{r^2}=\frac{\ell-1}{q^2}=\alpha.
+
 $$
 成立すれば $\lambda=\alpha>0$、$X=(0,0,\lambda z)$ は完備である。[自己相似解の構成](#thm-rfl15-self-similar) で $c=1-2\lambda t$、$\phi_t(p,u,z)=(p,u,c^{-1/2}z)$ を用いると
+
 $$
 \begin{aligned}
 g(t)&=cr^2g_{S^k}+cq^2g_{S^\ell}+\delta\\
 &=(r^2-2(k-1)t)g_{S^k}\\
 &\quad +(q^2-2(\ell-1)t)g_{S^\ell}+\delta.
 \end{aligned}
+
 $$
 二球面の消滅時刻はともに $1/(2\lambda)$。一方、比が一致しなくても [Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow) として同じ最後の式は両球面の係数が正の区間で成立する。各因子が独立に方程式を満たすためである。この場合の消滅時刻は二つの時刻の小さい方で、指定した形の単一ソリトン方程式は成立しない。
 <!-- solution-end -->
