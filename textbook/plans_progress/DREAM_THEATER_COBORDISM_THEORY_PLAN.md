@@ -1,12 +1,12 @@
 # DREAM THEATER — CBO — コボルディズムとh/s-cobordism（12講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。第1講実装着手。進捗は[系列manifest](../dream-theater-series/CBO.yaml)を参照。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
 入口候補: MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所）。
 
-[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)14の次元制約と[HTOP](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)1–6を確認。W≥6、境界≥5、n≥6の球面に適用。ただし MORS14 の十分条件は付着球・ベルト球がともに3次元以上であり、中間境界が5次元の場合や片方が2次元の場合を含まない。これら余次元2の事例で必要となる補集合の基本群・円板と標構の処理は CBO6 で別途証明する。n=5は[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)12の別責務。
+[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)14の次元制約と[HTOP](../plan_done/DREAM_THEATER_HIGHER_HOMOTOPY_THEORY_PLAN.md)1–6を確認。W≥6、境界≥5、n≥6の球面に適用。ただし MORS14 の十分条件は付着球・ベルト球がともに3次元以上であり、中間境界が5次元の場合や片方が2次元の場合を含まない。これら余次元2の事例で必要となる補集合の基本群・円板と標構の処理は CBO6 で別途証明する。n=5は[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)12の別責務。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 
