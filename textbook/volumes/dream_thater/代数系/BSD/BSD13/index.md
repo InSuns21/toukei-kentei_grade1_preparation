@@ -142,7 +142,7 @@ $$
 > を与える。$c$ と互いに素な整イデアルの類では、その最大整環への拡大のArtin記号で計算できる。
 <!-- formal-statement-end -->
 
-これは非最大整環のイデアル類群とイデール商の同一視を含む標準的な類体論の結果です（参考文献[1] 第5.1節、[2] 第21講）。以後この同型を引用します。特に次数は $[H_c:K]=|\operatorname{Pic}(\mathcal O_c)|$ です。[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) の包含反転を使います。$c\mid c'$ なら $\mathcal O_{c',\ell}^\times\subset\mathcal O_{c,\ell}^\times$ なので $U_{c'}\subset U_c$。類体対応が包含を逆にすることから $H_c\subset H_{c'}$ です。
+これは非最大整環のイデアル類群とイデール商の同一視を含む標準的な類体論の結果です（参考文献[1] 第5.1節、[2] 第21講）。以後この同型を引用します。特に次数は $[H_c:K]=|\operatorname{Pic}(\mathcal O_c)|$ です。$c\mid c'$ なら $\mathcal O_{c',\ell}^\times\subset\mathcal O_{c,\ell}^\times$ なので $U_{c'}\subset U_c$。[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) の包含反転を（法 $c'\mathcal O_K$ の剰余類体内で）適用して $H_c\subset H_{c'}$ です。
 
 ## 5. Heegner仮定で巡回同種写像を組み立てる
 
@@ -159,11 +159,11 @@ p\mathcal O_K=\mathfrak p\bar{\mathfrak p},
 \qquad \mathfrak p\ne\bar{\mathfrak p}
 $$
 
-> となるときHeegner仮定を満たすという。本講で用いるorderの導手 $c$ には、さらに $\gcd(c,ND_K)=1$ を課す。
+> （$\mathfrak p,\bar{\mathfrak p}$ は $\mathcal O_K$ の相異なる素イデアル）となるときHeegner仮定を満たすという。本講で用いるorderの導手 $c$ には、さらに $\gcd(c,ND_K)=1$ を課す。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-heegner -->
-**定義の確認**。$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$c=1,2$ は追加の互いに素条件も満たします。
+**定義の確認**。$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$D_K=-7$ なので $|ND_K|=77$。$c=1,2$ はいずれも77と互いに素であり、追加の導手条件も満たします。
 <!-- definition-example-end -->
 
 一般には [二次体での分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) が使えます。奇素数 $p$ では $D_K$ が法 $p$ の非零平方であること、$p=2$ では $D_K\equiv1\pmod8$ が必要十分です。例えば $K=\mathbb Q(i)$ の $N=3$ では $-4\equiv2\pmod3$ が非平方なので惰性となり、下の構成が使えません。
@@ -202,7 +202,7 @@ $$
 k g_c'(r_j)\equiv-g_c(r_j)/p^j\pmod p
 $$
 
-を解けばよいことになります。単根なので $g_c'(r_j)$ は法 $p$ の単数であり、$k\bmod p$ は一意に定まります。各 $p^e\Vert N$ でこの操作を繰り返し、中国剰余定理で $r\bmod N$ を得ます。$N=1$ の場合は $\mathfrak n=\mathcal O$ とすればよいので、以下 $N>1$ とします。
+を解けばよいことになります。単根なので $g_c'(r_j)$ は法 $p$ の単数であり、$k\bmod p$ は一意に定まります。各 $p^e\Vert N$（$p^e\mid N$ かつ $p^{e+1}\nmid N$）でこの操作を繰り返し、中国剰余定理で $r\bmod N$ を得ます。$N=1$ の場合は $\mathfrak n=\mathcal O$ とすればよいので、以下 $N>1$ とします。
 
 評価写像 $u+v\theta\mapsto u+vr\bmod N$ は $g_c(r)\equiv0$ により環準同型であり、整数から既に全射です。その核は $\mathfrak n=N\mathbb Z+(\theta-r)\mathbb Z$ です。従って $\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ です。
 
@@ -221,7 +221,7 @@ $$
 
 $\mathfrak n\subset\mathcal O$ から $\mathcal O\subset\mathfrak n^{-1}$、従って $\mathfrak a\subset\mathfrak n^{-1}\mathfrak a$ です。商写像の核は $\mathfrak n^{-1}\mathfrak a/\mathfrak a$ となります。ここで $\mathfrak b=\mathfrak n^{-1}\mathfrak a$ とすれば $\mathfrak a=\mathfrak n\mathfrak b$ です。可逆イデアル $\mathfrak b$ は各極大イデアルでの局所化で一つの元から生成されます。ここでは最大整環でないため、Dedekind整域の局所単項性をそのまま仮定するのではなく、可逆性から示します。局所化とは極大イデアルの外の元を分母として許す操作です。実際 $1=\sum x_i y_i$（$x_i\in\mathfrak b,y_i\in\mathfrak b^{-1}$）と書き、局所環では少なくとも一つの積 $x_j y_j$ が単数です。任意の $z\in\mathfrak b$ に対し $z/x_j=(zy_j)/(x_j y_j)$ は局所環に属するので $x_j$ が生成元です。
 
-$\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ は中国剰余定理で $\prod_{p^e\Vert N}\mathbb Z/p^e\mathbb Z$ に分解します。記号 $p^e\Vert N$ は $p^e\mid N$ かつ $p^{e+1}\nmid N$ を意味します。各成分に対応する極大イデアルを $\mathfrak m_p$ とします。$x_j$ が局所生成元なら、乗法による同型 $\mathcal O_{\mathfrak m_p}\to\mathfrak b_{\mathfrak m_p}$ は $\mathfrak n_{\mathfrak m_p}$ を $\mathfrak n_{\mathfrak m_p}\mathfrak b_{\mathfrak m_p}$ へ送るので
+$\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ は中国剰余定理で $\prod_{p^e\Vert N}\mathbb Z/p^e\mathbb Z$ に分解します。各成分に対応する極大イデアルを $\mathfrak m_p$ とします。$x_j$ が局所生成元なら、乗法による同型 $\mathcal O_{\mathfrak m_p}\to\mathfrak b_{\mathfrak m_p}$ は $\mathfrak n_{\mathfrak m_p}$ を $\mathfrak n_{\mathfrak m_p}\mathfrak b_{\mathfrak m_p}$ へ送るので
 
 $$
 \frac{\mathfrak b_{\mathfrak m_p}}
@@ -290,7 +290,7 @@ $$
 
 参考文献[1] 第5.2節、p.15 の複素乗法の主定理の適用を使います。これは代数性・Galois作用を同時に与える外部定理であり、格子計算による証明ではありません。Artin写像を逆のFrobeniusで規格化する文献では逆イデアルの位置も反転するので、本講では算術的Frobeniusで統一します。
 
-同じ向きの点のGalois軌道は、$\operatorname{Pic}(\mathcal O_c)$ の類でちょうど一度ずつ尽くされます。全射性はArtin同型と上の作用式から従います。単射性は、同じ点なら出発側のトーラスが同型であり、第3節の議論からイデアル類が同じことによります。特に $K(x_c)=H_c$ です（$K$ 上の安定化群が自明）。
+同じ向きの点のGalois軌道は、$\operatorname{Pic}(\mathcal O_c)$ の類でちょうど一度ずつ尽くされます。全射性は [環類体のArtin対応](#thm-bsd13-ring-class) と [CM相互法則](#thm-bsd13-reciprocity) から従います。単射性は、同じ点なら出発側のトーラスが同型であり、第3節の議論からイデアル類が同じことによります。特に $K(x_c)=H_c$ です（$K$ 上の安定化群が自明）。
 
 最後に $P_c=\phi(x_c)$ と置きます。$\phi$ は有理数体上の射なので $P_c\in E(H_c)$。さらに
 
