@@ -1,0 +1,28 @@
+id: BSD19
+title: "解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出"
+volume: foundations
+status: supplementary
+prerequisites: [BSD18, BSD16, BSD15, BSD14, BSD11, BSD10, GCO1]
+official_scope: []
+learning_objectives:
+  - Heegner仮定と符号を満たす補助二次捻りの非消滅定理を適用する
+  - L関数の因子分解から中心の単純零点を導く
+  - 二次体上の点群の有理係数化を符号別に分解し捻りの階数を得る
+  - 制限と余制限および有限Selmer群からSha全体の有限性を降下させる
+  - Gross–ZagierとKolyvaginの定理を組み合わせ解析的階数0または1の結論を導く
+definitions: []
+theorems:
+  - { id: BSD19-THM-01, name: "局所条件付き二次捻りの非消滅：引用" }
+  - { id: BSD19-THM-02, name: "補助二次捻りによる単純零点" }
+  - { id: BSD19-THM-03, name: "二次体上の階数の符号分解" }
+  - { id: BSD19-THM-04, name: "二次拡大からのSha有限性の降下" }
+  - { id: BSD19-THM-05, name: "解析的階数0・1のGross–Zagier–Kolyvagin定理" }
+canonical_examples:
+  - "導手11での判別式-7の分裂条件"
+  - "二次拡大での固定成分と反固定成分"
+  - "2素数成分の制限核と位数上界"
+problem_patterns: [BSD19-A1, BSD19-A2, BSD19-A3, BSD19-A4, BSD19-B1, BSD19-B2, BSD19-B3, BSD19-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
