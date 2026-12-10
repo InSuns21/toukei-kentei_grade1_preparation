@@ -2,7 +2,7 @@ id: MCR6
 title: "擬似乱数生成器"
 volume: foundations
 status: supplementary
-prerequisites: [MCR5]
+prerequisites: [MCR5, MC2]
 official_scope: []
 learning_objectives:
   - シード・伸長量・暗号学的識別ゲームを定義し、統計距離と区別できる
