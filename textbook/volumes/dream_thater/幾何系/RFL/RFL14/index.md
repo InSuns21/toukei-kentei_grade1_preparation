@@ -33,9 +33,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rfl14-spacetime-convergence -->
-**定義の確認**：$M_j=\mathbb R^n$、$p_j=0$、$g_j(t)=j^2 I_n$（$j\ge1$、$t\in\mathbb R$）を取ります。$I_n$ は Euclid 計量の行列です。任意の非零ベクトル $v$ に対して $j^2v^Tv>0$ なので、滑らかな正定値計量です。係数は空間一定なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により接続係数は0、[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0です。時間微分0と Ricci フローの右辺0が一致します。距離は Euclid 距離の $j$ 倍なので完備です。
+**定義の確認**：$M_j=\mathbb R^n$、$p_j=0$、$g_j(t)=j^2 I_n$（$j\ge1$、$t\in\mathbb R$）を取ります。$I_n$ は Euclid 計量の行列です。任意の非零ベクトル $v$ に対して $j^2v^Tv>0$ なので、滑らかな正定値計量です。係数は空間一定です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に全て0の計量成分微分を代入すると接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0です。時間微分0と Ricci フローの右辺0が一致します。距離は Euclid 距離の $j$ 倍なので完備です。
 
-極限候補は Euclid 空間の静止フローとし、$U_j=B(0,j)$、$\Phi_j(x)=x/j$ とします。開球は増大し全コンパクト集合を最終的に含み、写像は像への微分同相で原点を保ちます。標準座標基底で $d\Phi_j=I_n/j$ です。引き戻しは、極限側の点 $x$ の接ベクトル $v,w$ を像側へ移して元の計量で測る操作です。[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) の定義から
+極限候補は Euclid 空間の静止フローとし、$U_j=B(0,j)$、$\Phi_j(x)=x/j$ とします。開球は増大し全コンパクト集合を最終的に含み、写像は像への微分同相で原点を保ちます。標準座標基底で $d\Phi_j=I_n/j$ です。引き戻しは、極限側の点 $x$ の接ベクトル $v,w$ を像側へ移して元の計量で測る操作です。[Riemann 等長写像](../../GEO/GEO12/index.md#def-geo12-isometry) で用いた計量の引き戻しの等式を接ベクトルに適用します。
 
 $$
 (\Phi_j^*g_j)_x(v,w)
@@ -411,7 +411,7 @@ $\mathbb R^n$ の静止 Euclid フローを $\Phi_t(x)= (1+t)x$（$t>-1$）で�
 <!-- solution-start -->
 **詳細解答**
 
-空間微分は $d_x\Phi_t=(1+t)I_n$ であり、$t>-1$ なので各時刻で可逆。引き戻しの定義から計量行列は $(1+t)^2I_n$ となる。空間成分は一定のため Christoffel 記号と Ricci 曲率は0である。一方
+空間微分は $d_x\Phi_t=(1+t)I_n$ であり、$t>-1$ なので各時刻で可逆。任意の接ベクトル $v,w$ に対して $(d_x\Phi_t v)^T I_n(d_x\Phi_t w)=(1+t)^2v^Tw$ なので、計量行列は $(1+t)^2I_n$ となる。空間成分は一定のため Christoffel 記号と Ricci 曲率は0である。一方
 
 $$
 \partial_t((1+t)^2I_n)=2(1+t)I_n\ne0.
