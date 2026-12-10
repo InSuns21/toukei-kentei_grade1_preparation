@@ -27,11 +27,18 @@ $$
 =(\ell+1)D_my_n-a_\ell D_my_m.
 $$
 
-右辺は $pE(H_n)$ に入ります。この不変性から、降下の仮定の下で [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使って $\kappa_n\in H^1(K,E[p])$ を得ます。$\kappa_1=\delta(P_K)$ です。
+右辺は $pE(H_n)$ に入ります。全ての導手因子に同じ計算を行い、前講と同じ代表元の和を取って大域的に不変な剰余類を構成します。この不変性から、降下の仮定の下で [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使って $\kappa_n\in H^1(K,E[p])$ を得ます。$\kappa_1=\delta(P_K)$ です。
 
 重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。非分岐条件を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。前講の [Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の下で、$\kappa_m$ は $U_v$ に、$\kappa_{m\ell}$ は $T_v$ に局所化されます。
 
-ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。例えば前者が位数 $p$ なら後者も位数 $p$ です（Stein, *The Birch and Swinnerton-Dyer Conjecture*, Proposition 3.27 では、後者は $H^1(K_v,E)[p]$ への像として比較されます）。これはノルム関係に加えて還元点の合同関係を使う算術的入力です。悪還元や $v\mid p$ の条件を含む一般の制御は以下の引用定理に委ねます。
+ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。例えば具体的には $P_m$ を前講の降下に用いた派生点とし、$v$ での完全分裂により $P_m$ を $E(K_v)$ の点と見なします。$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
+
+$$
+\operatorname{ord}(\bar\kappa_{m\ell,v})
+=\operatorname{ord}([P_m]\in E(K_v)/pE(K_v))
+$$
+
+です（Stein, *The Birch and Swinnerton-Dyer Conjecture*, Proposition 3.27）。ここで位数は群の元の加法位数で、零元の位数は1です。例えば右辺が $p$ なら左辺も $p$、従って導手を増やした類を局所Kummer像で割った商における像が非零です。これはノルム関係に加えて還元点の合同関係を使う算術的入力です。悪還元や $v\mid p$ の条件を含む一般の制御は以下の引用定理に委ねます。
 
 ## 3. 局所直交性で大域クラスを検出する
 
@@ -46,9 +53,9 @@ $$
 >
 > 数体 $K$、奇素数 $p$、$pM=0$ を満たす有限Galois加群 $M$ とそのCartier双対 $M^*$ をとる。大域類
 
-$
+$$
 c\in H^1(K,M),\qquad b\in H^1(K,M^*)
-$
+$$
 
 > の局所Tateペアリングがある素点 $w$ 以外ですべて零なら
 
@@ -80,14 +87,14 @@ $$
 
 ## 4. 有限係数の計算から階数を得る
 
-[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。Mordell–Weil定理により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
+[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
 
 <a id="thm-bsd18-dimension"></a>
 
 <!-- formal-statement-start -->
 > **定理（有限Selmer次元による階数制御）**
 >
-> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、階数を $r$、$E(K)[p]$ の次元を $t$ とする。$S_1=\operatorname{Sel}_p(E/K)$、$X=\Sha(E/K)$ と書けば
+> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、階数を $r$、$E(K)[p]$ の $\mathbb F_p$ 次元を $t$ とする。$S_1=\operatorname{Sel}_p(E/K)$、$X=\Sha(E/K)$ と書けば
 
 $$
 \dim_{\mathbb F_p}S_1=r+t+\dim_{\mathbb F_p}X[p].
@@ -136,9 +143,9 @@ $p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\in
 > 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る基本Heegnerトレース $P_K$ をとる。
 > 素数 $p$ は $6Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現が全射であるとする。さらにすべての $v\mid N$ で
 
-$
+$$
 E(K_v)/pE(K_v)=0
-$
+$$
 
 > とする。$P_K$ の $E(K)/pE(K)$ における像が非零なら
 
@@ -179,9 +186,9 @@ $$
 > 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る無限位数の基本Heegnerトレース $P_K$ をとる。
 > 素数 $p$ は $2Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現は全射とする。Heegner点の指数の $p$ 進付値を
 
-$
+$$
 m=\operatorname{ord}_p[E(K):\mathbb ZP_K]
-$
+$$
 
 > とすると
 
