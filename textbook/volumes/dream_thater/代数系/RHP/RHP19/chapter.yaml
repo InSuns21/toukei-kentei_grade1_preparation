@@ -1,0 +1,28 @@
+id: "RHP19"
+title: "平均傾き不等式と素数の利得"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP18, RHP17, RHP12, LA6]
+official_scope: []
+learning_objectives:
+  - 写像の無限素点での高さと像の最小傾き不等式を導出する
+  - frame条件から制限した部分像の階数欠損を評価する
+  - 傾きの下側割合を積分して平均傾き不等式を証明する
+  - 周期写像の整数性と素数の利得を格子拡大の指数で会計する
+  - A3の誤差と零点評価・高さ評価の役割を区別する
+definitions:
+  - { id: RHP19-DEF-01, name: "無限素点での写像の高さ" }
+  - { id: RHP19-DEF-02, name: "Hermitian格子の最大傾きと最小傾き" }
+  - { id: RHP19-DEF-03, name: "平均傾きのframe条件" }
+theorems:
+  - { id: RHP19-THM-01, name: "像の最小傾き不等式" }
+  - { id: RHP19-LEM-02, name: "frame条件による部分像の階数欠損評価" }
+  - { id: RHP19-LEM-03, name: "傾きの下側割合と積分" }
+  - { id: RHP19-THM-04, name: "frameによる平均傾き不等式" }
+  - { id: RHP19-PROP-05, name: "整除性の平均利得の上界" }
+canonical_examples: ["Gaussian整数格子の高さ", "完全frameと重複した列", "局所利得と高さの相殺"]
+problem_patterns: [RHP19-A1, RHP19-A2, RHP19-A3, RHP19-A4, RHP19-B1, RHP19-B2, RHP19-B3, RHP19-B4, RHP19-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
