@@ -19,8 +19,8 @@ theorems:
   - { id: CBO8-PROP-03, name: 基点の道と向きの変更則 }
   - { id: CBO8-PROP-04, name: 増大写像と整数交叉数 }
 canonical_examples: [整数群環の積, 異なる群元での符号相殺, 非可換な基底変更]
-problem_patterns: [CBO8-A01, CBO8-A02, CBO8-A03, CBO8-A04, CBO8-B01, CBO8-B02, CBO8-B03, CBO8-B04, CBO8-C01]
+problem_patterns: [CBO8-A01, CBO8-A02, CBO8-A03, CBO8-A04, CBO8-B01, CBO8-B02, CBO8-B03, CBO8-B04, CBO8-B05, CBO8-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 2 }
