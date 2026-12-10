@@ -1,0 +1,36 @@
+chapter: MCR16
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR15]
+forward_references: []
+concepts:
+  - id: cryptography.sponge
+    name: "スポンジ構成"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（スポンジ構成）"]
+    requires: []
+  - id: cryptography.capacity-collision-bound
+    name: "理想置換の容量一致界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（理想置換の容量一致界）"]
+    requires: [cryptography.sponge]
+  - id: cryptography.merkle-tree
+    name: "Merkle 木"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Merkle 木）"]
+    requires: []
+  - id: cryptography.merkle-inclusion-proof
+    name: "Merkle 木の包含証明"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Merkle 木の包含証明）"]
+    requires: [cryptography.merkle-tree]
+  - id: cryptography.merkle-inclusion-binding
+    name: "Merkle 包含証明の正当性と束縛性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Merkle 包含証明の正当性と束縛性）"]
+    requires: [cryptography.merkle-tree, cryptography.merkle-inclusion-proof, cryptography.collision-resistant-hash]

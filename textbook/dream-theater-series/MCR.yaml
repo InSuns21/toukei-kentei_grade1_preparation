@@ -67,7 +67,7 @@ chapters:
     title: "耐衝突ハッシュ"
   - id: MCR16
     path: textbook/volumes/dream_thater/計算系/MCR/MCR16
-    status: planned
+    status: completed
     title: "ハッシュの構成と応用"
   - id: MCR17
     path: textbook/volumes/dream_thater/計算系/MCR/MCR17
