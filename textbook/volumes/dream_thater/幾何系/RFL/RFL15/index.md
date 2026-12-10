@@ -31,7 +31,7 @@ $$
 
 添字 $s$ は時刻を指定し、$\partial_s$ は初期点 $p$ を固定した微分です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての点で存在することです。
 
-一方、[計量の完備性](../../GEO/GEO15/index.md#def-geo15-metric-complete) は計量が定める距離で全ての Cauchy 列が収束することを指します。流れの存在時間の条件とは区別します。
+一方、[計量の完備性](../../GEO/GEO15/index.md#def-geo15-metric-complete) は計量が定める距離で全ての Cauchy 列が収束することを指します。こちらは点列に関する性質であり、上で定義した $X$ の性質とは別です。
 
 [微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
 
