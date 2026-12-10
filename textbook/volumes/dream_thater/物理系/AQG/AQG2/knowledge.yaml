@@ -1,0 +1,36 @@
+chapter: AQG2
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG1, GBG5, GR2]
+forward_references: [lorentz-geometry.causal-diamond]
+concepts:
+  - id: aqg.invertible-reference-fields
+    name: 可逆な参照場
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（可逆な参照場）]
+    requires: []
+  - id: aqg.relational-scalar-observable
+    name: スカラーの関係的観測量
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（スカラーの関係的観測量）]
+    requires: [aqg.invertible-reference-fields]
+  - id: aqg.relational-scalar-invariance
+    name: スカラーの関係的観測量の同時変換不変性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（スカラーの関係的観測量の同時変換不変性）]
+    requires: [aqg.relational-scalar-observable]
+  - id: aqg.relational-metric
+    name: 関係的計量
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（関係的計量）]
+    requires: [aqg.invertible-reference-fields, lorentz-geometry.lorentz-metric]
+  - id: aqg.relational-metric-invariance
+    name: 関係的計量の同時変換不変性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（関係的計量の同時変換不変性）]
+    requires: [aqg.relational-metric, aqg.relational-scalar-invariance]

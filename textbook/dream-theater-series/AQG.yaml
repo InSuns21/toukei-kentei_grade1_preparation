@@ -10,7 +10,7 @@ chapters:
     title: "なぜ重力では背景計量自体が量子化の対象となるか"
   - id: AQG2
     path: textbook/volumes/dream_thater/物理系/AQG/AQG2
-    status: planned
+    status: completed
     title: "関係的観測量は何に対して不変か"
   - id: AQG3
     path: textbook/volumes/dream_thater/物理系/AQG/AQG3
