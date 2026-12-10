@@ -296,7 +296,13 @@ $$
 \Lambda(f,s)=-\Lambda(g,2-s).
 $$
 
-一方 $f$ は $E$ に対応するレベル $N$ の重さ2・自明指標のnewformです。[局所因子の一致からL関数の一致へ](../../EC/EC11/index.md#thm-ec11-euler-factor-identity) により $L(f,s)=L(E,s)$ で、完成因子も共通です。[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences) により $\Lambda(f,s)=w_E\Lambda(f,2-s)$ です。両式の比較と変数の置き換えから $\Lambda(g,s)=-w_E\Lambda(f,s)$。十分右の半平面で共通の補正因子を除くと $L(g,s)=-w_E L(f,s)$ です。差のDirichlet級数を $\sum_{n\ge1}d_n n^{-s}=0$ とします。非零係数があればその最小添字を $m$ とし、実数 $s$ を十分大きくして
+一方 $f$ は $E$ に対応するレベル $N$ の重さ2・自明指標のnewformです。[局所因子の一致からL関数の一致へ](../../EC/EC11/index.md#thm-ec11-euler-factor-identity) により $L(f,s)=L(E,s)$ で、完成因子も共通です。[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences) により $\Lambda(f,s)=w_E\Lambda(f,2-s)$ です。両式を比較し、$t=2-s$ と置くと
+
+$$
+-\Lambda(g,t)=w_E\Lambda(f,t).
+$$
+
+$t$ は複素変数全体を動くので、変数名を $s$ に戻して $\Lambda(g,s)=-w_E\Lambda(f,s)$ です。十分右の絶対収束半平面の実数 $s$ では、共通の完成因子 $N^{s/2}(2\pi)^{-s}\Gamma(s)$ は正で零でないので、これを除くと $L(g,s)=-w_E L(f,s)$ です。差のDirichlet級数を $\sum_{n\ge1}d_n n^{-s}=0$ とします。非零係数があればその最小添字を $m$ とし、実数 $s$ を十分大きくして
 
 $$
 0=d_m+\sum_{n>m}d_n(m/n)^s
@@ -310,7 +316,7 @@ $$
 \frac{du}{dz}=\frac1{Nz^2},\qquad du=\frac{1}{Nz^2}\,dz .
 $$
 
-従って引き戻し $w_N^*\eta_f$ は $f(u)\,du$ に $u=w_N(z)$ と上の微分を代入したものです。また重さ2のFricke作用は $g(z)=(Nz^2)^{-1}f(-1/(Nz))$ なので
+従って引き戻し $w_N^*\eta_f$ は $2\pi i f(u)\,du$ に $u=w_N(z)$ と上の微分を代入したものです。また重さ2のFricke作用は $g(z)=(Nz^2)^{-1}f(-1/(Nz))$ なので
 
 $$
 w_N^*\eta_f
@@ -611,7 +617,7 @@ $$
 (x,y)\longmapsto (u,v)=(-x,iy)
 $$
 
-を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。$v^2=u^3+2$ を $u$ で微分すると $2v\,dv/du=3u^2$。$S'$ では $v=-1\ne0$ なので $u$ を局所変数として接線の傾きは $dv/du=3u^2/(2v)=-3/2$ です。従って[割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
+を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。$v^2=u^3+2$ を $u$ で微分すると $2v\,dv/du=3u^2$。$S'$ では $v=-1\ne0$ なので $u$ を局所変数として接線の傾きは $dv/du=3u^2/(2v)=-3/2$ です。従って [割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
 
 $$
 u(2S')=(-3/2)^2-2(-1)=17/4.
