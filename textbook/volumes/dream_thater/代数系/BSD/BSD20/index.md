@@ -193,7 +193,7 @@ $$
 
 既約性のため $E[p]$ に非零の有理点がありません。
 
-実際、[Cauchyの定理](../../GRP/GRP4/index.md#thm-grp4-cauchy) により、もし $p$ が $t$ を割れば有限アーベル群 $E(\mathbb Q)_{\rm tors}$ に位数 $p$ の点が存在し、その張る一次元空間はGalois群に固定され、既約性に反します。
+実際、[有限群の Cauchy の定理](../../GRP/GRP4/index.md#thm-grp4-cauchy) により、もし $p$ が $t$ を割れば有限アーベル群 $E(\mathbb Q)_{\rm tors}$ に位数 $p$ の点が存在し、その張る一次元空間はGalois群に固定され、既約性に反します。
 
 従って $v_p(t)=0$、また $R_E=1$ です。
 
@@ -417,7 +417,7 @@ $f(0)=27=3^3$。 [定数項特殊化](#prop-bsd20-specialization) により商�
 <!-- solution-start -->
 ### 詳細解答
 
-有限アーベル群の位数14は7で割れるので位数7の元 $P$ が存在する。これは[Cauchyの定理](../../GRP/GRP4/index.md#thm-grp4-cauchy) による。$P$ は有理点なのでどのGalois元も固定する。$\mathbb F_7P$ は次元1で、次元2の $E[7]$ の非零真部分空間である。従って既約でない。
+有限アーベル群の位数14は7で割れるので位数7の元 $P$ が存在する。これは[有限群の Cauchy の定理](../../GRP/GRP4/index.md#thm-grp4-cauchy) による。$P$ は有理点なのでどのGalois元も固定する。$\mathbb F_7P$ は次元1で、次元2の $E[7]$ の非零真部分空間である。従って既約でない。
 <!-- solution-end -->
 
 
