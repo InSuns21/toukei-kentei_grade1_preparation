@@ -101,7 +101,9 @@ g_2=60\sum_{\omega\in\Lambda\setminus\{0\}}\omega^{-4},
 g_3=140\sum_{\omega\in\Lambda\setminus\{0\}}\omega^{-6}
 $$
 
-とし、判別式を $\Delta=g_2^3-27g_3^2$ とする。ここでの $\Delta$ は楕円曲線の判別式であり、後で使う数体の判別式とは別の量である。格子に対するWeierstrass一様化の非退化性（古典的入力）から $\Delta\ne0$ となる。係数を代数的に正規化する際に、面積だけでは格子の拡大に依存してしまうため、判別式の倍率を組み合わせる。
+とし、判別式を $\Delta=g_2^3-27g_3^2$ とする。ここでの $\Delta$ は楕円曲線の判別式であり、後で使う [数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant) とは別の量である。この判別式が非零になることは直後の積公式から確認できる。係数を代数的に正規化する際に、面積だけでは格子の拡大に依存してしまうため、判別式の倍率を組み合わせる。
+
+Dedekindのeta関数は $q=e^{2\pi i\tau}$ として $\eta(\tau)=e^{\pi i\tau/12}\prod_{k\ge1}(1-q^k)$ である。$|q|<1$ であり、$\sum_{k\ge1}|q|^k<\infty$。十分大きい $k$ では $\log(1-q^k)$ の冪級数の絶対値が $2|q|^k$ 以下なので対数の尾部が絶対収束する。先頭の有限個の因子も非零であり、積は収束し非零。Jacobiの積公式による $\Delta(\mathbb Z+\mathbb Z\tau)=(2\pi)^{12}\eta(\tau)^{24}$ を古典的入力として使う。$\Delta(\Lambda)=\omega_1^{-12}\Delta(\mathbb Z+\mathbb Z\tau)$ なので、$\omega_1\ne0$ と $\eta(\tau)\ne0$ から $\Delta(\Lambda)\ne0$ である。
 
 <a id="def-rhp20-invariant-area"></a>
 
@@ -120,16 +122,16 @@ $$
 <!-- definition-example-start: def-rhp20-invariant-area -->
 **定義の確認**
 
-$\Lambda=\mathbb Z+i\mathbb Z$ は実線形独立な二基底を持ち、面積1である。$\tau=i$ であり、複素格子のWeierstrass一様化の非退化性をここでは古典的入力とするので $\Delta\ne0$。これで階数2・正面積・非零判別式の条件を確認した。後述のeta積公式を使っても $\eta(i)\ne0$ から同じ非零性が得られる。$c=2$ とすると各級数の項から $g_2(2\Lambda)=2^{-4}g_2(\Lambda)$、$g_3(2\Lambda)=2^{-6}g_3(\Lambda)$ なので $\Delta(2\Lambda)=2^{-12}\Delta(\Lambda)$。面積は4倍であり、判別式の絶対値の六乗根は4分の1だから $\mathcal A(2\Lambda)=\mathcal A(\Lambda)$ である。一般の $c\in\mathbb C^\times$ でも複素乗法 $z\mapsto cz$ の実座標の行列式は $|c|^2$、判別式の倍率は $c^{-12}$ なので打ち消し合う。
+$\Lambda=\mathbb Z+i\mathbb Z$ は実線形独立な二基底を持ち、面積1である。$\tau=i$ で $q=e^{-2\pi}\in(0,1)$ だから直前の積公式で $\Delta=(2\pi)^{12}\eta(i)^{24}\ne0$。これで階数2・正面積・非零判別式の条件を確認した。$c=2$ とすると各級数の項から $g_2(2\Lambda)=2^{-4}g_2(\Lambda)$、$g_3(2\Lambda)=2^{-6}g_3(\Lambda)$ なので $\Delta(2\Lambda)=2^{-12}\Delta(\Lambda)$。面積は4倍であり、判別式の絶対値の六乗根は4分の1だから $\mathcal A(2\Lambda)=\mathcal A(\Lambda)$ である。一般の $c\in\mathbb C^\times$ でも複素乗法 $z\mapsto cz$ の実座標の行列式は $|c|^2$、判別式の倍率は $c^{-12}$ なので打ち消し合う。
 <!-- definition-example-end -->
 
-Dedekindのeta関数は $q=e^{2\pi i\tau}$ として $\eta(\tau)=e^{\pi i\tau/12}\prod_{k\ge1}(1-q^k)$ である。$|q|<1$ であり、$\sum_{k\ge1}|q|^k<\infty$。十分大きい $k$ では $\log(1-q^k)$ の冪級数の絶対値が $2|q|^k$ 以下なので対数の尾部が絶対収束する。先頭の有限個の因子も非零であり、積は収束し非零。Jacobiの積公式による $\Delta(\mathbb Z+\mathbb Z\tau)=(2\pi)^{12}\eta(\tau)^{24}$ を古典的入力として使う。一般の格子では判別式に $\omega_1^{-12}$ が掛かるため
+上の積公式により $|\Delta(\Lambda)|^{1/6}=|\omega_1|^{-2}(2\pi)^2|\eta(\tau)|^4$。これと面積の式を [判別式正規化面積](#def-rhp20-invariant-area) の定義に代入すると
 
 $$
 \mathcal A(\Lambda)=4\pi^2\operatorname{Im}\tau\,|\eta(\tau)|^4.
 $$
 
-虚二次体 $K=\mathbb Q(\sqrt{-d})$、$d>3$ を $3\bmod4$ の素数とし、$\chi$ を判別式 $-d$ の二次Dirichlet指標、$h_K$ をイデアル類数とする。イデアル類とは非零分数イデアルを非零体元による倍率の違いを除いて分類したものである。$h_K$ はその有限個の類の個数。各類 $C$ の分数イデアルの複素像を $\Lambda_C$ とする。$L(s,\chi)$ はDirichlet $L$ 関数で、プライムは複素変数 $s$ についての微分（$L'(1,\chi)=(dL(s,\chi)/ds)|_{s=1}$）を表す。$\gamma$ はEuler定数である。代表を変えても拡大・回転だけなので正規化面積は不変である。
+虚二次体 $K=\mathbb Q(\sqrt{-d})$、$d>3$ を $3\bmod4$ の素数とし、$\chi$ を判別式 $-d$ の二次Dirichlet指標、$h_K$ をイデアル類数とする。イデアル類とは [非零分数イデアル](../../ANF/ANF3/index.md#def-anf3-fractional-ideal) を非零体元による倍率の違いを除いて分類したものである。$h_K$ はその有限個の類の個数。各類 $C$ の分数イデアルの複素像を $\Lambda_C$ とする。$L(s,\chi)$ はDirichlet $L$ 関数で、プライムは複素変数 $s$ についての微分（$L'(1,\chi)=(dL(s,\chi)/ds)|_{s=1}$）を表す。$\gamma$ はEuler定数である。代表を変えても拡大・回転だけなので正規化面積は不変である。
 
 <a id="prop-rhp20-cm-mean"></a>
 
@@ -153,7 +155,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\mathfrak b$ を類 $C^{-1}$ の分数イデアルとする。類 $C$ の整イデアルは $x\mathfrak b^{-1}$（$0\ne x\in\mathfrak b$）であり、同じイデアルを与える元の比は単元である。$d>3$ なので単元は $\pm1$ の2個。向きを選んだ基底を $\beta_1,\beta_2$、$\tau=\beta_2/\beta_1$ とする。$N(\mathfrak b)$ は正のイデアルノルム（整イデアルの指数を分数イデアルへ乗法的に拡張したもの）である。[イデアルの共体積公式](../../ANF/ANF5/index.md#thm-anf5-ideal-covolume) を虚二次体（非実埋め込みの対が1、判別式 $-d$）に適用すると面積は $N(\mathfrak b)\sqrt d/2$。これを $|\beta_1|^2\operatorname{Im}\tau$ と等置する。主イデアル $(x)$ のノルムは $|x|^2$ だから、$x=\beta_1(m+n'\tau)$ に対し
+$\mathfrak b$ を類 $C^{-1}$ の分数イデアルとする。類 $C$ の整イデアルは $x\mathfrak b^{-1}$（$0\ne x\in\mathfrak b$）であり、同じイデアルを与える元の比は単元である。$d>3$ なので単元は $\pm1$ の2個。向きを選んだ基底を $\beta_1,\beta_2$、$\tau=\beta_2/\beta_1$ とする。$N(\mathfrak b)$ は正の [イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm)（整イデアルの指数を分数イデアルへ乗法的に拡張したもの）である。[イデアルの共体積公式](../../ANF/ANF5/index.md#thm-anf5-ideal-covolume) を虚二次体（非実埋め込みの対が1、判別式 $-d$）に適用すると面積は $N(\mathfrak b)\sqrt d/2$。これを $|\beta_1|^2\operatorname{Im}\tau$ と等置する。主イデアル $(x)$ のノルムは $|x|^2$ だから、$x=\beta_1(m+n'\tau)$ に対し
 
 $$
 N(x\mathfrak b^{-1})
@@ -161,7 +163,7 @@ N(x\mathfrak b^{-1})
 =\frac{\sqrt d}{2}\frac{|m+n'\tau|^2}{\operatorname{Im}\tau}.
 $$
 
-したがって $\operatorname{Re}s>1$ における部分ゼータは
+ここで部分ゼータ $\zeta_K(s,C)$ は類 $C$ に属する非零整イデアル $\mathfrak a$ について $N(\mathfrak a)^{-s}$ を足す級数である。各イデアルが二つの元 $x,-x$ に対応するので、$\operatorname{Re}s>1$ では
 
 $$
 \zeta_K(s,C)=\frac12(\sqrt d/2)^{-s}Z(\tau,s),
@@ -220,7 +222,7 @@ $$
 =\tau(\overline{\mathfrak b})O_M.
 $$
 
-$M$ が判別式1のCM曲線の係数も含み、全埋め込みでのCMの $j$ 値が各類を同じ回数走るというCM定理を適用できるとする。座標直線の計量を $\pi|\rho(s)|^2/A_\rho$ としたとき、非零 $s\in\ell_\tau$ が生成する自由部分格子の指数は $|N_{M/\mathbb Q}(s)|/N(\ell_\tau)$ である。[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) に代入すれば次数は
+$M$ が判別式1のCM曲線の係数も含み、全埋め込みでのCMの $j$ 値が各類を同じ回数走るというCM定理を適用できるとする。$j$ は複素格子を相似（非零複素数倍）で分類する不変量であり、ここでは同じ $j$ 値を持つ格子が相似であるという古典的結果も用いる。$A_\rho$ は $\rho$ で得られる判別式1の周期格子の面積である。従って $A_\rho$ はその類の正規化面積に等しい。座標直線の計量を $\pi|\rho(s)|^2/A_\rho$ としたとき、非零 $s\in\ell_\tau$ が生成する自由部分格子の指数は $|N_{M/\mathbb Q}(s)|/N(\ell_\tau)$ である。[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) に代入すれば次数は
 
 $$
 \log\frac{|N_{M/\mathbb Q}(s)|}{N(\ell_\tau)}
@@ -400,12 +402,12 @@ $$
 
 ### 証明の見取り図
 
-非零代数的整数の絶対ノルムは1以上である。そのため各埋め込みでの比の対数ではなく、その全体の和に符号が付く。
+非零代数的整数の絶対ノルムは1以上である。これは体の整数環上の乗法写像が整数行列で表され、その行列式が非零整数となるためである。そのため各埋め込みでの比の対数ではなく、その全体の和に符号が付く。
 
 <!-- proof-start -->
 ### 証明
 
-$N_M=[M:\mathbb Q]$ とする。全埋め込みについて積を取ると
+$N_M=[M:\mathbb Q]$ とする。全埋め込みについて積を取り、[ノルムの埋め込み表示](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas) を用いると
 
 $$
 0\le\log|N_{M/\mathbb Q}(X)|
@@ -575,7 +577,7 @@ $A/t$ と $-ct$ の積が $-Ac$、$B$ と1の積が $B$。その他の積は極 
 $M=\mathbb Q(\sqrt2)$ で $X=1+\sqrt2$ と $Y=1/2$ の絶対ノルムを求め、Weberの平均評価に必要な条件を説明せよ。
 
 <!-- solution-start -->
-$X$ はモニック整数係数式 $T^2-2T-1=0$ の根。共役は $1-\sqrt2$ で積は $-1$。絶対ノルム1なので全埋め込みの対数和は0であり、一方の絶対値は1未満でもよい。$Y$ の二埋め込みは両方 $1/2$ なので絶対ノルム $1/4$、対数和は負。$Y$ は代数的整数でない。[Weber値を用いた平均ノルム評価](#prop-rhp20-weber-mean) の非零整数性がないと対数和の符号を確定できない。
+$X$ はモニック整数係数式 $T^2-2T-1=0$ の根なので [代数的整数](../../ANF/ANF1/index.md#ref-anf1-algebraic-integer) である。共役は $1-\sqrt2$ で積は $-1$。絶対ノルム1なので全埋め込みの対数和は0であり、一方の絶対値は1未満でもよい。$Y$ の二埋め込みは両方 $1/2$ なので絶対ノルム $1/4$、対数和は負。$Y$ は [有理数の整性判定](../../ANF/ANF1/index.md#prop-anf1-rational-integers) により代数的整数でない。[Weber値を用いた平均ノルム評価](#prop-rhp20-weber-mean) の非零整数性がないと対数和の符号を確定できない。
 <!-- solution-end -->
 
 <a id="ex-rhp20-b4"></a>
@@ -587,7 +589,7 @@ $X$ はモニック整数係数式 $T^2-2T-1=0$ の根。共役は $1-\sqrt2$ �
 $T:\mathbb C^2\to\mathbb C$ を $T(x,y)=2x$ とする。$TT^*,T^*T$ を求め、どの空間で計量倍率4となるか答えよ。
 
 <!-- solution-start -->
-標準計量では $T^*z=(2z,0)$。従って $TT^*z=4z$、$T^*T(x,y)=(4x,0)$。随伴は内積の等式 $\langle Tx,z\rangle=\langle x,T^*z\rangle$ を満たす写像であり、この例では標準計量なので共役転置で計算した。全入力では倍率4ではなく、第1座標の部分空間に制限すれば $T$ は同型で $\|T(x,0)\|^2=4\|(x,0)\|^2$。第2座標は核である。第5節の単射条件がなければ全入力の計量倍率を結論できない。
+随伴 $T^*$ はすべての $u=(x,y)$ と $z$ で $\langle Tu,z\rangle=\langle u,T^*z\rangle$ を満たす写像である。標準計量（第2変数線形）なら $\overline{2x}z=\overline{x}(2z)+\overline y\,0$ なので $T^*z=(2z,0)$。従って $TT^*z=4z$、$T^*T(x,y)=(4x,0)$。標準計量での随伴の行列が共役転置になることをこの等式で確認できる。全入力では倍率4ではなく、第1座標の部分空間に制限すれば $T$ は同型で $\|T(x,0)\|^2=4\|(x,0)\|^2$。第2座標は核である。第5節の単射条件がなければ全入力の計量倍率を結論できない。
 <!-- solution-end -->
 
 ### Level C
