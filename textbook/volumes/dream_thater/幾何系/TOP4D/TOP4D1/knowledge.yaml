@@ -1,0 +1,21 @@
+chapter: TOP4D1
+scope: dream-theater
+coverage: complete
+prerequisites: [ATOP42, LA6]
+forward_references: []
+concepts:
+  - id: top4d.euler-characteristic-duality
+    name: "閉向き付き4次元多様体のEuler標数"
+    kind: proposition
+    introduction: formal
+    requires: [topology.euler-characteristic, atop.poincare-duality, atop.cohomology-universal-coefficient]
+  - id: top4d.manifold-signature
+    name: "4次元多様体の符号数"
+    kind: definition
+    introduction: formal
+    requires: [atop.four-dimensional-intersection-form, atop.integral-intersection-unimodularity, linear.inertia-index, linear.sylvester-inertia-law]
+  - id: top4d.signature-euler-relations
+    name: "符号数とEuler標数の関係"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.euler-characteristic-duality, top4d.manifold-signature, atop.cup-naturality, atop.integral-intersection-unimodularity]
