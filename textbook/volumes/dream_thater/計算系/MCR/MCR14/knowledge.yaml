@@ -1,0 +1,70 @@
+chapter: MCR14
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR7, MCR12, MCR13]
+forward_references: []
+concepts:
+  - id: cryptography.message-authentication-code
+    name: "メッセージ認証符号"
+    aliases: ["MAC"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（メッセージ認証符号）"]
+    requires: [cryptography.security-parameter]
+  - id: cryptography.euf-cma
+    name: "EUF-CMA安全性"
+    aliases: ["EUF-CMA","選択メッセージ攻撃に対する存在的偽造困難性"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（EUF-CMA安全性）"]
+    requires: [cryptography.message-authentication-code, cryptography.negligible-function]
+  - id: cryptography.suf-cma
+    name: "SUF-CMA安全性"
+    aliases: ["SUF-CMA","強偽造困難性"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（SUF-CMA安全性）"]
+    requires: [cryptography.euf-cma]
+  - id: cryptography.prf-mac
+    name: "PRF-MAC"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（PRF-MAC）"]
+    requires: [cryptography.message-authentication-code, cryptography.pseudorandom-function]
+  - id: cryptography.cbc-mac
+    name: "CBC-MAC"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（CBC-MAC）"]
+    requires: [cryptography.message-authentication-code]
+  - id: cryptography.mac-domain-separation
+    name: "ドメイン分離"
+    aliases: ["domain separation"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ドメイン分離）"]
+    requires: []
+  - id: cryptography.euf-suf-separation
+    name: "EUF-CMAとSUF-CMAの分離"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（EUF-CMAとSUF-CMAの分離）"]
+    requires: [cryptography.euf-cma, cryptography.suf-cma]
+  - id: cryptography.prf-mac-bound
+    name: "PRF-MACの偽造確率上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（PRF-MACの偽造確率上界）"]
+    requires: [cryptography.prf-mac, cryptography.suf-cma, cryptography.lazy-sampling-equivalence]
+  - id: cryptography.cbc-mac-length-extension
+    name: "可変長CBC-MACの長さ拡張"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（可変長CBC-MACの長さ拡張）"]
+    requires: [cryptography.cbc-mac, cryptography.euf-cma]
+  - id: cryptography.encoded-prf-mac-bound
+    name: "単射符号化によるPRF-MACの安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（単射符号化によるPRF-MACの安全性）"]
+    requires: [cryptography.mac-domain-separation, cryptography.prf-mac-bound]

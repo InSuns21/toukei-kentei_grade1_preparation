@@ -1,6 +1,6 @@
 # DREAM THEATER 現代暗号理論 I・II・III（MCR1–MCR40・全40講）
 
-設計確定: 2026-12-09。状態: 進行中（MCR1–13を実装、残りMCR14–40）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
+設計確定: 2026-12-09。状態: 進行中（MCR1–14を実装、残りMCR15–40）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
 
 ## 中心問い・前提・文献
 

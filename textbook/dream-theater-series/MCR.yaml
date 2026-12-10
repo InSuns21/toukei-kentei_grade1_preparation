@@ -59,7 +59,7 @@ chapters:
     title: "ユニバーサルハッシュと認証"
   - id: MCR14
     path: textbook/volumes/dream_thater/計算系/MCR/MCR14
-    status: planned
+    status: completed
     title: "メッセージ認証符号"
   - id: MCR15
     path: textbook/volumes/dream_thater/計算系/MCR/MCR15
