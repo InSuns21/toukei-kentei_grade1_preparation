@@ -2,7 +2,7 @@ id: MCR13
 title: "ユニバーサルハッシュと認証"
 volume: foundations
 status: supplementary
-prerequisites: [MCR3, FLD3]
+prerequisites: [MCR3, FLD3, MCR7]
 official_scope: []
 learning_objectives:
   - 衝突確率と任意の出力差の確率を区別できる
