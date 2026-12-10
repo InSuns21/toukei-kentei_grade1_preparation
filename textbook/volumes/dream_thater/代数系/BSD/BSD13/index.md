@@ -51,7 +51,7 @@ $$
 
 従って条件は $c\mid b$ かつ $c\mid a+bt$、すなわち $c\mid a,b$ です。導手イデアルは $c\mathcal O_K$ になります。
 
-判別式は積に閉じるかを判定する数ではなく、[基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) に従い跡行列で定まる量です。基底 $(1,\omega)$ から $(1,c\omega)$ へ第二基底だけを $c$ 倍するので、[判別式と基底変換](../../ANF/ANF2/index.md#thm-anf2-basis-change) により判別式は
+判別式は積に閉じるかを判定する数ではなく、[基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) に従い跡行列で定まる量です。基底 $(1,\omega)$ から $(1,c\omega)$ へ第二基底だけを $c$ 倍するので、[判別式の変換則](../../ANF/ANF2/index.md#thm-anf2-basis-change) により判別式は
 
 $$
 \operatorname{disc}(1,c\omega)=c^2D_K.
@@ -60,15 +60,23 @@ $$
 この例では $D_K=-4$ なので $-16$ です。
 <!-- definition-example-end -->
 
-[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) に従い、曲線を複素格子 $\Lambda$ によるトーラス $\mathbb C/\Lambda$ と同一視します。[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication) では格子を保つ整数倍以外の乗法を考えました。ここではその係数の環全体を特定します。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring)  を計算するには、原点を保つ正則群準同型を平面に持ち上げます。
+[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) に従い、曲線を複素格子 $\Lambda$ によるトーラス $\mathbb C/\Lambda$ と同一視します。[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication) では格子を保つ整数倍以外の乗法を考えました。ここではその係数の環全体を特定します。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring) を計算するには、原点近くの正則群準同型を複素平面の局所座標で表します。
 
-商写像を $q:\mathbb C\to\mathbb C/\Lambda$、自己準同型を $f$ とします。$\mathbb C$ は単連結なので、被覆写像 $q$ に沿って $f\circ q$ を正則写像 $F:\mathbb C\to\mathbb C$ に持ち上げ、$F(0)=0$ とできます。群準同型性から
+商写像を $q:\mathbb C\to\mathbb C/\Lambda$、自己準同型を $f$ とします。[曲線の射は原点を保てば群準同型になる](../../EC/EC4/index.md#thm-ec4-morphism-hom) ので、$f$ は群準同型です。
+
+格子は離散的なので、原点を中心とする十分小さな円板では、異なる点の差が非零格子元になることはありません。従って商写像はその円板上で正則な局所座標を与えます。連続性と原点を保つ条件により、十分小さい $R>0$ に対して $|z|<R$ で
+
+$$
+q(F(z))=f(q(z)),\qquad F(0)=0
+$$
+
+となる正則関数 $F$ をこの局所座標で取れます。$|z|,|w|<R/2$ なら $|z+w|<R$ です。群準同型性から
 
 $$
 F(z+w)-F(z)-F(w)\in\Lambda.
 $$
 
-左辺は連結な $\mathbb C^2$ 上の連続関数で、格子は離散的です。従って値は一定であり、$(z,w)=(0,0)$ で零なので恒等的に零です。
+左辺は二つの半径 $R/2$ の円板の直積上の連続関数で、格子は離散的です。従って値は一定であり、原点で零なのでこの範囲で恒等的に零です。
 
 $F'(\zeta)$ は複素変数 $\zeta$ に関する通常の導関数です。$z$ を固定し $w$ で微分すると、連鎖律により
 
@@ -77,7 +85,16 @@ $$
 \qquad F'(z+w)=F'(w).
 $$
 
-$w=0$ と置けば $F'(z)=F'(0)$ です。$\alpha=F'(0)$ と置くと $F(z)-\alpha z$ は導関数が恒等的に零で、$F(0)=0$ から $F(z)=\alpha z$ です。$[z]=[z+\lambda]$（$\lambda\in\Lambda$）が同じ像を持つ条件は $\alpha\lambda\in\Lambda$。従って降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
+$w=0$ と置けば $|z|<R/2$ で $F'(z)=F'(0)$ です。$\alpha=F'(0)$ と置くと $F(z)-\alpha z$ の導関数は零であり、原点での値も零です。従ってこの円板上で $F(z)=\alpha z$ です。
+
+任意の $z\in\mathbb C$ に対し、正整数 $m$ を十分大きく取って $|z/m|<R/2$ とします。群準同型性を再び使うと
+
+$$
+f(q(z))=m f(q(z/m))
+=m q(\alpha z/m)=q(\alpha z).
+$$
+
+これで大域的にも乗法写像になることが分かりました。$q(z)=q(z+\lambda)$（$\lambda\in\Lambda$）が同じ像を持つ条件は $\alpha\lambda\in\Lambda$。従って降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
 
 <a id="def-bsd13-cm"></a>
 
@@ -118,7 +135,7 @@ $$
 **定義の確認**。$\mathcal O=\mathbb Z[i]$ で $\mathfrak a=(2+i)\mathcal O$ とすると、$\mathfrak a^{-1}=(2+i)^{-1}\mathcal O$ で積は $\mathcal O$。$\mathfrak a$ は主イデアルなのでその類は単位元です。格子を $2+i$ 倍したことは曲線の同型類を変えません。
 <!-- definition-example-end -->
 
-実際、二つの可逆イデアル $\mathfrak a,\mathfrak b$ によるトーラスが同型なら、前節の持ち上げの議論から $\mathfrak b=\alpha\mathfrak a$（$\alpha\in\mathbb C^\times$）。$\mathfrak a$ の非零元 $x$ を選ぶと $\alpha x\in\mathfrak b\subset K$ なので $\alpha=(\alpha x)/x\in K^\times$ です。逆にこの条件なら乗法が同型を与えます。つまりイデアル類を変えると、曲線の同型類も変わります。
+実際、二つの可逆イデアル $\mathfrak a,\mathfrak b$ によるトーラスが同型なら、前節の局所座標と群準同型性の議論（値域の格子を $\mathfrak b$ に替える）から $\mathfrak b=\alpha\mathfrak a$（$\alpha\in\mathbb C^\times$）。$\mathfrak a$ の非零元 $x$ を選ぶと $\alpha x\in\mathfrak b\subset K$ なので $\alpha=(\alpha x)/x\in K^\times$ です。逆にこの条件なら乗法が同型を与えます。つまりイデアル類を変えると、曲線の同型類も変わります。
 
 ## 4. 環類体：格子の分類から数体へ
 
@@ -154,7 +171,7 @@ $\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\m
 
 [剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により $\mathbb A_K^\times/V$ は有限で、この法の剰余類体のGalois群と同型です。
 
-[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) を部分群 $U_c/V$ に適用すると、その固定体が $H_c$ であり、商群の同型定理から
+[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) を部分群 $U_c/V$ に適用すると、その固定体が $H_c$ です。$\mathbb A_K^\times/V$ の元を $\mathbb A_K^\times/U_c$ に送る自然な写像は、$V\subset U_c$ なので代表元に依存せず、全射で、核は $U_c/V$ です。従って
 
 $$
 \operatorname{Gal}(H_c/K)
@@ -377,7 +394,7 @@ $$
 (a+3bi)(u+3vi)=au-9bv+3(av+bu)i.
 $$
 
-再び同じ集合に入り、$1$ を含むので環である。虚部の係数を法3で読むと整数環をこの格子で割った群は $\mathbb Z/3\mathbb Z$ なので指数は3。[判別式と基底変換](../../ANF/ANF2/index.md#thm-anf2-basis-change) により
+再び同じ集合に入り、$1$ を含むので環である。虚部の係数を法3で読むと整数環をこの格子で割った群は $\mathbb Z/3\mathbb Z$ なので指数は3。[判別式の変換則](../../ANF/ANF2/index.md#thm-anf2-basis-change) により
 
 $$
 \operatorname{disc}(1,3i)=3^2(-4)=-36.
