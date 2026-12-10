@@ -196,7 +196,14 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd14-fricke-curve -->
-**定義の確認**。[主要な合同部分群](../../MF/MF4/index.md#def-mf4-congruence-subgroups) の定義により $\Gamma_0(N)$ は整数行列 $\gamma=\begin{pmatrix}a&b\\d_1&d\end{pmatrix}$ で $ad-bd_1=1$、$N\mid d_1$ を満たすものの群です。行列は上半平面への分数一次変換 $z\mapsto(az+b)/(d_1z+d)$ を表します。$w_N$ を表す行列を $W=\begin{pmatrix}0&-1\\N&0\end{pmatrix}$ と置きます。$\operatorname{Im}(-1/(Nz))=\operatorname{Im}(z)/(N|z|^2)>0$ なので上半平面を保ちます。
+**定義の確認**。[主要な合同部分群](../../MF/MF4/index.md#def-mf4-congruence-subgroups) の定義により $\Gamma_0(N)$ は、次の条件を満たす整数行列の群です。
+
+$$
+\gamma=\begin{pmatrix}a&b\\d_1&d\end{pmatrix},
+\qquad ad-bd_1=1,\quad N\mid d_1.
+$$
+
+行列は上半平面への分数一次変換 $z\mapsto(az+b)/(d_1z+d)$ を表します。$w_N$ を表す行列を $W=\begin{pmatrix}0&-1\\N&0\end{pmatrix}$ と置きます。$\operatorname{Im}(-1/(Nz))=\operatorname{Im}(z)/(N|z|^2)>0$ なので上半平面を保ちます。
 
 同じ点を表す $z$ と $\gamma z$ が変換後も同じ軌道に入ることを確かめるために、$W\gamma z=(W\gamma W^{-1})(Wz)$ の共役行列を計算します。$W^{-1}=\begin{pmatrix}0&1/N\\-1&0\end{pmatrix}$ なので
 
@@ -376,7 +383,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\phi$ は $\mathbb Q$ 上で定義されているので $\iota\phi(x)=\phi(\iota x)$ です。上記三つの結果を順に使うと
+$\phi$ は $\mathbb Q$ 上で定義されているので $\iota\phi(x)=\phi(\iota x)$ です。[イデアル類によるHeegnerトレース表示](#prop-bsd14-class-sum)、[CM点の複素共役と向きの反転](#prop-bsd14-conjugate-cm)、[モジュラー写像のFricke変換と平行移動](#thm-bsd14-fricke-image) を順に使うと
 
 $$
 \begin{aligned}
@@ -617,7 +624,16 @@ $$
 (x,y)\longmapsto (u,v)=(-x,iy)
 $$
 
-を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。$v^2=u^3+2$ を $u$ で微分すると $2v\,dv/du=3u^2$。$S'$ では $v=-1\ne0$ なので $u$ を局所変数として接線の傾きは $dv/du=3u^2/(2v)=-3/2$ です。従って [割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
+を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。
+
+$S'$ では $v=-1\ne0$ なので $u$ を局所変数として $v^2=u^3+2$ を $u$ で微分できます。連鎖律より
+
+$$
+2v\frac{dv}{du}=3u^2,\qquad
+\left.\frac{dv}{du}\right|_{S'}=\frac{3(-1)^2}{2(-1)}=-\frac32.
+$$
+
+従って [割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
 
 $$
 u(2S')=(-3/2)^2-2(-1)=17/4.
