@@ -414,14 +414,14 @@ $$
 
 ## 6. 鎖全体の共体積へ
 
-原稿の鎖の段 $1\le j\le m$ に対し $p_j=k+j-1,\ q_j=m-j$、埋め込み集合 $\Phi$ の重み $w_{j\rho}$ を使い
+原稿の鎖の段 $1\le j\le m$（$m,k$ は正整数）に対し $p_j=k+j-1,\ q_j=m-j$、埋め込み集合 $\Phi$ の重み $w_{j\rho}$ を使い
 
 $$
 M_j^{\rm main}=\sum_{\rho\in\Phi}(p_j-q_j)w_{j\rho}\log\Omega,
 \qquad U=fmbx^\varepsilon\log\log x
 $$
 
-とする。$x>1,\ \varepsilon>0,\ f,m,b>0$ は原稿の補助パラメータ。以下では $U\ge b\ge1$ とする。$M_j$ は基底側の格子、$D_*>0$ は原稿で共通に用いる階数パラメータ（第4節の旗多様体の次元とは別）である。
+とする。$x>1,\ \varepsilon>0,\ f,b>0$ は原稿の補助パラメータ。以下では $U\ge b\ge1$ とする。$M_j$ は基底側の格子、$D_*>0$ は原稿で共通に用いる階数パラメータ（第4節の旗多様体の次元とは別）である。
 
 ### 6.1 十七個の入力の役割
 
@@ -430,10 +430,10 @@ $$
 |入力|必要な内容|
 |---|---|
 |I1|再帰比較 $\operatorname{lcv}(M_j)/D_*\le-\mu(\Lambda_j^{\rm good})$。|
-|I2|直交冪等射影、分母 $g=\lvert G_j\rvert$、$2\log g\le b$、良い格子が非零。|
+|I2|型格子は全格子の部分格子で計量は共通。直交冪等射影 $e$ に対し良い格子・悪い格子は型格子と像・核の共通部分であり、分母 $g=\lvert G_j\rvert$（有限群 $G_j$ の位数）は $ge(\Lambda_j^{\rm type})\subset\Lambda_j^{\rm type}$、$2\log g\le b$ を満たす。良い格子は非零。|
 |I3|悪い階数が全型格子の階数の $3e^{-x^{\varepsilon_z/7}}$ 倍以下、$\varepsilon_z>0$。|
 |I4|全格子の最大傾き $\le x^A b$。|
-|I5|$b\le U,\ \lvert M_j^{\rm main}\rvert\le x^{A'}b,\ \lvert M_j^{\rm main}\rvert\le K_j,\ b\le K_j$。$j<m$ の商重み集合は非空で、$T\ge3D_{\rm fl}+5,\ 0\le\rho,z<1$。|
+|I5|$b\le U,\ \lvert M_j^{\rm main}\rvert\le x^{A'}b,\ \lvert M_j^{\rm main}\rvert\le K_j,\ b\le K_j$。$j<m$ の商重み集合は非空で、整数 $T\ge3D_{\rm fl}+5$、$0\le\rho,z<1$。|
 |I6|型格子の傾き $\ge$ core格子の傾き $-C_KU$。|
 |I7|最終段 $j=m$ のCM評価：core格子の傾き $\ge-M_m^{\rm main}-C_DU$。|
 |I8|$j<m$ で一様性仮定を満たす適格な深い被覆 $Y$ の存在。|
@@ -534,7 +534,7 @@ $$
 
 I6 で型格子の傾きは $-M_j^{\rm main}-(C_K+C_{\rm low})U$ 以上。
 
-[小階数切断の傾き評価](#lem-rhp21-truncation) で $L$ に相当する格子は $\Lambda_j^{\rm type}$、$M$ に相当する格子は $\Lambda_j^{\rm all}$、$L_1,L_0$ はそれぞれ $\Lambda_j^{\rm good},\Lambda_j^{\rm bad}$ である。I2 の射影はこの包含・切断を与えるものとする。ここでは同じ文字 $L$ を数値予算の $x^\varepsilon$ の意味には使わない。
+[小階数切断の傾き評価](#lem-rhp21-truncation) で $L$ に相当する格子は $\Lambda_j^{\rm type}$、$M$ に相当する格子は $\Lambda_j^{\rm all}$、$L_1,L_0$ はそれぞれ $\Lambda_j^{\rm good},\Lambda_j^{\rm bad}$ である。I2 はこの包含・切断を保証する。ここでは同じ文字 $L$ を数値予算の $x^\varepsilon$ の意味には使わない。
 
 $d=e^{-x^{\varepsilon_z/7}}$ と $Q=(x^A+x^{A'}+C_K+C_{\rm low}+1)U$ を取る。指数減衰は任意のべきより速い（対数を取ると $A\log x-x^{\varepsilon_z/7}\to-\infty$）。
 
