@@ -1,0 +1,28 @@
+id: MCR12
+title: "暗号利用モード"
+volume: foundations
+status: supplementary
+prerequisites: [MCR9, MCR11]
+official_scope: []
+learning_objectives:
+  - CBCとCTRの構文・正当性を計算できる
+  - ECBの繰返し漏洩を識別ゲームで説明できる
+  - 置換と関数の切替え評価を条件付き確率で証明できる
+  - CBCとCTRのCPA安全性帰着および衝突上界を導ける
+  - IVとnonceの条件および再利用の問題を区別できる
+  - 区切りパディングの可逆性と長さ漏洩を説明できる
+definitions:
+  - { id: MCR12-DEF-01, name: "CBC暗号利用モード" }
+  - { id: MCR12-DEF-02, name: "CTR暗号利用モード" }
+  - { id: MCR12-DEF-03, name: "1ビット区切りパディング" }
+theorems:
+  - { id: MCR12-PROP-01, name: "CBC・CTRの完全正当性" }
+  - { id: MCR12-LEM-02, name: "置換・関数の切替え評価" }
+  - { id: MCR12-THM-03, name: "CBC・CTRのIND-CPA安全性" }
+  - { id: MCR12-PROP-04, name: "区切りパディングの可逆性" }
+canonical_examples: [CBCの2ブロック計算, CTRの2ブロック計算, 切替え評価, 区切りパディング]
+problem_patterns: [MCR12-A01, MCR12-A02, MCR12-A03, MCR12-A04, MCR12-B01, MCR12-B02, MCR12-B03, MCR12-B04, MCR12-B05, MCR12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

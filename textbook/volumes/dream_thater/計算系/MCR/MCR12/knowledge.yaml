@@ -1,0 +1,48 @@
+chapter: MCR12
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR9, MCR11]
+forward_references: []
+concepts:
+  - id: cryptography.cbc-mode
+    name: "CBC暗号利用モード"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（CBC暗号利用モード）"]
+    requires: [cryptography.pseudorandom-permutation]
+  - id: cryptography.ctr-mode
+    name: "CTR暗号利用モード"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（CTR暗号利用モード）"]
+    requires: [cryptography.nonce-counter-stream, cryptography.pseudorandom-permutation]
+  - id: cryptography.modes-correctness
+    name: "CBC・CTRの完全正当性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（CBC・CTRの完全正当性）"]
+    requires: [cryptography.cbc-mode, cryptography.ctr-mode, cryptography.correctness]
+  - id: cryptography.permutation-function-switching
+    name: "置換・関数の切替え評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（置換・関数の切替え評価）"]
+    requires: [cryptography.pseudorandom-permutation, cryptography.lazy-sampling-equivalence]
+  - id: cryptography.modes-ind-cpa
+    name: "CBC・CTRのIND-CPA安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（CBC・CTRのIND-CPA安全性）"]
+    requires: [cryptography.cbc-mode, cryptography.ctr-mode, cryptography.permutation-function-switching, cryptography.ind-cpa, cryptography.pseudorandom-permutation]
+  - id: cryptography.bit-delimiter-padding
+    name: "1ビット区切りパディング"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（1ビット区切りパディング）"]
+    requires: []
+  - id: cryptography.bit-padding-bijection
+    name: "区切りパディングの可逆性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（区切りパディングの可逆性）"]
+    requires: [cryptography.bit-delimiter-padding]
