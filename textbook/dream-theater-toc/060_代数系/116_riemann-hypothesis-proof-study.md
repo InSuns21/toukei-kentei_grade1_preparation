@@ -14,3 +14,4 @@
 11. [RHP11 奇数位置と反復theta lift](textbook/volumes/dream_thater/代数系/RHP/RHP11/index.md)
 12. [RHP12 局所鎖と保型周期による評価の整除性](textbook/volumes/dream_thater/代数系/RHP/RHP12/index.md)
 13. [RHP13 Hecke作用素の非退化性と余長](textbook/volumes/dream_thater/代数系/RHP/RHP13/index.md)
+14. [RHP14 非退化性の三つの評価機構](textbook/volumes/dream_thater/代数系/RHP/RHP14/index.md)

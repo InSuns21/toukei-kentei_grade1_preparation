@@ -59,7 +59,7 @@ chapters:
     title: "Hecke作用素の非退化性と余長"
   - id: RHP14
     path: textbook/volumes/dream_thater/代数系/RHP/RHP14
-    status: planned
+    status: completed
     title: "非退化性の三つの評価機構"
   - id: RHP15
     path: textbook/volumes/dream_thater/代数系/RHP/RHP15
