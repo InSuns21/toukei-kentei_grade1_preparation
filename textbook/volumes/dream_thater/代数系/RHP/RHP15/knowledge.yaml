@@ -1,7 +1,7 @@
 chapter: RHP15
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP14]
+prerequisites: [RHP14, CATB1-05]
 forward_references: []
 concepts:
   - id: rh-proof-study.colength-layers
