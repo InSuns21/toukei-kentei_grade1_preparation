@@ -6,7 +6,15 @@
 
 Ricci フローでも曲率の発展式に拡散が含まれます。曲率が有界なら、正の時刻における曲率の一次空間導関数を初期導関数に依存せず評価できます。これが本講で証明する Shi の一次評価です。高階導関数は次講で扱います。
 
-以下、$M$ は滑らかな連結な閉 $n$ 次元多様体（コンパクトかつ境界なし、$n\ge2$）、$g(t)$ は $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ です。[RFL3 の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の4共変テンソル $P$ をここでは $\mathrm{Rm}$ と書きます。成分の符号・順序は $P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ です。Ricci 曲率を $H$ とします。固定座標の逆計量は $g^{ij}$ と書き、添字を一つ上げた成分は $H_i{}^b=g^{ba}H_{ia}$ です。繰り返す上下の添字は縮約します。すべてのノルムはその時刻の正規直交基底における全成分の二乗和の平方根です。特に第二外積空間上の行列のノルムではなく、4共変テンソルのノルムを使います。$\nabla$ はその時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。
+以下、$M$ は滑らかな連結な閉 $n$ 次元多様体（コンパクトかつ境界なし、$n\ge2$）、$g(t)$ は $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ です。
+
+[RFL3 の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の4共変テンソル $P$ をここでは $\mathrm{Rm}$ と書きます。成分の符号・順序は $P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ です。Ricci 曲率を $H$ とします。
+
+固定座標の逆計量は $g^{ij}$ と書き、添字を一つ上げた成分は $H_i{}^b=g^{ba}H_{ia}$ です。繰り返す上下の添字は縮約します。
+
+すべてのノルムはその時刻の正規直交基底における全成分の二乗和の平方根です。特に第二外積空間上の行列のノルムではなく、4共変テンソルのノルムを使います。
+
+$\nabla$ はその時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。
 
 関数の [Riemann 勾配](../../GEO/GEO12/index.md#def-geo12-gradient) は計量で微分をベクトルに直したもの、[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) は入力添字を一つ増やす演算です。$\langle\cdot,\cdot\rangle$ は計量による内積を表します。次の非負関数を用います。
 
@@ -93,7 +101,11 @@ $$
 \end{aligned}
 $$
 
-[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から $A^b_{ij}=-g^{ba}(\nabla_i H_{ja}+\nabla_j H_{ia}-\nabla_a H_{ij})$ です。$H$ は曲率の縮約であり、計量両立性から $\nabla H$ も $\nabla\mathrm{Rm}$ の縮約になります。成分ごとに有限和を評価すれば $|H|\le C_n|\mathrm{Rm}|$、$|A|+|\nabla H|\le C_n|\nabla\mathrm{Rm}|$ です。よって $B=\mathrm{Rm}$ の場合、上の交換差のノルムは $C_n|\mathrm{Rm}||\nabla\mathrm{Rm}|$ 以下です。
+[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から $A^b_{ij}=-g^{ba}(\nabla_i H_{ja}+\nabla_j H_{ia}-\nabla_a H_{ij})$ です。
+
+$H$ は曲率の縮約であり、計量両立性から $\nabla H$ も $\nabla\mathrm{Rm}$ の縮約になります。
+
+成分ごとに有限和を評価すれば $|H|\le C_n|\mathrm{Rm}|$、$|A|+|\nabla H|\le C_n|\nabla\mathrm{Rm}|$ です。よって $B=\mathrm{Rm}$ の場合、上の交換差のノルムは $C_n|\mathrm{Rm}||\nabla\mathrm{Rm}|$ 以下です。
 
 空間微分の交換では、一点の正規直交基底で共変微分の添字をすべて含めて
 
@@ -105,7 +117,11 @@ $$
 \end{aligned}
 $$
 
-これは $\nabla_i\nabla_a\nabla_a B$ に対して、外側二つの添字を交換し、次に内側二つを交換した式です。縮約は計量両立性により微分を通過します。[共変テンソルの曲率交換公式](../RFL3/index.md#prop-rfl3-covariant-commutator) を第一項では $m+1$ 共変テンソル $\nabla B$ に、第二項では $m$ 共変テンソル $B$ に適用します。第一項は曲率と $\nabla B$ の縮約、第二項は積の微分により $\nabla\mathrm{Rm}$ と $B$ の縮約、および曲率と $\nabla B$ の縮約になります。$B=\mathrm{Rm}$ ならすべて同じ型の上界 $C_n|\mathrm{Rm}||\nabla\mathrm{Rm}|$ を持ちます。
+これは $\nabla_i\nabla_a\nabla_a B$ に対して、外側二つの添字を交換し、次に内側二つを交換した式です。縮約は計量両立性により微分を通過します。
+
+[共変テンソルの曲率交換公式](../RFL3/index.md#prop-rfl3-covariant-commutator) を第一項では $m+1$ 共変テンソル $\nabla B$ に、第二項では $m$ 共変テンソル $B$ に適用します。
+
+第一項は曲率と $\nabla B$ の縮約、第二項は積の微分により $\nabla\mathrm{Rm}$ と $B$ の縮約、および曲率と $\nabla B$ の縮約になります。$B=\mathrm{Rm}$ ならすべて同じ型の上界 $C_n|\mathrm{Rm}||\nabla\mathrm{Rm}|$ を持ちます。
 
 以上を
 
@@ -324,7 +340,9 @@ $g(t)$ の距離を $d_t$ と書きます。中心 $p$ を固定し、半径 $r>
 <!-- formal-statement-start -->
 > **補題（動く距離の滑らかな上側評価）**
 >
-> 連結な閉多様体上の滑らかな Ricci フローで、時刻 $t_0$ の中心 $p$ から点 $q$ までの距離を $\ell>0$ とする。その時刻に一本の最短測地線に沿って曲率の計量ノルムが $K\ge0$ 以下とする。
+> 連結な閉多様体上の滑らかな Ricci フローで、時刻 $t_0$ の中心 $p$ から点 $q$ までの距離を $\ell>0$ とする。その時刻に一本の最短
+
+測地線に沿って曲率の計量ノルムが $K\ge0$ 以下とする。
 >
 > 時刻 $t$ の距離を $d_t$ と書く。近傍で $d_t(p,x)$ 以上、$(q,t_0)$ で等しい滑らかな関数 $\rho(x,t)$ が存在し、その点で
 
@@ -488,7 +506,9 @@ $$
 
 $K=4$、$r=1/2$、$t=1/16$ なら、時間・曲率・空間の三項はそれぞれ $16,4,4$ です。従って $v\le384C_n$。半径を小さくすると、切り落とし関数の変化が急になり $r^{-2}$ の負担が増えます。
 
-[RFL1 の放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によって計量を $\lambda>0$ 倍、時間を $\lambda$ 倍すると、曲率ノルムは $\lambda^{-1}$ 倍、一次導関数ノルムは $\lambda^{-3/2}$ 倍です。実際、定数倍では接続が同じで4共変曲率テンソルは $\lambda$ 倍、5共変の一次導関数のノルム二乗は逆計量5個から $\lambda^{-5}\lambda^2=\lambda^{-3}$ 倍となります。右辺も $K^2$ が $\lambda^{-2}$ 倍、括弧内三項が $\lambda^{-1}$ 倍で一致します。
+[RFL1 の放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によって計量を $\lambda>0$ 倍、時間を $\lambda$ 倍すると、曲率ノルムは $\lambda^{-1}$ 倍、一次導関数ノルムは $\lambda^{-3/2}$ 倍です。実際、定数倍では接続が同じで4共変曲率テンソルは $\lambda$ 倍、5共変の一次導関数のノルム二乗は逆計量5個から $\lambda^{-5}\lambda^2=\lambda^{-3}$ 倍となります。
+
+右辺も $K^2$ が $\lambda^{-2}$ 倍、括弧内三項が $\lambda^{-1}$ 倍で一致します。
 
 ## 6. 演習
 
