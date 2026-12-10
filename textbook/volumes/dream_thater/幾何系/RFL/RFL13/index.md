@@ -2,7 +2,9 @@
 
 ## 1. 曲率が抑えられていれば何が続くか
 
-[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) $g(t)$ を連結な閉（コンパクトかつ境界のない）$n$ 次元多様体 $M$（$n\ge2$）上で考えます。時間区間は $[0,T)$、$0<T<\infty$ とします。各時刻の曲率テンソルを $\mathrm{Rm}$ とします。[曲率の発展式](../RFL3/index.md#thm-rfl3-moving-curvature) と同じく、その時刻の点 $x$ で正規直交基底 $(e_i)_{i=1}^n$ を取ったときの成分は
+[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) $g(t)$ を連結な閉（コンパクトかつ境界のない）$n$ 次元多様体 $M$（$n\ge2$）上で考えます。時間区間は $[0,T)$、$0<T<\infty$ とします。
+
+各時刻の曲率テンソルを $\mathrm{Rm}$ とします。[曲率の発展式](../RFL3/index.md#thm-rfl3-moving-curvature) と同じく、その時刻の点 $x$ で正規直交基底 $(e_i)_{i=1}^n$ を取ったときの成分は
 
 $$
 \mathrm{Rm}_{ijkl}=g(R(e_i,e_j)e_l,e_k)
@@ -94,7 +96,15 @@ $$
 \le C_{n,j}K(1/t_0+K)^{j/2}.
 $$
 
-$A=\nabla^{g(t)}-D$ と置きます。[二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) なので $A(X,Y)=\nabla_XY-D_XY$ は $(1,2)$ 型テンソルです。固定座標で $A^k_{ij}$ は $A(\partial_i,\partial_j)$ の第 $k$ 成分、$g^{ka}$ は逆計量の成分です。$A(t_0)=0$ です。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
+$A=\nabla^{g(t)}-D$ と置きます。[二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) なので
+
+$$
+A(X,Y)=\nabla_XY-D_XY
+$$
+
+は $(1,2)$ 型テンソルです。固定座標で $A^k_{ij}$ は $A(\partial_i,\partial_j)$ の第 $k$ 成分、$g^{ka}$ は逆計量の成分です。
+
+$A(t_0)=0$ です。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
 
 $$
 \partial_t A^k_{ij}
@@ -113,7 +123,15 @@ $$
 
 反変添字では差の符号が逆になります。以下の $*$ は添字の置換・縮約の有限線形結合を表し、固定された階数でノルムは積の定数倍以下です。
 
-まず $B$ の一様上界を時間積分して $A$ の上界を得ます。整数 $m\ge1$ とし、$D^i A$ が $0\le i<m$ で一様有界と仮定します。$D^m B$ は $\nabla^j B$ と $D^i A$（$j\le m,\ i\le m-1$）の有限個の積の和です。これを確かめるには $DB=\nabla B+A*B$ から出発し、各積に $D$ を作用させます。$\nabla^j B$ を微分したときは
+まず $B$ の一様上界を時間積分して $A$ の上界を得ます。整数 $m\ge1$ とし、$D^i A$ が $0\le i<m$ で一様有界と仮定します。
+
+$D^m B$ は $\nabla^j B$ と $D^i A$（$j\le m,\ i\le m-1$）の有限個の積の和です。これを確かめるには
+
+$$
+DB=\nabla B+A*B
+$$
+
+から出発し、各積に $D$ を作用させます。$\nabla^j B$ を微分したときは
 
 $$
 D(\nabla^j B)=\nabla^{j+1}B+A*\nabla^j B
@@ -298,7 +316,20 @@ $$
 
 コンパクトな $M\times[a,b]$ で最大点は存在し、$H>0$ なので $\tau>a$、$P>0$、$H=(\tau-a)P$ です。最大性から $(t-a)q(x,t)\le H$。指定の区間では $t-a\ge(\tau-a)/2>0$ なので $q(x,t)\le2H/(\tau-a)=2P$ です。
 
-[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) により $\widehat g$ は Ricci フローです。固定時刻で [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) の $c=P$、$m=0$ を使うと、曲率ノルムは $P^{-1}q(x,\tau+s/P)$ です。$s=P(t-\tau)$ と置けば左端は $-P(\tau-a)/2=-H/2$ です。時刻0の基点で $P^{-1}P=1$、全区間で $P^{-1}q\le2$ となります。
+[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) により $\widehat g$ は Ricci フローです。固定時刻で [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) の $c=P$、$m=0$ を使うと、曲率ノルムは
+
+$$
+|\mathrm{Rm}(\widehat g(s))|_{\widehat g(s)}
+=P^{-1}q(x,\tau+s/P)
+$$
+
+です。$s=P(t-\tau)$ と置けば左端は
+
+$$
+-\frac{P(\tau-a)}2=-\frac H2.
+$$
+
+時刻0の基点で $P^{-1}P=1$、全区間で $P^{-1}q\le2$ となります。
 <!-- proof-end -->
 
 例えば $\tau-a=3$、$P=10$ なら後方の元の時間幅は $3/2$、拡大後は15です。元の曲率上界20は拡大後に2になります。
@@ -326,7 +357,22 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から $H_i=\max_{M\times[0,b_i]}tq(x,t)\ge b_i Q(b_i)\to\infty$ です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば $P_i=H_i/\tau_i\ge H_i/T\to\infty$ です。任意の $\eta>0$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。命題より $L_i=H_i/2$ と取れば $[-L_i,0]$ で曲率ノルムは2以下です。
+$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から
+
+$$
+H_i=\max_{M\times[0,b_i]}tq(x,t)
+\ge b_i Q(b_i)\to\infty
+$$
+
+です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば
+
+$$
+P_i=H_i/\tau_i\ge H_i/T\to\infty.
+$$
+
+任意の $0<\eta<T$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。
+
+命題より $L_i=H_i/2$ と取れば $[-L_i,0]$ で曲率ノルムは2以下です。
 <!-- proof-end -->
 
 ## 5. Type II では前方にも長い時間を確保できる
@@ -472,7 +518,22 @@ D^2B=\nabla^2B+A*\nabla B
 +(DA)*B+A*DB.
 $$
 
-最後の $DB$ を最初の式で置換し、$A*\nabla B$ と $A*A*B$ を得ます。各縮約の係数は式によって異なりますが、必要なのは $\nabla^j B$（$j\le2$）、$A$、$DA$ だけです。従って [Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) による $\nabla^j B$ の評価と低階帰納仮定で抑えられます。時間積分 $D^2 A(t)=\int_{t_0}^t D^2 B(u)\,du$ により次の階数を制御できます（[延長条件](#thm-rfl13-extension)）。
+最後の $DB$ を最初の式で置換すると
+
+$$
+D^2B=\nabla^2B+A*\nabla B
++(DA)*B+A*\nabla B+A*A*B.
+$$
+
+各縮約の係数は式によって異なりますが、必要なのは $\nabla^j B$（$j\le2$）、$A$、$DA$ だけです。従って [Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) による $\nabla^j B$ の評価と低階帰納仮定で抑えられます。
+
+固定接続なので時間積分と交換でき、
+
+$$
+D^2 A(t)=\int_{t_0}^t D^2 B(u)\,du
+$$
+
+により次の階数を制御できます（[延長条件](#thm-rfl13-extension)）。
 <!-- solution-end -->
 
 <a id="ex-rfl13-b02"></a>
@@ -483,7 +544,19 @@ $$
 発展不等式の定数が $C_n=4$ で、時刻 $a$ の曲率最大値が2とする。比較 ODE の発散時刻を計算し、有限最大存在時刻 $T=a+1/8$ が可能か判定せよ。
 
 <!-- solution-start -->
-[曲率下界](#cor-rfl13-blowup-rate) で使った比較 ODE は極限 $\epsilon\downarrow0$ で $y'=2y^2$、$y(a)=2$ です。$-1/y$ の微分が2なので $1/y=1/2-2(t-a)$、発散は $a+1/4$。$T=a+1/8$ では $Q(a)\ge 2/(4\cdot1/8)=4$ が必要となるので2と矛盾します。厳密には比較の証明のように十分小さい正の $\epsilon$ を取っても分母は $T$ で正です。
+[曲率下界](#cor-rfl13-blowup-rate) で使った比較 ODE は極限 $\epsilon\downarrow0$ で $y'=2y^2$、$y(a)=2$ です。$y$ が正の区間で $d(-1/y)/dt=2$ なので、時刻 $a$ から積分すると
+
+$$
+\frac1{y(t)}=\frac12-2(t-a).
+$$
+
+発散は $a+1/4$ です。仮に $T=a+1/8$ なら曲率下界は
+
+$$
+Q(a)\ge \frac{2}{4\cdot1/8}=4
+$$
+
+を要求し、初期値2と矛盾します。厳密には比較の証明のように十分小さい正の $\epsilon$ を取っても分母は $T$ で正です。
 <!-- solution-end -->
 
 <a id="ex-rfl13-b03"></a>
@@ -505,7 +578,19 @@ $d=w(7)=\min(7,3)=3$、$H=3\cdot30=90$ です。$|t-7|\le3/2$ なら $t\in[5.5,8
 $\mathbb R^2/\mathbb Z^2$ に計量 $g_i=i^{-2}dx^2+dy^2$（整数 $i\ge1$）を入れる。曲率を計算し、$x$ 方向に一周する曲線の長さを求めよ。
 
 <!-- solution-start -->
-ここで $i$ は列の番号です。商空間では整数平行移動で同一視するので、局所座標 $(x,y)$ の計量成分は $g_{xx}=i^{-2}$、$g_{yy}=1$、$g_{xy}=g_{yx}=0$ です。任意の非零ベクトル $v=v^x\partial_x+v^y\partial_y$ に対し $g_i(v,v)=i^{-2}(v^x)^2+(v^y)^2>0$ です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に現れる計量成分の全偏微分は0なので全接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) でも偏微分項と積項が0になり、$\mathrm{Rm}=0$ です。
+ここで $i$ は列の番号です。商空間では整数平行移動で同一視するので、局所座標 $(x,y)$ の計量成分は
+
+$$
+g_{xx}=i^{-2},\qquad g_{yy}=1,\qquad g_{xy}=g_{yx}=0.
+$$
+
+任意の非零ベクトル $v=v^x\partial_x+v^y\partial_y$ に対し
+
+$$
+g_i(v,v)=i^{-2}(v^x)^2+(v^y)^2>0.
+$$
+
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に現れる計量成分の全偏微分は0なので全接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) でも偏微分項と積項が0になり、$\mathrm{Rm}=0$ です。
 
 曲線 $\gamma(u)=(u,0)\bmod\mathbb Z^2$（$0\le u\le1$）は $\gamma(0)=\gamma(1)$ で、整数平行移動による座標の貼り合わせを通して速度 $\dot\gamma(u)=d\gamma/du=\partial_x$ を持ちます。従って
 
