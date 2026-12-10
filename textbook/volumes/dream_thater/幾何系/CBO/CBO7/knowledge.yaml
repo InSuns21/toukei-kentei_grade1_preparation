@@ -1,0 +1,21 @@
+chapter: CBO7
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO6, MORS11]
+forward_references: []
+concepts:
+  - id: cbo.ordered-relative-handle-decomposition
+    name: 指数順の相対ハンドル分解の存在
+    kind: proposition
+    introduction: formal
+    requires: [cbo.relative-handle-decomposition, mors.collar-theorem, mors.parametric-transversality, mors.nondegenerate-critical-point, mors.regular-band-product, mors.handle-attachment, mors.handle-commutation]
+  - id: cbo.geometric-unit-block-pair-removal
+    name: 幾何的単位ブロックからの一対の除去
+    kind: lemma
+    introduction: formal
+    requires: [cbo.geometric-unit-block, mors.geometric-cancelling-pair, mors.handle-cancellation]
+  - id: cbo.smale-h-cobordism
+    name: Smale の h-cobordism 定理
+    kind: theorem
+    introduction: formal
+    requires: [cbo.ordered-relative-handle-decomposition, cbo.h-cobordism, cbo.end-index-elimination, cbo.acyclic-handle-criterion, cbo.lowest-index-unit-block, cbo.geometric-unit-block, cbo.geometric-unit-block-pair-removal]
