@@ -65,7 +65,7 @@ $$
 =\mathrm{Rm}*\nabla B+\nabla\mathrm{Rm}*B
 $$
 
-という構造を与えます。第一式では [Ricci フローにおける接続の変分公式](../RFL2/index.md#cor-rfl2-flow-variations) により、[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) $\Gamma^b_{ij}$ の時間変分は
+という構造を与えます。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) により、第一式に現れる[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) $\Gamma^b_{ij}$ の時間変分は
 
 $$
 \partial_t\Gamma^b_{ij}
@@ -356,7 +356,7 @@ L\phi_{\rm loc}
 \le C_n(\delta^{-1}+\delta^{-2}).
 $$
 
-内側の一定領域では微分は0です。これで [切り落とし関数の定義](../RFL11/index.md#def-rfl11-local-cutoff) の条件が全て確認できました。連続性と値域は $\phi$ の構成から従い、正の各点では近傍で元の関数以下かつ接点で等しい支持関数があり、空間二階・時間一階の微分条件を満たします。両上界を満たす定数 $D$ は $n,m$ のみから選べます。
+内側の一定領域では微分は0です。これで [切り落とし関数の定義](../RFL11/index.md#def-rfl11-local-cutoff) の条件が全て確認できました。連続性と値域は $\phi$ の構成から従い、正の各点では近傍で元の関数以下かつ接点で等しい下側支持関数があり、空間二階・時間一階の微分条件を満たします。両上界を満たす定数 $D$ は $n,m$ のみから選べます。
 
 [高階 Bernstein 積の不等式](#lem-rfl12-higher-product) を $u_0,\ldots,u_{m-1}\le b$ の領域 $\phi>0$ に適用します。$F=(32b+u_{m-1})u_m$ は全多様体で定義され、ここでは $LF\le-cF^2+C$ です。$J=(s-a)\phi F$ を $[a,1]$ 上で考えます。コンパクトな台の外では0なので、正の最大値が存在すれば $(q,\tau)$ に達します。その点では $\tau>a$、$\phi>0$、$F>0$ です。下側支持関数に置き換えた $J_{\rm loc}$ も同じ点で局所最大値を取ります。
 
