@@ -71,7 +71,7 @@ chapters:
     title: "Gross–Zagier公式：規格化・外部定理・適用"
   - id: BSD17
     path: textbook/volumes/dream_thater/代数系/BSD/BSD17
-    status: planned
+    status: completed
     title: "Kolyvagin類：補助素数・派生作用素・局所制限"
   - id: BSD18
     path: textbook/volumes/dream_thater/代数系/BSD/BSD18
