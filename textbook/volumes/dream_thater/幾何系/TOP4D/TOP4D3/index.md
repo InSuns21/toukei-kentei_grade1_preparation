@@ -317,7 +317,7 @@ $$
 ### TOP4D3-B2 還元の全射性が失われる場所
 - Level: B
 
-連結閉向き付き4多様体について $H_1(M;\mathbb Z)\cong\mathbb Z/2$ とする。$G=\mathbb Z,A$ のとき $\operatorname{Ext}(\mathbb Z/2,G)$ を計算せよ。さらに Poincaré双対性を使って $H^3(M;\mathbb Z)$ を求め、係数還元 $H^2(M;\mathbb Z)\to H^2(M;A)$ が全射でないことを示せ。
+連結閉向き付き4多様体について $H_1(M;\mathbb Z)\cong\mathbb Z/2$ とする。$G=\mathbb Z,A$ のとき $\operatorname{Ext}(\mathbb Z/2,G)$ を計算せよ。さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)を使って $H^3(M;\mathbb Z)$ を求め、係数還元 $H^2(M;\mathbb Z)\to H^2(M;A)$ が全射でないことを示せ。
 
 <!-- solution-start -->
 自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ に $\operatorname{Hom}(-,G)$ を適用すると、$\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
