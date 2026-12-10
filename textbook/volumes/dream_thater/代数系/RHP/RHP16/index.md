@@ -6,7 +6,7 @@
 
 前講までの格子の余長と局所利得は有限素点での情報だった。[局所鎖の周期付値への移送](../RHP12/index.md#prop-rhp12-period-transfer)では、周期を返す写像に整除性を運んだ。今度は無限素点で、その写像がどれだけ多くの独立な方向を測るかを知りたい。周期の値を共通の内積空間での内積へ翻訳できれば、次講で行列の大きさや階数を調べられる。
 
-一つの群の部分群に沿う周期積分を、群全体の関数と試験関数の積分へ書き直す道具が Poincaré 級数である。さらに二種類の theta 持ち上げの間で積分を移すことで、別の群で定義した周期の関係式をこの内積へ運ぶ。Adriazola の再構成 §14 のうち、級数の展開、二段ずつの seesaw 移送、周期と内積の比例を順に扱う。実際の保型空間に属すること、局所核の恒等式、非零性および体上の構成は、明示する入力とする。
+一つの群の部分群に沿う周期積分を、群全体の関数と試験関数の積分へ書き直す道具が Poincaré 級数である。さらに二種類の theta 持ち上げの間で積分を移すことで、別の群で定義した周期の関係式をこの内積へ運ぶ。Adriazola の再構成 §14（末尾に掲げる固定版） のうち、級数の展開、二段ずつの seesaw 移送、周期と内積の比例を順に扱う。実際の保型空間に属すること、局所核の恒等式、非零性および体上の構成は、明示する入力とする。
 
 ## 2. 周期を組み込んだ級数
 
@@ -73,7 +73,7 @@ $$
 
 [正則カスプ形式のRankin–Selberg展開](../../AFR/AFR18/index.md#thm-afr18-unfolding)でも、和の添字に合わせて基本領域を移し、一つの広い領域で積分した。今回もまず絶対値を積分する。$\nu$ を $S_\infty\backslash G_\infty$ の商測度、$c$ を $S(\mathbb A_f)\backslash S(\mathbb A_f)xK_2$ の商測度とする。後者は $K_2$ の連続像なのでコンパクトであり、開集合でもあるから $0<c<\infty$。
 
-以下では、各商について Haar 測度の商積分公式が成立するように測度を選ぶ。すなわち部分群方向の積分を先にし、残りの商方向で積分すると元の積分に一致する（Weil の商積分公式）。離散群については計数測度を用いる。群がユニモジュラーであることは、この不変商測度を使うための仮定である。
+以下では、各商について Haar 測度の商積分公式が成立するように測度を選ぶ。すなわち部分群方向の積分を先にし、残りの商方向で積分すると元の積分に一致する（Weil の商積分公式）。離散群については計数測度を用いる。群がユニモジュラーであることは、この不変商測度を使うための仮定である。ここでは商は標準的な局所コンパクト第二可算群とその閉部分群から作る。
 
 <a id="thm-rhp16-unfold"></a>
 
@@ -106,7 +106,7 @@ $$
 
 $G(F)$ の可測基本領域を $\mathcal D$ とする。左剰余類の代表の集合を $D$ とすると $\bigcup_{\gamma\in D}\gamma\mathcal D$ は $S(F)$ の基本領域である。実際、任意の点は $\delta\gamma g$（$\delta\in S(F),g\in\mathcal D$）と書ける。異なる代表で同じ左軌道になるなら基本領域の一意性から同じ $g$、さらに同じ左剰余類となる。
 
-非負の左 $S(F)$ 不変可測関数 $f$ に対して Tonelli の定理と左不変性を使うと
+非負の左 $S(F)$ 不変可測関数 $f$ に対して [Tonelliの定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli)と左不変性を使うと
 
 $$
 \int_{[G]}\sum_{\gamma\in D} f(\gamma g)\,dg
@@ -114,7 +114,7 @@ $$
 =\int_{S(F)\backslash G(\mathbb A)}f.
 $$
 
-最後の商を $[S]$ と $S(\mathbb A)\backslash G(\mathbb A)$ に沿って積分する。$f=|\Phi_T|$ とすると $K_2$ 不変であり、有限部分の台の商では積分値は一定である。従って
+最後の商を $[S]$ と $S(\mathbb A)\backslash G(\mathbb A)$ に沿って積分する。$f=|\Phi_T|$ とすると $K_2$ 不変であり、$[S]$ に沿って積分した関数は $S(\mathbb A)$ 不変であり、有限部分の台の商では一定である。従って
 
 $$
 \begin{aligned}
@@ -127,7 +127,7 @@ $$
 
 右辺が有限だから、非負の和はほとんど至る所有限であり、$P_T$ の絶対値もその和以下である。左不変性は $\gamma$ の置換から従い、右同変性は各項の $\chi(k)$ 倍から従う。代表元を変えても $\Phi_T$ の左 $S(F)$ 不変性により各項は同じである。
 
-次に $f=\theta\Phi_T$ を考える。絶対値の積分は上の評価の $\|\theta\|_\infty$ 倍以下である。$\theta$ の右指標と $\Phi_T$ の右指標の積は1なので、積も有限部分の商上で一定となる。実部と虚部を正負に分けて先ほどの商積分公式を使えば
+次に $f=\theta\Phi_T$ を考える。絶対値の積分は上の評価の $\|\theta\|_\infty$ 倍以下である。$\theta$ の右指標と $\Phi_T$ の右指標の積は1なので、積を $[S]$ に沿って積分した関数も有限部分の商上で一定となる。実部と虚部を正負に分けて先ほどの商積分公式を使い、[Fubiniの定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) で積分を交換すれば
 
 $$
 \begin{aligned}
@@ -299,7 +299,68 @@ $$
 
 例えば $m=4$ では $k=0,1$、階数は1から0へ移る。$d=(2,3)$、$b=(5,7)$、$c_P=11$ なら $c_{\mathrm{top}}=66,c_{\mathrm{bot}}=35$。一つの項の係数は移送の順に $2\cdot3\cdot11$（尾の係数）、$2\cdot7$（レベル2の係数）、$5\cdot7$（レベル0の係数）となる。
 
-原資料の D1–D6 は、定値側の周期と尾の値との対応、下段の保型周期との対応、列と行の全射的な供給、非零の規格化などを与えるための入力である。Siegel–Weil 公式と doubling identity の役割はこの供給側にあり、上の有限和の帰納法からは導けない。全係数が非零で、尾の対応にさらに係数 $\varsigma$ を要する場合、比較に現れる係数は $c(s)=\varsigma c_{\mathrm{top}}(s)/c_{\mathrm{bot}}(s)$ である。この係数は組によって変化し得る。付値を扱う場合は比が単元であることも別に必要となる。
+### 正定値側の周期との比較
+
+原資料の D1–D6 を用いて、鎖の尾のスカラーから正定値側の周期へ移る。$t$ を局所データの組、$\mu_0$ を基準の組とする。$\mathrm{perCol}_t(\varphi,F)$ は正定値側の鎖の周期、$\mathcal R_F$ は $F$ に対応する不定値側の行形式、$\mathfrak b_u(\varphi,\mathcal R;y,v)$ は不定値側の下段の周期である。ここで $\varphi$ は列ベクトルである。
+
+列を二段上へ送る操作を $\mathrm{up}_{k+1}=K_{2k+1}K_{2k}S_{2k}\mathrm{up}_k$、$\mathrm{up}_0$ を恒等写像とし、$\mathrm{col}_0(t,\varphi)$ を最下段の列、$\mathrm{col}_m$ を最上段の列への対応とする。以下の条件は実際の保型形式についての入力である。
+
+- D1：$\mathrm{col}_0(t,\varphi)$ は許された列で、下段の $p_0^n$ は $\mathfrak b_u(\varphi,\mathcal R;y,v)$ と一致する。
+- D2：$F$ を表す上段の関数 $G_F$ について、$\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,\varphi),G_F)=\mathrm{perCol}_t(\varphi,F)$。
+- D3：$G_F$ を鎖に沿って持ち上げた値が $\mathcal R_F$ となる。
+- D4：基準の組 $\mu_0$ で、許された任意の行 $\mathcal R$ を鎖の持ち上げで表せる。対応する上段の関数を $G_{\mathcal R}$ とする。
+- D5：線形全単射 $S$ がノルムを $r>0$ 倍し、共通の非零定数 $\varsigma$ で
+
+$$
+\mathrm{tail}(\mathrm{up}_{n+1}\mathrm{col}_0(t,\varphi),G)
+=\varsigma\,\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,S\varphi),G).
+$$
+
+- D6：各組で $c_{\mathrm{top}}(t)\ne0$。
+
+$U_u=S^{-1}$ と置けば、$\|U_u\varphi\|=\|\varphi\|/r$。T1 と D6 によって次の $c(t)$ は非零である。
+
+$$
+c(t)=\frac{c_{\mathrm{top}}(t)\varsigma}{c_{\mathrm{bot}}(t)}.
+$$
+
+任意の行 $\mathcal R$ に対する補助周期を
+
+$$
+p_{\mathcal R}(\varphi)=
+\frac{c_{\mathrm{top}}(\mu_0)}{c_{\mathrm{bot}}(\mu_0)}
+\mathrm{tail}(\mathrm{up}_{n+1}\mathrm{col}_0(\mu_0,U_u\varphi),G_{\mathcal R})
+$$
+
+とする。D5 に $U_u\varphi$ を代入し、D2 を使うと
+
+$$
+\begin{aligned}
+&\frac{c_{\mathrm{top}}(t)}{c_{\mathrm{bot}}(t)}
+\mathrm{tail}(\mathrm{up}_{n+1}\mathrm{col}_0(t,U_u\varphi),G_F)\\
+&=\frac{c_{\mathrm{top}}(t)\varsigma}{c_{\mathrm{bot}}(t)}
+\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,\varphi),G_F)\\
+&=c(t)\mathrm{perCol}_t(\varphi,F).
+\end{aligned}
+$$
+
+従って、有限個の組と列・行について
+
+$$
+\sum_i\alpha_i p_{\mathcal R_i}(\varphi_i)
++\sum_k\beta_k c(t_k)\mathrm{perCol}_{t_k}(\varphi'_k,F_k)=0
+$$
+
+が成り立てば、[seesaw鎖の係数会計](#prop-rhp16-chain) において係数をそれぞれ $\alpha_i/c_{\mathrm{bot}}(\mu_0)$、$\beta_k/c_{\mathrm{bot}}(t_k)$ と選べる。上段の仮定は直前の関係そのもので、下段では $c_{\mathrm{bot}}$ が消え、D1、D3、D4 により
+
+$$
+\sum_i\alpha_i\mathfrak b_u(U_u\varphi_i,\mathcal R_i;y,v)
++\sum_k\beta_k\mathfrak b_u(U_u\varphi'_k,\mathcal R_{F_k};y,v)=0.
+$$
+
+BesselId のためには $t=\mu_0$ の比較で足りる。$\lambda$ を正定値周期の値と補助周期 $p_{\mathcal R}/c(\mu_0)$ の値として定めれば、$\lambda$ の関係式を $c(\mu_0)$ 倍して上の仮定にできる。複素行ベクトルについても、基準の係数体の基底で展開すれば双線形性によりこの関係は移る。残る入力は下段の平行移動と行・列の対応（第6節で使う $z,x$ と $\theta_x,T_x$ への同定）である。
+
+Siegel–Weil 公式と doubling identity の役割は D4 の供給側にあり、有限和の帰納法だけからは導けない。さらに組によって異なる $c(t)$ を有限素点で使うには、$c(t)/c(\mu_0)$ の対応する代数的規格化が単元であることが必要である。例えば $P_t=\zeta_t b_t$ かつ $\rho_t P_t=b_t$ という二つの規格化を比較するなら、$b_t\ne0$ で $\rho_t\zeta_t=1$ であり、規格化の向きを取り違えない。
 
 ## 5. 関係式が一致すると比例する
 
@@ -337,7 +398,7 @@ $\lambda(x_0)$ で割ると結論を得る。
 
 ## 6. BesselId：周期写像の内積表示
 
-係数体 $K$ の複素埋め込み $\sigma_v$ を固定し、有限次元 $K$ 空間 $V_u,Y$ を複素化したものを $V_{u,v},Y_v$ とする。$Y^*$ は $Y$ 上の $K$ 線形汎関数の空間、$Y_v^*$ は複素線形汎関数の空間である。定値側の鎖から $K$ 線形写像 $B_u:V_u\to Y^*$ を作る。複素側の周期を $B_{u,v}:V_{u,v}\to Y_v^*$ と書くが、これが $B_u$ の基底拡大と一致することは別に確認する。
+係数体 $K$ の複素埋め込み $\sigma_v$ を固定し、有限次元 $K$ 空間 $V_u,Y$ を複素化したものを $V_{u,v},Y_v$ とする。$Y^*$ は $Y$ 上の $K$ 線形汎関数の空間、$Y_v^*$ は複素線形汎関数の空間である。正定値側の鎖から $K$ 線形写像 $B_u:V_u\to Y^*$ を作る。複素側の周期を $B_{u,v}:V_{u,v}\to Y_v^*$ と書くが、これが $B_u$ の基底拡大と一致することは別に確認する。
 
 共通の保型形式空間 $\mathcal H$ は $L^2([G])$ の有限次元部分空間で、内積を第一変数反線形とする。
 
@@ -408,13 +469,25 @@ $$
 
 従って $K$ 基底上の比較と双線形性により複素空間全体で基底拡大が一致する。非零の複素比例定数 $a_u$ の存在だけから $a_u\in K$ や整数性が従うことはない。
 
+### 行の核を除く操作と有理性
+
+実際の構成では行ベクトルを表す関数が一意でないこともある。複素の度数0の空間を $D$、行の射影を $\pi:D\to Y_v$（全射）、核を $U=\ker\pi$ とする。正定値側の周期が複素線形汎関数 $\ell:D\to\mathbb C$ を与える。係数体上の比較から $\ell=\Lambda\pi$ が得られるなら、$\Lambda:Y_v\to\mathbb C$ は有理基底上で $\sigma_v(B_u(\varphi)(y))$ の値を持つ。これは射影の前の、行を表すすべての関数に対する一致であり、特に $\ell|_U=0$ である。
+
+直交補空間 $Q=U^\perp\cap D$ から行を持ち上げるとする。任意の $A\in D$ で $\pi A=F$ なら $q=A-\operatorname{proj}_U A$ は $Q$ に属し、$\pi q=F$ である。$Q\cap U=0$ よりこの $q$ は唯一で、
+
+$$
+\ell(q)=\ell(A)-\ell(\operatorname{proj}_U A)=\ell(A)=\Lambda(F).
+$$
+
+直交射影そのものが係数体 $K$ 上で定義される必要はない。例えば $D=\mathbb C^2$、$\pi(a,b)=a$、$\ell(a,b)=2a$ なら $U=\{(0,b)\}$。持ち上げ $(1,i)$ と直交する持ち上げ $(1,0)$ の値は共に2である。逆に $\ell(a,b)=2a+b$ なら二つの値は $2+i$ と2で異なり、核消失が必要であることが分かる。この降下と基底上の比較を与える保型形式の実現が有理性の入力である。
+
 ## 7. 依存の順序と次の問い
 
 原資料 §14 の自然言語での構成を整理すると、商積分の絶対収束から周期関係の移送、二段 seesaw と係数会計から定値周期の関係の移送、非零 pairing から比例が得られる。実際の群についての T2 の局所恒等式、T3 の共通核、最上段の対応と全射性、保型空間への所属、有理性の比較はそれぞれ異なる入力である。
 
 非零 pairing の供給には LinkS（ほぼ直交性）、PuNZ（列の非零性）、MIstar2（theta 積分の対応）の順が必要で、その後に BesselId を用いて LinkDIV と FrameF へ進む。今講はこのうち周期の対応の論理を証明した。次講では級数の Gram 行列と次元の評価を扱う。
 
-参照：[Adriazola, The Alpöge Proof of the Riemann Hypothesis, §14 の TeX 原稿](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/manuscript/sec14_bessel.tex)、[証明依存地図](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/PROOF_DEPENDENCY_MAP.md)。
+参照：[Adriazola, The Alpöge Proof of the Riemann Hypothesis, §14 の TeX 原稿](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/e6117e63b2b08c14dfad9c31aa9a39a539aeaa68/manuscript/sec14_bessel.tex)、[証明依存地図](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/e6117e63b2b08c14dfad9c31aa9a39a539aeaa68/docs/PROOF_DEPENDENCY_MAP.md)。
 
 ## 8. 演習
 
@@ -423,45 +496,49 @@ $$
 <a id="ex-rhp16-a1"></a>
 
 #### A1. 有限群の展開
+- Level: A
 - ID: RHP16-A1
 
 $G=\mathbb Z/6\mathbb Z$、$\Gamma=\{0,2,4\}$、$\Delta=\{0\}$。種関数 $\Phi$ の値を順に $(1,3,2,4,5,6)$ とする。$P$ の偶数類・奇数類の値を求めよ。両商に計数測度を使い、$\theta$ の値が偶数類で2、奇数類で $-1$ のとき $\sum_{\Gamma\backslash G}\theta P=\sum_{\Delta\backslash G}\theta\Phi$ を確認せよ。
 
 <!-- solution-start -->
-偶数類は $1+2+5=8$、奇数類は $3+4+6=13$。左辺は $2\cdot8-13=3$。右辺は $2(1+2+5)-(3+4+6)=16-13=3$。$\Gamma$ の左移動が各三項を置換すること、各 $\Delta$ の剰余類が一度だけ数えられることを確認できた。
+**詳細解答。** 偶数類は $1+2+5=8$、奇数類は $3+4+6=13$。左辺は $2\cdot8-13=3$。右辺は $2(1+2+5)-(3+4+6)=16-13=3$。$\Gamma$ の左移動が各三項を置換すること、各 $\Delta$ の剰余類が一度だけ数えられることを確認できた。
 <!-- solution-end -->
 
 <a id="ex-rhp16-a2"></a>
 
 #### A2. Bessel周期の指標選択
+- Level: A
 - ID: RHP16-A2
 
 $N=\mathbb Z/4\mathbb Z,H=\{0\}$、確率測度を用い、$\psi(n)=i^n$、$\theta(n)=2i^{-n}+3i^n$、$\Psi=1$ とする。[Bessel周期](#def-rhp16-bessel-period) を計算せよ。
 
 <!-- solution-start -->
-$\theta(n)\psi(n)=2+3i^{2n}=2+3(-1)^n$。平均は $2+3(1-1+1-1)/4=2$。各指標の絶対値は1で、有限群なので全項の絶対値の和も有限である。
+**詳細解答。** $\theta(n)\psi(n)=2+3i^{2n}=2+3(-1)^n$。平均は $2+3(1-1+1-1)/4=2$。各指標の絶対値は1で、有限群なので全項の絶対値の和も有限である。
 <!-- solution-end -->
 
 <a id="ex-rhp16-a3"></a>
 
 #### A3. 収束の評価
+- Level: A
 - ID: RHP16-A3
 
 $c=3,\operatorname{vol}[N]=2,\operatorname{vol}[H]=4,C_T=5,\|\theta\|_\infty=2$ とする。無限素点の商の模型を $(0,\infty)$、$\|W_0(t)\|=e^{-2t}$ として、級数と積の絶対値の積分の上界を求めよ。
 
 <!-- solution-start -->
-$I_W=[-e^{-2t}/2]_0^\infty=1/2$。[Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の証明の評価は $3\cdot2\cdot4\cdot5/2=60$。$\theta$ を掛けた積分は $2\cdot60=120$ 以下。$I_W$ が有限なので Tonelli の非負和から絶対収束を結論できる。
+**詳細解答。** $I_W=[-e^{-2t}/2]_0^\infty=1/2$。[Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の証明の評価は $3\cdot2\cdot4\cdot5/2=60$。$\theta$ を掛けた積分は $2\cdot60=120$ 以下。$I_W$ が有限なので [Tonelliの定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) による非負和から絶対収束を結論できる。
 <!-- solution-end -->
 
 <a id="ex-rhp16-a4"></a>
 
 #### A4. 比例係数
+- Level: A
 - ID: RHP16-A4
 
 [関係式移送による比例](#lem-rhp16-proportionality) の条件下で $\lambda(x_0)=1+i,\mu(x_0)=2$、$\lambda(x)=3-i$ とする。$\mu(x)$ を求めよ。
 
 <!-- solution-start -->
-$\kappa=2/(1+i)=1-i$。二点の関係は $(3-i)(1+i)-(1+i)(3-i)=0$ であり、移送後は $2(3-i)-(1+i)\mu(x)=0$。従って $\mu(x)=(1-i)(3-i)=2-4i$。
+**詳細解答。** $\kappa=2/(1+i)=1-i$。二点の関係は $(3-i)(1+i)-(1+i)(3-i)=0$ であり、移送後は $2(3-i)-(1+i)\mu(x)=0$。従って $\mu(x)=(1-i)(3-i)=2-4i$。
 <!-- solution-end -->
 
 ### Level B
@@ -469,35 +546,38 @@ $\kappa=2/(1+i)=1-i$。二点の関係は $(3-i)(1+i)-(1+i)(3-i)=0$ であり、
 <a id="ex-rhp16-b1"></a>
 
 #### B1. 収束仮定を外した場合
+- Level: B
 - ID: RHP16-B1
 
 $G=\mathbb R,\Gamma=\mathbb Z,\Delta=\{0\}$、加法 Haar 測度を使い、種関数 $\Phi(t)=(1+|t|)^{-1}$ とする。$\Gamma\backslash G$ の代表 $0\le t<1$ について級数が絶対収束しないことを示せ。
 
 <!-- solution-start -->
-正の整数 $n$ に対し $0\le t<1$ なので $1+|n+t|\le n+2$。従って $\Phi(n+t)\ge 1/(n+2)$。正の方向だけで調和級数が発散し、全項も非負なので級数は発散する。種関数の積分も $\int_0^\infty(1+t)^{-1}dt=\infty$。失ったのは [Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の絶対可積分性であり、剰余類の並べ替えだけではこれを補えない。
+**詳細解答。** 正の整数 $n$ に対し $0\le t<1$ なので $1+|n+t|\le n+2$。従って $\Phi(n+t)\ge 1/(n+2)$。正の方向だけで調和級数が発散し、全項も非負なので級数は発散する。種関数の積分も $\int_0^\infty(1+t)^{-1}dt=\infty$。失ったのは [Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の絶対可積分性であり、剰余類の並べ替えだけではこれを補えない。
 <!-- solution-end -->
 
 <a id="ex-rhp16-b2"></a>
 
 #### B2. 二段の共通核と体積
+- Level: B
 - ID: RHP16-B2
 
 $d_1=3,d_2=2$、$A_1(y')=2y',A_2(y')=3y'$、$\alpha=(1,-1)$ とする。$a(1)=2,a(3)=-1$ のとき $J_1,J_2$ を求めよ。第二の組だけ $a(3)=1$ にするとどうなるか。また $\nu_{j+1}=8/2,\nu_{j+2}=6/3$、$\mathrm{sc}_j=2,\mathrm{sc}_{j+1}=1/2,c_Q=-3,c_G=2,c_T=1$ の $c_V$ を求めよ。
 
 <!-- solution-start -->
-上段は $3\cdot2y'-2\cdot3y'=0$。共通の係数なら $J_1=3(2\cdot2-6)=-6$、$J_2=2(2\cdot3-9)=-6$。第二組だけ変えると $J_2=2(6+9)=30$、差は $-36$。従って [二段周期関係の移送](#prop-rhp16-double-step) の共通性は不可欠である。
+**詳細解答。** 上段は $3\cdot2y'-2\cdot3y'=0$。共通の係数なら $J_1=3(2\cdot2-6)=-6$、$J_2=2(2\cdot3-9)=-6$。第二組だけ変えると $J_2=2(6+9)=30$、差は $-36$。従って [二段周期関係の移送](#prop-rhp16-double-step) の共通性は不可欠である。
 体積は $\kappa_j=4\cdot2=8$、係数は $8\cdot2\cdot(1/2)\cdot(-3)\cdot2\cdot1=-48$。体積の正値と係数の非零性は成立するが、積分の値が正とは限らない。
 <!-- solution-end -->
 
 <a id="ex-rhp16-b3"></a>
 
 #### B3. 二つの反線形性と有理性
+- Level: B
 - ID: RHP16-B3
 
 $K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$ とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
 
 <!-- solution-start -->
-$\mathcal V(F)=\overline{R_z\overline F}=\operatorname{diag}(-i,i)F$。各対角成分の絶対値が1なのでユニタリである。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$。従って
+**詳細解答。** $\mathcal V(F)=\overline{R_z\overline F}=\operatorname{diag}(-i,i)F$。各対角成分の絶対値が1なのでユニタリである。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$。従って
 
 $$
 M=i\operatorname{diag}(-i,i)
@@ -513,6 +593,7 @@ $$
 <a id="ex-rhp16-c1"></a>
 
 #### C1. 鎖の規格化から周期の比例へ
+- Level: C
 - ID: RHP16-C1
 
 $m=4$、二つの組の係数を $d_1=(2,3),b_1=(1,5),c_{P1}=1$ と $d_2=(4,3),b_2=(2,5),c_{P2}=1$ とする。尾の値を $t_1=2,t_2=1$ とし、全ての移送仮定を満たすものとする。
@@ -526,7 +607,7 @@ $m=4$、二つの組の係数を $d_1=(2,3),b_1=(1,5),c_{P1}=1$ と $d_2=(4,3),b
 (4) $\mathcal P_u\iota_u$ が非零でも行の像に直交する例を挙げ、非零対の仮定を省けるか述べよ。
 
 <!-- solution-start -->
-(1) [seesaw鎖の係数会計](#prop-rhp16-chain) の定数は $c_{\mathrm{top},1}=2\cdot3=6$、$c_{\mathrm{top},2}=4\cdot3=12$。上段は $6\cdot2-12\cdot1=0$。最上の二段を移すと係数は $d_{10}b_{11}=2\cdot5=10$ と $d_{20}b_{21}=4\cdot5=20$ だから $10D_{11}-20D_{21}=0$。残りの二段を移すと $c_{\mathrm{bot},1}=1\cdot5=5,c_{\mathrm{bot},2}=2\cdot5=10$ で $5D_{10}-10D_{20}=0$ となる。
+**詳細解答。** (1) [seesaw鎖の係数会計](#prop-rhp16-chain) の定数は $c_{\mathrm{top},1}=2\cdot3=6$、$c_{\mathrm{top},2}=4\cdot3=12$。上段は $6\cdot2-12\cdot1=0$。最上の二段を移すと係数は $d_{10}b_{11}=2\cdot5=10$ と $d_{20}b_{21}=4\cdot5=20$ だから $10D_{11}-20D_{21}=0$。残りの二段を移すと $c_{\mathrm{bot},1}=1\cdot5=5,c_{\mathrm{bot},2}=2\cdot5=10$ で $5D_{10}-10D_{20}=0$ となる。
 
 (2) $5\cdot4-10D_{20}=0$ より $D_{20}=2$。
 
