@@ -55,7 +55,7 @@ chapters:
     title: "モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数"
   - id: BSD13
     path: textbook/volumes/dream_thater/代数系/BSD/BSD13
-    status: planned
+    status: completed
     title: "CM点・環類体・Heegner仮定とCM reciprocity"
   - id: BSD14
     path: textbook/volumes/dream_thater/代数系/BSD/BSD14

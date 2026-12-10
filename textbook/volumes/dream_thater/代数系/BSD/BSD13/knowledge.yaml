@@ -1,0 +1,53 @@
+chapter: BSD13
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD12, ANF4, ANF22]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd13-order
+    name: "虚二次整環の導手付きorder"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.integral-basis, number-theory.quadratic-field-discriminant]
+  - id: elliptic-curve.bsd13-cm
+    name: "orderによる複素乗法"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd13-order, elliptic-curve.inverse-uniformization]
+  - id: elliptic-curve.bsd13-pic
+    name: "orderのイデアル類群"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd13-order, number-theory.ideal-class-group]
+  - id: elliptic-curve.bsd13-ring-class-field
+    name: "環類体"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd13-order, number-theory.idele-group, number-theory.ray-class-field]
+  - id: elliptic-curve.bsd13-ring-class
+    name: "環類体のArtin対応"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（環類体のArtin対応：引用）"]
+    requires: [elliptic-curve.bsd13-ring-class-field, elliptic-curve.bsd13-pic, number-theory.global-artin-reciprocity]
+  - id: elliptic-curve.bsd13-heegner
+    name: "Heegner仮定"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.quadratic-prime-splitting, elliptic-curve.bsd13-order]
+  - id: elliptic-curve.bsd13-cyclic
+    name: "Heegner仮定からの巡回格子商"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd13-heegner, elliptic-curve.bsd13-cm, elliptic-curve.bsd13-pic, elliptic-curve.isogeny]
+  - id: elliptic-curve.bsd13-cm-point
+    name: "向きを固定したCM点"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd13-cyclic, modular-forms.modular-curve]
+  - id: elliptic-curve.bsd13-reciprocity
+    name: "CM相互法則"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（CM相互法則：引用）"]
+    requires: [elliptic-curve.bsd13-cm-point, elliptic-curve.bsd13-ring-class, elliptic-curve.bsd12-optimal-quotient]
