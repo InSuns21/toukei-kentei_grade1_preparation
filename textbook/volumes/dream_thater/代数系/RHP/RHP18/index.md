@@ -8,7 +8,23 @@
 
 数体 $K$ の整数環を $O$、次数を $d=[K:\mathbb Q]$ とする。$\Sigma$ は複素数体への全埋め込みの集合で、実埋め込みは一度、非実の共役対は二度数える。[Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) では非実の対を一つの複素座標で表したが、ここでは全埋め込みを用いて重みを管理する。
 
-$V$ を階数 $r=\dim_K V$ の $K$ ベクトル空間とする。各 $\sigma$ で係数を複素数に移した空間を $V_\sigma=V\otimes_{K,\sigma}\mathbb C$ と書く。例えば $K$ 基底が $e_1,\ldots,e_r$ なら $V_\sigma$ は同じ基底を持つ $\mathbb C^r$ である。整数構造 $M$ は $V$ を張る有限生成 $O$ 部分加群とする。自由とは限らないが、$M$ から選んだ $K$ 基底 $b_i$ が生成する自由格子 $F=\sum_i Ob_i$ に対し $M/F$ は有限である。有限個の生成元の座標の分母を共通の非零整数 $a$ で払うと $aM\subset F$、従って $M/F\subset a^{-1}F/F$ で、右辺は有限となる。
+$V$ を階数 $r=\dim_K V$ の $K$ ベクトル空間とする。各埋め込み $\sigma$ で係数を複素数に移した空間を
+
+$$
+V_\sigma=V\otimes_{K,\sigma}\mathbb C
+$$
+
+と書く。例えば基底が $e_1,\ldots,e_r$ なら $V_\sigma$ は同じ基底を持つ $\mathbb C^r$ である。
+
+整数構造 $M$ は $V$ を張る有限生成 $O$ 部分加群とする。自由とは限らないが、$M$ から選んだ基底 $b_i$ が生成する自由格子を $F=\sum_i Ob_i$ とおく。
+
+有限個の生成元の座標の分母を共通の非零整数 $a$ で払うと
+
+$$
+aM\subset F,\qquad M/F\subset a^{-1}F/F
+$$
+
+となる。右辺は有限だから $M/F$ も有限である。
 
 各埋め込みで正定値の内積を与え、共役な埋め込みでは内積も共役に対応させる。内積は第1変数に反線形、第2変数に線形とする。
 
@@ -127,7 +143,15 @@ G_\sigma(b')=\sigma(A)^*G_\sigma(b)\sigma(A),
 \det G_\sigma(b')=|\sigma(\det A)|^2\det G_\sigma(b).
 $$
 
-$O$ の整数基底を用いると $F$ は階数 $dr$ の整数格子である。$A$ の $\mathbb Q$ 線形作用を複素化し、各埋め込みへの座標に移すと $\sigma(A)$ の直和となる。この座標変換は [Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) の非実座標を複素化して共役対も別々に数えるもの。従って $\mathbb Q$ 行列式は $\prod_\sigma\sigma(\det A)$。整数格子の指数は基底平行体の体積比、すなわち行列式の絶対値なので [埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas) から
+$O$ の整数基底を用いると $F$ は階数 $dr$ の整数格子である。$A$ の $\mathbb Q$ 線形作用を複素化し、各埋め込みへの座標に移すと $\sigma(A)$ の直和となる。
+
+この座標変換は [Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) の非実座標を複素化して共役対も別々に数えるもの。従って有理数上の行列式は
+
+$$
+\prod_\sigma\sigma(\det A).
+$$
+
+整数格子の指数は基底平行体の体積比、すなわち行列式の絶対値である。[埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas) を使えば
 
 $$
 |F/F'|=|N_{K/\mathbb Q}(\det A)|
@@ -167,7 +191,15 @@ $$
 上の $\mathbb Q(i)$ の格子は階数2、次数 $-\log4$ だから傾き $-\log2$、正規化傾き $-\log2/2$ となる。階数は埋め込みの数を掛けた4ではなく $K$ 上の2である。階数0では割らない。
 <!-- definition-example-end -->
 
-[整数環とイデアルの共体積](../../ANF/ANF5/index.md#thm-anf5-ideal-covolume) をイデアル $O$ に適用する。標準的なMinkowski座標で複素座標を実部・虚部で測ると、$O$ の共体積は $2^{-r_2}\sqrt{|\Delta_K|}$。$r_2$ は非実埋め込みの共役対の数、$\Delta_K$ は数体の判別式である。計量の正規直交座標への変換は実埋め込みでは $\sqrt{\det G_\sigma}$、非実の対では $\det G_\sigma$ を体積に掛ける。自由格子から指数で割って $M$ の体積を得るため
+[整数環とイデアルの共体積](../../ANF/ANF5/index.md#thm-anf5-ideal-covolume) をイデアル $O$ に適用する。標準的なMinkowski座標で複素座標を実部・虚部で測ると、整数環の共体積は
+
+$$
+2^{-r_2}\sqrt{|\Delta_K|}.
+$$
+
+$r_2$ は非実埋め込みの共役対の数、$\Delta_K$ は数体の判別式である。
+
+計量の正規直交座標への変換は実埋め込みでは $\sqrt{\det G_\sigma}$、非実の対では $\det G_\sigma$ を体積に掛ける。自由格子から指数で割って $M$ の体積を得るため
 
 $$
 \log\operatorname{covol}_{\mathbb R}(M)
@@ -347,7 +379,20 @@ $$
 
 $G=\operatorname{diag}(1/4,1)$ なら $c=-2\log2$。$U_2=\operatorname{diag}(2,1)$ はGramを $I$ にし、他の素数では $U_p=I$ でよい。$\delta=\log2$ なので等号となる。係数2を1に変えると不等式は壊れる。
 
-可読版 [Heights.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/Heights.lean) の HeightLe は、素数と体同型 $\iota:\mathbb C\simeq\overline{\mathbb Q}_p$ の組ごとに値が変わる族 $y_\iota$ を扱う。共通の乗数 $H\ne0$、実数 $\alpha$、非負の実数 $h_p$ が存在し、全複素体自己同型 $\sigma$ に対し $|\sigma H|\le e^\alpha$、各 $\iota$ で $|\iota(Hy_\iota)|_p\le p^{h_p}$、任意の有限素数集合 $T$ で
+可読版 [Heights.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/Heights.lean) の HeightLe は、素数と体同型
+
+$$
+\iota:\mathbb C\simeq\overline{\mathbb Q}_p
+$$
+
+の組ごとに値が変わる族 $y_\iota$ を扱う。共通の乗数 $H\ne0$、実数 $\alpha$、非負の実数 $h_p$ が存在し、全複素体自己同型 $\sigma$ と各 $\iota$ でそれぞれ
+
+$$
+|\sigma H|\le e^\alpha,\qquad
+|\iota(Hy_\iota)|_p\le p^{h_p}
+$$
+
+を満たす。さらに任意の有限素数集合 $T$ で
 
 $$
 \alpha+\sum_{p\in T}h_p\log p\le c
