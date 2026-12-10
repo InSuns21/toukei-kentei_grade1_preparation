@@ -8,7 +8,7 @@
 
 例えば標準基底 $e_1,e_2$ を持つ $\mathbb C^2$ で、二本の単位ベクトル $e_1,e_1$ は同方向だが $e_1,e_2$ は直交する。内積を全組について並べればこの違いが分かる。原資料では、列をまとめるラベル $u$（word、構成で選ぶ有限個の局所データの組）ごとに規格化体積が違うので、まず規格化して比較する。
 
-以下、[複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) は第1変数に反線形、第2変数に線形とする。異なる空間の間の線形写像 $A:V\to H$ にも [有限次元随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint) の条件を拡張し、$A^*:H\to V$ を $\langle Ax,y\rangle_H=\langle x,A^*y\rangle_V$ で定める。両空間の正規直交基底で $Ax$ の座標が $Ax$（同じ記号で行列も表す）なら
+以下、[複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) は第1変数に反線形、第2変数に線形とする。異なる空間の間の線形写像 $A:V\to H$ にも [有限次元随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint) の条件を拡張し、$A^*:H\to V$ を $\langle Ax,y\rangle_H=\langle x,A^*y\rangle_V$ で定める。両空間の正規直交基底を取り、写像とその表現行列を同じ記号 $A$、ベクトルとその座標列を同じ記号 $x,y$ で表すと
 
 $$
 \langle Ax,y\rangle_H=(Ax)^*y=x^*A^*y.
@@ -611,9 +611,9 @@ $$
 
 ### 旗の体積と近・遠の項をどう区別するか
 
-原資料は $\mathfrak F$ の深い領域を、Hermitian形式 $h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。
+Hermitian形式 $h(v,w)$ は第1変数に反線形、第2変数に線形で、$h(w,v)=\overline{h(v,w)}$ を満たす二変数の形式である。複素数上では標準内積と [Hermitian作用素](../../../基礎科目/LA/LA5/index.md#def-la5-hermitian) $H$ により $h(v,w)=\langle v,Hw\rangle$ と表せる。対角 $h(v,v)$ が [Hermitian二次形式](../../../基礎科目/LA/LA6/index.md#def-la6-hermitian-quadratic-form) である。$h$ が非退化とは、全ての $w$ に対して $h(v,w)=0$ なら $v=0$ となることである。正定値性とは別の条件であり、ここでは非零の等方部分空間を許す。
 
-[Hermitian形式](../../../基礎科目/LA/LA6/index.md#def-la6-hermitian-quadratic-form) が非退化とは、全ての $w$ に対して $h(v,w)=0$ なら $v=0$ となることである。正定値性とは別の条件であり、ここでは非零の等方部分空間を許す。非退化 Hermitian 形式の階数（空間の次元）を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$、$J=\sum_i j_i$、残余の階数を $n-2J$ とする。最大の旗部分空間を $U$（次元 $J$）とすると $U\subset U^\perp$。非退化性により $h$ は空間をその双対と反線形に同一視するので $\dim U^\perp=n-J$、従って $J\le n-J$、すなわち $2J\le n$。
+原資料は $\mathfrak F$ の深い領域を、$h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。非退化 Hermitian 形式の階数（空間の次元）を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$、$J=\sum_i j_i$、残余の階数を $n-2J$ とする。最大の旗部分空間を $U$（次元 $J$）とすると $U\subset U^\perp$。非退化性により $v\mapsto h(v,\cdot)$ は空間から線形双対への反線形同型である。$U^\perp$ はこの同型の下で $U$ 上消える線形汎関数の空間（$U$ の基底を全空間の基底に延長したとき残りの $n-J$ 個の双対基底が張る空間）に対応するので $\dim U^\perp=n-J$、従って $J\le n-J$、すなわち $2J\le n$。
 
 尺度 $0<\tau_1<\cdots<\tau_a<1/2$ は旗がどれほど細いかを表す。固定した旗に適合する格子の Haar 測度は、原資料の規格化で
 
@@ -671,19 +671,19 @@ $f$ 個の実素点のうち少なくとも一つが正の番号なら、そこ�
 
 法 $g_0$ では $A-I$ は冪零なので $A^j-I$ も冪零（$A^j-I=(A-I)(I+\cdots+A^{j-1})$、二因子は可換）。従って $\operatorname{tr}(A^j)\equiv n\bmod g_0$。絶対値条件により $\operatorname{tr}(A^j)=n$。
 
-複素数上で $A$ を [Schurのユニタリ三角化定理](../../../基礎科目/LA/LA5/index.md#thm-la5-schur) で三角化すると、対角に重複度込みの固有値 $\lambda_1,\ldots,\lambda_n$ が並ぶ。その $j$ 乗の対角は $\lambda_i^j$ なので、跡の基底不変性により $\operatorname{tr}(A^j)=\sum_i\lambda_i^j$。このべき和が $n$ 個の1のべき和と最初の $n$ 次まで一致するので、 
+複素数上で $A$ を [Schurのユニタリ三角化定理](../../../基礎科目/LA/LA5/index.md#thm-la5-schur) で三角化すると、対角に重複度込みの固有値 $\lambda_1,\ldots,\lambda_n$ が並ぶ。その $j$ 乗の対角は $\lambda_i^j$ なので、跡の基底不変性により $\operatorname{tr}(A^j)=\sum_i\lambda_i^j$。このべき和が $n$ 個の1のべき和と最初の $n$ 次まで一致するので、
 
 $$
 E(z)=\prod_i(1+\lambda_i z)=\sum_{k=0}^ne_kz^k
 $$
 
-とおく。$e_k$ は積の $z^k$ の係数である。以下のプライム $E'(z)$ は $z$ に関する形式微分（係数 $\lambda_i$ を固定して $z^k$ を $kz^{k-1}$ に移す操作）を意味する。各 $1+\lambda_i z$ は定数項1なので形式的に逆元を持つ。積の微分則から 
+とおく。$e_k$ は積の $z^k$ の係数である。以下のプライム $E'(z)$ は $z$ に関する形式微分（係数 $\lambda_i$ を固定して $z^k$ を $kz^{k-1}$ に移す操作）を意味する。各 $1+\lambda_i z$ は定数項1なので形式的に逆元を持つ。積の微分則から
 
 $$
 E'(z)=E(z)\sum_i\frac{\lambda_i}{1+\lambda_i z}
 $$
 
-であり、各逆元を $\sum_{j\ge0}(-\lambda_i z)^j$ と展開する。右辺は $(\sum_{a=0}^n e_az^a)(\sum_{j\ge0}(-1)^jp_{j+1}z^j)$（$p_j=\sum_i\lambda_i^j$）となる。左辺の $z^{k-1}$ の係数は $ke_k$、右辺では $a+j=k-1$ の項だけを取るので、$1\le k\le n$ について 
+であり、各逆元を $\sum_{j\ge0}(-\lambda_i z)^j$ と展開する。右辺は $(\sum_{a=0}^n e_az^a)(\sum_{j\ge0}(-1)^jp_{j+1}z^j)$（$p_j=\sum_i\lambda_i^j$）となる。左辺の $z^{k-1}$ の係数は $ke_k$、右辺では $a+j=k-1$ の項だけを取るので、$1\le k\le n$ について
 
 $$
 ke_k=\sum_{i=1}^k(-1)^{i-1}e_{k-i}p_i,\quad p_i=\sum_j\lambda_j^i,\quad e_0=1
