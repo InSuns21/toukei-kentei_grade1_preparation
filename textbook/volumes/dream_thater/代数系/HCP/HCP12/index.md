@@ -178,9 +178,17 @@ $$
 
 有限体上では複素共役や正則型の代わりに、体の自己同型がコホモロジーへ作用する。以下は比較のための定式化であり、エタールコホモロジーの構成や比較定理は扱わない。
 
-有限体 $k=\mathbb F_q$ の代数閉包を $\bar k$、$X$ を $k$ 上の滑らかな幾何的連結射影多様体とする。$\ell$ は $k$ の標数と異なる素数で、$\mathbb Q_\ell$ は $\ell$ 進数体である。$X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell)$ はその [$\ell$ 進エタールコホモロジー](../../ETO/ETO8/index.md#def-eto8-adic-cohomology)である。代数閉包の $k$ 上の自己同型の群 $G_k$ がこの空間に作用する。
+有限体 $k=\mathbb F_q$ の代数閉包を $\bar k$、$X$ を $k$ 上の滑らかな幾何的連結射影多様体とする。
 
-[幾何学的Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) $F$ は、$x\mapsto x^q$ で与えられる算術的Frobeniusの逆元である。[有限体上のTate twistの作用](../../ETO/ETO5/index.md#prop-eto5-frobenius-twist)に従い、ここでは $F$ が $\mathbb Q_\ell(1)$ に $q^{-1}$ 倍で作用する規約で統一する。$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
+$\ell$ は $k$ の標数と異なる素数で、$\mathbb Q_\ell$ は $\ell$ 進数体である。
+
+$X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell)$ はその [$\ell$ 進エタールコホモロジー](../../ETO/ETO8/index.md#def-eto8-adic-cohomology)である。代数閉包の $k$ 上の自己同型の群 $G_k$ がこの空間に作用する。
+
+[幾何学的Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) $F$ は、$x\mapsto x^q$ で与えられる算術的Frobeniusの逆元である。
+
+[有限体上のTate twistの作用](../../ETO/ETO5/index.md#prop-eto5-frobenius-twist)に従い、ここでは $F$ が $\mathbb Q_\ell(1)$ に $q^{-1}$ 倍で作用する規約で統一する。
+
+$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
 
 <a id="ref-hcp12-tate"></a>
 
