@@ -6,9 +6,23 @@
 
 ## 1. 整数類を複素化すると何を失うか
 
-以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$p$ は $0\le p\le n$ を満たす整数とする。$H^k(X;R)$ は解析化した位相空間の $R$ 係数特異コホモロジーであり、$k$ は非負整数、$R$ はここでは $\mathbb Z,\mathbb Q,\mathbb C$ のいずれかである。係数包含による写像を $r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q)$、$r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C)$ とする。
+以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$p$ は $0\le p\le n$ を満たす整数とする。$H^k(X;R)$ は解析化した位相空間の $R$ 係数特異コホモロジーであり、$k$ は非負整数、$R$ はここでは $\mathbb Z,\mathbb Q,\mathbb C$ のいずれかである。係数包含による写像を次のように書く。
 
-アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。整数を有理数に取り替える操作を有理化と呼ぶ。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)を使えば、その写像は $A\to A\otimes_{\mathbb Z}\mathbb Q,\ a\mapsto a\otimes1$ である。テンソル積の添字 $\mathbb Z$ は基礎環を表し、以後省略することがある。捩れ元 $a$ に対して $ma=0$ なら、整数倍をテンソル積の左右で移せるので
+$$
+r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q),
+$$
+
+$$
+r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C).
+$$
+
+アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。整数を有理数に取り替える操作を有理化と呼ぶ。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)を使えば、その写像は
+
+$$
+A\to A\otimes_{\mathbb Z}\mathbb Q,\qquad a\mapsto a\otimes1
+$$
+
+である。テンソル積の添字 $\mathbb Z$ は基礎環を表し、以後省略することがある。捩れ元 $a$ に対して $ma=0$ なら、整数倍をテンソル積の左右で移せるので
 
 $$
 a\otimes1=(ma)\otimes(1/m)=0.
@@ -50,9 +64,25 @@ $$
  \to\operatorname{Hom}(H_k(X;\mathbb Z),R)\to0
 $$
 
-を得る。有限生成アーベル群を自由部分と有限巡回群の直和に分解する。自由部分の拡張群は零で、巡回群 $\mathbb Z/m\mathbb Z$（$m\ge2$）には [巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) を適用する。自由分解 $0\to\mathbb Z\xrightarrow{m}\mathbb Z\to\mathbb Z/m\mathbb Z\to0$ に $\operatorname{Hom}(-,R)$ を適用し、$\operatorname{Hom}(\mathbb Z,R)\cong R$ を $1$ での評価で同一視すると、誘導写像は $R\xrightarrow{m}R$ となる。その余核は $R/mR$ である。従って整数係数の左端は有限群で、有理・複素係数の左端は零である。
+を得る。有限生成アーベル群を自由部分と有限巡回群の直和に分解する。自由部分の拡張群は零で、巡回群 $\mathbb Z/m\mathbb Z$（$m\ge2$）には [巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) を適用する。自由分解
 
-右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。$R$ は捩れを持たないので、任意の群準同型 $f:T\to R$ は、$mt=0$ なら $mf(t)=f(mt)=0$ となることから零であり、右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
+$$
+0\to\mathbb Z\xrightarrow{m}\mathbb Z\to\mathbb Z/m\mathbb Z\to0
+$$
+
+に $\operatorname{Hom}(-,R)$ を適用する。これは第一変数の写像の向きを逆にして、準同型を前合成する操作である。$\operatorname{Hom}(\mathbb Z,R)\cong R$ を $1$ での評価で同一視すると、誘導写像は $R\xrightarrow{m}R$ となる。その余核は
+
+$$
+R/mR=
+\begin{cases}
+\mathbb Z/m\mathbb Z & (R=\mathbb Z),\\
+0 & (R=\mathbb Q,\mathbb C).
+\end{cases}
+$$
+
+従って整数係数の左端は有限群で、有理・複素係数の左端は零である。
+
+右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。ここで $b$ は自由部分の階数、$T$ は有限捩れ部分群である。$R$ は捩れを持たないので、任意の群準同型 $f:T\to R$ は、$mt=0$ なら $mf(t)=f(mt)=0$ となることから零であり、右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
 
 整数係数の短完全列で、右端は自由なので基底の逆像を選べば群として分裂する。その結果 $H^k(X;\mathbb Z)\cong E\oplus\mathbb Z^b$（$E$ は上の有限拡張群）となり、捩れ部分はちょうど $E$ である。自然性と右端の単射性により二つの係数変更の核はともに $E$。さらに $E\otimes\mathbb Q=0$、$\mathbb Z^b\otimes\mathbb Q=\mathbb Q^b$ であるため、誘導写像は自由基底を有理基底へ送り同型となる。
 <!-- proof-end -->
@@ -61,7 +91,13 @@ $$
 
 ## 2. 整数Hodge類と二つの全射性
 
-射影埋め込みから得られる [Kähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction) により、正次元の $X$ はコンパクトKähler多様体である（次元0では点のコホモロジーだけを考える）。[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand) を特異コホモロジーとの比較で $H^{a,b}(X)$ と書く。$a,b$ は型の二つの次数であり、$a+b=k$ の成分が $H^k(X;\mathbb C)$ の直和分解を与える。
+射影埋め込みから得られる [Kähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction) により、正次元の $X$ はコンパクトKähler多様体である（次元0では点のコホモロジーだけを考える）。[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand) を特異コホモロジーとの比較で $H^{a,b}(X)$ と書く。$a,b$ は型の二つの非負整数次数であり、[Hodge分解](../../../幾何系/HOD/HOD1-06/index.md#thm-hod1-06-hodge-decomposition) により
+
+$$
+H^k(X;\mathbb C)=\bigoplus_{a+b=k}H^{a,b}(X).
+$$
+
+次元を超える型の成分は零とする。
 
 [有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class) およびその [フィルトレーション判定](../HCP1/index.md#prop-hcp1-filtration-test) では、有理類を複素係数空間の部分集合として見た。有理から複素への係数変更を $s:H^k(X;\mathbb Q)\to H^k(X;\mathbb C)$ と書くと、係数包含の合成により $r_{\mathbb C}=s\circ r_{\mathbb Q}$ である。整数類では [係数変更と核](#prop-hcp11-coefficient-kernel) により単射とは限らないので、Hodge型の部分空間の逆像を取る。
 
@@ -81,7 +117,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp11-integral-class -->
-**定義の確認**。複素射影直線 $X=\mathbb P^1$ で $p=1$ とする。[複素射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) を $m=1$ に適用すると、点（複素超平面）の双対類 $h$ が次数2の群 $H^2(X;\mathbb Z)=\mathbb Zh$ を生成する。複素向きで $h$ の評価は1である。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $r_{\mathbb C}(h)$ は型 $(1,1)$。従って任意の $a\in\mathbb Z$ について $r_{\mathbb C}(ah)=a r_{\mathbb C}(h)$ もその部分空間に入る。逆に整数Hodge類は整数二次類なので必ず $ah$ の形である。従って $\operatorname{Hdg}_{\mathbb Z}^1(X)=\mathbb Zh$ となる。
+**定義の確認**。複素射影直線 $X=\mathbb P^1$ で $p=1$ とする。[複素射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) を $m=1$ に適用すると、点（複素超平面）の双対類 $h$ が次数2の群 $H^2(X;\mathbb Z)=\mathbb Zh$ を生成する。複素向きで $h$ の評価は1である。
+
+[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $r_{\mathbb C}(h)$ は型 $(1,1)$。従って任意の $a\in\mathbb Z$ について
+
+$$
+r_{\mathbb C}(ah)=a r_{\mathbb C}(h)\in H^{1,1}(X).
+$$
+
+逆に整数Hodge類は整数二次類なので必ず $ah$ の形である。従って $\operatorname{Hdg}_{\mathbb Z}^1(X)=\mathbb Zh$ となる。
 <!-- definition-example-end -->
 
 一般の $X$ でもこの集合は部分群である。複素型部分空間が加法と符号反転で閉じており、$r_{\mathbb C}$ は加法的だからである。特に[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)より捩れ部分群は全てここに含まれる。零ベクトルはどの型部分空間にも属するためである。
@@ -133,7 +177,13 @@ $$
 
 従って [整数Hodge類](#def-hcp11-integral-class) の定義から $\alpha\in L$ である。
 
-(i) を仮定し、$\alpha\in L$ を取る。[有理係数版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)により $r_{\mathbb Q}(\alpha)$ は有理サイクルの類である。有限有理線形結合の分母を払って $d r_{\mathbb Q}(\alpha)=r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_0))$ とする。従って
+(i) を仮定し、$\alpha\in L$ を取る。[有理係数版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)により $r_{\mathbb Q}(\alpha)$ は有理サイクルの類である。有限有理線形結合を $\sum_j (b_j/d)\operatorname{cl}_{\mathbb Q}(z_j\otimes1)$ と書く。ここで $d$ は正整数、$b_j$ は整数、$z_j\in CH^p(X)$ である。$z_0=\sum_j b_j z_j$ と置くと、
+
+$$
+d r_{\mathbb Q}(\alpha)
+=\sum_j b_j r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_j))
+=r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_0)).
+$$従って
 
 $$
 r_{\mathbb Q}(d\alpha-\operatorname{cl}_{\mathbb Z}(z_0))=0.
@@ -147,7 +197,7 @@ $$
 
 $m=td$ と取れば (ii) である。
 
-逆に (ii) を仮定する。有理Hodge類 $v$ に対し上で示したように $dv=r_{\mathbb Q}(\alpha)$ となる $\alpha\in L,d>0$ を取る。(ii) の等式を有理化すれば
+逆に (ii) を仮定する。有理Hodge類 $v$ に対し上で示したように $dv=r_{\mathbb Q}(\alpha)$ となる $\alpha\in L,d>0$ を取る。(ii) によりある正整数 $m$ と $z\in CH^p(X)$ が存在して $m\alpha=\operatorname{cl}_{\mathbb Z}(z)$ となる。この等式を有理化すれば
 
 $$
 mdv=r_{\mathbb Q}(m\alpha)=\operatorname{cl}_{\mathbb Q}(z\otimes1),
@@ -157,7 +207,9 @@ $$
 
 よって (i) が成り立つ。
 
-(ii) は $m(\alpha+I)=0$ が全ての剰余類について成立すること、すなわち $L/I$ の全元が捩れ元であることに等しい。[係数変更と核](#prop-hcp11-coefficient-kernel) の証明で $H^{2p}(X;\mathbb Z)$ は有限群と有限階数自由群の直和と分かった。$L$ の自由群への射影像は [自由アーベル群の部分群](../../../幾何系/ATOP/ATOP29/index.md#lem-atop29-subgroup-free) により有限階数自由群であり、その基底の持上げと射影の有限な核を合わせれば $L$ は有限生成となる。その生成元の剰余類は $L/I$ を生成する。有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とすれば、各元を $\sum a_jg_j$、$0\le a_j<m_j$ で表せるので高々 $\prod m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
+(ii) は $m(\alpha+I)=0$ が全ての剰余類について成立すること、すなわち $L/I$ の全元が捩れ元であることに等しい。[係数変更と核](#prop-hcp11-coefficient-kernel) の証明で $H^{2p}(X;\mathbb Z)$ は有限群と有限階数自由群の直和と分かった。$L$ の自由群への射影像は [自由アーベル群の部分群](../../../幾何系/ATOP/ATOP29/index.md#lem-atop29-subgroup-free) により有限階数自由群であり、その基底の持上げと射影の有限な核を合わせれば $L$ は有限生成となる。その生成元の剰余類は $L/I$ を生成する。
+
+有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とすれば、各元を $\sum a_jg_j$、$0\le a_j<m_j$ で表せるので高々 $\prod m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
 <!-- proof-end -->
 
 例えば $L=\mathbb Z\oplus\mathbb Z/3\mathbb Z$、$I=2\mathbb Z\oplus0$ なら余核は $\mathbb Z/2\mathbb Z\oplus\mathbb Z/3\mathbb Z$ で6元。整数版の全射性は失敗するが、有理版に相当する条件は成立する。対して $L=\mathbb Z^2$、$I=\mathbb Z(1,0)$ では第二成分が自由なまま残るので有理化しても全射にならない。これらは群の模型であり、特定の射影多様体における実現を主張してはいない。
@@ -190,7 +242,13 @@ $$
 \beta_\ell([\bar c])=[\delta c/\ell]
 $$
 
-と定める。この右辺が定義できるのは、$\ell\,\delta(\delta c/\ell)=\delta^2c=0$ であり、整数コチェイン群には捩れがないため $\delta(\delta c/\ell)=0$ となるからである。
+と定める。この右辺が定義できるのは、
+
+$$
+\ell\,\delta(\delta c/\ell)=\delta^2c=0
+$$
+
+であり、整数コチェイン群には捩れがないため $\delta(\delta c/\ell)=0$ となるからである。
 
 別の持上げが $c+\ell b$ であれば、割った余境界の差は $\delta b$ となり、同じコホモロジー類を与える。
 
@@ -344,7 +402,15 @@ $3r_{\mathbb C}(\alpha)=r_{\mathbb C}(3\alpha)=0$ から $r_{\mathbb C}(\alpha)=
 <!-- solution-start -->
 ### 詳細解答
 
-$3\alpha=(3,\bar3)$ なので $3\alpha-\gamma=(0,\bar2)$。この差の位数は2であり、2倍を取ると $6\alpha=2\gamma$。最小性も確かめる。$m\alpha=k\gamma$ とすると自由成分から $m=3k$。捩れ成分の条件は $\bar m=\bar k$、すなわち $3k-k=2k\equiv0\pmod4$。従って $k$ は偶数であり、$m>0$ なら最小は $k=2,m=6$ である。分母3だけでは足りない。
+$3\alpha=(3,\bar3)$ なので $3\alpha-\gamma=(0,\bar2)$。この差の位数は2であり、2倍を取ると $6\alpha=2\gamma$。
+
+最小性も確かめる。$m\alpha=k\gamma$ とすると自由成分から $m=3k$。捩れ成分の条件は $\bar m=\bar k$、すなわち
+
+$$
+3k-k=2k\equiv0\pmod4.
+$$
+
+従って $k$ は偶数であり、$m>0$ なら最小は $k=2,m=6$ である。分母3だけでは足りない。
 <!-- solution-end -->
 
 <a id="ex-hcp11-b2"></a>
@@ -412,7 +478,14 @@ $$
 
 最後の剰余類を $0\le c<4$ で表す。二つの標準形の差が $I$ に入るなら第一成分の差は2の倍数で絶対値が2未満、第二成分は3の倍数で絶対値が3未満。従って両差は零、生成元の係数 $k,l$ も零となり、第三成分も等しい。代表は一意。余核の元の数は $2\cdot3\cdot4=24$。
 
-(2) $m\alpha=k(2,0,\bar1)+l(0,3,\bar0)$ の第一・第二成分から $m=2k=3l$。よって $m$ は6の倍数、第三成分から $m-k\equiv0\pmod4$。$k=m/2$ なので $m/2\equiv0\pmod4$、すなわち $8\mid m$ が必要十分である。6と8の最小公倍数は24だから位数24。実際 $24\alpha=12(2,0,\bar1)+8(0,3,\bar0)$（第三成分は両辺とも零）。
+(2) $m\alpha=k(2,0,\bar1)+l(0,3,\bar0)$ の第一・第二成分から $m=2k=3l$。よって $m$ は6の倍数、第三成分から $m-k\equiv0\pmod4$。$k=m/2$ なので第三成分の条件は
+
+$$
+m-k=m/2\equiv0\pmod4
+\quad\Longleftrightarrow\quad 8\mid m.
+$$
+
+従って全成分の条件は $6\mid m$ かつ $8\mid m$ である。6と8の最小公倍数は24だから位数24。実際 $24\alpha=12(2,0,\bar1)+8(0,3,\bar0)$（第三成分は両辺とも零）。
 
 (3) 余核は非零なので整数全射ではない。他方24元の有限群なので[有理Hodge予想と整数余核の有限性](#prop-hcp11-rational-criterion)の群論部分に対応する有理全射性は成立する。第二生成元を除くと、どの像も第二座標が零であり、$e_2$ の剰余類はどの正整数倍も零にならない。余核は無限、かつ有理化後も第二座標が得られないので有理全射性も失敗する。
 <!-- solution-end -->
