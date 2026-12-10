@@ -1,0 +1,41 @@
+chapter: TOP4D2
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D1]
+forward_references: []
+concepts:
+  - id: top4d.integral-symmetric-form
+    name: "整数対称双線形形式"
+    kind: definition
+    introduction: formal
+    requires: [atop.four-dimensional-intersection-form]
+  - id: top4d.integral-congruence-invariants
+    name: "整数合同と不変量"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form, atop.integral-intersection-unimodularity, linear.sylvester-inertia-law]
+  - id: top4d.form-parity
+    name: "整数形式の偶奇"
+    kind: definition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form]
+  - id: top4d.even-diagonal-test
+    name: "偶形式の対角判定"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.form-parity]
+  - id: top4d.hyperbolic-form
+    name: "双曲形式"
+    kind: definition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form]
+  - id: top4d.e8-form
+    name: "E8形式"
+    kind: definition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form]
+  - id: top4d.e8-properties
+    name: "E8の偶単模性と符号数"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.e8-form, top4d.even-diagonal-test, atop.integral-intersection-unimodularity, top4d.manifold-signature]

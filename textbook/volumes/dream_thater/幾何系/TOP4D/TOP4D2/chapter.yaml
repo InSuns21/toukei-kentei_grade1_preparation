@@ -1,0 +1,26 @@
+id: TOP4D2
+title: "unimodular形式・偶奇・hyperbolic form・E8の具体計算"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D1]
+official_scope: []
+learning_objectives:
+  - 整数合同と実数合同を区別し単模性・行列式・符号数の保存を説明できる
+  - 自己交叉の偶奇を整数基底の対角成分から判定できる
+  - 双曲形式と対角形式を比較して整数合同でないことを説明できる
+  - E8形式の行列式と正定値性を具体計算から導き直和の不変量を計算できる
+definitions:
+  - { id: TOP4D2-DEF-01, name: "整数対称双線形形式" }
+  - { id: TOP4D2-DEF-02, name: "整数形式の偶奇" }
+  - { id: TOP4D2-DEF-03, name: "双曲形式" }
+  - { id: TOP4D2-DEF-04, name: "E8形式" }
+theorems:
+  - { id: TOP4D2-PROP-01, name: "整数合同と不変量" }
+  - { id: TOP4D2-PROP-02, name: "偶形式の対角判定" }
+  - { id: TOP4D2-PROP-03, name: "E8の偶単模性と符号数" }
+canonical_examples: [双曲形式, 対角形式, E8形式]
+problem_patterns: [TOP4D2-A1, TOP4D2-A2, TOP4D2-A3, TOP4D2-A4, TOP4D2-B1, TOP4D2-B2, TOP4D2-B3, TOP4D2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 2, review: 1 }
