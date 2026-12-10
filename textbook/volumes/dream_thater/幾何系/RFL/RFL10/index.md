@@ -381,7 +381,9 @@ $$
 $$
 v^{\mathsf T}A_jv=x_jc_1^2+y_jc_2^2+z_jc_3^2
 \ge -w_j\sum_i c_i^2=-w_j.
-$$もし $A_j/L_j\to B_\infty$ なら
+$$
+
+もし $A_j/L_j\to B_\infty$ なら
 
 $$
 v^{\mathsf T}B_\infty v
