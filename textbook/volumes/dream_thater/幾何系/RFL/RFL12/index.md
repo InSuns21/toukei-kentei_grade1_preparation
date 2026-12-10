@@ -6,7 +6,9 @@
 
 以下、境界のない連結 $n$ 次元多様体 ($n\ge2$) 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) $g(t)$ を考えます。曲率 $\mathrm{Rm}$ は前講と同じ4共変テンソルです。
 
-$\nabla$ は各時刻の Levi-Civita 接続、$\Delta$ は二階共変微分の計量縮約です。動く正規直交枠の時間微分を $D_t$、実関数の熱演算を $L=\partial_t-\Delta$ とします。
+$\nabla$ は各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による [テンソルの共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) です。一回作用するごとに共変添字が一つ増えます。$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の計量縮約で、繰り返す上下添字は $1,\ldots,n$ について和を取ります。
+
+固定座標で $\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間偏微分です。一方、$D_t$ は [Ricci フローに沿う正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) によって動く枠で成分を時間微分する演算です。Ricci 曲率を $H$ と書くと、枠の輸送は $de_i/dt=H^\sharp e_i$ で、$H^\sharp$ は計量で一添字を上げた作用素です。スカラー関数には枠の補正がないので、熱演算を $L=\partial_t-\Delta$ とします。$C_{n,m}$ は次元と微分階数にのみ依存する正の定数で、評価の途中で大きくして構いません。
 
 各階数の曲率微分とそのノルム二乗を
 
@@ -16,7 +18,13 @@ $$
 
 と書きます。ノルムはその時刻の正規直交枠で全成分の二乗和の平方根です。
 
-整数 $m\ge1$ に対し、熱方程式の解 $e^{-N^2t}\sin(Nx)$ の $m$ 階微分の振幅は $N^m e^{-N^2t}$ です。$N>0$ とすると、その対数の微分は $m/N-2Nt$ なので $N^2=m/(2t)$ で最大となり、振幅は $(m/(2et))^{m/2}$ 以下です。Ricci フローにも同じ時間指数が現れますが、非線形な曲率の積も制御しなければなりません。
+時刻 $t>0$ を固定し、整数 $m\ge1$ に対し、熱方程式の解 $e^{-N^2t}\sin(Nx)$ の $m$ 階微分の振幅は $N^m e^{-N^2t}$ です。$N>0$ を変数として、対数を微分します。
+
+$$
+\frac{d}{dN}\log(N^m e^{-N^2t})=\frac mN-2Nt.
+$$
+
+この導関数は $N^2=m/(2t)$ の前で正、後で負です。そこで振幅は最大値 $(m/(2et))^{m/2}$ 以下となります。Ricci フローにも同じ時間指数が現れますが、非線形な曲率の積も制御しなければなりません。
 
 ## 2. 高階曲率微分の発展
 
@@ -44,7 +52,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-以下 $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。例えば $H_i{}^b\nabla_b B_I$ は Ricci 曲率 $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
+以下 $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。例えば $B$ の共変添字の組を $I=(i_1,\ldots,i_k)$ とし、$H_i{}^b=g^{ba}H_{ia}$ と書きます。$H_i{}^b\nabla_b B_I$ は [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) によって $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
 
 [曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) より $(D_t-\Delta)B_0=B_0*B_0$ です。任意の $k$ 共変テンソル $B$ について、[前講の交換計算](../RFL11/index.md#prop-rfl11-norm-evolution) は
 
@@ -57,7 +65,14 @@ $$
 =\mathrm{Rm}*\nabla B+\nabla\mathrm{Rm}*B
 $$
 
-という構造を与えます。第一式は時間変分 $\partial_t\Gamma$ と $\nabla H$ が $\nabla\mathrm{Rm}$ の縮約であり、動く枠の微分添字には $H$ が作用するためです。第二式では $\nabla\Delta B-\Delta\nabla B$ を二回の微分交換に分け、一方は $\nabla B$ への曲率の作用、他方は曲率と $B$ の積の微分になります。
+という構造を与えます。ここで交換子は $[D_t,\nabla]B=D_t(\nabla B)-\nabla(D_tB)$ です。第一式では [Ricci フローにおける接続の変分公式](../RFL2/index.md#cor-rfl2-flow-variations) により、Christoffel 係数 $\Gamma^b_{ij}$ の時間変分は
+
+$$
+\partial_t\Gamma^b_{ij}
+=-g^{ba}(\nabla_i H_{ja}+\nabla_j H_{ia}-\nabla_a H_{ij}).
+$$
+
+従って $\partial_t\Gamma$ と $\nabla H$ は $\nabla\mathrm{Rm}$ の縮約の線形結合であり、動く枠の微分添字には $H$ が作用します。第二式では $\nabla\Delta B-\Delta\nabla B$ を二回の微分交換に分け、一方は $\nabla B$ への曲率の作用、他方は曲率と $B$ の積の微分になります。
 
 帰納仮定を
 
@@ -91,7 +106,7 @@ $$
 
 ## 3. 低階を既知として一階上へ進む
 
-曲率上界を $0<k\le1$ とする領域で $u_j=U_j/k^2$ と置きます。これにより小さい曲率上界に比例する導関数評価を保持できます。低階の $u_j$ が一定の上界を持つ領域で、高階の $u_m$ を抑えます。
+曲率上界を時空間で一定の定数 $0<k\le1$ とする領域で $u_j=U_j/k^2$ と置きます。これにより小さい曲率上界に比例する導関数評価を保持できます。低階の $u_j$ が一定の上界を持つ領域で、高階の $u_m$ を抑えます。
 
 <a id="lem-rfl12-higher-product"></a>
 
@@ -132,7 +147,20 @@ $$
 
 $m=1$ では内側の和は空であり、同じ上界を使えます。
 
-計量両立性によって $|\nabla u_j|\le2\sqrt{u_j u_{j+1}}$ です。積の熱演算は
+[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) から、各正規直交方向 $e_a$ で
+
+$$
+\nabla_a u_j=2k^{-2}\langle \nabla_a B_j,B_j\rangle.
+$$
+
+内積をノルムの積で抑えて $a$ について二乗和を取ると
+
+$$
+|\nabla u_j|^2\le4k^{-4}|B_j|^2|B_{j+1}|^2
+=4u_j u_{j+1}.
+$$
+
+従って $|\nabla u_j|\le2\sqrt{u_j u_{j+1}}$ です。積の熱演算は
 
 $$
 LF=(A+u_{m-1})Lu_m+u_mLu_{m-1}
@@ -172,7 +200,7 @@ $A\le A+u_{m-1}\le A+b$ なので $u_m^2\ge F^2/(A+b)^2$ です。従って $c=(
 
 ## 4. 完備な多様体で最大値を取る
 
-ここで完備とは各時刻の Riemann 距離に関して Cauchy 列が収束することです。閉多様体での最大値の存在をそのまま非コンパクトな場合に使うことはできません。例えば実直線上の $x^2/(1+x^2)$ は上限1を持ちますが最大値を取りません。そこで距離球で空間を制限します。
+各時刻の [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance) を $d_t$ と書きます。ここで [距離完備性](../../GEO/GEO15/index.md#def-geo15-metric-complete) とは各時刻を固定した距離に関して Cauchy 列が多様体内の点へ収束することです。閉多様体での最大値の存在をそのまま非コンパクトな場合に使うことはできません。例えば実直線上の $x^2/(1+x^2)$ は上限1を持ちますが最大値を取りません。そこで距離球で空間を制限します。
 
 <a id="lem-rfl12-compact-balls"></a>
 
@@ -197,9 +225,17 @@ $$
 g(t)\ge g(t_0)/2
 $$
 
-が成立します。中心から $Q$ の外へ至る曲線の最初の境界到達までの部分は $g(t_0)$ 長が $2r$ 以上です。
+が成立します。この不等式は $Q$ 上の全ての接ベクトル $v$ について $g(t)(v,v)\ge g(t_0)(v,v)/2$ という意味です。実際、$g(t_0)$ で単位長の接ベクトル全体はコンパクトな $Q$ 上でコンパクトであり、そこで $g(t)(v,v)$ は $t=t_0$ で1です。連続性により一様に $1/2$ 以上となり、任意の $v$ へは二次の斉次性で戻せます。
 
-その部分の $g(t)$ 長は $\sqrt2 r$ 以上です。従って時刻 $t$ の距離が $r$ 以下の点は $Q$ に含まれます。
+中心から $Q$ の外へ至る曲線 $\gamma$ の最初の境界到達までの部分は $g(t_0)$ 長が $2r$ 以上です。曲線パラメータを $v$ として速度 $d\gamma/dv$ に計量比較を適用し、[曲線長の定義](../../GEO/GEO12/index.md#def-geo12-length-energy) に従ってその部分の長さを積分すると
+
+$$
+\int|\gamma'(v)|_{g(t)}\,dv
+\ge\frac1{\sqrt2}\int|\gamma'(v)|_{g(t_0)}\,dv
+\ge\sqrt2 r.
+$$
+
+ここでプライムは曲線パラメータの微分であり、計量の時刻 $t$ は固定しています。従って時刻 $t$ の距離が $r$ 以下の点は $Q$ に含まれます。
 
 このような時刻近傍が $[a,b]$ を覆います。有限部分被覆に対応する有限個の $Q$ の和集合を取ればコンパクト包含が成立します。
 
@@ -211,10 +247,10 @@ $$
 (1-\epsilon)g(t_0)\le g(t)\le(1+\epsilon)g(t_0)
 $$
 
-が成立します。$t_0$ での最短測地線を $t$ で測れば $d_t(p,x_0)\le\sqrt{1+\epsilon}\,d_{t_0}(p,x_0)<r$（十分近い $t$）です。$t$ での最短測地線は途中で $Q$ の外へ出ると長さが $\sqrt2 r>r$ となるため $Q$ 内にあります。その曲線を $t_0$ で測れば $d_t(p,x_0)\ge\sqrt{1-\epsilon}\,d_{t_0}(p,x_0)$ です。両側から挟み、三角不等式で $x$ の変化も合わせると連続性を得ます。
+が成立します。[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) で得る $t_0$ での最短測地線を $t$ で測れば $d_t(p,x_0)\le\sqrt{1+\epsilon}\,d_{t_0}(p,x_0)<r$（十分近い $t$）です。$t$ での最短測地線は途中で $Q$ の外へ出ると長さが $\sqrt2 r>r$ となるため $Q$ 内にあります。その曲線を $t_0$ で測れば $d_t(p,x_0)\ge\sqrt{1-\epsilon}\,d_{t_0}(p,x_0)$ です。両側から挟み、三角不等式で $x$ の変化も合わせると連続性を得ます。
 <!-- proof-end -->
 
-例えば静止した Euclid 空間では全時刻の閉球が同じコンパクト球です。逆に開区間 $(0,1)$ の Euclid 計量では中心 $1/2$ の半径1の距離球が全区間となり、空間内のコンパクト集合に含めることはできません。完備性を落とすとこの最大値確保の機構が失われます。
+例えば静止した Euclid 空間では $d_t(p,x)=|x-p|$ です。Cauchy 列は Euclid 空間内に収束するので各時刻で完備であり、全時刻の閉球は同じ閉有界球です。逆に開区間 $(0,1)$ の Euclid 計量では $1/(j+2)$（$j\ge1$）が Cauchy 列ですが、その極限0は区間に属しません。中心 $1/2$ の半径1の距離球が全区間となり、この列は区間内で収束する部分列を持たないので、空間内のコンパクト集合に含めることはできません。完備性を落とすとこの最大値確保の機構が失われます。
 
 ## 5. 時間と空間を狭める帰納法
 
@@ -244,7 +280,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず $0\le s\le1$、$d_s(p,x)<1$ で $|\mathrm{Rm}|\le k\le1$ ($k>0$) とします。$u_j=|\nabla^j\mathrm{Rm}|^2/k^2$ と置きます。整数 $j\ge0$ に対して
+まず $s$ をフローの時刻とし、$0\le s\le1$、$d_s(p,x)<1$ で $|\mathrm{Rm}|\le k\le1$ ($k>0$) とします。$u_j=|\nabla^j\mathrm{Rm}|^2/k^2$ と置きます。整数 $j\ge0$ に対して
 
 $$
 a_j=1-2^{-j},\qquad R_j=\tfrac12+2^{-j-1}
@@ -254,7 +290,14 @@ $$
 
 全ての $0\le i\le j$ に対して $s\in[a_j,1]$、$d_s(p,x)<R_j$ で $u_i\le b_j$ となる次元・階数定数 $b_j\ge1$ を帰納的に作ります。$j=0$ は $u_0\le1$ です。$j=m-1$ まで成立するとし、$a=a_{m-1}$、$R=R_{m-1}$、$R'=R_m$、$b=b_{m-1}$ とします。
 
-まず [前講の切り落とし関数](../RFL11/index.md#def-rfl11-local-cutoff) を構成します。$\psi(z)$ を $z\le0$ で1、$z\ge1$ で0、その間で $1-10z^3+15z^4-6z^5$ とし、$\chi=\psi^2$ とします。$\psi'=-30z^2(1-z)^2$、$\psi''=-60z(1-z)(1-2z)$ なので端点で二階まで連続です。$0\le\chi\le1$、$\chi'\le0$、$\chi''$ は有界で $\chi>0$ の所で $(\chi')^2/\chi=4(\psi')^2$ は有界です。
+まず [前講の切り落とし関数](../RFL11/index.md#def-rfl11-local-cutoff) を構成します。$\psi(z)$ を $z\le0$ で1、$z\ge1$ で0、その間で $1-10z^3+15z^4-6z^5$ とし、$\chi=\psi^2$ とします。プライムは引数 $z$ による常微分です。$0<z<1$ では
+
+$$
+\psi'=-30z^2(1-z)^2,\qquad
+\psi''=-60z(1-z)(1-2z).
+$$
+
+端点で値はそれぞれ1と0、両方の導関数は0となるため、外側の定数関数と二階まで連続に接続します。$0\le\chi\le1$、$\chi'\le0$、$\chi''$ は有界で $\chi>0$ の所で $(\chi')^2/\chi=4(\psi')^2$ は有界です。
 
 $$
 \phi(x,s)=\chi\left(\frac{d_s(p,x)-R'}{R-R'}\right).
@@ -266,13 +309,20 @@ $R'\le\ell=d_s(p,x)<R$ では完備性と [Hopf--Rinow の定理](../../GEO/GEO1
 
 [動く距離の滑らかな上側評価](../RFL11/index.md#lem-rfl11-distance-support) の証明は、一本の最短測地線の固定時刻での指数写像とエネルギー変分だけを使っています。閉多様体という前提のうち最短測地線の存在がここでも満たされるので、同じ曲線族を選べます。
 
-長さ $\ell$ の単位速最短測地線 $\gamma$ に沿う平行枠 $E_i$ を用い、終点座標 $z_i$ に対して曲線を
+接点の時刻を $s_0$、点を $q$ と書きます。長さ $\ell$ の単位速最短測地線 $\gamma:[0,\ell]\to M$ に沿い、$g(s_0)$ で $E_1=\gamma'$ とする [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) の正規直交枠 $E_i$ を取ります。終点は $g(s_0)$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) $x=\exp_q(\sum_i z_i E_i(\ell))$ で表示し、曲線パラメータ $v$ に対して曲線を
 
 $$
 \gamma_z(v)=\exp_{\gamma(v)}\left(\frac v\ell\sum_i z_i E_i(v)\right)
 $$
 
-と変形します。固定時刻の指数写像で作るこの曲線の時間依存エネルギー $\mathcal E$ から $\rho=\sqrt{2\ell\mathcal E}$ を取れば距離以上で接点では等号です。
+と変形します。指数写像は $g(s_0)$ で固定し、$v$ による速度を使って
+
+$$
+\mathcal E(z,s)=\frac12\int_0^\ell|\partial_v\gamma_z(v)|_{g(s)}^2\,dv,
+\qquad \rho(x,s)=\sqrt{2\ell\mathcal E(z,s)}
+$$
+
+と置きます。[前講のエネルギーによる距離上界](../RFL11/index.md#lem-rfl11-distance-support) と同じく、曲線長の二乗は $2\ell\mathcal E$ 以下であり、基準の単位速最短測地線では $\mathcal E(0,s_0)=\ell/2$ です。従って $\rho\ge d_s(p,x)$、接点では等号です。ここで $\partial_s$ は曲線を固定して計量を微分し、空間微分は $s=s_0$ を固定して終点座標 $z_i$ を動かします。
 
 前講で行ったエネルギーの一階・二階微分の計算は曲線のコンパクトな像の近傍で成立し、
 
@@ -284,7 +334,15 @@ $$
 
 を与えます。これは切断点でも成立する上側支持関数です。$R'\ge1/2$、$R\le1$、$k\le1$ より $L\rho\ge-C_n$ です。
 
-$\phi_{\rm loc}=\chi((\rho-R')/(R-R'))$ は減少関数による合成なので下側支持関数です。$\delta=R-R'>0$ と書けば接点で
+$\phi_{\rm loc}=\chi((\rho-R')/(R-R'))$ は減少関数による合成なので下側支持関数です。$\delta=R-R'>0$、$\eta=(\rho-R')/\delta$ と書きます。連鎖律で $\partial_s\phi_{\rm loc}=\chi'(\eta)\partial_s\rho/\delta$ となり、空間勾配は $\chi'(\eta)\nabla\rho/\delta$ です。さらに空間微分をもう一度取って縮約すると
+
+$$
+\Delta\phi_{\rm loc}
+=\frac{\chi''(\eta)}{\delta^2}|\nabla\rho|^2
++\frac{\chi'(\eta)}{\delta}\Delta\rho.
+$$
+
+従って接点で
 
 $$
 \frac{|\nabla\phi_{\rm loc}|^2}{\phi_{\rm loc}}
@@ -298,11 +356,24 @@ L\phi_{\rm loc}
 \le C_n(\delta^{-1}+\delta^{-2}).
 $$
 
-内側の一定領域では微分は0です。従って正の各点で両上界を満たす定数 $D$ を $n,m$ のみから選べます。
+内側の一定領域では微分は0です。これで [切り落とし関数の定義](../RFL11/index.md#def-rfl11-local-cutoff) の条件が全て確認できました。連続性と値域は $\phi$ の構成から従い、正の各点では近傍で元の関数以下かつ接点で等しい支持関数があり、空間二階・時間一階の微分条件を満たします。両上界を満たす定数 $D$ は $n,m$ のみから選べます。
 
 [高階 Bernstein 積の不等式](#lem-rfl12-higher-product) を $u_0,\ldots,u_{m-1}\le b$ の領域 $\phi>0$ に適用します。$F=(32b+u_{m-1})u_m$ は全多様体で定義され、ここでは $LF\le-cF^2+C$ です。$J=(s-a)\phi F$ を $[a,1]$ 上で考えます。コンパクトな台の外では0なので、正の最大値が存在すれば $(q,\tau)$ に達します。その点では $\tau>a$、$\phi>0$、$F>0$ です。下側支持関数に置き換えた $J_{\rm loc}$ も同じ点で局所最大値を取ります。
 
-以下はその接点での計算で $\phi_{\rm loc}$ を $\phi$ と略記します。$h=\tau-a>0$ とすると、空間勾配は0なので $\nabla F=-F\nabla\phi/\phi$ です。時間の左微分は非負、空間 Laplace 作用素は非正であり、
+以下はその接点での計算で $\phi_{\rm loc}$ を $\phi$ と略記します。$h=\tau-a>0$ とすると、空間勾配は
+
+$$
+0=\nabla J_{\rm loc}=h(\phi\nabla F+F\nabla\phi)
+$$
+
+なので、$h,\phi>0$ を使って $\nabla F=-F\nabla\phi/\phi$ です。時間の左微分は非負、空間 Laplace 作用素は非正です。従って交差項は
+
+$$
+-2h\langle\nabla\phi,\nabla F\rangle
+=2hF|\nabla\phi|^2/\phi\le2hDF
+$$
+
+となり、
 
 $$
 \begin{aligned}
@@ -328,16 +399,16 @@ $$
 従って正の二次方程式の根から
 
 $$
-J\le H=\frac{1+3D+\sqrt{(1+3D)^2+4cC}}{2c}.
+J\le H_*=\frac{1+3D+\sqrt{(1+3D)^2+4cC}}{2c}.
 $$
 
 最大値が0なら同じ上界が成立します。$s\ge a_m$、$d_s\le R'$ で $\phi=1$、$s-a\ge a_m-a=2^{-m}$ なので
 
 $$
-u_m\le F/(32b)\le 2^m H/(32b).
+u_m\le F/(32b)\le 2^m H_* /(32b).
 $$
 
-$b_m=\max(b,2^mH/(32b))$ とすれば帰納が閉じます。特に $s=1$、距離 $1/2$ 以下で $|\nabla^m\mathrm{Rm}|\le\sqrt{b_m}k$ です。
+$b_m=\max(b,2^mH_* /(32b))$ とすれば帰納が閉じます。特に $s=1$、距離 $1/2$ 以下で $|\nabla^m\mathrm{Rm}|\le\sqrt{b_m}k$ です。
 
 一般の場合、評価したい時刻を $t>0$ として $\lambda=1/t+K+r^{-2}$ と置きます。$\lambda^{-1}\le t$ なので新しい流れ
 
@@ -345,7 +416,7 @@ $$
 \widehat g(s)=\lambda g(t-\lambda^{-1}+s/\lambda),\quad 0\le s\le1
 $$
 
-が定義できます。[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によりこれも Ricci フローで、距離は $\sqrt\lambda$ 倍、曲率ノルムは $\lambda^{-1}$ 倍です。元の半径 $r$ は $\sqrt\lambda r\ge1$ になるため半径1の球で上界 $k=K/\lambda\in(0,1]$ が成立します。
+が定義できます。ハットは新しい計量で測る量を表します。元の時刻を $t'=t-\lambda^{-1}+s/\lambda$ と書けば $dt'/ds=1/\lambda$ なので $\partial_s\widehat g=\partial_{t'}g$ です。[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によりこれも Ricci フローで、距離は $\sqrt\lambda$ 倍、曲率ノルムは $\lambda^{-1}$ 倍です。元の半径 $r$ は $\sqrt\lambda r\ge1$ になるため半径1の球で上界 $k=K/\lambda\in(0,1]$ が成立します。
 
 ただし正規化評価の内球半径 $1/2$ が元の半径 $r/2$ を覆うとは限りません。任意の目標点 $x$ ($d_t(p,x)\le r/2$) を評価するため、中心は $p$ のまま、正規化した半径 $\widehat r=\sqrt\lambda r\ge1$ に対して上の帰納を半径 $R_j\widehat r$ で実行します。距離の上側評価での時間下界に $\ell$ が現れるので、切り落としの幅も $\delta\widehat r$ へ変えます。実際 $R'\widehat r\le\ell\le R\widehat r$ で
 
@@ -360,7 +431,7 @@ $$
 
 勾配商も $C\delta^{-2}\widehat r^{-2}$ 以下です。従って $\widehat r\ge1$ から同じ $n,m$ のみの定数 $D$ が使えます。帰納はそのまま成立し、$\widehat d_1(p,x)\le\widehat r/2$ の全ての点で $|\widehat\nabla^m\widehat{\mathrm{Rm}}|\le C_{n,m}k$ です。
 
-定数倍計量では接続が不変であり、$4+m$ 共変テンソルの $\nabla^m\mathrm{Rm}$ の成分は $\lambda$ 倍です。ノルム二乗には逆計量が $4+m$ 個あるため倍率は $\lambda^2\lambda^{-(4+m)}=\lambda^{-2-m}$ です。よって
+固定した元の時刻 $t$ で [曲率と曲率導関数の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を適用します。正の定数倍は距離を一定倍率で変えるだけなので完備性を保ちます。定数倍計量では接続が不変であり、$4+m$ 共変テンソルの $\nabla^m\mathrm{Rm}$ の成分は $\lambda$ 倍です。ノルム二乗には逆計量が $4+m$ 個あるため倍率は $\lambda^2\lambda^{-(4+m)}=\lambda^{-2-m}$ です。よって
 
 $$
 |\nabla^m\mathrm{Rm}(x,t)|
@@ -402,7 +473,7 @@ $$
 点 $x$ を中心に任意の半径 $r$ を選び、[Shi の高階局所導関数評価](#thm-rfl12-shi-local-higher) を適用します。曲率上界は球内で全時刻成立し、中心点は距離0なので評価対象です。定数は $r$ に依存しないため $r\to\infty$ とすると第一式です。$Kt\le1$ なら $K\le1/t$ なので $(1/t+K)^{m/2}\le 2^{m/2}t^{-m/2}$ です。定数に $2^{m/2}$ を吸収します。
 <!-- proof-end -->
 
-定曲率解では $\mathrm{Rm}$ が空間的に一定の係数と計量の積で表され、$\nabla g=0$ なので全ての正階微分が0です。上界は等号を要求しません。曲率が全領域で0の場合も全導関数が0であり、$K>0$ として割る操作は必要ありません。
+定曲率解では [定曲率空間の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) により $\mathrm{Rm}$ が空間的に一定の係数と計量の積で表され、$\nabla g=0$ なので全ての正階微分が0です。上界は等号を要求しません。曲率が全領域で0の場合も全導関数が0であり、$K>0$ として割る操作は必要ありません。
 
 ## 7. 演習
 
@@ -414,7 +485,7 @@ $$
 $t>0$ で $N^4e^{-N^2t}$ ($N>0$) の最大値を求めよ。
 
 <!-- solution-start -->
-対数を取ると $4\log N-N^2t$、微分は $4/N-2Nt$ です。$N^2=2/t$ を境に正から負に変わり、両端では元の関数は0に収束するのでここが最大です。代入して $(2/t)^2e^{-2}=4/(e^2t^2)$。四階の時間指数は $-4/2=-2$ です。
+$t>0$ を固定して $N$ について微分します。対数を取ると $4\log N-N^2t$ であり、その導関数は $4/N-2Nt$ です。$N^2=2/t$ を境に正から負に変わり、両端では元の関数は0に収束するのでここが最大です。代入して $(2/t)^2e^{-2}=4/(e^2t^2)$。四階の時間指数は $-4/2=-2$ です。
 <!-- solution-end -->
 
 <a id="ex-rfl12-a02"></a>
@@ -443,7 +514,7 @@ $$
 計量を4倍するとき四階曲率微分のノルムとノルム二乗は何倍か。
 
 <!-- solution-start -->
-[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) で接続は不変、曲率の4共変成分は4倍なので四階微分も成分は4倍です。8共変テンソルのノルム二乗は逆計量8個で縮約するため $4^2 4^{-8}=4^{-6}=1/4096$ 倍。ノルムはその平方根 $1/64$ 倍です。
+固定時刻で [曲率と曲率導関数の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を適用します。接続は不変、曲率の4共変成分は4倍なので四階微分も成分は4倍です。8共変テンソルのノルム二乗は逆計量8個で縮約するため $4^2 4^{-8}=4^{-6}=1/4096$ 倍。ノルムはその平方根 $1/64$ 倍です。
 <!-- solution-end -->
 
 <a id="ex-rfl12-a04"></a>
@@ -475,7 +546,7 @@ $$
 $u_0,u_1\le3$、$F=(96+u_1)u_2$ とする。勾配交差項を $96u_3+u_2^2/2$ 以下に抑え、$u_3$ と $u_2^2$ の残る係数を求めよ。
 
 <!-- solution-start -->
-計量両立性から $|\nabla u_1|\le2\sqrt{u_1u_2}$、$|\nabla u_2|\le2\sqrt{u_2u_3}$ です。従って交差項は高々 $8\sqrt3 u_2\sqrt{u_3}$。非負な平方
+第3節の [高階 Bernstein 積の不等式](#lem-rfl12-higher-product) の証明と同じ計量両立性の計算から $|\nabla u_1|\le2\sqrt{u_1u_2}$、$|\nabla u_2|\le2\sqrt{u_2u_3}$ です。従って交差項は高々 $8\sqrt3 u_2\sqrt{u_3}$。非負な平方
 
 $$
 (\sqrt{96}\sqrt{u_3}-4\sqrt3 u_2/\sqrt{96})^2
@@ -492,7 +563,7 @@ $$
 $LF\le-2F^2+5$、切り落とし関数の二つの微分上界は $D=1$ とする。経過時間 $h\in[0,1]$ で $J=h\phi F$ の正の最大値の上界を求めよ。
 
 <!-- solution-start -->
-最大点では $\nabla F=-F\nabla\phi/\phi$ なので交差項は $2hF|\nabla\phi|^2/\phi\le2hF$。$L\phi$ の項は $hF$ 以下です。よって
+[Shi の高階局所導関数評価](#thm-rfl12-shi-local-higher) の証明と同じく、正の最大点では $h,\phi,F>0$ で、$0=h(\phi\nabla F+F\nabla\phi)$ です。よって $\nabla F=-F\nabla\phi/\phi$ なので交差項は $2hF|\nabla\phi|^2/\phi\le2hF$。$L\phi$ の項は $hF$ 以下です。よって
 
 $$
 0\le\phi F+h\phi(-2F^2+5)+3hF.
