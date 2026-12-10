@@ -62,7 +62,13 @@ $$
 
 よって有理数体上で非特異です。[最小判別式による良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) により、11以外では良い還元、11では判別式指数5が12未満なのでこの整モデルは局所最小です。
 
-11での還元を $h(x,y)=y^2+y-x^3+x^2+10x+20=0$ と書きます。[幾何学的非特異性の判定](../../EC/EC1/index.md#def-ec1-geometrically-smooth) に従い、有限座標で $h=h_x=h_y=0$ を調べます。偏微分は $h_x=-3x^2+2x+10$、$h_y=2y+1$ です。法11で $y=5$、$x=3,5$ が偏微分の零点候補ですが、元の方程式を満たすのは $(5,5)$ だけです。無限遠点は一般Weierstrass模型で非特異です。
+11での還元を $h(x,y)=y^2+y-x^3+x^2+10x+20=0$ と書きます。[幾何学的非特異性の判定](../../EC/EC1/index.md#def-ec1-geometrically-smooth) に従い、有限座標で $h=h_x=h_y=0$ を調べます。ここで $h_x=\partial h/\partial x$ は $y$ を固定した形式偏微分、$h_y=\partial h/\partial y$ は $x$ を固定した形式偏微分です。
+
+$$
+h_x=-3x^2+2x+10,\qquad h_y=2y+1.
+$$
+
+法11で $y=5$、$x=3,5$ が偏微分の零点候補ですが、元の方程式を満たすのは $(5,5)$ だけです。無限遠点は一般Weierstrass模型で非特異です。
 
 $x=5+u,\ y=5+v$ と置くと、法11で定数項・一次項が消え、
 
@@ -94,7 +100,7 @@ $$
 
 ## 2. Gamma因子と反転の符号
 
-[MF8のModularity Theorem](../../MF/MF8/index.md#thm-mf8-modularity) を外部大定理として用います。すなわち $E$ には導手 $N$ をレベルとする重さ2・自明指標・有理係数の正規化newform $f$ が対応し、その全局所因子が一致します。ここで [正規化newform](../../MF/MF7/index.md#thm-mf7-newform) とは、低いレベルに由来する旧空間を除いた新空間の同時Hecke固有形式で、第一Fourier係数を1としたものです。$\tau$ は上半平面の変数、$a_n$ はFourier係数です。素数添字の $a_p$ は対応する曲線の局所係数と一致します。
+[正規化newform](../../MF/MF7/index.md#thm-mf7-newform) とは、低いレベルに由来する旧空間を除いた新空間の同時Hecke固有形式で、第一Fourier係数を1としたものです。[MF8のModularity Theorem](../../MF/MF8/index.md#thm-mf8-modularity) を外部大定理として用います。すなわち $E$ には導手 $N$ をレベルとする重さ2・自明指標・有理係数の正規化newform $f$ が対応し、その全局所因子が一致します。$\tau$ は上半平面の変数、$a_n$ はFourier係数です。素数添字の $a_p$ は対応する曲線の局所係数と一致します。
 
 $$
 f(\tau)=\sum_{n\ge1}a_n e^{2\pi in\tau},
@@ -144,7 +150,7 @@ $$
 
 絶対収束する固定の $\sigma_0>2$ を選びます。$\sigma\ge\sigma_0$ では各項の絶対値は $|d_n|(m/n)^{\sigma_0}$ 以下であり、この和は有限です。各 $n>m$ で $(m/n)^\sigma\to0$ なので、和の極限も零です。従って $d_m=0$ となり矛盾します。係数が全て一致するので $g=-w_E f$ です。
 
-逆にFricke変換が $\varepsilon f$ であれば、MF6の関数等式から $w_E=-\varepsilon$ となります。完成L関数が恒等的に零ではないため、この符号は一意です。
+逆にFricke変換が $\varepsilon f$（$\varepsilon$ は固有値）であれば、[MF6の関数等式](../../MF/MF6/index.md#thm-mf6-functional-equation) から $w_E=-\varepsilon$ となります。完成L関数が恒等的に零ではないため、この符号は一意です。
 
 ### 導手11の例
 
@@ -203,7 +209,7 @@ $$
 \Lambda(E,s)=N^{s/2}\int_0^\infty f(iy)y^{s-1}\,dy.
 $$
 
-$t=\sqrt N\,y$ は正の実数上の可逆な変換で、逆写像は $y=t/\sqrt N$ です。置換積分のJacobian（ここでは一変数の導関数）が $dy/dt=1/\sqrt N>0$ なので、積分の測度の因子を $dy=dt/\sqrt N$ と記します。従って
+$t=\sqrt N\,y$ は正の実数上の可逆な変換で、逆写像は $y=t/\sqrt N$ です。置換積分のJacobian（ここでは一変数の導関数）が $dy/dt=1/\sqrt N>0$ なので、積分の変数変換を $dy=dt/\sqrt N$ と記します。従って
 
 $$
 N^{s/2}y^{s-1}dy
