@@ -10,14 +10,14 @@
 
 ## 1. 場を動かすことと、距離を決める場を動かすこと
 
-同じ計量 $g$ を使う二つの理論を比べます。計量は各接空間の[Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)で、座標基底 $\partial/\partial x^\mu$ における成分 $g_{\mu\nu}$ は対称で非退化です。$g^{\mu\nu}$ はその逆行列の成分で、$g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu$（Kroneckerのデルタ）を満たします。$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分、$x^0=t$、$d^4x=dx^0dx^1dx^2dx^3$ です。[Lorentz体積密度](../../GR/GR10/index.md#def-gr10-lorentz-density)により座標積分には $\sqrt{-\det g}\,d^4x$ を用います。実数値のスカラー場 $\phi$ の作用を、計量が既に指定された領域 $U$ 上で
+同じ計量 $g$ を使う二つの理論を比べます。計量は各接空間の[Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)で、座標基底 $\partial/\partial x^\mu$ における成分 $g_{\mu\nu}$ は対称で非退化です。$g^{\mu\nu}$ はその逆行列の成分で、$g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu$（Kroneckerのデルタ）を満たします。$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分、$x^0=t$、$d^4x=dx^0dx^1dx^2dx^3$ です。[Lorentz体積密度](../../GR/GR10/index.md#def-gr10-lorentz-density)により座標積分には $\sqrt{-\det g}\,d^4x$ を用います。実数値のスカラー場 $\phi$ の作用を、計量が既に指定された領域 $U$ 上で（$m\ge0$ は質量）
 
 $$
 S_m[\phi;g]=-\frac12\int_U\sqrt{-\det g}
 (g^{\mu\nu}\partial_\mu\phi\,\partial_\nu\phi+m^2\phi^2)\,d^4x
 $$
 
-とします。$m\ge0$ は質量です。セミコロンは、この変分問題では $g$ を動かさないことを表します。これに対し重力と物質の全作用では $g$ も変分します。何が背景なのかは、計量が曲がっているかではなく、**力学変数として変分するか**で判断します。
+とします。セミコロンは、この変分問題では $g$ を動かさないことを表します。これに対し重力と物質の全作用では $g$ も変分します。何が背景なのかは、計量が曲がっているかではなく、**力学変数として変分するか**で判断します。
 
 <a id="def-aqg1-metric-role"></a>
 
@@ -89,7 +89,7 @@ $$
 \delta g^{\mu\nu}=-g^{\mu\alpha}g^{\nu\beta}\delta g_{\alpha\beta}.
 $$
 
-非退化性からこの対応は対称な変分間で可逆で、台も保たれます。$G_{\mu\nu}$ を[Einsteinテンソル](../../GR/GR7/index.md#def-gr7-einstein-tensor)とします。[Hilbert応力テンソル](../../GR/GR9/index.md#def-gr9-hilbert-stress)を の定義で、$\phi$ を固定した変分の係数密度 $\delta S_m/\delta g^{\mu\nu}$ を用いると $T_{\mu\nu}=-2(\delta S_m/\delta g^{\mu\nu})/\sqrt{-\det g}$ です。従って
+非退化性からこの対応は対称な変分間で可逆で、台も保たれます。$G_{\mu\nu}$ を[Einsteinテンソル](../../GR/GR7/index.md#def-gr7-einstein-tensor)とします。[Hilbert応力テンソル](../../GR/GR9/index.md#def-gr9-hilbert-stress)の定義で、$\phi$ を固定した変分の係数密度 $\delta S_m/\delta g^{\mu\nu}$ を用いると $T_{\mu\nu}=-2(\delta S_m/\delta g^{\mu\nu})/\sqrt{-\det g}$ です。従って
 
 $$
 \delta_g S_{\mathrm{tot}}=\int_U\sqrt{-\det g}
@@ -135,7 +135,7 @@ g_{\mu\nu}=\eta_{\mu\nu}+\kappa h_{\mu\nu},\qquad
 [\kappa]=-1,\quad [h_{\mu\nu}]=1
 $$
 
-と書きます。$h$ は対称なテンソル場です。無次元の成分 $\kappa h$ が十分小さい範囲での場の次数の展開です。微分された場も場の因子一つとして数えますが、成分が小さいことだけでは微分の大きさは制御されません。ここでの $\kappa$ はGR12でEinstein方程式の係数に使った記号とは異なり、$\kappa^2/4=8\pi G_N$ です。これは座標・ゲージの選択を含む表示であり、$h$ の各成分を独立な物理観測量とする宣言ではありません。
+と書きます。$h$ は対称なテンソル場です。無次元の成分 $\kappa h$ が十分小さい範囲での場の次数の展開です。微分された場も場の因子一つとして数えますが、成分が小さいことだけでは微分の大きさは制御されません。ここでの $\kappa$ はGR12でEinstein方程式の係数に使った記号とは異なり、$\kappa^2/4=8\pi G_N$ です。これは座標・[ゲージ同値性](../../GR/GR21/index.md#def-gr21-gauge-equivalence)に関わる座標表示であり、$h$ の各成分を独立な物理観測量とする宣言ではありません。
 
 ## 3. 自己相互作用の質量次元
 
@@ -206,7 +206,7 @@ $$
 
 具体的に二次項は $(\partial h)^2$、三次項は $\kappa h(\partial h)^2$、四次項は $\kappa^2 h^2(\partial h)^2$ という次数を持ちます。
 
-二次項の規格化を別に検算します。[線形化Einsteinテンソル](../../GR/GR21/index.md#prop-gr21-linear-einstein)を、$h_{0\mu}=0$、空間の跡 $\sum_i h_{ii}=0$、発散 $\sum_i\partial_i h_{ij}=0$ を満たす $h$ に適用します。背景の波動演算子を $\Box=\eta^{\mu\nu}\partial_\mu\partial_\nu$ とすると、$\partial^\mu=\eta^{\mu\nu}\partial_\nu$、空間添字 $i,j$ は1から3までとします。GR21の計量摂動はここでは $\kappa h_{\mu\nu}$ に対応します。時間成分が零なので $\eta^{\mu\nu}h_{\mu\nu}=0$、$\partial_\mu h^\mu{}_\nu=0$ となり、一次式の跡と発散の微分項は全て零です。従って残る一次項は
+二次項の規格化を別に検算します。[線形化Einsteinテンソル](../../GR/GR21/index.md#prop-gr21-linear-einstein)を、空間添字 $i,j=1,2,3$ として $h_{0\mu}=0$、空間の跡 $\sum_i h_{ii}=0$、発散 $\sum_i\partial_i h_{ij}=0$ を満たす $h$ に適用します。背景の波動演算子を $\Box=\eta^{\mu\nu}\partial_\mu\partial_\nu$ とし、$\partial^\mu=\eta^{\mu\nu}\partial_\nu$ と書きます。GR21の計量摂動はここでは $\kappa h_{\mu\nu}$ に対応します。時間成分が零なので $\eta^{\mu\nu}h_{\mu\nu}=0$、$\partial_\mu h^\mu{}_\nu=0$ となり、一次式の跡と発散の微分項は全て零です。従って残る一次項は
 
 $$
 G^{(1)}_{ij}=-\frac{\kappa}{2}\Box h_{ij}.
@@ -282,7 +282,7 @@ $$
 4L-2(V+L-1)+2V=2L+2
 $$
 
-を得ます。この評価は全てのループ運動量を一様に大きくする領域の数え上げです。部分図の運動量だけが大きくなる領域には別の評価が必要です。
+を得ます。この評価は全てのループ運動量を一様に大きくし、全内部運動量も同じ尺度で増える領域の数え上げです。部分図の運動量だけが大きくなる領域には別の評価が必要です。
 <!-- proof-end -->
 
 例えば三次頂点二つを内線二本で結ぶ一ループ二点図なら、$V=2,I=2,L=1$ で $D=4-4+4=4$ です。頂点を二つ、内線を三本持つ二ループの真空図なら $L=2$ で $D=8-6+4=6$ となります。各頂点の三本の線が全て内部で結ばれるので外線はありません。
@@ -393,7 +393,9 @@ $$
 
 $$
 0=-[G_N]+2-4.
-$$よって $[G_N]=-2$。$\kappa^2$ が定数倍の $G_N$ なので $2[\kappa]=-2$、従って $[\kappa]=-1$ です。無次元の計量の差 $\kappa h$ に対して $0=-1+[h]$ より $[h]=1$ です。
+$$
+
+よって $[G_N]=-2$。$\kappa^2$ が定数倍の $G_N$ なので $2[\kappa]=-2$、従って $[\kappa]=-1$ です。無次元の計量の差 $\kappa h$ に対して $0=-1+[h]$ より $[h]=1$ です。
 <!-- solution-end -->
 
 ### 演習 AQG1-A3：五次頂点
@@ -517,9 +519,10 @@ $$
 
 両辺から $2V_3+2V_4$ を引けば $V_3+2V_4=2+2L$ です。
 
-**(2)** [Einstein作用の摂動次数](#prop-aqg1-vertex-scaling)で三次頂点は $\kappa$、四次頂点は $\kappa^2$ を持ちます。木の図は $I=1,V=2,L=0$ なので結合は $\kappa^2$。頂点の微分次数は計4、内線は $-2$ なので運動量次数は2、非例外的な外線運動量（内部運動量が代表尺度と同程度で、零や極に接近しないもの）を想定した次数の比較では $\kappa^2 E^2$ です。
+**(2)** [Einstein作用の摂動次数](#prop-aqg1-vertex-scaling)で三次頂点は $\kappa$、四次頂点は $\kappa^2$ を持ちます。木の図は $I=1,V=2,L=0$ なので結合は $\kappa^2$。頂点の微分次数の上界は計4、内線は $-2$ なので運動量次数は2、非例外的な外線運動量（内部運動量が代表尺度と同程度で、零や極に接近しないもの）を想定した次数の比較では $\kappa^2 E^2$ です。
 
-一ループの図は $I=2,V=2,L=1$ で結合は $\kappa^4$。測度4、内線計 $-4$、頂点計4で次数は4、模式的には $\kappa^4 E^4$ です。同じ代表尺度で係数と対数を除いて比較すると、追加因子は 
+一ループの図は $I=2,V=2,L=1$ で結合は $\kappa^4$。測度4、内線計 $-4$、頂点計4で次数は4、模式的には $\kappa^4 E^4$ です。同じ代表尺度で係数と対数を除いて比較すると、追加因子は
+
 $$
 \frac{\kappa^4 E^4}{\kappa^2 E^2}=\kappa^2 E^2
 $$
