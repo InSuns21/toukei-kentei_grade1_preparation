@@ -4,7 +4,9 @@
 
 [非崩壊条件付きの特異点拡大極限](../RFL14/index.md#cor-rfl14-blowup-limit) では、条件を満たす拡大列から新たな Ricci フローを取り出しました。しかしその極限をどのように記述すればよいでしょうか。球面なら半径だけが変わります。円柱では球面の半径は変わる一方、直線方向の計量は変わりません。それでも直線の座標を伸縮すれば、円柱全体の計量を一つの定数倍で表せます。このようなスケールと微分同相だけで記述される解を自己相似解といい、その初期計量に対する静的な条件を探します。
 
-$M$ は連結な境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) とします。$\operatorname{Ric}(g)$ は共変2テンソルとしての [Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) の符号を固定します。$\partial_t=\partial/\partial t$ は空間点と接ベクトルを固定する時間微分です。
+$M$ は連結な境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) とします。
+
+$\operatorname{Ric}(g)$ は共変2テンソルとしての [Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) の符号を固定します。$\partial_t=\partial/\partial t$ は空間点と接ベクトルを固定する時間微分です。
 
 $$
 \partial_t g(t)=-2\operatorname{Ric}(g(t)).
@@ -20,7 +22,18 @@ $$
 
 で定まります。$dF_p$ は空間点での写像の微分であり、写像族の時間微分とは異なります。
 
-ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。一方、[計量の完備性](../../GEO/GEO15/index.md#def-geo15-metric-complete) は計量が定める距離で全ての Cauchy 列が収束することを指し、ベクトル場の完備性とは区別します。$\psi_s$ の添字 $s$ は時刻を指定するものであり、$\partial_s\psi_s(p)$ は点 $p$ を固定してその時刻で微分した速度です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
+ベクトル場 $X$ の局所流れ $\psi_s$ は、次の初期値問題を満たす写像族です。
+
+$$
+\partial_s\psi_s(p)=X(\psi_s(p)),\qquad
+\psi_0(p)=p.
+$$
+
+添字 $s$ は時刻を指定し、$\partial_s$ は初期点 $p$ を固定した微分です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての点で存在することです。
+
+一方、[計量の完備性](../../GEO/GEO15/index.md#def-geo15-metric-complete) は計量が定める距離で全ての Cauchy 列が収束することを指します。流れの存在時間の条件とは区別します。
+
+[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
 
 $$
 (\mathcal L_X g)_{ij}=\nabla_iX_j+\nabla_jX_i,
@@ -64,14 +77,38 @@ $$
 
 ## 2. ポテンシャル関数でベクトル場を表す
 
-一般の $X$ は $n$ 個の成分を持ちますが、滑らかな実関数 $f$ から作る勾配なら一つの関数で記述できます。[勾配](../../GEO/GEO12/index.md#def-geo12-gradient) $\operatorname{grad}_g f$ は全ての接ベクトル $Y$ に対し $g(\operatorname{grad}_g f,Y)=df(Y)$ を満たすベクトル場です。$df$ は関数の微分で、$df(\partial_j)=\partial_j f$ です。Hessian $\nabla^2f$ は $df$ の共変微分であり、二つの接ベクトルに作用する共変2テンソルです。固定座標で $\nabla_{\partial_i}\partial_j=\Gamma^k_{ij}\partial_k$ と書くと、[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) の1形式の場合を $df$ に適用して
+一般の $X$ は $n$ 個の成分を持ちますが、滑らかな実関数 $f$ から作る勾配なら一つの関数で記述できます。
+
+[勾配](../../GEO/GEO12/index.md#def-geo12-gradient) は全ての接ベクトル $Y$ に対し
+
+$$
+g(\operatorname{grad}_g f,Y)=df(Y)
+$$
+
+を満たすベクトル場です。$df$ は関数の微分で、$df(\partial_j)=\partial_j f$ です。
+
+Hessian $\nabla^2f$ は $df$ の共変微分であり、二つの接ベクトルに作用する共変2テンソルです。固定座標で
+
+$$
+\nabla_{\partial_i}\partial_j=\Gamma^k_{ij}\partial_k
+$$
+
+と書きます。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) の1形式の場合を $df$ に適用して
 
 $$
 (\nabla^2 f)_{ij}
 =\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f.
 $$
 
-Levi-Civita 接続は [捩率](../../GEO/GEO13/index.md#def-geo13-torsion) が零なので $\Gamma^k_{ij}=\Gamma^k_{ji}$、従って Hessian は対称です。$X=\operatorname{grad}_g f$ の場合、勾配の定義を $Y=\partial_j$ に適用すると $X_j=g(X,\partial_j)=df(\partial_j)=\partial_j f$ です。[計量の Lie 微分](../RFL4/index.md#prop-rfl4-metric-lie-variation) にこの成分を代入すると、
+Levi-Civita 接続は [捩率](../../GEO/GEO13/index.md#def-geo13-torsion) が零なので $\Gamma^k_{ij}=\Gamma^k_{ji}$、従って Hessian は対称です。
+
+$X=\operatorname{grad}_g f$ の場合、勾配の定義を $Y=\partial_j$ に適用すると
+
+$$
+X_j=g(X,\partial_j)=df(\partial_j)=\partial_j f
+$$
+
+です。[計量の Lie 微分](../RFL4/index.md#prop-rfl4-metric-lie-variation) にこの成分を代入すると、
 
 $$
 \tfrac12(\mathcal L_Xg)_{ij}
@@ -97,7 +134,9 @@ $$
 <!-- definition-example-start: def-rfl15-gradient-soliton -->
 **定義の確認**：境界のない滑らかな多様体 $\mathbb R^n$ 上の標準計量 $\delta$ を取ります。任意の非零ベクトル $v$ に対し $\delta(v,v)=\sum_i(v^i)^2>0$ で、計量成分は一定です。
 
-実定数 $\lambda$ を固定し、滑らかな関数 $f(x)=\lambda |x|^2/2$ を取ります。標準座標では $\delta_{ij}$ は $i=j$ なら1、それ以外は0です。また $|x|^2=\sum_i(x^i)^2$ です。計量成分が一定なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の全微分項が零となり、[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も零です。従って Ricci 曲率は0です。座標微分は
+実定数 $\lambda$ を固定し、滑らかな関数 $f(x)=\lambda |x|^2/2$ を取ります。標準座標では $\delta_{ij}$ は $i=j$ なら1、それ以外は0です。また $|x|^2=\sum_i(x^i)^2$ です。
+
+計量成分が一定なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の全微分項が零となり、[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も零です。従って Ricci 曲率は0です。座標微分は
 
 $$
 \partial_i f=\lambda x^i,\qquad \partial_i\partial_j f=\lambda\delta_{ij}.
@@ -112,7 +151,9 @@ $$
 定数、関数、計量、テンソル方程式の各条件が成立します。これは Gaussian 型の例です。特に $\lambda=1/2$ なら $f=|x|^2/4$ です。
 <!-- definition-example-end -->
 
-[スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を $R$ と書きます（RFL1 の $S_g$ と同じ量です）。共変2テンソルの計量による跡は、正規直交基底で対角成分を足す操作であり、一般座標では逆計量で縮約します。本講では向き付けを仮定しないので、Laplace 作用素を Hessian の跡で定義します。向き付けられた局所座標領域では [Laplace 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) の発散と勾配による定義に一致します。実際、[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) より $\nabla_i(\operatorname{grad}_g f)^i=g^{ij}\nabla_i(df)_j$ ですから、
+[スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を $R$ と書きます（RFL1 の $S_g$ と同じ量です）。共変2テンソルの計量による跡は、正規直交基底で対角成分を足す操作であり、一般座標では逆計量で縮約します。本講では Laplace 作用素を Hessian の跡で定義します。この定義には多様体全体の体積形式を選ぶ必要がありません。
+
+局所座標領域で座標の順序を固定して体積形式を選ぶと、[Laplace 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) の発散と勾配による定義に一致します。実際、[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) より $\nabla_i(\operatorname{grad}_g f)^i=g^{ij}\nabla_i(df)_j$ ですから、
 
 $$
 R=g^{ij}\operatorname{Ric}_{ij},\qquad
@@ -173,7 +214,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$I$ 上では $c(t)>0$ なので積分の被積分関数は滑らかです。微積分の基本定理から $s'(t)=ds/dt=1/c(t)$ であり、点 $p$ を固定した流れの連鎖律より
+$I$ 上では $c(t)>0$ なので積分の被積分関数は滑らかです。時間差 $\varepsilon$ に対して $s(t+\varepsilon)-s(t)$ は区間の積分 $\int_t^{t+\varepsilon}du/c(u)$ です。差を $\varepsilon$ で割ると被積分関数の区間平均になり、その連続性から極限は $1/c(t)$ です。従って
+
+$$
+s'(t)=\frac{ds}{dt}=\frac1{c(t)}.
+$$
+
+点 $p$ を固定した流れの連鎖律より
 
 $$
 \partial_t\phi_t(p)
@@ -247,7 +294,19 @@ $\lambda=0$ のときは被積分関数が1なので $s(t)=t$ です。従って
 
 ### Gaussian 型
 
-$f=\lambda|x|^2/2$ では $X(x)=\lambda x$ で、流れの常微分方程式を $d\psi_s(x)/ds=\lambda\psi_s(x)$ と書きます。$x$ は初期点として固定します。積の微分により $d(e^{-\lambda s}\psi_s(x))/ds=0$ なので、初期条件 $\psi_0(x)=x$ から $\psi_s(x)=e^{\lambda s}x$ です。全実数 $s$ で存在します。[ソリトン方程式と自己相似解](#thm-rfl15-self-similar) に代入すると、$\lambda\ne0$ で
+$f=\lambda|x|^2/2$ では $X(x)=\lambda x$ です。流れの常微分方程式を
+
+$$
+\frac{d\psi_s(x)}{ds}=\lambda\psi_s(x)
+$$
+
+と書きます。$x$ は初期点として固定します。積の微分を使うと
+
+$$
+\frac{d}{ds}(e^{-\lambda s}\psi_s(x))=0.
+$$
+
+初期条件 $\psi_0(x)=x$ から $\psi_s(x)=e^{\lambda s}x$ です。全実数 $s$ で存在します。[ソリトン方程式と自己相似解](#thm-rfl15-self-similar) に代入すると、$\lambda\ne0$ で
 
 $$
 \phi_t(x)=c(t)^{-1/2}x,\qquad
@@ -277,7 +336,9 @@ $$
 
 $2\le k<n$ とし、$r>0$ として $M=S^k\times\mathbb R^{n-k}$、$g=r^2g_{S^k}+\delta$ とします。接空間は球面方向と Euclid 方向の直和です。[Ricci フローの直積解](../RFL1/index.md#prop-rfl1-product-flow) の曲率計算から混合成分は0で、Ricci テンソルは球面方向に $(k-1)g_{S^k}$、Euclid 方向に0です。
 
-$\lambda=(k-1)/r^2$、$f(p,z)=\lambda |z|^2/2$ とします。積接続が各因子の接続の直和となることは [積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) で用いました。積座標 $(p,z)$ では計量行列が因子別のブロックに分かれ、各ブロックは他方の座標に依存しません。Christoffel 係数公式の混合項は零です。$f$ は $z$ のみの関数なので、球面方向の偏微分は0、混合 Hessian も0です。Euclid 方向では接続係数が0で、$\partial_{z^a}\partial_{z^b}f=\lambda\delta_{ab}$ です。二つの因子をまとめると
+$\lambda=(k-1)/r^2$、$f(p,z)=\lambda |z|^2/2$ とします。
+
+積接続が各因子の接続の直和となることは [積の曲率計算](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) で用いました。積座標 $(p,z)$ では計量行列が因子別のブロックに分かれ、各ブロックは他方の座標に依存しません。Christoffel 係数公式の混合項は零です。$f$ は $z$ のみの関数なので、球面方向の偏微分は0、混合 Hessian も0です。Euclid 方向では接続係数が0で、$\partial_{z^a}\partial_{z^b}f=\lambda\delta_{ab}$ です。二つの因子をまとめると
 
 $$
 \operatorname{Ric}(g)+\nabla^2 f
@@ -310,7 +371,7 @@ $\mathbb R^3$ に標準計量を入れ、$f=|x|^2/4$ とする。Hessian、$\lam
 <!-- solution-start -->
 **詳細解答**
 
-第2節の平坦計量の計算と同じく [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数は0です。$\partial_i f=x^i/2$ をさらに $x^j$ で微分すれば
+標準座標で計量の成分は定数です。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の微分項が全て0となり、接続係数も0です。$\partial_i f=x^i/2$ をさらに $x^j$ で微分すれば
 
 $$
 (\nabla^2 f)_{ij}=\partial_i\partial_j f=\tfrac12\delta_{ij}.
@@ -330,7 +391,15 @@ Ricci 曲率は0だから [勾配 Ricci soliton](#def-rfl15-gradient-soliton) �
 <!-- solution-start -->
 **詳細解答**
 
-単位 $S^4$ の [定断面曲率の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と完備球面に対する [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $\operatorname{Ric}(9g_S)=3g_S$ です。定数ポテンシャルの Hessian は0なので $9\lambda=3$、すなわち $\lambda=1/3$ です。$X=0$ で [自己相似解の構成](#thm-rfl15-self-similar) を適用すると $g(t)=(9-6t)g_S$。時刻1で半径は $\sqrt3$、正値性が失われる時刻は $T=9/6=3/2$ である。断面曲率 $1/(9-6t)$ はそこへ向けて発散する。
+単位 $S^4$ の [定断面曲率の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と完備球面に対する [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $\operatorname{Ric}(9g_S)=3g_S$ です。
+
+定数ポテンシャルの Hessian は0なので $9\lambda=3$、すなわち $\lambda=1/3$ です。$X=0$ で [自己相似解の構成](#thm-rfl15-self-similar) を適用すると
+
+$$
+g(t)=(9-6t)g_S.
+$$
+
+時刻1で半径は $\sqrt3$、正値性が失われる時刻は $T=9/6=3/2$ です。断面曲率 $1/(9-6t)$ はそこへ向けて発散します。
 <!-- solution-end -->
 
 <a id="ex-rfl15-a03"></a>
@@ -437,7 +506,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-第3節で [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により確認した通り、空間一定の倍率 $a>0$ では接続は変わらず、共変 Ricci テンソルも不変です。Hessian の成分も $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ であり、$f$ と $\Gamma^k_{ij}$ が同じなので不変です。よって
+第3節の定数倍変換の計算を使います。[Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) では空間一定の倍率 $a>0$ が相殺されるので、接続と共変 Ricci テンソルは不変です。Hessian の成分も $\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ であり、$f$ と $\Gamma^k_{ij}$ が同じなので不変です。よって
 
 $$
 \operatorname{Ric}(h)+\nabla_h^2 f
@@ -460,7 +529,16 @@ $S^2\times\mathbb R^2$ に計量 $4g_{S^2}+\delta$ を与える。Euclid 因子�
 
 [直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) により球面方向の Ricci は $g_{S^2}$、平坦方向は0。指定された形のポテンシャルは球面方向に依存せず、積接続による球面方向の Hessian は0です。[勾配ソリトン方程式](#def-rfl15-gradient-soliton) の球面方向から $4\lambda=1$、従って $\lambda=1/4$。
 
-$z=(z^1,z^2)$ とすると、Euclid 方向の Hessian は $\alpha\delta$ なので、Euclid 方向の方程式から $\alpha=\lambda=1/4$ です。従って $f=|z|^2/8$ となります。球面方向には依存せず、積接続の混合係数は0です。平坦方向では $\partial_{z^a} f=z^a/4$、$\partial_{z^b}\partial_{z^a}f=\delta_{ab}/4$ です。従って Hessian は球面・混合方向で0、平坦方向で $\delta/4$ となり、
+$z=(z^1,z^2)$ とすると、Euclid 方向の Hessian は $\alpha\delta$ なので、Euclid 方向の方程式から $\alpha=\lambda=1/4$ です。従って $f=|z|^2/8$ となります。
+
+球面方向には依存せず、積接続の混合係数は0です。平坦方向では
+
+$$
+\partial_{z^a} f=z^a/4,\qquad
+\partial_{z^b}\partial_{z^a}f=\delta_{ab}/4.
+$$
+
+従って Hessian は球面・混合方向で0、平坦方向で $\delta/4$ となり、
 
 $$
 \operatorname{Ric}+\nabla^2 f=g_{S^2}+\tfrac14\delta
