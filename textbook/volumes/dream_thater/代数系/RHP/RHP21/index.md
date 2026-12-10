@@ -6,11 +6,13 @@
 
 本講では Adriazola の再構成原稿 §15 にある共体積の評価を、格子の切断、被覆からの降下、成分の高さの平均、平坦な捻りの四つに分解する。実際の保型形式の格子にそれらの仮定が成立することと、仮定の下で得られる不等式は区別する。
 
-$F$ を総虚数体、$O_F$ をその整数環、$n_F=[F:\mathbb Q]/2$ とする。[数体上のHermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) の各共役対から一つずつ複素素点 $v$ を数える。
+$F$ を総虚数体（実埋め込みを持たない数体）、$O_F$ をその整数環、$n_F=[F:\mathbb Q]/2$ とする。[数体上のHermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) の計量は共役埋め込みで整合するので、埋め込みの共役対から一つずつ複素素点 $v$ を数える。
+
+以下、$\operatorname{rk}L=\dim_F(L\otimes_{O_F}F)$ は格子の階数、$\|\cdot\|_v$ はその素点での長さ、$\log$ は自然対数である。零格子の次数は0だが傾きは定めない。
 
 階数 $r>0$ の格子 $L$ に対し [Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) を $\widehat{\deg}L$ と書く。
 
-RHP19と同じ正規化の傾き $\mu(L)$、別の正規化次数 $\delta(L)$、判別式因子を除いた対数共体積 $\operatorname{lcv}(L)$ を用いる。
+[Hermitian格子の傾き](../RHP18/index.md#def-rhp18-slope) を RHP19 と同じく2倍した正規化の傾き $\mu(L)$、別の正規化次数 $\delta(L)$、判別式因子を除いた対数共体積 $\operatorname{lcv}(L)$ を用いる。
 
 $$
 \mu(L)=\frac{\widehat{\deg}L}{n_Fr},
@@ -34,14 +36,22 @@ $$
 
 ## 2. 悪い部分空間を切り離す
 
-直交射影 $e$ は $e^2=e$ を満たし、像と核が各複素素点で直交する線形写像である。射影が有理係数で整数格子を保たない場合は、分母を払う整数 $g$ が必要になる。核の階数が小さくても、核の傾きが大きいと残部の傾きは大きく減り得る。
+直交射影 $e$ は $e^2=e$ を満たし、像 $\operatorname{im}e$ と核 $\ker e$ が各複素素点で直交する線形写像である。
+
+ここで $1-e$ の $1$ は恒等写像を表す。任意のベクトル $x$ は
+
+$$
+x=ex+(1-e)x,\qquad e(1-e)x=0
+$$
+
+と分解され、後者の成分は核に入る。直交性は [複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) に関する条件であり、双線形形式とは区別する。射影が有理係数で整数格子を保たない場合は、分母を払う整数 $g$ が必要になる。核の階数が小さくても、核の傾きが大きいと残部の傾きは大きく減り得る。
 
 <a id="lem-rhp21-truncation"></a>
 
 <!-- formal-statement-start -->
 > **補題（小階数切断の傾き評価）**
 >
-> 共通の誘導計量を持つHermitian格子 $0\ne L\subset M$ と、$F$ 上の直交射影 $e$ を取る。$g\ge1$ は整数で $ge(L)\subset L$ とする。$L_1=L\cap\operatorname{im}e$、$L_0=L\cap\ker e$、$r_i=\operatorname{rk}L_i$、$r=\operatorname{rk}L$ とする。
+> 共通の誘導計量を持つ同じ総虚数体 $F$ 上のHermitian格子 $0\ne L\subset M$ と、$M\otimes_{O_F}F$ 上の $F$ 線形な直交射影 $e$ を取る。$g\ge1$ は整数で $ge(L)\subset L$ とする。$L_1=L\cap\operatorname{im}e$、$L_0=L\cap\ker e$、$r_i=\operatorname{rk}L_i$、$r=\operatorname{rk}L$ とする。
 >
 > $0\le d\le1/12$、$Q\ge0$ とし、[最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) について
 
@@ -64,13 +74,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$ge(L)\subset L_1$ なので $L_1$ は $e(L\otimes F)$ を張る。$(1-e)(L\otimes F)$ についても $g(1-e)L\subset L_0$ から同様に分母を払える。よって $r=r_0+r_1$。$1-e$ は $L/L_1$ を $(1-e)L$ に同型に写し、直交性により商計量を保つ。
+$ge(L)\subset L_1$ なので $L_1$ は $e(L\otimes F)$ を張る。$(1-e)(L\otimes F)$ についても $g(1-e)L\subset L_0$ から同様に分母を払える。よって $r=r_0+r_1$。$1-e$ は $L/L_1$ を $(1-e)L$ に同型に写す。実際、核は $L_1$ で像は $(1-e)L$ である。各素点で $x=ex+(1-e)x$ と分解し、$y$ を像側の空間で動かすと
+
+$$
+\|x+y\|_v^2=\|ex+y\|_v^2+\|(1-e)x\|_v^2.
+$$
+
+最小値は $y=-ex$ で達するので、[商計量](../RHP18/index.md#thm-rhp18-degree-additivity) での剰余類の長さは $\|(1-e)x\|_v$ に等しい。
 
 $$
 L_0\subset(1-e)L\subset g^{-1}L_0.
 $$
 
-$r_0>0$ のとき、[最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の定義と飽和化で次数が減らないことから $\mu(L_0)\le Q$。全階数の包含では次数が減らない。第1節で計算した倍率 $2\log g$ を加えると
+$r_0>0$ のとき、[最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の定義と飽和化で次数が減らないことから $\mu(L_0)\le Q$。同じ計量の全階数の包含では [Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) により次数が減らない。第1節で計算した倍率 $2\log g$ を加えると
 
 $$
 \widehat{\deg}(L/L_1)
@@ -95,7 +111,17 @@ $$
 となる。最後は $r_0/r_1\le3d/(1-3d)\le4d$ を用いた。
 <!-- proof-end -->
 
-例えば標準計量の $O_F^4$ から最後の座標を落とす場合、$g=1$、$d=1/12$、$Q=0$ が使え、残りの傾きは0である。射影が非直交なら商計量と核の制限計量の一致が崩れるため、この証明をそのまま適用できない。
+例えば標準計量の $O_F^4$ から最後の座標を落とす場合、$g=1$、$d=1/12$ が使える。元の格子と残り3座標の格子は標準基底のGram行列が恒等行列で指数1なので、[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) から両方の傾きは0である。
+
+最大傾きが0と確認できる場合には $Q=0$ として補題の等号例になる。例えば $F=\mathbb Q(i)$ なら $O_F=\mathbb Z[i]$ はEuclid整域であり、任意の非零部分格子の整数環基底の座標行列 $B$ はGauss整数成分を持つ。
+
+部分格子の階数を $s$ とし、$J$ を4行の中から $s$ 行を選ぶ添字集合、$B_J$ を対応する正方部分行列とする。Gram行列式を小行列式で展開すると
+
+$$
+\det(B^*B)=\sum_{|J|=s}|\det B_J|^2\ge1.
+$$
+
+列は独立なので少なくとも一つの小行列式は非零のGauss整数であり、その絶対値二乗は1以上である。指数1の基底なので次数は非正となり、全格子の傾き0と合わせて最大傾き0が従う。射影が非直交なら商計量と核の制限計量の一致が崩れるため、この証明をそのまま適用できない。
 
 ## 3. 被覆からの降下
 
@@ -106,7 +132,9 @@ $$
 <!-- formal-statement-start -->
 > **補題（階数欠損付き降下評価）**
 >
-> 非零Hermitian格子 $A,B$ と正整数 $n$、整数構造を保つ $F$ 線形写像 $\varphi_h:A\otimes F\to B\otimes F$（$1\le h\le n$）を取る。共通の核は零で、各素点で
+> 同じ総虚数体 $F$ 上の非零Hermitian格子 $A,B$ と正整数 $n$、整数構造を保つ $F$ 線形写像 $\varphi_h:A\otimes F\to B\otimes F$（$1\le h\le n$）を取る。
+>
+> 共通の核（全ての写像で零に移るベクトルの集合）は零で、各素点 $v$ の複素化における任意の $f$ に対して
 
 $$
 \sum_{h=1}^n\|\varphi_h f\|_v^2\le e^{2P}\|f\|_v^2
@@ -136,7 +164,17 @@ $r=\operatorname{rk}A$、$N=n\operatorname{rk}B$ とすると $r\le N\le(1+\epsi
 
 商 $B^n/S$ の階数は $N-r$。仮定の短い生成元を各直和成分に置いて商へ射影すると、商計量の長さは元の長さ以下で、商空間を張る。この集合から $N-r$ 本の独立な元を選べる。
 
-これらを基底とするGram行列式は、Gram–Schmidt直交化で各直交成分の二乗長さの積となり、元の二乗長さの積以下なので、各素点で $e^{2\lambda(N-r)}$ 以下である。[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) の有限指数項は非負だから
+選んだ元を $b_1,\ldots,b_{N-r}$ とする。これは商空間の $F$ 基底であり、整数格子全体の基底とは限らない。
+
+各素点で [複素Gram–Schmidt直交化](../../../基礎科目/LA/LA5/index.md#thm-la5-complex-gram-schmidt) により $b_i$ から先行する方向への直交射影を引いた元を $b_i^\perp$ とすると、Gram行列 $G_v=(\langle b_i,b_j\rangle_v)_{i,j}$ は
+
+$$
+\det G_v=\prod_{i=1}^{N-r}\|b_i^\perp\|_v^2
+\le\prod_{i=1}^{N-r}\|b_i\|_v^2
+\le e^{2\lambda(N-r)}.
+$$
+
+最初の等号は基底変換が対角成分1の三角行列で行列式を変えないこと、最初の不等号は直交射影を引くと長さが増えないことによる。[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) の有限指数項は非負だから
 
 $$
 \widehat{\deg}(B^n/S)\ge-2n_F\lambda(N-r).
@@ -149,7 +187,7 @@ $$
 =t-\frac{N-r}{N}(t+2\lambda).
 $$
 
-$t$ が負でも使えるよう $t+2\lambda\le |t|+2\lambda$ とし、$(N-r)/N\le\epsilon$ を代入して結論を得る。
+$t$ が負でも使えるよう、まず非負の $(N-r)/N$ を掛けて $t+2\lambda$ を $|t|+2\lambda$ で上から抑える。その後に $(N-r)/N\le (N-r)/r\le\epsilon$ を用いると結論を得る。
 <!-- proof-end -->
 
 ## 4. 成分の高さから格子の傾きへ
@@ -177,9 +215,15 @@ $$
 **定義の確認**：二ラベルの列 $(3,1,-2),(4,2,0)$ はどちらも非空の整数列。絶対値和は $6+6=12$、spread は $(3-(-2))+(4-0)=9$。全成分に同じ整数を加えるとspreadは変わらないが、絶対値和は一般に変化する。
 <!-- definition-example-end -->
 
-原稿では各列が狭義減少し、指定された添字 $a\ge p$ と異なる $b$ について $g\le |u_{\tau a}-u_{\tau b}|$ となる正のギャップ $g$ を用いる。$p,q$ はユニタリ群の符号数（正・負方向の数）。
+原稿では各列が狭義減少し、列の添字は1から始める。各ラベル $\tau$ と、列の範囲内の添字 $a\ge p$、$b\ne a$ に対して
 
-重みとギャップから定める素数切断値 $B=B(u,g)$、補助数体 $E$ の根判別式 $\mathrm{rd}_E=|\Delta_E|^{1/[E:\mathbb Q]}$、重みパラメータ $\lambda_1$ を用いて
+$$
+g\le |u_{\tau a}-u_{\tau b}|
+$$
+
+となる正のギャップ $g$ を用いる。これは第2節で射影の分母を表した $g$ とは別の量である。$p,q$ はユニタリ群の符号数（正・負方向の数）。
+
+重みとギャップから定める素数切断値 $B=B(u,g)\ge1$、補助数体 $E$ の根判別式 $\mathrm{rd}_E=|\Delta_E|^{1/[E:\mathbb Q]}$、重みパラメータ $\lambda_1$ を用いて
 
 $$
 \operatorname{err}(u,g)
@@ -206,7 +250,7 @@ $$
 \left(\frac{V_B(Z;u;t)}{\deg_Z(u)}-t\right)
 $$
 
-と作る。ここで $k$ は正整数を走る。これは有限階数の格子の $\mu$ と同じ定義ではない。
+と作る。ここで $\#$ は集合の元の個数、$k$ は正整数を走り、$t$ は下限を取るときに動かす実数である。$\deg_Z(u)$ は $k,t$ に依存しない。これは有限階数の格子の $\mu$ と同じ定義ではない。
 
 原稿の一様性仮定 w3:W3:unif は、適格な鎖、$m^2\le k$（ここでの $k$ は鎖のパラメータ）、$j<m$、レベルの素因子が高々15個の適格な深い被覆に対し、各成分の実数 $s_Z\le\sigma_B(Z;u)$ が取れて
 
@@ -282,7 +326,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$H_Z=h_Z+c_s\ge0$ と置く。$|h_Z|\le h_Z+2c_s=:y_Z$ は $h_Z\ge0$ なら自明で、負なら $-h_Z\le c_s$ から従う。$y_Z\ge0$。関数 $A\log(2+y)-y$ の導関数は $A/(2+y)-1$。$A\ge2$ では最大点 $y=A-2$、$A<2$ では $y=0$ だから
+$H_Z=h_Z+c_s\ge0$ と置く。$|h_Z|\le h_Z+2c_s=:y_Z$ は $h_Z\ge0$ なら自明で、負なら $-h_Z\le c_s$ から従う。$y_Z\ge0$。関数 $A$ を固定し、$y\ge0$ を変数とする関数 $f_A(y)=A\log(2+y)-y$ の導関数は
+
+$$
+f_A'(y)=\frac{df_A}{dy}(y)=\frac{A}{2+y}-1.
+$$
+
+この値は $y$ の増加につれて減少する。$A\ge2$ では最大点 $y=A-2$、$A<2$ では $y=0$ だから
 
 $$
 A\log(2+y)\le y+A\log\max(A,1)+2.
@@ -295,7 +345,7 @@ a=T-3D-4\in[1,T],\quad
 K_0=(6D+8)c_s+A\log\max(A,1)+2+R.
 $$
 
-（b）より $H_Z\ge(1-\rho)(s_Z+c_s)-c_c$。成分数を $n$ とすると $\sum H_Z/n\ge(1-\rho)(c_s-X)-c_c$。$H_Z$ が非負だから（a）により
+（b）より $H_Z\ge(1-\rho)(s_Z+c_s)-c_c$。成分数を $n=\#\{Z\}$ とすると（$\operatorname{mean}_Z$ はこの集合上の等重み算術平均） $\sum H_Z/n\ge(1-\rho)(c_s-X)-c_c$。$H_Z$ が非負だから（a）により
 
 $$
 \frac{\sum_Z\delta_ZH_Z}{\sum_Z\delta_Z}
@@ -394,14 +444,14 @@ $$
 
 ## 6. 鎖全体の共体積へ
 
-原稿の鎖の段 $1\le j\le m$ に対し $p_j=k+j-1,\ q_j=m-j$、埋め込み集合 $\Phi$ の重み $w_{j\rho}$ を使い
+原稿の鎖の段 $1\le j\le m$（$m,k$ は正整数）に対し $p_j=k+j-1,\ q_j=m-j$、埋め込み集合 $\Phi$ の重み $w_{j\rho}$ を使い
 
 $$
 M_j^{\rm main}=\sum_{\rho\in\Phi}(p_j-q_j)w_{j\rho}\log\Omega,
 \qquad U=fmbx^\varepsilon\log\log x
 $$
 
-とする。$x>1,\ \varepsilon>0,\ f,m,b>0$ は原稿の補助パラメータ。以下では $U\ge b\ge1$ とする。$M_j$ は基底側の格子、$D_*>0$ は原稿で共通に用いる階数パラメータ（第4節の旗多様体の次元とは別）である。
+とする。$x>1,\ \varepsilon>0,\ f,b>0$ は原稿の補助パラメータ。以下では $U\ge b\ge1$ とする。$M_j$ は基底側の格子、$D_*>0$ は原稿で共通に用いる階数パラメータ（第4節の旗多様体の次元とは別）である。
 
 ### 6.1 十七個の入力の役割
 
@@ -410,10 +460,10 @@ $$
 |入力|必要な内容|
 |---|---|
 |I1|再帰比較 $\operatorname{lcv}(M_j)/D_*\le-\mu(\Lambda_j^{\rm good})$。|
-|I2|直交冪等射影、分母 $g=\lvert G_j\rvert$、$2\log g\le b$、良い格子が非零。|
+|I2|型格子は全格子の部分格子で計量は共通。直交冪等射影 $e$ に対し良い格子・悪い格子は型格子と像・核の共通部分であり、分母 $g=\lvert G_j\rvert$（有限群 $G_j$ の位数）は $ge(\Lambda_j^{\rm type})\subset\Lambda_j^{\rm type}$、$2\log g\le b$ を満たす。良い格子は非零。|
 |I3|悪い階数が全型格子の階数の $3e^{-x^{\varepsilon_z/7}}$ 倍以下、$\varepsilon_z>0$。|
 |I4|全格子の最大傾き $\le x^A b$。|
-|I5|$b\le U,\ \lvert M_j^{\rm main}\rvert\le x^{A'}b,\ \lvert M_j^{\rm main}\rvert\le K_j,\ b\le K_j$。$j<m$ の商重み集合は非空で、$T\ge3D_{\rm fl}+5,\ 0\le\rho,z<1$。|
+|I5|$b\le U,\ \lvert M_j^{\rm main}\rvert\le x^{A'}b,\ \lvert M_j^{\rm main}\rvert\le K_j,\ b\le K_j$。$j<m$ の商重み集合は非空で、整数 $T\ge3D_{\rm fl}+5$、$0\le\rho,z<1$。|
 |I6|型格子の傾き $\ge$ core格子の傾き $-C_KU$。|
 |I7|最終段 $j=m$ のCM評価：core格子の傾き $\ge-M_m^{\rm main}-C_DU$。|
 |I8|$j<m$ で一様性仮定を満たす適格な深い被覆 $Y$ の存在。|
@@ -421,7 +471,7 @@ $$
 |I10|$G_s(-c_0)$ の格子からdeep格子への降下写像が存在し、第3節の共通核・整数性・ノルム条件を $P=b$ で満たす。$n\operatorname{rk}\Lambda_Y^{\rm deep}\le\operatorname{rk}\Lambda_Y(G_s(c_0))$。|
 |I11|正側の階数が負側の階数の $1+b/K_j$ 倍以下、負側は非零。|
 |I12|deep格子は全素点で長さ $e^{K_j}$ 以下の格子元で張られる。|
-|I13|第5節の平坦捻りの全条件（$l_r=\log\mathrm{rd}_E$ 等）を満たす。|
+|I13|[平坦捻りの周期主項評価](#lem-rhp21-flat-twist) の全条件（$l_r=\log\mathrm{rd}_E$ 等）を、入力格子 $\Lambda=\Lambda_Y(u^-)$、出力格子 $\Lambda'=\Lambda_Y(G_s(-c_0))$、主項 $M=M_j^{\rm main}$ として満たす。|
 |I14|第4節の成分比較の（a）（c）と $h_Z+c_s\ge0$。$b_n=\binom{T-1}{D_{\rm fl}}$、$c_s(6D_{\rm fl}+10+T(z+2\rho))\le C_s U,\ Tc_m\le C_m U,\ A\log\max(A,1)+R\le C_{\rm HS}U$。|
 |I15|第4節の（b）の点ごとの比較を $c_c=c_m+c_B\lVert u'\rVert_1$ で満たす。$c_B$ は切断値までの整数構造の比較費用。|
 |I16|商重みから作る $u'$ とギャップは一様性仮定および以下の数値評価の全条件を満たす。|
@@ -434,11 +484,19 @@ $$
 原稿 cov:size の条件は、$L=x^\varepsilon\ge10,\ b=e^L,\ \log\log x\ge1,\ \ell\le9L,\ \log\mathrm{rd}_E\le2L$、$T\|u'\|_1\le834fmb,\ 1\le B\le132b,\ q\operatorname{spread}(u')\le6\|u'\|_1$、$0\le c_B\le\log B+20+44\log\mathrm{rd}_E$ である。ここで $\ell$ は誤差の重みパラメータの上界として $|\lambda_1|\le\ell$ を使う。$\log B\le L+\log132\le L+22$ なので
 
 $$
-\log B+\ell+6\le10L+28\le100L,
+\log B+\log\mathrm{rd}_E+\ell+6\le12L+28\le100L,
 \qquad c_B\le89L+42\le100L.
 $$
 
-従って $T\operatorname{err}(u',g)$ と $Tc_B\|u'\|_1$ はともに $83400 fmbL\le83400U$ 以下である。$L=x^\varepsilon$ の対応を使わなければ同じ $U$ に代入できない。
+誤差の定義に戻り、$|\lambda_1|\le\ell$ と $q\operatorname{spread}(u')\le6\|u'\|_1$ を使うと
+
+$$
+T\operatorname{err}(u',g)
+\le T\|u'\|_1(\log B+\log\mathrm{rd}_E+\ell+6)
+\le83400 fmbL.
+$$
+
+同様に $Tc_B\|u'\|_1\le100L\cdot834fmb=83400fmbL$。$\log\log x\ge1$ により両者は $83400U$ 以下である。$L=x^\varepsilon$ の対応を使わなければ同じ $U$ に代入できない。
 
 ### 6.3 条件付き結合
 
@@ -505,6 +563,14 @@ $$
 $$
 
 I6 で型格子の傾きは $-M_j^{\rm main}-(C_K+C_{\rm low})U$ 以上。
+
+[小階数切断の傾き評価](#lem-rhp21-truncation) で $L$ に相当する格子は $\Lambda_j^{\rm type}$、$M$ に相当する格子は $\Lambda_j^{\rm all}$である。切断で得られる格子 $L_1,L_0$ の対応は
+
+$$
+L_1=\Lambda_j^{\rm good},\qquad L_0=\Lambda_j^{\rm bad}.
+$$
+
+I2 はこの包含・切断を保証する。ここでは同じ文字 $L$ を数値予算の $x^\varepsilon$ の意味には使わない。
 
 $d=e^{-x^{\varepsilon_z/7}}$ と $Q=(x^A+x^{A'}+C_K+C_{\rm low}+1)U$ を取る。指数減衰は任意のべきより速い（対数を取ると $A\log x-x^{\varepsilon_z/7}\to-\infty$）。
 

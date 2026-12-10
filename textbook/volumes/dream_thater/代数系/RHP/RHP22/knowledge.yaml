@@ -1,0 +1,51 @@
+chapter: RHP22
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP21, RHP18, RHP15, ANF4, ANF2]
+forward_references: []
+concepts:
+  - id: rh-proof-study.normalized-local-weight
+    name: "正規化局所重み"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.ramification-residue-degree]
+  - id: rh-proof-study.normalized-local-sums
+    name: "正規化局所和の恒等式"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.normalized-local-weight, number-theory.ramification-degree-identity, rh-proof-study.finite-index-local-length, rh-proof-study.arakelov-degree-independence]
+  - id: rh-proof-study.quadratic-half-norm
+    name: "虚二次体の半ノルム公式"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.normalized-local-sums, number-theory.trace-norm-embedding-formulas]
+  - id: rh-proof-study.local-denominator-accounting
+    name: "局所分母会計"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.normalized-local-weight]
+  - id: rh-proof-study.local-error-budget
+    name: "一段の条件付き局所誤差評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.local-denominator-accounting, rh-proof-study.normalized-local-sums, rh-proof-study.quadratic-half-norm]
+  - id: rh-proof-study.chain-a5
+    name: "鎖の局所誤差条件 A5"
+    kind: corollary
+    introduction: formal
+    requires: [rh-proof-study.local-error-budget]
+  - id: rh-proof-study.local-size-budget
+    name: "局所サイズから誤差予算への移行"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.local-error-budget]
+  - id: rh-proof-study.prime-log-series
+    name: "素数対数級数の上界"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.closed-local-loss
+    name: "閉形式の局所損失の合計"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.prime-log-series]

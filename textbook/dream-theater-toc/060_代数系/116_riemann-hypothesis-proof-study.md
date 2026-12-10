@@ -22,3 +22,4 @@
 19. [RHP19 平均傾き不等式と素数の利得](textbook/volumes/dream_thater/代数系/RHP/RHP19/index.md)
 20. [RHP20 theta核と周期写像の高さ](textbook/volumes/dream_thater/代数系/RHP/RHP20/index.md)
 21. [RHP21 深いレベルの共体積の一様評価](textbook/volumes/dream_thater/代数系/RHP/RHP21/index.md)
+22. [RHP22 局所次数と補助素点の誤差](textbook/volumes/dream_thater/代数系/RHP/RHP22/index.md)
