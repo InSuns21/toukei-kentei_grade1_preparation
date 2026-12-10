@@ -60,7 +60,13 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（ハンドルの芯への相対縮約）**
-> $d\ge2$、$0\le k\le d$ を整数とする。コンパクト Hausdorff 空間 $A$ に、ハンドル $H=D^k\times D^{d-k}$ を付着面 $E=S^{k-1}\times D^{d-k}$ の埋め込み $\phi:E\to A$ によって貼り合わせた商空間 $B=A\cup_\phi H$ を考える。
+> $d\ge2$、$0\le k\le d$ を整数とし、コンパクト Hausdorff 空間 $A$ を取る。ハンドルと付着面を
+
+$$
+H=D^k\times D^{d-k},\qquad E=S^{k-1}\times D^{d-k}
+$$
+
+> とする。埋め込み $\phi:E\to A$ によって貼り合わせた商空間 $B=A\cup_\phi H$ を考える。
 > $A$ と芯円板 $D^k\times\{0\}$ の像の和は $B$ の強変形レトラクトである。従って一回の付着は、$A$ に $k$ 次円板を芯の境界で貼る操作と、$A$ を固定したホモトピー同値で結ばれる。
 <!-- formal-statement-end -->
 
