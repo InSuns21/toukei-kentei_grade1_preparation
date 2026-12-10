@@ -220,7 +220,7 @@ $$
 
 出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
 
-例えば自由群 $E(K)/E(K)_{\rm tors}\simeq\mathbb Z^r$ の基底を選び、$P_K$ の像の整数座標を $(b_1,\ldots,b_r)$ とします（無限位数なら少なくとも一つ非零）。$P_K=pQ$ なら各 $b_i$ は $p$ の倍数です。従って $g=\gcd(b_1,\ldots,b_r)>0$ に対して $p\nmid g$ なら $P_K$ の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
+例えば自由アーベル群 $E(K)/E(K)_{\rm tors}\simeq\mathbb Z^r$ の基底を選び、$P_K$ の像の整数座標を $(b_1,\ldots,b_r)$ とします（無限位数なら少なくとも一つ非零）。$P_K=pQ$ なら各 $b_i$ は $p$ の倍数です。従って $g=\gcd(b_1,\ldots,b_r)>0$ に対して $p\nmid g$ なら $P_K$ の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
 
 一段の制御が適用できない素数を含む結果として、古典的な全素数版を独立に引用します。
 
