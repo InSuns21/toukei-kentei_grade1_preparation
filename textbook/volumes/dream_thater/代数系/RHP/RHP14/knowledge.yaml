@@ -1,0 +1,66 @@
+chapter: RHP14
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP13]
+forward_references: []
+concepts:
+  - id: rh-proof-study.symbol-rank
+    name: "剰余体上の独立性からの持ち上げ"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.digit-products
+    name: "桁分離された多項式積の独立性"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.tail-deficit
+    name: "次数の尾部不足による重みの減少"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.fock
+    name: "階乗重み付きFock形式"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.factorial-split
+    name: "階乗の桁分解と単元補正"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.fock]
+  - id: rh-proof-study.balanced
+    name: "Fock形式の平衡格子"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.fock]
+  - id: rh-proof-study.balanced-powers
+    name: "平衡格子を保つ割冪作用"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.balanced]
+  - id: rh-proof-study.bad-share
+    name: "深さに対する悪い方向の割合"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.smith-bad
+    name: "Smith指数による悪い方向数の上界"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.bad-share]
+  - id: rh-proof-study.smith-truncation
+    name: "合同行列の切断Smith指数"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.window
+    name: "重みの窓におけるSmith指数の平均上界"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.smith-truncation]
+  - id: rh-proof-study.tie-gram
+    name: "結合形式のGram多項式"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.fock]
