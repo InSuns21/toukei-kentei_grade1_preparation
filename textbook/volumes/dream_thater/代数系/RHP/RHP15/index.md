@@ -150,7 +150,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp15-slot -->
-**定義の確認。** 一座標で $H(0)=\mathcal O$, $H(-)=\pi\mathcal O$, $H(+)=\pi^{-1}\mathcal O$, $t=1$, $y(z)=\pi^2z$ とする。包含は $\pi\mathcal O\subset\mathcal O\subset\pi^{-1}\mathcal O$、二つの比較は $\pi H(+)=H(0)$ と $\pi H(0)=H(-)$、作用も $yH(+)=H(-)$ となり、全条件が成立する。二座標ではこれらをテンソル積に取り、一方の作用を他方の恒等写像と組み合わせれば、他方の状態は変わらない。
+**定義の確認**
+
+ 一座標で $H(0)=\mathcal O$, $H(-)=\pi\mathcal O$, $H(+)=\pi^{-1}\mathcal O$, $t=1$, $y(z)=\pi^2z$ とする。包含は $\pi\mathcal O\subset\mathcal O\subset\pi^{-1}\mathcal O$、二つの比較は $\pi H(+)=H(0)$ と $\pi H(0)=H(-)$、作用も $yH(+)=H(-)$ となり、全条件が成立する。二座標ではこれらをテンソル積に取り、一方の作用を他方の恒等写像と組み合わせれば、他方の状態は変わらない。
 <!-- definition-example-end -->
 
 ## 4. 検出を繰り返すための会計
@@ -195,7 +197,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp15-hecke-span -->
-**定義の確認。** $H=\mathbb Z_5^2$、$V=\{1\}$、$m=2,S_1=3$、$y_1=\operatorname{diag}(1,5^2)$ とする。対角作用素は $H$ を保ち、一作用素なので可換性も満たす。$P(H)=5^3H+y_1^2H$ であり、各方向のイデアルは $(5^3,1)=(1)$ と $(5^3,5^4)=(5^3)$。従って $P(H)=\mathbb Z_5 e_1+5^3\mathbb Z_5 e_2$ で、余長は3である。空集合の項があるので一般にも $p^{\sum_v S_v}H\subset P(H)$ となり、$P(H)$ は全階数を持つ。
+**定義の確認**
+
+ $H=\mathbb Z_5^2$、$V=\{1\}$、$m=2,S_1=3$、$y_1=\operatorname{diag}(1,5^2)$ とする。対角作用素は $H$ を保ち、一作用素なので可換性も満たす。$P(H)=5^3H+y_1^2H$ であり、各方向のイデアルは $(5^3,1)=(1)$ と $(5^3,5^4)=(5^3)$。従って $P(H)=\mathbb Z_5 e_1+5^3\mathbb Z_5 e_2$ で、余長は3である。空集合の項があるので一般にも $p^{\sum_v S_v}H\subset P(H)$ となり、$P(H)$ は全階数を持つ。
 <!-- definition-example-end -->
 
 <a id="thm-rhp15-walk"></a>
