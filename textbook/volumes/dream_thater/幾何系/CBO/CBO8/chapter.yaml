@@ -1,0 +1,26 @@
+id: CBO8
+title: "非単連結の場合：群環の交叉係数と基点の道"
+volume: foundations
+status: supplementary
+prerequisites: [CBO2, CBO3, CBO5, ATOP9]
+official_scope: []
+learning_objectives:
+  - 整数群環の有限和と非可換な積を計算できる
+  - 基点への道と向きを用いて交叉係数を計算し閉路の障害を説明できる
+  - 普遍被覆の相対鎖の自由基底と境界係数を導出できる
+  - 基点への道と向きの変更を右加群の境界行列で計算し整数係数への写像の限界を説明できる
+definitions:
+  - { id: CBO8-DEF-01, name: 整数群環 }
+  - { id: CBO8-DEF-02, name: 群環交叉係数 }
+theorems:
+  - { id: CBO8-PROP-01, name: 交点ラベルと二点を結ぶ閉路 }
+  - { id: CBO8-THM-01, name: 普遍被覆上の相対ハンドル鎖 }
+  - { id: CBO8-PROP-02, name: 群環交叉係数と持上げ境界の対応 }
+  - { id: CBO8-PROP-03, name: 基点の道と向きの変更則 }
+  - { id: CBO8-PROP-04, name: 増大写像と整数交叉数 }
+canonical_examples: [整数群環の積, 異なる群元での符号相殺, 非可換な基底変更]
+problem_patterns: [CBO8-A01, CBO8-A02, CBO8-A03, CBO8-A04, CBO8-B01, CBO8-B02, CBO8-B03, CBO8-B04, CBO8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
