@@ -1,0 +1,29 @@
+id: "RHP18"
+title: "Hermitian格子のArakelov次数と傾き"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP17, ANF4, ANF5]
+official_scope: []
+learning_objectives:
+  - 数体上のHermitian格子を定義し全埋め込みのGram行列式を計算する
+  - 有限指数と局所長さを結び付けArakelov次数の基底独立性を示す
+  - 飽和部分格子と商の計量から次数の加法性を証明する
+  - 階数2格子で最大傾きとHarder–Narasimhan型の分解を計算する
+  - 積公式と局所整数化の行列式から指数の二倍を導く
+definitions:
+  - { id: RHP18-DEF-01, name: "数体上のHermitian格子" }
+  - { id: RHP18-DEF-02, name: "Hermitian格子のArakelov次数" }
+  - { id: RHP18-DEF-03, name: "Hermitian格子の傾き" }
+  - { id: RHP18-DEF-04, name: "Hermitian格子の半安定性とHarder–Narasimhan型フィルトレーション" }
+theorems:
+  - { id: RHP18-PROP-01, name: "有限商の指数と局所長さ" }
+  - { id: RHP18-THM-02, name: "Arakelov次数の基底独立性" }
+  - { id: RHP18-THM-03, name: "飽和完全列における次数の加法性" }
+  - { id: RHP18-PROP-04, name: "直交階数2格子の傾き分解" }
+  - { id: RHP18-PROP-05, name: "有理Gram行列式と局所損失の会計" }
+canonical_examples: ["Gaussian整数格子", "有限商の局所長さ", "直交階数2格子", "有理Gram行列式の整数化"]
+problem_patterns: [RHP18-A1, RHP18-A2, RHP18-A3, RHP18-A4, RHP18-B1, RHP18-B2, RHP18-B3, RHP18-B4, RHP18-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
