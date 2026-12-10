@@ -8,7 +8,7 @@
 
 $\nabla$ は各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による [テンソルの共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) です。一回作用するごとに共変添字が一つ増えます。$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の計量縮約で、繰り返す上下添字は $1,\ldots,n$ について和を取ります。
 
-固定座標で $\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間偏微分です。一方、$D_t$ は [Ricci フローに沿う正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) によって動く枠で成分を時間微分する演算です。Ricci 曲率を $H$ と書くと、枠の輸送は $de_i/dt=H^\sharp e_i$ で、$H^\sharp$ は計量で一添字を上げた作用素です。スカラー関数には枠の補正がないので、熱演算を $L=\partial_t-\Delta$ とします。$C_{n,m}$ は次元と微分階数にのみ依存する正の定数で、評価の途中で大きくして構いません。
+固定座標で $\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間偏微分です。一方、$D_t$ は [Ricci フローに沿う正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) によって動く枠で成分を時間微分する演算です。[Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を $H$ と書くと、枠の輸送は $de_i/dt=H^\sharp e_i$ で、$H^\sharp$ は計量で一添字を上げた作用素です。スカラー関数には枠の補正がないので、熱演算を $L=\partial_t-\Delta$ とします。$C_{n,m}$ は次元と微分階数にのみ依存する正の定数で、評価の途中で大きくして構いません。
 
 各階数の曲率微分とそのノルム二乗を
 
@@ -52,9 +52,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-以下 $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。例えば $B$ の共変添字の組を $I=(i_1,\ldots,i_k)$ とし、$H_i{}^b=g^{ba}H_{ia}$ と書きます。$H_i{}^b\nabla_b B_I$ は [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) によって $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
+以下、任意の共変テンソル $A,B$ に対して $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。例えば $B$ の共変添字の組を $I=(i_1,\ldots,i_k)$ とし、$H_i{}^b=g^{ba}H_{ia}$ と書きます。$H_i{}^b\nabla_b B_I$ は [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) によって $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
 
-[曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) より $(D_t-\Delta)B_0=B_0*B_0$ です。任意の $k$ 共変テンソル $B$ について、[前講の交換計算](../RFL11/index.md#prop-rfl11-norm-evolution) は
+[曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) より $(D_t-\Delta)B_0=B_0*B_0$ です。任意の $k$ 共変テンソル $B$ について、交換子を $[D_t,\nabla]B=D_t(\nabla B)-\nabla(D_tB)$ と書きます。[前講の交換計算](../RFL11/index.md#prop-rfl11-norm-evolution) は
 
 $$
 [D_t,\nabla]B=\mathrm{Rm}*\nabla B+\nabla\mathrm{Rm}*B,
@@ -65,7 +65,7 @@ $$
 =\mathrm{Rm}*\nabla B+\nabla\mathrm{Rm}*B
 $$
 
-という構造を与えます。ここで交換子は $[D_t,\nabla]B=D_t(\nabla B)-\nabla(D_tB)$ です。第一式では [Ricci フローにおける接続の変分公式](../RFL2/index.md#cor-rfl2-flow-variations) により、Christoffel 係数 $\Gamma^b_{ij}$ の時間変分は
+という構造を与えます。第一式では [Ricci フローにおける接続の変分公式](../RFL2/index.md#cor-rfl2-flow-variations) により、[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) $\Gamma^b_{ij}$ の時間変分は
 
 $$
 \partial_t\Gamma^b_{ij}
@@ -115,7 +115,7 @@ $$
 >
 > 滑らかな Ricci フローの領域で $0<k\le1$、整数 $m\ge1$、$u_j=|\nabla^j\mathrm{Rm}|^2/k^2$ とする。定数 $b\ge1$ があり、$0\le j<m$ について $u_j\le b$ と仮定する。
 >
-> $A=32b$、$F=(A+u_{m-1})u_m$ と置くと、$n,m,b$ のみで決まる正定数 $c,C$ が存在して
+> $k,b$ は時空間で一定とする。$A=32b$、$F=(A+u_{m-1})u_m$ と置くと、$n,m,b$ のみで決まる正定数 $c,C$ が存在して
 
 $$
 LF\le -cF^2+C,\qquad
@@ -227,7 +227,7 @@ $$
 
 が成立します。この不等式は $Q$ 上の全ての接ベクトル $v$ について $g(t)(v,v)\ge g(t_0)(v,v)/2$ という意味です。実際、$g(t_0)$ で単位長の接ベクトル全体はコンパクトな $Q$ 上でコンパクトであり、そこで $g(t)(v,v)$ は $t=t_0$ で1です。連続性により一様に $1/2$ 以上となり、任意の $v$ へは二次の斉次性で戻せます。
 
-中心から $Q$ の外へ至る曲線 $\gamma$ の最初の境界到達までの部分は $g(t_0)$ 長が $2r$ 以上です。曲線パラメータを $v$ として速度 $d\gamma/dv$ に計量比較を適用し、[曲線長の定義](../../GEO/GEO12/index.md#def-geo12-length-energy) に従ってその部分の長さを積分すると
+中心から $Q$ の外へ至る曲線 $\gamma$ の最初の境界到達までの部分は $g(t_0)$ 長が $2r$ 以上です。曲線パラメータを $v$ として速度 $\gamma'(v)=d\gamma/dv$ に計量比較を適用します（計量の時刻 $t$ は固定）。[曲線長の定義](../../GEO/GEO12/index.md#def-geo12-length-energy) に従ってその部分の長さを積分すると
 
 $$
 \int|\gamma'(v)|_{g(t)}\,dv
@@ -235,11 +235,11 @@ $$
 \ge\sqrt2 r.
 $$
 
-ここでプライムは曲線パラメータの微分であり、計量の時刻 $t$ は固定しています。従って時刻 $t$ の距離が $r$ 以下の点は $Q$ に含まれます。
+従って時刻 $t$ の距離が $r$ 以下の点は $Q$ に含まれます。
 
 このような時刻近傍が $[a,b]$ を覆います。有限部分被覆に対応する有限個の $Q$ の和集合を取ればコンパクト包含が成立します。
 
-距離の連続性には、点 $x_0$ を固定して $r$ を $d_{t_0}(p,x_0)+2$ より大きく取ります。$x_0$ の小さい座標近傍で $d_t(x,x_0)$ は座標直線の長さ以下であり、滑らかさから一様に $C|x-x_0|$ 以下です。ここで右辺は座標差の Euclid ノルムです。
+距離の連続性には、点 $x_0$ を固定して $r$ を $d_{t_0}(p,x_0)+2$ より大きく取ります。$x_0$ の小さい座標近傍で $d_t(x,x_0)$ は座標直線の長さ以下であり、滑らかさから座標近傍の小さな閉球上で計量行列の二次形式は $C^2$ 倍の Euclid 計量以下です。座標直線の速度は一定の座標差なので、その長さを積分すれば一様に $C|x-x_0|$ 以下です。ここで右辺は座標差の Euclid ノルムです。
 
 $t$ を $t_0$ に近付けると、上の $Q$ 上で任意の $0<\epsilon<1/2$ に対して
 
@@ -309,13 +309,13 @@ $R'\le\ell=d_s(p,x)<R$ では完備性と [Hopf--Rinow の定理](../../GEO/GEO1
 
 [動く距離の滑らかな上側評価](../RFL11/index.md#lem-rfl11-distance-support) の証明は、一本の最短測地線の固定時刻での指数写像とエネルギー変分だけを使っています。閉多様体という前提のうち最短測地線の存在がここでも満たされるので、同じ曲線族を選べます。
 
-接点の時刻を $s_0$、点を $q$ と書きます。長さ $\ell$ の単位速最短測地線 $\gamma:[0,\ell]\to M$ に沿い、$g(s_0)$ で $E_1=\gamma'$ とする [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) の正規直交枠 $E_i$ を取ります。終点は $g(s_0)$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) $x=\exp_q(\sum_i z_i E_i(\ell))$ で表示し、曲線パラメータ $v$ に対して曲線を
+接点の時刻を $s_0$、点を $q$ と書きます。長さ $\ell$ の単位速最短測地線 $\gamma:[0,\ell]\to M$ の速度を $\gamma'(v)=d\gamma/dv$ とし、曲線に沿い、$g(s_0)$ で $E_1=\gamma'$ とする [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) の正規直交枠 $E_i$ を取ります。終点は $g(s_0)$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) $x=\exp_q(\sum_i z_i E_i(\ell))$ で表示し、曲線パラメータ $v$ に対して曲線を
 
 $$
 \gamma_z(v)=\exp_{\gamma(v)}\left(\frac v\ell\sum_i z_i E_i(v)\right)
 $$
 
-と変形します。指数写像は $g(s_0)$ で固定し、$v$ による速度を使って
+と変形します。[指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) は $g(s_0)$ で固定し、$v$ による速度を使って
 
 $$
 \mathcal E(z,s)=\frac12\int_0^\ell|\partial_v\gamma_z(v)|_{g(s)}^2\,dv,
@@ -418,7 +418,7 @@ $$
 
 が定義できます。ハットは新しい計量で測る量を表します。元の時刻を $t'=t-\lambda^{-1}+s/\lambda$ と書けば $dt'/ds=1/\lambda$ なので $\partial_s\widehat g=\partial_{t'}g$ です。[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によりこれも Ricci フローで、距離は $\sqrt\lambda$ 倍、曲率ノルムは $\lambda^{-1}$ 倍です。元の半径 $r$ は $\sqrt\lambda r\ge1$ になるため半径1の球で上界 $k=K/\lambda\in(0,1]$ が成立します。
 
-ただし正規化評価の内球半径 $1/2$ が元の半径 $r/2$ を覆うとは限りません。任意の目標点 $x$ ($d_t(p,x)\le r/2$) を評価するため、中心は $p$ のまま、正規化した半径 $\widehat r=\sqrt\lambda r\ge1$ に対して上の帰納を半径 $R_j\widehat r$ で実行します。距離の上側評価での時間下界に $\ell$ が現れるので、切り落としの幅も $\delta\widehat r$ へ変えます。実際 $R'\widehat r\le\ell\le R\widehat r$ で
+正規化後の計量は各時刻で完備です（距離が正の定数倍になるだけなので Cauchy 列と収束は変わりません）。ただし正規化評価の内球半径 $1/2$ が元の半径 $r/2$ を覆うとは限りません。任意の目標点 $x$ ($d_t(p,x)\le r/2$) を評価するため、中心は $p$ のまま、正規化した半径 $\widehat r=\sqrt\lambda r\ge1$ に対して上の帰納を半径 $R_j\widehat r$ で実行します。距離の上側評価での時間下界に $\ell$ が現れるので、切り落としの幅も $\delta\widehat r$ へ変えます。実際 $R'\widehat r\le\ell\le R\widehat r$ で
 
 $$
 L\rho\ge-C_n(\widehat r+\widehat r^{-1}),
@@ -511,7 +511,7 @@ $$
 ### RFL12-A03 放物スケールの四階
 - Level: A
 
-計量を4倍するとき四階曲率微分のノルムとノルム二乗は何倍か。
+完備な Riemann 計量を4倍するとき四階曲率微分のノルムとノルム二乗は何倍か。
 
 <!-- solution-start -->
 固定時刻で [曲率と曲率導関数の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を適用します。接続は不変、曲率の4共変成分は4倍なので四階微分も成分は4倍です。8共変テンソルのノルム二乗は逆計量8個で縮約するため $4^2 4^{-8}=4^{-6}=1/4096$ 倍。ノルムはその平方根 $1/64$ 倍です。
