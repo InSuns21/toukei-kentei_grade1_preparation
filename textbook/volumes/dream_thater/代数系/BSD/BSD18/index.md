@@ -8,9 +8,18 @@ $E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は無限遠 cu
 
 $K$ は基本判別式 $d<-4$ の虚二次体で、$N$ の全素因数が分裂する [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。
 
-環類体 $H_n$ 上の点を $y_n$、基本の点を $P_K=\operatorname{Tr}_{H_1/K}y_1$ と書きます。
+[環類体](../BSD13/index.md#def-bsd13-ring-class-field) $H_n$ 上のCM点の像を $y_n\in E(H_n)$ とし、各導手で向きを整合的に選びます。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) に従い、基本の点を
+
+$$
+P_K=\operatorname{Tr}_{H_1/K}y_1
+=\sum_{g\in\operatorname{Gal}(H_1/K)}gy_1
+$$
+
+と書きます。加算は楕円曲線の群法です。
 
 ## 2. 点の族を局所制約へ変換する
+
+奇素数 $p\nmid Nd$ を固定し、導手 $m$ を相異なる [Kolyvagin補助素数](../BSD17/index.md#def-bsd17-prime) の積（空積1を許す）とします。$\ell$ は $m$ を割らない補助素数です。$a_\ell=\ell+1-\#E(\mathbb F_\ell)$ は良還元での点数から得る整数です。
 
 導手 $n=m\ell$ を変えると [Heegner点の導手間トレース関係](../BSD17/index.md#thm-bsd17-norm) により
 
@@ -18,10 +27,18 @@ $$
 \operatorname{Tr}_{H_n/H_m}y_n=a_\ell y_m
 $$
 
-となります。奇素数 $p\nmid Nd$ に対する [Kolyvagin補助素数](../BSD17/index.md#def-bsd17-prime) では $p\mid a_\ell,\ell+1$ です。[派生作用素の恒等式](../BSD17/index.md#thm-bsd17-identity) は
+となります。補助素数の条件から $p\mid a_\ell$ かつ $p\mid\ell+1$ です。$\sigma_\ell$ は位数 $\ell+1$ の $\operatorname{Gal}(H_n/H_m)$ の生成元とします。[派生作用素](../BSD17/index.md#def-bsd17-derivative) の記法で
 
 $$
-(\sigma_\ell-1)D_\ell=(\ell+1)-\operatorname{Tr}_\ell
+T_\ell=\sum_{i=0}^{\ell}\sigma_\ell^i,\qquad
+D_\ell=\sum_{i=1}^{\ell}i\sigma_\ell^i,\qquad
+D_m=\prod_{q\mid m}D_q
+$$
+
+です（$D_1=1$）。$T_\ell$ を点に作用させることは点のトレースを取ることです。[派生作用素の恒等式](../BSD17/index.md#thm-bsd17-identity) は
+
+$$
+(\sigma_\ell-1)D_\ell=(\ell+1)-T_\ell
 $$
 
 です。$D_m y_n$ に作用させれば、トレースと $D_m$ が可換なので
@@ -31,17 +48,42 @@ $$
 =(\ell+1)D_my_n-a_\ell D_my_m.
 $$
 
-右辺は $pE(H_n)$ に入ります。全ての導手因子に同じ計算を行い、前講と同じ代表元の和を取って大域的に不変な剰余類を構成します。この不変性から、降下の仮定の下で [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使って $\kappa_n\in H^1(K,E[p])$ を得ます。$\kappa_1=\delta(P_K)$ です。
+右辺は
 
-重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。非分岐条件を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。
+$$
+p\left(\frac{\ell+1}{p}D_my_n-\frac{a_\ell}{p}D_my_m\right)
+$$
+
+なので $pE(H_n)$ に入ります。
+
+環類体のGalois群は可換で、$D_m$ の $E(H_m)$ への作用は制限で与えられます。
+
+全ての導手因子に同じ計算を行い、[派生点の剰余類の不変性](../BSD17/index.md#thm-bsd17-invariance) に従って $G_n=\operatorname{Gal}(H_n/K)$ の $\Gamma_n=\operatorname{Gal}(H_n/H_1)$ に関する剰余類代表集合 $R_n$ を取り、
+
+$$
+P_n=\sum_{s\in R_n}sD_ny_n
+$$
+
+を作ります。$G_n$ が固定するのは点そのものではなく $[P_n]\in E(H_n)/pE(H_n)$ です。
+
+さらに $E(H_n)[p]=0$ と仮定して [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使うと $\kappa_n\in H^1(K,E[p])$ を得ます。
+
+ここで $H^1$ は連続Galoisコホモロジー、$\delta=\delta_p$ は [Kummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) で、点の剰余類を一次類へ送ります。以下では点 $P$ に対する $\delta([P])$ を $\delta(P)$ とも略記します。
+$\kappa_1=\delta([P_K])$ です。
+
+このように導手の異なる点がトレース関係で結ばれる族を、ここではEuler系型の点の族と呼びます。重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。[非分岐一次コホモロジー](../../GCO/GCO6/index.md#def-gco6-unramified) の部分群（慣性群への制限が零）を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。
 
 前講の [Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の下で、$\kappa_m$ は $U_v$ に、$\kappa_{m\ell}$ は $T_v$ に局所化されます。
 
 ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。
 
-具体的には $P_m$ を前講の降下に用いた派生点とし、$v$ での完全分裂により $P_m$ を $E(K_v)$ の点と見なします。
+以下の位数比較は引用する算術定理の設定で用います。ここでは $p\ge5$ とし、$E[p]$ の基底で表した [Galois表現](../BSD8/index.md#def-bsd8-galois-representation) が $\operatorname{GL}_2(\mathbb F_p)$ へ全射である場合に限定して、Grossの法 $p$ の比較を用います。
 
-$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
+$P_m$ は上で作った導手 $m$ の派生点です。
+
+補助素点 $v$ が $H_m/K$ で完全分裂するため、その上の素点を一つ選ぶと完備化は $K_v$ に一致し、$P_m$ を $E(K_v)$ の点と見なせます。
+
+$\operatorname{loc}_v$ は大域類を完備化 $K_v$ へ制限する写像です。$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
 
 $$
 \operatorname{ord}(\bar\kappa_{m\ell,v})
@@ -52,7 +94,19 @@ $$
 
 ## 3. 局所直交性で大域クラスを検出する
 
-有限次元のベクトル空間の間の完全な双線形ペアリングでは、どちらの側からも相手の双対空間への写像が同型になります。ここでは [局所Tate双対性](../../GCO/GCO5/index.md#thm-gco5-local-duality) の局所不変量を $p$-torsion の値域 $\mathbb F_p$ と同一視して使います。$E[p]$ とそのCartier双対は Weil pairing によって同一視できます。
+有限次元のベクトル空間の間の完全な双線形ペアリングでは、どちらの側からも相手の双対空間への写像が同型になります。
+
+有限の離散連続Galois加群 $M$（$pM=0$）に対し、[Cartier双対](../../GCO/GCO5/index.md#def-gco5-cartier-dual) を $M^*=\operatorname{Hom}(M,\mu_p)$ と書きます。
+
+ここで $\mu_p$ は1の $p$ 乗根の群で、双対の作用は元と値の双方のGalois作用から定まります。
+[局所Tate双対性](../../GCO/GCO5/index.md#thm-gco5-local-duality) の値は $\mathbb Q/\mathbb Z$ に入ります。双加法性と $pM=0$ により $p$ 倍で消えるので、
+
+$$
+(\mathbb Q/\mathbb Z)[p]\longrightarrow\mathbb F_p,\qquad
+a/p+\mathbb Z\longmapsto a\bmod p
+$$
+
+という加法群の同型で値を読み替えます。$E[p]$ とそのCartier双対は [Weil pairingの完全性とGalois同変性](../BSD8/index.md#thm-bsd8-weil-properties) により同一視できます。無限素点の一次群は奇素数係数なら零です（複素素点の群は自明、実素点のGalois群の位数2は $p$ と互いに素）。
 
 例えば大域類 $c$ が通常の局所条件を満たし、$b$ が一つの補助素点以外でその直交条件を満たせば、その一つの素点にも制約がかかります。
 
@@ -81,7 +135,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-両類が非分岐となる有限集合の外では局所不変量が零です。必要な素点を含む有限集合で [大域局所化像の相互直交性](../../GCO/GCO6/index.md#thm-gco6-image) を適用すると
+係数と両類が分岐する素点は有限個です。[S外非分岐Galois群](../../GCO/GCO6/index.md#def-gco6-s) の条件を満たすよう、これらと $w$、無限素点、$p$ の上の素点を含む有限集合 $S$（少なくとも一つの有限素点を含む）を取ります。$S$ の外では [非分岐類同士のペアリングの消滅](../../GCO/GCO5/index.md#thm-gco5-unramified-pairing) により局所不変量は零です。$S$ に対し次数1の [大域局所化像の相互直交性](../../GCO/GCO6/index.md#thm-gco6-image) を適用すると
 
 $$
 0=\sum_v\langle\operatorname{loc}_v c,\operatorname{loc}_v b\rangle_v
@@ -91,7 +145,21 @@ $$
 これが結論です。
 <!-- proof-end -->
 
-例として $V=W=\mathbb F_5^2$、ペアリングを $(x,y),(u,v)\mapsto xu+yv$ とします。通常の条件を $U=\mathbb F_5(1,0)$ とすると、直交補は $U^\perp=\mathbb F_5(0,1)$。局所化がそれぞれ $(a,0),(0,b)$ なら積は零です。一つの素点だけ後者が $(2,0)$ なら積は $2a$ となり、和の零から $a=0$ が従います。
+例として $V=W=\mathbb F_5^2$ とし、標準基底の座標でペアリング $B((x,y),(u,v))=xu+yv$ を定めます。両変数で線形であり、相手の基底 $(1,0),(0,1)$ に順にペアリングすれば二つの座標が復元されます。従って両側で非退化、同次元なので完全です。[直交補の定義](../../GCO/GCO5/index.md#def-gco5-annihilator) から、通常の条件 $U=\mathbb F_5(1,0)$ に対し
+
+$$
+(u,v)\in U^\perp
+\ \Longleftrightarrow\ 
+B((a,0),(u,v))=au=0\quad(\forall a\in\mathbb F_5).
+$$
+
+$a=1$ を代入すれば $u=0$ が必要であり、逆に $u=0$ なら任意の $a$ に対して零です。
+
+従って $U^\perp=\mathbb F_5(0,1)$ です。
+
+局所化がそれぞれ $(a,0),(0,b)$ ならペアリングは零です。
+
+一つの素点だけ後者が $(2,0)$ なら値は $2a$ となり、大域和の零から $2a=0$、逆元 $3$ を掛けて $a=0$ が従います。
 
 この例は実際の局所コホモロジーを置き換えたものではなく、制約の線形代数を抽出したモデルです。実際の局所比較では大域類を検出する補助素点をČebotarev密度定理で選び、条件を変更するたびに [Selmer構造の比較完全列](../../GCO/GCO7/index.md#thm-gco7-comparison) を適用します。任意の類を一つの素点で必ず検出できるという仮定を勝手に追加してはいけません。Galois表現の像・局所条件・複数の導手の比較がこの選択を支えます。
 
@@ -101,7 +169,19 @@ $$
 
 [Shaの素数成分](../BSD10/index.md#def-bsd10-primary) として $X[p^\infty]=\bigcup_{n\ge1}X[p^n]$ を使います。
 
-[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
+数体上のMordell–Weil定理（Silverman, *The Arithmetic of Elliptic Curves*, 第2版, VIII.6.7；有理数体版は [EC6](../../EC/EC6/index.md#thm-ec6-general-mw)）により $A$ は有限生成です。[有限生成Abel群の構造定理](../../MOD/MOD2/index.md#thm-mod2-fg-abelian) から
+
+$$
+A\simeq\mathbb Z^r\oplus F,\qquad F=E(K)_{\rm tors}
+$$
+
+で $r$ は自由部分の階数、$F$ は有限位数点の有限群です。
+
+$B[p^n]$ は可換群 $B$ の $p^n$ 倍写像の核、$\#B$ は有限群の位数（元の数）を表します。
+
+$S_n$ は有限です。実際、良還元で剰余標数が $p$ と異なる素点では局所Kummer像は非分岐部分群に一致します（[Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の証明(1)の $p$ 分点の構成を $p^n$ 分点に置き換えればよい；Jetchev, Proposition 3.1）。
+
+従って $p$ の上の素点、悪還元素点、無限素点を含む有限集合について [有限SのPoitou–Tate九項完全列](../../GCO/GCO6/index.md#thm-gco6-poitou-tate) の有限大域一次群に入ります。この議論は一般の数体上の曲線にも適用できます。
 
 <a id="thm-bsd18-dimension"></a>
 
@@ -130,7 +210,9 @@ $$
 \#(F/pF)=\frac{\#F}{\#pF}=\#F[p].
 $$
 
-両辺の群は $p$ で消えるから、次元も等しく $t$ です。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) は
+$F[p]=A[p]$ であり、$F/pF$ と $F[p]$ はともに $p$ 倍で零になるので $\mathbb F_p$ ベクトル空間です。
+有限次元 $d$ の空間の位数は $p^d$ だから、上の位数の等式から $\dim_{\mathbb F_p}(F/pF)=t$ です。
+[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) は
 
 $$
 0\longrightarrow A/pA\longrightarrow S_1\longrightarrow X[p]\longrightarrow0.
@@ -143,11 +225,17 @@ $$
 
 ### 適用例
 
-$p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\infty]=0$ です。逆に $\dim S_1=2$ なら、$r=2,t=0,X[p]=0$ と $r=1,t=0,\dim X[p]=1$ の区別がこの等式だけではできません（これは次元等式単独の可能性の比較であり、曲線の実在を主張しません）。
+$p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\infty]=0$ です。
+
+逆に $\dim S_1=2$ なら、$r=2,t=0,X[p]=0$ と $r=1,t=0,\dim X[p]=1$ の区別がこの等式だけではできません（これは次元等式単独の可能性の比較であり、曲線の実在を主張しません）。
 
 ## 5. Kolyvaginの算術的入力
 
-まず、非零の基本Heegner点のKummer類から一段のSelmer群を制御する具体的な版を引用します。$\rho_{E,p}$ は $G_{\mathbb Q}$ の $E[p]$ 上の作用を表す表現です。
+まず、非零の基本Heegner点のKummer類から一段のSelmer群を制御する具体的な版を引用します。
+
+$\rho_{E,p}$ は [Galois表現](../BSD8/index.md#def-bsd8-galois-representation) の法 $p$ 版で、絶対Galois群 $G_{\mathbb Q}$ の $E[p]$ 上の作用を表します。
+
+$E[p]$ の $\mathbb F_p$ 基底を一つ選んで作用を行列にすれば $\operatorname{GL}_2(\mathbb F_p)$ への準同型となります。全射性とはすべての可逆行列が作用として実現されることです。
 
 <a id="thm-bsd18-modp"></a>
 
@@ -170,7 +258,11 @@ $$
 
 出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
 
-例えば $E(K)/E(K)_{\rm tors}$ が自由アーベル群で、$P_K$ の座標の最大公約数を $g>0$ とすると、$p\nmid g$ なら自由部分の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
+例えば自由アーベル群 $E(K)/E(K)_{\rm tors}\simeq\mathbb Z^r$ の基底を選び、$P_K$ の像の整数座標を $(b_1,\ldots,b_r)$ とします（無限位数なら少なくとも一つ非零）。
+
+$P_K=pQ$ なら各 $b_i$ は $p$ の倍数です。
+
+従って $g=\gcd(b_1,\ldots,b_r)>0$ に対して $p\nmid g$ なら $P_K$ の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
 
 一段の制御が適用できない素数を含む結果として、古典的な全素数版を独立に引用します。
 
@@ -190,6 +282,8 @@ $$
 
 ## 6. 指数と長さの評価
 
+有限指数 $I=[E(K):\mathbb ZP_K]$ は部分群 $\mathbb ZP_K$ の剰余類の個数です。$I$ が有限のとき $\operatorname{ord}_p I$ は $p^m\mid I$ となる最大の非負整数 $m$ を表します。以下の評価は基点付きモジュラー写像で構成した点について引用します。
+
 位数が $p$ のべきである有限アーベル群 $B$ の長さを $\log_p\#B$ と書きます。例えば $B=\mathbb Z/p^2\oplus\mathbb Z/p$ なら長さは $2+1=3$ です。完全列 $0\to B_1\to B_2\to B_3\to0$ では $\#B_2=\#B_1\#B_3$ なので長さが加法的です。
 
 <a id="thm-bsd18-index"></a>
@@ -197,7 +291,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Heegner点指数による素数成分の上界：引用）**
 >
-> 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る無限位数の基本Heegnerトレース $P_K$ をとる。
+> 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、無限遠 cusp を零点に送るモジュラー写像から得る無限位数の基本Heegnerトレース $P_K$ をとる。
 > 素数 $p$ は $2Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現は全射とする。Heegner点の指数の $p$ 進付値を
 
 $$
@@ -213,7 +307,7 @@ $$
 
 指数 $I=[E(K):\mathbb ZP_K]$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) によります。
 
-出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。
+出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。同論文 §4.1.4 での指数の付値を $m_0=m$ とし、非負整数 $m_\infty$ を用いる式 (1) から $p^{2(m_0-m_\infty)}\le p^{2m}$ となります。
 
 $m$ は指数そのものではなくその $p$ 進付値です。
 
@@ -245,7 +339,12 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$A/p^nA\simeq(\mathbb Z/p^n)^r\oplus F/p^nF$ です。$p^n$ 倍写像の核と像から $\#F/p^nF=\#F[p^n]$。従って [有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の位数を取ると
+$A/p^nA\simeq(\mathbb Z/p^n)^r\oplus F/p^nF$ です。有限群 $F$ 上の $p^n$ 倍写像の核は $F[p^n]$、像は $p^nF$ なので
+
+$$
+\#(F/p^nF)=\frac{\#F}{\#p^nF}=\#F[p^n].
+$$
+従って [有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の位数を取ると
 
 $$
 \#S_n=p^{nr}\#F[p^n]\#X[p^n].
@@ -258,7 +357,7 @@ $$
 最後の真の包含以降すべて等しくなり、和集合 $X[p^\infty]$ の位数も $p^C$ 以下となります。
 <!-- proof-end -->
 
-全素数への移行にはさらに条件が要ります。$X$ はねじれ群（各類は有限拡大で消え、制限・余制限の合成が拡大次数倍となる）なので素数成分の直和です。各成分が有限でも、例えば $\bigoplus_q\mathbb Z/q$（$q$ は全素数）は無限群です。従って全体の有限性には、有限個を除く成分が零であり、残る各成分が有限であることが必要です。
+全素数への移行にはさらに条件が要ります。$X$ はねじれ群です（[Shaの素数成分](../BSD10/index.md#def-bsd10-primary) の前後で示したねじれ性と素数成分分解）。各元の位数を素数べきに分解してBézoutの等式を適用すると $X=\bigoplus_q X[q^\infty]$ となります。各成分が有限でも、例えば $\bigoplus_q\mathbb Z/q$（$q$ は全素数）は無限群です。従って全体の有限性には、有限個を除く成分が零であり、残る各成分が有限であることが必要です。
 
 また $X=\mathbb Q_p/\mathbb Z_p$ という群の模型では $\#X[p^n]=p^n$。各有限段が有限でも一様有界ではありません。[素数成分の停止判定](../BSD10/index.md#thm-bsd10-stabilization) もこの違いを検出します。
 
@@ -305,12 +404,18 @@ $(x,y)$ が直交補に入る条件は、すべての $a$ に対し $a(x+2y)=0$�
 
 - Level: A
 
-$E(K)\simeq\mathbb Z^2\oplus\mathbb Z/15$、$\dim_{\mathbb F_3}\operatorname{Sel}_3(E/K)=5$ と仮定する。次元等式が与える $\dim_{\mathbb F_3}X[3]$ を求めよ。
+次元等式の計算モデルとして $E(K)\simeq\mathbb Z^2\oplus\mathbb Z/15$、$\dim_{\mathbb F_3}\operatorname{Sel}_3(E/K)=5$ と仮定する（具体的な曲線の実在を主張しない）。次元等式が与える $\dim_{\mathbb F_3}X[3]$ を求めよ。
 
 <!-- solution-start -->
 ### 詳細解答
 
-$\mathbb Z/15$ で $3x=0$ となる元は $0,5,10$。従って $t=1$。 [有限Selmer次元による階数制御](#thm-bsd18-dimension) から $5=2+1+\dim X[3]$、よって次元2、位数9である。
+$\mathbb Z/15$ で $3x=0$ となる元は $0,5,10$。従って $t=1$。 [有限Selmer次元による階数制御](#thm-bsd18-dimension) から
+
+$$
+5=2+1+\dim_{\mathbb F_3}X[3].
+$$
+
+よって次元 $5-2-1=2$、位数 $3^2=9$ である。
 <!-- solution-end -->
 
 <a id="bsd18-a4"></a>
@@ -356,7 +461,9 @@ $r=1$、$F=\mathbb Z/9$、$p=3$ とする。全 $n\ge1$ で $\log_3\#S_n\le n+\m
 <!-- solution-start -->
 ### 詳細解答
 
-$\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。
+$F=\mathbb Z/9$ の元 $x\bmod9$ について $3^nx=0$ は $9\mid3^nx$ と同値である。
+$n=1$ なら $x$ は3の倍数で3個、$n\ge2$ なら全9個である。
+従って $\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。
 
 $n=1$ なら9、$n=2$ なら81。
 
@@ -374,9 +481,15 @@ $n=1$ なら9、$n=2$ なら81。
 <!-- solution-start -->
 ### 詳細解答
 
-$X_1[5^n]$ は $\mathbb Z/25$ の $5^n$ 倍で消える元なので位数 $5^{\min(n,2)}$。
+$X_1[5^n]$ の元 $x\bmod25$ は $25\mid5^nx$ を満たす。$n=1$ では5の倍数で5個、$n\ge2$ ではすべての25個なので位数は $5^{\min(n,2)}$。
 
-$X_2[5^n]$ は $5^{-n}\mathbb Z_5/\mathbb Z_5$ で、$5^n$ 倍によって $\mathbb Z_5/5^n\mathbb Z_5$ と同型、位数 $5^n$。
+$x+\mathbb Z_5$ が $X_2[5^n]$ に入る条件は $5^nx\in\mathbb Z_5$、すなわち $x\in 5^{-n}\mathbb Z_5$ である。従って
+
+$$
+X_2[5^n]=5^{-n}\mathbb Z_5/\mathbb Z_5.
+$$
+
+写像 $x+\mathbb Z_5\mapsto 5^nx+5^n\mathbb Z_5$ は代表元を変えても値が変わらず、逆写像は $z+5^n\mathbb Z_5\mapsto 5^{-n}z+\mathbb Z_5$ である。従って $\mathbb Z_5/5^n\mathbb Z_5$ と同型で、位数は $5^n$。
 
 $n=1$ はどちらも5だが、前者は $n=2$ で25に停止し後者は増大し続ける。有限性を示すには一様な上界など追加情報が要る。
 <!-- solution-end -->
@@ -405,7 +518,7 @@ $P_K$ が無限位数で、一段Selmer制御の全仮定が $p=7$ で成立す�
 
 - Level: C
 
-第1節の設定とし、Gross–Zagier公式の仮定が成立して $L'(E/K,1)\ne0$ とする。
+第1節の設定とし、[最適モジュラー写像](../BSD12/index.md#def-bsd12-optimal) を用いる。Gross–Zagier公式の仮定が成立して $L'(E/K,1)\ne0$ とする。ここでプライムは複素変数 $s$ に関する微分を $s=1$ で評価した値である。
 
 $p=5$ で一段Selmer制御の全仮定が成立し、階数を求めた後で指数 $I=63$ と判明した。
 
