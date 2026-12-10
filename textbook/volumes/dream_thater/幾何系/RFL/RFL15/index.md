@@ -268,7 +268,16 @@ $$
 
 これを上の時間微分へ代入すれば所望の方程式です。$c(0)=1$、$s(0)=0$、$\psi_0=\mathrm{id}$ から初期値も一致します。$X$ の完備性は全ての $t\in I$ で $\psi_{s(t)}$ が全域微分同相として存在することに使いました。
 
-逆方向では $\Phi_t$ が滑らかな微分同相族なので $W_t=(\partial_t\Phi_t)\circ\Phi_t^{-1}$ は生成ベクトル場です。$\Phi_0=\mathrm{id}$ から $W_0=X$ であり、$a'(0)=da/dt|_{t=0}$ です。[時間依存引き戻しの微分公式](../RFL4/index.md#rfl4-time-dependent-pullback) を初期計量 $g$ に適用し、積の微分と $a(0)=1$ を使うと
+逆方向では $\Phi_t$ が滑らかな微分同相族なので $W_t=(\partial_t\Phi_t)\circ\Phi_t^{-1}$ は生成ベクトル場です。$\Phi_0=\mathrm{id}$ から $W_0=X$ であり、$a'(0)=da/dt|_{t=0}$ です。
+
+初期時刻では引き戻しの座標成分は $g_{ab}(\Phi_t(x))\partial_i\Phi_t^a\partial_j\Phi_t^b$ です。三因子を微分する際、$\partial_i\Phi_0^a=\delta_i^a$ と $\left.\partial_t\partial_i\Phi_t^a\right|_0=\partial_iX^a$ を使います。
+
+$$
+\left.\partial_t(\Phi_t^*g)_{ij}\right|_0
+=X^a\partial_a g_{ij}+g_{aj}\partial_iX^a+g_{ia}\partial_jX^a.
+$$
+
+これは [微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) の証明で求めた Lie 微分の成分です。写像族が自律的な流れでなくても、初期時刻の速度だけで同じ式が得られます。積の微分と $a(0)=1$ を使うと
 
 $$
 -2\operatorname{Ric}(g)
