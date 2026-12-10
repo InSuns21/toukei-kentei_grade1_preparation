@@ -1,0 +1,23 @@
+id: HCP12
+title: "次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性"
+volume: foundations
+status: supplementary
+prerequisites: [HCP4, HCP5, HCP8, HCP10, HCP11, ETO12]
+official_scope: []
+learning_objectives:
+  - 四次元で残る原始中間次数を特定し射影の核・像・冪等性を証明する
+  - 原始射影が代数的サイクル類を保つことと生成判定を証明する
+  - 射影空間の積で原始部分とそのサイクルを計算する
+  - 滑らかな三次超曲面の引用定理から有理Hodge予想を導き適用範囲を区別する
+  - 有限体上のTate予想の固定部分とtwistを説明しモチーフとの接点を区別する
+definitions: []
+theorems:
+  - { id: HCP12-PROP-01, name: 中央次数の原始射影 }
+  - { id: HCP12-PROP-02, name: 原始成分の生成判定 }
+  - { id: HCP12-THM-01, name: 三次超曲面の整数Hodge予想 }
+canonical_examples: [射影直線と射影三次元空間の積, 射影平面の積, 滑らかな三次超曲面, Frobenius作用の線形模型]
+problem_patterns: [HCP12-A1, HCP12-A2, HCP12-A3, HCP12-A4, HCP12-B1, HCP12-B2, HCP12-B3, HCP12-B4, HCP12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 5, review: 2 }

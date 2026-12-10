@@ -1,0 +1,24 @@
+id: HCP10
+title: "Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界"
+volume: foundations
+status: supplementary
+prerequisites: [HCP1, HCP9, DEF1-12, DEF1-13]
+official_scope: []
+learning_objectives:
+  - 整数局所系・平坦接続・正則フィルトレーション・偏極によって純Hodge構造の変動を判定する
+  - 固定有理類の型判定を商束の正則方程式に変換し局所Hodge locusの解析性を証明する
+  - 楕円曲線の周期のテンソル模型から固定類のHodge locusと全非零有理類の出現場所を計算する
+  - Cattani–Deligne–Kaplanの定理の仮定と連結成分の像の代数性を説明しHodge予想との違いを区別する
+definitions:
+  - { id: HCP10-DEF-01, name: 偏極付き整数純Hodge構造の変動 }
+  - { id: HCP10-DEF-02, name: 固定類の局所Hodge locus }
+theorems:
+  - { id: HCP10-PROP-01, name: 局所Hodge locusの解析性 }
+  - { id: HCP10-PROP-02, name: 楕円周期のテンソル模型の型判定 }
+  - { id: HCP10-THM-01, name: Cattani–Deligne–KaplanのHodge locus代数性 }
+canonical_examples: [上半平面上の楕円曲線の変動, 重さ0の定数構造, 二つの楕円周期のテンソル模型, 指数関数のグラフ]
+problem_patterns: [HCP10-A1, HCP10-A2, HCP10-A3, HCP10-A4, HCP10-B1, HCP10-B2, HCP10-B3, HCP10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

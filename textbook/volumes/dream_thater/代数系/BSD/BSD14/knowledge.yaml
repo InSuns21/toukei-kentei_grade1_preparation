@@ -1,0 +1,72 @@
+chapter: BSD14
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD13, BSD2]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd14-point-trace
+    name: "楕円曲線点のトレース"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.associativity, algebra.extension-degree]
+  - id: elliptic-curve.bsd14-trace-descent
+    name: "点のトレースによる降下と推移性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd14-point-trace]
+  - id: elliptic-curve.bsd14-heegner-trace
+    name: "Heegner点とそのトレース"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-trace-descent, elliptic-curve.bsd13-reciprocity, elliptic-curve.bsd12-optimal-quotient]
+  - id: elliptic-curve.bsd14-class-sum
+    name: "イデアル類によるHeegnerトレース表示"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-heegner-trace, elliptic-curve.bsd13-ring-class, elliptic-curve.bsd13-reciprocity]
+  - id: elliptic-curve.bsd14-fricke-curve
+    name: "モジュラー曲線のFricke対合"
+    kind: definition
+    introduction: formal
+    requires: [modular-forms.complex-moduli, modular-forms.fricke-action, elliptic-curve.dual-isogeny, elliptic-curve.dual-degree]
+  - id: elliptic-curve.bsd14-conjugate-cm
+    name: "CM点の複素共役と向きの反転"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-fricke-curve, elliptic-curve.bsd13-cm-point, elliptic-curve.bsd13-cyclic]
+  - id: elliptic-curve.bsd14-fricke-image
+    name: "モジュラー写像のFricke変換と平行移動"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd14-fricke-curve, elliptic-curve.bsd12-optimal-quotient, modular-forms.l-functional-equation, elliptic-curve.l-functional-equation, modular-forms.weight-two-differentials]
+  - id: elliptic-curve.bsd14-trace-sign
+    name: "Heegnerトレースの複素共役公式"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd14-class-sum, elliptic-curve.bsd14-conjugate-cm, elliptic-curve.bsd14-fricke-image]
+  - id: elliptic-curve.bsd14-sign-projection
+    name: "Heegnerトレースの和差と無限位数"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-trace-sign]
+  - id: elliptic-curve.bsd14-number-field-height
+    name: "数体上の正規高さのBSD規格化"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.canonical-height, algebra.extension-degree]
+  - id: elliptic-curve.bsd14-height-extension
+    name: "数体上の正規高さの性質"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（数体上の正規高さの性質：引用）"]
+    requires: [elliptic-curve.bsd14-number-field-height, elliptic-curve.canonical-height-torsion, elliptic-curve.height-pairing-bilinear]
+  - id: elliptic-curve.bsd14-height-invariance
+    name: "正規高さのGalois不変性"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-height-extension]
+  - id: elliptic-curve.bsd14-trace-height
+    name: "トレースの高さと共役ペアリング"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd14-trace-descent, elliptic-curve.bsd14-height-invariance, elliptic-curve.bsd14-height-extension]

@@ -1,0 +1,28 @@
+id: MCR8
+title: "擬似乱数置換"
+volume: foundations
+status: supplementary
+prerequisites: [MCR7]
+official_scope: []
+learning_objectives:
+  - 擬似乱数置換と強擬似乱数置換の識別ゲームを区別できる
+  - Feistelラウンドの逆写像を導出し正逆の計算を再現できる
+  - 3段構成の正方向安全性を固定履歴の計数から証明できる
+  - 3段構成の逆方向を含む識別と4段構成の強安全性の差を説明できる
+  - 独立鍵の擬似乱数関数からの帰着と問い合わせ数による誤差を導出できる
+definitions:
+  - { id: MCR8-DEF-01, name: "擬似乱数置換" }
+  - { id: MCR8-DEF-02, name: "強擬似乱数置換" }
+  - { id: MCR8-DEF-03, name: "Feistel ラウンド" }
+theorems:
+  - { id: MCR8-THM-01, name: "Feistel 構成の可逆性" }
+  - { id: MCR8-THM-02, name: "3段 Feistel 構成の正方向安全性" }
+  - { id: MCR8-THM-03, name: "3段 Feistel 構成の強安全性の欠如" }
+  - { id: MCR8-THM-04, name: "4段 Feistel 構成の強安全性" }
+  - { id: MCR8-THM-05, name: "Luby–Rackoff の構成" }
+canonical_examples: [1ビットの一様置換, 定数関数によるラウンド, 正逆の手計算, 問い合わせ数と上界]
+problem_patterns: [MCR8-A01, MCR8-A02, MCR8-A03, MCR8-A04, MCR8-B01, MCR8-B02, MCR8-B03, MCR8-B04, MCR8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

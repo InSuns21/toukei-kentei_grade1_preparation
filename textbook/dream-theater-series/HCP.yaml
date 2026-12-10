@@ -43,13 +43,13 @@ chapters:
     title: "混合Hodge構造：重み・開曲線の具体例"
   - id: HCP10
     path: textbook/volumes/dream_thater/代数系/HCP/HCP10
-    status: planned
+    status: completed
     title: "Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界"
   - id: HCP11
     path: textbook/volumes/dream_thater/代数系/HCP/HCP11
-    status: planned
+    status: completed
     title: "整数Hodge予想の反例・torsionと有理係数の違い"
   - id: HCP12
     path: textbook/volumes/dream_thater/代数系/HCP/HCP12
-    status: planned
+    status: completed
     title: "次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性"

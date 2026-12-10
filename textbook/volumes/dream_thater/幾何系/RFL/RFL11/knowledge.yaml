@@ -1,0 +1,41 @@
+chapter: RFL11
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL3, RFL7, RCG2]
+forward_references: []
+concepts:
+  - id: ricci-flow.first-derivative-evolution
+    name: 曲率と一次導関数の発展不等式
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.moving-curvature, ricci-flow.moving-frame, ricci-flow.covariant-commutator, ricci-flow.flow-variations]
+  - id: ricci-flow.shi-global-first
+    name: "Shi の一次導関数評価：閉多様体"
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.first-derivative-evolution, ricci-flow.scalar-maximum-principle]
+  - id: ricci-flow.local-estimate-cutoff
+    name: 局所評価用の切り落とし関数
+    kind: definition
+    introduction: formal
+    requires: [geometry.riemannian-metric]
+  - id: ricci-flow.bernstein-product
+    name: 局所 Bernstein 積の不等式
+    kind: lemma
+    introduction: formal
+    requires: [ricci-flow.first-derivative-evolution]
+  - id: ricci-flow.cutoff-first-estimate
+    name: 切り落とし関数による一次導関数評価
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.bernstein-product, ricci-flow.scalar-maximum-principle, ricci-flow.local-estimate-cutoff]
+  - id: ricci-flow.distance-upper-support
+    name: 動く距離の滑らかな上側評価
+    kind: lemma
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.distance-smoothness-off-cut-locus, geometry.variation-covariant-derivative-commutation, geometry.energy-first-variation, geometry.hopf-rinow-theorem]
+  - id: ricci-flow.shi-local-first
+    name: "Shi の一次導関数評価：動く距離球"
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.cutoff-first-estimate, ricci-flow.distance-upper-support]

@@ -1,0 +1,24 @@
+chapter: HCP12
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP4, HCP5, HCP8, HCP10, HCP11, ETO12]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.middle-primitive-projection
+    name: 中央次数の原始射影
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（中央次数の原始射影）"]
+    requires: [hodge-conjecture.rational-lefschetz-isomorphism, hodge-conjecture.fourfold-middle-hodge, hodge.primitive-cohomology]
+  - id: hodge-conjecture.primitive-span-criterion
+    name: 原始成分の生成判定
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（原始成分の生成判定）"]
+    requires: [hodge-conjecture.middle-primitive-projection, hodge-conjecture.rational-divisor-surjectivity, hodge-conjecture.cycle-hodge-type, intersection-theory.cyc-class-ring-map]
+  - id: hodge-conjecture.cubic-fourfold-integral
+    name: 三次超曲面の整数Hodge予想
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（三次超曲面の整数Hodge予想）"]
+    requires: [hodge-conjecture.integral-hodge-class, hodge-conjecture.intermediate-jacobian, hodge-conjecture.normal-function]

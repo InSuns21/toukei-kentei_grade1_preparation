@@ -1,0 +1,49 @@
+chapter: MCR6
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR5, MC2]
+forward_references: []
+concepts:
+  - id: cryptography.pseudorandom-generator
+    name: "暗号学的擬似乱数生成器"
+    aliases: ["PRG"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（暗号学的擬似乱数生成器）"]
+    requires: [cryptography.computational-indistinguishability, cryptography.negligible-function, numerical.random-seed]
+  - id: cryptography.deterministic-stretch-distance-bound
+    name: "決定的伸長の統計距離下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（決定的伸長の統計距離下界）"]
+    requires: [cryptography.statistical-distance]
+  - id: cryptography.one-way-permutation
+    name: "一方向置換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（一方向置換）"]
+    requires: [theoretical-computer-science.one-way-function]
+  - id: cryptography.permutation-one-bit-stretch
+    name: "一方向置換からの1ビット伸長"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（一方向置換からの1ビット伸長）"]
+    requires: [cryptography.pseudorandom-generator, cryptography.one-way-permutation, cryptography.hard-core-bit, cryptography.bit-prediction-indistinguishability]
+  - id: cryptography.iterated-prg-stretch
+    name: "反復による多項式伸長"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（反復による多項式伸長）"]
+    requires: [cryptography.pseudorandom-generator, cryptography.hybrid-argument]
+  - id: cryptography.prg-implies-one-way
+    name: "擬似乱数生成器が含意する一方向性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（擬似乱数生成器が含意する一方向性）"]
+    requires: [cryptography.pseudorandom-generator, cryptography.inversion-game]
+  - id: cryptography.hill-theorem
+    name: "HILLの定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（HILLの定理）"]
+    requires: [cryptography.pseudorandom-generator, theoretical-computer-science.one-way-function]

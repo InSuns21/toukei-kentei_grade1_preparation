@@ -1,0 +1,23 @@
+id: MCR7
+title: "擬似乱数関数"
+volume: foundations
+status: supplementary
+prerequisites: [MCR6]
+official_scope: []
+learning_objectives:
+  - 鍵付き関数と一様関数の適応的識別ゲームを定義できる
+  - 遅延サンプリングの観測分布一致を条件付き確率で証明できる
+  - GGM木構成の評価を手計算し、評価費用を説明できる
+  - 深さと初出接頭辞による中間世界を構成し、適応的な問い合わせに対する帰着と損失を導出できる
+  - 周辺分布の一様性と関数族の安全性を区別し、再問い合わせの一貫性を説明できる
+definitions:
+  - { id: MCR7-DEF-01, name: "擬似乱数関数" }
+theorems:
+  - { id: MCR7-THM-01, name: "遅延サンプリングの分布一致" }
+  - { id: MCR7-THM-02, name: "GGM構成による擬似乱数関数" }
+canonical_examples: [二点のランダム関数表, 定数関数の識別, GGM木の手計算, 問い合わせ数による損失]
+problem_patterns: [MCR7-A01, MCR7-A02, MCR7-A03, MCR7-A04, MCR7-B01, MCR7-B02, MCR7-B03, MCR7-B04, MCR7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
