@@ -11,7 +11,7 @@ $$
 
 $$
 
-ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。計量の完備性とは別の条件です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
+ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。これは、計量が定める距離に関して全ての Cauchy 列が収束するという条件とは別です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
 
 $$
 (\mathcal L_X g)_{ij}=\nabla_iX_j+\nabla_jX_i,
@@ -21,7 +21,7 @@ $$
 
 ここで $\nabla$ は $g$ の Levi-Civita 接続、重複添字は総和を表します。
 
-初期時刻0に、計量を定数倍する速度を $-2\lambda g$、座標を動かす速度を $\mathcal L_Xg$ と指定すると、Ricci フローの速度と一致するためには $-2\operatorname{Ric}=-2\lambda g+\mathcal L_Xg$ が必要です。この釣り合いを Ricci soliton 方程式として取り出します。
+初期時刻0に、計量を定数倍する速度を $-2\lambda g$、座標を動かす速度を $\mathcal L_Xg$ と指定すると、Ricci フローの速度と一致するためには $-2\operatorname{Ric}=-2\lambda g+\mathcal L_Xg$ が必要です。この釣り合いを、計量とベクトル場に関する次の静的な方程式として取り出します。
 
 <a id="def-rfl15-ricci-soliton"></a>
 
@@ -58,7 +58,7 @@ $$
 
 $$
 
-この式が、ベクトル場の条件をスカラー関数の二階微分の条件へ変える橋です。特に勾配から生じる場合を勾配 Ricci soliton として扱います。
+この式が、ベクトル場の条件をスカラー関数の二階微分の条件へ変える橋です。特に勾配から生じる場合には、未知量を関数一つに置き換えられます。
 
 <a id="def-rfl15-gradient-soliton"></a>
 
