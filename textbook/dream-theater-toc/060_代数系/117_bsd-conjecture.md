@@ -12,3 +12,4 @@
 9. [BSD9 有限Selmerの具体計算・2-descentの局所条件](textbook/volumes/dream_thater/代数系/BSD/BSD9/index.md)
 10. [BSD10 Sha・Cassels–Tate双対・有限性と非退化性を区別](textbook/volumes/dream_thater/代数系/BSD/BSD10/index.md)
 11. [BSD11 completed L関数・関数等式・root number・解析的階数](textbook/volumes/dream_thater/代数系/BSD/BSD11/index.md)
+12. [BSD12 モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数](textbook/volumes/dream_thater/代数系/BSD/BSD12/index.md)

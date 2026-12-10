@@ -1,0 +1,28 @@
+id: BSD12
+title: "モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数"
+volume: foundations
+status: supplementary
+prerequisites: [BSD7, BSD11, MF4, MF8, EC4]
+official_scope: []
+learning_objectives:
+  - 正規化newformの微分とカスプの積分座標を計算する
+  - 曲線のJacobianと基点付き積分写像を周期格子から構成する
+  - newformに対応する最適商の存在と引き戻し微分を引用し算術的な写像と区別する
+  - Manin定数を規格化しレベル11で検算する
+  - 写像次数と面積の関係および最適性による周期群の等式を証明する
+definitions:
+  - { id: BSD12-DEF-01, name: "曲線のJacobianと基点付き積分写像" }
+  - { id: BSD12-DEF-02, name: "最適商" }
+  - { id: BSD12-DEF-03, name: "最適写像のManin定数" }
+  - { id: BSD12-DEF-04, name: "最適写像のモジュラー次数" }
+theorems:
+  - { id: BSD12-THM-01, name: "周期条件による積分写像" }
+  - { id: BSD12-THM-02, name: "newformに対応する最適商：引用" }
+  - { id: BSD12-THM-03, name: "引き戻し微分による次数の面積公式" }
+  - { id: BSD12-PROP-01, name: "最適写像の周期群" }
+canonical_examples: ["レベル11の最適商とManin定数", "複素トーラスの基点付き積分写像", "連結核と倍数写像", "微分係数と次数の尺度変換"]
+problem_patterns: [BSD12-A1, BSD12-A2, BSD12-A3, BSD12-A4, BSD12-B1, BSD12-B2, BSD12-B3, BSD12-B4, BSD12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
