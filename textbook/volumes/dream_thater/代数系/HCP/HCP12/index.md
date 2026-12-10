@@ -12,7 +12,9 @@
 
 [余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)と[余次元のLefschetz移送](../HCP4/index.md#prop-hcp4-transfer)を $n=4,p=1$ に適用すると、$L^2$ が余次元1から3へ代数性を移す。
 
-余次元0では連結性から $H^0=\mathbb Q$ であり、全空間の類は単位元1である。余次元4では複素向きとPoincaré双対性により $H^8\cong\mathbb Q$ であり、点の類は基本類への評価が1なので生成元となる。この議論は[低次元の場合の端次数の証明](../HCP4/index.md#thm-hcp4-low-dimension)と同じく任意の次元で使える。従って残るのは余次元2である。
+余次元0では連結性から $H^0=\mathbb Q$ であり、全空間の類は単位元1である。
+
+余次元4では複素向きと[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)の有理係数版により $H^8\cong\mathbb Q$ であり、点の類は基本類への評価が1なので生成元となる。この議論は[低次元の場合の端次数の証明](../HCP4/index.md#thm-hcp4-low-dimension)と同じく任意の次元で使える。従って残るのは余次元2である。
 
 | 余次元 | コホモロジー次数 | 代数性の根拠 |
 | --- | --- | --- |
