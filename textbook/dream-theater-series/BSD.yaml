@@ -59,7 +59,7 @@ chapters:
     title: "CM点・環類体・Heegner仮定とCM reciprocity"
   - id: BSD14
     path: textbook/volumes/dream_thater/代数系/BSD/BSD14
-    status: planned
+    status: completed
     title: "Heegner点のtrace・高さ・非零条件"
   - id: BSD15
     path: textbook/volumes/dream_thater/代数系/BSD/BSD15
