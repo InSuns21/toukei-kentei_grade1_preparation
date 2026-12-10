@@ -1,0 +1,31 @@
+chapter: CBO4
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO3, MORS14, ATOP8]
+forward_references: []
+concepts:
+  - id: cbo.zero-handle-removal
+    name: 0ハンドルの木に沿う消去
+    kind: proposition
+    introduction: formal
+    requires: [cbo.relative-handle-decomposition, atop.spanning-tree-existence, mors.handle-cancellation]
+  - id: cbo.high-index-pi-one
+    name: 指数3以上の付着と基本群
+    kind: proposition
+    introduction: formal
+    requires: [cbo.handle-core-reduction, atop.van-kampen, atop.deformation-fundamental-group]
+  - id: cbo.level-two-simple-connectivity
+    name: 指数2直後の境界の単連結性
+    kind: corollary
+    introduction: formal
+    requires: [cbo.high-index-pi-one, mors.dual-handle, topology.simply-connected]
+  - id: cbo.one-handle-trading
+    name: 1ハンドルと3ハンドルの交換
+    kind: lemma
+    introduction: formal
+    requires: [cbo.level-two-simple-connectivity, mors.handle-cancellation, mors.isotopy-extension-theorem, mors.handle-boundary-surgery, mors.whitney-disk-dimension-range, mors.framing-product, mors.handle-commutation]
+  - id: cbo.end-index-elimination
+    name: 単連結h-cobordismの端の指数の消去
+    kind: theorem
+    introduction: formal
+    requires: [cbo.zero-handle-removal, cbo.one-handle-trading, mors.dual-handle, cbo.h-cobordism]
