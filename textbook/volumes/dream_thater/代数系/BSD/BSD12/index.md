@@ -97,7 +97,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd12-jacobian -->
-**定義の確認**。$X=\mathbb C/(\mathbb Z+2i\mathbb Z)$、$b=[0]$ とします。$V=\mathbb C\,dz$ です。なぜなら、引き戻した正則微分 $h(z)dz$ の係数 $h$ は二重周期の整関数で、基本平行四辺形で有界、従って全平面で有界となり定数だからです。双対を $dz$ での評価によって $\mathbb C$ と同一視します。具体的に $\ell(dz)=u$ とすれば $\ell(a\,dz)=au$ なので、$u$ が汎関数の全情報を決めます。閉路を平面に持ち上げると終点と始点の差は $m+2in$ であり、その全てが実現します。よって $L_X=\mathbb Z+2i\mathbb Z$ は実基底 $1,2i$ の整数結合です。
+**定義の確認**。$X=\mathbb C/(\mathbb Z+2i\mathbb Z)$、$b=[0]$ とします。$V=\mathbb C\,dz$ です。なぜなら、引き戻した正則微分 $h(z)dz$ の係数 $h$ は二重周期の整関数で、基本平行四辺形で有界、従って全平面で有界となり定数だからです。
+
+双対を $dz$ での評価によって $\mathbb C$ と同一視します。具体的に $\ell(dz)=u$ とすれば
+
+$$
+\ell(a\,dz)=a\ell(dz)=au
+$$
+
+なので、$u$ が汎関数の全情報を決めます。
+
+閉路を平面に持ち上げると終点と始点の差は $m+2in$ であり、その全てが実現します。よって $L_X=\mathbb Z+2i\mathbb Z$ は実基底 $1,2i$ の整数結合です。
 
 $P=[1/3+i/2]$ には直線の経路を使えば積分値 $1/3+i/2$ が得られます。途中で $2i$ の閉路を追加すれば $1/3+5i/2$ となりますが、差 $2i$ は $L_X$ に属します。従って両者は同じ点 $j_b(P)$ を与えます。この例では $j_b$ は元のトーラスの恒等写像です。
 <!-- definition-example-end -->
@@ -169,7 +179,11 @@ $$
 
 $J_0(N)=J(X_0(N))$ とします。加法と逆元が代数的な射で与えられる可換群である、滑らかな幾何学的連結射影代数多様体をアーベル多様体といいます。幾何学的連結とは基礎体を代数閉体に拡大しても連結であることです。複素トーラスのほかに有理数体上のアーベル多様体としての Jacobian が存在し、$j_\infty$ が有理数体上の射となることを外部定理として使います。楕円曲線は1次元の例です。一般の構成は本講の証明対象ではありません。代数的にはこの多様体の代数閉体上の点は、次数0の因子を主因子で割った群 $\operatorname{Pic}^0(X)$ に対応し、$j_\infty(P)$ は $(P)-(\infty)$ の類に対応します。これは Abel の定理とJacobianの代数的構成による外部入力です。楕円曲線の場合に [次数0の因子と群の点](../../EC/EC4/index.md#lem-ec4-divisor-sum) で証明した対応の一般化になっています。
 
-[MF5のHecke作用素](../../MF/MF5/index.md#def-mf5-level-operators) は異なる格子を結ぶ対応から来ます。これらの対応が Jacobian に群準同型として作用することを使います。ここで $T_n$ は一般のHecke作用素（悪い素数の作用素 $U_p$ も含む記法）です。これらが生成する整数係数の作用素の環を $\mathbb T$ と記します。[newform理論](../../MF/MF7/index.md#thm-mf7-newform) の同時固有値 $a_n$ は、この環から整数への写像を与えます。$I_f$ をその核、すなわち $f$ 上で零として作用する元の集合とします。$I_fJ_0(N)$ は $t\in I_f$ に対する像 $t(J_0(N))$ の和で得られるアーベル部分多様体（アーベル多様体である閉部分群）です。この代数的な像と商の構成は以下の外部定理の一部です。
+[MF5のHecke作用素](../../MF/MF5/index.md#def-mf5-level-operators) は異なる格子を結ぶ対応から来ます。これらの対応が Jacobian に群準同型として作用することを使います。ここで $T_n$ は一般のHecke作用素（悪い素数の作用素 $U_p$ も含む記法）です。これらが生成する整数係数の作用素の環を $\mathbb T$ と記します。
+
+[newform理論](../../MF/MF7/index.md#thm-mf7-newform) の同時固有値 $a_n$ は、この環から整数への写像を与えます。$I_f$ をその核、すなわち $f$ 上で零として作用する元の集合とします。
+
+$I_fJ_0(N)$ は $t\in I_f$ に対する像 $t(J_0(N))$ の和で得られるアーベル部分多様体（アーベル多様体である閉部分群）です。この代数的な像と商の構成は以下の外部定理の一部です。
 
 商を取る際には、核が連結である場合と、複数の連結成分に分かれる場合を区別します。以下では前者に注目します。楕円曲線間では [原点を保つ非定数射は準同型となる定理](../../EC/EC4/index.md#thm-ec4-morphism-hom) と [同種写像の定義](../../EC/EC4/index.md#def-ec4-isogeny) により、同種写像は有限核を持つ全射群準同型として扱えます。
 
@@ -181,7 +195,19 @@ $J_0(N)=J(X_0(N))$ とします。加法と逆元が代数的な射で与えら�
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd12-optimal -->
-**定義の確認**。任意の有理数体上の楕円曲線 $E'$ に対して $J=E'$ とします。恒等写像は有理数体上の全射群準同型で、核は原点だけなので連結です。対して $[2]:E'\to E'$ も有理数体上の全射群準同型ですが、[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) により$\Lambda=\mathbb Z\lambda_1+\mathbb Z\lambda_2$ を周期格子とすると $[2]([z])=[2z]$ です。任意の $[w]$ は $[w/2]$ の像なので全射です。核の条件 $2z\in\Lambda$ は $z=(a\lambda_1+b\lambda_2)/2$ と同値で、$a,b$ の偶奇が剰余類を決めます。従って
+**定義の確認**。任意の有理数体上の楕円曲線 $E'$ に対して $J=E'$ とします。恒等写像は有理数体上の全射群準同型で、核は原点だけなので連結です。
+
+対して $[2]:E'\to E'$ も有理数体上の全射群準同型ですが、[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) により、周期格子を $\Lambda=\mathbb Z\lambda_1+\mathbb Z\lambda_2$ とすると $[2]([z])=[2z]$ です。任意の $[w]$ は $[w/2]$ の像なので全射です。
+
+核の条件は
+
+$$
+2z\in\Lambda
+\quad\Longleftrightarrow\quad
+z=(a\lambda_1+b\lambda_2)/2,\qquad a,b\in\mathbb Z.
+$$
+
+$a,b$ の偶奇が剰余類を決めます。従って
 
 $$
 \ker[2]=\{[0],[\lambda_1/2],[\lambda_2/2],
@@ -359,7 +385,15 @@ $$
 
 $\phi$ を $[m]\circ\phi$（$m$ は非零整数）へ替え、行き先の曲線と微分は固定します。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) により $[m]$ は $[z]\mapsto[mz]$ です。微分 $dz$ の引き戻しは $m\,dz$、核は $(\frac1m\Lambda_\omega)/\Lambda_\omega$ の $m^2$ 点です。
 
-従って新しい微分係数は $mc$ です。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) と同じく、分岐しない一般の点の $[m]$ による逆像は $m^2$ 点です。各点の $\phi$ による逆像が $d$ 点となるように分岐値の像を避ければ、新しい次数は $m^2d$ になります。たとえば $m=3$ で係数は3倍、次数は9倍ですが、$d/|c|^2$ は変わりません。これは [面積公式](#thm-bsd12-degree-area) の右辺 $B_f/A_E$ が曲線と微分を固定したままでは変わらないこととも一致します。
+従って新しい微分係数は $mc$ です。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) と同じく、分岐しない一般の点の $[m]$ による逆像は $m^2$ 点です。各点の $\phi$ による逆像が $d$ 点となるように分岐値の像を避ければ、新しい次数は
+
+$$
+d_{\mathrm{new}}=m^2d
+$$
+
+になります。
+
+たとえば $m=3$ で係数は3倍、次数は9倍ですが、$d/|c|^2$ は変わりません。これは [面積公式](#thm-bsd12-degree-area) の右辺 $B_f/A_E$ が曲線と微分を固定したままでは変わらないこととも一致します。
 
 ### 最適商と周期の全射性
 
@@ -399,7 +433,9 @@ $$
 
 原点での微分を $D:V^*\to\mathbb C$ とします。双対性によりある $\alpha\in V$ が存在し、$D(\ell)=\ell(\alpha)$ です。
 
-第2節の局所原始関数による $j_\infty$ の表示を、任意の座標円板の複素座標 $z$ で微分します。ここでは閉路に用いた記号 $\gamma$ と区別して、各正則微分を $\xi=g_\xi(z)dz$ と書きます。局所的に持ち上げた積分写像の $z$ による導関数は、各 $\xi$ に対して原始関数を微分するので汎関数 $\xi\mapsto g_\xi(z)$ です。これに $D$ を作用させれば
+第2節の局所原始関数による $j_\infty$ の表示を、任意の座標円板の複素座標 $z$ で微分します。ここでは閉路に用いた記号 $\gamma$ と区別して、各正則微分を $\xi=g_\xi(z)dz$ と書きます。
+
+局所的に持ち上げた積分写像の $z$ による導関数は、各 $\xi$ に対して原始関数を微分するので汎関数 $\xi\mapsto g_\xi(z)$ です。これに $D$ を作用させれば
 
 $$
 D\bigl(\xi\mapsto g_\xi(z)\bigr)=g_\alpha(z).
@@ -504,7 +540,13 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[面積公式](#thm-bsd12-degree-area) から $4d=2^2\cdot12=48$、従って $d=12$ です。$[3]$ は座標を3倍するので微分係数は $3\cdot2=6$。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) により核の個数は9なので、合成後の次数は $9\cdot12=108$ です。面積式でも
+[面積公式](#thm-bsd12-degree-area) から
+
+$$
+4d=2^2\cdot12=48,\qquad d=12.
+$$
+
+$[3]$ は座標を3倍するので微分係数は $3\cdot2=6$。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) により核の個数は9なので、合成後の次数は $9\cdot12=108$ です。面積式でも
 
 $$
 d_{\mathrm{new}}=\frac{6^2\cdot12}{4}=108
@@ -524,7 +566,18 @@ $X=\mathbb C/(\mathbb Z+2i\mathbb Z)$、$E=\mathbb C/(3\mathbb Z+4i\mathbb Z)$�
 <!-- solution-start -->
 ### 詳細解答
 
-[周期条件による積分写像](#thm-bsd12-integral-map) の必要十分条件を格子の生成元1と $2i$ に適用します。$m\in3\mathbb Z+4i\mathbb Z$ は実数なので $3\mid m$。$2im\in3\mathbb Z+4i\mathbb Z$ は純虚数なので $4\mid2m$、すなわち $2\mid m$。両方を満たす最小正整数は6です。写像は $[z]\mapsto[6z]$。
+[周期条件による積分写像](#thm-bsd12-integral-map) の必要十分条件を格子の生成元1と $2i$ に適用します。実数と純虚数をそれぞれ比較すると、
+
+$$
+\begin{aligned}
+m\in3\mathbb Z+4i\mathbb Z
+&\iff 3\mid m,\\
+2im\in3\mathbb Z+4i\mathbb Z
+&\iff 4\mid2m\iff 2\mid m.
+\end{aligned}
+$$
+
+両方を満たす最小正整数は6です。写像は $[z]\mapsto[6z]$ です。
 
 行き先の格子を6で割ると $\frac12\mathbb Z+\frac23i\mathbb Z$ です。核はこの格子を $\mathbb Z+2i\mathbb Z$ で割った群であり、実方向に2通り、虚方向に3通り、従って6点あります。非零の導関数6を持つので分岐はなく、全ての逆像が核の平行移動であり次数6です。
 
@@ -574,7 +627,16 @@ M=\begin{pmatrix}2&3\\1&1\end{pmatrix},
 M^{-1}=\begin{pmatrix}-1&3\\1&-2\end{pmatrix}.
 $$
 
-両行列の係数は整数なので、$M(\Lambda^2)\subseteq\Lambda^2$ かつ $M^{-1}(\Lambda^2)\subseteq\Lambda^2$ です。従って格子を法とする剰余類上でも互いに逆となり、積トーラス上の正則群同型を誘導します。新座標 $(u,v)=(2x+3y,x+y)$ では与えられた写像は第一成分 $u$ への射影です。核は $u=0$、すなわち $\{0\}\times T$ と同型で、$T$ が連結なので核も連結です。[最適写像の周期群](#prop-bsd12-optimal-periods) の機構が具体的に見える例です。
+両行列の係数は整数なので、
+
+$$
+M(\Lambda^2)\subseteq\Lambda^2,\qquad
+M^{-1}(\Lambda^2)\subseteq\Lambda^2.
+$$
+
+従って格子を法とする剰余類上でも互いに逆となり、積トーラス上の正則群同型を誘導します。
+
+新座標 $(u,v)=(2x+3y,x+y)$ では与えられた写像は第一成分 $u$ への射影です。核は $u=0$、すなわち $\{0\}\times T$ と同型で、$T$ が連結なので核も連結です。[最適写像の周期群](#prop-bsd12-optimal-periods) の機構が具体的に見える例です。
 <!-- solution-end -->
 
 <a id="bsd12-b4"></a>
@@ -596,7 +658,13 @@ $$
 
 係数の最初の非零項は $3z^2$ だから零点次数2です。一方、写像そのものの最初の非零項は $z^3$ なので局所次数3です。
 
-最適写像では [Manin定数の定義](#def-bsd12-manin) で $\phi_f^*\omega=c_M\eta_f$。[カスプ幅の公式](../../MF/MF4/index.md#prop-mf4-width-formula) と第1節の規格化により $\eta_f=(1+O(q))dq$ です。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で行き先の微分を $dz$ にすると $dz/dq=c_M(1+O(q))$。$c_M\ne0$ だから $q=0$ で導関数は非零です。従って局所次数1、分岐していません。
+最適写像では [Manin定数の定義](#def-bsd12-manin) で $\phi_f^*\omega=c_M\eta_f$ です。[カスプ幅の公式](../../MF/MF4/index.md#prop-mf4-width-formula) と第1節の規格化により $\eta_f=(1+O(q))dq$ です。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で行き先の微分を $dz$ にすると
+
+$$
+\frac{dz}{dq}=c_M(1+O(q)).
+$$
+
+$c_M\ne0$ だから $q=0$ で導関数は非零です。従って局所次数1、分岐していません。
 <!-- solution-end -->
 
 <a id="bsd12-c1"></a>
@@ -610,7 +678,15 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[最適写像の周期群](#prop-bsd12-optimal-periods) によれば最適性から $cL_f=\Lambda$ です。正実数 $c$ に対し $cL_f$ の実軸上の最小正元は $c$、$\Lambda$ では2です。従って $c=2$。虚軸でも $2ic=4i$ と一致します。
+[最適写像の周期群](#prop-bsd12-optimal-periods) によれば最適性から $cL_f=\Lambda$ です。
+
+正実数 $c$ に対し $cL_f$ の実軸上の最小正元は $c$、$\Lambda$ では2です。従って
+
+$$
+c=2,\qquad 2ic=4i.
+$$
+
+虚軸の周期も一致します。
 
 [複素周期面積の格子表示](../BSD7/index.md#prop-bsd7-complex-area) に基底 $2,4i$ を代入して
 
