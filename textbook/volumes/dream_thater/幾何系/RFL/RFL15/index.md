@@ -4,13 +4,13 @@
 
 [非崩壊条件付きの特異点拡大極限](../RFL14/index.md#cor-rfl14-blowup-limit) では、条件を満たす拡大列から新たな Ricci フローを取り出しました。しかしその極限をどのように記述すればよいでしょうか。球面なら半径だけが変わります。円柱では球面の半径は変わる一方、直線方向の計量は変わりません。それでも直線の座標を伸縮すれば、円柱全体の計量を一つの定数倍で表せます。このようなスケールと微分同相だけで記述される解を自己相似解といい、その初期計量に対する静的な条件を探します。
 
-$M$ は連結な境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) とします。$\operatorname{Ric}(g)$ は共変2テンソルとしての [Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) の符号を固定します。
+$M$ は連結な境界なしの滑らかな $n$ 次元多様体（$n\ge2$）、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) とします。$\operatorname{Ric}(g)$ は共変2テンソルとしての [Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) の符号を固定します。$\partial_t=\partial/\partial t$ は空間点と接ベクトルを固定する時間微分です。
 
 $$
 \partial_t g(t)=-2\operatorname{Ric}(g(t)).
 $$
 
-ここで $\partial_t=\partial/\partial t$ は空間点と接ベクトルを固定する時間微分です。実数値関数 $c(t)$ については $c'(t)=dc/dt$ と書きます。固定座標 $x^1,\ldots,x^n$ では $\partial_i=\partial/\partial x^i$ が座標基底であり、計量成分は $g_{ij}=g(\partial_i,\partial_j)$ です。$g^{ij}$ はその逆行列の成分です。
+実数値関数 $c(t)$ については $c'(t)=dc/dt$ と書きます。固定座標 $x^1,\ldots,x^n$ では $\partial_i=\partial/\partial x^i$ が座標基底であり、計量成分は $g_{ij}=g(\partial_i,\partial_j)$ です。$g^{ij}$ はその逆行列の成分です。
 
 微分同相 $F$ による [計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) は、点 $p$ の接ベクトル $v,w$ に対して
 
@@ -112,7 +112,7 @@ $$
 定数、関数、計量、テンソル方程式の各条件が成立します。これは Gaussian 型の例です。特に $\lambda=1/2$ なら $f=|x|^2/4$ です。
 <!-- definition-example-end -->
 
-[スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を $R$ と書きます（RFL1 の $S_g$ と同じ量です）。共変2テンソルの計量による跡は、正規直交基底で対角成分を足す操作であり、一般座標では逆計量で縮約します。[Laplace 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) もこの符号規約で Hessian の跡です。実際、計量両立性より $\nabla_i(\operatorname{grad}_g f)^i=g^{ij}\nabla_i(df)_j$ ですから、
+[スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を $R$ と書きます（RFL1 の $S_g$ と同じ量です）。共変2テンソルの計量による跡は、正規直交基底で対角成分を足す操作であり、一般座標では逆計量で縮約します。本講では向き付けを仮定しないので、Laplace 作用素を Hessian の跡で定義します。向き付けられた局所座標領域では [Laplace 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) の発散と勾配による定義に一致します。実際、[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) より $\nabla_i(\operatorname{grad}_g f)^i=g^{ij}\nabla_i(df)_j$ ですから、
 
 $$
 R=g^{ij}\operatorname{Ric}_{ij},\qquad
@@ -136,7 +136,7 @@ $$
 $$
 g^{ij}\operatorname{Ric}_{ij}+g^{ij}(\nabla^2f)_{ij}
 =\lambda g^{ij}g_{ij}
-=\lambda\sum_{i=1}^n\delta^i_i
+=\lambda\sum_{i=1}^n 1
 =n\lambda.
 $$
 
@@ -183,7 +183,7 @@ $$
 
 この式に $p=\phi_t^{-1}(q)$ を入れると $V_t(q)=X(q)/c(t)$ です。$\phi_t$ は完備な流れの微分同相であり、$c(t)>0$ なので $g(t)$ は滑らかで正定値です。
 
-[時間依存引き戻しの微分公式](../RFL4/index.md#rfl4-time-dependent-pullback) を時間に依存しないテンソル $g$ と生成ベクトル場 $X/c(t)$ に適用します。$c(t)$ は空間点に依存しないので、Lie 微分の空間微分で $c(t)$ の微分は出ません。
+[時間依存引き戻しの微分公式](../RFL4/index.md#rfl4-time-dependent-pullback) を時間に依存しないテンソル $g$ と生成ベクトル場 $X/c(t)$ に適用します。$c(t)$ は空間点に依存しないので、Lie 微分の空間微分で $c(t)$ の微分は出ません。以下、引き戻し計量の $d/dt$ は、空間点・接ベクトルを固定した $\partial_t$ と同じ時間微分を表します。
 
 $$
 \frac{d}{dt}\phi_t^*g
@@ -254,7 +254,7 @@ $$
 \phi_t^*\delta=c(t)^{-1}\delta.
 $$
 
-ここでは $e^{\lambda s(t)}=e^{-\log c(t)/2}=c(t)^{-1/2}$ であり、空間微分 $d\phi_t$ は接ベクトルを $c(t)^{-1/2}$ 倍します。引き戻しの二つの接ベクトルにこの倍率が掛かるので $\phi_t^*\delta=c(t)^{-1}\delta$ です。従って $g(t)=\delta$ です。$\lambda=0$ でも $X=0$、$c=1$ で同じ静止解になります。縮小型という分類はこのソリトンの表示に対するもので、計量が実際に縮むという意味ではありません。
+最初の式は $e^{\lambda s(t)}=e^{-\log c(t)/2}=c(t)^{-1/2}$ から、二番目の式は空間微分 $d\phi_t$ による二つの接ベクトルの倍率の積から従います。従って $g(t)=\delta$ です。$\lambda=0$ でも $X=0$、$c=1$ で同じ静止解になります。縮小型という分類はこのソリトンの表示に対するもので、計量が実際に縮むという意味ではありません。
 
 ### 丸い球面
 
@@ -364,13 +364,13 @@ Euclid 平面上の $f=xy$ について、$\lambda=0$ の跡の恒等式と勾�
 <!-- solution-start -->
 **詳細解答**
 
-$\partial_xf=y$、$\partial_yf=x$ だから
+標準座標基底 $(\partial_x,\partial_y)$ での Hessian の成分行列を求めます。接続係数が0なので各成分は二階偏微分です。$\partial_x f=y$、$\partial_y f=x$ から、二つの純粋二階微分は0、混合微分は $\partial_x\partial_y f=\partial_x x=1$ と $\partial_y\partial_x f=\partial_y y=1$ です。
 
 $$
-\nabla^2 f=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+((\nabla^2 f)_{ij})=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 
-この行列は標準座標基底での Hessian の成分行列です。接続係数が0なので各成分は二階偏微分に等しく、例えば $\partial_x\partial_y f=\partial_x x=1$ です。$R=0$、$\Delta f=0+0=0$ なので [跡の恒等式](#prop-rfl15-trace) は成立する。しかし Ricci は0、Hessian の非対角成分は1で、$\lambda g=0$ と一致しない。縮約で消える成分があるため、跡だけでは十分でない。
+$R=0$、$\Delta f=0+0=0$ なので [跡の恒等式](#prop-rfl15-trace) は成立する。しかし Ricci は0、Hessian の非対角成分は1で、$\lambda g=0$ と一致しない。縮約で消える成分があるため、跡だけでは十分でない。
 <!-- solution-end -->
 
 <a id="ex-rfl15-b01"></a>
@@ -410,7 +410,7 @@ Euclid 計量 $\delta$ を静止させたフローを $a(t)=e^{-2bt}$、$\Phi_t(
 <!-- solution-start -->
 **詳細解答**
 
-$I$ を空間の恒等線形写像とすると、空間微分は $d\Phi_t=e^{bt}I$ です。[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) から
+$I_n$ を空間の恒等線形写像とすると、空間微分は $d\Phi_t=e^{bt}I_n$ です。[計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) から
 
 $$
 (\Phi_t^*\delta)(v,w)=\delta(e^{bt}v,e^{bt}w)=e^{2bt}\delta(v,w).
@@ -423,7 +423,7 @@ a'(0)=-2b,\qquad
 X(x)=\left.\partial_t(e^{bt}x)\right|_{t=0}=bx.
 $$
 
- [ソリトン方程式と自己相似解](#thm-rfl15-self-similar) の逆方向で $\lambda=b$ を得る。$X_j=bx^j$ なので $\partial_iX_j=b\delta_{ij}$、[計量の Lie 微分](../RFL4/index.md#prop-rfl4-metric-lie-variation) は $(\mathcal L_X\delta)_{ij}=b\delta_{ij}+b\delta_{ji}=2b\delta_{ij}$。従って $\operatorname{Ric}+\mathcal L_X\delta/2=b\delta$。この例では $a(t)$ 自体は定理の順方向の線形倍率でなくてもよい。
+[ソリトン方程式と自己相似解](#thm-rfl15-self-similar) の逆方向で $\lambda=b$ を得る。$X_j=bx^j$ なので $\partial_iX_j=b\delta_{ij}$、[計量の Lie 微分](../RFL4/index.md#prop-rfl4-metric-lie-variation) は $(\mathcal L_X\delta)_{ij}=b\delta_{ij}+b\delta_{ji}=2b\delta_{ij}$。従って $\operatorname{Ric}+\mathcal L_X\delta/2=b\delta$。この例では $a(t)$ 自体は定理の順方向の線形倍率でなくてもよい。
 <!-- solution-end -->
 
 <a id="ex-rfl15-b03"></a>
@@ -453,14 +453,14 @@ $$
 
 - Level: B
 
-$S^2\times\mathbb R^2$ に計量 $4g_{S^2}+\delta$ を与える。勾配ソリトンの定数、二次ポテンシャル、スカラー曲率、時刻1での球面半径を求めよ。
+$S^2\times\mathbb R^2$ に計量 $4g_{S^2}+\delta$ を与える。Euclid 因子の座標を $z\in\mathbb R^2$ とし、ポテンシャルを $f(p,z)=\alpha|z|^2/2$（$\alpha\in\mathbb R$）に限る。勾配ソリトンの定数、$\alpha$、スカラー曲率、時刻1での球面半径を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
-[直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) により球面方向の Ricci は $g_{S^2}$、平坦方向は0。球面方向の方程式から $4\lambda=1$、従って $\lambda=1/4$。
+[直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) により球面方向の Ricci は $g_{S^2}$、平坦方向は0。指定された形のポテンシャルは球面方向に依存せず、積接続による球面方向の Hessian は0です。[勾配ソリトン方程式](#def-rfl15-gradient-soliton) の球面方向から $4\lambda=1$、従って $\lambda=1/4$。
 
-$z=(z^1,z^2)$ とし、$f=|z|^2/8$ と置きます。球面方向には依存せず、積接続の混合係数は0です。平坦方向では $\partial_{z^a} f=z^a/4$、$\partial_{z^b}\partial_{z^a}f=\delta_{ab}/4$ です。従って Hessian は球面・混合方向で0、平坦方向で $\delta/4$ となり、
+$z=(z^1,z^2)$ とすると、Euclid 方向の Hessian は $\alpha\delta$ なので、Euclid 方向の方程式から $\alpha=\lambda=1/4$ です。従って $f=|z|^2/8$ となります。球面方向には依存せず、積接続の混合係数は0です。平坦方向では $\partial_{z^a} f=z^a/4$、$\partial_{z^b}\partial_{z^a}f=\delta_{ab}/4$ です。従って Hessian は球面・混合方向で0、平坦方向で $\delta/4$ となり、
 
 $$
 \operatorname{Ric}+\nabla^2 f=g_{S^2}+\tfrac14\delta
