@@ -1,0 +1,24 @@
+id: HCP11
+title: "整数Hodge予想の反例・torsionと有理係数の違い"
+volume: foundations
+status: supplementary
+prerequisites: [HCP1, HCP3, ATOP29]
+official_scope: []
+learning_objectives:
+  - 整数コホモロジーの有理化の核が捩れ部分群であることを説明する
+  - 整数Hodge類の定義と整数版の全射性を有理版と区別する
+  - 分母払いと捩れ差の消去から有理版と整数余核の有限性の同値性を証明する
+  - Atiyah–Hirzebruchの引用定理の仮定と結論を使い整数反例が有理反例でないことを示す
+definitions:
+  - { id: HCP11-DEF-01, name: 整数Hodge類 }
+theorems:
+  - { id: HCP11-PROP-01, name: 整数コホモロジーの係数変更と核 }
+  - { id: HCP11-PROP-02, name: 有理Hodge予想と整数余核の有限性 }
+  - { id: HCP11-THM-01, name: Atiyah–Hirzebruchの位相的障害と捩れ反例 }
+  - { id: HCP11-PROP-03, name: 捩れ反例と有理化 }
+canonical_examples: [有限巡回群の有理化, 射影直線の整数Hodge類, 有限指数の部分群, Atiyah–Hirzebruchの捩れ反例]
+problem_patterns: [HCP11-A1, HCP11-A2, HCP11-A3, HCP11-A4, HCP11-B1, HCP11-B2, HCP11-B3, HCP11-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

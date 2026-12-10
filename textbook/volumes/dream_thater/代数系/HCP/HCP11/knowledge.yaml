@@ -1,0 +1,36 @@
+chapter: HCP11
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP1, HCP3, ATOP29]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.integral-coefficient-kernel
+    name: 整数コホモロジーの係数変更と核
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（整数コホモロジーの係数変更と核）"]
+    requires: [atop.cohomology-universal-coefficient, atop.abelian-tensor-product]
+  - id: hodge-conjecture.integral-hodge-class
+    name: 整数Hodge類
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（整数Hodge類）"]
+    requires: [hodge-conjecture.integral-coefficient-kernel, hodge.rational-hodge-class]
+  - id: hodge-conjecture.rational-cokernel-finiteness
+    name: 有理Hodge予想と整数余核の有限性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有理Hodge予想と整数余核の有限性）"]
+    requires: [hodge-conjecture.integral-hodge-class, hodge-conjecture.equivalent-formulations, hodge-conjecture.cycle-hodge-type]
+  - id: hodge-conjecture.atiyah-hirzebruch-obstruction
+    name: Atiyah–Hirzebruchの位相的障害と捩れ反例
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Atiyah–Hirzebruchの位相的障害と捩れ反例）"]
+    requires: [hodge-conjecture.integral-coefficient-kernel, intersection-theory.cyc-cycle-class-map]
+  - id: hodge-conjecture.torsion-counterexample-rationalization
+    name: 捩れ反例と有理化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（捩れ反例と有理化）"]
+    requires: [hodge-conjecture.integral-hodge-class, hodge-conjecture.atiyah-hirzebruch-obstruction]
