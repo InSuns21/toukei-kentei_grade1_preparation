@@ -4,7 +4,11 @@
 
 以下、$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は無限遠カスプを原点へ送るモジュラー写像、$K=\mathbb Q(\sqrt d)$ は基本判別式 $d<-4$ の虚二次体で、[Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。
 
-$\mathcal O_K$ を $K$ の整数環とします。判別式の条件から $\mathcal O_K$ の単数は $\pm1$ だけです。$p$ は奇素数で $p\nmid Nd$ とします。本講の係数 $E[p]$ は代数閉包上で $p$ 倍が原点 $O$ になる [ねじれ点](../../EC/EC4/index.md#def-ec4-torsion) 全体です。標数0なので [ねじれ点の構造定理](../../EC/EC4/index.md#thm-ec4-torsion-structure) により二次元の $\mathbb F_p$ ベクトル空間です。
+$\mathcal O_K$ を $K$ の整数環とします。判別式の条件から $\mathcal O_K$ の単数は $\pm1$ だけです。
+
+$p$ は奇素数で $p\nmid Nd$ とします。本講の係数 $E[p]$ は代数閉包上で $p$ 倍が原点 $O$ になる [ねじれ点](../../EC/EC4/index.md#def-ec4-torsion) 全体です。
+
+標数0なので [ねじれ点の構造定理](../../EC/EC4/index.md#thm-ec4-torsion-structure) により二次元の $\mathbb F_p$ ベクトル空間です。
 
 体 $F$ の絶対Galois群を $G_F$ とし、$H^1(F,E[p])$ はその [連続一次コホモロジー](../../GCO/GCO1/index.md#def-gco1-cohomology) とします。
 
@@ -419,7 +423,17 @@ $$
 $H_m$ の完備化は $K_v$ 自身なので $H_{n,w}/K_v$ は導手の他の素数に依存せず、$H_\ell$ の完備化で表せます。
 
 <!-- definition-example-start: def-bsd17-local -->
-**定義の確認**。この拡大の群は位数 $q=\ell+1$ の巡回群。第2節により係数 $M=E[p]$ 上の局所Galois作用は自明です。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) によりこの核は $\operatorname{Hom}(\mathbb Z/q\mathbb Z,M)$ と同型です。自明作用では余サイクル条件が加法的な準同型条件となり、余境界は零です。生成元を $t\in M$ に送る準同型は $j\bmod q\mapsto jt$ で与えられ、代表 $j$ を $j+q$ に変えても値が変わらない条件が $qt=0$ です。
+**定義の確認**。この拡大の群は位数 $q=\ell+1$ の巡回群。第2節により係数 $M=E[p]$ 上の局所Galois作用は自明です。
+
+[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) によりこの核は $\operatorname{Hom}(\mathbb Z/q\mathbb Z,M)$ と同型です。自明作用では余サイクル条件が加法的な準同型条件となり、余境界は零です。
+
+生成元を $t\in M$ に送る準同型は
+
+$
+j\bmod q\longmapsto jt
+$
+
+で与えられます。代表を $j+q$ に変えても値が変わらない条件が $qt=0$ です。
 
 $p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意です。例えば $\ell=17,p=3$ では $q=18$ で $M\simeq(\mathbb Z/3\mathbb Z)^2$、核には9個の元があります。
 <!-- definition-example-end -->
