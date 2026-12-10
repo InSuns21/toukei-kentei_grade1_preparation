@@ -4,6 +4,16 @@ coverage: complete
 prerequisites: [RHP15, RHP12, AFR18, AFR21]
 forward_references: []
 concepts:
+  - id: rh-proof-study.poincare-seed
+    name: "種関数"
+    kind: term
+    introduction: inline
+    requires: []
+  - id: rh-proof-study.automorphic-period-map
+    name: "保型周期写像"
+    kind: term
+    introduction: inline
+    requires: [rh-proof-study.bessel-period]
   - id: rh-proof-study.bessel-period
     name: "Bessel周期"
     kind: definition
