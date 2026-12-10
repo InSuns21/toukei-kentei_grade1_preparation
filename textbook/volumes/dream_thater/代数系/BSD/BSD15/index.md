@@ -4,7 +4,7 @@
 
 [BSD11の中心の次数・符号・先頭係数](../BSD11/index.md#thm-bsd11-order-leading) では、曲線の関数等式の符号から中心の零点の位数の偶奇を読み取りました。一方、Heegner点は虚二次体を出発点として構成します。次に必要なのは、虚二次体上の曲線のL関数を有理数体上の計算へ戻す方法です。
 
-有理数体上の楕円曲線 $E$ の導手を $N$ とします。平方因子を持たない整数 $d\ne0,1$ を選び、$K=\mathbb Q(\sqrt d)$ とします。
+有理数体上の楕円曲線 $E$ の [導手](../../EC/EC9/index.md#def-ec9-conductor) を $N$ とします。平方因子を持たない整数 $d\ne0,1$ を選び、$K=\mathbb Q(\sqrt d)$ とします。
 
 
 中心を $s=1$ とする算術的規格化を一貫して用います。$K$ の判別式 $D$ は [二次体の判別式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) により
@@ -17,7 +17,7 @@ $$
 
 ### 1.1 曲線を二次体で同一視する
 
-[短いWeierstrass形への変換](../../EC/EC1/index.md#thm-ec1-short-form) により、標数0では $E:y^2=x^3+Ax+B$ と書けます。二次体を経由すると同じ曲線になるよう、係数に $d$ の冪を掛けます。
+[短いWeierstrass形への変換](../../EC/EC1/index.md#thm-ec1-short-form) により、標数0では $E:y^2=x^3+Ax+B$ と書けます。二次体上で可逆な座標変換により元の曲線に戻るよう、係数に $d$ の冪を掛けます。短い形の判別式は $\Delta(E)=-16(4A^3+27B^2)$ です。[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion) により、楕円曲線であるための条件はこれが非零であることです。
 
 <a id="def-bsd15-quadratic-twist"></a>
 
@@ -38,8 +38,19 @@ $$
 **定義の確認**。$E:y^2=x^3-x$ と $d=-7$ を取ります。$d$ は平方因子を持たず、$0,1$ ではありません。$A=-1,B=0$ なので捻りは $Y^2=X^3-49X$ です。
 
 
-[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion) で元の判別式は64、捻りの判別式は $64\cdot7^6$ となり、ともに非零です。従って両者とも楕円曲線です。例えば $(X,Y)=(-7,0)$ は後者の点であり、下で作る同型はこれを $(1,0)$ に送ります。
+[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion) を使い、係数を代入します。
+
+$$
+\begin{aligned}
+\Delta(E)&=-16(4(-1)^3)=64,\\
+\Delta(E^{(-7)})&=-16(4(-49)^3)=64\cdot7^6.
+\end{aligned}
+$$
+
+ともに非零なので両者とも楕円曲線です。例えば $(X,Y)=(-7,0)$ は、右辺が $(-7)^3-49(-7)=0$ となるため後者の点です。次の定理でこの点が $(1,0)$ に移る理由を確かめます。
 <!-- definition-example-end -->
+
+次に座標変換とGalois作用を比較します。$\overline{\mathbb Q}$ は有理数体の代数閉包で、Galois群の元は各点の座標に作用します。符号を点に掛けるとは、$+1$ ならその点自身、$-1$ なら [曲線上の反転](../../EC/EC2/index.md#def-ec2-inverse) による逆元を取ることです。
 
 <a id="thm-bsd15-twist-galois"></a>
 
@@ -76,7 +87,13 @@ $$
 -16(4d^6A^3+27d^6B^2)=d^6\Delta(E)\ne0
 $$
 
-です。$t^2=d$ なので $Y^2=d^3y^2$、$X^3=d^3x^3$ となり、捻りの方程式を $d^3$ で割ると元の方程式になります。
+です。$t^2=d$ であり、$X=dx,\ Y=dty$ を捻りの方程式へ代入すると
+
+$$
+d^3y^2=d^3x^3+d^3Ax+d^3B.
+$$
+
+$d\ne0$ なので $d^3$ で割ると元の方程式になります。例えば定義例の点では $x=(-7)/(-7)=1,\ y=0$ です。
 
 
 逆写像は $(x,y)\mapsto(dx,dty)$ で、両方向とも射影座標で対角の可逆線形変換に延長されます。直線・接線と無限遠点を保ち、$Y\mapsto-Y$ とも交換するので、[割線・接線による加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) を保ちます。
@@ -100,7 +117,7 @@ $$
 $K$ の二つの埋め込みを $g$ が交換すると $\eta(g)=-1$、交換しなければ $+1$ です。
 
 
-素数 $p$ についてこの作用を調べるには [二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) が使えます。$K$ が分岐しない素数ではFrobeniusが二つの根を交換するかどうかが決まります。分岐素数ではFrobeniusの持ち上げに依存するため、Dirichlet文字の値は0として区別します。
+素数 $p$ についてこの作用を調べるには [二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) が使えます。$K$ が分岐しない素数ではFrobeniusが二つの根を交換するかどうかが決まります。分岐素数ではFrobeniusの持ち上げに依存するため、[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character) としては値0で区別します。ここで法 $|D|$ の単数上の群準同型を整数全体へ拡張し、非単数では0とします。真に小さい法の文字から誘導されないものを [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive) と呼びます。Kronecker記号は、奇素数での平方剰余の符号、2での判別式の法8による符号（偶数の判別式では0）、$-1$ での判別式の符号を乗法的に組み合わせた記号です。
 
 <a id="def-bsd15-splitting-character"></a>
 
@@ -117,7 +134,7 @@ $$
 \end{cases}
 $$
 
-> と置き、正整数について完全乗法的に拡張する。$\chi_D(-1)=\operatorname{sgn}(D)$ として負整数にも拡張し、$\chi_D(0)=0$ とする。これはKronecker記号 $(D/n)$ による原始Dirichlet文字である。
+> と置き、$\chi_D(1)=1$ とし、正整数について完全乗法的（積の値が各因子の値の積）に拡張する。$\chi_D(-1)=\operatorname{sgn}(D)$ として負整数にも拡張し、$\chi_D(0)=0$ とする。これはKronecker記号 $(D/n)$ による原始Dirichlet文字である。
 <!-- formal-statement-end -->
 
 最後の同定は二次相互法則・二次体の判別式と文字の導手の対応（標準的な二次体の理論、参考文献[2]）を使います。[Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-character) と [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive) の意味では、法 $|D|$ の単数上で値が $\pm1$ の準同型となり、真に小さい法から誘導されません。これは $\eta$ の不分岐素数でのFrobenius値と一致します。$\eta$ はGalois群上で0を取らないことに注意してください。
@@ -142,15 +159,28 @@ $$
 
 [Tate加群](../BSD8/index.md#def-bsd8-tate-module) の $\mathbb Q_\ell$ 係数化の双対を $V$ と書きます。
 
-[惰性群と剰余次数の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact) における惰性群 $I_v$ は剰余体の代数閉包に自明に作用する局所Galois群の部分群です。[算術的Frobenius](../../ANF/ANF15/index.md#def-anf15-arithmetic-frobenius) の逆元（幾何的Frobenius）の持ち上げを $\Phi_v$ とします。$V^{I_v}$ は全ての惰性群の元で固定されるベクトルの部分空間です。
+[惰性群と剰余次数の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact) における惰性群 $I_v$ は剰余体の代数閉包に自明に作用する局所Galois群の部分群です。[算術的Frobenius](../../ANF/ANF15/index.md#def-anf15-arithmetic-frobenius) の逆元（幾何的Frobenius）の持ち上げを $\Phi_v$ とします。$V^{I_v}$ は全ての惰性群の元で固定されるベクトルの部分空間です。記号 $V^{I_v}$ の上付き添字は冪ではなく固定部分を表します。局所多項式の変数 $T$ は不定元であり、Euler積を作るとき $T=q_v^{-s}=\exp(-s\log q_v)$ を代入します。
 
 $$
 P_v(E/F,T)=\det(1-T\Phi_v\mid V^{I_v}).
 $$
 
-$\Phi_v$ は惰性群を正規化するので固定部分空間を保ち、持ち上げの選択はそこでの作用を変えません。零次元の行列式は1とします。この多項式が $\ell$ に依存せず整数係数を持ち、[良い素数の局所係数とEuler多項式](../../EC/EC10/index.md#def-ec10-good-local-polynomial) および [悪い素数の局所Euler多項式](../../EC/EC10/index.md#def-ec10-bad-local-polynomial) と一致することは上記文献から引用します。
+$\Phi_v$ は惰性群を正規化します。固定ベクトル $u$ と $h\in I_v$ に対して
 
-良い還元では [良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) の算術的Frobenius行列を $M$ とすると、双対上の幾何的Frobeniusは $(M^{-1})^{-{\mathsf T}}=M^{\mathsf T}$ です。転置で行列式 $\det(1-TM)$ は変わりません。従って
+$$
+h\Phi_v u=\Phi_v(\Phi_v^{-1}h\Phi_v)u=\Phi_v u
+$$
+
+となるので、固定部分空間を保ちます。別の持ち上げとの差は惰性群の元であり、この空間上では恒等作用です。$\det(1-T\Phi_v\mid V^{I_v})$ は、固定部分空間の任意の基底で作用を行列 $M_v$ にしたときの $\det(I-TM_v)$ です。ここで $I$ は単位行列です。線形空間の基底を取り替えると行列は共役になるので、[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) により値は変わりません。零次元では行列式を1とします。この多項式が $\ell$ に依存せず整数係数を持ち、[良い素数の局所係数とEuler多項式](../../EC/EC10/index.md#def-ec10-good-local-polynomial) および [悪い素数の局所Euler多項式](../../EC/EC10/index.md#def-ec10-bad-local-polynomial) と一致することは上記文献から引用します。
+
+良い還元では惰性群の作用が自明なので固定部分が全空間となります。有理素数の場合の [良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) で得た算術的Frobenius行列を $M$ とします。[双対表現](../../LREP/LREP4/index.md#def-lrep4-dual) は双対基底で逆行列の転置となるので、幾何的Frobeniusの行列は $(M^{-1})^{-{\mathsf T}}=M^{\mathsf T}$ です。転置で行列式は変わらず、有理素数の場合は
+
+$$
+\det(I-TM^{\mathsf T})
+=\det(I-TM)=1-a_pT+pT^2.
+$$
+
+一般の有限素点についても参考文献[1]の Example 1.13 に従い、$a_v=q_v+1-\#\widetilde E(k_v)$ と置きます。$\widetilde E$ は還元曲線、$k_v$ は剰余体です。一般の有限素点に対して、この文献は次の式を与えています。
 
 $$
 P_v(T)=1-a_vT+q_vT^2.
@@ -181,7 +211,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd15-base-l -->
-**定義の確認**。BSD11で調べた導手11の曲線 $E_{11}:y^2+y=x^3-x^2-10x-20$ と $K=\mathbb Q(\sqrt{-7})$ を取ります。2は分裂するので2の上に二つの素点があり、両剰余体は $\mathbb F_2$ です。BSD11第1節の点数計算では $a_2=-2$ でした。2は良い素数であり、どちらの素点でも同じ還元曲線を持つので
+**定義の確認**。BSD11で調べた導手11の曲線 $E_{11}:y^2+y=x^3-x^2-10x-20$ と $K=\mathbb Q(\sqrt{-7})$ を取ります。2は分裂するので2の上に二つの素点があり、両剰余体は $\mathbb F_2$ です。2は良い素数であり、どちらの素点でも同じ還元曲線を持ちます。法2では $x=0,1$ の両方で右辺が0となり、$y=0,1$ の両方が方程式を満たします。無限遠点を加えると5点です。[良い素数の局所係数](../../EC/EC10/index.md#def-ec10-good-local-polynomial) から $a_2=3-5=-2$ となるので
 
 $$
 \prod_{v\mid2}P_v(q_v^{-s})^{-1}
@@ -325,7 +355,7 @@ $$
 とすれば $Ju_+=u_+$、$Ju_-=-u_-$ かつ $u=u_++u_-$ です。
 
 
-共通部分は $2u=0$ から零となるので $U=U_+\oplus U_-$ です。$U_+=V^{I_p}$ であり、[二次捻りのGalois作用](#thm-bsd15-twist-galois) により $U_-=V_\eta^{I_p}$ と同じベクトル空間です。
+共通部分は $2u=0$ から零となるので $U=U_+\oplus U_-$ です。$U_+=V^{I_p}$ です。[二次捻りのGalois作用](#thm-bsd15-twist-galois) により、捻りの固定条件は各 $h\in I_p$ について $\eta(h)hu=u$ です。$h\in I_K$ なら $\eta(h)=1$ なので $u\in U$ が必要です。残る剰余類の代表では $\eta(h)=-1$ なので $Ju=-u$ となります。逆にこの二条件を満たせば全ての $h\in I_p$ について固定されます。従って $U_-=V_\eta^{I_p}$ です。
 
 剰余次数が1なので、幾何的Frobeniusの持ち上げを $G_K$ 内から選べます。この元は $\eta=1$ であり、$I_p/I_K$ への共役作用は位数2の群の自己同型として恒等です。
 
@@ -383,7 +413,7 @@ $$
 
 ## 4. Heegner仮定と関数等式の符号
 
-ここから虚二次体 $K$ に限定し、$D<0$ とします。次の符号の計算は、良い素数だけのEuler因子からは導けません。局所導手と局所符号の理論からの入力を分離します。
+この節の応用では虚二次体 $K$ に限定し、$D<0$ とします。ただし次の引用定理自体は実二次体にも適用できます。関数等式の符号とは [曲線の完成L関数の関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences) に現れる $+1$ または $-1$ です。次の符号の計算は、良い素数だけのEuler因子からは導けません。局所導手と局所符号の理論からの入力を分離します。
 
 <a id="thm-bsd15-twist-sign"></a>
 
@@ -407,7 +437,14 @@ $$
 
 二次文字の導手指数は $v_p(D)$（$D$ の素因数指数）で、導手指数は直和で加法的なため、ここでは $2v_p(D)$ になります。この計算は野性的分岐があり得る2でも判別式を使う形になっています。
 
-符号の公式は参考文献[3]のTheorem 2.15に一次元の二次文字を代入したものです。一次元で実数値の表現は双対と同型です。文字の導手 $|D|$ が $N$ と互いに素なので適用できます。
+符号の公式は参考文献[3]のTheorem 2.15に一次元の二次文字を代入したものです。$\eta$ は値が $\pm1$ の一次元表現なので双対と同型で、行列式も $\eta$ 自身です。文字の導手 $|D|$ が $N$ と互いに素なので適用できます。原典で二次体を定める整数を $D$ として取ると、符号の因子は
+
+$$
+w^1\operatorname{sgn}(D)\chi_D(N)
+=w\chi_D(-N)
+$$
+
+となります。偶数の $N$ に対しても互いに素という仮定により $D$ は奇数で、2での文字値は第1.2節の分裂判定と一致します。
 
 [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) では各 $p\mid N$ が分裂するので、$p$ は $D$ を割らず、$\chi_D(p)=1$ です。従って
 
@@ -442,6 +479,8 @@ $$
 Heegner仮定の下では $ww_d=-1$。よって中心値は零です。零点が単純かどうかを調べるには、符号だけでなく微分の非消滅が必要になります。
 
 ## 5. 中心導関数を二つの因子に分ける
+
+以下では $s$ を複素変数、曲線と二次体を固定した対象とします。$L'(E/K,s)$ は $L(E/K,s)$ の $s$ に関する導関数 $\frac{d}{ds}L(E/K,s)$ を表し、$L''$ は二次導関数です。中心を $u=s-1$ と書き直す場合は $du/ds=1$ なので、合成関数の $s$ 微分は $u$ 微分と一致します。[解析的階数](../../EC/EC10/index.md#def-ec10-analytic-rank) は中心での零点の位数（中心値が非零なら0）です。
 
 <a id="thm-bsd15-central-derivative"></a>
 
@@ -581,7 +620,7 @@ $y^2=-2=x^3-2$ なので元の方程式を満たします。点自身は $K$ 上
 <!-- solution-start -->
 ### 詳細解答
 
-A1で求めた $\chi_D(3)=-1,\chi_D(11)=1$ を使います。3と11はいずれも7を割らないので [二次捻りの局所因子](#thm-bsd15-local-twist) が適用できます。
+A1で求めた $\chi_D(3)=-1,\chi_D(11)=1$ を使います。3と11はいずれも判別式 $D=-7$ を割らないので [二次捻りの局所因子](#thm-bsd15-local-twist) が適用できます。
 
 $$
 P_3(E^{(d)},T)=1+(-T)+3(-T)^2=1-T+3T^2.
@@ -664,7 +703,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-$Ju=u$ の条件は第二成分が零、$Ju=-u$ の条件は第一成分が零であることです。[基礎体拡大の因子分解](#thm-bsd15-base-factorization) の分岐の場合の証明に従い、元の表現の固定部分は第一座標軸、捻りの固定部分は第二座標軸です。Frobeniusはそれぞれ2倍、3倍として作用するので
+$u=(x,y)^{\mathsf T}$ とすると $Ju=(x,-y)^{\mathsf T}$ です。従って $Ju=u$ は $-y=y$ と同値で第二成分が零、$Ju=-u$ は $x=-x$ と同値で第一成分が零です（係数体は標数0）。[基礎体拡大の因子分解](#thm-bsd15-base-factorization) の分岐の場合の証明に従い、元の表現の固定部分は第一座標軸、捻りの固定部分は第二座標軸です。Frobeniusはそれぞれ2倍、3倍として作用するので
 
 $$
 P(T)=1-2T,\qquad P_d(T)=1-3T.
@@ -685,7 +724,7 @@ $$
 
 - Level: B
 
-Heegner仮定の下、$N=37,D=-7,w=-1$ とする。中心の近くで元の曲線と捻りがそれぞれ
+Heegner仮定の下、$N=37,D=-7,w=-1$ とする。$u=s-1$ と置く。中心の近くで元の曲線と捻りがそれぞれ
 
 $$
 L(E,1+u)=a u+b u^2+O(u^3),
@@ -797,7 +836,7 @@ $$
 ## 7. 参考文献と次講への接続
 
 1. A. Morgan, [Local Arithmetic of Curves and Jacobians](https://people.maths.bris.ac.uk/~matyd/Jen/Morgan%20-%20Lectures.pdf), Lecture 1, Definition 1.11, Remark 1.12, Example 1.13. 双対Tate加群を用いる局所因子、Frobeniusの向きと還元型。
-2. [Families of quadratic twists of elliptic curves](https://doi.org/10.5802/jtnb.643), 二次文字と互いに素な場合の捻りの導手。また二次体の文字については J. Neukirch, Algebraic Number Theory, Chapter VII の類体論とL関数を参照。
+2. [Regulators of rank one quadratic twists](https://doi.org/10.5802/jtnb.643), 二次文字と互いに素な場合の捻りの導手。また二次体の文字については J. Neukirch, Algebraic Number Theory, Chapter VII の類体論とL関数を参照。
 3. [Root numbers and parity phenomena](https://doi.org/10.1112/blms.12931), §2.4, Theorem 2.15. 導手が互いに素なArtin捻りの符号公式。
 
 BSD16では、虚二次体上の中心導関数とHeegner点の高さの関係を、曲線・モジュラー写像・微分・高さの規格化を固定して扱います。本講で導いた二因子の微分は、その公式の解析側を有理数体上の二つの量へ戻すために使います。
