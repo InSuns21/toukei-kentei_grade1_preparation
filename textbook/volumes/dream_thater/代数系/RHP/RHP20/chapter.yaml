@@ -1,0 +1,26 @@
+id: "RHP20"
+title: "theta核と周期写像の高さ"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP19, RHP16, RHP10]
+official_scope: []
+learning_objectives:
+  - 合成写像の高さを双対計量の補正込みで評価する
+  - CM格子の正規化面積の平均と周期直線の傾きを導出する
+  - Gaussian多項式の階乗評価と周期の寄与を計算する
+  - Weber値の平均評価とRallis公式・分岐因子の適用条件を区別する
+  - 核と最終pairingとフレームの条件から高さを会計する
+definitions:
+  - { id: RHP20-DEF-01, name: "判別式正規化面積" }
+  - { id: RHP20-DEF-02, name: "Gaussian多項式ノルム" }
+theorems:
+  - { id: RHP20-THM-01, name: "双対計量補正付き合成高さ" }
+  - { id: RHP20-PROP-02, name: "CM正規化面積の平均" }
+  - { id: RHP20-PROP-03, name: "Gaussian単項式の階乗評価" }
+  - { id: RHP20-PROP-04, name: "Weber値を用いた平均ノルム評価" }
+canonical_examples: ["一次元の合成高さ", "正方格子の面積倍率", "Gaussian単項式の階乗", "Weber値の平均符号"]
+problem_patterns: [RHP20-A1, RHP20-A2, RHP20-A3, RHP20-A4, RHP20-B1, RHP20-B2, RHP20-B3, RHP20-B4, RHP20-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
