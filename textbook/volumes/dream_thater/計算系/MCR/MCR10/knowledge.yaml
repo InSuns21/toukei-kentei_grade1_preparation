@@ -1,0 +1,48 @@
+chapter: MCR10
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR7]
+forward_references: []
+concepts:
+  - id: cryptography.prg-stream-cipher
+    name: "PRG型一回用ストリーム暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（PRG型一回用ストリーム暗号）"]
+    requires: [cryptography.pseudorandom-generator, cryptography.one-time-pad]
+  - id: cryptography.prg-stream-correctness
+    name: "PRG型暗号の完全正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（PRG型暗号の完全正当性）"]
+    requires: [cryptography.prg-stream-cipher, cryptography.correctness]
+  - id: cryptography.prg-stream-one-time-security
+    name: "PRG型暗号の一回識別安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（PRG型暗号の一回識別安全性）"]
+    requires: [cryptography.prg-stream-cipher, cryptography.pseudorandom-generator, cryptography.distinguishing-advantage]
+  - id: cryptography.nonce-counter-stream
+    name: "nonce・counter型ストリーム暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（nonce・counter型ストリーム暗号）"]
+    requires: [cryptography.pseudorandom-function]
+  - id: cryptography.nonce-counter-unique-inputs
+    name: "nonce・counter入力の非重複と正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（nonce・counter入力の非重複と正当性）"]
+    requires: [cryptography.nonce-counter-stream, cryptography.correctness]
+  - id: cryptography.nonce-stream-batch-security
+    name: "非重複入力での複数通信の識別安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（非重複入力での複数通信の識別安全性）"]
+    requires: [cryptography.nonce-counter-unique-inputs, cryptography.pseudorandom-function, cryptography.distinguishing-advantage]
+  - id: cryptography.stream-reuse-leakage
+    name: "鍵流再利用時の情報漏洩"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（鍵流再利用時の情報漏洩）"]
+    requires: [cryptography.nonce-counter-stream]
