@@ -86,7 +86,19 @@ $u>1$ なら素因数 $p$ があり、互いに素なので $v_p(u)>0=v_p(v)$ �
 
 円分 $\mathbb Z_p$ 拡大を $\mathbb Q_\infty/\mathbb Q$、そのGalois群を $\Gamma$ とします。
 
-[位相的生成元](../../IWA/IWA1/index.md#def-iwa1-topological-generator) $\gamma$ を一つ選び $T=\gamma-1$ とすれば、[岩澤代数の冪級数表示](../../IWA/IWA3/index.md#thm-iwa3-power-series-isomorphism) によって岩澤代数 $\Lambda=\mathbb Z_p[[\Gamma]]$ は冪級数環 $\mathbb Z_p[[T]]$ と同一視できます。ここで $\mathbb Z_p$ は $p$ 進整数環です。非零の $z\in\mathbb Z_p$ についても、$z=p^ku$（$u\in\mathbb Z_p^\times$ は逆元を持つ単数、$k\ge0$）と分解して $v_p(z)=k$ と書きます。有理数上での付値と両立します。
+[位相的生成元](../../IWA/IWA1/index.md#def-iwa1-topological-generator) $\gamma$ を一つ選び $T=\gamma-1$ とします。[岩澤代数の冪級数表示](../../IWA/IWA3/index.md#thm-iwa3-power-series-isomorphism) によって次の二つの環を同一視できます。
+
+$$
+\Lambda=\mathbb Z_p[[\Gamma]]\simeq\mathbb Z_p[[T]].
+$$
+
+ここで $\mathbb Z_p$ は $p$ 進整数環です。非零元 $z\in\mathbb Z_p$ は
+
+$$
+z=p^ku,\qquad k\ge0,\quad u\in\mathbb Z_p^\times
+$$
+
+と分解できます。$u$ は逆元を持つ単数です。この指数を $v_p(z)=k$ と書きます。有理数上での付値と両立します。
 
 Selmer群は局所条件付きのコホモロジー群で、[Pontryagin双対](../../IWA/IWA18/index.md#def-iwa18-pontryagin) を取った加群
 
