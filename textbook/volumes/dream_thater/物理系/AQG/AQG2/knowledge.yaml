@@ -2,7 +2,7 @@ chapter: AQG2
 scope: dream-theater
 coverage: complete
 prerequisites: [AQG1, GBG5, GR2]
-forward_references: []
+forward_references: [lorentz-geometry.causal-diamond]
 concepts:
   - id: aqg.invertible-reference-fields
     name: 可逆な参照場
