@@ -52,7 +52,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-以下、任意の共変テンソル $A,B$ に対して $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。例えば $B$ の共変添字の組を $I=(i_1,\ldots,i_k)$ とし、$H_i{}^b=g^{ba}H_{ia}$ と書きます。$H_i{}^b\nabla_b B_I$ は [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) によって $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
+以下、任意の共変テンソル $A,B$ に対して $A*B$ は、テンソル積の添字の置換や計量による縮約の有限線形結合を表す略記です。式ごとに係数や縮約は異なります。
+
+例えば $B$ の共変添字の組を $I=(i_1,\ldots,i_k)$ とし、$H_i{}^b=g^{ba}H_{ia}$ と書きます。$H_i{}^b\nabla_b B_I$ は [Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) によって $H$ が $\mathrm{Rm}$ の縮約であるため $\mathrm{Rm}*\nabla B$ の一項です。
+
+正規直交枠では各成分が有限個の積の和であり、テンソルの階数と次元が固定なら $|A*B|\le C|A||B|$ です。計量と逆計量の共変微分は0なので、微分した縮約積は $\nabla A*B+A*\nabla B$ の形になります。
 
 [曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) より $(D_t-\Delta)B_0=B_0*B_0$ です。任意の $k$ 共変テンソル $B$ について、交換子を $[D_t,\nabla]B=D_t(\nabla B)-\nabla(D_tB)$ と書きます。[前講の交換計算](../RFL11/index.md#prop-rfl11-norm-evolution) は
 
@@ -247,7 +251,21 @@ $$
 (1-\epsilon)g(t_0)\le g(t)\le(1+\epsilon)g(t_0)
 $$
 
-が成立します。[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) で得る $t_0$ での最短測地線を $t$ で測れば $d_t(p,x_0)\le\sqrt{1+\epsilon}\,d_{t_0}(p,x_0)<r$（十分近い $t$）です。$t$ での最短測地線は途中で $Q$ の外へ出ると長さが $\sqrt2 r>r$ となるため $Q$ 内にあります。その曲線を $t_0$ で測れば $d_t(p,x_0)\ge\sqrt{1-\epsilon}\,d_{t_0}(p,x_0)$ です。両側から挟み、三角不等式で $x$ の変化も合わせると連続性を得ます。
+が成立します。[Hopf--Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) で得る時刻 $t_0$ の最短測地線を時刻 $t$ の計量で測れば、十分近い時刻では
+
+$$
+d_t(p,x_0)\le\sqrt{1+\epsilon}\,d_{t_0}(p,x_0)<r
+$$
+
+です。
+
+時刻 $t$ の最短測地線は途中で $Q$ の外へ出ると長さが $\sqrt2 r>r$ となるため $Q$ 内にあります。その曲線を時刻 $t_0$ の計量で測れば
+
+$$
+d_t(p,x_0)\ge\sqrt{1-\epsilon}\,d_{t_0}(p,x_0)
+$$
+
+です。両側から挟み、三角不等式で $x$ の変化も合わせると連続性を得ます。
 <!-- proof-end -->
 
 例えば静止した Euclid 空間では $d_t(p,x)=|x-p|$ です。Cauchy 列は Euclid 空間内に収束するので各時刻で完備であり、全時刻の閉球は同じ閉有界球です。逆に開区間 $(0,1)$ の Euclid 計量では $1/(j+2)$（$j\ge1$）が Cauchy 列ですが、その極限0は区間に属しません。中心 $1/2$ の半径1の距離球が全区間となり、この列は区間内で収束する部分列を持たないので、空間内のコンパクト集合に含めることはできません。完備性を落とすとこの最大値確保の機構が失われます。
@@ -309,7 +327,15 @@ $R'\le\ell=d_s(p,x)<R$ では完備性と [Hopf--Rinow の定理](../../GEO/GEO1
 
 [動く距離の滑らかな上側評価](../RFL11/index.md#lem-rfl11-distance-support) の証明は、一本の最短測地線の固定時刻での指数写像とエネルギー変分だけを使っています。閉多様体という前提のうち最短測地線の存在がここでも満たされるので、同じ曲線族を選べます。
 
-接点の時刻を $s_0$、点を $q$ と書きます。長さ $\ell$ の単位速最短測地線 $\gamma:[0,\ell]\to M$ の速度を $\gamma'(v)=d\gamma/dv$ とし、曲線に沿い、$g(s_0)$ で $E_1=\gamma'$ とする [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) の正規直交枠 $E_i$ を取ります。終点は $g(s_0)$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) $x=\exp_q(\sum_i z_i E_i(\ell))$ で表示し、曲線パラメータ $v$ に対して曲線を
+接点の時刻を $s_0$、点を $q$ と書きます。長さ $\ell$ の単位速最短測地線 $\gamma:[0,\ell]\to M$ の速度を $\gamma'(v)=d\gamma/dv$ とし、曲線に沿い、$g(s_0)$ で $E_1=\gamma'$ とする [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) の正規直交枠 $E_i$ を取ります。
+
+終点は $g(s_0)$ の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) で
+
+$$
+x=\exp_q\left(\sum_i z_i E_i(\ell)\right)
+$$
+
+と表示します。曲線パラメータ $v$ に対して曲線を
 
 $$
 \gamma_z(v)=\exp_{\gamma(v)}\left(\frac v\ell\sum_i z_i E_i(v)\right)
@@ -358,7 +384,21 @@ $$
 
 内側の一定領域では微分は0です。これで [切り落とし関数の定義](../RFL11/index.md#def-rfl11-local-cutoff) の条件が全て確認できました。連続性と値域は $\phi$ の構成から従い、正の各点では近傍で元の関数以下かつ接点で等しい下側支持関数があり、空間二階・時間一階の微分条件を満たします。両上界を満たす定数 $D$ は $n,m$ のみから選べます。
 
-[高階 Bernstein 積の不等式](#lem-rfl12-higher-product) を $u_0,\ldots,u_{m-1}\le b$ の領域 $\phi>0$ に適用します。$F=(32b+u_{m-1})u_m$ は全多様体で定義され、ここでは $LF\le-cF^2+C$ です。$J=(s-a)\phi F$ を $[a,1]$ 上で考えます。コンパクトな台の外では0なので、正の最大値が存在すれば $(q,\tau)$ に達します。その点では $\tau>a$、$\phi>0$、$F>0$ です。下側支持関数に置き換えた $J_{\rm loc}$ も同じ点で局所最大値を取ります。
+[高階 Bernstein 積の不等式](#lem-rfl12-higher-product) を $u_0,\ldots,u_{m-1}\le b$ の領域 $\phi>0$ に適用します。関数
+
+$$
+F=(32b+u_{m-1})u_m
+$$
+
+は全多様体で定義され、ここでは $LF\le-cF^2+C$ です。
+
+$J=(s-a)\phi F$ を $[a,1]$ 上で考えます。コンパクトな台の外では0なので、正の最大値が存在すれば $(q,\tau)$ に達します。その点では
+
+$$
+\tau>a,\qquad \phi>0,\qquad F>0
+$$
+
+です。下側支持関数に置き換えた $J_{\rm loc}$ も同じ点で局所最大値を取ります。
 
 以下はその接点での計算で $\phi_{\rm loc}$ を $\phi$ と略記します。$h=\tau-a>0$ とすると、空間勾配は
 
@@ -416,9 +456,15 @@ $$
 \widehat g(s)=\lambda g(t-\lambda^{-1}+s/\lambda),\quad 0\le s\le1
 $$
 
-が定義できます。ハットは新しい計量で測る量を表します。元の時刻を $t'=t-\lambda^{-1}+s/\lambda$ と書けば $dt'/ds=1/\lambda$ なので $\partial_s\widehat g=\partial_{t'}g$ です。[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によりこれも Ricci フローで、距離は $\sqrt\lambda$ 倍、曲率ノルムは $\lambda^{-1}$ 倍です。元の半径 $r$ は $\sqrt\lambda r\ge1$ になるため半径1の球で上界 $k=K/\lambda\in(0,1]$ が成立します。
+が定義できます。ハットは新しい計量で測る量を表します。元の時刻を $t'=t-\lambda^{-1}+s/\lambda$ と書けば $dt'/ds=1/\lambda$ なので $\partial_s\widehat g=\partial_{t'}g$ です。
 
-正規化後の計量は各時刻で完備です（距離が正の定数倍になるだけなので Cauchy 列と収束は変わりません）。ただし正規化評価の内球半径 $1/2$ が元の半径 $r/2$ を覆うとは限りません。任意の目標点 $x$ ($d_t(p,x)\le r/2$) を評価するため、中心は $p$ のまま、正規化した半径 $\widehat r=\sqrt\lambda r\ge1$ に対して上の帰納を半径 $R_j\widehat r$ で実行します。距離の上側評価での時間下界に $\ell$ が現れるので、切り落としの幅も $\delta\widehat r$ へ変えます。実際 $R'\widehat r\le\ell\le R\widehat r$ で
+[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) によりこれも Ricci フローで、距離は $\sqrt\lambda$ 倍、曲率ノルムは $\lambda^{-1}$ 倍です。元の半径 $r$ は $\sqrt\lambda r\ge1$ になるため半径1の球で上界 $k=K/\lambda\in(0,1]$ が成立します。
+
+正規化後の計量は各時刻で完備です（距離が正の定数倍になるだけなので Cauchy 列と収束は変わりません）。ただし正規化評価の内球半径 $1/2$ が元の半径 $r/2$ を覆うとは限りません。
+
+任意の目標点 $x$ ($d_t(p,x)\le r/2$) を評価するため、中心は $p$ のまま、正規化した半径 $\widehat r=\sqrt\lambda r\ge1$ に対して上の帰納を半径 $R_j\widehat r$ で実行します。
+
+距離の上側評価での時間下界に $\ell$ が現れるので、切り落としの幅も $\delta\widehat r$ へ変えます。実際 $R'\widehat r\le\ell\le R\widehat r$ で
 
 $$
 L\rho\ge-C_n(\widehat r+\widehat r^{-1}),
