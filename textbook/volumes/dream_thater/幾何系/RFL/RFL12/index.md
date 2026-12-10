@@ -563,4 +563,4 @@ $$
 
 曲率が有界である限り、任意の正時刻以降で曲率の全ての空間微分が抑えられます。次講では、この正則性を計量の極限の構成にどう使うか、有限時間特異点に曲率の発散が必要となる理由を学びます。
 
-参考文献：[Topping, Lectures on the Ricci Flow](https://warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/rfnotes/)、[Chow–Knopf, The Ricci Flow: An Introduction](https://doi.org/10.1090/surv/110)。本講の高階評価は前講の交換公式と距離の支持関数から導出しました。
+参考文献：[Topping, Lectures on the Ricci Flow](https://warwick.ac.uk/fac/sci/maths/people/staff/peter_topping/rfnotes/)、[Chow–Knopf, The Ricci Flow: An Introduction](https://doi.org/10.1090/surv/110)。本講の高階評価は[前講の交換計算](../RFL11/index.md#prop-rfl11-norm-evolution) と [動く距離の滑らかな上側評価](../RFL11/index.md#lem-rfl11-distance-support) から導出しました。
