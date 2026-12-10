@@ -1,0 +1,47 @@
+chapter: BSD15
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd15-quadratic-twist
+    name: "二次捻り"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.short-weierstrass, elliptic-curve.discriminant-criterion]
+  - id: elliptic-curve.bsd15-twist-galois
+    name: "二次捻りのGalois作用"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd15-quadratic-twist, elliptic-curve.point-negation, elliptic-curve.chord-tangent-addition, elliptic-curve.tate-galois-representation]
+  - id: elliptic-curve.bsd15-splitting-character
+    name: "二次体の分解文字"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.quadratic-prime-splitting, number-theory.quadratic-field-discriminant, analytic-number-theory.primitive-character]
+  - id: elliptic-curve.bsd15-base-l
+    name: "二次体上のHasse–Weil L関数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.hasse-weil-l, elliptic-curve.tate-galois-representation, number-theory.arithmetic-frobenius, number-theory.local-inertia-exact-sequence]
+  - id: elliptic-curve.bsd15-local-twist
+    name: "二次捻りの局所因子"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd15-twist-galois, elliptic-curve.bsd15-splitting-character, elliptic-curve.bsd15-base-l, elliptic-curve.tate-good-reduction-unramified]
+  - id: elliptic-curve.bsd15-base-factorization
+    name: "二次体への基礎体拡大とL関数の因子分解"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd15-local-twist, elliptic-curve.l-absolute-convergence, elliptic-curve.l-functional-equation]
+  - id: elliptic-curve.bsd15-twist-sign
+    name: "互いに素な二次捻りの導手と符号"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（互いに素な二次捻りの導手と符号：引用）"]
+    requires: [elliptic-curve.bsd15-local-twist, elliptic-curve.bsd15-splitting-character, elliptic-curve.conductor, elliptic-curve.bsd13-heegner, elliptic-curve.l-functional-equation]
+  - id: elliptic-curve.bsd15-central-derivative
+    name: "二次体上の中心導関数と零点の位数"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd15-base-factorization, elliptic-curve.bsd15-twist-sign, elliptic-curve.bsd11-order-leading]
