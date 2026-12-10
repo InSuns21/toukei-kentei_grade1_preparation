@@ -8,7 +8,7 @@
 
 ## 2. 入口を固定したハンドルの台帳
 
-[MORS8 のハンドル](../../MORS/MORS8/index.md#def-mors8-handle) は二つの円板の積です。指数 $k$ は芯円板の次元であり、付着する側の球面の次元は $k-1$ です。[カラー近傍定理](../../MORS/MORS4/index.md#thm-mors4-collar) により入口の近くに積領域を取れます。入口全体を含むこの初期領域から、この操作を有限回繰り返せば内部を組み立てる順番を記録できます。
+[MORS8 のハンドル](../../MORS/MORS8/index.md#def-mors8-handle) は二つの円板の積です。指数 $k$ は芯円板の次元であり、付着する側の球面の次元は $k-1$ です。[滑らかなカラー近傍定理](../../MORS/MORS4/index.md#thm-mors4-collar) により入口の近くに積領域を取れます。入口全体を含むこの初期領域から、この操作を有限回繰り返せば内部を組み立てる順番を記録できます。
 
 <a id="def-cbo2-relative-handle-decomposition"></a>
 
@@ -436,7 +436,7 @@ $A$ を一点、$X=S^1$ とする。包含がホモトピー同値でないこ�
 <!-- solution-start -->
 **詳細解答**
 
-[対のホモトピー長完全列](../../HTOP/HTOP1/index.md#thm-htop1-exact) で $\pi_1(A)=1$、$\pi_0(A)$ は一点だから、$\pi_1(X)$ から相対一次類への写像は基点の逆像が単位元だけであり、特に非自明な元が基点に移らない。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) は $\mathbb Z$ なので[円周のループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number) が1である類が相対一次類でも非自明である。
+[対のホモトピー長完全列](../../HTOP/HTOP1/index.md#thm-htop1-exact) で $\pi_1(A)=1$、$\pi_0(A)$ は一点だから、$\pi_1(X)$ から相対一次類への写像は基点の逆像が単位元だけであり、特に非自明な元が基点に移らない。[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) は $\mathbb Z$ なので円周を正向きに一周する生成元の類が相対一次類でも非自明である。
 
 ホモロジーでは [長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) により
 
