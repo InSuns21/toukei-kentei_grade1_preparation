@@ -72,7 +72,7 @@ $$
 \end{aligned}
 $$
 
-となり、絶対値1のスカラーとユニタリ写像の積なのでこの拡張もユニタリである。$W_0(sy)=\sigma(s)W_0(y)$ と仮定すれば、そのノルムは $S_\infty\backslash G_\infty$ 上の関数となる。
+となり、絶対値1のスカラーとユニタリ写像の積なのでこの拡張もユニタリである。$W_0(sy)=\sigma(s)W_0(y)$ と仮定すれば $\|W_0(sy)\|=\|W_0(y)\|$ で、そのノルムは $S_\infty\backslash G_\infty$ 上の関数となる。
 
 列形式 $T$ は $V_\sigma$ から $[H]$ 上の可測関数への線形写像で、$T(\sigma(h)\xi)(a)=T(\xi)(ah)$（$h\in H_\infty$、$a\in H(\mathbb A)$）と $\lvert T(\xi)(a)\rvert\le C_T\|\xi\|$ を満たす。可測な種関数 $\Phi_T$ は $G_\infty\times S(\mathbb A_f)xK_2$ に台を持ち、右から $K_2$ を作用させると $\chi(k)$ 倍され、次式を満たすものとする。
 
@@ -90,7 +90,7 @@ $$
 =\Phi_T(na(y,x)).
 $$
 
-最後は指標の自明性・共役不変性と $T$ の値が $[H]$ 上の関数であることによる。台は左 $S(\mathbb A)$ 不変で、右 $K_2$ 同変性もあるので、台の外も含め $\Phi_T$ は左 $S(F)$ 不変である。
+最後は指標の自明性・共役不変性と $T$ の値が $[H]$ 上の関数であることによる。台を含む集合 $G_\infty\times S(\mathbb A_f)xK_2$ は左 $S(\mathbb A)$ 不変で、右 $K_2$ 同変性もあるので、この集合の外も含め $\Phi_T$ は左 $S(F)$ 不変である。
 
 <a id="def-rhp16-bessel-poincare"></a>
 
@@ -474,7 +474,7 @@ $$
 \langle f,g\rangle=\int_{[G]}\overline{f(h)}g(h)\,dh.
 $$
 
-列空間 $\mathcal C_u$ は、第2節の種関数の条件を共通の $W_0,x,K_2,\chi$ で満たす $T$ からなる複素内積空間とする。$V_{u,v},Y_v$ にも正定値Hermitian内積を入れる。種関数の式と右同変性・台の条件から $\Phi_{aT+bT'}=a\Phi_T+b\Phi_{T'}$。両級数が絶対収束する共通の全測度集合では $P_{aT+bT'}=aP_T+bP_{T'}$ となる。従って $\mathcal P_u:T\mapsto P_T$ は関数のほとんど至る所の一致を同一視した空間への線形写像であり、さらに値が $\mathcal H$ へ入ることを仮定する。行埋め込み $\mathbf s:Y_v\to\mathcal H$ は反線形等長、列埋め込み $\iota_u:V_{u,v}\to\mathcal C_u$ は線形等長とする。第一変数の反線形性と $\mathbf s$ の反線形性が打ち消し合うので、$\langle\mathbf s(F),\mathcal P_u\iota_u\varphi\rangle$ は $F,\varphi$ に線形である。
+列空間 $\mathcal C_u$ は、第2節の種関数の条件を共通の $W_0,x,K_2,\chi$ で満たす $T$ からなる複素内積空間とする。$V_{u,v},Y_v$ にも正定値Hermitian内積を入れる。台を含む集合の各元は $na(y,x)k$ と書けるので、種関数の式と右同変性によって値が決まる。従って $\Phi_{aT+bT'}=a\Phi_T+b\Phi_{T'}$。両級数が絶対収束する共通の全測度集合では $P_{aT+bT'}=aP_T+bP_{T'}$ となる。従って $\mathcal P_u:T\mapsto P_T$ は関数のほとんど至る所の一致を同一視した空間への線形写像であり、さらに値が $\mathcal H$ へ入ることを仮定する。行埋め込み $\mathbf s:Y_v\to\mathcal H$ は反線形等長、列埋め込み $\iota_u:V_{u,v}\to\mathcal C_u$ は線形等長とする。第一変数の反線形性と $\mathbf s$ の反線形性が打ち消し合うので、$\langle\mathbf s(F),\mathcal P_u\iota_u\varphi\rangle$ は $F,\varphi$ に線形である。
 
 $z\in G(\mathbb A_f)$ を中心元とし、$R_zf(g)=f(gz)$ と置く。$G$ のユニモジュラー性から $[G]$ の測度は右移動で保存される。従って $\|R_zf\|_2=\|f\|_2$、逆は $R_{z^{-1}}$ であり、$R_z$ は $L^2([G])$ 上のユニタリ作用素である（$\mathcal H$ 全体を保存するとは仮定していない）。中心元であることから $R_zR_h=R_hR_z$、特に右 $K_2$ の同変性を保つ。$R_z$ が行の像をそれ自身へ全射的に写すことを追加の入力とする。
 
@@ -659,7 +659,7 @@ $d_1=3,d_2=2$、$A_1(y')=2y',A_2(y')=3y'$、$\alpha=(1,-1)$ とする。$a(1)=2,
 - Level: B
 - ID: RHP16-B3
 
-$K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$ とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
+$K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$（恒等作用素）とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
 
 <!-- solution-start -->
 **詳細解答。** [条件付きBesselId](#thm-rhp16-bessel-id) の証明で定めた $\mathcal V=\mathbf s^{-1}R_z\mathbf s$ を標準基底の列ベクトル $F=(F_1,F_2)^{\mathsf T}$ に適用する。$\mathbf s^{-1}$ も成分共役なので
