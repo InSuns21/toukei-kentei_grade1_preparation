@@ -14,7 +14,19 @@ $$
 
 $K=\mathbb Q(\sqrt D)$ は奇負基本判別式 $D$ の虚二次体とし、[Heegner仮定](../BSD13/index.md#def-bsd13-heegner) として全ての $p\mid N$ が $K$ で分裂するとします。奇基本判別式は平方因子を持たず $1\bmod4$ です。分岐素数は分裂しないので $\gcd(D,N)=1$。本講では原論文の範囲に合わせて奇判別式に限定します。
 
-環類の導手は1に固定し、$H_1/K$ を [環類体](../BSD13/index.md#def-bsd13-ring-class-field)（この場合はHilbert類体）とします。[CM点](../BSD13/index.md#def-bsd13-cm-point) $x$ は最大整環 $\mathcal O_K$ と、商が $\mathbb Z/N\mathbb Z$ になるイデアル $\mathfrak n$ から構成したものです。[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) により $x$ は $H_1$ 上で定義されます。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により、BSD14の $Q_K$（環類導手1のトレース）を本講では原論文に合わせて $P_K$ と書きます。ここで $x^\sigma=\sigma(x)$ はGalois作用であり、写像 $\phi$ は有理数体上で定義されているので $\sigma(\phi(x))=\phi(x^\sigma)$ です。従って
+環類の導手は1に固定し、$H_1/K$ を [環類体](../BSD13/index.md#def-bsd13-ring-class-field)（この場合はHilbert類体）とします。
+
+[CM点](../BSD13/index.md#def-bsd13-cm-point) $x$ は最大整環 $\mathcal O_K$ と、商が $\mathbb Z/N\mathbb Z$ になるイデアル $\mathfrak n$ から構成したものです。[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) により $x$ は $H_1$ 上で定義されます。
+
+[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により、BSD14の $Q_K$（環類導手1のトレース）を本講では原論文に合わせて $P_K$ と書きます。
+
+ここで $x^\sigma=\sigma(x)$ はGalois作用です。写像 $\phi$ は有理数体上で定義されているので
+
+$$
+\sigma(\phi(x))=\phi(x^\sigma).
+$$
+
+従って
 
 $$
 P_K=\sum_{\sigma\in\operatorname{Gal}(H_1/K)}
@@ -23,7 +35,11 @@ $$
 
 ここで和は座標の和ではなく曲線の群法です。$u=[\mathcal O_K^\times:\{\pm1\}]$ は単数群の位数の半分であり、正整数です。$D=-3$ なら $u=3$、奇負基本判別式で $D<-3$ なら $u=1$ です。
 
-例えば $N=11,D=-7$ は適用条件の確認例です。$-7\equiv4\bmod11$ で $2^2\equiv4\bmod11$、根 $\pm2$ は相異なります。[Heegner仮定の分裂判定](../BSD13/index.md#def-bsd13-heegner) に従うと、奇素数11に対して判別式が非零平方なので11は分裂します。$-7$ は平方因子を持たず $1\bmod4$ で、$u=1$ です。[BSD14のHeegnerトレースの定義確認](../BSD14/index.md#def-bsd14-heegner-trace) で扱った類数1の例では $H_1=K$ なのでトレースは $\phi(x)$ そのものになります。この確認は導関数の非零をまだ意味しません。
+例えば $N=11,D=-7$ は適用条件の確認例です。$-7\equiv4\bmod11$ で $2^2\equiv4\bmod11$、根 $\pm2$ は相異なります。[Heegner仮定の分裂判定](../BSD13/index.md#def-bsd13-heegner) に従うと、奇素数11に対して判別式が非零平方なので11は分裂します。
+
+$-7$ は平方因子を持たず $1\bmod4$ で、$u=1$ です。[BSD14のHeegnerトレースの定義確認](../BSD14/index.md#def-bsd14-heegner-trace) で扱った類数1の例では $H_1=K$ なのでトレースは $\phi(x)$ そのものになります。
+
+この確認は導関数の非零をまだ意味しません。
 
 ## 2. 高さと面積の規格化
 
@@ -43,7 +59,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd16-relative-height -->
-**定義の確認**。有理点 $R$ の $H(R)$ が $a>0$ と分かっているとします。同じ点を $\mathbb Q(\sqrt{-7})$ 上の点として見ると、任意の元は $a_0+b_0\sqrt{-7}$（$a_0,b_0\in\mathbb Q$）と書け、$\sqrt{-7}\notin\mathbb Q$ なのでこの表示は一意です。従って $1,\sqrt{-7}$ は有理数体上の基底で、次数は2です。従って $H_{\mathbb Q}(R)=a$、$H_K(R)=2a$ です。点は変わっていません。高さの規格化だけが変わります。例えば $a=3/4$ という計算入力なら、相対高さは $3/2$ になります。
+**定義の確認**。有理点 $R$ の $H(R)$ が $a>0$ と分かっているとします。同じ点を $\mathbb Q(\sqrt{-7})$ 上の点として見ると、任意の元は $a_0+b_0\sqrt{-7}$（$a_0,b_0\in\mathbb Q$）と書け、$\sqrt{-7}\notin\mathbb Q$ なのでこの表示は一意です。従って $1,\sqrt{-7}$ は有理数体上の基底で、次数は2です。
+
+$$
+H_{\mathbb Q}(R)=a,\qquad H_K(R)=2a.
+$$
+
+点は変わっていません。高さの規格化だけが変わります。例えば $a=3/4$ という計算入力なら、相対高さは $3/2$ になります。
 <!-- definition-example-end -->
 
 原論文 [1] 第I章 (6.4) の高さの体拡大則は、この規格化に対応します。原点の因子の高さを $\widehat h$ とする流儀に対して、原論文のペアリングの対角成分はその2倍（参考文献[2]）です。よって虚二次体 $K$ における原論文の高さは $H_K(P)=2H(P)=4\widehat h(P)$ となります。
@@ -212,7 +234,11 @@ $$
 
 ## 6. 有理数体と二次捻りのどちらに点が現れるか
 
-$w$ を $E/\mathbb Q$ の関数等式の符号とし、$\iota$ を $K/\mathbb Q$ の非自明な自己同型（複素共役）とします。奇基本判別式 $D$ は平方因子を持たないので、[二次捻り](../BSD15/index.md#def-bsd15-quadratic-twist) の平方因子を持たない整数 $d$ に $D$ を取れます。$L_d(s)=L(E^{(D)},s)$ と書きます。[二次体上の中心導関数と零点の位数](../BSD15/index.md#thm-bsd15-central-derivative) から
+$w$ を $E/\mathbb Q$ の関数等式の符号とし、$\iota$ を $K/\mathbb Q$ の非自明な自己同型（複素共役）とします。
+
+奇基本判別式 $D$ は平方因子を持たないので、[二次捻り](../BSD15/index.md#def-bsd15-quadratic-twist) の平方因子を持たない整数 $d$ に $D$ を取れます。$L_d(s)=L(E^{(D)},s)$ と書きます。
+
+[二次体上の中心導関数と零点の位数](../BSD15/index.md#thm-bsd15-central-derivative) から
 
 $$
 L'(E/K,1)=
@@ -224,7 +250,25 @@ $$
 
 [Heegnerトレースの和差と無限位数](../BSD14/index.md#prop-bsd14-sign-projection) により、$w=-1$ なら $P_K+\iota P_K$ が有理点となり、$P_K$ が無限位数ならその有理点も無限位数です。$w=+1$ なら $R=P_K-\iota P_K$ が無限位数で、$\iota R=-R$ です。
 
-後者を二次捻りへ移すには [二次捻りのGalois作用](../BSD15/index.md#thm-bsd15-twist-galois) を使います。短いWeierstrass方程式 $E:y^2=x^3+Ax+B$ において、$R$ は無限位数なので原点ではなく、アフィン座標 $R=(x,y)$ を持ちます（ここでの $x$ は第1節のCM点の記号とは別です）。短いWeierstrass方程式では $-R=(x,-y)$ なので、$\iota R=-R$ を座標ごとに比較すると $\iota x=x,\iota y=-y$ です。$K$ の任意の元を有理数係数の基底 $1,\sqrt D$ で表し、$\iota(\sqrt D)=-\sqrt D$ を使うと、固定される元は有理数、符号が反転する元は $\sqrt D$ の有理数倍です。従って $x\in\mathbb Q,y=t\sqrt D$（$t\in\mathbb Q$）。捻りへの同型の逆写像は
+後者を二次捻りへ移すには [二次捻りのGalois作用](../BSD15/index.md#thm-bsd15-twist-galois) を使います。短いWeierstrass方程式 $E:y^2=x^3+Ax+B$ を用います。
+
+$R$ は無限位数なので原点ではなく、アフィン座標 $R=(x,y)$ を持ちます（ここでの $x$ は第1節のCM点の記号とは別です）。
+
+短いWeierstrass方程式では $-R=(x,-y)$ です。反不変性を座標ごとに比較すると
+
+$$
+\iota R=-R
+\ \Longrightarrow\
+\iota x=x,\qquad\iota y=-y.
+$$
+
+$K$ の任意の元を有理数係数の基底 $1,\sqrt D$ で表します。共役は $\sqrt D$ の符号を反転するので、固定される元は有理数、符号が反転する元は $\sqrt D$ の有理数倍です。従って
+
+$$
+x\in\mathbb Q,\qquad y=t\sqrt D,\quad t\in\mathbb Q.
+$$
+
+捻りへの同型の逆写像は
 
 $$
 (X,Y)=(Dx,D\sqrt D\,y)=(Dx,D^2t).
