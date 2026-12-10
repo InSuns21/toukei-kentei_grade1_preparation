@@ -1,0 +1,51 @@
+chapter: RHP13
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP12, RHP11]
+forward_references: []
+concepts:
+  - id: rh-proof-study.edge-midpoint
+    name: "局所辺と中点格子"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.local-chain]
+  - id: rh-proof-study.edge-count
+    name: "終点を固定した辺の個数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.edge-midpoint]
+  - id: rh-proof-study.edge-pair
+    name: "規格化された辺のペアリング"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.edge-midpoint, rh-proof-study.position-edge]
+  - id: rh-proof-study.edge-duality
+    name: "辺の整数双対性"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.edge-pair]
+  - id: rh-proof-study.lp-condition
+    name: "局所Hecke検出条件 LP"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.edge-duality]
+  - id: rh-proof-study.saturated-basis
+    name: "体部分空間に適合する格子基底"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.lp-directions
+    name: "LPから良い基底方向への移行"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.lp-condition, rh-proof-study.saturated-basis]
+  - id: rh-proof-study.primitive-detection
+    name: "単元係数の検出から対角テストへ"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.lp-condition]
+  - id: rh-proof-study.truncated-loss
+    name: "良い方向による切断余長の上界"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.lp-directions]

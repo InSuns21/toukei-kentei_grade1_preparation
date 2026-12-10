@@ -1,0 +1,28 @@
+id: "RHP13"
+title: "Hecke作用素の非退化性と余長"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP12, RHP11]
+official_scope: []
+learning_objectives:
+  - 局所辺の数と中点の値格子を計算し規格化された双対性を証明する
+  - LPの漏れ条件と検出条件を区別し良い基底方向を抽出する
+  - 単元係数のテストを対角テストへ移し辺ごとの検出を組み立てる
+  - 切断余長を計算し原資料の非退化性評価と短縮Lean版の基本因子定理の違いを説明する
+definitions:
+  - { id: RHP13-DEF-01, name: "局所辺と中点格子" }
+  - { id: RHP13-DEF-02, name: "規格化された辺のペアリング" }
+  - { id: RHP13-DEF-03, name: "局所Hecke検出条件 LP" }
+theorems:
+  - { id: RHP13-PROP-01, name: "終点を固定した辺の個数" }
+  - { id: RHP13-LEM-02, name: "辺の整数双対性" }
+  - { id: RHP13-LEM-03, name: "体部分空間に適合する格子基底" }
+  - { id: RHP13-THM-04, name: "LPから良い基底方向への移行" }
+  - { id: RHP13-PROP-05, name: "単元係数の検出から対角テストへ" }
+  - { id: RHP13-PROP-06, name: "良い方向による切断余長の上界" }
+canonical_examples: ["二次元の局所辺", "規格化双対基底", "有限辺LP模型"]
+problem_patterns: [RHP13-A1, RHP13-A2, RHP13-A3, RHP13-A4, RHP13-B1, RHP13-B2, RHP13-B3, RHP13-B4, RHP13-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

@@ -55,7 +55,7 @@ chapters:
     title: "局所鎖と保型周期による評価の整除性"
   - id: RHP13
     path: textbook/volumes/dream_thater/代数系/RHP/RHP13
-    status: planned
+    status: completed
     title: "Hecke作用素の非退化性と余長"
   - id: RHP14
     path: textbook/volumes/dream_thater/代数系/RHP/RHP14
