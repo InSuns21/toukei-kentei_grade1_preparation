@@ -18,7 +18,7 @@ $$
 
 次数4を超える群が零であることは後述する双対性から従います。同相写像はホモロジー群の同型を誘導するので、この整数は位相的な不変量です。
 
-<a id="thm-top4d1-euler-duality"></a>
+<a id="prop-top4d1-euler-duality"></a>
 
 <!-- formal-statement-start -->
 > **命題（閉向き付き4次元多様体のEuler標数）**
@@ -90,7 +90,7 @@ $$
 Q_M(\bar a,\bar b)=\langle a\smile b,[M]\rangle
 $$
 
-です。ここで $\smile$ は [cup積](../../ATOP/ATOP31/index.md#def-atop31-cup)、括弧はコホモロジー類のホモロジー類への評価です。次数 $2+2=4$ なので基本類へ評価できます。$mt=0$ となるねじれ元 $t$ について、cup積の双線形性から $m\langle t\smile b,[M]\rangle=0$ であり、整数にはねじれがないので評価は零です。第二変数も同じ理由で代表元に依存しません。[cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity) の符号は $(-1)^{2\cdot2}=1$ なので対称です。
+です。ここで $\smile$ は [cup積](../../ATOP/ATOP31/index.md#def-atop31-cup)、括弧はコホモロジー類のホモロジー類への評価です。次数 $2+2=4$ なので基本類へ評価できます。$mt=0$ となるねじれ元 $t$ について、[cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から $m\langle t\smile b,[M]\rangle=0$ であり、整数にはねじれがないので評価は零です。第二変数も同じ理由で代表元に依存しません。[cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity) の符号は $(-1)^{2\cdot2}=1$ なので対称です。
 
 $L$ の整数基底を $e_1,\ldots,e_{b_2}$ とすると $P_{ij}=Q_M(e_i,e_j)$ が交叉行列です。入力の係数を列ベクトル $x,y$ と書けば、双線形性により
 
@@ -148,7 +148,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（4次元多様体の符号数）**
 >
-> $M$ を連結閉向き付き位相4次元多様体とする。整数交叉形式の行列 $P$ の正・負固有値の個数を重複度込みでそれぞれ $b_2^+,b_2^-$ とする。このとき
+> $M$ を連結閉向き付き位相4次元多様体とする。整数交叉形式を任意の整数基底で表した行列 $P$ の正・負固有値の個数を重複度込みでそれぞれ $b_2^+,b_2^-$ とする。このとき
 >
 $$
 \sigma(M)=b_2^+-b_2^-
@@ -169,7 +169,7 @@ $$
 
 符号数は向きの選択に敏感です。向きを逆転した多様体を $-M$ と書きます。基本類だけが $-[M]$ に変わるので交叉行列は $-P$ になります。Euler標数はホモロジー群から決まるので変わりません。
 
-<a id="thm-top4d1-signature-relations"></a>
+<a id="prop-top4d1-signature-relations"></a>
 
 <!-- formal-statement-start -->
 > **命題（符号数とEuler標数の関係）**
@@ -200,7 +200,7 @@ $$
 b_2=b_2^++b_2^-,\qquad \sigma=b_2^+-b_2^-.
 $$
 
-加減すると $2b_2^+=b_2+\sigma$、$2b_2^-=b_2-\sigma$ です。[Euler標数の関係式](#thm-top4d1-euler-duality) より $b_2=\chi-2+2b_1$ を代入すれば表示式を得ます。両個数が非負の整数なので $-b_2\le\sigma\le b_2$、また $b_2-\sigma=2b_2^-$ は偶数です。$\chi-b_2=2-2b_1$ も偶数なので $\chi-\sigma$ は偶数です。
+加減すると $2b_2^+=b_2+\sigma$、$2b_2^-=b_2-\sigma$ です。[Euler標数の関係式](#prop-top4d1-euler-duality) より $b_2=\chi-2+2b_1$ を代入すれば表示式を得ます。両個数が非負の整数なので $-b_2\le\sigma\le b_2$、また $b_2-\sigma=2b_2^-$ は偶数です。$\chi-b_2=2-2b_1$ も偶数なので $\chi-\sigma$ は偶数です。
 
 向き反転では $P$ が $-P$ になるため固有値の正負が入れ替わり、差の符号が逆になります。ホモロジー群には向きを使わないので $\chi$ は変わりません。
 
@@ -274,7 +274,7 @@ $$
 連結閉向き付き4次元多様体で $H_1(M)=\mathbb Z^2\oplus\mathbb Z/5$、$H_2(M)=\mathbb Z^6\oplus\mathbb Z/5$ とする。$b_3,b_4,\chi$ を求めよ。
 
 <!-- solution-start -->
-有限巡回部分の自由階数は0なので $b_1=2,b_2=6$。[Euler標数の関係式](#thm-top4d1-euler-duality) により $b_3=b_1=2,b_4=1$ である。
+有限巡回部分の自由階数は0なので $b_1=2,b_2=6$。[Euler標数の関係式](#prop-top4d1-euler-duality) により $b_3=b_1=2,b_4=1$ である。
 
 $$
 \chi=1-2+6-2+1=4.
@@ -307,7 +307,7 @@ $$
 連結閉向き付き4次元多様体で $b_1=1,\chi=6,\sigma=-2$ とする。$b_2^+,b_2^-$ を求めよ。
 
 <!-- solution-start -->
-[Euler標数の関係式](#thm-top4d1-euler-duality) により $6=2-2+b_2$、従って $b_2=6$。[符号数の定義](#def-top4d1-signature) と単模性により
+[Euler標数の関係式](#prop-top4d1-euler-duality) により $6=2-2+b_2$、従って $b_2=6$。[符号数の定義](#def-top4d1-signature) と単模性により
 
 $$
 b_2^++b_2^-=6,\qquad b_2^+-b_2^-=-2.
