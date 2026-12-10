@@ -32,7 +32,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd14-point-trace -->
-**定義の確認**。二次拡大 $L/F$ で非自明な自己同型を $\tau$ とすると、二つの項は $P,\tau P$ です。例えば $E:y^2=x^3-x$、$F=\mathbb Q$、$L=\mathbb Q(i)$、$P=(0,0)$ とします。$P$ は曲線上の点で、$\tau P=P$ です。また $-P=(0,-0)=P$ で $P\ne O$ なので $P$ は位数2。従ってトレースは $P+P=O$ です。元の点が非零であってもトレースが零となることを、群法で直接確認できました。
+**定義の確認**。二次拡大 $L/F$ で非自明な自己同型を $\tau$ とすると、二つの項は $P,\tau P$ です。
+
+例えば $E:y^2=x^3-x$、$F=\mathbb Q$、$L=\mathbb Q(i)$、$P=(0,0)$ とします。$P$ は曲線上の点で、$\tau P=P$ です。
+
+また $-P=(0,-0)=P$ で $P\ne O$ なので $P$ は位数2。従ってトレースは $P+P=O$ です。元の点が非零であってもトレースが零となることを、群法で直接確認できました。
 <!-- definition-example-end -->
 
 <a id="thm-bsd14-trace-descent"></a>
@@ -111,7 +115,11 @@ $$
 |z-a-b\omega|^2\le \frac14+\frac7{16}=\frac{11}{16}<1.
 $$
 
-非零整数環の元 $\beta$ で $\alpha$ を割るとき $z=\alpha/\beta$ とすれば、商 $a+b\omega$、余り $\alpha-\beta(a+b\omega)$ のノルムは $|N(\beta)|$ 未満です。ノルムによるEuclid除法が成立し、任意の非零イデアルの最小正ノルム元で他の元を割ると余りが零となるため、全イデアルは主イデアルです。類数は1です。[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) より $H_1=K$。従って $P_1=\phi(x_1)\in E(K)$ であり、$Q_K=P_1$ です。ここまでで点の定義体とトレースの項数が決まりましたが、点の位数はまだ計算していません。
+非零整数環の元 $\beta$ で $\alpha$ を割るとき $z=\alpha/\beta$ とすれば、商 $a+b\omega$、余り $\alpha-\beta(a+b\omega)$ のノルムは $|N(\beta)|$ 未満です。
+
+ノルムによるEuclid除法が成立し、任意の非零イデアルの最小正ノルム元で他の元を割ると余りが零となるため、全イデアルは主イデアルです。類数は1です。
+
+[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) より $H_1=K$。従って $P_1=\phi(x_1)\in E(K)$ であり、$Q_K=P_1$ です。ここまでで点の定義体とトレースの項数が決まりましたが、点の位数はまだ計算していません。
 <!-- definition-example-end -->
 
 <a id="prop-bsd14-class-sum"></a>
@@ -151,7 +159,17 @@ CM点自体は全類で相異なりますが、$\phi$ の像が相異なると�
 
 $K$ は虚二次体なので複素共役 $\iota$ は $K$ の非自明な $\mathbb Q$-自己同型です。格子で定義したCM点を共役にすると、$\mathfrak a$ とともに $\mathfrak n$ の向きが入れ替わります。これを元の向きの点に戻すには、巡回同種写像を双対に取り直す必要があります。
 
-まず [双対同種写像](../../EC/EC4/index.md#def-ec4-dual) と [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) を格子で具体化します。巡回同種写像 $\pi:A\to A/C$（$|C|=N$）に対し、商の側から $A$ への写像 $\pi^\vee$ を $\pi^\vee(\pi(P))=NP$ と定めます。$NP$ は $P$ の代表元に依存しません。複素格子では $A=\mathbb C/\Lambda$、$A/C=\mathbb C/\Lambda'$ として $\Lambda\subset\Lambda'$、$N\Lambda'\subset\Lambda$ であり、$\pi^\vee$ は $z\mapsto Nz$ による写像です。核は $(N^{-1}\Lambda)/\Lambda'$ で位数 $N$、巡回性は次の格子表示で確認します。
+まず [双対同種写像](../../EC/EC4/index.md#def-ec4-dual) と [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) を格子で具体化します。
+
+巡回同種写像 $\pi:A\to A/C$（$|C|=N$）に対し、商の側から $A$ への写像 $\pi^\vee$ を $\pi^\vee(\pi(P))=NP$ と定めます。$NP$ は $P$ の代表元に依存しません。
+
+複素格子では $A=\mathbb C/\Lambda$、$A/C=\mathbb C/\Lambda'$ として $$
+\Lambda\subset\Lambda',\qquad N\Lambda'\subset\Lambda
+$$
+
+であり、$\pi^\vee$ は $z\mapsto Nz$ による写像です。
+
+核は $(N^{-1}\Lambda)/\Lambda'$ で位数 $N$、巡回性は次の格子表示で確認します。
 
 <a id="def-bsd14-fricke-curve"></a>
 
@@ -177,7 +195,11 @@ $$
 
 従って商の上で定まります。$W^2=-NI$ は座標を変えないので2回適用すると元の点に戻り、$0,\infty$ は交換されます。分数一次変換は有理数のカスプへも延長します。
 
-[巡回部分群付き複素楕円曲線の分類](../../MF/MF4/index.md#prop-mf4-complex-moduli) の表示で $\Lambda=\mathbb Z+\mathbb Z z$、$C=\langle 1/N\rangle$ とします。商格子は $\Lambda'=(1/N)\mathbb Z+\mathbb Z z$ です。双対の核は $(N^{-1}\Lambda)/\Lambda'$ で、$z/N$ が生成する位数 $N$ の巡回群です（$kz/N\in\Lambda'$ となるには $N\mid k$）。格子を $1/z$ 倍すれば $\Lambda'/z=\mathbb Z+\mathbb Z(-1/(Nz))$、核の生成元は $1/N$。従って双対への操作は上の座標変換そのものです。
+[巡回部分群付き複素楕円曲線の分類](../../MF/MF4/index.md#prop-mf4-complex-moduli) の表示で $\Lambda=\mathbb Z+\mathbb Z z$、$C=\langle 1/N\rangle$ とします。商格子は $\Lambda'=(1/N)\mathbb Z+\mathbb Z z$ です。
+
+双対の核は $(N^{-1}\Lambda)/\Lambda'$ で、$z/N$ が生成する位数 $N$ の巡回群です（$kz/N\in\Lambda'$ となるには $N\mid k$）。
+
+格子を $1/z$ 倍すれば $\Lambda'/z=\mathbb Z+\mathbb Z(-1/(Nz))$、核の生成元は $1/N$。従って双対への操作は上の座標変換そのものです。
 <!-- definition-example-end -->
 
 <a id="prop-bsd14-conjugate-cm"></a>
@@ -201,7 +223,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-CM点の定義から、左辺は
+[向きを固定したCM点](../BSD13/index.md#def-bsd13-cm-point) の格子商を複素共役すると、左辺は
 
 $$
 \mathbb C/\bar{\mathfrak a}
@@ -250,7 +272,7 @@ $$
 
 ### 証明の見取り図
 
-Fricke変換はモジュラー形式の微分に $-w_E$ を掛けます。従って二つの写像の微分の差は零であり、その差は定数です。定数はカスプ $\infty$ で評価します。有限位数性にはカスプの差に関する Manin–Drinfeld の定理を使います。
+Fricke変換はモジュラー形式に対応する正則1形式に $-w_E$ を掛けます。従って局所積分座標で二つの引き戻しが符号を除いて一致し、対応する写像の和（または差）は定数になります。定数はカスプ $\infty$ で評価します。有限位数性にはカスプの差に関する Manin–Drinfeld の定理を使います。
 
 <!-- proof-start -->
 ### 証明
@@ -279,7 +301,15 @@ $$
 
 [モジュラー写像の微分の規格化](../BSD12/index.md#thm-bsd12-optimal-quotient) により、$E$ の非零不変微分 $\omega_E$ の引き戻しは $\phi^*\omega_E=k\eta_f$（$k\ne0$）です。従って $(\phi\circ w_N)^*\omega_E=-w_E\phi^*\omega_E$ です。
 
-[群としての一様化](../../EC/EC3/index.md#thm-ec3-group-uniformization) における局所積分座標では加法が座標の和、逆元が符号反転、不変微分が定数倍の $dz$ になります。そこで $F(x)=\phi(w_Nx)+w_E\phi(x)$ の微分を取ると零です。局所的に定数であり、$X_0(N)(\mathbb C)$ は連結なので $F$ は一定です。$x=\infty$ では $\phi(\infty)=O$、$w_N(\infty)=0$ なので $F(\infty)=T$。従って所望の等式を得ます。なお $w_N^2=1$ なので、得た式を二度適用すると
+[群としての一様化](../../EC/EC3/index.md#thm-ec3-group-uniformization) における局所積分座標では加法が座標の和、逆元が符号反転、不変微分が定数倍の $dz$ になります。そこで
+
+$$
+F(x)=\phi(w_Nx)+w_E\phi(x)
+$$
+
+と置くと、局所積分座標での導関数は零です。局所的に定数であり、$X_0(N)(\mathbb C)$ は連結なので $F$ は一定です。
+
+$x=\infty$ では $\phi(\infty)=O$、$w_N(\infty)=0$ なので $F(\infty)=T$。従って所望の等式を得ます。なお $w_N^2=1$ なので、得た式を二度適用すると
 
 $$
 \phi(x)=(-w_E)^2\phi(x)+(1-w_E)T.
@@ -361,7 +391,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[Heegnerトレースの複素共役公式](#thm-bsd14-trace-sign) を代入すると二つの表示を得ます。$mT=O$ となる正整数 $m$ を選びます。$w_E=-1$ なら $Q_c^-=-h_cT$ なので $mQ_c^-=O$ です。また $Q_c^+=2Q_c+h_cT$。$Q_c$ が有限位数なら $Q_c^+$ も有限位数です。逆に $nQ_c^+=O$ なら $mnQ_c^+=2mnQ_c=O$ なので $Q_c$ は有限位数です。$w_E=1$ のときも表示から $mQ_c^+=O$、$mQ_c^-=2mQ_c$ となり、同じ整数倍の議論で結論を得ます。
+[Heegnerトレースの複素共役公式](#thm-bsd14-trace-sign) を代入すると二つの表示を得ます。
+
+$mT=O$ となる正整数 $m$ を選びます。$w_E=-1$ なら $Q_c^-=-h_cT$ なので $mQ_c^-=O$ です。また $Q_c^+=2Q_c+h_cT$。$Q_c$ が有限位数なら $Q_c^+$ も有限位数です。
+
+逆に $nQ_c^+=O$ なら $mnQ_c^+=2mnQ_c=O$ なので $Q_c$ は有限位数です。
+
+$w_E=1$ のときも表示から $mQ_c^+=O$、$mQ_c^-=2mQ_c$ となり、同じ整数倍の議論で結論を得ます。
 <!-- proof-end -->
 
 例えば $w_E=1$、$h_c=3$、$5T=O$ と分かっているなら、$Q_c^+=3T$ は有限位数で、$5Q_c^-=10Q_c$ です。従って点が無限位数なら反不変の部分からその情報を取り出せます。後の二次捻りとの接続に必要なのはこの符号です。
@@ -376,7 +412,11 @@ $$
 h(\alpha)=\frac{\log a+\sum_{i=1}^d\log\max(1,|\alpha_i|)}{d}
 $$
 
-です（参考文献[3] 第VIII章第5節の絶対高さと同じ規格化）。例えば $\alpha=\sqrt2$ なら $d=2,a=1$、二根の絶対値はともに $\sqrt2$ なので $h(\sqrt2)=\frac12\log2$ です。有理数 $\alpha=u/v$（既約、$v>0$）では $d=1,a=v$、従って $h(u/v)=\log\max(|u|,v)$ となり [有理数の対数的高さ](../../EC/EC5/index.md#def-ec5-rational-height) と一致します。原始最小多項式は共役を取っても同じなので $h(\sigma\alpha)=h(\alpha)$ です。
+です（参考文献[3] 第VIII章第5節の絶対高さと同じ規格化）。
+
+例えば $\alpha=\sqrt2$ なら $d=2,a=1$、二根の絶対値はともに $\sqrt2$ なので $h(\sqrt2)=\frac12\log2$ です。
+
+有理数 $\alpha=u/v$（既約、$v>0$）では $d=1,a=v$、従って $h(u/v)=\log\max(|u|,v)$ となり [有理数の対数的高さ](../../EC/EC5/index.md#def-ec5-rational-height) と一致します。原始最小多項式は共役を取っても同じなので $h(\sigma\alpha)=h(\alpha)$ です。
 
 <a id="def-bsd14-number-field-height"></a>
 
@@ -440,7 +480,11 @@ $$
 
 従って次数にも整数係数にも上界があり、候補多項式は有限個、その根も有限個です。このように固定数体で高さが有界な数は有限個になります。Weierstrass方程式は $y$ について2次式なので、各 $x$ 座標に対する $y$ の候補も高々2個です。原点を加えても $h_x$ が有界な点は有限個です。
 
-$H(P)=0$ と仮定すると、二次性から全ての整数 $n$ について $H(nP)=0$。有界差の評価により $h_x(nP)\le C$ です。従って $nP$（$n\ge0$）の集合は有限であり、ある $n>m\ge0$ について $nP=mP$ となります。両辺から $mP$ を引くと $(n-m)P=O$、従って $P$ は有限位数です。
+$H(P)=0$ と仮定すると、二次性から全ての整数 $n$ について $H(nP)=0$。有界差の評価により $h_x(nP)\le C$ です。
+
+従って $nP$（$n\ge0$）の集合は有限であり、ある $n>m\ge0$ について $nP=mP$ となります。
+
+両辺から $mP$ を引くと $(n-m)P=O$、従って $P$ は有限位数です。
 <!-- proof-end -->
 
 有界差を使わず、極限が零というだけで座標の候補が有限と結論することはできません。また次数の上界を落とすと、例えば相異なる1の根はどれも高さ零で無限個存在するため、上の有限性論証は成立しません。
@@ -525,7 +569,15 @@ $$
 
 $\tau P=-P$ なら $B(P,-P)=-H(P)$ なので右辺は0です。無限位数点であっても、共役和で情報が完全に相殺される場合があります。逆に $\tau P=P$ なら右辺は $4H(P)$ です。
 
-具体例として $E:y^2=x^3-2$、$R=(3,5)$ を取ります。$5^2=3^3-2$ なので曲線上の点です。[Nagell–Lutz定理](../../EC/EC5/index.md#thm-ec5-nagell-lutz) を適用するため $A=0,B=-2$ とすると $4A^3+27B^2=108$ です。$y(R)\ne0$ で $25$ は108を割らないため $R$ は無限位数。任意の二次拡大 $L/\mathbb Q$ で $R$ は固定されるので、トレースは $2R$、高さは $4H(R)>0$ です。同じ曲線で反対符号の例も作れます。$K=\mathbb Q(i)$、$S=(1,i)$ とすると $i^2=1^3-2$ であり、$\iota S=(1,-i)=-S$ です。無限位数性を確認するために $E':v^2=u^3+2$ と置き、
+具体例として $E:y^2=x^3-2$、$R=(3,5)$ を取ります。$5^2=3^3-2$ なので曲線上の点です。
+
+[Nagell–Lutz定理](../../EC/EC5/index.md#thm-ec5-nagell-lutz) を適用するため $A=0,B=-2$ とすると $4A^3+27B^2=108$ です。$y(R)\ne0$ で $25$ は108を割らないため $R$ は無限位数。
+
+任意の二次拡大 $L/\mathbb Q$ で $R$ は固定されるので、トレースは $2R$、高さは $4H(R)>0$ です。
+
+同じ曲線で反対符号の例も作れます。$K=\mathbb Q(i)$、$S=(1,i)$ とすると $i^2=1^3-2$ であり、$\iota S=(1,-i)=-S$ です。
+
+無限位数性を確認するために $E':v^2=u^3+2$ と置き、
 
 $$
 (x,y)\longmapsto (u,v)=(-x,iy)
@@ -586,7 +638,7 @@ $$
 $\alpha=(1+\sqrt5)/2$ の絶対対数高さとその共役の高さを求めよ。また $H(R)=3/2$ の点について $H(-3R)$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\alpha$ の原始最小多項式は $X^2-X-1$、共役は $\beta=(1-\sqrt5)/2$。$|\alpha|>1$、$|\beta|<1$ なので、第6節の高さの公式から
+**詳細解答**。$\alpha$ の原始最小多項式は $X^2-X-1$、共役は $\beta=(1-\sqrt5)/2$。$|\alpha|>1$、$|\beta|<1$ です。第6節で定めた絶対対数高さに $a=1,d=2$ と二つの根を代入すると
 
 $$
 h(\alpha)=\frac12(\log1+\log\alpha+\log1)
