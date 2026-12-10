@@ -6,7 +6,15 @@
 
 ## 2. 虚二次体の整環を格子にする
 
-平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) に従い、整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$ と書きます。ここで $\omega=\sqrt d$ または $(1+\sqrt d)/2$ です。[二次体の判別式公式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) の判別式を $D_K$ とし、上線は複素共役を表すものとします。$\omega+\bar\omega=t$、$\omega\bar\omega=s$ は整数で、$\omega^2-t\omega+s=0$ です。整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。このような $1$ を含む部分環をorder（整環）と呼びます。導手イデアルとは最大整環のイデアルであってそのorderに含まれる最大のものです。
+平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) に従い、整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$ と書きます。$d\equiv1\pmod4$ のとき $\omega=(1+\sqrt d)/2$、それ以外では $\omega=\sqrt d$ です。[二次体の判別式公式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) の判別式を $D_K$ とし、上線は複素共役を表すものとします。$\omega+\bar\omega=t$、$\omega\bar\omega=s$ は整数で、
+
+$$
+\omega^2-t\omega+s=0
+$$
+
+です。
+
+整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。このような $1$ を含む部分環をorder（整環）と呼びます。導手イデアルとは最大整環のイデアルであってそのorderに含まれる最大のものです。
 
 <a id="def-bsd13-order"></a>
 
@@ -189,14 +197,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\omega$ の最小多項式を $g(T)=T^2-tT+s$ とします。$\mathcal O$ の生成元 $\theta=c\omega$ の多項式は $g_c(T)=T^2-ctT+c^2s$ です。$p\mid N$ で $\mathcal O_K/p\mathcal O_K\simeq\mathbb F_p\times\mathbb F_p$ だから $g$ は相異なる一次因子を持ちます。$c$ は法 $p$ の単数なので $g_c$ も相異なる根を持ちます。単根 $r_j$ が法 $p^j$ で得られたとき、
+$\omega$ の最小多項式を $g(T)=T^2-tT+s$ とします。$\mathcal O$ の生成元 $\theta=c\omega$ の多項式は $g_c(T)=T^2-ctT+c^2s$ です。$p\mid N$ で $\mathcal O_K/p\mathcal O_K\simeq\mathbb F_p\times\mathbb F_p$ だから $g$ は相異なる一次因子を持ちます。$c$ は法 $p$ の単数なので $g_c$ も相異なる根を持ちます。$j\ge1$ とし、単根 $r_j$ が法 $p^j$ で得られたとき、次の候補を $r_j+kp^j$（$k=0,\ldots,p-1$）と書きます。$g_c'(T)=2T-ct$ は変数 $T$ に関する形式微分です。二次式を展開すると
 
 $$
 g_c(r_j+kp^j)\equiv
 g_c(r_j)+kp^j g_c'(r_j)\pmod{p^{j+1}}.
 $$
 
-ここで $g_c'(T)=2T-ct$ は変数 $T$ に関する形式微分です。二次式を展開したときの残りの項 $k^2p^{2j}$ は $j\ge1$ だから法 $p^{j+1}$ で零になります。$g_c(r_j)/p^j$ は整数であり、
+二次式を展開したときの残りの項 $k^2p^{2j}$ は $j\ge1$ だから法 $p^{j+1}$ で零になります。$g_c(r_j)/p^j$ は整数であり、
 
 $$
 k g_c'(r_j)\equiv-g_c(r_j)/p^j\pmod p
@@ -237,7 +245,9 @@ $$
 \mathfrak b/\mathfrak n\mathfrak b
 \simeq\bigoplus_{p^e\Vert N}\mathbb Z/p^e\mathbb Z
 \simeq\mathbb Z/N\mathbb Z.
-$$写像は全射で有限核を持つので [EC4の同種写像](../../EC/EC4/index.md#def-ec4-isogeny) です。両端のイデアルは可逆なので [orderによる複素乗法](#def-bsd13-cm) と第3節の乗法係数の議論から自己準同型環はともに $\mathcal O$ です。
+$$
+
+写像は全射で有限核を持つので [EC4の同種写像](../../EC/EC4/index.md#def-ec4-isogeny) です。両端のイデアルは可逆なので [orderによる複素乗法](#def-bsd13-cm) と第3節の乗法係数の議論から自己準同型環はともに $\mathcal O$ です。
 <!-- proof-end -->
 
 ### 格子商を具体的に見る
@@ -380,7 +390,26 @@ $K=\mathbb Q(i)$ で $c=1,2,6$ の環類体の包含を示せ。また $H_1$ を
 $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を求め、根 $r$ を一つ選び、対応する $\mathfrak n$ とその逆イデアル、巡回核の生成元を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\omega^2-\omega+2=0$ に4を掛けて $\theta^2-2\theta+8=0$。法11では $(T-10)(T-3)=T^2-13T+30\equiv T^2-2T+8$。$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の積の計算から $\mathfrak n^{-1}=\mathbb Z+\mathbb Z(\theta-3)/11$。$\theta=11((\theta-3)/11)+3$ なので元の格子を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。
+**詳細解答**。$\omega^2-\omega+2=0$ に4を掛け、$\theta=2\omega$ を代入して
+
+$$
+\theta^2-2\theta+8=0.
+$$
+
+法11では
+
+$$
+(T-10)(T-3)=T^2-13T+30
+\equiv T^2-2T+8\pmod{11}.
+$$
+
+$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数であり、$\gcd(2,77)=1$ なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の積の計算が適用できる。
+
+$$
+\mathfrak n^{-1}=\mathbb Z+\mathbb Z\frac{\theta-3}{11}.
+$$
+
+$\theta=11((\theta-3)/11)+3$ なので元の格子 $\mathcal O_2=\mathbb Z+\mathbb Z\theta$ を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。よって位数11の巡回核を得る。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b2"></a>
@@ -391,7 +420,22 @@ $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を�
 $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根を法25に持ち上げ、商 $\mathcal O/\mathfrak n$ が巡回であることを直接確認せよ。
 
 <!-- solution-start -->
-**詳細解答**。$r=2+5k$ と置くと $r^2+1=5+20k+25k^2$。法25で零になるには $1+4k\equiv0\bmod5$、従って $k\equiv1\bmod5$。$r=7$ は $49+1=50$ で25の倍数。評価 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0$ により環準同型、整数だけで全射。核は $(25,i-7)$、商は $\mathbb Z/25\mathbb Z$ で $1$ が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の可逆性条件を満たす。
+**詳細解答**。$r=2+5k$（$k$ は整数）と置くと
+
+$$
+r^2+1=5+20k+25k^2.
+$$
+
+法25で零になるには5で割って $1+4k\equiv0\pmod5$、従って $k\equiv1\pmod5$。$r=7$ は $49+1=50$ で25の倍数である。
+
+評価写像 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0\pmod{25}$ により環準同型、整数だけで全射。核の条件は $a+7b\equiv0\pmod{25}$、すなわち $a+bi=25u+b(i-7)$（$u\in\mathbb Z$）。よって
+
+$$
+\mathfrak n=(25,i-7),\qquad
+\mathcal O/\mathfrak n\simeq\mathbb Z/25\mathbb Z.
+$$
+
+$1$ の類が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の可逆性条件を満たす。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b3"></a>
@@ -421,7 +465,13 @@ $E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$
 
 **(1) CM点の構成**
 
-$\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=2\cdot5-1=9$ は法11で非零。ここで $g(T)=T^2-T+2$、$g'$ は $T$ に関する形式微分である。$g$ の他根7も異なるからHeegner仮定を満たす。
+$\omega=(1+\sqrt{-7})/2$ の最小多項式を $g(T)=T^2-T+2$ とする。$g'$ は $T$ に関する形式微分である。
+
+$$
+g(5)=22,\qquad g'(5)=2\cdot5-1=9.
+$$
+
+従って5は法11で単根であり、他根7も異なる。[Heegner仮定](#def-bsd13-heegner) を満たし、$c=1$ は導手条件も満たす。
 
 $\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って [向きを固定したCM点の定義](#def-bsd13-cm-point) により $x_1$ が定まる。
 
