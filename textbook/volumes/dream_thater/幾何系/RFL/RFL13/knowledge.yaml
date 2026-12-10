@@ -1,0 +1,36 @@
+chapter: RFL13
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL6, RFL12]
+forward_references: []
+concepts:
+  - id: ricci-flow.extension-criterion
+    name: 閉多様体上のRicciフローの延長条件
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.shi-global-higher, ricci-flow.flow-variations, ricci-flow.short-time-existence]
+  - id: ricci-flow.finite-time-curvature-lower-bound
+    name: 有限最大存在時刻での曲率下界
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.extension-criterion, ricci-flow.first-derivative-evolution]
+  - id: ricci-flow.finite-time-singularity-type
+    name: 有限時間特異点の Type I と Type II
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.unnormalized]
+  - id: ricci-flow.backward-point-picking
+    name: 後方時間区間の点選択
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.parabolic-scaling]
+  - id: ricci-flow.backward-rescaling-sequence
+    name: 有限時間特異点からの後方拡大列
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.backward-point-picking, ricci-flow.finite-time-curvature-lower-bound]
+  - id: ricci-flow.type-ii-point-picking
+    name: Type II の両側時間区間の点選択
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.finite-time-singularity-type, ricci-flow.parabolic-scaling]

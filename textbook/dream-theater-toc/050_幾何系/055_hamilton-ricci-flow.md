@@ -13,3 +13,4 @@
 10. [RFL10 Hamilton–Ivey pinching II：ODE barrier・例外領域](textbook/volumes/dream_thater/幾何系/RFL/RFL10/index.md)
 11. [RFL11 Shi導関数評価 I：局所化とBernstein法](textbook/volumes/dream_thater/幾何系/RFL/RFL11/index.md)
 12. [RFL12 Shi導関数評価 II：高階帰納・完全性](textbook/volumes/dream_thater/幾何系/RFL/RFL12/index.md)
+13. [RFL13 延長条件と有限時間特異点・point picking](textbook/volumes/dream_thater/幾何系/RFL/RFL13/index.md)
