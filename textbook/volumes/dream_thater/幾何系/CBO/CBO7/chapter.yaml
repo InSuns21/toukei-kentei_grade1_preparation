@@ -15,8 +15,8 @@ theorems:
   - { id: CBO7-LEM-01, name: 幾何的単位ブロックからの一対の除去 }
   - { id: CBO7-THM-01, name: Smale の h-cobordism 定理 }
 canonical_examples: [指数の整列, 積コボルディズム, 六次元の相殺台帳]
-problem_patterns: [CBO7-A01, CBO7-A02, CBO7-A03, CBO7-A04, CBO7-B01, CBO7-B02, CBO7-B03, CBO7-B04, CBO7-C01]
+problem_patterns: [CBO7-A01, CBO7-A02, CBO7-A03, CBO7-A04, CBO7-B01, CBO7-B02, CBO7-B03, CBO7-B04, CBO7-B05, CBO7-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 2 }
