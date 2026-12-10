@@ -1,0 +1,41 @@
+chapter: CBO8
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO2, CBO3, CBO5, ATOP9]
+forward_references: []
+concepts:
+  - id: cbo.integral-group-ring
+    name: 整数群環
+    kind: definition
+    introduction: formal
+    requires: [algebra.group, algebra.unital-ring]
+  - id: cbo.group-ring-intersection
+    name: 群環交叉係数
+    kind: definition
+    introduction: formal
+    requires: [cbo.integral-group-ring, atop.fundamental-group, atop.path-operations, cbo.boundary-intersection-coefficient, atop.complementary-transverse-intersection-sign]
+  - id: cbo.intersection-loop-label
+    name: 交点ラベルと二点を結ぶ閉路
+    kind: proposition
+    introduction: formal
+    requires: [cbo.group-ring-intersection, atop.path-class-laws, atop.basepoint-change]
+  - id: cbo.lifted-handle-chain
+    name: 普遍被覆上の相対ハンドル鎖
+    kind: theorem
+    introduction: formal
+    requires: [cbo.integral-group-ring, atop.universal-cover-existence, atop.covering-path-construction, atop.deck-transformation, algebra.free-module, algebra.right-module, cbo.relative-handle-chain, cbo.triple-relative-exact, cbo.relative-homotopy-criterion, atop.excision, atop.path-lifting, atop.prism-identity]
+  - id: cbo.lifted-intersection-boundary
+    name: 群環交叉係数と持上げ境界の対応
+    kind: proposition
+    introduction: formal
+    requires: [cbo.group-ring-intersection, cbo.lifted-handle-chain, cbo.boundary-intersection-coefficient, atop.local-degree-sum]
+  - id: cbo.intersection-path-change
+    name: 基点の道と向きの変更則
+    kind: proposition
+    introduction: formal
+    requires: [cbo.lifted-intersection-boundary, atop.path-class-laws, algebra.module-basis]
+  - id: cbo.augmentation-intersection
+    name: 増大写像と整数交叉数
+    kind: proposition
+    introduction: formal
+    requires: [cbo.integral-group-ring, cbo.group-ring-intersection]
