@@ -1,6 +1,6 @@
 # DREAM THEATER — HCP — Hodge予想と発展Hodge理論（12講）
 
-2026-11-29 分冊。第1講実装・系列進行中。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。2026-12-10 全12講実装・系列監査完了。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -49,3 +49,12 @@ HCP9–10の周期写像はDEF1-12/13を参照。HCP4は後半に依存しない
 初回実装に伴い本PLANをplans_progressへ移動し、系列manifestとHCP1の公開目次を登録した。進捗の正本は [HCP.yaml](../dream-theater-series/HCP.yaml)。未実装章は公開目次に登録しない。
 
 HCP1では既出の有理Hodge類・純Hodge構造を再利用し、CYC10・HOD1-15・KAH1-14を直接前提とした（HOD1-11/13はHOD1-15から到達可能）。特異サイクルの型の証明はArapura §5の解消方針に従い、特異点解消の存在を引用し、双対性と型別積分による核心を示す。予想の記述はDeligne §1と照合した。
+
+
+## 系列完了記録（2026-12-10）
+
+- HCP1–12 全12講 completed。36実ファイル（本文・chapter.yaml・knowledge.yaml）、科目別公開目次12項目、章とknowledgeの直接前提一致、全章 coverage complete を照合。本文のformal statement 54、proof block 39、演習103題（A48/B43/C12）と詳細解答103件、系列内・同一章のアンカー参照223件（欠落0）。全章の最低演習数を満たす。
+- 追跡監査記録（順に HCP1–12）：[#5308](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5308)、[#5317](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5317)、[#5321](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5321)、[#5334](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5334)、[#5346](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5346)、[#5351](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5351)、[#5364](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5364)、[#5371](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5371)、[#5381](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5381)、[#5394](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5394)、[#5401](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5401)、[#5415](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5415)。全件merged、各最終headの5系統CI success、現行本文が各監査済み本文と同一であることを照合。HCP9は共有レジストリ等の変更を取り込んだ統合headで再CI後にマージ。HCP12もHCP9反映後に再CI・マージ。
+- 系列接続：HCP1のサイクル類の型（#thm-hcp1-cycle-type）→HCP2の指数列の像・核（#prop-hcp2-obstruction-fibers）→HCP3の整数(1,1)判定とGAGA・因子による有理全射（#thm-hcp3-lefschetz-11、#thm-hcp3-rational-divisors）→HCP4の超平面cup積・有理Lefschetz同型による移送（#prop-hcp4-rational-lefschetz、#thm-hcp4-low-dimension）。HCP5/6は射影性・有理構造の交わりを保持。HCP7/8は周期格子を法とするAbel–Jacobi写像（#def-hcp7-abel-jacobi）と代数同値の区別。HCP9の混合重み（#def-hcp9-mixed-hodge）からHCP10の純変動・Hodge locusの仮定と適用限界を確認。HCP11の係数変更とtorsion（#prop-hcp11-coefficient-kernel、#prop-hcp11-rational-criterion）からHCP12の原始射影・有理全射判定（#prop-hcp12-primitive-projection、#prop-hcp12-primitive-span）へ接続。四次元の中央次数では L²:H²→H⁶ を用いるが H⁴ の全体の代数性は結論しない。ETO12のTate類への接続は幾何Frobeniusとtwistの規約を合わせた定式化の比較に限定。一般Hodge予想の解決を主張しない。
+- 各章の全件再計算・読者粒度の根拠は上記査読記録を正本とし、本完了処理では現行本文との同一性・主要接続・構造・公開導線を横断確認した。担当はChatGPTによる査読および別観点再読であり第三者独立査読ではない。引用とした深い原典の全証明の独立再構成や公開サイトの実ブラウザ目視は行っていない。Pages assembly CIによる公開構成検証を確認。講義外の未解決問題・引用定理の全証明は当初の証明契約どおり完了対象外。
+- この完了処理でPLANをplan_doneに移動し、HCP manifestとFOUR FRONTIERSの直接参照を同期する。全章completedのため次講なし。
