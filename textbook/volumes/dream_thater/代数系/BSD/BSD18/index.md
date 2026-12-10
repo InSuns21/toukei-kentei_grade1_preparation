@@ -97,7 +97,7 @@ $$
 
 ## 4. 有限係数の計算から階数を得る
 
-[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。
+[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\operatorname{Sha}(E/K)$ と略記します。
 
 [Shaの素数成分](../BSD10/index.md#def-bsd10-primary) として $X[p^\infty]=\bigcup_{n\ge1}X[p^n]$ を使います。
 
@@ -108,7 +108,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（有限Selmer次元による階数制御）**
 >
-> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、階数を $r$、$E(K)[p]$ の $\mathbb F_p$ 次元を $t$ とする。$S_1=\operatorname{Sel}_p(E/K)$、$X=\Sha(E/K)$ と書けば
+> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、階数を $r$、$E(K)[p]$ の $\mathbb F_p$ 次元を $t$ とする。$S_1=\operatorname{Sel}_p(E/K)$、$X=\operatorname{Sha}(E/K)$ と書けば
 
 $$
 \dim_{\mathbb F_p}S_1=r+t+\dim_{\mathbb F_p}X[p].
@@ -182,7 +182,7 @@ $$
 > 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る基本Heegnerトレース $P_K$ をとる。$P_K$ が無限位数なら
 
 $$
-\operatorname{rank}E(K)=1,\qquad \#\Sha(E/K)<\infty.
+\operatorname{rank}E(K)=1,\qquad \#\operatorname{Sha}(E/K)<\infty.
 $$
 <!-- formal-statement-end -->
 
@@ -207,7 +207,7 @@ $$
 > とすると
 
 $$
-\#\Sha(E/K)[p^\infty]\le p^{2m}.
+\#\operatorname{Sha}(E/K)[p^\infty]\le p^{2m}.
 $$
 <!-- formal-statement-end -->
 
@@ -228,7 +228,7 @@ $p=7$ なら $m=0$ で上界は $1$ です。ただしいずれも表現など�
 <!-- formal-statement-start -->
 > **命題（Selmer長さから素数成分への移行）**
 >
-> 数体 $K$ 上の楕円曲線 $E$ で $E(K)\simeq\mathbb Z^r\oplus F$（$F$ 有限）とする。素数 $p$ に対し $S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ とする。
+> 数体 $K$ 上の楕円曲線 $E$ で $E(K)\simeq\mathbb Z^r\oplus F$（$F$ 有限）とする。素数 $p$ に対し $S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\operatorname{Sha}(E/K)$ とする。
 > 整数 $C\ge0$ が存在し、すべての整数 $n\ge1$ について
 
 $$
