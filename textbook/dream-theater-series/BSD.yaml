@@ -79,7 +79,7 @@ chapters:
     title: "Euler系の関係式・Selmer階数制御・有限性への論理"
   - id: BSD19
     path: textbook/volumes/dream_thater/代数系/BSD/BSD19
-    status: planned
+    status: completed
     title: "解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出"
   - id: BSD20
     path: textbook/volumes/dream_thater/代数系/BSD/BSD20
