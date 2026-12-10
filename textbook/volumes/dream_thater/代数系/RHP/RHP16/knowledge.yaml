@@ -1,0 +1,56 @@
+chapter: RHP16
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP15, RHP12, AFR18, AFR21]
+forward_references: []
+concepts:
+  - id: rh-proof-study.bessel-period
+    name: "Bessel周期"
+    kind: definition
+    introduction: formal
+    requires: [automorphic-forms.period]
+  - id: rh-proof-study.poincare-seed
+    name: "種関数"
+    kind: term
+    introduction: inline
+    requires: []
+  - id: rh-proof-study.bessel-poincare
+    name: "Bessel–Poincaré級数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.bessel-unfold
+    name: "Bessel級数の絶対収束と展開"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.bessel-period, rh-proof-study.bessel-poincare, automorphic-forms.holomorphic-rankin-unfolding]
+  - id: rh-proof-study.period-relations
+    name: "局所周期の関係式の移送"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.bessel-unfold]
+  - id: rh-proof-study.double-step-period
+    name: "二段周期関係の移送"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.bessel-period, automorphic-forms.seesaw-identity]
+  - id: rh-proof-study.seesaw-chain
+    name: "seesaw鎖の係数会計"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.double-step-period]
+  - id: rh-proof-study.relation-proportionality
+    name: "関係式移送による比例"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.automorphic-period-map
+    name: "保型周期写像"
+    kind: term
+    introduction: inline
+    requires: [rh-proof-study.bessel-period]
+  - id: rh-proof-study.bessel-identity
+    name: "条件付きBesselId"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.period-relations, rh-proof-study.relation-proportionality]

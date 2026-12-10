@@ -16,3 +16,4 @@
 13. [RHP13 Hecke作用素の非退化性と余長](textbook/volumes/dream_thater/代数系/RHP/RHP13/index.md)
 14. [RHP14 非退化性の三つの評価機構](textbook/volumes/dream_thater/代数系/RHP/RHP14/index.md)
 15. [RHP15 Hecke損失と格子の余長](textbook/volumes/dream_thater/代数系/RHP/RHP15/index.md)
+16. [RHP16 Bessel–Poincaré級数と周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP16/index.md)
