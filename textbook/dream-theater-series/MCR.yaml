@@ -43,7 +43,7 @@ chapters:
     title: "ブロック暗号の代数"
   - id: MCR10
     path: textbook/volumes/dream_thater/計算系/MCR/MCR10
-    status: planned
+    status: completed
     title: "ストリーム暗号"
   - id: MCR11
     path: textbook/volumes/dream_thater/計算系/MCR/MCR11
