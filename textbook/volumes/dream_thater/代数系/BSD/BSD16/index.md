@@ -379,7 +379,7 @@ $k^2>0$ で割ると $H(S)=24$。よって $S$ は無限位数である。
 ## 8. 参考文献と次講への接続
 
 - [1] B. Gross, D. Zagier, [Heegner points and derivatives of L-series](https://wiki.epfl.ch/waldspurger/documents/gross-zagier.pdf), Invent. Math. 84 (1986), 225–320. 第I章 §6、特に (6.3)–(6.5)、第V章 §2、定理(2.1), pp.310–311。
-- [2] K. Ono, [On the equation y²=x(x+p)(x+2p)](https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-24/issue-3/On-the-Equation-Y2XpX2p2/10.1216/rmjm/1181072392.pdf), Rocky Mountain J. Math. 24 (1994), 式(10)に続く高さの規約の注意。原点の因子に対応する高さとGross–Zagierの高さの比2を確認する箇所。
+- [2] R. J. Stroeker, J. Top, [On the equation Y²=(X+p)(X²+p²)](https://projecteuclid.org/journals/rocky-mountain-journal-of-mathematics/volume-24/issue-3/On-the-Equation-Y2XpX2p2/10.1216/rmjm/1181072392.pdf), Rocky Mountain J. Math. 24 (1994), p.1151, 式(10)に続く高さの規約の注意。原点の因子に対応する高さとGross–Zagierの高さの比2を確認する箇所。
 - [3] L. Cai, J. Shu, Y. Tian, [Explicit Gross–Zagier and Waldspurger formulae](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf), Algebra Number Theory 8 (2014), 2523–2572, 定理1.1。
 
 BSD17では無限位数のHeegner点から、環類の導手を変えて得る点の関係式と補助素数を使い、階数の上界を調べるためのGaloisコホモロジーの類を構成します。
