@@ -1,0 +1,31 @@
+id: BSD15
+title: "Rankin L関数と二次捻り・導関数の因子分解"
+volume: foundations
+status: supplementary
+prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3, LREP4]
+official_scope: []
+learning_objectives:
+  - 二次捻りの方程式と同型を構成しGalois作用の符号を導く
+  - 二次体の分解文字を求め良い素点・悪い素点・分岐素点で局所多項式を判定する
+  - 全素数の局所因子から二次体上のL関数の積への分解を証明する
+  - Rankin型の積データと算術的規格化の対応を説明する
+  - Heegner仮定の下で捻りの導手と符号を計算し中心導関数と零点の位数を求める
+definitions:
+  - { id: BSD15-DEF-01, name: "二次捻り" }
+  - { id: BSD15-DEF-02, name: "二次体の分解文字" }
+  - { id: BSD15-DEF-03, name: "二次体上のHasse–Weil L関数" }
+theorems:
+  - { id: BSD15-THM-01, name: "二次捻りのGalois作用" }
+  - { id: BSD15-THM-02, name: "二次捻りの局所因子" }
+  - { id: BSD15-THM-03, name: "二次体への基礎体拡大とL関数の因子分解" }
+  - { id: BSD15-THM-04, name: "互いに素な二次捻りの導手と符号：引用" }
+  - { id: BSD15-THM-05, name: "二次体上の中心導関数と零点の位数" }
+canonical_examples:
+  - "K=Q(sqrt(-7))と導手11の曲線の分裂・惰性・分岐局所因子"
+  - "導手と判別式が重なる素数5で捻りによって良い還元へ戻る曲線"
+  - "符号別の導関数と完成因子の規格化"
+problem_patterns: [BSD15-A1, BSD15-A2, BSD15-A3, BSD15-A4, BSD15-B1, BSD15-B2, BSD15-B3, BSD15-B4, BSD15-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 2 }
