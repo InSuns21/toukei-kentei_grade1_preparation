@@ -1,0 +1,494 @@
+# RHP20 theta核と周期写像の高さ
+
+## 1. 整数性を保ちながら大きさを測る
+
+[RHP12の周期への整除性の移送](../RHP12/index.md#prop-rhp12-period-transfer) では有限素点における利得を扱った。ところが整数であっても複素絶対値は巨大になり得る。[RHP19の像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope) に高さが現れるのはそのためである。今回は複素側で核の大きさを計算し、計量の違いを補正して周期写像の高さにまとめる。
+
+総虚数体 $F$ の次数を $2n$ とし、共役対から一つずつ選んだ複素素点を $v$ とする。計量は正定値Hermitian形式で、RHP19と同じく [無限素点での写像の高さ](../RHP19/index.md#def-rhp19-map-height) を用いる。
+
+$$
+h(B)=\frac1n\sum_v\log\|B_v\|_{\mathrm{op}}^2.
+$$
+
+長さの対数ではなく二乗長さの対数である。零写像にはこの実数値の高さを定めない。
+
+## 2. 合成と双対計量
+
+[RHP10の格子間theta移送](../RHP10/index.md#def-rhp10-lattice-intertwiner) のような写像を何段も通した後、[条件付きBesselId](../RHP16/index.md#thm-rhp16-bessel-id) に現れる周期との pairing によって線形汎関数を得る。高さの計算では、その出力が元の空間ではなく双対空間にあることが重要である。
+
+計量 $H$ に対する双対ノルムは、汎関数 $\xi$ の値の絶対値を入力の長さで割った上限である。正規直交基底では係数ベクトルの長さに等しい。例えば入力の二乗長さを4倍すると、汎関数の二乗ノルムは4分の1になる。
+
+<a id="thm-rhp20-chain-height"></a>
+
+<!-- formal-statement-start -->
+> **定理（双対計量補正付き合成高さ）**
+>
+> 総虚数体 $F$ 上の計量付き有限次元空間間の写像 $K_j:V_{j-1}\to V_j$（$1\le j\le m$）と $P:V_m\to U^\vee$ を取り、合成 $B=PK_m\cdots K_1$ が非零とする。
+> 各複素素点 $v$ で $U_v=\bigoplus_p U_{p,v}$ を二つの計量 $H_v,H'_v$ に共通する直交分解とし、非零成分上で
+     
+$$
+H_v|_{U_{p,v}}=\kappa_v\prod_j\lambda_j(p,v)\,H'_v|_{U_{p,v}},
+\qquad \kappa_v,\lambda_j(p,v)>0.
+$$
+
+> $P$ の出力計量を $(H'_v)^\vee$ としたときの対数二乗ノルムの上界を $b_v$、$K_j$ の上界を $k_{jv}$ とする。全ての非零成分と素点で $\sum_j\log\lambda_j(p,v)\ge L$ とすれば、$H_v^\vee$ による高さは
+
+$$
+h(B)\le \frac1n\sum_v\left(b_v+\sum_j k_{jv}-\log\kappa_v\right)-L.
+$$
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+各写像での伸びを掛け合わせる。最後に双対の二乗長さは元の計量の倍率の逆数になるので、対数の和から計量補正を引く。
+
+<!-- proof-start -->
+### 証明
+
+任意の $x\in V_{0,v}$ に対し、作用素ノルムの定義を段ごとに用いると
+
+$$
+\|K_j\cdots K_1x\|\le
+\|K_j\|_{\mathrm{op}}\|K_{j-1}\cdots K_1x\|.
+$$
+
+これを $j=m$ から1まで繰り返し、さらに $P$ を作用させれば、$(H'_v)^\vee$ で測った合成のノルムは $\|P_v\|\prod_j\|K_{jv}\|$ 以下である。
+
+次に $c_{p,v}=\kappa_v\prod_j\lambda_j(p,v)$ と置く。各成分で $H'_v$ の正規直交基底を $e_i$ とすれば、$H_v$ の正規直交基底は $c_{p,v}^{-1/2}e_i$ となる。汎関数 $\xi$ の係数はこの基底で $c_{p,v}^{-1/2}\xi(e_i)$ だから
+
+$$
+\|\xi\|_{H_v^\vee}^2
+=\sum_p c_{p,v}^{-1}\|\xi_p\|_{(H'_v)^\vee}^2
+\le\kappa_v^{-1}e^{-L}\|\xi\|_{(H'_v)^\vee}^2.
+$$
+
+この評価を $\xi=P_vK_{mv}\cdots K_{1v}x$ に適用し、入力の二乗長さで割って上限を取る。対数を取ると
+
+$$
+\log\|B_v\|^2\le b_v+\sum_j k_{jv}-\log\kappa_v-L.
+$$
+
+$B$ が非零なら各埋め込みで非零なので対数は有限である。[無限素点での写像の高さ](../RHP19/index.md#def-rhp19-map-height) に従い平均して結論を得る。
+<!-- proof-end -->
+
+例えば $F=\mathbb Q(i)$、全空間が一次元で標準計量のもと $K_1=2,K_2=3,P=1$ とする。出力の元の空間の計量を $H'=1$ から $H=9$ へ変えると、双対ノルムは3分の1。合成のノルムは $6/3=2$、高さは $\log4$ であり、上界 $\log4+\log9-\log9$ と一致する。
+
+## 3. CM周期を平均する
+
+CM（虚二次体の整数環が楕円曲線に作用する場合）では、複素座標と代数的な座標の倍率を知る必要がある。複素平面の格子 $\Lambda=\mathbb Z\omega_1+\mathbb Z\omega_2$ を取り、$\tau=\omega_2/\omega_1$ の虚部を正にする。面積は $A(\Lambda)=|\omega_1|^2\operatorname{Im}\tau$。Weierstrass不変量を
+
+$$
+g_2=60\sum_{\omega\in\Lambda\setminus\{0\}}\omega^{-4},
+\qquad
+g_3=140\sum_{\omega\in\Lambda\setminus\{0\}}\omega^{-6}
+$$
+
+とし、判別式を $\Delta=g_2^3-27g_3^2$ とする。格子の非退化な楕円曲線では $\Delta\ne0$。係数を代数的に正規化する際に、面積だけでは格子の拡大に依存してしまうため、判別式の倍率を組み合わせる。
+
+<a id="def-rhp20-invariant-area"></a>
+
+<!-- formal-statement-start -->
+> **定義（判別式正規化面積）**
+>
+> 複素平面の階数2格子 $\Lambda$ の面積 $A(\Lambda)$ と上記のWeierstrass判別式 $\Delta(\Lambda)\ne0$ に対し
+
+$$
+\mathcal A(\Lambda)=A(\Lambda)|\Delta(\Lambda)|^{1/6}
+$$
+
+> を判別式正規化面積とする。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-rhp20-invariant-area -->
+**定義の確認**
+
+$\Lambda=\mathbb Z+i\mathbb Z$ は実線形独立な二基底を持ち、面積1である。$\Delta\ne0$ は複素格子のWeierstrass一様化から従う。$c=2$ とすると各級数の項から $g_2(2\Lambda)=2^{-4}g_2(\Lambda)$、$g_3(2\Lambda)=2^{-6}g_3(\Lambda)$ なので $\Delta(2\Lambda)=2^{-12}\Delta(\Lambda)$。面積は4倍であり、判別式の絶対値の六乗根は4分の1だから $\mathcal A(2\Lambda)=\mathcal A(\Lambda)$ である。一般の $c\in\mathbb C^\times$ にもこの計算が適用できる。
+<!-- definition-example-end -->
+
+Dedekindのeta関数は $q=e^{2\pi i\tau}$ として $\eta(\tau)=e^{\pi i\tau/12}\prod_{k\ge1}(1-q^k)$ である。$|q|<1$ なので積は収束し非零。Jacobiの積公式による $\Delta(\mathbb Z+\mathbb Z\tau)=(2\pi)^{12}\eta(\tau)^{24}$ を古典的入力として使う。一般の格子では判別式に $\omega_1^{-12}$ が掛かるため
+
+$$
+\mathcal A(\Lambda)=4\pi^2\operatorname{Im}\tau\,|\eta(\tau)|^4.
+$$
+
+虚二次体 $K=\mathbb Q(\sqrt{-d})$、$d>3$ を $3\bmod4$ の素数とし、$\chi$ を判別式 $-d$ の二次Dirichlet指標、$h_K$ をイデアル類数とする。各類 $C$ の分数イデアルの複素像を $\Lambda_C$ とする。代表を変えても拡大・回転だけなので正規化面積は不変である。
+
+<a id="prop-rhp20-cm-mean"></a>
+
+<!-- formal-statement-start -->
+> **命題（CM正規化面積の平均）**
+>
+> 上記の虚二次体について、Kroneckerの第一極限公式、Dedekindゼータ関数の分解およびJacobiの積公式を用いると
+
+$$
+\frac1{h_K}\sum_C\log\frac{\mathcal A(\Lambda_C)}{\pi}
+=\gamma+\log\frac{2\pi}{\sqrt d}-\frac{L'(1,\chi)}{L(1,\chi)}.
+$$
+
+> ここで $\gamma$ はEuler定数、$L(1,\chi)>0$ である。
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+各イデアル類の部分ゼータを格子の級数に直す。$s=1$ の極と定数項を比較すると面積の対数の平均が得られる。
+
+<!-- proof-start -->
+### 証明
+
+$\mathfrak b$ を類 $C^{-1}$ の分数イデアルとする。類 $C$ の整イデアルは $x\mathfrak b^{-1}$（$0\ne x\in\mathfrak b$）であり、同じイデアルを与える元の比は単元である。$d>3$ なので単元は $\pm1$ の2個。向きを選んだ基底を $\beta_1,\beta_2$、$\tau=\beta_2/\beta_1$ とする。イデアルの面積は $N(\mathfrak b)\sqrt d/2$ だから、$x=\beta_1(m+n'\tau)$ に対し
+
+$$
+N(x\mathfrak b^{-1})
+=\frac{|x|^2}{N(\mathfrak b)}
+=\frac{\sqrt d}{2}\frac{|m+n'\tau|^2}{\operatorname{Im}\tau}.
+$$
+
+したがって $\operatorname{Re}s>1$ における部分ゼータは
+
+$$
+\zeta_K(s,C)=\frac12(\sqrt d/2)^{-s}Z(\tau,s),
+$$
+
+$$
+Z(\tau,s)=\sum_{(m,n')\ne(0,0)}
+\frac{(\operatorname{Im}\tau)^s}{|m+n'\tau|^{2s}}.
+$$
+
+Kroneckerの第一極限公式を次の規格化で引用する。$y=\operatorname{Im}\tau$ とすると
+
+$$
+Z(\tau,s)=\frac{\pi}{s-1}
++2\pi\left(\gamma-\log2-\log(\sqrt y|\eta(\tau)|^2)\right)+O(s-1).
+$$
+
+$t=s-1$ と置くと $(\sqrt d/2)^{-s}=(2/\sqrt d)(1-t\log(\sqrt d/2)+O(t^2))$。積の定数項には極と一次項の積も寄与する。類ごとに
+
+$$
+\zeta_K(s,C)=\frac{\pi}{\sqrt d\,t}
++\frac{\pi}{\sqrt d}
+\left(2\gamma-2\log2-\log(y|\eta(\tau)|^4)-\log(\sqrt d/2)\right)+O(t).
+$$
+
+全類を足す。他方、古典的分解 $\zeta_K(s)=\zeta(s)L(s,\chi)$ の右辺は
+
+$$
+\frac{L(1,\chi)}t+\gamma L(1,\chi)+L'(1,\chi)+O(t).
+$$
+
+留数から $L(1,\chi)=h_K\pi/\sqrt d$。定数項をこの正数で割り、$\ell=L'(1,\chi)/L(1,\chi)$ と置くと
+
+$$
+\gamma+\ell=2\gamma-2\log2-\log(\sqrt d/2)
+-\frac1{h_K}\sum_C\log(y_C|\eta(\tau_C)|^4).
+$$
+
+よって最後の平均は $\gamma-\log2-\log\sqrt d-\ell$。逆類への置換は類集合の置換であり、[判別式正規化面積](#def-rhp20-invariant-area) のeta表示で $\log(4\pi)$ を足すと主張の式になる。
+<!-- proof-end -->
+
+原稿 §15 の座標直線の傾きは、さらに相対不同イデアルの寄与を含む。具体的には $E/K$ がCM体の拡大で $[E:K]=f$、相対不同イデアルが $\mathfrak b\overline{\mathfrak b}$ と書けると仮定する。不同は整数環のトレース双対を逆イデアルで表したもの。$\mathfrak A=\mathfrak b^{-1}$ とし、全 $K$ 埋め込みを含む数体 $M$ へ基底拡大する。トレース双対 $\mathfrak A^*=\mathfrak A^{-1}\mathfrak d^{-1}$ の各座標が $\tau(\mathfrak A^*)O_M$ を張るので、座標ベクトル $se_\tau$ が元の格子に入る条件は $s\tau(\mathfrak A^*)O_M\subset O_M$ である。従って座標イデアルは $\tau(\mathfrak A\mathfrak d)O_M=\tau(\overline{\mathfrak b})O_M$。ここではトレース双対の完全性とその基底拡大を入力にしている。
+
+$M$ が判別式1のCM曲線の係数も含み、全埋め込みでのCMの $j$ 値が各類を同じ回数走るというCM定理を適用できるとする。座標直線の計量を $\pi|\rho(s)|^2/A_\rho$ としたとき、積公式で $s$ の寄与が消え、RHP19の規格化（次数を $[M:\mathbb Q]/2$ で割る）での傾きは
+
+$$
+\log\Omega=-\frac{2}{[M:\mathbb Q]}\log N(\ell_\tau)
++\frac1{[M:\mathbb Q]}\sum_\rho\log(A_\rho/\pi).
+$$
+
+これは通常の次数を $[M:\mathbb Q]$ で割る規格化に対するもので、RHP19と同一である。イデアルノルムの拡大公式と共役によるノルム保存から、第1項の符号を除いた値は $\log N(\mathfrak d)/(2f)$。塔の判別式公式 $|\Delta_E|=d^f N(\mathfrak d)$ によりこれは $\log\mathrm{rd}_E-\tfrac12\log d$ である。ただし $\mathrm{rd}_E=|\Delta_E|^{1/(2f)}$。
+
+[CM正規化面積の平均](#prop-rhp20-cm-mean) を第2項に適用すると
+
+$$
+\log\Omega=\gamma+\log\frac{2\pi}{\mathrm{rd}_E}-\ell.
+$$
+
+これは面積の平均だけではなく有限素点の座標イデアルの指数も取り込んだ量である。
+
+## 4. 核の多項式のノルム
+
+核の多項式を複素側で測る簡単な模型を作る。$N$ 変数、非負整数の多重添字 $\alpha=(\alpha_1,\ldots,\alpha_N)$ に対して $z^\alpha=\prod_i z_i^{\alpha_i}$ と書く。Gaussian測度を使うと異なる単項式は直交し、次数の増加に階乗が現れる。
+
+<a id="def-rhp20-polynomial-norm"></a>
+
+<!-- formal-statement-start -->
+> **定義（Gaussian多項式ノルム）**
+>
+> $N\ge1$、$f$ を $\mathbb C^N$ 上の複素係数多項式とする。その二乗ノルムを
+
+$$
+\|f\|_G^2=\pi^{-N}\int_{\mathbb C^N}|f(z)|^2
+e^{-\sum_i|z_i|^2}\,d^{2N}z
+$$
+
+> とする。積分は各複素座標の実2次元Lebesgue測度について行う。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-rhp20-polynomial-norm -->
+**定義の確認**
+
+$N=1,f(z)=1$ は多項式であり、極座標で積分は $2\int_0^\infty r e^{-r^2}dr=1$。零でない多項式は連続性から非零値の近くで絶対値が正の下界を持つので積分は正。全ての多項式はGaussianの減衰により積分可能である。
+<!-- definition-example-end -->
+
+<a id="prop-rhp20-factorial"></a>
+
+<!-- formal-statement-start -->
+> **命題（Gaussian単項式の階乗評価）**
+>
+> 有限和 $f(z)=\sum_\alpha a_\alpha z^\alpha$ に対し
+
+$$
+\|f\|_G^2=\sum_\alpha |a_\alpha|^2\prod_i\alpha_i!.
+$$
+
+> また $k\ge1$ を整数とすれば
+
+$$
+k\log k-k+1\le\log(k!)\le k\log k-k+1+\log k.
+$$
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+角度の積分は指数が異なる項を消す。残る半径積分は部分積分で階乗になる。階乗の対数は単調関数の積分で挟む。
+
+<!-- proof-start -->
+### 証明
+
+一変数で $z=re^{i\theta}$ とすると $z^a\overline{z^b}=r^{a+b}e^{i(a-b)\theta}$。角度積分は $a\ne b$ なら0、$a=b$ なら $2\pi$。後者で $t=r^2$ と変数変換すれば
+
+$$
+2\int_0^\infty r^{2a+1}e^{-r^2}dr
+=\int_0^\infty t^ae^{-t}dt.
+$$
+
+$a=0$ では1。$a\ge1$ では部分積分で境界項 $-t^ae^{-t}$ が両端で0、残りは $a\int_0^\infty t^{a-1}e^{-t}dt$。帰納的に $a!$。変数ごとの積分は絶対収束するので積に分離できる。有限和を展開すると異なる多重添字の項が消え、最初の式を得る。
+
+$\log t$ は $[1,k]$ で単調増加なので
+
+$$
+\sum_{j=1}^{k-1}\log j\le\int_1^k\log t\,dt
+\le\sum_{j=2}^k\log j.
+$$
+
+積分は $k\log k-k+1$。左の和に $\log k$ を足したものが $\log(k!)$ であり、右の和も $\log(k!)$ なので所望の両側評価を得る。
+<!-- proof-end -->
+
+原稿の $\phi(w)=w\log w-w$（$w>0$）、$\phi(0)=0$ は階乗対数の主項である。実際の核で一つの行の全次数が $\nu_i$ の場合、単項式の各指数の階乗の積は $\nu_i!$ 以下となる（多項係数が正整数）。等号は一つの変数に全次数を集中させた場合。全ての係数、項数、格子類の個数を別に制御する必要がある。
+
+例えば座標変換が各変数を $\Omega^{-1/2}z_i$ に写し、$\Omega>0$ で全次数が $w$ なら二乗ノルムに $\Omega^{-w}$ が掛かり、対数は $-w\log\Omega$ だけ動く。原稿の核の高さ条件 HK はこの種類の階乗・周期主項と、有限和や座標の比較の誤差を組み合わせたものである。平均周期の公式だけから個々の埋め込みの核のノルム上界は出ない。
+
+## 5. Weber値とフレームの補正
+
+### 5.1 平均を使う理由
+
+原稿の K4 は零点を指定したtheta関数のノルムの平均を扱う。各埋め込み $\rho$ で $y_\rho=\operatorname{Im}\tau_\rho>0$、$E_\rho=|\eta(\tau_\rho)|>0$、$\Theta_\rho>0$ を指定されたeven theta定数の絶対値、$R_\rho>0$ を核の二乗ノルムとする。
+
+外部入力は次の二式と、全埋め込みで同一の非零代数的整数 $X$ が存在することである。$X$ はWeberのモジュラー関数のCM値から作る。
+
+$$
+\log R_\rho=-\tfrac12\log2-\tfrac12\log y_\rho-2\log\Theta_\rho,
+\qquad |\rho X|=(\Theta_\rho/E_\rho)^{12}.
+$$
+
+Weber値について原稿が使う多項式は $(T-16)^3-jT=0$ である。$j$ が代数的整数ならこのモニック式の根も代数的整数だが、各埋め込みで同じ $X$ の絶対値になることは別の変換則である。
+
+<a id="prop-rhp20-weber-mean"></a>
+
+<!-- formal-statement-start -->
+> **命題（Weber値を用いた平均ノルム評価）**
+>
+> $M$ を数体とし、各埋め込みで上記の二式が成立し、$X\in O_M\setminus\{0\}$ が共通に選べるとする。さらに $d>3$、$\ell=L'(1,\chi)/L(1,\chi)$ に対し
+
+$$
+\frac1{[M:\mathbb Q]}\sum_\rho\log(y_\rho E_\rho^4)
+=\gamma-\log2-\log\sqrt d-\ell
+$$
+
+> が成り立つなら
+
+$$
+\frac1{[M:\mathbb Q]}\sum_\rho\log R_\rho
+\le\tfrac12(\log\sqrt d-\gamma+\ell).
+$$
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+非零代数的整数の絶対ノルムは1以上である。そのため各埋め込みでの比の対数ではなく、その全体の和に符号が付く。
+
+<!-- proof-start -->
+### 証明
+
+$N_M=[M:\mathbb Q]$ とする。全埋め込みについて積を取ると
+
+$$
+0\le\log|N_{M/\mathbb Q}(X)|
+=12\sum_\rho(\log\Theta_\rho-\log E_\rho).
+$$
+
+従って $\sum_\rho\log\Theta_\rho\ge\sum_\rho\log E_\rho$。最初のノルム式を足し、負の係数に注意して代入すると
+
+$$
+\frac{\sum_\rho\log R_\rho}{N_M}
+\le-\tfrac12\log2-\frac1{2N_M}\sum_\rho\log(y_\rho E_\rho^4).
+$$
+
+仮定の平均式を代入すれば $\log2$ が相殺され、結論になる。
+<!-- proof-end -->
+
+[CM正規化面積の平均](#prop-rhp20-cm-mean) の証明で得たeta平均がこの仮定に対応する。各点で $\Theta_\rho\ge E_\rho$ とする必要はない。
+
+### 5.2 内積公式から倍率へ
+
+原稿の HL では Rallis内積公式（theta liftの内積を部分 $L$ 値と局所積分の積で記述する公式）を用いる。抽象的な線形代数部分を確認する。$T:U\to W$ は有限次元複素内積空間の写像で、ある非零成分 $U_p$ から $W_p$ へ同型に写し、随伴も $W_p$ から $U_p$ へ写すとする。
+
+$TT^*|_{W_p}=a z I$、$az>0$ なら、$x\in U_p$ に対して $T(T^*Tx)=azTx$。制限の単射性から $T^*Tx=azx$ となり、$\|Tx\|^2=az\|x\|^2$。従って計量倍率は $az$ である。
+
+実際の Rallis公式の適用には、対象となる保型表現とtheta liftの同定、収束範囲、Petersson内積と測度の一致、局所データと非零性が必要である。部分 $L$ 値を $z_j$、局所積分の積を $a_j$ として、hook積（表現の最高重みによる定数）の対数 $H_j$ と誤差 $E_j\ge0$ に対し $\log(a_jz_j)\ge H_j-E_j$ が全対象成分で成立するなら、和を取って $L=\sum_j(H_j-E_j)$ が第2節の下界になる。零成分は最小値を取る対象から除く。
+
+最終 pairing の HP も別の条件である。大きい群の表現を小さい群に制限する分岐写像について、最高重みの組が交錯条件を満たすこと、実際の分岐ベクトルと係数の規格化、局所レベル因子の評価が必要となる。例えばレベル $T>0$ が次数 $a$ のベクトルの長さを $T^{-a/2}$ 倍する場合、二乗ノルムの対数は $-a\log T$ 動く。整数係数であることだけではこの倍率は従わない。
+
+## 6. 高さを傾きに戻す
+
+HK が $\frac1n\sum_v k_{jv}\le S_j$、HP が $\frac1n\sum_v b_v\le-\sum_t a_t\log T_u+E_P$、HL が $L\ge\sum_j H_j-E_\lambda$ を供給したとする。$a_t$ は非負の重み、$T_u>0$ はレベル、$E_P,E_\lambda\ge0$ は誤差上界である。[双対計量補正付き合成高さ](#thm-rhp20-chain-height) に代入すると
+
+$$
+h(B_u)\le-\sum_t a_t\log T_u+\sum_j(S_j-H_j)
++E_P+E_\lambda-\frac1n\sum_v\log\kappa_v.
+$$
+
+この値を [像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope) の高さの上界として用いれば、像の最小傾きの下界を得る。さらに元の出力空間の計量を一様に $\kappa_v$ 倍するだけなら双対格子の傾きは $\frac1n\sum_v\log\kappa_v$ 増え、上の高さは同量減る。したがって出力の傾きと高さの和にこの共通倍率は残らない。
+
+Adriazola §15 は HK、HP、HL の条件付き導出を行うが、鎖固有の核の係数・類数評価、Weber値の埋め込み整合性、Rallis公式と実際の写像の照合、分岐因子の比較を全て無条件に証明してはいない。次講では別の入力 HT、すなわち基底側の共体積のレベル一様評価を扱う。
+
+## 7. 演習
+
+### Level A
+
+<a id="ex-rhp20-a1"></a>
+
+#### A1. 双対の符号
+
+- Level: A
+
+$F=\mathbb Q(i)$、一次元の写像が標準座標で3倍、出力の元の空間の二乗長さが標準の4倍であるとき高さを求めよ。
+
+<!-- solution-start -->
+双対の二乗長さは4分の1なので、像の二乗長さと入力の二乗長さの比は $9/4$。複素素点は一つだから [無限素点での写像の高さ](../RHP19/index.md#def-rhp19-map-height) は $\log(9/4)$。元の計量の倍率を掛けるのではなく割る。
+<!-- solution-end -->
+
+<a id="ex-rhp20-a2"></a>
+
+#### A2. 正規化面積
+
+- Level: A
+
+格子を $3i$ 倍したとき面積、判別式の絶対値、正規化面積の倍率を求めよ。
+
+<!-- solution-start -->
+実面積は $|3i|^2=9$ 倍。$g_2,g_3$ の級数の各項はそれぞれ $(3i)^{-4},(3i)^{-6}$ 倍なので判別式は $(3i)^{-12}$ 倍、絶対値は $3^{-12}$ 倍。[判別式正規化面積](#def-rhp20-invariant-area) の倍率は $9(3^{-12})^{1/6}=1$。
+<!-- solution-end -->
+
+<a id="ex-rhp20-a3"></a>
+
+#### A3. 階乗と直交性
+
+- Level: A
+
+$f(z_1,z_2)=2z_1^2z_2+iz_2^3$ のGaussian二乗ノルムを求めよ。
+
+<!-- solution-start -->
+指数 $(2,1)$ と $(0,3)$ は異なり角度積分で交差項は0。[Gaussian単項式の階乗評価](#prop-rhp20-factorial) から
+
+$$
+\|f\|_G^2=4\cdot2!\,1!+1\cdot0!\,3!=8+6=14.
+$$
+<!-- solution-end -->
+
+<a id="ex-rhp20-a4"></a>
+
+#### A4. 周期主項
+
+- Level: A
+
+$\mathrm{rd}_E=2\pi$、$\ell=1$ の形式的な数値例で $\log\Omega$ と次数3の座標変換の対数二乗ノルムへの寄与を求めよ。
+
+<!-- solution-start -->
+第3節の座標直線の式に代入すると $\log\Omega=\gamma-1$。第4節の座標変換で次数3の二乗ノルムは $\Omega^{-3}$ 倍なので寄与は $-3(\gamma-1)=3(1-\gamma)$。これは数値会計の例であって、その判別式の数体の実在を主張していない。
+<!-- solution-end -->
+
+### Level B
+
+<a id="ex-rhp20-b1"></a>
+
+#### B1. 成分ごとの計量
+
+- Level: B
+
+標準計量の $\mathbb C^2$ で $K=\operatorname{diag}(2,1)$、$P=I$、$H'=I$、$H=\operatorname{diag}(9,4)$ とする。双対出力での正確な二乗作用素ノルムと第2節の上界を比較せよ。
+
+<!-- solution-start -->
+入力 $(x,y)$ の像の双対二乗ノルムは $4|x|^2/9+|y|^2/4$。入力の二乗長さで割ると二つの係数の加重平均となり、最大は $4/9$（$y=0$）。[双対計量補正付き合成高さ](#thm-rhp20-chain-height) の素点ごとの評価では $\kappa=1$、$e^L=\min(9,4)=4$、$\|P\|^2=1,\|K\|^2=4$ なので上界は $4/4=1$。最大伸長方向と最小計量倍率の方向が異なるため等号にならない。
+<!-- solution-end -->
+
+<a id="ex-rhp20-b2"></a>
+
+#### B2. 極と定数項
+
+- Level: B
+
+$(A/t+B+O(t))(1-ct+O(t^2))$ の定数項を求め、CM平均の証明でどの定数が生じるか答えよ。
+
+<!-- solution-start -->
+$A/t$ と $-ct$ の積が $-Ac$、$B$ と1の積が $B$。その他の積は極 $A/t$ または $O(t)$ なので定数は $B-Ac$。[CM正規化面積の平均](#prop-rhp20-cm-mean) では $A=\pi,c=\log(\sqrt d/2)$ であり、外側の係数 $1/\sqrt d$ を掛けると $-\pi\log(\sqrt d/2)/\sqrt d$ が生じる。これを落とすと判別式の対数の係数が変わる。
+<!-- solution-end -->
+
+<a id="ex-rhp20-b3"></a>
+
+#### B3. 全埋め込みと整数性
+
+- Level: B
+
+$M=\mathbb Q(\sqrt2)$ で $X=1+\sqrt2$ と $Y=1/2$ の絶対ノルムを求め、Weberの平均評価に必要な条件を説明せよ。
+
+<!-- solution-start -->
+$X$ はモニック整数係数式 $T^2-2T-1=0$ の根。共役は $1-\sqrt2$ で積は $-1$。絶対ノルム1なので全埋め込みの対数和は0であり、一方の絶対値は1未満でもよい。$Y$ の二埋め込みは両方 $1/2$ なので絶対ノルム $1/4$、対数和は負。$Y$ は代数的整数でない。[Weber値を用いた平均ノルム評価](#prop-rhp20-weber-mean) の非零整数性がないと対数和の符号を確定できない。
+<!-- solution-end -->
+
+<a id="ex-rhp20-b4"></a>
+
+#### B4. 随伴の核
+
+- Level: B
+
+$T:\mathbb C^2\to\mathbb C$ を $T(x,y)=2x$ とする。$TT^*,T^*T$ を求め、どの空間で計量倍率4となるか答えよ。
+
+<!-- solution-start -->
+標準計量では $T^*z=(2z,0)$。従って $TT^*z=4z$、$T^*T(x,y)=(4x,0)$。全入力では倍率4ではなく、第1座標の部分空間に制限すれば $T$ は同型で $\|T(x,0)\|^2=4\|(x,0)\|^2$。第2座標は核である。第5節の単射条件がなければ全入力の計量倍率を結論できない。
+<!-- solution-end -->
+
+### Level C
+
+<a id="ex-rhp20-c1"></a>
+
+#### C1. 条件付き高さ会計
+
+- Level: C
+
+$F=\mathbb Q(i)$、二段の写像で $S_1=\log9,S_2=\log16$、$H_1=\log2,H_2=\log3$、$E_\lambda=\log2$、$E_P=0$、唯一の重み $a=2$、レベル $T_u=5$、$\kappa=4$ とする。HK、HP、HL が成立するという仮定の下で高さの上界と、入力格子の最小傾きが0の場合の像の下界を求めよ。さらに $\kappa$ を2倍した効果を答えよ。
+
+<!-- solution-start -->
+HL の下界は $L=\log2+\log3-\log2=\log3$。HP は $-2\log5=-\log25$。HK の二段の和は $\log144$。[双対計量補正付き合成高さ](#thm-rhp20-chain-height) の式から
+
+$$
+h(B_u)\le\log144-\log25-\log3-\log4
+=\log(12/25).
+$$
+
+高さは負にもなり得る。非零の合成と像格子の誘導計量を仮定すれば [像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope) から $\mu_{\min}(B_u(L))\ge\log(25/12)$。$\kappa$ を8に変えると高さの上界は $\log2$ 減少し、双対出力の傾きは $\log2$ 増加する。この二量の和は不変。仮定したHKなどの成立自体はこの数値計算からは出ない。
+<!-- solution-end -->
+
+## 8. 参照資料
+
+- J. Adriazola, [The Alpöge Proof of the Riemann Hypothesis, §15](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec15_heights.tex), 2026-11-24固定版、ラベル r4:R4:period, r4:R4:ht, r4:R4:HK, r4:R4:HP, r4:R4:HL, w3:W3:HLprop。Kronecker極限公式・CM定理・Jacobi積公式・Weber値・Rallis公式の入力と、条件付きの会計を区別した。
+- N. Yui and D. Zagier, *On the singular values of Weber modular functions*, Math. Comp. 66 (1997), 1645–1662, §1（原稿が参照するWeber値の変換則）。
