@@ -10,3 +10,4 @@
 7. [RFL7 スカラー最大値原理・曲率下限](textbook/volumes/dream_thater/幾何系/RFL/RFL7/index.md)
 8. [RFL8 テンソル最大値原理・不変凸錐](textbook/volumes/dream_thater/幾何系/RFL/RFL8/index.md)
 9. [RFL9 3次元曲率作用素とHamilton–Ivey pinching I](textbook/volumes/dream_thater/幾何系/RFL/RFL9/index.md)
+10. [RFL10 Hamilton–Ivey pinching II：ODE barrier・例外領域](textbook/volumes/dream_thater/幾何系/RFL/RFL10/index.md)
