@@ -20,3 +20,4 @@
 17. [BSD17 Kolyvagin類：補助素数・派生作用素・局所制限](textbook/volumes/dream_thater/代数系/BSD/BSD17/index.md)
 18. [BSD18 Euler系の関係式・Selmer階数制御・有限性への論理](textbook/volumes/dream_thater/代数系/BSD/BSD18/index.md)
 19. [BSD19 解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出](textbook/volumes/dream_thater/代数系/BSD/BSD19/index.md)
+20. [BSD20 精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線](textbook/volumes/dream_thater/代数系/BSD/BSD20/index.md)
