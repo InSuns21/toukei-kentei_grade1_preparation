@@ -6,9 +6,13 @@
 
 ## 1. 四次元のどの部分が未解決なのか
 
-以下 $X$ は滑らかな連結複素射影四次元多様体、$H^k=H^k(X;\mathbb Q)$ は解析化の特異コホモロジーとする。射影埋込みの超平面類を $h\in H^2$、$L$ を $h$ とのcup積とする。$L:H^k\to H^{k+2}$ は次数を2増やす。$L^j$ はこの作用を $j$ 回合成したもので、$L^0$ は恒等写像である。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を $\operatorname{Hdg}^p(X)=H^{2p}\cap H^{p,p}(X)$ と書く。交わりでは有理類を複素化している。
+以下 $X$ は滑らかな連結複素射影四次元多様体、$H^k=H^k(X;\mathbb Q)$ は解析化の特異コホモロジーとする。射影埋込みの超平面類を $h\in H^2$、$L$ を $h$ とのcup積とする。$L:H^k\to H^{k+2}$ は次数を2増やす。$L^j$ はこの作用を $j$ 回合成したもので、$L^0$ は恒等写像である。
 
-[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)と[余次元のLefschetz移送](../HCP4/index.md#prop-hcp4-transfer)を $n=4,p=1$ に適用すると、$L^2$ が余次元1から3へ代数性を移す。余次元0と4は全空間と点の類で生成される（[低次元の場合の端次数の議論](../HCP4/index.md#thm-hcp4-low-dimension)）。従って残るのは余次元2である。
+整数 $0\le p\le4$ に対し、[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を $\operatorname{Hdg}^p(X)=H^{2p}\cap H^{p,p}(X)$ と書く。交わりでは有理類を複素化している。
+
+[余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)と[余次元のLefschetz移送](../HCP4/index.md#prop-hcp4-transfer)を $n=4,p=1$ に適用すると、$L^2$ が余次元1から3へ代数性を移す。
+
+余次元0では連結性から $H^0=\mathbb Q$ であり、全空間の類は単位元1である。余次元4では複素向きとPoincaré双対性により $H^8\cong\mathbb Q$ であり、点の類は基本類への評価が1なので生成元となる。この議論は[低次元の場合の端次数の証明](../HCP4/index.md#thm-hcp4-low-dimension)と同じく任意の次元で使える。従って残るのは余次元2である。
 
 | 余次元 | コホモロジー次数 | 代数性の根拠 |
 | --- | --- | --- |
@@ -18,7 +22,7 @@
 | 3 | 6 | 余次元1から $L^2$ |
 | 4 | 8 | 点 |
 
-[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)を四次元の中央次数に適用すると $P=\ker(L:H^4\to H^6)$ である。さらに $P_H=P\cap\operatorname{Hdg}^2(X)$ と書く。[四次元の中央Hodge類の分解](../HCP4/index.md#prop-hcp4-middle-obstruction)は
+[原始コホモロジー](../../../幾何系/HOD/HOD1-12/index.md#def-hod1-12-primitive-cohomology)では指数が $n-k+1$ である。$n=k=4$ なら指数は1で、超平面類とKähler類の非零定数倍による違いは核を変えない（[四次元の中央Hodge類の分解](../HCP4/index.md#prop-hcp4-middle-obstruction)）。従って $P=\ker(L:H^4\to H^6)$ である。さらに $P_H=P\cap\operatorname{Hdg}^2(X)$ と書く。[四次元の中央Hodge類の分解](../HCP4/index.md#prop-hcp4-middle-obstruction)は
 
 $$
 \operatorname{Hdg}^2(X)=L\operatorname{Hdg}^1(X)\oplus P_H
@@ -28,7 +32,9 @@ $$
 
 ## 2. 原始成分を取り出す計算
 
-射影とは、直和の片方の成分を取り出す線形写像である。ここでは[超平面類による有理Lefschetz同型](../HCP4/index.md#prop-hcp4-rational-lefschetz)を $n=4,k=2$ に適用して $L^2:H^2\to H^6$ が可逆となる。四次類に一度 $L$ を作用させ、二次類へ逆に戻してから引き算すればよい。$I$ は $H^4$ の恒等写像、$(L^2)^{-1}$ は $H^6$ から $H^2$ への逆写像であり、合成は右から順に作用させる。
+射影とは、直和の片方の成分を取り出す線形写像である。ここでは[超平面類による有理Lefschetz同型](../HCP4/index.md#prop-hcp4-rational-lefschetz)を $n=4,k=2$ に適用して $L^2:H^2\to H^6$ が可逆となる。四次類に一度 $L$ を作用させ、二次類へ逆に戻してから引き算すればよい。
+
+$I$ は $H^4$ の恒等写像、$(L^2)^{-1}$ は $H^6$ から $H^2$ への逆写像であり、合成は右から順に作用させる。
 
 <a id="prop-hcp12-primitive-projection"></a>
 
@@ -46,7 +52,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[超平面類による有理Lefschetz同型](../HCP4/index.md#prop-hcp4-rational-lefschetz)を $n=4,p=1$ に適用すると $L^2:H^2\to H^6$ は有理線形同型である。$\beta\in H^4$ に対して $\alpha=(L^2)^{-1}L\beta\in H^2$ と置く。この順番なら各写像の定義域と到着空間が一致する。
+[超平面類による有理Lefschetz同型](../HCP4/index.md#prop-hcp4-rational-lefschetz)を $n=4,k=2$ に適用すると $L^2:H^2\to H^6$ は有理線形同型である。$\beta\in H^4$ に対して $\alpha=(L^2)^{-1}L\beta\in H^2$ と置く。この順番なら各写像の定義域と到着空間が一致する。
 
 $$
 L\pi\beta=L\beta-L^2\alpha
@@ -110,13 +116,15 @@ $Dd$ は余次元2である。よって $\pi\beta\in A$ であり、射影の像
 
 ### 4.1 射影空間の積
 
-$X=\mathbb P^1\times\mathbb P^3$ とし、二因子の超平面類の引き戻しを $u,v$ とする。Segre埋込みの座標は二因子の斉次座標の積であり、超平面方程式を引き戻すと各因子について一次となる。したがって超平面束の引き戻しは各因子の超平面束のテンソル積である。第一Chern類の加法性から $h=u+v$ となる。[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)により
+$X=\mathbb P^1\times\mathbb P^3$ とし、二因子の超平面類の引き戻しを $u,v$ とする。Segre埋込みの座標は二因子の斉次座標の積であり、超平面方程式を引き戻すと各因子について一次となる。したがって超平面束の引き戻しは各因子の超平面束のテンソル積である。[解析的指数完全列と第一Chern類](../../CAG/CAG1-10/index.md#thm-cag1-10-exponential)の群準同型性から $h=u+v$ となる。
+
+[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)により
 
 $$
 H^{2*}(X)=\mathbb Q[u,v]/(u^2,v^4).
 $$
 
-$u,v$ の次数は2であり、積に負の符号は出ない。$H^4$ の基底は $uv,v^2$、$H^6$ の基底は $uv^2,v^3$ である。$L$ を前者の基底へ作用させると
+$u,v$ の次数は2であり、[cup積の次数付き可換性](../../../幾何系/ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)の符号は $(-1)^{2\cdot2}=1$ である。$H^4$ の基底は $uv,v^2$、$H^6$ の基底は $uv^2,v^3$ である。$L$ を前者の基底へ作用させると
 
 $$
 L(uv)=uv^2,\qquad
@@ -135,7 +143,7 @@ $$
 \begin{pmatrix}1&1\\0&1\end{pmatrix}.
 $$
 
-行列式は1で、核は零である。ここでは $P_H=0$ であり、[原始成分の生成判定](#prop-hcp12-primitive-span)から余次元2の予想が成立する。
+行列式は1で、上の連立方程式の唯一の解は $a=b=0$ である。従って核は零である。ここでは $P_H=0$ であり、[原始成分の生成判定](#prop-hcp12-primitive-span)から余次元2の予想が成立する。
 
 対照的に $X=\mathbb P^2\times\mathbb P^2$ では $u^3=v^3=0$、$H^4$ の基底は $u^2,uv,v^2$ である。$L$ の像はそれぞれ $u^2v,u^2v+uv^2,uv^2$。核の条件は係数 $(a,b,c)$ に対して $a+b=b+c=0$ だから
 
@@ -224,7 +232,7 @@ $$
 (a,q^{-1}b,c)^t=(a,b,c)^t.
 $$
 
-従って $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは固定部分の計算であって、その二基底を実現する代数的サイクルの存在証明ではない。
+従って $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは線形作用の模型であって、実際の滑らかな射影多様体の次数4のFrobenius作用を指定したものではない。また、その二基底を実現する代数的サイクルの存在証明でもない。
 
 複素数上のHodge予想と有限体上のTate予想は、異なる実現の中で代数的サイクルの像を問う。係数体の変更には別途、還元・比較とサイクルの移送の議論が必要であり、定式化の類似だけで一方から他方を証明することはできない。参考：J. S. Milne, [The Tate conjecture over finite fields](https://www.jmilne.org/math/xnotes/TateAim.pdf), 2007年10月10日版、§1, p.2。
 
@@ -285,7 +293,7 @@ $$
 (q^{-1}-1)a=0,\qquad 0b=0,\qquad -2c=0.
 $$
 
-$\mathbb Q_\ell$ は標数0なので $\ell=2$ であっても $-2\ne0$。従って $a=c=0$、$b$ は任意であり、固定部分は第二基底の張る一次元空間である。
+$\mathbb Q_\ell$ は標数0なので $\ell=2$ であっても $-2\ne0$。従って $a=c=0$、$b$ は任意であり、固定部分は第二基底の張る一次元空間である。ここでも線形作用の模型として計算している。
 <!-- solution-end -->
 
 <a id="ex-hcp12-a4"></a>
