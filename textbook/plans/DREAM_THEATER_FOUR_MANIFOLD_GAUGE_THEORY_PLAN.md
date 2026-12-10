@@ -6,7 +6,7 @@
 
 入口候補: TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分。
 
-[TOP4D](DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)の交叉形式・分類を必要箇所で参照。DIFF4D1–3は前提が揃えば先行可。GBG27–30のASD等を再利用するが指数定理・Uhlenbeckの全証明が既習とはしない。FLOER全講の履修は要求しない。
+[TOP4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)の交叉形式・分類を必要箇所で参照。DIFF4D1–3は前提が揃えば先行可。GBG27–30のASD等を再利用するが指数定理・Uhlenbeckの全証明が既習とはしない。FLOER全講の履修は要求しない。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 

@@ -1,12 +1,12 @@
 # DREAM THEATER — TOP4D — 4次元位相トポロジーとFreedman理論（20講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。実装進行中。TOP4D1を初回実装。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
 入口候補: MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較）。
 
-[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)・[M3T](../plan_done/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)の必要章からTOP4D1–6を先行可。[CBO](../plans_progress/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)と[SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)の高次元理論は比較として利用。TOP4D13–18はgood groupと幾何的双対の条件を保持。Kirby図は向き・framing・線種・before/afterを明示し、絵だけで相殺を主張しない。
+[MORS](../plan_done/DREAM_THEATER_DIFFERENTIAL_TOPOLOGY_MORSE_PLAN.md)・[M3T](../plan_done/DREAM_THEATER_THREE_MANIFOLD_TOPOLOGY_PLAN.md)の必要章からTOP4D1–6を先行可。[CBO](../plans_progress/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)と[SURG](../plans/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)の高次元理論は比較として利用。TOP4D13–18はgood groupと幾何的双対の条件を保持。Kirby図は向き・framing・線種・before/afterを明示し、絵だけで相殺を主張しない。
 
 ## 2. 各講の中心問い・証明責務・演習設計
 

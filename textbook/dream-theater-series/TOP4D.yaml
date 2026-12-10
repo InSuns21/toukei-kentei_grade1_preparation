@@ -1,0 +1,26 @@
+version: 1
+id: TOP4D
+title: "4次元位相トポロジーとFreedman理論"
+plan: textbook/plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - { id: TOP4D1, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D1, status: completed, title: "閉向き付き4次元多様体・Euler標数・符号数・交叉形式" }
+  - { id: TOP4D2, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D2, status: planned, title: "unimodular形式・偶奇・hyperbolic form・E8の具体計算" }
+  - { id: TOP4D3, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D3, status: planned, title: "spinと交叉形式・w2・Kirby–Siebenmann不変量の区別" }
+  - { id: TOP4D4, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D4, status: planned, title: "4次元ハンドル図・framed link・linking matrix" }
+  - { id: TOP4D5, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D5, status: planned, title: "Kirby move・handle slide・cancelの図式と代数" }
+  - { id: TOP4D6, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D6, status: planned, title: "境界3多様体・Dehn surgery・homology sphere・Rokhlin不変量" }
+  - { id: TOP4D7, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D7, status: planned, title: "局所平坦埋込み・TOPとDIFF・wild embeddingの反例" }
+  - { id: TOP4D8, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8, status: planned, title: "浸入円板・交叉数・自己交叉・Whitney diskの障害" }
+  - { id: TOP4D9, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D9, status: planned, title: "kinky handle・符号付き木・Casson towerの有限段" }
+  - { id: TOP4D10, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10, status: planned, title: "Casson handleの無限塔・開集合・endの管理" }
+  - { id: TOP4D11, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11, status: planned, title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差" }
+  - { id: TOP4D12, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12, status: planned, title: "capped grope・capsの交叉・height raisingの構成" }
+  - { id: TOP4D13, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D13, status: planned, title: "円板埋込み定理の仮定・代数的双対球面・good group" }
+  - { id: TOP4D14, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14, status: planned, title: "円板埋込み定理の核心 I：grope／towerへの還元" }
+  - { id: TOP4D15, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D15, status: planned, title: "円板埋込み定理の核心 II：無限構成・局所平坦性と幾何的双対" }
+  - { id: TOP4D16, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D16, status: planned, title: "4次元topological surgeryと5次元topological h-cobordismの適用条件" }
+  - { id: TOP4D17, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D17, status: planned, title: "Freedmanの存在定理：unimodular form・KSの整合" }
+  - { id: TOP4D18, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D18, status: planned, title: "Freedmanの分類・一意性：単連結閉位相4多様体" }
+  - { id: TOP4D19, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D19, status: planned, title: "ホモトピー4球面の交叉形式0・KS=0・S^4同相の導出" }
+  - { id: TOP4D20, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D20, status: planned, title: "E8多様体・滑らかさの障害・高次元の手術との比較" }
