@@ -2,7 +2,7 @@ id: "RHP15"
 title: "Hecke損失と格子の余長"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP14]
+prerequisites: [RHP14, CATB1-05]
 official_scope: []
 learning_objectives:
   - Smith指数と深さ別の例外生成元から有限DVR加群の余長を評価する
