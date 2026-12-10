@@ -118,7 +118,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（CM正規化面積の平均）**
 >
-> $d>3$ を $3\bmod4$ の素数、$K=\mathbb Q(\sqrt{-d})$、$\chi$ を判別式 $-d$ の二次指標とする。$h_K$ は類数、$\Lambda_C$ は各イデアル類 $C$ の分数イデアルの複素像とする。Kroneckerの第一極限公式、Dedekindゼータ関数の分解およびJacobiの積公式を用いると
+> $d>3$ を $3\bmod4$ の素数、$K=\mathbb Q(\sqrt{-d})$、$\chi$ を判別式 $-d$ の二次指標とする。$h_K$ は類数、$\Lambda_C$ は各イデアル類 $C$ の分数イデアルの複素像とする。次の等式が成立する。証明で引用する古典的入力は下に明記する。
 
 $$
 \frac1{h_K}\sum_C\log\frac{\mathcal A(\Lambda_C)}{\pi}
@@ -185,7 +185,22 @@ $$
 よって最後の平均は $\gamma-\log2-\log\sqrt d-\ell$。逆類への置換は類集合の置換であり、[判別式正規化面積](#def-rhp20-invariant-area) のeta表示で $\log(4\pi)$ を足すと主張の式になる。
 <!-- proof-end -->
 
-原稿 §15 の座標直線の傾きは、さらに相対不同イデアルの寄与を含む。具体的には $E/K$ がCM体の拡大で $[E:K]=f$、相対不同イデアルが $\mathfrak b\overline{\mathfrak b}$ と書けると仮定する。不同は整数環のトレース双対を逆イデアルで表したもの。$\mathfrak A=\mathfrak b^{-1}$ とし、全 $K$ 埋め込みを含む数体 $M$ へ基底拡大する。トレース双対 $\mathfrak A^*=\mathfrak A^{-1}\mathfrak d^{-1}$ の各座標が $\tau(\mathfrak A^*)O_M$ を張るので、座標ベクトル $se_\tau$ が元の格子に入る条件は $s\tau(\mathfrak A^*)O_M\subset O_M$ である。従って座標イデアルは $\tau(\mathfrak A\mathfrak d)O_M=\tau(\overline{\mathfrak b})O_M$。ここではトレース双対の完全性とその基底拡大を入力にしている。
+原稿 §15 の座標直線の傾きは、さらに相対不同イデアルの寄与を含む。$E/K$ をCM体の拡大、$[E:K]=f$ とする。相対不同イデアル $\mathfrak d$ は、整数環のトレース双対 $\{y\in E:\operatorname{Tr}_{E/K}(yO_E)\subset O_K\}$ の逆イデアルである。
+
+原稿と同じく、$\mathfrak d=\mathfrak b\overline{\mathfrak b}$ と分解できると仮定する。$\mathfrak A=\mathfrak b^{-1}$ とし、全 $K$ 埋め込みを含む数体 $M$ へ基底拡大する。トレース双対の完全性とその基底拡大を入力とすると、$\mathfrak A^*=\mathfrak A^{-1}\mathfrak d^{-1}$ の各座標が $\tau(\mathfrak A^*)O_M$ を張る。
+
+座標ベクトル $se_\tau$ が元の格子に入る条件は
+
+$$
+s\tau(\mathfrak A^*)O_M\subset O_M.
+$$
+
+従って座標イデアル $\ell_\tau$ は次の形になる。
+
+$$
+\ell_\tau=\tau(\mathfrak A\mathfrak d)O_M
+=\tau(\overline{\mathfrak b})O_M.
+$$
 
 $M$ が判別式1のCM曲線の係数も含み、全埋め込みでのCMの $j$ 値が各類を同じ回数走るというCM定理を適用できるとする。座標直線の計量を $\pi|\rho(s)|^2/A_\rho$ としたとき、積公式で $s$ の寄与が消え、RHP19の規格化（次数を $[M:\mathbb Q]/2$ で割る）での傾きは
 
@@ -194,7 +209,26 @@ $$
 +\frac1{[M:\mathbb Q]}\sum_\rho\log(A_\rho/\pi).
 $$
 
-これは通常の次数を $[M:\mathbb Q]$ で割る規格化に対するもので、RHP19と同一である。イデアルノルムの拡大公式と共役によるノルム保存から、第1項の符号を除いた値は $\log N(\mathfrak d)/(2f)$。塔の判別式公式 $|\Delta_E|=d^f N(\mathfrak d)$ によりこれは $\log\mathrm{rd}_E-\tfrac12\log d$ である。ただし $\mathrm{rd}_E=|\Delta_E|^{1/(2f)}$。
+この傾きは通常の次数を $[M:\mathbb Q]$ で割る規格化の2倍で、RHP19と同一である。イデアルの拡大でノルムは拡大次数乗になり、共役でノルムは保存されるので
+
+$$
+\frac{2}{[M:\mathbb Q]}\log N(\ell_\tau)
+=\frac{2}{[E:\mathbb Q]}\log N(\mathfrak b)
+=\frac{1}{2f}\log N(\mathfrak d).
+$$
+
+数体の塔については、原稿の r4:R4:period が引用する相対不同と絶対判別式の関係
+
+$$
+|\Delta_E|=d^f N(\mathfrak d)
+$$
+
+を外部入力とする。根判別式 $\mathrm{rd}_E=|\Delta_E|^{1/(2f)}$ の対数を取れば
+
+$$
+\frac{1}{2f}\log N(\mathfrak d)
+=\log\mathrm{rd}_E-\tfrac12\log d.
+$$
 
 [CM正規化面積の平均](#prop-rhp20-cm-mean) を第2項に適用すると
 
@@ -368,7 +402,23 @@ $TT^*|_{W_p}=a z I$、$az>0$ なら、$x\in U_p$ に対して $T(T^*Tx)=azTx$。
 
 最終 pairing の HP も別の条件である。大きい群の表現を小さい群に制限する分岐写像について、最高重みの組が交錯条件を満たすこと、実際の分岐ベクトルと係数の規格化、局所レベル因子の評価が必要となる。例えばレベル $T>0$ が次数 $a$ のベクトルの長さを $T^{-a/2}$ 倍する場合、二乗ノルムの対数は $-a\log T$ 動く。整数係数であることだけではこの倍率は従わない。
 
-より具体的に、$GL_N$ の整数最高重み $\lambda_1\ge\cdots\ge\lambda_N$ と $GL_{N-1}$ の重み $\sigma$ について、交錯条件は $\lambda_i\ge\sigma_i\ge\lambda_{i+1}$。分岐則はこの成分の重複度が1で、最後の座標のスカラー作用の指数が $b=\sum_i\lambda_i-\sum_i\sigma_i$ になることを与える。これを古典的入力とする。分岐写像 $\mathrm{br}$ がその成分上でノルム比 $\beta>0$ の定数倍の等長写像、直交補上で零だと仮定する。最後の座標の二乗長さを $g>0$ 倍すると成分の二乗長さは $g^b$ 倍であり、$t\ne0$ に対して $t^{-b}\mathrm{br}$ の出力の二乗長さは $|t|^{-2b}$ 倍となる。ゆえに $T=g|t|^2$ と置けば二乗作用素ノルムは
+より具体的に、$GL_N$ の整数最高重み $\lambda_1\ge\cdots\ge\lambda_N$ と $GL_{N-1}$ の重み $\sigma$ を考える。交錯条件は
+
+$$
+\lambda_i\ge\sigma_i\ge\lambda_{i+1}\quad(1\le i<N).
+$$
+
+分岐則はこの成分の重複度が1で、最後の座標のスカラー作用の指数が
+
+$$
+b=\sum_{i=1}^N\lambda_i-\sum_{i=1}^{N-1}\sigma_i
+$$
+
+になることを与える。これを古典的入力とする。
+
+分岐写像 $\mathrm{br}$ がその成分上でノルム比 $\beta>0$ の定数倍の等長写像、直交補上で零だと仮定する。最後の座標の二乗長さを $g>0$ 倍すると成分の二乗長さは $g^b$ 倍になる。
+
+$t\ne0$ に対して $t^{-b}\mathrm{br}$ の出力の二乗長さは $|t|^{-2b}$ 倍となる。ゆえに $T=g|t|^2$ と置けば二乗作用素ノルムは
 
 $$
 \|t^{-b}\mathrm{br}\|^2=T^{-b}\beta^2.
@@ -391,7 +441,7 @@ h(B_u)\le-\sum_t a_t\log T_u+\sum_j(S_j-H_j)
 +E_P+E_\lambda-\frac1n\sum_v\log\kappa_v.
 $$
 
-この値を [像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope) の高さの上界として用いれば、像の最小傾きの下界を得る。さらに元の出力空間の計量を一様に $\kappa_v$ 倍するだけなら双対格子の傾きは $\frac1n\sum_v\log\kappa_v$ 増え、上の高さは同量減る。したがって出力の傾きと高さの和にこの共通倍率は残らない。
+この値を [像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope) の高さの上界として用いれば、像の最小傾きの下界を得る。さらに元の出力空間の計量を一様に $\kappa_v$ 倍するだけなら$O_F$ 線形汎関数の格子（双対計量付き）の傾きは $\frac1n\sum_v\log\kappa_v$ 増え、上の高さは同量減る。したがって出力の傾きと高さの和にこの共通倍率は残らない。
 
 Adriazola §15 は HK、HP、HL の条件付き導出を行うが、鎖固有の核の係数・類数評価、Weber値の埋め込み整合性、Rallis公式と実際の写像の照合、分岐因子の比較を全て無条件に証明してはいない。次講では別の入力 HT、すなわち基底側の共体積のレベル一様評価を扱う。
 
