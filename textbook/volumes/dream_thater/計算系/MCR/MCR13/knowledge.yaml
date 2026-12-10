@@ -1,0 +1,36 @@
+chapter: MCR13
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR3, FLD3]
+forward_references: []
+concepts:
+  - id: cryptography.difference-universal-hash
+    name: "差分ユニバーサルハッシュ族"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（差分ユニバーサルハッシュ族）"]
+    requires: [cryptography.two-universal, algebra.finite-field]
+  - id: cryptography.authentication-polynomial-hash
+    name: "認証用多項式ハッシュ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（認証用多項式ハッシュ）"]
+    requires: [algebra.finite-field, algebra.polynomial-ring]
+  - id: cryptography.polynomial-hash-difference-bound
+    name: "多項式ハッシュの差分確率上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（多項式ハッシュの差分確率上界）"]
+    requires: [cryptography.difference-universal-hash, cryptography.authentication-polynomial-hash, algebra.polynomial-division-algorithm]
+  - id: cryptography.wegman-carter-authentication
+    name: "Wegman–Carter型認証"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Wegman–Carter型認証）"]
+    requires: [algebra.finite-field, cryptography.difference-universal-hash]
+  - id: cryptography.wegman-carter-bound
+    name: "Wegman–Carter認証の情報理論的上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Wegman–Carter認証の情報理論的上界）"]
+    requires: [cryptography.wegman-carter-authentication, cryptography.difference-universal-hash]
