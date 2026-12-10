@@ -56,7 +56,11 @@ $$
 \end{gathered}
 $$
 
-を得ます。ここで $\operatorname{Hom}(A,\mathbb Z)$ はアーベル群 $A$ から整数への準同型全体の群であり、$\operatorname{Ext}$ は同定理の $\operatorname{Ext}_{\mathbb Z}^1$ の略記です。自由部分からの Ext は零です。有限巡回群 $\mathbb Z/m$（$m\ge2$）の場合、自由分解の $m$ 倍写像を整数双対化して、その余核を取ります。
+を得ます。
+
+ここで $\operatorname{Hom}(A,\mathbb Z)$ はアーベル群 $A$ から整数への準同型全体の群であり、$\operatorname{Ext}$ は同定理の $\operatorname{Ext}_{\mathbb Z}^1$ の略記です。
+
+自由部分からの Ext は零です。有限巡回群 $\mathbb Z/m$（$m\ge2$）の場合、自由分解の $m$ 倍写像を整数双対化して、その余核を取ります。
 
 $$
 \operatorname{Ext}(\mathbb Z/m,\mathbb Z)
@@ -98,7 +102,16 @@ $$
 Q_M(\bar a,\bar b)=\langle a\smile b,[M]\rangle
 $$
 
-です。ここで $\smile$ は [cup積のコホモロジーへの降下](../../ATOP/ATOP31/index.md#thm-atop31-descend) によって得られる類の積、括弧 $\langle\ ,\ \rangle$ は [ホモロジー類への評価](../../ATOP/ATOP28/index.md#prop-atop28-evaluation) です。次数 $2+2=4$ なので基本類へ評価できます。$mt=0$ となるねじれ元 $t$ について、[cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から $m\langle t\smile b,[M]\rangle=0$ であり、整数にはねじれがないので評価は零です。第二変数の代表元にねじれ元 $s$ を足した場合も、$ns=0$ となる正整数 $n$ に対して
+です。ここで $\smile$ は [cup積のコホモロジーへの降下](../../ATOP/ATOP31/index.md#thm-atop31-descend) によって得られる類の積、括弧 $\langle\ ,\ \rangle$ は [ホモロジー類への評価](../../ATOP/ATOP28/index.md#prop-atop28-evaluation) です。次数 $2+2=4$ なので基本類へ評価できます。
+
+$mt=0$ となるねじれ元 $t$ について、[cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から
+
+$$
+m\langle t\smile b,[M]\rangle
+=\langle (mt)\smile b,[M]\rangle=0.
+$$
+
+整数にはねじれがないので評価は零です。第二変数の代表元にねじれ元 $s$ を足した場合も、$ns=0$ となる正整数 $n$ に対して
 
 $$
 n\langle a\smile s,[M]\rangle
@@ -131,13 +144,27 @@ $$
 \end{gathered}
 $$
 
-を満たします。写像 $e$ は $a$ を $u\mapsto\langle a,u\rangle$ に送ります。左端は有限なので完全性から $\ker e$ の各元はねじれ元です。逆に $ma=0$ なら $me(a)=e(ma)=0$ となり、右端は自由群でねじれを持たないため $e(a)=0$ です。従って $\ker e$ はちょうどねじれ部分です。右端は $H_2$ のねじれを零に送ります。従って $F=H_2(M)/\operatorname{Tor}H_2(M)$ とすれば
+を満たします。写像 $e$ は $a$ を $u\mapsto\langle a,u\rangle$ に送ります。左端は有限なので完全性から $\ker e$ の各元はねじれ元です。
+
+逆に $ma=0$ なら $me(a)=e(ma)=0$ となり、右端は自由群でねじれを持たないため $e(a)=0$ です。従って $\ker e$ はちょうどねじれ部分です。
+
+右端は $H_2$ のねじれを零に送ります。従って $F=H_2(M)/\operatorname{Tor}H_2(M)$ とすれば
 
 $$
 \bar e:L\xrightarrow{\cong}\operatorname{Hom}(F,\mathbb Z).
 $$
 
-一方 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の次数2の同型とその逆はねじれ元をねじれ元へ送るので、商の同型 $\bar D:L\to F$ が得られます。$\bar D$ は同型なので、前合成 $\phi\mapsto\phi\circ\bar D$ は $\operatorname{Hom}(F,\mathbb Z)$ から $\operatorname{Hom}(L,\mathbb Z)$ への同型です。その逆写像は $\psi\mapsto\psi\circ\bar D^{-1}$ です。これと $\bar e$ を合成すると、$L$ から整数双対への同型になります。実際 [cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) により
+一方 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の次数2の同型とその逆はねじれ元をねじれ元へ送るので、商の同型 $\bar D:L\to F$ が得られます。
+
+この同型による前合成を考えます。
+
+$$
+\operatorname{Hom}(F,\mathbb Z)
+\longrightarrow\operatorname{Hom}(L,\mathbb Z),
+\qquad\phi\longmapsto\phi\circ\bar D.
+$$
+
+その逆写像は $\psi\mapsto\psi\circ\bar D^{-1}$ なので同型です。これと $\bar e$ を合成すると、$L$ から整数双対への同型になります。実際 [cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) により
 
 $$
 \begin{aligned}
@@ -155,7 +182,15 @@ Q_M(\bar a,e_j)=\sum_i x_iP_{ij}
 =(P^\mathsf T x)_j.
 $$
 
-従って行列は $P^\mathsf T=P$ であり、同型の逆も整数係数なので整数の逆行列を持ちます。その行列式と逆行列の行列式は整数で積が1だから $\det P=\pm1$ です。逆に整数行列で行列式が $\pm1$ なら余因子行列の転置を行列式で割った逆行列が整数係数になります。実数上の非退化性とは、全ての $y$ に対し $x^\mathsf T Py=0$ となる $x$ が零だけであるという条件です。有限次元の基底の各列を $y$ に代入すれば、この条件は $P^\mathsf T x=0$ の解が零だけであること、従って $P$ の実数上での可逆性と同値です。この実数上の条件だけでは、整数の逆は保証されません。
+従って行列は $P^\mathsf T=P$ であり、同型の逆も整数係数なので整数の逆行列を持ちます。その行列式と逆行列の行列式は整数で積が1だから $\det P=\pm1$ です。逆に整数行列で行列式が $\pm1$ なら余因子行列の転置を行列式で割った逆行列が整数係数になります。
+
+実数上の非退化性とは、全ての $y$ に対し $x^\mathsf T Py=0$ となる $x$ が零だけであるという条件です。有限次元の基底の各列を $y$ に代入すれば、条件は次のように言い換えられます。
+
+$$
+P^\mathsf T x=0\quad\Longrightarrow\quad x=0.
+$$
+
+従って実数上の非退化性は行列の実数上での可逆性と同値です。この条件だけでは、整数の逆は保証されません。
 
 例えば $(2)$ という1行1列の行列は実数上で逆 $(1/2)$ を持ちますが整数の逆を持ちません。従って閉向き付き4次元多様体の自由格子の整数基底における交叉行列としては現れません。
 
@@ -169,7 +204,17 @@ $$
 (Tx')^\mathsf T P(Ty')=(x')^\mathsf T(T^\mathsf T PT)y'.
 $$
 
-従って新しい行列は $T^\mathsf T PT$ です。[慣性指数](../../../基礎科目/LA/LA6/index.md#def-la6-inertia-index) は実対称行列の正・負・零固有値の個数です。[Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) によれば、この三つ組は可逆行列による合同変換で不変です。ここでは $P$ は実対称行列なので Hermitian 行列でもあり、基底変更の実可逆行列 $T$ の共役転置は転置に一致します。従って同定理を使えます。固有ベクトル $v\ne0$ に対して $Pv=\lambda v$ なら、自己交叉の実数版は $v^\mathsf T Pv=\lambda v^\mathsf T v$ です。実固有ベクトルについて $v^\mathsf T v>0$ なので、固有値の符号がその方向の自己交叉の符号になります。交叉行列は単模なので零固有値はありません。
+従って新しい行列は $T^\mathsf T PT$ です。
+
+[慣性指数](../../../基礎科目/LA/LA6/index.md#def-la6-inertia-index) は実対称行列の正・負・零固有値の個数です。[Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) によれば、この三つ組は可逆行列による合同変換で不変です。ここでは $P$ は実対称行列なので Hermitian 行列でもあり、基底変更の実可逆行列 $T$ の共役転置は転置に一致します。従って同定理を使えます。
+
+実固有ベクトル $v\ne0$ に対して $Pv=\lambda v$ なら、自己交叉の実数版は
+
+$$
+v^\mathsf T Pv=\lambda v^\mathsf T v.
+$$
+
+$v^\mathsf T v>0$ なので、固有値の符号がその方向の自己交叉の符号になります。交叉行列は単模なので零固有値はありません。
 
 <a id="def-top4d1-signature"></a>
 
@@ -206,7 +251,9 @@ $$
 =\lambda^2-1.
 $$
 
-根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。実際、前者は $P$ で同じ列に、後者はその負の列に移ります。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。第一基底元 $a$ の自己交叉は $Q_M(a,a)=0$ ですが、その座標列 $(1,0)^\mathsf T$ に行列を作用させると $(0,1)^\mathsf T$ となります。従って第一基底元は行列の核に属さず、自己交叉が零であることと零固有値の存在は別の条件です。
+根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。実際、前者は $P$ で同じ列に、後者はその負の列に移ります。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。
+
+第一基底元 $a$ の自己交叉は $Q_M(a,a)=0$ ですが、その座標列 $(1,0)^\mathsf T$ に行列を作用させると $(0,1)^\mathsf T$ となります。従って第一基底元は行列の核に属さず、自己交叉が零であることと零固有値の存在は別の条件です。
 <!-- definition-example-end -->
 
 符号数は向きの選択に敏感です。向きを逆転した多様体を $-M$ と書きます。基本類だけが $-[M]$ に変わるので交叉行列は $-P$ になります。Euler標数はホモロジー群から決まるので変わりません。
@@ -276,7 +323,9 @@ H^*(\mathbb{CP}^2)\cong\mathbb Z[h]/(h^3),
 \langle h^2,[\mathbb{CP}^2]\rangle=1.
 $$
 
-ここで $H^*$ は全次数のコホモロジー環、$h^k$ は $k$ 個の $h$ のcup積（$h^0=1$）です。次数0,2,4で各 $\mathbb Z$、次数1,3では零です。第1節の[普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)による階数の一致から、ホモロジーの自由階数は順に $(1,0,1,0,1)$ です。従って $\chi=3$。整数基底は $h$ だけであり
+ここで $H^*$ は全次数のコホモロジー環、$h^k$ は $k$ 個の $h$ のcup積（$h^0=1$）です。
+
+次数0,2,4で各 $\mathbb Z$、次数1,3では零です。第1節の[普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)による階数の一致から、ホモロジーの自由階数は順に $(1,0,1,0,1)$ です。従って $\chi=3$。整数基底は $h$ だけであり
 
 $$
 Q(rh,sh)=rs\langle h^2,[\mathbb{CP}^2]\rangle=rs.
@@ -439,7 +488,13 @@ $$
 
 [Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) と一致する。
 
-新行列の行列式は $-4$ で単模でないが、元の格子に単模性がないという結論にはならない。実際、$ru+sv=(r+s)a+(r-s)b$ なので、部分群の座標は二成分が同じ偶奇の整数対に限られる。逆にそのような対 $(x,y)$ なら $r=(x+y)/2,s=(x-y)/2$ が整数であり、部分群に属する。従って新行列は元の格子全体ではなく、この部分群の整数基底での行列である。
+新行列の行列式は $-4$ で単模でないが、元の格子に単模性がないという結論にはならない。実際、整数 $r,s$ について
+
+$$
+ru+sv=(r+s)a+(r-s)b
+$$
+
+なので、部分群の座標は二成分が同じ偶奇の整数対に限られる。逆にそのような対 $(x,y)$ なら $r=(x+y)/2,s=(x-y)/2$ が整数であり、部分群に属する。従って新行列は元の格子全体ではなく、この部分群の整数基底での行列である。
 <!-- solution-end -->
 
 <a id="ex-top4d1-b3"></a>
