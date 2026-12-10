@@ -1,0 +1,25 @@
+id: CBO4
+title: "低指数ハンドルの消去・連結性の制御"
+volume: foundations
+status: supplementary
+prerequisites: [CBO3, MORS14, ATOP8]
+official_scope: []
+learning_objectives:
+  - 連結成分のグラフと全域木から0ハンドルの消去を構成できる
+  - 指数3以上の付着が基本群を変えないことを説明できる
+  - 指数2直後の境界の単連結性を両向きの分解から導出できる
+  - 1ハンドルを3ハンドルに交換する幾何的手順と次元条件を説明できる
+  - 双対分解による端の指数の消去と整理後の相対鎖の制約を計算できる
+definitions: []
+theorems:
+  - { id: CBO4-PROP-01, name: 0ハンドルの木に沿う消去 }
+  - { id: CBO4-PROP-02, name: 指数3以上の付着と基本群 }
+  - { id: CBO4-COR-01, name: 指数2直後の境界の単連結性 }
+  - { id: CBO4-LEM-01, name: 1ハンドルと3ハンドルの交換 }
+  - { id: CBO4-THM-01, name: 単連結h-cobordismの端の指数の消去 }
+canonical_examples: [三頂点の木, 六次元の途中境界, 六次元の相対鎖]
+problem_patterns: [CBO4-A01, CBO4-A02, CBO4-A03, CBO4-A04, CBO4-B01, CBO4-B02, CBO4-B03, CBO4-B04, CBO4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
