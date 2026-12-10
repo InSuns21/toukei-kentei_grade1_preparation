@@ -2,7 +2,7 @@ id: "RHP13"
 title: "Hecke作用素の非退化性と余長"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP12, RHP11]
+prerequisites: [RHP12, RHP11, MOD2]
 official_scope: []
 learning_objectives:
   - 局所辺の数と中点の値格子を計算し規格化された双対性を証明する
