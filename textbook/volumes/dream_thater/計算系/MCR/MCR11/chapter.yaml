@@ -1,0 +1,27 @@
+id: MCR11
+title: "選択平文攻撃と対称暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR10]
+official_scope: []
+learning_objectives:
+  - 適応的な通常暗号化問い合わせと挑戦暗号文を区別しIND-CPAゲームを記述できる
+  - 完全正当な決定的暗号の不可能性を証明できる
+  - PRF型ランダム化暗号の構文と正当性を確認できる
+  - 挑戦前後の乱数衝突確率を評価できる
+  - PRF判定者への帰着と理想ゲームの共同実行を再構成できる
+  - 秘匿性と暗号文改変検出を区別できる
+definitions:
+  - { id: MCR11-DEF-01, name: "IND-CPA安全性" }
+  - { id: MCR11-DEF-02, name: "PRF型ランダム化暗号" }
+theorems:
+  - { id: MCR11-PROP-01, name: "決定的暗号化のIND-CPA不可能性" }
+  - { id: MCR11-PROP-02, name: "PRF型ランダム化暗号の完全正当性" }
+  - { id: MCR11-LEM-03, name: "挑戦乱数の衝突確率" }
+  - { id: MCR11-THM-04, name: "PRF型暗号のIND-CPA安全性" }
+canonical_examples: [一回用鍵の再利用, 有限関数表, 事後問い合わせ, 乱数衝突の具体的上界]
+problem_patterns: [MCR11-A01, MCR11-A02, MCR11-A03, MCR11-A04, MCR11-B01, MCR11-B02, MCR11-B03, MCR11-B04, MCR11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
