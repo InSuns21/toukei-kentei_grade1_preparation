@@ -1,0 +1,26 @@
+chapter: RFL10
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL9, RFL8, RFL3, RFL1]
+forward_references: []
+concepts:
+  - id: ricci-flow.hamilton-ivey-barrier-reaction
+    name: Hamilton–Ivey 障壁の境界微分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.negative-minimum-reaction, ricci-flow.hamilton-ivey-region]
+  - id: ricci-flow.hamilton-ivey-estimate
+    name: 3次元 Ricci フローの Hamilton–Ivey 評価
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.hamilton-ivey-barrier-reaction, ricci-flow.hamilton-ivey-region-geometry, ricci-flow.tensor-maximum-principle, ricci-flow.moving-curvature, ricci-flow.moving-frame]
+  - id: ricci-flow.hamilton-ivey-general-scale
+    name: 一般の初期曲率下限での対数評価
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.hamilton-ivey-estimate, ricci-flow.parabolic-scaling]
+  - id: ricci-flow.hamilton-ivey-nonnegative-limit
+    name: 高曲率における負曲率の相対消失
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.hamilton-ivey-general-scale, linear.spectral-theorem]
