@@ -12,7 +12,16 @@ $$
 \mu(L)=\frac{2\widehat{\deg}(L)}{n\operatorname{rk}L}.
 $$
 
-ここで $\widehat{\deg}$ は前講の [Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree)、$\operatorname{rk}$ は係数空間の $K$ 上の次元、$\log$ は自然対数である。全埋め込みで長さを $c>0$ 倍すると、階数 $r$ の各Gram行列は $c^2$ 倍され、行列式は $c^{2r}$ 倍となる。従って次数は $nr\log c$ 減り、本講の傾きは $2\log c$ 減る。階数は $K$ 上で数え、零格子の傾きは定めない。[整数環の共体積を用いた次数の表示](../RHP18/index.md#def-rhp18-arakelov-degree) と合わせると、$\operatorname{covol}(L)$ を実Minkowski空間での共体積として
+ここで $\widehat{\deg}$ は前講の [Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree)、$\operatorname{rk}$ は格子が張る $K$ ベクトル空間の次元、$\log$ は自然対数である。零格子の傾きは定めない。
+
+全埋め込みで長さを $c>0$ 倍すると、階数 $r$ の各Gram行列は $c^2$ 倍され、行列式は $c^{2r}$ 倍となる。従って次数と本講の傾きの変化量は
+
+$$
+\Delta\widehat{\deg}=-nr\log c,\qquad
+\Delta\mu=-2\log c.
+$$
+
+[整数環の共体積を用いた次数の表示](../RHP18/index.md#def-rhp18-arakelov-degree) と合わせると、$\operatorname{covol}(L)$ を実Minkowski空間での共体積として
 
 $$
 \mu(L)=-\frac{2\log\operatorname{covol}(L)}{n\operatorname{rk}L}
@@ -23,14 +32,18 @@ $$
 
 ## 2. 写像の高さと傾きの移動
 
-写像による長さの増加を測る。各複素素点 $v\in S$ で、[作用素ノルム](../../../基礎科目/LA/LA6/index.md#def-la6-operator-norm) は非零ベクトルに対する像の長さと元の長さの比の上限である。例えば全方向を2倍する写像はノルム2を持つ。ここで係数空間とは格子が張る $K$ ベクトル空間、複素化とはその空間の係数を埋め込み $v:K\hookrightarrow\mathbb C$ で複素数へ拡張することを指す。$B_v$ は基底に関する $B$ の行列の各成分を $v$ で埋め込んだ写像である。ノルム $\|\cdot\|_{\mathrm{op}}$ は LA6 の $\|\cdot\|_2$ と同じものを各素点の計量で測る。非零写像は各埋め込みでも非零なので対数が定義できる。素点ごとの対数を平均すれば、格子の傾きと比較できる。
+写像による長さの増加を測る。各複素素点 $v\in S$ で、[作用素ノルム](../../../基礎科目/LA/LA6/index.md#def-la6-operator-norm) は非零ベクトルに対する像の長さと元の長さの比の上限である。例えば全方向を2倍する写像はノルム2を持つ。
+
+格子が張る $K$ ベクトル空間の複素化とは、その空間の係数を埋め込み $v:K\hookrightarrow\mathbb C$ で複素数へ拡張することを指す。$B_v$ は基底に関する $B$ の行列の各成分を $v$ で埋め込んだ写像である。
+
+ノルム $\|\cdot\|_{\mathrm{op}}$ は LA6 の $\|\cdot\|_2$ と同じものを各素点の計量で測る。非零写像は各埋め込みでも非零なので対数が定義できる。素点ごとの対数を平均すれば、格子の傾きと比較できる。
 
 <a id="def-rhp19-map-height"></a>
 
 <!-- formal-statement-start -->
 > **定義（無限素点での写像の高さ）**
 >
-> 総虚数体 $K$ 上のHermitian格子の係数空間間の非零 $K$ 線形写像 $B$ に対し、各 $v\in S$ での複素化を $B_v$ とする。作用素ノルムを用いて
+> 総虚数体 $K$ 上のHermitian格子が張るベクトル空間間の非零 $K$ 線形写像 $B$ に対し、各 $v\in S$ での複素化を $B_v$ とする。作用素ノルムを用いて
 
 $$
 h(B)=\frac{2}{n}\sum_{v\in S}\log\|B_v\|_{\mathrm{op}}^2
@@ -51,7 +64,11 @@ $$
 $x\ne0,y=0$ で4を取るので作用素ノルムは2、高さは $2\log2$。これは最大方向の伸びであって行列式の対数そのものではない。
 <!-- definition-example-end -->
 
-各非零格子 $L$ に対し、$K$ 部分空間 $W$ との共通部分 $P=L\cap W$ を飽和部分格子という（[飽和完全列における次数の加法性](../RHP18/index.md#thm-rhp18-degree-additivity) の設定）。このとき商は $K$ 空間の商に埋め込まれ、捩れを持たない。非零部分格子の傾きの上限を $\mu_{\max}(L)$、飽和真部分格子 $P$ による非零商 $L/P$ の傾きの下限を $\mu_{\min}(L)$ と書く。$P=0$ も許し、制限計量・商計量は [飽和完全列における次数の加法性](../RHP18/index.md#thm-rhp18-degree-additivity) と同じとする。同じ係数部分空間内で飽和化すると [Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) により次数が増えるため、最大傾きを取る際は飽和部分格子に限ってよい。
+各非零格子 $L$ に対し、$K$ 部分空間 $W$ との共通部分 $P=L\cap W$ を飽和部分格子という（[飽和完全列における次数の加法性](../RHP18/index.md#thm-rhp18-degree-additivity) の設定）。このとき商は $K$ 空間の商に埋め込まれ、捩れを持たない。
+
+非零部分格子の傾きの上限を $\mu_{\max}(L)$、飽和真部分格子 $P$ による非零商 $L/P$ の傾きの下限を $\mu_{\min}(L)$ と書く。$P=0$ も許し、制限計量・商計量は [飽和完全列における次数の加法性](../RHP18/index.md#thm-rhp18-degree-additivity) と同じとする。
+
+同じ $K$ 部分空間内で飽和化すると [Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) により次数が増えるため、最大傾きを取る際は飽和部分格子に限ってよい。
 
 <a id="def-rhp19-extreme-slopes"></a>
 
@@ -72,7 +89,11 @@ $$
 <!-- definition-example-start: def-rhp19-extreme-slopes -->
 **定義の確認**
 
-$K=\mathbb Q(i)$ の標準計量の階数1自由格子 $O$ では、飽和非零部分格子は全体だけで、飽和真部分格子は零だけである。実際、$K$ 上の一次元空間の部分空間は零と全体だけであり、飽和格子はそれらと $O$ の共通部分である。基底 $1$ の長さは両埋め込みで1、Gram行列は $(1)$、指数は1なので [Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) は0。従って比較する傾きは両方とも $\mu(O)=0$ のみで、最大・最小とも0となる。階数1の基底を長さ $c>0$ に変えれば同じ理由で両方 $-2\log c$ となる。
+$K=\mathbb Q(i)$ の標準計量の階数1自由格子 $O$ では、飽和非零部分格子は全体だけで、飽和真部分格子は零だけである。実際、$K$ 上の一次元空間の部分空間は零と全体だけであり、飽和格子はそれらと $O$ の共通部分である。
+
+基底 $1$ の長さは両埋め込みで1、Gram行列は $(1)$、指数は1なので [Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) は0。従って比較する傾きは両方とも $\mu(O)=0$ のみで、最大・最小とも0となる。
+
+階数1の基底を長さ $c>0$ に変えれば同じ理由で両方 $-2\log c$ となる。
 <!-- definition-example-end -->
 
 ここで古典的Harder–Narasimhan理論を入力とする。一般の数体上の任意の正階数Hermitian格子に [Harder–Narasimhan型フィルトレーション](../RHP18/index.md#def-rhp18-hn) が存在するという結果である。各半安定商の傾きをその階数だけ繰り返した列を $x_1\ge\cdots\ge x_r$ と書き、閾値 $a$ 以上の商まで含む段を $L_{\ge a}$ とする（該当なしなら零）。使う古典的性質は次である。
@@ -128,7 +149,7 @@ $$
 
 階数が同じため第1節の共体積表示で判別式の定数は相殺され、両辺を $-2/(nr)$ 倍すると単射の場合の主張を得る。
 
-一般の場合、像格子の飽和真部分格子 $P$ を取り、像の係数空間から $KP$ による商への射影を $\pi$ とする。$L_0=L\cap\ker(\pi B)$ は飽和で、商 $L/L_0$ は非零である。誘導写像 $\bar B$ はこの商の係数空間から像の商の係数空間への単射であり、格子を $B(L)/P$ へ全射する。
+一般の場合、像格子の飽和真部分格子 $P$ を取り、像格子が張る空間から $KP$ による商への射影を $\pi$ とする。$L_0=L\cap\ker(\pi B)$ は飽和で、商 $L/L_0$ は非零である。誘導写像 $\bar B$ はこの商が張る空間から像の商が張る空間への単射であり、格子を $B(L)/P$ へ全射する。
 
 [飽和完全列における次数の加法性](../RHP18/index.md#thm-rhp18-degree-additivity) と同じ商計量を使う。各複素素点では代表元を核に平行な成分と直交する成分に分解すると、直交成分が最小の長さを持つ。ここで $[x]$ は核による剰余類を表す。従って各素点で
 
@@ -153,7 +174,9 @@ $$
 
 [RHP17のGram二乗平均による像の次元評価](../RHP17/index.md#prop-rhp17-gram-second-moment) では全ての列を使った。今は各格子から低い傾きの方向を捨てるので、残った部分空間の像の直交補を評価する。
 
-有限非空添字集合 $I$、各正整数 $d_i$、全列数 $\Delta=\sum_{i\in I}d_i$ とする。複素行列 $A_i$ は標準内積を入れた $\mathbb C^{d_i}$ から共通の $\mathbb C^m$ への写像を表す。$X^*$ は共役転置、$I_k$ は $k$ 次の単位行列、$\operatorname{tr}$ は正方行列の対角成分の和（跡）を表す。Hilbert–Schmidtノルムの二乗は、[Bessel列の規格化Gram作用素](../RHP17/index.md#def-rhp17-normalized-bessel-gram) の導入と同じく
+有限非空添字集合 $I$、各正整数 $d_i$、全列数 $\Delta=\sum_{i\in I}d_i$ とする。複素行列 $A_i$ は標準内積を入れた $\mathbb C^{d_i}$ から共通の $\mathbb C^m$ への写像を表す。
+
+$X^*$ は共役転置、$I_k$ は $k$ 次の単位行列、$\operatorname{tr}$ は正方行列の対角成分の和（跡）を表す。Hilbert–Schmidtノルムの二乗は、[Bessel列の規格化Gram作用素](../RHP17/index.md#def-rhp17-normalized-bessel-gram) の導入と同じく
 
 $$
 \|X\|_{\mathrm{HS}}^2=\sum_{j,k}|X_{jk}|^2=\operatorname{tr}(X^*X)
@@ -475,7 +498,7 @@ $u=0$ の場合は $\varepsilon(\tau)=0$ と定義したので、その項の積
 
 ## 6. 素数の利得を平均の上界へ変える
 
-原資料の §13 では保型形式の格子を $R$ とし、その係数空間を $R_K=KR$ と書く。$\operatorname{Hom}_K(R_K,K)$ は $R_K$ から $K$ への $K$ 線形写像の空間である。その中で $R$ に対して整数環値を取る写像全体を代数的双対格子 $C=R^\vee$ とする。具体的には
+原資料の §13 では保型形式の格子を $R$ とし、その張る $K$ ベクトル空間を $R_K=KR$ と書く。$\operatorname{Hom}_K(R_K,K)$ は $R_K$ から $K$ への $K$ 線形写像の空間である。その中で $R$ に対して整数環値を取る写像全体を代数的双対格子 $C=R^\vee$ とする。具体的には
 
 $$
 R^\vee=\{\ell\in\operatorname{Hom}_K(R_K,K):\ell(R)\subset O\}
@@ -491,7 +514,22 @@ $$
 e=2e_0,\qquad \eta=5\sigma+3\sqrt{\delta'}
 $$
 
-と選べる。ここでは RHP17 の出力次元を本講の $m$ と読み替え、圧縮後の規格化行列を $A_i$ として重みを1に取る。同命題の仮定（非対角評価、対角評価、次元比較、全列数と制限割合）を全て引き継ぐ。特に $\sqrt{e_0}\le\sigma/2\le1/40$ なので $e=2e_0\le1/800\le1/4$、また $\eta\ge0$ であり、frame条件の誤差の範囲を満たす。さらに整数性、写像の高さ上界、$H\ge s+\mu_{\max}(R)$ が必要である。$s$ を階数加重平均そのもの、$u=\max_i(\mu_{\max}(N_i)-h_i)-s$ とすると $u\ge0$。 [frameによる平均傾き不等式](#thm-rhp19-mean-slope) の誤差は
+と選べる。ここでは RHP17 の出力次元を本講の $m$ と読み替え、圧縮後の規格化行列を $A_i$ として重みを1に取る。同命題の仮定（非対角評価、対角評価、次元比較、全列数と制限割合）を全て引き継ぐ。特に
+
+$$
+\sqrt{e_0}\le\sigma/2\le1/40,\qquad
+e=2e_0\le1/800\le1/4
+$$
+
+であり、$\eta\ge0$ と合わせてframe条件の誤差の範囲を満たす。
+
+さらに整数性、写像の高さ上界、$H\ge s+\mu_{\max}(R)$ が必要である。$s$ を階数加重平均そのものとし、
+
+$$
+u=\max_i(\mu_{\max}(N_i)-h_i)-s
+$$
+
+とすれば、最大傾きは全体の傾き以上なので $u\ge0$。[frameによる平均傾き不等式](#thm-rhp19-mean-slope) の誤差は
 
 $$
 E_3=\frac{4\Lambda(u,H)+(5\sigma+3\sqrt{\delta'}+4\sqrt{2e_0})H}{1-\delta}.
@@ -506,7 +544,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（整除性の平均利得の上界）**
 >
-> [frameによる平均傾き不等式](#thm-rhp19-mean-slope) の仮定を満たす $N_i=a_i^{-1}M_i$ を考える。各 $a_i$ は正整数、$M_i$ は自由な正階数Hermitian格子で、計量は共通の係数空間上で固定する。
+> [frameによる平均傾き不等式](#thm-rhp19-mean-slope) の仮定を満たす $N_i=a_i^{-1}M_i$ を考える。各 $a_i$ は正整数、$M_i$ は自由な正階数Hermitian格子で、計量は各 $N_i$ と $M_i$ が張る共通のベクトル空間上で固定する。
 >
 > $s$ を高さ補正後の階数加重平均とし、同定理の誤差を $E_3$ と書く。このとき
 
@@ -523,7 +561,18 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$M_i$ の自由基底を $d_i$ 本選ぶ。$a_i^{-1}M_i/M_i$ から $M_i/a_iM_i$ への写像を $[x]\mapsto[a_ix]$ とすると、代表元を変えても値は変わらず、逆写像は $[y]\mapsto[a_i^{-1}y]$ である。自由基底の座標を用いると後者は $(O/a_iO)^{d_i}$ に同型である。[整数基底の存在](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $O$ の加法群は $\mathbb Z^n$ だから、$O/a_iO$ の各整数座標は $a_i$ 通りであり、商全体の位数は $a_i^{nd_i}$ である。[Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) により
+$M_i$ の自由基底を $d_i$ 本選ぶ。剰余類の対応
+
+$$
+a_i^{-1}M_i/M_i\longrightarrow M_i/a_iM_i,
+\qquad [x]\longmapsto[a_ix]
+$$
+
+は代表元の選択によらず、逆写像は $[y]\mapsto[a_i^{-1}y]$ である。自由基底の座標を用いると後者は $(O/a_iO)^{d_i}$ に同型である。
+
+[整数基底の存在](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $O$ の加法群は $\mathbb Z^n$ だから、$O/a_iO$ の各整数座標は $a_i$ 通りであり、商全体の位数は $a_i^{nd_i}$ である。
+
+[Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) により
 
 $$
 \widehat{\deg}(N_i)-\widehat{\deg}(M_i)=nd_i\log a_i.
@@ -614,7 +663,7 @@ $0\le\tau<1$ なら1と3の二つ、$1\le\tau<3$ なら1の一つ、$\tau=3$ な
 <!-- solution-start -->
 $|x+y|^2\le2(|x|^2+|y|^2)$ で $x=y\ne0$ に等号。従って $h(B)=\log2$。
 
-核の係数空間は $(t,-t)$ の直線で、商は和 $x+y$ で $K$ と同一視できる。和1の代表元は $(1/2+t,1/2-t)$ であり、長さの二乗は
+核は $(t,-t)$ の直線で、商は和 $x+y$ で $K$ と同一視できる。和1の代表元は $(1/2+t,1/2-t)$ であり、長さの二乗は
 
 $$
 |1/2+t|^2+|1/2-t|^2=1/2+2|t|^2
