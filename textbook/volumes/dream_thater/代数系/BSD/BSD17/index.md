@@ -4,7 +4,11 @@
 
 [中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) は $E(K)$ の階数の下界を与えました。しかし階数の上界には、別の独立な点が存在しないことを調べる必要があります。[楕円曲線の有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) は点の群を含む有限係数のコホモロジー群です。そこで環類の導手を変えた点から、局所条件を制御できるコホモロジー類を多数作ります。
 
-以下、$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は基点付きモジュラー写像、$K=\mathbb Q(\sqrt d)$ は基本判別式 $d<-4$ の虚二次体で、[Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。従って単数は $\pm1$ だけです。$p$ は奇素数で $p\nmid Nd$。本講は係数 $E[p]$ に限定します。$p^k$ 版では以下の合同条件を $p^k$ に強める必要があります。
+以下、$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は基点付きモジュラー写像、$K=\mathbb Q(\sqrt d)$ は基本判別式 $d<-4$ の虚二次体で、[Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。
+
+従って単数は $\pm1$ だけです。$p$ は奇素数で $p\nmid Nd$。本講は係数 $E[p]$ に限定します。
+
+$p^k$ 版では以下の合同条件を $p^k$ に強める必要があります。
 
 ## 2. 補助素数の選択
 
@@ -35,7 +39,17 @@ $$
 です。和は17で、無限遠点を足すと18。よって $a_{17}=18-18=0$、$3\mid18$ も成立します。この例は補助素数の条件の確認であり、後述の大域的な固定点消滅条件まで保証するものではありません。
 <!-- definition-example-end -->
 
-[良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) によると、$E[p]$ 上の算術的Frobenius $F_\ell$ の特性多項式は $X^2-a_\ell X+\ell$ を $p$ で還元したものです。補助素数なら $X^2-1$ なので、Cayley–Hamiltonの恒等式から $F_\ell^2=1$ です。$p$ は奇数なので固有値 $1,-1$ は異なり、それぞれ一次元の固有空間があります。惰性素数上の $K$ の剰余体は $\mathbb F_{\ell^2}$ なので、その算術的Frobeniusは $F_\ell^2$。従って $E[p]$ は $K$ の $\ell$ 上の完備化で自明なGalois加群になります。ここでは良還元・$\ell\ne p$ による[非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) も使っています。
+[良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) によると、$E[p]$ 上の算術的Frobenius $F_\ell$ の特性多項式は次の多項式を $p$ で還元したものです。
+
+$$
+X^2-a_\ell X+\ell
+$$
+
+補助素数なら $X^2-1$ なので、Cayley–Hamiltonの恒等式から $F_\ell^2=1$ です。$p$ は奇数なので固有値 $1,-1$ は異なり、それぞれ一次元の固有空間があります。
+
+惰性素数上の $K$ の剰余体は $\mathbb F_{\ell^2}$ なので、その算術的Frobeniusは $F_\ell^2$。
+
+従って $E[p]$ は $K$ の $\ell$ 上の完備化で自明なGalois加群になります。ここでは良還元・$\ell\ne p$ による[非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) も使っています。
 
 ## 3. 環類体と点のトレース
 
@@ -46,9 +60,19 @@ $$
 \Gamma_\ell\simeq\mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times
 $$
 
-となります。理由は [環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) によって核が $(\mathcal O_K/n\mathcal O_K)^\times/(\mathbb Z/n\mathbb Z)^\times$ となり（単数 $\pm1$ は分母に既に入る）、中国剰余定理で素数ごとに分かれるからです。有限体の乗法群は巡回群で、商の位数は $(\ell^2-1)/(\ell-1)=\ell+1$。各因子を $\Gamma_n$ 内の部分群と見なします。
+となります。理由は [環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) によって核が
 
-[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) で得る導手 $n$ のCM点のモジュラー写像による像を $y_n\in E(H_n)$ とします。各導手で向きを整合的に選びます。$n=m\ell$、$\ell\nmid m$ なら $H_n/H_m$ の群は $\Gamma_\ell$。点は群法で加え、[楕円曲線点のトレース](../BSD14/index.md#def-bsd14-point-trace) を取ります。ここで必要な算術的入力は次の関係です。
+$$
+(\mathcal O_K/n\mathcal O_K)^\times/(\mathbb Z/n\mathbb Z)^\times
+$$
+
+となり（単数 $\pm1$ は分母に既に入る）、中国剰余定理で素数ごとに分かれるからです。有限体の乗法群は巡回群で、商の位数は $(\ell^2-1)/(\ell-1)=\ell+1$。
+
+各因子を $\Gamma_n$ 内の部分群と見なします。
+
+[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) で得る導手 $n$ のCM点のモジュラー写像による像を $y_n\in E(H_n)$ とします。各導手で向きを整合的に選びます。
+
+$n=m\ell$、$\ell\nmid m$ なら $H_n/H_m$ の群は $\Gamma_\ell$。点は群法で加え、[楕円曲線点のトレース](../BSD14/index.md#def-bsd14-point-trace) を取ります。ここで必要な算術的入力は次の関係です。
 
 <a id="thm-bsd17-norm"></a>
 
@@ -63,7 +87,11 @@ $$
 > を満たす。
 <!-- formal-statement-end -->
 
-Gross [1] Proposition 3.7 のノルム関係を使います。Hecke作用 $T_\ell$ の $\ell+1$ 個の同種写像の行き先は、$\ell$ が惰性で $\ell\nmid mN$ なら導手 $m\ell$ の点のGalois共役です。モジュラー写像を通じて $T_\ell$ は係数 $a_\ell$ の倍数写像になるため、点のトレースは $a_\ell y_m$ になります。このCM点の対応そのものは外部入力です。同じ命題は $\ell$ 上で $y_n$ の還元が $y_m$ の $\ell$ 乗Frobeniusによる像となる合同関係も与えます。本講の降下にはまずトレース関係だけを使います。
+Gross [1] Proposition 3.7 のノルム関係を使います。Hecke作用 $T_\ell$ の $\ell+1$ 個の同種写像の行き先は、$\ell$ が惰性で $\ell\nmid mN$ なら導手 $m\ell$ の点のGalois共役です。
+
+モジュラー写像を通じて $T_\ell$ は係数 $a_\ell$ の倍数写像になるため、点のトレースは $a_\ell y_m$ になります。このCM点の対応そのものは外部入力です。
+
+同じ命題は $\ell$ 上で $y_n$ の還元が $y_m$ の $\ell$ 乗Frobeniusによる像となる合同関係も与えます。本講の降下にはまずトレース関係だけを使います。
 
 ## 4. 群環の派生作用素
 
@@ -189,7 +217,9 @@ $$
 
 ## 6. Kummer写像と大域的な降下
 
-$E(H_n)[p]=0$ を追加仮定とします。これは大域的な条件で、補助素数の合同条件だけからは出ません。$p$ による割り算のずれを記録する [楕円曲線のKummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) を $\delta_F$ と書きます。$pQ=P$ なら $\delta_F([P])$ は $g\mapsto gQ-Q$ の類です。
+$E(H_n)[p]=0$ を追加仮定とします。これは大域的な条件で、補助素数の合同条件だけからは出ません。$p$ による割り算のずれを記録する [楕円曲線のKummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) を $\delta_F$ と書きます。
+
+$pQ=P$ なら $\delta_F([P])$ は $g\mapsto gQ-Q$ の類です。
 
 <a id="def-bsd17-class"></a>
 
@@ -220,7 +250,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$pQ=P_n$ とする。$g\in G_n$ の持ち上げを $\tilde g$ とすれば、共役作用で移された余サイクルは $h\mapsto h\tilde gQ-\tilde gQ$ です。これは $\tilde g P_n$ のKummer類を表します。従って [派生点の剰余類の不変性](#thm-bsd17-invariance) から $\delta_{H_n}([P_n])$ も不変です。
+$pQ=P_n$ とする。$g\in G_n$ の持ち上げを $\tilde g$ とすれば、共役作用で移された余サイクルは $h\mapsto h\tilde gQ-\tilde gQ$ です。これは $\tilde g P_n$ のKummer類を表します。
+
+従って [派生点の剰余類の不変性](#thm-bsd17-invariance) から $\delta_{H_n}([P_n])$ も不変です。
 
 [Hochschild–Serre五項完全列](../../GCO/GCO2/index.md#thm-gco2-five-term) の前半に $M=E[p]$、$G=\operatorname{Gal}(\overline K/K)$、核 $\operatorname{Gal}(\overline K/H_n)$ を入れると
 
@@ -239,12 +271,18 @@ $n=1$ では $P_1\in E(K)$。同じ $p$ 分点を使えば $\delta_K([P_1])$ の
 <!-- proof-end -->
 
 <!-- definition-example-start: def-bsd17-class -->
-**定義の確認**。例えば $n=1$ で $E(H_1)[p]=0$ とし、$P_1=pR$ ($R\in E(K)$) の場合、$Q=R$ と選ぶと全ての $g$ について $gQ-Q=0$。制限先が零で、同型による逆像は一意に零です。逆に $P_1\notin pE(K)$ なら [Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性から $\kappa_1\ne0$。無限位数でも $p$ で割り切れる場合はあるため、無限位数性と有限係数での非零性は別々に判定します。
+**定義の確認**。
+
+例えば $n=1$ で $E(H_1)[p]=0$ とし、$P_1=pR$ ($R\in E(K)$) の場合、$Q=R$ と選ぶと全ての $g$ について $gQ-Q=0$。
+
+制限先が零で、同型による逆像は一意に零です。逆に $P_1\notin pE(K)$ なら [Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性から $\kappa_1\ne0$。無限位数でも $p$ で割り切れる場合はあるため、無限位数性と有限係数での非零性は別々に判定します。
 <!-- definition-example-end -->
 
 ## 7. 局所制限：通常の素点と補助素点
 
-各有限素点 $v$ について完備化 $K_v$ を取り、$\operatorname{loc}_v$ を大域コホモロジー類の局所体への制限とします。通常のSelmer条件は局所Kummer写像の像です。良還元かつ剰余標数が $p$ と異なる場合、還元の核では $p$ 倍写像が可逆です。実際、滑らかな楕円曲線の原点近傍の形式パラメータ $t$ で $[p]t=pt+O(t^2)$、$p$ は局所整数環の単元なのでHenselの補題で一意に割れます。任意の剰余体上の点は滑らかさにより持ち上がります。
+各有限素点 $v$ について完備化 $K_v$ を取り、$\operatorname{loc}_v$ を大域コホモロジー類の局所体への制限とします。通常のSelmer条件は局所Kummer写像の像です。良還元かつ剰余標数が $p$ と異なる場合、還元の核では $p$ 倍写像が可逆です。
+
+実際、滑らかな楕円曲線の原点近傍の形式パラメータ $t$ で $[p]t=pt+O(t^2)$、$p$ は局所整数環の単元なのでHenselの補題で一意に割れます。任意の剰余体上の点は滑らかさにより持ち上がります。
 
 <a id="def-bsd17-local"></a>
 
@@ -260,10 +298,26 @@ $$
 > とする。
 <!-- formal-statement-end -->
 
-ここで $v$ は $\ell\nmid m=n/\ell$ のとき $H_m/K$ で完全分裂します。$\ell\mathcal O_K$ が導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ が有理整数なので環類体のArtin像が自明だからです。$H_n/H_m$ の $\ell$ 上の局所拡大は、類体論の単数因子 $\mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times$ が慣性群そのものになるため、次数 $\ell+1$ の完全分岐拡大です。さらに $H_n=H_mH_\ell$ です。実際、$\Gamma_n$ 内で $H_m,H_\ell$ を固定する部分群はそれぞれ $\Gamma_\ell,\prod_{r\mid m}\Gamma_r$ で、共通部分は自明です。$H_m$ の完備化は $K_v$ 自身なので $H_{n,w}/K_v$ は導手の他の素数に依存せず、$H_\ell$ の完備化で表せます。
+ここで $v$ は $\ell\nmid m=n/\ell$ のとき $H_m/K$ で完全分裂します。
+
+$\ell\mathcal O_K$ が導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ が有理整数なので環類体のArtin像が自明だからです。
+
+$H_n/H_m$ の $\ell$ 上の局所拡大は、類体論の単数因子
+
+$$
+\mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times
+$$
+
+が慣性群そのものになるため、次数 $\ell+1$ の完全分岐拡大です。さらに $H_n=H_mH_\ell$ です。
+
+実際、$\Gamma_n$ 内で $H_m,H_\ell$ を固定する部分群はそれぞれ $\Gamma_\ell,\prod_{r\mid m}\Gamma_r$ で、共通部分は自明です。
+
+$H_m$ の完備化は $K_v$ 自身なので $H_{n,w}/K_v$ は導手の他の素数に依存せず、$H_\ell$ の完備化で表せます。
 
 <!-- definition-example-start: def-bsd17-local -->
-**定義の確認**。この拡大の群は位数 $q=\ell+1$ の巡回群。第2節により係数 $M=E[p]$ 上の局所Galois作用は自明です。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) によりこの核は $\operatorname{Hom}(\mathbb Z/q\mathbb Z,M)$ と同型です。生成元を任意の $t\in M$ に送る準同型が存在する条件は $qt=0$。$p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意です。例えば $\ell=17,p=3$ では $q=18$ で $M\simeq(\mathbb Z/3\mathbb Z)^2$、核には9個の元があります。
+**定義の確認**。この拡大の群は位数 $q=\ell+1$ の巡回群。第2節により係数 $M=E[p]$ 上の局所Galois作用は自明です。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) によりこの核は $\operatorname{Hom}(\mathbb Z/q\mathbb Z,M)$ と同型です。生成元を任意の $t\in M$ に送る準同型が存在する条件は $qt=0$。
+
+$p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意です。例えば $\ell=17,p=3$ では $q=18$ で $M\simeq(\mathbb Z/3\mathbb Z)^2$、核には9個の元があります。
 <!-- definition-example-end -->
 
 <a id="thm-bsd17-local"></a>
@@ -284,11 +338,35 @@ $$
 <!-- proof-start -->
 ### 証明
 
-(1) $F=K_v,L=H_{n,w}$ と置きます。$L/F$ は非分岐なので最大非分岐拡大は共通、慣性群 $I_L=I_F$ です。$P_n$ は $E(L)$ の点で、剰余体の代数閉包上で $p$ 分点を選び、有限非分岐拡大に持ち上げられます。詳しくは $[p]$ が剰余標数と互いに素な次数の有限エタール写像であるため、剰余体で $p$ 分点を取ってHenselで持ち上げることができます。従って $\delta_L([P_n])$ の慣性群への制限は零です。$\kappa_n$ の $L$ への制限はこの類なので $I_F$ への制限も零です。
+(1) $F=K_v,L=H_{n,w}$ と置きます。$L/F$ は非分岐なので最大非分岐拡大は共通、慣性群 $I_L=I_F$ です。
 
-局所Kummer像が非分岐部分群と一致することを確認します。[良還元における非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) により $I_F$ は $M=E[p]$ に自明に作用します。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) から非分岐部分（[非分岐一次コホモロジー](../../GCO/GCO6/index.md#def-gco6-unramified)）は $H^1(\widehat{\mathbb Z},M)$。算術的Frobenius $F_v$ への余サイクルの値を取ると $M/(F_v-1)M$ と同型です。任意の値が連続な余サイクルを与える理由は、$F_v$ の作用の有限位数を $h$ とすれば $hp$ 回分の値の和が $p$ 倍となり零になるので、有限巡回商を通るからです。有限群上の自己準同型 $F_v-1$ に対し、余核と核の位数は等しく、非分岐部分の位数は $\#M^{F_v}$。
+$P_n$ は $E(L)$ の点で、剰余体の代数閉包上で $p$ 分点を選び、有限非分岐拡大に持ち上げられます。詳しくは $[p]$ が剰余標数と互いに素な次数の有限エタール写像であるため、剰余体で $p$ 分点を取ってHenselで持ち上げることができます。
 
-還元の核は $p$ 可除で、還元は全射なので $E(F)/pE(F)\simeq\widetilde E(k_v)/p\widetilde E(k_v)$。この有限群の位数は $\#\widetilde E(k_v)[p]=\#M^{F_v}$ です（良還元・$v\nmid p$ により $p$ 位数点の還元は同型）。[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射の像は既に非分岐部分に含まれ、位数が一致したので等しいです。
+従って $\delta_L([P_n])$ の慣性群への制限は零です。$\kappa_n$ の $L$ への制限はこの類なので $I_F$ への制限も零です。
+
+局所Kummer像が非分岐部分群と一致することを確認します。[良還元における非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) により $I_F$ は $M=E[p]$ に自明に作用します。
+
+[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) から非分岐部分（[非分岐一次コホモロジー](../../GCO/GCO6/index.md#def-gco6-unramified)）は $H^1(\widehat{\mathbb Z},M)$。算術的Frobenius $F_v$ への余サイクルの値を取ると
+
+$$
+H^1(\widehat{\mathbb Z},M)\simeq M/(F_v-1)M
+$$
+
+となります。
+
+任意の値が連続な余サイクルを与える理由は、$F_v$ の作用の有限位数を $h$ とすれば $hp$ 回分の値の和が $p$ 倍となり零になるので、有限巡回商を通るからです。
+
+有限群上の自己準同型 $F_v-1$ に対し、余核と核の位数は等しく、非分岐部分の位数は $\#M^{F_v}$。
+
+還元の核は $p$ 可除で、還元は全射なので
+
+$$
+E(F)/pE(F)\simeq\widetilde E(k_v)/p\widetilde E(k_v).
+$$
+
+この有限群の位数は $\#\widetilde E(k_v)[p]=\#M^{F_v}$ です（良還元・$v\nmid p$ により $p$ 位数点の還元は同型）。
+
+[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射の像は既に非分岐部分に含まれ、位数が一致したので等しいです。
 
 (2) $q=\ell+1$、$m=n/\ell$。$\Gamma_\ell$ は $w$ における慣性群なので、任意の点 $R$ の還元について $\overline{\sigma_\ell^iR}=\bar R$。群法と還元が可換であり、$G_n$ が可換であることから $P_n=D_\ell R$、$R=J_nD_m y_n$ と書けます。従って
 
@@ -297,12 +375,24 @@ $$
 =\frac{q(q-1)}2\bar R.
 $$
 
-$p\mid q$ かつ $p$ は奇数なので $q(q-1)/2$ は整数として $p$ で割れます。滑らかな還元写像で $\bar R$ を持ち上げる必要すらなく、$P_n-p\frac{q(q-1)}{2p}R$ が還元の核に入ります。この核は $p$ 倍で割れるので $P_n\in pE(L)$。局所Kummer類は零です。従って $\operatorname{loc}_v\kappa_n$ の $L$ への制限は零であり、[横断局所条件](#def-bsd17-local) に属します。
+$p\mid q$ かつ $p$ は奇数なので $q(q-1)/2$ は整数として $p$ で割れます。
+
+滑らかな還元写像で $\bar R$ を持ち上げる必要すらなく、点
+
+$$
+P_n-p\frac{q(q-1)}{2p}R
+$$
+
+が還元の核に入ります。この核は $p$ 倍で割れるので $P_n\in pE(L)$。局所Kummer類は零です。
+
+従って $\operatorname{loc}_v\kappa_n$ の $L$ への制限は零であり、[横断局所条件](#def-bsd17-local) に属します。
 
 (3) $K$ は虚二次体なので完備化は $\mathbb C$。絶対Galois群は自明で、その一次コホモロジーは零です。
 <!-- proof-end -->
 
-$v\mid pN$ では上の証明の $p$ 倍写像のエタール性または良還元性が使えません。この場合の局所Kummer条件は別途確認します。例えば悪還元素点ではNéron成分群の $p$ 部分が障害となり得ます。$v\mid p$ では形式群上の微分係数 $p$ が単元でなく、Henselによる割り算の論証は適用できません。これらを含む一般のKolyvaginの局所定理および階数制御はBSD18で扱います。また横断条件に属することだけでは $\kappa_n$ の非零性や、隣接する $\kappa_m$ との比較関係までは分かりません。
+$v\mid pN$ では上の証明の $p$ 倍写像のエタール性または良還元性が使えません。この場合の局所Kummer条件は別途確認します。例えば悪還元素点ではNéron成分群の $p$ 部分が障害となり得ます。$v\mid p$ では形式群上の微分係数 $p$ が単元でなく、Henselによる割り算の論証は適用できません。これらを含む一般のKolyvaginの局所定理および階数制御はBSD18で扱います。
+
+また横断条件に属することだけでは $\kappa_n$ の非零性や、隣接する $\kappa_m$ との比較関係までは分かりません。
 
 ## 8. 演習
 
@@ -358,7 +448,9 @@ $p=5,q=20,M=(\mathbb Z/5\mathbb Z)^2$ とする。自明作用の下で $\operat
 <!-- solution-start -->
 ### 詳細解答
 
-準同型は $1$ の像 $t$ で決まり、条件は $20t=0$。任意の $t$ は $5t=0$ なので条件を満たす。従って $t$ は $5^2=25$ 通りである。[横断局所条件の定義](#def-bsd17-local) の局所群の計算に対応する。
+準同型は $1$ の像 $t$ で決まり、条件は $20t=0$。任意の $t$ は $5t=0$ なので条件を満たす。
+
+従って $t$ は $5^2=25$ 通りである。[横断局所条件の定義](#def-bsd17-local) の局所群の計算に対応する。
 <!-- solution-end -->
 
 <a id="bsd17-b1"></a>
@@ -393,7 +485,9 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-自明作用なので余サイクル条件は $f(gh)=f(g)+f(h)$。余境界 $gm-m$ は常に零である。従って $H^1(C_p,M)=\operatorname{Hom}(C_p,M)$。生成元への像 $t$ は $pt=0$ を満たせばよく全ての $t\in\mathbb F_p$ が可能なので、群は $\mathbb F_p$ と同型である。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) ではこの群が制限写像の核として現れ得る。そのとき制限像が同じでも元が一意とは言えない。
+自明作用なので余サイクル条件は $f(gh)=f(g)+f(h)$。余境界 $gm-m$ は常に零である。従って $H^1(C_p,M)=\operatorname{Hom}(C_p,M)$。
+
+生成元への像 $t$ は $pt=0$ を満たせばよく全ての $t\in\mathbb F_p$ が可能なので、群は $\mathbb F_p$ と同型である。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) ではこの群が制限写像の核として現れ得る。そのとき制限像が同じでも元が一意とは言えない。
 <!-- solution-end -->
 
 <a id="bsd17-b3"></a>
@@ -417,7 +511,9 @@ $q=6,p=2$ の巡回群模型で係数和 $\sum_{i=1}^{q-1}i$ を求め、補助�
 <!-- solution-start -->
 ### 詳細解答
 
-$1+2+3+4+5=15$。$2\mid6$ だが $2\nmid15$ である。例えば還元群の位数2の元 $R$ に対して $15R=R\ne0$ で、2倍の点とは限らない（還元群を位数2の群とすれば2倍の像は零）。従って [局所制限定理](#thm-bsd17-local) (2) の係数和が $p$ で割れるという段階が成立しない。これは実曲線における非成立の主張ではなく、その証明機構の反例である。
+$1+2+3+4+5=15$。$2\mid6$ だが $2\nmid15$ である。例えば還元群の位数2の元 $R$ に対して $15R=R\ne0$ で、2倍の点とは限らない（還元群を位数2の群とすれば2倍の像は零）。
+
+従って [局所制限定理](#thm-bsd17-local) (2) の係数和が $p$ で割れるという段階が成立しない。これは実曲線における非成立の主張ではなく、その証明機構の反例である。
 <!-- solution-end -->
 
 <a id="bsd17-c1"></a>
@@ -448,7 +544,9 @@ $$
 =153\bar y_\ell=3(51\bar y_\ell).
 $$
 
-還元の核でも3倍で割れるので $P_\ell\in3E(H_{\ell,w})$。[局所制限定理](#thm-bsd17-local) (2) により $\operatorname{loc}_v\kappa_\ell$ は横断条件に属する。この条件は局所拡大への制限が零という意味であり、$\operatorname{loc}_v\kappa_\ell$ 自体の零も非零もまだ判定できない。$\kappa_1\ne0$ だけから階数上界やTate–Shafarevich群の有限性を結論することもできない。
+還元の核でも3倍で割れるので $P_\ell\in3E(H_{\ell,w})$。[局所制限定理](#thm-bsd17-local) (2) により $\operatorname{loc}_v\kappa_\ell$ は横断条件に属する。この条件は局所拡大への制限が零という意味であり、$\operatorname{loc}_v\kappa_\ell$ 自体の零も非零もまだ判定できない。
+
+$\kappa_1\ne0$ だけから階数上界やTate–Shafarevich群の有限性を結論することもできない。
 <!-- solution-end -->
 
 ## 9. 参考文献と次講への接続
