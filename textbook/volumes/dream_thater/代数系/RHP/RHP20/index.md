@@ -26,7 +26,7 @@ $$
 \|\xi\|_{H^\vee}=\sup_{u\ne0}\frac{|\xi(u)|}{\sqrt{H(u,u)}}
 $$
 
-で定める。$H$ の正規直交基底 $e_i$ で $u=\sum_i u_i e_i$ と書くと、$\xi(u)=\sum_i u_i\xi(e_i)$ である。Cauchy–Schwarzの不等式でこの絶対値は $\sqrt{\sum_i|u_i|^2}\sqrt{\sum_i|\xi(e_i)|^2}$ 以下。$\xi\ne0$ なら $u_i=\overline{\xi(e_i)}$ で等号になり、零汎関数でも両辺は0なので
+で定める。$H$ の正規直交基底 $e_i$ で $u=\sum_i u_i e_i$ と書くと、$\xi(u)=\sum_i u_i\xi(e_i)$ である。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)でこの絶対値は $\sqrt{\sum_i|u_i|^2}\sqrt{\sum_i|\xi(e_i)|^2}$ 以下。$\xi\ne0$ なら $u_i=\overline{\xi(e_i)}$ で等号になり、零汎関数でも両辺は0なので
 
 $$
 \|\xi\|_{H^\vee}^2=\sum_i|\xi(e_i)|^2.
@@ -377,7 +377,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-一変数で $z=re^{i\theta}$ とすると $z^a\overline{z^b}=r^{a+b}e^{i(a-b)\theta}$。角度積分は $a\ne b$ なら0、$a=b$ なら $2\pi$。後者で $t=r^2$ と変数変換する。$r>0$ で狭義増加、$dt/dr=2r$ なので置換積分により $dt=2r\,dr$ と書ける。まず有限区間で変換し、端点を0と無限大へ取ると
+一変数で $z=re^{i\theta}$ とすると $z^a\overline{z^b}=r^{a+b}e^{i(a-b)\theta}$。角度積分は $a\ne b$ なら0、$a=b$ なら $2\pi$。後者で $t=r^2$ と変数変換する。$r>0$ で狭義増加、$dt/dr=2r$ なので[置換積分](../../../基礎科目/RA/RA4/index.md#thm-ra4-substitution)により $dt=2r\,dr$ と書ける。まず有限区間で変換し、端点を0と無限大へ取ると
 
 $$
 2\int_0^\infty r^{2a+1}e^{-r^2}dr
@@ -418,7 +418,7 @@ $$
 
 ここで $C_0$ はパラメータに一様な正定数。階乗評価が与えるのは主項と各指数の対数程度の誤差であり、残りの誤差をこの形で抑えるには原稿の K3（積thetaの規格化と平行移動の係数）、K4（次節の平均ノルム）、K5（格子類と重みの計数）が要る。
 
-例えば $q$ 個のブロック $B_i$ の各作用素ノルムが $C$ 以下なら、直和からの和写像について三角不等式とCauchy–Schwarzの不等式から
+例えば $q$ 個のブロック $B_i$ の各作用素ノルムが $C$ 以下なら、直和からの和写像について三角不等式と[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 \left\|\sum_{i=1}^q B_i x_i\right\|
