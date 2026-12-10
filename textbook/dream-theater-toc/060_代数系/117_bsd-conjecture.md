@@ -18,3 +18,4 @@
 15. [BSD15 Rankin L関数と二次捻り・導関数の因子分解](textbook/volumes/dream_thater/代数系/BSD/BSD15/index.md)
 16. [BSD16 Gross–Zagier公式：規格化・外部定理・適用](textbook/volumes/dream_thater/代数系/BSD/BSD16/index.md)
 17. [BSD17 Kolyvagin類：補助素数・派生作用素・局所制限](textbook/volumes/dream_thater/代数系/BSD/BSD17/index.md)
+18. [BSD18 Euler系の関係式・Selmer階数制御・有限性への論理](textbook/volumes/dream_thater/代数系/BSD/BSD18/index.md)

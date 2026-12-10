@@ -19,3 +19,4 @@
 16. [RHP16 Bessel–Poincaré級数と周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP16/index.md)
 17. [RHP17 ほぼ直交性と次元評価](textbook/volumes/dream_thater/代数系/RHP/RHP17/index.md)
 18. [RHP18 Hermitian格子のArakelov次数と傾き](textbook/volumes/dream_thater/代数系/RHP/RHP18/index.md)
+19. [RHP19 平均傾き不等式と素数の利得](textbook/volumes/dream_thater/代数系/RHP/RHP19/index.md)

@@ -1,0 +1,39 @@
+chapter: BSD18
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD17, BSD10]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd18-isolation
+    name: "単一素点の直交制約"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.gco6-image]
+  - id: elliptic-curve.bsd18-dimension
+    name: "有限Selmer次元による階数制御"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.iwa18-selmer-exact, elliptic-curve.bsd10-primary]
+  - id: elliptic-curve.bsd18-modp
+    name: "Kolyvaginの一段Selmer制御"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Kolyvaginの一段Selmer制御：引用）"]
+    requires: [elliptic-curve.bsd17-local-result, elliptic-curve.bsd18-isolation, number-theory.gco7-comparison]
+  - id: elliptic-curve.bsd18-kolyvagin
+    name: "Kolyvaginの階数一・有限性定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Kolyvaginの階数一・有限性定理：引用）"]
+    requires: [elliptic-curve.bsd17-class, elliptic-curve.bsd10-primary, elliptic-curve.bsd13-ring-class]
+  - id: elliptic-curve.bsd18-index
+    name: "Heegner点指数による素数成分の上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Heegner点指数による素数成分の上界：引用）"]
+    requires: [elliptic-curve.bsd18-kolyvagin, elliptic-curve.bsd10-primary]
+  - id: elliptic-curve.bsd18-length
+    name: "Selmer長さから素数成分への移行"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.iwa18-selmer-exact, elliptic-curve.bsd10-stabilization]
