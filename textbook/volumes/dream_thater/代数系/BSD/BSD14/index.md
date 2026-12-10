@@ -165,7 +165,7 @@ $K$ は虚二次体なので複素共役 $\iota$ は $K$ の非自明な $\mathb
 
 複素格子では $A=\mathbb C/\Lambda$、$A/C=\mathbb C/\Lambda'$ として
 
-$
+$$
 \Lambda\subset\Lambda',\qquad N\Lambda'\subset\Lambda
 $$
 
