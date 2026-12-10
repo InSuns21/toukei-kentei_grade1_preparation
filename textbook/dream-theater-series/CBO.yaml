@@ -9,7 +9,7 @@ chapters:
   - { id: CBO3, path: textbook/volumes/dream_thater/幾何系/CBO/CBO3, status: completed, title: "単連結h-cobordismの相対鎖複体・acyclic性" }
   - { id: CBO4, path: textbook/volumes/dream_thater/幾何系/CBO/CBO4, status: completed, title: "低指数ハンドルの消去・連結性の制御" }
   - { id: CBO5, path: textbook/volumes/dream_thater/幾何系/CBO/CBO5, status: completed, title: "交叉行列を単位行列へ：整数基本変形とhandle slide" }
-  - { id: CBO6, path: textbook/volumes/dream_thater/幾何系/CBO/CBO6, status: planned, title: "Whitney trickで代数的交叉を幾何的交叉にする条件" }
+  - { id: CBO6, path: textbook/volumes/dream_thater/幾何系/CBO/CBO6, status: completed, title: "Whitney trickで代数的交叉を幾何的交叉にする条件" }
   - { id: CBO7, path: textbook/volumes/dream_thater/幾何系/CBO/CBO7, status: planned, title: "相殺の実行とSmaleのh-cobordism定理（Wの次元6以上）" }
   - { id: CBO8, path: textbook/volumes/dream_thater/幾何系/CBO/CBO8, status: planned, title: "非単連結の場合：群環の交叉係数と基点の道" }
   - { id: CBO9, path: textbook/volumes/dream_thater/幾何系/CBO/CBO9, status: planned, title: "Whitehead torsion・K1・Wh群と計算例" }
