@@ -19,7 +19,7 @@
 
 $$
 G_n:\{0,1\}^n\longrightarrow\{0,1\}^{\ell(n)}.
-$
+$$
 
 > $\ell(n)$ は多項式で抑えられるとする。任意の確率的多項式時間（PPT）の判定者 $D$ に対し、生成側と独立な内部乱数を使うとき、
 
@@ -27,7 +27,7 @@ $$
 \operatorname{Adv}_{G,D}(n)=
 \left|\Pr(D(1^n,G_n(U_n))=1)
 -\Pr(D(1^n,U_{\ell(n)})=1)\right|
-$
+$$
 
 > が [無視できる関数](../MCR4/index.md#def-mcr4-negligible) であれば、$G$ を暗号学的擬似乱数生成器（PRG）と呼ぶ。長さの増加 $\ell(n)-n$ を伸長量とする。
 <!-- formal-statement-end -->
@@ -53,7 +53,7 @@ $
 
 $$
 \Delta(G(U_n),U_L)\ge 1-2^{n-L}
-$
+$$
 
 > である。$G$ が単射なら等号が成立する。
 <!-- formal-statement-end -->
@@ -65,7 +65,7 @@ $
 <!-- proof-start -->
 ### 証明
 
-$S=G(\{0,1\}^n)$ とします。$P,Q$ をそれぞれ $G(U_n),U_L$ の点確率とすれば、[統計距離](../MCR3/index.md#def-mcr3-statistical-distance)（全変動距離）の定義から
+$S=G(\{0,1\}^n)$ とします。$P,Q$ をそれぞれ $G(U_n),U_L$ の点確率とすれば、[統計距離](../MCR3/index.md#def-mcr3-statistical-distance)（全変動距離）の定義から、次の式を得ます。
 
 $$
 \Delta(P,Q)=\frac12\sum_{y\in\{0,1\}^L}|P(y)-Q(y)|.
@@ -128,7 +128,7 @@ $$
 
 $$
 G_n(s)=f_n(s)\Vert h_n(s)
-$
+$$
 
 > は伸長量1の暗号学的擬似乱数生成器である。
 <!-- formal-statement-end -->
@@ -200,7 +200,7 @@ $$
 
 $$
 E_{n,t}(S_0)=B_1\Vert\cdots\Vert B_t\Vert S_t
-$
+$$
 
 > は伸長量 $t(n)$ の暗号学的擬似乱数生成器である。任意の PPT 判定者 $D$ について、$M$ を $t(n)$ 以上の最小の2の累乗とすると、ある一つの PPT 判定者 $D'$ が存在し、
 
@@ -208,7 +208,7 @@ $$
 \operatorname{Adv}_{E,D}(n)
 =M\operatorname{Adv}_{G,D'}(n),\qquad
 t(n)\le M<2t(n)
-$
+$$
 
 > が成り立つ。
 <!-- formal-statement-end -->
