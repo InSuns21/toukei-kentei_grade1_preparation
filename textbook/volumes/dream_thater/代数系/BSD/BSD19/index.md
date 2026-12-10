@@ -14,7 +14,11 @@ $$
 
 ## 2. 必要な二次捻りを選ぶ
 
-奇負基本判別式 $D<-4$ を取り、$K=\mathbb Q(\sqrt D)$ とします。この場合 $D$ は平方因子を持たない整数です。[二次捻り](../BSD15/index.md#def-bsd15-quadratic-twist) を $E^{(D)}$、[二次体の分解文字](../BSD15/index.md#def-bsd15-splitting-character) を $\chi_D$ と書きます。$N$ の全素因数が $K$ で分裂する [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を課します。特に $\gcd(N,|D|)=1$ です。
+奇負基本判別式 $D<-4$ を取り、$K=\mathbb Q(\sqrt D)$ とします。この場合 $D$ は平方因子を持たない整数です。
+
+[二次捻り](../BSD15/index.md#def-bsd15-quadratic-twist) を $E^{(D)}$、[二次体の分解文字](../BSD15/index.md#def-bsd15-splitting-character) を $\chi_D$ と書きます。
+
+$N$ の全素因数が $K$ で分裂する [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を課します。従って $D$ と $N$ は互いに素です。
 
 [互いに素な二次捻りの導手と符号](../BSD15/index.md#thm-bsd15-twist-sign) から、捻りの符号は
 
@@ -408,7 +412,25 @@ $$
 L'(E/K,1)=L'(E,1)L(E^{(D)},1)\ne0.
 $$
 
-[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により同種な最適曲線 $E_0$ と写像 $u:E_0\to E$ を選びます。同種写像は有理Tate加群で同型を与えるので $L'(E_0/K,1)=L'(E/K,1)\ne0$。奇判別式とHeegner仮定のもとで [中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) を適用すれば $P_0$ は無限位数です。$P_K=u(P_0)$ に $nP_K=O$ と仮定すると $nP_0\in\ker u$。核の位数を $m$ として $mnP_0=O$ となる矛盾から $P_K$ は無限位数です。[Kolyvaginの階数一・有限性定理](../BSD18/index.md#thm-bsd18-kolyvagin) から $\dim V=1$、$\#X_K<\infty$。
+[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により同種な最適曲線 $E_0$ と写像 $u:E_0\to E$ を選びます。同種写像は有理Tate加群で同型を与えるので
+
+$$
+L'(E_0/K,1)=L'(E/K,1)\ne0.
+$$
+
+奇判別式とHeegner仮定のもとで [中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) を適用すれば $P_0$ は無限位数です。
+
+$P_K=u(P_0)$ に対して正整数 $n$ が $nP_K=O$ を満たすと仮定します。このとき $nP_0\in\ker u$ です。核の位数を $m$ とすれば
+
+$$
+mnP_0=O
+$$
+
+となり矛盾します。従って $P_K$ は無限位数です。[Kolyvaginの階数一・有限性定理](../BSD18/index.md#thm-bsd18-kolyvagin) から
+
+$$
+\dim V=1,\qquad \#X_K<\infty.
+$$
 
 [Heegnerトレースの複素共役公式](../BSD14/index.md#thm-bsd14-trace-sign) の右辺の有限位数項を有理係数化で消すと $\iota(P_K\otimes1)=P_K\otimes1$。非零の固定元が全次元1を占めるので、[二次体上の階数の符号分解](#thm-bsd19-rank-splitting) により $\operatorname{rank}E(\mathbb Q)=1$ です。
 
