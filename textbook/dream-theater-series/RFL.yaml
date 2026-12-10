@@ -13,7 +13,7 @@ chapters:
   - { id: RFL7, path: textbook/volumes/dream_thater/幾何系/RFL/RFL7, status: completed, title: "スカラー最大値原理・曲率下限" }
   - { id: RFL8, path: textbook/volumes/dream_thater/幾何系/RFL/RFL8, status: completed, title: "テンソル最大値原理・不変凸錐" }
   - { id: RFL9, path: textbook/volumes/dream_thater/幾何系/RFL/RFL9, status: completed, title: "3次元曲率作用素とHamilton–Ivey pinching I" }
-  - { id: RFL10, path: textbook/volumes/dream_thater/幾何系/RFL/RFL10, status: planned, title: "Hamilton–Ivey pinching II：ODE barrier・例外領域" }
+  - { id: RFL10, path: textbook/volumes/dream_thater/幾何系/RFL/RFL10, status: completed, title: "Hamilton–Ivey pinching II：ODE barrier・例外領域" }
   - { id: RFL11, path: textbook/volumes/dream_thater/幾何系/RFL/RFL11, status: planned, title: "Shi導関数評価 I：局所化とBernstein法" }
   - { id: RFL12, path: textbook/volumes/dream_thater/幾何系/RFL/RFL12, status: planned, title: "Shi導関数評価 II：高階帰納・完全性" }
   - { id: RFL13, path: textbook/volumes/dream_thater/幾何系/RFL/RFL13, status: planned, title: "延長条件と有限時間特異点・point picking" }
