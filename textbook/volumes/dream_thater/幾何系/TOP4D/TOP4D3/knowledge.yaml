@@ -1,0 +1,31 @@
+chapter: TOP4D3
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D2, GBG29, CYG1-05, CYC10]
+forward_references: [mors.handle]
+concepts:
+  - id: top4d.wu-degree-two
+    name: "Wu公式の次数2の形"
+    kind: theorem
+    introduction: formal
+    requires: [gauge.second-stiefel-whitney-class, atop.four-dimensional-intersection-form]
+  - id: top4d.integral-mod-two-reduction
+    name: "単連結4次元多様体の係数還元"
+    kind: proposition
+    introduction: formal
+    requires: [atop.poincare-duality, atop.cohomology-universal-coefficient]
+  - id: top4d.spin-even-form
+    name: "単連結閉4次元多様体のスピン条件と偶形式"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.wu-degree-two, top4d.integral-mod-two-reduction, top4d.form-parity, gauge.spin-existence-obstruction]
+  - id: top4d.kirby-siebenmann-invariant
+    name: "Kirby–Siebenmann不変量"
+    kind: definition
+    introduction: formal
+    requires: [atop.poincare-duality]
+  - id: top4d.spin-ks-signature
+    name: "位相スピン4多様体のKSと符号数"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.kirby-siebenmann-invariant, top4d.manifold-signature, gauge.second-stiefel-whitney-class]
