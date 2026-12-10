@@ -30,7 +30,7 @@ concepts:
     introduction: formal
     requires: [rh-proof-study.gram-compression, rh-proof-study.gram-second-moment]
   - id: rh-proof-study.bessel-pair-bound
-    name: "主行とループ誤差の二乗和評価"
+    name: "主行と閉路型誤差の二乗和評価"
     kind: proposition
     introduction: formal
     requires: []

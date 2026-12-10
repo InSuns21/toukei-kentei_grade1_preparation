@@ -17,7 +17,7 @@ theorems:
   - { id: RHP17-PROP-02, name: "Gram二乗平均による像の次元評価" }
   - { id: RHP17-LEM-03, name: "等長埋め込みによるGram圧縮" }
   - { id: RHP17-PROP-04, name: "ほぼ直交性からの二乗平均評価" }
-  - { id: RHP17-PROP-05, name: "主行とループ誤差の二乗和評価" }
+  - { id: RHP17-PROP-05, name: "主行と閉路型誤差の二乗和評価" }
   - { id: RHP17-PROP-06, name: "ほぼ直交性の誤差の合成" }
   - { id: RHP17-PROP-07, name: "pre-traceによる重複度誤差の還元" }
   - { id: RHP17-PROP-08, name: "ラベル重みから行の次元割合への移行" }
