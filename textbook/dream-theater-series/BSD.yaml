@@ -75,7 +75,7 @@ chapters:
     title: "Kolyvagin類：補助素数・派生作用素・局所制限"
   - id: BSD18
     path: textbook/volumes/dream_thater/代数系/BSD/BSD18
-    status: planned
+    status: completed
     title: "Euler系の関係式・Selmer階数制御・有限性への論理"
   - id: BSD19
     path: textbook/volumes/dream_thater/代数系/BSD/BSD19
