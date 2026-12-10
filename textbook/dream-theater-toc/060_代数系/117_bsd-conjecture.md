@@ -14,3 +14,4 @@
 11. [BSD11 completed L関数・関数等式・root number・解析的階数](textbook/volumes/dream_thater/代数系/BSD/BSD11/index.md)
 12. [BSD12 モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数](textbook/volumes/dream_thater/代数系/BSD/BSD12/index.md)
 13. [BSD13 CM点・環類体・Heegner仮定とCM reciprocity](textbook/volumes/dream_thater/代数系/BSD/BSD13/index.md)
+14. [BSD14 Heegner点のtrace・高さ・非零条件](textbook/volumes/dream_thater/代数系/BSD/BSD14/index.md)
