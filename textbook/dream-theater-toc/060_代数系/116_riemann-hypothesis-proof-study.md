@@ -17,3 +17,4 @@
 14. [RHP14 非退化性の三つの評価機構](textbook/volumes/dream_thater/代数系/RHP/RHP14/index.md)
 15. [RHP15 Hecke損失と格子の余長](textbook/volumes/dream_thater/代数系/RHP/RHP15/index.md)
 16. [RHP16 Bessel–Poincaré級数と周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP16/index.md)
+17. [RHP17 ほぼ直交性と次元評価](textbook/volumes/dream_thater/代数系/RHP/RHP17/index.md)
