@@ -1,0 +1,31 @@
+chapter: RFL12
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL11]
+forward_references: []
+concepts:
+  - id: ricci-flow.higher-derivative-evolution
+    name: 高階曲率微分の発展不等式
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.first-derivative-evolution, ricci-flow.moving-curvature]
+  - id: ricci-flow.higher-bernstein-product
+    name: 高階 Bernstein 積の不等式
+    kind: lemma
+    introduction: formal
+    requires: [ricci-flow.higher-derivative-evolution]
+  - id: ricci-flow.compact-moving-balls
+    name: 完備な計量族の動く距離球のコンパクト包含
+    kind: lemma
+    introduction: formal
+    requires: [geometry.hopf-rinow-theorem]
+  - id: ricci-flow.shi-local-higher
+    name: Shi の高階局所導関数評価
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.higher-bernstein-product, ricci-flow.compact-moving-balls, ricci-flow.local-estimate-cutoff, ricci-flow.distance-upper-support]
+  - id: ricci-flow.shi-global-higher
+    name: Shi の高階大域導関数評価
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.shi-local-higher]

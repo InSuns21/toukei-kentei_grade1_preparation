@@ -8,13 +8,13 @@ Ricci フローでも曲率の発展式に拡散が含まれます。曲率が�
 
 以下、$M$ は滑らかな連結な閉 $n$ 次元多様体（コンパクトかつ境界なし、$n\ge2$）、$g(t)$ は $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ です。
 
-[RFL3 の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の4共変テンソル $P$ をここでは $\mathrm{Rm}$ と書きます。成分の符号・順序は $P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ です。Ricci 曲率を $H$ とします。
+[RFL3 の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の4共変テンソル $P$ をここでは $\mathrm{Rm}$ と書きます。成分の符号・順序は $P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ です。[Ricci 曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従って、その縮約を $H$ と書きます。すなわち $H_{jl}=g^{ik}P_{ijkl}$ です。
 
-固定座標の逆計量は $g^{ij}$ と書き、添字を一つ上げた成分は $H_i{}^b=g^{ba}H_{ia}$ です。繰り返す上下の添字は縮約します。
+固定座標の逆計量は $g^{ij}$ と書き、添字を一つ上げた成分は $H_i{}^b=g^{ba}H_{ia}$ です。添字は $1,\ldots,n$ を走り、繰り返す上下の添字は縮約します。固定座標で $\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間偏微分、$\nabla_i$ は第 $i$ 方向の共変微分です。正規直交枠での時間微分は第2節の $D_t$ と区別します。
 
 すべてのノルムはその時刻の正規直交基底における全成分の二乗和の平方根です。特に第二外積空間上の行列のノルムではなく、4共変テンソルのノルムを使います。
 
-$\nabla$ はその時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。
+$\nabla$ はその時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。第一微分で増えた微分方向の添字も接続で微分するので、テンソルに対しても定義できます。
 
 関数の [Riemann 勾配](../../GEO/GEO12/index.md#def-geo12-gradient) は計量で微分をベクトルに直したもの、[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) は入力添字を一つ増やす演算です。$\langle\cdot,\cdot\rangle$ は計量による内積を表します。次の非負関数を用います。
 
@@ -55,7 +55,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$m$ 共変テンソル $B$ の動く正規直交枠における時間微分を $D_t B$ と書きます。固定座標では、枠の輸送方程式を各入力に適用して
+$m$ 共変テンソル $B$ の動く正規直交枠における成分の時間微分を $D_t B$ と書きます。[正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) では $de_i/dt=H^\sharp e_i$（$H^\sharp$ は $H$ の一添字を計量で上げた線形作用素）です。$B(e_{i_1},\ldots,e_{i_m})$ を時間微分すると、固定入力での微分と各入力の微分が一項ずつ生じます。これを固定座標成分に戻せば
 
 $$
 (D_tB)_{i_1\cdots i_m}
@@ -83,14 +83,14 @@ $$
 
 ノルムの式へ $B=\mathrm{Rm}$ を代入し内積を評価すれば第一不等式です。
 
-一次導関数について時間微分の交換を確認します。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で [テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を時間微分すると
+一次導関数について時間微分の交換を確認します。[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) は固定座標で $\nabla_{\partial_i}\partial_j=\Gamma^b_{ij}\partial_b$ を満たす成分です。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で [テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を使います。ここで $I=(i_1,\ldots,i_m)$、$I(s:b)$ は $s$ 番目だけを $b$ に変えた組です。座標表示を時間微分すると
 
 $$
 \partial_t(\nabla_i B)_I
 =\nabla_i(\partial_tB)_I-\sum_s A^b_{i i_s}B_{I(s:b)}.
 $$
 
-ここで $I=(i_1,\ldots,i_m)$、$I(s:b)$ は $s$ 番目だけを $b$ に変えた組です。空間微分の添字 $i$ も動く枠の入力であることに注意して $D_t$ の式を適用します。$\nabla_i(D_tB)$ では $H$ 自身にも微分が作用するので、差を取ると
+空間微分の添字 $i$ も動く枠の入力であることに注意して $D_t$ の式を適用します。$\nabla_i(D_tB)$ では $H$ 自身にも微分が作用するので、差を取ると
 
 $$
 \begin{aligned}
@@ -213,13 +213,19 @@ $$
 <!-- definition-example-start: def-rfl11-local-cutoff -->
 **定義の確認**
 
-例えば静止した Euclid 空間の一区間 $|x|\le1$ で $\phi=(1-x^2)^4$、外で0とすると空間二階まで連続であり、内側では
+例えば静止した1次元 Euclid 空間で $|x|\le1$ なら $\phi=(1-x^2)^4$、外で0とします。ここでプライムは $x$ による常微分です。標準計量 $dx^2$ では勾配の成分は $\phi'$、Laplace 作用素は $\phi''$ なので、定義の二つの微分条件を通常の微分で判定できます。内側では $\phi'=-8x(1-x^2)^3$ であり、
 
 $$
 |\phi'|^2/\phi=64x^2(1-x^2)^2\le64.
 $$
 
-また $\phi''=-8(1-x^2)^3+48x^2(1-x^2)^2$ なので $-\phi''\le8$。値は0以上1以下であり、関数自体を下側支持関数に選べます。時間微分は0です。従って $D=64$ が使えます。
+さらに積の微分により
+
+$$
+\phi''=-8(1-x^2)^3+48x^2(1-x^2)^2.
+$$
+
+$x=\pm1$ では値・一階・二階微分がすべて0となり、外側の零関数と接続しても二階連続微分可能です。$0\le1-x^2\le1$ なので値は0以上1以下。関数自体を下側支持関数に選べば接点での等号も満たします。時間に依存しないため $L\phi=-\phi''\le8$ です。商の評価は $\phi>0$、つまり $|x|<1$ だけで必要であり、従って両条件を $D=64$ で満たします。
 <!-- definition-example-end -->
 
 この例は中心で1ですが、次節では小さい球全体で1となるものを作ります。
@@ -300,7 +306,7 @@ $$
 
 最大値が正なら接点 $(q,\tau)$ は $\tau>0$、$\phi>0$、$F>0$ を満たします。下側の滑らかな関数 $\phi_{\mathrm{loc}}$ を選ぶと $J_{\mathrm{loc}}=t\phi_{\mathrm{loc}}F$ は近傍で $J$ 以下、接点で等しいので同じ点で局所最大です。以下の式はこの接点で評価し、$\phi_{\mathrm{loc}}$ を $\phi$ と略記します。
 
-空間勾配が0なので $\phi\nabla F=-F\nabla\phi$。時間微分は左からの差分が非負であり、空間 Laplace 作用素は非正です。[時間依存計量上のスカラー最大値原理](../RFL7/index.md#thm-rfl7-scalar-maximum) の証明と同じ点での符号判定から
+空間勾配が0なので $\phi\nabla F=-F\nabla\phi$。時間微分は空間点 $q$ を固定して取ります。$\tau<s$ なら時間方向の微分は0、$\tau=s$ なら左からの差商が非負です。空間方向の二階共変微分は最大点で任意の方向の二次形式が非正なので、その計量によるトレースである Laplace 作用素は非正です。[時間依存計量上のスカラー最大値原理](../RFL7/index.md#thm-rfl7-scalar-maximum) の証明と同じ点での符号判定から
 
 $$
 \begin{aligned}
@@ -311,7 +317,14 @@ $$
 \end{aligned}
 $$
 
-最後の係数3は $L\phi\le D$ と交差項 $2\tau F|\nabla\phi|^2/\phi\le2\tau DF$ の和です。補題を代入して正の $\tau\phi$ を掛ければ
+最後の係数3は $L\phi\le D$ と交差項 $2\tau F|\nabla\phi|^2/\phi\le2\tau DF$ の和です。[局所 Bernstein 積の不等式](#lem-rfl11-bernstein-product) を代入すると
+
+$$
+0\le\phi F+c_nK\tau\phi F+3\tau DF
+-\frac{\tau\phi F^2}{(a+1)^2K^4}.
+$$
+
+ここで正の $\tau\phi$ を掛け、$J=\tau\phi F$ を使えば
 
 $$
 0\le J(\phi+c_nK\tau\phi+3D\tau)
@@ -331,7 +344,7 @@ $$
 
 ## 5. 動く距離球上で切り落とし関数を作る
 
-$g(t)$ の距離を $d_t$ と書きます。中心 $p$ を固定し、半径 $r>0$ の開球を各時刻の距離で作ります。曲率上界はすべての時刻についてこの球の内部だけで成立すれば十分です。
+$g(t)$ の [Riemann 距離](../../GEO/GEO12/index.md#def-geo12-distance) を $d_t$ と書きます。中心 $p$ を固定し、半径 $r>0$ の開球を各時刻の距離で作ります。曲率上界はすべての時刻についてこの球の内部だけで成立すれば十分です。
 
 [切断点集合の外での距離の滑らかさ](../../RCG/RCG2/index.md#thm-rcg2-distance-regularity) で学んだように、距離は最短測地線が複数ある点などで滑らかでなくなることがあります。ここで必要なのは距離関数の全域での二階微分ではなく、距離に上から接する滑らかな関数です。距離を減少する切り落とし関数に代入するので、上側の距離評価は下側の切り落とし関数を作ります。
 
@@ -340,9 +353,7 @@ $g(t)$ の距離を $d_t$ と書きます。中心 $p$ を固定し、半径 $r>
 <!-- formal-statement-start -->
 > **補題（動く距離の滑らかな上側評価）**
 >
-> 連結な閉多様体上の滑らかな Ricci フローで、時刻 $t_0$ の中心 $p$ から点 $q$ までの距離を $\ell>0$ とする。その時刻に一本の最短
-
-測地線に沿って曲率の計量ノルムが $K\ge0$ 以下とする。
+> 連結な閉多様体上の滑らかな Ricci フローで、時刻 $t_0$ の中心 $p$ から点 $q$ までの距離を $\ell>0$ とする。その時刻に一本の最短測地線に沿って曲率の計量ノルムが $K\ge0$ 以下とする。
 >
 > 時刻 $t$ の距離を $d_t$ と書く。近傍で $d_t(p,x)$ 以上、$(q,t_0)$ で等しい滑らかな関数 $\rho(x,t)$ が存在し、その点で
 
@@ -367,7 +378,7 @@ $$
 
 連結な閉多様体は完備であり、[Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により最短測地線が存在します。
 
-時刻 $t_0$ の単位速度最短測地線 $\gamma:[0,\ell]\to M$ を選びます。
+時刻 $t_0$ の単位速度最短測地線 $\gamma:[0,\ell]\to M$ を選びます。以下で $\gamma'(b)=d\gamma/db$ は曲線パラメータ $b$ による速度で、フロー時刻 $t$ の微分とは異なります。
 
 $q$ で $\gamma'$ を第一ベクトルとする正規直交基底 $e_i$ を取り、添字 $i$ は1から $n$ を走るとします。
 
@@ -403,15 +414,21 @@ $$
 =-\int_0^\ell H(\gamma',\gamma')\,db.
 $$
 
-$|\mathrm{Rm}|\le K$ から各単位接平面の断面曲率の絶対値は $K$ 以下なので $|H(\gamma',\gamma')|\le(n-1)K\le nK$。$\rho=\ell$ で $\partial_t\rho=(\ell/\rho)\partial_t\mathcal E$ ですから $\partial_t\rho\ge-nK\ell$ です。
+[断面曲率の定義](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) では直交単位ベクトル $U,V$ の張る平面の曲率は $g(R(U,V)V,U)$ です。この値はその枠での曲率テンソルの一成分なので絶対値は $K$ 以下です。$E_1=\gamma'$ と [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) から
 
-空間方向 $z_i$ に関する変分ベクトル場は $V_i(b)=(b/\ell)E_i(b)$。 [エネルギーの第一変分公式](../../GEO/GEO17/index.md#thm-geo17-first-variation-energy) の境界項は始点で0、終点で $\langle e_i,\gamma'(\ell)\rangle$、内部項は測地線なので0です。
+$$
+H(\gamma',\gamma')=\sum_{i=2}^n g(R(E_i,\gamma')\gamma',E_i)
+$$
+
+であり、絶対値は $(n-1)K\le nK$ です。$\rho=\ell$ で $\partial_t\rho=(\ell/\rho)\partial_t\mathcal E$ ですから $\partial_t\rho\ge-nK\ell$ です。
+
+空間方向 $z_i$ に関する変分ベクトル場は $V_i(b)=(b/\ell)E_i(b)$。 [エネルギーの第一変分公式](../../GEO/GEO17/index.md#thm-geo17-first-variation-energy) の境界項は始点で0、終点で $\langle e_i,\gamma'(\ell)\rangle$、内部項は測地線なので0です。ここで $\delta_{i1}$ は $i=1$ なら1、それ以外なら0です。
 
 $$
 \partial_{z_i}\mathcal E(0,t_0)=\delta_{i1}.
 $$
 
-よって $\partial_{z_i}\rho=\delta_{i1}$ であり勾配ノルムは1です。
+$\rho^2=2\ell\mathcal E$ を固定した時刻で $z_i$ により微分すると $\partial_{z_i}\rho=(\ell/\rho)\partial_{z_i}\mathcal E$。接点では $\rho=\ell$ なので $\partial_{z_i}\rho=\delta_{i1}$ です。[Riemann 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) と [正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) から、接点の計量成分は $g_{ij}=\delta_{ij}$ であり $|\nabla\rho|^2=\sum_i(\partial_{z_i}\rho)^2=1$ となります。
 
 エネルギーの二階微分では終点が固定されていないことに注意します。$D_{z_i}$ は曲線族の $z_i$ 方向に沿う共変微分で、$V_i$ は変分面上ではその方向の速度場を表します。第一変分公式の境界項をもう一度微分すると、基準曲線では
 
@@ -420,7 +437,14 @@ $$
 +\langle V_i,D_bV_i\rangle]_0^\ell
 $$
 
-が現れます。始点・終点の $z_i$ 方向の曲線はそれぞれ定点・測地線なので第一項は0です。内部項の微分には [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation) を用います。測地線条件で消える項を除くと内部項は
+が現れます。始点・終点の $z_i$ 方向の曲線はそれぞれ定点・測地線なので第一項は0です。内部項の微分には [変分方向と曲線方向の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation) を用います。変分面で $T=\partial_b\gamma_z$ と置くと、捩率ゼロから $D_{z_i}T=D_b V_i$、曲率交換から
+
+$$
+D_{z_i}D_b T=D_b D_{z_i}T+R(V_i,T)T
+=D_b^2 V_i+R(V_i,T)T.
+$$
+
+基準曲線では $D_bT=0$ なので、内部項の微分で $D_{z_i}V_i$ と $D_bT$ の内積は消えます。残る内部項は
 
 $$
 -\int_0^\ell\langle V_i,D_b^2 V_i+
@@ -437,7 +461,14 @@ $$
 
 $D_bV_i=E_i/\ell$ なので第一項の積分は $1/\ell$。$i=1$ では曲率項が0、$i\ge2$ では曲率下界 $-K$ により負の曲率項の積分は高々 $\int_0^\ell Kb^2/\ell^2\,db=K\ell/3$ です。
 
-[正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) により原点では計量は単位行列、接続係数は0です。従って空間 Laplace 作用素は $z_i$ による二階偏微分の和です。平方根を二回微分して基準点で
+[正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) により原点では計量は単位行列、接続係数は0です。従って空間 Laplace 作用素は $z_i$ による二階偏微分の和です。$\rho^2=2\ell\mathcal E$ の一階微分をさらに $z_i$ で微分すると
+
+$$
+\rho\,\partial_{z_i}^2\rho+(\partial_{z_i}\rho)^2
+=\ell\,\partial_{z_i}^2\mathcal E.
+$$
+
+基準点で $\rho=\ell$、$\partial_{z_i}\rho=\partial_{z_i}\mathcal E$ を代入すれば
 
 $$
 \partial_{z_i}^2\rho
@@ -482,7 +513,14 @@ $$
 \psi(s)=1-10h^3+15h^4-6h^5
 $$
 
-と置きます。$h$ による第一導関数は $-30h^2(1-h)^2$、第二導関数は $-60h(1-h)(1-2h)$ です。両端で値が1と0、第一・第二導関数が0なので全体で二階連続微分可能です。$0\le\psi\le1$ で非増加、導関数は有界です。
+と置きます。$h$ による第一導関数は $-30h^2(1-h)^2$、第二導関数は $-60h(1-h)(1-2h)$ です。以下のプライムは $s$ による常微分です。$dh/ds=2$ なので
+
+$$
+\psi'(s)=-60h^2(1-h)^2,\qquad
+\psi''(s)=-240h(1-h)(1-2h).
+$$
+
+両端で値が1と0、第一・第二導関数が0なので全体で二階連続微分可能です。$0\le\psi\le1$ で非増加、導関数は有界です。
 
 $\chi=\psi^2$ と置くと $\chi'\le0$、$\chi''$ は有界であり、$\chi>0$ では
 
@@ -502,7 +540,13 @@ $$
 \le C/r^2 .
 $$
 
-連鎖律により
+連鎖律を時間と空間に分けると、$\partial_t\phi_{\mathrm{loc}}=(\chi'/r)\partial_t\rho$、空間の二階共変微分を縮約すると
+
+$$
+\Delta\phi_{\mathrm{loc}}=\frac{\chi'}r\Delta\rho+\frac{\chi''}{r^2}|\nabla\rho|^2.
+$$
+
+従って
 
 $$
 L\phi_{\mathrm{loc}}
@@ -639,7 +683,7 @@ $$
 =\frac12\int_0^\ell(-2\kappa)db=-\kappa\ell.
 $$
 
-$\rho=\ell$ の点で $\partial_t\rho=(\ell/\rho)\partial_t\mathcal E=-\kappa\ell$ です。正曲率なら負、負曲率なら正です。これは [動く距離の滑らかな上側評価](#lem-rfl11-distance-support) で時間微分の下界を必要とする理由です。一般の点で距離自体が時間微分可能だと仮定してはいません。
+$\rho=\ell$ の点で $\partial_t\rho=(\ell/\rho)\partial_t\mathcal E=-\kappa\ell$ です。この曲線方向の Ricci 曲率が正（$\kappa>0$）なら負、負（$\kappa<0$）なら正です。これは [動く距離の滑らかな上側評価](#lem-rfl11-distance-support) で時間微分の下界を必要とする理由です。一般の点で距離自体が時間微分可能だと仮定してはいません。
 <!-- solution-end -->
 
 <a id="ex-rfl11-b03"></a>
@@ -689,7 +733,7 @@ $$
 ### RFL11-B05 時間方向と空間方向の微分交換
 - Level: B
 
-1形式 $B_j$ について、動く正規直交枠の時間微分と共変微分の交換差を Ricci 曲率 $H$ の微分で表せ。すなわち固定座標で次式を導け。
+1形式 $B_j$ について、動く正規直交枠の時間微分と共変微分の交換差を Ricci 曲率 $H$ の微分で表せ。ここで $\nabla^a=g^{ab}\nabla_b$ は微分方向の添字を計量で上げた記法である。すなわち固定座標で次式を導け。
 
 $$
 (D_t\nabla B-\nabla D_tB)_{ij}
@@ -741,7 +785,7 @@ $$
 =-\sum_b H_{ib}B_b.
 $$
 
-最後の等号では曲率の対の反対称性と Ricci 曲率の縮約を使いました。固定座標へ戻せば右辺は $-H_i{}^a\nabla_a f$ です。時間交換と空間交換は異なる機構で生まれますが、いずれも曲率またはその微分を含むことが分かります。
+最後の等号は [曲率テンソルの対の反対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により $P_{iaba}=-P_{aiba}=P_{aiab}$ となり、$H_{ib}=\sum_aP_{aiab}$ だからです。固定座標へ戻せば右辺は $-H_i{}^a\nabla_a f$ です。時間交換と空間交換は異なる機構で生まれますが、いずれも曲率またはその微分を含むことが分かります。
 <!-- solution-end -->
 
 <a id="ex-rfl11-c01"></a>

@@ -6,7 +6,19 @@
 
 ## 2. 虚二次体の整環を格子にする
 
-平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$、その判別式を $D_K$ とします。整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。
+平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。
+
+[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) に従い、整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$ と書きます。$d\equiv1\pmod4$ のとき $\omega=(1+\sqrt d)/2$、それ以外では $\omega=\sqrt d$ です。
+
+[二次体の判別式公式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) の判別式を $D_K$ とし、上線は複素共役を表すものとします。$\omega+\bar\omega=t$、$\omega\bar\omega=s$ は整数で、
+
+$$
+\omega^2-t\omega+s=0
+$$
+
+です。
+
+整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。このような $1$ を含む部分環をorder（整環）と呼びます。導手イデアルとは最大整環のイデアルであってそのorderに含まれる最大のものです。
 
 <a id="def-bsd13-order"></a>
 
@@ -23,14 +35,66 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-order -->
-**定義の確認**。$K=\mathbb Q(i)$、$c=2$ なら $\mathcal O_2=\mathbb Z+2i\mathbb Z$ です。積は $(a+2bi)(u+2vi)=(au-4bv)+2(bu+av)i$ なので閉じています。整数環の中の指数は2です。一般にも $\omega^2-t\omega+s=0$（$t,s\in\mathbb Z$）より $(c\omega)^2=ct(c\omega)-c^2s$ です。基底の判別式は $(c\omega-c\bar\omega)^2=c^2D_K$ になります。
+**定義の確認**。$K=\mathbb Q(i)$、$c=2$ なら $\mathcal O_2=\mathbb Z+2i\mathbb Z$ です。$a,b,u,v\in\mathbb Z$ に対して
+
+$$
+(a+2bi)(u+2vi)=(au-4bv)+2(bu+av)i
+$$
+
+なので積に閉じ、$1$ を含む階数2の格子です。整数環をこの格子で割ると虚部の係数の偶奇だけが残るので指数は2です。
+
+一般にも $(c\omega)^2=ct(c\omega)-c^2s$ だから積に閉じます。導手イデアルを確認するため、$x=a+b\omega\in\mathcal O_K$ を取ります。$x\mathcal O_K\subset\mathcal O_c$ は $x,x\omega\in\mathcal O_c$ と同値です。実際、$1,\omega$ が整数環の整数基底だからです。
+
+$$
+x\omega=-bs+(a+bt)\omega.
+$$
+
+従って条件は $c\mid b$ かつ $c\mid a+bt$、すなわち $c\mid a,b$ です。導手イデアルは $c\mathcal O_K$ になります。
+
+判別式は積に閉じるかを判定する数ではなく、[基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) に従い跡行列で定まる量です。基底 $(1,\omega)$ から $(1,c\omega)$ へ第二基底だけを $c$ 倍するので、[判別式の変換則](../../ANF/ANF2/index.md#thm-anf2-basis-change) により判別式は
+
+$$
+\operatorname{disc}(1,c\omega)=c^2D_K.
+$$
+
+この例では $D_K=-4$ なので $-16$ です。
 <!-- definition-example-end -->
 
-[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で格子 $\Lambda$ に対応する曲線を $\mathbb C/\Lambda$ と書きます。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring)  を計算するには、原点を保つ正則群準同型を平面に持ち上げます。
+[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) に従い、曲線を複素格子 $\Lambda$ によるトーラス $\mathbb C/\Lambda$ と同一視します。[格子表示における複素乗法](../../EC/EC3/index.md#def-ec3-complex-multiplication) では格子を保つ整数倍以外の乗法を考えました。ここではその係数の環全体を特定します。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring) を計算するには、原点近くの正則群準同型を複素平面の局所座標で表します。
 
-持ち上げ $F$ は $F(0)=0$ とでき、$F(z+w)-F(z)-F(w)$ は離散集合 $\Lambda$ に値を取る連続関数で、原点で零なので恒等的に零です。
+商写像を $q:\mathbb C\to\mathbb C/\Lambda$、自己準同型を $f$ とします。[曲線の射は原点を保てば群準同型になる](../../EC/EC4/index.md#thm-ec4-morphism-hom) ので、$f$ は群準同型です。
 
-$w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
+格子は離散的なので、原点を中心とする十分小さな円板では、異なる点の差が非零格子元になることはありません。従って商写像はその円板上で正則な局所座標を与えます。連続性と原点を保つ条件により、十分小さい $R>0$ に対して $|z|<R$ で
+
+$$
+q(F(z))=f(q(z)),\qquad F(0)=0
+$$
+
+となる正則関数 $F$ をこの局所座標で取れます。$|z|,|w|<R/2$ なら $|z+w|<R$ です。群準同型性から
+
+$$
+F(z+w)-F(z)-F(w)\in\Lambda.
+$$
+
+左辺は二つの半径 $R/2$ の円板の直積上の連続関数で、格子は離散的です。従って値は一定であり、原点で零なのでこの範囲で恒等的に零です。
+
+$F'(\zeta)$ は複素変数 $\zeta$ に関する通常の導関数です。$z$ を固定し $w$ で微分すると、連鎖律により
+
+$$
+\frac{\partial}{\partial w}F(z+w)=F'(z+w),
+\qquad F'(z+w)=F'(w).
+$$
+
+$w=0$ と置けば $|z|<R/2$ で $F'(z)=F'(0)$ です。$\alpha=F'(0)$ と置くと $F(z)-\alpha z$ の導関数は零であり、原点での値も零です。従ってこの円板上で $F(z)=\alpha z$ です。
+
+任意の $z\in\mathbb C$ に対し、正整数 $m$ を十分大きく取って $|z/m|<R/2$ とします。群準同型性を再び使うと
+
+$$
+f(q(z))=m f(q(z/m))
+=m q(\alpha z/m)=q(\alpha z).
+$$
+
+これで大域的にも乗法写像になることが分かりました。$q(z)=q(z+\lambda)$（$\lambda\in\Lambda$）が同じ像を持つ条件は $\alpha\lambda\in\Lambda$。従って降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
 
 <a id="def-bsd13-cm"></a>
 
@@ -45,7 +109,20 @@ $w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降
 
 ## 3. イデアルを動かして曲線を作る
 
-最大整環でない場合は、すべてのイデアルが可逆とは限りません。そこで $\mathcal O=\mathcal O_c$ として、$K$ 内の階数2の格子 $\mathfrak a$ で $\mathcal O\mathfrak a\subset\mathfrak a$、ある同様の格子 $\mathfrak b$ が存在して $\mathfrak a\mathfrak b=\mathcal O$ となるもの（可逆分数イデアル）だけを使います。積とは有限個の積の和全体です。逆イデアルは一意で、$\mathfrak a^{-1}$ と書きます。可逆なら $\alpha\mathfrak a\subset\mathfrak a$ に $\mathfrak a^{-1}$ を掛けて $\alpha\mathcal O\subset\mathcal O$、ゆえに $\alpha\in\mathcal O$ です。逆向きも成り立つので $\mathbb C/\mathfrak a$ の自己準同型環は常に $\mathcal O$ です。
+[最大整環の分数イデアルとその可逆性](../../ANF/ANF3/index.md#prop-anf3-invertible-ideals) はDedekind整域の性質を使います。最大整環でない場合は、すべての非零イデアルが可逆とは限りません。
+
+そこで $\mathcal O=\mathcal O_c$ として、$K$ 内の階数2の格子 $\mathfrak a$ で $\mathcal O\mathfrak a\subset\mathfrak a$、ある同様の格子 $\mathfrak b$ が存在して $\mathfrak a\mathfrak b=\mathcal O$ となるもの（可逆分数イデアル）だけを使います。積とは有限個の積の和全体です。
+
+逆イデアルは一意です。実際 $\mathfrak a\mathfrak b=\mathfrak a\mathfrak b'=\mathcal O$ なら
+
+$$
+\mathfrak b=\mathfrak b(\mathfrak a\mathfrak b')
+=(\mathfrak b\mathfrak a)\mathfrak b'=\mathfrak b'
+$$
+
+です。この逆イデアルを $\mathfrak a^{-1}$ と書きます。
+
+可逆なら $\alpha\mathfrak a\subset\mathfrak a$ に $\mathfrak a^{-1}$ を掛けて $\alpha\mathcal O\subset\mathcal O$、ゆえに $\alpha\in\mathcal O$ です。逆向きも成り立つので $\mathbb C/\mathfrak a$ の自己準同型環は常に $\mathcal O$ です。
 
 <a id="def-bsd13-pic"></a>
 
@@ -58,11 +135,11 @@ $w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降
 **定義の確認**。$\mathcal O=\mathbb Z[i]$ で $\mathfrak a=(2+i)\mathcal O$ とすると、$\mathfrak a^{-1}=(2+i)^{-1}\mathcal O$ で積は $\mathcal O$。$\mathfrak a$ は主イデアルなのでその類は単位元です。格子を $2+i$ 倍したことは曲線の同型類を変えません。
 <!-- definition-example-end -->
 
-実際、二つの可逆イデアル $\mathfrak a,\mathfrak b$ によるトーラスが同型なら、前節の持ち上げの議論から $\mathfrak b=\alpha\mathfrak a$（$\alpha\in\mathbb C^\times$）。$\mathfrak a$ の非零元 $x$ を選ぶと $\alpha x\in\mathfrak b\subset K$ なので $\alpha=(\alpha x)/x\in K^\times$ です。逆にこの条件なら乗法が同型を与えます。つまりイデアル類を変えると、曲線の同型類も変わります。
+実際、二つの可逆イデアル $\mathfrak a,\mathfrak b$ によるトーラスが同型なら、前節の局所座標と群準同型性の議論（値域の格子を $\mathfrak b$ に替える）から $\mathfrak b=\alpha\mathfrak a$（$\alpha\in\mathbb C^\times$）。$\mathfrak a$ の非零元 $x$ を選ぶと $\alpha x\in\mathfrak b\subset K$ なので $\alpha=(\alpha x)/x\in K^\times$ です。逆にこの条件なら乗法が同型を与えます。つまりイデアル類を変えると、曲線の同型類も変わります。
 
 ## 4. 環類体：格子の分類から数体へ
 
-[大域Artin相互法則](../../ANF/ANF20/index.md#thm-anf20-global-reciprocity) は数体の有限Abel拡大をイデール類群の商と結び付けました。今回は最大整環の局所単数群より小さい群を使います。
+[大域Artin相互法則](../../ANF/ANF20/index.md#thm-anf20-global-reciprocity) は数体の有限Abel拡大（Galois群が可換な有限Galois拡大）をイデール類群の商と結び付けました。イデール群 $\mathbb A_K^\times$ は有限個を除く有限素点で単数となる非零局所成分の組の乗法群で、$K^\times$ は対角埋め込みで入ります。ANF20の $\mathbb I_K$ と同じ群です。今回は最大整環の局所単数群より小さい群を使います。
 
 各有理素数 $\ell$ について $\mathcal O_{c,\ell}=\mathcal O_c\otimes_{\mathbb Z}\mathbb Z_\ell$ と置きます。これは基底 $1,c\omega$ の係数を $\ell$ 進整数に拡張した環です。
 
@@ -90,7 +167,19 @@ $$
 
 実際 $x\in c(\mathcal O_K\otimes\mathbb Z_\ell)$ は $\ell$ で割れるので $(1+x)^{-1}=\sum_{j\ge0}(-x)^j$ が収束し、定数項以外は同じイデアルに入ります。
 
-$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群を含み、[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により有限指数の開部分群で、対応する部分拡大が存在します。
+$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群 $V$ を含みます。
+
+[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により $\mathbb A_K^\times/V$ は有限で、この法の剰余類体のGalois群と同型です。
+
+[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) を部分群 $U_c/V$ に適用すると、その固定体が $H_c$ です。$\mathbb A_K^\times/V$ の元を $\mathbb A_K^\times/U_c$ に送る自然な写像は、$V\subset U_c$ なので代表元に依存せず、全射で、核は $U_c/V$ です。従って
+
+$$
+\operatorname{Gal}(H_c/K)
+\simeq (\mathbb A_K^\times/V)/(U_c/V)
+\simeq\mathbb A_K^\times/U_c
+$$
+
+となります。
 
 <a id="thm-bsd13-ring-class"></a>
 
@@ -107,7 +196,7 @@ $$
 > を与える。$c$ と互いに素な整イデアルの類では、その最大整環への拡大のArtin記号で計算できる。
 <!-- formal-statement-end -->
 
-これは非最大整環のイデアル類群とイデール商の同一視を含む標準的な類体論の結果です（参考文献[1] 第5.1節、[2] 第21講）。以後この同型を引用します。特に次数は $[H_c:K]=|\operatorname{Pic}(\mathcal O_c)|$ です。$c\mid c'$ なら $\mathcal O_{c',\ell}^\times\subset\mathcal O_{c,\ell}^\times$ なので $U_{c'}\subset U_c$。類体対応が包含を逆にすることから $H_c\subset H_{c'}$ です。
+これは非最大整環のイデアル類群とイデール商の同一視を含む標準的な類体論の結果です（参考文献[1] 第5.1節、[2] 第21講）。以後この同型を引用します。特に次数は $[H_c:K]=|\operatorname{Pic}(\mathcal O_c)|$ です。$c\mid c'$ なら $\mathcal O_{c',\ell}^\times\subset\mathcal O_{c,\ell}^\times$ なので $U_{c'}\subset U_c$。[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) の包含反転を（法 $c'\mathcal O_K$ の剰余類体内で）適用して $H_c\subset H_{c'}$ です。
 
 ## 5. Heegner仮定で巡回同種写像を組み立てる
 
@@ -124,11 +213,11 @@ p\mathcal O_K=\mathfrak p\bar{\mathfrak p},
 \qquad \mathfrak p\ne\bar{\mathfrak p}
 $$
 
-> となるときHeegner仮定を満たすという。本講で用いるorderの導手 $c$ には、さらに $\gcd(c,ND_K)=1$ を課す。
+> （$\mathfrak p,\bar{\mathfrak p}$ は $\mathcal O_K$ の相異なる素イデアル）となるときHeegner仮定を満たすという。本講で用いるorderの導手 $c$ には、さらに $\gcd(c,ND_K)=1$ を課す。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-heegner -->
-**定義の確認**。$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$c=1,2$ は追加の互いに素条件も満たします。
+**定義の確認**。$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$D_K=-7$ なので $|ND_K|=77$。$c=1,2$ はいずれも77と互いに素であり、追加の導手条件も満たします。
 <!-- definition-example-end -->
 
 一般には [二次体での分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) が使えます。奇素数 $p$ では $D_K$ が法 $p$ の非零平方であること、$p=2$ では $D_K\equiv1\pmod8$ が必要十分です。例えば $K=\mathbb Q(i)$ の $N=3$ では $-4\equiv2\pmod3$ が非平方なので惰性となり、下の構成が使えません。
@@ -154,14 +243,20 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\omega$ の最小多項式を $g(T)=T^2-tT+s$ とします。$\mathcal O$ の生成元 $\theta=c\omega$ の多項式は $g_c(T)=T^2-ctT+c^2s$ です。$p\mid N$ で $\mathcal O_K/p\mathcal O_K\simeq\mathbb F_p\times\mathbb F_p$ だから $g$ は相異なる一次因子を持ちます。$c$ は法 $p$ の単数なので $g_c$ も相異なる根を持ちます。単根 $r_j$ が法 $p^j$ で得られたとき、
+$\omega$ の最小多項式を $g(T)=T^2-tT+s$ とします。$\mathcal O$ の生成元 $\theta=c\omega$ の多項式は $g_c(T)=T^2-ctT+c^2s$ です。$p\mid N$ で $\mathcal O_K/p\mathcal O_K\simeq\mathbb F_p\times\mathbb F_p$ だから $g$ は相異なる一次因子を持ちます。$c$ は法 $p$ の単数なので $g_c$ も相異なる根を持ちます。$j\ge1$ とし、単根 $r_j$ が法 $p^j$ で得られたとき、次の候補を $r_j+kp^j$（$k=0,\ldots,p-1$）と書きます。$g_c'(T)=2T-ct$ は変数 $T$ に関する形式微分です。二次式を展開すると
 
 $$
 g_c(r_j+kp^j)\equiv
 g_c(r_j)+kp^j g_c'(r_j)\pmod{p^{j+1}}.
 $$
 
-$g_c'(r_j)$ は法 $p$ の単数なので $k\bmod p$ を一意に選んで次の根を作れます。各 $p^e\Vert N$ でこの操作を繰り返し、中国剰余定理で $r\bmod N$ を得ます。$N=1$ の場合は $\mathfrak n=\mathcal O$ とすればよいので、以下 $N>1$ とします。
+二次式を展開したときの残りの項 $k^2p^{2j}$ は $j\ge1$ だから法 $p^{j+1}$ で零になります。$g_c(r_j)/p^j$ は整数であり、
+
+$$
+k g_c'(r_j)\equiv-g_c(r_j)/p^j\pmod p
+$$
+
+を解けばよいことになります。単根なので $g_c'(r_j)$ は法 $p$ の単数であり、$k\bmod p$ は一意に定まります。各 $p^e\Vert N$（$p^e\mid N$ かつ $p^{e+1}\nmid N$）でこの操作を繰り返し、中国剰余定理で $r\bmod N$ を得ます。$N=1$ の場合は $\mathfrak n=\mathcal O$ とすればよいので、以下 $N>1$ とします。
 
 評価写像 $u+v\theta\mapsto u+vr\bmod N$ は $g_c(r)\equiv0$ により環準同型であり、整数から既に全射です。その核は $\mathfrak n=N\mathbb Z+(\theta-r)\mathbb Z$ です。従って $\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ です。
 
@@ -178,9 +273,46 @@ $$
 \qquad \mathfrak n^{-1}=N^{-1}\bar{\mathfrak n}.
 $$
 
-$\mathfrak n\subset\mathcal O$ から $\mathcal O\subset\mathfrak n^{-1}$、従って $\mathfrak a\subset\mathfrak n^{-1}\mathfrak a$ です。商写像の核は $\mathfrak n^{-1}\mathfrak a/\mathfrak a$ となります。ここで $\mathfrak b=\mathfrak n^{-1}\mathfrak a$ とすれば $\mathfrak a=\mathfrak n\mathfrak b$ です。可逆イデアル $\mathfrak b$ は各極大イデアルでの局所化で一つの元から生成されます。実際 $1=\sum x_i y_i$（$x_i\in\mathfrak b,y_i\in\mathfrak b^{-1}$）と書き、局所環では少なくとも一つの積 $x_j y_j$ が単数です。任意の $z\in\mathfrak b$ に対し $z/x_j=(zy_j)/(x_j y_j)$ は局所環に属するので $x_j$ が生成元です。
+$\mathfrak n\subset\mathcal O$ から $\mathcal O\subset\mathfrak n^{-1}$、従って $\mathfrak a\subset\mathfrak n^{-1}\mathfrak a$ です。商写像の核は $\mathfrak n^{-1}\mathfrak a/\mathfrak a$ となります。ここで $\mathfrak b=\mathfrak n^{-1}\mathfrak a$ とすれば $\mathfrak a=\mathfrak n\mathfrak b$ です。
 
-$\mathcal O/\mathfrak n=\mathbb Z/N\mathbb Z$ は $\prod_{p^e\Vert N}\mathbb Z/p^e\mathbb Z$ に分解します。上の局所生成元により各成分の $\mathfrak b/\mathfrak n\mathfrak b$ は $\mathbb Z/p^e\mathbb Z$ の自由階数1加群です。各成分で生成元を選んで合わせると全体も自由階数1となるため、加法群として $\mathbb Z/N\mathbb Z$ です。写像は全射で有限核を持つので [EC4の同種写像](../../EC/EC4/index.md#def-ec4-isogeny) です。両端のイデアルは可逆なので第3節の乗法係数の議論から自己準同型環はともに $\mathcal O$ です。
+可逆イデアル $\mathfrak b$ は各極大イデアルでの局所化で一つの元から生成されます。ここでは最大整環でないため、Dedekind整域の局所単項性をそのまま仮定するのではなく、可逆性から示します。局所化とは極大イデアルの外の元を分母として許す操作です。
+
+実際 $\mathfrak b\mathfrak b^{-1}=\mathcal O$ より
+
+$$
+1=\sum_i x_i y_i,\qquad
+x_i\in\mathfrak b,\quad y_i\in\mathfrak b^{-1}
+$$
+
+と書けます。局所環では非単数全体が極大イデアルをなすので、少なくとも一つの積 $x_j y_j$ が単数です。
+
+任意の $z\in\mathfrak b$ に対し $zy_j$ は環に属し、
+
+$$
+\frac{z}{x_j}=\frac{zy_j}{x_jy_j}
+$$
+
+は局所環に属します。局所化で許される分母をさらに付けても局所環に属するので、$x_j$ が局所化したイデアルの生成元です。
+
+$\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ は中国剰余定理で $\prod_{p^e\Vert N}\mathbb Z/p^e\mathbb Z$ に分解します。各成分に対応する極大イデアルを $\mathfrak m_p$ とします。$x_j$ が局所生成元なら、乗法による同型 $\mathcal O_{\mathfrak m_p}\to\mathfrak b_{\mathfrak m_p}$ は $\mathfrak n_{\mathfrak m_p}$ を $\mathfrak n_{\mathfrak m_p}\mathfrak b_{\mathfrak m_p}$ へ送るので
+
+$$
+\frac{\mathfrak b_{\mathfrak m_p}}
+{\mathfrak n_{\mathfrak m_p}\mathfrak b_{\mathfrak m_p}}
+\simeq
+\frac{\mathcal O_{\mathfrak m_p}}{\mathfrak n_{\mathfrak m_p}}
+\simeq\mathbb Z/p^e\mathbb Z.
+$$
+
+$\mathfrak n$ は $\mathfrak b/\mathfrak n\mathfrak b$ を零にするため、この商は $\mathcal O/\mathfrak n$ 上の加群です。中国剰余分解で各成分の単位元に対応する直交する冪等元（平方して自身になる元）を掛ければ、加群も各局所成分の直和に分かれます。従って加法群として
+
+$$
+\mathfrak b/\mathfrak n\mathfrak b
+\simeq\bigoplus_{p^e\Vert N}\mathbb Z/p^e\mathbb Z
+\simeq\mathbb Z/N\mathbb Z.
+$$
+
+写像は全射で有限核を持つので [EC4の同種写像](../../EC/EC4/index.md#def-ec4-isogeny) です。両端のイデアルは可逆なので [orderによる複素乗法](#def-bsd13-cm) と第3節の乗法係数の議論から自己準同型環はともに $\mathcal O$ です。
 <!-- proof-end -->
 
 ### 格子商を具体的に見る
@@ -222,7 +354,9 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（CM相互法則：引用）**
-> Heegner仮定を満たす虚二次体 $K$ と正整数 $N$、$\gcd(c,ND_K)=1$ の正整数 $c$ を取る。前節で構成した向きを固定するイデアル $\mathfrak n$ と任意の可逆分数イデアル $\mathfrak a,\mathfrak b$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。算術的Frobeniusで正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
+> Heegner仮定を満たす虚二次体 $K$ と正整数 $N$、$\gcd(c,ND_K)=1$ の正整数 $c$ を取る。前節で構成した向きを固定するイデアル $\mathfrak n$ と任意の可逆分数イデアル $\mathfrak a,\mathfrak b$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。
+>
+> [算術的Frobenius規約の大域Artin積](../../ANF/ANF20/index.md#def-anf20-global-artin) で正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
 
 $$
 \sigma x_c(\mathfrak a)=x_c(\mathfrak b^{-1}\mathfrak a)
@@ -233,7 +367,7 @@ $$
 
 参考文献[1] 第5.2節、p.15 の複素乗法の主定理の適用を使います。これは代数性・Galois作用を同時に与える外部定理であり、格子計算による証明ではありません。Artin写像を逆のFrobeniusで規格化する文献では逆イデアルの位置も反転するので、本講では算術的Frobeniusで統一します。
 
-同じ向きの点のGalois軌道は、$\operatorname{Pic}(\mathcal O_c)$ の類でちょうど一度ずつ尽くされます。全射性はArtin同型と上の作用式から従います。単射性は、同じ点なら出発側のトーラスが同型であり、第3節の議論からイデアル類が同じことによります。特に $K(x_c)=H_c$ です（$K$ 上の安定化群が自明）。
+同じ向きの点のGalois軌道は、$\operatorname{Pic}(\mathcal O_c)$ の類でちょうど一度ずつ尽くされます。全射性は [環類体のArtin対応](#thm-bsd13-ring-class) と [CM相互法則](#thm-bsd13-reciprocity) から従います。単射性は、同じ点なら出発側のトーラスが同型であり、第3節の議論からイデアル類が同じことによります。特に $K(x_c)=H_c$ です（$K$ 上の安定化群が自明）。
 
 最後に $P_c=\phi(x_c)$ と置きます。$\phi$ は有理数体上の射なので $P_c\in E(H_c)$。さらに
 
@@ -254,7 +388,19 @@ $$
 $K=\mathbb Q(i),c=3$ とする。$\mathcal O_c$ が環であること、指数、基底の判別式、$\mathbb C/\mathcal O_c$ の自己準同型環を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。積 $(a+3bi)(u+3vi)=au-9bv+3(av+bu)i$ は再び同じ集合に入る。第二基底を3倍するため指数は3、判別式は $(3i-(-3i))^2=-36$。自己準同型の係数 $\alpha$ は $1$ を格子へ送るので $\alpha\in\mathcal O_c$、逆に環の元は積で格子を保つ。従って [複素乗法の定義](#def-bsd13-cm) の環は $\mathbb Z+3i\mathbb Z$。
+**詳細解答**。[導手付きorderの定義](#def-bsd13-order) に従い $\mathcal O_3=\mathbb Z+3i\mathbb Z$ と書く。$a,b,u,v\in\mathbb Z$ に対し
+
+$$
+(a+3bi)(u+3vi)=au-9bv+3(av+bu)i.
+$$
+
+再び同じ集合に入り、$1$ を含むので環である。虚部の係数を法3で読むと整数環をこの格子で割った群は $\mathbb Z/3\mathbb Z$ なので指数は3。[判別式の変換則](../../ANF/ANF2/index.md#thm-anf2-basis-change) により
+
+$$
+\operatorname{disc}(1,3i)=3^2(-4)=-36.
+$$
+
+自己準同型の係数 $\alpha$ は $1$ を格子へ送るので $\alpha\in\mathcal O_3$。逆に環の元は積で格子を保つ。従って [複素乗法の定義](#def-bsd13-cm) の環は $\mathbb Z+3i\mathbb Z$。
 <!-- solution-end -->
 
 <a id="ex-bsd13-a2"></a>
@@ -276,7 +422,20 @@ $K=\mathbb Q(\sqrt{-7})$ とする。$p=2,3,7,11$ の分解型を調べ、$N=22,
 $\mathcal O=\mathbb Z[i]$、$\mathfrak n=(2+i)\mathcal O$ とする。$\mathbb C/\mathcal O\to\mathbb C/\mathfrak n^{-1}$ の核を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\mathfrak n^{-1}=(2-i)\mathcal O/5$。$z=(2-i)/5$ は $5z=2-i\in\mathcal O$ であり、$kz\in\mathcal O$ なら虚部 $-k/5$ が整数、従って $5\mid k$。また $iz=(1+2i)/5=3z-1+i$ なので $iz$ と $3z$ は同じ剰余類。$\mathfrak n^{-1}$ は $z,iz$ の整数結合だから核全体は $0,z,2z,3z,4z$ の類である。
+**詳細解答**。$(2+i)(2-i)=5$ なので逆イデアルは $\mathfrak n^{-1}=(2-i)\mathcal O/5$ である。$z=(2-i)/5$ と置く。$5z=2-i\in\mathcal O$ であり、$kz\in\mathcal O$ なら虚部 $-k/5$ が整数、従って $5\mid k$。一方、
+
+$$
+iz=\frac{1+2i}{5},
+\qquad iz-3z=-1+i\in\mathcal O.
+$$
+
+従って $iz$ と $3z$ は同じ剰余類。$\mathfrak n^{-1}=z\mathcal O$ は $z,iz$ の整数結合だから、[巡回格子商の定理](#thm-bsd13-cyclic) と同じく核は $\mathfrak n^{-1}/\mathcal O$ であり、その全元は
+
+$$
+[0],[z],[2z],[3z],[4z].
+$$
+
+これらは互いに異なる。
 <!-- solution-end -->
 
 <a id="ex-bsd13-a4"></a>
@@ -287,7 +446,7 @@ $\mathcal O=\mathbb Z[i]$、$\mathfrak n=(2+i)\mathcal O$ とする。$\mathbb C
 $K=\mathbb Q(i)$ で $c=1,2,6$ の環類体の包含を示せ。また $H_1$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\mathcal O_6\subset\mathcal O_2\subset\mathcal O_1$ であり、局所環でも同じ包含。小さい環での単数はその逆元も大きい環に属するので単数群も包含する。[環類体の定義](#def-bsd13-ring-class-field) の部分群は $U_6\subset U_2\subset U_1$。類体対応の反変性により $H_1\subset H_2\subset H_6$。Gaussian整数環は最近整数によるEuclid除法を持つので類群が自明、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence) から $H_1=K$。
+**詳細解答**。$\mathcal O_6\subset\mathcal O_2\subset\mathcal O_1$ であり、局所環でも同じ包含。小さい環での単数はその逆元も大きい環に属するので単数群も包含する。[環類体の定義](#def-bsd13-ring-class-field) の部分群は $U_6\subset U_2\subset U_1$。[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) の包含反転により $H_1\subset H_2\subset H_6$。Gaussian整数環は最近整数によるEuclid除法を持つので類群が自明、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence) から $H_1=K$。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b1"></a>
@@ -298,7 +457,26 @@ $K=\mathbb Q(i)$ で $c=1,2,6$ の環類体の包含を示せ。また $H_1$ を
 $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を求め、根 $r$ を一つ選び、対応する $\mathfrak n$ とその逆イデアル、巡回核の生成元を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\omega^2-\omega+2=0$ に4を掛けて $\theta^2-2\theta+8=0$。法11では $(T-10)(T-3)=T^2-13T+30\equiv T^2-2T+8$。$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の積の計算から $\mathfrak n^{-1}=\mathbb Z+\mathbb Z(\theta-3)/11$。$\theta=11((\theta-3)/11)+3$ なので元の格子を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。
+**詳細解答**。$\omega^2-\omega+2=0$ に4を掛け、$\theta=2\omega$ を代入して
+
+$$
+\theta^2-2\theta+8=0.
+$$
+
+法11では
+
+$$
+(T-10)(T-3)=T^2-13T+30
+\equiv T^2-2T+8\pmod{11}.
+$$
+
+$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数であり、$\gcd(2,77)=1$ なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の積の計算が適用できる。
+
+$$
+\mathfrak n^{-1}=\mathbb Z+\mathbb Z\frac{\theta-3}{11}.
+$$
+
+$\theta=11((\theta-3)/11)+3$ なので元の格子 $\mathcal O_2=\mathbb Z+\mathbb Z\theta$ を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。よって位数11の巡回核を得る。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b2"></a>
@@ -309,7 +487,22 @@ $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を�
 $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根を法25に持ち上げ、商 $\mathcal O/\mathfrak n$ が巡回であることを直接確認せよ。
 
 <!-- solution-start -->
-**詳細解答**。$r=2+5k$ と置くと $r^2+1=5+20k+25k^2$。法25で零になるには $1+4k\equiv0\bmod5$、従って $k\equiv1\bmod5$。$r=7$ は $49+1=50$ で25の倍数。評価 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0$ により環準同型、整数だけで全射。核は $(25,i-7)$、商は $\mathbb Z/25\mathbb Z$ で $1$ が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の可逆性条件を満たす。
+**詳細解答**。$r=2+5k$（$k$ は整数）と置くと
+
+$$
+r^2+1=5+20k+25k^2.
+$$
+
+法25で零になるには5で割って $1+4k\equiv0\pmod5$、従って $k\equiv1\pmod5$。$r=7$ は $49+1=50$ で25の倍数である。
+
+評価写像 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0\pmod{25}$ により環準同型、整数だけで全射。核の条件は $a+7b\equiv0\pmod{25}$、すなわち $a+bi=25u+b(i-7)$（$u\in\mathbb Z$）。よって
+
+$$
+\mathfrak n=(25,i-7),\qquad
+\mathcal O/\mathfrak n\simeq\mathbb Z/25\mathbb Z.
+$$
+
+$1$ の類が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の可逆性条件を満たす。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b3"></a>
@@ -339,9 +532,15 @@ $E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$
 
 **(1) CM点の構成**
 
-$\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。
+$\omega=(1+\sqrt{-7})/2$ の最小多項式を $g(T)=T^2-T+2$ とする。$g'$ は $T$ に関する形式微分である。
 
-$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。
+$$
+g(5)=22,\qquad g'(5)=2\cdot5-1=9.
+$$
+
+従って5は法11で単根であり、他根7も異なる。[Heegner仮定](#def-bsd13-heegner) を満たし、$c=1$ は導手条件も満たす。
+
+$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って [向きを固定したCM点の定義](#def-bsd13-cm-point) により $x_1$ が定まる。
 
 **(2) 定義体への降下**
 

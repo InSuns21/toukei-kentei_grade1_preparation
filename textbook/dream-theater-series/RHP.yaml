@@ -63,7 +63,7 @@ chapters:
     title: "非退化性の三つの評価機構"
   - id: RHP15
     path: textbook/volumes/dream_thater/代数系/RHP/RHP15
-    status: planned
+    status: completed
     title: "Hecke損失と格子の余長"
   - id: RHP16
     path: textbook/volumes/dream_thater/代数系/RHP/RHP16

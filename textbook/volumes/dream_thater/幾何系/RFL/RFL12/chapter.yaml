@@ -1,0 +1,25 @@
+id: RFL12
+title: "Shi導関数評価 II：高階帰納・完全性"
+volume: foundations
+status: supplementary
+prerequisites: [RFL11]
+official_scope: []
+learning_objectives:
+  - 共変微分の交換と縮約積から全階数の曲率微分発展不等式を導ける
+  - 低階導関数の上界から高階 Bernstein 積の負の二次項を導ける
+  - 完備な計量族で動く距離球の台をコンパクト集合に収められることを証明できる
+  - 時間区間と空間球を狭める帰納法で高階局所評価を証明できる
+  - 放物スケールと半径の極限から大域評価と時間指数を導ける
+definitions: []
+theorems:
+  - { id: RFL12-PROP-01, name: "高階曲率微分の発展不等式" }
+  - { id: RFL12-LEM-01, name: "高階 Bernstein 積の不等式" }
+  - { id: RFL12-LEM-02, name: "完備な計量族の動く距離球のコンパクト包含" }
+  - { id: RFL12-THM-01, name: "Shi の高階局所導関数評価" }
+  - { id: RFL12-COR-01, name: "Shi の高階大域導関数評価" }
+canonical_examples: [熱方程式の高階微分, 二階曲率微分の積, 動く距離球, 定曲率解]
+problem_patterns: [RFL12-A01, RFL12-A02, RFL12-A03, RFL12-A04, RFL12-B01, RFL12-B02, RFL12-B03, RFL12-B04, RFL12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
