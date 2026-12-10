@@ -62,7 +62,7 @@ $$
 
 よって有理数体上で非特異です。[最小判別式による良い還元判定](../../EC/EC9/index.md#prop-ec9-minimal-criterion) により、11以外では良い還元、11では判別式指数5が12未満なのでこの整モデルは局所最小です。
 
-11での還元を $h(x,y)=y^2+y-x^3+x^2+10x+20=0$ と書きます。[幾何学的非特異性の判定](../../EC/EC1/index.md#def-ec1-geometrically-smooth) に従い、有限座標で $h=h_x=h_y=0$ を調べます。ここで $h_x=\partial h/\partial x$ は $y$ を固定した形式偏微分、$h_y=\partial h/\partial y$ は $x$ を固定した形式偏微分です。
+11での還元を $h(x,y)=y^2+y-x^3+x^2+10x+20=0$ と書きます。[幾何学的非特異性の判定](../../EC/EC1/index.md#def-ec1-geometrically-smooth) に従い、有限座標で $h=h_x=h_y=0$ を調べます。ここで $h_x=\partial h/\partial x$ は $y$ を固定した多項式としての偏微分、$h_y=\partial h/\partial y$ は $x$ を固定した多項式としての偏微分です。
 
 $$
 h_x=-3x^2+2x+10,\qquad h_y=2y+1.
@@ -76,7 +76,7 @@ $$
 h(5+u,5+v)=v^2-3u^2-u^3.
 $$
 
-二次の同次部分は $(v-5u)(v+5u)$ です（$25\equiv3\pmod{11}$）。二本の異なる接線がともに $\mathbb F_{11}$ 上にあるので、[乗法的還元と分裂性の定義](../../EC/EC9/index.md#def-ec9-reduction-types) により分裂乗法的還元です。[還元型と局所導手指数の対応](../../EC/EC9/index.md#thm-ec9-local-conductor-types) から導手は $N=11$ となります。
+二次の同次部分は $(v-5u)(v+5u)$ です（$25\equiv3\pmod{11}$）。二本の異なる接線がともに $\mathbb F_{11}$ 上にあるので、[乗法的還元・加法的還元・分裂性](../../EC/EC9/index.md#def-ec9-reduction-types) により分裂乗法的還元です。[還元型と局所導手指数の対応](../../EC/EC9/index.md#thm-ec9-local-conductor-types) から導手は $N=11$ となります。
 
 2と3では各 $x$ に対して方程式を満たす $y$ を数え、無限遠点を一つ足します。ここから $a_p$ は再び局所Euler係数を表します。
 
