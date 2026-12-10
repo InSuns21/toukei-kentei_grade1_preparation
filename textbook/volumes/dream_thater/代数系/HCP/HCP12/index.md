@@ -40,7 +40,7 @@ $$
 \pi=I-L(L^2)^{-1}L:H^4(X;\mathbb Q)\to H^4(X;\mathbb Q)
 $$
 >
-> は冪等、すなわち $\pi^2=\pi$ であり、像は $P=\ker L$、核は $LH^2(X;\mathbb Q)$ である。さらに有理Hodge類の空間を保ち、その上で像は $P_H$ となる。
+> は冪等、すなわち $\pi^2=\pi$ であり、像は $P=\ker L$、核は $LH^2(X;\mathbb Q)$ である。さらに有理Hodge類の空間を保ち、その上で像は $P_H=P\cap\operatorname{Hdg}^2(X)$ となる。
 <!-- formal-statement-end -->
 
 <!-- proof-start -->
@@ -76,7 +76,7 @@ $CH^2(X)_{\mathbb Q}=CH^2(X)\otimes_{\mathbb Z}\mathbb Q$ は余次元2のサイ
 
 <!-- formal-statement-start -->
 > **命題（原始成分の生成判定）**
-> 滑らかな連結複素射影四次元多様体 $X$ と超平面類に対し、$A=\operatorname{im}(\operatorname{cl}_{\mathbb Q}:CH^2(X)_{\mathbb Q}\to H^4)$、$P_H=P\cap\operatorname{Hdg}^2(X)$ と置く。中央次数の原始射影 $\pi$ は
+> 滑らかな連結複素射影四次元多様体 $X$ と超平面類に対し、$L$ を超平面類とのcup積作用とする。$H^k=H^k(X;\mathbb Q)$、$A=\operatorname{im}(\operatorname{cl}_{\mathbb Q}:CH^2(X)_{\mathbb Q}\to H^4)$、$P_H=\ker(L:H^4\to H^6)\cap\operatorname{Hdg}^2(X)$ と置く。中央次数の原始射影 $\pi=I-L(L^2)^{-1}L$ は
 >
 $$
 \pi(A)=A\cap P_H
@@ -104,7 +104,7 @@ $Dd$ は余次元2である。よって $\pi\beta\in A$ であり、射影の像
 最後に一次独立な $m$ 個の射影像は $m$ 次元空間 $P_H$ の基底になる。これらがすべて $\pi(A)$ に属するので $\pi(A)=P_H$ を得る。$m=0$ の場合も零空間の等号が成立する。
 <!-- proof-end -->
 
-重要なのは $m$ が複素型部分空間の次元ではなく、有理構造との交わりの次元だという点である。複素空間 $H^{2,2}$ の大きさだけから、必要な曲面の個数は確定しない。
+重要なのは $m$ が複素型部分空間の次元ではなく、有理構造との交わりの次元だという点である。[楕円曲線の積の具体例](../HCP5/index.md#thm-hcp5-jacobian-hom)でも、この交わりを調べる必要があった。複素空間 $H^{2,2}$ の大きさだけから、必要な曲面の個数は確定しない。
 
 ## 4. 既知例で判定を実行する
 
@@ -185,11 +185,11 @@ CH^p(X)\otimes_{\mathbb Z}\mathbb Q_\ell
 H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell(p))^{G_k}
 $$
 
-が全射であるという主張である。右上の $G_k$ は全ての群元で固定される部分空間を表す。有限体の場合、連続作用での不変部分は幾何学的Frobeniusの固定部分と一致する。ここで述べるのは基礎体上のサイクルを対象とする有理係数の全射性で、整数係数版や他の同値・関連定式化まで仮定しない。
+が全射であるという主張である。右上の $G_k$ は全ての群元で固定される部分空間を表す。有限体の場合、連続作用での不変部分は幾何学的Frobeniusの固定部分と一致する。ここで述べるのは基礎体上のサイクルを対象とする有理係数の全射性で、整数係数版や他の同値・関連定式化まで仮定しない。$k$ 上のサイクルの類は、係数拡大しても $G_k$ の作用で固定される（twistを含めたサイクル類写像の自然性）。逆に固定類がサイクルから来るという方向が予想である。
 
 例えば twist前の作用の行列が $\operatorname{diag}(q^2,q,q^2)$ である模型を考える。$p=2$ のtwist後は $\operatorname{diag}(1,q^{-1},1)$ である。固定ベクトル $(a,b,c)^t$ は $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは固定部分の計算であって、その二基底を実現する代数的サイクルの存在証明ではない。
 
-複素数上のHodge予想と有限体上のTate予想は、異なる実現の中で代数的サイクルの像を問う。係数体の変更には別途、還元・比較とサイクルの移送の議論が必要であり、定式化の類似だけで一方から他方を証明することはできない。参考：J. S. Milne, [The Tate conjecture over finite fields](https://www.jmilne.org/math/xnotes/TateAim.pdf), §1。
+複素数上のHodge予想と有限体上のTate予想は、異なる実現の中で代数的サイクルの像を問う。係数体の変更には別途、還元・比較とサイクルの移送の議論が必要であり、定式化の類似だけで一方から他方を証明することはできない。参考：J. S. Milne, [The Tate conjecture over finite fields](https://www.jmilne.org/math/xnotes/TateAim.pdf), 2007年10月10日版、§1, p.2。
 
 ### モチーフとの接点
 
