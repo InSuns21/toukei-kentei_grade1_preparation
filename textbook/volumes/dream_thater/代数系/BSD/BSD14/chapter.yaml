@@ -1,0 +1,37 @@
+id: BSD14
+title: "Heegner点のtrace・高さ・非零条件"
+volume: foundations
+status: supplementary
+prerequisites: [BSD13, BSD2]
+official_scope: []
+learning_objectives:
+  - 環類体上のHeegner点のトレースを構成し固定性と推移性を証明する
+  - イデアル類の和を構成しFricke対合による複素共役の向きの反転を導く
+  - 関数等式の符号とカスプ由来の有限位数項を含む共役公式を導き和差を判定する
+  - 絶対対数高さを数体上で規格化し高さ零と有限位数性の同値を説明する
+  - 共役ペアリングからトレースの高さを計算し相殺と非零条件を区別する
+definitions:
+  - { id: BSD14-DEF-01, name: "楕円曲線点のトレース" }
+  - { id: BSD14-DEF-02, name: "Heegner点とそのトレース" }
+  - { id: BSD14-DEF-03, name: "モジュラー曲線のFricke対合" }
+  - { id: BSD14-DEF-04, name: "数体上の正規高さのBSD規格化" }
+theorems:
+  - { id: BSD14-THM-01, name: "点のトレースによる降下と推移性" }
+  - { id: BSD14-PROP-01, name: "イデアル類によるHeegnerトレース表示" }
+  - { id: BSD14-PROP-02, name: "CM点の複素共役と向きの反転" }
+  - { id: BSD14-THM-02, name: "モジュラー写像のFricke変換と平行移動" }
+  - { id: BSD14-THM-03, name: "Heegnerトレースの複素共役公式" }
+  - { id: BSD14-PROP-03, name: "Heegnerトレースの和差と無限位数" }
+  - { id: BSD14-THM-04, name: "数体上の正規高さの性質：引用" }
+  - { id: BSD14-PROP-04, name: "正規高さのGalois不変性" }
+  - { id: BSD14-THM-05, name: "トレースの高さと共役ペアリング" }
+canonical_examples:
+  - "K=Q(sqrt(-7))と導手11での類数1のHeegnerトレース"
+  - "Fricke対合とカスプ由来の平行移動"
+  - "y²=x³−2 の無限位数点の固定・反不変トレース"
+  - "三つの共役の高さと交差項"
+problem_patterns: [BSD14-A1, BSD14-A2, BSD14-A3, BSD14-A4, BSD14-B1, BSD14-B2, BSD14-B3, BSD14-B4, BSD14-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 6, review: 3 }
