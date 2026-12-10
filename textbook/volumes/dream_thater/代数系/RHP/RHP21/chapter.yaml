@@ -1,0 +1,26 @@
+id: "RHP21"
+title: "深いレベルの共体積の一様評価"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP20, RHP19, RHP18]
+official_scope: []
+learning_objectives:
+  - 正規化次数と傾きと共体積の符号・係数を区別する
+  - 小階数切断と階数欠損付き降下を格子論から証明する
+  - 成分の高さの平均を傾きに移す不等式を導出する
+  - 平坦捻りによる周期主項と誤差の会計を計算する
+  - I1からI17とレベル一様性仮定から共体積評価を結合し固定モデルの漸近評価と区別する
+definitions:
+  - { id: RHP21-DEF-01, name: "重みのspread" }
+theorems:
+  - { id: RHP21-LEM-01, name: "小階数切断の傾き評価" }
+  - { id: RHP21-LEM-02, name: "階数欠損付き降下評価" }
+  - { id: RHP21-LEM-03, name: "成分高さの傾きへの移送" }
+  - { id: RHP21-LEM-04, name: "平坦捻りの周期主項評価" }
+  - { id: RHP21-THM-01, name: "鎖の条件付き共体積評価" }
+canonical_examples: ["射影の分母", "重みのspread", "固定レベルと一様性", "降下の階数比"]
+problem_patterns: [RHP21-A1, RHP21-A2, RHP21-A3, RHP21-A4, RHP21-B1, RHP21-B2, RHP21-B3, RHP21-B4, RHP21-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
