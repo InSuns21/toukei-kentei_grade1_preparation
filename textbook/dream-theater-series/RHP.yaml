@@ -67,7 +67,7 @@ chapters:
     title: "Hecke損失と格子の余長"
   - id: RHP16
     path: textbook/volumes/dream_thater/代数系/RHP/RHP16
-    status: planned
+    status: completed
     title: "Bessel–Poincaré級数と周期写像"
   - id: RHP17
     path: textbook/volumes/dream_thater/代数系/RHP/RHP17
