@@ -31,20 +31,26 @@ $$
 
 重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。非分岐条件を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。前講の [Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の下で、$\kappa_m$ は $U_v$ に、$\kappa_{m\ell}$ は $T_v$ に局所化されます。
 
-ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。例えば前者が位数 $p$ なら後者も位数 $p$ です。これはノルム関係に加えて還元点の合同関係を使う算術的入力です。悪還元や $v\mid p$ の条件を含む一般の制御は以下の引用定理に委ねます。
+ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。例えば前者が位数 $p$ なら後者も位数 $p$ です（Stein, *The Birch and Swinnerton-Dyer Conjecture*, Proposition 3.27 では、後者は $H^1(K_v,E)[p]$ への像として比較されます）。これはノルム関係に加えて還元点の合同関係を使う算術的入力です。悪還元や $v\mid p$ の条件を含む一般の制御は以下の引用定理に委ねます。
 
 ## 3. 局所直交性で大域クラスを検出する
 
-有限次元のベクトル空間 $V_v,W_v$ の間に完全な双線形ペアリングがあるとは、どちらの側からも相手の双対空間への写像が同型になることです。ここでは [局所Tate双対性](../../GCO/GCO5/index.md#thm-gco5-local-duality) の局所不変量を $p$-torsion の値域 $\mathbb F_p$ と同一視して使います。$E[p]$ とそのCartier双対は Weil pairing によって同一視できます。
+有限次元のベクトル空間の間の完全な双線形ペアリングでは、どちらの側からも相手の双対空間への写像が同型になります。ここでは [局所Tate双対性](../../GCO/GCO5/index.md#thm-gco5-local-duality) の局所不変量を $p$-torsion の値域 $\mathbb F_p$ と同一視して使います。$E[p]$ とそのCartier双対は Weil pairing によって同一視できます。
 
 例えば大域類 $c$ が通常の局所条件を満たし、$b$ が一つの補助素点以外でその直交条件を満たせば、その一つの素点にも制約がかかります。
 
-<a id="thm-bsd18-isolation"></a>
+<a id="prop-bsd18-isolation"></a>
 
 <!-- formal-statement-start -->
 > **命題（単一素点の直交制約）**
 >
-> 奇素数 $p$ と有限Galois加群 $M$（$pM=0$）、そのCartier双対 $M^*$ をとる。大域類 $c\in H^1(K,M)$、$b\in H^1(K,M^*)$ が有限個の素点以外で局所ペアリング零であり、ある素点 $w$ 以外でもすべて零であれば
+> 数体 $K$、奇素数 $p$、$pM=0$ を満たす有限Galois加群 $M$ とそのCartier双対 $M^*$ をとる。大域類
+
+$
+c\in H^1(K,M),\qquad b\in H^1(K,M^*)
+$
+
+> の局所Tateペアリングがある素点 $w$ 以外ですべて零なら
 
 $$
 \langle\operatorname{loc}_w c,\operatorname{loc}_w b\rangle_w=0.
@@ -55,6 +61,7 @@ $$
 
 大域相互直交性による和の消滅から、既に零と分かる項を取り除きます。
 
+<!-- proof-start -->
 ### 証明
 
 両類が非分岐となる有限集合の外では局所不変量が零です。必要な素点を含む有限集合で [大域局所化像の相互直交性](../../GCO/GCO6/index.md#thm-gco6-image) を適用すると
@@ -65,6 +72,7 @@ $$
 $$
 
 これが結論です。
+<!-- proof-end -->
 
 例として $V=W=\mathbb F_5^2$、ペアリングを $(x,y),(u,v)\mapsto xu+yv$ とします。通常の条件を $U=\mathbb F_5(1,0)$ とすると、直交補は $U^\perp=\mathbb F_5(0,1)$。局所化がそれぞれ $(a,0),(0,b)$ なら積は零です。一つの素点だけ後者が $(2,0)$ なら積は $2a$ となり、和の零から $a=0$ が従います。
 
@@ -79,7 +87,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（有限Selmer次元による階数制御）**
 >
-> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、$r=\operatorname{rank}E(K)$、$t=\dim_{\mathbb F_p}E(K)[p]$ とする。このとき
+> 数体 $K$ 上の楕円曲線 $E$ と素数 $p$ に対し、階数を $r$、$E(K)[p]$ の次元を $t$ とする。$S_1=\operatorname{Sel}_p(E/K)$、$X=\Sha(E/K)$ と書けば
 
 $$
 \dim_{\mathbb F_p}S_1=r+t+\dim_{\mathbb F_p}X[p].
@@ -92,6 +100,7 @@ $$
 
 自由部分と有限部分を別々に $p$ で割り、完全列の次元を足します。最後に $p$ べき位数の元から位数 $p$ の元を作ります。
 
+<!-- proof-start -->
 ### 証明
 
 $A/pA\simeq(\mathbb Z/p)^r\oplus F/pF$ です。有限群 $F$ 上の $p$ 倍写像の核は $F[p]$、像は $pF$ なので
@@ -109,6 +118,7 @@ $$
 従って次元を足すと主張の等式になります。無限位数点 $P$ があれば $r\ge1$。三項は非負なので $\dim S_1\le1$ なら $r=1,t=0,X[p]=0$ です。
 
 仮に $X[p^\infty]$ に非零元 $x$ があれば、その位数を $p^k$ として $p^{k-1}x$ が位数 $p$ の元になります。これは $X[p]=0$ に反します。
+<!-- proof-end -->
 
 ### 適用例
 
@@ -123,10 +133,17 @@ $p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\in
 <!-- formal-statement-start -->
 > **定理（Kolyvaginの一段Selmer制御：引用）**
 >
-> 第1節の $E,K,\phi,P_K$ に対し、$p\nmid6Nd$、$\rho_{E,p}$ が $\operatorname{GL}_2(\mathbb F_p)$ への全射で、すべての $v\mid N$ で $E(K_v)/pE(K_v)=0$ とする。$P_K$ の $E(K)/pE(K)$ における像が非零なら
+> 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る基本Heegnerトレース $P_K$ をとる。
+> 素数 $p$ は $6Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現が全射であるとする。さらにすべての $v\mid N$ で
+
+$
+E(K_v)/pE(K_v)=0
+$
+
+> とする。$P_K$ の $E(K)/pE(K)$ における像が非零なら
 
 $$
-S_1=\mathbb F_p\delta(P_K).
+\operatorname{Sel}_p(E/K)=\mathbb F_p\delta(P_K).
 $$
 <!-- formal-statement-end -->
 
@@ -141,7 +158,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Kolyvaginの階数一・有限性定理：引用）**
 >
-> 第1節の $E,K,\phi,P_K$ に対し、$P_K$ が無限位数なら
+> 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る基本Heegnerトレース $P_K$ をとる。$P_K$ が無限位数なら
 
 $$
 \operatorname{rank}E(K)=1,\qquad \#\Sha(E/K)<\infty.
@@ -152,17 +169,24 @@ $$
 
 ## 6. 指数と長さの評価
 
-有限 $p$ 群 $B$ の長さを $\log_p\#B$ と書きます。例えば $B=\mathbb Z/p^2\oplus\mathbb Z/p$ なら長さは $2+1=3$ です。完全列 $0\to B_1\to B_2\to B_3\to0$ では $\#B_2=\#B_1\#B_3$ なので長さが加法的です。
+位数が $p$ のべきである有限アーベル群 $B$ の長さを $\log_p\#B$ と書きます。例えば $B=\mathbb Z/p^2\oplus\mathbb Z/p$ なら長さは $2+1=3$ です。完全列 $0\to B_1\to B_2\to B_3\to0$ では $\#B_2=\#B_1\#B_3$ なので長さが加法的です。
 
 <a id="thm-bsd18-index"></a>
 
 <!-- formal-statement-start -->
 > **定理（Heegner点指数による素数成分の上界：引用）**
 >
-> 第1節の設定で $P_K$ が無限位数とする。$p\nmid 2Nd$ で $\rho_{E,p}$ が全射とする。$I=[E(K):\mathbb Z P_K]$、$m=\operatorname{ord}_p(I)$ とすると
+> 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る無限位数の基本Heegnerトレース $P_K$ をとる。
+> 素数 $p$ は $2Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現は全射とする。Heegner点の指数の $p$ 進付値を
+
+$
+m=\operatorname{ord}_p[E(K):\mathbb ZP_K]
+$
+
+> とすると
 
 $$
-\#X[p^\infty]\le p^{2m}.
+\#\Sha(E/K)[p^\infty]\le p^{2m}.
 $$
 <!-- formal-statement-end -->
 
@@ -170,12 +194,13 @@ $I$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-koly
 
 この評価から有限段の長さを再構成できます。
 
-<a id="thm-bsd18-length"></a>
+<a id="prop-bsd18-length"></a>
 
 <!-- formal-statement-start -->
 > **命題（Selmer長さから素数成分への移行）**
 >
-> 数体上の楕円曲線で $E(K)\simeq\mathbb Z^r\oplus F$（$F$ 有限）とする。素数 $p$ と整数 $C\ge0$ に対し、すべての整数 $n\ge1$ について
+> 数体 $K$ 上の楕円曲線 $E$ で $E(K)\simeq\mathbb Z^r\oplus F$（$F$ 有限）とする。素数 $p$ に対し $S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ とする。
+> 整数 $C\ge0$ が存在し、すべての整数 $n\ge1$ について
 
 $$
 \log_p\# S_n-nr-\log_p\#F[p^n]\le C
@@ -188,6 +213,7 @@ $$
 
 有限係数の完全列から自由部分と有限位数部分を引きます。増大する群の位数が一様に有界なら、増大は有限段で停止します。
 
+<!-- proof-start -->
 ### 証明
 
 $A/p^nA\simeq(\mathbb Z/p^n)^r\oplus F/p^nF$ です。$p^n$ 倍写像の核と像から $\#F/p^nF=\#F[p^n]$。従って [有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の位数を取ると
@@ -197,6 +223,7 @@ $$
 $$
 
 仮定の左辺は $\log_p\#X[p^n]$ そのものです。$X[p^n]\subseteq X[p^{n+1}]$ で位数は $p^C$ 以下。真の包含が起こるたびに位数は少なくとも $p$ 倍になるので、真の包含は高々 $C$ 回です。最後の真の包含以降すべて等しくなり、和集合 $X[p^\infty]$ の位数も $p^C$ 以下となります。
+<!-- proof-end -->
 
 全素数への移行にはさらに条件が要ります。$X$ はねじれ群（各類は有限拡大で消え、制限・余制限の合成が拡大次数倍となる）なので素数成分の直和です。各成分が有限でも、例えば $\bigoplus_q\mathbb Z/q$（$q$ は全素数）は無限群です。従って全体の有限性には、有限個を除く成分が零であり、残る各成分が有限であることが必要です。
 
@@ -292,7 +319,7 @@ $r=1$、$F=\mathbb Z/9$、$p=3$ とする。全 $n\ge1$ で $\log_3\#S_n\le n+\m
 <!-- solution-start -->
 ### 詳細解答
 
-$\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。$n=1$ なら9、$n=2$ なら81。仮定から $\log_3\#S_n-n-\min(n,2)\le4$ がすべての $n$ で成立する。[Selmer長さから素数成分への移行](#thm-bsd18-length) を $C=4$ で適用して $\#X[3^\infty]\le81$。
+$\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。$n=1$ なら9、$n=2$ なら81。仮定から $\log_3\#S_n-n-\min(n,2)\le4$ がすべての $n$ で成立する。[Selmer長さから素数成分への移行](#prop-bsd18-length) を $C=4$ で適用して $\#X[3^\infty]\le81$。
 <!-- solution-end -->
 
 <a id="bsd18-b3"></a>
@@ -348,5 +375,6 @@ $63=3^2\cdot7$ で $m=\operatorname{ord}_7(I)=1$。[Heegner点指数による素
 ## 参考文献
 
 - H. Darmon, [Rational Points on Modular Elliptic Curves](https://math.mcgill.ca/darmon/pub/Articles/Research/36.NSF-CBMS/chapter.pdf), CBMS 101, AMS, 2004, §§3.8, 10.1–10.3, Theorems 3.21, 10.1, 10.2.
+- W. Stein, [The Birch and Swinnerton-Dyer Conjecture, §3.4](https://wstein.org/books/bsd/bsd/node44.html), Propositions 3.26–3.27.
 - B. H. Gross, Kolyvagin's work on modular elliptic curves, in *L-functions and arithmetic*, LMS Lecture Note Series 153, Cambridge University Press, 1991, pp.235–256, §6.
 - D. Jetchev, [Global divisibility of Heegner points and Tamagawa numbers](https://doi.org/10.1112/S0010437X08003497), Compositio Math. 144 (2008), 811–826, §§1, 4.1.4.
