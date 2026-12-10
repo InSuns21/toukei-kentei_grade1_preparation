@@ -1,7 +1,7 @@
 chapter: HCP12
 scope: dream-theater
 coverage: complete
-prerequisites: [HCP4, HCP5, HCP10, HCP11]
+prerequisites: [HCP4, HCP5, HCP8, HCP10, HCP11, ETO12]
 forward_references: []
 concepts:
   - id: hodge-conjecture.middle-primitive-projection
@@ -16,3 +16,9 @@ concepts:
     introduction: formal
     introduction_aliases: ["命題（原始成分の生成判定）"]
     requires: [hodge-conjecture.middle-primitive-projection, hodge-conjecture.rational-divisor-surjectivity, hodge-conjecture.cycle-hodge-type, intersection-theory.cyc-class-ring-map]
+  - id: hodge-conjecture.cubic-fourfold-integral
+    name: 三次超曲面の整数Hodge予想
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（三次超曲面の整数Hodge予想）"]
+    requires: [hodge-conjecture.integral-hodge-class, hodge-conjecture.intermediate-jacobian, hodge-conjecture.normal-function]
