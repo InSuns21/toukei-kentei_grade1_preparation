@@ -1,0 +1,61 @@
+chapter: RHP23
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP22, RHP18, RHP15]
+forward_references: []
+concepts:
+  - id: rh-proof-study.eigenprojection-splitting
+    name: "点分離からの固有射影"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.eigenprojection-defect
+    name: "固有射影の合同欠陥"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.eigenprojection-splitting, rh-proof-study.finite-index-local-length, algebra.pid-submodule-free]
+  - id: rh-proof-study.eigenprojection-quotient
+    name: "射影商の表示と対称性"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.eigenprojection-defect]
+  - id: rh-proof-study.eigensystem-congruence-ideal
+    name: "固有系の合同イデアル"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.eigenprojection-splitting]
+  - id: rh-proof-study.component-congruence-bound
+    name: "成分別合同指数による長さ上界"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.eigenprojection-defect, rh-proof-study.eigensystem-congruence-ideal]
+  - id: rh-proof-study.relation-matrix-torsion-length
+    name: "関係行列の小行列式と捩れ長さ"
+    kind: lemma
+    introduction: formal
+    requires: [algebra.smith-normal-form-theorem, algebra.determinantal-ideal-invariance, algebra.module-cokernel]
+  - id: rh-proof-study.determinant-congruence-fitting-bound
+    name: "行列式による合同指数の Fitting 評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.relation-matrix-torsion-length, rh-proof-study.eigensystem-congruence-ideal]
+  - id: rh-proof-study.trimmed-eigenprojection-defect
+    name: "成分除去の合同欠陥比較"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.eigenprojection-defect, rh-proof-study.finite-index-local-length]
+  - id: rh-proof-study.global-trimming-defect-budget
+    name: "成分除去費用の大域和"
+    kind: corollary
+    introduction: formal
+    requires: [rh-proof-study.trimmed-eigenprojection-defect, rh-proof-study.normalized-local-sums]
+  - id: rh-proof-study.grouped-congruence-bound
+    name: "集合別合同指数と局所比較"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.eigensystem-congruence-ideal, rh-proof-study.relation-matrix-torsion-length]
+  - id: rh-proof-study.congruence-fiber-descent
+    name: "合同イデアルの繊維比較"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.eigensystem-congruence-ideal]
