@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [BSD16, BSD8, GCO2, GCO7, IWA18]
 forward_references: []
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 concepts:
   - id: elliptic-curve.bsd17-prime
     name: "Kolyvagin補助素数"
