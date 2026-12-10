@@ -490,7 +490,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-包含を $i:U_{r+1}\hookrightarrow U_r$、$j_s:U_s\hookrightarrow X$（$s=r,r+1$）と書く。$\rho_s$ は $s$ 個の穴への周期写像とする。
+包含を $i:U_{r+1}\hookrightarrow U_r$、$j_s:U_s\hookrightarrow X$（$s=r,r+1$）と書く。$\rho_s$ は $s$ 個の小円周への評価を成分とする第2節の $\rho$ とする。
 
 前からある穴の小円周を同じものに選べば、[引き戻しの反変性と評価](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-pullback)により、$\langle i^*v,[\gamma]\rangle=\langle v,i_*[\gamma]\rangle$ なので引き戻しの周期は元の周期を保つ。
 
