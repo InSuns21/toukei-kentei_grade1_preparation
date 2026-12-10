@@ -10,9 +10,19 @@
 
 ## 2. 周期を組み込んだ級数
 
-$F$ を総実数体、$E/F$ を CM 拡大（全ての実埋め込みで複素となる二次拡大）とし、$V$ を非退化 Hermitian 空間とする。$G=\mathrm U(V)$ はその形式を保つ線形変換の群である。$\mathbb A$ は $F$ のアデール、$\mathbb A_f$ はその有限素点部分で、$G(\mathbb A)=G_\infty\times G(\mathbb A_f)$ と書く。$[G]=G(F)\backslash G(\mathbb A)$ とする。左商は左からの群作用の軌道の集合であり、関数を商上で積分するには代表元を変えても値が変わらないことが必要である。
+$F$ を総実数体、$E/F$ を [CM拡大](../RHP6/index.md#def-rhp6-cm-field)（総実数体の総虚二次拡大）とし、$V$ を [CM数体上のHermitian空間](../RHP7/index.md#def-rhp7-cm-hermitian) とする。
 
-ここで使う Bessel 部分群は $S=N\rtimes H$。$N$ はユニポテント群（線形表示で全固有値が1となる群）、$H=\mathrm U(W)$ は全実素点で正定値の Hermitian 空間 $W$ のユニタリ群とする。積は $(n,a)(n',a')=(na n'a^{-1},aa')$。$\psi:N(\mathbb A)\to\mathbb C^\times$ は絶対値1の指標で、$N(F)$ 上1、$H(\mathbb A)$ の共役で不変とする。
+形式は第二変数線形、第一変数共役線形で、全ての相手との値が零になるベクトルは零に限られる。$G=\mathrm U(V)$ はその形式を保つ $E$ 線形可逆変換の群である。正定値性は非退化性より強く、$V$ には要求しない。
+
+$\mathbb A$ は $F$ のアデール、$\mathbb A_f$ はその有限素点部分で、$G(\mathbb A)=G_\infty\times G(\mathbb A_f)$ と書く。
+
+$[G]=G(F)\backslash G(\mathbb A)$ とする。左商は左からの群作用の軌道の集合であり、関数を商上で積分するには代表元を変えても値が変わらないことが必要である。
+
+ここで使う Bessel 部分群は $S=N\rtimes H$。$N$ はユニポテント群（線形表示で全固有値が1となる群）、$H=\mathrm U(W)$ は全実素点で正定値の Hermitian 空間 $W$ のユニタリ群とする。
+
+半直積では各元を一意に $na$ と書け、$H$ は $N$ に共役で作用する。積は $(n,a)(n',a')=(na n'a^{-1},aa')$。
+
+$\psi:N(\mathbb A)\to\mathbb C^\times$ は絶対値1の連続群準同型（指標）で、$N(F)$ 上1、$H(\mathbb A)$ の共役で不変とする。
 
 部分群 $L=N,H,S$ について $[L]=L(F)\backslash L(\mathbb A)$、$L_\infty$ をその無限素点成分と書く。
 
@@ -44,19 +54,45 @@ $$
 > を Bessel周期とする。
 <!-- formal-statement-end -->
 
-$n$ の代表元を左から $n_0\in N(F)$ で変えても $\theta,\psi$ は不変である。$a$ を $h_0a$ に変えると $nh_0a=h_0(h_0^{-1}nh_0)a$ となる。$h_0$ は $G(F)$ に属し、共役は $\psi$ と測度を保つので内側積分は変わらない。絶対値は積分領域の体積に $\|\theta\|_\infty\|\Psi\|_\infty$ を掛けたもの以下である。
+$n$ の代表元を左から $n_0\in N(F)$ で変えても $\theta,\psi$ は不変である。$a$ を $h_0a$ に変えると $nh_0a=h_0(h_0^{-1}nh_0)a$ となる。$h_0$ は $G(F)$ に属し、$n'=h_0^{-1}nh_0$ は $N(F)$ を保つ共役による商の変数変換である。測度と指標が保存されるので
+
+$$
+\int_{[N]}\theta(nh_0a)\psi(n)\,dn
+=\int_{[N]}\theta(n'a)\psi(n')\,dn'.
+$$
+
+$\Psi(h_0a)=\Psi(a)$ も使えば外側の被積分関数は $[H]$ 上で定まる。周期の絶対値は $\operatorname{vol}[N]\operatorname{vol}[H]\|\theta\|_\infty\|\Psi\|_\infty$ 以下である。ここで $\|\cdot\|_\infty$ は有界な代表関数の絶対値の上限を表す。
 
 <!-- definition-example-start: def-rhp16-bessel-period -->
 **定義の確認**
 
-有限模型で $G=N=\mathbb Z/3\mathbb Z$、$H=\{0\}$、有理点に相当する部分群を $\{0\}$ とし、測度を確率測度とする。$\psi(n)=e^{2\pi i n/3}$、$\theta(n)=\overline{\psi(n)}$、$\Psi=2$ とすれば $\psi$ の絶対値は1、共役不変性は群が可換なので成立し、各項は2だから周期は2である。$\theta=1$ では $1+\psi(1)+\psi(2)=0$ なので周期は0になる。正しい指標成分を選ぶ機能が見える。
+有限模型で $G=N=\mathbb Z/3\mathbb Z$、$H=\{0\}$、有理点に相当する部分群を $\{0\}$ とし、測度を確率測度とする。
+
+$\psi(n)=e^{2\pi i n/3}$、$\theta(n)=\overline{\psi(n)}$、$\Psi=2$ とすれば $\psi$ の絶対値は1、共役不変性は群が可換なので成立し、指標の積は $\psi(n+n')=\psi(n)\psi(n')$ であり、各項は $\theta(n)\psi(n)\Psi=2|\psi(n)|^2=2$。確率測度では積分は三点の平均なので周期は2である。
+
+$\theta=1$ では $\omega=e^{2\pi i/3}$ とすると $(1-\omega)(1+\omega+\omega^2)=1-\omega^3=0$ かつ $\omega\ne1$ なので、周期は $2(1+\omega+\omega^2)/3=0$ になる。正しい指標成分を選ぶ機能が見える。
 
 有理点に対応する部分群が自明なので、$\theta,\Psi$ の左不変性と $\psi$ の自明性は成立する。有限群の全関数は有界可測で、$[N]$ と $[H]$ の体積はともに1である。従って定義のすべての条件を確認してから周期を計算できている。
 <!-- definition-example-end -->
 
-級数の各項の元になる可測関数を種関数と呼ぶ。有限素点ではコンパクト開部分群 $K_2\subset G(\mathbb A_f)$ とそのユニタリ指標 $\chi$、点 $x\in G(\mathbb A_f)$ を選ぶ。無限素点では $H_\infty$ の有限次元ユニタリ表現 $\sigma$ を持つ空間 $V_\sigma$ と、可測関数 $W_0:G_\infty\to V_\sigma$ を用意する。$\sigma(nh)=\psi_\infty(n)\sigma(h)$ と拡張できるのは $\psi$ が $H$ の共役で不変だからである。$W_0(sy)=\sigma(s)W_0(y)$ と仮定すれば、そのノルムは $S_\infty\backslash G_\infty$ 上の関数となる。
+級数の各項の元になる可測関数を種関数と呼ぶ。有限素点ではコンパクト開部分群 $K_2\subset G(\mathbb A_f)$ とそのユニタリ指標 $\chi$、点 $x\in G(\mathbb A_f)$ を選ぶ。
 
-列形式 $T$ は $V_\sigma$ から $[H]$ 上の可測関数への線形写像で、$T(\sigma(h)\xi)(a)=T(\xi)(ah)$ と $\lvert T(\xi)(a)\rvert\le C_T\|\xi\|$ を満たす。可測な種関数 $\Phi_T$ は $G_\infty\times S(\mathbb A_f)xK_2$ に台を持ち、右から $K_2$ を作用させると $\chi(k)$ 倍され、次式を満たすものとする。
+無限素点では $H_\infty$ の有限次元ユニタリ表現 $\sigma$ を持つ空間 $V_\sigma$ と、可測関数 $W_0:G_\infty\to V_\sigma$ を用意する。
+
+$\psi_\infty$ は $\psi$ の無限素点成分への制限である。同じ記号 $\sigma$ で $S_\infty$ への拡張を表し、$\sigma(nh)=\psi_\infty(n)\sigma(h)$ と置く。半直積の積と指標の共役不変性により
+
+$$
+\begin{aligned}
+\sigma((n,h)(n',h'))
+&=\psi_\infty(nhn'h^{-1})\sigma(hh')\\
+&=\psi_\infty(n)\psi_\infty(n')\sigma(h)\sigma(h')\\
+&=\sigma(nh)\sigma(n'h')
+\end{aligned}
+$$
+
+となり、絶対値1のスカラーとユニタリ写像の積なのでこの拡張もユニタリである。$W_0(sy)=\sigma(s)W_0(y)$ と仮定すれば $\|W_0(sy)\|=\|W_0(y)\|$ で、そのノルムは $S_\infty\backslash G_\infty$ 上の関数となる。
+
+列形式 $T$ は $V_\sigma$ から $[H]$ 上の可測関数への線形写像で、$T(\sigma(h)\xi)(a)=T(\xi)(ah)$（$h\in H_\infty$、$a\in H(\mathbb A)$）と $\lvert T(\xi)(a)\rvert\le C_T\|\xi\|$ を満たす。可測な種関数 $\Phi_T$ は $G_\infty\times S(\mathbb A_f)xK_2$ に台を持ち、右から $K_2$ を作用させると $\chi(k)$ 倍され、次式を満たすものとする。
 
 $$
 \Phi_T(na(y,x))=\psi(n)T(W_0(y))(a).
@@ -64,7 +100,15 @@ $$
 
 この式で矛盾なく定まる種関数の存在を入力とする。例えば有限模型で $G=N=\mathbb Z/3\mathbb Z$、$H$ と有限部分を自明、$W_0(y)=\psi(y)$、$V_\sigma=\mathbb C$、$T(\xi)=2\xi$ と置けば、$\Phi_T(n+y)=2\psi(n+y)$ が全条件を満たす。
 
-一般の場合も $n_0a_0\in S(F)$ による左移動で $\psi(n_0)=1$、$\psi(a_0na_0^{-1})=\psi(n)$、$T(\xi)(a_0a)=T(\xi)(a)$ となるので $\Phi_T$ は左 $S(F)$ 不変である。
+一般の場合も $n_0a_0\in S(F)$ による左移動では、$n_0a_0na=(n_0a_0na_0^{-1})(a_0a)$ となる。種関数の式を使うと
+
+$$
+\Phi_T(n_0a_0na(y,x))
+=\psi(n_0)\psi(a_0na_0^{-1})T(W_0(y))(a_0a)
+=\Phi_T(na(y,x)).
+$$
+
+最後は指標の自明性・共役不変性と $T$ の値が $[H]$ 上の関数であることによる。台を含む集合 $G_\infty\times S(\mathbb A_f)xK_2$ は左 $S(\mathbb A)$ 不変で、右 $K_2$ 同変性もあるので、この集合の外も含め $\Phi_T$ は左 $S(F)$ 不変である。
 
 <a id="def-rhp16-bessel-poincare"></a>
 
@@ -84,9 +128,15 @@ $$
 <!-- definition-example-start: def-rhp16-bessel-poincare -->
 **定義の確認**
 
-例として $G=\mathbb Z/6\mathbb Z$、$\Gamma=\{0,2,4\}$、$\Delta=\{0\}$ を $G(F),S(F)$ の代わりに使う。$N,H$ を自明、無限部分を $G$ として種関数 $\Phi(g)$ を $g=0$ のとき2、$g=1$ のとき1、その他0と置く。$P(g)=\Phi(g)+\Phi(g+2)+\Phi(g+4)$ は偶数類で2、奇数類で1となる。$\Gamma$ の左移動は和の添字を並べ替え、商上の関数になっている。有限模型なので絶対収束も成り立つ。
+例として $G=\mathbb Z/6\mathbb Z$、$\Gamma=\{0,2,4\}$、$\Delta=\{0\}$ を $G(F),S(F)$ の代わりに使う。
 
-$\Phi$ は $\Delta$ に関して左不変で、有限部分とその指標は自明である。種関数の無限部分を $W_0=\Phi$、列を恒等写像として実現できる。よって種関数の条件を満たし、三項の和で定義した級数は全点で絶対収束する。
+$N,H$ を自明、無限部分を $G$ として種関数 $\Phi(g)$ を $g=0$ のとき2、$g=1$ のとき1、その他0と置く。
+
+$P(g)=\Phi(g)+\Phi(g+2)+\Phi(g+4)$ は偶数類で2、奇数類で1となる。$\Gamma$ の左移動は和の添字を並べ替え、商上の関数になっている。有限模型なので絶対収束も成り立つ。
+
+$\Phi$ は $\Delta$ に関して左不変で、有限部分とその指標は自明である。$V_\sigma=\mathbb C$ とし、無限部分の $W_0=\Phi$、$T(\xi)=\xi$（一点上の定数関数）と取る。
+
+$H,N$ が自明なので $W_0$ の同変条件と $T$ の移動条件は恒等式となり、$C_T=1$ とできる。よって種関数の条件を満たし、三項の和で定義した級数は全点で絶対収束する。
 <!-- definition-example-end -->
 
 ## 3. 展開を正当化する
@@ -134,7 +184,11 @@ $$
 =\int_{S(F)\backslash G(\mathbb A)}f.
 $$
 
-最後の商を $[S]$ と $S(\mathbb A)\backslash G(\mathbb A)$ に沿って積分する。$f=|\Phi_T|$ とすると $K_2$ 不変であり、$[S]$ に沿って積分した関数は $S(\mathbb A)$ 不変であり、有限部分の台の商では一定である。従って
+最後の商を $[S]$ と $S(\mathbb A)\backslash G(\mathbb A)$ に沿って積分する。$f=|\Phi_T|$ とすると右 $K_2$ 不変である。
+
+$F_f(g)=\int_{[S]}f(sg)\,ds$ と書けば、$s_0\in S(\mathbb A)$ に対して $s'=ss_0$ と変数を移せる。$S$ はユニモジュラーなので右移動は商測度を保存し、$F_f(s_0g)=F_f(g)$ である。
+
+有限部分の台の商は $xK_2$ の像であり、右 $K_2$ 不変性から各無限素点代表 $y$ について $F_f((y,xk))=F_f((y,x))$。そこで第2節の種関数の式を代入すると、
 
 $$
 \begin{aligned}
@@ -145,7 +199,11 @@ $$
 \end{aligned}
 $$
 
-右辺が有限だから、非負の和はほとんど至る所有限であり、$P_T$ の絶対値もその和以下である。左不変性は $\gamma$ の置換から従い、右同変性は各項の $\chi(k)$ 倍から従う。代表元を変えても $\Phi_T$ の左 $S(F)$ 不変性により各項は同じである。
+右辺が有限だから、非負の和はほとんど至る所有限であり、$P_T$ の絶対値もその和以下である。
+
+右から $\gamma_0\in G(F)$ を剰余類の添字に掛ける操作は全単射なので、$g\mapsto\gamma_0g$ で非負和と級数の値は変わらない。$g\mapsto gk$（$k\in K_2$）でも非負和は変わらず、級数は各項の $\chi(k)$ 倍となる。
+
+従って発散点集合は両移動で不変な零測度集合であり、そこで $P_T=0$ と定めれば左不変性・右同変性を保った可積分な代表関数が得られる。代表元を変えても $\Phi_T$ の左 $S(F)$ 不変性により各項は同じである。
 
 次に $f=\theta\Phi_T$ を考える。絶対値の積分は上の評価の $\|\theta\|_\infty$ 倍以下である。$\theta$ の右指標と $\Phi_T$ の右指標の積は1なので、積を $[S]$ に沿って積分した関数も有限部分の商上で一定となる。実部と虚部の正部分・負部分はいずれも可積分である。各非負部分に上の基本領域の分割と商方向への積分を適用する。[Fubiniの定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) で積分を交換すれば
 
@@ -158,7 +216,7 @@ $$
 \end{aligned}
 $$
 
-$\theta(na(y,x))$ は $R_{(y,x)}\theta(na)$ であるから、定義を代入すれば主張の右辺となる。
+$\theta(na(y,x))$ は $R_{(y,x)}\theta(na)$ であるから、[Bessel周期](#def-rhp16-bessel-period) の定義を代入すれば主張の右辺となる。
 <!-- proof-end -->
 
 この証明が与えるのは $L^1([G])$ までである。例えば $0<t<1$ 上の $t^{-2/3}$ は積分が3だが、二乗の積分は発散する。従って保型形式の Hilbert 空間に $P_T$ が属することは別に確かめる必要がある。
@@ -185,7 +243,7 @@ $$
 
 ## 4. 二段ずつの seesaw による関係式の移送
 
-[seesaw identity](../../AFR/AFR21/index.md#thm-afr21-seesaw-identity) は、整合する核を使った二重積分の順序交換により、持ち上げを周期の反対側へ移せることを示す。今回の鎖では二段を一組として扱う。段数を $m=2n+2$ とする。下から数えたレベル $j=2k$ と Bessel 周期の階数 $\rho$ は $j+2\rho+2=m$ を満たす。二段上へ移ると $j$ は2増え、$\rho$ は1減る。
+[seesaw identity](../../AFR/AFR21/index.md#thm-afr21-seesaw-identity) は、整合する核を使った二重積分の順序交換により、持ち上げを周期の反対側へ移せることを示す。今回の鎖では二段を一組として扱う。この節の $n$ は群元ではなく非負整数で、段数を $m=2n+2$ とする。下から数えたレベル $j=2k$ と Bessel 周期の階数 $\rho$ は $j+2\rho+2=m$ を満たす。二段上へ移ると $j$ は2増え、$\rho$ は1減る。
 
 原資料では各組 $s$（局所指標・基点等の選択の一組）に対して、レベル $j$ の列 $\psi'$ と行関数の族 $G$ の周期を
 
@@ -199,7 +257,7 @@ $$
 
 と書く。ここで $\mathrm{Ch}_j$ は有限なラベル集合、$\mathrm{rd}_j$ は列と枠の選択 $y$ から得る試験関数、$v$ は無限素点の表現ベクトル、$\mathcal B_j^\rho$ は第2節の形の周期である。$\mathrm{tr}(e)f=\sum_g e(g)R_gf$ は有限和の平行移動であり、$G(v)$ は $v$ に線形に依存する保型関数とする。
 
-二段の計算には次のデータを使う。$\iota_j$ は上のレベルから下への theta 持ち上げ、$S_j,K_j$ は許された列の範囲を保って列を移す写像であり、二段上への列は $K_{j+1}K_jS_j\psi'$ となる。$\Theta_j$ は核を積分して得る持ち上げで、$\mathrm{It}_j$ は無限素点のFock 模型の多項式ベクトル $P$ と上段の表現ベクトル $v$ のテンソル積を下段の表現ベクトルに移す写像である。原資料の T1 は
+二段の計算には次のデータを使う。$\iota_j$ は上のレベルから下への theta 持ち上げ、$S_j,K_j$ は許された列の範囲を保って列を移す写像であり、二段上への列は $K_{j+1}K_jS_j\psi'$ となる。$\Theta_j$ は核を積分して得る持ち上げで、$\mathrm{It}_j$ は無限素点の[Fock模型](../RHP10/index.md#def-rhp10-fock-translation) の多項式ベクトル $P$ と上段の表現ベクトル $v$ のテンソル積を下段の表現ベクトルに移す写像である。原資料の T1 は
 
 $$
 \Theta_j(G(v);P)=c_I(j)(\iota_jG)(\mathrm{It}_j(P\otimes v))
@@ -216,7 +274,11 @@ $$
 {\operatorname{vol}(K_\ell\cap R_\ell)}.
 $$
 
-これは $K_\ell$ 上で商積分公式を使ったとき、各ファイバーの体積が分母になるからである。局所積分が絶対収束し、積分の台・不変性が両方の方向で成り立つ場合、内側を積分して $\nu_{j+2}$ 倍、外側を積分して $\nu_{j+1}$ 倍を得る。従って体積係数は $\kappa_j=\nu_{j+1}\nu_{j+2}>0$。局所核の基点移動の係数を $\mathrm{sc}_j,\mathrm{sc}_{j+1}$、ねじれ素点・レベル・残る局所核の係数を $c_Q,c_G,c_T$ とすると、T2 の全係数は
+これは $K_\ell$ 上で商積分公式を使ったとき、各ファイバーの体積が分母になるからである。
+
+局所積分が絶対収束し、積分の台・不変性が両方の方向で成り立つ場合、内側を積分して $\nu_{j+2}$ 倍、外側を積分して $\nu_{j+1}$ 倍を得る。従って体積係数は $\kappa_j=\nu_{j+1}\nu_{j+2}>0$。
+
+局所核の基点移動の係数を $\mathrm{sc}_j,\mathrm{sc}_{j+1}$、ねじれ素点・レベル・残る局所核の係数を $c_Q,c_G,c_T$ とすると（この節の $c_T$ は局所核の係数で、第2節の大文字 $C_T$ とは異なる）、T2 の全係数は
 
 $$
 c_V(j)=\kappa_j\,\mathrm{sc}_j\,\mathrm{sc}_{j+1}\,c_Q\,c_G\,c_T.
@@ -249,7 +311,7 @@ d_i&=c_V(j;s_i)c_K(j;s_i)c_K(j+1;s_i)
 \end{aligned}
 $$
 >
-> 二段局所積分の値が任意の無限素点データ $(a,a',P_1,P_2,y,w)$ に対して
+> 二段局所積分の値が任意の無限素点データ $(a,a',P_1,P_2,y,w)$（$a,a'$ は群方向のパラメータ、$P_1,P_2$ は二段の多項式ベクトル、$y$ は枠、$w$ は上段の表現ベクトル）に対して
 
 $$
 J_i=d_i\sum_{y'}a(y')A_i(y',\tau_{a'}w)
@@ -322,7 +384,7 @@ d_{ik}
 \left(\prod_{\ell>k}b_{i\ell}\right)D_{i,k+1}=0
 $$
 
-とする。空積は1である。最初 $k=n$ ではこれは仮定である。移送命題における係数を $\alpha_i(\prod_{\ell<k}d_{i\ell})(\prod_{\ell>k}b_{i\ell})$ と選ぶと
+とする。空積は1である。最初 $k=n$ ではこれは仮定である。[二段周期関係の移送](#prop-rhp16-double-step) における係数を $\alpha_i(\prod_{\ell<k}d_{i\ell})(\prod_{\ell>k}b_{i\ell})$ と選ぶと
 
 $$
 \sum_i\alpha_i
@@ -333,7 +395,7 @@ $$
 これは $k-1$ における上段の関係そのものとなる。$k=n,n-1,\ldots,0$ と繰り返すと $k=0$ で全ての $d$ が $b$ へ置き換わり、結論となる。
 <!-- proof-end -->
 
-例えば $m=4$ では $k=0,1$、階数は1から0へ移る。$d=(2,3)$、$b=(5,7)$、$c_P=11$ なら $c_{\mathrm{top}}=66,c_{\mathrm{bot}}=35$。一つの項の係数は移送の順に $2\cdot3\cdot11$（尾の係数）、$2\cdot7$（レベル2の係数）、$5\cdot7$（レベル0の係数）となる。
+例えば $m=4$ では $k=0,1$、下段から見た階数は1と0である。その直上の尾は形式的な上端であって、負の階数のBessel周期を定義するわけではない。$d=(2,3)$、$b=(5,7)$、$c_P=11$ なら $c_{\mathrm{top}}=66,c_{\mathrm{bot}}=35$。一つの項の係数は移送の順に $2\cdot3\cdot11$（尾の係数）、$2\cdot7$（レベル2の係数）、$5\cdot7$（レベル0の係数）となる。
 
 ### 正定値側の周期との比較
 
@@ -345,16 +407,16 @@ $$
 - D2：$F$ を表す上段の関数 $G_F$ について、$\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,\varphi),G_F)=\mathrm{perCol}_t(\varphi,F)$。
 - D3：$G_F$ を鎖に沿って持ち上げた値が $\mathcal R_F$ となる。
 - D4：基準の組 $\mu_0$ で、許された任意の行 $\mathcal R$ を鎖の持ち上げで表せる。対応する上段の関数を $G_{\mathcal R}$ とする。
-- D5：ここでは部分群の記号 $S$ と区別して、列空間上の線形全単射 $S$ がノルムを $r>0$ 倍し、共通の非零定数 $\varsigma$ で
+- D5：列空間上の線形全単射 $S_{\mathrm{col}}$ がノルムを $r>0$ 倍し、共通の非零定数 $\varsigma$ で
 
 $$
 \mathrm{tail}(\mathrm{up}_{n+1}\mathrm{col}_0(t,\varphi),G)
-=\varsigma\,\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,S\varphi),G).
+=\varsigma\,\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,S_{\mathrm{col}}\varphi),G).
 $$
 
 - D6：各組で $c_{\mathrm{top}}(t)\ne0$。
 
-$U_u=S^{-1}$ と置けば、$\|U_u\varphi\|=\|\varphi\|/r$。T1 と D6 によって次の $c(t)$ は非零である。
+$U_u=S_{\mathrm{col}}^{-1}$ と置く。$S_{\mathrm{col}}U_u\varphi=\varphi$ なので $\|\varphi\|=r\|U_u\varphi\|$、従って $\|U_u\varphi\|=\|\varphi\|/r$。T1 と D6 によって次の $c(t)$ は非零である。
 
 $$
 c(t)=\frac{c_{\mathrm{top}}(t)\varsigma}{c_{\mathrm{bot}}(t)}.
@@ -448,9 +510,31 @@ $$
 \langle f,g\rangle=\int_{[G]}\overline{f(h)}g(h)\,dh.
 $$
 
-列空間 $\mathcal C_u$ を第2節の $T$ の空間とし、$\mathcal P_u:T\mapsto P_T$ が $\mathcal H$ へ入ることを仮定する。行埋め込み $\mathbf s:Y_v\to\mathcal H$ は反線形等長、列埋め込み $\iota_u:V_{u,v}\to\mathcal C_u$ は線形等長とする。第一変数の反線形性と $\mathbf s$ の反線形性が打ち消し合うので、$\langle\mathbf s(F),\mathcal P_u\iota_u\varphi\rangle$ は $F,\varphi$ に線形である。
+列空間 $\mathcal C_u$ は、第2節の種関数の条件を共通の $W_0,x,K_2,\chi$ で満たす $T$ からなる複素内積空間とする。
 
-$z\in G(\mathbb A_f)$ を中心元とし、$R_zf(g)=f(gz)$ と置く。$G$ のユニモジュラー性から $[G]$ の測度は右移動で保存される。従って $\|R_zf\|_2=\|f\|_2$、逆は $R_{z^{-1}}$ であり、$R_z$ はユニタリ作用素である。中心元であることから $R_zR_h=R_hR_z$、特に右 $K_2$ の同変性を保つ。$R_z$ が行の像をそれ自身へ全射的に写すことを追加の入力とする。
+$V_{u,v},Y_v$ にも正定値Hermitian内積を入れる。台を含む集合の各元は $na(y,x)k$ と書けるので、種関数の式と右同変性によって値が決まる。従って
+
+$$
+\Phi_{aT+bT'}=a\Phi_T+b\Phi_{T'}.
+$$
+
+両級数が絶対収束する共通の全測度集合では
+
+$$
+P_{aT+bT'}=aP_T+bP_{T'}.
+$$
+
+従って $\mathcal P_u:T\mapsto P_T$ は関数のほとんど至る所の一致を同一視した空間への線形写像であり、さらに値が $\mathcal H$ へ入ることを仮定する。
+
+行埋め込み $\mathbf s:Y_v\to\mathcal H$ は反線形等長、列埋め込み $\iota_u:V_{u,v}\to\mathcal C_u$ は線形等長とする。
+
+第一変数の反線形性と $\mathbf s$ の反線形性が打ち消し合うので、$\langle\mathbf s(F),\mathcal P_u\iota_u\varphi\rangle$ は $F,\varphi$ に線形である。
+
+$z\in G(\mathbb A_f)$ を中心元とし、$R_zf(g)=f(gz)$ と置く。$G$ のユニモジュラー性から $[G]$ の測度は右移動で保存される。
+
+従って $\|R_zf\|_2=\|f\|_2$、逆は $R_{z^{-1}}$ であり、$R_z$ は $L^2([G])$ 上のユニタリ作用素である（$\mathcal H$ 全体を保存するとは仮定していない）。
+
+中心元であることから $R_zR_h=R_hR_z$、特に右 $K_2$ の同変性を保つ。$R_z$ が行の像をそれ自身へ全射的に写すことを追加の入力とする。
 
 <a id="thm-rhp16-bessel-id"></a>
 
@@ -481,7 +565,17 @@ seesaw で移した関係を級数展開で内積の関係にする。一つの�
 <!-- proof-start -->
 ### 証明
 
-$U_u/r_u$ は線形等長であり、有限次元の同じ空間の自己写像なので単射から全射が従う。$\mathcal U_u=U_u/r_u$ はユニタリである。$\mathcal V=\mathbf s^{-1}R_z\mathbf s$ は二つの反線形写像を含むため線形で、各写像が等長かつ像上全射なのでユニタリである。
+$U_u/r_u$ は線形等長であり、有限次元の同じ空間の自己写像なので単射から全射が従う。$\mathcal U_u=U_u/r_u$ はユニタリである。$\mathcal V=\mathbf s^{-1}R_z\mathbf s$ と置く。ここで $\mathbf s^{-1}$ は $\mathbf s(Y_v)$ 上の反線形逆写像である。$R_z$ がその像を全射的に保存する仮定により合成が定義できる。任意の複素数 $a,b$ と $F,F'\in Y_v$ に対して
+
+$$
+\begin{aligned}
+\mathcal V(aF+bF')
+&=\mathbf s^{-1}(\bar a R_z\mathbf s(F)+\bar b R_z\mathbf s(F'))\\
+&=a\mathcal V F+b\mathcal V F'.
+\end{aligned}
+$$
+
+各写像が等長かつ像上全射なので $\mathcal V$ は線形全射等長、すなわちユニタリである。
 
 $R_z$ は右指標を保ち、共役により $\overline\chi$ の同変性になる。[局所周期の関係式の移送](#prop-rhp16-period-relations) を適用すると、$\lambda$ の全ての有限関係式は $\mu$ の関係式となる。[関係式移送による比例](#lem-rhp16-proportionality) から $\mu=\kappa\lambda$ で $\kappa=\mu(x_0)/\lambda(x_0)\ne0$。
 
@@ -513,7 +607,7 @@ $$
 
 ### 行の核を除く操作と有理性
 
-実際の構成では行ベクトルを表す関数が一意でないこともある。有限次元の複素の度数0の空間（Hermitian 内積付き）を $D$、行の射影を $\pi:D\to Y_v$（全射）、核を $U=\ker\pi$ とする。正定値側の周期が複素線形汎関数 $\ell:D\to\mathbb C$ を与える。係数体上の比較から $\ell=\Lambda\pi$ が得られるなら、$\Lambda:Y_v\to\mathbb C$ は有理基底上で $\sigma_v(B_u(\varphi)(y))$ の値を持つ。これは射影の前の、行を表すすべての関数に対する一致であり、特に $\ell|_U=0$ である。
+実際の構成では行ベクトルを表す関数が一意でないこともある。有限次元の複素の度数0の空間（Hermitian 内積付き）を $D$、行の射影を全射複素線形写像 $\pi:D\to Y_v$、核を $U=\ker\pi$ とする。正定値側の周期が複素線形汎関数 $\ell:D\to\mathbb C$ を与える。係数体上の比較から $\ell=\Lambda\pi$ が得られるなら、$\Lambda:Y_v\to\mathbb C$ は有理基底上で $\sigma_v(B_u(\varphi)(y))$ の値を持つ。これは射影の前の、行を表すすべての関数に対する一致であり、特に $\ell|_U=0$ である。
 
 直交補空間 $Q=U^\perp\cap D$ から行を持ち上げるとする。任意の $A\in D$ で $\pi A=F$ なら $q=A-\operatorname{proj}_U A$ は $Q$ に属し、$\pi q=F$ である。$Q\cap U=0$ よりこの $q$ は唯一で、
 
@@ -544,7 +638,7 @@ $$
 $G=\mathbb Z/6\mathbb Z$、$\Gamma=\{0,2,4\}$、$\Delta=\{0\}$。種関数 $\Phi$ の値を順に $(1,3,2,4,5,6)$ とする。$P$ の偶数類・奇数類の値を求めよ。両商に計数測度を使い、$\theta$ の値が偶数類で2、奇数類で $-1$ のとき $\sum_{\Gamma\backslash G}\theta P=\sum_{\Delta\backslash G}\theta\Phi$ を確認せよ。
 
 <!-- solution-start -->
-**詳細解答。** 偶数類は $1+2+5=8$、奇数類は $3+4+6=13$。左辺は $2\cdot8-13=3$。右辺は $2(1+2+5)-(3+4+6)=16-13=3$。$\Gamma$ の左移動が各三項を置換すること、各 $\Delta$ の剰余類が一度だけ数えられることを確認できた。
+**詳細解答。** [Bessel–Poincaré級数](#def-rhp16-bessel-poincare) の有限模型で、$\Delta$ が自明なので $\Gamma$ の三元を足す。偶数類は $1+2+5=8$、奇数類は $3+4+6=13$。左辺は $2\cdot8-13=3$。右辺は $2(1+2+5)-(3+4+6)=16-13=3$。$\Gamma$ の左移動が各三項を置換すること、各 $\Delta$ の剰余類が一度だけ数えられることを確認できた。
 <!-- solution-end -->
 
 <a id="ex-rhp16-a2"></a>
@@ -568,7 +662,14 @@ $N=\mathbb Z/4\mathbb Z,H=\{0\}$、確率測度を用い、$\psi(n)=i^n$、$\the
 $c=3,\operatorname{vol}[N]=2,\operatorname{vol}[H]=4,C_T=5,\|\theta\|_\infty=2$ とする。無限素点の商の模型を $(0,\infty)$、$\|W_0(t)\|=e^{-2t}$ として、級数と積の絶対値の積分の上界を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $I_W=[-e^{-2t}/2]_0^\infty=1/2$。[Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の証明の評価は $3\cdot2\cdot4\cdot5/2=60$。$\theta$ を掛けた積分は $2\cdot60=120$ 以下。$I_W$ が有限なので [Tonelliの定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) による非負和から絶対収束を結論できる。
+**詳細解答。** この模型の積分変数は $t$ で、上限 $R$ を動かすと
+
+$$
+I_W=\lim_{R\to\infty}\int_0^R e^{-2t}\,dt
+=\lim_{R\to\infty}\frac{1-e^{-2R}}2=\frac12.
+$$
+
+[Bessel級数の絶対収束と展開](#thm-rhp16-unfold) の証明の評価は $3\cdot2\cdot4\cdot5/2=60$。$\theta$ を掛けた積分は $2\cdot60=120$ 以下。$I_W$ が有限なので [Tonelliの定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) による非負和から絶対収束を結論できる。
 <!-- solution-end -->
 
 <a id="ex-rhp16-a4"></a>
@@ -616,10 +717,17 @@ $d_1=3,d_2=2$、$A_1(y')=2y',A_2(y')=3y'$、$\alpha=(1,-1)$ とする。$a(1)=2,
 - Level: B
 - ID: RHP16-B3
 
-$K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$ とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
+$K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$（恒等作用素）とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
 
 <!-- solution-start -->
-**詳細解答。** $\mathcal V(F)=\overline{R_z\overline F}=\operatorname{diag}(-i,i)F$。各対角成分の絶対値が1なのでユニタリである。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$。従って
+**詳細解答。** [条件付きBesselId](#thm-rhp16-bessel-id) の証明で定めた $\mathcal V=\mathbf s^{-1}R_z\mathbf s$ を標準基底の列ベクトル $F=(F_1,F_2)^{\mathsf T}$ に適用する。$\mathbf s^{-1}$ も成分共役なので
+
+$$
+\mathcal V(F)=\overline{R_z\overline F}
+=(-iF_1,iF_2)^{\mathsf T}.
+$$
+
+従って標準基底での行列は $\operatorname{diag}(-i,i)$ であり、$\|\mathcal VF\|^2=|F_1|^2+|F_2|^2=\|F\|^2$。各対角成分が非零なので全射でもあり、ユニタリである。ここで上付き $\mathsf T$ は共役を含まない転置であり、第一変数に反線形な内積では共役転置を使う。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$ になる。これを内積表示に代入すると
 
 $$
 M=i\operatorname{diag}(-i,i)
@@ -644,7 +752,13 @@ $D=\mathbb C^3$ に標準 Hermitian 内積を入れ、$\pi(a,b,c)=(a+b,c)$ と�
 - ID: RHP16-B4
 
 <!-- solution-start -->
-**詳細解答。** (1) $\pi(a,b,c)=0$ は $b=-a,c=0$ と同値だから核は $(1,-1,0)$ が張る直線である。そのベクトルとの内積は $a-b$ だから、直交補空間は $a=b$ である。$2a=4,c=1$ から $q=(2,2,1)$ を得る。$\pi A=(1+3,1)=(4,1)$ であり、$\ell(q)=4+4-3=5,\ell(A)=2+6-3=5$。核上で $\ell(a,-a,0)=0$ だから全ての持ち上げで同じ値になる。これに対して $\ell'(q)=4+2-3=3,\ell'(A)=2+3-3=2$。$\ell'(1,-1,0)=1$ なので核が消えず、行の値だけでは周期が決まらない。
+**詳細解答。** (1) $\pi(a,b,c)=0$ は $b=-a,c=0$ と同値だから核は $(1,-1,0)$ が張る直線である。
+
+第一変数を反線形とする標準内積で $\langle(1,-1,0),(a,b,c)\rangle=a-b$。核の任意の元は $t(1,-1,0)$ であり、その元との内積は $\bar t(a-b)$ なので、全ての核の元に直交することと $a=b$ は同値である。
+
+$2a=4,c=1$ から $q=(2,2,1)$ を得る。$\pi A=(1+3,1)=(4,1)$ であり、$\ell(q)=4+4-3=5,\ell(A)=2+6-3=5$。核上で $\ell(a,-a,0)=0$ だから全ての持ち上げで同じ値になる。
+
+これに対して $\ell'(q)=4+2-3=3,\ell'(A)=2+3-3=2$。$\ell'(1,-1,0)=1$ なので核が消えず、行の値だけでは周期が決まらない。
 
 (2) $P_t=(2/5)\cdot3=6/5$。$b_t\ne0$ なので $\rho_t=1/\zeta_t=5/2$。5進付値を $v_5(5)=1$ と規格化すると $v_5(b_t)=0,v_5(P_t)=-1,v_5(\rho_t)=1$。従って非零であるだけでは付値を保存しない。$\rho_t$ が単元なら $v_5(\rho_t)=0$ となり、積 $\rho_t P_t$ と $P_t$ の付値は等しくなる。
 <!-- solution-end -->
