@@ -1,0 +1,26 @@
+chapter: CBO5
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO4, MORS10, MOD2]
+forward_references: []
+concepts:
+  - id: cbo.boundary-intersection-coefficient
+    name: 相対境界係数と交叉数の対応
+    kind: proposition
+    introduction: formal
+    requires: [cbo.relative-handle-chain, cbo.handle-layer-groups, mors.handle-intersection-matrix, mors.handle-boundary-surgery]
+  - id: cbo.acyclic-free-chain-splitting
+    name: 有限自由非輪状整数鎖の分裂
+    kind: theorem
+    introduction: formal
+    requires: [cbo.acyclicity, algebra.pid-submodule-free, algebra.free-module]
+  - id: cbo.integral-basis-elementary-operations
+    name: 整数可逆基底変更の基本変形による実現
+    kind: lemma
+    introduction: formal
+    requires: [algebra.matrix-equivalence-pid, algebra.smith-normal-form-theorem]
+  - id: cbo.lowest-index-unit-block
+    name: 最低指数の交叉行列の単位ブロック化
+    kind: theorem
+    introduction: formal
+    requires: [cbo.boundary-intersection-coefficient, cbo.integral-basis-elementary-operations, cbo.end-index-elimination, cbo.acyclic-handle-criterion, algebra.smith-normal-form-theorem, mors.slide-intersection-matrix, mors.handle-slide-invariance]

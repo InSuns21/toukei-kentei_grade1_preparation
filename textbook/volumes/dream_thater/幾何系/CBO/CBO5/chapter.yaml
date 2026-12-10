@@ -1,0 +1,23 @@
+id: CBO5
+title: "交叉行列を単位行列へ：整数基本変形とhandle slide"
+volume: foundations
+status: supplementary
+prerequisites: [CBO4, MORS10, MOD2]
+official_scope: []
+learning_objectives:
+  - 相対ハンドル境界の係数を符号付き交叉から導出し転置規約を説明できる
+  - 有限自由非輪状整数鎖を核と持ち上げの基底で分裂できる
+  - 整数可逆基底変更を基本変形で実現し隣接する境界を同時に更新できる
+  - 最低指数の交叉行列を単位ブロックにする幾何操作とその限界を説明できる
+definitions: []
+theorems:
+  - { id: CBO5-PROP-01, name: 相対境界係数と交叉数の対応 }
+  - { id: CBO5-THM-01, name: 有限自由非輪状整数鎖の分裂 }
+  - { id: CBO5-LEM-01, name: 整数可逆基底変更の基本変形による実現 }
+  - { id: CBO5-THM-02, name: 最低指数の交叉行列の単位ブロック化 }
+canonical_examples: [三項自由整数鎖の分裂, 長方形交叉行列の単位化]
+problem_patterns: [CBO5-A01, CBO5-A02, CBO5-A03, CBO5-A04, CBO5-B01, CBO5-B02, CBO5-B03, CBO5-B04, CBO5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
