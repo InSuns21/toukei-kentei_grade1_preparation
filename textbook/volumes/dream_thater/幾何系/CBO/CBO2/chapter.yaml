@@ -1,0 +1,26 @@
+id: CBO2
+title: "相対ハンドル分解とホモトピー同値の条件"
+volume: foundations
+status: supplementary
+prerequisites: [CBO1, MORS11, HTOP6]
+official_scope: []
+learning_objectives:
+  - 相対ハンドル分解と双対指数の台帳を構成できる
+  - ハンドルの付着面を固定した芯への縮約を再構成できる
+  - 両境界包含のホモトピー同値と相対ホモトピーによる判定を説明できる
+  - 相対ホモロジーの必要条件と単連結CW型での十分条件を区別できる
+  - 幾何的相殺対が積のホモトピー型を保つ理由を説明できる
+definitions:
+  - { id: CBO2-DEF-01, name: 相対ハンドル分解 }
+  - { id: CBO2-DEF-02, name: h-cobordism }
+theorems:
+  - { id: CBO2-PROP-01, name: ハンドルの芯への相対縮約 }
+  - { id: CBO2-PROP-03, name: 一回のハンドル付着の相対ホモロジー }
+  - { id: CBO2-THM-01, name: 相対ホモトピーによる境界包含の判定 }
+  - { id: CBO2-PROP-02, name: 境界包含と相対ホモロジーの判定 }
+canonical_examples: [積コボルディズム, 相殺対, 胞体境界の反例]
+problem_patterns: [CBO2-A01, CBO2-A02, CBO2-A03, CBO2-A04, CBO2-B01, CBO2-B02, CBO2-B03, CBO2-B04, CBO2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
