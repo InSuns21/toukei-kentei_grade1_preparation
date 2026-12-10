@@ -2,7 +2,7 @@
 
 ## 1. どの点をモジュラー曲線から選ぶか
 
-[BSD12の最適商の定理](../BSD12/index.md#thm-bsd12-optimal-quotient) から、有理数体上の楕円曲線 $E$ の導手 $N$ に対して有理数体上の非定数射 $\phi:X_0(N)\to E$ が得られます（同種写像を必要に応じて合成します）。しかし任意の複素点を入れても、像の座標が数体に属することは保証されません。本講では虚二次体のイデアルを格子と見て、特別な点とその定義体を同時に決めます。固定した $E$ 自体に複素乗法があるという仮定はありません。
+[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) から、有理数体上の楕円曲線 $E$ の導手 $N$ に対して有理数体上の非定数射 $\phi:X_0(N)\to E$ が得られます（同種写像を必要に応じて合成します）。しかし任意の複素点を入れても、像の座標が数体に属することは保証されません。本講では虚二次体のイデアルを格子と見て、特別な点とその定義体を同時に決めます。固定した $E$ 自体に複素乗法があるという仮定はありません。
 
 ## 2. 虚二次体の整環を格子にする
 
@@ -184,13 +184,13 @@ $k(\omega-7)/11\in\mathcal O$ なら $\omega$ の係数 $k/11$ が整数でな�
 
 ## 6. CM相互法則で定義体を特定する
 
-[巡回格子商の定理](#thm-bsd13-cyclic) で得る $X_0(N)(\mathbb C)$ の点をイデアル類ごとに区別します。
+[Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) で得る $X_0(N)(\mathbb C)$ の点をイデアル類ごとに区別します。
 
 <a id="def-bsd13-cm-point"></a>
 
 <!-- formal-statement-start -->
 > **定義（向きを固定したCM点）**
-> Heegner仮定と $\gcd(c,ND_K)=1$ の下で、[巡回格子商の定理](#thm-bsd13-cyclic) で構成した可逆整イデアル $\mathfrak n$ を固定する。可逆分数イデアル $\mathfrak a$ に対応する点 $x_c(\mathfrak a)\in X_0(N)(\mathbb C)$ を巡回同種写像
+> Heegner仮定と $\gcd(c,ND_K)=1$ の下で、[Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) で構成した可逆整イデアル $\mathfrak n$ を固定する。可逆分数イデアル $\mathfrak a$ に対応する点 $x_c(\mathfrak a)\in X_0(N)(\mathbb C)$ を巡回同種写像
 
 $$
 \mathbb C/\mathfrak a\to
@@ -230,7 +230,7 @@ $$
 \phi(x_c(\mathfrak b^{-1})).
 $$
 
-これは射の座標が基礎体に属するためGalois作用と可換であることから従います。$\phi$ は同型とは限らないので $K(P_c)=H_c$ とまでは断定できません。また $P_c$ が非零か、無限位数かも別の問題です。次講で共役点を群の加法で足し合わせ、$K$ 上の点へ降ろします。
+これは射の座標が基礎体に属するためGalois作用と可換であることから従います。$\phi$ は同型とは限らないので $K(P_c)=H_c$ とまでは断定できません。また $P_c$ が非零か、無限位数かも別の問題です。次講でGalois作用で得られる点を群の加法で足し合わせ、$K$ 上の点へ降ろします。
 
 ## 7. 演習
 
@@ -286,7 +286,7 @@ $K=\mathbb Q(i)$ で $c=1,2,6$ の環類体の包含を示せ。また $H_1$ を
 $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を求め、根 $r$ を一つ選び、対応する $\mathfrak n$ とその逆イデアル、巡回核の生成元を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$\omega^2-\omega+2=0$ に4を掛けて $\theta^2-2\theta+8=0$。法11では $(T-10)(T-3)=T^2-13T+30\equiv T^2-2T+8$。$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数。 [巡回格子商の定理](#thm-bsd13-cyclic) の積の計算から $\mathfrak n^{-1}=\mathbb Z+\mathbb Z(\theta-3)/11$。$\theta=11((\theta-3)/11)+3$ なので元の格子を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。
+**詳細解答**。$\omega^2-\omega+2=0$ に4を掛けて $\theta^2-2\theta+8=0$。法11では $(T-10)(T-3)=T^2-13T+30\equiv T^2-2T+8$。$r=10$ を選べば $\mathfrak n=(11,\theta-10)$。$\bar\theta=2-\theta$ なので共役イデアルは $(11,\theta-3)$。根の差7は法11で単数。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の積の計算から $\mathfrak n^{-1}=\mathbb Z+\mathbb Z(\theta-3)/11$。$\theta=11((\theta-3)/11)+3$ なので元の格子を含む。核の生成元は $[(\theta-3)/11]$ で、$k$ 倍が元の格子に入る条件は第二係数 $k/11$ が整数となること、すなわち $11\mid k$。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b2"></a>
@@ -297,7 +297,7 @@ $K=\mathbb Q(\sqrt{-7}),N=11,c=2$ とする。$\theta=2\omega$ の多項式を�
 $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根を法25に持ち上げ、商 $\mathcal O/\mathfrak n$ が巡回であることを直接確認せよ。
 
 <!-- solution-start -->
-**詳細解答**。$r=2+5k$ と置くと $r^2+1=5+20k+25k^2$。法25で零になるには $1+4k\equiv0\bmod5$、従って $k\equiv1\bmod5$。$r=7$ は $49+1=50$ で25の倍数。評価 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0$ により環準同型、整数だけで全射。核は $(25,i-7)$、商は $\mathbb Z/25\mathbb Z$ で $1$ が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [巡回格子商の定理](#thm-bsd13-cyclic) の可逆性条件を満たす。
+**詳細解答**。$r=2+5k$ と置くと $r^2+1=5+20k+25k^2$。法25で零になるには $1+4k\equiv0\bmod5$、従って $k\equiv1\bmod5$。$r=7$ は $49+1=50$ で25の倍数。評価 $a+bi\mapsto a+7b\bmod25$ は $7^2+1\equiv0$ により環準同型、整数だけで全射。核は $(25,i-7)$、商は $\mathbb Z/25\mathbb Z$ で $1$ が加法群を生成する。共役根は $-7$ で差14は25と互いに素なので [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) の可逆性条件を満たす。
 <!-- solution-end -->
 
 <a id="ex-bsd13-b3"></a>
@@ -319,7 +319,7 @@ $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根�
 $E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$\phi:X_0(11)\to E$ は有理数体上のモジュラー写像とする。(1) $r=5$ でCM点を構成せよ。(2) $G=\operatorname{Gal}(H_1/K)$ とし、$Q=\sum_{\sigma\in G}\sigma\phi(x_1)$ が $K$ 上の点になることを示せ。(3) この議論だけでは $Q$ の無限位数性を示せない理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答**。(1) $\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [巡回格子商の定理](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。(2) [CM相互法則](#thm-bsd13-reciprocity) により $x_1\in X_0(11)(H_1)$ なので、$\phi$ の定義体が $\mathbb Q$ であることから $\phi(x_1)\in E(H_1)$。任意の $\tau\in G$ について
+**詳細解答**。(1) $\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。(2) [CM相互法則](#thm-bsd13-reciprocity) により $x_1\in X_0(11)(H_1)$ なので、$\phi$ の定義体が $\mathbb Q$ であることから $\phi(x_1)\in E(H_1)$。任意の $\tau\in G$ について
 
 $$
 \tau Q=\sum_{\sigma\in G}(\tau\sigma)\phi(x_1)
