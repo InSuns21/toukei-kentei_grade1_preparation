@@ -1,0 +1,26 @@
+id: RFL13
+title: "延長条件と有限時間特異点・point picking"
+volume: foundations
+status: supplementary
+prerequisites: [RFL6, RFL12]
+official_scope: []
+learning_objectives:
+  - 曲率上界から固定接続で計量の全階数の収束を証明し短時間存在を使って延長できる
+  - 曲率ノルムの発展不等式と比較ODEから有限最大存在時刻の曲率下界を導ける
+  - Type I と Type II を残り時間と曲率の積で区別できる
+  - 重み付き最大点を用いて拡大後の後方および両側の曲率上界を導ける
+  - 拡大後の導関数評価と空間の非縮退条件の違いを説明できる
+definitions:
+  - { id: RFL13-DEF-01, name: "有限時間特異点の Type I と Type II" }
+theorems:
+  - { id: RFL13-THM-01, name: "閉多様体上のRicciフローの延長条件" }
+  - { id: RFL13-COR-01, name: "有限最大存在時刻での曲率下界" }
+  - { id: RFL13-PROP-01, name: "後方時間区間の点選択" }
+  - { id: RFL13-COR-02, name: "有限時間特異点からの後方拡大列" }
+  - { id: RFL13-THM-02, name: "Type II の両側時間区間の点選択" }
+canonical_examples: [丸球面, 球面と円周の積, 後方点選択の時間換算, 平坦トーラスの縮退]
+problem_patterns: [RFL13-A01, RFL13-A02, RFL13-A03, RFL13-A04, RFL13-B01, RFL13-B02, RFL13-B03, RFL13-B04, RFL13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
