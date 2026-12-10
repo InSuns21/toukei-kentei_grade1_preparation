@@ -8,7 +8,9 @@
 
 以下、離散付値環を $\mathcal O$、一様化元を $\pi$、分数体を $K$、剰余体を $k_0$ とする。付値 $v_\pi$ は $v_\pi(\pi)=1$ と規格化する。
 
-素数 $p$ が非零の非単元として $\mathcal O$ に入っている場合は $e=v_\pi(p)>0$ と書く。原資料の局所模型では $\pi^2=p$ なので $e=2$ である。
+以下、$p$ は $\mathcal O$ 内で非零の非単元となる素数とし、$e=v_\pi(p)>0$ と書く。従って $p=u\pi^e$（$u$ は単元）である。原資料の局所模型では $\pi^2=p$ なので $e=2$ である。前講の $v(p)=1$ という規格化とは $v_\pi=ev$ の関係にある。
+
+格子とは、ある有限次元 $K$ ベクトル空間を張る有限自由 $\mathcal O$ 加群をいう。$\pi^aH$ は格子の全元を $\pi^a$ 倍したもの（整数 $a$ は負でもよい）である。離散付値環の非零イデアルは最小付値の元で生成されるから PID である。従って [PID 上自由加群の部分加群は自由](../../MOD/MOD2/index.md#thm-mod2-submodule-free) により格子の部分加群も有限自由である。
 
 ## 2. Smith 指数を長さに変換する
 
@@ -19,6 +21,8 @@ $$
 $$
 
 である。各層を剰余体上の基底に沿って一次元ずつ細分すると、単純加群 $k_0$ を商とする列が得られる。[短完全列](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-short-exact) $0\to A\to B\to C\to0$ に対しては、$A$ の列に $C$ の列の逆像をつなぐことで $B$ の組成列を得る。組成列の長さは一定なので $\ell(B)=\ell(A)+\ell(C)$ となる。
+
+部分加群 $J\subset H$ の生成元を $H$ の基底で列表示すると、その列の整数線形包が $J$ になる。[Smith 標準形定理](../../MOD/MOD2/index.md#thm-mod2-smith-normal-form) によって、ある $H$ の基底 $b_i$ で $J$ は非零方向の $\pi^{s_i}b_i$ で生成される。単元は基底に吸収し、生成元がない方向は $s_i=+\infty$ と記す。本講の $s_i$ は $v_\pi$ で測る整数指数であり、前講の $v(p)=1$ で測る指数の $e$ 倍である。階数とは自由加群の基底の元数をいう。
 
 例えば、$H=\mathbb Z_5^3$ の部分格子 $J$ が $5e_1,5^3e_2$ で生成されるとする。$H/J$ の第三方向は自由で有限長でない。$5^2H$ を加えると、三方向の指数は $1,2,2$ となる。第一層の次元は3、第二層は2、第三層は0で、切断余長は5である。
 
@@ -43,7 +47,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[合同行列の切断Smith指数](../RHP14/index.md#lem-rhp14-smith-truncation) と同じ対角化を $J$ の生成行列に施す。長方形行列でも最小付値の成分を軸として行・列を消去する操作は同じであり、余った行は零方向になる。$J+\pi^tH$ の第 $i$ 基底方向のイデアルは $(\pi^{\min(s_i,t)})$ である。従って商は $\mathcal O/(\pi^{\min(s_i,t)})$ の直和であり、各成分の長さを足すと第一の等式を得る。
+$\mathcal O$ は PID なので [Smith 標準形定理](../../MOD/MOD2/index.md#thm-mod2-smith-normal-form) を $J$ の長方形の生成行列に適用できる。行の可逆変換は $H$ の基底変換、列の可逆変換は生成元の取り替えに対応するため、同じ包含を対角形で調べられる。$J+\pi^tH$ の第 $i$ 基底方向のイデアルは $(\pi^{\min(s_i,t)})$ である。従って商は $\mathcal O/(\pi^{\min(s_i,t)})$ の直和であり、各成分の長さを足すと第一の等式を得る。
 
 各非負整数 $u=\min(s_i,t)$ は $1\le j\le t$ のうち $s_i\ge j$ となる個数に等しい。有限和の順序を交換すると第二の等式になる。
 <!-- proof-end -->
@@ -85,7 +89,7 @@ $$
 
 $\Phi_j=(P+p^{\tau+jS}H)/P$ と置く。仮定より $\Phi_j$ は $C_j$ の像が生成する加群 $A_j$ の部分加群である。
 
-全射 $\mathcal O^{g_j}\to A_j$ の下で $\Phi_j$ の逆像は自由加群 $\mathcal O^{g_j}$ の部分加群であり、Smith 対角化から高々 $g_j$ 元で生成できる。その生成元の像は $\Phi_j$ を生成する。
+全射 $\mathcal O^{g_j}\to A_j$ の下で $\Phi_j$ の逆像は自由加群 $\mathcal O^{g_j}$ の部分加群であり、[PID 上自由加群の部分加群は自由](../../MOD/MOD2/index.md#thm-mod2-submodule-free) により高々 $g_j$ 元で生成できる。その生成元の像は $\Phi_j$ を生成する。
 
 $p^S\Phi_j=\Phi_{j+1}$ なので $\Phi_j/\Phi_{j+1}$ は高々 $g_j$ 元で生成され $p^S$ により零になる。従って $(\mathcal O/(p^S))^{g_j}$ から全射があり、その長さは高々 $eSg_j$。
 
@@ -131,14 +135,14 @@ $$
 
 原資料では格子の組 $L=((L_v)_v,L')$ に群 $\Gamma$ が作用し、形式 $F$ は $F(\gamma L)=\gamma F(L)$ を満たす。軌道代表 $L$ の安定化群（$L$ を固定する群の元の集合）が自明なら、代表での値を任意に指定できる。実際 $\gamma L=\gamma' L$ なら $\gamma'^{-1}\gamma$ は $L$ を固定し、$\gamma=\gamma'$ となるためである。代表の数が有限なら、値の格子の有限直和が形式の格子になる。
 
-各座標で双対側の格子、基準格子、拡大格子を使い分ける。以下の $H(\sigma)$ では、各座標 $v$ に状態 $\sigma_v=-,0,+$ を指定する。状態の変更は他の座標を固定したまま行う。$H_0=H(0,\ldots,0)$ とする。$\sigma_B$ は $B$ だけを $-$ とした状態である。
+各座標で縮小格子、基準格子、拡大格子を使い分ける。以下の $H(\sigma)$ では、各座標 $v$ に状態 $\sigma_v=-,0,+$ を指定する。状態の変更は他の座標を固定したまま行う。$H_0=H(0,\ldots,0)$ とする。$\sigma_B$ は $B$ だけを $-$ とした状態である。
 
 <a id="def-rhp15-slot"></a>
 
 <!-- formal-statement-start -->
 > **定義（三状態の格子比較）**
 >
-> 有限次元 $K$ 空間内の自由格子族 $H(\sigma)$ と非負整数 $t_v$ が、任意の他座標の状態を固定したとき
+> 有限集合 $V$ の各座標に三状態を割り当てた $\sigma\in\{-,0,+\}^V$ を考える。同じ有限次元 $K$ 空間内の格子族 $H(\sigma)$ と非負整数 $t_v$ が、各 $v\in V$ について任意の他座標の状態を固定したとき
 
 $$
 H(-)\subset H(0)\subset H(+),\qquad
@@ -146,7 +150,7 @@ H(-)\subset H(0)\subset H(+),\qquad
 \pi^{t_v}H(0)\subset H(-)
 $$
 
-> を満たすとする。ここで括弧内は第 $v$ 座標の状態だけを表す。各 $K$ 線形作用素 $y_v$ が $y_vH(+)\subset H(-)$ を満たすなら、第 $v$ 座標の作用を他の状態に影響させずに適用できる。
+> を満たすとき、三状態の格子比較を満たすという。ここで括弧内は第 $v$ 座標の状態だけを表す。さらに各 $K$ 線形作用素 $y_v$ が、他座標の状態の任意の固定について $y_vH(+)\subset H(-)$ を満たすなら、第 $v$ 座標だけを縮小状態に変更した格子へ写せる。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp15-slot -->
@@ -157,9 +161,9 @@ $$
 
 ## 4. 検出を繰り返すための会計
 
-座標 $v$ の Hecke 作用素を $y_v$ とする。原資料では $y_v=p^{A_r}T_{r,v}$、$T_{r,v}$ は第 $v$ 座標に入る辺の始点の値を足す作用素である。異なる座標の有限和を交換できるので $y_vy_{v'}=y_{v'}y_v$ となる。
+座標 $v$ の Hecke 作用素を $y_v$ とする。原資料では $y_v=p^{A_r}T_{r,v}$ であり、$r$ は辺の型、$A_r$ は整数化のための指数、$T_{r,v}$ は第 $v$ 座標に入る型 $r$ の辺の始点の値を足す作用素である（[局所辺と中点格子](../RHP13/index.md#def-rhp13-edge-midpoint)）。異なる座標の有限和を交換できるので $y_vy_{v'}=y_{v'}y_v$ となる。
 
-一辺の非退化性から得られる深さ $D$ の検出を同時例外の評価と組み合わせる。$B\ne\emptyset$ とし、$H_B=H(\sigma_B)$ とする。以下の包含が局所で成立することが重要である。
+一辺の非退化性から得られる深さ $D$（非負整数）の検出を同時例外の評価と組み合わせる。$B\ne\emptyset$ とし、$H_B=H(\sigma_B)$ とする。$\sigma_B[v\leftarrow+]$ は $\sigma_B$ の第 $v$ 座標だけを $+$ に置き換えた状態、$\operatorname{span}_{\mathcal O}G_B$ は例外集合 $G_B\subset H_B$ の整数線形包である。以下、$\operatorname{span}$ も $\mathcal O$ 上の線形包を指す。以下の包含が局所で成立することが重要である。
 
 $$
 p^D H_B\subset
@@ -186,7 +190,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（重み付きHecke像格子）**
 >
-> $H$ を保つ互いに可換な $\mathcal O$ 線形作用素 $(y_v)_{v\in V}$、非負整数 $S_v$、整数 $m\ge1$ に対し
+> 有限自由 $\mathcal O$ 加群 $H$ を保つ互いに可換な $\mathcal O$ 線形作用素 $(y_v)_{v\in V}$、非負整数 $S_v$、整数 $m\ge1$ に対し
 
 $$
 P(H)=\sum_{B\subset V}
@@ -199,7 +203,20 @@ $$
 <!-- definition-example-start: def-rhp15-hecke-span -->
 **定義の確認**
 
- $H=\mathbb Z_5^2$、$V=\{1\}$、$m=2,S_1=3$、$y_1=\operatorname{diag}(1,5^2)$ とする。対角作用素は $H$ を保ち、一作用素なので可換性も満たす。$P(H)=5^3H+y_1^2H$ であり、各方向のイデアルは $(5^3,1)=(1)$ と $(5^3,5^4)=(5^3)$。従って $P(H)=\mathbb Z_5 e_1+5^3\mathbb Z_5 e_2$ で、余長は3である。空集合の項があるので一般にも $p^{\sum_v S_v}H\subset P(H)$ となり、$P(H)$ は全階数を持つ。
+ $H=\mathbb Z_5^2$、$V=\{1\}$、$m=2,S_1=3$ とする。標準基底 $e_1,e_2$ に関して $y_1e_1=e_1,\ y_1e_2=5^2e_2$ と定める。これを行列で書いたものが $y_1=\operatorname{diag}(1,5^2)$ である。任意の $a,b\in\mathbb Z_5$ に対して
+
+$$
+y_1(ae_1+be_2)=ae_1+5^2be_2\in H.
+$$
+
+従って $H$ を保ち、一作用素なので可換性も満たす。定義の二項は
+
+$$
+5^3H=5^3\mathbb Z_5e_1+5^3\mathbb Z_5e_2,
+\qquad y_1^2H=\mathbb Z_5e_1+5^4\mathbb Z_5e_2.
+$$
+
+同じ基底で独立に和を取れるので、各方向のイデアルは $(5^3,1)=(1)$ と $(5^3,5^4)=(5^3)$。従って $P(H)=\mathbb Z_5 e_1+5^3\mathbb Z_5 e_2$ で、余長は3である。空集合の項があるので一般にも $p^{\sum_v S_v}H\subset P(H)$ となり、$P(H)$ は全階数を持つ。
 <!-- definition-example-end -->
 
 <a id="thm-rhp15-walk"></a>
@@ -207,7 +224,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（軌道の反復と例外数）**
 >
-> 三状態の格子比較を満たす格子族と可換な作用素 $y_v$ を考える。$\pi^2=p$、$m\ge1$、$D,S_v\ge0$ は整数、$0\le\beta\le|V|$ とする。$d=\operatorname{rk}H_0$ と置く。各 $|B|=\beta+1$ に対して有限集合 $G_B\subset H(\sigma_B)$ が存在し、次を満たすと仮定する。
+> [三状態の格子比較](#def-rhp15-slot) を満たす格子族と、同定義の包含 $y_vH(+)\subset H(-)$ を満たす互いに可換な $K$ 線形作用素 $y_v$ を考える。$\pi^2=p$ とし、$m\ge1$、$D,S_v\ge0$、$0\le\beta\le|V|$ は整数とする。$d=\operatorname{rk}H_0$ と置く。各 $|B|=\beta+1$ に対して有限集合 $G_B\subset H(\sigma_B)$ が存在し、次を満たすと仮定する。
 
 $$
 p^D H(\sigma_B)\subset
@@ -219,7 +236,7 @@ $$
 |G_B|\le d\prod_{v\in B}\kappa_v,\qquad 0\le\kappa_v\le1.
 $$
 
-> $\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
+> $S=\max_{v\in V}S_v$（空集合なら $0$）、$\tau_0=m\sum_v(t_v+D+1)$ とし、[重み付きHecke像格子](#def-rhp15-hecke-span) を $H_0$ に適用すれば、有限集合 $C_\beta\subset H_0$ が存在して
 
 $$
 p^{\tau_0+\beta S}H_0\subset P(H_0)+\operatorname{span} C_\beta,
@@ -240,7 +257,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$V$ に順序を固定し、各座標に作用をすでに適用した回数 $i_v$ を割り当てる。初期値は全て0で、$i_v=m$ を完了と呼ぶ。項は $y^iz$（$y^i=\prod_v y_v^{i_v}$）として保持し、$z$ の所属状態も記録する。
+$V$ に順序を固定し、各座標に作用をすでに適用した回数 $i_v$ を割り当てる。初期値は全て0で、$i_v=m$ を完了と呼ぶ。三状態の比較により $y_vH(0)\subset y_vH(+)\subset H(-)\subset H(0)$ だから、各作用素は $H_0$ を保ち $P(H_0)$ が定義できる。項は $y^iz$（$y^i=\prod_v y_v^{i_v}$）として保持し、$z$ の所属状態も記録する。
 
 未完了が $\beta+1$ 個以上なら、その先頭 $\beta+1$ 個を $B$ とする。次の不変条件を保つ：$B$ 外の状態は0、$B$ 内は $-,0,+$ のいずれかで、$+$ なら $i_v\ge1$。
 
@@ -301,7 +318,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Hecke損失から局所余長への移行）**
 >
-> [軌道の反復と例外数](#thm-rhp15-walk) の格子族・作用素を考え、同定理の局所包含と例外数評価を全ての非空集合 $B\subset V$ に対して仮定する。さらに $M\subset H_0$ は同じ階数 $d$ を持ち $y_vM\subset M$、$p^{e_p}H_0\subset M$（$e_p\ge0$ は整数）とする。$W\subset K\otimes M$ は $K$ 部分空間とし、$M^r=M\cap W$ と置く。
+> [軌道の反復と例外数](#thm-rhp15-walk) の格子族・作用素を考え、同定理の局所包含と例外数評価を全ての非空集合 $B\subset V$ に対して仮定する。さらに $M\subset H_0$ は同じ階数 $d$ を持ち $y_vM\subset M$、$p^{e_p}H_0\subset M$（$e_p\ge0$ は整数）とする。$W\subset K\otimes M$ は $K$ 部分空間とし、$M^r=M\cap W$ と置く（上付き $r$ はこの部分格子を表すラベルであり冪ではない）。
 
 $$
 \sigma=m\sum_v\kappa_v\le\frac12,\qquad
@@ -347,7 +364,7 @@ $$
 
 $0\le\sigma\le1/2$ より有限和は $\sigma/(1-\sigma)\le2\sigma$ 以下。
 
-最後に $p^\tau z\in W$ なら $p^{-\tau}$ は $K$ の元なので $z\in W$。従って $p^\tau M\cap W=p^\tau M^r$。また $M^r\hookrightarrow M$ が誘導する商写像
+最後に [体部分空間に適合する格子基底](../RHP13/index.md#lem-rhp13-saturated-basis) により $M^r$ は $W$ を張る自由格子である。$p^\tau z\in W$ なら $p^{-\tau}$ は $K$ の元なので $z\in W$。従って $p^\tau M\cap W=p^\tau M^r$。また $M^r\hookrightarrow M$ が誘導する商写像
 
 $$
 M^r/N\longrightarrow M/(P(M)\cap p^\tau M)
@@ -371,7 +388,7 @@ $$
 \log[M_E:\Lambda]=\sum_w f_w\ell_w\log p_w.
 $$
 
-ここで指数は加群の商の位数、$f_w$ は剰余次数である。局所で $e_w=v_{\pi_w}(p_w)$ とし、$\ell_w\le e_wd L_p$ が $p$ 上の全ての場所で成立するなら、$\sum_{w\mid p}e_wf_w=[E:\mathbb Q]$ からその素数の対数指数は $d[E:\mathbb Q]L_p\log p$ 以下となる。これは有限場所の損失であり、無限場所のノルムや傾きの評価は別に必要である。
+ここで $w$ は有限素点、$p_w$ はその下の有理素数、指数は加群の商の位数、$f_w$ は剰余次数（剰余体の $\mathbb F_{p_w}$ 上の次元）である。局所で $e_w=v_{\pi_w}(p_w)$ とし、$\ell_w\le e_wd L_p$ が $p$ 上の全ての場所で成立するなら、$\sum_{w\mid p}e_wf_w=[E:\mathbb Q]$ からその素数の対数指数は $d[E:\mathbb Q]L_p\log p$ 以下となる。これは有限場所の損失であり、無限場所のノルムや傾きの評価は別に必要である。
 
 原資料との対応を整理する。
 
@@ -409,9 +426,17 @@ $$
 
 $\lambda_1-\lambda_k+k-1\le a^2$、$a\ge1$ なら $w(\lambda)\le k^2\log_p a$。高々 $f$ 因子なら合計は $fk^2\log_p a$ 以下である。
 
-$C_e\ge1$ として $e_p=\lceil C_efk^2\log_p a\rceil$ を取ると、$fk^2\log_p a\ge1$ の下で $e_p\le(C_e+1)fk^2\log_p a$ となる。最後の条件は天井関数の誤差1を吸収するために使った。
+$C_e\ge1$（固定定数）として $e_p=\lceil C_efk^2\log_p a\rceil$ を取ると、$fk^2\log_p a\ge1$ の下で $e_p\le(C_e+1)fk^2\log_p a$ となる。最後の条件は天井関数の誤差1を吸収するために使った。
 
-Z1 では固定版の $\Pi\le\max(x^{403},x^{C_c},K_0)$（$C_c,K_0$ は固定定数）を入力とする。$x>1$、$\delta=\varepsilon/4>0$ とすると $\log x=\int_1^x dt/t\le (2/\delta)(x^{\delta/2}-1)$ なので $\log x/x^\delta\to0$。従って $\max(403\log x,C_c\log x,\log K_0)\le x^\delta$ が十分大きい $x$ で成立し、指数を取ると Z1 の最後の条件になる。原資料の多項式上界を作るための節点・重みの存在はこの極限計算とは別である。
+Z1 では固定版の $\Pi\le\max(x^{403},x^{C_c},K_0)$（$C_c$ は固定定数、$K_0>0$ は固定定数）を入力とする。$x>1$、$\delta=\varepsilon/4>0$ とする。積分変数 $t$ に対して $t\ge1$ なら $t^{-1}\le t^{\delta/2-1}$ であるから
+
+$$
+0\le\log x=\int_1^x\frac{dt}{t}
+\le\int_1^x t^{\delta/2-1}\,dt
+=\frac{2}{\delta}(x^{\delta/2}-1).
+$$
+
+ここで $\log$ は自然対数であり、$\delta$ は固定する。両辺を $x^\delta$ で割ると上界は $(2/\delta)(x^{-\delta/2}-x^{-\delta})$ となるので $x\to\infty$ で $\log x/x^\delta\to0$。従って $\max(403\log x,C_c\log x,\log K_0)\le x^\delta$ が十分大きい $x$ で成立し、指数を取ると Z1 の最後の条件になる。原資料の多項式上界を作るための節点・重みの存在はこの極限計算とは別である。
 
 L7 の $\lambda_T=C_TN_Tm(a/k+b')/4$ は補助素数での階数・重みに関わる損失を表す。通常の素数では本講の $\tau+2S\sigma$、補助素数では $\lambda_T$ を使い、重複計上しない。自然言語版の残存責務と形式証明の別経路を混同しない。短縮 Lean 版の elementary_divisors_length は RHP13 で述べた異なるパラメータの評価であり、ここで証明した条件付き定理をその型と同一視することはできない。
 
@@ -468,7 +493,13 @@ $H=\mathbb Z_5^2$、$y_1=\operatorname{diag}(1,5^2)$、$y_2=\operatorname{diag}(
 - ID: RHP15-A4
 
 <!-- solution-start -->
-**詳細解答。** [重み付きHecke像格子](#def-rhp15-hecke-span) の四項の指数対は、空集合で $(5,5)$、$\{1\}$ で $(3,5)$、$\{2\}$ で $(3,2)$、$\{1,2\}$ で $(1,2)$。各方向で最小を取るので $P(H)=5\mathbb Z_5e_1+5^2\mathbb Z_5e_2$。余長は $1+2=3$。
+**詳細解答。** 二つの作用素は同じ標準基底で対角行列となり、各基底方向に整数を掛けるので $H$ を保ち、互いに可換である。[重み付きHecke像格子](#def-rhp15-hecke-span) の四項は
+
+$$
+5^5H,\quad 5^3y_1H,\quad 5^2y_2H,\quad y_1y_2H.
+$$
+
+それぞれの基底方向の指数対は $(5,5),(3,5),(3,2),(1,2)$ となる。同じ基底での和なので各方向で最小を取ればよく、 $P(H)=5\mathbb Z_5e_1+5^2\mathbb Z_5e_2$。余長は $1+2=3$。
 <!-- solution-end -->
 
 ### Level B
@@ -557,7 +588,7 @@ $$
 2\cdot160(17+2\cdot5\cdot3/8)=6640.
 $$
 
-有限和の方が550小さい。$M^r=M\cap W$ とおくと $N=M^r\cap(P(M)\cap p^\tau M)$ なので、包含からの商写像の核は零である。長さの単調性によりどちらの上界も $M^r/N$ に適用できる。さらに $p^\tau M\cap W=p^\tau M^r$ なので得られた格子は所定の深さを満たす。
+有限和の方が550小さい。[体部分空間に適合する格子基底](../RHP13/index.md#lem-rhp13-saturated-basis) により $M^r=M\cap W$ は自由格子である。$N=M^r\cap(P(M)\cap p^\tau M)$ なので、包含からの商写像の核は零である。長さの単調性によりどちらの上界も $M^r/N$ に適用できる。さらに $p^\tau M\cap W=p^\tau M^r$ なので得られた格子は所定の深さを満たす。
 <!-- solution-end -->
 
 ## 8. 次講へ
