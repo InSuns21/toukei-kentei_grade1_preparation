@@ -11,7 +11,7 @@ $$
 
 $$
 
-ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。これは、計量が定める距離に関して全ての Cauchy 列が収束するという条件とは別です。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
+ベクトル場 $X$ の局所流れ $\psi_s$ は $\partial_s\psi_s(p)=X(\psi_s(p))$、$\psi_0(p)=p$ を満たす写像族です。$X$ が完備であるとは、この流れが全ての実数 $s$ と全ての $p$ に対して存在することです。一方、計量が定める距離で全ての Cauchy 列が収束するかどうかは、ベクトル場の流れとは区別して考えます。[微分同相に沿う計量の変分](../RFL4/index.md#prop-rfl4-metric-lie-variation) により、Lie 微分は次の成分を持ちます。
 
 $$
 (\mathcal L_X g)_{ij}=\nabla_iX_j+\nabla_jX_i,
