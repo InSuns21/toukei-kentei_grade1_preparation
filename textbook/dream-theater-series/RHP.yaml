@@ -75,7 +75,7 @@ chapters:
     title: "ほぼ直交性と次元評価"
   - id: RHP18
     path: textbook/volumes/dream_thater/代数系/RHP/RHP18
-    status: planned
+    status: completed
     title: "Hermitian格子のArakelov次数と傾き"
   - id: RHP19
     path: textbook/volumes/dream_thater/代数系/RHP/RHP19
