@@ -1,0 +1,46 @@
+chapter: RHP19
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP18, RHP17, RHP12, LA6]
+forward_references: []
+concepts:
+  - id: rh-proof-study.archimedean-map-height
+    name: "無限素点での写像の高さ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.hermitian-number-field-lattice, linear.euclidean-operator-norm]
+  - id: rh-proof-study.extreme-lattice-slopes
+    name: "Hermitian格子の最大傾きと最小傾き"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-slope]
+  - id: rh-proof-study.image-minimum-slope
+    name: "像の最小傾き不等式"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.archimedean-map-height, rh-proof-study.extreme-lattice-slopes, linear.complex-singular-value-decomposition]
+  - id: rh-proof-study.mean-slope-frame
+    name: "平均傾きのframe条件"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.normalized-bessel-gram]
+  - id: rh-proof-study.frame-partial-corank
+    name: "frame条件による部分像の階数欠損評価"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.mean-slope-frame, rh-proof-study.gram-second-moment]
+  - id: rh-proof-study.slope-lower-tail
+    name: "傾きの下側割合と積分"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.mean-slope-inequality
+    name: "frameによる平均傾き不等式"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.image-minimum-slope, rh-proof-study.frame-partial-corank, rh-proof-study.slope-lower-tail, rh-proof-study.arakelov-lattice-hn]
+  - id: rh-proof-study.prime-gain-mean-budget
+    name: "整除性の平均利得の上界"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.mean-slope-inequality, rh-proof-study.arakelov-degree-independence]
