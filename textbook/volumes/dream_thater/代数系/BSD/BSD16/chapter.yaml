@@ -1,0 +1,27 @@
+id: BSD16
+title: "Gross–Zagier公式：規格化・外部定理・適用"
+volume: foundations
+status: supplementary
+prerequisites: [BSD14, BSD15, BSD12, BSD7, BSD13]
+official_scope: []
+learning_objectives:
+  - 古典的Gross–Zagier公式の仮定と最大整環からのHeegnerトレースを確認する
+  - 絶対高さ・相対高さと周期積分・複素周期面積を変換する
+  - モジュラー次数と微分係数から比例定数の正値性と完成L関数の係数を導く
+  - 中心導関数の非零性から無限位数性と階数下界を導く
+  - 複素共役の符号に応じて有理点または二次捻りの有理点を構成する
+definitions:
+  - { id: BSD16-DEF-01, name: "相対高さの規格化" }
+theorems:
+  - { id: BSD16-THM-01, name: "Gross–Zagier公式：引用" }
+  - { id: BSD16-THM-02, name: "Gross–Zagier係数の変換" }
+  - { id: BSD16-THM-03, name: "中心導関数によるHeegner点の無限位数判定" }
+canonical_examples:
+  - "導手11と判別式-7のHeegner仮定の確認"
+  - "相対高さと絶対高さの係数変換"
+  - "倍数写像に伴う高さ・次数の変化"
+problem_patterns: [BSD16-A1, BSD16-A2, BSD16-A3, BSD16-A4, BSD16-B1, BSD16-B2, BSD16-B3, BSD16-B4, BSD16-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

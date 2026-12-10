@@ -1,0 +1,27 @@
+chapter: BSD16
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD14, BSD15, BSD12, BSD7, BSD13]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd16-relative-height
+    name: "相対高さの規格化"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd14-number-field-height, algebra.extension-degree]
+  - id: elliptic-curve.bsd16-gross-zagier
+    name: "Gross–Zagier公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Gross–Zagier公式：引用）"]
+    requires: [elliptic-curve.bsd16-relative-height, elliptic-curve.bsd14-heegner-trace, elliptic-curve.bsd13-heegner, elliptic-curve.bsd12-manin, elliptic-curve.complex-period-area, elliptic-curve.bsd15-base-l]
+  - id: elliptic-curve.bsd16-normalization
+    name: "Gross–Zagier係数の変換"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd16-gross-zagier, elliptic-curve.bsd12-degree-area, elliptic-curve.bsd15-central-derivative]
+  - id: elliptic-curve.bsd16-nontorsion
+    name: "中心導関数によるHeegner点の無限位数判定"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd16-normalization, elliptic-curve.bsd14-height-extension, elliptic-curve.bsd15-central-derivative]

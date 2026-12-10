@@ -67,7 +67,7 @@ chapters:
     title: "Rankin L関数と二次捻り・導関数の因子分解"
   - id: BSD16
     path: textbook/volumes/dream_thater/代数系/BSD/BSD16
-    status: planned
+    status: completed
     title: "Gross–Zagier公式：規格化・外部定理・適用"
   - id: BSD17
     path: textbook/volumes/dream_thater/代数系/BSD/BSD17
