@@ -148,7 +148,7 @@ $$
 
 ## 3. 時間を掛けて初期導関数を消す
 
-曲率上界 $|\mathrm{Rm}|\le K$、$K>0$ を仮定します。$v$ に時刻 $t$ を掛ければ、初期時刻の値は導関数の大きさによらず0です。しかし $L(tv)=v+tLv$ には正の $v$ が生まれます。これを第2節の $Lu$ の負の項で打ち消します。このように複数の微分量を組み合わせて最大値原理を適用するのが本講の Bernstein 法です。
+曲率上界 $|\mathrm{Rm}|\le K$、$K>0$ を仮定します。$v$ に時刻 $t$ を掛ければ、初期時刻の値は導関数の大きさによらず0です。しかし $L(tv)=v+tLv$ には正の $v$ が生まれます。これを第2節の $Lu$ の負の項で打ち消します。このように複数の微分量を組み合わせて [時間依存計量上のスカラー最大値原理](../RFL7/index.md#thm-rfl7-scalar-maximum) を適用するのが本講の Bernstein 法です。
 
 <a id="thm-rfl11-global-first"></a>
 
@@ -386,7 +386,15 @@ $$
 \rho(x,t)=\sqrt{2\ell\mathcal E(z,t)}
 $$
 
-と置きます。基準点で $\mathcal E=\ell/2>0$ なので近傍で滑らかです。距離は曲線長以下であり、積分の Cauchy–Schwarz 不等式から曲線長の二乗は $2\ell\mathcal E$ 以下です。よって $\rho\ge d_t(p,x)$、基準点では等号です。
+と置きます。基準点で $\mathcal E=\ell/2>0$ なので近傍で滑らかです。距離は曲線長以下です。連続実関数の空間で内積を $\langle f,h\rangle=\int_0^\ell f(b)h(b)\,db$ とし、[Cauchy–Schwarz 不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を $f=|\partial_b\gamma_z|_{g(t)}$ と定数関数 $h=1$ に適用すると
+
+$$
+\left(\int_0^\ell |\partial_b\gamma_z|_{g(t)}\,db\right)^2
+\le \ell\int_0^\ell |\partial_b\gamma_z|_{g(t)}^2\,db
+=2\ell\mathcal E.
+$$
+
+よって $\rho\ge d_t(p,x)$、基準点では等号です。
 
 時間微分では曲線自体は固定です。$\partial_tg=-2H$ を代入し
 
