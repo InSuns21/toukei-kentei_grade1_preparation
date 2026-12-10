@@ -1,0 +1,36 @@
+chapter: RHP21
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP20, RHP19, RHP18]
+forward_references: []
+concepts:
+  - id: rh-proof-study.covolume-truncation
+    name: "小階数切断の傾き評価"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.extreme-lattice-slopes, rh-proof-study.arakelov-degree-additivity]
+  - id: rh-proof-study.covolume-descent
+    name: "階数欠損付き降下評価"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.image-minimum-slope, rh-proof-study.arakelov-degree-additivity]
+  - id: rh-proof-study.weight-spread
+    name: "重みのspread"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.covolume-component-mean
+    name: "成分高さの傾きへの移送"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.covolume-flat-twist
+    name: "平坦捻りの周期主項評価"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-slope]
+  - id: rh-proof-study.covolume-chain-assembly
+    name: "鎖の条件付き共体積評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.covolume-truncation, rh-proof-study.covolume-descent, rh-proof-study.covolume-component-mean, rh-proof-study.covolume-flat-twist, rh-proof-study.weight-spread]

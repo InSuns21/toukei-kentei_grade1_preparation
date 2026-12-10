@@ -87,7 +87,7 @@ chapters:
     title: "theta核と周期写像の高さ"
   - id: RHP21
     path: textbook/volumes/dream_thater/代数系/RHP/RHP21
-    status: planned
+    status: completed
     title: "深いレベルの共体積の一様評価"
   - id: RHP22
     path: textbook/volumes/dream_thater/代数系/RHP/RHP22
