@@ -1,8 +1,8 @@
 chapter: TOP4D3
 scope: dream-theater
 coverage: complete
-prerequisites: [TOP4D2, GBG29]
-forward_references: []
+prerequisites: [TOP4D2, GBG29, CYG1-05, CYC10]
+forward_references: [mors.handle]
 concepts:
   - id: top4d.wu-degree-two
     name: "Wu公式の次数2の形"
