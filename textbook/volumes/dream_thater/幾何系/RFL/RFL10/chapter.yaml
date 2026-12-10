@@ -1,0 +1,24 @@
+id: RFL10
+title: "Hamilton–Ivey pinching II：ODE barrier・例外領域"
+volume: foundations
+status: supplementary
+prerequisites: [RFL9, RFL8, RFL3, RFL1]
+official_scope: []
+learning_objectives:
+  - 対数障壁の境界微分を積の係数の符号で場合分けして導ける
+  - 小さい負曲率・スカラー境界・二つの制約の交点を区別できる
+  - 時間依存凸領域を固定化しテンソル最大値原理の仮定を確認できる
+  - 一般の初期曲率下限と2倍尺度へ評価を変換できる
+  - 高曲率での負曲率の相対消失と拡大極限の非負性を証明できる
+definitions: []
+theorems:
+  - { id: RFL10-PROP-01, name: "Hamilton–Ivey 障壁の境界微分" }
+  - { id: RFL10-THM-01, name: "3次元 Ricci フローの Hamilton–Ivey 評価" }
+  - { id: RFL10-COR-01, name: "一般の初期曲率下限での対数評価" }
+  - { id: RFL10-COR-02, name: "高曲率における負曲率の相対消失" }
+canonical_examples: [スカラー境界, 対数境界, 固定領域への変換, 初期曲率下限の変換]
+problem_patterns: [RFL10-A01, RFL10-A02, RFL10-A03, RFL10-A04, RFL10-B01, RFL10-B02, RFL10-B03, RFL10-B04, RFL10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
