@@ -14,6 +14,11 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [mors.handle, atop.strong-deformation-retract, htop.cw-homotopy-extension]
+  - id: cbo.one-handle-homology
+    name: 一回のハンドル付着の相対ホモロジー
+    kind: proposition
+    introduction: formal
+    requires: [cbo.handle-core-reduction, atop.prism-identity, atop.relative-long-exact-naturality, atop.excision, atop.disk-relative-homology]
   - id: cbo.h-cobordism
     name: h-cobordism
     kind: definition
