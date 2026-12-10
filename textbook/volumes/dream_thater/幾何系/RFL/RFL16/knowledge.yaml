@@ -1,0 +1,26 @@
+chapter: RFL16
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL8, RFL12, RFL15]
+forward_references: []
+concepts:
+  - id: ricci-flow.trace-differential-harnack
+    name: Hamilton の跡型微分 Harnack 評価
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.unnormalized]
+  - id: ricci-flow.ancient-solution
+    name: ancient 解
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.unnormalized]
+  - id: ricci-flow.ancient-harnack
+    name: ancient 解の微分 Harnack 評価
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.trace-differential-harnack, ricci-flow.ancient-solution]
+  - id: ricci-flow.ancient-path-comparison
+    name: ancient 解の経路に沿う曲率比較
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.ancient-harnack]
