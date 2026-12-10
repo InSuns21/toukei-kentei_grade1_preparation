@@ -1,0 +1,30 @@
+id: MCR14
+title: "メッセージ認証符号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR7, MCR12, MCR13]
+official_scope: []
+learning_objectives:
+  - MACの構文と完全正当性を説明できる
+  - EUF-CMAとSUF-CMAの成功条件を区別し分離例を構成できる
+  - PRF-MACの偽造確率上界を帰着によって導ける
+  - 可変長CBC-MACで長さ拡張が起こる理由を説明できる
+  - 単射符号化によるドメイン分離とタグ長の効果を評価できる
+definitions:
+  - { id: MCR14-DEF-01, name: "メッセージ認証符号" }
+  - { id: MCR14-DEF-02, name: "EUF-CMA安全性" }
+  - { id: MCR14-DEF-03, name: "SUF-CMA安全性" }
+  - { id: MCR14-DEF-04, name: "PRF-MAC" }
+  - { id: MCR14-DEF-05, name: "CBC-MAC" }
+  - { id: MCR14-DEF-06, name: "ドメイン分離" }
+theorems:
+  - { id: MCR14-THM-01, name: "EUF-CMAとSUF-CMAの分離" }
+  - { id: MCR14-THM-02, name: "PRF-MACの偽造確率上界" }
+  - { id: MCR14-THM-03, name: "可変長CBC-MACの長さ拡張" }
+  - { id: MCR14-THM-04, name: "単射符号化によるPRF-MACの安全性" }
+canonical_examples: [二点MAC, 余分なビットを持つタグ, 可変長CBC-MAC, 用途と長さの単射符号化]
+problem_patterns: [MCR14-A01, MCR14-A02, MCR14-A03, MCR14-A04, MCR14-B01, MCR14-B02, MCR14-B03, MCR14-B04, MCR14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
