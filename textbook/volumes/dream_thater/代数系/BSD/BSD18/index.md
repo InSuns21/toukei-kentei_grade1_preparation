@@ -87,7 +87,7 @@ $$
 
 ## 4. 有限係数の計算から階数を得る
 
-[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
+[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。[Shaの素数成分](../BSD10/index.md#def-bsd10-primary) として $X[p^\infty]=\bigcup_{n\ge1}X[p^n]$ を使います。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
 
 <a id="thm-bsd18-dimension"></a>
 
@@ -141,7 +141,7 @@ $p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\in
 > **定理（Kolyvaginの一段Selmer制御：引用）**
 >
 > 導手 $N$ のモジュラー楕円曲線 $E/\mathbb Q$、Heegner仮定を満たす基本判別式 $d<-4$ の虚二次体 $K$、基点付きモジュラー写像から得る基本Heegnerトレース $P_K$ をとる。
-> 素数 $p$ は $6Nd$ を割らず、$E[p]$ 上の有理数体のGalois表現が全射であるとする。さらにすべての $v\mid N$ で
+> 素数 $p$ は $6Nd$ を割らず、$E[p]$ 上のGalois表現 $\rho_{E,p}:G_{\mathbb Q}\to\operatorname{GL}_2(\mathbb F_p)$ が全射であるとする。さらにすべての $v\mid N$ で
 
 $$
 E(K_v)/pE(K_v)=0
@@ -154,7 +154,7 @@ $$
 $$
 <!-- formal-statement-end -->
 
-出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。Kummer写像の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
+出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
 
 例えば $E(K)/E(K)_{\rm tors}$ が自由群で、$P_K$ の座標の最大公約数を $g>0$ とすると、$p\nmid g$ なら自由部分の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
 
@@ -197,7 +197,7 @@ $$
 $$
 <!-- formal-statement-end -->
 
-$I$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) によります。出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。$m$ は指数そのものではなくその $p$ 進付値です。例えば $I=45=3^2\cdot5$ なら $p=3$ について $m=2$ で上界は $3^4=81$、$p=7$ なら $m=0$ で上界は $1$ です。ただしいずれも表現などの仮定を確認した場合に限ります。
+指数 $I=[E(K):\mathbb ZP_K]$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) によります。出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。$m$ は指数そのものではなくその $p$ 進付値です。例えば $I=45=3^2\cdot5$ なら $p=3$ について $m=2$ で上界は $3^4=81$、$p=7$ なら $m=0$ で上界は $1$ です。ただしいずれも表現などの仮定を確認した場合に限ります。
 
 この評価から有限段の長さを再構成できます。
 
