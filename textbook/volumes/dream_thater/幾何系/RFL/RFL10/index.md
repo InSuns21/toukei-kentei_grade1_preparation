@@ -34,7 +34,15 @@ $$
 
 ## 2. 境界の反応速度と二つの例外
 
-[固有値反応方程式](../RFL9/index.md#thm-rfl9-eigenvalue-reaction) を満たす反応 ODE（常微分方程式）を考えます。これは拡散を取り除いた行列方程式 $A'=Q(A)$ です。$Q$ は曲率成分の二次斉次多項式、すなわち $Q(cA)=c^2Q(A)$ を満たす反応です。ここでプライムは反応解に沿った時間 $t$ の常微分（例えば $A'=dA/dt$）を表します。一方、$f_a'(w)$ は $a$ を固定した $w$ に関する微分 $\partial f_a(w)/\partial w$ です。
+[固有値反応方程式](../RFL9/index.md#thm-rfl9-eigenvalue-reaction) を満たす反応 ODE（常微分方程式）を考えます。これは拡散を取り除いた行列方程式です。
+
+$$
+A'=Q(A),\qquad Q(cA)=c^2Q(A).
+$$
+
+右の等式は $Q$ が曲率成分の二次斉次多項式であることを表します。ここでプライムは反応解に沿った時間 $t$ の常微分（例えば $A'=dA/dt$）です。
+
+一方、$f_a'(w)$ は $a$ を固定した $w$ に関する微分 $\partial f_a(w)/\partial w$ です。
 
 境界との符号付きの差として
 
@@ -174,7 +182,21 @@ $$
 A\in\mathcal K_t\quad\Longleftrightarrow\quad B\in\mathcal K_0.
 $$
 
-例えば $t=1/2$ で $A=\operatorname{diag}(-1,0,0)$（括弧内が対角成分で非対角成分は0）を考えます。実対称3次行列で、標準基底ベクトルがその対角成分を固有値とする固有ベクトルです。従って $a=2$、$w=1<e^2/2$、$s=-1\ge-3/2=g_2(1)$ なので領域に属します。$B=\operatorname{diag}(-2,0,0)$ も実対称で、$W=2<e^2$、$\sigma=-2\ge-3=g_1(2)$ となり、同じ所属判定になります。
+例えば $t=1/2$ で $A=\operatorname{diag}(-1,0,0)$（括弧内が対角成分で非対角成分は0）を考えます。実対称3次行列で、標準基底ベクトルがその対角成分を固有値とする固有ベクトルです。
+
+従って $a=2$ であり、領域の条件を順に確認すると
+
+$$
+w=1<e^2/2,\qquad s=-1\ge-3/2=g_2(1)
+$$
+
+なので領域に属します。$B=\operatorname{diag}(-2,0,0)$ も実対称であり、
+
+$$
+W=2<e^2,\qquad \sigma=-2\ge-3=g_1(2)
+$$
+
+となるので、固定領域への所属を確認できます。
 
 <a id="thm-rfl10-pinching"></a>
 
@@ -209,7 +231,9 @@ $$
 \partial_t A=\Delta_{D^t}A+Q(A)
 $$
 
-と表せます。$\partial_t A$ は空間点を固定し、初期計量による同じファイバーで取る時間微分です。[正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) と [動く枠の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の成分の時間微分に対応します。$\Delta_{D^t}$ は時刻を固定した二階空間共変微分のトレースで、$Q$ は空間微分を含まない二次斉次反応です。$a$ は時刻だけの関数なので空間共変微分は $a$ を通過します。
+と表せます。$\partial_t A$ は空間点を固定し、初期計量による同じファイバーで取る時間微分です。[正規直交枠の輸送](../RFL3/index.md#prop-rfl3-moving-frame) と [動く枠の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の成分の時間微分に対応します。
+
+$\Delta_{D^t}$ は時刻を固定した二階空間共変微分のトレースで、$Q$ は空間微分を含まない二次斉次反応です。$a$ は時刻だけの関数なので空間共変微分は $a$ を通過します。
 
 $$
 \begin{aligned}
@@ -220,7 +244,24 @@ $$
 \end{aligned}
 $$
 
-最後の等号では $Q(B/a)=Q(B)/a^2$ を用いました。反応を $F(t,B)=(2B+Q(B))/a$ と置きます。$a\ge1$ であり、反応は行列成分の多項式に連続な時間係数を掛けたものです。半径を固定した行列の球上で $Q$ の各積の差は [RFL8 の曲率反応の評価](../RFL8/index.md#thm-rfl8-three-psd) と同様に、球の半径を $R_0$ とすれば $|u_1v_1-u_2v_2|\le R_0(|u_1-u_2|+|v_1-v_2|)$ と抑えられます（添字1,2は比較する二行列を区別します）。全成分の有限和を評価して $Q$ の Lipschitz 定数を $L$ と取れます。行列の全成分の二乗和の平方根（Frobenius ノルム）を $\|\cdot\|_F$ と書きます。同じ球の $B,C$ について
+最後の等号では $Q(B/a)=Q(B)/a^2$ を用いました。反応を
+
+$$
+F(t,B)=\frac{2B+Q(B)}{a}
+$$
+
+と置きます。$a\ge1$ であり、反応は行列成分の多項式に連続な時間係数を掛けたものです。
+
+半径を固定した行列の球上で $Q$ の各積の差は [RFL8 の曲率反応の評価](../RFL8/index.md#thm-rfl8-three-psd) と同様に抑えられます。球の半径を $R_0$ とし、添字1,2で比較する二行列を区別すると、
+
+$$
+|u_1v_1-u_2v_2|
+\le R_0(|u_1-u_2|+|v_1-v_2|)
+$$
+
+です。全成分の有限和を評価して $Q$ の Lipschitz 定数を $L$ と取れます。
+
+行列の全成分の二乗和の平方根（Frobenius ノルム）を $\|\cdot\|_F$ と書きます。同じ球の $B,C$ について
 
 $$
 \|F(t,B)-F(t,C)\|_F
@@ -229,7 +270,15 @@ $$
 
 となり、時刻にも点にも依存しない局所 Lipschitz 条件が成立します。接続は内積を保ち、平行移動による正規直交基底変換は固有値とトレースを保存します。従って [領域の閉凸性と直交不変性](../RFL9/index.md#thm-rfl9-region-geometry) から、固定領域 $\mathcal K_0$ は [平行移動で保存されるファイバー凸集合](../RFL8/index.md#def-rfl8-parallel-convex) です。
 
-各時刻 $t_0\in[0,T_0)$ で任意の $B_0\in\mathcal K_0$ を取ります。3次元では任意の実対称3次行列を曲率行列として扱えることは [RFL8 の曲率復元と反応の確認](../RFL8/index.md#thm-rfl8-three-psd) で示した通りです。反応 ODE $B'=F(t,B)$ は、$a>0$ であり [固有値反応方程式](../RFL9/index.md#thm-rfl9-eigenvalue-reaction) の証明で扱った反応 ODE $A'=Q(A)$ の初期値 $A(t_0)=B_0/a(t_0)$ から $B=aA$ として局所解を構成できます。逆に $A=B/a$ に戻すと
+各時刻 $t_0\in[0,T_0)$ で任意の $B_0\in\mathcal K_0$ を取ります。3次元では任意の実対称3次行列を曲率行列として扱えることは [RFL8 の曲率復元と反応の確認](../RFL8/index.md#thm-rfl8-three-psd) で示した通りです。
+
+$a>0$ なので、まず [固有値反応方程式](../RFL9/index.md#thm-rfl9-eigenvalue-reaction) の証明で扱った反応 ODE の初期値問題
+
+$$
+A'=Q(A),\qquad A(t_0)=B_0/a(t_0)
+$$
+
+を解けます。先ほどの計算により $B=aA$ とすれば反応 ODE $B'=F(t,B)$ の局所解が得られます。逆に $A=B/a$ に戻すと
 
 $$
 A'=B'/a-2B/a^2=Q(B)/a^2=Q(A).
@@ -287,9 +336,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-閉多様体の各連結成分は完備です。[RFL1 の放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) を各成分に倍率 $K>0$、基準時刻0で適用し、$\tau=Kt$、$\widetilde g(\tau)=Kg(\tau/K)$ と置きます。元の時間区間が $[0,T)$ なら新しい区間は $[0,KT)$ です。
+閉多様体の各連結成分は完備です。[RFL1 の放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) を各成分に倍率 $K>0$、基準時刻0で適用し、
 
-[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により断面曲率とスカラー曲率は $1/K$ 倍され、$s=S/2$ も同じ倍率なので $\widetilde w=w/K$、$\widetilde s=s/K$、初期最小断面曲率は $-1$ 以上です。変換したフローに [Hamilton–Ivey 評価](#thm-rfl10-pinching) を適用すると
+$$
+\tau=Kt,\qquad \widetilde g(\tau)=Kg(\tau/K)
+$$
+
+と置きます。元の時間区間が $[0,T)$ なら新しい区間は $[0,KT)$ です。
+
+[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により断面曲率とスカラー曲率は $1/K$ 倍され、$s=S/2$ も同じ倍率です。
+
+$$
+\widetilde w=w/K,\qquad \widetilde s=s/K.
+$$
+
+初期最小断面曲率は $-1$ 以上です。変換したフローに [Hamilton–Ivey 評価](#thm-rfl10-pinching) を適用すると
 
 $$
 s/K\ge(w/K)\{\log((1+2Kt)w/K)-3\}.
@@ -328,7 +389,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-各 $j$ について [実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により直交行列 $U_j$ と対角行列 $D_j=\operatorname{diag}(x_j,y_j,z_j)$ を選び、$A_j=U_jD_jU_j^{\mathsf T}$ とします。ここで $x_j\le y_j\le z_j$ はその時空間点の固有値、$w_j=\max(0,-x_j)$ です。
+各 $j$ について [実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により直交行列 $U_j$ を選び、直交対角化を行います。
+
+$$
+D_j=\operatorname{diag}(x_j,y_j,z_j),\qquad
+A_j=U_jD_jU_j^{\mathsf T}.
+$$
+
+ここで $x_j\le y_j\le z_j$ はその時空間点の固有値、$w_j=\max(0,-x_j)$ です。
 
 [一般の初期曲率下限での対数評価](#cor-rfl10-general-scale) から $t_j\ge0$ なので、$w_j>0$ なら
 
