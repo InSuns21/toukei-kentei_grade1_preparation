@@ -1,0 +1,36 @@
+chapter: CBO3
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO2]
+forward_references: []
+concepts:
+  - id: cbo.triple-relative-exact
+    name: 三つ組の相対ホモロジー完全列
+    kind: lemma
+    introduction: formal
+    requires: [atop.relative-singular-chain, atop.relative-singular-homology, atop.relative-long-exact-sequence]
+  - id: cbo.handle-layer-groups
+    name: ハンドル層の相対群
+    kind: proposition
+    introduction: formal
+    requires: [cbo.triple-relative-exact, cbo.one-handle-homology, cbo.relative-handle-decomposition]
+  - id: cbo.relative-handle-chain
+    name: 相対ハンドル鎖群と境界
+    kind: definition
+    introduction: formal
+    requires: [cbo.handle-layer-groups, cbo.triple-relative-exact, atop.cellular-chain-group, atop.cellular-boundary]
+  - id: cbo.relative-handle-homology
+    name: 相対ハンドル鎖のホモロジー比較
+    kind: theorem
+    introduction: formal
+    requires: [cbo.relative-handle-chain, cbo.triple-relative-exact, atop.prism-identity, atop.cellular-homology]
+  - id: cbo.acyclicity
+    name: 非輪状性
+    kind: definition
+    introduction: formal
+    requires: [cbo.relative-handle-chain, category.exact-sequence]
+  - id: cbo.acyclic-handle-criterion
+    name: 単連結性と相対ハンドル鎖の判定
+    kind: corollary
+    introduction: formal
+    requires: [cbo.relative-handle-homology, cbo.acyclicity, cbo.relative-homology-criterion, htop.homological-whitehead, cbo.h-cobordism]

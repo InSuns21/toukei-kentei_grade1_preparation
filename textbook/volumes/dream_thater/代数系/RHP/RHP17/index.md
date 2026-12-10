@@ -8,7 +8,13 @@
 
 例えば標準基底 $e_1,e_2$ を持つ $\mathbb C^2$ で、二本の単位ベクトル $e_1,e_1$ は同方向だが $e_1,e_2$ は直交する。内積を全組について並べればこの違いが分かる。原資料では、列をまとめるラベル $u$（word、構成で選ぶ有限個の局所データの組）ごとに規格化体積が違うので、まず規格化して比較する。
 
-以下、内積は第1変数に反線形、第2変数に線形とする。$A^*$ は [有限次元随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint)、正規直交基底上の行列では共役転置である。矩形行列 $A=(a_{ij})$ の成分の絶対値の二乗を全て足した量を
+以下、[複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) は第1変数に反線形、第2変数に線形とする。異なる空間の間の線形写像 $A:V\to H$ にも [有限次元随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint) の条件を拡張し、$A^*:H\to V$ を $\langle Ax,y\rangle_H=\langle x,A^*y\rangle_V$ で定める。両空間の正規直交基底を取り、写像とその表現行列を同じ記号 $A$、ベクトルとその座標列を同じ記号 $x,y$ で表すと
+
+$$
+\langle Ax,y\rangle_H=(Ax)^*y=x^*A^*y.
+$$
+
+従って共役転置行列が随伴の条件を満たす。一意性は二つの候補の差を $B$ として、任意の $x,y$ に対する $\langle x,By\rangle_V=0$ に $x=By$ を入れれば従う。矩形行列 $A=(a_{ij})$ の成分の絶対値の二乗を全て足した量を
 
 $$
 \|A\|_{\mathrm{HS}}^2=\sum_{i,j}|a_{ij}|^2
@@ -16,6 +22,15 @@ $$
 $$
 
 と書く。これは Hilbert–Schmidt ノルムの二乗であり、右辺の跡は対角成分の和である。基底の変更がユニタリ行列 $U,V$ で表されるなら、$\operatorname{tr}((UAV)^*(UAV))=\operatorname{tr}(V^*A^*AV)=\operatorname{tr}(A^*A)$ である。最後は $\operatorname{tr}(XY)=\sum_{i,j}X_{ij}Y_{ji}=\operatorname{tr}(YX)$ による。従ってこの量は正規直交基底の選択に依存しない。
+
+各ラベル $u$ に対する級数写像を $\mathcal P_u$、正の規格化係数を $c_u$ とし、$c_u^{-1/2}$ を掛けて列の尺度をそろえる。二つの規格化写像 $L_u,L_v$ の出力の内積は
+
+$$
+\langle L_ux,L_vy\rangle_{\mathcal H}
+=\langle x,L_u^*L_vy\rangle_{\mathcal C_u}.
+$$
+
+このように出力の重なりを入力空間間の写像に戻したものが Gram ブロックである。$u=v$ は同じラベル内、$u\ne v$ は異なるラベル間を測る。
 
 <a id="def-rhp17-normalized-bessel-gram"></a>
 
@@ -34,12 +49,30 @@ $$
 <!-- definition-example-start: def-rhp17-normalized-bessel-gram -->
 **定義の確認**
 
-$\mathcal H=\mathbb C^2,\ \mathcal C_1=\mathcal C_2=\mathbb C$ に標準内積を入れ、$\mathcal P_1(z)=(2z,0)$、$\mathcal P_2(z)=(z,iz)$、$c_1=4,c_2=2$ とする。両写像は複素線形で、体積は正である。規格化した行列は $L_1=(1,0)^{\mathsf T}$、$L_2=2^{-1/2}(1,i)^{\mathsf T}$。共役転置を掛けると $K_{11}=K_{22}=1$、$K_{12}=K_{21}=1/\sqrt2$ である。つまり各列の長さは1だが、列どうしは直交していない。一般にも $\langle x,K_{uu}x\rangle=\|L_ux\|^2$ であり、$K_{vu}=K_{uv}^*$ が成立する。
+$W=\{1,2\}$、$\mathcal H=\mathbb C^2$、$\mathcal C_1=\mathcal C_2=\mathbb C$ に標準内積を入れる。いずれも有限次元で、$\mathcal P_1(z)=(2z,0)$、$\mathcal P_2(z)=(z,iz)$ は固定ベクトルの複素数倍なので複素線形である。$c_1=4,c_2=2$ は正。入力の基底 $1$ の像を出力の標準基底で座標表示すれば、規格化した写像の列行列は
+
+$$
+L_1=\begin{pmatrix}1\\0\end{pmatrix},
+\qquad L_2=\frac1{\sqrt2}\begin{pmatrix}1\\i\end{pmatrix}.
+$$
+
+先に示した矩形写像の随伴の関係により、各 $K_{uv}$ は $\mathbb C\to\mathbb C$ のスカラー倍写像で、その係数は列行列の共役転置と列行列の積で求まる。
+
+$$
+\begin{aligned}
+K_{11}&=(1,0)\begin{pmatrix}1\\0\end{pmatrix}=1,\\
+K_{22}&=(1,-i)\begin{pmatrix}1\\i\end{pmatrix}/2=1,\\
+K_{12}&=(1,0)\begin{pmatrix}1\\i\end{pmatrix}/\sqrt2=1/\sqrt2,\\
+K_{21}&=(1,-i)\begin{pmatrix}1\\0\end{pmatrix}/\sqrt2=1/\sqrt2.
+\end{aligned}
+$$
+
+つまり各列の長さは1だが、列どうしは直交していない。一般にも $\langle x,K_{uu}x\rangle=\|L_ux\|^2$ であり、$K_{vu}=K_{uv}^*$ が成立する。
 <!-- definition-example-end -->
 
 ## 2. 対角誤差と非消滅
 
-$d_u^S=\dim\mathcal C_u$ とする。対角ブロックが恒等作用素に近ければ、零に送られる方向は少ない。零に送る方向は長さ1のはずのものを完全に失うため、二乗誤差を少なくとも1消費する。
+制限前の列空間の次元を $d_u^S=\dim\mathcal C_u$ とする（上付き $S$ は制限前を表すラベルで、べき乗ではない）。$I$ はその空間の恒等作用素、$\ker$ は零に写るベクトルの空間を表す。対角ブロックが恒等作用素に近ければ、零に送られる方向は少ない。零に送る方向は長さ1のはずのものを完全に失うため、二乗誤差を少なくとも1消費する。
 
 <a id="lem-rhp17-poincare-nonvanishing"></a>
 
@@ -77,7 +110,7 @@ $$
 
 たとえば $K_{uu}=\operatorname{diag}(1,1,0,1)$ なら誤差二乗和は1、$d_u^S=4$ で $e_0=1/4$ とできる。二次元の部分空間は一次元の核には入り切らない。一方、ちょうど一次元なら核そのものを選べるので、不等号は厳密に大きいことが必要である。
 
-原資料の分岐列の次元については、補助素数 $T_u\ge2$ と実素点数 $f\ge1$ に対し、$d_u=d_u^S(1-1/(T_u-1))^f$ という次元比を入力とする。$0\le y\le1$ なら $(1-y)^f\ge1-fy$：$f=1$ は等号で、$f$ から $f+1$ へは $(1-fy)(1-y)=1-(f+1)y+fy^2\ge1-(f+1)y$ で従う。$y=1/(T_u-1)$ を代入すると
+原資料の分岐列の次元については、補助素数 $T_u\ge2$ と実素点数 $f\ge1$（整数）、$d_u^S>0$ に対し、分岐列の次元を $d_u=d_u^S(1-1/(T_u-1))^f$ とする次元比を入力とする。$0\le y\le1$ なら $(1-y)^f\ge1-fy$：$f=1$ は等号で、$f$ から $f+1$ へは $(1-fy)(1-y)=1-(f+1)y+fy^2\ge1-(f+1)y$ で従う。$y=1/(T_u-1)$ を代入すると
 
 $$
 d_u^S-d_u\le \frac{f}{T_u-1}d_u^S
@@ -142,7 +175,7 @@ $h=0$ の場合も両辺は0。$Q\ne0$ なら $\operatorname{tr}(Q^2)>0$ で割�
 
 ### 分岐列への制限
 
-実際には $\mathcal C_u$ の全部を使えるとは限らず、その部分空間 $V_u$ を選ぶ。$J_u:V_u\to\mathcal C_u$ を線形等長埋め込みとし、$d_u=\dim V_u$。$J_u^*J_u=I$、$J_uJ_u^*$ は像への直交射影である。$A_u=L_uJ_u$ に置き換えたときの誤差を求める。
+実際には $\mathcal C_u$ の全部を使えるとは限らず、その部分空間 $V_u$ を選ぶ。$J_u:V_u\to\mathcal C_u$ を線形等長埋め込み（内積を保存する単射）とし、$d_u=\dim V_u$。随伴の条件から $\langle x,J_u^*J_uy\rangle=\langle J_ux,J_uy\rangle=\langle x,y\rangle$ なので $J_u^*J_u=I$。また $J_uJ_u^*$ は像の上で恒等作用素、像の直交補空間上で零なので像への直交射影である。$A_u=L_uJ_u$ に置き換えたときの誤差を求める。
 
 <a id="lem-rhp17-gram-compression"></a>
 
@@ -189,14 +222,14 @@ $$
 
 例えば $X=\operatorname{diag}(1,1,0)$ で $J$ が最初の二成分の埋め込みなら跡の損失は0である。捨てた方向数は1、誤差項は $-1$ であり、上の評価は等号となる。
 
-次の命題は、実際の保型形式の評価から得る三つのGram条件を一つの次元評価へ結び付ける。原資料の §13 の frame 条件に必要な定数もここで計算する。
+次の命題は、実際の保型形式の評価から得る三つのGram条件を一つの次元評価へ結び付ける。原資料の §13 の frame 条件に必要な定数もここで計算する。$D^*$ は実際の次元 $D$ と比較する正の基準量（第4・5節で述べる次元の主項）で、上付きの星は随伴ではない。
 
 <a id="prop-rhp17-bessel-frame-estimate"></a>
 
 <!-- formal-statement-start -->
 > **命題（ほぼ直交性からの二乗平均評価）**
 >
-> 上の有限次元設定で $A_u=L_uJ_u,\ Q=\sum_u A_uA_u^*$、$\Delta^S=\sum_ud_u^S,\ \Delta=\sum_ud_u$、$D=\dim\mathcal H$ とする。$D^*>0,\ 0<\sigma\le1/20,\ 0\le\delta'\le1/4$ とし、$a=\sqrt{e_0}$ は $0\le a\le\sigma/2$、$\eta_0,\eta_1\in[0,\sigma/2]$ とする。次の五条件を仮定する。
+> [Bessel列の規格化Gram作用素](#def-rhp17-normalized-bessel-gram) と上記の線形等長埋め込みの設定で $A_u=L_uJ_u,\ Q=\sum_u A_uA_u^*$、$\Delta^S=\sum_ud_u^S,\ \Delta=\sum_ud_u$、$D=\dim\mathcal H$ とする。$D^*>0,\ 0<\sigma\le1/20,\ 0\le\delta'\le1/4$ とし、$a=\sqrt{e_0}$ は $0\le a\le\sigma/2$、$\eta_0,\eta_1\in[0,\sigma/2]$ とする。次の五条件を仮定する。
 
 $$
 \begin{aligned}
@@ -310,7 +343,7 @@ $$
 
 二つの項が一つの行に入る場合、原資料は対応する行列の余階数（列数から階数を引いた数）$s_0$ で分類する。$s_0=1$ で規格化後にスカラーの関係を持つ一般位置の対が主項、$s_0\ge2$ または $s_0=1$ でもその関係を持たない一般位置の対が閉路型誤差となる。ここで原資料の loop は行の組合せに対する分類名で、位相空間上の閉曲線ではない。余階数そのものやスカラー関係は具体的な局所核の行列から判定するもので、二乗和だけから判定できない。
 
-次はこの分類後の純粋な内積計算である。有限または可算の項集合を使い、作用素とベクトルの絶対和が有限と仮定する。
+次はこの分類後の純粋な内積計算である。有限または可算の項集合を使い、作用素とベクトルの絶対和が有限と仮定する。作用素を足す場合には Hilbert–Schmidt 内積を備えた空間を用いる。添字 $t$ は項、$r(t)$ は行、$i(r(t))$ は行に付いた有限ラベルである。Hermitian 行列の不等式 $\Gamma\le P\Gamma_1 I$ は、$P\Gamma_1 I-\Gamma$ が [Hermitian半正定値](../../../基礎科目/LA/LA6/index.md#def-la6-psd) であることを意味する。
 
 <a id="prop-rhp17-bessel-pair-bound"></a>
 
@@ -369,7 +402,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-行列 $\Gamma$ は [複素正規作用素のスペクトル定理](../../../基礎科目/LA/LA5/index.md#thm-la5-normal-spectral) によりユニタリ対角化でき、最大固有値は $P\Gamma_1$ 以下。有限個のベクトル $v_i(S)$ が張る内積空間の正規直交基底ごとに成分を並べてこの固有値評価を適用し、その成分について足すと $\|O_S\|^2\le P\Gamma_1\sum_i\|v_i(S)\|^2$。
+行列 $\Gamma$ は [複素正規作用素のスペクトル定理](../../../基礎科目/LA/LA5/index.md#thm-la5-normal-spectral) によりユニタリ対角化でき、最大固有値は $P\Gamma_1$ 以下。有限個のベクトル $v_i(S)$ が張る空間の正規直交基底を $(b_\ell)$ とし、$v_i(S)=\sum_\ell z_{\ell i}b_\ell$ と書く。列ベクトル $z_\ell=(z_{\ell i})_i$ に対して
+
+$$
+\begin{aligned}
+\|O_S\|^2
+&=\operatorname{Re}\sum_{\ell,i,j}\overline{z_{\ell i}}\Gamma_{ij}z_{\ell j}\\
+&=\sum_\ell z_\ell^*\Gamma z_\ell
+\le P\Gamma_1\sum_\ell\|z_\ell\|^2\\
+&=P\Gamma_1\sum_i\|v_i(S)\|^2.
+\end{aligned}
+$$
+
+二行目の二次形式は Hermitian 性から実数で、上界は半正定値の仮定による。
 
 $\sum_t\|v_t\|<\infty$ なので二重和の絶対値は $(\sum_t\|v_t\|)^2$ 以下で、和を展開して並べ替えられる。同じラベルの異なる行の内積は0だから
 
@@ -385,7 +430,7 @@ $S=G$ では分割と仮定から $\Sigma(M)+\Sigma(B_1)+\Sigma(B_2)\le(A+2\epsi
 
 ### 数値の閉じ方
 
-原資料の非対角項では $d=d_u^Sd_v^S/D^*$、$b=e^{x^\varepsilon}\ge16$ として、$P\le e^{6b^{-7}}, A\le(1+b^{-7})e^{b^{-14}},\epsilon,\epsilon'\le b^{-14}$ が目標になる。$t=b^{-7}$ とおくと $t\le16^{-7}<1/1000$。指数関数の級数から $e^s\le1/(1-s)$（$0\le s<1$）なので
+原資料の非対角項では $d=d_u^Sd_v^S/D^*$、大きさのパラメータ $x>0$ と固定指数 $\varepsilon>0$ による $b=e^{x^\varepsilon}\ge16$ として、$P\le e^{6b^{-7}}, A\le(1+b^{-7})e^{b^{-14}},\epsilon,\epsilon'\le b^{-14}$ が目標になる。$t=b^{-7}$ とおくと $t\le16^{-7}<1/1000$。指数関数の級数から $e^s\le1/(1-s)$（$0\le s<1$）なので
 
 $$
 \begin{aligned}
@@ -467,7 +512,7 @@ $$
 
 ### 構成で必要な大きさ
 
-原資料では $L=\log b,\ \Gamma_0=e^{C_\Gamma m^5fL}$、$r_S=m/2-1$、$r=k+m-1$ とする。$m,k,r,f$ は構成の階数・体の次数で正、$m$ は偶数とする。S-KE（核展開）、S-MR（主行）、`S-LR`（閉路型の対）、S-NG（非一般位置）、S-DG（退化項）、S-DIM（重複度）、S-SZ（大きさ）を次のように使う。
+原資料では $L=\log b,\ \Gamma_0=e^{C_\Gamma m^5fL}$、$r_S=m/2-1$、$r=k+m-1$ とする。$m,k,r,f$ は構成の階数・体の次数を表す正の整数、$m$ は偶数とする。$C_\Gamma,C_B,C_4$ は正の固定定数とする。S-KE（核展開）、S-MR（主行）、`S-LR`（閉路型の対）、S-NG（非一般位置）、S-DG（退化項）、S-DIM（重複度）、S-SZ（大きさ）を次のように使う。
 
 | 入力 | 具体的な評価と使い道 |
 | --- | --- |
@@ -490,7 +535,7 @@ $$
 
 $k\ge32$ では $\log k/k$ は減少し、$\log32/32<(\log2)/2-1/5$ なので $f2^{-k/2}\le e^{-k/5}$。第2行も $(\log2)/2-1/8>1/5$ により $e^{-k/5}$ 以下。$70L\le k$ から両方とも $b^{-14}$ 以下となる。閉路型誤差も $kf\log k/3\ge k/5\ge14L$ で同じ上界になる。
 
-$C_\Gamma\ge C_B+1$ なら $\Gamma_0/\gamma_B\ge e^L=b\ge16$。従って上で得た対角係数 $6\gamma_B$ は $\Gamma_0$ 以下である。以上を [ほぼ直交性の誤差の合成](#prop-rhp17-near-orthogonality-assembly) に代入すれば、$\eta_0=b^{-6}$、$e_0=2C_0/\Gamma_0+2e^{-kf\log k}$、$\eta_1=e^{-crf\log r}$ とできる。さらに $y=x^{\varepsilon/8}$ とおけば $L=y^8$。$C_\Gamma>0$、$k\ge8\log\Gamma_0$ と $crf\log r\ge y$ のもと、十分大きい $y$ に対して
+$C_\Gamma\ge C_B+1$ なら $\Gamma_0/\gamma_B\ge e^L=b\ge16$。従って上で得た対角係数 $6\gamma_B$ は $\Gamma_0$ 以下である。以上を [ほぼ直交性の誤差の合成](#prop-rhp17-near-orthogonality-assembly) に代入すれば、$\eta_0=b^{-6}$、$e_0=2C_0/\Gamma_0+2e^{-kf\log k}$、$\eta_1=e^{-crf\log r}$ とできる。さらに $C_0$ を $x$ に依存しない定数とし、$y=x^{\varepsilon/8}$ とおけば $L=y^8$。$C_\Gamma>0$、$k\ge8\log\Gamma_0$ と $crf\log r\ge y$ のもと、十分大きい $y$ に対して
 
 $$
 \eta_0\le e^{-y},\qquad
@@ -566,9 +611,53 @@ $$
 
 ### 旗の体積と近・遠の項をどう区別するか
 
-原資料は $\mathfrak F$ の深い領域を、Hermitian形式 $h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。
+Hermitian形式 $h(v,w)$ は第1変数に反線形、第2変数に線形で、$h(w,v)=\overline{h(v,w)}$ を満たす二変数の形式である。複素数上では標準内積と [Hermitian作用素](../../../基礎科目/LA/LA5/index.md#def-la5-hermitian) $H$ により
 
-非退化 Hermitian 形式の階数を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$、$J=\sum_i j_i$、残余の階数を $n-2J$ とする。双対な等方ブロックが対になるので $2J\le n$。
+$$
+h(v,w)=\langle v,Hw\rangle
+$$
+
+と表せる。対角 $h(v,v)$ が [Hermitian二次形式](../../../基礎科目/LA/LA6/index.md#def-la6-hermitian-quadratic-form) である。
+
+非退化性とは、次の含意が任意のベクトル $v$ について成立することである。
+
+$$
+(\forall w,\ h(v,w)=0)\ \Longrightarrow\ v=0.
+$$
+
+非退化性と正定値性は異なる。例えば $\mathbb C^2$ 上の形式
+
+$$
+h(v,w)=\overline{v_1}w_1-\overline{v_2}w_2
+$$
+
+では $w=e_1,e_2$ をそれぞれ代入すれば、全ての $w$ で $h(v,w)=0$ となるのは $v=0$ の場合だけと分かる。一方、$v=(1,1)^{\mathsf T}$ の張る直線では
+
+$$
+h(av,bv)=\overline a b(1-1)=0
+\qquad(a,b\in\mathbb C)
+$$
+
+となる。非退化な形式にもこのような部分空間が存在し得る。
+
+原資料は $\mathfrak F$ の深い領域を、$h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。
+
+非退化 Hermitian 形式の階数（空間の次元）を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$ とする。増分の総和と残余の階数をそれぞれ
+
+$$
+J=\sum_i j_i,\qquad n-2J
+$$
+
+と表す。最大の旗部分空間を $U$（次元 $J$）とすると $U\subset U^\perp$ である。
+
+非退化性により $v\mapsto h(v,\cdot)$ は空間から線形双対への反線形同型である。$U^\perp$ はこの同型の下で、$U$ 上消える線形汎関数の空間に対応する。$U$ の基底を全空間の基底に延長したとき、残りの $n-J$ 個の双対基底がこの空間を張る。よって
+
+$$
+\dim U^\perp=n-J,\qquad
+J=\dim U\le n-J.
+$$
+
+従って $2J\le n$ である。
 
 尺度 $0<\tau_1<\cdots<\tau_a<1/2$ は旗がどれほど細いかを表す。固定した旗に適合する格子の Haar 測度は、原資料の規格化で
 
@@ -582,7 +671,7 @@ D(\tau)={}&\mathcal L_f(\tau)\prod_i\frac{2fj_i}{\tau_i}
 \end{aligned}
 $$
 
-という密度で比較される。ここで Haar 測度の分解、格子安定化群の共体積、局所体積の積の一様評価は原資料の旗クラス評価の入力である。密度の式そのものを積分して、深い領域が小さくなる仕組みを見よう。
+という密度で比較される。ここで $f$ は体の次数、$D(\tau)$ は尺度に関する密度であり、前節の次元 $D$ とは別の量である。Haar 測度の分解、格子安定化群の共体積、局所体積の積の一様評価は原資料の旗クラス評価の入力である。密度の式そのものを積分して、深い領域が小さくなる仕組みを見よう。
 
 一段の旗 $a=1,j_1=1,n=4,f=2$ では $J=1$、残余階数2。$\mathcal L_2(\tau)=\tau^{8}\tau^{4}=\tau^{12}$、$D(\tau)=4\tau^{11}$。深さ $0<\tau<s\le1/2$ の体積の比較積分は
 
@@ -626,19 +715,19 @@ $f$ 個の実素点のうち少なくとも一つが正の番号なら、そこ�
 
 法 $g_0$ では $A-I$ は冪零なので $A^j-I$ も冪零（$A^j-I=(A-I)(I+\cdots+A^{j-1})$、二因子は可換）。従って $\operatorname{tr}(A^j)\equiv n\bmod g_0$。絶対値条件により $\operatorname{tr}(A^j)=n$。
 
-複素固有値のべき和が $n$ 個の1のべき和と最初の $n$ 次まで一致するので、固有値を $\lambda_i$ として 
+複素数上で $A$ を [Schurのユニタリ三角化定理](../../../基礎科目/LA/LA5/index.md#thm-la5-schur) で三角化すると、対角に重複度込みの固有値 $\lambda_1,\ldots,\lambda_n$ が並ぶ。その $j$ 乗の対角は $\lambda_i^j$ なので、跡の基底不変性により $\operatorname{tr}(A^j)=\sum_i\lambda_i^j$。このべき和が $n$ 個の1のべき和と最初の $n$ 次まで一致するので、
 
 $$
 E(z)=\prod_i(1+\lambda_i z)=\sum_{k=0}^ne_kz^k
 $$
 
-とおく。形式的な冪級数として 
+とおく。$e_k$ は積の $z^k$ の係数である。以下のプライム $E'(z)$ は $z$ に関する形式微分（係数 $\lambda_i$ を固定して $z^k$ を $kz^{k-1}$ に移す操作）を意味する。各 $1+\lambda_i z$ は定数項1なので形式的に逆元を持つ。積の微分則から
 
 $$
 E'(z)=E(z)\sum_i\frac{\lambda_i}{1+\lambda_i z}
 $$
 
-であり、幾何級数展開の $z^{k-1}$ の係数を比較すると 
+であり、各逆元を $\sum_{j\ge0}(-\lambda_i z)^j$ と展開する。右辺は $(\sum_{a=0}^n e_az^a)(\sum_{j\ge0}(-1)^jp_{j+1}z^j)$（$p_j=\sum_i\lambda_i^j$）となる。左辺の $z^{k-1}$ の係数は $ke_k$、右辺では $a+j=k-1$ の項だけを取るので、$1\le k\le n$ について
 
 $$
 ke_k=\sum_{i=1}^k(-1)^{i-1}e_{k-i}p_i,\quad p_i=\sum_j\lambda_j^i,\quad e_0=1
@@ -687,7 +776,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（ラベル重みから行の次元割合への移行）**
 >
-> $D_{\mathrm{all}}>0,\ D^*>0$ とし、$k=0,1$ の二種類のラベル組を $D_{\mathrm{all}}$ 個の基底ベクトルに割り当てる。それぞれ $f$ 個の素点のラベルの積重み $w_k$ を持ち、各素点の重み $w_J$ は確率重み $w_U$ と $g_k\ge2$ に対して $w_J(c)\ge(1-1/g_k)w_U(c)$ を満たすとする。
+> $D_{\mathrm{all}}>0,\ D^*>0$ とし、$k=0,1$ の二種類のラベル組を $D_{\mathrm{all}}$ 個の基底ベクトルに割り当てる。それぞれ $f$ 個の素点のラベルの積重み $w_k$ を持ち、各素点の $w_J,w_U$ は同じ有限ラベル集合上の確率重み（非負で総和1）とし、$g_k\ge2$ に対して $w_J$ は $w_J(c)\ge(1-1/g_k)w_U(c)$ を満たすとする。
 >
 > 任意の組の集合 $S$ の基底ベクトル数を $N_k(S)$ とし、$0\le\varepsilon_C\le1/2$ で
 
@@ -713,7 +802,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-各素点で $\nu=g_k(w_J-(1-1/g_k)w_U)$ は非負で総和1。よって $w_J=(1-1/g_k)w_U+g_k^{-1}\nu$。積を展開し、全素点で $w_U$ を選んだ部分とそれ以外に分ける。それ以外の重みの総和は $1-(1-1/g_k)^f\le f/g_k$（第2節の二項不等式）である。従って $w_k(B_k)\le W_k+f/g_k$。
+各素点で $\nu=g_k(w_J-(1-1/g_k)w_U)$ は仮定から非負であり、両方の重みの総和が1なので $\sum_c\nu(c)=g_k(1-(1-1/g_k))=1$。よって $w_J=(1-1/g_k)w_U+g_k^{-1}\nu$。積を展開し、全素点で $w_U$ を選んだ部分とそれ以外に分ける。それ以外の重みの総和は $1-(1-1/g_k)^f\le f/g_k$（第2節の二項不等式）である。従って $w_k(B_k)\le W_k+f/g_k$。
 
 少なくとも一方で悪い基底ベクトルの個数は、各素数で悪いベクトルの個数の和以下なので
 
@@ -776,7 +865,7 @@ $$
 
 ### 可読Lean版との接続
 
-Sernau の固定版では、複数の word の対ごとの評価をそのまま用いる代わりに、有限群 $\Gamma$ のユニタリ表現 $\rho$ による一つの列写像 $B$ の平行移動について第二モーメントを評価する。$B:S\to T$、$A_s=\rho(s)B$ とすると $\rho(s)^*\rho(t)=\rho(s^{-1}t)$ だから
+Sernau の固定版では、複数の word の対ごとの評価をそのまま用いる代わりに、有限群 $\Gamma$ のユニタリ表現 $\rho$ による一つの列写像 $B$ の平行移動について第二モーメントを評価する。$S,T$ を複素有限次元内積空間、$B:S\to T$ を線形写像、$\rho:\Gamma\to U(T)$ をユニタリ表現（$U(T)$ は $T$ 上のユニタリ作用素の群）とする。$s,t,u$ はここでは群の元で、$A_s=\rho(s)B$ とすると $\rho(s)^*\rho(t)=\rho(s^{-1}t)$ だから
 
 $$
 A_s^*A_t=B^*\rho(s^{-1}t)B.
@@ -954,7 +1043,7 @@ $$
 <!-- solution-start -->
 **詳細解答。** (1) $\sigma=0.02\le0.05$、$\sqrt{e_0}=0.01=\sigma/2$、$\eta_i=\sigma/2$、$\delta'=0.01\le1/4$。$D=1000\le1010=(1+\eta_1)D^*$、$D^*=\sigma\Delta^S=1000$。従って $\Delta\ge(1-\delta')\Delta^S=49500$。Gramの仮定は問題文の入力である。
 
-(2) 係数は $1+5/50+3/10=1.4$。上の命題により $\dim E\ge1000/1.4=714.285\ldots$、整数性から715以上。行の直交補空間は高々20次元である。$\pi_{\mathrm{row}}|_E$ の核は $E\cap E_{\mathrm{row}}^\perp$ なので階数は $\dim E-\dim(E\cap E_{\mathrm{row}}^\perp)\ge715-20=695$。
+(2) 係数は $1+5/50+3/10=1.4$。[ほぼ直交性からの二乗平均評価](#prop-rhp17-bessel-frame-estimate) により $\dim E\ge1000/1.4=714.285\ldots$、整数性から715以上。行の直交補空間は高々20次元である。$\pi_{\mathrm{row}}|_E$ の核は $E\cap E_{\mathrm{row}}^\perp$ なので階数は $\dim E-\dim(E\cap E_{\mathrm{row}}^\perp)\ge715-20=695$。
 
 (3) [対角Gram誤差による列の非消滅](#lem-rhp17-poincare-nonvanishing) の核の上界は $e_0d_u^S=200/10000=0.02$、整数性から核は零。$d_u=190>0.02$ なので分岐列を制限しても非零である。ただし行の供給が不足すれば、この特定の列が行の直交補空間へ入る可能性は残る。許された試験行がこの列の像の非零ベクトルを検出できるという条件（例えば全空間を張ること）が要る。それを得てから [条件付きBesselId](../RHP16/index.md#thm-rhp16-bessel-id) の非零対の仮定を満たす。
 <!-- solution-end -->

@@ -1,0 +1,51 @@
+chapter: RHP18
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP17, ANF4, ANF5]
+forward_references: []
+concepts:
+  - id: rh-proof-study.hermitian-number-field-lattice
+    name: "数体上のHermitian格子"
+    kind: definition
+    introduction: formal
+    requires: [linear.complex-inner-product]
+  - id: rh-proof-study.finite-index-local-length
+    name: "有限商の指数と局所長さ"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.absolute-ideal-norm]
+  - id: rh-proof-study.arakelov-lattice-degree
+    name: "Hermitian格子のArakelov次数"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.hermitian-number-field-lattice]
+  - id: rh-proof-study.arakelov-degree-independence
+    name: "Arakelov次数の基底独立性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-degree, number-theory.trace-norm-embedding-formulas]
+  - id: rh-proof-study.arakelov-lattice-slope
+    name: "Hermitian格子の傾き"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-degree]
+  - id: rh-proof-study.arakelov-degree-additivity
+    name: "飽和完全列における次数の加法性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.arakelov-degree-independence]
+  - id: rh-proof-study.arakelov-lattice-hn
+    name: "Hermitian格子の半安定性とHarder–Narasimhan型フィルトレーション"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-slope]
+  - id: rh-proof-study.rank-two-lattice-slopes
+    name: "直交階数2格子の傾き分解"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.arakelov-lattice-hn]
+  - id: rh-proof-study.rational-gram-index-budget
+    name: "有理Gram行列式と局所損失の会計"
+    kind: proposition
+    introduction: formal
+    requires: []

@@ -1,0 +1,43 @@
+chapter: MCR11
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR10]
+forward_references: []
+concepts:
+  - id: cryptography.ind-cpa
+    name: "IND-CPA安全性"
+    aliases: ["選択平文攻撃下での識別不可能性"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（IND-CPA安全性）"]
+    requires: [cryptography.symmetric-encryption, cryptography.distinguishing-advantage, cryptography.negligible-function]
+  - id: cryptography.deterministic-encryption-cpa-impossibility
+    name: "決定的暗号化のIND-CPA不可能性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（決定的暗号化のIND-CPA不可能性）"]
+    requires: [cryptography.ind-cpa, cryptography.disjoint-supports]
+  - id: cryptography.randomized-prf-encryption
+    name: "PRF型ランダム化暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（PRF型ランダム化暗号）"]
+    requires: [cryptography.symmetric-encryption, cryptography.pseudorandom-function]
+  - id: cryptography.randomized-prf-correctness
+    name: "PRF型ランダム化暗号の完全正当性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（PRF型ランダム化暗号の完全正当性）"]
+    requires: [cryptography.randomized-prf-encryption, cryptography.correctness]
+  - id: cryptography.challenge-randomness-collision
+    name: "挑戦乱数の衝突確率"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（挑戦乱数の衝突確率）"]
+    requires: [cryptography.ind-cpa]
+  - id: cryptography.prf-ind-cpa
+    name: "PRF型暗号のIND-CPA安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（PRF型暗号のIND-CPA安全性）"]
+    requires: [cryptography.ind-cpa, cryptography.randomized-prf-encryption, cryptography.challenge-randomness-collision, cryptography.pseudorandom-function, cryptography.lazy-sampling-equivalence, cryptography.game-success]

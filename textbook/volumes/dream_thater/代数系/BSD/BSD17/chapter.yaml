@@ -1,0 +1,32 @@
+id: BSD17
+title: "Kolyvagin類：補助素数・派生作用素・局所制限"
+volume: foundations
+status: supplementary
+prerequisites: [BSD16, BSD8, GCO2, GCO7, IWA18]
+official_scope: []
+learning_objectives:
+  - 補助素数の合同条件と局所Frobeniusを確認する
+  - 環類体の巡回因子とHeegner点のトレース関係を説明する
+  - 派生作用素の恒等式と点の剰余類の不変性を証明する
+  - Kummer写像と膨張制限完全列を使って類を降下させる
+  - 良還元素点と補助素点の局所制限を証明し例外を区別する
+definitions:
+  - { id: BSD17-DEF-01, name: "Kolyvagin補助素数" }
+  - { id: BSD17-DEF-02, name: "Kolyvagin派生作用素" }
+  - { id: BSD17-DEF-03, name: "Kolyvagin類" }
+  - { id: BSD17-DEF-04, name: "補助素点の横断局所条件" }
+theorems:
+  - { id: BSD17-THM-01, name: "Heegner点の導手間トレース関係：引用" }
+  - { id: BSD17-THM-02, name: "派生作用素の恒等式" }
+  - { id: BSD17-THM-03, name: "派生点の剰余類の不変性" }
+  - { id: BSD17-THM-04, name: "Kolyvagin類の降下" }
+  - { id: BSD17-THM-05, name: "Kolyvagin類の局所制限" }
+canonical_examples:
+  - "導手37の曲線の補助素数17の点数計算"
+  - "位数6の巡回群の派生作用素"
+  - "横断局所条件の位数計算"
+problem_patterns: [BSD17-A1, BSD17-A2, BSD17-A3, BSD17-A4, BSD17-B1, BSD17-B2, BSD17-B3, BSD17-B4, BSD17-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
