@@ -83,5 +83,5 @@ chapters:
     title: "解析的階数0／1の定理：補助二次捻りの非消滅を明示し階数とSha有限性を導出"
   - id: BSD20
     path: textbook/volumes/dream_thater/代数系/BSD/BSD20
-    status: planned
+    status: completed
     title: "精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線"
