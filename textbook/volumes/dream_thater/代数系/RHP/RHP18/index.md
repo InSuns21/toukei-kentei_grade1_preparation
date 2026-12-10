@@ -14,7 +14,15 @@ $$
 V_\sigma=V\otimes_{K,\sigma}\mathbb C
 $$
 
-と書く。例えば $K$ 基底が $e_1,\ldots,e_r$ なら、$V_\sigma$ はその像 $e_i\otimes1$ を基底とする $\mathbb C^r$ である。以下では像も $e_i$ と略記する。$v=\sum_i a_i e_i$ の像は $\sum_i\sigma(a_i)e_i$ であり、$\bar\sigma(a)=\overline{\sigma(a)}$ と書く。$V_\sigma$ の元 $x=\sum_i x_i e_i$ に対し、$\bar x=\sum_i\overline{x_i}e_i$ は $V_{\bar\sigma}$ の元である。基底を変えても、変換係数も共役されるのでこの対応は変わらない。
+と書く。例えば $K$ 基底が $e_1,\ldots,e_r$ なら、$V_\sigma$ はその像 $e_i\otimes1$ を基底とする $\mathbb C^r$ である。以下では像も $e_i$ と略記する。
+
+$v=\sum_i a_i e_i$ の像は $\sum_i\sigma(a_i)e_i$ であり、$\bar\sigma(a)=\overline{\sigma(a)}$ と書く。$V_\sigma$ の元 $x=\sum_i x_i e_i$ に対し、
+
+$$
+\bar x=\sum_i\overline{x_i}e_i\in V_{\bar\sigma}
+$$
+
+と定める。基底を変えても、変換係数も共役されるのでこの対応は変わらない。
 
 整数構造 $M$ は $V$ を張る有限生成 $O$ 部分加群とする。自由とは限らないが、$M$ から選んだ基底 $b_i$ が生成する自由格子を $F=\sum_i Ob_i$ とおく。
 
@@ -58,7 +66,13 @@ $$
 
 ## 2. 局所長さと指数
 
-有限商 $T=M/F$ を零でない素イデアルごとに調べる。[整数環はDedekind整域](../../ANF/ANF3/index.md#thm-anf3-number-ring-dedekind) なので、これらはすべて極大である。$\mathfrak p$ に属さない元を分母として許す操作を $\mathfrak p$ での局所化と書き、$T_\mathfrak p$ をその結果とする。分数 $x/s$ が零とは、ある $t\notin\mathfrak p$ に対して $tx=0$ となることである。$N\mathfrak p=|O/\mathfrak p|$ は [イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm) である。有限加群は非零で真の非零部分加群を持たない単純商へ段階的に分解できる。単純商は非零元一つで生成され、その零化イデアルが極大なので $O/\mathfrak q$ の形である。局所化後に残る単純商の数を局所長さとする。
+有限商 $T=M/F$ を零でない素イデアルごとに調べる。[整数環はDedekind整域](../../ANF/ANF3/index.md#thm-anf3-number-ring-dedekind) なので、これらはすべて極大である。
+
+$\mathfrak p$ に属さない元を分母として許す操作を $\mathfrak p$ での局所化と書き、$T_\mathfrak p$ をその結果とする。分数 $x/s$ が零とは、ある $t\notin\mathfrak p$ に対して $tx=0$ となることである。
+
+$N\mathfrak p=|O/\mathfrak p|$ は [イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm) である。
+
+有限加群は非零で真の非零部分加群を持たない単純商へ段階的に分解できる。単純商は非零元一つで生成され、その零化イデアルが極大なので $O/\mathfrak q$ の形である。局所化後に残る単純商の数を局所長さとする。
 
 <a id="prop-rhp18-index-length"></a>
 
@@ -191,7 +205,7 @@ $$
 また $|M/F'|=|M/F||F/F'|$ だから次数の補正と相殺する。任意の二つの自由部分格子は分母を払うことで一方の非零整数倍という共通の自由部分格子を持つ。比較を二度適用すれば独立性が従う。最後に $L$ 内の基底から作った自由格子 $F$ を両方の次数に使うとGram項が相殺して $\log|M/F|-\log|L/F|=\log|M/L|$ となる。
 <!-- proof-end -->
 
-例えば $K=\mathbb Q$ の階数2の整数格子 $M$ を $pM$（整数 $p\ge2$）に縮小すれば指数は $p^2$、[基底独立性の指数公式](#thm-rhp18-degree-independence) により次数は $2\log p$ 減る。一方向当たりの変化を測りたい。
+例えば $K=\mathbb Q$ の階数2の整数格子 $M$ を $pM$（整数 $p\ge2$）に縮小すれば指数は $p^2$、[Arakelov次数の基底独立性](#thm-rhp18-degree-independence) により次数は $2\log p$ 減る。一方向当たりの変化を測りたい。
 
 <a id="def-rhp18-slope"></a>
 
@@ -570,12 +584,22 @@ $K=\mathbb Q$、$M=\mathbb Z^2$ に長さ $1/2,3$ の直交計量を入れる。
 
 (2) $L$ の最大傾きの部分格子と商の傾きを求め、$M$ 内での飽和性との違いを説明せよ。
 
-(3) $M$ のGram行列を [局所損失の会計](#prop-rhp18-determinant-budget) の条件を満たす行列で局所的に整数化する最小の行列式付値を各素数で求め、局所損失の会計を確認せよ。
+(3) $M$ のGram行列を [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) の条件を満たす行列で局所的に整数化する最小の行列式付値を各素数で求め、局所損失の会計を確認せよ。
 
 <!-- solution-start -->
 **詳細解答。** (1) $M$ のGram行列は $\operatorname{diag}(1/4,9)$、行列式 $9/4$。次数は $-\log(3/2)$、傾きは $-\frac12\log(3/2)$。$L$ の基底の長さは $4/2=2,3\cdot3=9$ なので行列式 $4\cdot81=324$、次数 $-\log18$、傾き $-\frac12\log18$。$M/L=\mathbb Z/4\mathbb Z\oplus\mathbb Z/3\mathbb Z$ だから2で長さ2、3で長さ1。他は0。[有限商の指数と局所長さ](#prop-rhp18-index-length) により対数指数は $2\log2+\log3=\log12$。次数の差も $-\log(3/2)+\log18=\log12$。
 
 (2) [直交階数2格子の傾き分解](#prop-rhp18-rank-two-slopes) に $a=2,b=9$ を代入する。最大 $-\log2$、第一段 $4\mathbb Ze_1$、商は $-\log9$。第一段は $L\cap\mathbb Q e_1$ だが $M\cap\mathbb Q e_1=\mathbb Ze_1$ とは異なる。
 
-(3) 整数化行列は成分が $\mathbb Z_{(p)}$ に属し、行列式は非零という [局所損失の会計](#prop-rhp18-determinant-budget) の条件のもとで最小化する。行列式も局所環に属するため付値は非負。2以外では $U_p=I$ が使え、最小付値0。2では $U_2=\operatorname{diag}(2,1)$ により整数化し付値1。$v_2(\det G)=-2$ なので整数化後の行列式の付値 $-2+2v_2(\det U_2)$ は0以上、従って最小は1である。$c=\log(9/4)$、$\delta=\log2$ を [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) に入れると $c+2\delta=\log9>0$。3での $q$ の付値が正なので厳密不等号となる。(1) の指数12と整数化に必要な最小損失2は異なる。
+(3) 整数化行列は成分が $\mathbb Z_{(p)}$ に属し、行列式は非零という [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) の条件のもとで最小化する。行列式も局所環に属するため付値は非負。2以外では $U_p=I$ が使え、最小付値0。
+
+2では $U_2=\operatorname{diag}(2,1)$ により整数化し付値1。$v_2(\det G)=-2$ なので整数化後の行列式の付値は
+
+$$
+-2+2v_2(\det U_2)\ge0
+$$
+
+でなければならない。従って最小は1である。
+
+$c=\log(9/4)$、$\delta=\log2$ を [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) に入れると $c+2\delta=\log9>0$。3での $q$ の付値が正なので厳密不等号となる。(1) の指数12と整数化に必要な最小損失2は異なる。
 <!-- solution-end -->
