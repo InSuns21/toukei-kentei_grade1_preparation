@@ -23,7 +23,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-order -->
-$K=\mathbb Q(i)$、$c=2$ なら $\mathcal O_2=\mathbb Z+2i\mathbb Z$ です。積は $(a+2bi)(u+2vi)=(au-4bv)+2(bu+av)i$ なので閉じています。整数環の中の指数は2です。一般にも $\omega^2-t\omega+s=0$（$t,s\in\mathbb Z$）より $(c\omega)^2=ct(c\omega)-c^2s$ です。基底の判別式は $(c\omega-c\bar\omega)^2=c^2D_K$ になります。
+**定義の確認**。$K=\mathbb Q(i)$、$c=2$ なら $\mathcal O_2=\mathbb Z+2i\mathbb Z$ です。積は $(a+2bi)(u+2vi)=(au-4bv)+2(bu+av)i$ なので閉じています。整数環の中の指数は2です。一般にも $\omega^2-t\omega+s=0$（$t,s\in\mathbb Z$）より $(c\omega)^2=ct(c\omega)-c^2s$ です。基底の判別式は $(c\omega-c\bar\omega)^2=c^2D_K$ になります。
 <!-- definition-example-end -->
 
 [複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で格子 $\Lambda$ に対応する曲線を $\mathbb C/\Lambda$ と書きます。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring)  を計算するには、原点を保つ正則群準同型を平面に持ち上げます。
@@ -40,7 +40,7 @@ $w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-cm -->
-$\Lambda=\mathbb Z+2i\mathbb Z$ では $1\in\Lambda$ なので、$\alpha\Lambda\subset\Lambda$ なら $\alpha=\alpha\cdot1\in\Lambda$ です。逆に $\Lambda=\mathcal O_2$ は環なのでその全ての元が格子を保ちます。従って自己準同型環はちょうど $\mathcal O_2$ であり、例えば $i$ は $1$ を格子外へ送るため自己準同型ではありません。
+**定義の確認**。$\Lambda=\mathbb Z+2i\mathbb Z$ では $1\in\Lambda$ なので、$\alpha\Lambda\subset\Lambda$ なら $\alpha=\alpha\cdot1\in\Lambda$ です。逆に $\Lambda=\mathcal O_2$ は環なのでその全ての元が格子を保ちます。従って自己準同型環はちょうど $\mathcal O_2$ であり、例えば $i$ は $1$ を格子外へ送るため自己準同型ではありません。
 <!-- definition-example-end -->
 
 ## 3. イデアルを動かして曲線を作る
@@ -55,7 +55,7 @@ $\Lambda=\mathbb Z+2i\mathbb Z$ では $1\in\Lambda$ なので、$\alpha\Lambda\
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-pic -->
-$\mathcal O=\mathbb Z[i]$ で $\mathfrak a=(2+i)\mathcal O$ とすると、$\mathfrak a^{-1}=(2+i)^{-1}\mathcal O$ で積は $\mathcal O$。$\mathfrak a$ は主イデアルなのでその類は単位元です。格子を $2+i$ 倍したことは曲線の同型類を変えません。
+**定義の確認**。$\mathcal O=\mathbb Z[i]$ で $\mathfrak a=(2+i)\mathcal O$ とすると、$\mathfrak a^{-1}=(2+i)^{-1}\mathcal O$ で積は $\mathcal O$。$\mathfrak a$ は主イデアルなのでその類は単位元です。格子を $2+i$ 倍したことは曲線の同型類を変えません。
 <!-- definition-example-end -->
 
 実際、二つの可逆イデアル $\mathfrak a,\mathfrak b$ によるトーラスが同型なら、前節の持ち上げの議論から $\mathfrak b=\alpha\mathfrak a$（$\alpha\in\mathbb C^\times$）。$\mathfrak a$ の非零元 $x$ を選ぶと $\alpha x\in\mathfrak b\subset K$ なので $\alpha=(\alpha x)/x\in K^\times$ です。逆にこの条件なら乗法が同型を与えます。つまりイデアル類を変えると、曲線の同型類も変わります。
@@ -83,15 +83,14 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-ring-class-field -->
-$c=1$ ならすべての有限素点で最大整環の単数を許します。虚二次体には実素点がなく、複素素点も全体を許しているので、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence) の場合そのものです。従って $H_1$ は $K$ のHilbert類体です。$K=\mathbb Q(i)$ では任意の複素数に対し実部・虚部を最近整数に丸めると誤差のノルムは高々 $1/2$ です。この除法を非零Gaussian整数での除算に適用するとEuclid除法が成立し、全イデアルが主イデアル。よって $H_1=K$ です。
+**定義の確認**。$c=1$ ならすべての有限素点で最大整環の単数を許します。虚二次体には実素点がなく、複素素点も全体を許しているので、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence) の場合そのものです。従って $H_1$ は $K$ のHilbert類体です。$K=\mathbb Q(i)$ では任意の複素数に対し実部・虚部を最近整数に丸めると誤差のノルムは高々 $1/2$ です。この除法を非零Gaussian整数での除算に適用するとEuclid除法が成立し、全イデアルが主イデアル。よって $H_1=K$ です。
 <!-- definition-example-end -->
 
 存在と有限性を確認します。$\ell\mid c$ では $1+c(\mathcal O_K\otimes\mathbb Z_\ell)$ が $\mathcal O_{c,\ell}^\times$ に含まれます。
 
 実際 $x\in c(\mathcal O_K\otimes\mathbb Z_\ell)$ は $\ell$ で割れるので $(1+x)^{-1}=\sum_{j\ge0}(-x)^j$ が収束し、定数項以外は同じイデアルに入ります。
 
-$\ell
-mid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群を含み、[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により有限指数の開部分群で、対応する部分拡大が存在します。
+$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群を含み、[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により有限指数の開部分群で、対応する部分拡大が存在します。
 
 <a id="thm-bsd13-ring-class"></a>
 
@@ -129,7 +128,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-heegner -->
-$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$c=1,2$ は追加の互いに素条件も満たします。
+**定義の確認**。$K=\mathbb Q(\sqrt{-7})$、$N=11$ を選びます。$\omega=(1+\sqrt{-7})/2$ の最小多項式は $T^2-T+2$。法11では $(T-5)(T-7)=T^2-12T+35\equiv T^2-T+2$ で二根が相異なります。[単項生成整数環の素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) により11は二つの異なる素イデアルに分裂します。$c=1,2$ は追加の互いに素条件も満たします。
 <!-- definition-example-end -->
 
 一般には [二次体での分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) が使えます。奇素数 $p$ では $D_K$ が法 $p$ の非零平方であること、$p=2$ では $D_K\equiv1\pmod8$ が必要十分です。例えば $K=\mathbb Q(i)$ の $N=3$ では $-4\equiv2\pmod3$ が非平方なので惰性となり、下の構成が使えません。
@@ -214,7 +213,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd13-cm-point -->
-第5節の $N=11,c=1$ の格子商は核が11点の巡回群で、両端に $\mathcal O_K$ によるCMがありますから $x_1$ を与えます。$\mathfrak a$ を $\alpha\mathfrak a$ に変えても両端の格子を同時に $\alpha$ 倍すれば同種写像の可換な同型が得られます。従って点はイデアル類だけに依存します。一方 $\mathfrak n$ と $\bar{\mathfrak n}$ は一般には異なる選択であり、固定した向きはデータの一部です。
+**定義の確認**。第5節の $N=11,c=1$ の格子商は核が11点の巡回群で、両端に $\mathcal O_K$ によるCMがありますから $x_1$ を与えます。$\mathfrak a$ を $\alpha\mathfrak a$ に変えても両端の格子を同時に $\alpha$ 倍すれば同種写像の可換な同型が得られます。従って点はイデアル類だけに依存します。一方 $\mathfrak n$ と $\bar{\mathfrak n}$ は一般には異なる選択であり、固定した向きはデータの一部です。
 <!-- definition-example-end -->
 
 複素点が数体に属するという主張は、巡回格子商だけからは出ません。ここで複素乗法の主定理を、巡回同種写像付きの形で使います。
