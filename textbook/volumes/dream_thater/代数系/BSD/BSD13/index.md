@@ -26,7 +26,11 @@ $$
 $K=\mathbb Q(i)$、$c=2$ なら $\mathcal O_2=\mathbb Z+2i\mathbb Z$ です。積は $(a+2bi)(u+2vi)=(au-4bv)+2(bu+av)i$ なので閉じています。整数環の中の指数は2です。一般にも $\omega^2-t\omega+s=0$（$t,s\in\mathbb Z$）より $(c\omega)^2=ct(c\omega)-c^2s$ です。基底の判別式は $(c\omega-c\bar\omega)^2=c^2D_K$ になります。
 <!-- definition-example-end -->
 
-[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で格子 $\Lambda$ に対応する曲線を $\mathbb C/\Lambda$ と書きます。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring) を計算するには、原点を保つ正則群準同型を平面に持ち上げます。持ち上げ $F$ は $F(0)=0$ とでき、$F(z+w)-F(z)-F(w)$ は離散集合 $\Lambda$ に値を取る連続関数で、原点で零なので恒等的に零です。$w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
+[複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で格子 $\Lambda$ に対応する曲線を $\mathbb C/\Lambda$ と書きます。[自己準同型環](../../EC/EC4/index.md#def-ec4-endo-ring)  を計算するには、原点を保つ正則群準同型を平面に持ち上げます。
+
+持ち上げ $F$ は $F(0)=0$ とでき、$F(z+w)-F(z)-F(w)$ は離散集合 $\Lambda$ に値を取る連続関数で、原点で零なので恒等的に零です。
+
+$w$ で微分して $F'(z)=F'(0)$、したがって $F(z)=\alpha z$ です。降下する条件は $\alpha\Lambda\subset\Lambda$ です。逆にこの条件なら乗法写像が商上で定まり、複素楕円曲線間の正則写像は代数的であるという古典的対応を使えます。
 
 <a id="def-bsd13-cm"></a>
 
@@ -58,7 +62,11 @@ $\mathcal O=\mathbb Z[i]$ で $\mathfrak a=(2+i)\mathcal O$ とすると、$\mat
 
 ## 4. 環類体：格子の分類から数体へ
 
-[大域Artin相互法則](../../ANF/ANF20/index.md#thm-anf20-global-reciprocity) は数体の有限Abel拡大をイデール類群の商と結び付けました。今回は最大整環の局所単数群より小さい群を使います。各有理素数 $\ell$ について $\mathcal O_{c,\ell}=\mathcal O_c\otimes_{\mathbb Z}\mathbb Z_\ell$ と置きます。これは基底 $1,c\omega$ の係数を $\ell$ 進整数に拡張した環です。$K\otimes\mathbb Q_\ell$ は $\ell$ の上の完備体の積であり、$\mathcal O_{c,\ell}^\times$ はこの積の中の単数群です。$\ell\nmid c$ では $c$ が単数なので最大整環の局所単数群と等しくなります。
+[大域Artin相互法則](../../ANF/ANF20/index.md#thm-anf20-global-reciprocity) は数体の有限Abel拡大をイデール類群の商と結び付けました。今回は最大整環の局所単数群より小さい群を使います。
+
+各有理素数 $\ell$ について $\mathcal O_{c,\ell}=\mathcal O_c\otimes_{\mathbb Z}\mathbb Z_\ell$ と置きます。これは基底 $1,c\omega$ の係数を $\ell$ 進整数に拡張した環です。
+
+$K\otimes\mathbb Q_\ell$ は $\ell$ の上の完備体の積であり、$\mathcal O_{c,\ell}^\times$ はこの積の中の単数群です。$\ell\nmid c$ では $c$ が単数なので最大整環の局所単数群と等しくなります。
 
 <a id="def-bsd13-ring-class-field"></a>
 
@@ -78,7 +86,12 @@ $$
 $c=1$ ならすべての有限素点で最大整環の単数を許します。虚二次体には実素点がなく、複素素点も全体を許しているので、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence) の場合そのものです。従って $H_1$ は $K$ のHilbert類体です。$K=\mathbb Q(i)$ では任意の複素数に対し実部・虚部を最近整数に丸めると誤差のノルムは高々 $1/2$ です。この除法を非零Gaussian整数での除算に適用するとEuclid除法が成立し、全イデアルが主イデアル。よって $H_1=K$ です。
 <!-- definition-example-end -->
 
-存在と有限性を確認します。$\ell\mid c$ では $1+c(\mathcal O_K\otimes\mathbb Z_\ell)$ が $\mathcal O_{c,\ell}^\times$ に含まれます。実際 $x\in c(\mathcal O_K\otimes\mathbb Z_\ell)$ は $\ell$ で割れるので $(1+x)^{-1}=\sum_{j\ge0}(-x)^j$ が収束し、定数項以外は同じイデアルに入ります。$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群を含み、[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により有限指数の開部分群で、対応する部分拡大が存在します。
+存在と有限性を確認します。$\ell\mid c$ では $1+c(\mathcal O_K\otimes\mathbb Z_\ell)$ が $\mathcal O_{c,\ell}^\times$ に含まれます。
+
+実際 $x\in c(\mathcal O_K\otimes\mathbb Z_\ell)$ は $\ell$ で割れるので $(1+x)^{-1}=\sum_{j\ge0}(-x)^j$ が収束し、定数項以外は同じイデアルに入ります。
+
+$\ell
+mid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群を含み、[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により有限指数の開部分群で、対応する部分拡大が存在します。
 
 <a id="thm-bsd13-ring-class"></a>
 
@@ -316,17 +329,35 @@ $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根�
 ### BSD13-C1 Heegner点の定義体と共役和
 - Level: C
 
-$E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$\phi:X_0(11)\to E$ は有理数体上のモジュラー写像とする。(1) $r=5$ でCM点を構成せよ。(2) $G=\operatorname{Gal}(H_1/K)$ とし、$Q=\sum_{\sigma\in G}\sigma\phi(x_1)$ が $K$ 上の点になることを示せ。(3) この議論だけでは $Q$ の無限位数性を示せない理由を述べよ。
+$E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$\phi:X_0(11)\to E$ は有理数体上のモジュラー写像とする。
+
+1. $r=5$ でCM点を構成せよ。
+2. $G=\operatorname{Gal}(H_1/K)$ とし、$Q=\sum_{\sigma\in G}\sigma\phi(x_1)$ が $K$ 上の点になることを示せ。
+3. この議論だけでは $Q$ の無限位数性を示せない理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答**。(1) $\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。(2) [CM相互法則](#thm-bsd13-reciprocity) により $x_1\in X_0(11)(H_1)$ なので、$\phi$ の定義体が $\mathbb Q$ であることから $\phi(x_1)\in E(H_1)$。任意の $\tau\in G$ について
+**詳細解答**。
+
+**(1) CM点の構成**
+
+$\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。
+
+$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [Heegner仮定からの巡回格子商](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。
+
+**(2) 定義体への降下**
+
+[CM相互法則](#thm-bsd13-reciprocity) により $x_1\in X_0(11)(H_1)$ なので、$\phi$ の定義体が $\mathbb Q$ であることから $\phi(x_1)\in E(H_1)$。任意の $\tau\in G$ について
 
 $$
 \tau Q=\sum_{\sigma\in G}(\tau\sigma)\phi(x_1)
 =\sum_{\rho\in G}\rho\phi(x_1)=Q.
 $$
 
-左乗法 $\sigma\mapsto\tau\sigma$ が $G$ の置換であり、群法が $K$ 上で定義されることを使った。よって $Q$ の座標は固定体 $H_1^G=K$ に属する（原点の場合も $K$ 上）。(3) 共役和の固定性は加法群での相殺を禁止しない。例えば二つの点が $P,-P$ なら和は原点である。無限位数性は高さや $L$ 関数の情報と結び付けて別途示す必要がある。
+左乗法 $\sigma\mapsto\tau\sigma$ が $G$ の置換であり、群法が $K$ 上で定義されることを使った。よって $Q$ の座標は固定体 $H_1^G=K$ に属する（原点の場合も $K$ 上）。
+
+**(3) 非零性との区別**
+
+共役和の固定性は加法群での相殺を禁止しない。例えば二つの点が $P,-P$ なら和は原点である。無限位数性は高さや $L$ 関数の情報と結び付けて別途示す必要がある。
 <!-- solution-end -->
 
 ## 8. 参考文献と次講への接続
