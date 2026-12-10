@@ -1,0 +1,30 @@
+chapter: AQG1
+scope: dream-theater
+coverage: complete
+prerequisites: [GR10, GR12, GR21, QFT26]
+forward_references: []
+concepts:
+  - id: aqg.metric-dynamical-role
+    name: 固定背景と力学的計量
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（固定背景と力学的計量）]
+    requires: [gravity.coupled-action, gravity.einstein-field-equation]
+  - id: aqg.einstein-vertex-scaling
+    name: Einstein作用の摂動次数と結合の次元
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Einstein作用の摂動次数と結合の次元）]
+    requires: [gravity.einstein-hilbert-action, gravity.linearized-minkowski-perturbation]
+  - id: aqg.gravitational-superficial-power-counting
+    name: 4次元二階微分重力の表面的発散次数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（4次元二階微分重力の表面的発散次数）]
+    requires: [aqg.einstein-vertex-scaling]
+  - id: aqg.perturbative-energy-ratio
+    name: 重力の摂動的エネルギー比
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（重力の摂動的エネルギー比）]
+    requires: [aqg.einstein-vertex-scaling, qft.wilsonian-tree-level-scaling]
