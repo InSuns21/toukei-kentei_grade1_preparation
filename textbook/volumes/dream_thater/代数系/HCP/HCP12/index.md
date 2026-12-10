@@ -147,6 +147,8 @@ $$
 
 <a id="ref-hcp12-cubic-fourfold"></a>
 
+#### 三次超曲面の整数Hodge予想（引用定理）
+
 <!-- formal-statement-start -->
 > **定理（三次超曲面の整数Hodge予想）**
 > 滑らかな複素射影三次超曲面 $X\subset\mathbb P^5$ と $0\le p\le4$ に対し、任意の整数Hodge類 $b\in H^{2p}(X;\mathbb Z)$ は余次元 $p$ の整数係数代数的サイクルの類である。
@@ -191,6 +193,8 @@ $X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\
 $(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
 
 <a id="ref-hcp12-tate"></a>
+
+### 有限体上のTate予想の定式化
 
 [有限体上のTate類の空間](../../ETO/ETO12/index.md#def-eto12-tate-classes)に対するTate予想のサイクル類の全射性（再掲）：$k,X,\ell$ を上の通りとし、$0\le p\le\dim X$ とすると
 
