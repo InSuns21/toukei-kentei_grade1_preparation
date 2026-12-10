@@ -1,0 +1,24 @@
+id: MCR13
+title: "ユニバーサルハッシュと認証"
+volume: foundations
+status: supplementary
+prerequisites: [MCR3, FLD3, MCR7]
+official_scope: []
+learning_objectives:
+  - 衝突確率と任意の出力差の確率を区別できる
+  - 多項式ハッシュの差分確率上界を根の個数から導ける
+  - Wegman–Carter型認証の正当性と情報理論的上界を証明できる
+  - ハッシュ鍵とマスクの更新条件および検証回数の効果を説明できる
+definitions:
+  - { id: MCR13-DEF-01, name: "差分ユニバーサルハッシュ族" }
+  - { id: MCR13-DEF-02, name: "認証用多項式ハッシュ" }
+  - { id: MCR13-DEF-03, name: "Wegman–Carter型認証" }
+theorems:
+  - { id: MCR13-THM-01, name: "多項式ハッシュの差分確率上界" }
+  - { id: MCR13-THM-02, name: "Wegman–Carter認証の情報理論的上界" }
+canonical_examples: [一次ハッシュの差分, 有限体上の多項式評価, 独立マスクによるタグ生成]
+problem_patterns: [MCR13-A01, MCR13-A02, MCR13-A03, MCR13-A04, MCR13-B01, MCR13-B02, MCR13-B03, MCR13-B04, MCR13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
