@@ -17,7 +17,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（閉多様体上のRicciフローの延長条件）**
 >
-> 閉多様体 $M$ 上の滑らかな非正規化 Ricci フロー $g(t)$ が有限区間 $[0,T)$ に存在し、ある $K>0$ について全時刻で $Q(t)\le K$ とする。すると滑らかな正定値計量 $g_T$ が存在し、$g(t)$ は $t\uparrow T$ で $g_T$ に全階数の空間微分とともに一様収束する。さらにある $\delta>0$ が存在し、フローは $[0,T+\delta)$ へ滑らかに延長できる。
+> 閉多様体 $M$ 上の滑らかな非正規化 Ricci フロー $g(t)$ が有限区間 $[0,T)$ に存在し、ある $K>0$ について全点・全時刻で $|\mathrm{Rm}|_{g(t)}\le K$ と仮定する。すると滑らかな正定値計量 $g_T$ が存在し、$g(t)$ は $t\uparrow T$ で $g_T$ に全階数の空間微分とともに一様収束する。さらにある $\delta>0$ が存在し、フローは $[0,T+\delta)$ へ滑らかに延長できる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -108,7 +108,7 @@ $$
 <!-- formal-statement-start -->
 > **系（有限最大存在時刻での曲率下界）**
 >
-> 閉多様体上の滑らかな Ricci フローが有限最大存在時刻 $T$ を持つとする。次元だけに依存する $c_n>0$ が存在して全ての $0\le t<T$ で
+> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。曲率の空間最大値を $Q(t)$ とする。次元だけに依存する $c_n>0$ が存在して全ての $0\le t<T$ で
 
 $$
 Q(t)\ge\frac{c_n}{T-t}
@@ -160,7 +160,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（有限時間特異点の Type I と Type II）**
 >
-> 閉多様体上の Ricci フローが有限最大存在時刻 $T$ を持つとする。
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。曲率ノルムの空間最大値を $Q(t)$ とする。
 
 $$
 \sup_{0\le t<T}(T-t)Q(t)<\infty
@@ -170,7 +170,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rfl13-singularity-type -->
-**定義の確認**：単位丸球面 $S^n$ の標準計量を $h$ とします。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により $g(t)=(1-2(n-1)t)h$、$T=1/(2(n-1))$ です。定曲率 $\kappa$ の正規直交成分は $\kappa(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk})$ で、二乗和は $2n(n-1)\kappa^2$ です。従って
+**定義の確認**：単位丸球面 $S^n$ の標準計量を $h$ とします。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により $g(t)=(1-2(n-1)t)h$、$T=1/(2(n-1))$ です。定曲率 $\kappa$ の曲率テンソルは、正規直交基底で各順序付きの異なる添字 $i,j$ に対し絶対値 $|\kappa|$ の二成分を持ち、それ以外は0です。従って二乗和は $2n(n-1)\kappa^2$ です。従って
 
 $$
 Q(t)=\frac{\sqrt{2n(n-1)}}{2(n-1)(T-t)}.
@@ -192,7 +192,7 @@ Type II の数値的イメージは $Q(t)=(T-t)^{-2}$ です。この関数は R
 <!-- formal-statement-start -->
 > **命題（後方時間区間の点選択）**
 >
-> 閉多様体上の滑らかな Ricci フローを $[0,b]$ で考え、$0\le a<b$ とする。関数 $(t-a)q(x,t)$ の最大値 $H$ が正であるとする。最大点を $(p,\tau)$、$P=q(p,\tau)$ とすると $P>0$ であり、
+> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ を $[0,b]$ で考え、$0\le a<b$ とする。$q(x,t)=|\mathrm{Rm}(x,t)|_{g(t)}$ とする。$M\times[a,b]$ における $(t-a)q(x,t)$ の最大値 $H$ が正であるとする。最大点を $(p,\tau)$、$P=q(p,\tau)$ とすると $P>0$ であり、
 
 $$
 q(x,t)\le 2P,\quad
@@ -227,13 +227,13 @@ $$
 <!-- formal-statement-start -->
 > **系（有限時間特異点からの後方拡大列）**
 >
-> 閉多様体上の Ricci フローが有限最大存在時刻 $T$ を持つとする。点 $p_i$、時刻 $\tau_i\uparrow T$（部分列で単調化）、尺度 $P_i\to\infty$ を選べて、拡大したフロー
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。点 $p_i\in M$、時刻 $\tau_i\uparrow T$、正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、拡大したフロー
 
 $$
-g_i(s)=P_i g(\tau_i+s/P_i)
+g_i(s)=P_i g(\tau_i+s/P_i),\qquad -L_i\le s\le0
 $$
 
-> は $s=0$ の $p_i$ で曲率ノルム1を持つ。また長さが無限大へ向かう後方区間で全空間の曲率ノルムが2以下となる。
+> は $s=0$ の $p_i$ で曲率ノルム1を持つ。また指定区間の全空間で曲率ノルムが2以下となる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -243,7 +243,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から $H_i=\max_{M\times[0,b_i]}tq(x,t)\ge b_i Q(b_i)\to\infty$ です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば $P_i=H_i/\tau_i\ge H_i/T\to\infty$ です。任意の $\eta>0$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。命題より $[-H_i/2,0]$ で曲率ノルムは2以下です。
+$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から $H_i=\max_{M\times[0,b_i]}tq(x,t)\ge b_i Q(b_i)\to\infty$ です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば $P_i=H_i/\tau_i\ge H_i/T\to\infty$ です。任意の $\eta>0$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。命題より $L_i=H_i/2$ と取れば $[-L_i,0]$ で曲率ノルムは2以下です。
 <!-- proof-end -->
 
 ## 5. Type II では前方にも長い時間を確保できる
@@ -255,7 +255,7 @@ $b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) �
 <!-- formal-statement-start -->
 > **定理（Type II の両側時間区間の点選択）**
 >
-> 閉多様体上の Ricci フローが有限最大存在時刻 $T$ で Type II であるとする。点 $p_i$、時刻 $\tau_i\to T$、尺度 $P_i\to\infty$ と $L_i\to\infty$ を選べて、
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ で Type II であるとする。点 $p_i\in M$、時刻 $\tau_i\to T$、正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、
 
 $$
 g_i(s)=P_i g(\tau_i+s/P_i),
@@ -267,7 +267,7 @@ $$
 
 ### 証明の見取り図
 
-重みが片側だけ小さくなることを防ぐため、時間区間の両端からの距離の最小値を使います。重みは微分する必要がなく、時間変化が1-Lipschitz であることだけを使います。
+重みが片側だけ小さくなることを防ぐため、時間区間の両端からの距離の最小値を使います。重みは微分する必要がなく、時間変化が時刻差の絶対値以下であることだけを使います。
 
 <!-- proof-start -->
 ### 証明
@@ -308,7 +308,7 @@ $$
 ### RFL13-A01 計量比較
 - Level: A
 
-固定ベクトル $v\ne0$ に対し $|\mathrm{Ric}(v,v)|\le3g(v,v)$ が成立するとする。時間差 $1/4$ の計量比較を求めよ。
+Ricci フローが区間 $[t,t+1/4]$ に存在し、その全時刻・全点で任意の接ベクトル $v\ne0$ に対し $|\mathrm{Ric}(v,v)|\le3g(v,v)$ が成立するとする。時間差 $1/4$ の計量比較を求めよ。
 
 <!-- solution-start -->
 $f(t)=g(t)(v,v)>0$ と置くと $f'=-2\mathrm{Ric}(v,v)$ なので $-6\le f'/f\le6$。積分すると $-3/2\le\log(f(t+1/4)/f(t))\le3/2$ です。指数を取れば $e^{-3/2}g(t)\le g(t+1/4)\le e^{3/2}g(t)$。これは [延長条件](#thm-rfl13-extension) の最初の計算です。
@@ -352,7 +352,7 @@ $(1-t)Q_1(t)=5$ は有界です。一方 $(1-t)Q_2(t)=5/\sqrt{1-t}$ は $t\uparr
 ### RFL13-B01 固定接続での二階微分
 - Level: B
 
-$DS=\nabla S+A*S$ を使い、$D^2B$ の各項の構造を示せ。$D^2A$ の上界が未確定でも $D^2B$ を抑えられる理由を述べよ。
+固定接続 $D$、各時刻の Levi-Civita 接続 $\nabla$、その差 $A=\nabla-D$、$B=\partial_t A$ を考える。$DS=\nabla S+A*S$（$*$ は縮約積の略記）を使い、$D^2B$ の各項の構造を示せ。$D^2A$ の上界が未確定でも $D^2B$ を抑えられる理由を述べよ。
 
 <!-- solution-start -->
 $DB=\nabla B+A*B$ に $D$ を作用させると
