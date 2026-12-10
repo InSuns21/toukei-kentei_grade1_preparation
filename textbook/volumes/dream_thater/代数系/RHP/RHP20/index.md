@@ -118,7 +118,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（CM正規化面積の平均）**
 >
-> 上記の虚二次体について、Kroneckerの第一極限公式、Dedekindゼータ関数の分解およびJacobiの積公式を用いると
+> $d>3$ を $3\bmod4$ の素数、$K=\mathbb Q(\sqrt{-d})$、$\chi$ を判別式 $-d$ の二次指標とする。$h_K$ は類数、$\Lambda_C$ は各イデアル類 $C$ の分数イデアルの複素像とする。Kroneckerの第一極限公式、Dedekindゼータ関数の分解およびJacobiの積公式を用いると
 
 $$
 \frac1{h_K}\sum_C\log\frac{\mathcal A(\Lambda_C)}{\pi}
@@ -277,6 +277,16 @@ $$
 
 例えば座標変換が各変数を $\Omega^{-1/2}z_i$ に写し、$\Omega>0$ で全次数が $w$ なら二乗ノルムに $\Omega^{-w}$ が掛かり、対数は $-w\log\Omega$ だけ動く。原稿の核の高さ条件 HK はこの種類の階乗・周期主項と、有限和や座標の比較の誤差を組み合わせたものである。平均周期の公式だけから個々の埋め込みの核のノルム上界は出ない。
 
+具体的に §15 の HK では、$f=[E:K]$ 個のCMラベル $\rho$、$m$ 段、行数 $N$、行次数 $\nu_{j\rho i}\ge0$ を使う。$x>1,\varepsilon>0$ として $L_\varepsilon=x^\varepsilon$、$a=xe^{L_\varepsilon}$、$\Lambda_a=\log(a\mathrm{rd}_E)$ と置く。各段の平均対数二乗ノルムの上界は次の形を要求する。
+
+$$
+S_j=\sum_{\rho}\sum_{i=1}^N
+\bigl(\phi(\nu_{j\rho i})-\nu_{j\rho i}\log\Omega\bigr)
++C_0(fN^2\Lambda_a+fm^3N^2 L_\varepsilon).
+$$
+
+ここで $C_0$ はパラメータに一様な正定数。階乗評価が与えるのは主項と各指数の対数程度の誤差であり、残りの誤差をこの形で抑えるには原稿の K3（積thetaの規格化と平行移動の係数）、K4（次節の平均ノルム）、K5（格子類と重みの計数）が要る。例えば $q$ 個のブロックの各作用素ノルムが $C$ 以下なら、直和からの和写像は $\|\sum_i B_i x_i\|\le C\sum_i\|x_i\|\le C\sqrt q(\sum_i\|x_i\|^2)^{1/2}$ なので二乗ノルムに $q$ が掛かり、対数には $\log q$ が加わる。実際の鎖では重み付きの直和で同様の計数が必要になる。
+
 ## 5. Weber値とフレームの補正
 
 ### 5.1 平均を使う理由
@@ -297,7 +307,17 @@ Weber値について原稿が使う多項式は $(T-16)^3-jT=0$ である。$j$ 
 <!-- formal-statement-start -->
 > **命題（Weber値を用いた平均ノルム評価）**
 >
-> $M$ を数体とし、各埋め込みで上記の二式が成立し、$X\in O_M\setminus\{0\}$ が共通に選べるとする。さらに $d>3$、$\ell=L'(1,\chi)/L(1,\chi)$ に対し
+> $M$ を数体、各埋め込み $\rho$ で $y_\rho,E_\rho,\Theta_\rho,R_\rho$ を正数とする。共通の $X\in O_M\setminus\{0\}$ が存在し、
+
+$$
+\log R_\rho=-\tfrac12\log2-\tfrac12\log y_\rho-2\log\Theta_\rho
+$$
+
+$$
+|\rho X|=(\Theta_\rho/E_\rho)^{12}
+$$
+
+> を満たすとする。さらに $d>3$ を $3\bmod4$ の素数、$\chi$ を判別式 $-d$ の二次指標、$\ell=L'(1,\chi)/L(1,\chi)$ として
 
 $$
 \frac1{[M:\mathbb Q]}\sum_\rho\log(y_\rho E_\rho^4)
@@ -347,6 +367,20 @@ $TT^*|_{W_p}=a z I$、$az>0$ なら、$x\in U_p$ に対して $T(T^*Tx)=azTx$。
 実際の Rallis公式の適用には、対象となる保型表現とtheta liftの同定、収束範囲、Petersson内積と測度の一致、局所データと非零性が必要である。部分 $L$ 値を $z_j$、局所積分の積を $a_j$ として、hook積（表現の最高重みによる定数）の対数 $H_j$ と誤差 $E_j\ge0$ に対し $\log(a_jz_j)\ge H_j-E_j$ が全対象成分で成立するなら、和を取って $L=\sum_j(H_j-E_j)$ が第2節の下界になる。零成分は最小値を取る対象から除く。
 
 最終 pairing の HP も別の条件である。大きい群の表現を小さい群に制限する分岐写像について、最高重みの組が交錯条件を満たすこと、実際の分岐ベクトルと係数の規格化、局所レベル因子の評価が必要となる。例えばレベル $T>0$ が次数 $a$ のベクトルの長さを $T^{-a/2}$ 倍する場合、二乗ノルムの対数は $-a\log T$ 動く。整数係数であることだけではこの倍率は従わない。
+
+より具体的に、$GL_N$ の整数最高重み $\lambda_1\ge\cdots\ge\lambda_N$ と $GL_{N-1}$ の重み $\sigma$ について、交錯条件は $\lambda_i\ge\sigma_i\ge\lambda_{i+1}$。分岐則はこの成分の重複度が1で、最後の座標のスカラー作用の指数が $b=\sum_i\lambda_i-\sum_i\sigma_i$ になることを与える。これを古典的入力とする。分岐写像 $\mathrm{br}$ がその成分上でノルム比 $\beta>0$ の定数倍の等長写像、直交補上で零だと仮定する。最後の座標の二乗長さを $g>0$ 倍すると成分の二乗長さは $g^b$ 倍であり、$t\ne0$ に対して $t^{-b}\mathrm{br}$ の出力の二乗長さは $|t|^{-2b}$ 倍となる。ゆえに $T=g|t|^2$ と置けば二乗作用素ノルムは
+
+$$
+\|t^{-b}\mathrm{br}\|^2=T^{-b}\beta^2.
+$$
+
+原稿では $\beta^2=c_{\mathrm{Br}}^2\kappa_{\mathrm{Br}}$ とし、整数係数 $c_{\mathrm{Br}}$ と分岐ベクトルのFock二乗長さ比 $\kappa_{\mathrm{Br}}$ を別々に評価する。各埋め込みでこれらの積の対数が $D_\rho$ 以下、最後の評価写像の対数二乗ノルムが $D_{\mathrm{ev}}$ 以下であれば、テンソル積のノルムが各ノルムの積となる計量のもとで
+
+$$
+\log\|P_u\|^2\le-\sum_\rho b_\rho\log T_u+\sum_\rho D_\rho+D_{\mathrm{ev}}.
+$$
+
+例えば $T_u\ge1$、頂点ラベル $t$ で $b_t\ge a_t-\delta_t$、他で $b_\rho\ge-\delta_\rho$ とすると、第1項は $-\sum_t a_t\log T_u+\sum_\rho\delta_\rho\log T_u$ 以下。この正の誤差と係数の対数を抑えるのが HP の役割である。原稿の w3:W3:xi は分岐ベクトルのFockノルム比較を仮定しており、実際の pairing がこの分岐写像を経由することも入力である。
 
 ## 6. 高さを傾きに戻す
 
