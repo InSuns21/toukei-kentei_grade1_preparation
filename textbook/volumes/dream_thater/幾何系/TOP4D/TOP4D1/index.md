@@ -40,7 +40,7 @@ $$
 
 ### 証明の見取り図
 
-整数係数のPoincaré双対性はホモロジーとコホモロジーを結びます。普遍係数定理によれば、両者の同じ次数における自由階数は一致します。この二つを組み合わせて次数 $i$ と $4-i$ の階数を結びます。
+整数係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)はホモロジーとコホモロジーを結びます。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)によれば、両者の同じ次数における自由階数は一致します。この二つを組み合わせて次数 $i$ と $4-i$ の階数を結びます。
 
 <!-- proof-start -->
 ### 証明
@@ -164,7 +164,7 @@ $$
 P=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 
-特性多項式は $\det(\lambda I-P)=\lambda^2-1$ です。根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。例えば座標の第一成分だけを見ても $Q(e_1,e_1)=0$ ですが、これは零固有値があるという意味ではありません。
+特性多項式は $\det(\lambda I-P)=\lambda^2-1$ です。根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。第一基底元の自己交叉は $Q(e_1,e_1)=0$ ですが、その座標列に行列を作用させると $(0,1)^\mathsf T$ となります。従って第一基底元は行列の核に属さず、自己交叉が零であることと零固有値の存在は別の条件です。
 <!-- definition-example-end -->
 
 符号数は向きの選択に敏感です。向きを逆転した多様体を $-M$ と書きます。基本類だけが $-[M]$ に変わるので交叉行列は $-P$ になります。Euler標数はホモロジー群から決まるので変わりません。
@@ -189,7 +189,7 @@ $$
 
 ### 証明の見取り図
 
-単模性で零固有値が消えるため、正と負の個数の和は $b_2$、差は符号数です。この二つの一次方程式を解きます。同相による不変性は基本類とcup積の自然性を用います。
+[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)で零固有値が消えるため、正と負の個数の和は $b_2$、差は符号数です。この二つの一次方程式を解きます。同相による不変性は基本類と[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality)を用います。
 
 <!-- proof-start -->
 ### 証明
@@ -287,7 +287,7 @@ $$
 ### TOP4D1-A2 ねじれ元の交叉
 - Level: A
 
-閉向き付き4次元多様体の2次コホモロジー類 $t$ が $7t=0$ を満たす。任意の2次類 $a,b$ について $\langle (a+t)\smile b,[M]\rangle$ と $\langle a\smile b,[M]\rangle$ が一致することを示せ。
+閉向き付き4次元多様体 $M$ の整数係数2次コホモロジー類 $t$ が $7t=0$ を満たす。任意の2次類 $a,b$ について $\langle (a+t)\smile b,[M]\rangle$ と $\langle a\smile b,[M]\rangle$ が一致することを示せ。
 
 <!-- solution-start -->
 [cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から差は $z=\langle t\smile b,[M]\rangle$ である。さらに
@@ -307,7 +307,7 @@ $$
 連結閉向き付き4次元多様体で $b_1=1,\chi=6,\sigma=-2$ とする。$b_2^+,b_2^-$ を求めよ。
 
 <!-- solution-start -->
-[Euler標数の関係式](#prop-top4d1-euler-duality) により $6=2-2+b_2$、従って $b_2=6$。[符号数の定義](#def-top4d1-signature) と単模性により
+[Euler標数の関係式](#prop-top4d1-euler-duality) により $6=2-2+b_2$、従って $b_2=6$。[符号数の定義](#def-top4d1-signature) と[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)により
 
 $$
 b_2^++b_2^-=6,\qquad b_2^+-b_2^-=-2.
@@ -378,7 +378,7 @@ $$
 ### TOP4D1-B3 向きを反転できない空間
 - Level: B
 
-$\mathbb{CP}^2$ に向きを逆転する自己同相が存在しないことを、交叉形式から示せ。Euler標数だけでこの結論を得られるか。
+標準の複素向きを持つ $M=\mathbb{CP}^2$ に向きを逆転する自己同相が存在しないことを、交叉形式から示せ。Euler標数だけでこの結論を得られるか。
 
 <!-- solution-start -->
 [複素射影空間の整数係数コホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) より、標準向きで $Q(h,h)=1$ となる整数基底 $h$ を持つ。自己同相 $f$ の引戻しは $\mathbb Z$ の自己同型なので $f^*h=\epsilon h$、$\epsilon\in\{1,-1\}$。従って
@@ -398,7 +398,7 @@ $$
 積の向きを持つ $M=S^2\times S^2$ と $N=S^1\times S^3$ を考える。両者の全Betti数、Euler標数、整数交叉行列、符号数を求めよ。両者の符号数が等しくても同相でないことを説明せよ。
 
 <!-- solution-start -->
-球面 $S^k$ は0次と $k$ 次のホモロジー群だけが $\mathbb Z$ で、他は零である。[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) では球面の群は自由なので Tor 項が零。積の各次数は因子の次数の和で得られる。
+$k\ge1$ の球面 $S^k$ は0次と $k$ 次のホモロジー群だけが $\mathbb Z$ で、他は零である。[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) では球面の群は自由なので Tor 項が零。積の各次数は因子の次数の和で得られる。
 
 $M$ では次数の組が $(0,0),(2,0),(0,2),(2,2)$ なので
 
