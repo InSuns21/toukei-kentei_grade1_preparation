@@ -2,7 +2,7 @@ id: MCR15
 title: "耐衝突ハッシュ"
 volume: foundations
 status: supplementary
-prerequisites: [MCR14]
+prerequisites: [MCR14, RA3]
 official_scope: []
 learning_objectives:
   - 原像・第二原像・衝突の各ゲームを区別できる
