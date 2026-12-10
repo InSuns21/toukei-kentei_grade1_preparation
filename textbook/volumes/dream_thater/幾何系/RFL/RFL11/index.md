@@ -6,9 +6,9 @@
 
 Ricci フローでも曲率の発展式に拡散が含まれます。曲率が有界なら、正の時刻における曲率の一次空間導関数を初期導関数に依存せず評価できます。これが本講で証明する Shi の一次評価です。高階導関数は次講で扱います。
 
-以下、$M$ は滑らかな連結な閉 $n$ 次元多様体（コンパクトかつ境界なし、$n\ge2$）、$g(t)$ は $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ です。RFL3 の曲率テンソル $P$ をここでは $\mathrm{Rm}$ と書き、Ricci 曲率を $H$ とします。すべてのノルムはその時刻の正規直交基底における全成分の二乗和の平方根です。特に第二外積空間上の行列のノルムではなく、4共変テンソルのノルムを使います。$\nabla$ はその時刻の Levi-Civita 接続、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。
+以下、$M$ は滑らかな連結な閉 $n$ 次元多様体（コンパクトかつ境界なし、$n\ge2$）、$g(t)$ は $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ です。[RFL3 の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) の4共変テンソル $P$ をここでは $\mathrm{Rm}$ と書きます。成分の符号・順序は $P_{ijkl}=g(R(e_i,e_j)e_l,e_k)$ です。Ricci 曲率を $H$ とします。すべてのノルムはその時刻の正規直交基底における全成分の二乗和の平方根です。特に第二外積空間上の行列のノルムではなく、4共変テンソルのノルムを使います。$\nabla$ はその時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita)、$\Delta=g^{ab}\nabla_a\nabla_b$ は二階共変微分の縮約です。
 
-関数の勾配は計量で微分をベクトルに直したもの、テンソルの共変微分は入力添字を一つ増やす演算です。$\langle\cdot,\cdot\rangle$ は計量による内積を表します。次の非負関数を用います。
+関数の [Riemann 勾配](../../GEO/GEO12/index.md#def-geo12-gradient) は計量で微分をベクトルに直したもの、[テンソル場の共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) は入力添字を一つ増やす演算です。$\langle\cdot,\cdot\rangle$ は計量による内積を表します。次の非負関数を用います。
 
 $$
 u=|\mathrm{Rm}|^2,\qquad
@@ -75,7 +75,7 @@ $$
 
 ノルムの式へ $B=\mathrm{Rm}$ を代入し内積を評価すれば第一不等式です。
 
-一次導関数について時間微分の交換を確認します。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で共変微分の成分式を時間微分すると
+一次導関数について時間微分の交換を確認します。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で [テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を時間微分すると
 
 $$
 \partial_t(\nabla_i B)_I
@@ -118,7 +118,7 @@ $$
 \end{aligned}
 $$
 
-へ代入します。二次式 $Q$ の各積を微分すると片方だけが一次導関数に変わるため $\nabla Q$ のノルムも同じ上界を持ちます。従って
+へ代入します。$Q$ の縮約に使う計量と逆計量は共変微分すると0です。従って二次式 $Q$ の各積を微分すると片方だけが一次導関数に変わるため $\nabla Q$ のノルムも同じ上界を持ちます。従って
 
 $$
 |(D_t-\Delta)\nabla\mathrm{Rm}|
@@ -345,9 +345,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-連結な閉多様体は完備であり、[Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により最短測地線が存在します。時刻 $t_0$ の単位速度最短測地線 $\gamma:[0,\ell]\to M$ を選びます。$q$ で $\gamma'$ を第一ベクトルとする正規直交基底 $e_i$ を取り、測地線に沿って平行移動した場を $E_i(b)$ と書きます。$b$ は曲線のパラメータです。
+連結な閉多様体は完備であり、[Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により最短測地線が存在します。時刻 $t_0$ の単位速度最短測地線 $\gamma:[0,\ell]\to M$ を選びます。$q$ で $\gamma'$ を第一ベクトルとする正規直交基底 $e_i$ を取り、測地線に沿って [平行移動](../../GEO/GEO13/index.md#def-geo13-parallel-transport) した場を $E_i(b)$ と書きます。$b$ は曲線のパラメータです。
 
-$q$ の近傍を時刻 $t_0$ の[正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) で $x=\exp_q(\sum_i z_i e_i)$ と表示します。指数写像の原点での微分は恒等写像なので十分小さい近傍ではこの表示が一意です。曲線族を
+$q$ の近傍を時刻 $t_0$ の[正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) で $x=\exp_q(\sum_i z_i e_i)$ と表示します。[指数写像の原点での性質](../../GEO/GEO14/index.md#prop-geo14-exp-smooth-origin) により原点での微分は恒等写像なので十分小さい近傍ではこの表示が一意です。曲線族を
 
 $$
 \gamma_z(b)=\exp_{\gamma(b)}\left(\frac b\ell\sum_i z_i E_i(b)\right)
@@ -403,7 +403,7 @@ $$
 
 $D_bV_i=E_i/\ell$ なので第一項の積分は $1/\ell$。$i=1$ では曲率項が0、$i\ge2$ では曲率下界 $-K$ により負の曲率項の積分は高々 $\int_0^\ell Kb^2/\ell^2\,db=K\ell/3$ です。
 
-[正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) の原点では空間 Laplace 作用素は $z_i$ による二階偏微分の和です。平方根を二回微分して基準点で
+[正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) により原点では計量は単位行列、接続係数は0です。従って空間 Laplace 作用素は $z_i$ による二階偏微分の和です。平方根を二回微分して基準点で
 
 $$
 \partial_{z_i}^2\rho
@@ -640,6 +640,66 @@ C_n(K/\lambda)^2\{1/(\lambda t)+K/\lambda+1/(\lambda r^2)\}
 $$
 
 で元の右辺の $\lambda^{-3}$ 倍です。左右の単位が一致します。
+<!-- solution-end -->
+
+<a id="ex-rfl11-b05"></a>
+
+### RFL11-B05 時間方向と空間方向の微分交換
+- Level: B
+
+1形式 $B_j$ について、動く正規直交枠の時間微分と共変微分の交換差を Ricci 曲率 $H$ の微分で表せ。すなわち固定座標で次式を導け。
+
+$$
+(D_t\nabla B-\nabla D_tB)_{ij}
+=H_i{}^a\nabla_a B_j
++(\nabla_j H_i{}^a-\nabla^a H_{ij})B_a.
+$$
+
+また、$B=df$ が関数 $f$ の微分である場合、空間微分の交換だけから
+
+$$
+\nabla_i\Delta f-(\Delta df)_i
+=-H_i{}^a\nabla_a f
+$$
+
+を導け。
+
+<!-- solution-start -->
+[曲率と一次導関数の発展不等式](#prop-rfl11-norm-evolution) の時間交換差の計算を $m=1$ に適用します。
+
+$$
+(D_t\nabla B-\nabla D_tB)_{ij}
+=H_i{}^a\nabla_a B_j-A^a_{ij}B_a
+-(\nabla_i H_j{}^a)B_a.
+$$
+
+[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) より
+
+$$
+-A^a_{ij}=\nabla_i H_j{}^a+\nabla_j H_i{}^a-\nabla^a H_{ij}.
+$$
+
+代入すると $\nabla_i H_j{}^a$ の項が消え、主張の式を得ます。
+
+空間交換について一点で正規直交基底を取り、関数の二階共変微分は捩率ゼロにより対称であることを使います。
+
+$$
+\begin{aligned}
+\nabla_i\Delta f-(\Delta df)_i
+&=\sum_a(\nabla_i\nabla_a B_a-\nabla_a\nabla_a B_i)\\
+&=\sum_a([\nabla_i,\nabla_a]B)_a .
+\end{aligned}
+$$
+
+[共変テンソルの曲率交換公式](../RFL3/index.md#prop-rfl3-covariant-commutator) を1形式 $B$ に適用すると
+
+$$
+\sum_a([\nabla_i,\nabla_a]B)_a
+=-\sum_{a,b}P_{iaba} B_b
+=-\sum_b H_{ib}B_b.
+$$
+
+最後の等号では曲率の対の反対称性と Ricci 曲率の縮約を使いました。固定座標へ戻せば右辺は $-H_i{}^a\nabla_a f$ です。時間交換と空間交換は異なる機構で生まれますが、いずれも曲率またはその微分を含むことが分かります。
 <!-- solution-end -->
 
 <a id="ex-rfl11-c01"></a>
