@@ -1,0 +1,27 @@
+id: "RHP16"
+title: "Bessel–Poincaré級数と周期写像"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP15, RHP12, AFR18, AFR21]
+official_scope: []
+learning_objectives:
+  - Bessel周期と種関数の商上の整合性を確認し級数の絶対収束と展開を証明する
+  - 二段seesawの共通核と組別の係数を区別し鎖の周期関係を移送する
+  - 非零pairingから周期と内積の比例を導きBesselIdの規格化を再構成する
+  - 複素内積の反線形性と係数体上の有理性を区別する
+definitions:
+  - { id: RHP16-DEF-01, name: "Bessel周期" }
+  - { id: RHP16-DEF-02, name: "Bessel–Poincaré級数" }
+theorems:
+  - { id: RHP16-THM-01, name: "Bessel級数の絶対収束と展開" }
+  - { id: RHP16-PROP-02, name: "局所周期の関係式の移送" }
+  - { id: RHP16-PROP-03, name: "二段周期関係の移送" }
+  - { id: RHP16-PROP-04, name: "seesaw鎖の係数会計" }
+  - { id: RHP16-LEM-05, name: "関係式移送による比例" }
+  - { id: RHP16-THM-06, name: "条件付きBesselId" }
+canonical_examples: ["有限群のBessel周期", "有限群のPoincaré級数", "二段の共通核", "鎖の係数会計", "非零対からの比例"]
+problem_patterns: [RHP16-A1, RHP16-A2, RHP16-A3, RHP16-A4, RHP16-B1, RHP16-B2, RHP16-B3, RHP16-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
