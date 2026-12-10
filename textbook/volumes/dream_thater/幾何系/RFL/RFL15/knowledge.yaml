@@ -1,0 +1,26 @@
+chapter: RFL15
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL1, RFL5, RFL14]
+forward_references: []
+concepts:
+  - id: ricci-flow.ricci-soliton
+    name: Ricci soliton
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, ricci-flow.metric-lie-variation]
+  - id: ricci-flow.gradient-ricci-soliton
+    name: 勾配 Ricci soliton
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.ricci-soliton, ricci-flow.metric-lie-variation]
+  - id: ricci-flow.gradient-soliton-trace
+    name: 勾配ソリトンの跡の恒等式
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.gradient-ricci-soliton]
+  - id: ricci-flow.soliton-self-similar-solution
+    name: ソリトン方程式と自己相似解
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.ricci-soliton, ricci-flow.diffeomorphism-naturality, ricci-flow.metric-lie-variation]

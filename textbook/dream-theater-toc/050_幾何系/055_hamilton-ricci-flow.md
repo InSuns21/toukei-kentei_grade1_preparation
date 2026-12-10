@@ -15,3 +15,4 @@
 12. [RFL12 Shi導関数評価 II：高階帰納・完全性](textbook/volumes/dream_thater/幾何系/RFL/RFL12/index.md)
 13. [RFL13 延長条件と有限時間特異点・point picking](textbook/volumes/dream_thater/幾何系/RFL/RFL13/index.md)
 14. [RFL14 Hamiltonコンパクト性定理：時空間極限と単射半径](textbook/volumes/dream_thater/幾何系/RFL/RFL14/index.md)
+15. [RFL15 Ricci soliton・自己相似解・丸い球と円柱](textbook/volumes/dream_thater/幾何系/RFL/RFL15/index.md)
