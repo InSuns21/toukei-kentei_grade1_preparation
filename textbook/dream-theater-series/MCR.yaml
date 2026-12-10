@@ -39,7 +39,7 @@ chapters:
     title: "擬似乱数置換"
   - id: MCR9
     path: textbook/volumes/dream_thater/計算系/MCR/MCR9
-    status: planned
+    status: completed
     title: "ブロック暗号の代数"
   - id: MCR10
     path: textbook/volumes/dream_thater/計算系/MCR/MCR10

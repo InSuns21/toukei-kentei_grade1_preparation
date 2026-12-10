@@ -1,0 +1,48 @@
+chapter: MCR9
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR8, FLD3]
+forward_references: []
+concepts:
+  - id: cryptography.aes-byte-field
+    name: "AESのバイト体"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（AESのバイト体）"]
+    requires: [algebra.finite-field]
+  - id: cryptography.aes-modulus-irreducibility
+    name: "AESの法多項式の既約性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（AESの法多項式の既約性）"]
+    requires: [cryptography.aes-byte-field]
+  - id: cryptography.aes-sbox
+    name: "AESのS-box"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（AESのS-box）"]
+    requires: [cryptography.aes-byte-field, cryptography.aes-modulus-irreducibility]
+  - id: cryptography.aes-sbox-invertibility
+    name: "AESのS-boxの可逆性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（AESのS-boxの可逆性）"]
+    requires: [cryptography.aes-sbox]
+  - id: cryptography.aes-mixcolumns
+    name: "AESの列混合"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（AESの列混合）"]
+    requires: [cryptography.aes-byte-field]
+  - id: cryptography.aes-mixcolumns-invertibility
+    name: "AESの列混合の可逆性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（AESの列混合の可逆性）"]
+    requires: [cryptography.aes-mixcolumns]
+  - id: cryptography.aes-permutation-correctness
+    name: "AESの固定鍵での可逆性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（AESの固定鍵での可逆性）"]
+    requires: [cryptography.aes-sbox-invertibility, cryptography.aes-mixcolumns-invertibility]
