@@ -2,15 +2,15 @@
 
 ## 1. 一つの点から多数の制約へ
 
-[中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) は $E(K)$ の階数の下界を与えました。しかし階数の上界には、別の独立な点が存在しないことを調べる必要があります。[楕円曲線の有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) は [Kummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) によって点の群を $p$ 倍の点で割った商 $E(K)/pE(K)$ を含む、局所条件付きの有限係数コホモロジー群です。そこで環類の導手を変えた点から、局所条件を制御できるコホモロジー類を多数作ります。
-
 以下、$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は無限遠カスプを原点へ送るモジュラー写像、$K=\mathbb Q(\sqrt d)$ は基本判別式 $d<-4$ の虚二次体で、[Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。
 
-$\mathcal O_K$ を $K$ の整数環とします。判別式の条件から $\mathcal O_K$ の単数は $\pm1$ だけです。$p$ は奇素数で $p\nmid Nd$ とします。本講の係数 $E[p]$ は代数閉包上で $p$ 倍が原点 $O$ になる点全体で、二次元の $\mathbb F_p$ ベクトル空間です。
+$\mathcal O_K$ を $K$ の整数環とします。判別式の条件から $\mathcal O_K$ の単数は $\pm1$ だけです。$p$ は奇素数で $p\nmid Nd$ とします。本講の係数 $E[p]$ は代数閉包上で $p$ 倍が原点 $O$ になる [ねじれ点](../../EC/EC4/index.md#def-ec4-torsion) 全体です。標数0なので [ねじれ点の構造定理](../../EC/EC4/index.md#thm-ec4-torsion-structure) により二次元の $\mathbb F_p$ ベクトル空間です。
 
 体 $F$ の絶対Galois群を $G_F$ とし、$H^1(F,E[p])$ はその [連続一次コホモロジー](../../GCO/GCO1/index.md#def-gco1-cohomology) とします。
 
-$p^k$ 版では以下の合同条件を $p^k$ に強める必要があります。
+[中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) は $E(K)$ の階数の下界を与えました。しかし階数の上界には、別の独立な点が存在しないことを調べる必要があります。[楕円曲線の有限係数Selmer群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) は [Kummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) によって点の群を $p$ 倍の点で割った商 $E(K)/pE(K)$ を含む、局所条件付きの有限係数コホモロジー群です。そこで環類の導手を変えた点から、局所条件を制御できるコホモロジー類を多数作ります。
+
+整数 $k\ge1$ に対して係数を $E[p^k]$ とする版では、少なくとも以下の合同条件を $p^k$ に強める必要があります。
 
 ## 2. 補助素数の選択
 
@@ -36,7 +36,22 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd17-prime -->
-**定義の確認**。導手37の曲線 $E:y^2+y=x^3-x$、$d=-7,p=3,\ell=17$ を取ります。$3\nmid37\cdot7$ です。[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) により、判別式が各奇素数で非零平方かどうかを調べます。
+**定義の確認**。導手37の曲線 $E:y^2+y=x^3-x$、$d=-7,p=3,\ell=17$ を取ります。$3\nmid37\cdot7$ です。曲線の導手も確認しておきます。[Weierstrass不変量](../../EC/EC1/index.md#def-ec1-invariants) では $a_1=a_2=a_6=0,\ a_3=1,\ a_4=-1$ なので
+
+$$
+b_2=0,\quad b_4=-2,\quad b_6=1,\quad b_8=-1,
+\qquad \Delta=-8(-2)^3-27=37.
+$$
+
+[判別式による非特異性判定](../../EC/EC1/index.md#thm-ec1-discriminant-criterion) により37以外では良還元です。37では判別式指数が1で最小です（[許される座標変換](../../EC/EC1/index.md#prop-ec1-admissible-change) で指数が減るなら12以上減るためです）。法37で $x=5+u,\ y=18+v$ と置くと、還元式は
+
+$$
+v^2=15u^2+u^3
+$$
+
+となります。接錐 $v^2-15u^2$ は代数閉包上で相異なる二直線に分かれるため節点です。[還元型と局所導手指数](../../EC/EC9/index.md#thm-ec9-local-conductor-types) により37の指数は1、他の指数は0で、導手は37です。
+
+[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) により、判別式が各奇素数で非零平方かどうかを調べます。
 
 $$
 -7\equiv30\equiv17^2\pmod{37}
@@ -240,7 +255,7 @@ $$
 
 ### 証明の見取り図
 
-各補助素数の生成元について差を計算し、$q$ と $a_\ell$ の両方が $p$ の倍数であることを使います。
+各補助素数の生成元について [派生作用素の恒等式](#thm-bsd17-identity) と [導手間トレース関係](#thm-bsd17-norm) を適用し、$\ell+1$ と $a_\ell$ の両方が $p$ の倍数であることを使います。
 
 <!-- proof-start -->
 ### 証明
@@ -264,7 +279,7 @@ $$
 g[P_n]=\sum_{s\in S_n}gsx=\sum_{s'\in S_n}s'x=[P_n].
 $$
 
-別の代表 $s h$ に替えても $shx=sx$ です。最後に $n=1$ なら $\Gamma_1$ は自明、$D_1=1$、$S_1=G_1$。従って通常の点のトレースとなります。
+別の代表 $s h$ に替えても $shx=sx$ です。最後に $n=1$ なら $\Gamma_1$ は自明、$D_1=1$、$S_1=G_1$。従って [点のトレース](../BSD14/index.md#def-bsd14-point-trace) となります。
 <!-- proof-end -->
 
 ここで固定されたのは点そのものではなく $p$ 倍の点を同一視した剰余類です。すなわち各 $g\in G_n$ について $gP_n-P_n\in pE(H_n)$ ですが、$gP_n=P_n$ とは限りません。固定された剰余類が必ず $E(K)/pE(K)$ から来るわけではありません。これを扱うためにコホモロジーへ移ります。
@@ -305,7 +320,7 @@ $$
 
 ### 証明の見取り図
 
-不変な剰余類をKummer写像で不変なコホモロジー類へ送り、固定係数加群の消滅によって制限写像を同型にします。
+不変な剰余類をKummer写像で不変なコホモロジー類へ送り、[Hochschild–Serre五項完全列](../../GCO/GCO2/index.md#thm-gco2-five-term) と固定係数加群の消滅によって制限写像を同型にします。
 
 <!-- proof-start -->
 ### 証明
@@ -359,7 +374,17 @@ $$
 t([p]P)=p\,t(P)+\text{次数2以上の整数環係数の項}.
 $$
 
-右辺を $f(t)$ と書きます。任意の目標値 $u\in\mathfrak m_F$ に対して $f(t)-u=0$ を解くとき、$t=0$ は剰余体上の解で、$f'(0)=p$ は単元です。Henselの補題によって $t\in\mathfrak m_F$ に一意の解が存在します。従って核の任意の点は核の中で一意に $p$ で割れます。
+右辺を $f(t)$ と書きます。形式群の群法の一次部分は二変数の和なので、$p$ 倍の一次係数は $p$ です。任意の目標値 $u\in\mathfrak m_F$ に対し $f(t)-u=0$ を解きます。$t=0$ は剰余体上の解で、$t$ に関する形式微分 $f'(0)=p$ は単元です。
+
+[単純根のHenselの補題](../../ANF/ANF10/index.md#thm-anf10-hensel-simple) と同じ一桁補正を、完備な局所整数環の収束する級数に用います。$\pi$ を一様化元、$t_j$ を法 $\pi^j$ での解とすると
+
+$$
+f(t_j+\pi^j a)-u
+\equiv f(t_j)-u+\pi^j a f'(t_j)
+\pmod{\pi^{j+1}}.
+$$
+
+$f'(t_j)\equiv p\pmod\pi$ は可逆なので、剰余体で $a$ を一意に選べます。$t_1=0$ からこの操作を繰り返し、完備性により極限を取れば $f(t)=u$ を満たす一意の $t\in\mathfrak m_F$ が得られます。従って核の任意の点は核の中で一意に $p$ で割れます。
 
 補助素点では、環類体の局所拡大に制限すると消える類を集めます。これが次の横断局所条件です。
 
@@ -381,7 +406,7 @@ $$
 
 [環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) と [環類体の定義](../BSD13/index.md#def-bsd13-ring-class-field) を使います。$\ell\mathcal O_K$ は導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ は導手を割る各素数で有理整数の単数です。従ってそのイデールを大域元 $\ell$ で割ったものは各局所orderの単数部分群に属し、Artin像が自明になります。
 
-$H_n/H_m$ の $\ell$ 上の局所拡大は、類体論の単数因子
+$H_n/H_m$ の $\ell$ 上の局所拡大では、局所Artin写像が単数群を慣性群（剰余体への作用が恒等である元の群）へ送ります。環類体を定義する単数部分群との商は、$\mathcal O_{K_v}^\times/(\mathbb Z_\ell+\ell\mathcal O_{K_v})^\times$ です。還元の核 $1+\ell\mathcal O_{K_v}$ は分母に含まれ、分母の剰余像は $\mathbb F_\ell^\times$ です。従って単数因子
 
 $$
 \mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times
@@ -403,8 +428,8 @@ $p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意で�
 
 <!-- formal-statement-start -->
 > **定理（Kolyvagin類の局所制限）**  
-> 第6節の降下の仮定の下で次が成立する。
-
+> 第6節の降下の仮定の下で次が成立する。$v\mid npN$ は $v$ の下の有理素数が $npN$ を割ることを表す。
+>
 > 1. $v\nmid npN$ の有限素点では $\operatorname{loc}_v\kappa_n$ は非分岐で、局所Kummer像に属する。
 > 2. $\ell\mid n$ の素点 $v$ では $\operatorname{loc}_v\kappa_n$ は横断局所条件に属する。
 > 3. $K$ の無限素点では $\operatorname{loc}_v\kappa_n=0$。
@@ -419,7 +444,9 @@ $p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意で�
 
 (1) $F=K_v,L=H_{n,w}$ と置きます（$w$ は $v$ の上の素点です）。$v\nmid n$ では [環類体の定義](../BSD13/index.md#def-bsd13-ring-class-field) の局所単数条件が最大整環のものに一致し、$L/F$ は非分岐です。従って最大非分岐拡大は共通、慣性群 $I_L=I_F$ です。
 
-$P_n$ は $E(L)$ の点で、剰余体の代数閉包上で $p$ 分点を選び、有限非分岐拡大に持ち上げられます。詳しくは $[p]$ が剰余標数と互いに素な次数の有限エタール写像であるため、剰余体で $p$ 分点を取ってHenselで持ち上げることができます。
+良還元で剰余標数と $p$ が異なる局所体 $L$ では、任意の $P\in E(L)$ の $p$ 分点を有限非分岐拡大で取れます。実際、剰余体の代数閉包上で $p$ 分点を選ぶと、それはある有限剰余体拡大上にあります。対応する有限非分岐拡大へその点を持ち上げて $Q_0$ とすれば、$P-pQ_0$ は還元の核に入ります。先ほど示した核の可除性により $P-pQ_0=pQ_1$ と書けるので、$P=p(Q_0+Q_1)$ です。
+
+この議論を $P=P_n$ に適用します。
 
 従って $\delta_L([P_n])$ の慣性群への制限は零です。$\kappa_n$ の $L$ への制限はこの類なので $I_F$ への制限も零です。
 
@@ -462,9 +489,9 @@ $$
 =\#\widetilde E(k_v)[p]=\#M^{F_v}.
 $$
 
-[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射の像は既に非分岐部分に含まれ、位数が一致したので等しいです。
+上の $p$ 分点の構成は $L=F$ に対しても使えるので、任意の $E(F)$ の点のKummer類が非分岐です。[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射の像は非分岐部分に含まれ、位数が一致したので等しいです。
 
-(2) $q=\ell+1$、$m=n/\ell$。$\Gamma_\ell$ は $w$ における慣性群なので、任意の点 $R$ の還元について $\overline{\sigma_\ell^iR}=\bar R$。群法と還元が可換であり、$G_n$ が可換であることから $P_n=D_\ell R$、$R=J_nD_m y_n$ と書けます。従って
+(2) $v=\ell\mathcal O_K$、$L=H_{n,w}$、$q=\ell+1$、$m=n/\ell$ と置きます。$\Gamma_\ell$ は $w$ における慣性群なので、任意の点 $R$ の還元について $\overline{\sigma_\ell^iR}=\bar R$。群法と還元が可換であり、$G_n$ が可換であることから $P_n=D_\ell R$、$R=J_nD_m y_n$ と書けます。従って
 
 $$
 \bar P_n=\sum_{i=1}^{q-1}i\bar R
@@ -479,7 +506,13 @@ $$
 P_n-p\frac{q(q-1)}{2p}R
 $$
 
-が還元の核に入ります。この核は $p$ 倍で割れるので $P_n\in pE(L)$。局所Kummer類は零です。
+が還元の核に入ります。$\ell\ne p$ で良還元なので、核の点 $S$ を使いこの差を $pS$ と書けます。従って
+
+$$
+P_n=p\left(\frac{q(q-1)}{2p}R+S\right)
+$$
+
+となり $P_n\in pE(L)$。局所Kummer類は零です。
 
 従って $\operatorname{loc}_v\kappa_n$ の $L$ への制限は零であり、[横断局所条件](#def-bsd17-local) に属します。
 
@@ -576,7 +609,7 @@ $p=5,q=20,M=(\mathbb Z/5\mathbb Z)^2$ とする。自明作用の下で $\operat
 ### BSD17-B1. 二つの導手因子
 - Level: B
 
-$n=\ell_1\ell_2$ とし $p=3,q_1=6,q_2=18,a_{\ell_1}=3,a_{\ell_2}=-6$ を模型として与える。$D_n y_n$ の二つの生成元による差を計算せよ。
+$n=\ell_1\ell_2$ とし $p=3,q_1=\ell_1+1=6,q_2=\ell_2+1=18,a_{\ell_1}=3,a_{\ell_2}=-6$ を模型として与える。$D_n y_n$ の二つの生成元による差を計算せよ。
 
 <!-- solution-start -->
 ### 詳細解答
@@ -658,7 +691,7 @@ $$
 
 従って $[P_\ell]$ は全群に固定される。[Kolyvagin類の降下](#thm-bsd17-descent) で固定係数 $E(H_\ell)[3]=0$ を使えば、制限は不変部分への同型となり、Kummer類の逆像は一意に存在する。
 
-$H_1\subseteq H_\ell$ より $E(H_1)[3]=0$ でもある。[降下定理](#thm-bsd17-descent) の $n=1$ の場合から $\kappa_1=\delta_K([P_1])$。[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射性と仮定 $P_1\notin3E(K)$ から $\kappa_1\ne0$ である。一方 $\ell$ 上では完全分岐性により派生点の還元は
+$H_1\subseteq H_\ell$ より $E(H_1)[3]=0$ でもある。[降下定理](#thm-bsd17-descent) の $n=1$ の場合から $\kappa_1=\delta_K([P_1])$。[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射性と仮定 $P_1\notin3E(K)$ から $\kappa_1\ne0$ である。一方 $v=\ell\mathcal O_K$、$w$ を $H_\ell$ の $v$ 上の素点とすると、完全分岐性により派生点の還元は
 
 $$
 \bar P_\ell=\frac{18\cdot17}2\bar y_\ell
