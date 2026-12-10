@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [MCR7]
 forward_references: []
+contextual_alias_bindings:
+  PRP: cryptography.pseudorandom-permutation
 concepts:
   - id: cryptography.pseudorandom-permutation
     name: "擬似乱数置換"
