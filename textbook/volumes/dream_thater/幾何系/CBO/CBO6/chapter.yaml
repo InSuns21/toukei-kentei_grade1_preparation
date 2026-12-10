@@ -1,0 +1,26 @@
+id: CBO6
+title: "Whitney trickで代数的交叉を幾何的交叉にする条件"
+volume: foundations
+status: supplementary
+prerequisites: [CBO5, MORS14]
+official_scope: []
+learning_objectives:
+  - 余次元3以上の補集合の基本群と余次元2での限界を説明できる
+  - 手術前後の補集合の収縮と逆向きの分解から必要な単連結性を導出できる
+  - 補集合内の円板構成と一般位置の次元条件を確認できる
+  - 逆符号の端点と境界回転の調整から適合標構を構成できる
+  - 単位ブロックを幾何的交叉に変える有限操作を説明できる
+definitions: []
+theorems:
+  - { id: CBO6-PROP-01, name: 余次元3以上の補集合の基本群 }
+  - { id: CBO6-PROP-02, name: ベルト球族の補集合と手術前の境界 }
+  - { id: CBO6-LEM-01, name: 補集合を用いた Whitney 円板の構成 }
+  - { id: CBO6-LEM-02, name: 法標構の境界回転の調整 }
+  - { id: CBO6-LEM-03, name: 高次元の Whitney 円板の適合標構の存在 }
+  - { id: CBO6-THM-01, name: 最低指数の幾何的な単位ブロック化 }
+canonical_examples: [余次元2と3の補集合, 六次元のハンドルの境界, 幾何的な単位ブロック]
+problem_patterns: [CBO6-A01, CBO6-A02, CBO6-A03, CBO6-A04, CBO6-B01, CBO6-B02, CBO6-B03, CBO6-B04, CBO6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

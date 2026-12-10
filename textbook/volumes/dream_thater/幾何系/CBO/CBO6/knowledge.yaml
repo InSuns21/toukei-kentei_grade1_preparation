@@ -1,0 +1,36 @@
+chapter: CBO6
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO5, MORS14]
+forward_references: []
+concepts:
+  - id: cbo.codim-three-complement-pi-one
+    name: 余次元3以上の補集合の基本群
+    kind: proposition
+    introduction: formal
+    requires: [mors.transverse-preimage, topology.simply-connected]
+  - id: cbo.belt-complement-surgery
+    name: ベルト球族の補集合と手術前の境界
+    kind: proposition
+    introduction: formal
+    requires: [cbo.codim-three-complement-pi-one, mors.handle-boundary-surgery, atop.deformation-fundamental-group]
+  - id: cbo.clean-whitney-disk
+    name: 補集合を用いた Whitney 円板の構成
+    kind: lemma
+    introduction: formal
+    requires: [mors.whitney-disk, mors.whitney-disk-dimension-range, mors.high-dimensional-whitney-trick]
+  - id: cbo.frame-loop-adjustment
+    name: 法標構の境界回転の調整
+    kind: lemma
+    introduction: formal
+    requires: [mors.normal-framing, topology.simply-connected]
+  - id: cbo.adapted-whitney-framing
+    name: 高次元の Whitney 円板の適合標構の存在
+    kind: lemma
+    introduction: formal
+    requires: [cbo.frame-loop-adjustment, mors.whitney-disk-framing, atop.complementary-transverse-intersection-sign]
+  - id: cbo.geometric-unit-block
+    name: 最低指数の幾何的な単位ブロック化
+    kind: theorem
+    introduction: formal
+    requires: [cbo.belt-complement-surgery, cbo.clean-whitney-disk, cbo.adapted-whitney-framing, cbo.lowest-index-unit-block, mors.whitney-local-move, mors.isotopy-extension-theorem]
