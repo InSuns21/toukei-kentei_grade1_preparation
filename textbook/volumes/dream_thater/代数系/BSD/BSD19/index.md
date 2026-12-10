@@ -45,7 +45,17 @@ $$
 > - $w_E=-1$ の場合：$L(E^{(D)},1)\ne0$。
 <!-- formal-statement-end -->
 
-Bump–Friedberg–Hoffstein [1] および Friedberg–Hoffstein [2, Theorem B] の局所条件付き非消滅定理の、楕円曲線に必要な場合です。正符号の捻りでは中心値、負符号の捻りでは一次微分に対する非消滅を使います。ここではその解析的証明を引用します。局所指定とは有限個の素点で二次文字の局所成分を固定することです。実素点では符号文字（負の実数で $-1$）、有限素点 $p\mid 2N$ では恒等的に $1$ の文字を指定します。これは実素点で複素化し、指定された有限素点で二次体が分裂することに対応します。従って $\chi_D(-N)=-1$ となり、非消滅定理を適用する捻りの符号は $-w_E$ です。2で分裂するため基本判別式は奇数（$D\equiv1\pmod8$）であり、無限個の捻りが得られる非消滅定理から $D=-3,-4$ を除外できます。中心が $1/2$ のユニタリ規格化を使う原典では変数を $s-1/2$ と移せば、本講の中心1での値または一次微分の非零条件になります。
+Bump–Friedberg–Hoffstein [1] および Friedberg–Hoffstein [2, Theorem B] の局所条件付き非消滅定理の、楕円曲線に必要な場合です。正符号の捻りでは中心値、負符号の捻りでは一次微分に対する非消滅を使います。ここではその解析的証明を引用します。局所指定とは有限個の素点で二次文字の局所成分を固定することです。実素点では符号文字（負の実数で $-1$）、有限素点 $p\mid 2N$ では恒等的に $1$ の文字を指定します。
+
+これは実素点で複素化し、指定された有限素点で二次体が分裂することに対応します。従って
+
+$$
+\chi_D(-N)=-1,\qquad w_D=-w_E.
+$$
+
+非消滅定理を適用する捻りの符号が確定しました。2で分裂するため基本判別式は奇数（$D\equiv1\pmod8$）であり、無限個の捻りが得られる非消滅定理から $D=-3,-4$ を除外できます。
+
+中心が $1/2$ のユニタリ規格化を使う原典では変数を $s-1/2$ と移せば、本講の中心1での値または一次微分の非零条件になります。
 
 この定理は単に分裂する体を選ぶ操作とは異なります。例えば $N=11,D=-7$ は平方因子を持たず $D\equiv1\pmod4$ なので体判別式です。[二次体での分裂・惰性・分岐判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) の2の場合に $D\equiv1\pmod8$、奇素数の場合に $D\equiv2^2\not\equiv0\pmod{11}$ を代入すれば、2と11は分裂します。しかしこの合同計算だけから、特定の捻りの中心値や微分が非零とは結論できません。
 
@@ -163,7 +173,21 @@ $$
 =\left(\frac XD\right)^3+A\frac XD+B.
 $$
 
-$D\ne0$ なので逆変換は $(x,y)\mapsto(Dx,D\sqrt D\,y)$ です。座標が有理数のとき、共役は座標を固定し、$\sqrt D$ の符号を反転させます。一般の $K$ 座標に対しては座標にも共役を作用させます。短いWeierstrass形で [点の逆元](../../EC/EC2/index.md#def-ec2-inverse) は $(x,-y)$ なので、共役と写像のずれが群での反転に対応します。$R\in E^{(D)}(\mathbb Q)$ なら $\iota\psi_D(R)=-\psi_D(R)$ です。逆に反固定点 $P$ に対し $R=\psi_D^{-1}(P)$ と置けば
+$D\ne0$ なので逆変換は
+
+$$
+(x,y)\longmapsto(Dx,D\sqrt D\,y)
+$$
+
+です。座標が有理数のとき、共役は座標を固定し、$\sqrt D$ の符号を反転させます。一般の $K$ 座標に対しては座標にも共役を作用させます。
+
+短いWeierstrass形で [点の逆元](../../EC/EC2/index.md#def-ec2-inverse) は $(x,-y)$ なので、共役と写像のずれが群での反転に対応します。$R\in E^{(D)}(\mathbb Q)$ なら
+
+$$
+\iota\psi_D(R)=-\psi_D(R).
+$$
+
+逆に反固定点 $P$ に対し $R=\psi_D^{-1}(P)$ と置けば
 
 $$
 \psi_D(\iota R)=-\iota\psi_D(R)=-\iota P=P=\psi_D(R).
@@ -263,9 +287,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。$m=\deg u$ とすると [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) により、双対同種写像 $\widehat u$ との合成は $[m]$ です。[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$（$\ell$ は各局所Euler因子の剰余標数と異なる素数）で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。従って導手、解析的階数、関数等式の符号は共通です。
+モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。
 
-[補助二次捻りによる単純零点](#prop-bsd19-complementary-twist) を $E_0$ に適用し、奇負基本判別式 $D<-4$ の $K$ を得ます。$L'(E_0/K,1)\ne0$ です。$E_0$ は最適曲線、$K$ は奇負基本判別式とHeegner仮定を満たします。最大整環（環類の導手1）に対応するCM点 $x_1$ と、無限遠カスプを原点へ送る最適写像 $\phi_0$ を使います。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により $H_1$ を環類体として
+$m=\deg u$ とすると [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) により、双対同種写像 $\widehat u$ との合成は
+
+$$
+\widehat u\circ u=[m],\qquad u\circ\widehat u=[m].
+$$
+
+[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$（$\ell$ は各局所Euler因子の剰余標数と異なる素数）で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。
+
+両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。同じnewformに対応するので導手、解析的階数、関数等式の符号は共通です。
+
+[補助二次捻りによる単純零点](#prop-bsd19-complementary-twist) を $E_0$ に適用し、奇負基本判別式 $D<-4$ の $K$ を得ます。$L'(E_0/K,1)\ne0$ です。
+
+$E_0$ は最適曲線、$K$ は奇負基本判別式とHeegner仮定を満たします。最大整環（環類の導手1）に対応するCM点 $x_1$ と、無限遠カスプを原点へ送る最適写像 $\phi_0$ を使います。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により $H_1$ を環類体として
 
 $$
 P_0=\sum_{\sigma\in\operatorname{Gal}(H_1/K)}
