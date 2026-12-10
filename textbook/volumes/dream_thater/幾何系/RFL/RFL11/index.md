@@ -83,7 +83,7 @@ $$
 
 ノルムの式へ $B=\mathrm{Rm}$ を代入し内積を評価すれば第一不等式です。
 
-一次導関数について時間微分の交換を確認します。[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) は固定座標で $\nabla_{\partial_i}\partial_j=\Gamma^b_{ij}\partial_b$ を満たす成分です。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で [テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を使います。ここで $I=(i_1,\ldots,i_m)$、$I(s:b)$ は $s$ 番目だけを $b$ に変えた組です。 座標表示を時間微分すると
+一次導関数について時間微分の交換を確認します。[Christoffel 係数](../../GEO/GEO13/index.md#def-geo13-christoffel) は固定座標で $\nabla_{\partial_i}\partial_j=\Gamma^b_{ij}\partial_b$ を満たす成分です。$A^b_{ij}=\partial_t\Gamma^b_{ij}$ とし、固定座標で [テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) を使います。ここで $I=(i_1,\ldots,i_m)$、$I(s:b)$ は $s$ 番目だけを $b$ に変えた組です。座標表示を時間微分すると
 
 $$
 \partial_t(\nabla_i B)_I
@@ -306,7 +306,7 @@ $$
 
 最大値が正なら接点 $(q,\tau)$ は $\tau>0$、$\phi>0$、$F>0$ を満たします。下側の滑らかな関数 $\phi_{\mathrm{loc}}$ を選ぶと $J_{\mathrm{loc}}=t\phi_{\mathrm{loc}}F$ は近傍で $J$ 以下、接点で等しいので同じ点で局所最大です。以下の式はこの接点で評価し、$\phi_{\mathrm{loc}}$ を $\phi$ と略記します。
 
-空間勾配が0なので $\phi\nabla F=-F\nabla\phi$。時間微分は空間点 $q$ を固定して取ります。$\tau<s$ なら時間方向の微分は0、$\tau=s$ なら左からの差商が非負です。空間 Hessian は最大点で半負定値なので、その計量によるトレースである Laplace 作用素は非正です。[時間依存計量上のスカラー最大値原理](../RFL7/index.md#thm-rfl7-scalar-maximum) の証明と同じ点での符号判定から
+空間勾配が0なので $\phi\nabla F=-F\nabla\phi$。時間微分は空間点 $q$ を固定して取ります。$\tau<s$ なら時間方向の微分は0、$\tau=s$ なら左からの差商が非負です。空間方向の二階共変微分は最大点で任意の方向の二次形式が非正なので、その計量によるトレースである Laplace 作用素は非正です。[時間依存計量上のスカラー最大値原理](../RFL7/index.md#thm-rfl7-scalar-maximum) の証明と同じ点での符号判定から
 
 $$
 \begin{aligned}
@@ -424,13 +424,13 @@ $$
 
 であり、絶対値は $(n-1)K\le nK$ です。$\rho=\ell$ で $\partial_t\rho=(\ell/\rho)\partial_t\mathcal E$ ですから $\partial_t\rho\ge-nK\ell$ です。
 
-空間方向 $z_i$ に関する変分ベクトル場は $V_i(b)=(b/\ell)E_i(b)$。 [エネルギーの第一変分公式](../../GEO/GEO17/index.md#thm-geo17-first-variation-energy) の境界項は始点で0、終点で $\langle e_i,\gamma'(\ell)\rangle$、内部項は測地線なので0です。
+空間方向 $z_i$ に関する変分ベクトル場は $V_i(b)=(b/\ell)E_i(b)$。 [エネルギーの第一変分公式](../../GEO/GEO17/index.md#thm-geo17-first-variation-energy) の境界項は始点で0、終点で $\langle e_i,\gamma'(\ell)\rangle$、内部項は測地線なので0です。ここで $\delta_{i1}$ は $i=1$ なら1、それ以外なら0です。
 
 $$
 \partial_{z_i}\mathcal E(0,t_0)=\delta_{i1}.
 $$
 
-ここで $\delta_{i1}$ は $i=1$ なら1、それ以外なら0です。$\rho^2=2\ell\mathcal E$ を固定した時刻で $z_i$ により微分すると $\partial_{z_i}\rho=(\ell/\rho)\partial_{z_i}\mathcal E$。接点では $\rho=\ell$ なので $\partial_{z_i}\rho=\delta_{i1}$ です。[Riemann 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) と [正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) から、接点の計量成分は $g_{ij}=\delta_{ij}$ であり $|\nabla\rho|^2=\sum_i(\partial_{z_i}\rho)^2=1$ となります。
+$\rho^2=2\ell\mathcal E$ を固定した時刻で $z_i$ により微分すると $\partial_{z_i}\rho=(\ell/\rho)\partial_{z_i}\mathcal E$。接点では $\rho=\ell$ なので $\partial_{z_i}\rho=\delta_{i1}$ です。[Riemann 勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) と [正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) から、接点の計量成分は $g_{ij}=\delta_{ij}$ であり $|\nabla\rho|^2=\sum_i(\partial_{z_i}\rho)^2=1$ となります。
 
 エネルギーの二階微分では終点が固定されていないことに注意します。$D_{z_i}$ は曲線族の $z_i$ 方向に沿う共変微分で、$V_i$ は変分面上ではその方向の速度場を表します。第一変分公式の境界項をもう一度微分すると、基準曲線では
 
