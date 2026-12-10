@@ -17,3 +17,4 @@
 14. [BSD14 Heegner点のtrace・高さ・非零条件](textbook/volumes/dream_thater/代数系/BSD/BSD14/index.md)
 15. [BSD15 Rankin L関数と二次捻り・導関数の因子分解](textbook/volumes/dream_thater/代数系/BSD/BSD15/index.md)
 16. [BSD16 Gross–Zagier公式：規格化・外部定理・適用](textbook/volumes/dream_thater/代数系/BSD/BSD16/index.md)
+17. [BSD17 Kolyvagin類：補助素数・派生作用素・局所制限](textbook/volumes/dream_thater/代数系/BSD/BSD17/index.md)

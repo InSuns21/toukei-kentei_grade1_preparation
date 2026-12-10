@@ -1,0 +1,52 @@
+chapter: BSD17
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD16, BSD8, GCO2, GCO7, IWA18]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd17-prime
+    name: "Kolyvagin補助素数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.tate-frobenius-polynomial]
+  - id: elliptic-curve.bsd17-norm
+    name: "Heegner点の導手間トレース関係"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Heegner点の導手間トレース関係：引用）"]
+    requires: [elliptic-curve.bsd13-ring-class, elliptic-curve.bsd13-reciprocity, elliptic-curve.bsd14-point-trace, elliptic-curve.bsd17-prime]
+  - id: elliptic-curve.bsd17-derivative
+    name: "Kolyvagin派生作用素"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd17-prime]
+  - id: elliptic-curve.bsd17-identity
+    name: "派生作用素の恒等式"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd17-derivative]
+  - id: elliptic-curve.bsd17-invariance
+    name: "派生点の剰余類の不変性"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd17-norm, elliptic-curve.bsd17-identity]
+  - id: elliptic-curve.bsd17-class
+    name: "Kolyvagin類"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd17-invariance, number-theory.iwa18-kummer, number-theory.gco2-five-term]
+  - id: elliptic-curve.bsd17-descent
+    name: "Kolyvagin類の降下"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd17-class, elliptic-curve.bsd17-invariance, number-theory.gco2-five-term]
+  - id: elliptic-curve.bsd17-local
+    name: "補助素点の横断局所条件"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd17-prime, number-theory.gco2-inflation-restriction]
+  - id: elliptic-curve.bsd17-local-result
+    name: "Kolyvagin類の局所制限"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd17-descent, elliptic-curve.bsd17-local, elliptic-curve.tate-good-reduction-unramified, number-theory.iwa18-kummer-exact]
