@@ -1,0 +1,48 @@
+chapter: MCR15
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR14]
+forward_references: []
+concepts:
+  - id: cryptography.preimage
+    name: "原像計算困難性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（原像計算困難性）"]
+    requires: [cryptography.inversion-game, cryptography.negligible-function]
+  - id: cryptography.second-preimage
+    name: "第二原像計算困難性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（第二原像計算困難性）"]
+    requires: [cryptography.negligible-function]
+  - id: cryptography.collision-resistant-hash
+    name: "耐衝突ハッシュ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（耐衝突ハッシュ）"]
+    requires: [cryptography.negligible-function]
+  - id: cryptography.hash-game-implications
+    name: "圧縮ハッシュのゲーム間の含意"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（圧縮ハッシュのゲーム間の含意）"]
+    requires: [cryptography.preimage, cryptography.second-preimage, cryptography.collision-resistant-hash]
+  - id: cryptography.hash-birthday-bound
+    name: "誕生日界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（誕生日界）"]
+    requires: [cryptography.lazy-sampling-equivalence]
+  - id: cryptography.merkle-damgard
+    name: "Merkle–Damgård構成"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Merkle–Damgård構成）"]
+    requires: []
+  - id: cryptography.merkle-damgard-collision-reduction
+    name: "Merkle–Damgård構成の耐衝突性帰着"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Merkle–Damgård構成の耐衝突性帰着）"]
+    requires: [cryptography.merkle-damgard, cryptography.collision-resistant-hash]
