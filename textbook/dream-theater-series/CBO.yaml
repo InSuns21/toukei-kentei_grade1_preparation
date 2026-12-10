@@ -5,7 +5,7 @@ plan: textbook/plans_progress/DREAM_THEATER_COBORDISM_THEORY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: CBO1, path: textbook/volumes/dream_thater/幾何系/CBO/CBO1, status: completed, title: "コボルディズム・向き・境界・積・同値関係" }
-  - { id: CBO2, path: textbook/volumes/dream_thater/幾何系/CBO/CBO2, status: planned, title: "相対ハンドル分解とホモトピー同値の条件" }
+  - { id: CBO2, path: textbook/volumes/dream_thater/幾何系/CBO/CBO2, status: completed, title: "相対ハンドル分解とホモトピー同値の条件" }
   - { id: CBO3, path: textbook/volumes/dream_thater/幾何系/CBO/CBO3, status: planned, title: "単連結h-cobordismの相対鎖複体・acyclic性" }
   - { id: CBO4, path: textbook/volumes/dream_thater/幾何系/CBO/CBO4, status: planned, title: "低指数ハンドルの消去・連結性の制御" }
   - { id: CBO5, path: textbook/volumes/dream_thater/幾何系/CBO/CBO5, status: planned, title: "交叉行列を単位行列へ：整数基本変形とhandle slide" }
