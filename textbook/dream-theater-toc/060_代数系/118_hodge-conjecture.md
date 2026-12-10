@@ -12,3 +12,4 @@
 9. [HCP9 混合Hodge構造：重み・開曲線の具体例](textbook/volumes/dream_thater/代数系/HCP/HCP9/index.md)
 10. [HCP10 Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界](textbook/volumes/dream_thater/代数系/HCP/HCP10/index.md)
 11. [HCP11 整数Hodge予想の反例・torsionと有理係数の違い](textbook/volumes/dream_thater/代数系/HCP/HCP11/index.md)
+12. [HCP12 次元4の中間次数・既知例・Tate予想／モチーフとの接点と未解決性](textbook/volumes/dream_thater/代数系/HCP/HCP12/index.md)
