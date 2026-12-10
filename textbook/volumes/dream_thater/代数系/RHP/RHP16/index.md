@@ -112,7 +112,7 @@ $$
 
 例として $G=\mathbb Z/6\mathbb Z$、$\Gamma=\{0,2,4\}$、$\Delta=\{0\}$ を $G(F),S(F)$ の代わりに使う。$N,H$ を自明、無限部分を $G$ として種関数 $\Phi(g)$ を $g=0$ のとき2、$g=1$ のとき1、その他0と置く。$P(g)=\Phi(g)+\Phi(g+2)+\Phi(g+4)$ は偶数類で2、奇数類で1となる。$\Gamma$ の左移動は和の添字を並べ替え、商上の関数になっている。有限模型なので絶対収束も成り立つ。
 
-$\Phi$ は $\Delta$ に関して左不変で、有限部分とその指標は自明である。種関数の無限部分を $W_0=\Phi$、列を恒等写像として実現できる。よって種関数の条件を満たし、三項の和で定義した級数は全点で絶対収束する。
+$\Phi$ は $\Delta$ に関して左不変で、有限部分とその指標は自明である。$V_\sigma=\mathbb C$ とし、無限部分の $W_0=\Phi$、$T(\xi)=\xi$（一点上の定数関数）と取る。$H,N$ が自明なので $W_0$ の同変条件と $T$ の移動条件は恒等式となり、$C_T=1$ とできる。よって種関数の条件を満たし、三項の和で定義した級数は全点で絶対収束する。
 <!-- definition-example-end -->
 
 ## 3. 展開を正当化する
@@ -242,7 +242,7 @@ $$
 {\operatorname{vol}(K_\ell\cap R_\ell)}.
 $$
 
-これは $K_\ell$ 上で商積分公式を使ったとき、各ファイバーの体積が分母になるからである。局所積分が絶対収束し、積分の台・不変性が両方の方向で成り立つ場合、内側を積分して $\nu_{j+2}$ 倍、外側を積分して $\nu_{j+1}$ 倍を得る。従って体積係数は $\kappa_j=\nu_{j+1}\nu_{j+2}>0$。局所核の基点移動の係数を $\mathrm{sc}_j,\mathrm{sc}_{j+1}$、ねじれ素点・レベル・残る局所核の係数を $c_Q,c_G,c_T$ とすると、T2 の全係数は
+これは $K_\ell$ 上で商積分公式を使ったとき、各ファイバーの体積が分母になるからである。局所積分が絶対収束し、積分の台・不変性が両方の方向で成り立つ場合、内側を積分して $\nu_{j+2}$ 倍、外側を積分して $\nu_{j+1}$ 倍を得る。従って体積係数は $\kappa_j=\nu_{j+1}\nu_{j+2}>0$。局所核の基点移動の係数を $\mathrm{sc}_j,\mathrm{sc}_{j+1}$、ねじれ素点・レベル・残る局所核の係数を $c_Q,c_G,c_T$ とすると（この節の $c_T$ は局所核の係数で、第2節の大文字 $C_T$ とは異なる）、T2 の全係数は
 
 $$
 c_V(j)=\kappa_j\,\mathrm{sc}_j\,\mathrm{sc}_{j+1}\,c_Q\,c_G\,c_T.
@@ -275,7 +275,7 @@ d_i&=c_V(j;s_i)c_K(j;s_i)c_K(j+1;s_i)
 \end{aligned}
 $$
 >
-> 二段局所積分の値が任意の無限素点データ $(a,a',P_1,P_2,y,w)$ に対して
+> 二段局所積分の値が任意の無限素点データ $(a,a',P_1,P_2,y,w)$（$a,a'$ は群方向のパラメータ、$P_1,P_2$ は二段の多項式ベクトル、$y$ は枠、$w$ は上段の表現ベクトル）に対して
 
 $$
 J_i=d_i\sum_{y'}a(y')A_i(y',\tau_{a'}w)
@@ -359,7 +359,7 @@ $$
 これは $k-1$ における上段の関係そのものとなる。$k=n,n-1,\ldots,0$ と繰り返すと $k=0$ で全ての $d$ が $b$ へ置き換わり、結論となる。
 <!-- proof-end -->
 
-例えば $m=4$ では $k=0,1$、階数は1から0へ移る。$d=(2,3)$、$b=(5,7)$、$c_P=11$ なら $c_{\mathrm{top}}=66,c_{\mathrm{bot}}=35$。一つの項の係数は移送の順に $2\cdot3\cdot11$（尾の係数）、$2\cdot7$（レベル2の係数）、$5\cdot7$（レベル0の係数）となる。
+例えば $m=4$ では $k=0,1$、下段から見た階数は1と0である。その直上の尾は形式的な上端であって、負の階数のBessel周期を定義するわけではない。$d=(2,3)$、$b=(5,7)$、$c_P=11$ なら $c_{\mathrm{top}}=66,c_{\mathrm{bot}}=35$。一つの項の係数は移送の順に $2\cdot3\cdot11$（尾の係数）、$2\cdot7$（レベル2の係数）、$5\cdot7$（レベル0の係数）となる。
 
 ### 正定値側の周期との比較
 
@@ -371,16 +371,16 @@ $$
 - D2：$F$ を表す上段の関数 $G_F$ について、$\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,\varphi),G_F)=\mathrm{perCol}_t(\varphi,F)$。
 - D3：$G_F$ を鎖に沿って持ち上げた値が $\mathcal R_F$ となる。
 - D4：基準の組 $\mu_0$ で、許された任意の行 $\mathcal R$ を鎖の持ち上げで表せる。対応する上段の関数を $G_{\mathcal R}$ とする。
-- D5：ここでは部分群の記号 $S$ と区別して、列空間上の線形全単射 $S$ がノルムを $r>0$ 倍し、共通の非零定数 $\varsigma$ で
+- D5：列空間上の線形全単射 $S_{\mathrm{col}}$ がノルムを $r>0$ 倍し、共通の非零定数 $\varsigma$ で
 
 $$
 \mathrm{tail}(\mathrm{up}_{n+1}\mathrm{col}_0(t,\varphi),G)
-=\varsigma\,\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,S\varphi),G).
+=\varsigma\,\mathrm{tail}(\mathrm{col}_m\mathrm{col}_0(t,S_{\mathrm{col}}\varphi),G).
 $$
 
 - D6：各組で $c_{\mathrm{top}}(t)\ne0$。
 
-$U_u=S^{-1}$ と置けば、$\|U_u\varphi\|=\|\varphi\|/r$。T1 と D6 によって次の $c(t)$ は非零である。
+$U_u=S_{\mathrm{col}}^{-1}$ と置く。$S_{\mathrm{col}}U_u\varphi=\varphi$ なので $\|\varphi\|=r\|U_u\varphi\|$、従って $\|U_u\varphi\|=\|\varphi\|/r$。T1 と D6 によって次の $c(t)$ は非零である。
 
 $$
 c(t)=\frac{c_{\mathrm{top}}(t)\varsigma}{c_{\mathrm{bot}}(t)}.
@@ -662,7 +662,14 @@ $d_1=3,d_2=2$、$A_1(y')=2y',A_2(y')=3y'$、$\alpha=(1,-1)$ とする。$a(1)=2,
 $K=\mathbb Q$、$Y_v=V_{u,v}=\mathbb C^2$、$\mathbf s(F)=\overline F$（成分ごと）、$\mathcal P_u\iota_u=\begin{pmatrix}1&2\\0&3\end{pmatrix}$、$R_z=\operatorname{diag}(i,-i)$、$\mathcal U_u=1$ とする。$\mathcal V$ を求め、$a_u=i$ とした内積表示の行列を $F^{\mathsf T}M\varphi$ の形で求めよ。$M$ が有理数行列か判定せよ。
 
 <!-- solution-start -->
-**詳細解答。** $\mathcal V(F)=\overline{R_z\overline F}=\operatorname{diag}(-i,i)F$。各対角成分の絶対値が1なのでユニタリである。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$。従って
+**詳細解答。** [条件付きBesselId](#thm-rhp16-bessel-id) の証明で定めた $\mathcal V=\mathbf s^{-1}R_z\mathbf s$ を標準基底の列ベクトル $F=(F_1,F_2)^{\mathsf T}$ に適用する。$\mathbf s^{-1}$ も成分共役なので
+
+$$
+\mathcal V(F)=\overline{R_z\overline F}
+=(-iF_1,iF_2)^{\mathsf T}.
+$$
+
+従って標準基底での行列は $\operatorname{diag}(-i,i)$ であり、$\|\mathcal VF\|^2=|F_1|^2+|F_2|^2=\|F\|^2$。各対角成分が非零なので全射でもあり、ユニタリである。ここで上付き $\mathsf T$ は共役を含まない転置であり、第一変数に反線形な内積では共役転置を使う。$\mathbf s(\mathcal VF)=R_z\overline F$ なのでその共役転置は $F^{\mathsf T}\operatorname{diag}(-i,i)$ になる。これを内積表示に代入すると
 
 $$
 M=i\operatorname{diag}(-i,i)
