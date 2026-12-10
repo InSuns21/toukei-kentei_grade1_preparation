@@ -49,3 +49,13 @@ concepts:
     kind: corollary
     introduction: formal
     requires: [rh-proof-study.trimmed-eigenprojection-defect, rh-proof-study.normalized-local-sums]
+  - id: rh-proof-study.grouped-congruence-bound
+    name: "集合別合同指数と局所比較"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.eigensystem-congruence-ideal, rh-proof-study.relation-matrix-torsion-length]
+  - id: rh-proof-study.congruence-fiber-descent
+    name: "合同イデアルの繊維比較"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.eigensystem-congruence-ideal]
