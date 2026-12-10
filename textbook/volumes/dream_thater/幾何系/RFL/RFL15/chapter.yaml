@@ -1,0 +1,24 @@
+id: RFL15
+title: "Ricci soliton・自己相似解・丸い球と円柱"
+volume: foundations
+status: supplementary
+prerequisites: [RFL1, RFL5, RFL14]
+official_scope: []
+learning_objectives:
+  - Ricci soliton 方程式と勾配 Ricci soliton 方程式を区別して導出できる
+  - スケールと引き戻しを組み合わせ自己相似解を構成し逆方向を証明できる
+  - 完備ベクトル場の条件と倍率の正値時間領域を確認できる
+  - Gaussian 型・丸球面・円柱のソリトンを全方向のテンソル方程式から計算できる
+  - 跡の恒等式の必要性と十分性の違いを説明できる
+definitions:
+  - { id: RFL15-DEF-01, name: "Ricci soliton" }
+  - { id: RFL15-DEF-02, name: "勾配 Ricci soliton" }
+theorems:
+  - { id: RFL15-PROP-01, name: "勾配ソリトンの跡の恒等式" }
+  - { id: RFL15-THM-01, name: "ソリトン方程式と自己相似解" }
+canonical_examples: [Gaussian 型, 丸球面, 丸円柱, 負曲率 Einstein 計量]
+problem_patterns: [RFL15-A01, RFL15-A02, RFL15-A03, RFL15-A04, RFL15-B01, RFL15-B02, RFL15-B03, RFL15-B04, RFL15-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
