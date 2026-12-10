@@ -27,7 +27,7 @@ chapters:
     title: "一方向関数とhard-core bit"
   - id: MCR6
     path: textbook/volumes/dream_thater/計算系/MCR/MCR6
-    status: planned
+    status: completed
     title: "擬似乱数生成器"
   - id: MCR7
     path: textbook/volumes/dream_thater/計算系/MCR/MCR7
