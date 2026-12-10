@@ -13,7 +13,7 @@ concepts:
     name: "固有射影の合同欠陥"
     kind: definition
     introduction: formal
-    requires: [rh-proof-study.eigenprojection-splitting, rh-proof-study.finite-index-local-length]
+    requires: [rh-proof-study.eigenprojection-splitting, rh-proof-study.finite-index-local-length, algebra.pid-submodule-free]
   - id: rh-proof-study.eigenprojection-quotient
     name: "射影商の表示と対称性"
     kind: proposition
@@ -33,7 +33,7 @@ concepts:
     name: "関係行列の小行列式と捩れ長さ"
     kind: lemma
     introduction: formal
-    requires: [rh-proof-study.colength-layers]
+    requires: [algebra.smith-normal-form-theorem, algebra.determinantal-ideal-invariance, algebra.module-cokernel]
   - id: rh-proof-study.determinant-congruence-fitting-bound
     name: "行列式による合同指数の Fitting 評価"
     kind: theorem
