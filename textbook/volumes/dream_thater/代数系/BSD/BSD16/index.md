@@ -2,7 +2,7 @@
 
 ## 1. 中心導関数を点の高さに変換する
 
-[BSD14](../BSD14/index.md) では虚二次体上の点を構成し、[BSD15](../BSD15/index.md) では虚二次体上のL関数を二つの有理数体上のL関数に分解しました。これだけでは、解析側の非零性と算術側の点の無限位数性を結ぶことはできません。Gross–Zagier公式は、この二つの量の間に正の比例定数を与えます。本講では公式そのものを引用し、規格化の変換とその帰結を証明します。
+[BSD14](../BSD14/index.md) では虚二次体上の点を構成し、[BSD15](../BSD15/index.md) では虚二次体上のL関数を二つの有理数体上のL関数に分解しました。これだけでは、解析側の非零性と算術側の点の無限位数性を結ぶことはできません。ここで欲しいのは、この二つの量の間に正の比例定数を与える公式です。本講では公式そのものを引用し、規格化の変換とその帰結を証明します。
 
 $E/\mathbb Q$ を導手 $N$ の楕円曲線とし、対応する重さ2の正規化newformを $f$ とします。ここでは [最適商の存在](../BSD12/index.md#thm-bsd12-optimal-quotient) により得る最適曲線と、基点付き写像 $\phi:X_0(N)\to E$ を固定します。$\phi(\infty)=O$ です。[最適写像のManin定数](../BSD12/index.md#def-bsd12-manin) の規約に従い、Néron微分 $\omega$ の符号を選んで
 
@@ -54,7 +54,7 @@ $$
 A_E=\frac{i}{2}\int_{E(\mathbb C)}\omega\wedge\bar\omega
 $$
 
-と書きます。原論文の周期積分は $\int_{E(\mathbb C)}i\omega\wedge\bar\omega=2A_E$ です。局所座標 $z=x+iy$ で $\omega=g(z)dz$ なら $dz\wedge d\bar z=-2i\,dx\wedge dy$ なので、面積は $|g|^2dx\,dy$ の積分です。$E(\mathbb C)$ はコンパクトで、$\omega$ は零でないため $0<A_E<\infty$ です。
+と書きます。原論文が用いる複素周期面積の2倍は $\int_{E(\mathbb C)}i\omega\wedge\bar\omega=2A_E$ です。局所座標 $z=x+iy$ で $\omega=g(z)dz$ なら $dz\wedge d\bar z=-2i\,dx\wedge dy$ なので、面積は $|g|^2dx\,dy$ の積分です。$E(\mathbb C)$ はコンパクトで、$\omega$ は零でないため $0<A_E<\infty$ です。
 
 ## 3. Gross–Zagier公式と係数の確認
 
@@ -73,7 +73,7 @@ L'(E/K,1)=\frac{2A_E}{c_M^2u^2\sqrt{|D|}}H_K(P_K).
 $$
 <!-- formal-statement-end -->
 
-引用元は Gross–Zagier [1] 第V章 §2 定理 (2.1), p.311 です。原論文は $P_K$ を全共役の和として取り、第V章 §2, p.310 で周期積分と写像次数を比較しています。Cai–Shu–Tian [3] 定理1.1 の $c=1$、自明指標、全導手素数分裂の場合とも対応します。ここで論文[3] の $c$ は環類の導手であり、$c_M$ とは別物です。原論文の証明ではHecke作用を使った高さの母関数とRankin型L関数の導関数を比較します。本講はその高度な比較を外部入力とし、以下の係数変換・非零判定を自力で導きます。
+引用元は Gross–Zagier [1] 第V章 §2 定理 (2.1), p.311 です。原論文は $P_K$ を全共役の和として取り、第V章 §2, p.310 で複素周期面積の2倍と写像次数を比較しています。Cai–Shu–Tian [3] 定理1.1 の $c=1$、自明指標、全導手素数分裂の場合とも対応します。ここで論文[3] の $c$ は環類の導手であり、$c_M$ とは別物です。原論文の証明ではHecke作用を使った高さの母関数とRankin型L関数の導関数を比較します。本講はその高度な比較を外部入力とし、以下の係数変換・非零判定を自力で導きます。
 
 [引き戻し微分による次数の面積公式](../BSD12/index.md#thm-bsd12-degree-area) を使うと、周期の代わりにモジュラー形式の積分で係数を計算できます。基本領域 $\mathcal F$ 上で
 
@@ -302,7 +302,23 @@ $w=+1$ で $L(E,1)=2$、$L_d'(1)=3$ と仮定する。Heegner仮定とGross–Za
 <!-- solution-start -->
 ### 詳細解答
 
-[二次体上の中心導関数と零点の位数](../BSD15/index.md#thm-bsd15-central-derivative) から $w_d=-1$、$L_d(1)=0$。積の微分の残る項は $L(E,1)L_d'(1)=2\cdot3=6$。[無限位数判定](#thm-bsd16-nontorsion) より $P_K$ は無限位数。[Heegnerトレースの和差と無限位数](../BSD14/index.md#prop-bsd14-sign-projection) より $R=P_K-\iota P_K$ が無限位数で $\iota R=-R$。第6節の同型 $(x,y)\mapsto(Dx,D\sqrt D\,y)$ で $R$ は捻り $E^{(D)}(\mathbb Q)$ の無限位数点へ移る。元の曲線の階数0まではこの議論からは従わない。
+[二次体上の中心導関数と零点の位数](../BSD15/index.md#thm-bsd15-central-derivative) から $w_d=-1$、$L_d(1)=0$。積の微分の残る項は
+
+$$
+L(E,1)L_d'(1)=2\cdot3=6.
+$$
+
+[無限位数判定](#thm-bsd16-nontorsion) より $P_K$ は無限位数。
+
+[Heegnerトレースの和差と無限位数](../BSD14/index.md#prop-bsd14-sign-projection) より $R=P_K-\iota P_K$ が無限位数で $\iota R=-R$。
+
+第6節の同型
+
+$$
+(x,y)\mapsto(Dx,D\sqrt D\,y)
+$$
+
+で $R$ は捻り $E^{(D)}(\mathbb Q)$ の無限位数点へ移る。元の曲線の階数0まではこの議論からは従わない。
 <!-- solution-end -->
 
 <a id="bsd16-b3"></a>
@@ -365,7 +381,17 @@ $$
 
 [Gross–Zagier係数の変換](#thm-bsd16-normalization) より $6=H(P_K)$。
 
-$\iota^2=1$ なので $\iota S=\iota P_K+P_K=S$。固定体は $\mathbb Q$ であり $S$ は有理点である。[Heegnerトレースの複素共役公式](../BSD14/index.md#thm-bsd14-trace-sign) で $w=-1$ を代入すれば $S=2P_K+h_1T$、ここで $T$ は有限位数のカスプ像。$kT=O$ となる正整数 $k$ を選ぶと $kS=2kP_K$ である。[数体上の正規高さの性質](../BSD14/index.md#thm-bsd14-height-extension) の二次性により
+$\iota^2=1$ なので $\iota S=\iota P_K+P_K=S$。固定体は $\mathbb Q$ であり $S$ は有理点である。
+
+[Heegnerトレースの複素共役公式](../BSD14/index.md#thm-bsd14-trace-sign) で $w=-1$ を代入すれば
+
+$$
+S=2P_K+h_1T.
+$$
+
+ここで $T$ は有限位数のカスプ像。$kT=O$ となる正整数 $k$ を選ぶと $kS=2kP_K$ である。
+
+[数体上の正規高さの性質](../BSD14/index.md#thm-bsd14-height-extension) の二次性により
 
 $$
 k^2H(S)=H(kS)=H(2kP_K)=4k^2\cdot6.
