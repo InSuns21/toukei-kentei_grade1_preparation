@@ -55,7 +55,9 @@ p\left(\frac{\ell+1}{p}D_my_n-\frac{a_\ell}{p}D_my_m\right)
 $$
 
 なので $pE(H_n)$ に入ります。
+
 環類体のGalois群は可換で、$D_m$ の $E(H_m)$ への作用は制限で与えられます。
+
 全ての導手因子に同じ計算を行い、[派生点の剰余類の不変性](../BSD17/index.md#thm-bsd17-invariance) に従って $G_n=\operatorname{Gal}(H_n/K)$ の $\Gamma_n=\operatorname{Gal}(H_n/H_1)$ に関する剰余類代表集合 $R_n$ を取り、
 
 $$
@@ -63,7 +65,9 @@ P_n=\sum_{s\in R_n}sD_ny_n
 $$
 
 を作ります。$G_n$ が固定するのは点そのものではなく $[P_n]\in E(H_n)/pE(H_n)$ です。
+
 さらに $E(H_n)[p]=0$ と仮定して [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使うと $\kappa_n\in H^1(K,E[p])$ を得ます。
+
 ここで $H^1$ は連続Galoisコホモロジー、$\delta=\delta_p$ は [Kummer写像](../../IWA/IWA18/index.md#def-iwa18-kummer) で、点の剰余類を一次類へ送ります。以下では点 $P$ に対する $\delta([P])$ を $\delta(P)$ とも略記します。
 $\kappa_1=\delta([P_K])$ です。
 
@@ -74,9 +78,10 @@ $\kappa_1=\delta([P_K])$ です。
 ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。
 
 以下の位数比較は引用する算術定理の設定で用います。ここでは $p\ge5$ とし、$E[p]$ の基底で表した [Galois表現](../BSD8/index.md#def-bsd8-galois-representation) が $\operatorname{GL}_2(\mathbb F_p)$ へ全射である場合に限定して、Grossの法 $p$ の比較を用います。
+
 $P_m$ は上で作った導手 $m$ の派生点です。
-補助素点 $v$ が $H_m/K$ で完全分裂するため、
-その上の素点を一つ選ぶと完備化は $K_v$ に一致し、$P_m$ を $E(K_v)$ の点と見なせます。
+
+補助素点 $v$ が $H_m/K$ で完全分裂するため、その上の素点を一つ選ぶと完備化は $K_v$ に一致し、$P_m$ を $E(K_v)$ の点と見なせます。
 
 $\operatorname{loc}_v$ は大域類を完備化 $K_v$ へ制限する写像です。$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
 
@@ -90,7 +95,9 @@ $$
 ## 3. 局所直交性で大域クラスを検出する
 
 有限次元のベクトル空間の間の完全な双線形ペアリングでは、どちらの側からも相手の双対空間への写像が同型になります。
+
 有限の離散連続Galois加群 $M$（$pM=0$）に対し、[Cartier双対](../../GCO/GCO5/index.md#def-gco5-cartier-dual) を $M^*=\operatorname{Hom}(M,\mu_p)$ と書きます。
+
 ここで $\mu_p$ は1の $p$ 乗根の群で、双対の作用は元と値の双方のGalois作用から定まります。
 [局所Tate双対性](../../GCO/GCO5/index.md#thm-gco5-local-duality) の値は $\mathbb Q/\mathbb Z$ に入ります。双加法性と $pM=0$ により $p$ 倍で消えるので、
 
@@ -147,8 +154,11 @@ B((a,0),(u,v))=au=0\quad(\forall a\in\mathbb F_5).
 $$
 
 $a=1$ を代入すれば $u=0$ が必要であり、逆に $u=0$ なら任意の $a$ に対して零です。
+
 従って $U^\perp=\mathbb F_5(0,1)$ です。
+
 局所化がそれぞれ $(a,0),(0,b)$ ならペアリングは零です。
+
 一つの素点だけ後者が $(2,0)$ なら値は $2a$ となり、大域和の零から $2a=0$、逆元 $3$ を掛けて $a=0$ が従います。
 
 この例は実際の局所コホモロジーを置き換えたものではなく、制約の線形代数を抽出したモデルです。実際の局所比較では大域類を検出する補助素点をČebotarev密度定理で選び、条件を変更するたびに [Selmer構造の比較完全列](../../GCO/GCO7/index.md#thm-gco7-comparison) を適用します。任意の類を一つの素点で必ず検出できるという仮定を勝手に追加してはいけません。Galois表現の像・局所条件・複数の導手の比較がこの選択を支えます。
@@ -166,8 +176,11 @@ A\simeq\mathbb Z^r\oplus F,\qquad F=E(K)_{\rm tors}
 $$
 
 で $r$ は自由部分の階数、$F$ は有限位数点の有限群です。
+
 $B[p^n]$ は可換群 $B$ の $p^n$ 倍写像の核、$\#B$ は有限群の位数（元の数）を表します。
+
 $S_n$ は有限です。実際、良還元で剰余標数が $p$ と異なる素点では局所Kummer像は非分岐部分群に一致します（[Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の証明(1)の $p$ 分点の構成を $p^n$ 分点に置き換えればよい；Jetchev, Proposition 3.1）。
+
 従って $p$ の上の素点、悪還元素点、無限素点を含む有限集合について [有限SのPoitou–Tate九項完全列](../../GCO/GCO6/index.md#thm-gco6-poitou-tate) の有限大域一次群に入ります。この議論は一般の数体上の曲線にも適用できます。
 
 <a id="thm-bsd18-dimension"></a>
@@ -212,12 +225,16 @@ $$
 
 ### 適用例
 
-$p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\infty]=0$ です。逆に $\dim S_1=2$ なら、$r=2,t=0,X[p]=0$ と $r=1,t=0,\dim X[p]=1$ の区別がこの等式だけではできません（これは次元等式単独の可能性の比較であり、曲線の実在を主張しません）。
+$p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\infty]=0$ です。
+
+逆に $\dim S_1=2$ なら、$r=2,t=0,X[p]=0$ と $r=1,t=0,\dim X[p]=1$ の区別がこの等式だけではできません（これは次元等式単独の可能性の比較であり、曲線の実在を主張しません）。
 
 ## 5. Kolyvaginの算術的入力
 
 まず、非零の基本Heegner点のKummer類から一段のSelmer群を制御する具体的な版を引用します。
+
 $\rho_{E,p}$ は [Galois表現](../BSD8/index.md#def-bsd8-galois-representation) の法 $p$ 版で、絶対Galois群 $G_{\mathbb Q}$ の $E[p]$ 上の作用を表します。
+
 $E[p]$ の $\mathbb F_p$ 基底を一つ選んで作用を行列にすれば $\operatorname{GL}_2(\mathbb F_p)$ への準同型となります。全射性とはすべての可逆行列が作用として実現されることです。
 
 <a id="thm-bsd18-modp"></a>
@@ -242,7 +259,9 @@ $$
 出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
 
 例えば自由アーベル群 $E(K)/E(K)_{\rm tors}\simeq\mathbb Z^r$ の基底を選び、$P_K$ の像の整数座標を $(b_1,\ldots,b_r)$ とします（無限位数なら少なくとも一つ非零）。
+
 $P_K=pQ$ なら各 $b_i$ は $p$ の倍数です。
+
 従って $g=\gcd(b_1,\ldots,b_r)>0$ に対して $p\nmid g$ なら $P_K$ の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
 
 一段の制御が適用できない素数を含む結果として、古典的な全素数版を独立に引用します。
