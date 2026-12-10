@@ -2,7 +2,22 @@
 
 ## 1. 曲率が抑えられていれば何が続くか
 
-[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) $g(t)$ を連結な閉（コンパクトかつ境界のない）$n$ 次元多様体 $M$（$n\ge2$）上で考えます。時間区間は $[0,T)$、$0<T<\infty$ とします。各時刻の曲率テンソルを $\mathrm{Rm}$、その計量ノルムを $q(x,t)=|\mathrm{Rm}(x,t)|_{g(t)}$ とし、
+[非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) $g(t)$ を連結な閉（コンパクトかつ境界のない）$n$ 次元多様体 $M$（$n\ge2$）上で考えます。時間区間は $[0,T)$、$0<T<\infty$ とします。
+
+各時刻の曲率テンソルを $\mathrm{Rm}$ とします。[曲率の発展式](../RFL3/index.md#thm-rfl3-moving-curvature) と同じく、その時刻の点 $x$ で正規直交基底 $(e_i)_{i=1}^n$ を取ったときの成分は
+
+$$
+\mathrm{Rm}_{ijkl}=g(R(e_i,e_j)e_l,e_k)
+$$
+
+です（$R$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature)）。添字は $1,\ldots,n$ を走り、固定座標では上下に繰り返す添字を縮約します。曲率ノルムは作用素行列のノルムではなく、この4共変テンソルの全成分の二乗和の平方根です。
+
+$$
+q(x,t)=|\mathrm{Rm}(x,t)|_{g(t)}
+=\left(\sum_{i,j,k,l=1}^n\mathrm{Rm}_{ijkl}^2\right)^{1/2}.
+$$
+
+これを用いて
 
 $$
 Q(t)=\max_{x\in M}q(x,t)
@@ -10,7 +25,7 @@ $$
 
 と置きます。最大値はコンパクト性により存在し、$Q$ は連続です。実際、任意のコンパクト時間区間では $q$ が一様連続なので、二時刻の最大値の差は $\max_x|q(x,t)-q(x,s)|$ 以下です。
 
-前講の [Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) は、曲率の上界から正時刻以降の全階数の共変微分を抑えます。今回は計量自体を時刻 $T$ で復元し、その計量からもう一度フローを始められることを示します。単に計量成分が収束するだけでは、短時間存在に必要な滑らかな正定値計量は得られません。
+前講の [Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) は、曲率の上界から正時刻以降の全階数の共変微分を抑えます。今回は計量自体を時刻 $T$ で復元し、その計量からもう一度フローを始められることを示します。単に計量成分が収束するだけでは、短時間存在に必要な滑らかな正定値計量は得られません。[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) の正定値性と、空間微分が全階数で収束することの両方が必要です。以下、連結性を仮定して記述しますが、閉多様体が非連結の場合も連結成分は有限個なので、成分ごとに完備性・導関数評価・短時間存在を適用できます。
 
 <a id="thm-rfl13-extension"></a>
 
@@ -36,7 +51,23 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$t_0=T/2$ とし、$b=g(t_0)$、$D=\nabla^b$ と置きます。各時刻の正規直交基底では $\mathrm{Ric}_{ij}=\sum_a\mathrm{Rm}_{aiaj}$（符号は既習の曲率規約）なので [Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から $|\mathrm{Ric}|^2\le n|\mathrm{Rm}|^2$ です。従って固定した非零接ベクトル $v$ について
+$t_0=T/2$ とし、$b=g(t_0)$、$D=\nabla^b$ と置きます。$\nabla=\nabla^{g(t)}$ は各時刻の [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) です。各時刻の正規直交基底で [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を上の添字順で書けば $\mathrm{Ric}_{ij}=\sum_a\mathrm{Rm}_{aiaj}$ となります。[Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) から
+
+$$
+|\mathrm{Ric}|^2
+=\sum_{i,j}\left(\sum_a\mathrm{Rm}_{aiaj}\right)^2
+\le n\sum_{i,j,a}\mathrm{Rm}_{aiaj}^2
+\le n|\mathrm{Rm}|^2.
+$$
+
+点 $x$ と非零接ベクトル $v\in T_xM$ を固定します。$\partial_t$ は空間点と時間に依存しない座標基底を固定する時間微分です。[Ricci フローの方程式](../RFL1/index.md#def-rfl1-ricci-flow) により時間だけの正の実数値関数 $f(t)=g(t)_x(v,v)$ は
+
+$$
+f'(t)=\frac{df}{dt}=(\partial_tg)_x(v,v)
+=-2\mathrm{Ric}_x(v,v)
+$$
+
+を満たします。正規直交基底での Cauchy–Schwarz により $|\mathrm{Ric}(v,v)|\le|\mathrm{Ric}|\,|v|_g^2$ で、$|v|_g^2=f(t)>0$ です。従って
 
 $$
 -2\sqrt n K\le
@@ -65,7 +96,15 @@ $$
 \le C_{n,j}K(1/t_0+K)^{j/2}.
 $$
 
-$A=\nabla^{g(t)}-D$ と置きます。接続は個別にはテンソルではありませんが、差では Leibniz 則の関数微分項が消えるため $A(X,Y)=\nabla_XY-D_XY$ は $(1,2)$ 型テンソルです。$A(t_0)=0$ です。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
+$A=\nabla^{g(t)}-D$ と置きます。[二つの接続の差はテンソル場](../../GEO/GEO13/index.md#prop-geo13-connection-difference) なので
+
+$$
+A(X,Y)=\nabla_XY-D_XY
+$$
+
+は $(1,2)$ 型テンソルです。固定座標で $A^k_{ij}$ は $A(\partial_i,\partial_j)$ の第 $k$ 成分、$g^{ka}$ は逆計量の成分です。
+
+$A(t_0)=0$ です。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
 
 $$
 \partial_t A^k_{ij}
@@ -75,7 +114,7 @@ $$
 
 右辺を $B=\partial_t A$ と書きます。$\nabla g^{-1}=0$、Ricci が曲率の縮約であることから $\nabla^j B$ は $\nabla^{j+1}\mathrm{Rm}$ の縮約であり、全ての $j\ge0$ で $b$ ノルムの一様上界を持ちます。
 
-固定接続への変換を明示します。任意のテンソル $S$ に対し $DS=\nabla S+A*S$ と略記します。例えば共変2テンソルでは
+固定接続への変換を明示します。任意のテンソル $S$ に対し $DS=\nabla S+A*S$ と略記します。ここで $D_i$ と $\nabla_i$ は同じ座標方向 $\partial_i=\partial/\partial x^i$ の共変微分です。[テンソル場の共変微分の座標表示](../../GEO/GEO13/index.md#prop-geo13-tensor-coordinate) に接続係数の差 $A$ を代入すると、例えば共変2テンソルでは
 
 $$
 (D_i S)_{jk}=(\nabla_i S)_{jk}
@@ -84,7 +123,15 @@ $$
 
 反変添字では差の符号が逆になります。以下の $*$ は添字の置換・縮約の有限線形結合を表し、固定された階数でノルムは積の定数倍以下です。
 
-まず $B$ の一様上界を時間積分して $A$ の上界を得ます。整数 $m\ge1$ とし、$D^i A$ が $0\le i<m$ で一様有界と仮定します。$D^m B$ は $\nabla^j B$ と $D^i A$（$j\le m,\ i\le m-1$）の有限個の積の和です。これを確かめるには $DB=\nabla B+A*B$ から出発し、各積に $D$ を作用させます。$\nabla^j B$ を微分したときは
+まず $B$ の一様上界を時間積分して $A$ の上界を得ます。整数 $m\ge1$ とし、$D^i A$ が $0\le i<m$ で一様有界と仮定します。
+
+$D^m B$ は $\nabla^j B$ と $D^i A$（$j\le m,\ i\le m-1$）の有限個の積の和です。これを確かめるには
+
+$$
+DB=\nabla B+A*B
+$$
+
+から出発し、各積に $D$ を作用させます。$\nabla^j B$ を微分したときは
 
 $$
 D(\nabla^j B)=\nabla^{j+1}B+A*\nabla^j B
@@ -135,20 +182,34 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$u=q^2$ とします。[曲率と一次導関数の発展不等式](../RFL11/index.md#prop-rfl11-norm-evolution) より
+$u(x,t)=q(x,t)^2$ とします。$\Delta$ は各時刻の計量による空間 Laplace 作用素（関数の二階共変微分の縮約）です。[曲率と一次導関数の発展不等式](../RFL11/index.md#prop-rfl11-norm-evolution) より
 
 $$
 (\partial_t-\Delta)u\le C_nu^{3/2}.
 $$
 
-任意の時刻 $a<T$ を固定し、$\epsilon>0$ に対し $y(a)=Q(a)+\epsilon$、$y'=(C_n+\epsilon)y^2/2$ を満たす正の関数 $y$ を取ります。
+任意の時刻 $0\le a<T$ を固定します。$\epsilon>0$ に対し、比較用の時間だけの実数値関数 $y(t)$ を次の常微分方程式で定めます。
+
+$$
+y(a)=Q(a)+\epsilon,\qquad
+y'(t)=\frac{dy}{dt}=\frac{C_n+\epsilon}{2}y(t)^2.
+$$
+
+初期値は正なので、正値を保つ区間で連鎖律を使えば
+
+$$
+\frac{d}{dt}\left(-\frac1{y(t)}\right)
+=\frac{y'(t)}{y(t)^2}=\frac{C_n+\epsilon}{2}.
+$$
+
+時刻 $a$ から積分し、逆数を取ると次の正値解を得ます。
 
 $$
 y(t)=\frac{Q(a)+\epsilon}
 {1-(C_n+\epsilon)(Q(a)+\epsilon)(t-a)/2}.
 $$
 
-分母が正である区間で $(y^2)'=(C_n+\epsilon)y^3$ です。初期には $u-y^2<0$。もし最初に0となる点があれば、閉多様体での最大点において $\partial_t(u-y^2)\ge0$、$\Delta(u-y^2)\le0$ ですが、そこで
+分母が正である区間で $(y^2)'=2yy'=(C_n+\epsilon)y^3$ です。$y$ は空間変数に依存しないので $\Delta(y^2)=0$ です。初期には $u(x,a)\le Q(a)^2<y(a)^2$。もし最初に0となる点があれば、閉多様体での最大点において $\partial_t(u-y^2)\ge0$、$\Delta(u-y^2)\le0$ ですが、そこで
 
 $$
 (\partial_t-\Delta)(u-y^2)
@@ -182,7 +243,25 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rfl13-singularity-type -->
-**定義の確認**：単位丸球面 $S^n$ の標準計量を $h$ とします。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により $g(t)=(1-2(n-1)t)h$、$T=1/(2(n-1))$ です。定曲率 $\kappa$ の曲率テンソルは、正規直交基底で各順序付きの異なる添字 $i,j$ に対し絶対値 $|\kappa|$ の二成分を持ち、それ以外は0です。従って二乗和は $2n(n-1)\kappa^2$ です。従って
+**定義の確認**：単位丸球面 $S^n$（$n\ge2$）の標準計量を $h$ とします。これは閉多様体で断面曲率1を持ち、[定断面曲率空間の Ricci 曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\mathrm{Ric}(h)=(n-1)h$ です。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) により
+
+$$
+g(t)=c(t)h,\qquad c(t)=1-2(n-1)t,\qquad T=\frac1{2(n-1)}
+$$
+
+は $0\le t<T$ で滑らかな正定値計量の Ricci フローです。型を判定するには断面曲率だけでなく、定義に現れる4共変テンソルのノルム $Q$ が必要です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $g(t)$ の断面曲率は $\kappa=1/c(t)$。その時刻の正規直交基底で [定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) を本講の添字順に書くと
+
+$$
+\mathrm{Rm}_{ijkl}=\kappa(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk}).
+$$
+
+ここで $\delta_{ij}$ は $i=j$ なら1、それ以外は0です。$i=j$ の項は打ち消し合い、$i\ne j$ なら $(k,l)=(i,j),(j,i)$ の二成分だけがそれぞれ $\kappa,-\kappa$ です。順序付きの $(i,j)$ は $n(n-1)$ 通りなので
+
+$$
+q(x,t)^2=2n(n-1)\kappa^2.
+$$
+
+全点で同じ値であり $c(t)=2(n-1)(T-t)$ なので
 
 $$
 Q(t)=\frac{\sqrt{2n(n-1)}}{2(n-1)(T-t)}.
@@ -237,7 +316,20 @@ $$
 
 コンパクトな $M\times[a,b]$ で最大点は存在し、$H>0$ なので $\tau>a$、$P>0$、$H=(\tau-a)P$ です。最大性から $(t-a)q(x,t)\le H$。指定の区間では $t-a\ge(\tau-a)/2>0$ なので $q(x,t)\le2H/(\tau-a)=2P$ です。
 
-[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) により $\widehat g$ は Ricci フローで、曲率ノルムは $P^{-1}q(x,\tau+s/P)$ です。$s=P(t-\tau)$ と置けば左端は $-P(\tau-a)/2=-H/2$ です。時刻0の基点で $P^{-1}P=1$、全区間で $P^{-1}q\le2$ となります。
+[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) により $\widehat g$ は Ricci フローです。固定時刻で [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) の $c=P$、$m=0$ を使うと、曲率ノルムは
+
+$$
+|\mathrm{Rm}(\widehat g(s))|_{\widehat g(s)}
+=P^{-1}q(x,\tau+s/P)
+$$
+
+です。$s=P(t-\tau)$ と置けば左端は
+
+$$
+-\frac{P(\tau-a)}2=-\frac H2.
+$$
+
+時刻0の基点で $P^{-1}P=1$、全区間で $P^{-1}q\le2$ となります。
 <!-- proof-end -->
 
 例えば $\tau-a=3$、$P=10$ なら後方の元の時間幅は $3/2$、拡大後は15です。元の曲率上界20は拡大後に2になります。
@@ -265,7 +357,22 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から $H_i=\max_{M\times[0,b_i]}tq(x,t)\ge b_i Q(b_i)\to\infty$ です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば $P_i=H_i/\tau_i\ge H_i/T\to\infty$ です。任意の $\eta>0$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。命題より $L_i=H_i/2$ と取れば $[-L_i,0]$ で曲率ノルムは2以下です。
+$b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) から
+
+$$
+H_i=\max_{M\times[0,b_i]}tq(x,t)
+\ge b_i Q(b_i)\to\infty
+$$
+
+です。[後方時間区間の点選択](#prop-rfl13-point-picking) の最大点を選べば
+
+$$
+P_i=H_i/\tau_i\ge H_i/T\to\infty.
+$$
+
+任意の $0<\eta<T$ に対し $M\times[0,T-\eta]$ では曲率は有界なので $\tau_i\to T$ が従います。$\tau_i<T$ なので必要なら単調増加の部分列を取れます。
+
+命題より $L_i=H_i/2$ と取れば $[-L_i,0]$ で曲率ノルムは2以下です。
 <!-- proof-end -->
 
 ## 5. Type II では前方にも長い時間を確保できる
@@ -310,7 +417,7 @@ H_i\ge w_i(t_i)Q(t_i)
 =\tfrac12(T-t_i)Q(t_i)\to\infty.
 $$
 
-最大点 $(p_i,\tau_i)$ を取り、$P_i=q(p_i,\tau_i)$、$d_i=w_i(\tau_i)>0$ とします。$H_i=d_i P_i$、$d_i\le T$ より $P_i\ge H_i/T\to\infty$。先ほどと同じコンパクト性で $\tau_i\to T$ です。
+最大点 $(p_i,\tau_i)$ を取り、$P_i=q(p_i,\tau_i)$、$d_i=w_i(\tau_i)>0$ とします。$H_i=d_i P_i$、$d_i\le T$ より $P_i\ge H_i/T\to\infty$。任意の $0<\eta<T$ について $M\times[0,T-\eta]$ 上の $q$ は有界です。$P_i=q(p_i,\tau_i)\to\infty$ なので $\tau_i\le T-\eta$ となる添字は有限個であり、$\tau_i\to T$ です。
 
 $|t-\tau_i|\le d_i/2$ なら、$\tau_i$ から両端までの距離はともに $d_i$ 以上なので $t\in[0,b_i]$ かつ $w_i(t)\ge d_i/2$ です。最大性から
 
@@ -318,7 +425,7 @@ $$
 q(x,t)\le H_i/w_i(t)\le2P_i.
 $$
 
-[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) で $s=P_i(t-\tau_i)$ とすれば $|s|\le P_i d_i/2=H_i/2$ で曲率ノルムは2以下になります。$L_i=H_i/2$ と取れば主張が成立します。
+[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) で $s=P_i(t-\tau_i)$ とすれば $|s|\le P_i d_i/2=H_i/2$ で曲率ノルムは2以下になります。時刻 $s=0$、点 $p_i$ での曲率ノルムは $P_i^{-1}q(p_i,\tau_i)=1$ です。$L_i=H_i/2\to\infty$ と取れば主張が成立します。
 <!-- proof-end -->
 
 一方 Type I では $P_i(T-\tau_i)\le C$ なので、尺度を基点の曲率 $P_i$ とすると前方に無限の長さを確保することはできません。
@@ -335,7 +442,25 @@ $$
 Ricci フローが区間 $[t,t+1/4]$ に存在し、その全時刻・全点で任意の接ベクトル $v\ne0$ に対し $|\mathrm{Ric}(v,v)|\le3g(v,v)$ が成立するとする。時間差 $1/4$ の計量比較を求めよ。
 
 <!-- solution-start -->
-$f(t)=g(t)(v,v)>0$ と置くと $f'=-2\mathrm{Ric}(v,v)$ なので $-6\le f'/f\le6$。積分すると $-3/2\le\log(f(t+1/4)/f(t))\le3/2$ です。指数を取れば $e^{-3/2}g(t)\le g(t+1/4)\le e^{3/2}g(t)$。これは [延長条件](#thm-rfl13-extension) の最初の計算です。
+点と非零接ベクトル $v$ を固定し、問題で与えられた時刻 $t$ は固定したまま、変数を $u$ として $f(u)=g(u)(v,v)>0$ と置きます。[Ricci フローの方程式](../RFL1/index.md#def-rfl1-ricci-flow) から $f'(u)=df/du=-2\mathrm{Ric}_{g(u)}(v,v)$ です。仮定と正値性により
+
+$$
+-6\le\frac{d}{du}\log f(u)=\frac{f'(u)}{f(u)}\le6.
+$$
+
+$u=t$ から $t+1/4$ まで積分すると
+
+$$
+-\frac32\le\log\frac{f(t+1/4)}{f(t)}\le\frac32.
+$$
+
+指数を取ると、任意の $v$ についての二次形式の比較として
+
+$$
+e^{-3/2}g(t)\le g(t+1/4)\le e^{3/2}g(t)
+$$
+
+を得ます。これは [延長条件](#thm-rfl13-extension) の最初の計算です。
 <!-- solution-end -->
 
 <a id="ex-rfl13-a02"></a>
@@ -346,7 +471,14 @@ $f(t)=g(t)(v,v)>0$ と置くと $f'=-2\mathrm{Ric}(v,v)$ なので $-6\le f'/f\l
 単位丸球面 $S^3$ の Ricci フローの消滅時刻と $(T-t)Q(t)$ を求めよ。
 
 <!-- solution-start -->
-[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) で $\mathrm{Ric}(h)=2h$ なので $g(t)=(1-4t)h$、$T=1/4$。曲率ノルムは $\sqrt{2\cdot3\cdot2}/(1-4t)=\sqrt{12}/(4(T-t))$ です。積は $\sqrt3/2$ となり、[型の定義](#def-rfl13-singularity-type) から Type I です。
+[定断面曲率空間の Ricci 曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) で $\mathrm{Ric}(h)=2h$ なので [Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) は $g(t)=(1-4t)h$ です。正値性が失われる時刻は $T=1/4$ です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) のノルム計算（第3節の定義例）から
+
+$$
+Q(t)=\frac{\sqrt{2\cdot3\cdot2}}{1-4t}
+=\frac{\sqrt{12}}{4(T-t)}.
+$$
+
+$Q(t)\to\infty$ なので滑らかな延長はできません。積は $(T-t)Q(t)=\sqrt3/2$ となり、[型の定義](#def-rfl13-singularity-type) から Type I です。
 <!-- solution-end -->
 
 <a id="ex-rfl13-a03"></a>
@@ -386,7 +518,22 @@ D^2B=\nabla^2B+A*\nabla B
 +(DA)*B+A*DB.
 $$
 
-最後の $DB$ を最初の式で置換し、$A*\nabla B$ と $A*A*B$ を得ます。各縮約の係数は式によって異なりますが、必要なのは $\nabla^j B$（$j\le2$）、$A$、$DA$ だけです。従って Shi 評価と低階帰納仮定で抑えられます。時間積分 $D^2 A(t)=\int_{t_0}^t D^2 B(u)\,du$ により次の階数を制御できます（[延長条件](#thm-rfl13-extension)）。
+最後の $DB$ を最初の式で置換すると
+
+$$
+D^2B=\nabla^2B+A*\nabla B
++(DA)*B+A*\nabla B+A*A*B.
+$$
+
+各縮約の係数は式によって異なりますが、必要なのは $\nabla^j B$（$j\le2$）、$A$、$DA$ だけです。従って [Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) による $\nabla^j B$ の評価と低階帰納仮定で抑えられます。
+
+固定接続なので時間積分と交換でき、
+
+$$
+D^2 A(t)=\int_{t_0}^t D^2 B(u)\,du
+$$
+
+により次の階数を制御できます（[延長条件](#thm-rfl13-extension)）。
 <!-- solution-end -->
 
 <a id="ex-rfl13-b02"></a>
@@ -397,7 +544,19 @@ $$
 発展不等式の定数が $C_n=4$ で、時刻 $a$ の曲率最大値が2とする。比較 ODE の発散時刻を計算し、有限最大存在時刻 $T=a+1/8$ が可能か判定せよ。
 
 <!-- solution-start -->
-[曲率下界](#cor-rfl13-blowup-rate) で使った比較 ODE は極限 $\epsilon\downarrow0$ で $y'=2y^2$、$y(a)=2$ です。$-1/y$ の微分が2なので $1/y=1/2-2(t-a)$、発散は $a+1/4$。$T=a+1/8$ では $Q(a)\ge 2/(4\cdot1/8)=4$ が必要となるので2と矛盾します。厳密には比較の証明のように十分小さい正の $\epsilon$ を取っても分母は $T$ で正です。
+[曲率下界](#cor-rfl13-blowup-rate) で使った比較 ODE は極限 $\epsilon\downarrow0$ で $y'=2y^2$、$y(a)=2$ です。$y$ が正の区間で $d(-1/y)/dt=2$ なので、時刻 $a$ から積分すると
+
+$$
+\frac1{y(t)}=\frac12-2(t-a).
+$$
+
+発散は $a+1/4$ です。仮に $T=a+1/8$ なら曲率下界は
+
+$$
+Q(a)\ge \frac{2}{4\cdot1/8}=4
+$$
+
+を要求し、初期値2と矛盾します。厳密には比較の証明のように十分小さい正の $\epsilon$ を取っても分母は $T$ で正です。
 <!-- solution-end -->
 
 <a id="ex-rfl13-b03"></a>
@@ -419,7 +578,28 @@ $d=w(7)=\min(7,3)=3$、$H=3\cdot30=90$ です。$|t-7|\le3/2$ なら $t\in[5.5,8
 $\mathbb R^2/\mathbb Z^2$ に計量 $g_i=i^{-2}dx^2+dy^2$（整数 $i\ge1$）を入れる。曲率を計算し、$x$ 方向に一周する曲線の長さを求めよ。
 
 <!-- solution-start -->
-局所座標で計量成分は定数なので Christoffel 係数の公式に現れる全偏微分は0です。接続係数が0なら曲率の偏微分項も積項も0となり、$\mathrm{Rm}=0$。曲線 $\gamma(u)=(u,0)\bmod\mathbb Z^2$（$0\le u\le1$）の速度ノルムは $1/i$、長さは $\int_0^1du/i=1/i$ です。曲率が一様有界でも短い閉曲線が現れ、空間の非縮退を曲率上界だけからは保証できません。
+ここで $i$ は列の番号です。商空間では整数平行移動で同一視するので、局所座標 $(x,y)$ の計量成分は
+
+$$
+g_{xx}=i^{-2},\qquad g_{yy}=1,\qquad g_{xy}=g_{yx}=0.
+$$
+
+任意の非零ベクトル $v=v^x\partial_x+v^y\partial_y$ に対し
+
+$$
+g_i(v,v)=i^{-2}(v^x)^2+(v^y)^2>0.
+$$
+
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に現れる計量成分の全偏微分は0なので全接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) でも偏微分項と積項が0になり、$\mathrm{Rm}=0$ です。
+
+曲線 $\gamma(u)=(u,0)\bmod\mathbb Z^2$（$0\le u\le1$）は $\gamma(0)=\gamma(1)$ で、整数平行移動による座標の貼り合わせを通して速度 $\dot\gamma(u)=d\gamma/du=\partial_x$ を持ちます。従って
+
+$$
+|\dot\gamma(u)|_{g_i}
+=\sqrt{g_i(\partial_x,\partial_x)}=\frac1i.
+$$
+
+曲線の長さは速度ノルムの積分なので $\int_0^1(1/i)\,du=1/i\to0$ です。曲率が一様有界でも短い閉曲線が現れ、空間の非縮退を曲率上界だけからは保証できません。
 <!-- solution-end -->
 
 <a id="ex-rfl13-c01"></a>
@@ -447,7 +627,14 @@ $$
 \le 2C_{n,m}(1/L+2)^{m/2}.
 $$
 
-右辺は $i$ に依存しません。[放物スケール変換](../RFL1/index.md#prop-rfl1-parabolic-scaling) では元の曲率微分ノルムは拡大後の値の $P_i^{1+m/2}$ 倍です。従って元のノルムの一様上界を得たのではなく、拡大後の空間微分を一様に制御しました。空間の滑らかな極限には別途幾何的な非縮退条件が必要です。
+右辺は $i$ に依存しません。[曲率と曲率導関数の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) に固定時刻 $t=\tau_i+s/P_i$、倍率 $c=P_i$ を代入すると
+
+$$
+|\nabla^m\mathrm{Rm}(g(t))|_{g(t)}
+=P_i^{1+m/2}|\nabla^m\mathrm{Rm}(g_i(s))|_{g_i(s)}.
+$$
+
+つまり元の曲率微分ノルムは拡大後の値の $P_i^{1+m/2}$ 倍です。従って元のノルムの一様上界を得たのではなく、拡大後の空間微分を一様に制御しました。空間の滑らかな極限には別途幾何的な非縮退条件が必要です。
 <!-- solution-end -->
 
 ## 7. 参考文献と次講
