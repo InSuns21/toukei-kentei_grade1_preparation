@@ -6,7 +6,9 @@
 
 ## 1. 整数類を複素化すると何を失うか
 
-以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$p$ は $0\le p\le n$ を満たす整数とする。$H^k(X;R)$ は解析化した位相空間の $R$ 係数特異コホモロジーであり、$k$ は非負整数、$R$ はここでは $\mathbb Z,\mathbb Q,\mathbb C$ のいずれかである。係数包含による写像を次のように書く。
+以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$p$ は $0\le p\le n$ を満たす整数とする。
+
+$H^k(X;R)$ は解析化した位相空間の $R$ 係数特異コホモロジーであり、$k$ は非負整数、$R$ はここでは $\mathbb Z,\mathbb Q,\mathbb C$ のいずれかである。係数包含による写像を次のように書く。
 
 $$
 r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q),
@@ -16,7 +18,14 @@ $$
 r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C).
 $$
 
-アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。整数を有理数に取り替える操作を有理化と呼ぶ。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)を使えば、その写像は
+アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際、捩れ元 $a,b$ に対して正整数 $m,l$ が存在して
+
+$$
+ma=0,\quad lb=0
+\quad\Longrightarrow\quad ml(a-b)=0.
+$$
+
+整数を有理数に取り替える操作を有理化と呼ぶ。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)を使えば、その写像は
 
 $$
 A\to A\otimes_{\mathbb Z}\mathbb Q,\qquad a\mapsto a\otimes1
@@ -28,7 +37,9 @@ $$
 a\otimes1=(ma)\otimes(1/m)=0.
 $$
 
-例えば $A=\mathbb Z\oplus\mathbb Z/6\mathbb Z$ なら、$\bar j$ は整数 $j$ の6を法とする剰余類を表す。自由成分の有理化は $\mathbb Z\otimes\mathbb Q\cong\mathbb Q$（$k\otimes q\mapsto kq$）で、有限成分は上の式により消える。従って $(4,\bar 3)$ は有理化で $4$ になる。第二成分の $\bar3$ は位数2だが、第一成分が非零なので元全体は捩れ元ではない。
+例えば $A=\mathbb Z\oplus\mathbb Z/6\mathbb Z$ なら、$\bar j$ は整数 $j$ の6を法とする剰余類を表す。自由成分の有理化は $\mathbb Z\otimes\mathbb Q\cong\mathbb Q$（$k\otimes q\mapsto kq$）で、有限成分は上の式により消える。
+
+従って $(4,\bar 3)$ は有理化で $4$ になる。第二成分の $\bar3$ は位数2だが、第一成分が非零なので元全体は捩れ元ではない。
 
 次の命題は、整数係数のどの情報が複素型の検査で失われるかを正確に表す。
 
@@ -82,9 +93,24 @@ $$
 
 従って整数係数の左端は有限群で、有理・複素係数の左端は零である。
 
-右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。ここで $b$ は自由部分の階数、$T$ は有限捩れ部分群である。$R$ は捩れを持たないので、任意の群準同型 $f:T\to R$ は、$mt=0$ なら $mf(t)=f(mt)=0$ となることから零であり、右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
+右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。ここで $b$ は自由部分の階数、$T$ は有限捩れ部分群である。$R$ は捩れを持たない。任意の群準同型 $f:T\to R$ と $t\in T$ に対し、ある正整数 $m$ が存在して
 
-整数係数の短完全列で、右端は自由なので基底の逆像を選べば群として分裂する。その結果 $H^k(X;\mathbb Z)\cong E\oplus\mathbb Z^b$（$E$ は上の有限拡張群）となり、捩れ部分はちょうど $E$ である。自然性と右端の単射性により二つの係数変更の核はともに $E$。さらに $E\otimes\mathbb Q=0$、$\mathbb Z^b\otimes\mathbb Q=\mathbb Q^b$ であるため、誘導写像は自由基底を有理基底へ送り同型となる。
+$$
+mt=0
+\quad\Longrightarrow\quad
+mf(t)=f(mt)=0
+\quad\Longrightarrow\quad f(t)=0.
+$$
+
+従って右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
+
+整数係数の短完全列で、右端は自由なので基底の逆像を選べば群として分裂する。その結果、上の有限拡張群を $E$ と置くと
+
+$$
+H^k(X;\mathbb Z)\cong E\oplus\mathbb Z^b.
+$$
+
+捩れ部分はちょうど $E$ である。自然性と右端の単射性により二つの係数変更の核はともに $E$。さらに $E\otimes\mathbb Q=0$、$\mathbb Z^b\otimes\mathbb Q=\mathbb Q^b$ であるため、誘導写像は自由基底を有理基底へ送り同型となる。
 <!-- proof-end -->
 
 従って $r_{\mathbb C}(\alpha)=0$ から整数類 $\alpha=0$ と結論してはいけない。ここが整数版特有の問題の入口となる。
@@ -169,7 +195,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)により、任意の有理コホモロジー類は整数類の有理線形結合であり、共通分母を払えば $r_{\mathbb Q}(\alpha)/d$ と書ける。具体的に $v=\sum_j (a_j/d)r_{\mathbb Q}(\alpha_j)$ と書き、$d$ を正整数、$a_j$ を整数とし、$\alpha=\sum_j a_j\alpha_j$ と置く。このとき $dv=r_{\mathbb Q}(\alpha)$ である。$v$ が有理Hodge類なら $s(v)\in H^{p,p}(X)$ なので、
+[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)により、任意の有理コホモロジー類は整数類の有理線形結合であり、共通分母を払えば $r_{\mathbb Q}(\alpha)/d$ と書ける。具体的に、正整数 $d$、整数 $a_j$ を用いて
+
+$$
+v=\sum_j \frac{a_j}{d}r_{\mathbb Q}(\alpha_j),
+\qquad \alpha=\sum_j a_j\alpha_j
+$$
+
+と置く。このとき $dv=r_{\mathbb Q}(\alpha)$ である。$v$ が有理Hodge類なら $s(v)\in H^{p,p}(X)$ なので、
 
 $$
 r_{\mathbb C}(\alpha)=s(r_{\mathbb Q}(\alpha))=d\,s(v)\in H^{p,p}(X).
@@ -177,7 +210,13 @@ $$
 
 従って [整数Hodge類](#def-hcp11-integral-class) の定義から $\alpha\in L$ である。
 
-(i) を仮定し、$\alpha\in L$ を取る。[有理係数版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)により $r_{\mathbb Q}(\alpha)$ は有理サイクルの類である。有限有理線形結合を $\sum_j (b_j/d)\operatorname{cl}_{\mathbb Q}(z_j\otimes1)$ と書く。ここで $d$ は正整数、$b_j$ は整数、$z_j\in CH^p(X)$ である。$z_0=\sum_j b_j z_j$ と置くと、
+(i) を仮定し、$\alpha\in L$ を取る。[有理係数版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)により $r_{\mathbb Q}(\alpha)$ は有理サイクルの類である。有限有理線形結合の係数を共通分母で表す。ここで $d$ は正整数、$b_j$ は整数、$z_j\in CH^p(X)$ である。
+
+$$
+r_{\mathbb Q}(\alpha)=\sum_j\frac{b_j}{d}\operatorname{cl}_{\mathbb Q}(z_j\otimes1).
+$$
+
+$z_0=\sum_j b_j z_j$ と置くと、
 
 $$
 d r_{\mathbb Q}(\alpha)
@@ -211,7 +250,13 @@ $$
 
 (ii) は $m(\alpha+I)=0$ が全ての剰余類について成立すること、すなわち $L/I$ の全元が捩れ元であることに等しい。[係数変更と核](#prop-hcp11-coefficient-kernel) の証明で $H^{2p}(X;\mathbb Z)$ は有限群と有限階数自由群の直和と分かった。$L$ の自由群への射影像は [自由アーベル群の部分群](../../../幾何系/ATOP/ATOP29/index.md#lem-atop29-subgroup-free) により有限階数自由群であり、その基底の持上げと射影の有限な核を合わせれば $L$ は有限生成となる。その生成元の剰余類は $L/I$ を生成する。
 
-有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とすれば、各元を $\sum a_jg_j$、$0\le a_j<m_j$ で表せるので高々 $\prod m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
+有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とする。各元は整数係数をそれぞれの位数で割った余りに取り替えて、
+
+$$
+\sum_{j=1}^s a_jg_j,\qquad 0\le a_j<m_j
+$$
+
+と表せるので高々 $\prod_{j=1}^s m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
 <!-- proof-end -->
 
 例えば $L=\mathbb Z\oplus\mathbb Z/3\mathbb Z$、$I=2\mathbb Z\oplus0$ なら余核は $\mathbb Z/2\mathbb Z\oplus\mathbb Z/3\mathbb Z$ で6元。整数版の全射性は失敗するが、有理版に相当する条件は成立する。対して $L=\mathbb Z^2$、$I=\mathbb Z(1,0)$ では第二成分が自由なまま残るので有理化しても全射にならない。これらは群の模型であり、特定の射影多様体における実現を主張してはいない。
@@ -426,7 +471,28 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[Bockstein準同型の持上げ公式](#ref-hcp11-bockstein) をこの自由余鎖複体に適用する。剰余係数の6倍写像は零だから $\bar1$ は閉コチェインである。持上げを $c=1$ と取ると $\delta c=6$。従って $\delta c/2=3$ である。整数係数の次数 $j+1$ では全てのコチェインが閉で、余境界の像は $6\mathbb Z$。よってコホモロジー群は $\mathbb Z/6\mathbb Z$、Bockstein像は $\bar3$ となる。$\bar3\ne0$、$2\bar3=\bar0$ なので位数2。持上げを $1+2a$ に換えると $(6+12a)/2=3+6a$ となり、商では同じ類である。
+[Bockstein準同型の持上げ公式](#ref-hcp11-bockstein) をこの自由余鎖複体に適用する。剰余係数の6倍写像は零だから $\bar1$ は閉コチェインである。整数係数の持上げを $c=1$ と取ると、
+
+$$
+\delta c=6,\qquad \frac{\delta c}{2}=3.
+$$
+
+整数係数の次数 $j+1$ では全てのコチェインが閉で、余境界の像は6の倍数全体である。従って
+
+$$
+H^{j+1}=\mathbb Z/6\mathbb Z,\qquad
+\beta_2([\bar1])=\bar3.
+$$
+
+$\bar3\ne0$ だが $2\bar3=\bar0$ なので位数2である。ここで終域のバーは6を法とする剰余類を表す。
+
+持上げを $1+2a$（$a\in\mathbb Z$）に換えると、
+
+$$
+\frac{\delta(1+2a)}{2}=\frac{6+12a}{2}=3+6a.
+$$
+
+差は余境界の像に入るので、商では同じ類である。
 <!-- solution-end -->
 
 <a id="ex-hcp11-b3"></a>
@@ -451,7 +517,7 @@ $$
 
 となる。終域は整数係数の7次コホモロジー群である。
 
-$2u=0$ から $r_{\mathbb C}(u)=0$ となる。従って[整数Hodge類](#def-hcp11-integral-class)である。[Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件に反するので整数サイクル類ではない。
+$2u=0$ なので $2r_{\mathbb C}(u)=0$ である。複素ベクトル空間では2倍が可逆だから $r_{\mathbb C}(u)=0$ となる。従って[整数Hodge類](#def-hcp11-integral-class)である。[Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件に反するので整数サイクル類ではない。
 
 一方、$2r_{\mathbb Q}(u)=0$ から $r_{\mathbb Q}(u)=0$ となる。これは零サイクルの有理係数類である。
 <!-- solution-end -->
