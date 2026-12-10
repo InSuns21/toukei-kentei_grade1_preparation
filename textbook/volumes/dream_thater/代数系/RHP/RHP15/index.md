@@ -197,17 +197,17 @@ $$
 <!-- formal-statement-start -->
 > **定理（軌道の反復と例外数）**
 >
-> 三状態の格子比較を満たす格子族と可換な作用素 $y_v$ を考える。$\pi^2=p$、$m\ge1$、$D,S_v\ge0$ は整数、$0\le\beta\le|V|$ とする。各 $|B|=\beta+1$ に対して有限集合 $G_B\subset H(\sigma_B)$ が存在し、次を満たすと仮定する。
+> 三状態の格子比較を満たす格子族と可換な作用素 $y_v$ を考える。$\pi^2=p$、$m\ge1$、$D,S_v\ge0$ は整数、$0\le\beta\le|V|$ とする。$d=\operatorname{rk}H_0$ と置く。各 $|B|=\beta+1$ に対して有限集合 $G_B\subset H(\sigma_B)$ が存在し、次を満たすと仮定する。
 
-$
+$$
 p^D H(\sigma_B)\subset
 \sum_{v\in B}y_vH(\sigma_B[v\leftarrow+])
 +\operatorname{span}_{\mathcal O}G_B.
-$
+$$
 
-$
+$$
 |G_B|\le d\prod_{v\in B}\kappa_v,\qquad 0\le\kappa_v\le1.
-$
+$$
 
 >$d=\operatorname{rk}H_0$、$\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
 
@@ -377,11 +377,11 @@ $U\otimes U^*=\operatorname{End}(U)$ 上の不変射影を $P_0$ とする。前
 
 $u\otimes u^*$ の跡は $u^*(u)=1$ なので
 
-$
+$$
 \frac{p^{w(\lambda)}}{\dim U}I
 =p^{w(\lambda)}P_0(u\otimes u^*)
 \in\Delta\otimes\Delta'.
-$
+$$
 
 右辺の任意の元 $\sum_i u_i\otimes\eta_i$ は $x\in\nabla$ を $\sum_i\eta_i(x)u_i\in\Delta$ に送る。上式を適用してさらに整数 $\dim U$ を掛けると $p^{w(\lambda)}x\in\Delta$。従って $p^{w(\lambda)}\nabla\subset\Delta\subset\nabla$ を得る。この論証は引用した表現論の条件の下で成立し、実際の形式の格子がこの構成と一致することを別途要求する。$\lambda_1-\lambda_k+k-1\le a^2$、$a\ge1$ なら $w(\lambda)\le k^2\log_p a$。高々 $f$ 因子なら合計は $fk^2\log_p a$ 以下である。$C_e\ge1$ として $e_p=\lceil C_efk^2\log_p a\rceil$ を取ると、$fk^2\log_p a\ge1$ の下で $e_p\le(C_e+1)fk^2\log_p a$ となる。最後の条件は天井関数の誤差1を吸収するために使った。
 
