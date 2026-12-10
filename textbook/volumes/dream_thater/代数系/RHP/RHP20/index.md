@@ -66,7 +66,7 @@ $$
 
 これを $j=m$ から1まで繰り返し、さらに $P$ を作用させれば、$(H'_v)^\vee$ で測った合成のノルムは $\|P_v\|\prod_j\|K_{jv}\|$ 以下である。
 
-次に $c_{p,v}=\kappa_v\prod_j\lambda_j(p,v)$ と置く。各成分で $H'_v$ の正規直交基底を $e_i$ とすれば、$H_v$ の正規直交基底は $c_{p,v}^{-1/2}e_i$ となる。汎関数 $\xi$ の係数はこの基底で $c_{p,v}^{-1/2}\xi(e_i)$ だから
+次に $c_{p,v}=\kappa_v\prod_j\lambda_j(p,v)$ と置く。各成分で $H'_v$ の正規直交基底を $e_i$ とすれば、$H_v$ の正規直交基底は $c_{p,v}^{-1/2}e_i$ となる。汎関数 $\xi$ の成分への制限を $\xi_p=\xi|_{U_{p,v}}$ と書く。汎関数 $\xi$ の係数はこの基底で $c_{p,v}^{-1/2}\xi(e_i)$ だから
 
 $$
 \|\xi\|_{H_v^\vee}^2
@@ -214,7 +214,7 @@ $$
 
 原稿 §15 の座標直線の傾きは、さらに相対不同イデアルの寄与を含む。$E/K$ をCM体の拡大、$[E:K]=f$ とする。相対不同イデアル $\mathfrak d$ は、整数環のトレース双対 $\{y\in E:\operatorname{Tr}_{E/K}(yO_E)\subset O_K\}$ の逆イデアルである。
 
-原稿と同じく、$\mathfrak d=\mathfrak b\overline{\mathfrak b}$ と分解できると仮定する。$\mathfrak A=\mathfrak b^{-1}$ とし、全ての $K$-埋め込み $\tau:E\hookrightarrow\mathbb C$（ここでは $K$ の固定した埋め込みを延長するもの）の像を含む数体 $M$ へ基底拡大する。ここからの $\tau$ は格子の周期比ではなく体の埋め込みを表し、$\rho$ は $M$ の全ての複素埋め込みを走る。トレース双対の完全性とその基底拡大を入力とすると、$\mathfrak A^*=\mathfrak A^{-1}\mathfrak d^{-1}$ の各座標が $\tau(\mathfrak A^*)O_M$ を張る。
+原稿と同じく、$\mathfrak d=\mathfrak b\overline{\mathfrak b}$ と分解できると仮定する。$\mathfrak A=\mathfrak b^{-1}$ とし、全ての $K$-埋め込み $\tau:E\hookrightarrow\mathbb C$（ここでは $K$ の固定した埋め込みを延長するもの）の像を含む数体 $M$ へ基底拡大する。この座標直線の計算での $\tau$ は格子の周期比ではなく体の埋め込みを表し、$\rho$ は $M$ の全ての複素埋め込みを走る。トレース双対の完全性とその基底拡大を入力とすると、$\mathfrak A^*=\mathfrak A^{-1}\mathfrak d^{-1}$ の各座標が $\tau(\mathfrak A^*)O_M$ を張る。
 
 座標ベクトル $se_\tau$ が元の格子に入る条件は
 
@@ -374,7 +374,7 @@ $$
 
 ### 5.1 平均を使う理由
 
-原稿の K4 は零点を指定したtheta関数のノルムの平均を扱う。数体 $M$ の全ての複素埋め込み（共役も別々に数える）$\rho$ で $y_\rho=\operatorname{Im}\tau_\rho>0$、$E_\rho=|\eta(\tau_\rho)|>0$、$\Theta_\rho>0$ を指定されたeven theta定数の絶対値、$R_\rho>0$ を核の二乗ノルムとする。
+原稿の K4 は零点を指定したtheta関数のノルムの平均を扱う。数体 $M$ の全ての複素埋め込み（共役も別々に数える）$\rho$ で、$\tau_\rho$ はその埋め込みで得られる格子の周期比とする。$y_\rho=\operatorname{Im}\tau_\rho>0$、$E_\rho=|\eta(\tau_\rho)|>0$、$\Theta_\rho>0$ を指定されたeven theta定数の絶対値、$R_\rho>0$ を核の二乗ノルムとする。
 
 外部入力は次の二式と、全埋め込みで同一の非零代数的整数 $X$ が存在することである。$O_M$ は [整数環](../../ANF/ANF1/index.md#def-anf1-ring-of-integers) である。$X$ はWeberのモジュラー関数のCM値から作る。
 
@@ -449,7 +449,9 @@ $TT^*|_{W_p}=a z I$、$az>0$ なら、$x\in U_p$ に対して $T(T^*Tx)=azTx$。
 
 $$
 \|Tx\|^2=\langle x,T^*Tx\rangle=az\|x\|^2.
-$$従って計量倍率は $az$ である。
+$$
+
+従って計量倍率は $az$ である。
 
 実際の Rallis公式の適用には、対象となる保型表現とtheta liftの同定、収束範囲、Petersson内積と測度の一致、局所データと非零性が必要である。部分 $L$ 値を $z_j$、局所積分の積を $a_j$ として、hook積（表現の最高重みによる定数）の対数 $H_j$ と誤差 $E_j\ge0$ に対し $\log(a_jz_j)\ge H_j-E_j$ が全対象成分で成立するなら、和を取って $L=\sum_j(H_j-E_j)$ が第2節の下界になる。零成分は最小値を取る対象から除く。
 
