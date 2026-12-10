@@ -1,0 +1,41 @@
+chapter: RHP15
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP14]
+forward_references: []
+concepts:
+  - id: rh-proof-study.colength-layers
+    name: "切断余長の層表示"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.smith-truncation]
+  - id: rh-proof-study.filtered-colength
+    name: "例外生成元による余長評価"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.orbit-exceptions
+    name: "軌道の同時例外数"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.slot-lattices
+    name: "三状態の格子比較"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.hecke-image-span
+    name: "重み付きHecke像格子"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.orbit-walk
+    name: "軌道の反復と例外数"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.slot-lattices, rh-proof-study.hecke-image-span, rh-proof-study.orbit-exceptions]
+  - id: rh-proof-study.local-colength
+    name: "Hecke損失から局所余長への移行"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.orbit-walk, rh-proof-study.filtered-colength]
