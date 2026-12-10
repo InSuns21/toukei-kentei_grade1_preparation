@@ -6,7 +6,7 @@
 
 [RHP17のGram二乗平均による像の次元評価](../RHP17/index.md#prop-rhp17-gram-second-moment) は独立な列の本数を測る。しかし整数の列 $(1,0),(0,1)$ と $(2,0),(0,3)$ はともに二次元を張るのに、後者の整数格子は前者の中で指数6を持つ。計量が変われば同じ整数基底でも長さが変わる。これらをまとめて測りたい。
 
-数体 $K$ の整数環を $O$、次数を $d=[K:\mathbb Q]$ とする。$\Sigma$ は複素数体への全埋め込みの集合で、実埋め込みは一度、非実の共役対は二度数える。[Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) では非実の対を一つの複素座標で表したが、ここでは全埋め込みを用いて重みを管理する。
+[数体](../../ANF/ANF1/index.md#def-anf1-number-field) $K$ の[整数環](../../ANF/ANF1/index.md#def-anf1-ring-of-integers)を $O$、次数を $d=[K:\mathbb Q]$ とする。$\Sigma$ は複素数体への全埋め込みの集合で、実埋め込みは一度、非実の共役対は二度数える。[Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) では非実の対を一つの複素座標で表したが、ここでは全埋め込みを用いて重みを管理する。
 
 $V$ を階数 $r=\dim_K V$ の $K$ ベクトル空間とする。各埋め込み $\sigma$ で係数を複素数に移した空間を
 
@@ -14,7 +14,7 @@ $$
 V_\sigma=V\otimes_{K,\sigma}\mathbb C
 $$
 
-と書く。例えば基底が $e_1,\ldots,e_r$ なら $V_\sigma$ は同じ基底を持つ $\mathbb C^r$ である。
+と書く。例えば $K$ 基底が $e_1,\ldots,e_r$ なら、$V_\sigma$ はその像 $e_i\otimes1$ を基底とする $\mathbb C^r$ である。以下では像も $e_i$ と略記する。$v=\sum_i a_i e_i$ の像は $\sum_i\sigma(a_i)e_i$ であり、$\bar\sigma(a)=\overline{\sigma(a)}$ と書く。$V_\sigma$ の元 $x=\sum_i x_i e_i$ に対し、$\bar x=\sum_i\overline{x_i}e_i$ は $V_{\bar\sigma}$ の元である。基底を変えても、変換係数も共役されるのでこの対応は変わらない。
 
 整数構造 $M$ は $V$ を張る有限生成 $O$ 部分加群とする。自由とは限らないが、$M$ から選んだ基底 $b_i$ が生成する自由格子を $F=\sum_i Ob_i$ とおく。
 
@@ -24,9 +24,9 @@ $$
 aM\subset F,\qquad M/F\subset a^{-1}F/F
 $$
 
-となる。右辺は有限だから $M/F$ も有限である。
+となる。右辺は $F/aF$ と同型である。[整数基底の存在](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $F$ の加法群は $\mathbb Z^{dr}$ だから、その商の位数は $|a|^{dr}$。よって $M/F$ も有限である。
 
-各埋め込みで正定値の内積を与え、共役な埋め込みでは内積も共役に対応させる。内積は第1変数に反線形、第2変数に線形とする。
+各埋め込みで [複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) を与える。すなわち第1変数で共役線形、第2変数で線形、$h_\sigma(y,x)=\overline{h_\sigma(x,y)}$ かつ非零 $x$ に対し $h_\sigma(x,x)>0$ である。長さは $\|x\|_\sigma=\sqrt{h_\sigma(x,x)}$ とする。実双線形の内積とは共役線形性が異なる。共役な埋め込みでは内積も共役に対応させる。
 
 <a id="def-rhp18-hermitian-lattice"></a>
 
@@ -47,31 +47,31 @@ $$
 <!-- definition-example-start: def-rhp18-hermitian-lattice -->
 **定義の確認**
 
-$K=\mathbb Q(i)$、$V=K^2$、$M=\mathbb Z[i]e_1+\mathbb Z[i]e_2$ とする。二つの生成元は $K$ 基底なので有限生成性と張る条件を満たす。二つの埋め込み $i\mapsto\pm i$ の両方で
+$K=\mathbb Q(i)$、$V=K^2$、$M=\mathbb Z[i]e_1+\mathbb Z[i]e_2$ とする。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) からこの場合 $O=\mathbb Z[i]$ である。二つの生成元は $K$ 基底なので有限生成性と張る条件を満たす。二つの埋め込み $i\mapsto\pm i$ の両方で
 
 $$
 h_\sigma(x,y)=\bar x_1y_1+4\bar x_2y_2
 $$
 
-とする。第1変数に反線形、第2変数に線形で、交換で共役になる。$h_\sigma(x,x)=|x_1|^2+4|x_2|^2>0$ は $x\ne0$ に対して成立する。係数1,4は実数なので共役条件も成立する。基底の長さは1,2である。
+とする。第1変数に反線形、第2変数に線形で、交換で共役になる。$h_\sigma(x,x)=|x_1|^2+4|x_2|^2>0$ は $x\ne0$ に対して成立する。共役埋め込みでの値は $\overline{\bar x_1} \bar y_1+4\overline{\bar x_2}\bar y_2=x_1\bar y_1+4x_2\bar y_2$ で、元の値の共役に等しい。基底の長さは1,2である。
 <!-- definition-example-end -->
 
 ## 2. 局所長さと指数
 
-有限商 $T=M/F$ を素イデアルごとに調べる。$\mathfrak p$ に属さない元を分母として許す操作を $\mathfrak p$ での局所化と書き、$T_\mathfrak p$ をその結果とする。$N\mathfrak p=|O/\mathfrak p|$ は [イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm) である。有限加群は非零で真の非零部分加群を持たない単純商へ段階的に分解できる。単純商は非零元一つで生成され、その零化イデアルが極大なので $O/\mathfrak q$ の形である。局所化後に残る単純商の数を局所長さとする。
+有限商 $T=M/F$ を零でない素イデアルごとに調べる。[整数環はDedekind整域](../../ANF/ANF3/index.md#thm-anf3-number-ring-dedekind) なので、これらはすべて極大である。$\mathfrak p$ に属さない元を分母として許す操作を $\mathfrak p$ での局所化と書き、$T_\mathfrak p$ をその結果とする。分数 $x/s$ が零とは、ある $t\notin\mathfrak p$ に対して $tx=0$ となることである。$N\mathfrak p=|O/\mathfrak p|$ は [イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm) である。有限加群は非零で真の非零部分加群を持たない単純商へ段階的に分解できる。単純商は非零元一つで生成され、その零化イデアルが極大なので $O/\mathfrak q$ の形である。局所化後に残る単純商の数を局所長さとする。
 
 <a id="prop-rhp18-index-length"></a>
 
 <!-- formal-statement-start -->
 > **命題（有限商の指数と局所長さ）**
 >
-> $K$ を数体、$O$ をその整数環、$T$ を有限 $O$ 加群とする。素イデアル $\mathfrak p$ で局所化した加群の組成長を $\ell_\mathfrak p(T)$ とする。このとき
+> $K$ を数体、$O$ をその整数環、$T$ を有限 $O$ 加群とする。零でない素イデアル $\mathfrak p$ で局所化した加群の組成長を $\ell_\mathfrak p(T)$ とする。このとき
 
 $$
 \log|T|=\sum_{\mathfrak p}\ell_\mathfrak p(T)\log N\mathfrak p.
 $$
 
-> 非零の長さは有限個だけである。有限加群の完全列 $0\to T'\to T\to T''\to0$ では局所長さは加法的である。
+> 和は零でない素イデアルについて取り、非零の長さは有限個だけである。有限加群の短完全列 $0\to T'\to T\to T''\to0$ では局所長さは加法的である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -81,7 +81,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-有限加群の部分加群の厳密な増大列は有限で止まる。極大な真部分加群を繰り返し選んで単純商 $O/\mathfrak q_j$ の列を得る。完全列 $0\to A\to B\to C\to0$ では各 $c\in C$ の逆像は $A$ の剰余類だから $|B|=|A||C|$。従って $|T|=\prod_j N\mathfrak q_j$。
+有限加群の部分加群の厳密な増大列は有限で止まる。極大な真部分加群を繰り返し選んで単純商 $O/\mathfrak q_j$ の列を得る。[短完全列](../../../基礎論系/CATB/CATB1-05/index.md#def-catb1-05-short-exact) $0\to A\to B\to C\to0$（$A$ は $B$ に単射で入り、$C$ はその像による商）では各 $c\in C$ の逆像は $A$ の剰余類だから $|B|=|A||C|$。従って $|T|=\prod_j N\mathfrak q_j$。
 
 局所化後に像が零となる分数 $x/s$ は、ある $t\notin\mathfrak p$ について $tx$ の像が零となる。元の完全性で $tx$ は前の写像の像なので $x/s=tx/(ts)$ も局所化後の像に属する。単射性・全射性も分数表示で保たれる。$\mathfrak q_j\ne\mathfrak p$ なら $\mathfrak q_j\setminus\mathfrak p$ の元が単元になって商は零となる。等しい場合は剰余体の非零元だけを逆にするので商は変わらない。
 
@@ -92,7 +92,19 @@ $$
 
 ## 3. Arakelov次数と傾き
 
-基底 $b=(b_i)$ の埋め込み $\sigma$ でのGram行列を $G_\sigma(b)=(h_\sigma(b_i,b_j))$ とする。正規直交座標の基底列の行列を $B$ とすれば $G=B^*B$、従って $\det G=|\det B|^2>0$。実座標の体積または複素行列式の絶対値に対応する量は $\sqrt{\det G}$ である。複素空間を実空間として測る体積は $\det G$ なので共役対を二度数える理由も分かる。自由基底で表せない $M$ は自由部分格子との差を指数で補正する。小さい格子は共体積が大きく次数が小さいという符号を選ぶ。
+基底 $b=(b_i)$ の埋め込み $\sigma$ でのGram行列を $G_\sigma(b)=(h_\sigma(b_i,b_j))$ とする。$x=\sum_i x_i b_i$、$y=\sum_j y_j b_j$ の座標列をそれぞれ $u,v$ とすると、内積の共役線形性と線形性により
+
+$$
+h_\sigma(x,y)=\sum_{i,j}\overline{x_i}h_\sigma(b_i,b_j)y_j=u^*G_\sigma(b)v.
+$$
+
+ここで $*$ は共役転置を表す。特に $h_\sigma(x,x)=u^*G_\sigma(b)u$ なので、基底の座標対応が全単射であることから内積の正定値性は行列の正定値性に対応する。[複素Gram–Schmidt直交化](../../../基礎科目/LA/LA5/index.md#thm-la5-complex-gram-schmidt) で得た正規直交基底における $b_i$ の座標を第 $i$ 列に並べた可逆行列を $B$ とすれば
+
+$$
+G_\sigma(b)=B^*B,\qquad \det G_\sigma(b)=|\det B|^2>0.
+$$
+
+実埋め込みでは共役条件により実部分空間上の内積は実数値なので、その実正規直交座標の体積倍率は $|\det B|=\sqrt{\det G_\sigma(b)}$ である。非実埋め込みの複素 $r$ 次元空間を実 $2r$ 次元として測る体積倍率は $|\det B|^2=\det G_\sigma(b)$ である（実表示の行列を複素化すると $B,\overline B$ の二ブロックになる）。共役対を二度数える理由もここにある。自由基底で表せない $M$ は自由部分格子との差を指数で補正する。小さい格子は共体積が大きく次数が小さいという符号を選ぶ。
 
 <a id="def-rhp18-arakelov-degree"></a>
 
@@ -111,7 +123,11 @@ $$
 <!-- definition-example-start: def-rhp18-arakelov-degree -->
 **定義の確認**
 
-第1節の $\mathbb Q(i)$ の格子で $F=M$ と選べば指数1、二つの埋め込みで $G=\operatorname{diag}(1,4)$ なので次数は $-\frac12(2\log4)=-\log4$。$F'=2Oe_1+Oe_2$ と選び直すと $|M/F'|=|O/2O|=4$（整数基底 $1,i$ の係数がそれぞれ二通り）。各Gram行列は $\operatorname{diag}(4,4)$ で行列式16。従って $\log4-\log16=-\log4$ となり一致する。
+第1節の $\mathbb Q(i)$ の格子で $F=M$ と選べば指数1。二つの埋め込みで基底 $e_1,e_2$ の内積は $h_\sigma(e_1,e_1)=1$、$h_\sigma(e_2,e_2)=4$、$h_\sigma(e_1,e_2)=h_\sigma(e_2,e_1)=0$ である。従って $G_\sigma=\operatorname{diag}(1,4)$（$\operatorname{diag}$ は対角成分を並べた行列）、行列式は4なので次数は
+
+$$
+-\frac12(2\log4)=-\log4.
+$$$F'=2Oe_1+Oe_2$ と選び直すと $|M/F'|=|O/2O|=4$（整数基底 $1,i$ の係数がそれぞれ二通り）。各Gram行列は $\operatorname{diag}(4,4)$ で行列式16。従って $\log4-\log16=-\log4$ となり一致する。
 <!-- definition-example-end -->
 
 <a id="thm-rhp18-degree-independence"></a>
@@ -135,7 +151,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-自由格子 $F'\subset F$ の基底を $b'_j=\sum_i b_i A_{ij}$ と書く。$A$ は $O$ 上の正方行列で $\det A\ne0$。内積の線形性から
+自由格子 $F'\subset F$ の基底を $b'_j=\sum_i b_i A_{ij}$ と書く。$A$ は $O$ 上の $r\times r$ 行列で $\det A\ne0$。$\sigma(A)$ は各成分を埋め込んだ行列である。内積の共役線形性と線形性から
+
+$$
+h_\sigma(b'_j,b'_k)=\sum_{i,l}\overline{\sigma(A_{ij})}h_\sigma(b_i,b_l)\sigma(A_{lk})
+$$
+
+となり、
 
 $$
 G_\sigma(b')=\sigma(A)^*G_\sigma(b)\sigma(A),
@@ -143,7 +165,7 @@ G_\sigma(b')=\sigma(A)^*G_\sigma(b)\sigma(A),
 \det G_\sigma(b')=|\sigma(\det A)|^2\det G_\sigma(b).
 $$
 
-$O$ の整数基底を用いると $F$ は階数 $dr$ の整数格子である。$A$ の $\mathbb Q$ 線形作用を複素化し、各埋め込みへの座標に移すと $\sigma(A)$ の直和となる。
+[整数基底の存在](../../ANF/ANF1/index.md#thm-anf1-integral-basis) により $F$ は階数 $dr$ の整数格子である。$A$ の $\mathbb Q$ 線形作用を複素化し、各埋め込みへの座標に移すと $\sigma(A)$ の直和となる。
 
 この座標変換は [Minkowski埋め込み](../../ANF/ANF5/index.md#def-anf5-minkowski-embedding) の非実座標を複素化して共役対も別々に数えるもの。従って有理数上の行列式は
 
@@ -151,7 +173,7 @@ $$
 \prod_\sigma\sigma(\det A).
 $$
 
-整数格子の指数は基底平行体の体積比、すなわち行列式の絶対値である。[埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas) を使えば
+[格子の共体積](../../NDA/NDA3/index.md#def-nda3-lattice) は基底平行体の体積である。$F'$ の基本領域は $F/F'$ の代表元で平行移動した $F$ の基本領域を集めたものと同じ体積を持つので、指数は体積比、すなわち整数基底で表した $A$ の行列式の絶対値となる。[埋め込みによる跡・ノルムの公式](../../ANF/ANF2/index.md#thm-anf2-embedding-formulas) を使えば
 
 $$
 |F/F'|=|N_{K/\mathbb Q}(\det A)|
@@ -169,7 +191,7 @@ $$
 また $|M/F'|=|M/F||F/F'|$ だから次数の補正と相殺する。任意の二つの自由部分格子は分母を払うことで一方の非零整数倍という共通の自由部分格子を持つ。比較を二度適用すれば独立性が従う。最後に $L$ 内の基底から作った自由格子 $F$ を両方の次数に使うとGram項が相殺して $\log|M/F|-\log|L/F|=\log|M/L|$ となる。
 <!-- proof-end -->
 
-階数2の整数格子の基底を $p$ 倍すれば指数は $p^2$、次数は $2\log p$ 減る。一方向当たりの変化を測りたい。
+例えば $K=\mathbb Q$ の階数2の整数格子 $M$ を $pM$（整数 $p\ge2$）に縮小すれば指数は $p^2$、[基底独立性の指数公式](#thm-rhp18-degree-independence) により次数は $2\log p$ 減る。一方向当たりの変化を測りたい。
 
 <a id="def-rhp18-slope"></a>
 
@@ -197,9 +219,9 @@ $$
 2^{-r_2}\sqrt{|\Delta_K|}.
 $$
 
-$r_2$ は非実埋め込みの共役対の数、$\Delta_K$ は数体の判別式である。
+$r_2$ は非実埋め込みの共役対の数、$\Delta_K$ は [数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant)（ANF5の $D_K$ と同じ量）である。
 
-計量の正規直交座標への変換は実埋め込みでは $\sqrt{\det G_\sigma}$、非実の対では $\det G_\sigma$ を体積に掛ける。自由格子から指数で割って $M$ の体積を得るため
+計量の正規直交座標への変換は実埋め込みでは $\sqrt{\det G_\sigma}$、非実の対では $\det G_\sigma$ を体積に掛ける。基底 $b$ から作った $F\simeq O^r$ の標準座標での共体積は整数環の共体積の $r$ 乗。各埋め込みの体積倍率を掛けると、共役条件により $\operatorname{covol}_{\mathbb R}(F)=(2^{-r_2}\sqrt{|\Delta_K|})^r\prod_\sigma\sqrt{\det G_\sigma(b)}$ となる。$M$ の共体積はこれを $|M/F|$ で割った量なので、対数を取って
 
 $$
 \log\operatorname{covol}_{\mathbb R}(M)
@@ -210,9 +232,9 @@ $$
 
 ## 4. 部分格子と商の計量
 
-部分空間 $W\subset V$ に沿って整数構造をすべて拾った $N=M\cap W$ を飽和部分格子という。$M/N$ は $V/W$ に埋め込まれるので捩れがない。逆に $M/N$ に捩れがなければ、$N$ の張る $W$ に属する $m\in M$ は分母を払うと $am\in N$ となるので $m\in N$。飽和性は商を格子として扱う条件である。
+部分空間 $W\subset V$ に沿って整数構造をすべて拾った $N=M\cap W$ を飽和部分格子という。$M/N$ は $V/W$ に埋め込まれるので捩れがない。ここで捩れとは、非零の元がある $0\ne a\in O$ を掛けると零になることを指す。逆に $M/N$ に捩れがなければ、$N$ の張る $W$ に属する $m\in M$ は分母を払うと $am\in N$ となるので $m\in N$。飽和性は商を格子として扱う条件である。
 
-部分空間には内積を制限し、商の元には代表元の直交補への射影の長さを与える。代表元を部分空間の元だけ変えても射影は変わらない。これが商計量である。標準計量で $W=\mathbb R e_1$ のとき $(x,y)$ の商の長さは $|y|$。
+部分空間には内積を制限し、商の元には代表元の直交補への射影の長さを与える。代表元を部分空間の元だけ変えても射影は変わらない。これが商計量である。例えば $K=\mathbb Q$、$V=\mathbb Q^2$、$W=\mathbb Q e_1$ として唯一の埋め込みで標準計量を入れると、$W_\sigma=\mathbb C e_1$ への直交補は $\mathbb C e_2$ なので $(x,y)$ の商の長さは $|y|$。
 
 <a id="thm-rhp18-degree-additivity"></a>
 
@@ -265,7 +287,7 @@ $$
 
 ## 5. 傾きの大きい方向を分離する
 
-長さ1と4の直交基底を持つ整数格子の全体の傾きは $-\log2$ だが、第一方向は傾き0である。全ての非零飽和部分格子の傾きが全体以下なら、短い方向への偏りはない。この条件を半安定性といい、傾きが大きい部分から順に分けるのがHarder–Narasimhanの考え方である。
+$K=\mathbb Q$ で長さ1と4の直交基底を持つ整数格子の全体の傾きは $-\log2$ だが、第一方向は傾き0である。全ての非零飽和部分格子の傾きが全体以下なら、短い方向への偏りはない。この条件を半安定性といい、傾きが大きい部分から順に分けるのがHarder–Narasimhanの考え方である。
 
 <a id="def-rhp18-hn"></a>
 
@@ -292,7 +314,7 @@ $$
 <!-- definition-example-start: def-rhp18-hn -->
 **定義の確認**
 
-$K=\mathbb Q$、$M=\mathbb Z^2$、Gram行列を $\operatorname{diag}(1,16)$ とする。$M_1=\mathbb Ze_1=M\cap\mathbb Q e_1$ なので飽和。$M_1$ と $M/M_1$ は階数1で非零飽和部分格子は自身のみ、従って半安定。制限計量の長さは1、商計量の長さは4で、傾きは0と $-\log4$。厳密に減少するので全条件を満たす。
+$K=\mathbb Q$、$M=\mathbb Z^2$、標準基底 $e_1,e_2$ を直交させ、長さを1,4とする。内積の値を並べたGram行列は $\operatorname{diag}(1,16)$ であり、$h(x,x)=|x_1|^2+16|x_2|^2>0$（$x\ne0$）なので正定値である。$M_1=\mathbb Ze_1=M\cap\mathbb Q e_1$ なので飽和。$M_1$ と $M/M_1$ は階数1で非零飽和部分格子は自身のみ、従って半安定。制限計量の長さは1、商計量の長さは4で、傾きは0と $-\log4$。厳密に減少するので全条件を満たす。一方、全体の傾き $-\log2$ より $M_1$ の傾き0が大きいので、全体は半安定ではない。
 <!-- definition-example-end -->
 
 <a id="prop-rhp18-rank-two-slopes"></a>
@@ -331,7 +353,7 @@ $a=1,b=4$ の例では点 $(0,0),(1,0),(2,-\log4)$ を順に結ぶ折れ線の�
 
 ## 6. 形式証明の高さ・共体積へ接続する
 
-非零有理数 $q=\pm\prod_p p^{v_p(q)}$ について $|q|_p=p^{-v_p(q)}$ とおくと
+非零有理数 $q=m/n$（$m,n$ は整数、$n>0$）に対し、$v_p(q)$ は分子に含まれる素数 $p$ の指数から分母の指数を引いた整数である。したがって $q=\pm\prod_p p^{v_p(q)}$（非零の指数は有限個）と表される。$|q|_p=p^{-v_p(q)}$ とおく。分母が $p$ で割れない形で表せる有理数と零の集合を局所環 $\mathbb Z_{(p)}$ と書く。非零元がこの環に属することと $v_p(q)\ge0$ は同値である。積では付値は加算される。これらの記号を用いると
 
 $$
 \log|q|+\sum_p\log|q|_p=0
@@ -398,7 +420,14 @@ $$
 \alpha+\sum_{p\in T}h_p\log p\le c
 $$
 
-が成立することが高さ上界の条件である。HeightLe.nonneg_of_one は定数族1の高さ上界が非負であることを示す。証明では一様な局所評価から $H$ の代数性を得る。次に有理数である $H$ の体ノルムを取り、その実絶対値と有限素数での対数付値の相殺を使う。上の有理模型はこの最後の相殺を再現している。
+が成立することが高さ上界の条件である。HeightLe.nonneg_of_one は定数族1の高さ上界が非負であることを示す。証明では一様な局所評価から $H$ の代数性を得る。次に [体ノルム](../../ANF/ANF2/index.md#def-anf2-field-norm) $q=N_{\mathbb Q(H)/\mathbb Q}(H)\in\mathbb Q^\times$ を取る。$n=[\mathbb Q(H):\mathbb Q]>0$ とすると、ノルムは $n$ 個の共役値の積なので $\log|q|\le n\alpha$、$\log|q|_p\le nh_p\log p$ となる。積公式に現れる有限素数集合 $T$ に対して
+
+$$
+0=\log|q|+\sum_{p\in T}\log|q|_p
+\le n\left(\alpha+\sum_{p\in T}h_p\log p\right)\le nc.
+$$
+
+$n>0$ で割って $0\le c$ を得る。上の有理模型はこの最後の相殺を再現している。
 
 [TwistedLattice.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Lattices/TwistedLattice.lean) の CovolumeLe は自明な捻りにおける全共役座標のGram行列式を $e^c$ で抑える条件で、共体積の二乗の対数を使う。IndexLe は局所整数化行列の行列式の付値を素数ごとに一様に評価する。完全な基底に必要な $n'$ 本の補完列の長さの上界 $b_{\rm short}$、分母の高さ上界 $b_{\rm denom}$、捻り間の体積比の高さ上界 $b_{\rm volume}$ を用いた covolume_add_index_nonneg の結論は
 
@@ -406,7 +435,7 @@ $$
 0\le c+2\delta+n'(b_{\rm short}+b_{\rm denom})+b_{\rm volume}.
 $$
 
-補完列と捻り比は次の講義群で扱う。通常のHermitian格子の傾きとこの族の高さを同一視せず、共体積の符号、指数の二倍、階数の重みという共通の計算機構を取り出す。
+この結論には捻りごとの lift の単射性、元の列と補完列を合わせた線形独立性と全次元に一致する本数、各局所で許容される捻り、非零の整数化乗数および上記の各評価が必要である。補完列の長さの評価は長さの二乗に対するもの。補完列と捻り比は次の講義群で扱う。通常のHermitian格子の傾きとこの族の高さを同一視せず、共体積の符号、指数の二倍、階数の重みという共通の計算機構を取り出す。
 
 ## 7. 演習
 
@@ -421,7 +450,14 @@ $$
 $K=\mathbb Q$、$M=\mathbb Z^2$、Gram行列が $\begin{pmatrix}5&2\\2&1\end{pmatrix}$ とする。正定値性、次数、傾きを求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 二次形式は $|x|^2+|2x+y|^2$ で非零ベクトルに対して正。実対称なので共役条件も満たす。行列式は $5-4=1$、$F=M$ で指数1、埋め込みは一つ。[Arakelov次数](#def-rhp18-arakelov-degree) は $-\frac12\log1=0$、傾きも0。
+**詳細解答。** 標準基底の座標を $(x,y)$ とする。Gram行列による内積の表示から
+
+$$
+h((x,y),(x,y))=5|x|^2+2\bar xy+2\bar yx+|y|^2
+=|x|^2+|2x+y|^2.
+$$
+
+右辺が零なら $x=0$ かつ $2x+y=0$、従って $y=0$。よって非零ベクトルに対して正。実対称なので共役条件も満たす。行列式は $5-4=1$、$F=M$ で指数1、埋め込みは一つ。[Arakelov次数](#def-rhp18-arakelov-degree) は $-\frac12\log1=0$、傾きも0。
 <!-- solution-end -->
 
 <a id="ex-rhp18-a2"></a>
@@ -471,7 +507,13 @@ $K=\mathbb Q(i)$、$M=Oe$、両埋め込みで $\|e\|=3$ とする。次数と�
 標準計量の $M=\mathbb Z^2$ において $F$ を $(2,0),(1,3)$ が生成する格子とする。指数とGram行列式を別々に計算し、$F$ で $M$ の次数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 第2座標を第2生成元で $0,1,2$ へ直し、その後第1生成元で第1座標を $0,1$ へ直す。二つの代表の差が $F$ に属すれば第2座標差が3の倍数なので0、第1座標差も2の倍数なので0。指数は6。Gram行列は $\begin{pmatrix}4&2\\2&10\end{pmatrix}$、行列式 $40-4=36$。[Arakelov次数](#def-rhp18-arakelov-degree) は $\log6-\frac12\log36=0$。
+**詳細解答。** 第2座標を第2生成元で $0,1,2$ へ直し、その後第1生成元で第1座標を $0,1$ へ直す。二つの代表の差が $F$ に属すれば第2座標差が3の倍数なので0、第1座標差も2の倍数なので0。指数は6。標準内積で二つの生成元 $b_1=(2,0),b_2=(1,3)$ を内積に入れると
+
+$$
+h(b_1,b_1)=4,\quad h(b_1,b_2)=2,\quad h(b_2,b_2)=10.
+$$
+
+従ってGram行列は $\begin{pmatrix}4&2\\2&10\end{pmatrix}$、行列式は $40-4=36$。[Arakelov次数](#def-rhp18-arakelov-degree) は $\log6-\frac12\log36=0$。
 <!-- solution-end -->
 
 <a id="ex-rhp18-b2"></a>
@@ -483,7 +525,11 @@ $K=\mathbb Q(i)$、$M=Oe$、両埋め込みで $\|e\|=3$ とする。次数と�
 $M=\mathbb Z^2$ のGram行列を $\begin{pmatrix}4&2\\2&5\end{pmatrix}$ とする。$N=\mathbb Ze_1$、$P=M/N$ の商計量、両者の次数、全体の次数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 二次形式は $4|x+y/2|^2+4|y|^2$ で正定値。$N=M\cap\mathbb Q e_1$ なので飽和。$h(e_1,e_2)=2$、$h(e_1,e_1)=4$ より直交成分は $e_2-\frac12e_1$。その長さの二乗は $5-2\cdot(1/2)\cdot2+(1/4)4=4$。$N,P$ の次数はともに $-\log2$。全体の行列式は $20-4=16$、次数 $-\log4$。[飽和完全列における次数の加法性](#thm-rhp18-degree-additivity) と一致する。商に元の長さ $\sqrt5$ を使うと加法性を壊す。
+**詳細解答。** 二次形式は $4|x+y/2|^2+4|y|^2$ で正定値。$N=M\cap\mathbb Q e_1$ なので飽和。$h(e_1,e_2)=2$、$h(e_1,e_1)=4$。第2変数の線形性により、直交成分 $e_2-te_1$ の係数は $h(e_1,e_2-te_1)=2-4t=0$ から $t=1/2$。従って商の基底 $\bar e_2=e_2+N$ の長さの二乗は
+
+$$
+h(e_2-\tfrac12e_1,e_2-\tfrac12e_1)=5-2\cdot(1/2)\cdot2+(1/4)4=4.
+$$$N,P$ の次数はともに $-\log2$。全体の行列式は $20-4=16$、次数 $-\log4$。[飽和完全列における次数の加法性](#thm-rhp18-degree-additivity) と一致する。商に元の長さ $\sqrt5$ を使うと加法性を壊す。
 <!-- solution-end -->
 
 <a id="ex-rhp18-b3"></a>
@@ -531,5 +577,5 @@ $K=\mathbb Q$、$M=\mathbb Z^2$ に長さ $1/2,3$ の直交計量を入れる。
 
 (2) [直交階数2格子の傾き分解](#prop-rhp18-rank-two-slopes) に $a=2,b=9$ を代入する。最大 $-\log2$、第一段 $4\mathbb Ze_1$、商は $-\log9$。第一段は $L\cap\mathbb Q e_1$ だが $M\cap\mathbb Q e_1=\mathbb Ze_1$ とは異なる。
 
-(3) 2以外では $U_p=I$ が使え、最小付値0。2では $U_2=\operatorname{diag}(2,1)$ により整数化し付値1。$v_2(\det G)=-2$ なので整数化後の行列式の付値 $-2+2v_2(\det U_2)$ は0以上、従って最小は1である。$c=\log(9/4)$、$\delta=\log2$ を [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) に入れると $c+2\delta=\log9>0$。3での $q$ の付値が正なので厳密不等号となる。(1) の指数12と整数化に必要な最小損失2は異なる。
+(3) 整数化行列は成分が $\mathbb Z_{(p)}$ に属し、行列式は非零という [局所損失の会計](#prop-rhp18-determinant-budget) の条件のもとで最小化する。行列式も局所環に属するため付値は非負。2以外では $U_p=I$ が使え、最小付値0。2では $U_2=\operatorname{diag}(2,1)$ により整数化し付値1。$v_2(\det G)=-2$ なので整数化後の行列式の付値 $-2+2v_2(\det U_2)$ は0以上、従って最小は1である。$c=\log(9/4)$、$\delta=\log2$ を [有理Gram行列式と局所損失の会計](#prop-rhp18-determinant-budget) に入れると $c+2\delta=\log9>0$。3での $q$ の付値が正なので厳密不等号となる。(1) の指数12と整数化に必要な最小損失2は異なる。
 <!-- solution-end -->
