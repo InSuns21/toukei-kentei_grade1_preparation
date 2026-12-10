@@ -5,3 +5,4 @@
 2. [CBO2 相対ハンドル分解とホモトピー同値の条件](textbook/volumes/dream_thater/幾何系/CBO/CBO2/index.md)
 3. [CBO3 単連結h-cobordismの相対鎖複体・acyclic性](textbook/volumes/dream_thater/幾何系/CBO/CBO3/index.md)
 4. [CBO4 低指数ハンドルの消去・連結性の制御](textbook/volumes/dream_thater/幾何系/CBO/CBO4/index.md)
+5. [CBO5 交叉行列を単位行列へ：整数基本変形とhandle slide](textbook/volumes/dream_thater/幾何系/CBO/CBO5/index.md)
