@@ -209,7 +209,7 @@ $$
 |G_B|\le d\prod_{v\in B}\kappa_v,\qquad 0\le\kappa_v\le1.
 $$
 
->$d=\operatorname{rk}H_0$、$\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
+> $\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
 
 $$
 p^{\tau_0+\beta S}H_0\subset P(H_0)+\operatorname{span} C_\beta,
