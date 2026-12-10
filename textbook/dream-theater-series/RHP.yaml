@@ -91,7 +91,7 @@ chapters:
     title: "深いレベルの共体積の一様評価"
   - id: RHP22
     path: textbook/volumes/dream_thater/代数系/RHP/RHP22
-    status: planned
+    status: completed
     title: "局所次数と補助素点の誤差"
   - id: RHP23
     path: textbook/volumes/dream_thater/代数系/RHP/RHP23
