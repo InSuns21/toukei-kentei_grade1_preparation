@@ -195,11 +195,11 @@ $$
 
 一般の最適商の $c_M$ が整数であることは Edixhoven の定理（参考文献[2] 定理2.2）であり、解析的な積分計算だけからは従いません。Manin 予想は最適商の $c_M=1$ を主張するものです。本講の計算ではこの一般形を仮定しません。非最適な写像を使う場合には、同じ式の係数が写像によって変化するので注意が必要です。例えば固定した曲線 $E$ が $E_f$ と異なる場合、上の存在定理で得る同種写像 $\psi:E_f\to E$ を合成して $\phi=\psi\circ\phi_f$ とします。$E$ の不変微分の引き戻し $\psi^*\omega_E$ も非零不変微分なので、ある $k\in\mathbb Q^\times$ によって $k\omega_{E_f}$ と書けます。すると
 
-$
+$$
 \phi^*\omega_E
 =\phi_f^*(\psi^*\omega_E)
 =k c_M\eta_f.
-$
+$$
 
 この係数は最適商の $c_M$ そのものとは限りません。写像 $\phi$ も $\infty$ を $O_E$ に送る有理数体上の非定数射なので、[MF8のmodular parametrization](../../MF/MF8/index.md#def-mf8-modular-parametrization) の条件を満たします。
 
