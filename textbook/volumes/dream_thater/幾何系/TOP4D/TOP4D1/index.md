@@ -4,13 +4,13 @@
 
 ## 1. 閉向き付き4次元多様体の不変量
 
-本講の多様体はHausdorff・第二可算な位相多様体です。各点の近傍が $\mathbb R^4$ の開集合と同相であるとし、閉とはコンパクトかつ境界なしという意味です。特に滑らかな座標変換は仮定しません。連結なものを扱い、[向き付け](../../ATOP/ATOP34/index.md#def-atop34-orientation) を固定します。整数係数の [基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class) を $[M]$ と書きます。これは各点の局所向きに対応する最高次ホモロジー類です。
+本講の多様体はHausdorff・第二可算な位相多様体です。各点の近傍が $\mathbb R^4$ の開集合と同相であるとし、閉とはコンパクトかつ境界なしという意味です。特に滑らかな座標変換は仮定しません。連結なものを扱い、[向き付け](../../ATOP/ATOP34/index.md#def-atop34-orientation) を固定します。整数係数の [基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class) を $[M]$ と書きます。[基本類の存在一意性](../../ATOP/ATOP34/index.md#thm-atop34-fundamental-class) により、選んだ向きに対応する基本類が一つ定まります。これは各点の局所向きに対応する最高次ホモロジー類です。
 
 整数係数のホモロジー群を $H_i(M)$、コホモロジー群を $H^i(M)$ と略記します。ここで有限生成性を確保するため、Hatcher, [Algebraic Topology, Appendix, Corollaries A.8–A.9 (p.527)](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf#page=536) を用います。コンパクト位相多様体はある Euclid 空間に埋め込め、その像の開近傍から像へのレトラクション（像上では恒等となる連続写像）が存在します。従って有限単体複体のレトラクトにもなります。これは外部定理として用いる部分であり、多様体自身の三角形分割を仮定する主張ではありません。
 
 有限単体複体 $K$ への包含 $i:M\to K$ とレトラクション $r:K\to M$ について $r\circ i=\mathrm{id}_M$ です。従って誘導ホモロジー写像も $r_*i_*=\mathrm{id}$ を満たし、$H_j(M)$ は有限生成群 $H_j(K)$ の像になります。[胞体ホモロジー定理](../../ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) により後者は有限生成なので前者も有限生成です。
 
-有限生成アーベル群の自由部分の階数を $b_i$ と書きます。これが第 $i$ Betti数です。例えば $H_i=\mathbb Z^2\oplus\mathbb Z/3$ なら $b_i=2$ であり、有限巡回群の部分は数えません。[胞体数の Euler 標数](../../ATOP/ATOP22/index.md#thm-atop22-euler) で学んだ交代和を、胞体分割がなくてもホモロジーの階数から計算します。4次元での式は以下です。
+有限生成アーベル群は自由アーベル群と有限アーベル群の直和に分解できます。$H_i(M)$ の自由部分の階数を $b_i$ と書きます。これが第 $i$ Betti数です。例えば $H_i=\mathbb Z^2\oplus\mathbb Z/3$ なら $b_i=2$ であり、有限巡回群の部分は数えません。[胞体数の Euler 標数](../../ATOP/ATOP22/index.md#thm-atop22-euler) で学んだ交代和を、胞体分割がなくてもホモロジーの階数から計算します。4次元での式は以下です。
 
 $$
 \chi(M)=b_0-b_1+b_2-b_3+b_4.
@@ -56,7 +56,15 @@ $$
 \end{gathered}
 $$
 
-を得ます。自由部分からの Ext は零で、有限巡回群 $\mathbb Z/m$ からの Ext は $\mathbb Z/m$ です。後者は自由分解の $m$ 倍写像を双対化した余核です。従って左の Ext 群は有限です。右の Hom 群は自由部分の双対 $\mathbb Z^{b_i}$ で、有限部分から整数への準同型は零です。よって $H^i(M)$ の自由階数は $b_i$ です。
+を得ます。ここで $\operatorname{Hom}(A,\mathbb Z)$ はアーベル群 $A$ から整数への準同型全体の群であり、$\operatorname{Ext}$ は同定理の $\operatorname{Ext}_{\mathbb Z}^1$ の略記です。自由部分からの Ext は零です。有限巡回群 $\mathbb Z/m$（$m\ge2$）の場合、自由分解の $m$ 倍写像を整数双対化して、その余核を取ります。
+
+$$
+\operatorname{Ext}(\mathbb Z/m,\mathbb Z)
+=\operatorname{coker}(\mathbb Z\xrightarrow{m}\mathbb Z)
+\cong\mathbb Z/m.
+$$
+
+従って左の Ext 群は有限です（$i=0$ では $H_{-1}=0$ なので左端は零）。右の Hom 群は自由部分の双対 $\mathbb Z^{b_i}$ で、有限部分から整数への準同型は零です。同定理の群としての分裂により $H^i(M)$ は有限群と $\mathbb Z^{b_i}$ の直和です。よって有限生成であり、自由階数は $b_i$ です。
 
 [閉多様体のPoincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で $n=4$、係数 $\mathbb Z$ を選ぶと
 
@@ -65,7 +73,7 @@ D_M:H^i(M)\xrightarrow{\cong}H_{4-i}(M),
 \qquad a\longmapsto a\frown[M].
 $$
 
-したがって $b_i=b_{4-i}$ です。負次数のコホモロジーは零なので $i>4$ のホモロジーも零です。連結多様体は局所道連結なので道連結であり、$H_0(M)=\mathbb Z$ です。従って $b_0=b_4=1$、$b_1=b_3$ を交代和に代入して
+ここで $\frown$ は [cap積](../../ATOP/ATOP35/index.md#def-atop35-cap) であり、$i$ 次のコホモロジー類を4次の基本類に作用させると $(4-i)$ 次のホモロジー類が得られます。したがって $0\le i\le4$ では $b_i=b_{4-i}$ です。負次数のコホモロジーは零なので $i>4$ のホモロジーも零です。連結多様体は局所道連結なので道連結であり、$H_0(M)=\mathbb Z$ です。従って $b_0=b_4=1$、$b_1=b_3$ を交代和に代入して
 
 $$
 \chi(M)=1-b_1+b_2-b_1+1=2-2b_1+b_2
@@ -78,7 +86,7 @@ $$
 
 ## 2. 整数の交叉形式と単模性
 
-[4次元の中間次数交叉形式](../../ATOP/ATOP42/index.md#def-atop42-middle-intersection-form) を再利用します。$H^2(M)$ のねじれ元（ある正整数倍で零になる元）の部分群を $\operatorname{Tor}H^2(M)$ と書き、自由格子を
+[4次元の中間次数交叉形式](../../ATOP/ATOP42/index.md#def-atop42-middle-intersection-form) を再利用します。$H^2(M)$ のねじれ元（ある正整数倍で零になる元）の部分群を $\operatorname{Tor}H^2(M)$ と書きます。これは二つの群を入力とする [Tor 関手](../../ATOP/ATOP29/index.md#def-atop29-tor) とは異なる記法です。自由格子を
 
 $$
 L=H^2(M)/\operatorname{Tor}H^2(M)
@@ -90,7 +98,14 @@ $$
 Q_M(\bar a,\bar b)=\langle a\smile b,[M]\rangle
 $$
 
-です。ここで $\smile$ は [cup積](../../ATOP/ATOP31/index.md#def-atop31-cup)、括弧はコホモロジー類のホモロジー類への評価です。次数 $2+2=4$ なので基本類へ評価できます。$mt=0$ となるねじれ元 $t$ について、[cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から $m\langle t\smile b,[M]\rangle=0$ であり、整数にはねじれがないので評価は零です。第二変数も同じ理由で代表元に依存しません。[cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity) の符号は $(-1)^{2\cdot2}=1$ なので対称です。
+です。ここで $\smile$ は [cup積のコホモロジーへの降下](../../ATOP/ATOP31/index.md#thm-atop31-descend) によって得られる類の積、括弧 $\langle\ ,\ \rangle$ は [ホモロジー類への評価](../../ATOP/ATOP28/index.md#prop-atop28-evaluation) です。次数 $2+2=4$ なので基本類へ評価できます。$mt=0$ となるねじれ元 $t$ について、[cup積の双線形性](../../ATOP/ATOP31/index.md#thm-atop31-descend) から $m\langle t\smile b,[M]\rangle=0$ であり、整数にはねじれがないので評価は零です。第二変数の代表元にねじれ元 $s$ を足した場合も、$ns=0$ となる正整数 $n$ に対して
+
+$$
+n\langle a\smile s,[M]\rangle
+=\langle a\smile(ns),[M]\rangle=0
+$$
+
+となるため差は零です。従って両変数について代表元に依存せず、cup積と評価の線形性から商の上で整数値双線形形式となります。[cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity) の符号は $(-1)^{2\cdot2}=1$ なので対称です。
 
 $L$ の整数基底を $e_1,\ldots,e_{b_2}$ とすると $P_{ij}=Q_M(e_i,e_j)$ が交叉行列です。入力の係数を列ベクトル $x,y$ と書けば、双線形性により
 
@@ -99,7 +114,13 @@ Q_M\left(\sum_i x_i e_i,\sum_j y_j e_j\right)
 =\sum_{i,j}x_iP_{ij}y_j=x^\mathsf T P y.
 $$
 
-整数の交叉形式は単模、すなわち $L$ から整数双対への写像が同型になります。これは整数基底で $\det P=\pm1$ であることと同値です（階数0の空行列の行列式は1）。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) の核心を、ここで再構成します。
+整数の交叉形式は単模、すなわち $L$ から整数双対 $\operatorname{Hom}(L,\mathbb Z)$ への写像
+
+$$
+\bar a\longmapsto(\bar b\longmapsto Q_M(\bar a,\bar b))
+$$
+
+が同型になります。これは整数基底で $\det P=\pm1$ であることと同値です（階数0の空行列の行列式は1）。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) の核心を、ここで再構成します。
 
 まず [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の次数2の評価写像 $e$ は
 
@@ -110,13 +131,13 @@ $$
 \end{gathered}
 $$
 
-を満たします。左端は有限、右端は自由なので、$\ker e$ はちょうどねじれ部分です。右端は $H_2$ のねじれを零に送ります。従って $F=H_2(M)/\operatorname{Tor}H_2(M)$ とすれば
+を満たします。写像 $e$ は $a$ を $u\mapsto\langle a,u\rangle$ に送ります。左端は有限なので完全性から $\ker e$ の各元はねじれ元です。逆に $ma=0$ なら $me(a)=e(ma)=0$ となり、右端は自由群でねじれを持たないため $e(a)=0$ です。従って $\ker e$ はちょうどねじれ部分です。右端は $H_2$ のねじれを零に送ります。従って $F=H_2(M)/\operatorname{Tor}H_2(M)$ とすれば
 
 $$
 \bar e:L\xrightarrow{\cong}\operatorname{Hom}(F,\mathbb Z).
 $$
 
-一方 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の次数2の同型とその逆はねじれ元をねじれ元へ送るので、商の同型 $\bar D:L\to F$ が得られます。これを使って $\bar e(\bar a)$ を $\bar D$ と合成すると、$L$ の整数双対への同型になります。実際 [cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) により
+一方 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の次数2の同型とその逆はねじれ元をねじれ元へ送るので、商の同型 $\bar D:L\to F$ が得られます。$\bar D$ は同型なので、前合成 $\phi\mapsto\phi\circ\bar D$ は $\operatorname{Hom}(F,\mathbb Z)$ から $\operatorname{Hom}(L,\mathbb Z)$ への同型です。その逆写像は $\psi\mapsto\psi\circ\bar D^{-1}$ です。これと $\bar e$ を合成すると、$L$ から整数双対への同型になります。実際 [cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) により
 
 $$
 \begin{aligned}
@@ -127,7 +148,14 @@ $$
 \end{aligned}
 $$
 
-この同型の行列は $P^\mathsf T=P$ なので整数の逆行列を持ちます。その行列式と逆行列の行列式は整数で積が1だから $\det P=\pm1$ です。逆に整数行列で行列式が $\pm1$ なら余因子行列の転置を行列式で割った逆行列が整数係数になります。実数上で非退化（行列が可逆）という条件だけでは、この整数の逆は保証されません。
+この同型を整数基底とその双対基底（$e^j(e_k)$ が $j=k$ のとき1、それ以外は0）で表します。$\bar a=\sum_i x_i e_i$ を入力すると、その像の第 $j$ 座標は
+
+$$
+Q_M(\bar a,e_j)=\sum_i x_iP_{ij}
+=(P^\mathsf T x)_j.
+$$
+
+従って行列は $P^\mathsf T=P$ であり、同型の逆も整数係数なので整数の逆行列を持ちます。その行列式と逆行列の行列式は整数で積が1だから $\det P=\pm1$ です。逆に整数行列で行列式が $\pm1$ なら余因子行列の転置を行列式で割った逆行列が整数係数になります。実数上で非退化（行列が可逆）という条件だけでは、この整数の逆は保証されません。
 
 例えば $(2)$ という1行1列の行列は実数上で逆 $(1/2)$ を持ちますが整数の逆を持ちません。従って閉向き付き4次元多様体の自由格子の整数基底における交叉行列としては現れません。
 
@@ -141,7 +169,7 @@ $$
 (Tx')^\mathsf T P(Ty')=(x')^\mathsf T(T^\mathsf T PT)y'.
 $$
 
-従って新しい行列は $T^\mathsf T PT$ です。[慣性指数](../../../基礎科目/LA/LA6/index.md#def-la6-inertia-index) は実対称行列の正・負・零固有値の個数です。[Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) によれば、この三つ組は可逆行列による合同変換で不変です。ここでは実行列の転置と共役転置が一致するので同定理を使えます。交叉行列は単模なので零固有値はありません。
+従って新しい行列は $T^\mathsf T PT$ です。[慣性指数](../../../基礎科目/LA/LA6/index.md#def-la6-inertia-index) は実対称行列の正・負・零固有値の個数です。[Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) によれば、この三つ組は可逆行列による合同変換で不変です。ここでは $P$ は実対称行列なので Hermitian 行列でもあり、基底変更の実可逆行列 $T$ の共役転置は転置に一致します。従って同定理を使えます。固有ベクトル $v\ne0$ に対して $Pv=\lambda v$ なら、自己交叉の実数版は $v^\mathsf T Pv=\lambda v^\mathsf T v$ です。実固有ベクトルについて $v^\mathsf T v>0$ なので、固有値の符号がその方向の自己交叉の符号になります。交叉行列は単模なので零固有値はありません。
 
 <a id="def-top4d1-signature"></a>
 
@@ -158,13 +186,27 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-top4d1-signature -->
-**定義の確認**：積の向きを持つ $S^2\times S^2$ は連結閉向き付き4次元多様体です。[ATOP42の交叉形式の計算](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) に続く例の行列は
+**定義の確認**：$M=S^2\times S^2$ は連結なコンパクト境界なしの球面二つの積で、局所座標も2次元ずつの積なので4次元です。各球面の向きを順に並べた積の向きを選びます。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) に続く計算例を用います。球面の2次類 $\omega$ を基本類で1と評価するように選び、第一・第二射影 $p_1,p_2$ による引戻しを $a=p_1^*\omega,b=p_2^*\omega$ とします。[有限型コホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology) により、球面の群は自由なので $a,b$ が $H^2(M)$ の整数基底で、ねじれ商でも同じ基底です。
+
+[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) から $a^2=b^2=0$（各球面の4次群は零）、積の向きで $\langle a\smile b,[M]\rangle=1$ です。従って交叉形式を基底 $(a,b)$ で評価すると
 
 $$
+\begin{gathered}
+Q_M(a,a)=Q_M(b,b)=0,\\
+Q_M(a,b)=Q_M(b,a)=1,\\
 P=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\end{gathered}
 $$
 
-特性多項式は $\det(\lambda I-P)=\lambda^2-1$ です。根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。第一基底元の自己交叉は $Q(e_1,e_1)=0$ ですが、その座標列に行列を作用させると $(0,1)^\mathsf T$ となります。従って第一基底元は行列の核に属さず、自己交叉が零であることと零固有値の存在は別の条件です。
+この実対称行列の固有値を求めるため、$I$ を2行2列の単位行列、$\lambda$ を固有値の候補として、非零解を持つ条件 $(\lambda I-P)v=0$ を行列式で判定します。
+
+$$
+\det(\lambda I-P)
+=\det\begin{pmatrix}\lambda&-1\\-1&\lambda\end{pmatrix}
+=\lambda^2-1.
+$$
+
+根は $1,-1$ で、それぞれ固有ベクトル $(1,1)^\mathsf T,(1,-1)^\mathsf T$ を持ちます。実際、前者は $P$ で同じ列に、後者はその負の列に移ります。よって $b_2^+=b_2^-=1$ で $\sigma=0$ です。第一基底元 $a$ の自己交叉は $Q_M(a,a)=0$ ですが、その座標列 $(1,0)^\mathsf T$ に行列を作用させると $(0,1)^\mathsf T$ となります。従って第一基底元は行列の核に属さず、自己交叉が零であることと零固有値の存在は別の条件です。
 <!-- definition-example-end -->
 
 符号数は向きの選択に敏感です。向きを逆転した多様体を $-M$ と書きます。基本類だけが $-[M]$ に変わるので交叉行列は $-P$ になります。Euler標数はホモロジー群から決まるので変わりません。
@@ -174,7 +216,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（符号数とEuler標数の関係）**
 >
-> $M$ を連結閉向き付き位相4次元多様体とする。符号数とEuler標数から
+> $M$ を連結閉向き付き位相4次元多様体とする。$b_i$ を第 $i$ Betti数、$b_2^\pm$ を交叉行列の正・負固有値の個数とする。$\chi(M)$ をEuler標数、$\sigma(M)$ を符号数、$-M$ を逆向きの多様体とすると、
 >
 $$
 \begin{gathered}
@@ -204,7 +246,7 @@ $$
 
 向き反転では $P$ が $-P$ になるため固有値の正負が入れ替わり、差の符号が逆になります。ホモロジー群には向きを使わないので $\chi$ は変わりません。
 
-向きを保つ同相 $f:M\to N$ は基本類を $f_*[M]=[N]$ に移し、コホモロジーの引戻し $f^*$ はねじれ部分も同型に移します。[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) により積と引戻しを交換します。さらにコチェインの評価では、引戻したコチェインを鎖に作用させることは元のコチェインを押出した鎖に作用させることなので、
+向きを保つ同相 $f:M\to N$ は基本類を $f_*[M]=[N]$ に移し、コホモロジーの引戻し $f^*$ はねじれ部分も同型に移します。[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) により積と引戻しを交換します。さらに [コホモロジーの引戻し](../../ATOP/ATOP28/index.md#thm-atop28-pullback) の定義では、引戻したコチェインを鎖に作用させることは元のコチェインを押出した鎖に作用させることなので、
 
 $$
 \begin{aligned}
@@ -226,15 +268,15 @@ $$
 
 複素射影平面 $\mathbb{CP}^2$ は複素3次元空間の原点を除き、非零複素数倍を同一視した空間です。複素座標二つの局所模型を持つので実4次元です。単位球面からの商でコンパクトかつ連結であり、複素座標が定める向きを選びます。
 
-[複素射影空間の整数係数コホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) により、$h$ を超平面の双対類とすると
+[複素射影空間の整数係数コホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) により、$h$ を複素超平面の基本類の Poincaré 双対（2次コホモロジー類）とすると
 
 $$
-H^*(\mathbb{CP}^2)=\mathbb Z[h]/(h^3),
+H^*(\mathbb{CP}^2)\cong\mathbb Z[h]/(h^3),
 \qquad \deg h=2,\quad
 \langle h^2,[\mathbb{CP}^2]\rangle=1.
 $$
 
-次数0,2,4で各 $\mathbb Z$、次数1,3では零なので、自由階数は順に $(1,0,1,0,1)$ です。従って $\chi=3$。整数基底は $h$ だけであり
+ここで $H^*$ は全次数のコホモロジー環、$h^k$ は $k$ 回のcup積です。次数0,2,4で各 $\mathbb Z$、次数1,3では零です。第1節の[普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)による階数の一致から、ホモロジーの自由階数は順に $(1,0,1,0,1)$ です。従って $\chi=3$。整数基底は $h$ だけであり
 
 $$
 Q(rh,sh)=rs\langle h^2,[\mathbb{CP}^2]\rangle=rs.
@@ -250,7 +292,13 @@ $S^2\times S^2$ の二つの射影を $p_1,p_2$ とします。
 
 [有限型コホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-cohomology) では球面のコホモロジーにねじれがないため、次数2には二つの自由生成元 $a,b$ が現れ、次数4には積の生成元が一つ現れます。
 
-積の向きで $\langle a\smile b,[M]\rangle=1$ です。
+ここで $a^2$ は $a\smile a$ の略記です。積の向きでの評価も確認します。[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) の外積で二つの基本類を掛けると積の基本類になります。局所座標で第一因子、第二因子の順に向きを並べる規約だからです。コホモロジーの外積は $p_1^*\omega\smile p_2^*\omega$ であり、[Eilenberg–Zilber定理](../../ATOP/ATOP30/index.md#thm-atop30-eilenberg-zilber) による外積の鎖と双対評価の対応から
+
+$$
+\langle a\smile b,[M]\rangle
+=\langle\omega,[S^2]\rangle
+ \langle\omega,[S^2]\rangle=1.
+$$
 
 $H^4(S^2)=0$ なので、[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) から $a^2=p_1^*(\omega^2)=0$、$b^2=0$ です。
 
@@ -262,7 +310,7 @@ P=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
 \end{gathered}
 $$
 
-行列式は $-1$、固有値は $1,-1$。自由階数は $(1,0,2,0,1)$ なので $\chi=4,\sigma=0$ です。
+行列式は $-1$、固有値は第3節の[符号数の定義と確認例](#def-top4d1-signature)で求めた $1,-1$ です。自由階数は $(1,0,2,0,1)$ なので $\chi=4,\sigma=0$ です。
 
 整数基底でなく実数上で見ると、$a+b,a-b$ の自己交叉は $2,-2$、互いの交叉は0です。従って正方向と負方向を目で追うことができます。ただしこの二元を整数基底にすることはできません。$a=((a+b)+(a-b))/2$ と表すのに半整数の係数が必要だからです。実数の符号数と整数格子の分類を区別することが次講の出発点になります。
 
@@ -369,7 +417,7 @@ $$
 $L=\mathbb Z a\oplus\mathbb Z b$ の形式の行列が $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ とする。$u=a+b,v=a-b$ の張る部分群の形式を計算し、整数基底でないことを示せ。実数上の符号数は変わるか。
 
 <!-- solution-start -->
-双線形性から
+$Q$ を与えられた行列で表される整数値双線形形式とする。$u,v$ は元の整数格子の元であり、[交叉形式の基底表示](../../ATOP/ATOP42/index.md#def-atop42-middle-intersection-form) と同じ双線形展開を使うと
 
 $$
 \begin{aligned}
@@ -391,7 +439,7 @@ $$
 
 [Sylvesterの慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia) と一致する。
 
-新行列の行列式は $-4$ で単模でないが、元の格子に単模性がないという結論にはならない。
+新行列の行列式は $-4$ で単模でないが、元の格子に単模性がないという結論にはならない。実際、$ru+sv=(r+s)a+(r-s)b$ なので、部分群の座標は二成分が同じ偶奇の整数対に限られる。逆にそのような対 $(x,y)$ なら $r=(x+y)/2,s=(x-y)/2$ が整数であり、部分群に属する。従って新行列は元の格子全体ではなく、この部分群の整数基底での行列である。
 <!-- solution-end -->
 
 <a id="ex-top4d1-b3"></a>
@@ -408,7 +456,18 @@ $$
 =\epsilon^2\langle h^2,[M]\rangle=1.
 $$
 
-一方、向き反転なら $f_*[M]=-[M]$ であり、[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) により積と引戻しを交換します。さらにコチェインの評価では、引戻したコチェインを鎖に作用させることは元のコチェインを押出した鎖に作用させることなので、左辺は $\langle h^2,-[M]\rangle=-1$ となり矛盾する。符号数が1で、逆向きでの符号数が $-1$ であることも同じ障害を表す。Euler標数は向き反転で変わらず両方3なので、それだけではこの矛盾を得られない。
+一方、向き反転なら $f_*[M]=-[M]$ である。[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) と [コホモロジーの引戻し](../../ATOP/ATOP28/index.md#thm-atop28-pullback) の評価の関係から
+
+$$
+\begin{aligned}
+\langle f^*h\smile f^*h,[M]\rangle
+&=\langle f^*(h\smile h),[M]\rangle\\
+&=\langle h^2,f_*[M]\rangle\\
+&=\langle h^2,-[M]\rangle=-1.
+\end{aligned}
+$$
+
+先に得た1と矛盾する。[符号数とEuler標数の関係](#prop-top4d1-signature-relations) から、符号数が1で逆向きでの符号数が $-1$ であることも同じ障害を表す。Euler標数は向き反転で変わらず両方3なので、それだけではこの矛盾を得られない。
 <!-- solution-end -->
 
 <a id="ex-top4d1-c1"></a>
@@ -434,7 +493,7 @@ P_M=\begin{pmatrix}0&1\\1&0\end{pmatrix},
 \quad \det(\lambda I-P_M)=\lambda^2-1.
 $$
 
-固有値は $1,-1$ なので $\sigma(M)=0$。
+固有値は $1,-1$ なので [符号数の定義](#def-top4d1-signature) から $\sigma(M)=1-1=0$。
 
 $N$ では次数の組が $(0,0),(1,0),(0,3),(1,3)$ なので
 
