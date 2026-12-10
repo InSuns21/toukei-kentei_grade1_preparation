@@ -1,0 +1,47 @@
+chapter: BSD12
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD7, BSD11, MF4, MF8, EC4]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd12-jacobian
+    name: "曲線のJacobianと基点付き積分写像"
+    kind: definition
+    introduction: formal
+    requires: [complex-analysis.holomorphic-one-form, elliptic-curve.period-lattice, complex-analysis.complex-torus]
+  - id: elliptic-curve.bsd12-integral-map
+    name: "周期条件による積分写像"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd12-jacobian, elliptic-curve.inverse-uniformization]
+  - id: elliptic-curve.bsd12-optimal
+    name: "最適商"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd12-jacobian, elliptic-curve.isogeny]
+  - id: elliptic-curve.bsd12-optimal-quotient
+    name: "newformに対応する最適商"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（newformに対応する最適商：引用）"]
+    requires: [elliptic-curve.bsd12-optimal, modular-forms.modular-curve, modular-forms.weight-two-differentials, modular-forms.newform-theory, modular-forms.modular-parametrization-exists]
+  - id: elliptic-curve.bsd12-manin
+    name: "最適写像のManin定数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd12-optimal-quotient, elliptic-curve.neron-differential]
+  - id: elliptic-curve.bsd12-modular-degree
+    name: "最適写像のモジュラー次数"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd12-optimal-quotient, elliptic-curve.isogeny-degree]
+  - id: elliptic-curve.bsd12-degree-area
+    name: "引き戻し微分による次数の面積公式"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd12-manin, elliptic-curve.bsd12-modular-degree, elliptic-curve.complex-period-area]
+  - id: elliptic-curve.bsd12-optimal-periods
+    name: "最適写像の周期群"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd12-integral-map, elliptic-curve.bsd12-manin, elliptic-curve.bsd12-optimal]
