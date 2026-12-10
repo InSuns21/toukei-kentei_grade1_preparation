@@ -408,7 +408,9 @@ $$
 
 ここで $v$ は $\ell\nmid m=n/\ell$ のとき $H_m/K$ で完全分裂します。
 
-[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) と [環類体の定義](../BSD13/index.md#def-bsd13-ring-class-field) を使います。$\ell\mathcal O_K$ は導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ は導手を割る各素数で有理整数の単数です。従ってそのイデールを大域元 $\ell$ で割ったものは各局所orderの単数部分群に属し、Artin像が自明になります。
+[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) により、環類体での完全分裂はArtin像が自明であることと同値です。
+
+[環類体の定義](../BSD13/index.md#def-bsd13-ring-class-field) に現れる局所単数部分群を調べます。$\ell\mathcal O_K$ は導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ は導手を割る各素数で有理整数の単数です。従ってそのイデールを大域元 $\ell$ で割ったものは各局所orderの単数部分群に属し、Artin像が自明になります。
 
 $H_n/H_m$ の $\ell$ 上の局所拡大では、局所Artin写像が単数群を慣性群（剰余体への作用が恒等である元の群）へ送ります。環類体を定義する単数部分群との商は、$\mathcal O_{K_v}^\times/(\mathbb Z_\ell+\ell\mathcal O_{K_v})^\times$ です。還元の核 $1+\ell\mathcal O_{K_v}$ は分母に含まれ、分母の剰余像は $\mathbb F_\ell^\times$ です。従って単数因子
 
