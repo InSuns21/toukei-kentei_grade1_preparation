@@ -159,7 +159,36 @@ $$
 0\to\mathbb Z\xrightarrow{\ell}\mathbb Z\to\mathbb F_\ell\to0
 $$
 
-に由来する接続準同型 $\beta_\ell:H^j(X;\mathbb F_\ell)\to H^{j+1}(X;\mathbb Z)$ をBockstein準同型という。これは剰余係数の閉コチェインを整数コチェイン $c$ に持ち上げ、余境界が $\ell$ で割れることから $\delta c/\ell$ の類を取る操作である。別の持上げとの差は $\ell b$ なので、割った余境界の差は $\delta b$ となる。代表を剰余係数の余境界 $\delta\bar v$ だけ変える場合、$\bar v$ の整数持上げ $v$ を選べば新しい持上げは $c+\delta v+\ell b$ と書け、$\delta^2=0$ から割った余境界の差はやはり $\delta b$ となる。$\ell\beta_\ell([c])=[\delta c]=0$ となるため、像は常に $\ell$ 倍で消える。
+に由来する接続準同型
+
+$$
+\beta_\ell:H^j(X;\mathbb F_\ell)\longrightarrow H^{j+1}(X;\mathbb Z)
+$$
+
+をBockstein準同型という。剰余係数の閉コチェインの整数持上げを $c$ とする。余境界 $\delta c$ は $\ell$ で割れるので、
+
+$$
+\beta_\ell([\bar c])=[\delta c/\ell]
+$$
+
+と定める。この右辺は $\delta^2c=0$ により閉コチェインの類である。
+
+別の持上げが $c+\ell b$ であれば、割った余境界の差は $\delta b$ となり、同じコホモロジー類を与える。
+
+代表を剰余係数の余境界 $\delta\bar v$ だけ変える場合、$\bar v$ の整数持上げを $v$ とする。新しい持上げとその余境界は
+
+$$
+c'=c+\delta v+\ell b,\qquad
+\frac{\delta c'}{\ell}=\frac{\delta c}{\ell}+\delta b
+$$
+
+となる。ここでは $\delta^2=0$ を使った。したがって代表にも依存しない。また
+
+$$
+\ell\beta_\ell([\bar c])=[\delta c]=0
+$$
+
+となるため、像は常に $\ell$ 倍で消える。
 
 原論文が用いるSteenrod演算は剰余係数のコホモロジー類から、より高い次数の類を作る自然な加法的演算である。奇素数 $\ell$ について第一簡約冪 $\mathcal P^1$ は次数を $2(\ell-1)$ 上げ、$\ell=2$ では $Sq^2$ が次数を2上げる。本講では演算の構成や一般公理を用いず、次の合成の始域・終域と引用定理のみを使う。
 
@@ -212,7 +241,7 @@ $\ell\alpha=0$ だから $\ell r_{\mathbb C}(\alpha)=0$。複素ベクトル空�
 しかし $\ell r_{\mathbb Q}(\alpha)=r_{\mathbb Q}(\ell\alpha)=0$ であり、有理ベクトル空間で $\ell$ を割れば $r_{\mathbb Q}(\alpha)=0$。零有理サイクルの類がちょうどこれである。よってこの類は有理版の反例にはならない。
 <!-- proof-end -->
 
-位相的障害の消滅は必要条件であって十分条件とは述べていない。また整数反例がすべて捩れ元であるという結論も出ない。例えば第2節の群の模型は捩れを持たない格子でも有限指数の部分群が全射性を妨げ得ることを示した。
+位相的障害が消えることは代数的サイクル類であるための必要条件である。逆向きの含意はこの定理からは得られない。また整数反例がすべて捩れ元であるという結論も出ない。例えば第2節の群の模型は捩れを持たない格子でも有限指数の部分群が全射性を妨げ得ることを示した。
 
 ## 5. 演習
 
@@ -313,7 +342,20 @@ $X$ を滑らかな連結複素射影多様体とし、$u\in H^4(X;\mathbb Z)$ �
 <!-- solution-start -->
 ### 詳細解答
 
-$\rho_2$ は次数4のまま、$Sq^2$ は次数を2上げて6、$\beta_2$ は1上げて7。終域は $H^7(X;\mathbb Z)$ である。$2u=0$ から $r_{\mathbb C}(u)=0$、従って[整数Hodge類](#def-hcp11-integral-class)である。[Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件に反するので整数サイクル類ではない。しかし $2r_{\mathbb Q}(u)=0$ から $r_{\mathbb Q}(u)=0$、零サイクルの有理係数類である。
+各演算による次数と係数の変化を順に書くと
+
+$$
+H^4(X;\mathbb Z)
+\xrightarrow{\rho_2}H^4(X;\mathbb F_2)
+\xrightarrow{Sq^2}H^6(X;\mathbb F_2)
+\xrightarrow{\beta_2}H^7(X;\mathbb Z)
+$$
+
+となる。終域は整数係数の7次コホモロジー群である。
+
+$2u=0$ から $r_{\mathbb C}(u)=0$ となる。従って[整数Hodge類](#def-hcp11-integral-class)である。[Atiyah–Hirzebruchの位相的障害と捩れ反例](#thm-hcp11-ah-obstruction)の必要条件に反するので整数サイクル類ではない。
+
+一方、$2r_{\mathbb Q}(u)=0$ から $r_{\mathbb Q}(u)=0$ となる。これは零サイクルの有理係数類である。
 <!-- solution-end -->
 
 <a id="ex-hcp11-c1"></a>
