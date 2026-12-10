@@ -7,3 +7,4 @@
 4. [MCR4 計算量的識別不可能性とゲーム](textbook/volumes/dream_thater/計算系/MCR/MCR4/index.md)
 5. [MCR5 一方向関数とhard-core bit](textbook/volumes/dream_thater/計算系/MCR/MCR5/index.md)
 6. [MCR6 擬似乱数生成器](textbook/volumes/dream_thater/計算系/MCR/MCR6/index.md)
+7. [MCR7 擬似乱数関数](textbook/volumes/dream_thater/計算系/MCR/MCR7/index.md)
