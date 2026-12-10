@@ -1,0 +1,51 @@
+chapter: RHP17
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP16, AFR22, LA6]
+forward_references: []
+concepts:
+  - id: rh-proof-study.normalized-bessel-gram
+    name: "Bessel列の規格化Gram作用素"
+    kind: definition
+    introduction: formal
+    requires: [linear.finite-dimensional-adjoint, rh-proof-study.bessel-poincare]
+  - id: rh-proof-study.poincare-nonvanishing
+    name: "対角Gram誤差による列の非消滅"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.normalized-bessel-gram, linear.orthonormal-extension]
+  - id: rh-proof-study.gram-second-moment
+    name: "Gram二乗平均による像の次元評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.normalized-bessel-gram, linear.complex-normal-spectral-theorem, linear.hermitian-psd-operator]
+  - id: rh-proof-study.gram-compression
+    name: "等長埋め込みによるGram圧縮"
+    kind: lemma
+    introduction: formal
+    requires: [rh-proof-study.normalized-bessel-gram]
+  - id: rh-proof-study.bessel-frame-estimate
+    name: "ほぼ直交性からの二乗平均評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.gram-compression, rh-proof-study.gram-second-moment]
+  - id: rh-proof-study.bessel-pair-bound
+    name: "主行と閉路型誤差の二乗和評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.near-orthogonality-assembly
+    name: "ほぼ直交性の誤差の合成"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.normalized-bessel-gram, rh-proof-study.bessel-pair-bound]
+  - id: rh-proof-study.pretrace-multiplicity-error
+    name: "pre-traceによる重複度誤差の還元"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.label-share-to-dimension
+    name: "ラベル重みから行の次元割合への移行"
+    kind: proposition
+    introduction: formal
+    requires: []

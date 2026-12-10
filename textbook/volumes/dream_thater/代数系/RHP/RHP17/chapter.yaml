@@ -1,0 +1,29 @@
+id: "RHP17"
+title: "ほぼ直交性と次元評価"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP16, AFR22, LA6]
+official_scope: []
+learning_objectives:
+  - 規格化Gram作用素の対角誤差から核の次元と列の非零性を導く
+  - 二乗平均と列の圧縮から階数および余次元を評価する
+  - 核の項分類と二乗和の評価からほぼ直交性を条件付きで組み立てる
+  - pre-traceの単位元項・近遠軌道・旗の体積と重複度の誤差を区別する
+  - ラベルの重みと次元の比較から行の割合を評価しBesselIdへの依存順を確認する
+definitions:
+  - { id: RHP17-DEF-01, name: "Bessel列の規格化Gram作用素" }
+theorems:
+  - { id: RHP17-LEM-01, name: "対角Gram誤差による列の非消滅" }
+  - { id: RHP17-PROP-02, name: "Gram二乗平均による像の次元評価" }
+  - { id: RHP17-LEM-03, name: "等長埋め込みによるGram圧縮" }
+  - { id: RHP17-PROP-04, name: "ほぼ直交性からの二乗平均評価" }
+  - { id: RHP17-PROP-05, name: "主行と閉路型誤差の二乗和評価" }
+  - { id: RHP17-PROP-06, name: "ほぼ直交性の誤差の合成" }
+  - { id: RHP17-PROP-07, name: "pre-traceによる重複度誤差の還元" }
+  - { id: RHP17-PROP-08, name: "ラベル重みから行の次元割合への移行" }
+canonical_examples: ["規格化した複素列", "対角Gram誤差", "旗の密度積分", "ラベルの確率重み", "巡回置換の平行移動"]
+problem_patterns: [RHP17-A1, RHP17-A2, RHP17-A3, RHP17-A4, RHP17-B1, RHP17-B2, RHP17-B3, RHP17-B4, RHP17-B5, RHP17-C1, RHP17-C2]
+exercise_counts: { level_a: 4, level_b: 5, level_c: 2, level_d: 0 }
+estimated_hours: { reading: 9, exercises: 6, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
