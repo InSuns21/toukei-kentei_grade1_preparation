@@ -6,7 +6,7 @@
 
 ## 2. 虚二次体の整環を格子にする
 
-負の平方因子を持たない整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$、その判別式を $D_K$ とします。整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。
+平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$、その判別式を $D_K$ とします。整数環の中で積を保つ階数2の格子を考えると、最大の整数環だけでなく、整数倍した第二基底を使うものも現れます。
 
 <a id="def-bsd13-order"></a>
 
@@ -137,7 +137,7 @@ $$
 
 ### 証明の見取り図
 
-各 $p^e$ で二根のうち一方を選び、法 $N$ の環準同型を作ります。その核は導手と互いに素なので可逆です。可逆イデアルを局所的に基底一つで生成できることを使うと、格子商の大きさだけでなく巡回性も分かります。
+各 $p^e$ で二根のうち一方を選び、法 $N$ の環準同型を作ります。二つの共役根の差が法 N の単数となるので、共役イデアルとの積を計算して可逆性を示します。可逆イデアルを局所的に基底一つで生成できることを使うと、格子商の大きさだけでなく巡回性も分かります。
 
 <!-- proof-start -->
 ### 証明
@@ -190,7 +190,7 @@ $k(\omega-7)/11\in\mathcal O$ なら $\omega$ の係数 $k/11$ が整数でな�
 
 <!-- formal-statement-start -->
 > **定義（向きを固定したCM点）**
-> Heegner仮定と $\gcd(c,ND_K)=1$ の下で、前節の可逆イデアル $\mathfrak n$ を固定する。可逆分数イデアル $\mathfrak a$ に対応する点 $x_c(\mathfrak a)\in X_0(N)(\mathbb C)$ を巡回同種写像
+> Heegner仮定と $\gcd(c,ND_K)=1$ の下で、[巡回格子商の定理](#thm-bsd13-cyclic) で構成した可逆整イデアル $\mathfrak n$ を固定する。可逆分数イデアル $\mathfrak a$ に対応する点 $x_c(\mathfrak a)\in X_0(N)(\mathbb C)$ を巡回同種写像
 
 $$
 \mathbb C/\mathfrak a\to
@@ -210,7 +210,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（CM相互法則：引用）**
-> 上記の $K,N,c,\mathfrak n$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。算術的Frobeniusで正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
+> Heegner仮定を満たす虚二次体 $K$ と正整数 $N$、$\gcd(c,ND_K)=1$ の正整数 $c$ を取る。前節で構成した向きを固定するイデアル $\mathfrak n$ と任意の可逆分数イデアル $\mathfrak a,\mathfrak b$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。算術的Frobeniusで正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
 
 $$
 \sigma x_c(\mathfrak a)=x_c(\mathfrak b^{-1}\mathfrak a)
@@ -305,7 +305,7 @@ $\mathcal O=\mathbb Z[i]$、$N=25$ とする。法5の根2から $T^2+1$ の根�
 ### BSD13-B3 Artin作用の向き
 - Level: B
 
-$\operatorname{Pic}(\mathcal O_c)$ が位数3の巡回群で生成元を $[\mathfrak b]$ とする。$\sigma=\operatorname{Art}([\mathfrak b])$ としたとき、$x_c,\sigma x_c,\sigma^2x_c,\sigma^3x_c$ をイデアル類で表し、相異なる点の個数を求めよ。
+第6節のHeegner仮定・導手条件・向きの選択の下で、$\operatorname{Pic}(\mathcal O_c)$ が位数3の巡回群で生成元を $[\mathfrak b]$ とする。$\sigma=\operatorname{Art}([\mathfrak b])$ としたとき、$x_c,\sigma x_c,\sigma^2x_c,\sigma^3x_c$ をイデアル類で表し、相異なる点の個数を求めよ。
 
 <!-- solution-start -->
 **詳細解答**。[CM相互法則](#thm-bsd13-reciprocity) を順に適用すると $x_c(\mathcal O_c), x_c(\mathfrak b^{-1}), x_c(\mathfrak b^{-2}), x_c(\mathfrak b^{-3})$。位数3なので逆冪の類は順に $1,[\mathfrak b]^2,[\mathfrak b],1$。最初の3類は異なり、出発トーラスの同型なら同じイデアル類になるため点も3個。最後は最初と一致する。射で $E$ へ送った像の個数は3以下であり、3とは限らない。
@@ -316,7 +316,7 @@ $\operatorname{Pic}(\mathcal O_c)$ が位数3の巡回群で生成元を $[\math
 ### BSD13-C1 Heegner点の定義体と共役和
 - Level: C
 
-$E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。(1) $r=5$ でCM点を構成せよ。(2) $G=\operatorname{Gal}(H_1/K)$ とし、$Q=\sum_{\sigma\in G}\sigma\phi(x_1)$ が $K$ 上の点になることを示せ。(3) この議論だけでは $Q$ の無限位数性を示せない理由を述べよ。
+$E/\mathbb Q$ の導手が $11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とする。$\phi:X_0(11)\to E$ は有理数体上のモジュラー写像とする。(1) $r=5$ でCM点を構成せよ。(2) $G=\operatorname{Gal}(H_1/K)$ とし、$Q=\sum_{\sigma\in G}\sigma\phi(x_1)$ が $K$ 上の点になることを示せ。(3) この議論だけでは $Q$ の無限位数性を示せない理由を述べよ。
 
 <!-- solution-start -->
 **詳細解答**。(1) $\omega^2-\omega+2=0$ で $g(5)=22$、$g'(5)=9$ は法11で非零。$g$ の他根7も異なるからHeegner仮定を満たす。$\mathfrak n=(11,\omega-5)$、$\mathfrak n^{-1}=(1/11)(11,\omega-7)$。 [巡回格子商の定理](#thm-bsd13-cyclic) により恒等写像から得る商の核は位数11の巡回群で両端のCM環は $\mathcal O_K$。従って $x_1$ が定まる。(2) [CM相互法則](#thm-bsd13-reciprocity) により $x_1\in X_0(11)(H_1)$ なので、$\phi$ の定義体が $\mathbb Q$ であることから $\phi(x_1)\in E(H_1)$。任意の $\tau\in G$ について
