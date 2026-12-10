@@ -319,10 +319,10 @@ $$
 >
 > 一般位置項 $G$ とその他の非退化項 $N$ を互いに素な有限または可算集合とし、各項 $t$ にそれぞれ固定されたHilbert空間の元 $o_t,v_t$、行 $r(t)$ とその有限ラベル $i(r(t))$ を対応させる。$\sum_t\|o_t\|,\sum_t\|v_t\|$ は有限とする。$S=G,N$ について次の和を取る。
 
-$
+$$
 O_S=\sum_{t\in S}o_t,\qquad
 v_i(S)=\sum_{\substack{t\in S\\i(r(t))=i}}v_t.
-$
+$$
 
 >
 > $\Gamma_1>0,\ P\ge0$ と Hermitian 行列 $\Gamma$ があり、$\Gamma\le P\Gamma_1 I$（差が半正定値）で、両集合について
@@ -336,14 +336,14 @@ $$
 >
 > 同一行の順序付き対の集合 $B$ について、符号付き和と絶対値和を次で定める。
 
-$
+$$
 \begin{aligned}
 \Sigma(B)&=\Gamma_1\sum_{(t,t')\in B}\operatorname{Re}\langle v_t,v_{t'}\rangle,\\
 \Sigma_{\mathrm{abs}}(B)&=\Gamma_1\sum_{(t,t')\in B}|\langle v_t,v_{t'}\rangle|.
 \end{aligned}
-$
+$$
 
->$G$ の対が主行 $M$ と二種の閉路型の対 $B_1,B_2$ に分割され、$N$ の対が $C_1,C_2$ に分割されるとする。$d\ge0,\ A,\epsilon,\epsilon'\ge0$ について
+> $G$ の対が主行 $M$ と二種の閉路型の対 $B_1,B_2$ に分割され、$N$ の対が $C_1,C_2$ に分割されるとする。$d\ge0,\ A,\epsilon,\epsilon'\ge0$ について
 
 $$
 \begin{aligned}
