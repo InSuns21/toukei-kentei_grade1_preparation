@@ -1,0 +1,28 @@
+id: BSD20
+title: "精密BSDのp部分・岩澤理論・例の数値検算・高階数の停止線"
+volume: foundations
+status: supplementary
+prerequisites: [BSD19, BSD1, BSD2, BSD6, BSD8, IWA19, IWA20]
+official_scope: []
+learning_objectives:
+  - 精密BSD式を素数別付値の等式に分解し復元条件を説明する
+  - 岩澤加群の定数項特殊化と補間因子の役割を計算する
+  - 解析的階数0と1の既知のp部分定理の仮定を区別する
+  - 実在曲線の局所因子と精密式を数値検算し予測と証明を分ける
+  - 高階数で従来の単純零点の方法が適用できない理由を説明する
+definitions:
+  - { id: BSD20-DEF-01, name: "精密BSD式のp部分" }
+theorems:
+  - { id: BSD20-THM-01, name: "全素数の付値からの精密式の復元" }
+  - { id: BSD20-THM-02, name: "巡回岩澤加群の定数項特殊化" }
+  - { id: BSD20-THM-03, name: "Skinnerの解析的階数0のp部分：引用" }
+  - { id: BSD20-THM-04, name: "Jetchev–Skinner–Wanの解析的階数1のp部分：引用" }
+canonical_examples:
+  - "素数別の会計と例外素数"
+  - "巡回岩澤加群の定数項"
+  - "Cremona 11a1 の局所因子と特殊値"
+problem_patterns: [BSD20-A1, BSD20-A2, BSD20-A3, BSD20-A4, BSD20-B1, BSD20-B2, BSD20-B3, BSD20-B4, BSD20-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
