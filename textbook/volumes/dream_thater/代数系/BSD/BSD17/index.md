@@ -13,11 +13,13 @@
 <a id="def-bsd17-prime"></a>
 
 <!-- formal-statement-start -->
-> **定義（Kolyvagin補助素数）**
-> 上記の $E,K,p$ に対し、素数 $\ell$ が $\ell\nmid Ndp$、$K$ で惰性、かつ
->
-> $p\mid \ell+1,\qquad p\mid a_\ell$
->
+> **定義（Kolyvagin補助素数）**  
+> 導手 $N$ の楕円曲線 $E/\mathbb Q$、判別式 $d$ の虚二次体 $K$、奇素数 $p\nmid Nd$ に対し、素数 $\ell$ が $\ell\nmid Ndp$、$K$ で惰性、かつ
+
+$$
+p\mid \ell+1,\qquad p\mid a_\ell
+$$
+
 > を満たすとき、$\ell$ をKolyvagin補助素数とする。その相異なる有限個の積を $n$ とし、空積 $n=1$ も許す。
 <!-- formal-statement-end -->
 
@@ -51,13 +53,13 @@ $$
 <a id="thm-bsd17-norm"></a>
 
 <!-- formal-statement-start -->
-> **定理（Heegner点の導手間トレース関係：引用）**
+> **定理（Heegner点の導手間トレース関係：引用）**  
 > 上記のHeegner仮定、単数条件、互いに素な平方自由導手 $n=m\ell$（$\ell$ は補助素数）の下で、整合的に選んだ点 $y_n,y_m$ は
->
-> $$
-> \operatorname{Tr}_{H_n/H_m} y_n=a_\ell y_m
-> $$
->
+
+$$
+\operatorname{Tr}_{H_n/H_m} y_n=a_\ell y_m
+$$
+
 > を満たす。
 <!-- formal-statement-end -->
 
@@ -70,14 +72,14 @@ Gross [1] Proposition 3.7 のノルム関係を使います。Hecke作用 $T_\el
 <a id="def-bsd17-derivative"></a>
 
 <!-- formal-statement-start -->
-> **定義（Kolyvagin派生作用素）**
+> **定義（Kolyvagin派生作用素）**  
 > 位数 $q=\ell+1$ の巡回群 $\Gamma_\ell=\langle\sigma_\ell\rangle$ に対し、整数群環の元
->
-> $$
-> T_\ell=\sum_{i=0}^{q-1}\sigma_\ell^i,\qquad
-> D_\ell=\sum_{i=1}^{q-1}i\sigma_\ell^i
-> $$
->
+
+$$
+T_\ell=\sum_{i=0}^{q-1}\sigma_\ell^i,\qquad
+D_\ell=\sum_{i=1}^{q-1}i\sigma_\ell^i
+$$
+
 > をそれぞれトレース作用素、派生作用素とする。$D_n=\prod_{\ell\mid n}D_\ell$ とし、$D_1=1$ とする。
 <!-- formal-statement-end -->
 
@@ -88,13 +90,13 @@ Gross [1] Proposition 3.7 のノルム関係を使います。Hecke作用 $T_\el
 <a id="thm-bsd17-identity"></a>
 
 <!-- formal-statement-start -->
-> **定理（派生作用素の恒等式）**
+> **定理（派生作用素の恒等式）**  
 > 位数 $q$ の巡回群の上記の作用素について
->
-> $$
-> (\sigma_\ell-1)D_\ell=q-T_\ell
-> $$
->
+
+$$
+(\sigma_\ell-1)D_\ell=q-T_\ell
+$$
+
 > が整数群環で成立する。
 <!-- formal-statement-end -->
 
@@ -131,7 +133,7 @@ $S_n$ を $G_n/\Gamma_n$ の剰余類代表の集合とし、$J_n=\sum_{s\in S_n
 <a id="thm-bsd17-invariance"></a>
 
 <!-- formal-statement-start -->
-> **定理（派生点の剰余類の不変性）**
+> **定理（派生点の剰余類の不変性）**  
 > 第1〜3節の仮定とHeegner点の導手間トレース関係の下で $P_n=J_nD_n y_n$ と置く。このとき $[P_n]\in E(H_n)/pE(H_n)$ は $G_n$ によって固定され、剰余類代表集合 $S_n$ の選択に依存しない。$n=1$ のとき $P_1=\operatorname{Tr}_{H_1/K}y_1$ である。
 <!-- formal-statement-end -->
 
@@ -173,13 +175,13 @@ $E(H_n)[p]=0$ を追加仮定とします。これは大域的な条件で、補
 <a id="def-bsd17-class"></a>
 
 <!-- formal-statement-start -->
-> **定義（Kolyvagin類）**
+> **定義（Kolyvagin類）**  
 > 第5節の仮定に加えて $E(H_n)[p]=0$ とする。$\operatorname{res}_{H_n/K}$ による像が $\delta_{H_n}([P_n])$ となる一意の類
->
-> $$
-> \kappa_n\in H^1(K,E[p])
-> $$
->
+
+$$
+\kappa_n\in H^1(K,E[p])
+$$
+
 > をKolyvagin類とする。
 <!-- formal-statement-end -->
 
@@ -188,7 +190,7 @@ $E(H_n)[p]=0$ を追加仮定とします。これは大域的な条件で、補
 <a id="thm-bsd17-descent"></a>
 
 <!-- formal-statement-start -->
-> **定理（Kolyvagin類の降下）**
+> **定理（Kolyvagin類の降下）**  
 > 第5節の仮定と $E(H_n)[p]=0$ の下で上の類は存在し一意である。代表集合 $S_n$ を変えても同じ類であり、$n=1$ なら $\kappa_1=\delta_K([P_1])$ である。
 <!-- formal-statement-end -->
 
@@ -228,18 +230,18 @@ $n=1$ では $P_1\in E(K)$。同じ $p$ 分点を使えば $\delta_K([P_1])$ の
 <a id="def-bsd17-local"></a>
 
 <!-- formal-statement-start -->
-> **定義（補助素点の横断局所条件）**
+> **定義（補助素点の横断局所条件）**  
 > $\ell\mid n$ を補助素数、$v=\ell\mathcal O_K$、$w$ を $H_n$ の $v$ 上の素点とする。横断局所条件を
->
-> $$
-> H^1_{\mathrm{tr}}(K_v,E[p])
-> =\ker\bigl(H^1(K_v,E[p])\to H^1(H_{n,w},E[p])\bigr)
-> $$
->
+
+$$
+H^1_{\mathrm{tr}}(K_v,E[p])
+=\ker\bigl(H^1(K_v,E[p])\to H^1(H_{n,w},E[p])\bigr)
+$$
+
 > とする。
 <!-- formal-statement-end -->
 
-ここで $v$ は $\ell\nmid m=n/\ell$ のとき $H_m/K$ で完全分裂します。$\ell\mathcal O_K$ が導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ が有理整数なので環類体のArtin像が自明だからです。$H_n/H_m$ の $\ell$ 上の局所拡大は、類体論の単数因子 $\mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times$ が慣性群そのものになるため、次数 $\ell+1$ の完全分岐拡大です。従って $H_{n,w}/K_v$ は導手の他の素数に依存せず、$H_\ell$ の完備化で表せます。
+ここで $v$ は $\ell\nmid m=n/\ell$ のとき $H_m/K$ で完全分裂します。$\ell\mathcal O_K$ が導手 $m$ と互いに素な主イデアルで、生成元 $\ell$ が有理整数なので環類体のArtin像が自明だからです。$H_n/H_m$ の $\ell$ 上の局所拡大は、類体論の単数因子 $\mathbb F_{\ell^2}^{\times}/\mathbb F_\ell^\times$ が慣性群そのものになるため、次数 $\ell+1$ の完全分岐拡大です。さらに $H_n=H_mH_\ell$ です。実際、$\Gamma_n$ 内で $H_m,H_\ell$ を固定する部分群はそれぞれ $\Gamma_\ell,\prod_{r\mid m}\Gamma_r$ で、共通部分は自明です。$H_m$ の完備化は $K_v$ 自身なので $H_{n,w}/K_v$ は導手の他の素数に依存せず、$H_\ell$ の完備化で表せます。
 
 <!-- definition-example-start: def-bsd17-local -->
 **定義の確認**。この拡大の群は位数 $q=\ell+1$ の巡回群。第2節により係数 $M=E[p]$ 上の局所Galois作用は自明です。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) によりこの核は $\operatorname{Hom}(\mathbb Z/q\mathbb Z,M)$ と同型です。生成元を任意の $t\in M$ に送る準同型が存在する条件は $qt=0$。$p\mid q$ と $pt=0$ により常に成立し、生成元への値で一意です。例えば $\ell=17,p=3$ では $q=18$ で $M\simeq(\mathbb Z/3\mathbb Z)^2$、核には9個の元があります。
@@ -248,9 +250,9 @@ $n=1$ では $P_1\in E(K)$。同じ $p$ 分点を使えば $\delta_K([P_1])$ の
 <a id="thm-bsd17-local"></a>
 
 <!-- formal-statement-start -->
-> **定理（Kolyvagin類の局所制限）**
+> **定理（Kolyvagin類の局所制限）**  
 > 第6節の降下の仮定の下で次が成立する。
->
+
 > 1. $v\nmid npN$ の有限素点では $\operatorname{loc}_v\kappa_n$ は非分岐で、局所Kummer像に属する。
 > 2. $\ell\mid n$ の素点 $v$ では $\operatorname{loc}_v\kappa_n$ は横断局所条件に属する。
 > 3. $K$ の無限素点では $\operatorname{loc}_v\kappa_n=0$。
@@ -265,7 +267,7 @@ $n=1$ では $P_1\in E(K)$。同じ $p$ 分点を使えば $\delta_K([P_1])$ の
 
 (1) $F=K_v,L=H_{n,w}$ と置きます。$L/F$ は非分岐なので最大非分岐拡大は共通、慣性群 $I_L=I_F$ です。$P_n$ は $E(L)$ の点で、剰余体の代数閉包上で $p$ 分点を選び、有限非分岐拡大に持ち上げられます。詳しくは $[p]$ が剰余標数と互いに素な次数の有限エタール写像であるため、剰余体で $p$ 分点を取ってHenselで持ち上げることができます。従って $\delta_L([P_n])$ の慣性群への制限は零です。$\kappa_n$ の $L$ への制限はこの類なので $I_F$ への制限も零です。
 
-局所Kummer像が非分岐部分群と一致することを確認します。[良還元における非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) により $I_F$ は $M=E[p]$ に自明に作用します。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) から非分岐部分は $H^1(\widehat{\mathbb Z},M)$。算術的Frobenius $F_v$ への余サイクルの値を取ると $M/(F_v-1)M$ と同型です。任意の値が連続な余サイクルを与える理由は、$F_v$ の作用の有限位数を $h$ とすれば $hp$ 回分の値の和が $p$ 倍となり零になるので、有限巡回商を通るからです。有限群上の自己準同型 $F_v-1$ に対し、余核と核の位数は等しく、非分岐部分の位数は $\#M^{F_v}$。
+局所Kummer像が非分岐部分群と一致することを確認します。[良還元における非分岐性](../BSD8/index.md#thm-bsd8-good-unramified) により $I_F$ は $M=E[p]$ に自明に作用します。[膨張制限完全列](../../GCO/GCO2/index.md#thm-gco2-inflation-restriction) から非分岐部分（[非分岐一次コホモロジー](../../GCO/GCO6/index.md#def-gco6-unramified)）は $H^1(\widehat{\mathbb Z},M)$。算術的Frobenius $F_v$ への余サイクルの値を取ると $M/(F_v-1)M$ と同型です。任意の値が連続な余サイクルを与える理由は、$F_v$ の作用の有限位数を $h$ とすれば $hp$ 回分の値の和が $p$ 倍となり零になるので、有限巡回商を通るからです。有限群上の自己準同型 $F_v-1$ に対し、余核と核の位数は等しく、非分岐部分の位数は $\#M^{F_v}$。
 
 還元の核は $p$ 可除で、還元は全射なので $E(F)/pE(F)\simeq\widetilde E(k_v)/p\widetilde E(k_v)$。この有限群の位数は $\#\widetilde E(k_v)[p]=\#M^{F_v}$ です（良還元・$v\nmid p$ により $p$ 位数点の還元は同型）。[Kummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) による単射の像は既に非分岐部分に含まれ、位数が一致したので等しいです。
 
