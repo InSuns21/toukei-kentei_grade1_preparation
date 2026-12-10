@@ -2,23 +2,29 @@
 
 ## 1. 曲率の値を異なる時刻で比較する
 
-[スカラー曲率発展式](../RFL3/index.md#thm-rfl3-scalar-evolution) は
+$R$ はスカラー曲率、$\operatorname{Ric}$ は Ricci テンソル、$\Delta$ は各時刻の計量に関する Laplace 作用素とします。[スカラー曲率発展式](../RFL3/index.md#thm-rfl3-scalar-evolution) は
 
 $$
 \partial_t R=\Delta R+2|\operatorname{Ric}|^2
 $$
 
-です。ここで $R$ はスカラー曲率、$\operatorname{Ric}$ は Ricci テンソル、$\Delta$ は各時刻の計量に関する Laplace 作用素です。反応項は非負ですが、ある点で Laplace 項が負なら、この式だけからその点の曲率の増加は従いません。[スカラー曲率下限の評価](../RFL7/index.md#thm-rfl7-scalar-lower-bound) による最小値の制御とは別に、点ごとの時間変化や異なる点の曲率を比較する評価が欲しくなります。
+です。反応項は非負ですが、ある点で Laplace 項が負なら、この式だけからその点の曲率の増加は従いません。[スカラー曲率下限の評価](../RFL7/index.md#thm-rfl7-scalar-lower-bound) による最小値の制御とは別に、点ごとの時間変化や異なる点の曲率を比較する評価が欲しくなります。
 
-境界のない連結多様体 $M$ 上の [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) を考えます。次元を $n\ge2$ とします。[Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従い、$\operatorname{Ric}$ は共変2テンソル、$R$ はその計量に関する跡です。$\nabla R$ は計量 $g(t)$ に関する空間勾配です。$dR(V)$ は時刻を固定した空間方向微分で、$g(t)(\nabla R,V)$ に等しくなります。偏微分 $\partial_t R(x,t)$ は多様体上の点 $x$ を固定して取ります。固定点での一変数関数 $t\mapsto R(x,t)$ の通常微分 $dR(x,t)/dt$ と同じです。
+境界のない連結多様体 $M$ 上の [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) を考えます。次元を $n\ge2$ とします。[Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従い、$\operatorname{Ric}$ は共変2テンソル、$R$ はその計量に関する跡です。$\nabla R$ は計量 $g(t)$ に関する空間勾配です。接ベクトル $V\in T_xM$ に対し、$dR(V)$ は時刻を固定した空間方向微分で、
 
-各点・各時刻で正規直交基底 $e_1,\ldots,e_n$ を取ります。[曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) の3次元での構成を一般次元に広げます。接空間の外積空間 $\Lambda^2T_xM$ の基底を $E_{ij}=e_i\wedge e_j$（$1\le i<j\le n$）とし、これらを正規直交とする内積を入れます。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により
+$$
+dR(V)=g(t)(\nabla R,V)
+$$
+
+です。偏微分 $\partial_t R(x,t)$ は多様体上の点 $x$ を固定して取ります。固定点での一変数関数 $t\mapsto R(x,t)$ の通常微分 $dR(x,t)/dt$ と同じです。
+
+各点・各時刻で正規直交基底 $e_1,\ldots,e_n$ を取ります。[曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) の3次元での構成を一般次元に広げます。接空間の外積空間 $\Lambda^2T_xM$ の基底を $E_{ij}=e_i\wedge e_j$（$1\le i<j\le n$）とし、これらを正規直交とする内積を入れます。$\operatorname{Rm}$ を [Riemann 曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature) とします。[曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) により
 
 $$
 C_{ij,k\ell}=\operatorname{Rm}(e_i,e_j,e_\ell,e_k)
 $$
 
-は実対称行列を定めます。曲率作用素とは、この基底で行列 $C$ を持つ線形写像 $\mathcal R$ のことです。対角成分は断面曲率 $K(e_i,e_j)$ です。任意の外積空間の元 $\omega=\sum_{i<j}u_{ij}E_{ij}$ について、成分を列ベクトル $u$ に並べると
+は $n(n-1)/2$ 次の実対称行列を定めます。ここで曲率作用素とは、接空間の3変数の曲率写像そのものではなく、この外積基底で行列 $C$ を持つ線形写像 $\mathcal R$ のことです。対角成分は断面曲率 $K(e_i,e_j)$ です。任意の外積空間の元 $\omega=\sum_{i<j}u_{ij}E_{ij}$ について、成分を列ベクトル $u$ に並べると
 
 $$
 \langle\mathcal R\omega,\omega\rangle
@@ -26,13 +32,13 @@ $$
 =u^{\mathsf T}Cu.
 $$
 
-従って曲率作用素の非負性は $C$ の半正定値性と同値であり、[半正定値の固有値判定](../../../基礎科目/F0/F0-00F1/index.md#thm-f0-00f1-psd-eigenvalue-characterization) により全固有値が非負であることと同値です。特に単位接ベクトル $v=e_1$ を含む正規直交基底を取ると
+従って曲率作用素の非負性は $C$ の半正定値性と同値であり、直交基底を変更しても元の二次形式の値は変わりません。また、[半正定値の固有値判定](../../../基礎科目/F0/F0-00F1/index.md#thm-f0-00f1-psd-eigenvalue-characterization) により全固有値が非負であることと同値です。特に単位接ベクトル $v=e_1$ を含む正規直交基底を取ると
 
 $$
 \operatorname{Ric}(v,v)=\sum_{j=2}^n K(v,e_j)\ge0.
 $$
 
-さらに [Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従って跡を取れば $R=\sum_i\operatorname{Ric}(e_i,e_i)\ge0$ です。逆向きは一般に成立しません。例えば単位丸球面と断面曲率 $-1$ の双曲平面との直積では、球面方向と双曲方向の断面曲率がそれぞれ $1,-1$ です。[積の曲率](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により混合方向の断面曲率は0で、スカラー曲率は各断面曲率の2倍の総和です。従って $R=2(1-1)=0$ ですが、双曲方向の単位外積に対する二次形式は $-1$ です。
+さらに [Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従って跡を取れば $R=\sum_i\operatorname{Ric}(e_i,e_i)\ge0$ です。逆向きは一般に成立しません。例えば2次元の単位丸球面 $S^2$ と断面曲率 $-1$ の双曲平面との直積では、球面方向と双曲方向の断面曲率がそれぞれ $1,-1$ です。[積の曲率](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により混合方向の断面曲率は0で、スカラー曲率は各断面曲率の2倍の総和です。従って $R=2(1-1)=0$ ですが、双曲方向の単位外積に対する二次形式は $-1$ です。
 
 3次元閉多様体では、初期の非負曲率作用素が [非負曲率作用素の保存定理](../RFL8/index.md#thm-rfl8-three-psd) により保存されます。完備非コンパクトの場合も扱うため、以下では各時間区間での完備性と曲率上界を別途仮定します。完備性は各時刻の計量による距離についての完備性を指し、曲率上界はある有限定数で全点・全時刻の曲率テンソルの計量ノルムを抑えることを指します。
 
@@ -67,7 +73,9 @@ $t>a$ を使って不等式に $t-a$ を掛け、固定点での積の微分を�
 $$
 \frac{d}{dt}\bigl((t-a)R(x,t)\bigr)
 =R(x,t)+(t-a)\partial_tR(x,t)\ge0.
-$$有限の開始時刻では、単調なのはこの積であって、直ちに $R$ 自体ではありません。
+$$
+
+有限の開始時刻では、単調なのはこの積であって、直ちに $R$ 自体ではありません。
 
 完備非コンパクト解における曲率上界は、各有限時間区間で空間全体に必要です。[Shi の高階大域導関数評価](../RFL12/index.md#cor-rfl12-shi-global-higher) により、このような区間の開始時刻から離れれば曲率の空間導関数も有界になります。ただし Shi 評価だけでは Harnack 評価を証明できません。
 
@@ -76,7 +84,8 @@ $$有限の開始時刻では、単調なのはこの積であって、直ちに
 単位丸球面の計量を $g_S$ とします。任意の初期時刻 $a<T$ を取り、$g_0=2(n-1)(T-a)g_S$ とします。[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $\operatorname{Ric}_{g_0}=g_0/(2(T-a))$ です。[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) を経過時間 $t-a$ に適用すると
 
 $$
-g(t)=2(n-1)(T-t)g_S,\qquad t<T.
+g(t)=\left(1-\frac{t-a}{T-a}\right)g_0
+=2(n-1)(T-t)g_S,\qquad a\le t<T.
 $$
 
 $a$ は任意なのでこの式は全ての $t<T$ にわたって解を定めます。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) と [定断面曲率の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により、断面曲率は倍率の逆数、スカラー曲率は $n(n-1)K$ です。従って
@@ -122,7 +131,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（ancient 解の微分 Harnack 評価）**
 >
-> $n\ge2$ とし、境界のない連結多様体上の ancient 解を考える。各時刻で完備、曲率作用素は非負、任意の有限閉時間区間で全空間の曲率ノルムが一様有界とする。任意の時刻 $t<T$、点 $x$、接ベクトル $V\in T_xM$ について
+> $n\ge2$ とし、境界のない連結多様体上の [ancient 解](#def-rfl16-ancient) を考える。各時刻で完備、曲率作用素は非負、任意の有限閉時間区間で全空間の曲率ノルムが一様有界とする。任意の時刻 $t<T$、点 $x$、接ベクトル $V\in T_xM$ について
 
 $$
 \partial_t R+2dR(V)+2\operatorname{Ric}(V,V)\ge0.
@@ -175,7 +184,7 @@ $$
 
 ### 証明の見取り図
 
-方向微分の係数2を曲線の連鎖律に合わせるため $V=\dot\gamma/2$ を選びます。Ricci の全固有値が非負で、その和がスカラー曲率であることを使えば、曲率の比の下界を得ます。
+方向微分の係数2を曲線の連鎖律に合わせるため $V=\dot\gamma/2$ を選びます。Ricci を各時刻の計量に関する対称行列で表せば、非負固有値の和がスカラー曲率となります。この性質を使えば、曲率の比の下界を得ます。
 
 <!-- proof-start -->
 ### 証明
@@ -199,7 +208,7 @@ $$
 F'(s)\ge-\tfrac12\operatorname{Ric}(\dot\gamma,\dot\gamma).
 $$
 
-Ricci は対称双線形形式なので、計量 $g(s)$ で一方の添字を上げた自己共役線形写像を考えます。[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により正規直交固有基底 $e_i$ を取り、固有値を $\rho_i$、速度成分を $w_i$ として $\dot\gamma=\sum_i w_i e_i$ と書けます。非負曲率作用素から各 $\rho_i\ge0$ であり、$R=\sum_i\rho_i$ だから $\rho_i\le R$ です。従って
+[Ricci の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、計量 $g(s)$ で定まる写像 $A$（$g(s)(Au,v)=\operatorname{Ric}(u,v)$）は自己共役です。[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により正規直交固有基底 $e_i$ を取り、固有値を $\rho_i$、速度成分を $w_i$ として $\dot\gamma=\sum_i w_i e_i$ と書けます。非負曲率作用素から各 $\rho_i\ge0$ であり、$R=\sum_i\rho_i$ だから $\rho_i\le R$ です。従って
 
 $$
 \operatorname{Ric}(\dot\gamma,\dot\gamma)
@@ -288,10 +297,10 @@ $$
 
 - Level: A
 
-$\mathbb R^n$ 上の時間に依存しない標準計量が ancient 解か調べ、微分 Harnack 評価の各項を求めよ。
+$n\ge2$ とする。$\mathbb R^n$ 上の時間に依存しない標準計量が ancient 解か調べ、微分 Harnack 評価の各項を求めよ。
 
 <!-- solution-start -->
-標準座標の計量成分は定数であり、その空間微分が0なので接続係数と曲率は0です。従って時間微分0は $-2\operatorname{Ric}=0$ に一致する。全実時刻で正定値かつ滑らかであり、[ancient 解の定義](#def-rfl16-ancient) に該当する。各計量は完備、曲率作用素は零行列で一様有界。スカラー曲率、時間微分、方向微分、Ricci 項が全て0なので [ancient 解の評価](#thm-rfl16-ancient-harnack) では全方向で等号。
+標準座標の計量成分は定数であり、その空間微分が0なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数は0です。[曲率の定義](../../GEO/GEO16/index.md#def-geo16-curvature) から曲率も0です。従って時間微分0は $-2\operatorname{Ric}=0$ に一致する。全実時刻で正定値かつ滑らかであり、[ancient 解の定義](#def-rfl16-ancient) に該当する。各計量は完備、曲率作用素は零行列で一様有界。スカラー曲率、時間微分、方向微分、Ricci 項が全て0なので [ancient 解の評価](#thm-rfl16-ancient-harnack) では全方向で等号。
 <!-- solution-end -->
 
 <a id="ex-rfl16-b01"></a>
@@ -300,7 +309,7 @@ $\mathbb R^n$ 上の時間に依存しない標準計量が ancient 解か調べ
 
 - Level: B
 
-$S^k\times\mathbb R^m$（$k\ge2,m\ge1$）上の計量 $g(t)=2(k-1)(-t)g_S+\delta$ を $t<0$ で考える。ancient 解であることを確認し、任意の接ベクトルについて微分 Harnack 評価の左辺を計算せよ。
+$S^k\times\mathbb R^m$（$k\ge2,m\ge1$）上で、$g_S$ を単位丸球面の計量、$\delta$ を標準 Euclid 計量とする。計量 $g(t)=2(k-1)(-t)g_S+\delta$ を $t<0$ で考える。ancient 解であることを確認し、任意の接ベクトルについて微分 Harnack 評価の左辺を計算せよ。
 
 <!-- solution-start -->
 [直積解](../RFL1/index.md#prop-rfl1-product-flow) では球面成分の Ricci は $(k-1)g_S$、平坦成分と混合成分は0。計量の微分も球面成分だけ $-2(k-1)g_S$ となるので方程式を満たす。全負時刻で倍率が正であり、各計量は完備。[積の曲率](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により曲率行列は球面の外積基底上で $K I$（$K=1/[2(k-1)(-t)]$）、混合と平坦の外積基底上で零、異なるブロック間も零です。従って全固有値は非負。有限閉時間区間の右端は0より小さいため曲率は一様有界。
@@ -345,10 +354,10 @@ $$
 
 - Level: B
 
-単位負曲率計量 $h$ を持つ完備双曲空間 $H^n$ 上で $g(t)=(1+2(n-1)t)h$ を $t\ge0$ で考える。非負曲率作用素の仮定を外した有限開始時刻の評価が $V=0$ で破れることを示せ。
+$n\ge2$ とする。断面曲率 $-1$ の計量 $h$ を持つ完備双曲空間 $H^n$ 上で $g(t)=(1+2(n-1)t)h$ を $t\ge0$ で考える。非負曲率作用素の仮定を外した有限開始時刻の評価が $V=0$ で破れることを示せ。
 
 <!-- solution-start -->
-[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) で $\operatorname{Ric}(h)=-(n-1)h$、計量微分は $2(n-1)h$ なので Ricci フローである。$c=1+2(n-1)t$ は正、曲率は有限区間で有界、各計量も完備だが曲率作用素は負。
+[Einstein 計量からの定数倍解](../RFL1/index.md#prop-rfl1-einstein-flow) で $\operatorname{Ric}(h)=-(n-1)h$、計量微分は $2(n-1)h$ なので Ricci フローである。$c=1+2(n-1)t$ は正で、[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により各計量は完備、曲率ノルムは有限区間で一様有界です。一方、断面曲率は $-1/c$ で、曲率行列は $-I/c$ です。非負曲率作用素の条件だけが破れます。
 
 $$
 R=-\frac{n(n-1)}c,\qquad
@@ -410,7 +419,7 @@ $$
 
 ## 6. Ricci フローの先へ
 
-有限時間特異点を拡大して得られる ancient 解を調べるとき、曲率の非負性・完備性・曲率上界がそろえば、この講の時間単調性と経路比較を使えます。極限の存在に必要な非崩壊条件や、極限の分類にはさらに別の議論が必要です。Hamilton の理論は、曲率発展、最大値原理、導関数評価、コンパクト性、自己相似解を組み合わせることで、Perelman の特異点解析へつながります。
+有限時間特異点を拡大して得られる ancient 解を調べるとき、曲率作用素の非負性・完備性・各有限閉時間区間での一様曲率上界がそろえば、この講の時間単調性と経路比較を使えます。極限の存在に必要な非崩壊条件や、極限の分類にはさらに別の議論が必要です。Hamilton の理論は、曲率発展、最大値原理、導関数評価、コンパクト性、自己相似解を組み合わせることで、Perelman の特異点解析へつながります。
 
 ## 参考文献
 
