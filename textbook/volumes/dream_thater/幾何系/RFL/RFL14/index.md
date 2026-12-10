@@ -33,7 +33,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rfl14-spacetime-convergence -->
-**定義の確認**：$M_j=\mathbb R^n$、$p_j=0$、$g_j(t)=j^2 I_n$（$j\ge1$、$t\in\mathbb R$）を取ります。$I_n$ は Euclid 計量の行列です。任意の非零ベクトル $v$ に対して $j^2v^Tv>0$ なので、滑らかな正定値計量です。係数は空間一定です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に全て0の計量成分微分を代入すると接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0です。時間微分0と Ricci フローの右辺0が一致します。距離は Euclid 距離の $j$ 倍なので完備です。
+**定義の確認**：$M_j=\mathbb R^n$、$p_j=0$、$g_j(t)=j^2 I_n$（$j\ge1$、$t\in\mathbb R$）を取ります。$I_n$ は Euclid 計量の行列です。
+
+任意の非零ベクトル $v$ に対して $j^2v^Tv>0$ なので、滑らかな正定値計量です。係数は空間一定です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に全て0の計量成分微分を代入すると接続係数は0です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) の微分項と積の項も0です。時間微分0と Ricci フローの右辺0が一致します。距離は Euclid 距離の $j$ 倍なので完備です。
 
 極限候補は Euclid 空間の静止フローとし、$U_j=B(0,j)$、$\Phi_j(x)=x/j$ とします。開球は増大し全コンパクト集合を最終的に含み、写像は像への微分同相で原点を保ちます。標準座標基底で $d\Phi_j=I_n/j$ です。引き戻しは、極限側の点 $x$ の接ベクトル $v,w$ を像側へ移して元の計量で測る操作です。[Riemann 等長写像](../../GEO/GEO12/index.md#def-geo12-isometry) で用いた計量の引き戻しの等式を接ベクトルに適用します。
 
@@ -115,7 +117,9 @@ $$
 
 **段階2：全時刻で正定値性を一様に守る。**
 
-コンパクト区間 $[a,b_1]\subset I$（$a\le0\le b_1$）を任意に固定します。$a'<a$ で $[a',b_1]\subset I$ を取ります。$K=K_{[a',b_1]}$、$c=2\sqrt n K$ とします。正規直交基底で [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を用います。添字 $r,s,k$ は $1,\ldots,n$ を走り、ノルムの二乗は成分の二乗和です。[Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
+コンパクト区間 $[a,b_1]\subset I$（$a\le0\le b_1$）を任意に固定します。$a'<a$ で $[a',b_1]\subset I$ を取ります。$K=K_{[a',b_1]}$、$c=2\sqrt n K$ とします。
+
+正規直交基底で [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) を用います。添字 $r,s,k$ は $1,\ldots,n$ を走り、ノルムの二乗は成分の二乗和です。[Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 |\mathrm{Ric}|^2
@@ -316,7 +320,22 @@ P_jg(\tau_j+s/P_j)
 =(c_n-2(n-1)s)\sigma.
 $$
 
-全ての $j$ で恒等写像によって比較できる同じ計量族となり、$s\le0$ で曲率ノルムは $c_n/(c_n-2(n-1)s)\le1$、時刻0では1です。丸球面では最短の大円弧が対蹠点で初めて合流するので、[単射半径と最近の切断点](../../RCG/RCG5/index.md#prop-rcg5-cut-radius) により単位球面の単射半径は $\pi$ です。[単射半径の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-injectivity-scaling) から元の時刻 $\tau_j$ の半径は $\pi\sqrt{a(\tau_j)}$、拡大後は $\pi\sqrt{P_j a(\tau_j)}=\pi\sqrt{c_n}$ です。任意の $L_j\to\infty$ を選んでも $[-L_j,0]$ 上で定義されます。従って [非崩壊条件付きの特異点拡大極限](#cor-rfl14-blowup-limit) の仮定がそろいます。極限は平面ではなく、縮小する丸球面そのものです。
+全ての $j$ で恒等写像によって比較できる同じ計量族となります。$s\le0$ で曲率ノルムは
+
+$$
+\frac{c_n}{c_n-2(n-1)s}\le1
+$$
+
+となり、時刻0では1です。
+
+丸球面では最短の大円弧が対蹠点で初めて合流するので、[単射半径と最近の切断点](../../RCG/RCG5/index.md#prop-rcg5-cut-radius) により単位球面の単射半径は $\pi$ です。[単射半径の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-injectivity-scaling) を元の時刻 $\tau_j$ と拡大計量に順に適用すると
+
+$$
+i_{g(\tau_j)}(p_j)=\pi\sqrt{a(\tau_j)},\qquad
+i_{g_j(0)}(p_j)=\pi\sqrt{P_j a(\tau_j)}=\pi\sqrt{c_n}.
+$$
+
+任意の正の $L_j\to\infty$ を選んでも $[-L_j,0]$ 上で定義されます。従って [非崩壊条件付きの特異点拡大極限](#cor-rfl14-blowup-limit) の仮定がそろいます。極限は平面ではなく、縮小する丸球面そのものです。
 
 一方、整数 $j\ge1$ に対し $M_j=\mathbb R^n/(\mathbb Z^{n-1}\times j^{-1}\mathbb Z)$ とし、Euclid 計量から誘導した平坦計量の静止フローを考えます。どの時刻でも曲率とその全導関数は0、空間はコンパクトで完備です。[指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) は接空間から格子で割る局所微分同相なので、最短格子ベクトルの長さ $1/j$ の半分より小さい球では単射ですが、それより大きい球では $\pm e_n/(2j)$ の像が一致します。従って単射半径は $1/(2j)$ です。
 
@@ -411,7 +430,13 @@ $\mathbb R^n$ の静止 Euclid フローを $\Phi_t(x)= (1+t)x$（$t>-1$）で�
 <!-- solution-start -->
 **詳細解答**
 
-空間微分は $d_x\Phi_t=(1+t)I_n$ であり、$t>-1$ なので各時刻で可逆。任意の接ベクトル $v,w$ に対して $(d_x\Phi_t v)^T I_n(d_x\Phi_t w)=(1+t)^2v^Tw$ なので、計量行列は $(1+t)^2I_n$ となる。空間成分は一定のため Christoffel 記号と Ricci 曲率は0である。一方
+空間微分は $d_x\Phi_t=(1+t)I_n$ であり、$t>-1$ なので各時刻で可逆。任意の接ベクトル $v,w$ に対して
+
+$$
+(d_x\Phi_t v)^T I_n(d_x\Phi_t w)=(1+t)^2v^Tw.
+$$
+
+従って計量行列は $(1+t)^2I_n$ となる。空間成分は一定のため Christoffel 記号と Ricci 曲率は0である。一方
 
 $$
 \partial_t((1+t)^2I_n)=2(1+t)I_n\ne0.
