@@ -8,7 +8,7 @@ concepts:
     name: "Bessel周期"
     kind: definition
     introduction: formal
-    requires: []
+    requires: [automorphic-forms.period]
   - id: rh-proof-study.bessel-poincare
     name: "Bessel–Poincaré級数"
     kind: definition
@@ -18,7 +18,7 @@ concepts:
     name: "Bessel級数の絶対収束と展開"
     kind: theorem
     introduction: formal
-    requires: [rh-proof-study.bessel-period, rh-proof-study.bessel-poincare]
+    requires: [rh-proof-study.bessel-period, rh-proof-study.bessel-poincare, automorphic-forms.holomorphic-rankin-unfolding]
   - id: rh-proof-study.period-relations
     name: "局所周期の関係式の移送"
     kind: proposition
@@ -28,7 +28,7 @@ concepts:
     name: "二段周期関係の移送"
     kind: proposition
     introduction: formal
-    requires: [rh-proof-study.bessel-period]
+    requires: [rh-proof-study.bessel-period, automorphic-forms.seesaw-identity]
   - id: rh-proof-study.seesaw-chain
     name: "seesaw鎖の係数会計"
     kind: proposition
