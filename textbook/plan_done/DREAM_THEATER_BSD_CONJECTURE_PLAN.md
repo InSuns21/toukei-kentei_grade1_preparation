@@ -55,3 +55,11 @@ GCOと早い実曲線・モデル講は並行可。BSD18/19はGCO双対・局所
 ## 状態管理
 
 BSD1の実装に伴い本PLANをplans_progressへ移動し、系列manifestと実装章の公開目次を登録する。後続の章・公開目次・knowledgeの先行登録はしない。
+
+## 2026-12-11 系列完了記録
+
+BSD1–20 の全20講を実装し、系列 manifest の全章を completed、代数系の科目別目次の全20項目を登録。本文の演習は Level A 80、Level B 70、Level C 20、計170題（すべて詳細解答付き）。chapter.yaml / knowledge.yaml の直接前提は全20講で一致し、系列内の前方参照なし。系列内の本文 stable anchor 参照は取得した全20本文で照合した。
+
+既存の数理・読者粒度査読記録：BSD1 [#5294](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5294)、BSD2 [#5300](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5300)、BSD3 [#5304](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5304)、BSD4 [#5314](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5314)、BSD5 [#5325](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5325)、BSD6 [#5329](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5329)、BSD7 [#5339](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5339)、BSD8 [#5354](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5354)、BSD9 [#5360](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5360)、BSD10 [#5374](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5374)、BSD11 [#5384](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5384)、BSD12 [#5395](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5395)、BSD13 [#5402](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5402)、BSD14 [#5413](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5413)、BSD15 [#5423](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5423)、BSD16 [#5431](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5431)、BSD17 [#5450](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5450)、BSD18 [#5452](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5452)、BSD19 [#5462](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5462)。各PRがmergedであり、BSD1–19 の現行本文のblob SHAが対応する追跡監査PRのマージ時本文と一致することを確認した。BSD20の追跡監査・局所修正は本移動PRに記録する。系列完了判定は各講の既存査読証拠と系列内接続・依存・公開目次の照合を組み合わせるもので、別の第三者による全20講の独立再証明ではない。
+
+引用契約は維持する。Gross–Zagier、Kolyvagin等の原論文の完全証明、全素数に対する精密式および高階数の一般証明は本PLANの対象外である。別系列を完了扱いにしない。系列共通ルーターに変更はない。
