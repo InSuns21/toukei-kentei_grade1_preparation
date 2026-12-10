@@ -171,7 +171,7 @@ $$
 h\Phi_v u=\Phi_v(\Phi_v^{-1}h\Phi_v)u=\Phi_v u
 $$
 
-となるので、固定部分空間を保ちます。別の持ち上げとの差は惰性群の元であり、この空間上では恒等作用です。$\det(1-T\Phi_v\mid V^{I_v})$ は、固定部分空間の任意の基底で作用を行列 $M_v$ にしたときの $\det(I-TM_v)$ です。ここで $I$ は単位行列です。基底変換で行列は共役になるので、[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) により値は変わりません。零次元では行列式を1とします。この多項式が $\ell$ に依存せず整数係数を持ち、[良い素数の局所係数とEuler多項式](../../EC/EC10/index.md#def-ec10-good-local-polynomial) および [悪い素数の局所Euler多項式](../../EC/EC10/index.md#def-ec10-bad-local-polynomial) と一致することは上記文献から引用します。
+となるので、固定部分空間を保ちます。別の持ち上げとの差は惰性群の元であり、この空間上では恒等作用です。$\det(1-T\Phi_v\mid V^{I_v})$ は、固定部分空間の任意の基底で作用を行列 $M_v$ にしたときの $\det(I-TM_v)$ です。ここで $I$ は単位行列です。線形空間の基底を取り替えると行列は共役になるので、[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) により値は変わりません。零次元では行列式を1とします。この多項式が $\ell$ に依存せず整数係数を持ち、[良い素数の局所係数とEuler多項式](../../EC/EC10/index.md#def-ec10-good-local-polynomial) および [悪い素数の局所Euler多項式](../../EC/EC10/index.md#def-ec10-bad-local-polynomial) と一致することは上記文献から引用します。
 
 良い還元では惰性群の作用が自明なので固定部分が全空間となります。有理素数の場合の [良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) で得た算術的Frobenius行列を $M$ とします。[双対表現](../../LREP/LREP4/index.md#def-lrep4-dual) は双対基底で逆行列の転置となるので、幾何的Frobeniusの行列は $(M^{-1})^{-{\mathsf T}}=M^{\mathsf T}$ です。転置で行列式は変わらず、有理素数の場合は
 
@@ -180,7 +180,7 @@ $$
 =\det(I-TM)=1-a_pT+pT^2.
 $$
 
-一般の有限素点についても参考文献[1]の Example 1.13 に従い、$a_v=q_v+1-\#\widetilde E(k_v)$ と置きます。$\widetilde E$ は還元曲線、$k_v$ は剰余体です。すると同じ引用公式により
+一般の有限素点についても参考文献[1]の Example 1.13 に従い、$a_v=q_v+1-\#\widetilde E(k_v)$ と置きます。$\widetilde E$ は還元曲線、$k_v$ は剰余体です。一般の有限素点に対して、この文献は次の式を与えています。
 
 $$
 P_v(T)=1-a_vT+q_vT^2.
