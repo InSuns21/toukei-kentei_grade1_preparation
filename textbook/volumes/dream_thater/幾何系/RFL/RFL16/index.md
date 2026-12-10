@@ -10,7 +10,11 @@ $$
 
 です。反応項は非負ですが、ある点で Laplace 項が負なら、この式だけからその点の曲率の増加は従いません。[スカラー曲率下限の評価](../RFL7/index.md#thm-rfl7-scalar-lower-bound) による最小値の制御とは別に、点ごとの時間変化や異なる点の曲率を比較する評価が欲しくなります。
 
-境界のない連結多様体 $M$ 上の [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) を考えます。次元を $n\ge2$ とします。[Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従い、$\operatorname{Ric}$ は共変2テンソル、$R$ はその計量に関する跡です。$\nabla R$ は計量 $g(t)$ に関する空間勾配です。接ベクトル $V\in T_xM$ に対し、$dR(V)$ は時刻を固定した空間方向微分で、
+境界のない連結多様体 $M$ 上の [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) を考えます。次元を $n\ge2$ とします。
+
+[Ricci 曲率とスカラー曲率の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) に従い、$\operatorname{Ric}$ は共変2テンソル、$R$ はその計量に関する跡です。
+
+$\nabla R$ は計量 $g(t)$ に関する空間勾配です。接ベクトル $V\in T_xM$ に対し、$dR(V)$ は時刻を固定した空間方向微分で、
 
 $$
 dR(V)=g(t)(\nabla R,V)
@@ -24,7 +28,9 @@ $$
 C_{ij,k\ell}=\operatorname{Rm}(e_i,e_j,e_\ell,e_k)
 $$
 
-は $n(n-1)/2$ 次の実対称行列を定めます。ここで曲率作用素とは、接空間の3変数の曲率写像そのものではなく、この外積基底で行列 $C$ を持つ線形写像 $\mathcal R$ のことです。対角成分は断面曲率 $K(e_i,e_j)$ です。任意の外積空間の元 $\omega=\sum_{i<j}u_{ij}E_{ij}$ について、成分を列ベクトル $u$ に並べると
+は $n(n-1)/2$ 次の実対称行列を定めます。ここでは [動く枠の曲率発展式](../RFL3/index.md#thm-rfl3-moving-curvature) で用いた添字対による行列表示と同じ規約です。本講で非負性を問う対象は、行列 $C$ で表される第二外積空間上の線形写像 $\mathcal R$ です。[GEO16 の曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) で定義された3変数の曲率写像とは作用する空間が異なります。
+
+対角成分は断面曲率 $K(e_i,e_j)$ です。任意の外積空間の元 $\omega=\sum_{i<j}u_{ij}E_{ij}$ について、成分を列ベクトル $u$ に並べると
 
 $$
 \langle\mathcal R\omega,\omega\rangle
@@ -208,7 +214,21 @@ $$
 F'(s)\ge-\tfrac12\operatorname{Ric}(\dot\gamma,\dot\gamma).
 $$
 
-[Ricci の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、計量 $g(s)$ で定まる写像 $A$（$g(s)(Au,v)=\operatorname{Ric}(u,v)$）は自己共役です。[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により正規直交固有基底 $e_i$ を取り、固有値を $\rho_i$、速度成分を $w_i$ として $\dot\gamma=\sum_i w_i e_i$ と書けます。非負曲率作用素から各 $\rho_i\ge0$ であり、$R=\sum_i\rho_i$ だから $\rho_i\le R$ です。従って
+[Ricci の対称性](../../GEO/GEO16/index.md#prop-geo16-ricci-symmetric) により、計量 $g(s)$ で定まる写像 $A$（$g(s)(Au,v)=\operatorname{Ric}(u,v)$）は自己共役です。
+
+[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により正規直交固有基底 $e_i$ を取り、固有値を $\rho_i$、速度成分を $w_i$ として
+
+$
+\dot\gamma=\sum_i w_i e_i
+$
+
+と書けます。非負曲率作用素から各固有値は非負です。跡がスカラー曲率であるため
+
+$
+0\le\rho_i\le\sum_j\rho_j=R=F(s).
+$
+
+従って
 
 $$
 \operatorname{Ric}(\dot\gamma,\dot\gamma)
