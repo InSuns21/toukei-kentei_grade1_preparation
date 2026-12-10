@@ -17,7 +17,16 @@ $$
 <!-- formal-statement-start -->
 > **定理（閉多様体上のRicciフローの延長条件）**
 >
-> 閉多様体 $M$ 上の滑らかな非正規化 Ricci フロー $g(t)$ が有限区間 $[0,T)$ に存在し、ある $K>0$ について全点・全時刻で $|\mathrm{Rm}|_{g(t)}\le K$ と仮定する。すると滑らかな正定値計量 $g_T$ が存在し、$g(t)$ は $t\uparrow T$ で $g_T$ に全階数の空間微分とともに一様収束する。さらにある $\delta>0$ が存在し、フローは $[0,T+\delta)$ へ滑らかに延長できる。
+> 閉多様体 $M$ 上の滑らかな非正規化 Ricci フロー $g(t)$ が有限区間 $[0,T)$ に存在するとする。
+> ある定数 $K>0$ について、全点・全時刻で
+
+$$
+|\mathrm{Rm}|_{g(t)}\le K
+$$
+
+> と仮定する。すると滑らかな正定値計量 $g_T$ が存在する。
+> $g(t)$ は $t\uparrow T$ で $g_T$ に全階数の空間微分とともに一様収束する。
+> さらにある $\delta>0$ が存在し、フローは $[0,T+\delta)$ へ滑らかに延長できる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -56,7 +65,7 @@ $$
 \le C_{n,j}K(1/t_0+K)^{j/2}.
 $$
 
-$A=\nabla^{g(t)}-D$ と置きます。接続は個別にはテンソルではありませんが、差では Leibniz 則の関数微分項が消えるため $A(X,Y)=\nabla_XY-D_XY$ は $(1,2)$ 型テンソルです。$A(t_0)=0$ です。[Ricci フローの接続変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
+$A=\nabla^{g(t)}-D$ と置きます。接続は個別にはテンソルではありませんが、差では Leibniz 則の関数微分項が消えるため $A(X,Y)=\nabla_XY-D_XY$ は $(1,2)$ 型テンソルです。$A(t_0)=0$ です。[Ricci フローにおける変分公式](../RFL2/index.md#cor-rfl2-flow-variations) から
 
 $$
 \partial_t A^k_{ij}
@@ -108,7 +117,9 @@ $$
 <!-- formal-statement-start -->
 > **系（有限最大存在時刻での曲率下界）**
 >
-> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。曲率の空間最大値を $Q(t)$ とする。次元だけに依存する $c_n>0$ が存在して全ての $0\le t<T$ で
+> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ が有限最大存在時刻 $T$ を持つとする。
+> 曲率ノルムの空間最大値を $Q(t)$ とする。
+> 次元だけに依存する $c_n>0$ が存在して全ての $0\le t<T$ で
 
 $$
 Q(t)\ge\frac{c_n}{T-t}
@@ -160,7 +171,8 @@ $$
 <!-- formal-statement-start -->
 > **定義（有限時間特異点の Type I と Type II）**
 >
-> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。曲率ノルムの空間最大値を $Q(t)$ とする。
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ が有限最大存在時刻 $T$ を持つとする。
+> 曲率ノルムの空間最大値を $Q(t)$ とする。
 
 $$
 \sup_{0\le t<T}(T-t)Q(t)<\infty
@@ -192,7 +204,15 @@ Type II の数値的イメージは $Q(t)=(T-t)^{-2}$ です。この関数は R
 <!-- formal-statement-start -->
 > **命題（後方時間区間の点選択）**
 >
-> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ を $[0,b]$ で考え、$0\le a<b$ とする。$q(x,t)=|\mathrm{Rm}(x,t)|_{g(t)}$ とする。$M\times[a,b]$ における $(t-a)q(x,t)$ の最大値 $H$ が正であるとする。最大点を $(p,\tau)$、$P=q(p,\tau)$ とすると $P>0$ であり、
+> 閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ を $[0,b]$ で考え、$0\le a<b$ とする。
+> 各点の曲率ノルムを $q(x,t)$ とする。
+> $M\times[a,b]$ における次の最大値が正であるとする。
+
+$$
+H=\max_{(x,t)\in M\times[a,b]}(t-a)q(x,t).
+$$
+
+> 最大点を $(p,\tau)$、その曲率ノルムを $P=q(p,\tau)$ とすると $P>0$ であり、
 
 $$
 q(x,t)\le 2P,\quad
@@ -227,7 +247,9 @@ $$
 <!-- formal-statement-start -->
 > **系（有限時間特異点からの後方拡大列）**
 >
-> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ を持つとする。点 $p_i\in M$、時刻 $\tau_i\uparrow T$、正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、拡大したフロー
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ が有限最大存在時刻 $T$ を持つとする。
+> 点列 $p_i\in M$ と時刻列 $\tau_i\uparrow T$ が存在する。
+> 正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、拡大したフロー
 
 $$
 g_i(s)=P_i g(\tau_i+s/P_i),\qquad -L_i\le s\le0
@@ -255,7 +277,9 @@ $b_i\uparrow T$、$a=0$ とします。[曲率下界](#cor-rfl13-blowup-rate) �
 <!-- formal-statement-start -->
 > **定理（Type II の両側時間区間の点選択）**
 >
-> 閉多様体 $M$ 上の Ricci フロー $g(t)$ ($0\le t<T$) が有限最大存在時刻 $T$ で Type II であるとする。点 $p_i\in M$、時刻 $\tau_i\to T$、正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、
+> 閉多様体 $M$ 上の Ricci フロー $g(t)$ が有限最大存在時刻 $T$ で Type II であるとする。
+> 点列 $p_i\in M$ と時刻列 $\tau_i\to T$ が存在する。
+> 正の尺度 $P_i\to\infty$ と正の数 $L_i\to\infty$ を選べて、
 
 $$
 g_i(s)=P_i g(\tau_i+s/P_i),
@@ -272,7 +296,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[Type II の定義](#def-rfl13-singularity-type) により $(T-t_i)Q(t_i)\to\infty$ となる $t_i\to T$ を取れます。任意の $T-\eta$ 以前ではこの積は有界なので、発散列は必ず $T$ に近づきます。$t_i>T/2$ としてよいので $b_i=(T+t_i)/2$ と置きます。区間 $[0,b_i]$ において
+[有限時間特異点の Type I と Type II](#def-rfl13-singularity-type) により $(T-t_i)Q(t_i)\to\infty$ となる $t_i\to T$ を取れます。任意の $T-\eta$ 以前ではこの積は有界なので、発散列は必ず $T$ に近づきます。$t_i>T/2$ としてよいので $b_i=(T+t_i)/2$ と置きます。区間 $[0,b_i]$ において
 
 $$
 w_i(t)=\min(t,b_i-t),\qquad
