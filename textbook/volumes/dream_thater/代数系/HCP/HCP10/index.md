@@ -10,7 +10,7 @@
 
 格子の複素化に正則関数を係数として許すと正則ベクトル束 $\mathcal V$ が得られる。平坦な局所基底で係数関数だけを微分する [Gauss–Manin接続](../../../幾何系/DEF/DEF1-12/index.md#def-def1-12-gauss-manin) を $\nabla$ と書く。抽象的な局所系にも同じ構成で接続を定められる。平坦切断とは $\nabla v=0$ を満たす切断であり、その係数は一定である。閉路に沿って基底を運んだときの変換をモノドロミーという。
 
-各点で重さ $k$ の [純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge) を持たせる。その [Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration) が正則部分束 $F^a$ として動くことに加え、微分が一段だけ下へ移ることを要求する。これは [Griffiths横断性](../../../幾何系/DEF/DEF1-13/index.md#thm-def1-13-griffiths) の条件である。偏極は [純Hodge構造のpolarization](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-polarization) の双線形形式を平坦に保つという追加条件である。
+各点で重さ $k$ の [純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge) を持たせる。その [Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration) が正則部分束 $F^a$ として動くことに加え、微分が一段だけ下へ移ることを要求する。ここで $\Omega_S^1$ は正則一次形式の束である。これは [Griffiths横断性](../../../幾何系/DEF/DEF1-13/index.md#thm-def1-13-griffiths) の条件である。偏極は [純Hodge構造のpolarization](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-polarization) の双線形形式を平坦に保つという追加条件である。
 
 <a id="def-hcp10-integral-vhs"></a>
 
@@ -22,7 +22,7 @@ $$
 \nabla F^a\subset F^{a-1}\otimes\Omega_S^1
 $$
 >
-> を満たすとき、重さ $k$ の整数純Hodge構造の変動という。さらに平坦な有理双線形形式 $Q$ が各ファイバーを偏極するとき、偏極付きという。$\Omega_S^1$ は正則一次形式の束である。
+> を満たすとき、重さ $k$ の整数純Hodge構造の変動という。さらに平坦な有理双線形形式 $Q$ が各ファイバーを偏極するとき、偏極付きという。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp10-integral-vhs -->
@@ -62,6 +62,10 @@ $$
 > をその切断の局所Hodge locusという。
 <!-- formal-statement-end -->
 
+<!-- definition-example-start: def-hcp10-local-hodge-locus -->
+**定義の確認。** 重さ0の定数構造 $L=\mathbb Z t,\ F^0=\mathbb C t,\ F^1=0$ を取る。$F^a$ は $a\le0$ で全体、$a\ge1$ で零であり、唯一の型は $(0,0)$。接続は係数の微分で横断性を満たす。$v=2t$ は平坦な有理切断で、すべての点で $F^0$ に入るので $Z_U(v)=U$ となる。次節では真に小さい集合になる例を計算する。
+<!-- definition-example-end -->
+
 次の命題の意味は、型判定を有限個の正則方程式へ変換できることである。
 
 <a id="prop-hcp10-analytic-locus"></a>
@@ -85,10 +89,6 @@ $$
 の係数 $g_j$ は正則である。$v_s\in F^p_s$ は $g_{m+1}(s)=\cdots=g_n(s)=0$ と必要十分である。これが局所的な正則方程式であり、その共通零点集合は閉である。全ての点の近傍で同じ条件を表すので $U$ 全体でも閉解析部分集合となる。
 <!-- proof-end -->
 
-<!-- definition-example-start: def-hcp10-local-hodge-locus -->
-**定義の確認。** 重さ0の定数構造 $L=\mathbb Z t,\ F^0=\mathbb C t,\ F^1=0$ を取る。$F^a$ は $a\le0$ で全体、$a\ge1$ で零であり、唯一の型は $(0,0)$。接続は係数の微分で横断性を満たす。$v=2t$ は平坦な有理切断で、すべての点で $F^0$ に入るので $Z_U(v)=U$ となる。次節では真に小さい集合になる例を計算する。
-<!-- definition-example-end -->
-
 ## 3. 楕円曲線の周期から一点のHodge locusを計算する
 
 変動する重さ1の構造 $V_\tau$ を第1節のものとし、固定した $E_i$ の重さ1の構造 $W$ の平坦整数基底を $a,b$、正則直線を $\mathbb C(a+ib)$ とする。二つの構造のテンソル積では、型 $(r,s)$ と型 $(r',s')$ のテンソルに型 $(r+r',s+s')$ を割り当てる。これにより重さ2の純構造が得られる。実際、各因子の二つの型の基底の全てのテンソルは積空間の基底であり、共役は各因子の型を交換するため合計の型も交換する。
@@ -107,7 +107,7 @@ $u\otimes w,u\otimes b,f\otimes w,f\otimes b$ は基底である（$u,f$ と $w,
 
 <!-- formal-statement-start -->
 > **命題（楕円周期のテンソル模型の型判定）**
-> 上の重さ2の変動を取り、$A,B,C,D\in\mathbb Q$ とする。平坦有理切断
+> $\tau\in\mathbb H$ に対し重さ1の有理構造の基底を $e,f$ と $a,b$ とし、正則直線をそれぞれ $\mathbb C(e+\tau f)$、$\mathbb C(a+ib)$ とする。そのテンソル積の重さ2の純構造で、$A,B,C,D\in\mathbb Q$ に対する平坦有理切断
 >
 $$
 v=Ae\otimes a+Be\otimes b+Cf\otimes a+Df\otimes b
@@ -199,7 +199,7 @@ $\tau=1+2i$ で $e+\tau f,e+\bar\tau f$ の独立性と $\nabla(e+\tau f)$ を�
 <!-- solution-start -->
 ### 詳細解答
 
-係数行列は列が $(1,1+2i)^t,(1,1-2i)^t$ である。行列式は $(1-2i)-(1+2i)=-4i$ で非零だから独立。$e,f$ は平坦なのでLeibniz則から $\nabla(e+\tau f)=f\,d\tau$。これは全空間 $F^0$ に入るので [偏極付き整数純Hodge構造の変動](#def-hcp10-integral-vhs) の $a=1$ の横断性を確認できる。
+第1節の平坦基底において係数行列は列が $(1,1+2i)^t,(1,1-2i)^t$ である。行列式は $(1-2i)-(1+2i)=-4i$ で非零だから独立。$e,f$ は平坦なのでLeibniz則から $\nabla(e+\tau f)=f\,d\tau$。これは全空間 $F^0$ に入るので [偏極付き整数純Hodge構造の変動](#def-hcp10-integral-vhs) の $a=1$ の横断性を確認できる。
 <!-- solution-end -->
 
 <a id="ex-hcp10-a2"></a>
@@ -241,7 +241,7 @@ $Q(\bar v,v)=4Q(e-3if,e+3if)=4(3i+3i)=24i$。型は $(1,0)$ なので $i^{-1}Q(\
 <!-- solution-start -->
 ### 詳細解答
 
-$6v=2e\otimes b-3f\otimes a$ は整数元である。商への射影は複素線形なので、$v$ の像が零であることと $6v$ の像が零であることは同値。A3と同じ係数 $-2\tau+3i$ を得るため $Z_{\mathbb H}(v)=\{3i/2\}$。
+$6v=2e\otimes b-3f\otimes a$ は整数元である。商への射影は複素線形なので、$v$ の像が零であることと $6v$ の像が零であることは同値。[A3](#ex-hcp10-a3) と同じ係数 $-2\tau+3i$ を得るため $Z_{\mathbb H}(v)=\{3i/2\}$。
 <!-- solution-end -->
 
 ### Level B
@@ -311,13 +311,13 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-B1 の計算により、非零類が型を持つ点は
+[B1](#ex-hcp10-b1) の計算により、非零類が型を持つ点は
 
 $$
 \tau=\frac{AC+BD}{A^2+B^2}+i\frac{AD-BC}{A^2+B^2}
 $$
 
-であり、実部と虚部は有理数、虚部は正である。逆に $x,y\in\mathbb Q,\ y>0$ を取る。$A=0,B=1,C=-y,D=x$ とすれば $AD-BC=y>0$ で、B1の式の分子の実部は $x$、虚部は $y$ となる。$B=1$ だから非零類である。よって求める集合は
+であり、実部と虚部は有理数、虚部は正である。逆に $x,y\in\mathbb Q,\ y>0$ を取る。$A=0,B=1,C=-y,D=x$ とすれば $AD-BC=y>0$ で、[B1](#ex-hcp10-b1) の式の分子の実部は $x$、虚部は $y$ となる。$B=1$ だから非零類である。よって求める集合は
 
 $$
 (\mathbb Q+i\mathbb Q)\cap\mathbb H.
