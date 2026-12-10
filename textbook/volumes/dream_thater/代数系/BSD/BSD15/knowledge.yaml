@@ -3,6 +3,9 @@ scope: dream-theater
 coverage: complete
 prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3, LREP4]
 forward_references: []
+# BSD8と同じく線形代数の行列の特性多項式を指す。
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 concepts:
   - id: elliptic-curve.bsd15-quadratic-twist
     name: "二次捻り"
