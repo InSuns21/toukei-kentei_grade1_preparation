@@ -1,0 +1,21 @@
+chapter: RFL14
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL12, RFL13, RCG7, RCG8]
+forward_references: []
+concepts:
+  - id: ricci-flow.pointed-smooth-spacetime-convergence
+    name: 基点付き滑らかな時空間収束
+    kind: definition
+    introduction: formal
+    requires: [geometric-analysis.pointed-smooth-cheeger-gromov-convergence, ricci-flow.unnormalized]
+  - id: ricci-flow.hamilton-compactness
+    name: Hamilton のコンパクト性定理
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.pointed-smooth-spacetime-convergence, ricci-flow.shi-global-higher, geometric-analysis.pointed-smooth-geometric-compactness, ricci-flow.flow-variations, analysis.arzela-ascoli]
+  - id: ricci-flow.noncollapsed-blowup-limit
+    name: 非崩壊条件付きの特異点拡大極限
+    kind: corollary
+    introduction: formal
+    requires: [ricci-flow.hamilton-compactness, ricci-flow.parabolic-scaling, geometric-analysis.injectivity-radius-metric-scaling, ricci-flow.backward-rescaling-sequence, ricci-flow.type-ii-point-picking]
