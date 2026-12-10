@@ -55,7 +55,7 @@ chapters:
     title: "暗号利用モード"
   - id: MCR13
     path: textbook/volumes/dream_thater/計算系/MCR/MCR13
-    status: planned
+    status: completed
     title: "ユニバーサルハッシュと認証"
   - id: MCR14
     path: textbook/volumes/dream_thater/計算系/MCR/MCR14
