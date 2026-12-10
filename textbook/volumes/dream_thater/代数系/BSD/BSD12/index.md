@@ -10,7 +10,13 @@ $$
 f(\tau)=\sum_{n\ge1}a_nq^n,\qquad a_1=1,\quad q=e^{2\pi i\tau}.
 $$
 
-$a_n$ が整数になることも確認します。ここで $\widetilde E$ は素数 $p$ での還元、$\#\widetilde E(\mathbb F_p)$ はその有限体上の点数です。局所Euler因子が曲線のものと一致するため、良い素数では $a_p=p+1-\#\widetilde E(\mathbb F_p)\in\mathbb Z$、悪い素数では $a_p\in\{0,1,-1\}$ です。
+$a_n$ が整数になることも確認します。ここで $\widetilde E$ は素数 $p$ での還元、$\#\widetilde E(\mathbb F_p)$ はその有限体上の点数です。[Modularity Theorem](../../MF/MF8/index.md#thm-mf8-modularity) により局所Euler因子が曲線のものと一致するため、良い素数では
+
+$$
+a_p=p+1-\#\widetilde E(\mathbb F_p)\in\mathbb Z
+$$
+
+です。悪い素数では [自明指標newformの悪い素数の係数](../../MF/MF7/index.md#thm-mf7-bad-eigenvalues) より $a_p\in\{0,1,-1\}$ です。
 
 [newformの局所Euler因子](../../MF/MF7/index.md#prop-mf7-local-factor) により素数冪の係数は局所多項式の逆数を展開した係数です。実際、良い素数では $(1-a_pT+pT^2)\sum_{r\ge0}a_{p^r}T^r=1$ の係数を比較すると、初期値 $a_{p^0}=1$ とともに
 
@@ -19,7 +25,13 @@ a_{p^{r+1}}=a_pa_{p^r}-p a_{p^{r-1}}
 \quad(r\ge1)
 $$
 
-を得ます。悪い素数では $a_{p^r}=a_p^r$ です。いずれも帰納的に整数となり、[newformの乗法性](../../MF/MF7/index.md#thm-mf7-newform) から $a_n=\prod_{p\mid n}a_{p^{v_p(n)}}$ も整数です。ここで $v_p(n)$ は $n$ の素因数分解における $p$ の指数です。
+を得ます。悪い素数では $a_{p^r}=a_p^r$ です。いずれも帰納的に整数となります。$v_p(n)$ を $n$ の素因数分解における $p$ の指数とすれば、[newformの乗法性](../../MF/MF7/index.md#thm-mf7-newform) から
+
+$$
+a_n=\prod_{p\mid n}a_{p^{v_p(n)}}\in\mathbb Z.
+$$
+
+$n=1$ の空積は1です。
 
 [複素モジュラー曲線の定義](../../MF/MF4/index.md#def-mf4-modular-curve) に従って上半平面を $\Gamma_0(N)$ で割り、カスプを追加したコンパクト曲線を $X=X_0(N)$ と書きます。[巡回部分群付き複素楕円曲線の分類](../../MF/MF4/index.md#prop-mf4-complex-moduli) により、カスプ以外の点は複素楕円曲線 $A$ と位数 $N$ の巡回部分群 $C\subset A$ の組を表します。ここで $A$ は点ごとに変わる楕円曲線で、これから写像の行き先にする固定曲線 $E$ とは別物です。
 
@@ -291,7 +303,9 @@ $$
 \frac{i}{2}\eta_f\wedge\overline{\eta_f}
 =\frac{i}{2}|h(z)|^2(-2i\,dx\wedge dy)
 =|h(z)|^2dx\wedge dy.
-$$コンパクト性から積分は有限であり、$\eta_f\not\equiv0$ なので正です。
+$$
+
+コンパクト性から積分は有限であり、$\eta_f\not\equiv0$ なので正です。
 
 <a id="thm-bsd12-degree-area"></a>
 
@@ -345,7 +359,7 @@ $$
 
 $\phi$ を $[m]\circ\phi$（$m$ は非零整数）へ替え、行き先の曲線と微分は固定します。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) により $[m]$ は $[z]\mapsto[mz]$ です。微分 $dz$ の引き戻しは $m\,dz$、核は $(\frac1m\Lambda_\omega)/\Lambda_\omega$ の $m^2$ 点です。
 
-従って新しい微分係数は $mc$ です。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) と次数の合成則により、新しい次数は $m^2d$ になります。たとえば $m=3$ で係数は3倍、次数は9倍ですが、$d/|c|^2$ は変わりません。これは [面積公式](#thm-bsd12-degree-area) の右辺 $B_f/A_E$ が曲線と微分を固定したままでは変わらないこととも一致します。
+従って新しい微分係数は $mc$ です。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) と同じく、分岐しない一般の点の $[m]$ による逆像は $m^2$ 点です。各点の $\phi$ による逆像が $d$ 点となるように分岐値の像を避ければ、新しい次数は $m^2d$ になります。たとえば $m=3$ で係数は3倍、次数は9倍ですが、$d/|c|^2$ は変わりません。これは [面積公式](#thm-bsd12-degree-area) の右辺 $B_f/A_E$ が曲線と微分を固定したままでは変わらないこととも一致します。
 
 ### 最適商と周期の全射性
 
@@ -423,7 +437,7 @@ $u_f$ は連結な核を持つので、連結空間の連続像である上の�
 <!-- solution-start -->
 ### 詳細解答
 
-$q=e^{2\pi i\tau}$ より $dq=2\pi iq\,d\tau$ なので
+$q=e^{2\pi i\tau}$ より $dq/d\tau=2\pi i q$。$q\ne0$ で $d\tau=dq/(2\pi i q)$ と書き直し、係数を $q=0$ に正則に延長すると
 
 $$
 \eta_f=\frac{f(q)}q\,dq
@@ -490,7 +504,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-[面積公式](#thm-bsd12-degree-area) から $4d=2^2\cdot12=48$、従って $d=12$ です。$[3]$ は座標を3倍するので微分係数は $3\cdot2=6$、核の個数は9なので次数は $9\cdot12=108$ です。面積式でも
+[面積公式](#thm-bsd12-degree-area) から $4d=2^2\cdot12=48$、従って $d=12$ です。$[3]$ は座標を3倍するので微分係数は $3\cdot2=6$。[倍数写像の次数](../../EC/EC4/index.md#thm-ec4-multiplication-degree) により核の個数は9なので、合成後の次数は $9\cdot12=108$ です。面積式でも
 
 $$
 d_{\mathrm{new}}=\frac{6^2\cdot12}{4}=108
@@ -582,7 +596,7 @@ $$
 
 係数の最初の非零項は $3z^2$ だから零点次数2です。一方、写像そのものの最初の非零項は $z^3$ なので局所次数3です。
 
-最適写像では [Manin定数の定義](#def-bsd12-manin) で $\phi_f^*\omega=c_M\eta_f$。カスプ幅1で $\eta_f=(1+O(q))dq$ です。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で行き先の微分を $dz$ にすると $dz/dq=c_M(1+O(q))$。$c_M\ne0$ だから $q=0$ で導関数は非零です。従って局所次数1、分岐していません。
+最適写像では [Manin定数の定義](#def-bsd12-manin) で $\phi_f^*\omega=c_M\eta_f$。[カスプ幅の公式](../../MF/MF4/index.md#prop-mf4-width-formula) と第1節の規格化により $\eta_f=(1+O(q))dq$ です。[逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で行き先の微分を $dz$ にすると $dz/dq=c_M(1+O(q))$。$c_M\ne0$ だから $q=0$ で導関数は非零です。従って局所次数1、分岐していません。
 <!-- solution-end -->
 
 <a id="bsd12-c1"></a>
