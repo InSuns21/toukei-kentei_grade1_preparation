@@ -21,9 +21,11 @@ theorems:
   - { id: RHP23-THM-01, name: "行列式による合同指数の Fitting 評価" }
   - { id: RHP23-PROP-03, name: "成分除去の合同欠陥比較" }
   - { id: RHP23-COR-01, name: "成分除去費用の大域和" }
+  - { id: RHP23-PROP-04, name: "集合別合同指数と局所比較" }
+  - { id: RHP23-LEM-03, name: "合同イデアルの繊維比較" }
 canonical_examples: ["法5で合同な二座標の格子", "成分別合同イデアル", "関係行列の核", "成分除去の分母"]
-problem_patterns: [RHP23-A1, RHP23-A2, RHP23-A3, RHP23-A4, RHP23-B1, RHP23-B2, RHP23-B3, RHP23-B4, RHP23-C1]
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+problem_patterns: [RHP23-A1, RHP23-A2, RHP23-A3, RHP23-A4, RHP23-B1, RHP23-B2, RHP23-B3, RHP23-B4, RHP23-B5, RHP23-B6, RHP23-C1]
+exercise_counts: { level_a: 4, level_b: 6, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 6, exercises: 4, review: 2 }
 past_exam_alignment: []
 integrated_exam_problems: []
