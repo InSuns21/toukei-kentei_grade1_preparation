@@ -1,0 +1,32 @@
+chapter: BSD19
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD18, BSD16, BSD15, BSD14, BSD11, BSD10, GCO1]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd19-twist-nonvanishing
+    name: "局所条件付き二次捻りの非消滅"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（局所条件付き二次捻りの非消滅：引用）"]
+    requires: [elliptic-curve.bsd15-twist-sign, elliptic-curve.bsd13-heegner, elliptic-curve.bsd11-order-leading]
+  - id: elliptic-curve.bsd19-complementary-twist
+    name: "補助二次捻りによる単純零点"
+    kind: proposition
+    introduction: formal
+    requires: [elliptic-curve.bsd19-twist-nonvanishing, elliptic-curve.bsd15-base-factorization, elliptic-curve.bsd15-central-derivative]
+  - id: elliptic-curve.bsd19-rank-splitting
+    name: "二次体上の階数の符号分解"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd15-twist-galois, elliptic-curve.bsd14-sign-projection]
+  - id: elliptic-curve.bsd19-sha-descent
+    name: "二次拡大からのSha有限性の降下"
+    kind: theorem
+    introduction: formal
+    requires: [number-theory.gco1-transfer-composition, number-theory.iwa18-selmer-exact, elliptic-curve.bsd10-primary]
+  - id: elliptic-curve.bsd19-analytic-rank
+    name: "解析的階数0・1のGross–Zagier–Kolyvagin定理"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd19-complementary-twist, elliptic-curve.bsd19-rank-splitting, elliptic-curve.bsd19-sha-descent, elliptic-curve.bsd16-nontorsion, elliptic-curve.bsd18-kolyvagin, elliptic-curve.bsd14-trace-sign]
