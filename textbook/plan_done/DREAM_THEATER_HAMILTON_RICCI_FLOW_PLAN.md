@@ -1,6 +1,6 @@
 # DREAM THEATER — RFL — HamiltonのRicciフロー（16講）
 
-2026-11-29 分冊。実装着手済（2026-12-09）。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。実装着手（2026-12-09）、系列完了（2026-12-11）。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
@@ -51,3 +51,10 @@ RCGを前提とする。RFL6の準線形放物系は半線形EVOL6と区別し�
 ## 状態管理
 
 初回実装で本PLANをplans_progressへ移動し、系列manifestと実装章の公開目次を登録した。進捗は[系列manifest](../dream-theater-series/RFL.yaml)を参照する。未実装章の本文・公開目次・DAGの先行登録はしない。
+
+## 系列完了記録（2026-12-11）
+
+- RFL1–16 の全講が実装済み。全136題（A64・B56・C16）の問題と詳細解答の対応を確認した。
+- RFL1–15 の追跡監査記録（マージ済み）: [RFL1 #5312](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5312)、[RFL2 #5320](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5320)、[RFL3 #5331](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5331)、[RFL4 #5338](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5338)、[RFL5 #5345](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5345)、[RFL6 #5355](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5355)、[RFL7 #5361](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5361)、[RFL8 #5370](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5370)、[RFL9 #5385](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5385)、[RFL10 #5392](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5392)、[RFL11 #5405](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5405)、[RFL12 #5414](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5414)、[RFL13 #5422](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5422)、[RFL14 #5437](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5437)、[RFL15 #5446](https://github.com/InSuns21/toukei-kentei_grade1_preparation/pull/5446)。RFL16 は本移動と同一PRで追跡監査・局所修正を行う。既存の個別監査を再利用し、系列全16講の実ファイル・prerequisites・章間anchor・科目別公開目次を照合した。
+- Hamilton の微分Harnack評価自体は原計画どおり外部定理として引用する。RFL16 は有限始点からの古代解への極限・経路比較・全演習を再計算した。原論文の全証明の再構成や、他系列の完了を本系列の完了条件にはしない。
+- 移動に伴い系列manifestおよびFOUR FRONTIERS横断ルートの直接参照を更新する。
