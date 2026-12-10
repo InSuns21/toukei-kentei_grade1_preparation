@@ -6,9 +6,9 @@
 
 有理数体上の楕円曲線 $E$ の導手を $N$ とし、[Modularity Theorem](../../MF/MF8/index.md#thm-mf8-modularity) で対応する重さ2、自明指標の正規化newformを $f$ とします。[MF7のnewform理論](../../MF/MF7/index.md#thm-mf7-newform) に従い
 
-$
+$$
 f(\tau)=\sum_{n\ge1}a_nq^n,\qquad a_1=1,\quad q=e^{2\pi i\tau}.
-$
+$$
 
 $a_n$ が整数になることも確認します。局所Euler因子が曲線のものと一致するため、良い素数では $a_p=p+1-\#\widetilde E(\mathbb F_p)\in\mathbb Z$、悪い素数では $a_p\in\{0,1,-1\}$ です。
 
@@ -87,9 +87,9 @@ $P=[1/3+i/2]$ には直線の経路を使えば積分値 $1/3+i/2$ が得られ�
 
 [複素楕円曲線の逆一様化](../../EC/EC3/index.md#thm-ec3-converse-uniformization) で、非零不変微分 $\omega$ を持つ $E$ は
 
-$
+$$
 E(\mathbb C)=\mathbb C/\Lambda_\omega
-$
+$$
 
 と表せ、$\omega$ は $dz$ に対応します。EC3で用いた微分と $\omega$ の比は非零定数なので、積分座標と周期格子をその定数倍すればよいからです。
 
@@ -213,9 +213,9 @@ $$
 
 非最適な写像を使う場合には、同じ式の係数が写像によって変化するので注意が必要です。例えば固定した曲線 $E$ が $E_f$ と異なる場合、上の存在定理で得る同種写像 $\psi:E_f\to E$ を合成して
 
-$
+$$
 \phi=\psi\circ\phi_f
-$
+$$
 
 とします。$E$ の不変微分の引き戻し $\psi^*\omega_E$ も非零不変微分なので、ある $k\in\mathbb Q^\times$ によって $k\omega_{E_f}$ と書けます。すると
 
