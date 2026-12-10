@@ -1,0 +1,27 @@
+id: MCR10
+title: "ストリーム暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR7]
+official_scope: []
+learning_objectives:
+  - PRG型一回用暗号の鍵流と完全正当性を説明できる
+  - 一回識別実験からPRG判定者への帰着と優位性を導出できる
+  - nonce・counterの固定幅入力と切り詰めを計算し非重複条件を証明できる
+  - 複数通信の事前選択実験からPRF判定者への帰着を証明できる
+  - 鍵流再利用、ランダムnonceの重複、改変検出の境界を説明できる
+definitions:
+  - { id: MCR10-DEF-01, name: "PRG型一回用ストリーム暗号" }
+  - { id: MCR10-DEF-02, name: "nonce・counter型ストリーム暗号" }
+theorems:
+  - { id: MCR10-THM-01, name: "PRG型暗号の完全正当性" }
+  - { id: MCR10-THM-02, name: "PRG型暗号の一回識別安全性" }
+  - { id: MCR10-THM-03, name: "nonce・counter入力の非重複と正当性" }
+  - { id: MCR10-THM-04, name: "非重複入力での複数通信の識別安全性" }
+  - { id: MCR10-THM-05, name: "鍵流再利用時の情報漏洩" }
+canonical_examples: [一回用のXOR, 末尾固定の反例, 固定幅counterと切り詰め, 鍵流再利用]
+problem_patterns: [MCR10-A01, MCR10-A02, MCR10-A03, MCR10-A04, MCR10-B01, MCR10-B02, MCR10-B03, MCR10-B04, MCR10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
