@@ -1,0 +1,31 @@
+chapter: CBO2
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO1, MORS11, HTOP6]
+forward_references: []
+concepts:
+  - id: cbo.relative-handle-decomposition
+    name: 相対ハンドル分解
+    kind: definition
+    introduction: formal
+    requires: [cbo.oriented-cobordism, mors.handle, mors.collar-theorem]
+  - id: cbo.handle-core-reduction
+    name: ハンドルの芯への相対縮約
+    kind: proposition
+    introduction: formal
+    requires: [mors.handle, atop.strong-deformation-retract, htop.cw-homotopy-extension]
+  - id: cbo.h-cobordism
+    name: h-cobordism
+    kind: definition
+    introduction: formal
+    requires: [cbo.oriented-cobordism, atop.homotopy-equivalence]
+  - id: cbo.relative-homotopy-criterion
+    name: 相対ホモトピーによる境界包含の判定
+    kind: theorem
+    introduction: formal
+    requires: [cbo.relative-handle-decomposition, cbo.handle-core-reduction, htop.relative, htop.weak-inclusion-relative, htop.disk-boundary-fixed, htop.action, mors.dual-handle]
+  - id: cbo.relative-homology-criterion
+    name: 境界包含と相対ホモロジーの判定
+    kind: proposition
+    introduction: formal
+    requires: [atop.relative-long-exact-sequence, htop.homological-whitehead, atop.homotopy-invariance]
