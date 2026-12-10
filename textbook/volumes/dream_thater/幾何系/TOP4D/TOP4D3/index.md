@@ -300,10 +300,10 @@ $-1\equiv1\pmod2$ なので $\bar P=I_2$、対角の列は $(1,1)^\mathsf T$ で
 ### TOP4D3-B1 基底を変えても同じ障害
 - Level: B
 
-単連結閉向き付き滑らかな4多様体の交叉行列が $P=\operatorname{diag}(1,-1)$ であるとする。整数整数格子の基底の取り替え $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 後の行列 $P'=T^\mathsf T PT$ と、新基底での $w_2$ の座標を求め、旧基底の座標と照合せよ。
+単連結閉向き付き滑らかな4多様体の交叉行列が $P=\operatorname{diag}(1,-1)$ であるとする。整数格子の基底を行列 $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ で取り替えた後の行列 $P'=T^\mathsf T PT$ と、新基底での $w_2$ の座標を求め、旧基底の座標と照合せよ。
 
 <!-- solution-start -->
-$\det T=1$ なので整数整数格子の基底の取り替えです。[整数合同](../TOP4D2/index.md#prop-top4d2-congruence) の式から
+$\det T=1$ なので整数格子の基底の取り替えです。[整数合同](../TOP4D2/index.md#prop-top4d2-congruence) の式から
 
 $$
 PT=\begin{pmatrix}1&1\\0&-1\end{pmatrix},\qquad
