@@ -6,15 +6,15 @@
 
 ## 1. 整数類を複素化すると何を失うか
 
-以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$0\le p\le n$ とする。$H^k(X;R)$ は特異コホモロジーである。係数包含による写像を $r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q)$、$r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C)$ とする。
+以下 $X$ は滑らかな連結複素射影多様体、$n=\dim_{\mathbb C}X$ とし、$p$ は $0\le p\le n$ を満たす整数とする。$H^k(X;R)$ は解析化した位相空間の $R$ 係数特異コホモロジーであり、$k$ は非負整数、$R$ はここでは $\mathbb Z,\mathbb Q,\mathbb C$ のいずれかである。係数包含による写像を $r_{\mathbb Q}:H^k(X;\mathbb Z)\to H^k(X;\mathbb Q)$、$r_{\mathbb C}:H^k(X;\mathbb Z)\to H^k(X;\mathbb C)$ とする。
 
-アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。$a\ne0$ でも $a\otimes1=0$ となり得る。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)の関係を使うと
+アーベル群 $A$ の元 $a$ がある正整数 $m$ で $ma=0$ を満たすとき、$a$ は捩れ元（torsion）である。その全体 $T(A)$ は部分群である。実際 $ma=0,\ lb=0$ なら $ml(a-b)=0$ である。整数を有理数に取り替える操作を有理化と呼ぶ。[アーベル群のテンソル積](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-abelian-tensor)を使えば、その写像は $A\to A\otimes_{\mathbb Z}\mathbb Q,\ a\mapsto a\otimes1$ である。テンソル積の添字 $\mathbb Z$ は基礎環を表し、以後省略することがある。捩れ元 $a$ に対して $ma=0$ なら、整数倍をテンソル積の左右で移せるので
 
 $$
 a\otimes1=(ma)\otimes(1/m)=0.
 $$
 
-例えば $A=\mathbb Z\oplus\mathbb Z/6\mathbb Z$ なら $(4,\bar 3)$ は有理化で $4$ になる。第二成分の $\bar3$ は位数2だが、第一成分が非零なので元全体は捩れ元ではない。
+例えば $A=\mathbb Z\oplus\mathbb Z/6\mathbb Z$ なら、$\bar j$ は整数 $j$ の6を法とする剰余類を表す。自由成分の有理化は $\mathbb Z\otimes\mathbb Q\cong\mathbb Q$（$k\otimes q\mapsto kq$）で、有限成分は上の式により消える。従って $(4,\bar 3)$ は有理化で $4$ になる。第二成分の $\bar3$ は位数2だが、第一成分が非零なので元全体は捩れ元ではない。
 
 次の命題は、整数係数のどの情報が複素型の検査で失われるかを正確に表す。
 
@@ -37,7 +37,7 @@ $$
 $$
 <!-- formal-statement-end -->
 
-見取り図：有限生成ホモロジーの自由成分は係数変更後にも残り、普遍係数定理の拡張群の成分は有理係数で消える。
+見取り図：有限生成ホモロジーの自由成分は係数変更後にも残り、[コホモロジーの普遍係数定理](../../../幾何系/ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)の拡張群の成分は有理係数で消える。
 
 <!-- proof-start -->
 ### 証明
@@ -50,9 +50,9 @@ $$
  \to\operatorname{Hom}(H_k(X;\mathbb Z),R)\to0
 $$
 
-を得る。有限生成アーベル群を自由部分と有限巡回群の直和に分解する。自由部分の拡張群は零で、巡回群 $\mathbb Z/m\mathbb Z$ の拡張群は自由分解 $\mathbb Z\xrightarrow{m}\mathbb Z$ に $\operatorname{Hom}(-,R)$ を適用して得る余核 $R/mR$ である。従って整数係数の左端は有限群で、有理・複素係数の左端は零である。
+を得る。有限生成アーベル群を自由部分と有限巡回群の直和に分解する。自由部分の拡張群は零で、巡回群 $\mathbb Z/m\mathbb Z$（$m\ge2$）には [巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) を適用する。自由分解 $0\to\mathbb Z\xrightarrow{m}\mathbb Z\to\mathbb Z/m\mathbb Z\to0$ に $\operatorname{Hom}(-,R)$ を適用し、$\operatorname{Hom}(\mathbb Z,R)\cong R$ を $1$ での評価で同一視すると、誘導写像は $R\xrightarrow{m}R$ となる。その余核は $R/mR$ である。従って整数係数の左端は有限群で、有理・複素係数の左端は零である。
 
-右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。$R$ は捩れを持たないので、任意の $T\to R$ は零であり、右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
+右端について $H_k(X;\mathbb Z)\cong\mathbb Z^b\oplus T$ と書く。$R$ は捩れを持たないので、任意の群準同型 $f:T\to R$ は、$mt=0$ なら $mf(t)=f(mt)=0$ となることから零であり、右端は $R^b$ と同一視できる。自由基底に対する評価値がその座標である。係数変更は座標ごとの包含 $\mathbb Z^b\hookrightarrow\mathbb Q^b\hookrightarrow\mathbb C^b$ に対応する。
 
 整数係数の短完全列で、右端は自由なので基底の逆像を選べば群として分裂する。その結果 $H^k(X;\mathbb Z)\cong E\oplus\mathbb Z^b$（$E$ は上の有限拡張群）となり、捩れ部分はちょうど $E$ である。自然性と右端の単射性により二つの係数変更の核はともに $E$。さらに $E\otimes\mathbb Q=0$、$\mathbb Z^b\otimes\mathbb Q=\mathbb Q^b$ であるため、誘導写像は自由基底を有理基底へ送り同型となる。
 <!-- proof-end -->
@@ -61,13 +61,15 @@ $$
 
 ## 2. 整数Hodge類と二つの全射性
 
-[有理Hodge類のフィルトレーション判定](../HCP1/index.md#prop-hcp1-filtration-test)では有理類を複素係数空間の部分集合として見た。整数類ではその埋め込みが単射とは限らないので、Hodge型の部分空間の逆像を取る。
+射影埋め込みから得られる [Kähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction) により、正次元の $X$ はコンパクトKähler多様体である（次元0では点のコホモロジーだけを考える）。[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand) を特異コホモロジーとの比較で $H^{a,b}(X)$ と書く。$a,b$ は型の二つの次数であり、$a+b=k$ の成分が $H^k(X;\mathbb C)$ の直和分解を与える。
+
+[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class) およびその [フィルトレーション判定](../HCP1/index.md#prop-hcp1-filtration-test) では、有理類を複素係数空間の部分集合として見た。有理から複素への係数変更を $s:H^k(X;\mathbb Q)\to H^k(X;\mathbb C)$ と書くと、係数包含の合成により $r_{\mathbb C}=s\circ r_{\mathbb Q}$ である。整数類では [係数変更と核](#prop-hcp11-coefficient-kernel) により単射とは限らないので、Hodge型の部分空間の逆像を取る。
 
 <a id="def-hcp11-integral-class"></a>
 
 <!-- formal-statement-start -->
 > **定義（整数Hodge類）**
-> 滑らかな連結複素射影多様体 $X$ と $0\le p\le\dim_{\mathbb C}X$ に対して、次数 $2p$ の整数Hodge類の群を
+> 滑らかな連結複素射影多様体 $X$ と整数 $0\le p\le\dim_{\mathbb C}X$ に対して、次数 $2p$ の整数Hodge類の群を
 >
 $$
 \operatorname{Hdg}_{\mathbb Z}^p(X)
@@ -79,12 +81,12 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hcp11-integral-class -->
-**定義の確認**。複素射影直線 $X=\mathbb P^1$ で $p=1$ とする。点の双対類 $h$ が $H^2(X;\mathbb Z)=\mathbb Zh$ を生成する（積分値1）。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $r_{\mathbb C}(h)$ は型 $(1,1)$。従って任意の $a\in\mathbb Z$ について $r_{\mathbb C}(ah)=a r_{\mathbb C}(h)$ もその部分空間に入る。逆に整数Hodge類は整数二次類なので必ず $ah$ の形である。従って $\operatorname{Hdg}_{\mathbb Z}^1(X)=\mathbb Zh$ となる。
+**定義の確認**。複素射影直線 $X=\mathbb P^1$ で $p=1$ とする。[複素射影空間の整数係数コホモロジー環](../../../幾何系/ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) を $m=1$ に適用すると、点（複素超平面）の双対類 $h$ が次数2の群 $H^2(X;\mathbb Z)=\mathbb Zh$ を生成する。複素向きで $h$ の評価は1である。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)により $r_{\mathbb C}(h)$ は型 $(1,1)$。従って任意の $a\in\mathbb Z$ について $r_{\mathbb C}(ah)=a r_{\mathbb C}(h)$ もその部分空間に入る。逆に整数Hodge類は整数二次類なので必ず $ah$ の形である。従って $\operatorname{Hdg}_{\mathbb Z}^1(X)=\mathbb Zh$ となる。
 <!-- definition-example-end -->
 
 一般の $X$ でもこの集合は部分群である。複素型部分空間が加法と符号反転で閉じており、$r_{\mathbb C}$ は加法的だからである。特に[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)より捩れ部分群は全てここに含まれる。零ベクトルはどの型部分空間にも属するためである。
 
-[CYC10のサイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class)を整数係数のChow群 $CH^p(X)$ に対して $\operatorname{cl}_{\mathbb Z}$ と書く。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)と係数変更の自然性により、その像は整数Hodge類に含まれる。像を $I=\operatorname{im}\operatorname{cl}_{\mathbb Z}$、整数Hodge類の群を $L=\operatorname{Hdg}_{\mathbb Z}^p(X)$ と略記する。
+[サイクル類写像](../../CYC/CYC10/index.md#def-cyc10-cycle-class) を $\operatorname{cl}_{\mathbb Z}:CH^p(X)\to H^{2p}(X;\mathbb Z)$ と書く。$CH^p(X)$ は余次元 $p$ の整数係数サイクルを有理同値で割ったChow群である。[代数的サイクル類のHodge型](../HCP1/index.md#thm-hcp1-cycle-type)と係数変更の自然性により、その像は整数Hodge類に含まれる。像を $I=\operatorname{im}\operatorname{cl}_{\mathbb Z}$、整数Hodge類の群を $L=\operatorname{Hdg}_{\mathbb Z}^p(X)$ と略記する。
 
 <a id="ref-hcp11-integral-conjecture"></a>
 
@@ -92,17 +94,24 @@ $$
 
 すべての滑らかな連結複素射影多様体 $X$ と余次元 $p$ に対して、整数係数サイクル類写像 $CH^p(X)\to L$ が全射である、という主張である。
 
-有理版は $CH^p(X)\otimes\mathbb Q\to\operatorname{Hdg}^p(X)$ の全射性であり、整数版と異なる。たとえば群の模型 $L=\mathbb Z e$、$I=2\mathbb Z e$ では $e$ が像にないが、有理化すると $e=\frac12(2e)$ によって像に入る。$L$ 自体に捩れがない場合にも分母が必要になる可能性がある。
+[有理版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence) は次の写像の全射性であり、整数版と異なる。ここで $\operatorname{Hdg}^p(X)$ は次数 $2p$ の有理Hodge類の空間である。
+
+$$
+\operatorname{cl}_{\mathbb Q}:CH^p(X)\otimes\mathbb Q\to\operatorname{Hdg}^p(X),
+\qquad z\otimes q\mapsto q\,r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z)).
+$$
+
+たとえば群の模型 $L=\mathbb Z e$、$I=2\mathbb Z e$ では $e$ が像にないが、有理化すると $e=\frac12(2e)$ によって像に入る。$L$ 自体に捩れがない場合にも分母が必要になる可能性がある。
 
 ## 3. 分母払いと障害群
 
-整数で実現できない類を集めるとき、代数的な類を足すだけで差が消えるものを同じと見なすと、商群 $L/I$ を得る。以下ではこれを整数サイクル類写像の余核と呼ぶ。余核の元 $\alpha+I$ が零であることは $\alpha$ 自身が $I$ に属することと同値である。
+二つの整数Hodge類の差が代数的サイクル類であるとき、それらを同じ障害を持つものと見なすと、商群 $L/I$ を得る。以下ではこれを整数サイクル類写像の余核と呼ぶ。余核の元 $\alpha+I$ が零であることは $\alpha$ 自身が $I$ に属することと同値である。
 
 <a id="prop-hcp11-rational-criterion"></a>
 
 <!-- formal-statement-start -->
 > **命題（有理Hodge予想と整数余核の有限性）**
-> 滑らかな連結複素射影多様体 $X$ と $0\le p\le\dim_{\mathbb C}X$ を固定する。$L=\operatorname{Hdg}_{\mathbb Z}^p(X)$、$I=\operatorname{im}\operatorname{cl}_{\mathbb Z}$ とすると、以下は同値である。
+> 滑らかな連結複素射影多様体 $X$ と整数 $0\le p\le\dim_{\mathbb C}X$ を固定する。$L=\operatorname{Hdg}_{\mathbb Z}^p(X)$、$I=\operatorname{im}\operatorname{cl}_{\mathbb Z}$ とすると、以下は同値である。
 >
 > (i) この $X,p$ で有理係数版のHodge予想が成り立つ。
 >
@@ -116,7 +125,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)により、任意の有理コホモロジー類は整数類の有理線形結合であり、共通分母を払えば $r_{\mathbb Q}(\alpha)/d$ と書ける。$d>0$ とする。この類が $(p,p)$ 型なら、複素化した $r_{\mathbb C}(\alpha)$ はその $d$ 倍なので $\alpha\in L$ である。
+[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)により、任意の有理コホモロジー類は整数類の有理線形結合であり、共通分母を払えば $r_{\mathbb Q}(\alpha)/d$ と書ける。具体的に $v=\sum_j (a_j/d)r_{\mathbb Q}(\alpha_j)$ と書き、$d$ を正整数、$a_j$ を整数とし、$\alpha=\sum_j a_j\alpha_j$ と置く。このとき $dv=r_{\mathbb Q}(\alpha)$ である。$v$ が有理Hodge類なら $s(v)\in H^{p,p}(X)$ なので、
+
+$$
+r_{\mathbb C}(\alpha)=s(r_{\mathbb Q}(\alpha))=d\,s(v)\in H^{p,p}(X).
+$$
+
+従って [整数Hodge類](#def-hcp11-integral-class) の定義から $\alpha\in L$ である。
 
 (i) を仮定し、$\alpha\in L$ を取る。[有理係数版の同値定式化](../HCP1/index.md#prop-hcp1-equivalence)により $r_{\mathbb Q}(\alpha)$ は有理サイクルの類である。有限有理線形結合の分母を払って $d r_{\mathbb Q}(\alpha)=r_{\mathbb Q}(\operatorname{cl}_{\mathbb Z}(z_0))$ とする。従って
 
@@ -142,16 +157,18 @@ $$
 
 よって (i) が成り立つ。
 
-(ii) は $m(\alpha+I)=0$ が全ての剰余類について成立すること、すなわち $L/I$ の全元が捩れ元であることに等しい。$L$ は有限生成アーベル群の部分群なので有限生成で、その商 $L/I$ も有限生成である。有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とすれば、各元を $\sum a_jg_j$、$0\le a_j<m_j$ で表せるので高々 $\prod m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
+(ii) は $m(\alpha+I)=0$ が全ての剰余類について成立すること、すなわち $L/I$ の全元が捩れ元であることに等しい。[係数変更と核](#prop-hcp11-coefficient-kernel) の証明で $H^{2p}(X;\mathbb Z)$ は有限群と有限階数自由群の直和と分かった。$L$ の自由群への射影像は [自由アーベル群の部分群](../../../幾何系/ATOP/ATOP29/index.md#lem-atop29-subgroup-free) により有限階数自由群であり、その基底の持上げと射影の有限な核を合わせれば $L$ は有限生成となる。その生成元の剰余類は $L/I$ を生成する。有限生成捩れ群では生成元 $g_1,\ldots,g_s$ の位数を $m_1,\ldots,m_s$ とすれば、各元を $\sum a_jg_j$、$0\le a_j<m_j$ で表せるので高々 $\prod m_j$ 元である。逆に有限群では各元の位数は有限。従って (ii) と (iii) は同値。
 <!-- proof-end -->
 
 例えば $L=\mathbb Z\oplus\mathbb Z/3\mathbb Z$、$I=2\mathbb Z\oplus0$ なら余核は $\mathbb Z/2\mathbb Z\oplus\mathbb Z/3\mathbb Z$ で6元。整数版の全射性は失敗するが、有理版に相当する条件は成立する。対して $L=\mathbb Z^2$、$I=\mathbb Z(1,0)$ では第二成分が自由なまま残るので有理化しても全射にならない。これらは群の模型であり、特定の射影多様体における実現を主張してはいない。
 
-余次元1では [Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)によって任意の整数Hodge類が正則線束の第一Chern類となり、[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)で代数的線束に戻せる。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)を適用すると $I=L$ が整数係数で成立する。従って捩れの存在だけでは反例を作れない。
+余次元1（$n\ge1$）では、上記の射影性から得たコンパクトKähler構造に対して [Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)によって任意の整数Hodge類が正則線束の第一Chern類となり、[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)で代数的線束に戻せる。[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)を適用すると $I=L$ が整数係数で成立する。従って捩れの存在だけでは反例を作れない。
 
 ## 4. Atiyah–Hirzebruchの反例
 
 複素型の検査を通過しても、代数的サイクル類には別の位相的制約がある。以下は原論文の結果を外部入力として使い、その論理的帰結を導く。
+
+<a id="ref-hcp11-bockstein"></a>
 
 まず $\ell$ を素数、$\mathbb F_\ell=\mathbb Z/\ell\mathbb Z$ とする。係数の剰余写像が誘導する $H^k(X;\mathbb Z)\to H^k(X;\mathbb F_\ell)$ を $\rho_\ell$ と書く。係数の短完全列
 
@@ -165,13 +182,15 @@ $$
 \beta_\ell:H^j(X;\mathbb F_\ell)\longrightarrow H^{j+1}(X;\mathbb Z)
 $$
 
-をBockstein準同型という。剰余係数の閉コチェインの整数持上げを $c$ とする。余境界 $\delta c$ は $\ell$ で割れるので、
+をBockstein準同型という。ここで $j$ は非負整数である。[特異余境界作用素](../../../幾何系/ATOP/ATOP28/index.md#def-atop28-coboundary) を次数を省略して $\delta$ と書き、$[c]$ は閉コチェインのコホモロジー類を表す。$\bar c$ は整数コチェイン $c$ の係数を $\ell$ で剰余化したものとする。
+
+剰余係数の閉コチェイン $\bar c$ を取る。特異鎖群は特異単体を基底とする自由アーベル群なので、各基底での値を整数に持ち上げて整数コチェイン $c$ を選べる。$\delta\bar c=0$ と剰余化が余境界と可換であることから、各基底での $\delta c$ の値は $\ell$ の倍数である。従って整数コチェイン $\delta c/\ell$ が定まり、
 
 $$
 \beta_\ell([\bar c])=[\delta c/\ell]
 $$
 
-と定める。この右辺は $\delta^2c=0$ により閉コチェインの類である。
+と定める。この右辺が定義できるのは、$\ell\,\delta(\delta c/\ell)=\delta^2c=0$ であり、整数コチェイン群には捩れがないため $\delta(\delta c/\ell)=0$ となるからである。
 
 別の持上げが $c+\ell b$ であれば、割った余境界の差は $\delta b$ となり、同じコホモロジー類を与える。
 
@@ -190,7 +209,11 @@ $$
 
 となるため、像は常に $\ell$ 倍で消える。
 
-原論文が用いるSteenrod演算は剰余係数のコホモロジー類から、より高い次数の類を作る自然な加法的演算である。奇素数 $\ell$ について第一簡約冪 $\mathcal P^1$ は次数を $2(\ell-1)$ 上げ、$\ell=2$ では $Sq^2$ が次数を2上げる。本講では演算の構成や一般公理を用いず、次の合成の始域・終域と引用定理のみを使う。
+二つの閉コチェインの和の持上げには個別の持上げの和を選べるため、余境界の加法性から $\beta_\ell$ は加法的である。
+
+<a id="ref-hcp11-obstruction-operation"></a>
+
+原論文が用いるSteenrod演算は剰余係数のコホモロジー類から、より高い次数の類を作る自然な加法的演算である。奇素数 $\ell$ について第一簡約冪 $\mathcal P^1$ は次数を $2(\ell-1)$ 上げ、$\ell=2$ では $Sq^2$ が次数を2上げる。本講では演算の構成や一般公理を用いず、次の合成の始域・終域と引用定理のみを使う。写像の積は右から順に作用させる。すなわち、まず係数を剰余化し、次にSteenrod演算で次数を上げ、最後にBockstein準同型で整数係数に戻す。
 
 $$
 D_\ell=\beta_\ell\mathcal P^1\rho_\ell:
@@ -226,7 +249,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（捩れ反例と有理化）**
-> 滑らかな連結複素射影多様体 $X$ と素数 $\ell$ に対し、位数 $\ell$ の類 $\alpha\in H^4(X;\mathbb Z)$ が $D_\ell(\alpha)\ne0$ を満たすとする。この類は整数Hodge類だが、整数係数代数的サイクル類ではない。一方、その有理係数像は代数的サイクル類である。
+> 複素次元2以上の滑らかな連結複素射影多様体 $X$ と素数 $\ell$ に対し、位数 $\ell$ の類 $\alpha\in H^4(X;\mathbb Z)$ が $D_\ell(\alpha)\ne0$ を満たすとする。この類は整数Hodge類だが、整数係数代数的サイクル類ではない。一方、その有理係数像は代数的サイクル類である。
 <!-- formal-statement-end -->
 
 見取り図：型の条件と位相的障害は異なる係数で判定される。前者は捩れを見失うが後者は検出する。
@@ -272,7 +295,14 @@ $\bar6$ の位数は $8/\gcd(8,6)=4$。実際 $6,12,18$ は8の倍数ではな�
 <!-- solution-start -->
 ### 詳細解答
 
-任意の元は $ae+bf+\tau$（$a,b\in\mathbb Z$、$\tau\in\mathbb Z/5\mathbb Z$）である。[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)と同じく捩れは複素化で零となる。従って $(3,1)$ 成分は $b r_{\mathbb C}(f)^{3,1}$。仮定で後者のベクトルは非零なので、整数Hodge類となるには $b=0$ が必要である。逆に $b=0$ なら複素係数像は $a r_{\mathbb C}(e)$ で $(2,2)$ 型である。よって群は $\mathbb Z e\oplus\mathbb Z/5\mathbb Z$。
+任意の元は $ae+bf+\tau$（$a,b\in\mathbb Z$、$\tau\in\mathbb Z/5\mathbb Z$）である。[整数コホモロジーの係数変更と核](#prop-hcp11-coefficient-kernel)と同じく捩れは複素化で零となる。型別射影を $\pi_{3,1}$ と書くと、[Hodge型部分空間](../../../幾何系/HOD/HOD1-06/index.md#def-hod1-06-hodge-summand) の直和分解から、これは複素線形写像であり型 $(2,2)$ の成分を零に送る。従って
+
+$$
+\pi_{3,1}(r_{\mathbb C}(ae+bf+\tau))
+ =b\,\pi_{3,1}(r_{\mathbb C}(f)).
+$$
+
+仮定で $\pi_{3,1}(r_{\mathbb C}(f))\ne0$ なので、[整数Hodge類](#def-hcp11-integral-class) となるには $b=0$ が必要である。逆に $b=0$ なら複素係数像は $a r_{\mathbb C}(e)$ で $(2,2)$ 型である。よって群は $\mathbb Z e\oplus\mathbb Z/5\mathbb Z$。
 <!-- solution-end -->
 
 <a id="ex-hcp11-a3"></a>
@@ -300,7 +330,7 @@ $m(2e+I)=0$ は $2m$ が6で割り切れることと同値なので、最小の�
 <!-- solution-start -->
 ### 詳細解答
 
-$3r_{\mathbb C}(\alpha)=r_{\mathbb C}(3\alpha)=0$ から $r_{\mathbb C}(\alpha)=0$。これは型 $(1,1)$ の部分空間に入る。[Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11)を解析化したコンパクトKähler多様体に適用すると正則線束の第一Chern類として実現できる。[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)により代数的線束となり、[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)によって整数係数因子の類となる。従って実現できる。位数3という情報だけで非代数性は判定できない。
+$3r_{\mathbb C}(\alpha)=r_{\mathbb C}(3\alpha)=0$ から $r_{\mathbb C}(\alpha)=0$。これは型 $(1,1)$ の部分空間に入る。$H^2(X;\mathbb Z)$ に非零類があるので次元0の点ではない。[射影埋め込みからのKähler形式](../../../幾何系/KAH/KAH1-14/index.md#prop-kah1-14-projective-restriction) によりコンパクトKähler多様体であり、[Lefschetz (1,1)定理](../HCP3/index.md#thm-hcp3-lefschetz-11) を適用すると正則線束の第一Chern類として実現できる。[射影GAGAによるPicard群の比較](../../CAG/CAG1-10/index.md#thm-cag1-10-picard-gaga)により代数的線束となり、[因子のサイクル類と第一Chern類](../HCP3/index.md#prop-hcp3-divisor-chern)によって整数係数因子の類となる。従って実現できる。位数3という情報だけで非代数性は判定できない。
 <!-- solution-end -->
 
 <a id="ex-hcp11-b1"></a>
@@ -328,7 +358,7 @@ $3\alpha=(3,\bar3)$ なので $3\alpha-\gamma=(0,\bar2)$。この差の位数は
 <!-- solution-start -->
 ### 詳細解答
 
-剰余係数の6倍写像は零だから $\bar1$ は閉コチェインである。持上げを $c=1$ と取ると $\delta c=6$。従って $\delta c/2=3$ である。整数係数の次数 $j+1$ では全てのコチェインが閉で、余境界の像は $6\mathbb Z$。よってコホモロジー群は $\mathbb Z/6\mathbb Z$、Bockstein像は $\bar3$ となる。$\bar3\ne0$、$2\bar3=\bar0$ なので位数2。持上げを $1+2a$ に換えると $(6+12a)/2=3+6a$ となり、商では同じ類である。
+[Bockstein準同型の持上げ公式](#ref-hcp11-bockstein) をこの自由余鎖複体に適用する。剰余係数の6倍写像は零だから $\bar1$ は閉コチェインである。持上げを $c=1$ と取ると $\delta c=6$。従って $\delta c/2=3$ である。整数係数の次数 $j+1$ では全てのコチェインが閉で、余境界の像は $6\mathbb Z$。よってコホモロジー群は $\mathbb Z/6\mathbb Z$、Bockstein像は $\bar3$ となる。$\bar3\ne0$、$2\bar3=\bar0$ なので位数2。持上げを $1+2a$ に換えると $(6+12a)/2=3+6a$ となり、商では同じ類である。
 <!-- solution-end -->
 
 <a id="ex-hcp11-b3"></a>
@@ -342,7 +372,7 @@ $X$ を滑らかな連結複素射影多様体とし、$u\in H^4(X;\mathbb Z)$ �
 <!-- solution-start -->
 ### 詳細解答
 
-各演算による次数と係数の変化を順に書くと
+[障害を検査する合成写像](#ref-hcp11-obstruction-operation) の各演算による次数と係数の変化を順に書くと
 
 $$
 H^4(X;\mathbb Z)
