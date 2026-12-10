@@ -4,7 +4,11 @@
 
 [中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) は階数の下界を与えました。本講では、別の独立な点があると仮定すると、前講で作ったコホモロジー類の局所条件と衝突する仕組みを学びます。
 
-$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は無限遠 cusp を零点に送るモジュラー写像とします。$K$ は基本判別式 $d<-4$ の虚二次体で、$N$ の全素因数が分裂する [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。環類体 $H_n$ 上の点を $y_n$、基本の点を $P_K=\operatorname{Tr}_{H_1/K}y_1$ と書きます。
+$E/\mathbb Q$ は導手 $N$ の楕円曲線、$\phi:X_0(N)\to E$ は無限遠 cusp を零点に送るモジュラー写像とします。
+
+$K$ は基本判別式 $d<-4$ の虚二次体で、$N$ の全素因数が分裂する [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たすとします。
+
+環類体 $H_n$ 上の点を $y_n$、基本の点を $P_K=\operatorname{Tr}_{H_1/K}y_1$ と書きます。
 
 ## 2. 点の族を局所制約へ変換する
 
@@ -29,9 +33,15 @@ $$
 
 右辺は $pE(H_n)$ に入ります。全ての導手因子に同じ計算を行い、前講と同じ代表元の和を取って大域的に不変な剰余類を構成します。この不変性から、降下の仮定の下で [Kolyvagin類の降下](../BSD17/index.md#thm-bsd17-descent) を使って $\kappa_n\in H^1(K,E[p])$ を得ます。$\kappa_1=\delta(P_K)$ です。
 
-重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。非分岐条件を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。前講の [Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の下で、$\kappa_m$ は $U_v$ に、$\kappa_{m\ell}$ は $T_v$ に局所化されます。
+重要なのは導手を変えても類が無関係にはならないことです。良還元の補助素点 $v\mid\ell$ では非分岐条件と横断条件を比較します。非分岐条件を $U_v$、[補助素点の横断局所条件](../BSD17/index.md#def-bsd17-local) を $T_v$ とします。
 
-ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。例えば具体的には $P_m$ を前講の降下に用いた派生点とし、$v$ での完全分裂により $P_m$ を $E(K_v)$ の点と見なします。$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
+前講の [Kolyvagin類の局所制限](../BSD17/index.md#thm-bsd17-local) の下で、$\kappa_m$ は $U_v$ に、$\kappa_{m\ell}$ は $T_v$ に局所化されます。
+
+ここでトレース関係だけから両方の局所化が等しいとは言えません。異なる部分群に属するからです。Kolyvaginの局所比較（Gross, *Kolyvagin's work on modular elliptic curves*, §6, Proposition 6.2）では、適切な補助素点・係数・局所条件の下で、導手を一つ増やす前の局所Kummer類の位数と増やした後の局所障害の位数が一致します。
+
+具体的には $P_m$ を前講の降下に用いた派生点とし、$v$ での完全分裂により $P_m$ を $E(K_v)$ の点と見なします。
+
+$\bar\kappa_{m\ell,v}$ を [楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) で $\operatorname{loc}_v\kappa_{m\ell}$ を $H^1(K_v,E)[p]$ に送った像とすると、引用した局所比較の結論は
 
 $$
 \operatorname{ord}(\bar\kappa_{m\ell,v})
@@ -87,7 +97,11 @@ $$
 
 ## 4. 有限係数の計算から階数を得る
 
-[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。[Shaの素数成分](../BSD10/index.md#def-bsd10-primary) として $X[p^\infty]=\bigcup_{n\ge1}X[p^n]$ を使います。[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
+[楕円曲線の有限係数Selmer群とTate–Shafarevich群](../../IWA/IWA18/index.md#def-iwa18-elliptic-selmer) に戻ります。$A=E(K)$、$S_n=\operatorname{Sel}_{p^n}(E/K)$、$X=\Sha(E/K)$ と略記します。
+
+[Shaの素数成分](../BSD10/index.md#def-bsd10-primary) として $X[p^\infty]=\bigcup_{n\ge1}X[p^n]$ を使います。
+
+[Mordell–Weil定理](../../EC/EC6/index.md#thm-ec6-general-mw) により $A\simeq\mathbb Z^r\oplus F$ で $F$ は有限群です。
 
 <a id="thm-bsd18-dimension"></a>
 
@@ -133,7 +147,7 @@ $p=5$、$P$ が無限位数、$S_1$ が一次元と分かれば $r=1$、$X[5^\in
 
 ## 5. Kolyvaginの算術的入力
 
-まず、非零の基本類から一段のSelmer群を制御する具体的な版を引用します。$\rho_{E,p}$ は $G_{\mathbb Q}$ の $E[p]$ 上の作用を表す表現です。
+まず、非零の基本Heegner点のKummer類から一段のSelmer群を制御する具体的な版を引用します。$\rho_{E,p}$ は $G_{\mathbb Q}$ の $E[p]$ 上の作用を表す表現です。
 
 <a id="thm-bsd18-modp"></a>
 
@@ -156,7 +170,7 @@ $$
 
 出典は Darmon, *Rational Points on Modular Elliptic Curves*, CBMS 101 (2004), Theorem 10.2 とその直前の仮定。ここでは $p\nmid d$ も課す安全な特殊化を用いました。[楕円曲線のKummer完全列](../../IWA/IWA18/index.md#thm-iwa18-kummer-exact) の単射性によって右辺は一次元です。無限位数という仮定も別途あるとき、[有限Selmer次元による階数制御](#thm-bsd18-dimension) により $r=1$、$X[p^\infty]=0$ になります。
 
-例えば $E(K)/E(K)_{\rm tors}$ が自由群で、$P_K$ の座標の最大公約数を $g>0$ とすると、$p\nmid g$ なら自由部分の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
+例えば $E(K)/E(K)_{\rm tors}$ が自由アーベル群で、$P_K$ の座標の最大公約数を $g>0$ とすると、$p\nmid g$ なら自由部分の剰余類は非零です。ただし局所条件や表現の全射性は座標からは判定できません。
 
 一段の制御が適用できない素数を含む結果として、古典的な全素数版を独立に引用します。
 
@@ -197,7 +211,15 @@ $$
 $$
 <!-- formal-statement-end -->
 
-指数 $I=[E(K):\mathbb ZP_K]$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) によります。出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。$m$ は指数そのものではなくその $p$ 進付値です。例えば $I=45=3^2\cdot5$ なら $p=3$ について $m=2$ で上界は $3^4=81$、$p=7$ なら $m=0$ で上界は $1$ です。ただしいずれも表現などの仮定を確認した場合に限ります。
+指数 $I=[E(K):\mathbb ZP_K]$ が有限なのは [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) によります。
+
+出典は Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §1, Hypothesis (*) と式 (1)、§4.1.4（Kolyvaginの評価）。
+
+$m$ は指数そのものではなくその $p$ 進付値です。
+
+例えば $I=45=3^2\cdot5$ なら $p=3$ について $m=2$ で上界は $3^4=81$。
+
+$p=7$ なら $m=0$ で上界は $1$ です。ただしいずれも表現などの仮定を確認した場合に限ります。
 
 この評価から有限段の長さを再構成できます。
 
@@ -229,7 +251,11 @@ $$
 \#S_n=p^{nr}\#F[p^n]\#X[p^n].
 $$
 
-仮定の左辺は $\log_p\#X[p^n]$ そのものです。$X[p^n]\subseteq X[p^{n+1}]$ で位数は $p^C$ 以下。真の包含が起こるたびに位数は少なくとも $p$ 倍になるので、真の包含は高々 $C$ 回です。最後の真の包含以降すべて等しくなり、和集合 $X[p^\infty]$ の位数も $p^C$ 以下となります。
+仮定の左辺は $\log_p\#X[p^n]$ そのものです。$X[p^n]\subseteq X[p^{n+1}]$ で位数は $p^C$ 以下です。
+
+真の包含が起こるたびに位数は少なくとも $p$ 倍になるので、真の包含は高々 $C$ 回です。
+
+最後の真の包含以降すべて等しくなり、和集合 $X[p^\infty]$ の位数も $p^C$ 以下となります。
 <!-- proof-end -->
 
 全素数への移行にはさらに条件が要ります。$X$ はねじれ群（各類は有限拡大で消え、制限・余制限の合成が拡大次数倍となる）なので素数成分の直和です。各成分が有限でも、例えば $\bigoplus_q\mathbb Z/q$（$q$ は全素数）は無限群です。従って全体の有限性には、有限個を除く成分が零であり、残る各成分が有限であることが必要です。
@@ -312,7 +338,11 @@ $72=2^3\cdot3^2$ なので $p=3$ では $m=2$、上界 $3^{2\cdot2}=81$。$p=5$ 
 <!-- solution-start -->
 ### 詳細解答
 
-[大域局所化像の相互直交性](../../GCO/GCO6/index.md#thm-gco6-image) から $2a+3b=0$。$\mathbb F_5$ では $3=-2$ なので $2(a-b)=0$。$2^{-1}=3$ を掛けて $a=b$。$b=0$ なら $a=0$ となる。両方が未知なら例えば $a=b=1$ も許され、各項が個別に零とは言えない。
+[大域局所化像の相互直交性](../../GCO/GCO6/index.md#thm-gco6-image) から $2a+3b=0$。
+
+$\mathbb F_5$ では $3=-2$ なので $2(a-b)=0$。
+
+$2^{-1}=3$ を掛けて $a=b$。$b=0$ なら $a=0$ となる。両方が未知なら例えば $a=b=1$ も許され、各項が個別に零とは言えない。
 <!-- solution-end -->
 
 <a id="bsd18-b2"></a>
@@ -326,7 +356,11 @@ $r=1$、$F=\mathbb Z/9$、$p=3$ とする。全 $n\ge1$ で $\log_3\#S_n\le n+\m
 <!-- solution-start -->
 ### 詳細解答
 
-$\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。$n=1$ なら9、$n=2$ なら81。仮定から $\log_3\#S_n-n-\min(n,2)\le4$ がすべての $n$ で成立する。[Selmer長さから素数成分への移行](#prop-bsd18-length) を $C=4$ で適用して $\#X[3^\infty]\le81$。
+$\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA18/index.md#thm-iwa18-selmer-exact) の左端の位数は $3^{n+\min(n,2)}$。
+
+$n=1$ なら9、$n=2$ なら81。
+
+仮定から $\log_3\#S_n-n-\min(n,2)\le4$ がすべての $n$ で成立する。[Selmer長さから素数成分への移行](#prop-bsd18-length) を $C=4$ で適用して $\#X[3^\infty]\le81$。
 <!-- solution-end -->
 
 <a id="bsd18-b3"></a>
@@ -340,7 +374,11 @@ $\#F[3^n]=3^{\min(n,2)}$ である。[有限係数Selmer完全列](../../IWA/IWA
 <!-- solution-start -->
 ### 詳細解答
 
-$X_1[5^n]$ は $\mathbb Z/25$ の $5^n$ 倍で消える元なので位数 $5^{\min(n,2)}$。$X_2[5^n]$ は $5^{-n}\mathbb Z_5/\mathbb Z_5$ で、$5^n$ 倍によって $\mathbb Z_5/5^n\mathbb Z_5$ と同型、位数 $5^n$。$n=1$ はどちらも5だが、前者は $n=2$ で25に停止し後者は増大し続ける。有限性を示すには一様な上界など追加情報が要る。
+$X_1[5^n]$ は $\mathbb Z/25$ の $5^n$ 倍で消える元なので位数 $5^{\min(n,2)}$。
+
+$X_2[5^n]$ は $5^{-n}\mathbb Z_5/\mathbb Z_5$ で、$5^n$ 倍によって $\mathbb Z_5/5^n\mathbb Z_5$ と同型、位数 $5^n$。
+
+$n=1$ はどちらも5だが、前者は $n=2$ で25に停止し後者は増大し続ける。有限性を示すには一様な上界など追加情報が要る。
 <!-- solution-end -->
 
 <a id="bsd18-b4"></a>
@@ -354,7 +392,11 @@ $P_K$ が無限位数で、一段Selmer制御の全仮定が $p=7$ で成立す�
 <!-- solution-start -->
 ### 詳細解答
 
-[Kolyvaginの一段Selmer制御](#thm-bsd18-modp) により $S_1$ は $p=7$ で一次元である。[有限Selmer次元による階数制御](#thm-bsd18-dimension) から $r=1$ と $X[7^\infty]=0$ が従う。$2,3$ についてこの論証は何も与えない。第1節の仮定と無限位数性を使い [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) を別に適用すれば、両成分を含め全体の有限性が従うが、その位数はまだ分からない。
+[Kolyvaginの一段Selmer制御](#thm-bsd18-modp) により $S_1$ は $p=7$ で一次元である。
+
+[有限Selmer次元による階数制御](#thm-bsd18-dimension) から $r=1$ と $X[7^\infty]=0$ が従う。$2,3$ についてこの論証は何も与えない。
+
+第1節の仮定と無限位数性を使い [Kolyvaginの階数一・有限性定理](#thm-bsd18-kolyvagin) を別に適用すれば、両成分を含め全体の有限性が従うが、その位数はまだ分からない。
 <!-- solution-end -->
 
 <a id="bsd18-c1"></a>
@@ -363,12 +405,22 @@ $P_K$ が無限位数で、一段Selmer制御の全仮定が $p=7$ で成立す�
 
 - Level: C
 
-第1節の設定とし、Gross–Zagier公式の仮定が成立して $L'(E/K,1)\ne0$ とする。$p=5$ で一段Selmer制御の全仮定が成立し、階数を求めた後で指数 $I=63$ と判明した。$p=7$ では指数評価の仮定が成立するが $p=2$ では不明とする。階数、5成分、7成分の上界、全体の有限性をそれぞれ導き、精密BSDの等式が得られるか答えよ。
+第1節の設定とし、Gross–Zagier公式の仮定が成立して $L'(E/K,1)\ne0$ とする。
+
+$p=5$ で一段Selmer制御の全仮定が成立し、階数を求めた後で指数 $I=63$ と判明した。
+
+$p=7$ ではHeegner点指数による上界の仮定が成立するが $p=2$ では不明とする。階数、5成分、7成分の上界、全体の有限性をそれぞれ導き、精密BSDの等式が得られるか答えよ。
 
 <!-- solution-start -->
 ### 詳細解答
 
-[中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) により $P_K$ は無限位数で $r\ge1$。次に [Kolyvaginの一段Selmer制御](#thm-bsd18-modp) を $p=5$ に適用して $\dim S_1=1$。 [有限Selmer次元による階数制御](#thm-bsd18-dimension) では $1=r+t+\dim X[5]$ なので $r=1,t=0,X[5]=0$。非零の5べき位数の元は5倍を繰り返せば位数5の元を生むため $X[5^\infty]=0$。
+[中心導関数によるHeegner点の無限位数判定](../BSD16/index.md#thm-bsd16-nontorsion) により $P_K$ は無限位数で $r\ge1$。
+
+次に [Kolyvaginの一段Selmer制御](#thm-bsd18-modp) を $p=5$ に適用して $\dim S_1=1$。
+
+[有限Selmer次元による階数制御](#thm-bsd18-dimension) では $1=r+t+\dim X[5]$ なので $r=1,t=0,X[5]=0$。
+
+非零の5べき位数の元は5倍を繰り返せば位数5の元を生むため $X[5^\infty]=0$。
 
 $63=3^2\cdot7$ で $m=\operatorname{ord}_7(I)=1$。[Heegner点指数による素数成分の上界](#thm-bsd18-index) によって $\#X[7^\infty]\le7^2=49$。上界は等式とは限らない。
 
