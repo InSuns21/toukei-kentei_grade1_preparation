@@ -386,9 +386,9 @@ $f=|z|^2/8$ とすると Hessian は球面・混合方向で0、平坦方向で 
 
 スカラー曲率と Laplace 作用素による跡は
 
-$
+$$
 R=\frac24=\frac12,\qquad \Delta f=\frac24=\frac12.
-$
+$$
 
 従って和は $4\lambda=1$ となる。
 
