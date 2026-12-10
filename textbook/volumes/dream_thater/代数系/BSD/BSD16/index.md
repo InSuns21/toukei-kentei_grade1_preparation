@@ -64,7 +64,7 @@ $$
 L'(E/K,1)=\left.\frac{d}{ds}L(E/K,s)\right|_{s=1}
 $$
 
-です。曲線 $E$ と体 $K$ は固定し、微分してから中心 $s=1$ で評価します。
+です。曲線 $E$ と体 $K$ は固定し、微分してから中心 $s=1$ で評価します。[BSD15の完成L関数](../BSD15/index.md#thm-bsd15-central-derivative) を $\Lambda(E/K,s)=G(s)L(E/K,s)$ と書き、完成因子 $G$ は係数変換の証明で具体化します。
 
 <a id="thm-bsd16-gross-zagier"></a>
 
@@ -398,13 +398,13 @@ $$
 
 $\iota^2$ は恒等写像であり、Galois作用は群法を保つので $\iota S=\iota P_K+P_K=S$。固定体は $\mathbb Q$ であり $S$ は有理点である。
 
-[Heegnerトレースの複素共役公式](../BSD14/index.md#thm-bsd14-trace-sign) で $w=-1$ を代入すれば
+$h_1=[H_1:K]$ を類数、$T=\phi(0)$ を有限位数のカスプ像とする。[Heegnerトレースの複素共役公式](../BSD14/index.md#thm-bsd14-trace-sign) で $w=-1$ を代入すれば
 
 $$
 S=2P_K+h_1T.
 $$
 
-ここで $h_1=[H_1:K]$ は類数、$T=\phi(0)$ は有限位数のカスプ像です。$kT=O$ となる正整数 $k$ を選ぶと $kS=2kP_K$ である。
+$kT=O$ となる正整数 $k$ を選ぶと $kS=2kP_K$ である。
 
 [数体上の正規高さの性質](../BSD14/index.md#thm-bsd14-height-extension) の二次性により
 
