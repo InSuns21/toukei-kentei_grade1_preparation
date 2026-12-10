@@ -380,7 +380,19 @@ $S^2\times\mathbb R^2$ に計量 $4g_{S^2}+\delta$ を与える。勾配ソリ�
 <!-- solution-start -->
 **詳細解答**
 
-[直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) により球面方向の Ricci は $g_{S^2}$、平坦方向は0。球面方向の方程式から $4\lambda=1$、従って $\lambda=1/4$。$f=|z|^2/8$ とすると Hessian は球面・混合方向で0、平坦方向で $\delta/4$ なので全方向の方程式が成立する。$R=2/4=1/2$、$\Delta f=2/4=1/2$ で、和は $4\lambda=1$。勾配場 $(0,z/4)$ は完備で、[自己相似解の構成](#thm-rfl15-self-similar) により球面計量は $(4-2t)g_{S^2}$。時刻1の半径は $\sqrt2$。
+[直積解の曲率計算](../RFL1/index.md#prop-rfl1-product-flow) により球面方向の Ricci は $g_{S^2}$、平坦方向は0。球面方向の方程式から $4\lambda=1$、従って $\lambda=1/4$。
+
+$f=|z|^2/8$ とすると Hessian は球面・混合方向で0、平坦方向で $\delta/4$ なので全方向の方程式が成立する。
+
+スカラー曲率と Laplace 作用素による跡は
+
+$
+R=\frac24=\frac12,\qquad \Delta f=\frac24=\frac12.
+$
+
+従って和は $4\lambda=1$ となる。
+
+勾配場 $(0,z/4)$ は完備で、[自己相似解の構成](#thm-rfl15-self-similar) により球面計量は $(4-2t)g_{S^2}$。時刻1の半径は $\sqrt2$。
 <!-- solution-end -->
 
 <a id="ex-rfl15-c01"></a>
