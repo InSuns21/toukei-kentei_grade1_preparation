@@ -8,3 +8,4 @@
 5. [CBO5 交叉行列を単位行列へ：整数基本変形とhandle slide](textbook/volumes/dream_thater/幾何系/CBO/CBO5/index.md)
 6. [CBO6 Whitney trickで代数的交叉を幾何的交叉にする条件](textbook/volumes/dream_thater/幾何系/CBO/CBO6/index.md)
 7. [CBO7 相殺の実行とSmaleのh-cobordism定理 — Wの次元6以上](textbook/volumes/dream_thater/幾何系/CBO/CBO7/index.md)
+8. [CBO8 非単連結の場合：群環の交叉係数と基点の道](textbook/volumes/dream_thater/幾何系/CBO/CBO8/index.md)
