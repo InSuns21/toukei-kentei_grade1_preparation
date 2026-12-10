@@ -87,7 +87,7 @@ $$
 \partial_i f=\lambda x^i,\qquad \partial_i\partial_j f=\lambda\delta_{ij}.
 $$
 
-従って Hessian の成分公式から $(\nabla^2f)_{ij}=\lambda\delta_{ij}$ となります。任意の接ベクトル $v,w$ に対し
+接続係数が0なので、$(\nabla^2 f)_{ij}=\partial_i\partial_j f-0=\lambda\delta_{ij}$ です。任意の接ベクトル $v,w$ に対し
 
 $$
 (\operatorname{Ric}+\nabla^2f)(v,w)=\lambda\delta(v,w).
