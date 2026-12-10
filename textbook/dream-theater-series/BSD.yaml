@@ -51,7 +51,7 @@ chapters:
     title: "completed L関数・関数等式・root number・解析的階数"
   - id: BSD12
     path: textbook/volumes/dream_thater/代数系/BSD/BSD12
-    status: planned
+    status: completed
     title: "モジュラー曲線X0(N)・Jacobian・Eへの写像とManin定数"
   - id: BSD13
     path: textbook/volumes/dream_thater/代数系/BSD/BSD13
