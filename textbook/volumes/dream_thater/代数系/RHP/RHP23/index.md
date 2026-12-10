@@ -1,15 +1,19 @@
 # RHP23 固有射影と合同欠陥
 
+<!-- definition-example-audit: strict -->
+
 ## 1. 体の上で分けられても整数の上では分けられない
 
 前講の[正規化局所和の恒等式](../RHP22/index.md#prop-rhp22-local-sums)では素点ごとの分母を大域的な対数の単位に直した。今回は捻り型の素点で、周期写像が見る固有成分と整数格子とのずれを測る。Adriazola の再構成原稿 §17.1, 17.5 の議論を、まず局所線形代数として再現する。
 
-以下 $O$ は完備離散付値環、$K$ はその分数体、$\varpi$ は一様化元（極大イデアルの生成元）、$k=O/\varpi O$ は剰余体とする。付値 $v$ は $v(\varpi)=1$ と正規化し $v(0)=+\infty$ とする。$K$ は標数0、$k$ は素数 $l$ を標数とする。$e=v(l)>0$ と置く。格子とは有限次元 $K$ 空間を張る有限自由 $O$ 部分加群をいう。有限長の $O$ 加群 $N$ の長さを $\operatorname{len}_O N$ と書く。これは単純商 $k$ の個数であり、[有限商の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length)の局所版として短完全列で加法的である。
+以下 $O$ は完備離散付値環、$K$ はその分数体、$\varpi$ は一様化元（極大イデアルの生成元）、$k=O/\varpi O$ は剰余体とする。付値 $v$ は $v(\varpi)=1$ と正規化し $v(0)=+\infty$ とする。$K$ は標数0、$k$ は素数 $l$ を標数とする。$e=v(l)>0$ と置く。格子とは有限次元 $K$ 空間を張る有限自由 $O$ 部分加群をいう。有限長の $O$ 加群 $N$ の長さを $\operatorname{len}_O N$ と書く。これは単純商 $k$ の個数であり、[切断余長の層表示](../RHP15/index.md#prop-rhp15-length-layers)のように一様化元の冪による層を数えて計算できる。[有限商の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length)の局所版により短完全列で加法的である。
 
 例として $O=\mathbb Z_5$、$V=K^2$ を取り、座標基底を $u_1,u_2$ とする。格子
+
 $$
 M=O(u_1+u_2)+O\,5u_2
 $$
+
 は $(a,b)$ で $b-a\in5O$ を満たすもの全体である。体の上では第一座標を取り出せるが、$(1,1)$ を $(1,0)$ に移すと $0-1\notin5O$ であり格子の外へ出る。整数係数で作用する保型形式の演算子から固有成分を取り出すときにも、この問題が現れる。
 
 ## 2. 固有成分と二つの格子
@@ -23,10 +27,16 @@ $$
 <!-- formal-statement-start -->
 > **補題（点分離からの固有射影）**
 >
-> $X$ を空でない有限集合、$T\subset O^X$ を点分離する単位的 $O$ 部分代数とする。$M$ を有限自由 $O$ 加群とし、$T$ が $M$ に単位的 $O$ 線形に作用するとする。$V=K\otimes_O M$ とおく。各 $x\in X$ の同時固有空間を
+> $X$ を空でない有限集合、$T\subset O^X$ を点分離する単位的 $O$ 部分代数とする。
+>
+> $M$ を有限自由 $O$ 加群とし、$T$ が $M$ に単位的 $O$ 線形に作用するとする。
+>
+> $V=K\otimes_O M$ とおく。各 $x\in X$ の同時固有空間を
+
 $$
 V_x=\{u\in V:tu=t(x)u\ \text{for all }t\in T\}
 $$
+
 > とすると $V=\bigoplus_{x\in X}V_x$ である。ある $C\in O\setminus\{0\}$ に対し、各成分への射影 $P_x$ は $CP_x\in\operatorname{End}_O(M)$ を満たす。
 <!-- formal-statement-end -->
 
@@ -40,9 +50,11 @@ $$
 各 $y\ne x$ に対して $t_{xy}(x)\ne t_{xy}(y)$ となる $t_{xy}\in T$ を選ぶ。$s_{xy}=t_{xy}-t_{xy}(y)1$ は $y$ で零、$x$ で非零。積 $h_x=\prod_{y\ne x}s_{xy}$ は $x$ だけで非零で、その値を $c_x=h_x(x)$ と書く（空積は1）。
 
 $C=\prod_xc_x$ とすれば $C/c_x\in O$ なので $h'_x=(C/c_x)h_x\in T$。座標ごとに
+
 $$
 h'_xh'_y=0\ (x\ne y),\qquad (h'_x)^2=Ch'_x,\qquad \sum_x h'_x=C1
 $$
+
 である。$P_x=C^{-1}h'_x$ を $V$ 上の作用とすると $P_x^2=P_x$、異なる射影の積は零、和は恒等写像。任意の $u$ が $\sum_xP_xu$ と分解され、関係 $\sum_xu_x=0$（$u_x\in P_xV$）に $P_y$ を掛ければ $u_y=0$ なので直和である。
 
 $t h'_x=t(x)h'_x$ より $P_xV\subset V_x$。逆に $u\in V_x$ なら $h'_xu=Cu$ だから $P_xu=u$。最後に $CP_x=h'_x$ は $M$ を保つ。
@@ -58,23 +70,29 @@ $Y\subset X$ に対し $V_Y=\bigoplus_{x\in Y}V_x$、$P_Y=\sum_{x\in Y}P_x$ と�
 > **定義（固有射影の合同欠陥）**
 >
 > [点分離からの固有射影](#lem-rhp23-splitting)の設定で、$Y\subset X$ に対して上側格子・下側格子を
+
 $$
 M_Y^{\rm up}=P_Y(M),\qquad M_Y^{\rm low}=M\cap V_Y
 $$
+
 > とする。合同欠陥を
+
 $$
 \eta(M,Y)=e^{-1}\operatorname{len}_O(M_Y^{\rm up}/M_Y^{\rm low})
 $$
+
 > と定める。
 <!-- formal-statement-end -->
 
-両者は $V_Y$ の格子である。上側は $M$ の基底の射影で生成され $V_Y$ を張る。下側は上側の部分加群であり、$CP_Y(M)\subset M\cap V_Y$ なので同じ空間を張る。離散付値環上の有限生成捩れなし加群は自由だから両者とも格子となり、商は $C$ で消える有限長加群である。
+両者は $V_Y$ の格子である。上側は $M$ の基底の射影で生成され $V_Y$ を張る。下側は上側の部分加群であり、$CP_Y(M)\subset M\cap V_Y$ なので同じ空間を張る。離散付値環は非零イデアルが最小付値の元で生成される PID である。[PID 上自由加群の部分加群は自由](../../MOD/MOD2/index.md#thm-mod2-submodule-free) を適用すると両者は有限自由であり、商は $C$ で消える有限長加群である。
 
 <!-- definition-example-start: def-rhp23-defect -->
 **定義の確認。** 第1節の格子に $T=\{(a,b)\in O^2:a-b\in5O\}$ を作用させる。これは和・積・単位元を保ち、$(5,0)$ が点を分ける。$(x,y)\in M$ に対し
+
 $$
 by-ax=b(y-x)+(b-a)x\in5O
 $$
+
 なので $T$ は $M$ を保つ。$(5,0),(0,5)$ の作用から固有空間は各座標軸である。$Y=\{1\}$ とすると $P_Y(x,y)=(x,0)$ で、任意の $x\in O$ に $(x,x)\in M$ が対応する。従って上側は $Ou_1$。下側は $-x\in5O$ を要求するため $5Ou_1$。商は $O/5O$、$e=v(5)=1$ なので $\eta(M,Y)=1$。
 <!-- definition-example-end -->
 
@@ -83,14 +101,17 @@ $$
 <!-- formal-statement-start -->
 > **命題（射影商の表示と対称性）**
 >
-> 上記の局所設定で $Y^c=X\setminus Y$ とする。このとき
+> [固有射影の合同欠陥](#def-rhp23-defect)の設定で $Y^c=X\setminus Y$ とする。このとき
+
 $$
 M_Y^{\rm up}=V_Y\cap(M+V_{Y^c}),
 $$
+
 $$
 M_Y^{\rm up}/M_Y^{\rm low}
 \cong M/(M_Y^{\rm low}\oplus M_{Y^c}^{\rm low}).
 $$
+
 > 特に $\eta(M,Y)=\eta(M,Y^c)$ である。
 <!-- formal-statement-end -->
 
@@ -103,7 +124,7 @@ $$
 
 $u=m+b\in V_Y$（$m\in M,b\in V_{Y^c}$）なら $u=P_Yu=P_Ym$。逆に $P_Ym=m-P_{Y^c}m$ は右辺の交わりに属する。
 
-写像 $M\to M_Y^{\rm up}/M_Y^{\rm low}$ を $m\mapsto P_Ym+M_Y^{\rm low}$ と定める。上側格子の定義より全射。核に入るなら $P_Ym\in M$ で、$P_{Y^c}m=m-P_Ym\in M$。従って核は二つの下側格子の直和に含まれる。逆包含は各成分の射影から従う。第一同型定理で第二式を得る。同じ式を補集合にも適用すると右辺が一致するので長さも一致する。
+写像 $M\to M_Y^{\rm up}/M_Y^{\rm low}$ を $m\mapsto P_Ym+M_Y^{\rm low}$ と定める。上側格子の定義より全射。核に入るなら $P_Ym\in M$ で、$P_{Y^c}m=m-P_Ym\in M$。従って核は二つの下側格子の直和に含まれる。逆包含は各成分の射影から従う。[加群の第一同型定理](../../MOD/MOD1/index.md#thm-mod1-first-isomorphism)で第二式を得る。同じ式を補集合にも適用すると右辺が一致するので長さも一致する。
 <!-- proof-end -->
 
 合同欠陥が零であることは、$M$ が二つの下側格子の直和に分解することと同値である。体の上の分解だけでは零とは限らない。
@@ -118,14 +139,17 @@ $u=m+b\in V_Y$（$m\in M,b\in V_{Y^c}$）なら $u=P_Yu=P_Ym$。逆に $P_Ym=m-P
 > **定義（固有系の合同イデアル）**
 >
 > 点分離する単位的 $O$ 部分代数 $T\subset O^X$ に対し、$Z\subset X$ および $x\in Z$ について
+
 $$
 I_Z=\{t\in T:t(y)=0\ (y\notin Z)\},\qquad
 \mathfrak c_Z(x)=\{t(x):t\in I_Z\},
 $$
+
 $$
 \kappa_Z(x)=\min_{a\in\mathfrak c_Z(x)}v(a),\qquad
 \delta_x=\kappa_{\{x\}}(x)
 $$
+
 > と定める。
 <!-- formal-statement-end -->
 
@@ -140,11 +164,13 @@ $I_Z$ は $T$ のイデアルで、評価写像 $T\to O$ は定数を含むた�
 <!-- formal-statement-start -->
 > **命題（成分別合同指数による長さ上界）**
 >
-> 第2節の局所設定で任意の $Y\subset X$ について
+> [点分離からの固有射影](#lem-rhp23-splitting)の設定で任意の $Y\subset X$ について
+
 $$
 \operatorname{len}_O(M_Y^{\rm up}/M_Y^{\rm low})
 \le \sum_{x\in Y}m_x\delta_x .
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -155,12 +181,14 @@ $$
 ### 証明
 
 $x\in Y$ に対して $t_x\in I_{\{x\}}$ で $a_x=t_x(x)$、$v(a_x)=\delta_x$ となるものを取る。$L_x=P_x(M)$ と置く。$m\in M$ について $a_xP_xm=t_xm\in M\cap V_x$ なので
+
 $$
 \bigoplus_{x\in Y}a_xL_x
 \subset M_Y^{\rm low}
 \subset M_Y^{\rm up}
 \subset\bigoplus_{x\in Y}L_x.
 $$
+
 $L_x$ は階数 $m_x$ の格子で、$a_x$ は $\varpi^{\delta_x}$ の単元倍。従って $L_x/a_xL_x\cong(O/\varpi^{\delta_x}O)^{m_x}$、長さは $m_x\delta_x$。長さの加法性を上の包含列に適用すると目的の商は全体の商より長くならない。
 <!-- proof-end -->
 
@@ -170,7 +198,7 @@ $L_x$ は階数 $m_x$ の格子で、$a_x$ は $\varpi^{\delta_x}$ の単元倍�
 
 ### 4.1 長方形の関係式と有限長
 
-整数係数の関係式 $Pz=0$ が分数体上では零解しか持たなくても、分母を許した商 $K/O$ では解が現れる。例えば $5^2z=0$ の $K/O$ における解は $5^{-2}O/O$ で、長さは2。これを行列の最大サイズの小行列式で測る。
+加群準同型の像で終域を割った商を [加群準同型の余核](../../MOD/MOD2/index.md#def-mod2-presentation-cokernel) と呼ぶ。行列の行・列を入れ替えるときもこの商の同型型を保つ。整数係数の関係式 $Pz=0$ が分数体上では零解しか持たなくても、分母を許した商 $K/O$ では解が現れる。例えば $5^2z=0$ の $K/O$ における解は $5^{-2}O/O$ で、長さは2。これを [小行列式イデアル](../../MOD/MOD2/index.md#def-mod2-determinantal-ideal) の最大サイズの場合で測る。
 
 <a id="lem-rhp23-minors"></a>
 
@@ -178,11 +206,13 @@ $L_x$ は階数 $m_x$ の格子で、$a_x$ は $\varpi^{\delta_x}$ の単元倍�
 > **補題（関係行列の小行列式と捩れ長さ）**
 >
 > $P\in M_{a\times b}(O)$、$a\ge b\ge1$ とし、$K$ 上で列が一次独立とする。$J_b(P)$ を $b$ 行を選んだ正方部分行列の行列式が生成する $O$ イデアルとする。このとき
+
 $$
 v(J_b(P))
 =\operatorname{len}_O(\operatorname{coker} P)_{\rm tors}
 =\operatorname{len}_O\ker(P:(K/O)^b\to(K/O)^a).
 $$
+
 > ここで $v(J)$ は非零イデアルの生成元の付値、$\operatorname{coker}P=O^a/P O^b$、添字 $\rm tors$ は非零の $O$ の元で消える部分加群を表す。
 <!-- formal-statement-end -->
 
@@ -195,9 +225,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[切断余長の層表示](../RHP15/index.md#prop-rhp15-length-layers)で用いた Smith 指数の対角表示を使う。$K$ 上で単射なので、可逆な $O$ 行列による行・列変換で $P$ は上 $b$ 行が $\operatorname{diag}(\varpi^{s_1},\ldots,\varpi^{s_b})$、残りが零の行列になる。各 $s_i\ge0$。
+離散付値環は PID なので [Smith 標準形定理](../../MOD/MOD2/index.md#thm-mod2-smith-normal-form) を $P$ に適用する。$K$ 上で単射なので、可逆な $O$ 行列による行・列変換で $P$ は上 $b$ 行が $\operatorname{diag}(\varpi^{s_1},\ldots,\varpi^{s_b})$、残りが零の行列になる。各 $s_i\ge0$。
 
-列変換は全 $b$ 列を使う各小行列式を単元倍する。行変換後の各小行列式は行の多重線形性で元の小行列式の $O$ 線形結合となり、逆変換もあるので生成イデアルは不変。対角表示の非零小行列式は $\varpi^{\sum_i s_i}$ だからその付値は $\sum_i s_i$。
+[小行列式イデアルの行列同値不変性](../../MOD/MOD2/index.md#prop-mod2-determinantal-invariance)の理由を、この最大サイズの場合に確認する。列変換は全 $b$ 列を使う各小行列式を単元倍する。行変換後の各小行列式は行の多重線形性で元の小行列式の $O$ 線形結合となり、逆変換もあるので生成イデアルは不変。対角表示の非零小行列式は $\varpi^{\sum_i s_i}$ だからその付値は $\sum_i s_i$。
 
 余核は $O^{a-b}\oplus\bigoplus_i O/\varpi^{s_i}O$。捩れ部分の長さは $\sum_i s_i$ である。一方 $K/O$ 上では各対角成分の核が $\varpi^{-s_i}O/O$ となり、$\varpi^{s_i}$ 倍で $O/\varpi^{s_i}O$ と同型。従って核も同じ長さを持つ。可逆基底変換は $K/O$ 上でも逆を持つから元の行列に戻せる。
 <!-- proof-end -->
@@ -213,23 +243,29 @@ $R$ を単位的 $O$ 代数、$\rho_x:R\to M_{d_x}(O)$ を単位的代数準同�
 <!-- formal-statement-start -->
 > **定理（行列式による合同指数の Fitting 評価）**
 >
-> $T\subset O^X$ は点分離する単位的 $O$ 部分代数、$R,\rho_x,P$ は上記の設定で $a\ge b\ge1$、$x_0\in X$ とする。次を仮定する。
+> $T\subset O^X$ は点分離する単位的 $O$ 部分代数とする。$R$ を単位的 $O$ 代数、$\rho_x:R\to M_{d_x}(O)$ を単位的代数準同型とする。
 >
-> 1. 任意の $Q\in M_b(R)$ で関数 $x\mapsto\det\rho_x(Q)$ が $T$ に属する。
-> 2. $x\ne x_0$ では $\rho_x(P)$ の $K$ 上の核が非零。
-> 3. $\rho_{x_0}$ が上記のブロック上三角表示を持ち、次の剰余写像が全射。
+> $P\in M_{a\times b}(R)$、$a\ge b\ge1$、$x_0\in X$ とする。$\rho_x(P)$ は成分ごとに評価したブロック行列である。次を仮定する。
+>
+> **（1）** 任意の $Q\in M_b(R)$ で関数 $x\mapsto\det\rho_x(Q)$ が $T$ に属する。
+> **（2）** $x\ne x_0$ では $\rho_x(P)$ の $K$ 上の核が非零。
+> **（3）** $\rho_{x_0}$ が共通の基底でブロック上三角となり、対角ブロック $\rho_i:R\to M_{n_i}(O)$ に対する次の剰余写像が全射。
+
 $$
 R\longrightarrow\prod_i M_{n_i}(k),\qquad
 r\longmapsto(\overline{\rho_i(r)})_i.
 $$
-> 4. 各 $\rho_i(P)$ は $K$ 上で単射。
+
+> **（4）** 各 $\rho_i(P)$ は $K$ 上で単射。
 >
 > このとき
+
 $$
 \delta_{x_0}\le
 \sum_i\operatorname{len}_O
 \ker(\rho_i(P):(K/O)^{bn_i}\to(K/O)^{an_i}).
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -239,7 +275,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-各 $i$ について $W_i=K\operatorname{im}\rho_i(P)\cap O^{an_i}$ とする。Smith 対角表示では像の $K$ 線形包は最初の $bn_i$ 座標、$W_i$ はそれらの $O$ 線形包なので直和因子で階数 $bn_i$。特に $\overline W_i=W_i/\varpi W_i$ は $k^{an_i}$ に埋め込まれる。
+各 $i$ について $\rho_i(P)O^{bn_i}$ の $K$ 線形包と $O^{an_i}$ の交わりを $W_i$ とする。[Smith 標準形定理](../../MOD/MOD2/index.md#thm-mod2-smith-normal-form) による対角表示では像の $K$ 線形包は最初の $bn_i$ 座標、$W_i$ はそれらの $O$ 線形包なので直和因子で階数 $bn_i$。特に $\overline W_i=W_i/\varpi W_i$ は $k^{an_i}$ に埋め込まれる。
 
 $\overline W_i$ の基底を $k^{an_i}$ の基底に延長し、最初の $bn_i$ 個を $k^{bn_i}$ の標準基底に、残りを零に送る行列 $D_i$ を選ぶ。$D_i$ は $bn_i\times an_i$ 行列であり、$b\times a$ 個の $n_i\times n_i$ ブロックに区切れる。仮定3を各ブロック位置に適用し、すべての $i$ の所定のブロックを同時に持ち上げる $C\in M_{b\times a}(R)$ を作る。
 
@@ -248,15 +284,19 @@ $\overline W_i$ の基底を $k^{an_i}$ の基底に延長し、最初の $bn_i$
 $Q=CP$ と置く。各 $x\ne x_0$ の非零核ベクトル $u$ について $\rho_x(Q)u=\rho_x(C)\rho_x(P)u=0$ だから $\det\rho_x(Q)=0$。仮定1より $f:x\mapsto\det\rho_x(Q)$ は $T$ に属し、従って $f(x_0)\in\mathfrak c_{\{x_0\}}(x_0)$。
 
 $x_0$ では基底をブロック順に並べ替えると $\rho_{x_0}(Q)$ の対角ブロックは $\rho_i(Q)$ である。行列式は対角ブロックの行列式の積。各 $i$ について先ほどの同型から
+
 $$
 O^{bn_i}/\rho_i(Q)O^{bn_i}
 \cong W_i/\rho_i(P)O^{bn_i}.
 $$
+
 右辺は余核の捩れ部分である。実際、$O^{an_i}$ の元の剰余類が捩れとなることは、非零元を掛けて像に入ること、すなわち $K$ 上の像に属することと同値。従って [関係行列の小行列式と捩れ長さ](#lem-rhp23-minors) を正方行列 $\rho_i(Q)$ と長方形行列 $\rho_i(P)$ に適用すると
+
 $$
 v(\det\rho_i(Q))
 =\operatorname{len}_O\ker(\rho_i(P):(K/O)^{bn_i}\to(K/O)^{an_i}).
 $$
+
 各行列式は非零であり、$\delta_{x_0}\le v(f(x_0))=\sum_i v(\det\rho_i(Q))$ から結論を得る。
 <!-- proof-end -->
 
@@ -273,10 +313,12 @@ $$
 <!-- formal-statement-start -->
 > **命題（集合別合同指数と局所比較）**
 >
-> 第2節の局所設定で $Y\subset Z\subset X$、$|k|>|Y|$ とする。$\alpha\in\operatorname{End}_O(M)$ は $V_Y$ 上で非零整数 $A$ 倍、$V_{Z\setminus Y}$ 上で零とする。このとき
+> [点分離からの固有射影](#lem-rhp23-splitting)の設定で $Y\subset Z\subset X$、$|k|>|Y|$ とする。$\alpha\in\operatorname{End}_O(M)$ は $V_Y$ 上で非零整数 $A$ 倍、$V_{Z\setminus Y}$ 上で零とする。このとき
+
 $$
 \eta(M,Y)\le\sum_{x\in Y}m_x\left(\frac{\kappa_Z(x)}e+v_l(A)\right).
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -287,20 +329,26 @@ $Z$ の外で零になる演算子を線形結合し、$Y$ の全座標で最小
 ### 証明
 
 $Y=\emptyset$ なら両辺は零。以下 $Y\ne\emptyset$ とし、各 $y\in Y$ に対し $t_y\in I_Z$ を $v(t_y(y))=\kappa_Z(y)$ となるよう選ぶ。$t_y(x)=\varpi^{\kappa_Z(x)}u_{yx}$ と書けば $u_{yx}\in O$ で $u_{xx}$ は単元である。$\lambda_y\in O$ に対して $t=\sum_{y\in Y}\lambda_y t_y$ とすると
+
 $$
 \varpi^{-\kappa_Z(x)}t(x)=\sum_{y\in Y}\lambda_yu_{yx}.
 $$
+
 剰余体上で右辺は $\lambda_x$ の係数が非零の線形形式。$k$ が有限で位数 $q$ ならその零点集合は $q^{|Y|-1}$ 個であり、全 $x$ の零点集合の和集合は高々 $|Y|q^{|Y|-1}<q^{|Y|}$ 個である。$k$ が無限なら、有限個の係数からなる非零多項式 $\prod_x\sum_y\bar\lambda_y\bar u_{yx}$ はどこかで非零になる（変数の個数について帰納し、最後の変数について一変数多項式の根は有限個であることを使う）。いずれも全 $x$ で右辺が単元となる $\lambda$ を選べる。
 
 $\beta=\alpha t$ とおく。$t$ は $Z$ 外で零であり、$V_Z$ 上の $\alpha$ の仮定により、任意の $m\in M$ について
+
 $$
 \beta m=A\sum_{x\in Y}t(x)P_xm\in M\cap V_Y.
 $$
+
 従って $\beta M_Y^{\rm up}\subset M_Y^{\rm low}\subset M_Y^{\rm up}$。$V_Y$ 上の $\beta$ は各 $V_x$ 上で非零の $At(x)$ 倍なので可逆で、行列式は $\prod_{x\in Y}(At(x))^{m_x}$。上側格子の基底での行列もこの行列式を持つ。[関係行列の小行列式と捩れ長さ](#lem-rhp23-minors)の正方行列の場合を使えば
+
 $$
 \operatorname{len}_O(M_Y^{\rm up}/\beta M_Y^{\rm up})
 =\sum_{x\in Y}m_x(v(A)+\kappa_Z(x)).
 $$
+
 長さの加法性と $v(A)=e v_l(A)$ を使い、$e$ で割ると結論を得る。
 <!-- proof-end -->
 
@@ -315,10 +363,12 @@ $\alpha=1,\ A=1,\ Y=Z$ なら集合全体の合同指数による上界となる
 <!-- formal-statement-start -->
 > **命題（成分除去の合同欠陥比較）**
 >
-> 第2節の局所設定で $G\subset S\subset X$、$A\in\mathbb Z\setminus\{0\}$ とする。$\alpha\in\operatorname{End}_O(M)$ が $V_G$ 上で $A$ 倍、$V_{X\setminus S}$ 上で零として作用すると仮定する。$\bar M=P_S(M)$ とおく。このとき
+> [点分離からの固有射影](#lem-rhp23-splitting)の設定で $G\subset S\subset X$、$A\in\mathbb Z\setminus\{0\}$ とする。$\alpha\in\operatorname{End}_O(M)$ が $V_G$ 上で $A$ 倍、$V_{X\setminus S}$ 上で零として作用すると仮定する。$\bar M=P_S(M)$ とおく。このとき
+
 $$
 \eta(M,G)\le\eta(\bar M,G)+v_l(A)\dim_K V_G.
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -331,14 +381,18 @@ $$
 $\bar M$ は $S$ 上の $T$ の制限の作用を保つ。射影は可換で $P_GP_S=P_G$ なので上側格子はともに $U=P_G(M)$。$L=M\cap V_G$、$\bar L=\bar M\cap V_G$ と置くと $L\subset\bar L$ である。
 
 $u\in\bar L$ を取る。ある $m\in M$ に対し $P_Sm=u$、従って $m=u+P_{X\setminus S}m$。仮定から $\alpha m=Au$ であり $Au\in M\cap V_G$。ゆえに
+
 $$
 A\bar L\subset L\subset\bar L\subset U .
 $$
+
 $\bar L$ は階数 $\dim_K V_G$ の格子なので $\operatorname{len}_O(\bar L/A\bar L)=v(A)\dim_K V_G$。[有限商の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length) の加法性より
+
 $$
 \operatorname{len}_O(U/L)
 =\operatorname{len}_O(U/\bar L)+\operatorname{len}_O(\bar L/L)
 $$
+
 で、末項は $v(A)\dim_K V_G$ 以下。$v(A)=e\,v_l(A)$（$l$ 以外の素因子は $O$ で単元）を使い $e$ で割る。
 <!-- proof-end -->
 
@@ -356,10 +410,12 @@ $$
 > **系（成分除去費用の大域和）**
 >
 > 数体 $L$ の有限個の素点 $w$ で上記の局所比較が成立し、各ブロックで共通の非零整数 $A$ が使えるとする。各素点で残したい成分の次元の合計は $d_j\ge0$ 以下と仮定する。$\ell_w$ は前講の正規化局所重み、$e_w$ は $L/\mathbb Q$ の分岐指数とする。このとき
+
 $$
 \sum_w\ell_we_w\eta_j(w)
 \le\sum_w\ell_we_w\eta_j^{\rm cut}(w)+d_j\log|A|.
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -370,9 +426,11 @@ $$
 ### 証明
 
 [成分除去の合同欠陥比較](#prop-rhp23-cut)を各ブロックに適用して足すと、$\eta_j(w)-\eta_j^{\rm cut}(w)\le d_jv_{p_w}(A)$。重み $\ell_we_w\ge0$ を掛けて合計する。有理素数 $p$ の上で対象とする素点が一部しかなくても [正規化局所和の恒等式](../RHP22/index.md#prop-rhp22-local-sums) より
+
 $$
 \sum_{w\mid p,\ w\text{対象}}\ell_we_w\le\log p.
 $$
+
 従って追加分は $d_j\sum_p v_p(A)\log p=d_j\log|A|$ 以下である。
 <!-- proof-end -->
 
@@ -388,10 +446,12 @@ $$
 > $T\subset O^X,\ T'\subset O^{X'}$ を単位的 $O$ 部分代数とし、$X,X'$ は有限、$T$ は点分離する。$p:X'\to X$、$Z\subset X$、$b_1,\ldots,b_h:X'\to O$ とする。
 >
 > 任意の $t'\in T'$ が $\sum_i (a_i\circ p)b_i$（$a_i\in T$）と書け、$x\notin Z$ の各繊維 $p^{-1}(x)$ 上で $b_i$ の制限が $O$ 線形独立とする。$t'$ が $p^{-1}(X\setminus Z)$ で零なら、$p(x')\in Z$ となる各 $x'\in X'$ について
+
 $$
 t'(x')\in\mathfrak c_Z(p(x')),\qquad
 v(t'(x'))\ge\kappa_Z(p(x')).
 $$
+
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -417,10 +477,12 @@ $p(x')\in Z$ なら各 $a_i(p(x'))\in\mathfrak c_Z(p(x'))$。$b_i(x')\in O$ で�
 ### 6.1 可読版 Lean の読解入口
 
 固定版の [FittingBlock.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/FirstOrder/FittingBlock.lean#L137-L150) の `exists_mul_prod_X_mem_fittingIdeal` は、多項式環の関係部分加群 $N$ と、有限集合 $I$ の添字を持つ変数 $X_j$ を用いる。三角形の関係に対する長さの予算 $b$、分離に用いる係数 $C$、関係式の仮定のもと、多項式 $F$ が存在して
+
 $$
 F\prod_{j\in I}X_j\in\operatorname{Fitt}(N),\qquad
 v(F(0))\le b+(|I|+|s|)v(C)
 $$
+
 となる。ここで $s$ は関係表示の有限添字集合、$\operatorname{Fitt}(N)$ は自由加群を $N$ で割った商の第零 Fitting イデアル。可読版は多項式の定数係数の付値と積による関係を扱い、第4.2節の単純な関係行列の合同指数の型そのものではない。
 
 [RibetLemma.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/FirstOrder/RibetLemma.lean#L551-L582) の `exists_isCommonRibetElement_addVal_le` では主ブロックと一次元の指標を同時に扱い、余サイクルの長さ、指標を区別するための係数、関係式などを入力とする。[DenominatorBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/FirstOrder/DenominatorBound.lean#L1156-L1170) の `exists_operator_ellVal_le_liftValuationBound` は補助捻りの条件、有限な Selmer 予算、指定された生成元による空間 $Z$ の生成を仮定する。結論は $Z$ の線形作用素 $\Lambda$ が存在し、Hecke 固有空間を保ち、その固有値の付値が予算以下であり、偽の持ち上げに直交する整数形式の $Z$ への直交射影に $\Lambda$ を作用させると再び整数形式になるというもの。
@@ -428,6 +490,8 @@ $$
 これは上側格子の元に作用素を掛けて整数格子に戻すという第3節・第5節と共通する構図を持つ。ただし直交条件、生成元、捻りの仮定を伴う可読版の作用素を、本講の合同イデアルの生成元と同一視してはならない。
 
 ## 7. 演習
+
+座標で指定した格子には、断りがなければ各座標を固有成分とし、その格子を保つ対角演算子の $O$ 部分代数を作用させる。例えば法 $\varpi^h$ の合同条件で定まる格子なら、全成分が法 $\varpi^h$ で合同な対角演算子は格子を保ち、$\varpi^h$ 倍した各座標射影を含むので点分離する。したがって第2節の局所設定に入る。
 
 ### Level A
 
@@ -462,6 +526,7 @@ $O=\mathbb Z_7$、$T=\{(a,b,c)\in O^3:a-b\in7O\}$ とする。$\delta_1,\delta_3
 - Level: A
 
 $O=\mathbb Z_3$ で $P$ を次の行列とする。最大小行列式の生成するイデアルと $K/O$ 上の核の長さを求めよ。
+
 $$
 P=\begin{pmatrix}3&0\\0&9\\6&0\end{pmatrix}.
 $$
@@ -517,9 +582,11 @@ $O=\mathbb Z_3$、$X=\{1,2,3\}$ で $T$ は全成分が法9で合同な三つ組
 - Level: B
 
 $O=\mathbb Z_5$、$R=T=\{(a,b)\in O^2:a-b\in5O\}$、$\rho_1,\rho_2$ を各座標への評価とする。関係行列を
+
 $$
 P=\begin{pmatrix}(25,0)\\(5,0)\end{pmatrix}
 $$
+
 とする。$x_0=1$ における Fitting 評価の仮定を確認し、$C$ を具体的に選び上界を求めよ。
 
 <!-- solution-start -->
@@ -578,14 +645,18 @@ $L$ は二次数体で、素数5は二つの素点へ分裂し、素数3は惰�
 **詳細解答。** 5の素点で $e_w=f_w=1$、3の素点で $e_w=1,f_w=2$。前講の [正規化局所重み](../RHP22/index.md#def-rhp22-local-weight) より $\ell_we_w$ はそれぞれ $(\log5)/2,\log3$。
 
 $45=3^2\cdot5$ なので $v_5(A)=1,v_3(A)=2$。[成分除去の合同欠陥比較](#prop-rhp23-cut) から元の欠陥は $1+2=3$、$4+4=8$ 以下。従って大域和は
+
 $$
 \frac32\log5+8\log3
 $$
+
 以下となる。[成分除去費用の大域和](#cor-rhp23-global) の一般上界は
+
 $$
 \frac12\log5+4\log3+2\log45
 =\frac52\log5+8\log3 .
 $$
+
 差は $\log5$。5のもう一素点を対象としていないことを直接計算では使っているためである。どちらも成分除去後の欠陥と作用素の存在を入力とした上界であり、それらを自動的に証明するわけではない。
 <!-- solution-end -->
 
