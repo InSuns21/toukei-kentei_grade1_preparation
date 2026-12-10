@@ -110,7 +110,7 @@ $$
 
 普遍係数定理の係数群に関する自然性から、$\rho$ は各整数基底への評価を2で還元する写像 $\mathbb Z^r\to A^r$ に対応します。任意の $A^r$ の座標を整数0または1として選べば原像があり、核は全ての座標が偶数の部分 $2\mathbb Z^r$ です。これで最初の同型が得られました。
 
-最後に任意の $u\ne0$ in $H^2(M;A)$ を取ります。二元係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $u\frown[M]_2$ は $H_2(M;A)$ の非零元です。体 $A$ 上の鎖複体では評価 $H^2(M;A)\to\operatorname{Hom}_A(H_2(M;A),A)$ は同型です。実際、サイクル上で境界を零に送る線形汎関数を基底拡張で鎖全体へ延長でき、逆にサイクル上で零のコサイクルは境界写像の像上の汎関数を経由するので余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
+最後に任意の $H^2(M;A)$ の非零元 $u$ を取ります。二元係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $u\frown[M]_2$ は $H_2(M;A)$ の非零元です。体 $A$ 上の鎖複体では評価 $H^2(M;A)\to\operatorname{Hom}_A(H_2(M;A),A)$ は同型です。実際、サイクル上で境界を零に送る線形汎関数を基底拡張で鎖全体へ延長でき、逆にサイクル上で零のコサイクルは境界写像の像上の汎関数を経由するので余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
 
 $$
 \langle u\smile a,[M]_2\rangle
@@ -320,7 +320,7 @@ $$
 連結閉向き付き4多様体について $H_1(M;\mathbb Z)\cong\mathbb Z/2$ とする。$G=\mathbb Z,A$ のとき $\operatorname{Ext}(\mathbb Z/2,G)$ を計算せよ。さらに Poincaré双対性を使って $H^3(M;\mathbb Z)$ を求め、係数還元 $H^2(M;\mathbb Z)\to H^2(M;A)$ が全射でないことを示せ。
 
 <!-- solution-start -->
-自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ の整数双対を $G$ へ取ると、$\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
+自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ に $\operatorname{Hom}(-,G)$ を適用すると、$\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
 
 さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) を整数係数・次数3に適用すると $H^3(M;\mathbb Z)\cong H_1(M;\mathbb Z)\cong\mathbb Z/2$ です。係数の短完全列 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to A\to0$ からコチェインの短完全列が得られます（整数鎖群は自由なので各基底で係数を持ち上げられる）。その長完全列の該当部分は
 
