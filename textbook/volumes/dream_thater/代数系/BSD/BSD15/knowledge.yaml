@@ -1,7 +1,7 @@
 chapter: BSD15
 scope: dream-theater
 coverage: complete
-prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3]
+prerequisites: [BSD11, BSD13, BSD8, AFR18, ANT3, LREP4]
 forward_references: []
 concepts:
   - id: elliptic-curve.bsd15-quadratic-twist
@@ -13,7 +13,7 @@ concepts:
     name: "二次捻りのGalois作用"
     kind: theorem
     introduction: formal
-    requires: [elliptic-curve.bsd15-quadratic-twist, elliptic-curve.point-negation, elliptic-curve.chord-tangent-addition, elliptic-curve.tate-galois-representation]
+    requires: [elliptic-curve.bsd15-quadratic-twist, elliptic-curve.point-negation, elliptic-curve.chord-tangent-addition, elliptic-curve.tate-galois-representation, representation.dual]
   - id: elliptic-curve.bsd15-splitting-character
     name: "二次体の分解文字"
     kind: definition
@@ -23,7 +23,7 @@ concepts:
     name: "二次体上のHasse–Weil L関数"
     kind: definition
     introduction: formal
-    requires: [elliptic-curve.hasse-weil-l, elliptic-curve.tate-galois-representation, number-theory.arithmetic-frobenius, number-theory.local-inertia-exact-sequence]
+    requires: [elliptic-curve.hasse-weil-l, elliptic-curve.tate-galois-representation, representation.dual, number-theory.arithmetic-frobenius, number-theory.local-inertia-exact-sequence]
   - id: elliptic-curve.bsd15-local-twist
     name: "二次捻りの局所因子"
     kind: theorem
