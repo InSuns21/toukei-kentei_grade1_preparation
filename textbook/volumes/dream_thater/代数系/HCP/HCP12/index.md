@@ -6,7 +6,7 @@
 
 ## 1. 四次元のどの部分が未解決なのか
 
-以下 $X$ は滑らかな連結複素射影四次元多様体、$H^k=H^k(X;\mathbb Q)$ は解析化の特異コホモロジーとする。射影埋込みの超平面類を $h\in H^2$、$L$ を $h$ とのcup積とする。$L$ は次数を2増やす。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を $\operatorname{Hdg}^p(X)=H^{2p}\cap H^{p,p}(X)$ と書く。交わりでは有理類を複素化している。
+以下 $X$ は滑らかな連結複素射影四次元多様体、$H^k=H^k(X;\mathbb Q)$ は解析化の特異コホモロジーとする。射影埋込みの超平面類を $h\in H^2$、$L$ を $h$ とのcup積とする。$L:H^k\to H^{k+2}$ は次数を2増やす。$L^j$ はこの作用を $j$ 回合成したもので、$L^0$ は恒等写像である。[有理Hodge類](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-hodge-class)の空間を $\operatorname{Hdg}^p(X)=H^{2p}\cap H^{p,p}(X)$ と書く。交わりでは有理類を複素化している。
 
 [余次元1の有理Hodge予想](../HCP3/index.md#thm-hcp3-rational-divisors)と[余次元のLefschetz移送](../HCP4/index.md#prop-hcp4-transfer)を $n=4,p=1$ に適用すると、$L^2$ が余次元1から3へ代数性を移す。余次元0と4は全空間と点の類で生成される（[低次元の場合の端次数の議論](../HCP4/index.md#thm-hcp4-low-dimension)）。従って残るのは余次元2である。
 
@@ -28,7 +28,7 @@ $$
 
 ## 2. 原始成分を取り出す計算
 
-射影とは、直和の片方の成分を取り出す線形写像である。ここでは $L^2:H^2\to H^6$ が可逆なので、四次類に一度 $L$ を作用させ、二次類へ逆に戻してから引き算すればよい。
+射影とは、直和の片方の成分を取り出す線形写像である。ここでは[超平面類による有理Lefschetz同型](../HCP4/index.md#prop-hcp4-rational-lefschetz)を $n=4,k=2$ に適用して $L^2:H^2\to H^6$ が可逆となる。四次類に一度 $L$ を作用させ、二次類へ逆に戻してから引き算すればよい。$I$ は $H^4$ の恒等写像、$(L^2)^{-1}$ は $H^6$ から $H^2$ への逆写像であり、合成は右から順に作用させる。
 
 <a id="prop-hcp12-primitive-projection"></a>
 
@@ -110,7 +110,7 @@ $Dd$ は余次元2である。よって $\pi\beta\in A$ であり、射影の像
 
 ### 4.1 射影空間の積
 
-$X=\mathbb P^1\times\mathbb P^3$ とし、二因子の超平面類の引き戻しを $u,v$ とする。Segre埋込みの超平面類は $h=u+v$ である（[二因子の超平面束の計算](../HCP4/index.md#prop-hcp4-middle-obstruction)）。[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)により
+$X=\mathbb P^1\times\mathbb P^3$ とし、二因子の超平面類の引き戻しを $u,v$ とする。Segre埋込みの座標は二因子の斉次座標の積であり、超平面方程式を引き戻すと各因子について一次となる。したがって超平面束の引き戻しは各因子の超平面束のテンソル積である。第一Chern類の加法性から $h=u+v$ となる。[射影空間の積のChow環と比較](../../CYC/CYC12/index.md#thm-cyc12-projective-product)により
 
 $$
 H^{2*}(X)=\mathbb Q[u,v]/(u^2,v^4).
@@ -123,7 +123,13 @@ L(uv)=uv^2,\qquad
 L(v^2)=uv^2+v^3.
 $$
 
-従って列を像の座標とする行列は
+原始条件を確かめるため、$\gamma=a uv+bv^2$ と置く。線形性により
+
+$$
+L\gamma=(a+b)uv^2+bv^3.
+$$
+
+後者の二つの単項式は基底なので、$L\gamma=0$ は $a+b=0,b=0$ と同値である。この連立一次方程式を表す、列を像の座標とする行列は
 
 $$
 \begin{pmatrix}1&1\\0&1\end{pmatrix}.
@@ -190,7 +196,13 @@ $X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\
 
 [有限体上のTate twistの作用](../../ETO/ETO5/index.md#prop-eto5-frobenius-twist)に従い、ここでは $F$ が $\mathbb Q_\ell(1)$ に $q^{-1}$ 倍で作用する規約で統一する。
 
-$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
+ここで余次元 $p$ は非負整数であり、$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 回テンソル積とのテンソル積によるtwistを表す。$\mathbb Q_\ell(1)$ 上の作用が $q^{-1}$ 倍であるため、その $p$ 回テンソル積上では $q^{-p}$ 倍となる。twist前に $Fv=\lambda v$ なら、係数直線の基底 $e$ に対して
+
+$$
+F(v\otimes e)=Fv\otimes Fe=q^{-p}\lambda(v\otimes e).
+$$
+
+従ってtwist前の固有値 $q^p$ はtwist後に1となる。
 
 <a id="ref-hcp12-tate"></a>
 
@@ -206,7 +218,13 @@ $$
 
 が全射であるという主張である。右上の $G_k$ は全ての群元で固定される部分空間を表す。有限体の場合、連続作用での不変部分は幾何学的Frobeniusの固定部分と一致する。ここで述べるのは基礎体上のサイクルを対象とする有理係数の全射性で、整数係数版や他の同値・関連定式化まで仮定しない。$k$ 上のサイクルの類は、係数拡大しても $G_k$ の作用で固定される（[エタールサイクル類写像](../../ETO/ETO9/index.md#thm-eto9-cycle)の自然性）。逆に固定類がサイクルから来るという方向が予想である。
 
-例えば twist前の作用の行列が $\operatorname{diag}(q^2,q,q^2)$ である模型を考える。$p=2$ のtwist後は $\operatorname{diag}(1,q^{-1},1)$ である。固定ベクトル $(a,b,c)^t$ は $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは固定部分の計算であって、その二基底を実現する代数的サイクルの存在証明ではない。
+例えば twist前の作用の行列が $\operatorname{diag}(q^2,q,q^2)$ である模型を考える。$p=2$ のtwist後は $\operatorname{diag}(1,q^{-1},1)$ である。上付きの $t$ は転置で、$(a,b,c)^t$ は選んだ基底における座標列である。固定条件は作用後の座標列が元の座標列に一致することなので、
+
+$$
+(a,q^{-1}b,c)^t=(a,b,c)^t.
+$$
+
+従って $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは固定部分の計算であって、その二基底を実現する代数的サイクルの存在証明ではない。
 
 複素数上のHodge予想と有限体上のTate予想は、異なる実現の中で代数的サイクルの像を問う。係数体の変更には別途、還元・比較とサイクルの移送の議論が必要であり、定式化の類似だけで一方から他方を証明することはできない。参考：J. S. Milne, [The Tate conjecture over finite fields](https://www.jmilne.org/math/xnotes/TateAim.pdf), 2007年10月10日版、§1, p.2。
 
