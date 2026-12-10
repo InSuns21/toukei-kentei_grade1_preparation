@@ -103,7 +103,9 @@ $$
 従って両者は有限自由であり、商は $C$ で消える有限長加群である。
 
 <!-- definition-example-start: def-rhp23-defect -->
-**定義の確認。** 第1節の格子に $T=\{(a,b)\in O^2:a-b\in5O\}$ を作用させる。これは和・積・単位元を保ち、$(5,0)$ が点を分ける。$(x,y)\in M$ に対し
+**定義の確認**
+
+第1節の格子に $T=\{(a,b)\in O^2:a-b\in5O\}$ を作用させる。これは和・積・単位元を保ち、$(5,0)$ が点を分ける。$(x,y)\in M$ に対し
 
 $$
 by-ax=b(y-x)+(b-a)x\in5O
@@ -178,7 +180,9 @@ $I_Z$ は $T$ のイデアルで、評価写像 $T\to O$ は定数を含むた�
 前節の [点分離からの固有射影](#lem-rhp23-splitting) の構成で $h'_x\in I_{\{x\}}$、$h'_x(x)=C\ne0$ だから $\delta_x$ は有限。$I_{\{x\}}\subset I_Z$ より $0\le\kappa_Z(x)\le\delta_x$。
 
 <!-- definition-example-start: def-rhp23-ideal -->
-**定義の確認。** 第2節の $T$ で $Z=\{1\}$ とすると、$(a,0)\in T$ の条件は $a\in5O$。
+**定義の確認**
+
+第2節の $T$ で $Z=\{1\}$ とすると、$(a,0)\in T$ の条件は $a\in5O$。
 
 従って $I_Z=5O\times0$、$\mathfrak c_Z(1)=5O$、$\delta_1=1$。
 
