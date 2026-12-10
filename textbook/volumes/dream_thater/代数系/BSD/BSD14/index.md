@@ -2,15 +2,15 @@
 
 ## 1. 環類体で得た点を二次体へ降ろす
 
-前講では [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) の下で、楕円曲線 $E/\mathbb Q$ の導手 $N$ と虚二次体 $K$、orderの導手 $c$（$\gcd(c,ND_K)=1$）を固定しました。[向きを固定したCM点](../BSD13/index.md#def-bsd13-cm-point) を作り、[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) によりその定義体が [環類体](../BSD13/index.md#def-bsd13-ring-class-field) $H_c$ に入ることを知りました。
+前講では [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) の下で、楕円曲線 $E/\mathbb Q$ の導手 $N$ と虚二次体 $K$、その判別式 $D_K$ と [orderの導手](../BSD13/index.md#def-bsd13-order) $c$（$\gcd(c,ND_K)=1$）を固定しました。[向きを固定したCM点](../BSD13/index.md#def-bsd13-cm-point) を作り、[CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) によりその定義体が [環類体](../BSD13/index.md#def-bsd13-ring-class-field) $H_c$ に入ることを知りました。
 
 以下では [newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) から得る有理数体上のモジュラー写像 $\phi:X_0(N)\to E$ を使います。必要なら有理数体上の同種写像を合成し、$\phi(\infty)=O$ とします。$O$ は $E$ の加法の単位元です。
 
-環類体の次数が大きくても、点の共役をすべて足せば $K$ 上の点が得られます。ここで足すのは座標ではなく楕円曲線の群法です。さらに複素共役に対する符号と高さを調べると、この点を有理数体上の階数の問題と結び付けられます。
+環類体の次数が大きくても、点の共役をすべて足せば $K$ 上の点が得られます。ここで足すのは座標ではなく [楕円曲線の加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) です。[結合法則](../../EC/EC2/index.md#thm-ec2-associativity) と [可換性](../../EC/EC2/index.md#prop-ec2-basic-laws) により有限個の点を順序によらず足せます。さらに複素共役に対する符号と高さを調べると、この点を有理数体上の階数の問題と結び付けられます。
 
 ## 2. 点の和による降下
 
-有限Galois拡大 $L/F$ と $F$ 上の楕円曲線を考えます。群法が $F$ 上で定義されているため、自己同型 $\sigma$ を座標に作用させると
+有限Galois拡大 $L/F$ と $F$ 上の楕円曲線 $E$ を考えます。$\operatorname{Gal}(L/F)$ は $F$ を各点ごとに固定する $L$ の体自己同型の群です。$E(L)$ は $L$ に座標を持つ点と原点 $O$ の群で、$nP$ は点 $P$ の整数倍を表します。群法が $F$ 上で定義されているため、自己同型 $\sigma$ を座標に作用させると
 
 $$
 \sigma(P+Q)=\sigma P+\sigma Q,\qquad
@@ -36,7 +36,7 @@ $$
 
 例えば $E:y^2=x^3-x$、$F=\mathbb Q$、$L=\mathbb Q(i)$、$P=(0,0)$ とします。$P$ は曲線上の点で、$\tau P=P$ です。
 
-また $-P=(0,-0)=P$ で $P\ne O$ なので $P$ は位数2。従ってトレースは $P+P=O$ です。元の点が非零であってもトレースが零となることを、群法で直接確認できました。
+また [短Weierstrass曲線での反転](../../EC/EC2/index.md#def-ec2-inverse) により $-P=(0,-0)=P$ で $P\ne O$ なので $P$ は位数2。従ってトレースは $P+P=O$ です。元の点が非零であってもトレースが零となることを、群法で直接確認できました。
 <!-- definition-example-end -->
 
 <a id="thm-bsd14-trace-descent"></a>
@@ -90,7 +90,7 @@ $$
 
 ## 3. Heegner点と類数による和
 
-以下 $\mathcal O=\mathcal O_c$、$\mathfrak n\bar{\mathfrak n}=N\mathcal O$ を満たす前講の向きの選択を固定します。[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) と [CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) は、CM点の共役をイデアル類で列挙する手段を与えます。モジュラー写像を適用した後、その共役を加えるのが本講の構成です。
+以下 $\mathcal O=\mathcal O_c$ とし、上線は複素共役を表すものとします。[Heegner仮定からの巡回格子商](../BSD13/index.md#thm-bsd13-cyclic) で構成した $\mathfrak n\bar{\mathfrak n}=N\mathcal O$ を満たす可逆整イデアル $\mathfrak n$ を固定します。$\operatorname{Pic}(\mathcal O_c)$ は [orderのイデアル類群](../BSD13/index.md#def-bsd13-pic)、$[\mathfrak a]$ は可逆分数イデアル $\mathfrak a$ の類を表します。[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) と [CM相互法則](../BSD13/index.md#thm-bsd13-reciprocity) は、CM点の共役をイデアル類で列挙する手段を与えます。モジュラー写像を適用した後、その共役を加えるのが本講の構成です。
 
 <a id="def-bsd14-heegner-trace"></a>
 
@@ -107,7 +107,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd14-heegner-trace -->
-**定義の確認**。$N=11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とします。前講の [巡回格子商の構成](../BSD13/index.md#thm-bsd13-cyclic) では $\omega=(1+\sqrt{-7})/2$ とし、法11の相異なる根5, 7から $\mathfrak n=(11,\omega-5)$ を選べました。従ってHeegner仮定を満たします。
+**定義の確認**。[BSD11の導手11の曲線](../BSD11/index.md) $E:y^2+y=x^3-x^2-10x-20$ を取ります。$N=11$、$K=\mathbb Q(\sqrt{-7})$、$c=1$ とします。前講の判別式は $D_K=-7$ なので $\gcd(1,77)=1$ です。前講の [巡回格子商の構成](../BSD13/index.md#thm-bsd13-cyclic) では $\omega=(1+\sqrt{-7})/2$ とし、法11の相異なる根5, 7から $\mathfrak n=(11,\omega-5)$ を選べました。従ってHeegner仮定を満たします。
 
 ここでは類数も判定できます。整数環 $\mathbb Z+\mathbb Z\omega$ の元への近似を考え、任意の複素数 $z$ に対し、まず虚部の誤差が $\sqrt7/4$ 以下となる整数 $b$ を選びます。次に実部の誤差が $1/2$ 以下となる整数 $a$ を選べば
 
@@ -115,11 +115,18 @@ $$
 |z-a-b\omega|^2\le \frac14+\frac7{16}=\frac{11}{16}<1.
 $$
 
-非零整数環の元 $\beta$ で $\alpha$ を割るとき $z=\alpha/\beta$ とすれば、商 $a+b\omega$、余り $\alpha-\beta(a+b\omega)$ のノルムは $|N(\beta)|$ 未満です。
+非零整数環の元 $\beta$ で整数環の元 $\alpha$ を割るとき $z=\alpha/\beta$ とします。ここで体ノルムを $N_{K/\mathbb Q}(u)=u\bar u=|u|^2$ と書き、導手 $N$ と区別します。商を $q=a+b\omega$、余りを $r=\alpha-\beta q$ とすれば
+
+$$
+N_{K/\mathbb Q}(r)
+=|\beta|^2|z-q|^2
+\le \frac{11}{16}N_{K/\mathbb Q}(\beta)
+<N_{K/\mathbb Q}(\beta).
+$$
 
 ノルムによるEuclid除法が成立し、任意の非零イデアルの最小正ノルム元で他の元を割ると余りが零となるため、全イデアルは主イデアルです。類数は1です。
 
-[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) より $H_1=K$。従って $P_1=\phi(x_1)\in E(K)$ であり、$Q_K=P_1$ です。ここまでで点の定義体とトレースの項数が決まりましたが、点の位数はまだ計算していません。
+[環類体のArtin対応](../BSD13/index.md#thm-bsd13-ring-class) より $[H_1:K]=1$、すなわち $H_1=K$。前講のCM相互法則と有理数体上の写像 $\phi$ によって $P_1=\phi(x_1)\in E(K)$ となり、Galois群が自明なので [点のトレース](#def-bsd14-point-trace) は恒等写像です。従って $Q_K=P_1$ です。ここまでで点の定義体とトレースの項数が決まりましたが、点の位数はまだ計算していません。
 <!-- definition-example-end -->
 
 <a id="prop-bsd14-class-sum"></a>
@@ -171,7 +178,9 @@ $$
 
 であり、$\pi^\vee$ は $z\mapsto Nz$ による写像です。
 
-核は $(N^{-1}\Lambda)/\Lambda'$ で位数 $N$、巡回性は次の格子表示で確認します。
+核は $Nz\in\Lambda$ となる $z$ の $\Lambda'$ を法とした類、すなわち $(N^{-1}\Lambda)/\Lambda'$ です。[双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) より位数は $N$、巡回性は次の格子表示で確認します。
+
+[複素モジュラー曲線](../../MF/MF4/index.md#def-mf4-modular-curve) の非カスプ部分は上半平面 $\mathbb H=\{z\in\mathbb C:\operatorname{Im}z>0\}$ を合同部分群 $\Gamma_0(N)$ で割った空間です。[巡回部分群付き複素楕円曲線の分類](../../MF/MF4/index.md#prop-mf4-complex-moduli) により、格子と指定巡回部分群で同じ点を表示できます。双対を取る操作がこの商の上でどの変換になるかを調べます。
 
 <a id="def-bsd14-fricke-curve"></a>
 
@@ -187,7 +196,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-bsd14-fricke-curve -->
-**定義の確認**。$\Gamma_0(N)$ の行列 $\gamma=\begin{pmatrix}a&b\\d_1&d\end{pmatrix}$（$N\mid d_1$）と $W=\begin{pmatrix}0&-1\\N&0\end{pmatrix}$ に対し
+**定義の確認**。[主要な合同部分群](../../MF/MF4/index.md#def-mf4-congruence-subgroups) の定義により $\Gamma_0(N)$ は整数行列 $\gamma=\begin{pmatrix}a&b\\d_1&d\end{pmatrix}$ で $ad-bd_1=1$、$N\mid d_1$ を満たすものの群です。行列は上半平面への分数一次変換 $z\mapsto(az+b)/(d_1z+d)$ を表します。$w_N$ を表す行列を $W=\begin{pmatrix}0&-1\\N&0\end{pmatrix}$ と置きます。$\operatorname{Im}(-1/(Nz))=\operatorname{Im}(z)/(N|z|^2)>0$ なので上半平面を保ちます。
+
+同じ点を表す $z$ と $\gamma z$ が変換後も同じ軌道に入ることを確かめるために、$W\gamma z=(W\gamma W^{-1})(Wz)$ の共役行列を計算します。$W^{-1}=\begin{pmatrix}0&1/N\\-1&0\end{pmatrix}$ なので
 
 $$
 W\gamma W^{-1}=
@@ -195,7 +206,7 @@ W\gamma W^{-1}=
 \in\Gamma_0(N).
 $$
 
-従って商の上で定まります。$W^2=-NI$ は座標を変えないので2回適用すると元の点に戻り、$0,\infty$ は交換されます。分数一次変換は有理数のカスプへも延長します。
+成分は全て整数、下左成分は $N$ の倍数、行列式は $ad-bd_1=1$ です。従って変換は商の上で定まります。$I$ を2次単位行列とすると $W^2=-NI$ は分数一次変換として座標を変えないので2回適用すると元の点に戻り、$0,\infty$ は交換されます。分数一次変換は有理数のカスプへも延長します。
 
 [巡回部分群付き複素楕円曲線の分類](../../MF/MF4/index.md#prop-mf4-complex-moduli) の表示で $\Lambda=\mathbb Z+\mathbb Z z$、$C=\langle 1/N\rangle$ とします。商格子は $\Lambda'=(1/N)\mathbb Z+\mathbb Z z$ です。
 
@@ -285,7 +296,7 @@ $$
 \Lambda(f,s)=-\Lambda(g,2-s).
 $$
 
-一方 [解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences) により $\Lambda(f,s)=w_E\Lambda(f,2-s)$ です。両式の比較と変数の置き換えから $\Lambda(g,s)=-w_E\Lambda(f,s)$。十分右の半平面で共通の補正因子を除くと $L(g,s)=-w_E L(f,s)$ です。差のDirichlet級数を $\sum_{n\ge1}d_n n^{-s}=0$ とします。非零係数があればその最小添字を $m$ とし、実数 $s$ を十分大きくして
+一方 $f$ は $E$ に対応するレベル $N$ の重さ2・自明指標のnewformです。[局所因子の一致からL関数の一致へ](../../EC/EC11/index.md#thm-ec11-euler-factor-identity) により $L(f,s)=L(E,s)$ で、完成因子も共通です。[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences) により $\Lambda(f,s)=w_E\Lambda(f,2-s)$ です。両式の比較と変数の置き換えから $\Lambda(g,s)=-w_E\Lambda(f,s)$。十分右の半平面で共通の補正因子を除くと $L(g,s)=-w_E L(f,s)$ です。差のDirichlet級数を $\sum_{n\ge1}d_n n^{-s}=0$ とします。非零係数があればその最小添字を $m$ とし、実数 $s$ を十分大きくして
 
 $$
 0=d_m+\sum_{n>m}d_n(m/n)^s
@@ -293,7 +304,13 @@ $$
 
 と書けます。絶対収束する固定の $s_0$ に対し、$s\ge s_0$ では各項を $|d_n|(m/n)^{s_0}$ で抑えられ、この総和は有限です。$s\to\infty$ で各 $n>m$ の項が零に近付くため、和の極限も零です。従って $d_m=0$ となって矛盾します。よって全Fourier係数が一致し、$g=-w_E f$ が得られます。
 
-[重さ2のカスプ形式と正則微分](../../MF/MF4/index.md#thm-mf4-weight-two-differentials) の対応で $\eta_f=2\pi i f(z)\,dz$ とします。$w_N$ の座標変換の微分は $dz/(Nz^2)$ なので
+[重さ2のカスプ形式と正則微分](../../MF/MF4/index.md#thm-mf4-weight-two-differentials) の対応で $\eta_f=2\pi i f(z)\,dz$ とします。$z$ は上半平面上の複素変数、$N$ は固定した正整数です。$u=w_N(z)=-1/(Nz)$ と置けば
+
+$$
+\frac{du}{dz}=\frac1{Nz^2},\qquad du=\frac{1}{Nz^2}\,dz .
+$$
+
+従って引き戻し $w_N^*\eta_f$ は $f(u)\,du$ に $u=w_N(z)$ と上の微分を代入したものです。また重さ2のFricke作用は $g(z)=(Nz^2)^{-1}f(-1/(Nz))$ なので
 
 $$
 w_N^*\eta_f
@@ -309,7 +326,14 @@ $$
 F(x)=\phi(w_Nx)+w_E\phi(x)
 $$
 
-と置くと、局所積分座標での導関数は零です。局所的に定数であり、$X_0(N)(\mathbb C)$ は連結なので $F$ は一定です。
+と置くと、不変微分は加法で和、整数倍 $w_E$ で $w_E$ 倍になるので
+
+$$
+F^*\omega_E
+=(\phi\circ w_N)^*\omega_E+w_E\phi^*\omega_E=0.
+$$
+
+局所積分座標での導関数は零です。局所的に定数であり、$X_0(N)(\mathbb C)$ は連結なので $F$ は一定です。
 
 $x=\infty$ では $\phi(\infty)=O$、$w_N(\infty)=0$ なので $F(\infty)=T$。従って所望の等式を得ます。なお $w_N^2=1$ なので、得た式を二度適用すると
 
@@ -455,10 +479,10 @@ $$
 B(P,R)=\frac{H(P+R)-H(P)-H(R)}2
 $$
 
-> は対称かつ各変数について整数双線形で、$B(P,P)=H(P)$ である。
+> は対称（$B(P,R)=B(R,P)$）かつ各変数について整数双線形（加法と整数倍を保つ）で、$B(P,P)=H(P)$ である。
 <!-- formal-statement-end -->
 
-これは Néron–Tate の高さの定理の数体版（参考文献[3] 第VIII章第9節、定理9.3）を、座標の絶対対数高さによる極限に合わせて $2\widehat h$ として引用したものです。[EC5の正規高さの存在とtorsion判定](../../EC/EC5/index.md#thm-ec5-canonical-height) と [BSD2の高さペアリングの双線形性](../BSD2/index.md#thm-bsd2-height-pairing) の有理点の場合を数体に拡張する入力です。引用定理の有界差と二次性を使うと、有限位数性の判定を自分で導けます。$mP=O$ なら $m^2H(P)=H(O)=0$ なので $H(P)=0$。逆向きでは、座標が固定した数体に属することが効きます。
+これは Néron–Tate の高さの定理の数体版（参考文献[3] 第VIII章第9節、定理9.3）を、座標の絶対対数高さによる極限に合わせて $2\widehat h$ として引用したものです。[EC5の正規高さの存在とtorsion判定](../../EC/EC5/index.md#thm-ec5-canonical-height) と [BSD2の高さペアリングの双線形性](../BSD2/index.md#thm-bsd2-height-pairing) の有理点の場合を数体に拡張する入力です。引用定理の有界差と二次性を使うと、有限位数性の判定を自分で導けます。ここで $h$ は代数的数の対数高さ、$h_x$ は点の座標の対数高さ、$H$ は点の正規高さの2倍です。EC5で有理数の乗法的高さにも用いた大文字 $H$ とは区別します。$mP=O$ なら $m^2H(P)=H(O)=0$ なので $H(P)=0$。逆向きでは、座標が固定した数体に属することが効きます。
 
 ### 高さ零なら有限位数になる理由
 
@@ -491,7 +515,7 @@ $H(P)=0$ と仮定すると、二次性から全ての整数 $n$ について $H
 
 有界差を使わず、極限が零というだけで座標の候補が有限と結論することはできません。また次数の上界を落とすと、例えば相異なる1の根はどれも高さ零で無限個存在するため、上の有限性論証は成立しません。
 
-$S$ が有限位数で $mS=O$ なら、双線形性から $mB(P,S)=B(P,mS)=0$、従って $B(P,S)=0$。このことと $H(S)=0$ から $H(P+S)=H(P)$ です。カスプの像のような有限位数点は正規高さに寄与しません。
+$S$ が有限位数で $mS=O$ なら、[数体上の正規高さの性質](#thm-bsd14-height-extension) の双線形性から $mB(P,S)=B(P,mS)=0$、従って $B(P,S)=0$。このことと $H(S)=0$ から $H(P+S)=H(P)$ です。カスプの像のような有限位数点は正規高さに寄与しません。
 
 <a id="prop-bsd14-height-invariance"></a>
 
@@ -554,13 +578,13 @@ B\left(\sum_\sigma\sigma P,\sum_\tau\tau P\right)
 =\sum_{\sigma,\tau}B(\sigma P,\tau P).
 $$
 
-[正規高さのGalois不変性](#prop-bsd14-height-invariance) を $\sigma^{-1}$ に適用すれば
+[正規高さのGalois不変性](#prop-bsd14-height-invariance) を使います。$F$ は数体なので $L$ の自己同型は $\mathbb Q$ を固定し、代数閉包への延長が取れます。両点は $L$ 上にあるので延長の選択に依存しません。$\sigma^{-1}$ を両方の点に作用させれば
 
 $$
 B(\sigma P,\tau P)=B(P,\sigma^{-1}\tau P).
 $$
 
-ここで有限拡大の自己同型は代数閉包へ延長でき、式の両点は既に $L$ に属するので延長の選択に依存しません。固定した $\sigma$ について $\gamma=\sigma^{-1}\tau$ は $G$ 全体を一度ずつ走ります。従って各行は $\sum_{\gamma}B(P,\gamma P)$ であり、行数 $d$ を掛けた式になります。最後の同値は $H(Q)\ge0$ と高さ零の判定から従います。
+固定した $\sigma$ について $\gamma=\sigma^{-1}\tau$ は $G$ 全体を一度ずつ走ります。従って各行は $\sum_{\gamma}B(P,\gamma P)$ であり、行数 $d$ を掛けた式になります。最後の同値は $H(Q)\ge0$ と高さ零の判定から従います。
 <!-- proof-end -->
 
 二次拡大では共役を $P,\tau P$ とすれば
@@ -585,7 +609,7 @@ $$
 (x,y)\longmapsto (u,v)=(-x,iy)
 $$
 
-を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。接線の傾きは $3(-1)^2/(2(-1))=-3/2$ なので、[割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
+を考えます。実際 $v^2=-y^2=-x^3+2=u^3+2$ で、逆写像は $(u,v)\mapsto(-u,-iv)$。原点を保つ曲線の同型なので [原点を保つ非定数射は準同型](../../EC/EC4/index.md#thm-ec4-morphism-hom) により群法を保ちます。$S$ の像は有理点 $S'=(-1,-1)$。$v^2=u^3+2$ を $u$ で微分すると $2v\,dv/du=3u^2$。$S'$ では $v=-1\ne0$ なので $u$ を局所変数として接線の傾きは $dv/du=3u^2/(2v)=-3/2$ です。従って[割線・接線加法](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) の倍加式で
 
 $$
 u(2S')=(-3/2)^2-2(-1)=17/4.
@@ -602,7 +626,7 @@ $2S'$ は非整数座標を持つため、[Nagell–Lutz定理](../../EC/EC5/ind
 ### BSD14-A1 点のトレースの計算
 - Level: A
 
-$L/F$ を二次拡大とし、$R\in E(F)$、$S\in E(L)$ は位数3で $\tau S=-S$ を満たすとする。非自明な自己同型を $\tau$ とする。$P=R+S$ のトレースを求めよ。
+$E/F$ を楕円曲線、$L/F$ を二次Galois拡大とし、非自明な自己同型を $\tau$ とする。$R\in E(F)$、$S\in E(L)$ は位数3で $\tau S=-S$ を満たすとする。$P=R+S$ のトレースを求めよ。
 
 <!-- solution-start -->
 **詳細解答**。$\tau R=R$ であり、仮定から $\tau P=R-S$。[楕円曲線点のトレース](#def-bsd14-point-trace) により
@@ -672,7 +696,7 @@ $E:y^2=x^3-x$ の点 $U=(1,0)$ について、$U\ne O$ と $H(U)=0$ が両立す
 ### BSD14-B1 二段のトレース
 - Level: B
 
-$L/F$ を位数6の巡回Galois群 $\langle\sigma\rangle$ を持つ拡大とする。$M=L^{\langle\sigma^2\rangle}$ と置く。$[L:M]$ と $[M:F]$ を求め、$P\in E(L)$ のトレースを二段に分解して書け。
+$E/F$ を楕円曲線、$L/F$ を位数6の巡回Galois群 $\langle\sigma\rangle$ を持つ拡大とする。部分群 $\langle\sigma^2\rangle$ の固定体を $M=L^{\langle\sigma^2\rangle}$ と置く。$[L:M]$ と $[M:F]$ を求め、$P\in E(L)$ のトレースを二段に分解して書け。
 
 <!-- solution-start -->
 **詳細解答**。$\langle\sigma^2\rangle=\{1,\sigma^2,\sigma^4\}$ は位数3である。従って $[L:M]=3$、$[M:F]=6/3=2$。まず
@@ -732,7 +756,7 @@ $$
 ### BSD14-B3 三つの共役の高さ
 - Level: B
 
-$L/F$ を位数3の巡回Galois拡大とし、生成元を $\sigma$ とする。楕円曲線 $E/\mathbb Q$ の点 $P\in E(L)$ について $H(P)=4$、$B(P,\sigma P)=-1$ とする。$B(P,\sigma^2P)$ とトレースの高さを求め、無限位数性を判定せよ。
+数体 $F$ 上の3次巡回Galois拡大 $L/F$ を取り、Galois群の生成元を $\sigma$ とする。楕円曲線 $E/\mathbb Q$ の点 $P\in E(L)$ について $H(P)=4$、$B(P,\sigma P)=-1$ とする。$B(P,\sigma^2P)$ とトレースの高さを求め、無限位数性を判定せよ。
 
 <!-- solution-start -->
 **詳細解答**。[正規高さのGalois不変性](#prop-bsd14-height-invariance) を $\sigma$ に適用すると
@@ -760,7 +784,7 @@ $$
 $\mathfrak n\bar{\mathfrak n}=N\mathcal O$ とする。$x_c(\mathfrak a)$ の複素共役の出発格子と終点格子を書き、元の向きで $w_N x_c(\mathfrak b)$ がこれと一致するような $\mathfrak b$ を構成せよ。$N=11,c=1,K=\mathbb Q(\sqrt{-7})$ で $\mathfrak a=\mathcal O$ のときも確かめよ。
 
 <!-- solution-start -->
-**詳細解答**。共役した格子は $\bar{\mathfrak a}$ と $\bar{\mathfrak n}^{-1}\bar{\mathfrak a}$。双対の格子表示は [モジュラー曲線のFricke対合](#def-bsd14-fricke-curve) から $\mathfrak n^{-1}\mathfrak b$ と $N^{-1}\mathfrak b$ である。出発格子を合わせるには $\mathfrak n^{-1}\mathfrak b=\bar{\mathfrak a}$、すなわち $\mathfrak b=\mathfrak n\bar{\mathfrak a}$ とすればよい。そのとき
+**詳細解答**。[向きを固定したCM点](../BSD13/index.md#def-bsd13-cm-point) の格子商に複素共役を施すと、出発格子は $\bar{\mathfrak a}$、終点格子は $\bar{\mathfrak n}^{-1}\bar{\mathfrak a}$ となる。双対の格子表示は [モジュラー曲線のFricke対合](#def-bsd14-fricke-curve) から $\mathfrak n^{-1}\mathfrak b$ と $N^{-1}\mathfrak b$ である。出発格子を合わせるには $\mathfrak n^{-1}\mathfrak b=\bar{\mathfrak a}$、すなわち $\mathfrak b=\mathfrak n\bar{\mathfrak a}$ とすればよい。そのとき
 
 $$
 N^{-1}\mathfrak b
@@ -770,7 +794,7 @@ $$
 
 なので終点も一致する。
 
-具体例では $\mathfrak n=(11,\omega-5)$、$\bar{\mathfrak n}=(11,\omega-7)$ で $\mathfrak b=\mathfrak n$。双対の出発格子は $\mathcal O$、終点格子は
+具体例では $\omega=(1+\sqrt{-7})/2$ とし、[前講の巡回格子商](../BSD13/index.md#thm-bsd13-cyclic) から $\mathfrak n=(11,\omega-5)$、$\bar{\mathfrak n}=(11,\omega-7)$ で $\mathfrak b=\mathfrak n$。$\omega^2=\omega-2$ なので $\omega(\omega-5)=-4(\omega-5)-22$、$11\omega=11(\omega-5)+55$。従って $11,\omega-5$ の整数係数の張る格子は $\omega$ 倍で閉じ、イデアル $\mathfrak n$ そのものである。双対の出発格子は $\mathcal O$、終点格子は
 
 $$
 N^{-1}\mathfrak n=\mathbb Z+\mathbb Z(\omega-5)/11
@@ -807,7 +831,7 @@ $$
 
 **(2) 相殺条件**
 
-$b=-a$ なら上式は0、逆に $H(Q_c)=0$ なら $a+b=0$。高さ零と有限位数性の同値を使い、$Q_c$ が有限位数であることと $b=-a$ が同値となる。元の $P_c$ は $a>0$ なので無限位数であっても、トレースが有限位数となる余地がある。
+$b=-a$ なら上式は0、逆に $H(Q_c)=0$ なら $a+b=0$。[数体上の正規高さの性質](#thm-bsd14-height-extension) の高さ零と有限位数性の同値を使い、$Q_c$ が有限位数であることと $b=-a$ が同値となる。元の $P_c$ は $a>0$ なので無限位数であっても、トレースが有限位数となる余地がある。
 
 **(3) 符号と高さ**
 
