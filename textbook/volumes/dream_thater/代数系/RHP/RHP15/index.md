@@ -169,7 +169,7 @@ $$
 p^DH_B\subset Q+\pi^{c-eD}p^DH_B
 $$
 
-を得る。商 $H_B/Q$ で反復すると像は任意の $\pi$ 冪で割り切れる。有限生成加群の Smith 分解では自由成分の任意の冪の共通部分は零、捩れ成分の十分深い冪も零である。よって漏れを除去できる。全座標で悪いテンソルだけを $G_B$ に入れれば [軌道の同時例外数](#lem-rhp15-product-exceptions) の評価となる。これは原資料の lemmaJ の機構であり、辺からの持ち上げと漏れの評価を仮定している。
+を得る。$A=(Q+p^DH_B)/Q$ と置くと $A\subset\pi^{c-eD}A$ であり、逆包含は加群性から成立する。よって反復により $A\subset\pi^{n(c-eD)}(H_B/Q)$ が全ての $n\ge1$ で成立する。有限生成加群の Smith 分解では自由成分の任意の冪の共通部分は零、捩れ成分の十分深い冪も零である。よって漏れを除去できる。全座標で悪いテンソルだけを $G_B$ に入れれば [軌道の同時例外数](#lem-rhp15-product-exceptions) の評価となる。これは原資料の lemmaJ の機構であり、辺からの持ち上げと漏れの評価を仮定している。
 
 各作用を $m$ 回ずつ行うことが目標だが、全部を完了できない場合に備え、第 $v$ 座標を残す代償 $p^{S_v}$ を許す。$m\ge1$、$S_v\ge0$ は整数とし、$S=\max_v S_v$ と置く。全座標が空なら $S=0$ と約束する。次の像の和を用いる。
 
@@ -197,7 +197,19 @@ $$
 <!-- formal-statement-start -->
 > **定理（軌道の反復と例外数）**
 >
-> 三状態の格子比較を満たす格子族と可換な作用素 $y_v$ を考える。$\pi^2=p$、$m\ge1$、$D,S_v\ge0$ は整数、$0\le\beta\le|V|$ とする。各 $|B|=\beta+1$ に対して上記の局所包含と例外数評価が成立すると仮定する。$d=\operatorname{rk}H_0$、$\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
+> 三状態の格子比較を満たす格子族と可換な作用素 $y_v$ を考える。$\pi^2=p$、$m\ge1$、$D,S_v\ge0$ は整数、$0\le\beta\le|V|$ とする。各 $|B|=\beta+1$ に対して有限集合 $G_B\subset H(\sigma_B)$ が存在し、次を満たすと仮定する。
+
+$
+p^D H(\sigma_B)\subset
+\sum_{v\in B}y_vH(\sigma_B[v\leftarrow+])
++\operatorname{span}_{\mathcal O}G_B.
+$
+
+$
+|G_B|\le d\prod_{v\in B}\kappa_v,\qquad 0\le\kappa_v\le1.
+$
+
+>$d=\operatorname{rk}H_0$、$\tau_0=m\sum_v(t_v+D+1)$ とすれば、有限集合 $C_\beta\subset H_0$ が存在して
 
 $$
 p^{\tau_0+\beta S}H_0\subset P(H_0)+\operatorname{span} C_\beta,
@@ -273,7 +285,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Hecke損失から局所余長への移行）**
 >
-> 前節の格子族、作用素、各非空集合 $B$ の局所包含と例外数評価を仮定する。さらに $M\subset H_0$ は同じ階数 $d$ を持ち $y_vM\subset M$、$p^{e_p}H_0\subset M$（$e_p\ge0$ は整数）とする。$W\subset K\otimes M$ は $K$ 部分空間とし、$M^r=M\cap W$ と置く。
+> [軌道の反復と例外数](#thm-rhp15-walk) の格子族・作用素を考え、同定理の局所包含と例外数評価を全ての非空集合 $B\subset V$ に対して仮定する。さらに $M\subset H_0$ は同じ階数 $d$ を持ち $y_vM\subset M$、$p^{e_p}H_0\subset M$（$e_p\ge0$ は整数）とする。$W\subset K\otimes M$ は $K$ 部分空間とし、$M^r=M\cap W$ と置く。
 
 $$
 \sigma=m\sum_v\kappa_v\le\frac12,\qquad
@@ -332,7 +344,7 @@ $$
 
 ## 6. 局所から大域へ、そして残る入力
 
-数体 $E$ の整数環上の同階数の格子 $\Lambda\subset M_E$ を考える。商が有限なら、各極大イデアル $\mathfrak p_w$ の冪で零となる成分に分かれる。これは商を零にする整数イデアルの素イデアル分解と、中国剰余定理による直交する射影から得られる。各成分を局所化・完備化しても、対応する有限剰余環は変わらない。剰余体の大きさを $q_w=p_w^{f_w}$、局所余長を $\ell_w$ とすると、各一次元の組成因子の位数は $q_w$ だから
+数体 $E$ の整数環上の同階数の格子 $\Lambda\subset M_E$ を考える。商が有限なら、各極大イデアル $\mathfrak p_w$ の冪で零となる成分に分かれる。これは商を零にする整数イデアルの素イデアル分解と、中国剰余定理による直交する射影から得られる。例えば二つの互いに素なイデアル $I,J$ で $IJQ=0$ なら $a\in I,b\in J,a+b=1$ を取り、$q=aq+bq$ と分ける。前者は $J$、後者は $I$ で零になり、両方で零になる元は $q=(a+b)q=0$ である。各成分を局所化・完備化しても、対応する有限剰余環は変わらない。剰余体の大きさを $q_w=p_w^{f_w}$、局所余長を $\ell_w$ とすると、各一次元の組成因子の位数は $q_w$ だから
 
 $$
 [M_E:\Lambda]=\prod_w q_w^{\ell_w},\qquad
@@ -357,7 +369,21 @@ w(\lambda)=\binom{k}{2}
 \lfloor\log_p(\lambda_1-\lambda_k+k-1)\rfloor
 $$
 
-である（$k\ge2$）。最高重み格子の比較包含そのものは、Kostant の整数形式、双対格子と不変射影の分母評価を入力とする。ここではその比較を仮定して指数を合成する。$\lambda_1-\lambda_k+k-1\le a^2$、$a\ge1$ なら $w(\lambda)\le k^2\log_p a$。高々 $f$ 因子なら合計は $fk^2\log_p a$ 以下である。$C_e\ge1$ として $e_p=\lceil C_efk^2\log_p a\rceil$ を取ると、$fk^2\log_p a\ge1$ の下で $e_p\le(C_e+1)fk^2\log_p a$ となる。最後の条件は天井関数の誤差1を吸収するために使った。
+である（$k\ge2$）。一因子での比較の仕組みも確認する。標数0の分裂体上の既約最高重み表現 $U$ を取り、最高重みベクトル $u$ と、$u$ に1、他の重み空間に0を与える双対ベクトル $u^*$ を選ぶ。整数形式 $\mathcal U_{\mathbb Z}$ は根作用素の割冪と対角作用素の二項多項式で生成される包絡代数の部分環である。$\Delta=\mathcal U_{\mathbb Z}\mathcal O u$、$\Delta'=\mathcal U_{\mathbb Z}\mathcal O u^*$、$\nabla=\{x\in U:\eta(x)\in\mathcal O\ \forall\eta\in\Delta'\}$ とする。
+
+Kostant の順序付き基底定理を入力とすると、整数形式は負根の割冪、対角の二項多項式、正根の割冪の順序積で張られる。正根作用は最高重みベクトルを消し、対角部分は整数値を取り、負根は重みを下げる。従って $u^*(\Delta)\subset\mathcal O$。双対作用では整数形式の反転（根作用素を負にし積の順序を逆にする写像）が整数形式を保つので、$\eta\in\Delta'$ は $\Delta$ に整数値を取る。これにより $\Delta\subset\nabla$。
+
+$U\otimes U^*=\operatorname{End}(U)$ 上の不変射影を $P_0$ とする。前講で使った跡による射影の式は $P_0(A)=(\operatorname{tr}A/\dim U)I$ である。$\Delta\otimes\Delta'$ が重みごとに分解され割冪を保つこと、および極値射影子の分母評価を入力とする。この表現の各重み成分の絶対値は $\lambda_1-\lambda_k$ 以下なので、前講の根ごとの二項係数の評価を用いると、$p^{w(\lambda)}P_0$ が $\Delta\otimes\Delta'$ を保つ（正根は $\binom k2$ 本、重み0での根の高さは $k-1$ 以下）。
+
+$u\otimes u^*$ の跡は $u^*(u)=1$ なので
+
+$
+\frac{p^{w(\lambda)}}{\dim U}I
+=p^{w(\lambda)}P_0(u\otimes u^*)
+\in\Delta\otimes\Delta'.
+$
+
+右辺の任意の元 $\sum_i u_i\otimes\eta_i$ は $x\in\nabla$ を $\sum_i\eta_i(x)u_i\in\Delta$ に送る。上式を適用してさらに整数 $\dim U$ を掛けると $p^{w(\lambda)}x\in\Delta$。従って $p^{w(\lambda)}\nabla\subset\Delta\subset\nabla$ を得る。この論証は引用した表現論の条件の下で成立し、実際の形式の格子がこの構成と一致することを別途要求する。$\lambda_1-\lambda_k+k-1\le a^2$、$a\ge1$ なら $w(\lambda)\le k^2\log_p a$。高々 $f$ 因子なら合計は $fk^2\log_p a$ 以下である。$C_e\ge1$ として $e_p=\lceil C_efk^2\log_p a\rceil$ を取ると、$fk^2\log_p a\ge1$ の下で $e_p\le(C_e+1)fk^2\log_p a$ となる。最後の条件は天井関数の誤差1を吸収するために使った。
 
 Z1 では固定版の $\Pi\le\max(x^{403},x^{C_c},K_0)$（$C_c,K_0$ は固定定数）を入力とする。$x>1$、$\delta=\varepsilon/4>0$ とすると $\log x=\int_1^x dt/t\le (2/\delta)(x^{\delta/2}-1)$ なので $\log x/x^\delta\to0$。従って $\max(403\log x,C_c\log x,\log K_0)\le x^\delta$ が十分大きい $x$ で成立し、指数を取ると Z1 の最後の条件になる。原資料の多項式上界を作るための節点・重みの存在はこの極限計算とは別である。
 
