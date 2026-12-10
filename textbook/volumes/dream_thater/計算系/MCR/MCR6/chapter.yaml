@@ -12,6 +12,7 @@ learning_objectives:
   - 生成器から一方向関数への帰着を証明し、HILLの一般存在定理の仮定と範囲を説明できる
 definitions:
   - { id: MCR6-DEF-01, name: "暗号学的擬似乱数生成器" }
+  - { id: MCR6-DEF-02, name: "一方向置換" }
 theorems:
   - { id: MCR6-THM-01, name: "決定的伸長の統計距離下界" }
   - { id: MCR6-THM-02, name: "一方向置換からの1ビット伸長" }
@@ -19,8 +20,8 @@ theorems:
   - { id: MCR6-THM-04, name: "擬似乱数生成器が含意する一方向性" }
   - { id: MCR6-THM-05, name: "HILLの定理" }
 canonical_examples: [固定末尾による識別, 決定的伸長の像, 一方向置換とhard-core bit, 3回の反復の中間世界]
-problem_patterns: [MCR6-A01, MCR6-A02, MCR6-A03, MCR6-A04, MCR6-B01, MCR6-B02, MCR6-B03, MCR6-B04, MCR6-C01]
+problem_patterns: [MCR6-A01, MCR6-A02, MCR6-A03, MCR6-A04, MCR6-B01, MCR6-B02, MCR6-B03, MCR6-B04, MCR6-B05, MCR6-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 4, exercises: 3, review: 1 }

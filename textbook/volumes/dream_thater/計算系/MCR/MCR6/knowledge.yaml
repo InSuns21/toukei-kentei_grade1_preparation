@@ -16,13 +16,19 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（決定的伸長の統計距離下界）"]
-    requires: [cryptography.pseudorandom-generator]
+    requires: [cryptography.statistical-distance]
+  - id: cryptography.one-way-permutation
+    name: "一方向置換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（一方向置換）"]
+    requires: [theoretical-computer-science.one-way-function]
   - id: cryptography.permutation-one-bit-stretch
     name: "一方向置換からの1ビット伸長"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（一方向置換からの1ビット伸長）"]
-    requires: [cryptography.pseudorandom-generator, cryptography.hard-core-bit, cryptography.bit-prediction-indistinguishability]
+    requires: [cryptography.pseudorandom-generator, cryptography.one-way-permutation, cryptography.hard-core-bit, cryptography.bit-prediction-indistinguishability]
   - id: cryptography.iterated-prg-stretch
     name: "反復による多項式伸長"
     kind: theorem
