@@ -36,7 +36,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$t_0=T/2$ とし、$b=g(t_0)$、$D=\nabla^b$ と置きます。各時刻の正規直交基底では $\mathrm{Ric}_{ij}=\sum_a\mathrm{Rm}_{aiaj}$（符号は既習の曲率規約）なので Cauchy–Schwarz の不等式から $|\mathrm{Ric}|^2\le n|\mathrm{Rm}|^2$ です。従って固定した非零接ベクトル $v$ について
+$t_0=T/2$ とし、$b=g(t_0)$、$D=\nabla^b$ と置きます。各時刻の正規直交基底では $\mathrm{Ric}_{ij}=\sum_a\mathrm{Rm}_{aiaj}$（符号は既習の曲率規約）なので [Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から $|\mathrm{Ric}|^2\le n|\mathrm{Rm}|^2$ です。従って固定した非零接ベクトル $v$ について
 
 $$
 -2\sqrt n K\le
