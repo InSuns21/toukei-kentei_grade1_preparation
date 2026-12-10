@@ -47,12 +47,12 @@ $$
 
 ### 証明の見取り図
 
-第一式は素イデアル分解の次数公式、第二式は元のノルムの素因数分解を使う。
+第一式は分岐指数・剰余次数の次数公式、第二式は元のノルムの素因数分解を使う。
 
 <!-- proof-start -->
 ### 証明
 
-[素イデアル分解の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity)により $\sum_{w\mid p}e_wf_w=D$。従って第一式は $\log p\sum_{w\mid p}e_wf_w/D=\log p$。
+[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity)により $\sum_{w\mid p}e_wf_w=D$。従って第一式は $\log p\sum_{w\mid p}e_wf_w/D=\log p$。
 
 まず $z\in O_L\setminus\{0\}$ とする。[Arakelov次数の基底独立性の証明で用いた指数公式](../RHP18/index.md#thm-rhp18-degree-independence)を階数1の格子 $zO_L\subset O_L$ に使うと $|O_L/zO_L|=|N_{L/\mathbb Q}(z)|$。[有限商の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length)により、局所で $z$ が局所素イデアルの生成元（一様化元）の $v_w(z)$ 乗と単元の積になるので局所商の長さは $v_w(z)$。剰余体の位数は $p_w^{f_w}$ だから
 
