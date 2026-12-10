@@ -1,16 +1,16 @@
 # HCP9 混合Hodge構造：重み・開曲線の具体例
 
-滑らかな射影曲線の一次コホモロジーは重さ1の純Hodge構造を持つ。しかし曲線から点を除くと、除いた点を一周する周期が加わる。例えば射影直線から $0,\infty$ を除いた $\mathbb C^\times$ の一次コホモロジーは有理1次元である。曲線の一次の型 $(1,0)$ と $(0,1)$ は共役で対をなすため、その重さ1の純Hodge構造は一次元にはなれない。どの重さを割り当てれば、穴の周りの周期と閉曲線の周期を一つの空間で扱えるだろうか。
+滑らかな射影曲線の一次コホモロジーは[純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#thm-hod1-15-kahler-pure-hodge)を持ち、その重さ（非零の型の添字和）は1である。しかし曲線から点を除くと、除いた点を一周する周期が加わる。例えば射影直線から $0,\infty$ を除いた $\mathbb C^\times$ の一次コホモロジーは有理1次元である。曲線の一次の型 $(1,0)$ と $(0,1)$ は共役で対をなすため、その重さ1の純Hodge構造は一次元にはなれない。どの重さを割り当てれば、穴の周りの周期と閉曲線の周期を一つの空間で扱えるだろうか。
 
 直接前提：[HCP1](../HCP1/index.md)、[ATOP19](../../../幾何系/ATOP/ATOP19/index.md)、[ATOP22](../../../幾何系/ATOP/ATOP22/index.md)、[ATOP28](../../../幾何系/ATOP/ATOP28/index.md)。
 
 ## 1. 重みを分けてから型を測る
 
-[純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge)では複素化 $V_{\mathbb C}=V\otimes_{\mathbb Q}\mathbb C$ を $V^{p,q}$ の直和に分け、非零成分はすべて $p+q=k$ を満たした。$k$ が重さである。[Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration)は $F^a=\bigoplus_{p\ge a}V^{p,k-p}$ という減少列である。
+[純Hodge構造](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-pure-hodge)では複素化 $V_{\mathbb C}=V\otimes_{\mathbb Q}\mathbb C$ を $V^{p,q}$ の直和に分け、非零成分はすべて $p+q=k$ を満たした。$k$ が重さである。複素共役は有理基底の係数の共役を取り、$\overline{V^{p,q}}=V^{q,p}$ を満たす。以下、$W_{k,\mathbb C}=W_kV\otimes_{\mathbb Q}\mathbb C$ と書き、上線は複素共役に用いる。[Hodgeフィルトレーション](../../../幾何系/HOD/HOD1-15/index.md#def-hod1-15-filtration)は $F^a=\bigoplus_{p\ge a}V^{p,k-p}$ という減少列である。
 
-複数の重さを同時に扱うため、有理部分空間の増加列 $W_k$ を導入する。$W_k$ は重さ $k$ 以下の情報を集めた空間である。$W_k/W_{k-1}$ という商を取れば、すでに測った低い重さを忘れて新しい層だけを観察できる。これを重みフィルトレーションと呼び、その商を次数付き部分 $\operatorname{Gr}^W_k V$ と書く。有限フィルトレーションとは十分小さい添字で零、十分大きい添字で全空間となる列をいう（減少列では逆向き）。
+複数の重さを同時に扱うため、有理部分空間の増加列 $W_k$ を導入する。$W_k$ は重さ $k$ 以下の情報を集めた空間である。$W_k/W_{k-1}$ という商を取れば、すでに測った低い重さを忘れて新しい層だけを観察できる。増加列 $W$ を重みフィルトレーションと呼び、その商を次数付き部分 $\operatorname{Gr}^W_k V$ と書く。添字 $k,a$ はともに整数で、$W_k\subseteq W_{k+1}$、$F^{a+1}\subseteq F^a$ である。有限フィルトレーションとは十分小さい添字で零、十分大きい添字で全空間となる列をいう（減少列では逆向き）。
 
-複素化した商の上でも $F$ を測りたい。まず $F^a$ と $W_{k,\mathbb C}$ の共通部分を取り、それを商へ射影する。したがってこの操作は元の空間全体で直接型分解することとは異なる。
+複素化した商の上でも $F$ を測りたい。商の複素化 $(\operatorname{Gr}^W_k V)_{\mathbb C}$ は $W_{k,\mathbb C}/W_{k-1,\mathbb C}$ と同一視する。まず $F^a$ と $W_{k,\mathbb C}$ の共通部分を取り、それを商へ射影する。商への射影では $W_{k-1,\mathbb C}$ の元を足しても同じ像になるので、分子に $W_{k-1,\mathbb C}$ を加えてから割る。したがってこの操作は元の空間全体で直接型分解することとは異なる。
 
 <a id="def-hcp9-mixed-hodge"></a>
 
@@ -25,14 +25,14 @@ $$
 > 上の誘導フィルトレーション
 >
 $$
-F^a\operatorname{Gr}^W_kV_{\mathbb C}
+F^a(\operatorname{Gr}^W_kV)_{\mathbb C}
 =\frac{(F^aV_{\mathbb C}\cap W_{k,\mathbb C})+W_{k-1,\mathbb C}}{W_{k-1,\mathbb C}}
 $$
 >
 > が重さ $k$ の純Hodge構造のHodgeフィルトレーションであるとき、$(V,W,F)$ を有理混合Hodge構造という。
 <!-- formal-statement-end -->
 
-商の複素化は $W_{k,\mathbb C}/W_{k-1,\mathbb C}$ と同一視している。[Hodgeフィルトレーションの反対条件と型の復元](../../../幾何系/HOD/HOD1-15/index.md#thm-hod1-15-opposite-filtration)により、各商 $G=\operatorname{Gr}^W_kV_{\mathbb C}$ で $G=F^aG\oplus\overline{F^{k-a+1}G}$ が全ての $a$ について成り立つかを確認すればよい。
+商の複素化は $W_{k,\mathbb C}/W_{k-1,\mathbb C}$ と同一視している。[Hodgeフィルトレーションの反対条件と型の復元](../../../幾何系/HOD/HOD1-15/index.md#thm-hod1-15-opposite-filtration)により、各商 $G=(\operatorname{Gr}^W_kV)_{\mathbb C}$ で $G=F^aG\oplus\overline{F^{k-a+1}G}$ が全ての $a$ について成り立つかを確認すればよい。
 
 <!-- definition-example-start: def-hcp9-mixed-hodge -->
 **定義の確認**。 $V=\mathbb Q e\oplus\mathbb Q f\oplus\mathbb Q t$ とし、$W_0=0,\ W_1=\mathbb Q e+\mathbb Q f,\ W_2=V$ とする。以後 $W_k=0$（$k\le0$）、$W_k=V$（$k\ge2$）とする。複素部分空間を
@@ -41,20 +41,20 @@ $$
 F^0=V_{\mathbb C},\qquad F^1=\mathbb C(e+if)+\mathbb C(t+e),\qquad F^2=0
 $$
 
-とし、$F^a=V_{\mathbb C}$（$a\le0$）、$F^a=0$（$a\ge2$）とする。いずれも有限で、$W$ は有理部分空間からなる。$F^1$ の元 $x(e+if)+y(t+e)$ が $W_{1,\mathbb C}$ に属するには $t$ の係数 $y=0$ が必要十分である。従って重さ1の商では $F^1=\mathbb C(e+if)$、共役は $\mathbb C(e-if)$ となる。二つのベクトルの係数を比較すると $e+if,e-if$ は独立であり、和は $W_{1,\mathbb C}$ 全体である。これが型 $(1,0),(0,1)$ の分解である。
+とし、$F^a=V_{\mathbb C}$（$a\le0$）、$F^a=0$（$a\ge2$）とする。いずれも有限で、$W$ は有理部分空間からなる。$F^1$ の元 $x(e+if)+y(t+e)$ が $W_{1,\mathbb C}$ に属するには $t$ の係数 $y=0$ が必要十分である。従って重さ1の商では $F^1=\mathbb C(e+if)$、共役は $\mathbb C(e-if)$ となる。独立性は基底 $e,f$ の係数で判定する。$\alpha(e+if)+\beta(e-if)=0$ なら $\alpha+\beta=0$、$i(\alpha-\beta)=0$ なので $\alpha=\beta=0$。二本の独立なベクトルは二次元の $W_{1,\mathbb C}$ 全体を張る。重さ1の反対条件では $a=1$ がこの直和に対応し、$a\le0$ または $a\ge2$ では一方が全体、他方が零である。これが型 $(1,0),(0,1)$ の分解である。
 
-重さ2の商では $e,f$ が零となり、$t+e$ は $\bar t=t+W_1$ に写る。$F^1=\mathbb C\bar t$、$F^2=0$ なので、唯一の型 $(1,1)$ が商全体を張る。$\bar t$ は有理元の像だからその複素直線は共役で保たれる。他の重さは零空間である。全ての商で純性を確認した。
+重さ2の商では $e,f$ が零となり、$t+e$ は商の有理基底 $t_{\mathrm{quo}}=t+W_1$ に写る（これは複素共役ではない）。$F^1=\mathbb Ct_{\mathrm{quo}}$、$F^2=0$ なので、唯一の型 $(1,1)$ が商全体を張る。重さ2の反対条件では $a\le1$ で $F^a$ が全体、$\overline{F^{3-a}}$ が零、$a\ge2$ でその逆になる。$t_{\mathrm{quo}}$ は有理元の像だからその複素直線は共役で保たれる。他の重さは零空間である。全ての商で純性を確認した。
 <!-- definition-example-end -->
 
 純構造は混合構造の特別な場合であり、重さ $k$ の純構造では $W_{k-1}=0,\ W_k=V$ とする。重さの層が二つあるとき、各層が純であることから元の空間が有理的な型付き直和になるとは限らない。
 
-この違いを数値で測るため、各重さの純構造の型別次元を $h^{p,q}=\dim_{\mathbb C}(\operatorname{Gr}^W_{p+q}V_{\mathbb C})^{p,q}$ と書く。重みの商の次元の和は $\dim_{\mathbb Q}V$ になる。実際、$\dim W_k/W_{k-1}=\dim W_k-\dim W_{k-1}$ を全ての $k$ で足せば中間項が相殺される。
+この違いを数値で測るため、各重さの純構造の型別次元を $h^{p,q}=\dim_{\mathbb C}((\operatorname{Gr}^W_{p+q}V)_{\mathbb C})^{p,q}$ と書く。重みの商の次元の和は $\dim_{\mathbb Q}V$ になる。実際、$\dim W_k/W_{k-1}=\dim W_k-\dim W_{k-1}$ を全ての $k$ で足せば中間項が相殺される。
 
 ## 2. 開曲線の穴を一周する写像
 
-$X$ を滑らかな連結複素射影曲線、$D=\{P_1,\ldots,P_r\}$ を相異なる点の非空有限集合、$U=X\setminus D$ とする。$X$ はコンパクトな向き付け可能閉曲面である。向きは正則座標 $z=x+iy$ の $dx\wedge dy$ で決める。種数 $g$ は閉曲面の取っ手の個数である。各点の小円周 $\gamma_i$ は正則座標で反時計回りに取る。穴を除いた曲面の境界向きとは逆であることに注意する。
+$X$ を滑らかな連結複素射影曲線、$D=\{P_1,\ldots,P_r\}$ を相異なる点の非空有限集合、$U=X\setminus D$ とする。$X$ はコンパクトな向き付け可能閉曲面である。向きは正則座標 $z=x+iy$ の $dx\wedge dy$ で決める。正則座標変換の導関数を $a+ib\ne0$ とすると実Jacobianの行列式は $a^2+b^2>0$ なので、この向きは座標によらない。種数 $g$ は閉曲面の取っ手の個数である。各点の小円周 $\gamma_i$ は正則座標で反時計回りに取る。穴を除いた曲面の境界向きとは逆であることに注意する。
 
-$H^1(U;\mathbb Q)$ の元は有理ホモロジー類への評価を与える。穴の周りでの値を一列に並べる写像を考える。
+[体係数の評価同型](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-field-duality)により、$H^1(U;\mathbb Q)$ の元 $v$ は有理一次ホモロジー類 $[\gamma]$ への線形な評価 $\langle v,[\gamma]\rangle$ を与える。包含 $j:U\hookrightarrow X$ の引き戻しを $j^*$、ホモロジーの誘導写像を $j_*$ と書く。穴の周りでの値を一列に並べる写像を考える。
 
 <a id="thm-hcp9-puncture-sequence"></a>
 
@@ -92,9 +92,9 @@ $$
 
 である。右辺は $\mathbb Z[\gamma_i]$ であり、接続写像は円板の相対類をその正向き境界へ送る。また $H_1(B_i,B_i\setminus\{P_i\})=0$ となる。実際 $H_1(B_i)=0$ で、穿孔円板と円板の $H_0$ の間の包含は両者が道連結なので同型だからである。
 
-したがって $H_2(X,U;\mathbb Z)\cong\mathbb Z^r,\ H_1(X,U;\mathbb Z)=0$ である。$H_2(X;\mathbb Z)=\mathbb Z[X]$ は正則座標の向きから定まる基本類で生成される。[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)に用いる基本類の局所規格化により、その各円板への相対像は正向き円板の生成元である。従って $[X]$ の相対像は $(1,\ldots,1)$ となる。閉曲面の $H_1$ は [胞体ホモロジーとの比較](../../../幾何系/ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で計算できる。頂点1個、辺 $2g$ 本、面1個の標準胞体分解では辺の両端が同一頂点であり、面の境界で各辺の正負の出現が相殺するため、両境界写像は零である。よって $H_1(X;\mathbb Z)=\mathbb Z^{2g}$ である。
+したがって $H_2(X,U;\mathbb Z)\cong\mathbb Z^r,\ H_1(X,U;\mathbb Z)=0$ である。[基本類の存在一意性](../../../幾何系/ATOP/ATOP34/index.md#thm-atop34-fundamental-class)を連結・コンパクト・境界なしで複素向きを持つ実二次元多様体 $X$ に適用する。$H_2(X;\mathbb Z)=\mathbb Z[X]$ は各点で指定された局所向きに制限される基本類 $[X]$ で生成される。この基本類は[Poincaré双対性](../../../幾何系/ATOP/ATOP36/index.md#thm-atop36-poincare-duality)でも用いたものと同じである。各 $P_i$ への制限は切除で得た直和の第 $i$ 成分への射影だから、その相対像の第 $i$ 成分は正向き円板の生成元である。従って $[X]$ の相対像は $(1,\ldots,1)$ となる。閉曲面の $H_1$ は [胞体ホモロジーとの比較](../../../幾何系/ATOP/ATOP22/index.md#thm-atop22-cellular-comparison) で計算できる。頂点1個、辺 $2g$ 本、面1個の標準胞体分解では辺の両端が同一頂点であり、面の境界で各辺の正負の出現が相殺するため、両境界写像は零である。よって $H_1(X;\mathbb Z)=\mathbb Z^{2g}$ である。
 
-大域的な対の長完全列の部分を抜き出し、有理化する。有理化は整数分母を払えるため完全性を保つ（例えば核に入る分数 $x/m$ は、ある非零整数倍 $nx$ が元の核に入るので、$nx$ の原像を $nm$ で割れば原像が得られる）。
+大域的な[対のホモロジー長完全列](../../../幾何系/ATOP/ATOP18/index.md#thm-atop18-long-exact)の部分を抜き出し、有理化する。有理化は整数分母を払えるため完全性を保つ（例えば核に入る分数 $x/m$ は、ある非零整数倍 $nx$ が元の核に入るので、$nx$ の原像を $nm$ で割れば原像が得られる）。
 
 $$
 \mathbb Q\xrightarrow{\Delta}\mathbb Q^r
@@ -120,10 +120,10 @@ $r=1$ なら穴の円周はホモロジーで零になり、周期の新しい�
 
 ## 3. 留数と重さ2
 
-穴の周期を微分形式でも測れる。正則座標 $z$ が $P_i$ で零になるとき、$a\,dz/z+\beta$（$\beta$ は円板全体で正則な1形式）の形の形式はその点で高々単純極を持つ。この種の形式を対数的1形式と呼び、$a$ を留数とする。$z=\epsilon e^{i\theta}$ と置けば $dz/z=i\,d\theta$ なので
+穴の周期を微分形式でも測れる。正則座標 $z$ が $P_i$ で零になるとき、$a\,dz/z+\beta$（$\beta$ は円板全体で正則な1形式）の形の形式はその点で高々単純極を持つ。この種の形式を対数的1形式と呼び、$a$ を留数とする。十分小さい $\epsilon>0$ を固定し、小円周を $z(\theta)=\epsilon e^{i\theta}$（$0\le\theta\le2\pi$）でパラメータ表示する。$dz$ はこの曲線上への1形式の引き戻し $z'(\theta)d\theta=i\epsilon e^{i\theta}d\theta$ となる。$z(\theta)\ne0$ なので $dz/z=i\,d\theta$ であり、
 
 $$
-\int_{\gamma_i}\frac{dz}{z}=2\pi i.
+\int_{\gamma_i}\frac{dz}{z}=\int_0^{2\pi}i\,d\theta=2\pi i.
 $$
 
 正則な $\beta$ は円板上に原始関数を持つため $\int_{\gamma_i}\beta=0$。従って $\int_{\gamma_i}(a\,dz/z+\beta)=2\pi i a$ となる。留数はこの周期で記述できるため座標の選択によらない。複素係数に拡張した小円周への評価写像は形式の留数そのものではなく $2\pi i$ 倍を測る。この規格化は以下の有理構造の扱いで重要である。
@@ -134,7 +134,7 @@ $$
 
 次数による減少フィルトレーションがHodgeフィルトレーションを与える。一次の重みフィルトレーションでは極を許さない複体から来る像が $W_1$ で、対数極を一つ許すと $W_2$ になる。$W_0=0$ である。
 
-比較同型でこの重みは有理構造に降り、$W_1$ 上のHodgeフィルトレーションは閉曲線のものと一致する。留数で得る重さ2の商は点の零次コホモロジーを $(-1)$ twistしたものの部分構造である。
+ここで複体自体の重みの添字は極の個数（0または1）であり、Deligneの定理ではコホモロジー次数1を加えた添字が $H^1$ の重み（1または2）になる。比較同型でこの重みは有理構造に降り、$W_1$ 上のHodgeフィルトレーションは閉曲線のものと一致する。留数で得る重さ2の商は点の零次コホモロジーを $(-1)$ twistしたものの部分構造である。[Tate twist](../HCP1/index.md#def-hcp1-tate-twist)の規約では $\mathbb Q(-1)$ は型 $(1,1)$ の有理直線であり、以下では小円周への評価で規格化した有理基底を用いる。
 
 ここで複体の比較・フィルトレーションの整合性は同定理の内容であり、位相完全列だけから従うわけではない。
 
@@ -142,7 +142,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（開曲線の混合Hodge構造の重み）**
-> 滑らかな連結複素射影曲線 $X$ と相異なる $r\ge1$ 個の点 $D$ に対し、$U=X\setminus D$ とする。$H^1(U;\mathbb Q)$ のDeligneの混合Hodge構造の非零となり得る重みは1と2であり、
+> 滑らかな連結複素射影曲線 $X$ と相異なる $r\ge1$ 個の点 $D$ に対し、$U=X\setminus D$、$j:U\hookrightarrow X$ とし、$\Sigma$ は成分の和、$g$ は $X$ の種数とする。$H^1(U;\mathbb Q)$ のDeligneの混合Hodge構造の非零となり得る重みは1と2であり、
 >
 $$
 \begin{gathered}
@@ -199,7 +199,7 @@ $$
 \omega_j=\frac{1}{2\pi i}\frac{dz}{z-a_j},\qquad 1\le j\le r-1.
 $$
 
-有限点 $a_i$ の小円周で、$i=j$ なら $\int_{\gamma_i}\omega_j=1$、$i\ne j$ なら円板で正則なので零である。無限遠点では $w=1/z$ と置くと
+有限点 $a_i$ の小円周で、$i=j$ なら $\int_{\gamma_i}\omega_j=1$、$i\ne j$ なら円板で正則なので零である。無限遠点では $w=1/z$ を局所座標とする。$w\ne0$ で $z=w^{-1}$ だから、連鎖律により $dz=-w^{-2}dw$、$z-a_j=(1-a_jw)/w$ である。従って
 
 $$
 \frac{dz}{z-a_j}
@@ -207,11 +207,11 @@ $$
 =-\frac{dw}{w}-\frac{a_j\,dw}{1-a_jw}.
 $$
 
-第二項は $w=0$ で正則なので $\int_{\gamma_\infty}\omega_j=-1$。従って $\rho([\omega_j])$ は第 $j$ 成分が1、最後が $-1$ のベクトルである。これらは $\ker\Sigma$ の有理基底である。周期完全列で $H^1(X)=0$ なので複素係数の小円周への評価写像も単射であり、各 $[\omega_j]$ は有理コホモロジー類の複素化である。この規格化を忘れて $dz/(z-a_j)$ 自体を同じ有理類だとみなすことはできない。
+第二項は $w=0$ で正則なので $\int_{\gamma_\infty}\omega_j=-1$。従って $\rho([\omega_j])$ は第 $j$ 成分が1、最後が $-1$ のベクトルである。これらは $\ker\Sigma$ の有理基底である。[開曲線の周期完全列](#thm-hcp9-puncture-sequence)で $H^1(X;\mathbb Q)=0$ なので複素係数の小円周への評価写像も単射であり、各 $[\omega_j]$ は有理コホモロジー類の複素化である。この規格化を忘れて $dz/(z-a_j)$ 自体を同じ有理類だとみなすことはできない。
 
 ### 楕円曲線から点を除く
 
-滑らかな射影楕円曲線 $E$ は種数1である。$r=1$ の場合は $\dim H^1(E\setminus D;\mathbb Q)=2$、重さ1の次元は2、重さ2は零である。$r=2$ の場合は全体が3次元となり、重さ1の次元2と重さ2の次元1が現れる。
+滑らかな射影楕円曲線 $E$ は種数1である。[開曲線の混合Hodge構造の重み](#thm-hcp9-open-curve-weights)に $g=1$ を代入し、全次元 $r+1$、重さ1の次元2、重さ2の次元 $r-1$、$F^1$ の次元 $r$ を得る。$r=1$ の場合は $\dim H^1(E\setminus D;\mathbb Q)=2$、重さ1の次元は2、重さ2は零である。$r=2$ の場合は全体が3次元となり、重さ1の次元2と重さ2の次元1が現れる。
 
 | 境界 | 全次元 | $\dim W_1$ | $\dim\operatorname{Gr}^W_2$ | $\dim F^1$ |
 | --- | ---: | ---: | ---: | ---: |
@@ -231,13 +231,13 @@ $$
 F^1_\lambda=\mathbb C(e+if)+\mathbb C(t+\lambda e)
 $$
 
-とする。他の $F^a$ は第1節のままとする。$t$ の係数を比較して $F^1_\lambda\cap W_{1,\mathbb C}=\mathbb C(e+if)$ が得られ、重さ2の商では $t+\lambda e$ の像が $\bar t$ となる。従って全ての $\lambda$ について第1節と同じ重さの純構造を持つ混合Hodge構造である。
+とする。他の $F^a$ は第1節のままとする。$t$ の係数を比較して $F^1_\lambda\cap W_{1,\mathbb C}=\mathbb C(e+if)$ が得られ、重さ2の商では $t+\lambda e$ の像が $t_{\mathrm{quo}}$ となる。従って全ての $\lambda$ について第1節と同じ重さの純構造を持つ混合Hodge構造である。
 
 <a id="prop-hcp9-splitting-model"></a>
 
 <!-- formal-statement-start -->
 > **命題（二層模型の有理分裂条件）**
-> 上記の有理空間 $V=\mathbb Qe+\mathbb Qf+\mathbb Qt$、$W_0=0,\ W_1=\mathbb Qe+\mathbb Qf,\ W_2=V$ と $F^1_\lambda$（$F^0=V_{\mathbb C}, F^2=0$）からなる混合Hodge構造で、商 $V/W_1$ への射影は混合Hodge構造の射として右逆を持つことと
+> 有理基底 $e,f,t$ を持つ空間 $V$、$W_0=0,\ W_1=\mathbb Qe+\mathbb Qf,\ W_2=V$ と、$\lambda\in\mathbb C$ に対する $F^1_\lambda=\mathbb C(e+if)+\mathbb C(t+\lambda e)$（$F^0=V_{\mathbb C}, F^2=0$、両列は外側で一定）からなる混合Hodge構造で、商 $V/W_1$ への射影は混合Hodge構造の射として右逆を持つことと
 >
 $$
 \lambda\in\mathbb Q+i\mathbb Q
@@ -249,7 +249,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-商の有理基底 $\bar t=t+W_1$ の持ち上げは $t+ae+bf$（$a,b\in\mathbb Q$）の形に限られる。重み2の商からの写像なので $W$ の保存は自動的である。商の $F^1$ は複素化全体なので、右逆が $F$ を保つための必要十分条件は
+商の有理基底 $t_{\mathrm{quo}}=t+W_1$ の持ち上げは $t+ae+bf$（$a,b\in\mathbb Q$）の形に限られる。重み2の商からの写像なので $W$ の保存は自動的である。商の $F^1$ は複素化全体なので、右逆が $F$ を保つための必要十分条件は
 
 $$
 t+ae+bf=c(e+if)+t+\lambda e
@@ -335,7 +335,7 @@ $U=\mathbb P^1\setminus\{3,\infty\}$ 上の $\omega=dz/(z-3)$ を考える。$3,
 <!-- solution-start -->
 ### 詳細解答
 
-$u=z-3$ では $\omega=du/u$ なので留数は1、周期は $2\pi i$ である。$w=1/z$ では
+$u=z-3$ では $\omega=du/u$ なので留数は1、周期は $2\pi i$ である。$w=1/z$ では $z=w^{-1}$、$dz=-w^{-2}dw$、$z-3=(1-3w)/w$ なので
 
 $$
 \omega=-\frac{dw}{w(1-3w)}
@@ -358,7 +358,7 @@ $V=\mathbb Q v,\ W_0=0,\ W_1=V$、$F^0=V_{\mathbb C},F^1=0$ とし、それぞ�
 <!-- solution-start -->
 ### 詳細解答
 
-唯一の非零商は重さ1の $V$ である。$a=1$ の反対条件は
+唯一の非零商は重さ1の $V$ である。[Hodgeフィルトレーションの反対条件](../../../幾何系/HOD/HOD1-15/index.md#thm-hod1-15-opposite-filtration)を重さ $k=1$ に適用した $a=1$ の条件は
 
 $$
 V_{\mathbb C}=F^1\oplus\overline{F^1}
@@ -398,12 +398,12 @@ $$
 
 - Level: B
 
-第5節の模型で $\lambda=1/3-2i$ と $\lambda=i\sqrt2$ のそれぞれについて商への射影の有理なHodge構造の右逆が存在するかを判定せよ。存在するとき $\bar t$ の像を求めよ。
+第5節の模型で $\lambda=1/3-2i$ と $\lambda=i\sqrt2$ のそれぞれについて商への射影の混合Hodge構造の射としての右逆が存在するかを判定せよ。存在するとき $t_{\mathrm{quo}}$ の像を求めよ。
 
 <!-- solution-start -->
 ### 詳細解答
 
-[二層模型の有理分裂条件](#prop-hcp9-splitting-model)の証明で、$\bar t$ の像 $t+ae+bf$ が $F^1_\lambda$ に属するには $\lambda=a+ib$、$a,b\in\mathbb Q$ が必要十分だった。第一の場合 $a=1/3,b=-2$ なので $t+e/3-2f$ が候補である。実際
+[二層模型の有理分裂条件](#prop-hcp9-splitting-model)の証明で、$t_{\mathrm{quo}}$ の像 $t+ae+bf$ が $F^1_\lambda$ に属するには $\lambda=a+ib$、$a,b\in\mathbb Q$ が必要十分だった。第一の場合 $a=1/3,b=-2$ なので $t+e/3-2f$ が候補である。実際
 
 $$
 t+e/3-2f=(t+(1/3-2i)e)+2i(e+if)
@@ -425,7 +425,7 @@ $$
 <!-- solution-start -->
 ### 詳細解答
 
-包含を $i:U_{r+1}\hookrightarrow U_r$ と書く。前からある穴の小円周を同じものに選べば、引き戻しの周期は元の周期を保つ。新しい穴の円周は $U_r$ ではその円板で埋められるので、$i^*$ で得た類の新しい穴の周期は零になる。すなわち $\rho_{r+1}i^*v=(\rho_r v,0)$。
+包含を $i:U_{r+1}\hookrightarrow U_r$、$j_s:U_s\hookrightarrow X$（$s=r,r+1$）と書く。$\rho_s$ は $s$ 個の穴への周期写像とする。前からある穴の小円周を同じものに選べば、[引き戻しの反変性と評価](../../../幾何系/ATOP/ATOP28/index.md#thm-atop28-pullback)により、$\langle i^*v,[\gamma]\rangle=\langle v,i_*[\gamma]\rangle$ なので引き戻しの周期は元の周期を保つ。新しい穴の円周は $U_r$ ではその円板で埋められるので、$i^*$ で得た類の新しい穴の周期は零になる。すなわち $\rho_{r+1}i^*v=(\rho_r v,0)$。
 
 $i^*v=0$ と仮定すると $\rho_r v=0$。 [開曲線の周期完全列](#thm-hcp9-puncture-sequence)より $v=j_r^*w$ となる $w\in H^1(X;\mathbb Q)$ がある。$j_r\circ i=j_{r+1}$ なので
 
