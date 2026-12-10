@@ -1,0 +1,25 @@
+id: MCR16
+title: "ハッシュの構成と応用"
+volume: foundations
+status: supplementary
+prerequisites: [MCR15]
+official_scope: []
+learning_objectives:
+  - スポンジ構成の吸収・搾出・容量と入力符号化を手計算できる
+  - 理想置換の容量一致確率を評価し安全性主張の範囲を区別できる
+  - SHA-256・SHA-3・SHAKEの規格構文とブロック数を説明できる
+  - Merkle 木の根と包含証明を計算し左右の順序を検査できる
+  - 包含証明の正当性と耐衝突性への帰着を証明できる
+definitions:
+  - { id: MCR16-DEF-01, name: "スポンジ構成" }
+  - { id: MCR16-DEF-02, name: "Merkle 木" }
+  - { id: MCR16-DEF-03, name: "Merkle 木の包含証明" }
+theorems:
+  - { id: MCR16-THM-01, name: "理想置換の容量一致界" }
+  - { id: MCR16-THM-02, name: "Merkle 包含証明の正当性と束縛性" }
+canonical_examples: [左循環移動スポンジ, 容量一致確率, SHA規格の公開入力, 四葉Merkle木]
+problem_patterns: [MCR16-A01, MCR16-A02, MCR16-A03, MCR16-A04, MCR16-B01, MCR16-B02, MCR16-B03, MCR16-B04, MCR16-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

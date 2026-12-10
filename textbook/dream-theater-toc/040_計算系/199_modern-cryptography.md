@@ -16,3 +16,4 @@
 13. [MCR13 ユニバーサルハッシュと認証](textbook/volumes/dream_thater/計算系/MCR/MCR13/index.md)
 14. [MCR14 メッセージ認証符号](textbook/volumes/dream_thater/計算系/MCR/MCR14/index.md)
 15. [MCR15 耐衝突ハッシュ](textbook/volumes/dream_thater/計算系/MCR/MCR15/index.md)
+16. [MCR16 ハッシュの構成と応用](textbook/volumes/dream_thater/計算系/MCR/MCR16/index.md)
