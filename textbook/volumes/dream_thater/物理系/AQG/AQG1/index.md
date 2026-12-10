@@ -10,7 +10,15 @@
 
 ## 1. 場を動かすことと、距離を決める場を動かすこと
 
-同じ計量 $g$ を使う二つの理論を比べます。計量は各接空間の[Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)で、座標基底 $\partial/\partial x^\mu$ における成分 $g_{\mu\nu}$ は対称で非退化です。$g^{\mu\nu}$ はその逆行列の成分で、$g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu$（Kroneckerのデルタ）を満たします。$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分、$x^0=t$、$d^4x=dx^0dx^1dx^2dx^3$ です。[Lorentz体積密度](../../GR/GR10/index.md#def-gr10-lorentz-density)により座標積分には $\sqrt{-\det g}\,d^4x$ を用います。実数値のスカラー場 $\phi$ の作用を、計量が既に指定された領域 $U$ 上で（$m\ge0$ は質量）
+同じ計量 $g$ を使う二つの理論を比べます。計量は各接空間の[Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)で、座標基底 $\partial/\partial x^\mu$ における成分 $g_{\mu\nu}$ は対称で非退化です。$g^{\mu\nu}$ はその逆行列の成分で、次の式を満たします。右辺はKroneckerのデルタです。
+
+$$
+g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu.
+$$
+
+$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分、$x^0=t$、$d^4x=dx^0dx^1dx^2dx^3$ です。
+
+[Lorentz体積密度](../../GR/GR10/index.md#def-gr10-lorentz-density)により座標積分には $\sqrt{-\det g}\,d^4x$ を用います。実数値のスカラー場 $\phi$ の作用を、計量が既に指定された領域 $U$ 上で（$m\ge0$ は質量）
 
 $$
 S_m[\phi;g]=-\frac12\int_U\sqrt{-\det g}
@@ -29,7 +37,9 @@ $$
 <!-- definition-example-start: def-aqg1-metric-role -->
 ### 例：同じ平坦な計量でも役割が違う
 
-$U$ を有界な開座標領域、$\eta=\operatorname{diag}(-1,1,1,1)$ とします。固定背景模型では、滑らかな $\phi$ に対して内部にコンパクトな台を持つ滑らかな $\chi$ を選び、$\phi_\epsilon=\phi+\epsilon\chi$ とします。台は場が非零となる点の集合の閉包です。$\delta F$ は座標を固定し、変分族 $F_\epsilon$ を実パラメータ $\epsilon$ で微分して $\epsilon=0$ で評価した量です。座標偏微分 $\partial_\mu$ とは異なります。全ての $\epsilon$ で $g_\epsilon=\eta$ なので、
+$U$ を有界な開座標領域、$\eta=\operatorname{diag}(-1,1,1,1)$ とします。固定背景模型では、滑らかな $\phi$ に対して内部にコンパクトな台を持つ滑らかな $\chi$ を選び、$\phi_\epsilon=\phi+\epsilon\chi$ とします。台は場が非零となる点の集合の閉包です。
+
+$\delta F$ は座標を固定し、変分族 $F_\epsilon$ を実パラメータ $\epsilon$ で微分して $\epsilon=0$ で評価した量です。座標偏微分 $\partial_\mu$ とは異なります。全ての $\epsilon$ で $g_\epsilon=\eta$ なので、
 
 $$
 \delta g=\left.\frac{d g_\epsilon}{d\epsilon}\right|_{\epsilon=0}=0
@@ -39,13 +49,17 @@ $$
 
 **定義の確認**：計量は全変分族で一定であり、他の場だけを動かすので、固定背景の条件を満たします。
 
-重力の変分問題では、同じ初期値 $\eta$ からでも、内部にコンパクトな台を持つ滑らかな対称テンソル $k$ を選び、$g_\epsilon=\eta+\epsilon k$ とできます。同じ座標基底で $k$ は対称行列なので $g_\epsilon$ も対称です。コンパクトな台上で行列の作用素ノルム（Euclidノルムに関するもの）$\|\eta^{-1}k\|$ は有界です。その上界を $C$、4次単位行列を $I$ とすると、$|\epsilon|C<1$ のもとで任意の座標列ベクトル $v$ に対し
+重力の変分問題では、同じ初期値 $\eta$ からでも、内部にコンパクトな台を持つ滑らかな対称テンソル $k$ を選び、$g_\epsilon=\eta+\epsilon k$ とできます。同じ座標基底で $k$ は対称行列なので $g_\epsilon$ も対称です。コンパクトな台上で行列の作用素ノルム（Euclidノルムに関するもの）$\|\eta^{-1}k\|$ は有界です。その上界を $C$、4次単位行列を $I$ とします。
+
+$|\epsilon|C<1$ のもとで任意の座標列ベクトル $v$ に対し
 
 $$
 \|(I+\epsilon\eta^{-1}k)v\|\ge (1-|\epsilon|C)\|v\|.
 $$
 
-従って $g_\epsilon=\eta(I+\epsilon\eta^{-1}k)$ は非退化です。$0$ から $\epsilon$ まで全てのパラメータで非退化なので、実対称行列の固有値の連続性により固有値は零を横切らず、$\eta$ と同じ符号数を保ちます。台の外では $g_\epsilon=\eta$ です。これで計量の変化が許容されることも確認できました。$\delta g=k$ は一般に零でなく、計量についても停留条件を課します。$\eta$ が力学変数の一つの値であることと、$\eta$ を外部データとして凍結することは別です。
+従って $g_\epsilon=\eta(I+\epsilon\eta^{-1}k)$ は非退化です。$0$ から $\epsilon$ まで全てのパラメータで非退化なので、実対称行列の固有値の連続性により固有値は零を横切らず、$\eta$ と同じ符号数を保ちます。台の外では $g_\epsilon=\eta$ です。
+
+これで計量の変化が許容されることも確認できました。$\delta g=k$ は一般に零でなく、計量についても停留条件を課します。$\eta$ が力学変数の一つの値であることと、$\eta$ を外部データとして凍結することは別です。
 <!-- definition-example-end -->
 
 固定背景の作用では、$\delta\phi=\chi$ として
@@ -83,7 +97,11 @@ S_{\mathrm{tot}}^{\mathrm{bulk}}=S_{\mathrm{EH}}[g]+S_m[\phi;g],
 S_{\mathrm{EH}}[g]=\frac{1}{16\pi G_N}\int_U R_g\sqrt{-\det g}\,d^4x.
 $$
 
-上付き $\mathrm{bulk}$ は領域内部の作用を指し、境界作用が必要な変分問題でも内部コンパクト台変分には寄与しません。以下ではこの内部作用を $S_{\mathrm{tot}}$ と略記します。$R_g$ は[スカラー曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)です。境界がある場合もここでは内部に台を持つ変分だけを考えます。[Einstein–Hilbert作用の計量変分](../../GR/GR10/index.md#thm-gr10-eh-variation)を逆計量に適用します。独立な変分を共変計量から逆計量に切り替えるときは、[計量と逆計量の変分](../../GR/GR10/index.md#prop-gr10-inverse-identity)に従い $g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu$ を $\epsilon$ で微分します。
+上付き $\mathrm{bulk}$ は領域内部の作用を指し、境界作用が必要な変分問題でも内部コンパクト台変分には寄与しません。以下ではこの内部作用を $S_{\mathrm{tot}}$ と略記します。
+
+$R_g$ は[スカラー曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)です。境界がある場合もここでは内部に台を持つ変分だけを考えます。[Einstein–Hilbert作用の計量変分](../../GR/GR10/index.md#thm-gr10-eh-variation)を逆計量に適用します。
+
+独立な変分を共変計量から逆計量に切り替えるときは、[計量と逆計量の変分](../../GR/GR10/index.md#prop-gr10-inverse-identity)に従い $g_{\mu\alpha}g^{\alpha\nu}=\delta_\mu^\nu$ を $\epsilon$ で微分します。
 
 $$
 \delta g^{\mu\nu}=-g^{\mu\alpha}g^{\nu\beta}\delta g_{\alpha\beta}.
@@ -116,7 +134,9 @@ $$
 \delta g^{\mu\nu}\,d^4x.
 $$
 
-従って括弧内が $T_{\mu\nu}$ です。例えば点 $p$ において $\partial_\mu\phi=0$、$m>0$、$\phi(p)\ne0$ なら、物質作用の計量変分から $T_{\mu\nu}(p)=-m^2\phi(p)^2g_{\mu\nu}(p)/2$ となります。これは非零なので、平坦計量の $G_{\mu\nu}=0$ とは両立しません。固定背景で物質場を扱う近似では、この応答を力学方程式に含めていないのです。
+従って括弧内が $T_{\mu\nu}$ です。
+
+例えば点 $p$ において $\partial_\mu\phi=0$、$m>0$、$\phi(p)\ne0$ なら、物質作用の計量変分から $T_{\mu\nu}(p)=-m^2\phi(p)^2g_{\mu\nu}(p)/2$ となります。これは非零なので、平坦計量の $G_{\mu\nu}=0$ とは両立しません。固定背景で物質場を扱う近似では、この応答を力学方程式に含めていないのです。
 
 ## 2. 背景からのずれを量子化する準備
 
@@ -135,7 +155,9 @@ g_{\mu\nu}=\eta_{\mu\nu}+\kappa h_{\mu\nu},\qquad
 [\kappa]=-1,\quad [h_{\mu\nu}]=1
 $$
 
-と書きます。$h$ は対称なテンソル場です。無次元の成分 $\kappa h$ が十分小さい範囲での場の次数の展開です。微分された場も場の因子一つとして数えますが、成分が小さいことだけでは微分の大きさは制御されません。ここでの $\kappa$ はGR12でEinstein方程式の係数に使った記号とは異なり、$\kappa^2/4=8\pi G_N$ です。これは座標・[ゲージ同値性](../../GR/GR21/index.md#def-gr21-gauge-equivalence)に関わる座標表示であり、$h$ の各成分を独立な物理観測量とする宣言ではありません。
+と書きます。$h$ は対称なテンソル場です。無次元の成分 $\kappa h$ が十分小さい範囲での場の次数の展開です。微分された場も場の因子一つとして数えますが、成分が小さいことだけでは微分の大きさは制御されません。ここでの $\kappa$ はGR12でEinstein方程式の係数に使った記号とは異なり、$\kappa^2/4=8\pi G_N$ です。
+
+これは座標・[ゲージ同値性](../../GR/GR21/index.md#def-gr21-gauge-equivalence)に関わる座標表示であり、$h$ の各成分を独立な物理観測量とする宣言ではありません。
 
 ## 3. 自己相互作用の質量次元
 
@@ -206,7 +228,24 @@ $$
 
 具体的に二次項は $(\partial h)^2$、三次項は $\kappa h(\partial h)^2$、四次項は $\kappa^2 h^2(\partial h)^2$ という次数を持ちます。
 
-二次項の規格化を別に検算します。[線形化Einsteinテンソル](../../GR/GR21/index.md#prop-gr21-linear-einstein)を、空間添字 $i,j=1,2,3$ として $h_{0\mu}=0$、空間の跡 $\sum_i h_{ii}=0$、発散 $\sum_i\partial_i h_{ij}=0$ を満たす $h$ に適用します。背景の波動演算子を $\Box=\eta^{\mu\nu}\partial_\mu\partial_\nu$ とし、$\partial^\mu=\eta^{\mu\nu}\partial_\nu$ と書きます。GR21の計量摂動はここでは $\kappa h_{\mu\nu}$ に対応します。時間成分が零なので $\eta^{\mu\nu}h_{\mu\nu}=0$、$\partial_\mu h^\mu{}_\nu=0$ となり、一次式の跡と発散の微分項は全て零です。従って残る一次項は
+二次項の規格化を別に検算します。[線形化Einsteinテンソル](../../GR/GR21/index.md#prop-gr21-linear-einstein)を、空間添字 $i,j=1,2,3$ として次の時間成分・空間の跡・発散の条件を満たす $h$ に適用します。
+
+$$
+h_{0\mu}=0,\qquad
+\sum_i h_{ii}=0,\qquad
+\sum_i\partial_i h_{ij}=0.
+$$
+
+背景の波動演算子を $\Box=\eta^{\mu\nu}\partial_\mu\partial_\nu$ とし、$\partial^\mu=\eta^{\mu\nu}\partial_\nu$ と書きます。GR21の計量摂動はここでは $\kappa h_{\mu\nu}$ に対応します。
+
+時間成分が零なので、4次元の跡と発散も
+
+$$
+\eta^{\mu\nu}h_{\mu\nu}=0,\qquad
+\partial_\mu h^\mu{}_\nu=0
+$$
+
+となり、一次式の跡と発散の微分項は全て零です。従って残る一次項は
 
 $$
 G^{(1)}_{ij}=-\frac{\kappa}{2}\Box h_{ij}.
@@ -285,7 +324,9 @@ $$
 を得ます。この評価は全てのループ運動量を一様に大きくし、全内部運動量も同じ尺度で増える領域の数え上げです。部分図の運動量だけが大きくなる領域には別の評価が必要です。
 <!-- proof-end -->
 
-例えば三次頂点二つを内線二本で結ぶ一ループ二点図なら、$V=2,I=2,L=1$ で $D=4-4+4=4$ です。頂点を二つ、内線を三本持つ二ループの真空図なら $L=2$ で $D=8-6+4=6$ となります。各頂点の三本の線が全て内部で結ばれるので外線はありません。
+例えば三次頂点二つを内線二本で結ぶ一ループ二点図なら、$V=2,I=2,L=1$ で $D=4-4+4=4$ です。
+
+頂点を二つ、内線を三本持つ二ループの真空図なら $L=2$ で $D=8-6+4=6$ となります。各頂点の三本の線が全て内部で結ばれるので外線はありません。
 
 ## 5. 発散次数の増加と有効場の理論
 
@@ -407,7 +448,9 @@ $$
 <!-- solution-start -->
 #### 詳細解答
 
-[Einstein作用の摂動次数](#prop-aqg1-vertex-scaling)に $n=5$ を代入すると $\kappa^3h^3(\partial h)^2$ の形になります。結合の次元は $-3$、微分数は2です。三つの微分されていない場の次元は3、二つの $\partial h$ の次元は $2+2=4$ なので、密度全体は $-3+3+4=4$ です。$d^4x$ の次元 $-4$ で無次元になります。
+[Einstein作用の摂動次数](#prop-aqg1-vertex-scaling)に $n=5$ を代入すると $\kappa^3h^3(\partial h)^2$ の形になります。
+
+結合の次元は $-3$、微分数は2です。三つの微分されていない場の次元は3、二つの $\partial h$ の次元は $2+2=4$ なので、密度全体は $-3+3+4=4$ です。$d^4x$ の次元 $-4$ で無次元になります。
 <!-- solution-end -->
 
 ### 演習 AQG1-A4：エネルギー比
