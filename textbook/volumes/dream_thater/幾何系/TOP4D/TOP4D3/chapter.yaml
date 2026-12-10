@@ -2,7 +2,7 @@ id: TOP4D3
 title: "spinと交叉形式・w2・Kirby–Siebenmann不変量の区別"
 volume: foundations
 status: supplementary
-prerequisites: [TOP4D2, GBG29]
+prerequisites: [TOP4D2, GBG29, CYG1-05, CYC10]
 official_scope: []
 learning_objectives:
   - Wu公式の次数2の形を用いて自己交叉の偶奇と第二Stiefel–Whitney類の評価を結び付ける
