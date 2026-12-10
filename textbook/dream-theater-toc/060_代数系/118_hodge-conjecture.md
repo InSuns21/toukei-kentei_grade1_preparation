@@ -10,3 +10,4 @@
 7. [HCP7 中間Jacobian・Abel–Jacobi写像と積分の周期](textbook/volumes/dream_thater/代数系/HCP/HCP7/index.md)
 8. [HCP8 Griffiths群・通常関数・有理同値より弱い不変量](textbook/volumes/dream_thater/代数系/HCP/HCP8/index.md)
 9. [HCP9 混合Hodge構造：重み・開曲線の具体例](textbook/volumes/dream_thater/代数系/HCP/HCP9/index.md)
+10. [HCP10 Hodge構造の変動・Hodge locus・Cattani–Deligne–Kaplanの適用境界](textbook/volumes/dream_thater/代数系/HCP/HCP10/index.md)
