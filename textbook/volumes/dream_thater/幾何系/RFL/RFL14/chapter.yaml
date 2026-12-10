@@ -1,0 +1,23 @@
+id: RFL14
+title: "Hamiltonコンパクト性定理：時空間極限と単射半径"
+volume: foundations
+status: supplementary
+prerequisites: [RFL12, RFL13, RCG7, RCG8]
+official_scope: []
+learning_objectives:
+  - 基点付き滑らかな時空間収束で時間に依存しない比較写像の役割を説明できる
+  - Shi 評価と幾何的コンパクト性から Hamilton のコンパクト性定理を証明できる
+  - 固定接続による導関数評価と対角抽出で極限の方程式と完備性を確認できる
+  - 単射半径の尺度変換を用いて特異点の非平坦な古代解または永遠解を抽出できる
+  - 丸球面の拡大と平坦トーラスの崩壊を計算できる
+definitions:
+  - { id: RFL14-DEF-01, name: "基点付き滑らかな時空間収束" }
+theorems:
+  - { id: RFL14-THM-01, name: "Hamilton のコンパクト性定理" }
+  - { id: RFL14-COR-01, name: "非崩壊条件付きの特異点拡大極限" }
+canonical_examples: [Euclid 空間の静止フロー, 縮小丸球面, 平坦トーラスの崩壊]
+problem_patterns: [RFL14-A01, RFL14-A02, RFL14-A03, RFL14-A04, RFL14-B01, RFL14-B02, RFL14-B03, RFL14-B04, RFL14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

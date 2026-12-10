@@ -17,6 +17,6 @@ chapters:
   - { id: RFL11, path: textbook/volumes/dream_thater/幾何系/RFL/RFL11, status: completed, title: "Shi導関数評価 I：局所化とBernstein法" }
   - { id: RFL12, path: textbook/volumes/dream_thater/幾何系/RFL/RFL12, status: completed, title: "Shi導関数評価 II：高階帰納・完全性" }
   - { id: RFL13, path: textbook/volumes/dream_thater/幾何系/RFL/RFL13, status: completed, title: "延長条件と有限時間特異点・point picking" }
-  - { id: RFL14, path: textbook/volumes/dream_thater/幾何系/RFL/RFL14, status: planned, title: "Hamiltonコンパクト性定理：時空間極限と単射半径" }
+  - { id: RFL14, path: textbook/volumes/dream_thater/幾何系/RFL/RFL14, status: completed, title: "Hamiltonコンパクト性定理：時空間極限と単射半径" }
   - { id: RFL15, path: textbook/volumes/dream_thater/幾何系/RFL/RFL15, status: planned, title: "Ricci soliton・自己相似解・丸い球と円柱" }
   - { id: RFL16, path: textbook/volumes/dream_thater/幾何系/RFL/RFL16, status: planned, title: "Hamilton Harnack評価の主張・非負曲率・ancient解への接続" }
