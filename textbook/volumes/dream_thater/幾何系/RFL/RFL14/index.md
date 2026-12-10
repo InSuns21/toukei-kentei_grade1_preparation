@@ -99,7 +99,7 @@ $$
 
 **段階2：全時刻で正定値性を一様に守る。**
 
-コンパクト区間 $[a,b_1]\subset I$（$a\le0\le b_1$）を任意に固定します。$a'<a$ で $[a',b_1]\subset I$ を取ります。$K=K_{[a',b_1]}$、$c=2\sqrt n K$ とします。正規直交基底で Ricci 成分は曲率成分の縮約なので、Cauchy–Schwarz 不等式から
+コンパクト区間 $[a,b_1]\subset I$（$a\le0\le b_1$）を任意に固定します。$a'<a$ で $[a',b_1]\subset I$ を取ります。$K=K_{[a',b_1]}$、$c=2\sqrt n K$ とします。正規直交基底で Ricci 成分は曲率成分の縮約なので、[Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 |\mathrm{Ric}|^2
