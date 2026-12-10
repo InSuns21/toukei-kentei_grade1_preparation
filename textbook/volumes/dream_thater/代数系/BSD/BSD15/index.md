@@ -93,7 +93,7 @@ $$
 実際 $g(h(t))=\eta(h)g(t)$ より $\eta(gh)=\eta(g)\eta(h)$ です。
 <!-- proof-end -->
 
-この等式は有限位数点の各段でも成立し、$\ell$ 倍写像と両立します。従って [Tate加群のGalois表現](../BSD8/index.md#def-bsd8-galois-representation) を用いると、$\mathbb Q_\ell$ 上のTate加群の表現を $\eta$ 倍すれば捻りの表現が得られます。双対表現でも $\eta^{-1}=\eta$ なので同じ符号が掛かります。
+この等式は有限位数点の各段でも成立し、$\ell$ 倍写像と両立します。従って [Tate加群のGalois表現](../BSD8/index.md#def-bsd8-galois-representation) を用いると、$\mathbb Q_\ell$ 上のTate加群の表現を $\eta$ 倍すれば捻りの表現が得られます。[双対表現](../../LREP/LREP4/index.md#def-lrep4-dual) の作用は係数体を $\mathbb Q_\ell$ としても逆行列の転置で与えられます。従って $\eta^{-1}=\eta$ なので双対上にも同じ符号が掛かります。
 
 ### 1.2 素数の分解を符号にする
 
@@ -150,7 +150,7 @@ $$
 
 $\Phi_v$ は惰性群を正規化するので固定部分空間を保ち、持ち上げの選択はそこでの作用を変えません。零次元の行列式は1とします。この多項式が $\ell$ に依存せず整数係数を持ち、還元型によるEC10の定義と一致することは上記文献から引用します。
 
-良い還元では [良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) の算術的Frobenius行列を $M$ とすると、双対上の幾何的Frobeniusは $(M^{-1})^{-{\mathsf T}}=M^{\mathsf T}$ です。転置で特性多項式は変わりません。従って
+良い還元では [良還元Frobenius行列の特性多項式](../BSD8/index.md#thm-bsd8-frobenius-matrix) の算術的Frobenius行列を $M$ とすると、双対上の幾何的Frobeniusは $(M^{-1})^{-{\mathsf T}}=M^{\mathsf T}$ です。転置で行列式 $\det(1-TM)$ は変わりません。従って
 
 $$
 P_v(T)=1-a_vT+q_vT^2.
@@ -487,7 +487,7 @@ $$
 L'(E/K,s)=L_+'(s)L_d(s)+L_+(s)L_d'(s).
 $$
 
-[捻りの符号の公式](#thm-bsd15-twist-sign) により $w_d=-w$ です。
+[互いに素な二次捻りの導手と符号](#thm-bsd15-twist-sign) により $w_d=-w$ です。
 
 
 [中心の次数・符号・先頭係数](../BSD11/index.md#thm-bsd11-order-leading) により負の符号の因子の中心値は零です。$w=1$ では $L_d(1)=0$ なので第一項が消え、$w=-1$ では $L_+(1)=0$ なので第二項が消えます。どちらも残る積が非零となる条件は二因子がともに非零となることです。
@@ -712,7 +712,7 @@ $$
 L(E/K,1+u)=ac u+(ae+bc)u^2+O(u^3).
 $$
 
-従って $L'(E/K,1)=ac$、$L''(E/K,1)=2(ae+bc)$ です。[中心導関数の公式](#thm-bsd15-central-derivative) により、完成一次微分は
+従って $L'(E/K,1)=ac$、$L''(E/K,1)=2(ae+bc)$ です。[二次体上の中心導関数と零点の位数](#thm-bsd15-central-derivative) により、完成一次微分は
 
 $$
 \Lambda'(E/K,1)=\frac{259}{4\pi^2}ac.
@@ -768,7 +768,7 @@ $K=\mathbb Q(\sqrt{-7})$、$E/\mathbb Q$ の導手を $N$ とし、そのすべ�
 <!-- solution-start -->
 ### 詳細解答
 
-1. 各導手素因数で文字値が1なので [二次体の分解文字](#def-bsd15-splitting-character) の定義によりすべて分裂します。従って [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たします。$\chi_D(N)=1$ と $\chi_D(-1)=-1$ より $\chi_D(-N)=-1$ なので [捻りの符号公式](#thm-bsd15-twist-sign) により $w_d=-1$ です。
+1. 各導手素因数で文字値が1なので [二次体の分解文字](#def-bsd15-splitting-character) の定義によりすべて分裂します。従って [Heegner仮定](../BSD13/index.md#def-bsd13-heegner) を満たします。$\chi_D(N)=1$ と $\chi_D(-1)=-1$ より $\chi_D(-N)=-1$ なので [互いに素な二次捻りの導手と符号](#thm-bsd15-twist-sign) により $w_d=-1$ です。
 
 2. $u=s-1$ とすると非零の数 $a,b$ が存在して
 
@@ -785,7 +785,7 @@ $$
 (A+O(u))(Bu+O(u^2))=ABu+O(u^2).
 $$
 
-よって位数1、一次微分 $AB$ は非零です。[中心導関数の公式](#thm-bsd15-central-derivative) により
+よって位数1、一次微分 $AB$ は非零です。[二次体上の中心導関数と零点の位数](#thm-bsd15-central-derivative) により
 
 $$
 \Lambda'(E/K,1)=\frac{7N}{4\pi^2}AB\ne0.
