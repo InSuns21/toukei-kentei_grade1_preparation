@@ -32,7 +32,7 @@ $$
 w_D=\chi_D(-N)w_E=-w_E
 $$
 
-です。実際 $\chi_D(-1)=-1$ かつ各 $p\mid N$ で $\chi_D(p)=1$ ですから $\chi_D(N)=1$ となります。したがって一方の符号は正、もう一方は負です。しかし正の符号で中心値が非零とは限らず、負の符号で一次微分が非零とも限りません。そこで符号が許す最小の零点の位数を実現する捻りの存在を、解析的な入力として使います。
+です。実際 $\chi_D(-1)=-1$ かつ各 $p\mid N$ で $\chi_D(p)=1$ ですから $\chi_D(N)=1$ となります。したがって一方の符号は正、もう一方は負です。しかし正の符号で中心値が非零とは限らず、負の符号で一次微分が非零とも限りません。そこで符号が許す最小の零点の位数を実現する捻りの存在を、解析的な入力として使います。有理数体上の楕円曲線はモジュラー性により対応する重さ2の正規化newformを持ちます（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。次の引用定理はこのモジュラー性を仮定しています。
 
 <a id="thm-bsd19-twist-nonvanishing"></a>
 
@@ -163,7 +163,7 @@ $$
 =\left(\frac XD\right)^3+A\frac XD+B.
 $$
 
-$D\ne0$ なので逆変換は $(x,y)\mapsto(Dx,D\sqrt D\,y)$ です。共役は $\sqrt D$ の符号だけを反転させます。短いWeierstrass形で [点の逆元](../../EC/EC2/index.md#def-ec2-inverse) は $(x,-y)$ なので、共役と写像のずれが群での反転に対応します。$R\in E^{(D)}(\mathbb Q)$ なら $\iota\psi_D(R)=-\psi_D(R)$ です。逆に反固定点 $P$ に対し $R=\psi_D^{-1}(P)$ と置けば
+$D\ne0$ なので逆変換は $(x,y)\mapsto(Dx,D\sqrt D\,y)$ です。座標が有理数のとき、共役は座標を固定し、$\sqrt D$ の符号を反転させます。一般の $K$ 座標に対しては座標にも共役を作用させます。短いWeierstrass形で [点の逆元](../../EC/EC2/index.md#def-ec2-inverse) は $(x,-y)$ なので、共役と写像のずれが群での反転に対応します。$R\in E^{(D)}(\mathbb Q)$ なら $\iota\psi_D(R)=-\psi_D(R)$ です。逆に反固定点 $P$ に対し $R=\psi_D^{-1}(P)$ と置けば
 
 $$
 \psi_D(\iota R)=-\iota\psi_D(R)=-\iota P=P=\psi_D(R).
@@ -263,7 +263,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。$m=\deg u$ とすると[双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) により、双対同種写像 $\widehat u$ との合成は $[m]$ です。[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$ で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。従って導手、解析的階数、関数等式の符号は共通です。
+モジュラー性により $E$ は重さ2の正規化newformに対応します（[解析接続と関数等式](../../EC/EC10/index.md#thm-ec10-modularity-consequences)）。[newformに対応する最適商](../BSD12/index.md#thm-bsd12-optimal-quotient) により最適曲線 $E_0$ と有理数体上の同種写像 $u:E_0\to E$ を取れます。同種写像は有限核を持つ全射群準同型です。$m=\deg u$ とすると [双対同種写像の合成と次数](../../EC/EC4/index.md#thm-ec4-dual-degree) により、双対同種写像 $\widehat u$ との合成は $[m]$ です。[Tate加群](../BSD8/index.md#def-bsd8-tate-module) を $\mathbb Q_\ell$（$\ell$ は各局所Euler因子の剰余標数と異なる素数）で有理係数化すると $m$ は可逆なので、$u$ の逆は $\widehat u/m$ になります。両写像はGalois作用と可換ですから、双対表現の惰性不変部分とそのFrobenius作用も同型になり、[二次体上のHasse–Weil L関数](../BSD15/index.md#def-bsd15-base-l) の局所多項式が一致します。従ってEuler積とその解析接続でL関数が一致します。従って導手、解析的階数、関数等式の符号は共通です。
 
 [補助二次捻りによる単純零点](#prop-bsd19-complementary-twist) を $E_0$ に適用し、奇負基本判別式 $D<-4$ の $K$ を得ます。$L'(E_0/K,1)\ne0$ です。$E_0$ は最適曲線、$K$ は奇負基本判別式とHeegner仮定を満たします。最大整環（環類の導手1）に対応するCM点 $x_1$ と、無限遠カスプを原点へ送る最適写像 $\phi_0$ を使います。[Heegner点とそのトレース](../BSD14/index.md#def-bsd14-heegner-trace) により $H_1$ を環類体として
 
@@ -281,7 +281,7 @@ P_K=\sum_{\sigma}\sigma u(\phi_0(x_1))
 =u\left(\sum_{\sigma}\sigma\phi_0(x_1)\right)=u(P_0)
 $$
 
-です（和は上と同じGalois群上）。実際 $u$ は群準同型で有理数体上定義されているため、各共役との交換と和の保存が成立します。もし $nP_K=O$ なら $nP_0\in\ker u$。核が有限でその位数を $m$ とすれば $mnP_0=O$ となり矛盾します。従って $P_K$ も無限位数です。
+です（和は上と同じGalois群上）。実際 $u$ は群準同型で有理数体上定義されているため、各共役との交換と和の保存が成立します。もし正整数 $n$ で $nP_K=O$ なら $nP_0\in\ker u$ です。核の位数を $k$ とすれば $knP_0=O$ となり、$kn>0$ なので無限位数性に矛盾します。従って $P_K$ も無限位数です。
 
 ここで [Kolyvaginの階数一・有限性定理](../BSD18/index.md#thm-bsd18-kolyvagin) を $E,K,P_K$ に適用すると
 
