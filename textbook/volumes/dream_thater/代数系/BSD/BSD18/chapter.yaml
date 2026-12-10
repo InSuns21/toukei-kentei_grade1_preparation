@@ -1,0 +1,29 @@
+id: BSD18
+title: "Euler系の関係式・Selmer階数制御・有限性への論理"
+volume: foundations
+status: supplementary
+prerequisites: [BSD17, BSD10]
+official_scope: []
+learning_objectives:
+  - 導手間関係から派生点の不変性と局所比較の役割を説明する
+  - 局所直交性による単一素点の検出を証明する
+  - 有限係数Selmer完全列から階数と有限位数部分の次元を分離する
+  - Kolyvaginの一段版と全素数版の仮定および結論を区別する
+  - 指数の付値による上界と一様な長さ評価から素数成分の有限性を導く
+definitions: []
+theorems:
+  - { id: BSD18-THM-01, name: "単一素点の直交制約" }
+  - { id: BSD18-THM-02, name: "有限Selmer次元による階数制御" }
+  - { id: BSD18-THM-03, name: "Kolyvaginの一段Selmer制御：引用" }
+  - { id: BSD18-THM-04, name: "Kolyvaginの階数一・有限性定理：引用" }
+  - { id: BSD18-THM-05, name: "Heegner点指数による素数成分の上界：引用" }
+  - { id: BSD18-THM-06, name: "Selmer長さから素数成分への移行" }
+canonical_examples:
+  - "有限体上の局所直交制約"
+  - "Heegner点指数45の付値評価"
+  - "有限段の位数と一様有界性の区別"
+problem_patterns: [BSD18-A1, BSD18-A2, BSD18-A3, BSD18-A4, BSD18-B1, BSD18-B2, BSD18-B3, BSD18-B4, BSD18-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
