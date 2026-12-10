@@ -20,8 +20,8 @@ theorems:
   - { id: RHP16-LEM-05, name: "関係式移送による比例" }
   - { id: RHP16-THM-06, name: "条件付きBesselId" }
 canonical_examples: ["有限群のBessel周期", "有限群のPoincaré級数", "二段の共通核", "鎖の係数会計", "非零対からの比例"]
-problem_patterns: [RHP16-A1, RHP16-A2, RHP16-A3, RHP16-A4, RHP16-B1, RHP16-B2, RHP16-B3, RHP16-C1]
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+problem_patterns: [RHP16-A1, RHP16-A2, RHP16-A3, RHP16-A4, RHP16-B1, RHP16-B2, RHP16-B3, RHP16-B4, RHP16-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 7, exercises: 5, review: 3 }
 past_exam_alignment: []
 integrated_exam_problems: []
