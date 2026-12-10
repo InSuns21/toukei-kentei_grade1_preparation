@@ -1,0 +1,198 @@
+version: 1
+id: AQG
+title: "代数的量子重力 I・II"
+plan: textbook/plans_progress/DREAM_THEATER_ALGEBRAIC_QUANTUM_GRAVITY_I_II_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - id: AQG1
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG1
+    status: completed
+    title: "なぜ重力では背景計量自体が量子化の対象となるか"
+  - id: AQG2
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG2
+    status: planned
+    title: "関係的観測量は何に対して不変か"
+  - id: AQG3
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG3
+    status: planned
+    title: "有限時空領域・因果ダイヤモンド"
+  - id: AQG4
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG4
+    status: planned
+    title: "四脚場と局所Lorentz対称性"
+  - id: AQG5
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG5
+    status: planned
+    title: "スピン接続・曲率・捩率"
+  - id: AQG6
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG6
+    status: planned
+    title: "一次形式のPalatini作用"
+  - id: AQG7
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG7
+    status: planned
+    title: "BF理論の制約と自由度"
+  - id: AQG8
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG8
+    status: planned
+    title: "Plebański作用と単純性制約"
+  - id: AQG9
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG9
+    status: planned
+    title: "光的超曲面の退化計量"
+  - id: AQG10
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG10
+    status: planned
+    title: "膨張・せん断と重力時計"
+  - id: AQG11
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG11
+    status: planned
+    title: "二重光的座標と自由初期データ"
+  - id: AQG12
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG12
+    status: planned
+    title: "光的制約方程式 I"
+  - id: AQG13
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG13
+    status: planned
+    title: "光的制約方程式 II"
+  - id: AQG14
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG14
+    status: planned
+    title: "特性初期値問題の局所存在"
+  - id: AQG15
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG15
+    status: planned
+    title: "特性問題の評価と適用限界"
+  - id: AQG16
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG16
+    status: planned
+    title: "共変位相空間と光的流束"
+  - id: AQG17
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG17
+    status: planned
+    title: "光的境界項と変分原理"
+  - id: AQG18
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG18
+    status: planned
+    title: "余次元2の角と表面電荷"
+  - id: AQG19
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG19
+    status: planned
+    title: "重力のエッジモード"
+  - id: AQG20
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG20
+    status: planned
+    title: "面積とLorentzブーストの共役性"
+  - id: AQG21
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG21
+    status: planned
+    title: "簡約シンプレクティック形式"
+  - id: AQG22
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG22
+    status: planned
+    title: "光的初期データのPoisson括弧"
+  - id: AQG23
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG23
+    status: planned
+    title: "簡約Hamiltonianとdressed観測量"
+  - id: AQG24
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG24
+    status: planned
+    title: "古典データの貼り合わせ"
+  - id: AQG25
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG25
+    status: planned
+    title: "JT＋質量なしスカラーの重力時計"
+  - id: AQG26
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG26
+    status: planned
+    title: "JT量子化・貼り合わせの反例"
+  - id: AQG27
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG27
+    status: planned
+    title: "観測量代数と源変形"
+  - id: AQG28
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG28
+    status: planned
+    title: "正準交換関係・smearing・定義域"
+  - id: AQG29
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG29
+    status: planned
+    title: "Gaussian状態と無限自由度"
+  - id: AQG30
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG30
+    status: planned
+    title: "物理内積・零ノルム商・完備化"
+  - id: AQG31
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG31
+    status: planned
+    title: "Weyl順序・接触項と境界演算子"
+  - id: AQG32
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG32
+    status: planned
+    title: "Type I因子の構成と限界"
+  - id: AQG33
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG33
+    status: planned
+    title: "エッジモード・面積・ブーストの量子化"
+  - id: AQG34
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG34
+    status: planned
+    title: "Lorentz型振幅と貼り合わせ"
+  - id: AQG35
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG35
+    status: planned
+    title: "中間状態和の絶対収束"
+  - id: AQG36
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG36
+    status: planned
+    title: "重力子対生成・消滅振幅"
+  - id: AQG37
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG37
+    status: planned
+    title: "量子的集束と時計のスペクトル制限"
+  - id: AQG38
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG38
+    status: planned
+    title: "因果ダイヤモンドの状態存在"
+  - id: AQG39
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG39
+    status: planned
+    title: "有限次元性の背理法"
+  - id: AQG40
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG40
+    status: planned
+    title: "面積離散性・AdS境界の状態数"
+  - id: AQG41
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG41
+    status: planned
+    title: "Lorentz型トレースと面積則"
+  - id: AQG42
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG42
+    status: planned
+    title: "1ループ行列式と熱核"
+  - id: AQG43
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG43
+    status: planned
+    title: "Schwarzschild固定質量の対数補正"
+  - id: AQG44
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG44
+    status: planned
+    title: "空間トポロジー・零状態・ER=EPR"
+  - id: AQG45
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG45
+    status: planned
+    title: "古典解の再現"
+  - id: AQG46
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG46
+    status: planned
+    title: "重力子揺らぎと1ループ逆反応"
+  - id: AQG47
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG47
+    status: planned
+    title: "Lorentz型公理とEuclid型再構成"
+  - id: AQG48
+    path: textbook/volumes/dream_thater/物理系/AQG/AQG48
+    status: planned
+    title: "全構成の再査定と比較"

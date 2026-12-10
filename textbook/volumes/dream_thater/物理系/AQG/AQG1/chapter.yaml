@@ -1,0 +1,36 @@
+id: AQG1
+title: "なぜ重力では背景計量自体が量子化の対象となるか"
+volume: foundations
+status: supplementary
+prerequisites: [GR10, GR12, GR21, QFT26]
+official_scope: []
+learning_objectives:
+  - 固定背景と力学的計量を変分の対象から区別する
+  - 自然単位で重力定数と摂動場の質量次元を導く
+  - Einstein作用の頂点の結合次数を導く
+  - 連結図のループ数と表面的発散次数を計算する
+  - 摂動的なべき数えの限界と低エネルギー有効場の理論を区別する
+definitions:
+  - { id: AQG1-DEF-01, name: 固定背景と力学的計量 }
+  - { id: AQG1-DEF-02, name: 重力の摂動的エネルギー比 }
+theorems:
+  - { id: AQG1-PROP-01, name: Einstein作用の摂動次数と結合の次元 }
+  - { id: AQG1-PROP-02, name: 4次元二階微分重力の表面的発散次数 }
+canonical_examples:
+  - 平坦計量の固定背景と力学的変分を比較
+  - 跡と発散が零の二次作用で規格化を検算
+  - 一ループと二ループの発散次数を比較
+  - 低エネルギー比と計量摂動の独立性を確認
+problem_patterns:
+  - AQG1-METRIC-VARIATION
+  - AQG1-GRAVITY-DIMENSION
+  - AQG1-VERTEX-DIMENSION
+  - AQG1-ENERGY-RATIO
+  - AQG1-STRESS-TENSOR
+  - AQG1-LOOP-COUNT
+  - AQG1-CURVATURE-COUNTERTERMS
+  - AQG1-FOUR-POINT-POWER-COUNT
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 3 }
