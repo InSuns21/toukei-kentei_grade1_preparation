@@ -1,0 +1,56 @@
+chapter: MCR8
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR7]
+forward_references: []
+concepts:
+  - id: cryptography.pseudorandom-permutation
+    name: "擬似乱数置換"
+    aliases: ["PRP"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（擬似乱数置換）"]
+    requires: [cryptography.negligible-function, cryptography.distinguishing-advantage]
+  - id: cryptography.strong-pseudorandom-permutation
+    name: "強擬似乱数置換"
+    aliases: ["SPRP"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（強擬似乱数置換）"]
+    requires: [cryptography.pseudorandom-permutation]
+  - id: cryptography.feistel-round
+    name: "Feistel ラウンド"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Feistel ラウンド）"]
+    requires: []
+  - id: cryptography.feistel-invertibility
+    name: "Feistel 構成の可逆性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（Feistel 構成の可逆性）"]
+    requires: [cryptography.feistel-round]
+  - id: cryptography.three-round-feistel-security
+    name: "3段 Feistel 構成の正方向安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（3段 Feistel 構成の正方向安全性）"]
+    requires: [cryptography.feistel-invertibility]
+  - id: cryptography.three-round-feistel-not-strong
+    name: "3段 Feistel 構成の強安全性の欠如"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（3段 Feistel 構成の強安全性の欠如）"]
+    requires: [cryptography.feistel-invertibility, cryptography.strong-pseudorandom-permutation]
+  - id: cryptography.four-round-feistel-security
+    name: "4段 Feistel 構成の強安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（4段 Feistel 構成の強安全性）"]
+    requires: [cryptography.feistel-invertibility, cryptography.three-round-feistel-security]
+  - id: cryptography.luby-rackoff
+    name: "Luby–Rackoff の構成"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Luby–Rackoff の構成）"]
+    requires: [cryptography.pseudorandom-function, cryptography.lazy-sampling-equivalence, cryptography.hybrid-argument, cryptography.pseudorandom-permutation, cryptography.strong-pseudorandom-permutation, cryptography.three-round-feistel-security, cryptography.four-round-feistel-security]
