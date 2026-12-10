@@ -10,7 +10,8 @@ learning_objectives:
   - Bernstein 積の負の二次項で切り落とし関数の交差項を吸収できる
   - 最短測地線の変分から切断点でも使える距離の上側評価を構成できる
   - 動く距離球上の局所一次評価を証明し放物スケールで照合できる
-definitions: []
+definitions:
+  - { id: RFL11-DEF-01, name: "局所評価用の切り落とし関数" }
 theorems:
   - { id: RFL11-PROP-01, name: "曲率と一次導関数の発展不等式" }
   - { id: RFL11-THM-01, name: "Shi の一次導関数評価：閉多様体" }
