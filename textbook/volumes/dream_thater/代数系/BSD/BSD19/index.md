@@ -153,7 +153,15 @@ $$
 <!-- formal-statement-start -->
 > **定理（二次拡大からのSha有限性の降下）**
 >
-> 数体 $F$ 上の楕円曲線 $E$ と二次拡大 $K/F$ を取る。$X_K=\operatorname{Sha}(E/K)$ が有限なら $X_F=\operatorname{Sha}(E/F)$ も有限である。制限の核は $X_F[2]$ に含まれる。奇素数 $p$ に対して制限は $X_F[p^\infty]$ 上で単射である。
+> 数体 $F$ 上の楕円曲線 $E$ と二次拡大 $K/F$ を取る。
+> Tate–Shafarevich群を $X_F=\operatorname{Sha}(E/F)$、$X_K=\operatorname{Sha}(E/K)$ と書く。
+> $X_K$ が有限なら $X_F$ も有限であり、制限写像の核について
+>
+$$
+\ker(\operatorname{res}_{K/F}:X_F\to X_K)\subset X_F[2]
+$$
+>
+> が成り立つ。特に奇素数 $p$ に対し、制限は $X_F[p^\infty]$ 上で単射である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -191,7 +199,7 @@ $$
 
 2素数成分でも有限性は得られますが、単射とは限りません。有限群の模型として $\mathbb Z/8\mathbb Z\to\mathbb Z/4\mathbb Z$ の剰余写像を制限、$b\mapsto2b\bmod8$ を余制限とすると合成は2倍です。核は $\{0,4\}$ で非自明ですが有限です。
 
-## 6. 解析的階数0・1の定理
+## 6. 解析的階数0・1のGross–Zagier–Kolyvagin定理
 
 ここまでの道具をまとめます。元の曲線の符号が正ならHeegner点の自由部分は反固定側に入り、負なら固定側に入ります。無限位数の点が入った側が、全階数1を使い切ります。
 
