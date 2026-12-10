@@ -12,7 +12,7 @@ $$
 
 境界のない連結多様体 $M$ 上の [非正規化 Ricci フロー](../RFL1/index.md#def-rfl1-ricci-flow) を考えます。$R$ はスカラー曲率、$\operatorname{Ric}$ は共変2テンソル、$\nabla R$ は計量 $g(t)$ に関する勾配です。偏微分 $\partial_t R(x,t)$ は多様体上の点 $x$ を固定して取ります。
 
-[曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) は接空間の外積空間 $\Lambda^2T_xM$ 上の対称作用素を表します。正規直交基底の組 $e_i\wedge e_j$（$i<j$）で、その対角成分は断面曲率 $K(e_i,e_j)$ です。非負曲率作用素とは、この行列の二次形式が全ての外積空間の元について非負になることです。特に単位接ベクトル $v=e_1$ を含む正規直交基底を取ると
+[曲率行列](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) は接空間の外積空間 $\Lambda^2T_xM$ 上の線形写像を、有限次元の実対称行列として表したものです。正規直交基底の組 $e_i\wedge e_j$（$i<j$）で、その対角成分は断面曲率 $K(e_i,e_j)$ です。曲率作用素が非負である条件は、[半正定値錐の法線の判定](../RFL8/index.md#prop-rfl8-psd-normal) で扱った半正定値性、すなわちこの行列の二次形式が全ての外積空間の元について非負になることです。特に単位接ベクトル $v=e_1$ を含む正規直交基底を取ると
 
 $$
 \operatorname{Ric}(v,v)=\sum_{j=2}^n K(v,e_j)\ge0.
@@ -40,7 +40,7 @@ $$
 
 <!-- formal-statement-end -->
 
-出典は Hamilton, *The Harnack estimate for the Ricci flow*, J. Differential Geom. 37 (1993), 225–243, Corollary 1.2（開始時刻を $a$ に平行移動）です。ここでは行列型評価から得られる跡型評価を定理として使います。行列型の証明には曲率とその時空微分を組み合わせた新たな二次形式の発展計算と最大値原理が必要であり、その全証明は本講の範囲外です。単なるスカラー発展式の最大値原理とは区別してください。
+出典は Hamilton, *The Harnack estimate for the Ricci flow*, J. Differential Geom. 37 (1993), 225–243, Corollary 1.2（開始時刻を $a$ に平行移動）です。ここでは行列型評価から得られる跡型評価を定理として使います。行列型の証明には曲率とその時空微分を組み合わせた新たな二次形式の発展計算と最大値原理が必要であり、その全証明は本講の範囲外です。スカラー曲率の発展式に最大値原理を適用する議論とは区別してください。
 
 $V=0$ を選べば
 
