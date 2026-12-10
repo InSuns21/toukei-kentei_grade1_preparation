@@ -163,7 +163,9 @@ $K$ は虚二次体なので複素共役 $\iota$ は $K$ の非自明な $\mathb
 
 巡回同種写像 $\pi:A\to A/C$（$|C|=N$）に対し、商の側から $A$ への写像 $\pi^\vee$ を $\pi^\vee(\pi(P))=NP$ と定めます。$NP$ は $P$ の代表元に依存しません。
 
-複素格子では $A=\mathbb C/\Lambda$、$A/C=\mathbb C/\Lambda'$ として $$
+複素格子では $A=\mathbb C/\Lambda$、$A/C=\mathbb C/\Lambda'$ として
+
+$
 \Lambda\subset\Lambda',\qquad N\Lambda'\subset\Lambda
 $$
 
