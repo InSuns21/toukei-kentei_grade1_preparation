@@ -6,7 +6,11 @@
 
 ## 2. 虚二次体の整環を格子にする
 
-平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) に従い、整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$ と書きます。$d\equiv1\pmod4$ のとき $\omega=(1+\sqrt d)/2$、それ以外では $\omega=\sqrt d$ です。[二次体の判別式公式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) の判別式を $D_K$ とし、上線は複素共役を表すものとします。$\omega+\bar\omega=t$、$\omega\bar\omega=s$ は整数で、
+平方因子を持たない負の整数 $d<0$ を取り、$K=\mathbb Q(\sqrt d)\subset\mathbb C$ を虚二次体とします（平方根の虚部を正に選びます）。
+
+[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) に従い、整数環を $\mathcal O_K=\mathbb Z+\mathbb Z\omega$ と書きます。$d\equiv1\pmod4$ のとき $\omega=(1+\sqrt d)/2$、それ以外では $\omega=\sqrt d$ です。
+
+[二次体の判別式公式](../../ANF/ANF2/index.md#thm-anf2-quadratic-discriminant) の判別式を $D_K$ とし、上線は複素共役を表すものとします。$\omega+\bar\omega=t$、$\omega\bar\omega=s$ は整数で、
 
 $$
 \omega^2-t\omega+s=0
@@ -88,7 +92,20 @@ $w=0$ と置けば $F'(z)=F'(0)$ です。$\alpha=F'(0)$ と置くと $F(z)-\alp
 
 ## 3. イデアルを動かして曲線を作る
 
-[最大整環の分数イデアルとその可逆性](../../ANF/ANF3/index.md#prop-anf3-invertible-ideals) はDedekind整域の性質を使います。最大整環でない場合は、すべての非零イデアルが可逆とは限りません。そこで $\mathcal O=\mathcal O_c$ として、$K$ 内の階数2の格子 $\mathfrak a$ で $\mathcal O\mathfrak a\subset\mathfrak a$、ある同様の格子 $\mathfrak b$ が存在して $\mathfrak a\mathfrak b=\mathcal O$ となるもの（可逆分数イデアル）だけを使います。積とは有限個の積の和全体です。逆イデアルは一意です。実際 $\mathfrak a\mathfrak b=\mathfrak a\mathfrak b'=\mathcal O$ なら $\mathfrak b=\mathfrak b(\mathfrak a\mathfrak b')=(\mathfrak b\mathfrak a)\mathfrak b'=\mathfrak b'$ です。この逆イデアルを $\mathfrak a^{-1}$ と書きます。可逆なら $\alpha\mathfrak a\subset\mathfrak a$ に $\mathfrak a^{-1}$ を掛けて $\alpha\mathcal O\subset\mathcal O$、ゆえに $\alpha\in\mathcal O$ です。逆向きも成り立つので $\mathbb C/\mathfrak a$ の自己準同型環は常に $\mathcal O$ です。
+[最大整環の分数イデアルとその可逆性](../../ANF/ANF3/index.md#prop-anf3-invertible-ideals) はDedekind整域の性質を使います。最大整環でない場合は、すべての非零イデアルが可逆とは限りません。
+
+そこで $\mathcal O=\mathcal O_c$ として、$K$ 内の階数2の格子 $\mathfrak a$ で $\mathcal O\mathfrak a\subset\mathfrak a$、ある同様の格子 $\mathfrak b$ が存在して $\mathfrak a\mathfrak b=\mathcal O$ となるもの（可逆分数イデアル）だけを使います。積とは有限個の積の和全体です。
+
+逆イデアルは一意です。実際 $\mathfrak a\mathfrak b=\mathfrak a\mathfrak b'=\mathcal O$ なら
+
+$$
+\mathfrak b=\mathfrak b(\mathfrak a\mathfrak b')
+=(\mathfrak b\mathfrak a)\mathfrak b'=\mathfrak b'
+$$
+
+です。この逆イデアルを $\mathfrak a^{-1}$ と書きます。
+
+可逆なら $\alpha\mathfrak a\subset\mathfrak a$ に $\mathfrak a^{-1}$ を掛けて $\alpha\mathcal O\subset\mathcal O$、ゆえに $\alpha\in\mathcal O$ です。逆向きも成り立つので $\mathbb C/\mathfrak a$ の自己準同型環は常に $\mathcal O$ です。
 
 <a id="def-bsd13-pic"></a>
 
@@ -133,7 +150,19 @@ $$
 
 実際 $x\in c(\mathcal O_K\otimes\mathbb Z_\ell)$ は $\ell$ で割れるので $(1+x)^{-1}=\sum_{j\ge0}(-x)^j$ が収束し、定数項以外は同じイデアルに入ります。
 
-$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群 $V$ を含みます。[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により $\mathbb A_K^\times/V$ は有限で、この法の剰余類体のGalois群と同型です。[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) を部分群 $U_c/V$ に適用すると、その固定体が $H_c$ であり、Galois群は $\mathbb A_K^\times/U_c$ と同型です。
+$\ell\nmid c$ では制限がありません。したがって $U_c$ は法 $c\mathcal O_K$ の剰余類体に対応する部分群 $V$ を含みます。
+
+[剰余類体とArtin対応](../../ANF/ANF20/index.md#thm-anf20-ray-class-field) により $\mathbb A_K^\times/V$ は有限で、この法の剰余類体のGalois群と同型です。
+
+[既知の類体から部分体を取り出す命題](../../ANF/ANF21/index.md#prop-anf21-quotient-subfields) を部分群 $U_c/V$ に適用すると、その固定体が $H_c$ であり、商群の同型定理から
+
+$$
+\operatorname{Gal}(H_c/K)
+\simeq (\mathbb A_K^\times/V)/(U_c/V)
+\simeq\mathbb A_K^\times/U_c
+$$
+
+となります。
 
 <a id="thm-bsd13-ring-class"></a>
 
@@ -227,7 +256,26 @@ $$
 \qquad \mathfrak n^{-1}=N^{-1}\bar{\mathfrak n}.
 $$
 
-$\mathfrak n\subset\mathcal O$ から $\mathcal O\subset\mathfrak n^{-1}$、従って $\mathfrak a\subset\mathfrak n^{-1}\mathfrak a$ です。商写像の核は $\mathfrak n^{-1}\mathfrak a/\mathfrak a$ となります。ここで $\mathfrak b=\mathfrak n^{-1}\mathfrak a$ とすれば $\mathfrak a=\mathfrak n\mathfrak b$ です。可逆イデアル $\mathfrak b$ は各極大イデアルでの局所化で一つの元から生成されます。ここでは最大整環でないため、Dedekind整域の局所単項性をそのまま仮定するのではなく、可逆性から示します。局所化とは極大イデアルの外の元を分母として許す操作です。実際 $1=\sum x_i y_i$（$x_i\in\mathfrak b,y_i\in\mathfrak b^{-1}$）と書き、局所環では少なくとも一つの積 $x_j y_j$ が単数です。任意の $z\in\mathfrak b$ に対し $z/x_j=(zy_j)/(x_j y_j)$ は局所環に属するので $x_j$ が生成元です。
+$\mathfrak n\subset\mathcal O$ から $\mathcal O\subset\mathfrak n^{-1}$、従って $\mathfrak a\subset\mathfrak n^{-1}\mathfrak a$ です。商写像の核は $\mathfrak n^{-1}\mathfrak a/\mathfrak a$ となります。ここで $\mathfrak b=\mathfrak n^{-1}\mathfrak a$ とすれば $\mathfrak a=\mathfrak n\mathfrak b$ です。
+
+可逆イデアル $\mathfrak b$ は各極大イデアルでの局所化で一つの元から生成されます。ここでは最大整環でないため、Dedekind整域の局所単項性をそのまま仮定するのではなく、可逆性から示します。局所化とは極大イデアルの外の元を分母として許す操作です。
+
+実際 $\mathfrak b\mathfrak b^{-1}=\mathcal O$ より
+
+$$
+1=\sum_i x_i y_i,\qquad
+x_i\in\mathfrak b,\quad y_i\in\mathfrak b^{-1}
+$$
+
+と書けます。局所環では非単数全体が極大イデアルをなすので、少なくとも一つの積 $x_j y_j$ が単数です。
+
+任意の $z\in\mathfrak b$ に対し $zy_j$ は環に属し、
+
+$$
+\frac{z}{x_j}=\frac{zy_j}{x_jy_j}
+$$
+
+は局所環に属します。局所化で許される分母をさらに付けても局所環に属するので、$x_j$ が局所化したイデアルの生成元です。
 
 $\mathcal O/\mathfrak n\simeq\mathbb Z/N\mathbb Z$ は中国剰余定理で $\prod_{p^e\Vert N}\mathbb Z/p^e\mathbb Z$ に分解します。各成分に対応する極大イデアルを $\mathfrak m_p$ とします。$x_j$ が局所生成元なら、乗法による同型 $\mathcal O_{\mathfrak m_p}\to\mathfrak b_{\mathfrak m_p}$ は $\mathfrak n_{\mathfrak m_p}$ を $\mathfrak n_{\mathfrak m_p}\mathfrak b_{\mathfrak m_p}$ へ送るので
 
@@ -289,7 +337,9 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（CM相互法則：引用）**
-> Heegner仮定を満たす虚二次体 $K$ と正整数 $N$、$\gcd(c,ND_K)=1$ の正整数 $c$ を取る。前節で構成した向きを固定するイデアル $\mathfrak n$ と任意の可逆分数イデアル $\mathfrak a,\mathfrak b$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。[算術的Frobenius規約の大域Artin積](../../ANF/ANF20/index.md#def-anf20-global-artin) で正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
+> Heegner仮定を満たす虚二次体 $K$ と正整数 $N$、$\gcd(c,ND_K)=1$ の正整数 $c$ を取る。前節で構成した向きを固定するイデアル $\mathfrak n$ と任意の可逆分数イデアル $\mathfrak a,\mathfrak b$ に対し、CM点 $x_c(\mathfrak a)$ は環類体 $H_c$ 上の有理点である。
+>
+> [算術的Frobenius規約の大域Artin積](../../ANF/ANF20/index.md#def-anf20-global-artin) で正規化した [環類体のArtin対応](#thm-bsd13-ring-class) を用いると、可逆イデアル $\mathfrak b$ の類に対応する $\sigma=\operatorname{Art}([\mathfrak b])$ の作用は
 
 $$
 \sigma x_c(\mathfrak a)=x_c(\mathfrak b^{-1}\mathfrak a)
