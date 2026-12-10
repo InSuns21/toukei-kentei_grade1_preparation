@@ -1,0 +1,33 @@
+chapter: BSD20
+scope: dream-theater
+coverage: complete
+prerequisites: [BSD19, BSD1, BSD2, BSD6, BSD8, IWA19, IWA20]
+forward_references: []
+concepts:
+  - id: elliptic-curve.bsd20-p-part
+    name: "精密BSD式のp部分"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.bsd-leading-coefficient, elliptic-curve.bsd-real-period, elliptic-curve.bsd-regulator, elliptic-curve.bsd-tamagawa]
+  - id: elliptic-curve.bsd20-prime-reassembly
+    name: "全素数の付値からの精密式の復元"
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.bsd20-p-part]
+  - id: elliptic-curve.bsd20-specialization
+    name: "巡回岩澤加群の定数項特殊化"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.iwasawa-power-series-isomorphism, number-theory.iwa6-characteristic]
+  - id: elliptic-curve.bsd20-rank-zero
+    name: "Skinnerの解析的階数0のp部分"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Skinnerの解析的階数0のp部分：引用）"]
+    requires: [elliptic-curve.bsd20-p-part, elliptic-curve.bsd19-analytic-rank, elliptic-curve.tate-galois-representation, number-theory.iwa19-ordinary]
+  - id: elliptic-curve.bsd20-rank-one
+    name: "Jetchev–Skinner–Wanの解析的階数1のp部分"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Jetchev–Skinner–Wanの解析的階数1のp部分：引用）"]
+    requires: [elliptic-curve.bsd20-p-part, elliptic-curve.bsd19-analytic-rank, elliptic-curve.tate-galois-representation]
