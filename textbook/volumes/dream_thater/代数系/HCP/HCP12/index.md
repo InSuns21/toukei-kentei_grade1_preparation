@@ -2,7 +2,7 @@
 
 三次元までは、因子の代数性を高い余次元へ移すことで有理Hodge予想を証明できた。四次元では曲面の類が中央に位置し、因子の積だけでは取り出せない成分が現れる。ここではその成分を実際に計算する方法を作り、既知の成立例が何を保証するかを調べる。最後に係数体を変えた類似問題を見渡す。
 
-直接前提：[HCP4](../HCP4/index.md)、[HCP5](../HCP5/index.md)、[HCP10](../HCP10/index.md)、[HCP11](../HCP11/index.md)。
+直接前提：[HCP4](../HCP4/index.md)、[HCP5](../HCP5/index.md)、[HCP8](../HCP8/index.md)、[HCP10](../HCP10/index.md)、[HCP11](../HCP11/index.md)、[ETO12](../../ETO/ETO12/index.md)（有限体との比較）。
 
 ## 1. 四次元のどの部分が未解決なのか
 
@@ -143,13 +143,20 @@ $$
 
 複素射影空間 $\mathbb P^5$ の斉次三次方程式の零点集合が滑らかなら、複素次元4の三次超曲面となる。射影空間の積とは異なる成立例がある。
 
+[整数Hodge類](../HCP11/index.md#def-hcp11-integral-class)は、整数コホモロジー類のうち複素係数への像が $(p,p)$ 型となるものである。次の定理はこの整数係数でも成立する。
+
 <a id="ref-hcp12-cubic-fourfold"></a>
 
-Voisinの定理（引用）：滑らかな複素射影三次超曲面 $X\subset\mathbb P^5$ 上ではすべての整数Hodge類は整数係数の代数的サイクル類である。出典は [C. Voisin, Some aspects of the Hodge conjecture, Japanese Journal of Mathematics 2 (2007), Theorem 18](https://www.cmls.polytechnique.fr/perso/voisin/Articlesweb/takagifinal.pdf)。
+<!-- formal-statement-start -->
+> **定理（三次超曲面の整数Hodge予想）**
+> 滑らかな複素射影三次超曲面 $X\subset\mathbb P^5$ と $0\le p\le4$ に対し、任意の整数Hodge類 $b\in H^{2p}(X;\mathbb Z)$ は余次元 $p$ の整数係数代数的サイクルの類である。
+<!-- formal-statement-end -->
 
-ここでは定理を外部入力とする。証明には超平面切断の族と中間Jacobianを使い、族の曲線から元の四次元多様体上の曲面を作る議論が必要になる。原典では有理係数の場合の有限多価の持ち上げと、整数係数の場合に次数の余分な倍数を除く議論が区別される。中間Jacobianと通常関数の考え方はHCP7–8で学んだが、族のモジュライ空間から曲線を構成する定理は本講の前提外なので引用の範囲にとどめる。
+Voisinの引用定理。出典は [C. Voisin, Some aspects of the Hodge conjecture, Japanese Journal of Mathematics 2 (2007), Theorem 18](https://www.cmls.polytechnique.fr/perso/voisin/Articlesweb/takagifinal.pdf)。
 
-有理版への帰結は本講の範囲で導ける。任意の有理Hodge類 $\beta$ について[有理Hodge予想と整数余核の有限性](../HCP11/index.md#prop-hcp11-rational-criterion)の分母払いを使い、正整数 $N$ と整数Hodge類 $b$ を $b_{\mathbb Q}=N\beta$ となるように選ぶ。引用定理により $b=\operatorname{cl}(z)$ となる整数サイクルがある。係数変更と線形性から
+ここでは定理を外部入力とする。証明には超平面切断の族と[中間Jacobian](../HCP7/index.md#def-hcp7-intermediate-jacobian)を使い、族の曲線から元の四次元多様体上の曲面を作る議論が必要になる。原典では有理係数の場合の有限多価の持ち上げと、整数係数の場合に次数の余分な倍数を除く議論が区別される。[通常関数](../HCP8/index.md#def-hcp8-normal-function)はその族の中間Jacobianの切断として現れるが、族のモジュライ空間から曲線を構成する定理は本講の前提外なので引用の範囲にとどめる。
+
+有理版への帰結は本講の範囲で導ける。任意の有理Hodge類 $\beta$ について[有理Hodge予想と整数余核の有限性](../HCP11/index.md#prop-hcp11-rational-criterion)の分母払いを使い、正整数 $N$ と整数Hodge類 $b$ を $b_{\mathbb Q}=N\beta$ となるように選ぶ。[三次超曲面の整数Hodge予想](#ref-hcp12-cubic-fourfold)により $b=\operatorname{cl}(z)$ となる整数サイクルがある。係数変更と線形性から
 
 $$
 \operatorname{cl}_{\mathbb Q}(z/N)
@@ -171,13 +178,13 @@ $$
 
 有限体上では複素共役や正則型の代わりに、体の自己同型がコホモロジーへ作用する。以下は比較のための定式化であり、エタールコホモロジーの構成や比較定理は扱わない。
 
-有限体 $k=\mathbb F_q$ の代数閉包を $\bar k$、$X$ を $k$ 上の滑らかな射影多様体とする。$\ell$ は $k$ の標数と異なる素数で、$\mathbb Q_\ell$ は $\ell$ 進数体である。$X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell)$ はその $\ell$ 進エタールコホモロジーである。代数閉包の $k$ 上の自己同型の群 $G_k$ がこの空間に作用する。
+有限体 $k=\mathbb F_q$ の代数閉包を $\bar k$、$X$ を $k$ 上の滑らかな幾何的連結射影多様体とする。$\ell$ は $k$ の標数と異なる素数で、$\mathbb Q_\ell$ は $\ell$ 進数体である。$X_{\bar k}$ は係数を $\bar k$ に拡大した多様体、$H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell)$ はその [$\ell$ 進エタールコホモロジー](../../ETO/ETO8/index.md#def-eto8-adic-cohomology)である。代数閉包の $k$ 上の自己同型の群 $G_k$ がこの空間に作用する。
 
-幾何学的Frobenius $F$ は、$x\mapsto x^q$ で与えられる算術的Frobeniusの逆元である。ここでは $F$ が $\mathbb Q_\ell(1)$ に $q^{-1}$ 倍で作用する規約で統一する。$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
+[幾何学的Frobenius](../../ETO/ETO7/index.md#def-eto7-field-frobenii) $F$ は、$x\mapsto x^q$ で与えられる算術的Frobeniusの逆元である。[有限体上のTate twistの作用](../../ETO/ETO5/index.md#prop-eto5-frobenius-twist)に従い、ここでは $F$ が $\mathbb Q_\ell(1)$ に $q^{-1}$ 倍で作用する規約で統一する。$(p)$ は $\mathbb Q_\ell(1)$ の $p$ 乗とのテンソル積によるtwistである。従ってtwist前の固有値 $q^p$ はtwist後に1となる。
 
 <a id="ref-hcp12-tate"></a>
 
-Tate予想の有限体上のサイクル類の全射性（定式化）：$k,X,\ell$ を上の通りとし、$0\le p\le\dim X$ とすると
+[有限体上のTate類の空間](../../ETO/ETO12/index.md#def-eto12-tate-classes)に対するTate予想のサイクル類の全射性（再掲）：$k,X,\ell$ を上の通りとし、$0\le p\le\dim X$ とすると
 
 $$
 CH^p(X)\otimes_{\mathbb Z}\mathbb Q_\ell
@@ -185,7 +192,7 @@ CH^p(X)\otimes_{\mathbb Z}\mathbb Q_\ell
 H^{2p}_{\mathrm{\acute et}}(X_{\bar k},\mathbb Q_\ell(p))^{G_k}
 $$
 
-が全射であるという主張である。右上の $G_k$ は全ての群元で固定される部分空間を表す。有限体の場合、連続作用での不変部分は幾何学的Frobeniusの固定部分と一致する。ここで述べるのは基礎体上のサイクルを対象とする有理係数の全射性で、整数係数版や他の同値・関連定式化まで仮定しない。$k$ 上のサイクルの類は、係数拡大しても $G_k$ の作用で固定される（twistを含めたサイクル類写像の自然性）。逆に固定類がサイクルから来るという方向が予想である。
+が全射であるという主張である。右上の $G_k$ は全ての群元で固定される部分空間を表す。有限体の場合、連続作用での不変部分は幾何学的Frobeniusの固定部分と一致する。ここで述べるのは基礎体上のサイクルを対象とする有理係数の全射性で、整数係数版や他の同値・関連定式化まで仮定しない。$k$ 上のサイクルの類は、係数拡大しても $G_k$ の作用で固定される（[エタールサイクル類写像](../../ETO/ETO9/index.md#thm-eto9-cycle)の自然性）。逆に固定類がサイクルから来るという方向が予想である。
 
 例えば twist前の作用の行列が $\operatorname{diag}(q^2,q,q^2)$ である模型を考える。$p=2$ のtwist後は $\operatorname{diag}(1,q^{-1},1)$ である。固定ベクトル $(a,b,c)^t$ は $(q^{-1}-1)b=0$ を満たす。$q\ge2$ より $b=0$ なので不変部分は第一・第三基底の張る二次元空間となる。これは固定部分の計算であって、その二基底を実現する代数的サイクルの存在証明ではない。
 
@@ -242,7 +249,7 @@ $\mathbb Q_\ell^3$ 上のFrobenius作用の模型を $\operatorname{diag}(q,q^2,
 <!-- solution-start -->
 ### 詳細解答
 
-第5節の規約に従い行列全体を $q^{-2}$ 倍する。すると $\operatorname{diag}(q^{-1},1,-1)$ となる。固定条件は
+[有限体上のTate twistの作用](../../ETO/ETO5/index.md#prop-eto5-frobenius-twist)に従い行列全体を $q^{-2}$ 倍する。すると $\operatorname{diag}(q^{-1},1,-1)$ となる。固定条件は
 
 $$
 (q^{-1}-1)a=0,\qquad 0b=0,\qquad -2c=0.
@@ -262,7 +269,7 @@ $\mathbb Q_\ell$ は標数0なので $\ell=2$ であっても $-2\ne0$。従っ�
 <!-- solution-start -->
 ### 詳細解答
 
-[有理Hodge予想と整数余核の有限性](../HCP11/index.md#prop-hcp11-rational-criterion)により、有理Hodge類 $\beta$ に対し正整数 $N$ と整数Hodge類 $b$ を $b_{\mathbb Q}=N\beta$ となるように取れる。[Voisinの引用定理](#ref-hcp12-cubic-fourfold)により整数サイクル $z$ が $\operatorname{cl}(z)=b$ を満たす。
+[有理Hodge予想と整数余核の有限性](../HCP11/index.md#prop-hcp11-rational-criterion)により、有理Hodge類 $\beta$ に対し正整数 $N$ と整数Hodge類 $b$ を $b_{\mathbb Q}=N\beta$ となるように取れる。[三次超曲面の整数Hodge予想](#ref-hcp12-cubic-fourfold)により整数サイクル $z$ が $\operatorname{cl}(z)=b$ を満たす。
 
 $$
 \operatorname{cl}_{\mathbb Q}(z/N)=b_{\mathbb Q}/N=\beta.
