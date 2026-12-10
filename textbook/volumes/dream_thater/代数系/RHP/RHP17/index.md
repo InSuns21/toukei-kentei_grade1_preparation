@@ -611,9 +611,40 @@ $$
 
 ### 旗の体積と近・遠の項をどう区別するか
 
-Hermitian形式 $h(v,w)$ は第1変数に反線形、第2変数に線形で、$h(w,v)=\overline{h(v,w)}$ を満たす二変数の形式である。複素数上では標準内積と [Hermitian作用素](../../../基礎科目/LA/LA5/index.md#def-la5-hermitian) $H$ により $h(v,w)=\langle v,Hw\rangle$ と表せる。対角 $h(v,v)$ が [Hermitian二次形式](../../../基礎科目/LA/LA6/index.md#def-la6-hermitian-quadratic-form) である。$h$ が非退化とは、全ての $w$ に対して $h(v,w)=0$ なら $v=0$ となることである。正定値性とは別の条件であり、ここでは非零の等方部分空間を許す。
+Hermitian形式 $h(v,w)$ は第1変数に反線形、第2変数に線形で、$h(w,v)=\overline{h(v,w)}$ を満たす二変数の形式である。複素数上では標準内積と [Hermitian作用素](../../../基礎科目/LA/LA5/index.md#def-la5-hermitian) $H$ により
 
-原資料は $\mathfrak F$ の深い領域を、$h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。非退化 Hermitian 形式の階数（空間の次元）を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$、$J=\sum_i j_i$、残余の階数を $n-2J$ とする。最大の旗部分空間を $U$（次元 $J$）とすると $U\subset U^\perp$。非退化性により $v\mapsto h(v,\cdot)$ は空間から線形双対への反線形同型である。$U^\perp$ はこの同型の下で $U$ 上消える線形汎関数の空間（$U$ の基底を全空間の基底に延長したとき残りの $n-J$ 個の双対基底が張る空間）に対応するので $\dim U^\perp=n-J$、従って $J\le n-J$、すなわち $2J\le n$。
+$$
+h(v,w)=\langle v,Hw\rangle
+$$
+
+と表せる。対角 $h(v,v)$ が [Hermitian二次形式](../../../基礎科目/LA/LA6/index.md#def-la6-hermitian-quadratic-form) である。
+
+非退化性とは、次の含意が任意のベクトル $v$ について成立することである。
+
+$$
+(\forall w,\ h(v,w)=0)\ \Longrightarrow\ v=0.
+$$
+
+正定値性とは別の条件であり、ここでは非零の等方部分空間を許す。
+
+原資料は $\mathfrak F$ の深い領域を、$h$ が恒等的に消える部分空間（$h(v,w)=0$ がその空間内の任意の $v,w$ で成立する）の入れ子（旗）の格子尺度で制御する。
+
+非退化 Hermitian 形式の階数（空間の次元）を $n$、旗の増分の次元を $j_1,\ldots,j_a\ge1$ とする。増分の総和と残余の階数をそれぞれ
+
+$$
+J=\sum_i j_i,\qquad n-2J
+$$
+
+と表す。最大の旗部分空間を $U$（次元 $J$）とすると $U\subset U^\perp$ である。
+
+非退化性により $v\mapsto h(v,\cdot)$ は空間から線形双対への反線形同型である。$U^\perp$ はこの同型の下で、$U$ 上消える線形汎関数の空間に対応する。$U$ の基底を全空間の基底に延長したとき、残りの $n-J$ 個の双対基底がこの空間を張る。よって
+
+$$
+\dim U^\perp=n-J,\qquad
+J=\dim U\le n-J.
+$$
+
+従って $2J\le n$ である。
 
 尺度 $0<\tau_1<\cdots<\tau_a<1/2$ は旗がどれほど細いかを表す。固定した旗に適合する格子の Haar 測度は、原資料の規格化で
 
