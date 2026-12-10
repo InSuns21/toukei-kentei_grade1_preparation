@@ -1,0 +1,36 @@
+chapter: HCP10
+scope: dream-theater
+coverage: complete
+prerequisites: [HCP1, HCP9, DEF1-12, DEF1-13]
+forward_references: []
+concepts:
+  - id: hodge-conjecture.integral-polarized-vhs
+    name: 偏極付き整数純Hodge構造の変動
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（偏極付き整数純Hodge構造の変動）"]
+    requires: [deformation.fiber-cohomology-local-system, deformation.gauss-manin-connection, deformation.griffiths-transversality, hodge.pure-hodge-structure, hodge.hodge-filtration]
+  - id: hodge-conjecture.local-hodge-locus
+    name: 固定類の局所Hodge locus
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（固定類の局所Hodge locus）"]
+    requires: [hodge-conjecture.integral-polarized-vhs, hodge-conjecture.rational-filtration-test]
+  - id: hodge-conjecture.analytic-hodge-locus
+    name: 局所Hodge locusの解析性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（局所Hodge locusの解析性）"]
+    requires: [hodge-conjecture.local-hodge-locus]
+  - id: hodge-conjecture.elliptic-tensor-locus
+    name: 楕円周期のテンソル模型の型判定
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（楕円周期のテンソル模型の型判定）"]
+    requires: [hodge-conjecture.local-hodge-locus, deformation.elliptic-period-map, hodge-conjecture.rational-filtration-test]
+  - id: hodge-conjecture.cdk-algebraicity
+    name: Cattani–Deligne–KaplanのHodge locus代数性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Cattani–Deligne–KaplanのHodge locus代数性）"]
+    requires: [hodge-conjecture.integral-polarized-vhs, hodge-conjecture.analytic-hodge-locus]
