@@ -6,7 +6,7 @@
 
 前講では整数構造を拡大すると次数が増えることを学んだ。しかし周期写像の族が全部同じ高い傾きの方向へ入ってしまえば、個々の像の傾きが高くても全体の平均を評価できない。例えば長さが $1,100$ の直交基底をもつ格子では、第1方向だけを何度測っても第2方向の長さは分からない。そこで RHP17 の二乗平均評価を、傾きの高い方向だけ残した場合にも使える形にする。
 
-以下、総虚数体 $K$（実埋め込みを持たない数体）、整数環 $O$、$n=[K:\mathbb Q]$ とする。複素埋め込みの共役対から一つずつ選んだ集合を $S$ とする。格子には [数体上のHermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) の計量を用いる。本講では Adriazola §13 の規格化に合わせ、[Hermitian格子の傾き](../RHP18/index.md#def-rhp18-slope) の正規化傾きをさらに2倍する。
+以下、総虚数体 $K$（実埋め込みを持たない数体）、その整数環 $O$、数体の次数 $n=[K:\mathbb Q]$ とする。複素埋め込みの共役対から一つずつ選んだ集合を $S$ とする。格子には [数体上のHermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) の計量を用いる。本講では Adriazola §13 の規格化に合わせ、[Hermitian格子の傾き](../RHP18/index.md#def-rhp18-slope) の正規化傾きをさらに2倍する。
 
 $$
 \mu(L)=\frac{2\widehat{\deg}(L)}{n\operatorname{rk}L}.
@@ -42,7 +42,7 @@ $$
 <!-- definition-example-start: def-rhp19-map-height -->
 **定義の確認**
 
-$K=\mathbb Q(i)$、$O=\mathbb Z[i]$、両格子を標準計量の $O^2$ とし、$B(x,y)=(2x,y)$ とする。係数は整数環に属し、$K$ 線形かつ非零。$n=2$ で複素素点は一つである。長さの比の二乗は
+$K=\mathbb Q(i)$、[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) により $O=\mathbb Z[i]$ とする。両格子を標準計量の $O^2$ とし、$B(x,y)=(2x,y)$ とする。係数は整数環に属し、$K$ 線形かつ非零。$n=2$ で複素素点は一つである。長さの比の二乗は
 
 $$
 \frac{4|x|^2+|y|^2}{|x|^2+|y|^2}\le4.
@@ -97,7 +97,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（像の最小傾き不等式）**
 >
-> 総虚数体上のHermitian格子 $L$ から計量付き係数空間への $K$ 線形写像 $B$ を取り、像格子 $B(L)$ が非零とする。像には制限計量を入れる。このとき
+> 総虚数体 $K$ 上のHermitian格子 $L$ から共役埋め込み間で整合するHermitian計量を備えた有限次元 $K$ ベクトル空間への $K$ 線形写像 $B$ を取り、像格子 $B(L)$ が非零とする。像には制限計量を入れる。このとき
 
 $$
 \mu_{\min}(B(L))\ge\mu_{\min}(L)-h(B).
@@ -167,7 +167,14 @@ $$
 z^*Qz=\sum_{i,j}\gamma_i|a_{ij}^*z|^2\ge0.
 $$
 
-従って $Q$ は [Hermitian半正定値行列](../../../基礎科目/LA/LA6/index.md#def-la6-psd) である。固有値がそろうほど $\operatorname{tr}(Q^2)$ は $\operatorname{tr}(Q)^2/m$ に近い。実際、固有値を $\lambda_1,\ldots,\lambda_m$ とすると、[複素特異値分解](../../../基礎科目/LA/LA6/index.md#thm-la6-complex-svd) と同じ直交対角化の考え方で、跡の二乗平均は固有値の二乗和に等しい。これら二種類の誤差を frame 条件で管理する。
+従って $Q$ は [Hermitian半正定値行列](../../../基礎科目/LA/LA6/index.md#def-la6-psd) である。[複素正規作用素のスペクトル定理](../../../基礎科目/LA/LA5/index.md#thm-la5-normal-spectral) をHermitian行列 $Q$ に適用すると、正規直交固有基底で対角化できる。固有値を $\lambda_1,\ldots,\lambda_m$、その平均を $\bar\lambda=\operatorname{tr}Q/m$ とすれば
+
+$$
+\sum_{j=1}^m(\lambda_j-\bar\lambda)^2
+=\operatorname{tr}(Q^2)-\frac{(\operatorname{tr}Q)^2}{m}.
+$$
+
+従って第2の誤差は固有値の偏りを測る。これら二種類の誤差を frame 条件で管理する。
 
 <a id="def-rhp19-frame"></a>
 
@@ -283,7 +290,7 @@ $$
 q-\frac{q+\eta}{2}\le2(\varepsilon+\sqrt{\varepsilon e}).
 $$
 
-従って $q\le\eta+4\varepsilon+4\sqrt{\varepsilon e}$。最後に $\varepsilon\le1$ を用いる。
+従って $q\le\eta+4\varepsilon+4\sqrt{\varepsilon e}$。最後に $\varepsilon\le1$ から $\sqrt{\varepsilon e}\le\sqrt e$、$w=qm$ を用いる。
 <!-- proof-end -->
 
 例えば完全なframeで100方向のうち全列の1%を捨てると、一般評価でも欠損は4方向以下である。係数4は証明の緩め方による上限で、実際の欠損が4と決まるわけではない。
@@ -549,7 +556,13 @@ $$
 $K=\mathbb Q(i)$、標準計量の $O^2$ 上の写像 $B=\operatorname{diag}(3,2)$ の高さと像の傾きを求めよ。
 
 <!-- solution-start -->
-長さの比の二乗は $(9|x|^2+4|y|^2)/(|x|^2+|y|^2)\le9$ で第1方向に等号。$n=2$、複素素点は一つだから [無限素点での写像の高さ](#def-rhp19-map-height) は $\log9=2\log3$。像の基底のGram行列は $\operatorname{diag}(9,4)$、全埋め込みで行列式36。次数は $-\log36$、規格化傾きは $2(-\log36)/(2\cdot2)=-\log6$。元の傾きは0なので $-\log6\ge-2\log3$（$6\le9$）となり、[像の最小傾き不等式](#thm-rhp19-image-slope) の単射の場合の評価を確認できる。
+長さの比の二乗は $(9|x|^2+4|y|^2)/(|x|^2+|y|^2)\le9$ で第1方向に等号。$n=2$、複素素点は一つだから [無限素点での写像の高さ](#def-rhp19-map-height) は $\log9=2\log3$。像の基底は $(3,0)^T,(0,2)^T$ なのでGram行列は $\operatorname{diag}(9,4)$、両埋め込みで行列式36。[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) は自由基底を用いて $-\tfrac12(2\log36)=-\log36$。規格化傾きは
+
+$$
+\mu(B(O^2))=\frac{2(-\log36)}{2\cdot2}=-\log6.
+$$
+
+元の傾きは0なので $-\log6\ge-2\log3$（$6\le9$）となり、[像の最小傾き不等式](#thm-rhp19-image-slope) の単射の場合の評価を確認できる。
 <!-- solution-end -->
 
 <a id="ex-rhp19-a2"></a>
@@ -561,7 +574,7 @@ $K=\mathbb Q(i)$、標準計量の $O^2$ 上の写像 $B=\operatorname{diag}(3,2
 $m=2$、$A_1=A_2=(1,0)^T$、$\gamma_i=1$ の最小の $e,\eta$ を求めよ。
 
 <!-- solution-start -->
-各 $A_i^*A_i=1$ なので [平均傾きのframe条件](#def-rhp19-frame) の第1条件は $e=0$ で成立。$Q=\operatorname{diag}(2,0)$ だから跡2、二乗の跡4。第2条件は $4\le(1+\eta)4/2$、すなわち $\eta\ge1$。最小値は1。像の次元は1で、第1条件だけでは全空間を張れない。
+各 $A_i^*A_i=1$ なので [平均傾きのframe条件](#def-rhp19-frame) の第1条件は $e=0$ で成立。ここでは $\Delta=2$ であり、左辺が0なのでこれが最小である。$Q=\operatorname{diag}(2,0)$ だから跡2、二乗の跡4。第2条件は $4\le(1+\eta)4/2$、すなわち $\eta\ge1$。最小値は1。像の次元は1で、第1条件だけでは全空間を張れない。
 <!-- solution-end -->
 
 <a id="ex-rhp19-a3"></a>
