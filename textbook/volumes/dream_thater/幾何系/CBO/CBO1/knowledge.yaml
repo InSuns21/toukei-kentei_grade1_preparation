@@ -1,0 +1,31 @@
+chapter: CBO1
+scope: dream-theater
+coverage: complete
+prerequisites: [GEO8, MORS4, MORS9]
+forward_references: []
+concepts:
+  - id: cbo.oriented-cobordism
+    name: 向き付きコボルディズム
+    kind: definition
+    introduction: formal
+    requires: [geometry.manifold-with-boundary, geometry.manifold-orientation, geometry.boundary-orientation, geometry.diffeomorphism]
+  - id: cbo.product-cobordism
+    name: 積コボルディズム
+    kind: proposition
+    introduction: formal
+    requires: [cbo.oriented-cobordism, geometry.product-manifold]
+  - id: cbo.cobordism-reversal
+    name: コボルディズムの反転
+    kind: proposition
+    introduction: formal
+    requires: [cbo.oriented-cobordism, geometry.boundary-orientation]
+  - id: cbo.cobordism-gluing
+    name: 向き付きコボルディズムの貼り合わせ
+    kind: theorem
+    introduction: formal
+    requires: [cbo.oriented-cobordism, mors.collar-theorem, geometry.boundary-orientation]
+  - id: cbo.cobordism-equivalence
+    name: 向き付きコボルディズム関係
+    kind: theorem
+    introduction: formal
+    requires: [cbo.product-cobordism, cbo.cobordism-reversal, cbo.cobordism-gluing]
