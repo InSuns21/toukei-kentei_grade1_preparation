@@ -167,7 +167,7 @@ $$
 
 ### 基底で計算する
 
-整数基底を $e_1,\ldots,e_r$、行列を $P$ とし、$\bar P$ を各成分の2での還元とします。還元した基底で $w_2$ の座標を列 $c$ とすると、$a=\rho e_i$ を [Wu公式](#thm-top4d3-wu-degree-two) に入れて
+整数基底を $e_1,\ldots,e_r$、行列を $P$ とし、$\bar P$ を各成分の2での還元とします。還元した基底で $w_2$ の座標を列 $c$ とすると、$a=\rho e_i$ を [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) に入れて
 
 $$
 \sum_j \bar P_{ij}c_j=\bar P_{ii}
@@ -187,7 +187,7 @@ $S^2\times S^2$ は閉向き付き単連結滑らかな4次元多様体です。
 
 ### 4.3 K3曲面
 
-K3曲面はコンパクトな単連結複素曲面で、正則な最高次の微分形式がどこでも零にならないものです（複素次元2、実次元4）。標準例は滑らかな四次射影超曲面です。本講では K3 の構成・分類は行わず、複素向きでの既知の交叉形式
+[K3曲面](../../CYG/CYG1-05/index.md#def-cyg1-05-k3) は連結・コンパクトな単連結複素曲面で、どこでも零にならない正則2形式が存在するものです（複素次元2、実次元4）。[Fermat四次曲面](../../CYG/CYG1-05/index.md#prop-cyg1-05-k3) が具体例です。本講では K3 の構成・分類は行わず、[複素向き](../../../代数系/CYC/CYC10/index.md#def-cyc10-complex-orientation) での既知の交叉形式
 
 $$
 Q_{K3}=(-E_8)\oplus(-E_8)\oplus H\oplus H\oplus H
@@ -273,7 +273,7 @@ KSは四次、$w_2$ は二次の類です。前者の非零性は滑らかさを
 連結閉向き付き単連結滑らかな4多様体の交叉行列が $\operatorname{diag}(1,-1)$ とする。還元した基底で $w_2$ の座標を求めよ。
 
 <!-- solution-start -->
-$-1\equiv1\pmod2$ なので $\bar P=I_2$、対角の列は $(1,1)^\mathsf T$ です。[Wu公式](#thm-top4d3-wu-degree-two) を二つの基底に適用すると $I_2c=(1,1)^\mathsf T$。従って $c=(1,1)^\mathsf T\ne0$ であり、[スピン条件と偶形式](#thm-top4d3-spin-even) によりスピン構造を持ちません。
+$-1\equiv1\pmod2$ なので $\bar P=I_2$、対角の列は $(1,1)^\mathsf T$ です。[Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を二つの基底に適用すると $I_2c=(1,1)^\mathsf T$。従って $c=(1,1)^\mathsf T\ne0$ であり、[スピン条件と偶形式](#thm-top4d3-spin-even) によりスピン構造を持ちません。
 <!-- solution-end -->
 
 <a id="ex-top4d3-a3"></a>
@@ -310,7 +310,7 @@ PT=\begin{pmatrix}1&1\\0&-1\end{pmatrix},\qquad
 P'=\begin{pmatrix}1&1\\1&0\end{pmatrix}.
 $$
 
-[Wu公式](#thm-top4d3-wu-degree-two) より $\bar P'c'=(1,0)^\mathsf T$。従って $c'_1+c'_2=1,c'_1=0$ から $c'=(0,1)^\mathsf T$ です。旧座標への変換は $\bar T c'=(1,1)^\mathsf T$。A2の値と一致します。対角の列自体を $w_2$ の座標と取り違えず、行列の逆を用いることが必要です。
+[Wu公式の次数2の形](#thm-top4d3-wu-degree-two) より $\bar P'c'=(1,0)^\mathsf T$。従って $c'_1+c'_2=1,c'_1=0$ から $c'=(0,1)^\mathsf T$ です。旧座標への変換は $\bar T c'=(1,1)^\mathsf T$。A2の値と一致します。対角の列自体を $w_2$ の座標と取り違えず、行列の逆を用いることが必要です。
 <!-- solution-end -->
 
 <a id="ex-top4d3-b2"></a>
@@ -340,7 +340,7 @@ $$
 連結閉向き付き単連結位相4多様体が存在すると仮定し、その形式が (i) $E_8\oplus H$、(ii) $E_8\oplus E_8\oplus H$ の場合の位相スピン条件とKSを判定せよ。KSだけで滑らかさについて何が言えるか。
 
 <!-- solution-start -->
-[E8の偶単模性](../TOP4D2/index.md#prop-top4d2-e8-properties) と [双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) より各直和は偶です。位相版のWu公式と [係数還元の命題](#prop-top4d3-integral-reduction) により双方 $w_2=0$。
+[E8の偶単模性](../TOP4D2/index.md#prop-top4d2-e8-properties) と [双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) より各直和は偶です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) を使えば、任意の二元係数の二次の類を整数の類の還元として書けます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すると、$w_2$ と任意の二次の類との評価が零になります。第3節の非退化性から双方 $w_2=0$。
 
 (i) 正9、負1、符号数8なので [KSと符号数](#thm-top4d3-ks-signature) から $8/8=1$。KSが非零なので滑らかな構造は存在しません。
 
@@ -366,7 +366,7 @@ b^-&=8n+k.
 \end{aligned}
 $$
 
-よって符号数は $(8m+k)-(8n+k)=8(m-n)$。全てのブロックが偶なので任意の整数座標の自己交叉は偶数の和です。位相版の [Wu公式](#thm-top4d3-wu-degree-two) と [係数還元](#prop-top4d3-integral-reduction) によって $w_2=0$ であり、位相スピンです。
+よって符号数は $(8m+k)-(8n+k)=8(m-n)$。全てのブロックが偶なので任意の整数座標の自己交叉は偶数の和です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) で任意の二元係数の二次の類を整数から還元できます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すれば全ての評価が零になり、第3節の非退化性で $w_2=0$。従って位相スピンです。
 
 [KSと符号数](#thm-top4d3-ks-signature) を適用すると
 
