@@ -363,15 +363,13 @@ $$
 
 原点での微分を $D:V^*\to\mathbb C$ とします。双対性によりある $\alpha\in V$ が存在し、$D(\ell)=\ell(\alpha)$ です。
 
-第2節の局所原始関数による $j_\infty$ の表示を微分すれば、点 $P$ で接ベクトル $\xi$ に対して
+第2節の局所原始関数による $j_\infty$ の表示を、任意の座標円板の複素座標 $z$ で微分します。各正則微分を $\gamma=g_\gamma(z)dz$ と書くと、局所的に持ち上げた積分写像の導関数は汎関数 $\gamma\mapsto g_\gamma(z)$ です。これに $D$ を作用させれば
 
 $$
-(D\circ dj_\infty)_P(\xi)
-=D\bigl(\gamma\mapsto\gamma_P(\xi)\bigr)
-=\alpha_P(\xi)
+D\bigl(\gamma\mapsto g_\gamma(z)\bigr)=g_\alpha(z).
 $$
 
-となります。ところが $h\circ j_\infty=0$ なので、連鎖律と $dh_x=D$ から左辺は全ての点、全ての接ベクトルで零です。従って $\alpha=0$、よって $D=0$ です。
+ところが $h\circ j_\infty=0$ なので、連鎖律と $dh_x=D$ から左辺は各座標円板で恒等的に零です。従って $g_\alpha(z)=0$ が全ての座標円板で成り立ち、$\alpha=0$、よって $D=0$ です。
 
 微分が全域で零の正則写像は各座標近傍で定数です。定義域の連結性と $h(0)=0$ により $h=0$、従って $v=u_f$ です。
 
