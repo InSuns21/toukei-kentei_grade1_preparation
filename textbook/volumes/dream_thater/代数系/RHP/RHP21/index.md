@@ -211,7 +211,15 @@ $$
 <!-- formal-statement-start -->
 > **補題（成分高さの傾きへの移送）**
 >
-> 有限非空集合の各成分 $Z$ に実数 $h_Z,s_Z,\delta_Z,r_Z,d_Z$ があるとする。$D\ge0,\ T\ge3D+5,\ A>0,\ R,c_s,c_c,X\ge0,\ 0\le\rho<1,\ b_n,\delta'>0,\ E\ge1,\ C_1,C_2\ge0$ とする。
+> 有限非空集合の各成分 $Z$ に実数 $h_Z,s_Z,\delta_Z,r_Z,d_Z$ があるとする。以下の実パラメータ条件を課す。
+
+$$
+D\ge0,\quad T\ge3D+5,\quad A>0,\quad R,c_s,c_c,X\ge0,
+$$
+
+$$
+0\le\rho<1,\quad b_n,\delta'>0,\quad E\ge1,\quad C_1,C_2\ge0.
+$$
 >
 > **（a）次数・階数の比較**
 
