@@ -266,7 +266,7 @@ $$
 <!-- formal-statement-start -->
 > **系（高曲率における負曲率の相対消失）**
 >
-> 上の一般の初期下限を満たす Ricci フローの時空間点列で曲率行列を $A_j$ とし、Frobenius ノルム（行列成分の二乗和の平方根）が $L_j=\|A_j\|_F\to\infty$ を満たすとする。$w_j=\max(0,-\lambda_{\min}(A_j))$ とすると
+> 閉3次元多様体上の滑らかな非正規化 Ricci フローで、初期の最小断面曲率が全点で $-K$ 以上とする（$K>0$）。時空間点列の断面曲率尺度の曲率行列を $A_j$ とし、Frobenius ノルム（行列成分の二乗和の平方根）について $L_j=\|A_j\|_F\to\infty$ を仮定する。最小固有値の負の部分を $w_j$、トレースを $s_j$ とすると
 
 $$
 s_j\longrightarrow+\infty,\qquad
@@ -467,7 +467,7 @@ $$
 <!-- solution-start -->
 $B$ は対称行列の成分ごとの極限なので対称です。半正定値でないと仮定すれば、ある単位ベクトル $v$ と $\delta>0$ について $v^{\mathsf T}Bv=-2\delta$ とできます。
 
-行列の収束により十分大きな $j$ で $v^{\mathsf T}(A_j/b_j)v<-\delta$ です。最小固有値は単位方向の二次形式の最小値なので
+行列の収束により十分大きな $j$ で $v^{\mathsf T}(A_j/b_j)v<-\delta$ です。[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) によれば最小固有値は単位方向の二次形式の最小値なので
 
 $$
 x_j/b_j\le v^{\mathsf T}(A_j/b_j)v<-\delta.
