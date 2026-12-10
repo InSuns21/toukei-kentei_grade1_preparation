@@ -51,7 +51,7 @@ chapters:
     title: "選択平文攻撃と対称暗号"
   - id: MCR12
     path: textbook/volumes/dream_thater/計算系/MCR/MCR12
-    status: planned
+    status: completed
     title: "暗号利用モード"
   - id: MCR13
     path: textbook/volumes/dream_thater/計算系/MCR/MCR13

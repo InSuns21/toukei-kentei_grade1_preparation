@@ -12,3 +12,4 @@
 9. [MCR9 ブロック暗号の代数](textbook/volumes/dream_thater/計算系/MCR/MCR9/index.md)
 10. [MCR10 ストリーム暗号](textbook/volumes/dream_thater/計算系/MCR/MCR10/index.md)
 11. [MCR11 選択平文攻撃と対称暗号](textbook/volumes/dream_thater/計算系/MCR/MCR11/index.md)
+12. [MCR12 暗号利用モード](textbook/volumes/dream_thater/計算系/MCR/MCR12/index.md)
