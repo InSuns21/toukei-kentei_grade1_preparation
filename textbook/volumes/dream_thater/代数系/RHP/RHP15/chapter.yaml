@@ -1,0 +1,26 @@
+id: "RHP15"
+title: "Hecke損失と格子の余長"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP14, CATB1-05]
+official_scope: []
+learning_objectives:
+  - Smith指数と深さ別の例外生成元から有限DVR加群の余長を評価する
+  - 軌道の同時例外を数え三状態の格子比較からHecke作用の反復を証明する
+  - レベル比較と例外数の幾何級数により局所余長の上界を導く
+  - 剰余次数を含む大域指数を計算しL2・Z1・補助素数の入力を区別する
+definitions:
+  - { id: RHP15-DEF-01, name: "三状態の格子比較" }
+  - { id: RHP15-DEF-02, name: "重み付きHecke像格子" }
+theorems:
+  - { id: RHP15-PROP-01, name: "切断余長の層表示" }
+  - { id: RHP15-LEM-02, name: "例外生成元による余長評価" }
+  - { id: RHP15-LEM-03, name: "軌道の同時例外数" }
+  - { id: RHP15-THM-04, name: "軌道の反復と例外数" }
+  - { id: RHP15-THM-05, name: "Hecke損失から局所余長への移行" }
+canonical_examples: ["切断余長の層", "同時例外の基底テンソル", "三状態の格子", "重み付きHecke像"]
+problem_patterns: [RHP15-A1, RHP15-A2, RHP15-A3, RHP15-A4, RHP15-B1, RHP15-B2, RHP15-B3, RHP15-B4, RHP15-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
