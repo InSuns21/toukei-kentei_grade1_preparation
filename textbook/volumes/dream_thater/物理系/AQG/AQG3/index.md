@@ -20,7 +20,7 @@ $$
 
 です。つまり $p$ から出た信号が中継点を経て $q$ に届くための全ての中継点を集めます。開領域 $I^+(p)\cap I^-(q)$ と閉じた模型の $K_g(p,q)$ は、境界を含むかという点で区別します。一般の時空では $J^\pm$ が閉じていると無条件に仮定しません。[大域双曲的時空](../../../幾何系/LORG/LORG16/index.md#def-lorg16-global-hyperbolicity)では定義によりダイヤモンドがコンパクトです。
 
-座標で領域を固定する場合と比較しましょう。時間向きも引き戻した計量 $g'=\psi^*g$ と端点 $p'=\psi^{-1}(p)$、$q'=\psi^{-1}(q)$ を取ります。$\psi:M\to M$ は微分同相です。曲線 $\gamma(s)$ の速度を $\dot\gamma=d\gamma/ds$、$d\psi$ を写像 $\psi$ の接ベクトルへの微分と書きます。[関係的計量の同時変換不変性](../AQG2/index.md#prop-aqg2-relational-metric-invariance)で用いた引き戻しの定義により、各点で
+座標で領域を固定する場合と比較しましょう。時間向きも引き戻した計量 $g'=\psi^*g$ と端点 $p'=\psi^{-1}(p)$、$q'=\psi^{-1}(q)$ を取ります。$\psi:M\to M$ は微分同相です。曲線 $\gamma(s)$ の速度を $\dot\gamma=d\gamma/ds$、$d\psi$ を写像 $\psi$ の接ベクトルへの微分と書きます。[関係的計量の同時変換不変性](../AQG2/index.md#prop-aqg2-relational-metric-invariance)で用いた計量の変換式を、二つの引数に同じ曲線速度を入れて適用すると、各点で
 
 $$
 g'(\dot\gamma,\dot\gamma)
