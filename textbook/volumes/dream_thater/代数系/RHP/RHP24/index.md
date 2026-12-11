@@ -6,7 +6,11 @@
 
 前講の[固有射影の合同欠陥](../RHP23/index.md#def-rhp23-defect)は、体の上で分離できる固有成分を整数格子で分離する費用を測った。ここからは合同を生む表現の拡大と変形を調べる。局所的に許される拡大が大域的にどれだけ残るかを群で測り、次講の一様評価につなげたい。
 
-数体 $F$ の代数閉包を $\overline F$、絶対Galois群を $G_F=\operatorname{Gal}(\overline F/F)$ とする。有限Galois部分拡大への制限で得られる射有限位相を入れる。素点 $v$ の上に延長した素点を選び、その安定化群を分解群 $D_v$、剰余体への作用の核を惰性群 $I_v$ とする。有限素点では有限Galois拡大での[惰性群と剰余体の作用の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)を逆極限に取ると、$D_v/I_v$ は剰余体の絶対Galois群であり、算術的Frobenius（剰余体で $x\mapsto x^{q_v}$、$q_v$ は剰余体の位数）が位相的に生成する。
+数体 $F$ の代数閉包を $\overline F$、絶対Galois群を $G_F=\operatorname{Gal}(\overline F/F)$ とする。有限Galois部分拡大への制限で得られる射有限位相を入れる。
+
+素点 $v$ の上に延長した素点を選び、その安定化群を分解群 $D_v$、剰余体への作用の核を惰性群 $I_v$ とする。
+
+有限素点では有限Galois拡大での[惰性群と剰余体の作用の完全列](../../ANF/ANF13/index.md#thm-anf13-inertia-exact)を逆極限に取ると、$D_v/I_v$ は剰余体の絶対Galois群であり、算術的Frobenius（剰余体で $x\mapsto x^{q_v}$、$q_v$ は剰余体の位数）が位相的に生成する。
 
 係数素数を $\ell$ とする。[円分指標](../../BSD/BSD8/index.md#def-bsd8-cyclotomic-character) $\chi:G_F\to\mathbb Z_\ell^\times$ は、各 $\ell^n$ 乗単位根 $\zeta$ への作用 $g\zeta=\zeta^{\chi(g)\bmod\ell^n}$ を集めた連続指標である。[円分Galois群の制限列](../../IWA/IWA2/index.md#prop-iwa2-cyclotomic-restriction)の整合性がここで必要となる。
 
@@ -196,7 +200,11 @@ $$
 A_n^D\simeq(\mathbb Z/\ell^n\mathbb Z)(1+e).
 $$
 
-[IWA18の連続2次群コホモロジー](../../IWA/IWA18/index.md#def-iwa18-h2)は2変数の余サイクルを余境界で割った群である。連続写像 $Y:G\to A$ に対して2次余境界は $dY(g,h)=gY(h)-Y(gh)+Y(g)$ と書く。$K_S^i(F,A)$ を $H^i(G_{F,S},A)$ から $S$ の局所群への制限の核とする。奇素数 $\ell$、有限係数、$S$ が分岐素点・$\ell$ 上の素点・無限素点を含む条件の下で、[Poitou–Tate双対の核の対応](../../IWA/IWA18/index.md#thm-iwa18-poitou-tate)を $A_n$ に適用すると
+[IWA18の連続2次群コホモロジー](../../IWA/IWA18/index.md#def-iwa18-h2)は2変数の余サイクルを余境界で割った群である。連続写像 $Y:G\to A$ に対して2次余境界は $dY(g,h)=gY(h)-Y(gh)+Y(g)$ と書く。
+
+$K_S^i(F,A)$ を $H^i(G_{F,S},A)$ から $S$ の局所群への制限の核とする。
+
+奇素数 $\ell$、有限係数、$S$ が分岐素点・$\ell$ 上の素点・無限素点を含む条件の下で、[Poitou–Tate双対の核の対応](../../IWA/IWA18/index.md#thm-iwa18-poitou-tate)を $A_n$ に適用すると
 
 $$
 K_S^1(F,A_n)\simeq K_S^2(F,A_n^D)^\vee
@@ -307,7 +315,7 @@ $
 <!-- definition-example-start: def-rhp24-deformation-lift -->
 **定義の確認**
 
-$G=C_2$、$k=\mathbb F_3$ とし、生成元を $s$ とする。一次変形 $\rho(s)=-1$ に対して $\rho_2(s)=-1$ とおけば二次の環でも $(-1)^2=1$ なので群準同型となる。有限群からの写像なので連続であり、法 $\epsilon^2$ で元の値 $-1$ に戻る。従ってこれは持上げである。
+$G=C_2$、$k=\mathbb F_3$ とし、生成元を $s$ とする。一次変形 $\rho(s)=-1$ に対して $\rho_2(s)=-1$ とおけば二次の環でも $(-1)^2=1$ なので群準同型となる。有限群からの写像なので連続であり、法 $\epsilon^2$ で元の値 $-1$ に戻る。従ってこれは変形の持上げである。
 <!-- definition-example-end -->
 
 <a id="prop-rhp24-second-order-obstruction"></a>
@@ -353,7 +361,7 @@ $$
 
 従って $z$ は2次余サイクルである。
 
-持上げの候補を $(1+\epsilon X(g)+\epsilon^2Y(g))\bar\rho(g)$ と書く。括弧内は還元が1であり、逆は $1-\epsilon X+\epsilon^2(X^2-Y)$。積の二次係数を比較すると
+[変形の持上げ](#def-rhp24-deformation-lift)の候補を $(1+\epsilon X(g)+\epsilon^2Y(g))\bar\rho(g)$ と書く。括弧内は還元が1であり、逆は $1-\epsilon X+\epsilon^2(X^2-Y)$。積の二次係数を比較すると
 
 $$
 Y(gh)=Y(g)+g\cdot Y(h)+X(g)(g\cdot X(h)).
@@ -362,7 +370,7 @@ $$
 すなわち $dY=-z$ である。連続な $Y$ が存在することは $z$ が2次余境界であることと同値である。一次の条件は既に成立しており、これ以外に法 $\epsilon^3$ の積で比較する係数はない。
 <!-- proof-end -->
 
-これは特定の係数環の持上げ障害である。局所的な持上げを指定するときには $Y$ の制限も条件となるので、大域の $H^2$ が零というだけで任意の指定局所条件を満たせるとはいえない。
+これは特定の係数環に関する二次変形の持上げ障害である。各素点で変形の持上げを指定するときには $Y$ の制限も条件となるので、大域の $H^2$ が零というだけで任意の指定局所条件を満たせるとはいえない。
 
 ## 6. 形式証明の条件へ戻る
 
@@ -520,7 +528,7 @@ $$
 $G=C_2$、$k=\mathbb F_2$、階数1の自明残余表現とし、生成元 $s$ の一次変形を $1+\epsilon$ とする。法 $\epsilon^3$ へ持ち上がるか。二次の障害も計算せよ。
 
 <!-- solution-start -->
-一次では $(1+\epsilon)^2=1$ が $k[\epsilon]/(\epsilon^2)$ で成り立つので準同型である。二次の候補は $1+\epsilon+b\epsilon^2$ ($b\in k$)。二乗すると標数2のため交差項は零で、法 $\epsilon^3$ では $1+\epsilon^2\ne1$。よって持上げはない。
+一次では $(1+\epsilon)^2=1$ が $k[\epsilon]/(\epsilon^2)$ で成り立つので準同型である。二次の候補は $1+\epsilon+b\epsilon^2$ ($b\in k$)。二乗すると標数2のため交差項は零で、法 $\epsilon^3$ では $1+\epsilon^2\ne1$。よって変形の持上げはない。
 
 [二次変形の持上げ障害](#prop-rhp24-second-order-obstruction)の $X(1)=0,X(s)=1$ から $z(s,s)=1$、他の組では零。もし $z=dY$ なら $(1,1)$ で $Y(1)=0$、$(s,s)$ で $dY(s,s)=2Y(s)-Y(1)=0$ となり矛盾する。従って第2コホモロジーの非零類である。
 <!-- solution-end -->
