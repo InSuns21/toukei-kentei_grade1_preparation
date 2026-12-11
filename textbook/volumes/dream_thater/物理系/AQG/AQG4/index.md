@@ -226,7 +226,15 @@ $$
 
 $\Lambda^{\mathsf T}\eta\Lambda=\eta$ の行列式を取ると $(\det\Lambda)^2=1$ なので可逆です。逆は $\Lambda^{-1}=\eta^{-1}\Lambda^{\mathsf T}\eta$、従って $\widetilde F=(\Lambda E)^{-1}=F\Lambda^{-1}$。一意性は $\widetilde E=\Lambda E$ の右に $E^{-1}$ を掛ければ従います。
 
-向きが同じなら $\det\widetilde E/\det E>0$ なので $\det\Lambda=1$。逆四脚の時間軸は $\widetilde e_0=e_a(\Lambda^{-1})^a{}_0$。両時間軸が未来向きなら $g(e_0,\widetilde e_0)<0$ です。直交性から左辺は $-(\Lambda^{-1})^0{}_0$。逆行列公式より $(\Lambda^{-1})^0{}_0=\Lambda^0{}_0$ だから $\Lambda^0{}_0>0$ を得ます。逆にこの二条件を満たせば逆四脚の向きは保たれ、$\widetilde e_0$ は時間的で $g(e_0,\widetilde e_0)<0$ なので未来向きです。
+向きが同じなら $\det\widetilde E/\det E>0$ なので $\det\Lambda=1$。
+
+逆四脚の時間軸は $\widetilde e_0=e_a(\Lambda^{-1})^a{}_0$。両時間軸が未来向きなら、直交性と逆行列の式により
+
+$$
+0>g(e_0,\widetilde e_0)=-(\Lambda^{-1})^0{}_0=-\Lambda^0{}_0.
+$$
+
+従って $\Lambda^0{}_0>0$ を得ます。逆にこの二条件を満たせば逆四脚の向きは保たれ、$\widetilde e_0$ は時間的で $g(e_0,\widetilde e_0)<0$ なので未来向きです。
 <!-- proof-end -->
 
 群としての条件も確認できます。二つのLorentz行列 $L,K$ の積は $(LK)^{\mathsf T}\eta LK=K^{\mathsf T}\eta K=\eta$ で、逆行列も同じ条件を満たします。未来向き時間的な内部ベクトルの像は時間的であり、未来向き時間錐の連結性から、$L^0{}_0>0$ なら未来錐全体を未来錐へ移します。逆も未来錐を保つことは $(L^{-1})^0{}_0=L^0{}_0$ から分かります。従って向きと時間向きを保つものも積・逆元で閉じています。
@@ -293,7 +301,29 @@ $A$ の時間・空間混合成分は $A^0{}_i=A^i{}_0$ の三個、空間内の
 
 [枠束の主束構造](../../../幾何系/GBG/GBG2/index.md#thm-gbg2-frame-principal) では基底の取り替えが右作用でした。ここでは余枠 $E$ に対する左作用を用いているため、逆四脚 $F$ は右から $\Lambda^{-1}$ を掛けて変換します。向き・時間向き付き時空では適合する逆四脚の集合が $SO^+(1,3)$ の枠束を作ります。局所存在は第2節で示しました。同じ点の二つの適合枠を結ぶ群要素が一意であることは [局所Lorentz同値性](#thm-aqg4-same-metric) から従い、局所四脚を選べば枠はその群要素で滑らかに表示できます。
 
-近傍 $U_i,U_j$ で同じ計量の余枠を取り、重なりの一点で共通の座標基底に対する行列を $E_i,E_j$ とします（異なる座標表示を直接比較する場合は先に座標変換する必要があります）。重なりで $E_j=\Lambda_{ji}E_i$。三重の重なりでは $E_k=\Lambda_{kj}\Lambda_{ji}E_i$ なので $E_i$ の可逆性から $\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}$ です。これは [局所sectionと同変自明化の対応](../../../幾何系/GBG/GBG3/index.md#thm-gbg3-section-trivialization) で扱う局所的な枠選択の具体例です。内部ベクトルの成分 $V_i=E_iv$ は $V_j=\Lambda_{ji}V_i$ と変わりますが、$\eta(V_i,V_i)=g(v,v)$ は変わりません。[結合束の局所成分の変換則](../../../幾何系/GBG/GBG4/index.md#thm-gbg4-component-transformation) では右作用の群元を $g_{ij}$ と書いています。ここでは $F_j=F_i\Lambda_{ji}^{-1}$ なので $g_{ij}=\Lambda_{ji}^{-1}$、標準表現では $g_{ij}^{-1}V_i=\Lambda_{ji}V_i$ と対応します。
+近傍 $U_i,U_j$ で同じ計量の余枠を取り、重なりの一点で共通の座標基底に対する行列を $E_i,E_j$ とします（異なる座標表示を直接比較する場合は先に座標変換する必要があります）。重なりで $E_j=\Lambda_{ji}E_i$ です。三重の重なりでは
+
+$$
+E_k=\Lambda_{kj}E_j=\Lambda_{kj}\Lambda_{ji}E_i.
+$$
+
+一方 $E_k=\Lambda_{ki}E_i$ なので、右から $E_i^{-1}$ を掛けて
+
+$$
+\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}
+$$
+
+を得ます。これは [局所sectionと同変自明化の対応](../../../幾何系/GBG/GBG3/index.md#thm-gbg3-section-trivialization) で扱う局所的な枠選択の具体例です。
+
+内部ベクトルの成分 $V_i=E_iv$ は $V_j=\Lambda_{ji}V_i$ と変わりますが、$\eta(V_i,V_i)=g(v,v)$ は変わりません。
+
+[結合束の局所成分の変換則](../../../幾何系/GBG/GBG4/index.md#thm-gbg4-component-transformation) では右作用の群元を $g_{ij}$ と書いています。ここでは逆四脚が $F_j=F_i\Lambda_{ji}^{-1}$ と変わるので、$g_{ij}=\Lambda_{ji}^{-1}$ です。標準表現では
+
+$$
+g_{ij}^{-1}V_i=\Lambda_{ji}V_i=V_j
+$$
+
+と対応します。
 
 ところが $\Lambda$ が位置依存なら、[外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数0の関数と1形式に適用すると
 
@@ -352,7 +382,12 @@ $D_1=\operatorname{diag}(1,-1,1,1)$、$D_2=\operatorname{diag}(-1,-1,1,1)$ はLo
 <!-- solution-start -->
 **詳細解答**
 
-対角成分はすべて $\pm1$ なので $D_i^{\mathsf T}\eta D_i=\eta$。一定行列だから滑らかであり、両者とも [局所Lorentz変換](#def-aqg4-local-lorentz) である。$D_1$ は行列式 $-1$、時間成分 $+1$ なので向きのみ反転する。$D_2$ は行列式 $+1$、時間成分 $-1$ なので時間向きのみ反転する。どちらも $SO^+(1,3)$ に属さない。
+対角成分はすべて $\pm1$ なので $D_i^{\mathsf T}\eta D_i=\eta$。一定行列だから滑らかであり、両者とも [局所Lorentz変換](#def-aqg4-local-lorentz) である。
+
+- $D_1$ は行列式 $-1$、時間成分 $+1$ なので向きのみ反転する。
+- $D_2$ は行列式 $+1$、時間成分 $-1$ なので時間向きのみ反転する。
+
+どちらも $SO^+(1,3)$ に属さない。
 <!-- solution-end -->
 
 <a id="ex-aqg4-a04"></a>
@@ -430,7 +465,21 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-代入すると $E_k=\Lambda_{kj}\Lambda_{ji}E_i$。$E_i$ は可逆なので [局所Lorentz同値性](#thm-aqg4-same-metric) の一意性より $\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}$。逆行列を取ると $F_k=F_i\Lambda_{ji}^{-1}\Lambda_{kj}^{-1}$ であり、順序が反転する。座標成分 $v$ は固定して内部成分を $V_i=E_iv$ と書くと $V_k=\Lambda_{ki}V_i$。従って $F_kV_k=F_i\Lambda_{ki}^{-1}\Lambda_{ki}V_i=F_iV_i=v$。内部成分を変えても元のベクトルは同じである。
+代入すると $E_k=\Lambda_{kj}\Lambda_{ji}E_i$。$E_i$ は可逆なので [局所Lorentz同値性](#thm-aqg4-same-metric) の一意性より
+
+$$
+\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}.
+$$
+
+逆行列を取ると $F_k=F_i\Lambda_{ji}^{-1}\Lambda_{kj}^{-1}$ であり、順序が反転する。
+
+座標成分 $v$ は固定して内部成分を $V_i=E_iv$ と書くと $V_k=\Lambda_{ki}V_i$。従って
+
+$$
+F_kV_k=F_i\Lambda_{ki}^{-1}\Lambda_{ki}V_i=F_iV_i=v.
+$$
+
+内部成分を変えても元のベクトルは同じである。
 <!-- solution-end -->
 
 <a id="ex-aqg4-b04"></a>
@@ -474,7 +523,12 @@ $$
 
 - Level: C
 
-Minkowski余枠 $(dt,dx,dy,dz)$ に $\chi(x)=kx$（$k\ne0$）の第1空間方向ブーストを施す。(1) 計量が不変であること、(2) 逆四脚の時間・第1空間軸、(3) $d\widetilde e^0,d\widetilde e^1$ を求めよ。(4) $de^a=0$ が局所Lorentz変換で保存される条件ではないことを説明せよ。
+Minkowski余枠 $(dt,dx,dy,dz)$ に $\chi(x)=kx$（$k\ne0$）の第1空間方向ブーストを施す。
+
+1. 計量が不変であることを示せ。
+2. 逆四脚の時間・第1空間軸を求めよ。
+3. $d\widetilde e^0,d\widetilde e^1$ を求めよ。
+4. $de^a=0$ が局所Lorentz変換で保存される条件ではないことを説明せよ。
 
 <!-- solution-start -->
 **詳細解答**
