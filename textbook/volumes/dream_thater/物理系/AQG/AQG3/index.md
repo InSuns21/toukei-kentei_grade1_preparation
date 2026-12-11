@@ -288,7 +288,7 @@ u_\alpha'(s)=(\cos s\cos\alpha,\cos s\sin\alpha,-\sin s),
 \qquad u_\alpha''(s)=-u_\alpha(s).
 $$
 
-$|u_\alpha|=|u_\alpha'|=1$ で、球面の法線方向は $u_\alpha$ です。[Gaussの公式](../../../幾何系/GEO/GEO11/index.md#prop-geo11-gauss-formula)によれば球面の共変加速度は周囲の加速度の接成分なので零となり、[測地線の定義](../../../幾何系/GEO/GEO14/index.md#def-geo14-geodesic)を満たします。積計量では各成分の測地線方程式が分離します。[Lorentz計量のLevi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)の座標公式で、計量の混合成分が零で各ブロックが他の因子の座標に依存しないため、混合した接続係数が全て零になるからです。時間と $z$ の座標も一次式です。よって $(s,u_\alpha(s),0)$ は光的測地線です。速度二乗も $-1+|u_\alpha'|^2=0$ となります。
+$|u_\alpha|=|u_\alpha'|=1$ で、球面の法線方向は $u_\alpha$ です。[超曲面の Gauss 公式と Christoffel 係数](../../../幾何系/GEO/GEO11/index.md#prop-geo11-gauss-formula)によれば球面の共変加速度は周囲の加速度の接成分なので零となり、[測地線の定義](../../../幾何系/GEO/GEO14/index.md#def-geo14-geodesic)を満たします。積計量では各成分の測地線方程式が分離します。[Lorentz計量のLevi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)の座標公式で、計量の混合成分が零で各ブロックが他の因子の座標に依存しないため、混合した接続係数が全て零になるからです。時間と $z$ の座標も一次式です。よって $(s,u_\alpha(s),0)$ は光的測地線です。速度二乗も $-1+|u_\alpha'|^2=0$ となります。
 
 $s=\pi$ では全ての $\alpha$ が南極に達します。方向の変化による微分は
 
