@@ -14,7 +14,7 @@
 
 入口を固定して比較したいので、まず入口から出発する相対ハンドル分解を選びます。[指数順の相対ハンドル分解の存在](../CBO7/index.md#prop-cbo7-ordered-decomposition) によって有限分解を取れます。[普遍被覆上の相対ハンドル鎖](../CBO8/index.md#thm-cbo8-lifted-chain) を $C$ とします。各次数の基底 $c_j$ はハンドルの芯の持上げと向き、順序を指定して取ります。
 
-同定した基本群の整数群環上で、$C$ は有限自由鎖です。入口の包含がホモトピー同値なので全次数で $\ker d_j=\operatorname{im}d_{j+1}$ です。[有限自由非輪状鎖の収縮](../CBO9/index.md#thm-cbo9-contraction-existence) により正規化された収縮 $s$ が存在します。奇数次数から偶数次数への $(d+s)$ の制限の行列を $T_s$ とすれば、CBO9の規約で捩率はその可逆行列の類です。
+同定した基本群の整数群環上で、$C$ は有限自由鎖です。入口の包含がホモトピー同値なので全次数で $\ker d_j=\operatorname{im}d_{j+1}$ です。[有限自由非輪状鎖の収縮](../CBO9/index.md#thm-cbo9-contraction-existence) により正規化された収縮 $s$ が存在します。奇数次数から偶数次数への $(d+s)$ の制限の行列を $T_s$ とすれば、CBO9の規約で捩率はその可逆行列の類です。値域は [Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) $\operatorname{Wh}(G)$ です。
 
 <a id="def-cbo10-h-cobordism-torsion"></a>
 
@@ -30,7 +30,7 @@ $$
 > とする。右辺は奇数次数から偶数次数への規約による鎖の Whitehead torsion である。
 <!-- formal-statement-end -->
 
-ここで $\operatorname{Wh}(G)$ は [Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) です。[収縮の選択独立性と基底変更公式](../CBO9/index.md#thm-cbo9-torsion-independence) により、固定した分解の収縮・芯の向き・持上げ・順序を変えても類は同じです。
+[収縮の選択独立性と基底変更公式](../CBO9/index.md#thm-cbo9-torsion-independence) により、固定した分解の収縮・芯の向き・持上げ・順序を変えても類は同じです。
 
 さらに、異なるハンドル分解で計算した類も一致し、入口を固定する微分同相で不変となります。この幾何的な不変性には鎖の選択独立性だけでは足りず、ハンドル鎖と細分に関する位相的な捩率の比較が必要です。本講では Wolfgang Lück, [A Basic Introduction to Surgery Theory](https://www.math.uni-bonn.de/people/lueck/data/ictp.pdf) (2004年10月27日版), 第1章 §1.4、第2章 §2.2（定理1.1の証明末尾）からこの比較と不変性を引用します。左・右の群環作用や偶奇の規約が異なるときは群元の逆を取る反転による行列の転置、または類の符号反転で換算します。いずれも Whitehead群の全単射を与えるので、零性と全ての類の実現という結論は変わりません。
 
@@ -42,7 +42,7 @@ $M$ を任意の閉連結向き付き滑らかな多様体として $W=M\times[0
 入口から出口まで臨界点のない高さ $t$ があり、相対ハンドルは零個です。従って各 $C_j=0$ で、[Whitehead torsion の定義](../CBO9/index.md#def-cbo9-torsion) の零階数の場合に該当します。安定一般線形群の単位元の類は零なので $\tau(W,M)=0$ です。
 <!-- definition-example-end -->
 
-入口捩率が零となる h-cobordism に名前を付けます。この条件は相対ホモロジーが零という条件より強いものです。
+入口捩率が零となる h-cobordism に名前を付けます。この条件は相対ホモロジーが零という条件より強いものです（第5節で非零の場合の実現を扱います）。
 
 <a id="def-cbo10-s-cobordism"></a>
 
