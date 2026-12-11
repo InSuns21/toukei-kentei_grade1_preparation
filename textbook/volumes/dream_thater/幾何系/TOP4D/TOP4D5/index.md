@@ -180,7 +180,7 @@ $$
 
 $a=i,b\ne i$ なら片側だけを展開し、$L_{ib}'=L_{ib}+\sigma L_{jb}$ です。残りの行と列では両基底が変わりません。
 
-$P$ は単位行列の第 $i$ 列に第 $j$ 列の $\sigma$ 倍を加えたものなので、行列式の交代多重線形性により $\det P=1$ です。従って
+$P$ は単位行列の第 $i$ 列に第 $j$ 列の $\sigma$ 倍を加えたものなので、[行列式の交代多重線形性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-alternating-multilinear)により $\det P=1$ です。従って
 
 $$
 \det L'=(\det P)^2\det L=\det L.
