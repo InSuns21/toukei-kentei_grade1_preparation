@@ -1,0 +1,30 @@
+id: CBO9
+title: "Whitehead torsion・K1・Wh群と計算例"
+volume: foundations
+status: supplementary
+prerequisites: [CBO8, FLD5]
+official_scope: []
+learning_objectives:
+  - 安定一般線形群と代数的K1群を定義し基本行列の類を計算できる
+  - Whitehead群で符号と持上げの変更が消える理由を説明できる
+  - 有限自由非輪状鎖の収縮と偶奇間の可逆行列を構成できる
+  - 収縮の選択独立性と基底変更公式を導出できる
+  - 位数5の巡回群の単元を計算し非零捩率を検出できる
+definitions:
+  - { id: CBO9-DEF-01, name: 安定一般線形群 }
+  - { id: CBO9-DEF-02, name: 代数的K1群 }
+  - { id: CBO9-DEF-03, name: Whitehead群 }
+  - { id: CBO9-DEF-04, name: 正規化された鎖収縮 }
+  - { id: CBO9-DEF-05, name: Whitehead torsion }
+theorems:
+  - { id: CBO9-PROP-01, name: 基本行列と安定直和のK1計算 }
+  - { id: CBO9-THM-02, name: 有限自由非輪状鎖の収縮 }
+  - { id: CBO9-LEM-03, name: 直和因子間の加算のK1消滅 }
+  - { id: CBO9-THM-04, name: 収縮の選択独立性と基底変更公式 }
+  - { id: CBO9-PROP-05, name: 位数5の巡回群の非零類 }
+canonical_examples: [二項鎖の捩率, 三項鎖の収縮, 位数5の巡回群の単元]
+problem_patterns: [CBO9-A01, CBO9-A02, CBO9-A03, CBO9-A04, CBO9-B01, CBO9-B02, CBO9-B03, CBO9-B04, CBO9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

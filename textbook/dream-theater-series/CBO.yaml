@@ -12,7 +12,7 @@ chapters:
   - { id: CBO6, path: textbook/volumes/dream_thater/幾何系/CBO/CBO6, status: completed, title: "Whitney trickで代数的交叉を幾何的交叉にする条件" }
   - { id: CBO7, path: textbook/volumes/dream_thater/幾何系/CBO/CBO7, status: completed, title: "相殺の実行とSmaleのh-cobordism定理 — Wの次元6以上" }
   - { id: CBO8, path: textbook/volumes/dream_thater/幾何系/CBO/CBO8, status: completed, title: "非単連結の場合：群環の交叉係数と基点の道" }
-  - { id: CBO9, path: textbook/volumes/dream_thater/幾何系/CBO/CBO9, status: planned, title: "Whitehead torsion・K1・Wh群と計算例" }
+  - { id: CBO9, path: textbook/volumes/dream_thater/幾何系/CBO/CBO9, status: completed, title: "Whitehead torsion・K1・Wh群と計算例" }
   - { id: CBO10, path: textbook/volumes/dream_thater/幾何系/CBO/CBO10, status: planned, title: "s-cobordism定理・torsion零の条件・実現の引用境界" }
   - { id: CBO11, path: textbook/volumes/dream_thater/幾何系/CBO/CBO11, status: planned, title: "ホモトピー球面から二円板の貼り合わせへ（n>=6）" }
   - { id: CBO12, path: textbook/volumes/dream_thater/幾何系/CBO/CBO12, status: planned, title: "Alexander trick・位相同相の結論・滑らかな延長の限界" }

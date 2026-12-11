@@ -1,0 +1,58 @@
+chapter: CBO9
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO8, FLD5]
+forward_references: []
+contextual_alias_bindings:
+  交換子: algebra.group-commutator
+concepts:
+  - id: cbo.stable-gl
+    name: 安定一般線形群
+    kind: definition
+    introduction: formal
+    requires: [cbo.integral-group-ring, algebra.free-module]
+  - id: cbo.k1
+    name: 代数的K1群
+    kind: definition
+    introduction: formal
+    requires: [cbo.stable-gl, algebra.commutator-subgroup, algebra.commutator-maximal-abelian-quotient]
+  - id: cbo.elementary-k1
+    name: 基本行列と安定直和のK1計算
+    kind: proposition
+    introduction: formal
+    requires: [cbo.k1]
+  - id: cbo.whitehead-group
+    name: Whitehead群
+    kind: definition
+    introduction: formal
+    requires: [cbo.k1, cbo.intersection-path-change]
+  - id: cbo.contraction
+    name: 正規化された鎖収縮
+    kind: definition
+    introduction: formal
+    requires: [cbo.acyclicity, algebra.right-module]
+  - id: cbo.contraction-existence
+    name: 有限自由非輪状鎖の収縮
+    kind: theorem
+    introduction: formal
+    requires: [cbo.contraction, cbo.acyclicity, algebra.free-module]
+  - id: cbo.torsion
+    name: Whitehead torsion
+    kind: definition
+    introduction: formal
+    requires: [cbo.contraction-existence, cbo.whitehead-group]
+  - id: cbo.off-diagonal
+    name: 直和因子間の加算のK1消滅
+    kind: lemma
+    introduction: formal
+    requires: [cbo.k1]
+  - id: cbo.torsion-independence
+    name: 収縮の選択独立性と基底変更公式
+    kind: theorem
+    introduction: formal
+    requires: [cbo.torsion, cbo.off-diagonal, cbo.elementary-k1, cbo.intersection-path-change]
+  - id: cbo.nonzero-unit
+    name: 位数5の巡回群の非零類
+    kind: proposition
+    introduction: formal
+    requires: [cbo.whitehead-group, cbo.integral-group-ring]
