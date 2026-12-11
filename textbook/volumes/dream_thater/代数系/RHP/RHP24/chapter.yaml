@@ -2,7 +2,7 @@ id: "RHP24"
 title: "Tate twistとGalois表現の局所大域問題"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP23, IWA2, IWA18]
+prerequisites: [RHP23, ANF13, IWA2, IWA18]
 official_scope: []
 learning_objectives:
   - 円分指標による捻りとFrobeniusの向きを計算する
