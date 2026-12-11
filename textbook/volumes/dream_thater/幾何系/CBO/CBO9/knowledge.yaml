@@ -1,7 +1,7 @@
 chapter: CBO9
 scope: dream-theater
 coverage: complete
-prerequisites: [CBO8]
+prerequisites: [CBO8, FLD5]
 forward_references: []
 concepts:
   - id: cbo.stable-gl
@@ -13,7 +13,7 @@ concepts:
     name: 代数的K1群
     kind: definition
     introduction: formal
-    requires: [cbo.stable-gl]
+    requires: [cbo.stable-gl, algebra.commutator-subgroup, algebra.commutator-maximal-abelian-quotient]
   - id: cbo.elementary-k1
     name: 基本行列と安定直和のK1計算
     kind: proposition
@@ -50,7 +50,7 @@ concepts:
     introduction: formal
     requires: [cbo.torsion, cbo.off-diagonal, cbo.elementary-k1, cbo.intersection-path-change]
   - id: cbo.nonzero-unit
-    name: 五位数巡回群の非零類
+    name: 位数5の巡回群の非零類
     kind: proposition
     introduction: formal
     requires: [cbo.whitehead-group, cbo.integral-group-ring]
