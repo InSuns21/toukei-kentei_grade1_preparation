@@ -10,3 +10,4 @@
 7. [CBO7 相殺の実行とSmaleのh-cobordism定理 — Wの次元6以上](textbook/volumes/dream_thater/幾何系/CBO/CBO7/index.md)
 8. [CBO8 非単連結の場合：群環の交叉係数と基点の道](textbook/volumes/dream_thater/幾何系/CBO/CBO8/index.md)
 9. [CBO9 Whitehead torsion・K1・Wh群と計算例](textbook/volumes/dream_thater/幾何系/CBO/CBO9/index.md)
+10. [CBO10 s-cobordism定理・torsion零の条件・実現の引用境界](textbook/volumes/dream_thater/幾何系/CBO/CBO10/index.md)

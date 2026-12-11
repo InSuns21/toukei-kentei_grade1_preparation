@@ -1,0 +1,31 @@
+chapter: CBO10
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO7, CBO9]
+forward_references: []
+concepts:
+  - id: cbo.h-cobordism-torsion
+    name: h-cobordismの入口捩率
+    kind: definition
+    introduction: formal
+    requires: [cbo.h-cobordism, cbo.lifted-handle-chain, cbo.torsion, cbo.torsion-independence]
+  - id: cbo.s-cobordism
+    name: s-cobordism
+    kind: definition
+    introduction: formal
+    requires: [cbo.h-cobordism-torsion]
+  - id: cbo.two-term-torsion-test
+    name: 二項相対鎖の零捩率判定
+    kind: proposition
+    introduction: formal
+    requires: [cbo.torsion, cbo.elementary-k1, cbo.whitehead-group, cbo.augmentation-intersection]
+  - id: cbo.trivial-whitehead-group
+    name: 自明群のWhitehead群の消滅
+    kind: proposition
+    introduction: formal
+    requires: [cbo.whitehead-group, cbo.elementary-k1]
+  - id: cbo.s-cobordism-theorem
+    name: s-cobordism定理
+    kind: theorem
+    introduction: formal
+    requires: [cbo.s-cobordism, cbo.h-cobordism-torsion]
