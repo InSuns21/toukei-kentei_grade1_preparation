@@ -1,14 +1,17 @@
 chapter: RHP24
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP23, ANF13, IWA2, IWA18]
+prerequisites: [RHP23, ANF13, IWA2, IWA18, BSD8, CATB8-02]
 forward_references: []
+# 同じ語でも被覆空間の持上げではなく係数環に関する変形の持上げを扱う。
+contextual_alias_bindings:
+  持上げ: rh-proof-study.deformation-lift
 concepts:
   - id: rh-proof-study.tate-twist
     name: "Tate twist"
     kind: definition
     introduction: formal
-    requires: []
+    requires: [elliptic-curve.cyclotomic-character]
   - id: rh-proof-study.procyclic-h1
     name: "射有限巡回群の第1コホモロジー"
     kind: proposition
@@ -39,11 +42,16 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [rh-proof-study.first-order-deformation, number-theory.iwa18-h1]
+  - id: rh-proof-study.deformation-lift
+    name: "変形の持上げ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.first-order-deformation]
   - id: rh-proof-study.second-order-obstruction
     name: "二次変形の持上げ障害"
     kind: proposition
     introduction: formal
-    requires: [rh-proof-study.deformation-tangent-h1, number-theory.iwa18-h2]
+    requires: [rh-proof-study.deformation-tangent-h1, rh-proof-study.deformation-lift, number-theory.iwa18-h2]
   - id: rh-proof-study.cocycle-normalization
     name: "単位差による余サイクルの正規化"
     kind: proposition
