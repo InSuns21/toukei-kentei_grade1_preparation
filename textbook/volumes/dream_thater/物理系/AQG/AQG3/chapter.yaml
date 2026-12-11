@@ -1,0 +1,35 @@
+id: AQG3
+title: "有限時空領域・因果ダイヤモンド"
+volume: foundations
+status: supplementary
+prerequisites: [AQG2, LORG16, LORG18]
+official_scope: []
+learning_objectives:
+  - 因果ダイヤモンドを二つの到達条件から計算する
+  - 計量と端点の同時変換による領域の対応を説明する
+  - 平坦ダイヤモンドの光的境界と先端側切断面を求める
+  - 球面切断の誘導計量と面積を計算する
+  - 共役点と大域的な光線の重複による境界座標の限界を区別する
+definitions:
+  - { id: AQG3-DEF-01, name: 先端を切断した平坦ダイヤモンド }
+theorems:
+  - { id: AQG3-PROP-01, name: 静止端点を持つ平坦ダイヤモンドの切断 }
+  - { id: AQG3-PROP-02, name: 平坦ダイヤモンドの球面切断の面積 }
+canonical_examples:
+  - 静止端点の平坦ダイヤモンド
+  - 先端の切断と交差面
+  - 単位球面での光線の集束
+  - 周期空間における光線の重複
+problem_patterns:
+  - AQG3-CAUSAL-MEMBERSHIP
+  - AQG3-TRUNCATION
+  - AQG3-NULL-NORMAL
+  - AQG3-AREA-RATIO
+  - AQG3-VOLUME
+  - AQG3-KERNEL
+  - AQG3-PULLBACK
+  - AQG3-CONJUGACY
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

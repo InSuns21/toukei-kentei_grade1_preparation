@@ -14,7 +14,7 @@ chapters:
     title: "関係的観測量は何に対して不変か"
   - id: AQG3
     path: textbook/volumes/dream_thater/物理系/AQG/AQG3
-    status: planned
+    status: completed
     title: "有限時空領域・因果ダイヤモンド"
   - id: AQG4
     path: textbook/volumes/dream_thater/物理系/AQG/AQG4
