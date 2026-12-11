@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [CBO8, FLD5]
 forward_references: []
+contextual_alias_bindings:
+  交換子: algebra.group-commutator
 concepts:
   - id: cbo.stable-gl
     name: 安定一般線形群
