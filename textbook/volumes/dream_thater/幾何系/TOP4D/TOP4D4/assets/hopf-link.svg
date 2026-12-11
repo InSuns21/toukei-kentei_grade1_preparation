@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 180" data-layout-lint="strict" role="img" aria-labelledby="title desc">
+  <title id="title">正の Hopf link の図</title>
+  <desc id="desc">二つの反時計回りの円。上の交差では左の K1 が手前、下では右の K2 が手前。途切れた線は奥を通る。</desc>
+  <rect width="248" height="180" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 115.8 134.8 C 93.8243 145.9592 66.9684 138.6614 53.6627 117.9149 C 40.3571 97.1684 44.9264 69.7162 64.2349 54.3982 C 83.5433 39.0801 111.3152 40.8749 128.4914 58.5508 C 145.6676 76.2267 146.6654 104.0387 130.8000 122.9000" stroke="#1d4d75" stroke-width="3.4" data-series-group="link" data-series-label="K1"/>
+    <path d="M 132.2 49.2 C 154.1757 38.0408 181.0316 45.3386 194.3373 66.0851 C 207.6429 86.8316 203.0736 114.2838 183.7651 129.6018 C 164.4567 144.9199 136.6848 143.1251 119.5086 125.4492 C 102.3324 107.7733 101.3346 79.9613 117.2000 61.1000" stroke="#823a24" stroke-width="4.6" data-series-group="link" data-series-label="K2"/>
+  </g>
+  <g fill="#1d4d75"><path d="M 84 44 L 98 38 L 98 50 Z"/></g>
+  <g fill="#823a24"><path d="M 144 44 L 158 38 L 158 50 Z"/></g>
+  <g fill="#202020" font-family="sans-serif" font-size="15">
+    <text x="8" y="85">K1</text><text x="12" y="105">0</text>
+    <text x="218" y="85">K2</text><text x="222" y="105">0</text>
+    <text x="119" y="30">+</text><text x="119" y="167">+</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+chapter: TOP4D4
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D1, MORS9, M3T2, ATOP19]
+forward_references: []
+concepts:
+  - id: top4d.linking-number
+    name: "絡み数"
+    kind: definition
+    introduction: formal
+    requires: [atop.complementary-transverse-intersection-sign, atop.submanifold-relative-dual-existence]
+  - id: top4d.framed-link
+    name: "標構付き絡み目"
+    kind: definition
+    introduction: formal
+    requires: [top4d.linking-number, mors.normal-framing, m3t.meridian-longitude]
+  - id: top4d.two-handle-basis
+    name: "1ハンドルなしの2ハンドル体の基底"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.framed-link, mors.handle, atop.excision]
+  - id: top4d.linking-matrix
+    name: "標構付き絡み目の絡み行列"
+    kind: definition
+    introduction: formal
+    requires: [top4d.framed-link, top4d.linking-number]
+  - id: top4d.two-handle-intersection-matrix
+    name: "2ハンドル体の交叉行列"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.two-handle-basis, top4d.linking-matrix, atop.transverse-intersection-cup]
