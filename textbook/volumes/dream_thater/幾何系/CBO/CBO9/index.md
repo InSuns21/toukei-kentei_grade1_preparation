@@ -235,7 +235,22 @@ $$
 L\left(\sum_j e_j r_j\right)=\sum_j y_j r_j
 $$
 
-と定める。右加群の分配法則と結合法則から加法を保ち、任意の $r\in R$ について $L(xr)=L(x)r$ となる。また
+と定める。[右加群の定義](../../../代数系/MOD/MOD1/index.md#def-mod1-module) の分配法則を各係数に適用すると、加法について
+
+$$
+L\left(\sum_j e_j(r_j+q_j)\right)
+=\sum_j y_j(r_j+q_j)
+=\sum_j y_jr_j+\sum_j y_jq_j
+$$
+
+となる。任意の $r\in R$ についても
+
+$$
+L(xr)=\sum_j y_j(r_jr)
+=\left(\sum_j y_jr_j\right)r=L(x)r.
+$$
+
+また
 
 $$
 d_iL(x)=\sum_j d_i(y_j)r_j
