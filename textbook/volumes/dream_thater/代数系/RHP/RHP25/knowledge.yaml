@@ -24,6 +24,11 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [rh-proof-study.window-cost]
+  - id: rh-proof-study.character-selmer
+    name: "局所消失群の指標分解"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.coeff-length, number-theory.iwa8-character-decomposition, number-theory.iwa18-h1]
   - id: rh-proof-study.two-primes
     name: "二補助素数による付値の総和評価"
     kind: proposition
