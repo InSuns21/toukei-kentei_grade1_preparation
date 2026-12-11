@@ -8,14 +8,14 @@
 
 光速を $c=1$ とします。$M$ は滑らかな四次元多様体、$U$ はその座標近傍です。座標を $x^\mu$、接空間の座標基底を $\partial_\mu$ とします。$a,b$ は内部の測定軸の番号、$\mu,\nu$ は座標添字で、ともに $0,1,2,3$ を走ります。上下に反復する添字は総和を表します。内部空間 $\mathbb R^4$ の固定された内積行列を $\eta=\operatorname{diag}(-1,1,1,1)$ とします。
 
-各点でベクトル $v$ を入力して四つの実数を返す線形写像を作りましょう。成分は $e^a(v)$ という四本の1形式です。これらが接空間の全情報を保持するには、四つの値が分かれば元のベクトルが一意に戻る必要があります。
+既習の[微分形式](../../../幾何系/GEO/GEO7/index.md#def-geo7-differential-form)のうち1形式を使い、各点でベクトル $v$ を入力して四つの実数を返す線形写像を作りましょう。成分は $e^a(v)$ という四本の1形式です。これらが接空間の全情報を保持するには、四つの値が分かれば元のベクトルが一意に戻る必要があります。
 
 <a id="def-aqg4-tetrad"></a>
 
 <!-- formal-statement-start -->
 > **定義（非退化四脚場）**
 > 滑らかな四次元多様体の開集合 $U$ 上の四本の滑らかな実1形式 $e^a$ が、各点 $p$ で線形同型
->
+
 $$
 e_p:T_pM\longrightarrow\mathbb R^4,\qquad
 v\longmapsto(e^0_p(v),\ldots,e^3_p(v))
@@ -42,7 +42,7 @@ $U=\{(t,x,y,z):x>0\}$ 上で $e^0=x\,dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします
 <!-- formal-statement-start -->
 > **命題（四脚場による計量復元）**
 > 四次元多様体の開集合 $U$ に非退化四脚場 $e$ があるとする。内部計量を $\eta=\operatorname{diag}(-1,1,1,1)$ として
->
+
 $$
 g=\eta_{ab}e^a\otimes e^b,\qquad G=E^{\mathsf T}\eta E
 $$
@@ -87,7 +87,7 @@ $$
 
 ## 2. 与えられた計量から局所的に四脚を選ぶ
 
-計量を四脚から作るだけでなく、逆方向も必要です。以下では向きとは順序付き基底のうち正とみなすクラスを選ぶことを指し、時間向きとは [時間向きの定義](../../../幾何系/LORG/LORG2/index.md#def-lorg2-time-orientation) の未来錐の選択です。正の座標のもとで $\det E>0$ なら逆四脚も正の向きです。時間向き付き計量に対し逆四脚の $e_0$ が未来向きなら時間軸も選択と整合します。
+計量を四脚から作るだけでなく、逆方向も必要です。以下では[多様体の向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-oriented-atlas)とは順序付き基底のうち正とみなすクラスを選ぶことを指し、時間向きとは [時間向きの定義](../../../幾何系/LORG/LORG2/index.md#def-lorg2-time-orientation) の未来錐の選択です。正の座標のもとで $\det E>0$ なら逆四脚も正の向きです。時間向き付き計量に対し逆四脚の $e_0$ が未来向きなら時間軸も選択と整合します。
 
 <a id="prop-aqg4-local-existence"></a>
 
@@ -217,13 +217,15 @@ $\Lambda^{\mathsf T}\eta\Lambda=\eta$ の行列式を取ると $(\det\Lambda)^2=
 向きが同じなら $\det\widetilde E/\det E>0$ なので $\det\Lambda=1$。逆四脚の時間軸は $\widetilde e_0=e_a(\Lambda^{-1})^a{}_0$。両時間軸が未来向きなら $g(e_0,\widetilde e_0)<0$ です。直交性から左辺は $-(\Lambda^{-1})^0{}_0$。逆行列公式より $(\Lambda^{-1})^0{}_0=\Lambda^0{}_0$ だから $\Lambda^0{}_0>0$ を得ます。逆にこの二条件を満たせば逆四脚の向きは保たれ、$\widetilde e_0$ は時間的で $g(e_0,\widetilde e_0)<0$ なので未来向きです。
 <!-- proof-end -->
 
+群としての条件も確認できます。二つのLorentz行列 $L,K$ の積は $(LK)^{\mathsf T}\eta LK=K^{\mathsf T}\eta K=\eta$ で、逆行列も同じ条件を満たします。未来向き時間的な内部ベクトルの像は時間的であり、未来向き時間錐の連結性から、$L^0{}_0>0$ なら未来錐全体を未来錐へ移します。逆も未来錐を保つことは $(L^{-1})^0{}_0=L^0{}_0$ から分かります。従って向きと時間向きを保つものも積・逆元で閉じています。
+
 上のブーストを第1節の余枠へ適用すると $\widetilde e^0=Cx\,dt+S\,dx,\ \widetilde e^1=Sx\,dt+C\,dx$ です。二乗を展開すれば交差項 $-2CSx\,dt\,dx+2SCx\,dt\,dx=0$、時間係数 $-x^2(C^2-S^2)=-x^2$、空間係数 $C^2-S^2=1$ で、同じ計量を得ます。
 
 これに対して座標変更は $E$ の右に座標変換のJacobi行列を掛けます。内部軸の変更と座標の変更は別の操作です。局所Lorentz変換では同じ点・同じ座標で $E$ の左から $\Lambda$ を掛けます。
 
 ## 4. 向き、体積、六つの自由度
 
-正の座標で外積を展開すると
+正の座標で[微分形式の外積](../../../幾何系/GEO/GEO7/index.md#def-geo7-form-wedge)を展開すると
 
 $$
 e^0\wedge e^1\wedge e^2\wedge e^3
@@ -279,9 +281,9 @@ $A$ の時間・空間混合成分は $A^0{}_i=A^i{}_0$ の三個、空間内の
 
 [枠束の主束構造](../../../幾何系/GBG/GBG2/index.md#thm-gbg2-frame-principal) では基底の取り替えが右作用でした。ここでは余枠 $E$ に対する左作用を用いているため、逆四脚 $F$ は右から $\Lambda^{-1}$ を掛けて変換します。向き・時間向き付き時空では適合する逆四脚の集合が $SO^+(1,3)$ の枠束を作ります。局所存在は第2節で示しました。同じ点の二つの適合枠を結ぶ群要素が一意であることは [局所Lorentz同値性](#thm-aqg4-same-metric) から従い、局所四脚を選べば枠はその群要素で滑らかに表示できます。
 
-近傍 $U_i,U_j$ で同じ計量の余枠を $E_i,E_j$ とすると、重なりで $E_j=\Lambda_{ji}E_i$。三重の重なりでは $E_k=\Lambda_{kj}\Lambda_{ji}E_i$ なので $E_i$ の可逆性から $\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}$ です。これは [局所sectionと同変自明化の対応](../../../幾何系/GBG/GBG3/index.md#thm-gbg3-section-trivialization) で扱う局所的な枠選択の具体例です。内部ベクトルの成分 $V_i=E_iv$ は $V_j=\Lambda_{ji}V_i$ と変わりますが、$\eta(V_i,V_i)=g(v,v)$ は変わりません。[結合束の局所成分の変換則](../../../幾何系/GBG/GBG4/index.md#thm-gbg4-component-transformation) と逆四脚の右作用が対応します。
+近傍 $U_i,U_j$ で同じ計量の余枠を取り、重なりの一点で共通の座標基底に対する行列を $E_i,E_j$ とします（異なる座標表示を直接比較する場合は先に座標変換する必要があります）。重なりで $E_j=\Lambda_{ji}E_i$。三重の重なりでは $E_k=\Lambda_{kj}\Lambda_{ji}E_i$ なので $E_i$ の可逆性から $\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}$ です。これは [局所sectionと同変自明化の対応](../../../幾何系/GBG/GBG3/index.md#thm-gbg3-section-trivialization) で扱う局所的な枠選択の具体例です。内部ベクトルの成分 $V_i=E_iv$ は $V_j=\Lambda_{ji}V_i$ と変わりますが、$\eta(V_i,V_i)=g(v,v)$ は変わりません。[結合束の局所成分の変換則](../../../幾何系/GBG/GBG4/index.md#thm-gbg4-component-transformation) では右作用の群元を $g_{ij}$ と書いています。ここでは $F_j=F_i\Lambda_{ji}^{-1}$ なので $g_{ij}=\Lambda_{ji}^{-1}$、標準表現では $g_{ij}^{-1}V_i=\Lambda_{ji}V_i$ と対応します。
 
-ところが $\Lambda$ が位置依存なら、外微分の積の法則により
+ところが $\Lambda$ が位置依存なら、[外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数0の関数と1形式に適用すると
 
 $$
 d\widetilde e^a
@@ -419,6 +421,41 @@ $$
 代入すると $E_k=\Lambda_{kj}\Lambda_{ji}E_i$。$E_i$ は可逆なので [局所Lorentz同値性](#thm-aqg4-same-metric) の一意性より $\Lambda_{ki}=\Lambda_{kj}\Lambda_{ji}$。逆行列を取ると $F_k=F_i\Lambda_{ji}^{-1}\Lambda_{kj}^{-1}$ であり、順序が反転する。座標成分 $v$ は固定して内部成分を $V_i=E_iv$ と書くと $V_k=\Lambda_{ki}V_i$。従って $F_kV_k=F_i\Lambda_{ki}^{-1}\Lambda_{ki}V_i=F_iV_i=v$。内部成分を変えても元のベクトルは同じである。
 <!-- solution-end -->
 
+<a id="ex-aqg4-b04"></a>
+
+### 演習 AQG4-B4：計量から四脚を構成する
+
+- Level: B
+
+$U=\mathbb R^4$ 上で $g=-dt^2+2\,dt\,dx+3\,dx^2+dy^2+dz^2$ とする。$\partial_t$ を未来向きとして、$\partial_x$ から時間軸に直交する単位空間軸を構成し、四脚を復元せよ。交差項の係数2は $g_{01}=g_{10}=1$ を表す。
+
+<!-- solution-start -->
+**詳細解答**
+
+$q_0=\partial_t$ は $g(q_0,q_0)=-1$ で規格化されている。[局所四脚の存在](#prop-aqg4-local-existence) の構成に従い、
+
+$$
+W_1=\partial_x+g(\partial_x,q_0)q_0
+=\partial_x+\partial_t .
+$$
+
+$g(W_1,q_0)=1-1=0$、$g(W_1,W_1)=3+2-1=4$ なので $q_1=W_1/2$。$q_2=\partial_y,q_3=\partial_z$ は互いに直交し時間・第1空間軸とも直交する単位ベクトルである。逆四脚の時間・空間ブロックは
+
+$$
+F_2=\begin{pmatrix}1&1/2\\0&1/2\end{pmatrix},\qquad
+E_2=F_2^{-1}=\begin{pmatrix}1&-1\\0&2\end{pmatrix}.
+$$
+
+従って $e^0=dt-dx,\ e^1=2dx,\ e^2=dy,\ e^3=dz$。係数は滑らかで $\det E=2$ だから非退化である。計量を復元すると
+
+$$
+-(dt-dx)^2+4dx^2+dy^2+dz^2
+=-dt^2+2\,dt\,dx+3dx^2+dy^2+dz^2.
+$$
+
+元の計量に一致する。逆四脚の時間軸は指定した未来向きであり、正の座標向きに対して $\det F=1/2>0$ である。
+<!-- solution-end -->
+
 <a id="ex-aqg4-c01"></a>
 
 ### 演習 AQG4-C1：位置依存ブーストと外微分
@@ -443,7 +480,7 @@ $$
 
 例えば $\widetilde e^0(\widetilde e_0)=C^2-S^2=1$、$\widetilde e^1(\widetilde e_0)=SC-CS=0$。他の二軸は不変である。
 
-(3) $dC=kSdx,\ dS=kCdx$。座標1形式の外微分は零で、$dx\wedge dx=0$ なので
+(3) [外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を使う。$dC=kSdx,\ dS=kCdx$。座標1形式の外微分は零で、$dx\wedge dx=0$ なので
 
 $$
 d\widetilde e^0=kS\,dx\wedge dt,\qquad
