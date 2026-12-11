@@ -1,0 +1,26 @@
+id: MCR17
+title: "認証付き暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR11, MCR14]
+official_scope: []
+learning_objectives:
+  - 暗号文完全性と共通鍵のCCA型秘匿性の実験を区別し成功事象を判定できる
+  - IND-CPAと暗号文完全性からCCA型秘匿性への帰着を構成できる
+  - Encrypt-then-MACの構文・正当性と独立鍵および正規符号化の条件を説明できる
+  - 強偽造困難性から暗号文完全性への帰着と具体的上界を導出できる
+  - 通常の偽造困難性だけでは不足する反例を構成できる
+definitions:
+  - { id: MCR17-DEF-01, name: "暗号文完全性" }
+  - { id: MCR17-DEF-02, name: "共通鍵のCCA型秘匿性" }
+  - { id: MCR17-DEF-03, name: "認証付き暗号" }
+  - { id: MCR17-DEF-04, name: "Encrypt-then-MAC構成" }
+theorems:
+  - { id: MCR17-THM-01, name: "暗号文完全性とIND-CPAからのCCA型秘匿性" }
+  - { id: MCR17-THM-02, name: "Encrypt-then-MACの安全性" }
+canonical_examples: [新規暗号文の受理, 反転によるCCA型識別, 暗号化後認証の手計算, 正規符号化の反例]
+problem_patterns: [MCR17-A01, MCR17-A02, MCR17-A03, MCR17-A04, MCR17-B01, MCR17-B02, MCR17-B03, MCR17-B04, MCR17-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
