@@ -3,9 +3,6 @@ scope: dream-theater
 coverage: complete
 prerequisites: [RHP23, ANF13, IWA2, IWA18, BSD8, CATB8-02]
 forward_references: []
-# 同じ語でも被覆空間の持上げではなく係数環に関する変形の持上げを扱う。
-contextual_alias_bindings:
-  持上げ: rh-proof-study.deformation-lift
 concepts:
   - id: rh-proof-study.tate-twist
     name: "Tate twist"
