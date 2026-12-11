@@ -71,7 +71,7 @@ chapters:
     title: "ハッシュの構成と応用"
   - id: MCR17
     path: textbook/volumes/dream_thater/計算系/MCR/MCR17
-    status: planned
+    status: completed
     title: "認証付き暗号"
   - id: MCR18
     path: textbook/volumes/dream_thater/計算系/MCR/MCR18
