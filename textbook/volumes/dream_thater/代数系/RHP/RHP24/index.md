@@ -215,7 +215,16 @@ $M_e=\varinjlim_n A_n$ だが、有限係数の不分岐類の反例が示す通
 <!-- formal-statement-start -->
 > **定義（一次Galois変形）**
 >
-> 射有限群 $G$ の連続表現 $\bar\rho:G\to\operatorname{GL}_d(k)$ に対し、$k$ を有限体、$R=k[\epsilon]/(\epsilon^2)$ とする。法 $\epsilon$ で $\bar\rho$ に還元される連続表現 $\rho:G\to\operatorname{GL}_d(R)$ を一次変形とする。$1+\epsilon B$ ($B\in M_d(k)$) による共役で移る二つの変形を厳密同値とする。
+> 射有限群 $G$、有限体 $k$ と連続表現 $\bar\rho:G\to\operatorname{GL}_d(k)$ を固定する。
+> 係数環を $R=k[\epsilon]/(\epsilon^2)$ とする。連続表現
+
+$
+\rho:G\to\operatorname{GL}_d(R),\qquad
+\rho\bmod\epsilon=\bar\rho
+$
+
+> を一次変形とする。
+> $1+\epsilon B$ ($B\in M_d(k)$) による共役で移る二つの変形を厳密同値とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp24-first-order -->
