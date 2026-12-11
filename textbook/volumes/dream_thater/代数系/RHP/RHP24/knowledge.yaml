@@ -1,0 +1,56 @@
+chapter: RHP24
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP23, ANF13, IWA2, IWA18, BSD8, CATB8-02]
+forward_references: []
+concepts:
+  - id: rh-proof-study.tate-twist
+    name: "Tate twist"
+    kind: definition
+    introduction: formal
+    requires: [elliptic-curve.cyclotomic-character]
+  - id: rh-proof-study.procyclic-h1
+    name: "射有限巡回群の第1コホモロジー"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.iwa18-h1]
+  - id: rh-proof-study.unramified-twist-vanishing
+    name: "非零twistの不分岐局所類の消失"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist, rh-proof-study.procyclic-h1]
+  - id: rh-proof-study.tate-twist-sha
+    name: "Tate twistの局所消失群"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist, number-theory.iwa18-local-selmer]
+  - id: rh-proof-study.sha-finite-set-kernel
+    name: "局所消失群の有限集合による表示"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist-sha, rh-proof-study.unramified-twist-vanishing]
+  - id: rh-proof-study.first-order-deformation
+    name: "一次Galois変形"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.deformation-tangent-h1
+    name: "一次変形と随伴作用の第1コホモロジー"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.first-order-deformation, number-theory.iwa18-h1]
+  - id: rh-proof-study.deformation-lift
+    name: "変形の持上げ"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.first-order-deformation]
+  - id: rh-proof-study.second-order-obstruction
+    name: "二次変形の持上げ障害"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.deformation-tangent-h1, rh-proof-study.deformation-lift, number-theory.iwa18-h2]
+  - id: rh-proof-study.cocycle-normalization
+    name: "単位差による余サイクルの正規化"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.iwa18-h1]

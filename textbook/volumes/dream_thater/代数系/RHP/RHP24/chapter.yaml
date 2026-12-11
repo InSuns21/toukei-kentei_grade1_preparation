@@ -1,0 +1,30 @@
+id: "RHP24"
+title: "Tate twistとGalois表現の局所大域問題"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP23, ANF13, IWA2, IWA18, BSD8, CATB8-02]
+official_scope: []
+learning_objectives:
+  - 円分指標による捻りとFrobeniusの向きを計算する
+  - 不分岐局所類の消失を証明して局所消失群を有限集合で表示する
+  - 有限係数の双対と第2コホモロジーの局所核の対応を用いる
+  - 一次変形の分類と二次変形の持上げ障害を導出する
+  - 余サイクルの正規化と共役作用を理解し保型性への追加条件を区別する
+definitions:
+  - { id: RHP24-DEF-01, name: "Tate twist" }
+  - { id: RHP24-DEF-02, name: "Tate twistの局所消失群" }
+  - { id: RHP24-DEF-03, name: "一次Galois変形" }
+  - { id: RHP24-DEF-04, name: "変形の持上げ" }
+theorems:
+  - { id: RHP24-PROP-01, name: "射有限巡回群の第1コホモロジー" }
+  - { id: RHP24-PROP-02, name: "非零twistの不分岐局所類の消失" }
+  - { id: RHP24-PROP-03, name: "局所消失群の有限集合による表示" }
+  - { id: RHP24-THM-01, name: "一次変形と随伴作用の第1コホモロジー" }
+  - { id: RHP24-PROP-04, name: "二次変形の持上げ障害" }
+  - { id: RHP24-PROP-05, name: "単位差による余サイクルの正規化" }
+canonical_examples: ["法25の逆円分指標", "有限係数と可除係数の不分岐類", "上三角一次変形", "二次持上げ障害"]
+problem_patterns: [RHP24-A1, RHP24-A2, RHP24-A3, RHP24-A4, RHP24-B1, RHP24-B2, RHP24-B3, RHP24-B4, RHP24-B5, RHP24-C1]
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

@@ -99,7 +99,7 @@ chapters:
     title: "固有射影と合同欠陥"
   - id: RHP24
     path: textbook/volumes/dream_thater/代数系/RHP/RHP24
-    status: planned
+    status: completed
     title: "Tate twistとGalois表現の局所大域問題"
   - id: RHP25
     path: textbook/volumes/dream_thater/代数系/RHP/RHP25
