@@ -9,8 +9,8 @@
   <g fill="#1d4d75"><path d="M 84 44 L 98 38 L 98 50 Z"/></g>
   <g fill="#823a24"><path d="M 144 44 L 158 38 L 158 50 Z"/></g>
   <g fill="#202020" font-family="sans-serif" font-size="15">
-    <text x="73" y="94">K1</text><text x="73" y="112">0</text>
-    <text x="163" y="94">K2</text><text x="163" y="112">0</text>
+    <text x="8" y="85">K1</text><text x="12" y="105">0</text>
+    <text x="218" y="85">K2</text><text x="222" y="105">0</text>
     <text x="119" y="30">+</text><text x="119" y="167">+</text>
   </g>
 </svg>
