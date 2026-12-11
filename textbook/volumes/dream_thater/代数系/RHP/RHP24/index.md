@@ -137,7 +137,7 @@ $$
 
 $$
 \begin{gathered}
-\operatorname{Ш}_\ell(F,e)=\{[c]\in H^1(G_F,M_e):\\
+\operatorname{Sha}_\ell(F,e)=\{[c]\in H^1(G_F,M_e):\\
 [c]|_{D_v}=0\ (v\mid\ell),\
 [c]|_{I_v}=0\ (\text{全有限素点 }v)\}
 \end{gathered}
@@ -170,7 +170,7 @@ $$
 > $\ell$ は奇素数、$F$ は数体、$e\ge1$ とする。有限集合 $S$ が $\ell$ 上の全素点と無限素点を含むとき、商からの引き戻しは同型
 
 $$
-\operatorname{Ш}_\ell(F,e)\simeq
+\operatorname{Sha}_\ell(F,e)\simeq
 \ker\left(H^1(G_{F,S},M_e)
 \longrightarrow\prod_{v\in S}H^1(D_v,M_e)\right)
 $$
@@ -185,7 +185,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$N=\operatorname{Gal}(\overline F/F_S)$ は $S$ の外側の惰性群の閉正規生成群であり、$M_e$ に自明に作用する。$[c]\in\operatorname{Ш}_\ell(F,e)$ とすると、各外側の惰性群では作用が自明なので $c$ 自体が零である。共役した惰性群でも直前の共役公式において $shs^{-1}$ が自明に作用するため $c(shs^{-1})=0$。積と逆元でも零となり、連続性により閉包で零となる。ゆえに $c$ は $G_{F,S}$ を経由する。引き戻しは余境界も正確に対応させるため単射である。
+$N=\operatorname{Gal}(\overline F/F_S)$ は $S$ の外側の惰性群の閉正規生成群であり、$M_e$ に自明に作用する。$[c]\in\operatorname{Sha}_\ell(F,e)$ とすると、各外側の惰性群では作用が自明なので $c$ 自体が零である。共役した惰性群でも直前の共役公式において $shs^{-1}$ が自明に作用するため $c(shs^{-1})=0$。積と逆元でも零となり、連続性により閉包で零となる。ゆえに $c$ は $G_{F,S}$ を経由する。引き戻しは余境界も正確に対応させるため単射である。
 
 $\ell$ 上では定義から $D_v$ への制限が零。他の有限素点では[非零twistの不分岐局所類の消失](#prop-rhp24-unramified-zero)から $D_v$ への制限も零である。実素点の群は位数2で、生成元 $s$ について $c(s)+sc(s)=0$。$a=-c(s)/2$ とすれば $(s-1)a=c(s)$ となる。ここでは2の乗法が $\ell$ べきねじれ群上可逆である。複素素点の群は自明である。
 
@@ -226,10 +226,10 @@ $M_e=\varinjlim_n A_n$ だが、有限係数の不分岐類の反例が示す通
 > 射有限群 $G$、有限体 $k$ と連続表現 $\bar\rho:G\to\operatorname{GL}_d(k)$ を固定する。
 > 係数環を $R=k[\epsilon]/(\epsilon^2)$ とする。連続表現
 
-$
+$$
 \rho:G\to\operatorname{GL}_d(R),\qquad
 \rho\bmod\epsilon=\bar\rho
-$
+$$
 
 > を一次変形とする。
 > $1+\epsilon B$ ($B\in M_d(k)$) による共役で移る二つの変形を厳密同値とする。
@@ -304,10 +304,10 @@ $$
 >
 > 射有限群 $G$ と有限体 $k$ 上の一次変形 $\rho$ を固定する。連続な群準同型
 
-$
+$$
 \rho_2:G\to\operatorname{GL}_d(k[\epsilon]/(\epsilon^3)),
 \qquad \rho_2\bmod\epsilon^2=\rho
-$
+$$
 
 > を変形の持上げという。
 <!-- formal-statement-end -->
