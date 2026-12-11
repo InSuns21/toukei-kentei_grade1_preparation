@@ -2,7 +2,7 @@ id: "RHP24"
 title: "Tate twistとGalois表現の局所大域問題"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP23, ANF13, IWA2, IWA18]
+prerequisites: [RHP23, ANF13, IWA2, IWA18, BSD8, CATB8-02]
 official_scope: []
 learning_objectives:
   - 円分指標による捻りとFrobeniusの向きを計算する
@@ -14,6 +14,7 @@ definitions:
   - { id: RHP24-DEF-01, name: "Tate twist" }
   - { id: RHP24-DEF-02, name: "Tate twistの局所消失群" }
   - { id: RHP24-DEF-03, name: "一次Galois変形" }
+  - { id: RHP24-DEF-04, name: "変形の持上げ" }
 theorems:
   - { id: RHP24-PROP-01, name: "射有限巡回群の第1コホモロジー" }
   - { id: RHP24-PROP-02, name: "非零twistの不分岐局所類の消失" }
