@@ -83,7 +83,7 @@ $$
 
 $s_k=D^{-1}$、他の収縮成分を零と置きます。次数 $k$ で $d_{k+1}s_k=I$、次数 $k+1$ で $s_kd_{k+1}=I$、他は零加群なので収縮の恒等式を満たします。さらに $s^2=0$ です。$k$ が偶数なら奇数側は $k+1$ なので $T_s=D$、$k$ が奇数なら奇数側は $k$ なので $T_s=D^{-1}$ です。[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) と $[D^{-1}]=-[D]$ により式が従います。
 
-次に $\tau(C)=0$ と仮定します。[Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) の商の定義から、$K_1(R)$ における $[D]$ は有限個の $[\pm g]$ の和です。負の項も $[(\pm g)^{-1}]$ に置き換えられます。そこでそれらを対角成分とする行列 $Q$ を取ります。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) によって $[Q]=[D]$ です。
+次に $\tau(C)=0$ と仮定します。[Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) は符号付き群元の類が生成する部分群による商です。この商で零となるので、$K_1(R)$ における $[D]$ は有限個の $[\pm g]$ の和です。負の項も $[(\pm g)^{-1}]$ に置き換えられます。そこでそれらを対角成分とする行列 $Q$ を取ります。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) によって $[Q]=[D]$ です。
 
 $D,Q$ を単位行列で同じ大きさに安定化し、それぞれ $D',Q'$ と書きます。
 
@@ -91,7 +91,7 @@ $$
 [D'(Q')^{-1}]=[D']-[Q']=0\quad\text{in }K_1(R).
 $$
 
-同じ命題によれば、安定一般線形群の交換子部分群は基本行列が生成する部分群と一致します。よってさらに有限回の安定化で
+同じ命題によれば、安定一般線形群から $K_1(R)$ への商写像の核は基本行列が生成する部分群と一致します。よってさらに有限回の安定化で
 
 $$
 D''(Q'')^{-1}=E_1\cdots E_\ell
@@ -202,7 +202,13 @@ $\alpha\ne0$ であり、[s-cobordism定理](#thm-cbo10-s-cobordism) の第2か�
 <!-- solution-start -->
 **詳細解答**
 
-射影 $p(x,t)=x$ と出口包含 $i_N(x)=(x,1)$ に対して $pi_N=1_M$ であり、$(x,t)\mapsto(x,(1-s)t+s)$ は恒等写像と $i_Np$ を結ぶ。入口も $(x,t)\mapsto(x,(1-s)t)$ で確認できる。高さ $t$ は内部で臨界点を持たず、相対ハンドルは零個なので全相対鎖群は零である。[h-cobordismの入口捩率](#def-cbo10-h-cobordism-torsion) と [Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の零階数の場合から $\tau(W,M)=0$ となる。
+射影 $p(x,t)=x$ と出口包含 $i_N(x)=(x,1)$ に対して $pi_N=1_M$ である。次の二つのホモトピーは恒等写像からそれぞれ出口への変形、入口への変形を与える（$0\le s\le1$）。
+
+$$
+H_s(x,t)=(x,(1-s)t+s),\qquad K_s(x,t)=(x,(1-s)t).
+$$
+
+高さ $t$ は内部で臨界点を持たず、相対ハンドルは零個なので全相対鎖群は零である。[h-cobordismの入口捩率](#def-cbo10-h-cobordism-torsion) と [Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の零階数の場合から $\tau(W,M)=0$ となる。
 <!-- solution-end -->
 
 <a id="ex-cbo10-a03"></a>
@@ -314,7 +320,17 @@ $G$ を位数5の巡回群とし、$u$ をB03の単元とする。$R=\mathbb Z[G
 <!-- solution-start -->
 **詳細解答**
 
-1. $D=\operatorname{diag}(u,t)$ は逆行列 $\operatorname{diag}(u^{-1},t^{-1})$ を持つので、最高次数の核は零、最低次数の像は全体である。両鎖は非輪状である。[二項相対鎖の零捩率判定](#prop-cbo10-two-term-test) によりそれぞれ $[D]$ と $-[D]$ である。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) から $[D]=[u]+[t]$、[Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) の商で $[t]=0$ なので $\tau(C)=[u]$、$\tau(C')=-[u]$ である。
+1. $D=\operatorname{diag}(u,t)$ は逆行列 $\operatorname{diag}(u^{-1},t^{-1})$ を持つので、最高次数の核は零、最低次数の像は全体である。両鎖は非輪状である。[二項相対鎖の零捩率判定](#prop-cbo10-two-term-test) を適用すると、捩率はそれぞれ $[D]$ と $-[D]$ である。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) による計算は
+
+   $$
+   [D]=[u]+[t].
+   $$
+
+   [Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) では $[t]=0$ だから
+
+   $$
+   \tau(C)=[u],\qquad \tau(C')=-[u].
+   $$
 2. 奇数側は $C_3\oplus C'_3$、偶数側は $C_2\oplus C'_4$ である。各鎖で下側から上側への収縮を $D^{-1}$、他を零と取る。直和では境界と収縮の和の奇数側から偶数側への制限は
 $$
 T=\begin{pmatrix}D&0\\0&D^{-1}\end{pmatrix}.
