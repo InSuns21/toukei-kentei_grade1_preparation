@@ -1,0 +1,31 @@
+chapter: MCR18
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR15, MCR17]
+forward_references: []
+concepts:
+  - id: cryptography.aead
+    name: "関連データ付き認証暗号"
+    aliases: ["AEAD"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（関連データ付き認証暗号）"]
+    requires: [cryptography.authenticated-encryption, cryptography.nonce-counter-stream]
+  - id: cryptography.nonce-respecting-aead-security
+    name: "nonce非反復AEAD安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（nonce非反復AEAD安全性）"]
+    requires: [cryptography.aead, cryptography.ciphertext-integrity, cryptography.ind-cpa]
+  - id: cryptography.prf-fixed-length-aead
+    name: "独立PRFによる固定長AEAD"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立PRFによる固定長AEAD）"]
+    requires: [cryptography.nonce-respecting-aead-security, cryptography.pseudorandom-function]
+  - id: cryptography.ghash
+    name: "GHASH"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（GHASH）"]
+    requires: [cryptography.authentication-polynomial-hash, algebra.finite-field]

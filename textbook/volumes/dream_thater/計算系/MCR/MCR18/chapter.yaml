@@ -1,0 +1,23 @@
+id: MCR18
+title: "AEADとnonce誤用"
+volume: foundations
+status: supplementary
+prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR15, MCR17]
+official_scope: []
+learning_objectives:
+  - AEADの構文と公開関連データの認証を説明しnonce非反復安全性の実験を判定できる
+  - 独立PRFによる固定長AEADの秘匿性と完全性を帰着により証明できる
+  - GCMの有限体演算とGHASHを計算しChaCha20-Poly1305の認証入力との違いを説明できる
+  - nonce衝突の確率を導出し再利用時の保証の変化と誤用耐性の限界を説明できる
+definitions:
+  - { id: MCR18-DEF-01, name: "関連データ付き認証暗号" }
+  - { id: MCR18-DEF-02, name: "nonce非反復AEAD安全性" }
+  - { id: MCR18-DEF-03, name: "GHASH" }
+theorems:
+  - { id: MCR18-THM-01, name: "独立PRFによる固定長AEAD" }
+canonical_examples: [公開関連データの変更, GHASHの体演算, nonce衝突の評価, 決定的方式の等値漏洩]
+problem_patterns: [MCR18-A01, MCR18-A02, MCR18-A03, MCR18-A04, MCR18-B01, MCR18-B02, MCR18-B03, MCR18-B04, MCR18-B05, MCR18-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
