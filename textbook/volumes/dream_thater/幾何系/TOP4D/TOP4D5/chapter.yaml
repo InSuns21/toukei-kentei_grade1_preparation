@@ -1,0 +1,22 @@
+id: TOP4D5
+title: "Kirby move・handle slide・cancelの図式と代数"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D4, MORS10, MORS11]
+official_scope: []
+learning_objectives:
+  - 標構を運ぶ2ハンドルスライドの帯と平行円の役割を説明できる
+  - 芯円板の相対類から基底変換を導出できる
+  - 絡み行列の合同変換と新しい標構を符号込みで計算できる
+  - 1・2ハンドルと2・3ハンドルの幾何的相殺条件を判定できる
+  - スライドや相殺と孤立2ハンドルの追加を区別できる
+definitions: []
+theorems:
+  - { id: TOP4D5-THM-01, name: "2ハンドルスライドの芯基底変換" }
+  - { id: TOP4D5-THM-02, name: "2ハンドルスライドの絡み行列の合同変換" }
+canonical_examples: [正のHopf linkのスライド, 一点を通る1・2ハンドル, 三交点の局所弧]
+problem_patterns: [TOP4D5-A1, TOP4D5-A2, TOP4D5-A3, TOP4D5-A4, TOP4D5-B1, TOP4D5-B2, TOP4D5-B3, TOP4D5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
