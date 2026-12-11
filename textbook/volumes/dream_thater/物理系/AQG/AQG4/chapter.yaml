@@ -30,8 +30,9 @@ problem_patterns:
   - AQG4-OFF-DIAGONAL
   - AQG4-INFINITESIMAL
   - AQG4-TRANSITION
+  - AQG4-CONSTRUCTION
   - AQG4-LOCAL-BOOST
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 2 }
