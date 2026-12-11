@@ -18,7 +18,7 @@ chapters:
     title: "有限時空領域・因果ダイヤモンド"
   - id: AQG4
     path: textbook/volumes/dream_thater/物理系/AQG/AQG4
-    status: planned
+    status: completed
     title: "四脚場と局所Lorentz対称性"
   - id: AQG5
     path: textbook/volumes/dream_thater/物理系/AQG/AQG5
