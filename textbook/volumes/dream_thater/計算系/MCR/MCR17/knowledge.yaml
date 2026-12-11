@@ -1,0 +1,44 @@
+chapter: MCR17
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR11, MCR14]
+forward_references: []
+concepts:
+  - id: cryptography.ciphertext-integrity
+    name: "暗号文完全性"
+    aliases: ["INT-CTXT"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（暗号文完全性）"]
+    requires: [cryptography.symmetric-encryption, cryptography.negligible-function]
+  - id: cryptography.symmetric-cca-secrecy
+    name: "共通鍵のCCA型秘匿性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（共通鍵のCCA型秘匿性）"]
+    requires: [cryptography.ind-cpa]
+  - id: cryptography.authenticated-encryption
+    name: "認証付き暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（認証付き暗号）"]
+    requires: [cryptography.ind-cpa, cryptography.ciphertext-integrity]
+  - id: cryptography.integrity-cpa-implies-cca
+    name: "暗号文完全性とIND-CPAからのCCA型秘匿性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（暗号文完全性とIND-CPAからのCCA型秘匿性）"]
+    requires: [cryptography.authenticated-encryption, cryptography.symmetric-cca-secrecy]
+  - id: cryptography.encrypt-then-mac
+    name: "Encrypt-then-MAC構成"
+    aliases: ["Encrypt-then-MAC", "暗号化後認証", "EtM"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Encrypt-then-MAC構成）"]
+    requires: [cryptography.symmetric-encryption, cryptography.message-authentication-code]
+  - id: cryptography.encrypt-then-mac-security
+    name: "Encrypt-then-MACの安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Encrypt-then-MACの安全性）"]
+    requires: [cryptography.encrypt-then-mac, cryptography.suf-cma, cryptography.authenticated-encryption]
