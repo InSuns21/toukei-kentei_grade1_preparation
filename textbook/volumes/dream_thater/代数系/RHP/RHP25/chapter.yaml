@@ -1,0 +1,26 @@
+id: "RHP25"
+title: "円分塔とSelmer窓"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP24, IWA8, IWA16, ANF22]
+official_scope: []
+learning_objectives:
+  - 固定円分塔の成長公式と動く基礎体の一様評価を区別する
+  - 係数環を拡大した長さを分岐指数で正規化し複素共役の符号を判定する
+  - 非自明円分指標の局所消失群を有限層の類群と比較する
+  - 三成分の上界を同一の窓で組み立てる
+  - OneCharとCountから二補助素数の付値の和を評価し条件付き帰結を導く
+definitions:
+  - { id: RHP25-DEF-01, name: "Selmer窓の総費用" }
+theorems:
+  - { id: RHP25-PROP-01, name: "局所消失群の係数拡大と正規化長さ" }
+  - { id: RHP25-THM-01, name: "非自明円分指標の局所消失群と類群" }
+  - { id: RHP25-PROP-02, name: "三成分評価からの窓の組立て" }
+  - { id: RHP25-PROP-03, name: "二補助素数による付値の総和評価" }
+  - { id: RHP25-PROP-04, name: "非自明円分指標での制限の単射" }
+canonical_examples: ["係数長さの正規化", "2進の符号分解の反例", "Selmer窓の費用模型", "二補助素数の付値評価"]
+problem_patterns: [RHP25-A1, RHP25-A2, RHP25-A3, RHP25-A4, RHP25-A5, RHP25-B1, RHP25-B2, RHP25-B3, RHP25-B4, RHP25-B5, RHP25-C1]
+exercise_counts: { level_a: 5, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

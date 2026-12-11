@@ -1,0 +1,36 @@
+chapter: RHP25
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP24, IWA8, IWA16, ANF22]
+forward_references: []
+concepts:
+  - id: rh-proof-study.coeff-length
+    name: "局所消失群の係数拡大と正規化長さ"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist-sha, number-theory.iwa18-h1]
+  - id: rh-proof-study.class-selmer
+    name: "非自明円分指標の局所消失群と類群"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.tate-twist-sha, number-theory.iwa8-character-decomposition, number-theory.hilbert-class-field-correspondence]
+  - id: rh-proof-study.window-cost
+    name: "Selmer窓の総費用"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist-sha]
+  - id: rh-proof-study.window-assembly
+    name: "三成分評価からの窓の組立て"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.window-cost]
+  - id: rh-proof-study.two-primes
+    name: "二補助素数による付値の総和評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.restriction
+    name: "非自明円分指標での制限の単射"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist-sha, rh-proof-study.class-selmer]

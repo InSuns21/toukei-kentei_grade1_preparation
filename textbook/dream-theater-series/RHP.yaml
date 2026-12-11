@@ -103,7 +103,7 @@ chapters:
     title: "Tate twistとGalois表現の局所大域問題"
   - id: RHP25
     path: textbook/volumes/dream_thater/代数系/RHP/RHP25
-    status: planned
+    status: completed
     title: "円分塔とSelmer窓"
   - id: RHP26
     path: textbook/volumes/dream_thater/代数系/RHP/RHP26
