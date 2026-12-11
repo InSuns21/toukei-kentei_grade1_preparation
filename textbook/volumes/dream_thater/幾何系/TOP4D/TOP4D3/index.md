@@ -2,7 +2,20 @@
 
 前講の[偶形式と奇形式](../TOP4D2/index.md#def-top4d2-parity)は、自己交叉が全て偶数かどうかを区別しました。今度はその整数の偶奇から、接空間の回転を二重被覆へ持ち上げられるかを読み取ります。さらに、位相多様体が滑らかな構造を持てるかという別の問いを区別します。
 
-以下、$M$ は連結・閉・向き付き4次元多様体とします（閉とはコンパクトかつ境界なし）。まず滑らかな場合を考え、最後に位相多様体へ広げます。$A=\mathbb F_2=\mathbb Z/2$ とし、整数係数から $A$ 係数への還元を $\rho$、整数基本類 $[M]$ の還元を $[M]_2$ と書きます。$H^i(M;G)$ と $H_i(M;G)$ は係数群 $G$ の特異コホモロジーと特異ホモロジーです。$\langle a,z\rangle$ は同じ次数のコホモロジー類 $a$ のホモロジー類 $z$ への評価、$\smile$ は [cup積](../../ATOP/ATOP31/index.md#def-atop31-cup) を表します。向きから定まる [基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class) は整数係数で $[M]\in H_4(M;\mathbb Z)$、二元係数で $[M]_2\in H_4(M;A)$ です。
+以下、$M$ は連結・閉・向き付き4次元多様体とします（閉とはコンパクトかつ境界なし）。まず滑らかな場合を考え、最後に位相多様体へ広げます。
+
+係数体を $A=\mathbb F_2=\mathbb Z/2$ とし、整数係数から二元係数への還元を $\rho$ と書きます。$H^i(M;G)$ と $H_i(M;G)$ は係数群 $G$ の特異コホモロジーと特異ホモロジーです。
+
+$\langle a,z\rangle$ は同じ次数のコホモロジー類 $a$ のホモロジー類 $z$ への評価、$\smile$ は [cup積](../../ATOP/ATOP31/index.md#def-atop31-cup) を表します。
+
+向きから定まる [基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class) とその還元は、それぞれ
+
+$$
+[M]\in H_4(M;\mathbb Z),\qquad
+[M]_2=\rho[M]\in H_4(M;A)
+$$
+
+です。
 
 ## 1. 回転の持ち上げと自己交叉
 
@@ -54,7 +67,17 @@ $$
 
 ### 公式の根拠と使用範囲
 
-一般の Wu 定理は、コホモロジー演算 Steenrod 平方 $Sq^i:H^p(M;A)\to H^{p+i}(M;A)$ で定まる Wu 類 $v_i\in H^i(M;A)$ と、接束の第 $k$ Stiefel–Whitney類 $w_k=w_k(TM)\in H^k(M;A)$ を結びます。添字 $i,j,k,p$ は非負整数で、$\sum_{i+j=k}$ は次数の和が $k$ になる全ての組についての和です。ここでは演算の構成や一般定理の証明は扱わず、Milnor–Stasheff, *Characteristic Classes* (1974), §11, Theorem 11.14 と Corollary 11.15 の入力を用います。必要な部分は $Sq^0a=a$、次数 $i$ の類 $a$ に対する $Sq^ia=a\smile a$、正次数の平方が単位元に作用すると零になること、および
+一般の Wu 定理は、コホモロジー演算 Steenrod 平方
+
+$$
+Sq^i:H^p(M;A)\to H^{p+i}(M;A)
+$$
+
+で定まる Wu 類 $v_i\in H^i(M;A)$ と、接束の第 $k$ Stiefel–Whitney類 $w_k=w_k(TM)\in H^k(M;A)$ を結びます。
+
+添字 $i,j,k,p$ は非負整数で、$\sum_{i+j=k}$ は次数の和が $k$ になる全ての組についての和です。ここでは演算の構成や一般定理の証明は扱わず、Milnor–Stasheff, *Characteristic Classes* (1974), §11, Theorem 11.14 と Corollary 11.15 の入力を用います。
+
+必要な部分は $Sq^0a=a$、次数 $i$ の類 $a$ に対する $Sq^ia=a\smile a$、正次数の平方が単位元に作用すると零になること、および
 
 $$
 \langle v_i\smile b,[M]_2\rangle
@@ -112,7 +135,15 @@ $$
 
 最後に $H^2(M;A)$ の任意の非零元 $u$ を取ります。二元係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $u\frown[M]_2$ は $H_2(M;A)$ の非零元です。[体係数での評価同型](../../ATOP/ATOP28/index.md#thm-atop28-field-duality) により、体 $A$ 上の鎖複体では評価 $H^2(M;A)\to\operatorname{Hom}_A(H_2(M;A),A)$ は同型です。実際、サイクル上で境界を零に送る線形汎関数を基底拡張で鎖全体へ延長でき、
 
-逆にサイクル上で零のコサイクル $f:C_2(M;A)\to A$ は、境界写像 $\partial_2:C_2(M;A)\to C_1(M;A)$ の像上の汎関数 $g(\partial_2 z)=f(z)$ を経由します。これは $\partial_2 z=\partial_2 z'$ なら $z-z'$ がサイクルとなるので代表の選択に依存しません。$g$ を $C_1(M;A)$ 全体へ線形に延長すれば $f=g\circ\partial_2$、すなわち余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
+逆にサイクル上で零のコサイクル $f:C_2(M;A)\to A$ は、境界写像 $\partial_2:C_2(M;A)\to C_1(M;A)$ の像上の汎関数 $g$ を経由します。その値を
+
+$$
+g(\partial_2 z)=f(z)
+$$
+
+と定めます。$\partial_2 z=\partial_2 z'$ なら $z-z'$ がサイクルとなるので、代表の選択に依存しません。
+
+$g$ を $C_1(M;A)$ 全体へ線形に延長すれば $f=g\circ\partial_2$、すなわち余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
 
 $$
 \langle u\smile a,[M]_2\rangle
@@ -169,7 +200,11 @@ $$
 
 ### 基底で計算する
 
-この小節では単連結閉向き付き滑らかな4次元多様体を考えます。[係数還元の命題](#prop-top4d3-integral-reduction) により、$H^2(M;\mathbb Z)$ は有限階数の自由群です。その階数を $r$ とし、整数基底 $e_1,\ldots,e_r$ を取ると、還元 $\bar e_i=\rho e_i$（$1\le i\le r$）は $H^2(M;A)$ の基底です。$P$ はその整数基底での交叉行列、すなわち $P_{ij}=Q_M(e_i,e_j)$ とし、$\bar P$ は各成分の2での還元です。係数還元がcup積と評価を保存するので
+この小節では単連結閉向き付き滑らかな4次元多様体を考えます。[係数還元の命題](#prop-top4d3-integral-reduction) により、$H^2(M;\mathbb Z)$ は有限階数の自由群です。その階数を $r$ とします。
+
+整数基底 $e_1,\ldots,e_r$ を取ると、還元 $\bar e_i=\rho e_i$（$1\le i\le r$）は $H^2(M;A)$ の基底です。
+
+$P$ はその整数基底での交叉行列、すなわち $P_{ij}=Q_M(e_i,e_j)$ とし、$\bar P$ は各成分の2での還元です。係数還元がcup積と評価を保存するので
 
 $$
 \bar P_{ij}=\langle\bar e_i\smile\bar e_j,[M]_2\rangle.
@@ -251,7 +286,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-top4d3-ks -->
-**定義の確認**。$S^4=\{x\in\mathbb R^5:x\cdot x=1\}$ は閉連結滑らかな4次元多様体なので、定義の対象である位相多様体でもあります。点 $x$ での接空間は $x$ に垂直な4次元部分空間 $T_xS^4$ です（球面上の曲線 $\gamma(s)$ が $\gamma(0)=x$ を満たすとき、$\gamma(s)\cdot\gamma(s)=1$ を $s$ で微分し $s=0$ を代入すると $v=\gamma'(0)$ に対して $2x\cdot v=0$）。法方向 $\mathbb Rx$ と直和を取ると $\mathbb R^5$ です。$v\in T_xS^4,t\in\mathbb R$ に対し、写像とその逆は
+**定義の確認**。$S^4=\{x\in\mathbb R^5:x\cdot x=1\}$ は閉連結滑らかな4次元多様体なので、定義の対象である位相多様体でもあります。点 $x$ での接空間は $x$ に垂直な4次元部分空間 $T_xS^4$ です。
+
+実際、球面上の曲線 $\gamma(s)$ が $\gamma(0)=x$ を満たすとし、接ベクトルを $v=\gamma'(0)$ とします。恒等式 $\gamma(s)\cdot\gamma(s)=1$ を変数 $s$ で微分すると
+
+$$
+2\gamma(s)\cdot\gamma'(s)=0.
+$$
+
+$s=0$ を代入して $2x\cdot v=0$ を得ます。従って接空間と法方向 $\mathbb Rx$ は直和として $\mathbb R^5$ を与えます。
+
+$v\in T_xS^4,t\in\mathbb R$ に対し、写像とその逆は
 
 $$
 \begin{aligned}
@@ -368,7 +413,21 @@ $$
 連結閉向き付き4多様体について $H_1(M;\mathbb Z)\cong\mathbb Z/2$ とする。$G=\mathbb Z,A$ のとき $\operatorname{Ext}(\mathbb Z/2,G)$ を計算せよ。さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)を使って $H^3(M;\mathbb Z)$ を求め、係数還元 $H^2(M;\mathbb Z)\to H^2(M;A)$ が全射でないことを示せ。
 
 <!-- solution-start -->
-[巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) の計算を $m=2$ で使います。自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ に $\operatorname{Hom}(-,G)$ を適用します。準同型 $\mathbb Z\to G$ は生成元1の像で決まるため、この写像は $g\mapsto 2g$ に対応し、$\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核 $G/2G$ です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
+[巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) の計算を $m=2$ で使います。自由分解
+
+$$
+0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0
+$$
+
+に $\operatorname{Hom}(-,G)$ を適用します。準同型 $\mathbb Z\to G$ は生成元1の像で決まるため、誘導される写像は $g\mapsto 2g$ に対応します。
+
+従って $\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核であり、
+
+$$
+\operatorname{Ext}(\mathbb Z/2,G)=G/2G
+$$
+
+です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
 
 さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) を整数係数・次数3に適用すると $H^3(M;\mathbb Z)\cong H_1(M;\mathbb Z)\cong\mathbb Z/2$ です。係数の短完全列 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to A\to0$ からコチェインの短完全列が得られます（整数鎖群は自由なので各基底で係数を持ち上げられる）。[対のコホモロジー長完全列](../../ATOP/ATOP28/index.md#thm-atop28-relative-exact) と同じ短完全列からの代数的構成により、ここでの長完全列の該当部分は
 
@@ -378,7 +437,33 @@ H^2(M;\mathbb Z)\xrightarrow{\rho}H^2(M;A)
 \xrightarrow{2} H^3(M;\mathbb Z).
 $$
 
-ここで $\beta$ は接続準同型です。二元係数の二次コサイクルを整数二次コチェイン $\tilde a$ へ持ち上げると、その余境界 $\delta\tilde a$ は二元係数で零なので、整数三次コチェインとして $2b=\delta\tilde a$ と書けます。この $b$ の類が、二元係数コサイクルの類 $a$ の像 $\beta(a)$ です。$\delta$ は [余境界写像](../../ATOP/ATOP28/index.md#def-atop28-coboundary) で、次数を1つ上げます。$\delta^2=0$ と整数鎖群の自由性から $\delta b=0$ であり、持ち上げを $2h$ だけ変えると $b$ は余境界 $\delta h$ だけ変わります。元のコサイクルを余境界だけ変えた場合も、その一つ下の次数のコチェインを整数へ持ち上げて余境界を加えれば $\delta^2=0$ により像の類は変わりません。
+ここで $\beta$ は接続準同型、$\delta$ は次数を1つ上げる [余境界写像](../../ATOP/ATOP28/index.md#def-atop28-coboundary) です。
+
+二元係数の二次コサイクルを整数二次コチェイン $\tilde a$ へ持ち上げます。その余境界は二元係数で零なので、整数三次コチェイン $b$ を用いて
+
+$$
+\delta\tilde a=2b
+$$
+
+と書けます。二元係数コサイクルの類を $a$ とすると、その像は $\beta(a)=[b]$ です。
+
+$\delta^2=0$ と整数鎖群の自由性から
+
+$$
+2\delta b=\delta^2\tilde a=0
+\quad\Longrightarrow\quad
+\delta b=0
+$$
+
+です。持ち上げを $2h$ だけ変えると、
+
+$$
+\delta(\tilde a+2h)=2(b+\delta h)
+$$
+
+となり、$b$ は余境界 $\delta h$ だけ変わります。
+
+元のコサイクルを余境界だけ変えた場合も、その一つ下の次数のコチェインを整数へ持ち上げて余境界を加えれば $\delta^2=0$ により像の類は変わりません。
 
 最後の写像は零なので完全性から $\operatorname{im}\beta=H^3(M;\mathbb Z)\ne0$。従って $\operatorname{im}\rho=\ker\beta$ は真部分群です。この場合、整数自己交叉だけでは全ての $A$ 係数の評価を調べたことにはなりません。
 <!-- solution-end -->
