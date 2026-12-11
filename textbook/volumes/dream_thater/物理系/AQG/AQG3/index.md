@@ -50,7 +50,9 @@ $$
 
 時空を $\mathbb R^{1,3}$、計量を $\eta=-dt^2+dx^2+dy^2+dz^2$ とし、$t$ が増える向きを未来とします。ここで $dt^2$ などは対称双線形形式 $dt\otimes dt$ の略記です。空間点を $\mathbf x=(x,y,z)$、そのEuclidノルムを $r=|\mathbf x|$ と書きます。端点は $p=(-T,\mathbf0)$、$q=(T,\mathbf0)$、$T>0$ とします。
 
-二つの光円錐を時間一定面で切ると、許される空間点は球になります。滑らかな超曲面とは局所的に $dF\ne0$ を満たす一つの方程式 $F=0$ で表される余次元1の部分多様体です。その接空間は $dF(v)=0$ を満たすベクトル $v$ からなります。計量で $dF$ に対応する法線 $n$ を $\eta(n,v)=dF(v)$ で定めます。[光的ベクトル](../../../幾何系/LORG/LORG1/index.md#def-lorg1-causal-type)である非零の法線を持つ超曲面を光的超曲面と呼びます。このとき $n$ 自身も接空間に属するため、接空間に制限した計量は退化します。次の結果で半径と境界を求めます。
+二つの光円錐を時間一定面で切ると、許される空間点は球になります。滑らかな超曲面とは局所的に $dF\ne0$ を満たす一つの方程式 $F=0$ で表される余次元1の部分多様体です。その接空間は $dF(v)=0$ を満たすベクトル $v$ からなります。
+
+計量で $dF$ に対応する法線 $n$ を $\eta(n,v)=dF(v)$ で定めます。[光的ベクトル](../../../幾何系/LORG/LORG1/index.md#def-lorg1-causal-type)である非零の法線を持つ超曲面を光的超曲面と呼びます。このとき $n$ 自身も接空間に属するため、接空間に制限した計量は退化します。次の結果で半径と境界を求めます。
 
 <a id="prop-aqg3-flat-diamond"></a>
 
@@ -145,7 +147,21 @@ $$
 **定義の確認**：時刻 $\pm2$ における領域の境界は球面だけではなく半径1の閉球全体を含み、球面はそれと光的境界の接合箇所です。二枚の光的境界はいずれも $r\ge1$ にあるので先端の座標退化を除けています。
 <!-- definition-example-end -->
 
-球面の面積は座標の面積ではなく、時空計量を球面の接ベクトルに制限した誘導計量から計算します。境界のパラメータ表示を $X$、その微分を $dX$ とすると、パラメータ側の誘導計量は $h(u,v)=\eta(dX(u),dX(v))$ です。これは前講の計量の引き戻しと同じ式ですが、ここでは全時空への微分同相ではないので非退化とは限りません。双線形形式の核とは全ての相手ベクトルとの内積が零となるベクトルの集合です（[非退化性の定義](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)の否定に対応します）。$\mathbf n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ と置きます。$\theta$ は $0<\theta<\pi$、$\phi$ は $0<\phi<2\pi$ の範囲で計算し、極と経度の継ぎ目は別の座標で補います。$\partial_\lambda$ は角度を固定して半径を動かす座標接ベクトル、$\partial_\theta$ と $\partial_\phi$ は他の二変数を固定して各角度を動かす座標接ベクトルです。
+球面の面積は座標の面積ではなく、時空計量を球面の接ベクトルに制限した誘導計量から計算します。
+
+境界のパラメータ表示を $X$、その微分を $dX$ とすると、パラメータ側の誘導計量は 
+
+$
+h(u,v)=\eta(dX(u),dX(v))
+$
+
+です。これは[前講の計量の引き戻し](../AQG2/index.md#prop-aqg2-relational-metric-invariance)と同じ式ですが、ここでは全時空への微分同相ではないので非退化とは限りません。
+
+双線形形式の核とは全ての相手ベクトルとの内積が零となるベクトルの集合です（[非退化性の定義](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)ではこの集合が零ベクトルだけになることを要求します）。
+
+$\mathbf n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ と置きます。$\theta$ は $0<\theta<\pi$、$\phi$ は $0<\phi<2\pi$ の範囲で計算し、極と経度の継ぎ目は別の座標で補います。
+
+$\partial_\lambda$ は角度を固定して半径を動かす座標接ベクトル、$\partial_\theta$ と $\partial_\phi$ は他の二変数を固定して各角度を動かす座標接ベクトルです。
 
 <a id="prop-aqg3-cut-area"></a>
 
@@ -197,7 +213,7 @@ $$
 +\cos\theta\sin\theta\sin\phi\cos\phi=0.
 $$
 
-また $\mathbf n\cdot\mathbf n=1$ の角度微分から $\mathbf n\cdot\partial_\theta\mathbf n=\mathbf n\cdot\partial_\phi\mathbf n=0$ です。従って $v_\lambda$ の自己二乗も角度方向との内積も零です。座標基底を $e_i=\partial_i$（$i=\lambda,\theta,\phi$）、$v_i=dX(e_i)$ とすれば、双線形性から
+また $\mathbf n\cdot\mathbf n=1$ の角度微分から $\mathbf n\cdot\partial_\theta\mathbf n=\mathbf n\cdot\partial_\phi\mathbf n=0$ です。従って $v_\lambda$ の自己二乗も角度方向との内積も零です。座標基底を $e_i=\partial_i$（$i=\lambda,\theta,\phi$）、$v_i=dX(e_i)$ とします。任意の接ベクトルを $u=\sum_i u^i e_i$、$w=\sum_j w^j e_j$ と展開すると、双線形性から
 
 $$
 h(u,w)=\sum_{i,j}u^i w^j\eta(v_i,v_j).
