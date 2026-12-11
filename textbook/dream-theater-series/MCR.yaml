@@ -75,7 +75,7 @@ chapters:
     title: "認証付き暗号"
   - id: MCR18
     path: textbook/volumes/dream_thater/計算系/MCR/MCR18
-    status: planned
+    status: completed
     title: "AEADとnonce誤用"
   - id: MCR19
     path: textbook/volumes/dream_thater/計算系/MCR/MCR19
