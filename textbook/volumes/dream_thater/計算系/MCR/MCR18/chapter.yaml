@@ -2,7 +2,7 @@ id: MCR18
 title: "AEADとnonce誤用"
 volume: foundations
 status: supplementary
-prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR17]
+prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR15, MCR17]
 official_scope: []
 learning_objectives:
   - AEADの構文と公開関連データの認証を説明しnonce非反復安全性の実験を判定できる
@@ -15,10 +15,9 @@ definitions:
   - { id: MCR18-DEF-03, name: "GHASH" }
 theorems:
   - { id: MCR18-THM-01, name: "独立PRFによる固定長AEAD" }
-  - { id: MCR18-THM-02, name: "ランダムnonceの衝突上界" }
 canonical_examples: [公開関連データの変更, GHASHの体演算, nonce衝突の評価, 決定的方式の等値漏洩]
-problem_patterns: [MCR18-A01, MCR18-A02, MCR18-A03, MCR18-A04, MCR18-B01, MCR18-B02, MCR18-B03, MCR18-B04, MCR18-C01]
+problem_patterns: [MCR18-A01, MCR18-A02, MCR18-A03, MCR18-A04, MCR18-B01, MCR18-B02, MCR18-B03, MCR18-B04, MCR18-B05, MCR18-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 4, exercises: 3, review: 1 }

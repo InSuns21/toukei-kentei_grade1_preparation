@@ -1,7 +1,7 @@
 chapter: MCR18
 scope: dream-theater
 coverage: complete
-prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR17]
+prerequisites: [MCR9, MCR10, MCR12, MCR13, MCR15, MCR17]
 forward_references: []
 concepts:
   - id: cryptography.aead
@@ -29,9 +29,3 @@ concepts:
     introduction: formal
     introduction_aliases: ["定義（GHASH）"]
     requires: [cryptography.authentication-polynomial-hash, algebra.finite-field]
-  - id: cryptography.random-nonce-collision-bound
-    name: "ランダムnonceの衝突上界"
-    kind: theorem
-    introduction: formal
-    introduction_aliases: ["定理（ランダムnonceの衝突上界）"]
-    requires: [cryptography.nonce-counter-stream]
