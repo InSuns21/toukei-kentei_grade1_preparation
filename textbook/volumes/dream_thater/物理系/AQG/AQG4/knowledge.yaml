@@ -1,0 +1,41 @@
+chapter: AQG4
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG3, GR4, GBG4]
+concepts:
+  - id: aqg.nondegenerate-tetrad
+    name: 非退化四脚場
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（非退化四脚場）]
+    requires: [gravity.observer-orthonormal-frame, geometry.coordinate-tangent-basis]
+  - id: aqg.tetrad-metric-reconstruction
+    name: 四脚場による計量復元
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（四脚場による計量復元）]
+    requires: [aqg.nondegenerate-tetrad, lorentz-geometry.lorentz-metric]
+  - id: aqg.local-tetrad-existence
+    name: 計量に適合する局所四脚の存在
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（計量に適合する局所四脚の存在）]
+    requires: [aqg.tetrad-metric-reconstruction, lorentz-geometry.timelike-orthogonal-positive, lorentz-geometry.time-orientation]
+  - id: aqg.local-lorentz-transformation
+    name: 局所Lorentz変換
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（局所Lorentz変換）]
+    requires: [aqg.nondegenerate-tetrad, relativity.interval-invariance]
+  - id: aqg.tetrad-lorentz-equivalence
+    name: 同じ計量を与える四脚の局所Lorentz同値性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（同じ計量を与える四脚の局所Lorentz同値性）]
+    requires: [aqg.tetrad-metric-reconstruction, aqg.local-lorentz-transformation, lorentz-geometry.time-orientation]
+  - id: aqg.infinitesimal-lorentz-freedom
+    name: 微小Lorentz変換の六自由度
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（微小Lorentz変換の六自由度）]
+    requires: [aqg.local-lorentz-transformation]
