@@ -20,7 +20,15 @@ $$
 
 です。つまり $p$ から出た信号が中継点を経て $q$ に届くための全ての中継点を集めます。開領域 $I^+(p)\cap I^-(q)$ と閉じた模型の $K_g(p,q)$ は、境界を含むかという点で区別します。一般の時空では $J^\pm$ が閉じていると無条件に仮定しません。[大域双曲的時空](../../../幾何系/LORG/LORG16/index.md#def-lorg16-global-hyperbolicity)では定義によりダイヤモンドがコンパクトです。
 
-座標で領域を固定する場合と比較しましょう。時間向きも引き戻した計量 $g'=\psi^*g$ と端点 $p'=\psi^{-1}(p)$、$q'=\psi^{-1}(q)$ を取ります。$\psi:M\to M$ は微分同相です。曲線 $\gamma(s)$ の速度を $\dot\gamma=d\gamma/ds$、$d\psi$ を写像 $\psi$ の接ベクトルへの微分と書きます。[関係的計量の同時変換不変性](../AQG2/index.md#prop-aqg2-relational-metric-invariance)で用いた計量の変換式を、二つの引数に同じ曲線速度を入れて適用すると、各点で
+座標で領域を固定する場合と比較しましょう。微分同相 $\psi:M\to M$ を取り、時間向きも引き戻した計量と端点を
+
+$$
+g'=\psi^*g,\qquad p'=\psi^{-1}(p),\qquad q'=\psi^{-1}(q)
+$$
+
+とします。
+
+曲線 $\gamma(s)$ の速度を $\dot\gamma=d\gamma/ds$、$d\psi$ を写像 $\psi$ の接ベクトルへの微分と書きます。[関係的計量の同時変換不変性](../AQG2/index.md#prop-aqg2-relational-metric-invariance)で用いた計量の変換式を、二つの引数に同じ曲線速度を入れて適用すると、各点で
 
 $$
 g'(\dot\gamma,\dot\gamma)
@@ -229,7 +237,14 @@ $$
 \end{pmatrix}.
 $$
 
-上側では $v_\lambda=(-1,\mathbf n)$ に替わりますが、内積行列は同じです。角度の座標が有効な範囲では二つの正の対角成分を持ちます。任意の $w$ に対して $h(u,w)=0$ であることは各基底ベクトル $w=e_j$ に対して零であること、すなわち $Hu=0$（$u$ は成分列）と同値です。従って $u^\theta=u^\phi=0$ となり、核は $\partial_\lambda$ の一次元です。球面上では $\lambda$ を固定するため、残る二次元行列は正定値です。
+上側では $v_\lambda=(-1,\mathbf n)$ に替わりますが、内積行列は同じです。角度の座標が有効な範囲では二つの正の対角成分を持ちます。任意の $w$ に対して $h(u,w)=0$ であることは、各基底ベクトル $w=e_j$ に対して零であることと同値です。行列で書くと
+
+$$
+H\begin{pmatrix}u^\lambda\\u^\theta\\u^\phi\end{pmatrix}=0
+\quad\Longleftrightarrow\quad u^\theta=u^\phi=0.
+$$
+
+従って核は $\partial_\lambda$ の一次元です。球面上では $\lambda$ を固定するため、残る二次元行列は正定値です。
 
 球面上で正定値となった二次元計量に[GEO12のRiemann体積形式の座標表示](../../../幾何系/GEO/GEO12/index.md#prop-geo12-volume-coordinate)を適用します。面積密度は二次元計量行列の行列式の平方根 $\sqrt{\lambda^4\sin^2\theta}=\lambda^2\sin\theta$ です。従って
 
@@ -353,7 +368,16 @@ $0<2<5$ なので[先端を切断した平坦ダイヤモンド](#def-aqg3-trunc
 <!-- solution-start -->
 #### 詳細解答
 
-[光的境界の法線の計算](#prop-aqg3-flat-diamond)で $r=R>0$、$x=R,y=z=0$ を代入すると $dr=dx$ なので $dF=dt-dx$ です。時間成分の符号だけを変えて法線 $n=(-1,-1,0,0)$ を得ます。任意の $v$ に対して $\eta(n,v)=v^t-v^x=dF(v)$ であり、$\eta(n,n)=-1+1=0$ です。$n$ は非零で $dF(n)=-1-(-1)=0$ なので接ベクトルでもあります。
+[光的境界の法線の計算](#prop-aqg3-flat-diamond)で $r=R>0$、$x=R,y=z=0$ を代入すると $dr=dx$ です。従って $dF=dt-dx$ となります。
+
+時間成分の符号だけを変えて法線 $n=(-1,-1,0,0)$ を得ます。任意の $v$ に対して
+
+$$
+\eta(n,v)=v^t-v^x=dF(v),\qquad
+\eta(n,n)=-1+1=0.
+$$
+
+$n$ は非零で $dF(n)=-1-(-1)=0$ なので接ベクトルでもあります。
 <!-- solution-end -->
 
 <a id="ex-aqg3-a04"></a>
@@ -430,7 +454,19 @@ $\psi(t,x,y,z)=(2t,x+1,y,z)$、$g'=\psi^*\eta$ とする。元の端点 $p=(-2,0
 <!-- solution-start -->
 #### 詳細解答
 
-$\psi$ は逆写像 $(t/2,x-1,y,z)$ を持つので微分同相です。端点は $p'=(-1,-1,0,0),q'=(1,-1,0,0)$ です。引き戻しでは $d(2t)=2dt$、$d(x+1)=dx$ なので計量は $g'=-4dt^2+dx^2+dy^2+dz^2$ となり、$\partial_t$ を未来向きと取ります。[因果曲線の同時変換による対応](#ref-aqg3-causal-covariance)と[平坦ダイヤモンドの切断](#prop-aqg3-flat-diamond)より、領域は
+$\psi$ は逆写像 $(t/2,x-1,y,z)$ を持つので微分同相です。端点は
+
+$$
+p'=(-1,-1,0,0),\qquad q'=(1,-1,0,0)
+$$
+
+です。引き戻しでは $d(2t)=2dt$、$d(x+1)=dx$ なので計量は
+
+$$
+g'=-4dt^2+dx^2+dy^2+dz^2
+$$
+
+となり、$\partial_t$ を未来向きと取ります。[因果曲線の同時変換による対応](#ref-aqg3-causal-covariance)と[平坦ダイヤモンドの切断](#prop-aqg3-flat-diamond)より、領域は
 
 $$
 2|t|+\sqrt{(x+1)^2+y^2+z^2}\le2
