@@ -1,0 +1,16 @@
+chapter: TOP4D5
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D4, MORS10, MORS11]
+forward_references: []
+concepts:
+  - id: top4d.slide-core-basis
+    name: "2ハンドルスライドの芯基底変換"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.two-handle-basis, mors.handle-slide-invariance, mors.slide-homology-addition]
+  - id: top4d.slide-linking-congruence
+    name: "2ハンドルスライドの絡み行列の合同変換"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.slide-core-basis, top4d.two-handle-intersection-matrix]

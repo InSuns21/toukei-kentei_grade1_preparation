@@ -5,3 +5,4 @@
 2. [TOP4D2 unimodular形式・偶奇・hyperbolic form・E8の具体計算](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D2/index.md)
 3. [TOP4D3 spinと交叉形式・w2・Kirby–Siebenmann不変量の区別](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D3/index.md)
 4. [TOP4D4 4次元ハンドル図・framed link・linking matrix](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D4/index.md)
+5. [TOP4D5 Kirby move・handle slide・cancelの図式と代数](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D5/index.md)
