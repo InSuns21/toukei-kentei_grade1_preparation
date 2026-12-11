@@ -62,7 +62,7 @@ $$
 w_k=\sum_{i+j=k}Sq^i v_j
 $$
 
-です。ここで $b$ の次数は $4-i$、$v_0=1$ です。次数1では $w_1=v_1+Sq^1(1)=v_1$。第一Stiefel–Whitney類 $w_1$ は向き付けの障害で、向き付きなので零です。次数2では
+です。ここで $b$ の次数は $4-i$、$v_0=1$ です。第一Stiefel–Whitney類 $w_1$ は向き付けの障害で、向き付きなので零です。次数1では $w_1=v_1+Sq^1(1)=v_1$ なので $v_1=0$ です。次数2では
 
 $$
 w_2=v_2+Sq^1v_1+Sq^2(1)=v_2.
@@ -93,7 +93,7 @@ $$
 
 ### 証明の見取り図
 
-単連結性で一次ホモロジーが消えるので、普遍係数定理の $\operatorname{Ext}$ 項が消えます。整数係数と二元係数の評価を同じホモロジーの整数基底で比較します。
+単連結性で一次ホモロジーが消えるので、[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) に現れる [Ext](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-ext)（ここでは整数加群の圏での次数1）の項が消えます。整数係数と二元係数の評価を同じホモロジーの整数基底で比較します。
 
 <!-- proof-start -->
 ### 証明
@@ -110,7 +110,9 @@ $$
 
 [普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の係数群に関する自然性から、$\rho$ は各整数基底への評価を2で還元する写像 $\mathbb Z^r\to A^r$ に対応します。任意の $A^r$ の座標を整数0または1として選べば原像があり、核は全ての座標が偶数の部分 $2\mathbb Z^r$ です。これで最初の同型が得られました。
 
-最後に $H^2(M;A)$ の任意の非零元 $u$ を取ります。二元係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $u\frown[M]_2$ は $H_2(M;A)$ の非零元です。体 $A$ 上の鎖複体では評価 $H^2(M;A)\to\operatorname{Hom}_A(H_2(M;A),A)$ は同型です。実際、サイクル上で境界を零に送る線形汎関数を基底拡張で鎖全体へ延長でき、逆にサイクル上で零のコサイクル $f:C_2(M;A)\to A$ は、境界写像 $\partial_2:C_2(M;A)\to C_1(M;A)$ の像上の汎関数 $g(\partial_2 z)=f(z)$ を経由します。これは $\partial_2 z=\partial_2 z'$ なら $z-z'$ がサイクルとなるので代表の選択に依存しません。$g$ を $C_1(M;A)$ 全体へ線形に延長すれば $f=g\circ\partial_2$、すなわち余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
+最後に $H^2(M;A)$ の任意の非零元 $u$ を取ります。二元係数の[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $u\frown[M]_2$ は $H_2(M;A)$ の非零元です。[体係数での評価同型](../../ATOP/ATOP28/index.md#thm-atop28-field-duality) により、体 $A$ 上の鎖複体では評価 $H^2(M;A)\to\operatorname{Hom}_A(H_2(M;A),A)$ は同型です。実際、サイクル上で境界を零に送る線形汎関数を基底拡張で鎖全体へ延長でき、
+
+逆にサイクル上で零のコサイクル $f:C_2(M;A)\to A$ は、境界写像 $\partial_2:C_2(M;A)\to C_1(M;A)$ の像上の汎関数 $g(\partial_2 z)=f(z)$ を経由します。これは $\partial_2 z=\partial_2 z'$ なら $z-z'$ がサイクルとなるので代表の選択に依存しません。$g$ を $C_1(M;A)$ 全体へ線形に延長すれば $f=g\circ\partial_2$、すなわち余境界になります。非零元を1と評価する汎関数を基底拡張により選べますから、対応する類 $a$ について
 
 $$
 \langle u\smile a,[M]_2\rangle
@@ -167,13 +169,13 @@ $$
 
 ### 基底で計算する
 
-この節では単連結閉向き付き4次元多様体を考えます。[係数還元の命題](#prop-top4d3-integral-reduction) により、整数基底 $e_1,\ldots,e_r$ の還元 $\bar e_i=\rho e_i$（$1\le i\le r$）は $H^2(M;A)$ の基底です。ここで $r$ は整数コホモロジー群の階数とします。$P$ はその整数基底での交叉行列、すなわち $P_{ij}=Q_M(e_i,e_j)$ とし、$\bar P$ は各成分の2での還元です。係数還元がcup積と評価を保存するので
+この小節では単連結閉向き付き滑らかな4次元多様体を考えます。[係数還元の命題](#prop-top4d3-integral-reduction) により、$H^2(M;\mathbb Z)$ は有限階数の自由群です。その階数を $r$ とし、整数基底 $e_1,\ldots,e_r$ を取ると、還元 $\bar e_i=\rho e_i$（$1\le i\le r$）は $H^2(M;A)$ の基底です。$P$ はその整数基底での交叉行列、すなわち $P_{ij}=Q_M(e_i,e_j)$ とし、$\bar P$ は各成分の2での還元です。係数還元がcup積と評価を保存するので
 
 $$
 \bar P_{ij}=\langle\bar e_i\smile\bar e_j,[M]_2\rangle.
 $$
 
-求めたい $w_2$ の座標を $c=(c_1,\ldots,c_r)^\mathsf T\in A^r$ と書くと、$w_2=\sum_{j=1}^r c_j\bar e_j$ です。$a=\bar e_i$ を [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) に代入し、双線形性と次数2の可換性を用いると
+求めたい $w_2$ の座標を $c=(c_1,\ldots,c_r)^\mathsf T\in A^r$ と書くと、$w_2=\sum_{j=1}^r c_j\bar e_j$ です。$a=\bar e_i$ を [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) に代入し、双線形性と [cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity)（双方の次数が2）を用いると
 
 $$
 \begin{aligned}
@@ -184,13 +186,15 @@ $$
 \end{aligned}
 $$
 
-右辺は $r$ 次正方行列 $\bar P$ と $r$ 次列 $c$ の積の第 $i$ 成分です。従って $\bar P c=d$（$d_i=\bar P_{ii}$）です。これは評価の列 $d$ と、基底に関する座標の列 $c$ を区別する方程式です。$r=0$ なら $H^2(M;A)=0$ なので $w_2=0$ と直ちに判定できます。$r>0$ では[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) から $\det P=\pm1$、よって $\det\bar P=1$ で逆行列が存在します。$c=0$ と $d=0$ は同値であり、[偶形式の対角判定](../TOP4D2/index.md#prop-top4d2-parity-test) に対応します。
+右辺は $r$ 次正方行列 $\bar P$ と $r$ 次列 $c$ の積の第 $i$ 成分です。従って $\bar P c=d$（$d_i=\bar P_{ii}$）です。これは評価の列 $d$ と、基底に関する座標の列 $c$ を区別する方程式です。$r=0$ なら $H^2(M;A)=0$ なので $w_2=0$ と直ちに判定できます。
+
+$r>0$ では [整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) から $\det P=\pm1$、よって $\det\bar P=1$ で逆行列が存在します。$c=0$ と $d=0$ は同値であり、[偶形式の対角判定](../TOP4D2/index.md#prop-top4d2-parity-test) に対応します。
 
 ## 4. 具体例：複素射影平面・球面の積・K3曲面
 
 ### 4.1 複素射影平面
 
-複素射影平面 $\mathbb{CP}^2$ は閉向き付き単連結滑らかな4次元多様体です。[複素射影空間のコホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) から二次の生成元 $h$ の自己交叉は1です。$P=(1)$ なので $c=1$、すなわち $w_2=\rho h\ne0$ です。[スピン条件と偶形式](#thm-top4d3-spin-even) によりスピン構造を持ちませんが、複素多様体として滑らかです。
+複素射影平面 $\mathbb{CP}^2$ は閉単連結滑らかな4次元多様体です。[複素向き](../../../代数系/CYC/CYC10/index.md#def-cyc10-complex-orientation) を選びます。[複素射影空間のコホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) から二次の生成元 $h$ の自己交叉は1です。$P=(1)$ なので $c=1$、すなわち $w_2=\rho h\ne0$ です。[スピン条件と偶形式](#thm-top4d3-spin-even) によりスピン構造を持ちませんが、複素多様体として滑らかです。
 
 ### 4.2 二つの球面の積
 
@@ -213,15 +217,22 @@ $$
 Q_{K3}=(-E_8)\oplus(-E_8)\oplus H\oplus H\oplus H
 $$
 
-を入力とします（[K3の2サイクル基底の構成](https://arxiv.org/abs/1708.05967)）。ここで $E_8$ は[前講で定めた正定値形式](../TOP4D2/index.md#def-top4d2-e8) です。[その偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) により $-E_8$ の自己交叉は全て偶数、負方向8個です。$H$ は自己交叉 $2ab$ で偶、正負各1個。直和の自己交叉は各成分の和なので偶です。[スピン条件と偶形式](#thm-top4d3-spin-even) より K3 はスピン構造を持ちます。
+を入力とします（[K3の2サイクル基底の構成](https://arxiv.org/abs/1708.05967)）。ここで $E_8$ は[前講で定めた正定値形式](../TOP4D2/index.md#def-top4d2-e8) です。[その偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) により $-E_8$ の自己交叉は全て偶数、負方向8個です。[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) $H$ は整数座標 $(a,b)$ の自己交叉 $2ab$ が偶数で、正負各1個です。直和の自己交叉は各成分の和なので偶です。[スピン条件と偶形式](#thm-top4d3-spin-even) より K3 はスピン構造を持ちます。
 
-階数 $16+6=22$、正方向3、負方向19で、[符号数](../TOP4D1/index.md#def-top4d1-signature) は $3-19=-16$ です。向きを逆にすれば符号数は16になりますが偶奇は変わりません。
+階数 $16+6=22$、正方向3、負方向19で、[符号数](../TOP4D1/index.md#def-top4d1-signature) は $3-19=-16$ です。[向きの反転と符号数の関係](../TOP4D1/index.md#prop-top4d1-signature-relations) により向きを逆にすれば符号数は16になりますが、自己交叉の符号を変えても偶奇は変わりません。
 
 ## 5. 位相多様体の別の障害
 
 座標変換が連続な同相写像であるだけの位相多様体には、一般には微分によって接空間を貼り合わせることができません。代わりに対角写像 $x\mapsto(x,x)$ と第一射影 $M\times M\to M$ の対角近傍を用います。各座標近傍で点 $x,y$ を同じ局所座標の値で表せば $(x,y)\mapsto(x,y-x)$ という表示が可能で、第二座標の零が対角に対応します。このように零切断の近傍だけを局所的な $\mathbb R^4$ の束として扱うものを接マイクロ束といいます。
 
-安定化とは自明な実方向を有限個加える操作です。安定な位相的接束にも特性類 $w_i$ があり、$w_2$ は滑らかな場合の $w_2(TM)$ と一致します。向き付き位相多様体の安定接束についても $w_2=0$ と位相的スピン構造の存在は同値です。ここで位相的スピン構造は向きを保つ位相的な枠の構造群の二重被覆への持ち上げであり、滑らかな直交枠束の構造を仮定するものではありません。位相的なスピン条件と Wu 定理の位相版（閉向き付き位相4多様体でも第2節の評価式が成立すること）は外部入力とします。[Friedl–Nagel–Orson–Powell, The foundations of four-manifold theory in the topological category (2025)](https://nyjm.albany.edu/m/2025/6.htm) の Proposition 7.14, 7.16（pp.56–57）を参照します。これを用いれば [係数還元](#prop-top4d3-integral-reduction) の証明は純粋に位相的なので、単連結閉向き付き位相4多様体についても $w_2=0$ と偶形式の同値性が従います。
+安定化とは自明な実方向を有限個加える操作です。安定な位相的接束にも特性類 $w_i$ があり、$w_2$ は滑らかな場合の $w_2(TM)$ と一致します。向き付き位相多様体の安定接束についても $w_2=0$ と位相的スピン構造の存在は同値です。ここで位相的スピン構造は向きを保つ位相的な枠の構造群の二重被覆への持ち上げであり、滑らかな直交枠束の構造を仮定するものではありません。位相的なスピン条件と Wu 定理の位相版（閉向き付き位相4多様体でも第2節の評価式が成立すること）は外部入力とします。[Friedl–Nagel–Orson–Powell, The foundations of four-manifold theory in the topological category (2025)](https://nyjm.albany.edu/m/2025/6.htm) の Proposition 7.14, 7.16（pp.56–57）を参照します。これを用いれば [係数還元](#prop-top4d3-integral-reduction) の証明は純粋に位相的なので、単連結閉向き付き位相4多様体についても $w_2=0$ と偶形式の同値性が従います。具体的には、全ての整数二次類 $x$ に対し、位相版の Wu 公式で
+
+$$
+\langle w_2\smile\rho x,[M]_2\rangle
+=Q_M(x,x)\bmod 2
+$$
+
+となります。偶形式なら還元の全射性により左辺は全ての二元係数の二次類について零となり、非退化性で $w_2=0$ です。逆に $w_2=0$ なら右辺は全て零です。
 
 しかし、スピン条件は微分構造の存在条件そのものではありません。区分的線形（PL）とは、局所的に単体へ分割した上で各単体上の写像がアフィン線形になることです。座標変換がPLであるような多様体構造を求める際、必要条件として、安定な位相的接束をPLの構造群へ縮小できるかという別の障害が現れます。構造群の縮小とは、より限定された種類の遷移関数によって同じ束を記述することです。安定接束の縮小と、多様体自体にPL座標を与えられるかは区別します。障害類とは、ここでは縮小が存在すれば必ず零となるコホモロジー類です。
 
@@ -240,7 +251,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-top4d3-ks -->
-**定義の確認**。$S^4=\{x\in\mathbb R^5:x\cdot x=1\}$ は閉連結滑らかな4次元多様体なので、定義の対象である位相多様体でもあります。点 $x$ での接空間は $x$ に垂直な4次元部分空間 $T_xS^4$ です（球面上の曲線を微分すると $2x\cdot v=0$）。法方向 $\mathbb Rx$ と直和を取ると $\mathbb R^5$ です。$v\in T_xS^4,t\in\mathbb R$ に対し、写像とその逆は
+**定義の確認**。$S^4=\{x\in\mathbb R^5:x\cdot x=1\}$ は閉連結滑らかな4次元多様体なので、定義の対象である位相多様体でもあります。点 $x$ での接空間は $x$ に垂直な4次元部分空間 $T_xS^4$ です（球面上の曲線 $\gamma(s)$ が $\gamma(0)=x$ を満たすとき、$\gamma(s)\cdot\gamma(s)=1$ を $s$ で微分し $s=0$ を代入すると $v=\gamma'(0)$ に対して $2x\cdot v=0$）。法方向 $\mathbb Rx$ と直和を取ると $\mathbb R^5$ です。$v\in T_xS^4,t\in\mathbb R$ に対し、写像とその逆は
 
 $$
 \begin{aligned}
@@ -272,7 +283,7 @@ $$
 
 これは [2025年公刊版の Theorem 9.2(4), p.69](https://nyjm.albany.edu/m/2025/6.htm) の位相スピンの場合であり、証明には4次元位相スピン・コボルディズム（多様体を境界とする一つ上の次元の多様体による関係）の理論を要します。ここでは引用して用い、Wu公式だけから導いたと考えないでください。
 
-例えば K3 は滑らかなので $\operatorname{ks}=0$ であり、合同式でも $-16/8=-2\equiv0\pmod2$ と一致します。一方、もし単連結閉向き付き位相4多様体の形式が正定値 $E_8$ なら、偶形式から位相スピンであり、$\sigma=8$ から $\operatorname{ks}=1$ となります。この段階ではそのような多様体の存在は仮定しただけです。実現の問題は後で扱います。
+例えば K3 は滑らかなので $\operatorname{ks}=0$ であり、[KSと符号数](#thm-top4d3-ks-signature) の合同式でも $-16/8=-2\equiv0\pmod2$ と一致します。一方、もし単連結閉向き付き位相4多様体の形式が正定値 $E_8$ なら、[E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) と本節で導いた位相版の同値性から位相スピンであり、$\sigma=8$ から $\operatorname{ks}=8/8\bmod2=1$ となります。この段階ではそのような多様体の存在は仮定しただけです。実現の問題は後で扱います。
 
 | 対象 | $w_2=0$ | KSの値 |
 |---|---|---|
@@ -359,7 +370,7 @@ $$
 <!-- solution-start -->
 [巡回整数加群のExt](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-cyclic-ext) の計算を $m=2$ で使います。自由分解 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb Z/2\to0$ に $\operatorname{Hom}(-,G)$ を適用します。準同型 $\mathbb Z\to G$ は生成元1の像で決まるため、この写像は $g\mapsto 2g$ に対応し、$\operatorname{Ext}$ は $G\xrightarrow{2}G$ の余核 $G/2G$ です。整数では $\mathbb Z/2$、$A$ では2倍が零なので $A$ です。従って第3節で使った評価の同型はそのままでは得られません。
 
-さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) を整数係数・次数3に適用すると $H^3(M;\mathbb Z)\cong H_1(M;\mathbb Z)\cong\mathbb Z/2$ です。係数の短完全列 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to A\to0$ からコチェインの短完全列が得られます（整数鎖群は自由なので各基底で係数を持ち上げられる）。その長完全列の該当部分は
+さらに [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) を整数係数・次数3に適用すると $H^3(M;\mathbb Z)\cong H_1(M;\mathbb Z)\cong\mathbb Z/2$ です。係数の短完全列 $0\to\mathbb Z\xrightarrow{2}\mathbb Z\to A\to0$ からコチェインの短完全列が得られます（整数鎖群は自由なので各基底で係数を持ち上げられる）。[対のコホモロジー長完全列](../../ATOP/ATOP28/index.md#thm-atop28-relative-exact) と同じ短完全列からの代数的構成により、ここでの長完全列の該当部分は
 
 $$
 H^2(M;\mathbb Z)\xrightarrow{\rho}H^2(M;A)
@@ -367,7 +378,9 @@ H^2(M;\mathbb Z)\xrightarrow{\rho}H^2(M;A)
 \xrightarrow{2} H^3(M;\mathbb Z).
 $$
 
-ここで $\beta$ は接続準同型です。二元係数の二次コサイクルを整数二次コチェイン $\tilde a$ へ持ち上げると、その余境界 $\delta\tilde a$ は二元係数で零なので、整数三次コチェインとして $2b=\delta\tilde a$ と書けます。この $b$ の類が $\beta(a)$ です。$\delta^2=0$ と整数鎖群の自由性から $\delta b=0$ であり、持ち上げを $2h$ だけ変えると $b$ は余境界 $\delta h$ だけ変わります。最後の写像は零なので完全性から $\operatorname{im}\beta=H^3(M;\mathbb Z)\ne0$。従って $\operatorname{im}\rho=\ker\beta$ は真部分群です。この場合、整数自己交叉だけでは全ての $A$ 係数の評価を調べたことにはなりません。
+ここで $\beta$ は接続準同型です。二元係数の二次コサイクルを整数二次コチェイン $\tilde a$ へ持ち上げると、その余境界 $\delta\tilde a$ は二元係数で零なので、整数三次コチェインとして $2b=\delta\tilde a$ と書けます。この $b$ の類が、二元係数コサイクルの類 $a$ の像 $\beta(a)$ です。$\delta$ は [余境界写像](../../ATOP/ATOP28/index.md#def-atop28-coboundary) で、次数を1つ上げます。$\delta^2=0$ と整数鎖群の自由性から $\delta b=0$ であり、持ち上げを $2h$ だけ変えると $b$ は余境界 $\delta h$ だけ変わります。元のコサイクルを余境界だけ変えた場合も、その一つ下の次数のコチェインを整数へ持ち上げて余境界を加えれば $\delta^2=0$ により像の類は変わりません。
+
+最後の写像は零なので完全性から $\operatorname{im}\beta=H^3(M;\mathbb Z)\ne0$。従って $\operatorname{im}\rho=\ker\beta$ は真部分群です。この場合、整数自己交叉だけでは全ての $A$ 係数の評価を調べたことにはなりません。
 <!-- solution-end -->
 
 <a id="ex-top4d3-b3"></a>
@@ -377,7 +390,7 @@ $$
 連結閉向き付き単連結位相4多様体が存在すると仮定し、その形式が (i) $E_8\oplus H$、(ii) $E_8\oplus E_8\oplus H$ の場合の位相スピン条件とKSを判定せよ。KSだけで滑らかさについて何が言えるか。
 
 <!-- solution-start -->
-[E8の偶単模性](../TOP4D2/index.md#prop-top4d2-e8-properties) と [双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) より各直和は偶です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) を使えば、任意の二元係数の二次の類を整数の類の還元として書けます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すると、$w_2$ と任意の二次の類との評価が零になります。第3節の非退化性から双方 $w_2=0$。
+[E8の偶単模性](../TOP4D2/index.md#prop-top4d2-e8-properties) と [双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) より各直和は偶です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) を使えば、任意の二元係数の二次の類を整数の類の還元として書けます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すると、$w_2$ と任意の二次の類との評価が零になります。[係数還元の命題](#prop-top4d3-integral-reduction) の非退化性から双方 $w_2=0$。
 
 (i) 正9、負1、符号数8なので [KSと符号数](#thm-top4d3-ks-signature) から $8/8=1$。KSが非零なので滑らかな構造は存在しません。
 
@@ -391,9 +404,9 @@ $$
 連結閉向き付き単連結位相4次元多様体の整数交叉形式が $E_8^{\oplus m}\oplus(-E_8)^{\oplus n}\oplus H^{\oplus k}$（$m,n,k$ は非負整数）であると仮定する。階数、単模性、偶奇、符号数、位相的スピン条件、KSを求めよ。滑らかな構造が存在するための必要条件を $m,n$ で表せ。
 
 <!-- solution-start -->
-[E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) により正定値の各 $E_8$ の行列式1、負定値側も $(-1)^8=1$ 倍なので1です。$H$ の行列式は $-1$。直和行列の行列式は積なので $(-1)^k$、単模です。
+[E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) により正定値の各 $E_8$ の行列式1、負定値側も $(-1)^8=1$ 倍なので1です。[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) $H$ の行列式は $-1$。直和行列の行列式は積なので $(-1)^k$、単模です。全てのブロック数が0の場合も、零格子からその双対への写像は同型（空行列の行列式は1）なので単模です。
 
-階数と正負の方向数はそれぞれ
+階数を $r$、正・負固有値の個数（重複度込み）を $b^+,b^-$ と書きます。ブロックごとの個数を加えると
 
 $$
 \begin{aligned}
@@ -403,7 +416,7 @@ b^-&=8n+k.
 \end{aligned}
 $$
 
-よって符号数は $(8m+k)-(8n+k)=8(m-n)$。全てのブロックが偶なので任意の整数座標の自己交叉は偶数の和です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) で任意の二元係数の二次の類を整数から還元できます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すれば全ての評価が零になり、第3節の非退化性で $w_2=0$。従って位相スピンです。
+よって符号数は $(8m+k)-(8n+k)=8(m-n)$。全てのブロックが偶なので任意の整数座標の自己交叉は偶数の和です。[単連結4次元多様体の係数還元](#prop-top4d3-integral-reduction) で任意の二元係数の二次の類を整数から還元できます。第5節で述べた位相版の [Wu公式の次数2の形](#thm-top4d3-wu-degree-two) を適用すれば全ての評価が零になり、[係数還元の命題](#prop-top4d3-integral-reduction) の非退化性で $w_2=0$。従って位相スピンです。
 
 [KSと符号数](#thm-top4d3-ks-signature) を適用すると
 
