@@ -10,7 +10,17 @@
 
 ## 1. 点を固定する測定では何が起こるか
 
-[微分同相写像](../../../幾何系/GEO/GEO1/index.md#def-geo1-diffeomorphism)とは、滑らかな全単射で逆写像も滑らかな写像です。$\psi:U\to U$ を微分同相とし、点 $p$ から $\psi(p)$ へ値を取りに行く変換を使います。実スカラー場とは、各点に実数を対応させる滑らかな関数 $f:U\to\mathbb R$ です。記号 $\psi^*$ は写像 $\psi$ による引き戻しを表します。点 $p$ の[接空間](../../../幾何系/GEO/GEO2/index.md#def-geo2-tangent-derivation) $T_pU$ のベクトル $v,w$ と、[写像の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-differential) $d\psi_p:T_pU\to T_{\psi(p)}U$ を使い、スカラー場と計量の引き戻しをそれぞれ
+[微分同相写像](../../../幾何系/GEO/GEO1/index.md#def-geo1-diffeomorphism)とは、滑らかな全単射で逆写像も滑らかな写像です。$\psi:U\to U$ を微分同相とし、点 $p$ から $\psi(p)$ へ値を取りに行く変換を使います。
+
+実スカラー場とは、各点に実数を対応させる滑らかな関数 $f:U\to\mathbb R$ です。記号 $\psi^*$ は写像 $\psi$ による引き戻しを表します。
+
+点 $p$ の[接空間](../../../幾何系/GEO/GEO2/index.md#def-geo2-tangent-derivation) $T_pU$ のベクトルを $v,w$ とします。[写像の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-differential)は
+
+$$
+d\psi_p:T_pU\to T_{\psi(p)}U
+$$
+
+です。これを使い、スカラー場と計量の引き戻しをそれぞれ
 
 $$
 \psi^*f(p)=f(\psi(p)),
@@ -79,7 +89,15 @@ $$
 **定義の確認**：任意の実数の組 $u$ について解が一意に存在します。$X$ と上の逆写像はいずれも一次式で滑らかであり、両方向の合成は恒等写像です。従って微分同相の条件を全て満たします。例えば $u=(4,3,0,0)$ は $p=(2,1,0,0)$ を指定します。
 <!-- definition-example-end -->
 
-[微分の座標表示](../../../幾何系/GEO/GEO2/index.md#thm-geo2-differential-coordinate)により、Jacobian行列 $DX$ の第 $A$ 行第 $a$ 列は $\partial X^A/\partial x^a$ です。これは $dX$ の座標基底での表現です。$Dp_X$ は逆向きの微分の行列で、第 $a$ 行第 $A$ 列は $\partial p_X^a/\partial u^A$ です。[連鎖律](../../../幾何系/GEO/GEO2/index.md#thm-geo2-composition-differential)を $X(p_X(u))=u$ に適用すると
+[微分の座標表示](../../../幾何系/GEO/GEO2/index.md#thm-geo2-differential-coordinate)により、Jacobian行列 $DX$ の第 $A$ 行第 $a$ 列は $\partial X^A/\partial x^a$ です。これは $dX$ の座標基底での表現です。
+
+逆向きの微分の行列を $Dp_X$ と書きます。その成分は
+
+$$
+(Dp_X)^a{}_A=\frac{\partial p_X^a}{\partial u^A}
+$$
+
+です。[連鎖律](../../../幾何系/GEO/GEO2/index.md#thm-geo2-composition-differential)を $X(p_X(u))=u$ に適用すると
 
 $$
 DX(p_X(u))Dp_X(u)=I_4
@@ -259,7 +277,14 @@ $$
 <!-- definition-example-start: def-aqg2-relational-metric -->
 ### 例：ずれる標識で平坦時空を測る
 
-$g=-dt^2+dx^2+dy^2+dz^2$、$X=(2t,x+t,y,z)$ とします。線素の $dt,dx$ などは[実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)（余ベクトル）です。例えば $dt^2$ は $dt\otimes dt$、交差項 $dt\,dx$ は $(dt\otimes dx+dx\otimes dt)/2$ を表す対称テンソルの省略記法です。参照値上では $dt$ を $d(t\circ p_X)$ の略記として使います。[余ベクトルの引き戻し](../../../幾何系/GEO/GEO2/index.md#def-geo2-covector-pullback)と連鎖律により
+$g=-dt^2+dx^2+dy^2+dz^2$、$X=(2t,x+t,y,z)$ とします。線素の $dt,dx$ などは[実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)（余ベクトル）です。線素では、対称テンソルを次のように省略して書きます。
+
+$$
+dt^2=dt\otimes dt,\qquad
+dt\,dx=\frac{dt\otimes dx+dx\otimes dt}{2}.
+$$
+
+参照値上では $dt$ を $d(t\circ p_X)$ の略記として使います。[余ベクトルの引き戻し](../../../幾何系/GEO/GEO2/index.md#def-geo2-covector-pullback)と連鎖律により
 
 $$
 \begin{aligned}
