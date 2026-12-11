@@ -10,7 +10,7 @@
 
 ## 1. 二つの事象から領域を選ぶ
 
-時間向き付き時空 $(M,g)$ で、[時間的未来・過去と因果的未来・過去](../../../幾何系/LORG/LORG6/index.md#def-lorg6-chronological-causal-future)を使います。$J^+(p)$ は事象 $p$ 自身と、そこから未来向きの因果曲線（光速以下の曲線）で到達できる点の集合です。$J^-(q)$ は逆向きの集合です。時間的曲線で結ぶ場合には $I^\pm$ を用います。
+[Lorentz計量](../../../幾何系/LORG/LORG2/index.md#def-lorg2-lorentz-metric)と[時間向き](../../../幾何系/LORG/LORG2/index.md#def-lorg2-time-orientation)を備えた時空 $(M,g)$ で、[時間的未来・過去と因果的未来・過去](../../../幾何系/LORG/LORG6/index.md#def-lorg6-chronological-causal-future)を使います。$J^+(p)$ は事象 $p$ 自身と、そこから[未来向きの因果曲線](../../../幾何系/LORG/LORG3/index.md#def-lorg3-causal-curve)（接ベクトルが未来向きで計量二乗が非正の曲線）で到達できる点の集合です。$J^-(q)$ は逆向きの集合です。時間的曲線で結ぶ場合には $I^\pm$ を用います。
 
 [LORG16の因果ダイヤモンド](../../../幾何系/LORG/LORG16/index.md#def-lorg16-diamond)は
 
@@ -20,14 +20,29 @@ $$
 
 です。つまり $p$ から出た信号が中継点を経て $q$ に届くための全ての中継点を集めます。開領域 $I^+(p)\cap I^-(q)$ と閉じた模型の $K_g(p,q)$ は、境界を含むかという点で区別します。一般の時空では $J^\pm$ が閉じていると無条件に仮定しません。[大域双曲的時空](../../../幾何系/LORG/LORG16/index.md#def-lorg16-global-hyperbolicity)では定義によりダイヤモンドがコンパクトです。
 
-座標で領域を固定する場合と比較しましょう。時間向きも引き戻した計量 $g'=\psi^*g$ と端点 $p'=\psi^{-1}(p)$、$q'=\psi^{-1}(q)$ を取ります。$\psi:M\to M$ は微分同相です。任意の曲線 $\gamma$ の接ベクトルについて
+座標で領域を固定する場合と比較しましょう。微分同相 $\psi:M\to M$ を取り、時間向きも引き戻した計量と端点を
+
+$$
+g'=\psi^*g,\qquad p'=\psi^{-1}(p),\qquad q'=\psi^{-1}(q)
+$$
+
+とします。
+
+曲線 $\gamma(s)$ の速度を $\dot\gamma=d\gamma/ds$、$d\psi$ を写像 $\psi$ の接ベクトルへの微分と書きます。[関係的計量の同時変換不変性](../AQG2/index.md#prop-aqg2-relational-metric-invariance)で用いた計量の変換式を、二つの引数に同じ曲線速度を入れて適用すると、各点で
 
 $$
 g'(\dot\gamma,\dot\gamma)
 =g(d\psi\,\dot\gamma,d\psi\,\dot\gamma)
 $$
 
-が成立します。右辺のベクトルは合成曲線 $\psi\circ\gamma$ の接ベクトルです。時間向きも対応させたので未来因果曲線は未来因果曲線に移り、逆写像でも同じことが成り立ちます。従って
+が成立します。右辺のベクトルは連鎖律により合成曲線の速度
+
+$$
+\frac{d}{ds}(\psi\circ\gamma)(s)
+=d\psi_{\gamma(s)}\frac{d\gamma}{ds}(s)
+$$
+
+です。時間向きも対応させたので未来因果曲線は未来因果曲線に移り、逆写像でも同じことが成り立ちます。従って
 
 $$
 J_{g'}^+(p')=\psi^{-1}(J_g^+(p)),
@@ -41,15 +56,17 @@ $$
 
 ## 2. 平坦時空で境界と切断面を計算する
 
-時空を $\mathbb R^{1,3}$、計量を $\eta=-dt^2+dx^2+dy^2+dz^2$ とします。空間点を $\mathbf x=(x,y,z)$、そのEuclidノルムを $r=|\mathbf x|$ と書きます。端点は $p=(-T,\mathbf0)$、$q=(T,\mathbf0)$、$T>0$ とします。
+時空を $\mathbb R^{1,3}$、計量を $\eta=-dt^2+dx^2+dy^2+dz^2$ とし、$t$ が増える向きを未来とします。ここで $dt^2$ などは対称双線形形式 $dt\otimes dt$ の略記です。空間点を $\mathbf x=(x,y,z)$、そのEuclidノルムを $r=|\mathbf x|$ と書きます。端点は $p=(-T,\mathbf0)$、$q=(T,\mathbf0)$、$T>0$ とします。
 
-二つの光円錐を時間一定面で切ると、許される空間点は球になります。次の結果でその半径と境界を求めます。
+二つの光円錐を時間一定面で切ると、許される空間点は球になります。滑らかな超曲面とは局所的に $dF\ne0$ を満たす一つの方程式 $F=0$ で表される余次元1の部分多様体です。その接空間は $dF(v)=0$ を満たすベクトル $v$ からなります。
+
+計量で $dF$ に対応する法線 $n$ を $\eta(n,v)=dF(v)$ で定めます。[光的ベクトル](../../../幾何系/LORG/LORG1/index.md#def-lorg1-causal-type)である非零の法線を持つ超曲面を光的超曲面と呼びます。このとき $n$ 自身も接空間に属するため、接空間に制限した計量は退化します。次の結果で半径と境界を求めます。
 
 <a id="prop-aqg3-flat-diamond"></a>
 
 <!-- formal-statement-start -->
 > **命題（静止端点を持つ平坦ダイヤモンドの切断）**
-> 4次元Minkowski時空 $(\mathbb R^{1,3},\eta)$（符号 $(-,+,+,+)$）で $T>0$ とする。端点を $(-T,\mathbf0),(T,\mathbf0)$ とし、$|\mathbf x|$ を空間のEuclidノルムとする。因果ダイヤモンドは
+> 4次元Minkowski時空 $(\mathbb R^{1,3},\eta)$（符号 $(-,+,+,+)$、$t$ 増加が未来）で $T>0$ とする。端点を $(-T,\mathbf0),(T,\mathbf0)$ とし、$|\mathbf x|$ を空間のEuclidノルムとする。因果ダイヤモンドは
 
 $$
 K=\{(t,\mathbf x): |t|+|\mathbf x|\le T\}.
@@ -75,9 +92,22 @@ $r\ge0$ なので $-T\le t\le T$ です。これが集合と切断の公式を�
 
 連続関数 $|t|+r$ の値が $T$ より小さい点は内部、大きい点は外部です。等号の点では原点を中心とする座標の倍率を $1-\epsilon$、$1+\epsilon$ に変えると、それぞれ内部と外部の点が任意に近く得られます（$0<\epsilon<1$）。従って等号集合が境界です。
 
-下側 $-T<t<0$ では $r=t+T>0$、上側 $0<t<T$ では $r=T-t>0$ です。それぞれを $F_-=t+T-r=0$、$F_+=T-t-r=0$ と書けます。$r>0$ で $dr=(x\,dx+y\,dy+z\,dz)/r$ です。両方とも時間成分が $\pm1$ の非零の微分を持つので滑らかな超曲面です。
+下側 $-T<t<0$ では $r=t+T>0$、上側 $0<t<T$ では $r=T-t>0$ です。それぞれを $F_-=t+T-r=0$、$F_+=T-t-r=0$ と書けます。$r>0$ で $r^2=x^2+y^2+z^2$ を微分すると
 
-計量によって微分形式 $dF$ を法線ベクトル $n$ に直すとは、任意のベクトル $v$ に対して $\eta(n,v)=dF(v)$ と置くことです。時間成分の符号を反転すればこの等式を満たします。法線の二乗は両側とも
+$$
+2r\,dr=2x\,dx+2y\,dy+2z\,dz.
+$$
+
+従って $dr=(x\,dx+y\,dy+z\,dz)/r$ です。両方とも時間成分が $\pm1$ の非零の微分を持つので滑らかな超曲面です。
+
+計量によって微分形式 $dF$ を法線ベクトル $n$ に直すとは、任意のベクトル $v$ に対して $\eta(n,v)=dF(v)$ と置くことです。標準座標で $\eta(n,v)=-n^tv^t+n^xv^x+n^yv^y+n^zv^z$ です。$dF_-=dt-dr$、$dF_+=-dt-dr$ の係数と比較すれば
+
+$$
+n_-=(-1,-\mathbf x/r),\qquad
+n_+=(1,-\mathbf x/r).
+$$
+
+法線の二乗は両側とも
 
 $$
 \eta(n,n)=-1+\frac{x^2+y^2+z^2}{r^2}=0.
@@ -94,7 +124,7 @@ $$
 \gamma_{\mathbf n}(\lambda)=(-T+\lambda,\lambda\mathbf n)
 $$
 
-と表示します。接ベクトルは $(1,\mathbf n)$ で二乗は $-1+1=0$。座標成分が $\lambda$ の一次式なので平坦時空では光的測地線です。上側は $q$ から過去向きに $(T-\lambda,\lambda\mathbf n)$ と表します。
+と表示します。$\lambda$ で微分すると接ベクトルは $(1,\mathbf n)$ で二乗は $-1+1=0$ です。[Lorentz測地線方程式](../../../幾何系/LORG/LORG4/index.md#prop-lorg4-geodesic-causal-type)では標準Minkowski座標の接続係数は全て零なので、各座標の二階微分が零であれば測地線です。この曲線の成分は $\lambda$ の一次式なので光的測地線です。上側は $q$ から過去向きに $(T-\lambda,\lambda\mathbf n)$ と表します。
 
 先端を含むと全ての方向が一点に集まり、球面座標を境界上の座標として使えません。そこで $0<a<T$ を選び、両先端の近くを除きます。光的境界だけでなく、切り落とした箇所の空間的な球面も指定します。
 
@@ -125,7 +155,21 @@ $$
 **定義の確認**：時刻 $\pm2$ における領域の境界は球面だけではなく半径1の閉球全体を含み、球面はそれと光的境界の接合箇所です。二枚の光的境界はいずれも $r\ge1$ にあるので先端の座標退化を除けています。
 <!-- definition-example-end -->
 
-球面の面積は座標の面積ではなく、時空計量を球面の接ベクトルに制限した計量から計算します。$\mathbf n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ と置きます。$\theta$ は $0<\theta<\pi$、$\phi$ は $0<\phi<2\pi$ の範囲で計算し、極と経度の継ぎ目は別の座標で補います。
+球面の面積は座標の面積ではなく、時空計量を球面の接ベクトルに制限した誘導計量から計算します。
+
+境界のパラメータ表示を $X$、その微分を $dX$ とすると、パラメータ側の誘導計量は
+
+$$
+h(u,v)=\eta(dX(u),dX(v))
+$$
+
+です。これは[前講の計量の引き戻し](../AQG2/index.md#prop-aqg2-relational-metric-invariance)と同じ式ですが、ここでは全時空への微分同相ではないので非退化とは限りません。
+
+双線形形式の核とは全ての相手ベクトルとの内積が零となるベクトルの集合です（[非退化性の定義](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)ではこの集合が零ベクトルだけになることを要求します）。
+
+$\mathbf n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ と置きます。$\theta$ は $0<\theta<\pi$、$\phi$ は $0<\phi<2\pi$ の範囲で計算し、極と経度の継ぎ目は別の座標で補います。
+
+$\partial_\lambda$ は角度を固定して半径を動かす座標接ベクトル、$\partial_\theta$ と $\partial_\phi$ は他の二変数を固定して各角度を動かす座標接ベクトルです。
 
 <a id="prop-aqg3-cut-area"></a>
 
@@ -138,7 +182,7 @@ h=\lambda^2(d\theta^2+\sin^2\theta\,d\phi^2),
 \qquad A(\lambda)=4\pi\lambda^2.
 $$
 
-> 光的境界上で $\lambda$ を固定せず三つの座標 $(\lambda,\theta,\phi)$ を使うと、誘導計量は同じ角度部分を持ち、$\partial_\lambda$ がその核を張る。
+> 各光的境界の滑らかな部分で $\lambda$ を固定せず三つの座標 $(\lambda,\theta,\phi)$ を使うと、誘導計量は同じ角度部分を持ち、$\partial_\lambda$ がその核を張る。$\lambda=T$ では各側の光円錐を別々に延長した計量としてこの式を読む。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -159,7 +203,31 @@ $$
 v_\phi=(0,\lambda\partial_\phi\mathbf n).
 $$
 
-$\partial_\theta\mathbf n=(\cos\theta\cos\phi,\cos\theta\sin\phi,-\sin\theta)$、$\partial_\phi\mathbf n=(-\sin\theta\sin\phi,\sin\theta\cos\phi,0)$ です。成分を掛け合わせると、前者の二乗は $\cos^2\theta+\sin^2\theta=1$、後者は $\sin^2\theta$、内積は0です。さらに $\mathbf n\cdot\partial_\theta\mathbf n=\mathbf n\cdot\partial_\phi\mathbf n=0$ です。よって三つのベクトルのLorentz内積行列は
+方向ベクトルを角度で偏微分すると
+
+$$
+\partial_\theta\mathbf n=(\cos\theta\cos\phi,\cos\theta\sin\phi,-\sin\theta),
+$$
+
+$$
+\partial_\phi\mathbf n=(-\sin\theta\sin\phi,\sin\theta\cos\phi,0).
+$$
+
+前者の二乗は $\cos^2\theta+\sin^2\theta=1$、後者は $\sin^2\theta$ です。内積は
+
+$$
+\partial_\theta\mathbf n\cdot\partial_\phi\mathbf n
+=-\cos\theta\sin\theta\cos\phi\sin\phi
++\cos\theta\sin\theta\sin\phi\cos\phi=0.
+$$
+
+また $\mathbf n\cdot\mathbf n=1$ の角度微分から $\mathbf n\cdot\partial_\theta\mathbf n=\mathbf n\cdot\partial_\phi\mathbf n=0$ です。従って $v_\lambda$ の自己二乗も角度方向との内積も零です。座標基底を $e_i=\partial_i$（$i=\lambda,\theta,\phi$）、$v_i=dX(e_i)$ とします。任意の接ベクトルを $u=\sum_i u^i e_i$、$w=\sum_j w^j e_j$ と展開すると、双線形性から
+
+$$
+h(u,w)=\sum_{i,j}u^i w^j\eta(v_i,v_j).
+$$
+
+よって誘導計量の成分 $h_{ij}=\eta(v_i,v_j)$ を並べた行列 $H$ は
 
 $$
 \begin{pmatrix}
@@ -169,9 +237,16 @@ $$
 \end{pmatrix}.
 $$
 
-上側では $v_\lambda=(-1,\mathbf n)$ に替わりますが、内積行列は同じです。角度の座標が有効な範囲では二つの正の対角成分を持つので核は $\partial_\lambda$ の一次元です。球面上では $\lambda$ を固定するため、残る二次元行列は正定値です。
+上側では $v_\lambda=(-1,\mathbf n)$ に替わりますが、内積行列は同じです。角度の座標が有効な範囲では二つの正の対角成分を持ちます。任意の $w$ に対して $h(u,w)=0$ であることは、各基底ベクトル $w=e_j$ に対して零であることと同値です。行列で書くと
 
-面積密度は二次元計量行列の行列式の平方根 $\sqrt{\lambda^4\sin^2\theta}=\lambda^2\sin\theta$ です。従って
+$$
+H\begin{pmatrix}u^\lambda\\u^\theta\\u^\phi\end{pmatrix}=0
+\quad\Longleftrightarrow\quad u^\theta=u^\phi=0.
+$$
+
+従って核は $\partial_\lambda$ の一次元です。球面上では $\lambda$ を固定するため、残る二次元行列は正定値です。
+
+球面上で正定値となった二次元計量に[GEO12のRiemann体積形式の座標表示](../../../幾何系/GEO/GEO12/index.md#prop-geo12-volume-coordinate)を適用します。面積密度は二次元計量行列の行列式の平方根 $\sqrt{\lambda^4\sin^2\theta}=\lambda^2\sin\theta$ です。従って
 
 $$
 A(\lambda)=\int_0^{2\pi}\int_0^\pi
@@ -186,7 +261,15 @@ $$
 極と経度の継ぎ目は滑らかな球面の面積零の部分なので積分値は変わりません。先端側切断面では $4\pi a^2$、交差面では $4\pi T^2$ になります。
 <!-- proof-end -->
 
-半径を増やすと面積は二乗で増えます。逆に未来向きに上側の先端へ向かう場合は $\lambda=T-t$ が減るので、面積の時間微分は $-8\pi\lambda$ です。境界の光線が将来どちらへ向くかで符号が違う点を、後の膨張の計算で再利用します。
+半径を増やすと面積は二乗で増えます。逆に未来向きに上側の先端へ向かう場合は $\lambda=T-t$ が減るので、面積を $t$ の関数として合成し、連鎖律を用いると
+
+$$
+\frac{d}{dt}A(T-t)
+=\frac{dA}{d\lambda}\frac{d\lambda}{dt}
+=8\pi\lambda\cdot(-1).
+$$
+
+下側では $\lambda=T+t$ なので時間微分は $+8\pi\lambda$ です。境界の光線が将来どちらへ向くかで符号が違う点を、後の膨張の計算で再利用します。
 
 ## 4. どこまで光線で境界を座標化できるか
 
@@ -198,7 +281,14 @@ $$
 u_\alpha(s)=(\sin s\cos\alpha,\sin s\sin\alpha,\cos s).
 $$
 
-球面における加速度の接成分は $u_\alpha''=-u_\alpha$ から零であり、従って大円は測地線です。積計量では各成分の測地線方程式が分離します（計量の混合成分が零で、各ブロックは他の因子の座標に依存しないため）。よって $(s,u_\alpha(s),0)$ は光的測地線です。速度二乗も $-1+|u_\alpha'|^2=0$ となります。
+ここでプライムは $\alpha$ を固定した $s$ による常微分です。
+
+$$
+u_\alpha'(s)=(\cos s\cos\alpha,\cos s\sin\alpha,-\sin s),
+\qquad u_\alpha''(s)=-u_\alpha(s).
+$$
+
+$|u_\alpha|=|u_\alpha'|=1$ で、球面の法線方向は $u_\alpha$ です。[超曲面の Gauss 公式と Christoffel 係数](../../../幾何系/GEO/GEO11/index.md#prop-geo11-gauss-formula)によれば球面の共変加速度は周囲の加速度の接成分なので零となり、[測地線の定義](../../../幾何系/GEO/GEO14/index.md#def-geo14-geodesic)を満たします。積計量では各成分の測地線方程式が分離します。[Lorentz計量のLevi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)の座標公式で、計量の混合成分が零で各ブロックが他の因子の座標に依存しないため、混合した接続係数が全て零になるからです。時間と $z$ の座標も一次式です。よって $(s,u_\alpha(s),0)$ は光的測地線です。速度二乗も $-1+|u_\alpha'|^2=0$ となります。
 
 $s=\pi$ では全ての $\alpha$ が南極に達します。方向の変化による微分は
 
@@ -207,7 +297,14 @@ $$
 =(-\sin s\sin\alpha,\sin s\cos\alpha,0)
 $$
 
-で、$s=\pi$ で零です。一方、北極での初速度の方向微分は $(-\sin\alpha,\cos\alpha,0)$ で非零です。指数写像に入力する初速度を測地線の長さ $\pi$ 倍したものの方向変化も非零なのに、終点の微分は零になります。従って共役点の定義を満たし、方向を境界座標にする方法が破綻します。
+で、$s=\pi$ で零です。一方、北極での初速度の方向微分は $(-\sin\alpha,\cos\alpha,0)$ で非零です。$p$ を北極・時刻零・$z=0$ の事象、$v_\alpha=(1,u_\alpha'(0),0)$ と置きます。$s$ はアフィンパラメータであって光的曲線の固有時ではありません。指数写像の入力を $\pi v_\alpha$ とすると、連鎖律により
+
+$$
+(d\exp_p)_{\pi v_\alpha}\bigl(\pi\partial_\alpha v_\alpha\bigr)
+=\partial_\alpha\bigl(\pi,u_\alpha(\pi),0\bigr)=0.
+$$
+
+入力の方向微分 $\pi\partial_\alpha v_\alpha$ は非零なので、[共役点の定義](../../../幾何系/LORG/LORG18/index.md#def-lorg18-conjugate)を満たし、方向を境界座標にする方法が破綻します。
 
 さらに $\pi<s<2\pi$ なら北極から $u_\alpha(s)$ まで逆方向に長さ $2\pi-s$ の大円弧を通れます。時刻を $0$ から $s$ まで増やす間にその弧を一定速さ $(2\pi-s)/s<1$ で進めば、速度二乗は負です。従ってこの光線上の事象はもはや時間的未来の境界ではありません。[時間的未来の境界の光的生成子](../../../幾何系/LORG/LORG12/index.md#thm-lorg12-null-generators)が存在することと、選んだ光線が任意の長さまで境界に残ることは異なります。
 
@@ -217,7 +314,14 @@ $$
 -dt^2+d\theta^2+dy^2+dz^2
 $$
 
-$(s,[s],0,0)$ と $(s,[-s],0,0)$ は初速度が異なる光線ですが $s=\pi$ で一致します。局所的な指数写像の微分は恒等なので共役点はありません。
+$[\theta]$ は $2\pi$ の整数倍だけ異なる実数を同一視した円周上の点です。$(s,[s],0,0)$ と $(s,[-s],0,0)$ は初速度が異なる光線ですが $s=\pi$ で一致します。[LORG18の平坦円筒の例](../../../幾何系/LORG/LORG18/index.md#def-lorg18-conjugate)と同じく、出発点 $(0,[0],0,0)$ からの指数写像は
+
+$$
+(v^t,v^\theta,v^y,v^z)\longmapsto
+(v^t,[v^\theta],v^y,v^z).
+$$
+
+円周の局所座標を選べば微分は恒等で核が零なので共役点はありません。
 
 $\pi<s<2\pi$ では反対回りの弧の方が短く、上の球面と同じ速度比較によって元の光線の終点は時間的未来に入ります。
 
@@ -250,7 +354,7 @@ $T=5,a=2$ の先端切断領域の時刻範囲、先端側切断面の半径と�
 <!-- solution-start -->
 #### 詳細解答
 
-$0<2<5$ なので[先端を切断した平坦ダイヤモンド](#def-aqg3-truncated-diamond)の条件を満たします。時刻は $-5+2=-3$ から $5-2=3$ です。各時刻の境界半径は $5-|t|$ なので $t=\pm3$ で2、$t=0$ で5です。
+$0<2<5$ なので[先端を切断した平坦ダイヤモンド](#def-aqg3-truncated-diamond)の条件を満たします。時刻は $-5+2=-3$ から $5-2=3$ です。[平坦ダイヤモンドの切断](#prop-aqg3-flat-diamond)により各時刻の境界半径は $5-|t|$ なので $t=\pm3$ で2、$t=0$ で5です。
 <!-- solution-end -->
 
 <a id="ex-aqg3-a03"></a>
@@ -264,7 +368,16 @@ $0<2<5$ なので[先端を切断した平坦ダイヤモンド](#def-aqg3-trunc
 <!-- solution-start -->
 #### 詳細解答
 
-$dr=dx$ なので $dF=dt-dx$ です。時間成分の符号だけを変えて法線 $n=(-1,-1,0,0)$ を得ます。任意の $v$ に対して $\eta(n,v)=v^t-v^x=dF(v)$ であり、$\eta(n,n)=-1+1=0$ です。$n$ は非零で $dF(n)=-1-(-1)=0$ なので接ベクトルでもあります。
+[光的境界の法線の計算](#prop-aqg3-flat-diamond)で $r=R>0$、$x=R,y=z=0$ を代入すると $dr=dx$ です。従って $dF=dt-dx$ となります。
+
+時間成分の符号だけを変えて法線 $n=(-1,-1,0,0)$ を得ます。任意の $v$ に対して
+
+$$
+\eta(n,v)=v^t-v^x=dF(v),\qquad
+\eta(n,n)=-1+1=0.
+$$
+
+$n$ は非零で $dF(n)=-1-(-1)=0$ なので接ベクトルでもあります。
 <!-- solution-end -->
 
 <a id="ex-aqg3-a04"></a>
@@ -300,7 +413,7 @@ V(K)=\frac{8\pi}{3}\int_0^T(T-t)^3dt
 =\frac{2\pi T^4}{3}.
 $$
 
-切断後は積分上端が $T-a$ です。$u=T-t$ と置くと
+[先端を切断した平坦ダイヤモンド](#def-aqg3-truncated-diamond)では積分上端が $T-a$ です。$u=T-t$ と置くと $du/dt=-1$、積分端点は $t=0$ で $u=T$、$t=T-a$ で $u=a$ です。置換積分で向きを反転して
 
 $$
 V(K_a)=\frac{8\pi}{3}\int_a^T u^3du
@@ -341,13 +454,25 @@ $\psi(t,x,y,z)=(2t,x+1,y,z)$、$g'=\psi^*\eta$ とする。元の端点 $p=(-2,0
 <!-- solution-start -->
 #### 詳細解答
 
-$\psi$ は逆写像 $(t/2,x-1,y,z)$ を持つので微分同相です。端点は $p'=(-1,-1,0,0),q'=(1,-1,0,0)$ です。計量は $g'=-4dt^2+dx^2+dy^2+dz^2$ で、$\partial_t$ を未来向きと取ります。[因果曲線の同時変換による対応](#ref-aqg3-causal-covariance)と[平坦ダイヤモンドの切断](#prop-aqg3-flat-diamond)より、領域は
+$\psi$ は逆写像 $(t/2,x-1,y,z)$ を持つので微分同相です。端点は
+
+$$
+p'=(-1,-1,0,0),\qquad q'=(1,-1,0,0)
+$$
+
+です。引き戻しでは $d(2t)=2dt$、$d(x+1)=dx$ なので計量は
+
+$$
+g'=-4dt^2+dx^2+dy^2+dz^2
+$$
+
+となり、$\partial_t$ を未来向きと取ります。[因果曲線の同時変換による対応](#ref-aqg3-causal-covariance)と[平坦ダイヤモンドの切断](#prop-aqg3-flat-diamond)より、領域は
 
 $$
 2|t|+\sqrt{(x+1)^2+y^2+z^2}\le2
 $$
 
-となります。$t=0$ では中心 $(-1,0,0)$、半径2の閉球です。空間計量は変わっていないため、境界球面の面積は $4\pi\cdot2^2=16\pi$ です。座標上の時刻範囲は半分ですが、時刻零の面積は同時変換で保存されています。
+となります。$t=0$ では中心 $(-1,0,0)$、半径2の閉球です。空間計量は変わっていないため、[球面切断の面積](#prop-aqg3-cut-area)により境界球面の面積は $4\pi\cdot2^2=16\pi$ です。座標上の時刻範囲は半分ですが、時刻零の面積は同時変換で保存されています。
 <!-- solution-end -->
 
 <a id="ex-aqg3-c01"></a>
@@ -361,7 +486,7 @@ $$
 <!-- solution-start -->
 #### 詳細解答
 
-方向微分の二乗は
+第4節の方向微分（$s$ を固定した $\alpha$ による偏微分）の二乗は
 
 $$
 |\partial_\alpha u_\alpha(s)|^2
@@ -377,11 +502,11 @@ u_\alpha(3\pi/2)=(-\cos\alpha,-\sin\alpha,0)
 =u_{\alpha+\pi}(\pi/2)
 $$
 
-です。時刻を $\tau\in[0,3\pi/2]$ として曲線 $(\tau,u_{\alpha+\pi}(\tau/3),0)$ を考えます。空間の速さは $1/3$ なのでLorentz二乗は $-1+1/9=-8/9<0$。
+です。時刻を $\tau\in[0,3\pi/2]$ として曲線 $(\tau,u_{\alpha+\pi}(\tau/3),0)$ を考えます。合成曲線の空間速度は連鎖律から $u_{\alpha+\pi}'(\tau/3)/3$ で、$|u_{\alpha+\pi}'|=1$ なので速さは $1/3$ です。時間成分は1でLorentz二乗は $-1+1/9=-8/9<0$ です。
 
 未来時間的曲線で同じ事象に到達できます。方向微分のノルムが再び正になっても、元の光線は既に因果境界から外れています。
 
-円周模型では $[\pi]=[-\pi]$ により二つの初速度 $(1,1,0,0)$、$(1,-1,0,0)$ からの光線が同じ事象に達します。指数写像は局所的には初速度を座標に加える写像で、その微分は恒等です。核は零なので共役点ではありません。局所座標の非退化性だけでは、大域的な一対一性を保証できないことが分かります。
+円周模型では $[\pi]=[-\pi]$ により二つの初速度 $(1,1,0,0)$、$(1,-1,0,0)$ からの光線が同じ事象に達します。[平坦円筒の指数写像](../../../幾何系/LORG/LORG18/index.md#def-lorg18-conjugate)は局所的には初速度を座標に加える写像で、その微分は恒等です。核は零なので共役点ではありません。局所座標の非退化性だけでは、大域的な一対一性を保証できないことが分かります。
 <!-- solution-end -->
 
 ## 6. 次講への接続
