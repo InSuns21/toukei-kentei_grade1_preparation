@@ -1,7 +1,7 @@
 chapter: RHP24
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP23, IWA2, IWA18]
+prerequisites: [RHP23, ANF13, IWA2, IWA18]
 forward_references: []
 concepts:
   - id: rh-proof-study.tate-twist
