@@ -34,7 +34,9 @@ $$
 <!-- definition-example-start: def-aqg4-tetrad -->
 ### 例：時計の係数が位置で変わる余枠
 
-$U=\{(t,x,y,z):x>0\}$ 上で $e^0=x\,dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします。係数は滑らかで、座標基底の各ベクトルを評価すると $E=\operatorname{diag}(x,1,1,1)$ です。$\det E=x>0$ なので、すべての点で四つの成分から元のベクトルを一意に復元できます。逆四脚は $x^{-1}\partial_t,\partial_x,\partial_y,\partial_z$。例えば $e^0(x^{-1}\partial_t)=1$、$e^i(x^{-1}\partial_t)=0$ であり、残りの三本も座標基底なので上の双対性が成立します。定義の滑らかさと非退化性をともに満たします。
+$U=\{(t,x,y,z):x>0\}$ 上で $e^0=x\,dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします。係数は滑らかで、座標基底の各ベクトルを評価すると $E=\operatorname{diag}(x,1,1,1)$ です。$\det E=x>0$ なので、すべての点で四つの成分から元のベクトルを一意に復元できます。逆四脚は $x^{-1}\partial_t,\partial_x,\partial_y,\partial_z$。例えば $e^0(x^{-1}\partial_t)=1$、$e^i(x^{-1}\partial_t)=0$ であり、残りの三本も座標基底なので上の双対性が成立します。
+
+**定義の確認**：$U$ の全点で係数が滑らかであり、$\det E=x>0$ だから非退化性も満たします。
 <!-- definition-example-end -->
 
 <a id="prop-aqg4-metric"></a>
@@ -184,7 +186,7 @@ B^{\mathsf T}\begin{pmatrix}-1&0\\0&1\end{pmatrix}B
 =\begin{pmatrix}-1&0\\0&1\end{pmatrix}.
 $$
 
-残る二方向は恒等変換で、混合項は零です。$\det\Lambda=C^2-S^2=1$、$\Lambda^0{}_0=C>0$ なので $SO^+(1,3)$ の条件をすべて満たします。$\chi$ が滑らかなので行列の各成分も滑らかです。
+**定義の確認**：残る二方向は恒等変換で、混合項は零です。$\det\Lambda=C^2-S^2=1$、$\Lambda^0{}_0=C>0$ なので $SO^+(1,3)$ の条件をすべて満たします。$\chi$ が滑らかなので行列の各成分も滑らかです。
 <!-- definition-example-end -->
 
 <a id="thm-aqg4-same-metric"></a>
