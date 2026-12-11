@@ -178,7 +178,21 @@ $$
 
 となり、この等式を満たす群元はただ一つです。
 
-[右加群](../../../代数系/MOD/MOD1/index.md#def-mod1-module) では係数は元の右に置きます。[加群の基底・自由加群](../../../代数系/MOD/MOD1/index.md#def-mod1-free-module-basis) の一意な有限展開も右側の係数で使います。上側の基底を $f_i$、下側の基底を $e_j$ とし、上側の基底数を $r$、下側を $s$ とします。右加群の [準同型](../../../代数系/MOD/MOD1/index.md#def-mod1-homomorphism) $T$ は $T(f_i c)=T(f_i)c$ を満たします。$T(f_i)=\sum_{j=1}^s e_jD_{ji}$ と書けば、上側の座標列 $v=(v_i)$ に対し
+[右加群](../../../代数系/MOD/MOD1/index.md#def-mod1-module) では係数は元の右に置きます。[加群の基底・自由加群](../../../代数系/MOD/MOD1/index.md#def-mod1-free-module-basis) の一意な有限展開も右側の係数で使います。上側の基底を $f_i$、下側の基底を $e_j$ とし、上側の基底数を $r$、下側を $s$ とします。
+
+右加群の [準同型](../../../代数系/MOD/MOD1/index.md#def-mod1-homomorphism) $T$ は任意の係数 $c\in R$ について
+
+$$
+T(f_i c)=T(f_i)c
+$$
+
+を満たします。行列成分は基底の像
+
+$$
+T(f_i)=\sum_{j=1}^s e_jD_{ji}
+$$
+
+によって定まります。従って上側の座標列 $v=(v_i)$ に対し
 
 $$
 \begin{aligned}
