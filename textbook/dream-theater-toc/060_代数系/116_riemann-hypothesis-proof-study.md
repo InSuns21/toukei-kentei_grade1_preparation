@@ -28,3 +28,4 @@
 25. [RHP25 円分塔とSelmer窓](textbook/volumes/dream_thater/代数系/RHP/RHP25/index.md)
 26. [RHP26 階数4の例外的Galois表現](textbook/volumes/dream_thater/代数系/RHP/RHP26/index.md)
 27. [RHP27 基底変換と古典的保型点](textbook/volumes/dream_thater/代数系/RHP/RHP27/index.md)
+28. [RHP28 H²の位数・生成元数・指数](textbook/volumes/dream_thater/代数系/RHP/RHP28/index.md)
