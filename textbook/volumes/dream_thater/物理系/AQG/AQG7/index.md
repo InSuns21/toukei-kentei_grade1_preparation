@@ -16,7 +16,15 @@
 
 内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。
 
-そのLie代数 $\mathfrak g=\mathfrak{so}(1,3)$ は、[微小Lorentz変換の六自由度](../AQG4/index.md#prop-aqg4-infinitesimal)により $X^T\eta+\eta X=0$ を満たす実4次正方行列全体です（$T$ は転置）。実際、$H=\eta X$ と置けば $H^T+H=0$ と同値です。$\eta$ は可逆なので $X=\eta^{-1}H$ と戻せます。反対称な $H$ の対角成分は零、上三角の6成分は任意、下三角の成分はその負で決まるため次元は6です。
+そのLie代数 $\mathfrak g=\mathfrak{so}(1,3)$ は、[微小Lorentz変換の六自由度](../AQG4/index.md#prop-aqg4-infinitesimal)により次の条件を満たす実4次正方行列全体です（$T$ は転置）。
+
+$$
+X^T\eta+\eta X=0.
+$$
+
+実際、$H=\eta X$ と置けば $H^T+H=0$ と同値です。$\eta$ は可逆なので $X=\eta^{-1}H$ と戻せます。
+
+反対称な $H$ の対角成分は零、上三角の6成分は任意、下三角の成分はその負で決まるため次元は6です。
 
 時空上の計量はここでは必要ありません。
 
@@ -60,7 +68,15 @@ $$
 <!-- definition-example-start: def-aqg7-bf-action -->
 ### 例：独立場を選んで作用を計算する
 
-**定義の確認**：$U=(0,1)^4$ とし、$J=E_{12}-E_{21}$ と置きます。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1の4次行列（添字は0から3）です。$J^T=-J$ で、非零成分が空間方向だけにあるため $\eta J=J\eta=J$ です。従って $J^T\eta+\eta J=-J+J=0$ となり、以下の両形式の係数は指定のLie代数に属します。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
+**定義の確認**：$U=(0,1)^4$ とします。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1で他が零の4次行列（添字は0から3）です。
+
+$J=E_{12}-E_{21}$ と置くと $J^T=-J$ で、非零成分が空間方向だけにあるため $\eta J=J\eta=J$ です。従って
+
+$$
+J^T\eta+\eta J=-J+J=0.
+$$
+
+以下の両形式の係数は指定のLie代数に属します。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
 
 $$
 A=tJ\,dx,\qquad B=J\,dy\wedge dz.
@@ -85,7 +101,9 @@ $$
 D_AK=dK+A\wedge K-(-1)^kK\wedge A
 $$
 
-と書きます。変分 $a=\delta A$ は1形式、$b=\delta B$ は2形式です。ここで $\delta$ は $A+\varepsilon a,B+\varepsilon b$ に沿った $\varepsilon=0$ での微分を表し、外微分 $d$ は時空座標について作用します。どちらも内部にコンパクト台を持つ任意の滑らかなLie代数値形式を選べます。境界に値を残す場合の項も先に求めておきます。
+と書きます。変分 $a=\delta A$ は1形式、$b=\delta B$ は2形式です。ここで $\delta$ は $A+\varepsilon a,B+\varepsilon b$ に沿った $\varepsilon=0$ での微分を表します。外微分 $d$ は時空座標について作用します。
+
+どちらの変分も内部にコンパクト台を持つ任意の滑らかなLie代数値形式を選べます。境界に値を残す場合の項も先に求めておきます。
 
 <a id="prop-aqg7-bf-variation"></a>
 
@@ -350,7 +368,11 @@ $A=0$、$B=J\,d\theta_1\wedge d\theta_2$ は解であり、周期を $2\pi$ と�
 
 ## 5. 時間と空間に分けて制約を読む
 
-座標を $(t,x^1,x^2,x^3)$ とし、空間添字 $i,j,k,\ell,m$ は1から3とします。$\varepsilon^{ijk}$ は $\varepsilon^{123}=1$ の完全交代記号、$\partial_t=\partial/\partial t$ と $\partial_i=\partial/\partial x^i$ は他の座標を固定した偏微分です。$[X,Y]=XY-YX$ は行列の交換子、$d^3x$ は正の空間座標体積要素です。以下の空間分解は時間区間と空間領域の積で考えます。
+座標を $(t,x^1,x^2,x^3)$ とし、空間添字 $i,j,k,\ell,m$ は1から3とします。$\varepsilon^{ijk}$ は $\varepsilon^{123}=1$ の完全交代記号です。
+
+$\partial_t=\partial/\partial t$ と $\partial_i=\partial/\partial x^i$ は他の座標を固定した偏微分です。$[X,Y]=XY-YX$ は行列の交換子です。
+
+$d^3x$ は正の空間座標体積要素です。以下の空間分解は時間区間と空間領域の積で考えます。
 
 $$
 A=A_0dt+A_i dx^i,\qquad
@@ -398,7 +420,11 @@ $$
 
 という恒等式が得られます。これは解に限らず成立します。
 
-ここから、背景 $A_i=E^i=0$ の近くで場の一次の変化だけを残す線形化を行います。空間波数は座標空間の実ベクトル $k=(k_1,k_2,k_3)$ で、複素指数関数 $\exp(i k_j x^j)$ の係数ごとに制約を調べます。指数の $i$ は虚数単位です。実の場では互いに反対の波数の係数が複素共役になります。位相空間成分とはここでは時間微分の項 $\langle E^i,\partial_t A_i\rangle$ に現れる三つずつの $A_i,E^i$ の係数を指します。
+ここから、背景 $A_i=E^i=0$ の近くで場の一次の変化だけを残す線形化を行います。
+
+空間波数は座標空間の実ベクトル $k=(k_1,k_2,k_3)$ で、複素指数関数 $\exp(i k_j x^j)$ の係数ごとに制約を調べます。指数の $i$ は虚数単位です。実の場では互いに反対の波数の係数が複素共役になります。
+
+位相空間成分とはここでは時間微分の項 $\langle E^i,\partial_t A_i\rangle$ に現れる三つずつの $A_i,E^i$ の係数を指します。
 
 <a id="prop-aqg7-symbol-count"></a>
 
@@ -420,7 +446,22 @@ $$
 
 非零 $k$ に対し向きを保つ空間の回転で $k=(q,0,0)$、$q=|k|>0$ とできます（ここでの回転は記号の計数のためだけです）。第1式は $e^1=0$、第2式の成分は $(0,-iq a_3,iq a_2)=0$ なので $a_2=a_3=0$。独立な制約は3個で、残るのは $(a_1,e^2,e^3)$ です。
 
-ゲージパラメータのLie代数値0形式を $\alpha$ とします。$g=\exp(\tau\alpha)$ と置き、第3節の[局所接続の変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform)を $\tau=0$ で微分すると背景では $\delta a_j=\partial_j\alpha$、$\delta e^j=0$ です。Fourier成分では $\delta a_j=ik_j\alpha$ となります。[BF作用のシフト対称性](#prop-aqg7-bf-shift)は背景で $\delta B=d\lambda$ を与えるため、$\delta a_j=0$、$\delta B_{\ell m}=\partial_\ell\lambda_m-\partial_m\lambda_\ell$ となります。$E^j$ の定義に代入すると
+ゲージパラメータのLie代数値0形式を $\alpha$ とします。$g=\exp(\tau\alpha)$ と置き、実パラメータ $\tau$ に関して第3節の[局所接続の変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform)を恒等変換で微分します。背景では
+
+$$
+\delta a_j=\partial_j\alpha,\qquad \delta e^j=0.
+$$
+
+Fourier成分では $\delta a_j=ik_j\alpha$ となります。
+
+[BF作用のシフト対称性](#prop-aqg7-bf-shift)は背景で $\delta B=d\lambda$ を与えるため、
+
+$$
+\delta a_j=0,\qquad
+\delta B_{\ell m}=\partial_\ell\lambda_m-\partial_m\lambda_\ell.
+$$
+
+$E^j$ の定義に代入し、交代記号の符号を使うと
 
 $$
 \delta e^j=i\varepsilon^{j\ell m}k_\ell\lambda_m.
