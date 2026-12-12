@@ -12,3 +12,4 @@
 9. [TOP4D9 kinky handle・符号付き木・Casson towerの有限段](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D9/index.md)
 10. [TOP4D10 Casson handleの無限塔・開集合・endの管理](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10/index.md)
 11. [TOP4D11 Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11/index.md)
+12. [TOP4D12 capped grope・capsの交叉・height raisingの構成](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12/index.md)
