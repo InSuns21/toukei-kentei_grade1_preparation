@@ -92,7 +92,7 @@ $$
 
 $$
 H_0=K_0=\mathrm{id}_W,\qquad
-H_1=i_M\circ p,\qquad K_1=i_N\circ p.
+K_1=i_M\circ p,\qquad H_1=i_N\circ p.
 $$
 
 よって両包含はホモトピー同値で、[h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) の条件を満たします。
