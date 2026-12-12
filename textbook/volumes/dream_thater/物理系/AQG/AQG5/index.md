@@ -29,7 +29,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（四脚表示のスピン接続）**
-> 四次元多様体の開集合 $U$ 上の非退化四脚 $e$ に対し、滑らかな実行列値1形式 $\omega$ が各接ベクトル $X$ について
+> 四次元多様体の開集合 $U$ 上の非退化四脚 $e$ に対し、内部計量を $\eta=\operatorname{diag}(-1,1,1,1)$ とする。滑らかな実行列値1形式 $\omega$ が各接ベクトル $X$ について
 
 $$
 \omega(X)^{\mathsf T}\eta+\eta\omega(X)=0
@@ -261,7 +261,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（非退化四脚の捩率なしスピン接続の存在と一意性）**
-> 四次元多様体の開集合 $U$ 上の滑らかな非退化四脚 $e$ に対し、内積保存条件を満たし、$de+\omega\wedge e=0$ となる滑らかなスピン接続はただ一つ存在する。$C_{abc}=\eta_{ad}de^d(e_b,e_c)$ と置くと、その係数は
+> 四次元多様体の開集合 $U$ 上の滑らかな非退化四脚 $e$ に対し、内積保存条件を満たし、$de+\omega\wedge e=0$ となる滑らかなスピン接続はただ一つ存在する。$e_a$ を双対な逆四脚、$\eta$ を内部計量として、$C_{abc}=\eta_{ad}de^d(e_b,e_c)$ と置くと、その係数は
 
 $$
 \omega_{ab}=\Gamma_{abc}e^c,\qquad
@@ -430,7 +430,7 @@ $K^{\mathsf T}\eta+\eta K=0$ で $x\,dy$ は滑らかなのでスピン接続で
 
 <a id="ex-aqg5-a03"></a>
 
-### 演習 AQG5-A3：回転する空間余枠と捩率
+### 演習 AQG5-A3：空間回転方向の接続と捩率
 
 - Level: A
 
@@ -576,7 +576,7 @@ d\widehat\omega=2Kdx\wedge dt,\qquad
 =K^2(2xdt+\lambda dx)\wedge(2xdt+\lambda dx)=0 .
 $$
 
-従って $\widehat R=R$ です。計量は [四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric) により $g=-x^4dt^2+dx^2+dy^2+dz^2$ で一定のままです。非零 $\lambda$ では同じ計量・同じ曲率2形式を与える別の計量両立接続があり、捩率零の条件を課すと $\lambda=0$ のみが残ります。計量両立性だけでは接続を一意に決定できないことが分かります。
+従って $\widehat R=R$ です。計量は [四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric) により $g=-x^4dt^2+dx^2+dy^2+dz^2$ で、$\lambda$ によらず同一です。非零 $\lambda$ では同じ計量・同じ曲率2形式を与える別の計量両立接続があり、捩率零の条件を課すと $\lambda=0$ のみが残ります。計量両立性だけでは接続を一意に決定できないことが分かります。
 <!-- solution-end -->
 
 ## 7. 到達点
