@@ -10,7 +10,9 @@
 
 平坦時空の $(t,x,y^1,y^2)$ で $u=(t-x)/\sqrt2$、$v=(t+x)/\sqrt2$ と置くと、逆変換は $t=(v+u)/\sqrt2$、$x=(v-u)/\sqrt2$ です。従って $-dt^2+dx^2=-2du\,dv$。$u$ 一定の面と $v$ 一定の面は別の方向の光線でできています。曲がった時空でも、この性質を座標関数の勾配で表現できます。
 
-逆計量で1形式 $du$ をベクトルに直したものを $\operatorname{grad}u$ と書きます。すなわち任意の $X$ に対して $g(\operatorname{grad}u,X)=du(X)$ です。
+座標の微分記号は $\partial_v=\partial/\partial v$、$\partial_u=\partial/\partial u$、$\partial_A=\partial/\partial y^A$ とし、それぞれ他の座標を固定します。角添字 $A,B,C,D$ は $1,2$ を走り、反復する上下添字は和を表します。$g_{\mu\nu}$ は座標基底の内積成分で、時空添字 $\mu,\nu$ は $u,v,1,2$ を走ります。
+
+[AQG9の光的超曲面の誘導形式](../AQG9/index.md#def-aqg9-null-induced-form)で使ったように、非退化な計量で1形式 $du$ をベクトルに直したものを $\operatorname{grad}u$ と書きます。すなわち任意の $X$ に対して $g(\operatorname{grad}u,X)=du(X)$ です。逆計量は余ベクトル同士の内積であり、$g^{-1}(du,dv)=g(\operatorname{grad}u,\operatorname{grad}v)=dv(\operatorname{grad}u)$ です。二つの等位面が独立な法線を持ち、互いに横断することで、共通の二次元切断面が得られます。以下、時空には時間向きが選ばれているとします。
 
 <a id="def-aqg11-double-null"></a>
 
@@ -26,23 +28,38 @@ $$
 > を満たし、$\operatorname{grad}u,\operatorname{grad}v$ がともに過去向きであるとき、未来向きの光線を扱う二重光的座標とする。$u,v$ の同時等位面を切断面とする。
 <!-- formal-statement-end -->
 
-$du,dv$ は座標の一部なので独立です。[光的超曲面の退化誘導形式](../AQG9/index.md#def-aqg9-null-induced-form)により各等位超曲面は光的です。二つの勾配を規格化して[AQG9のスクリーンの実現](../AQG9/index.md#prop-aqg9-screen-realization)を適用すれば、両勾配に直交する切断面は二次元の正定値計量を持ちます。
+$du,dv$ は座標の一部なので独立です。[横断的交差](../../../幾何系/MORS/MORS2/index.md#def-mors2-transverse-intersection)の条件は、二つの接超平面 $\ker du,\ker dv$ の和が四次元接空間となることです。共通部分は $y$ の二方向で二次元なので、この和の次元は $3+3-2=4$ となります。
+
+[光的超曲面の退化誘導形式](../AQG9/index.md#def-aqg9-null-induced-form)により各等位超曲面は光的です。$K=\operatorname{grad}u$、$J=\operatorname{grad}v$ とすると $m=-g(K,J)>0$ なので、$k=-K,\ell=-J/m$ は未来向きで $g(k,\ell)=-1$ を満たします。
+
+この二つを用いて[AQG9のスクリーンの実現](../AQG9/index.md#prop-aqg9-screen-realization)を適用すれば、両勾配に直交する切断面は二次元の正定値計量を持ちます。
 
 <!-- definition-example-start: def-aqg11-double-null -->
 ### 例：平坦時空の二重光的座標
 
-**定義の確認**：上の変換は逆変換があるので座標です。元の逆計量は $\operatorname{diag}(-1,1,1,1)$ であり、$du=(dt-dx)/\sqrt2$、$dv=(dt+dx)/\sqrt2$ だから
+**定義の確認**：上の変換は逆変換があるので座標です。元の計量の行列は座標基底 $(\partial_t,\partial_x,\partial_1,\partial_2)$ の内積を並べた $G=\operatorname{diag}(-1,1,1,1)$ です。
+
+[双線形形式の行列表示と非退化性](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い、余ベクトルの係数列 $\alpha,\beta$ に対して $g^{-1}(\alpha,\beta)=\alpha^{\mathsf T}G^{-1}\beta$ と計算できます。実際、勾配の係数列は $G^{-1}\alpha$ なので、その内積を取ればこの式になります。
+
+ここで $G^{-1}=G$、$du=(dt-dx)/\sqrt2$、$dv=(dt+dx)/\sqrt2$ だから
 
 $$
 g^{-1}(du,du)=(-1+1)/2=0,\qquad
-g^{-1}(dv,dv)=0,
+g^{-1}(dv,dv)=(-1+1)/2=0,
 $$
 
 $$
 g^{-1}(du,dv)=(-1-1)/2=-1.
 $$
 
-両勾配の $t$ 成分は $-1/\sqrt2$ で過去向きです。従って全条件を満たします。$u,v$ を固定すると $t,x$ も固定され、切断面計量は $q=(dy^1)^2+(dy^2)^2$ です。
+逆計量を係数列に掛けると
+
+$$
+\operatorname{grad}u=(-\partial_t-\partial_x)/\sqrt2,\qquad
+\operatorname{grad}v=(-\partial_t+\partial_x)/\sqrt2.
+$$
+
+$\partial_t$ を未来向きとする時間向きでは、両勾配の $t$ 成分は $-1/\sqrt2$ で過去向きです。従って全条件を満たします。$u,v$ を固定すると $t,x$ も固定され、切断面計量は $q=(dy^1)^2+(dy^2)^2$ です。
 <!-- definition-example-end -->
 
 以下では初期面を $H_+=\{u=0,v\ge0\}$ と $H_-=\{v=0,u\ge0\}$、交差面を $S=\{u=v=0\}$ とします。各点には別に二つの角方向の座標 $y$ があります。
@@ -60,7 +77,15 @@ $$
 
 ## 2. 計量と光線方向を取り出す
 
-$y$ をまず $H_-$ の光線に沿って一定にし、次に $u$ 一定の光線に沿って運ぶ座標を選びます。局所的に滑らかな非交差の光線を仮定するので、この運び方で得られるラベルは座標になります。すると $\partial_v$ は $u$ 一定の光線方向です。一方、他方の光線では一般に $y$ が動くため、その速度を $b^A$ と書きます。$H_-$ 上ではラベルの選び方から $b^A(u,0,y)=0$ です。
+$y$ をまず $H_-$ の光線に沿って一定にし、次に $u$ 一定の光線に沿って運ぶ座標を選びます。局所的に滑らかな非交差の光線を仮定します。
+
+非零の滑らかな法線場を横断面から流す構成は、[ベクトル場の直線化定理](../../../幾何系/GEO/GEO5/index.md#thm-geo5-flow-box)に基づく局所座標化です。ここでは $v$（または $H_-$ 上で $u$）が光線に沿って厳密に増加するので、流れの媒介の代わりにその座標を使えます。
+
+すると $\partial_v$ は $u$ 一定の光線方向です。一方、他方の光線では一般に $y$ が動くため、その速度を $b^A$ と書きます。$H_-$ 上ではラベルの選び方から $b^A(u,0,y)=0$ です。
+
+切断面の接基底は $\partial_A$ で、$q_{AB}=g(\partial_A,\partial_B)$ はその内積行列です。任意の非零の切断面ベクトル $x^A\partial_A$ の二乗は $x^Aq_{AB}x^B>0$ となります。$q^{AB}$ はこの二次元行列の逆行列の成分です。
+
+線素の積は対称積とし、例えば $-2F\,du\,dv$ は $-F(du\otimes dv+dv\otimes du)$ を表します。
 
 <a id="prop-aqg11-metric"></a>
 
@@ -81,14 +106,29 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$E_A=\partial_A$ と置きます。$g_{vv}=g_{vA}=0$、$q_{AB}=g(E_A,E_B)$ は切断面の正定値計量です。$\operatorname{grad}u$ は $\partial_v$ の負の倍数であり、$du(\partial_u)=1$ なので $g_{uv}<0$。$F=-g_{uv}>0$ と置きます。
+$E_A=\partial_A$ と置きます。$g_{vv}=g_{vA}=0$、$q_{AB}=g(E_A,E_B)$ は切断面の正定値計量です。$\operatorname{grad}u=\lambda\partial_v$ と置くと、$dv(\operatorname{grad}u)=\lambda=g^{-1}(du,dv)<0$ です。従って $1=du(\partial_u)=\lambda g_{vu}$ から $g_{uv}=1/\lambda<0$。$F=-g_{uv}>0$ と置きます。
 
 $g(N,E_A)=g_{uA}+q_{AB}b^B=0$ を解くと $b^B=-q^{BA}g_{uA}$ が一意に定まります。$N$ は $v$ 一定面に接しており、切断面にも直交します。$dv=0$ の接空間は $N,E_1,E_2$ で張られ、$g(N,E_A)=0$ かつ $q$ が正定値です。[光的超曲面の商計量](../AQG9/index.md#thm-aqg9-quotient-metric)の核が一次元であるため $g(N,N)=0$ でなければなりません。
 
-展開すると $g(N,N)=g_{uu}+2b^Ag_{uA}+b^Aq_{AB}b^B=g_{uu}-q_{AB}b^Ab^B$ です。従って $g_{uu}=q_{AB}b^Ab^B$。以上の成分を線素へ戻すと表示式になります。$g(L,N)=g_{vu}=-F$。$L=-F\operatorname{grad}u$、$N=-F\operatorname{grad}v$ は、基底 $L,N,E_A$ の各要素との内積が一致することから従います。よって両者は未来向きです。
+$g_{uA}=-q_{AB}b^B$ を代入して展開すると
+
+$$
+g(N,N)=g_{uu}+2b^Ag_{uA}+b^Aq_{AB}b^B
+=g_{uu}-q_{AB}b^Ab^B.
+$$
+
+従って $g_{uu}=q_{AB}b^Ab^B$。以上の成分を線素へ戻すと表示式になります。$g(L,N)=g_{vu}=-F$。$L=-F\operatorname{grad}u$、$N=-F\operatorname{grad}v$ は、基底 $L,N,E_A$ の各要素との内積が一致することから従います。よって両者は未来向きです。
 <!-- proof-end -->
 
-逆に任意の滑らかな $F>0$、正定値 $q$、$b$ からこの式で作る計量はLorentz計量です。基底 $L,N,E_A$ で二つの光線方向のブロックは対角成分0、非対角成分 $-F$ なので固有値は $-F,F$、残りは正定値の $q$ です。逆行列をこの基底で考えると
+逆に任意の滑らかな $F>0$、正定値 $q$、$b$ からこの式で作る計量はLorentz計量です。基底 $L,N,E_1,E_2$ は座標基底から可逆な基底変換で得られ、内積行列は光線方向のブロックと正定値の $q$ に分かれます。光線方向のブロックとその逆行列は
+
+$$
+\begin{pmatrix}0&-F\\-F&0\end{pmatrix},
+\qquad
+\begin{pmatrix}0&-1/F\\-1/F&0\end{pmatrix}.
+$$
+
+$L+N,L-N$ の二乗はそれぞれ $-2F,2F$ で、互いに直交するので負方向は一つだけです。余ベクトルをこの基底の双対基底で表し、逆行列を使うと
 
 $$
 g^{-1}(du,du)=g^{-1}(dv,dv)=0,\qquad
@@ -99,7 +139,19 @@ $$
 
 ## 3. 媒介変数と交差面での法線の規格化
 
-光的勾配そのものはアフィン媒介の測地線を生成します。実際 $K=\operatorname{grad}u$ とすると、Levi-Civita接続の捩率零と計量両立性から任意の $X$ に対し $g(\nabla_K K,X)=g(\nabla_X K,K)=X(g(K,K))/2=0$ です。最初の等号は $du$ の共変微分の対称性（$d(du)=0$）を使っています。
+[光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)では、曲線の速度 $K=d/ds$ が $\nabla_KK=0$ を満たすとき $s$ をアフィン媒介変数と呼びました。本講では光的勾配が開集合全体で光的なので、勾配そのものはアフィン媒介の測地線を生成します。実際 $K=\operatorname{grad}u$ とすると、[Lorentz計量のLevi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)の計量両立性と捩率零により
+
+$$
+g(\nabla_XK,Y)=X(Yu)-(\nabla_XY)u.
+$$
+
+$X,Y$ を交換した差は $([X,Y]-\nabla_XY+\nabla_YX)u=0$ です。この対称性を $Y=K$ に使うと
+
+$$
+g(\nabla_KK,X)=g(\nabla_XK,K)=\tfrac12 X(g(K,K))=0.
+$$
+
+任意の $X$ について零なので、計量の非退化性から $\nabla_KK=0$ です。
 
 $L=-FK$ に積の微分則を適用すると
 
@@ -110,9 +162,15 @@ $$
 
 同じく $\operatorname{grad}v$ について $N=-F\operatorname{grad}v$ から $\nabla_NN=N(\log F)N$。従って $H_+$ では $\partial_vF=0$、$H_-$ では $\partial_uF=0$（ここで $b=0$）なら座標媒介はアフィンです。一般には各面上だけで $L/F$、$N/F$ を使ってアフィン媒介にできます。これは[AQG9の法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)の具体化です。
 
-例えば $u'=U(u),v'=V(v)$、$U',V'>0$ なら $F'=F/(U'V')$、$b'^A=b^A/U'$、$q'=q$（新座標で評価）です。これは $du=du'/U'$、$dv=dv'/V'$ の代入で得られます。二重光的性質を保ちますが、角方向に依存する自由なアフィン媒介変更を時空全体の光的座標変更と同一視してはいけません。平坦模型で $u'=u+y^1$ とすれば $g^{-1}(du',du')=1$ となって光的条件が壊れます。
+例えば $u'=U(u),v'=V(v)$ と座標を取り直します。ここで $u',v'$ は新座標の名前ですが、$U'=dU/du,V'=dV/dv$ は一変数関数の導関数です。両導関数が正なら局所逆変換が存在し、 $F'=F/(U'V')$、$b'^A=b^A/U'$、$q'=q$（新座標で評価）です。これは $du=du'/U'$、$dv=dv'/V'$ の代入で得られます。二重光的性質を保ちますが、角方向に依存する自由なアフィン媒介変更を時空全体の光的座標変更と同一視してはいけません。平坦模型で $u'=u+y^1$ とすれば $g^{-1}(du',du')=1$ となって光的条件が壊れます。
 
-交差面で $k=L$、$\ell=N/F$ と取れば $g(k,\ell)=-1$ です。規格化を保つ $k\mapsto fk$、$\ell\mapsto f^{-1}\ell$（$f>0$）を考えます。方向の取り直しと、切断面に沿うその方向の変化を区別するため、後者を測る1形式を用意します。
+[計量表示](#prop-aqg11-metric)により交差面で $k=L$、$\ell=N/F$ と取れば $g(k,\ell)=-1$ です。両者は各光的初期面の未来向き光的法線で、切断面に直交します。
+
+規格化を保つ $k\mapsto fk$、$\ell\mapsto f^{-1}\ell$（$f>0$）を考えます。これは交差面での初期速度の選択であり、面上でアフィン媒介を使うときはその初期速度からアフィンな法線を延長します。
+
+方向の取り直しと、切断面に沿うその方向の変化を区別するため、後者を測る1形式を用意します。
+
+接続 $\nabla_X$ は $X$ 方向の共変微分です。$\zeta$ は法線 $k$ の微分を $\ell$ との内積で測り、$X$ に関して線形なので切断面上の1形式になります。
 
 <a id="def-aqg11-normal-connection"></a>
 
@@ -127,15 +185,21 @@ $$
 > と定める。$\nabla$ は時空計量のLevi-Civita接続である。
 <!-- formal-statement-end -->
 
-$X$ は接ベクトルなので、$k$ の面外への延長を変えても $\nabla_X k$ は変わりません。この1形式の符号は本講の定義に従います。
+$X$ は接ベクトルなので、$k$ の面外への延長を変えても $\nabla_X k$ は変わりません。実際、二つの延長の差の座標成分は $S$ 上で零なので $X$ による微分も零であり、接続係数と差の成分の積も零になります。この1形式の符号は本講の定義に従います。
 
 <!-- definition-example-start: def-aqg11-normal-connection -->
 ### 例：平坦時空の平面と規格化の変更
 
-**定義の確認**：第1節の平坦座標で $S=\{u=v=0\}$、$k=\partial_v,\ell=\partial_u$ とすると、両者は一定で光的、内積は $-1$、切断面に直交します。計量成分が一定なので接続係数は零、従って $\zeta=0$。
+**定義の確認**：第1節の平坦座標で $S=\{u=v=0\}$、$k=\partial_v,\ell=\partial_u$ とすると、両者は一定で光的、内積は $-1$、切断面に直交します。[Lorentz計量のLevi-Civita接続とKoszul表示](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)では、座標基底が可換なので接続の内積成分は計量成分の一階微分だけで決まります。この例では全計量成分が一定でその微分は零、非退化性から全接続係数も零です。従って $\zeta(\partial_A)=0$、すなわち $\zeta=0$。
 
 $k'=e^{y^1}k,\ell'=e^{-y^1}\ell$ とすると、正の倍率なので未来向き、光的条件と内積は保たれます。$\nabla_{\partial_1}k'=e^{y^1}k$、$\nabla_{\partial_2}k'=0$ なので $\zeta'(\partial_1)=-1$、$\zeta'(\partial_2)=0$。すなわち $\zeta'=-dy^1$ です。
 <!-- definition-example-end -->
+
+[面積・形状分解](../AQG10/index.md#def-aqg10-area-shape)に従い、両初期面の光線ラベルに共通の正の基準面積要素を固定して運びます。切断面計量の行列 $q$ と基準密度 $b_0(y)>0$ から $\rho=(\sqrt{\det q}/b_0)^{1/2}$ を各初期面上で定めます。
+
+交差面で $k(\rho)$ は $H_+$ 上の $\rho$ の光線方向微分、$\ell(\rho)$ は $H_-$ 上のものです。共通の交差面での値を使いますが、二方向の微分は別々です。
+
+$d_S f(X)=X(f)$ は切断面に沿う関数の微分です。
 
 <a id="prop-aqg11-boost"></a>
 
@@ -178,7 +242,7 @@ q_+(s,y)=\rho_+(s,y)^2h_+(s,y),\qquad
 q_-(r,y)=\rho_-(r,y)^2h_-(r,y)
 $$
 
-と書けます。ここで $s,r$ は交差面から測るアフィン媒介（それぞれ初期接ベクトル $k,\ell$）、$h_\pm$ は正定値かつ $\det h_\pm=b_0^2$ です。
+と書けます。ここで $s,r$ は交差面から測るアフィン媒介（それぞれ初期接ベクトル $k,\ell$）、$h_\pm$ は正定値かつ $\det h_\pm=b_0^2$ です。$s,r$ はそれぞれの面上の座標であり、角ラベルを固定したとき $\partial_s=d/ds$、$\partial_r=d/dr$ です。以下、$\rho_+'$ や $\rho_+''$ は $s$ 微分、$\rho_-'$ や $\rho_-''$ は $r$ 微分を表します。
 
 <a id="prop-aqg11-shape-data"></a>
 
@@ -227,23 +291,35 @@ $$
 
 形状関数は各面で二つずつ、独立変数は媒介1個と角2個の計3個です。共通の交差面で与える値には角2個だけが現れます。内部の計量は4変数の関数です。この数え方と、座標変換による同値を取った後の物理的自由度の数は別です。
 
-真空でアフィン媒介なら、[面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)は各初期面で
+真空では[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)より $\operatorname{Ric}=\Lambda g$ なので、光的法線との縮約は零です。発展式では各面で正定値の形状計量の逆行列を用い、
+
+$$
+D_s=h_+^{AC}h_+^{BD}(\partial_s h_{+AB})(\partial_s h_{+CD}),
+\qquad
+D_r=h_-^{AC}h_-^{BD}(\partial_r h_{-AB})(\partial_r h_{-CD})
+$$
+
+とします。ここで $h_{\pm AB}$ は形状計量の成分、$h_\pm^{AB}$ は逆行列成分で、微分は形状計量に作用し逆行列には作用しません。角ラベル固定でアフィン媒介を用いるので前講の発展式の仮定に合います。従って[面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)は各初期面で
 
 $$
 \partial_s^2\rho_+=-\rho_+D_s/8,\qquad
 \partial_r^2\rho_-=-\rho_-D_r/8
 $$
 
-となります。$D_s,D_r$ はそれぞれの形状の微分をその逆計量で二重縮約した非負量です。従って形状を与えたあとに面積を任意の三変数関数として追加指定することはできません。交差面の共通値 $\rho_0>0$ と二方向の初期勾配 $p_+,p_-$ がこの二階方程式の初期値になります。例えば形状一定なら $D_s=D_r=0$ なので積分により $\rho_+=\rho_0+p_+s$、$\rho_-=\rho_0+p_-r$ を得ます（正の区間だけを使う）。
+となります。形状を与えたあとに面積を任意の三変数関数として追加指定することはできません。交差面の共通値 $\rho_0>0$ と二方向の初期勾配 $p_+,p_-$ がこの二階方程式の初期値になります。例えば形状一定なら $D_s=D_r=0$ なので積分により $\rho_+=\rho_0+p_+s$、$\rho_-=\rho_0+p_-r$ を得ます（正の区間だけを使う）。
 
-法線接続1形式も交差面のデータです。切断面計量のみによって決まらないことを、次の運動学的模型で確かめます。第2節の計量で $F=1,q=I,b^A=v C^A$、$C^A$ は定数とします。両初期面の切断面計量は常に $I$、面積勾配は零ですが、$g_{uA}=-v C^A$、$g_{vA}=0$、$g_{uv}=-1$。交差面で $k=\partial_v,\ell=\partial_u$ なので、座標ベクトルに対する接続の公式
+法線接続1形式も交差面のデータです。切断面計量のみによって決まらないことを、次の運動学的模型で確かめます。第2節の計量で $F=1,q=I,b^A=v C^A$、$C^A$ は定数とします。
+
+両初期面の切断面計量は常に $I$、面積勾配は零ですが、$g_{uA}=-v C^A$、$g_{vA}=0$、$g_{uv}=-1$。
+
+交差面で $k=\partial_v,\ell=\partial_u$ なので、[Lorentz計量のKoszul表示](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)に可換な座標ベクトル $X=\partial_A,Y=\partial_v,Z=\partial_u$ を入れると、Lie括弧の項はすべて零になります。残る三つの計量微分の公式
 
 $$
 2g(\nabla_{\partial_A}\partial_v,\partial_u)
 =\partial_Ag_{vu}+\partial_vg_{Au}-\partial_ug_{Av}
 $$
 
-へ代入すると $\zeta_A=-C^A/2$ です。$C$ を変えれば同じ切断面計量でも指定した規格化での法線接続が変化します。
+へ代入すると、第一項と第三項は零、第二項は $-C^A$ です。従って $\zeta_A=\zeta(\partial_A)=-C^A/2$ となります（$q=I$ なので角添字の上下で数値が一致します）。$C$ を変えれば同じ切断面計量でも指定した規格化での法線接続が変化します。
 
 ここまでのデータを整理すると次のようになります。
 
@@ -330,7 +406,19 @@ $F=1+v>0$、$q=I,b=0$ の二重光的計量を考える。$u=0,v\ge0$ の光線�
 <!-- solution-start -->
 #### 詳細解答
 
-第3節の接続式で $\nabla_L L=L(\log F)L=L/(1+v)$。非零なので $v$ はアフィン媒介ではない。一方 $L/F=-\operatorname{grad}u$ は光的勾配の定数倍で、同節の計算によりアフィンである。$dv/ds=1/(1+v)$ だから $ds/dv=1+v$。0から積分して $s=v+v^2/2$。$v\ge0$ で $ds/dv>0$ なので媒介の取り直しは正則である。逆に $v=\sqrt{1+2s}-1$ を微分すると $dv/ds=1/\sqrt{1+2s}=1/(1+v)$ と一致する。
+第3節で [光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)を具体化した接続式から $\nabla_L L=L(\log F)L=L/(1+v)$。非零なので $v$ はアフィン媒介ではない。
+
+一方 $L/F=-\operatorname{grad}u$ は光的勾配の定数倍で、同節の計算によりアフィンである。
+
+固定した光線上で $d/ds=L/F$ を関数 $v$ に作用させると $dv/ds=1/(1+v)>0$ です。
+
+[連鎖律](../../../幾何系/GEO/GEO2/index.md#thm-geo2-composition-differential)を逆関数の合成に用いれば $(ds/dv)(dv/ds)=1$ なので $ds/dv=1+v$。初期値 $s(0)=0$ から
+
+$$
+s(v)=\int_0^v(1+w)\,dw=v+v^2/2.
+$$
+
+$v\ge0$ で $ds/dv>0$ なので媒介の取り直しは正則である。逆に $v=\sqrt{1+2s}-1$ を微分すると $dv/ds=1/\sqrt{1+2s}=1/(1+v)$ と一致する。
 <!-- solution-end -->
 
 <a id="ex-aqg11-b02"></a>
@@ -355,12 +443,12 @@ $F=1+v>0$、$q=I,b=0$ の二重光的計量を考える。$u=0,v\ge0$ の光線�
 - Level: B
 - 狙い: 形状の変化を制約へ代入する
 
-真空の一枚の光的初期面で、アフィン媒介 $s$、$b_0=1$、$h(s)=\operatorname{diag}(e^{2s},e^{-2s})$、$\rho(0)=2,\rho'(0)=0$ とする。$D_s$ と $\rho$ の方程式を求め、$\rho=2$ が許されない理由を述べ、正の区間で解を求めよ。
+真空の一枚の光的初期面で、アフィン媒介 $s$、$b_0=1$、$h(s)=\operatorname{diag}(e^{2s},e^{-2s})$、$\rho(0)=2,\rho'(0)=0$ とする（プライムは角ラベル固定の $s$ 微分）。$D_s$ と $\rho$ の方程式を求め、$\rho=2$ が許されない理由を述べ、正の区間で解を求めよ。
 
 <!-- solution-start -->
 #### 詳細解答
 
-形状は正定値で行列式1です。形状の微分を逆行列と掛けると
+形状は正定値で行列式1です。逆行列は $\operatorname{diag}(e^{-2s},e^{2s})$、$s$ 微分は $\operatorname{diag}(2e^{2s},-2e^{-2s})$ です。第4節の二重縮約では対角成分だけが残るため、形状の微分を逆行列と掛けてその対角成分の二乗和を取ると
 
 $$
 h^{-1}\partial_s h=\operatorname{diag}(2,-2),\qquad D_s=2^2+(-2)^2=8.
@@ -400,7 +488,7 @@ g_{u1}=-2v,\quad g_{u2}=4v,\quad
 g_{uv}=-1,\quad g_{vA}=0.
 $$
 
-計量両立性で $\partial_Ag_{vu}$ と $\partial_vg_{Au}$ を展開し、$\partial_ug_{Av}$ の展開を引く。座標ベクトルが可換で捩率が零なので、残る項は $2g(\nabla_{\partial_A}\partial_v,\partial_u)$ である。[交差面の光的法線接続1形式](#def-aqg11-normal-connection)の定義から
+[Lorentz計量のKoszul表示](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)で $X=\partial_A,Y=\partial_v,Z=\partial_u$ と置く。座標ベクトルが可換なのでLie括弧の項は零で、三つの計量微分が残る。[交差面の光的法線接続1形式](#def-aqg11-normal-connection)の定義から
 
 $$
 2\zeta_A=\partial_Ag_{vu}+\partial_vg_{Au}-\partial_ug_{Av}
@@ -440,7 +528,20 @@ $$
 
 区間 $0\le s\le1/2<\pi/2$ では $\cos s>0,\sin s\ge0$、$0\le r\le1/2$ では $3-r\ge5/2>0$。面積半径密度が正で形状も正定値なので両計量は正定値。
 
-[規格化変換](#prop-aqg11-boost)により $p'_+=2,p'_-=-1/2$。新しい法線を各光線で定数倍して延長すればアフィン性は保たれ、媒介は $s'=s/2,r'=2r$ になる。例えば $\rho_+(2s')=3\cos(2s')+\sin(2s')$ の初期微分は2、$\rho_-(r'/2)=3-r'/2$ の初期微分は $-1/2$ で確認できる。形状も対応する点で評価し直す。積は両方で $-1$。
+[規格化変換](#prop-aqg11-boost)により $p'_+=2,p'_-=-1/2$。
+
+新しい法線を各光線で定数倍して延長すれば[光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)の積の微分則でアフィン性は保たれる。
+
+新媒介を $s',r'$ と書く（ここでプライムは新しい媒介の名前）。原点を共通に取り、速度の倍率から
+
+$$
+\frac{d}{ds'}=2\frac{d}{ds},\qquad
+\frac{d}{dr'}=\frac12\frac{d}{dr}
+$$
+
+となる。従って $ds/ds'=2$、$dr/dr'=1/2$。積分して $s'=s/2,r'=2r$ になる。
+
+例えば $\rho_+(2s')=3\cos(2s')+\sin(2s')$ の初期微分は2、$\rho_-(r'/2)=3-r'/2$ の初期微分は $-1/2$ で確認できる。形状も対応する点で評価し直す。積は両方で $-1$。
 
 計算は両面の面積制約と交差面計量を満たしたにすぎない。残る接続の制約、内部での場の方程式、滑らかな真空解の存在を別に確かめる必要がある。
 <!-- solution-end -->
