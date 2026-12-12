@@ -6,7 +6,16 @@
 
 前講の[Tate twistの局所消失群](../RHP24/index.md#def-rhp24-sha-twist)は局所的に消える大域類を数えた。本講の問いは、その群の大きさをどれだけ一様に抑えられるかである。合同の分母は一つの素数だけから生じるとは限らない。各素数の長さを対数で重み付けし、全素数で足し合わせる必要がある。
 
-係数素数を $\ell$、twistの指数を $j\ge1$ として $M_j=(\mathbb Q_\ell/\mathbb Z_\ell)(-j)$、$S_\ell(F,j)=\operatorname{Sha}_\ell(F,j)$ と書く。有限 $\ell$ 群 $B$ の $\mathbb Z_\ell$ 上の長さを $L_\ell(B)$ とする。組成因子がすべて $\mathbb F_\ell$ なので $\log|B|=L_\ell(B)\log\ell$ である（対数は自然対数）。
+係数素数を $\ell$、twistの指数を整数 $j\ge1$ とする。[Tate twist](../RHP24/index.md#def-rhp24-tate-twist)の係数 $M_j=(\mathbb Q_\ell/\mathbb Z_\ell)(-j)$ は離散加群で、円分指標 $\chi$ による作用は $g a=\chi(g)^{-j}a$ である。数体 $F$ の絶対Galois群を $G_F$ とし、$S_\ell(F,j)=\operatorname{Sha}_\ell(F,j)$ と書く。すなわち $H^1(G_F,M_j)$ のうち、$\ell$ 上の分解群 $D_v$ と全有限素点の惰性群 $I_v$ への制限が零となる類の群である。
+
+有限Abel $\ell$ 群 $B$ の $\mathbb Z_\ell$ 上の長さ $L_\ell(B)$ は、単純な商を持つ部分加群の列（組成列）の商の個数である。各商は $\mathbb F_\ell$ で位数 $\ell$ なので、位数を列に沿って掛けると
+
+$$
+|B|=\ell^{L_\ell(B)},\qquad
+\log|B|=L_\ell(B)\log\ell.
+$$
+
+対数は自然対数とする。$v_\ell(m)$ は非零整数 $m$ において $\ell$ が何回因数に現れるかを表す。例えば $B=\mathbb Z/\ell^2$ では $0\subset\ell B\subset B$ の二つの商がともに位数 $\ell$ なので、長さは2である。
 
 [Iwasawaの類数成長公式](../../IWA/IWA7/index.md#thm-iwa7-class-number-growth)では、一つの数体 $F$、一つの素数 $\ell$、その $\mathbb Z_\ell$ 拡大の第 $n$ 層 $F_n$ を固定すると十分大きい $n$ で
 
@@ -16,7 +25,7 @@ $$
 
 となる。[Ferrero–Washingtonのμ=0定理](../../IWA/IWA7/index.md#thm-iwa7-ferrero-washington)は $F/\mathbb Q$ が有限Abel拡大で塔が円分 $\mathbb Z_\ell$ 拡大の場合に $\mu=0$ を与える。
 
-例えば $\lambda=3,\nu=2$ なら適用可能な連続二層の指数の差は3で、類数の $\ell$ 部分の比は $\ell^3$ になる。
+例えば $\mu=0,\lambda=3,\nu=2$ なら適用可能な連続二層の指数の差は3で、類数の $\ell$ 部分の比は $\ell^3$ になる。
 
 しかし定理は $\lambda=0$ も、全ての $F,\ell$ に共通する $\lambda,\nu$ や開始層も与えない。
 
@@ -26,7 +35,13 @@ $$
 
 ## 2. 係数を変えても測る長さを変えない
 
-$\mathcal O$ を $\mathbb Q_\ell$ の有限拡大の整数環とする。一様化元 $\pi$ と正整数 $r$ があり $\ell\mathcal O=\pi^r\mathcal O$ となる。$r$ は分岐指数である。係数を $\mathcal O\otimes_{\mathbb Z_\ell}M_j$ に拡大し、Galois群は第2因子だけに作用させる。この係数で同じ局所条件を課した群を $S_\ell(F,j;\mathcal O)$ とする。
+$\mathcal O$ を $\mathbb Q_\ell$ の有限拡大の整数環とする。[局所体の整数環は完備な離散付値環](../../ANF/ANF11/index.md#thm-anf11-local-dvr)なので、$\mathcal O$ は有限自由 $\mathbb Z_\ell$ 加群である。
+
+一様化元 $\pi$ は唯一の極大イデアルの生成元で、正整数 $r$ により $\ell\mathcal O=\pi^r\mathcal O$ となる。$r$ は分岐指数である。
+
+剰余体 $\mathcal O/\pi\mathcal O$ の $\mathbb F_\ell$ 上の次元を剰余次数 $f$ といい、その位数は $\ell^f$ である。
+
+係数を $\mathcal O\otimes_{\mathbb Z_\ell}M_j$ に拡大し、Galois群は第2因子だけに作用させる。この係数で同じ局所条件を課した群を $S_\ell(F,j;\mathcal O)$ とする。
 
 <a id="prop-rhp25-coeff-length"></a>
 
@@ -55,7 +70,7 @@ $$
 
 $\mathcal O$ は有限自由 $\mathbb Z_\ell$ 加群なので基底を $b_1,\dots,b_d$ とする。係数上の余サイクルを $\sum b_i\otimes c_i$ と書けば、[連続1次群コホモロジー](../../IWA/IWA18/index.md#def-iwa18-h1)の条件は各 $c_i(gh)=c_i(g)+gc_i(h)$ と同値で、連続性と余境界も成分ごとに判定できる。分解群と惰性群への制限も同じ成分分解を保つ。従って局所消失群の同型が得られる。写像は $b\otimes[c]\mapsto[g\mapsto b\otimes c(g)]$ なので $\mathcal O$ 線形である。
 
-有限群の組成列を自由加群 $\mathcal O$ とテンソルすると完全性が保たれる。各因子 $\mathbb F_\ell$ は $\mathcal O/\ell\mathcal O=\mathcal O/\pi^r\mathcal O$ に移り、$\pi^k/\pi^{k+1}$ ($0\le k<r$、各項はイデアルの商) が剰余体1個を与えるから長さは $r$。組成因子の個数を掛ければよい。
+有限群の組成列を $\mathcal O$ とテンソルする。$\mathbb Z_\ell$ 加群として $\mathcal O\simeq\mathbb Z_\ell^d$ なので、各短完全列は $d$ 個のコピーの直和となり、完全性が保たれる。各因子 $\mathbb F_\ell$ は $\mathcal O/\ell\mathcal O=\mathcal O/\pi^r\mathcal O$ に移り、$\pi^k/\pi^{k+1}$ ($0\le k<r$、各項はイデアルの商) が剰余体1個を与えるから長さは $r$。組成因子の個数を掛ければよい。
 <!-- proof-end -->
 
 例えば $\mathbb Z_\ell$ 上の群が $\mathbb Z/\ell^2\oplus\mathbb Z/\ell$ で $r=3$ なら、係数拡大後の二つの因子の長さは6と3で合計9。9を3で割ると元の長さ3になる。剰余体の位数が $\ell^f$ なら拡大後の位数は $\ell^{9f}$ であり、単に位数の対数を $\log\ell$ で割って元の長さとするのは誤りである。
@@ -70,19 +85,39 @@ $$
 
 であった。係数への作用 $(-1)^j$ を含むので、引数の共役だけの作用とは符号が異なる。$s^2=1$ かつ各局所群が共役で移されることから $C^2=1$ であり $S_\ell(E,j)$ を保つ。
 
-奇素数では[IWA8の複素共役の偶部分・奇部分](../../IWA/IWA8/index.md#def-iwa8-parity-parts)と同じ分解ができる。$a=(-1)^j$ と置き
+奇素数では[IWA8の複素共役の偶部分・奇部分](../../IWA/IWA8/index.md#def-iwa8-parity-parts)と同じ分解ができる。$a=(-1)^j$ と置く。$S^{C=a}$ は $S=S_\ell(E,j)$ のうち $Cx=ax$ を満たす元の部分加群である。次の射影を考える。
 
 $$
 P_+=\frac{1+aC}{2},\qquad P_-=\frac{1-aC}{2}.
 $$
 
-$P_+^2=(1+2aC+C^2)/4=P_+$、$P_-^2=P_-$、$P_+P_-=(1-C^2)/4=0$ で、和は1である。従って $S_\ell(E,j)=S^{C=a}\oplus S^{C=-a}$。ここで窓の「plus」は $C=a$ であって、常に $C=1$ ではない。有限なら長さは二成分の和である。
+$a^2=C^2=1$ から
+
+$$
+\begin{gathered}
+P_\pm^2=(1\pm2aC+C^2)/4=P_\pm,\\
+P_+P_-=(1-C^2)/4=0,\qquad P_++P_-=1,\\
+CP_+=aP_+,\qquad CP_-=-aP_-.
+\end{gathered}
+$$
+
+逆に $Cx=\pm ax$ なら $P_\pm x=x$ なので、像と対応する符号の部分加群は一致する。従って $S_\ell(E,j)=S^{C=a}\oplus S^{C=-a}$。ここで窓の「plus」は $C=a$ であって、常に $C=1$ ではない。有限なら長さは二成分の和である。
 
 $\ell=2$ ではこの計算の分母2が単元でない。例えば $\mathbb Z/4$ に $C=1$ を作用させると $C=1$ の部分は全体、$C=-1$ の部分は $\{0,2\}$ であり、共通部分が非零なので直和でない。2進円分塔そのものが存在しないわけではなく、[2進円分塔の分解](../../ANF/ANF22/index.md#prop-anf22-two-adic-tower)は別に構成できる。局所消失群の評価では2を独立に扱う。
 
 ## 4. 円分体の類群から見えるもの
 
-まず $F=\mathbb Q$、$\ell$ は奇素数、$(\ell-1)\nmid j$ とする。$K=\mathbb Q(\mu_\ell)$、$\Delta=\operatorname{Gal}(K/\mathbb Q)$ とし、$\omega$ を[IWA8のTeichmüller指標](../../IWA/IWA8/index.md#def-iwa8-teich-character)の法 $\ell$ 還元とする。$A=\operatorname{Cl}(K)[\ell^\infty]$、$\theta=\omega^{-j}$ と置く。$M_j[\ell]$ は1次元の $\mathbb F_\ell$ 空間で $\Delta$ が $\theta$ 倍する。類群の指標成分は $\delta x=\theta(\delta)x$ を満たす部分空間である。
+まず $F=\mathbb Q$、$\ell$ は奇素数、$(\ell-1)\nmid j$ とする。$\mu_m$ を $m$ 乗単位根全体、$K=\mathbb Q(\mu_\ell)$、$\Delta=\operatorname{Gal}(K/\mathbb Q)$ とする。
+
+$\omega$ は[IWA8のTeichmüller指標](../../IWA/IWA8/index.md#def-iwa8-teich-character)の法 $\ell$ 還元（$\chi\bmod\ell$）とする。
+
+$\operatorname{Cl}(K)$ は通常のイデアル類群で、$A=\operatorname{Cl}(K)[\ell^\infty]$ はその $\ell$ べきねじれ部分群である。$B[\ell^k]$ は $\ell^k b=0$ を満たす元全体、$B[\ell^\infty]$ はこれらの和集合を表す。
+
+$\theta=\omega^{-j}$ と置くと $M_j[\ell]$ は $1/\ell+\mathbb Z_\ell$ を基底とする1次元の $\mathbb F_\ell$ 空間で、$\Delta$ の作用は $\theta$ 倍である。
+
+$(A/\ell A)^{(\theta)}$ は $\delta x=\theta(\delta)x$ を全ての $\delta$ で満たす部分空間である。
+
+$A$ 上では $\theta$ の値をTeichmüller指標で持ち上げた $\widetilde\theta$ を使い、同じ条件を $\mathbb Z_\ell$ 加群上で課した部分を $A^{(\widetilde\theta)}$ と書く。
 
 <a id="thm-rhp25-class-selmer"></a>
 
@@ -110,7 +145,7 @@ $$
 
 $A_0=M_j[\ell]$ とする。$H^1(G_\mathbb Q,A_0)\to H^1(G_\mathbb Q,M_j)[\ell]$ が同型であることを直接示す。$A_0$ 値の余サイクルが $M_j$ 値の余境界 $gb-b$ なら $\ell b$ は不変元なので零、従って $b\in A_0$ で単射となる。逆に $\ell[u]=0$ なら $\ell u(g)=gb-b$ と書ける。可除性により $\ell b'=b$ とし、$u(g)-(gb'-b')$ を取れば値は $\ell$ 倍で消えるので $A_0$ に入る。
 
-$D_\ell$ 上でも同じ単射が成り立つ。他の有限素点の惰性群では $M_j$ の作用が自明なので余境界は零写像であり、係数の包含による制限類の消失は同値である。従って $S_\ell(\mathbb Q,j)[\ell]$ は有限係数 $A_0$ での同じ局所条件を満たす部分群に一致する。
+$D_\ell$ 上でも同じ単射が成り立つ。他の有限素点の惰性群では[円分指標の非分岐性](../RHP24/index.md#prop-rhp24-unramified-zero)により $M_j$ の作用が自明なので余境界は零写像であり、係数の包含による制限類の消失は同値である。従って $S_\ell(\mathbb Q,j)[\ell]$ は有限係数 $A_0$ での同じ局所条件を満たす部分群に一致する。
 
 **制限と降下。** $G=G_\mathbb Q,H=G_K$ とする。$H$ は $A_0$ に自明に作用する。従って余サイクルの制限は連続準同型 $f:H\to A_0$ になり
 
@@ -118,11 +153,24 @@ $$
 f(ghg^{-1})=\theta(\bar g)f(h)
 $$
 
-を満たす。これは前講の[共役と局所消失](../RHP24/index.md#def-rhp24-sha-twist)の式で、$h$ が係数に自明に作用するからである。
+を満たす。これは前講の[共役と局所消失](../RHP24/index.md#def-rhp24-sha-twist)の式
+
+$$
+u(ghg^{-1})=gu(h)+(1-ghg^{-1})u(g)
+$$
+
+で、$ghg^{-1}\in H$ が係数に自明に作用するため第2項が零になるからである。
 
 制限が零なら余サイクルは $\Delta$ を経由する。有限群 $\Delta$ 上の余サイクル $u$ について $b=\sum_\delta u(\delta)/|\Delta|$ とすれば、和の添字を左から $\alpha$ 倍して $b=u(\alpha)+\alpha b$ を得る。従って $u(\alpha)=\alpha(-b)-(-b)$、余境界である。よって制限は単射。
 
-逆に上の同変性を満たす $f$ を取る。各 $\alpha\in\Delta$ の持ち上げ $s_\alpha$ ($s_1=1$) を選び、$d(\alpha,\beta)=f(s_\alpha s_\beta s_{\alpha\beta}^{-1})$ と置く。三元の積を二通りに括り、$f$ の加法性と同変性を使うと
+逆に上の同変性を満たす $f$ を取る。各 $\alpha\in\Delta$ の持ち上げ $s_\alpha$ ($s_1=1$) を選び、$d(\alpha,\beta)=f(s_\alpha s_\beta s_{\alpha\beta}^{-1})$ と置く。$h_{\alpha,\beta}=s_\alpha s_\beta s_{\alpha\beta}^{-1}\in H$ と書く。三元の積を二通りに括ると
+
+$$
+h_{\alpha,\beta}h_{\alpha\beta,\gamma}
+=(s_\alpha h_{\beta,\gamma}s_\alpha^{-1})h_{\alpha,\beta\gamma}.
+$$
+
+この両辺に $f$ を適用し、加法性と同変性を使うと
 
 $$
 d(\alpha,\beta)+d(\alpha\beta,\gamma)
@@ -137,9 +185,25 @@ $$
 
 任意の $g$ は一意に $h s_\alpha$ と書けるから $u(h s_\alpha)=f(h)+B(\alpha)$ と置く。積 $(h s_\alpha)(h' s_\beta)$ の $H$ 成分に $f$ を適用すると $f(h)+\alpha f(h')+d(\alpha,\beta)$。これに $B(\alpha\beta)$ を加えれば $u(g)+g u(g')$ となる。有限個の開剰余類上で連続なので $u$ は連続余サイクルである。これで降下の全射性も示した。
 
-**局所条件。** $\ell$ 以外の惰性群は円分体で不分岐だから $H$ に含まれる。$\ell$ 上では $D_\ell\cap H=D_\lambda$ であり、$D_\ell/D_\lambda$ の位数は $\ell-1$。先ほどの有限群の平均による単射の証明をこの局所群にも適用すると $D_\ell$ 上の類が零であることと $f|_{D_\lambda}=0$ は同値となる。$\lambda$ は $\ell$ 上の唯一の素イデアルである。
+**局所条件。** [素数冪円分体の非分岐性](../../ANF/ANF22/index.md#prop-anf22-prime-power-degree)により $\ell$ 以外の惰性群は円分体 $K$ 上で自明な像を持つから $H$ に含まれる。
 
-**類群との対応。** $K$ は全虚体であり、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence)から全有限素点で不分岐な有限Abel商を経由する準同型は $\operatorname{Cl}(K)$ からの準同型と一致する。$\lambda=(1-\zeta_\ell)$ は主イデアルなので、その類は零である。[主素イデアルと完全分解](../../ANF/ANF22/index.md#prop-anf22-principal-splitting)により $D_\lambda$ の像は自明となり、この局所条件は追加の制約を課さない。Artin写像は素イデアルの共役をFrobeniusの共役へ送るので、類群からの準同型も同じ同変条件を満たす。値域は $\ell$ 倍で消えるので $A/\ell A$ を経由する。
+$\ell$ 上では $D_\ell\cap H=D_\lambda$ であり、$D_\ell/D_\lambda$ の位数は $\ell-1$。
+
+先ほどの有限群の平均による単射の証明をこの局所群にも適用すると $D_\ell$ 上の類が零であることと $f|_{D_\lambda}=0$ は同値となる。$\lambda$ は $\ell$ 上の唯一の素イデアルである。
+
+**類群との対応。** $K$ は全虚体であり、[Hilbert類体とイデアル類群](../../ANF/ANF22/index.md#thm-anf22-hilbert-class-correspondence)から全有限素点で不分岐な有限Abel商を経由する準同型は $\operatorname{Cl}(K)$ からの準同型と一致する。
+
+$\lambda$ は主イデアル $(1-\zeta_\ell)$ である。実際、原始 $\ell$ 乗根 $\zeta_\ell$ に対して 次の積を取る。
+
+$$
+\prod_{a=1}^{\ell-1}(1-\zeta_\ell^a)=\Phi_\ell(1)=\ell.
+$$
+
+従って $1-\zeta_\ell$ の体ノルムは $\ell$。従って生成するイデアルのノルムも $\ell$ であり、完全分岐する $\ell$ の上の唯一の素イデアル $\lambda$ と一致する。その類は零である。
+
+[主素イデアルと完全分解](../../ANF/ANF22/index.md#prop-anf22-principal-splitting)により $D_\lambda$ の像は自明となり、この局所条件は追加の制約を課さない。
+
+Artin写像は素イデアルの共役をFrobeniusの共役へ送るので、類群からの準同型も同じ同変条件を満たす。値域は $\ell$ 倍で消えるので $A/\ell A$ を経由する。
 
 [IWA8の指標射影子による直和分解](../../IWA/IWA8/index.md#thm-iwa8-idempotent-decomposition)を $A/\ell A$ に適用する。別の指標 $\eta$ の成分の元 $x$ なら $f(\delta x)=\eta(\delta)f(x)=\theta(\delta)f(x)$。$\eta\ne\theta$ なら両者が異なる $\delta$ を取れて $f(x)=0$。$\theta$ 成分では任意の線形写像が条件を満たす。従って
 
@@ -181,7 +245,17 @@ $$
 
 と $q\mid d+1$、さらに全ての奇素数 $p\le Y_0^{\varepsilon/5}$ について $p\mid d+1$ を満たすものとする。存在は本講では仮定する。
 
-整数値関数 $k(x)$ を $x^{2+8\varepsilon}\le2^{k(x)}\le2x^{2+8\varepsilon}$ と選ぶ。例えば $k(x)=\lceil(2+8\varepsilon)\log_2 x\rceil$ である。$N=\operatorname{lcm}(2^{k(x)+2},N_0,q,d)$ と置く。$E(x)$ は $\mathbb Q(\mu_N)$ の部分体で、固定する部分群は法 $N$ の単元 $b$ のうち
+実数 $x\ge2$ に対する整数値関数 $k(x)$ を $x^{2+8\varepsilon}\le2^{k(x)}\le2x^{2+8\varepsilon}$ と選ぶ。例えば $k(x)=\lceil(2+8\varepsilon)\log_2 x\rceil$ である。天井関数により
+
+$$
+(2+8\varepsilon)\log_2 x\le k(x)<(2+8\varepsilon)\log_2 x+1
+$$
+
+となり、2を底として冪を取れば要求した両側の不等式を満たす。
+
+$N=\operatorname{lcm}(2^{k(x)+2},N_0,q,d)$ と置く。
+
+[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)により法 $N$ の単元 $b$ は $\zeta_N\mapsto\zeta_N^b$ という自己同型を表す。$E(x)$ は $\mathbb Q(\mu_N)$ の部分体で、固定する部分群は法 $N$ の単元 $b$ のうち
 
 $$
 b\equiv\pm1\bmod 2^{k(x)+2},\quad
@@ -191,7 +265,7 @@ $$
 
 を満たすものからなる。括弧はLegendre記号で、単元が各素数を法として平方なら1、そうでなければ $-1$ となる。条件は群準同型の核または部分群への逆像の交わりなので部分群である。$q\equiv3\bmod4$ から $-1$ はこの部分群に入らず、従って $E(x)$ は全実ではないAbel数体で、複素共役の固定体は全実、指数2なのでCM体となる。
 
-$t(x)=\lfloor x^{401}\rfloor$ として総費用を次で測る。無限群または発散する和があれば費用を $+\infty$ とする。
+$t(x)=\lfloor x^{401}\rfloor$ とする。各 $1\le j<t(x)$ の局所消失群の位数を全素数で掛ける代わりに、その対数を足して総費用を測る。こうして得た費用の上界が、一点だけでなくある連続した実数区間の全点で成立することを窓での評価と呼ぶ。無限群または発散する和があれば費用を $+\infty$ とする。
 
 <a id="def-rhp25-window-cost"></a>
 
@@ -224,7 +298,17 @@ $$
 
 ## 6. 三つの費用を組み立てる
 
-$E=E(x)$ の導手を $f$（$E\subset\mathbb Q(\mu_f)$ となる最小の正整数）、次数を $n$、$\psi_0$ の位数を $o$ とする。奇素数について第3節の二成分の対数重み付き長さを $W_+,W_-$、2進部分の長さの和を $B_2$ と書く。全て有限なら
+$E=E(x)$ の導手を $f$（$E\subset\mathbb Q(\mu_f)$ となる最小の正整数）、次数を $n$、$\psi_0$ の位数を $o$ とする。奇素数について第3節の二成分の対数重み付き長さを $W_+,W_-$、2進部分の長さの和を $B_2$ と書く。具体的には、第3節の自然な複素共役作用 $C$ をここでは $C_{\mathrm{conj}}$ と書いて
+
+$$
+\begin{gathered}
+W_\pm=\sum_{\ell\ \mathrm{odd\ prime}}\log\ell
+\sum_{1\le j<t}L_\ell(S_\ell(E,j)^{C_{\mathrm{conj}}=\pm(-1)^j}),\\
+B_2=\sum_{1\le j<t}L_2(S_2(E,j)).
+\end{gathered}
+$$
+
+全て有限なら
 
 $$
 W(E,t)=(\log2)B_2+W_++W_-.
@@ -242,7 +326,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（三成分評価からの窓の組立て）**
 >
-> 第5節のデータに対し同一の窓の全点で直前の二種類の上界が成立し、$C,C_-$ が $x,X,q,d$ に依存しないとする。このとき十分大きい $X$ に対して同じ窓で $W(E(x),t(x))\le\exp(x^\varepsilon/2)$ が成立する。
+> 第5節のデータに対し同一の窓の全点で直前の二種類の上界が成立し、非負定数 $C,C_-$ が $x,X,q,d$ に依存しないとする。このとき十分大きい $X$ に対して同じ窓で $W(E(x),t(x))\le\exp(x^\varepsilon/2)$ が成立する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -259,14 +343,14 @@ $$
 \le Y_0^{\varepsilon/4}\le x^{\varepsilon/4}
 $$
 
-が十分大きい $Y_0$ で成り立つ。中間の不等式は $(1+\log^2Y_0)/Y_0^{\varepsilon/20}\to0$ による。$2^{k(x)+2}\le8x^{2+8\varepsilon}$、$t\le x^{401}$、$f\le N$、$n\le f$ だから
+が十分大きい $Y_0$ で成り立つ。中間の不等式は $(1+\log^2Y_0)/Y_0^{\varepsilon/20}\to0$ による。$2^{k(x)+2}\le8x^{2+8\varepsilon}$、$t\le x^{401}$、$f\le N$、$n\le\varphi(f)\le f$（[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)、$f=1,2$ では円分体は有理数体）だから
 
 $$
 \log(ft)\le\log(8N_0)+(403+8\varepsilon)\log x+x^{\varepsilon/4}
 \le2x^{\varepsilon/4}.
 $$
 
-最後の閾値は $\psi_0,\varepsilon$ のみに依存する。$y=ft\ge2$ と置くと $3nt^2\log(tf)\le3y^3$（$n\le f$、$\log y\le y$）。また $\log^2 z\le z$ ($z\ge1$、$\log^2 z/z$ の最大値は $4/e^2<1$) なので
+最後の閾値は $\psi_0,\varepsilon$ のみに依存する。$y=ft\ge2$ と置くと $3nt^2\log(tf)\le3y^3$（$n\le f$、$\log y\le y$）。また $\log^2 z\le z$ ($z\ge1$) である。実際、$u=\log z\ge0$ とおくと $\log^2 z/z=u^2e^{-u}$ であり、$u$ で微分すると $u(2-u)e^{-u}$。最大値は $u=2$ での $4/e^2<1$ となる。よって
 
 $$
 \ell n^2t^2\log^2(t\ell f)\le \ell^2 y^3\le o^2 y^3.
@@ -287,7 +371,7 @@ $$
 
 ### 指標への分解と例外素数
 
-$E/\mathbb Q$ を有限Abel拡大、$\Gamma=\operatorname{Gal}(E/\mathbb Q)$、$m=|\Gamma|$ とする。奇素数 $\ell$ が $m$ を割らず、$\mathcal O$ が全指標の値を含むと仮定する。$M=\mathcal O\otimes M_j$ と置く。指標 $\psi:\Gamma\to\mathcal O^\times$ を $G_\mathbb Q$ へ引き戻し、$M$ の作用を $\psi^{-1}$ 倍した係数を $M(\psi^{-1})$ と書く。これに前講と同じ局所条件を課す群を $S_\ell(\mathbb Q,j;\psi)$ とする。
+$E/\mathbb Q$ を有限Abel拡大、$\Gamma=\operatorname{Gal}(E/\mathbb Q)$、$m=|\Gamma|$ とする。奇素数 $\ell$ が $m$ を割らず、$\mathcal O$ が全指標の値を含むと仮定する。$M=\mathcal O\otimes_{\mathbb Z_\ell}M_j$ と置く。以後この節のテンソル積は $\mathbb Z_\ell$ 上とする。指標 $\psi:\Gamma\to\mathcal O^\times$ を $G_\mathbb Q$ へ引き戻し、$M$ の作用を $\psi^{-1}$ 倍した係数を $M(\psi^{-1})$ と書く。これに前講と同じ局所条件を課す群を $S_\ell(\mathbb Q,j;\psi)$ とする。
 
 <a id="thm-rhp25-character-selmer"></a>
 
@@ -337,7 +421,20 @@ $$
 
 その安定化群は $D\cap H$ である。
 
-同じ持ち上げと評価の計算を軌道に適用すると、$H^1(D,U)$ の各成分は $H^1(D\cap H,M)$ に対応し、代表での評価は $v_c(h)(a)=s_a c(s_a^{-1}hs_a)$ となる。
+軌道 $T$ の代表を $a$ とし、各 $b\in T$ に $d_b\in D$（$d_a=1$、$\overline{d_b}a=b$）を選ぶ。直前の計算で $G,H,1,s_b$ をそれぞれ $D,D\cap H,a,d_b$ に読み替えると、軌道上の関数係数での余サイクルは $D\cap H$ 上の余サイクル $c_a(h)=v(h)(a)$ に対応する。具体的な逆写像は
+
+$$
+v_{c_a}(g)(b)=d_b c_a(d_b^{-1}g d_{\bar g^{-1}b})
+\quad(g\in D,\ b\in T)
+$$
+
+である。括弧内は $a$ の安定化群 $D\cap H$ に入り、積の分解と余境界の計算は直前の式と同じである。大域の $v_c$ を制限した場合の代表での評価は
+
+$$
+v_c(h)(a)=s_a c(s_a^{-1}hs_a)\qquad(h\in D\cap H)
+$$
+
+となる。
 
 従って制限が零であることは $c$ が各共役 $s_a^{-1}(D\cap H)s_a$ 上で余境界となることと同値。
 
@@ -355,20 +452,29 @@ $$
 
 となる。実際右辺に第一式を代入すると $b=a$ の項の係数は1、$b\ne a$ では指標直交和が零になる。直交和は $\Gamma$ を有限巡回群の直積に分け、各因子で[IWA8のTeichmüller指標の直交和](../../IWA/IWA8/index.md#lem-iwa8-character-orthogonality)と同じ等比和を使えば得られる。異なる根の差は $\ell$ が位数を割らないので単元である。従ってねじれ加群 $M$ にもこの逆変換が使える。局所制限はこの分解を保つので各指標成分の局所消失群の直和となる。[局所消失群の係数拡大と正規化長さ](#prop-rhp25-coeff-length)で左辺を同定する。
 
-$\Gamma$ の元 $a_0$ による右移動 $u(a)\mapsto u(aa_0)$ は $G$ 作用と可換。評価の計算からそのコホモロジー作用は $c(h)\mapsto s_{a_0}c(s_{a_0}^{-1}hs_{a_0})$ に余境界を除いて一致する。指標成分では $\psi(a_0)$ 倍となるので複素共役では $\psi(-1)$ 倍。$2$ は単元だから固有部分は係数拡大と可換し、第2節の長さ公式で各 $\mathcal O$ 長さの和を分岐指数 $r$ で割れば所望の長さになる。
+$\Gamma$ の元 $a_0$ による右移動 $(R_{a_0}u)(a)=u(aa_0)$ は $G$ 作用と可換。右移動した $v_c$ を $h\in H$ で評価すると
+
+$$
+(R_{a_0}v_c)(h)(1)=v_c(h)(a_0)
+=s_{a_0}c(s_{a_0}^{-1}hs_{a_0}).
+$$
+
+従ってコホモロジー作用もこの共役作用に一致する。指標成分では $\psi(a_0)$ 倍となるので複素共役では $\psi(-1)$ 倍。$2$ は単元だから固有部分は係数拡大と可換し、[局所消失群の係数拡大と正規化長さ](#prop-rhp25-coeff-length)で各 $\mathcal O$ 長さの和を分岐指数 $r$ で割れば所望の長さになる。
 <!-- proof-end -->
 
 例えば $E/\mathbb Q$ が虚二次拡大で $\ell=5$ なら $\Gamma$ の二指標は自明指標と符号指標である。$j=2$ では前者が窓のplus、$j=3$ では後者がplusに入る。もし $\ell$ が $m$ を割ると逆変換の分母が単元でなくなるので、同じ議論は使えない。窓の例外素数を分ける理由の一つである。
 
 ### 跡の差と整数による制御
 
-固定稿§17.4では虚二次体 $K$ 上の階数3のGalois表現を用いる。$\psi$ は有限位数指標、$\Psi=\chi^j\psi$ とし、$\Psi\oplus1\oplus\Psi^{-1}$ を比較の基準にする。補助素数 $p\ge7$ の上の素点 $w$ における幾何的Frobeniusで、$Q=Nw$（剰余体の位数）、$z=\psi(Q)^{-1}$ とすれば基準の跡は
+固定稿§17.4では虚二次体 $K$ 上の階数3のGalois表現を用いる。$\psi$ は法 $N$ のDirichlet指標をGalois群へ引き戻した有限位数指標、$\Psi=\chi^j\psi$ とし、$\Psi\oplus1\oplus\Psi^{-1}$ を比較の基準にする。補助素数 $p\ge7$ の上の素点 $w$ における幾何的Frobenius $\sigma$ で、$Q=Nw=|\mathcal O_K/w|$（ここで $Nw$ は素点のノルムで、法 $N$ との積ではない）、$z=\psi(Q)^{-1}$ とすれば基準の跡は
 
 $$
 t(z)=Q^{-j}z+1+Q^j z^{-1}.
 $$
 
-算術的Frobeniusの円分指標は $Q$、幾何的なものは逆なのでこの順序になる。ここでは $p$ は指標の導手と係数素数を割らないものとする。複素埋め込みで $|z|=1$、比較対象の3固有値の絶対値がすべて1（重みを正規化した純性の入力）なら $|\operatorname{tr}\rho|\le3$。逆三角不等式で
+算術的Frobeniusの円分指標は $Q$、幾何的なものは逆なのでこの順序になる。ここでは $p$ は法 $N$、虚二次体 $K$ の判別式 $d_K$、係数素数 $\ell$ を割らないものとし、比較する表現も $w$ で不分岐とする。比較対象の階数3表現を $\rho$ とし、以下 $\operatorname{tr}\rho$ は $\operatorname{tr}(\rho(\sigma))$ を表す。
+
+複素埋め込みで $|z|=1$、比較対象の3固有値の絶対値がすべて1（重みを正規化した純性の入力）なら $|\operatorname{tr}\rho|\le3$。逆三角不等式で
 
 $$
 |t(z)|\ge Q^j-1-Q^{-j}\ge7-1-1/7>3.
@@ -387,14 +493,30 @@ $$
 |N_p|_\ell\le\prod_\psi\prod_{\rho\in X_\psi}|D_\rho|_\ell .
 $$
 
-ここで $v_\ell(\ell)=1$、$|a|_\ell=\ell^{-v_\ell(a)}$ とする。記号 $S_\ell(\mathbb Q,j;\psi)$ の係数環は $\psi$ の値を含む整数環であり、第2節の自明な係数拡大とは異なりGalois作用にも $\psi^{-1}$ が入る。第二不等式を $-\log_\ell$ で変換すると向きが逆転する。第一不等式を足して
+ここで $v_\ell$ は第1節の整数の付値を代数的な係数へ延長したもので、$v_\ell(\ell)=1$ と正規化する。差を含む有限拡大の一様化元の付値を1とした場合、その付値を当該拡大の分岐指数で割った値である。$|a|_\ell=\ell^{-v_\ell(a)}$ とする。
+
+記号 $S_\ell(\mathbb Q,j;\psi)$ の係数環は $\psi$ の値を含む整数環であり、第2節の自明な係数拡大とは異なりGalois作用にも $\psi^{-1}$ が入る。
+
+第二不等式を $-\log_\ell$ で変換すると向きが逆転する。
+
+同じ指標集合に対してCountが適用できることを仮定する。
+
+固定稿のCountは根の値 $z$ ごとの集合に対する主張なので、$\psi\mapsto z_\psi$ が軌道上で単射であること、または重複を含む族にも同じ整数評価が成立することが必要である。根の値が重なる場合に表現の重複を無視して積を評価してはならない。第一不等式を足して
 
 $$
 \sum_\psi \frac{L_{\mathcal O}(S_\ell(\mathbb Q,j;\psi))}{r}
 \le2v_\ell(N_p)
 $$
 
-を得る。適用には固定稿のgeneric position（例えば $\ell\ge5$、指標の位数が $\ell$ と互いに素、指定の偶奇、虚二次体と残余円分指標の条件、$(\ell-1)\nmid2j$）と、指定された局所型の表現についてのOneChar／Countが必要である。これは一般の全指標・全素数の主張ではない。
+を得る。適用には固定稿のgeneric positionと、指定された局所型の表現についてのOneChar／Countが必要である。generic positionの条件は次の通りである。$\psi_{(\ell)}$ は法 $N$ の単元群を素数冪ごとの直積に分けたときの $\ell$ 成分の指標（$\ell\nmid N$ なら自明）、$\psi^\circ=\psi\psi_{(\ell)}^{-1}$ とする。$h_K$ は $K$ の類数である。
+
+- $\ell$ は奇素数、$j\ge1$、$N$ は偶数。
+- $\ell$ は $\psi$ の位数を割らず、$\psi_{(\ell)}^2=1$、$\psi(-1)=(-1)^j$。
+- $K$ は虚二次体、$\ell\nmid |d_K|h_K$、$\gcd(d_K,N)=1$。
+- $\ker(\chi\bmod\ell)\cap\ker\psi^\circ$ は $G_K$ に含まれない。
+- $(\ell-1)\nmid 2j$。
+
+これは一般の全指標・全素数の主張ではない。特に4番目の条件では、指標の $\ell$ 成分を除いた $\psi^\circ$ を使う。
 
 <a id="prop-rhp25-two-primes"></a>
 
@@ -431,11 +553,11 @@ $$
 
 固定稿のCountにはさらに $|N_p|$ の大きさの評価がある。
 
-ある指標軌道の個数を $h$ とし、定数 $c,A$ が全対象で共通で $\log|N_p|\le c h(N(j+1))^A\log p$ とする。
+一つの指標軌道に含まれる指標の個数を $h$ とし、定数 $c,A$ が全対象で共通で $\log|N_p|\le c h(N(j+1))^A\log p$ とする。
 
 同じ仮定が別の補助素数 $p'$ にも成り立てば、[二補助素数による付値の総和評価](#prop-rhp25-two-primes)で合算した費用は $2ch(N(j+1))^A(\log p+\log p')$ 以下になる。
 
-法 $N$ の指標の軌道を互いに素な集合に分ければ個数の和は高々 $\varphi(N)\le N$。
+法 $N$ の指標を核が等しいものの軌道に分ける。核が $H'$ である指標が存在すれば $(\mathbb Z/N\mathbb Z)^\times/H'$ は巡回群で、その忠実な指標の個数は $\varphi([(\mathbb Z/N\mathbb Z)^\times:H'])$ である。異なる核に対応する軌道は互いに素なので、軌道の大きさ $h$ の和は高々全指標の個数 $\varphi(N)\le N$ となる。
 
 ゆえに全軌道を足しても $h$ の代わりに $N$ を使える。
 
@@ -451,7 +573,11 @@ $E\subset\mathbb Q(\mu_N)$、$\ell\nmid N$、$\ell$ 奇素数、$(\ell-1)\nmid j
 
 円分体 $\mathbb Q(\mu_\ell)$ と $\mathbb Q(\mu_N)$ は交わりが $\mathbb Q$ である。
 
-実際、互いに素な $\ell,N$ では合成体が $\mathbb Q(\mu_{\ell N})$ であり、[円分Galois群の表示](../../IWA/IWA2/index.md#prop-iwa2-cyclotomic-restriction)を用いる。法 $\ell N$ の単元は法 $\ell$ と法 $N$ の単元の組に一対一に対応するため、その次数は $\varphi(\ell)\varphi(N)$ となる。
+実際、互いに素な $\ell,N$ では合成体が $\mathbb Q(\mu_{\ell N})$ であり、[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)を用いる。
+
+法 $\ell N$ の単元は法 $\ell$ と法 $N$ の単元の組に一対一に対応するため、その次数は $\varphi(\ell)\varphi(N)$ となる（$N=1,2$ なら $\mathbb Q(\mu_N)=\mathbb Q$ なので交わりは直ちに $\mathbb Q$）。
+
+よって合成体の次数は両体の次数の積であり、交わりの次数は1である。
 
 従って $G_E$ の $\ell$ 乗単位根への作用は $\Delta$ 全体を動く。
 
@@ -483,7 +609,7 @@ $$
 $G=G_\mathbb Q,H=G_E$ として、$[u]$ が $H$ に制限して零なら余境界を引き $u|_H=0$ とできる。$H$ は正規部分群である。任意の $h\in H,g\in G$ について $hg=g(g^{-1}hg)$ だから、余サイクル条件から $hu(g)=u(hg)=u(g)$。よって全ての $u(g)$ は $M_j^H$ に属するが、この不変群は直前の議論で零である。従って $u=0$ となり単射。
 <!-- proof-end -->
 
-この命題と窓評価を合わせる。窓の存在を仮定し、各 $X$ で得た $x=Y$ と $t=\lfloor x^{401}\rfloor$ を取る。$N$ の奇素因数は $N_0qd$ の素因数だけなので、任意の有限集合 $\mathcal L$（奇素数 $\ell\nmid N_0qd$）について
+[非自明円分指標での制限の単射](#prop-rhp25-restriction)と[Selmer窓の総費用](#def-rhp25-window-cost)の一様評価を合わせる。補助素数対の存在を任意に大きい $X$ で仮定し、その各 $X$ で得た $x=Y$ と $t=\lfloor x^{401}\rfloor$ を取る。$N$ の奇素因数は $N_0qd$ の素因数だけなので、任意の有限集合 $\mathcal L$（奇素数 $\ell\nmid N_0qd$）について
 
 $$
 \sum_{\ell\in\mathcal L}\sum_{\substack{1\le j<t\\(\ell-1)\nmid j}}
@@ -491,16 +617,53 @@ $$
 \le e^{x^\varepsilon/2}.
 $$
 
-全項非負なので有限集合を増やしても上界が保たれる。群の位数の積を $P(t)$ と書けば $\log P(t)\le e^{x^\varepsilon/2}$、$P(t)>1$ の場合にもう一度対数を取って
+全項非負なので有限集合を増やしても上界が保たれる。このスケールで許された全ての奇素数と指数について、群の位数の積を
 
 $$
-\log\log P(t)\le\frac12 x^\varepsilon
+P_{q,d}(t)=
+\prod_{\substack{\ell\ \mathrm{odd\ prime}\\\ell\nmid N_0qd}}
+\prod_{\substack{1\le j<t\\(\ell-1)\nmid j}}
+|S_\ell(\mathbb Q,j)|
+$$
+
+と書く。非零の対数項は少なくとも $\log2$ であり、その和に有限上界があるので非零項は有限個である。従って積は有限な正整数で、 $\log P_{q,d}(t)\le e^{x^\varepsilon/2}$、$P_{q,d}(t)>1$ の場合にもう一度対数を取って
+
+$$
+\log\log P_{q,d}(t)\le\frac12 x^\varepsilon
 \le\frac12(t+1)^{\varepsilon/401}.
 $$
 
-最後の式は $t\le x^{401}<t+1$ を用いた（端点の整数丸めを保つ）。$X\to\infty$ で $Y\ge X^{1/J}$ も無限に大きくなるので、任意に大きなスケールの列での上界となる。ただし除外する $q,d$ はスケールとともに変わり得る。$P(t)=1$ なら全対象群が零であり二重対数は使わずに済む。第4節の対応から偶指標の類群に関する強い制約の方向を得るが、正の上界があるだけではVandiver予想を証明したことにはならない。
+最後の式は $t\le x^{401}<t+1$ を用いた（端点の整数丸めを保つ）。$X\to\infty$ で $Y\ge X^{1/J}$ も無限に大きくなるので、任意に大きなスケールの列での上界となる。ただし除外する $q,d$ はスケールとともに変わり得る。$P_{q,d}(t)=1$ なら全対象群が零であり二重対数は使わずに済む。第4節の対応から偶指標の類群に関する強い制約の方向を得るが、正の上界があるだけではVandiver予想を証明したことにはならない。
 
-別の帰結として、固定稿 §17.4 は $N=2$、虚二次体 $\mathbb Q(\sqrt{-3})$、自明指標、$p=7,p'=11$ を選ぶ。偶数 $j\ge2$、$\ell\ge5$、$(\ell-1)\nmid2j$ のgeneric positionに限り、上の二補助素数の評価が適用できるという入力の下で、任意の有限素数集合について $\sum_\ell\log|S_\ell(\mathbb Q,j)|\le C(j+1)^A$ を得る。これは $N=2$ と $h=1$ を代入して定数 $2c2^A(\log7+\log11)$ にまとめたものである。この固定指数の多項式上界も消失を意味しない。
+別の帰結として、固定稿 §17.4 は $N=2$、虚二次体 $\mathbb Q(\sqrt{-3})$、自明指標、$p=7,p'=11$ を選ぶ。偶数 $j\ge2$、$\ell\ge5$、$(\ell-1)\nmid2j$ とする。
+
+この体の判別式は $-3$、類数は1なので $\ell\nmid |d_K|h_K$、$\gcd(d_K,N)=1$ である。
+
+自明指標の位数は1で全ての成分が自明、$\psi(-1)=1=(-1)^j$。
+
+さらに3は $K$ で分岐するが $\mathbb Q(\mu_\ell)$ では非分岐なので $K$ は $\mathbb Q(\mu_\ell)$ に含まれない。これは $\ker(\chi\bmod\ell)$ が $G_K$ に含まれないことに等しく、generic positionの条件を満たす。
+
+二補助素数はともに $30N|d_K|$ を割らない。
+
+この設定で上の二補助素数の評価が適用できるという入力の下で、許された素数の任意の有限集合 $\mathcal L$ について
+
+$$
+\sum_{\ell\in\mathcal L}\log|S_\ell(\mathbb Q,j)|\le C(j+1)^A
+$$
+
+を得る。
+
+これは $N=2$ と $h=1$ を代入して定数 $2c2^A(\log7+\log11)$ にまとめたものである。
+
+自明指標では係数を捻る因子 $\psi^{-1}$ が1であり、[係数拡大と正規化長さ](#prop-rhp25-coeff-length)で元の群の長さに戻せる。
+
+固定した $j$ に対しても全素数で無条件に消失するとはいえない。ただし、この条件付き多項式評価には具体的な消失の帰結がある。許された素数 $\ell$ について $\log\ell>C(j+1)^A$ なら、非零な有限 $\ell$ 群の位数は少なくとも $\ell$ なので
+
+$$
+\log\ell\le\log|S_\ell(\mathbb Q,j)|\le C(j+1)^A
+$$
+
+となって矛盾する。従ってこの範囲では群は零であり、[非自明円分指標の局所消失群と類群](#thm-rhp25-class-selmer)により $\omega^{-j}$ の持ち上げに対応する類群成分も零となる。小さい素数や除外条件は残り、そもそも算術的入力は仮定しているので、Vandiver予想全体の証明ではない。
 
 以上が原稿§17.2–4のうち本講で再構成する部分である。固定稿の plus・2進入力、OneChar・Count、例外的な階数4の表現についての保型性は別の証明責務である。次講ではこの階数4の問題を取り出す。
 
@@ -513,7 +676,7 @@ $$
 あるAbel数体の円分 $\mathbb Z_5$ 拡大で十分大きい $n$ の類数の5進指数が $4n+3$ とする。第 $n+2$ 層と第 $n$ 層の5部分の位数の比を求め、$\mu=0$ から類群消失が従うか述べよ。
 
 <!-- solution-start -->
-[Iwasawaの類数成長公式](../../IWA/IWA7/index.md#thm-iwa7-class-number-growth)の指数差は $4(n+2)+3-(4n+3)=8$。位数の比は $5^8$。$\mu=0$ でも $\lambda=4$ なので増加し、類群消失は従わない。
+[Iwasawaの類数成長公式](../../IWA/IWA7/index.md#thm-iwa7-class-number-growth)において $\mu=0$ のときの指数差は $4(n+2)+3-(4n+3)=8$。位数の比は $5^8$。$\mu=0$ でも $\lambda=4$ なので増加し、類群消失は従わない。
 <!-- solution-end -->
 
 <a id="ex-rhp25-a2"></a>
@@ -533,7 +696,7 @@ $\ell=5$、群 $B=\mathbb Z/125\oplus\mathbb Z/5$、係数整数環の分岐指�
 $B=(\mathbb Z/5)^2$、$C(x,y)=(x,-y)$、$j=3$ とする。窓のplusとminus部分を求めよ。
 
 <!-- solution-start -->
-$(-1)^j=-1$。plusの条件 $(x,-y)=(-x,-y)$ は $2x=0$、5では2が可逆なので $x=0$。minusの条件 $(x,-y)=(x,y)$ は $y=0$。従ってplusは第2成分、minusは第1成分で、長さは各1。両者の和2は元の長さと一致する。
+窓のplusは複素共役の固有値 $(-1)^j$、minusは固有値 $-(-1)^j$ に対応する。$j=3$ なので $(-1)^j=-1$。plusの条件 $(x,-y)=(-x,-y)$ は $2x=0$、5では2が可逆なので $x=0$。minusの条件 $(x,-y)=(x,y)$ は $2y=0$、同じ可逆性から $y=0$。従ってplusは第2成分、minusは第1成分で、長さは各1。両者の和2は元の長さと一致する。
 <!-- solution-end -->
 
 <a id="ex-rhp25-a4"></a>
@@ -622,11 +785,21 @@ $$
 W\le(\log2+2)e^{x^{4\varepsilon/5}}+e^{4x^{\varepsilon/4}}+4e^{6x^{\varepsilon/4}}.
 $$
 
-[三成分評価からの窓の組立て](#prop-rhp25-window-assembly)と同じく、右辺の各項を $e^{x^\varepsilon/2}$ で割ると指数差はそれぞれ $x^\varepsilon(x^{-\varepsilon/5}-1/2)$、$x^\varepsilon(4x^{-3\varepsilon/4}-1/2)$、$x^\varepsilon(6x^{-3\varepsilon/4}-1/2)$ となり全て $-\infty$ に向かう。各比を $1/3$ 以下にする閾値を一つ取り、$X^{1/J}$ がその閾値以上なら全窓に適用できる。
+[三成分評価からの窓の組立て](#prop-rhp25-window-assembly)と同じく、右辺の各項を $e^{x^\varepsilon/2}$ で割ると指数差は次の三つとなる。
 
-2. $\ell$ は奇素数で $\ell\nmid N$、指標も非自明だから[非自明円分指標での制限の単射](#prop-rhp25-restriction)を適用できる。従って全対象で有理数体の群は有限、対数位数は $E$ 上の対応するもの以下である。非負項の和を任意の有限素数集合について取り、その上限を取ると $\log P(t)\le W\le e^{x^\varepsilon/2}$。$P(t)>1$ なら $\log\log P(t)\le (t+1)^{\varepsilon/401}/2$、ここで $t=\lfloor x^{401}\rfloor$。
+$$
+\begin{gathered}
+x^\varepsilon(x^{-\varepsilon/5}-1/2),\\
+x^\varepsilon(4x^{-3\varepsilon/4}-1/2),\\
+x^\varepsilon(6x^{-3\varepsilon/4}-1/2).
+\end{gathered}
+$$
 
-3. 有理数体の局所消失群の非零な7ねじれ次元なども有限の正の長さを持ち、得られた大きな上界と両立する。[非自明円分指標の局所消失群と類群](#thm-rhp25-class-selmer)が与えるVandiver方向の消失には偶指標成分の長さが零であることが必要である。また除外素数は変動し、そもそも三成分の上界は仮定であった。従って無条件の消失は得ていない。
+括弧内はいずれも $-1/2$ に収束し、$x^\varepsilon\to\infty$ なので指数差は全て $-\infty$ に向かう。各比を $1/3$ 以下にする閾値を一つ取り、$X^{1/J}$ がその閾値以上なら全窓に適用できる。
+
+2. $\ell$ は奇素数で $\ell\nmid N$、指標も非自明だから[非自明円分指標での制限の単射](#prop-rhp25-restriction)を適用できる。従って全対象で有理数体の群は有限、対数位数は $E$ 上の対応するもの以下である。非負項の和を任意の有限素数集合について取り、その上限を取ると 第8節の積 $P_{q,d}(t)$ に対して $\log P_{q,d}(t)\le W\le e^{x^\varepsilon/2}$。$P_{q,d}(t)>1$ ならもう一度対数を取ると $\log\log P_{q,d}(t)\le (t+1)^{\varepsilon/401}/2$、ここで $t=\lfloor x^{401}\rfloor$。
+
+3. 例えば有理数体の局所消失群が $\mathbb Z/7$ と同型なら長さ1、対数位数 $\log7$ を持ち、得られた大きな上界と両立する。[非自明円分指標の局所消失群と類群](#thm-rhp25-class-selmer)が与えるVandiver方向の消失には偶指標成分の長さが零であることが必要である。また除外素数は変動し、そもそも三成分の上界は仮定であった。従って無条件の消失は得ていない。
 <!-- solution-end -->
 
 <a id="ex-rhp25-b6"></a>
