@@ -92,7 +92,7 @@ $$
 e_j\cdot[C_i]=\delta_{ji}.
 $$
 
-ここで $\delta_{ji}$ は添字が等しければ1、そうでなければ0です。従って $f_i=[C_i]$（対 $(W,Y)$ における相対ホモロジー類）は上の完全な評価同型で双対基底に対応し、$H_2(W,Y)$ の基底です。
+ここで $\delta_{ji}$ は添字が等しければ1、そうでなければ0です。従って $f_i=[C_i]$（対 $(W,Y)$ における相対ホモロジー類）は上の評価同型で双対基底に対応し、$H_2(W,Y)$ の基底です。
 
 絶対サイクルを相対サイクルとみなす写像を $j:H_2(W)\to H_2(W,Y)$ とします。$j(e_k)=\sum_i a_{ik}f_i$ と置いて、$e_\ell$ との交叉数を取ると
 
@@ -202,6 +202,8 @@ $Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[絡み行列に�
 
 境界付き多様体のスピン構造は外向き単位法ベクトルを枠の最初に固定することで境界に誘導されます。境界を指定してそのスピン構造を延長する滑らかなコンパクト4次元多様体をスピン充填と呼びます。境界のない場合のスピン存在障害を境界付きの場合に用いるには、カラー近傍を外側へ延長した境界なし多様体を取ります。これは元の多様体に変形収縮し、接束も元の接束に制限されます。従って自然性とコホモロジー同型から、延長先の第二Stiefel–Whitney類が零であることと元の類が零であることは同値です。延長先のスピン構造を制限すれば十分性が従い、必要性は局所枠の持ち上げから従います。
 
+[閉4多様体の符号数](../TOP4D1/index.md#def-top4d1-signature) の定義を、零固有値を許す場合にも使います。境界付き $W$ の符号数 $\sigma(W)$ は、実係数の絶対2次ホモロジー上の対称交叉形式の正方向数から負方向数を引いたものです。零固有値は数えません。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) が使える場合には $L$ の符号数です。
+
 ここで二つの深い外部結果を用います。
 
 - 次元3のスピン境界の存在定理：任意の閉向き付き滑らかなスピン3次元多様体はコンパクトな向き付き滑らかなスピン4次元多様体の境界となり、指定したスピン構造が誘導されます。これは $\Omega_3^{\mathrm{Spin}}=0$ という形で表されます。
@@ -211,9 +213,7 @@ $Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[絡み行列に�
 
 ### 4.1 充填の符号数が境界だけで決まる合同式
 
-[閉4多様体の符号数](../TOP4D1/index.md#def-top4d1-signature) の定義を、零固有値を許す場合にも使います。境界付き $W$ の符号数 $\sigma(W)$ は、実係数の絶対2次ホモロジー上の対称交叉形式の正方向数から負方向数を引いたものです。零固有値は数えません。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) が使える場合には $L$ の符号数です。
-
-整数ホモロジー3球面では $H_2(Y;\mathbb R)=H_1(Y;\mathbb R)=0$ なので、[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) で $H_2(W;\mathbb R)\to H_2(W,Y;\mathbb R)$ が同型です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) と体係数での評価同型から、相対群は絶対群の双対ベクトル空間と同型です。これらを合成する写像が交叉形式の評価写像なので、交叉形式は非退化です。
+整数ホモロジー3球面では、[ホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-homology-uct) により $H_2(Y;\mathbb R)=H_1(Y;\mathbb R)=0$ です。整数係数の $H_1,H_2$ は零、$H_0=\mathbb Z$ は自由なのでテンソル項と Tor 項は零です。従って [対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) で $H_2(W;\mathbb R)\to H_2(W,Y;\mathbb R)$ が同型です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) と体係数での評価同型から、相対群は絶対群の双対ベクトル空間と同型です。これらを合成する写像が交叉形式の評価写像なので、交叉形式は非退化です。
 
 <a id="thm-top4d6-spin-filling-congruence"></a>
 
@@ -276,7 +276,7 @@ $$
 > を Rokhlin 不変量と呼ぶ。
 <!-- formal-statement-end -->
 
-充填の存在は次元3のスピン境界の存在定理で、選択独立性は [符号数合同式](#thm-top4d6-spin-filling-congruence) で保証されます。文献では整数ホモロジー球面に対し $\mu(Y)=\sigma(W)/8\bmod2$ と正規化することもあります（この場合の8による可除性は偶単模形式の符号数の定理によります）。本講の計算は16を法とした $R$ の規約で統一します。
+充填の存在は次元3のスピン境界の存在定理で、選択独立性は [符号数合同式](#thm-top4d6-spin-filling-congruence) で保証されます。文献では整数ホモロジー球面に対し $\mu(Y)=\sigma(W)/8\bmod2$ と正規化することもあります（この場合の8による可除性は偶単模形式の符号数の定理によります）。本講の計算は16を法とした $R$ の規約で統一します。 向きを保つ微分同相で境界を同一視すると一意なスピン構造も対応し、同じ充填をその同一視で使えるので値は不変です。
 
 <!-- definition-example-start: def-top4d6-rokhlin -->
 **直接例。** $Y=S^3$ は $D^4$ の誘導向きの境界です。
@@ -305,7 +305,7 @@ $$
 
 $D=W\cup_Y(-W)$ を滑らかな二重化とします。$D$ は連結閉向き付き4次元多様体です。$W$ の内部への包含で $TD$ は $TW$ に一致します。カラーを押して $W$ を内部に移す写像は包含とホモトピックなので、第二Stiefel–Whitney類の自然性により $w_2(TD)$ の $W$ への制限は $w_2(TW)$ です。
 
-[2ハンドル体の基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の $e_i=[\Sigma_i]$ の係数を $\mathbb Z/2$ に還元し $D$ へ送った類を $z_i$ とします。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $a_i\frown[D]_2=z_i$ となる $a_i\in H^2(D;\mathbb Z/2)$ が存在します。cap 積の評価式と [Wu公式の次数2の形](../TOP4D3/index.md#thm-top4d3-wu-degree-two) により
+[2ハンドル体の基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の $e_i=[\Sigma_i]$ の係数を $\mathbb Z/2$ に還元し $D$ へ送った類を $z_i$ とします。$[D]_2$ は $\mathbb Z/2$ 係数の基本類、$\smile$ はcup積です。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $a_i\frown[D]_2=z_i$ となる $a_i\in H^2(D;\mathbb Z/2)$ が存在します。cap 積の評価式と [Wu公式の次数2の形](../TOP4D3/index.md#thm-top4d3-wu-degree-two) により
 
 $$
 \begin{gathered}
@@ -326,7 +326,7 @@ H^2(W;\mathbb Z/2)\cong
 \operatorname{Hom}(\mathbb Z^m,\mathbb Z/2).
 $$
 
-よって $w_2(TW)$ が零であることと上の全基底評価が零であることは同値です。[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) は境界付きの場合にも局所枠の持ち上げにより適用できるので、結論が得られます。
+よって $w_2(TW)$ が零であることと整数基底 $e_i$ の各還元への評価が零であることは同値です。[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) は境界付きの場合にも局所枠の持ち上げにより適用できるので、結論が得られます。
 <!-- proof-end -->
 
 例えば標構 $+1$ の一成分手術は境界のホモロジー群を消しますが、この充填はスピンではありません。符号数1を $R(Y)$ として読むことはできません。
@@ -366,7 +366,7 @@ $$
 H_1(V;\mathbb Z)=H_2(V;\mathbb Z)=0
 $$
 
-なので、[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) で $H^2(V;\mathbb Z/2)=0$ となり、[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) によりスピンです。また第2実ホモロジー群も零なので符号数は0です。[符号数合同式](#thm-top4d6-spin-filling-congruence) を適用すると、
+なので、[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) で $H^2(V;\mathbb Z/2)=0$ となり、[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) によりスピンです。また [ホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-homology-uct) により第2実ホモロジー群も零なので符号数は0です。[符号数合同式](#thm-top4d6-spin-filling-congruence) を適用すると、
 
 $$
 -8=\sigma(W_E)\equiv\sigma(V)=0\pmod{16}
@@ -385,7 +385,7 @@ $$
 標構 $-3$ の一成分2ハンドルを付ける。境界で円板を張る斜率を $\mu,\lambda$ で表せ。どちらの円板因子がこれを張るか。
 
 <!-- solution-start -->
-**詳細解答。** 付着写像では $x$ の周回が経線一周、標構 $-3$ が子午線方向の負の三周を与える。よって新しい子午線は $\lambda-3\mu$ である。新境界 $D^2_x\times S^1_y$ 内で $y$ を固定した $D^2_x$ がこの曲線を張る。余芯の $D^2_y$ とは役割が異なる。
+**詳細解答。** 付着写像では $x$ の周回が経線一周、標構 $-3$ が子午線方向の負の三周を与える。第1節と[整数標構の規約](../TOP4D4/index.md#def-top4d4-framed-link) により、新しい子午線は $\lambda-3\mu$ である。新境界 $D^2_x\times S^1_y$ 内で $y$ を固定した $D^2_x$ がこの曲線を張る。余芯の $D^2_y$ とは役割が異なる。
 <!-- solution-end -->
 
 <a id="ex-top4d6-a2"></a>
@@ -510,7 +510,13 @@ L'=\begin{pmatrix}1&1\\0&1\end{pmatrix}
 =\begin{pmatrix}4&1\\1&0\end{pmatrix}.
 $$
 
-$L$ の関係式は $2u+v=0,\ u=0$ なので $v=0$。$L'$ の関係式は $4u'+v'=0,\ u'=0$ なので $v'=0$。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) の余核表示に従い、双方の余核は零である。また $P^{-1}$ の下左成分は $-1$、他の成分は $P$ と同じで、整数逆行列を持つ。従って一般の余核同型の条件も満たす。
+$L$ の関係式は $2u+v=0,\ u=0$ なので $v=0$。$L'$ の関係式は $4u'+v'=0,\ u'=0$ なので $v'=0$。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) の余核表示に従い、双方の余核は零である。また
+
+$$
+P^{-1}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}
+$$
+
+であり、$PP^{-1}=P^{-1}P=I_2$ を満たす。従って一般の余核同型の条件も満たす。
 <!-- solution-end -->
 
 <a id="ex-top4d6-b3"></a>
@@ -560,7 +566,7 @@ $$
 \sigma(W)=9-17=-8,\qquad R(Y)=[8].
 $$
 
-もし滑らかな整数ホモロジー4球 $V$ があれば、向きを選んで $\partial V=Y$ とできる。$H_1(V)=H_2(V)=0$ なので [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) から $H^2(V;\mathbb Z/2)=0$、従って [スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) でスピンである。第2実ホモロジーが零で $\sigma(V)=0$。しかし [符号数合同式](#thm-top4d6-spin-filling-congruence) に反するため存在しない。逆に $R(Y)=0$ はこの矛盾が出ないという必要条件であり、4球を構成したわけではないので、それだけからそのような充填が存在するとはいえない。
+もし滑らかな整数ホモロジー4球 $V$ があれば、向きを選んで $\partial V=Y$ とできる。$H_1(V)=H_2(V)=0$ なので [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) から $H^2(V;\mathbb Z/2)=0$、従って [スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) でスピンである。[ホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-homology-uct) から第2実ホモロジーが零で $\sigma(V)=0$。しかし [符号数合同式](#thm-top4d6-spin-filling-congruence) に反するため存在しない。逆に $R(Y)=0$ はこの矛盾が出ないという必要条件であり、4球を構成したわけではないので、それだけからそのような充填が存在するとはいえない。
 <!-- solution-end -->
 
 ## 6. 次の問い
