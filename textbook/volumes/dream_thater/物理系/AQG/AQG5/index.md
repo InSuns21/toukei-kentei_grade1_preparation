@@ -6,9 +6,34 @@
 
 ## 1. 測定軸の変化を補正する
 
-滑らかな四次元多様体の開集合 $U$ 上で、非退化四脚 $e=(e^a)$ と双対な逆四脚 $e_a$ を取ります。$a,b,c=0,1,2,3$ は内部添字です。双対性は $e^a(e_b)=\delta^a_b$ です（$\delta^a_b$ は $a=b$ なら1、それ以外は0）。局所座標は $(t,x,y,z)$ または $(x^\mu)_{\mu=0}^3$ とし、ギリシャ文字の添字は座標成分を表します。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、時空計量は [四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric) による $g=\eta_{ab}e^a\otimes e^b$ とします。上下の反復添字は総和です。
+滑らかな四次元多様体の開集合 $U$ 上で、非退化四脚 $e=(e^a)$ と双対な逆四脚 $e_a$ を取ります。内部添字は0から3まで動き、双対性は
 
-[局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz) を $e'=\Lambda e$ と書きます。この変換に付けるプライムは変換後の表示であって微分ではありません。$d$ は [外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative) で、関数 $u$ について $du(X)=X(u)$ です。ベクトル・行列値関数や形式には成分ごとに作用します。$\Lambda^{\mathsf T}\eta\Lambda=\eta$ です。ベクトル場 $V$ の測定成分を $v=e(V)$ とすれば $v'=\Lambda v$ ですが、
+$$
+e^a(e_b)=\delta^a_b
+$$
+
+です。右辺は二つの添字が一致すれば1、それ以外は0です。
+
+局所座標は $(t,x,y,z)$ または $(x^\mu)_{\mu=0}^3$ とし、ギリシャ文字の添字は座標成分を表します。内部計量と [四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric) はそれぞれ
+
+$$
+\eta=\operatorname{diag}(-1,1,1,1),\qquad
+g=\eta_{ab}e^a\otimes e^b
+$$
+
+とします。上下の反復添字は総和です。
+
+[局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz) を $e'=\Lambda e$ と書きます。この変換に付けるプライムは変換後の表示であって微分ではありません。変換行列は
+
+$$
+\Lambda^{\mathsf T}\eta\Lambda=\eta
+$$
+
+を満たします。
+
+$d$ は [外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative) で、関数 $u$ について $du(X)=X(u)$ です。ベクトル・行列値関数や形式には成分ごとに作用します。
+
+ベクトル場 $V$ の測定成分を $v=e(V)$ とすれば $v'=\Lambda v$ ですが、
 
 $$
 dv'=\Lambda\,dv+(d\Lambda)v
@@ -16,7 +41,19 @@ $$
 
 となります。余分な第2項を相殺するため、行列値1形式 $\omega=(\omega^a{}_b)$ を導入し、微分を $Dv=dv+\omega v$ と補正します。これは [結合束の共変微分の局所公式](../../../幾何系/GBG/GBG9/index.md#thm-gbg9-local-formula) のLorentzベクトル表現の場合です。
 
-さらに、隣の点へ運ぶ際に内部内積を保ちたいとします。方向 $X$ に沿う共変微分は1形式 $Dv$ を $X$ で評価した $D_Xv:=Dv(X)=X(v)+\omega(X)v$ です。ここで $\omega(X)$ は各1形式 $\omega^a{}_b$ を $X$ で評価した実4次正方行列です。$D_Xv=0$ なら $X(v)=-\omega(X)v$ です。もう一つの平行な成分 $w$ について
+さらに、隣の点へ運ぶ際に内部内積を保ちたいとします。方向 $X$ に沿う共変微分は1形式 $Dv$ をその方向で評価したものです。
+
+$$
+D_Xv:=Dv(X)=X(v)+\omega(X)v .
+$$
+
+ここで $\omega(X)$ は各1形式 $\omega^a{}_b$ を $X$ で評価した実4次正方行列です。平行移動の条件は
+
+$$
+D_Xv=0\quad\Longleftrightarrow\quad X(v)=-\omega(X)v
+$$
+
+です。もう一つの平行な成分 $w$ について
 
 $$
 X(v^{\mathsf T}\eta w)
@@ -390,7 +427,15 @@ $$
 
 ### 例：静的な時計係数
 
-$x$ の開区間上で滑らかな正関数 $f(x)$ を取り、$e^0=f(x)dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします。座標係数行列は $E=\operatorname{diag}(f,1,1,1)$ で、$\det E=f>0$ なので [非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad) の線形同型条件を満たします。この例の $f'$ と $f''$ は変換後の表示ではなく、$x$ に関する通常の1階・2階微分です。
+$x$ の開区間上で滑らかな正関数 $f(x)$ を取り、四脚を
+
+$$
+e^0=f(x)dt,\quad e^1=dx,\quad e^2=dy,\quad e^3=dz
+$$
+
+とします。座標係数行列は $E=\operatorname{diag}(f,1,1,1)$ で、$\det E=f>0$ なので [非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad) の線形同型条件を満たします。
+
+この例の $f'$ と $f''$ は変換後の表示ではなく、$x$ に関する通常の1階・2階微分です。
 
 $$
 f'=\frac{df}{dx},\qquad f''=\frac{d^2f}{dx^2},\qquad df=f'(x)dx .
