@@ -4,3 +4,4 @@
 1. [HM1-01 圏・関手・自然変換から導来の問いへ](textbook/volumes/dream_thater/幾何系/HM/HM1-01/index.md)
 2. [HM1-02 複体、鎖ホモトピー、擬同型と導来圏の局所化](textbook/volumes/dream_thater/幾何系/HM/HM1-02/index.md)
 3. [HM1-03 連接層の有界導来圏、Extと楕円曲線上の例](textbook/volumes/dream_thater/幾何系/HM/HM1-03/index.md)
+4. [HM1-04 次数付き演算、Koszul符号、$A_\infty$代数の定義](textbook/volumes/dream_thater/幾何系/HM/HM1-04/index.md)

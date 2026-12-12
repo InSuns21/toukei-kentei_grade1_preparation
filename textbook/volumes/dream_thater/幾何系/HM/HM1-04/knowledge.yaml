@@ -1,0 +1,15 @@
+chapter: HM1-04
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-03, CATB8-01, CATB8-02]
+concepts:
+  - id: hms.ainfty-algebra
+    name: A∞代数
+    kind: definition
+    introduction: formal
+    requires: [category.graded-map, category.koszul-tensor-map, category.cochain-shift, category.coderivation-extension]
+  - id: hms.suspended-stasheff-identities
+    name: 懸垂表示のStasheff恒等式
+    kind: theorem
+    introduction: formal
+    requires: [hms.ainfty-algebra, category.coderivation-square]

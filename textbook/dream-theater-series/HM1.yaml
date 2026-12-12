@@ -19,7 +19,7 @@ chapters:
     title: "連接層の有界導来圏、Extと楕円曲線上の例"
   - id: HM1-04
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-04
-    status: planned
+    status: completed
     title: "次数付き演算、Koszul符号、$A_\\infty$代数の定義"
   - id: HM1-05
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-05
