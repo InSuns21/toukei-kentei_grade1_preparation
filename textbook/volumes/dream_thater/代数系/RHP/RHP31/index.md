@@ -148,7 +148,7 @@ $$
 <!-- definition-example-start: def-rhp31-excess -->
 **定義の確認**
 
-$H=\{0\}$、$a=6$、$w$ は定数2とする。$\Phi$ と補集合はいずれも2元、$p_0$ は第一・第二成分を反転する全単射である。文字は4個。評価点は全て $6/2=3$。関数値が $G_1(3)=5$、他の3文字は零という模型では、各補集合の元について内側の和は $2\cdot5=10$ であり、余剰項は $(10+10)/2=10$ となる。これは定義の計算例であり、実際の素数冪和がこの値を取るという主張ではない。
+$H=\{0\}$、$a=1$、$w$ は定数2とする。$\Phi$ と補集合はいずれも2元、$p_0$ は第一・第二成分を反転する全単射である。文字は4個。評価点は全て $1/2$ なので素数冪和は空である。非自明文字の定数を $\ell_\psi=0$ とした模型では非自明文字の寄与は零で、自明文字の値は $G_1(1/2)=(\log2+1+\gamma)/2$。内側の和は各点で $\log2+1+\gamma$ であり、2点を足して $f=2$ で割るので余剰項は $\log2+1+\gamma$ となる。
 <!-- definition-example-end -->
 
 素数 $p$ ごとに部分群 $I_p$ と元 $\sigma_p$ を指定し、$\psi(p^i)=|I_p|^{-1}\sum_{h\in I_p}\psi(i\sigma_p+h)$ とする。素数冪以外は零でよい（$\Lambda(n)=0$）。これは分岐した素数も扱うため、単一のFrobenius元ではなく剰余類全体の平均を使う規約である。有限集合 $S_0$ に属する素数では $I_p\subset\Phi,\sigma_p\in\Phi$、特別な素数 $d\notin S_0$ では $I_d=\{0,(1,0,0)\}$、それ以外では $I_p=\{0\}$ とする。$g_i$ は $i\sigma_d+I_d$ の補集合に属する唯一の元、$\chi_1(e_1,e_2,h)=(-1)^{e_1}$ と書く。
@@ -208,7 +208,7 @@ $$
 補集合は $\Phi$ の一つの剰余類である。$\Phi$ 上で非自明な文字の和は平行移動によって零になる。$\Phi$ 上で自明な文字は商の位数が2なので $1,\chi_1$ だけである。$\chi_1$ の補集合上の値は全て $-1$。従って最後の項の総和は $a\ell_{\chi_1}$。$p_t$ の全単射性で対数の和を $\Phi$ 上の和に戻すと結論を得る。
 <!-- proof-end -->
 
-実際の数体では $I_p$ は惰性群（剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。$\ell_\psi=L'(1,\chi_\psi)/L(1,\chi_\psi)$ は対応する原始指標の対数微分とする。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
+実際の数体では $I_p$ は惰性群（慣性群、剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。$\ell_\psi=L'(1,\chi_\psi)/L(1,\chi_\psi)$ は対応する原始指標の対数微分とする。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
 
 [七条件の会計不等式](#thm-rhp31-accounting) の $S$ に $S(a_t,t,w_j)$ の総和、$\lambda_1$ に $\ell_{\chi_1}$ を代入する。[素数和の余剰恒等式](#prop-rhp31-excess-identity) の実部を全ての $t,j$ で足せば
 
@@ -474,16 +474,73 @@ $$
 
 条件付きの導出は次の順序になる。Selmer窓の存在と鎖の記録の存在を仮定する。まず原始文字 $\psi_0$、許される $\varepsilon>0$ を固定し、窓に必要な $J$ を選ぶ。次いで $C_*,C_H$ と全てのサイズ条件に必要な下限 $x_0$ を定める。存在仮説で $Y\ge x_0$ の窓を得て、各 $x$ で鎖の記録を選ぶ。第4節の七条件、[七条件の会計不等式](#thm-rhp31-accounting)、[素数和の余剰恒等式](#prop-rhp31-excess-identity)、[七誤差の一様吸収](#prop-rhp31-error) を順に使うと $C=\kappa+1$ が得られる。原稿の想定 $e_D=2,e_L=0$ なら $C=3$ である。$C_*,C_H$ は $\varepsilon$ に依存してよいが、指数 $C$ を $\varepsilon$ に依存させてはならない。
 
-解析側への出口は [原稿 §4 の点評価](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec4_point.tex) を使う。ここでは同節の文字の平均による点評価を入力とする。厚い節点を $b$ に戻す誤差を $6f(x+1)\eta'$、薄い節点の誤差を $2f(x+1)\omega'$ とし、各々が $b/x,1/x$ 以下となる条件（薄い節点の項にはさらに $b$ が掛かる）を使えば、合計を $b\delta_2/2$ で割った損失は $4/(x\delta_2)\le4x^{\varepsilon-1}$ となる。文字の分布誤差とこの損失の和を $(3/13)x^{1/2+(C+3)\varepsilon}$ 以下とする。これに [平方根尺度の規格化](#prop-rhp31-normalization) の $10/13$ を加えると、原始文字の位数を $o$、その冪から誘導される原始文字を $\chi^{(i)}$ として
+解析側への出口は [原稿 §4 の点評価](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec4_point.tex) である。ここで必要な三つの解析的評価を先に明記する。$x\ge3$、$|a_t/b-x|\le1$、$b'X'=xb$ とし、全ての文字について
+
+$$
+\begin{aligned}
+|wG_\psi(A'/w)-w'G_\psi(A'/w')|
+&\le3A'|w-w'|/\min(w,w'),\\
+|G_\psi(z)-G_\psi(x)|&\le M_0\quad(|z-x|\le1),\\
+|G_\psi(z)|&\le\omega' z\quad(z\ge X'/3)
+\end{aligned}
+$$
+
+とする。第一式は $A'>0,\ 0<w,w'\le A'$ の範囲で用いる。第一、第二式は原稿の正則性補題、第三式は素数定理型の評価を入力とする。$M_0$ はここでの正則性定数で、主項の記号 $M$ と異なる。
+
+厚い位置は $\rho=(0,1,h)$ で $h\in T_2+u_0$ となるものとする。他の位置は薄い位置とまとめて呼ぶ。厚い位置では $b\le w\le b+\eta'\le2b$、他では $w\le2b'$ とする。薄い位置では
+
+$$
+a_t/w\ge (x-1)b/(2b')\ge X'/3
+$$
+
+なので $|wG_\psi(a_t/w)|\le\omega'(x+1)b$。文字の数は $2f$、補集合の元は $f$ 個以下だから、余剰項の薄い部分の絶対値は $2f\omega'(x+1)b$ 以下である。厚い位置では $2b\le a_t$ なので第一の評価で節点を $b$ に置換できる。一項の差は $3(x+1)\eta'$ 以下、総誤差は $6f(x+1)\eta'$ 以下である。
+
+次に $u_0$ について平均する。厚い位置へ移る元は $g=(1,0,s+u_0-t)$（$s\in T_2$）である。その文字の共役を足して平均すると
+
+$$
+\overline{\psi(1,0,0)}\,\psi(0,0,t)
+\sum_{s\in T_2}\overline{\psi(0,0,s)}
+\frac1{|A_0|}\sum_{u_0\in A_0}\overline{\psi(0,0,u_0)}.
+$$
+
+最後の平均は $\psi$ が $A_0$ 上で自明なら1、そうでなければ0である（平行移動による文字の直交性）。自明となる文字全体を $\Psi_0$ と書く。$T_2\subset A_0$ なので残った文字の $s$ の和は $N_2$。$\epsilon_\psi=\psi(1,0,0)=\pm1$ と置けば、節点を置換した厚い部分の平均は
+
+$$
+\frac{b\delta_2}{2}
+\sum_{\psi\in\Psi_0}\epsilon_\psi\psi(0,0,t)G_\psi(a_t/b).
+$$
+
+第二の評価で引数を $x$ に戻すと、一つの $t,j$ での誤差は $(b\delta_2/2)|\Psi_0|M_0$ 以下。$K\subset\Psi_0$ は固定文字の冪の集合とし、$\epsilon_\psi=1$ とする。$c_\psi=1$（$H$ 上自明）または $1/(3o+1)$（それ以外）とし、$o$ は原始文字の位数とする。原稿の文字分布評価を入力として
+
+$$
+\left|\sum_{t\in T}\psi(0,0,t)-c_\psi N_T\right|
+\le \nu N_T\qquad(\psi\in K)
+$$
+
+を使う。$K$ 以外では文字和の絶対値が $N_T$ 以下なので、実部の下界を取って
+
+$$
+\begin{aligned}
+\sum_{\psi\in K}c_\psi\operatorname{Re}G_\psi(x)
+&\le \frac{\mathrm{Err}}{D_0}
++\sum_{\psi\in\Psi_0\setminus K}|G_\psi(x)|\\
+&\quad+\nu\sum_{\psi\in K}|G_\psi(x)|+|\Psi_0|M_0\\
+&\quad+\frac{2f\omega'(x+1)b+6f(x+1)\eta'}{b\delta_2/2}
+\end{aligned}
+$$
+
+となる。ここで $\mathrm{Err}=x^{C\varepsilon}\mathcal B$ は余剰項の総和の $u_0$ 平均の上界である。各 $u_0$ について Theorem A の上界が成り立つので平均してもよい。
+
+前講の節点条件と補助素数評価により $2f(x+1)\omega'\le1/x$、$6f(x+1)\eta'\le b/x$ を満たすものを選ぶ。最後の行は $4/(x\delta_2)\le4x^{\varepsilon-1}$ 以下。$\nu=o x^{-1+\varepsilon}$、固定文字の $|G_\psi(x)|=O(x)$、$|\Psi_0|=4o$、$M_0=O(\log x)$ から文字分布誤差とこの損失の和は $O(x^\varepsilon+\log x)$ であり、十分大きい $x$ で $(3/13)x^{1/2+(C+3)\varepsilon}$ 以下となる。[平方根尺度の規格化](#prop-rhp31-normalization) の $10/13$ を加え、固定文字の冪から誘導される原始文字を $\chi^{(i)}$ として
 
 $$
 G(x)+\frac1{3o+1}\sum_{i=1}^{o-1}G_{\chi^{(i)}}(x)
 \le x^{1/2+(C+3)\varepsilon}+\sum_{\psi\in\Psi_0\setminus K}|G_\psi(x)|
 $$
 
-が得られる。ここで $K$ は固定文字の冪の集合、$\Psi_0\setminus K$ は二つの補助二次文字で捻った $3o$ 個の文字である。前講で扱った補助素数評価が窓全体で $|G_\psi(x)|\le x^{1/2+\varepsilon}$ を保証する。固定した $o,C,\varepsilon$ に対して $x^\varepsilon\to\infty$ なので、右辺は十分大きい $x$ で $x^{1/2+(C+4)\varepsilon}$ 以下となる。
+が得られる。ここで $K$ は固定文字の冪の集合、$\Psi_0\setminus K$ は二つの補助二次文字で捻った $3o$ 個の文字である。前講で扱った補助素数評価が窓全体で $|G_\psi(x)|\le x^{1/2+\varepsilon}$ を保証する。固定した $o,C,\varepsilon$ に対して $x^\varepsilon\to\infty$ かつ $C\ge0$ なので、右辺は十分大きい $x$ で $x^{1/2+(C+4)\varepsilon}$ 以下となる。
 
-[区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の零点の留数の符号に基づく議論を、原稿 §2 の正係数の文字付き版で適用する。係数 $1/(3o+1)>0$ であり、文字の冪の非自明部分も零点の寄与が同符号なので、$\operatorname{Re}s>1/2+(C+4)\varepsilon$ に零点がない。仮に実部 $\beta>1/2$ の零点があれば $0<\varepsilon<(\beta-1/2)/(C+4)$ を許容範囲内で選び矛盾する。$o=1$ はゼータ関数の場合で、$o>1$ は第一冪が目的の原始文字である。非原始文字への移行と対称性は先行講義の原始化・関数等式による。
+[区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の零点の留数の符号に基づく議論を、原稿 §2 の正係数の文字付き版で適用する。係数 $1/(3o+1)>0$ である。各零点 $\rho$ における変換の留数は $-c_\rho/(\rho(\rho-1))$ で、$c_\rho$ は零点位数の非負線形結合である（実部を取る文字の項は共役文字と二等分する）。一つでも位数が正なら $c_\rho>0$ で相殺しない。実零点 $0<\rho<1$ では分母が負なので留数は正である。$\varepsilon$ を $1/2+(C+4)\varepsilon<1$ となる範囲に制限して、原稿の区間版判定を適用すれば、$\operatorname{Re}s>1/2+(C+4)\varepsilon$ に零点がない。仮に実部 $\beta>1/2$ の零点があれば $0<\varepsilon<(\beta-1/2)/(C+4)$ を許容範囲内で選び矛盾する。$o=1$ はゼータ関数の場合で、$o>1$ は第一冪が目的の原始文字である。非原始文字への移行と対称性は先行講義の原始化・関数等式による。
 
 この出口は原稿の Selmer窓・鎖の記録の存在を証明したものではない。また $Y$ を任意に大きく取れることと、全ての十分大きい $Y$ で窓を作れることは異なる。必要なのは前者である。
 
