@@ -1,0 +1,36 @@
+chapter: MCR20
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR4, MCR7, MCR15, MCR19]
+forward_references: []
+concepts:
+  - id: cryptography.random-oracle
+    name: "ランダムオラクル"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ランダムオラクル）"]
+    requires: []
+  - id: cryptography.oracle-programming
+    name: "オラクルのプログラミング"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（オラクルのプログラミング）"]
+    requires: [cryptography.random-oracle, cryptography.lazy-sampling-equivalence]
+  - id: cryptography.fresh-oracle-programming
+    name: "未登録点への一様プログラミング"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（未登録点への一様プログラミング）"]
+    requires: [cryptography.oracle-programming, cryptography.lazy-sampling-equivalence]
+  - id: cryptography.game-difference-event-bound
+    name: "不一致事象によるゲーム差の上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（不一致事象によるゲーム差の上界）"]
+    requires: []
+  - id: cryptography.hidden-point-oracle-bound
+    name: "秘密入力のオラクル値の識別界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（秘密入力のオラクル値の識別界）"]
+    requires: [cryptography.fresh-oracle-programming, cryptography.game-difference-event-bound, cryptography.average-conditional-min-entropy]

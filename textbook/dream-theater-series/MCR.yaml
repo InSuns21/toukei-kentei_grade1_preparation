@@ -83,7 +83,7 @@ chapters:
     title: "鍵導出・エントロピー源"
   - id: MCR20
     path: textbook/volumes/dream_thater/計算系/MCR/MCR20
-    status: planned
+    status: completed
     title: "ランダムオラクルと安全性評価"
   - id: MCR21
     path: textbook/volumes/dream_thater/計算系/MCR/MCR21

@@ -1,0 +1,25 @@
+id: MCR20
+title: "ランダムオラクルと安全性評価"
+volume: foundations
+status: supplementary
+prerequisites: [MCR4, MCR7, MCR15, MCR19]
+official_scope: []
+learning_objectives:
+  - ランダムオラクルの実験を定義し遅延サンプリングで再現できる
+  - 未登録点への値の設定で分布が保たれる条件を証明できる
+  - 同じ乱数による二世界の構成から秘密点の識別界を導出できる
+  - 問い合わせ予算と誕生日界による具体的安全性損失を評価できる
+  - 理想モデルと実ハッシュの保証の違いを説明できる
+definitions:
+  - { id: MCR20-DEF-01, name: "ランダムオラクル" }
+  - { id: MCR20-DEF-02, name: "オラクルのプログラミング" }
+theorems:
+  - { id: MCR20-THM-01, name: "未登録点への一様プログラミング" }
+  - { id: MCR20-THM-02, name: "不一致事象によるゲーム差の上界" }
+  - { id: MCR20-THM-03, name: "秘密入力のオラクル値の識別界" }
+canonical_examples: [有限関数表, 設定値の独立性, 秘密点への到達, 誤差予算, 公開ハッシュとの識別]
+problem_patterns: [MCR20-A01, MCR20-A02, MCR20-A03, MCR20-A04, MCR20-B01, MCR20-B02, MCR20-B03, MCR20-B04, MCR20-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
