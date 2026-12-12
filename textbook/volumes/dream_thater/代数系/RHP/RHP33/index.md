@@ -115,9 +115,11 @@ $$
 
 例えば $\mu(D)=2$、$f=1$、$N=1$ なら $\langle f,f\rangle_\mu=2$、$d_\mu=1/2$。確率測度 $\nu=\mu/2$ では内積1、比1となる。形式次数についても、積分する行列係数（表現の作用をベクトル間の内積で測った関数）とベクトル側の内積を固定する。直交積分を $I_\mu>0$、ベクトル側で決まる分子を $N$ と書けば、形式次数は $N/I_\mu$ である。$I_\nu=c I_\mu$ なので形式次数は逆倍率になる。
 
-原典照合の一例は Kudla–Rapoport, [Special cycles on unitary Shimura varieties II: Global theory, §7](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/special_cycles_on_unitaryII_nov4.pdf#page=31) である。ここではユニタリ群のTamagawa数（所定の大域測度における商の体積）2を使い、theta積分に $1/2$ を入れる。これは確率測度で積分することに対応する。全ての群のTamagawa数を2とする主張ではない。
+原典照合の一例は Kudla–Rapoport, [Special cycles on unitary Shimura varieties II: Global theory, §§7–8, p.31](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/special_cycles_on_unitaryII_nov4.pdf#page=31) である。第7節では商の体積を1に規格化しており、第8節の冒頭ではユニタリ群のTamagawa数（所定の大域測度における商の体積）2を使い、theta積分に $1/2$ を入れる。これは確率測度で積分することに対応する。全ての群のTamagawa数を2とする主張ではない。
 
-より一般の Rallis 内積公式については Gan–Qiu–Takeda, [arXiv:1207.4709v3, §11.4, §11.6–7, Theorem 11.4](https://arxiv.org/pdf/1207.4709v3#page=54) を読む。原典の基礎数体を $F$、係数体を $E$（$F$ 自身または二次拡大）とする。双対対とはここでは二つの非退化な形式の等長変換群（またはその被覆）の組で、Weil表現を介して対応する。二つの空間の $E$ 上の次元を $n,m$、後者のWitt指数を $r$ とする。Witt指数は、形式が部分空間の任意の二元の組に対して零となるような部分空間の最大次元である。非退化な $m$ 次元空間では、そのような部分空間 $W$ は $W^\perp$ に含まれ、$\dim W+\dim W^\perp=m$ なので $2\dim W\le m$ となる。群の型による補正を $\epsilon_0$ とし $d(n)=n+\epsilon_0$ とする。ユニタリの場合 $\epsilon_0=0$。この定理の範囲は
+より一般の Rallis 内積公式については Gan–Qiu–Takeda, [arXiv:1207.4709v3, §11.4, §11.6–7, Theorem 11.4](https://arxiv.org/pdf/1207.4709v3#page=54) を読む。原典の基礎数体を $F$、係数体を $E$（$F$ 自身または二次拡大）とする。双対対とはここでは二つの非退化な形式の等長変換群（またはその被覆）の組で、Weil表現を介して対応する。二つの空間の $E$ 上の次元を $n,m$、後者のWitt指数を $r$ とする。Witt指数は、形式が部分空間の任意の二元の組に対して零となるような部分空間の最大次元である。非退化な $m$ 次元空間では、そのような部分空間 $W$ は $W^\perp$ に含まれる。実際、$W^\perp$ は形式 $B$ に関して $B(v,w)=0$ が全 $w\in W$ で成立する $v$ の空間である。$B$ は第1変数について線形となる規約を取る。$W$ の基底 $w_1,\ldots,w_k$ を選べば、$v\mapsto B(v,w_j)$ の $k$ 個の線形汎関数は独立である。線形関係があれば、第2変数が共役線形の場合は係数を共役して $B(v,\sum_j \overline{a_j}w_j)=0$ が全 $v$ で成立し、非退化性と基底の独立性から全 $a_j=0$ となる（双線形の場合は共役不要）。
+
+したがってこれらを成分とする写像 $v\mapsto(B(v,w_1),\ldots,B(v,w_k))$ の階数は $k$、核は $W^\perp$ なので次元は $m-k$ である。$W\subseteq W^\perp$ より $k\le m-k$、すなわち $2k\le m$。最大の $k$ が $r$ なので $2r\le m$ となる。群の型による補正を $\epsilon_0$ とし $d(n)=n+\epsilon_0$ とする。ユニタリの場合 $\epsilon_0=0$。この定理の範囲は
 
 $$
 d(n)<m\le 2d(n),\qquad r\le n .
@@ -215,7 +217,7 @@ $A=\mathbb Z/16\mathbb Z$、$B=\mathbb Z/4\mathbb Z$、$h$ を剰余写像とす
 |---|---|---|
 | 素数窓 C7/C9（旧表 V1–2） | Gallagher Th.7、Thorner–Zaman、Stark（固定稿 §18.7 の引用） | 例外零点の排除範囲、導手と尺度、定数の一様性。原典の逐式比較は残る |
 | 弱い大域移送 | Labesse Cor.5.3、§5.1 | 体の次数・条件 (*)・離散系列、分岐素点の別定理 |
-| theta積分と周期（V5–6, V13） | Kudla–Rapoport §7、Gan–Qiu–Takeda Th.11.4 | 同じ双対対・試験ベクトル・測度・下段消滅、局所因子の評価 |
+| theta積分と周期（V5–6, V13） | Kudla–Rapoport §§7–8、Gan–Qiu–Takeda Th.11.4 | 同じ双対対・試験ベクトル・測度・下段消滅、局所因子の評価 |
 | mass・形式次数（V14及び族別表） | 固定稿の counting engine、Harish-Chandra・Siegelの引用、[RHP17の重複度誤差](../RHP17/index.md#prop-rhp17-pretrace-multiplicity-error) | 局所測度、安定化群の重み、行列係数の内積。個別の原典比較は残る |
 | 共体積（V7, V11–12） | [鎖の条件付き共体積評価](../RHP21/index.md#thm-rhp21-assembly) | 整数モデル、深いレベルでの一様性 |
 | 局所Galois入力（V8–9） | Berger Th.0.6、固定稿 §18.7 | 文字の符号、格子の持上げ、局所大域の次数比較 |
