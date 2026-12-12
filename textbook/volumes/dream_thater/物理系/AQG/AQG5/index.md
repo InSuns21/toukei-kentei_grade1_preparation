@@ -8,7 +8,7 @@
 
 滑らかな四次元多様体の開集合 $U$ 上で、非退化四脚 $e=(e^a)$ と双対な逆四脚 $e_a$ を取ります。$a,b,c=0,1,2,3$ は内部添字です。双対性は $e^a(e_b)=\delta^a_b$ です（$\delta^a_b$ は $a=b$ なら1、それ以外は0）。局所座標は $(t,x,y,z)$ または $(x^\mu)_{\mu=0}^3$ とし、ギリシャ文字の添字は座標成分を表します。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、時空計量は [四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric) による $g=\eta_{ab}e^a\otimes e^b$ とします。上下の反復添字は総和です。
 
-[局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz) を $e'=\Lambda e$ と書きます。ここで $e',v',\omega',T',R'$ のプライムは変換後の表示であって微分ではありません。$d$ は [外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative) で、関数 $u$ について $du(X)=X(u)$ です。ベクトル・行列値関数や形式には成分ごとに作用します。$\Lambda^{\mathsf T}\eta\Lambda=\eta$ です。ベクトル場 $V$ の測定成分を $v=e(V)$ とすれば $v'=\Lambda v$ ですが、
+[局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz) を $e'=\Lambda e$ と書きます。この変換に付けるプライムは変換後の表示であって微分ではありません。$d$ は [外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative) で、関数 $u$ について $du(X)=X(u)$ です。ベクトル・行列値関数や形式には成分ごとに作用します。$\Lambda^{\mathsf T}\eta\Lambda=\eta$ です。ベクトル場 $V$ の測定成分を $v=e(V)$ とすれば $v'=\Lambda v$ ですが、
 
 $$
 dv'=\Lambda\,dv+(d\Lambda)v
@@ -29,7 +29,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（四脚表示のスピン接続）**
-> 四次元多様体の開集合 $U$ 上の非退化四脚 $e$ に対し、内部計量を $\eta=\operatorname{diag}(-1,1,1,1)$ とする。滑らかな実行列値1形式 $\omega$ が各接ベクトル $X$ について
+> 四次元多様体の開集合 $U$ 上の非退化四脚 $e$ に対し、内部計量を $\eta=\operatorname{diag}(-1,1,1,1)$ とする。滑らかな実4次正方行列値1形式 $\omega$ が各接ベクトル $X$ について
 
 $$
 \omega(X)^{\mathsf T}\eta+\eta\omega(X)=0
@@ -51,7 +51,14 @@ $$
 \eta\omega(X)=dx(X)\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
 $$
 
-残りの成分は零です。後者が反対称なので内積保存条件を満たします。係数は定数で滑らかです。**定義の確認**：[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad) の座標係数行列は $E=(e^a(\partial_\mu))=I_4$ です。任意のベクトル $V=V^\mu\partial_\mu$ は $e(V)=(V^0,V^1,V^2,V^3)^{\mathsf T}$ に移り、一意に復元できるので線形同型です。また $(\eta\omega(X))^{\mathsf T}=\omega(X)^{\mathsf T}\eta$ なので、示した反対称性は定義の行列条件と同値です。任意の $X$ について成立し、接続係数も滑らかなので、これはスピン接続です。例えば $v=(1,0,0,0)^{\mathsf T}$ を一定に保つと $Dv=(0,dx,0,0)^{\mathsf T}$ となり、一定成分でも共変微分は零とは限りません。
+残りの成分は零です。後者が反対称なので内積保存条件を満たします。係数は定数で滑らかです。**定義の確認**：[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad) の座標係数行列は $E=(e^a(\partial_\mu))=I_4$ です。任意のベクトル $V=V^\mu\partial_\mu$ は $e(V)=(V^0,V^1,V^2,V^3)^{\mathsf T}$ に移り、一意に復元できるので線形同型です。また $\eta^{\mathsf T}=\eta$ なので
+
+$$
+(\eta\omega(X))^{\mathsf T}+\eta\omega(X)
+=\omega(X)^{\mathsf T}\eta+\eta\omega(X)=0 .
+$$
+
+示した反対称性は定義の行列条件と同値です。任意の $X$ について成立し、接続係数も滑らかなので、これはスピン接続です。例えば $v=(1,0,0,0)^{\mathsf T}$ を一定に保つと $Dv=(0,dx,0,0)^{\mathsf T}$ となり、一定成分でも共変微分は零とは限りません。
 <!-- definition-example-end -->
 
 ### 変換する接続、共変に変換する微分
@@ -108,7 +115,7 @@ $$
 (\omega\wedge\omega)^a{}_b=\omega^a{}_c\wedge\omega^c{}_b .
 $$
 
-行列係数は順序を交換できません。外微分 $d$ は各成分に作用します。内部ベクトル値 $p$ 形式 $\alpha$ には $D\alpha=d\alpha+\omega\wedge\alpha$ と置きます。$p=0$ なら先ほどの微分と同じです。
+行列係数は順序を交換できません。外微分 $d$ は各成分に作用します。内部ベクトル値 $p$ 形式 $\alpha$ とは、内部添字ごとに $p$ 形式を並べた列です。これに対する共変外微分を $D\alpha=d\alpha+\omega\wedge\alpha$ と置きます。$p=0$ なら先ほどの微分と同じです。
 
 共変外微分を二度施すと、[外微分の二乗は0](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero) と [外微分の次数付き Leibniz 則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz) を成分ごとに使って
 
@@ -117,7 +124,7 @@ D(Dv)=d\omega\,v-\omega\wedge dv
 +\omega\wedge dv+\omega\wedge\omega\,v .
 $$
 
-この残りを曲率2形式 $R=d\omega+\omega\wedge\omega$ と呼びます。これは [曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula) そのものです。座標成分 $\omega=\omega_\mu dx^\mu$ を使うなら、$\omega_\mu=\omega(\partial_\mu)$ は行列値関数、$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分です。行列の交換子を $[A,B]=AB-BA$ と書きます。外積の評価式から $\mu<\nu$ に対して
+この残りを曲率2形式 $R=d\omega+\omega\wedge\omega$ と呼びます。これは [曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula) そのものです。座標成分 $\omega=\omega_\mu dx^\mu$ を使うなら、$\omega_\mu=\omega(\partial_\mu)$ は行列値関数、$\partial_\mu=\partial/\partial x^\mu$ は他の座標を固定した偏微分です。行列の交換子を $[A,B]=AB-BA$ と書きます。座標ベクトル場の括弧は $[\partial_\mu,\partial_\nu]=0$ です。[外微分の座標に依らない表示](../../../幾何系/GEO/GEO7/index.md#thm-geo7-exterior-invariant-formula) と外積の評価式から $\mu<\nu$ に対して
 
 $$
 \begin{aligned}
@@ -156,7 +163,14 @@ T^0=dx\wedge dx=0,\quad
 T^1=dx\wedge dt,\quad T^2=T^3=0 .
 $$
 
-$T^1(\partial_x,\partial_t)=1$ なので捩率は非零です。一方 $d\omega=0$、$\omega\wedge\omega=K^2dx\wedge dx=0$ なので $R=0$。曲率零と捩率零は異なる条件です。**定義の確認**：滑らかな非退化四脚と滑らかなスピン接続から定義式で各2形式を計算し、少なくとも一つが非零であるため、捩率なしの条件は満たしません。
+外積の評価式により
+
+$$
+T^1(\partial_x,\partial_t)
+=dx(\partial_x)dt(\partial_t)-dx(\partial_t)dt(\partial_x)=1.
+$$
+
+従って捩率は非零です。一方 $d\omega=0$、$\omega\wedge\omega=K^2dx\wedge dx=0$ なので $R=0$。曲率零と捩率零は異なる条件です。**定義の確認**：滑らかな非退化四脚と滑らかなスピン接続から定義式で各2形式を計算し、少なくとも一つが非零であるため、捩率なしの条件は満たしません。
 <!-- definition-example-end -->
 
 ### なぜこれは時空の接続の捩率なのか
@@ -185,9 +199,20 @@ $$
 Xg(Y,Z)=g(\nabla_XY,Z)+g(Y,\nabla_XZ)
 $$
 
-です。実際、右辺を内部成分に戻すと通常の積の微分に $\eta\omega(X)+\omega(X)^{\mathsf T}\eta$ を挟んだ項が加わりますが、この項は零です。この条件を計量両立性と呼びます。
+です。実際、$v=e(Y),w=e(Z)$ と置き、右辺を内部成分に戻すと
 
-ベクトル場の括弧 $[X,Y]$ を関数に作用する微分の交換子とします。時空接続の [捩率](../../../幾何系/GEO/GEO13/index.md#def-geo13-torsion) は $\nabla_XY-\nabla_YX-[X,Y]$ です。ここでは一般のアフィン接続に対して曲率作用素を $\mathcal R(X,Y)Z=\nabla_X\nabla_Y Z-\nabla_Y\nabla_X Z-\nabla_{[X,Y]}Z$ と定めます。符号規約は [GEO16の曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature) と同じですが、ここではまだ Levi-Civita 接続に限定しません。
+$$
+\begin{aligned}
+& (D_Xv)^{\mathsf T}\eta w+v^{\mathsf T}\eta D_Xw\\
+&=X(v^{\mathsf T}\eta w)
++v^{\mathsf T}(\omega(X)^{\mathsf T}\eta+\eta\omega(X))w\\
+&=Xg(Y,Z).
+\end{aligned}
+$$
+
+最後はスピン接続の内積保存条件を使いました。この条件を計量両立性と呼びます。
+
+ベクトル場の括弧 $[X,Y]$ は、関数 $u$ に対して $[X,Y](u)=X(Y(u))-Y(X(u))$ と作用するベクトル場です。時空接続の [捩率](../../../幾何系/GEO/GEO13/index.md#def-geo13-torsion) は $\nabla_XY-\nabla_YX-[X,Y]$ です。ここでは一般のアフィン接続に対して曲率作用素を $\mathcal R(X,Y)Z=\nabla_X\nabla_Y Z-\nabla_Y\nabla_X Z-\nabla_{[X,Y]}Z$ と定めます。符号規約は [GEO16の曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature) と同じですが、ここではまだ Levi-Civita 接続に限定しません。
 
 <a id="prop-aqg5-geometric-identification"></a>
 
@@ -209,7 +234,13 @@ $$
 e(\mathcal R(X,Y)Z)=R(X,Y)e(Z)
 $$
 
-> が成立する。ここで $T=de+\omega\wedge e$、$R=d\omega+\omega\wedge\omega$ とする。
+> が成立する。ここで $T=de+\omega\wedge e$、$R=d\omega+\omega\wedge\omega$ とし、曲率作用素は
+
+$$
+\mathcal R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
+$$
+
+> とする。
 <!-- formal-statement-end -->
 
 証明の核心は、外微分がベクトル場の括弧を含むことです。二方向に微分する際に単なる偏微分だけを比較すると、座標基底以外ではその項を落としてしまいます。
@@ -287,7 +318,7 @@ $$
 
 一次形式の重力では四脚と接続を一旦独立に扱います。しかし捩率零という条件を課せば、非退化四脚から接続を復元できます。座標で大量の連立方程式を解く代わりに、四脚の基底で係数を取りましょう。
 
-$C^a{}_{bc}:=de^a(e_b,e_c)$ と定めます。外微分は2形式なので $C^a{}_{bc}=-C^a{}_{cb}$ で、
+$C^a{}_{bc}:=de^a(e_b,e_c)$ と定めます。これは外微分の2形式を逆四脚の基底対で評価した係数であり、座標微分の添字とは区別します。外微分は2形式なので $C^a{}_{bc}=-C^a{}_{cb}$ で、
 
 $$
 de^a=\frac12 C^a{}_{bc}e^b\wedge e^c .
@@ -314,7 +345,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$T^a(e_b,e_c)$ を求めると
+[四脚の捩率2形式の定義](#def-aqg5-torsion-form) と1形式同士の外積の評価式により、$T^a(e_b,e_c)$ を求めると
 
 $$
 T^a(e_b,e_c)=C^a{}_{bc}+\omega^a{}_c(e_b)-\omega^a{}_b(e_c).
