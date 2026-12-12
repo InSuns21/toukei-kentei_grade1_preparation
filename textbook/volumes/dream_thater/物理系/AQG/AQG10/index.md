@@ -61,7 +61,7 @@ $$
 q=\operatorname{diag}(u^2,u^2\sin^2\vartheta).
 $$
 
-$0<\vartheta<\pi$ では正定値で、基準を単位球面の面積要素 $b=\sin\vartheta$ とします。行列式は $u^4\sin^2\vartheta$、平方根は $u^2\sin\vartheta$ です。定義に代入すると $\rho=u>0$、$h=\operatorname{diag}(1,\sin^2\vartheta)$。$\det h=\sin^2\vartheta=b^2$ であり、面積は $\rho^2\epsilon_0=u^2\sin\vartheta\,d\vartheta d\varphi$ です。極では別の角度座標を使えば同じ面積要素になります。
+**定義の確認**：$0<\vartheta<\pi$ では正定値で、基準を単位球面の面積要素 $b=\sin\vartheta$ とします。行列式は $u^4\sin^2\vartheta$、平方根は $u^2\sin\vartheta$ です。定義に代入すると $\rho=u>0$、$h=\operatorname{diag}(1,\sin^2\vartheta)$。$\det h=\sin^2\vartheta=b^2$ であり、面積は $\rho^2\epsilon_0=u^2\sin\vartheta\,d\vartheta d\varphi$ です。極では別の角度座標を使えば同じ面積要素になります。
 <!-- definition-example-end -->
 
 ## 2. 面積半径密度の微分方程式
@@ -172,7 +172,7 @@ $$
 <!-- definition-example-start: def-aqg10-clock -->
 ### 例：先端を除いた平坦光円錐の時計
 
-第1節の $\rho=u$ で $0<u_0=\epsilon R<u_1=R$、$R>0$、$0<\epsilon<1$ とします。$\rho>0$、$p_0=1>0$ であるから定義を適用でき、$U=(1-\epsilon)R$ です。例えば $\tilde u=3u+5$ なら $\rho=(\tilde u-5)/3$、$\tilde p_0=1/3$、$\tilde u_1-\tilde u_0=3(1-\epsilon)R$ なので同じ読みを得ます。
+**定義の確認**：第1節の $\rho=u$ で $0<u_0=\epsilon R<u_1=R$、$R>0$、$0<\epsilon<1$ とします。$\rho>0$、$p_0=1>0$ であるから定義を適用でき、$U=(1-\epsilon)R$ です。例えば $\tilde u=3u+5$ なら $\rho=(\tilde u-5)/3$、$\tilde p_0=1/3$、$\tilde u_1-\tilde u_0=3(1-\epsilon)R$ なので同じ読みを得ます。
 <!-- definition-example-end -->
 
 ここから真空で、面積半径密度が区間全体で厳密に増える場合を考えます。終点の値を $R(y)=\rho(u_1,y)>0$ とし、始点が $\rho(u_0,y)=\epsilon R(y)$ となるように切断点を選びます。$0<\epsilon<1$ は全光線で共通とします。
