@@ -1,0 +1,41 @@
+chapter: RHP30
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP29, RHP6, RHP4, RHP25]
+forward_references: []
+concepts:
+  - id: rh-proof-study.embedding-sparse-set
+    name: "埋め込みの疎集合"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.cyclotomic-cm-embeddings]
+  - id: rh-proof-study.integer-scales
+    name: "整数尺度の構成"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.auxiliary-modulus-splitting]
+  - id: rh-proof-study.sphere-avoidance
+    name: "球面からの合同回避集合"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.prime-pair
+    name: "類群による素数対の選択"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.host-degree
+    name: "Host fieldの次数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.cm-field]
+  - id: rh-proof-study.window-rescale
+    name: "Selmer窓の尺度移行"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.window-cost]
+  - id: rh-proof-study.node-congruence
+    name: "共通刻みの節点の合同調整"
+    kind: proposition
+    introduction: formal
+    requires: []

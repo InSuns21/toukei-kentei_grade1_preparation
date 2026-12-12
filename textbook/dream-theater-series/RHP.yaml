@@ -123,7 +123,7 @@ chapters:
     title: "整数ホモロジーとK理論の指数評価"
   - id: RHP30
     path: textbook/volumes/dream_thater/代数系/RHP/RHP30
-    status: planned
+    status: completed
     title: "体・素数・重み・節点の選択"
   - id: RHP31
     path: textbook/volumes/dream_thater/代数系/RHP/RHP31
