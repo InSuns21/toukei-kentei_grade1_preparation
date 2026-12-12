@@ -27,9 +27,9 @@ $H$ は内部計量ではなく、互いに補集合である添字対を記録�
 > **定義（四次元BF場の単純性制約）**
 > 四次元実余接空間上の六つの実2形式を $(01,02,03,23,31,12)$ の順に $B_I$ とする。相補対行列と平均4形式を
 
-$
+$$
 H=\begin{pmatrix}0&I_3\\I_3&0\end{pmatrix},\qquad W=\frac16\sum_{I,J}H_{IJ}B_I\wedge B_J
-$
+$$
 
 > とする。単純性制約は
 
@@ -240,9 +240,9 @@ $$
 > **命題（重力セクターにおけるPalatini作用との対応）**
 > [Lorentz型Plebański作用](#def-aqg8-plebanski-action)で、滑らかな正向き非退化四脚 $e$ に対し
 
-$
+$$
 B_{ab}(e)=\frac1{2\kappa}\epsilon_{cdab}e^c\wedge e^d
-$
+$$
 
 > と選ぶ。ここで $\epsilon_{0123}=1$ の完全交代記号を用いる。すると任意の許容される $\phi$ と $A$ に対し
 
