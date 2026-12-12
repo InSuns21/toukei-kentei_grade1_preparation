@@ -1,0 +1,35 @@
+chapter: AQG8
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG7, AQG6]
+concepts:
+  - id: aqg.bf-simplicity-constraint
+    name: 四次元BF場の単純性制約
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（四次元BF場の単純性制約）]
+    requires: [aqg.lorentz-bf-action, aqg.nondegenerate-tetrad]
+  - id: aqg.simplicity-tetrad-sectors
+    name: 非退化単純性制約の四脚セクター
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（非退化単純性制約の四脚セクター）]
+    requires: [aqg.bf-simplicity-constraint, aqg.nondegenerate-tetrad]
+  - id: aqg.plebanski-action
+    name: Lorentz型Plebański作用
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Lorentz型Plebański作用）]
+    requires: [aqg.bf-simplicity-constraint, aqg.lorentz-bf-action]
+  - id: aqg.plebanski-independent-variation
+    name: Plebański作用の独立変分方程式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Plebański作用の独立変分方程式）]
+    requires: [aqg.plebanski-action, aqg.bf-independent-variation]
+  - id: aqg.plebanski-palatini-equivalence
+    name: 重力セクターにおけるPalatini作用との対応
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（重力セクターにおけるPalatini作用との対応）]
+    requires: [aqg.simplicity-tetrad-sectors, aqg.plebanski-independent-variation, aqg.tetrad-palatini-action, aqg.palatini-vacuum-equivalence]
