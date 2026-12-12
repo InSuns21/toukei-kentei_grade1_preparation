@@ -6,3 +6,4 @@
 3. [HM1-03 連接層の有界導来圏、Extと楕円曲線上の例](textbook/volumes/dream_thater/幾何系/HM/HM1-03/index.md)
 4. [HM1-04 次数付き演算、Koszul符号、$A_\infty$代数の定義](textbook/volumes/dream_thater/幾何系/HM/HM1-04/index.md)
 5. [HM1-05 Stasheff恒等式を低次で計算し、結合律のホモトピー的意味を確認](textbook/volumes/dream_thater/幾何系/HM/HM1-05/index.md)
+6. [HM1-06 $A_\infty$-関手、準同値、twisted complexes、分裂閉包](textbook/volumes/dream_thater/幾何系/HM/HM1-06/index.md)

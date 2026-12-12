@@ -1,0 +1,65 @@
+chapter: HM1-06
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-05]
+concepts:
+  - id: hms.ainfty-category
+    name: A∞圏
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-algebra, hms.suspended-stasheff-identities]
+  - id: hms.ainfty-strict-unit
+    name: 厳密単位元
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-category]
+  - id: hms.ainfty-cohomology-category
+    name: A∞圏のコホモロジー圏
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-strict-unit, hms.ainfty-cohomology-product, category.cochain-cohomology]
+  - id: hms.ainfty-functor
+    name: A∞関手
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-category, hms.ainfty-strict-unit]
+  - id: hms.ainfty-induced-functor
+    name: A∞関手の誘導関手
+    kind: theorem
+    introduction: formal
+    requires: [hms.ainfty-functor, hms.ainfty-cohomology-category]
+  - id: hms.ainfty-quasi-equivalence
+    name: A∞関手の準同値
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-induced-functor, category.quasi-isomorphism, category.essentially-surjective-functor]
+  - id: hms.ainfty-additive-enlargement
+    name: シフトと有限直和の拡張
+    kind: theorem
+    introduction: formal
+    requires: [hms.ainfty-category, hms.ainfty-strict-unit, category.koszul-tensor-map, category.cochain-shift]
+  - id: hms.twisted-complex
+    name: twisted complex
+    kind: definition
+    introduction: formal
+    requires: [hms.ainfty-additive-enlargement]
+  - id: hms.twisted-complex-category
+    name: twisted complexes のA∞圏
+    kind: theorem
+    introduction: formal
+    requires: [hms.twisted-complex, hms.ainfty-category]
+  - id: hms.idempotent-splitting
+    name: 冪等射とその分裂
+    kind: definition
+    introduction: formal
+    requires: [category.isomorphism]
+  - id: hms.split-closure
+    name: 分裂閉包
+    kind: definition
+    introduction: formal
+    requires: [hms.idempotent-splitting]
+  - id: hms.split-closure-properties
+    name: 分裂閉包の基本性質
+    kind: theorem
+    introduction: formal
+    requires: [hms.split-closure, category.fully-faithful-functor]
