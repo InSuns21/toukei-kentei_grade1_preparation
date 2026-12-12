@@ -18,7 +18,7 @@ $\hbar=1$ とは仮定しません。
 
 $e^0\wedge e^1\wedge e^2\wedge e^3$ が領域の向きと一致する四脚に限ります。
 
-[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad)に従って、座標基底に関する係数を $E^a{}_\mu=e^a(\partial_\mu)$ と置きます。ベクトル $X=X^\mu\partial_\mu$ に対して
+[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad)に従って、座標基底に関する係数を $e^a{}_\mu=e^a(\partial_\mu)$ と書き、その行列を $E=(E^a{}_\mu)=(e^a{}_\mu)$ と置きます。ベクトル $X=X^\mu\partial_\mu$ に対して
 
 $$
 e^a=E^a{}_\mu dx^\mu,\qquad e^a(X)=E^a{}_\mu X^\mu .
@@ -460,7 +460,18 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-四脚の行列式は2、接続は内部計量保存です。$R=0$、$\mathrm{vol}_e=2dt\wedge dx\wedge dy\wedge dz$。[四脚のPalatini作用](#def-aqg6-palatini-action)の宇宙項では24項が同符号なので積分は48です。従って $S_P=-48\Lambda/(24\kappa)=-2\Lambda/\kappa$。
+[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad)に従う係数行列は $E=\operatorname{diag}(2,1,1,1)$ で、$\det E=2>0$ です。零接続は内部計量保存で、曲率も零です。
+
+$$
+\mathrm{vol}_e=2dt\wedge dx\wedge dy\wedge dz,\qquad
+\int_U24\,\mathrm{vol}_e=48 .
+$$
+
+[四脚のPalatini作用](#def-aqg6-palatini-action)に代入すると
+
+$$
+S_P=-\frac{48\Lambda}{24\kappa}=-\frac{2\Lambda}{\kappa}.
+$$
 <!-- solution-end -->
 
 <a id="ex-aqg6-a02"></a>
@@ -500,7 +511,19 @@ $\epsilon_{ab01}e^a\wedge e^b$ と $\epsilon_{ab10}e^a\wedge e^b$ を求めよ�
 <!-- solution-start -->
 **詳細解答**
 
-最初の式では $(a,b)=(2,3),(3,2)$ のみ非零です。$(2,3,0,1)$ は偶置換、$(3,2,0,1)$ は奇置換なので $e^2\wedge e^3-e^3\wedge e^2=2e^2\wedge e^3$。後者は $0,1$ の交換で記号が反転するので $-2e^2\wedge e^3$。
+最初の式では $(a,b)=(2,3),(3,2)$ のみ非零です。$(2,3,0,1)$ は偶置換、$(3,2,0,1)$ は奇置換なので
+
+$$
+\epsilon_{ab01}e^a\wedge e^b
+=e^2\wedge e^3-e^3\wedge e^2
+=2e^2\wedge e^3 .
+$$
+
+後者は $0,1$ の交換で記号が反転するので
+
+$$
+\epsilon_{ab10}e^a\wedge e^b=-2e^2\wedge e^3 .
+$$
 <!-- solution-end -->
 
 <a id="ex-aqg6-a04"></a>
@@ -514,7 +537,16 @@ $\epsilon_{ab01}e^a\wedge e^b$ と $\epsilon_{ab10}e^a\wedge e^b$ を求めよ�
 <!-- solution-start -->
 **詳細解答**
 
-[A3の計算](#ex-aqg6-a03)から3形式は $4t\,dy\wedge dz\wedge dx=4t\,dx\wedge dy\wedge dz$。
+[A3の計算](#ex-aqg6-a03)を二つの反対称添字対に適用すると、境界項の3形式は
+
+$$
+\begin{aligned}
+\epsilon_{abcd}e^a\wedge e^b\wedge v^{cd}
+&=2e^2\wedge e^3\wedge(t\,dx)
+-2e^2\wedge e^3\wedge(-t\,dx)\\
+&=4t\,dx\wedge dy\wedge dz .
+\end{aligned}
+$$
 
 $t=1$ の面の外向きの向きは $dx\wedge dy\wedge dz$ で積分は4、$t=0$ では係数が零。
 
@@ -627,7 +659,11 @@ $L^{\mathsf T}\eta L=\eta$ なので[四脚場による計量復元](../AQG4/ind
 
 定数行列なので $\omega'=L\omega L^{-1}$、[曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform)から $R'=LRL^{-1}$。
 
-上付き二添字表示では $R'^{cd}=L^c{}_jL^d{}_kR^{jk}$ です。
+$L^{\mathsf T}\eta L=\eta$ から $L^{-1}\eta^{-1}=\eta^{-1}L^{\mathsf T}$ です。従って第2添字を上げた行列は $R'\eta^{-1}=L(R\eta^{-1})L^{\mathsf T}$ となり、成分では
+
+$$
+R'^{cd}=L^c{}_jL^d{}_kR^{jk}.
+$$
 
 四つの添字に $L$ が作用し、
 
@@ -636,7 +672,7 @@ $$
 =(\det L)\epsilon_{ijkl}=-\epsilon_{ijkl}.
 $$
 
-宇宙項も同じ因子を持つので、形式の作用全体は負になります。一方計量作用は変わりません。反転した四脚は向き適合条件を失い、[捩率なし接続での計量作用の復元](#prop-aqg6-reduced-action)の適用外です。
+宇宙項も同じ因子を持つので、同じ積分式を向き不適合な四脚にも形式的に適用すると、作用値は元の値の符号を反転したものになります。一方計量作用は変わりません。反転した四脚は向き適合条件を失い、[捩率なし接続での計量作用の復元](#prop-aqg6-reduced-action)の適用外です。
 <!-- solution-end -->
 
 <a id="ex-aqg6-c01"></a>
@@ -650,7 +686,9 @@ $x\in(1,2)$、$t,y,z\in(0,1)$ の標準向きの領域で $e=(x^2dt,dx,dy,dz)$ �
 <!-- solution-start -->
 **詳細解答**
 
-四脚の行列式は $x^2>0$。$K^0{}_1=K^1{}_0=1$ のみ非零の行列 $K$ を使うと、$\omega=2xKdt$ は内部計量保存です。
+係数行列は $E=\operatorname{diag}(x^2,1,1,1)$ で、閉包近傍でも $x>0$ とできるので $\det E=x^2>0$ です。
+
+まず $de^0=2x\,dx\wedge dt$ であり、他の外微分は零です。[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)の $T^0$ を消すには $\omega^0{}_1=2x\,dt$ と選べます。内部計量保存条件から $\omega^1{}_0=\omega^0{}_1$ とし、他は零とします。すなわち $K^0{}_1=K^1{}_0=1$ のみ非零の行列 $K$ を使った $\omega=2xKdt$ です。
 
 $$
 T^0=2x\,dx\wedge dt+2x\,dt\wedge dx=0,\qquad
@@ -659,7 +697,12 @@ $$
 
 残りも零なので[捩率なし接続の存在と一意性](../AQG5/index.md#thm-aqg5-torsion-free-connection)よりこれが唯一の接続です。
 
-$d\omega=2Kdx\wedge dt$、$\omega\wedge\omega=0$。
+[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)に代入すると
+
+$$
+d\omega=2Kdx\wedge dt,\qquad
+\omega\wedge\omega=4x^2K^2dt\wedge dt=0 .
+$$
 
 上付き二添字では $R^{01}=2dx\wedge dt=-2x^{-2}e^0\wedge e^1$、$R^{10}=-R^{01}$。
 
