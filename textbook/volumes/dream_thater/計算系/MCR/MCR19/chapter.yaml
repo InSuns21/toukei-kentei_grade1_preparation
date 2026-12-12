@@ -1,0 +1,28 @@
+id: MCR19
+title: "鍵導出・エントロピー源"
+volume: foundations
+status: supplementary
+prerequisites: [MCR3, MCR7, MCR14, MCR16, MCR18]
+official_scope: []
+learning_objectives:
+  - 観測情報込みの最小エントロピーと公開種付き変換の限界を導出できる
+  - 観測情報付き乱数抽出界を導出し抽出長を評価できる
+  - 抽出とPRFの合成により用途別鍵の識別界を証明できる
+  - HMACとHKDFの入力長・反復・用途分離を計算し抽出と拡張の仮定を区別できる
+  - パスワード専用方式と高エントロピー鍵材料のKDFを区別できる
+definitions:
+  - { id: MCR19-DEF-01, name: "平均条件付き最小エントロピー" }
+  - { id: MCR19-DEF-02, name: "抽出・拡張型鍵導出" }
+  - { id: MCR19-DEF-03, name: "HMAC" }
+  - { id: MCR19-DEF-04, name: "HKDF" }
+theorems:
+  - { id: MCR19-THM-01, name: "公開種付き決定的変換のエントロピー上界" }
+  - { id: MCR19-THM-02, name: "観測情報付き乱数抽出界" }
+  - { id: MCR19-THM-03, name: "抽出とPRFによる用途別鍵の識別界" }
+  - { id: MCR19-THM-04, name: "固定長infoにおけるHKDF拡張の理想モデル" }
+canonical_examples: [部分観測と推測確率, 抽出誤差, HMAC入力長, HKDFブロック計算, 用途情報と出力長]
+problem_patterns: [MCR19-A01, MCR19-A02, MCR19-A03, MCR19-A04, MCR19-B01, MCR19-B02, MCR19-B03, MCR19-B04, MCR19-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
