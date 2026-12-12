@@ -51,7 +51,7 @@ $$
 \eta\omega(X)=dx(X)\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
 $$
 
-残りの成分は零です。後者が反対称なので内積保存条件を満たします。係数は定数で滑らかです。従ってこれはスピン接続です。例えば $v=(1,0,0,0)^{\mathsf T}$ を一定に保つと $Dv=(0,dx,0,0)^{\mathsf T}$ となり、一定成分でも共変微分は零とは限りません。
+残りの成分は零です。後者が反対称なので内積保存条件を満たします。係数は定数で滑らかです。**定義の確認**：非退化四脚は恒等行列であり、接続係数は滑らかで内積保存条件も満たすので、これはスピン接続です。例えば $v=(1,0,0,0)^{\mathsf T}$ を一定に保つと $Dv=(0,dx,0,0)^{\mathsf T}$ となり、一定成分でも共変微分は零とは限りません。
 <!-- definition-example-end -->
 
 ### 変換する接続、共変に変換する微分
@@ -69,7 +69,21 @@ $$
 \omega'=\Lambda\omega\Lambda^{-1}-d\Lambda\,\Lambda^{-1}.
 $$
 
-これは [局所ゲージポテンシャルの変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform) で右作用の変換行列を $\Lambda^{-1}$ と置いたものです。実際、$d(\Lambda^{-1})=-\Lambda^{-1}d\Lambda\Lambda^{-1}$ なので微分項の符号が負になります。第1項はLorentz行列による共役なので内積保存条件を満たし、第2項も $d(\Lambda^{\mathsf T}\eta\Lambda)=0$ に左右から逆行列を掛ければ同条件を満たします。
+これは [局所ゲージポテンシャルの変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform) で右作用の変換行列を $\Lambda^{-1}$ と置いたものです。実際、$d(\Lambda^{-1})=-\Lambda^{-1}d\Lambda\Lambda^{-1}$ なので微分項の符号が負になります。第1項 $A=\Lambda\omega\Lambda^{-1}$ は
+
+$$
+A^{\mathsf T}\eta+\eta A
+=(\Lambda^{-1})^{\mathsf T}(\omega^{\mathsf T}\eta+\eta\omega)\Lambda^{-1}=0
+$$
+
+です（行列値1形式の転置は成分ごとに取ります）。第2項について $B=d\Lambda\,\Lambda^{-1}$ と置けば
+
+$$
+B^{\mathsf T}\eta+\eta B
+=(\Lambda^{-1})^{\mathsf T}d(\Lambda^{\mathsf T}\eta\Lambda)\Lambda^{-1}=0 .
+$$
+
+よって $\omega'=A-B$ も内積保存条件を満たします。
 
 例えば $\omega=0$ から位置依存のブースト $\Lambda=\exp(\theta K)$（滑らかな実関数 $\theta$）に移ると $\omega'=-K\,d\theta$ です。接続係数が非零になっても、それだけで時空に曲率が生じたとはいえません。
 
@@ -120,7 +134,7 @@ T^0=dx\wedge dx=0,\quad
 T^1=dx\wedge dt,\quad T^2=T^3=0 .
 $$
 
-$T^1(\partial_x,\partial_t)=1$ なので捩率は非零です。一方 $d\omega=0$、$\omega\wedge\omega=K^2dx\wedge dx=0$ なので $R=0$。曲率零と捩率零は異なる条件です。
+$T^1(\partial_x,\partial_t)=1$ なので捩率は非零です。一方 $d\omega=0$、$\omega\wedge\omega=K^2dx\wedge dx=0$ なので $R=0$。曲率零と捩率零は異なる条件です。**定義の確認**：滑らかな非退化四脚と滑らかなスピン接続から定義式で各2形式を計算し、少なくとも一つが非零であるため、捩率なしの条件は満たしません。
 <!-- definition-example-end -->
 
 ### なぜこれは時空の接続の捩率なのか
@@ -141,7 +155,13 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（四脚形式と時空接続の対応）**
-> 開集合 $U$ 上の滑らかな非退化四脚 $e$ とスピン接続 $\omega$ から上記の時空接続 $\nabla$ を構成する。任意の滑らかなベクトル場 $X,Y,Z$ に対し
+> 四次元多様体の開集合 $U$ 上の滑らかな非退化四脚 $e$ とスピン接続 $\omega$ に対し、接続 $\nabla$ は次式で定義する。
+
+$$
+\nabla_XY=e^{-1}(X(e(Y))+\omega(X)e(Y)).
+$$
+
+> 任意の滑らかなベクトル場 $X,Y,Z$ に対し
 
 $$
 e(\nabla_XY-\nabla_YX-[X,Y])=T(X,Y),
@@ -159,7 +179,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-1形式 $\beta$ の外微分は $d\beta(X,Y)=X(\beta(Y))-Y(\beta(X))-\beta([X,Y])$ です。$\beta=e^a$ に適用し、接続の定義を使えば
+1形式 $\beta$ に対する [外微分の座標に依らない表示](../../../幾何系/GEO/GEO7/index.md#thm-geo7-exterior-invariant-formula) は $d\beta(X,Y)=X(\beta(Y))-Y(\beta(X))-\beta([X,Y])$ です。$\beta=e^a$ に適用し、接続の定義を使えば
 
 $$
 \begin{aligned}
@@ -297,7 +317,7 @@ $$
 なので $\Gamma_{abc}-\Gamma_{acb}=C_{abc}$。これは全ての基底対 $(e_b,e_c)$ で捩率が零であることを意味し、2形式なので任意のベクトル対でも零です。逆四脚は滑らかであるため $C$ と $\Gamma$ も滑らかです。よって構成された接続は全条件を満たします。
 <!-- proof-end -->
 
-この接続は、[四脚形式と時空接続の対応](#prop-aqg5-geometric-identification) により計量両立かつ捩率なしの時空接続を与えます。これが計量 $g$ の Levi-Civita 接続（計量両立かつ捩率なしの接続）を四脚で表したものです。
+この接続は、[四脚形式と時空接続の対応](#prop-aqg5-geometric-identification) により計量両立かつ捩率なしの時空接続を与えます。[Lorentz計量のLevi-Civita接続の存在と一意性](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita) を $g$ に適用すると、この接続が計量 $g$ の Levi-Civita 接続を四脚で表したものと分かります。
 
 ### 例：静的な時計係数
 
@@ -348,7 +368,7 @@ $$
 > 特に $T=0$ なら $R^a{}_b\wedge e^b=0$ がすべての $a$ について成立する。
 <!-- formal-statement-end -->
 
-証明の見取り図：外微分の積の法則における1形式の負符号が、混合項を相殺します。
+証明の見取り図：[外微分の次数付き Leibniz 則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz) における1形式の負符号が、混合項を相殺します。
 
 <!-- proof-start -->
 ### 証明
@@ -494,7 +514,7 @@ $$
 (DT)^0=0,\qquad (DT)^1=dx\wedge dy\wedge dt .
 $$
 
-A2の計算と同じく $R^0{}_1=R^1{}_0=dx\wedge dy$。従って $(R\wedge e)^0=dx\wedge dy\wedge dx=0$、$(R\wedge e)^1=dx\wedge dy\wedge dt$。残りの二成分はともに零であり、[第1 Bianchi 恒等式](#prop-aqg5-first-bianchi) が一致します。
+[A2の計算](#ex-aqg5-a02) と同じく $R^0{}_1=R^1{}_0=dx\wedge dy$。従って $(R\wedge e)^0=dx\wedge dy\wedge dx=0$、$(R\wedge e)^1=dx\wedge dy\wedge dt$。残りの二成分はともに零であり、[第1 Bianchi 恒等式](#prop-aqg5-first-bianchi) が一致します。
 <!-- solution-end -->
 
 <a id="ex-aqg5-b04"></a>
