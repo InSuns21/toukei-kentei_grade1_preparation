@@ -1,0 +1,53 @@
+chapter: MCR22
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR21, MCR4, NT1, NT2, CPLX1, F0-00P2A, F0-00P3]
+forward_references: [transcendence.algebraic-integer, number-theory.number-field]
+concepts:
+  - id: cryptography.integer-factorization-problem
+    name: "整数因数分解問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（整数因数分解問題）"]
+  - id: cryptography.trial-division-bound
+    name: "試し割りの探索範囲"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（試し割りの探索範囲）"]
+    requires: [cryptography.integer-factorization-problem, theoretical-computer-science.input-length]
+  - id: cryptography.rho-factor-detection
+    name: "ρ法の因数検出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ρ法の因数検出）"]
+    requires: [cryptography.integer-factorization-problem, number-theory.congruence]
+  - id: cryptography.random-map-collision-time
+    name: "理想ランダム写像の初回衝突時間"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（理想ランダム写像の初回衝突時間）"]
+    requires: [prob.expectation, cryptography.rho-factor-detection]
+  - id: cryptography.congruent-squares-factorization
+    name: "平方合同からの因数抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平方合同からの因数抽出）"]
+    requires: [cryptography.integer-factorization-problem, number-theory.congruence]
+  - id: cryptography.rsa-inversion-assumption
+    name: "RSA逆算問題とRSA仮定"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（RSA逆算問題とRSA仮定）"]
+    requires: [number-theory.unit-group, cryptography.negligible-function]
+  - id: cryptography.factoring-implies-rsa-inversion
+    name: "因数分解によるRSA逆算"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（因数分解によるRSA逆算）"]
+    requires: [cryptography.rsa-inversion-assumption, cryptography.integer-factorization-problem, number-theory.euler-theorem, number-theory.totient-product, cryptography.extended-euclid-coefficients, cryptography.binary-modular-exponentiation]
+  - id: cryptography.semiprime-totient-recovery
+    name: "二素数積のφ値からの因数復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二素数積のφ値からの因数復元）"]
+    requires: [number-theory.totient-product, cryptography.integer-factorization-problem]
