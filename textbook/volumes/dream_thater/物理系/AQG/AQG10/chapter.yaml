@@ -1,0 +1,28 @@
+id: AQG10
+title: "膨張・せん断と重力時計"
+volume: foundations
+status: supplementary
+prerequisites: [AQG9, GR34, GR35]
+official_scope: []
+learning_objectives:
+  - 光的切断面の面積と形状を分解する
+  - 膨張とせん断から面積半径密度の発展式を導く
+  - アフィン変換に不変な重力時計を構成する
+  - 増加する面積座標で時計積分とせん断による遅延を導く
+  - 平均時計による面積上限と集束・転回の違いを説明する
+definitions:
+  - { id: AQG10-DEF-01, name: 光的切断面の面積・形状分解 }
+  - { id: AQG10-DEF-02, name: 光的境界の重力時計 }
+theorems:
+  - { id: AQG10-PROP-01, name: 光的面積半径密度の発展式 }
+  - { id: AQG10-THM-01, name: 真空でのせん断と時計の積分表示 }
+  - { id: AQG10-PROP-02, name: 平均重力時計と面積の下界 }
+canonical_examples:
+  - 平坦光円錐の面積と時計
+  - 対角形状計量による時計の遅延
+  - 面積座標の転回と入射光線の集束
+problem_patterns: [AQG10-AREA, AQG10-SHEAR, AQG10-AFFINE, AQG10-VACUUM, AQG10-SHAPE, AQG10-TURN, AQG10-FOCUS, AQG10-SIGN, AQG10-CLOCK-BOUND]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

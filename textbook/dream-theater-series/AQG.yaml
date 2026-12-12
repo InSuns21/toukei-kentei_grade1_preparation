@@ -42,7 +42,7 @@ chapters:
     title: "光的超曲面の退化計量"
   - id: AQG10
     path: textbook/volumes/dream_thater/物理系/AQG/AQG10
-    status: planned
+    status: completed
     title: "膨張・せん断と重力時計"
   - id: AQG11
     path: textbook/volumes/dream_thater/物理系/AQG/AQG11
