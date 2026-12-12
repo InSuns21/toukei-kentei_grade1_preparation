@@ -98,6 +98,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp30-sparse -->
+**定義の確認**
+
 $q_1=7,\ kt=2,\ \ell_0=3$ の模型では $T=\{1,2\}$ は疎である。唯一の素数は2、唯一の指数対は $(1,2)$ である。$\sigma=1$ なら比は1,2であり $\pm4$ を含まず、$\sigma=2$ なら比は4,1であり $\pm2$ を含まない。一方 $\{1,2,4\}$ は $\sigma=1,\tau=2,\rho=4$ で条件を破る。
 <!-- definition-example-end -->
 
@@ -170,9 +172,9 @@ $$
 
 可読版の [AdmissibleData.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Data/AdmissibleData.lean) では長い次数を $a=xb$、節点間の差を $\Delta=2r^8$ とし、非負整数 $j$ に対する liftWeight を
 
-$
+$$
 \kappa_j(\sigma)=\kappa_\sigma+(2j+1)r^8
-$
+$$
 
 と定める。
 
@@ -209,9 +211,9 @@ $F=q_0d,\ A=n+7,\ j=2(s+6)$ とすると $F^j=q_2^2\le W^n$。$L_b=\log b$ と�
 >
 > このうち異なる二つ $p_i,p_j$ と整数環の元 $\alpha$ が存在して
 
-$
+$$
 \alpha\bar\alpha=p_i p_j
-$
+$$
 
 > となる。
 <!-- formal-statement-end -->
@@ -291,11 +293,11 @@ stage1, stage2 では悪い候補の割合を $Y_0^{-\epsilon}$ 以下に抑え�
 
 stage1 では $\chi=\xi(\cdot/q)$、stage2 では $\chi=\xi(\cdot/q)^a(\cdot/d)$ ($a=0,1$) を扱い、$Y_0\le y\le Y_0^J$ の全域で
 
-$
+$$
 G_\chi^*(y)=\sum_{n\le y}\Lambda(n)\chi(n)(y/n-1)
 +y\frac{L'(1,\chi)}{L(1,\chi)},\qquad
 |G_\chi^*(y)|\le y^{1/2+\epsilon}
-$
+$$
 
 を保証する。
 
@@ -527,9 +529,9 @@ $j$ を足すと、$\ell$ が悪い集合に入る $g$ の個数は高々 $1+2r^
 
 先に一つ $g_1$ を選ぶと衝突する候補の数は
 
-$
+$$
 (3r+1)(1+2r^2(X^{3/4}+1))<X^{9/10}
-$
+$$
 
 となる。最後は $r$ が $x$ の多項式程度で、$X^{3/20}$ はその任意の冪より速く増えるからである。従って衝突しない $g_0$ が選べる。
 
@@ -578,18 +580,18 @@ $$
 >
 > 有限非空集合 $\Phi$、整数 $w\ge2$、法 $w$ の単元 $c_\rho$ が
 
-$
+$$
 \sum_{\rho\in\Phi}c_\rho\equiv0\pmod w
-$
+$$
 
 > を満たすとする。整数 $B_\rho$ と正の偶整数 $h_0$、指定点 $\rho_*\in\Phi$ を取る。
 >
 > ある整数 $0\le u<w$ を選び $B_{\rho_*}$ だけを $u$ 増加させると、全正整数 $j$ で
 
-$
+$$
 v_{\rho,j}=B_\rho+(j-1/2)h_0\in\mathbb Z,\qquad
 \sum_{\rho\in\Phi}c_\rho v_{\rho,j}\equiv0\pmod w
-$
+$$
 
 > となる。
 <!-- formal-statement-end -->
