@@ -22,7 +22,7 @@ chapters:
     title: "四脚場と局所Lorentz対称性"
   - id: AQG5
     path: textbook/volumes/dream_thater/物理系/AQG/AQG5
-    status: planned
+    status: completed
     title: "スピン接続・曲率・捩率"
   - id: AQG6
     path: textbook/volumes/dream_thater/物理系/AQG/AQG6

@@ -1,0 +1,41 @@
+chapter: AQG5
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG4, GBG11, GR6]
+concepts:
+  - id: aqg.tetrad-spin-connection
+    name: 四脚表示のスピン接続
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（四脚表示のスピン接続）]
+    requires: [aqg.nondegenerate-tetrad, aqg.infinitesimal-lorentz-freedom, gauge.associated-local-formula]
+  - id: aqg.tetrad-torsion-form
+    name: 四脚の捩率2形式
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（四脚の捩率2形式）]
+    requires: [aqg.tetrad-spin-connection, aqg.nondegenerate-tetrad]
+  - id: aqg.tetrad-connection-identification
+    name: 四脚形式と時空接続の対応
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（四脚形式と時空接続の対応）]
+    requires: [aqg.tetrad-torsion-form, gauge.local-curvature-structure-equation, geometry.riemann-curvature-operator]
+  - id: aqg.torsion-lorentz-covariance
+    name: 捩率の局所Lorentz共変性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（捩率の局所Lorentz共変性）]
+    requires: [aqg.tetrad-torsion-form, aqg.local-lorentz-transformation, gauge.local-potential-transformation]
+  - id: aqg.torsion-free-spin-connection
+    name: 非退化四脚の捩率なしスピン接続の存在と一意性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（非退化四脚の捩率なしスピン接続の存在と一意性）]
+    requires: [aqg.tetrad-torsion-form, aqg.tetrad-connection-identification]
+  - id: aqg.tetrad-first-bianchi
+    name: 四脚の第1 Bianchi 恒等式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（四脚の第1 Bianchi 恒等式）]
+    requires: [aqg.tetrad-torsion-form, gauge.local-curvature-structure-equation, geometry.exterior-derivative-graded-leibniz]

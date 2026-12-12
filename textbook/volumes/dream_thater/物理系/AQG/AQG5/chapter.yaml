@@ -1,0 +1,39 @@
+id: AQG5
+title: "スピン接続・曲率・捩率"
+volume: foundations
+status: supplementary
+prerequisites: [AQG4, GBG11, GR6]
+official_scope: []
+learning_objectives:
+  - 内部計量を保存するスピン接続を定義し局所Lorentz変換則を導く
+  - Cartan構造方程式から曲率と捩率を区別して計算する
+  - 四脚形式と時空接続の曲率・捩率との対応を導く
+  - 非退化四脚の捩率なしスピン接続を係数公式から一意に復元する
+  - 第1 Bianchi 恒等式を導出し第2恒等式と区別する
+definitions:
+  - { id: AQG5-DEF-01, name: 四脚表示のスピン接続 }
+  - { id: AQG5-DEF-02, name: 四脚の捩率2形式 }
+theorems:
+  - { id: AQG5-PROP-01, name: 四脚形式と時空接続の対応 }
+  - { id: AQG5-PROP-02, name: 捩率の局所Lorentz共変性 }
+  - { id: AQG5-THM-01, name: 非退化四脚の捩率なしスピン接続の存在と一意性 }
+  - { id: AQG5-PROP-03, name: 四脚の第1 Bianchi 恒等式 }
+canonical_examples:
+  - ブースト方向の計量両立接続
+  - 曲率零かつ捩率非零の接続
+  - 静的時計係数による捩率なし接続と曲率
+  - 退化四脚による接続の非一意性
+problem_patterns:
+  - AQG5-LOWER-INDEX
+  - AQG5-CURVATURE
+  - AQG5-TORSION
+  - AQG5-LOCAL-BOOST
+  - AQG5-NONCOMMUTATIVE
+  - AQG5-POLAR
+  - AQG5-BIANCHI
+  - AQG5-COEFFICIENT
+  - AQG5-SAME-METRIC
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 2 }
