@@ -99,7 +99,7 @@ chapters:
     title: "離散対数の計算量"
   - id: MCR24
     path: textbook/volumes/dream_thater/計算系/MCR/MCR24
-    status: planned
+    status: completed
     title: "Diffie–Hellman鍵共有"
   - id: MCR25
     path: textbook/volumes/dream_thater/計算系/MCR/MCR25

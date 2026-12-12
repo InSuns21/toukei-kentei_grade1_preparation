@@ -1,0 +1,42 @@
+chapter: MCR24
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR23, MCR4, MCR21]
+forward_references: []
+concepts:
+  - id: cryptography.diffie-hellman-key-agreement
+    name: "Diffie–Hellman鍵共有"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Diffie–Hellman鍵共有）"]
+    requires: [algebra.cyclic-group, algebra.element-order]
+  - id: cryptography.diffie-hellman-correctness
+    name: "Diffie–Hellman鍵共有の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Diffie–Hellman鍵共有の正当性）"]
+    requires: [cryptography.diffie-hellman-key-agreement]
+  - id: cryptography.computational-diffie-hellman
+    name: "計算Diffie–Hellman問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（計算Diffie–Hellman問題）"]
+    requires: [cryptography.discrete-logarithm-problem]
+  - id: cryptography.decisional-diffie-hellman
+    name: "判定Diffie–Hellman問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（判定Diffie–Hellman問題）"]
+    requires: [cryptography.computational-diffie-hellman, cryptography.distinguishing-advantage]
+  - id: cryptography.diffie-hellman-reductions
+    name: "DLP・CDH・DDHの帰着"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（DLP・CDH・DDHの帰着）"]
+    requires: [cryptography.discrete-logarithm-problem, cryptography.computational-diffie-hellman, cryptography.decisional-diffie-hellman, cryptography.negligible-function]
+  - id: cryptography.diffie-hellman-passive-security
+    name: "DDH仮定の下での受動的共有値の識別不可能性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（DDH仮定の下での受動的共有値の識別不可能性）"]
+    requires: [cryptography.diffie-hellman-key-agreement, cryptography.decisional-diffie-hellman, cryptography.computational-indistinguishability]
