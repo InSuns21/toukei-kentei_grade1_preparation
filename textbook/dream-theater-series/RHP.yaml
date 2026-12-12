@@ -127,7 +127,7 @@ chapters:
     title: "体・素数・重み・節点の選択"
   - id: RHP31
     path: textbook/volumes/dream_thater/代数系/RHP/RHP31
-    status: planned
+    status: completed
     title: "七つの会計条件とTheorem A"
   - id: RHP32
     path: textbook/volumes/dream_thater/代数系/RHP/RHP32

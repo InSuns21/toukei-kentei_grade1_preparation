@@ -31,3 +31,4 @@
 28. [RHP28 H²の位数・生成元数・指数](textbook/volumes/dream_thater/代数系/RHP/RHP28/index.md)
 29. [RHP29 整数ホモロジーとK理論の指数評価](textbook/volumes/dream_thater/代数系/RHP/RHP29/index.md)
 30. [RHP30 体・素数・重み・節点の選択](textbook/volumes/dream_thater/代数系/RHP/RHP30/index.md)
+31. [RHP31 七つの会計条件とTheorem A](textbook/volumes/dream_thater/代数系/RHP/RHP31/index.md)
