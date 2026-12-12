@@ -1,0 +1,24 @@
+id: TOP4D8
+title: "浸入円板・交叉数・自己交叉・Whitney diskの障害"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D7, MORS14]
+official_scope: []
+learning_objectives:
+  - 境界付き浸入円板の微分と境界条件および横断的二重点を具体例で確認できる
+  - 二つの枝の接基底から自己交点符号と代数的自己交点数を計算できる
+  - 逆符号の二重点対の原像を結ぶ弧から Whitney 円を構成できる
+  - 円板の充填と適合標構および幾何的非交叉を区別できる
+  - 4次元での一般位置の次元計算と円板内部の横断交叉を説明できる
+definitions:
+  - { id: TOP4D8-DEF-01, name: "境界付き浸入円板" }
+  - { id: TOP4D8-DEF-02, name: "浸入円板の自己交点符号と代数的自己交点数" }
+  - { id: TOP4D8-DEF-03, name: "自己交点対の Whitney 円" }
+theorems:
+  - { id: TOP4D8-PROP-01, name: "4次元の Whitney 円板の次元障害" }
+canonical_examples: [多項式による浸入円板, 逆符号の二重点対, 第三の曲面との横断交叉]
+problem_patterns: [TOP4D8-A1, TOP4D8-A2, TOP4D8-A3, TOP4D8-A4, TOP4D8-B1, TOP4D8-B2, TOP4D8-B3, TOP4D8-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
