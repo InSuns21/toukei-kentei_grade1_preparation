@@ -2,7 +2,7 @@ chapter: MCR22
 scope: dream-theater
 coverage: complete
 prerequisites: [MCR21, MCR4, NT1, NT2, CPLX1, F0-00P2A, F0-00P3]
-forward_references: []
+forward_references: [transcendence.algebraic-integer, number-theory.number-field]
 concepts:
   - id: cryptography.integer-factorization-problem
     name: "整数因数分解問題"
