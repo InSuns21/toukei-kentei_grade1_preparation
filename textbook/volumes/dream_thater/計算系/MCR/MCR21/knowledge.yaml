@@ -1,0 +1,42 @@
+chapter: MCR21
+scope: dream-theater
+coverage: complete
+prerequisites: [NT1, NT2, NT8, CPLX1]
+forward_references: []
+concepts:
+  - id: cryptography.binary-modular-exponentiation
+    name: "二進法による剰余累乗"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二進法による剰余累乗）"]
+    requires: [number-theory.congruence, theoretical-computer-science.input-length]
+  - id: cryptography.extended-euclid-coefficients
+    name: "拡張Euclid法の係数更新"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（拡張Euclid法の係数更新）"]
+    requires: [algebra.euclidean-algorithm-bezout, number-theory.modular-inverse-criterion]
+  - id: cryptography.miller-rabin-test
+    name: "Miller–Rabin検査"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Miller–Rabin検査）"]
+    requires: [cryptography.binary-modular-exponentiation, number-theory.fermat-little-theorem]
+  - id: cryptography.miller-rabin-prime-completeness
+    name: "素数の完全受理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（素数の完全受理）"]
+    requires: [cryptography.miller-rabin-test, number-theory.fermat-little-theorem]
+  - id: cryptography.miller-rabin-composite-bound
+    name: "Miller–Rabinの合成数誤判定界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Miller–Rabinの合成数誤判定界）"]
+    requires: [cryptography.miller-rabin-test, number-theory.constructive-crt, number-theory.primitive-root-prime-power, number-theory.linear-congruence, number-theory.totient-product]
+  - id: cryptography.repeated-prime-generation
+    name: "反復素数候補生成の停止と誤り"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（反復素数候補生成の停止と誤り）"]
+    requires: [cryptography.miller-rabin-prime-completeness, cryptography.miller-rabin-composite-bound]
