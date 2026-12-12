@@ -2,7 +2,7 @@ id: "RHP28"
 title: "H²の位数・生成元数・指数"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP24, ETO8, ANF8]
+prerequisites: [RHP24, ETO8, ANF8, ATOP4]
 official_scope: []
 learning_objectives:
   - 有限Abel p群の生成元数と指数から位数上界を証明する

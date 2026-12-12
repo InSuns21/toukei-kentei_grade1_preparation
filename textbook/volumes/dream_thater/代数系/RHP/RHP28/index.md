@@ -4,7 +4,11 @@
 
 [局所消失群の有限集合による表示](../RHP24/index.md#prop-rhp24-sha-kernel)では局所制限の核を調べた。今度は核を含む大域の二次コホモロジー群自体を上から抑える方法を学ぶ。有限群の位数を直接計算する代わりに、何個の元で生成できるかと、各元の位数がどこまで大きくなり得るかを別々に評価する。
 
-Adriazola の[固定稿 §17.4.3](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec17_twisted.tex)は、この方法を偶数次の代数的K群に適用する代替論証を提案している。以下では全虚数体（実数への体埋め込みがない数体）$L$、次数 $d=[L:\mathbb Q]$、判別式の絶対値 $D=|\Delta_L|$、素数 $p$、$p$ の上の全有限素点の集合 $S$ を用いる。奇素数なら $\mu_p\subset L$、$p=2$ なら $\mu_4\subset L$ と仮定する。ここで $\mu_m$ は代数閉包内の1の $m$ 乗根の群である。
+Adriazola の[固定稿 §17.4.3](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec17_twisted.tex)は、この方法を偶数次の代数的K群に適用する代替論証を提案している。
+
+以下では全虚数体（実数への体埋め込みがない数体）$L$、次数 $d=[L:\mathbb Q]$、判別式の絶対値 $D=|\Delta_L|$、素数 $p$、$p$ の上の全有限素点の集合 $S$ を用いる。
+
+奇素数なら $\mu_p\subset L$、$p=2$ なら $\mu_4\subset L$ と仮定する。ここで $\mu_m$ は代数閉包内の1の $m$ 乗根の群である。
 
 $G_{L,S}$ は $S$ の外で不分岐な最大Galois拡大のGalois群とする。[Tate twist](../RHP24/index.md#def-rhp24-tate-twist) の整数係数版 $\mathbb Z_p(e+1)$ は、$\mathbb Z_p$ の階数1の加群に円分指標の $(e+1)$ 乗で作用させるものとする。正整数 $e$ に対して
 
@@ -72,7 +76,9 @@ $$
 
 $R=\mathcal O_L[1/p]$ は $p$ の冪を分母に許した整数環であり、$X=\operatorname{Spec}R$ は整数環のスペクトルから $S$ を取り除いたものに当たる。$M_n=\mathbb Z/p^n(e+1)$ は整数係数の $p^n$ による還元である。対応するエタール層は [有限係数のTate twist](../../ETO/ETO5/index.md#def-eto5-tate-twist) $\mu_{p^n}^{\otimes(e+1)}$ である。
 
-比較の相手である代数的K理論は、環上の可逆行列の安定化などから得られる不変量である。正次数の群 $K_j(T)$ を得るためには、環 $T$ の一般線形群を $g\mapsto\operatorname{diag}(g,1)$ でつないだ安定群の分類空間に plus 構成（ホモロジーを保ちながら基本群の完全正規部分群を殺す操作）を施し、その $j$ 次ホモトピー群を取る。詳しい構成は [Weibel, The K-book, Chapter IV](https://sites.math.rutgers.edu/~weibel/Kbook.html) を参照する。本講ではK群そのものを構成するのではなく、偶数次の群の $p$ 部分（$p$ の冪で零になる元の部分群）とコホモロジーをつなぐ外部定理を使う。指数を評価するために環を $\mathcal O_L$ に戻せることが重要である。
+比較の相手である代数的K理論は、環上の可逆行列の安定化などから得られる不変量である。正次数の群 $K_j(T)$ を得るためには、環 $T$ の一般線形群を $g\mapsto\operatorname{diag}(g,1)$ でつないだ安定群の分類空間に plus 構成（ホモロジーを保ちながら[基本群](../../../幾何系/ATOP/ATOP4/index.md#def-atop4-fundamental-group)の完全正規部分群を殺す操作）を施し、その $j$ 次ホモトピー群を取る。
+
+詳しい構成は [Weibel, The K-book, Chapter IV](https://sites.math.rutgers.edu/~weibel/Kbook.html) を参照する。本講ではK群そのものを構成するのではなく、偶数次の群の $p$ 部分（$p$ の冪で零になる元の部分群）とコホモロジーをつなぐ外部定理を使う。指数を評価するために環を $\mathcal O_L$ に戻せることが重要である。
 
 <a id="prop-rhp28-even-k-comparison"></a>
 
@@ -99,7 +105,13 @@ $$
 
 外部入力は [Schmidt, Rings of integers of type K(pi,1), Proposition 2.3 とその証明](https://www.mathi.uni-heidelberg.de/~schmidt/papers/kpi1.pdf) である。全 $p$ 上素点を除き、奇 $p$ または全虚数体である場合に、最大 pro-$p$ 商（有限 $p$ 群の逆極限として表される商）に作用が因子化する離散 $p$ 捩れ係数に対して、大域Galoisコホモロジーとエタールコホモロジーの自然な比較を与える。
 
-$M_n$ の作用は円分指標を $(\mathbb Z/p^n)^\times$ に還元してから $(e+1)$ 乗したものである。奇 $p$ なら $\mu_p\subset L$ からその還元は1を法 $p$ で満たす。核 $1+p\mathbb Z/p^n$ は位数 $p^{n-1}$ の群である。$p=2$ なら全単元群自体の位数が $2^{n-1}$ であり、$\mu_4\subset L$ の仮定の下では $n\ge2$ で1を法4で満たす。従っていずれも作用は有限 $p$ 群を通る。円分拡大は $p$ の上以外で不分岐なので、指定した $G_{L,S}$ 上の加群である。全虚数体なので実素点の追加修正は不要である。よって全 $n\ge1$ で自然な同型
+$M_n$ の作用は円分指標を $(\mathbb Z/p^n)^\times$ に還元してから $(e+1)$ 乗したものである。
+
+奇 $p$ なら $\mu_p\subset L$ からその還元は1を法 $p$ で満たす。核 $1+p\mathbb Z/p^n$ は位数 $p^{n-1}$ の群である。
+
+$p=2$ なら全単元群自体の位数が $2^{n-1}$ であり、$\mu_4\subset L$ の仮定の下では $n\ge2$ で1を法4で満たす。
+
+従っていずれも作用は有限 $p$ 群を通る。円分拡大は $p$ の上以外で不分岐なので、指定した $G_{L,S}$ 上の加群である。全虚数体なので実素点の追加修正は不要である。よって全 $n\ge1$ で自然な同型
 
 $$
 H^j(G_{L,S},M_n)\simeq H^j_{\mathrm{et}}(X,M_n)
@@ -115,7 +127,15 @@ $$
 \to\operatorname{Pic}(X)[p]\to0.
 $$
 
-左端の有限性は単数群の有限生成性から確認できる。実際、$R^\times$ の各素点での付値の写像先は $\mathbb Z^{|S|}$、核は整数環の単数群であり、[Dirichletの単数定理](../../ANF/ANF7/index.md#thm-anf7-dirichlet-unit)によって後者は有限生成である。像も有限生成なので $R^\times$ は有限生成となり、$p$ 乗による商は有限である。右端は [Minkowskiの類群の有限性](../../ANF/ANF6/index.md#thm-anf6-minkowski-class-bound) により有限なイデアル類群の商の部分群であり有限である（次節で商の理由を説明する）。従って中間も有限。$n>1$ では $0\to M_1\to M_n\to M_{n-1}\to0$ を用いる。左の写像は $p^{n-1}$ 倍の持ち上げ、右は還元である。次数1の長完全列の中央の核は左の有限群の像で、像は右の有限群の部分群となる。帰納法により全 $n$ で次数1の群は有限となる。
+左端の有限性は単数群の有限生成性から確認できる。実際、$R^\times$ の各素点での付値の写像先は $\mathbb Z^{|S|}$、核は整数環の単数群であり、[Dirichletの単数定理](../../ANF/ANF7/index.md#thm-anf7-dirichlet-unit)によって後者は有限生成である。
+
+像も有限生成なので $R^\times$ は有限生成となり、$p$ 乗による商は有限である。
+
+右端は [Minkowskiの類群の有限性](../../ANF/ANF6/index.md#thm-anf6-minkowski-class-bound) により有限なイデアル類群の商の部分群であり有限である（次節で商の理由を説明する）。従って中間も有限。
+
+$n>1$ では $0\to M_1\to M_n\to M_{n-1}\to0$ を用いる。左の写像は $p^{n-1}$ 倍の持ち上げ、右は還元である。
+
+次数1の長完全列の中央の核は左の有限群の像で、像は右の有限群の部分群となる。帰納法により全 $n$ で次数1の群は有限となる。
 
 固定した $n$ に対する後段からの像は有限群の降下列なので安定する。[Mittag–Leffler条件による一次導来逆極限の消滅](../../ETO/ETO8/index.md#thm-eto8-ml-vanishing) および [導来逆極限のコホモロジー完全列](../../ETO/ETO8/index.md#thm-eto8-milnor) を次数2で適用すると、両側で次数1の一次導来逆極限が消え、整数係数の二次群が有限係数の二次群の逆極限と同型になる。Galois側では連続コチェイン複体を使用できる。各還元の有限離散係数には集合としての切断があり、連続コチェインを持ち上げられるため、各次数で遷移写像は全射である。連続写像の逆極限は両立する座標写像で与えられるので、その通常の極限複体が整数係数の連続コチェイン複体となる。
 
@@ -128,7 +148,11 @@ $$
 
 ## 4. Kummer列から生成元数へ
 
-環 $R$ の Picard 群は可逆 $R$ 加群の同型類をテンソル積で足す群である。Dedekind環では非零分数イデアルが可逆加群を表すため、主イデアルで割った類群と一致する。$\mathcal O_L$ の非零分数イデアルの素因数分解から、$R$ の分数イデアルは $S$ の外の素イデアルだけの積で表される。従って $\operatorname{Cl}(L)\to\operatorname{Pic}(X)$ は全射であり、核は $S$ に属する素イデアルの類が生成する部分群である。$\operatorname{Cl}(L)$ の位数を類数 $h_L$ と書く。
+環 $R$ の Picard 群は可逆 $R$ 加群の同型類をテンソル積で足す群である。Dedekind環では非零分数イデアルが可逆加群を表すため、主イデアルで割った類群と一致する。
+
+$\mathcal O_L$ の非零分数イデアルの素因数分解から、$R$ の分数イデアルは $S$ の外の素イデアルだけの積で表される。
+
+従って $\operatorname{Cl}(L)\to\operatorname{Pic}(X)$ は全射であり、核は $S$ に属する素イデアルの類が生成する部分群である。$\operatorname{Cl}(L)$ の位数を類数 $h_L$ と書く。
 
 [コホモロジー的Brauer群](../../ETO/ETO5/index.md#def-eto5-cohomological-brauer) は $H^2_{\mathrm{et}}(X,\mathbb G_m)$ の捩れ部分である。以下では [Weibel VI.8, (8.1.1)](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf) の算術Brauer群の局所完全列を外部入力とする。整数環で取り除かなかった素点では不変量が零であり、全虚数体では無限素点での項も零である。残った $S$ の各素点の [局所不変写像](../../GCO/GCO4/index.md#thm-gco4-local-invariant) で得る $\mathbb Q/\mathbb Z$ の元の和が零になる。従って $p$ で零になる部分については
 
