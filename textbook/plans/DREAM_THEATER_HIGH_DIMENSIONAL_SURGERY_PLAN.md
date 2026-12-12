@@ -2,6 +2,8 @@
 
 2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
+2026-12-13 改訂: 4次元滑らかなPoincaré予想の反例主張と二系統のLean検証を反映。高次元手術の16講と既存IDは維持し、4次元の専門的証明は別系列に委ねる。
+
 ## 1. 入口・到達点
 
 入口候補: CBO、HTOP7–14、GBG20–24（特性類）。
@@ -29,7 +31,7 @@
 | SURG13 | PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化 | SURG11–12 | TOP/PL/DIFFの構造と比較写像、Stallings/Zeeman等のカテゴリー別定理を引用 | 同相と微分同相の含意図 |
 | SURG14 | MilnorのS^7束の例・ホモトピー球面判定・微分同相障害 | SURG4–6,HTOP13,CBO12 | MilnorのS³束のclutching・Gysin/ホモロジー計算と滑らかな障害の入力を分離 | Euler数1の束、交叉形式 |
 | SURG15 | Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28 | SURG5,9,14,HTOP14 | 連結和とTheta群、bP、J余核の正確な関係とTheta₇=Z/28の引用範囲 | 群の位数と標準球面 |
-| SURG16 | 次元別総合：高次元Poincareの証明・滑らかな版が一般に偽である理由 | SURG12–15,CBO12 | n≥6の自力証明、n=5の引用、TOP一般とDIFFの反例を別々に結論 | 次元・カテゴリー別証明台帳 |
+| SURG16 | 次元別総合：高次元Poincaréの証明・滑らかな版の反例と4次元への境界 | SURG12–15,CBO12 | n≥6の自力証明、n=5の引用、TOP一般とDIFFの反例を別々に結論。4次元ではWhitney trickの次元条件を点検し、2026年反例主張の論理と検証範囲を紹介する（4次元の核心証明は別系列） | 次元・カテゴリー別証明台帳、同相と微分同相の論理、形式証明の対象の比較 |
 
 ## 3. 証明契約
 
@@ -44,6 +46,31 @@
 | SURG | [Ranicki, Algebraic and Geometric Surgery](https://academic.oup.com/book/9774)、Wall, Surgery on Compact Manifolds; Kervaire–Milnor, Groups of Homotopy Spheres I | 幾何的手術、normal maps、L理論、構造集合を分離。5次元・Theta_nは個別責務 |
 
 標準書の構成・公開講義の範囲を踏まえ、上表の担当を固定する。
+
+## 5. 4次元への境界と2026年12月の研究更新
+
+SURG16では、古典的に確立した高次元の議論と4次元の新しい研究結果を次の順で分離する。
+
+- 高次元の手術障害・構造集合・h-cobordismの適用範囲を、対象多様体とtraceの次元、カテゴリー、基本群の仮定ごとに整理する。4次元のWhitney円板では内部の一般位置交叉の期待次元が2+2−4=0となるため、代数的交叉の消滅から滑らかな幾何的消去を自動的に得られない。高次元用の完全列・h-cobordismを4次元へそのまま適用しない。
+- Freedman (1982) による位相的4次元Poincaré予想は確立済み。閉滑らかなホモトピー4球面が標準球面と同相であっても微分同相とは限らない、という論理上の区別を説明する。実際の4次元TOP分類の証明責務はTOP4D19に属する。新しい反例の検証はFreedmanの結果を変更しない。
+- 高次元のホモトピー球面群Theta_n、bP、J準同型の結果を4次元へ外挿しない。4次元では連結和による可換モノイドと逆元の存在を区別し、群構造・位数を新たに仮定しない。
+
+### 5.1 研究状況（2026-12-13時点、実装時に再確認）
+
+| 資料 | 状況と教材上の扱い |
+|---|---|
+| [OpenAI 12月4日版・6論文と形式化の範囲](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/381.md) | Khovanovホモロジー／skein lasagna moduleによる反例主張と、トーラス充填・非可換モノポール計数による別のLean存在証明を区別する。後者はYamabe不変量の値を求めない。無限個の反例、2次元結び目、連結和モノイド等の随伴主張を一括して形式検証済みとしない |
+| [Anthropic系の12月7日公開版](https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77) | 別系統のLeanによる存在主張。数学的証明の人間による理解・査読と区別する |
+| [Andrew Sutherland (MIT) の検証資料](https://math.mit.edu/~drew/exotic4sphere/) | 両開発のビルド・証明チェック、標準3公理への依存、形式命題の比較を報告。ホモトピー同値型と同相型、コンパクト性・Hausdorff性・第二可算性、微分同相の否定を照合する。チェックの成功は随伴論文の全証明を認証しない |
+| [Hamburg大学 12月8日発表](https://www.min.uni-hamburg.de/en/ueber-die-fakultaet/aktuelles/2026/1208-poincare-openai.html) | 量子トポロジー側の方法の検証への参加を報告。形式証明とは別の論証として追跡する |
+
+現段階の表記は「反例の存在について二系統の形式証明と第三者の検証報告がある。数学的解釈と随伴論文の検証は区別する」とする。採用する定理は執筆時に一次資料の版・正確な命題・検証済み依存を再確認する。
+
+### 5.2 系列の分担と演習
+
+SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)は位相分類、[DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)は滑らかな障害・ゲージ理論と新しい研究への入口を担当する。SURG1–4からTOP4Dへの既存の依存を逆転させず、SURG16の研究紹介で未完成のDIFF4Dを必修前提にしない。4次元の非可換モノポール論・skein lasagna module・原論文全証明の再構成は、必要な前提と独立した論証単位を調査した上で別の研究講読設計として判断する。
+
+演習には、(i) Whitney円板の一般位置の次元計算、(ii) ホモトピー同値・同相・微分同相の含意と逆の可否、(iii) 反例を仮定したとき位相予想と両立すること、(iv) 連結和のモノイドと群の違い、(v) 存在命題の形式検証が随伴主張を含まないこと、を含める。形式証明の読解は定理文と仮定の対応を評価し、未導入のLeanやモノポール理論の実装を必修演習にしない。
 
 ## 完成判定と執筆時の検証
 
