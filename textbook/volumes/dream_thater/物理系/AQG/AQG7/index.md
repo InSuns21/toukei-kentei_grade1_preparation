@@ -6,7 +6,7 @@
 
 ## 1. 二つの独立な場
 
-向きを $dt\wedge dx\wedge dy\wedge dz$ とする四次元座標領域 $U$ を取ります。
+[ベクトル空間の向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-vector-space-orientation)に従い、$dt\wedge dx\wedge dy\wedge dz$ を正とする四次元座標領域 $U$ を取ります。
 
 [座標近傍内の最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-local-form-integral)を用います。
 
@@ -46,7 +46,7 @@ $\eta^{aa}=s_a$ とすると右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
 
 <!-- formal-statement-start -->
 > **定義（四次元Lorentz型BF作用）**
-> 向き付けられた四次元有界座標領域 $U$ は区分的に滑らかな境界を持つとする。閉包近傍で滑らかな $\mathfrak{so}(1,3)$ 値1形式 $A$ と、独立な同Lie代数値2形式 $B$ を取る。曲率を $F=dA+A\wedge A$ とし、作用を
+> 正の座標順序を指定した四次元有界座標領域 $U$ は区分的に滑らかな境界を持つとする。閉包近傍で滑らかな $\mathfrak{so}(1,3)$ 値1形式 $A$ と、独立な同Lie代数値2形式 $B$ を取る。曲率を $F=dA+A\wedge A$ とし、作用を
 
 $$
 S_{\rm BF}[A,B]=\int_U\langle B\wedge F\rangle
