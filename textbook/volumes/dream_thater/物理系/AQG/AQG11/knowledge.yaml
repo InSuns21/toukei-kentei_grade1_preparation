@@ -1,0 +1,35 @@
+chapter: AQG11
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG10]
+concepts:
+  - id: aqg.double-null-coordinates
+    name: 二重光的座標
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（二重光的座標）]
+    requires: [aqg.transverse-cut-metric]
+  - id: aqg.double-null-metric
+    name: 二重光的計量の表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二重光的計量の表示）]
+    requires: [aqg.double-null-coordinates]
+  - id: aqg.corner-null-normal-connection
+    name: 交差面の光的法線接続1形式
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（交差面の光的法線接続1形式）]
+    requires: [aqg.double-null-coordinates]
+  - id: aqg.corner-normal-boost
+    name: 光的法線接続と面積勾配の規格化変換
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的法線接続と面積勾配の規格化変換）]
+    requires: [aqg.corner-null-normal-connection, aqg.null-cut-area-shape]
+  - id: aqg.double-null-shape-matching
+    name: 形状データの二関数表示と交差面整合
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（形状データの二関数表示と交差面整合）]
+    requires: [aqg.double-null-coordinates, aqg.null-cut-area-shape]

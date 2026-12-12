@@ -46,7 +46,7 @@ chapters:
     title: "膨張・せん断と重力時計"
   - id: AQG11
     path: textbook/volumes/dream_thater/物理系/AQG/AQG11
-    status: planned
+    status: completed
     title: "二重光的座標と自由初期データ"
   - id: AQG12
     path: textbook/volumes/dream_thater/物理系/AQG/AQG12
