@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [RHP24, RHP26, LA4]
 forward_references: []
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 concepts:
   - id: rh-proof-study.unramified-frobenius-polynomial
     name: "不分岐拡大でのFrobenius多項式"
