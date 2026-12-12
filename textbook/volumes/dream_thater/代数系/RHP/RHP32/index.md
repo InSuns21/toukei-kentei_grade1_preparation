@@ -1,6 +1,6 @@
 # RHP32 13仮定と最終証明責務
 
-前提講座：[RHP31 七つの会計条件とTheorem A](../RHP31/index.md)、[RHP4 主不等式(M)と補助評価(B)/(C)](../RHP4/index.md)、[RHP30 体・素数・重み・節点の選択](../RHP30/index.md)。
+前提講座：[RHP31 七つの会計条件とTheorem A](../RHP31/index.md)、[RHP4 主不等式(M)と補助評価(B)/(C)](../RHP4/index.md)、[RHP30 体・素数・重み・節点の選択](../RHP30/index.md)、[RHP18](../RHP18/index.md)、[RHP19](../RHP19/index.md)。
 
 ## 1. 一点の不等式と窓全体の存在
 
@@ -12,7 +12,7 @@
 
 ## 2. 一つの平行移動での入力
 
-$x\ge1$ を尺度、$0<\varepsilon\le1$ を小さい指数、$b\ge1$、$a=xb$ とする。$H$ は位数 $n$ の有限可換群、$T,T_2\subset H$ はラベル集合と選択列集合、$m$ は反復回数、$k$ は補助的な整数パラメータである。$u\in H$ は平行移動である。重み $w_{u,j}(v,s)>0$ は $v\in\{1,-1\},s\in H,1\le j\le m$ に対応する。$\langle\log w_{u,j}\rangle$ は $2n$ 個の値の算術平均とする。$P_{u,t,j}$ は [RHP4の二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) による素数冪の重み付き和、$M_{u,t,j}$ はその主項である。$P_u,M_u$ はそれぞれ $t\in T,1\le j\le m$ にわたる総和とする。$a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置く。
+$x\ge1$ を尺度、$0<\varepsilon\le1$ を小さい指数、$b\ge1$、$a=xb$ とする。$H$ は位数 $n$ の有限可換群、$T,T_2\subset H$ はラベル集合と選択列集合、$m$ は反復回数、$k$ は補助的な整数パラメータである。$u\in H$ は平行移動である。重み $w_{u,j}(v,s)>0$ は $v\in\{1,-1\},s\in H,1\le j\le m$ に対応する。$\langle\log w_{u,j}\rangle$ は $2n$ 個の値の算術平均とする。$P_{u,t,j}$ は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) による素数冪の重み付き和（本講の行 $v=-1,1$ は同定義の行 $0,1$ に対応する）、$M_{u,t,j}$ はその主項である。$P_u,M_u$ はそれぞれ $t\in T,1\le j\le m$ にわたる総和とする。$a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置く。
 
 各 $u$ について有限非空集合 $W_u$ を用意する。その要素（word）は鎖の選択を指定するラベルである。各 $w$ の初段格子と貼り合わせた格子を $\Lambda_w^0,\Lambda_w^{\rm gl}$、後者の階数を $d_w$、周期写像の高さの上界を $h_w$ とする。傾き $\mu$ は [格子の傾き](../RHP18/index.md#def-rhp18-slope)、$\mu_{\max},\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の規格化を使う。双対格子 $R^\vee$ は整数環に値を持つ線形汎関数の格子（無限素点では双対ノルム）であり、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。$\beta_w$ は貼り合わせた格子が張る空間から双対の空間への線形写像である。
 
@@ -101,7 +101,7 @@ H6 の包含は H8 を作る段階で必要になるが、H8 を入力として�
 <a id="thm-rhp32-single-translate"></a>
 
 <!-- formal-statement-start -->
-> **定理（一平行移動の13仮定還元）**
+> **定理（一平行移動の主不等式還元）**
 >
 > 第2・3節のデータが一つの $u$ で H0〜H11 を満たし、$c_i\le K$ とする。$z=x^\varepsilon$ が
 
@@ -238,9 +238,9 @@ $$
 <a id="prop-rhp32-normalized-mean"></a>
 
 <!-- formal-statement-start -->
-> **命題（13仮定還元の規格化平均）**
+> **命題（主不等式還元の規格化平均）**
 >
-> 全 $u\in H$ で [一平行移動の13仮定還元](#thm-rhp32-single-translate) の仮定が成立し、$x,b,m,k,T,T_2$ と定数が共通とする。$\delta=|T_2|/n$、$B=Dmb\delta/2$ と置く。このとき
+> 全 $u\in H$ で [一平行移動の主不等式還元](#thm-rhp32-single-translate) の仮定が成立し、$x,b,m,k,T,T_2$ と定数が共通とする。$\delta=|T_2|/n$、$B=Dmb\delta/2$ と置く。このとき
 
 $$
 \frac{1}{nB}\sum_{u\in H}(P_u-M_u)
@@ -331,15 +331,15 @@ x^{\varepsilon/5}(1+(\log x)^2)
 \le2x^{\varepsilon/5}(\log x)^2
 $$
 
-が十分大な $x$ で成立する。実原始文字で導手が $N_0qd$ を割り、$q$ または $d$ を含むものは、2部分の導手が1,4,8の文字と $\chi_q,\chi_d$ の積である。H12 の (e) に相当する素数条件がその実零点を排除する。従って [大きなスケールの一様余項評価 C](../RHP4/index.md#thm-rhp4-estimate-c) を奇数部分上界1、$\kappa=1$ で適用できる。
+が十分大な $x$ で成立する。実原始文字で導手が $N_0qd$ を割り、$q$ または $d$ を含むものは、2部分の導手が1,4,8の文字と $\chi_q,\chi_d$ の積である。Theorem III.1.1 の (e) に相当する素数条件がその実零点を排除する。従って [大きなスケールの一様余項評価 C](../RHP4/index.md#thm-rhp4-estimate-c) を奇数部分上界1、$\kappa=1$ で適用できる。
 
-[RHP4の主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) のセル計算部分を用いる。そこでは選択列を全平行移動で平均して、非選択セルの総誤差を $O(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8}))$ と評価する。今回 $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ だからこれは $o(1)$。選択セルの重みの差は $b/(nx^2)$ 以下なので同じ計算で規格化後 $O(1/x)$、$|a_t/b-x|\le1$ による評価点の差は $O(1+\log x)$ となる。ここまでには $k$ の特定の漸近形は使わない。よって
+[主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) のセル計算部分を用いる。そこでは選択列を全平行移動で平均して、非選択セルの総誤差を $O(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8}))$ と評価する。今回 $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ だからこれは $o(1)$。選択セルの重みの差は $b/(nx^2)$ 以下なので同じ計算で規格化後 $O(1/x)$、$|a_t/b-x|\le1$ による評価点の差は $O(1+\log x)$ となる。ここまでには $k$ の特定の漸近形は使わない。よって
 
 $$
 R_{q,d}(x)\le4x^{1/2+(C_{\rm abs}+e_L+7)\varepsilon}+C_\varepsilon(1+\log x).
 $$
 
-[RHP4の二つの二次文字による素数冪余項](../RHP4/index.md#def-rhp4-two-twist-remainder) の恒等式から
+[二つの二次文字による素数冪余項](../RHP4/index.md#def-rhp4-two-twist-remainder) の恒等式から
 
 $$
 G(x)=R_{q,d}(x)-G_{\chi_q}(x)+G_{\chi_d}(x)+G_{\chi_q\chi_d}(x).
@@ -353,7 +353,7 @@ $$
 
 全ての閾値は固定した $\varepsilon$ と定数だけから選べる。任意の下限 $y$ をその閾値以上に引き上げて H12 を適用すれば、得られた窓の全点で同じ不等式が成立する。
 
-任意の $1/2<\theta<1$ に対して $\varepsilon<\varepsilon_1$ かつ $(C_{\rm abs}+e_L+8)\varepsilon\le\theta-1/2$ と選ぶ。[区間版の片側零点不存在判定](../RHP4/index.md#thm-rhp4-interval-landau) により実部 $\theta$ より右には零点がない。もし実部 $1/2$ より右に非自明零点があれば、その実部より小さく $1/2$ より大きい $\theta$ を選べて矛盾する。関数等式による零点の対称性で左側も排除する。
+任意の $1/2<\theta<1$ に対して $\varepsilon<\varepsilon_1$ かつ $(C_{\rm abs}+e_L+8)\varepsilon\le\theta-1/2$ と選ぶ。[区間版の片側零点不存在判定](../RHP4/index.md#thm-rhp4-interval-landau) により実部 $\theta$ より右には零点がない。もし実部 $1/2$ より右に非自明零点があれば、その実部より小さく $1/2$ より大きい $\theta$ を選べて矛盾する。[ゼータ関数の零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry) で左側も排除する。
 <!-- proof-end -->
 
 ## 7. 対応関係を読む
@@ -464,7 +464,7 @@ $x=16,b=2,m=4,k=64,n=16,D=8,|T_2|=4,z=2$ とする。密度、$B,B_0,N_c,\mathca
 <!-- solution-start -->
 $\delta=4/16=1/4$、$a=32$、$B=8\cdot4\cdot2/(2\cdot4)=8$。$B_0=2\cdot16\cdot4\cdot2\cdot2=512$、$N_c=4\cdot64\cdot2\cdot4/256=8$。従って $\mathcal E=8\cdot32(1+16/64)+4(512+8)=320+2080=2400$、比は300。
 
-[13仮定還元の規格化平均](#prop-rhp32-normalized-mean) の分解式の各項は $8(4+1)=40$、$4\cdot16/(8/4)\cdot4\cdot2=256$、$2\cdot16/8\cdot4\cdot64/256=4$。合計300で一致する。H0 全体の実在例とは主張していない。
+[主不等式還元の規格化平均](#prop-rhp32-normalized-mean) の分解式の各項は $8(4+1)=40$、$4\cdot16/(8/4)\cdot4\cdot2=256$、$2\cdot16/8\cdot4\cdot64/256=4$。合計300で一致する。H0 全体の実在例とは主張していない。
 <!-- solution-end -->
 
 <a id="ex-rhp32-b2"></a>
@@ -504,7 +504,7 @@ $N\varepsilon/12\ge2$ より $N\ge24/\varepsilon=4800$。$l^6/m\le 2^6 x^{6/200-
 $C_{\rm abs}=3,e_L=1,\varepsilon_1=1/52$ とする。実部 $0.53$ の非自明零点を排除するため、H12 の $\varepsilon$ と $\theta$ を具体的に選び、第5節の四項から始めて窓判定まで導け。また、H12 が各窓の一つの点でしか成立しない場合にどの段階が壊れるか述べよ。
 
 <!-- solution-start -->
-$\theta=0.52,\ \varepsilon=1/1000$ とする。$\varepsilon<1/52$ で、$(3+1+8)\varepsilon=0.012<0.02$。H0 と H12 から四項は $x^{1/2+\varepsilon},1,x^{1/2+\varepsilon/2},x^{1/2-\varepsilon}$ 以下なので、和は $4x^{1/2+\varepsilon}$ 以下。[13仮定還元の規格化平均](#prop-rhp32-normalized-mean) から平均の上界は $4x^{1/2+11\varepsilon}$。三文字と重みの誤差は第6節の計算により $C_\varepsilon(1+\log x)+3x^{1/2+\varepsilon/2}$ 以下である。十分大きな $x$ では $x^\varepsilon$ に係数と対数を吸収できるので
+$\theta=0.52,\ \varepsilon=1/1000$ とする。$\varepsilon<1/52$ で、$(3+1+8)\varepsilon=0.012<0.02$。H0 と H12 から四項は $x^{1/2+\varepsilon},1,x^{1/2+\varepsilon/2},x^{1/2-\varepsilon}$ 以下なので、和は $4x^{1/2+\varepsilon}$ 以下。[主不等式還元の規格化平均](#prop-rhp32-normalized-mean) から平均の上界は $4x^{1/2+11\varepsilon}$。三文字と重みの誤差は第6節の計算により $C_\varepsilon(1+\log x)+3x^{1/2+\varepsilon/2}$ 以下である。十分大きな $x$ では $x^\varepsilon$ に係数と対数を吸収できるので
 
 $$
 G(x)\le x^{1/2+12\varepsilon}=x^{0.512}\le x^{0.52}.
