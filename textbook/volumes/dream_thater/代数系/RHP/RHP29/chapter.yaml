@@ -2,7 +2,7 @@ id: "RHP29"
 title: "整数ホモロジーとK理論の指数評価"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP28]
+prerequisites: [RHP28, ATOP9, ATOP13, ATOP34, FIX1]
 official_scope: []
 learning_objectives:
   - レベル3合同部分群のねじれなし性と指数上界を証明する
