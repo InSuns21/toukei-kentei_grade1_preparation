@@ -1,0 +1,25 @@
+id: CBO11
+title: "ホモトピー球面から二円板の貼り合わせへ（n>=6）"
+volume: foundations
+status: supplementary
+prerequisites: [CBO7, ATOP34, ATOP7, MORS5]
+official_scope: []
+learning_objectives:
+  - 滑らかなホモトピー球面の定義と向き付け可能性を説明できる
+  - 二円板除去後の単連結性を開被覆とvan Kampen定理から導ける
+  - 切除と基本類の局所制限から境界包含のホモロジー同型を計算できる
+  - CW型と次元条件を確認してSmaleの定理を適用できる
+  - イソトピー拡張で二円板表示を構成し滑らかな延長の問題と区別できる
+definitions:
+  - { id: CBO11-DEF-01, name: 滑らかなホモトピー球面 }
+theorems:
+  - { id: CBO11-LEM-01, name: 二円板除去後の基本群 }
+  - { id: CBO11-PROP-01, name: 二円板除去後のホモロジーと境界包含 }
+  - { id: CBO11-THM-01, name: ホモトピー球面の穿孔部分の積構造 }
+  - { id: CBO11-THM-02, name: 高次元ホモトピー球面の二円板表示 }
+canonical_examples: [標準球面, 二円板の相対群, 積座標と境界のイソトピー]
+problem_patterns: [CBO11-A01, CBO11-A02, CBO11-A03, CBO11-A04, CBO11-B01, CBO11-B02, CBO11-B03, CBO11-B04, CBO11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
