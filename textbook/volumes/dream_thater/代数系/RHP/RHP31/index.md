@@ -127,9 +127,31 @@ $$
 \Phi=\{(0,e,h)\},\quad f=|\Phi|=2|H|
 $$
 
-とする。$p_t(e_1,e_2,h)=(e_1+1,e_2+1,h+t)$ は補集合から $\Phi$ への全単射である。第一・第二座標は法2、$h,t\in H$ であり、$p_t$ の逆は二座標を反転し第三座標から $t$ を引く。以後、重みの添字 $t$ は有限集合 $T\subset H$ の元であり、第2節の整数添字と一対一に対応させる。文字は群から複素単位円への準同型、すなわち $\psi(g+h)=\psi(g)\psi(h)$ を満たす写像とする。$\widehat{\mathcal G}$ は全ての文字の集合、$1$ は値が常に1の自明文字、上線は複素共役を表す。
+とする。第一・第二座標は法2、$h,t\in H$ である。写像
 
-素数 $p$ ごとに部分群 $I_p$ と元 $\sigma_p$ を指定し、$\psi(p^i)=|I_p|^{-1}\sum_{h\in I_p}\psi(i\sigma_p+h)$ とする。素数冪以外は零でよい（$\Lambda(n)=0$）。これは分岐した素数も扱うため、単一のFrobenius元ではなく剰余類全体の平均を使う規約である。有限集合 $S_0$ に属する素数では $I_p\subset\Phi,\sigma_p\in\Phi$、特別な素数 $d\notin S_0$ では $I_d=\{0,(1,0,0)\}$、それ以外では $I_p=\{0\}$ とする。$g_i$ は $i\sigma_d+I_d$ の補集合に属する唯一の元、$\chi_1(e_1,e_2,h)=(-1)^{e_1}$ と書く。
+$$
+p_t(e_1,e_2,h)=(e_1+1,e_2+1,h+t)
+$$
+
+は補集合から $\Phi$ への全単射である。逆は二座標を反転し第三座標から $t$ を引く。以後、重みの添字 $t$ は有限集合 $T\subset H$ の元であり、第2節の整数添字と一対一に対応させる。
+
+文字は群から複素単位円への準同型、すなわち $\psi(g+h)=\psi(g)\psi(h)$ を満たす写像とする。$\widehat{\mathcal G}$ は全ての文字の集合、$1$ は値が常に1の自明文字、上線は複素共役を表す。
+
+素数 $p$ ごとに部分群 $I_p\subset\mathcal G$ と元 $\sigma_p\in\mathcal G$ を指定し、正整数 $i$ に対して
+
+$$
+\psi(p^i)=\frac1{|I_p|}\sum_{h\in I_p}\psi(i\sigma_p+h)
+$$
+
+とする。これは分岐した素数も扱うため、単一のFrobenius元ではなく剰余類全体の平均を使う規約である。素数冪以外ではvon Mangoldt関数が零となるので、その点の文字の値は和に影響しない。
+
+有限の素数集合 $S_0$ に属する素数では $I_p\subset\Phi,\sigma_p\in\Phi$、特別な素数 $d\notin S_0$ では
+
+$$
+I_d=\{0,(1,0,0)\}
+$$
+
+とし、それ以外では $I_p=\{0\}$ とする。$g_i$ は $i\sigma_d+I_d$ の補集合に属する唯一の元（第一座標を反転する二元の一方）、$\chi_1(e_1,e_2,h)=(-1)^{e_1}$ と書く。
 
 群の元と正整数は異なる対象であり、上の平均によって正整数上の文字の値を定義する。$G_\psi$ は文字ごとの中心化した素数冪和であり、$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) である。以下、和の添字は正整数を走り、$0<y<1$ では空和とする。[原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) をこの有限群模型に拡張し、非自明文字ごとに複素定数 $\ell_\psi$ を指定する。非自明文字では
 
@@ -250,7 +272,15 @@ $$
 補集合は $\Phi$ の一つの剰余類である。$\Phi$ 上で非自明な文字の和は平行移動によって零になる。$\Phi$ 上で自明な文字は商の位数が2なので $1,\chi_1$ だけである。$\chi_1$ の補集合上の値は全て $-1$。従って最後の項の総和は $a\ell_{\chi_1}$。$p_t$ の全単射性で対数の和を $\Phi$ 上の和に戻すと結論を得る。
 <!-- proof-end -->
 
-実際の数体では $I_p$ は惰性群（慣性群、剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。$\chi_\psi$ は対応する [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive) とし、整数上の上の平均は素数冪での $\chi_\psi$ の値に対応する。$\ell_\psi=L'(1,\chi_\psi)/L(1,\chi_\psi)$ は対応する [Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function) の対数微分を $s=1$ で評価したものとする。プライムは文字を固定した複素変数 $s$ についての微分であり、非自明文字では [境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary) によって分母は零でない。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
+実際の数体では $I_p$ は惰性群（慣性群、剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。
+
+対応する [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive) を $\chi_\psi$ とし、整数上の上の平均はその文字の素数冪での値に対応する。非自明文字について [Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function) の対数微分を
+
+$$
+\ell_\psi=\frac{L'(1,\chi_\psi)}{L(1,\chi_\psi)}
+$$
+
+とする。プライムは文字を固定した複素変数 $s$ についての微分を表し、[境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary) によって分母は零でない。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
 
 [七条件の会計不等式](#thm-rhp31-accounting) の $S$ に $S(a_t,t,w_j)$ の総和、$\lambda_1$ に $\ell_{\chi_1}$ を代入する。[素数和の余剰恒等式](#prop-rhp31-excess-identity) の実部を全ての $t,j$ で足せば
 
@@ -263,7 +293,17 @@ $$
 
 再構成稿 §18.3 の鎖の記録とは、各尺度 $x$ で構成すべき格子、補助素数とその数値評価 K1〜K8 をまとめたものである。ここではその存在を仮定して、七条件に必要な誤差の作り方を再現する。
 
-記号を整理する。$x\ge1$ は尺度、$\varepsilon>0$ は固定した小さい実数、$m,k$ は正整数（liftの回数とレベルの大きさ）、$T\subset H$ と $T_2\subset A_0\subset H$ は非空の選択集合、$A_0$ は [前講のhost fieldの構成](../RHP30/index.md#prop-rhp30-host) での固定文字の核である。$y=x^\varepsilon$、$b=e^y$、$a=xb$、$X'=e^{x^{\varepsilon/3}}$、$b'=a/X'$、$n=|H|$、$N_T=|T|$、$N_2=|T_2|$ とし、
+記号を整理する。$x\ge1$ は尺度、$\varepsilon>0$ は固定した小さい実数、$m,k$ は正整数（liftの回数とレベルの大きさ）である。$T\subset H$ と $T_2\subset A_0\subset H$ は非空の選択集合、$A_0$ は [前講のhost fieldの構成](../RHP30/index.md#prop-rhp30-host) での固定文字の核である。
+
+$$
+\begin{aligned}
+y&=x^\varepsilon,& b&=e^y,&a&=xb,\\
+X'&=e^{x^{\varepsilon/3}},& b'&=a/X',\\
+n&=|H|,& N_T&=|T|,&N_2&=|T_2|.
+\end{aligned}
+$$
+
+この尺度で、
 
 $$
 \begin{aligned}
@@ -273,7 +313,31 @@ B_0&=2nmb\,y,\quad N_c=N_2kb\,y^2/n^2,\quad X''=xnX',\\
 \end{aligned}
 $$
 
-$\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とし、$\mathcal W$ は有限非空の添字集合、$N_u,M_u,R$ は正階数のHermitian格子とし、$\mu^N_u=\mu(N_u),\ \mu^M_u=\mu(M_u),\ \mu^C=\mu(R^\vee)$ と第2節の記号を対応させる（双対は直後に説明する）。$E_{u,j}$ は局所項、$E_u=\sum_{j=1}^m E_{u,j}$、$s=\langle\mu^N-h\rangle$、$u_F=\max_{u\in\mathcal W}(\mu_{\max}(N_u)-h_u)-s$ と置く。$d_u>0$ は第2節の平均の重みである。[極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の最大傾きは全体の傾き以上なので、各 $u$ で $\mu^N_u-h_u\le\max_{u'}(\mu_{\max}(N_{u'})-h_{u'})$。正の重みで平均すると $s$ もこの最大値以下となり、$u_F\ge0$ である。
+$\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とする。
+
+$\mathcal W$ は有限非空の添字集合、$N_u,M_u,R$ は正階数のHermitian格子とする。$R^\vee$ は直後に説明する双対格子である。第2節の記号との対応は
+
+$$
+\mu^N_u=\mu(N_u),\qquad
+\mu^M_u=\mu(M_u),\qquad
+\mu^C=\mu(R^\vee).
+$$
+
+局所項 $E_{u,j}$ と傾きの広がりについて
+
+$$
+E_u=\sum_{j=1}^m E_{u,j},\qquad
+s=\langle\mu^N-h\rangle,\qquad
+u_F=\max_{u\in\mathcal W}(\mu_{\max}(N_u)-h_u)-s
+$$
+
+と置く。$d_u>0$ は第2節の平均の重みである。[極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の最大傾きは全体の傾き以上なので、各 $u$ で
+
+$$
+\mu^N_u-h_u\le\max_{u'\in\mathcal W}(\mu_{\max}(N_{u'})-h_{u'}).
+$$
+
+正の重みで平均すると $s$ もこの最大値以下となり、$u_F\ge0$ である。
 
 原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾き、$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は $R$ の代数的双対（値が整数環に入る線形写像の格子）で、各無限素点では双対ノルムを用いる。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
 
@@ -588,13 +652,32 @@ $$
 
 [区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の零点の留数の符号に基づく議論を、原稿 §2 の正係数の文字付き版で適用する。係数 $1/(3o+1)>0$ である。各零点 $\rho$ における変換の留数は $-c_\rho/(\rho(\rho-1))$ で、$c_\rho$ は零点位数の非負線形結合である（実部を取る文字の項は共役文字と二等分する）。一つでも位数が正なら $c_\rho>0$ で相殺しない。
 
-実零点 $0<\rho<1$ では分母が負なので留数は正である。区間版判定の証明では、実中心 $\sigma>2$ に最も近い極が実零点 $\rho$ で、距離 $\sigma-\rho<\sigma-\theta$（$\theta=1/2+(C+4)\varepsilon$）である場合も扱う必要がある。その極が一意に最も近ければ、[区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の記号 $A_j(\sigma)=(-1)^j F^{(j)}(\sigma)/j!$ を用いる。$F$ は実部を取った中心化和のMellin変換、$F^{(j)}$ は複素変数での $j$ 階微分である。正の留数 $c$ により
+実零点 $0<\rho<1$ では分母が負なので留数は正である。区間版判定の証明では、実中心 $\sigma>2$ に最も近い極が実零点 $\rho$ で、$\sigma-\rho<\sigma-\theta$ の場合も扱う必要がある。ここで $\theta=1/2+(C+4)\varepsilon$ と置いた。
+
+その極が一意に最も近ければ、[区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の記号
+
+$$
+A_j(\sigma)=\frac{(-1)^j}{j!}F^{(j)}(\sigma)
+$$
+
+を用いる。$F$ は実部を取った中心化和のMellin変換、$F^{(j)}$ は複素変数での $j$ 階微分である。正の留数 $c$ により
 
 $$
 A_j(\sigma)=c(\sigma-\rho)^{-j-1}+O(r^{-j})
 $$
 
-は正の主項を持つ（$r>\sigma-\rho$ は次の極より手前の半径）。従って $2A_j(\sigma)=|A_j(\sigma)|+A_j(\sigma)\ll(\sigma-\theta)^{-j}$ と矛盾する。同じ距離の非実極があれば、中心をその虚部側に移して距離を短くする前講の議論を使える。最短距離が $\sigma-\theta$ 以上なら、実部が $\theta$ より大きいと仮定した極の虚部側へ中心を移して距離を短くする。従って実零点の場合にも符号による打消しは起こらない。$\varepsilon$ を $1/2+(C+4)\varepsilon<1$ となる範囲に制限して、原稿の区間版判定を適用すれば、$\operatorname{Re}s>1/2+(C+4)\varepsilon$ に零点がない。
+は正の主項を持つ（$r>\sigma-\rho$ は次の極より手前の半径）。従って、十分大きい $j$ で
+
+$$
+2A_j(\sigma)=|A_j(\sigma)|+A_j(\sigma)
+\ll(\sigma-\theta)^{-j}
+$$
+
+という前講の評価と矛盾する。両辺を $(\sigma-\rho)^{-j-1}$ で割ると左辺は $2c>0$、右辺は0に近づくためである。
+
+同じ距離の非実極があれば、中心をその虚部側に移して距離を短くする前講の議論を使える。最短距離が $\sigma-\theta$ 以上なら、実部が $\theta$ より大きいと仮定した極の虚部側へ中心を移して距離を短くする。従って実零点の場合にも符号による打消しは起こらない。
+
+$\varepsilon$ を $\theta<1$ となる範囲に制限して、原稿の区間版判定を適用すれば、$\operatorname{Re}s>\theta$ に零点がない。
 
 仮に実部 $\beta>1/2$ の零点があれば $0<\varepsilon<(\beta-1/2)/(C+4)$ を許容範囲内で選び矛盾する。
 
