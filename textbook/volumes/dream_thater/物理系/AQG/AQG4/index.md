@@ -315,7 +315,7 @@ $$
 
 上のブーストを第1節の余枠へ適用すると $\widetilde e^0=Cx\,dt+S\,dx,\ \widetilde e^1=Sx\,dt+C\,dx$ です。二乗を展開すれば交差項 $-2CSx\,dt\,dx+2SCx\,dt\,dx=0$、時間係数 $-x^2(C^2-S^2)=-x^2$、空間係数 $C^2-S^2=1$ で、同じ計量を得ます。
 
-これに対して新座標を $x'^\nu$ とすれば、[実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)の座標表示から
+これに対して新座標を $x'^\nu$ とします。新座標から旧座標への座標変換の Jacobi 行列を $J$ とすれば、[微分の座標表示](../../../幾何系/GEO/GEO2/index.md#thm-geo2-differential-coordinate)により接ベクトルの成分は $v=Jv'$ と変換されます。[実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)を任意の接ベクトルに作用させると、余枠の成分について
 
 $$
 dx^\mu=\frac{\partial x^\mu}{\partial x'^\nu}dx'^\nu,\qquad
