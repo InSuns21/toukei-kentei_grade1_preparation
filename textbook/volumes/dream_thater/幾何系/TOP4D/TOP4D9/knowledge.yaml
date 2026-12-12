@@ -1,0 +1,31 @@
+chapter: TOP4D9
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D8, MORS9]
+forward_references: []
+concepts:
+  - id: top4d.signed-self-plumbing
+    name: "符号付き自己プランビング"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-double-point]
+  - id: top4d.kinky-handle
+    name: "kinky handle"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-self-plumbing, top4d.proper-immersed-disk, mors.handle]
+  - id: top4d.finite-casson-tower
+    name: "有限段の Casson tower"
+    kind: definition
+    introduction: formal
+    requires: [top4d.kinky-handle, mors.normal-framing]
+  - id: top4d.signed-tower-tree
+    name: "有限段の符号付き木"
+    kind: definition
+    introduction: formal
+    requires: [top4d.finite-casson-tower, top4d.signed-double-point]
+  - id: top4d.finite-tower-stage-count
+    name: "有限塔の段別付着数"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.signed-tower-tree]
