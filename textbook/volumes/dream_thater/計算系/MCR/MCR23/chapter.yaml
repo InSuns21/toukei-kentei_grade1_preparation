@@ -2,7 +2,7 @@ id: MCR23
 title: "離散対数の計算量"
 volume: foundations
 status: supplementary
-prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, CPLX1]
+prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, FLD3, CPLX1]
 official_scope: []
 learning_objectives:
   - 離散対数の存在と一意性および入力長に対する探索費用を説明できる

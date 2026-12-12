@@ -1,7 +1,7 @@
 chapter: MCR23
 scope: dream-theater
 coverage: complete
-prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, CPLX1]
+prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, FLD3, CPLX1]
 forward_references: []
 concepts:
   - id: cryptography.discrete-logarithm-problem
