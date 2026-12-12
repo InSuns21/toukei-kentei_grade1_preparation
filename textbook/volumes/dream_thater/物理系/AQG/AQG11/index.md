@@ -340,7 +340,7 @@ $F=1+v>0$、$q=I,b=0$ の二重光的計量を考える。$u=0,v\ge0$ の光線�
 - Level: B
 - 狙い: 面積と形状の整合を区別する
 
-共通基準 $b_0=1$ で、両側の交差面の計量を $q_+(0)=\operatorname{diag}(8,2)$、$q_-(0)=\operatorname{diag}(2,8)$ と指定した。面積半径密度と形状を求め、同じ切断面計量を与えるか判定せよ。同じ面積半径密度を保ったまま後者を修正せよ。
+共通基準 $b_0=1$ で、両側の交差面の計量を $q_+(0)=\operatorname{diag}(8,2)$、$q_-(0)=\operatorname{diag}(2,8)$ と指定した。面積半径密度と形状を求め、同じ切断面計量を与えるか判定せよ。同じ面積半径密度を保ち、後者を前者と整合させよ。
 
 <!-- solution-start -->
 #### 詳細解答
@@ -360,7 +360,25 @@ $F=1+v>0$、$q=I,b=0$ の二重光的計量を考える。$u=0,v\ge0$ の光線�
 <!-- solution-start -->
 #### 詳細解答
 
-形状は正定値で行列式1。$h^{-1}\partial_s h=\operatorname{diag}(2,-2)$ なので、二重縮約 $D_s$ は二成分の平方和 $4+4=8$。[面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)で真空のRicci項は零であり、$\rho''=-\rho$ となる。定数2は左辺0、右辺 $-2$ なので不適合。方程式の解 $\rho=A\cos s+B\sin s$ に初期値を代入すると $A=2,B=0$。実際 $\rho''=-2\cos s=-\rho$、初期勾配は零で、$0\le s<\pi/2$ では正。これ以降に同じ正定値切断面の表示を延長できるとは限らない。
+形状は正定値で行列式1です。形状の微分を逆行列と掛けると
+
+$$
+h^{-1}\partial_s h=\operatorname{diag}(2,-2),\qquad D_s=2^2+(-2)^2=8.
+$$
+
+[面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)で真空のRicci項は零なので、
+
+$$
+\rho''=-\rho
+$$
+
+となる。定数2は左辺0、右辺 $-2$ なので不適合。一般解 $\rho=A\cos s+B\sin s$ に初期値を代入すると $A=2,B=0$。
+
+$$
+\rho(s)=2\cos s,\qquad \rho''(s)=-2\cos s=-\rho(s).
+$$
+
+初期勾配は零で、$0\le s<\pi/2$ では正。これ以降に同じ正定値切断面の表示を延長できるとは限らない。
 <!-- solution-end -->
 
 <a id="ex-aqg11-b04"></a>
@@ -375,7 +393,21 @@ $F=1,q=I,b^1=2v,b^2=-4v$ の計量で、$S$ 上の $k=\partial_v,\ell=\partial_u
 <!-- solution-start -->
 #### 詳細解答
 
-$S$ で $b=0$ だから [計量表示](#prop-aqg11-metric)により法線は光的で規格化される。$g_{u1}=-2v,g_{u2}=4v,g_{uv}=-1,g_{vA}=0$。第4節の接続公式により $2\zeta_1=\partial_vg_{u1}=-2$、$2\zeta_2=\partial_vg_{u2}=4$。従って [法線接続1形式](#def-aqg11-normal-connection) は $\zeta=-dy^1+2dy^2$。$q=I$ なので面積勾配は零だが $\zeta$ は零でない。
+$S$ で $b=0$ だから [計量表示](#prop-aqg11-metric)により法線は光的で規格化される。計量成分は
+
+$$
+g_{u1}=-2v,\quad g_{u2}=4v,\quad
+g_{uv}=-1,\quad g_{vA}=0.
+$$
+
+計量両立性で $\partial_Ag_{vu}$ と $\partial_vg_{Au}$ を展開し、$\partial_ug_{Av}$ の展開を引く。座標ベクトルが可換で捩率が零なので、残る項は $2g(\nabla_{\partial_A}\partial_v,\partial_u)$ である。[法線接続1形式](#def-aqg11-normal-connection)の定義から
+
+$$
+2\zeta_A=\partial_Ag_{vu}+\partial_vg_{Au}-\partial_ug_{Av}
+=\partial_v g_{Au}.
+$$
+
+従って $2\zeta_1=-2$、$2\zeta_2=4$、すなわち $\zeta=-dy^1+2dy^2$。面積勾配は零だが法線接続は零でない。
 <!-- solution-end -->
 
 <a id="ex-aqg11-c01"></a>
@@ -415,4 +447,4 @@ $$
 
 ## 6. 次講への接続
 
-二枚の光的超曲面を交差面から座標化し、光線方向と形状・面積を分けました。AQG12では各面上の真空の光的制約を初期値問題として解き、面積とせん断の積分表示を詳しく調べます。研究読解の背景として Reisenberger, [The Poisson bracket on free null initial data for gravity](https://arxiv.org/abs/0712.2541) が二枚の光的面上の初期データを扱います。
+二枚の光的超曲面を交差面から座標化し、光線方向と形状・面積を分けました。AQG12では各面上の真空の光的制約を初期値問題として解き、面積とせん断の積分表示を詳しく調べます。研究読解の背景として [Reisenberger (2008) の論文](https://arxiv.org/abs/0712.2541) が二枚の光的面上の初期データを扱います。
