@@ -11,7 +11,7 @@ chapters:
     title: "圏・関手・自然変換から導来の問いへ"
   - id: HM1-02
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-02
-    status: planned
+    status: completed
     title: "複体、鎖ホモトピー、擬同型と導来圏の局所化"
   - id: HM1-03
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-03

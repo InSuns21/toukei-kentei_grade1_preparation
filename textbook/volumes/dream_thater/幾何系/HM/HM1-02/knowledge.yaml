@@ -1,0 +1,11 @@
+chapter: HM1-02
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-01, CATB7-01, CATB7-02, CATB7-03, CATB7-04]
+forward_references: [category.ext, algebraic-geometry.coherent-sheaf]
+concepts:
+  - id: hms.cyclic-group-shift-roof-zero
+    name: 剰余群からシフトした整数加群へのroofの零判定
+    kind: proposition
+    introduction: formal
+    requires: [category.derived-category, category.quasi-isomorphism-roof, category.cochain-homotopy, category.cochain-shift, category.quasi-isomorphism-two-of-three]
