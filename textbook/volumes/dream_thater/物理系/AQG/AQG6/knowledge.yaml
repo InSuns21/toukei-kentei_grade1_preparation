@@ -1,0 +1,35 @@
+chapter: AQG6
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG5, GR12]
+concepts:
+  - id: aqg.tetrad-palatini-action
+    name: 四脚のPalatini作用
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（四脚のPalatini作用）]
+    requires: [aqg.nondegenerate-tetrad, aqg.tetrad-spin-connection, gauge.local-curvature-structure-equation, gravity.einstein-hilbert-action]
+  - id: aqg.palatini-independent-variation
+    name: 四脚のPalatini作用の独立変分
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（四脚のPalatini作用の独立変分）]
+    requires: [aqg.tetrad-palatini-action, aqg.tetrad-torsion-form, geometry.exterior-derivative-graded-leibniz]
+  - id: aqg.palatini-torsion-equation
+    name: 接続方程式と捩率零の同値性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（接続方程式と捩率零の同値性）]
+    requires: [aqg.palatini-independent-variation, aqg.nondegenerate-tetrad, aqg.tetrad-torsion-form]
+  - id: aqg.palatini-reduced-action
+    name: 捩率なし接続での計量作用の復元
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（捩率なし接続での計量作用の復元）]
+    requires: [aqg.tetrad-palatini-action, aqg.torsion-free-spin-connection, aqg.tetrad-connection-identification, gravity.lorentz-scalar-curvature, gravity.einstein-hilbert-action]
+  - id: aqg.palatini-vacuum-equivalence
+    name: 非退化四脚のPalatini停留条件と真空Einstein方程式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（非退化四脚のPalatini停留条件と真空Einstein方程式）]
+    requires: [aqg.palatini-torsion-equation, aqg.palatini-reduced-action, gravity.einstein-hilbert-variation, gravity.einstein-field-equation]

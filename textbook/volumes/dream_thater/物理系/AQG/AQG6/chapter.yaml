@@ -1,0 +1,37 @@
+id: AQG6
+title: "一次形式のPalatini作用"
+volume: foundations
+status: supplementary
+prerequisites: [AQG5, GR12]
+official_scope: []
+learning_objectives:
+  - 向きと規格化を指定し四脚と接続を独立変数とする作用を計算する
+  - 四脚と接続の独立変分から内部項と境界項を導く
+  - 非退化四脚のもとで接続方程式と捩率零の同値性を証明する
+  - 捩率なし接続を代入して計量作用と真空Einstein方程式を復元する
+  - 非退化性と境界条件が必要な理由を具体例で説明する
+definitions:
+  - { id: AQG6-DEF-01, name: 四脚のPalatini作用 }
+theorems:
+  - { id: AQG6-PROP-01, name: 四脚のPalatini作用の独立変分 }
+  - { id: AQG6-THM-01, name: 接続方程式と捩率零の同値性 }
+  - { id: AQG6-PROP-02, name: 捩率なし接続での計量作用の復元 }
+  - { id: AQG6-THM-02, name: 非退化四脚のPalatini停留条件と真空Einstein方程式 }
+canonical_examples:
+  - 平坦な四脚と零接続の作用値
+  - 退化四脚で接続が決まらない例
+  - 定曲率形の作用係数
+problem_patterns:
+  - AQG6-VOLUME
+  - AQG6-CURVATURE-VARIATION
+  - AQG6-EPSILON
+  - AQG6-BOUNDARY
+  - AQG6-TORSION
+  - AQG6-METRIC-VARIATION
+  - AQG6-CONSTANT-CURVATURE
+  - AQG6-ORIENTATION
+  - AQG6-STATIC-LAPSE
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 5, review: 2 }
