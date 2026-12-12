@@ -1,6 +1,6 @@
 # RHP34 形式証明と人間向け証明責務の照合
 
-前提講座：[RHP1 RH・Dirichlet GRHの零点主張と原始化](../RHP1/index.md)、[RHP29 整数ホモロジーとK理論の指数評価](../RHP29/index.md)、[RHP31 七つの会計条件とTheorem A](../RHP31/index.md)、[RHP32 13仮定と最終証明責務](../RHP32/index.md)、[RHP33 外部定理と原典の仮定](../RHP33/index.md)。
+前提講座：[RHP1 RH・Dirichlet GRHの零点主張と原始化](../RHP1/index.md)、[RHP29 整数ホモロジーとK理論の指数評価](../RHP29/index.md)、[RHP31 七つの会計条件とTheorem A](../RHP31/index.md#thm-rhp31-star)、[RHP32 13仮定と最終証明責務](../RHP32/index.md)、[RHP33 外部定理と原典の仮定](../RHP33/index.md#prop-rhp33-transfer)。
 
 ## 1. 証明の終点から逆向きに読む
 
