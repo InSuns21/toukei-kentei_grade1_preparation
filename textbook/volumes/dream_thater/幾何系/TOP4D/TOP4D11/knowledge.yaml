@@ -1,0 +1,26 @@
+chapter: TOP4D11
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D10, TOP4D7]
+forward_references: []
+concepts:
+  - id: top4d.standard-open-two-handle
+    name: "標準開2ハンドル"
+    kind: definition
+    introduction: formal
+    requires: [top4d.casson-handle]
+  - id: top4d.casson-handle-theorem
+    name: "Casson handle定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.casson-handle, top4d.standard-open-two-handle]
+  - id: top4d.casson-handle-flat-core
+    name: "Casson handleの局所平坦な芯"
+    kind: corollary
+    introduction: formal
+    requires: [top4d.casson-handle-theorem, top4d.relative-locally-flat-disk, top4d.topological-disk-product-framing]
+  - id: top4d.casson-handle-one-end
+    name: "Casson handleの端は一つ"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.casson-handle-theorem, top4d.topological-end, top4d.end-exhaustion-independence]
