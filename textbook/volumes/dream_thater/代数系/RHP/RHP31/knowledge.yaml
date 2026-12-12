@@ -1,0 +1,41 @@
+chapter: RHP31
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP30, RHP5, RHP18, RHP19, RHP3, RHP4]
+forward_references: []
+concepts:
+  - id: rh-proof-study.accounting-seven
+    name: "七条件の会計不等式"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.character-excess
+    name: "文字付き余剰項"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.excess-identity
+    name: "素数和の余剰恒等式"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.character-excess]
+  - id: rh-proof-study.spread-log-bound
+    name: "傾きの広がりの対数評価"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.uniform-seven-errors
+    name: "七誤差の一様吸収"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.spread-log-bound]
+  - id: rh-proof-study.sqrt-normalization
+    name: "平方根尺度の規格化"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.covolume-main-inequality
+    name: "共体積比較による主不等式"
+    kind: theorem
+    introduction: formal
+    requires: []
