@@ -13,3 +13,4 @@
 10. [TOP4D10 Casson handleの無限塔・開集合・endの管理](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10/index.md)
 11. [TOP4D11 Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11/index.md)
 12. [TOP4D12 capped grope・capsの交叉・height raisingの構成](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12/index.md)
+13. [TOP4D13 円板埋込み定理の仮定・代数的双対球面・good group](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D13/index.md)

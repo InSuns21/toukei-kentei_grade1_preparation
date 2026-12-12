@@ -1,0 +1,41 @@
+chapter: TOP4D13
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D8, TOP4D12]
+forward_references: []
+concepts:
+  - id: top4d.equivariant-intersection-number
+    name: "群環係数の交叉数"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-double-point]
+  - id: top4d.group-labelled-intersection-pairing
+    name: "群ラベルによる交点対の判定"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.equivariant-intersection-number, top4d.self-pair-whitney-circle]
+  - id: top4d.reduced-self-intersection
+    name: "簡約自己交叉数"
+    kind: definition
+    introduction: formal
+    requires: [top4d.equivariant-intersection-number]
+  - id: top4d.algebraic-dual-spheres
+    name: "代数的双対球面"
+    kind: definition
+    introduction: formal
+    requires: [top4d.equivariant-intersection-number]
+  - id: top4d.geometric-dual-spheres
+    name: "幾何的双対球面"
+    kind: definition
+    introduction: formal
+    requires: [top4d.algebraic-dual-spheres]
+  - id: top4d.good-group
+    name: "good group"
+    kind: definition
+    introduction: formal
+    requires: [top4d.asymmetric-grope-height, top4d.proper-immersed-disk]
+  - id: top4d.disc-embedding-theorem
+    name: "円板埋込み定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.good-group, top4d.algebraic-dual-spheres, top4d.reduced-self-intersection, top4d.geometric-dual-spheres, top4d.relative-locally-flat-disk, top4d.topological-disk-product-framing]
