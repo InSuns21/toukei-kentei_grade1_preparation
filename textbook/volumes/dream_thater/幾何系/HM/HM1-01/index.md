@@ -125,15 +125,15 @@ $$
 
 [余鎖複体](../../../基礎論系/CATB/CATB7-01/index.md#def-catb7-01-cochain-complex) $C$ では、整数の次数 $n$ に対象 $C^n$、隣の次数へ向かう微分を置く。微分を二回合成すると零になる。
 
-$
+$$
 d_C^n:C^n\to C^{n+1},\qquad d_C^{n+1}d_C^n=0.
-$
+$$
 
 [余鎖写像](../../../基礎論系/CATB/CATB7-01/index.md#def-catb7-01-cochain-map) $u:C\to D$ は、各次数の射が微分と可換になるものである。
 
-$
+$$
 u^n:C^n\to D^n,\qquad d_D^nu^n=u^{n+1}d_C^n.
-$
+$$
 
 これらの射は次数ごとに合成できるため、[余鎖複体の加法圏](../../../基礎論系/CATB/CATB7-01/index.md#thm-catb7-01-complex-category)を $\operatorname{Ch}(\mathcal A)$ と書く。
 
