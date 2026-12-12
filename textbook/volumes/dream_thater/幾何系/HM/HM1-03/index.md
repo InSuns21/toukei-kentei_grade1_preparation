@@ -131,7 +131,7 @@ $$
 
 $\mathcal F,\mathcal G$ を連接層とする。$\operatorname{Hom}_X(\mathcal F,\mathcal G)$ は層の射の大域的な加法群であり、開集合ごとの射を集めた層とは区別する。
 
-[入射層と入射分解](../../../代数系/AG/AG3-08/index.md#def-ag3-08-injective-resolution) の構成により、周囲の $\operatorname{Mod}(X)$ には十分な入射対象がある。$\mathcal G$ の入射分解を $I$ とするとき、[Ext](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-ext) の入射分解による定義を使う。
+[入射層と入射分解](../../../代数系/AG/AG3-08/index.md#def-ag3-08-injective-resolution) の構成により、周囲の $\operatorname{Mod}(X)$ には十分な入射対象がある。$\mathcal G$ の入射分解を $I$ とするとき、[Ext](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-ext) を、入射分解 $I$ から計算する。
 
 $$
 \operatorname{Ext}_X^n(\mathcal F,\mathcal G)
@@ -312,7 +312,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hm1-03-point-sheaf -->
-**定義の確認**。例えば曲線上の閉点 $p$ のアフィン近傍を $\operatorname{Spec}R$、対応する極大イデアルを $\mathfrak m_p$ とする。商加群 $R/\mathfrak m_p=\mathbb C$ の主開集合への局所化は、その主開集合が $p$ を含むなら同じ体、含まないなら零となる。従って上の割当ては[加群から層への構成](../../../代数系/AG/AG3-06/index.md#thm-ag3-06-tilde-sheaf)による層に一致する。$p$ を含まないアフィン開集合では零層である。局所的に有限生成だから連接であり、$p$ 以外の茎は零である。制限の両立と貼り合わせも、$p$ を含む部分で値が一致する条件だけなので成立する。
+**定義の確認**。例えば曲線上の閉点 $p$ のアフィン近傍を $\operatorname{Spec}R$、対応する極大イデアルを $\mathfrak m_p$ とする。
+
+商加群 $R/\mathfrak m_p=\mathbb C$ の主開集合への局所化は、その主開集合が $p$ を含むなら同じ体、含まないなら零となる。従って上の割当ては[加群から層への構成](../../../代数系/AG/AG3-06/index.md#thm-ag3-06-tilde-sheaf)による層に一致する。$p$ を含まないアフィン開集合では零層である。
+
+局所的に有限生成だから連接であり、$p$ 以外の茎は零である。制限の両立と貼り合わせも、$p$ を含む部分で値が一致する条件だけなので成立する。
 <!-- definition-example-end -->
 
 この層の高次コホモロジーが零になる理由を確認する。
