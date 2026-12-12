@@ -1,0 +1,22 @@
+id: "RHP33"
+title: "外部定理と原典の仮定"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP32, RHP27, RHP29, RHP20, RHP17, RHP21, RHP24, RHP28]
+official_scope: []
+learning_objectives:
+  - 原典の仮定と結論を二方向の含意で照合する
+  - 形式的な依存件数と実際の使用を区別する
+  - 局所大域対応・theta積分・p進比較の適用条件を確認する
+  - 測度の規格化とK群の消去指数を計算し一様性を判定する
+definitions: []
+theorems:
+  - { id: RHP33-PROP-01, name: "外部定理の二方向照合" }
+  - { id: RHP33-PROP-02, name: "測度変更による内積と係数の変換" }
+  - { id: RHP33-PROP-03, name: "核と像からの消去指数" }
+canonical_examples: ["含意の反例", "測度の定数倍", "Tate twistの符号", "固定次数と一様評価"]
+problem_patterns: [RHP33-A1, RHP33-A2, RHP33-A3, RHP33-A4, RHP33-B1, RHP33-B2, RHP33-B3, RHP33-B4, RHP33-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
