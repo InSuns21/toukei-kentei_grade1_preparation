@@ -1,0 +1,20 @@
+id: "RHP34"
+title: "形式証明と人間向け証明責務の照合"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP1, RHP29, RHP31, RHP32, RHP33]
+official_scope: []
+learning_objectives:
+  - 五つの最終命題の量化と例外を照合する
+  - 条件付き導出と依存公理を区別する
+  - 三版の独立検証と型比較の範囲を判定する
+  - 可読版のA/B/Cから片側評価への接続を再現し自然言語稿の責務を区別する
+definitions: []
+theorems:
+  - { id: RHP34-PROP-01, name: "有限個の証明責務の消去" }
+canonical_examples: ["極の除外", "依存閉包", "条件付き証明", "共体積と次元の規格化"]
+problem_patterns: [RHP34-A1, RHP34-A2, RHP34-A3, RHP34-A4, RHP34-B1, RHP34-B2, RHP34-B3, RHP34-B4, RHP34-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
