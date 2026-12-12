@@ -101,7 +101,19 @@ $$
 -\omega-\log(v/\pi)=-\gamma+\lambda_1.
 $$
 
-$\phi(a_t)=a_t(\log a_t-1)$ を展開して $AQ$ を二重和に直すと、右辺の誤差以外は $P$ に一致する。平均後に A1 を使えば結論を得る。
+$\phi(a_t)=a_t(\log a_t-1)$、$A=\sum_t a_t$ を代入し、同じ添字の和に展開する。
+
+$$
+\begin{aligned}
+m\sum_t(\phi(a_t)-a_t\omega)-AQ
+&=\sum_{j,t}a_t\left(\log a_t-1-\omega
+-\frac1f\sum_\rho\log(w_{j\rho}v/\pi)\right)\\
+&=\sum_{j,t}a_t\left(\log a_t-1-\gamma+\lambda_1
+-\frac1f\sum_\rho\log w_{j\rho}\right)=P.
+\end{aligned}
+$$
+
+この上界は $u$ に依存しないので平均しても成立し、A1 を使えば結論を得る。
 <!-- proof-end -->
 
 各条件の役割は、A1 が素数和と整除性の比較、A2 が格子の局所損失、A3 が周期写像の平均傾き、A4 が複素素点での大きさ、A5 が捻りの局所項、A6 が補助素数の下界、A7 が基礎格子の下界である。A6 の誤差だけは $A$ 倍される。この定理は七条件を満たす格子の存在定理ではない。
@@ -115,7 +127,11 @@ $$
 \Phi=\{(0,e,h)\},\quad f=|\Phi|=2|H|
 $$
 
-とする。$p_t(e_1,e_2,h)=(e_1+1,e_2+1,h+t)$ は補集合から $\Phi$ への全単射である。文字は群から複素単位円への準同型とする。$G_\psi$ は文字ごとの中心化した素数冪和であり、$\Lambda$ は von Mangoldt 関数である。非自明文字では
+とする。$p_t(e_1,e_2,h)=(e_1+1,e_2+1,h+t)$ は補集合から $\Phi$ への全単射である。第一・第二座標は法2、$h,t\in H$ であり、$p_t$ の逆は二座標を反転し第三座標から $t$ を引く。以後、重みの添字 $t$ は有限集合 $T\subset H$ の元であり、第2節の整数添字と一対一に対応させる。文字は群から複素単位円への準同型、すなわち $\psi(g+h)=\psi(g)\psi(h)$ を満たす写像とする。$\widehat{\mathcal G}$ は全ての文字の集合、$1$ は値が常に1の自明文字、上線は複素共役を表す。
+
+素数 $p$ ごとに部分群 $I_p$ と元 $\sigma_p$ を指定し、$\psi(p^i)=|I_p|^{-1}\sum_{h\in I_p}\psi(i\sigma_p+h)$ とする。素数冪以外は零でよい（$\Lambda(n)=0$）。これは分岐した素数も扱うため、単一のFrobenius元ではなく剰余類全体の平均を使う規約である。有限集合 $S_0$ に属する素数では $I_p\subset\Phi,\sigma_p\in\Phi$、特別な素数 $d\notin S_0$ では $I_d=\{0,(1,0,0)\}$、それ以外では $I_p=\{0\}$ とする。$g_i$ は $i\sigma_d+I_d$ の補集合に属する唯一の元、$\chi_1(e_1,e_2,h)=(-1)^{e_1}$ と書く。
+
+群の元と正整数は異なる対象であり、上の平均によって正整数上の文字の値を定義する。$G_\psi$ は文字ごとの中心化した素数冪和であり、$\Lambda$ は [von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) である。以下、和の添字は正整数を走り、$0<y<1$ では空和とする。[原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) をこの有限群模型に拡張し、非自明文字ごとに複素定数 $\ell_\psi$ を指定する。非自明文字では
 
 $$
 G_\psi(y)=\sum_{n\le y}\Lambda(n)\psi(n)(y/n-1)+\ell_\psi y,
@@ -148,10 +164,29 @@ $$
 <!-- definition-example-start: def-rhp31-excess -->
 **定義の確認**
 
-$H=\{0\}$、$a=1$、$w$ は定数2とする。$\Phi$ と補集合はいずれも2元、$p_0$ は第一・第二成分を反転する全単射である。文字は4個。評価点は全て $1/2$ なので素数冪和は空である。非自明文字の定数を $\ell_\psi=0$ とした模型では非自明文字の寄与は零で、自明文字の値は $G_1(1/2)=(\log2+1+\gamma)/2$。内側の和は各点で $\log2+1+\gamma$ であり、2点を足して $f=2$ で割るので余剰項は $\log2+1+\gamma$ となる。
-<!-- definition-example-end -->
+$H=\{0\}$、$a=1>0$、$t=0$、$w$ は定数2とする。第三座標を省くと $\Phi=\{(0,0),(0,1)\}$、補集合は $\{(1,0),(1,1)\}$。$p_0$ はそれぞれ $(0,1),(0,0)$ に写すので全単射であり、$w$ は両点で正である。文字は
 
-素数 $p$ ごとに部分群 $I_p$ と元 $\sigma_p$ を指定し、$\psi(p^i)=|I_p|^{-1}\sum_{h\in I_p}\psi(i\sigma_p+h)$ とする。素数冪以外は零でよい（$\Lambda(n)=0$）。これは分岐した素数も扱うため、単一のFrobenius元ではなく剰余類全体の平均を使う規約である。有限集合 $S_0$ に属する素数では $I_p\subset\Phi,\sigma_p\in\Phi$、特別な素数 $d\notin S_0$ では $I_d=\{0,(1,0,0)\}$、それ以外では $I_p=\{0\}$ とする。$g_i$ は $i\sigma_d+I_d$ の補集合に属する唯一の元、$\chi_1(e_1,e_2,h)=(-1)^{e_1}$ と書く。
+$$
+\psi_{r,s}(e_1,e_2)=(-1)^{re_1+se_2},
+\qquad r,s\in\{0,1\}.
+$$
+
+座標の加法で指数が加算されるので準同型である。二つの生成元の像は二乗が1なので、この4個以外にはない。例えば $d=2$、$S_0=\varnothing$、全ての $\sigma_p=0$ として上の素数の規約を満たせる。評価点は全て $1/2$ なので素数冪和は空である。非自明文字の定数を $\ell_\psi=0$ とした模型では非自明文字の寄与は零で、自明文字の値は $G_1(1/2)=(\log2+1+\gamma)/2$。内側の和は各点で $\log2+1+\gamma$ であり、
+
+$$
+\mathrm{De}(1,0,w)=\frac12\cdot2\cdot2G_1(1/2)
+=\log2+1+\gamma.
+$$
+
+分母2は $f$、二つの因子2は補集合の元の個数と重みである。空和だけでなく $a=6$、$\sigma_2=(0,1)$ に変更した場合を確認する。$I_2=\{(0,0),(1,0)\}$ だから
+
+$$
+\psi_{r,s}(2)=\frac{(-1)^s+(-1)^{r+s}}2
+=\begin{cases}(-1)^s&r=0,\\0&r=1.\end{cases}
+$$
+
+引数3では素数3の重みは零、素数2の重みは $1/2$。補集合の $(1,1)$ では二つの $r=0$ の文字の寄与が加わり、$(1,0)$ では打ち消し合う。素数冪和の寄与は $(2/2)\cdot2\cdot(\log2)/2=\log2$。自明文字の中心化の寄与は $6(1+\gamma-\log3)$ なので、その和が $\mathrm{De}(6,0,w)$ となる。
+<!-- definition-example-end -->
 
 <a id="prop-rhp31-excess-identity"></a>
 
@@ -179,7 +214,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-文字の直交性は、非零元 $z$ に対して $\psi_0(z)\ne1$ の文字を選び、全ての文字を $\psi_0$ 倍して和が不変であることから従う（有限可換群を巡回群の直積に分ければその文字を選べる）。従って
+文字の直交性は、非零元 $z$ に対して $\psi_0(z)\ne1$ の文字を選び、全ての文字を $\psi_0$ 倍して和が不変であることから従う（有限可換群を巡回群の直積に分ければその文字を選べる）。文字の数は $|\mathcal G|=2f$ なので、$\sum_\psi\psi(z)$ は $z=0$ で $2f$、それ以外で0となる。整数上の文字の定義を代入すると
+
+$$
+\frac1{2f|I_p|}\sum_{h\in I_p}\sum_\psi\psi(i\sigma_p+h-g)
+=\frac1{|I_p|}\sum_{h\in I_p}\mathbf1_{i\sigma_p+h=g}.
+$$
+
+$\mathbf1$ は条件が真なら1、偽なら0の指示関数である。該当する $h$ は高々一つなので、
 
 $$
 c_g(p^i)=\frac1{2f}\sum_\psi\overline{\psi(g)}\psi(p^i)
@@ -208,7 +250,7 @@ $$
 補集合は $\Phi$ の一つの剰余類である。$\Phi$ 上で非自明な文字の和は平行移動によって零になる。$\Phi$ 上で自明な文字は商の位数が2なので $1,\chi_1$ だけである。$\chi_1$ の補集合上の値は全て $-1$。従って最後の項の総和は $a\ell_{\chi_1}$。$p_t$ の全単射性で対数の和を $\Phi$ 上の和に戻すと結論を得る。
 <!-- proof-end -->
 
-実際の数体では $I_p$ は惰性群（慣性群、剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。$\ell_\psi=L'(1,\chi_\psi)/L(1,\chi_\psi)$ は対応する原始指標の対数微分とする。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
+実際の数体では $I_p$ は惰性群（慣性群、剰余体に自明に作用する部分群）、$\sigma_p$ は剰余体のFrobeniusの持ち上げである。$\chi_\psi$ は対応する [原始Dirichlet文字](../../ANT/ANT3/index.md#def-ant3-primitive) とし、整数上の上の平均は素数冪での $\chi_\psi$ の値に対応する。$\ell_\psi=L'(1,\chi_\psi)/L(1,\chi_\psi)$ は対応する [Dirichlet L関数](../../ANT/ANT3/index.md#def-ant3-l-function) の対数微分を $s=1$ で評価したものとする。プライムは文字を固定した複素変数 $s$ についての微分であり、非自明文字では [境界非零性](../RHP1/index.md#thm-rhp1-dirichlet-boundary) によって分母は零でない。$\chi_1$ は実二次文字なので $\ell_{\chi_1}$ は実数である。
 
 [七条件の会計不等式](#thm-rhp31-accounting) の $S$ に $S(a_t,t,w_j)$ の総和、$\lambda_1$ に $\ell_{\chi_1}$ を代入する。[素数和の余剰恒等式](#prop-rhp31-excess-identity) の実部を全ての $t,j$ で足せば
 
@@ -221,7 +263,7 @@ $$
 
 再構成稿 §18.3 の鎖の記録とは、各尺度 $x$ で構成すべき格子、補助素数とその数値評価 K1〜K8 をまとめたものである。ここではその存在を仮定して、七条件に必要な誤差の作り方を再現する。
 
-記号を整理する。$y=x^\varepsilon$、$b=e^y$、$a=xb$、$X'=e^{x^{\varepsilon/3}}$、$b'=a/X'$、$n=|H|$、$N_T=|T|$、$N_2=|T_2|$ とし、
+記号を整理する。$x\ge1$ は尺度、$\varepsilon>0$ は固定した小さい実数、$m,k$ は正整数（liftの回数とレベルの大きさ）、$T\subset H$ と $T_2\subset A_0\subset H$ は非空の選択集合、$A_0$ は [前講のhost fieldの構成](../RHP30/index.md#prop-rhp30-host) での固定文字の核である。$y=x^\varepsilon$、$b=e^y$、$a=xb$、$X'=e^{x^{\varepsilon/3}}$、$b'=a/X'$、$n=|H|$、$N_T=|T|$、$N_2=|T_2|$ とし、
 
 $$
 \begin{aligned}
@@ -231,7 +273,7 @@ B_0&=2nmb\,y,\quad N_c=N_2kb\,y^2/n^2,\quad X''=xnX',\\
 \end{aligned}
 $$
 
-$\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とし、$E_u=\sum_j E_{u,j}$、$s=\langle\mu^N-h\rangle$、$u_F=\max_u(\mu_{\max}(N_u)-h_u)-s$ と置く。最大傾きは [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) に従うので $u_F\ge0$。
+$\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とし、$\mathcal W$ は有限非空の添字集合、$N_u,M_u,R$ は正階数のHermitian格子とし、$\mu^N_u=\mu(N_u),\ \mu^M_u=\mu(M_u),\ \mu^C=\mu(R^\vee)$ と第2節の記号を対応させる（双対は直後に説明する）。$E_{u,j}$ は局所項、$E_u=\sum_{j=1}^m E_{u,j}$、$s=\langle\mu^N-h\rangle$、$u_F=\max_{u\in\mathcal W}(\mu_{\max}(N_u)-h_u)-s$ と置く。$d_u>0$ は第2節の平均の重みである。[極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の最大傾きは全体の傾き以上なので、各 $u$ で $\mu^N_u-h_u\le\max_{u'}(\mu_{\max}(N_{u'})-h_{u'})$。正の重みで平均すると $s$ もこの最大値以下となり、$u_F\ge0$ である。
 
 原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾き、$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は $R$ の代数的双対（値が整数環に入る線形写像の格子）で、各無限素点では双対ノルムを用いる。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
 
@@ -317,7 +359,7 @@ $$
 $-uX\le0$、$H_0\le Xb$ であり、$\log(1+X)=\int_0^X(1+t)^{-1}dt\ge X/(1+X)$。従って右辺は $U\log(1+X)+b\log(1+X)$ 以下である。
 <!-- proof-end -->
 
-K4 により K3 に $H_0=x^{C_H}b$ を入れられる。[傾きの広がりの対数評価](#lem-rhp31-spread) と $(1-\delta)^{-1}\le2$ から
+K4 から $s-\mu_{\min}(R^\vee)=s+\mu_{\max}(R)\le x^{C_H}b$ であり、$x^{C_H}b>0$ なので K3 に $H_0=x^{C_H}b$ を入れられる。[傾きの広がりの対数評価](#lem-rhp31-spread) と $(1-\delta)^{-1}\le2$ から
 
 $$
 e_3=\log|\mathcal W|+8\log(1+x^{C_H})(U+b)+12b
@@ -476,7 +518,7 @@ $$
 
 第4節の七条件、[七条件の会計不等式](#thm-rhp31-accounting)、[素数和の余剰恒等式](#prop-rhp31-excess-identity)、[七誤差の一様吸収](#prop-rhp31-error) を順に使うと $C=\kappa+1$ が得られる。
 
-原稿の想定 $e_D=2,e_L=0$ なら $C=3$ である。$C_*,C_H$ は $\varepsilon$ に依存してよいが、指数 $C$ を $\varepsilon$ に依存させてはならない。
+原稿の想定 $e_D=2,e_L=0$ なら $C=3$ である。$C_*,C_H$ は $\varepsilon$ に依存してよいが、指数 $C$ を $\varepsilon$ に依存させてはならない。従って鎖の記録の指数 $e_D,e_L$ には $\varepsilon$ と尺度 $x$ に依存しない上界が必要である。
 
 解析側への出口は [原稿 §4 の点評価](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec4_point.tex) である。ここで必要な三つの解析的評価を先に明記する。$x\ge3$、$|a_t/b-x|\le1$、$b'X'=xb$ とし、全ての文字について
 
@@ -538,7 +580,7 @@ $$
 前講の節点条件と補助素数評価により $2f(x+1)\omega'\le1/x$、$6f(x+1)\eta'\le b/x$ を満たすものを選ぶ。最後の行は $4/(x\delta_2)\le4x^{\varepsilon-1}$ 以下。$\nu=o x^{-1+\varepsilon}$、固定文字の $|G_\psi(x)|=O(x)$、$|\Psi_0|=4o$、$M_0=O(\log x)$ から文字分布誤差とこの損失の和は $O(x^\varepsilon+\log x)$ であり、十分大きい $x$ で $(3/13)x^{1/2+(C+3)\varepsilon}$ 以下となる。[平方根尺度の規格化](#prop-rhp31-normalization) の $10/13$ を加え、固定文字の冪から誘導される原始文字を $\chi^{(i)}$ として
 
 $$
-G(x)+\frac1{3o+1}\sum_{i=1}^{o-1}G_{\chi^{(i)}}(x)
+G(x)+\frac1{3o+1}\sum_{i=1}^{o-1}\operatorname{Re}G_{\chi^{(i)}}(x)
 \le x^{1/2+(C+3)\varepsilon}+\sum_{\psi\in\Psi_0\setminus K}|G_\psi(x)|
 $$
 
@@ -546,11 +588,11 @@ $$
 
 [区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の零点の留数の符号に基づく議論を、原稿 §2 の正係数の文字付き版で適用する。係数 $1/(3o+1)>0$ である。各零点 $\rho$ における変換の留数は $-c_\rho/(\rho(\rho-1))$ で、$c_\rho$ は零点位数の非負線形結合である（実部を取る文字の項は共役文字と二等分する）。一つでも位数が正なら $c_\rho>0$ で相殺しない。
 
-実零点 $0<\rho<1$ では分母が負なので留数は正である。$\varepsilon$ を $1/2+(C+4)\varepsilon<1$ となる範囲に制限して、原稿の区間版判定を適用すれば、$\operatorname{Re}s>1/2+(C+4)\varepsilon$ に零点がない。
+実零点 $0<\rho<1$ では分母が負なので留数は正である。区間版判定の証明では、実中心 $\sigma>2$ に最も近い極が実零点 $\rho$ である場合も扱う必要がある。その極が一意に最も近ければ、正の留数 $c$ により Taylor 係数 $A_j(\sigma)=c(\sigma-\rho)^{-j-1}+O(r^{-j})$ は正の主項を持つ（$r>\sigma-\rho$ は次の極より手前の半径）。同じ距離の非実極があれば、中心をその虚部側に移して距離を短くする前講の議論を使える。従って実零点の場合にも符号による打消しは起こらない。$\varepsilon$ を $1/2+(C+4)\varepsilon<1$ となる範囲に制限して、原稿の区間版判定を適用すれば、$\operatorname{Re}s>1/2+(C+4)\varepsilon$ に零点がない。
 
 仮に実部 $\beta>1/2$ の零点があれば $0<\varepsilon<(\beta-1/2)/(C+4)$ を許容範囲内で選び矛盾する。
 
-$o=1$ はゼータ関数の場合で、$o>1$ は第一冪が目的の原始文字である。非原始文字への移行と対称性は先行講義の原始化・関数等式による。
+$o=1$ はゼータ関数の場合で、$o>1$ は第一冪が目的の原始文字である。非原始文字への移行は [原始化と臨界帯の零点](../RHP1/index.md#prop-rhp1-imprimitive-strip)、対称性は [原始文字の零点反射](../RHP1/index.md#thm-rhp1-primitive-reflection) による。
 
 この出口は原稿の Selmer窓・鎖の記録の存在を証明したものではない。また $Y$ を任意に大きく取れることと、全ての十分大きい $Y$ で窓を作れることは異なる。必要なのは前者である。
 
@@ -628,7 +670,7 @@ R(x)\le \varphi(q_0)(\log b)^6/m+|R(x_1)|+
 (\log b)|R_1(x_1)|
 $$
 
-を得る別の解析的還元を使う。$R$ は RHP2 の余項（固定法 $q_0$）、$R_1$ は法1の場合。前講の尺度と短い余項の評価 $|R(x_1)|,|R_1(x_1)|\le x^{-2}$ を入れると
+を得る別の解析的還元を使う。$R$ は [RHP2の余項](../RHP2/index.md#def-rhp2-remainder)（固定法 $q_0$）、$R_1$ は法1の場合。前講の尺度と短い余項の評価 $|R(x_1)|,|R_1(x_1)|\le x^{-2}$ を入れると
 
 $$
 R(x)\le64\varphi(q_0)x^{-1/2+6\varepsilon}+x^{-2}+2x^{\varepsilon-2}
@@ -656,7 +698,7 @@ $d_1=2,d_2=3$、$\mu^N=(7,10)$、$h=(1,4)$、$e_3=1$ のとき A3 が与える�
 $m=3,A=4,g=2,Q=5,e_5=1,e_6=1/2$ とする。$E_u-A\log T_u$ の上界を求めよ。
 
 <!-- solution-start -->
-A5 より $E_u\le3\cdot4\cdot2+1=25$。A6 より $\log T_u\ge5+6-1/2=10.5$。差は $25-4\cdot10.5=-17$ 以下。式で書けば $-AQ+e_5+Ae_6=-20+1+2=-17$ で一致する。
+[七条件の会計不等式](#thm-rhp31-accounting) の A5 より $E_u\le3\cdot4\cdot2+1=25$。A6 より $\log T_u\ge5+6-1/2=10.5$。差は $25-4\cdot10.5=-17$ 以下。式で書けば $-AQ+e_5+Ae_6=-20+1+2=-17$ で一致する。
 <!-- solution-end -->
 
 <a id="ex-rhp31-a3"></a>
@@ -676,7 +718,14 @@ $i=1$ の剰余類は $\{(0,1),(1,1)\}$ で $g_1=(1,1)$、$i=2$ は $2\sigma_d=(
 二次元の整数格子で $F=3\mathbb Z\times2\mathbb Z$ と $\mathbb Z^2$ の指数と二乗共体積比を求めよ。
 
 <!-- solution-start -->
-商は $\mathbb Z/3\mathbb Z\times\mathbb Z/2\mathbb Z$ なので指数6。標準ユークリッド内積で基底 $(3,0),(0,2)$ のGram行列式は $9\cdot4=36$、標準格子では1である。対数比は $\log36=2\log6$ であり、[有理Gram行列式と局所損失の会計](../RHP18/index.md#prop-rhp18-determinant-budget) の指数の二倍と整合する。
+商は $\mathbb Z/3\mathbb Z\times\mathbb Z/2\mathbb Z$ なので指数6。二乗共体積は基底ベクトルの内積を成分とするGram行列の行列式である。標準ユークリッド内積で基底 $v_1=(3,0),v_2=(0,2)$ とすると
+
+$$
+(\langle v_i,v_j\rangle)_{i,j=1}^2
+=\begin{pmatrix}9&0\\0&4\end{pmatrix}.
+$$
+
+二乗共体積は $9\cdot4=36$、標準格子では基底が正規直交するので1である。対数比は $\log36=2\log6$ であり、[有理Gram行列式と局所損失の会計](../RHP18/index.md#prop-rhp18-determinant-budget) の指数の二倍と整合する。
 <!-- solution-end -->
 
 <a id="ex-rhp31-b1"></a>
@@ -758,7 +807,7 @@ $n\le d_T$ と $M+L\ge0$ から $nmr_0\le d_T(4L+2I_0)$。$4/b^2\le1/2$ だか�
 $C=3$ で実部 $0.53$ の零点が存在すると仮定する。$\varepsilon$ の選択を示し、窓の一点でだけ評価を証明しても足りない理由を述べよ。
 
 <!-- solution-start -->
-$C+4=7$。許容上限を $\varepsilon_1>0$ として $\varepsilon=\min(\varepsilon_1/2,0.002)$ を選ぶと $1/2+7\varepsilon\le0.514<0.53$。第6節の片側判定の仮定に必要なのは任意に大きい $Y$ に対する全区間 $[Y,Y^{3/2}]$ の上界である。一点で小さくても他の点で大きい余項を排除できず、区間版の符号・零点の議論を適用できない。固定した $C$ だからこそこの $\varepsilon$ を先に選べる。
+$C+4=7$。許容上限を $\varepsilon_1>0$ として $\varepsilon=\min(\varepsilon_1/2,0.002)$ を選ぶと $1/2+7\varepsilon\le0.514<0.53$。[区間上の片側判定](../RHP4/index.md#thm-rhp4-interval-landau) の仮定に必要なのは任意に大きい $Y$ に対する全区間 $[Y,Y^{3/2}]$ の上界である。一点で小さくても他の点で大きい余項を排除できず、区間版の符号・零点の議論を適用できない。固定した $C$ だからこそこの $\varepsilon$ を先に選べる。
 <!-- solution-end -->
 
 ## 9. 次講
