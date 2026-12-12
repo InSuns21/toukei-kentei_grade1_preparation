@@ -31,7 +31,7 @@ $du,dv$ は座標の一部なので独立です。[光的超曲面の退化誘�
 <!-- definition-example-start: def-aqg11-double-null -->
 ### 例：平坦時空の二重光的座標
 
-上の変換は逆変換があるので座標です。元の逆計量は $\operatorname{diag}(-1,1,1,1)$ であり、$du=(dt-dx)/\sqrt2$、$dv=(dt+dx)/\sqrt2$ だから
+**定義の確認**：上の変換は逆変換があるので座標です。元の逆計量は $\operatorname{diag}(-1,1,1,1)$ であり、$du=(dt-dx)/\sqrt2$、$dv=(dt+dx)/\sqrt2$ だから
 
 $$
 g^{-1}(du,du)=(-1+1)/2=0,\qquad
@@ -132,7 +132,7 @@ $X$ は接ベクトルなので、$k$ の面外への延長を変えても $\nab
 <!-- definition-example-start: def-aqg11-normal-connection -->
 ### 例：平坦時空の平面と規格化の変更
 
-第1節の平坦座標で $S=\{u=v=0\}$、$k=\partial_v,\ell=\partial_u$ とすると、両者は一定で光的、内積は $-1$、切断面に直交します。計量成分が一定なので接続係数は零、従って $\zeta=0$。
+**定義の確認**：第1節の平坦座標で $S=\{u=v=0\}$、$k=\partial_v,\ell=\partial_u$ とすると、両者は一定で光的、内積は $-1$、切断面に直交します。計量成分が一定なので接続係数は零、従って $\zeta=0$。
 
 $k'=e^{y^1}k,\ell'=e^{-y^1}\ell$ とすると、正の倍率なので未来向き、光的条件と内積は保たれます。$\nabla_{\partial_1}k'=e^{y^1}k$、$\nabla_{\partial_2}k'=0$ なので $\zeta'(\partial_1)=-1$、$\zeta'(\partial_2)=0$。すなわち $\zeta'=-dy^1$ です。
 <!-- definition-example-end -->
@@ -400,7 +400,7 @@ g_{u1}=-2v,\quad g_{u2}=4v,\quad
 g_{uv}=-1,\quad g_{vA}=0.
 $$
 
-計量両立性で $\partial_Ag_{vu}$ と $\partial_vg_{Au}$ を展開し、$\partial_ug_{Av}$ の展開を引く。座標ベクトルが可換で捩率が零なので、残る項は $2g(\nabla_{\partial_A}\partial_v,\partial_u)$ である。[法線接続1形式](#def-aqg11-normal-connection)の定義から
+計量両立性で $\partial_Ag_{vu}$ と $\partial_vg_{Au}$ を展開し、$\partial_ug_{Av}$ の展開を引く。座標ベクトルが可換で捩率が零なので、残る項は $2g(\nabla_{\partial_A}\partial_v,\partial_u)$ である。[交差面の光的法線接続1形式](#def-aqg11-normal-connection)の定義から
 
 $$
 2\zeta_A=\partial_Ag_{vu}+\partial_vg_{Au}-\partial_ug_{Av}
