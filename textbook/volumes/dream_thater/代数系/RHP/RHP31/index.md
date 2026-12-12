@@ -233,7 +233,7 @@ $$
 
 $\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とし、$E_u=\sum_j E_{u,j}$、$s=\langle\mu^N-h\rangle$、$u_F=\max_u(\mu_{\max}(N_u)-h_u)-s$ と置く。最大傾きは [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) に従うので $u_F\ge0$。
 
-原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾き、$R^\vee$ は双対格子である。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
+原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾き、$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は $R$ の代数的双対（値が整数環に入る線形写像の格子）で、各無限素点では双対ノルムを用いる。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
 
 - K1: $S-\Gamma\le C_*N_Tmby^{e_L}$、$0\le\mathcal I\le C_*N_Tmby^{e_L}$。
 - K2: 上側・下側の二つの傾き評価
@@ -339,7 +339,7 @@ $$
 
 ## 5. 誤差の一様な吸収
 
-前講の尺度と [原稿 §18.5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec18_assembly.tex) のサイズ補題から、十分大きい $x$ で次を使用する。
+十分大きい $x$ を取り、以下の尺度条件を用いる（外部文献：[原稿 §18.5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec18_assembly.tex)）。
 
 $$
 \begin{gathered}
@@ -611,7 +611,7 @@ $\log3<2$ であり、$l\ge100$ では $l^2-88l=l(l-88)\ge1200>80$。従って�
 
 実際の Lean の尺度は $(\log b)^{100}\le x$、$x^{10^6}\le x_1$、$x_1^{10^6}\le b$、$\log\log b\ge10^{12}P.\mathrm{constantBound}$ などであり、最後の比較は Data の HasLogBound によって証明されている。本講の $l\ge100$ は数値比較だけに十分な明示的条件であり、許容データの全条件を置き換えるものではない。Leanの $M$ は非負であるため $M+L\ge0$ も成立する。ここでの $r_0$ は前節の De の総和と同一の式ではない。
 
-[可読版 OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) は主不等式から
+[可読版 OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) では次の評価を導いている。
 
 $$
 R(x)\le \varphi(q_0)(\log b)^6/m+|R(x_1)|+
