@@ -1,0 +1,28 @@
+id: AQG11
+title: "二重光的座標と自由初期データ"
+volume: foundations
+status: supplementary
+prerequisites: [AQG10]
+official_scope: []
+learning_objectives:
+  - 二重光的座標の条件と計量表示を導く
+  - 光線方向のアフィン媒介と規格化変更を区別する
+  - 交差面の法線接続と面積勾配の変換を計算する
+  - 形状の二関数表示と交差面整合条件を導く
+  - 自由形状データと面積制約および局所存在を区別する
+definitions:
+  - { id: AQG11-DEF-01, name: 二重光的座標 }
+  - { id: AQG11-DEF-02, name: 交差面の光的法線接続1形式 }
+theorems:
+  - { id: AQG11-PROP-01, name: 二重光的計量の表示 }
+  - { id: AQG11-PROP-02, name: 光的法線接続と面積勾配の規格化変換 }
+  - { id: AQG11-PROP-03, name: 形状データの二関数表示と交差面整合 }
+canonical_examples:
+  - 平坦時空の二重光的座標
+  - 規格化変更した平面の法線接続
+  - 二枚の初期面の形状と面積制約
+problem_patterns: [AQG11-NULL, AQG11-SHIFT, AQG11-SHAPE, AQG11-BOOST, AQG11-AFFINE, AQG11-CORNER, AQG11-CONSTRAINT, AQG11-CONNECTION, AQG11-DATA]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
