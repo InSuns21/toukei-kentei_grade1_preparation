@@ -181,7 +181,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$x\in A$ に対し $h(vx)=vh(x)=0$。従って $vx\in\ker h$ であり $uvx=0$。生成元を $x_1,\dots,x_s$ とする（必要なら零元で補う）。任意の元は整数係数の和で書け、$uvx_i=0$ より各係数を $uv$ で割った余りに置き換えられる。各余りは $0,\dots,uv-1$ の $uv$ 通りなので全ての元は高々 $(uv)^s$ 個である。
+$x\in A$ に対し $h(vx)=vh(x)=0$。従って $vx\in\ker h$ であり $uvx=0$。[生成元数と消去整数による位数評価](../RHP28/index.md#prop-rhp28-generator-exponent) をここで適用できる。具体的に生成元を $x_1,\dots,x_s$ とする（必要なら零元で補う）。任意の元は整数係数の和で書け、$uvx_i=0$ より各係数を $uv$ で割った余りに置き換えられる。各余りは $0,\dots,uv-1$ の $uv$ 通りなので全ての元は高々 $(uv)^s$ 個である。
 <!-- proof-end -->
 
 $A=\mathbb Z/16\mathbb Z$、$B=\mathbb Z/4\mathbb Z$、$h$ を剰余写像とすれば核は $0,4,8,12$ である。$u=v=4$ が使え、$s=1$ なので上界16は実際の位数に一致する。一方、$A=B=\mathbb Z$、$h$ が恒等写像なら核を消す整数1は存在するが像を消す正整数は存在しない。
@@ -197,7 +197,7 @@ $A=\mathbb Z/16\mathbb Z$、$B=\mathbb Z/4\mathbb Z$、$h$ を剰余写像とす
 | 素数窓 C7/C9（旧表 V1–2） | Gallagher Th.7、Thorner–Zaman、Stark（固定稿 §18.7 の引用） | 例外零点の排除範囲、導手と尺度、定数の一様性。原典の逐式比較は残る |
 | 弱い基底変換 | Labesse Cor.5.3、§5.1 | 体の次数・条件 (*)・離散系列、分岐素点の別定理 |
 | theta積分と周期（V5–6, V13） | Kudla–Rapoport §7、Gan–Qiu–Takeda Th.11.4 | 同じ双対対・試験ベクトル・測度・下段消滅、局所因子の評価 |
-| mass・形式次数（V14及び族別表） | 固定稿の counting engine、Harish-Chandra・Siegelの引用 | 局所測度、安定化群の重み、行列係数の内積。個別の原典比較は残る |
+| mass・形式次数（V14及び族別表） | 固定稿の counting engine、Harish-Chandra・Siegelの引用、[RHP17の重複度誤差](../RHP17/index.md#prop-rhp17-pretrace-multiplicity-error) | 局所測度、安定化群の重み、行列係数の内積。個別の原典比較は残る |
 | 共体積（V7, V11–12） | [鎖の条件付き共体積評価](../RHP21/index.md#thm-rhp21-assembly) | 整数モデル、深いレベルでの一様性 |
 | 局所Galois入力（V8–9） | Berger Th.0.6、固定稿 §18.7 | 文字の符号、格子の持上げ、局所大域の次数比較 |
 | K群の代替経路 | Mathew Th.6.3、RHP28–29 | 比較定理、安定範囲、像の消去、生成元数の一様性 |
@@ -302,7 +302,7 @@ $2$ では $\lceil5/2\rceil+3=6$、$3$ では $\lceil8/4\rceil+1=3$、$5$ では
 
 - Level: C
 
-原典が正の全体積 $\tau=2$ の測度で、正整数 $n$ ごとに単位ベクトルから作った関数 $f_{x,n}$（$x\ge1$）について
+原典が正の全体積 $\tau=2$ の測度で、正整数 $n$ ごとに二乗可積分関数 $f_{x,n}$（$x\ge1$）について
 
 $$
 \int_D |f_{x,n}|^2\,d\mu\le C_n x^{-1/2}
