@@ -5,3 +5,4 @@
 2. [AQG2 関係的観測量は何に対して不変か](textbook/volumes/dream_thater/物理系/AQG/AQG2/index.md)
 3. [AQG3 有限時空領域・因果ダイヤモンド](textbook/volumes/dream_thater/物理系/AQG/AQG3/index.md)
 4. [AQG4 四脚場と局所Lorentz対称性](textbook/volumes/dream_thater/物理系/AQG/AQG4/index.md)
+5. [AQG5 スピン接続・曲率・捩率](textbook/volumes/dream_thater/物理系/AQG/AQG5/index.md)
