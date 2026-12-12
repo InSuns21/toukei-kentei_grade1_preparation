@@ -1,0 +1,37 @@
+chapter: MCR27
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR26, MCR18, MCR4]
+forward_references: []
+concepts:
+  - id: cryptography.key-encapsulation-mechanism
+    name: "鍵カプセル化機構"
+    aliases: ["KEM"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（鍵カプセル化機構）"]
+    requires: [cryptography.correctness]
+  - id: cryptography.kem-ind-cca
+    name: "KEMのIND-CCA安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（KEMのIND-CCA安全性）"]
+    requires: [cryptography.key-encapsulation-mechanism, cryptography.distinguishing-advantage, cryptography.negligible-function]
+  - id: cryptography.kem-dem-hybrid-encryption
+    name: "KEM・DEMハイブリッド暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（KEM・DEMハイブリッド暗号）"]
+    requires: [cryptography.key-encapsulation-mechanism, cryptography.aead]
+  - id: cryptography.kem-dem-correctness
+    name: "ハイブリッド暗号の完全正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ハイブリッド暗号の完全正当性）"]
+    requires: [cryptography.kem-dem-hybrid-encryption, cryptography.correctness]
+  - id: cryptography.kem-aead-composition-security
+    name: "KEMとAEADの合成安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（KEMとAEADの合成安全性）"]
+    requires: [cryptography.kem-ind-cca, cryptography.kem-dem-hybrid-encryption, cryptography.nonce-respecting-aead-security, cryptography.public-key-ind-cpa]
