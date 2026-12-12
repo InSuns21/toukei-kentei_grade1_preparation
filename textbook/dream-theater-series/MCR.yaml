@@ -87,7 +87,7 @@ chapters:
     title: "ランダムオラクルと安全性評価"
   - id: MCR21
     path: textbook/volumes/dream_thater/計算系/MCR/MCR21
-    status: planned
+    status: completed
     title: "数論アルゴリズムと素数生成"
   - id: MCR22
     path: textbook/volumes/dream_thater/計算系/MCR/MCR22

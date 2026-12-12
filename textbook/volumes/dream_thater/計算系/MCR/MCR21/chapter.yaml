@@ -1,0 +1,25 @@
+id: MCR21
+title: "数論アルゴリズムと素数生成"
+volume: foundations
+status: supplementary
+prerequisites: [NT1, NT2, NT8, CPLX1, F0-00P2A, F0-00P3]
+official_scope: []
+learning_objectives:
+  - 入力ビット長に対する剰余累乗の正当性と費用を説明できる
+  - 拡張Euclid法の係数更新から逆元を構成できる
+  - Miller–Rabin検査の素数受理と合成数誤判定界を証明できる
+  - 反復候補生成の停止回数と出力誤りを区別して評価できる
+definitions:
+  - { id: MCR21-DEF-01, name: "Miller–Rabin検査" }
+theorems:
+  - { id: MCR21-THM-01, name: "二進法による剰余累乗" }
+  - { id: MCR21-THM-02, name: "拡張Euclid法の係数更新" }
+  - { id: MCR21-THM-03, name: "素数の完全受理" }
+  - { id: MCR21-THM-04, name: "Miller–Rabinの合成数誤判定界" }
+  - { id: MCR21-THM-05, name: "反復素数候補生成の停止と誤り" }
+canonical_examples: [二進累乗, 逆元の構成, 平方列, 合成数の合格底, 生成誤差]
+problem_patterns: [MCR21-A01, MCR21-A02, MCR21-A03, MCR21-A04, MCR21-B01, MCR21-B02, MCR21-B03, MCR21-B04, MCR21-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
