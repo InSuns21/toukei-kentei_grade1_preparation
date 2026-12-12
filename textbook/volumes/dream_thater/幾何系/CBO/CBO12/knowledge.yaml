@@ -1,0 +1,31 @@
+chapter: CBO12
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO11]
+forward_references: []
+concepts:
+  - id: cbo.radial-extension
+    name: 放射状延長
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: cbo.alexander-extension
+    name: Alexander trickによる円板への同相延長
+    kind: theorem
+    introduction: formal
+    requires: [cbo.radial-extension]
+  - id: cbo.double-disk-sphere
+    name: 二円板貼り合わせの位相同相型
+    kind: theorem
+    introduction: formal
+    requires: [cbo.alexander-extension]
+  - id: cbo.high-dimensional-homotopy-sphere-homeomorphism
+    name: 次元6以上の滑らかなホモトピー球面の位相同相
+    kind: theorem
+    introduction: formal
+    requires: [cbo.homotopy-sphere-two-disks, cbo.double-disk-sphere]
+  - id: cbo.radial-extension-differentiability
+    name: 放射状延長の原点での微分可能性
+    kind: proposition
+    introduction: formal
+    requires: [cbo.radial-extension]

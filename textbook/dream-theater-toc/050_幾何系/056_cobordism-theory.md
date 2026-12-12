@@ -12,3 +12,4 @@
 9. [CBO9 Whitehead torsion・K1・Wh群と計算例](textbook/volumes/dream_thater/幾何系/CBO/CBO9/index.md)
 10. [CBO10 s-cobordism定理・torsion零の条件・実現の引用境界](textbook/volumes/dream_thater/幾何系/CBO/CBO10/index.md)
 11. [CBO11 ホモトピー球面から二円板の貼り合わせへ（n>=6）](textbook/volumes/dream_thater/幾何系/CBO/CBO11/index.md)
+12. [CBO12 Alexander trick・位相同相の結論・滑らかな延長の限界](textbook/volumes/dream_thater/幾何系/CBO/CBO12/index.md)

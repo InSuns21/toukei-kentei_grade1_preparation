@@ -1,0 +1,25 @@
+id: CBO12
+title: "Alexander trick・位相同相の結論・滑らかな延長の限界"
+volume: foundations
+status: supplementary
+prerequisites: [CBO11]
+official_scope: []
+learning_objectives:
+  - 放射状延長の定義と原点での連続性を確認できる
+  - 境界同相の逆を延長して円板同相を構成できる
+  - 商空間の写像を構成して二円板貼り合わせの位相同相型を求められる
+  - 次元条件を確認して高次元ホモトピー球面の位相同相を証明できる
+  - 原点での微分可能性を判定し別の滑らかな延長と区別できる
+definitions:
+  - { id: CBO12-DEF-01, name: 放射状延長 }
+theorems:
+  - { id: CBO12-THM-01, name: Alexander trickによる円板への同相延長 }
+  - { id: CBO12-THM-02, name: 二円板貼り合わせの位相同相型 }
+  - { id: CBO12-THM-03, name: 次元6以上の滑らかなホモトピー球面の位相同相 }
+  - { id: CBO12-PROP-01, name: 放射状延長の原点での微分可能性 }
+canonical_examples: [円周の回転, 恒等貼り合わせ, 正規化した対角行列の境界写像]
+problem_patterns: [CBO12-A01, CBO12-A02, CBO12-A03, CBO12-A04, CBO12-B01, CBO12-B02, CBO12-B03, CBO12-B04, CBO12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

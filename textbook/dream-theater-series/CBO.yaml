@@ -15,4 +15,4 @@ chapters:
   - { id: CBO9, path: textbook/volumes/dream_thater/幾何系/CBO/CBO9, status: completed, title: "Whitehead torsion・K1・Wh群と計算例" }
   - { id: CBO10, path: textbook/volumes/dream_thater/幾何系/CBO/CBO10, status: completed, title: "s-cobordism定理・torsion零の条件・実現の引用境界" }
   - { id: CBO11, path: textbook/volumes/dream_thater/幾何系/CBO/CBO11, status: completed, title: "ホモトピー球面から二円板の貼り合わせへ（n>=6）" }
-  - { id: CBO12, path: textbook/volumes/dream_thater/幾何系/CBO/CBO12, status: planned, title: "Alexander trick・位相同相の結論・滑らかな延長の限界" }
+  - { id: CBO12, path: textbook/volumes/dream_thater/幾何系/CBO/CBO12, status: completed, title: "Alexander trick・位相同相の結論・滑らかな延長の限界" }
