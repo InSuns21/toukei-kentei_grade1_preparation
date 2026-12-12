@@ -26,7 +26,7 @@ chapters:
     title: "スピン接続・曲率・捩率"
   - id: AQG6
     path: textbook/volumes/dream_thater/物理系/AQG/AQG6
-    status: planned
+    status: completed
     title: "一次形式のPalatini作用"
   - id: AQG7
     path: textbook/volumes/dream_thater/物理系/AQG/AQG7

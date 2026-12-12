@@ -6,3 +6,4 @@
 3. [AQG3 有限時空領域・因果ダイヤモンド](textbook/volumes/dream_thater/物理系/AQG/AQG3/index.md)
 4. [AQG4 四脚場と局所Lorentz対称性](textbook/volumes/dream_thater/物理系/AQG/AQG4/index.md)
 5. [AQG5 スピン接続・曲率・捩率](textbook/volumes/dream_thater/物理系/AQG/AQG5/index.md)
+6. [AQG6 一次形式のPalatini作用](textbook/volumes/dream_thater/物理系/AQG/AQG6/index.md)
