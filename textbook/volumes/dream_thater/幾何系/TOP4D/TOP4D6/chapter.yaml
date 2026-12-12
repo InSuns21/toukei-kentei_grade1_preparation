@@ -2,7 +2,7 @@ id: TOP4D6
 title: "境界3多様体・Dehn surgery・homology sphere・Rokhlin不変量"
 volume: foundations
 status: supplementary
-prerequisites: [TOP4D3, TOP4D5, M3T6, ATOP37]
+prerequisites: [TOP4D3, TOP4D5, M3T6, ATOP37, HTOP6]
 official_scope: []
 learning_objectives:
   - 2ハンドルの付着と整数Dehn手術の斜率を対応付けられる
