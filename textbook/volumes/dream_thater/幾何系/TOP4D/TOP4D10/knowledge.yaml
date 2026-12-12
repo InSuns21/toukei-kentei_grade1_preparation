@@ -1,0 +1,31 @@
+chapter: TOP4D10
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D9]
+forward_references: []
+concepts:
+  - id: top4d.infinite-signed-tower-tree
+    name: "無限符号付き塔木"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-tower-tree]
+  - id: top4d.casson-handle
+    name: "Casson handle"
+    kind: definition
+    introduction: formal
+    requires: [top4d.finite-casson-tower, top4d.infinite-signed-tower-tree]
+  - id: top4d.compact-stage-capture
+    name: "開いた段によるコンパクト集合の捕捉"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: top4d.topological-end
+    name: "位相的な端"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: top4d.end-exhaustion-independence
+    name: "位相的な端の exhaustion 独立性"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.topological-end, top4d.compact-stage-capture]
