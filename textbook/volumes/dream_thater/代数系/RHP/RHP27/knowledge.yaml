@@ -1,0 +1,38 @@
+chapter: RHP27
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP24, RHP26, LA4]
+forward_references: []
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
+concepts:
+  - id: rh-proof-study.unramified-frobenius-polynomial
+    name: "不分岐拡大でのFrobenius多項式"
+    kind: proposition
+    introduction: formal
+    requires: [linear.characteristic-polynomial]
+  - id: rh-proof-study.speh-block-exponents
+    name: "Spehブロックの指数と全階数"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.classical-point-separation
+    name: "古典的特殊化による元の分離"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.free-module-classical-separation
+    name: "自由加群の古典的特殊化による分離"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.classical-point-separation]
+  - id: rh-proof-study.classical-annihilator
+    name: "分離する固有成分による零化イデアルの復元"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.free-module-classical-separation]
+  - id: rh-proof-study.rank-two-hodge-degrees
+    name: "階数2のHodge次数の整合"
+    kind: proposition
+    introduction: formal
+    requires: []

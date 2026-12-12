@@ -111,7 +111,7 @@ chapters:
     title: "階数4の例外的Galois表現"
   - id: RHP27
     path: textbook/volumes/dream_thater/代数系/RHP/RHP27
-    status: planned
+    status: completed
     title: "基底変換と古典的保型点"
   - id: RHP28
     path: textbook/volumes/dream_thater/代数系/RHP/RHP28
