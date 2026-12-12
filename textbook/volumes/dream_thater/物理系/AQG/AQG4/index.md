@@ -6,7 +6,11 @@
 
 ## 1. 四本の1形式で計量を作る
 
-光速を $c=1$ とします。$M$ は滑らかな四次元多様体、$U$ はその座標近傍です。座標を $x^\mu$、[接空間の座標基底](../../../幾何系/GEO/GEO2/index.md#def-geo2-coordinate-basis)を $\partial_\mu=\partial/\partial x^\mu$ とします。座標1形式 $dx^\mu$ は [実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)であり、$dx^\mu(\partial_\nu)=\delta^\mu_\nu$（同じ添字なら1、異なれば0）です。$a,b$ は内部の測定軸の番号、$\mu,\nu$ は座標添字で、ともに $0,1,2,3$ を走ります。上下に反復する添字は総和を表します。内部空間 $\mathbb R^4$ の固定された [Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)の行列を $\eta=\operatorname{diag}(-1,1,1,1)$ とします。$\operatorname{diag}$ は指定した成分を対角に並べる記号です。
+光速を $c=1$ とします。$M$ は滑らかな四次元多様体、$U$ はその座標近傍です。座標を $x^\mu$、[接空間の座標基底](../../../幾何系/GEO/GEO2/index.md#def-geo2-coordinate-basis)を $\partial_\mu=\partial/\partial x^\mu$ とします。
+
+座標1形式 $dx^\mu$ は [実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)であり、$dx^\mu(\partial_\nu)=\delta^\mu_\nu$（同じ添字なら1、異なれば0）です。
+
+$a,b$ は内部の測定軸の番号、$\mu,\nu$ は座標添字で、ともに $0,1,2,3$ を走ります。上下に反復する添字は総和を表します。内部空間 $\mathbb R^4$ の固定された [Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)の行列を $\eta=\operatorname{diag}(-1,1,1,1)$ とします。$\operatorname{diag}$ は指定した成分を対角に並べる記号です。
 
 既習の[微分形式](../../../幾何系/GEO/GEO7/index.md#def-geo7-differential-form)のうち1形式を使い、各点でベクトル $v$ を入力して四つの実数を返す線形写像を作りましょう。成分は $e^a(v)$ という四本の1形式です。これらが接空間の全情報を保持するには、四つの値が分かれば元のベクトルが一意に戻る必要があります。
 
@@ -45,7 +49,7 @@ $U=\{(t,x,y,z):x>0\}$ 上で $e^0=x\,dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします
 **定義の確認**：$U$ の全点で係数が滑らかであり、$\det E=x>0$ だから非退化性も満たします。
 <!-- definition-example-end -->
 
-四脚の値を使って、二つの接ベクトルの内積を測ります。[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)としての積 $e^a\otimes e^b$ は、$(v,w)$ に対して $e^a(v)e^b(w)$ を返します。以下の $g$ は [Lorentz計量](../../../幾何系/LORG/LORG2/index.md#def-lorg2-lorentz-metric)、つまり滑らかで対称・非退化、負方向1本・正方向3本の計量になります。座標表示を $G=(g_{\mu\nu})$、その逆行列を $(g^{\mu\nu})=G^{-1}$ と書きます。$dt^2$ は $dt\otimes dt$、交差項 $2\,dt\,dx$ は $dt\otimes dx+dx\otimes dt$ の略記とします。
+四脚の値を使って、二つの接ベクトルの内積を測ります。[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)としての積 $e^a\otimes e^b$ は、$(v,w)$ に対して $e^a(v)e^b(w)$ を返します。以下の $g$ は [Lorentz計量](../../../幾何系/LORG/LORG2/index.md#def-lorg2-lorentz-metric)、つまり滑らかで対称・非退化、負方向1本・正方向3本の計量になります。座標表示を $G=(g_{\mu\nu})$、その逆行列を $(g^{\mu\nu})=G^{-1}$ と書きます。上付きの $\mathsf T$ は行列の転置を表します。$dt^2$ は $dt\otimes dt$、交差項 $2\,dt\,dx$ は $dt\otimes dx+dx\otimes dt$ の略記とします。
 
 <a id="prop-aqg4-metric"></a>
 
@@ -74,7 +78,7 @@ $e$ は各接空間と内部空間の線形同型なので、内部の内積を�
 <!-- proof-start -->
 ### 証明
 
-任意の $v,w\in T_pM$ に対し $g(v,w)=e(v)^{\mathsf T}\eta e(w)$ は対称双線形です。ここで上付きの $\mathsf T$ は転置を表します。[双線形形式の行列表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い座標基底を代入すると、
+任意の $v,w\in T_pM$ に対し $g(v,w)=e(v)^{\mathsf T}\eta e(w)$ は対称双線形です。[双線形形式の行列表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い座標基底を代入すると、
 
 $$
 g_{\mu\nu}=g(\partial_\mu,\partial_\nu)
@@ -105,7 +109,7 @@ $$
 
 ## 2. 与えられた計量から局所的に四脚を選ぶ
 
-計量を四脚から作るだけでなく、逆方向も必要です。ここで[多様体の向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-oriented-atlas)とは順序付き基底のうち正とみなすクラスを選ぶことを指し、時間向きとは [時間向きの定義](../../../幾何系/LORG/LORG2/index.md#def-lorg2-time-orientation) の未来錐の選択です。正の座標のもとで $\det E>0$ なら逆四脚も正の向きです。時間向き付き計量に対し逆四脚の $e_0$ が未来向きなら時間軸も選択と整合します。
+計量を四脚から作るだけでなく、逆方向も必要です。ここで[多様体の向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-oriented-atlas)とは順序付き基底のうち正とみなすクラスを選ぶことを指し、時間向きとは [時間向きの定義](../../../幾何系/LORG/LORG2/index.md#def-lorg2-time-orientation) の未来錐の選択です。正の座標のもとで逆四脚の係数行列は $F=E^{-1}$ です。[ベクトル空間の向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-vector-space-orientation)の判定に用いる基底変換の行列式は $\det F=1/\det E$ なので、$\det E>0$ と逆四脚が正の向きであることは同値です。時間向き付き計量に対し逆四脚の $e_0$ が未来向きなら時間軸も選択と整合します。
 
 <a id="prop-aqg4-local-existence"></a>
 
@@ -147,7 +151,7 @@ Z_3=W_3-g(W_3,q_1)q_1-g(W_3,q_2)q_2,\quad
 q_3=\frac{Z_3}{\sqrt{g(Z_3,Z_3)}} .
 $$
 
-$W_i$ の一次独立性から $Z_2,Z_3$ は非零です。正定値性から各分母は正であり、各式は滑らかです。内積を取ると $q_1,q_2$ は規格化されているので、
+$W_i$ の一次独立性から $Z_2,Z_3$ は非零です。正定値性から各分母は正であり、各式は滑らかです。$q_1,q_2$ は規格化されているので、
 
 $$
 g(q_1,Z_2)=g(q_1,W_2)-g(W_2,q_1)=0.
@@ -185,7 +189,7 @@ $$
 =u^{\mathsf T}\eta v
 $$
 
-となることです。標準基底の全ての組を $u,v$ に代入すれば、これは次の行列条件と同値です。行列式を取ると $(\det\Lambda)^2=1$ なので逆行列も存在します。こうした行列の集合は積と逆元で閉じ、恒等行列を含む群です。内部空間の未来を第0成分が正の時間的方向と選ぶと、$\det\Lambda=1$ が向き、$\Lambda^0{}_0>0$ が時間向きを保つ条件になります。時間軸と空間軸を混ぜる変換の例をブーストと呼びます。
+となることです。標準基底の全ての組を $u,v$ に代入すれば、これは次の行列条件と同値です。行列式を取ると $(\det\Lambda)^2=1$ なので逆行列も存在します。こうした行列の集合は積と逆元で閉じ、恒等行列を含む群です。内部空間の未来を第0成分が正の時間的方向と選ぶと、$\det\Lambda=1$ が向き、$\Lambda^0{}_0>0$ が時間向きを保つ条件になります（後でその根拠も確認します）。時間軸と空間軸を混ぜる変換の例をブーストと呼びます。
 
 <a id="def-aqg4-local-lorentz"></a>
 
@@ -249,7 +253,7 @@ $E$ は可逆なので候補は $\widetilde E E^{-1}$ に決まります。計�
 <!-- proof-start -->
 ### 証明
 
-[四脚場による計量復元](#prop-aqg4-metric) により一致条件は $\widetilde E^{\mathsf T}\eta\widetilde E=E^{\mathsf T}\eta E$ です。$\Lambda=\widetilde E E^{-1}$ は滑らかであり、
+[四脚場による計量復元](#prop-aqg4-metric) により一致条件は $\widetilde E^{\mathsf T}\eta\widetilde E=E^{\mathsf T}\eta E$ です。$\Lambda=\widetilde E E^{-1}$ は滑らかです。座標を変更しても両行列の右に同じ可逆な座標変換行列が掛かるため、この積は変わらず $U$ 上で定まります。$E^{-\mathsf T}$ は $(E^{-1})^{\mathsf T}$ を意味し、
 
 $$
 \Lambda^{\mathsf T}\eta\Lambda
@@ -278,11 +282,18 @@ $$
 従って $\Lambda^0{}_0>0$ を得ます。逆にこの二条件を満たせば逆四脚の向きは保たれ、$\widetilde e_0$ は時間的で $g(e_0,\widetilde e_0)<0$ なので未来向きです。
 <!-- proof-end -->
 
-群としての条件も確認できます。二つのLorentz行列 $L,K$ の積は $(LK)^{\mathsf T}\eta LK=K^{\mathsf T}\eta K=\eta$ で、逆行列も同じ条件を満たします。未来向き時間的な内部ベクトルの像は時間的であり、未来向き時間錐の連結性から、$L^0{}_0>0$ なら未来錐全体を未来錐へ移します。逆も未来錐を保つことは $(L^{-1})^0{}_0=L^0{}_0$ から分かります。従って向きと時間向きを保つものも積・逆元で閉じています。
+群としての条件も確認できます。二つのLorentz行列 $L,K$ の積は $(LK)^{\mathsf T}\eta LK=K^{\mathsf T}\eta K=\eta$ で、逆行列も同じ条件を満たします。未来向き時間的な内部ベクトルの像は時間的であり、未来向き時間錐の連結性から、$L^0{}_0>0$ なら未来錐全体を未来錐へ移します。実際、第0標準基底の像は時間成分が $L^0{}_0>0$ です。また時間的ベクトルの時間成分は零になれないため、連続な像が時間的錐の反対側に移ることはありません。逆も未来錐を保つことは $(L^{-1})^0{}_0=L^0{}_0$ から分かります。従って向きと時間向きを保つものも積・逆元で閉じています。
 
 上のブーストを第1節の余枠へ適用すると $\widetilde e^0=Cx\,dt+S\,dx,\ \widetilde e^1=Sx\,dt+C\,dx$ です。二乗を展開すれば交差項 $-2CSx\,dt\,dx+2SCx\,dt\,dx=0$、時間係数 $-x^2(C^2-S^2)=-x^2$、空間係数 $C^2-S^2=1$ で、同じ計量を得ます。
 
-これに対して座標変更は $E$ の右に座標変換のJacobi行列を掛けます。内部軸の変更と座標の変更は別の操作です。局所Lorentz変換では同じ点・同じ座標で $E$ の左から $\Lambda$ を掛けます。
+これに対して新座標を $x'^\nu$ とすれば、[実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)の座標表示から
+
+$$
+dx^\mu=\frac{\partial x^\mu}{\partial x'^\nu}dx'^\nu,\qquad
+E'=EJ,\quad J^\mu{}_\nu=\frac{\partial x^\mu}{\partial x'^\nu}.
+$$
+
+座標変更は $E$ の右に可逆なJacobi行列 $J$ を掛けます。内部軸の変更と座標の変更は別の操作です。局所Lorentz変換では同じ点・同じ座標で $E$ の左から $\Lambda$ を掛けます。
 
 ## 4. 向き、体積、六つの自由度
 
@@ -293,7 +304,7 @@ e^0\wedge e^1\wedge e^2\wedge e^3
 =(\det E)\,dx^0\wedge dx^1\wedge dx^2\wedge dx^3 .
 $$
 
-これは [1次形式の外積の行列式表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-wedge-determinant-formula)を4本の座標基底に適用した結果です。重複する座標1形式の外積が零となり、残る項が置換の符号を伴う行列式の展開になります。[四脚場による計量復元](#prop-aqg4-metric) から $\sqrt{|\det G|}=|\det E|$。正の向きの四脚なら外積は計量の体積形式と一致します。$\det\Lambda=-1$ の変換は計量を保っても外積の符号を反転します。時間軸と第1空間軸を同時に反転する $\operatorname{diag}(-1,-1,1,1)$ は行列式が正でも時間向きを反転するため、二つの条件は別々に必要です。
+これは [1次形式の外積の行列式表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-wedge-determinant-formula)を4本の座標基底に適用した結果です。重複する座標1形式の外積が零となり、残る項が置換の符号を伴う行列式の展開になります。[四脚場による計量復元](#prop-aqg4-metric) から $\sqrt{|\det G|}=|\det E|$。正の座標で計量の体積形式は $\sqrt{|\det G|}\,dx^0\wedge dx^1\wedge dx^2\wedge dx^3$ です。正の向きの四脚なら外積は計量の体積形式と一致します。$\det\Lambda=-1$ の変換は計量を保っても外積の符号を反転します。時間軸と第1空間軸を同時に反転する $\operatorname{diag}(-1,-1,1,1)$ は行列式が正でも時間向きを反転するため、二つの条件は別々に必要です。
 
 四脚の16成分と対称な計量の10成分の差を調べます。時空の点を固定し、実パラメータ $s$ で変わる行列の曲線を考えます。$I$ は4次恒等行列です。恒等変換からの微小な変化を $\Lambda(s)=I+sA+o(s)$ と書きます。$o(s)$ は各成分を $s$ で割ると $s\to0$ で零に近づく剰余です。$A=\Lambda'(0)=\left.d\Lambda/ds\right|_{s=0}$ は行列の各成分の $s$ による微分で、時空座標での偏微分ではありません。$s=0$ でLorentz条件を微分します。
 
@@ -326,7 +337,7 @@ $$
 
 $\eta$ は対称かつ可逆なので $H=\eta A$ とおけば条件は $H^{\mathsf T}+H=0$ です。対角成分4個は零、対角より上の $4\cdot3/2=6$ 個は任意、下の成分はその負で決まります。従って六次元です。
 
-逆に $A$ が条件を満たすとき $\Lambda(s)=\exp(sA)$ と置きます。ここで行列指数関数は $\sum_{n\ge0}s^nA^n/n!$ で定め、$A^0=I$ とします。任意の $R>0$ について $|s|\le R$ では、行列の作用素ノルムを使うと各項のノルムは $R^n\|A\|^n/n!$ 以下、微分した項のノルムは $nR^{n-1}\|A\|^n/n!$ 以下です。両方の数値級数が収束するため、元の級数と微分級数は一様収束し、成分ごとに項別微分できます。
+逆に $A$ が条件を満たすとき $\Lambda(s)=\exp(sA)$ と置きます。ここで行列指数関数は $\sum_{n\ge0}s^nA^n/n!$ で定め、$A^0=I$ とします。任意の $R>0$ について $|s|\le R$ では、[行列の作用素ノルム](../../../基礎科目/LA/LA6/index.md#def-la6-operator-norm)を使うと各項のノルムは $R^n\|A\|^n/n!$ 以下、微分した項のノルムは $nR^{n-1}\|A\|^n/n!$ 以下です。両方の数値級数が収束するため、元の級数と微分級数は一様収束し、成分ごとに項別微分できます。
 
 $$
 \frac{d\Lambda}{ds}
@@ -392,7 +403,7 @@ $$
 
 - Level: A
 
-$U=\{x>0\}$ 上の $E=\operatorname{diag}(2,x,3,1)$ について、非退化性、逆四脚、計量と逆計量を求めよ。
+座標 $(t,x,y,z)$ の領域 $U=\{(t,x,y,z):x>0\}$ 上の $E=\operatorname{diag}(2,x,3,1)$ について、非退化性、逆四脚、計量と逆計量を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -451,7 +462,12 @@ $E=\operatorname{diag}(2,-3,1,4)$ の計量体積係数と余枠の外積係数�
 <!-- solution-start -->
 **詳細解答**
 
-$\det E=2(-3)1(4)=-24$。[計量復元](#prop-aqg4-metric) より $\det G=-576$ なので計量体積係数は $\sqrt{576}=24$。一方、$e^0\wedge e^1\wedge e^2\wedge e^3=-24\,dt\wedge dx\wedge dy\wedge dz$。正の座標向きに対して余枠の向きが反転しているため符号が異なる。
+$\det E=2(-3)1(4)=-24$。[計量復元](#prop-aqg4-metric) より $\det G=-576$ なので計量体積係数は $\sqrt{576}=24$。一方、[1次形式の外積の行列式表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-wedge-determinant-formula)より
+
+$$
+e^0\wedge e^1\wedge e^2\wedge e^3
+=-24\,dt\wedge dx\wedge dy\wedge dz.
+$$正の座標向きに対して余枠の向きが反転しているため符号が異なる。
 <!-- solution-end -->
 
 <a id="ex-aqg4-b01"></a>
@@ -480,7 +496,15 @@ G_2^{-1}=F_2\begin{pmatrix}-1&0\\0&1\end{pmatrix}F_2^{\mathsf T}
 =\begin{pmatrix}k^2-1&-k\\-k&1\end{pmatrix}.
 $$
 
-積の左上は $1-k^2+k^2=1$、右上は $k-k=0$、左下は $-k(k^2-1)-k(1-k^2)=0$、右下は $k^2+1-k^2=1$。$k=1$ では $g_{11}=0$ だが $\det G_2=-1$ なので退化しない。単一の対角成分の零と行列の退化は異なる。
+逆行列の確認として積を計算すると
+
+$$
+G_2G_2^{-1}
+=\begin{pmatrix}
+1-k^2+k^2 & k-k\\
+-k(k^2-1)-k(1-k^2) & k^2+1-k^2
+\end{pmatrix}=I_2.
+$$$k=1$ では $g_{11}=0$ だが $\det G_2=-1$ なので退化しない。単一の対角成分の零と行列の退化は異なる。
 <!-- solution-end -->
 
 <a id="ex-aqg4-b02"></a>
@@ -621,7 +645,7 @@ d\widetilde e^0=kS\,dx\wedge dt,\qquad
 d\widetilde e^1=kC\,dx\wedge dt.
 $$
 
-(4) $C>0$ かつ $k\ne0$ なので $d\widetilde e^1$ は全域で非零。元の $de^a$ はすべて零だったにもかかわらず、位置依存の変換が $d\Lambda\wedge e$ を生んだためである。従って $de=0$ を局所Lorentz不変な無捩率条件とみなすことはできない。接続を加えてこの項を補償する必要がある。
+(4) $C>0$ かつ $k\ne0$ なので $d\widetilde e^1$ は全域で非零（$dx\wedge dt$ を $(\partial_x,\partial_t)$ に代入すると1）。元の $de^a$ はすべて零だったにもかかわらず、位置依存の変換が $d\Lambda\wedge e$ を生んだためである。従って $de=0$ を局所Lorentz不変な無捩率条件とみなすことはできない。接続を加えてこの項を補償する必要がある。
 <!-- solution-end -->
 
 ## 7. 到達点
