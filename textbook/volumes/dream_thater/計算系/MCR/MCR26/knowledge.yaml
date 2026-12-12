@@ -1,0 +1,36 @@
+chapter: MCR26
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR24, MCR25, MCR4]
+forward_references: []
+concepts:
+  - id: cryptography.elgamal-encryption
+    name: "ElGamal公開鍵暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ElGamal公開鍵暗号）"]
+    requires: [cryptography.diffie-hellman-key-agreement, algebra.cyclic-group]
+  - id: cryptography.elgamal-correctness
+    name: "ElGamal暗号の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ElGamal暗号の正当性）"]
+    requires: [cryptography.elgamal-encryption]
+  - id: cryptography.elgamal-ddh-cpa
+    name: "DDH仮定からElGamalのIND-CPA安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（DDH仮定からElGamalのIND-CPA安全性）"]
+    requires: [cryptography.elgamal-encryption, cryptography.decisional-diffie-hellman, cryptography.public-key-ind-cpa]
+  - id: cryptography.elgamal-rerandomization
+    name: "ElGamal暗号の再ランダム化"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ElGamal暗号の再ランダム化）"]
+    requires: [cryptography.elgamal-encryption, cryptography.elgamal-correctness]
+  - id: cryptography.elgamal-randomness-reuse
+    name: "ElGamal暗号の乱数再利用時の平文比"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ElGamal暗号の乱数再利用時の平文比）"]
+    requires: [cryptography.elgamal-encryption]

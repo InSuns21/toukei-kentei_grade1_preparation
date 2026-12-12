@@ -107,7 +107,7 @@ chapters:
     title: "RSAとtrapdoor permutation"
   - id: MCR26
     path: textbook/volumes/dream_thater/計算系/MCR/MCR26
-    status: planned
+    status: completed
     title: "ElGamal公開鍵暗号"
   - id: MCR27
     path: textbook/volumes/dream_thater/計算系/MCR/MCR27
