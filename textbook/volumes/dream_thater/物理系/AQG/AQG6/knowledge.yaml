@@ -1,20 +1,20 @@
 chapter: AQG6
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG5, GR12]
+prerequisites: [AQG5, GR12, GEO8]
 concepts:
   - id: aqg.tetrad-palatini-action
     name: 四脚のPalatini作用
     kind: definition
     introduction: formal
     introduction_aliases: [定義（四脚のPalatini作用）]
-    requires: [aqg.nondegenerate-tetrad, aqg.tetrad-spin-connection, gauge.local-curvature-structure-equation, gravity.einstein-hilbert-action]
+    requires: [aqg.nondegenerate-tetrad, aqg.tetrad-spin-connection, gauge.local-curvature-structure-equation, gravity.einstein-hilbert-action, geometry.local-top-form-integral]
   - id: aqg.palatini-independent-variation
     name: 四脚のPalatini作用の独立変分
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（四脚のPalatini作用の独立変分）]
-    requires: [aqg.tetrad-palatini-action, aqg.tetrad-torsion-form, geometry.exterior-derivative-graded-leibniz]
+    requires: [aqg.tetrad-palatini-action, aqg.tetrad-torsion-form, geometry.exterior-derivative-graded-leibniz, geometry.general-stokes-theorem]
   - id: aqg.palatini-torsion-equation
     name: 接続方程式と捩率零の同値性
     kind: theorem

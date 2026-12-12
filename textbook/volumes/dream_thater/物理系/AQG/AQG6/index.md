@@ -6,9 +6,23 @@
 
 ## 1. 四脚と曲率から積分を作る
 
-向き付けられた四次元時空の有界座標領域 $U$ を取り、閉包はコンパクトで、境界は滑らかまたは座標箱のように有限個の滑らかな面に分割でき、場は閉包の近傍で滑らかとします。内部添字 $a,b,c,d=0,1,2,3$ は総和規約に従います。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、光速を1とする単位で $\kappa=8\pi G_N>0$ とし、宇宙定数 $\Lambda$ は固定します。$\hbar=1$ とは仮定しません。
+四次元時空の有界座標領域 $U$ を取ります。[座標近傍内の最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-local-form-integral) に従い、座標順 $(t,x,y,z)$ に対して $dt\wedge dx\wedge dy\wedge dz$ を正とします。閉包はコンパクトで、境界は滑らかまたは座標箱のように有限個の滑らかな面に分割でき、場は閉包の近傍で滑らかとします。
 
-[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e^a$ は各点で1形式の基底であり、その双対を $e_a$ とします。$e^0\wedge e^1\wedge e^2\wedge e^3$ が領域の向きと一致する四脚に限ります。[四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric)により $g=\eta_{ab}e^a\otimes e^b$ です。[四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega^a{}_b$ は $\omega_{ab}=-\omega_{ba}$ を満たします。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)と[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)に従い、
+内部添字 $a,b,c,d=0,1,2,3$ は総和規約に従います。
+
+内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、光速を1とする単位で $\kappa=8\pi G_N>0$ とし、宇宙定数 $\Lambda$ は固定します。
+
+$\hbar=1$ とは仮定しません。
+
+[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e^a$ は各点で1形式の基底であり、その双対を $e_a$ とします。
+
+$e^0\wedge e^1\wedge e^2\wedge e^3$ が領域の向きと一致する四脚に限ります。
+
+[四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric)により $g=\eta_{ab}e^a\otimes e^b$ です。
+
+[四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega^a{}_b$ は $\omega_{ab}=-\omega_{ba}$ を満たします。
+
+[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)と[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)に従い、
 
 $$
 R^a{}_b=d\omega^a{}_b+\omega^a{}_j\wedge\omega^j{}_b,\qquad
@@ -29,7 +43,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（四脚のPalatini作用）**
-> 向き付けられた四次元有界座標領域 $U$ の閉包近傍で滑らかな、向き適合非退化四脚 $e$ と内部計量 $\eta=\operatorname{diag}(-1,1,1,1)$ を保存する接続 $\omega$ を独立変数とする。固定定数 $\kappa>0,\Lambda\in\mathbb R$ と $\epsilon_{0123}=1$ の交代記号を用いて
+> 正の座標順序を指定した四次元有界座標領域 $U$ の閉包近傍で滑らかな、向き適合非退化四脚 $e$ と内部計量 $\eta=\operatorname{diag}(-1,1,1,1)$ を保存する接続 $\omega$ を独立変数とする。固定定数 $\kappa>0,\Lambda\in\mathbb R$ と $\epsilon_{0123}=1$ の交代記号を用いて
 
 $$
 S_P[e,\omega]=\frac1{4\kappa}\int_U
@@ -44,12 +58,30 @@ $$
 <!-- definition-example-start: def-aqg6-palatini-action -->
 ### 例：平坦な四脚と零接続
 
-単位座標箱 $U=(0,1)^4$ に標準の向きを入れ、$e=(dt,dx,dy,dz)$、$\omega=0$ とします。四脚の座標係数行列は恒等行列で可逆、行列式が正なので向きにも適合します。$\omega_{ab}=0=-\omega_{ba}$ で内部計量保存条件を満たし、いずれの場も閉包近傍で滑らかです。$d\omega=0$、$\omega\wedge\omega=0$ より全曲率が零です。第1積分は零、第2積分は $24\int_U dt\,dx\,dy\,dz=24$。従って $S_P=-\Lambda/\kappa$ と有限な値が得られます。接続は四脚の微分から計算せず指定できました。作用値が零かどうかと、一階変分が零かどうかは異なる問いです。
+単位座標箱 $U=(0,1)^4$ に標準の向きを入れ、$e=(dt,dx,dy,dz)$、$\omega=0$ とします。
+
+四脚の座標係数行列は恒等行列で可逆、行列式が正なので向きにも適合します。
+
+$\omega_{ab}=0=-\omega_{ba}$ で内部計量保存条件を満たし、いずれの場も閉包近傍で滑らかです。
+
+$d\omega=0$、$\omega\wedge\omega=0$ より全曲率が零です。
+
+第1積分は零、第2積分は $24\int_U dt\,dx\,dy\,dz=24$。
+
+従って $S_P=-\Lambda/\kappa$ と有限な値が得られます。
+
+接続は四脚の微分から計算せず指定できました。
+
+作用値が零かどうかと、一階変分が零かどうかは異なる問いです。
 <!-- definition-example-end -->
 
 ## 2. 独立に動かして境界項を取り出す
 
-滑らかな1パラメータ族のパラメータを零で微分する操作を $\delta$ と書き、$u^a=\delta e^a$、$v^{ab}=\delta\omega^{ab}=-v^{ba}$ とします。内部コンパクト台を持つ任意の $u,v$ は許容変分になります。接続の反対称性は線形条件であり、四脚については台がコンパクトで、向き適合非退化行列の全体が開集合だから十分小さなパラメータで条件を保てます。
+滑らかな1パラメータ族のパラメータを零で微分する操作を $\delta$ と書き、$u^a=\delta e^a$、$v^{ab}=\delta\omega^{ab}=-v^{ba}$ とします。
+
+内部コンパクト台を持つ任意の $u,v$ は許容変分になります。
+
+接続の反対称性は線形条件であり、四脚については台がコンパクトで、向き適合非退化行列の全体が開集合だから十分小さなパラメータで条件を保てます。
 
 曲率の変分をまず計算します。
 
@@ -63,13 +95,19 @@ $$
 
 1行目は混合添字の行列表示です。第2添字を上げ、$v^a{}_j\wedge\omega^{jb}=-\omega^{jb}\wedge v^a{}_j$ と反対称性を使うと2行目の共変外微分になります。一般に上付き内部添字ごとに接続を作用させる共変外微分を $D$ と書きます。特に $D(e^a\wedge e^b)=T^a\wedge e^b-e^a\wedge T^b$ です。
 
-全内部添字を $\epsilon$ で縮約すると共変外微分は通常の外微分に戻ります。任意の4行4列行列 $A$ を交代形式の四つのスロットへ一つずつ作用させた和は、$\det(I+sA)=1+s\operatorname{tr}A+O(s^2)$ の一次項から $\operatorname{tr}A$ 倍の交代形式です。$A=\omega(X)$ とすれば $\eta A$ は反対称で、対角成分は零なので $\operatorname{tr}A=0$。任意の方向 $X$ で接続項が打ち消し合います。
+全内部添字を $\epsilon$ で縮約すると共変外微分は通常の外微分に戻ります。
+
+任意の4行4列行列 $A$ を交代形式の四つのスロットへ一つずつ作用させた和は、$\det(I+sA)=1+s\operatorname{tr}A+O(s^2)$ の一次項から $\operatorname{tr}A$ 倍の交代形式です。
+
+$A=\omega(X)$ とすれば $\eta A$ は反対称で、対角成分は零なので $\operatorname{tr}A=0$。
+
+任意の方向 $X$ で接続項が打ち消し合います。
 
 <a id="prop-aqg6-first-variation"></a>
 
 <!-- formal-statement-start -->
 > **命題（四脚のPalatini作用の独立変分）**
-> 四次元の向き付けられた区分的に滑らかな境界を持つ有界座標領域 $U$ と、四脚のPalatini作用の許容場 $e,\omega$ を取る。閉包近傍で滑らかな変分を $u^a=\delta e^a,\ v^{ab}=\delta\omega^{ab}=-v^{ba}$ とする。境界は外向きの向きとすると
+> 四次元の正の座標順序を指定した区分的に滑らかな境界を持つ有界座標領域 $U$ と、四脚のPalatini作用の許容場 $e,\omega$ を取る。閉包近傍で滑らかな変分を $u^a=\delta e^a,\ v^{ab}=\delta\omega^{ab}=-v^{ba}$ とする。境界は外向きの向きとすると
 
 $$
 \begin{aligned}
@@ -98,7 +136,13 @@ $$
 =2\epsilon_{abcd}u^a\wedge e^b\wedge R^{cd}.
 $$
 
-第2項は $a,b$ の交換で $\epsilon$ の負符号が出て、$e^b\wedge u^a=-u^a\wedge e^b$ でも負符号が出ます。宇宙項では変分が第 $j$ スロットに入る4項の各々について、先頭へ移す際の $j-1$ 回の外積交換と交代記号の交換の符号が相殺します。変分は $4\epsilon_{abcd}u^a\wedge e^b\wedge e^c\wedge e^d$。係数は $-4\Lambda/(24\kappa)=-\Lambda/(6\kappa)$ です。
+第2項は $a,b$ の交換で $\epsilon$ の負符号が出て、$e^b\wedge u^a=-u^a\wedge e^b$ でも負符号が出ます。
+
+宇宙項では変分が第 $j$ スロットに入る4項の各々について、先頭へ移す際の $j-1$ 回の外積交換と交代記号の交換の符号が相殺します。
+
+変分は $4\epsilon_{abcd}u^a\wedge e^b\wedge e^c\wedge e^d$。
+
+係数は $-4\Lambda/(24\kappa)=-\Lambda/(6\kappa)$ です。
 
 接続を動かすときは $e$ を固定し $\delta R=Dv$ を代入します。[外微分の次数付き Leibniz 則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)により、先行する二つの四脚の次数の和が2なので
 
@@ -127,7 +171,15 @@ $$
 
 ## 3. 接続方程式から捩率零へ
 
-$u=0$、内部コンパクト台の $v$ を任意に選びます。各独立な反対称添字対について $v$ の座標成分を一つずつ選べば、3形式の各係数を検出できます。非零成分があれば、符号一定の小近傍で非負の零でない台関数と補う1形式を選ぶと積分が零にならないからです。従って接続方程式は $\epsilon_{abcd}T^a\wedge e^b=0$（全ての $c,d$）です。一見すると捩率零より弱い条件ですが、双対基底を用いると実は同値であると分かります。
+$u=0$、内部コンパクト台の $v$ を任意に選びます。
+
+各独立な反対称添字対について $v$ の座標成分を一つずつ選べば、3形式の各係数を検出できます。
+
+非零成分があれば、符号一定の小近傍で非負の零でない台関数と補う1形式を選ぶと積分が零にならないからです。
+
+従って接続方程式は $\epsilon_{abcd}T^a\wedge e^b=0$（全ての $c,d$）です。
+
+一見すると捩率零より弱い条件ですが、双対基底を用いると実は同値であると分かります。
 
 <a id="thm-aqg6-torsion-equation"></a>
 
@@ -208,7 +260,7 @@ $1/2$ は2形式の順序を二度数えた補正です。上付き $\sigma^{abm
 
 <!-- formal-statement-start -->
 > **命題（捩率なし接続での計量作用の復元）**
-> 向き付けられた四次元有界座標領域上の滑らかな向き適合非退化四脚 $e$ に対し、$\omega(e)$ を唯一の内部計量保存かつ捩率なしの接続とする。$g=\eta_{ab}e^a\otimes e^b$、$\mathcal R_g$ をその計量のスカラー曲率とする。このとき
+> 正の座標順序を指定した四次元有界座標領域上の滑らかな向き適合非退化四脚 $e$ に対し、$\omega(e)$ を唯一の内部計量保存かつ捩率なしの接続とする。$g=\eta_{ab}e^a\otimes e^b$、$\mathcal R_g$ をその計量のスカラー曲率とする。このとき
 
 $$
 S_P[e,\omega(e)]=\frac1{2\kappa}
@@ -283,13 +335,19 @@ $$
 (u^a{}_\mu e^b{}_\nu+e^a{}_\mu u^b{}_\nu).
 $$
 
-任意の対称テンソル $k_{\mu\nu}$ に対し $e^{a\nu}=g^{\nu\rho}e^a{}_\rho$ と書き、$u^a{}_\mu=e^{a\nu}k_{\nu\mu}/2$ と選びます。$\eta_{ab}e^b{}_\nu e^{a\rho}=\delta_\nu^\rho$ なので各項は $k_{\nu\mu}/2,k_{\mu\nu}/2$、従って $\delta g=k$ です。四脚変分の中には計量の全ての対称変分が含まれます。[Einsteinテンソル](../../GR/GR7/index.md#def-gr7-einstein-tensor)は $G_{\mu\nu}=R_{\mu\nu}-\mathcal R_g g_{\mu\nu}/2$ です。
+任意の対称テンソル $k_{\mu\nu}$ に対し $e^{a\nu}=g^{\nu\rho}e^a{}_\rho$ と書き、$u^a{}_\mu=e^{a\nu}k_{\nu\mu}/2$ と選びます。
+
+$\eta_{ab}e^b{}_\nu e^{a\rho}=\delta_\nu^\rho$ なので各項は $k_{\nu\mu}/2,k_{\mu\nu}/2$、従って $\delta g=k$ です。
+
+四脚変分の中には計量の全ての対称変分が含まれます。
+
+[Einsteinテンソル](../../GR/GR7/index.md#def-gr7-einstein-tensor)は $G_{\mu\nu}=R_{\mu\nu}-\mathcal R_g g_{\mu\nu}/2$ です。
 
 <a id="thm-aqg6-vacuum-equivalence"></a>
 
 <!-- formal-statement-start -->
 > **定理（非退化四脚のPalatini停留条件と真空Einstein方程式）**
-> 四次元の向き付けられた有界座標領域上で、向き適合滑らかな非退化四脚 $e$ と滑らかな内部計量保存接続 $\omega$ を独立変数とする。四脚のPalatini作用が全ての内部コンパクト台変分で停留することは、$\omega=\omega(e)$ が唯一の捩率なし接続であり、計量 $g=\eta_{ab}e^a\otimes e^b$ が
+> 四次元の正の座標順序を指定した有界座標領域上で、向き適合滑らかな非退化四脚 $e$ と滑らかな内部計量保存接続 $\omega$ を独立変数とする。四脚のPalatini作用が全ての内部コンパクト台変分で停留することは、$\omega=\omega(e)$ が唯一の捩率なし接続であり、計量 $g=\eta_{ab}e^a\otimes e^b$ が
 
 $$
 G_{\mu\nu}+\Lambda g_{\mu\nu}=0
@@ -317,7 +375,13 @@ $$
 (G_{\mu\nu}+\Lambda g_{\mu\nu})h^{\mu\nu}\mathrm{vol}_e .
 $$
 
-[計量と逆計量の変分](../../GR/GR10/index.md#prop-gr10-inverse-identity)により $h^{\mu\nu}=-g^{\mu\rho}g^{\nu\sigma}k_{\rho\sigma}$。任意の対称 $h$ に対して $k_{\rho\sigma}=-g_{\rho\mu}g_{\sigma\nu}h^{\mu\nu}$ を選び、直前の四脚変分の構成を適用すれば任意の内部コンパクト台の対称 $h$ が実現します。係数 $G_{\mu\nu}+\Lambda g_{\mu\nu}$ は対称なので、一成分が非零なら符号一定の小近傍に非負の台関数を置き、その対称成分だけを動かすと積分が零になりません。よって真空方程式が従います。
+[計量と逆計量の変分](../../GR/GR10/index.md#prop-gr10-inverse-identity)により $h^{\mu\nu}=-g^{\mu\rho}g^{\nu\sigma}k_{\rho\sigma}$。
+
+任意の対称 $h$ に対して $k_{\rho\sigma}=-g_{\rho\mu}g_{\sigma\nu}h^{\mu\nu}$ を選び、直前の四脚変分の構成を適用すれば任意の内部コンパクト台の対称 $h$ が実現します。
+
+係数 $G_{\mu\nu}+\Lambda g_{\mu\nu}$ は対称なので、一成分が非零なら符号一定の小近傍に非負の台関数を置き、その対称成分だけを動かすと積分が零になりません。
+
+よって真空方程式が従います。
 
 逆に $\omega=\omega(e)$ と真空方程式が成り立てば接続変分は零、同じ連鎖律と計量変分公式から四脚変分も零です。独立変分は両者の和なので作用は停留します。
 <!-- proof-end -->
@@ -351,7 +415,13 @@ $\omega_s=sKx\,dy$ とする。$K^0{}_1=K^1{}_0=1$、他は零とする。曲率
 <!-- solution-start -->
 **詳細解答**
 
-$\eta K$ は反対称なので接続条件を満たします。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)に代入すると $d\omega_s=sKdx\wedge dy$、$\omega_s\wedge\omega_s=s^2K^2x^2dy\wedge dy=0$。従って $R_s=sKdx\wedge dy$、$\delta R=Kdx\wedge dy$。背景接続が零なので $v=Kx\,dy$ に対して $Dv=dv$ とも一致します。
+$\eta K$ は反対称なので接続条件を満たします。
+
+[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)に代入すると $d\omega_s=sKdx\wedge dy$、$\omega_s\wedge\omega_s=s^2K^2x^2dy\wedge dy=0$。
+
+従って $R_s=sKdx\wedge dy$、$\delta R=Kdx\wedge dy$。
+
+背景接続が零なので $v=Kx\,dy$ に対して $Dv=dv$ とも一致します。
 <!-- solution-end -->
 
 <a id="ex-aqg6-a03"></a>
@@ -379,7 +449,15 @@ $\epsilon_{ab01}e^a\wedge e^b$ と $\epsilon_{ab10}e^a\wedge e^b$ を求めよ�
 <!-- solution-start -->
 **詳細解答**
 
-[A3の計算](#ex-aqg6-a03)から3形式は $4t\,dy\wedge dz\wedge dx=4t\,dx\wedge dy\wedge dz$。$t=1$ の面の外向きの向きは $dx\wedge dy\wedge dz$ で積分は4、$t=0$ では係数が零。他の面では $dx,dy,dz$ の一つの引き戻しが零です。[独立変分の公式](#prop-aqg6-first-variation)の係数を掛けると境界項は $1/\kappa$。四脚を動かさなくても残ります。
+[A3の計算](#ex-aqg6-a03)から3形式は $4t\,dy\wedge dz\wedge dx=4t\,dx\wedge dy\wedge dz$。
+
+$t=1$ の面の外向きの向きは $dx\wedge dy\wedge dz$ で積分は4、$t=0$ では係数が零。
+
+他の面では $dx,dy,dz$ の一つの引き戻しが零です。
+
+[独立変分の公式](#prop-aqg6-first-variation)の係数を掛けると境界項は $1/\kappa$。
+
+四脚を動かさなくても残ります。
 <!-- solution-end -->
 
 <a id="ex-aqg6-b01"></a>
@@ -421,7 +499,15 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-計量復元式を変分すると $a=0$ から $-f(dx\otimes dt+dt\otimes dx)$、$a=1$ から $h(dt\otimes dx+dx\otimes dt)$ が出ます。従って $\delta g_{01}=\delta g_{10}=h-f$ のみが非零候補です。$h=f$ なら零。このとき内部変分行列は $A^0{}_1=A^1{}_0=f$、他は零で、$\eta A$ は反対称です。[微小Lorentz変換の六自由度](../AQG4/index.md#prop-aqg4-infinitesimal)の条件に一致します。
+計量復元式を変分すると $a=0$ から $-f(dx\otimes dt+dt\otimes dx)$、$a=1$ から $h(dt\otimes dx+dx\otimes dt)$ が出ます。
+
+従って $\delta g_{01}=\delta g_{10}=h-f$ のみが非零候補です。
+
+$h=f$ なら零。
+
+このとき内部変分行列は $A^0{}_1=A^1{}_0=f$、他は零で、$\eta A$ は反対称です。
+
+[微小Lorentz変換の六自由度](../AQG4/index.md#prop-aqg4-infinitesimal)の条件に一致します。
 <!-- solution-end -->
 
 <a id="ex-aqg6-b03"></a>
@@ -444,7 +530,13 @@ $$
 
 $u^0=f e^0$、他は零とすると積分は $6\int_U f\mathrm{vol}_e$。非負の零でない内部台関数 $f$ なら正なので、停留条件は $K=\Lambda/3$ と同値です。
 
-計量側では $R^a{}_{bmn}=K(\delta_m^a\eta_{bn}-\delta_n^a\eta_{bm})$。縮約すると $\operatorname{Ric}_{bn}=K(4\eta_{bn}-\eta_{bn})=3K\eta_{bn}$、$\mathcal R_g=12K$。[Einsteinテンソルの定義](../../GR/GR7/index.md#def-gr7-einstein-tensor)から $G_{bn}=(3K-6K)\eta_{bn}=-3K\eta_{bn}$。真空方程式は $(-3K+\Lambda)\eta_{bn}=0$、同じ関係になります。
+計量側では $R^a{}_{bmn}=K(\delta_m^a\eta_{bn}-\delta_n^a\eta_{bm})$。
+
+縮約すると $\operatorname{Ric}_{bn}=K(4\eta_{bn}-\eta_{bn})=3K\eta_{bn}$、$\mathcal R_g=12K$。
+
+[Einsteinテンソルの定義](../../GR/GR7/index.md#def-gr7-einstein-tensor)から $G_{bn}=(3K-6K)\eta_{bn}=-3K\eta_{bn}$。
+
+真空方程式は $(-3K+\Lambda)\eta_{bn}=0$、同じ関係になります。
 <!-- solution-end -->
 
 <a id="ex-aqg6-b04"></a>
@@ -458,7 +550,13 @@ $L=\operatorname{diag}(-1,1,1,1)$ で四脚と接続を変換する。固定さ�
 <!-- solution-start -->
 **詳細解答**
 
-$L^{\mathsf T}\eta L=\eta$ なので[四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric)から計量は不変です。定数行列なので $\omega'=L\omega L^{-1}$、[曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform)から $R'=LRL^{-1}$。上付き二添字表示では $R'^{cd}=L^c{}_jL^d{}_kR^{jk}$ です。四つの添字に $L$ が作用し、
+$L^{\mathsf T}\eta L=\eta$ なので[四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric)から計量は不変です。
+
+定数行列なので $\omega'=L\omega L^{-1}$、[曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform)から $R'=LRL^{-1}$。
+
+上付き二添字表示では $R'^{cd}=L^c{}_jL^d{}_kR^{jk}$ です。
+
+四つの添字に $L$ が作用し、
 
 $$
 \epsilon_{abcd}L^a{}_iL^b{}_jL^c{}_kL^d{}_l
@@ -486,7 +584,13 @@ T^0=2x\,dx\wedge dt+2x\,dt\wedge dx=0,\qquad
 T^1=2x\,dt\wedge x^2dt=0.
 $$
 
-残りも零なので[捩率なし接続の存在と一意性](../AQG5/index.md#thm-aqg5-torsion-free-connection)よりこれが唯一の接続です。$d\omega=2Kdx\wedge dt$、$\omega\wedge\omega=0$。上付き二添字では $R^{01}=2dx\wedge dt=-2x^{-2}e^0\wedge e^1$、$R^{10}=-R^{01}$。従って
+残りも零なので[捩率なし接続の存在と一意性](../AQG5/index.md#thm-aqg5-torsion-free-connection)よりこれが唯一の接続です。
+
+$d\omega=2Kdx\wedge dt$、$\omega\wedge\omega=0$。
+
+上付き二添字では $R^{01}=2dx\wedge dt=-2x^{-2}e^0\wedge e^1$、$R^{10}=-R^{01}$。
+
+従って
 
 $$
 \epsilon_{abcd}e^a\wedge e^b\wedge R^{cd}
@@ -495,7 +599,11 @@ $$
 
 $\mathrm{vol}_e=x^2dt\wedge dx\wedge dy\wedge dz$ で各区間の長さは1なので、形式の作用は $-8/(4\kappa)=-2/\kappa$ です。
 
-計量側では四脚成分 $R^{01}{}_{01}=-2/x^2$、$R^{10}{}_{10}=-2/x^2$ が二重縮約に寄与します。[Ricci曲率・スカラー曲率の定義](../../GR/GR6/index.md#def-gr6-ricci-scalar)と[四脚形式と時空接続の対応](../AQG5/index.md#prop-aqg5-geometric-identification)より $\mathcal R_g=-4/x^2$。体積密度は $x^2$ なのでEinstein–Hilbert作用は $(-4)/(2\kappa)=-2/\kappa$ で一致します。
+計量側では四脚成分 $R^{01}{}_{01}=-2/x^2$、$R^{10}{}_{10}=-2/x^2$ が二重縮約に寄与します。
+
+[Ricci曲率・スカラー曲率の定義](../../GR/GR6/index.md#def-gr6-ricci-scalar)と[四脚形式と時空接続の対応](../AQG5/index.md#prop-aqg5-geometric-identification)より $\mathcal R_g=-4/x^2$。
+
+体積密度は $x^2$ なのでEinstein–Hilbert作用は $(-4)/(2\kappa)=-2/\kappa$ で一致します。
 
 [非退化四脚のPalatini停留条件と真空Einstein方程式](#thm-aqg6-vacuum-equivalence)から捩率零に加えて $G_{\mu\nu}=0$ が必要です。縮約すれば $g^{\mu\nu}G_{\mu\nu}=\mathcal R_g-2\mathcal R_g=-\mathcal R_g$ ですが $\mathcal R_g=-4/x^2\ne0$。従って接続方程式を満たしても四脚方程式を満たさず、真空の停留点ではありません。
 <!-- solution-end -->

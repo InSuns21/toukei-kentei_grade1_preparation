@@ -2,7 +2,7 @@ id: AQG6
 title: "一次形式のPalatini作用"
 volume: foundations
 status: supplementary
-prerequisites: [AQG5, GR12]
+prerequisites: [AQG5, GR12, GEO8]
 official_scope: []
 learning_objectives:
   - 向きと規格化を指定し四脚と接続を独立変数とする作用を計算する
