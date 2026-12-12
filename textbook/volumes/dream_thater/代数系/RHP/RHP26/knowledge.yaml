@@ -1,0 +1,36 @@
+chapter: RHP26
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP24, RHP25]
+forward_references: []
+concepts:
+  - id: rh-proof-study.rank-four-similitude
+    name: "階数4の相似因子つきGalois表現"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.symplectic-adjoint-projection
+    name: "交代形式に関する随伴射影"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.rank-four-similitude]
+  - id: rh-proof-study.component-chain
+    name: "成分鎖による保型性の伝播"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.regular-trace-detection
+    name: "正則半単純元による跡の検出"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.rank-four-separation
+    name: "階数4の跡分離に用いる数値評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.simultaneous-root-orbit
+    name: "三つの根の同時共役の軌道と整数積"
+    kind: proposition
+    introduction: formal
+    requires: []

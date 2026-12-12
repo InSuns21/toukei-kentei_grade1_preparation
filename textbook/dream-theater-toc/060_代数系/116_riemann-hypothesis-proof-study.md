@@ -26,3 +26,4 @@
 23. [RHP23 固有射影と合同欠陥](textbook/volumes/dream_thater/代数系/RHP/RHP23/index.md)
 24. [RHP24 Tate twistとGalois表現の局所大域問題](textbook/volumes/dream_thater/代数系/RHP/RHP24/index.md)
 25. [RHP25 円分塔とSelmer窓](textbook/volumes/dream_thater/代数系/RHP/RHP25/index.md)
+26. [RHP26 階数4の例外的Galois表現](textbook/volumes/dream_thater/代数系/RHP/RHP26/index.md)

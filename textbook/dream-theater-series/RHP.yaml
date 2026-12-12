@@ -107,7 +107,7 @@ chapters:
     title: "円分塔とSelmer窓"
   - id: RHP26
     path: textbook/volumes/dream_thater/代数系/RHP/RHP26
-    status: planned
+    status: completed
     title: "階数4の例外的Galois表現"
   - id: RHP27
     path: textbook/volumes/dream_thater/代数系/RHP/RHP27
