@@ -20,7 +20,7 @@ $$
 
 従って計量成分は $q_{AB}(w(y),y)$ です。光線ごとに異なる切断点を選んでも同じ式で面積を評価できます。
 
-[光的スクリーンと光学分解](../../GR/GR34/index.md#def-gr34-null-optics)を、この切断面をスクリーンとして適用します。[横断切断面の命題](../AQG9/index.md#prop-aqg9-cut-metric)により切断面に直交する補助光的法線 $\ell$ を $g(k,\ell)=-1$ と選べます。スクリーンへの射影は $E_A$ に恒等的に作用するので、光学テンソルの成分は $B_{AB}=g(E_A,\nabla_{E_B}k)$ で、その跡が膨張 $\theta=q^{AB}B_{AB}$、対称部分の跡零部分がせん断、反対称部分が回転です。GR34の $\hat\theta,\hat\sigma,\hat\omega$ をここではハットなしで書きます。
+[光的スクリーンと光学分解](../../GR/GR34/index.md#def-gr34-null-optics)を、この切断面をスクリーンとして適用します。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)により切断面に直交する補助光的法線 $\ell$ を $g(k,\ell)=-1$ と選べます。スクリーンへの射影は $E_A$ に恒等的に作用するので、光学テンソルの成分は $B_{AB}=g(E_A,\nabla_{E_B}k)$ で、その跡が膨張 $\theta=q^{AB}B_{AB}$、対称部分の跡零部分がせん断、反対称部分が回転です。GR34の $\hat\theta,\hat\sigma,\hat\omega$ をここではハットなしで書きます。
 
 $$
 \sigma_{AB}=\frac{B_{AB}+B_{BA}}2-\frac{\theta}{2}q_{AB},
