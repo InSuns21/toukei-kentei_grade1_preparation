@@ -135,7 +135,7 @@ chapters:
     title: "13仮定と最終証明責務"
   - id: RHP33
     path: textbook/volumes/dream_thater/代数系/RHP/RHP33
-    status: planned
+    status: completed
     title: "外部定理と原典の仮定"
   - id: RHP34
     path: textbook/volumes/dream_thater/代数系/RHP/RHP34
