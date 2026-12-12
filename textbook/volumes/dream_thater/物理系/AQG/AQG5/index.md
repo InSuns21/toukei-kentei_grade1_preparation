@@ -338,7 +338,7 @@ $$
 T^1=f'dt\wedge fdt=0,\qquad T^2=T^3=0 .
 $$
 
-従って [存在と一意性の定理](#thm-aqg5-torsion-free-connection) によりこれが求める接続です。曲率は行列積項が全て $dt\wedge dt=0$ となるので、
+従って [非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) によりこれが求める接続です。曲率は行列積項が全て $dt\wedge dt=0$ となるので、
 
 $$
 R^0{}_1=R^1{}_0=f''dx\wedge dt
@@ -494,7 +494,7 @@ T^2=dr\wedge d\phi+d\phi\wedge dr=0,\qquad
 T^1=-d\phi\wedge r\,d\phi=0 .
 $$
 
-$T^0=T^3=0$。よって [存在と一意性の定理](#thm-aqg5-torsion-free-connection) からこれが唯一の捩率なし接続です。$d(d\phi)=0$、行列積項は $d\phi\wedge d\phi=0$ なので全曲率成分は零です。
+$T^0=T^3=0$。よって [非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) からこれが唯一の捩率なし接続です。$d(d\phi)=0$、行列積項は $d\phi\wedge d\phi=0$ なので全曲率成分は零です。
 <!-- solution-end -->
 
 <a id="ex-aqg5-b03"></a>
@@ -523,12 +523,12 @@ $$
 
 - Level: B
 
-$e^0=f(x)dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$（$f>0$）について、第4節の $\Gamma_{abc}$ の公式から $\omega_{01},\omega_{10}$ を導け。
+$e^0=f(x)dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$（$f>0$）について、[非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) で与えた $\Gamma_{abc}$ を用いて $\omega_{01},\omega_{10}$ を導け。
 
 <!-- solution-start -->
 **詳細解答**
 
-$h=f'/f$ とすると $de^0=-h e^0\wedge e^1$。従って $C^0{}_{01}=-h,\ C^0{}_{10}=h$、下げると $C_{001}=h,\ C_{010}=-h$、他は零です。[係数公式](#thm-aqg5-torsion-free-connection) に代入して
+$h=f'/f$ とすると $de^0=-h e^0\wedge e^1$。従って $C^0{}_{01}=-h,\ C^0{}_{10}=h$、下げると $C_{001}=h,\ C_{010}=-h$、他は零です。[非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) の係数表示 に代入して
 
 $$
 \Gamma_{010}=\frac12(C_{010}+C_{100}-C_{001})=-h,
@@ -559,7 +559,7 @@ T^0=2x dx\wedge dt+2xdt\wedge dx=0,\qquad
 T^1=2xdt\wedge x^2dt=0 .
 $$
 
-$T^2=T^3=0$ なので [存在と一意性の定理](#thm-aqg5-torsion-free-connection) により唯一の捩率なし接続です。$d\omega=2Kdx\wedge dt$、$\omega\wedge\omega=0$ より $R=2Kdx\wedge dt$。
+$T^2=T^3=0$ なので [非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) により唯一の捩率なし接続です。$d\omega=2Kdx\wedge dt$、$\omega\wedge\omega=0$ より $R=2Kdx\wedge dt$。
 
 $\widehat\omega=K(2xdt+\lambda dx)$ も同じ行列条件を満たします。$\widehat T=T+\lambda Kdx\wedge e$ なので
 
