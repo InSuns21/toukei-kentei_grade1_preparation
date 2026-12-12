@@ -29,12 +29,18 @@ concepts:
     introduction: formal
     introduction_aliases: ["定理（RSA仮定から全剰余類上の一方向性）"]
     requires: [cryptography.trapdoor-permutation, cryptography.rsa-full-ring-correctness, cryptography.rsa-inversion-assumption, cryptography.binary-modular-exponentiation]
+  - id: cryptography.public-key-ind-cpa
+    name: "公開鍵暗号のIND-CPA安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（公開鍵暗号のIND-CPA安全性）"]
+    requires: [cryptography.ind-cpa, cryptography.distinguishing-advantage, cryptography.negligible-function]
   - id: cryptography.textbook-rsa-not-cpa
     name: "教科書RSAの公開鍵識別安全性の欠如"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（教科書RSAの公開鍵識別安全性の欠如）"]
-    requires: [cryptography.rsa-full-ring-correctness, cryptography.ind-cpa, cryptography.game-success]
+    requires: [cryptography.rsa-full-ring-correctness, cryptography.public-key-ind-cpa, cryptography.game-success]
   - id: cryptography.textbook-rsa-multiplicativity
     name: "教科書RSAの乗法性"
     kind: theorem
