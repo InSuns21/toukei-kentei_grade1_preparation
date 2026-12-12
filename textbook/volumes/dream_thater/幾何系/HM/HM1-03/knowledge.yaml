@@ -1,0 +1,41 @@
+chapter: HM1-03
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-02, CATB7-05, AG3-06, AG3-07, AG3-08, AG3-11, AG2-06, AG2-07]
+forward_references: []
+concepts:
+  - id: hms.bounded-coherent-derived-category
+    name: 連接層の有界導来圏
+    kind: definition
+    introduction: formal
+    requires: [category.derived-category, algebraic-geometry.coherent-sheaf]
+  - id: hms.coherent-derived-comparison
+    name: 有界連接導来圏の比較
+    kind: theorem
+    introduction: formal
+    requires: [hms.bounded-coherent-derived-category, category.quasi-isomorphism-roof, algebraic-geometry.noether-coherence, algebraic-geometry.affine-qc-equivalence]
+  - id: hms.line-bundle-ext
+    name: 可逆層を始域とするExtの計算
+    kind: theorem
+    introduction: formal
+    requires: [hms.coherent-derived-comparison, category.ext, category.derived-hom, algebraic-geometry.invertible-sheaf, algebraic-geometry.sheaf-cohomology]
+  - id: hms.cubic-twist-ext
+    name: 平面三次曲線上のねじり層間のExt
+    kind: theorem
+    introduction: formal
+    requires: [hms.line-bundle-ext, algebraic-geometry.plane-curve-cohomology, algebraic-geometry.od-tensor-dual]
+  - id: hms.point-sheaf
+    name: 点層
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.coherent-sheaf, algebraic-geometry.associated-sheaf-stalks]
+  - id: hms.point-sheaf-cohomology
+    name: 点層のコホモロジー
+    kind: proposition
+    introduction: formal
+    requires: [hms.point-sheaf, algebraic-geometry.cech-affine-comparison]
+  - id: hms.point-sheaf-ext
+    name: 楕円曲線上の点層間のExt
+    kind: proposition
+    introduction: formal
+    requires: [hms.point-sheaf-cohomology, hms.line-bundle-ext, algebraic-geometry.divisor-line-bundle, category.derived-hom]
