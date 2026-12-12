@@ -1,0 +1,31 @@
+chapter: CBO11
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO7, ATOP34, ATOP7, MORS5]
+forward_references: []
+concepts:
+  - id: cbo.smooth-homotopy-sphere
+    name: 滑らかなホモトピー球面
+    kind: definition
+    introduction: formal
+    requires: [atop.homotopy-equivalence]
+  - id: cbo.two-puncture-fundamental-group
+    name: 二円板除去後の基本群
+    kind: lemma
+    introduction: formal
+    requires: [atop.van-kampen, atop.strong-deformation-retract]
+  - id: cbo.two-puncture-homology
+    name: 二円板除去後のホモロジーと境界包含
+    kind: proposition
+    introduction: formal
+    requires: [cbo.smooth-homotopy-sphere, atop.excision, atop.disk-relative-homology, atop.fundamental-class-existence, atop.relative-long-exact-naturality]
+  - id: cbo.punctured-sphere-product
+    name: ホモトピー球面の穿孔部分の積構造
+    kind: theorem
+    introduction: formal
+    requires: [cbo.two-puncture-fundamental-group, cbo.two-puncture-homology, cbo.relative-homology-criterion, cbo.smale-h-cobordism]
+  - id: cbo.homotopy-sphere-two-disks
+    name: 高次元ホモトピー球面の二円板表示
+    kind: theorem
+    introduction: formal
+    requires: [cbo.punctured-sphere-product, mors.isotopy-extension-theorem]
