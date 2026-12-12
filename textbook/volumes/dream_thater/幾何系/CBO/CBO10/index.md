@@ -4,9 +4,19 @@
 
 [CBO7 の Smale の h-cobordism 定理](../CBO7/index.md#thm-cbo7-smale-h-cobordism) では単連結なコボルディズムを扱いました。基本群が非自明なら、交点の符号に加えて道の情報を記録する必要があります。[群環交叉係数と持上げ境界の対応](../CBO8/index.md#prop-cbo8-lifted-intersection-boundary) により、この情報は普遍被覆上の相対鎖の境界行列に現れます。
 
-本講では $M$ を閉連結向き付き滑らかな $n$ 次元多様体、$W$ をコンパクトな向き付き滑らかな $d=n+1$ 次元コボルディズムとし、入口を $M$、出口を $N$（同じく閉連結）とします。$n\ge1$ とします。積を取る場合は時間方向を先に置く向きを用います。境界の指定は [向き付きコボルディズム](../CBO1/index.md#def-cbo1-oriented-cobordism) に従います。入口・出口の包含 $i_M,i_N$ がともにホモトピー同値であるものが [h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) です。以下では $W$ は h-cobordism と仮定します。
+本講では $M$ を閉連結向き付き滑らかな $n$ 次元多様体とします。$n\ge1$ とします。
 
-基点 $o\in M$ を取り、$G=\pi_1(M,o)$ と書きます。入口の包含がホモトピー同値なので $(i_M)_*$ は基本群の同型です。したがって $G$ を $\pi_1(W,i_M(o))$ と同一視できます。以下 $R=\mathbb Z[G]$ は [整数群環](../CBO8/index.md#def-cbo8-integral-group-ring) です。
+$W$ はコンパクトな向き付き滑らかな $d=n+1$ 次元コボルディズムで、入口を $M$、出口を閉連結な $N$ とします。積を取る場合は時間方向を先に置く向きを用います。境界の指定は [向き付きコボルディズム](../CBO1/index.md#def-cbo1-oriented-cobordism) に従います。
+
+入口・出口の包含 $i_M,i_N$ がともにホモトピー同値であるものが [h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) です。以下では $W$ は h-cobordism と仮定します。
+
+基点 $o\in M$ を取り、$G=\pi_1(M,o)$ と書きます。[ホモトピー同値から弱ホモトピー同値](../../HTOP/HTOP5/index.md#prop-htop5-homotopy-implies-weak) を入口の包含に適用すると、次数1の誘導準同型は同型です。
+
+$$
+(i_M)_*:\pi_1(M,o)\xrightarrow{\ \cong\ }\pi_1(W,i_M(o))
+$$
+
+この同型で両方の基本群を同一視します。以下 $R=\mathbb Z[G]$ は [整数群環](../CBO8/index.md#def-cbo8-integral-group-ring) です。
 
 単連結の場合には $G$ が自明でした。一般の場合、相対鎖のホモロジーが消えても、[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) は消えるとは限りません。この違いが積構造の判定にどう効くかを調べます。
 
@@ -14,19 +24,33 @@
 
 入口を固定して比較したいので、まず入口から出発する [相対ハンドル分解](../CBO2/index.md#def-cbo2-relative-handle-decomposition) を選びます。[指数順の相対ハンドル分解の存在](../CBO7/index.md#prop-cbo7-ordered-decomposition) は $d=n+1\ge2$ かつ入口・出口が非空なので適用でき、指数順の有限分解を取れます。[普遍被覆上の相対ハンドル鎖](../CBO8/index.md#thm-cbo8-lifted-chain) を $C$ とします。各次数の基底 $c_j$ はハンドルの芯の持上げと向き、順序を指定して取ります。
 
-同定した基本群の整数群環上で、$C$ は有限階数の右自由加群 $C_j$ からなる鎖です。$d_j:C_j\to C_{j-1}$ は境界写像で、存在しない次数の鎖群・写像は零とします。入口の包含がホモトピー同値なので、上の相対ハンドル鎖の定理から全次数で
+同定した基本群の整数群環上で、$C$ は有限階数の右自由加群 $C_j$ からなる鎖です。$d_j:C_j\to C_{j-1}$ は境界写像で、存在しない次数の鎖群・写像は零とします。
+
+入口の包含がホモトピー同値なので、[普遍被覆上の相対ハンドル鎖](../CBO8/index.md#thm-cbo8-lifted-chain) から全次数で
 
 $$
 \ker d_j=\operatorname{im}d_{j+1}
 $$
 
-が成り立ちます。これは [非輪状性](../CBO3/index.md#def-cbo3-acyclic) の核と像の一致を右加群に適用した条件です。[有限自由非輪状鎖の収縮](../CBO9/index.md#thm-cbo9-contraction-existence) により [正規化された鎖収縮](../CBO9/index.md#def-cbo9-contraction) $s$ が存在します。ここで $s_j:C_j\to C_{j+1}$ は次数を上げる写像であり、$d,s$ はそれぞれ全次数の直和上の写像を表します（第1節の次元 $d$ とは区別します）。収縮条件により
+が成り立ちます。これは [非輪状性](../CBO3/index.md#def-cbo3-acyclic) の核と像の一致を右加群に適用した条件です。[有限自由非輪状鎖の収縮](../CBO9/index.md#thm-cbo9-contraction-existence) により [正規化された鎖収縮](../CBO9/index.md#def-cbo9-contraction) $s$ が存在します。
+
+ここで $s_j:C_j\to C_{j+1}$ は次数を上げる写像です。$d,s$ はそれぞれ全次数の直和上の写像を表します（第1節の次元 $d$ とは区別します）。収縮条件により
 
 $$
 (d+s)^2=d^2+ds+sd+s^2=1.
 $$
 
-従って $C_{\rm odd}$ と $C_{\rm even}$ はそれぞれ奇数次数と偶数次数の鎖群の直和です。$d+s$ は偶奇を入れ替え、自身が逆写像なので、$T_s=(d+s)|_{C_{\rm odd}}$ は $C_{\rm odd}$ から $C_{\rm even}$ への同型です。双方で次数昇順に基底を並べ、その座標行列も $T_s$ と書きます。[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) はこの可逆行列の類を [Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) $\operatorname{Wh}(G)$ へ写したものです。以下 $[A]$ は可逆行列 $A$ の類を表し、[代数的K1群](../CBO9/index.md#def-cbo9-k1) $K_1(R)$ とその商 $\operatorname{Wh}(G)$ のどちらの類かは式の値域で区別します。
+奇数次数と偶数次数の鎖群の直和をそれぞれ $C_{\rm odd}$ と $C_{\rm even}$ とします。上の等式から $d+s$ は自身が逆写像であり、偶奇を入れ替えます。従ってその制限
+
+$$
+T_s=(d+s)|_{C_{\rm odd}}:C_{\rm odd}\longrightarrow C_{\rm even}
+$$
+
+は同型です。双方で次数昇順に基底を並べ、その座標行列も $T_s$ と書きます。
+
+[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) はこの可逆行列の類を [Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) $\operatorname{Wh}(G)$ へ写したものです。
+
+以下 $[A]$ は可逆行列 $A$ の類を表します。[代数的K1群](../CBO9/index.md#def-cbo9-k1) $K_1(R)$ とその商 $\operatorname{Wh}(G)$ のどちらの類かは式の値域で区別します。
 
 <a id="def-cbo10-h-cobordism-torsion"></a>
 
@@ -49,14 +73,29 @@ $$
 <!-- definition-example-start: def-cbo10-h-cobordism-torsion -->
 **定義の確認**
 
-$M$ を閉連結向き付き滑らかな多様体（次元1以上）として、[積コボルディズム](../CBO1/index.md#prop-cbo1-cylinder) $W=M\times[0,1]$ を取ります。CBO1の時間方向を先に置く向きの積を、座標順だけ $(x,t)$ に直して用います。入口と出口はともに $M$ と同定し、$i_M(x)=(x,0)$、$i_N(x)=(x,1)$、射影を $p(x,t)=x$ とします。$p\circ i_M=p\circ i_N=\mathrm{id}_M$ です。入口と出口への変形は、ホモトピーのパラメータ $\lambda\in[0,1]$ を使って
+$M$ を閉連結向き付き滑らかな多様体（次元1以上）として、[積コボルディズム](../CBO1/index.md#prop-cbo1-cylinder) $W=M\times[0,1]$ を取ります。CBO1の時間方向を先に置く向きの積を、座標順だけ $(x,t)$ に直して用います。
+
+入口と出口はともに $M$ と同定し、包含と射影を次のように置きます。
+
+$$
+i_M(x)=(x,0),\qquad i_N(x)=(x,1),\qquad p(x,t)=x.
+$$
+
+これらは $p\circ i_M=p\circ i_N=\mathrm{id}_M$ を満たします。入口と出口への変形は、ホモトピーのパラメータ $\lambda\in[0,1]$ を使って
 
 $$
 K_\lambda(x,t)=(x,(1-\lambda)t),
 \qquad H_\lambda(x,t)=(x,(1-\lambda)t+\lambda)
 $$
 
-と書けます。$\lambda=0$ では両方とも $\mathrm{id}_W$、$\lambda=1$ ではそれぞれ $i_M\circ p$ と $i_N\circ p$ です。よって両包含はホモトピー同値で、[h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) の条件を満たします。
+と書けます。両方の変形は次の端点条件を満たします。
+
+$$
+H_0=K_0=\mathrm{id}_W,\qquad
+H_1=i_M\circ p,\qquad K_1=i_N\circ p.
+$$
+
+よって両包含はホモトピー同値で、[h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) の条件を満たします。
 
 入口から出口まで臨界点のない高さ $t$ があり、相対ハンドルは零個です。従って各 $C_j=0$ で、[Whitehead torsion の定義](../CBO9/index.md#def-cbo9-torsion) の零階数の場合に該当します。[安定一般線形群](../CBO9/index.md#def-cbo9-stable-gl) の単位元の類は零なので $\tau(W,M)=0$ です。
 <!-- definition-example-end -->
@@ -87,7 +126,15 @@ d_{k+1}\left(\sum_i f_iv_i\right)
 =\sum_j e_j\left(\sum_i D_{ji}v_i\right).
 $$
 
-従って境界の単射性・全射性は座標列への左乗算 $v\mapsto Dv$ の単射性・全射性と同値です。[代数的K1群](../CBO9/index.md#def-cbo9-k1) では積を類の和に移し、[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) により、安定化（単位行列の直和）と基本行列 $I+r e_{ij}$（$i\ne j$、$e_{ij}$ は行列単位）による行加算は類を変えません。符号付き群元 $\pm g$ の行乗算も Whitehead群では消えます。
+従って境界の単射性・全射性は座標列への左乗算 $v\mapsto Dv$ の単射性・全射性と同値です。
+
+[代数的K1群](../CBO9/index.md#def-cbo9-k1) では積を類の和に移します。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) により、安定化（単位行列の直和）と基本行列
+
+$$
+I+r e_{ij}\qquad(i\ne j)
+$$
+
+による行加算は類を変えません。ここで $e_{ij}$ は行列単位です。符号付き群元 $\pm g$ の行乗算も Whitehead群では消えます。
 
 <a id="prop-cbo10-two-term-test"></a>
 
@@ -115,7 +162,9 @@ $$
 \operatorname{im}d_{k+1}=\ker d_k=C_k.
 $$
 
-従って境界は単射かつ全射です。逆も右加群準同型です。[増大写像と整数交叉数](../CBO8/index.md#prop-cbo8-augmentation) の環準同型 $\epsilon:R\to\mathbb Z$ を行列の各成分へ適用します。$C_{k+1}\cong R^p$、$C_k\cong R^q$ とし、境界の逆の座標行列を $F$ とすれば $D$ は $q\times p$、$F$ は $p\times q$ であり、
+従って境界は単射かつ全射です。逆も右加群準同型です。[増大写像と整数交叉数](../CBO8/index.md#prop-cbo8-augmentation) の環準同型 $\epsilon:R\to\mathbb Z$ を行列の各成分へ適用します。
+
+$C_{k+1}\cong R^p$、$C_k\cong R^q$ とします。境界の座標行列 $D$ は $q\times p$、逆の座標行列 $F$ は $p\times q$ であり、
 
 $$
 \epsilon(F)\epsilon(D)=I_p,
@@ -125,9 +174,27 @@ $$
 
 これらを有理数上の行列と見れば $\mathbb Q^p$ と $\mathbb Q^q$ の同型を与えるので $p=q$ です。従って $D$ は正方可逆です。
 
-基底の座標表示で $s_k=D^{-1}$、他の収縮成分を零と置きます。次数 $k$ で $d_{k+1}s_k=I$、次数 $k+1$ で $s_kd_{k+1}=I$、他は零加群なので収縮の恒等式を満たします。さらに $s^2=0$ なので [正規化された鎖収縮](../CBO9/index.md#def-cbo9-contraction) の条件を満たします。$k$ が偶数なら奇数側は $k+1$ なので $T_s=D$、$k$ が奇数なら奇数側は $k$ なので $T_s=D^{-1}$ です。[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) と [代数的K1群](../CBO9/index.md#def-cbo9-k1) の積の公式 $[D^{-1}]+[D]=[I]=0$ により式が従います。
+基底の座標表示で $s_k=D^{-1}$、他の収縮成分を零と置きます。次数 $k$ と $k+1$ ではそれぞれ
 
-次に $\tau(C)=0$ と仮定します。[Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) は符号付き群元の類が生成する部分群による商です。この商で零となるので、$K_1(R)$ における $[D]$ は有限個の $[\pm g]$ の和です。負の項も $[(\pm g)^{-1}]$ に置き換えられます。そこでそれらを対角成分とする行列 $Q$ を取ります。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) によって $[Q]=[D]$ です。
+$$
+d_{k+1}s_k=I,\qquad s_kd_{k+1}=I
+$$
+
+となります。他は零加群なので収縮の恒等式を満たします。さらに $s^2=0$ なので [正規化された鎖収縮](../CBO9/index.md#def-cbo9-contraction) の条件を満たします。
+
+$k$ が偶数なら奇数側は $k+1$ なので、偶数側への写像は境界であり $T_s=D$ です。
+
+$k$ が奇数なら奇数側は $k$ なので、偶数側への写像は収縮であり $T_s=D^{-1}$ です。[代数的K1群](../CBO9/index.md#def-cbo9-k1) の定義から
+
+$$
+[D^{-1}]+[D]=[I]=0
+$$
+
+です。[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の定義に代入すると、偶数の場合は正、奇数の場合は負の類となり、式が従います。
+
+次に $\tau(C)=0$ と仮定します。[Whitehead群](../CBO9/index.md#def-cbo9-whitehead-group) は符号付き群元の類が生成する部分群による商です。この商で零となるので、$K_1(R)$ における $[D]$ は有限個の $[\pm g]$ の和です。
+
+負の項も $[(\pm g)^{-1}]$ に置き換えられます。そこでそれらを対角成分とする行列 $Q$ を取ります。[基本行列と安定直和のK1計算](../CBO9/index.md#prop-cbo9-elementary-k1) によって $[Q]=[D]$ です。
 
 $D,Q$ を単位行列で同じ大きさに安定化し、それぞれ $D',Q'$ と書きます。
 
@@ -180,9 +247,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\mathbb Z[1]=\mathbb Z$ である。任意の可逆整数行列 $A$ の行列式は、$\det A\det A^{-1}=1$ より $\pm1$ である。第一列を $a$ とすると $A^{-1}$ の第一行 $b$ は $ba=1$ を満たす。したがって第一列の成分の共通の約数は内積 $ba=1$ も割るので、正の最大公約数は1である。
+$\mathbb Z[1]=\mathbb Z$ である。任意の可逆整数行列 $A$ の行列式は、$\det A\det A^{-1}=1$ より $\pm1$ である。
 
-二つの成分 $x,y$（$y\ne0$）に整数の除法 $x=qy+r$、$0\le r<|y|$ を適用し、行加算と行交換で $(x,y)$ を $(y,r)$ に移す。零でない余りの絶対値は厳密に減るので有限回で一方が零となり、他方は最大公約数またはその負となる。これを第一列の全成分に順に適用すると第一列を $(1,0,\ldots,0)^{\mathsf T}$ にできる。必要な符号変更も許す。
+第一列を $a$、逆行列の第一行を $b$ とすると $ba=1$ を満たす。従って第一列の成分の共通の約数はその整数線形結合である1も割るので、正の最大公約数は1である。
+
+二つの成分 $x,y$（$y\ne0$）に整数の除法
+
+$$
+x=qy+r,\qquad 0\le r<|y|
+$$
+
+を適用し、行加算と行交換で $(x,y)$ を $(y,r)$ に移す。零でない余りの絶対値は厳密に減るので有限回で一方が零となり、他方は最大公約数またはその負となる。
+
+これを第一列の全成分に順に適用すると第一列を $(1,0,\ldots,0)^{\mathsf T}$ にできる。必要な符号変更も許す。
 
 この時の行列は（元のサイズを $m>1$ とすると $v$ は $1\times(m-1)$、$B$ は $(m-1)\times(m-1)$）
 
@@ -267,14 +344,28 @@ $\alpha\ne0$ であり、[s-cobordism定理](#thm-cbo10-s-cobordism) の第2か�
 <!-- solution-start -->
 **詳細解答**
 
-[積コボルディズム](../CBO1/index.md#prop-cbo1-cylinder) の入口・出口を $M$ と同定する。射影 $p(x,t)=x$ と出口包含 $i_N(x)=(x,1)$ に対して $p\circ i_N=\mathrm{id}_M$ である。入口包含は $i_M(x)=(x,0)$ で、$p\circ i_M=\mathrm{id}_M$ でもある。次の二つのホモトピーは恒等写像からそれぞれ出口への変形、入口への変形を与える（$\lambda\in[0,1]$）。
+[積コボルディズム](../CBO1/index.md#prop-cbo1-cylinder) の入口・出口を $M$ と同定する。射影と包含は
+
+$$
+p(x,t)=x,\qquad i_N(x)=(x,1),\qquad i_M(x)=(x,0)
+$$
+
+である。従って $p\circ i_N=p\circ i_M=\mathrm{id}_M$ である。次の二つのホモトピーは恒等写像からそれぞれ出口への変形、入口への変形を与える（$\lambda\in[0,1]$）。
 
 $$
 H_\lambda(x,t)=(x,(1-\lambda)t+\lambda),
 \qquad K_\lambda(x,t)=(x,(1-\lambda)t).
 $$
 
-$H_0=K_0=\mathrm{id}_W$、$H_1=i_N\circ p$、$K_1=i_M\circ p$ なので両包含のホモトピー逆は $p$ である。[h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) の条件を満たす。高さ $t$ は内部で臨界点を持たず、相対ハンドルは零個なので全相対鎖群は零である。[h-cobordismの入口捩率](#def-cbo10-h-cobordism-torsion) と [Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の零階数の場合から $\tau(W,M)=0$ となる。
+端点では
+
+$$
+H_0=K_0=\mathrm{id}_W,\qquad H_1=i_N\circ p,\qquad K_1=i_M\circ p
+$$
+
+なので両包含のホモトピー逆は $p$ である。[h-cobordism](../CBO2/index.md#def-cbo2-h-cobordism) の条件を満たす。
+
+高さ $t$ は内部で臨界点を持たず、相対ハンドルは零個なので全相対鎖群は零である。[h-cobordismの入口捩率](#def-cbo10-h-cobordism-torsion) と [Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の零階数の場合から $\tau(W,M)=0$ となる。
 <!-- solution-end -->
 
 <a id="ex-cbo10-a03"></a>
@@ -347,7 +438,23 @@ $$
 D^{-1}=-\begin{pmatrix}3&-2\\-5&3\end{pmatrix},
 $$
 
-で、成分は整数である。従って整数上可逆である。第二行から第一行を引くと第二行は $(2,1)$。第一行から新しい第二行を引くと第一行は $(1,1)$。第二行から新しい第一行の2倍を引くと第二行は $(0,-1)$。第二行の符号を変えて $(0,1)$ にし、第一行から第二行を引くと $(1,0)$ となる。従って単位行列を得た。[自明群のWhitehead群の消滅](#prop-cbo10-wh-trivial) の証明で用いた整数基本変形の実例である。
+で、成分は整数である。従って整数上可逆である。
+
+第二行から第一行を引き、次に第一行から新しい第二行を引く。続いて第二行から新しい第一行の2倍を引き、第二行の符号を変え、最後に第一行から第二行を引く。各段階の行列は
+
+$$
+\begin{pmatrix}3&2\\5&3\end{pmatrix}
+\longrightarrow\begin{pmatrix}3&2\\2&1\end{pmatrix}
+\longrightarrow\begin{pmatrix}1&1\\2&1\end{pmatrix}
+\longrightarrow\begin{pmatrix}1&1\\0&-1\end{pmatrix}
+$$
+
+$$
+\longrightarrow\begin{pmatrix}1&1\\0&1\end{pmatrix}
+\longrightarrow I_2
+$$
+
+となる。[自明群のWhitehead群の消滅](#prop-cbo10-wh-trivial) の証明で用いた整数基本変形の実例である。
 <!-- solution-end -->
 
 <a id="ex-cbo10-b03"></a>
@@ -360,7 +467,16 @@ $M$ を閉連結向き付き滑らかな5次元多様体で、基本群 $G$ が�
 <!-- solution-start -->
 **詳細解答**
 
-[位数5の巡回群の非零類](../CBO9/index.md#prop-cbo9-nonzero-unit) によれば $u$ は単元で、$t\mapsto e^{2\pi i/5}$ による行列式の絶対値は Whitehead群の準同型を与える。$\zeta=e^{2\pi i/5}$、$\rho(t)=\zeta$ と置くと $\zeta^5=1$、$\zeta\ne1$ より $\rho(1+t+\cdots+t^4)=0$ である。従って一次行列 $(u)$ に対する準同型の値は
+[位数5の巡回群の非零類](../CBO9/index.md#prop-cbo9-nonzero-unit) によれば $u$ は単元で、$t\mapsto e^{2\pi i/5}$ による行列式の絶対値は Whitehead群の準同型を与える。
+
+$\zeta=e^{2\pi i/5}$、$\rho(t)=\zeta$ と置く。$\zeta^5=1$、$\zeta\ne1$ より
+
+$$
+\rho(1+t+\cdots+t^4)=1+\zeta+\cdots+\zeta^4
+=\frac{1-\zeta^5}{1-\zeta}=0.
+$$
+
+従って一次行列 $(u)$ に対する準同型の値は
 
 $$
 |\rho(u)|=|1+\zeta|^4=(2\cos(\pi/5))^4>1.
@@ -389,7 +505,9 @@ $$
 ### CBO10-C01 代数的な障害と幾何的な判定
 - Level: C
 
-$G$ を位数5の巡回群、$t$ をその生成元とし、$u$ を [B03の単元](#ex-cbo10-b03) とする。$R=\mathbb Z[G]$ とする。二項鎖 $C$ の次数3から2の境界を $\operatorname{diag}(u,t)$、別の二項鎖 $C'$ の次数4から3の境界を同じ行列とする。
+$G$ を位数5の巡回群、$t$ をその生成元とし、$u$ を [B03の単元](#ex-cbo10-b03) とする。$R=\mathbb Z[G]$ とする。
+
+二項鎖 $C$ の次数3から2の境界を $\operatorname{diag}(u,t)$、別の二項鎖 $C'$ の次数4から3の境界を同じ行列とする。
 
 1. 各鎖が非輪状であることとそれぞれの捩率を示せ。
 2. 直和の捩率を収縮の行列から計算せよ。
@@ -409,7 +527,23 @@ $G$ を位数5の巡回群、$t$ をその生成元とし、$u$ を [B03の単�
    $$
    \tau(C)=[u],\qquad \tau(C')=-[u].
    $$
-2. 直和の境界は成分ごとに作用するため核・像も成分の直和となり、非輪状性が保たれる。奇数側は $C_3\oplus C'_3$（同じ次数では $C$ を先に並べる）、偶数側は $C_2\oplus C'_4$ である。各鎖で下側から上側への収縮を $D^{-1}$、他を零と取る。両側の積は $I$ で、収縮を二度作用させると零になる。従って収縮の直和も収縮条件を満たす。座標列 $(x,y)$ に対して $d+s$ は $(Dx,D^{-1}y)$ を与えるため、[Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の行列は
+2. 直和の境界は成分ごとに作用するため核・像も成分の直和となり、非輪状性が保たれる。奇数側と偶数側はそれぞれ
+
+   $$
+   C_3\oplus C'_3,\qquad C_2\oplus C'_4
+   $$
+
+   である（同じ次数では $C$ を先に並べる）。
+
+   各鎖で下側から上側への収縮を $D^{-1}$、他を零と取る。両側の積は $I$ で、収縮を二度作用させると零になる。従って収縮の直和も収縮条件を満たす。
+
+   奇数側の座標列を $(x,y)$ とする。境界と収縮の和は、第一成分には境界、第二成分には収縮として作用する。
+
+   $$
+   T(x,y)=(Dx,D^{-1}y)
+   $$
+
+   従って [Whitehead torsion](../CBO9/index.md#def-cbo9-torsion) の行列は
 
    $$
    T=\begin{pmatrix}D&0\\0&D^{-1}\end{pmatrix}.
