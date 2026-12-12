@@ -30,7 +30,7 @@ $$
 
 [四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)と同じ行列型の1形式 $A$ を取り、ただし四脚は独立場に含めません。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)により $F=dA+A\wedge A$ とします。行列値形式の積は係数の行列積と形式の外積を同時に行います。
 
-二つのLie代数要素をスカラーへ移すため、$\langle X,Y\rangle=-\frac12\operatorname{tr}(XY)$ を用います。$X_{ab}=\eta_{ac}X^c{}_b$、$Y^{ab}=Y^a{}_c\eta^{cb}$ とすれば
+二つのLie代数要素をスカラーへ移すため、$\langle X,Y\rangle=-\frac12\operatorname{tr}(XY)$ を用います。行列積とトレースの線形性から各引数について実線形であり、[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)になります。トレースの巡回性から対称ですが、正定値とは限りません。$X_{ab}=\eta_{ac}X^c{}_b$、$Y^{ab}=Y^a{}_c\eta^{cb}$ とすれば
 
 $$
 -\frac12\operatorname{tr}(XY)
@@ -44,7 +44,7 @@ $$
 
 各 $a$ に対して $s_a$ を $\eta$ の第 $a$ 対角成分（この式では $a$ について和を取らない）とすると、$Y^{ab}=s_as_bY_{ab}$ なので右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
 
-従って任意の非零 $X$ について非零成分に対応する $Y$ を選べば値は零でなく、この双線形形式は非退化です。
+従って任意の非零 $X$ について、非零な成分の位置 $(a,b)$ を一つ選び、$Y_{ab}=1$、$Y_{ba}=-1$、その他の成分を零とすれば、値は $s_as_b X_{ab}\ne0$ です。[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)の条件を満たします。
 
 正定値性は必要ありません。
 
