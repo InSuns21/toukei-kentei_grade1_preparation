@@ -12,9 +12,33 @@
 
 ## 2. 一つの平行移動での入力
 
-$x\ge1$ を尺度、$0<\varepsilon\le1$ を小さい指数、$b\ge1$、$a=xb$ とする。$H$ は位数 $n$ の有限可換群、$T,T_2\subset H$ はラベル集合と選択列集合、$m$ は反復回数、$k$ は補助的な整数パラメータである。$u\in H$ は平行移動である。重み $w_{u,j}(v,s)>0$ は $v\in\{1,-1\},s\in H,1\le j\le m$ に対応する。$\langle\log w_{u,j}\rangle$ は $2n$ 個の値の算術平均とする。$P_{u,t,j}$ は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) による素数冪の重み付き和（本講の行 $v=-1,1$ は同定義の行 $0,1$ に対応する）、$M_{u,t,j}$ はその主項である。$P_u,M_u$ はそれぞれ $t\in T,1\le j\le m$ にわたる総和とする。$a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置く。
+$x\ge1$ を尺度、$0<\varepsilon\le1$ を小さい指数、$b\ge1$、$a=xb$ とする。
 
-各 $u$ について有限非空集合 $W_u$ を用意する。その要素（word）は鎖の選択を指定するラベルである。各 $w$ の初段格子と貼り合わせた格子を $\Lambda_w^0,\Lambda_w^{\rm gl}$、後者の階数を $d_w$、周期写像の高さの上界を $h_w$ とする。傾き $\mu$ は [格子の傾き](../RHP18/index.md#def-rhp18-slope)、$\mu_{\max},\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の規格化を使う。双対格子 $R^\vee$ は整数環に値を持つ線形汎関数の格子（無限素点では双対ノルム）であり、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。$\beta_w$ は貼り合わせた格子が張る空間から双対の空間への線形写像である。
+$H$ は位数 $n$ の有限可換群、$T,T_2\subset H$ はラベル集合と選択列集合、$m$ は反復回数、$k$ は補助的な整数パラメータである。
+
+$u\in H$ は平行移動である。
+
+重み $w_{u,j}(v,s)>0$ は $v\in\{1,-1\},s\in H,1\le j\le m$ に対応する。
+
+$\langle\log w_{u,j}\rangle$ は $2n$ 個の値の算術平均とする。
+
+$P_{u,t,j}$ は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) による素数冪の重み付き和（本講の行 $v=-1,1$ は同定義の行 $0,1$ に対応する）、$M_{u,t,j}$ はその主項である。
+
+$P_u,M_u$ はそれぞれ $t\in T,1\le j\le m$ にわたる総和とする。
+
+$a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置く。
+
+各 $u$ について有限非空集合 $W_u$ を用意する。
+
+その要素（word）は鎖の選択を指定するラベルである。
+
+各 $w$ の初段格子と貼り合わせた格子を $\Lambda_w^0,\Lambda_w^{\rm gl}$、後者の階数を $d_w$、周期写像の高さの上界を $h_w$ とする。
+
+傾き $\mu$ は [格子の傾き](../RHP18/index.md#def-rhp18-slope)、$\mu_{\max},\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の規格化を使う。
+
+双対格子 $R^\vee$ は整数環に値を持つ線形汎関数の格子（無限素点では双対ノルム）であり、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。
+
+$\beta_w$ は貼り合わせた格子が張る空間から双対の空間への線形写像である。
 
 以下では $\mu_w=\mu(\Lambda_w^{\rm gl})$、$v_w=\mu_{\max}(\Lambda_w^{\rm gl})$、$p_w=\mu(\Lambda_w^0)$、$q_w=\mu_{\max}(\Lambda_w^0)$、$\ell_w=\log L_v(w)$（レベル素数の対数）と略記する。階数で重み付けした平均を $\langle\cdot\rangle_d$ とし、$s=\langle\mu_w-h_w\rangle_d$、$U=\max_w(v_w-h_w)-s$ とする。$\mu_w\le v_w$ なので $U\ge0$。$G_*$ は共通の整除利得、$F_0$ は共通の格子補正、$E_w=\sum_j E_{w,j}$ は局所補正、$I_u\ge0$ は指数損失である。
 
@@ -146,7 +170,7 @@ K_0={}&c_4AL_a(1+m^2/k)+c_1DaL_a\\
 \end{aligned}
 $$
 
-と置くと、第2節の主項の恒等式から
+と置く。第2節で展開した主項 $M_u=S-AC+mA\ell_g$ を代入すると
 
 $$
 \mu_w-h_w\ge G_*+\mu_C-M_u-K_0-L_w .
@@ -179,7 +203,11 @@ $$
 
 H4 の上側と H7 より $L_w\le L_*$。従って $\bar L\le L_*$、$U\le U_*$。
 
-H9 により $R=x^{C_H}b$ を H8 に代入できる。$X=x^{C_H}\ge1$ として [傾きの広がりの対数評価](../RHP31/index.md#lem-rhp31-spread) の接線不等式を用いる。実際、$U>0$ のとき $\log y\le y-1$ を $y=(1+R/U)/(1+X)$ に適用すると
+H9 により $R=x^{C_H}b$ を H8 に代入できる。
+
+$X=x^{C_H}\ge1$ とする。[傾きの広がりの対数評価](../RHP31/index.md#lem-rhp31-spread) を適用する。
+
+実際、$U>0$ のとき $\log y\le y-1$ を $y=(1+R/U)/(1+X)$ に適用すると
 
 $$
 U\log(1+R/U)\le U\log(1+X)+Xb/(1+X).
@@ -289,7 +317,11 @@ $$
 
 ここで $C_{\rm abs},e_L,K,C_H,e_K\ge0$、$0<\varepsilon_1\le1/52$、$J\ge1$。$\mathcal D_x$ とはその尺度の構成一式であり、次の条件を同時に満たす。
 
-- $x^{1/J}\le Y\le x$。補助素数 $q,d$ は原典 Theorem III.1.1 の $M=1$ における (a),(b),(c),(e) をこの $Y$ で満たす。さらに $Y\le y'\le x$ で三文字 $\chi_q,\chi_d,\chi_q\chi_d$ の中心化和は絶対値 $y'^{1/2+\varepsilon/2}$ 以下、対数微分の絶対値は $4\log y'$ 以下。
+- $x^{1/J}\le Y\le x$。
+
+補助素数 $q,d$ は原典 Theorem III.1.1 の $M=1$ における (a),(b),(c),(e) をこの $Y$ で満たす。
+
+さらに $Y\le y'\le x$ で三文字 $\chi_q,\chi_d,\chi_q\chi_d$ の中心化和は絶対値 $y'^{1/2+\varepsilon/2}$ 以下、対数微分の絶対値は $4\log y'$ 以下。
 - $n=2^e,\ e\ge2$、$x^{2+8\varepsilon}\le n\le2x^{2+8\varepsilon}$。この $n,q,d$ の体と群、および全 $u$ について同じ数値パラメータ・ラベル集合・次数 $a_t$ を持つ構成を選ぶ。
 - H0〜H11 が全 $u$ で同じ定数の上界 $K$ のもとで成り立つ。
 - $b=\exp(x^\varepsilon)$、$a_t>0$、$|a_t/b-x|\le1$、$m\ge x^{1/2-\varepsilon}$、$k\le n^2x^{1/2-\varepsilon}$。
@@ -331,9 +363,25 @@ x^{\varepsilon/5}(1+(\log x)^2)
 \le2x^{\varepsilon/5}(\log x)^2
 $$
 
-が十分大な $x$ で成立する。実原始文字で導手が $N_0qd$ を割り、$q$ または $d$ を含むものは、2部分の導手が1,4,8の文字と $\chi_q,\chi_d$ の積である。Theorem III.1.1 の (e) に相当する素数条件がその実零点を排除する。従って [大きなスケールの一様余項評価 C](../RHP4/index.md#thm-rhp4-estimate-c) を奇数部分上界1、$\kappa=1$ で適用できる。
+が十分大な $x$ で成立する。
 
-[主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) のセル計算部分を用いる。そこでは選択列を全平行移動で平均して、非選択セルの総誤差を $O(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8}))$ と評価する。今回 $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ だからこれは $o(1)$。選択セルの重みの差は $b/(nx^2)$ 以下なので同じ計算で規格化後 $O(1/x)$、$|a_t/b-x|\le1$ による評価点の差は $O(1+\log x)$ となる。ここまでには $k$ の特定の漸近形は使わない。よって
+実原始文字で導手が $N_0qd$ を割り、$q$ または $d$ を含むものは、2部分の導手が1,4,8の文字と $\chi_q,\chi_d$ の積である。
+
+Theorem III.1.1 の (e) に相当する素数条件がその実零点を排除する。
+
+従って [大きなスケールの一様余項評価 C](../RHP4/index.md#thm-rhp4-estimate-c) を奇数部分上界1、$\kappa=1$ で適用できる。
+
+[主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) のセル計算部分を用いる。
+
+そこでは選択列を全平行移動で平均して、非選択セルの総誤差を $O(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8}))$ と評価する。
+
+今回 $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ だからこれは $o(1)$。
+
+選択セルの重みの差は $b/(nx^2)$ 以下なので同じ計算で規格化後 $O(1/x)$、$|a_t/b-x|\le1$ による評価点の差は $O(1+\log x)$ となる。
+
+ここまでには $k$ の特定の漸近形は使わない。
+
+よって
 
 $$
 R_{q,d}(x)\le4x^{1/2+(C_{\rm abs}+e_L+7)\varepsilon}+C_\varepsilon(1+\log x).
@@ -353,7 +401,13 @@ $$
 
 全ての閾値は固定した $\varepsilon$ と定数だけから選べる。任意の下限 $y$ をその閾値以上に引き上げて H12 を適用すれば、得られた窓の全点で同じ不等式が成立する。
 
-任意の $1/2<\theta<1$ に対して $\varepsilon<\varepsilon_1$ かつ $(C_{\rm abs}+e_L+8)\varepsilon\le\theta-1/2$ と選ぶ。[区間版の片側零点不存在判定](../RHP4/index.md#thm-rhp4-interval-landau) により実部 $\theta$ より右には零点がない。もし実部 $1/2$ より右に非自明零点があれば、その実部より小さく $1/2$ より大きい $\theta$ を選べて矛盾する。[ゼータ関数の零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry) で左側も排除する。
+任意の $1/2<\theta<1$ に対して $\varepsilon<\varepsilon_1$ かつ $(C_{\rm abs}+e_L+8)\varepsilon\le\theta-1/2$ と選ぶ。
+
+[区間版の片側零点不存在判定](../RHP4/index.md#thm-rhp4-interval-landau) により実部 $\theta$ より右には零点がない。
+
+もし実部 $1/2$ より右に非自明零点があれば、その実部より小さく $1/2$ より大きい $\theta$ を選べて矛盾する。
+
+[ゼータ関数の零点の対称性](../../ANT/ANT7/index.md#thm-ant7-zero-symmetry) で左側も排除する。
 <!-- proof-end -->
 
 ## 7. 対応関係を読む
@@ -376,15 +430,29 @@ $$
 | H11 | 平均の定義域 | 非零階数の確保 | 指名された入力から |
 | H12 | 全体の存在・解析還元 | 補助素数、選択順、捻り、統合 | 仮定 |
 
-例えば H8 の導出に現れる三つの写像（§III.6 の pairing、§III.7 の $\Phi$、§III.8 の代数的 pairing）が同一の $\beta_w$ であることは v2 の記述上も追加の照合事項である。三つの別々の写像に対して整除性・小さい高さ・大きい階数が成立しても、それらを一つの写像の三性質として使うことはできない。整数格子上の例として、$\mathbb Z^2$ 上の行列 $\operatorname{diag}(2,0)$ は階数1で全成分が偶数、単位行列は階数2だが全成分偶数ではない。この二例だけから階数2かつ全成分偶数という性質を同じ写像について結論できない。
+例えば H8 の導出に現れる三つの写像（§III.6 の pairing、§III.7 の $\Phi$、§III.8 の代数的 pairing）が同一の $\beta_w$ であることは v2 の記述上も追加の照合事項である。
+
+三つの別々の写像に対して整除性・小さい高さ・大きい階数が成立しても、それらを一つの写像の三性質として使うことはできない。
+
+整数格子上の例として、$\mathbb Z^2$ 上の行列 $\operatorname{diag}(2,0)$ は階数1で全成分が偶数、単位行列は階数2だが全成分偶数ではない。
+
+この二例だけから階数2かつ全成分偶数という性質を同じ写像について結論できない。
 
 Adriazola の捻りに関する OneChar、Count、階数4の保型性の伝播と剛性、Wach lifting、整数theta比較は H1/H9 の分母評価と H2/H6 の局所補正に関連するが、一対一対応は未確定である。外部定理の測度や局所規格化も各写像の同定を確かめてから使う必要がある。特に H6(i) は第4節の代数計算に不要でも、H8 の証明の入力である。これを取り除いて全体の存在まで証明したことにはならない。
 
 ### 可読Lean版の別経路
 
-[OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) の `Data.primeRemainder_le` は、固定した法 $q_0$ と素数 $d$ の規格化済み余項 $R_q(x)$（重み $1/r-1/x$ で中心化したもの）を使う。Rubinstein の $R_{q,d}(x)$ とは規格化も文字条件も違う。
+[OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) の `Data.primeRemainder_le` は、固定した法 $q_0$ と素数 $d$ の規格化済み余項 $R_q(x)$（重み $1/r-1/x$ で中心化したもの）を使う。
 
-前講の [共体積比較による主不等式](../RHP31/index.md#thm-rhp31-star) を使い、総余項を $D_{\rm tot}$ と書く。$l=\log b>0$、$A_0,B_0'$ は二つの素点集合の個数、$f=\varphi(q_0)A_0$、$A_0/B_0'\le l$ とする。両個数は正。主不等式と余項の分解は
+Rubinstein の $R_{q,d}(x)$ とは規格化も文字条件も違う。
+
+前講の [共体積比較による主不等式](../RHP31/index.md#thm-rhp31-star) を使い、総余項を $D_{\rm tot}$ と書く。
+
+$l=\log b>0$、$A_0,B_0'$ は二つの素点集合の個数、$f=\varphi(q_0)A_0$、$A_0/B_0'\le l$ とする。
+
+両個数は正。
+
+主不等式と余項の分解は
 
 $$
 mD_{\rm tot}\le fa l^5,\quad
@@ -397,7 +465,9 @@ $$
 R_{q_0}(x)\le\varphi(q_0)l^6/m+|R_{q_0}(x_1)|+l|R_1(x_1)|.
 $$
 
-`eventually_exists_data_scales` は固定した許容パラメータと $0<\varepsilon<1/100$ に対し、十分大きな整数 $x$ ごとに $l\le2x^\varepsilon$、$m\ge\sqrt x$、$\log x_1\ge x^{\varepsilon/12}$ のデータを供給する。固定法の素数定理の任意冪対数減衰を用い、指数 $N\ge24/\varepsilon$ を選べば
+`eventually_exists_data_scales` は固定した許容パラメータと $0<\varepsilon<1/100$ に対し、十分大きな整数 $x$ ごとに $l\le2x^\varepsilon$、$m\ge\sqrt x$、$\log x_1\ge x^{\varepsilon/12}$ のデータを供給する。
+
+固定法の素数定理の任意冪対数減衰を用い、指数 $N\ge24/\varepsilon$ を選べば
 
 $$
 (\log x_1)^{-N}\le x^{-N\varepsilon/12}\le x^{-2}.
@@ -418,6 +488,7 @@ $$
 <a id="ex-rhp32-a1"></a>
 
 ### A1. 主項の相殺
+- Level: A
 
 $m=2,A=3,\ell_g=5,S=40,C=14$ とする。$S-AC+mA\ell_g$ を求め、$\ell_g$ が1増え $C$ が2増えるとき値が変化するか確認せよ。
 
@@ -428,6 +499,7 @@ $40-3\cdot14+2\cdot3\cdot5=28$。増分は $-3\cdot2+2\cdot3\cdot1=0$ なので�
 <a id="ex-rhp32-a2"></a>
 
 ### A2. 二種類の平均
+- Level: A
 
 二つの word の階数が1,3、$\mu_w-h_w$ が2,6である。階数平均と一様平均を比較せよ。$v_w-h_w$ の最大値が7のとき広がりも求めよ。
 
@@ -438,6 +510,7 @@ $40-3\cdot14+2\cdot3\cdot5=28$。増分は $-3\cdot2+2\cdot3\cdot1=0$ なので�
 <a id="ex-rhp32-a3"></a>
 
 ### A3. 局所項の総和
+- Level: A
 
 $m=3,A\ell_g=10,c_2B_0=2$ とする。局所補正の値が $9,12,8$ であるとき H2 と総和の上界を確認せよ。
 
@@ -448,6 +521,7 @@ $m=3,A\ell_g=10,c_2B_0=2$ とする。局所補正の値が $9,12,8$ である�
 <a id="ex-rhp32-a4"></a>
 
 ### A4. 欠損率の役割
+- Level: A
 
 $\delta_p=1/2$、$U\log(1+R/U)=3$、$(\eta+4\sqrt e)R=6$ なら H8 の分数項はいくらか。$\delta_p=3/4$ ではどうか。
 
@@ -458,6 +532,7 @@ $\delta_p=1/2$、$U\log(1+R/U)=3$、$(\eta+4\sqrt e)R=6$ なら H8 の分数項�
 <a id="ex-rhp32-b1"></a>
 
 ### B1. 誤差の四項
+- Level: B
 
 $x=16,b=2,m=4,k=64,n=16,D=8,|T_2|=4,z=2$ とする。密度、$B,B_0,N_c,\mathcal E$ を計算し、第5節の分解式を数値で確認せよ。この値は分解式だけを調べる模型である。
 
@@ -470,6 +545,7 @@ $\delta=4/16=1/4$、$a=32$、$B=8\cdot4\cdot2/(2\cdot4)=8$。$B_0=2\cdot16\cdot4
 <a id="ex-rhp32-b2"></a>
 
 ### B2. 定数の一様吸収
+- Level: B
 
 $K=1,C_H=2,e_K=3$ のとき第4節の $z$ の閾値を求めよ。$\varepsilon=1/10$ とした模型では $x$ のどの条件で満たすか。
 
@@ -480,16 +556,26 @@ $79(1+1)^2(1+2)(1+3)=79\cdot4\cdot3\cdot4=3792$。$z=x^{1/10}$ だから単調�
 <a id="ex-rhp32-b3"></a>
 
 ### B3. 量化の反例
+- Level: B
 
 $W(x,d)$ を「$d=x$」とし、$x,d$ は正整数とする。$\forall x\,\exists d\, W(x,d)$ は成り立つが $\exists d\,\forall x\,W(x,d)$ は成り立たないことを示せ。さらに、素数の存在と適切な格子の存在が別々に示されたときの問題を述べよ。
 
 <!-- solution-start -->
-各 $x$ で $d=x$ と選べるので前者は真。後者を仮定すれば $x=d+1$ で $d=d+1$ となり矛盾。二つの存在命題 $\exists d\,P(d)$ と $\exists d\,Q(d)$ も $\exists d(P(d)\land Q(d))$ を含意しない。例えば $P(d)$ を $d=3$、$Q(d)$ を $d=7$ とすればそれぞれ真だが共通の $d$ はない。H12 では同じ素数で全ての構成条件を要求する。
+各 $x$ で $d=x$ と選べるので前者は真。
+
+後者を仮定すれば $x=d+1$ で $d=d+1$ となり矛盾。
+
+二つの存在命題 $\exists d\,P(d)$ と $\exists d\,Q(d)$ も $\exists d(P(d)\land Q(d))$ を含意しない。
+
+例えば $P(d)$ を $d=3$、$Q(d)$ を $d=7$ とすればそれぞれ真だが共通の $d$ はない。
+
+H12 では同じ素数で全ての構成条件を要求する。
 <!-- solution-end -->
 
 <a id="ex-rhp32-b4"></a>
 
 ### B4. 可読版の誤差
+- Level: B
 
 $\varepsilon=1/200$ とすると、固定法の対数減衰の指数 $N$ をいくらに取れば $x^{-2}$ 以下になるか。$m\ge\sqrt x,\ l\le2x^\varepsilon$ から第一誤差の指数も求めよ。
 
@@ -500,11 +586,26 @@ $N\varepsilon/12\ge2$ より $N\ge24/\varepsilon=4800$。$l^6/m\le 2^6 x^{6/200-
 <a id="ex-rhp32-c1"></a>
 
 ### C1. 一点から臨界線への帰着
+- Level: C
 
-$C_{\rm abs}=3,e_L=1,\varepsilon_1=1/52$ とする。実部 $0.53$ の非自明零点を排除するため、H12 の $\varepsilon$ と $\theta$ を具体的に選び、第5節の四項から始めて窓判定まで導け。また、H12 が各窓の一つの点でしか成立しない場合にどの段階が壊れるか述べよ。
+$C_{\rm abs}=3,e_L=1,\varepsilon_1=1/52$ とする。
+
+実部 $0.53$ の非自明零点を排除するため、H12 の $\varepsilon$ と $\theta$ を具体的に選び、第5節の四項から始めて窓判定まで導け。
+
+また、H12 が各窓の一つの点でしか成立しない場合にどの段階が壊れるか述べよ。
 
 <!-- solution-start -->
-$\theta=0.52,\ \varepsilon=1/1000$ とする。$\varepsilon<1/52$ で、$(3+1+8)\varepsilon=0.012<0.02$。H0 と H12 から四項は $x^{1/2+\varepsilon},1,x^{1/2+\varepsilon/2},x^{1/2-\varepsilon}$ 以下なので、和は $4x^{1/2+\varepsilon}$ 以下。[主不等式還元の規格化平均](#prop-rhp32-normalized-mean) から平均の上界は $4x^{1/2+11\varepsilon}$。三文字と重みの誤差は第6節の計算により $C_\varepsilon(1+\log x)+3x^{1/2+\varepsilon/2}$ 以下である。十分大きな $x$ では $x^\varepsilon$ に係数と対数を吸収できるので
+$\theta=0.52,\ \varepsilon=1/1000$ とする。
+
+$\varepsilon<1/52$ で、$(3+1+8)\varepsilon=0.012<0.02$。
+
+H0 と H12 から四項は $x^{1/2+\varepsilon},1,x^{1/2+\varepsilon/2},x^{1/2-\varepsilon}$ 以下なので、和は $4x^{1/2+\varepsilon}$ 以下。
+
+[主不等式還元の規格化平均](#prop-rhp32-normalized-mean) から平均の上界は $4x^{1/2+11\varepsilon}$。
+
+三文字と重みの誤差は第6節の計算により $C_\varepsilon(1+\log x)+3x^{1/2+\varepsilon/2}$ 以下である。
+
+十分大きな $x$ では $x^\varepsilon$ に係数と対数を吸収できるので
 
 $$
 G(x)\le x^{1/2+12\varepsilon}=x^{0.512}\le x^{0.52}.
