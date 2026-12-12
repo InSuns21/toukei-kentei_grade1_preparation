@@ -163,7 +163,13 @@ $$
 \le\min(1,q\,p_{\rm guess}(X\mid Z)).
 $$
 
-> ここで $p_{\rm guess}(X\mid Z)=\sum_z\max_x\Pr(X=x,Z=z)$ は [観測後の最適推測確率](../MCR19/index.md#def-mcr19-conditional-entropy) である。特に $X$ が $D$ 上で一様かつ $Z$ と独立なら右辺は $\min(1,q/|D|)$ である。
+> ここで [観測後の最適推測確率](../MCR19/index.md#def-mcr19-conditional-entropy) は
+
+$$
+p_{\rm guess}(X\mid Z)=\sum_z\max_x\Pr(X=x,Z=z)
+$$
+
+> である。特に $X$ が $D$ 上で一様かつ $Z$ と独立なら右辺は $\min(1,q/|D|)$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
