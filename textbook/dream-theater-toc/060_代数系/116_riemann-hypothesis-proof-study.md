@@ -33,3 +33,4 @@
 30. [RHP30 体・素数・重み・節点の選択](textbook/volumes/dream_thater/代数系/RHP/RHP30/index.md)
 31. [RHP31 七つの会計条件とTheorem A](textbook/volumes/dream_thater/代数系/RHP/RHP31/index.md)
 32. [RHP32 13仮定と最終証明責務](textbook/volumes/dream_thater/代数系/RHP/RHP32/index.md)
+33. [RHP33 外部定理と原典の仮定](textbook/volumes/dream_thater/代数系/RHP/RHP33/index.md)
