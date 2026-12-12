@@ -33,13 +33,13 @@
 | DIFF4D17 | adjunction inequality・埋込み曲面の種数下界 | DIFF4D15,TOP4D1 | adjunction inequalityの基本類・埋込み曲面・自己交叉・種数仮定を固定し下界を計算 | K3上の曲面例 |
 | DIFF4D18 | Kähler曲面・K3・blow-upと基本類の例（HOD1等を再利用） | DIFF4D15–17,HOD1,KAH1,CAG | Kähler曲面でのSWと複素幾何、K3基本類、blow-up公式の引用と交叉計算 | 例外曲線の符号 |
 | DIFF4D19 | 同相だが非微分同相の4多様体・exotic R^4の構成の位置付け | DIFF4D9–10,15–18,TOP4D18 | 同一形式/KSから同相、異なるSW等から非微分同相の実例を原典で追う。exotic R⁴と閉多様体を区別 | 判定表 |
-| DIFF4D20 | 滑らかな4次元Poincare予想：既知の候補、何が未解決か、証明手段の限界 | DIFF4D19,TOP4D19 | 滑らかな4次元Poincaré問題の既知候補・標準性が示された例を着手時最新文献で検証。TOP結論からDIFFを推論しない | 候補ごとの障害と未解決点 |
+| DIFF4D20 | 滑らかな4次元Poincaré予想：古典的障害の限界と2026年の反例研究 | DIFF4D19,TOP4D19 | ホモトピー4球面の基本不変量と通常のSW理論の適用条件を計算し、反例の構成と非微分同相の証明責務を分離。新しい非可換モノポール計数・skein lasagna module・二系統のLeanの範囲を最新一次資料で照合する。TOP結論からDIFFを推論しない | 基本不変量の計算、反例の必要条件、主張と検証範囲の対応表 |
 
 ## 3. 証明契約
 
 | 系列 | 本文・canonical dependencyで閉じる核心 | 外部定理として許容する明確な停止線 |
 |---|---|---|
-| DIFF4D | ASD/SW方程式、ゲージ変換・変形複体、指数公式の適用、SW Weitzenböckと評価、正スカラー曲率消滅、具体例の判定 | 指数定理、Uhlenbeck compactnessの全証明、ASD gluing、Donaldsonの対角化全証明、SW不変量の全解析的構成・adjunction一般は外部定理を明記。証明の機構を示し4次元滑らかな予想を解決済みにしない |
+| DIFF4D | ASD/SW方程式、ゲージ変換・変形複体、指数公式の適用、SW Weitzenböckと評価、正スカラー曲率消滅、具体例の判定 | 指数定理、Uhlenbeck compactnessの全証明、ASD gluing、Donaldsonの対角化全証明、SW不変量の全解析的構成・adjunction一般は外部定理を明記。証明の機構を示す。新しい反例の全証明や随伴論文を本系列で自力証明済みとしない |
 
 ## 4. 標準文献と設計校正
 
@@ -48,6 +48,15 @@
 | DIFF4D | [Donaldson–Kronheimer, The Geometry of Four-Manifolds](https://academic.oup.com/book/52942)、[Morgan, The Seiberg–Witten Equations and Applications](https://press.princeton.edu/books/paperback/9780691025971/the-seiberg-witten-equations-and-applications-to-the-topology-of)、[Moore, Lectures on Seiberg-Witten Invariants](https://link.springer.com/book/10.1007/978-3-540-40952-6)、[Stipsicz mini-course](https://ttss.math.gatech.edu/stipsicz-mini-course/) | ASDとSWを別の解析系として扱う。SWの具体例で位相分類と微分分類の相違を学ぶ |
 
 標準書の構成・公開講義の範囲を踏まえ、上表の担当を固定する。
+
+## 5. DIFF4D20の2026年12月研究接続
+
+2026-12-13 改訂。[SURGの研究更新](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)を資料台帳として共有する。20講の構成・IDは維持する。
+
+- 閉滑らかなホモトピー4球面Xについて、ホモトピー不変性からb1=b2=b2+=0、Euler標数2、signature 0、H²(X;Z)=0を導く。Spin^c構造のc1=0と通常のSW期待次元−1の計算をDIFF4D13から再現する。b2+>1を必要とする不変性・消滅定理を無条件に流用しない。これらの数値だけで標準球面との微分同相も非微分同相も決まらない。
+- OpenAIのトーラス充填と非可換モノポール計数によるLean存在証明は、通常のU(1) Seiberg–Witten不変量とは区別する。対象の構成、ホモトピー球面の判定、微分同相で保存される障害、標準球面との比較を別々の証明責務として整理する。Anthropic系の形式証明は同一の論文の形式化として扱わず、定理文・仮定・使用する不変量を比較する。
+- Khovanovホモロジー側のアプローチは、[Morrison–Walker–Wedrichの基礎論文](https://arxiv.org/abs/1907.12194)と[4次元ハンドル分解に関するManolescu–Walker–Wedrichの論文](https://www.sciencedirect.com/science/article/pii/S0001870823002141)を入口とする。定義・不変性・具体計算の証明責務を列挙し、ゲージ理論の証明と混同しない。
+- 本講は既存理論で再現可能な計算と新手法への見取り図までを必修とする。非可換モノポールの解析的構成、量子トポロジーの基礎、原論文全証明の数学的再構成およびLean依存監査は、独立の研究講読設計が必要かを別途判断する。未確認の新定理を既存章の証明に使わない。
 
 ## 完成判定と執筆時の検証
 
