@@ -1,0 +1,10 @@
+chapter: HM1-05
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-04]
+concepts:
+  - id: hms.ainfty-cohomology-product
+    name: A∞代数のコホモロジー積
+    kind: theorem
+    introduction: formal
+    requires: [hms.ainfty-algebra, hms.suspended-stasheff-identities, category.cochain-cohomology]
