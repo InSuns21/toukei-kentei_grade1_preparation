@@ -30,7 +30,7 @@ chapters:
     title: "一次形式のPalatini作用"
   - id: AQG7
     path: textbook/volumes/dream_thater/物理系/AQG/AQG7
-    status: planned
+    status: completed
     title: "BF理論の制約と自由度"
   - id: AQG8
     path: textbook/volumes/dream_thater/物理系/AQG/AQG8

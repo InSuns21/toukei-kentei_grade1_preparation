@@ -1,0 +1,35 @@
+chapter: AQG7
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG6, GBG11, GMECH5]
+concepts:
+  - id: aqg.lorentz-bf-action
+    name: 四次元Lorentz型BF作用
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（四次元Lorentz型BF作用）]
+    requires: [aqg.tetrad-spin-connection, gauge.local-curvature-structure-equation, geometry.local-top-form-integral]
+  - id: aqg.bf-independent-variation
+    name: BF作用の独立変分
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（BF作用の独立変分）]
+    requires: [aqg.lorentz-bf-action, gauge.local-covariant-exterior-derivative, geometry.exterior-derivative-graded-leibniz, geometry.general-stokes-theorem]
+  - id: aqg.bf-shift-symmetry
+    name: BF作用のシフト対称性とパラメータの重複
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（BF作用のシフト対称性とパラメータの重複）]
+    requires: [aqg.bf-independent-variation, gauge.local-bianchi-identity, gauge.local-covariant-exterior-derivative, geometry.general-stokes-theorem]
+  - id: aqg.bf-local-triviality
+    name: 非制約BF解の局所自明性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（非制約BF解の局所自明性）]
+    requires: [aqg.bf-independent-variation, aqg.bf-shift-symmetry, gauge.local-curvature-gauge-covariance, gauge.covariant-exterior-gauge-covariance]
+  - id: aqg.bf-linearized-constraint-count
+    name: 平坦背景の非零空間波数におけるBF制約の計数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（平坦背景の非零空間波数におけるBF制約の計数）]
+    requires: [aqg.bf-independent-variation, aqg.bf-shift-symmetry, gauge.bianchi-component-form, mechanics.marsden-weinstein-reduction]

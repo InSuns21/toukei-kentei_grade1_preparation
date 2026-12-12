@@ -7,3 +7,4 @@
 4. [AQG4 四脚場と局所Lorentz対称性](textbook/volumes/dream_thater/物理系/AQG/AQG4/index.md)
 5. [AQG5 スピン接続・曲率・捩率](textbook/volumes/dream_thater/物理系/AQG/AQG5/index.md)
 6. [AQG6 一次形式のPalatini作用](textbook/volumes/dream_thater/物理系/AQG/AQG6/index.md)
+7. [AQG7 BF理論の制約と自由度](textbook/volumes/dream_thater/物理系/AQG/AQG7/index.md)
