@@ -41,7 +41,7 @@
 - **MIR2**：MIR1の周期・ミラー写像と、[GW1](../plans_progress/DREAM_THEATER_GROMOV_WITTEN_GEOMETRY_PLAN.md) の種数0GW・因子公理・量子積を直接前提とする。**MIR1とGW1の双方が完成した後に着手**する。
 - GW1は凸な射影標的の種数0計数と量子積を中心にし、**非凸quinticの仮想基本類の一般構成および局所化・量子微分方程式・ミラー定理を完了済みとはしない**。MIR2では、非凸標的に必要な仮想類・仮想局所化・quinticミラー定理の精確な外部数学的入力を表示し、それらを使って何を計算・証明できたかを区別する。
 - Greene–Plesser型の商とcrepant解消、積分周期格子の選択、一般の局所化・ミラー定理の全構成は、個別の採用条件・証明責務・未証明範囲を明記する。一般の「ミラー対称性の定理」がすべてのCalabi–Yauで使えると書かない。
-- [HM1](../plans/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md) と [SYZ1](../plans/DREAM_THEATER_SYZ_SPECIAL_LAGRANGIAN_PLAN.md) は別系列。$A_\infty$圏、Fukaya圏、特殊Lagrangeファイバーの構成をMIR1/2へ逆輸入しない。
+- [HM1](../plans_progress/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md) と [SYZ1](../plans/DREAM_THEATER_SYZ_SPECIAL_LAGRANGIAN_PLAN.md) は別系列。$A_\infty$圏、Fukaya圏、特殊Lagrangeファイバーの構成をMIR1/2へ逆輸入しない。
 
 ## MIR1：quinticミラー族・周期・Picard–Fuchs・ミラー座標（確定16章）
 

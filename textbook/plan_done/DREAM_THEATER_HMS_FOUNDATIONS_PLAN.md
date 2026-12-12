@@ -2,7 +2,7 @@
 
 設計: 2026-11-25  
 状態: completed（2026-11-28、追加12講・接続監査完了。HM1本編は未着手）  
-後続: [HM1](../plans/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md)
+後続: [HM1](../plans_progress/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md)
 
 ## 1. 中心問いと着手条件
 

@@ -1,0 +1,79 @@
+version: 1
+id: HM1
+title: "ホモロジカル・ミラー対称性"
+plan: textbook/plans_progress/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: HM1-01
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-01
+    status: completed
+    title: "圏・関手・自然変換から導来の問いへ"
+  - id: HM1-02
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-02
+    status: planned
+    title: "複体、鎖ホモトピー、擬同型と導来圏の局所化"
+  - id: HM1-03
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-03
+    status: planned
+    title: "連接層の有界導来圏、Extと楕円曲線上の例"
+  - id: HM1-04
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-04
+    status: planned
+    title: "次数付き演算、Koszul符号、$A_\\infty$代数の定義"
+  - id: HM1-05
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-05
+    status: planned
+    title: "Stasheff恒等式を低次で計算し、結合律のホモトピー的意味を確認"
+  - id: HM1-06
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-06
+    status: planned
+    title: "$A_\\infty$-関手、準同値、twisted complexes、分裂閉包"
+  - id: HM1-07
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-07
+    status: planned
+    title: "Lagrange交叉、作用汎関数、Floer複体の生成元と次数"
+  - id: HM1-08
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-08
+    status: planned
+    title: "Floer微分、擬正則strip、$\\partial^2=0$のコンパクト化・境界"
+  - id: HM1-09
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-09
+    status: planned
+    title: "三角形の計数と$\\mu^2$、楕円曲線での積の例"
+  - id: HM1-10
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-10
+    status: planned
+    title: "多角形計数と高次$\\mu^k$、境界分裂から$A_\\infty$恒等式"
+  - id: HM1-11
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-11
+    status: planned
+    title: "向き・spin・grading・局所系と符号の管理"
+  - id: HM1-12
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-12
+    status: planned
+    title: "obstructed曲線、$\\mu^0$とbounding cochain、構成可能範囲"
+  - id: HM1-13
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-13
+    status: planned
+    title: "Fukaya圏の対象・射・合成を正確に組み立てる"
+  - id: HM1-14
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-14
+    status: planned
+    title: "楕円曲線の直線Lagrange部分多様体とdual torusの線束"
+  - id: HM1-15
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-15
+    status: planned
+    title: "三角形の計数とtheta関数、積の対応を具体係数で照合"
+  - id: HM1-16
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-16
+    status: planned
+    title: "楕円曲線HMSの関手と準同値――必要な生成元・完全忠実性・本質的全射性の証明担当を分離"
+  - id: HM1-17
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-17
+    status: planned
+    title: "Dehn twist・完全三角形と導来圏の対応を例で検証"
+  - id: HM1-18
+    path: textbook/volumes/dream_thater/幾何系/HM/HM1-18
+    status: planned
+    title: "一般Calabi–Yauへの拡張の限界、Kontsevich予想の正確な射程、総合演習"
