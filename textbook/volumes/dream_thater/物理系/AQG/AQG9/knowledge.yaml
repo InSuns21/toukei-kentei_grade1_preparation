@@ -1,7 +1,7 @@
 chapter: AQG9
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG3, AQG4, AQG5, GR34]
+prerequisites: [AQG3, AQG4, AQG5, GR34, MORS2]
 concepts:
   - id: aqg.null-hypersurface-induced-form
     name: 光的超曲面の誘導形式
@@ -26,7 +26,7 @@ concepts:
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（横断切断面の正定値計量）]
-    requires: [aqg.null-screen-realization, aqg.null-hypersurface-quotient-metric]
+    requires: [aqg.null-screen-realization, aqg.null-hypersurface-quotient-metric, mors.transversality]
   - id: aqg.null-normal-geodesic
     name: 光的法線の測地線性
     kind: proposition
