@@ -28,7 +28,7 @@ $$
  y の円周が円板を張る   │       x の円周が円板を張る
 ~~~
 
-[M3T6のDehn手術](../../M3T/M3T6/index.md#def-m3t6-dehn-surgery)では、境界トーラス上でどの円を新しい円板の境界にするかを指定しました。付着円の向きに沿う零標構の経線を $\lambda_i$（Seifert経線）、絡み数 $+1$ の子午線を $\mu_i$ とすると、標構 $n_i$ の平行円は
+[M3T6のDehn手術](../../M3T/M3T6/index.md#def-m3t6-dehn-surgery)では、境界トーラス上でどの円を新しい円板の境界にするかを指定しました。[子午線と経度方向の曲線](../../M3T/M3T2/index.md#def-m3t2-meridian-longitude) のうち、付着円の向きに沿う零標構の経線を $\lambda_i$（Seifert経線）、絡み数 $+1$ の子午線を $\mu_i$ とすると、標構 $n_i$ の平行円は
 
 $$
 \lambda_i+n_i\mu_i
@@ -68,7 +68,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[2ハンドル体の基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって相対3次群も零であり、対 $(W,D^4)$ の長完全列から $H_3(W)=0$ です。
+[1ハンドルなしの2ハンドル体の基底](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって相対3次群も零であり、対 $(W,D^4)$ の[ホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から $H_3(W)=0$ です。
 
 [Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) を $W$ と整数係数に適用すると
 
@@ -116,7 +116,7 @@ $$
 
 ### 2.1 一成分の計算
 
-一成分の場合は $L=(n)$ です。[境界の第1ホモロジー群の定理](#thm-top4d6-boundary-cokernel) から、$n\ne0$ なら
+一成分の場合は $L=(n)$ です。[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) から、$n\ne0$ なら
 
 $$
 H_1(Y)=\mathbb Z/|n|\mathbb Z,\qquad H_2(Y)=0.
@@ -144,7 +144,7 @@ $$
 
 ## 3. ホモロジー球面は何を意味するか
 
-閉連結向き付き3次元多様体のうち、整数ホモロジー群が $S^3$ と同じものを整数ホモロジー3球面と呼びます。これは空間の同相型ではなく、群の一致を要求する言葉です。
+[HTOP6の整数ホモロジー球面](../../HTOP/HTOP6/index.md#def-htop6-homology-sphere) はCW複体一般の概念でした。ここでは閉連結向き付き滑らかな3次元多様体に対象を限定し、その定義で $n=3$ とします。滑らかなコンパクト多様体は有限CW構造を持つので、先の定義を適用できます。判定するのは空間の同相型ではなく、整数ホモロジー群の一致です。
 
 <a id="def-top4d6-homology-sphere"></a>
 
@@ -165,7 +165,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-top4d6-homology-sphere -->
-**直接例。** 標準的な結び目に $+1$ 標構を与えた一成分手術を考えます。外部は連結な中実トーラスで、別の中実トーラスをその境界に貼るので境界全体は閉連結向き付き3次元多様体です。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) に $L=(1)$ を代入すると $\ker L=\operatorname{coker}L=0$ です。従って $H_1=H_2=0$。連結性から $H_0=\mathbb Z$、閉向き付き3次元多様体の [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $H_3\cong H^0=\mathbb Z$ であり、3次元より上の群は零です。以上が定義の全条件です。
+**直接例。** 標準的な結び目に $+1$ 標構を与えた一成分手術を考えます。外部は連結な中実トーラスで、別の中実トーラスをその境界に貼るので境界全体は閉連結向き付き3次元多様体です。[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) に $L=(1)$ を代入すると $\ker L=\operatorname{coker}L=0$ です。従って $H_1=H_2=0$。連結性から $H_0=\mathbb Z$、閉向き付き3次元多様体の [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $H_3\cong H^0=\mathbb Z$ であり、3次元より上の群は零です。以上が定義の全条件です。
 <!-- definition-example-end -->
 
 一般の $Y=\partial W$ も連結です。有限個の円の管状近傍を除いた外部は連結であり（任意の二点を結ぶ道を円から避け、管状近傍の内部を通る部分はその境界トーラス上の道に置き換えられる）、中実トーラスを各境界成分に貼っても連結です。
@@ -181,7 +181,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) から $L:\mathbb Z^m\to\mathbb Z^m$ は全射です。各標準基底の逆像を列に並べれば整数行列 $B$ で $LB=I$ となり、$\det L\det B=1$ から $\det L=\pm1$ です。
+$Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) から $L:\mathbb Z^m\to\mathbb Z^m$ は全射です。各標準基底の逆像を列に並べれば整数行列 $B$ で $LB=I$ となり、$\det L\det B=1$ から $\det L=\pm1$ です。
 
 逆に $\det L=\pm1$ なら随伴行列を $\det L$ で割った逆行列は整数行列です。従って核も余核も零で、$H_1(Y)=H_2(Y)=0$ です。上で確認した閉性・連結性・誘導向きから $H_0(Y)=H_3(Y)=\mathbb Z$、3次元より上は零です。従って[整数ホモロジー3球面](#def-top4d6-homology-sphere) です。
 <!-- proof-end -->
@@ -190,7 +190,7 @@ $Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[境界のホモ�
 
 ## 4. スピン構造を保ったまま境界を埋める
 
-[スピン構造](../../GBG/GBG29/index.md#def-gbg29-spin-structure) は向き付き直交枠束を二重被覆へ持ち上げる構造でした。存在障害は第二Stiefel–Whitney類 $w_2$ です。整数ホモロジー3球面 $Y$ では、[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) に係数 $\mathbb Z/2$ を入れると $H^1(Y;\mathbb Z/2)=H^2(Y;\mathbb Z/2)=0$ です。次数1では $H_0=\mathbb Z$ の Ext 項と $H_1=0$ の Hom 項が、次数2では $H_1=H_2=0$ による両項が零だからです。[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) で存在し、[スピン構造の選択と一次コホモロジー](../../GBG/GBG29/index.md#thm-gbg29-classification) により同型を除き一意です。
+[スピン構造](../../GBG/GBG29/index.md#def-gbg29-spin-structure) は向き付き直交枠束を二重被覆へ持ち上げる構造でした。存在障害は[第二Stiefel–Whitney類](../../GBG/GBG29/index.md#def-gbg29-w2) $w_2$ です。整数ホモロジー3球面 $Y$ では、[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) に係数 $\mathbb Z/2$ を入れると $H^1(Y;\mathbb Z/2)=H^2(Y;\mathbb Z/2)=0$ です。次数1では $H_0=\mathbb Z$ の Ext 項と $H_1=0$ の Hom 項が、次数2では $H_1=H_2=0$ による両項が零だからです。[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) で存在し、[スピン構造の選択と一次コホモロジー](../../GBG/GBG29/index.md#thm-gbg29-classification) により同型を除き一意です。
 
 境界付き多様体のスピン構造は外向き単位法ベクトルを枠の最初に固定することで境界に誘導されます。境界を指定してそのスピン構造を延長する滑らかなコンパクト4次元多様体をスピン充填と呼びます。
 
@@ -373,7 +373,7 @@ $R(S^3)=0$ でしたから、$Y_E$ は $S^3$ と向き付き微分同相では�
 二成分の絡み数が1で、両標構が1である。境界の第1・第2ホモロジー群を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [絡み行列の定義](../TOP4D4/index.md#def-top4d4-linking-matrix) から $L$ の全成分は1である。列の関係はどちらも $u+v=0$。従って $v=-u$ で、$u$ に他の関係はなく $H_1=\mathbb Z$。実際 $(u,v)\mapsto(1,-1)$ が関係を保ち、$1$ を $u$ に送る逆写像を持つ。核は $L(a,b)^{\mathsf T}=(a+b,a+b)^{\mathsf T}=0$ より $(a,b)=(t,-t)$。従って [境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) から $H_2=\mathbb Z$。
+**詳細解答。** [絡み行列の定義](../TOP4D4/index.md#def-top4d4-linking-matrix) から $L$ の全成分は1である。列の関係はどちらも $u+v=0$。従って $v=-u$ で、$u$ に他の関係はなく $H_1=\mathbb Z$。実際 $(u,v)\mapsto(1,-1)$ が関係を保ち、$1$ を $u$ に送る逆写像を持つ。核は $L(a,b)^{\mathsf T}=(a+b,a+b)^{\mathsf T}=0$ より $(a,b)=(t,-t)$。従って [絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) から $H_2=\mathbb Z$。
 <!-- solution-end -->
 
 <a id="ex-top4d6-a3"></a>
@@ -385,7 +385,7 @@ $R(S^3)=0$ でしたから、$Y_E$ は $S^3$ と向き付き微分同相では�
 標準的な結び目に $-1,0,4$ の標構をそれぞれ与えた場合、整数ホモロジー3球面となるものを判定し、$H_1$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) で一成分の行列は標構そのもの。$-1$ では像が $\mathbb Z$ 全体なので商は0。$0$ では像0なので商は $\mathbb Z$。$4$ では像 $4\mathbb Z$ なので商は $\mathbb Z/4$。また [行列条件](#prop-top4d6-homology-sphere-test) で行列式の絶対値が1なのは $-1$ だけである。
+**詳細解答。** [絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) で一成分の行列は標構そのもの。$-1$ では像が $\mathbb Z$ 全体なので商は0。$0$ では像0なので商は $\mathbb Z$。$4$ では像 $4\mathbb Z$ なので商は $\mathbb Z/4$。また [行列条件](#prop-top4d6-homology-sphere-test) で行列式の絶対値が1なのは $-1$ だけである。
 <!-- solution-end -->
 
 <a id="ex-top4d6-a4"></a>
@@ -417,7 +417,7 @@ $$
 両方の $H_1$ を求めよ。さらに $L_3=(4)$ の境界の $H_1$ と比較せよ。
 
 <!-- solution-start -->
-**詳細解答。** [境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) で各列を関係式と読む。$L_1$ は $2u=2v=0$ なので $\mathbb Z/2\oplus\mathbb Z/2$。$L_2$ は $2u+2v=0,\ 2u+4v=0$。第2式から第1式を引くと $2v=0$、第1式から $2u=0$。逆に $2u=2v=0$ は元の両関係を含意するので同じ商群である。$L_3$ は $\mathbb Z/4$。全行列式は4だが、前二者の全ての元は2倍すると零であり、後者は位数4の元を持つ。従って同型ではない。
+**詳細解答。** [絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) で各列を関係式と読む。$L_1$ は $2u=2v=0$ なので $\mathbb Z/2\oplus\mathbb Z/2$。$L_2$ は $2u+2v=0,\ 2u+4v=0$。第2式から第1式を引くと $2v=0$、第1式から $2u=0$。逆に $2u=2v=0$ は元の両関係を含意するので同じ商群である。$L_3$ は $\mathbb Z/4$。全行列式は4だが、前二者の全ての元は2倍すると零であり、後者は位数4の元を持つ。従って同型ではない。
 <!-- solution-end -->
 
 <a id="ex-top4d6-b2"></a>
@@ -498,7 +498,7 @@ $$
 \sigma(W)=9-17=-8,\qquad R(Y)=[8].
 $$
 
-もし滑らかな整数ホモロジー4球 $V$ があれば、向きを選んで $\partial V=Y$ とできる。$H_1(V)=H_2(V)=0$ なので [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) から $H^2(V;\mathbb Z/2)=0$、従って [スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) でスピンである。第2実ホモロジーが零で $\sigma(V)=0$。しかし [符号数合同式](#thm-top4d6-spin-filling-congruence) に反するため存在しない。逆に $R(Y)=0$ はこの矛盾が出ないという必要条件であり、4球を構成したわけではないので、存在の十分条件とは結論できない。
+もし滑らかな整数ホモロジー4球 $V$ があれば、向きを選んで $\partial V=Y$ とできる。$H_1(V)=H_2(V)=0$ なので [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) から $H^2(V;\mathbb Z/2)=0$、従って [スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) でスピンである。第2実ホモロジーが零で $\sigma(V)=0$。しかし [符号数合同式](#thm-top4d6-spin-filling-congruence) に反するため存在しない。逆に $R(Y)=0$ はこの矛盾が出ないという必要条件であり、4球を構成したわけではないので、それだけからそのような充填が存在するとはいえない。
 <!-- solution-end -->
 
 ## 6. 次の問い
