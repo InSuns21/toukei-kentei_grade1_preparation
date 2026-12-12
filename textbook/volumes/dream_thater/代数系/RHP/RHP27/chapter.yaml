@@ -2,7 +2,7 @@ id: "RHP27"
 title: "基底変換と古典的保型点"
 volume: "foundations"
 status: supplementary
-prerequisites: [RHP24, RHP26]
+prerequisites: [RHP24, RHP26, LA4]
 official_scope: []
 learning_objectives:
   - 不分岐拡大でのFrobenius固有値と局所多項式を計算する
