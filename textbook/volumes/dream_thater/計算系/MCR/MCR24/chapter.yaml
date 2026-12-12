@@ -1,0 +1,25 @@
+id: MCR24
+title: "Diffie–Hellman鍵共有"
+volume: foundations
+status: supplementary
+prerequisites: [MCR23, MCR4, MCR21]
+official_scope: []
+learning_objectives:
+  - Diffie–Hellman鍵共有の構文と正当性を導ける
+  - DLPとCDHとDDHの出力および困難性仮定の含意方向を区別できる
+  - CDH解法からDDH判定者を構成して受理確率を評価できる
+  - 受動的な共有値の安全性と未認証通信の限界を説明できる
+definitions:
+  - { id: MCR24-DEF-01, name: "Diffie–Hellman鍵共有" }
+  - { id: MCR24-DEF-02, name: "計算Diffie–Hellman問題" }
+  - { id: MCR24-DEF-03, name: "判定Diffie–Hellman問題" }
+theorems:
+  - { id: MCR24-THM-01, name: "Diffie–Hellman鍵共有の正当性" }
+  - { id: MCR24-THM-02, name: "DLP・CDH・DDHの帰着" }
+  - { id: MCR24-THM-03, name: "DDH仮定の下での受動的共有値の識別不可能性" }
+canonical_examples: [素数位数巡回群の鍵共有, 共有値の識別, 未認証通信の反例]
+problem_patterns: [MCR24-A01, MCR24-A02, MCR24-A03, MCR24-A04, MCR24-B01, MCR24-B02, MCR24-B03, MCR24-B04, MCR24-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
