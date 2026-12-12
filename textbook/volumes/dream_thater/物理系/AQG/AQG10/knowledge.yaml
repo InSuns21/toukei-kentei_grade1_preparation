@@ -10,10 +10,10 @@ concepts:
     introduction_aliases: [定義（光的切断面の面積・形状分解）]
     requires: [aqg.transverse-cut-metric]
   - id: aqg.null-area-radius-evolution
-    name: 光的面積半径の発展式
+    name: 光的面積半径密度の発展式
     kind: proposition
     introduction: formal
-    introduction_aliases: [命題（光的面積半径の発展式）]
+    introduction_aliases: [命題（光的面積半径密度の発展式）]
     requires: [aqg.null-cut-area-shape, gravity.null-screen-optical-split, gravity.null-raychaudhuri, gravity.congruence-volume-area-rate]
   - id: aqg.gravitational-clock
     name: 光的境界の重力時計

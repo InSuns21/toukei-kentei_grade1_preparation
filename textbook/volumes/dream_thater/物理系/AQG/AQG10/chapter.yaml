@@ -6,7 +6,7 @@ prerequisites: [AQG9, GR34, GR35]
 official_scope: []
 learning_objectives:
   - 光的切断面の面積と形状を分解する
-  - 膨張とせん断から面積半径の発展式を導く
+  - 膨張とせん断から面積半径密度の発展式を導く
   - アフィン変換に不変な重力時計を構成する
   - 増加する面積座標で時計積分とせん断による遅延を導く
   - 平均時計による面積上限と集束・転回の違いを説明する
@@ -14,7 +14,7 @@ definitions:
   - { id: AQG10-DEF-01, name: 光的切断面の面積・形状分解 }
   - { id: AQG10-DEF-02, name: 光的境界の重力時計 }
 theorems:
-  - { id: AQG10-PROP-01, name: 光的面積半径の発展式 }
+  - { id: AQG10-PROP-01, name: 光的面積半径密度の発展式 }
   - { id: AQG10-THM-01, name: 真空でのせん断と時計の積分表示 }
   - { id: AQG10-PROP-02, name: 平均重力時計と面積の下界 }
 canonical_examples:

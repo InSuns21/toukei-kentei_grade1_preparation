@@ -50,7 +50,7 @@ $$
 > と定める。従って $\det h=b^2$、面積要素は $dA=\rho^2\epsilon_0$ である。
 <!-- formal-statement-end -->
 
-ここで $\rho$ は球対称でなくても使える、基準面積当たりの局所的な長さです。球全体の面積から作る単一の半径とは区別します。
+ここで $\rho$ は球対称でなくても使える、基準面積当たりの局所的な長さです。球全体の面積から作る単一の半径とは区別します。例えば角度によって異なる切断点を選ぶと、この密度は光線ごとに異なります。
 
 <!-- definition-example-start: def-aqg10-area-shape -->
 ### 例：平坦な光円錐
@@ -64,14 +64,14 @@ $$
 $0<\vartheta<\pi$ では正定値で、基準を単位球面の面積要素 $b=\sin\vartheta$ とします。行列式は $u^4\sin^2\vartheta$、平方根は $u^2\sin\vartheta$ です。定義に代入すると $\rho=u>0$、$h=\operatorname{diag}(1,\sin^2\vartheta)$。$\det h=\sin^2\vartheta=b^2$ であり、面積は $\rho^2\epsilon_0=u^2\sin\vartheta\,d\vartheta d\varphi$ です。極では別の角度座標を使えば同じ面積要素になります。
 <!-- definition-example-end -->
 
-## 2. 面積半径の微分方程式
+## 2. 面積半径密度の微分方程式
 
 [GR34の体積と面積の対数微分](../../GR/GR34/index.md#prop-gr34-volume-area)によれば膨張は面積の相対変化率です。ここでは切断面上の面積密度でその関係を具体的に使い、さらに形状計量の微分と結び付けます。
 
 <a id="prop-aqg10-radius-equation"></a>
 
 <!-- formal-statement-start -->
-> **命題（光的面積半径の発展式）**
+> **命題（光的面積半径密度の発展式）**
 > 滑らかな4次元Lorentz時空で、光的超曲面を交差のないアフィン媒介の光的法線 $k=\partial_u$ と光線ラベル $y$ で座標表示する。[面積・形状分解](#def-aqg10-area-shape)を用いると
 
 $$
@@ -164,7 +164,7 @@ $$
 U(y)=p_0(y)(u_1(y)-u_0(y))
 $$
 
-> と定める。光線ごとの正のアフィン変換 $\tilde u=a(y)u+c(y)$、$a(y)>0$ に対してこの読みは不変である。
+> と定める。光線ごとのアフィンパラメータの取り直し $\tilde u=a(y)u+c(y)$、$a(y)>0$ に対してこの読みは不変である。
 <!-- formal-statement-end -->
 
 実際、固定した $y$ で $\tilde p_0=p_0/a$、$\tilde u_1-\tilde u_0=a(u_1-u_0)$ なので積が変わりません。基準面積要素そのものを変更すれば一般に $\rho$ と読みは変わります。比較では同じ基準を用います。
@@ -175,7 +175,7 @@ $$
 第1節の $\rho=u$ で $0<u_0=\epsilon R<u_1=R$、$R>0$、$0<\epsilon<1$ とします。$\rho>0$、$p_0=1>0$ であるから定義を適用でき、$U=(1-\epsilon)R$ です。例えば $\tilde u=3u+5$ なら $\rho=(\tilde u-5)/3$、$\tilde p_0=1/3$、$\tilde u_1-\tilde u_0=3(1-\epsilon)R$ なので同じ読みを得ます。
 <!-- definition-example-end -->
 
-ここから真空で、面積半径が区間全体で厳密に増える場合を考えます。終点の値を $R(y)=\rho(u_1,y)>0$ とし、始点が $\rho(u_0,y)=\epsilon R(y)$ となるように切断点を選びます。$0<\epsilon<1$ は全光線で共通とします。
+ここから真空で、面積半径密度が区間全体で厳密に増える場合を考えます。終点の値を $R(y)=\rho(u_1,y)>0$ とし、始点が $\rho(u_0,y)=\epsilon R(y)$ となるように切断点を選びます。$0<\epsilon<1$ は全光線で共通とします。
 
 $v=\rho/R$ と置くと、始点は $v=\epsilon$、終点は $v=1$。$\rho'>0$ なら $v$ は光線に沿う座標として使えます。
 
@@ -211,7 +211,7 @@ $$
 > 等号は区間で形状計量が一定、すなわちせん断が零である場合に限る。
 <!-- formal-statement-end -->
 
-見取り図：[面積半径の発展式](#prop-aqg10-radius-equation)の独立変数を $u$ から $v$ へ変えます。勾配 $\rho'$ の対数の微分が形の変化の二乗になるため、積分してから逆数を取れば必要なアフィン長が得られます。
+見取り図：[面積半径密度の発展式](#prop-aqg10-radius-equation)の独立変数を $u$ から $v$ へ変えます。勾配 $\rho'$ の対数の微分が形の変化の二乗になるため、積分してから逆数を取れば必要なアフィン長が得られます。
 
 <!-- proof-start -->
 ### 証明
@@ -223,7 +223,7 @@ D_u=(p/R)^2D_v,\qquad
 \rho''=\frac{dp}{dv}\frac{p}{R}.
 $$
 
-真空のため [面積半径の発展式](#prop-aqg10-radius-equation) のRicci項は零です。$\rho=Rv$ を代入すると
+真空のため [面積半径密度の発展式](#prop-aqg10-radius-equation) のRicci項は零です。$\rho=Rv$ を代入すると
 
 $$
 \frac{dp}{dv}\frac{p}{R}
@@ -268,13 +268,13 @@ $m=0$ で $(1-\epsilon)R$ に戻り、$m=1,\epsilon=1/2$ では $U=3R/4$ とな�
 
 ## 4. 全切断面の時計と面積
 
-光線ごとの読みが異なるときは、どのように集約するかを明示する必要があります。以下では研究論文に合わせ、終点面積半径 $R$ を重みに使います。基準面積要素を全ラベル空間で積分して $4\pi$ に規格化し、終点の切断面がコンパクトで全光線が第3節の仮定を満たすとします。全切断面の面積を $\mathcal A$ とします。
+光線ごとの読みが異なるときは、どのように集約するかを明示する必要があります。以下では研究論文に合わせ、終点面積半径密度 $R$ を重みに使います。基準面積要素を全ラベル空間で積分して $4\pi$ に規格化し、終点の切断面がコンパクトで全光線が第3節の仮定を満たすとします。全切断面の面積を $\mathcal A$ とします。
 
 <a id="prop-aqg10-average-bound"></a>
 
 <!-- formal-statement-start -->
 > **命題（平均重力時計と面積の下界）**
-> コンパクトな光線ラベル面に正の基準面積要素 $\epsilon_0$ を取り $\int\epsilon_0=4\pi$ とする。全光線が[真空での時計積分表示](#thm-aqg10-clock-integral)の仮定を共通の $0<\epsilon<1$ について満たすとする。滑らかな正の終点面積半径 $R$ と時計 $U$ から
+> コンパクトな光線ラベル面に正の基準面積要素 $\epsilon_0$ を取り $\int\epsilon_0=4\pi$ とする。全光線が[真空での時計積分表示](#thm-aqg10-clock-integral)の仮定を共通の $0<\epsilon<1$ について満たすとする。滑らかな正の終点面積半径密度 $R$ と時計 $U$ から
 
 $$
 \mathcal A=\int R^2\epsilon_0,\qquad
@@ -364,7 +364,7 @@ $b=1$、$q(u)=\operatorname{diag}(u^4,1)$（$u>0$）という切断面データ�
 <!-- solution-start -->
 #### 詳細解答
 
-$\sqrt{\det q}=u^2$ だから $\rho=u$、$h=\operatorname{diag}(u^2,u^{-2})$。[面積半径の発展式](#prop-aqg10-radius-equation)の運動学的部分より $\theta=2/u$、$h'=\operatorname{diag}(2u,-2u^{-3})$ なので
+$\sqrt{\det q}=u^2$ だから $\rho=u$、$h=\operatorname{diag}(u^2,u^{-2})$。[面積半径密度の発展式](#prop-aqg10-radius-equation)の運動学的部分より $\theta=2/u$、$h'=\operatorname{diag}(2u,-2u^{-3})$ なので
 
 $$
 \sigma=\operatorname{diag}(u^3,-u^{-1}).
@@ -400,7 +400,7 @@ $u_0=1,u_1=5,p_0=2$ とする。$U$ と $\tilde u=4u-3$ での読みを求めよ
 <!-- solution-start -->
 #### 詳細解答
 
-[面積半径の発展式](#prop-aqg10-radius-equation)で $D_u=0,\operatorname{Ric}(k,k)=0$ だから $\rho''=0$。初期値を積分定数に入れ $\rho=2+3u$。$2+3u=8$ の解は $u=2$、この区間で $\rho>0,\rho'=3>0$。
+[面積半径密度の発展式](#prop-aqg10-radius-equation)で $D_u=0,\operatorname{Ric}(k,k)=0$ だから $\rho''=0$。初期値を積分定数に入れ $\rho=2+3u$。$2+3u=8$ の解は $u=2$、この区間で $\rho>0,\rho'=3>0$。
 
 従って[重力時計](#def-aqg10-clock)は $3\cdot2=6$。初期と終点の比 $\epsilon=1/4$ に対し $(1-\epsilon)8=6$ とも一致する。
 <!-- solution-end -->
@@ -451,7 +451,7 @@ $$
 <!-- solution-start -->
 #### 詳細解答
 
-[面積半径の発展式](#prop-aqg10-radius-equation)より $\rho''=-\rho$。$\rho=A\cos u+B\sin u$ と書けば初期値から $A=B=1$、従って $\rho=\cos u+\sin u=\sqrt2\cos(u-\pi/4)$。
+[面積半径密度の発展式](#prop-aqg10-radius-equation)より $\rho''=-\rho$。$\rho=A\cos u+B\sin u$ と書けば初期値から $A=B=1$、従って $\rho=\cos u+\sin u=\sqrt2\cos(u-\pi/4)$。
 
 $\rho'=-\sin u+\cos u$ が最初に零となるのは $u=\pi/4$ で、$\rho=\sqrt2>0$、基準面積当たりの面積密度は2。
 
