@@ -10,7 +10,11 @@
 
 ## 2. 相似因子と一次変形
 
-係数体を標数が2でない体 $K$ とし、列ベクトル空間 $V=K^4$ の標準基底を $e_1,\ldots,e_4$ とする。[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)は二つの引数それぞれについて線形な写像である。同じ定義を一般の体 $K$ に用い、$B(v,v)=0$ が全ての $v$ で成り立つものを交代形式という。$I_m$ は $m$ 次単位行列、上付き $\mathsf T$ は転置（複素共役は取らない）とする。次の行列で形式を指定する。
+係数体を標数が2でない体 $K$ とし、列ベクトル空間 $V=K^4$ の標準基底を $e_1,\ldots,e_4$ とする。
+
+[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)は二つの引数それぞれについて線形な写像である。同じ定義を一般の体 $K$ に用い、$B(v,v)=0$ が全ての $v$ で成り立つものを交代形式という。
+
+$I_m$ は $m$ 次単位行列、上付き $\mathsf T$ は転置（複素共役は取らない）とする。次の行列で形式を指定する。
 
 $$
 J=\begin{pmatrix}0&I_2\\-I_2&0\end{pmatrix},
@@ -23,7 +27,13 @@ $$
 B(u,v)=\sum_{i,j=1}^4u_i v_jJ_{ij}=u^{\mathsf T}Jv.
 $$
 
-$J^{\mathsf T}=-J$ なのでスカラー $v^{\mathsf T}Jv$ は自身の負に等しく、標数が2でないことから零である。[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)の条件は、全ての $v$ で $B(u,v)=0$ なら $u=0$ となることである。実際、$v=e_j$ を順に代入すれば $u^{\mathsf T}J=0$、$J^2=-I_4$ から $J^{-1}=-J$ なので $u=0$。これは[双線形形式の行列表示と非退化性](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)と同じ有限次元の議論を一般の体で実行したものである。
+$J^{\mathsf T}=-J$ なのでスカラー $v^{\mathsf T}Jv$ は自身の負に等しく、標数が2でないことから零である。
+
+[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)の条件は、全ての $v$ で $B(u,v)=0$ なら $u=0$ となることである。
+
+実際、$v=e_j$ を順に代入すれば $u^{\mathsf T}J=0$、$J^2=-I_4$ から $J^{-1}=-J$ なので $u=0$。
+
+これは[双線形形式の行列表示と非退化性](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)と同じ有限次元の議論を一般の体で実行したものである。
 
 可逆行列 $g$ が全ての $u,v$ に対して $B(gu,gv)=\nu B(u,v)$ を満たすとき、$g$ を相似変換、非零スカラー $\nu$ を相似因子と呼ぶ。実際、
 
@@ -171,7 +181,13 @@ $$
 
 RHP24の[一次Galois変形](../RHP24/index.md#def-rhp24-first-order)では一つの表現の近くにある変形を扱った。高次の変形を一括して記述する変形環 $A$ が存在すると仮定すると、係数体への準同型の核として素イデアル $\mathfrak p$ が現れる。以下では $A$ を可換Noether環（イデアルが有限生成である環）とする。
 
-素イデアルとは商環が整域となる真のイデアルである。素スペクトル $\operatorname{Spec}A$ は素イデアルの集合であり、イデアル $I$ を含む素イデアル全体を閉集合 $V(I)$ とする。ここでの $V(I)$ は第2節のベクトル空間 $V$ ではない。素イデアル $\mathfrak q$ に対する閉集合 $V(\mathfrak q)$ は $\mathfrak q$ を含む素イデアル全体である。最小素イデアルとは他の素イデアルを真に含まない素イデアルであり、$V(\mathfrak q)$ は環の素スペクトルの既約成分を表す。点 $\mathfrak p$ を通る成分は $\mathfrak q\subseteq\mathfrak p$ のものになる。保型点を切り出すイデアルを $J_{\mathrm{aut}}$ とする。成分全体がこの閉集合に含まれる条件は $J_{\mathrm{aut}}\subseteq\mathfrak q$ である。実際、成分の一般点 $\mathfrak q$ がその閉集合に含まれることと同値である。
+素イデアルとは商環が整域となる真のイデアルである。素スペクトル $\operatorname{Spec}A$ は素イデアルの集合であり、イデアル $I$ を含む素イデアル全体を閉集合 $V(I)$ とする。
+
+ここでの $V(I)$ は第2節のベクトル空間 $V$ ではない。素イデアル $\mathfrak q$ に対する閉集合 $V(\mathfrak q)$ は $\mathfrak q$ を含む素イデアル全体である。
+
+最小素イデアルとは他の素イデアルを真に含まない素イデアルであり、$V(\mathfrak q)$ は環の素スペクトルの既約成分を表す。点 $\mathfrak p$ を通る成分は $\mathfrak q\subseteq\mathfrak p$ のものになる。
+
+保型点を切り出すイデアルを $J_{\mathrm{aut}}$ とする。成分全体がこの閉集合に含まれる条件は $J_{\mathrm{aut}}\subseteq\mathfrak q$ である。実際、成分の一般点 $\mathfrak q$ がその閉集合に含まれることと同値である。
 
 異なる二成分が交わることと、片方が保型ならもう片方も保型になることは違う。後者には交差で保型性を移す数学的な主張が必要である。成分を頂点とし、両方向の伝播が証明された組だけを辺として結んだ有限無向グラフを考える。
 
@@ -201,7 +217,13 @@ $$
 任意の頂点 $\mathfrak q$ を取る。連結性から有限列 $\mathfrak q_0,\ldots,\mathfrak q_m=\mathfrak q$ があり、各連続二頂点は辺で結ばれている。$i=0$ の包含は仮定。$J_{\mathrm{aut}}\subseteq\mathfrak q_i$ が成り立つとすると、辺に課した含意の一方向により $J_{\mathrm{aut}}\subseteq\mathfrak q_{i+1}$。帰納法で $i=m$ に達する。$\mathfrak q$ は任意である。
 <!-- proof-end -->
 
-反例を具体的に見る。$A=K[x,y]/(xy)$、$\mathfrak p=(x,y)$、$\mathfrak q_1=(x)$、$\mathfrak q_2=(y)$、$J_{\mathrm{aut}}=(x)$ とする。二つの商はそれぞれ $K[y]$ と $K[x]$ で整域だから $\mathfrak q_1,\mathfrak q_2$ は素イデアルである。$xy=0$ により任意の素イデアルは $x$ または $y$ を含むので、これらは最小素イデアルの全てである。両成分は原点 $\mathfrak p$ で交わる。ところが $J_{\mathrm{aut}}\subseteq\mathfrak q_1$ でありながら $x$ は $A/(y)=K[x]$ で非零だから $J_{\mathrm{aut}}\not\subseteq\mathfrak q_2$。交差点が保型であっても伝播の辺にはならない。
+反例を具体的に見る。$A=K[x,y]/(xy)$、$\mathfrak p=(x,y)$、$\mathfrak q_1=(x)$、$\mathfrak q_2=(y)$、$J_{\mathrm{aut}}=(x)$ とする。
+
+二つの商はそれぞれ $K[y]$ と $K[x]$ で整域だから $\mathfrak q_1,\mathfrak q_2$ は素イデアルである。$xy=0$ により任意の素イデアルは $x$ または $y$ を含むので、これらは最小素イデアルの全てである。
+
+両成分は原点 $\mathfrak p$ で交わる。
+
+ところが $J_{\mathrm{aut}}\subseteq\mathfrak q_1$ でありながら $x$ は $A/(y)=K[x]$ で非零だから $J_{\mathrm{aut}}\not\subseteq\mathfrak q_2$。交差点が保型であっても伝播の辺にはならない。
 
 さらに $A$ は $K[t]$ 上 $t=x+y$ で有限加群である。実際 $y=t-x$、$x^2=tx$ から $A$ は $1,x$ で生成される。従って重みを表す環に有限であることを追加しても、この反例は消えない。
 
@@ -211,14 +233,24 @@ Taylor–Wiles型のパッチングでは、補助レベルの変形環とHecke�
 
 階数4の変形の剛性には、許容された一次変形が零かを調べることが必要になる。[交代形式に関する随伴射影](#prop-rhp26-adjoint-projection)により固定倍率の場合は随伴作用を $M_4(K)$ から $\mathfrak{sp}_4(K)$ に制限できる。随伴作用は $X$ を $gXg^{-1}$ に移す共役作用であり、行列の随伴 $X^\dagger$ とは区別する。保型な点での随伴Selmer群の消失を使う定理には、表現の像に関する条件もある。その一部に現れる跡の検出機構を証明する。
 
-$K$ はここでは代数閉体、標数0とし、$n\ge1$、$H$ を $\operatorname{GL}_n(K)$ の部分群とする。$M_n(K)$ は全 $n\times n$ 行列の空間、$\operatorname{tr}$ は対角成分の和、$E_{ij}$ は第 $i$ 行第 $j$ 列だけが1の行列単位である。線形包とは有限個の $K$ 線形結合で得られる空間を指す。正則半単純な元とはここでは $n$ 個の相異なる固有値を持つ元を指す。Zariski閉集合とは多項式方程式で定まる集合で、稠密とは閉包が全体になることである。共役作用の下で保たれる部分空間 $U\subset M_n(K)$ が非零なら、何らかの固有空間への射影によってその元を検出したい。
+$K$ はここでは代数閉体、標数0とし、$n\ge1$、$H$ を $\operatorname{GL}_n(K)$ の部分群とする。
+
+$M_n(K)$ は全 $n\times n$ 行列の空間、$\operatorname{tr}$ は対角成分の和、$E_{ij}$ は第 $i$ 行第 $j$ 列だけが1の行列単位である。
+
+線形包とは有限個の $K$ 線形結合で得られる空間を指す。正則半単純な元とはここでは $n$ 個の相異なる固有値を持つ元を指す。
+
+Zariski閉集合とは多項式方程式で定まる集合で、稠密とは閉包が全体になることである。
+
+共役作用の下で保たれる部分空間 $U\subset M_n(K)$ が非零なら、何らかの固有空間への射影によってその元を検出したい。
 
 <a id="prop-rhp26-trace-detection"></a>
 
 <!-- formal-statement-start -->
 > **命題（正則半単純元による跡の検出）**
 >
-> 標数0の代数閉体 $K$ と部分群 $H\subset\operatorname{GL}_n(K)$ を取る。$H$ の線形包が $M_n(K)$ であり、$H$ の正則半単純元の集合が $H$ のZariski閉包で稠密と仮定する。任意の非零部分空間 $U\subset M_n(K)$ に対して、ある正則半単純元 $h\in H$、その固有値 $\alpha$、ある $u\in U$ が存在して
+> 標数0の代数閉体 $K$ と部分群 $H\subset\operatorname{GL}_n(K)$ を取る。$H$ の線形包が $M_n(K)$ であり、$H$ の正則半単純元の集合が $H$ のZariski閉包で稠密と仮定する。
+>
+> 任意の非零部分空間 $U\subset M_n(K)$ に対して、ある正則半単純元 $h\in H$、その固有値 $\alpha$、ある $u\in U$ が存在して
 
 $$
 \operatorname{tr}(e_{h,\alpha}u)\ne0
@@ -247,7 +279,13 @@ $$
 h=\sum_\alpha\alpha e_{h,\alpha}.
 $$
 
-反対に全ての $h,\alpha,u$ で $\operatorname{tr}(e_{h,\alpha}u)=0$ と仮定する。$u\in U$ を固定し、上の分解と線形性から $\operatorname{tr}(hu)=0$ を得る。行列 $h$ の成分の一次多項式 $h\mapsto\operatorname{tr}(hu)$ の零集合は閉集合であり、稠密性により $H$ 全体を含む。線形包の仮定から任意の $X\in M_n(K)$ で $\operatorname{tr}(Xu)=0$ である。
+反対に全ての $h,\alpha,u$ で $\operatorname{tr}(e_{h,\alpha}u)=0$ と仮定する。
+
+$u\in U$ を固定し、上の分解と線形性から $\operatorname{tr}(hu)=0$ を得る。
+
+行列 $h$ の成分の一次多項式 $h\mapsto\operatorname{tr}(hu)$ の零集合は閉集合であり、稠密性により $H$ 全体を含む。
+
+線形包の仮定から任意の $X\in M_n(K)$ で $\operatorname{tr}(Xu)=0$ である。
 
 行列単位 $E_{ij}$ を入れる。$(E_{ij}u)_{ab}=\delta_{ai}u_{jb}$（$\delta_{ai}$ は $a=i$ のとき1、他は0）なので
 
@@ -273,7 +311,11 @@ $$
 
 係数体で固有値が分解する条件は Lemma 2.22 とその前提を参照する。本講の命題は係数を分解する体へ拡大して用いる十分条件であり、必要条件と主張するものではない。
 
-同論文の Theorem A の適用対象は CM体 $F$ 上の $\operatorname{GL}_n$ の正則代数的・尖点的・ユニタリ型の保型表現 $\pi$ に付随する $\ell$ 進表現 $r_{\pi,\iota}$ である。$\iota$ は $\overline{\mathbb Q}_\ell$ と $\mathbb C$ の体同型、$F^+$ は $F$ の最大全実部分体、$F(\mu_{\ell^\infty})$ は全ての $\ell$ 冪根を加えた体である。その絶対Galois群に制限した像が enormous であれば
+同論文の Theorem A の適用対象は CM体 $F$ 上の $\operatorname{GL}_n$ の正則代数的・尖点的・ユニタリ型の保型表現 $\pi$ に付随する $\ell$ 進表現 $r_{\pi,\iota}$ である。
+
+$\iota$ は $\overline{\mathbb Q}_\ell$ と $\mathbb C$ の体同型、$F^+$ は $F$ の最大全実部分体、$F(\mu_{\ell^\infty})$ は全ての $\ell$ 冪根を加えた体である。
+
+その絶対Galois群に制限した像が enormous であれば
 
 $$
 H^1_f(F^+,\operatorname{ad}r_{\pi,\iota})=0
@@ -362,7 +404,13 @@ $p\ge5$ から係数は $1/2$ 以上、$y\ge p^2$ なので差は $p^2/2-p-1$ �
 
 最小の $p=5,e=2$ では左辺は $118.5$、右辺は $125$ である。$e=1$ なら左辺が $28.5$、右辺は $25$ となり、同じ評価は成り立たない。例外 (III) の合同条件を使う意味はここにある。実際のFrobenius跡が前半の上界・下界を満たすことは別の表現論的入力であり、数値不等式そのものがそれを供給するわけではない。
 
-次に跡差を整数にまとめるときの共役の数を調べる。$k\ge1$、原始 $k$ 乗根 $\zeta$ を取り、根の組 $(z_1,z_2,z_3)=(\zeta^{a_1},\zeta^{a_2},\zeta^{a_3})$ を考える。$k\ge3$ では[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)により自己同型は $\zeta\mapsto\zeta^u$（$u$ は法 $k$ の単元）で指定される。$k=1,2$ では円分体は有理数体で、軌道は1点、$\varphi(k)=1$ である。ここで $\varphi(k)$ は法 $k$ の単元の個数（$\varphi(1)=1$）を表す。同じ自己同型は三成分に同時に作用する。
+次に跡差を整数にまとめるときの共役の数を調べる。$k\ge1$、原始 $k$ 乗根 $\zeta$ を取り、根の組 $(z_1,z_2,z_3)=(\zeta^{a_1},\zeta^{a_2},\zeta^{a_3})$ を考える。
+
+$k\ge3$ では[円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)により自己同型は $\zeta\mapsto\zeta^u$（$u$ は法 $k$ の単元）で指定される。
+
+$k=1,2$ では円分体は有理数体で、軌道は1点、$\varphi(k)=1$ である。
+
+ここで $\varphi(k)$ は法 $k$ の単元の個数（$\varphi(1)=1$）を表す。同じ自己同型は三成分に同時に作用する。
 
 <a id="prop-rhp26-orbit"></a>
 
@@ -445,7 +493,11 @@ $D$ の対角成分は全て非零なので可逆。$J$ の第1・第3成分の�
 $K=\mathbb Q$、$X=\operatorname{diag}(2,5,-2,-5)$、$\epsilon^2=0$ とする。$I_4+\epsilon X$ が可逆で、倍率1であることを確かめよ。
 
 <!-- solution-start -->
-積 $(I_4+\epsilon X)(I_4-\epsilon X)=I_4-\epsilon^2X^2=I_4$ なので可逆。第1・第3成分の積は $(1+2\epsilon)(1-2\epsilon)=1-4\epsilon^2=1$。第2・第4成分の積は $(1+5\epsilon)(1-5\epsilon)=1$。よって $J$ の非零成分は保存される。[交代形式に関する随伴射影](#prop-rhp26-adjoint-projection)の条件でも $X^\dagger=-X$ なので同じ判定となる。
+積 $(I_4+\epsilon X)(I_4-\epsilon X)=I_4-\epsilon^2X^2=I_4$ なので可逆。
+
+第1・第3成分の積は $(1+2\epsilon)(1-2\epsilon)=1-4\epsilon^2=1$。第2・第4成分の積は $(1+5\epsilon)(1-5\epsilon)=1$。
+
+よって $J$ の非零成分は保存される。[交代形式に関する随伴射影](#prop-rhp26-adjoint-projection)の条件でも $X^\dagger=-X$ なので同じ判定となる。
 <!-- solution-end -->
 
 <a id="ex-rhp26-a3"></a>
@@ -465,7 +517,11 @@ $K=\mathbb C$、$h=\operatorname{diag}(2,3,1/2,1/3)$、$u=\operatorname{diag}(0,
 $(\ell,e)=(5,2),(7,2),(7,3),(3,1)$ のうち $\ell$ が2,3以外かつ $\ell-1\mid2e$ を満たすものを選べ。
 
 <!-- solution-start -->
-$(5,2)$ は $4\mid4$ で適合。$(7,2)$ は $6\nmid4$ で不適合。$(7,3)$ は $6\mid6$ で適合。$(3,1)$ は $2\mid2$ だが $\ell=3$ が除外される。適合した二つはいずれも $e\ge2$ であるから補助素数 $p\ge5$ に対し[階数4の跡分離に用いる数値評価](#prop-rhp26-separation)が使える。
+$(5,2)$ は $4\mid4$ で適合。$(7,2)$ は $6\nmid4$ で不適合。
+
+$(7,3)$ は $6\mid6$ で適合。$(3,1)$ は $2\mid2$ だが $\ell=3$ が除外される。
+
+適合した二つはいずれも $e\ge2$ であるから補助素数 $p\ge5$ に対し[階数4の跡分離に用いる数値評価](#prop-rhp26-separation)が使える。
 <!-- solution-end -->
 
 <a id="ex-rhp26-a5"></a>
@@ -546,14 +602,26 @@ $$
 $H$ を $\operatorname{GL}_4(\mathbb C)$ の対角行列の群とする。$U=\mathbb C E_{12}$ は共役で不変であり、正則半単純元の全固有空間射影との跡が零であることを示せ。[正則半単純元による跡の検出](#prop-rhp26-trace-detection)に矛盾しない理由も述べよ。
 
 <!-- solution-start -->
-$g=\operatorname{diag}(a_1,a_2,a_3,a_4)$ とすれば、左からの積は第1行を $a_1$ 倍、右からの逆行列は第2列を $a_2^{-1}$ 倍する。従って $gE_{12}g^{-1}=a_1a_2^{-1}E_{12}$ で $U$ は不変である。正則半単純元では座標直線が固有空間なので射影は $E_{ii}$。$E_{ii}E_{12}$ は $i=1$ の場合 $E_{12}$、それ以外は零、どの場合も跡は零となる。$H$ の線形包は対角行列のみで $E_{12}$ を含まない。従って全行列を張るという仮定が満たされていない。
+$g=\operatorname{diag}(a_1,a_2,a_3,a_4)$ とすれば、左からの積は第1行を $a_1$ 倍、右からの逆行列は第2列を $a_2^{-1}$ 倍する。
+
+従って $gE_{12}g^{-1}=a_1a_2^{-1}E_{12}$ で $U$ は不変である。
+
+正則半単純元では座標直線が固有空間なので射影は $E_{ii}$。$E_{ii}E_{12}$ は $i=1$ の場合 $E_{12}$、それ以外は零、どの場合も跡は零となる。
+
+$H$ の線形包は対角行列のみで $E_{12}$ を含まない。従って全行列を張るという仮定が満たされていない。
 <!-- solution-end -->
 
 <a id="ex-rhp26-c1"></a>
 ### C1. 非零整数から局所長さへ
 - Level: C
 
-$\zeta=i$、組 $(i,i,-1)$ とし、軌道上で $D=3+X_1+X_2+X_3$ を取る。次に別の非零整数 $N'=15$ が補助素数を変えた評価から得られたと仮定する。非負の局所長さ $L_\ell$ は素数 $\ell$ ごとに与えられ、$\ell\ne5$ では $L_\ell\le2v_\ell(N)$、$\ell=5$ では $L_5\le2v_5(N')$ とする。$N$ は最初の軌道上の積である。
+$\zeta=i$、組 $(i,i,-1)$ とし、軌道上で $D=3+X_1+X_2+X_3$ を取る。
+
+次に別の非零整数 $N'=15$ が補助素数を変えた評価から得られたと仮定する。
+
+非負の局所長さ $L_\ell$ は素数 $\ell$ ごとに与えられ、$\ell\ne5$ では $L_\ell\le2v_\ell(N)$、$\ell=5$ では $L_5\le2v_5(N')$ とする。
+
+$N$ は最初の軌道上の積である。
 
 1. $N$ を計算し、$N\ne0$ と $N\in\mathbb Z$ を確かめよ。
 2. $\sum_\ell L_\ell\log\ell$ を具体的に抑えよ。
