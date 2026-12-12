@@ -119,7 +119,7 @@ chapters:
     title: "H²の位数・生成元数・指数"
   - id: RHP29
     path: textbook/volumes/dream_thater/代数系/RHP/RHP29
-    status: planned
+    status: completed
     title: "整数ホモロジーとK理論の指数評価"
   - id: RHP30
     path: textbook/volumes/dream_thater/代数系/RHP/RHP30
