@@ -1,0 +1,21 @@
+chapter: RHP32
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP31, RHP4, RHP30, RHP18, RHP19]
+forward_references: []
+concepts:
+  - id: rh-proof-study.single-translate-reduction
+    name: "一平行移動の主不等式還元"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.spread-log-bound]
+  - id: rh-proof-study.normalized-translate-average
+    name: "主不等式還元の規格化平均"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.single-translate-reduction]
+  - id: rh-proof-study.h12-window-rh
+    name: "H12からζの臨界線への帰着"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.normalized-translate-average]
