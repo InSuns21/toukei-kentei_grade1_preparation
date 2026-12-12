@@ -48,7 +48,9 @@ $$
 
 $C_a$ を境界が $K_a$ となるように向き付けた芯円板とすれば、鎖として $\Sigma_a=F_a-C_a$ と書けます。新しい図の基底を $e_a'$ とします。添字 $a$ は $1,\ldots,m$ を動き、プライムは微分ではなくスライド後の対象を表します。
 
-ここで $H_2(W,D^4)$ は0ハンドル $D^4$ 内の鎖を零として扱う相対ホモロジー群です。相対鎖の類 $[C_a]$ も、閉曲面の絶対類 $[\Sigma_a]$ も角括弧で書きますが、所属する群が異なります。[基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の証明で使った自然な写像 $H_2(W)\to H_2(W,D^4)$ は同型であり、この向きの約束では $e_a$ は $-[C_a]$ に移ります。
+ここで $H_2(W,D^4)$ は0ハンドル $D^4$ 内の鎖を零として扱う相対ホモロジー群です。相対鎖の類 $[C_a]$ も、閉曲面の絶対類 $[\Sigma_a]$ も角括弧で書きますが、所属する群が異なります。
+
+[基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の証明で使った自然な写像 $H_2(W)\to H_2(W,D^4)$ は同型であり、この向きの約束では $e_a$ は $-[C_a]$ に移ります。
 
 <a id="thm-top4d5-slide-basis"></a>
 
@@ -180,7 +182,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[芯基底変換](#thm-top4d5-slide-basis) により $e_a'=\sum_{c=1}^m e_c P_{ca}$ です。以下の和では $c,d$ がそれぞれ $1,\ldots,m$ を動き、$a,b$ は固定した行・列の番号です。スライドの微分同相は向き付き交叉数を保ちます。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) を両方の図に用いると、交叉形式 $Q$ の双線形性から
+[芯基底変換](#thm-top4d5-slide-basis) により $e_a'=\sum_{c=1}^m e_c P_{ca}$ です。以下の和では $c,d$ がそれぞれ $1,\ldots,m$ を動き、$a,b$ は固定した行・列の番号です。
+
+スライドの微分同相は向き付き交叉数を保ちます。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) を両方の図に用いると、交叉形式 $Q$ の双線形性から
 
 $$
 \begin{aligned}
@@ -210,7 +214,15 @@ $$
 
 対称性から $L_{bi}'=L_{ib}'$ です。両方の番号が $i$ と異なる場合は両基底が変わらないので $L_{ab}'=L_{ab}$ です。
 
-[行列式の交代多重線形性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-alternating-multilinear) により、異なる列の定数倍を加えても行列式は変わりません。実際、線形性で展開した追加項は同じ列を二本持つため零です。従って $\det P=1$ であり、$LP$ も $L$ と同じ行列式を持ちます。$P^{\mathsf T}LP$ は $LP$ の第 $i$ 行へ第 $j$ 行の $\sigma$ 倍を加えた行列なので、[転置で行列式は変わらない](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) ことと同じ列の議論から
+[行列式の交代多重線形性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-alternating-multilinear) により、異なる列の定数倍を加えても行列式は変わりません。実際、線形性で展開した追加項は同じ列を二本持つため零です。従って、単位行列の列を変形して作った $P$ と、$L$ を同じ列操作で変形した $LP$ について
+
+$$
+\det P=1,\qquad \det(LP)=\det L
+$$
+
+となります。
+
+次に $LP$ の第 $i$ 行へ第 $j$ 行の $\sigma$ 倍を加えると、$P^{\mathsf T}LP$ になります。[転置で行列式は変わらない](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) ので、行操作にも先ほどの列操作の議論を適用できます。よって
 
 $$
 \det L'=\det(LP)=\det L.
@@ -277,7 +289,19 @@ T_pA=\operatorname{span}(\partial_u),\qquad
 T_pB=\operatorname{span}(\partial_y,\partial_z).
 $$
 
-これら三方向を座標接基底で列表示した行列は $I_3$ なので、任意の接ベクトル $a\partial_u+b\partial_y+c\partial_z$ は前二つの接空間の和に属します。従って中間境界を $N$ とすれば、[横断交叉の条件](../../MORS/MORS2/index.md#def-mors2-transverse-intersection) である $T_pA+T_pB=T_pN$ を満たします。通過弧で $u=0$ となるのは一度だけで、戻り弧は側面を避けるので、他の交点もありません。
+これら三方向を座標接基底で列表示した行列は $I_3$ なので、任意の接ベクトルは前二つの接空間のベクトルの和
+
+$$
+a\partial_u+(b\partial_y+c\partial_z)
+$$
+
+と表せます。従って中間境界を $N$ とすれば、[横断交叉の条件](../../MORS/MORS2/index.md#def-mors2-transverse-intersection)
+
+$$
+T_pA+T_pB=T_pN
+$$
+
+を満たします。通過弧で $u=0$ となるのは一度だけで、戻り弧は側面を避けるので、他の交点もありません。
 
 従って [幾何的相殺対](../../MORS/MORS11/index.md#def-mors11-cancelling-pair) です。[ハンドル相殺定理](../../MORS/MORS11/index.md#thm-mors11-handle-cancellation) を $n=4,k=1$ に適用すると、二つを連続して付けた結果は元の多様体と微分同相です。
 
@@ -534,7 +558,15 @@ P\begin{pmatrix}1\\-3\\-2\end{pmatrix}
 =\begin{pmatrix}1\\-2\\1\end{pmatrix}.
 $$
 
-実際、旧行列を掛ければ第一成分 $2-2=0$、第二成分 $1-1=0$、第三成分 $2-2=0$。$P$ は整数上可逆であり、核の階数は保存される。交叉形式の退化は相殺を意味しない。元の設定では1ハンドルがなく、[基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) から2次群の階数は3である。ここで行った二つのスライドは整数上の可逆な基底変更なので、その階数は3のままである。
+実際、旧行列を掛ければ
+
+$$
+L\begin{pmatrix}1\\-2\\1\end{pmatrix}
+=\begin{pmatrix}2-2\\1-1\\2-2\end{pmatrix}
+=\begin{pmatrix}0\\0\\0\end{pmatrix}.
+$$
+
+$P$ は整数上可逆であり、核の階数は保存される。交叉形式の退化は相殺を意味しない。元の設定では1ハンドルがなく、[基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) から2次群の階数は3である。ここで行った二つのスライドは整数上の可逆な基底変更なので、その階数は3のままである。
 <!-- solution-end -->
 
 ## 7. 次の問い
