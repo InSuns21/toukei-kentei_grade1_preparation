@@ -475,6 +475,8 @@ $$
 
 ## 6. 演習
 
+特記がなければ、座標 $(t,x,y,z)$ の開集合上の一定四脚 $e=(dt,dx,dy,dz)^{\mathsf T}$ を用います。すべての形式・関数は滑らかとします。
+
 <a id="ex-aqg5-a01"></a>
 
 ### 演習 AQG5-A1：内部添字を下げる
@@ -500,7 +502,17 @@ $\omega^0{}_2=\omega^2{}_0=dy$ で他の成分が零の接続候補は内積保�
 <!-- solution-start -->
 **詳細解答**
 
-$K^{\mathsf T}\eta+\eta K=0$ で $x\,dy$ は滑らかなのでスピン接続です。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula) に代入すると $d\omega=Kdx\wedge dy$、$\omega\wedge\omega=K^2x^2dy\wedge dy=0$。よって $R=Kdx\wedge dy$ で、$R^0{}_1(\partial_x,\partial_y)=1$ です。
+$K^{\mathsf T}\eta+\eta K=0$ で $x\,dy$ は滑らかなので [スピン接続の定義](#def-aqg5-spin-connection) を満たします。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula) の二項を別々に計算します。
+
+$$
+d\omega=K(dx\wedge dy+x\,d(dy))=Kdx\wedge dy,
+$$
+
+$$
+\omega\wedge\omega=K^2x^2dy\wedge dy=0 .
+$$
+
+よって $R=Kdx\wedge dy$ で、$R^0{}_1(\partial_x,\partial_y)=1$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg5-a03"></a>
@@ -514,7 +526,17 @@ $e=(dt,dx,dy,dz)^{\mathsf T}$ に対し $\omega^1{}_2=dz,\omega^2{}_1=-dz$、他
 <!-- solution-start -->
 **詳細解答**
 
-空間添字は下げても符号不変なので内積保存条件を満たします。$de=0$ を [捩率の定義](#def-aqg5-torsion-form) に代入すると $T^1=dz\wedge dy$、$T^2=-dz\wedge dx$、$T^0=T^3=0$ です。$T^1(\partial_z,\partial_y)=1$ なので捩率は非零。行列係数は定数で、各積は $dz\wedge dz=0$ だから $R=0$ です。
+空間添字は下げても符号不変なので内積保存条件を満たします。$de=0$ を [捩率の定義](#def-aqg5-torsion-form) に代入すると
+
+$$
+T^1=\omega^1{}_2\wedge e^2=dz\wedge dy,
+$$
+
+$$
+T^2=\omega^2{}_1\wedge e^1=-dz\wedge dx,\qquad T^0=T^3=0 .
+$$
+
+となります。$T^1(\partial_z,\partial_y)=1$ なので捩率は非零。行列係数は定数で、各積は $dz\wedge dz=0$ だから $R=0$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg5-a04"></a>
@@ -528,7 +550,24 @@ $\omega=0,\ e=(dt,dx,dy,dz)^{\mathsf T}$ から $\Lambda=\exp(tK)$ による変�
 <!-- solution-start -->
 **詳細解答**
 
-[微小Lorentz変換の六自由度の証明](../AQG4/index.md#prop-aqg4-infinitesimal) から $\frac{d}{dt}\exp(tK)=K\exp(tK)$ です。$\Lambda$ は $t$ だけの関数なので $d\Lambda=K\Lambda dt$。[局所ゲージポテンシャルの変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform) に変換行列 $\Lambda^{-1}$ を代入した第1節の式より $\omega'=-Kdt$。$de'=d\Lambda\wedge e+\Lambda de=Kdt\wedge e'$ となり、$T'=Kdt\wedge e'-Kdt\wedge e'=0$。$d\omega'=0$、$\omega'\wedge\omega'=K^2dt\wedge dt=0$ から $R'=0$。これは [捩率の局所Lorentz共変性](#prop-aqg5-torsion-covariance) と [曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform) にも一致します。
+[微小Lorentz変換の六自由度の証明](../AQG4/index.md#prop-aqg4-infinitesimal) から $\frac{d}{dt}\exp(tK)=K\exp(tK)$ です。$\Lambda$ は $t$ だけの関数なので $d\Lambda=K\Lambda dt$。[局所ゲージポテンシャルの変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform) に変換行列 $\Lambda^{-1}$ を代入した第1節の式より $\omega'=-Kdt$。四脚の変換を外微分して [捩率の定義](#def-aqg5-torsion-form) に代入します。
+
+$$
+de'=d\Lambda\wedge e+\Lambda de=Kdt\wedge e',
+$$
+
+$$
+T'=de'+\omega'\wedge e'=Kdt\wedge e'-Kdt\wedge e'=0 .
+$$
+
+曲率の二項は
+
+$$
+d\omega'=-K\,d(dt)=0,\qquad
+\omega'\wedge\omega'=K^2dt\wedge dt=0 .
+$$
+
+従って $R'=0$。これは [捩率の局所Lorentz共変性](#prop-aqg5-torsion-covariance) と [曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform) にも一致します。
 <!-- solution-end -->
 
 <a id="ex-aqg5-b01"></a>
@@ -593,7 +632,24 @@ $T^0=T^3=0$。よって [非退化四脚の捩率なしスピン接続の存在�
 <!-- solution-start -->
 **詳細解答**
 
-$de=0$ なので $T^0=xdy\wedge dx,\ T^1=xdy\wedge dt,\ T^2=T^3=0$。外微分すると $dT^0=dx\wedge dy\wedge dx=0$、$dT^1=dx\wedge dy\wedge dt$。接続との外積にはどちらの非零成分にも $dy$ が重複するため $\omega\wedge T=0$。従って
+$de=0$ を [捩率の定義](#def-aqg5-torsion-form) に代入し、次に外微分します。
+
+$$
+T^0=xdy\wedge dx,\qquad T^1=xdy\wedge dt,\qquad T^2=T^3=0,
+$$
+
+$$
+dT^0=dx\wedge dy\wedge dx=0,\qquad dT^1=dx\wedge dy\wedge dt .
+$$
+
+接続との外積は
+
+$$
+(\omega\wedge T)^0=xdy\wedge T^1=0,\qquad
+(\omega\wedge T)^1=xdy\wedge T^0=0
+$$
+
+で、どちらも $dy$ が重複します。残りの二成分も零なので $\omega\wedge T=0$。従って
 
 $$
 (DT)^0=0,\qquad (DT)^1=dx\wedge dy\wedge dt .
@@ -613,7 +669,13 @@ $e^0=f(x)dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$（$f$ は $x$ の開区間上の滑ら�
 <!-- solution-start -->
 **詳細解答**
 
-$h=f'/f$ とすると $de^0=-h e^0\wedge e^1$。従って $C^0{}_{01}=-h,\ C^0{}_{10}=h$、下げると $C_{001}=h,\ C_{010}=-h$、他は零です。[非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) の係数表示に代入して
+第4節と同じく $f'=df/dx$ とし、$h=f'/f$ と置くと $de^0=-h e^0\wedge e^1$ です。$f>0$ なので逆四脚が存在します。基底対で評価すると
+
+$$
+C^0{}_{01}=de^0(e_0,e_1)=-h,\qquad C^0{}_{10}=h .
+$$
+
+内部計量の時間成分 $\eta_{00}=-1$ を掛けると $C_{001}=h,\ C_{010}=-h$、他は零です。[非退化四脚の捩率なしスピン接続の存在と一意性](#thm-aqg5-torsion-free-connection) の係数表示に代入して
 
 $$
 \Gamma_{010}=\frac12(C_{010}+C_{100}-C_{001})=-h,
