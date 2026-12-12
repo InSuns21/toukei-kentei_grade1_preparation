@@ -34,3 +34,4 @@
 31. [RHP31 七つの会計条件とTheorem A](textbook/volumes/dream_thater/代数系/RHP/RHP31/index.md)
 32. [RHP32 13仮定と最終証明責務](textbook/volumes/dream_thater/代数系/RHP/RHP32/index.md)
 33. [RHP33 外部定理と原典の仮定](textbook/volumes/dream_thater/代数系/RHP/RHP33/index.md)
+34. [RHP34 形式証明と人間向け証明責務の照合](textbook/volumes/dream_thater/代数系/RHP/RHP34/index.md)

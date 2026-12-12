@@ -1,7 +1,7 @@
 # DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP34）
 
 設計初版: 2026-11-23 JST / 文献更新: 2026-11-28 JST（Yu自然言語版・Lean対応表・第三者再ビルド報告、Sernau短縮Lean二版、Adriazola、Rubinstein）  
-状態: **進行中・計画上34講**（独立研究講読）。RHP1の章本文・`chapter.yaml`・`knowledge.yaml`を追加し、系列manifestで進捗を管理する。証明の自然言語化の進展で講義数を変更してよい。  
+状態: **進行中・計画上34講**（独立研究講読）。RHP1〜34の章本文・`chapter.yaml`・`knowledge.yaml`を追加し、系列manifestで進捗を管理する。横断監査は別途残る。証明の自然言語化の進展で講義数を変更してよい。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
@@ -141,6 +141,10 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 - Path B（11/27 21:07–21:37 UTC）：Sernau可読版を別作成者がMathlibキャッシュを使いソースから `lake build`（32 CPU、約125 GiB RAM、27:30.70、単一プロセス最大RSS 10.89 GiB、803 .olean）、`PrintAxioms`（5命題に標準3公理のみ）、`leanchecker Main`（8.23秒）を実行し、各終了0と記録。Lean v4.35.0、Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679。ログからcloneした上流のHEAD SHAは確認できないため、固定したSernauコミットとバイト同一と断定しない。これは第三者による再ビルド・Lean kernel replayの報告であり、別実装kernelによる短縮版再検証や自然言語稿の独立査読とは異なる。compact版の再検証でもない。
 - 原版、短縮版、Yuの説明・対応表を別の版として記録し、Yuの監査指摘が解消したことをもってAdriazola §18.7の個別責務やK1を自動的に閉じない。原典照合・実際の型・中間計算が必要。RHPは可読版を形式証明の参照、YuのPart 1を全体の読解入口、Part 2を索引、Adriazola/Rubinsteinを詳しい補助資料として使う。講数は34を維持し、執筆時に核心論証が分割を要する場合のみ再設計する。
 
+### 2026-12-13追記：三版の独立検証の完了報告
+
+[Sutherland原版検証](https://math.mit.edu/~drew/grh/) と [短縮版検証](https://math.mit.edu/~drew/shortgrh/) の2026-11-27 17:27 UTC更新を確認。原版のlake comparator（v4.36.0）は11月25日に受理。固定コミット72fead10の可読版・compact版についても隔離ビルド、三公理、別実装kernel（nanoda、con-leche、con-ron、lean4lean）、型照合、paranoid Comparatorの受理を報告。可読版の小メモリ機での中断は検査未完了であり拒絶ではない。両短縮版の型と上位のMathlib定義は原版と一致するが、異なるMathlib版の下位定義を含む形式的同値性は未確認。自然言語稿の個別責務やK1代替案の閉鎖とは別である。RHP34でこの区別を扱う。全講の実装後も横断監査・未照合責務は残るため本PLANはplans_progressに保持する。
+
 ## 3. 全34講の中心問いと証明責務
 
 初版の1〜5講の解析的出口を保ち、旧6〜23講を再配置・分割する。RHPは系列manifestの章IDを正本とし、実装済み章のIDは改名しない。以下の節番号はAdriazola 11/24固定版、H番号はRubinstein v2である。
@@ -236,7 +240,7 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 ### 5.2 教材品質と形式検証
 
 1. **数学の再構成:** 定義を使用前に導入し、各主要定義の条件を直接例で確認し、仮定・結論と中間式を閉じる。§18.7やK1の未証明入力は明確に残す。主要証明を完了扱いするために「Leanが証明した」を人間向けの証明の代わりにしない。
-2. **形式検証:** 原著者14分割アーカイブ、結合tar.gz SHA-256 `9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc`、Lean v4.33.1、Mathlib 0df444a3、標準公理 propext・Classical.choice・Quot.sound。MIT 11/24更新ではLean通常/paranoid kernel、Comparator v4.33.0、独立kernel・statement matching・sandbox exportの一致を確認済み、v4.36.0のlake comparatorは当時実行中。受講者に17M行の全再ビルドを課さず小規模例を用いる。11/26公開の可読版／compact版は別の環境での実装・検証報告として記録し、11/28追記のYuによる可読版の第三者再ビルド・Lean kernel replay報告を別途記録する。上流HEADの厳密な一致と短縮版の独立別実装kernelによる再検証は確認していない。Challengeのsorryは比較用であり、実際の証明の依存閉包に含まれないことを確認する。
+2. **形式検証:** 原著者14分割アーカイブ、結合tar.gz SHA-256 `9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc`、Lean v4.33.1、Mathlib 0df444a3、標準公理 propext・Classical.choice・Quot.sound。MIT 11/24更新ではLean通常/paranoid kernel、Comparator v4.33.0、独立kernel・statement matching・sandbox exportの一致を確認済み、v4.36.0のlake comparatorは当時実行中。受講者に17M行の全再ビルドを課さず小規模例を用いる。11/26公開の可読版／compact版は別の環境での実装・検証報告として記録し、11/28追記のYuによる可読版の第三者再ビルド・Lean kernel replay報告を別途記録する。Yuログの上流HEADの厳密な一致は未確認。別途Sutherlandの2026-11-27更新で固定コミットの短縮二版の独立別実装kernelによる再検証完了を確認した。Challengeのsorryは比較用であり、実際の証明の依存閉包に含まれないことを確認する。
 3. **K1:** §17.4.3は認証済み元Lean証明とは別経路。引用されるK理論・étale比較・安定性・Hurewiczの原典を実際に照合し、逆極限とp=2,3、定数の絶対性を再計算する。成功するまで代替案を定理として教材に採用しない。原Lean経路と独立の責務表を持つ。
 4. **演習:** A4/B3/C1は下限。Mellin・付値・Fock形式・Smith余長・Gram行列・Arakelov次数・合同イデアル・Kummer列・有限アーベルp群の位数・セル境界行列の捩れ・誤差の釣合いなど、各講の主要論証を自力再現できる問題と詳細解答を設計する。既存章の問題を転載しない。
 5. **査読:** 新規講義は区分C。全主要証明・全演習の再計算、別観点からの再読、初出語・参照の検証を実施。第三者独立査読をしていないなら称さない。一般Hecke/保型L関数や非Abel数体のGRHへの無条件拡張を避ける。
