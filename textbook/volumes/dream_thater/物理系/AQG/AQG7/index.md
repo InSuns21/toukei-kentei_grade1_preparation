@@ -6,7 +6,7 @@
 
 ## 1. 二つの独立な場
 
-向きを $dt\wedge dx\wedge dy\wedge dz$ とする四次元座標領域 $U$ を取ります。作用を積分する際は有界で区分的に滑らかな境界を持つ領域とし、場は閉包近傍で滑らかとします。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。そのLie代数 $\mathfrak g$ は $X^T\eta+\eta X=0$ を満たす実4次行列全体です。$\eta X$ が反対称なので次元は6です。時空上の計量はここでは必要ありません。
+向きを $dt\wedge dx\wedge dy\wedge dz$ とする四次元座標領域 $U$ を取ります。[座標近傍内の最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-local-form-integral)を用います。作用を積分する際は有界で区分的に滑らかな境界を持つ領域とし、場は閉包近傍で滑らかとします。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。そのLie代数 $\mathfrak g$ は $X^T\eta+\eta X=0$ を満たす実4次行列全体です。$\eta X$ が反対称なので次元は6です。時空上の計量はここでは必要ありません。
 
 [四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)と同じ行列型の1形式 $A$ を取り、ただし四脚は独立場に含めません。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)により $F=dA+A\wedge A$ とします。行列値形式の積は係数の行列積と形式の外積を同時に行います。
 
@@ -22,7 +22,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（四次元Lorentz型BF作用）**
-> 上記の向きを持つ四次元座標領域 $U$ で、滑らかな $\mathfrak{so}(1,3)$ 値1形式 $A$ と、独立な滑らかな同Lie代数値2形式 $B$ を取る。曲率を $F=dA+A\wedge A$ とし、作用を
+> 向き付けられた四次元有界座標領域 $U$ は区分的に滑らかな境界を持つとする。閉包近傍で滑らかな $\mathfrak{so}(1,3)$ 値1形式 $A$ と、独立な同Lie代数値2形式 $B$ を取る。曲率を $F=dA+A\wedge A$ とし、作用を
 
 $$
 S_{\rm BF}[A,B]=\int_U\langle B\wedge F\rangle
@@ -34,7 +34,7 @@ $$
 <!-- definition-example-start: def-aqg7-bf-action -->
 ### 例：独立場を選んで作用を計算する
 
-$U=(0,1)^4$ とし、$J=E_{12}-E_{21}$ と置きます。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1の4次行列（添字は0から3）です。空間方向だけの反対称行列なので $J^T\eta+\eta J=0$ です。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
+**定義の確認**：$U=(0,1)^4$ とし、$J=E_{12}-E_{21}$ と置きます。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1の4次行列（添字は0から3）です。空間方向だけの反対称行列なので $J^T\eta+\eta J=0$ です。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
 
 $$
 A=tJ\,dx,\qquad B=J\,dy\wedge dz.
@@ -79,7 +79,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$A+\varepsilon a$ を局所構造方程式へ代入すると
+$A+\varepsilon a$ を[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)へ代入すると
 
 $$
 F(A+\varepsilon a)=F(A)+\varepsilon(da+A\wedge a+a\wedge A)
@@ -104,7 +104,7 @@ $$
 
 ## 3. 独立な対称性とパラメータの重複
 
-通常のゲージ変換は滑らかな $g:U\to G$ によって
+[局所接続の変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform)に従い、通常のゲージ変換は滑らかな $g:U\to G$ によって
 
 $$
 A'=g^{-1}Ag+g^{-1}dg,\qquad B'=g^{-1}Bg
@@ -148,7 +148,7 @@ d\langle\lambda\wedge F\rangle
 =\langle D_A\lambda\wedge F\rangle.
 $$
 
-接続項の相殺は前節と同じトレース巡回性によるもので、ここでは $\lambda,F$ の次数が1,2であることを使います。変換による作用差は $D_A\lambda$ に線形であるから、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)で境界積分を得ます。
+接続項を展開すると $\operatorname{tr}(A\wedge\lambda\wedge F+\lambda\wedge F\wedge A)$ が残ります。$A$ を末尾に移す符号は $(-1)^{1(1+2)}=-1$ なので相殺します。変換による作用差は $D_A\lambda$ に線形であるから、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)で境界積分を得ます。
 
 次に任意の次数 $k$ の $K$ に対して $D_A^2K$ を計算します。外微分部分は
 
@@ -188,7 +188,7 @@ $A=0$、$B=J\,dx\wedge dy$ とします。$F=0$、$D_AB=dB=0$ なので解です
 
 <!-- formal-statement-start -->
 > **定理（非制約BF解の局所自明性）**
-> 四次元の開座標球 $V$ 上の滑らかなLie代数値形式 $A,B$ が
+> 四次元の開座標球 $V$ 上の滑らかなLorentz Lie代数値1形式 $A$ と2形式 $B$ が
 
 $$
 F(A)=0,\qquad D_AB=0
@@ -281,7 +281,7 @@ $$
 =\int d^3x\,\langle D_iE^i,A_0\rangle
 $$
 
-となります。時間微分を含まない $A_0,B_{0i}$ の独立変分は
+となります。境界値が零でない場合には左辺と右辺の差に空間境界項が残りますが、内部コンパクト台の変分には寄与しません。時間微分を含まない $A_0,B_{0i}$ の独立変分は
 
 $$
 G=D_iE^i=0,\qquad C^i=\frac12\varepsilon^{ijk}F_{jk}=0
@@ -330,7 +330,7 @@ $$
 
 ## 6. 重力とどこで分かれるか
 
-[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)の $\Lambda=0$ の場合を取り出します。向き適合非退化四脚 $e^a$ と $\kappa>0$ に対して
+[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)の $\Lambda=0$ の場合を取り出します。向き適合する[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e^a$ と $\kappa>0$ に対して
 
 $$
 B_{ab}(e)=\frac1{2\kappa}\epsilon_{cdab}e^c\wedge e^d,\qquad A=\omega
