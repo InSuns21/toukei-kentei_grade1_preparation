@@ -1,4 +1,4 @@
-# DREAM THEATER — 一般化Poincaré予想・微分トポロジー 横断履修ルート（96講）
+# DREAM THEATER — 一般化Poincaré予想・微分トポロジー 横断履修ルート（基礎96講＋研究講読34講案）
 
 2026-11-29 分冊。旧ファイルパスを維持するが、これは設計上の依存ルートであり、実装PLAN・進捗の正本ではない。6系列96講の講義ID・講数を維持し、個別PLANの全講に直接前提候補、証明責務、例・演習・図の企画を割り当てた。
 
@@ -12,10 +12,12 @@
 | n=5 | 6次元以上のh-cobordismを5次元の穿孔コボルディズムへ誤適用しない。Smaleのn>=5定理とKervaire–MilnorのTheta_5=0の証明入力を個別に追う |
 | n>=5 の一般TOP/PL | 滑らかさを暗黙に仮定せず、Stallings・Zeeman・高次元TOPの結果との関係を区別。一般TOPの全証明は原典定理を引用 |
 | n=4 TOP | Freedmanの単連結閉4多様体分類からホモトピー4球面がS^4と同相であることを証明。disk embeddingとCasson handleを研究講読する |
-| n=4 DIFF | Donaldson・Seiberg–Witten理論の具体的成果を学ぶが、滑らかな4次元Poincaré予想は未解決。一般のエキゾチック4多様体やexotic R^4はエキゾチックS^4の存在を意味しない |
+| n=4 DIFF | Donaldson・Seiberg–Witten理論の具体的成果を学ぶ。2026年12月にエキゾチックS^4の存在を主張する論文と二系統のLean証明が公開され、第三者の形式検証報告もある。数学的解釈・随伴論文の検証は区別する。一般のエキゾチック4多様体やexotic R^4の存在だけからエキゾチックS^4の存在は従わない |
 | n>=5 DIFF | MilnorのエキゾチックS^7等、滑らかな一般化予想は全次元では成立しない。Theta_nの理論を理解する |
 
 単連結だけではn>=4で球面とならない。CP^2、S^2×S^2を比較し、単連結かつ球面と同じ整数ホモロジー→ホモトピー球面の導出にはHurewicz/Whiteheadを用いる。
+
+2026-12-13 研究状況更新: [SURGの第5節](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)に一次資料・形式証明の範囲・高次元との境界を集約し、DIFF4D20に研究への接続を置く。既存6系列96講の構成・ID・依存方向は維持し、[E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（研究講読34講設計案）を発展ルートとして追加する。合計130講案（原典・依存監査後に再校正）。位相的Poincaré予想の証明責務はTOP4D19のままとする。
 
 ## 1. 既存正本の再利用
 
@@ -54,9 +56,11 @@
 | [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
 | [TOP4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
 | [DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
-| | **合計** | **96** | ATOP/M3T等の既存計画を除く |
+| | **基礎小計** | **96** | ATOP/M3T等の既存計画を除く |
+| [E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md) | エキゾチック4次元球面の証明研究講読（発展） | 34（案） | TOP4D19、SURG16、DIFF4Dの必要章、FML5–7等 |
+| | **総計** | **130（案）** | 基礎96＋研究34。既存FMLは別計上 |
 
-暫定80講案から96講へ変更。高次ホモトピー+2、微分トポロジー/Morse+4、手術+2、TOP4D+4、DIFF4D+4。4次元のKirby計算・円板埋め込み、ゲージ理論の解析を一括の紹介講で済ませず、横断性・次元条件・n=5の独立責務を置いた。FOUR FRONTIERS172講と合算268新設講。既存RHP34を含め302、既存CATB7の5講をさらに含め307（先行PLANと同じ計数条件）。
+2026-11-29の基礎系列の計数（以下はE4S追加前の履歴）：暫定80講案から96講へ変更。高次ホモトピー+2、微分トポロジー/Morse+4、手術+2、TOP4D+4、DIFF4D+4。4次元のKirby計算・円板埋め込み、ゲージ理論の解析を一括の紹介講で済ませず、横断性・次元条件・n=5の独立責務を置いた。FOUR FRONTIERS172講と合算268新設講。既存RHP34を含め302、既存CATB7の5講をさらに含め307（先行PLANと同じ計数条件）。
 
 
 ## 5. 依存関係と並行着手
@@ -67,6 +71,7 @@
 ATOP → M3T（別PLAN） ───────────────→ TOP4D1–20
 MORS/CBO/SURGの必要箇所 ───────────────→ TOP4D
 GBG/GA/GPDE/LREP + TOP4D基礎 ─────────→ DIFF4D1–20
+SURG16 / TOP4D19 / DIFF4D必要章 / FML5–7 → E4S1–34（発展）
 ```
 
 - MORS1はGEO3等の完成済み前提から着手可能（ATOP全体を待たない）。MORSの交叉・Morse複体はATOPの対応章完成後。HTOP1はATOP2–9,18等の必要前提が揃ってから。次数1のHurewiczはATOP26、高次のHurewiczはHTOP6。M3T11への入力はHTOP6。
