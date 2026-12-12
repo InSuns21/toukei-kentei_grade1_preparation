@@ -178,7 +178,25 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（横断切断面の正定値計量）**
-> 4次元Lorentz時空の光的超曲面 $N$ に含まれる滑らかな二次元面 $S$ があるとする。各点 $p\in S$ で $k$ を $N$ の非零光的法線とし、$T_pS\cap\mathbb R k=\{0\}$ を仮定する。$g|_{T_pS}$ は正定値で、$T_pS\to T_pN/\mathbb R k,\ X\mapsto[X]$ は等長同型である。さらに $k$ を固定すれば $g(k,\ell)=-1,\ g(\ell,\ell)=0,\ \ell\perp T_pS$ を満たす $\ell$ が一意に存在する。
+> 4次元Lorentz時空の光的超曲面 $N$ に含まれる滑らかな二次元面 $S$ があるとする。各点 $p\in S$ で $k$ を $N$ の非零光的法線とし、横断条件
+
+$$
+T_pS\cap\mathbb R k=\{0\}
+$$
+
+> を仮定する。このとき $g|_{T_pS}$ は正定値で、写像
+
+$$
+T_pS\longrightarrow T_pN/\mathbb R k,\qquad X\longmapsto[X]
+$$
+
+> は等長同型である。さらに $k$ を固定すれば
+
+$$
+g(k,\ell)=-1,\qquad g(\ell,\ell)=0,\qquad \ell\perp T_pS
+$$
+
+> を満たす補助光的法線 $\ell$ が一意に存在する。
 <!-- formal-statement-end -->
 
 見取り図：横断性により、商空間の各元を切断面内でただ一つ代表できます。補助法線はまず切断面に直交させ、最後に光的条件を満たすよう $k$ の倍数を加えます。
