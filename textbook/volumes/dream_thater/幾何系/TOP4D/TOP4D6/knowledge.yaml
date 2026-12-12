@@ -1,7 +1,7 @@
 chapter: TOP4D6
 scope: dream-theater
 coverage: complete
-prerequisites: [TOP4D3, TOP4D5, M3T6, ATOP37]
+prerequisites: [TOP4D3, TOP4D5, M3T6, ATOP37, HTOP6]
 forward_references: []
 concepts:
   - id: top4d.boundary-homology-cokernel
@@ -13,7 +13,7 @@ concepts:
     name: "整数ホモロジー3球面"
     kind: definition
     introduction: formal
-    requires: [m3t.closed-three-manifold, atop.singular-homology]
+    requires: [m3t.closed-three-manifold, htop.homology-sphere]
   - id: top4d.homology-sphere-matrix-test
     name: "境界が整数ホモロジー3球面となる行列条件"
     kind: proposition
