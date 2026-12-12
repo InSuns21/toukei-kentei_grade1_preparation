@@ -1,0 +1,36 @@
+chapter: MCR23
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, CPLX1]
+forward_references: []
+concepts:
+  - id: cryptography.discrete-logarithm-problem
+    name: "離散対数問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（離散対数問題）"]
+    requires: [algebra.cyclic-group, algebra.element-order]
+  - id: cryptography.bsgs-correctness-cost
+    name: "BSGS法の正当性と群演算費用"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（BSGS法の正当性と群演算費用）"]
+    requires: [cryptography.discrete-logarithm-problem]
+  - id: cryptography.pohlig-hellman-digit-recovery
+    name: "Pohlig–Hellman法の桁復元と費用"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Pohlig–Hellman法の桁復元と費用）"]
+    requires: [cryptography.bsgs-correctness-cost, number-theory.constructive-crt]
+  - id: cryptography.generic-group-model
+    name: "汎用群モデル"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（汎用群モデル）"]
+    requires: [cryptography.discrete-logarithm-problem]
+  - id: cryptography.generic-discrete-log-bound
+    name: "素数位数汎用群での離散対数成功確率界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（素数位数汎用群での離散対数成功確率界）"]
+    requires: [cryptography.generic-group-model, number-theory.modular-inverse-criterion]

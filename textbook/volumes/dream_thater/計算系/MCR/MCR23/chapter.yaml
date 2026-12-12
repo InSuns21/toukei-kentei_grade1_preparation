@@ -1,0 +1,24 @@
+id: MCR23
+title: "離散対数の計算量"
+volume: foundations
+status: supplementary
+prerequisites: [MCR21, MCR22, MCR4, GRP1, NT1, NT2, CPLX1]
+official_scope: []
+learning_objectives:
+  - 離散対数の存在と一意性および入力長に対する探索費用を説明できる
+  - BSGS法の正当性と群演算・照合・記憶の費用を導ける
+  - Pohlig–Hellman法の桁復元を証明し中国剰余定理で指数を復元できる
+  - 素数位数汎用群の成功確率界を導き具体的な群の困難性仮定と区別できる
+definitions:
+  - { id: MCR23-DEF-01, name: "離散対数問題" }
+  - { id: MCR23-DEF-02, name: "汎用群モデル" }
+theorems:
+  - { id: MCR23-THM-01, name: "BSGS法の正当性と群演算費用" }
+  - { id: MCR23-THM-02, name: "Pohlig–Hellman法の桁復元と費用" }
+  - { id: MCR23-THM-03, name: "素数位数汎用群での離散対数成功確率界" }
+canonical_examples: [有限巡回群, BSGS法, Pohlig–Hellman法, 汎用群の衝突]
+problem_patterns: [MCR23-A01, MCR23-A02, MCR23-A03, MCR23-A04, MCR23-B01, MCR23-B02, MCR23-B03, MCR23-B04, MCR23-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
