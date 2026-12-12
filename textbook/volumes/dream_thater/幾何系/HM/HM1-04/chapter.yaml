@@ -1,5 +1,5 @@
 id: "HM1-04"
-title: "次数付き演算、Koszul符号、A∞代数の定義"
+title: "次数付き演算、Koszul符号、$A_\\infty$代数の定義"
 volume: foundations
 status: supplementary
 prerequisites: [HM1-03, CATB8-01, CATB8-02]
