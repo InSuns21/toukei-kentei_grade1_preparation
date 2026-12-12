@@ -1,0 +1,27 @@
+id: MCR22
+title: "素因数分解とRSA仮定"
+volume: foundations
+status: supplementary
+prerequisites: [MCR21, MCR4, NT1, NT2, CPLX1, F0-00P2A, F0-00P3]
+official_scope: []
+learning_objectives:
+  - 試し割りの正当性と入力ビット長に対する費用を説明できる
+  - Pollardのρ法の因数検出機構と理想確率モデルでの期待衝突時間を区別できる
+  - 平方合同と篩法の関係および失敗条件を説明できる
+  - RSA逆算の平均時困難性仮定と因数分解からの帰着の方向を説明できる
+definitions:
+  - { id: MCR22-DEF-01, name: "整数因数分解問題" }
+  - { id: MCR22-DEF-02, name: "RSA逆算問題とRSA仮定" }
+theorems:
+  - { id: MCR22-THM-01, name: "試し割りの探索範囲" }
+  - { id: MCR22-THM-02, name: "ρ法の因数検出" }
+  - { id: MCR22-THM-03, name: "理想ランダム写像の初回衝突時間" }
+  - { id: MCR22-THM-04, name: "平方合同からの因数抽出" }
+  - { id: MCR22-THM-05, name: "因数分解によるRSA逆算" }
+  - { id: MCR22-THM-06, name: "二素数積のφ値からの因数復元" }
+canonical_examples: [試し割り, ρ法, 誕生日型衝突, 平方合同, RSA逆算]
+problem_patterns: [MCR22-A01, MCR22-A02, MCR22-A03, MCR22-A04, MCR22-B01, MCR22-B02, MCR22-B03, MCR22-B04, MCR22-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
