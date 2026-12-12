@@ -1,0 +1,23 @@
+id: "HM1-05"
+title: "Stasheff恒等式を低次で計算し、結合律のホモトピー的意味を確認"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-04]
+official_scope: []
+learning_objectives:
+  - 一入力から四入力までのStasheff恒等式を符号付きで展開できる
+  - 二入力の恒等式から次数付きLeibniz則を導ける
+  - 三入力の恒等式から結合律の差と余鎖ホモトピーの関係を導ける
+  - コホモロジー積の代表元独立性と結合律を証明できる
+  - 低次条件のみでは不十分であることを反例と具体例で検証できる
+definitions: []
+theorems:
+  - { id: HM1-05-THM-01, name: A∞代数のコホモロジー積 }
+canonical_examples:
+  - 結合的でない積と三入力の補正
+  - 四入力の条件が破れる例
+problem_patterns: [HM1-05-A01, HM1-05-A02, HM1-05-A03, HM1-05-A04, HM1-05-B01, HM1-05-B02, HM1-05-B03, HM1-05-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
