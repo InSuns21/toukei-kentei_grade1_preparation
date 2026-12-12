@@ -33,7 +33,7 @@ $v$ が $E$ で分裂すると上の素点が二つあり、それぞれの剰�
 <!-- formal-statement-start -->
 > **命題（不分岐拡大でのFrobenius多項式）**
 >
-> 剰余次数 $f$ の有限不分岐局所体拡大 $L/K$ と、標数0の代数閉体上の階数 $n$ の不分岐Galois表現を取る。$K$ の幾何学的Frobeniusの作用の固有値を重複込みで $\alpha_1,\ldots,\alpha_n$ とすれば、$L$ に制限した表現の幾何学的Frobeniusの作用行列の[特性多項式の定義](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)は
+> 剰余次数 $f$ の有限不分岐局所体拡大 $L/K$ と、標数0の代数閉体上の階数 $n$ の不分岐Galois表現を取る。$K$ の幾何学的Frobeniusの作用の固有値を重複込みで $\alpha_1,\ldots,\alpha_n$ とすれば、$L$ に制限した表現の幾何学的Frobeniusの[作用行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)は
 
 $$
 \prod_{i=1}^n(X-\alpha_i^f)
@@ -226,7 +226,7 @@ $$
 
 例えば $R=\mathbb Q[T]$、$M=R^2$ とし、$\mathcal H=R[S]$ の $S$ が対角行列 $\operatorname{diag}(1,2)$ として作用するなら、作用素 $h(S)$ は $h(1),h(2)$ を対角成分に持つ。全整数で特殊化し両座標を用いると零化イデアルは $((S-1)(S-2))$ である。実際 $h(1)=h(2)=0$ なら $h=(S-1)g$、$0=h(2)=g(2)$ より $g=(S-2)u$ となる。
 
-固定稿では、許容重みでの特殊化を古典的な保型空間へ同定し、同じ既約保型表現の成分で球状Hecke指標、Galois表現、行列式、局所型を取得する。Hecke多項式と幾何学的Frobeniusの[行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)が一致するという局所比較定理がここに加わる。自由性・密度・特殊化の比較・同じ成分での局所大域対応の四つは別々の仮定であり、上の分離命題は後二者を証明するものではない。
+固定稿では、許容重みでの特殊化を古典的な保型空間へ同定し、同じ既約保型表現の成分で球状Hecke指標、Galois表現、行列式、局所型を取得する。Hecke多項式と幾何学的Frobeniusの[作用行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)が一致するという局所比較定理がここに加わる。自由性・密度・特殊化の比較・同じ成分での局所大域対応の四つは別々の仮定であり、上の分離命題は後二者を証明するものではない。
 
 ## 5. 階数2のHilbertモジュラー形式と局所比較
 
@@ -316,7 +316,7 @@ $$
 ### A1. 不分岐二次拡大
 - Level: A
 
-幾何学的Frobeniusの[行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)が $(X-2)(X-5)$ の不分岐表現を剰余次数2の不分岐拡大に制限する。制限後の[行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)、跡、行列式を求めよ。
+幾何学的Frobeniusの[作用行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)が $(X-2)(X-5)$ の不分岐表現を剰余次数2の不分岐拡大に制限する。制限後の[行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)、跡、行列式を求めよ。
 
 <!-- solution-start -->
 [不分岐拡大でのFrobenius多項式](#prop-rhp27-frobenius)に $f=2$ を代入する。固有値は4と25。多項式は $(X-4)(X-25)=X^2-29X+100$。跡は29、行列式は100である。元の跡7の二乗49は新しい跡ではない。
