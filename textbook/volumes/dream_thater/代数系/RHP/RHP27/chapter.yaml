@@ -1,0 +1,26 @@
+id: "RHP27"
+title: "基底変換と古典的保型点"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP24, RHP26]
+official_scope: []
+learning_objectives:
+  - 不分岐拡大でのFrobenius固有値と局所多項式を計算する
+  - Spehブロックの階数と二段の捩り指数を照合する
+  - 自由加群と許容重みの密度から古典的特殊化による分離を証明する
+  - 同一固有成分でのHecke作用から零化イデアルを復元する
+  - 階数2のHodge次数と局所条件を比較し階数4の保型性と区別する
+definitions:
+  - { id: RHP27-DEF-01, name: "古典的特殊化による元の分離" }
+theorems:
+  - { id: RHP27-PROP-01, name: "不分岐拡大でのFrobenius多項式" }
+  - { id: RHP27-PROP-02, name: "Spehブロックの指数と全階数" }
+  - { id: RHP27-PROP-03, name: "自由加群の古典的特殊化による分離" }
+  - { id: RHP27-PROP-04, name: "分離する固有成分による零化イデアルの復元" }
+  - { id: RHP27-PROP-05, name: "階数2のHodge次数の整合" }
+canonical_examples: ["二次不分岐拡大の固有値", "階数4のSpehブロック", "多項式加群の特殊化", "非零モノドロミー"]
+problem_patterns: [RHP27-A1, RHP27-A2, RHP27-A3, RHP27-A4, RHP27-B1, RHP27-B2, RHP27-B3, RHP27-B4, RHP27-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
