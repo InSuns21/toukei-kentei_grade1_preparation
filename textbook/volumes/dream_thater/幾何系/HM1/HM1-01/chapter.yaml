@@ -1,0 +1,26 @@
+id: "HM1-01"
+title: "圏・関手・自然変換から導来の問いへ"
+volume: foundations
+status: supplementary
+prerequisites: [CAT1-09, CATB7-04]
+official_scope: []
+learning_objectives:
+  - 圏・関手・自然変換の条件を具体的な可換群の例で検証できる
+  - 充満忠実性・本質的全射性・圏の同値を区別できる
+  - 双積の成分表示と射の加法を説明できる
+  - 加法的関手と自然変換を複体へ延長する論証を再現できる
+  - コホモロジーの計算から擬同型の保存が失敗する例を説明できる
+definitions: []
+theorems:
+  - { id: HM1-01-PROP-01, name: "射の和を保つ関手の複体への延長" }
+  - { id: HM1-01-PROP-02, name: "自然変換の複体への延長" }
+canonical_examples:
+  - ラベルを忘れる圏の同値
+  - 可換群の偶奇の商への自然変換
+  - 双積と行列成分
+  - 擬同型を保存しない商関手
+problem_patterns: [HM1-01-A01, HM1-01-A02, HM1-01-A03, HM1-01-A04, HM1-01-B01, HM1-01-B02, HM1-01-B03, HM1-01-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }

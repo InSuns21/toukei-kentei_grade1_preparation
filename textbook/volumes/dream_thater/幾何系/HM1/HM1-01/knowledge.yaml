@@ -1,0 +1,15 @@
+chapter: HM1-01
+scope: dream-theater
+coverage: complete
+prerequisites: [CAT1-09, CATB7-04]
+concepts:
+  - id: hms.degreewise-functor-extension
+    name: 射の和を保つ関手の複体への延長
+    kind: proposition
+    introduction: formal
+    requires: [category.covariant-functor, category.cochain-complex-category, category.additive-category]
+  - id: hms.degreewise-natural-extension
+    name: 自然変換の複体への延長
+    kind: proposition
+    introduction: formal
+    requires: [hms.degreewise-functor-extension, category.natural-transformation, category.cochain-map]
