@@ -1,0 +1,26 @@
+id: MCR25
+title: "RSAとtrapdoor permutation"
+volume: foundations
+status: supplementary
+prerequisites: [MCR22, MCR21, MCR11, MCR5, NT1, NT2]
+official_scope: []
+learning_objectives:
+  - 教科書RSAの鍵と暗号化・復号の構文を説明できる
+  - 中国剰余定理を使い非単数を含む正当性を証明できる
+  - トラップドア置換の条件とRSA仮定の役割を区別し入力分布の差を評価できる
+  - 決定性と乗法性から教科書RSAの安全性の限界を説明できる
+definitions:
+  - { id: MCR25-DEF-01, name: "教科書RSA" }
+  - { id: MCR25-DEF-02, name: "トラップドア置換" }
+  - { id: MCR25-DEF-03, name: "公開鍵暗号のIND-CPA安全性" }
+theorems:
+  - { id: MCR25-THM-01, name: "全剰余類上のRSAの正当性" }
+  - { id: MCR25-THM-02, name: "RSA仮定から全剰余類上の一方向性" }
+  - { id: MCR25-THM-03, name: "教科書RSAの公開鍵識別安全性の欠如" }
+  - { id: MCR25-THM-04, name: "教科書RSAの乗法性" }
+canonical_examples: [非単数の復号, 重複素因数の反例, 公開鍵による比較]
+problem_patterns: [MCR25-A01, MCR25-A02, MCR25-A03, MCR25-A04, MCR25-B01, MCR25-B02, MCR25-B03, MCR25-B04, MCR25-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
