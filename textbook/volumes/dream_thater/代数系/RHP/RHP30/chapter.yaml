@@ -1,0 +1,27 @@
+id: "RHP30"
+title: "体・素数・重み・節点の選択"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP29, RHP6, RHP4, RHP25]
+official_scope: []
+learning_objectives:
+  - 固定法で整数尺度と疎集合を構成する
+  - 類群と素数窓から主レベルと補助レベルを選ぶ
+  - 補助素数の選択と例外零点の条件を区別する
+  - Host fieldの次数とSelmer窓の尺度移行を証明する
+  - 重みと節点の合同条件を検算する
+definitions:
+  - { id: RHP30-DEF-01, name: "埋め込みの疎集合" }
+theorems:
+  - { id: RHP30-PROP-01, name: "整数尺度の構成" }
+  - { id: RHP30-PROP-02, name: "球面からの合同回避集合" }
+  - { id: RHP30-PROP-03, name: "類群による素数対の選択" }
+  - { id: RHP30-PROP-04, name: "Host fieldの次数" }
+  - { id: RHP30-PROP-05, name: "Selmer窓の尺度移行" }
+  - { id: RHP30-PROP-06, name: "共通刻みの節点の合同調整" }
+canonical_examples: ["整数尺度の丸め", "球面の桁表示", "類群の素数対", "節点合同"]
+problem_patterns: [RHP30-A1, RHP30-A2, RHP30-A3, RHP30-A4, RHP30-B1, RHP30-B2, RHP30-B3, RHP30-B4, RHP30-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
