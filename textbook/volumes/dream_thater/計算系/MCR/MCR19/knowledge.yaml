@@ -1,0 +1,54 @@
+chapter: MCR19
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR3, MCR7, MCR14, MCR16, MCR18]
+forward_references: []
+concepts:
+  - id: cryptography.average-conditional-min-entropy
+    name: "平均条件付き最小エントロピー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（平均条件付き最小エントロピー）"]
+    requires: [cryptography.min-entropy]
+  - id: cryptography.public-seed-entropy-bound
+    name: "公開種付き決定的変換のエントロピー上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（公開種付き決定的変換のエントロピー上界）"]
+    requires: [cryptography.average-conditional-min-entropy]
+  - id: cryptography.conditional-extraction-bound
+    name: "観測情報付き乱数抽出界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（観測情報付き乱数抽出界）"]
+    requires: [cryptography.average-conditional-min-entropy, cryptography.leftover-hash]
+  - id: cryptography.extract-expand-kdf
+    name: "抽出・拡張型鍵導出"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（抽出・拡張型鍵導出）"]
+    requires: []
+  - id: cryptography.extract-prf-key-separation
+    name: "抽出とPRFによる用途別鍵の識別界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（抽出とPRFによる用途別鍵の識別界）"]
+    requires: [cryptography.extract-expand-kdf, cryptography.statistical-distance, cryptography.pseudorandom-function, cryptography.mac-domain-separation, cryptography.lazy-sampling-equivalence]
+  - id: cryptography.hmac
+    name: "HMAC"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（HMAC）"]
+    requires: [cryptography.message-authentication-code]
+  - id: cryptography.hkdf
+    name: "HKDF"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（HKDF）"]
+    requires: [cryptography.extract-expand-kdf, cryptography.hmac]
+  - id: cryptography.hkdf-expand-ideal
+    name: "固定長infoにおけるHKDF拡張の理想モデル"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（固定長infoにおけるHKDF拡張の理想モデル）"]
+    requires: [cryptography.hkdf, cryptography.pseudorandom-function, cryptography.lazy-sampling-equivalence]

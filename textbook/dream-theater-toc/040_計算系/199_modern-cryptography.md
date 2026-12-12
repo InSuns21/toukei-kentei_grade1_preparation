@@ -19,3 +19,4 @@
 16. [MCR16 ハッシュの構成と応用](textbook/volumes/dream_thater/計算系/MCR/MCR16/index.md)
 17. [MCR17 認証付き暗号](textbook/volumes/dream_thater/計算系/MCR/MCR17/index.md)
 18. [MCR18 AEADとnonce誤用](textbook/volumes/dream_thater/計算系/MCR/MCR18/index.md)
+19. [MCR19 鍵導出・エントロピー源](textbook/volumes/dream_thater/計算系/MCR/MCR19/index.md)
