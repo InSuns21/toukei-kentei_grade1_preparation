@@ -72,7 +72,7 @@ $$
 \rho(s)=R+ps-\int_0^s(s-t)a(t)\rho(t)\,dt.
 $$
 
-> $\rho$ は少なくとも始点近傍で正である。$a$ が第1節の形状 $h$ から得た係数である場合、$\rho>0$ の区間で切断面計量 $q=\rho^2h$ を復元できる。
+> $\rho$ は少なくとも始点近傍で正である。$a$ が正定値な形状計量 $h$ から得た係数である場合、$\rho>0$ の区間で切断面計量 $q=\rho^2h$ を復元できる。
 <!-- formal-statement-end -->
 
 見取り図：最初に積分式と微分方程式を相互に変換します。次に積分を繰り返すと積分区間の長さの二乗と階乗が現れることを利用して、近似の収束と解の一意性を同時に示します。
@@ -235,7 +235,7 @@ $$
 
 始点では $q_+(0,y)=q_-(0,y)=R(y)^2h_0(y)$ となります。従って交差面計量は一致します。例えば $h_+(s)=\operatorname{diag}(e^{s},e^{-s})$、$h_-(r)=I$（二次単位行列）、$R=1,p_+=0,p_-=1$ なら $a_+=1/4,a_-=0$ なので $\rho_+(s)=\cos(s/2),\rho_-(r)=1+r$。両方とも始点で計量 $I$ を再現し、$0\le s<\pi,\ r\ge0$ で正定値です。
 
-交差面で $H_+$ の接ベクトルを $k$、$H_-$ の接ベクトルを $\ell$ とし、$g(k,\ell)=-1$ と規格化しても $k\mapsto \gammak,\ \ell\mapsto \gamma^{-1}\ell$（$\gamma(y)>0$）の自由が残ります。[光的法線接続と面積勾配の規格化変換](../AQG11/index.md#prop-aqg11-boost)によれば初期勾配は $p_+\mapsto \gammap_+,\ p_-\mapsto \gamma^{-1}p_-$ と変わります。光線ごとに $\gamma$ を一定に保って延長し、新しい媒介を $\tilde s=s/\gamma$ とすれば $d/d\tilde s=\gamma\,d/ds$。従って $\tilde h(\tilde s)=h(\gamma\tilde s)$ について $\tilde a(\tilde s)=\gamma^2a(\gamma\tilde s)$、$\tilde\rho(\tilde s)=\rho(\gamma\tilde s)$ です。二階微分も $\gamma^2$ 倍なので
+交差面で $H_+$ の接ベクトルを $k$、$H_-$ の接ベクトルを $\ell$ とし、$g(k,\ell)=-1$ と規格化しても $k\mapsto \gamma k,\ \ell\mapsto \gamma^{-1}\ell$（$\gamma(y)>0$）の自由が残ります。[光的法線接続と面積勾配の規格化変換](../AQG11/index.md#prop-aqg11-boost)によれば初期勾配は $p_+\mapsto \gamma p_+,\ p_-\mapsto \gamma^{-1}p_-$ と変わります。光線ごとに $\gamma$ を一定に保って延長し、新しい媒介を $\tilde s=s/\gamma$ とすれば $d/d\tilde s=\gamma\,d/ds$。従って $\tilde h(\tilde s)=h(\gamma\tilde s)$ について $\tilde a(\tilde s)=\gamma^2a(\gamma\tilde s)$、$\tilde\rho(\tilde s)=\rho(\gamma\tilde s)$ です。二階微分も $\gamma^2$ 倍なので
 
 $$
 \tilde\rho''+\tilde a\tilde\rho
