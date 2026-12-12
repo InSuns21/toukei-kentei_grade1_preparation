@@ -126,7 +126,16 @@ $$
 =\sum_z p_z\frac12\sum_{s,y}|P_z(s,y)-Q_z(s,y)|.
 $$
 
-$S$ は組 $(X,Z)$ と独立なので、$Z=z$ の下でも一様かつ $X$ と独立です。[最小エントロピーの定義](../MCR3/index.md#def-mcr3-min-entropy) から、条件付きの $X$ の最小エントロピーは $-\log_2 a_z$ です。[leftover hash lemma](../MCR3/index.md#thm-mcr3-leftover-hash) をこの分布と出力長 $m$ に適用すると、各条件付き距離は $\frac12\sqrt{2^m a_z}$ 以下です。よって
+$S$ は組 $(X,Z)$ と独立なので、$Z=z$ の下でも一様かつ $X$ と独立です。
+
+[最小エントロピーの定義](../MCR3/index.md#def-mcr3-min-entropy) から、条件付きの $X$ の最小エントロピーは $-\log_2 a_z$ です。[leftover hash lemma](../MCR3/index.md#thm-mcr3-leftover-hash) をこの分布と出力長 $m$ に適用すると、各条件付き距離は次の上界を持ちます。
+
+$$
+\frac12\,2^{(m-(-\log_2 a_z))/2}
+=\frac12\sqrt{2^m a_z}.
+$$
+
+これを条件付き距離の重み付き和に代入すると、
 
 $$
 \Delta\le \frac12\,2^{m/2}\sum_z p_z\sqrt{a_z}.
