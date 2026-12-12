@@ -1,0 +1,41 @@
+chapter: TOP4D7
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D1, MORS3, MORS4, ATOP7]
+forward_references: []
+concepts:
+  - id: top4d.locally-flat-embedding
+    name: "局所平坦埋込み"
+    kind: definition
+    introduction: formal
+    requires: [geometry.embedding]
+  - id: top4d.smooth-embedding-local-flatness
+    name: "滑らかな埋込みの局所平坦性"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.locally-flat-embedding, mors.embedded-image]
+  - id: top4d.relative-locally-flat-disk
+    name: "境界付き局所平坦円板"
+    kind: definition
+    introduction: formal
+    requires: [top4d.locally-flat-embedding, geometry.manifold-with-boundary]
+  - id: top4d.topological-disk-product-framing
+    name: "円板の位相的積標構"
+    kind: definition
+    introduction: formal
+    requires: [top4d.relative-locally-flat-disk]
+  - id: top4d.locally-flat-complement
+    name: "局所平坦な余次元2の補空間"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.locally-flat-embedding, atop.deformation-fundamental-group, atop.circle-fundamental-group]
+  - id: top4d.knot-cone-obstruction
+    name: "結び目の円錐の非局所平坦性判定"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.locally-flat-complement, atop.induced-fundamental-group-homomorphism]
+  - id: top4d.trefoil-complement-group
+    name: "三葉結び目の補空間の基本群"
+    kind: proposition
+    introduction: formal
+    requires: [atop.van-kampen, atop.presentation-homomorphism, atop.circle-fundamental-group]
