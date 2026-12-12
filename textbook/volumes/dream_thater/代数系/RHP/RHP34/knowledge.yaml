@@ -1,0 +1,11 @@
+chapter: RHP34
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP1, RHP29, RHP31, RHP32, RHP33]
+forward_references: []
+concepts:
+  - id: rh-proof-study.finite-obligation-discharge
+    name: "有限個の証明責務の消去"
+    kind: proposition
+    introduction: formal
+    requires: []

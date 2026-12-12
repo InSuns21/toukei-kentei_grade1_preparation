@@ -139,5 +139,5 @@ chapters:
     title: "外部定理と原典の仮定"
   - id: RHP34
     path: textbook/volumes/dream_thater/代数系/RHP/RHP34
-    status: planned
+    status: completed
     title: "形式証明と人間向け証明責務の照合"
