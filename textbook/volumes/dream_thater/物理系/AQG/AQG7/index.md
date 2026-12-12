@@ -6,7 +6,21 @@
 
 ## 1. 二つの独立な場
 
-向きを $dt\wedge dx\wedge dy\wedge dz$ とする四次元座標領域 $U$ を取ります。[座標近傍内の最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-local-form-integral)を用います。作用を積分する際は有界で区分的に滑らかな境界を持つ領域とし、場は閉包近傍で滑らかとします。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。そのLie代数 $\mathfrak g$ は $X^T\eta+\eta X=0$ を満たす実4次行列全体です。$\eta X$ が反対称なので次元は6です。時空上の計量はここでは必要ありません。
+向きを $dt\wedge dx\wedge dy\wedge dz$ とする四次元座標領域 $U$ を取ります。
+
+[座標近傍内の最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-local-form-integral)を用います。
+
+作用を積分する際は有界で区分的に滑らかな境界を持つ領域とし、場は閉包近傍で滑らかとします。
+
+内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。
+
+内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。
+
+そのLie代数 $\mathfrak g$ は $X^T\eta+\eta X=0$ を満たす実4次行列全体です。
+
+$\eta X$ が反対称なので次元は6です。
+
+時空上の計量はここでは必要ありません。
 
 [四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)と同じ行列型の1形式 $A$ を取り、ただし四脚は独立場に含めません。[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)により $F=dA+A\wedge A$ とします。行列値形式の積は係数の行列積と形式の外積を同時に行います。
 
@@ -16,7 +30,17 @@ $$
 \langle X,Y\rangle=\frac12 X_{ab}Y^{ab}.
 $$
 
-反対称な下付き成分 $X_{ab}$ のうち $a<b$ の6個を独立に選べます。$\eta^{aa}=s_a$ とすると右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。従って任意の非零 $X$ について非零成分に対応する $Y$ を選べば値は零でなく、この双線形形式は非退化です。正定値性は必要ありません。トレースの巡回性から同時共役変換で不変です。形式についても $\langle P\wedge Q\rangle=-\frac12\operatorname{tr}(P\wedge Q)$ と書きます。
+反対称な下付き成分 $X_{ab}$ のうち $a<b$ の6個を独立に選べます。
+
+$\eta^{aa}=s_a$ とすると右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
+
+従って任意の非零 $X$ について非零成分に対応する $Y$ を選べば値は零でなく、この双線形形式は非退化です。
+
+正定値性は必要ありません。
+
+トレースの巡回性から同時共役変換で不変です。
+
+形式についても $\langle P\wedge Q\rangle=-\frac12\operatorname{tr}(P\wedge Q)$ と書きます。
 
 <a id="def-aqg7-bf-action"></a>
 
@@ -40,7 +64,15 @@ $$
 A=tJ\,dx,\qquad B=J\,dy\wedge dz.
 $$
 
-両者は滑らかで指定の次数を持ち、独立に選んでいます。$A\wedge A=0$、$dA=J\,dt\wedge dx$ なので $F=J\,dt\wedge dx$ です。$dy\wedge dz$ と $dt\wedge dx$ の交換符号は $(-1)^4=1$。よって被積分形式は正の座標体積形式であり $S_{\rm BF}=1$ です。この例は作用の定義を満たしますが、後で求める停留条件は満たしません。
+両者は滑らかで指定の次数を持ち、独立に選んでいます。
+
+$A\wedge A=0$、$dA=J\,dt\wedge dx$ なので $F=J\,dt\wedge dx$ です。
+
+$dy\wedge dz$ と $dt\wedge dx$ の交換符号は $(-1)^4=1$。
+
+よって被積分形式は正の座標体積形式であり $S_{\rm BF}=1$ です。
+
+この例は作用の定義を満たしますが、後で求める停留条件は満たしません。
 <!-- definition-example-end -->
 
 ## 2. 変分で何が強制されるか
@@ -95,9 +127,25 @@ d\langle B\wedge a\rangle
 =\langle D_AB\wedge a\rangle+\langle B\wedge D_Aa\rangle.
 $$
 
-右辺の接続項を展開します。実際、$D_AB=dB+A\wedge B-B\wedge A$ と $D_Aa=da+A\wedge a+a\wedge A$ を足すと中間項が消え、$\operatorname{tr}(A\wedge B\wedge a+B\wedge a\wedge A)$ が残ります。$A$ を末尾に移す符号は $(-1)^{1(2+1)}=-1$ なのでこの和が零です。[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を適用すると主張の境界項を得ます。
+右辺の接続項を展開します。
 
-停留条件ではまず $a=0$ とします。もしある点で $F$ の係数が非零なら、その係数のLie代数成分と非零に対をなす定数行列を選び、対応する座標2形式の補集合の外積に掛けます。さらにその点の近くで非負の滑らかな台関数を掛け、必要なら符号を反転すれば $\langle b\wedge F\rangle$ の積分は正になります。従って $F=0$ です。次に $b=0$ とし、$D_AB$ の非零3形式係数に対して補集合の座標1形式と同じ台関数を用いると、$\langle D_AB\wedge a\rangle$ の積分が非零になるため $D_AB=0$ です。逆は変分式へ代入すれば従います。
+実際、$D_AB=dB+A\wedge B-B\wedge A$ と $D_Aa=da+A\wedge a+a\wedge A$ を足すと中間項が消え、$\operatorname{tr}(A\wedge B\wedge a+B\wedge a\wedge A)$ が残ります。
+
+$A$ を末尾に移す符号は $(-1)^{1(2+1)}=-1$ なのでこの和が零です。
+
+[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を適用すると主張の境界項を得ます。
+
+停留条件ではまず $a=0$ とします。
+
+もしある点で $F$ の係数が非零なら、その係数のLie代数成分と非零に対をなす定数行列を選び、対応する座標2形式の補集合の外積に掛けます。
+
+さらにその点の近くで非負の滑らかな台関数を掛け、必要なら符号を反転すれば $\langle b\wedge F\rangle$ の積分は正になります。
+
+従って $F=0$ です。
+
+次に $b=0$ とし、$D_AB$ の非零3形式係数に対して補集合の座標1形式と同じ台関数を用いると、$\langle D_AB\wedge a\rangle$ の積分が非零になるため $D_AB=0$ です。
+
+逆は変分式へ代入すれば従います。
 <!-- proof-end -->
 
 境界では例えば $A$ の引き戻しを固定すれば $a$ の引き戻しは零となります。内部方程式だけから境界条件を決めることはできません。
@@ -148,7 +196,11 @@ d\langle\lambda\wedge F\rangle
 =\langle D_A\lambda\wedge F\rangle.
 $$
 
-接続項を展開すると $\operatorname{tr}(A\wedge\lambda\wedge F+\lambda\wedge F\wedge A)$ が残ります。$A$ を末尾に移す符号は $(-1)^{1(1+2)}=-1$ なので相殺します。変換による作用差は $D_A\lambda$ に線形であるから、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)で境界積分を得ます。
+接続項を展開すると $\operatorname{tr}(A\wedge\lambda\wedge F+\lambda\wedge F\wedge A)$ が残ります。
+
+$A$ を末尾に移す符号は $(-1)^{1(1+2)}=-1$ なので相殺します。
+
+変換による作用差は $D_A\lambda$ に線形であるから、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)で境界積分を得ます。
 
 次に任意の次数 $k$ の $K$ に対して $D_A^2K$ を計算します。外微分部分は
 
@@ -215,9 +267,21 @@ $$
 \frac{d}{ds}(h^T\eta h)=0.
 $$
 
-従って $h^T\eta h=\eta$ です。$h(0,x)=I$ から連続に変化するので $h$ は $SO^+(1,3)$ に属します。$g(x)=h(1,x)$ と置きます。一意性から $g(sx)=h(s,x)$ が成り立ちます（左辺を定義する方程式を線分のパラメータで再尺度化すると右辺の方程式になります）。従って $x^\mu\partial_\mu g(x)=-x^\mu A_\mu(x)g(x)$ です。
+従って $h^T\eta h=\eta$ です。
 
-$A'=g^{-1}Ag+g^{-1}dg$ とすれば $x^\mu A'_\mu=0$。また[局所曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform)で $F'=0$ です。成分式を $x^\mu$ で縮約すると
+$h(0,x)=I$ から連続に変化するので $h$ は $SO^+(1,3)$ に属します。
+
+$g(x)=h(1,x)$ と置きます。
+
+一意性から $g(sx)=h(s,x)$ が成り立ちます（左辺を定義する方程式を線分のパラメータで再尺度化すると右辺の方程式になります）。
+
+従って $x^\mu\partial_\mu g(x)=-x^\mu A_\mu(x)g(x)$ です。
+
+$A'=g^{-1}Ag+g^{-1}dg$ とすれば $x^\mu A'_\mu=0$。
+
+また[局所曲率のゲージ共変性](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-gauge-transform)で $F'=0$ です。
+
+成分式を $x^\mu$ で縮約すると
 
 $$
 0=x^\mu F'_{\mu\nu}
@@ -253,7 +317,17 @@ $dC=0$ の $(\mu,\rho,\nu)$ 成分より括弧内の微分差は $\partial_\mu C
 
 ### 境界と大域では何が残るか
 
-例えば空間に角座標 $\theta_1,\theta_2$ を持つ2次元トーラスを含む領域を考えます。$A=0$、$B=J\,d\theta_1\wedge d\theta_2$ は解であり、周期を $2\pi$ とすればトーラス上の積分は $4\pi^2J$ です。もし大域的な1形式 $L$ によって $B=dL$ と書けるなら、境界のないトーラス上で[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を成分ごとに使うと積分は零になるはずです。従ってこの $B$ は大域的に消せません。さらに $A=0$ を保つ通常のゲージ変換は連結領域上で定数となり、非零の積分行列を共役で零にはできません。局所自由度がないことと、大域データがないことは別です。
+例えば空間に角座標 $\theta_1,\theta_2$ を持つ2次元トーラスを含む領域を考えます。
+
+$A=0$、$B=J\,d\theta_1\wedge d\theta_2$ は解であり、周期を $2\pi$ とすればトーラス上の積分は $4\pi^2J$ です。
+
+もし大域的な1形式 $L$ によって $B=dL$ と書けるなら、境界のないトーラス上で[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を成分ごとに使うと積分は零になるはずです。
+
+従ってこの $B$ は大域的に消せません。
+
+さらに $A=0$ を保つ通常のゲージ変換は連結領域上で定数となり、非零の積分行列を共役で零にはできません。
+
+局所自由度がないことと、大域データがないことは別です。
 
 ## 5. 時間と空間に分けて制約を読む
 
@@ -323,7 +397,11 @@ $$
 \delta e^j=i\varepsilon^{j\ell m}k_\ell\lambda_m.
 $$
 
-従って $\delta a_1=iq\alpha$、$\delta e^2=-iq\lambda_3$、$\delta e^3=iq\lambda_2$ となり、残る3成分を任意に消せます。$\lambda_1$ は変換に寄与せず、パラメータの重複に対応します。Lie代数の6成分について独立に同じ計算が成り立つので、36成分から18制約と18同値方向を除いて0です。
+従って $\delta a_1=iq\alpha$、$\delta e^2=-iq\lambda_3$、$\delta e^3=iq\lambda_2$ となり、残る3成分を任意に消せます。
+
+$\lambda_1$ は変換に寄与せず、パラメータの重複に対応します。
+
+Lie代数の6成分について独立に同じ計算が成り立つので、36成分から18制約と18同値方向を除いて0です。
 <!-- proof-end -->
 
 波数零ではこの計数は使えません。また、上の線形化だけから非線形の局所自明性を結論することはできません。非線形の結論には[非制約BF解の局所自明性](#thm-aqg7-local-triviality)を使います。
@@ -364,7 +442,13 @@ $$
 単位座標箱で $A=2tJ\,dz,\ B=3J\,dx\wedge dy$ とする（$J$ は第1節の行列）。作用値と $F$ を求めよ。停留解か。
 
 <!-- solution-start -->
-$A\wedge A=0$ で $F=2J\,dt\wedge dz$。$\langle J,J\rangle=1$ だから被積分形式は $6 dx\wedge dy\wedge dt\wedge dz$。$dt$ を2回交換して先頭に出すので正符号であり、体積1より $S_{\rm BF}=6$。しかし $F\ne0$ なので[BF作用の独立変分](#prop-aqg7-bf-variation)により停留解ではない。
+$A\wedge A=0$ で $F=2J\,dt\wedge dz$。
+
+$\langle J,J\rangle=1$ だから被積分形式は $6 dx\wedge dy\wedge dt\wedge dz$。
+
+$dt$ を2回交換して先頭に出すので正符号であり、体積1より $S_{\rm BF}=6$。
+
+しかし $F\ne0$ なので[BF作用の独立変分](#prop-aqg7-bf-variation)により停留解ではない。
 <!-- solution-end -->
 
 <a id="ex-aqg7-a02"></a>
@@ -377,7 +461,15 @@ $A\wedge A=0$ で $F=2J\,dt\wedge dz$。$\langle J,J\rangle=1$ だから被積�
 $J=E_{12}-E_{21}$、$K=E_{23}-E_{32}$、$A=J\,dx+K\,dy$ とする。曲率を求めよ。
 
 <!-- solution-start -->
-両行列は空間部分の反対称行列。定数係数なので $dA=0$。行列単位の積 $E_{ab}E_{cd}=\delta_{bc}E_{ad}$ より $JK=E_{13}$、$KJ=E_{31}$。外積は $A\wedge A=(JK-KJ)dx\wedge dy$ なので、[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)から $F=(E_{13}-E_{31})dx\wedge dy\ne0$。定数の接続でも非可換なら平坦とは限らない。
+両行列は空間部分の反対称行列。
+
+定数係数なので $dA=0$。
+
+行列単位の積 $E_{ab}E_{cd}=\delta_{bc}E_{ad}$ より $JK=E_{13}$、$KJ=E_{31}$。
+
+外積は $A\wedge A=(JK-KJ)dx\wedge dy$ なので、[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)から $F=(E_{13}-E_{31})dx\wedge dy\ne0$。
+
+定数の接続でも非可換なら平坦とは限らない。
 <!-- solution-end -->
 
 <a id="ex-aqg7-a03"></a>
@@ -390,7 +482,17 @@ $J=E_{12}-E_{21}$、$K=E_{23}-E_{32}$、$A=J\,dx+K\,dy$ とする。曲率を求
 単位座標箱で $A=0$、$B=J\,dx\wedge dy$、$a=tJ\,dz$、$b=0$ とする。$\delta S$ と境界積分を別々に求めよ。
 
 <!-- solution-start -->
-$\delta F=da=J\,dt\wedge dz$。従って直接変分は $\int_U dx\wedge dy\wedge dt\wedge dz=1$。$D_AB=dB=0$ なので[BF作用の独立変分](#prop-aqg7-bf-variation)の内部項は零。境界への引き戻しは $t\,dx\wedge dy\wedge dz$ で、$t=1$ 面の誘導向きは正、$t=0$ 面は負だが係数は零。他の面では $dx,dy,dz$ のいずれかが消える。従って境界積分も1。
+$\delta F=da=J\,dt\wedge dz$。
+
+従って直接変分は $\int_U dx\wedge dy\wedge dt\wedge dz=1$。
+
+$D_AB=dB=0$ なので[BF作用の独立変分](#prop-aqg7-bf-variation)の内部項は零。
+
+境界への引き戻しは $t\,dx\wedge dy\wedge dz$ で、$t=1$ 面の誘導向きは正、$t=0$ 面は負だが係数は零。
+
+他の面では $dx,dy,dz$ のいずれかが消える。
+
+従って境界積分も1。
 <!-- solution-end -->
 
 <a id="ex-aqg7-a04"></a>
@@ -416,7 +518,19 @@ $dB=2J\,dx\wedge dx\wedge dz=0$ で解である。$\lambda=-x^2J\,dz$ なら $D_
 $A=xJ\,dy$ とし、A2の $K$ を用いて $\chi=K$ とする。$D_A^2\chi$ を直接求め、シフトの重複が成立するか判定せよ。
 
 <!-- solution-start -->
-$D_A\chi=[A,K]=x[J,K]dy$。従って $d(D_A\chi)=[J,K]dx\wedge dy$。接続との外積はどちらも $dy\wedge dy=0$ なので $D_A^2\chi=[J,K]dx\wedge dy$。A2で $[J,K]=E_{13}-E_{31}\ne0$ を得た。$F=J\,dx\wedge dy$ であり、[シフト対称性とパラメータの重複](#prop-aqg7-bf-shift)の証明で得た $D_A^2\chi=F\chi-\chi F$ と一致する。$\lambda=0$ と $\lambda=D_A\chi$ の変化量は異なる。曲率零という仮定が必要である。
+$D_A\chi=[A,K]=x[J,K]dy$。
+
+従って $d(D_A\chi)=[J,K]dx\wedge dy$。
+
+接続との外積はどちらも $dy\wedge dy=0$ なので $D_A^2\chi=[J,K]dx\wedge dy$。
+
+A2で $[J,K]=E_{13}-E_{31}\ne0$ を得た。
+
+$F=J\,dx\wedge dy$ であり、[シフト対称性とパラメータの重複](#prop-aqg7-bf-shift)の証明で得た $D_A^2\chi=F\chi-\chi F$ と一致する。
+
+$\lambda=0$ と $\lambda=D_A\chi$ の変化量は異なる。
+
+曲率零という仮定が必要である。
 <!-- solution-end -->
 
 <a id="ex-aqg7-b02"></a>
@@ -429,7 +543,21 @@ $D_A\chi=[A,K]=x[J,K]dy$。従って $d(D_A\chi)=[J,K]dx\wedge dy$。接続と�
 開座標球上で $A=J\,dx$、$B=J\,dy\wedge dz$ とする。$g=\exp(-xJ)$ を使って解を零へ移せ。
 
 <!-- solution-start -->
-$F=dA+A\wedge A=0$。$dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz-dy\wedge dz\wedge dx)=0$。よって $D_AB=0$。$g$ は空間回転でLorentz群に属する。$dg=-Jg\,dx$、$g^{-1}Jg=J$ なので $A'=J\,dx-J\,dx=0$。$B'=J\,dy\wedge dz$。ここから $\lambda=-yJ\,dz$ とすれば $d\lambda=-B'$、シフト後の組は $(0,0)$ になる。[局所自明性](#thm-aqg7-local-triviality)を具体的な行列で再現した。
+$F=dA+A\wedge A=0$。
+
+$dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz-dy\wedge dz\wedge dx)=0$。
+
+よって $D_AB=0$。
+
+$g$ は空間回転でLorentz群に属する。
+
+$dg=-Jg\,dx$、$g^{-1}Jg=J$ なので $A'=J\,dx-J\,dx=0$。
+
+$B'=J\,dy\wedge dz$。
+
+ここから $\lambda=-yJ\,dz$ とすれば $d\lambda=-B'$、シフト後の組は $(0,0)$ になる。
+
+[局所自明性](#thm-aqg7-local-triviality)を具体的な行列で再現した。
 <!-- solution-end -->
 
 <a id="ex-aqg7-b03"></a>
@@ -442,7 +570,17 @@ $F=dA+A\wedge A=0$。$dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz
 可換部分 $A_1=0,\ A_2=x^1x^3J,\ A_3=0$ で $C^1,C^2,C^3$ と $D_iC^i$ を計算せよ。
 
 <!-- solution-start -->
-接続がすべて $J$ に比例するため交換子は零。$F_{23}=\partial_2A_3-\partial_3A_2=-x^1J$、$F_{31}=0$、$F_{12}=x^3J$。従って $C=(-x^1J,0,x^3J)$。$D_iC^i=\partial_1(-x^1J)+\partial_3(x^3J)=-J+J=0$。各曲率が零でなくても恒等式は成立する。これは[局所Bianchi恒等式の座標成分](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-component-bianchi)の具体例である。
+接続がすべて $J$ に比例するため交換子は零。
+
+$F_{23}=\partial_2A_3-\partial_3A_2=-x^1J$、$F_{31}=0$、$F_{12}=x^3J$。
+
+従って $C=(-x^1J,0,x^3J)$。
+
+$D_iC^i=\partial_1(-x^1J)+\partial_3(x^3J)=-J+J=0$。
+
+各曲率が零でなくても恒等式は成立する。
+
+これは[局所Bianchi恒等式の座標成分](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-component-bianchi)の具体例である。
 <!-- solution-end -->
 
 <a id="ex-aqg7-b04"></a>
@@ -455,7 +593,19 @@ $F=dA+A\wedge A=0$。$dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz
 空間3次元トーラス上の周期的な線形化パラメータを考える。定数の $a_i,e^i$ は線形化した制約で消えるか。通常のゲージ変換やシフトで定数部分を消せるか。
 
 <!-- solution-start -->
-空間微分はすべて零なので $\partial_i e^i=0$、$\varepsilon^{ijk}\partial_j a_k=0$ は満たされる。線形化ゲージ変換は $\delta a_j=\partial_j\alpha$、シフトは $\delta e^j=\varepsilon^{j\ell m}\partial_\ell\lambda_m$。周期的関数の各偏微分の空間平均は、対応する周期の両端の値が同じなので零。従って非零の定数部分はこれらの変換では消えない。[非零空間波数の計数](#prop-aqg7-symbol-count)では $q>0$ を使っていた。ここで $q=0$ とすると制約・変換の階数がともに変わる。なお、これは線形化した周期的模型の結論で、非線形解空間全体の次元を断定するものではない。
+空間微分はすべて零なので $\partial_i e^i=0$、$\varepsilon^{ijk}\partial_j a_k=0$ は満たされる。
+
+線形化ゲージ変換は $\delta a_j=\partial_j\alpha$、シフトは $\delta e^j=\varepsilon^{j\ell m}\partial_\ell\lambda_m$。
+
+周期的関数の各偏微分の空間平均は、対応する周期の両端の値が同じなので零。
+
+従って非零の定数部分はこれらの変換では消えない。
+
+[非零空間波数の計数](#prop-aqg7-symbol-count)では $q>0$ を使っていた。
+
+ここで $q=0$ とすると制約・変換の階数がともに変わる。
+
+なお、これは線形化した周期的模型の結論で、非線形解空間全体の次元を断定するものではない。
 <!-- solution-end -->
 
 <a id="ex-aqg7-c01"></a>
@@ -472,7 +622,17 @@ $F=dA+A\wedge A=0$。$dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz
 (3) $B$ を独立に変分する理論と、四脚を通して変分する理論で $F=0$ の結論が共通とは限らない理由を説明せよ。
 
 <!-- solution-start -->
-(1) $\partial_j=ik_j$ を[非零空間波数の計数](#prop-aqg7-symbol-count)に代入する。$iqe^3=0$、$i(k\times a)=(-iq a_2,iq a_1,0)=0$。従って $e^3=a_1=a_2=0$ で、残りは $a_3,e^1,e^2$。変換は $\delta a_3=iq\alpha$、$\delta e^1=-iq\lambda_2$、$\delta e^2=iq\lambda_1$。よって $\alpha=-a_3/(iq)$、$\lambda_2=e^1/(iq)$、$\lambda_1=-e^2/(iq)$ と選べば全て零。$\lambda_3$ は任意で変化量に寄与しない。
+(1) $\partial_j=ik_j$ を[非零空間波数の計数](#prop-aqg7-symbol-count)に代入する。
+
+$iqe^3=0$、$i(k\times a)=(-iq a_2,iq a_1,0)=0$。
+
+従って $e^3=a_1=a_2=0$ で、残りは $a_3,e^1,e^2$。
+
+変換は $\delta a_3=iq\alpha$、$\delta e^1=-iq\lambda_2$、$\delta e^2=iq\lambda_1$。
+
+よって $\alpha=-a_3/(iq)$、$\lambda_2=e^1/(iq)$、$\lambda_1=-e^2/(iq)$ と選べば全て零。
+
+$\lambda_3$ は任意で変化量に寄与しない。
 
 (2) $\epsilon_{2301}=+1$、$\epsilon_{0123}=+1$ で、交換した二項は同符号になるから $B_{01}=dy\wedge dz/\kappa$、$B_{23}=dt\wedge dx/\kappa$。従って $\delta B_{01}=0$、$\delta B_{23}=f\,dt\wedge dx/\kappa$。同じことを $\delta B_{ab}=\epsilon_{cdab}u^c\wedge e^d/\kappa$ からも得る。
 
