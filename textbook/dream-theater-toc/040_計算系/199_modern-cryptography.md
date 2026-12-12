@@ -25,3 +25,4 @@
 22. [MCR22 素因数分解とRSA仮定](textbook/volumes/dream_thater/計算系/MCR/MCR22/index.md)
 23. [MCR23 離散対数の計算量](textbook/volumes/dream_thater/計算系/MCR/MCR23/index.md)
 24. [MCR24 Diffie–Hellman鍵共有](textbook/volumes/dream_thater/計算系/MCR/MCR24/index.md)
+25. [MCR25 RSAとtrapdoor permutation](textbook/volumes/dream_thater/計算系/MCR/MCR25/index.md)

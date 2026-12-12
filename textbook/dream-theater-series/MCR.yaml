@@ -103,7 +103,7 @@ chapters:
     title: "Diffie–Hellman鍵共有"
   - id: MCR25
     path: textbook/volumes/dream_thater/計算系/MCR/MCR25
-    status: planned
+    status: completed
     title: "RSAとtrapdoor permutation"
   - id: MCR26
     path: textbook/volumes/dream_thater/計算系/MCR/MCR26

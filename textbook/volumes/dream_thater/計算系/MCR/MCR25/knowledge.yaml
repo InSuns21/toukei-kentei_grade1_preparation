@@ -1,0 +1,43 @@
+chapter: MCR25
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR22, MCR21, MCR11, MCR5, NT1, NT2]
+forward_references: []
+concepts:
+  - id: cryptography.textbook-rsa
+    name: "教科書RSA"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（教科書RSA）"]
+    requires: [number-theory.congruence, number-theory.totient-product, cryptography.extended-euclid-coefficients]
+  - id: cryptography.rsa-full-ring-correctness
+    name: "全剰余類上のRSAの正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（全剰余類上のRSAの正当性）"]
+    requires: [cryptography.textbook-rsa, number-theory.constructive-crt, number-theory.fermat-little-theorem]
+  - id: cryptography.trapdoor-permutation
+    name: "トラップドア置換"
+    aliases: ["trapdoor permutation"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（トラップドア置換）"]
+    requires: [cryptography.inversion-game, cryptography.negligible-function]
+  - id: cryptography.rsa-full-ring-one-way
+    name: "RSA仮定から全剰余類上の一方向性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（RSA仮定から全剰余類上の一方向性）"]
+    requires: [cryptography.trapdoor-permutation, cryptography.rsa-full-ring-correctness, cryptography.rsa-inversion-assumption, cryptography.binary-modular-exponentiation]
+  - id: cryptography.textbook-rsa-not-cpa
+    name: "教科書RSAの公開鍵識別安全性の欠如"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（教科書RSAの公開鍵識別安全性の欠如）"]
+    requires: [cryptography.rsa-full-ring-correctness, cryptography.ind-cpa, cryptography.game-success]
+  - id: cryptography.textbook-rsa-multiplicativity
+    name: "教科書RSAの乗法性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（教科書RSAの乗法性）"]
+    requires: [cryptography.rsa-full-ring-correctness, number-theory.congruence]
