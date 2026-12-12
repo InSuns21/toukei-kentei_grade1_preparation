@@ -1,0 +1,25 @@
+id: "HM1-02"
+title: "複体、鎖ホモトピー、擬同型と導来圏の局所化"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-01, CATB7-01, CATB7-02, CATB7-03, CATB7-04]
+official_scope: []
+learning_objectives:
+  - 余鎖複体のコホモロジーと余鎖写像を成分から計算できる
+  - ホモトピー同値と擬同型の違いを具体例で説明できる
+  - roofの合成と共通細分および局所化の普遍性を使える
+  - コホモロジー上で零となる導来圏の非零射を構成し零判定を証明できる
+  - 写像錐と完全三角形から次数をずらした対象への射を計算できる
+definitions: []
+theorems:
+  - { id: HM1-02-PROP-01, name: "剰余群からシフトした整数加群へのroofの零判定" }
+canonical_examples:
+  - 整数倍写像の二項複体
+  - 擬同型だがホモトピー同値でない剰余写像
+  - コホモロジー上で零になる非零roof
+  - 整数倍写像の錐から得る完全三角形
+problem_patterns: [HM1-02-A01, HM1-02-A02, HM1-02-A03, HM1-02-A04, HM1-02-B01, HM1-02-B02, HM1-02-B03, HM1-02-B04, HM1-02-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 2 }
