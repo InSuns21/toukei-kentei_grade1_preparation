@@ -25,12 +25,18 @@ $H$ は内部計量ではなく、互いに補集合である添字対を記録�
 
 <!-- formal-statement-start -->
 > **定義（四次元BF場の単純性制約）**
-> 四次元実余接空間上の六つの実2形式を上記の順序で $B_I$ とし、相補対行列を $H$、平均4形式を $W$ とする。単純性制約は
->
+> 四次元実余接空間上の六つの実2形式を $(01,02,03,23,31,12)$ の順に $B_I$ とする。相補対行列と平均4形式を
+
+$
+H=\begin{pmatrix}0&I_3\\I_3&0\end{pmatrix},\qquad W=\frac16\sum_{I,J}H_{IJ}B_I\wedge B_J
+$
+
+> とする。単純性制約は
+
 $$
 B_I\wedge B_J=H_{IJ}W\qquad(1\le I,J\le6)
 $$
->
+
 > である。さらに $W\ne0$ なら非退化、$W=0$ なら退化とする。
 <!-- formal-statement-end -->
 
@@ -62,12 +68,12 @@ $$
 <!-- formal-statement-start -->
 > **定理（非退化単純性制約の四脚セクター）**
 > 四次元実ベクトル空間の余接空間において、六つの実2形式 $B_{ab}=-B_{ba}$ が[四次元BF場の単純性制約](#def-aqg8-simplicity)を満たし $W\ne0$ とする。このとき余接空間の基底 $f^0,f^1,f^2,f^3$ と符号 $\sigma\in\{1,-1\}$ が存在し、次のいずれかである。
->
+
 $$
 B_{ab}=\sigma f^a\wedge f^b,\qquad
 B_{ab}=\frac{\sigma}{2}\epsilon_{cdab}f^c\wedge f^d .
 $$
->
+
 > 逆にどちらの形も制約を満たし、$W=f^0\wedge f^1\wedge f^2\wedge f^3\ne0$ となる。
 <!-- formal-statement-end -->
 
@@ -150,14 +156,14 @@ $$
 <!-- formal-statement-start -->
 > **定義（Lorentz型Plebański作用）**
 > 向き付き四次元有界座標領域 $U$ は区分的に滑らかな境界を持つとする。閉包近傍で滑らかなLorentz Lie代数値1形式 $A$、同2形式 $B$、対称実6次行列値関数 $\phi$ を独立に取る。$\sum_{I,J}\phi_{IJ}H_{IJ}=0$ とし、$\kappa=8\pi G_N>0$、$\Lambda\in\mathbb R$ は固定する。作用を
->
+
 $$
 S[A,B,\phi]=\int_U\left(
 \sum_I B_I\wedge F^I
 -\frac12\sum_{I,J}\phi_{IJ} B_I\wedge B_J
 -\Lambda\kappa W\right)
 $$
->
+
 > とする。$F=dA+A\wedge A$、$W=\frac16\sum_{I,J}H_{IJ} B_I\wedge B_J$ である。
 <!-- formal-statement-end -->
 
@@ -178,16 +184,16 @@ $D_A$ は[局所共変外微分](../../../幾何系/GBG/GBG11/index.md#def-gbg11
 <!-- formal-statement-start -->
 > **命題（Plebański作用の独立変分方程式）**
 > [Lorentz型Plebański作用](#def-aqg8-plebanski-action)の許容場について、全ての内部コンパクト台変分に対する停留条件は次の三条件と同値である。
->
+
 $$
 D_AB=0,\qquad
 F^I=\sum_J(\phi_{IJ}+\Lambda\kappa H_{IJ}/3) B_J ,
 $$
->
+
 $$
 B_I\wedge B_J=H_{IJ}W .
 $$
->
+
 > 境界まで動かす場合に残る一階変分の境界項は $\int_{\partial U}\langle B\wedge a\rangle$ である。
 <!-- formal-statement-end -->
 
@@ -232,12 +238,18 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（重力セクターにおけるPalatini作用との対応）**
-> [Lorentz型Plebański作用](#def-aqg8-plebanski-action)で、滑らかな正向き非退化四脚 $e$ に対し $B=B(e)$ を上式のように選ぶ。すると任意の許容される $\phi$ と $A$ に対し
->
+> [Lorentz型Plebański作用](#def-aqg8-plebanski-action)で、滑らかな正向き非退化四脚 $e$ に対し
+
+$
+B_{ab}(e)=\frac1{2\kappa}\epsilon_{cdab}e^c\wedge e^d
+$
+
+> と選ぶ。ここで $\epsilon_{0123}=1$ の完全交代記号を用いる。すると任意の許容される $\phi$ と $A$ に対し
+
 $$
 S[A,B(e),\phi]=S_P[e,A]
 $$
->
+
 > となる。ここで $S_P$ は同じ $\kappa,\Lambda$ の[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)である。このセクターの独立場の停留点はPalatini停留点を与える。逆にPalatini停留点は、局所的に適切な滑らかな $\phi$ を選んで独立場の停留点にできる（内部コンパクト台変分について）。
 <!-- formal-statement-end -->
 
@@ -293,7 +305,20 @@ $$
 
 ### 別セクターと退化の違い
 
-通常の外積セクター $B_{ab}=\kappa^{-1}e^a\wedge e^b$ も制約を満たします。しかし曲率項は $\sum_{a<b}\kappa^{-1}e^a\wedge e^b\wedge F^{ab}$ で、Palatini作用の交代記号付き縮約とは異なります。捩率零なら $D_Ae=0$ であり、$D_A^2e^a=F^a{}_b\wedge e^b=0$（$D_Ae=de+A\wedge e$ を二度展開すると $dA+A\wedge A$ が残る）なので、この曲率項は零です。宇宙項がない場合でも、相補外積セクターと同じ作用ではありません。
+通常の外積セクターでは、四脚 $e^a$ の内部添字を計量で下げた $e_a=\eta_{ab}e^b$ を用いて $B_{ab}=\kappa^{-1}e_a\wedge e_b$ と置けます。第2節の分類の第一の形に $f^a=e_a/\sqrt{\kappa}$ を代入したものです。この場合も制約を満たしますが、正向きの $e$ に対し $W=-\mathrm{vol}_e/\kappa^2$ となる点に注意します（$e_0=-e^0$）。曲率項は
+
+$$
+\frac1{2\kappa}e_a\wedge e_b\wedge F^{ab}
+=\frac1{2\kappa}e_a\wedge F^a{}_c\wedge e^c
+$$
+
+となり、Palatini作用の交代記号付き縮約とは異なります。[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)が零なら $D_Ae=de+A\wedge e=0$ です。二度作用させると
+
+$$
+D_A^2 e=dA\wedge e-A\wedge de+A\wedge de+A\wedge A\wedge e=F\wedge e
+$$
+
+なので $F^a{}_c\wedge e^c=0$。従ってこの曲率項は零です。宇宙項がない場合でも、相補外積セクターと同じ作用ではありません。
 
 退化例 $B=0,\ A=0$ は任意の許容 $\phi$ と $\Lambda$ で[独立変分方程式](#prop-aqg8-variation)を満たします。しかし $W=0$ で逆四脚は存在しません。制約から重力を復元するには、非退化性・セクター・作用符号・四脚の向きを区別して指定する必要があります。
 
