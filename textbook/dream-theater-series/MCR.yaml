@@ -111,7 +111,7 @@ chapters:
     title: "ElGamal公開鍵暗号"
   - id: MCR27
     path: textbook/volumes/dream_thater/計算系/MCR/MCR27
-    status: planned
+    status: completed
     title: "KEM・DEMとハイブリッド暗号"
   - id: MCR28
     path: textbook/volumes/dream_thater/計算系/MCR/MCR28
