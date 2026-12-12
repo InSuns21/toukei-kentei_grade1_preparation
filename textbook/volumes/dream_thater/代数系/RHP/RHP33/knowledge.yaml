@@ -1,0 +1,21 @@
+chapter: RHP33
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP32, RHP27, RHP29, RHP20, RHP17, RHP21, RHP24, RHP28]
+forward_references: []
+concepts:
+  - id: rh-proof-study.external-theorem-transfer
+    name: "外部定理の二方向照合"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.measure-rescaling
+    name: "測度変更による内積と係数の変換"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.kernel-image-annihilator
+    name: "核と像からの消去指数"
+    kind: proposition
+    introduction: formal
+    requires: []
