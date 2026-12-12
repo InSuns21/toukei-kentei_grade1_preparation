@@ -6,7 +6,13 @@
 
 ## 2. 固定法と整数尺度
 
-正整数 $q_0$ は $18480$ の倍数、$d$ は $d\equiv q_0/2-1\pmod{q_0}$ を満たす素数とする。[補助円分法の素数は分裂する](../RHP6/index.md#prop-rhp6-auxiliary-modulus)の設定に従う。$K=\mathbb Q(\sqrt{-d})$ とし、$0<\epsilon<1/100$ を固定する。対数は自然対数とする。
+正整数 $q_0$ は $18480$ の倍数、$d$ は $d\equiv q_0/2-1\pmod{q_0}$ を満たす素数とする。
+
+[補助円分法の素数は分裂する](../RHP6/index.md#prop-rhp6-auxiliary-modulus)の設定に従う。
+
+$K=\mathbb Q(\sqrt{-d})$ とし、$0<\epsilon<1/100$ を固定する。
+
+対数は自然対数とする。
 
 <a id="prop-rhp30-scales"></a>
 
@@ -63,7 +69,15 @@ $W^6=x^\epsilon$ と $\log2<1$ から対数の評価を得る。さらに $(x^\e
 
 ## 3. 埋め込みの疎集合
 
-$E=K(\zeta_{q_1})$ とする。[補助円分CM数体の埋め込み](../RHP6/index.md#thm-rhp6-cyclotomic-cm)により $K$ 上の埋め込みを $(\mathbb Z/q_1\mathbb Z)^\times$ で表す。$\Phi_a$ は法 $q_0$ で1となる埋め込みの集合であり、その個数は $\varphi(q_1)/\varphi(q_0)=D_s$ である。最後の等号は $D_s$ の素因数が2,3に限られ、両方が $q_0$ を割ることと [Eulerのトーシェント公式](../../NT/NT2/index.md#prop-nt2-totient-formula)による。
+$E=K(\zeta_{q_1})$ とする。[補助円分CM数体の埋め込み](../RHP6/index.md#thm-rhp6-cyclotomic-cm)により $K$ 上の埋め込みを $(\mathbb Z/q_1\mathbb Z)^\times$ で表す。
+
+$\Phi_a$ は法 $q_0$ で1となる埋め込みの集合である。その個数は
+
+$$
+|\Phi_a|=\varphi(q_1)/\varphi(q_0)=D_s.
+$$
+
+最後の等号は $D_s$ の素因数が2,3に限られ、両方が $q_0$ を割ることと [Eulerのトーシェント公式](../../NT/NT2/index.md#prop-nt2-totient-formula)による。
 
 小さい素数の冪で埋め込みを移したときに三つの埋め込みが同時に選ばれることを避けたい。
 
@@ -160,11 +174,21 @@ $
 \kappa_j(\sigma)=\kappa_\sigma+(2j+1)r^8
 $
 
-と定める。これは整数重みを共通の刻みで移動する操作である。隣接差は $2r^8$ であり、$r$ が3冪で奇数なので $t=5r$ も奇数、半刻みから $(t+1)/2$ を引いた量も整数である。$r\ge3$ では $r^8>(5r+1)/2$ だからこの量は正となる。第8節の別の構成の節点とは記号も大きさも区別する。
+と定める。
+
+これは整数重みを共通の刻みで移動する操作である。
+
+隣接差は $2r^8$ であり、$r$ が3冪で奇数なので $t=5r$ も奇数、半刻みから $(t+1)/2$ を引いた量も整数である。
+
+$r\ge3$ では $r^8>(5r+1)/2$ だからこの量は正となる。
+
+第8節の別の構成の節点とは記号も大きさも区別する。
 
 ## 4. 主レベルの素数と補助レベル
 
-固定法の冪に関する素数窓の入力は [Primes.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Analytic/Primes.lean) の New.exists_prime_modEq_one_log_mem である。固定した $F,A$（$4\mid F$）に対して十分大きい $W$ で、$j>1,\ F^j\le W^A,\ W\le U\le W^A$ なら
+固定法の冪に関する素数窓の入力は [Primes.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Lib/Analytic/Primes.lean) の New.exists_prime_modEq_one_log_mem である。
+
+固定した $F,A$（$4\mid F$）に対して十分大きい $W$ で、$j>1,\ F^j\le W^A,\ W\le U\le W^A$ なら
 
 $$
 p\equiv1\pmod{F^j},\qquad U\le\log p\le U+W
@@ -199,7 +223,17 @@ $
 <!-- proof-start -->
 ### 証明
 
-$(p_i)=I_iJ_i$ と分解し、$J_i=\overline{I_i}$ とする。各 $I_i$ の類は $h$ 通りしかないので $i\ne j$ で $[I_i]=[I_j]$。$(p_j)$ が主イデアルであることから $[J_j]=[I_j]^{-1}$。よって $[I_iJ_j]=1$ であり、ある $\alpha$ で $I_iJ_j=(\alpha)$ と書ける。左辺は整イデアルなので $\alpha$ は整数である。イデアルノルムの乗法性から
+$(p_i)=I_iJ_i$ と分解し、$J_i=\overline{I_i}$ とする。
+
+各 $I_i$ の類は $h$ 通りしかないので $i\ne j$ で $[I_i]=[I_j]$。
+
+$(p_j)$ が主イデアルであることから $[J_j]=[I_j]^{-1}$。
+
+よって $[I_iJ_j]=1$ であり、ある $\alpha$ で $I_iJ_j=(\alpha)$ と書ける。
+
+左辺は整イデアルなので $\alpha$ は整数である。
+
+イデアルノルムの乗法性から
 
 $$
 |N_{K/\mathbb Q}(\alpha)|=N(I_i)N(J_j)=p_i p_j.
@@ -208,7 +242,15 @@ $$
 虚二次体では体ノルムが $\alpha\bar\alpha>0$ だから結論を得る。
 <!-- proof-end -->
 
-$h$ は固定されている。$(2h+2)W\le L_b$ となるほど $x$ を大きくして、$i=0,\ldots,h$ に対して対数区間 $[10L_b+2iW,10L_b+(2i+1)W]$ を選ぶ。区間は互いに離れ、すべて $[10L_b,11L_b]$ 内にある。素数は $1\bmod q_2^2$ なので $d$ を法として1となり、[二次文字による補助体の素数選択](../RHP6/index.md#thm-rhp6-character-splitting)によって $K$ で分裂する。[類群による素数対の選択](#prop-rhp30-prime-pair)で得た二素数の積を $M$ とすると $b^{20}\le M\le b^{22}$。
+$h$ は固定されている。$(2h+2)W\le L_b$ となるほど $x$ を大きくして、次の対数区間を選ぶ。
+
+$$
+[10L_b+2iW,10L_b+(2i+1)W],\quad i=0,\ldots,h.
+$$
+
+区間は互いに離れ、すべて $[10L_b,11L_b]$ 内にある。素数は $1\bmod q_2^2$ なので $d$ を法として1となり、[二次文字による補助体の素数選択](../RHP6/index.md#thm-rhp6-character-splitting)によって $K$ で分裂する。
+
+[類群による素数対の選択](#prop-rhp30-prime-pair)で得た二素数の積を $M$ とすると $b^{20}\le M\le b^{22}$。
 
 $\bar\kappa$ を全重みの幾何平均、$\operatorname{rd}_E=|\operatorname{disc}(E)|^{1/[E:\mathbb Q]}$ を根判別式とする。補助レベルの対数中心は
 
@@ -216,11 +258,25 @@ $$
 U_N=m\log\bar\kappa+(m-1)\log(M\operatorname{rd}_E/(2\pi))-\tfrac{15}{2}L_b.
 $$
 
-可読版の Parameters.logLevelMin_mem_Icc の適用条件 $m\ge2,L_b\ge7,\ 1\le\kappa_\sigma\le b,\ b^{20}\le M\le b^{22},\ q_1d\le b$ は上の構成から成立する。最後の条件は $\log(q_1d)=O(y)<L_b$ による。この定理は $mL_b\le U_N\le24mL_b$ を与える。従って素数窓から $N\equiv1\bmod q_2^2$ で $U_N\le\log N\le U_N+\sqrt{L_b}$ となる素数を得る。実際 $W\le\sqrt{L_b}$ である。$N\equiv1\bmod4$ なので二平方定理から $N=u^2+v^2$ とでき、$4\mid q_1$ より $u+iv\in\mathcal O_E$ の共役積は $N$ となる。
+可読版の Parameters.logLevelMin_mem_Icc の適用条件 $m\ge2,L_b\ge7,\ 1\le\kappa_\sigma\le b,\ b^{20}\le M\le b^{22},\ q_1d\le b$ は上の構成から成立する。
+
+最後の条件は $\log(q_1d)=O(y)<L_b$ による。
+
+この定理は $mL_b\le U_N\le24mL_b$ を与える。
+
+従って素数窓から $N\equiv1\bmod q_2^2$ で $U_N\le\log N\le U_N+\sqrt{L_b}$ となる素数を得る。
+
+実際 $W\le\sqrt{L_b}$ である。
+
+$N\equiv1\bmod4$ なので二平方定理から $N=u^2+v^2$ とでき、$4\mid q_1$ より $u+iv\in\mathcal O_E$ の共役積は $N$ となる。
 
 ## 5. 再構成稿の補助素数と例外零点
 
-ここから記号を切り替える。固定するのは原始Dirichlet文字 $\psi_0$（導手 $M_\psi$、位数 $o$）、$0<\epsilon<1/52$ である。[再構成稿 §5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec5_auxiliary.tex) では固定した $J\ge2$、基準尺度 $Y_0$ に対して $z=Y_0^{\epsilon/5}, z'=z\log^2Y_0$ とし、
+ここから記号を切り替える。
+
+固定するのは原始Dirichlet文字 $\psi_0$（導手 $M_\psi$、位数 $o$）、$0<\epsilon<1/52$ である。
+
+[再構成稿 §5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec5_auxiliary.tex) では固定した $J\ge2$、基準尺度 $Y_0$ に対して $z=Y_0^{\epsilon/5}, z'=z\log^2Y_0$ とし、
 
 $$
 \begin{aligned}
@@ -229,7 +285,11 @@ d&\equiv7\bmod16,&z'/2&<\log d\le z'
 \end{aligned}
 $$
 
-および $q$ と全奇素数 $p\le z$ が $d+1$ を割るという条件を課す。stage1, stage2 では悪い候補の割合を $Y_0^{-\epsilon}$ 以下に抑え、選んだ素数に対して、$N_0=8M_\psi$ と置き、導手が $N_0$ を割る原始文字 $\xi$ をすべて考える。stage1 では $\chi=\xi(\cdot/q)$、stage2 では $\chi=\xi(\cdot/q)^a(\cdot/d)$ ($a=0,1$) を扱い、$Y_0\le y\le Y_0^J$ の全域で
+および $q$ と全奇素数 $p\le z$ が $d+1$ を割るという条件を課す。
+
+stage1, stage2 では悪い候補の割合を $Y_0^{-\epsilon}$ 以下に抑え、選んだ素数に対して、$N_0=8M_\psi$ と置き、導手が $N_0$ を割る原始文字 $\xi$ をすべて考える。
+
+stage1 では $\chi=\xi(\cdot/q)$、stage2 では $\chi=\xi(\cdot/q)^a(\cdot/d)$ ($a=0,1$) を扱い、$Y_0\le y\le Y_0^J$ の全域で
 
 $
 G_\chi^*(y)=\sum_{n\le y}\Lambda(n)\chi(n)(y/n-1)
@@ -237,15 +297,44 @@ G_\chi^*(y)=\sum_{n\le y}\Lambda(n)\chi(n)(y/n-1)
 |G_\chi^*(y)|\le y^{1/2+\epsilon}
 $
 
-を保証する。さらに $|L'(1,\chi)/L(1,\chi)|\le401c_0J\log Y_0$ ($c_0$ はChebyshev評価の定数) と、$\operatorname{Re}s>1-1/400$、$|\operatorname{Im}s|\le N_0 e^z$ (stage1)、または $N_0e^{z+z'}$ (stage2) の零点不存在も得る。これは [短いスケールの補助素数評価 B](../RHP4/index.md#thm-rhp4-estimate-b) と目的が共通するが、同じ定数の定理と同一視しない。
+を保証する。
 
-Gallagherの短区間評価を使う範囲は、原稿の (G2) の記号で $\exp(\sqrt{\log v})\le R\le v^{b_*},\ v/R\le h\le v$。例外実零点 $1-\delta$ が所定の近さにあれば、対応する短区間文字和に $h\xi^{-\delta}$ の補正が入り、$\xi\in[v,v+h]$ である。正確には $\delta\log R\le d_*$ の場合、補正した偏差の総和の上界は $C_*h\exp(-a_*\log v/\log R)(\delta\log R)^2$ となる。$a_*,d_*,C_*$ は原稿の定数であり、最後の因子は近い例外零点の影響を吸収するために使われる。$C_*$ の有効性はSiegelの評価に依存する。(C7) の算術級数素数評価では、8の倍数 $M$ と $(a,M)=1$、$\log X\ge C_0\log M\log(\log M+2)$ のもとで主項
+さらに $|L'(1,\chi)/L(1,\chi)|\le401c_0J\log Y_0$ ($c_0$ はChebyshev評価の定数) と、$\operatorname{Re}s>1-1/400$、$|\operatorname{Im}s|\le N_0 e^z$ (stage1)、または $N_0e^{z+z'}$ (stage2) の零点不存在も得る。
+
+これは [短いスケールの補助素数評価 B](../RHP4/index.md#thm-rhp4-estimate-b) と目的が共通するが、同じ定数の定理と同一視しない。
+
+Gallagherの短区間評価を使う範囲は、原稿の (G2) の記号で
+
+$$
+\exp(\sqrt{\log v})\le R\le v^{b_*},
+\qquad v/R\le h\le v.
+$$
+
+例外実零点 $1-\delta$ が所定の近さにあれば、対応する短区間文字和に $h\xi^{-\delta}$ の補正が入り、$\xi\in[v,v+h]$ である。正確には $\delta\log R\le d_*$ の場合、補正した偏差の総和の上界は
+
+$$
+C_*h\exp(-a_*\log v/\log R)(\delta\log R)^2
+$$
+
+となる。$a_*,d_*,C_*$ は原稿の定数であり、最後の因子は近い例外零点の影響を吸収するために使われる。$C_*$ の有効性はSiegelの評価に依存する。
+
+(C7) の算術級数素数評価では、8の倍数 $M$ と $(a,M)=1$、$\log X\ge C_0\log M\log(\log M+2)$ のもとで主項
 
 $$
 \frac{\operatorname{li}(X)-\chi_1(a)\operatorname{li}(X^{\beta_1})}{\varphi(M)}
 $$
 
-を扱う。$\operatorname{li}(X)=\int_2^X dt/\log t$、$\beta_1$ は例外零点、$\chi_1$ はその実指標である。例外がなければ第二項はない。主項を $\mathfrak m$ と書くと、原稿での誤差上界は $A_0'(e^{-c_6\log X/\log M}+e^{-\sqrt{c_6\log X}})\mathfrak m$ である。相対誤差の評価なので、$\chi_1(a)=1$ で主項が小さくなる場合に通常の素数定理の誤差だけを代用してはいけない。これらは原稿の解析的入力であり、ここでは全証明を再現しない。
+を扱う。
+
+$\operatorname{li}(X)=\int_2^X dt/\log t$、$\beta_1$ は例外零点、$\chi_1$ はその実指標である。
+
+例外がなければ第二項はない。
+
+主項を $\mathfrak m$ と書くと、原稿での誤差上界は $A_0'(e^{-c_6\log X/\log M}+e^{-\sqrt{c_6\log X}})\mathfrak m$ である。
+
+相対誤差の評価なので、$\chi_1(a)=1$ で主項が小さくなる場合に通常の素数定理の誤差だけを代用してはいけない。
+
+これらは原稿の解析的入力であり、ここでは全証明を再現しない。
 
 ## 6. Host field とSelmer窓
 
@@ -276,9 +365,25 @@ $$
 
 [中国剰余定理](../../NT/NT1/index.md#thm-nt1-crt-constructive)と [円分体のGalois群](../../../幾何系/SQC/SQC5/index.md#prop-sqc5-cyclotomic-galois)より、法 $q,d$ の平方部分群による商がそれぞれ位数2であることから最初の同型を得る。
 
-法 $2^{e+2}$ の単元群を $\{\pm1\}$ で割ると、5で生成される位数 $2^e$ の群になる。実際 $v_2(5-1)=2$ で、$5^{2^a}\equiv1\bmod4$ より $v_2(5^{2^a}+1)=1$ だから、差の平方因数分解で $v_2(5^{2^a}-1)=a+2$ が帰納的に従う。5の冪は1 mod 4なので符号との重複はない。$H$ からこの商への自然な全射の核は、$\pm1\bmod2^{e+2}$ の条件を満たす単元群を $U_1$ で割った群である。文字 $\psi_0$ はこの核を位数 $o$ の巡回群に単射する。従って核の位数 $c$ は $o$ を割り、$|H|=c2^e$。
+法 $2^{e+2}$ の単元群を $\{\pm1\}$ で割ると、5で生成される位数 $2^e$ の群になる。
 
-$A_0$ は文字の核なので指数 $o$ であり、上の全射の核との交わりは自明である。従って $A_0$ は巡回群に単射する。$E$ は二次 Gauss 和（[補助円分 CM数体の埋め込み](../RHP6/index.md#thm-rhp6-cyclotomic-cm)の証明中の計算を各 $3\bmod4$ の素数に適用）から $\sqrt{-q},\sqrt{-d}$ を含むので全虚であり、可換Galois群の複素共役の固定体は全実で指数2となる。[CM数体](../RHP6/index.md#def-rhp6-cm-field)の条件を満たす。
+実際 $v_2(5-1)=2$ で、$5^{2^a}\equiv1\bmod4$ より $v_2(5^{2^a}+1)=1$ だから、差の平方因数分解で $v_2(5^{2^a}-1)=a+2$ が帰納的に従う。
+
+5の冪は1 mod 4なので符号との重複はない。
+
+$H$ からこの商への自然な全射の核は、$\pm1\bmod2^{e+2}$ の条件を満たす単元群を $U_1$ で割った群である。
+
+文字 $\psi_0$ はこの核を位数 $o$ の巡回群に単射する。
+
+従って核の位数 $c$ は $o$ を割り、$|H|=c2^e$。
+
+$A_0$ は文字の核なので指数 $o$ であり、上の全射の核との交わりは自明である。
+
+従って $A_0$ は巡回群に単射する。
+
+$E$ は二次 Gauss 和（[補助円分 CM数体の埋め込み](../RHP6/index.md#thm-rhp6-cyclotomic-cm)の証明中の計算を各 $3\bmod4$ の素数に適用）から $\sqrt{-q},\sqrt{-d}$ を含むので全虚であり、可換Galois群の複素共役の固定体は全実で指数2となる。
+
+[CM数体](../RHP6/index.md#def-rhp6-cm-field)の条件を満たす。
 <!-- proof-end -->
 
 十分大きい $e$ で $2^{e+2}$ が $M_\psi$ の2部分を含めば、核の文字の像は符号と奇数部分のみで決まり、$c$ は一定となる。そこで $e=\lceil\log_2(x^{2+8\epsilon}/c)\rceil$ と取れば $x^{2+8\epsilon}\le n=|H|<2x^{2+8\epsilon}$。
@@ -319,7 +424,13 @@ $$
 
 ## 7. 残りのデータと重み
 
-[再構成稿 §6](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec6_reduction.tex) および [§18.1–3](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec18_assembly.tex) の記号では、$b=e^{x^\epsilon},a=xb,X'=e^{x^{\epsilon/3}},b'=a/X',\delta_1=x^{-\epsilon/8}$ である。偶整数 $m,k$ をそれぞれ $[\sqrt{x\delta_1},2\sqrt{x\delta_1}]$、$[x^{9/2+10\epsilon},2x^{9/2+10\epsilon}]$ に取る。区間長が2以上なら偶整数を含む。$r=k+m-1,f=2n,T_O=\lceil x^{377}\rceil$ とし、
+[再構成稿 §6](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec6_reduction.tex) および [§18.1–3](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec18_assembly.tex) の記号では、$b=e^{x^\epsilon},a=xb,X'=e^{x^{\epsilon/3}},b'=a/X',\delta_1=x^{-\epsilon/8}$ である。
+
+偶整数 $m,k$ をそれぞれ $[\sqrt{x\delta_1},2\sqrt{x\delta_1}]$、$[x^{9/2+10\epsilon},2x^{9/2+10\epsilon}]$ に取る。
+
+区間長が2以上なら偶整数を含む。
+
+$r=k+m-1,f=2n,T_O=\lceil x^{377}\rceil$ とし、
 
 $$
 \begin{aligned}
@@ -338,13 +449,83 @@ $$
 
 $r\le 2k$ を用いると $n_W\le8+5280 x^{43/2+929\epsilon/16}$。指数は $\epsilon<1/52$ より $22.625$ 未満である。$T_O\le2x^{377}$、$fr=O(x^7)$ から $t_r=O(x^{399.625})$、従って十分大きな $x$ で $t_r\le x^{400}-1$。切断次数の400はこの比較に必要である。
 
-集合 $T\subset H$ は単なる大きな集合ではない。原稿の tops は $|T|$ が $\delta_1 n/2$ 以上 $2\delta_1 n$ 以下となり、$A_0$ の剰余類への配分と悪い素数軌道の重み付き個数を同時に制御する。各剰余類 $C$ に入る個数と $|T|\lambda_C$ との差を $x^{-1+\epsilon}|T|$ 以下にする。$\lambda_{A_0}=4/(3o+1)$、他の類の $\lambda_C=3/(3o+1)$ であり総和は1。指定する有限素数集合 $\mathcal P$ の各軌道を生成する $h_p$ の位数が $x^{\epsilon/4}$ 以上、窓長 $L_{2,p}$ が $400\log x$ 以下という条件で、悪い軌道上の選択点数を $\beta_p(T)$ とすると、原稿の tops は $\sum_{p\in\mathcal P}(\log p/p)\beta_p(T)\le4C_b x^{-2}\delta_1n\sum_{p\in\mathcal P}\log p/p$ も与える。ここで良い軌道とは原稿の goodorbit の局所個数制限と指定セル配列を満たす軌道である。$T_2\subset A_0$ は小係数の三点関係を避けるBehrend型集合であり、$|T_2|\ge (n/o)L_w^{-1}\exp(-36\sqrt{\log(n/o)\log L_w})$（$L_w$ は対数程度）という入力を使う。$n$ は多項式程度に増えるので、この下界を $n$ で割ったものの対数は $-o(\log x)$、よって $|T_2|\ge nx^{-\epsilon}$ がやがて成立する。
+集合 $T\subset H$ は単なる大きな集合ではない。原稿の tops は
 
-補助素数 $g_0,g_1$ は $[(kb)^8,2(kb)^8]$ にあり、主分裂の条件と悪い素数集合の非交差を課す。原稿の (C9) はray classの素数定理であって固定法の冪の定理ではない。$Q=Q_Sqd$（$Q_S$ は導手の $qd$ と互いに素な部分）とすると、$\log(4dQ^2)\le c\sqrt{\log X}$ の範囲で主分裂素数の個数の下界を得る。$X=(kb)^8$ なら $\sqrt{\log X}$ は $x^{\epsilon/2}$ 程度である一方、$\log(4dQ^2)=O(x^{\epsilon/5}\log^2x)$。従ってこの範囲に入る。ここで主分裂とは $g=\pi\bar\pi,\ \pi\in\mathcal O_K,\ \pi\equiv1\bmod Q$ をいう。(C9) の個数下界は $e^{-c\sqrt{\log X}}\le h\le1$ に対し区間 $(X,X(1+h)]$ で $c'hX/((4dQ^2)^{A_1}\log X)$。$h=1$ を選ぶと分母の対数は $o(\log X)$ なので候補は $X^{9/10}$ 個以上ある。
+$$
+\delta_1 n/2\le |T|\le 2\delta_1n
+$$
 
-悪い素数集合の非交差を確認する。$B_r(g)$ は $g$ と、$1\le j\le r$ のある整数 $j$ で $\ell^{4v}>g^j$ ($v=v_\ell(g^j-1)$) となる素数 $\ell$ の集合とする。各 $j$ について四つの異なる素数が条件を満たすと、それぞれの $\ell^v$ の積が $g^j$ を超えながら $g^j-1$ を割るので矛盾する。よって $|B_r(g)|\le3r+1$。
+となり、$A_0$ の剰余類への配分と悪い素数軌道の重み付き個数を同時に制御する。各剰余類 $C$ の選択点数を $N_C$ とすれば
 
-逆に $\ell,j$ を固定し $\ell^u>X^{j/4}$ となる最小の $u$ を取ると、悪い条件を満たす $g$ は $g^j\equiv1\bmod\ell^u$ を満たす。単元群は奇素数の場合巡回、2の場合高々位数2の群と巡回群の直積なので解は高々 $2j$ 類。各類に区間 $[X,2X]$ で高々 $X/\ell^u+1\le X^{3/4}+1$ 個の整数がある。$j$ を足すと、$\ell$ が悪い集合に入る $g$ の個数は高々 $1+2r^2(X^{3/4}+1)$。先に一つ $g_1$ を選ぶと衝突する候補の数は
+$$
+|N_C-|T|\lambda_C|\le x^{-1+\epsilon}|T|,
+\qquad
+\lambda_C=\begin{cases}
+4/(3o+1)&C=A_0,\\
+3/(3o+1)&C\ne A_0.
+\end{cases}
+$$
+
+全剰余類での係数の総和は1である。
+
+指定する有限素数集合 $\mathcal P$ の各軌道を生成する $h_p$ の位数が $x^{\epsilon/4}$ 以上、窓長 $L_{2,p}$ が $400\log x$ 以下とする。悪い軌道上の選択点数を $\beta_p(T)$ とすると、原稿の tops はさらに
+
+$$
+\sum_{p\in\mathcal P}\frac{\log p}{p}\beta_p(T)
+\le4C_b x^{-2}\delta_1n\sum_{p\in\mathcal P}\frac{\log p}{p}
+$$
+
+を与える。ここで良い軌道とは原稿の goodorbit の局所個数制限と指定セル配列を満たす軌道である。
+
+$T_2\subset A_0$ は小係数の三点関係を避けるBehrend型集合であり、次の入力を使う。
+
+$$
+|T_2|\ge \frac{n}{o L_w}\exp(-36\sqrt{\log(n/o)\log L_w}).
+$$
+
+$L_w$ は対数程度、$n$ は多項式程度に増える。この下界を $n$ で割ったものの対数は $-o(\log x)$ なので、$|T_2|\ge nx^{-\epsilon}$ がやがて成立する。
+
+補助素数 $g_0,g_1$ は $[(kb)^8,2(kb)^8]$ にあり、主分裂の条件と悪い素数集合の非交差を課す。原稿の (C9) はray classの素数定理であって固定法の冪の定理ではない。
+
+$Q=Q_Sqd$（$Q_S$ は導手の $qd$ と互いに素な部分）とすると、必要な範囲は
+
+$$
+\log(4dQ^2)\le c\sqrt{\log X}.
+$$
+
+$X=(kb)^8$ を代入すれば $\sqrt{\log X}$ は $x^{\epsilon/2}$ 程度である。一方、
+
+$$
+\log(4dQ^2)=O(x^{\epsilon/5}\log^2x)
+$$
+
+なので、この範囲に入る。
+
+ここで主分裂とは $g=\pi\bar\pi$ を満たす $\pi\in\mathcal O_K$ が $\pi\equiv1\bmod Q$ となることをいう。(C9) は $e^{-c\sqrt{\log X}}\le h\le1$ に対して区間 $(X,X(1+h)]$ の個数下界
+
+$$
+\frac{c'hX}{(4dQ^2)^{A_1}\log X}
+$$
+
+を与える。$h=1$ を選ぶと分母の対数は $o(\log X)$ なので候補は $X^{9/10}$ 個以上ある。
+
+悪い素数集合の非交差を確認する。
+
+$B_r(g)$ は $g$ と、$1\le j\le r$ のある整数 $j$ で $\ell^{4v}>g^j$ ($v=v_\ell(g^j-1)$) となる素数 $\ell$ の集合とする。
+
+各 $j$ について四つの異なる素数が条件を満たすと、それぞれの $\ell^v$ の積が $g^j$ を超えながら $g^j-1$ を割るので矛盾する。
+
+よって $|B_r(g)|\le3r+1$。
+
+逆に $\ell,j$ を固定し $\ell^u>X^{j/4}$ となる最小の $u$ を取ると、悪い条件を満たす $g$ は $g^j\equiv1\bmod\ell^u$ を満たす。
+
+単元群は奇素数の場合巡回、2の場合高々位数2の群と巡回群の直積なので解は高々 $2j$ 類。
+
+各類に区間 $[X,2X]$ で高々 $X/\ell^u+1\le X^{3/4}+1$ 個の整数がある。
+
+$j$ を足すと、$\ell$ が悪い集合に入る $g$ の個数は高々 $1+2r^2(X^{3/4}+1)$。
+
+先に一つ $g_1$ を選ぶと衝突する候補の数は
 
 $
 (3r+1)(1+2r^2(X^{3/4}+1))<X^{9/10}
@@ -352,15 +533,37 @@ $
 
 となる。最後は $r$ が $x$ の多項式程度で、$X^{3/20}$ はその任意の冪より速く増えるからである。従って衝突しない $g_0$ が選べる。
 
-三つの別の補助素数は Linnik の定理（$p\equiv1\bmod M,\ p\le M^{A}$、絶対定数 $A$）を $M=15Q,\ Mp_1,\ Mp_1p_2$ に順に適用する。第二の素数は $Mp_1$ より大きく、第三は $Mp_1p_2$ より大きい。各上界は順に $M^A,\ M^{A(1+A)},\ M^{A(1+A)^2}$ であり、三つが相異なることと共通上界が得られる。これらの引用の役割は、重みを決めた後の有限素点の条件を実現することである。
+三つの別の補助素数は Linnik の定理（$p\equiv1\bmod M,\ p\le M^{A}$、絶対定数 $A$）を $M=15Q,\ Mp_1,\ Mp_1p_2$ に順に適用する。
+
+第二の素数は $Mp_1$ より大きく、第三は $Mp_1p_2$ より大きい。
+
+各上界は順に $M^A,\ M^{A(1+A)},\ M^{A(1+A)^2}$ であり、三つが相異なることと共通上界が得られる。
+
+これらの引用の役割は、重みを決めた後の有限素点の条件を実現することである。
 
 ## 8. 節点の合同調整
 
 整数 $a_t,b_t$ を $a\le a_t\le a+a/(kx^{13})$、$b'\le b_t\le(1+x^{-2})b'$ に取る。区間長はいずれも指数的増加が分母の多項式を上回るので1以上となる。
 
-$\Phi$ は $\sqrt{-d}$ を固定する埋め込みの群とする。$u_0\in A_0$ を固定し、top は $(0,0,t)$ ($t\in T$)、thick は $(0,1,h)$ ($h\in T_2+u_0$)、その他を thin と分類する。$\mu(E)$ を $E$ 内の1の冪根全体の群とし、位数を $w$、生成元を $\zeta$ とする。$\rho(\zeta)=\zeta^{c_\rho}$ と書けば $c_\rho$ は法 $w$ の単元である。
+$\Phi$ は $\sqrt{-d}$ を固定する埋め込みの群とする。
 
-$\sum_{\rho\in\Phi}c_\rho\equiv0\bmod w$ が必要である。これを確認する。$d$ は $N$ に一回だけ現れるので $E$ の $d$ 上の惰性群は位数2であり、その非自明元は $\sqrt{-d}$ の符号だけを変える。$d\mid w$ なら $\mathbb Q(\zeta_d)$ の分岐指数 $d-1$ が2を割ることになり、$d\ge7$ に矛盾する。惰性元が $\zeta$ を別の根に移すならその比 $\eta\ne1$ は $d$ 上の素イデアルで1に合同となる。しかし $1-\eta$ は
+$u_0\in A_0$ を固定し、top は $(0,0,t)$ ($t\in T$)、thick は $(0,1,h)$ ($h\in T_2+u_0$)、その他を thin と分類する。
+
+$\mu(E)$ を $E$ 内の1の冪根全体の群とし、位数を $w$、生成元を $\zeta$ とする。
+
+$\rho(\zeta)=\zeta^{c_\rho}$ と書けば $c_\rho$ は法 $w$ の単元である。
+
+$\sum_{\rho\in\Phi}c_\rho\equiv0\bmod w$ が必要である。
+
+これを確認する。
+
+$d$ は $N$ に一回だけ現れるので $E$ の $d$ 上の惰性群は位数2であり、その非自明元は $\sqrt{-d}$ の符号だけを変える。
+
+$d\mid w$ なら $\mathbb Q(\zeta_d)$ の分岐指数 $d-1$ が2を割ることになり、$d\ge7$ に矛盾する。
+
+惰性元が $\zeta$ を別の根に移すならその比 $\eta\ne1$ は $d$ 上の素イデアルで1に合同となる。
+
+しかし $1-\eta$ は
 
 $$
 \prod_{\xi^w=1,\ \xi\ne1}(1-\xi)=w
@@ -401,9 +604,40 @@ $
 $R=\sum c_\rho(B_\rho+h_0/2)$ と置く。$c_{\rho_*}$ は単元なので $u$ を $-c_{\rho_*}^{-1}R$ の最小非負剰余とすれば第一節点の和は $R+c_{\rho_*}u\equiv0$。第 $j$ 節点との差は $(j-1)h_0\sum c_\rho$ であり法 $w$ で0である。$h_0$ が偶数なので全節点は整数である。
 <!-- proof-end -->
 
-$h_0=2\lceil x^{402}\rceil$ とし、初期 $B_\rho$ を top では $b_t+\lfloor b'/x\rfloor$、thick では $\lceil b\rceil$、thin では $\lceil b'/(xn)\rceil$ と取る。$T_2$ は非空なので thick の一点を [共通刻みの節点の合同調整](#prop-rhp30-nodes) の指定点にできる。
+$h_0=2\lceil x^{402}\rceil$ とし、初期 $B_\rho$ を top では $b_t+\lfloor b'/x\rfloor$、thick では $\lceil b\rceil$、thin では $\lceil b'/(xn)\rceil$ と取る。
 
-$\varphi(w)\le[E:\mathbb Q]=4n$、$\varphi(w)\ge\sqrt{w/2}$ から $w\le32n^2$。後者は素数冪 $p^a$ ごとに $\varphi(p^a)/\sqrt{p^a}=p^{a/2-1}(p-1)$ が2以外で1以上、2で $1/\sqrt2$ 以上であることを掛け合わせれば従う。従って thick で $b\le v_{\rho,j}\le b+w+mh_0$、thin で $0<v_{\rho,j}\le b'/(xn)+1+mh_0$、top で $v_{\rho,j}\le(1+x^{-2}+x^{-1})b'+mh_0$ となる。$mh_0$ は多項式程度、$b'$ はそれより速く増えるので thin と top は $2b'$ 以下である。さらに $6f(x+1)(w+mh_0)\le b/x$ がやがて成立する。$h_0/2\ge(t_r+3)/2$ も前節の次数上界から従う。根の群との整合性はこれで得られるが、それだけで保型形式の存在や主不等式を証明したことにはならない。
+$T_2$ は非空なので thick の一点を [共通刻みの節点の合同調整](#prop-rhp30-nodes) の指定点にできる。
+
+1の冪根の個数の上界を確認する。
+
+$$
+\varphi(w)\le[E:\mathbb Q]=4n,\qquad
+\varphi(w)\ge\sqrt{w/2}.
+$$
+
+後者は素数冪ごとの比
+
+$$
+\varphi(p^a)/\sqrt{p^a}=p^{a/2-1}(p-1)
+$$
+
+が2以外で1以上、2で $1/\sqrt2$ 以上であることを掛け合わせれば従う。従って $w\le32n^2$ である。節点の範囲は次の通りとなる。
+
+$$
+\begin{aligned}
+b&\le v_{\rho,j}\le b+w+mh_0 &&(\text{thick}),\\
+0&<v_{\rho,j}\le b'/(xn)+1+mh_0 &&(\text{thin}),\\
+v_{\rho,j}&\le(1+x^{-2}+x^{-1})b'+mh_0 &&(\text{top}).
+\end{aligned}
+$$
+
+$mh_0$ は多項式程度、$b'$ はそれより速く増えるので thin と top は $2b'$ 以下である。さらに
+
+$$
+6f(x+1)(w+mh_0)\le b/x
+$$
+
+がやがて成立する。$h_0/2\ge(t_r+3)/2$ も前節の次数上界から従う。根の群との整合性はこれで得られるが、それだけで保型形式の存在や主不等式を証明したことにはならない。
 
 ## 9. 演習と詳細解答
 
@@ -464,7 +698,17 @@ $2(s+6)\le64y+12\le70y$。従って $\log q_2^2\le70y\log(q_0d)$。一方 $n\log
 自明文字、$e=3,q=7,d=23$ の体を [Host fieldの次数](#prop-rhp30-host) で求めよ。
 
 <!-- solution-start -->
-$M_\psi=o=1,N_1=32$。単元群の位数は16、$U_1=\{1,-1\}$ なので $|H|=8$。$A_0=H$、$c=1$。5の4乗は17 mod 32で $\pm1$ ではなく、8乗は1。よって商の位数は8であり $[E:\mathbb Q]=4\cdot8=32$。この例は体の構成のみを検証し、stage1の条件まで満たす例ではない。
+$M_\psi=o=1,N_1=32$。
+
+単元群の位数は16、$U_1=\{1,-1\}$ なので $|H|=8$。
+
+$A_0=H$、$c=1$。
+
+5の4乗は17 mod 32で $\pm1$ ではなく、8乗は1。
+
+よって商の位数は8であり $[E:\mathbb Q]=4\cdot8=32$。
+
+この例は体の構成のみを検証し、stage1の条件まで満たす例ではない。
 <!-- solution-end -->
 
 <a id="ex-rhp30-b3"></a>
@@ -502,7 +746,15 @@ $$
 \le64\varphi(q_0)x^{-1/2+6\epsilon}.
 $$
 
-指数の6は5に集合の比の1が加わったものである。$q_0,d,\epsilon$ を先に固定した構成では各十分大きい整数 $x$ にデータを作る。他方、変動法の再構成稿では $Y_0,q,d$ を先に固定した上で窓を選ぶ。一点の評価では別の $x$ の費用は制御されず、[Selmer窓の尺度移行](#prop-rhp30-window)の全点の仮定は得られない。二つの量化順を交換してはいけない。
+指数の6は5に集合の比の1が加わったものである。
+
+$q_0,d,\epsilon$ を先に固定した構成では各十分大きい整数 $x$ にデータを作る。
+
+他方、変動法の再構成稿では $Y_0,q,d$ を先に固定した上で窓を選ぶ。
+
+一点の評価では別の $x$ の費用は制御されず、[Selmer窓の尺度移行](#prop-rhp30-window)の全点の仮定は得られない。
+
+二つの量化順を交換してはいけない。
 <!-- solution-end -->
 
 ## 10. 次への接続
