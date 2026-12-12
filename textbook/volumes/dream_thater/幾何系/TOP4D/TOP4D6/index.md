@@ -2,7 +2,11 @@
 
 前講の[絡み行列の合同変換](../TOP4D5/index.md#thm-top4d5-slide-congruence)では、ハンドル図を変えても4次元多様体の交叉形式が保たれる仕組みを学びました。今回は4次元多様体そのものではなく、その境界を観察します。例えば標構が $2$ の円と標構が $1$ の円では、境界の中で何周すれば円がホモロジー的に消えるかが違います。
 
-係数は特記しなければ整数とします。$W$ は一個の0ハンドル $D^4$ に有限個の2ハンドルだけを付けたコンパクトな向き付き滑らかな4次元多様体、$Y=\partial W$ は外向き法方向を先に取る誘導向きの境界です。$H_k$ と $H^k$ はそれぞれ第 $k$ ホモロジー群とコホモロジー群、係数を省略した場合は $\mathbb Z$ です。成分数を $m$ とし、付着円を $K_i$、整数標構を $n_i$、[絡み行列](../TOP4D4/index.md#def-top4d4-linking-matrix) を $L$ と書きます。終盤では一般の滑らかなスピン4次元多様体も扱います。
+係数は特記しなければ整数とします。$W$ は一個の0ハンドル $D^4$ に有限個の2ハンドルだけを付けたコンパクトな向き付き滑らかな4次元多様体、$Y=\partial W$ は外向き法方向を先に取る誘導向きの境界です。
+
+$H_k$ と $H^k$ はそれぞれ第 $k$ ホモロジー群とコホモロジー群、係数を省略した場合は $\mathbb Z$ です。
+
+成分数を $m$ とし、付着円を $K_i$、整数標構を $n_i$、[絡み行列](../TOP4D4/index.md#def-top4d4-linking-matrix) を $L$ と書きます。終盤では一般の滑らかなスピン4次元多様体も扱います。
 
 ## 1. 4次元の貼り付けが境界では手術になる
 
@@ -68,7 +72,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[1ハンドルなしの2ハンドル体の基底](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって $H_3(W,D^4)=0$ であり、$(W,D^4)$ に対する[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から $H_3(W)=0$ です。
+[1ハンドルなしの2ハンドル体の基底](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。
+
+さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって $H_3(W,D^4)=0$ であり、$(W,D^4)$ に対する[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から $H_3(W)=0$ です。
 
 [Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) を $W$ と整数係数に適用すると
 
@@ -281,7 +287,11 @@ $$
 <!-- definition-example-start: def-top4d6-rokhlin -->
 **直接例。** $Y=S^3$ は $D^4$ の誘導向きの境界です。
 
-**定義の確認**：$S^3$ は標準的な閉連結向き付き滑らかな3次元多様体で、0次と3次の整数ホモロジーは $\mathbb Z$、その他は零です。従って [整数ホモロジー3球面](#def-top4d6-homology-sphere) です。コンパクトな $D^4$ の接束には標準座標枠があり $w_2=0$、[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) と上のカラー延長の議論からスピンです。$S^3$ のスピン構造は一意なので、誘導されたものが必要な構造です。$D^4$ は可縮で第2ホモロジー群は零、交叉形式は零次元です。正負方向とも0個で $\sigma(D^4)=0$。従って $R(S^3)=[0]$ です。
+**定義の確認**：$S^3$ は標準的な閉連結向き付き滑らかな3次元多様体で、0次と3次の整数ホモロジーは $\mathbb Z$、その他は零です。従って [整数ホモロジー3球面](#def-top4d6-homology-sphere) です。
+
+コンパクトな $D^4$ の接束には標準座標枠があり $w_2=0$、[スピン構造の存在障害](../../GBG/GBG29/index.md#thm-gbg29-obstruction) と上のカラー延長の議論からスピンです。$S^3$ のスピン構造は一意なので、誘導されたものが必要な構造です。
+
+$D^4$ は可縮で第2ホモロジー群は零、交叉形式は零次元です。正負方向とも0個で $\sigma(D^4)=0$。従って $R(S^3)=[0]$ です。
 <!-- definition-example-end -->
 
 ### 4.2 偶標構ならスピンか
@@ -305,7 +315,11 @@ $$
 
 $D=W\cup_Y(-W)$ を滑らかな二重化とします。$D$ は連結閉向き付き4次元多様体です。$W$ の内部への包含で $TD$ は $TW$ に一致します。カラーを押して $W$ を内部に移す写像は包含とホモトピックなので、第二Stiefel–Whitney類の自然性により $w_2(TD)$ の $W$ への制限は $w_2(TW)$ です。
 
-[2ハンドル体の基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の $e_i=[\Sigma_i]$ の係数を $\mathbb Z/2$ に還元し $D$ へ送った類を $z_i$ とします。$[D]_2$ は $\mathbb Z/2$ 係数の基本類、$\smile$ はcup積です。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $a_i\frown[D]_2=z_i$ となる $a_i\in H^2(D;\mathbb Z/2)$ が存在します。cap 積の評価式と [Wu公式の次数2の形](../TOP4D3/index.md#thm-top4d3-wu-degree-two) により
+[2ハンドル体の基底定理](../TOP4D4/index.md#thm-top4d4-handle-basis) の $e_i=[\Sigma_i]$ の係数を $\mathbb Z/2$ に還元し $D$ へ送った類を $z_i$ とします。
+
+$[D]_2$ は $\mathbb Z/2$ 係数の基本類、$\smile$ はcup積です。
+
+[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) により $a_i\frown[D]_2=z_i$ となる $a_i\in H^2(D;\mathbb Z/2)$ が存在します。cap 積の評価式と [Wu公式の次数2の形](../TOP4D3/index.md#thm-top4d3-wu-degree-two) により
 
 $$
 \begin{gathered}
