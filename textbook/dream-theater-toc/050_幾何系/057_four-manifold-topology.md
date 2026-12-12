@@ -8,3 +8,4 @@
 5. [TOP4D5 Kirby move・handle slide・cancelの図式と代数](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D5/index.md)
 6. [TOP4D6 境界3多様体・Dehn surgery・homology sphere・Rokhlin不変量](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D6/index.md)
 7. [TOP4D7 局所平坦埋込み・TOPとDIFF・wild embeddingの反例](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D7/index.md)
+8. [TOP4D8 浸入円板・交叉数・自己交叉・Whitney diskの障害](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8/index.md)

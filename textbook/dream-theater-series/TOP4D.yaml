@@ -11,7 +11,7 @@ chapters:
   - { id: TOP4D5, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D5, status: completed, title: "Kirby move・handle slide・cancelの図式と代数" }
   - { id: TOP4D6, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D6, status: completed, title: "境界3多様体・Dehn surgery・homology sphere・Rokhlin不変量" }
   - { id: TOP4D7, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D7, status: completed, title: "局所平坦埋込み・TOPとDIFF・wild embeddingの反例" }
-  - { id: TOP4D8, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8, status: planned, title: "浸入円板・交叉数・自己交叉・Whitney diskの障害" }
+  - { id: TOP4D8, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8, status: completed, title: "浸入円板・交叉数・自己交叉・Whitney diskの障害" }
   - { id: TOP4D9, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D9, status: planned, title: "kinky handle・符号付き木・Casson towerの有限段" }
   - { id: TOP4D10, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10, status: planned, title: "Casson handleの無限塔・開集合・endの管理" }
   - { id: TOP4D11, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11, status: planned, title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差" }
