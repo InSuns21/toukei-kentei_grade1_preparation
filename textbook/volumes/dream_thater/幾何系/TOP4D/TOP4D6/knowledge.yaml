@@ -1,0 +1,36 @@
+chapter: TOP4D6
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D3, TOP4D5, M3T6, ATOP37, HTOP6]
+forward_references: []
+concepts:
+  - id: top4d.boundary-homology-cokernel
+    name: "絡み行列による境界の第1ホモロジー群"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.two-handle-basis, top4d.two-handle-intersection-matrix, atop.poincare-lefschetz-duality, atop.cohomology-universal-coefficient]
+  - id: top4d.integral-homology-three-sphere
+    name: "整数ホモロジー3球面"
+    kind: definition
+    introduction: formal
+    requires: [m3t.closed-three-manifold, htop.homology-sphere]
+  - id: top4d.homology-sphere-matrix-test
+    name: "境界が整数ホモロジー3球面となる行列条件"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.boundary-homology-cokernel, top4d.integral-homology-three-sphere]
+  - id: top4d.spin-filling-signature-congruence
+    name: "整数ホモロジー3球面のスピン充填の符号数合同式"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.integral-homology-three-sphere, gauge.spin-structure-classification, top4d.manifold-signature, top4d.spin-ks-signature]
+  - id: top4d.rokhlin-invariant
+    name: "Rokhlin不変量"
+    kind: definition
+    introduction: formal
+    requires: [top4d.spin-filling-signature-congruence, gauge.spin-existence-obstruction]
+  - id: top4d.even-framing-spin
+    name: "1ハンドルなしの2ハンドル体のスピン判定"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.two-handle-intersection-matrix, top4d.wu-degree-two, gauge.spin-existence-obstruction, atop.cohomology-universal-coefficient]
