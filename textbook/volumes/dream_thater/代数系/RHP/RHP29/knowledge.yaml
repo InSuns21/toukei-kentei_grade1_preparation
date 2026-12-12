@@ -1,0 +1,36 @@
+chapter: RHP29
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP28, ATOP9, ATOP13, ATOP34, FIX1]
+forward_references: []
+concepts:
+  - id: rh-proof-study.level-three
+    name: "レベル3合同部分群のねじれなし性"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.flag-count
+    name: "最短集合による旗の計数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.level-three, fixedpoint.barycentric-subdivision, atop.universal-cover, atop.simplicial-chain-complex]
+  - id: rh-proof-study.boundary-torsion
+    name: "境界行列の列ノルムによるねじれ評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.flag-count]
+  - id: rh-proof-study.transfer-annihilator
+    name: "有限指数移送による消去"
+    kind: proposition
+    introduction: formal
+    requires: [atop.covering-fiber-index]
+  - id: rh-proof-study.k-annihilator
+    name: "ホモロジーからのK群消去整数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.level-three, rh-proof-study.boundary-torsion, rh-proof-study.transfer-annihilator, atop.fundamental-class]
+  - id: rh-proof-study.effective-k-bound
+    name: "絶対定数による条件付き一様評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.k-annihilator, rh-proof-study.uniform-rank-reduction, rh-proof-study.even-k-comparison]

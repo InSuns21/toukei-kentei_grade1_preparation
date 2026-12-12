@@ -1,0 +1,26 @@
+id: "RHP29"
+title: "整数ホモロジーとK理論の指数評価"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP28, ATOP9, ATOP13, ATOP34, FIX1]
+official_scope: []
+learning_objectives:
+  - レベル3合同部分群のねじれなし性と指数上界を証明する
+  - 最短ベクトルとセルの旗の計数から整数鎖複体の大きさを評価する
+  - 整数境界行列のねじれ評価と有限指数移送を再構成する
+  - 安定範囲とHurewicz核の消去を区別しK群の消去整数を導く
+  - 絶対定数の不等式を検算し代替論証と形式証明の経路を区別する
+definitions: []
+theorems:
+  - { id: RHP29-PROP-01, name: "レベル3合同部分群のねじれなし性" }
+  - { id: RHP29-PROP-02, name: "最短集合による旗の計数" }
+  - { id: RHP29-PROP-03, name: "境界行列の列ノルムによるねじれ評価" }
+  - { id: RHP29-PROP-04, name: "有限指数移送による消去" }
+  - { id: RHP29-PROP-05, name: "ホモロジーからのK群消去整数" }
+  - { id: RHP29-PROP-06, name: "絶対定数による条件付き一様評価" }
+canonical_examples: ["Gaussian整数格子の最短集合", "整数境界行列", "有限被覆の移送", "Hurewicz核の消去"]
+problem_patterns: [RHP29-A1, RHP29-A2, RHP29-A3, RHP29-A4, RHP29-B1, RHP29-B2, RHP29-B3, RHP29-B4, RHP29-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
