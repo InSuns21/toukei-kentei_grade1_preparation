@@ -8,3 +8,4 @@
 5. [AQG5 スピン接続・曲率・捩率](textbook/volumes/dream_thater/物理系/AQG/AQG5/index.md)
 6. [AQG6 一次形式のPalatini作用](textbook/volumes/dream_thater/物理系/AQG/AQG6/index.md)
 7. [AQG7 BF理論の制約と自由度](textbook/volumes/dream_thater/物理系/AQG/AQG7/index.md)
+8. [AQG8 Plebański作用と単純性制約](textbook/volumes/dream_thater/物理系/AQG/AQG8/index.md)

@@ -34,7 +34,7 @@ chapters:
     title: "BF理論の制約と自由度"
   - id: AQG8
     path: textbook/volumes/dream_thater/物理系/AQG/AQG8
-    status: planned
+    status: completed
     title: "Plebański作用と単純性制約"
   - id: AQG9
     path: textbook/volumes/dream_thater/物理系/AQG/AQG9
