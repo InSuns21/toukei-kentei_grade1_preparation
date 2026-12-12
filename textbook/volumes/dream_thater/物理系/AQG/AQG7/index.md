@@ -12,13 +12,11 @@
 
 作用を積分する際は有界で区分的に滑らかな境界を持つ領域とし、場は閉包近傍で滑らかとします。
 
-内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。
+内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ です。逆行列の成分を $\eta^{ab}$ と書き、内部添字 $a,b,c,d$ と座標添字 $\mu,\nu,\rho$ は0から3を走ります。座標は $x^0=t,x^1=x,x^2=y,x^3=z$ とし、反復する縮約添字について総和を取ります。
 
 内部の行列群 $G=SO^+(1,3)$ は $\eta$、向き、時間向きを保つLorentz変換の恒等成分です。
 
-そのLie代数 $\mathfrak g$ は $X^T\eta+\eta X=0$ を満たす実4次行列全体です。
-
-$\eta X$ が反対称なので次元は6です。
+そのLie代数 $\mathfrak g=\mathfrak{so}(1,3)$ は、[微小Lorentz変換の六自由度](../AQG4/index.md#prop-aqg4-infinitesimal)により $X^T\eta+\eta X=0$ を満たす実4次正方行列全体です（$T$ は転置）。実際、$H=\eta X$ と置けば $H^T+H=0$ と同値です。$\eta$ は可逆なので $X=\eta^{-1}H$ と戻せます。反対称な $H$ の対角成分は零、上三角の6成分は任意、下三角の成分はその負で決まるため次元は6です。
 
 時空上の計量はここでは必要ありません。
 
@@ -27,12 +25,16 @@ $\eta X$ が反対称なので次元は6です。
 二つのLie代数要素をスカラーへ移すため、$\langle X,Y\rangle=-\frac12\operatorname{tr}(XY)$ を用います。$X_{ab}=\eta_{ac}X^c{}_b$、$Y^{ab}=Y^a{}_c\eta^{cb}$ とすれば
 
 $$
-\langle X,Y\rangle=\frac12 X_{ab}Y^{ab}.
+-\frac12\operatorname{tr}(XY)
+=-\frac12 X^a{}_bY^b{}_a
+=\frac12 X_{ab}Y^{ab}.
 $$
+
+最後の等号では $Y_{ab}=-Y_{ba}$ を使っています。実際、$X^a{}_b=\eta^{ac}X_{cb}$、$Y^b{}_a=\eta^{bd}Y_{da}$ を代入すると、$\operatorname{tr}(XY)=-\eta^{ac}\eta^{bd}X_{cb}Y_{ad}=-X_{cb}Y^{cb}$ です。
 
 反対称な下付き成分 $X_{ab}$ のうち $a<b$ の6個を独立に選べます。
 
-$\eta^{aa}=s_a$ とすると右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
+各 $a$ に対して $s_a$ を $\eta$ の第 $a$ 対角成分（この式では $a$ について和を取らない）とすると、$Y^{ab}=s_as_bY_{ab}$ なので右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
 
 従って任意の非零 $X$ について非零成分に対応する $Y$ を選べば値は零でなく、この双線形形式は非退化です。
 
@@ -40,7 +42,7 @@ $\eta^{aa}=s_a$ とすると右辺は $\sum_{a<b}s_as_b X_{ab}Y_{ab}$ です。
 
 トレースの巡回性から同時共役変換で不変です。
 
-形式についても $\langle P\wedge Q\rangle=-\frac12\operatorname{tr}(P\wedge Q)$ と書きます。
+形式についても $\langle P\wedge Q\rangle=-\frac12\operatorname{tr}(P\wedge Q)$ と書きます。接続とは独立に、各座標2形式の係数が $\mathfrak g$ に属する2形式 $B$ を選びます。$B$ と $F$ の外積は4形式なので、上の双線形形式で内部成分を縮約すると積分可能なスカラー値4形式になります。
 
 <a id="def-aqg7-bf-action"></a>
 
@@ -58,7 +60,7 @@ $$
 <!-- definition-example-start: def-aqg7-bf-action -->
 ### 例：独立場を選んで作用を計算する
 
-**定義の確認**：$U=(0,1)^4$ とし、$J=E_{12}-E_{21}$ と置きます。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1の4次行列（添字は0から3）です。空間方向だけの反対称行列なので $J^T\eta+\eta J=0$ です。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
+**定義の確認**：$U=(0,1)^4$ とし、$J=E_{12}-E_{21}$ と置きます。行列単位 $E_{ab}$ は第 $(a,b)$ 成分だけが1の4次行列（添字は0から3）です。$J^T=-J$ で、非零成分が空間方向だけにあるため $\eta J=J\eta=J$ です。従って $J^T\eta+\eta J=-J+J=0$ となり、以下の両形式の係数は指定のLie代数に属します。$J^2=-E_{11}-E_{22}$ より $\langle J,J\rangle=1$ です。
 
 $$
 A=tJ\,dx,\qquad B=J\,dy\wedge dz.
@@ -83,7 +85,7 @@ $$
 D_AK=dK+A\wedge K-(-1)^kK\wedge A
 $$
 
-と書きます。変分 $a=\delta A$ は1形式、$b=\delta B$ は2形式です。どちらも内部にコンパクト台を持つ任意の滑らかなLie代数値形式を選べます。境界に値を残す場合の項も先に求めておきます。
+と書きます。変分 $a=\delta A$ は1形式、$b=\delta B$ は2形式です。ここで $\delta$ は $A+\varepsilon a,B+\varepsilon b$ に沿った $\varepsilon=0$ での微分を表し、外微分 $d$ は時空座標について作用します。どちらも内部にコンパクト台を持つ任意の滑らかなLie代数値形式を選べます。境界に値を残す場合の項も先に求めておきます。
 
 <a id="prop-aqg7-bf-variation"></a>
 
@@ -254,17 +256,18 @@ $$
 <!-- proof-start -->
 ### 証明
 
-座標球の中心を原点とし、添字 $\mu,\nu$ は0から3とします。各 $x\in V$ について線分 $sx$ 上で行列の常微分方程式
+座標球の中心を原点とし、ここでは $x=(x^0,x^1,x^2,x^3)$ を座標ベクトル全体として使います。$A=A_\mu dx^\mu$ と成分表示し、各 $x\in V$ を固定して線分 $sx$ 上で行列の常微分方程式
 
 $$
 \frac{d}{ds}h(s,x)=-x^\mu A_\mu(sx)h(s,x),
 \qquad h(0,x)=I
 $$
 
-を解きます。滑らかな係数の線形常微分方程式なので $0\le s\le1$ で一意な滑らかな解を持ちます。係数がLie代数に属するため
+を解きます。滑らかな係数の線形常微分方程式なので $0\le s\le1$ で一意な滑らかな解を持ちます。$M(s,x)=-x^\mu A_\mu(sx)$ はLie代数に属し、$\partial_s h=Mh$ なので積の微分により
 
 $$
-\frac{d}{ds}(h^T\eta h)=0.
+\frac{d}{ds}(h^T\eta h)
+=h^T(M^T\eta+\eta M)h=0.
 $$
 
 従って $h^T\eta h=\eta$ です。
@@ -273,9 +276,19 @@ $h(0,x)=I$ から連続に変化するので $h$ は $SO^+(1,3)$ に属します
 
 $g(x)=h(1,x)$ と置きます。
 
-一意性から $g(sx)=h(s,x)$ が成り立ちます（左辺を定義する方程式を線分のパラメータで再尺度化すると右辺の方程式になります）。
+固定した $s\in[0,1]$ について、$h(r,sx)$ と $h(rs,x)$ はともに $r$ に関する微分方程式
 
-従って $x^\mu\partial_\mu g(x)=-x^\mu A_\mu(x)g(x)$ です。
+$$
+\frac{dH}{dr}=-s x^\mu A_\mu(rsx)H,\qquad H(0)=I
+$$
+
+を満たします。一意性から $r=1$ で $g(sx)=h(s,x)$ です。ここで $\partial_\mu$ は他の座標を固定した $x^\mu$ による偏微分です。固定した $x$ に対して連鎖律を使うと
+
+$$
+\frac{d}{ds}g(sx)=x^\mu(\partial_\mu g)(sx).
+$$
+
+これを $s=1$ で上の常微分方程式と照合すれば $x^\mu\partial_\mu g(x)=-x^\mu A_\mu(x)g(x)$ です。
 
 $A'=g^{-1}Ag+g^{-1}dg$ とすれば $x^\mu A'_\mu=0$。
 
@@ -296,7 +309,7 @@ $$
 
 となり、$s\to0$ で滑らかさから $s A'_\nu(sx)\to0$。よって $A'_\nu(x)=0$ です。
 
-$C=g^{-1}Bg$ とすると[局所共変外微分のゲージ共変性](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-gauge-covariance)により $dC=0$ です。$C=\frac12 C_{\mu\nu}dx^\mu\wedge dx^\nu$ とし、
+$C=g^{-1}Bg$ とすると[局所共変外微分のゲージ共変性](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-gauge-covariance)により $dC=0$ です。$C=\frac12 C_{\mu\nu}dx^\mu\wedge dx^\nu$ とし（$C_{\mu\nu}=-C_{\nu\mu}$、$1/2$ は順序を入れ替えた二重計数を除く係数）、
 
 $$
 L_\nu(x)=\int_0^1 s x^\mu C_{\mu\nu}(sx)\,ds,\qquad L=L_\nu dx^\nu
@@ -312,7 +325,13 @@ $$
 \end{aligned}
 $$
 
-$dC=0$ の $(\mu,\rho,\nu)$ 成分より括弧内の微分差は $\partial_\mu C_{\rho\nu}$ です。被積分関数は $\frac{d}{ds}(s^2 C_{\rho\nu}(sx))$ に等しく、積分値は $C_{\rho\nu}(x)$ です。従って $dL=C$。$A'=0$ のまま $\lambda=-L$ でシフトすれば $C+d\lambda=0$ を得ます。
+$dC=0$ の $(\mu,\rho,\nu)$ 成分は
+
+$$
+\partial_\mu C_{\rho\nu}-\partial_\rho C_{\mu\nu}+\partial_\nu C_{\mu\rho}=0
+$$
+
+なので括弧内の微分差は $\partial_\mu C_{\rho\nu}$ です。被積分関数は $\frac{d}{ds}(s^2 C_{\rho\nu}(sx))$ に等しく、積分値は $C_{\rho\nu}(x)$ です。従って $dL=C$。$A'=0$ のまま $\lambda=-L$ でシフトすれば $C+d\lambda=0$ を得ます。
 <!-- proof-end -->
 
 ### 境界と大域では何が残るか
@@ -331,7 +350,7 @@ $A=0$、$B=J\,d\theta_1\wedge d\theta_2$ は解であり、周期を $2\pi$ と�
 
 ## 5. 時間と空間に分けて制約を読む
 
-座標を $(t,x^1,x^2,x^3)$ とし、空間添字 $i,j,k$ は1から3とします。$\varepsilon^{123}=1$ の交代記号で
+座標を $(t,x^1,x^2,x^3)$ とし、空間添字 $i,j,k,\ell,m$ は1から3とします。$\varepsilon^{ijk}$ は $\varepsilon^{123}=1$ の完全交代記号、$\partial_t=\partial/\partial t$ と $\partial_i=\partial/\partial x^i$ は他の座標を固定した偏微分です。$[X,Y]=XY-YX$ は行列の交換子、$d^3x$ は正の空間座標体積要素です。以下の空間分解は時間区間と空間領域の積で考えます。
 
 $$
 A=A_0dt+A_i dx^i,\qquad
@@ -348,14 +367,22 @@ S_{\rm BF}=\int dt\,d^3x\left(
 \right).
 $$
 
-ここでは $dt$ を先頭に出す符号が空間2形式をまたぐため正です。空間の境界で変分を零とすれば、トレースの不変性と通常の部分積分 から
+ここでは $dt$ を先頭に出す符号が空間2形式をまたぐため正です。空間領域を $\Sigma$ とし、各時刻で部分積分します。トレースの巡回性から
 
 $$
--\int d^3x\,\langle E^i,D_iA_0\rangle
-=\int d^3x\,\langle D_iE^i,A_0\rangle
+\langle [A_i,E^i],A_0\rangle
++\langle E^i,[A_i,A_0]\rangle=0
 $$
 
-となります。境界値が零でない場合には左辺と右辺の差に空間境界項が残りますが、内部コンパクト台の変分には寄与しません。時間微分を含まない $A_0,B_{0i}$ の独立変分は
+となるため、$\partial_i\langle E^i,A_0\rangle=\langle D_iE^i,A_0\rangle+\langle E^i,D_iA_0\rangle$ です。従って外向き単位法線の成分を $n_i$、座標空間の面積要素を $d\sigma$ とすれば
+
+$$
+-\int_\Sigma d^3x\,\langle E^i,D_iA_0\rangle
+=\int_\Sigma d^3x\,\langle D_iE^i,A_0\rangle
+-\int_{\partial\Sigma}\langle E^i,A_0\rangle n_i\,d\sigma.
+$$
+
+作用の等式から境界項を落とせるのはこの境界積分が零の場合です。場の境界値が非零でも、内部コンパクト台の変分では境界積分の変分が零なので内部方程式には寄与しません。時間微分を含まない $A_0,B_{0i}$ の独立変分は
 
 $$
 G=D_iE^i=0,\qquad C^i=\frac12\varepsilon^{ijk}F_{jk}=0
@@ -370,6 +397,8 @@ D_iC^i=D_1F_{23}+D_2F_{31}+D_3F_{12}=0
 $$
 
 という恒等式が得られます。これは解に限らず成立します。
+
+ここから、背景 $A_i=E^i=0$ の近くで場の一次の変化だけを残す線形化を行います。空間波数は座標空間の実ベクトル $k=(k_1,k_2,k_3)$ で、複素指数関数 $\exp(i k_j x^j)$ の係数ごとに制約を調べます。指数の $i$ は虚数単位です。実の場では互いに反対の波数の係数が複素共役になります。位相空間成分とはここでは時間微分の項 $\langle E^i,\partial_t A_i\rangle$ に現れる三つずつの $A_i,E^i$ の係数を指します。
 
 <a id="prop-aqg7-symbol-count"></a>
 
@@ -391,7 +420,7 @@ $$
 
 非零 $k$ に対し向きを保つ空間の回転で $k=(q,0,0)$、$q=|k|>0$ とできます（ここでの回転は記号の計数のためだけです）。第1式は $e^1=0$、第2式の成分は $(0,-iq a_3,iq a_2)=0$ なので $a_2=a_3=0$。独立な制約は3個で、残るのは $(a_1,e^2,e^3)$ です。
 
-通常のゲージ変換の線形化は $\delta a_j=ik_j\alpha,\ \delta e^j=0$ です。シフトでは $\delta a_j=0$ かつ
+ゲージパラメータのLie代数値0形式を $\alpha$ とします。$g=\exp(\tau\alpha)$ と置き、第3節の[局所接続の変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform)を $\tau=0$ で微分すると背景では $\delta a_j=\partial_j\alpha$、$\delta e^j=0$ です。Fourier成分では $\delta a_j=ik_j\alpha$ となります。[BF作用のシフト対称性](#prop-aqg7-bf-shift)は背景で $\delta B=d\lambda$ を与えるため、$\delta a_j=0$、$\delta B_{\ell m}=\partial_\ell\lambda_m-\partial_m\lambda_\ell$ となります。$E^j$ の定義に代入すると
 
 $$
 \delta e^j=i\varepsilon^{j\ell m}k_\ell\lambda_m.
@@ -401,14 +430,14 @@ $$
 
 $\lambda_1$ は変換に寄与せず、パラメータの重複に対応します。
 
-Lie代数の6成分について独立に同じ計算が成り立つので、36成分から18制約と18同値方向を除いて0です。
+Lie代数の6成分について独立に同じ計算が成り立つので、複素36成分から18制約と18同値方向を除いて複素次元0です。実の場で反対波数を共役に組にしても、残る自由度はありません。
 <!-- proof-end -->
 
 波数零ではこの計数は使えません。また、上の線形化だけから非線形の局所自明性を結論することはできません。非線形の結論には[非制約BF解の局所自明性](#thm-aqg7-local-triviality)を使います。
 
 ## 6. 重力とどこで分かれるか
 
-[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)の $\Lambda=0$ の場合を取り出します。向き適合する[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e^a$ と $\kappa>0$ に対して
+[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)の $\Lambda=0$ の場合を取り出します。向き適合する[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e^a$ と $\kappa>0$ に対して、前講と同じ $\epsilon_{0123}=+1$ の内部完全交代記号（添字を計量で上げ下げしない）を用い
 
 $$
 B_{ab}(e)=\frac1{2\kappa}\epsilon_{cdab}e^c\wedge e^d,\qquad A=\omega
@@ -524,7 +553,7 @@ $D_A\chi=[A,K]=x[J,K]dy$。
 
 接続との外積はどちらも $dy\wedge dy=0$ なので $D_A^2\chi=[J,K]dx\wedge dy$。
 
-A2で $[J,K]=E_{13}-E_{31}\ne0$ を得た。
+[演習 AQG7-A2](#ex-aqg7-a02)で $[J,K]=E_{13}-E_{31}\ne0$ を得た。
 
 $F=J\,dx\wedge dy$ であり、[シフト対称性とパラメータの重複](#prop-aqg7-bf-shift)の証明で得た $D_A^2\chi=F\chi-\chi F$ と一致する。
 
@@ -549,7 +578,7 @@ $dB=0$ かつ $A\wedge B-B\wedge A=J^2(dx\wedge dy\wedge dz-dy\wedge dz\wedge dx
 
 よって $D_AB=0$。
 
-$g$ は空間回転でLorentz群に属する。
+$J^T\eta+\eta J=0$ なので、$g$ の $x$ に関する微分は $dg/dx=-Jg$、従って $d(g^T\eta g)/dx=0$ である。$x=0$ で $g=I$ なので $g^T\eta g=\eta$。恒等行列から連続な曲線でつながるため $g$ はLorentz群の恒等成分に属する。
 
 $dg=-Jg\,dx$、$g^{-1}Jg=J$ なので $A'=J\,dx-J\,dx=0$。
 
@@ -624,7 +653,11 @@ $D_iC^i=\partial_1(-x^1J)+\partial_3(x^3J)=-J+J=0$。
 <!-- solution-start -->
 (1) $\partial_j=ik_j$ を[非零空間波数の計数](#prop-aqg7-symbol-count)に代入する。
 
-$iqe^3=0$、$i(k\times a)=(-iq a_2,iq a_1,0)=0$。
+ここで $i$ は虚数単位。$\varepsilon^{j\ell m}k_\ell a_m$ の三成分を展開すると
+
+$$
+iqe^3=0,\qquad (-iq a_2,iq a_1,0)=0.
+$$
 
 従って $e^3=a_1=a_2=0$ で、残りは $a_3,e^1,e^2$。
 
