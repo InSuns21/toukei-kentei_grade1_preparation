@@ -1,0 +1,24 @@
+id: TOP4D11
+title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D10, TOP4D7]
+official_scope: []
+learning_objectives:
+  - 標準開2ハンドルの境界と芯円板を積座標で説明できる
+  - Casson handle定理の相対的な付着条件と外部定理としての範囲を説明できる
+  - 同相写像から境界付き局所平坦円板と積標構を構成できる
+  - コンパクト exhaustion により Casson handle の端が一つであることを証明できる
+  - 位相的な置換と滑らかな置換および周囲への埋込みの条件を区別できる
+definitions:
+  - { id: TOP4D11-DEF-01, name: "標準開2ハンドル" }
+theorems:
+  - { id: TOP4D11-THM-01, name: "Casson handle定理" }
+  - { id: TOP4D11-COR-01, name: "Casson handleの局所平坦な芯" }
+  - { id: TOP4D11-PROP-01, name: "Casson handleの端は一つ" }
+canonical_examples: [開円板の放射座標, 異なる符号付き塔木の相対同相, 標準模型の環状補集合]
+problem_patterns: [TOP4D11-A1, TOP4D11-A2, TOP4D11-A3, TOP4D11-A4, TOP4D11-B1, TOP4D11-B2, TOP4D11-B3, TOP4D11-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
