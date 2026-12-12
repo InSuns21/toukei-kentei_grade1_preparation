@@ -6,7 +6,7 @@
 
 ## 1. 四本の1形式で計量を作る
 
-光速を $c=1$ とします。$M$ は滑らかな四次元多様体、$U$ はその座標近傍です。座標を $x^\mu$、接空間の座標基底を $\partial_\mu$ とします。$a,b$ は内部の測定軸の番号、$\mu,\nu$ は座標添字で、ともに $0,1,2,3$ を走ります。上下に反復する添字は総和を表します。内部空間 $\mathbb R^4$ の固定された内積行列を $\eta=\operatorname{diag}(-1,1,1,1)$ とします。
+光速を $c=1$ とします。$M$ は滑らかな四次元多様体、$U$ はその座標近傍です。座標を $x^\mu$、[接空間の座標基底](../../../幾何系/GEO/GEO2/index.md#def-geo2-coordinate-basis)を $\partial_\mu=\partial/\partial x^\mu$ とします。座標1形式 $dx^\mu$ は [実数値関数の微分](../../../幾何系/GEO/GEO2/index.md#def-geo2-function-differential)であり、$dx^\mu(\partial_\nu)=\delta^\mu_\nu$（同じ添字なら1、異なれば0）です。$a,b$ は内部の測定軸の番号、$\mu,\nu$ は座標添字で、ともに $0,1,2,3$ を走ります。上下に反復する添字は総和を表します。内部空間 $\mathbb R^4$ の固定された [Lorentz内積](../../../幾何系/LORG/LORG1/index.md#def-lorg1-lorentz-inner-product)の行列を $\eta=\operatorname{diag}(-1,1,1,1)$ とします。$\operatorname{diag}$ は指定した成分を対角に並べる記号です。
 
 既習の[微分形式](../../../幾何系/GEO/GEO7/index.md#def-geo7-differential-form)のうち1形式を使い、各点でベクトル $v$ を入力して四つの実数を返す線形写像を作りましょう。成分は $e^a(v)$ という四本の1形式です。これらが接空間の全情報を保持するには、四つの値が分かれば元のベクトルが一意に戻る必要があります。
 
@@ -24,7 +24,13 @@ $$
 > を与えるとき、これらを非退化四脚場（ここでは余枠としての四脚場）という。座標表示を $e^a=e^a{}_\mu dx^\mu$ とし、行列を $E=(e^a{}_\mu)$ とする。
 <!-- formal-statement-end -->
 
-行列 $E$ の行は内部添字、列は座標添字です。$v=v^\mu\partial_\mu$ なら $e^a(v)=e^a{}_\mu v^\mu$ です。従って定義の線形同型条件は $\det E\ne0$ と同値です。逆行列 $F=E^{-1}$ の成分を $e_a{}^\mu$ と書き、逆四脚を $e_a=e_a{}^\mu\partial_\mu$ とします。
+行列 $E$ の行は内部添字、列は座標添字です。座標基底で評価すれば $e^a{}_\mu=e^a(\partial_\mu)$ であり、$v=v^\mu\partial_\mu$ に対して
+
+$$
+e^a(v)=e^a{}_\mu dx^\mu(v)=e^a{}_\mu v^\mu .
+$$
+
+従って $e_p$ は二つの4次元空間の間で行列 $E$ により表されます。定義の線形同型条件は、任意の内部成分列 $u$ に対して $Ev=u$ が唯一の座標成分列 $v$ を持つこと、すなわち $\det E\ne0$ と同値です。逆行列 $F=E^{-1}$ は行が座標添字、列が内部添字です。その成分を $e_a{}^\mu=F^\mu{}_a$ と書き、逆四脚を $e_a=e_a{}^\mu\partial_\mu$ とします。
 
 $$
 e^a(e_b)=e^a{}_\mu e_b{}^\mu=\delta^a_b,\qquad
@@ -38,6 +44,8 @@ $U=\{(t,x,y,z):x>0\}$ 上で $e^0=x\,dt,\ e^1=dx,\ e^2=dy,\ e^3=dz$ とします
 
 **定義の確認**：$U$ の全点で係数が滑らかであり、$\det E=x>0$ だから非退化性も満たします。
 <!-- definition-example-end -->
+
+四脚の値を使って、二つの接ベクトルの内積を測ります。[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)としての積 $e^a\otimes e^b$ は、$(v,w)$ に対して $e^a(v)e^b(w)$ を返します。以下の $g$ は [Lorentz計量](../../../幾何系/LORG/LORG2/index.md#def-lorg2-lorentz-metric)、つまり滑らかで対称・非退化、負方向1本・正方向3本の計量になります。座標表示を $G=(g_{\mu\nu})$、その逆行列を $(g^{\mu\nu})=G^{-1}$ と書きます。$dt^2$ は $dt\otimes dt$、交差項 $2\,dt\,dx$ は $dt\otimes dx+dx\otimes dt$ の略記とします。
 
 <a id="prop-aqg4-metric"></a>
 
@@ -66,7 +74,15 @@ $e$ は各接空間と内部空間の線形同型なので、内部の内積を�
 <!-- proof-start -->
 ### 証明
 
-任意の $v,w\in T_pM$ に対し $g(v,w)=e(v)^{\mathsf T}\eta e(w)$ は対称双線形です。$g(v,w)=0$ がすべての $w$ に対して成立すれば、$e$ の全射性から $e(v)^{\mathsf T}\eta u=0$ が任意の $u\in\mathbb R^4$ に対して成立します。$\eta$ は可逆なので $e(v)=0$、単射性から $v=0$ です。逆四脚を代入すれば
+任意の $v,w\in T_pM$ に対し $g(v,w)=e(v)^{\mathsf T}\eta e(w)$ は対称双線形です。ここで上付きの $\mathsf T$ は転置を表します。[双線形形式の行列表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い座標基底を代入すると、
+
+$$
+g_{\mu\nu}=g(\partial_\mu,\partial_\nu)
+=\eta_{ab}e^a{}_\mu e^b{}_\nu,\qquad
+G=E^{\mathsf T}\eta E.
+$$
+
+[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)を確認します。$g(v,w)=0$ がすべての $w$ に対して成立すれば、$e$ の全射性から $e(v)^{\mathsf T}\eta u=0$ が任意の $u\in\mathbb R^4$ に対して成立します。$\eta$ は可逆なので $e(v)=0$、単射性から $v=0$ です。逆四脚を代入すれば
 
 $$
 g(e_a,e_b)=\eta_{cd}\delta^c_a\delta^d_b=\eta_{ab}.
@@ -131,7 +147,22 @@ Z_3=W_3-g(W_3,q_1)q_1-g(W_3,q_2)q_2,\quad
 q_3=\frac{Z_3}{\sqrt{g(Z_3,Z_3)}} .
 $$
 
-$W_i$ の一次独立性から $Z_2,Z_3$ は非零です。正定値性から各分母は正であり、各式は滑らかです。内積を取ると $g(q_1,Z_2)=g(q_2,Z_3)=g(q_1,Z_3)=0$ で、規格化後は各空間軸の二乗が1です。こうして $g(q_a,q_b)=\eta_{ab}$ を得ます。
+$W_i$ の一次独立性から $Z_2,Z_3$ は非零です。正定値性から各分母は正であり、各式は滑らかです。内積を取ると $q_1,q_2$ は規格化されているので、
+
+$$
+g(q_1,Z_2)=g(q_1,W_2)-g(W_2,q_1)=0.
+$$
+
+これから $g(q_1,q_2)=0$ も従います。$Z_3$ の内積ではこの直交性を使い、
+
+$$
+\begin{aligned}
+g(q_1,Z_3)&=g(q_1,W_3)-g(W_3,q_1)=0,\\
+g(q_2,Z_3)&=g(q_2,W_3)-g(W_3,q_2)=0
+\end{aligned}
+$$
+
+となります。規格化後は各空間軸の二乗が1です。こうして $g(q_a,q_b)=\eta_{ab}$ を得ます。
 
 $q_a$ の係数行列の逆を $E$ として $e^a(q_b)=\delta^a_b$ となる1形式を作ります。逆行列の成分は余因子を非零の行列式で割ったものなので滑らかです。任意の $v,w$ を $v=e^a(v)q_a,\ w=e^b(w)q_b$ と展開すると
 
@@ -146,7 +177,15 @@ $p$ で選んだ向きと時間向きは連続な非退化枠のもとで近傍�
 
 ## 3. 計量を変えずに測定軸を変える
 
-同じ計量に対して、時計・物差しの組の選択は一意ではありません。例えば内部の時間・空間成分をLorentzブーストで混ぜても内積は保たれます。ここで点は動かさず、各点の内部成分だけを変えることにします。
+同じ計量に対して、時計・物差しの組の選択は一意ではありません。ここで点は動かさず、各点の内部成分だけを変えることにします。実4次正方行列 $\Lambda$ による成分の取り替え $u\mapsto\Lambda u$ が内積を保つとは、任意の内部ベクトル $u,v$ に対し
+
+$$
+(\Lambda u)^{\mathsf T}\eta(\Lambda v)
+=u^{\mathsf T}(\Lambda^{\mathsf T}\eta\Lambda)v
+=u^{\mathsf T}\eta v
+$$
+
+となることです。標準基底の全ての組を $u,v$ に代入すれば、これは次の行列条件と同値です。行列式を取ると $(\det\Lambda)^2=1$ なので逆行列も存在します。こうした行列の集合は積と逆元で閉じ、恒等行列を含む群です。内部空間の未来を第0成分が正の時間的方向と選ぶと、$\det\Lambda=1$ が向き、$\Lambda^0{}_0>0$ が時間向きを保つ条件になります。時間軸と空間軸を混ぜる変換の例をブーストと呼びます。
 
 <a id="def-aqg4-local-lorentz"></a>
 
@@ -230,7 +269,7 @@ $\Lambda^{\mathsf T}\eta\Lambda=\eta$ の行列式を取ると $(\det\Lambda)^2=
 
 向きが同じなら $\det\widetilde E/\det E>0$ なので $\det\Lambda=1$。
 
-逆四脚の時間軸は $\widetilde e_0=e_a(\Lambda^{-1})^a{}_0$。両時間軸が未来向きなら、直交性と逆行列の式により
+逆四脚の時間軸は $\widetilde e_0=e_a(\Lambda^{-1})^a{}_0$。両時間軸は時間的単位ベクトルです。[時間的基準ベクトルによる向きの判定](../../../幾何系/LORG/LORG2/index.md#lem-lorg2-timelike-sign)により両者が未来向きなら内積は負です。直交性と逆行列の式により
 
 $$
 0>g(e_0,\widetilde e_0)=-(\Lambda^{-1})^0{}_0=-\Lambda^0{}_0.
@@ -254,9 +293,9 @@ e^0\wedge e^1\wedge e^2\wedge e^3
 =(\det E)\,dx^0\wedge dx^1\wedge dx^2\wedge dx^3 .
 $$
 
-これは重複する座標1形式の外積が零となり、残る項が置換の符号を伴う行列式の展開だからです。[四脚場による計量復元](#prop-aqg4-metric) から $\sqrt{|\det G|}=|\det E|$。正の向きの四脚なら外積は計量の体積形式と一致します。$\det\Lambda=-1$ の変換は計量を保っても外積の符号を反転します。時間反転 $\operatorname{diag}(-1,-1,1,1)$ は行列式が正でも時間向きを反転するため、二つの条件は別々に必要です。
+これは [1次形式の外積の行列式表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-wedge-determinant-formula)を4本の座標基底に適用した結果です。重複する座標1形式の外積が零となり、残る項が置換の符号を伴う行列式の展開になります。[四脚場による計量復元](#prop-aqg4-metric) から $\sqrt{|\det G|}=|\det E|$。正の向きの四脚なら外積は計量の体積形式と一致します。$\det\Lambda=-1$ の変換は計量を保っても外積の符号を反転します。時間軸と第1空間軸を同時に反転する $\operatorname{diag}(-1,-1,1,1)$ は行列式が正でも時間向きを反転するため、二つの条件は別々に必要です。
 
-四脚の16成分と対称な計量の10成分の差を調べます。恒等変換からの微小な変化を $\Lambda(s)=I+sA+o(s)$ と書き、$s=0$ でLorentz条件を微分します。
+四脚の16成分と対称な計量の10成分の差を調べます。時空の点を固定し、実パラメータ $s$ で変わる行列の曲線を考えます。$I$ は4次恒等行列です。恒等変換からの微小な変化を $\Lambda(s)=I+sA+o(s)$ と書きます。$o(s)$ は各成分を $s$ で割ると $s\to0$ で零に近づく剰余です。$A=\Lambda'(0)=\left.d\Lambda/ds\right|_{s=0}$ は行列の各成分の $s$ による微分で、時空座標での偏微分ではありません。$s=0$ でLorentz条件を微分します。
 
 <a id="prop-aqg4-infinitesimal"></a>
 
@@ -287,7 +326,16 @@ $$
 
 $\eta$ は対称かつ可逆なので $H=\eta A$ とおけば条件は $H^{\mathsf T}+H=0$ です。対角成分4個は零、対角より上の $4\cdot3/2=6$ 個は任意、下の成分はその負で決まります。従って六次元です。
 
-逆に $A$ が条件を満たすとき $\Lambda(s)=\exp(sA)$ と置きます。行列指数関数の級数 $\sum_{n\ge0}s^nA^n/n!$ は任意の有限区間で微分でき、$\Lambda'=A\Lambda$、$\Lambda(0)=I$ を満たします。ゆえに
+逆に $A$ が条件を満たすとき $\Lambda(s)=\exp(sA)$ と置きます。ここで行列指数関数は $\sum_{n\ge0}s^nA^n/n!$ で定め、$A^0=I$ とします。任意の $R>0$ について $|s|\le R$ では、行列の作用素ノルムを使うと各項のノルムは $R^n\|A\|^n/n!$ 以下、微分した項のノルムは $nR^{n-1}\|A\|^n/n!$ 以下です。両方の数値級数が収束するため、元の級数と微分級数は一様収束し、成分ごとに項別微分できます。
+
+$$
+\frac{d\Lambda}{ds}
+=\sum_{n\ge1}\frac{s^{n-1}A^n}{(n-1)!}
+=A\sum_{m\ge0}\frac{s^mA^m}{m!}
+=A\Lambda(s).
+$$
+
+$\Lambda(0)=I$ も級数の定数項から分かります。ゆえに
 
 $$
 \frac{d}{ds}(\Lambda^{\mathsf T}\eta\Lambda)
@@ -297,7 +345,7 @@ $$
 初期値から積は常に $\eta$。行列式は連続で値が $\pm1$ に限られ、$s=0$ で1なので常に1です。また第0列の内積が $-1$ だから $(\Lambda^0{}_0)^2=1+\sum_{i=1}^3(\Lambda^i{}_0)^2\ge1$。連続性と初期値1から $\Lambda^0{}_0>0$ です。微分の初期値は $A$ なので逆方向も成立します。
 <!-- proof-end -->
 
-$A$ の時間・空間混合成分は $A^0{}_i=A^i{}_0$ の三個、空間内の成分は $A^i{}_j=-A^j{}_i$ の三個です。これは三方向のブーストと三方向の回転に対応します。16−6=10は点ごとの計量の成分数に一致しますが、重力の運動方程式を課した後の伝播自由度の数ではありません。
+$H=\eta A$ では第0行だけ符号が反転します。従って $H^{\mathsf T}=-H$ から、$A^0{}_0=0$、時間・空間混合成分は $A^0{}_i=A^i{}_0$（$i=1,2,3$）、空間内の成分は $A^i{}_j=-A^j{}_i$（$i,j=1,2,3$）となり、それぞれ独立成分は三個です。これは三方向のブーストと三方向の回転に対応します。16−6=10は点ごとの計量の成分数に一致しますが、重力の運動方程式を課した後の伝播自由度の数ではありません。
 
 ## 5. 近傍の貼り合わせと次講への問い
 
@@ -327,7 +375,7 @@ $$
 
 と対応します。
 
-ところが $\Lambda$ が位置依存なら、[外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数0の関数と1形式に適用すると
+ところが $\Lambda$ が位置依存なら、各成分の [外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)を $d\Lambda^a{}_b=(\partial_\mu\Lambda^a{}_b)dx^\mu$ と書きます。$d$ は時空座標についての微分であり、前節の曲線のパラメータ $s$ による微分とは区別します。[外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数0の関数と1形式に適用すると
 
 $$
 d\widetilde e^a
@@ -365,12 +413,12 @@ $$
 
 - Level: A
 
-$E=\operatorname{diag}(1,x,1,1)$ を $\mathbb R^4$ 全体に置く。どこで非退化でなくなるか。そこで計量の核を求めよ。
+$E=\operatorname{diag}(1,x,1,1)$ を $\mathbb R^4$ 全体に置く。どこで非退化でなくなるか。そこで双線形形式 $G=E^{\mathsf T}\eta E$ の核を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
-$\det E=x$ なので $x=0$ でのみ非退化条件を失う。$G=E^{\mathsf T}\eta E=\operatorname{diag}(-1,x^2,1,1)$。$x=0$ で $Gv=(-v^0,0,v^2,v^3)^{\mathsf T}$ が零となる条件は $v^0=v^2=v^3=0$。従って核は $\mathbb R\partial_x$ であり、逆計量は存在しない。
+[非退化四脚場](#def-aqg4-tetrad)の条件は $\det E=x$ が非零であることなので、$x=0$ でのみ非退化条件を失う。$G=E^{\mathsf T}\eta E=\operatorname{diag}(-1,x^2,1,1)$。$x=0$ で $Gv=(-v^0,0,v^2,v^3)^{\mathsf T}$ が零となる条件は $v^0=v^2=v^3=0$。従って核は $\mathbb R\partial_x$ であり、逆計量は存在しない。
 <!-- solution-end -->
 
 <a id="ex-aqg4-a03"></a>
@@ -441,7 +489,7 @@ $$
 
 - Level: B
 
-$A$ を時間・空間のブロックで $A=\begin{pmatrix}a&b^{\mathsf T}\\c&D\end{pmatrix}$ と書く。微小Lorentz条件から $a,b,c,D$ の条件を導け。
+実数 $a$、3次元実列ベクトル $b,c$、実3次正方行列 $D$ を用いて $A=\begin{pmatrix}a&b^{\mathsf T}\\c&D\end{pmatrix}$ と書く。微小Lorentz条件から $a,b,c,D$ の条件を導け。ここで $c$ は光速ではなく列ベクトルの名前である。
 
 <!-- solution-start -->
 **詳細解答**
@@ -525,7 +573,7 @@ $$
 
 - Level: C
 
-Minkowski余枠 $(dt,dx,dy,dz)$ に $\chi(x)=kx$（$k\ne0$）の第1空間方向ブーストを施す。
+Minkowski余枠 $(dt,dx,dy,dz)$ に $\chi(x)=kx$（$k\in\mathbb R\setminus\{0\}$ は定数）の第1空間方向ブーストを施す。
 
 1. 計量が不変であることを示せ。
 2. 逆四脚の時間・第1空間軸を求めよ。
@@ -548,7 +596,25 @@ $$
 
 例えば $\widetilde e^0(\widetilde e_0)=C^2-S^2=1$、$\widetilde e^1(\widetilde e_0)=SC-CS=0$。他の二軸は不変である。
 
-(3) [外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を使う。$dC=kSdx,\ dS=kCdx$。座標1形式の外微分は零で、$dx\wedge dx=0$ なので
+(3) [外微分の次数付きLeibniz則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を使う。$C,S$ は $x$ だけに依存するので、連鎖律から
+
+$$
+dC=\frac{d}{dx}\cosh(kx)\,dx=kS\,dx,\qquad
+dS=\frac{d}{dx}\sinh(kx)\,dx=kC\,dx.
+$$
+
+[外微分の二乗は0](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)により $d(dt)=d(dx)=0$ である。外積の交代性から $dx\wedge dx=0$ となるので、積の微分を各項に適用すると
+
+$$
+\begin{aligned}
+d(Cdt+Sdx)&=dC\wedge dt+dS\wedge dx\\
+&=kS\,dx\wedge dt+kC\,dx\wedge dx,\\
+d(Sdt+Cdx)&=dS\wedge dt+dC\wedge dx\\
+&=kC\,dx\wedge dt+kS\,dx\wedge dx
+\end{aligned}
+$$
+
+を得る。従って
 
 $$
 d\widetilde e^0=kS\,dx\wedge dt,\qquad
