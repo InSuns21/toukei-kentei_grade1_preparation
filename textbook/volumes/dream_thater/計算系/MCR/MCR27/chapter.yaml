@@ -1,0 +1,24 @@
+id: MCR27
+title: "KEM・DEMとハイブリッド暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR26, MCR18, MCR4]
+official_scope: []
+learning_objectives:
+  - 鍵カプセル化機構の構文・完全正当性・比較実験を区別できる
+  - KEMとAEADの鍵空間・形式・拒否の契約を確認し合成の正当性を示せる
+  - 挑戦前後および同一カプセルの問い合わせを区別して合成の安全性帰着を構成できる
+  - 一意符号化・完全性の欠落による反例と具体的安全性の上界を導出できる
+definitions:
+  - { id: MCR27-DEF-01, name: "鍵カプセル化機構" }
+  - { id: MCR27-DEF-02, name: "KEMのIND-CCA安全性" }
+  - { id: MCR27-DEF-03, name: "KEM・DEMハイブリッド暗号" }
+theorems:
+  - { id: MCR27-THM-01, name: "ハイブリッド暗号の完全正当性" }
+  - { id: MCR27-THM-02, name: "KEMとAEADの合成安全性" }
+canonical_examples: [玩具KEMの正当性と識別, 玩具ハイブリッド暗号と拒否, 三実験の帰着, 非一意符号化と完全性欠落]
+problem_patterns: [MCR27-A01, MCR27-A02, MCR27-A03, MCR27-A04, MCR27-B01, MCR27-B02, MCR27-B03, MCR27-B04, MCR27-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
