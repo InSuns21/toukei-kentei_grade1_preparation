@@ -1,7 +1,7 @@
 chapter: MCR21
 scope: dream-theater
 coverage: complete
-prerequisites: [NT1, NT2, NT8, CPLX1]
+prerequisites: [NT1, NT2, NT8, CPLX1, F0-00P2A, F0-00P3]
 forward_references: []
 concepts:
   - id: cryptography.binary-modular-exponentiation
@@ -39,4 +39,4 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（反復素数候補生成の停止と誤り）"]
-    requires: [cryptography.miller-rabin-prime-completeness, cryptography.miller-rabin-composite-bound]
+    requires: [cryptography.miller-rabin-prime-completeness, cryptography.miller-rabin-composite-bound, prob.expectation]

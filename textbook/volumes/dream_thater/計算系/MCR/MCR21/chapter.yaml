@@ -2,7 +2,7 @@ id: MCR21
 title: "数論アルゴリズムと素数生成"
 volume: foundations
 status: supplementary
-prerequisites: [NT1, NT2, NT8, CPLX1]
+prerequisites: [NT1, NT2, NT8, CPLX1, F0-00P2A, F0-00P3]
 official_scope: []
 learning_objectives:
   - 入力ビット長に対する剰余累乗の正当性と費用を説明できる
