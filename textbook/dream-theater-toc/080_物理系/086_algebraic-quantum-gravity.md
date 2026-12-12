@@ -12,3 +12,4 @@
 9. [AQG9 光的超曲面の退化計量](textbook/volumes/dream_thater/物理系/AQG/AQG9/index.md)
 10. [AQG10 膨張・せん断と重力時計](textbook/volumes/dream_thater/物理系/AQG/AQG10/index.md)
 11. [AQG11 二重光的座標と自由初期データ](textbook/volumes/dream_thater/物理系/AQG/AQG11/index.md)
+12. [AQG12 光的制約方程式 I](textbook/volumes/dream_thater/物理系/AQG/AQG12/index.md)
