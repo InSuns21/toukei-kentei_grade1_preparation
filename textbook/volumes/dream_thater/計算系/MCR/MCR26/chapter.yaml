@@ -1,0 +1,24 @@
+id: MCR26
+title: "ElGamal公開鍵暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR24, MCR25, MCR4]
+official_scope: []
+learning_objectives:
+  - 群上のElGamal暗号の鍵生成・暗号化・復号を計算し正当性を証明できる
+  - DDHの二世界から公開鍵IND-CPAの帰着を構成できる
+  - 乱数再利用・指数0・群メッセージの条件を評価できる
+  - 再ランダム化の正当性と条件付き分布を導出できる
+definitions:
+  - { id: MCR26-DEF-01, name: "ElGamal公開鍵暗号" }
+theorems:
+  - { id: MCR26-THM-01, name: "ElGamal暗号の正当性" }
+  - { id: MCR26-THM-02, name: "DDH仮定からElGamalのIND-CPA安全性" }
+  - { id: MCR26-THM-03, name: "ElGamal暗号の再ランダム化" }
+  - { id: MCR26-THM-04, name: "ElGamal暗号の乱数再利用時の平文比" }
+canonical_examples: [素数位数部分群での暗号化と復号, 独立一様マスク, 暗号文の再ランダム化, 乱数再利用]
+problem_patterns: [MCR26-A01, MCR26-A02, MCR26-A03, MCR26-A04, MCR26-B01, MCR26-B02, MCR26-B03, MCR26-B04, MCR26-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
