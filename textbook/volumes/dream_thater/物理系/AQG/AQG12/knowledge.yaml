@@ -1,0 +1,23 @@
+chapter: AQG12
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG8, AQG11]
+concepts:
+  - id: aqg.null-radius-integral-ivp
+    name: 光的面積制約の積分初期値解
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（光的面積制約の積分初期値解）]
+    requires: [aqg.null-area-radius-evolution, aqg.double-null-shape-matching, aqg.plebanski-palatini-equivalence]
+  - id: aqg.null-radius-focusing-bound
+    name: 光的面積制約の正値区間と集束評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的面積制約の正値区間と集束評価）]
+    requires: [aqg.null-radius-integral-ivp]
+  - id: aqg.null-radius-positive-interval
+    name: 光的面積制約の短区間正値保証
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的面積制約の短区間正値保証）]
+    requires: [aqg.null-radius-integral-ivp, aqg.null-radius-focusing-bound]

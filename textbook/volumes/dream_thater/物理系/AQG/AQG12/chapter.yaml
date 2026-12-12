@@ -1,0 +1,25 @@
+id: AQG12
+title: "光的制約方程式 I"
+volume: foundations
+status: supplementary
+prerequisites: [AQG8, AQG11]
+official_scope: []
+learning_objectives:
+  - 真空方程式の光的縮約から面積制約を取り出す
+  - 積分初期値解を構成し存在と一意性を示す
+  - 正値区間と集束評価を計算する
+  - 二方向の面積を復元し規格化変更と適用限界を説明する
+definitions: []
+theorems:
+  - { id: AQG12-THM-01, name: 光的面積制約の積分初期値解 }
+  - { id: AQG12-PROP-01, name: 光的面積制約の正値区間と集束評価 }
+  - { id: AQG12-PROP-02, name: 光的面積制約の短区間正値保証 }
+canonical_examples:
+  - 対角形状計量の制約係数
+  - 定係数の面積制約
+  - 二方向の面積復元
+problem_patterns: [AQG12-SHAPE, AQG12-INITIAL, AQG12-INTEGRAL, AQG12-RICCI, AQG12-FOCUS, AQG12-ERROR, AQG12-POSITIVE, AQG12-PARAMETER, AQG12-CORNER]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 2 }
