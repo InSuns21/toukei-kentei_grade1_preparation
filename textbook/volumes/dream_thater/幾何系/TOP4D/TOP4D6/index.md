@@ -132,7 +132,7 @@ $$
 L=\begin{pmatrix}2&1\\1&2\end{pmatrix}.
 $$
 
-[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) により、余芯の境界の類を $u=[\partial C_1],v=[\partial C_2]$ とすると、$L$ の各列が余核の関係式を与えます。関係式は
+[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) により、余芯の境界の類を $u=[\partial C_1],v=[\partial C_2]$ とすると、$L$ の各列が余核の関係式を与えます。関係式は
 
 $$
 2u+v=0,\qquad u+2v=0.
@@ -317,7 +317,7 @@ $$
 \end{gathered}
 $$
 
-最後の等式は、$z_i$ が整数類の還元であり、整数の交叉数を2で還元してもcup積・基本類による評価と可換であることによります。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) の二重化による定義から、その整数交叉数は $L_{ii}=n_i$ です。
+最後の等式は、$z_i$ が整数類の還元であり、整数の交叉数を2で還元してもcup積・基本類による評価と可換であることによります。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) は二重化での整数交叉数を与えるため、その値は $L_{ii}=n_i$ です。
 
 [コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) を $W$ に適用すると $H_1(W)=0$ のため
 
@@ -397,7 +397,7 @@ $$
 二成分の絡み数が1で、両標構が1である。境界の第1・第2ホモロジー群を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [標構付き絡み目の絡み行列](../TOP4D4/index.md#def-top4d4-linking-matrix) から $L$ の全成分は1である。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) により余芯の境界の類を $u,v$ と置くと、列の関係はどちらも同じである。
+**詳細解答。** [標構付き絡み目の絡み行列](../TOP4D4/index.md#def-top4d4-linking-matrix) から $L$ の全成分は1である。[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) により余芯の境界の類を $u,v$ と置くと、列の関係はどちらも同じである。
 
 $$
 u+v=0.
@@ -510,7 +510,7 @@ L'=\begin{pmatrix}1&1\\0&1\end{pmatrix}
 =\begin{pmatrix}4&1\\1&0\end{pmatrix}.
 $$
 
-$L$ の関係式は $2u+v=0,\ u=0$ なので $v=0$。$L'$ の関係式は $4u'+v'=0,\ u'=0$ なので $v'=0$。[境界のホモロジー群の定理](#thm-top4d6-boundary-cokernel) の余核表示に従い、双方の余核は零である。また
+$L$ の関係式は $2u+v=0,\ u=0$ なので $v=0$。$L'$ の関係式は $4u'+v'=0,\ u'=0$ なので $v'=0$。[絡み行列による境界の第1ホモロジー群](#thm-top4d6-boundary-cokernel) の余核表示に従い、双方の余核は零である。また
 
 $$
 P^{-1}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}
