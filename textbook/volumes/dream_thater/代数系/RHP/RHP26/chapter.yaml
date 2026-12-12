@@ -1,0 +1,27 @@
+id: "RHP26"
+title: "階数4の例外的Galois表現"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP24, RHP25]
+official_scope: []
+learning_objectives:
+  - 相似因子を固定した階数4の一次変形の係数を計算する
+  - 成分鎖による保型性の伝播に必要な仮定を説明する
+  - 正則半単純元の跡の検出機構と随伴剛性の適用条件を区別する
+  - 例外の合同条件から跡分離の数値評価を導く
+  - 根の同時共役と整数積を計算して条件付きの付値評価につなげる
+  - 旧稿の未照合の証明責務を階数2の結果で代用しない
+definitions:
+  - { id: RHP26-DEF-01, name: "階数4の相似因子つきGalois表現" }
+theorems:
+  - { id: RHP26-PROP-01, name: "交代形式に関する随伴射影" }
+  - { id: RHP26-PROP-02, name: "成分鎖による保型性の伝播" }
+  - { id: RHP26-PROP-03, name: "正則半単純元による跡の検出" }
+  - { id: RHP26-PROP-04, name: "階数4の跡分離に用いる数値評価" }
+  - { id: RHP26-PROP-05, name: "三つの根の同時共役の軌道と整数積" }
+canonical_examples: ["円分指標の対角表現", "二成分の交差の反例", "固有空間射影の跡", "円分根の同時共役"]
+problem_patterns: [RHP26-A1, RHP26-A2, RHP26-A3, RHP26-A4, RHP26-A5, RHP26-B1, RHP26-B2, RHP26-B3, RHP26-B4, RHP26-C1]
+exercise_counts: { level_a: 5, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
