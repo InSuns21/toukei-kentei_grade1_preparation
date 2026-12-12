@@ -8,7 +8,9 @@
 
 四次元の正向き座標領域 $U$ を取り、内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$ とします。
 
-内部添字 $a,b$ は0から3を走り、$A$ は前講と同じLorentz Lie代数値1形式です。
+座標を $(t,x,y,z)$ とし、内部添字 $a,b,c,d$ は0から3を走ります。$\eta^{ab}$ は逆計量の成分です。縮約する内部添字は全範囲の和を表します（添字対の番号による和とは区別します）。
+
+[四次元Lorentz型BF作用](../AQG7/index.md#def-aqg7-bf-action)と同じLorentz Lie代数値1形式 $A$ と2形式 $B$ を使います。各座標形式の行列係数 $X$ が $X^T\eta+\eta X=0$ を満たすという意味で、$T$ は転置です。左から $\eta$ を掛けた行列 $\eta X$ が反対称になることと同値です。
 
 曲率は[曲率の局所構造方程式](../../../幾何系/GBG/GBG10/index.md#thm-gbg10-local-formula)で $F=dA+A\wedge A$ とし、$F^{ab}=F^a{}_c\eta^{cb}$ と書きます。
 
@@ -16,22 +18,29 @@ $B_{ab}=\eta_{ac}B^c{}_b=-B_{ba}$ は実2形式です。
 
 添字対の順番を $(01,02,03,23,31,12)$ と固定し、その番号を $I=1,\ldots,6$ とします。例えば $B_5=B_{31}$ であって $B_{13}$ ではありません。$F^I$ も同じ順番で上付き添字の曲率成分を表します。前講の内積規約では $\langle B\wedge F\rangle=\sum_I B_I\wedge F^I$ です。
 
-正の座標体積形式を $\Omega=dt\wedge dx\wedge dy\wedge dz$ とします。2形式同士は交換しても符号が変わらないので、外積を係数行列に並べると対称になります。
+正の座標体積形式を $\Omega=dt\wedge dx\wedge dy\wedge dz$ とします。一点の余接空間はその点のベクトルに作用する1形式の空間です。[外冪の標準基底と次元](../../../基礎科目/LA/LA3E/index.md#thm-la3e-exterior-basis-dimension)により、四次元では2形式の空間は6次元、4形式の空間は1次元です。従って各外積は $\Omega$ の実数倍として一意に表せます。[微分形式の外積の基本則](../../../幾何系/GEO/GEO7/index.md#prop-geo7-wedge-laws)の交換符号 $(-1)^{2\cdot2}=1$ により、その係数行列は対称になります。
 
 $$
 B_I\wedge B_J=M_{IJ}\Omega,\qquad
 H=\begin{pmatrix}0&I_3\\I_3&0\end{pmatrix}.
 $$
 
-$H$ は内部計量ではなく、互いに補集合である添字対を記録する6次行列です。
+$I_n$ は $n$ 次単位行列です。$H$ は内部計量ではなく、互いに補集合である添字対を記録する6次行列です。相補対とは四つの内部添字を重複なく二組に分けた対です。
 
 実際、標準四脚 $e=(dt,dx,dy,dz)$ で $B_{ab}=e^a\wedge e^b$ と置くと、$B_{01}\wedge B_{23}=\Omega$、$B_{02}\wedge B_{31}=\Omega$、$B_{03}\wedge B_{12}=\Omega$ となります。
 
 これら以外は添字が重複するため零です。
 
-任意の四脚でも同じ表が成り立ち、右辺の体積形式だけが変わります。
+任意の[非退化四脚](../AQG4/index.md#def-aqg4-tetrad)でも同じ表が成り立ちます。各点で四本の1形式が基底なので、座標1形式を四脚に置き換えると右辺は $e^0\wedge e^1\wedge e^2\wedge e^3$ となります。
 
-ここで $W=\frac16\sum_{I,J}H_{IJ} B_I\wedge B_J$ と置きます。これは三つの相補対の外積の平均です。
+ここで $W$ を三つの相補対の外積の平均とします。逆順の項も同じ値なので、次のように書けます。
+
+$$
+W=\frac16\sum_{I,J}H_{IJ} B_I\wedge B_J
+=\frac13(B_1\wedge B_4+B_2\wedge B_5+B_3\wedge B_6).
+$$
+
+四脚から得た外積表と同じ形を要求する条件を単純性制約と呼びます。$W=w_\Omega\Omega$ と書くと、4形式の係数の一意性により制約は $M=w_\Omega H$ と同値であり、非退化条件は $w_\Omega\ne0$ です。これは個々の2形式の非退化性ではなく、六つの外積全体に対する条件です。
 
 <a id="def-aqg8-simplicity"></a>
 
@@ -74,7 +83,7 @@ $B_{ab}=2e^a\wedge e^b$、$e=(dt,dx,dy,dz)$ とします。
 
 ## 2. 非退化解はどんな形か
 
-相補対を交換する操作を $J$ と書きます。
+相補対を交換する操作を $J$ と書きます。ここでは $\epsilon_{cdab}$ は添字が重複すれば0、$(0,1,2,3)$ の順列ならその符号を返す完全交代記号です。
 
 $$
 (JB)_{ab}=\frac12\epsilon_{cdab}B_{cd},
@@ -85,7 +94,7 @@ $$
 
 六成分表示では $J=H$、従って $J^2=1$ です。
 
-これは内部Lorentz Hodge作用素そのもの（その二乗は $-1$）とは異なる成分の置換です。
+ここでの $J$ は内部計量による添字の上げ下げを含まない成分の置換です。例えば $(JB)_{01}=(B_{23}-B_{32})/2=B_{23}$、$(JB)_{23}=B_{01}$ となります。
 
 下付き $B$ で書いた前講の重力の組を再現するためこの記法を使います。
 
@@ -124,7 +133,7 @@ $$
 
 従って $\alpha=a u'\wedge v'+b' w\wedge z$ となり、四つの1形式は基底のままです。二乗は $2ab' u'\wedge v'\wedge w\wedge z$。零条件から $b'=0$ となります。逆も同一因子の重複から成立します。
 
-$P_i=B_{0i}$、$(C_1,C_2,C_3)=(B_{23},B_{31},B_{12})$ とします。単純性制約により
+$i,j,k$ は1から3を走るものとし、$\delta_{ij}$ は $i=j$ なら1、それ以外なら0とします。$P_i=B_{0i}$、$(C_1,C_2,C_3)=(B_{23},B_{31},B_{12})$ とします。[単純性制約](#def-aqg8-simplicity)により
 
 $$
 P_i\wedge P_j=C_i\wedge C_j=0,\qquad
@@ -135,7 +144,7 @@ $P_i$ は独立かつ非零なので、上の計算からそれぞれ独立な�
 
 その二つが張る平面を $L_i\subset V$ とします。
 
-外積 $P_i\wedge P_j=0$ は四つの因子が線形従属、すなわち二平面の共通部分が非零ということです。
+[1次形式の外積の行列式表示](../../../基礎科目/LA/LA3E/index.md#prop-la3e-wedge-determinant-formula)により、四つの1形式の外積が零であることは、基底に関する係数行列の行列式が零であることと同値です。従って $P_i\wedge P_j=0$ は四つの因子が線形従属、すなわち二平面の共通部分が非零ということです。
 
 二平面が一致すればその外積は比例し $P_i,P_j$ の独立性に反するので、異なる二平面は1次元で交わります。
 
@@ -181,7 +190,13 @@ $$
 \end{aligned}
 $$
 
-この三列が任意の反対称行列を表せるので、$t_1=K_{32}/(-w)$、$t_2=K_{31}/w$、$t_3=K_{12}/w$ とすれば $C_j=w\widetilde Q_j$ です。
+第 $j$ 列を $w(\widetilde Q_j-Q_j)$ の $P_i$ に関する係数とすると、この行列は
+
+$$
+w\begin{pmatrix}0&t_3&-t_2\\-t_3&0&t_1\\t_2&-t_1&0\end{pmatrix}.
+$$
+
+これを $K$ に一致させるには、独立な三成分を比較して $t_1=-K_{32}/w$、$t_2=K_{31}/w$、$t_3=K_{12}/w$ と選びます。$w\ne0$ なので可能であり、反対称性から残りの成分も一致します。従って $C_j=w\widetilde Q_j$ です。
 
 $\sigma=\operatorname{sgn}w$、$s=|w|^{-1/2}$ と置き、$f^0=su^0,\ f^i=\sigma\widetilde u^i/s$ を取ります。
 
@@ -199,7 +214,13 @@ $$
 
 滑らかな非退化場の場合にも局所的に滑らかな基底を選べます。
 
-共通直線を持つ側では、平面は非零な外積の因子が張る空間（2形式への挿入の像）として階数2で滑らかに変化します。
+共通直線を持つ側では、平面を[微分形式の内部積](../../../幾何系/GEO/GEO7/index.md#def-geo7-interior-product)の像として取り出せます。独立な1形式 $u,v$ について、接ベクトル $X$ を第1引数に入れると
+
+$$
+\iota_X(u\wedge v)=u(X)v-v(X)u.
+$$
+
+$u,v$ が独立なので $u(X),v(X)$ の二つの値を任意に指定でき、像はちょうど $\operatorname{span}(u,v)$ です。この線形写像は各点で階数2であり、非零な2次小行列式に対応する独立な二列を近傍で選べば平面の滑らかな基底になります。
 
 二平面の交わりの階数は1で一定であり、非零な小行列式を選んで連立方程式を解けばその共通直線の滑らかな非零元を近傍で選べます。
 
@@ -215,11 +236,15 @@ $$
 
 ## 3. 作用の中に条件を入れる
 
-代数的条件を独立な場の変分から取り出すため、対称6次実行列 $\phi$ を新しい0形式（係数関数）として導入します。
+代数的条件を独立な場の変分から取り出すため、対称6次実行列 $\phi$ を新しい0形式（係数関数）として導入します。対称行列は $\phi_{IJ}=\phi_{JI}$ を満たす行列で、対角6成分と上三角15成分を独立に選べます。
+
+行列の成分内積を $(X,Y)=\sum_{I,J}X_{IJ}Y_{IJ}$ と書きます。これは実行列の成分を並べた通常の内積であり、BF作用で用いた内部Lorentz双線形形式とは別物です。$H$ に直交するという条件は $(\phi,H)=0$ のことです。
 
 $\sum_{I,J}\phi_{IJ}H_{IJ}=0$ と制限すると自由成分は20個です。
 
-$\phi$ の変分で外積の表の $H$ に直交する部分だけを検出することができます。
+$\phi$ の変分で外積の表の $H$ に直交する部分だけを検出することができます。このように変分で条件を課す独立な係数を乗数と呼びます。
+
+[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)と同様に、光速を1とする単位で Newton の重力定数 $G_N>0$ から $\kappa=8\pi G_N$ を定め、宇宙定数 $\Lambda$ とともに固定します。
 
 <a id="def-aqg8-plebanski-action"></a>
 
@@ -240,11 +265,22 @@ $$
 <!-- definition-example-start: def-aqg8-plebanski-action -->
 ### 例：平坦四脚を代入する
 
-単位座標箱で $e=(dt,dx,dy,dz)$、$A=0$ とし、$B=\kappa^{-1}J(e\wedge e)$、$\phi=\operatorname{diag}(1,0,0,0,0,0)$ を選びます。
+正向きの単位座標箱 $U=(0,1)^4$ を取ります。これは有界で境界は区分的に滑らかです。$e=(dt,dx,dy,dz)$ とし、$(e\wedge e)_{ab}=e^a\wedge e^b$ という成分記法を使って
 
-ここで $(e\wedge e)_{ab}=e^a\wedge e^b$ です。
+$$
+A=0,\qquad B=\kappa^{-1}J(e\wedge e),\qquad
+\phi=\operatorname{diag}(1,0,0,0,0,0)
+$$
 
-**定義の確認**：$B$ の下付き成分は反対称なので、$\eta$ で第1添字を上げるとLorentz Lie代数値2形式になります。
+を独立場の一例として選びます。
+
+**定義の確認**：$B$ の下付き成分は反対称です。混合添字の行列を $X=(B^a{}_b)$、下付きの行列を $Y=(B_{ab})=\eta X$ と書くと、座標2形式の各係数について
+
+$$
+X^T\eta+\eta X=Y^T+Y=0.
+$$
+
+従って $B$ はLorentz Lie代数値2形式です。
 
 $A=0$ も同じLie代数に属し、各場は定数係数で滑らかです。
 
@@ -257,9 +293,20 @@ $J$ は相補対交換なので第1節の表から $W=\Omega/\kappa^2$、$F=0$�
 
 ## 4. 独立変分と制約面
 
-$D_A$ は[局所共変外微分](../../../幾何系/GBG/GBG11/index.md#def-gbg11-local-covariant-exterior)です。
+$D_A$ は[局所共変外微分](../../../幾何系/GBG/GBG11/index.md#def-gbg11-local-covariant-exterior)です。Lie代数値 $k$ 形式 $K$ に対して
 
-$a=\delta A,\ b=\delta B,\ \psi=\delta\phi$ を取り、まず内部にコンパクト台を持つ任意の変分を許します。
+$$
+D_AK=dK+A\wedge K-(-1)^kK\wedge A.
+$$
+
+外微分 $d$ は時空座標に作用します。一方 $\delta$ は固定した時空点で、実変分パラメータ $\varepsilon$ に沿って場を変えたときの $\varepsilon=0$ での微分です。
+
+$$
+(A_\varepsilon,B_\varepsilon,\phi_\varepsilon)
+=(A+\varepsilon a,B+\varepsilon b,\phi+\varepsilon\psi).
+$$
+
+従って $a=\delta A$ は1形式、$b=\delta B$ は2形式、$\psi=\delta\phi$ は行列値0形式です。まず内部にコンパクト台を持つ（境界の近くでは零となる）任意の滑らかな変分を許します。
 
 $\psi$ は対称で $H$ に直交するという線形条件だけを満たします。
 
@@ -297,13 +344,13 @@ $$
 
 $W$ についても同じ交換を行うと $\delta W=\frac13\sum_{I,J}H_{IJ}b_I\wedge B_J$ です。$\phi$ 変分は $-\frac12\sum_{I,J}\psi_{IJ} B_I\wedge B_J$ になります。
 
-$a,b$ は独立で任意の内部台を選べるため、前講の補集合の形式による係数検出を各成分に適用し、最初の二条件を得ます。
+$a,b$ は独立で任意の内部台を選べるため、[BF作用の独立変分](../AQG7/index.md#prop-aqg7-bf-variation)の証明と同じ補集合の形式による係数検出を各成分に適用します。具体的には $a$ の係数と対をなす3形式が非零なら補集合の1形式を選び、$b_I$ と外積する2形式が非零なら補集合の2形式を選びます。非零係数の符号が一定の近傍に台を持つ非負の滑らかな関数を掛ければ積分が非零となります。これで最初の二条件を得ます。
 
 残りは各点で $M_{IJ}\Omega=B_I\wedge B_J$ と書くと、任意の対称行列 $\psi$ で $\sum\psi_{IJ}H_{IJ}=0$ を満たすものに対し $\sum\psi_{IJ}M_{IJ}=0$ という条件です。
 
 これは台関数を使って各点で検出できます。
 
-対称行列空間の通常の成分内積を $(X,Y)=\sum X_{IJ}Y_{IJ}$ とすれば $(H,H)=6$。
+第3節の成分内積では $H$ の非零成分が6個でいずれも1なので $(H,H)=6$。
 
 特に
 
@@ -316,7 +363,13 @@ $$
 
 制約があると $B$ のシフトは一般には許されません。
 
-例えば $A=0$、$B=e\wedge e$ に対し、$\lambda_{01}=y\,dz$ のみ非零（逆添字は負）とすると $B'_{01}=dt\wedge dx+dy\wedge dz$。
+例えば $A=0$、$B=e\wedge e$ に対し、[BF作用のシフト対称性](../AQG7/index.md#prop-aqg7-bf-shift)の変換 $B'=B+D_A\lambda$ を試します。$\lambda_{01}=y\,dz$ のみ非零（逆添字は負）とすると、$D_A=d$ なので $d\lambda_{01}=dy\wedge dz$ となり、
+
+$$
+B'_{01}=dt\wedge dx+dy\wedge dz
+$$
+
+です。
 
 その二乗は $2\Omega$ です。
 
@@ -358,7 +411,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-四脚の外積の表と相補対交換から $W=\mathrm{vol}_e/\kappa^2$ です。従って $\phi$ 項は $\sum\phi_{IJ}H_{IJ}=0$ で消えます。反対称添字を全て走らせると独立対を二度数えるので
+$\mathrm{vol}_e=e^0\wedge e^1\wedge e^2\wedge e^3$ とします。[単純性制約](#def-aqg8-simplicity)の四脚の外積表を相補対交換すると $H H H^T=H$ で表が変わらず、各2形式には $\kappa^{-1}$ が掛かるため $W=\mathrm{vol}_e/\kappa^2$ です。従って $\phi$ 項は $\sum\phi_{IJ}H_{IJ}=0$ で消えます。反対称添字を全て走らせると独立対を二度数えるので
 
 $$
 \sum_I B_I(e)\wedge F^I
@@ -437,7 +490,7 @@ $$
 
 ### 別セクターと退化の違い
 
-通常の外積セクターでは、四脚 $e^a$ の内部添字を計量で下げた $e_a=\eta_{ab}e^b$ を用いて $B_{ab}=\kappa^{-1}e_a\wedge e_b$ と置けます。
+通常の外積セクターでは、四脚 $e^a$ の内部添字を計量で下げた1形式 $e_a=\eta_{ab}e^b$ を用いて $B_{ab}=\kappa^{-1}e_a\wedge e_b$ と置けます。この節の $e_a$ は1形式であり、AQG6で同じ記号を使った双対ベクトルではありません。
 
 第2節の分類の第一の形に $f^a=e_a/\sqrt{\kappa}$ を代入したものです。
 
@@ -450,7 +503,7 @@ $$
 =\frac1{2\kappa}e_a\wedge F^a{}_c\wedge e^c
 $$
 
-となり、Palatini作用の交代記号付き縮約とは異なります。[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)が零なら $D_Ae=de+A\wedge e=0$ です。二度作用させると
+となり、Palatini作用の交代記号付き縮約とは異なります。ここで $D_A$ を四脚のような内部ベクトル値形式に作用させるときは $D_Av=dv+A\wedge v$ です。Lie代数値形式に作用する第4節の式とは表現が異なります。[四脚の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)が零なら $D_Ae=de+A\wedge e=0$ です。[四脚の第1 Bianchi 恒等式](../AQG5/index.md#prop-aqg5-first-bianchi)の計算を $A$ について書くと
 
 $$
 D_A^2 e=dA\wedge e-A\wedge de+A\wedge de+A\wedge A\wedge e=F\wedge e
@@ -476,7 +529,20 @@ $$
 $e=(dt,2dx,3dy,4dz)$、$B_{ab}=e^a\wedge e^b$ とする。$B_{02}\wedge B_{31}$ と $B_{02}\wedge B_{13}$、$W$ を求めよ。
 
 <!-- solution-start -->
-$B_{02}=3dt\wedge dy,\ B_{31}=8dz\wedge dx$。$dy,dz$ の後ろの $dx$ を二回交換すると $24\Omega$。$B_{13}=-B_{31}$ なので後者は $-24\Omega$。$B_{01}\wedge B_{23}=2\cdot12\Omega=24\Omega$、$B_{03}\wedge B_{12}=4\cdot6\Omega=24\Omega$（$dz$ を二回交換）。従って平均 $W=24\Omega$。
+$B_{02}=3dt\wedge dy$、$B_{31}=8dz\wedge dx$ です。$dy,dz$ の後ろの $dx$ を二回交換すると
+
+$$
+B_{02}\wedge B_{31}=24dt\wedge dy\wedge dz\wedge dx=24\Omega.
+$$
+
+$B_{13}=-B_{31}$ なので後者は $-24\Omega$ です。残る相補対についても
+
+$$
+B_{01}\wedge B_{23}=2\cdot12\Omega=24\Omega,
+\qquad B_{03}\wedge B_{12}=4\cdot6\Omega=24\Omega
+$$
+
+（最後は $dz$ を二回交換）となります。[単純性制約](#def-aqg8-simplicity)で定めた平均は $W=24\Omega$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg8-a02"></a>
@@ -521,7 +587,7 @@ $H$ の非零成分は $(14),(25),(36)$ とその逆順で各1。従って $(\ph
 単位座標箱で $e=(2dt,dx,dy,dz)$、$A=0$、$B=J(e\wedge e)/\kappa$、$\phi=0$ とする。作用値を求めよ。
 
 <!-- solution-start -->
-$F=0$、$\mathrm{vol}_e=2\Omega$。相補対交換は $H$ の表を保ち、$\kappa^{-1}$ が二つの2形式に掛かるので $W=2\Omega/\kappa^2$。従って[作用の定義](#def-aqg8-plebanski-action)から $S=-2\Lambda/\kappa$。Palatiniの四脚宇宙項でも $-24\Lambda\cdot2/(24\kappa)=-2\Lambda/\kappa$。
+$F=0$、$\mathrm{vol}_e=2\Omega$。相補対交換は $H$ の表を保ち、$\kappa^{-1}$ が二つの2形式に掛かるので $W=2\Omega/\kappa^2$。従って[作用の定義](#def-aqg8-plebanski-action)から $S=-2\Lambda/\kappa$。[四脚のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)の宇宙項でも $-24\Lambda\cdot2/(24\kappa)=-2\Lambda/\kappa$。
 <!-- solution-end -->
 
 <a id="ex-aqg8-b01"></a>
@@ -576,7 +642,12 @@ $A=0,\ B_{ab}=e^a\wedge e^b$、$e=(dt,dx,dy,dz)$ とし、$\lambda_{23}=t\,dx$�
 
 従って $B'_{23}=dy\wedge dz+dt\wedge dx$。
 
-同じ2形式の二乗は重複因子で零、交差項は等しいので $2dy\wedge dz\wedge dt\wedge dx=2\Omega$。
+二つの加数はそれぞれ単独では1形式の外積なので、各加数の二乗は重複因子で零になります。一般の2形式の二乗が零になるわけではありません。[微分形式の外積の基本則](../../../幾何系/GEO/GEO7/index.md#prop-geo7-wedge-laws)から交差項は等しいので
+
+$$
+B'_{23}\wedge B'_{23}
+=2dy\wedge dz\wedge dt\wedge dx=2\Omega.
+$$
 
 $H_{44}=0$ なので[単純性制約](#def-aqg8-simplicity)を破る。
 <!-- solution-end -->
