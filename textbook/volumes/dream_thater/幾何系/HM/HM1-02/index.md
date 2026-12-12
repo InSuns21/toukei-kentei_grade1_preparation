@@ -110,7 +110,7 @@ $$
 
 ### 4.1 局所化の普遍性をコホモロジーに適用する
 
-[コホモロジーの関手性](../../../基礎論系/CATB/CATB7-01/index.md#thm-catb7-01-cohomology-functor) と第3節のホモトピー不変性により、各次数の $H^n$ は $K\to\mathsf{Ab}$ の関手を与える。
+[コホモロジーの関手性](../../../基礎論系/CATB/CATB7-01/index.md#thm-catb7-01-cohomology-functor) と[ホモトピー不変性](../../../基礎論系/CATB/CATB7-02/index.md#thm-catb7-02-homotopy-invariance)により、各次数の $H^n$ は $K\to\mathsf{Ab}$ の関手を与える。
 
 擬同型はすべて $H^n$ で同型になるので、[擬同型を逆にする局所化](../../../基礎論系/CATB/CATB7-03/index.md#thm-catb7-03-localization) の普遍性を適用できる。導来圏上の関手 $\overline H^n$ は次で一意に定まる。
 
@@ -247,7 +247,7 @@ A\xrightarrow{Q(f)}B\longrightarrow M_m
 \xrightarrow{Q(a_1)Q(s)^{-1}}A[1].
 $$
 
-第2の射は次数0で剰余写像を表し、最後の射は前節の命題により非零である。
+第2の射は次数0で剰余写像を表し、最後の射は[剰余群からシフトした整数加群へのroofの零判定](#prop-hm1-02-invisible-roof)により非零である。
 
 [完全三角形のコホモロジー長完全列](../../../基礎論系/CATB/CATB7-04/index.md#thm-catb7-04-triangle-long-exact) をこの三角形に適用すると、非零になり得る部分は
 
