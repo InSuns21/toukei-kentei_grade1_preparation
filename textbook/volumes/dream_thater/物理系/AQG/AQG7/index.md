@@ -309,7 +309,7 @@ $$
 
 となり、$s\to0$ で滑らかさから $s A'_\nu(sx)\to0$。よって $A'_\nu(x)=0$ です。
 
-$C=g^{-1}Bg$ とすると[局所共変外微分のゲージ共変性](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-gauge-covariance)により $dC=0$ です。$C=\frac12 C_{\mu\nu}dx^\mu\wedge dx^\nu$ とし（$C_{\mu\nu}=-C_{\nu\mu}$、$1/2$ は順序を入れ替えた二重計数を除く係数）、
+$C=g^{-1}Bg$ とすると[局所共変外微分のゲージ共変性](../../../幾何系/GBG/GBG11/index.md#thm-gbg11-gauge-covariance)により $dC=0$ です。$C=\frac12 C_{\mu\nu}dx^\mu\wedge dx^\nu$ とし（$C_{\mu\nu}=-C_{\nu\mu}$、$\mu<\nu$ の各項は、添字を入れ替えた項と等しいため全添字で和を取ると2倍になり、$1/2$ を掛ける）、
 
 $$
 L_\nu(x)=\int_0^1 s x^\mu C_{\mu\nu}(sx)\,ds,\qquad L=L_\nu dx^\nu
