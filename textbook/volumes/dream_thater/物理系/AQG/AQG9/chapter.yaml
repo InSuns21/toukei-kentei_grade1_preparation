@@ -1,0 +1,29 @@
+id: AQG9
+title: "光的超曲面の退化計量"
+volume: foundations
+status: supplementary
+prerequisites: [AQG3, AQG4, AQG5, GR34]
+official_scope: []
+learning_objectives:
+  - 光的法線と誘導形式の核・階数を計算する
+  - 商空間の正定値内積を構成する
+  - 規格化した二つの光的法線とスクリーンへの射影を使う
+  - 横断切断面の計量と補助法線を求める
+  - 光的生成線の測地線性とアフィン媒介への変更を導く
+definitions:
+  - { id: AQG9-DEF-01, name: 光的超曲面の誘導形式 }
+theorems:
+  - { id: AQG9-THM-01, name: 光的超曲面の商計量 }
+  - { id: AQG9-PROP-01, name: 商計量のスクリーン表示 }
+  - { id: AQG9-PROP-02, name: 横断切断面の正定値計量 }
+  - { id: AQG9-PROP-03, name: 光的法線の測地線性 }
+canonical_examples:
+  - 平坦光的平面の誘導形式
+  - 規格化済み光的法線と射影
+  - 変形した光円錐の切断面
+  - 光線の非アフィン媒介
+problem_patterns: [AQG9-INDUCED, AQG9-NORMALIZATION, AQG9-QUOTIENT, AQG9-PROJECTION, AQG9-SCREEN-CHANGE, AQG9-CUT, AQG9-AFFINE, AQG9-CONE-AREA]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
