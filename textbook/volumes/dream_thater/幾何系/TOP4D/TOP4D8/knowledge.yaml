@@ -1,0 +1,26 @@
+chapter: TOP4D8
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D7, MORS14]
+forward_references: []
+concepts:
+  - id: top4d.proper-immersed-disk
+    name: "境界付き浸入円板"
+    kind: definition
+    introduction: formal
+    requires: [geometry.immersion, mors.transverse-intersection, top4d.relative-locally-flat-disk]
+  - id: top4d.signed-double-point
+    name: "浸入円板の自己交点符号と代数的自己交点数"
+    kind: definition
+    introduction: formal
+    requires: [top4d.proper-immersed-disk, atop.complementary-transverse-intersection-sign]
+  - id: top4d.self-pair-whitney-circle
+    name: "自己交点対の Whitney 円"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-double-point, mors.whitney-disk]
+  - id: top4d.whitney-dimension-obstruction
+    name: "4次元の Whitney 円板の次元障害"
+    kind: proposition
+    introduction: formal
+    requires: [mors.whitney-disk-dimension-range, top4d.self-pair-whitney-circle]
