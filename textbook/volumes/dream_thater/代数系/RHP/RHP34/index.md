@@ -10,7 +10,7 @@
 
 資料の版を固定する。原版については [Rubinsteinの検証](https://mrubinst.github.io/grh-lean-verification/) と [Sutherlandの検証](https://math.mit.edu/~drew/grh/) を用いる。短縮二版は [Sernauの固定コミット](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207) と [Sutherlandの短縮版検証](https://math.mit.edu/~drew/shortgrh/)（両検証ページとも2026年11月27日17:27 UTC更新）を用いる。自然言語稿は Rubinstein v2、Adriazola 11月24日固定版、Ye Yu 11月27日固定版を分けて読む。
 
-## 2. 五つの到達命題
+## 2. 五つの最終宣言
 
 複素数 $s$ の実部を $\sigma$、正整数の法を $N$、法 $N$ のDirichlet文字を $\chi$ とする。主文字を $1$ と書く。臨界帯は $0<\sigma<1$ である。原始文字はより小さな法の文字から誘導されない文字である。零点と極の除外条件を [Dirichlet GRHの三つの定式化の同値性](../RHP1/index.md#prop-rhp1-grh-equivalence) と比較する。
 
@@ -49,7 +49,7 @@ Leanでは命題を型、証明をその型の項として表す。例えば P �
 <!-- formal-statement-start -->
 > **命題（有限個の証明責務の消去）**
 >
-> 命題 $P_1,\dots,P_k,Q$（整数 $k\ge1$）について、各 $P_i$ の証明と次の含意の証明があれば $Q$ の証明を構成できる。
+> 正整数 $k$ を固定する。$P_1,\dots,P_k,Q$ を任意の命題とする。各 $P_i$ の証明と次の含意の証明があれば $Q$ の証明を構成できる。
 
 $$
 (P_1\land\cdots\land P_k)\Longrightarrow Q.
@@ -279,7 +279,11 @@ P の証明 p を仮に入力とする。第一の含意を p に適用して q 
 ### B3. 素数和の規格化
 - Level: B
 
-$A_0=6,B_0=2,\log b=4,\varphi(q_0)=2,m=8$ とし、主不等式の結論を仮定する。$R_{q_0}(x_1)=-1/8,R_1(x_1)=-1/4$ のとき、第5節の恒等式から上界を求めよ。
+$A_0=6,B_0=2,\log b=4,\varphi(q_0)=2,m=8$ とし、主不等式の結論を仮定する。$R_{q_0}(x_1)=-1/8,R_1(x_1)=-1/4$ のとき、次の関係を用いて上界を求めよ。
+
+$
+R_{q_0}(x)=\frac{\mathrm{rem}}{aB_0}+R_{q_0}(x_1)-\frac{A_0}{B_0}R_1(x_1).
+$
 
 <!-- solution-start -->
 $f=2\cdot6=12$。第一項は $f4^5/(8\cdot2)=768$ 以下。第二項は $-1/8$、第三項は $-(6/2)(-1/4)=3/4$。従って上界は $768+5/8$ である。
