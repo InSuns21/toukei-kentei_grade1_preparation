@@ -1,14 +1,14 @@
 chapter: RHP27
 scope: dream-theater
 coverage: complete
-prerequisites: [RHP24, RHP26]
+prerequisites: [RHP24, RHP26, LA4]
 forward_references: []
 concepts:
   - id: rh-proof-study.unramified-frobenius-polynomial
     name: "不分岐拡大でのFrobenius多項式"
     kind: proposition
     introduction: formal
-    requires: []
+    requires: [linear.characteristic-polynomial]
   - id: rh-proof-study.speh-block-exponents
     name: "Spehブロックの指数と全階数"
     kind: proposition
