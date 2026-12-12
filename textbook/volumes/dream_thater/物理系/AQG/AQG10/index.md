@@ -4,13 +4,19 @@
 
 [AQG9の横断切断面](../AQG9/index.md#prop-aqg9-cut-metric)では、光線方向を除いた二次元の物差しを得ました。今度は同じ光線を追って切断面を移動させます。光線束は面積を増やすだけでなく形を変えます。形の変化が面積の増え方を遅らせるなら、一定の面積に達するまでのアフィン媒介の長さも変わるはずです。これを重力場自身から作る時計として定量化します。
 
-以下、滑らかな4次元Lorentz時空 $(M,g)$、符号 $(-,+,+,+)$、$c=1$ を用います。光的超曲面 $N$ 上で、[光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)により未来向きの非零法線場をアフィン媒介の接ベクトル $k$ に取り直します。局所的に光線を $y=(y^1,y^2)$ で区別し、各光線に沿うアフィンパラメータを $u$ とします。光線が交差せず $(u,y^1,y^2)$ が滑らかな座標になる区間だけを扱い、$k=\partial_u$ と書きます。プライムは $y$ を固定した $u$ 微分です。
+以下、滑らかな4次元Lorentz時空 $(M,g)$、符号 $(-,+,+,+)$、$c=1$ を用います。光的超曲面 $N$ 上で、[光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)により未来向きの非零法線場をアフィン媒介の接ベクトル $k$ に取り直します。
+
+局所的に光線を $y=(y^1,y^2)$ で区別し、各光線に沿うアフィンパラメータを $u$ とします。光線が交差せず $(u,y^1,y^2)$ が滑らかな座標になる区間だけを扱い、$k=\partial_u$ と書きます。プライムは $y$ を固定した $u$ 微分です。
 
 ## 1. 切断面の面積と形を分ける
 
-$u$ 一定の切断面の接基底を $E_A=\partial_{y^A}$（$A=1,2$）とすると、$[k,E_A]=0$ です。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)により $q_{AB}=g(E_A,E_B)$ は正定値です。逆行列を $q^{AB}$ と書きます。これは三次元の退化した誘導形式の逆ではありません。切断面を $u=w(y)$ と選び直した場合も、その接基底は $E_A+(\partial_A w)k$ となり、[光的超曲面の商計量](../AQG9/index.md#thm-aqg9-quotient-metric)の核が $\mathbb R k$ なので、計量成分は $q_{AB}(w(y),y)$ です。従って光線ごとに異なる切断点を選んでも同じ式で面積を評価できます。
+$u$ 一定の切断面の接基底を $E_A=\partial_{y^A}$（$A=1,2$）とすると、$[k,E_A]=0$ です。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)により $q_{AB}=g(E_A,E_B)$ は正定値です。逆行列を $q^{AB}$ と書きます。これは三次元の退化した誘導形式の逆ではありません。
 
-[光的スクリーンと光学分解](../../GR/GR34/index.md#def-gr34-null-optics)を、この切断面をスクリーンとして適用します。光学テンソルの成分は $B_{AB}=g(E_A,\nabla_{E_B}k)$ で、その跡が膨張 $\theta=q^{AB}B_{AB}$、対称部分の跡零部分がせん断 $\sigma_{AB}$、反対称部分が回転 $\omega_{AB}$ です。ここでは法線場なので回転は消えます。実際、局所定義関数 $F$ に対し $k=f g^{-1}dF$ と書け、$E_A(F)=0$ より
+切断面を $u=w(y)$ と選び直した場合も、その接基底は $E_A+(\partial_A w)k$ となり、[光的超曲面の商計量](../AQG9/index.md#thm-aqg9-quotient-metric)の核が $\mathbb R k$ なので、計量成分は $q_{AB}(w(y),y)$ です。従って光線ごとに異なる切断点を選んでも同じ式で面積を評価できます。
+
+[光的スクリーンと光学分解](../../GR/GR34/index.md#def-gr34-null-optics)を、この切断面をスクリーンとして適用します。光学テンソルの成分は $B_{AB}=g(E_A,\nabla_{E_B}k)$ で、その跡が膨張 $\theta=q^{AB}B_{AB}$、対称部分の跡零部分がせん断 $\sigma_{AB}$、反対称部分が回転 $\omega_{AB}$ です。
+
+ここでは法線場なので回転は消えます。実際、局所定義関数 $F$ に対し $k=f g^{-1}dF$ と書け、$E_A(F)=0$ より
 
 $$
 B_{AB}=f\{E_B(E_AF)-(\nabla_{E_B}E_A)F\}.
@@ -26,7 +32,9 @@ $$
 
 従って $q'=\theta q+2\sigma$。一様に拡大する成分と形だけを変える成分が、この一つの式に現れます。
 
-切断面の座標面積要素を $dy^1dy^2$ とします。小さな平行四辺形の面積は Gram 行列の行列式の平方根なので、実際の面積要素は $\sqrt{\det q}\,dy^1dy^2$ です。光線のラベル空間に、$u$ に依存しない正の基準面積要素 $\epsilon_0=b(y)\,dy^1dy^2$ を固定します（$b>0$）。面積の倍率の平方根を $\rho$ とすれば、残った行列は形だけを表します。
+切断面の座標面積要素を $dy^1dy^2$ とします。小さな平行四辺形の面積は Gram 行列の行列式の平方根なので、実際の面積要素は $\sqrt{\det q}\,dy^1dy^2$ です。
+
+光線のラベル空間に、$u$ に依存しない正の基準面積要素 $\epsilon_0=b(y)\,dy^1dy^2$ を固定します（$b>0$）。面積の倍率の平方根を $\rho$ とすれば、残った行列は形だけを表します。
 
 <a id="def-aqg10-area-shape"></a>
 
@@ -132,7 +140,9 @@ $$
 となります。$\rho>0$ のもとで両辺に $\rho/2$ を掛けて主張を得ます。
 <!-- proof-end -->
 
-真空Einstein方程式 $\operatorname{Ric}=\Lambda g$ では $g(k,k)=0$ なので曲率の縮約は零です。物質がある場合も [Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence) により零エネルギー条件があれば $\operatorname{Ric}(k,k)\ge0$ となります。従ってどちらの場合も $\rho''\le0$。同じ初期 $\rho_0>0$、$p_0=\rho'_0>0$ から出発するなら
+真空Einstein方程式 $\operatorname{Ric}=\Lambda g$ では $g(k,k)=0$ なので曲率の縮約は零です。
+
+物質がある場合も [Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence) により零エネルギー条件があれば $\operatorname{Ric}(k,k)\ge0$ となります。従ってどちらの場合も $\rho''\le0$。同じ初期 $\rho_0>0$、$p_0=\rho'_0>0$ から出発するなら
 
 $$
 \rho(u)\le \rho_0+p_0(u-u_0).
@@ -165,13 +175,24 @@ $$
 第1節の $\rho=u$ で $0<u_0=\epsilon R<u_1=R$、$R>0$、$0<\epsilon<1$ とします。$\rho>0$、$p_0=1>0$ であるから定義を適用でき、$U=(1-\epsilon)R$ です。例えば $\tilde u=3u+5$ なら $\rho=(\tilde u-5)/3$、$\tilde p_0=1/3$、$\tilde u_1-\tilde u_0=3(1-\epsilon)R$ なので同じ読みを得ます。
 <!-- definition-example-end -->
 
-ここから真空で、面積半径が区間全体で厳密に増える場合を考えます。終点の値を $R(y)=\rho(u_1,y)>0$ とし、始点が $\rho(u_0,y)=\epsilon R(y)$ となるように切断点を選びます。$0<\epsilon<1$ は全光線で共通とします。$v=\rho/R$ と置くと、始点は $v=\epsilon$、終点は $v=1$。$\rho'>0$ なら $v$ は光線に沿う座標として使えます。
+ここから真空で、面積半径が区間全体で厳密に増える場合を考えます。終点の値を $R(y)=\rho(u_1,y)>0$ とし、始点が $\rho(u_0,y)=\epsilon R(y)$ となるように切断点を選びます。$0<\epsilon<1$ は全光線で共通とします。
+
+$v=\rho/R$ と置くと、始点は $v=\epsilon$、終点は $v=1$。$\rho'>0$ なら $v$ は光線に沿う座標として使えます。
 
 <a id="thm-aqg10-clock-integral"></a>
 
 <!-- formal-statement-start -->
 > **定理（真空でのせん断と時計の積分表示）**
-> 4次元の真空Einstein時空の滑らかな光的超曲面で、光線が交差しないアフィン媒介区間 $[u_0,u_1]$ を考える。$\rho>0,\ \rho'>0$ を区間全体で仮定し、$R=\rho(u_1)$、$\rho(u_0)=\epsilon R$（$0<\epsilon<1$）とする。$v=\rho/R$ による[面積・形状分解](#def-aqg10-area-shape)の形状計量を $h(v)$、逆行列を $h^{AB}$ と書く。[重力時計](#def-aqg10-clock)の初期勾配を $p_0=\rho'(u_0)$、読みを $U=p_0(u_1-u_0)$ とし、
+> 4次元の真空Einstein時空の滑らかな光的超曲面で、光線が交差しないアフィン媒介区間 $[u_0,u_1]$ を考える。区間全体で
+
+$$
+\rho>0,\quad \rho'>0,\qquad R=\rho(u_1),\quad
+\rho(u_0)=\epsilon R,\quad 0<\epsilon<1
+$$
+
+> を仮定する。$v=\rho/R$ による[面積・形状分解](#def-aqg10-area-shape)の形状計量を $h(v)$、逆行列を $h^{AB}$ と書く。
+>
+> [重力時計](#def-aqg10-clock)の初期勾配を $p_0=\rho'(u_0)$、読みを $U=p_0(u_1-u_0)$ とし、
 
 $$
 D_v=h^{AC}h^{BD}\partial_v h_{AB}\partial_v h_{CD},
@@ -222,7 +243,11 @@ p_0(u_1-u_0)=p_0\int_\epsilon^1\frac{R}{p(v)}\,dv
 =R\int_\epsilon^1 e^{\Xi(v)}\,dv.
 $$
 
-$D_v\ge0$ と $v>0$ より $\Xi\ge0$、従って積分は $1-\epsilon$ 以上です。等号なら連続な非負関数 $e^\Xi-1$ の積分が零なので全区間で $\Xi=0$。微分すると $vD_v=0$、$D_v=0$。正定値計量による平方和なので $\partial_v h=0$ です。逆に形状一定なら $\Xi=0$ となり等号です。$p/R>0$ のもとで $\partial_v h=0$ と $h'=0$ は同値で、せん断零とも同値です。
+$D_v\ge0$ と $v>0$ より $\Xi\ge0$、従って積分は $1-\epsilon$ 以上です。
+
+等号なら連続な非負関数 $e^\Xi-1$ の積分が零なので全区間で $\Xi=0$。微分すると $vD_v=0$、$D_v=0$。正定値計量による平方和なので $\partial_v h=0$ です。
+
+逆に形状一定なら $\Xi=0$ となり等号です。$p/R>0$ のもとで $\partial_v h=0$ と $h'=0$ は同値で、せん断零とも同値です。
 <!-- proof-end -->
 
 例えば局所座標で $b=1$、$h(v)=\operatorname{diag}(v^{2m},v^{-2m})$（$m$ は実定数）を考えます。$v\ge\epsilon>0$ で正定値、行列式は1です。形状の対数微分の二成分は $2m/v,-2m/v$ なので
@@ -237,7 +262,9 @@ $$
 U=R\epsilon^{-m^2}\frac{1-\epsilon^{1+m^2}}{1+m^2}.
 $$
 
-$m=0$ で $(1-\epsilon)R$ に戻り、$m=1,\epsilon=1/2$ では $U=3R/4$ となります。無せん断時の $R/2$ より長くなりました。この例は一つの光線に沿う真空の光的制約の解であり、他の場の方程式や境界条件を含めた四次元解の存在をこの計算だけで保証するものではありません。
+$m=0$ で $(1-\epsilon)R$ に戻り、$m=1,\epsilon=1/2$ では $U=3R/4$ となります。
+
+無せん断時の $R/2$ より長くなりました。この例は一つの光線に沿う真空の光的制約の解であり、他の場の方程式や境界条件を含めた四次元解の存在をこの計算だけで保証するものではありません。
 
 ## 4. 全切断面の時計と面積
 
@@ -282,23 +309,31 @@ $$
 =\mathcal A-I^2/(4\pi).
 $$
 
-従って $I\le\sqrt{4\pi\mathcal A}$、ゆえに $\mathcal A/I\ge\sqrt{\mathcal A/(4\pi)}$ です。等号なら第1の不等式では連続な非負の差 $R(U-(1-\epsilon)R)$ が全点で零、第2の不等式では $R-I/(4\pi)$ が全点で零です。前者は各光線でせん断零を意味します。逆に二条件が成立すれば両不等式とも等号になります。
+従って $I\le\sqrt{4\pi\mathcal A}$、ゆえに $\mathcal A/I\ge\sqrt{\mathcal A/(4\pi)}$ です。
+
+等号なら第1の不等式では連続な非負の差 $R(U-(1-\epsilon)R)$ が全点で零、第2の不等式では $R-I/(4\pi)$ が全点で零です。前者は各光線でせん断零を意味します。逆に二条件が成立すれば両不等式とも等号になります。
 <!-- proof-end -->
 
 従って古典的な時計の上限 $\bar U\le L$（$L>0$）を課すなら、$\mathcal A\le 4\pi L^2/(1-\epsilon)^2$ が必要です。これは古典的な幾何の制約で、量子状態の個数に関する結論はまだ得ていません。
 
 ## 5. どこで時計の座標表示が壊れるか
 
-面積が正であることと、面積が増え続けることは別です。例えば局所的な真空の光的制約で、$b=1$、$h(u)=\operatorname{diag}(e^{2au},e^{-2au})$、$a>0$ とします。第2節の[発展式](#prop-aqg10-radius-equation)に $D_u=8a^2$ を代入すると $\rho''=-a^2\rho$ です。初期条件 $\rho(0)=r_0>0,\rho'(0)=p_0>0$ では
+面積が正であることと、面積が増え続けることは別です。例えば局所的な真空の光的制約で、$b=1$、$h(u)=\operatorname{diag}(e^{2au},e^{-2au})$、$a>0$ とします。
+
+第2節の[発展式](#prop-aqg10-radius-equation)に $D_u=8a^2$ を代入すると $\rho''=-a^2\rho$ です。初期条件 $\rho(0)=r_0>0,\rho'(0)=p_0>0$ では
 
 $$
 \rho=r_0\cos(au)+(p_0/a)\sin(au),\qquad
 \rho'=p_0\cos(au)-ar_0\sin(au).
 $$
 
-最初に $\rho'=0$ になるのは $au=\arctan(p_0/(ar_0))$ で、このとき $\rho=\sqrt{r_0^2+(p_0/a)^2}>0$。切断面計量はまだ正定値ですが、$dv/du=0$ なので第3節の変数変換で $p$ を割れなくなります。これが増加枝に限定した理由です。この制約模型は完全な時空解の構成ではありません。
+最初に $\rho'=0$ になるのは $au=\arctan(p_0/(ar_0))$ で、このとき $\rho=\sqrt{r_0^2+(p_0/a)^2}>0$。
 
-さらに面積自体が零になる場合があります。[GR34の入射光線の例](../../GR/GR34/index.md#ex-gr34-radial-null-expansion)では平坦時空でも $\rho=R-u$（$0\le u<R$）、$\theta=-2/(R-u)$ であり、初期値は $-2/R$ です。[GR34の集束評価](../../GR/GR34/index.md#prop-gr34-focusing)の上限 $2/|\theta(0)|=R$ に達すると光線が交わります。この点に近づくと切断面の面積密度は零に収束しますが、時空曲率は零のままです。面積座標の転回、光線束の焦点、時空そのものの特異性を区別してください。
+切断面計量はまだ正定値ですが、$dv/du=0$ なので第3節の変数変換で $p$ を割れなくなります。これが増加枝に限定した理由です。この制約模型は完全な時空解の構成ではありません。
+
+さらに面積自体が零になる場合があります。[GR34の入射光線の例](../../GR/GR34/index.md#ex-gr34-radial-null-expansion)では平坦時空でも $\rho=R-u$（$0\le u<R$）、$\theta=-2/(R-u)$ であり、初期値は $-2/R$ です。
+
+[GR34の集束評価](../../GR/GR34/index.md#prop-gr34-focusing)の上限 $2/|\theta(0)|=R$ に達すると光線が交わります。この点に近づくと切断面の面積密度は零に収束しますが、時空曲率は零のままです。面積座標の転回、光線束の焦点、時空そのものの特異性を区別してください。
 
 ## 6. 演習
 
@@ -365,7 +400,9 @@ $u_0=1,u_1=5,p_0=2$ とする。$U$ と $\tilde u=4u-3$ での読みを求めよ
 <!-- solution-start -->
 #### 詳細解答
 
-[面積半径の発展式](#prop-aqg10-radius-equation)で $D_u=0,\operatorname{Ric}(k,k)=0$ だから $\rho''=0$。初期値を積分定数に入れ $\rho=2+3u$。$2+3u=8$ の解は $u=2$、この区間で $\rho>0,\rho'=3>0$。従って[重力時計](#def-aqg10-clock)は $3\cdot2=6$。初期と終点の比 $\epsilon=1/4$ に対し $(1-\epsilon)8=6$ とも一致する。
+[面積半径の発展式](#prop-aqg10-radius-equation)で $D_u=0,\operatorname{Ric}(k,k)=0$ だから $\rho''=0$。初期値を積分定数に入れ $\rho=2+3u$。$2+3u=8$ の解は $u=2$、この区間で $\rho>0,\rho'=3>0$。
+
+従って[重力時計](#def-aqg10-clock)は $3\cdot2=6$。初期と終点の比 $\epsilon=1/4$ に対し $(1-\epsilon)8=6$ とも一致する。
 <!-- solution-end -->
 
 <a id="ex-aqg10-b01"></a>
@@ -388,7 +425,11 @@ h^{-1}=\begin{pmatrix}1+v^2&-v\\-v&1\end{pmatrix},
 \partial_v h=\begin{pmatrix}0&1\\1&2v\end{pmatrix}.
 $$
 
-積は $H=h^{-1}\partial_v h=\begin{pmatrix}-v&1-v^2\\1&v\end{pmatrix}$。成分の縮約 $D_v$ は $\operatorname{tr}(H^2)$ に等しい。実際 $H^A{}_B=h^{AC}\partial_v h_{CB}$ として $\operatorname{tr}(H^2)=H^A{}_BH^B{}_A$ を展開し、$h$ と $\partial_v h$ の対称性を使うと定義式になる。直接積を取ると対角は $v^2+(1-v^2)=1$ と $(1-v^2)+v^2=1$、非対角は0。従って $D_v=2$。[時計積分表示](#thm-aqg10-clock-integral)の $\Xi$ に代入すると
+積は $H=h^{-1}\partial_v h=\begin{pmatrix}-v&1-v^2\\1&v\end{pmatrix}$。
+
+成分の縮約 $D_v$ は $\operatorname{tr}(H^2)$ に等しい。実際 $H^A{}_B=h^{AC}\partial_v h_{CB}$ として $\operatorname{tr}(H^2)=H^A{}_BH^B{}_A$ を展開し、$h$ と $\partial_v h$ の対称性を使うと定義式になる。
+
+直接積を取ると対角は $v^2+(1-v^2)=1$ と $(1-v^2)+v^2=1$、非対角は0。従って $D_v=2$。[時計積分表示](#thm-aqg10-clock-integral)の $\Xi$ に代入すると
 
 $$
 \Xi(v)=\frac14\int_{1/2}^v s\,ds
@@ -410,7 +451,11 @@ $$
 <!-- solution-start -->
 #### 詳細解答
 
-[面積半径の発展式](#prop-aqg10-radius-equation)より $\rho''=-\rho$。$\rho=A\cos u+B\sin u$ と書けば初期値から $A=B=1$、従って $\rho=\cos u+\sin u=\sqrt2\cos(u-\pi/4)$。$\rho'=-\sin u+\cos u$ が最初に零となるのは $u=\pi/4$ で、$\rho=\sqrt2>0$、基準面積当たりの面積密度は2。最初の正の零点は $u-\pi/4=\pi/2$、すなわち $3\pi/4$ である。正の面積を保つ区間でも $\pi/4$ で $v=\rho/R$ の正則な座標表示が失われる。零点は制約解を形式的に延長して得た値であり、その点では切断面の非退化性が失われる。
+[面積半径の発展式](#prop-aqg10-radius-equation)より $\rho''=-\rho$。$\rho=A\cos u+B\sin u$ と書けば初期値から $A=B=1$、従って $\rho=\cos u+\sin u=\sqrt2\cos(u-\pi/4)$。
+
+$\rho'=-\sin u+\cos u$ が最初に零となるのは $u=\pi/4$ で、$\rho=\sqrt2>0$、基準面積当たりの面積密度は2。
+
+最初の正の零点は $u-\pi/4=\pi/2$、すなわち $3\pi/4$ である。正の面積を保つ区間でも $\pi/4$ で $v=\rho/R$ の正則な座標表示が失われる。零点は制約解を形式的に延長して得た値であり、その点では切断面の非退化性が失われる。
 <!-- solution-end -->
 
 <a id="ex-aqg10-b03"></a>
@@ -425,7 +470,9 @@ $$
 <!-- solution-start -->
 #### 詳細解答
 
-[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)より $\operatorname{Ric}(k,k)\ge0$。法線合同なので回転零、せん断二乗は非負。[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri)から $\theta'\le-\theta^2/2$ である。初期値が負で減少するから滑らかな間は $\theta<0$。$(1/\theta)'=-\theta'/\theta^2\ge1/2$ より
+[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)より $\operatorname{Ric}(k,k)\ge0$。法線合同なので回転零、せん断二乗は非負。[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri)から $\theta'\le-\theta^2/2$ である。
+
+初期値が負で減少するから滑らかな間は $\theta<0$。$(1/\theta)'=-\theta'/\theta^2\ge1/2$ より
 
 $$
 1/\theta(u)\ge -1/4+u/2.
@@ -446,7 +493,11 @@ $h(v)=\operatorname{diag}(e^{2v},e^{-2v})$ とする。$D_v$ と $\sum_{AB}(\par
 <!-- solution-start -->
 #### 詳細解答
 
-$h^{-1}=\operatorname{diag}(e^{-2v},e^{2v})$、$\partial_v h=\operatorname{diag}(2e^{2v},-2e^{-2v})$ だから $h^{-1}\partial_v h=\operatorname{diag}(2,-2)$。従って $D_v=2^2+(-2)^2=8$。逆行列を直接微分すると $\partial_v h^{-1}=\operatorname{diag}(-2e^{-2v},2e^{2v})$ なので、成分積の和は $-4-4=-8$ である。$hh^{-1}=I$ を微分すると $(\partial_v h^{-1})=-h^{-1}(\partial_v h)h^{-1}$ となり、符号が逆になる理由も分かる。[時計積分表示](#thm-aqg10-clock-integral)では正の $D_v$ を使う。
+$h^{-1}=\operatorname{diag}(e^{-2v},e^{2v})$、$\partial_v h=\operatorname{diag}(2e^{2v},-2e^{-2v})$ だから $h^{-1}\partial_v h=\operatorname{diag}(2,-2)$。従って $D_v=2^2+(-2)^2=8$。
+
+逆行列を直接微分すると $\partial_v h^{-1}=\operatorname{diag}(-2e^{-2v},2e^{2v})$ なので、成分積の和は $-4-4=-8$ である。
+
+$hh^{-1}=I$ を微分すると $(\partial_v h^{-1})=-h^{-1}(\partial_v h)h^{-1}$ となり、符号が逆になる理由も分かる。[時計積分表示](#thm-aqg10-clock-integral)では正の $D_v$ を使う。
 <!-- solution-end -->
 
 <a id="ex-aqg10-c01"></a>
