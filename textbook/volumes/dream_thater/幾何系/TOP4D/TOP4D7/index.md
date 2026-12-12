@@ -376,7 +376,7 @@ $$
 
 となり、正方向にそれぞれ三周、二周します。変形による基点移動後の円周の正方向の生成元をそれぞれ $a,b$ とします。
 
-各側のレトラクションは元の共通基点をその側の円周上の点へ送ります。[基本群の基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) でこの変形の基点移動に沿って同一視します。円周の生成元をその移動先から始める正方向一周としたので、[円周の基本群と巻き数](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) により包含の誘導準同型はそれぞれ $1\mapsto a^3$、$1\mapsto b^2$ です。
+各側のレトラクションは元の共通基点をその側の円周上の点へ送ります。[基本群の基点変更](../../ATOP/ATOP4/index.md#thm-atop4-basepoint-change) でこの変形の基点移動に沿って同一視します。円周の生成元をその移動先から始める正方向一周としたので、[円周の基本群](../../ATOP/ATOP6/index.md#thm-atop6-fundamental-group-circle) により包含の誘導準同型はそれぞれ $1\mapsto a^3$、$1\mapsto b^2$ です。
 
 [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) にこの開被覆を適用すると、自由積の二つの生成元に $a^3=b^2$ の関係が加わり、目的の群表示となります。
 
@@ -581,13 +581,13 @@ $$
 =\rho((1-t)e^{i\theta})/\rho(1-t)
 $$
 
-とすればよく、$\theta=0$ で常に1です。$t=0$ の分母は $\rho(1)=1$、$t=1$ では分子と分母が等しいので定値1になります。[巻き数の定義](../../ATOP/ATOP6/index.md#def-atop6-winding-number) に合わせ、ループの変数を $v=\theta/(2\pi)\in[0,1]$ と置きます。被覆写像 $u\mapsto e^{2\pi i u}$ に対して境界ループ $v\mapsto e^{2\pi i m v}$ の持上げは $u(v)=mv$ です。従って巻き数は
+とすればよく、$\theta=0$ で常に1です。$t=0$ の分母は $\rho(1)=1$、$t=1$ では分子と分母が等しいので定値1になります。[円周ループの巻き数の定義](../../ATOP/ATOP6/index.md#def-atop6-winding-number) に合わせ、ループの変数を $v=\theta/(2\pi)\in[0,1]$ と置きます。被覆写像 $u\mapsto e^{2\pi i u}$ に対して境界ループ $v\mapsto e^{2\pi i m v}$ の持上げは $u(v)=mv$ です。従って円周ループの巻き数は
 
 $$
 u(1)-u(0)=m
 $$
 
-であり、定値1のループの巻き数は0です。[円周ループの巻き数の不変性](../../ATOP/ATOP6/index.md#prop-atop6-winding-invariance) より $m=0$ が必要です。
+であり、定値1の円周ループの巻き数は0です。[円周ループの巻き数の不変性](../../ATOP/ATOP6/index.md#prop-atop6-winding-invariance) より $m=0$ が必要です。
 
 逆に $m=0$ なら $\rho(x)=1$ と取れます。$F(x,y)=(x,y)$ は逆写像を持つ標準包含で、円板を固定し、周囲の境界の逆像は $S^1\times D^2$ です。相対開集合 $D^2\times\operatorname{int}D^2$ が円板を含みます。従って [円板の位相的積標構](#def-top4d7-top-product-framing) の条件を満たし、指定された境界写像へ制限されます。
 
