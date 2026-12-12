@@ -14,7 +14,7 @@ chapters:
   - { id: TOP4D8, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8, status: completed, title: "浸入円板・交叉数・自己交叉・Whitney diskの障害" }
   - { id: TOP4D9, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D9, status: completed, title: "kinky handle・符号付き木・Casson towerの有限段" }
   - { id: TOP4D10, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10, status: completed, title: "Casson handleの無限塔・開集合・endの管理" }
-  - { id: TOP4D11, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11, status: planned, title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差" }
+  - { id: TOP4D11, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11, status: completed, title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差" }
   - { id: TOP4D12, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12, status: planned, title: "capped grope・capsの交叉・height raisingの構成" }
   - { id: TOP4D13, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D13, status: planned, title: "円板埋込み定理の仮定・代数的双対球面・good group" }
   - { id: TOP4D14, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14, status: planned, title: "円板埋込み定理の核心 I：grope／towerへの還元" }
