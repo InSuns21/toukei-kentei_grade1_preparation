@@ -63,12 +63,12 @@ $$
 
 ### 証明の見取り図
 
-絶対2次群の基底と相対2次群の基底は違います。両者を交叉で双対に取れば、絶対から相対への写像は交叉行列そのものになります。対 $(W,Y)$ の長完全列の核・像を読むと、境界の群が得られます。
+絶対2次群の基底と相対2次群の基底は違います。両者を交叉で双対に取れば、絶対から相対への写像は交叉行列そのものになります。$(W,Y)$ に対する[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) の核・像を読むと、境界の群が得られます。
 
 <!-- proof-start -->
 ### 証明
 
-[1ハンドルなしの2ハンドル体の基底](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって相対3次群も零であり、対 $(W,D^4)$ の[ホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から $H_3(W)=0$ です。
+[1ハンドルなしの2ハンドル体の基底](../TOP4D4/index.md#thm-top4d4-handle-basis) により $H_1(W)=0$、かつ $H_2(W)=\mathbb Z^m$ の基底は $e_i=[\Sigma_i]$ です。さらに同定理の証明で切除した対は $m$ 個の $(D^2,S^1)$ の和です。したがって相対3次群も零であり、$(W,D^4)$ に対する[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から $H_3(W)=0$ です。
 
 [Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) を $W$ と整数係数に適用すると
 
@@ -207,7 +207,7 @@ $Y$ が整数ホモロジー3球面なら $H_1(Y)=0$ です。[絡み行列に�
 
 境界付き $W$ の符号数 $\sigma(W)$ は、実係数の絶対2次ホモロジー上の対称交叉形式の正方向数から負方向数を引いたものです。零固有値は数えません。[2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) が使える場合には $L$ の符号数です。
 
-整数ホモロジー3球面では $H_2(Y;\mathbb R)=H_1(Y;\mathbb R)=0$ なので、対の長完全列で $H_2(W;\mathbb R)\to H_2(W,Y;\mathbb R)$ が同型です。双対性と体係数での評価同型から交叉形式は非退化です。
+整数ホモロジー3球面では $H_2(Y;\mathbb R)=H_1(Y;\mathbb R)=0$ なので、[対のホモロジー長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) で $H_2(W;\mathbb R)\to H_2(W,Y;\mathbb R)$ が同型です。双対性と体係数での評価同型から交叉形式は非退化です。
 
 <a id="thm-top4d6-spin-filling-congruence"></a>
 
