@@ -36,7 +36,7 @@ $a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置�
 
 傾き $\mu$ は [格子の傾き](../RHP18/index.md#def-rhp18-slope)、$\mu_{\max},\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の規格化を使う。
 
-双対格子 $R^\vee$ は整数環に値を持つ線形汎関数の格子（無限素点では双対ノルム）であり、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。
+$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は整数環 $\mathcal O_E$ 上の代数的双対である（RHP19と同じ構成で、Euclid空間の内積による双対とは区別する）。無限素点では双対ノルムを用い、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。
 
 $\beta_w$ は貼り合わせた格子が張る空間から双対の空間への線形写像である。
 
@@ -61,7 +61,7 @@ $$
 
 最後の等式は $\log(\pi/\rho)+\log(\rho/\pi)=0$ と、$\ell_g$ の項の相殺による。$L_a=\log(a\operatorname{rd}_E)$、$b',X''$ は補助尺度、$B_0,N_c$ は誤差単位である。
 
-## 3. H0〜H11 の役割と不等式
+## 3. H0〜H11：必要な入力
 
 原典 §III.11 §4 の入力を、この講の略記で書く。$c_i\ (1\le i\le7),C_{\rm abs},e_L,C_H,e_K$ は非負定数とする。$z=x^\varepsilon$、$D=|T|$ と置く。
 
