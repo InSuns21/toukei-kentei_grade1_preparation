@@ -1,0 +1,35 @@
+chapter: AQG10
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG9, GR34, GR35]
+concepts:
+  - id: aqg.null-cut-area-shape
+    name: 光的切断面の面積・形状分解
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（光的切断面の面積・形状分解）]
+    requires: [aqg.transverse-cut-metric]
+  - id: aqg.null-area-radius-evolution
+    name: 光的面積半径の発展式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的面積半径の発展式）]
+    requires: [aqg.null-cut-area-shape, gravity.null-screen-optical-split, gravity.null-raychaudhuri, gravity.congruence-volume-area-rate]
+  - id: aqg.gravitational-clock
+    name: 光的境界の重力時計
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（光的境界の重力時計）]
+    requires: [aqg.null-cut-area-shape, aqg.null-normal-geodesic]
+  - id: aqg.shear-clock-integral
+    name: 真空でのせん断と時計の積分表示
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（真空でのせん断と時計の積分表示）]
+    requires: [aqg.null-area-radius-evolution, aqg.gravitational-clock]
+  - id: aqg.average-clock-area-bound
+    name: 平均重力時計と面積の下界
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（平均重力時計と面積の下界）]
+    requires: [aqg.shear-clock-integral]
