@@ -46,22 +46,23 @@ $n$ 段のコンパクトな塔を $T_n$ とします。標準付着領域で角
 <!-- formal-statement-start -->
 > **定義（Casson handle）**
 >
-> 各 kink の標準付着領域に次段を付け続ける有限段の Casson tower の列を取り、共通の初段付着領域を $A$ とする。$A^\circ$ を境界内での $A$ の内部とし、各段の相対的に開いた部分を
+> 各 kink の標準付着領域に次段を付け続ける [有限段の Casson tower](../TOP4D9/index.md#def-top4d9-finite-casson-tower) の列 $(T_n)$ を取り、共通の初段付着領域を $A$ とする。$A^\circ$ を境界内での $A$ の内部とし、各段の相対的に開いた部分を
 
 $$
 U_n=\operatorname{Int}T_n\cup A^\circ
 $$
 
-> とする。Casson handle は次の合併に、各 $U_n$ との共通部分が $U_n$ で開であるとき、かつそのときに限り開集合とする位相を入れた空間である。
+> とする。Casson handle は次の合併である。
 
 $$
 CH=\bigcup_{n\ge1}U_n.
 $$
 
+> 部分集合 $O$ が開である条件は、各 $O\cap U_n$ が $U_n$ で開となることである。
 > 保持する付着領域は $A^\circ$ である。
 <!-- formal-statement-end -->
 
-この位相を合併の直極限位相と呼びます。定義は [Gompf, Casson handle](https://encyclopediaofmath.org/index.php?title=Casson_handle) と [Bennett, Exotic smoothings via large R4’s in Stein surfaces](https://doi.org/10.2140/agt.2016.16.1637) の構成に従っています。有限塔をまずすべて合併した後、初段付着領域の内部以外の残存境界を除くという記述と対応します。ここで開集合の条件は、任意の部分集合 $O\subset CH$ について各 $O\cap U_n$ が開であることです。
+この位相を合併の直極限位相と呼びます。定義は [Gompf, Casson handle](https://encyclopediaofmath.org/index.php?title=Casson_handle) と [Bennett, Exotic smoothings via large R4’s in Stein surfaces](https://doi.org/10.2140/agt.2016.16.1637) の構成に従っています。有限塔をまずすべて合併した後、初段付着領域の内部以外の残存境界を除くという記述と対応します。
 
 境界の点の扱いを断面で確認します。貼り合わせる領域の内部の点の近くでは、二つの半空間が境界面で接合されます。接合前に境界だった点は接合後には内部になります。貼り合わせに使わなかった境界はそのまま境界です。
 
@@ -102,7 +103,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（開いた段によるコンパクト集合の捕捉）**
 >
-> 位相空間 $X$ が増大する開集合列の合併であり、$K$ が $X$ のコンパクト部分集合なら、ある正整数 $N$ が存在して
+> 位相空間 $X$ が増大する開集合列 $(U_n)_{n\ge1}$ の合併であるとする。$K$ が $X$ のコンパクト部分集合なら、ある正整数 $N$ が存在して
 
 $$
 K\subset U_N
