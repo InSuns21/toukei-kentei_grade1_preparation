@@ -1,6 +1,6 @@
 # DREAM THEATER — CBO — コボルディズムとh/s-cobordism（12講）
 
-2026-11-29 分冊・詳細設計。第1講実装着手。進捗は[系列manifest](../dream-theater-series/CBO.yaml)を参照。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。第1講実装着手、2026-12-12 全12講の系列完了監査。進捗は[系列manifest](../dream-theater-series/CBO.yaml)を参照。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
@@ -51,3 +51,11 @@
 ## 状態管理
 
 初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+
+## 系列完了記録（2026-12-12）
+
+- 全12講が実装済み。系列 manifest と科目別公開目次（`textbook/dream-theater-toc/050_幾何系/056_cobordism-theory.md`）、各章の chapter/knowledge の直接前提、演習数を照合。全109題（A48/B49/C12）に詳細解答、本文内 proof block 50件。系列内・章内 anchor リンク328箇所の参照先を照合し欠落・後続章参照なし。
+- CBO1–11 の追跡監査記録（PR #5421, #5432, #5444, #5453, #5460, #5471, #5485, #5489, #5505, #5512, #5519）は全てマージ済み。現行の各 index.md の blob SHA は各監査PRの最終変更ファイルと一致。CBO12 は新規実装PR #5520 に続き、放射状延長・商空間・原点での微分可能性・全9解答を再計算して局所補強した。系列完了PRの査読記録を参照。
+- CBO2–7 の相対ハンドル・鎖複体・低指数消去・行列単位化・Whitney 円板・幾何的相殺を経て、全体の次元6以上で Smale の単連結版へ接続。CBO8–10 は群環・Whitehead torsion と一般の s-cobordism の引用境界を保持。CBO11 の二円板表示を CBO12 の Alexander trick に接続し、n>=6 の位相同相を得る。滑らかな延長の一般的存在は主張しない。n=5 および滑らかな分類は SURG の別責務。
+- 今回の系列監査は既存各章の査読記録と現行版の同一性、章間接続、公開索引を照合する方式で、CBO1–11 の全証明を今回改めて独立に再証明したものではない。第三者独立査読・実ブラウザの視覚確認は実施していない。外部引用定理の証明は当初の引用境界のまま。
+- 完了移動は manifest と直接参照を同時に更新する。統合結果の必須CI通過をマージ条件とする。
