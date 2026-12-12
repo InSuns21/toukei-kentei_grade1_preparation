@@ -2,7 +2,7 @@ id: TOP4D12
 title: "capped grope・capsの交叉・height raisingの構成"
 volume: foundations
 status: supplementary
-prerequisites: [TOP4D9]
+prerequisites: [TOP4D9, SYM1]
 official_scope: []
 learning_objectives:
   - 対称 grope の段・付着円・先端曲線・cap・body を区別する
