@@ -1,0 +1,31 @@
+chapter: RHP28
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP24, ETO8, ANF8]
+forward_references: []
+concepts:
+  - id: rh-proof-study.generator-exponent-bound
+    name: "生成元数と指数による位数評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.even-k-comparison
+    name: "有限係数比較と逆極限による偶数次K群との同定"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.tate-twist, etale.derived-limit-cohomology, etale.ml-vanishing]
+  - id: rh-proof-study.generator-rank-bound
+    name: "係数還元と局所不変量による生成元数評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.even-k-comparison, etale.kummer-cohomology, number-theory.gco4-local-invariant]
+  - id: rh-proof-study.crude-class-number-bound
+    name: "判別式による類数の粗い上界"
+    kind: proposition
+    introduction: formal
+    requires: [number-theory.minkowski-class-number-bound, number-theory.dedekind-zeta-euler-product]
+  - id: rh-proof-study.uniform-rank-reduction
+    name: "生成元数の一様評価と指数への帰着"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.generator-exponent-bound, rh-proof-study.generator-rank-bound, rh-proof-study.crude-class-number-bound]

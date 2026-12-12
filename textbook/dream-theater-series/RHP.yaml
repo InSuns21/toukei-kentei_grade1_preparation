@@ -115,7 +115,7 @@ chapters:
     title: "基底変換と古典的保型点"
   - id: RHP28
     path: textbook/volumes/dream_thater/代数系/RHP/RHP28
-    status: planned
+    status: completed
     title: "H²の位数・生成元数・指数"
   - id: RHP29
     path: textbook/volumes/dream_thater/代数系/RHP/RHP29
