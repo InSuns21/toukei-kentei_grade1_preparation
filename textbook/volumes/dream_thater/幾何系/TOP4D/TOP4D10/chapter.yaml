@@ -1,0 +1,25 @@
+id: TOP4D10
+title: "Casson handleの無限塔・開集合・endの管理"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D9]
+official_scope: []
+learning_objectives:
+  - 無限符号付き塔木から局所有限な有限段の塔を順次構成できる
+  - 共通付着領域を保持した開いた段と無限合併の位相を定義できる
+  - 開いた段によるコンパクト集合の捕捉を証明し無限遠へ進む点列に適用できる
+  - コンパクト exhaustion による位相的な端を説明し選択に依存しないことを証明できる
+  - 無限枝の組合せと位相的な端の連結性を区別できる
+definitions:
+  - { id: TOP4D10-DEF-01, name: "無限符号付き塔木" }
+  - { id: TOP4D10-DEF-02, name: "Casson handle" }
+  - { id: TOP4D10-DEF-03, name: "位相的な端" }
+theorems:
+  - { id: TOP4D10-PROP-01, name: "開いた段によるコンパクト集合の捕捉" }
+  - { id: TOP4D10-PROP-02, name: "位相的な端の exhaustion 独立性" }
+canonical_examples: [二分岐木, 一 kink の無限塔, 実直線の二つの端, 平面の一つの端]
+problem_patterns: [TOP4D10-A1, TOP4D10-A2, TOP4D10-A3, TOP4D10-A4, TOP4D10-B1, TOP4D10-B2, TOP4D10-B3, TOP4D10-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

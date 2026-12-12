@@ -1,0 +1,35 @@
+chapter: AQG9
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG3, AQG4, AQG5, GR34, MORS2]
+concepts:
+  - id: aqg.null-hypersurface-induced-form
+    name: 光的超曲面の誘導形式
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（光的超曲面の誘導形式）]
+    requires: [aqg.flat-diamond-cut-area, aqg.tetrad-metric-reconstruction]
+  - id: aqg.null-hypersurface-quotient-metric
+    name: 光的超曲面の商計量
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（光的超曲面の商計量）]
+    requires: [aqg.null-hypersurface-induced-form, lorentz-geometry.timelike-orthogonal-positive]
+  - id: aqg.null-screen-realization
+    name: 商計量のスクリーン表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（商計量のスクリーン表示）]
+    requires: [aqg.null-hypersurface-quotient-metric, gravity.null-screen-optical-split]
+  - id: aqg.transverse-cut-metric
+    name: 横断切断面の正定値計量
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（横断切断面の正定値計量）]
+    requires: [aqg.null-screen-realization, aqg.null-hypersurface-quotient-metric, mors.transversality]
+  - id: aqg.null-normal-geodesic
+    name: 光的法線の測地線性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的法線の測地線性）]
+    requires: [aqg.null-hypersurface-induced-form, aqg.null-screen-realization]

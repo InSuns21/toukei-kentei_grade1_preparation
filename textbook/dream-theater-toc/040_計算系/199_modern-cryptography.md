@@ -23,3 +23,4 @@
 20. [MCR20 ランダムオラクルと安全性評価](textbook/volumes/dream_thater/計算系/MCR/MCR20/index.md)
 21. [MCR21 数論アルゴリズムと素数生成](textbook/volumes/dream_thater/計算系/MCR/MCR21/index.md)
 22. [MCR22 素因数分解とRSA仮定](textbook/volumes/dream_thater/計算系/MCR/MCR22/index.md)
+23. [MCR23 離散対数の計算量](textbook/volumes/dream_thater/計算系/MCR/MCR23/index.md)

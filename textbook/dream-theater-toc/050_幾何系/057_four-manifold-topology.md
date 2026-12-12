@@ -10,3 +10,4 @@
 7. [TOP4D7 局所平坦埋込み・TOPとDIFF・wild embeddingの反例](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D7/index.md)
 8. [TOP4D8 浸入円板・交叉数・自己交叉・Whitney diskの障害](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D8/index.md)
 9. [TOP4D9 kinky handle・符号付き木・Casson towerの有限段](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D9/index.md)
+10. [TOP4D10 Casson handleの無限塔・開集合・endの管理](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D10/index.md)

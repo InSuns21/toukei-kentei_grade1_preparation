@@ -9,3 +9,4 @@
 6. [AQG6 一次形式のPalatini作用](textbook/volumes/dream_thater/物理系/AQG/AQG6/index.md)
 7. [AQG7 BF理論の制約と自由度](textbook/volumes/dream_thater/物理系/AQG/AQG7/index.md)
 8. [AQG8 Plebański作用と単純性制約](textbook/volumes/dream_thater/物理系/AQG/AQG8/index.md)
+9. [AQG9 光的超曲面の退化計量](textbook/volumes/dream_thater/物理系/AQG/AQG9/index.md)

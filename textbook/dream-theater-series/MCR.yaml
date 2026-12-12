@@ -95,7 +95,7 @@ chapters:
     title: "素因数分解とRSA仮定"
   - id: MCR23
     path: textbook/volumes/dream_thater/計算系/MCR/MCR23
-    status: planned
+    status: completed
     title: "離散対数の計算量"
   - id: MCR24
     path: textbook/volumes/dream_thater/計算系/MCR/MCR24

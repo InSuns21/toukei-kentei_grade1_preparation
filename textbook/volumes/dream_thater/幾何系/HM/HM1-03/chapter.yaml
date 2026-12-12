@@ -1,0 +1,31 @@
+id: "HM1-03"
+title: "連接層の有界導来圏、Extと楕円曲線上の例"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-02, CATB7-05, AG3-06, AG3-07, AG3-08, AG3-11, AG2-06, AG2-07]
+official_scope: []
+learning_objectives:
+  - 有界連接複体と連接コホモロジーを持つ複体の違いを説明できる
+  - Noether条件下で準連接複体を連接部分複体で置換し射の比較を説明できる
+  - 周囲の加群層の入射分解からシフトした層への導来圏の射を計算できる
+  - 可逆層間のExtを層コホモロジーに還元し平面三次曲線で次元を計算できる
+  - 点層のコホモロジーと点層間のExtを求め非分裂拡大と合成を説明できる
+definitions:
+  - { id: HM1-03-DEF-01, name: 連接層の有界導来圏 }
+  - { id: HM1-03-DEF-02, name: 点層 }
+theorems:
+  - { id: HM1-03-THM-01, name: 有界連接導来圏の比較 }
+  - { id: HM1-03-THM-02, name: 可逆層を始域とするExtの計算 }
+  - { id: HM1-03-THM-03, name: 平面三次曲線上のねじり層間のExt }
+  - { id: HM1-03-PROP-01, name: 点層のコホモロジー }
+  - { id: HM1-03-PROP-02, name: 楕円曲線上の点層間のExt }
+canonical_examples:
+  - アフィン直線上の乗法射の二項複体
+  - 平面三次曲線上のねじり層間の次数付きの射
+  - 一次コサイクルから作る非分裂拡大
+  - 同一点と異なる点のExt
+problem_patterns: [HM1-03-A01, HM1-03-A02, HM1-03-A03, HM1-03-A04, HM1-03-B01, HM1-03-B02, HM1-03-B03, HM1-03-B04, HM1-03-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
