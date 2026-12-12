@@ -7,3 +7,4 @@
 4. [TOP4D4 4次元ハンドル図・framed link・linking matrix](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D4/index.md)
 5. [TOP4D5 Kirby move・handle slide・cancelの図式と代数](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D5/index.md)
 6. [TOP4D6 境界3多様体・Dehn surgery・homology sphere・Rokhlin不変量](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D6/index.md)
+7. [TOP4D7 局所平坦埋込み・TOPとDIFF・wild embeddingの反例](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D7/index.md)
