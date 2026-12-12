@@ -208,9 +208,19 @@ $$
 
 固定稿 §17.4.1 では、円分指標の核への制限像 $H$ に対してこの検出を行い、共役作用の非零単純部分空間（非自明な真の不変部分空間を持たない部分空間）に適用する。Newton–Thorneの随伴Selmer消失に関する定理で現れる像の条件のうち跡の部分を確認する論法である。線形包と稠密性は入力であり、残余可約な表現の全てに自動成立するものではない。
 
+Newton–Thorne の原典（arXiv:1912.11265v3、2023年6月30日）の Definition 2.23 では、$\mathcal O$ を $\ell$ 進係数体 $E$ の整数環として、$H\subset\operatorname{GL}_n(\mathcal O)$ が enormous であるとは、随伴作用を持つ $M_n(E)$ の各非零単純部分加群 $U$ に対して、相異なる $n$ 個の $E$ 内の固有値を持つ $h\in H$ とその固有値 $\alpha$ があり、$\operatorname{tr}(e_{h,\alpha}U)\ne0$ となることをいう。係数体で固有値が分解する条件は Lemma 2.22 とその前提を参照する。本講の命題は係数を分解する体へ拡大して用いる十分条件であり、必要条件と主張するものではない。
+
+同論文の Theorem A の適用対象は CM体 $F$ 上の $\operatorname{GL}_n$ の正則代数的・尖点的・ユニタリ型の保型表現 $\pi$ に付随する $\ell$ 進表現 $r_{\pi,\iota}$ である。$\iota$ は $\overline{\mathbb Q}_\ell$ と $\mathbb C$ の体同型、$F^+$ は $F$ の最大全実部分体、$F(\mu_{\ell^\infty})$ は全ての $\ell$ 冪根を加えた体である。その絶対Galois群に制限した像が enormous であれば
+
+$$
+H^1_f(F^+,\operatorname{ad}r_{\pi,\iota})=0
+$$
+
+を得る。下付き $f$ は次段落で述べる有限局所条件を課した群を意味する。ここで随伴作用は複素共役を含めて $F^+$ 上へ延長したものを用いる。この結論を指定された階数4の変形問題に移すには、適切な保型表現への対応とその随伴係数・局所条件の比較が必要である。Theorem A 自体を任意の $\operatorname{GSp}_4$ 表現についての主張と読み替えてはいけない。また同論文の Theorem B は全実体上の階数2の結果であり、この比較を省略できる理由にはならない。
+
 局所条件も別に必要になる。$\ell$ 以外では惰性群への制限が余境界となる不分岐条件を、$\ell$ 上では結晶的表現に対応する局所条件を用いる。結晶的条件は[RHP24第6節](../RHP24/index.md#prop-rhp24-normalization)で説明した周期環上の条件であり、単なる不分岐性ではない。随伴Selmer群の消失は、指定された局所条件を満たす一次変形類を零にするという主張である。絶対既約性、保型性、局所条件、像の条件など、適用する定理の実際の仮定を全て確かめる必要がある。
 
-ここで一次変形が零になる意味を環で確認する。点の係数体が $K$、その点での変形問題を表すNoether局所 $K$ 代数 $R$ の極大イデアルを $\mathfrak m$ とする。剰余体が $K$ で、$R$ から二重数環への剰余写像を固定した $K$ 代数準同型が全て自明なら、$\mathfrak m/\mathfrak m^2$ の双対は零である。実際、元を $a+b$（$a\in K,\ b\in\mathfrak m$）と書き、$a+b\mapsto a+\epsilon L(b\bmod\mathfrak m^2)$ とすれば積の条件が成立する。逆に準同型の一次係数は $\mathfrak m^2$ 上で零になる。有限生成の $\mathfrak m$ に対し $\mathfrak m=\mathfrak m^2$ なら Nakayama の補題から $\mathfrak m=0$ となる。この場合 $R=K$ である。しかしこの結論は指定の点と指定の変形条件についてであって、他の点や残余表現の環全体が同じになるわけではない。
+ここで一次変形が零になる意味を環で確認する。点の係数体が $K$、その点での変形問題を表すNoether局所 $K$ 代数 $R$ の極大イデアルを $\mathfrak m$ とする。剰余体が $K$ で、$R$ から二重数環への剰余写像を固定した $K$ 代数準同型が全て自明なら、$\mathfrak m/\mathfrak m^2$ の双対は零である。実際、元を $a+b$（$a\in K,\ b\in\mathfrak m$）と書き、$a+b\mapsto a+\epsilon L(b\bmod\mathfrak m^2)$ とすれば積の条件が成立する。逆に準同型の一次係数は $\mathfrak m^2$ 上で零になる。有限生成の $\mathfrak m$ に対し $\mathfrak m=\mathfrak m^2$ なら $\mathfrak m=0$ となる。実際、生成元の列を $b=(b_1,\dots,b_d)^{\mathsf T}$ とすると $b=Cb$ と書ける行列 $C$ が存在し、その各成分は $\mathfrak m$ に入る。両辺を移して $(I_d-C)b=0$。余因子行列を掛けると $\det(I_d-C)b=0$ である。行列式は法 $\mathfrak m$ で1なので局所環の単元であり、$b=0$ を得る。これがここで必要な Nakayama の補題の議論である。この場合 $R=K$ である。しかしこの結論は指定の点と指定の変形条件についてであって、他の点や残余表現の環全体が同じになるわけではない。
 
 ## 5. 跡の分離と根の同時共役
 
@@ -298,7 +308,7 @@ $k=4$、$\zeta=i$、組 $(i,i,-1)$ の軌道は $(i,i,-1),(-i,-i,-1)$ の2個で
 
 固定稿の [STATUS](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/docs/STATUS.md) は、階数4の議論に加え、形式証明中の RegDet、異なる点をまたぐパッチング、AdjointLiftingTheorem の役割を追加の人間向け証明責務として挙げている。ただしこの記録には三者の完全な型と仮定は掲載されていない。ここでは次の照合条件を明確にしておく。
 
-- RegDet：どの環・表現・行列の行列式条件か、非消失を要求する点はどこか、他の点へ移す際にその条件が保存されるかを、実際の宣言から確認する。行列式が一つの点で非零であることは一般に別の点での非零性を与えない。
+- RegDet：どの環・表現・行列の行列式条件か、非消失を要求する点はどこか、他の点へ移す際にその条件が保存されるかを、実際の宣言から確認する。行列式が一つの点で非零であることは一般に別の点での非零性を与えない。例えば行列 $(t)$ の行列式は $t=1$ で1、$t=0$ で0である。
 - パッチング：初期点と移動先が同じ基底環・局所条件に属するか、保型加群の支持と成分の関係、交差で伝播できる仮定を確認する。第3節の反例はこの確認を省けない理由である。
 - AdjointLiftingTheorem：対象の表現の階数、残余像、随伴係数（固定倍率か否か）、許容された局所条件、持上げの結論を実際の型で照合する。第4節の跡の検出はその全仮定の証明ではない。
 
@@ -457,5 +467,5 @@ $$
 
 - J. Adriazola, [固定稿の §17.4.1, The rank-four counts](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec17_twisted.tex)（2026-11-24版）。成分鎖、跡検出、数値不等式の出典。
 - J. Adriazola, [固定版 STATUS](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/docs/STATUS.md)。人間向け再構成の残課題。
-- J. Newton and J. A. Thorne, [Adjoint Selmer groups of automorphic Galois representations of unitary type](https://arxiv.org/abs/1912.11267)。随伴Selmer消失の背景。固定稿の参照と実際の仮定の照合が必要。
+- J. Newton and J. A. Thorne, [Adjoint Selmer groups of automorphic Galois representations of unitary type](https://arxiv.org/abs/1912.11265)。随伴Selmer消失の背景。固定稿の参照と実際の仮定の照合が必要。
 - L. Sernau, [可読版 Selmer/Count.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Congruences/Selmer/Count.lean)（固定版）。旧稿と異なる経路を比較する入口。
