@@ -1,4 +1,4 @@
-# DREAM THEATER — 一般化Poincaré予想・微分トポロジー 横断履修ルート（96講）
+# DREAM THEATER — 一般化Poincaré予想・微分トポロジー 横断履修ルート（基礎96講＋研究講読34講案）
 
 2026-11-29 分冊。旧ファイルパスを維持するが、これは設計上の依存ルートであり、実装PLAN・進捗の正本ではない。6系列96講の講義ID・講数を維持し、個別PLANの全講に直接前提候補、証明責務、例・演習・図の企画を割り当てた。
 
@@ -17,7 +17,7 @@
 
 単連結だけではn>=4で球面とならない。CP^2、S^2×S^2を比較し、単連結かつ球面と同じ整数ホモロジー→ホモトピー球面の導出にはHurewicz/Whiteheadを用いる。
 
-2026-12-13 研究状況更新: [SURGの第5節](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)に一次資料・形式証明の範囲・高次元との境界を集約し、DIFF4D20に研究への接続を置く。既存6系列96講の構成・ID・依存方向は変更しない。新しい証明の全再構成は別途設計の対象とし、位相的Poincaré予想の証明責務はTOP4D19のままとする。
+2026-12-13 研究状況更新: [SURGの第5節](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)に一次資料・形式証明の範囲・高次元との境界を集約し、DIFF4D20に研究への接続を置く。既存6系列96講の構成・ID・依存方向は維持し、[E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（研究講読34講設計案）を発展ルートとして追加する。合計130講案（原典・依存監査後に再校正）。位相的Poincaré予想の証明責務はTOP4D19のままとする。
 
 ## 1. 既存正本の再利用
 
@@ -56,9 +56,11 @@
 | [SURG](DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
 | [TOP4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
 | [DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
-| | **合計** | **96** | ATOP/M3T等の既存計画を除く |
+| | **基礎小計** | **96** | ATOP/M3T等の既存計画を除く |
+| [E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md) | エキゾチック4次元球面の証明研究講読（発展） | 34（案） | TOP4D19、SURG16、DIFF4Dの必要章、FML5–7等 |
+| | **総計** | **130（案）** | 基礎96＋研究34。既存FMLは別計上 |
 
-暫定80講案から96講へ変更。高次ホモトピー+2、微分トポロジー/Morse+4、手術+2、TOP4D+4、DIFF4D+4。4次元のKirby計算・円板埋め込み、ゲージ理論の解析を一括の紹介講で済ませず、横断性・次元条件・n=5の独立責務を置いた。FOUR FRONTIERS172講と合算268新設講。既存RHP34を含め302、既存CATB7の5講をさらに含め307（先行PLANと同じ計数条件）。
+2026-11-29の基礎系列の計数（以下はE4S追加前の履歴）：暫定80講案から96講へ変更。高次ホモトピー+2、微分トポロジー/Morse+4、手術+2、TOP4D+4、DIFF4D+4。4次元のKirby計算・円板埋め込み、ゲージ理論の解析を一括の紹介講で済ませず、横断性・次元条件・n=5の独立責務を置いた。FOUR FRONTIERS172講と合算268新設講。既存RHP34を含め302、既存CATB7の5講をさらに含め307（先行PLANと同じ計数条件）。
 
 
 ## 5. 依存関係と並行着手
@@ -69,6 +71,7 @@
 ATOP → M3T（別PLAN） ───────────────→ TOP4D1–20
 MORS/CBO/SURGの必要箇所 ───────────────→ TOP4D
 GBG/GA/GPDE/LREP + TOP4D基礎 ─────────→ DIFF4D1–20
+SURG16 / TOP4D19 / DIFF4D必要章 / FML5–7 → E4S1–34（発展）
 ```
 
 - MORS1はGEO3等の完成済み前提から着手可能（ATOP全体を待たない）。MORSの交叉・Morse複体はATOPの対応章完成後。HTOP1はATOP2–9,18等の必要前提が揃ってから。次数1のHurewiczはATOP26、高次のHurewiczはHTOP6。M3T11への入力はHTOP6。
