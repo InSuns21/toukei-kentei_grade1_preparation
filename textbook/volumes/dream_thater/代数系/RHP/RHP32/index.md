@@ -16,33 +16,75 @@ $x\ge1$ を尺度、$0<\varepsilon\le1$ を小さい指数、$b\ge1$、$a=xb$ �
 
 $H$ は位数 $n$ の有限可換群、$T,T_2\subset H$ はラベル集合と選択列集合、$m$ は反復回数、$k$ は補助的な整数パラメータである。
 
-$u\in H$ は平行移動である。
+$u\in H$ は左乗法による平行移動 $s\mapsto us$ を指定する。以下、対数は自然対数とする。
 
 重み $w_{u,j}(v,s)>0$ は $v\in\{1,-1\},s\in H,1\le j\le m$ に対応する。
 
 $\langle\log w_{u,j}\rangle$ は $2n$ 個の値の算術平均とする。
 
-$P_{u,t,j}$ は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) による素数冪の重み付き和（本講の行 $v=-1,1$ は同定義の行 $0,1$ に対応する）、$M_{u,t,j}$ はその主項である。
+$a_t$ はラベル $t\in T$ ごとの非負の次数パラメータであり、$A=\sum_{t\in T} a_t$ と置く。
 
-$P_u,M_u$ はそれぞれ $t\in T,1\le j\le m$ にわたる総和とする。
+$P_{u,t,j}$ は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) の $P(a_t,w_{u,j},t)$、$M_{u,t,j}$ はその主項である。本講の行 $v=-1,1$ は RHP4 の行 $(1+v)/2=0,1$ に対応する。算術的な表を使う第6節では $H,q,d$ を RHP4 の条件に合わせる。第4節の実数計算では H0〜H11 を入力とする。
 
-$a_t$ は各ラベルの次数パラメータであり、$A=\sum_t a_t$ と置く。
+H0 は $a_t=0$ も許す。この場合は正の部分 $(a_t/r-w)_+$ が全て0になるので $P_{u,t,j}=0$ とし、$a_t\log a_t$ の右極限0によって主項も0と定める。
+
+$$
+P_u=\sum_{t\in T}\sum_{j=1}^m P_{u,t,j},
+\qquad M_u=\sum_{t\in T}\sum_{j=1}^m M_{u,t,j}.
+$$
 
 各 $u$ について有限非空集合 $W_u$ を用意する。
 
 その要素（word）は鎖の選択を指定するラベルである。
 
-各 $w$ の初段格子と貼り合わせた格子を $\Lambda_w^0,\Lambda_w^{\rm gl}$、後者の階数を $d_w$、周期写像の高さの上界を $h_w$ とする。
+原典の係数体 $L_0$ は総虚数体、$\mathcal O_{L_0}$ はその整数環である。補助素数で構成する体 $E$ と係数体 $L_0$ を区別する。各 $w$ の初段格子と貼り合わせた格子を $\Lambda_w^0,\Lambda_w^{\rm gl}$ とする。いずれも正階数の [Hermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) で、後者が張る $L_0$ ベクトル空間を $U_w$、その次元を $d_w$ とする。
 
-傾き $\mu$ は [格子の傾き](../RHP18/index.md#def-rhp18-slope)、$\mu_{\max},\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の規格化を使う。
+傾きは [格子の傾き](../RHP18/index.md#def-rhp18-slope) を数体次数で割り、さらに2倍する RHP19 と同じ規格化である。$r=\operatorname{rk}L>0$、$n_0=[L_0:\mathbb Q]$ として
 
-$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は整数環 $\mathcal O_E$ 上の代数的双対である（RHP19と同じ構成で、Euclid空間の内積による双対とは区別する）。無限素点では双対ノルムを用い、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。
+$$
+\mu(L)=\frac{2\widehat{\deg}(L)}{n_0r},
+\qquad
+\mu_{\max}(L)=\sup_{0\ne P\subseteq L}\mu(P).
+$$
 
-$\beta_w$ は貼り合わせた格子が張る空間から双対の空間への線形写像である。
+上限は非零飽和部分格子 $P$ に限って取る。後者と $\mu_{\min}$ は [極値傾き](../RHP19/index.md#def-rhp19-extreme-slopes) の定義に従う。最大を取る部分格子には $L$ 自身も含まれるので $\mu(L)\le\mu_{\max}(L)$ である。
 
-以下では $\mu_w=\mu(\Lambda_w^{\rm gl})$、$v_w=\mu_{\max}(\Lambda_w^{\rm gl})$、$p_w=\mu(\Lambda_w^0)$、$q_w=\mu_{\max}(\Lambda_w^0)$、$\ell_w=\log L_v(w)$（レベル素数の対数）と略記する。階数で重み付けした平均を $\langle\cdot\rangle_d$ とし、$s=\langle\mu_w-h_w\rangle_d$、$U=\max_w(v_w-h_w)-s$ とする。$\mu_w\le v_w$ なので $U\ge0$。$G_*$ は共通の整除利得、$F_0$ は共通の格子補正、$E_w=\sum_j E_{w,j}$ は局所補正、$I_u\ge0$ は指数損失である。
+$R$ を正階数の Hermitian 格子、それが張る $L_0$ 空間を $U'$ とする。原典 (III.303) の整数環上の代数的双対は
 
-$\ell_g=\log(g_0g_1)$ は二つのレベル補助素数の対数和、$\rho=\operatorname{rd}_E/2>0$ は根判別式の半分、$c_d=L'(1,\chi_d)/L(1,\chi_d)$、$\gamma$ はEuler定数とする。次の記号は消去計算のために導入する。
+$$
+R^\vee=\operatorname{Hom}_{\mathcal O_{L_0}}(R,\mathcal O_{L_0})
+=\{\lambda\in\operatorname{Hom}_{L_0}(U',L_0):\lambda(R)\subseteq\mathcal O_{L_0}\}.
+$$
+
+左辺の整数環上の線形写像は係数体に拡張して右辺の写像と同一視している。これは Euclid 内積によるベクトルとの同一視ではない。無限素点では双対ノルムを用い、$\mu_C=\mu(R^\vee)$、$\mu_-=\mu_{\min}(R^\vee)$ とする。
+
+周期写像 $\beta_w:U_w\to\operatorname{Hom}_{L_0}(U',L_0)$ は $L_0$ 線形である。$h_w$ は非零の $\beta_w$ に対する [写像の高さ](../RHP19/index.md#def-rhp19-map-height) の上界となる実数で、零写像に対し対数ノルムを定義する必要はない。H1、H3、H8、H9 では同じ $h_w$ を使う。
+
+以下の略記を用いる。$L_v(w)$ は word に付随するレベル素数（従ってその対数は正）、添字 $w$ は $W_u$ を走る。
+
+$$
+\begin{aligned}
+\mu_w&=\mu(\Lambda_w^{\rm gl}), & v_w&=\mu_{\max}(\Lambda_w^{\rm gl}),\\
+p_w&=\mu(\Lambda_w^0), & q_w&=\mu_{\max}(\Lambda_w^0),\\
+\ell_w&=\log L_v(w).
+\end{aligned}
+$$
+
+階数で重み付けした平均と広がりを次で定める。
+
+$$
+\langle Z_w\rangle_d=\frac{\sum_{w\in W_u}d_w Z_w}{\sum_{w\in W_u}d_w},
+\quad
+s=\langle\mu_w-h_w\rangle_d,
+\quad
+U=\max_{w\in W_u}(v_w-h_w)-s.
+$$
+
+H0、H11 で分母が正である。各 $\mu_w-h_w\le v_w-h_w\le\max_{w'}(v_{w'}-h_{w'})$ を正の階数で平均すれば $U\ge0$ が従う。ここからの $s$ は平均傾きであり、重み表の列添字 $s\in H$ とは別である。$G_*$ は共通の整除利得、$F_0$ は共通の格子補正、$E_w=\sum_j E_{w,j}$ は局所補正、$I_u\ge0$ は指数損失である。
+
+$\ell_g=\log(g_0g_1)$ は二つのレベル補助素数の対数和とする。根判別式は体 $E$ の判別式 $\Delta_E$ から $\operatorname{rd}_E=|\Delta_E|^{1/[E:\mathbb Q]}$ と定め、$\rho=\operatorname{rd}_E/2>0$ とする。
+
+$\chi_d$ は素数 $d$ の二次文字、$c_d=L'(1,\chi_d)/L(1,\chi_d)$ は [原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) の $c_{\chi_d}$ である。ダッシュは $\chi_d$ を固定して $L(\sigma,\chi_d)$ の複素変数 $\sigma$ を微分し $\sigma=1$ で評価する記号であり、分母は境界非零性により非零である。$\gamma$ は Euler 定数とする。次の記号は消去計算のために導入する。
 
 $$
 \begin{aligned}
@@ -52,7 +94,7 @@ C&=\sum_j(\langle\log w_{u,j}\rangle+\log(\rho/\pi))+m\ell_g.
 \end{aligned}
 $$
 
-$0\log0=0$ と約束する。主項を展開すれば
+$0\log0=0$ と約束する。以下の主項の和では $a_t=0$ の項全体を0と読む。主項を展開すれば
 
 $$
 M_u=\sum_{t,j}a_t(\log a_t-1-\gamma+c_d-\langle\log w_{u,j}\rangle)
@@ -107,14 +149,14 @@ L_w&=c_6I_u+c_6Dm(a/k+b')\ell_w+c_6X''+1.
 \end{aligned}
 $$
 
-**H7（利得との比較）** は $P_u-G_*\le L_P$、$I_u\le L_P$、$L_P=c_7Dmbz^{e_L}$。**H8（平均傾き）** は、ある $\eta,e\ge0$ で $(\eta+4\sqrt e)x^{C_H}\le6$ が成立し、任意の $R>0$ で $s-\mu_-\le R$ なら
+**H7（利得との比較）** は $P_u-G_*\le L_P$、$I_u\le L_P$、$L_P=c_7Dmbz^{e_L}$。**H8（平均傾き）** は、ある $\eta_u,e_u\ge0$（平行移動ごとの誤差パラメータ）で $(\eta_u+4\sqrt{e_u})x^{C_H}\le6$ が成立し、任意の $R>0$ で $s-\mu_-\le R$ なら
 
 $$
 s\le\mu_C+\log|W_u|+
-\frac{4U\log(1+R/U)+(\eta+4\sqrt e)R}{1-\delta_p}.
+\frac{4U\log(1+R/U)+(\eta_u+4\sqrt{e_u})R}{1-\delta_p}.
 $$
 
-$U=0$ の項は連続延長で0とする。**H9（傾きの範囲）** は $s-\mu_-\le x^{C_H}b$、**H10（欠損率）** は $0\le\delta_p\le1/2$、**H11（正の階数）** は $d_w\ge1$ である。
+この不等式の $R>0$ は傾きの範囲を覆う実数で、前節の格子 $R$ とは別の記号である。$\delta_p$ は欠損率で H10 にその範囲を課す。$U=0$ の項は、固定した $R>0$ について $U\log(1+R/U)\to0$（$U\downarrow0$）なので連続延長で0とする。**H9（傾きの範囲）** は $s-\mu_-\le x^{C_H}b$、**H10（欠損率）** は $0\le\delta_p\le1/2$、**H11（正の階数）** は $d_w\ge1$ である。
 
 H6 の包含は H8 を作る段階で必要になるが、H8 を入力として受け取った後の実数計算では使わない。この区別により、証明を読んでいる途中で不要な循環を作らずに済む。
 
@@ -205,7 +247,7 @@ H4 の上側と H7 より $L_w\le L_*$。従って $\bar L\le L_*$、$U\le U_*$�
 
 H9 により $R=x^{C_H}b$ を H8 に代入できる。
 
-$X=x^{C_H}\ge1$ とする。[傾きの広がりの対数評価](../RHP31/index.md#lem-rhp31-spread) を適用する。
+$X=x^{C_H}\ge1$ とする。[傾きの広がりの対数評価](../RHP31/index.md#lem-rhp31-spread) に、同補題の変数 $(u,U,H_0)$ として本講の $(U,U_*,R)$ を入れる。$0\le U\le U_*$、$R=Xb>0$ が成立している。
 
 実際、$U>0$ のとき $\log y\le y-1$ を $y=(1+R/U)/(1+X)$ に適用すると
 
@@ -213,7 +255,7 @@ $$
 U\log(1+R/U)\le U\log(1+X)+Xb/(1+X).
 $$
 
-$X/(1+X)\le\log(1+X)$ より右辺は $(U_*+b)\log(1+X)$ 以下である。$U=0$ でも成立する。H10 の逆数上界2と H8 の条件 $(\eta+4\sqrt e)R\le6b$ から
+$X/(1+X)\le\log(1+X)$ より右辺は $(U_*+b)\log(1+X)$ 以下である。$U=0$ でも成立する。H10 の逆数上界2と H8 の条件 $(\eta_u+4\sqrt{e_u})R\le6b$ から
 
 $$
 s\le\mu_C+\log|W_u|+8(U_*+b)\log(1+X)+12b.
@@ -298,7 +340,7 @@ $$
 \mathcal E/B\le8z^{17/8}(x/m+xm/k+m+k/n^2).
 $$
 
-第4節の定理と合わせると指数は $C_{\rm abs}+e_L+3+17/8$ になる。$z\ge79$ なので $8\le z^{7/8}$（例えば $79>16$ かつ $16^{7/8}>8$）。これを吸収して指数 $C_{\rm abs}+e_L+6$ を得る。右辺は全 $u$ に共通だから $n$ 個足して $n$ で割ればよい。
+[一平行移動の主不等式還元](#thm-rhp32-single-translate) と合わせると指数は $C_{\rm abs}+e_L+3+17/8$ になる。$z\ge79$ なので $8\le z^{7/8}$（例えば $79>16$ かつ $16^{7/8}>8$）。これを吸収して指数 $C_{\rm abs}+e_L+6$ を得る。右辺は全 $u$ に共通だから $n$ 個足して $n$ で割ればよい。
 <!-- proof-end -->
 
 これは原典の Corollary M9 に対応する。例えば $x/m$ と $m$ は逆方向に変化するので $m$ を平方根付近に選ぶ意味がある。$xm/k$ は $k\ge xm$ で1以下になるが、$k/n^2$ を抑えるには別の上限が必要である。
@@ -315,14 +357,14 @@ $$
 \forall x\in[Z,Z^{3/2}]\ \exists\mathcal D_x .
 $$
 
-ここで $C_{\rm abs},e_L,K,C_H,e_K\ge0$、$0<\varepsilon_1\le1/52$、$J\ge1$。$\mathcal D_x$ とはその尺度の構成一式であり、次の条件を同時に満たす。
+ここで $C_{\rm abs},e_L,K,C_H,e_K\ge0$、$0<\varepsilon_1\le1/52$、$J\ge1$。窓は $Z\ge1$ としてよい（任意の下限を $\max(y,1)$ に置き換える）。$\mathcal D_x$ とはその尺度の構成一式であり、次の条件を同時に満たす。
 
 - $x^{1/J}\le Y\le x$。
 
-補助素数 $q,d$ は原典 Theorem III.1.1 の $M=1$ における (a),(b),(c),(e) をこの $Y$ で満たす。
+補助素数 $q,d$ は原典 Theorem III.1.1 の $M=1$ における (a),(b),(c),(e) をこの $Y$ で満たす（[短いスケールの補助素数評価 B](../RHP4/index.md#thm-rhp4-estimate-b) の素数条件）。特に異なる奇素数で $q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$q\mid d+1$ である。
 
 さらに $Y\le y'\le x$ で三文字 $\chi_q,\chi_d,\chi_q\chi_d$ の中心化和は絶対値 $y'^{1/2+\varepsilon/2}$ 以下、対数微分の絶対値は $4\log y'$ 以下。
-- $n=2^e,\ e\ge2$、$x^{2+8\varepsilon}\le n\le2x^{2+8\varepsilon}$。この $n,q,d$ の体と群、および全 $u$ について同じ数値パラメータ・ラベル集合・次数 $a_t$ を持つ構成を選ぶ。
+- $n=2^e,\ e\ge2$、$x^{2+8\varepsilon}\le n\le2x^{2+8\varepsilon}$。この $n,q,d$ の体 $E$ と群 $H=(\mathbb Z/4n\mathbb Z)^\times/\{1,-1\}$、および全 $u$ について同じ $b,m,k,T,T_2,a_t$ を持つ構成を選ぶ。群と表は [二次文字付き重み表](../RHP4/index.md#def-rhp4-weight-table) の設定である。
 - H0〜H11 が全 $u$ で同じ定数の上界 $K$ のもとで成り立つ。
 - $b=\exp(x^\varepsilon)$、$a_t>0$、$|a_t/b-x|\le1$、$m\ge x^{1/2-\varepsilon}$、$k\le n^2x^{1/2-\varepsilon}$。
 - 選択セル $(1,s)$、$s\in uT_2$ の重みは $b\le w\le b(1+1/(nx^2))$。その他のセルでは $a_t/w\ge\exp(x^{\varepsilon/3})/3$。
@@ -336,7 +378,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（H12からζの臨界線への帰着）**
 >
-> 第6節の H12 が成立し、RHP4 の補助評価と区間零点判定に用いる解析的定理を認める。このとき Riemann ζ関数の非自明零点は全て実部 $1/2$ を持つ。
+> 第6節の H12 が成立し、[補助評価 C](../RHP4/index.md#thm-rhp4-estimate-c) と [区間版の片側零点不存在判定](../RHP4/index.md#thm-rhp4-interval-landau) に用いる解析的定理を認める。このとき Riemann ζ関数の非自明零点は全て実部 $1/2$ を持つ。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -346,7 +388,7 @@ H12 で共通閾値を先に固定し、第5節の主不等式を各点で使う
 <!-- proof-start -->
 ### 証明
 
-$\varepsilon$ を固定する。十分大きな $x$ では第4節の閾値は $K,C_H,e_K$ だけで確定する。第5節の右辺の四項は H0、H12 により
+$\varepsilon$ を固定する。十分大きな $x$ では第4節の閾値は $K,C_H,e_K$ だけで確定する。[主不等式還元の規格化平均](#prop-rhp32-normalized-mean) の右辺の四項は H0、H12 により
 
 $$
 x/m\le x^{1/2+\varepsilon},\quad xm/k\le1,\quad
@@ -371,15 +413,39 @@ Theorem III.1.1 の (e) に相当する素数条件がその実零点を排除�
 
 従って [大きなスケールの一様余項評価 C](../RHP4/index.md#thm-rhp4-estimate-c) を奇数部分上界1、$\kappa=1$ で適用できる。
 
-[主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) のセル計算部分を用いる。
+[主不等式から片側余項評価への還元](../RHP4/index.md#thm-rhp4-main-to-remainder) の証明前半だけを再利用する。定理全体の仮定には $k$ の特定の漸近形があるが、以下の計算には不要である。
 
-そこでは選択列を全平行移動で平均して、非選択セルの総誤差を $O(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8}))$ と評価する。
+セル $i$ の余項を $R_i(y)$ と書く。RHP4 の文字展開によると各表で $P_{u,t,j}-M_{u,t,j}=\sum_i w_iR_i(a_t/w_i)$ であり、$R_i$ は [原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) $G_\chi$ の線形結合（係数絶対値の和は2以下）である。ここで $w_i=w_{u,j}(v,s)$。
 
-今回 $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ だからこれは $o(1)$。
+まず選択セルの重みを一律 $b$ にすると、固定した列 $s$ に対し $s=u\tau$ を満たす $u$ は各 $\tau\in T_2$ に対して $s\tau^{-1}$ の一つである。よって列の出現割合は $\delta=|T_2|/n$。行1の指示関数 $(1+\chi_q)/2$ と係数 $1-\chi_d$ を使うと、選択セルの添字集合を $I_u$ と書けば、主項を除いた後も
 
-選択セルの重みの差は $b/(nx^2)$ 以下なので同じ計算で規格化後 $O(1/x)$、$|a_t/b-x|\le1$ による評価点の差は $O(1+\log x)$ となる。
+$$
+\frac1n\sum_{u\in H}\sum_{i\in I_u}bR_i(a_t/b)
+=\frac{\delta b}{2}R_{q,d}(a_t/b).
+$$
 
-ここまでには $k$ の特定の漸近形は使わない。
+次に実際の重みに戻す。重み差 $\Delta=w_i-b$ は $0\le\Delta\le b/(nx^2)$ であり、正の部分関数の Lipschitz 上界1と RHP4 の Chebyshev 評価から一セルの余項差は $O(x\Delta)$。一表の選択セルは $n\delta$ 個だから全 $Dm$ 表の平均誤差を $B=Dmb\delta/2$ で割ると
+
+$$
+O\left(\frac{Dm\cdot n\delta\cdot b/(nx)}{Dmb\delta/2}\right)=O(1/x).
+$$
+
+非選択セルは補助評価 C を $y=a_t/w_i$ で使い、$|w_iR_i(y)|\le2a_t\exp(-x^{\varepsilon/8})$。一表に高々 $2n$ 個、$a_t\le b(x+1)$ なので規格化後の誤差は
+
+$$
+O\left(n(x+1)\delta^{-1}\exp(-x^{\varepsilon/8})\right)=o(1).
+$$
+
+最後の極限は $n\le2x^{2+8\varepsilon}$、$\delta^{-1}\le x^\varepsilon$ による。固定した $\varepsilon>0$ では指数減衰が任意の固定冪に勝る。
+
+評価点については $|a_t/b-x|\le1$。RHP4 の同じ証明の区分線形和の傾きの上界 $O(1+\log x)$ と、中心化項の導関数の上界（$|c_\chi|\le4\log x$）から $R_{q,d}(a_t/b)=R_{q,d}(x)+O(1+\log x)$ となる。従って $t,j$ で和を取れば
+
+$$
+\frac{1}{nB}\sum_u(P_u-M_u)
+=R_{q,d}(x)+O_\varepsilon(1+\log x).
+$$
+
+$O_\varepsilon$ は固定した $\varepsilon$ に依存してよいが、選んだ $x,q,d,u$ に依存しない上界定数を表す。
 
 よって
 
@@ -434,7 +500,7 @@ $$
 
 三つの別々の写像に対して整除性・小さい高さ・大きい階数が成立しても、それらを一つの写像の三性質として使うことはできない。
 
-整数格子上の例として、$\mathbb Z^2$ 上の行列 $\operatorname{diag}(2,0)$ は階数1で全成分が偶数、単位行列は階数2だが全成分偶数ではない。
+整数格子上の例として、標準基底 $e_1,e_2$ の像を列に並べた行列が $\operatorname{diag}(2,0)$ と単位行列 $I_2$ になる二写像を考える。前者は $(x,y)\mapsto(2x,0)$ なので像が $2\mathbb Z e_1$、階数1で像は $2\mathbb Z^2$ に含まれる。後者は $(x,y)\mapsto(x,y)$ なので像が $\mathbb Z^2$、階数2だが $e_1$ の像は $2\mathbb Z^2$ に入らない。全成分が偶数という行列条件は、基底の像がいずれも $2\mathbb Z^2$ に入ることと同値であり、整数係数の線形結合で任意の入力についても判定できる。
 
 この二例だけから階数2かつ全成分偶数という性質を同じ写像について結論できない。
 
@@ -444,11 +510,11 @@ Adriazola の捻りに関する OneChar、Count、階数4の保型性の伝播�
 
 [OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) の `Data.primeRemainder_le` は、固定した法 $q_0$ と素数 $d$ の規格化済み余項 $R_q(x)$（重み $1/r-1/x$ で中心化したもの）を使う。
 
-Rubinstein の $R_{q,d}(x)$ とは規格化も文字条件も違う。
+ここでは $R_q$ は [RHP2 の余項](../RHP2/index.md#def-rhp2-remainder) の固定法 $q_0$ での規格化を指す。Rubinstein の $R_{q,d}(x)$ とは規格化も文字条件も違う。以下 $m,a,b$ も可読Lean版のデータを指し、H12 の記号とは切り替える。
 
-前講の [共体積比較による主不等式](../RHP31/index.md#thm-rhp31-star) を使い、総余項を $D_{\rm tot}$ と書く。
+前講の [共体積比較による主不等式](../RHP31/index.md#thm-rhp31-star) を使い、総余項を $D_{\rm tot}$（同定理の $r_0$）と書く。
 
-$l=\log b>0$、$A_0,B_0'$ は二つの素点集合の個数、$f=\varphi(q_0)A_0$、$A_0/B_0'\le l$ とする。
+$l=\log b>0$、$A_0,B_0'$ は二つの素点集合の個数、$\varphi$ は Euler のトーシェント関数、$f=\varphi(q_0)A_0$、$A_0/B_0'\le l$ とする。$x_1$ は補助尺度で、$R_1$ は法1での余項である。
 
 両個数は正。
 
@@ -467,13 +533,13 @@ $$
 
 `eventually_exists_data_scales` は固定した許容パラメータと $0<\varepsilon<1/100$ に対し、十分大きな整数 $x$ ごとに $l\le2x^\varepsilon$、$m\ge\sqrt x$、$\log x_1\ge x^{\varepsilon/12}$ のデータを供給する。
 
-固定法の素数定理の任意冪対数減衰を用い、指数 $N\ge24/\varepsilon$ を選べば
+固定法の素数定理による任意冪対数減衰を用いる。暗黙の定数も吸収するため、整数指数 $N>24/\varepsilon$ を選べば
 
 $$
-(\log x_1)^{-N}\le x^{-N\varepsilon/12}\le x^{-2}.
+(\log x_1)^{-N}\le x^{-N\varepsilon/12}=o(x^{-2}).
 $$
 
-二つの補助余項にこれを使うと
+固定法での定数を掛けても $o(x^{-2})$ なので、十分大きな $x$ で二つの補助余項はそれぞれ $x^{-2}$ 以下となる。これを使うと
 
 $$
 R_{q_0}(x)\le64\varphi(q_0)x^{-1/2+6\varepsilon}
@@ -493,7 +559,7 @@ $$
 $m=2,A=3,\ell_g=5,S=40,C=14$ とする。$S-AC+mA\ell_g$ を求め、$\ell_g$ が1増え $C$ が2増えるとき値が変化するか確認せよ。
 
 <!-- solution-start -->
-$40-3\cdot14+2\cdot3\cdot5=28$。増分は $-3\cdot2+2\cdot3\cdot1=0$ なので値は28のままである。H2 と H4 で補助素数の対数が一致しないとこの相殺が壊れる。
+$40-3\cdot14+2\cdot3\cdot5=28$。増分は $-3\cdot2+2\cdot3\cdot1=0$ なので値は28のままである。H2 と H4 で同じ補助素数の対数を使うことが、この相殺の根拠である。
 <!-- solution-end -->
 
 <a id="ex-rhp32-a2"></a>
@@ -523,7 +589,7 @@ $m=3,A\ell_g=10,c_2B_0=2$ とする。局所補正の値が $9,12,8$ である�
 ### A4. 欠損率の役割
 - Level: A
 
-$\delta_p=1/2$、$U\log(1+R/U)=3$、$(\eta+4\sqrt e)R=6$ なら H8 の分数項はいくらか。$\delta_p=3/4$ ではどうか。
+$\delta_p=1/2$、$U\log(1+R/U)=3$、$(\eta_u+4\sqrt{e_u})R=6$ なら H8 の分数項はいくらか。$\delta_p=3/4$ ではどうか。
 
 <!-- solution-start -->
 分子は $4\cdot3+6=18$。前者は $18/(1-1/2)=36$。後者は $18/(1-3/4)=72$。H10 がなければ第4節で用いた逆数上界2は成立しない。
@@ -547,7 +613,7 @@ $\delta=4/16=1/4$、$a=32$、$B=8\cdot4\cdot2/(2\cdot4)=8$。$B_0=2\cdot16\cdot4
 ### B2. 定数の一様吸収
 - Level: B
 
-$K=1,C_H=2,e_K=3$ のとき第4節の $z$ の閾値を求めよ。$\varepsilon=1/10$ とした模型では $x$ のどの条件で満たすか。
+$K=1,C_H=2,e_K=3$ のとき [一平行移動の主不等式還元](#thm-rhp32-single-translate) の $z$ の閾値を求めよ。$\varepsilon=1/10$ とした模型では $x$ のどの条件で満たすか。
 
 <!-- solution-start -->
 $79(1+1)^2(1+2)(1+3)=79\cdot4\cdot3\cdot4=3792$。$z=x^{1/10}$ だから単調性より $x\ge3792^{10}$。$K,C_H,e_K$ を各 $x$ で選び直すとこの一つの閾値が使えるとは限らない。なおこの $\varepsilon$ は第4節の模型用で H12 の範囲ではない。
@@ -580,7 +646,7 @@ H12 では同じ素数で全ての構成条件を要求する。
 $\varepsilon=1/200$ とすると、固定法の対数減衰の指数 $N$ をいくらに取れば $x^{-2}$ 以下になるか。$m\ge\sqrt x,\ l\le2x^\varepsilon$ から第一誤差の指数も求めよ。
 
 <!-- solution-start -->
-$N\varepsilon/12\ge2$ より $N\ge24/\varepsilon=4800$。$l^6/m\le 2^6 x^{6/200-1/2}=64x^{-47/100}$。補助誤差は $x^{-2}$ と $2x^{-399/200}$ 以下で、両指数は $-47/100$ より小さい。従って $x\ge1$ で本文の係数 $64\varphi(q_0)+3$ の上界となる。
+対数冪そのものについては $N\varepsilon/12\ge2$ より $N\ge24/\varepsilon=4800$。素数定理の暗黙定数も吸収するには $N=4801$ と取る。$l^6/m\le 2^6 x^{6/200-1/2}=64x^{-47/100}$。補助誤差は $x^{-2}$ と $2x^{-399/200}$ 以下で、両指数は $-47/100$ より小さい。従って補助余項の評価が成立する十分大きな $x\ge1$ では、本文の係数 $64\varphi(q_0)+3$ の上界となる。
 <!-- solution-end -->
 
 <a id="ex-rhp32-c1"></a>
