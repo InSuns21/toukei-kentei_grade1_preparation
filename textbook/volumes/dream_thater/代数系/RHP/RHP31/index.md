@@ -315,7 +315,13 @@ $$
 
 $\operatorname{rd}_E$ は前講の根判別式である。$C_*\ge1,C_H\ge0,e_D,e_L\ge0$ を鎖の記録の定数・指数とする。
 
-$\mathcal W$ は有限非空の添字集合、$N_u,M_u,R$ は正階数のHermitian格子とする。$R^\vee$ は直後に説明する双対格子である。第2節の記号との対応は
+$\mathcal W$ は有限非空の添字集合、$N_u,M_u,R$ は正階数のHermitian格子とする。整数環を $\mathcal O_E$ とし、$R$ の代数的双対を
+
+$$
+R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)
+$$
+
+とする。これは整数環に値を取る $\mathcal O_E$ 線形写像の格子であり、各無限素点では双対ノルムを用いる。第2節の記号との対応は
 
 $$
 \mu^N_u=\mu(N_u),\qquad
@@ -339,7 +345,7 @@ $$
 
 正の重みで平均すると $s$ もこの最大値以下となり、$u_F\ge0$ である。
 
-原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾き、$R^\vee=\operatorname{Hom}_{\mathcal O_E}(R,\mathcal O_E)$ は $R$ の代数的双対（値が整数環に入る線形写像の格子）で、各無限素点では双対ノルムを用いる。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
+原稿 K1〜K8 の内容を以下に整理する。$\mu_{\min},\mu_{\max}$ は格子の最小・最大傾きである。$\mathcal I$ は指数損失、$g=\log(g_0g_1)$ は前講の二補助素数の対数である。
 
 - K1: $S-\Gamma\le C_*N_Tmby^{e_L}$、$0\le\mathcal I\le C_*N_Tmby^{e_L}$。
 - K2: 上側・下側の二つの傾き評価
@@ -660,7 +666,14 @@ $$
 A_j(\sigma)=\frac{(-1)^j}{j!}F^{(j)}(\sigma)
 $$
 
-を用いる。$F$ は実部を取った中心化和のMellin変換、$F^{(j)}$ は複素変数での $j$ 階微分である。正の留数 $c$ により
+を用いる。直前の不等式の左辺を実関数 $V(x)$ とすると、ここでの $F$ は前講と同じ積分
+
+$$
+F(s)=\int_1^\infty V(x)x^{-s-1}\,dx
+\qquad(\operatorname{Re}s>1)
+$$
+
+の有理型接続である。$F^{(j)}$ は複素変数 $s$ についての $j$ 階微分を表す。正の留数 $c$ により
 
 $$
 A_j(\sigma)=c(\sigma-\rho)^{-j-1}+O(r^{-j})
