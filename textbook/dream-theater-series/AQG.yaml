@@ -50,7 +50,7 @@ chapters:
     title: "二重光的座標と自由初期データ"
   - id: AQG12
     path: textbook/volumes/dream_thater/物理系/AQG/AQG12
-    status: planned
+    status: completed
     title: "光的制約方程式 I"
   - id: AQG13
     path: textbook/volumes/dream_thater/物理系/AQG/AQG13
