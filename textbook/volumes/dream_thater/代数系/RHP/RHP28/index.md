@@ -83,7 +83,21 @@ $$
 
 ## 3. 整数係数の群とK群を比べる
 
-$R=\mathcal O_L[1/p]$ は $p$ の冪を分母に許した整数環であり、$X=\operatorname{Spec}R$ は整数環のスペクトルから $S$ を取り除いたものに当たる。各整数 $n\ge1$ に対し、$M_n=(\mathbb Z/p^n)(e+1)$ は整数係数を $p^n$ で還元した有限離散加群とする。対応するエタール層は [有限係数のTate twist](../../ETO/ETO5/index.md#def-eto5-tate-twist) $\mu_{p^n}^{\otimes(e+1)}$ である（テンソル積は $\mathbb Z/p^n$ 上）。$H^j_{\mathrm{et}}$ はエタールコホモロジーを表す。
+$R=\mathcal O_L[1/p]$ は $p$ の冪を分母に許した整数環であり、$X=\operatorname{Spec}R$ は整数環のスペクトルから $S$ を取り除いたものに当たる。
+
+各整数 $n\ge1$ に対し、
+
+$$
+M_n=(\mathbb Z/p^n)(e+1)
+$$
+
+は整数係数を $p^n$ で還元した有限離散加群とする。対応するエタール層は [有限係数のTate twist](../../ETO/ETO5/index.md#def-eto5-tate-twist) により
+
+$$
+\mu_{p^n}^{\otimes(e+1)}
+$$
+
+である（テンソル積は $\mathbb Z/p^n$ 上）。$H^j_{\mathrm{et}}$ はエタールコホモロジーを表す。
 
 ここで算術的な $X$ に対する整数係数の記法 $H^j_{\mathrm{et}}(X,\mathbb Z_p(e+1))$ は、有限係数の導来大域切断 $R\Gamma_{\mathrm{et}}(X,M_n)$ の可算逆系に導来逆極限を取った複体の $j$ 次コホモロジーを指す。これは普通の層の逆極限のコホモロジーを取るという意味ではない。[導来逆極限のコホモロジー完全列](../../ETO/ETO8/index.md#thm-eto8-milnor) によって次数2で通常の群の逆極限と一致する条件をこれから確かめる。
 
@@ -132,7 +146,11 @@ $$
 
 次に次数1の有限性を示す。$M_1$ は自明な一次元 $\mathbb F_p$ 表現である。$\mu_p\subset L$ は $p=2$ でも成立する。原始 $p$ 乗根 $\zeta$ を選ぶと、$\bar a\mapsto\zeta^a$ は加法を乗法へ移す全単射で、両辺のGalois作用が自明だから $M_1\simeq\mu_p$ となる。
 
-ここで $R^\times$ は $R$ の単元群、$(R^\times)^p$ はその $p$ 乗の像とする。$\operatorname{Pic}(X)$ は可逆層の同型類をテンソル積で足す群であり、[Picard群とエタール1次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-picard-comparison) で学んだ群である。アーベル群 $C$ の $C[p]$ は $p$ 倍写像の核を表す。[Kummer列の低次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-kummer-cohomology) の第一列をこの $X$ と可逆な整数 $p$ に適用すると
+ここで $R^\times$ は $R$ の単元群、$(R^\times)^p$ はその $p$ 乗の像とする。
+
+$\operatorname{Pic}(X)$ は可逆層の同型類をテンソル積で足す群であり、[Picard群とエタール1次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-picard-comparison) で学んだ群である。アーベル群 $C$ の $C[p]$ は $p$ 倍写像の核を表す。
+
+[Kummer列の低次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-kummer-cohomology) の第一列をこの $X$ と可逆な整数 $p$ に適用すると
 
 $$
 0\to R^\times/(R^\times)^p
@@ -171,7 +189,18 @@ H^2(G_{L,S},\mathbb Z_p(e+1))
 \simeq H^2_{\mathrm{et}}(X,\mathbb Z_p(e+1)).
 $$
 
-最後に [Weibel, The K-book, VI.8, Theorem 8.2 および Theorem 8.4](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf) を引用する。数体の整数環に対し、奇素数、または全虚数体での素数2について、正偶数次数 $2e$ の $p$ 部分を $p$ を可逆にした環の $H^2_{\mathrm{et}}(X,\mathbb Z_p(e+1))$ と同定する。ここでは全虚数体、$e\ge1$ の仮定を満たす。ここで引用元の添字 $(p)$ は素数 $p$ での局所化を表す。正偶数次の整数環のK群は有限であるため、その局所化は $p$ 部分 $K_{2e}(\mathcal O_L)\{p\}$ と同型になる。実際、有限群を素数ごとの部分へ分けると、$p$ と異なる素数の部分はその素数を可逆にした時点で消え、$p$ 部分では $p$ と互いに素な整数倍はすでに可逆である。従って右端は有限Abel $p$ 群となる。
+最後に [Weibel, The K-book, VI.8, Theorem 8.2 および Theorem 8.4](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf) を引用する。数体の整数環に対し、奇素数、または全虚数体での素数2について、正偶数次数のK群を次のように同定する。
+
+$$
+K_{2e}(\mathcal O_L)_{(p)}
+\simeq H^2_{\mathrm{et}}(X,\mathbb Z_p(e+1)).
+$$
+
+ここでは全虚数体、$e\ge1$ の仮定を満たす。引用元の添字 $(p)$ は素数 $p$ での局所化を表す。
+
+正偶数次の整数環のK群は有限であるため、その局所化は $p$ 部分 $K_{2e}(\mathcal O_L)\{p\}$ と同型になる。実際、有限群を素数ごとの部分へ分けると、$p$ と異なる素数の部分はその素数を可逆にした時点で消え、$p$ 部分では $p$ と互いに素な整数倍はすでに可逆である。
+
+従って右端は有限Abel $p$ 群となる。
 <!-- proof-end -->
 
 例として $L=\mathbb Q(i)$ で $p=2,e=1$ とすれば $\mu_4\subset L$、$S$ は2上の一素点、$X$ の環は $\mathbb Z[i,1/2]$ であり、比較相手は $K_2(\mathbb Z[i])\{2\}$ となる。$p=3$ の場合は同じ体が $\mu_3$ を含まないため、本講の自明な法3指標を使う議論をそのまま適用できない。$L=\mathbb Q(\sqrt{-3})$ なら $\mu_3$ を含み、$p=3,e=2$ で比較相手は $K_4(\mathcal O_L)\{3\}$ になる。
@@ -421,7 +450,16 @@ $L=\mathbb Q(\sqrt{-3})$、$p=3$、$e=3$ とする。全虚数体と1の根の�
 $|S|=3$、$p=2$ の模型における Brauer 項の不変量の組を全て列挙せよ。$\operatorname{Pic}(X)/2\operatorname{Pic}(X)$ の位数が8なら有限係数の二次群の位数と $r$ の上界を求めよ。
 
 <!-- solution-start -->
-座標は0または $1/2$ で、和が整数の組を選ぶ。和が整数となるのは $1/2$ の個数が偶数のときである。従って全零の組と $(1/2,1/2,0)$、$(1/2,0,1/2)$、$(0,1/2,1/2)$ の計4個である。[Kummer列の低次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-kummer-cohomology) の第二列により二次群の位数は $8\cdot4=32=2^5$。[係数還元の単射](#prop-rhp28-rank) から $2^r\le2^5$、従って $r\le5$。
+座標は0または $1/2$ で、和が整数の組を選ぶ。和が整数となるのは $1/2$ の個数が偶数のときである。従って
+
+$$
+(0,0,0),\quad (1/2,1/2,0),\quad
+(1/2,0,1/2),\quad (0,1/2,1/2)
+$$
+
+の計4個である。
+
+[Kummer列の低次コホモロジー](../../ETO/ETO5/index.md#thm-eto5-kummer-cohomology) の第二列により二次群の位数は $8\cdot4=32=2^5$。[係数還元の単射](#prop-rhp28-rank) から $2^r\le2^5$、従って $r\le5$。
 <!-- solution-end -->
 
 <a id="ex-rhp28-a4"></a>
@@ -471,7 +509,19 @@ $Q=9m$ で $m=2^5\cdot7=224$ は3と互いに素である。ある $b$ で $3^bB
 $p=5$、$L=\mathbb Q(i)$ とする。法5円分指標が自明でないことを次数から示し、$e=1$ の係数 $M_1$ を $\mu_5$ と同一視できるか答えよ。
 
 <!-- solution-start -->
-$\mathbb Q(\mu_5)$ の次数は4、$L$ の次数は2なので包含は不可能であり、円分指標の像は自明でない。$\chi$ を法5円分指標（$\chi_p$ の法5還元）と書く。$M_1$ の指標は $\chi^2$、$\mu_5$ の指標は $\chi$。もし同型なら、その線形同型は基底を選ぶと非零スカラー $c$ 倍である。全群元 $g$ について $c\chi(g)^2=\chi(g)c$ であり、$c$ と $\chi(g)$ は $\mathbb F_5$ の単元なので $\chi(g)=1$ となって矛盾する。従ってこの捩りの係数に $\mu_5$ の Kummer列をそのまま使えない。根の仮定が重要なのは [生成元数評価](#prop-rhp28-rank) の係数の同定の段階である。
+$\mathbb Q(\mu_5)$ の次数は4、$L$ の次数は2なので包含は不可能であり、円分指標の像は自明でない。
+
+$\chi$ を法5円分指標（$\chi_p$ の法5還元）と書く。$M_1$ の指標は $\chi^2$、$\mu_5$ の指標は $\chi$。
+
+もし同型なら、その線形同型は基底を選ぶと非零スカラー $c$ 倍である。全群元 $g$ について
+
+$$
+c\chi(g)^2=\chi(g)c
+$$
+
+であり、$c$ と $\chi(g)$ は $\mathbb F_5$ の単元なので $\chi(g)=1$ となって矛盾する。
+
+従ってこの捩りの係数に $\mu_5$ の Kummer列をそのまま使えない。根の仮定が重要なのは [生成元数評価](#prop-rhp28-rank) の係数の同定の段階である。
 <!-- solution-end -->
 
 <a id="ex-rhp28-c1"></a>
