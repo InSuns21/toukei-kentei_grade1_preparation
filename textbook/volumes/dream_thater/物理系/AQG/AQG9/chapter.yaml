@@ -2,7 +2,7 @@ id: AQG9
 title: "光的超曲面の退化計量"
 volume: foundations
 status: supplementary
-prerequisites: [AQG3, AQG4, AQG5, GR34]
+prerequisites: [AQG3, AQG4, AQG5, GR34, MORS2]
 official_scope: []
 learning_objectives:
   - 光的法線と誘導形式の核・階数を計算する
