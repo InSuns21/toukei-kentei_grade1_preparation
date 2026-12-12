@@ -1,0 +1,41 @@
+chapter: TOP4D12
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D9]
+forward_references: []
+concepts:
+  - id: top4d.symmetric-grope
+    name: "対称 grope"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: top4d.capped-grope
+    name: "capped grope"
+    kind: definition
+    introduction: formal
+    requires: [top4d.symmetric-grope, top4d.signed-self-plumbing, mors.normal-framing]
+  - id: top4d.grope-stage-count
+    name: "grope の段別枚数"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.capped-grope]
+  - id: top4d.asymmetric-grope-height
+    name: "非対称 grope の高さ"
+    kind: definition
+    introduction: formal
+    requires: [top4d.capped-grope]
+  - id: top4d.grope-cap-separation
+    name: "両側の cap の分離"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.asymmetric-grope-height]
+  - id: top4d.grope-one-side-raising
+    name: "片側の高さ上げ"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.grope-cap-separation]
+  - id: top4d.grope-height-raising
+    name: "grope の高さ上げ"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.grope-one-side-raising]

@@ -1,0 +1,27 @@
+id: TOP4D12
+title: "capped grope・capsの交叉・height raisingの構成"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D9]
+official_scope: []
+learning_objectives:
+  - 対称 grope の段・付着円・先端曲線・cap・body を区別する
+  - 標準厚みとcapの局所交叉を積座標で説明する
+  - 各段の種数から曲面数とcap数を計算する
+  - 非対称高さの記録と片側の高さ上げを説明し有限回の反復を計算する
+  - 高さ上げの外部入力と円板埋込みに必要な追加条件を区別する
+definitions:
+  - { id: TOP4D12-DEF-01, name: "対称 grope" }
+  - { id: TOP4D12-DEF-02, name: "capped grope" }
+  - { id: TOP4D12-DEF-03, name: "非対称 grope の高さ" }
+theorems:
+  - { id: TOP4D12-PROP-01, name: "grope の段別枚数" }
+  - { id: TOP4D12-LEM-01, name: "両側の cap の分離" }
+  - { id: TOP4D12-LEM-02, name: "片側の高さ上げ" }
+  - { id: TOP4D12-THM-01, name: "grope の高さ上げ" }
+canonical_examples: [穴あきトーラスの二曲線, 高さ2の対称grope, capの横断交叉, 非対称高さの交互操作]
+problem_patterns: [TOP4D12-A1, TOP4D12-A2, TOP4D12-A3, TOP4D12-A4, TOP4D12-B1, TOP4D12-B2, TOP4D12-B3, TOP4D12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
