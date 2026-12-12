@@ -2,7 +2,7 @@ chapter: HM1-03
 scope: dream-theater
 coverage: complete
 prerequisites: [HM1-02, CATB7-05, AG3-06, AG3-07, AG3-08, AG3-11, AG2-06, AG2-07]
-forward_references: []
+forward_references: [category.graded-algebra]
 concepts:
   - id: hms.bounded-coherent-derived-category
     name: 連接層の有界導来圏
