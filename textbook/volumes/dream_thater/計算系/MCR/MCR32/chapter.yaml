@@ -1,0 +1,26 @@
+id: MCR32
+title: "Schnorr・DSA系署名"
+volume: foundations
+status: supplementary
+prerequisites: [MCR20, MCR23, MCR30]
+official_scope: []
+learning_objectives:
+  - Schnorr署名の生成と検証を計算し正当性を証明できる
+  - 二応答からの指数抽出の仮定を説明できる
+  - 署名模擬と分岐確率界からROMにおける帰着の損失を導出できる
+  - DSAの二種類の法を区別し正当性と一時乱数の条件を説明できる
+definitions:
+  - { id: MCR32-DEF-01, name: "Schnorr署名" }
+  - { id: MCR32-DEF-02, name: "DSA署名" }
+theorems:
+  - { id: MCR32-THM-01, name: "Schnorr署名の正当性" }
+  - { id: MCR32-THM-02, name: "Schnorrの二応答からの指数抽出" }
+  - { id: MCR32-THM-03, name: "問い合わせ番号を固定する分岐確率界" }
+  - { id: MCR32-THM-04, name: "Schnorr署名のROM安全性界" }
+  - { id: MCR32-THM-05, name: "DSA署名の正当性" }
+canonical_examples: [素数位数部分群での署名, 分岐確率の損失, DSAの再試行]
+problem_patterns: [MCR32-A01, MCR32-A02, MCR32-A03, MCR32-A04, MCR32-B01, MCR32-B02, MCR32-B03, MCR32-B04, MCR32-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

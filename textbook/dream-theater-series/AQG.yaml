@@ -70,7 +70,7 @@ chapters:
     title: "共変位相空間と光的流束"
   - id: AQG17
     path: textbook/volumes/dream_thater/物理系/AQG/AQG17
-    status: planned
+    status: completed
     title: "光的境界項と変分原理"
   - id: AQG18
     path: textbook/volumes/dream_thater/物理系/AQG/AQG18

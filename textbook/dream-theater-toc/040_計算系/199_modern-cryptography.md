@@ -32,3 +32,4 @@
 29. [MCR29 CCA安全な構成](textbook/volumes/dream_thater/計算系/MCR/MCR29/index.md)
 30. [MCR30 デジタル署名](textbook/volumes/dream_thater/計算系/MCR/MCR30/index.md)
 31. [MCR31 一方向関数からの署名](textbook/volumes/dream_thater/計算系/MCR/MCR31/index.md)
+32. [MCR32 Schnorr・DSA系署名](textbook/volumes/dream_thater/計算系/MCR/MCR32/index.md)

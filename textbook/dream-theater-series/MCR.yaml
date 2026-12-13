@@ -131,7 +131,7 @@ chapters:
     title: "一方向関数からの署名"
   - id: MCR32
     path: textbook/volumes/dream_thater/計算系/MCR/MCR32
-    status: planned
+    status: completed
     title: "Schnorr・DSA系署名"
   - id: MCR33
     path: textbook/volumes/dream_thater/計算系/MCR/MCR33
