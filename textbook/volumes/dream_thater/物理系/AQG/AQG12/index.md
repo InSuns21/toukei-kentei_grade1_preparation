@@ -233,7 +233,7 @@ $$
 \rho'(s)=p-\int_0^s a(t)\rho(t)\,dt.
 $$
 
-被積分関数が非負なので第一の不等式が従います。同じく積分初期値解の式で $(s-t)a(t)\rho(t)\ge0$ なので第二の不等式が従います。
+被積分関数が非負なので第一の不等式が従います。同じく[積分初期値解](#thm-aqg12-radius-integral)の式で $(s-t)a(t)\rho(t)\ge0$ なので第二の不等式が従います。
 
 $s>0$ で等号なら連続な非負関数の積分が零であるため、その関数は全区間で零です。$t<s$ で $(s-t)\rho(t)>0$ なので $a(t)=0$。連続性から端点 $t=s$ でも零です。逆に $a=0$ なら積分項が消えます。
 
@@ -260,7 +260,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-最初の零点 $s_0\le L$ があるとします。$0\le t<s_0$ では[集束評価](#prop-aqg12-focusing-bound)より $\rho(t)\le R+pt\le R+pL$。連続性によって $t=s_0$ でも同じ上界です。積分式で $p\ge0$ を使うと
+最初の零点 $s_0\le L$ があるとします。$0\le t<s_0$ では[集束評価](#prop-aqg12-focusing-bound)より $\rho(t)\le R+pt\le R+pL$。連続性によって $t=s_0$ でも同じ上界です。[積分初期値解](#thm-aqg12-radius-integral)の式で $p\ge0$ を使うと
 
 $$
 \rho(s_0)\ge R-M(R+pL)\int_0^{s_0}(s_0-t)\,dt.
@@ -279,9 +279,30 @@ $$
 2. 交差面で二つの初期勾配 $p_+(y),p_-(y)$ を与えます。
 3. [積分初期値解](#thm-aqg12-radius-integral)をそれぞれ適用し、正値区間で $q_\pm=\rho_\pm^2h_\pm$ を復元します。
 
-始点では $q_+(0,y)=q_-(0,y)=R(y)^2h_0(y)$ となります。従って[形状データの交差面整合](../AQG11/index.md#prop-aqg11-shape-data)の条件を満たします。例えば $b_0=1$ とし、$h_+(s)=\operatorname{diag}(e^{s},e^{-s})$、$h_-(r)=I$（二次単位行列）、$R=1,p_+=0,p_-=1$ なら $a_+=1/4,a_-=0$ なので $\rho_+(s)=\cos(s/2),\rho_-(r)=1+r$。両方とも始点で計量 $I$ を再現し、$0\le s<\pi,\ r\ge0$ で正定値です。
+始点では $q_+(0,y)=q_-(0,y)=R(y)^2h_0(y)$ となります。従って[形状データの交差面整合](../AQG11/index.md#prop-aqg11-shape-data)の条件を満たします。例えば $b_0=1$ とし、$h_+(s)=\operatorname{diag}(e^{s},e^{-s})$、$h_-(r)=I$（二次単位行列）、$R=1,p_+=0,p_-=1$ とします。第1節の対角形状の計算で $f=s/2$ と置くと $a_+=1/4$、一定形状では $a_-=0$ です。定係数解に初期条件を入れると
 
-交差面で $H_+$ の接ベクトルを $k$、$H_-$ の接ベクトルを $\ell$ とし、$g(k,\ell)=-1$ と規格化しても $k\mapsto \gamma k,\ \ell\mapsto \gamma^{-1}\ell$（$\gamma(y)>0$）の自由が残ります。[光的法線接続と面積勾配の規格化変換](../AQG11/index.md#prop-aqg11-boost)によれば初期勾配は $p_+\mapsto \gamma p_+,\ p_-\mapsto \gamma^{-1}p_-$ と変わります。光線ごとに $\gamma$ を一定に保って延長し、新しい媒介を $\tilde s=s/\gamma$ とすれば $d/d\tilde s=\gamma\,d/ds$。従って $\tilde h(\tilde s)=h(\gamma\tilde s)$ について $\tilde a(\tilde s)=\gamma^2a(\gamma\tilde s)$、$\tilde\rho(\tilde s)=\rho(\gamma\tilde s)$ です。ここからチルダ付き関数のプライムは新媒介 $\tilde s$ による微分です。$d\gamma/d\tilde s=0$ なので連鎖律で $\tilde\rho'=\gamma\rho'(\gamma\tilde s)$、$\tilde\rho''=\gamma^2\rho''(\gamma\tilde s)$ となり
+$$
+\rho_+(s)=\cos(s/2),\qquad \rho_-(r)=1+r.
+$$
+
+両方とも始点で計量 $I$ を再現し、$0\le s<\pi,\ r\ge0$ で正定値です。
+
+交差面で $H_+$ の接ベクトルを $k$、$H_-$ の接ベクトルを $\ell$ とし、$g(k,\ell)=-1$ と規格化しても $k\mapsto \gamma k,\ \ell\mapsto \gamma^{-1}\ell$（$\gamma(y)>0$）の自由が残ります。[光的法線接続と面積勾配の規格化変換](../AQG11/index.md#prop-aqg11-boost)によれば初期勾配は $p_+\mapsto \gamma p_+,\ p_-\mapsto \gamma^{-1}p_-$ と変わります。光線ごとに $\gamma$ を一定に保って延長し、新しい媒介を $\tilde s=s/\gamma$ とします。$\gamma>0$ なので可逆で、$d/d\tilde s=\gamma\,d/ds$ です。
+
+ここからチルダ付き関数のプライムは新媒介 $\tilde s$ による微分です。$\tilde h(\tilde s)=h(\gamma\tilde s)$ の逆行列は同じ切断点で元と一致し、形状の微分は $\tilde h'_{AB}=\gamma h'_{AB}(\gamma\tilde s)$ となります。二つの微分を縮約するので
+
+$$
+\tilde a(\tilde s)=\gamma^2a(\gamma\tilde s).
+$$
+
+同様に $\tilde\rho(\tilde s)=\rho(\gamma\tilde s)$ と置くと、$d\gamma/d\tilde s=0$ だから連鎖律で
+
+$$
+\tilde\rho'=\gamma\rho'(\gamma\tilde s),\qquad
+\tilde\rho''=\gamma^2\rho''(\gamma\tilde s).
+$$
+
+従って
 
 $$
 \tilde\rho''+\tilde a\tilde\rho
@@ -303,7 +324,19 @@ $$
 $b_0=1$、$h(s)=\operatorname{diag}(e^{2s^2},e^{-2s^2})$ とする。正定値性と行列式を確かめ、$a=D_s/8$ を求めよ。
 
 <!-- solution-start -->
-対角成分はともに正で、非零の $(x,z)$ に対し $e^{2s^2}x^2+e^{-2s^2}z^2>0$。積は1なので形状の条件を満たす。$h^{11}h'_{11}=4s,\ h^{22}h'_{22}=-4s$、非対角項は零。従って $D_s=16s^2+16s^2=32s^2$、$a=4s^2$ である。$\rho''=-4s^2\rho$ が面積の式となる。
+対角成分はともに正で、非零の $(x,z)$ に対し $e^{2s^2}x^2+e^{-2s^2}z^2>0$。積は1なので形状の条件を満たす。連鎖律で $h'_{11}=4se^{2s^2}$、$h'_{22}=-4se^{-2s^2}$ となる。逆行列の成分を掛けると
+
+$$
+h^{11}h'_{11}=4s,\qquad h^{22}h'_{22}=-4s.
+$$
+
+非対角項は零なので $D_s=16s^2+16s^2=32s^2$。従って $a=4s^2$ であり、面積の式は
+
+$$
+\rho''=-4s^2\rho
+$$
+
+となる。
 <!-- solution-end -->
 
 <a id="ex-aqg12-a02"></a>
@@ -327,7 +360,26 @@ $h'=0$ なので $a=0$。$\rho''=0$ を積分して $\rho'=p=-2$、$\rho=3-2s$�
 $a=2s,\ R=1,\ p=0$、$0\le s\le L$ とする。$g_0=1$ から第一近似 $\rho_1=g_0-Kg_0$ を計算し、初期値を確かめよ。
 
 <!-- solution-start -->
-[積分初期値解](#thm-aqg12-radius-integral)の積分操作は $Kg_0=\int_0^s(s-t)2t\,dt$。展開すると $2s(s^2/2)-2s^3/3=s^3/3$。従って $\rho_1=1-s^3/3$、$\rho_1'=-s^2$。$\rho_1(0)=1,\rho_1'(0)=0$ は一致する。ただし $\rho_1''+2s\rho_1=-2s^4/3$ であり、厳密解ではない。
+[積分初期値解](#thm-aqg12-radius-integral)の積分操作は
+
+$$
+(Kg_0)(s)=\int_0^s(s-t)2t\,dt
+=2s\frac{s^2}{2}-\frac{2s^3}{3}=\frac{s^3}{3}.
+$$
+
+従って
+
+$$
+\rho_1=1-\frac{s^3}{3},\qquad \rho_1'=-s^2.
+$$
+
+$\rho_1(0)=1,\rho_1'(0)=0$ は一致する。ただし $\rho_1''=-2s$ なので
+
+$$
+\rho_1''+2s\rho_1=-2s+2s(1-s^3/3)=-2s^4/3.
+$$
+
+従って厳密解ではない。
 <!-- solution-end -->
 
 <a id="ex-aqg12-a04"></a>
@@ -423,7 +475,15 @@ $$
 交差面で $b_0=1,\ R=2,\ p_+=2,\ p_-=-1$、規格化した光的法線に沿うアフィン媒介を $s,r$ とする。形状を $h_+(s)=\operatorname{diag}(e^{2s},e^{-2s})$、$h_-(r)=I$ とする。両面の計量を求め、$0\le s,r\le1$ で正定値か判定せよ。さらに $k\mapsto 3k,\ell\mapsto\ell/3$ の規格化変更後の係数、初期勾配、正値区間の対応を求め、真空時空全体の解を得たか説明せよ。
 
 <!-- solution-start -->
-$h_+$ の二成分は正で積は1、$h_-$ も同じ行列式で正定値。$h_+^{11}h'_{+11}=2,\ h_+^{22}h'_{+22}=-2$ より $D_s=8$、$a_+=1$。$h_-'=0$ より $a_-=0$。[積分初期値解](#thm-aqg12-radius-integral)により $\rho_+=2\cos s+2\sin s,\rho_-=2-r$（各式を二回微分して方程式を満たし、始点値と初期勾配も一致する）。
+両形状は対称で、非零の座標列 $(x,z)$ に対する二次形式はそれぞれ $e^{2s}x^2+e^{-2s}z^2$ と $x^2+z^2$ なので正である。行列式はともに1。$h_+^{11}h'_{+11}=2,\ h_+^{22}h'_{+22}=-2$ より $D_s=8$、$a_+=1$。$h_-'=0$ より $a_-=0$。
+
+定係数の方程式に初期条件を入れると候補は
+
+$$
+\rho_+=2\cos s+2\sin s,\qquad \rho_-=2-r.
+$$
+
+$\rho_+'=-2\sin s+2\cos s$、$\rho_+''=-\rho_+$、$\rho_-'=-1$、$\rho_-''=0$ なので方程式を満たし、始点値はともに2、勾配は2と $-1$ である。[積分初期値解](#thm-aqg12-radius-integral)によりこれが一意な解である。
 
 $0\le s\le1<\pi/2$ では $\cos s>0,\sin s\ge0$、$0\le r\le1$ では $\rho_-\ge1$。従って
 
