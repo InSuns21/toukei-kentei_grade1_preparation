@@ -196,7 +196,26 @@ $$
 
 ただし $H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
 
-例えば平坦時空の外向き光円錐で $q=r^2\gamma$（$\gamma$ は単位球面計量）、$r=R+s>0$、$k=\partial_t+\partial_r$、$\ell=(\partial_t-\partial_r)/2$ とします。$k(r)=1,\ell(r)=-1/2$、$g(k,\ell)=-1$ です。球面に直交する両法線の角方向微分は接方向だけなので $\omega=0$。$C=-q/(2r)$、$\tau=-1/r$、$T=\sigma=0$、[球面の曲率](../../../幾何系/GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)から $R[q]=2/r^2$ です。第一式の左辺は $1/r^2-2/r^2=-1/r^2$、右辺も $-1/r^2$。第二式は両辺零です。反対方向への膨張は、角方向の曲率によっても変わります。
+例えば平坦時空の外向き光円錐を考えます。単位球面計量を $\gamma$ とし、$r=R+s>0$ とします。
+
+$$
+q=r^2\gamma,\qquad k=\partial_t+\partial_r,\qquad
+\ell=(\partial_t-\partial_r)/2.
+$$
+
+この規格化では $k(r)=1,\ \ell(r)=-1/2,\ g(k,\ell)=-1$ です。球面に直交する両法線の角方向微分は接方向だけなので、法線接続は $\omega=0$ です。第二基本形式とその跡は
+
+$$
+C=-\frac{q}{2r},\qquad \tau=-\frac1r,\qquad T=\sigma=0.
+$$
+
+[球面の曲率](../../../幾何系/GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)から $R[q]=2/r^2$ です。第一式の左辺は
+
+$$
+\partial_s\tau+\theta\tau=\frac{1}{r^2}-\frac{2}{r^2}=-\frac{1}{r^2}
+$$
+
+となり、右辺も $-1/r^2$ です。第二式は両辺零です。反対方向への膨張は、角方向の曲率によっても変わります。
 
 ## 4. 順に解けば接続が定まる
 
@@ -206,7 +225,16 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（光的接続制約の逐次積分）**
-> 正値区間 $[0,L]$ 上の滑らかな切断面計量 $q=\rho^2 h$ が面積制約を満たすとする。交差面で滑らかな1形式 $\omega(0)$ と対称テンソル $C(0)$、宇宙定数 $\Lambda$ を与える。各光線上で[法線接続の輸送式](#prop-aqg13-normal-transport)と[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)を順に解くと、唯一の $\omega,\tau,T$ が得られ、$C=T+\tau q/2$ が復元される。$T$ は全区間で対称かつ跡零である。
+> 正値区間 $[0,L]$ 上の滑らかな切断面計量 $q=\rho^2 h$ が面積制約を満たすとする。交差面で滑らかな1形式 $\omega(0)$ と対称テンソル $C(0)$、宇宙定数 $\Lambda$ を与える。
+>
+> 各光線上で[法線接続の輸送式](#prop-aqg13-normal-transport)と[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)を順に解くと、唯一の $\omega,\tau,T$ が得られる。
+> $T$ は全区間で対称かつ跡零であり、第二基本形式は
+>
+> $$
+> C=T+\frac{\tau}{2}q
+> $$
+>
+> と復元される。
 <!-- formal-statement-end -->
 
 見取り図：$\omega,\tau$ は積分式で解きます。次に跡零条件の微分を使って $T$ の三つの対称成分を解く一次系を作り、その解が跡零条件を保つことを確かめます。
