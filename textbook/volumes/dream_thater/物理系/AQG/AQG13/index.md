@@ -12,7 +12,9 @@ $$
 R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
 $$
 
-とし、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡とします。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆ですが、[Ricci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により同じテンソルです。[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)で物質テンソルを零とした真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。
+とし、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡とします。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆です。[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)をLorentz直交枠の符号付き縮約に拡張した[GR6の命題](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により、同じテンソルになります。
+
+[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)で物質テンソルを零とした真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。
 
 光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量が正定値である区間だけを扱います。
 
@@ -120,7 +122,9 @@ $$
 -g(R(k,E_A)k,\ell).
 $$
 
-[Lorentz時空のRicci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)の後二変数の反対称性により零です。この代数的対称性は計量両立性・捩率零から従い、[GR6のLorentz直交枠での縮約](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)でも用いたものです。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
+[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)のLorentz版（[GR6の符号付き縮約と対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)）により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)の後二変数の反対称性により零です。この代数的対称性は計量両立性・捩率零から従います。
+
+角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
 
 $$
 (R(E_B,E_A)k)^{\rm tan}
