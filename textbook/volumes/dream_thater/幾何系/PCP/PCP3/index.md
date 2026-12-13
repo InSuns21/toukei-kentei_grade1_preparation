@@ -379,7 +379,9 @@ $F_*=\int_M\operatorname{tr}_g A\,dm$ を使えば第4節と一致します。F 
 
 単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。
 
-[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) と同じく [定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $R=n(n-1)/b$、体積は $V=\omega_n b^{n/2}$ です。$u=1/V$ は空間定数なので $\Delta u=0$。$u_t/u=-V'/V=-nb'/(2b)=R$ となり、共役熱方程式と総量1を満たします。
+[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) で扱った球面です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $R=n(n-1)/b$、体積は $V=\omega_n b^{n/2}$ です。$u=1/V$ は空間定数なので $\Delta u=0$。$u_t/u=-V'/V=-nb'/(2b)=R$ となり、共役熱方程式と総量1を満たします。
 
 $f=\log V-(n/2)\log(4\pi\tau)$ は空間定数。$b'=-2(n-1)$、$\tau'=-1$ を使うと
 
@@ -567,7 +569,9 @@ $$
 V=\omega_k\omega_\ell b^{k/2}d^{\ell/2}.
 $$
 
-[直積 Ricci フローの証明](../../RFL/RFL1/index.md#prop-rfl1-product-flow) の Ricci の因子分解と [定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により、正規直交基底での Ricci の対角値は $p/b$ が $k$ 個、$q/d$ が $\ell$ 個です。トレースは $R=kp/b+\ell q/d$ です。
+[Ricci フローの直積解](../../RFL/RFL1/index.md#prop-rfl1-product-flow) の証明で確認したとおり、Ricci は因子ごとの直和です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により、正規直交基底での Ricci の対角値は $p/b$ が $k$ 個、$q/d$ が $\ell$ 個です。トレースは $R=kp/b+\ell q/d$ です。
 
 $u=1/V$ は正で空間定数、総量1。対数微分すると
 
