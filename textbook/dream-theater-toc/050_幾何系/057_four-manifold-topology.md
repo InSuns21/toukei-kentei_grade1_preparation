@@ -15,3 +15,4 @@
 12. [TOP4D12 capped grope・capsの交叉・height raisingの構成](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12/index.md)
 13. [TOP4D13 円板埋込み定理の仮定・代数的双対球面・good group](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D13/index.md)
 14. [TOP4D14 円板埋込み定理の核心 I：grope／towerへの還元](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14/index.md)
+15. [TOP4D15 円板埋込み定理の核心 II：無限構成・局所平坦性と幾何的双対](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D15/index.md)
