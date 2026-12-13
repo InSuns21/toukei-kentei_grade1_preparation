@@ -147,7 +147,7 @@ KSの一致と両者の閉・向き付き・単連結という仮定を合わせ
 <!-- proof-start -->
 ### 証明
 
-単連結性から[分類データの命題の証明](#prop-top4d19-sphere-data)と同じ局所向きの移動で向きを選べます。[次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one)によって $H_1(M)=\pi_1(M)_{\mathrm{ab}}=0$ です。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた普遍係数とPoincaré双対性により $H_2(M)$ は有限階数自由群です。その階数を $b_2$ とすると、[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)により
+単連結性から[分類データの命題の証明](#prop-top4d19-sphere-data)と同じ局所向きの移動で向きを選べます。[次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one)によって $H_1(M)=\pi_1(M)_{\mathrm{ab}}=0$ です。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)と[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)により $H_2(M)$ は有限階数自由群です。その階数を $b_2$ とすると、[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)により
 
 $$
 \chi(M)=2-2b_1+b_2=2+b_2.
