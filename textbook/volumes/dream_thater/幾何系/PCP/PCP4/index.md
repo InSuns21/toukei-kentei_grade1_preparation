@@ -43,7 +43,7 @@ $$
 <!-- definition-example-start: def-pcp4-mu -->
 **定義の確認**：標準平坦3次元トーラス $M=(\mathbb R/(2\pi\mathbb Z))^3$ を考えます。各座標を周期 $2\pi$ で同一視した空でない閉多様体で、Euclid計量と向きは平行移動で保たれるので商の上に定まります。
 
-局所座標の計量行列は単位行列です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) から体積密度は1、[Levi-Civita接続の座標公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数はすべて零です。[曲率の座標公式](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) では接続係数の微分も積も零となるため $R=0$ です。従って $V=(2\pi)^3$ です。
+局所座標の計量行列は単位行列です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) から体積密度は1、[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数はすべて零です。[曲率の座標公式](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) では接続係数の微分も積も零となるため $R=0$ です。従って $V=(2\pi)^3$ です。
 
 $\tau=1$ とし、空間定数 $f_0=\log V-\frac32\log(4\pi)$ を選びます。滑らかで、密度の規格化は
 
@@ -85,7 +85,7 @@ $$
 f_\tau=\log V-\frac n2\log(4\pi\tau)
 $$
 
-は滑らかで、密度は $1/V$、積分は1、勾配は零です。従って [mu汎関数](#def-pcp4-mu) と nu の下限の定義から
+は滑らかで、密度は $1/V$、積分は1、勾配は零です。従って [Perelmanのmu汎関数](#def-pcp4-mu) はこの試験関数の W 以下です。また nu は全尺度の mu の下限なので
 
 $$
 \nu(g)\le\mu(g,\tau)
@@ -204,7 +204,7 @@ dV_{cg}=\sqrt{\det(cG)}\,dx^1\cdots dx^n
 =c^{n/2}dV_g.
 $$
 
-逆行列は $(cG)^{-1}=c^{-1}G^{-1}$ です。[勾配の座標公式](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate) から
+逆行列は $(cG)^{-1}=c^{-1}G^{-1}$ です。[Riemannian 勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate) から
 
 $$
 |\nabla f|_{cg}^2
@@ -212,7 +212,7 @@ $$
 =c^{-1}|\nabla f|_g^2.
 $$
 
-[Levi-Civita接続の座標公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に $cg$ を代入します。$c$ は空間定数なので
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) に $cg$ を代入します。$c$ は空間定数なので
 
 $$
 \Gamma^k_{ij}(cg)
