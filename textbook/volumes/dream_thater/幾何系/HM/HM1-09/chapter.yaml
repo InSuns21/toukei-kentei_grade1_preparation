@@ -1,0 +1,21 @@
+id: "HM1-09"
+title: "三角形の計数と$\\mu^2$、楕円曲線での積の例"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-08, CA8]
+official_scope: []
+learning_objectives:
+  - 三角形の入力と出力および境界順序を説明できる
+  - 面積重み付き三角形積の係数と有限性を説明できる
+  - 平坦トーラスの三直線の三角形を分類し面積と出力を計算できる
+  - 冪級数で積を計算し微分との整合性を説明できる
+definitions:
+  - { id: HM1-09-DEF-01, name: "面積重み付き三角形積" }
+theorems:
+  - { id: HM1-09-PROP-01, name: "平坦トーラスの三直線の三角形計数" }
+canonical_examples: [面積重みの有限計数データ, 切片1/3の三直線, 切片1/2の三直線]
+problem_patterns: [HM1-09-A01, HM1-09-A02, HM1-09-A03, HM1-09-A04, HM1-09-B01, HM1-09-B02, HM1-09-B03, HM1-09-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
