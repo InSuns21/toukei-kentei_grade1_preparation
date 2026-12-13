@@ -1,0 +1,48 @@
+chapter: MCR32
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR20, MCR23, MCR30]
+forward_references: []
+concepts:
+  - id: cryptography.schnorr-signature
+    name: "Schnorr署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Schnorr署名）"]
+    requires: [cryptography.digital-signature, cryptography.discrete-logarithm-problem]
+  - id: cryptography.schnorr-correctness
+    name: "Schnorr署名の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Schnorr署名の正当性）"]
+    requires: [cryptography.schnorr-signature]
+  - id: cryptography.schnorr-two-response-extraction
+    name: "Schnorrの二応答からの指数抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Schnorrの二応答からの指数抽出）"]
+    requires: [cryptography.schnorr-signature, cryptography.discrete-logarithm-problem]
+  - id: cryptography.forking-probability-bound
+    name: "問い合わせ番号を固定する分岐確率界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（問い合わせ番号を固定する分岐確率界）"]
+    requires: []
+  - id: cryptography.schnorr-rom-security
+    name: "Schnorr署名のROM安全性界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Schnorr署名のROM安全性界）"]
+    requires: [cryptography.schnorr-two-response-extraction, cryptography.forking-probability-bound, cryptography.signature-euf-cma, cryptography.random-oracle, cryptography.oracle-programming, cryptography.game-difference-event-bound]
+  - id: cryptography.dsa-signature
+    name: "DSA署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（DSA署名）"]
+    requires: [cryptography.digital-signature, cryptography.discrete-logarithm-problem]
+  - id: cryptography.dsa-correctness
+    name: "DSA署名の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（DSA署名の正当性）"]
+    requires: [cryptography.dsa-signature]
