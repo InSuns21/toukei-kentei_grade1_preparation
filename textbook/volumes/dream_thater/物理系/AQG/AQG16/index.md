@@ -356,7 +356,7 @@ $$
 滑らかな固定平坦背景で質量零の実スカラーの二摂動を $f_1=t^2,\ f_2=1$ とする。向き $dt\wedge dx\wedge dy\wedge dz$、計量符号 $(-,+,+,+)$ で [BHT18の固定背景スカラー場の流](../../BHT/BHT18/index.md#prop-bht18-scalar) $\mathcal J=f_1*df_2-f_2*df_1$ の外微分を求めよ。
 
 <!-- solution-start -->
-$df_2=0,\ df_1=2t\,dt$ です。Hodge作用素の定義から $dt\wedge *dt=-dt\wedge dx\wedge dy\wedge dz$ なので $*dt=-dx\wedge dy\wedge dz$ です。従って
+$df_2=0,\ df_1=2t\,dt$ です。[BHT18の固定背景スカラーの例で確認したHodge双対](../../BHT/BHT18/index.md#def-bht18-variation)では、1形式の内積にLorentz計量の符号を入れるので $dt\wedge *dt=-dt\wedge dx\wedge dy\wedge dz$ なので $*dt=-dx\wedge dy\wedge dz$ です。従って
 
 $$
 \mathcal J=2t\,dx\wedge dy\wedge dz,\qquad
