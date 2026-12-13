@@ -10,7 +10,9 @@ $M$ は滑らかな閉多様体（コンパクトで境界がない多様体）�
 
 各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
 
-各時刻の Riemann 体積要素を $dV_t$ とします。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
+各時刻の [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) を積分に用いる体積要素を $dV_t$ とします。向きと整合する固定局所座標 $(x^1,\ldots,x^n)$ では、計量成分 $g_{ij}=g(t)(\partial_i,\partial_j)$ の行列を $G=(g_{ij})$、その逆行列の成分を $g^{ij}$ と書きます。ここで $\partial_i=\partial/\partial x^i$ です。上下に重複する添字は $1$ から $n$ まで和を取ります。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により局所体積密度は $\sqrt{\det G}$ です。
+
+時間微分 $\partial_t=\partial/\partial t$ は空間座標を固定した偏微分であり、時間だけの関数 $b(t)$ の $b'$ は $db/dt$ を表します。積分後の量も時間だけの関数なので $d/dt$ で微分します。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
 
 $$
 \partial_t dV_t=-R\,dV_t.
@@ -20,7 +22,7 @@ $$
 
 $\Delta_t$ は [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) で、Euclid 空間では $\sum_i\partial_i^2$ となる符号を採用します。
 
-$\nabla_t$ は現在の計量による勾配、$|\cdot|_t$ はそのノルムです。
+$\nabla_t$ は現在の計量による [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient)、$|\cdot|_t$ はそのノルムです。例えば関数 $v$ の勾配は [勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate) により $\nabla_t v=g^{ij}\partial_jv\,\partial_i$ です。共変ベクトル $\xi=\xi_i dx^i$ の長さは逆計量で測り、二乗は $g^{ij}\xi_i\xi_j$ です。
 
 固定計量の熱方程式 $\partial_t v=\Delta_t v$ を、動く計量にそのまま適用したとします。体積要素の変分と積の微分から
 
@@ -39,7 +41,15 @@ $$
 
 終端時刻の密度を先に指定し、過去へ向かって広がるようにしたいとします。終端時刻からの距離を表す後退時間を $\tau=T-t$ と呼びます。
 
-$t$ が増えると $\tau$ は減り、$\partial_\tau=-\partial_t$ です（空間の点を固定します）。
+$t$ が増えると $\tau$ は減ります。時間の表示を変えた関数 $U(x,\tau)=u(x,T-\tau)$ では、空間の点 $x$ を固定して連鎖律を使うと
+
+$$
+\partial_\tau U(x,\tau)
+=\partial_tu(x,T-\tau)\frac{d(T-\tau)}{d\tau}
+=-\partial_tu(x,T-\tau).
+$$
+
+この対応を $\partial_\tau=-\partial_t$ と略記します。
 
 例えば $T=3$ なら $t=2$ で $\tau=1$、$t=1$ で $\tau=2$ となります。時間区間そのものを逆にしただけで、空間の点は動かしません。
 
@@ -52,7 +62,7 @@ $t$ が増えると $\tau$ は減り、$\partial_\tau=-\partial_t$ です（空�
 <!-- formal-statement-start -->
 > **定義（共役熱方程式）**
 >
-> 滑らかな非正規化 Ricci フロー $g(t)$ が時間区間 $[0,T]$（$T>0$）に与えられているとする。スカラー曲率を $R$、Laplace–Beltrami作用素を $\Delta_t=\operatorname{div}_{g(t)}\nabla_{g(t)}$ とする。滑らかな実数値関数 $u$ に対する方程式
+> 向きを定めた滑らかな閉 $n$ 次元多様体 $M$（$n\ge2$）上に滑らかな非正規化 Ricci フロー $g(t)$ が時間区間 $[0,T]$（$T>0$）に与えられているとする。スカラー曲率を $R$、Laplace–Beltrami作用素を $\Delta_t=\operatorname{div}_{g(t)}\nabla_{g(t)}$ とする。滑らかな実数値関数 $u$ に対する方程式
 
 $$
 \partial_t u=-\Delta_t u+Ru
@@ -68,11 +78,21 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp1-conjugate-heat -->
-**定義の確認**：平坦トーラス $M=(\mathbb R/2\pi\mathbb Z)^n$ の標準計量を固定します。計量成分は局所 Euclid 座標で単位行列なので Christoffel 係数も曲率も零、$R=0$ です。
+**定義の確認**：$n\ge2$ とし、各座標を $2\pi$ 周期で同一視した平坦トーラス $M=(\mathbb R/2\pi\mathbb Z)^n$ に標準向きと標準計量を入れ、時間によらず固定します。局所座標の移り変わりは平行移動なので滑らかで向きを保ち、基本領域の閉立方体の像としてコンパクトで、各点は開 Euclid 座標近傍を持つので境界がありません。
+
+局所座標基底で $g(\partial_i,\partial_j)=\delta_{ij}$（同じ添字なら1、異なれば0）です。従って $G=I_n$、$G^{-1}=I_n$、$\sqrt{\det G}=1$ です。任意の非零ベクトル $v=v^i\partial_i$ に対して $g(v,v)=\sum_i(v^i)^2>0$ なので正定値です。
+
+[Levi-Civita 接続の Christoffel 係数の公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により、計量成分の空間微分がすべて零であることから接続係数も零になります。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) では係数の微分と積がすべて零になり、Ricci 曲率とスカラー曲率も零です。
 
 [Ricci フローの定義](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) において $\partial_t g=0=-2\operatorname{Ric}$ です。
 
-$\Delta_t=\sum_i\partial_i^2$ となる理由は [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) に計量成分と体積密度1を入れると分かります。
+[Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) に計量成分と体積密度1を入れると
+
+$$
+\Delta_t u
+=\frac{1}{\sqrt{\det G}}\partial_i\bigl(\sqrt{\det G}\,g^{ij}\partial_j u\bigr)
+=\sum_{i=1}^n\partial_i^2u.
+$$
 
 $c=(2\pi)^{-n}$ とし、$0<a<1$ に対して
 
@@ -87,7 +107,7 @@ $$
 
 後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。
 
-固定背景計量 $g(T)$ と比較して、$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。
+固定背景計量 $g(T)$ と比較します。共変ベクトル（接空間上の線形汎関数）を $\xi=\xi_i dx^i$ とし、$|\xi|_{g(T)}$ は第1節の逆計量による長さです。$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。実際、コンパクトな基底 $M$ を有限個の局所自明化で覆い、それぞれの中のコンパクトな部分集合で覆い直せば、単位球面束はそれらとコンパクトな単位球面との積の有限和で覆われます。
 
 その上で $g^{ij}(T-\tau)\xi_i\xi_j$ は連続かつ正なので最小値 $c>0$ を持ちます。
 
@@ -171,7 +191,7 @@ $0\le t\le T<a^2/(2(n-1))$ とします。単位球面の断面曲率は1です�
 
 [定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) でこれを全方向について縮約すると $R=n(n-1)/b(t)$ です。
 
-計量行列の行列式は $b^n$ 倍になるため体積要素は $b^{n/2}$ 倍、全体積は
+[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) を使います。局所計量行列は $G(t)=b(t)G_{\rm unit}$ で、各列から $b(t)$ をくくると $\det G(t)=b(t)^n\det G_{\rm unit}$ です。$b(t)>0$ なので平方根を取ると体積要素は $b^{n/2}$ 倍、全体積は
 
 $$
 V(t)=\omega_n b(t)^{n/2}.
@@ -188,7 +208,7 @@ $$
 
 ### 3.2 境界があるときの違い
 
-例えば固定計量の区間 $[0,1]$ 上では $u(x,t)=e^{\pi^2t}\sin(\pi x)$ が $\partial_tu=-u_{xx}$ と零境界値を満たします。総量は $2e^{\pi^2t}/\pi$ で一定ではありません。実際
+例えば固定計量の区間 $[0,1]$ 上では $u(x,t)=e^{\pi^2t}\sin(\pi x)$ が $\partial_tu=-u_{xx}$ と零境界値を満たします。ここで $u_{xx}=\partial_x^2u$ は時刻を固定した二階空間微分です。総量は $2e^{\pi^2t}/\pi$ で一定ではありません。実際
 
 $$
 -\int_0^1u_{xx}\,dx
@@ -206,7 +226,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（共役熱方程式の正値性の保存）**
 >
-> 滑らかな閉多様体 $M$ 上に滑らかな Ricci フロー $g(t)$ と共役熱方程式の滑らかな解 $u$ が $[a,T]$（$a<T$）で与えられているとする。$u(\cdot,T)\ge m>0$、またスカラー曲率 $R(x,t)\le C$ が全点・全時刻で成り立つとする。このとき
+> 向きを定めた滑らかな閉 $n$ 次元多様体 $M$（$n\ge2$）上に滑らかな非正規化 Ricci フロー $g(t)$ と共役熱方程式の滑らかな解 $u$ が $[a,T]$（$a<T$）で与えられているとする。$u(\cdot,T)\ge m>0$、またスカラー曲率 $R(x,t)\le C$ が全点・全時刻で成り立つとする。このとき
 
 $$
 u(x,t)\ge m e^{-C(T-t)}>0
@@ -234,9 +254,21 @@ $w(\cdot,0)\ge m$ です。$L=T-a$ とし、$0<\varepsilon<m/(1+L)$ を取りま
 
 固定した $x_*$ でそれ以前は $w-b>0$ だったため $\partial_\tau(w-b)(x_*,\tau_*)\le0$ です。
 
-一方、空間的には $w-b$ が最小なので勾配が零、二階微分行列は半正定値です。
+一方、時刻 $\tau_*$ を固定すると $w-b$ は $x_*$ で最小です。$b$ は空間によらないので $\partial_i w(x_*,\tau_*)=0$ です。任意の座標方向 $v=(v^1,\ldots,v^n)$ に沿って局所座標で直線を取り、その上の一変数関数の二階導関数を計算すると
 
-正定値な逆計量との縮約が非負になるため $\Delta_{T-\tau_*}w\ge0$ です。よって
+$$
+v^iv^j\partial_i\partial_jw(x_*,\tau_*)\ge0.
+$$
+
+従って二階微分行列 $H=(\partial_i\partial_jw)$ は半正定値（任意の $v$ で $v^{\mathsf T}Hv\ge0$）です。[Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) の積の微分で生じる一階微分項は最小点で零です。この点で計量が単位行列になるよう座標を可逆な線形変換で選べば、逆計量も単位行列となり、各座標方向の二階微分が非負なので
+
+$$
+\Delta_{T-\tau_*}w(x_*,\tau_*)
+=g^{ij}\partial_i\partial_jw(x_*,\tau_*)
+=\sum_i\partial_i^2w(x_*,\tau_*)\ge0.
+$$
+
+よって
 
 $$
 \partial_\tau(w-b)
@@ -260,7 +292,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（Perelmanの対数密度）**
 >
-> $n$ 次元多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$T$ を固定した終端時刻、$\tau=T-t>0$、$dV_t$ を体積要素とし、$u$ を滑らかな正値関数とする。実数値関数 $f$ を
+> $n$ 次元多様体 $M$ 上の滑らかな非正規化 Ricci フロー $g(t)$ に沿って、$T$ を固定した終端時刻、$\tau=T-t>0$、$dV_t$ を体積要素とし、$u$ を滑らかな正値関数とする。実数値関数 $f$ を
 
 $$
 u=(4\pi\tau)^{-n/2}e^{-f},
@@ -352,17 +384,18 @@ $\widetilde f(x,\tau)=f(x,T-\tau)$ の時間微分は連鎖律で $-\partial_tf(
 
 ### 4.2 平坦熱核で係数を照合する
 
-ここだけ非コンパクトな Euclid 空間 $\mathbb R^n$ の固定標準計量を考えます。$R=0$ であり、[平坦熱核の計算](../../GA/GA5/index.md#thm-ga5-torus-gaussian) に現れた周期化前の Gaussian を
+ここだけ非コンパクトな Euclid 空間 $\mathbb R^n$ の固定標準計量を考えます。共役熱方程式と対数密度の発展式は点ごとの微分恒等式なので、閉多様体でなくても同じ局所計算が成立します。$R=0$ であり、[平坦熱核の計算](../../GA/GA5/index.md#thm-ga5-torus-gaussian) に現れた周期化前の Gaussian を
 
 $$
 u(x,t)=(4\pi\tau)^{-n/2}e^{-|x|^2/(4\tau)}
 $$
 
-と置きます。$z_i=x^i/(2\sqrt{\tau})$ と変数変換すると、$dx=(2\sqrt{\tau})^n dz$ なので
+と置きます。$z_i=x^i/(2\sqrt{\tau})$ と変数変換すると、変換の逆は $x^i=2\sqrt{\tau}\,z_i$ です。時刻を固定した変数変換の Jacobian 行列は $2\sqrt{\tau}\,I_n$ で行列式が正なので $dx=(2\sqrt{\tau})^n dz$ となり
 
 $$
 \int_{\mathbb R^n}u\,dx
-=\pi^{-n/2}\prod_{i=1}^n\int_{\mathbb R}e^{-z_i^2}\,dz_i=1.
+=\pi^{-n/2}\prod_{i=1}^n\int_{\mathbb R}e^{-z_i^2}\,dz_i
+=\pi^{-n/2}(\sqrt{\pi})^n=1.
 $$
 
 対数密度は $f=|x|^2/(4\tau)$。各成分の微分から
@@ -391,7 +424,13 @@ $$
 標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^2$ で終端時刻を $T=2$、$u(x,t)=1+b(t)\cos(2x^1)$ とする。共役熱方程式を満たし $b(2)=1/2$ となる $b$ を求め、$t=1$ での振幅を求めよ。
 
 <!-- solution-start -->
-平坦固定計量なので $R=0$。$\partial_tu=b'\cos(2x^1)$、$\Delta_tu=-4b\cos(2x^1)$ です。[共役熱方程式](#def-pcp1-conjugate-heat) に代入し、例えば $x^1=0$ で両辺を比較すると $b'=4b$。積分因子 $e^{-4t}$ を掛けると $(e^{-4t}b)'=0$ なので、終端値から
+平坦固定計量なので $R=0$。$\partial_tu=b'\cos(2x^1)$、$\Delta_tu=-4b\cos(2x^1)$ です。[共役熱方程式](#def-pcp1-conjugate-heat) に代入し、例えば $x^1=0$ で両辺を比較すると $b'=4b$。ここで $b'=db/dt$ です。積分因子 $e^{-4t}$ を掛けると、積の微分により
+
+$$
+\frac{d}{dt}(e^{-4t}b)=e^{-4t}(b'-4b)=0.
+$$
+
+したがって $e^{-4t}b$ は一定で、終端値 $b(2)=1/2$ から
 
 $$
 b(t)=\frac12 e^{4(t-2)}=\frac12 e^{-4\tau}.
@@ -431,7 +470,16 @@ $$
 固定 Euclid 平面上の $f(x,y)=x^2+2y^2$ と $u=C e^{-f}$（$C>0$ は定数）について $\Delta u/u$ を直接求め、$-\Delta f+|\nabla f|^2$ と照合せよ。
 
 <!-- solution-start -->
-$u_x=-2xu$ なので $u_{xx}=-2u-2xu_x=(-2+4x^2)u$。$u_y=-4yu$ なので $u_{yy}=-4u-4yu_y=(-4+16y^2)u$。従って
+$u_x=\partial_xu$、$u_{xx}=\partial_x^2u$ とし、$y$ に関しても同様に下付き添字で偏微分を表します。連鎖律と積の微分から
+
+$$
+\begin{aligned}
+u_x&=-2xu, & u_{xx}&=-2u-2xu_x=(-2+4x^2)u,\\
+u_y&=-4yu, & u_{yy}&=-4u-4yu_y=(-4+16y^2)u.
+\end{aligned}
+$$
+
+$u=Ce^{-f}>0$ で割ることができ、$\Delta u=u_{xx}+u_{yy}$ なので
 
 $$
 \frac{\Delta u}{u}=-6+4x^2+16y^2.
@@ -448,7 +496,7 @@ $$
 $\mathbb R^2$ の固定標準計量で、$\tau>0$、$p\in\mathbb R^2$ とする。$u=C(\tau)\exp(-|x-p|^2/(4\tau))$ の全積分が1となる $C(\tau)$ と Perelmanの対数密度 $f$ を求めよ。$\int_{\mathbb R}e^{-z^2}\,dz=\sqrt\pi$ を用いてよい。
 
 <!-- solution-start -->
-$z_i=(x^i-p^i)/(2\sqrt{\tau})$ と置くと $dx=4\tau\,dz_1dz_2$ です。積分は
+$\tau$ と $p$ を固定して $z_i=(x^i-p^i)/(2\sqrt{\tau})$ と置きます。逆変換 $x^i=p^i+2\sqrt{\tau}\,z_i$ の Jacobian 行列は $2\sqrt{\tau}\,I_2$、行列式は $4\tau>0$ なので $dx=4\tau\,dz_1dz_2$ です。積分は
 
 $$
 C(\tau)4\tau
@@ -497,10 +545,10 @@ $$
 
 体積要素を $dV_t$、$\Delta_t$ を現在の計量の Laplace–Beltrami作用素とする。
 
-$u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
+$u_t=\partial_tu$（空間点を固定）と略記し、滑らかな実数値関数 $q=q(x,t)$ に対して $u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
 
 <!-- solution-start -->
-[Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) から $\partial_t dV_t=(1/2)\operatorname{tr}_g h\,dV_t$。任意の滑らかな試験関数 $\phi$ に対し、積の微分を行うと
+[Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) から $\partial_t dV_t=(1/2)\operatorname{tr}_g h\,dV_t$。ここで $\operatorname{tr}_g h=g^{ij}h_{ij}$ は逆計量による縮約です。任意の滑らかな試験関数 $\phi$ に対し、$\phi_t=\partial_t\phi$ と略記して積の微分を行うと
 
 $$
 \frac{d}{dt}\int_M\phi u\,dV_t
@@ -531,7 +579,7 @@ $$
 f=\log\omega_3+\frac32\log b-\frac32\log(4\pi\tau).
 $$
 
-$b'=-4$、$\tau'=-1$ を代入すると
+$b'=db/dt=-4$、$\tau'=d\tau/dt=-1$ を対数の連鎖律 $\partial_t f=\tfrac32 b'/b-\tfrac32\tau'/\tau$ に代入すると
 
 $$
 \partial_tf=-\frac6b+\frac3{2\tau}.
@@ -584,13 +632,13 @@ $$
 4. $M$ が連結である場合、ある時刻で $E'(t)=0$ となる条件を求めよ。
 
 <!-- solution-start -->
-(1) [積分恒等式と質量保存](#thm-pcp1-duality) を $\phi$ に適用すると
+(1) $m'=dm/dt$、以下 $E'=dE/dt$ と書きます。これらは空間積分後の量の常微分です。[積分恒等式と質量保存](#thm-pcp1-duality) を $\phi$ に適用すると
 
 $$
 m'=\int_M(\partial_t\phi-\Delta_t\phi)u\,dV_t=0.
 $$
 
-(2) 勾配の積の法則から $\nabla_t(\phi^2)=2\phi\nabla_t\phi$。[Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) で積を微分して
+(2) 勾配の積の法則から $\nabla_t(\phi^2)=2\phi\nabla_t\phi$。[Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) から $\operatorname{div}_t(2\phi\nabla_t\phi)=2\phi\operatorname{div}_t(\nabla_t\phi)+2d\phi(\nabla_t\phi)$ となります。$d\phi(\nabla_t\phi)=g(t)(\nabla_t\phi,\nabla_t\phi)$ なので
 
 $$
 \Delta_t(\phi^2)
