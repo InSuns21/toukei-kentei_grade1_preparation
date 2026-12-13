@@ -17,3 +17,4 @@
 14. [TOP4D14 円板埋込み定理の核心 I：grope／towerへの還元](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14/index.md)
 15. [TOP4D15 円板埋込み定理の核心 II：無限構成・局所平坦性と幾何的双対](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D15/index.md)
 16. [TOP4D16 4次元topological surgeryと5次元topological h-cobordismの適用条件](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D16/index.md)
+17. [TOP4D17 Freedmanの存在定理：unimodular form・KSの整合](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D17/index.md)
