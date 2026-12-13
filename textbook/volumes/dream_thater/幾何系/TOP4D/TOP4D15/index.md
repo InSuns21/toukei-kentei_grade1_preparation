@@ -66,7 +66,11 @@ x=(1-v)e^{\mathrm{i}(\theta_0+\eta)},\qquad
 |\eta|<\delta,\quad 0\le v<\delta,\quad 0<\delta<1.
 $$
 
-角度の幅が $2\pi$ 未満で半径が正なので、この表示は一意で連続な逆を持ちます。横方向 $y=(y_1,y_2)$ と合わせて $(\eta,v,y_1,y_2)$ を取れば、芯は $y_1=y_2=0$、周囲の境界は $v=0$ です。この標準座標を $\phi:U\to V$ と書けば、$U$ を $D^2\times\mathring D^2$ の相対開集合に選べます。仮定により $h(U)$ は $N$ で相対開です。
+角度の幅が $2\pi$ 未満で半径が正なので、この表示は一意で連続な逆を持ちます。
+
+横方向 $y=(y_1,y_2)$ と合わせて $(\eta,v,y_1,y_2)$ を取れば、芯は $y_1=y_2=0$、周囲の境界は $v=0$ です。
+
+この標準座標を $\phi:U\to V$ と書けば、$U$ を $D^2\times\mathring D^2$ の相対開集合に選べます。仮定により $h(U)$ は $N$ で相対開です。
 
 $$
 \psi=\phi\circ h^{-1}:h(U)\to V
@@ -177,7 +181,20 @@ C=\{(z,s):|z|\le r\},\qquad
 D=\{(r,w):|w|\le s\}.
 $$
 
-二枝は $z=0$ と $w=0$ です。$C$ の境界は $(re^{\mathrm{i}\theta},s)$、$D$ の境界は $(r,se^{\mathrm{i}\varphi})$ で、$\theta,\varphi$ はそれぞれ円周の角度です。$C$ は $z=0$ と $(0,s)$ で、$D$ は $w=0$ と $(r,0)$ で一度ずつ交わります。横方向と枝方向がそれぞれ別の複素座標平面なので横断的です。従って $N$ 内では使えませんが、$M$ 内では使えます。修正後の cap $C',D'$ の境界はそれぞれ $C,D$ と同じです。
+二枝は $z=0$ と $w=0$ です。cap の境界は、円周角をそれぞれ $\theta,\varphi$ とすると
+
+$$
+\partial C=\{(re^{\mathrm{i}\theta},s):0\le\theta<2\pi\},\qquad
+\partial D=\{(r,se^{\mathrm{i}\varphi}):0\le\varphi<2\pi\}
+$$
+
+です。
+
+$C$ は $z=0$ の枝と $(0,s)$ で一度交わります。
+
+$D$ は $w=0$ の枝と $(r,0)$ で一度交わります。
+
+横方向と枝方向がそれぞれ別の複素座標平面なので横断的です。従って $N$ 内では使えませんが、$M$ 内では使えます。修正後の cap $C',D'$ の境界はそれぞれ $C,D$ と同じです。
 
 [対称収縮の cap 選択独立性](#lem-top4d15-cap-independence) を $M$ 内で適用します。修正後の cap からの収縮と、元の法円板を使う収縮 $R_0$ はホモトピックです。
 
@@ -277,7 +294,17 @@ $$
 2m-2k=2(m-k),\qquad 0\le k\le m.
 $$
 
-$k=m$ で零です。結果の円板を $\bar f_i$ とすると、元の境界を持つ互いに素な局所平坦埋込み円板であり、$\bar g_i$ は幾何的双対です。原典 Theorem A の結論には球面の標構も含まれます。第4節の管付けで球面のホモトピー類を保ったため、[群環係数の交叉数](../TOP4D13/index.md#def-top4d13-intersection) と [簡約自己交叉数](../TOP4D13/index.md#def-top4d13-reduced-self-intersection) は元の入力の値、すなわち $\lambda(\bar g_i,\bar g_i)=0$ と $\widetilde\mu(\bar g_i)=0$ のままです。前講と同様、必要なら双対交点と埋込み円板から離れた小4球内で cusp（局所的な折り返し）を加えて簡約前の自己交叉数 $\mu(\bar g_i)$ を $0$ にします。自己交叉公式から法束の Euler 数 $e(\bar g_i)$ は
+$k=m$ で零です。結果の円板を $\bar f_i$ とすると、元の境界を持つ互いに素な局所平坦埋込み円板であり、$\bar g_i$ は幾何的双対です。
+
+原典 Theorem A の結論には球面の標構も含まれます。第4節の管付けで球面のホモトピー類を保ったため、[群環係数の交叉数](../TOP4D13/index.md#def-top4d13-intersection) と [簡約自己交叉数](../TOP4D13/index.md#def-top4d13-reduced-self-intersection) は元の入力の値のままです。すなわち
+
+$$
+\lambda(\bar g_i,\bar g_i)=0,\qquad \widetilde\mu(\bar g_i)=0.
+$$
+
+前講と同様、必要なら双対交点と埋込み円板から離れた小4球内で cusp（局所的な折り返し）を加えて簡約前の自己交叉数 $\mu(\bar g_i)$ を $0$ にします。
+
+自己交叉公式から法束の Euler 数 $e(\bar g_i)$ は
 
 $$
 0=\lambda(\bar g_i,\bar g_i)
