@@ -1,0 +1,36 @@
+chapter: TOP4D14
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D12, TOP4D13]
+forward_references: []
+concepts:
+  - id: top4d.geometric-casson-lemma
+    name: "幾何的 Casson 補題"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.group-labelled-intersection-pairing]
+  - id: top4d.clifford-torus
+    name: "Clifford torus"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-double-point]
+  - id: top4d.dual-capped-surface
+    name: "双対 capped surface"
+    kind: definition
+    introduction: formal
+    requires: [top4d.capped-grope, top4d.geometric-dual-spheres]
+  - id: top4d.collar-push
+    name: "collar の押し出し"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: top4d.disc-to-grope-reduction
+    name: "双対を保つ grope への還元"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.dual-capped-surface, top4d.collar-push, top4d.grope-height-raising, top4d.geometric-casson-lemma]
+  - id: top4d.grope-to-tower-reduction
+    name: "双対を保つ tower への還元"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.disc-to-grope-reduction, top4d.good-group]
