@@ -4,7 +4,7 @@
 
 ## 1. 切断面上の接続を分解する
 
-滑らかな四次元時空で符号 $(-,+,+,+)$、真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。曲率作用素は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、Ricciテンソルは $X\mapsto R(X,Y)Z$ の跡です。
+滑らかな四次元時空で符号 $(-,+,+,+)$、真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、[Ricciテンソル](../../../幾何系/GEO/GEO16/index.md#def-geo16-ricci-scalar)は $X\mapsto R(X,Y)Z$ の跡です。
 
 光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量 $q$ が正定値である区間だけを扱います。$k=\partial_s$、$E_A=\partial_{y^A}$、$[k,E_A]=0$、$\nabla_k k=0$。補助光的法線 $\ell$ は各切断面に直交し、$g(k,\ell)=-1$ です。$\ell$ は $H$ から出る向きであって、ここではその方向への座標微分を指定していません。
 
@@ -73,7 +73,7 @@ $$
 -g(R(k,E_A)k,\ell).
 $$
 
-省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、曲率作用素が計量に関して反対称なので零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
+[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)により、ここでは $\\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
 
 $$
 (R(E_B,E_A)k)^{\rm tan}
@@ -99,7 +99,7 @@ $$
 
 ## 3. 反対方向の膨張とせん断を運ぶ
 
-切断面に固有の曲率も接続を決めます。$R[q]$ を二次元計量のスカラー曲率、$K=R[q]/2$ をGauss曲率とします。二次元の曲率は $K$ 一つで決まり、正規直交基底で曲率の反対称性から独立成分は $g(R^q(e_1,e_2)e_2,e_1)=K$ だけなので、切断面固有のRicciテンソルは $Kq$ です。
+切断面に固有の曲率も接続を決めます。$R[q]$ を二次元計量のスカラー曲率、$K=R[q]/2$ をGauss曲率とします。[断面曲率によるRiemann曲率テンソルの決定](../../../幾何系/GEO/GEO16/index.md#thm-geo16-sectional-determines-riemann)に従い二次元の曲率は $K$ 一つで決まり、正規直交基底で曲率の反対称性から独立成分は $g(R^q(e_1,e_2)e_2,e_1)=K$ だけなので、切断面固有のRicciテンソルは $Kq$ です。
 
 $\omega^A=q^{AB}\omega_B$、$|\omega|_q^2=q^{AB}\omega_A\omega_B$、$D_{(A}\omega_{B)}=(D_A\omega_B+D_B\omega_A)/2$ とします。
 
@@ -151,7 +151,7 @@ M_{AB}=\partial_s C_{AB}-C_A{}^D\chi_{DB}
 -\omega_A\omega_B-D_A\omega_B.
 $$
 
-時空曲率の対称性を用いると、Ricciの混合項 $-g(R(k,E_A)E_B,\ell)$ は $M_{AB}$、$-g(R(\ell,E_A)E_B,k)$ は $M_{BA}$ です。したがって
+[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)を用いると、Ricciの混合項 $-g(R(k,E_A)E_B,\ell)$ は $M_{AB}$、$-g(R(\ell,E_A)E_B,k)$ は $M_{BA}$ です。したがって
 
 $$
 \operatorname{Ric}(E_A,E_B)=P_{AB}+M_{AB}+M_{BA}.
@@ -196,7 +196,7 @@ $$
 
 ただし $H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
 
-例えば平坦時空の外向き光円錐で $q=r^2\gamma$（$\gamma$ は単位球面計量）、$r=R+s>0$、$k=\partial_t+\partial_r$、$\ell=(\partial_t-\partial_r)/2$ とします。$k(r)=1,\ell(r)=-1/2$、$g(k,\ell)=-1$ です。球面に直交する両法線の角方向微分は接方向だけなので $\omega=0$。$C=-q/(2r)$、$\tau=-1/r$、$T=\sigma=0$、$R[q]=2/r^2$ です。第一式の左辺は $1/r^2-2/r^2=-1/r^2$、右辺も $-1/r^2$。第二式は両辺零です。反対方向への膨張は、角方向の曲率によっても変わります。
+例えば平坦時空の外向き光円錐で $q=r^2\gamma$（$\gamma$ は単位球面計量）、$r=R+s>0$、$k=\partial_t+\partial_r$、$\ell=(\partial_t-\partial_r)/2$ とします。$k(r)=1,\ell(r)=-1/2$、$g(k,\ell)=-1$ です。球面に直交する両法線の角方向微分は接方向だけなので $\omega=0$。$C=-q/(2r)$、$\tau=-1/r$、$T=\sigma=0$、[球面の曲率](../../../幾何系/GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)から $R[q]=2/r^2$ です。第一式の左辺は $1/r^2-2/r^2=-1/r^2$、右辺も $-1/r^2$。第二式は両辺零です。反対方向への膨張は、角方向の曲率によっても変わります。
 
 ## 4. 順に解けば接続が定まる
 
@@ -286,7 +286,7 @@ $$
 
 例えば共通角座標で $\omega_+(0)=dy^1$、$\omega_-(0)=-dy^1$ なら整合します。非規格化の $L=k,\ N=e^{y^2}\ell$ なら $m=e^{y^2}$。$\omega_L=\omega_+$、$\omega_N=\omega_-+dy^2$ となり和は $dy^2=d_S\log m$ です。[規格化変換](../AQG11/index.md#prop-aqg11-boost)の $\zeta$ と本講の $\omega=-\zeta$ の符号の違いに注意します。
 
-交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる写像を $Y$ とすれば、論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
+交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる微分同相（滑らかで逆写像も滑らかな写像）を $Y$ とすれば、論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
 
 ## 6. 論文の面積変数との対応
 
