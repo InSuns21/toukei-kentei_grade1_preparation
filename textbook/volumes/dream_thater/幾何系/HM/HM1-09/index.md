@@ -135,10 +135,10 @@ $$
 
 閉円板上で $f$ は一様連続なので、半径を1へ近づけると次の一様収束が成り立つ。
 
-$
+$$
 \sup_{\theta}|f(\rho e^{i\theta})-f(e^{i\theta})|\longrightarrow 0
 \qquad (\rho\uparrow1).
-$
+$$
 
 元の像と $w$ の距離の最小値は正であるから、十分大きい $\rho<1$ では二つの曲線を直線補間しても $w$ を避ける。また境界近くに $w$ の逆像はない。
 
@@ -165,7 +165,7 @@ $n$ が偶数なら法1で $-1/6$、奇数なら法1で $1/3$。また異なる 
 
 <!-- formal-statement-start -->
 > **定理（曲面の正則三角形のFredholm指数）**
-> 曲面上の次数付きLagrange曲線の各交点で接直線が異なるとする。三つの境界印を固定し、第1節の境界順序と収束端を持つ正則三角形のCauchy–Riemann線形化を、通常のstrip状端のSobolev設定で考える。この作用素はFredholmであり、指数は
+> 曲面にgradingの基準を選び、次数付きLagrange曲線の各交点で接直線が異なるとする。三つの境界印を固定し、第1節の境界順序と収束端を持つ正則三角形のCauchy–Riemann線形化を、通常のstrip状端のSobolev設定で考える。この作用素はFredholmであり、指数は
 
 $$
 \operatorname{ind}D_u=|r|-|q|-|p|
@@ -174,7 +174,7 @@ $$
 > である。
 <!-- formal-statement-end -->
 
-この指数定理の解析的証明は本講の範囲外であり、Seidelの曲面での正則性理論およびTreumannの論文の第2.2–2.3節を参照されたい。本例の接直線は三対とも非平行で、全交点の次数は零である。[曲面の正則三角形のFredholm指数](#thm-hm1-09-triangle-index)にこれらの次数を代入すると指数は零になる。
+この指数定理の解析的証明は本講の範囲外であり、Seidelの曲面での正則性理論およびLekili–Treumannの論文の第2.2–2.3節（特に式 (2.3.1)）を参照されたい。本例の接直線は三対とも非平行で、全交点の次数は零である。[曲面の正則三角形のFredholm指数](#thm-hm1-09-triangle-index)にこれらの次数を代入すると指数は零になる。
 
 全射性は本例では直接確認できる。平坦な複素構造での線形化は通常のCauchy–Riemann作用素であり、境界条件は三つの直線の接方向、すなわち原点を通る直線となる。横断する端に収束する切断を取るので、核の切断 $\xi$ は角で零へ収束する。従って閉円板で連続、内部で正則である。各境界弧の $\xi$ の像を原点へ縮めると、その弧の接直線上に留まる。三接直線の和集合に属さない点について、境界の回転数は零である。上の偏角原理の論証で、そのような点は内部の像に現れない。非定数正則写像の像は開集合なのに三直線の和集合は内部を持たないため、$\xi$ は定数である。角で零なので $\xi=0$。指数零と核零から余核も零となり、線形化は全射である。従って各三角形は剛体解である。
 
@@ -414,5 +414,5 @@ $$
 ## 参考文献
 
 - [P. Seidel, Fukaya Categories and Picard–Lefschetz Theory](https://ems.press/books/zlam/2/contents), §13：曲面の正則多角形と自動正則性。
-- [D. Treumann, A symplectic look at the Fargues–Fontaine curve](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/abs/symplectic-look-at-the-farguesfontaine-curve/AC0E746D18D1D4CAE0F72420271A4082), §§1.3, 2.2–2.3, 2.7–2.8：トーラスの三角形積・面積係数・指数。
+- [Y. Lekili and D. Treumann, A symplectic look at the Fargues–Fontaine curve](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/abs/symplectic-look-at-the-farguesfontaine-curve/AC0E746D18D1D4CAE0F72420271A4082), §§1.3, 2.2–2.3, 2.7–2.8：トーラスの三角形積・面積係数・指数。
 - [A. Polishchuk and E. Zaslow, Categorical Mirror Symmetry: The Elliptic Curve](https://arxiv.org/abs/math/9801119)：楕円曲線の鏡像対応。
