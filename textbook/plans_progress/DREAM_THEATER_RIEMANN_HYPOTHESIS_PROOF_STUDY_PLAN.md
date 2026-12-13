@@ -1,11 +1,11 @@
-# DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP34）
+# DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP52）
 
 設計初版: 2026-11-23 JST / 文献更新: 2026-11-28 JST（Yu自然言語版・Lean対応表・第三者再ビルド報告、Sernau短縮Lean二版、Adriazola、Rubinstein）  
-状態: **進行中・計画上34講**（独立研究講読）。RHP1〜34の章本文・`chapter.yaml`・`knowledge.yaml`を追加し、系列manifestで進捗を管理する。横断監査は別途残る。証明の自然言語化の進展で講義数を変更してよい。  
+状態: **進行中・計画上52講**（独立研究講読、2026-12-13改訂）。RHP1〜34実装済み、RHP35〜52は追加の研究講読・横断監査単位としてplanned。系列manifestで進捗を管理する。横断責務の完了後にPLANをdoneへ移す。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
-## 1. 独立34講が必要な理由
+## 1. 独立研究講読が必要な理由
 
 2026年11月20日、Levent AlpögeはClaudeと発見したRH・Dirichlet L関数のGRHのLean形式証明を公開した。11月21日、Lean/Mathlib共同声明はRHの命題と形式証明を認証した。Michael Rubinstein（Waterloo）・Andrew Sutherland（MIT）の第三者検証もRHとDirichlet GRHを含む5つのLean定理の型・標準公理のみへの依存・kernel検査を報告する。一方、Rubinstein主導の解説は11月21日のv1（164頁）から11月22日のv2（265頁）へ拡充したが、主要不等式(M)の証明にはLeanから引用した入力が残り、人間が追える完全な数学的論文にはまだなっていない。v2は(M)を13個の仮定(H0)〜(H12)に還元し、構成対象・レムニスケートの具体例・外部定理の棚卸しを追加した。
 
@@ -145,7 +145,35 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 
 [Sutherland原版検証](https://math.mit.edu/~drew/grh/) と [短縮版検証](https://math.mit.edu/~drew/shortgrh/) の2026-11-27 17:27 UTC更新を確認。原版のlake comparator（v4.36.0）は11月25日に受理。固定コミット72fead10の可読版・compact版についても隔離ビルド、三公理、別実装kernel（nanoda、con-leche、con-ron、lean4lean）、型照合、paranoid Comparatorの受理を報告。可読版の小メモリ機での中断は検査未完了であり拒絶ではない。両短縮版の型と上位のMathlib定義は原版と一致するが、異なるMathlib版の下位定義を含む形式的同値性は未確認。自然言語稿の個別責務やK1代替案の閉鎖とは別である。RHP34でこの区別を扱う。全講の実装後も横断監査・未照合責務は残るため本PLANはplans_progressに保持する。
 
-## 3. 全34講の中心問いと証明責務
+
+### 2026-12-13追加文献調査と設計改訂（34→52講）
+
+RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR #5603で完了したが、自然言語再構成の横断責務は残る。追加18講は既存講の再録ではなく、実際の証明で用いられる特定の比較・一様性・原典適用を閉じる研究講読である。追加章はplannedとし、既存章のstatusを変更しない。
+
+| 固定資料・確認日 | 追加で得られた証拠と限界 |
+|---|---|
+| [Rubinsteinの資料ページ](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)（12/13閲覧） | 短縮版解説 v1.5.15（12/11改訂、61頁）、原版解説 v2（12/9改訂、265頁）。短縮版§§1–3、9–10の導出と§14の証明概略を区別。v1.5.15のbefore/after表はRallis・Siegel–Weilの実使用範囲を訂正し、等階数交換、相対捻りの規格化を具体化。A/B/Cの完全な自然言語証明ではない。 |
+| [Baiying Liu, arXiv:2611.38136v2](https://arxiv.org/abs/2611.38136v2)（12/1、698頁） | Sernau型の全6部を既存文献に基づく自然言語証明として提示する主資料候補。Part I共通族、II軌道積分、III theta上界、IV Selmer・合同、V下界、VI解析的帰結。著者は訂正への謝辞を記載。全証明の再計算・原典照合・独立査読は未確認。目次・導入の確認を全証明の認証としない。 |
+| [Dehaye–Fröhlich, arXiv:2612.04205v1](https://arxiv.org/abs/2612.04205v1)（12/2投稿）と[Hook-RH](https://github.com/DataDotFoundation/Hook-RH/tree/4538757eb0ba0c5b9de6cdaca481639cc2c12858) | 場所ごとの規格化、鎖行列式比、Fock hookとHall代数のGiambelli表示、指数の精密化。論文が参照するcommunity commitはc5a6c91c7753bcd3e11563c6637b538ecf31b89c。部分的・予備的結果であり、x^1000≤x1をx^290≤x1にする実験等を原版・別版の全条件に流用しない。 |
+| [Holtz, arXiv:2612.03144](https://arxiv.org/abs/2612.03144)（12/2投稿） | 第四冪標本における重み付き余項の片側平均からRHを得る別の解析的還元。theta鎖の有限素点の符号付き算術評価は導いていない。 |
+| [Adriazola固定コミット](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb)（12/13取得） | canonical 117頁（11/26）のAppendix Eは同一データの17残存グループ、JustRH 79頁（11/28表記）は未証明入力を明示。旧稿から新稿への移行は版ごとに扱う。Paper 1の12/11版は単一shift・疎meshでの算術仮定からRHを導く。 |
+| [Paper 1 Lean固定版](https://github.com/jimjamzola/JustRH-Lean/tree/a2961ca27047a5af607afc42a85296b28f3496ce) | CheckPaper1.leanの13結果、ArithmeticBound.leanのJustRH.arithmetic_rh は OneShiftArithmetic → RiemannHypothesis。標準3公理と独立再ビルドは著者の報告。算術仮定の消去ではない。 |
+| [community Lean](https://github.com/leanprover-community/riemann-hypothesis/tree/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e)（12/13取得） | 可読版からの継続整備。README上のsrc/Newとsrc/Lib、GUIDE・INDEX・REFERENCESを索引として使用。Sutherlandが独立認証した72fead10とは別の固定版。最新HEADそのものの独立kernel再検証は未実施。 |
+| [Yu固定版](https://github.com/sdyy1990/riemann-hypothesis/tree/f7eec2a1785ecf296dd4dc9653c59ede98cb08f2)（12/13取得） | v1.1 READMEで英語52頁・対応表58頁、31単位のAI監査、人間査読0と明記。参照索引として有用だが数学者査読済みとしない。 |
+| [圧縮法 arXiv:2612.13303](https://arxiv.org/abs/2612.13303)（12/8投稿） | 依存グラフに基づく自然言語化・証明の追跡に使う。要約の忠実性の評価を、算術の証明や原典確認の代替にしない。 |
+
+#### 五責務の更新判定と今回の具体的確認
+
+- 鎖とHecke（RHP10–15）：Adriazolaの旧稿とcanonical A_loc、Liu Part I/IIIを分離。RHP30の402の節点幅は合同調整には十分だが原版 szRow_nodeGap_blockLength の第一条件に不足するため本文を修正した。T_O≥x^377なら4T_O²≥4x^754、一方2ceil(x^402)≤2x^402+2。755で第一条件は漸近的に満たせるが他三条件を意味しない。旧稿に対するshare・レベル・テスト系、Aの整数性と短さはRHP35–37で追跡する。
+- 周期と重複度（RHP16–17）：canonical BとAppendix Eで同じ正規化写像の二モーメント・F6・F7が重要。旧稿§14の分類重複はSTATUSの訂正を採用。例：三つの項の値を(1,1,1)、二分類を{1,2},{2,3}とすると小計2+2=4で全和3ではない。符号付き和なら重複の補正項を制御する必要がある。RHP38–40で測度・軌道・跡を再構成する。
+- 高さと局所項（RHP18–22）：Rubinstein Step14の変更とDehaye–Fröhlichの場所ごとの再帰を採用。固定模型の高さ評価から深いレベルの一様性を推論しない。RHP41–44で格子・塔・組合せ論・補完の定数を分離する。
+- twisted places・K1（RHP23–29）：Adriazola現READMEは後続の旧版系原稿§17.4.3が元のコホモロジー論証に戻ったと記す。11/24固定稿のK理論代替案を撤回済み・証明済み・Lean採用済みのいずれとも断定しない。旧稿の一Frobenius評価の非単射性はRHP25でも注意済み。例：(Z/2)^2上の二指標(-1)^a,(-1)^bは元(1,1)で同値-1だが(1,0)で異なる。RHP45–49で重複度込みの評価、階数3/4、Euler系、Wach/Kisin、K理論原典を追う。
+- 組立てと外部入力（RHP30–34）：Adriazola Paper 1の式を再計算。Bcal/Q = (2x/δ2)(1/m+m/k)+4nm x^ε/(N_Tδ2)。m≥x^(1/2−ε)、k≥xm、δ2≥x^(−ε)、n/N_T≤2x^(ε/8)、m≤x^(1/2+ε/2)から各項は2x^(1/2+2ε)、2x^ε、8x^(1/2+21ε/8)以下。x^(5ε)を掛けるとO(x^(1/2+8ε))。これは算術仮定付きの帰着であり供給の証明ではない。RHP50–52に統合。
+- [Adriazolaの原典台帳](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/README.md)：主180行中、exact 3、derived 56、repairable 1、not external 10、specialist 12、source not located 98（子行込み381）。合計180を確認。別台帳Rubinstein 195形式エントリと母集団を混ぜない。98未入手の各原典を読んだことにはならない。Allen–Newton–Thorne Thm4.1とP1core、Kato Thm14.2(1)の係数・局所条件、unitary定数項、Taylor–Wiles–Kisin、Harris–Taylorの相互法則・Row0bを優先する。
+
+以上は資料の版・主張範囲と一部具体的推論の照合であり、五責務全部の独立再構成ではない。外部原典の全件閲覧、Liu全698頁の全証明、最新community Lean全体のビルドは未実施。以後の各講の成果物で残責務を実際に閉じる。旧稿の経路が新しい経路で不要と判明した場合も、対応する型・使用箇所と独立な帰結を証明して「当該経路では不採用」と記録し、無条件の定理へ昇格させない。
+
+## 3. 全52講の中心問いと証明責務
 
 初版の1〜5講の解析的出口を保ち、旧6〜23講を再配置・分割する。RHPは系列manifestの章IDを正本とし、実装済み章のIDは改名しない。以下の節番号はAdriazola 11/24固定版、H番号はRubinstein v2である。
 
@@ -213,6 +241,31 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 | RHP33 | 外部定理は原典の仮定を本当に満たすか | Rubinstein §III.13の195形式エントリとAdriazolaの外部境界・未登録領域を照合。局所大域対応、Siegel–Weil、測度、Wach/Hodge–Tate、K理論等の原典と適用を監査 |
 | RHP34 | 形式証明と人間向けの証明責務をどう照合するか | 原版・可読版・compact版の5最終宣言・3公理・独立kernel・statement matching、§18.7の残件とK1代替論証を版付きで整理し、A/B/Cの依存を比較。条件付き証明と無条件の認証を区別 |
 
+**第VII部：新資料を使った横断再構成（RHP35〜52）**
+
+| 講 | 中心問い・題名 | 直接依存の候補 | 固定資料での入口 | 具体的な証明・確認ゲート |
+|---|---|---|---|---|
+| RHP35 | 同一許容データと鎖のブロック長 | RHP11, RHP12, RHP30 | Adriazola JustRH Remark 7.1、原版 szRow_nodeGap_blockLength / HCVal、Liu §§4–7 | 節点幅の四条件、量化順・合同・全鎖への波及を追跡。402の反例と755の第一条件、1000の十分条件を区別。 |
+| RHP36 | 局所CM jetの利得と鋭い証人 | RHP9, RHP10, RHP12, RHP35 | Liu §§7.4, 7.5・Part III、canonical Appendix E（A_loc） | 一様な下界と達成する証人の違い、split/inert/ramified・標数・積分係数、整数分岐写像を同じデータ上で確認。 |
+| RHP37 | Hecke射影・局所分母と短形式の生成 | RHP13, RHP14, RHP15, RHP36 | Liu §§6–7・Part III、Rubinstein outline §12、New.Reduction.ShortAndEnough | 有限型射影、レベル指数、短い基底、Hecke損失・余長を分離してA(a)(b)の型と定数を閉じる。旧稿のshare/Z1を別経路として追跡。 |
+| RHP38 | seesawと測度付き周期写像 | RHP10, RHP16, RHP33, RHP37 | Liu §8、Rubinstein §11、canonical F0–F7 | 商測度・安定化群・Petersson内積、同じPoincaré写像への規格化、積分交換・絶対収束を確認。 |
+| RHP39 | 有限・無限軌道積分と二つのモーメント | RHP17, RHP38 | Liu §§9–12・Part II、canonical sections/b.tex | 対角と混合モーメントを同一写像で評価、近遠軌道と重複分類、切断から全積分への誤差、F6定数を確認。 |
+| RHP40 | 内形式の跡比較と貪欲な次元充填 | RHP17, RHP39 | Liu Part II、canonical B・Appendix E、New.enough_forms | 有限指標・formal degree、単位元と非単位元の跡、次元移送と作用素移送の差、翻訳数と像の次元を証明。 |
+| RHP41 | 積公式と捻り付き格子の行列式比 | RHP18, RHP19, RHP40 | Dehaye–Fröhlich §4・Appendix D、Hook-RH、Liu Part V | 各素点の正規化、指数の係数2、補完基底・鎖の行列式比を実際の定義で導く。 |
+| RHP42 | 塔の定数項・交換恒等式と収束範囲 | RHP20, RHP33, RHP41 | Rubinstein outline v1.5.15 Step14(a)–(d)、Liu Part V | Tate積分・小さいtheta積分、等階数の強近似、Weilの収束範囲 m>2n、doubling・定数関数のRallis公式、階数2の端点を別々に照合。 |
+| RHP43 | Fockのhook数・Hall代数とGiambelli再帰 | RHP14, RHP20, RHP41 | Dehaye–Fröhlich §4・Appendices B,C、Hook-RH | 分割のDurfee階数・腕脚、行列式恒等式、無限素点hook因子と有限素点Schur因子、既知の組合せ論と実使用の対応。 |
+| RHP44 | 深いレベルの高さ・補完基底と一様誤差 | RHP21, RHP22, RHP42, RHP43 | Liu Part V、canonical Appendix E（I,G,F,K,Aux）、Hook-RH bounds | Weber値と分岐写像の比較、局所積と格子の同一性、補完の長さ・分母・高さ、レベル依存の定数。改良尺度は固定版の検証範囲に限定。 |
+| RHP45 | 指標の分離とSelmer窓の局所条件 | RHP23, RHP24, RHP25, RHP35 | Liu Part IV、JustRH notes、canonical sections/finite.tex | Frobenius一個の評価の非単射性、重複度、±分解・p=2・拡大する捻りの範囲、Euler因子の局所条件を照合。 |
+| RHP46 | 可約残余表現・階数3と階数4の保型性 | RHP26, RHP27, RHP45 | Liu Part IV、Adriazola literature S3/S4、Rubinstein Step14(f) | P1core・RegDet・AdjointLiftingTheorem、Galois表現の構成と尖点性、局所大域整合・変形環の仮定を原典ごとに確認。 |
+| RHP47 | Euler系・Stickelberger関係と捻りの同時選択 | RHP25, RHP45, RHP46 | Liu Part IV–V、Rubinstein Step14(e)(f)、canonical Appendix E R | Chebotarev素点のℓ冪指標、相対Gaussノルム、局所条件と同一特殊化、分母に導手の費用が入るかを確認。 |
+| RHP48 | Kisin・Wach加群と整数theta合同 | RHP23, RHP24, RHP46, RHP47 | Liu Part IV・付録A、canonical sections/finite.tex、Adriazola literature S4 | 周期環・濾過の次数、結晶的持上げの整数比較・合同イデアル、非生成素点を含む全局所項の符号と長さ。 |
+| RHP49 | K1の二経路・K理論とエタール比較の原典 | RHP28, RHP29, RHP45, RHP48 | Adriazola 11/24固定稿 §17.4.3 vs 後続原稿、Liu Part IV、原版と可読版 | 旧代替案の安定範囲・Hurewicz核・逆極限・p=2,3・絶対定数を再計算し、実際のコホモロジー経路と区別。未成立なら不採用の根拠を残す。 |
+| RHP50 | 素数窓の一シフト判定と疎な標本化 | RHP3, RHP4, RHP30, RHP31, RHP35 | Adriazola Paper 1 (12/11) Thm6.2、Holtz arXiv:2612.03144 | 窓のmeshと単一shiftの量化、7誤差の規格化、片側判定を再現。Holtzの第四冪標本との別経路を比較し、算術入力を証明済みとしない。 |
+| RHP51 | 外部定理の適用・測度・定数の総合照合 | RHP33, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50 | Liu v2、Rubinstein v1.5.15、Adriazola literature ledger、community REFERENCES | 原典の定理・版・仮定を実際に読み、適用の二方向橋渡し、Haar/Petersson・mass/formal degree・相互法則、未入手原典の識別。 |
+| RHP52 | 全経路の同時性と自然言語証明の完成判定 | RHP34, RHP37, RHP40, RHP44, RHP49, RHP50, RHP51 | Liu §§46–47・全6部、Rubinstein 15 steps、canonical Appendix E、JustRH、arXiv:2612.13303 | 責務ごとの証拠を統合し、同一データ、定数・量化、最終命題まで追跡。原版・可読版・代替経路を混同せず、未証明／不採用／原典未確認を分類。 |
+
+候補の直接依存は着手時に実在するchapter.yaml/knowledge.yamlとcanonical anchorで確定する。章本文・meta・公開目次は各講の実装時に追加する。既存RHP1〜34のIDと公開anchorは維持する。五責務を横断する最後のRHP52では、責務ごとの結果表に参照先と再計算を残し、未確認事項を完了扱いしない。
+
 ## 4. 直接依存と導入順
 
 - RHP1〜5: ANT3,5,7,8・CA12・NTの必要結果。RHP3の窓定理の仮定・証明を確定してからRHP31で使用する。
@@ -247,6 +300,6 @@ RHPの証明責務表は原版Lean・可読版・compact版・Rubinstein・Adria
 
 ## 6. 状態と今後の更新
 
-RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜34を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
+RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜52を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
 
-**現行34講（11/28改訂でも維持）**。短縮版は同じ定理の形式証明と読解資料なので、追加の数学的中心問いが確定するまでは講数を増やさず、各講の証明ゲートを強化する。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。全体講数はANF22+IWA20+AFR24+RHP34=100講。
+**現行52講（12/13改訂、既存34講＋追加18講）**。11/28時点では34講を維持したが、新文献から具体的な未照合の中心問いを追加した。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。全体講数はANF22+IWA20+AFR24+RHP52=118講。
