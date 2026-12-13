@@ -19,3 +19,4 @@
 16. [TOP4D16 4次元topological surgeryと5次元topological h-cobordismの適用条件](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D16/index.md)
 17. [TOP4D17 Freedmanの存在定理：unimodular form・KSの整合](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D17/index.md)
 18. [TOP4D18 Freedmanの分類・一意性：単連結閉位相4多様体](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D18/index.md)
+19. [TOP4D19 ホモトピー4球面の交叉形式0・KS=0・S^4同相の導出](textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D19/index.md)
