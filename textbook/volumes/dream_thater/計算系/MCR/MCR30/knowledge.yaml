@@ -1,0 +1,48 @@
+chapter: MCR30
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR14, MCR15, MCR25]
+forward_references: []
+concepts:
+  - id: cryptography.digital-signature
+    name: "デジタル署名方式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（デジタル署名方式）"]
+    requires: [cryptography.security-parameter]
+  - id: cryptography.signature-euf-cma
+    name: "署名のEUF-CMA安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（署名のEUF-CMA安全性）"]
+    requires: [cryptography.digital-signature, cryptography.euf-cma, cryptography.negligible-function]
+  - id: cryptography.signature-suf-cma
+    name: "署名のSUF-CMA安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（署名のSUF-CMA安全性）"]
+    requires: [cryptography.signature-euf-cma, cryptography.suf-cma]
+  - id: cryptography.signature-euf-suf-implication
+    name: "署名の強偽造困難性と通常偽造困難性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（署名の強偽造困難性と通常偽造困難性）"]
+    requires: [cryptography.signature-euf-cma, cryptography.signature-suf-cma]
+  - id: cryptography.signature-euf-suf-separation
+    name: "署名のEUF-CMAとSUF-CMAの分離"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（署名のEUF-CMAとSUF-CMAの分離）"]
+    requires: [cryptography.signature-euf-cma, cryptography.signature-suf-cma]
+  - id: cryptography.hash-and-sign
+    name: "hash-and-sign方式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（hash-and-sign方式）"]
+    requires: [cryptography.digital-signature, cryptography.collision-resistant-hash]
+  - id: cryptography.hash-and-sign-security
+    name: "hash-and-signの正当性と偽造困難性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（hash-and-signの正当性と偽造困難性）"]
+    requires: [cryptography.hash-and-sign, cryptography.signature-euf-cma, cryptography.signature-suf-cma, cryptography.collision-resistant-hash]
