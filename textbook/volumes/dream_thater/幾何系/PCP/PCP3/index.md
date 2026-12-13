@@ -4,7 +4,17 @@
 
 前講の [F汎関数](../PCP2/index.md#def-pcp2-f-functional) は曲率と密度の勾配の二乗を積分する量でした。しかし球面が縮むと曲率は半径の二乗の逆数に比例して大きくなり、F 自体の値は尺度に依存します。時間と長さの二乗を対応させ、縮小する解を一定の尺度で比較できる量を作りましょう。
 
-$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。計量 $g$ に対して $dV_g$ を体積要素、$R$ をスカラー曲率、$\Delta=\operatorname{div}_g\nabla$ を Euclid 空間で $\sum_i\partial_i^2$ となる符号の Laplace–Beltrami作用素とします。$\nabla^2 f$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による関数 $f$ の Hessian、すなわち座標で $f_{ij}=\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f$ です。内積・ノルムは現在の計量を用います。正規直交基底では2共変テンソルのノルムの二乗は成分の二乗和です。
+$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。計量 $g$ に対して $dV_g$ を体積要素、$R$ をスカラー曲率とします。
+
+Laplace–Beltrami 作用素は $\Delta=\operatorname{div}_g\nabla$ とし、Euclid 空間で $\sum_i\partial_i^2$ となる符号を採用します。
+
+$\nabla^2 f$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による関数 $f$ の Hessian です。座標成分は
+
+$$
+f_{ij}=\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f
+$$
+
+です。内積・ノルムは現在の計量を用います。正規直交基底では2共変テンソルのノルムの二乗は成分の二乗和です。
 
 正の時間尺度 $\tau$ と滑らかな実関数 $f$ を使い、[Perelmanの対数密度](../PCP1/index.md#def-pcp1-log-density) の表示に従って
 
@@ -37,7 +47,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp3-w-entropy -->
-**定義の確認**：標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$ に標準向きと計量を入れます。[共役熱方程式の定義例](../PCP1/index.md#def-pcp1-conjugate-heat) と同じ閉多様体で、計量は正定値、接続係数は零、体積 $V=(2\pi)^n$、曲率 $R=0$ です。任意の $\tau>0$ に対して空間定数
+**定義の確認**：標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$ に標準向きと計量を入れます。[共役熱方程式の定義例](../PCP1/index.md#def-pcp1-conjugate-heat) と同じ閉多様体で、計量は正定値、接続係数は零、体積 $V=(2\pi)^n$、曲率 $R=0$ です。
+
+任意の $\tau>0$ に対して空間定数
 
 $$
 f=\log V-\frac n2\log(4\pi\tau)
@@ -63,7 +75,9 @@ $$
 
 ## 2. 時間発展と重み付き微分
 
-滑らかな非正規化 Ricci フロー $g(t)$ を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。正値の滑らかな実関数 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
+滑らかな非正規化 Ricci フロー $g(t)$ を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。
+
+正値の滑らかな実関数 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
 
 [対数密度の発展式](../PCP1/index.md#thm-pcp1-log-evolution) により
 
@@ -208,7 +222,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第2節の $f_t$ から $Lf=-P+n/(2\tau)$ です。従って空間微分について $\Delta Lf=-\Delta P$、$\nabla Lf=-\nabla P$。第3節で導いた二つの発展式と [非正規化 Ricci フローのスカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) の $LR=2|\operatorname{Ric}|^2$ を代入します。
+第2節の $f_t$ から $Lf=-P+n/(2\tau)$ です。従って空間微分について $\Delta Lf=-\Delta P$、$\nabla Lf=-\nabla P$。
+
+第3節で導いた二つの発展式と [非正規化 Ricci フローのスカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) の $LR=2|\operatorname{Ric}|^2$ を代入します。
 
 $$
 \begin{aligned}
@@ -308,7 +324,9 @@ $$
 
 ### 4.1 F の単調性を使った別計算
 
-$F_*=\int_M(R+|\nabla f|^2)dm$ と書きます。$f_*=-\log u=f+(n/2)\log(4\pi\tau)$ は空間定数だけずれるので勾配・Hessian は一致します。[F汎関数の単調性公式](../PCP2/index.md#thm-pcp2-monotonicity) を $f_*$ に適用すると $F_*'=2\int_M|A|^2dm$ です。
+$F_*=\int_M(R+|\nabla f|^2)dm$ と書きます。$f_*=-\log u=f+(n/2)\log(4\pi\tau)$ は空間定数だけずれるので勾配・Hessian は一致します。
+
+[F汎関数の単調性公式](../PCP2/index.md#thm-pcp2-monotonicity) を $f_*$ に適用すると $F_*'=2\int_M|A|^2dm$ です。
 
 $E=\int_M fdm$ と置くと、[積分恒等式](../PCP1/index.md#thm-pcp1-duality) と $Lf=-P+n/(2\tau)$ により
 
@@ -328,7 +346,9 @@ $F_*=\int_M\operatorname{tr}_g A\,dm$ を使えば第4節と一致します。F 
 
 ### 5.1 丸球面
 
-単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) と同じく $R=n(n-1)/b$、$V=\omega_n b^{n/2}$、$u=1/V$ なら $u_t=Ru=-\Delta u+Ru$ で総量1です。
+単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。
+
+[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) と同じく $R=n(n-1)/b$、$V=\omega_n b^{n/2}$、$u=1/V$ なら $u_t=Ru=-\Delta u+Ru$ で総量1です。
 
 $f=\log V-(n/2)\log(4\pi\tau)$ は空間定数。$b'=-2(n-1)$、$\tau'=-1$ を使うと
 
@@ -408,7 +428,9 @@ $\partial_t\log u=-(n/2)\tau'/\tau-f_t=n/(2\tau)-f_t$。空間微分では $\nab
 体積 $V$ の標準平坦トーラスの固定計量、一様密度 $u=1/V$、$\tau=T-t>0$ について W とその導関数を計算せよ。
 
 <!-- solution-start -->
-$R=\Delta u=u_t=0$ なので共役熱方程式を満たします。[A01](#ex-pcp3-a01) の $f$ は空間定数で、W は $\log V-(n/2)\log(4\pi\tau)-n$。微分すると $\mathcal W'=n/(2\tau)>0$。[単調性公式](#thm-pcp3-w-monotonicity) の右辺は $2\tau |g/(2\tau)|^2=n/(2\tau)$ で一致します。固定計量であっても $\tau$ が変わるため W は一定ではありません。
+$R=\Delta u=u_t=0$ なので共役熱方程式を満たします。[A01](#ex-pcp3-a01) の $f$ は空間定数で、W は $\log V-(n/2)\log(4\pi\tau)-n$。
+
+微分すると $\mathcal W'=n/(2\tau)>0$。[単調性公式](#thm-pcp3-w-monotonicity) の右辺は $2\tau |g/(2\tau)|^2=n/(2\tau)$ で一致します。固定計量であっても $\tau$ が変わるため W は一定ではありません。
 <!-- solution-end -->
 
 <a id="ex-pcp3-b01"></a>
@@ -437,7 +459,18 @@ $$
 滑らかな閉 Riemann 多様体で $(g,f,\tau)$ が規格化されている。$a>0$ に対して $(ag,f,a\tau)$ の規格化と W の値を調べよ。
 
 <!-- solution-start -->
-局所計量行列の行列式は $a^n$ 倍となるので体積要素は $a^{n/2}$ 倍です。密度の前係数は $a^{-n/2}$ 倍なので $dm$ は不変、総量1です。空間定数倍では Christoffel 係数の式の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続と2共変 Ricci は不変です。スカラー曲率は逆計量で縮約するため $a^{-1}R$、勾配二乗も $(ag)^{ij}f_if_j=a^{-1}|\nabla f|^2$。従って [PerelmanのWエントロピー](#def-pcp3-w-entropy) の括弧内は
+局所計量行列の行列式は $a^n$ 倍となるので体積要素は $a^{n/2}$ 倍です。密度の前係数は $a^{-n/2}$ 倍なので $dm$ は不変、総量1です。
+
+空間定数倍では Christoffel 係数の式の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続と2共変 Ricci は不変です。
+
+スカラー曲率と勾配二乗は逆計量で縮約するため、それぞれ
+
+$$
+R_{ag}=a^{-1}R_g,\qquad
+|\nabla f|_{ag}^2=(ag)^{ij}f_if_j=a^{-1}|\nabla f|_g^2
+$$
+
+です。従って [PerelmanのWエントロピー](#def-pcp3-w-entropy) の括弧内は
 
 $$
 a\tau(a^{-1}R+a^{-1}|\nabla f|^2)+f-n
@@ -455,7 +488,9 @@ $$
 2次元の一点で $g=I_2$、$\tau=1$、$A=\operatorname{diag}(0,1)$ とする。トレース条件 $\operatorname{tr}_g A=n/(2\tau)$ と単調性公式の被積分平方を比較せよ。
 
 <!-- solution-start -->
-トレースは1で、右辺 $2/(2\cdot1)=1$ と一致します。しかし $A-g/(2\tau)=\operatorname{diag}(-1/2,1/2)$。ノルムの二乗は $1/4+1/4=1/2$ なので $2\tau$ を掛けると1です。これはテンソルの代数的な反例であり、特定のフローの存在を主張してはいません。[単調性公式](#thm-pcp3-w-monotonicity) の等号判定には全成分が零になることが必要で、トレースだけでは不足します。
+トレースは1で、右辺 $2/(2\cdot1)=1$ と一致します。しかし $A-g/(2\tau)=\operatorname{diag}(-1/2,1/2)$。ノルムの二乗は $1/4+1/4=1/2$ なので $2\tau$ を掛けると1です。
+
+これはテンソルの代数的な反例であり、特定のフローの存在を主張してはいません。[単調性公式](#thm-pcp3-w-monotonicity) の等号判定には全成分が零になることが必要で、トレースだけでは不足します。
 <!-- solution-end -->
 
 <a id="ex-pcp3-b04"></a>
@@ -473,7 +508,9 @@ $$
 =\int_M(-2\Delta P+2\langle\nabla f,\nabla P\rangle+2|A|^2)dm.
 $$
 
-第2節で $w=P$ とした部分積分より第一項と第二項の積分が相殺し、$2\int_M|A|^2dm$ です。$w=f$ とした部分積分により $\int Pdm=\int(R+|\nabla f|^2)dm$。$f_*=-\log u=f+(n/2)\log(4\pi\tau)$ と空間定数だけ異なるため、[F汎関数の単調性公式](../PCP2/index.md#thm-pcp2-monotonicity) の右辺と一致します。
+第2節で $w=P$ とした部分積分より第一項と第二項の積分が相殺し、$2\int_M|A|^2dm$ です。$w=f$ とした部分積分により $\int Pdm=\int(R+|\nabla f|^2)dm$。
+
+$f_*=-\log u=f+(n/2)\log(4\pi\tau)$ と空間定数だけ異なるため、[F汎関数の単調性公式](../PCP2/index.md#thm-pcp2-monotonicity) の右辺と一致します。
 <!-- solution-end -->
 
 <a id="ex-pcp3-c01"></a>
@@ -484,7 +521,9 @@ $$
 $k,\ell\ge2$ とし、$S^k\times S^\ell$ に $g(t)=b(t)g_{\rm unit,k}\oplus d(t)g_{\rm unit,\ell}$ を入れる。$b=b_0-2(k-1)t>0$、$d=d_0-2(\ell-1)t>0$、$\tau=T-t>0$ とする。一様密度を用いて規格化し、W の導関数を直接計算して単調性公式と照合せよ。等号条件も求めよ。
 
 <!-- solution-start -->
-[直積 Ricci フロー](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により各因子の方程式を満たすので全体もフローです。$n=k+\ell$、$p=k-1,q=\ell-1$、単位球面体積を $\omega_k,\omega_\ell$ とします。直積の計量行列はブロック対角で、その行列式は両因子の行列式の積です。従って体積は $V=\omega_k\omega_\ell b^{k/2}d^{\ell/2}$、スカラー曲率は $R=kp/b+\ell q/d$ です。
+[直積 Ricci フロー](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により各因子の方程式を満たすので全体もフローです。$n=k+\ell$、$p=k-1,q=\ell-1$、単位球面体積を $\omega_k,\omega_\ell$ とします。
+
+直積の計量行列はブロック対角で、その行列式は両因子の行列式の積です。従って体積は $V=\omega_k\omega_\ell b^{k/2}d^{\ell/2}$、スカラー曲率は $R=kp/b+\ell q/d$ です。
 
 $u=1/V$ は正で空間定数、総量1。対数微分すると
 
@@ -517,7 +556,15 @@ k\left(\frac p b-\frac1{2\tau}\right)^2+
 \ell\left(\frac q d-\frac1{2\tau}\right)^2\right].
 $$
 
-直積の正規直交基底では Ricci の対角値は $p/b$ が $k$ 個、$q/d$ が $\ell$ 個で、混合成分は零です。Hessian は零で重みの積分は1なので [単調性公式](#thm-pcp3-w-monotonicity) と一致します。二つの二乗の係数は正なので等号は $b=2p\tau$ かつ $d=2q\tau$ と同値です。初期値を代入すると $b_0=2pT,d_0=2qT$。つまり両因子の縮小時刻が $T$ と一致する必要があり、その場合は全存在区間で等号となります。
+直積の正規直交基底では Ricci の対角値は $p/b$ が $k$ 個、$q/d$ が $\ell$ 個で、混合成分は零です。Hessian は零で重みの積分は1なので [単調性公式](#thm-pcp3-w-monotonicity) と一致します。
+
+二つの二乗の係数は正なので等号は $b=2p\tau$ かつ $d=2q\tau$ と同値です。初期値を代入すると
+
+$$
+b_0=2pT,\qquad d_0=2qT.
+$$
+
+つまり両因子の縮小時刻が $T$ と一致する必要があり、その場合は全存在区間で等号となります。
 <!-- solution-end -->
 
 ## 7. 次の講義へ
