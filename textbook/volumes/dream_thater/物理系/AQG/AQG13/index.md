@@ -4,15 +4,64 @@
 
 ## 1. 切断面上の接続を分解する
 
-滑らかな四次元時空で符号 $(-,+,+,+)$、真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、[Ricciテンソル](../../../幾何系/GEO/GEO16/index.md#def-geo16-ricci-scalar)は $X\mapsto R(X,Y)Z$ の跡です。
+滑らかな四次元時空で符号 $(-,+,+,+)$ を用います。$g$ は時空計量、$\Lambda$ は宇宙定数、$\nabla$ は時空計量の[Levi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)です。
 
-光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量 $q$ が正定値である区間だけを扱います。$k=\partial_s$、$E_A=\partial_{y^A}$、$[k,E_A]=0$、$\nabla_k k=0$。補助光的法線 $\ell$ は各切断面に直交し、$g(k,\ell)=-1$ です。$\ell$ は $H$ から出る向きであって、ここではその方向への座標微分を指定していません。
+[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は
 
-[AQG11の法線接続1形式](../AQG11/index.md#def-aqg11-normal-connection)は $\zeta_A=g(\nabla_{E_A}k,\ell)$ でした。本講では論文の $\varpi$ と同符号になるよう $\omega_A=-\zeta_A$ と書きます。$\omega_A$ は法線の規格化の角方向の変化を測る成分です（AQG10の回転テンソルとは別物です）。
+$$
+R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
+$$
+
+とし、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡とします。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆です。[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)をLorentz直交枠の符号付き縮約に拡張した[GR6の命題](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により、同じテンソルになります。
+
+[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)で物質テンソルを零とした真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。
+
+光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量が正定値である区間だけを扱います。
+
+[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)を用い、接ベクトルと計量を次のように表します。
+
+$$
+k=\partial_s,\qquad E_A=\partial_{y^A},\qquad q_{AB}=g(E_A,E_B).
+$$
+
+座標基底なので $[k,E_A]=0$、アフィン媒介なので $\nabla_k k=0$ です。光線ラベル $y$ を固定した成分の微分を、前講と同じく
+
+$$
+F'=\partial_s F=\frac{d}{ds}F(s,y)
+$$
+
+と書きます。テンソルに対する $\partial_s$ はこの座標基底での成分微分であり、共変微分 $\nabla_k$ とは区別します。$I$ は二次の単位行列、$\operatorname{diag}(a,b)$ は対角行列です。$dy^A$ は $dy^A(E_B)=\delta^A_B$ を満たす双対基底です。
+
+補助光的法線 $\ell$ は各切断面に直交し、$g(k,\ell)=-1$ です。$\ell$ は $H$ から出る向きであって、ここではその方向への座標微分を指定していません。
+
+[AQG11の法線接続1形式](../AQG11/index.md#def-aqg11-normal-connection)は $\zeta_A=g(\nabla_{E_A}k,\ell)$ でした。本講では論文の $\varpi$ と同符号になるよう $\omega_A=-\zeta_A$ と書きます。$\omega_A$ は法線の規格化の角方向の変化を測る成分です（[光学分解](../../GR/GR34/index.md#def-gr34-null-optics)の反対称な回転テンソルとは別物です）。
 
 [AQG10の光学分解](../AQG10/index.md#prop-aqg10-radius-equation)で扱った光線方向の変化を $\chi_{AB}=g(\nabla_{E_A}k,E_B)=\partial_s q_{AB}/2$、反対方向の変化を $C_{AB}=g(\nabla_{E_A}\ell,E_B)$ と書きます。後者も対称です。実際、計量両立性から $C_{AB}-C_{BA}=-g(\ell,[E_A,E_B])=0$ です。
 
-$D$ は各切断面の計量 $q$ のLevi-Civita接続であり、角方向だけを微分します。添字の上げ下げには $q,q^{-1}$ を使い、上下の反復添字は和を取ります。二つの跡 $\theta=q^{AB}\chi_{AB}$、$\tau=q^{AB}C_{AB}$ はそれぞれの方向の膨張、二つの跡零成分は $\sigma=\chi-\theta q/2$、$T=C-\tau q/2$ です。一般の対称二階テンソル $U$ の跡零部分を $U^{\rm TF}=U-(q^{AB}U_{AB})q/2$ と表します。
+$D$ は各切断面の計量 $q$ のLevi-Civita接続であり、$D_A=D_{E_A}$ は $s$ を固定した角方向の共変微分です。スカラーには $D_A f=\partial_{y^A}f$ となります。角添字 $A,B,C,D$ は $1,2$ を動き、上下の反復添字は和を取ります。逆行列の成分を $q^{AB}$ とし、例えば $U_A{}^B=q^{BC}U_{AC}$ と添字を上げます。上付き二添字は両方を上げた成分です。
+
+[面積・形状分解](../AQG10/index.md#def-aqg10-area-shape)を使い、$s$ に依存しない基準密度 $b_0(y)>0$ に対して
+
+$$
+q=\rho^2h,\qquad \rho>0,\qquad \det h=b_0^2
+$$
+
+とします。すると $\sqrt{\det q}=\rho^2 b_0$ です。二つの方向の膨張と跡零成分をそれぞれ
+
+$$
+\begin{aligned}
+\theta&=q^{AB}\chi_{AB}, & \tau&=q^{AB}C_{AB},\\
+\sigma&=\chi-\frac{\theta}{2}q, & T&=C-\frac{\tau}{2}q
+\end{aligned}
+$$
+
+と表します。一般の対称二階テンソル $U$ の跡零部分は
+
+$$
+U^{\rm TF}=U-\frac{q^{AB}U_{AB}}{2}q
+$$
+
+です。二次元では $q^{AB}q_{AB}=2$ なので、確かに $q^{AB}U^{\rm TF}_{AB}=0$ です。正規直交基底では $q_{AB}=\delta_{AB}$ なのでこの縮約は行列の対角成分の和になりますが、一般座標での行列の跡とは異なります。
 
 時空接続を基底 $k,\ell,E_1,E_2$ で展開すると
 
@@ -42,7 +91,7 @@ $\operatorname{Ric}(k,E_A)=0$ は、角方向への光線の変化を制約し�
 
 <!-- formal-statement-start -->
 > **命題（光的法線接続の輸送式）**
-> 滑らかな四次元Lorentz時空の光的超曲面で、アフィン媒介 $s$ の接ベクトル $k$ と可換な切断面座標基底 $E_A$ を用いる。$q$ を正定値切断面計量、$\ell$ を $g(k,\ell)=-1$ の補助光的法線とする。$\omega_A=-g(\nabla_{E_A}k,\ell)$、$\chi_{AB}=\partial_s q_{AB}/2$、$\theta=\operatorname{tr}_q\chi$、$\sigma=\chi-\theta q/2$ とすると、
+> 滑らかな四次元Lorentz時空の光的超曲面で、アフィン媒介 $s$ の接ベクトル $k$ と可換な切断面座標基底 $E_A$ を用いる。$q$ を正定値切断面計量、$D$ をそのLevi-Civita接続、$\ell$ を $g(k,\ell)=-1$ の補助光的法線とする。曲率とRicciの符号は第1節の規約とする。$\omega_A=-g(\nabla_{E_A}k,\ell)$、$\chi_{AB}=\partial_s q_{AB}/2$、$\theta=\operatorname{tr}_q\chi$、$\sigma=\chi-\theta q/2$ とすると、
 
 $$
 \operatorname{Ric}(k,E_A)
@@ -73,7 +122,9 @@ $$
 -g(R(k,E_A)k,\ell).
 $$
 
-[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
+[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)のLorentz版（[GR6の符号付き縮約と対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)）により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)の後二変数の反対称性により零です。この代数的対称性は計量両立性・捩率零から従います。
+
+角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
 
 $$
 (R(E_B,E_A)k)^{\rm tan}
@@ -95,7 +146,32 @@ $$
 [面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)で $\theta=2\rho'/\rho$ でした。従って $\partial_s(\rho^2)=\theta\rho^2$、両辺に $\rho^2$ を掛けると左辺が $\partial_s(\rho^2\omega_A)$ になります。積分して $\rho^2>0$ で割れば主張の式です。逆にこれを微分すれば方程式と初期条件を満たします。二解の差について $\partial_s(\rho^2\Delta\omega_A)=0$、初期差は零なので一意です。
 <!-- proof-end -->
 
-例えば $q=(1+s)^2 I$、$s\ge0$ の平面ラベル模型で $\sigma=0,\theta=2/(1+s)$ は角方向に一定です。従って源が零で、$\omega(0)=dy^1$ なら $\omega(s)=(1+s)^{-2}dy^1$。直接微分して $\partial_s\omega_1=-2(1+s)^{-3}$、$\theta\omega_1=2(1+s)^{-3}$ と相殺します。面積が増すと源のない接続成分は薄まります。この例は輸送方程式の解で、時空全体の解を指定したものではありません。
+例えば $q=(1+s)^2I$、$s\ge0$ の平面ラベル模型では、計量成分は座標基底の内積の行列です。非零の $X=x^AE_A$ に対し
+
+$$
+q(X,X)=(1+s)^2((x^1)^2+(x^2)^2)>0.
+$$
+
+したがって正定値であり、切断面の変形と逆計量は
+
+$$
+\chi=(1+s)I,\qquad q^{-1}=(1+s)^{-2}I.
+$$
+
+縮約と跡零射影から
+
+$$
+\theta=\frac{2}{1+s},\qquad \sigma=\chi-\frac{\theta}{2}q=0
+$$
+
+となり、いずれも角方向に一定です。従って源が零で、$\omega(0)=dy^1$ なら $\omega(s)=(1+s)^{-2}dy^1$ です。直接微分して
+
+$$
+\partial_s\omega_1=-2(1+s)^{-3},\qquad
+\theta\omega_1=2(1+s)^{-3}
+$$
+
+と相殺することも確かめられます。面積が増すと源のない接続成分は薄まります。この例は輸送方程式の解で、時空全体の解を指定したものではありません。
 
 ## 3. 反対方向の膨張とせん断を運ぶ
 
@@ -151,13 +227,40 @@ M_{AB}=\partial_s C_{AB}-C_A{}^D\chi_{DB}
 -\omega_A\omega_B-D_A\omega_B.
 $$
 
-[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)を用いると、Ricciの混合項 $-g(R(k,E_A)E_B,\ell)$ は $M_{AB}$、$-g(R(\ell,E_A)E_B,k)$ は $M_{BA}$ です。したがって
+[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)を用います。$\operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W)$ と書くと、後二変数の反対称性により第一の混合項は
+
+$$
+-\operatorname{Rm}(k,E_A,E_B,\ell)
+=\operatorname{Rm}(k,E_A,\ell,E_B)=M_{AB}.
+$$
+
+第二の混合項には対交換と前二変数の反対称性を順に用い、
+
+$$
+-\operatorname{Rm}(\ell,E_A,E_B,k)
+=-\operatorname{Rm}(E_B,k,\ell,E_A)
+=\operatorname{Rm}(k,E_B,\ell,E_A)=M_{BA}
+$$
+
+となります。したがって
 
 $$
 \operatorname{Ric}(E_A,E_B)=P_{AB}+M_{AB}+M_{BA}.
 $$
 
-ここで $q^{AB}\partial_s C_{AB}=\partial_s\tau+2\chi^{AB}C_{AB}$ です。これは $q^{AB}q_{BC}=\delta^A_C$ を微分して $\partial_s q^{AB}=-2\chi^{AB}$ を得ることから従います。$J=\chi^{AB}C_{AB}$ と略記すると
+ここで逆計量と跡の微分を区別します。$q^{AB}q_{BC}=\delta^A_C$ を微分し、$\partial_s q_{BC}=2\chi_{BC}$ を代入すると
+
+$$
+(\partial_s q^{AB})q_{BC}+2q^{AB}\chi_{BC}=0.
+$$
+
+$q^{CD}$ を掛ければ $\partial_s q^{AD}=-2\chi^{AD}$ です。従って $\tau=q^{AB}C_{AB}$ の積の微分則は
+
+$$
+\partial_s\tau=-2\chi^{AB}C_{AB}+q^{AB}\partial_s C_{AB}
+$$
+
+となります。$J=\chi^{AB}C_{AB}$ と略記すると
 
 $$
 q^{AB}P_{AB}=R[q]+2\theta\tau-2J,
@@ -176,7 +279,21 @@ $$
 =\theta T_{AB}+\tau\sigma_{AB}.
 $$
 
-実際、一点の正規直交基底で $\sigma,T$ をそれぞれ $\begin{pmatrix}a&b\\b&-a\end{pmatrix}$、$\begin{pmatrix}c&d\\d&-c\end{pmatrix}$ と書けば、積の和は $2(ac+bd)I$ です。$\chi=\theta I/2+\sigma$、$C=\tau I/2+T$ の積の和を展開すると、跡零部分には $\theta T+\tau\sigma$ だけが残ります。
+実際、一点の正規直交基底では添字を上げても成分が変わらないため、縮約 $\sigma_A{}^D T_{DB}$ は通常の行列積です。対称性から非対角成分は等しく、跡零条件から二つの対角成分は互いに逆符号なので、
+
+$$
+\sigma=\begin{pmatrix}a&b\\b&-a\end{pmatrix},\qquad
+T=\begin{pmatrix}c&d\\d&-c\end{pmatrix}
+$$
+
+と表せます。逆にこの形の行列は対称かつ跡零です。行と列を交換する転置を $\mathsf T$ で表すと、積は
+
+$$
+\sigma T=\begin{pmatrix}ac+bd&ad-bc\\bc-ad&ac+bd\end{pmatrix},
+\qquad T\sigma=(\sigma T)^{\mathsf T}.
+$$
+
+従って積の和は $2(ac+bd)I$ です。$\chi=\theta I/2+\sigma$、$C=\tau I/2+T$ の積の和を展開すると、跡零部分には $\theta T+\tau\sigma$ だけが残ります。
 
 $P+M+M^{\mathsf T}=\Lambda q$ の跡零部分を取り、上の積の和を代入すると
 
@@ -188,28 +305,44 @@ $$
 また $C=T+\tau q/2$ と $\partial_s q=2\chi$ から $(\partial_s C)^{\rm TF}=(\partial_s T)^{\rm TF}+\tau\sigma$。代入して第二式を得ます。
 <!-- proof-end -->
 
-$\rho^2$ を積分因子にすると、膨張の解は
+初期面 $H$ と区別して既知の源を
 
 $$
-\tau(s)=\frac{\rho(0)^2\tau(0)+\int_0^s \rho(t)^2 H(t)\,dt}{\rho(s)^2},
+\mathcal H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2
 $$
 
-ただし $H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
+とします。$\rho^2$ を積分因子にすると、膨張の解は
 
-例えば平坦時空の外向き光円錐を考えます。単位球面計量を $\gamma$ とし、$r=R+s>0$ とします。
+$$
+\tau(s)=\frac{\rho(0)^2\tau(0)+\int_0^s \rho(t)^2 \mathcal H(t)\,dt}{\rho(s)^2},
+$$
+
+$\omega$ は先に求めたので右辺は既知です。
+
+例えば平坦時空の外向き光円錐を考えます。極座標で時空計量は $g=-dt^2+dr^2+r^2\gamma$、$\gamma$ は単位球面計量であり、$R>0$ を始点の半径として $r=R+s>0$ とします。$s$ はアフィン媒介、$t$ は時空の時間座標です。
 
 $$
 q=r^2\gamma,\qquad k=\partial_t+\partial_r,\qquad
 \ell=(\partial_t-\partial_r)/2.
 $$
 
-この規格化では $k(r)=1,\ \ell(r)=-1/2,\ g(k,\ell)=-1$ です。球面に直交する両法線の角方向微分は接方向だけなので、法線接続は $\omega=0$ です。第二基本形式とその跡は
+この規格化では $g(k,k)=g(\ell,\ell)=0$、$g(k,\ell)=(-1-1)/2=-1$ です。角基底 $E_A$ との内積も零で、$q=r^2\gamma$ は $r>0$ で正定値です。$k(r)=1$、$\ell(r)=-1/2$ で、$t,r$ 方向の計量成分が一定で角との混合成分も零なので $\nabla_k k=0$ です。
+
+座標基底で $\partial_t,\partial_r$ と $E_A$ が可換であることと、[Lorentz計量のKoszul表示](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)を使うと、$U=\partial_t,\partial_r$ に対して
+
+$$
+2g(\nabla_{E_A}U,E_B)=U(q_{AB}),
+\qquad
+g(\nabla_{E_A}U,\partial_t)=g(\nabla_{E_A}U,\partial_r)=0
+$$
+
+となります。第一式は角と $U$ の混合計量成分が零であること、第二式は $t,r$ ブロックが角方向に一定であることからです。従って $\omega=0$ であり、$k(q_{AB})=2r\gamma_{AB}$、$\ell(q_{AB})=-r\gamma_{AB}$ より $\chi=q/r$、$\theta=2/r$ です。第二基本形式とその跡は
 
 $$
 C=-\frac{q}{2r},\qquad \tau=-\frac1r,\qquad T=\sigma=0.
 $$
 
-[球面の曲率](../../../幾何系/GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor)から $R[q]=2/r^2$ です。第一式の左辺は
+[球面の曲率の計算例](../../../幾何系/GEO/GEO16/index.md#ex-geo16-a04)から $R[q]=2/r^2$ です。第一式の左辺は
 
 $$
 \partial_s\tau+\theta\tau=\frac{1}{r^2}-\frac{2}{r^2}=-\frac{1}{r^2}
@@ -236,15 +369,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-最初の二つの積分式は正の $\rho^2$ で割るため連続で一意な解を与えます。角微分を行う場合、滑らかな入力と正値性により各コンパクトな角近傍で積分の被積分関数およびその角微分は連続で有界です。従って角微分は積分の中に入れられます。
+[法線接続の積分式](#prop-aqg13-normal-transport)と[反対方向の膨張の輸送式](#prop-aqg13-transverse-transport)を順に使います。最初の二つの積分式は正の $\rho^2$ で割るため連続で一意な解を与えます。角微分を行う場合、滑らかな入力と正値性により各コンパクトな角近傍で積分の被積分関数およびその角微分は連続で有界です。従って角微分は積分の中に入れられます。
 
-$S_{AB}=(D_{(A}\omega_{B)}+\omega_A\omega_B)^{\rm TF}-\tau\sigma_{AB}/2$ とすると、$T$ の方程式を
+[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)の既知の跡零源を、交差面 $S$ とは区別して
 
 $$
-\partial_s T=\frac{\theta}{2}T+S+(\chi^{AB}T_{AB})q
+F_{AB}=(D_{(A}\omega_{B)}+\omega_A\omega_B)^{\rm TF}-\tau\sigma_{AB}/2
 $$
 
-と書けます。初期値は $T(0)=C(0)-\operatorname{tr}_{q(0)}(C(0))q(0)/2$ です。この式は対称成分 $(T_{11},T_{12},T_{22})$ の実三次元の一次系 $x'=B(s)x+f(s)$ です。$B,f$ は連続で、$S,q,\chi,\theta$ は既知です。
+とします。$T$ の方程式を
+
+$$
+\partial_s T=\frac{\theta}{2}T+F+(\chi^{AB}T_{AB})q
+$$
+
+と書けます。初期値は $T(0)=C(0)-\operatorname{tr}_{q(0)}(C(0))q(0)/2$ です。この式は対称成分 $(T_{11},T_{12},T_{22})$ の実三次元の一次系 $x'=B(s)x+f(s)$ です。$B,f$ は連続で、$F,q,\chi,\theta$ は既知です。
 
 存在と一意性を確かめます。$g(s)=x(0)+\int_0^s f(t)dt$、$(Jz)(s)=\int_0^s B(t)z(t)dt$ と置けば $x=g+Jx$ です。区間上の行列作用素ノルムの最大値を $M$ とし、$|z|\le N$ なら
 
@@ -254,7 +393,7 @@ $$
 
 です。$n=0$ は仮定で、$n$ から $n+1$ は $M\int_0^s NM^nt^n/n!\,dt=NM^{n+1}s^{n+1}/(n+1)!$ によります。従って $\sum_{n\ge0}J^ng$ は一様収束し、$J$ は一様ノルムで連続なので和が積分式を満たします。差 $d=Jd$ は $d=J^nd$ と上の評価から零です。積分式を微分して一次系を得ます。
 
-最後に $z=q^{AB}T_{AB}$ と置きます。$\partial_s q^{AB}=-2\chi^{AB}$、$\operatorname{tr}_q S=0$ なので
+最後に $z=q^{AB}T_{AB}$ と置きます。$\partial_s q^{AB}=-2\chi^{AB}$、$\operatorname{tr}_q F=0$ なので
 
 $$
 z'=-2\chi^{AB}T_{AB}+\frac{\theta}{2}z
@@ -267,6 +406,8 @@ $$
 ここで復元したのは $H$ に沿う方向の接続です。$\nabla_\ell k$ のように面を出る方向の微分や時空内部の全方程式は指定していません。正値性が失われれば逆計量も積分因子も使えなくなります。
 
 ## 5. 交差面で二つの解を接続する
+
+ここでは $d_S f(X)=X(f)$ を切断面上の関数の微分とします。角座標では $d_S f=(\partial_{y^A} f)dy^A$ です。角ラベルが異なる二枚の切断面の表示を比較するため、角ラベルを対応させる微分同相（滑らかで逆写像も滑らかな写像）$Y:S_+\to S_-$ による1形式の引き戻しを $(Y^*\alpha)(X)=\alpha(dY(X))$ とします。ここで $dY$ は写像 $Y$ の微分です。
 
 二枚の面 $H_+,H_-$ の交差面で、片側の光線方向は他方の補助法線方向に当たります。共通角ラベルで $k_+=k,\ k_-=\ell$、$g(k,\ell)=-1$ とします。[形状データと交差面整合](../AQG11/index.md#prop-aqg11-shape-data)により $q_+(0)=q_-(0)$ を課し、残りの初期値を決めます。
 
@@ -308,19 +449,41 @@ $$
 
 例えば共通角座標で $\omega_+(0)=dy^1$、$\omega_-(0)=-dy^1$ なら整合します。非規格化の $L=k,\ N=e^{y^2}\ell$ なら $m=e^{y^2}$。$\omega_L=\omega_+$、$\omega_N=\omega_-+dy^2$ となり和は $dy^2=d_S\log m$ です。[規格化変換](../AQG11/index.md#prop-aqg11-boost)の $\zeta$ と本講の $\omega=-\zeta$ の符号の違いに注意します。
 
-交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる微分同相（滑らかで逆写像も滑らかな写像）を $Y$ とすれば、論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
+交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる上記の写像 $Y$ を用いると、論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
 
 ## 6. 論文の面積変数との対応
 
-[Chandrasekaranの論文 v1](https://arxiv.org/html/2611.34924v1) の付録A.3では、面積倍率 $A=\rho^2$ と任意の媒介 $v$ を用います。本講のアフィン媒介 $s$ から $ds/dv>0$ の変換をすると $L=\partial_v=(ds/dv)k$ となり、$\nabla_LL=\kappa L$、$\kappa=\partial_v\log(ds/dv)$ です。以下のプライムは $v$ 微分です。
+[Chandrasekaranの論文 v1](https://arxiv.org/html/2611.34924v1) の付録A.3では、面積倍率 $A=\rho^2$ と任意の媒介 $v$ を用います。本講のアフィン媒介 $s$ から $ds/dv>0$ の変換をすると $L=\partial_v=(ds/dv)k$ となります。光線ラベルを固定し、正の倍率 $a=ds/dv$ とすると、
 
-$\rho_{ss}=-D_s\rho/8$ に連鎖律を用いると $\rho''-\kappa\rho'=-D_v\rho/8$。$D_v$ は $v$ による形状の変化の二乗で、$D_v=(ds/dv)^2D_s$ です。$A'=2\rho\rho'$、$A''=2(\rho')^2+2\rho\rho''$ を代入し、
+$$
+\nabla_L L=a k(a)k+a^2\nabla_k k
+=\frac{\partial_v a}{a}L=\kappa L,
+\qquad \kappa=\partial_v\log a.
+$$
+
+この節だけプライムを $v$ 微分（$F'=\partial_v F$）に切り替えます。演習では別途指定しない限り各面のアフィン媒介での微分に戻します。
+
+下付き $ss$ は $\partial_s^2$ を表します。$h^{AB}$ を $h$ の逆計量成分とし、媒介 $w$ による形状変化の二乗を
+
+$$
+D_w=h^{AC}h^{BD}(\partial_w h_{AB})(\partial_w h_{CD})
+$$
+
+と書きます（角共変微分 $D_A$ とは別の記号です）。[面積制約](../AQG12/index.md#thm-aqg12-radius-integral)は $\rho_{ss}=-D_s\rho/8$ です。連鎖律から
+
+$$
+\rho'=a\partial_s\rho,\qquad
+\rho''=a^2\rho_{ss}+(\partial_v a)\partial_s\rho,\qquad
+D_v=a^2D_s.
+$$
+
+従って $\rho''-\kappa\rho'=-D_v\rho/8$ となります。$A'=2\rho\rho'$、$A''=2(\rho')^2+2\rho\rho''$ を代入し、
 
 $$
 A''-\left(\kappa+\frac{A'}{2A}\right)A'+\frac14 AD_v=0
 $$
 
-を得ます。論文の形状速度の二乗は $D_v/2$ に当たり、$\mu=\kappa+A'/(2A)$ と書くと (A.30b) に対応します。
+を得ます。具体的には $2\rho(\rho''-\kappa\rho')=-AD_v/4$ と $2(\rho')^2=(A')^2/(2A)$ を使いました。論文の形状速度の二乗は $D_v/2$ に当たり、$\mu=\kappa+A'/(2A)$ と書くと (A.30b) に対応します。
 
 $\mu=\partial_v\log(dV/dv)$ となる新しい媒介 $V$ は、$c>0$ として
 
@@ -329,13 +492,19 @@ $$
 \frac{dV}{ds}=c\rho
 $$
 
-と選べば得られます。実際に対数を微分すると $\kappa+\rho'/\rho=\mu$ です。さらに $A''=V'^2 A_{VV}+V'' A_V$、$A'=V'A_V$ なので $V''=\mu V'$ を用いれば一次微分項が消え、(A.31) の面積変数の式
+と選べば得られます。実際に対数を微分すると $\kappa+\rho'/\rho=\mu$ です。さらに $A_V=\partial_V A$、$A_{VV}=\partial_V^2 A$ と書くと、
+
+$$
+A'=V'A_V,\qquad A''=(V')^2 A_{VV}+V'' A_V
+$$
+
+なので $V''=\mu V'$ を用いれば一次微分項が消えます。形状の微分も $\partial_v h=V'\partial_V h$ なので $D_v=(V')^2D_V$ です。$V'=ca\rho>0$ であるため $(V')^2$ で割ると、(A.31) の式
 
 $$
 A_{VV}+\frac14 D_V A=0
 $$
 
-となります。これは $\rho>0$ で媒介変換が可能な区間での同じ面積制約です。論文の付録B.2–B.5は非アフィンな面積座標でシフトや接続をさらに成分表示しています。本講はそれらのうち切断面に沿う法線接続と反対側の第二基本形式をアフィン媒介で復元したものです。切断面の移動を含む変分、境界でのシンプレクティック形式の反転 (A.32–A.42) は後続講義で扱います。
+となります。これは $\rho>0$ で媒介変換が可能な区間での同じ面積制約です。変換は光線ごとに行い、ここでは角方向の接続の変換までは行っていません。論文の付録B.1の式 (B.2)–(B.5) は非アフィンな面積座標でシフトや接続をさらに成分表示しています。本講はそれらのうち切断面に沿う法線接続と反対側の第二基本形式をアフィン媒介で復元したものです。切断面の移動を含む変分、境界でのシンプレクティック形式の反転 (A.32–A.42) は後続講義で扱います。
 
 ## 7. 演習
 
@@ -396,7 +565,26 @@ $q^{-1}=\operatorname{diag}(e^{-2s},e^{2s})$ より $\operatorname{tr}_q T=1-1=0
 $\Lambda=0$、$q=(R+s)^2\gamma$（単位球面計量 $\gamma$、$R>0$）、$\omega=0$、$\tau(0)=t_0$ とする。$\tau(s)$ を求め、$t_0=-1/R$ の場合を確認せよ。
 
 <!-- solution-start -->
-$r=R+s$、$\theta=2/r$、$R[q]=2/r^2$ なので[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)より $\tau'+2\tau/r=-1/r^2$。$r^2$ を掛ければ $(r^2\tau)'=-1$。積分して $r^2\tau=R^2 t_0-s$、従って $\tau=(R^2t_0-s)/(R+s)^2$。$t_0=-1/R$ なら分子 $-R-s=-r$ で $\tau=-1/r$。平坦光円錐の値と一致する。逆に $t_0$ を変えた解はこの輸送制約を満たしても平坦時空と結論できない。
+$r=R+s$、$\theta=2/r$ とする。[球面の曲率の計算例](../../../幾何系/GEO/GEO16/index.md#ex-geo16-a04)より $R[q]=2/r^2$ なので、[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)から
+
+$$
+\tau'+\frac{2}{r}\tau=-\frac{1}{r^2}
+$$
+
+を得る。両辺に $r^2$ を掛け、$r'=1$ を用いると
+
+$$
+(r^2\tau)'=2r\tau+r^2\tau'=-1.
+$$
+
+初期条件を用いて積分すると
+
+$$
+r^2\tau=R^2t_0-s,\qquad
+\tau=\frac{R^2t_0-s}{(R+s)^2}.
+$$
+
+$t_0=-1/R$ なら分子は $-R-s=-r$ となり、$\tau=-1/r$ で平坦光円錐の値と一致する。逆に初期値を変えた解はこの輸送制約を満たしても平坦時空と結論できない。
 <!-- solution-end -->
 
 <a id="ex-aqg13-b02"></a>
@@ -408,7 +596,7 @@ $r=R+s$、$\theta=2/r$、$R[q]=2/r^2$ なので[反対側光的第二基本形�
 $q=I,\ \Lambda=0,\ \omega=a\,dy^1$（$a$ は実定数）、$\tau(0)=0,T(0)=0$ とする。$\tau,T,C$ を求めよ。
 
 <!-- solution-start -->
-$\chi=\sigma=0,\theta=0$、$q$ は一定で平坦なので $D\omega=0,R[q]=0$、$|\omega|^2=a^2$。[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)の第一式より $\tau'=a^2$ で $\tau=a^2s$。第二式は
+$\chi=\sigma=0,\theta=0$、$q$ は一定で平坦なので $D\omega=0,R[q]=0$、$|\omega|^2=a^2$。[反対側光的第二基本形式の輸送式](#prop-aqg13-transverse-transport)の第一式より $\tau'=a^2$ で $\tau=a^2s$。第二式では $\omega\otimes\omega$ は成分 $\omega_A\omega_B$ を持つ対称テンソルです。$q=I$ でその跡は $a^2$ なので、
 
 $$
 T'=(\omega\otimes\omega)^{\rm TF}
@@ -427,7 +615,26 @@ $q$ が一定なので $T'$ は跡零であり、このまま積分して $T=(a^
 無せん断で $\rho=1+s$、$s\ge0$、$v=\log(1+s)$ とする。$\kappa,\mu$ を求め、$V(0)=0,c=1$ として $V,A(V)$ を求めよ。
 
 <!-- solution-start -->
-$s=e^v-1$、$ds/dv=e^v$、$\kappa=\partial_v\log(e^v)=1$。$\rho=e^v,\ A=e^{2v}$ だから $A'/(2A)=1$、$\mu=2$。第6節の変換式から $V'=e^{2v}$、積分して $V=(e^{2v}-1)/2$。従って $A(V)=1+2V$ で $A_{VV}=0$、無せん断の方程式を満たす。直接アフィン媒介から計算しても $dV/ds=1+s$、$V=s+s^2/2$ と一致する。
+ここでは第6節と同じくプライムは $v$ 微分である。媒介変換とその微分から
+
+$$
+s=e^v-1,\qquad \frac{ds}{dv}=e^v,\qquad \kappa=\partial_v\log(e^v)=1
+$$
+
+を得る。面積変数について
+
+$$
+\rho=e^v,\qquad A=e^{2v},\qquad
+\frac{A'}{2A}=1,\qquad \mu=2
+$$
+
+なので、第6節の変換式から
+
+$$
+V'=e^{2v},\qquad V=\frac{e^{2v}-1}{2}.
+$$
+
+従って $A(V)=1+2V$ で $A_{VV}=0$、無せん断の方程式を満たす。直接アフィン媒介から計算しても $dV/ds=1+s$、$V=s+s^2/2$ と一致する。
 <!-- solution-end -->
 
 <a id="ex-aqg13-b04"></a>
@@ -439,7 +646,7 @@ $s=e^v-1$、$ds/dv=e^v$、$\kappa=\partial_v\log(e^v)=1$。$\rho=e^v,\ A=e^{2v}$
 $b_0=1$、$q=(1+sy^1)^2 I$、$y^1>0,s\ge0$、$\omega(0)=0$ とする。面積制約を確認し、$\omega(s)$ を求めよ。
 
 <!-- solution-start -->
-$h=I,\rho=1+sy^1>0$、$D_s=0,\rho''=0$ なので[面積制約](../AQG12/index.md#thm-aqg12-radius-integral)を満たす。$\sigma=0,\theta=2y^1/(1+sy^1)$。スカラーの角微分は通常の偏微分であり、$D_1\theta=2/(1+sy^1)^2,\ D_2\theta=0$。[法線接続の輸送式](#prop-aqg13-normal-transport)で $\rho^2 D_1\theta/2=1$、第二成分の源は零。積分すると
+$h=I,\rho=1+sy^1>0$、$D_s=0,\partial_s^2\rho=0$ なので[面積制約](../AQG12/index.md#thm-aqg12-radius-integral)を満たす。$\sigma=0,\theta=2y^1/(1+sy^1)$。スカラーの角微分は通常の偏微分であり、$D_1\theta=2/(1+sy^1)^2,\ D_2\theta=0$。[法線接続の輸送式](#prop-aqg13-normal-transport)で $\rho^2 D_1\theta/2=1$、第二成分の源は零。積分すると
 
 $$
 \omega(s)=\frac{s}{(1+sy^1)^2}dy^1.
@@ -480,7 +687,7 @@ $$
 \qquad \tau_-=2+a^2r.
 $$
 
-$H_-$ では $\theta_-=\sigma_-=0$、$q_-=I$ であり $D\omega_-=0$ なので $T_-'=(a^2/2)\operatorname{diag}(1,-1)$。従って $T_-=(a^2r/2)\operatorname{diag}(1,-1)$、$C_-=T_-+\tau_-I/2=\operatorname{diag}(1+a^2r,1)$ となる。$C_-(0)=I$、跡は $2+a^2r$。$H_+$ 側の $T_+$ も[逐次積分](#thm-aqg13-connection-ivp)で決まる。
+$H_-$ では $\theta_-=\sigma_-=0$、$q_-=I$ であり $D\omega_-=0$ なので $\partial_r T_-=(a^2/2)\operatorname{diag}(1,-1)$。従って $T_-=(a^2r/2)\operatorname{diag}(1,-1)$、$C_-=T_-+\tau_-I/2=\operatorname{diag}(1+a^2r,1)$ となる。$C_-(0)=I$、跡は $2+a^2r$。$H_+$ 側の $T_+$ も[逐次積分](#thm-aqg13-connection-ivp)で決まる。
 
 この結果は二枚の初期面での制約と交差面での整合を計算したもの。内部のEinstein方程式を解いたわけではない。次講の特性初期値問題では、その局所存在に必要な条件と解の意味を区別して扱う。
 <!-- solution-end -->
