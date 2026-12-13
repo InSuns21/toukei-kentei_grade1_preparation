@@ -1,0 +1,21 @@
+chapter: TOP4D14
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D12, TOP4D13]
+forward_references: []
+concepts:
+  - id: top4d.clifford-torus
+    name: "Clifford torus"
+    kind: definition
+    introduction: formal
+    requires: [top4d.signed-double-point]
+  - id: top4d.dual-capped-surface
+    name: "双対 capped surface"
+    kind: definition
+    introduction: formal
+    requires: [top4d.capped-grope, top4d.geometric-dual-spheres]
+  - id: top4d.collar-push
+    name: "collar の押し出し"
+    kind: proposition
+    introduction: formal
+    requires: []
