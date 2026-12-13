@@ -129,7 +129,7 @@ $$
 =\alpha_{j(q)}(dj_qX_1,dj_qX_2,dj_qX_3)
 $$
 
-で定まります。面に向きを指定すればこれを積分できます。光的面上で $j^*dt=j^*dx$ となる例を後で計算します。
+で定まります。面に向きを指定すれば[最高次形式の積分](../../../幾何系/GEO/GEO8/index.md#def-geo8-global-form-integral)が定まります。光的面上で $j^*dt=j^*dx$ となる例を後で計算します。
 
 有限領域の境界を二つの向き付き切片 $\Sigma_1,\Sigma_2$ と光的側面 $N$ に分け、境界の向きを $\partial U=\Sigma_2-\Sigma_1+N$ とします。切片は滑らかな3次元面で、互いの重なりは角の2次元面までとします。負号は向きを逆にする意味です。光的面の向きは零ノルムの法線を単位化するのでなく、[境界向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-boundary-orientation)に従い外向きの横断ベクトルを先に置いて決めます。以下では角を含む面片を許し、切片の積分も埋め込みによる引き戻しの略記とします。
 
@@ -248,7 +248,7 @@ $$
 
 混合二階変分は交換して消えます。二つの $\delta_iE$ が零だから $d\mathcal J_P=0$ です。
 
-[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を3形式 $\mathcal J_P$ に適用します。区分的に滑らかな境界は各面の積分の和であり、角は3次元積分には寄与しません。光的面でも外向きの向きと引き戻しがあれば成立します。
+[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)を3形式 $\mathcal J_P$ に適用します。区分的に滑らかな境界は各面の積分の和であり、角は3次元積分には寄与しません。角を含む局所座標箱でのStokesの式も、各座標方向の微積分の基本定理を適用して得られます。箱を分けたとき内部の共通面は互いに逆向きなので相殺します。光的面でも外向きの向きと引き戻しがあれば成立します。
 
 $$
 0=\int_U d\mathcal J_P
@@ -293,7 +293,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[外微分の二乗は0](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)より $d^2Y=0$ なので $\delta L_P$ の式は不変です。二変分を取ると
+[外微分の二乗は0](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)より $d^2Y=0$ なので [Palatiniのポテンシャル](#prop-aqg16-palatini-potential)の変分式は不変です。二変分を取ると
 
 $$
 \delta_1\Theta'_P(\delta_2)
@@ -309,7 +309,7 @@ $$
 従って閉じた面では差は零ですが、角を持つ面では角の値が必要です。また $d\mathcal J'_P=d\mathcal J_P$ なので局所的閉性自体は変化しません。
 <!-- proof-end -->
 
-例えば $N=[0,L]\times T^2$ に向き $ds\wedge dy\wedge dz$ を入れ、角座標 $y,z$ を周期1とします。
+例えば $L>0$ とし、積分の符号を検算する抽象的な3次元面 $N=[0,L]\times T^2$（$T^2=\mathbb R^2/\mathbb Z^2$ は2次元トーラス）に向き $ds\wedge dy\wedge dz$ を入れ、角座標 $y,z$ を周期1とします。
 
 2形式 $Z=s\,dy\wedge dz$ なら $dZ=ds\wedge dy\wedge dz$、差の積分は $L$ です。
 
@@ -380,7 +380,7 @@ $$
 背景と摂動が[光的流束収支](#thm-aqg16-null-balance)の仮定を満たし、境界が $\Sigma_2-\Sigma_1+N_1+N_2$、$\Omega_{\Sigma_1}=5,\ F_{N_1}=2,\ F_{N_2}=-3$ であるとする。$\Omega_{\Sigma_2}$ を求めよ。
 
 <!-- solution-start -->
-面の和の積分は $F_{N_1}+F_{N_2}=2-3=-1$ です。収支式から
+面の和の積分は $F_{N_1}+F_{N_2}=2-3=-1$ です。[光的流束収支](#thm-aqg16-null-balance)から
 
 $$
 \Omega_{\Sigma_2}-5=-(-1)=1.
@@ -397,7 +397,7 @@ $$
 滑らかな固定平坦背景で質量零の実スカラーの二摂動を $f_1=t^2,\ f_2=1$ とする。向き $dt\wedge dx\wedge dy\wedge dz$、計量符号 $(-,+,+,+)$ で [BHT18の固定背景スカラー場の流](../../BHT/BHT18/index.md#prop-bht18-scalar) $\mathcal J=f_1*df_2-f_2*df_1$ の外微分を求めよ。
 
 <!-- solution-start -->
-$df_2=0,\ df_1=2t\,dt$ です。[BHT18の固定背景スカラーの例で確認したHodge双対](../../BHT/BHT18/index.md#def-bht18-variation)では、1形式の内積にLorentz計量の符号を入れるので $dt\wedge *dt=-dt\wedge dx\wedge dy\wedge dz$ なので $*dt=-dx\wedge dy\wedge dz$ です。従って
+$df_2=0,\ df_1=2t\,dt$ です。[BHT18の固定背景スカラーの例で確認したHodge双対](../../BHT/BHT18/index.md#def-bht18-variation)では、1形式の内積にLorentz計量の符号を入れるので $dt\wedge *dt=-dt\wedge dx\wedge dy\wedge dz$ となり、 $*dt=-dx\wedge dy\wedge dz$ です。従って
 
 $$
 \mathcal J=2t\,dx\wedge dy\wedge dz,\qquad
@@ -415,7 +415,14 @@ $f_2$ は波動方程式を満たしますが、$\Box f_1=-\partial_t^2(t^2)=-2$
 固定平坦背景の座標 $(u,v,y,z)$ に計量 $-2du\,dv+dy^2+dz^2$ と向き $du\wedge dv\wedge dy\wedge dz$ を入れる。$L>0$ とする。実スカラー摂動 $f_1=1,\ f_2=v$ の波動方程式を確認し、面 $u=0,\ 0\le v\le L,\ 0\le y,z\le1$ の向き $dv\wedge dy\wedge dz$ に対するシンプレクティック流束を計算せよ。
 
 <!-- solution-start -->
-座標順 $(u,v,y,z)$ で計量の行列は、$u,v$ ブロックが $\begin{pmatrix}0&-1\\-1&0\end{pmatrix}$、残りが単位行列です。$-2du\,dv$ は対称テンソル $-du\otimes dv-dv\otimes du$ の略記です。このブロックの二乗は単位行列なので逆計量も同じ成分です。従って
+$-2du\,dv$ は対称テンソル $-du\otimes dv-dv\otimes du$ の略記です。座標順 $(u,v,y,z)$ で計量の行列は
+
+$$
+G=\begin{pmatrix}0&-1&0&0\\-1&0&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
+\qquad G^2=I_4,\qquad \det G=-1.
+$$
+
+従って逆計量は同じ行列であり、
 
 $$
 g^{uv}=g^{vu}=-1,\qquad g^{yy}=g^{zz}=1
@@ -429,7 +436,7 @@ $$
 
 です。$\partial_i$ は他の座標を固定する偏微分です。二関数の二階微分は全て零だから線形化解です。
 
-[BHT18の固定背景スカラー場の流](../../BHT/BHT18/index.md#prop-bht18-scalar)により $\mathcal J=*dv$。$dv$ の計量双対ベクトルは $-\partial_u$ なので、体積形式 $\epsilon=du\wedge dv\wedge dy\wedge dz$ の第1引数にこのベクトルを代入すると、[Hodge双対の成分表示](../../BHT/BHT18/index.md#def-bht18-omega)により
+[BHT18の固定背景スカラー場の流](../../BHT/BHT18/index.md#prop-bht18-scalar)により $\mathcal J=*dv$。$dv$ の計量双対ベクトルは $g^{iv}\partial_i=-\partial_u$ です。$\sqrt{|\det G|}=1$ なので指定した向きの体積形式は $\epsilon=du\wedge dv\wedge dy\wedge dz$ です。[Hodge双対の成分表示](../../BHT/BHT18/index.md#def-bht18-omega)によりその第1引数に $-\partial_u$ を代入すると
 
 $$
 *dv=-dv\wedge dy\wedge dz.
@@ -473,7 +480,13 @@ dL_h=-h f'(t)K L_h\,dt,\qquad
 -dL_hL_h^{-1}=h f'(t)Kdt.
 $$
 
-$d(L_he)=-hf'Kdt\wedge L_he$ なので接続項との和は零です。曲率は $h f'' Kdt\wedge dt+(hf')^2 K^2dt\wedge dt=0$。従って $\Lambda=0$ で[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を満たし、双方が解の族です。第2変形は0,1方向のみに作用するため第1変形と交換し、微分は交換する線形化解になります。
+[捩率の定義](../AQG5/index.md#def-aqg5-torsion-form)に代入すると、$d(L_he)=-hf'(t)Kdt\wedge L_he$ なので接続項との和は零です。$f''=d^2f/dt^2$ と書くと曲率は
+
+$$
+R=hf''(t)Kdt\wedge dt+(hf'(t))^2K^2dt\wedge dt=0.
+$$
+
+従って $\Lambda=0$ で[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を満たし、双方が解の族です。第2変形は0,1方向のみに作用するため第1変形と交換し、微分は交換する線形化解になります。
 
 $u_1^2=A\,dy,\ v_1=0,\ v_2^{01}=f'(t)dt,\ v_2^{10}=-f'(t)dt$ です。[成分公式](#prop-aqg16-palatini-current)に代入し、$\epsilon_{2301}=1,\epsilon_{2310}=-1$ を使えば
 
