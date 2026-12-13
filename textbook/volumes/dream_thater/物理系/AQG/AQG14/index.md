@@ -380,9 +380,9 @@ $$
 \theta_\ell=-\frac{\sqrt2}{r}
 $$
 
-を得ます。角計量を $q=r^2\gamma$ と書きます。[光的第二基本形式と法線接続の輸送式](../AQG13/index.md#prop-aqg13-normal-transport)で用いた定義から
+を得ます。角計量を $q=r^2\gamma$ と書きます。[光的法線接続の輸送式](../AQG13/index.md#prop-aqg13-normal-transport)の仮定にある第二基本形式を、この座標で計算します。
 
-$$
+$
 k(q)=2r\,k(r)\gamma,\qquad
 \chi_k=\frac12 k(q)=\frac{k(r)}r q.
 $$
