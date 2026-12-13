@@ -1,0 +1,30 @@
+chapter: MCR31
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR5, MCR16, MCR30]
+forward_references: []
+concepts:
+  - id: cryptography.lamport-one-time-signature
+    name: "Lamport一回署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Lamport一回署名）"]
+    requires: [cryptography.digital-signature, cryptography.inversion-game]
+  - id: cryptography.lamport-one-time-security
+    name: "Lamport一回署名の安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Lamport一回署名の安全性）"]
+    requires: [cryptography.lamport-one-time-signature, cryptography.signature-euf-cma, cryptography.negligible-function]
+  - id: cryptography.merkle-signature
+    name: "Merkle木署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Merkle木署名）"]
+    requires: [cryptography.lamport-one-time-signature, cryptography.merkle-tree, cryptography.merkle-inclusion-proof]
+  - id: cryptography.bounded-merkle-signature-security
+    name: "有限回Merkle木署名の安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有限回Merkle木署名の安全性）"]
+    requires: [cryptography.merkle-signature, cryptography.lamport-one-time-security, cryptography.merkle-inclusion-binding, cryptography.collision-resistant-hash]
