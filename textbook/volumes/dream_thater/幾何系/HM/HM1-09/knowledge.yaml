@@ -1,0 +1,20 @@
+chapter: HM1-09
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-08, CA8]
+concepts:
+  - id: hms.area-weighted-triangle-product
+    name: 面積重み付き三角形積
+    kind: definition
+    introduction: formal
+    requires: [hms.floer-cochain-generators, hms.ainfty-category]
+  - id: hms.torus-three-line-triangle-count
+    name: 平坦トーラスの三直線の三角形計数
+    kind: proposition
+    introduction: formal
+    requires: [hms.area-weighted-triangle-product, hms.torus-line-intersections, hms.curve-angle-grading, complex-analysis.homotopy-lifting, complex-analysis.argument-principle-general-cycle, complex-analysis.riemann-mapping-theorem]
+  - id: hms.surface-holomorphic-triangle-fredholm-index
+    name: 曲面の正則三角形のFredholm指数
+    kind: theorem
+    introduction: formal
+    requires: [hms.curve-angle-grading]

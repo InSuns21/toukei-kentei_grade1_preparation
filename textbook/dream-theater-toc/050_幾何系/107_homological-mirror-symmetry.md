@@ -9,3 +9,4 @@
 6. [HM1-06 $A_\infty$-関手、準同値、twisted complexes、分裂閉包](textbook/volumes/dream_thater/幾何系/HM/HM1-06/index.md)
 7. [HM1-07 Lagrange交叉、作用汎関数、Floer複体の生成元と次数](textbook/volumes/dream_thater/幾何系/HM/HM1-07/index.md)
 8. [HM1-08 Floer微分、擬正則strip、$\partial^2=0$のコンパクト化・境界](textbook/volumes/dream_thater/幾何系/HM/HM1-08/index.md)
+9. [HM1-09 三角形の計数と$\mu^2$、楕円曲線での積の例](textbook/volumes/dream_thater/幾何系/HM/HM1-09/index.md)

@@ -39,7 +39,7 @@ chapters:
     title: "Floer微分、擬正則strip、$\\partial^2=0$のコンパクト化・境界"
   - id: HM1-09
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-09
-    status: planned
+    status: completed
     title: "三角形の計数と$\\mu^2$、楕円曲線での積の例"
   - id: HM1-10
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-10
