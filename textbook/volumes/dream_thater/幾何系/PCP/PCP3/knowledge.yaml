@@ -1,0 +1,21 @@
+chapter: PCP3
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP1, PCP2, RFL3, RFL15]
+forward_references: []
+concepts:
+  - id: perelman.w-entropy
+    name: PerelmanのWエントロピー
+    kind: definition
+    introduction: formal
+    requires: [perelman.log-density, perelman.f-functional]
+  - id: perelman.w-auxiliary-evolution
+    name: Wの補助関数の発展式
+    kind: proposition
+    introduction: formal
+    requires: [perelman.log-density-evolution, ricci-flow.covariant-commutator, ricci-flow.contracted-bianchi, ricci-flow.scalar-evolution, ricci-flow.flow-variations]
+  - id: perelman.w-monotonicity
+    name: Wエントロピーの単調性公式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.w-entropy, perelman.w-auxiliary-evolution, perelman.conjugate-heat-duality, geometric-analysis.divergence-theorem, perelman.f-monotonicity]
