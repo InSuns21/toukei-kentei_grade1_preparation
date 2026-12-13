@@ -1,0 +1,25 @@
+chapter: HM1-07
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-06, FLOER1-05]
+concepts:
+  - id: hms.floer-cochain-generators
+    name: "Floer余鎖生成空間"
+    kind: definition
+    introduction: formal
+    requires: [floer.transverse-intersection, floer.isolated-intersection, hms.ainfty-category]
+  - id: hms.curve-angle-grading
+    name: "曲線の実角度grading"
+    kind: definition
+    introduction: formal
+    requires: [floer.transverse-intersection]
+  - id: hms.curve-degree-index
+    name: "曲線の余鎖次数とstrip指数"
+    kind: theorem
+    introduction: formal
+    requires: [hms.curve-angle-grading, floer.relative-index]
+  - id: hms.torus-line-intersections
+    name: "原始整数方向の直線対の交叉数"
+    kind: theorem
+    introduction: formal
+    requires: [floer.transverse-intersection]
