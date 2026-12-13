@@ -17,7 +17,7 @@ chapters:
   - { id: TOP4D11, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D11, status: completed, title: "Casson handle定理：位相的標準開2ハンドルと滑らかな主張の差" }
   - { id: TOP4D12, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D12, status: completed, title: "capped grope・capsの交叉・height raisingの構成" }
   - { id: TOP4D13, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D13, status: completed, title: "円板埋込み定理の仮定・代数的双対球面・good group" }
-  - { id: TOP4D14, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14, status: planned, title: "円板埋込み定理の核心 I：grope／towerへの還元" }
+  - { id: TOP4D14, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D14, status: completed, title: "円板埋込み定理の核心 I：grope／towerへの還元" }
   - { id: TOP4D15, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D15, status: planned, title: "円板埋込み定理の核心 II：無限構成・局所平坦性と幾何的双対" }
   - { id: TOP4D16, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D16, status: planned, title: "4次元topological surgeryと5次元topological h-cobordismの適用条件" }
   - { id: TOP4D17, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D17, status: planned, title: "Freedmanの存在定理：unimodular form・KSの整合" }
