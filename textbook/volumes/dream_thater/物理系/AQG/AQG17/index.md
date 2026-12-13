@@ -31,7 +31,7 @@ $$
 > の第一変分がすべての許容変分について内部の場の方程式の項だけとなるとき、この作用と境界条件の組は $N$ に対する整合的な変分原理を与えるという。ここで $L_P$ は Palatini 作用の密度である。
 <!-- formal-statement-end -->
 
-<!-- definition-example-start -->
+<!-- definition-example-start: def-aqg17-boundary-variation -->
 平坦四脚 $e=(dt,dx,dy,dz)$、零接続を背景に、面 $N$ を $t=x$ の有限部分とします。面の上では $j^*dt=j^*dx$ なので誘導計量は $dy^2+dz^2$ で、光的です。許容族は面上の四脚の引き戻しと接続の引き戻しを固定する族とします。他の境界片では変分が零です。$B=0$ と選べば、[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)に現れる $j^*(P_{cd}\wedge\delta\omega^{cd})$ は接続の引き戻しの変分が零なので消えます。よって第一変分は内部項だけです。内部で小さな滑らかな変形を加える族も許容され、四脚の非退化性は十分小さい変形で保たれます。面上の四脚を固定したので光的性質も保たれます。
 <!-- definition-example-end -->
 
