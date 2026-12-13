@@ -141,3 +141,75 @@ chapters:
     path: textbook/volumes/dream_thater/代数系/RHP/RHP34
     status: completed
     title: "形式証明と人間向け証明責務の照合"
+  - id: RHP35
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP35
+    status: planned
+    title: "同一許容データと鎖のブロック長"
+  - id: RHP36
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP36
+    status: planned
+    title: "局所CM jetの利得と鋭い証人"
+  - id: RHP37
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP37
+    status: planned
+    title: "Hecke射影・局所分母と短形式の生成"
+  - id: RHP38
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP38
+    status: planned
+    title: "seesawと測度付き周期写像"
+  - id: RHP39
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP39
+    status: planned
+    title: "有限・無限軌道積分と二つのモーメント"
+  - id: RHP40
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP40
+    status: planned
+    title: "内形式の跡比較と貪欲な次元充填"
+  - id: RHP41
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP41
+    status: planned
+    title: "積公式と捻り付き格子の行列式比"
+  - id: RHP42
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP42
+    status: planned
+    title: "塔の定数項・交換恒等式と収束範囲"
+  - id: RHP43
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP43
+    status: planned
+    title: "Fockのhook数・Hall代数とGiambelli再帰"
+  - id: RHP44
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP44
+    status: planned
+    title: "深いレベルの高さ・補完基底と一様誤差"
+  - id: RHP45
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP45
+    status: planned
+    title: "指標の分離とSelmer窓の局所条件"
+  - id: RHP46
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP46
+    status: planned
+    title: "可約残余表現・階数3と階数4の保型性"
+  - id: RHP47
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP47
+    status: planned
+    title: "Euler系・Stickelberger関係と捻りの同時選択"
+  - id: RHP48
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP48
+    status: planned
+    title: "Kisin・Wach加群と整数theta合同"
+  - id: RHP49
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP49
+    status: planned
+    title: "K1の二経路・K理論とエタール比較の原典"
+  - id: RHP50
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP50
+    status: planned
+    title: "素数窓の一シフト判定と疎な標本化"
+  - id: RHP51
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP51
+    status: planned
+    title: "外部定理の適用・測度・定数の総合照合"
+  - id: RHP52
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP52
+    status: planned
+    title: "全経路の同時性と自然言語証明の完成判定"
