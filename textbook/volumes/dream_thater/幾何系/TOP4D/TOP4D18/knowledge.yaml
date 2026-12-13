@@ -1,0 +1,26 @@
+chapter: TOP4D18
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D17]
+forward_references: []
+concepts:
+  - id: top4d.classification-necessity
+    name: "向き保存同相による分類データの保存"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form, top4d.kirby-siebenmann-invariant]
+  - id: top4d.freedman-classification
+    name: "Freedmanの分類定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.integral-symmetric-form, top4d.kirby-siebenmann-invariant]
+  - id: top4d.classification-count
+    name: "偶形式と奇形式の実現同相型の個数"
+    kind: corollary
+    introduction: formal
+    requires: [top4d.freedman-classification, top4d.classification-necessity, top4d.freedman-realizable-pairs, top4d.form-parity]
+  - id: top4d.unoriented-classification
+    name: "向きを指定しない同相の判定"
+    kind: corollary
+    introduction: formal
+    requires: [top4d.classification-necessity, top4d.freedman-classification]
