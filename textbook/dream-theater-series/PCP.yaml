@@ -6,7 +6,7 @@ chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: PCP1, path: textbook/volumes/dream_thater/幾何系/PCP/PCP1, status: completed, title: "共役熱方程式・測度の保存・後退時間" }
   - { id: PCP2, path: textbook/volumes/dream_thater/幾何系/PCP/PCP2, status: completed, title: "F汎関数の第一変分と単調性" }
-  - { id: PCP3, path: textbook/volumes/dream_thater/幾何系/PCP/PCP3, status: planned, title: "Wエントロピー・規格化・単調性の全計算" }
+  - { id: PCP3, path: textbook/volumes/dream_thater/幾何系/PCP/PCP3, status: completed, title: "Wエントロピー・規格化・単調性の全計算" }
   - { id: PCP4, path: textbook/volumes/dream_thater/幾何系/PCP/PCP4, status: planned, title: "mu／nu汎関数・下界・スケール不変性" }
   - { id: PCP5, path: textbook/volumes/dream_thater/幾何系/PCP/PCP5, status: planned, title: "閉多様体の局所非崩壊 I：テスト関数と対数Sobolev" }
   - { id: PCP6, path: textbook/volumes/dream_thater/幾何系/PCP/PCP6, status: planned, title: "局所非崩壊 II：局所化・曲率上界・背理法" }
