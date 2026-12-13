@@ -2,7 +2,7 @@ id: TOP4D16
 title: "4次元topological surgeryと5次元topological h-cobordismの適用条件"
 volume: foundations
 status: supplementary
-prerequisites: [TOP4D15, CBO10]
+prerequisites: [TOP4D15, CBO10, ATOP7]
 official_scope: []
 learning_objectives:
   - 標構付き球面手術の貼り合わせと5次元の手術跡を説明する
