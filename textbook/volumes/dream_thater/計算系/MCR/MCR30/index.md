@@ -49,10 +49,10 @@ $$
 ここでは固定した法 $N$ に対し、メッセージと署名は $0,\ldots,N-1$ の整数を一意にビット列で符号化したものとします。検証は両者がこの範囲の正規の符号であることを確認してから、次の合同式を判定します。秘密指数で署名し公開指数で検証するという役割の違いに注目します。法が鍵生成で変わる場合には入力集合も鍵に依存するため、この例は第1節の鍵に依存しない集合を持つ方式全体の定義例ではなく、鍵を固定した計算例です。
 
 $$
-\sigma=m^d\bmod N,
-$
+\sigma=m^d\bmod N.
+$$
 
-$
+$$
 \operatorname{Ver}_{(N,e)}(m,\sigma)=1
 \ \Longleftrightarrow\ \sigma^e\equiv m\pmod N.
 
@@ -104,10 +104,10 @@ $$
 
 通常の偽造ゲームは、既に署名を得たメッセージの別署名を提出しても成功としません。[MACの強偽造困難性](../MCR14/index.md#def-mcr14-suf) と同じ発想を公開鍵付き実験へ移します。署名自体の変更まで排除したいときは、問い合わせの履歴にメッセージだけでなく実際の応答も記録します。$i$ を照会番号、$q$ を照会回数、$m_i$ と $\sigma_i$ をその回の入力と応答とすると、
 
-$
+$$
 L=\{(m_i,\sigma_i):1\le i\le q\},
 \qquad Q=\{m_i:1\le i\le q\}.
-$
+$$
 
 この組の集合 $L$ にない受理組の提出を強偽造と呼びます。SUF-CMAは strong unforgeability under chosen-message attack の略です。
 
@@ -169,10 +169,10 @@ $$
 
 $Q$ は $L$ をメッセージ成分へ射影した集合なので、$m^*\notin Q$ なら $(m^*,\sigma^*)\notin L$ である。受理条件は共通である。通常偽造の成功事象を $E_{\rm E}$、強偽造の成功事象を $E_{\rm S}$ と置けば、
 
-$
+$$
 E_{\rm E}\subseteq E_{\rm S},
 \qquad \Pr[E_{\rm E}]\le\Pr[E_{\rm S}].
-$
+$$
 
 これが主張の不等式である。
 
@@ -212,13 +212,16 @@ $$
 
 不正形式は拒否する。付加・分離・所属判定は効率的で、署名生成の乱数は元方式と同じである。[元の署名方式の完全正当性](#def-mcr30-signature) により、任意の生成可能な鍵対と有効な $m$ について、
 
-$
-\begin{aligned}
+$$
 \operatorname{Ver}'_{pk}(m,\operatorname{Sign}'_{sk}(m))
-&=\operatorname{Ver}'_{pk}(m,(\operatorname{Sign}_{sk}(m),0))\\
-&=\operatorname{Ver}_{pk}(m,\operatorname{Sign}_{sk}(m)).
-\end{aligned}
-$
+=\operatorname{Ver}'_{pk}(m,(\operatorname{Sign}_{sk}(m),0)).
+$$
+
+付加したビットを検証が無視するので、右辺は次の値に一致する。
+
+$$
+\operatorname{Ver}_{pk}(m,\operatorname{Sign}_{sk}(m)).
+$$
 
 右辺は署名乱数について確率1で1なので、新方式も完全正当である。
 
@@ -292,10 +295,10 @@ $n=3$ で1010のハッシュは101なので基礎方式の署名も101です。�
 
 一般の $n$ でも長さ $n+1$ の文書の先頭 $n$ ビットは基礎署名の入力集合に属し、署名出力も長さ $n$ です。固定基礎鍵と一様に選ぶ種は独立で、鍵生成・長さの検査・切り出し・比較は線形時間です。任意の有効文書 $m$ について
 
-$
+$$
 \operatorname{Ver}_{pk}(m,H_s(m))
 =\operatorname{Ver}^{0}_{pk_0}(H_s(m),H_s(m))=1.
-$
+$$
 
 従って構文と完全正当性を確認できました。1011も同じハッシュなので同じ署名が受理されます。この例は構文の検算用で、基礎署名にもハッシュにも安全性を仮定していません。
 <!-- definition-example-end -->
@@ -389,13 +392,17 @@ $E\cap (F')^c$ ではある $i$ について $h^*=h_i$ かつ $\sigma^*=\sigma_i
 
 従って
 
-$
-\begin{aligned}
+$$
 p_{\rm S}^{\Pi}(A,n)
-&=\Pr[E\cap F']+\Pr[E\cap(F')^c]\\
-&\le p_{\rm S}^{\Pi_0}(B',n)+p_{\rm col}^{H}(C',n).
-\end{aligned}
-$
+=\Pr[E\cap F']+\Pr[E\cap(F')^c].
+$$
+
+各事象の確率を対応する敵対者の成功確率で抑えると、
+
+$$
+p_{\rm S}^{\Pi}(A,n)
+\le p_{\rm S}^{\Pi_0}(B',n)+p_{\rm col}^{H}(C',n).
+$$
 
 両者は $A$ を一回実行し、多項式個の多項式長の組を比較するだけなのでPPTである。二項とも無視できる場合はEUFの場合と同じ指数 $c+1$ の評価で、和も無視できる。
 <!-- proof-end -->
