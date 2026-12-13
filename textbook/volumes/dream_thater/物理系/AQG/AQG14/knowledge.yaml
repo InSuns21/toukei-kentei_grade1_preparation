@@ -1,0 +1,29 @@
+chapter: AQG14
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG13, HPDE11]
+concepts:
+  - id: aqg.rectangle-goursat
+    name: 長方形上のGoursat問題
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（長方形上のGoursat問題）]
+    requires: [hpde.characteristic]
+  - id: aqg.linear-goursat-existence
+    name: 線形Goursat問題の存在一意性
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（線形Goursat問題の存在一意性）]
+    requires: [aqg.rectangle-goursat]
+  - id: aqg.goursat-transverse-derivatives
+    name: Goursatデータからの横断微分の回復
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Goursatデータからの横断微分の回復）]
+    requires: [aqg.linear-goursat-existence]
+  - id: aqg.rendall-characteristic-existence
+    name: Rendallの特性初期値局所存在定理
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（Rendallの特性初期値局所存在定理）]
+    requires: [aqg.corner-connection-matching, aqg.null-connection-ivp, hpde.local-cauchy-existence, aqg.goursat-transverse-derivatives]

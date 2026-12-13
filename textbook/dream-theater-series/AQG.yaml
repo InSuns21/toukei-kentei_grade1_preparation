@@ -58,7 +58,7 @@ chapters:
     title: "光的制約方程式 II"
   - id: AQG14
     path: textbook/volumes/dream_thater/物理系/AQG/AQG14
-    status: planned
+    status: completed
     title: "特性初期値問題の局所存在"
   - id: AQG15
     path: textbook/volumes/dream_thater/物理系/AQG/AQG15
