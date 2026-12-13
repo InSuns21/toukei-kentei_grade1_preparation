@@ -396,7 +396,7 @@ $$
 H_s(m_0)=H_s(m_1)=0^n.
 $$
 
-$m_0$ だけを署名させて応答 $\sigma$ を得る。[hash-and-signの定義](#def-mcr30-hash-and-sign) により、これは基礎方式が $0^n$ に対して生成した署名である。完全正当性により
+$m_0$ だけを署名させて応答 $\sigma$ を得る。[hash-and-sign方式](#def-mcr30-hash-and-sign) の署名式により、これは基礎方式が $0^n$ に対して生成した署名である。完全正当性により
 
 $$
 \operatorname{Ver}^{0}_{pk_0}(0^n,\sigma)=1.
