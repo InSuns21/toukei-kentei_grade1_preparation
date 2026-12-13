@@ -14,7 +14,7 @@ $$
 
 で与えられる Hessian です。[捩率ゼロ](../../GEO/GEO13/index.md#def-geo13-torsion) により対称で、そのトレースが [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) $\Delta f=\operatorname{div}\nabla f$ です。
 
-時間や変分パラメータに依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。計量成分 $g_{ij}=g(\partial_i,\partial_j)$ の行列を $G$ とし、逆行列の成分を $g^{ij}$ とします。添字は $1,\ldots,n$ を走り、上下の反復添字を縮約します。$\nabla_i$ は $\partial_i$ 方向の共変微分です。[計量による添字の上げ下げ](../../GEO/GEO12/index.md#def-geo12-musical) により、例えば $h^{ij}=g^{ia}g^{jb}h_{ab}$ と書きます（$h$ の逆行列ではありません）。対称2共変テンソル $A,B$ の内積とノルムを
+時間や変分パラメータに依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。計量成分 $g_{ij}=g(\partial_i,\partial_j)$ の行列を $G$ とし、逆行列の成分を $g^{ij}$ とします。添字は $1,\ldots,n$ を走り、上下の反復添字を縮約します。$\nabla_i$ は $\partial_i$ 方向の共変微分です。[計量による添字の上げ下げ](../../GEO/GEO12/index.md#def-geo12-musical) により、任意の2共変テンソル $h$ に対し $h^{ij}=g^{ia}g^{jb}h_{ab}$ と書きます（$h$ の逆行列ではありません）。対称2共変テンソル $A,B$ の内積とノルムを
 
 $$
 \langle A,B\rangle=g^{ia}g^{jb}A_{ij}B_{ab},\qquad
@@ -23,7 +23,20 @@ $$
 
 とします。正規直交基底では成分ごとの積の和になります。
 
-前講では後退時間 $\tau=T-t>0$ に対し $u=(4\pi\tau)^{-n/2}e^{-f}$ と表しましたが、この講では $u=e^{-f}$、すなわち $f=-\log u$ と書きます。[前講の対数密度](../PCP1/index.md#def-pcp1-log-density) に空間定数 $\frac n2\log(4\pi\tau)$ を加えたものです。空間勾配と Hessian は変わらず、時間微分は変わる点に注意します。前講の対数密度を $f_{\mathrm{prev}}$ と書けば、固定した点での時間微分は $\partial_t f=\partial_t f_{\mathrm{prev}}-n/(2\tau)$ です。
+前講では終端時刻 $T$ を固定し、後退時間 $\tau=T-t>0$ に対して [対数密度](../PCP1/index.md#def-pcp1-log-density) $f_{\mathrm{prev}}$ を使いました。この講では $u=e^{-f}$、すなわち $f=-\log u$ と書きます。二つの記法の関係は
+
+$$
+u=(4\pi\tau)^{-n/2}e^{-f_{\mathrm{prev}}},
+\qquad f=f_{\mathrm{prev}}+\frac n2\log(4\pi\tau)
+$$
+
+です。加えた項は空間定数なので空間勾配と Hessian は変わりません。一方、固定した点での時間微分は $d\tau/dt=-1$ により
+
+$$
+\partial_t f=\partial_t f_{\mathrm{prev}}-\frac{n}{2\tau}
+$$
+
+となります。
 
 曲率と勾配の二乗をこの重みで積分し、計量と関数の対 $(g,f)$ に実数を対応させる汎関数を定めます。
 
@@ -130,7 +143,7 @@ $$
 =\nabla_k A^k_{ij}-\nabla_i A^k_{kj}.
 $$
 
-[Riemann 計量族の接続変分](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) を代入します。計量両立性によって縮約と共変微分は交換でき、$h$ は対称なので
+[Riemann 計量族の接続変分](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) を代入します。[計量両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility) によって縮約と共変微分は交換でき、$h$ は対称なので
 
 $$
 g^{ij}A^k_{ij}
@@ -262,7 +275,7 @@ $$
 
 微分同相 $\phi:M\to M$ によって計量を引き戻し、関数を $f\circ\phi$ に取り替えると、幾何的な量を同じ点の対応で測り直すだけです。引き戻した計量に対してスカラー曲率は $R\circ\phi$、勾配の二乗も $|\nabla f|^2\circ\phi$、体積密度は引き戻しになります。従って変数変換により F は不変です（向きを保つ微分同相を用います）。
 
-ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$（恒等写像）、$\partial_s\phi_s(x)=X(\phi_s(x))$ とします。[コンパクト多様体上のベクトル場の完備性](../../GEO/GEO5/index.md#prop-geo5-compact-complete) と [最大流の滑らかさと局所合成則](../../GEO/GEO5/index.md#thm-geo5-maximal-flow) により、この流れは共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選びます。この流れに沿った変分を計算すると、曲率方向に不足していた Hessian の項が得られます。
+ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$（恒等写像）、$\partial_s\phi_s(x)=X(\phi_s(x))$ とします。[コンパクト多様体上のベクトル場の完備性](../../GEO/GEO5/index.md#prop-geo5-compact-complete) と [最大流の滑らかさと局所合成則](../../GEO/GEO5/index.md#thm-geo5-maximal-flow) により、この流れは共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選びます。ここでの $g,f$ は変分の出発点の計量と関数に固定してベクトル場を作ります。この流れに沿った変分を計算すると、曲率方向に不足していた Hessian の項が得られます。
 
 <a id="prop-pcp2-diffeomorphism"></a>
 
@@ -408,7 +421,7 @@ $$
 c(s)=\log\int_M e^{-f-s(q-\bar q)}dV_g
 $$
 
-とすれば全変分パラメータで総量1です。$c(0)=0$、$c'(0)=-\int_M(q-\bar q)dm=0$ なので $v=q-\bar q$。[第一変分公式](#thm-pcp2-first-variation) の第二積分は
+とすれば全変分パラメータで総量1です。$c(0)=0$、$c'(0)=dc/ds|_{s=0}=-\int_M(q-\bar q)dm=0$ なので $v=q-\bar q$。[第一変分公式](#thm-pcp2-first-variation) の第二積分は
 
 $$
 -\int_M(q-\bar q)q\,dm=-\int_M(q-\bar q)^2dm.
@@ -479,7 +492,7 @@ $$
 
 - Level: A
 
-滑らかな閉 $n$ 次元 Riemann 多様体で $\operatorname{Ric}(g_0)=-g_0$ とする。$g(t)=(1+2t)g_0$、$t\ge0$ とし、一様な総量1の密度を取る。F とその導関数を求めよ。
+滑らかな連結閉 $n$ 次元 Riemann 多様体 $(M,g_0)$ で $\operatorname{Ric}(g_0)=-g_0$ とする。$g(t)=(1+2t)g_0$、$t\ge0$ とし、一様な総量1の密度を取る。F とその導関数を求めよ。
 
 <!-- solution-start -->
 [Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) によりこれは Ricci フローです。$b=1+2t$ とすると $\operatorname{Ric}=-g/b$、$R=-n/b$。密度の対数は空間定数なので勾配は零、重みの積分は1です。定義より $\mathcal F=-n/b$、$b'=db/dt=2$ なので
@@ -525,7 +538,7 @@ $$
 c(s)=\log\int_M e^{-f-s\eta}dV_g.
 $$
 
-積分は正で滑らか、$c(0)=0$。対数微分により $c'(0)=-\int_M\eta\,dm=-\bar\eta$ と書けます。従って $h=0$、$v=\eta-\bar\eta$。 [第一変分公式](#thm-pcp2-first-variation) から
+積分は正で滑らか、$c(0)=0$。対数微分により $c'(0)=dc/ds|_{s=0}=-\int_M\eta\,dm=-\bar\eta$ と書けます。従って $h=0$、$v=\eta-\bar\eta$。 [第一変分公式](#thm-pcp2-first-variation) から
 
 $$
 \partial_s\mathcal F|_0=-\int_M(\eta-\bar\eta)Q\,dm.
@@ -545,7 +558,7 @@ $$
 
 - Level: B
 
-標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$、$0\le t\le T$ 上で $u=(2\pi)^{-n}(1+a(t)\cos x^1)$、$a(t)=a_0e^{t-T}$、$0<a_0<1$ とする。共役熱方程式を確認し、$f=-\log u$ の Hessian を求めて F の導関数が正であることを示せ。
+標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$、時間区間 $0\le t\le T$（$T>0$）で計量を固定し、$u=(2\pi)^{-n}(1+a(t)\cos x^1)$、$a(t)=a_0e^{t-T}$、$0<a_0<1$ とする。共役熱方程式を確認し、$f=-\log u$ の Hessian を求めて F の導関数が正であることを示せ。
 
 <!-- solution-start -->
 $a'=da/dt=a$ なので $\partial_tu=(2\pi)^{-n}a\cos x^1$、$\Delta u=-(2\pi)^{-n}a\cos x^1$。$R=0$ で [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たします。$0<a<1$ だから正で、余弦の一周期の積分が零なので総量1です。
@@ -578,7 +591,7 @@ $$
 D\mathcal F[h]=-\int_M\langle h,A\rangle\,dm.
 $$
 
-滑らかな対称テンソルの空間上で $(h,k)_m=\int_M\langle h,k\rangle dm$ は実内積です。双線形性と対称性は各点の内積から従い、$h\ne0$ なら連続性と正の重みにより $ (h,h)_m>0$ です。従ってこの内積に [Cauchy--Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。
+滑らかな対称テンソルの空間上で $(h,k)_m=\int_M\langle h,k\rangle dm$ は実内積です。双線形性と対称性は各点の内積から従い、$h\ne0$ なら連続性と正の重みにより $(h,h)_m>0$ です。従ってこの内積に [Cauchy--Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。
 
 $\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。
 
