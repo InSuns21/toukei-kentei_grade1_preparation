@@ -12,7 +12,7 @@ $$
 u=(4\pi\tau)^{-n/2}e^{-f},\qquad dm=u\,dV_g
 $$
 
-と置きます。総量を1とします。$\tau$ を曲率や勾配の二乗に掛けて尺度を打ち消し、さらに $f$ の平均を加えると、密度の広がりも測れます。この量が PerelmanのWエントロピーです。定数 $-n$ は後で平坦空間の Gaussian の値が零になるように選ばれています。
+と置きます。総量を1とします。$\tau$ を曲率や勾配の二乗に掛けて尺度を打ち消し、さらに $f$ の平均を加えると、密度の広がりも測れます。この組合せを次の定義で一つの汎関数として扱います。定数 $-n$ は後で平坦空間の Gaussian の値が零になるように選ばれています。
 
 <a id="def-pcp3-w-entropy"></a>
 
@@ -63,7 +63,7 @@ $$
 
 ## 2. 時間発展と重み付き微分
 
-滑らかな非正規化 Ricci フロー $g(t)$ を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。正の滑らかな密度 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
+滑らかな非正規化 Ricci フロー $g(t)$ を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。正値の滑らかな実関数 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
 
 [対数密度の発展式](../PCP1/index.md#thm-pcp1-log-evolution) により
 
@@ -98,7 +98,7 @@ $$
 
 W の積分内の勾配の二乗を時間微分すると三階微分が出ます。これを Hessian の二乗へ変えるには、空間微分の順を交換する必要があります。まず固定時刻の一点で正規直交基底を取り、繰り返す添字は $1,\ldots,n$ について和を取るとします。$f_j=\nabla_j f$、$f_{ij}=\nabla_i f_j$ とします。
 
-[共変テンソルの曲率交換公式](../../RFL/RFL3/index.md#prop-rfl3-covariant-commutator) を1形式 $df$ に適用します。Hessian の対称性、同講の曲率成分 $P_{ijba}=g(R(e_i,e_j)e_a,e_b)$ を用いると
+[共変テンソルの曲率交換公式](../../RFL/RFL3/index.md#prop-rfl3-covariant-commutator) を1形式 $df$ に適用します。Hessian の対称性、同講の曲率作用素を $\mathcal R$ と書いたときの成分 $P_{ijba}=g(\mathcal R(e_i,e_j)e_a,e_b)$ を用いると
 
 $$
 \begin{aligned}
@@ -259,7 +259,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第3節の重み付き部分積分によって、[Wの定義](#def-pcp3-w-entropy) を
+第3節の重み付き部分積分によって、[PerelmanのWエントロピー](#def-pcp3-w-entropy) を
 
 $$
 \mathcal W=\int_M(\tau P+f-n)dm
@@ -375,7 +375,7 @@ $$
 体積 $V>0$ の滑らかな閉 Riemann 多様体で $f$ を空間定数とする。$\tau>0$ のとき総量1を満たす $f$ を求めよ。
 
 <!-- solution-start -->
-[Wの定義](#def-pcp3-w-entropy) の規格化は $(4\pi\tau)^{-n/2}e^{-f}V=1$。両辺の対数を取ると $-(n/2)\log(4\pi\tau)-f+\log V=0$、従って $f=\log V-(n/2)\log(4\pi\tau)$。$V,\tau$ が正なので実数として一意です。
+[PerelmanのWエントロピー](#def-pcp3-w-entropy) の規格化は $(4\pi\tau)^{-n/2}e^{-f}V=1$。両辺の対数を取ると $-(n/2)\log(4\pi\tau)-f+\log V=0$、従って $f=\log V-(n/2)\log(4\pi\tau)$。$V,\tau$ が正なので実数として一意です。
 <!-- solution-end -->
 
 <a id="ex-pcp3-a02"></a>
@@ -437,7 +437,7 @@ $$
 滑らかな閉 Riemann 多様体で $(g,f,\tau)$ が規格化されている。$a>0$ に対して $(ag,f,a\tau)$ の規格化と W の値を調べよ。
 
 <!-- solution-start -->
-局所計量行列の行列式は $a^n$ 倍となるので体積要素は $a^{n/2}$ 倍です。密度の前係数は $a^{-n/2}$ 倍なので $dm$ は不変、総量1です。空間定数倍では Christoffel 係数の式の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続と2共変 Ricci は不変です。スカラー曲率は逆計量で縮約するため $a^{-1}R$、勾配二乗も $(ag)^{ij}f_if_j=a^{-1}|\nabla f|^2$。従って [Wの定義](#def-pcp3-w-entropy) の括弧内は
+局所計量行列の行列式は $a^n$ 倍となるので体積要素は $a^{n/2}$ 倍です。密度の前係数は $a^{-n/2}$ 倍なので $dm$ は不変、総量1です。空間定数倍では Christoffel 係数の式の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続と2共変 Ricci は不変です。スカラー曲率は逆計量で縮約するため $a^{-1}R$、勾配二乗も $(ag)^{ij}f_if_j=a^{-1}|\nabla f|^2$。従って [PerelmanのWエントロピー](#def-pcp3-w-entropy) の括弧内は
 
 $$
 a\tau(a^{-1}R+a^{-1}|\nabla f|^2)+f-n
@@ -463,7 +463,7 @@ $$
 
 - Level: B
 
-第3節の $P$ に対して $\frac d{dt}\int_M Pdm$ を計算し、F の単調性と照合せよ。
+滑らかな閉多様体上の非正規化 Ricci フローと総量1の正の共役熱方程式の解を考える。第3節の $P$ に対して $\frac d{dt}\int_M Pdm$ を計算し、F の単調性と照合せよ。
 
 <!-- solution-start -->
 滑らかな閉多様体、正の共役熱密度という仮定の下で [積分恒等式](../PCP1/index.md#thm-pcp1-duality) と [補助関数の発展式](#prop-pcp3-p-evolution) を使うと
@@ -493,7 +493,7 @@ $$
 =\frac{kp}b+\frac{\ell q}d=R .
 $$
 
-$\Delta u=0$ なので共役熱方程式を満たします。$f=\log V-(n/2)\log(4\pi\tau)$、$\nabla f=0$ です。[Wの定義](#def-pcp3-w-entropy) より
+$\Delta u=0$ なので共役熱方程式を満たします。$f=\log V-(n/2)\log(4\pi\tau)$、$\nabla f=0$ です。[PerelmanのWエントロピー](#def-pcp3-w-entropy) より
 
 $$
 \mathcal W=\tau(kp/b+\ell q/d)+\log V-\frac n2\log(4\pi\tau)-n .
