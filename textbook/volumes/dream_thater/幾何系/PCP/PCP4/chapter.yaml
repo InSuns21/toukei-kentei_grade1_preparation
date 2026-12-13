@@ -1,0 +1,27 @@
+id: PCP4
+title: "mu／nu汎関数・下界・スケール不変性"
+volume: foundations
+status: supplementary
+prerequisites: [PCP3, GA2]
+official_scope: []
+learning_objectives:
+  - muとnuを下限として定義し試験関数による上界と区別できる
+  - Wの平方根表示と非負試験関数の近似を導出できる
+  - 計量と時間尺度の同時変更による不変性を証明できる
+  - 終端密度の後退発展からmuとnuの時間比較を証明できる
+  - 固定初期計量のSobolev評価から有限尺度範囲の一様下界を導出しフローへ移せる
+definitions:
+  - { id: PCP4-DEF-01, name: "Perelmanのmu汎関数" }
+  - { id: PCP4-DEF-02, name: "Perelmanのnu汎関数" }
+theorems:
+  - { id: PCP4-PROP-01, name: "非負試験関数によるmuの上界" }
+  - { id: PCP4-THM-01, name: "muとnuの尺度不変性" }
+  - { id: PCP4-THM-02, name: "muとnuの時間単調性" }
+  - { id: PCP4-LEM-01, name: "規格化密度の対数積分評価" }
+  - { id: PCP4-THM-03, name: "初期計量の有限尺度一様下界" }
+canonical_examples: [定数試験関数, 平坦トーラス, 半径の尺度変換]
+problem_patterns: [PCP4-A01, PCP4-A02, PCP4-A03, PCP4-A04, PCP4-B01, PCP4-B02, PCP4-B03, PCP4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
