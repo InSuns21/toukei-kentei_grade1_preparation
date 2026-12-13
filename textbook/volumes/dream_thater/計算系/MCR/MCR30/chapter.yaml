@@ -1,0 +1,26 @@
+id: MCR30
+title: "デジタル署名"
+volume: foundations
+status: supplementary
+prerequisites: [MCR14, MCR15, MCR25]
+official_scope: []
+learning_objectives:
+  - デジタル署名の鍵生成・署名・公開検証と完全正当性を区別できる
+  - EUF-CMAとSUF-CMAの実験を記述し成功条件を判定できる
+  - 強偽造困難性の含意と分離および受理署名の一意性の役割を証明できる
+  - hash-and-signの正当性と耐衝突性・基礎署名への帰着を再構成できる
+definitions:
+  - { id: MCR30-DEF-01, name: "デジタル署名方式" }
+  - { id: MCR30-DEF-02, name: "署名のEUF-CMA安全性" }
+  - { id: MCR30-DEF-03, name: "署名のSUF-CMA安全性" }
+  - { id: MCR30-DEF-04, name: "hash-and-sign方式" }
+theorems:
+  - { id: MCR30-THM-01, name: "署名の強偽造困難性と通常偽造困難性" }
+  - { id: MCR30-THM-02, name: "署名のEUF-CMAとSUF-CMAの分離" }
+  - { id: MCR30-THM-03, name: "hash-and-signの正当性と偽造困難性" }
+canonical_examples: [複写署名, 教科書RSAの検証, 応答履歴による成功判定, 公開ハッシュの合成]
+problem_patterns: [MCR30-A01, MCR30-A02, MCR30-A03, MCR30-A04, MCR30-B01, MCR30-B02, MCR30-B03, MCR30-B04, MCR30-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

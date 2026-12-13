@@ -123,7 +123,7 @@ chapters:
     title: "CCA安全な構成"
   - id: MCR30
     path: textbook/volumes/dream_thater/計算系/MCR/MCR30
-    status: planned
+    status: completed
     title: "デジタル署名"
   - id: MCR31
     path: textbook/volumes/dream_thater/計算系/MCR/MCR31

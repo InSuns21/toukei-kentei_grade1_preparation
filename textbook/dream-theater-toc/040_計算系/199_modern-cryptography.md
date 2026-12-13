@@ -30,3 +30,4 @@
 27. [MCR27 KEM・DEMとハイブリッド暗号](textbook/volumes/dream_thater/計算系/MCR/MCR27/index.md)
 28. [MCR28 選択暗号文安全性](textbook/volumes/dream_thater/計算系/MCR/MCR28/index.md)
 29. [MCR29 CCA安全な構成](textbook/volumes/dream_thater/計算系/MCR/MCR29/index.md)
+30. [MCR30 デジタル署名](textbook/volumes/dream_thater/計算系/MCR/MCR30/index.md)
