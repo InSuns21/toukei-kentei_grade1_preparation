@@ -1,0 +1,26 @@
+chapter: TOP4D19
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D18, HTOP6]
+forward_references: []
+concepts:
+  - id: top4d.homotopy-four-sphere
+    name: "ホモトピー4球面"
+    kind: definition
+    introduction: formal
+    requires: [atop.homotopy-equivalence]
+  - id: top4d.homotopy-sphere-data
+    name: "ホモトピー4球面の分類データ"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.homotopy-four-sphere, top4d.spin-ks-signature, top4d.manifold-signature, top4d.euler-characteristic-duality, atop.cohomology-universal-coefficient, atop.orientation-local-system, atop.homotopy-equivalence-homology]
+  - id: top4d.topological-poincare-four
+    name: "位相的4次元Poincaré定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.homotopy-sphere-data, top4d.freedman-classification]
+  - id: top4d.zero-form-sphere
+    name: "単連結閉4多様体の球面判定"
+    kind: corollary
+    introduction: formal
+    requires: [top4d.freedman-classification, top4d.freedman-realizable-pairs, top4d.integral-mod-two-reduction, top4d.euler-characteristic-duality]
