@@ -1,0 +1,22 @@
+id: TOP4D17
+title: "Freedmanの存在定理：unimodular form・KSの整合"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D2, TOP4D3, TOP4D6, TOP4D16]
+official_scope: []
+learning_objectives:
+  - 交叉形式を実現するための単模性と偶奇を検査する
+  - Freedmanの存在定理の仮定と結論を説明する
+  - 2ハンドル体と可縮充填による形式実現の機構を追う
+  - 偶形式のKS合同条件の必要性と奇形式での選択を区別する
+  - 存在と分類および滑らかな実現を区別する
+definitions: []
+theorems:
+  - { id: TOP4D17-THM-01, name: "Freedmanの存在定理" }
+  - { id: TOP4D17-PROP-01, name: "交叉形式とKSの実現条件" }
+canonical_examples: [双曲形式, E8形式, 奇単模形式]
+problem_patterns: [TOP4D17-A1, TOP4D17-A2, TOP4D17-A3, TOP4D17-A4, TOP4D17-B1, TOP4D17-B2, TOP4D17-B3, TOP4D17-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

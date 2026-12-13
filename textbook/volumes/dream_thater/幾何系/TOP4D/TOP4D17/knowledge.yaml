@@ -1,0 +1,16 @@
+chapter: TOP4D17
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D2, TOP4D3, TOP4D6, TOP4D16]
+forward_references: []
+concepts:
+  - id: top4d.freedman-existence
+    name: "Freedmanの存在定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.integral-symmetric-form, top4d.form-parity, top4d.kirby-siebenmann-invariant, top4d.manifold-signature]
+  - id: top4d.freedman-realizable-pairs
+    name: "交叉形式とKSの実現条件"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.freedman-existence, atop.integral-intersection-unimodularity, top4d.integral-mod-two-reduction, top4d.spin-ks-signature]
