@@ -1,0 +1,20 @@
+chapter: HM1-08
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-07]
+concepts:
+  - id: hms.floer-cochain-differential
+    name: "Floer余鎖微分"
+    kind: definition
+    introduction: formal
+    requires: [hms.floer-cochain-generators, floer.unparametrized, floer.low-dimensional-limits, floer.square-zero]
+  - id: hms.floer-action-triangular
+    name: "作用による余鎖微分の三角性"
+    kind: proposition
+    introduction: formal
+    requires: [hms.floer-cochain-differential, floer.action-energy]
+  - id: hms.torus-line-floer-cohomology
+    name: "平坦トーラスの直線対のFloerコホモロジー"
+    kind: proposition
+    introduction: formal
+    requires: [hms.floer-cochain-differential, hms.torus-line-intersections, hms.curve-angle-grading, floer.action-energy]
