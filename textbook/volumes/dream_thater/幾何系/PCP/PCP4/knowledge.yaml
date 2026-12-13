@@ -1,0 +1,41 @@
+chapter: PCP4
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP3, GA2]
+forward_references: []
+concepts:
+  - id: perelman.mu-functional
+    name: Perelmanのmu汎関数
+    kind: definition
+    introduction: formal
+    requires: [perelman.w-entropy]
+  - id: perelman.nu-functional
+    name: Perelmanのnu汎関数
+    kind: definition
+    introduction: formal
+    requires: [perelman.mu-functional]
+  - id: perelman.mu-nonnegative-test
+    name: 非負試験関数によるmuの上界
+    kind: proposition
+    introduction: formal
+    requires: [perelman.mu-functional, perelman.w-entropy]
+  - id: perelman.mu-nu-scaling
+    name: muとnuの尺度不変性
+    kind: theorem
+    introduction: formal
+    requires: [perelman.mu-functional, perelman.nu-functional]
+  - id: perelman.mu-nu-monotonicity
+    name: muとnuの時間単調性
+    kind: theorem
+    introduction: formal
+    requires: [perelman.mu-functional, perelman.nu-functional, perelman.conjugate-heat-positivity, perelman.conjugate-heat-duality, perelman.w-monotonicity]
+  - id: perelman.normalized-entropy-bound
+    name: 規格化密度の対数積分評価
+    kind: lemma
+    introduction: formal
+    requires: [geometric-analysis.sobolev-embedding, geometric-analysis.intrinsic-h1]
+  - id: perelman.mu-uniform-lower-bound
+    name: 初期計量の有限尺度一様下界
+    kind: theorem
+    introduction: formal
+    requires: [perelman.mu-functional, perelman.normalized-entropy-bound]
