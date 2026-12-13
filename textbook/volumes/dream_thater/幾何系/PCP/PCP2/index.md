@@ -4,15 +4,26 @@
 
 [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) によって、計量が変わっても総量を保存する正の密度を用意できました。次はその重みを使って曲率を平均し、密度の空間的な偏りも測ります。単に曲率を積分するだけでは密度の変化を制御できません。そこで密度の対数の勾配の二乗を加え、二つの変化を一つの平方にまとめます。
 
-$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。$g$ は滑らかな Riemann 計量、$R$ と $\operatorname{Ric}$ は [スカラー曲率と Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。RFL の $S,H$ に対応します。$dV_g$ は体積要素、$\nabla$ は Levi-Civita 接続または関数の Riemannian 勾配を表します。関数 $f$ の二階共変微分 $\nabla^2 f$ は、ベクトル $X,Y$ に対して
+$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。$g$ は滑らかな Riemann 計量、$R$ と $\operatorname{Ric}$ は [スカラー曲率と Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。RFL の $S,H$ に対応します。
+
+$dV_g$ は体積要素、$\nabla$ は Levi-Civita 接続または関数の Riemannian 勾配を表します。関数 $f$ の二階共変微分 $\nabla^2 f$ は、ベクトル $X,Y$ に対して
 
 $$
 (\nabla^2 f)(X,Y)=X(Yf)-(\nabla_XY)f
 $$
 
-で与えられる Hessian です。[捩率ゼロ](../../GEO/GEO13/index.md#def-geo13-torsion) により対称で、そのトレースが $\Delta f=\operatorname{div}\nabla f$ です。添字は固定座標で $1,\ldots,n$ を走り、上下の反復添字を縮約します。対称2共変テンソル $A,B$ の内積は $\langle A,B\rangle=g^{ia}g^{jb}A_{ij}B_{ab}$ で、$|A|^2=\langle A,A\rangle$ です。正規直交基底では成分ごとの積の和になります。
+で与えられる Hessian です。[捩率ゼロ](../../GEO/GEO13/index.md#def-geo13-torsion) により対称で、そのトレースが $\Delta f=\operatorname{div}\nabla f$ です。
 
-前講では $u=(4\pi\tau)^{-n/2}e^{-f}$ と表しましたが、この講では $u=e^{-f}$ と書きます。前講の対数密度に空間定数 $\frac n2\log(4\pi\tau)$ を加えたものです。空間勾配と Hessian は変わらず、時間微分は変わる点に注意します。
+添字は固定座標で $1,\ldots,n$ を走り、上下の反復添字を縮約します。対称2共変テンソル $A,B$ の内積とノルムを
+
+$$
+\langle A,B\rangle=g^{ia}g^{jb}A_{ij}B_{ab},\qquad
+|A|^2=\langle A,A\rangle
+$$
+
+とします。正規直交基底では成分ごとの積の和になります。
+
+前講では $u=(4\pi\tau)^{-n/2}e^{-f}$ と表しましたが、この講では $u=e^{-f}$ と書きます。[前講の対数密度](../PCP1/index.md#def-pcp1-log-density) に空間定数 $\frac n2\log(4\pi\tau)$ を加えたものです。空間勾配と Hessian は変わらず、時間微分は変わる点に注意します。
 
 <a id="def-pcp2-f-functional"></a>
 
@@ -33,7 +44,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp2-f-functional -->
-**定義の確認**：単位丸球面の計量を $g_0$、体積を $V_0$ とし、$g=bg_0$（$b>0$）を取ります。体積要素は計量行列の行列式の平方根で決まるので、全体積は $V=b^{n/2}V_0$。$f=\log V$ は滑らかで、$e^{-f}=1/V>0$、重みの積分は1です。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=n(n-1)/b$。$f$ が空間定数なので勾配は0です。従って積分は
+**定義の確認**：単位丸球面の計量を $g_0$、体積を $V_0$ とし、$g=bg_0$（$b>0$）を取ります。体積要素は計量行列の行列式の平方根で決まるので、全体積は $V=b^{n/2}V_0$。$f=\log V$ は滑らかで、$e^{-f}=1/V>0$、重みの積分は1です。
+
+[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=n(n-1)/b$。$f$ が空間定数なので勾配は0です。従って積分は
 
 $$
 \mathcal F(bg_0,\log V)=\frac{n(n-1)}b.
@@ -44,7 +57,15 @@ $$
 
 ## 2. 第一変分を作る
 
-一つの計量を少し変えたときの F の変化率を調べます。滑らかな一径数族 $g(s),f(s)$ を取り、$s=0$ における微分を $h=\partial_sg$、$v=\partial_sf$ とします。$h$ は対称2共変テンソルで、$H=\operatorname{tr}_g h=g^{ij}h_{ij}$ とします。この $H$ は変分のトレースであって Ricci 曲率ではありません。重み付き体積要素を $dm=e^{-f}dV_g$ と書きます。
+一つの計量を少し変えたときの F の変化率を調べます。滑らかな一径数族 $g(s),f(s)$ を取り、$s=0$ における微分を $h=\partial_sg$、$v=\partial_sf$ とします。
+
+$h$ は対称2共変テンソルで、$h$ のトレースを次のように書きます。
+
+$$
+H=\operatorname{tr}_g h=g^{ij}h_{ij}
+$$
+
+この $H$ は変分のトレースであって Ricci 曲率ではありません。重み付き体積要素を $dm=e^{-f}dV_g$ と書きます。
 
 [Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) を変分パラメータ $s$ に適用し、指数を微分すると
 
@@ -52,7 +73,7 @@ $$
 \partial_s dm=(H/2-v)dm.
 $$
 
-総量を保つという条件はこの右辺の積分が零になることです。一方、測度固定とは各点で $v=H/2$ とする、より強い条件です。これを実現するには、任意の滑らかな対称テンソル $h$ に対して $g(s)=g+sh$ とし、
+総量を保つという条件はこの右辺の積分が零になることです。一方、測度固定の第一変分とは各点で $v=H/2$ とする、より強い条件です。これを実現するには、任意の滑らかな対称テンソル $h$ に対して $g(s)=g+sh$ とし、
 
 $$
 f(s)=f+\log\frac{dV_{g(s)}}{dV_g}
@@ -211,7 +232,7 @@ $$
 
 微分同相 $\phi:M\to M$ によって計量を引き戻し、関数を $f\circ\phi$ に取り替えると、幾何的な量を同じ点の対応で測り直すだけです。引き戻した計量に対してスカラー曲率は $R\circ\phi$、勾配の二乗も $|\nabla f|^2\circ\phi$、体積密度は引き戻しになります。従って変数変換により F は不変です（向きを保つ微分同相を用います）。
 
-ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$ とします。閉多様体では滑らかなベクトル場の流れは少なくとも原点近傍の共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選ぶと、計量の引き戻しの微分は $-2\nabla^2 f$ になります。関数の引き戻しの微分は $df(X)=-|\nabla f|^2$ です。
+ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$ とします。[コンパクト多様体上のベクトル場の完備性](../../GEO/GEO5/index.md#prop-geo5-compact-complete) と [流れの合成則](../../GEO/GEO5/index.md#thm-geo5-maximal-flow) により、この流れは共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選ぶと、計量の引き戻しの微分は $-2\nabla^2 f$ になります。関数の引き戻しの微分は $df(X)=-|\nabla f|^2$ です。
 
 <a id="prop-pcp2-diffeomorphism"></a>
 
@@ -244,9 +265,21 @@ $$
 =X^a\partial_ag_{ij}+g_{aj}\partial_iX^a+g_{ia}\partial_jX^a.
 $$
 
-$X_j=g_{ja}X^a$ と置き、計量両立性と捩率ゼロを用いると右辺は $\nabla_iX_j+\nabla_jX_i$ です。例えば $\nabla_i X_j=\partial_i(g_{ja}X^a)-\Gamma^b_{ij}g_{ba}X^a$ と展開し、二項を加えると Christoffel 係数の公式により計量の微分の項は $X^a\partial_a g_{ij}$ になります。$X_j=-f_j$ と Hessian の対称性から $h=-2\nabla^2 f$ です。連鎖律で $v=df(X)=-|\nabla f|^2$。
+$X_j=g_{ja}X^a$ と置き、計量両立性と捩率ゼロを用いると右辺は $\nabla_iX_j+\nabla_jX_i$ です。実際、共変微分を展開すると
 
-引き戻した Levi-Civita 接続は捩率ゼロと計量両立性を満たすため、[Levi-Civita 接続の一意性](../../GEO/GEO13/index.md#def-geo13-levi-civita) によって引き戻し計量の接続です。曲率の定義と計量での縮約も引き戻しと交換するので、被積分密度全体が元の密度の引き戻しです。変数変換により F は一定であり、その微分が零です。
+$$
+\begin{aligned}
+\nabla_i X_j+\nabla_j X_i
+={}&g_{ja}\partial_i X^a+g_{ia}\partial_j X^a\\
+&+X^a(\partial_i g_{ja}+\partial_j g_{ia}-2\Gamma^b_{ij}g_{ba}).
+\end{aligned}
+$$
+
+[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により括弧内は $\partial_a g_{ij}$ となり、引き戻しの微分と一致します。
+
+$X_j=-f_j$ と Hessian の対称性から $h=-2\nabla^2 f$ です。連鎖律で $v=df(X)=-|\nabla f|^2$。
+
+引き戻した Levi-Civita 接続は捩率ゼロと計量両立性を満たすため、[Levi-Civita 接続の一意性](../../GEO/GEO13/index.md#thm-geo13-levi-civita-existence) によって引き戻し計量の接続です。曲率の定義と計量での縮約も引き戻しと交換するので、被積分密度全体が元の密度の引き戻しです。変数変換により F は一定であり、その微分が零です。
 <!-- proof-end -->
 
 ## 4. Ricci フローの単調性
@@ -279,7 +312,14 @@ $$
 \partial_t f=-\Delta f+|\nabla f|^2-R.
 $$
 
-従って実際の変分は $h_0=-2\operatorname{Ric}$ と $v_0=-\Delta f+|\nabla f|^2-R$ です。[F汎関数の微分同相方向の変分](#prop-pcp2-diffeomorphism) の方向をこれに加えます。[F汎関数の第一変分公式](#thm-pcp2-first-variation) は $h,v$ に線形なので、加えた方向の導関数は実際の時間導関数と同じです。合成した変分は
+従って実際の変分は
+
+$$
+h_0=-2\operatorname{Ric},\qquad
+v_0=-\Delta f+|\nabla f|^2-R
+$$
+
+です。[F汎関数の微分同相方向の変分](#prop-pcp2-diffeomorphism) の方向をこれに加えます。[F汎関数の第一変分公式](#thm-pcp2-first-variation) は $h,v$ に線形なので、加えた方向の導関数は実際の時間導関数と同じです。合成した変分は
 
 $$
 h=-2(\operatorname{Ric}+\nabla^2 f),\qquad
@@ -299,7 +339,9 @@ $$
 
 ### 4.1 丸球面と平坦トーラス
 
-[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により丸球面は $g(t)=b(t)g_0$、$b(t)=b_0-2(n-1)t>0$ として Ricci フローになります。一様な密度 $u=1/V(t)$ は $\partial_tu=Ru$、$\Delta u=0$ を満たします。$f=\log V(t)$ なので Hessian は零で、定義の確認で求めた F を微分すると
+[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により丸球面は $g(t)=b(t)g_0$、$b(t)=b_0-2(n-1)t>0$ として Ricci フローになります。
+
+一様な密度 $u=1/V(t)$ は $\partial_tu=Ru$、$\Delta u=0$ を満たします。$f=\log V(t)$ なので Hessian は零で、定義の確認で求めた F を微分すると
 
 $$
 \frac{d}{dt}\mathcal F
@@ -310,7 +352,15 @@ Ricci 曲率は $(n-1)g/b$ で、正規直交基底では対角に $(n-1)/b$ が
 
 ### 4.2 測度固定と総量保存を混同すると何が起きるか
 
-固定平坦トーラスで非定数の滑らかな $f$ とし、総量1になるよう定数を加えておきます。$q=2\Delta f-|\nabla f|^2$、$\bar q=\int_M q\,dm$ とします。計量を固定して $f(s)=f+s(q-\bar q)+c(s)$ と取り、$c(s)=\log\int_M e^{-f-s(q-\bar q)}dV_g$ とすれば全時刻で総量1です。$c(0)=0$、$c'(0)=-\int_M(q-\bar q)dm=0$ なので $v=q-\bar q$。第一変分公式の第二積分は
+固定平坦トーラスで非定数の滑らかな $f$ とし、総量1になるよう定数を加えておきます。$q=2\Delta f-|\nabla f|^2$、$\bar q=\int_M q\,dm$ とします。
+
+計量を固定して $f(s)=f+s(q-\bar q)+c(s)$ と取ります。
+
+$$
+c(s)=\log\int_M e^{-f-s(q-\bar q)}dV_g
+$$
+
+とすれば全変分パラメータで総量1です。$c(0)=0$、$c'(0)=-\int_M(q-\bar q)dm=0$ なので $v=q-\bar q$。第一変分公式の第二積分は
 
 $$
 -\int_M(q-\bar q)q\,dm=-\int_M(q-\bar q)^2dm.
@@ -395,7 +445,7 @@ Ricci の成分二乗和は $n/b^2$ であり、[単調性公式](#thm-pcp2-mono
 $g(s)=e^{2s}g$、$f(s)=f+ns$ とする。F の尺度変化を直接求め、第一変分公式と照合せよ。
 
 <!-- solution-start -->
-A01 の計算で測度は固定です。空間的に一定の倍率なので接続は不変で、Ricci の2共変成分も不変です。逆計量は $e^{-2s}$ 倍なのでスカラー曲率と勾配の二乗はともに $e^{-2s}$ 倍です。従って $\mathcal F(s)=e^{-2s}\mathcal F(0)$、導関数は $-2\mathcal F(0)$。
+[A01 の計算](#ex-pcp2-a01) で測度は固定です。空間的に一定の倍率なので接続は不変で、Ricci の2共変成分も不変です。逆計量は $e^{-2s}$ 倍なのでスカラー曲率と勾配の二乗はともに $e^{-2s}$ 倍です。従って $\mathcal F(s)=e^{-2s}\mathcal F(0)$、導関数は $-2\mathcal F(0)$。
 
 [第一変分公式](#thm-pcp2-first-variation) の測度固定の場合に $h=2g$ を代入すると
 
@@ -475,7 +525,9 @@ $$
 
 重み付き内積の Cauchy–Schwarz 不等式により絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。$\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。$g(s)=g+sh$ と体積比による $f(s)$ の構成（第2節）でこの方向は実現します。$\|A\|_m=0$ なら連続性により $A=0$ で全方向の導関数は零です。
 
-**第2問**：実際の変分は $h_0=-2\operatorname{Ric}$、$v_0=-\Delta f+|\nabla f|^2-R$ です。[微分同相方向の変分](#prop-pcp2-diffeomorphism) を加えると $h=-2A$、$v=-\Delta f-R$。$\operatorname{tr}_g h/2=v$ なので測度固定であり、第1問の最大方向と同じ向きです。長さは $2\|A\|_m$ だから導関数は $2\|A\|_m^2$。$A=0$ なら方向も導関数も零です。
+**第2問**：実際の変分は $h_0=-2\operatorname{Ric}$、$v_0=-\Delta f+|\nabla f|^2-R$ です。[微分同相方向の変分](#prop-pcp2-diffeomorphism) を加えると $h=-2A$、$v=-\Delta f-R$。$\operatorname{tr}_g h/2=v$ なので測度固定であり、$A\ne0$ なら第1問の最大方向と同じ向きです。
+
+長さは $2\|A\|_m$ だから導関数は $2\|A\|_m^2$。$A=0$ なら方向も導関数も零です。
 
 **第3問**：[単調性公式](#thm-pcp2-monotonicity) の等号条件から $A=0$。計量でトレースを取ると $R+\Delta f=0$。 [A03 の重み付き部分積分](#ex-pcp2-a03) に $w=f$ を入れて積分すると
 
