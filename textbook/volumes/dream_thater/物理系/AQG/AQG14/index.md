@@ -4,7 +4,7 @@
 
 ## 1. なぜ二枚の面が必要か
 
-二次元Minkowski時空の計量を $-dt^2+dx^2$ とします。光的座標を
+光速を $1$ とした二次元Minkowski時空の計量を $-dt^2+dx^2$ とします。$\partial_t=\partial/\partial t$ は $x$ を固定した偏微分、$\partial_x$ は $t$ を固定した偏微分です。新座標でも同じ規則を使います。光的座標を
 
 $$
 u=(t-x)/\sqrt2,\qquad v=(t+x)/\sqrt2
@@ -23,7 +23,21 @@ $$
 \Box=-\partial_t^2+\partial_x^2=-2\partial_u\partial_v.
 $$
 
-[二階主シンボル](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-principal-symbol)は $-2\xi_u\xi_v$ です。[特性共変ベクトルと特性超曲面](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-characteristic)によれば、面の法共変ベクトルを主シンボルに代入した値が零になる面が特性面です。$u=0$ の法は $du$、$v=0$ の法は $dv$ なので両者とも特性面です。空間的初期面での[非特性性](../../../解析系/HPDE/HPDE6/index.md#prop-hpde6-noncharacteristic)と異なり、例えば $u=0$ では方程式を $\partial_u^2$ について解くことができません。
+[二階主シンボル](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-principal-symbol)は、最高階の偏微分を共変ベクトル $\xi=\xi_u du+\xi_v dv$ の対応成分で置き換えたものです。従って
+
+$$
+\sigma_2(\Box)(\xi)=-2\xi_u\xi_v.
+$$
+
+HPDE5の通常の波動作用素 $-\Box$ とは全体の符号が逆ですが、零点は同じです。[特性共変ベクトルと特性超曲面](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-characteristic)によれば、面の非零な法共変ベクトルを主シンボルに代入した値が零になる面が、スカラー作用素の場合の特性面です。
+
+面 $u=0$ の法は $du$、面 $v=0$ の法は $dv$ です。それぞれ成分 $(1,0),(0,1)$ を代入すると
+
+$$
+\sigma_2(\Box)(du)=\sigma_2(\Box)(dv)=0.
+$$
+
+従って両者とも特性面です。空間的初期面での[非特性性](../../../解析系/HPDE/HPDE6/index.md#prop-hpde6-noncharacteristic)と異なり、例えば $u=0$ では方程式を $\partial_u^2$ について解くことができません。
 
 $\partial_u\partial_v w=0$ の解には $w(u,v)=a(u)+b(v)$ があり、$u=0$ 上の値だけでは $a(u)-a(0)$ が分かりません。横断するもう一枚の面にも値を与えればこの自由度を固定できます。二つの特性面に値を指定して内部の解を求める問題を、ここではGoursat問題として扱います。
 
@@ -81,7 +95,16 @@ $$
 =\int_0^v(\partial_t w(u,t)-\partial_t w(0,t))\,dt
 $$
 
-となり、さらに積分すると $w(u,v)-w(u,0)-w(0,v)+w(0,0)$ です。そこで方程式を積分方程式に変えます。未知関数を右辺にも含むため、繰り返し積分して収束を示すのが自然です。以下では $w_{uv}$ を混合偏微分の略記とし、積分変数 $s,t$ はそれぞれ $u,v$ に対応させます。
+となり、さらに積分すると $w(u,v)-w(u,0)-w(0,v)+w(0,0)$ です。そこで方程式を積分方程式に変えます。未知関数を右辺にも含むため、繰り返し積分して収束を示すのが自然です。以下では偏微分を
+
+$$
+w_u=\partial_u w,\qquad w_v=\partial_v w,\qquad
+w_{uv}=\partial_v\partial_u w=\partial_u\partial_v w
+$$
+
+と略記し、滑らかさにより混合偏微分の順序を交換します。積分変数 $s,t$ はそれぞれ $u,v$ に対応し、ここでの $t$ はMinkowski時刻ではありません。
+
+$p'(u)=dp/du$、$q'(v)=dq/dv$ は一変数の通常の微分です。
 
 <a id="thm-aqg14-goursat"></a>
 
@@ -192,7 +215,19 @@ $\lambda$ は実数で符号を問いません。例えば質量 $m$ の平坦�
 
 ## 3. 面上の横断微分を回復する
 
-空間的なCauchy面なら値と法線微分を初期値として与えます。光的面では横断微分が輸送されるため、値とは独立に任意指定できません。$u=0$ を例に、面から出る微分を $z_j(v)=\partial_u^j w(0,v)$ と書きます。$z_0=q$、交差点では $z_j(0)=p^{(j)}(0)$ です。
+空間的なCauchy面なら値と法線微分を初期値として与えます。光的面では横断微分が輸送されるため、値とは独立に任意指定できません。$u=0$ を例に、面から出る微分を
+
+$$
+z_j(v)=\partial_u^j w(0,v),\qquad j=0,1,2,\ldots
+$$
+
+と書きます。辺データから $z_0=q$ です。交差点では辺 $v=0$ の式 $w(u,0)=p(u)$ を $u$ について $j$ 回微分し、
+
+$$
+z_j(0)=p^{(j)}(0)
+$$
+
+を得ます。$p^{(j)}$ は $u$ に関する $j$ 階の通常の微分です。一方、$z_j'(v)=dz_j/dv$ は $u=0$ を固定した面に沿う微分です。
 
 <a id="prop-aqg14-jet"></a>
 
@@ -230,7 +265,13 @@ $m=j-1$ として $u=0$ に制限すると命題の輸送式が得られます�
 右辺を交差点から $v$ まで積分し、既知の初期値 $p^{(j)}(0)$ を加えれば唯一の $z_j$ になります。反対側でも方向を交換し、初期値 $q^{(j)}(0)$ から同じ手順で積分できます。
 <!-- proof-end -->
 
-例えば $a=2,f=0,p(u)=1+3u,q(v)=1+v$ とします。$z_1'=2(1+v)$、$z_1(0)=3$ より $z_1=3+2v+v^2$。さらに $z_2'=2z_1$、$z_2(0)=0$ なので
+例えば $a=2,f=0,p(u)=1+3u,q(v)=1+v$ とします。[横断微分の回復](#prop-aqg14-jet)で $z_1'=2(1+v)$、$z_1(0)=3$ となるので、
+
+$$
+z_1(v)=3+\int_0^v 2(1+t)\,dt=3+2v+v^2.
+$$
+
+さらに $z_2'=2z_1$、$z_2(0)=0$ なので
 
 $$
 z_2=6v+2v^2+2v^3/3.
@@ -240,18 +281,38 @@ $$
 
 ## 4. Einstein方程式の局所存在
 
-以下は四次元で $\Lambda=0$ の真空方程式 $\operatorname{Ric}(g)=0$ を扱います。二枚の滑らかな光的初期面 $H_+,H_-$ が空間的二球面 $S$ で横断する状況です。横断とは二枚の法共変ベクトルが独立であることです。[二重光的座標](../AQG11/index.md#def-aqg11-double-null)で局所的に $u=0$ と $v=0$ に対応します。
+以下は四次元で宇宙定数 $\Lambda=0$ の真空方程式 $\operatorname{Ric}(g)=0$ を扱います。$\operatorname{Ric}(g)$ は[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)です。二枚の滑らかな光的初期面 $H_+,H_-$ が空間的二球面 $S$ で横断する状況です。横断とは二枚の法共変ベクトルが独立であることです。[二重光的座標](../AQG11/index.md#def-aqg11-double-null)で局所的に $u=0$ と $v=0$ に対応します。
 
-初期面上の幾何を指定するには、切断面計量の共形類（正の関数倍だけ異なる計量を同一視したもの）を両面で与え、$S$ で共通の正定値計量、二方向の膨張、法線接続1形式を与えます。光線の媒介と角ラベル、光的法線の内積の規格化も選びます。[形状データと交差面整合](../AQG11/index.md#prop-aqg11-shape-data)に従って共通の切断面計量に合わせ、[面積制約](../AQG12/index.md#thm-aqg12-radius-integral)と[光的接続制約](../AQG13/index.md#thm-aqg13-connection-ivp)を積分します。[交差面の法線接続の整合条件](../AQG13/index.md#prop-aqg13-corner-matching)も課します。これらは幾何的制約を扱う手順です。局所存在定理を適用する際は、選んだ座標ゲージで要求される残りの制約・整合条件も満たす完全な特性初期データを用います。
+初期面上の幾何を指定するには、切断面計量の共形類（正の関数倍だけ異なる計量を同一視したもの）を両面で与え、$S$ で共通の正定値計量、二方向の膨張、[法線接続1形式](../AQG11/index.md#def-aqg11-normal-connection)を与えます。AQG13と同じ符号で $\omega(X)=-g(\nabla_X k,\ell)$ とし、$X$ は切断面に接するベクトル、$k,\ell$ は内積を $-1$ に規格化した未来向き光的法線とします。光線の媒介と角ラベル、光的法線の内積の規格化も選びます。[形状データと交差面整合](../AQG11/index.md#prop-aqg11-shape-data)に従って共通の切断面計量に合わせ、[面積制約](../AQG12/index.md#thm-aqg12-radius-integral)と[光的接続制約](../AQG13/index.md#thm-aqg13-connection-ivp)を積分します。[交差面の法線接続の整合条件](../AQG13/index.md#prop-aqg13-corner-matching)も課します。これらは幾何的制約を扱う手順です。局所存在定理を適用する際は、選んだ座標ゲージで要求される残りの制約・整合条件も満たす完全な特性初期データを用います。
 
-ゲージとは同じ幾何を表す座標の自由度を固定する選択です。例えば波動座標では座標関数 $x^\mu$ が $\Box_g x^\mu=0$ を満たします。座標関数の二階偏微分は零なのでこれは $g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}=0$ に当たります。添字 $\alpha,\beta,\mu,\nu$ は四つの座標を走り、反復する上下添字について和を取ります。$H^\mu=g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}$、$H_\nu=g_{\nu\mu}H^\mu$ と置きます。[Ricciテンソル](../../../幾何系/GEO/GEO16/index.md#def-geo16-ricci-scalar) の座標表示のうち二階微分を含む部分は $\partial_\alpha\Gamma^\alpha_{\mu\nu}-\partial_\nu\Gamma^\alpha_{\mu\alpha}$ です。Christoffel記号の計量による表示を代入し、逆計量を微分する項は一階微分の積にまとめると、
+ゲージとは同じ幾何を表す座標の自由度を固定する選択です。局所座標を $x^\mu$ とし、添字 $\alpha,\beta,\mu,\nu,\rho$ は $0,1,2,3$ を走り、反復する上下添字について和を取ります。$\partial_\alpha=\partial/\partial x^\alpha$、$g_{\alpha\beta}=g(\partial_\alpha,\partial_\beta)$、$g^{\alpha\beta}$ はその逆行列の成分です。[Lorentz計量のLevi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)の座標式から接続係数は
+
+$$
+\Gamma^\rho_{\alpha\beta}=\frac12g^{\rho\nu}
+(\partial_\alpha g_{\beta\nu}+\partial_\beta g_{\alpha\nu}-\partial_\nu g_{\alpha\beta})
+$$
+
+です。スカラー関数 $F$ に作用する波動作用素は
+
+$$
+\Box_g F=g^{\alpha\beta}
+(\partial_\alpha\partial_\beta F-\Gamma^\rho_{\alpha\beta}\partial_\rho F).
+$$
+
+波動座標では $F=x^\mu$ に対してこれを零にします。$\partial_\rho x^\mu=\delta^\mu_\rho$（Kroneckerのデルタ）、$\partial_\alpha\partial_\beta x^\mu=0$ なので、$H^\mu=g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}$ と置くと
+
+$$
+\Box_g x^\mu=-g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}=-H^\mu.
+$$
+
+従って波動座標条件は $H^\mu=0$ です。$H_\nu=g_{\nu\mu}H^\mu$ と置きます。[GR6の座標曲率公式](../../GR/GR6/index.md#prop-gr6-coordinate-curvature)を[Ricciの定義](../../GR/GR6/index.md#def-gr6-ricci-scalar)で縮約すると、二階微分を含む部分は $\partial_\alpha\Gamma^\alpha_{\mu\nu}-\partial_\nu\Gamma^\alpha_{\mu\alpha}$ です。接続係数の積と逆計量を微分する項は計量の一階微分しか含みません。実際、$g^{-1}g=I$ を微分すれば $\partial_\alpha g^{-1}=-g^{-1}(\partial_\alpha g)g^{-1}$ です。接続係数の式を代入し、$g_{\mu\nu}=g_{\nu\mu}$ を用いると、
 
 $$
 H_\nu=g^{\alpha\beta}\partial_\alpha g_{\beta\nu}
 -\frac12g^{\alpha\beta}\partial_\nu g_{\alpha\beta}
 $$
 
-であり、Ricciテンソルの二階微分部分は
+です。また接続係数の縮約では二項が添字交換で相殺して $\Gamma^\alpha_{\mu\alpha}=\tfrac12 g^{\alpha\beta}\partial_\mu g_{\alpha\beta}$ となります。従って $\partial_\alpha\Gamma^\alpha_{\mu\nu}$ の三つの二階微分項から $\partial_\nu\Gamma^\alpha_{\mu\alpha}$ の二階微分項を引くと、Ricciテンソルの二階微分部分は
 
 $$
 \frac12 g^{\alpha\beta}
@@ -288,14 +349,22 @@ $$
 g=-2du\,dv+r^2\gamma
 $$
 
-です。$\gamma$ は単位二球面計量です。半径が正の領域で
+です。$\gamma$ は単位二球面の正定値計量です。角座標を $y^1,y^2$ とし、$r>0$ かつ球面の局所座標が有効な領域を考えます。座標基底 $(\partial_u,\partial_v,\partial_{y^1},\partial_{y^2})$ の内積を並べた計量行列と、その逆行列はブロック表示で
+
+$$
+G=\begin{pmatrix}0&-1&0\\-1&0&0\\0&0&r^2\gamma\end{pmatrix},
+\qquad
+G^{-1}=\begin{pmatrix}0&-1&0\\-1&0&0\\0&0&r^{-2}\gamma^{-1}\end{pmatrix}.
+$$
+
+ここでは $\gamma$ を角座標基底での二次元の成分行列にも用いています。左上の二次元ブロックは自分自身が逆行列であり、角ブロックは $r>0$ と正定値性から可逆です。積は恒等行列となり、左上の固有値は $-1,1$、角ブロックの固有値は正なのでLorentz符号です。[二重光的座標の定義](../AQG11/index.md#def-aqg11-double-null)に従い、余ベクトルの内積は逆行列の対応成分で計算すると
 
 $$
 g^{-1}(du,du)=g^{-1}(dv,dv)=0,\qquad
 g(k,\ell)=-1,
 $$
 
-となります。ここで $k=\partial_v,\ \ell=\partial_u$ です。法共変ベクトルは独立で、角計量は正定値です。交差面の計量は $R^2\gamma$ です。
+となります。さらに $g^{-1}(du,dv)=-1$、$\operatorname{grad}u=-\partial_v$、$\operatorname{grad}v=-\partial_u$ です。ここで $k=\partial_v,\ \ell=\partial_u$ はともに $t$ を増やす未来向きの光的法線で、$t,r$ における成分が一定なので平坦な時空の動径方向のアフィン媒介の測地線です。法共変ベクトルは独立で、角計量は正定値です。交差面の計量は $R^2\gamma$ です。
 
 半径の方向微分は
 
@@ -311,7 +380,30 @@ $$
 \theta_\ell=-\frac{\sqrt2}{r}
 $$
 
-を得ます。角計量の方向微分が角計量の定数倍になるので、せん断は零です。法線の内積の規格化は角方向で一定で、球面に直交する法線の角微分は球面に接するため法線接続も零です。
+を得ます。角計量を $q=r^2\gamma$ と書きます。[光的法線接続の輸送式](../AQG13/index.md#prop-aqg13-normal-transport)の仮定にある第二基本形式を、この座標で計算します。
+
+$$
+k(q)=2r\,k(r)\gamma,\qquad
+\chi_k=\frac12 k(q)=\frac{k(r)}r q.
+$$
+
+角計量は二次元なので、跡と跡零部分は
+
+$$
+\theta_k=\frac{2k(r)}r,\qquad
+\sigma_k=\chi_k-\frac{\theta_k}2 q=0
+$$
+
+です。$\ell$ 方向も $\chi_\ell=(\ell(r)/r)q$ となり、せん断は零です。
+
+平坦なCartesian空間の位置ベクトルを $x$、球面の外向き単位法線を $n=x/r$ とします。角方向の接ベクトル $X$ に対して $X(r)=0$ なので、$\nabla_X n=X/r$ です。従って
+
+$$
+k=\frac{\partial_t+n}{\sqrt2},\qquad
+\nabla_X k=\frac{X}{\sqrt2 r}
+$$
+
+となり、これは角方向に接するベクトルです。従って $\omega(X)=-g(\nabla_X k,\ell)=0$ で、法線接続も零です。
 
 計量は平坦時空の座標変換なので真空であり、制約も満たします。例えば $0\le u,v\le R/2$ では
 
@@ -440,7 +532,7 @@ $$
 平坦計量 $-2du\,dv+r^2\gamma$ を考える。$\gamma$ は単位二球面計量、$r=R+(v-u)/\sqrt2$、$R>0$ とする。$0\le u\le U,0\le v\le V$ で $r>0$ となる条件と、$v=0$ の膨張の発散位置を求めよ。
 
 <!-- solution-start -->
-$r$ は $u$ で減り $v$ で増えるので最小値は $R-U/\sqrt2$。従って正値条件は $U<\sqrt2 R$ です。$v=0$ で角計量は $(R-u/\sqrt2)^2\gamma$。その $u$ 微分は $-\sqrt2 r\gamma$、第二基本形式は $-r\gamma/\sqrt2$ です。逆計量 $r^{-2}\gamma^{-1}$ で跡を取ると
+$U,V\ge0$ とします。$r$ は $u$ で減り $v$ で増えるので最小値は $(u,v)=(U,0)$ での $R-U/\sqrt2$ です。従って正値条件は $U<\sqrt2 R$ です。$v=0$ で角計量は $(R-u/\sqrt2)^2\gamma$。その $u$ 微分は $-\sqrt2 r\gamma$ です。[光的第二基本形式の定義](../AQG13/index.md#prop-aqg13-normal-transport)により $\ell=\partial_u$ に対して $\chi_\ell=\partial_u q/2=-r\gamma/\sqrt2$ です。角添字 $A,B=1,2$ について逆計量の成分を掛け、跡を取ります。$\gamma^{AB}\gamma_{AB}=2$ なので
 
 $$
 \theta_u=-\sqrt2/(R-u/\sqrt2).
