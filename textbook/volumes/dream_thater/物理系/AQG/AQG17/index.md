@@ -160,11 +160,11 @@ $$
 
 捩率零の場合、[四脚形式と時空接続の対応](../AQG5/index.md#prop-aqg5-geometric-identification)と[AQG9の光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)により $\nabla_\ell\ell$ は $\ell$ の倍数です。法線平面への射影を $\operatorname{pr}_{\perp}$ とします。法線平面ブロックの二つの非対角成分はともに $a$ なので、
 
-$
+$$
 \operatorname{pr}_{\perp}\nabla_\ell E_0=a(\ell)E_1,
 \qquad
 \operatorname{pr}_{\perp}\nabla_\ell E_1=a(\ell)E_0.
-$
+$$
 
 二式を足して $\sqrt{2}$ で割ると $\operatorname{pr}_{\perp}\nabla_\ell\ell=a(\ell)\ell$ です。測地線性から射影前も法線平面内にあります。
 
