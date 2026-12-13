@@ -18,7 +18,7 @@ concepts:
     name: F汎関数の第一変分公式
     kind: theorem
     introduction: formal
-    requires: [perelman.f-functional, perelman.scalar-variation, ricci-flow.volume-variation, geometric-analysis.green-first]
+    requires: [perelman.f-functional, perelman.scalar-variation, ricci-flow.volume-variation, geometric-analysis.divergence-theorem]
   - id: perelman.f-diffeomorphism
     name: F汎関数の微分同相方向の変分
     kind: proposition
