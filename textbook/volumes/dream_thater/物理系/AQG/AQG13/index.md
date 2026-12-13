@@ -4,7 +4,15 @@
 
 ## 1. 切断面上の接続を分解する
 
-滑らかな四次元時空で符号 $(-,+,+,+)$、[前講の真空方程式](../AQG12/index.md) $\operatorname{Ric}=\Lambda g$ を用います。$g$ は時空計量、$\Lambda$ は宇宙定数、$\nabla$ は時空計量の[Levi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)です。[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡です。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆ですが、[Ricci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により同じテンソルです。
+滑らかな四次元時空で符号 $(-,+,+,+)$ を用います。$g$ は時空計量、$\Lambda$ は宇宙定数、$\nabla$ は時空計量の[Levi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)です。
+
+[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は
+
+$$
+R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
+$$
+
+とし、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡とします。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆ですが、[Ricci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により同じテンソルです。[Einstein方程式とRicci集束条件](../../GR/GR35/index.md#prop-gr35-ricci-convergence)で物質テンソルを零とした真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。
 
 光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量 $q$ が正定値である区間だけを扱います。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)を用い、$k=\partial_s$、$E_A=\partial_{y^A}$、$q_{AB}=g(E_A,E_B)$ とします。座標基底なので $[k,E_A]=0$、アフィン媒介なので $\nabla_k k=0$ です。光線ラベル $y$ を固定した成分の微分を、前講と同じく
 
@@ -161,7 +169,22 @@ M_{AB}=\partial_s C_{AB}-C_A{}^D\chi_{DB}
 -\omega_A\omega_B-D_A\omega_B.
 $$
 
-[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)を用いると、Ricciの混合項 $-g(R(k,E_A)E_B,\ell)$ は $M_{AB}$、$-g(R(\ell,E_A)E_B,k)$ は $M_{BA}$ です。したがって
+[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)を用います。$\operatorname{Rm}(X,Y,Z,W)=g(R(X,Y)Z,W)$ と書くと、後二変数の反対称性により第一の混合項は
+
+$$
+-\operatorname{Rm}(k,E_A,E_B,\ell)
+=\operatorname{Rm}(k,E_A,\ell,E_B)=M_{AB}.
+$$
+
+第二の混合項には対交換と前二変数の反対称性を順に用い、
+
+$$
+-\operatorname{Rm}(\ell,E_A,E_B,k)
+=-\operatorname{Rm}(E_B,k,\ell,E_A)
+=\operatorname{Rm}(k,E_B,\ell,E_A)=M_{BA}
+$$
+
+となります。したがって
 
 $$
 \operatorname{Ric}(E_A,E_B)=P_{AB}+M_{AB}+M_{BA}.
@@ -224,13 +247,19 @@ $$
 また $C=T+\tau q/2$ と $\partial_s q=2\chi$ から $(\partial_s C)^{\rm TF}=(\partial_s T)^{\rm TF}+\tau\sigma$。代入して第二式を得ます。
 <!-- proof-end -->
 
-$\rho^2$ を積分因子にすると、膨張の解は
+初期面 $H$ と区別して既知の源を
+
+$$
+\mathcal H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2
+$$
+
+とします。$\rho^2$ を積分因子にすると、膨張の解は
 
 $$
 \tau(s)=\frac{\rho(0)^2\tau(0)+\int_0^s \rho(t)^2 \mathcal H(t)\,dt}{\rho(s)^2},
 $$
 
-ただし初期面 $H$ と区別して $\mathcal H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
+$\omega$ は先に求めたので右辺は既知です。
 
 例えば平坦時空の外向き光円錐を考えます。極座標で時空計量は $g=-dt^2+dr^2+r^2\gamma$、$\gamma$ は単位球面計量であり、$R>0$ を始点の半径として $r=R+s>0$ とします。$s$ はアフィン媒介、$t$ は時空の時間座標です。
 
