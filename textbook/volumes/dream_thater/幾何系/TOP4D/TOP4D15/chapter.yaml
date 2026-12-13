@@ -1,0 +1,25 @@
+id: TOP4D15
+title: "円板埋込み定理の核心 II：無限構成・局所平坦性と幾何的双対"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D11, TOP4D14]
+official_scope: []
+learning_objectives:
+  - 4曲面段の塔の認識と Casson handle の認識を区別する
+  - 付着領域に相対的な同相から局所平坦な芯と積標構を構成する
+  - 対称収縮の cap 選択独立性と Clifford torus 由来の球面の零ホモトピーを説明する
+  - 補空間と元の多様体での球面の類を区別し管付けの効果を計算する
+  - 双対球面を保つ Whitney move で円板埋込み定理の結論を導く
+definitions: []
+theorems:
+  - { id: TOP4D15-THM-01, name: "4曲面段の塔からの標準2ハンドル" }
+  - { id: TOP4D15-PROP-01, name: "相対的ハンドル認識からの芯と標構" }
+  - { id: TOP4D15-LEM-01, name: "対称収縮の cap 選択独立性" }
+  - { id: TOP4D15-LEM-02, name: "Clifford torus からの双対球面の零ホモトピー" }
+  - { id: TOP4D15-PROP-02, name: "零ホモトピック球面への管付け" }
+canonical_examples: [標準積模型の芯, 小4球内の法円板, 球面積近傍と包含]
+problem_patterns: [TOP4D15-A1, TOP4D15-A2, TOP4D15-A3, TOP4D15-A4, TOP4D15-B1, TOP4D15-B2, TOP4D15-B3, TOP4D15-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

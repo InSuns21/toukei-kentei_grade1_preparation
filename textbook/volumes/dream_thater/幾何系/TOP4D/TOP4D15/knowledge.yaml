@@ -1,0 +1,31 @@
+chapter: TOP4D15
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D11, TOP4D14]
+forward_references: []
+concepts:
+  - id: top4d.four-stage-tower-recognition
+    name: "4曲面段の塔からの標準2ハンドル"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.grope-to-tower-reduction, top4d.relative-locally-flat-disk]
+  - id: top4d.relative-handle-core
+    name: "相対的ハンドル認識からの芯と標構"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.relative-locally-flat-disk, top4d.topological-disk-product-framing]
+  - id: top4d.symmetric-contraction-cap-independence
+    name: "対称収縮の cap 選択独立性"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.capped-grope]
+  - id: top4d.clifford-dual-null-homotopy
+    name: "Clifford torus からの双対球面の零ホモトピー"
+    kind: lemma
+    introduction: formal
+    requires: [top4d.clifford-torus, top4d.geometric-dual-spheres, top4d.symmetric-contraction-cap-independence]
+  - id: top4d.null-sphere-tubing
+    name: "零ホモトピック球面への管付け"
+    kind: proposition
+    introduction: formal
+    requires: []
