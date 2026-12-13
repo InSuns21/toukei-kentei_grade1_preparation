@@ -1,6 +1,6 @@
 # DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP52）
 
-設計初版: 2026-11-23 JST / 文献更新: 2026-11-28 JST（Yu自然言語版・Lean対応表・第三者再ビルド報告、Sernau短縮Lean二版、Adriazola、Rubinstein）  
+設計初版: 2026-11-23 JST / 文献更新: 2026-12-13 JST（11/28までの資料に加え、Liu、Dehaye–Fröhlich、Holtz、RubinsteinとAdriazolaの12/11改訂稿）  
 状態: **進行中・計画上52講**（独立研究講読、2026-12-13改訂）。RHP1〜34実装済み、RHP35〜52は追加の研究講読・横断監査単位としてplanned。系列manifestで進捗を管理する。横断責務の完了後にPLANをdoneへ移す。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
@@ -278,7 +278,7 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 
 ## 5. 証明責務表と完了ゲート
 
-### 5.1 現行§18.7に対する担当と判定
+### 5.1 11/24固定稿§18.7の責務（追加講義で再照合）
 
 | 責務 | 担当 | 11/24版で残るチェック |
 |---|---|---|
