@@ -4,7 +4,11 @@
 
 前講の [PerelmanのWエントロピー](../PCP3/index.md#def-pcp3-w-entropy) は、計量だけでなく密度にも依存しました。非崩壊の証明では、小さな球に質量を集中させた密度を後から選び、その W がどれほど小さくなり得るかを調べます。特定の密度に対する W の増加だけでは、すべての密度に共通する下界は得られません。そこで密度全体にわたる下限を取ります。
 
-以下、$M$ は空でない向き付き滑らかな閉（コンパクトで境界のない）$n$ 次元多様体、$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)、$R$ はその [スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) とします。連結性は仮定しません。定義・尺度変換・時間比較は $n\ge2$、Sobolev 評価による一様下界は Poincaré 予想に必要な $n=3$ を含む $n\ge3$ で示します。$dV_g$ は [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) による体積要素、$\nabla f$ は [計量勾配](../../GEO/GEO12/index.md#def-geo12-gradient) です。$C^\infty(M)$ は滑らかな実関数の集合とし、$\inf$ は指定された集合の下限（下からの最大の評価）を表します。
+以下、$M$ は空でない向き付き滑らかな閉（コンパクトで境界のない）$n$ 次元多様体とします。連結性は仮定しません。$g$ は滑らかな [Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric)、$R$ はその [スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。
+
+定義・尺度変換・時間比較は $n\ge2$、Sobolev 評価による一様下界は Poincaré 予想に必要な $n=3$ を含む $n\ge3$ で示します。
+
+$dV_g$ は [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) による体積要素、$\nabla f$ は [計量勾配](../../GEO/GEO12/index.md#def-geo12-gradient) です。$C^\infty(M)$ は滑らかな実関数の集合とし、$\inf$ は指定された集合の下限（最大の下界）を表します。
 
 正数 $\tau$ を固定し、規格化された滑らかな実関数全体を $\mathcal A(g,\tau)$ と書きます。
 
@@ -37,7 +41,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp4-mu -->
-**定義の確認**：標準平坦3次元トーラス $M=(\mathbb R/(2\pi\mathbb Z))^3$ を考えます。各座標を周期 $2\pi$ で同一視した空でない閉多様体で、Euclid計量と向きは平行移動で保たれるので商の上に定まります。局所座標の計量行列は単位行列です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) から体積密度は1、[Levi-Civita接続の座標公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数はすべて零です。[曲率の座標公式](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) では接続係数の微分も積も零となるため $R=0$ です。従って $V=(2\pi)^3$ です。
+**定義の確認**：標準平坦3次元トーラス $M=(\mathbb R/(2\pi\mathbb Z))^3$ を考えます。各座標を周期 $2\pi$ で同一視した空でない閉多様体で、Euclid計量と向きは平行移動で保たれるので商の上に定まります。
+
+局所座標の計量行列は単位行列です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) から体積密度は1、[Levi-Civita接続の座標公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数はすべて零です。[曲率の座標公式](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) では接続係数の微分も積も零となるため $R=0$ です。従って $V=(2\pi)^3$ です。
 
 $\tau=1$ とし、空間定数 $f_0=\log V-\frac32\log(4\pi)$ を選びます。滑らかで、密度の規格化は
 
@@ -73,7 +79,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp4-nu -->
-**定義の確認**：同じ平坦トーラス（$n=3$）に任意の $\tau>0$ を入れます。$f_\tau=\log V-(n/2)\log(4\pi\tau)$ は滑らかで、密度は $1/V$、積分は1、勾配は零です。従って [mu汎関数](#def-pcp4-mu) と nu の下限の定義から
+**定義の確認**：同じ平坦トーラス（$n=3$）に任意の $\tau>0$ を入れます。空間定数
+
+$$
+f_\tau=\log V-\frac n2\log(4\pi\tau)
+$$
+
+は滑らかで、密度は $1/V$、積分は1、勾配は零です。従って [mu汎関数](#def-pcp4-mu) と nu の下限の定義から
 
 $$
 \nu(g)\le\mu(g,\tau)
@@ -178,7 +190,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-向きと整合する固定局所座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$、$g_{ij}=g(\partial_i,\partial_j)$ とし、計量行列を $G=(g_{ij})$、逆行列を $(g^{ij})$ とします。上下に反復する添字は $1$ から $n$ まで和を取ります。$cg$ の行列は $cG$ です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により
+向きと整合する固定局所座標 $(x^1,\ldots,x^n)$ で $\partial_i=\partial/\partial x^i$ とします。計量成分と行列、逆行列を
+
+$$
+g_{ij}=g(\partial_i,\partial_j),\qquad
+G=(g_{ij}),\qquad G^{-1}=(g^{ij})
+$$
+
+と書きます。上下に反復する添字は1から $n$ まで和を取ります。$cg$ の行列は $cG$ です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により
 
 $$
 dV_{cg}=\sqrt{\det(cG)}\,dx^1\cdots dx^n
@@ -270,7 +289,19 @@ $$
 u_b=(4\pi s)^{-n/2}e^{-f_b}
 $$
 
-を終端値とします。ここで $u_t=\partial u/\partial t$ は点 $x$ を固定した時間微分、$\Delta_t$ は時刻 $t$ の計量の [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) です。[共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) は $u_t=-\Delta_t u+Ru$ です。後退変数 $q=b-t$ と $U(x,q)=u(x,b-q)$ を使うと、連鎖律で $\partial_q U(x,q)=-u_t(x,b-q)$ となります。従って
+を終端値とします。ここで $u_t=\partial u/\partial t$ は点 $x$ を固定した時間微分です。$\Delta_t$ は時刻 $t$ の計量の [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) です。[共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) は
+
+$$
+u_t=-\Delta_t u+Ru
+$$
+
+です。後退変数 $q=b-t$ と $U(x,q)=u(x,b-q)$ を使うと、連鎖律から
+
+$$
+\partial_q U(x,q)=-u_t(x,b-q)
+$$
+
+となります。従って
 
 $$
 \partial_q U=\Delta_{b-q}U-R(b-q)U,
@@ -281,7 +312,9 @@ $$
 
 終端値はコンパクト性により正の最小値を持ち、曲率にも上界があります。[共役熱方程式の正値性の保存](../PCP1/index.md#prop-pcp1-positivity) により $u(t)>0$ です。[質量保存](../PCP1/index.md#thm-pcp1-duality) により全時刻で $\int_M u(t)dV_{g(t)}=1$ です。
 
-ここで $\tau(t)=s+b-t$ と置きます。時間だけの関数なので $\tau'=d\tau/dt=-1$ です。また $\tau(b)=s$、$\tau(a)=s+b-a$ で、全区間で正です。[Perelmanの対数密度](../PCP1/index.md#def-pcp1-log-density) により
+ここで $\tau(t)=s+b-t$ と置きます。時間だけの関数なので $\tau'=d\tau/dt=-1$ です。
+
+端点では $\tau(b)=s$、$\tau(a)=s+b-a$ で、全区間で正です。[Perelmanの対数密度](../PCP1/index.md#def-pcp1-log-density) により
 
 $$
 f(t)=-\log u(t)-\frac n2\log(4\pi\tau(t))
@@ -310,7 +343,16 @@ $$
 
 次に必要なのは $0<\tau\le A$ のすべての尺度で同じ有限定数が使えることです。特に $\tau\downarrow0$ を除外できません。これを固定計量の Sobolev 評価から導きます。
 
-以下 $n\ge3$ とします。$p=2n/(n-2)$、$\|v\|_p=(\int_M |v|^p dV_g)^{1/p}$ と置きます。まず $M$ が連結なら、[コンパクト多様体上のSobolev埋め込み](../../GA/GA2/index.md#thm-ga2-embedding) を $q=p$ に適用できます。$H^1$ は一階弱微分まで二乗可積分な [Sobolev空間](../../GA/GA2/index.md#def-ga2-sobolev) です。[共変微分によるSobolevノルム](../../GA/GA2/index.md#prop-ga2-intrinsic-h1) で $H^1$ ノルムの二乗を勾配と二乗積分で評価します。
+以下 $n\ge3$ とします。指数とノルムを
+
+$$
+p=\frac{2n}{n-2},\qquad
+\|v\|_p=\left(\int_M |v|^p dV_g\right)^{1/p}
+$$
+
+と置きます。まず $M$ が連結なら、[コンパクト多様体上のSobolev埋め込み](../../GA/GA2/index.md#thm-ga2-embedding) を $q=p$ に適用できます。
+
+$H^1$ は一階弱微分まで二乗可積分な [Sobolev空間](../../GA/GA2/index.md#def-ga2-sobolev) です。[共変微分によるSobolevノルム](../../GA/GA2/index.md#prop-ga2-intrinsic-h1) で $H^1$ ノルムの二乗を勾配と二乗積分で評価します。
 
 連結でない場合も、連結成分は開集合であり、コンパクト性から有限個 $M_1,\ldots,M_N$ です。各成分は閉多様体で、誘導計量に対して同じ二つの結果が使えます。成分ごとの定数を $C_i>0$、$v_i=v|_{M_i}$ とすると
 
@@ -449,7 +491,9 @@ $B$ は $\tau$ と $v$ に依存しません。すべての許容 $f$ につい�
 
 ## 6. 有限時間のフローへの適用
 
-$g(t)$ が $0\le t<T$ の閉多様体上の滑らかな非正規化 Ricci フロー、$0<T<\infty$、$n\ge3$ とします。$r_0>0$ を固定して $0<r\le r_0$ とすると、[muの時間単調性](#thm-pcp4-time-comparison) を $a=0,b=t,s=r^2$ に適用して
+$g(t)$ が閉多様体上の滑らかな非正規化 Ricci フローで、時間区間が $0\le t<T$、$0<T<\infty$、次元が $n\ge3$ とします。
+
+$r_0>0$ を固定して $0<r\le r_0$ とすると、[muの時間単調性](#thm-pcp4-time-comparison) を $a=0,b=t,s=r^2$ に適用して
 
 $$
 \mu(g(t),r^2)\ge\mu(g(0),r^2+t)
@@ -475,7 +519,14 @@ $$
 体積 $V$ の閉 $n$ 次元 Riemann 多様体で平均スカラー曲率を $\bar R=V^{-1}\int_M R\,dV_g$ とする。定数試験関数から mu の上界を求めよ。
 
 <!-- solution-start -->
-規格化から $(4\pi\tau)^{-n/2}e^{-f}V=1$ なので $f=\log V-(n/2)\log(4\pi\tau)$。この関数は滑らかで密度は $1/V$、勾配は零です。[Wの定義](../PCP3/index.md#def-pcp3-w-entropy) に代入すると曲率項は $\tau\bar R$、残りは $f-n$ です。従って [Perelmanのmu汎関数](#def-pcp4-mu) から
+規格化から
+
+$$
+(4\pi\tau)^{-n/2}e^{-f}V=1,\qquad
+f=\log V-\frac n2\log(4\pi\tau).
+$$
+
+この関数は滑らかで密度は $1/V$、勾配は零です。[Wの定義](../PCP3/index.md#def-pcp3-w-entropy) に代入すると曲率項は $\tau\bar R$、残りは $f-n$ です。従って [Perelmanのmu汎関数](#def-pcp4-mu) から
 
 $$
 \mu(g,\tau)\le\tau\bar R+\log V-\frac n2\log(4\pi\tau)-n.
@@ -492,7 +543,20 @@ $$
 $\int v^2dV_g=1$、$v>0$ が滑らかとする。$f=-2\log v-(n/2)\log(4\pi\tau)$ の規格化と W の勾配項の係数を確認せよ。
 
 <!-- solution-start -->
-指数を取ると $e^{-f}=v^2(4\pi\tau)^{n/2}$ なので $(4\pi\tau)^{-n/2}e^{-f}=v^2$、積分は1です。空間微分では $\tau$ は定数なので $\nabla f=-2\nabla v/v$。従って $|\nabla f|^2v^2=4|\nabla v|^2$、積分に $\tau$ を掛けると $4\tau\int|\nabla v|^2dV_g$ です。さらに [Wの定義](../PCP3/index.md#def-pcp3-w-entropy) の密度に関する $f$ の平均は、規格化を使って
+指数を取ると
+
+$$
+e^{-f}=v^2(4\pi\tau)^{n/2},\qquad
+(4\pi\tau)^{-n/2}e^{-f}=v^2
+$$
+
+なので積分は1です。空間微分では $\tau$ は定数なので $\nabla f=-2\nabla v/v$ です。従って
+
+$$
+|\nabla f|^2v^2=4|\nabla v|^2.
+$$
+
+積分に $\tau$ を掛けると勾配項は $4\tau\int_M|\nabla v|^2dV_g$ です。さらに [Wの定義](../PCP3/index.md#def-pcp3-w-entropy) の密度に関する $f$ の平均は、規格化を使って
 
 $$
 \int_M f v^2dV_g
@@ -521,7 +585,13 @@ $r=1/5$ の尺度における $\mu(g,r^2)$ を、尺度1で評価できる計量
 固定した空でない向き付き滑らかな閉 $n$ 次元 Riemann 多様体（$n\ge2$）の平均スカラー曲率 $\bar R=V^{-1}\int_M R\,dV_g\le0$ とする。$\nu(g)$ を求めよ。
 
 <!-- solution-start -->
-[A01](#ex-pcp4-a01) の上界で $\tau\bar R\le0$。従って $\mu(g,\tau)\le\log V-(n/2)\log(4\pi\tau)-n$ です。$\tau\to\infty$ で右辺が $-\infty$ となるので、[Perelmanのnu汎関数](#def-pcp4-nu) によれば $\nu(g)=-\infty$ です。有限尺度で mu が有限であることは、無限に広い尺度範囲で下界があることを意味しません。
+[A01](#ex-pcp4-a01) の上界で $\tau\bar R\le0$ なので
+
+$$
+\mu(g,\tau)\le\log V-\frac n2\log(4\pi\tau)-n.
+$$
+
+$\tau\to\infty$ で右辺が $-\infty$ となるので、[Perelmanのnu汎関数](#def-pcp4-nu) によれば $\nu(g)=-\infty$ です。有限尺度で mu が有限であることは、無限に広い尺度範囲で下界があることを意味しません。
 <!-- solution-end -->
 
 <a id="ex-pcp4-b01"></a>
@@ -609,7 +679,21 @@ $$
 
 $t=0$ でも初期下界から成立します。
 
-3. [非負試験関数によるmuの上界](#prop-pcp4-nonnegative-test) を拡大計量、$\tau=1$ に適用します。$v$ が零点を持っても $v_\varepsilon=(v+\varepsilon)/\|v+\varepsilon\|_2$（$\|\cdot\|_2$ は拡大計量での二乗積分の平方根）は滑らかで正、二乗積分1です。$v_\varepsilon$ とその勾配は一様に $v$ とその勾配へ収束し、$s\log s$ の連続延長により $W_1(v_\varepsilon)\to W_1(v)$ です。各 $W_1(v_\varepsilon)\ge\mu(r^{-2}g(t),1)\ge B$ なので極限でも $W_1(v)\ge B$。仮定 $W_1(v)<B$ と矛盾します。
+3. [非負試験関数によるmuの上界](#prop-pcp4-nonnegative-test) を拡大計量、$\tau=1$ に適用します。$v$ が零点を持っても
+
+$$
+v_\varepsilon=\frac{v+\varepsilon}{\|v+\varepsilon\|_2}
+$$
+
+は滑らかで正、二乗積分1です。ここで $\varepsilon>0$、$\|\cdot\|_2$ は拡大計量での二乗積分の平方根です。
+
+$v_\varepsilon$ とその勾配は一様に $v$ とその勾配へ収束し、$s\log s$ の連続延長により $W_1(v_\varepsilon)\to W_1(v)$ です。各 $\varepsilon$ について
+
+$$
+W_1(v_\varepsilon)\ge\mu(r^{-2}g(t),1)\ge B
+$$
+
+なので極限でも $W_1(v)\ge B$。仮定 $W_1(v)<B$ と矛盾します。
 
 この問題では、球の体積を使って実際にそのような試験関数を構成することまでは要求していません。その局所評価が次講の課題です。
 <!-- solution-end -->
