@@ -20,7 +20,7 @@ $M$ が閉向き付き単連結位相4多様体なら、[整数交叉格子の�
 
 二つの形式が等長であるとは、整数群の同型によってすべての二変数の値が保存されることです。同型の行列を $T$ とすれば $T$ とその逆は整数行列であり、保存条件は $Q'(x,y)=Q(Tx,Ty)$、すなわち $P'=T^{\mathsf T}PT$ です。[整数合同](../TOP4D2/index.md#prop-top4d2-congruence) に対応します。
 
-[整数形式の偶奇](../TOP4D2/index.md#def-top4d2-parity) は自己交叉の偶奇で決まり、[符号数](../TOP4D1/index.md#def-top4d1-signature) $\sigma(Q)$ は実数に拡張した形式の正方向数から負方向数を引いた値です。最後の入力 $k\in\mathbb Z/2$ は [Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks) の希望値です。これは二次のスピン障害とは別の四次の障害類の評価です。
+[整数形式の偶奇](../TOP4D2/index.md#def-top4d2-parity) は自己交叉の偶奇で決まり、[符号数](../TOP4D1/index.md#def-top4d1-signature) $\sigma(Q)$ は実数に拡張した形式の正方向数から負方向数を引いた値です。最後の入力 $k\in\mathbb Z/2$ は [Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks) の希望値です。これは二次のスピン障害とは別の四次の障害類の評価で、$\operatorname{ks}(M)$ と書きます。
 
 例えば $P=(2)$ なら双対への写像は整数 $x$ を $2x$ に送るため、1が像に入らず全射ではありません。実数上で可逆でも単模ではありません。従って本講で扱う閉単連結多様体の交叉形式にはなりません。一方 $P=(1)$ は整数双対への写像が恒等写像なので単模であり、基底元の自己交叉が1なので奇形式です。これに $k=1$ を指定してもよいかは、行列式だけでは判断できません。
 
@@ -80,7 +80,18 @@ $$
 \longrightarrow H_2(M)\longrightarrow H_1(Y)=0.
 $$
 
-$H_2(C)=0$ なので、中央の包含誘導写像 $i_*:H_2(W;\mathbb Z)\to H_2(M;\mathbb Z)$ は完全性から単射かつ全射です。$W$ の境界カラーを使って曲面の代表を内部へ押し込み、そこで横断的に交叉させます。内部の滑らかな座標近傍の向きは貼合せ後も同じなので、[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) における局所交叉符号（自己交叉では押し出した代表との符号）を変えません。従って $W$ の基底 $[\Sigma_i]$ の像について
+$H_2(C)=0$ なので、中央の包含誘導写像 $i_*:H_2(W;\mathbb Z)\to H_2(M;\mathbb Z)$ は完全性から単射かつ全射です。交叉形式を比較する際には、滑らかな多様体に対する横断交叉の定理を位相多様体 $M$ 全体へそのまま適用しません。$O=\operatorname{int}W$ と置くと、境界カラーにより $O\hookrightarrow W$ はホモトピー同値です。$O$ は $M$ と $W$ の二重化 $DW=W\cup_Y(-W)$ の共通の向き付き開部分です。
+
+[コンパクト支持の Poincaré 双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で、基底 $[\Sigma_i]$ の $O$ における代表の双対を $\alpha_i\in H_c^2(O;\mathbb Z)$ とします。開包含 $j:O\hookrightarrow X$（$X=M$ または $DW$）に対して、切除による支持付き類の延長を $j_!$ と書きます。[開包含に対する双対写像の構成](../../ATOP/ATOP36/index.md#atop36-duality-construction) により $D_X(j_!\alpha_i)=j_*D_O(\alpha_i)$ です。
+
+二つの類の支持を含むコンパクト集合 $K\subset O$ を取れば、cup積も $K$ に支持を持ちます。切除と評価の自然性により、$[X]$ を $K$ 上の相対基本類へ移して評価すると
+
+$$
+\langle j_!\alpha_i\smile j_!\alpha_j,[X]\rangle
+=\langle \alpha_i\smile\alpha_j,[O]_K\rangle.
+$$
+
+ここで $[O]_K\in H_4(O,O\setminus K;\mathbb Z)$ は指定した向きの相対基本類です。右辺は共通の開部分だけで決まり、$X$ に依存しません。[ホモロジー類の交叉対](../../ATOP/ATOP42/index.md#def-atop42-intersection-pairing) の定義と、$Q_W$ は二重化の交叉形式を引き戻したものだという [2ハンドル体の交叉行列](../TOP4D4/index.md#thm-top4d4-intersection-matrix) の設定から、
 
 $$
 Q_M(i_*[\Sigma_i],i_*[\Sigma_j])
@@ -116,14 +127,14 @@ $$
 
 実現する $M$ があるとします。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) によって $Q_M$ は単模であり、等長な $Q$ も単模です。
 
-$Q$ が偶なら、Poincaré双対でコホモロジーへ移した形式についても、任意の $x\in H^2(M;\mathbb Z)$ で $Q_M(x,x)\equiv0\pmod2$ です。$\rho:H^2(M;\mathbb Z)\to H^2(M;\mathbb Z/2)$ を係数還元、$w_2$ を安定な位相的接束の第二Stiefel–Whitney類、$[M]_2$ を二元係数の基本類とします。TOP4D3 第5節で扱った位相版 Wu 公式（滑らかな場合の公式をそのまま仮定するのではなく、位相版を外部入力とする）により
+$Q$ が偶なら、Poincaré双対でコホモロジーへ移した形式についても、任意の $x\in H^2(M;\mathbb Z)$ で $Q_M(x,x)\equiv0\pmod2$ です。$\rho:H^2(M;\mathbb Z)\to H^2(M;\mathbb Z/2)$ を係数還元、$w_2$ を安定な位相的接束の第二Stiefel–Whitney類、$[M]_2$ を二元係数の基本類とします。$\smile$ はcup積、山括弧はコホモロジー類の基本類への評価です。TOP4D3 第5節で扱った位相版 Wu 公式（滑らかな場合の公式をそのまま仮定するのではなく、位相版を外部入力とする）により
 
 $$
 \langle w_2\smile\rho x,[M]_2\rangle
 = Q_M(x,x)\bmod 2=0.
 $$
 
-ここで $\smile$ はcup積、山括弧はコホモロジー類の基本類への評価です。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction) により、任意の $a\in H^2(M;\mathbb Z/2)$ に対し $\rho x=a$ となる整数類 $x$ が存在します。従って
+[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction) により、任意の $a\in H^2(M;\mathbb Z/2)$ に対し $\rho x=a$ となる整数類 $x$ が存在します。従って
 
 $$
 \langle w_2\smile a,[M]_2\rangle=0
@@ -139,7 +150,7 @@ k=\operatorname{ks}(M)=\sigma(M)/8\bmod2
 =\sigma(Q)/8\bmod2
 $$
 
-となります。最後の等号は形式の等長が実数上の正負方向数を保存するためです。奇形式ではこの位相スピンの場合の式を適用する仮定がありません。
+となります。最後の等号は [整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence) により形式の等長が実数上の正負方向数を保存するためです。奇形式ではこの位相スピンの場合の式を適用する仮定がありません。
 
 逆に単模性と、偶形式の場合の合同式を仮定すれば [Freedmanの存在定理](#thm-top4d17-freedman-existence) の入力条件が全て成立します。指定された $Q,k$ を持つ多様体が存在します。
 <!-- proof-end -->
@@ -175,7 +186,7 @@ KSが0であることは滑らかな構造の存在の必要条件ですが、�
 
 外部入力： [Friedl–Nagel–Orson–Powell (2025), Theorem 8.11](https://nyjm.albany.edu/m/2025/6.htm)。ここでは単連結の場合だけを述べ、ゲージ理論を用いる正定値側の証明は扱いません。負定値側は向きを反転した多様体 $-M$ の交叉形式が $-Q_M$ になること（[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)）から正定値側に帰着します。$-Q_M$ の行列が $I_n$ となる整数基底では、$Q_M$ の行列は $-I_n$ です。
 
-例えば $E_8\oplus E_8$ は符号数16なのでKSは0ですが、正定値偶単模形式です。正の階数の単位行列は奇形式なので、[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence) からこの偶形式とは等長になりません。
+例えば $E_8\oplus E_8$（二つの $E_8$ ブロックの間の交叉は零とする直和）は [E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties) から正定値偶単模形式で、符号数は $8+8=16$ です。[交叉形式とKSの実現条件](#prop-top4d17-realizable-pairs) によりKSは $16/8\equiv0\pmod2$ です。正の階数の単位行列は奇形式なので、[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence) からこの偶形式とは等長になりません。
 
 従って [Donaldsonの対角化定理](#thm-top4d17-donaldson-diagonalization) により滑らかな実現は排除されます。本講の存在定理を滑らかな存在定理と読み替えてはいけません。
 
@@ -251,14 +262,14 @@ $P=\operatorname{diag}(1,-1)$ について実現できる $k$ をすべて求め
 
 - Level: B
 
-$W$ を1ハンドルなしの2ハンドル体とし、交叉行列を $H$ とする。境界を可縮位相4多様体 $C$ で充填できることを説明し、閉多様体 $M=W\cup_{\partial W}(-C)$ の基本群と第二ホモロジー群を求めよ。
+$W$ を一個の4円板に標構付き2ハンドルのみを付けた向き付き滑らかな4多様体とし、交叉行列を $H$ とする。境界を可縮位相4多様体 $C$ で充填できることを説明し、閉多様体 $M=W\cup_{\partial W}(-C)$ の基本群と第二ホモロジー群を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
 $\det H=-1$ で整数逆行列を持ち、実際 $H^{-1}=H$ です。[境界の第1ホモロジー群](../TOP4D6/index.md#thm-top4d6-boundary-cokernel) は $\mathbb Z^2/H\mathbb Z^2=0$ です。[境界が整数ホモロジー3球面となる行列条件](../TOP4D6/index.md#prop-top4d6-homology-sphere-test) と第3節の可縮充填定理により $C$ を取れます。
 
-$W$ は4円板に2ハンドルを付けたので単連結であり、$C$ は可縮なので単連結です。[van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) により $\pi_1(M)=1$ です。境界の $H_1,H_2$ はともに零、$H_2(C)=0$ なので [Mayer–Vietoris完全列](../../ATOP/ATOP20/index.md#thm-atop20-mayer-vietoris) から
+$W$ は4円板に2ハンドルを付けたので単連結であり、$C$ は可縮なので単連結です。第3節のカラーを使った開被覆に [van Kampen定理](../../ATOP/ATOP7/index.md#thm-atop7-van-kampen) を適用して $\pi_1(M)=1$ を得ます。境界の $H_1,H_2$ はともに零、$H_2(C)=0$ なので [Mayer–Vietoris完全列](../../ATOP/ATOP20/index.md#thm-atop20-mayer-vietoris) から
 
 $$
 0\longrightarrow H_2(W)\oplus0\longrightarrow H_2(M)
