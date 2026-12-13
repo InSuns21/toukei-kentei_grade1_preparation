@@ -13,6 +13,7 @@ definitions:
   - { id: HM1-09-DEF-01, name: "面積重み付き三角形積" }
 theorems:
   - { id: HM1-09-PROP-01, name: "平坦トーラスの三直線の三角形計数" }
+  - { id: HM1-09-THM-01, name: "曲面の正則三角形のFredholm指数" }
 canonical_examples: [面積重みの有限計数データ, 切片1/3の三直線, 切片1/2の三直線]
 problem_patterns: [HM1-09-A01, HM1-09-A02, HM1-09-A03, HM1-09-A04, HM1-09-B01, HM1-09-B02, HM1-09-B03, HM1-09-C01]
 past_exam_alignment: []

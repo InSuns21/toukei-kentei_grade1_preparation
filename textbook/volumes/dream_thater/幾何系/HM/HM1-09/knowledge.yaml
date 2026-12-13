@@ -13,3 +13,8 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [hms.area-weighted-triangle-product, hms.torus-line-intersections, hms.curve-angle-grading, complex-analysis.homotopy-lifting, complex-analysis.argument-principle-general-cycle, complex-analysis.riemann-mapping-theorem]
+  - id: hms.surface-holomorphic-triangle-fredholm-index
+    name: 曲面の正則三角形のFredholm指数
+    kind: theorem
+    introduction: formal
+    requires: [hms.curve-angle-grading]
