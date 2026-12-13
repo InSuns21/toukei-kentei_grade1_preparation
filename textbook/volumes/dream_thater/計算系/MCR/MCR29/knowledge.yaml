@@ -1,0 +1,42 @@
+chapter: MCR29
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR28, MCR24, MCR15, MCR20, MCR25]
+forward_references: []
+concepts:
+  - id: cryptography.cramer-shoup-encryption
+    name: "Cramer–Shoup型公開鍵暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Cramer–Shoup型公開鍵暗号）"]
+    requires: [algebra.cyclic-group, cryptography.collision-resistant-hash]
+  - id: cryptography.cramer-shoup-correctness
+    name: "Cramer–Shoup型暗号の完全正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Cramer–Shoup型暗号の完全正当性）"]
+    requires: [cryptography.cramer-shoup-encryption]
+  - id: cryptography.cramer-shoup-linear-forms
+    name: "二つの一次式の独立性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二つの一次式の独立性）"]
+    requires: []
+  - id: cryptography.cramer-shoup-cca-security
+    name: "Cramer–Shoup型暗号のIND-CCA2安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Cramer–Shoup型暗号のIND-CCA2安全性）"]
+    requires: [cryptography.cramer-shoup-encryption, cryptography.cramer-shoup-correctness, cryptography.cramer-shoup-linear-forms, cryptography.public-key-ind-cca, cryptography.decisional-diffie-hellman, cryptography.collision-resistant-hash, cryptography.game-difference-event-bound]
+  - id: cryptography.oaep-masking
+    name: "OAEPの二段マスク"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（OAEPの二段マスク）"]
+    requires: []
+  - id: cryptography.oaep-masking-inverse
+    name: "OAEPの二段マスクの可逆性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（OAEPの二段マスクの可逆性）"]
+    requires: [cryptography.oaep-masking]
