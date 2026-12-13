@@ -59,7 +59,7 @@ $$
 
 二つの円板は torus の二つの生成円周を塞ぐ cap の候補です。ただしどちらも元の枝と交わるため、そのままでは $N$ に入りません。各交点から対応する双対球面へ管を付け、交点を除きます。この局所操作は原典 §5 の Clifford torus の構成です。
 
-[対称 grope](../TOP4D12/index.md#def-top4d12-symmetric-grope) と [capped grope](../TOP4D12/index.md#def-top4d12-capped-grope) の模型で、根の曲面が閉曲面で高さ1のものを球面型 capped surface と呼びます。cap を使って根の取手を収縮すると球面が得られます。双対という条件には cap の交叉も含めておく必要があります。
+[対称 grope](../TOP4D12/index.md#def-top4d12-symmetric-grope) と [capped grope](../TOP4D12/index.md#def-top4d12-capped-grope) の模型で、根が閉曲面で高さ1の球面型 capped surface を考えます。cap を使って根の取手を収縮すると球面が得られます。双対という条件には cap の交叉も含めておく必要があります。
 
 <a id="def-top4d14-dual-capped-surface"></a>
 
@@ -109,9 +109,23 @@ $$
 
 ## 4. grope に置き換える
 
-以下では幾何的な操作を原典 Lemma 4.1 として引用します。入力は $N$ 内の一般位置の境界付き浸入円板 $D_j$ と双対 capped surface $T_j^c$ です。全 cap $C_\ell$ について $\lambda(C_\ell,C_m)=\mu(C_\ell)=0$ を課します。根を collar に置き、そのほかには円板と cap の境界付近しか collar に入れません。
+付着領域とは境界円周とその標構付き厚みです。次の補題は原典 Lemma 4.1 の外部入力です。
 
-出力は指定した有限の高さを持ち、付着領域（境界円周とその標構付き厚み）を共有する互いに素な capped grope $G_j^c$ です。異なる cap は互いに素で、各 cap の自己交点は代数的に相殺します。双対 capped surface も平行コピーと cap の正則ホモトピーによって確保されます。
+<a id="lem-top4d14-disc-to-grope"></a>
+
+<!-- formal-statement-start -->
+> **補題（双対を保つ grope への還元）**
+>
+> 4次元多様体 $N$ に一般位置の境界付き浸入円板 $D_j$ と双対 capped surface $T_j^c$ があるとする。全 cap $C_\ell$ について
+>
+$
+\lambda(C_\ell,C_m)=0,\qquad \mu(C_\ell)=0
+$
+>
+> とする。根を境界 collar に置き、そのほかには円板と cap の境界近傍しか collar に入らないとする。
+>
+> 任意に指定した有限の高さ以上の、互いに素な capped grope $G_j^c$ が同じ付着領域を持って存在する。異なる cap は互いに素で、各 cap の自己交点は代数的に相殺する。双対 capped surface は元の平行コピーと cap の正則ホモトピーから得られる。
+<!-- formal-statement-end -->
 
 操作を次の順に追います。表の区間は collar の高さを表し、同じ根を何度も使うのではなく別の平行コピーを用意します。
 
@@ -131,9 +145,21 @@ $$
 
 高さをいくら増やしても二重点ループが周囲で縮むとは限りません。ここで初めて good group の仮定を使います。
 
-grope の各 cap の二重点で、一方の原像から他方への道を像に移すと閉路になります。この閉路を塞ぐ追加の円板を tower cap と呼びます。1階 capped tower は、異なる cap を分離した capped grope に、この追加層を標構付きで付ける厚み付きの構成です。厳密な厚みと先端の付着領域は Freedman–Quinn 第3章の模型を使用します。階数と grope の高さは違う量です。
+grope の各 cap の二重点で、一方の原像から他方への道を像に移すと閉路になります。この閉路を塞ぐ追加の円板が tower cap です。1階 capped tower は、異なる cap を分離した capped grope に、この追加層を標構付きで付ける厚み付きの構成です。厳密な厚みと先端の付着領域は Freedman–Quinn 第3章の模型を使用します。階数と grope の高さは違う量です。
 
-原典 Lemma 4.2 を次のように用います。非負整数 $n$ に対し、高さ $n+2.5$ の互いに素な capped grope と双対 capped surface があり、その根が collar の $[0,2/6)$ に置かれ、その他は付着領域と cap の境界近傍しかその領域に入らないとします。異なる grope cap は互いに素です。さらに $\pi_1(N)$ が good なら、同じ付着領域、最初の $n$ 曲面段、収縮による幾何的双対球面を持つ1階 capped tower が得られます。次はこの補題の操作の論理です（厚み・標構の局所構成そのものは原典を入力とします）。
+原典 Lemma 4.2 を次の形で用います。
+
+<a id="lem-top4d14-grope-to-tower"></a>
+
+<!-- formal-statement-start -->
+> **補題（双対を保つ tower への還元）**
+>
+> $N$ を基本群が good である連結4次元多様体とする。非負整数 $n$ に対し、高さ $n+2.5$ の互いに素な capped grope の族と双対 capped surface があり、双対曲面の根が collar の $[0,2/6)$ に置かれているとする。その他は付着領域と双対曲面の cap の境界近傍しかその領域に入らないとする。異なる grope cap は互いに素であるとする。
+>
+> 同じ付着領域と最初の $n$ 曲面段を持つ1階 capped tower の族が存在し、双対 capped surface の収縮によって塔の幾何的双対球面が得られる。
+<!-- formal-statement-end -->
+
+次はこの補題の操作の論理です（厚み・標構の局所構成そのものは原典を入力とします）。
 
 1. 最上部の高さ1.5の各成分 $K$ について包含から準同型 $\phi:\pi_1(K)\to\pi_1(N)$ を取る。[good group](../TOP4D13/index.md#def-top4d13-good-group) により同じ標構付き境界を持ち、二重点ループの像がすべて $1$ となる浸入円板を得る。これは成分の中で行うため異なる cap の分離を保てる。高さは $n+2.5-1.5=n+1$ になる。
 2. 最上段を対称収縮して高さ $n$ にする。新しい二重点ループは以前のループの平行コピーであり、基点への連絡路を変えてもその像は $h1h^{-1}=1$ である。対称収縮で自己交点は代数的に相殺する（原典 Lemma 4.2）。
@@ -187,7 +213,7 @@ $r=1/4,s=1/3$ とする Clifford torus の二つの生成円周と、それぞ�
 
 - Level: A
 
-最終的に6曲面段の1階 capped tower が欲しい。Lemma 4.2 の入力高さと二段階の変化を求めよ。
+最終的に6曲面段の1階 capped tower が欲しい。[双対を保つ tower への還元](#lem-top4d14-grope-to-tower) の入力高さと二段階の変化を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -270,7 +296,7 @@ $M$ 内の充填円板が元の円板の族と3点で横断的に交わり、各
 
 (i) §5 冒頭の還元で $\lambda(f_i,f_j)=\mu(f_i)=0$ とし、球面を幾何的双対にします。交点対ごとに Whitney 円板 $D_j$ を作り、その内部を元の円板から離します。作業空間は $N=M\setminus\bigcup_i\operatorname{int}\nu(f_i)$ です。第1節の法円周の充填により $\pi_1(N)\cong\pi_1(M)$ で、右辺が good だから左辺も good です。
 
-(ii) Clifford torus の二つの法円板の交点を元の双対球面への管付けで除きます。収縮と追加の管付けによって $D_j$ に双対な capped surface を得ます。Lemma 4.1 には、全 cap の零交叉・零自己交叉条件、根が collar にある条件、その他が境界付近以外 collar に入らない条件も必要です。§5 の構成でこれらを確保します。$n=4$ を代入すると $n+2.5=6.5$ です。高さ上げによりこの高さを用意します。
+(ii) Clifford torus の二つの法円板の交点を元の双対球面への管付けで除きます。収縮と追加の管付けによって $D_j$ に双対な capped surface を得ます。[双対を保つ grope への還元](#lem-top4d14-disc-to-grope) には、全 cap の零交叉・零自己交叉条件、根が collar にある条件、その他が境界付近以外 collar に入らない条件も必要です。§5 の構成でこれらを確保します。$n=4$ を代入すると $n+2.5=6.5$ です。高さ上げによりこの高さを用意します。
 
 (iii) 最上部1.5の成分の基本群から $\pi_1(N)$ への包含準同型を取るとき、[good group](../TOP4D13/index.md#def-top4d13-good-group) の定義を適用します。各二重点ループの像が1になる円板を得て、高さ $6.5-1.5=5$ とします。さらに対称収縮して4にし、平行コピーのループも像1なので充填できます。標構調整・押し下げ・管付けで grope から追加円板を離し、tower cap として付けます。最後に予約した双対 capped surface を収縮して塔の双対球面を確保します。
 
