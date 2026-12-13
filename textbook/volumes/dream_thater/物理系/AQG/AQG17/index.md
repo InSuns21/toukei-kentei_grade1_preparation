@@ -115,7 +115,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（光的法線の規格化と法線接続）**
-> 上述の適合四脚と内部計量保存接続を取り、$a=j^*\omega^{01}$ とする。滑らかな実関数 $\beta$ で双対四脚の法線平面をブーストし、光的法線を
+> 四次元の符号 $(-,+,+,+)$ の時空で固定光的面 $j:N\to M$ を取り、双対四脚の $E_2,E_3$ が切断面に接し、$\ell=(E_0+E_1)/\sqrt{2}$ が光線方向であるとする。内部計量保存接続に対し $a=j^*\omega^{01}$、面積形式を $\varepsilon=j^*(e^2\wedge e^3)$ とする。滑らかな実関数 $\beta$ で双対四脚の法線平面をブーストし、光的法線を
 
 $$
 \ell'=e^\beta\ell,\qquad n'=e^{-\beta}n
@@ -158,12 +158,15 @@ $$
 
 また $dL=-K L\,d\beta$ なので引き戻した01成分は $a+d\beta$ です。切断面の二つの四脚は変えないため $\varepsilon'=\varepsilon$ です。
 
-捩率零の場合、[四脚形式と時空接続の対応](../AQG5/index.md#prop-aqg5-geometric-identification)と[AQG9の光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)により $\nabla_\ell\ell$ は $\ell$ の倍数です。法線成分を求めると
+捩率零の場合、[四脚形式と時空接続の対応](../AQG5/index.md#prop-aqg5-geometric-identification)と[AQG9の光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)により $\nabla_\ell\ell$ は $\ell$ の倍数です。法線平面への射影を $\operatorname{pr}_{\perp}$ とします。法線平面ブロックの二つの非対角成分はともに $a$ なので、
 
-$$
-\nabla_\ell(E_0+E_1)_{\perp}
-=a(\ell)(E_0+E_1).
-$$
+$
+\operatorname{pr}_{\perp}\nabla_\ell E_0=a(\ell)E_1,
+\qquad
+\operatorname{pr}_{\perp}\nabla_\ell E_1=a(\ell)E_0.
+$
+
+二式を足して $\sqrt{2}$ で割ると $\operatorname{pr}_{\perp}\nabla_\ell\ell=a(\ell)\ell$ です。測地線性から射影前も法線平面内にあります。
 
 従って $\nu=a(\ell)$。新しい光線では
 
@@ -175,7 +178,7 @@ $$
 これで主張を得ます。
 <!-- proof-end -->
 
-例えば平坦四脚の適合面で $a=0$、$\ell(s)=1$ とする場合、$\beta=s$ とすると $a'=ds$、$\nu'=e^s$ です。計量は同一でも光線の規格化が変わると非アフィン係数は変化します。捩率なしの接続を選んで初めて、この係数を計量の光線の変化率と同一視できます。
+例えば平坦四脚の適合面で $a=0$ とします。光線のパラメータを $\ell(s)=1$ となるよう選び、$\beta=s$ とすると $a'=ds$、$\nu'=e^s$ です。計量は同一でも光線の規格化が変わると非アフィン係数は変化します。捩率なしの接続を選んで初めて、この係数を計量の光線の変化率と同一視できます。
 
 ## 4. 面の積分を端の角へ分ける
 
@@ -185,7 +188,7 @@ $N$ の両端の切断面を $C_0,C_1$ とします。これらは時空で余�
 
 <!-- formal-statement-start -->
 > **命題（法線境界項の端と面積変化）**
-> $N=[s_0,s_1]\times C$ は前節の向き付き光的面とし、$\varepsilon$ はその滑らかな面積2形式、$a$ は法線接続1形式とする。$I_\perp=-\kappa^{-1}\int_N\varepsilon\wedge a$ に対する滑らかな規格化変更 $a\mapsto a+d\beta$ の差は
+> $N=[s_0,s_1]\times C$ は光的面とし、$s_0<s_1$、$C$ は境界のないコンパクトな向き付き二次元多様体とする。向きは $ds\wedge\varepsilon$ とし、$\varepsilon$ はその滑らかな面積2形式、$a$ は法線接続1形式とする。$I_\perp=-\kappa^{-1}\int_N\varepsilon\wedge a$ に対する滑らかな規格化変更 $a\mapsto a+d\beta$ の差は
 
 $$
 \Delta I_\perp
@@ -246,10 +249,10 @@ $$
 
 - Level: A
 
-平坦四脚で面 $t=x=s$ を取り、$j^*\delta\omega=0$、$j^*\delta e^2=dy$ とする。他の境界の変分は零とする。元の作用の境界変分を求めよ。
+平坦四脚で面 $t=x=s$ を取る。面の内部に台を持つ滑らかな関数 $f$ に対し、接続の引き戻しの変分を零、四脚の変分を $j^*\delta e^2=f\,dy$ とする。他の境界の変分は零とする。元の作用の境界変分を求めよ。
 
 <!-- solution-start -->
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $e^2$ を $(1+h)dy$ にすれば小さい $h$ で光的性質と非退化性を保つ許容族になります。
+[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、$e^2$ を $(1+hf)dy$ にすれば、十分小さいパラメータ $h$ で光的性質と非退化性を保つ許容族になります。
 <!-- solution-end -->
 
 <a id="ex-aqg17-a02"></a>
