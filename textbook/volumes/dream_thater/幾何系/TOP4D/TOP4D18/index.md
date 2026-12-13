@@ -2,11 +2,11 @@
 
 前講の[交叉形式とKSの実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)によって、指定された整数形式とKirby–Siebenmann不変量を持つ多様体が存在することが分かりました。今度は二つの多様体が既に与えられています。同じデータを計算したとき、それらは本当に同じ位相空間なのでしょうか。
 
-本講では閉（コンパクトで境界なし）、向き付き、単連結の位相4次元多様体だけを分類します。行列の成分が一致することではなく、整数格子として形式が等長であることが重要です。
+本講では閉（コンパクトで境界なし）、向き付き、単連結（道連結で、どの閉路も基点を固定して縮められる）の位相4次元多様体だけを分類します。同相とは連続な逆写像を持つ連続全単射です。分類では行列の成分の一致ではなく、整数格子の間に形式の値を保つ同型があるかを調べます。これを等長と呼びます。
 
 ## 1. 同相が保存するデータ
 
-$M$ を上の条件を満たす多様体とします。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた普遍係数とPoincaré双対の議論から、$H_2(M;\mathbb Z)$ は有限階数自由アーベル群です。その上の交叉形式を $Q_M$ と書きます。以下では整数係数を省略します。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)により、基底を選んだ行列の行列式は $\pm1$ です。
+$M$ を上の条件を満たす多様体とします。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた普遍係数とPoincaré双対の議論から、$H_2(M;\mathbb Z)$ は有限階数自由アーベル群です。その上の[中間次数交叉形式](../../ATOP/ATOP42/index.md#def-atop42-middle-intersection-form)を、Poincaré双対で第二ホモロジーに移して $Q_M$ と書きます。以下では係数を特記しない $H_j,H^j$ は整数係数です。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)により、基底を選んだ行列の行列式は $\pm1$ です。
 
 [整数対称双線形形式](../TOP4D2/index.md#def-top4d2-integral-form)の等長とは、群同型 $\phi:H_2(M)\to H_2(N)$ が全ての $x,y$ について
 
@@ -14,15 +14,30 @@ $$
 Q_N(\phi x,\phi y)=Q_M(x,y)
 $$
 
-を満たすことです。基底をそれぞれ選び、形式の行列を $A,B$、$\phi$ の行列を $U$ とすると、[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)により判定式は
+を満たすことです。まず階数が一致しなければ群同型はありません。共通の階数を $n$ とし、$H_2(M)$ の整数基底を $e_1,\ldots,e_n$、$H_2(N)$ の整数基底を $g_1,\ldots,g_n$ とします。交叉値を並べた行列を $A_{ij}=Q_M(e_i,e_j)$、$B_{ij}=Q_N(g_i,g_j)$ とし、$\phi(e_j)=\sum_i U_{ij}g_i$ によって整数行列 $U$ を定めます。格子の元とその座標列を同じ文字で表し、上付き $\mathsf T$ は転置です。双線形性で
+
+$$
+Q_M(x,y)=x^\mathsf T A y,\qquad
+Q_N(\phi x,\phi y)=(Ux)^\mathsf T B(Uy).
+$$
+
+従って値が全ての整数座標列 $x,y$ について一致することは、特に各基底元の組で一致することと同値です。群同型であるための整数可逆性も合わせると、判定式は
 
 $$
 U^\mathsf TBU=A,\qquad U\in GL_n(\mathbb Z)
 $$
 
-です。ここで $GL_n(\mathbb Z)$ は整数の逆行列を持つ整数正方行列全体です。実数上で合同になるだけでは、整数ホモロジーの情報を保存できません。
+です。ここで $GL_n(\mathbb Z)$ は整数の逆行列を持つ $n$ 次整数正方行列全体です。整数行列の逆が整数であることと行列式が $\pm1$ であることは、行列式の積の性質と余因子による逆行列の公式から同値です。[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)は、この条件の下で形式の偶奇や符号数も保存されることを示しています。実数上で合同になるだけでは、整数ホモロジーの情報を保存できません。
 
-第二のデータは[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks) $\operatorname{ks}(M)\in\mathbb Z/2$ です。位相接束に付随する四次の障害類を $ks_M$ と書けば、その値は $\langle ks_M,[M]_2\rangle$ です。
+例えば両方の格子を $\mathbb Z$、形式を $Q(x,y)=xy$ とすると、$\phi(x)=-x$ は整数群の準同型で、自身が逆写像です。任意の整数 $x,y$ に対し $Q(-x,-y)=xy$ なので等長です。行列で表すと $A=B=(1)$、$U=(-1)$ であり、$U^\mathsf T B U=(1)=A$ かつ $\det U=-1$ となります。
+
+第二のデータは[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks) $\operatorname{ks}(M)\in\mathbb Z/2$ です。前講までと同じく、安定な位相的接束をPLへ縮小する障害類を $\kappa(M)\in H^4(M;\mathbb Z/2)$、二元係数の基本類を $[M]_2\in H_4(M;\mathbb Z/2)$ とします。山括弧はコホモロジー類をホモロジー類で評価する操作です。
+
+$$
+\operatorname{ks}(M)=\langle\kappa(M),[M]_2\rangle.
+$$
+
+障害類 $\kappa(M)$ とその評価値 $\operatorname{ks}(M)$ は区別します。整数の[基本類](../../ATOP/ATOP34/index.md#def-atop34-fundamental-class)を $[M]$ と書くと、向き保存同相 $f:M\to N$ は $f_*[M]=[N]$ を満たします。ここで $f_*$ はホモロジーの誘導写像、$f^*$ はコホモロジーの引戻しで、後者は $N$ の類を $M$ の類へ移します。
 
 <a id="prop-top4d18-necessity"></a>
 
@@ -39,7 +54,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$D_M:H^2(M)\to H_2(M)$ を基本類とのキャップ積によるPoincaré双対同型とし、$D_N$ も同様に定めます。任意の $x,y\in H_2(M)$ に対して $a=D_N^{-1}f_*x$、$b=D_N^{-1}f_*y$ と置きます。キャップ積の自然性と $f_*[M]=[N]$ から
+[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)を閉向き付き4次元多様体の次数2に適用します。基本類とのキャップ積（記号 $\frown$）による同型を
+
+$$
+D_M:H^2(M)\to H_2(M),\qquad D_M(c)=c\frown[M]
+$$
+
+と書き、$D_N$ も同様に定めます。任意の $x,y\in H_2(M)$ に対して $a=D_N^{-1}(f_*x)$、$b=D_N^{-1}(f_*y)$ と置きます。ここで $a,b\in H^2(N)$ です。同相 $f$ の逆写像も連続なので、ホモロジーの誘導写像 $f_*$ は同型です。[cap積の自然性](../../ATOP/ATOP35/index.md#thm-atop35-naturality)と $f_*[M]=[N]$ から
 
 $$
 f_*D_M(f^*a)=a\frown f_*[M]=D_N(a)=f_*x.
@@ -51,25 +72,27 @@ $$
 Q_M(x,y)=\langle f^*a\smile f^*b,[M]\rangle
 $$
 
-であり、カップ積と評価の自然性により
+であり、$\smile$ はカップ積です。[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality)で $f^*a\smile f^*b=f^*(a\smile b)$ とし、[コホモロジーの引戻し](../../ATOP/ATOP28/index.md#thm-atop28-pullback)の評価関係を使うと
 
 $$
-Q_M(x,y)=\langle a\smile b,f_*[M]\rangle
+Q_M(x,y)=\langle f^*(a\smile b),[M]\rangle
+=\langle a\smile b,f_*[M]\rangle
 =\langle a\smile b,[N]\rangle
 =Q_N(f_*x,f_*y).
 $$
 
-一方、同相は位相接束の対角近傍の構造を保存するため、KS障害類の自然性により $ks_M=f^*ks_N$ です（[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks)）。二元係数では $f_*[M]_2=[N]_2$ なので、
+一方、同相は位相接束の対角近傍の構造を保存するため、安定な位相的接束の障害類の自然性により $\kappa(M)=f^*\kappa(N)$ です（[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks)）。二元係数では $f_*[M]_2=[N]_2$ なので、
 
 $$
-\operatorname{ks}(M)=\langle f^*ks_N,[M]_2\rangle
-=\langle ks_N,[N]_2\rangle=\operatorname{ks}(N).
+\operatorname{ks}(M)=\langle f^*\kappa(N),[M]_2\rangle
+=\langle\kappa(N),f_*[M]_2\rangle
+=\langle\kappa(N),[N]_2\rangle=\operatorname{ks}(N).
 $$
 
 従って両方のデータが保存されます。
 <!-- proof-end -->
 
-例えば $A=(1)$ と $B=(-1)$ は同じ階数、同じ奇形式ですが、整数基底の変換は $U=(1)$ または $(-1)$ しかありません。どちらを用いても $U^\mathsf TBU=(-1)$ なので等長ではありません。向きを忘れた同相については後で扱います。
+[整数形式の偶奇](../TOP4D2/index.md#def-top4d2-parity)では、全ての元の自己交叉が偶数なら偶形式、そうでなければ奇形式といいます。例えば $A=(1)$ と $B=(-1)$ は同じ階数で、どちらも奇形式ですが、整数基底の変換は $U=(1)$ または $(-1)$ しかありません。どちらを用いても $U^\mathsf TBU=(-1)$ なので等長ではありません。向きを忘れた同相については後で扱います。
 
 ## 2. データの一致から同相へ
 
@@ -105,7 +128,7 @@ $$
 
 ## 3. 形式ごとにいくつの同相型があるか
 
-存在を前講で、一意性を本講で得たので、両者を組み合わせて個数まで確定できます。
+存在を前講で、一意性を本講で得たので、両者を組み合わせて個数まで確定できます。[符号数](../TOP4D1/index.md#def-top4d1-signature) $\sigma(Q)$ は実数に拡張した対称形式の正固有値の個数から負固有値の個数を引いた数です。前講の[交叉形式とKSの実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)で使ったように、偶単模形式では $\sigma(Q)$ は8の倍数なので、$\sigma(Q)/8$ の2を法とする剰余が定まります。
 
 <a id="cor-top4d18-classification-count"></a>
 
@@ -149,7 +172,7 @@ $$
 従って $\phi$ は等長です。両者のKSは $k$ なので[Freedmanの分類定理](#thm-top4d18-freedman-classification)で向き保存同相が存在します。異なる $k$ の実現の間には[向き保存同相による分類データの保存](#prop-top4d18-necessity)により向き保存同相が存在しません。ゆえに許容される $k$ の個数がそのまま同相型の個数になります。
 <!-- proof-end -->
 
-標準的な複素向きの $\mathbb{CP}^2$ は交叉形式 $(1)$ を持ち、滑らかなのでKSは0です。ここではこの標準例の交叉形式は[複素射影空間の整数係数コホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)から得られます。整数二次類の生成元 $h$ は $\langle h^2,[\mathbb{CP}^2]\rangle=1$ を満たすので、Poincaré双対で対応する第二ホモロジーの基底元の自己交叉は1です。複素射影空間は閉4次元多様体で、0、2、4次元のセルからなるため基本群は自明です。したがって $(1),0$ の実現は $\mathbb{CP}^2$ の向き保存同相型だけです。しかし $(1),1$ の実現もあり、KSが異なるので前者とは同相でなく、滑らかな構造を持ちません。
+標準的な複素向きの $\mathbb{CP}^2$ は複素射影平面で、交叉形式 $(1)$ を持ちます。[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks)の性質より滑らかな多様体のKSは0です。この標準例の交叉形式は[複素射影空間の整数係数コホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)から得られます。整数二次類の生成元 $h$ は $h^2=h\smile h$ と書くと $\langle h^2,[\mathbb{CP}^2]\rangle=1$ を満たすので、Poincaré双対で対応する第二ホモロジーの基底元の自己交叉は1です。複素射影空間は閉4次元多様体で、0、2、4次元のセルからなるため基本群は自明です。したがって $(1),0$ の実現は $\mathbb{CP}^2$ の向き保存同相型だけです。しかし $(1),1$ の実現もあり、KSが異なるので前者とは同相でなく、滑らかな構造を持ちません。
 
 対照的に積の向きの $S^2\times S^2$ は閉単連結で、[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) $H$ を持ちます。行列は
 
@@ -157,11 +180,24 @@ $$
 H=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
 
-任意の整数ベクトル $(a,b)^\mathsf T$ の自己交叉は $2ab$ で偶数です。固有値が $1,-1$ なので符号数は0、行列式は $-1$ です。従ってKSは0に固定され、交叉形式が $H$ と等長な実現は全て $S^2\times S^2$ と向き保存同相になります。
+この行列は二つの球面因子に対応する整数基底に関する表示です。任意の整数座標列 $z=(a,b)^\mathsf T$ の自己交叉は
+
+$$
+z^\mathsf T H z=(a,b)(b,a)^\mathsf T=2ab
+$$
+
+で偶数です。行列式は $-1$ で単模、特性多項式は $\lambda^2-1$ なので固有値は $1,-1$、[符号数](../TOP4D1/index.md#def-top4d1-signature)は0です。[偶形式と奇形式の実現同相型の個数](#cor-top4d18-classification-count)によりKSは0に固定され、交叉形式が $H$ と等長な実現は全て $S^2\times S^2$ と向き保存同相になります。
 
 ## 4. 向きを忘れる場合と粗い不変量の限界
 
-$-N$ は $N$ の向きだけを逆にした多様体を表します。整数基本類が負になるので、カップ積の評価から $Q_{-N}=-Q_N$ です。二元係数の基本類は変わらず、位相接束も同じなのでKSの値は変わりません。
+$-N$ は $N$ の向きだけを逆にした多様体を表します。整数基本類は $[-N]=-[N]$ です。第二ホモロジーとコホモロジーの群は同じですが、双対写像は $D_{-N}=-D_N$ になります。したがって任意の $x,y\in H_2(N)$ に対し $a=D_N^{-1}(x)$、$b=D_N^{-1}(y)$ と置くと、逆向きの双対類は $-a,-b$ です。[中間次数交叉形式](../../ATOP/ATOP42/index.md#def-atop42-middle-intersection-form)の定義から
+
+$$
+Q_{-N}(x,y)=\langle(-a)\smile(-b),-[N]\rangle
+=-\langle a\smile b,[N]\rangle=-Q_N(x,y).
+$$
+
+二元係数の基本類は変わらず、安定な位相的接束も同じなのでKSの値は変わりません。
 
 <a id="cor-top4d18-unoriented"></a>
 
@@ -183,7 +219,7 @@ $-N$ は $N$ の向きだけを逆にした多様体を表します。整数基�
 逆にKSが一致し $Q_M$ と $Q_N$ が等長なら[Freedmanの分類定理](#thm-top4d18-freedman-classification)を $M,N$ に適用します。$Q_M$ と $-Q_N$ が等長なら同定理を $M,-N$ に適用します。後者で得られた同相は元の向きでは反転しますが、向きを指定しない同相としてはどちらの場合も条件を満たします。
 <!-- proof-end -->
 
-階数と符号数だけでは分類できません。$H$ と $J=\operatorname{diag}(1,-1)$ は階数2、符号数0、行列式 $-1$ が一致しますが、前者は偶形式、後者は奇形式です。[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)により偶奇は保存されるので、両者は等長でありません。符号を反転しても偶奇は変わらないため、KSが一致していても向きを指定しない同相さえ存在しません。
+階数と符号数だけでは分類できません。$\operatorname{diag}(1,-1)$ は対角成分が順に $1,-1$、非対角成分が零の行列を表します。$H$ と $J=\operatorname{diag}(1,-1)$ は階数2、符号数0、行列式 $-1$ が一致しますが、前者は偶形式、後者は奇形式です。[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)により偶奇は保存されるので、両者は等長でありません。符号を反転しても偶奇は変わらないため、KSが一致していても向きを指定しない同相さえ存在しません。
 
 最後に、分類定理は位相同相を与える定理です。滑らかな構造を持つ実現どうしでも、得られる同相が微分同相になるという保証はありません。KSが0であっても滑らかさの十分条件ではないことは前講の[Donaldsonの対角化定理](../TOP4D17/index.md#thm-top4d17-donaldson-diagonalization)との比較で確認しました。
 
@@ -214,7 +250,7 @@ $Q=-E_8\oplus H$ のKSの許容値と、閉向き付き単連結位相4多様体
 <!-- solution-start -->
 **詳細解答**
 
-[E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties)によれば $E_8$ は階数8、行列式1、符号数8の偶形式です。負号を付けると負定値になり、行列式は $(-1)^8=1$ 倍、偶奇は不変です。$H$ は階数2、行列式 $-1$、符号数0の偶形式です。従って直和は偶単模で、
+[E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties)によれば $E_8$ は階数8、行列式1、符号数8の偶形式です。負号を付けると負定値になり、行列式は $(-1)^8=1$ 倍、偶奇は不変です。[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) $H$ は階数2、行列式 $-1$、符号数0の偶形式です。$\oplus$ は直和で、二つの格子の間の交叉を零とするので、行列はブロック対角になります。自己交叉は各ブロックの値の和で偶数、行列式は $1\cdot(-1)=-1$ です。固有値も二つのブロックの固有値を合わせたものになるため、
 
 $$
 \sigma(Q)=-8+0=-8,\qquad k=-1\bmod2=1.
@@ -298,7 +334,20 @@ $$
 P^\mathsf TAP=\begin{pmatrix}1&0\\0&-1\end{pmatrix}=B.
 $$
 
-$M$ から $N$ への等長は旧基底に対して $U=P^{-1}$ で表されます。実際 $U^\mathsf TBU=P^{-\mathsf T}P^\mathsf TAPP^{-1}=A$ です。KSも一致するので[Freedmanの分類定理](#thm-top4d18-freedman-classification)により向き保存同相が存在します。
+$N$ の整数基底を $g_1,g_2$ とし、$e_1\mapsto g_1$、$v\mapsto g_2$ と定めます。$e_2=e_1+v$ なので $e_2\mapsto g_1+g_2$ です。旧基底から見た写像の行列は $P$ ではなく、その逆行列
+
+$$
+U=P^{-1}=\begin{pmatrix}1&1\\0&1\end{pmatrix}
+$$
+
+です。実際 $\det U=1$ で、
+
+$$
+BU=\begin{pmatrix}1&1\\0&-1\end{pmatrix},\qquad
+U^\mathsf T BU=\begin{pmatrix}1&1\\1&0\end{pmatrix}=A.
+$$
+
+第1節の等長の判定式を満たします。KSも一致するので[Freedmanの分類定理](#thm-top4d18-freedman-classification)により向き保存同相が存在します。
 <!-- solution-end -->
 
 <a id="ex-top4d18-b2"></a>
@@ -319,7 +368,7 @@ $$
 \operatorname{ks}(-M)=-1\bmod2=1.
 $$
 
-KSは一致しますが、等長は実数上の符号数を保存するので $8\ne-8$ から $Q$ と $-Q$ は等長ではありません。[向き保存同相による分類データの保存](#prop-top4d18-necessity)により向き保存同相はありません。一方、基礎の位相空間は同じであり恒等写像が向きを反転する同相です。
+KSは一致しますが、[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)により等長は実数上の符号数を保存するので $8\ne-8$ から $Q$ と $-Q$ は等長ではありません。[向き保存同相による分類データの保存](#prop-top4d18-necessity)により向き保存同相はありません。一方、基礎の位相空間は同じであり恒等写像が向きを反転する同相です。
 <!-- solution-end -->
 
 <a id="ex-top4d18-b3"></a>
@@ -339,7 +388,13 @@ $$
 \chi=1-0+2-0+1=4.
 $$
 
-$H$ の固有値は $1,-1$、対角形式の正負方向数もそれぞれ1なので、双方の符号数は0です。しかし $H$ の自己交叉は $2ab$、対角形式の自己交叉は $a^2-b^2$ であり、後者で $(a,b)=(1,0)$ を選ぶと1になります。[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)による偶奇保存に反するため、行列は整数合同でありません。負号を付けても偶奇は変わらず、[向きを指定しない同相の判定](#cor-top4d18-unoriented)から向きを指定しない同相もありません。
+$H$ の固有値は $1,-1$、対角形式の固有値も $1,-1$ なので、[符号数](../TOP4D1/index.md#def-top4d1-signature)は双方とも0です。しかし任意の整数座標列 $z=(a,b)^\mathsf T$ に対し
+
+$$
+z^\mathsf T H z=2ab,\qquad z^\mathsf T J z=a^2-b^2
+$$
+
+です（$J=\operatorname{diag}(1,-1)$）。前者は常に偶数ですが、後者で $(a,b)=(1,0)$ を選ぶと1になります。[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)による偶奇保存に反するため、行列は整数合同でありません。負号を付けても偶奇は変わらず、[向きを指定しない同相の判定](#cor-top4d18-unoriented)から向きを指定しない同相もありません。
 <!-- solution-end -->
 
 <a id="ex-top4d18-c1"></a>
@@ -375,7 +430,7 @@ $$
 
 $\det D=-1$ なので整数合同です。KSも0で一致し、[Freedmanの分類定理](#thm-top4d18-freedman-classification)から1と6は同じ同相型です。
 
-3と4の形式は[演習 B1](#ex-top4d18-b1) の $P$ によって整数合同となり、KSも0なので同じ同相型です。一方、5のKSは1なので3や4とは同相ではありません。偶形式の1、6と奇形式の3、4、5も整数合同ではありません。以上から同相型は3つであり、番号の集合は
+3と4の形式は[演習 B1](#ex-top4d18-b1) の $P$ によって整数合同となり、KSも0なので[Freedmanの分類定理](#thm-top4d18-freedman-classification)から同じ同相型です。一方、5のKSは1なので、[向き保存同相による分類データの保存](#prop-top4d18-necessity)により3や4とは同相ではありません。偶形式の1、6と奇形式の3、4、5も[整数合同と不変量](../TOP4D2/index.md#prop-top4d2-congruence)により整数合同ではなく、向き保存同相にはなりません。以上から同相型は3つであり、番号の集合は
 
 $$
 \{1,6\},\quad \{3,4\},\quad \{5\}
