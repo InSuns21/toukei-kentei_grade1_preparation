@@ -73,7 +73,7 @@ $$
 -g(R(k,E_A)k,\ell).
 $$
 
-[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)により、ここでは $\\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
+[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
 
 $$
 (R(E_B,E_A)k)^{\rm tan}
