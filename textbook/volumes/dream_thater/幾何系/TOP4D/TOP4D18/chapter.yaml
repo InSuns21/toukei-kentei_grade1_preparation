@@ -1,0 +1,24 @@
+id: TOP4D18
+title: "Freedmanの分類・一意性：単連結閉位相4多様体"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D17]
+official_scope: []
+learning_objectives:
+  - 向き保存同相が交叉形式とKSを保存する理由を説明する
+  - Freedmanの分類定理の仮定と指定された等長の実現を説明する
+  - 存在定理と分類定理から偶形式と奇形式の同相型の個数を導く
+  - 整数合同とKSを用いて具体的な実現の同相を判定する
+  - 向き保存同相と向きを指定しない同相および微分同相を区別する
+definitions: []
+theorems:
+  - { id: TOP4D18-PROP-01, name: "向き保存同相による分類データの保存" }
+  - { id: TOP4D18-THM-01, name: "Freedmanの分類定理" }
+  - { id: TOP4D18-COR-01, name: "偶形式と奇形式の実現同相型の個数" }
+  - { id: TOP4D18-COR-02, name: "向きを指定しない同相の判定" }
+canonical_examples: [複素射影平面, 双曲形式, 奇単模形式]
+problem_patterns: [TOP4D18-A1, TOP4D18-A2, TOP4D18-A3, TOP4D18-A4, TOP4D18-B1, TOP4D18-B2, TOP4D18-B3, TOP4D18-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 3, review: 1 }
