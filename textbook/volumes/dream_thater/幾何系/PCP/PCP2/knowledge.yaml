@@ -1,0 +1,31 @@
+chapter: PCP2
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP1, RFL3]
+forward_references: []
+concepts:
+  - id: perelman.f-functional
+    name: PerelmanのF汎関数
+    kind: definition
+    introduction: formal
+    requires: [perelman.conjugate-heat-duality, geometry.scalar-curvature, geometry.riemannian-gradient]
+  - id: perelman.scalar-variation
+    name: 一般の計量変分におけるスカラー曲率
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.curvature-variation, ricci-flow.inverse-metric-variation, ricci-flow.connection-variation]
+  - id: perelman.f-first-variation
+    name: F汎関数の第一変分公式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.f-functional, perelman.scalar-variation, ricci-flow.volume-variation, geometric-analysis.divergence-theorem]
+  - id: perelman.f-diffeomorphism
+    name: F汎関数の微分同相方向の変分
+    kind: proposition
+    introduction: formal
+    requires: [perelman.f-first-variation, geometry.levi-civita-connection]
+  - id: perelman.f-monotonicity
+    name: F汎関数の単調性公式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.f-first-variation, perelman.f-diffeomorphism, perelman.conjugate-heat]
