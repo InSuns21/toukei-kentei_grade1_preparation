@@ -138,7 +138,7 @@ $$
 
 ### 2.2 重みを含む部分積分
 
-閉多様体なので [発散定理](../../GA/GA1/index.md#thm-ga1-divergence) により任意の滑らかなベクトル場 $X$ に対し $\int_M\operatorname{div}(e^{-f}X)dV_g=0$ です。積を微分して
+閉多様体なので [Riemann多様体の発散定理](../../GA/GA1/index.md#thm-ga1-divergence) により任意の滑らかなベクトル場 $X$ に対し $\int_M\operatorname{div}(e^{-f}X)dV_g=0$ です。積を微分して
 
 $$
 \int_M\operatorname{div}X\,dm
@@ -188,7 +188,7 @@ $$
 \end{aligned}
 $$
 
-まず発散の項に [発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を二回使います。初めに $X^k=\nabla_i h^{ik}$、次に $Y^i=h^{ik}f_k$ を取ります。積の微分から
+まず発散の項に [Riemann多様体の発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を二回使います。初めに $X^k=\nabla_i h^{ik}$、次に $Y^i=h^{ik}f_k$ を取ります。積の微分から
 
 $$
 \begin{aligned}
@@ -232,7 +232,7 @@ $$
 
 微分同相 $\phi:M\to M$ によって計量を引き戻し、関数を $f\circ\phi$ に取り替えると、幾何的な量を同じ点の対応で測り直すだけです。引き戻した計量に対してスカラー曲率は $R\circ\phi$、勾配の二乗も $|\nabla f|^2\circ\phi$、体積密度は引き戻しになります。従って変数変換により F は不変です（向きを保つ微分同相を用います）。
 
-ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$ とします。[コンパクト多様体上のベクトル場の完備性](../../GEO/GEO5/index.md#prop-geo5-compact-complete) と [流れの合成則](../../GEO/GEO5/index.md#thm-geo5-maximal-flow) により、この流れは共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選ぶと、計量の引き戻しの微分は $-2\nabla^2 f$ になります。関数の引き戻しの微分は $df(X)=-|\nabla f|^2$ です。
+ベクトル場 $X$ の局所流を $\phi_s$ とし、$\phi_0=\mathrm{id}$ とします。[コンパクト多様体上のベクトル場の完備性](../../GEO/GEO5/index.md#prop-geo5-compact-complete) と [最大流の滑らかさと局所合成則](../../GEO/GEO5/index.md#thm-geo5-maximal-flow) により、この流れは共通時間で存在し、逆は負時間の流れです。$X=-\nabla f$ と選ぶと、計量の引き戻しの微分は $-2\nabla^2 f$ になります。関数の引き戻しの微分は $df(X)=-|\nabla f|^2$ です。
 
 <a id="prop-pcp2-diffeomorphism"></a>
 
@@ -404,7 +404,7 @@ $$
 滑らかな閉 Riemann 多様体で $f,w$ を滑らかな実関数とする。$\int_M \Delta w\,e^{-f}dV_g$ を一階微分の積分に直せ。
 
 <!-- solution-start -->
-[発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を $e^{-f}\nabla w$ に適用します。閉多様体なので発散の積分は零です。積の微分は
+[Riemann多様体の発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を $e^{-f}\nabla w$ に適用します。閉多様体なので発散の積分は零です。積の微分は
 
 $$
 \operatorname{div}(e^{-f}\nabla w)
@@ -523,7 +523,7 @@ $$
 D\mathcal F[h]=-\int_M\langle h,A\rangle\,dm.
 $$
 
-重み付き内積の Cauchy–Schwarz 不等式により絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。$\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。$g(s)=g+sh$ と体積比による $f(s)$ の構成（第2節）でこの方向は実現します。$\|A\|_m=0$ なら連続性により $A=0$ で全方向の導関数は零です。
+重み付き内積に [Cauchy--Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。$\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。$g(s)=g+sh$ と体積比による $f(s)$ の構成（第2節）でこの方向は実現します。$\|A\|_m=0$ なら連続性により $A=0$ で全方向の導関数は零です。
 
 **第2問**：実際の変分は $h_0=-2\operatorname{Ric}$、$v_0=-\Delta f+|\nabla f|^2-R$ です。[微分同相方向の変分](#prop-pcp2-diffeomorphism) を加えると $h=-2A$、$v=-\Delta f-R$。$\operatorname{tr}_g h/2=v$ なので測度固定であり、$A\ne0$ なら第1問の最大方向と同じ向きです。
 
