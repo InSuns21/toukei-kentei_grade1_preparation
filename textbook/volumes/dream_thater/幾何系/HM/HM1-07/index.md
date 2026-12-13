@@ -89,7 +89,13 @@ $$
 
 ### 閉曲面と相対面積
 
-標準トーラス $X=\mathbb R^2/\mathbb Z^2$ に、平面の $\omega=dx\wedge dy$ から格子商に降りる2形式を入れる。単位正方形上の積分は1であり、これがトーラスの面積である。もし $\omega=d\lambda$ なら、境界が空なので [Stokesの定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)により全積分は零となり矛盾する。この場合、完全境界の作用式を大域的に使えない。
+標準トーラス $X=\mathbb R^2/\mathbb Z^2$ に、平面の $\omega=dx\wedge dy$ から格子商に降りる2形式を入れる。単位正方形上の積分は1であり、これがトーラスの面積である。もし $\omega=d\lambda$ なら、境界が空なので [一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)をコンパクトな向き付き2次元多様体 $X$ と1形式 $\lambda$ に適用すると
+
+$
+\int_X\omega=\int_X d\lambda=\int_{\partial X}\lambda=0.
+$
+
+これは面積1と矛盾する。この場合、完全境界の作用式を大域的に使えない。
 
 代わりに基準道から現在の道への変形 $V:[0,1]^2\to X$ を指定し、$V(r,j)\in L_j$ とする。[境界を保つ変形の面積と作用の周期](../../FLOER/FLOER1-02/index.md#prop-floer1-02-relative-area)により、作用の変化を
 
