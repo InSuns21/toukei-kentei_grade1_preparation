@@ -7,6 +7,7 @@ official_scope: []
 learning_objectives:
   - 体積要素の変分から共役熱方程式の曲率項と後退時間の符号を説明できる
   - Greenの公式により重み付き積分の変化と総量保存を証明できる
+  - 後退時間の比較により正の終端値を持つ解の下界を示せる
   - 正の密度の対数表示から時間・空間微分を計算し発展式を導出できる
   - 平坦熱核と縮小球面で規格化および発展式を照合できる
 definitions:
@@ -14,10 +15,11 @@ definitions:
   - { id: PCP1-DEF-02, name: "Perelmanの対数密度" }
 theorems:
   - { id: PCP1-THM-01, name: "共役熱方程式の積分恒等式と質量保存" }
+  - { id: PCP1-PROP-01, name: "共役熱方程式の正値性の保存" }
   - { id: PCP1-THM-02, name: "Perelmanの対数密度の発展式" }
 canonical_examples: [平坦トーラス, 縮小する丸い球面, Euclid空間のGaussian熱核]
-problem_patterns: [PCP1-A01, PCP1-A02, PCP1-A03, PCP1-A04, PCP1-B01, PCP1-B02, PCP1-B03, PCP1-C01]
+problem_patterns: [PCP1-A01, PCP1-A02, PCP1-A03, PCP1-A04, PCP1-B01, PCP1-B02, PCP1-B03, PCP1-B04, PCP1-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 3, exercises: 3, review: 1 }

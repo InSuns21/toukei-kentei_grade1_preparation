@@ -34,7 +34,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（共役熱方程式）**
 >
-> 滑らかな非正規化 Ricci フロー $g(t)$ 上で、スカラー曲率を $R$、Laplace–Beltrami作用素を $\Delta_t=\operatorname{div}_{g(t)}\nabla_{g(t)}$ とする。滑らかな実数値関数 $u$ に対する方程式
+> 滑らかな非正規化 Ricci フロー $g(t)$ が時間区間 $[0,T]$（$T>0$）に与えられているとする。スカラー曲率を $R$、Laplace–Beltrami作用素を $\Delta_t=\operatorname{div}_{g(t)}\nabla_{g(t)}$ とする。滑らかな実数値関数 $u$ に対する方程式
 
 $$
 \partial_t u=-\Delta_t u+Ru
@@ -63,7 +63,13 @@ $$
 
 一方で $t$ を増やす向きに初期値を指定すると、平坦空間では周波数 $k$ の振幅が $e^{k^2t}$ 倍に増えます。このため普通の熱方程式と同じ向きで初期値問題を考えるのではなく、終端値 $u(\cdot,T)$ を指定します。
 
-後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。固定背景計量 $g(T)$ と比較して、コンパクトな $M\times[0,T]$ 上で逆計量の二次形式の最小値は正です。従って [準線形放物系の短時間存在入力](../../RFL/RFL6/index.md#thm-rfl6-parabolic-input) を階数1の自明な実ベクトル束、初期切断 $U(\cdot,0)=u(\cdot,T)$ に適用できます。任意の滑らかな終端値から少なくとも短い後退時間に滑らかな解が一意に存在します。以下の恒等式は、解が滑らかに存在する時間区間で成立します。
+後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。固定背景計量 $g(T)$ と比較して、$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。その上で $g^{ij}(T-\tau)\xi_i\xi_j$ は連続かつ正なので最小値 $c>0$ を持ちます。任意の非零共変ベクトルを単位長さに規格化して、一様な評価
+
+$$
+g^{ij}(T-\tau)\xi_i\xi_j\ge c|\xi|_{g(T)}^2
+$$
+
+を得ます。従って [準線形放物系の短時間存在入力](../../RFL/RFL6/index.md#thm-rfl6-parabolic-input) を階数1の自明な実ベクトル束、初期切断 $U(\cdot,0)=u(\cdot,T)$ に適用できます。任意の滑らかな終端値から少なくとも短い後退時間に滑らかな解が一意に存在します。以下の恒等式は、解が滑らかに存在する時間区間で成立します。
 
 ## 3. 測度の総量と時間依存の試験関数
 
@@ -74,7 +80,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（共役熱方程式の積分恒等式と質量保存）**
 >
-> 向き付けられた滑らかな閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$u$ を滑らかな共役熱方程式の解、$\phi$ を滑らかな実数値関数とする。各時刻の体積要素を $dV_t$ とすると
+> 向き付けられた滑らかな閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$u$ を滑らかな共役熱方程式の解、$\phi$ を滑らかな実数値関数とする。各時刻の体積要素を $dV_t$、Laplace–Beltrami作用素を $\Delta_t$ とすると
 
 $$
 \frac{d}{dt}\int_M\phi u\,dV_t
@@ -114,7 +120,7 @@ $$
 これを代入して主張の積分恒等式を得ます。$\phi=1$ では $\partial_t1=\Delta_t1=0$ なので総量の導関数は零です。時間区間は連結だから総量は一定です。熱方程式を満たす $\phi$ の場合も同じ理由で導関数は零になります。
 <!-- proof-end -->
 
-点ごとの重み付き体積要素は
+[共役熱方程式](#def-pcp1-conjugate-heat) と体積変分を積の微分に入れると、点ごとの重み付き体積要素は
 
 $$
 \partial_t(u\,dV_t)=-\Delta_tu\,dV_t
@@ -131,7 +137,7 @@ g(t)=b(t)g_{\rm unit},\qquad
 b(t)=a^2-2(n-1)t.
 $$
 
-$0\le t\le T<a^2/(2(n-1))$ とします。単位球面では Ricci 曲率が $(n-1)g_{\rm unit}$ なので、[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により $R=n(n-1)/b(t)$ です。計量行列の行列式は $b^n$ 倍になるため体積要素は $b^{n/2}$ 倍、全体積は
+$0\le t\le T<a^2/(2(n-1))$ とします。単位球面の断面曲率は1です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により計量 $b(t)g_{\rm unit}$ の断面曲率は $1/b(t)$ です。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) でこれを全方向について縮約すると $R=n(n-1)/b(t)$ です。計量行列の行列式は $b^n$ 倍になるため体積要素は $b^{n/2}$ 倍、全体積は
 
 $$
 V(t)=\omega_n b(t)^{n/2}.
@@ -157,7 +163,53 @@ $$
 
 閉多様体では消えた境界からの流出入項が残っています。非コンパクト多様体でも無限遠での積分可能性と境界項の消失を別に確認する必要があります。
 
-## 4. 正の密度を対数で表す
+## 4. 正の密度と対数表示
+
+対数を取るには密度の正値性が必要です。終端値が正であれば、後退時間で解が存在する限り正値性は保たれます。曲率項による密度の減少を指数関数で補償すると、この事実を直接確かめられます。
+
+<a id="prop-pcp1-positivity"></a>
+
+<!-- formal-statement-start -->
+> **命題（共役熱方程式の正値性の保存）**
+>
+> 滑らかな閉多様体 $M$ 上に滑らかな Ricci フロー $g(t)$ と共役熱方程式の滑らかな解 $u$ が $[a,T]$（$a<T$）で与えられているとする。$u(\cdot,T)\ge m>0$、またスカラー曲率 $R(x,t)\le C$ が全点・全時刻で成り立つとする。このとき
+
+$$
+u(x,t)\ge m e^{-C(T-t)}>0
+$$
+
+> がすべての点と時刻で成り立つ。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+$\tau=T-t$、$U(x,\tau)=u(x,T-\tau)$ とし、$w(x,\tau)=e^{C\tau}U(x,\tau)$ と置きます。[共役熱方程式](#def-pcp1-conjugate-heat) の後退時間表示を用いると
+
+$$
+\begin{aligned}
+\partial_\tau w
+&=Cw+e^{C\tau}(\Delta_{T-\tau}U-RU)\\
+&=\Delta_{T-\tau}w+(C-R)w.
+\end{aligned}
+$$
+
+$w(\cdot,0)\ge m$ です。$L=T-a$ とし、$0<\varepsilon<m/(1+L)$ を取ります。比較関数 $b(\tau)=m-\varepsilon(1+\tau)>0$ を考えると、初期時刻では $w>b$ です。
+
+もし初めて $w-b$ が零となる時刻 $\tau_*>0$ があるなら、コンパクト性からそこで最小値0を取る点 $x_*$ が存在します。固定した $x_*$ でそれ以前は $w-b>0$ だったため $\partial_\tau(w-b)(x_*,\tau_*)\le0$ です。一方、空間的には $w-b$ が最小なので勾配が零、二階微分行列は半正定値です。正定値な逆計量との縮約が非負になるため $\Delta_{T-\tau_*}w\ge0$ です。よって
+
+$$
+\partial_\tau(w-b)
+=\Delta_{T-\tau_*}w+(C-R)b+\varepsilon
+\ge\varepsilon>0.
+$$
+
+これは時間微分の不等式と矛盾します。従って全区間で $w>b$ です。$\varepsilon\downarrow0$ とすると $w\ge m$ となり、$e^{-C\tau}$ を掛けて結論を得ます。
+<!-- proof-end -->
+
+平坦トーラスの第2節の例では $C=0$、終端値の最小値は $c(1-a)$ です。後退時間の最小値は $c(1-ae^{-\tau})\ge c(1-a)$ となり、下界と一致する方向に変化します。
+
+### 4.1 対数密度
 
 次に、$u>0$ の場合にその対数を取ります。熱が距離 $\sqrt{\tau}$ 程度に広がる平坦な場合、各座標の幅が $\sqrt{\tau}$ 倍になれば密度の高さは $\tau^{-n/2}$ 倍になります。この因子を先に取り除き、残りを指数関数で表すと、後のエントロピーの計算を整理しやすくなります。
 
@@ -166,7 +218,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（Perelmanの対数密度）**
 >
-> $n$ 次元の Ricci フロー上で、$\tau=T-t>0$ とし、$u$ を滑らかな正値関数とする。実数値関数 $f$ を
+> $n$ 次元多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$T$ を固定した終端時刻、$\tau=T-t>0$、$dV_t$ を体積要素とし、$u$ を滑らかな正値関数とする。実数値関数 $f$ を
 
 $$
 u=(4\pi\tau)^{-n/2}e^{-f},
@@ -195,7 +247,7 @@ $$
 この関数を $dV_t$ で積分すると $V(t)^{-1}V(t)=1$ です。$\tau>0$ と $V(t)>0$ により実対数が存在し、規格化条件まで満たします。$f$ 自体は正である必要はありません。
 <!-- definition-example-end -->
 
-$u$ が零または負なら実対数を取れないので、積分恒等式の仮定と対数密度の仮定を区別します。正値の終端値を与えた場合には、後退時間の解が存在する短い区間で正値性が保たれます。実際、終端値の最小値はコンパクト性から正であり、解は連続なのでその最小値の半分を下回らない十分短い区間が取れます。
+$u$ が零または負なら実対数を取れないので、積分恒等式の仮定と対数密度の仮定を区別します。正値の終端値を与えれば、[正値性の保存](#prop-pcp1-positivity) により、閉多様体上で滑らかな解が存在する区間では正値性が保たれます。
 
 <a id="thm-pcp1-log-evolution"></a>
 
@@ -254,7 +306,7 @@ $$
 $\widetilde f(x,\tau)=f(x,T-\tau)$ の時間微分は連鎖律で $-\partial_tf(x,T-\tau)$ となります。空間変数は固定されているので勾配と Laplace–Beltrami作用素には $g(T-\tau)$ を入れるだけです。これが後退時間の式です。
 <!-- proof-end -->
 
-### 4.1 平坦熱核で係数を照合する
+### 4.2 平坦熱核で係数を照合する
 
 ここだけ非コンパクトな Euclid 空間 $\mathbb R^n$ の固定標準計量を考えます。$R=0$ であり、[平坦熱核の計算](../../GA/GA5/index.md#thm-ga5-torus-gaussian) に現れた周期化前の Gaussian を
 
@@ -312,13 +364,13 @@ $t=1$ で $\tau=1$、振幅は $e^{-4}/2$ です。後退時間を増やすと�
 単位2次元球面上で $g(t)=(4-2t)g_{\rm unit}$、$0\le t\le1$ とする。単位球面の面積を $4\pi$ とし、$v=1$ の総量とその時間導関数、および総量1の空間一様な密度 $u$ を求めよ。
 
 <!-- solution-start -->
-計量倍率は正です。二次元の体積要素は倍率の $2/2=1$ 乗で変わるので、$V(t)=4\pi(4-2t)$。よって $v$ の総量は $V(t)$、導関数は $-8\pi$ です。総量1の一様密度は $u=1/[4\pi(4-2t)]$。直接微分すると
+計量倍率は正です。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) なので Ricci フローです。二次元の体積要素は倍率の $2/2=1$ 乗で変わるので、$V(t)=4\pi(4-2t)$。よって $v$ の総量は $V(t)$、導関数は $-8\pi$ です。総量1の一様密度は $u=1/[4\pi(4-2t)]$。直接微分すると
 
 $$
 \partial_tu=\frac{2}{4\pi(4-2t)^2}.
 $$
 
-[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により $R=2/(4-2t)$、$\Delta_tu=0$ なので $Ru$ は上の時間導関数に一致します。
+[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=2/(4-2t)$、$\Delta_tu=0$ なので $Ru$ は上の時間導関数に一致します。
 <!-- solution-end -->
 
 <a id="ex-pcp1-a03"></a>
@@ -431,7 +483,24 @@ $$
 \partial_tf=-\frac6b+\frac3{2\tau}.
 $$
 
-空間的に定数なので $\Delta_t f=0$、$\nabla_t f=0$。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $R=3\cdot2/b=6/b$。従って [対数密度の発展式](#thm-pcp1-log-evolution) の右辺は $-6/b+3/(2\tau)$ となり一致します。
+空間的に定数なので $\Delta_t f=0$、$\nabla_t f=0$。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $R=3\cdot2/b=6/b$。従って [対数密度の発展式](#thm-pcp1-log-evolution) の右辺は $-6/b+3/(2\tau)$ となり一致します。
+<!-- solution-end -->
+
+<a id="ex-pcp1-b04"></a>
+### PCP1-B04 正値の下界と曲率
+
+- Level: B
+
+単位2次元球面上で $g(t)=(4-2t)g_{\rm unit}$、$0\le t\le T=1$ とする。全体積を $V(t)$ とし、一様な総量1の解 $u=1/V(t)$ を考える。スカラー曲率の上界を $C$、終端値の最小値を $m$ として [正値性の保存](#prop-pcp1-positivity) の下界を $t=0$ で求め、実際の密度と比較せよ。単位球面の面積は $4\pi$ とする。
+
+<!-- solution-start -->
+$V(t)=4\pi(4-2t)$ なので $m=1/(8\pi)$ です。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=2/(4-2t)$。これは増加し、$t=1$ で1なので $C=1$ とできます。[正値性の保存](#prop-pcp1-positivity) を $T=1,t=0$ に適用すると
+
+$$
+u(x,0)\ge m e^{-1}=\frac{1}{8\pi e}.
+$$
+
+実際には $u(x,0)=1/(16\pi)$ であり、実際の値と下界の比は $e/2>1$ です。ここで $e>2$ は指数関数の級数の最初の二項の和が2で残りが正であることから従います。曲率の上界だけを使う比較は正値性を保証しますが、一般に正確な密度値までは決めません。
 <!-- solution-end -->
 
 <a id="ex-pcp1-c01"></a>

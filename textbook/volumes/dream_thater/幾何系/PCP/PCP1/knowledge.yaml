@@ -14,6 +14,11 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [perelman.conjugate-heat, ricci-flow.flow-variations, geometric-analysis.green-second]
+  - id: perelman.conjugate-heat-positivity
+    name: 共役熱方程式の正値性の保存
+    kind: proposition
+    introduction: formal
+    requires: [perelman.conjugate-heat]
   - id: perelman.log-density
     name: Perelmanの対数密度
     kind: definition
