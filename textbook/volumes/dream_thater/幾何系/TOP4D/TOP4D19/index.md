@@ -49,7 +49,7 @@ $$
 
 球面の胞体鎖群は $C_0=C_4=\mathbb Z$、他は0であり、各境界写像は零です。従って $H_i(S^4)=\mathbb Z$（$i=0,4$）、それ以外は0です。[ホモトピー同値と特異ホモロジー群](../../ATOP/ATOP17/index.md#cor-atop17-equivalence)を $f,g$ に適用すれば $M$ にも同じ計算結果が移ります。
 
-[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)を次数2、係数群 $A=\mathbb Z$ または $\mathbb Z/2$ で用います。
+[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct)を、自由アーベル群からなる特異鎖複体に次数2、係数群 $A=\mathbb Z$ または $\mathbb Z/2$ を指定して用います。
 
 $$
 0\to\operatorname{Ext}(H_1(M),A)
@@ -68,7 +68,7 @@ $$
 最後に[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)を使うと $\chi(M)=1-0+0-0+1=2$ です。
 <!-- proof-end -->
 
-ここでKSをホモトピー不変量と仮定したわけではありません。奇単模形式では同じ形式でもKSが0と1の二つの実現がありました。今回は零形式が偶であること、また二元係数の二次類が消えることによってKSを決定できました。
+ここでKSをホモトピー不変量と仮定したわけではありません。[偶形式と奇形式の実現同相型の個数](../TOP4D18/index.md#cor-top4d18-classification-count)によれば、奇単模形式では同じ形式でもKSが0と1の二つの実現がありました。今回は零形式が偶であること、また二元係数の二次類が消えることによってKSを決定できました。
 
 ## 3. 位相的4次元Poincaré定理
 
@@ -89,7 +89,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[ホモトピー4球面の分類データ](#prop-top4d19-sphere-data)により $M$ は閉向き付き単連結位相4多様体であり、$H_2(M;\mathbb Z)=0$、$\operatorname{ks}(M)=0$ です。標準球面も[定義の確認](#def-top4d19-homotopy-four-sphere)からホモトピー4球面なので、同じ命題により $H_2(S^4;\mathbb Z)=0$、$\operatorname{ks}(S^4)=0$ です。
+[ホモトピー4球面の分類データ](#prop-top4d19-sphere-data)により $M$ は閉向き付き単連結位相4多様体であり、$H_2(M;\mathbb Z)=0$、$\operatorname{ks}(M)=0$ です。標準球面も[ホモトピー4球面の定義と例](#def-top4d19-homotopy-four-sphere)からホモトピー4球面なので、同じ命題により $H_2(S^4;\mathbb Z)=0$、$\operatorname{ks}(S^4)=0$ です。
 
 唯一の群写像 $\phi:0\to0$ は逆写像を持ちます。任意の入力は $x=y=0$ だけなので
 
@@ -111,7 +111,7 @@ $$
 <!-- formal-statement-start -->
 > **系（単連結閉4多様体の球面判定）**
 >
-> $M$ を閉連結単連結位相4次元多様体とする。次の三条件は同値である。
+> $M$ を閉単連結位相4次元多様体とする。次の三条件は同値である。
 >
 > 1. $H_2(M;\mathbb Z)=0$。
 > 2. $\chi(M)=2$。
@@ -125,13 +125,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-単連結性から前節と同じ局所向きの移動で向きを選べます。[次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one)によって $H_1(M)=\pi_1(M)_{\mathrm{ab}}=0$ です。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた普遍係数とPoincaré双対性により $H_2(M)$ は有限階数自由群です。その階数を $b_2$ とすると、[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)により
+単連結性から[分類データの命題の証明](#prop-top4d19-sphere-data)と同じ局所向きの移動で向きを選べます。[次数1のHurewicz定理](../../ATOP/ATOP26/index.md#thm-atop26-hurewicz-one)によって $H_1(M)=\pi_1(M)_{\mathrm{ab}}=0$ です。[単連結4次元多様体の係数還元](../TOP4D3/index.md#prop-top4d3-integral-reduction)で用いた普遍係数とPoincaré双対性により $H_2(M)$ は有限階数自由群です。その階数を $b_2$ とすると、[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)により
 
 $$
 \chi(M)=2-2b_1+b_2=2+b_2.
 $$
 
-よって条件1と2は同値です。条件1なら零群上の零形式であり、単模かつ偶、符号数0です。[交叉形式とKSの実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)をこの既に存在する多様体に適用すると $\operatorname{ks}(M)=0/8\bmod2=0$ です。標準球面の分類データも同じなので[Freedmanの分類定理](../TOP4D18/index.md#thm-top4d18-freedman-classification)に零群間の唯一の等長を入れると条件3を得ます。
+よって条件1と2は同値です。条件1なら零群上の零形式であり、単模かつ偶、符号数0です。[交叉形式とKSの実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)をこの既に存在する多様体に適用すると $\operatorname{ks}(M)=0/8\bmod2=0$ です。[ホモトピー4球面の分類データ](#prop-top4d19-sphere-data)により標準球面の分類データも同じなので[Freedmanの分類定理](../TOP4D18/index.md#thm-top4d18-freedman-classification)に零群間の唯一の等長を入れると条件3を得ます。
 
 条件3なら同相がホモロジー同型を誘導するため $H_2(M)=H_2(S^4)=0$ で条件1に戻ります。
 <!-- proof-end -->
@@ -175,7 +175,7 @@ KSが0であることも、指定された滑らかな構造同士を比較す�
 <!-- solution-start -->
 **詳細解答**
 
-定義域の零群には元0だけがあります。双線形性により $Q(0,0)=0$ なので[整数形式の偶奇](../TOP4D2/index.md#def-top4d2-parity)の全自己交叉値が偶数という条件を満たします。整数双対 $\operatorname{Hom}(0,\mathbb Z)=0$ への写像 $x\mapsto Q(x,\cdot)$ は零群の唯一の自己同型なので単模です。実数へ係数拡大しても零次元なので正方向0、負方向0、[符号数](../TOP4D1/index.md#def-top4d1-signature)は $0-0=0$ です。階数1の零行列とは異なり、空行列の行列式は1です。
+定義域の零群には元0だけがあります。双線形性により $Q(0,0)=0$ なので[整数形式の偶奇](../TOP4D2/index.md#def-top4d2-parity)の全自己交叉値が偶数という条件を満たします。整数双対 $\operatorname{Hom}(0,\mathbb Z)=0$ への写像 $x\mapsto Q(x,\cdot)$ は零群の唯一の自己同型なので単模です。実数へ係数拡大しても零次元なので正方向0、負方向0、[符号数](../TOP4D1/index.md#def-top4d1-signature)は $0-0=0$ です。1行1列の零行列とは異なり、空行列の行列式は1です。
 <!-- solution-end -->
 
 <a id="ex-top4d19-a3"></a>
@@ -212,7 +212,7 @@ KSが0であることも、指定された滑らかな構造同士を比較す�
 
 - Level: B
 
-閉連結単連結位相4多様体 $M$ のEuler標数が2である。第二ホモロジー、符号数、KSを求め、球面との同相を判定せよ。
+閉単連結位相4多様体 $M$ のEuler標数が2である。第二ホモロジー、符号数、KSを求め、球面との同相を判定せよ。
 
 <!-- solution-start -->
 **詳細解答**
