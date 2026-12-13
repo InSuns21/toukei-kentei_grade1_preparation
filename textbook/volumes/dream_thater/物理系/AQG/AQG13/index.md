@@ -4,9 +4,9 @@
 
 ## 1. 切断面上の接続を分解する
 
-滑らかな四次元時空で符号 $(-,+,+,+)$、真空方程式 $\operatorname{Ric}=\Lambda g$ を用います。[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、[Ricciテンソル](../../../幾何系/GEO/GEO16/index.md#def-geo16-ricci-scalar)は $X\mapsto R(X,Y)Z$ の跡です。
+滑らかな四次元時空で符号 $(-,+,+,+)$、[前講の真空方程式](../AQG12/index.md) $\operatorname{Ric}=\Lambda g$ を用います。$g$ は時空計量、$\Lambda$ は宇宙定数、$\nabla$ は時空計量の[Levi-Civita接続](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)です。[曲率作用素](../../../幾何系/GEO/GEO16/index.md#def-geo16-curvature)は $R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z$、$\operatorname{Ric}(Y,Z)$ は $X\mapsto R(X,Y)Z$ の跡です。[GR6のLorentz時空のRicci曲率](../../GR/GR6/index.md#def-gr6-ricci-scalar)と自由添字の順序が逆ですが、[Ricci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により同じテンソルです。
 
-光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量 $q$ が正定値である区間だけを扱います。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)を用い、$k=\partial_s$、$E_A=\partial_{y^A}$、$q_{AB}=g(E_A,E_B)$ とします。座標基底なので $[k,E_A]=0$、アフィン媒介なので $\nabla_k k=0$ です。$\nabla$ は時空のLevi-Civita接続です。光線ラベル $y$ を固定した成分の微分を、前講と同じく
+光的初期面 $H$ 上で、交差面 $S$ からのアフィン媒介を $s$、光線ラベルを $y^A$（$A=1,2$）とします。光線が交差せず、切断面計量 $q$ が正定値である区間だけを扱います。[横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)を用い、$k=\partial_s$、$E_A=\partial_{y^A}$、$q_{AB}=g(E_A,E_B)$ とします。座標基底なので $[k,E_A]=0$、アフィン媒介なので $\nabla_k k=0$ です。光線ラベル $y$ を固定した成分の微分を、前講と同じく
 
 $$
 F'=\partial_s F=\frac{d}{ds}F(s,y)
@@ -16,7 +16,7 @@ $$
 
 補助光的法線 $\ell$ は各切断面に直交し、$g(k,\ell)=-1$ です。$\ell$ は $H$ から出る向きであって、ここではその方向への座標微分を指定していません。
 
-[AQG11の法線接続1形式](../AQG11/index.md#def-aqg11-normal-connection)は $\zeta_A=g(\nabla_{E_A}k,\ell)$ でした。本講では論文の $\varpi$ と同符号になるよう $\omega_A=-\zeta_A$ と書きます。$\omega_A$ は法線の規格化の角方向の変化を測る成分です（AQG10の回転テンソルとは別物です）。
+[AQG11の法線接続1形式](../AQG11/index.md#def-aqg11-normal-connection)は $\zeta_A=g(\nabla_{E_A}k,\ell)$ でした。本講では論文の $\varpi$ と同符号になるよう $\omega_A=-\zeta_A$ と書きます。$\omega_A$ は法線の規格化の角方向の変化を測る成分です（[光学分解](../../GR/GR34/index.md#def-gr34-null-optics)の反対称な回転テンソルとは別物です）。
 
 [AQG10の光学分解](../AQG10/index.md#prop-aqg10-radius-equation)で扱った光線方向の変化を $\chi_{AB}=g(\nabla_{E_A}k,E_B)=\partial_s q_{AB}/2$、反対方向の変化を $C_{AB}=g(\nabla_{E_A}\ell,E_B)$ と書きます。後者も対称です。実際、計量両立性から $C_{AB}-C_{BA}=-g(\ell,[E_A,E_B])=0$ です。
 
@@ -83,7 +83,7 @@ $$
 -g(R(k,E_A)k,\ell).
 $$
 
-[Ricci曲率の対称性](../../../幾何系/GEO/GEO16/index.md#prop-geo16-ricci-symmetric)により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)により零です。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
+[Lorentz時空のRicci曲率の対称性](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)により、ここでは $\operatorname{Ric}(E_A,k)$ の跡を計算しています。省いたもう一項 $-g(R(\ell,E_A)k,k)$ は、[曲率テンソルの対称性](../../../幾何系/GEO/GEO16/index.md#thm-geo16-curvature-symmetries)の後二変数の反対称性により零です。この代数的対称性は計量両立性・捩率零から従い、[GR6のLorentz直交枠での縮約](../../GR/GR6/index.md#prop-gr6-orthonormal-contraction)でも用いたものです。角方向の項を計算するため $\nabla_{E_A}k=\chi_A{}^D E_D+\omega_A k$ を微分します。切断面成分を取って添字 $A,B$ を反対称化すると
 
 $$
 (R(E_B,E_A)k)^{\rm tan}
@@ -227,10 +227,10 @@ $$
 $\rho^2$ を積分因子にすると、膨張の解は
 
 $$
-\tau(s)=\frac{\rho(0)^2\tau(0)+\int_0^s \rho(t)^2 H(t)\,dt}{\rho(s)^2},
+\tau(s)=\frac{\rho(0)^2\tau(0)+\int_0^s \rho(t)^2 \mathcal H(t)\,dt}{\rho(s)^2},
 $$
 
-ただし $H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
+ただし初期面 $H$ と区別して $\mathcal H=\Lambda-R[q]/2+D_A\omega^A+|\omega|_q^2$ です。$\omega$ は先に求めたので右辺は既知です。
 
 例えば平坦時空の外向き光円錐を考えます。極座標で時空計量は $g=-dt^2+dr^2+r^2\gamma$、$\gamma$ は単位球面計量であり、$R>0$ を始点の半径として $r=R+s>0$ とします。$s$ はアフィン媒介、$t$ は時空の時間座標です。
 
@@ -241,7 +241,7 @@ $$
 
 この規格化では $g(k,k)=g(\ell,\ell)=0$、$g(k,\ell)=(-1-1)/2=-1$ です。角基底 $E_A$ との内積も零で、$q=r^2\gamma$ は $r>0$ で正定値です。$k(r)=1$、$\ell(r)=-1/2$ で、$t,r$ 方向の計量成分が一定で角との混合成分も零なので $\nabla_k k=0$ です。
 
-座標基底で $\partial_t,\partial_r$ と $E_A$ が可換であること、計量両立性と捩率零を使うと、$U=\partial_t,\partial_r$ に対して
+座標基底で $\partial_t,\partial_r$ と $E_A$ が可換であることと、[Lorentz計量のKoszul表示](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)を使うと、$U=\partial_t,\partial_r$ に対して
 
 $$
 2g(\nabla_{E_A}U,E_B)=U(q_{AB}),
@@ -320,7 +320,7 @@ $$
 
 ## 5. 交差面で二つの解を接続する
 
-ここでは $d_S f(X)=X(f)$ を切断面上の関数の微分とします。角座標では $d_S f=(\partial_{y^A} f)dy^A$ です。
+ここでは $d_S f(X)=X(f)$ を切断面上の関数の微分とします。角座標では $d_S f=(\partial_{y^A} f)dy^A$ です。角ラベルが異なる二枚の切断面の表示を比較するため、角ラベルを対応させる微分同相（滑らかで逆写像も滑らかな写像）$Y:S_+\to S_-$ による1形式の引き戻しを $(Y^*\alpha)(X)=\alpha(dY(X))$ とします。ここで $dY$ は写像 $Y$ の微分です。
 
 二枚の面 $H_+,H_-$ の交差面で、片側の光線方向は他方の補助法線方向に当たります。共通角ラベルで $k_+=k,\ k_-=\ell$、$g(k,\ell)=-1$ とします。[形状データと交差面整合](../AQG11/index.md#prop-aqg11-shape-data)により $q_+(0)=q_-(0)$ を課し、残りの初期値を決めます。
 
@@ -362,7 +362,7 @@ $$
 
 例えば共通角座標で $\omega_+(0)=dy^1$、$\omega_-(0)=-dy^1$ なら整合します。非規格化の $L=k,\ N=e^{y^2}\ell$ なら $m=e^{y^2}$。$\omega_L=\omega_+$、$\omega_N=\omega_-+dy^2$ となり和は $dy^2=d_S\log m$ です。[規格化変換](../AQG11/index.md#prop-aqg11-boost)の $\zeta$ と本講の $\omega=-\zeta$ の符号の違いに注意します。
 
-交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる微分同相（滑らかで逆写像も滑らかな写像）を $Y:S_+\to S_-$ とし、1形式の引き戻しを $(Y^*\alpha)(X)=\alpha(dY(X))$ とします。論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
+交差面で指定する法線接続は1形式一つで足り、二方向の $\chi$ はそれぞれの形状と面積勾配から得られます。この値を使って両面で[逐次積分](#thm-aqg13-connection-ivp)を実行します。角ラベルを対応させる上記の写像 $Y$ を用いると、論文の (A.29) は面積要素の引き戻しと $\omega_L+Y^*\omega_N=d_S\log m$ に当たります。面積要素の一致だけでは計量全体の一致は保証されないので、ここでは $q$ 自体の一致も課しています。
 
 ## 6. 論文の面積変数との対応
 
