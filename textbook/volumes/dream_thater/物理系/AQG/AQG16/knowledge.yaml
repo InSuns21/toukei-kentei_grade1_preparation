@@ -1,0 +1,35 @@
+chapter: AQG16
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG6, AQG13, AQG15, BHT18]
+concepts:
+  - id: aqg.palatini-symplectic-potential
+    name: Palatiniのシンプレクティックポテンシャル
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Palatiniのシンプレクティックポテンシャル）]
+    requires: [aqg.palatini-independent-variation, black-hole-thermodynamics.covariant-variation-potential]
+  - id: aqg.palatini-symplectic-current
+    name: Palatiniのシンプレクティック流の成分公式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Palatiniのシンプレクティック流の成分公式）]
+    requires: [aqg.palatini-symplectic-potential, black-hole-thermodynamics.covariant-symplectic-current]
+  - id: aqg.palatini-null-symplectic-flux
+    name: Palatiniの光的シンプレクティック流束
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Palatiniの光的シンプレクティック流束）]
+    requires: [aqg.palatini-symplectic-current]
+  - id: aqg.palatini-null-flux-balance
+    name: Palatiniの光的流束収支
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（Palatiniの光的流束収支）]
+    requires: [aqg.palatini-null-symplectic-flux, black-hole-thermodynamics.symplectic-current-conservation]
+  - id: aqg.null-flux-corner-ambiguity
+    name: 光的流束の角における変化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的流束の角における変化）]
+    requires: [aqg.palatini-null-symplectic-flux, black-hole-thermodynamics.covariant-variation-potential, geometry.general-stokes-theorem]
