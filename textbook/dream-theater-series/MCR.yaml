@@ -119,7 +119,7 @@ chapters:
     title: "選択暗号文安全性"
   - id: MCR29
     path: textbook/volumes/dream_thater/計算系/MCR/MCR29
-    status: planned
+    status: completed
     title: "CCA安全な構成"
   - id: MCR30
     path: textbook/volumes/dream_thater/計算系/MCR/MCR30

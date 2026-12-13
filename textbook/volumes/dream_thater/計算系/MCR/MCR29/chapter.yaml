@@ -1,0 +1,25 @@
+id: MCR29
+title: "CCA安全な構成"
+volume: foundations
+status: supplementary
+prerequisites: [MCR28, MCR24, MCR15, MCR20, MCR25]
+official_scope: []
+learning_objectives:
+  - Cramer–Shoup型暗号の整合性検査と完全正当性を導出できる
+  - 公開指数を固定した条件付き分布と二つの一次式の独立性を計算できる
+  - DDHと耐衝突性からIND-CCA2安全性を導く比較実験と損失を再構成できる
+  - OAEPの可逆性・符号長・RSA固有の安全性仮定を区別できる
+definitions:
+  - { id: MCR29-DEF-01, name: "Cramer–Shoup型公開鍵暗号" }
+  - { id: MCR29-DEF-02, name: "OAEPの二段マスク" }
+theorems:
+  - { id: MCR29-THM-01, name: "Cramer–Shoup型暗号の完全正当性" }
+  - { id: MCR29-THM-02, name: "二つの一次式の独立性" }
+  - { id: MCR29-THM-03, name: "Cramer–Shoup型暗号のIND-CCA2安全性" }
+  - { id: MCR29-THM-04, name: "OAEPの二段マスクの可逆性" }
+canonical_examples: [素数位数群の検査式, 二つの一次式の条件付き分布, OAEPの玩具マスク]
+problem_patterns: [MCR29-A01, MCR29-A02, MCR29-A03, MCR29-A04, MCR29-B01, MCR29-B02, MCR29-B03, MCR29-B04, MCR29-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
