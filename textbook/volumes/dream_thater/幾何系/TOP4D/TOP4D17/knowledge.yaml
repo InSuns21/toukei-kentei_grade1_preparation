@@ -14,3 +14,8 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [top4d.freedman-existence, atop.integral-intersection-unimodularity, top4d.integral-mod-two-reduction, top4d.spin-ks-signature]
+  - id: top4d.donaldson-diagonalization
+    name: "Donaldsonの対角化定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.integral-symmetric-form]
