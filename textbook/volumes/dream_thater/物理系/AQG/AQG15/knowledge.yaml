@@ -1,0 +1,29 @@
+chapter: AQG15
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG14]
+concepts:
+  - id: aqg.model-double-null-energy
+    name: 模型の二重光的エネルギー流束
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（模型の二重光的エネルギー流束）]
+    requires: [aqg.rectangle-goursat]
+  - id: aqg.model-null-flux-identity
+    name: 模型の光的流束恒等式
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（模型の光的流束恒等式）]
+    requires: [aqg.model-double-null-energy]
+  - id: aqg.model-null-flux-estimate
+    name: 模型の光的流束の事前評価
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（模型の光的流束の事前評価）]
+    requires: [aqg.model-null-flux-identity]
+  - id: aqg.luk-characteristic-neighborhood
+    name: Lukの特性初期値局所存在領域
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（Lukの特性初期値局所存在領域）]
+    requires: [aqg.rendall-characteristic-existence]

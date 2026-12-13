@@ -62,7 +62,7 @@ chapters:
     title: "特性初期値問題の局所存在"
   - id: AQG15
     path: textbook/volumes/dream_thater/物理系/AQG/AQG15
-    status: planned
+    status: completed
     title: "特性問題の評価と適用限界"
   - id: AQG16
     path: textbook/volumes/dream_thater/物理系/AQG/AQG16
