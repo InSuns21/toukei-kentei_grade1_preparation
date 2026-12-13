@@ -115,7 +115,7 @@ chapters:
     title: "KEM・DEMとハイブリッド暗号"
   - id: MCR28
     path: textbook/volumes/dream_thater/計算系/MCR/MCR28
-    status: planned
+    status: completed
     title: "選択暗号文安全性"
   - id: MCR29
     path: textbook/volumes/dream_thater/計算系/MCR/MCR29

@@ -1,0 +1,23 @@
+id: MCR28
+title: "選択暗号文安全性"
+volume: foundations
+status: supplementary
+prerequisites: [MCR25, MCR26, MCR27, MCR4]
+official_scope: []
+learning_objectives:
+  - CCA1とCCA2の実験における復号問い合わせの時期と制約を区別できる
+  - 安全性の包含関係を優位性が等しい帰着で証明できる
+  - 余分な符号による条件付き分離とElGamalの可鍛性を検算できる
+  - 変換が不完全な場合の識別優位性の下界を導出できる
+definitions:
+  - { id: MCR28-DEF-01, name: "公開鍵暗号のIND-CCA1・IND-CCA2安全性" }
+theorems:
+  - { id: MCR28-THM-01, name: "公開鍵暗号の安全性の包含関係" }
+  - { id: MCR28-THM-02, name: "余分な符号によるCCA1とCCA2の分離" }
+  - { id: MCR28-THM-03, name: "ElGamalのIND-CCA2安全性の欠如" }
+canonical_examples: [玩具暗号のCCA実験, 余分な符号による分離, ElGamalの群演算]
+problem_patterns: [MCR28-A01, MCR28-A02, MCR28-A03, MCR28-A04, MCR28-B01, MCR28-B02, MCR28-B03, MCR28-B04, MCR28-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
