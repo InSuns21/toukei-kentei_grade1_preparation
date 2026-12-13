@@ -1,0 +1,20 @@
+chapter: HM1-10
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-09]
+concepts:
+  - id: hms.exact-polygon-area
+    name: 完全境界の多角形面積公式
+    kind: proposition
+    introduction: formal
+    requires: [floer.action-energy]
+  - id: hms.area-weighted-polygon-operation
+    name: 面積重み付き高次多角形演算
+    kind: definition
+    introduction: formal
+    requires: [hms.area-weighted-triangle-product, hms.surface-holomorphic-triangle-fredholm-index, hms.floer-cochain-differential]
+  - id: hms.polygon-boundary-identity
+    name: 多角形の境界計数恒等式
+    kind: theorem
+    introduction: formal
+    requires: [hms.area-weighted-polygon-operation, hms.exact-polygon-area, hms.suspended-stasheff-identities]
