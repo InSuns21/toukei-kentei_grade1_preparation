@@ -130,7 +130,7 @@ $$
 +2\langle\nabla f,\nabla f_t\rangle.
 $$
 
-Bochner の式を2倍して引けば、Ricci 項が相殺し
+上の Bochner の式を2倍して引けば、Ricci 項が相殺し
 
 $$
 L|\nabla f|^2=2\langle\nabla f,\nabla Lf\rangle-2|\nabla^2 f|^2
@@ -180,7 +180,15 @@ $$
 <!-- formal-statement-start -->
 > **命題（Wの補助関数の発展式）**
 >
-> 向きを定めた滑らかな閉 $n$ 次元多様体上の滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ を考える。$t<T$、$\tau=T-t$ とし、$u=(4\pi\tau)^{-n/2}e^{-f}$ とする。$\Delta$ は現在の計量の Laplace–Beltrami作用素、$L=\partial_t-\Delta$ とする。関数 $P$ とテンソル $A$ を
+> 向きを定めた滑らかな閉 $n$ 次元多様体上の滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ を考える。時間区間は $t<T$ とする。
+>
+> $\tau=T-t$ とし、次の式で $f$ を定める。
+
+$$
+u=(4\pi\tau)^{-n/2}e^{-f}.
+$$
+
+> $\Delta$ は現在の計量の Laplace–Beltrami作用素、$L=\partial_t-\Delta$ とする。関数 $P$ とテンソル $A$ を
 
 $$
 P=2\Delta f-|\nabla f|^2+R,\qquad A=\operatorname{Ric}+\nabla^2 f
@@ -223,7 +231,15 @@ W の時間微分では、$P$ の積分の発展に加えて、時間尺度そ�
 <!-- formal-statement-start -->
 > **定理（Wエントロピーの単調性公式）**
 >
-> 向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）上に滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ が開区間 $I\subset(-\infty,T)$ 上で与えられているとする。$\tau=T-t$、$u=(4\pi\tau)^{-n/2}e^{-f}$ とし、$\int_M u\,dV_{g(t)}=1$ とする。このとき
+> 向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）上に滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ が開区間 $I\subset(-\infty,T)$ 上で与えられているとする。
+>
+> $\tau=T-t$ とし、対数密度と規格化条件を
+
+$$
+u=(4\pi\tau)^{-n/2}e^{-f},\qquad \int_M u\,dV_{g(t)}=1
+$$
+
+> とする。このとき
 
 $$
 \frac{d}{dt}\mathcal W(g(t),f(t),\tau(t))
@@ -312,7 +328,7 @@ $F_*=\int_M\operatorname{tr}_g A\,dm$ を使えば第4節と一致します。F 
 
 ### 5.1 丸球面
 
-単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。PCP1の球面の計算と同じく $R=n(n-1)/b$、$V=\omega_n b^{n/2}$、$u=1/V$ なら $u_t=Ru=-\Delta u+Ru$ で総量1です。
+単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) と同じく $R=n(n-1)/b$、$V=\omega_n b^{n/2}$、$u=1/V$ なら $u_t=Ru=-\Delta u+Ru$ で総量1です。
 
 $f=\log V-(n/2)\log(4\pi\tau)$ は空間定数。$b'=-2(n-1)$、$\tau'=-1$ を使うと
 
