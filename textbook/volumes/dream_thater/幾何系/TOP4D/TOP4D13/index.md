@@ -327,7 +327,22 @@ $$
 
 ### 6.1 積の例で仮定を一つずつ照合する
 
-[代数的双対球面の積の例](#def-top4d13-algebraic-duals) の $M=D^2\times S^2$ を用います。境界は $S^1\times S^2$ で、$f(z)=(z,q)$ の境界は $S^1\times\{q\}$ です。境界の点の近くで円周座標を $\theta$、球面の局所座標を $(u,v)$（$q$ で $(0,0)$）と取ると、境界円の像は $(\theta,0,0)$ です。さらに円板の内向き座標 $r\ge0$ を付加すると円板の像は $(\theta,r,0,0)$ になります。これは[境界付き局所平坦円板](../TOP4D7/index.md#def-top4d7-relative-flat-disk) の半空間の積模型です。
+[代数的双対球面の積の例](#def-top4d13-algebraic-duals) を用います。
+
+$$
+M=D^2\times S^2,\qquad
+\partial M=S^1\times S^2
+$$
+
+円板 $f(z)=(z,q)$ の境界は $S^1\times\{q\}$ です。境界の点の近くで円周座標を $\theta$、球面の局所座標を $(u,v)$（$q$ で原点）と取ると、境界円の像は $(\theta,0,0)$ です。
+
+さらに円板の内向き座標 $r\ge0$ を付加すると、円板の像は
+
+$$
+(\theta,r,0,0)
+$$
+
+になります。これは[境界付き局所平坦円板](../TOP4D7/index.md#def-top4d7-relative-flat-disk) の半空間の積模型です。
 
 $M$ の基本群は自明で、[good group の例](#def-top4d13-good-group) が適用できます。[代数的双対球面の例](#def-top4d13-algebraic-duals) により $\lambda(f,g)=1$ です。$g$ の平行コピーが離れているため $\lambda(g,g)=0$、自己交点を持たないので $\widetilde\mu(g)=0$ です。
 
