@@ -1,0 +1,26 @@
+id: TOP4D14
+title: "円板埋込み定理の核心 I：grope／towerへの還元"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D12, TOP4D13]
+official_scope: []
+learning_objectives:
+  - 幾何的双対球面から補空間の基本群を制御する理由を説明する
+  - Clifford torus の法円板と双対 capped surface の交叉条件を確認する
+  - collar の押し出しを証明し根の配置を追う
+  - grope の高さ上げと good group による二重点ループ制御を区別する
+  - 1階 capped tower への還元で保持する付着領域と双対を説明する
+definitions:
+  - { id: TOP4D14-DEF-01, name: "Clifford torus" }
+  - { id: TOP4D14-DEF-02, name: "双対 capped surface" }
+theorems:
+  - { id: TOP4D14-LEM-03, name: "幾何的 Casson 補題" }
+  - { id: TOP4D14-PROP-01, name: "collar の押し出し" }
+  - { id: TOP4D14-LEM-01, name: "双対を保つ grope への還元" }
+  - { id: TOP4D14-LEM-02, name: "双対を保つ tower への還元" }
+canonical_examples: [Clifford torus の二つの法円板, collar の強変形収縮, 4曲面段の塔の入力高さ]
+problem_patterns: [TOP4D14-A1, TOP4D14-A2, TOP4D14-A3, TOP4D14-A4, TOP4D14-B1, TOP4D14-B2, TOP4D14-B3, TOP4D14-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
