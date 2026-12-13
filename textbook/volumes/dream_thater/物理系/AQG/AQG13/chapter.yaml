@@ -1,0 +1,27 @@
+id: AQG13
+title: "光的制約方程式 II"
+volume: foundations
+status: supplementary
+prerequisites: [AQG12]
+official_scope: []
+learning_objectives:
+  - 光的法線と切断面の接続成分を分解し符号を確認する
+  - Ricciテンソルの混合成分から法線接続の輸送式を導く
+  - 反対方向の膨張とせん断の輸送式を導き逐次積分する
+  - 交差面における法線接続と第二基本形式の整合を確認する
+  - 非アフィンな面積変数の制約と局所存在の問題を区別する
+definitions: []
+theorems:
+  - { id: AQG13-PROP-01, name: 光的法線接続の輸送式 }
+  - { id: AQG13-PROP-02, name: 反対側光的第二基本形式の輸送式 }
+  - { id: AQG13-THM-01, name: 光的接続制約の逐次積分 }
+  - { id: AQG13-PROP-03, name: 交差面の法線接続の整合条件 }
+canonical_examples:
+  - 源のない法線接続の減衰
+  - 平坦光円錐の反対方向の膨張
+  - 非規格化法線の角での整合
+problem_patterns: [AQG13-SIGN, AQG13-NORMAL, AQG13-CORNER, AQG13-TRACE, AQG13-CURVATURE, AQG13-SHEAR, AQG13-PARAMETER, AQG13-ANGULAR, AQG13-DOUBLE]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
