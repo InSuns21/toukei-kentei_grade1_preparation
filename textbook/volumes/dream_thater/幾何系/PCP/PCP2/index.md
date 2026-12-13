@@ -14,7 +14,15 @@ $$
 
 で与えられる Hessian です。[捩率ゼロ](../../GEO/GEO13/index.md#def-geo13-torsion) により対称で、そのトレースが [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) $\Delta f=\operatorname{div}\nabla f$ です。
 
-時間や変分パラメータに依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。計量成分 $g_{ij}=g(\partial_i,\partial_j)$ の行列を $G$ とし、逆行列の成分を $g^{ij}$ とします。添字は $1,\ldots,n$ を走り、上下の反復添字を縮約します。$\nabla_i$ は $\partial_i$ 方向の共変微分です。[計量による添字の上げ下げ](../../GEO/GEO12/index.md#def-geo12-musical) により、任意の2共変テンソル $h$ に対し $h^{ij}=g^{ia}g^{jb}h_{ab}$ と書きます（$h$ の逆行列ではありません）。対称2共変テンソル $A,B$ の内積とノルムを
+時間や変分パラメータに依存しない局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ とします。計量成分 $g_{ij}=g(\partial_i,\partial_j)$ の行列を $G$ とし、逆行列の成分を $g^{ij}$ とします。
+
+添字は $1,\ldots,n$ を走り、上下の反復添字を縮約します。$\nabla_i$ は $\partial_i$ 方向の共変微分です。[計量による添字の上げ下げ](../../GEO/GEO12/index.md#def-geo12-musical) により、任意の2共変テンソル $h$ に対し
+
+$$
+h^{ij}=g^{ia}g^{jb}h_{ab}
+$$
+
+と書きます。これは $h$ の逆行列ではありません。対称2共変テンソル $A,B$ の内積とノルムを
 
 $$
 \langle A,B\rangle=g^{ia}g^{jb}A_{ij}B_{ab},\qquad
@@ -85,7 +93,16 @@ $$
 
 ## 2. 第一変分を作る
 
-一つの計量を少し変えたときの F の変化率を調べます。$s=0$ の近傍で滑らかな一径数族 $g(s),f(s)$ を取り、$s=0$ における微分を $h=\partial_sg$、$v=\partial_sf$ とします。$\partial_s$ は点と座標基底を固定したパラメータ微分です。例えば $v(x)=\partial f(s,x)/\partial s|_{s=0}$ です。一方、積分後の実数値関数 $s\mapsto\mathcal F(g(s),f(s))$ の導関数は $d/ds$ と書けます。以下の $\partial_s\mathcal F$ もこの導関数を表します。
+一つの計量を少し変えたときの F の変化率を調べます。$s=0$ の近傍で滑らかな一径数族 $g(s),f(s)$ を取ります。$s=0$ における微分を
+
+$$
+h=\left.\partial_sg\right|_{s=0},\qquad
+v=\left.\partial_sf\right|_{s=0}
+$$
+
+とします。$\partial_s$ は点と座標基底を固定したパラメータ微分です。例えば $v(x)=\partial f(s,x)/\partial s|_{s=0}$ です。
+
+一方、積分後の実数値関数 $s\mapsto\mathcal F(g(s),f(s))$ の導関数は $d/ds$ と書けます。以下の $\partial_s\mathcal F$ もこの導関数を表します。
 
 $h$ は対称2共変テンソルで、$h$ のトレースを次のように書きます。
 
@@ -456,7 +473,16 @@ $s=0$ で $h=2g$、トレースは $H=2g^{ij}g_{ij}=2n$、$v=n$。よって $H/2
 $g(s)=e^{2s\psi}g$ とし、$\psi$ は滑らかな実関数とする。$s=0$ でスカラー曲率の変分を求めよ。
 
 <!-- solution-start -->
-点を固定して $e^{2s\psi}$ を $s$ で微分すると、$s=0$ で $h=2\psi g$、$H=2n\psi$ です。[一般の計量変分におけるスカラー曲率](#prop-pcp2-scalar-variation) に代入します。第一項は $-\langle h,\operatorname{Ric}\rangle=-2\psi R$。計量両立性から $\nabla_i h^{ik}=2\nabla^k\psi$、その発散は $2\Delta\psi$。最後の項は $-\Delta H=-2n\Delta\psi$。従って
+点を固定して $e^{2s\psi}$ を $s$ で微分すると、$s=0$ で $h=2\psi g$、$H=2n\psi$ です。[一般の計量変分におけるスカラー曲率](#prop-pcp2-scalar-variation) に代入します。
+
+第一項は $-\langle h,\operatorname{Ric}\rangle=-2\psi R$ です。計量両立性から
+
+$$
+\nabla_i h^{ik}=2\nabla^k\psi,\qquad
+\nabla_k\nabla_i h^{ik}=2\Delta\psi.
+$$
+
+最後の項は $-\Delta H=-2n\Delta\psi$ です。従って
 
 $$
 \partial_sR|_0=-2\psi R-2(n-1)\Delta\psi.
@@ -570,7 +596,7 @@ f_{xx}=\frac{a\cos x(1+a\cos x)+a^2\sin^2x}{(1+a\cos x)^2}
 =\frac{a\cos x+a^2}{(1+a\cos x)^2}.
 $$
 
-標準座標では計量行列が単位行列なので [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) から接続係数は零です。従って Hessian の成分は二階偏微分そのもので、他成分は零です。$x=0$ で $f_{xx}=a/(1+a)>0$。[単調性公式](#thm-pcp2-monotonicity) の右辺は $2\int_M f_{xx}^2u\,dV_g$ で、連続性から正の近傍があるため厳密に正です。計量が固定されていても密度の変化だけで F は増加します。
+標準座標では計量行列が単位行列で、計量成分の空間微分はすべて零です。[Levi-Civita 接続の Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) により接続係数は零です。従って Hessian の成分は二階偏微分そのもので、他成分は零です。$x=0$ で $f_{xx}=a/(1+a)>0$。[単調性公式](#thm-pcp2-monotonicity) の右辺は $2\int_M f_{xx}^2u\,dV_g$ で、連続性から正の近傍があるため厳密に正です。計量が固定されていても密度の変化だけで F は増加します。
 <!-- solution-end -->
 
 <a id="ex-pcp2-c01"></a>
