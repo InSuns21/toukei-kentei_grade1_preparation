@@ -23,7 +23,21 @@ $$
 \Box=-\partial_t^2+\partial_x^2=-2\partial_u\partial_v.
 $$
 
-[二階主シンボル](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-principal-symbol)は、最高階の偏微分を共変ベクトル $\xi=\xi_u du+\xi_v dv$ の対応成分で置き換えたものなので、$\Box$ については $-2\xi_u\xi_v$ です。HPDE5の通常の波動作用素 $-\Box$ とは全体の符号が逆ですが、零点は同じです。[特性共変ベクトルと特性超曲面](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-characteristic)によれば、面の法共変ベクトルを主シンボルに代入した値が零になる面が特性面です。$u=0$ の法は $du$、$v=0$ の法は $dv$ なので両者とも特性面です。空間的初期面での[非特性性](../../../解析系/HPDE/HPDE6/index.md#prop-hpde6-noncharacteristic)と異なり、例えば $u=0$ では方程式を $\partial_u^2$ について解くことができません。
+[二階主シンボル](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-principal-symbol)は、最高階の偏微分を共変ベクトル $\xi=\xi_u du+\xi_v dv$ の対応成分で置き換えたものです。従って
+
+$$
+\sigma_2(\Box)(\xi)=-2\xi_u\xi_v.
+$$
+
+HPDE5の通常の波動作用素 $-\Box$ とは全体の符号が逆ですが、零点は同じです。[特性共変ベクトルと特性超曲面](../../../解析系/HPDE/HPDE5/index.md#def-hpde5-characteristic)によれば、面の非零な法共変ベクトルを主シンボルに代入した値が零になる面が、スカラー作用素の場合の特性面です。
+
+面 $u=0$ の法は $du$、面 $v=0$ の法は $dv$ です。それぞれ成分 $(1,0),(0,1)$ を代入すると
+
+$$
+\sigma_2(\Box)(du)=\sigma_2(\Box)(dv)=0.
+$$
+
+従って両者とも特性面です。空間的初期面での[非特性性](../../../解析系/HPDE/HPDE6/index.md#prop-hpde6-noncharacteristic)と異なり、例えば $u=0$ では方程式を $\partial_u^2$ について解くことができません。
 
 $\partial_u\partial_v w=0$ の解には $w(u,v)=a(u)+b(v)$ があり、$u=0$ 上の値だけでは $a(u)-a(0)$ が分かりません。横断するもう一枚の面にも値を与えればこの自由度を固定できます。二つの特性面に値を指定して内部の解を求める問題を、ここではGoursat問題として扱います。
 
@@ -81,7 +95,16 @@ $$
 =\int_0^v(\partial_t w(u,t)-\partial_t w(0,t))\,dt
 $$
 
-となり、さらに積分すると $w(u,v)-w(u,0)-w(0,v)+w(0,0)$ です。そこで方程式を積分方程式に変えます。未知関数を右辺にも含むため、繰り返し積分して収束を示すのが自然です。以下では $w_u=\partial_u w$、$w_v=\partial_v w$、$w_{uv}=\partial_v\partial_u w=\partial_u\partial_v w$ と略記し、滑らかさにより混合偏微分の順序を交換します。積分変数 $s,t$ はそれぞれ $u,v$ に対応し、ここでの $t$ はMinkowski時刻ではありません。$p'(u)=dp/du$、$q'(v)=dq/dv$ は一変数の通常の微分です。
+となり、さらに積分すると $w(u,v)-w(u,0)-w(0,v)+w(0,0)$ です。そこで方程式を積分方程式に変えます。未知関数を右辺にも含むため、繰り返し積分して収束を示すのが自然です。以下では偏微分を
+
+$$
+w_u=\partial_u w,\qquad w_v=\partial_v w,\qquad
+w_{uv}=\partial_v\partial_u w=\partial_u\partial_v w
+$$
+
+と略記し、滑らかさにより混合偏微分の順序を交換します。積分変数 $s,t$ はそれぞれ $u,v$ に対応し、ここでの $t$ はMinkowski時刻ではありません。
+
+$p'(u)=dp/du$、$q'(v)=dq/dv$ は一変数の通常の微分です。
 
 <a id="thm-aqg14-goursat"></a>
 
@@ -192,7 +215,19 @@ $\lambda$ は実数で符号を問いません。例えば質量 $m$ の平坦�
 
 ## 3. 面上の横断微分を回復する
 
-空間的なCauchy面なら値と法線微分を初期値として与えます。光的面では横断微分が輸送されるため、値とは独立に任意指定できません。$u=0$ を例に、面から出る微分を $z_j(v)=\partial_u^j w(0,v)$ と書きます。$z_0=q$、交差点では $z_j(0)=p^{(j)}(0)$ です。後者は辺 $v=0$ で $w(u,0)=p(u)$ を $u$ について $j$ 回微分した値です。$z_j'(v)=dz_j/dv$ は $u=0$ を固定した面に沿う微分、$p^{(j)}$ は $u$ に関する $j$ 階の通常の微分です。
+空間的なCauchy面なら値と法線微分を初期値として与えます。光的面では横断微分が輸送されるため、値とは独立に任意指定できません。$u=0$ を例に、面から出る微分を
+
+$$
+z_j(v)=\partial_u^j w(0,v),\qquad j=0,1,2,\ldots
+$$
+
+と書きます。辺データから $z_0=q$ です。交差点では辺 $v=0$ の式 $w(u,0)=p(u)$ を $u$ について $j$ 回微分し、
+
+$$
+z_j(0)=p^{(j)}(0)
+$$
+
+を得ます。$p^{(j)}$ は $u$ に関する $j$ 階の通常の微分です。一方、$z_j'(v)=dz_j/dv$ は $u=0$ を固定した面に沿う微分です。
 
 <a id="prop-aqg14-jet"></a>
 
@@ -345,7 +380,30 @@ $$
 \theta_\ell=-\frac{\sqrt2}{r}
 $$
 
-を得ます。角計量を $q=r^2\gamma$ と書くと、$k(q)=2r\,k(r)\gamma$ です。[光的第二基本形式と法線接続の輸送式](../AQG13/index.md#prop-aqg13-normal-transport)で用いた定義から $\chi_k=k(q)/2=(k(r)/r)q$ となり、二次元の跡は $\theta_k=2k(r)/r$、跡零部分 $\chi_k-\theta_k q/2$ は零です。$\ell$ 方向も同様に $\chi_\ell=(\ell(r)/r)q$ です。平坦なCartesian空間で球面の外向き単位法線を $n$ とすれば $k=(\partial_t+n)/\sqrt2$ であり、角方向の接ベクトル $X$ に対して $\nabla_X k=X/(\sqrt2 r)$ は角方向に接します。従って $\omega(X)=-g(\nabla_X k,\ell)=0$ で、法線接続も零です。
+を得ます。角計量を $q=r^2\gamma$ と書きます。[光的第二基本形式と法線接続の輸送式](../AQG13/index.md#prop-aqg13-normal-transport)で用いた定義から
+
+$$
+k(q)=2r\,k(r)\gamma,\qquad
+\chi_k=\frac12 k(q)=\frac{k(r)}r q.
+$$
+
+角計量は二次元なので、跡と跡零部分は
+
+$$
+\theta_k=\frac{2k(r)}r,\qquad
+\sigma_k=\chi_k-\frac{\theta_k}2 q=0
+$$
+
+です。$\ell$ 方向も $\chi_\ell=(\ell(r)/r)q$ となり、せん断は零です。
+
+平坦なCartesian空間の位置ベクトルを $x$、球面の外向き単位法線を $n=x/r$ とします。角方向の接ベクトル $X$ に対して $X(r)=0$ なので、$\nabla_X n=X/r$ です。従って
+
+$$
+k=\frac{\partial_t+n}{\sqrt2},\qquad
+\nabla_X k=\frac{X}{\sqrt2 r}
+$$
+
+となり、これは角方向に接するベクトルです。従って $\omega(X)=-g(\nabla_X k,\ell)=0$ で、法線接続も零です。
 
 計量は平坦時空の座標変換なので真空であり、制約も満たします。例えば $0\le u,v\le R/2$ では
 
@@ -474,7 +532,7 @@ $$
 平坦計量 $-2du\,dv+r^2\gamma$ を考える。$\gamma$ は単位二球面計量、$r=R+(v-u)/\sqrt2$、$R>0$ とする。$0\le u\le U,0\le v\le V$ で $r>0$ となる条件と、$v=0$ の膨張の発散位置を求めよ。
 
 <!-- solution-start -->
-$U,V\ge0$ とします。$r$ は $u$ で減り $v$ で増えるので最小値は $(u,v)=(U,0)$ での $R-U/\sqrt2$ です。従って正値条件は $U<\sqrt2 R$ です。$v=0$ で角計量は $(R-u/\sqrt2)^2\gamma$。その $u$ 微分は $-\sqrt2 r\gamma$ です。[光的第二基本形式の定義](../AQG13/index.md#prop-aqg13-normal-transport)により $\ell=\partial_u$ に対して $\chi_\ell=\partial_u q/2=-r\gamma/\sqrt2$ です。逆計量の成分を掛けて跡を取ると $\gamma^{AB}\gamma_{AB}=2$（角添字 $A,B=1,2$ を縮約）なので
+$U,V\ge0$ とします。$r$ は $u$ で減り $v$ で増えるので最小値は $(u,v)=(U,0)$ での $R-U/\sqrt2$ です。従って正値条件は $U<\sqrt2 R$ です。$v=0$ で角計量は $(R-u/\sqrt2)^2\gamma$。その $u$ 微分は $-\sqrt2 r\gamma$ です。[光的第二基本形式の定義](../AQG13/index.md#prop-aqg13-normal-transport)により $\ell=\partial_u$ に対して $\chi_\ell=\partial_u q/2=-r\gamma/\sqrt2$ です。角添字 $A,B=1,2$ について逆計量の成分を掛け、跡を取ります。$\gamma^{AB}\gamma_{AB}=2$ なので
 
 $$
 \theta_u=-\sqrt2/(R-u/\sqrt2).
