@@ -118,9 +118,9 @@ $$
 >
 > 4次元多様体 $N$ に一般位置の境界付き浸入円板 $D_j$ と双対 capped surface $T_j^c$ があるとする。全 cap $C_\ell$ について
 >
-$
+$$
 \lambda(C_\ell,C_m)=0,\qquad \mu(C_\ell)=0
-$
+$$
 >
 > とする。根を境界 collar に置き、そのほかには円板と cap の境界近傍しか collar に入らないとする。
 >
