@@ -15,6 +15,8 @@ definitions:
   - { id: TOP4D14-DEF-02, name: "双対 capped surface" }
 theorems:
   - { id: TOP4D14-PROP-01, name: "collar の押し出し" }
+  - { id: TOP4D14-LEM-01, name: "双対を保つ grope への還元" }
+  - { id: TOP4D14-LEM-02, name: "双対を保つ tower への還元" }
 canonical_examples: [Clifford torus の二つの法円板, collar の強変形収縮, 4曲面段の塔の入力高さ]
 problem_patterns: [TOP4D14-A1, TOP4D14-A2, TOP4D14-A3, TOP4D14-A4, TOP4D14-B1, TOP4D14-B2, TOP4D14-B3, TOP4D14-C1]
 past_exam_alignment: []
