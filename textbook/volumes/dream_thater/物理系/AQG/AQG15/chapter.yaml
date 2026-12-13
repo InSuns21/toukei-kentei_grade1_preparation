@@ -1,0 +1,23 @@
+id: AQG15
+title: "特性問題の評価と適用限界"
+volume: foundations
+status: supplementary
+prerequisites: [AQG14]
+official_scope: []
+learning_objectives:
+  - 二重光的波動模型で二方向の非負の流束を計算する
+  - 周期的部分積分から流束恒等式と事前評価を導出する
+  - Lukの局所存在領域とRendallの局所存在領域を比較する
+  - 光線の集束と計量の退化が評価を制限する理由を説明する
+definitions:
+  - { id: AQG15-DEF-01, name: 模型の二重光的エネルギー流束 }
+theorems:
+  - { id: AQG15-THM-01, name: 模型の光的流束恒等式 }
+  - { id: AQG15-THM-02, name: 模型の光的流束の事前評価 }
+  - { id: AQG15-THM-03, name: Lukの特性初期値局所存在領域 }
+canonical_examples: [周期角方向を持つスカラー波動, 源付き多項式解, 平坦球面の集束]
+problem_patterns: [AQG15-FLUX, AQG15-ANGULAR, AQG15-SOURCE, AQG15-FOCUS, AQG15-BOUND, AQG15-UNIQUENESS, AQG15-RADIUS, AQG15-REGION, AQG15-COEFFICIENT]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
