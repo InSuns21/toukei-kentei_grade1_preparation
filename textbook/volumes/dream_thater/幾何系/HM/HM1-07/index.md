@@ -46,7 +46,15 @@ $$
 
 ## 2. 作用はどの交点からどの交点へ向かうかを制約する
 
-横断曲線 $\gamma:[0,1]\to X$ は $\gamma(0)\in L_0,\gamma(1)\in L_1$ を満たす滑らかな道である。その道が長手変数 $s$ とともに変化したものを $u(s,t)$ と書く。ここで $s\in\mathbb R,\ t\in[0,1]$。$u_s=du(\partial_s)$ は $t$ を固定した偏微分、$u_t=du(\partial_t)$ は $s$ を固定した偏微分であり、どちらも $T_{u(s,t)}X$ のベクトルである。$J(u)$ はその点での $J$ の作用を表す。[Lagrange境界条件付きstrip](../../FLOER/FLOER1-01/index.md#def-floer1-01-strip)の方程式を無限帯に課す。
+横断曲線 $\gamma:[0,1]\to X$ は $\gamma(0)\in L_0,\gamma(1)\in L_1$ を満たす滑らかな道である。その道が長手変数 $s$ とともに変化したものを $u(s,t)$ と書く。ここで $s\in\mathbb R,\ t\in[0,1]$。
+
+写像の偏微分を次のように略記する。
+
+$$
+u_s=du(\partial_s),\qquad u_t=du(\partial_t).
+$$
+
+前者は $t$ を固定し、後者は $s$ を固定した微分であり、どちらも $T_{u(s,t)}X$ のベクトルである。$J(u)$ はその点での $J$ の作用を表す。[Lagrange境界条件付きstrip](../../FLOER/FLOER1-01/index.md#def-floer1-01-strip)の方程式を無限帯に課す。
 
 $$
 u_s+J(u)u_t=0,\qquad
@@ -55,14 +63,24 @@ $$
 
 両端 $s\to\pm\infty$ では交点 $p_\pm$ へ値が一様に収束し、$u_t\to0$ も一様であるとする（[収束端](../../FLOER/FLOER1-02/index.md#def-floer1-02-ends)）。$s$ の増加向きに $p_-$ から $p_+$ へ向かう。作用は道を入力として実数を返す汎関数で、完全な場合には原始関数の端差と線積分で作れた。
 
-[完全Lagrange境界と作用汎関数](../../FLOER/FLOER1-02/index.md#def-floer1-02-exact-action)を使うには、$d\lambda=\omega$ となる1形式 $\lambda$ と、包含写像 $\iota_j$ に対して $\iota_j^*\lambda=df_j$ となる滑らかな関数 $f_j:L_j\to\mathbb R$ が必要である。$\iota_j^*$ は1形式の引き戻し、$d$ は外微分である。道に沿う線積分は $\int_\gamma\lambda=\int_0^1\lambda_{\gamma(t)}(\dot\gamma(t))dt$ と略記し、$\dot\gamma=d\gamma/dt$ は道の速度である。そのとき
+[完全Lagrange境界と作用汎関数](../../FLOER/FLOER1-02/index.md#def-floer1-02-exact-action)を使うには、$d\lambda=\omega$ となる1形式 $\lambda$ と、包含写像 $\iota_j$ に対して $\iota_j^*\lambda=df_j$ となる滑らかな関数 $f_j:L_j\to\mathbb R$ が必要である。
+
+$\iota_j^*$ は1形式の引き戻し、$d$ は外微分である。道の速度を $\dot\gamma=d\gamma/dt$ と書き、道に沿う線積分を次のように略記する。
+
+$$
+\int_\gamma\lambda=\int_0^1\lambda_{\gamma(t)}(\dot\gamma(t))dt.
+$$
+
+そのとき
 
 $$
 \mathcal A(\gamma)=-\int_\gamma\lambda+
  f_1(\gamma(1))-f_0(\gamma(0)).
 $$
 
-定数道 $p$ の作用は $f_1(p)-f_0(p)$ である。$\gamma_s(t)=u(s,t)$ と置くと、$\dot\gamma_s(t)=u_t(s,t)$ は固定した $s$ における速度、$d\mathcal A(\gamma_s)/ds$ は道全体を動かした作用の通常の導関数である。[作用の第一変分](../../FLOER/FLOER1-02/index.md#prop-floer1-02-variation)に $\xi=u_s$、$\dot\gamma=u_t$ を代入する。$Ju_t=-u_s$ だから
+定数道 $p$ の作用は $f_1(p)-f_0(p)$ である。$\gamma_s(t)=u(s,t)$ と置くと、$\dot\gamma_s(t)=u_t(s,t)$ は固定した $s$ における速度、$d\mathcal A(\gamma_s)/ds$ は道全体を動かした作用の通常の導関数である。
+
+[作用の第一変分](../../FLOER/FLOER1-02/index.md#prop-floer1-02-variation)に $\xi=u_s$、$\dot\gamma=u_t$ を代入する。$Ju_t=-u_s$ だから
 
 $$
 \frac{d}{ds}\mathcal A(u(s,\cdot))
@@ -81,7 +99,21 @@ $$
 
 ### グラフで作用を計算する
 
-平面 $(x,y)$ で $\omega=dx\wedge dy$、$\lambda=-y\,dx$、$J=i$ とする。$d\lambda=-dy\wedge dx=dx\wedge dy$ であり、$J(a,b)=(-b,a)$ から $g$ は標準内積となる。$F(x)=x^3/3-x$ を取り、$F'(x)=dF/dx=x^2-1$ と書く。$L_0$ は実軸、$L_1$ は $y=F'(x)$ のグラフとする。両者は滑らかな埋め込み一次元部分多様体であり、各点で交代形式の制限が零なのでLagrangeである。交点は $p=(-1,0)$、$q=(1,0)$。グラフを $x\mapsto(x,F'(x))$ とパラメータ化し、$x$ で微分すると接方向は $(1,2x)$ になる。第1節の接空間の判定法で、実軸の方向と並べた行列は
+平面 $(x,y)$ で $\omega=dx\wedge dy$、$\lambda=-y\,dx$、$J=i$ とする。外微分は
+
+$$
+d\lambda=-dy\wedge dx=dx\wedge dy.
+$$
+
+また $J(a,b)=(-b,a)$ から $g$ は標準内積となる。次に関数とその導関数を取る。
+
+$$
+F(x)=x^3/3-x,\qquad F'(x)=\frac{dF}{dx}=x^2-1.
+$$
+
+$L_0$ は実軸、$L_1$ は $y=F'(x)$ のグラフとする。両者は滑らかな埋め込み一次元部分多様体であり、各点で交代形式の制限が零なのでLagrangeである。交点は $p=(-1,0)$、$q=(1,0)$。
+
+グラフを $x\mapsto(x,F'(x))$ とパラメータ化し、$x$ で微分すると接方向は $(1,2x)$ になる。第1節の接空間の判定法で、実軸の方向と並べた行列は
 
 $$
 \begin{pmatrix}1&1\\0&2x\end{pmatrix},
@@ -118,7 +150,20 @@ $$
 
 で測れる。変形をつなげれば面積は加わるが、同じ道に戻る変形で面積が零とは限らない。したがって道だけから一価の実数値が決まるとは限らず、変形の相対類や面積を保持する必要がある。
 
-例えば平面で $L_0$ を単位円、$L_1$ を $x=2$ の直線として、$V(r,t)=(1-t)e^{2\pi ir}+2t$ とする。両者は一次元でLagrange、交わりがないので横断条件に反する点もない。$r=0,1$ で道は一致するが、下辺は単位円を一周する。矩形の向きを $dr\wedge dt$ とする。[一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes) により面積は $\lambda=-y\,dx$ の境界積分に等しい。下辺では $\phi=2\pi r$ を用いて $x=\cos\phi,\ y=\sin\phi$ と書く。下辺は $r$ 増加向きなので $dx=-\sin\phi\,d\phi$、引き戻しは $\sin^2\phi\,d\phi$ である。上辺は定数、左右辺は逆向きで一致する。よって
+例えば平面で $L_0$ を単位円、$L_1$ を $x=2$ の直線として、次の変形を取る。
+
+$$
+V(r,t)=(1-t)e^{2\pi ir}+2t.
+$$
+
+両者は一次元でLagrange、交わりがないので横断条件に反する点もない。$r=0,1$ で道は一致するが、下辺は単位円を一周する。
+
+矩形の向きを $dr\wedge dt$ とする。[一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes) により面積は $\lambda=-y\,dx$ の境界積分に等しい。下辺では $\phi=2\pi r$ を用いて $x=\cos\phi,\ y=\sin\phi$ と書く。下辺は $r$ 増加向きなので引き戻しは
+
+$$
+-y\,dx=-\sin\phi(-\sin\phi\,d\phi)=\sin^2\phi\,d\phi.
+$$
+上辺は定数、左右辺は逆向きで一致する。よって
 
 $$
 \int V^*\omega
@@ -167,7 +212,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hm1-07-line-grading -->
-**定義の確認**。実軸と角度 $\pi/3$ の直線には定数関数 $0,\pi/3$ を選べる。単位複素枠は平面の標準枠で、角度 $0,\pi/3$ の直線はそれぞれ $a\mapsto a$ と $a\mapsto ae^{i\pi/3}$（$a\in\mathbb R$）の滑らかな埋め込みである。微分は $1,e^{i\pi/3}$、従って各接直線は指定角の実直線となり、一次元なので $\omega$ の制限は零である。角度関数は定数なので連続である。交点は原点で、角度差は $\pi$ の整数倍でないので横断的である。次数は
+**定義の確認**。実軸と角度 $\pi/3$ の直線には定数関数 $0,\pi/3$ を選べる。単位複素枠は平面の標準枠で、角度 $0,\pi/3$ の直線はそれぞれ次の滑らかな埋め込みである（$a\in\mathbb R$）。
+
+$$
+a\mapsto a,\qquad a\mapsto ae^{i\pi/3}.
+$$
+
+微分は $1,e^{i\pi/3}$、従って各接直線は指定角の実直線となり、一次元なので $\omega$ の制限は零である。角度関数は定数なので連続である。交点は原点で、角度差は $\pi$ の整数倍でないので横断的である。次数は
 
 $$
 |p|=-\lfloor 1/3\rfloor=0.
@@ -203,7 +254,14 @@ $$
 
 $\theta_j(s)=\theta_{L_j}(u(s,j))$、$\alpha(s)=(\theta_1(s)-\theta_0(s))/\pi$ と置く。曲線が滑らかなら実角度gradingは局所的には滑らかな角度と定数整数倍の $\pi$ の和だから滑らかである。両端では実角度の連続性により $\alpha(s)\to\alpha_\pm$ となる。両端の接直線が横断的であることから $\alpha_\pm\notin\mathbb Z$ である。
 
-以下のプライムは $s$ による通常の微分である。例えば $\theta_j'(s)=d(\theta_{L_j}(u(s,j)))/ds$ で、連鎖律により $d\theta_{L_j}$ を境界速度 $u_s(s,j)$ に作用させた値である。まず整数を横切る時刻が有限個ですべて正則、つまり $\alpha'(s_0)\ne0$ の場合を考える。共通方向 $v$ を各境界直線に $v_j(s)=e^{i(\theta_j(s)-\theta_j(s_0))}v$ と延長すると
+以下のプライムは $s$ による通常の微分である。連鎖律により、境界速度に角度関数の微分を作用させた値となる。
+
+$$
+\theta_j'(s)=\frac{d}{ds}\theta_{L_j}(u(s,j))
+=d\theta_{L_j}|_{u(s,j)}(u_s(s,j)).
+$$
+
+まず整数を横切る時刻が有限個ですべて正則、つまり $\alpha'(s_0)\ne0$ の場合を考える。共通方向 $v$ を各境界直線に $v_j(s)=e^{i(\theta_j(s)-\theta_j(s_0))}v$ と延長すると
 
 $$
 v_j'(s_0)=i\theta_j'(s_0)v.
