@@ -4,17 +4,17 @@
 
 前講の [F汎関数](../PCP2/index.md#def-pcp2-f-functional) は曲率と密度の勾配の二乗を積分する量でした。しかし球面が縮むと曲率は半径の二乗の逆数に比例して大きくなり、F 自体の値は尺度に依存します。時間と長さの二乗を対応させ、縮小する解を一定の尺度で比較できる量を作りましょう。
 
-$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。計量 $g$ に対して $dV_g$ を体積要素、$R$ をスカラー曲率とします。
+$M$ は向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）とします。閉とはコンパクトかつ境界がないことです。[Riemann 計量](../../GEO/GEO12/index.md#def-geo12-riemannian-metric) $g$ に対し、$dV_g$ は [体積形式](../../GEO/GEO12/index.md#def-geo12-volume) による体積要素、$\operatorname{Ric}$ と $R$ は [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。
 
-Laplace–Beltrami 作用素は $\Delta=\operatorname{div}_g\nabla$ とし、Euclid 空間で $\sum_i\partial_i^2$ となる符号を採用します。
+$\nabla f$ は [計量勾配](../../GEO/GEO12/index.md#def-geo12-gradient) です。[Laplace–Beltrami 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) は $\Delta f=\operatorname{div}_g(\nabla f)$ とし、Euclid 空間で $\sum_i\partial_i^2 f$ となる符号を採用します。$\partial_i=\partial/\partial x^i$ は局所座標の偏微分です。上下に反復する添字は $1,\ldots,n$ について和を取ります。
 
-$\nabla^2 f$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による関数 $f$ の Hessian です。座標成分は
+$\nabla^2 f$ は [Levi-Civita 接続](../../GEO/GEO13/index.md#def-geo13-levi-civita) による関数 $f$ の Hessian です。これは $df$ の [共変微分](../../GEO/GEO13/index.md#def-geo13-tensor-covariant-derivative) で、$\Gamma^k_{ij}$ は接続係数、$g^{ij}$ は計量行列 $(g_{ij})$ の逆行列成分です。座標成分は
 
 $$
 f_{ij}=\partial_i\partial_j f-\Gamma^k_{ij}\partial_k f
 $$
 
-です。内積・ノルムは現在の計量を用います。正規直交基底では2共変テンソルのノルムの二乗は成分の二乗和です。
+です。内積・ノルムは現在の計量を用います。例えば $\Delta f=g^{ij}f_{ij}$ です。2共変テンソル $D$ のトレースは $\operatorname{tr}_g D=g^{ij}D_{ij}$、ノルムの二乗は $|D|^2=g^{ia}g^{jb}D_{ij}D_{ab}$ です。正規直交基底では $g_{ij}=g^{ij}=\delta_{ij}$（$i=j$ なら1、他は0）なので、ノルムの二乗は $\sum_{i,j}D_{ij}^2$ です。
 
 正の時間尺度 $\tau$ と滑らかな実関数 $f$ を使い、[Perelmanの対数密度](../PCP1/index.md#def-pcp1-log-density) の表示に従って
 
@@ -47,7 +47,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp3-w-entropy -->
-**定義の確認**：標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$ に標準向きと計量を入れます。[共役熱方程式の定義例](../PCP1/index.md#def-pcp1-conjugate-heat) と同じ閉多様体で、計量は正定値、接続係数は零、体積 $V=(2\pi)^n$、曲率 $R=0$ です。
+**定義の確認**：標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^n$ に標準向きと計量を入れます。[共役熱方程式の定義例](../PCP1/index.md#def-pcp1-conjugate-heat) と同じ閉多様体で、局所 Euclid 座標で $g_{ij}=\delta_{ij}$ なので非零接ベクトル $v$ に対し $g(v,v)=\sum_i(v^i)^2>0$ です。座標間の平行移動で計量は整合します。[接続係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) で計量微分が零なので接続係数も零となり、[曲率の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) から曲率は零です。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) では体積密度が1となるので、基本領域の体積は $V=(2\pi)^n$ です。
 
 任意の $\tau>0$ に対して空間定数
 
@@ -75,9 +75,11 @@ $$
 
 ## 2. 時間発展と重み付き微分
 
-滑らかな非正規化 Ricci フロー $g(t)$ を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。
+滑らかな [非正規化 Ricci フロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) $g(t)$（$\partial_t g=-2\operatorname{Ric}$）を開時間区間 $I\subset(-\infty,T)$ 上で考えます。$T$ は固定実数で、$\tau=T-t>0$、$\tau'=-1$ です。$T$ で計量が存在する必要はありません。
 
-正値の滑らかな実関数 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
+プライムは時間だけの関数の全微分 $d/dt$ を表し、$\tau'=d\tau/dt=-1$ です。空間にも依存する関数では $f_t=\partial_t f$、$u_t=\partial_t u$ と書き、空間点を固定して微分します。一方、積分後の $\mathcal W(t)=\mathcal W(g(t),f(t),\tau(t))$ のプライムは全体の時間微分です。空間微分 $\nabla,\Delta$ では時間を固定し、その時刻の計量を用います。
+
+正値の滑らかな実関数 $u$ が [共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) $\partial_t u=-\Delta u+Ru$ を満たし、ある時刻に総量1とします。[積分恒等式と質量保存](../PCP1/index.md#thm-pcp1-duality) から全区間で総量1です（開区間の場合は任意のコンパクトな部分区間に適用します）。
 
 [対数密度の発展式](../PCP1/index.md#thm-pcp1-log-evolution) により
 
@@ -85,7 +87,21 @@ $$
 f_t=-\Delta f+|\nabla f|^2-R+\frac n{2\tau}.
 $$
 
-実際、$u_t/u=n/(2\tau)-f_t$、$\Delta u/u=-\Delta f+|\nabla f|^2$ なので $u_t/u=-\Delta u/u+R$ を解けばこの式です。
+実際、$u>0$ により対数微分ができ、
+
+$$
+\partial_t\log u=-\frac n2\frac{\tau'}{\tau}-f_t
+=\frac n{2\tau}-f_t.
+$$
+
+空間では $\tau$ が定数なので $\nabla u=-u\nabla f$ です。発散の積の微分から
+
+$$
+\Delta u=-\langle\nabla u,\nabla f\rangle-u\Delta f
+=u(|\nabla f|^2-\Delta f).
+$$
+
+共役熱方程式を $u$ で割って代入し、$f_t$ について解くと上式になります。
 
 任意の滑らかな時間依存関数 $w$ に対して $Lw=\partial_t w-\Delta w$ と略記すると、[積分恒等式](../PCP1/index.md#thm-pcp1-duality) は
 
@@ -110,7 +126,7 @@ $$
 
 ## 3. Bochner の計算と二階微分の発展
 
-W の積分内の勾配の二乗を時間微分すると三階微分が出ます。これを Hessian の二乗へ変えるには、空間微分の順を交換する必要があります。まず固定時刻の一点で正規直交基底を取り、繰り返す添字は $1,\ldots,n$ について和を取るとします。$f_j=\nabla_j f$、$f_{ij}=\nabla_i f_j$ とします。
+W の積分内の勾配の二乗を時間微分すると三階微分が出ます。これを Hessian の二乗へ変えるには、空間微分の順を交換する必要があります。まず固定時刻の一点で正規直交基底を取り、共変微分の成分をその基底で評価します（二階共変微分には第一微分の方向添字への接続も含めます）。この基底で繰り返す添字は $1,\ldots,n$ について和を取るとします。$f_j=\nabla_j f$、$f_{ij}=\nabla_i f_j$ とします。
 
 [共変テンソルの曲率交換公式](../../RFL/RFL3/index.md#prop-rfl3-covariant-commutator) を1形式 $df$ に適用します。Hessian の対称性、同講の曲率作用素を $\mathcal R$ と書いたときの成分 $P_{ijba}=g(\mathcal R(e_i,e_j)e_a,e_b)$ を用いると
 
@@ -123,7 +139,16 @@ $$
 \end{aligned}
 $$
 
-最後は $\sum_i P_{ijbi}=-\operatorname{Ric}_{jb}$ という縮約です。計量両立性によってノルムを微分すると、$\nabla_i|\nabla f|^2=2f_j f_{ij}$ であり、さらに縮約した微分は
+最後は [Ricci 曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) と [曲率の対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) によります。
+
+$$
+\sum_i P_{ijbi}
+=\sum_i g(\mathcal R(e_i,e_j)e_i,e_b)
+=-\sum_i g(\mathcal R(e_i,e_j)e_b,e_i)
+=-\operatorname{Ric}_{jb}.
+$$
+
+添字付きの $P_{ijbi}$ は曲率成分であり、後で導入する添字なしの補助関数 $P$ とは区別します。計量両立性によってノルムを微分すると、$\nabla_i|\nabla f|^2=2f_j f_{ij}$ であり、さらに縮約した微分は
 
 $$
 \begin{aligned}
@@ -136,7 +161,7 @@ $$
 
 これがここで必要な Bochner の公式です。Ricci 項の符号は正です。
 
-次に時間微分は固定座標で行います。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) から $\partial_t g^{ij}=2\operatorname{Ric}^{ij}$。従って
+次に時間微分は固定座標で行います。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) から $\partial_t g^{ij}=2\operatorname{Ric}^{ij}$。固定座標で $|\nabla f|^2=g^{ij}\partial_i f\,\partial_j f$ と書き、積の微分と滑らかさによる $\partial_t\partial_i f=\partial_i f_t$ を用いると
 
 $$
 \partial_t|\nabla f|^2
@@ -159,7 +184,13 @@ B^k_{ij}=-g^{ka}(\nabla_i\operatorname{Ric}_{ja}
 +\nabla_j\operatorname{Ric}_{ia}-\nabla_a\operatorname{Ric}_{ij}).
 $$
 
-[Ricci フローで用いる Bianchi 恒等式の縮約](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) により $2\nabla^i\operatorname{Ric}_{ia}=\nabla_aR$ なので $g^{ij}B^k_{ij}=0$。よって
+[Ricci フローで用いる Bianchi 恒等式の縮約](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) により $2\nabla^i\operatorname{Ric}_{ia}=\nabla_aR$ です。計量両立性で縮約すると
+
+$$
+g^{ij}B^k_{ij}=-g^{ka}(2\nabla^i\operatorname{Ric}_{ia}-\nabla_a R)=0.
+$$
+
+$\Delta f=g^{ij}f_{ij}$ に積の微分を適用すると
 
 $$
 \begin{aligned}
@@ -194,7 +225,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（Wの補助関数の発展式）**
 >
-> 向きを定めた滑らかな閉 $n$ 次元多様体上の滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ を考える。時間区間は $t<T$ とする。
+> 向きを定めた滑らかな閉 $n$ 次元多様体（$n\ge2$）上の滑らかな非正規化 Ricci フロー $g(t)$ と正の滑らかな共役熱方程式の解 $u$ を考える。時間区間は開区間 $I\subset(-\infty,T)$ とし、$T$ は固定実数とする。
 >
 > $\tau=T-t$ とし、次の式で $f$ を定める。
 
@@ -275,7 +306,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第3節の重み付き部分積分によって、[PerelmanのWエントロピー](#def-pcp3-w-entropy) を
+第2節の重み付き部分積分（$w=f$）によって、[PerelmanのWエントロピー](#def-pcp3-w-entropy) を
 
 $$
 \mathcal W=\int_M(\tau P+f-n)dm
@@ -348,7 +379,9 @@ $F_*=\int_M\operatorname{tr}_g A\,dm$ を使えば第4節と一致します。F 
 
 単位球面の体積を $\omega_n$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により、$b(t)=b_0-2(n-1)t>0$、$g(t)=b(t)g_{\rm unit}$ はフローです。
 
-[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) と同じく $R=n(n-1)/b$、$V=\omega_n b^{n/2}$、$u=1/V$ なら $u_t=Ru=-\Delta u+Ru$ で総量1です。
+[PCP1の質量保存と球面の計算](../PCP1/index.md#thm-pcp1-duality) で扱った球面です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $R=n(n-1)/b$、体積は $V=\omega_n b^{n/2}$ です。$u=1/V$ は空間定数なので $\Delta u=0$。$u_t/u=-V'/V=-nb'/(2b)=R$ となり、共役熱方程式と総量1を満たします。
 
 $f=\log V-(n/2)\log(4\pi\tau)$ は空間定数。$b'=-2(n-1)$、$\tau'=-1$ を使うと
 
@@ -403,7 +436,7 @@ $$
 
 - Level: A
 
-$u=(4\pi\tau)^{-n/2}e^{-f}$、$\tau=T-t$ とする。$u$ が共役熱方程式を満たすとき $Lf$ を求めよ。
+$u=(4\pi\tau)^{-n/2}e^{-f}$、$\tau=T-t>0$ とする。$u$ が共役熱方程式を満たすとき $Lf$ を求めよ。
 
 <!-- solution-start -->
 $\partial_t\log u=-(n/2)\tau'/\tau-f_t=n/(2\tau)-f_t$。空間微分では $\nabla u=-u\nabla f$ なので $\Delta u=-\langle\nabla u,\nabla f\rangle-u\Delta f=u(|\nabla f|^2-\Delta f)$。[共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) に代入すると $n/(2\tau)-f_t=\Delta f-|\nabla f|^2+R$。移項しさらに $\Delta f$ を引けば $Lf=-2\Delta f+|\nabla f|^2-R+n/(2\tau)=-P+n/(2\tau)$。
@@ -459,9 +492,16 @@ $$
 滑らかな閉 Riemann 多様体で $(g,f,\tau)$ が規格化されている。$a>0$ に対して $(ag,f,a\tau)$ の規格化と W の値を調べよ。
 
 <!-- solution-start -->
-局所計量行列の行列式は $a^n$ 倍となるので体積要素は $a^{n/2}$ 倍です。密度の前係数は $a^{-n/2}$ 倍なので $dm$ は不変、総量1です。
+[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) では局所計量行列 $G=(g_{ij})$ に対して体積密度が $\sqrt{\det G}$ です。$ag$ の行列は $aG$ で、各列から $a$ をくくると $\det(aG)=a^n\det G$。$a>0$ なので
 
-空間定数倍では Christoffel 係数の式の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続と2共変 Ricci は不変です。
+$$
+dV_{ag}=a^{n/2}dV_g,\qquad
+(4\pi a\tau)^{-n/2}e^{-f}=a^{-n/2}u.
+$$
+
+従って重み付き測度 $dm$ は不変、総量1です。
+
+空間定数倍では [Christoffel 係数公式](../../GEO/GEO13/index.md#prop-geo13-levi-civita-christoffel) の逆計量の $a^{-1}$ と計量微分の $a$ が相殺し、接続は不変です。[曲率作用素の座標表示](../../GEO/GEO16/index.md#prop-geo16-tensoriality-coordinate) も不変で、[Ricci 曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) は $X\mapsto\mathcal R(X,Y)Z$ のトレースなので2共変 Ricci も不変です。
 
 スカラー曲率と勾配二乗は逆計量で縮約するため、それぞれ
 
@@ -523,7 +563,15 @@ $k,\ell\ge2$ とし、$S^k\times S^\ell$ に $g(t)=b(t)g_{\rm unit,k}\oplus d(t)
 <!-- solution-start -->
 [直積 Ricci フロー](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により各因子の方程式を満たすので全体もフローです。$n=k+\ell$、$p=k-1,q=\ell-1$、単位球面体積を $\omega_k,\omega_\ell$ とします。
 
-直積の計量行列はブロック対角で、その行列式は両因子の行列式の積です。従って体積は $V=\omega_k\omega_\ell b^{k/2}d^{\ell/2}$、スカラー曲率は $R=kp/b+\ell q/d$ です。
+各球面の座標を並べると直積計量行列はブロック対角になります。その行列式は両因子の行列式の積なので、[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) と [B02](#ex-pcp3-b02) の尺度計算により
+
+$$
+V=\omega_k\omega_\ell b^{k/2}d^{\ell/2}.
+$$
+
+[Ricci フローの直積解](../../RFL/RFL1/index.md#prop-rfl1-product-flow) の証明で確認したとおり、Ricci は因子ごとの直和です。
+
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により、正規直交基底での Ricci の対角値は $p/b$ が $k$ 個、$q/d$ が $\ell$ 個です。トレースは $R=kp/b+\ell q/d$ です。
 
 $u=1/V$ は正で空間定数、総量1。対数微分すると
 
