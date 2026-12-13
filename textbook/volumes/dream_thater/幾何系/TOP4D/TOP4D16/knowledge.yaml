@@ -1,7 +1,7 @@
 chapter: TOP4D16
 scope: dream-theater
 coverage: complete
-prerequisites: [TOP4D15, CBO10]
+prerequisites: [TOP4D15, CBO10, ATOP7]
 forward_references: []
 concepts:
   - id: top4d.sphere-surgery
@@ -13,7 +13,7 @@ concepts:
     name: "手術前後の基本群と法円周"
     kind: proposition
     introduction: formal
-    requires: [top4d.sphere-surgery]
+    requires: [top4d.sphere-surgery, atop.van-kampen]
   - id: top4d.dual-meridian
     name: "幾何的双対による基本群の保存"
     kind: proposition
