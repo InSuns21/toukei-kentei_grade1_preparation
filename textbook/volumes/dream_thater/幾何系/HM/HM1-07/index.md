@@ -91,9 +91,9 @@ $$
 
 標準トーラス $X=\mathbb R^2/\mathbb Z^2$ に、平面の $\omega=dx\wedge dy$ から格子商に降りる2形式を入れる。単位正方形上の積分は1であり、これがトーラスの面積である。もし $\omega=d\lambda$ なら、境界が空なので [一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)をコンパクトな向き付き2次元多様体 $X$ と1形式 $\lambda$ に適用すると
 
-$
+$$
 \int_X\omega=\int_X d\lambda=\int_{\partial X}\lambda=0.
-$
+$$
 
 これは面積1と矛盾する。この場合、完全境界の作用式を大域的に使えない。
 
