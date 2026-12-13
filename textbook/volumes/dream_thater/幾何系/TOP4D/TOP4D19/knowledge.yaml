@@ -8,12 +8,12 @@ concepts:
     name: "ホモトピー4球面"
     kind: definition
     introduction: formal
-    requires: [htop.homology-sphere-criterion]
+    requires: [atop.homotopy-equivalence]
   - id: top4d.homotopy-sphere-data
     name: "ホモトピー4球面の分類データ"
     kind: proposition
     introduction: formal
-    requires: [top4d.homotopy-four-sphere, top4d.spin-ks-signature, top4d.manifold-signature, top4d.euler-characteristic-duality, atop.cohomology-universal-coefficient]
+    requires: [top4d.homotopy-four-sphere, top4d.spin-ks-signature, top4d.manifold-signature, top4d.euler-characteristic-duality, atop.cohomology-universal-coefficient, atop.orientation-local-system, atop.homotopy-equivalence-homology]
   - id: top4d.topological-poincare-four
     name: "位相的4次元Poincaré定理"
     kind: theorem
