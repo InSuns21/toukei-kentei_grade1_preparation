@@ -4,7 +4,11 @@
 
 Hamiltonの講義では、計量の発展から曲率や特異点を調べました。Perelmanの方法では、さらに空間に重みを与え、曲率が大きい領域もその重みを通して測ります。固定計量の熱方程式では熱の総量が保存されましたが、計量そのものが縮むと、一定の密度であっても総量は減ります。ここでは、計量が動いても総量を保存する密度の方程式を求めます。
 
-$M$ を [多様体の向き](../../GEO/GEO8/index.md#def-geo8-oriented-atlas) を定めた滑らかな閉多様体（コンパクトで境界がない多様体）、次元を $n\ge2$ とします。固定した点で時間微分し、$g(t)$ を時間区間 $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ は計量が滑らかで正定値な終端時刻です。端点の微分は片側で考えます。各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
+$M$ は滑らかな閉多様体（コンパクトで境界がない多様体）とし、[多様体の向き](../../GEO/GEO8/index.md#def-geo8-oriented-atlas) を一つ定めます。次元は $n\ge2$ とします。
+
+固定した点で時間微分し、$g(t)$ を時間区間 $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ は計量が滑らかで正定値な終端時刻です。端点の微分は片側で考えます。
+
+各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
 
 各時刻の Riemann 体積要素を $dV_t$ とします。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
 
@@ -12,7 +16,11 @@ $$
 \partial_t dV_t=-R\,dV_t.
 $$
 
-ここで体積要素を時間微分するとは、時間に依存しない座標でその密度を微分することです。$\Delta_t$ は [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) で、Euclid 空間では $\sum_i\partial_i^2$ となる符号を採用します。$\nabla_t$ は現在の計量による勾配、$|\cdot|_t$ はそのノルムです。
+ここで体積要素を時間微分するとは、時間に依存しない座標でその密度を微分することです。
+
+$\Delta_t$ は [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) で、Euclid 空間では $\sum_i\partial_i^2$ となる符号を採用します。
+
+$\nabla_t$ は現在の計量による勾配、$|\cdot|_t$ はそのノルムです。
 
 固定計量の熱方程式 $\partial_t v=\Delta_t v$ を、動く計量にそのまま適用したとします。体積要素の変分と積の微分から
 
@@ -21,13 +29,23 @@ $$
 =\int_M(\Delta_t v-Rv)\,dV_t.
 $$
 
-[Greenの第一公式](../../GA/GA1/index.md#thm-ga1-green-first) に試験関数 $1$ を入れると、境界がないので $\int_M\Delta_t v\,dV_t=0$。したがって総量の変化は $-\int_M Rv\,dV_t$ です。例えば正曲率の縮小球面では $v=1$ は熱方程式を満たしても総量は減ります。
+[Greenの第一公式](../../GA/GA1/index.md#thm-ga1-green-first) に試験関数 $1$ を入れると、境界がないので $\int_M\Delta_t v\,dV_t=0$。
+
+したがって総量の変化は $-\int_M Rv\,dV_t$ です。
+
+例えば正曲率の縮小球面では $v=1$ は熱方程式を満たしても総量は減ります。
 
 ## 2. 後退時間と共役熱方程式
 
-終端時刻の密度を先に指定し、過去へ向かって広がるようにしたいとします。終端時刻からの距離を表す後退時間を $\tau=T-t$ と呼びます。$t$ が増えると $\tau$ は減り、$\partial_\tau=-\partial_t$ です（空間の点を固定します）。例えば $T=3$ なら $t=2$ で $\tau=1$、$t=1$ で $\tau=2$ となります。時間区間そのものを逆にしただけで、空間の点は動かしません。
+終端時刻の密度を先に指定し、過去へ向かって広がるようにしたいとします。終端時刻からの距離を表す後退時間を $\tau=T-t$ と呼びます。
 
-密度 $u$ を未知関数とし、$u\,dV_t$ を重み付きの体積要素と考えます。$u$ が非負ならこの要素で領域を積分して非負の測度を得ます。総量の変化を Laplace–Beltrami作用素の積分だけにしたいので、時間微分に $Ru$ を加え、さらに後退時間で熱拡散となるよう空間二階微分に負号を付けます。
+$t$ が増えると $\tau$ は減り、$\partial_\tau=-\partial_t$ です（空間の点を固定します）。
+
+例えば $T=3$ なら $t=2$ で $\tau=1$、$t=1$ で $\tau=2$ となります。時間区間そのものを逆にしただけで、空間の点は動かしません。
+
+密度 $u$ を未知関数とし、$u\,dV_t$ を重み付きの体積要素と考えます。$u$ が非負ならこの要素で領域を積分して非負の測度を得ます。
+
+総量の変化を Laplace–Beltrami作用素の積分だけにしたいので、時間微分に $Ru$ を加え、さらに後退時間で熱拡散となるよう空間二階微分に負号を付けます。
 
 <a id="def-pcp1-conjugate-heat"></a>
 
@@ -50,7 +68,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp1-conjugate-heat -->
-**定義の確認**：平坦トーラス $M=(\mathbb R/2\pi\mathbb Z)^n$ の標準計量を固定します。計量成分は局所 Euclid 座標で単位行列なので Christoffel 係数も曲率も零、$R=0$ です。[Ricci フローの定義](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) において $\partial_t g=0=-2\operatorname{Ric}$ です。$\Delta_t=\sum_i\partial_i^2$ となる理由は [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) に計量成分と体積密度1を入れると分かります。
+**定義の確認**：平坦トーラス $M=(\mathbb R/2\pi\mathbb Z)^n$ の標準計量を固定します。計量成分は局所 Euclid 座標で単位行列なので Christoffel 係数も曲率も零、$R=0$ です。
+
+[Ricci フローの定義](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) において $\partial_t g=0=-2\operatorname{Ric}$ です。
+
+$\Delta_t=\sum_i\partial_i^2$ となる理由は [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) に計量成分と体積密度1を入れると分かります。
 
 $c=(2\pi)^{-n}$ とし、$0<a<1$ に対して
 
@@ -63,7 +85,13 @@ $$
 
 一方で $t$ を増やす向きに初期値を指定すると、平坦空間では周波数 $k$ の振幅が $e^{k^2t}$ 倍に増えます。このため普通の熱方程式と同じ向きで初期値問題を考えるのではなく、終端値 $u(\cdot,T)$ を指定します。
 
-後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。固定背景計量 $g(T)$ と比較して、$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。その上で $g^{ij}(T-\tau)\xi_i\xi_j$ は連続かつ正なので最小値 $c>0$ を持ちます。任意の非零共変ベクトルを単位長さに規格化して、一様な評価
+後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。
+
+固定背景計量 $g(T)$ と比較して、$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。
+
+その上で $g^{ij}(T-\tau)\xi_i\xi_j$ は連続かつ正なので最小値 $c>0$ を持ちます。
+
+任意の非零共変ベクトルを単位長さに規格化して、一様な評価
 
 $$
 g^{ij}(T-\tau)\xi_i\xi_j\ge c|\xi|_{g(T)}^2
@@ -130,14 +158,20 @@ $$
 
 ### 3.1 丸い球面で曲率項を照合する
 
-単位 $n$ 次元球面の標準計量を $g_{\rm unit}$、その全体積を $\omega_n$ とします。初期半径 $a>0$ からの [Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) は
+単位 $n$ 次元球面の標準計量を $g_{\rm unit}$、その全体積を $\omega_n$ とします。
+
+初期半径 $a>0$ からの [Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) は
 
 $$
 g(t)=b(t)g_{\rm unit},\qquad
 b(t)=a^2-2(n-1)t.
 $$
 
-$0\le t\le T<a^2/(2(n-1))$ とします。単位球面の断面曲率は1です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により計量 $b(t)g_{\rm unit}$ の断面曲率は $1/b(t)$ です。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) でこれを全方向について縮約すると $R=n(n-1)/b(t)$ です。計量行列の行列式は $b^n$ 倍になるため体積要素は $b^{n/2}$ 倍、全体積は
+$0\le t\le T<a^2/(2(n-1))$ とします。単位球面の断面曲率は1です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により計量 $b(t)g_{\rm unit}$ の断面曲率は $1/b(t)$ です。
+
+[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) でこれを全方向について縮約すると $R=n(n-1)/b(t)$ です。
+
+計量行列の行列式は $b^n$ 倍になるため体積要素は $b^{n/2}$ 倍、全体積は
 
 $$
 V(t)=\omega_n b(t)^{n/2}.
@@ -196,7 +230,13 @@ $$
 
 $w(\cdot,0)\ge m$ です。$L=T-a$ とし、$0<\varepsilon<m/(1+L)$ を取ります。比較関数 $b(\tau)=m-\varepsilon(1+\tau)>0$ を考えると、初期時刻では $w>b$ です。
 
-もし初めて $w-b$ が零となる時刻 $\tau_*>0$ があるなら、コンパクト性からそこで最小値0を取る点 $x_*$ が存在します。固定した $x_*$ でそれ以前は $w-b>0$ だったため $\partial_\tau(w-b)(x_*,\tau_*)\le0$ です。一方、空間的には $w-b$ が最小なので勾配が零、二階微分行列は半正定値です。正定値な逆計量との縮約が非負になるため $\Delta_{T-\tau_*}w\ge0$ です。よって
+もし初めて $w-b$ が零となる時刻 $\tau_*>0$ があるなら、コンパクト性からそこで最小値0を取る点 $x_*$ が存在します。
+
+固定した $x_*$ でそれ以前は $w-b>0$ だったため $\partial_\tau(w-b)(x_*,\tau_*)\le0$ です。
+
+一方、空間的には $w-b$ が最小なので勾配が零、二階微分行列は半正定値です。
+
+正定値な逆計量との縮約が非負になるため $\Delta_{T-\tau_*}w\ge0$ です。よって
 
 $$
 \partial_\tau(w-b)
@@ -211,7 +251,9 @@ $$
 
 ### 4.1 対数密度
 
-次に、$u>0$ の場合にその対数を取ります。熱が距離 $\sqrt{\tau}$ 程度に広がる平坦な場合、各座標の幅が $\sqrt{\tau}$ 倍になれば密度の高さは $\tau^{-n/2}$ 倍になります。この因子を先に取り除き、残りを指数関数で表すと、後のエントロピーの計算を整理しやすくなります。
+次に、$u>0$ の場合にその対数を取ります。熱が距離 $\sqrt{\tau}$ 程度に広がる平坦な場合、各座標の幅が $\sqrt{\tau}$ 倍になれば密度の高さは $\tau^{-n/2}$ 倍になります。
+
+この因子を先に取り除き、残りを指数関数で表すと、後のエントロピーの計算を整理しやすくなります。
 
 <a id="def-pcp1-log-density"></a>
 
@@ -283,7 +325,9 @@ $$
 =\frac n{2\tau}-\partial_tf.
 $$
 
-空間微分では前因子 $(4\pi\tau)^{-n/2}$ が定数なので $\partial_i u=-u\partial_i f$。従って $\nabla_tu=-u\nabla_tf$ です。固定時刻の [Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) において $\operatorname{div}_t(uX)=\operatorname{div}_t X\cdot u+du(X)$ と積を微分すれば
+空間微分では前因子 $(4\pi\tau)^{-n/2}$ が定数なので $\partial_i u=-u\partial_i f$。従って $\nabla_tu=-u\nabla_tf$ です。
+
+固定時刻の [Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) において $\operatorname{div}_t(uX)=\operatorname{div}_t X\cdot u+du(X)$ と積を微分すれば
 
 $$
 \begin{aligned}
@@ -364,7 +408,13 @@ $t=1$ で $\tau=1$、振幅は $e^{-4}/2$ です。後退時間を増やすと�
 単位2次元球面上で $g(t)=(4-2t)g_{\rm unit}$、$0\le t\le1$ とする。単位球面の面積を $4\pi$ とし、$v=1$ の総量とその時間導関数、および総量1の空間一様な密度 $u$ を求めよ。
 
 <!-- solution-start -->
-計量倍率は正です。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) なので Ricci フローです。二次元の体積要素は倍率の $2/2=1$ 乗で変わるので、$V(t)=4\pi(4-2t)$。よって $v$ の総量は $V(t)$、導関数は $-8\pi$ です。総量1の一様密度は $u=1/[4\pi(4-2t)]$。直接微分すると
+計量倍率は正です。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) なので Ricci フローです。
+
+二次元の体積要素は倍率の $2/2=1$ 乗で変わるので、$V(t)=4\pi(4-2t)$。
+
+よって $v$ の総量は $V(t)$、導関数は $-8\pi$ です。
+
+総量1の一様密度は $u=1/[4\pi(4-2t)]$。直接微分すると
 
 $$
 \partial_tu=\frac{2}{4\pi(4-2t)^2}.
@@ -443,7 +493,11 @@ $$
 
 - Level: B
 
-向きを定めた滑らかな閉多様体上に滑らかな計量族 $g(t)$ があり、$h=\partial_tg$ とする。体積要素を $dV_t$、$\Delta_t$ を現在の計量の Laplace–Beltrami作用素とする。$u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
+向きを定めた滑らかな閉多様体上に滑らかな計量族 $g(t)$ があり、$h=\partial_tg$ とする。
+
+体積要素を $dV_t$、$\Delta_t$ を現在の計量の Laplace–Beltrami作用素とする。
+
+$u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
 
 <!-- solution-start -->
 [Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) から $\partial_t dV_t=(1/2)\operatorname{tr}_g h\,dV_t$。任意の滑らかな試験関数 $\phi$ に対し、積の微分を行うと
@@ -483,7 +537,11 @@ $$
 \partial_tf=-\frac6b+\frac3{2\tau}.
 $$
 
-空間的に定数なので $\Delta_t f=0$、$\nabla_t f=0$。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $R=3\cdot2/b=6/b$。従って [対数密度の発展式](#thm-pcp1-log-evolution) の右辺は $-6/b+3/(2\tau)$ となり一致します。
+空間的に定数なので $\Delta_t f=0$、$\nabla_t f=0$。
+
+[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) から $R=3\cdot2/b=6/b$。
+
+従って [対数密度の発展式](#thm-pcp1-log-evolution) の右辺は $-6/b+3/(2\tau)$ となり一致します。
 <!-- solution-end -->
 
 <a id="ex-pcp1-b04"></a>
@@ -491,10 +549,20 @@ $$
 
 - Level: B
 
-単位2次元球面上で $g(t)=(4-2t)g_{\rm unit}$、$0\le t\le T=1$ とする。全体積を $V(t)$ とし、一様な総量1の解 $u=1/V(t)$ を考える。スカラー曲率の上界を $C$、終端値の最小値を $m$ として [正値性の保存](#prop-pcp1-positivity) の下界を $t=0$ で求め、実際の密度と比較せよ。単位球面の面積は $4\pi$ とする。
+単位2次元球面上で $g(t)=(4-2t)g_{\rm unit}$、$0\le t\le T=1$ とする。
+
+全体積を $V(t)$ とし、一様な総量1の解 $u=1/V(t)$ を考える。
+
+スカラー曲率の上界を $C$、終端値の最小値を $m$ として [正値性の保存](#prop-pcp1-positivity) の下界を $t=0$ で求め、実際の密度と比較せよ。単位球面の面積は $4\pi$ とする。
 
 <!-- solution-start -->
-$V(t)=4\pi(4-2t)$ なので $m=1/(8\pi)$ です。[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=2/(4-2t)$。これは増加し、$t=1$ で1なので $C=1$ とできます。[正値性の保存](#prop-pcp1-positivity) を $T=1,t=0$ に適用すると
+$V(t)=4\pi(4-2t)$ なので $m=1/(8\pi)$ です。
+
+[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により $R=2/(4-2t)$。
+
+これは増加し、$t=1$ で1なので $C=1$ とできます。
+
+[正値性の保存](#prop-pcp1-positivity) を $T=1,t=0$ に適用すると
 
 $$
 u(x,0)\ge m e^{-1}=\frac{1}{8\pi e}.
@@ -548,7 +616,13 @@ $$
 
 熱方程式により $2\phi\partial_t\phi$ と $2\phi\Delta_t\phi$ が消えました。
 
-(4) $u>0$ かつ $g(t)$ は正定値なので、ある点で勾配が非零なら連続性により近傍で被積分関数 $|\nabla_t\phi|_t^2u$ が正になり、その近傍の体積は正です。従って $E'=0$ なら勾配は全点で零です。連結な多様体は局所道連結なので道連結であり、任意の二点を結ぶ区分的滑らかな曲線に沿う $\phi$ の導関数が零となるため $\phi$ は空間的に定数です。逆に空間的定数なら勾配が零で $E'=0$ です。
+(4) $u>0$ かつ $g(t)$ は正定値なので、ある点で勾配が非零なら連続性により近傍で被積分関数 $|\nabla_t\phi|_t^2u$ が正になり、その近傍の体積は正です。
+
+従って $E'=0$ なら勾配は全点で零です。
+
+連結な多様体は局所道連結なので道連結であり、任意の二点を結ぶ区分的滑らかな曲線に沿う $\phi$ の導関数が零となるため $\phi$ は空間的に定数です。
+
+逆に空間的定数なら勾配が零で $E'=0$ です。
 <!-- solution-end -->
 
 ## 6. 次の講義へ
