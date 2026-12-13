@@ -84,7 +84,11 @@ $$
 <!-- formal-statement-start -->
 > **命題（collar の押し出し）**
 >
-> 多様体 $N$ に collar $\partial N\times[0,1]$ があり、$0<a<1$ とする。$N_a=N\setminus(\partial N\times[0,a))$ と置く。$N$ は $N_a$ に強変形収縮する。従って $N_a$ 内の閉路が $N$ で零ホモトピックなら、境界を固定したまま $N_a$ 内で充填できる。
+> 多様体 $N$ に collar $\partial N\times[0,1]$ があり、$0<a<1$ とする。$N_a=N\setminus(\partial N\times[0,a))$ と置く。
+>
+> $N$ は $N_a$ に強変形収縮する。
+>
+> 従って $N_a$ 内の閉路が $N$ で零ホモトピックなら、境界を固定したまま $N_a$ 内で充填できる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
