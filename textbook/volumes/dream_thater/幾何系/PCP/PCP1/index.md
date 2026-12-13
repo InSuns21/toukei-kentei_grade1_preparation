@@ -4,7 +4,7 @@
 
 Hamiltonの講義では、計量の発展から曲率や特異点を調べました。Perelmanの方法では、さらに空間に重みを与え、曲率が大きい領域もその重みを通して測ります。固定計量の熱方程式では熱の総量が保存されましたが、計量そのものが縮むと、一定の密度であっても総量は減ります。ここでは、計量が動いても総量を保存する密度の方程式を求めます。
 
-$M$ を向き付けられた滑らかな閉多様体（コンパクトで境界がない多様体）、次元を $n\ge2$ とします。固定した点で時間微分し、$g(t)$ を時間区間 $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ は計量が滑らかで正定値な終端時刻です。端点の微分は片側で考えます。各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
+$M$ を [多様体の向き](../../GEO/GEO8/index.md#def-geo8-oriented-atlas) を定めた滑らかな閉多様体（コンパクトで境界がない多様体）、次元を $n\ge2$ とします。固定した点で時間微分し、$g(t)$ を時間区間 $[0,T]$ 上の滑らかな [非正規化 Ricci フロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) とします。$T>0$ は計量が滑らかで正定値な終端時刻です。端点の微分は片側で考えます。各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
 
 各時刻の Riemann 体積要素を $dV_t$ とします。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
 
@@ -80,7 +80,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（共役熱方程式の積分恒等式と質量保存）**
 >
-> 向き付けられた滑らかな閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$u$ を滑らかな共役熱方程式の解、$\phi$ を滑らかな実数値関数とする。各時刻の体積要素を $dV_t$、Laplace–Beltrami作用素を $\Delta_t$ とすると
+> 向きを定めた滑らかな閉多様体 $M$ 上の滑らかな Ricci フロー $g(t)$ に沿って、$u$ を滑らかな共役熱方程式の解、$\phi$ を滑らかな実数値関数とする。各時刻の体積要素を $dV_t$、Laplace–Beltrami作用素を $\Delta_t$ とすると
 
 $$
 \frac{d}{dt}\int_M\phi u\,dV_t
@@ -110,7 +110,7 @@ $$
 =\int_M\bigl((\partial_t\phi)u-\phi\Delta_tu\bigr)\,dV_t.
 $$
 
-各固定時刻の $(M,g(t))$ に [Greenの第二公式](../../GA/GA1/index.md#thm-ga1-green-second) を適用します。$M$ は向き付けられ、コンパクトで境界がなく、$u,\phi$ は滑らかですから
+各固定時刻の $(M,g(t))$ に [Greenの第二公式](../../GA/GA1/index.md#thm-ga1-green-second) を適用します。$M$ には向きが定まり、コンパクトで境界がなく、$u,\phi$ は滑らかですから
 
 $$
 \int_M\phi\Delta_tu\,dV_t
@@ -163,7 +163,7 @@ $$
 
 閉多様体では消えた境界からの流出入項が残っています。非コンパクト多様体でも無限遠での積分可能性と境界項の消失を別に確認する必要があります。
 
-## 4. 正の密度と対数表示
+## 4. 正値解と対数表示
 
 対数を取るには密度の正値性が必要です。終端値が正であれば、後退時間で解が存在する限り正値性は保たれます。曲率項による密度の減少を指数関数で補償すると、この事実を直接確かめられます。
 
@@ -283,7 +283,7 @@ $$
 =\frac n{2\tau}-\partial_tf.
 $$
 
-空間微分では前因子 $(4\pi\tau)^{-n/2}$ が定数なので $\partial_i u=-u\partial_i f$。従って $\nabla_tu=-u\nabla_tf$ です。固定時刻に [発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) の積の法則を用いると
+空間微分では前因子 $(4\pi\tau)^{-n/2}$ が定数なので $\partial_i u=-u\partial_i f$。従って $\nabla_tu=-u\nabla_tf$ です。固定時刻の [Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) において $\operatorname{div}_t(uX)=\operatorname{div}_t X\cdot u+du(X)$ と積を微分すれば
 
 $$
 \begin{aligned}
@@ -335,7 +335,7 @@ $$
 +\frac n{2\tau}=\frac{|x|^2}{4\tau^2}.
 $$
 
-この例では $-\Delta f$ と $n/(2\tau)$ がちょうど打ち消し合います。これにより共役熱方程式を満たすことも確認できます。この総量1の確認は直接の Gaussian 積分に基づくもので、非コンパクト空間一般の保存定理を用いたものではありません。
+この例では $-\Delta f$ と $n/(2\tau)$ がちょうど打ち消し合います。これにより共役熱方程式を満たすことも確認できます。この総量1は直接の Gaussian 積分で確かめた値です。非コンパクト空間では無限遠での境界項の消失を別に確かめる必要があります。
 
 ## 5. 演習
 
@@ -443,7 +443,7 @@ $$
 
 - Level: B
 
-向き付けられた滑らかな閉多様体上に滑らかな計量族 $g(t)$ があり、$h=\partial_tg$ とする。体積要素を $dV_t$、$\Delta_t$ を現在の計量の Laplace–Beltrami作用素とする。$u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
+向きを定めた滑らかな閉多様体上に滑らかな計量族 $g(t)$ があり、$h=\partial_tg$ とする。体積要素を $dV_t$、$\Delta_t$ を現在の計量の Laplace–Beltrami作用素とする。$u_t=-\Delta_tu+q u$ と置いたとき、積分の変化に体積要素の変分が残らないように $q$ を決め、Ricci フローの場合の符号を確認せよ。
 
 <!-- solution-start -->
 [Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) から $\partial_t dV_t=(1/2)\operatorname{tr}_g h\,dV_t$。任意の滑らかな試験関数 $\phi$ に対し、積の微分を行うと
@@ -504,11 +504,11 @@ $$
 <!-- solution-end -->
 
 <a id="ex-pcp1-c01"></a>
-### PCP1-C01 動く重みの下の分散
+### PCP1-C01 動く重みの下の二乗偏差
 
 - Level: C
 
-向き付けられた滑らかな閉多様体上の滑らかな Ricci フロー $g(t)$ に沿って、$u>0$ は総量1の共役熱方程式の解、$\phi$ は滑らかな熱方程式 $\partial_t\phi=\Delta_t\phi$ の解とする。$m(t)=\int_M\phi u\,dV_t$ と置く。
+向きを定めた滑らかな閉多様体上の滑らかな Ricci フロー $g(t)$ に沿って、$u>0$ は総量1の共役熱方程式の解、$\phi$ は滑らかな熱方程式 $\partial_t\phi=\Delta_t\phi$ の解とする。$m(t)=\int_M\phi u\,dV_t$ と置く。
 
 1. $m(t)$ が一定であることを示せ。
 2. $\Delta_t(\phi^2)$ を積の微分から求めよ。
@@ -522,7 +522,7 @@ $$
 m'=\int_M(\partial_t\phi-\Delta_t\phi)u\,dV_t=0.
 $$
 
-(2) 勾配の積の法則から $\nabla_t(\phi^2)=2\phi\nabla_t\phi$。[発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) で積を微分して
+(2) 勾配の積の法則から $\nabla_t(\phi^2)=2\phi\nabla_t\phi$。[Riemannian 発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) で積を微分して
 
 $$
 \Delta_t(\phi^2)
@@ -555,4 +555,4 @@ $$
 
 共役熱方程式で総量を保つ密度を用意し、その対数の発展式を得ました。次は曲率と対数密度の勾配から作る積分量が、Ricci フローに沿ってどのように変化するかを調べます。
 
-参考：G. Perelman, [The entropy formula for the Ricci flow and its geometric applications](https://arxiv.org/abs/math/0211159), 2002, §3（規格化された密度とエントロピー）、§9（共役熱方程式と基本解）。ここでは滑らかな密度の積分恒等式と変数変換を導出しました。
+参考：G. Perelman, [The entropy formula for the Ricci flow and its geometric applications](https://arxiv.org/abs/math/0211159), 2002, §3（規格化された密度とエントロピー）、§9（共役熱方程式と基本解）。ここでは滑らかな関数 $u$ による重み $u\,dV_t$ の積分恒等式と変数変換を導出しました。
