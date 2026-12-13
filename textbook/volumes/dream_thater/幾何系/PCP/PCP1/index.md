@@ -10,9 +10,22 @@ $M$ は滑らかな閉多様体（コンパクトで境界がない多様体）�
 
 各時刻の [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) をそれぞれ $\operatorname{Ric}$ と $R$ と書きます。$R$ は RFL1・RFL2 の $S$ と同じ量です。
 
-各時刻の [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) を積分に用いる体積要素を $dV_t$ とします。向きと整合する固定局所座標 $(x^1,\ldots,x^n)$ では、計量成分 $g_{ij}=g(t)(\partial_i,\partial_j)$ の行列を $G=(g_{ij})$、その逆行列の成分を $g^{ij}$ と書きます。ここで $\partial_i=\partial/\partial x^i$ です。上下に重複する添字は $1$ から $n$ まで和を取ります。[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により局所体積密度は $\sqrt{\det G}$ です。
+各時刻の [Riemann 体積形式](../../GEO/GEO12/index.md#def-geo12-volume) を積分に用いる体積要素を $dV_t$ とします。
 
-時間微分 $\partial_t=\partial/\partial t$ は空間座標を固定した偏微分であり、時間だけの関数 $b(t)$ の $b'$ は $db/dt$ を表します。積分後の量も時間だけの関数なので $d/dt$ で微分します。[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
+向きと整合する固定局所座標 $(x^1,\ldots,x^n)$ を取り、$\partial_i=\partial/\partial x^i$ と書きます。計量成分とその逆行列は
+
+$$
+g_{ij}=g(t)(\partial_i,\partial_j),\qquad
+G=(g_{ij}),\qquad G^{-1}=(g^{ij})
+$$
+
+です。上下に重複する添字は $1$ から $n$ まで和を取ります。
+
+[体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により局所体積密度は $\sqrt{\det G}$ です。
+
+時間微分 $\partial_t=\partial/\partial t$ は空間座標を固定した偏微分です。時間だけの関数 $b(t)$ の $b'$ は $db/dt$ を表します。積分後の量も時間だけの関数なので $d/dt$ で微分します。
+
+[Ricci フローにおける変分公式](../../RFL/RFL2/index.md#cor-rfl2-flow-variations) により
 
 $$
 \partial_t dV_t=-R\,dV_t.
@@ -22,7 +35,15 @@ $$
 
 $\Delta_t$ は [Laplace–Beltrami作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian) で、Euclid 空間では $\sum_i\partial_i^2$ となる符号を採用します。
 
-$\nabla_t$ は現在の計量による [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient)、$|\cdot|_t$ はそのノルムです。例えば関数 $v$ の勾配は [勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate) により $\nabla_t v=g^{ij}\partial_jv\,\partial_i$ です。共変ベクトル $\xi=\xi_i dx^i$ の長さは逆計量で測り、二乗は $g^{ij}\xi_i\xi_j$ です。
+$\nabla_t$ は現在の計量による [Riemannian 勾配](../../GEO/GEO12/index.md#def-geo12-gradient)、$|\cdot|_t$ はそのノルムです。
+
+例えば関数 $v$ の勾配は [勾配の座標表示](../../GEO/GEO12/index.md#prop-geo12-gradient-coordinate) により
+
+$$
+\nabla_t v=g^{ij}\partial_jv\,\partial_i
+$$
+
+です。共変ベクトル $\xi=\xi_i dx^i$ の長さは逆計量で測り、二乗は $g^{ij}\xi_i\xi_j$ です。
 
 固定計量の熱方程式 $\partial_t v=\Delta_t v$ を、動く計量にそのまま適用したとします。体積要素の変分と積の微分から
 
@@ -107,7 +128,9 @@ $$
 
 後退時間の方程式は、空間座標で [Laplace–Beltrami作用素の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate) を展開すると最高階項が $g^{ij}(T-\tau)\partial_i\partial_j U$ で、残りは滑らかな係数の一階項と零階項です。
 
-固定背景計量 $g(T)$ と比較します。共変ベクトル（接空間上の線形汎関数）を $\xi=\xi_i dx^i$ とし、$|\xi|_{g(T)}$ は第1節の逆計量による長さです。$g(T)$ に関して単位長さの共変ベクトル全体の束と $[0,T]$ の積はコンパクトです。実際、コンパクトな基底 $M$ を有限個の局所自明化で覆い、それぞれの中のコンパクトな部分集合で覆い直せば、単位球面束はそれらとコンパクトな単位球面との積の有限和で覆われます。
+固定背景計量 $g(T)$ と比較します。共変ベクトル（接空間上の線形汎関数）を $\xi=\xi_i dx^i$ とし、$|\xi|_{g(T)}$ は第1節の逆計量による長さです。
+
+単位長さの共変ベクトル全体の束と時間区間 $[0,T]$ の積はコンパクトです。実際、コンパクトな底空間 $M$ を局所正規直交枠を持つ有限個の座標近傍で覆い、それぞれの中のコンパクトな部分集合で覆い直せば、単位球面束はそれらとコンパクトな単位球面との積の有限和で覆われます。
 
 その上で $g^{ij}(T-\tau)\xi_i\xi_j$ は連続かつ正なので最小値 $c>0$ を持ちます。
 
@@ -424,7 +447,16 @@ $$
 標準平坦トーラス $(\mathbb R/2\pi\mathbb Z)^2$ で終端時刻を $T=2$、$u(x,t)=1+b(t)\cos(2x^1)$ とする。共役熱方程式を満たし $b(2)=1/2$ となる $b$ を求め、$t=1$ での振幅を求めよ。
 
 <!-- solution-start -->
-平坦固定計量なので $R=0$。$\partial_tu=b'\cos(2x^1)$、$\Delta_tu=-4b\cos(2x^1)$ です。[共役熱方程式](#def-pcp1-conjugate-heat) に代入し、例えば $x^1=0$ で両辺を比較すると $b'=4b$。ここで $b'=db/dt$ です。積分因子 $e^{-4t}$ を掛けると、積の微分により
+平坦固定計量なので $R=0$。$b'=db/dt$ と書くと、時間微分と空間微分は
+
+$$
+\partial_tu=b'\cos(2x^1),\qquad
+\Delta_tu=-4b\cos(2x^1)
+$$
+
+です。[共役熱方程式](#def-pcp1-conjugate-heat) に代入し、例えば $x^1=0$ で両辺を比較すると $b'=4b$ となります。
+
+積分因子 $e^{-4t}$ を掛けると、積の微分により
 
 $$
 \frac{d}{dt}(e^{-4t}b)=e^{-4t}(b'-4b)=0.
