@@ -14,6 +14,7 @@ definitions:
   - { id: TOP4D14-DEF-01, name: "Clifford torus" }
   - { id: TOP4D14-DEF-02, name: "双対 capped surface" }
 theorems:
+  - { id: TOP4D14-LEM-03, name: "幾何的 Casson 補題" }
   - { id: TOP4D14-PROP-01, name: "collar の押し出し" }
   - { id: TOP4D14-LEM-01, name: "双対を保つ grope への還元" }
   - { id: TOP4D14-LEM-02, name: "双対を保つ tower への還元" }
