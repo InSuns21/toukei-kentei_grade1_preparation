@@ -187,7 +187,7 @@ c\tau(R_{cg}+|\nabla f|_{cg}^2)
 =\tau(R_g+|\nabla f|_g^2)
 $$
 
-となるので [Wの定義](../PCP3/index.md#def-pcp3-w-entropy) から W は一致します。同一集合上で下限を取れば mu の等式です。
+となります。[PerelmanのWエントロピー](../PCP3/index.md#def-pcp3-w-entropy) から W は一致します。同一集合上で下限を取れば mu の等式です。
 
 最後に $s=c\tau$ は正数全体の一対一対応なので
 
@@ -241,7 +241,7 @@ $$
 \qquad U(0)=u_b
 $$
 
-です。主部の係数は逆計量で、$M\times[a,b]$ のコンパクト性と滑らかな正定値性から背景計量に対し一様正定値です。係数はすべて滑らかで、境界条件は不要です。上の線形放物型初期値問題の定理により $q\in[0,b-a]$ の解が得られます。
+です。主部の係数は逆計量で、$M\times[a,b]$ のコンパクト性と滑らかな正定値性から背景計量に対し一様正定値です。係数はすべて滑らかで、境界条件は不要です。この初期値問題に Hamilton (1982), §6, Theorem 6 を適用します。したがって $q\in[0,b-a]$ の解が得られます。
 
 終端値はコンパクト性により正の最小値を持ち、曲率にも上界があります。[共役熱方程式の正値性の保存](../PCP1/index.md#prop-pcp1-positivity) により $u(t)>0$ です。[質量保存](../PCP1/index.md#thm-pcp1-duality) により全時刻で $\int_M u(t)dV_{g(t)}=1$ です。
 
@@ -422,7 +422,7 @@ $$
 体積 $V$ の閉 $n$ 次元 Riemann 多様体で平均スカラー曲率を $\bar R=V^{-1}\int_M R\,dV_g$ とする。定数試験関数から mu の上界を求めよ。
 
 <!-- solution-start -->
-規格化から $(4\pi\tau)^{-n/2}e^{-f}V=1$ なので $f=\log V-(n/2)\log(4\pi\tau)$。この関数は滑らかで密度は $1/V$、勾配は零です。[Wの定義](../PCP3/index.md#def-pcp3-w-entropy) に代入すると曲率項は $\tau\bar R$、残りは $f-n$ です。従って [muの定義](#def-pcp4-mu) から
+規格化から $(4\pi\tau)^{-n/2}e^{-f}V=1$ なので $f=\log V-(n/2)\log(4\pi\tau)$。この関数は滑らかで密度は $1/V$、勾配は零です。[Wの定義](../PCP3/index.md#def-pcp3-w-entropy) に代入すると曲率項は $\tau\bar R$、残りは $f-n$ です。従って [Perelmanのmu汎関数](#def-pcp4-mu) から
 
 $$
 \mu(g,\tau)\le\tau\bar R+\log V-\frac n2\log(4\pi\tau)-n.
@@ -461,7 +461,7 @@ $r=1/5$ の尺度における $\mu(g,r^2)$ を、尺度1で評価できる計量
 固定した閉多様体の平均スカラー曲率 $\bar R\le0$ とする。$\nu(g)$ を求めよ。
 
 <!-- solution-start -->
-[A01](#ex-pcp4-a01) の上界で $\tau\bar R\le0$。従って $\mu(g,\tau)\le\log V-(n/2)\log(4\pi\tau)-n$ です。$\tau\to\infty$ で右辺が $-\infty$ となるので、[nuの定義](#def-pcp4-nu) によれば $\nu(g)=-\infty$ です。有限尺度で mu が有限であることは、無限に広い尺度範囲で下界があることを意味しません。
+[A01](#ex-pcp4-a01) の上界で $\tau\bar R\le0$。従って $\mu(g,\tau)\le\log V-(n/2)\log(4\pi\tau)-n$ です。$\tau\to\infty$ で右辺が $-\infty$ となるので、[Perelmanのnu汎関数](#def-pcp4-nu) によれば $\nu(g)=-\infty$ です。有限尺度で mu が有限であることは、無限に広い尺度範囲で下界があることを意味しません。
 <!-- solution-end -->
 
 <a id="ex-pcp4-b01"></a>
