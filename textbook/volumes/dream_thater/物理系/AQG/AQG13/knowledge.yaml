@@ -1,0 +1,29 @@
+chapter: AQG13
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG12]
+concepts:
+  - id: aqg.null-normal-connection-transport
+    name: 光的法線接続の輸送式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的法線接続の輸送式）]
+    requires: [aqg.corner-null-normal-connection, aqg.null-radius-integral-ivp, aqg.null-area-radius-evolution]
+  - id: aqg.transverse-null-form-transport
+    name: 反対側光的第二基本形式の輸送式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（反対側光的第二基本形式の輸送式）]
+    requires: [aqg.null-normal-connection-transport]
+  - id: aqg.null-connection-ivp
+    name: 光的接続制約の逐次積分
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（光的接続制約の逐次積分）]
+    requires: [aqg.null-normal-connection-transport, aqg.transverse-null-form-transport]
+  - id: aqg.corner-connection-matching
+    name: 交差面の法線接続の整合条件
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（交差面の法線接続の整合条件）]
+    requires: [aqg.corner-null-normal-connection, aqg.double-null-shape-matching, aqg.transverse-null-form-transport]
