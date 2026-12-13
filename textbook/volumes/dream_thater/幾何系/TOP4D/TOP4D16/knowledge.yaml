@@ -1,0 +1,41 @@
+chapter: TOP4D16
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D15, CBO10, ATOP7]
+forward_references: []
+concepts:
+  - id: top4d.sphere-surgery
+    name: "4次元の球面手術"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: top4d.surgery-meridian
+    name: "手術前後の基本群と法円周"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.sphere-surgery, atop.van-kampen]
+  - id: top4d.dual-meridian
+    name: "幾何的双対による基本群の保存"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.surgery-meridian, top4d.geometric-dual-spheres]
+  - id: top4d.surgery-spheres
+    name: "手術用球面の埋込み"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.good-group, top4d.algebraic-dual-spheres, top4d.reduced-self-intersection, top4d.geometric-dual-spheres, top4d.disc-embedding-theorem]
+  - id: top4d.top-surgery
+    name: "good group に対する4次元位相手術"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.surgery-spheres, top4d.dual-meridian]
+  - id: top4d.top-s-cobordism
+    name: "5次元位相 s-cobordism 定理"
+    kind: theorem
+    introduction: formal
+    requires: [top4d.good-group, cbo.s-cobordism, top4d.disc-embedding-theorem]
+  - id: top4d.simply-connected-top-h-cobordism
+    name: "単連結5次元位相 h-cobordism の積性"
+    kind: corollary
+    introduction: formal
+    requires: [top4d.top-s-cobordism, cbo.trivial-whitehead-group]
