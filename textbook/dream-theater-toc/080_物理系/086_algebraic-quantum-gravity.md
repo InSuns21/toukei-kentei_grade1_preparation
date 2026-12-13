@@ -14,3 +14,4 @@
 11. [AQG11 二重光的座標と自由初期データ](textbook/volumes/dream_thater/物理系/AQG/AQG11/index.md)
 12. [AQG12 光的制約方程式 I](textbook/volumes/dream_thater/物理系/AQG/AQG12/index.md)
 13. [AQG13 光的制約方程式 II](textbook/volumes/dream_thater/物理系/AQG/AQG13/index.md)
+14. [AQG14 特性初期値問題の局所存在](textbook/volumes/dream_thater/物理系/AQG/AQG14/index.md)

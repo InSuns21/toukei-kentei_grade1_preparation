@@ -1,0 +1,23 @@
+id: AQG14
+title: "特性初期値問題の局所存在"
+volume: foundations
+status: supplementary
+prerequisites: [AQG13, HPDE11]
+official_scope: []
+learning_objectives:
+  - 二枚の特性面と通常のCauchy面の初期データの違いを説明する
+  - 線形Goursat問題を積分方程式へ変換して存在一意性を証明する
+  - 横断微分を交差点データから逐次復元する
+  - Rendallの局所存在定理の適用条件と存在領域を説明する
+definitions:
+  - { id: AQG14-DEF-01, name: 長方形上のGoursat問題 }
+theorems:
+  - { id: AQG14-THM-01, name: 線形Goursat問題の存在一意性 }
+  - { id: AQG14-PROP-01, name: Goursatデータからの横断微分の回復 }
+  - { id: AQG14-THM-02, name: Rendallの特性初期値局所存在定理 }
+canonical_examples: [源付きスカラー波動, 定係数Goursat級数, Minkowski時空の交差球面]
+problem_patterns: [AQG14-SYMBOL, AQG14-SOURCE, AQG14-ONE-SIDE, AQG14-ITERATE, AQG14-JET, AQG14-STABILITY, AQG14-RADIUS, AQG14-APPLICATION]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
