@@ -28,3 +28,4 @@
 25. [MCR25 RSAとtrapdoor permutation](textbook/volumes/dream_thater/計算系/MCR/MCR25/index.md)
 26. [MCR26 ElGamal公開鍵暗号](textbook/volumes/dream_thater/計算系/MCR/MCR26/index.md)
 27. [MCR27 KEM・DEMとハイブリッド暗号](textbook/volumes/dream_thater/計算系/MCR/MCR27/index.md)
+28. [MCR28 選択暗号文安全性](textbook/volumes/dream_thater/計算系/MCR/MCR28/index.md)

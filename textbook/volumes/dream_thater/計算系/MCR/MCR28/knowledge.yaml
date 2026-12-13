@@ -1,0 +1,30 @@
+chapter: MCR28
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR25, MCR26, MCR27, MCR4]
+forward_references: []
+concepts:
+  - id: cryptography.public-key-ind-cca
+    name: "公開鍵暗号のIND-CCA1・IND-CCA2安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（公開鍵暗号のIND-CCA1・IND-CCA2安全性）"]
+    requires: [cryptography.public-key-ind-cpa, cryptography.distinguishing-advantage, cryptography.negligible-function]
+  - id: cryptography.public-key-security-hierarchy
+    name: "公開鍵暗号の安全性の包含関係"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（公開鍵暗号の安全性の包含関係）"]
+    requires: [cryptography.public-key-ind-cca, cryptography.public-key-ind-cpa]
+  - id: cryptography.cca1-cca2-separation
+    name: "余分な符号によるCCA1とCCA2の分離"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（余分な符号によるCCA1とCCA2の分離）"]
+    requires: [cryptography.public-key-ind-cca]
+  - id: cryptography.elgamal-not-cca2
+    name: "ElGamalのIND-CCA2安全性の欠如"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ElGamalのIND-CCA2安全性の欠如）"]
+    requires: [cryptography.public-key-ind-cca, cryptography.elgamal-encryption, cryptography.elgamal-correctness]
