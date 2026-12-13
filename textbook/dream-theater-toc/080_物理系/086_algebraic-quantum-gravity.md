@@ -17,3 +17,4 @@
 14. [AQG14 特性初期値問題の局所存在](textbook/volumes/dream_thater/物理系/AQG/AQG14/index.md)
 15. [AQG15 特性問題の評価と適用限界](textbook/volumes/dream_thater/物理系/AQG/AQG15/index.md)
 16. [AQG16 共変位相空間と光的流束](textbook/volumes/dream_thater/物理系/AQG/AQG16/index.md)
+17. [AQG17 光的境界項と変分原理](textbook/volumes/dream_thater/物理系/AQG/AQG17/index.md)

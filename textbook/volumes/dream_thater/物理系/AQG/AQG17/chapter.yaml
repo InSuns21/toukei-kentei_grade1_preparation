@@ -1,0 +1,23 @@
+id: AQG17
+title: "光的境界項と変分原理"
+volume: foundations
+status: supplementary
+prerequisites: [AQG16, AQG9]
+official_scope: []
+learning_objectives:
+  - 固定する境界データに応じてPalatini作用の境界変分を消す
+  - 適合四脚の法線接続と非アフィン係数の規格化変更を導出する
+  - 光的面の法線境界項を端の角項と面積変化項に分ける
+  - 角の面積と規格化のどちらを固定するかで残る変分を区別する
+definitions:
+  - { id: AQG17-DEF-01, name: 光的面に対する整合的な変分原理 }
+theorems:
+  - { id: AQG17-PROP-01, name: Palatiniの四脚固定境界項 }
+  - { id: AQG17-PROP-02, name: 光的法線の規格化と法線接続 }
+  - { id: AQG17-PROP-03, name: 法線境界項の端と面積変化 }
+canonical_examples: [平坦面の固定接続, 平坦面の法線ブースト, 面積が変化する光的面]
+problem_patterns: [AQG17-A01, AQG17-A02, AQG17-A03, AQG17-A04, AQG17-B01, AQG17-B02, AQG17-B03, AQG17-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
