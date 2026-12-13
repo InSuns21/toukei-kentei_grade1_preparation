@@ -156,13 +156,16 @@ $$
 
 Bの次元下界は $(1-4/b^2)d_T\le n\le d_T$ である。$b^2\ge8$ なら $1-4/b^2\ge1/2$ なので $n\le d_T\le2n$。また $M+L\ge0$ が成り立つ。
 
-二乗共体積の対数を $c$、指数の対数を $\delta$ と書く（両者は上界そのものではない）。固定した無限素点で独立な形式を $v_1,\ldots,v_n$ とし、そのHermitian内積のGram行列を $G=(\langle v_i,v_j\rangle)_{i,j=1}^n$ とする。独立性と内積の正定値性から $G$ は正定値で、$\det G>0$ である。二乗共体積はこの行列式で表されるため、各形式の二乗ノルムが $\exp(M-T+L)$ 以下なら、Hadamardの不等式により
+二乗共体積と局所整数化の指数について、全無限素点・局所素点を通じた対数上界をそれぞれ $c,\delta$ と書く。[RHP18の局所損失の会計](../RHP18/index.md#prop-rhp18-determinant-budget) と同様に指数の寄与には係数2が付く。固定した無限素点で独立な形式を $v_1,\ldots,v_n$ とし、そのHermitian内積のGram行列を $G=(\langle v_i,v_j\rangle)_{i,j=1}^n$ とする。独立性と内積の正定値性から $G$ は正定値で、$\det G>0$ である。二乗共体積はこの行列式で表される。[複素Gram–Schmidt直交化](../../../基礎科目/LA/LA5/index.md#thm-la5-complex-gram-schmidt) で得た正規直交系を $e_1,\ldots,e_n$ とし、第2変数を線形とする内積で $B_{ji}=\langle e_j,v_i\rangle$ と置く。各 $v_i$ は $e_1,\ldots,e_i$ の張る空間にあるため $B$ は上三角で、$G=B^*B$（$B^*$ は共役転置）となる。各列の二乗ノルムが $\|v_i\|^2$ だから、$|B_{ii}|^2\le\|v_i\|^2$ である。各形式の二乗ノルムが $\exp(M-T+L)$ 以下なら
 
 $$
-\det G\le\prod_{i=1}^n\|v_i\|^2\le\exp(n(M-T+L)).
+\det G=|\det B|^2=\prod_{i=1}^n|B_{ii}|^2
+\le\prod_{i=1}^n\|v_i\|^2\le\exp(n(M-T+L)).
 $$
 
-全無限素点で同じ上界を用いる [RHP31の共体積と指数の会計](../RHP31/index.md#thm-rhp31-star) から、対数の上界は $c\le n(M-T+L)$ となる。Aの指数評価はBの平行移動の個数と始域次元の積の上界 $5d_T\log(1+2b^2)$ に、一単位あたりの損失 $2fa(\log b)^3$ を掛けるので $\delta\le d_TI$ となる。Cは同じ独立族について $d_T(M-3L)\le c+2\delta$ を与える。
+これはHadamardの不等式のこの場合の導出である。
+
+全無限素点で同じ上界を用い、[RHP31の共体積と指数の会計](../RHP31/index.md#thm-rhp31-star) の入力として $c=n(M-T+L)$ を取れる。Aの指数評価はBの平行移動の個数と始域次元の積の上界 $5d_T\log(1+2b^2)$ に、一単位あたりの損失 $2fa(\log b)^3$ を掛けるので $\delta\le d_TI$ となる。Cは同じ独立族について $d_T(M-3L)\le c+2\delta$ を与える。
 
 Cによる下界とA/Bの上界を合わせると
 
