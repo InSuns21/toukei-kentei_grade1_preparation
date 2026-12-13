@@ -80,14 +80,34 @@ $$
 \longrightarrow H_2(M)\longrightarrow H_1(Y)=0.
 $$
 
-$H_2(C)=0$ なので、中央の包含誘導写像 $i_*:H_2(W;\mathbb Z)\to H_2(M;\mathbb Z)$ は完全性から単射かつ全射です。交叉形式を比較する際には、滑らかな多様体に対する横断交叉の定理を位相多様体 $M$ 全体へそのまま適用しません。$O=\operatorname{int}W$ と置くと、境界カラーにより $O\hookrightarrow W$ はホモトピー同値です。$O$ は $M$ と $W$ の二重化 $DW=W\cup_Y(-W)$ の共通の向き付き開部分です。
+$H_2(C)=0$ なので、中央の包含誘導写像
 
-[コンパクト支持の Poincaré 双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で、基底 $[\Sigma_i]$ の $O$ における代表の双対を $\alpha_i\in H_c^2(O;\mathbb Z)$ とします。開包含 $j:O\hookrightarrow X$（$X=M$ または $DW$）に対して、切除による支持付き類の延長を $j_!$ と書きます。[開包含に対する双対写像の構成](../../ATOP/ATOP36/index.md#atop36-duality-construction) により $D_X(j_!\alpha_i)=j_*D_O(\alpha_i)$ です。
+$$
+i_*:H_2(W;\mathbb Z)\to H_2(M;\mathbb Z)
+$$
+
+は完全性から単射かつ全射です。
+
+交叉形式を比較する際には、滑らかな多様体に対する横断交叉の定理を位相多様体 $M$ 全体へそのまま適用しません。$O=\operatorname{int}W$ と置くと、境界カラーにより $O\hookrightarrow W$ はホモトピー同値です。
+
+$O$ は $M$ と $W$ の二重化 $DW=W\cup_Y(-W)$ の共通の向き付き開部分です。
+
+[コンパクト支持の Poincaré 双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で、基底 $[\Sigma_i]$ の $O$ における代表の双対を $\alpha_i\in H_c^2(O;\mathbb Z)$ とします。
+
+開包含 $\iota:O\hookrightarrow X$（$X=M$ または $DW$）に対して、切除による支持付き類の延長を $\iota_!$ と書きます。これは小さい空間から大きい空間への写像です。
+
+双対写像を $D_X,D_O$ とすると、[開包含に対する双対写像の構成](../../ATOP/ATOP36/index.md#atop36-duality-construction) により
+
+$$
+D_X(\iota_!\alpha_i)=\iota_*D_O(\alpha_i).
+$$
+
+ここで $\iota_*$ はホモロジーの包含誘導写像です。
 
 二つの類の支持を含むコンパクト集合 $K\subset O$ を取れば、cup積も $K$ に支持を持ちます。切除と評価の自然性により、$[X]$ を $K$ 上の相対基本類へ移して評価すると
 
 $$
-\langle j_!\alpha_i\smile j_!\alpha_j,[X]\rangle
+\langle \iota_!\alpha_i\smile \iota_!\alpha_j,[X]\rangle
 =\langle \alpha_i\smile\alpha_j,[O]_K\rangle.
 $$
 
@@ -127,7 +147,17 @@ $$
 
 実現する $M$ があるとします。[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) によって $Q_M$ は単模であり、等長な $Q$ も単模です。
 
-$Q$ が偶なら、Poincaré双対でコホモロジーへ移した形式についても、任意の $x\in H^2(M;\mathbb Z)$ で $Q_M(x,x)\equiv0\pmod2$ です。$\rho:H^2(M;\mathbb Z)\to H^2(M;\mathbb Z/2)$ を係数還元、$w_2$ を安定な位相的接束の第二Stiefel–Whitney類、$[M]_2$ を二元係数の基本類とします。$\smile$ はcup積、山括弧はコホモロジー類の基本類への評価です。TOP4D3 第5節で扱った位相版 Wu 公式（滑らかな場合の公式をそのまま仮定するのではなく、位相版を外部入力とする）により
+$Q$ が偶なら、Poincaré双対でコホモロジーへ移した形式についても、任意の $x\in H^2(M;\mathbb Z)$ で $Q_M(x,x)\equiv0\pmod2$ です。
+
+係数還元を
+
+$$
+\rho:H^2(M;\mathbb Z)\to H^2(M;\mathbb Z/2)
+$$
+
+と書き、$w_2$ を安定な位相的接束の第二Stiefel–Whitney類、$[M]_2$ を二元係数の基本類とします。$\smile$ はcup積、山括弧はコホモロジー類の基本類への評価です。
+
+TOP4D3 第5節で扱った位相版 Wu 公式（滑らかな場合の公式をそのまま仮定するのではなく、位相版を外部入力とする）により
 
 $$
 \langle w_2\smile\rho x,[M]_2\rangle
