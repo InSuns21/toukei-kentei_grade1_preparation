@@ -523,7 +523,13 @@ $$
 D\mathcal F[h]=-\int_M\langle h,A\rangle\,dm.
 $$
 
-重み付き内積に [Cauchy--Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。$\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。$g(s)=g+sh$ と体積比による $f(s)$ の構成（第2節）でこの方向は実現します。$\|A\|_m=0$ なら連続性により $A=0$ で全方向の導関数は零です。
+重み付き内積に [Cauchy--Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると絶対値は $\|h\|_m\|A\|_m=\|A\|_m$ 以下です。
+
+$\|A\|_m>0$ なら $h=-A/\|A\|_m$ と取るとノルム1、導関数は $\|A\|_m$ です。
+
+$g(s)=g+sh$ と体積比による $f(s)$ の構成（第2節）でこの方向は実現します。
+
+$\|A\|_m=0$ なら連続性により $A=0$ で全方向の導関数は零です。
 
 **第2問**：実際の変分は $h_0=-2\operatorname{Ric}$、$v_0=-\Delta f+|\nabla f|^2-R$ です。[微分同相方向の変分](#prop-pcp2-diffeomorphism) を加えると $h=-2A$、$v=-\Delta f-R$。$\operatorname{tr}_g h/2=v$ なので測度固定であり、$A\ne0$ なら第1問の最大方向と同じ向きです。
 
