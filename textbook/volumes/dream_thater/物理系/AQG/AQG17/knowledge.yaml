@@ -1,0 +1,29 @@
+chapter: AQG17
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG16, AQG9]
+concepts:
+  - id: aqg.null-boundary-variational-principle
+    name: 光的面に対する整合的な変分原理
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（光的面に対する整合的な変分原理）]
+    requires: [aqg.palatini-symplectic-potential, aqg.null-hypersurface-induced-form]
+  - id: aqg.palatini-fixed-tetrad-boundary-term
+    name: Palatiniの四脚固定境界項
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Palatiniの四脚固定境界項）]
+    requires: [aqg.null-boundary-variational-principle, aqg.palatini-symplectic-potential]
+  - id: aqg.null-normal-boost-connection
+    name: 光的法線の規格化と法線接続
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的法線の規格化と法線接続）]
+    requires: [aqg.tetrad-spin-connection, aqg.tetrad-connection-identification, aqg.transverse-cut-metric, aqg.null-normal-geodesic]
+  - id: aqg.null-normal-boundary-corner-balance
+    name: 法線境界項の端と面積変化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（法線境界項の端と面積変化）]
+    requires: [aqg.palatini-fixed-tetrad-boundary-term, aqg.null-normal-boost-connection, geometry.general-stokes-theorem]
