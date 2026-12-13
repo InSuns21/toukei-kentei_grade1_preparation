@@ -1,0 +1,27 @@
+id: TOP4D16
+title: "4次元topological surgeryと5次元topological h-cobordismの適用条件"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D15, CBO10]
+official_scope: []
+learning_objectives:
+  - 標構付き球面手術の貼り合わせと5次元の手術跡を説明する
+  - 法円周と幾何的双対による手術前後の基本群の保存を証明する
+  - 球面埋込み定理の自己交叉と標構の条件を検査する
+  - good group に対する4次元位相手術の入力と出力を区別する
+  - 5次元位相 s-cobordism の条件を検査し単連結の場合の同相を導く
+definitions:
+  - { id: TOP4D16-DEF-01, name: "4次元の球面手術" }
+theorems:
+  - { id: TOP4D16-PROP-01, name: "手術前後の基本群と法円周" }
+  - { id: TOP4D16-PROP-02, name: "幾何的双対による基本群の保存" }
+  - { id: TOP4D16-THM-01, name: "手術用球面の埋込み" }
+  - { id: TOP4D16-THM-02, name: "good group に対する4次元位相手術" }
+  - { id: TOP4D16-THM-03, name: "5次元位相 s-cobordism 定理" }
+  - { id: TOP4D16-COR-01, name: "単連結5次元位相 h-cobordism の積性" }
+canonical_examples: [積球面の手術, 法円周の正規閉包, 単連結位相h-cobordism]
+problem_patterns: [TOP4D16-A1, TOP4D16-A2, TOP4D16-A3, TOP4D16-A4, TOP4D16-B1, TOP4D16-B2, TOP4D16-B3, TOP4D16-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
