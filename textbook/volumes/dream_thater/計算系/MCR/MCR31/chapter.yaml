@@ -1,0 +1,23 @@
+id: MCR31
+title: "一方向関数からの署名"
+volume: foundations
+status: supplementary
+prerequisites: [MCR5, MCR16, MCR30]
+official_scope: []
+learning_objectives:
+  - Lamport一回署名の生成・検証・鍵と署名のサイズを計算できる
+  - 一方向性への帰着と埋め込み位置の確率損失を再構成できる
+  - Merkle木署名の構成と耐衝突性・一回偽造困難性への帰着を証明できる
+  - 鍵の再使用と状態管理の失敗を説明し有限回署名の安全性を評価できる
+definitions:
+  - { id: MCR31-DEF-01, name: "Lamport一回署名" }
+  - { id: MCR31-DEF-02, name: "Merkle木署名" }
+theorems:
+  - { id: MCR31-THM-01, name: "Lamport一回署名の安全性" }
+  - { id: MCR31-THM-02, name: "有限回Merkle木署名の安全性" }
+canonical_examples: [ビット順の反転, 二葉の署名木, 状態の再使用]
+problem_patterns: [MCR31-A01, MCR31-A02, MCR31-A03, MCR31-A04, MCR31-B01, MCR31-B02, MCR31-B03, MCR31-B04, MCR31-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
