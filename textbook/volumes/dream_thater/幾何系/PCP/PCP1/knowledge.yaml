@@ -1,0 +1,31 @@
+chapter: PCP1
+scope: dream-theater
+coverage: complete
+prerequisites: [RFL2, RFL6, GA5]
+forward_references: []
+concepts:
+  - id: perelman.conjugate-heat
+    name: 共役熱方程式
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, ricci-flow.flow-variations, geometry.laplace-beltrami]
+  - id: perelman.conjugate-heat-duality
+    name: 共役熱方程式の積分恒等式と質量保存
+    kind: theorem
+    introduction: formal
+    requires: [perelman.conjugate-heat, ricci-flow.flow-variations, geometric-analysis.green-second]
+  - id: perelman.conjugate-heat-positivity
+    name: 共役熱方程式の正値性の保存
+    kind: proposition
+    introduction: formal
+    requires: [perelman.conjugate-heat]
+  - id: perelman.log-density
+    name: Perelmanの対数密度
+    kind: definition
+    introduction: formal
+    requires: [perelman.conjugate-heat-duality]
+  - id: perelman.log-density-evolution
+    name: Perelmanの対数密度の発展式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.log-density, perelman.conjugate-heat]

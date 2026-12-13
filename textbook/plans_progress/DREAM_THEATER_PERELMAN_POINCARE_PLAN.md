@@ -1,6 +1,6 @@
 # DREAM THEATER — PCP — PerelmanのRicciフローとPoincaré予想（30講）
 
-2026-11-29 分冊。設計済・未着手。 元の[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
+2026-11-29 分冊。進行中（2026-12-13 PCP1着手）。 元の[FOUR FRONTIERS横断ルート](DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の講義ID・講数を維持する。
 
 ## 1. 中心問い・前提とシラバス
 
