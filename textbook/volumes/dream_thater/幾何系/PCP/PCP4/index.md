@@ -112,12 +112,12 @@ $$
 > 向き付き滑らかな閉 $n$ 次元 Riemann 多様体 $(M,g)$、$\tau>0$、滑らかな非負実関数 $v$ が与えられ、$\int_M v^2dV_g=1$ とする。
 > $R$ をスカラー曲率として、次の量を考える。零点では $0\log0=0$ とする。
 
-$
+$$
 \begin{aligned}
 W_\tau(v)={}&\tau\int_M(4|\nabla v|^2+Rv^2)dV_g\\
 &-\int_Mv^2\log v^2dV_g-\frac n2\log(4\pi\tau)-n.
 \end{aligned}
-$
+$$
 
 > このとき
 
@@ -290,9 +290,9 @@ $$
 >
 > $n\ge3$ の向き付き滑らかな閉 Riemann 多様体上ですべての滑らかな実関数 $w$ について、$p=2n/(n-2)$ と定数 $C>0$ による次の評価が成立するとする。
 
-$
+$$
 \|w\|_p^2\le C\int_M (|\nabla w|^2+w^2)dV_g.
-$
+$$
 
 > 滑らかな正関数 $v$ が $\int_Mv^2dV_g=1$ を満たし、$E=\int_M|\nabla v|^2dV_g$ とすると
 
