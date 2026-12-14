@@ -238,10 +238,10 @@ Adriazola の [固定版の研究状況](https://github.com/jimjamzola/RH-Alpoge
 
 ここで $k\ge2,m\ge1$ とし、次の尺度を使う。
 
-$
+$$
 \Delta=\lceil x^{c_D}\rceil,\qquad
 h=2\lceil x^{c_h}\rceil.
-$
+$$
 
 Lean の Fin は0始まりなので、本節の $j$ は $0\le j<m$ とする。$B_\tau$ は整数の初期値である。
 
