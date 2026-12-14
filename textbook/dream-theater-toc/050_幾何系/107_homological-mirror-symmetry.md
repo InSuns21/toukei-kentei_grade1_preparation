@@ -12,3 +12,4 @@
 9. [HM1-09 三角形の計数と$\mu^2$、楕円曲線での積の例](textbook/volumes/dream_thater/幾何系/HM/HM1-09/index.md)
 10. [HM1-10 多角形計数と高次$\mu^k$、境界分裂から$A_\infty$恒等式](textbook/volumes/dream_thater/幾何系/HM/HM1-10/index.md)
 11. [HM1-11 向き・spin・grading・局所系と符号の管理](textbook/volumes/dream_thater/幾何系/HM/HM1-11/index.md)
+12. [HM1-12 曲率項とbounding cochain、Floer理論の障害](textbook/volumes/dream_thater/幾何系/HM/HM1-12/index.md)

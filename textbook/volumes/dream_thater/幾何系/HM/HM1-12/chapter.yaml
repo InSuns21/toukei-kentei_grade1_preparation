@@ -1,0 +1,25 @@
+id: "HM1-12"
+title: "曲率項とbounding cochain、Floer理論の障害"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-11]
+official_scope: []
+learning_objectives:
+  - 完全性を外したとき円板泡が境界計数に加わる理由を説明できる
+  - 曲率付きA∞代数の零入力と一入力の恒等式を展開できる
+  - Maurer–Cartan 方程式の収束と障害を具体的に判定できる
+  - 挿入和による変形の恒等式と微分の二乗零を証明できる
+  - 平坦トーラスの泡の排除と弱い障害消去の条件を区別できる
+definitions:
+  - { id: HM1-12-DEF-01, name: "曲率付きA∞代数" }
+  - { id: HM1-12-DEF-02, name: "bounding cochain" }
+theorems:
+  - { id: HM1-12-PROP-01, name: "曲率と微分の二乗" }
+  - { id: HM1-12-THM-01, name: "bounding cochain による曲率の消去" }
+  - { id: HM1-12-PROP-02, name: "平坦トーラスの直線境界の泡の排除" }
+canonical_examples: [単位円板の正面積, 曲率付き写像代数, 平坦トーラスの直線境界]
+problem_patterns: [HM1-12-A01, HM1-12-A02, HM1-12-A03, HM1-12-A04, HM1-12-B01, HM1-12-B02, HM1-12-B03, HM1-12-B04, HM1-12-B05, HM1-12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

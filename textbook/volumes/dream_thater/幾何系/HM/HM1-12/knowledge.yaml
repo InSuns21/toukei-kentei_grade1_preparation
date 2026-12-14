@@ -1,0 +1,30 @@
+chapter: HM1-12
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-11]
+concepts:
+  - id: hms.curved-ainfty-algebra
+    name: 曲率付きA∞代数
+    kind: definition
+    introduction: formal
+    requires: [hms.suspended-stasheff-identities]
+  - id: hms.curvature-square
+    name: 曲率と微分の二乗
+    kind: proposition
+    introduction: formal
+    requires: [hms.curved-ainfty-algebra]
+  - id: hms.bounding-cochain
+    name: bounding cochain
+    kind: definition
+    introduction: formal
+    requires: [hms.curved-ainfty-algebra]
+  - id: hms.bounding-cochain-twist
+    name: bounding cochain による曲率の消去
+    kind: theorem
+    introduction: formal
+    requires: [hms.bounding-cochain, hms.curvature-square]
+  - id: hms.torus-line-no-bubbles
+    name: 平坦トーラスの直線境界の泡の排除
+    kind: proposition
+    introduction: formal
+    requires: [hms.torus-line-floer-cohomology]
