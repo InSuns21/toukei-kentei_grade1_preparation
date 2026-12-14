@@ -1,0 +1,32 @@
+id: MCR36
+title: "IDベース・属性ベース暗号"
+volume: foundations
+status: supplementary
+prerequisites: [MCR20, MCR25, MCR28, MCR34]
+official_scope: []
+learning_objectives:
+  - IBEの4アルゴリズムとペアリングによる正当性を導出できる
+  - 選択IDと適応IDの違いおよびDBDHからの選択ID安全性帰着を説明できる
+  - CP-ABEとKP-ABEを区別し単調アクセス構造を線形分散で表現できる
+  - 線形分散の復元と非許可集合の秘匿を証明できる
+  - CP-ABEの復号式を導出し結託耐性と正当性を区別できる
+definitions:
+  - { id: MCR36-DEF-01, name: "IDベース暗号" }
+  - { id: MCR36-DEF-02, name: "ペアリング型IDベース暗号" }
+  - { id: MCR36-DEF-03, name: "選択ID・適応IDの識別安全性" }
+  - { id: MCR36-DEF-04, name: "判定双線形Diffie–Hellman問題" }
+  - { id: MCR36-DEF-05, name: "単調アクセス構造" }
+  - { id: MCR36-DEF-06, name: "属性ベース暗号" }
+  - { id: MCR36-DEF-07, name: "線形秘密分散によるアクセス構造" }
+  - { id: MCR36-DEF-08, name: "線形分散を用いるCP-ABE構成" }
+theorems:
+  - { id: MCR36-THM-01, name: "ペアリング型IDベース暗号の正当性" }
+  - { id: MCR36-THM-02, name: "DBDH仮定からの選択ID安全性" }
+  - { id: MCR36-THM-03, name: "線形秘密分散の復元と非許可集合の秘匿" }
+  - { id: MCR36-THM-04, name: "線形分散型CP-ABEの正当性" }
+canonical_examples: [法7のIBE, 選択ID実験, 法7の線形分散, 法7のCP-ABE]
+problem_patterns: [MCR36-A01, MCR36-A02, MCR36-A03, MCR36-A04, MCR36-B01, MCR36-B02, MCR36-B03, MCR36-B04, MCR36-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

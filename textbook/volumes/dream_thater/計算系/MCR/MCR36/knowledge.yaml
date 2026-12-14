@@ -1,0 +1,78 @@
+chapter: MCR36
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR20, MCR25, MCR28, MCR34]
+forward_references: []
+concepts:
+  - id: cryptography.ibe
+    name: "IDベース暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（IDベース暗号）"]
+    requires: [cryptography.public-key-ind-cpa]
+  - id: cryptography.bf
+    name: "ペアリング型IDベース暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ペアリング型IDベース暗号）"]
+    requires: [cryptography.ibe, cryptography.pairing]
+  - id: cryptography.ibe-correctness
+    name: "ペアリング型IDベース暗号の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ペアリング型IDベース暗号の正当性）"]
+    requires: [cryptography.bf, cryptography.pairing-exponents]
+  - id: cryptography.ibe-security
+    name: "選択ID・適応IDの識別安全性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（選択ID・適応IDの識別安全性）"]
+    requires: [cryptography.ibe, cryptography.public-key-ind-cpa]
+  - id: cryptography.dbdh
+    name: "判定双線形Diffie–Hellman問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（判定双線形Diffie–Hellman問題）"]
+    requires: [cryptography.pairing-exponents]
+  - id: cryptography.selective
+    name: "DBDH仮定からの選択ID安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（DBDH仮定からの選択ID安全性）"]
+    requires: [cryptography.bf, cryptography.ibe-security, cryptography.dbdh, cryptography.fresh-oracle-programming]
+  - id: cryptography.access
+    name: "単調アクセス構造"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（単調アクセス構造）"]
+    requires: []
+  - id: cryptography.abe
+    name: "属性ベース暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（属性ベース暗号）"]
+    requires: [cryptography.access]
+  - id: cryptography.linear-policy
+    name: "線形秘密分散によるアクセス構造"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（線形秘密分散によるアクセス構造）"]
+    requires: [cryptography.access]
+  - id: cryptography.reconstruction
+    name: "線形秘密分散の復元と非許可集合の秘匿"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線形秘密分散の復元と非許可集合の秘匿）"]
+    requires: [cryptography.linear-policy]
+  - id: cryptography.waters
+    name: "線形分散を用いるCP-ABE構成"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（線形分散を用いるCP-ABE構成）"]
+    requires: [cryptography.abe, cryptography.linear-policy, cryptography.pairing]
+  - id: cryptography.abe-correctness
+    name: "線形分散型CP-ABEの正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線形分散型CP-ABEの正当性）"]
+    requires: [cryptography.waters, cryptography.reconstruction, cryptography.pairing-exponents]
