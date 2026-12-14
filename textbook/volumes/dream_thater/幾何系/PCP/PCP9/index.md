@@ -11,7 +11,7 @@
 
 ## 2. 簡約体積
 
-平坦空間の熱核に似た密度を作ります。通常の熱核は質量を保存しますが、曲線最小化で作る密度には同じ規格化を課さず、その質量そのものを幾何の指標にします。簡約距離 $l(q,\tau)$ が有限で可測なら、その指数 $e^{-l}$ は正の可測関数です。時刻だけで決まる係数を掛けたものを簡約密度と呼び、現在の体積要素に関して積分した量を簡約体積とします。
+平坦空間の熱核に似た密度を作ります。通常の熱核は質量を保存しますが、曲線最小化で作る密度には同じ規格化を課さず、その質量そのものを幾何の指標にします。簡約距離 $l(q,\tau)$ が有限で可測なら、その指数 $e^{-l}$ は正の可測関数です。時刻だけで決まる係数を掛けた密度を、現在の体積要素に関して積分します。このように曲線の情報を空間全体の一つの数に集約します。
 
 <a id="def-pcp9-reduced-volume"></a>
 
@@ -244,7 +244,7 @@ $$
 
 ここで線形一様放物型方程式の内部正則性を用います（外部入力：Ye, *On the l-function and the reduced volume of Perelman I*, Theorem 4.9 の証明で使う弱解から滑らかな解への正則性）。局所座標のコンパクトな部分円柱では主係数 $g^{ij}$ は滑らかで一様正定値、下位係数も滑らか、$u$ は局所 Lipschitz なので局所弱解のエネルギー空間に属します。従って円柱内部で $u$ は滑らかです。正値性により $l=-\log u-\frac n2\log(4\pi\tau)$ も滑らかです。
 
-[簡約距離の微分不等式](../PCP8/index.md#thm-pcp8-reduced-inequality) の直後で導いた時間微分の恒等式を使います。また、$u>0$ なので簡約密度の対数表示を微分すると
+滑らかな点での時間微分は [簡約距離の微分不等式](../PCP8/index.md#thm-pcp8-reduced-inequality) の証明に続く計算で求めています。また、$u>0$ なので簡約密度の対数表示を微分すると
 
 $$
 \frac{\partial_\tau u}{u}=-\frac n{2\tau}-\partial_\tau l,
@@ -299,7 +299,7 @@ $$
 \partial_\tau g_\tau=\frac1\tau g_\tau-2\nabla^2l.
 $$
 
-[計量の Lie 微分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) を勾配に適用すると $\mathcal L_{\nabla l}g_\tau=2\nabla^2l$ です。$\phi_\tau$ を、基準時刻 $a_0\in(a,b)$ で恒等写像となる時間依存ベクトル場 $\nabla l$ の流れ、すなわち $\partial_\tau\phi_\tau(x)=\nabla l(\phi_\tau(x),\tau)$ の解とします。[時間依存引き戻しの微分公式](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) を適用すると
+[計量の Lie 微分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) を勾配に適用すると $\mathcal L_{\nabla l}g_\tau=2\nabla^2l$ です。$\phi_\tau$ を、基準時刻 $a_0\in(a,b)$ で恒等写像となる各時刻の勾配 $\nabla l(\cdot,\tau)$ を速度とする流れ、すなわち $\partial_\tau\phi_\tau(x)=\nabla l(\phi_\tau(x),\tau)$ の解とします。計量自体の変化と写像の変化を足す [引き戻しの時間微分](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) は次の式になります。
 
 $$
 \partial_\tau(\phi_\tau^*g_\tau)
@@ -521,7 +521,7 @@ $$
 \partial_\tau g=2\operatorname{Ric}=g/\tau-2\nabla^2l.
 $$
 
-$\nabla l$ の時間依存流れを $\phi_\tau$ とし、$\phi_{a_0}=\mathrm{id}$ とします。[計量の Lie 微分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) が $2\nabla^2l$ となることと、[時間依存引き戻しの微分公式](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) を使うと
+$\nabla l$ の時間依存流れを $\phi_\tau$ とし、$\phi_{a_0}=\mathrm{id}$ とします。[微分同相に沿う計量の変分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) が $2\nabla^2l$ となります。第5節と同じ [引き戻しの時間微分](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) で $\partial_\tau(\phi_\tau^*g_\tau)=\phi_\tau^*(g_\tau/\tau)$ となるので、積を微分します。
 
 $$
 \partial_\tau(\tau^{-1}\phi_\tau^*g_\tau)
