@@ -31,7 +31,7 @@ $$
 \delta_\lambda\omega=d\lambda+[\omega,\lambda]=D\lambda.
 $$
 
-括弧は行列の交換子です。共変外微分 $D$ は内部添字に接続を作用させる外微分で、0形式の $\lambda$ では上式になります。2形式 $P$ には下付き添字ごとに双対表現の接続が作用します。
+括弧は行列の交換子です。共変外微分 $D$ は内部添字に接続を作用させる外微分で、0形式の $\lambda$ では上式になります。2形式 $P$ には下付き添字ごとに逆行列に対応する接続が作用します。具体的には $(DP)_{cd}=dP_{cd}-\omega^a{}_c\wedge P_{ad}-\omega^a{}_d\wedge P_{ca}$ です。
 
 縮約を $\langle P,\lambda\rangle=P_{cd}\lambda^{cd}$ と書き、全内部添字を総和します。$P$ と接続変分の縮約では外積も含めます。Lorentz変換で上下の内部添字の変換が打ち消し合うため、この縮約は不変です。ここで知りたいのは、$\delta_\lambda$ を第2引数に入れた流です。
 
@@ -472,7 +472,7 @@ $$
 F_N=\delta Q_{C_1}-\delta Q_{C_0}=\frac6\kappa.
 $$
 
-実際 $D\lambda=2Kds$、$\delta P_{01}=3dy\wedge dz/(2\kappa)$、$\delta\omega=0$ なので成分公式から流は $6ds\wedge dy\wedge dz/\kappa$ となり、積分しても一致します。[Palatiniの光的流束収支](../AQG16/index.md#thm-aqg16-null-balance)で保存を判断する際には、この非零の流束を含めた全側面の寄与が必要です。原始関数の存在は流束の消滅を保証しません。
+実際 $D\lambda=2Kds$、$\delta P_{01}=3dy\wedge dz/(2\kappa)$、$\delta\omega=0$ です。[Palatiniのシンプレクティック流の成分公式](../AQG16/index.md#prop-aqg16-palatini-current)に代入すると流は $6ds\wedge dy\wedge dz/\kappa$ となり、積分しても一致します。[Palatiniの光的流束収支](../AQG16/index.md#thm-aqg16-null-balance)で保存を判断する際には、この非零の流束を含めた全側面の寄与が必要です。原始関数の存在は流束の消滅を保証しません。
 <!-- solution-end -->
 
 境界があると、内部の変換を単に冗長な表示として除くことはできません。角の変分を許すかどうかが、切片形式の零方向と電荷を決めます。
