@@ -196,7 +196,12 @@ $$
 <!-- formal-statement-start -->
 > **命題（線形合同の方向変更費用）**
 >
-> $\mathcal O$ 上の自由加群の基底 $b_1,\ldots,b_h$ と整係数線形形式 $L$ を取る。非零の $a\in\mathcal O$ に対して、行列式が非零の整係数行列 $M$ で、変更後の全方向 $b'_i$ が $L(b'_i)\in a\mathcal O$ を満たし、$v(\det M)\le v(a)$ となるものが存在する。ここで $M$ は元の格子の自己同型である必要はない。有限個の条件について費用の和で同時に実現できる。
+> $\mathcal O$ 上の自由加群の基底 $b_1,\ldots,b_h$ と整係数線形形式 $L$ を取る。非零の $a\in\mathcal O$ に対し、行列式が非零の整係数行列 $M$ による方向変更で次の条件を同時に満たせる。
+$
+L(b'_i)\in a\mathcal O\quad(1\le i\le h),\qquad
+v(\det M)\le v(a).
+$
+> ここで $M$ は元の格子の自己同型である必要はない。有限個の条件について費用の和で同時に実現できる。
 <!-- formal-statement-end -->
 
 <!-- proof-start -->
