@@ -1,0 +1,24 @@
+id: AQG20
+title: "面積とLorentzブーストの共役性"
+volume: foundations
+status: supplementary
+prerequisites: [AQG19]
+official_scope: []
+learning_objectives:
+  - 光的法線の尺度と法線ブースト座標を対応させる
+  - 四脚の内部添字の縮約から角形式の係数と向きを導出する
+  - 一定ブーストと面積の共役性を許容解族で検算する
+  - 重み付き面積の電荷と場依存重みの積分可能性の障害を区別する
+  - 二角の向きと面積整合から相対ブーストの商形式を計算する
+definitions:
+  - { id: AQG20-DEF-01, name: 角の法線ブースト座標 }
+theorems:
+  - { id: AQG20-PROP-01, name: 面積密度とブーストの角形式 }
+  - { id: AQG20-PROP-02, name: 一定ブーストと面積の共役性 }
+  - { id: AQG20-PROP-03, name: 重み付き面積による法線ブースト電荷 }
+canonical_examples: [光的法線の尺度変換, 平坦トーラス解族, 重み付き面積]
+problem_patterns: [AQG20-A01, AQG20-A02, AQG20-A03, AQG20-A04, AQG20-B01, AQG20-B02, AQG20-B03, AQG20-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

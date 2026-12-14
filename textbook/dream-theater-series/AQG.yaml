@@ -82,7 +82,7 @@ chapters:
     title: "重力のエッジモード"
   - id: AQG20
     path: textbook/volumes/dream_thater/物理系/AQG/AQG20
-    status: planned
+    status: completed
     title: "面積とLorentzブーストの共役性"
   - id: AQG21
     path: textbook/volumes/dream_thater/物理系/AQG/AQG21

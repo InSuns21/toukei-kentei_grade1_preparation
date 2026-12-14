@@ -1,0 +1,29 @@
+chapter: AQG20
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG19]
+concepts:
+  - id: aqg.normal-boost-coordinate
+    name: 角の法線ブースト座標
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（角の法線ブースト座標）]
+    requires: [aqg.lorentz-edge-frame, aqg.null-normal-boost-connection]
+  - id: aqg.area-boost-corner-form
+    name: 面積密度とブーストの角形式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積密度とブーストの角形式）]
+    requires: [aqg.normal-boost-coordinate, aqg.lorentz-edge-potential, aqg.fixed-lorentz-surface-charge]
+  - id: aqg.constant-area-boost-pair
+    name: 一定ブーストと面積の共役性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（一定ブーストと面積の共役性）]
+    requires: [aqg.area-boost-corner-form, aqg.abelian-edge-reduction]
+  - id: aqg.weighted-boost-charge
+    name: 重み付き面積による法線ブースト電荷
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（重み付き面積による法線ブースト電荷）]
+    requires: [aqg.area-boost-corner-form, aqg.edge-right-charge]
