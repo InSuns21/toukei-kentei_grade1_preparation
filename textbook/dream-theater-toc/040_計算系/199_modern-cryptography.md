@@ -34,3 +34,4 @@
 31. [MCR31 一方向関数からの署名](textbook/volumes/dream_thater/計算系/MCR/MCR31/index.md)
 32. [MCR32 Schnorr・DSA系署名](textbook/volumes/dream_thater/計算系/MCR/MCR32/index.md)
 33. [MCR33 楕円曲線暗号](textbook/volumes/dream_thater/計算系/MCR/MCR33/index.md)
+34. [MCR34 双線形写像とpairing](textbook/volumes/dream_thater/計算系/MCR/MCR34/index.md)
