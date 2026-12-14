@@ -1,0 +1,25 @@
+id: AQG21
+title: "簡約シンプレクティック形式"
+volume: foundations
+status: supplementary
+prerequisites: [AQG12, AQG13, AQG16, AQG20]
+official_scope: []
+learning_objectives:
+  - 制約解の代入と許容変分への引き戻しを区別する
+  - 光的制約項と媒介変換の端点項を導出する
+  - 面積制約の線形応答を初期条件付き積分核で計算する
+  - 放射形式の混合項と境界項を導出する
+  - 有限模型の核と商を計算し全解空間への適用条件を区別する
+definitions: []
+theorems:
+  - { id: AQG21-PROP-01, name: 光的制約を解いた族への形式の引き戻し }
+  - { id: AQG21-PROP-02, name: 光的制約項と再媒介後のポテンシャル }
+  - { id: AQG21-PROP-03, name: 光的面積制約の線形応答 }
+  - { id: AQG21-PROP-04, name: 面積応答を含む放射2形式 }
+  - { id: AQG21-PROP-05, name: 積座標での光的データの零方向簡約 }
+canonical_examples: [制約グラフへの引き戻し, 一方向の面積応答, 放射二モードと角の有限模型]
+problem_patterns: [AQG21-A01, AQG21-A02, AQG21-A03, AQG21-A04, AQG21-B01, AQG21-B02, AQG21-B03, AQG21-B04, AQG21-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
