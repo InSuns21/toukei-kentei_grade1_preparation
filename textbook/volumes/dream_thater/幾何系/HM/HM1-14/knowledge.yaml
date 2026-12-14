@@ -1,0 +1,25 @@
+chapter: HM1-14
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-13, HM1-03]
+concepts:
+  - id: hms.factor-line-bundle
+    name: 乗法因子による線束
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.invertible-sheaf]
+  - id: hms.factor-line-bundle-sections
+    name: 乗法因子線束の切断次元
+    kind: theorem
+    introduction: formal
+    requires: [hms.factor-line-bundle]
+  - id: hms.factor-line-bundle-degree
+    name: 乗法因子線束の次数
+    kind: proposition
+    introduction: formal
+    requires: [hms.factor-line-bundle-sections]
+  - id: hms.factor-line-bundle-isomorphism
+    name: 同次数の乗法因子線束の同型判定
+    kind: proposition
+    introduction: formal
+    requires: [hms.factor-line-bundle-sections]

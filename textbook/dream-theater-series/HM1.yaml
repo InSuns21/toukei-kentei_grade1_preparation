@@ -59,7 +59,7 @@ chapters:
     title: "Fukaya圏の対象・射・合成を正確に組み立てる"
   - id: HM1-14
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-14
-    status: planned
+    status: completed
     title: "楕円曲線の直線Lagrange部分多様体とdual torusの線束"
   - id: HM1-15
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-15
