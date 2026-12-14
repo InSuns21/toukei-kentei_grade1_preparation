@@ -234,7 +234,16 @@ Adriazola の [固定版の研究状況](https://github.com/jimjamzola/RH-Alpoge
 
 ## 5. HCValの節点を同じデータで扱う
 
-原版 [HCVal](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/PairRowIffQdRows.lean) は、$D$ に付随する埋め込みラベル $\tau$ と、各位置の重みを指定する。ここで $k\ge2,m\ge1$、$\Delta=\lceil x^{c_D}\rceil$、$h=2\lceil x^{c_h}\rceil$。Lean の Fin は0始まりなので、本節の $j$ は $0\le j<m$ とする。$B_\tau$ は整数の初期値である。
+原版 [HCVal](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/PairRowIffQdRows.lean) は、$D$ に付随する埋め込みラベル $\tau$ と、各位置の重みを指定する。
+
+ここで $k\ge2,m\ge1$ とし、次の尺度を使う。
+
+$
+\Delta=\lceil x^{c_D}\rceil,\qquad
+h=2\lceil x^{c_h}\rceil.
+$
+
+Lean の Fin は0始まりなので、本節の $j$ は $0\le j<m$ とする。$B_\tau$ は整数の初期値である。
 
 $$
 b_{\tau,j}=B_\tau+jh,\qquad
