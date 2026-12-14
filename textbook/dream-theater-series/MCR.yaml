@@ -151,7 +151,7 @@ chapters:
     title: "IDベース・属性ベース暗号"
   - id: MCR37
     path: textbook/volumes/dream_thater/計算系/MCR/MCR37
-    status: planned
+    status: completed
     title: "コミットメント"
   - id: MCR38
     path: textbook/volumes/dream_thater/計算系/MCR/MCR38

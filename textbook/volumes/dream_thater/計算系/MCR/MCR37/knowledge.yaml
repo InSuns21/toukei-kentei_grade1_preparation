@@ -1,0 +1,49 @@
+chapter: MCR37
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR4, MCR23]
+forward_references: []
+concepts:
+  - id: cryptography.commitment-scheme
+    name: "コミットメント方式"
+    aliases: ["コミットメント"]
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（コミットメント方式）"]
+    requires: [cryptography.security-parameter]
+  - id: cryptography.commitment-hiding
+    name: "コミットメントの秘匿性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（コミットメントの秘匿性）"]
+    requires: [cryptography.commitment-scheme, cryptography.computational-indistinguishability]
+  - id: cryptography.commitment-binding
+    name: "コミットメントの束縛性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（コミットメントの束縛性）"]
+    requires: [cryptography.commitment-scheme, cryptography.negligible-function]
+  - id: cryptography.pedersen-commitment
+    name: "Pedersenコミットメント"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Pedersenコミットメント）"]
+    requires: [cryptography.commitment-scheme, cryptography.discrete-logarithm-problem]
+  - id: cryptography.pedersen-hiding
+    name: "Pedersenコミットメントの完全秘匿性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Pedersenコミットメントの完全秘匿性）"]
+    requires: [cryptography.pedersen-commitment, cryptography.commitment-hiding]
+  - id: cryptography.pedersen-binding
+    name: "Pedersenコミットメントの計算量的束縛性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Pedersenコミットメントの計算量的束縛性）"]
+    requires: [cryptography.pedersen-commitment, cryptography.commitment-binding, cryptography.discrete-logarithm-problem]
+  - id: cryptography.pedersen-additivity
+    name: "Pedersenコミットメントの加法準同型性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Pedersenコミットメントの加法準同型性）"]
+    requires: [cryptography.pedersen-commitment]
