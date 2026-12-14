@@ -45,6 +45,11 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [perelman.reduced-distance, perelman.l-root-time]
+  - id: perelman.l-minimizer-existence
+    name: 閉多様体上の最小 L測地線の存在
+    kind: theorem
+    introduction: formal
+    requires: [perelman.l-root-time, perelman.reduced-distance, perelman.l-geodesic-equation]
   - id: perelman.l-endpoint-gradient
     name: 最小 L長さの終点微分
     kind: proposition
