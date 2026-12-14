@@ -8,7 +8,7 @@
 
 四次元の向き付き時空の一つの座標・四脚表示を取り、コンパクトな閉包を持つ領域を $U$ とします。場は閉包の近傍で滑らか、境界は区分的に滑らかとします。光的な境界片を $N$ とし、埋め込み $j:N\to M$ を固定します。以下では面の向きは領域の境界として誘導されるものとし、面の上の形式はすべて[微分形式の引き戻し](../../../幾何系/GEO/GEO7/index.md#def-geo7-pullback-form)で評価します。光的という条件は[AQG9の光的超曲面の定義](../AQG9/index.md#def-aqg9-null-induced-form)に従います。
 
-[AQG6のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)と同じく、内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ です。宇宙定数 $\Lambda$ も固定します。[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e$ と[内部計量保存接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega$ を独立に変分し、内部添字は0から3まで総和します。接続行列は混合添字 $\omega^c{}_d$ で表し、$\omega^{cd}=\omega^c{}_b\eta^{bd}$ は反対称です。
+[AQG6のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)と同じく、内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ です。宇宙定数 $\Lambda$ も固定します。[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e$ と[内部計量保存接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega$ を独立に変分し、内部添字は0から3まで総和します。接続行列は混合添字 $\omega^c{}_d$ で表し、$\omega_{cd}=\eta_{cb}\omega^b{}_d$ と $\omega^{cd}=\omega^c{}_b\eta^{bd}$ は反対称です。混合添字の行列自体は通常の反対称行列とは限りません。
 
 場の滑らかな族を $\phi_h=(e_h,\omega_h)$、$\phi=\phi_0$ とします。変分 $\delta$ は時空点を固定した $h=0$ での微分です。$d$ は逆に $h$ を固定した時空上の[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)です。
 
@@ -340,7 +340,7 @@ $$
 平坦四脚で面 $t=x=s$ を取る。面の内部に台を持つ滑らかな関数 $f$ に対し、接続の引き戻しの変分を零、四脚の変分を $j^*\delta e^2=f\,dy$ とする。他の境界の変分は零とする。元の作用の境界変分を求めよ。
 
 <!-- solution-start -->
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、$e^2$ を $(1+hf)dy$ にすれば、十分小さいパラメータ $h$ で光的性質と非退化性を保つ許容族になります。
+[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、$e^2$ を $(1+hf)dy$ にすれば、$f$ は有界なので $|h|\sup|f|<1$ なら $1+hf>0$ です。四脚の係数行列は可逆で向きも変わらず、面の誘導計量は $(1+hf)^2dy^2+dz^2$ で核は光線方向のままです。従って光的性質と非退化性を保つ許容族になります。
 <!-- solution-end -->
 
 <a id="ex-aqg17-a02"></a>
@@ -349,7 +349,7 @@ $$
 
 - Level: A
 
-平坦面 $t=x=s$ で $a=3ds$ とする。$0\le s\le2$、切断面は周期1の二次元トーラスで $\varepsilon=dy\wedge dz$ とする。$I_\perp$ を求めよ。
+平坦面 $t=x=s$ を $ds\wedge dy\wedge dz$ で向き付け、$a=3ds$ とする。$0\le s\le2$、切断面は周期1の二次元トーラスで $\varepsilon=dy\wedge dz$ とする。$I_\perp$ を求めよ。
 
 <!-- solution-start -->
 [四脚固定境界項](#prop-aqg17-fixed-tetrad)の直後で求めた $P_{01}=dy\wedge dz/(2\kappa)$ を用います。10成分との縮約は同じ寄与を二回含みます。従って
@@ -368,10 +368,10 @@ $$
 
 - Level: A
 
-平坦面で $e^0,e^1$ を $L_h=\exp(-hK)$ で変換する。$h=0$ での四脚変分を求め、誘導計量が固定されても四脚の引き戻しが固定されないことを確かめよ。
+平坦面の局所的な四脚と計量を比較する。$e^0,e^1$ を第3節の法線ブロック $L_h=\exp(-hK)$ で変換する。$h=0$ での四脚変分を求め、誘導計量が固定されても四脚の引き戻しが固定されないことを確かめよ。
 
 <!-- solution-start -->
-[光的法線の規格化と法線接続](#prop-aqg17-boost-connection)の行列 $K$ は $K^2=I_2$ なので指数関数の偶数次と奇数次を分けると $L_h=\cosh(h)I-\sinh(h)K$ です。面では $j^*dt=j^*dx=ds$ なので、変換後の引き戻しは
+[光的法線の規格化と法線接続](#prop-aqg17-boost-connection)の行列 $K$ は $K^2=I_2$ なので指数関数の偶数次と奇数次を分けると $L_h=\cosh(h)I_2-\sinh(h)K$ です。面では $j^*dt=j^*dx=ds$ なので、変換後の引き戻しは
 
 $$
 j^*e_h^0=j^*e_h^1=(\cosh h-\sinh h)ds=e^{-h}ds.
@@ -396,13 +396,13 @@ $$
 $\ell=\partial_s$、$a=2ds$、$\beta=-2s$ とする。捩率零で適合四脚の仮定を満たす場合の $\nu'$ を求めよ。
 
 <!-- solution-start -->
-[光的法線の規格化と法線接続](#prop-aqg17-boost-connection)によれば $\nu=a(\ell)=2$、$\ell(\beta)=-2$ です。従って
+[光的法線の規格化と法線接続](#prop-aqg17-boost-connection)によれば $\nu=a(\ell)=2ds(\partial_s)=2$ です。また $\ell(\beta)=\partial_s(-2s)=-2$ となります。従って
 
 $$
 \nu'=e^{-2s}(2-2)=0.
 $$
 
-新しい光線の接ベクトルは $e^{-2s}\partial_s$ であり、これがアフィン媒介の接ベクトルとなります。
+新しい光線の接ベクトルは $e^{-2s}\partial_s$ であり、これがアフィン媒介の接ベクトルとなります。[光的法線の測地線性](../AQG9/index.md#prop-aqg9-generator-geodesic)の媒介変更を使うと、新しい媒介変数 $\lambda$ は $ds/d\lambda=e^{-2s}>0$ を満たすので、局所的に $\lambda=e^{2s}/2$ と取れます。実際 $d\lambda/ds=e^{2s}$ の逆数が $ds/d\lambda$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg17-b01"></a>
@@ -485,7 +485,7 @@ $$
 
 周期1の切断面を持つ $N=[0,1]\times T^2$ とし、$\varepsilon=A\,dy\wedge dz$、$A>0$ は定数、$a=F(s)ds$ とする。端の倍率の対数を $\chi_0,\chi_1$ とし、第4節の $I_C$ を加える。$F$ は滑らかとする。
 
-1. $\beta(s)$ による規格化変更に対して $I_\perp+I_C$ が不変であることを直接示せ。
+1. 滑らかな関数 $\beta(s)$ による規格化変更に対して $I_\perp+I_C$ が不変であることを直接示せ。
 2. 独立な変分 $\delta A,\delta F,\delta\chi_i$ に対する第一変分を求めよ。
 3. 角で $\chi_i$ を固定する場合と $A$ を固定する場合の違いを説明せよ。
 
@@ -503,7 +503,7 @@ $$
 -\int_0^1\beta'(s)ds+\beta(1)-\beta(0)=0.
 $$
 
-次に括弧を $Q$ と置くと、固定区間で滑らかな変分を考えるため
+次に括弧を $Q$ と置き、$A_h,F_h(s),\chi_{i,h}$ の滑らかな族を考えます。変分は $s$ を固定して $h=0$ で微分します。積分区間が固定でコンパクトなので、変分と積分を交換でき、
 
 $$
 \delta Q=-\int_0^1\delta F(s)ds+\delta\chi_1-\delta\chi_0.
