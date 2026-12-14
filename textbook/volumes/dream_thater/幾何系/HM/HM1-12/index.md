@@ -47,6 +47,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hm1-12-curved-ainfty -->
+**定義の確認**。
+
 次の次数付き自由加群を考える。
 
 $$
@@ -168,6 +170,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hm1-12-bounding-cochain -->
+**定義の確認**。
+
 第3節の写像代数では $b=Q=tq$ を選べる。次数1で $tA^1$ に属し、$\mu^1(Q)=QQ+QQ=0$、$\mu^2(Q,Q)=Q^2$、高次演算は零である。従って $\mu^0+\mu^1(Q)+\mu^2(Q,Q)=Q^2+0+Q^2=0$。一方 $b=0$ は曲率 $Q^2\ne0$ を残すので条件を満たさない。
 <!-- definition-example-end -->
 
@@ -517,5 +521,5 @@ $$
 
 ## 参考文献
 
-- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, [Lagrangian Intersection Floer Theory: Anomaly and Obstruction](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484934490905), AMS/IP, 2009.
-- [D. Auroux, Lagrangian Floer Theory, from Geometry to Algebra and Back Again](https://epubs.siam.org/doi/full/10.1137/25M181526X) — 円板泡による障害と bounding cochain の幾何的背景。
+- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, [Lagrange交叉Floer理論：異常と障害（原著書誌）](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484934490905), AMS/IP, 2009.
+- [D. Auroux, Lagrange Floer理論：幾何から代数へ、そして再び幾何へ（原著）](https://epubs.siam.org/doi/full/10.1137/25M181526X) — 円板泡による障害と bounding cochain の幾何的背景。
