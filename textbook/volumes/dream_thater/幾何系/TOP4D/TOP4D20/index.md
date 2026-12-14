@@ -6,13 +6,13 @@
 
 以下、$E_8$ は[正定値E8形式](../TOP4D2/index.md#def-top4d2-e8) とし、$H$ は[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) とします。以下では、形式の名前をその指定された基底での行列にも用います。
 
-[整数対称双線形形式](../TOP4D2/index.md#def-top4d2-integral-form)の行列表示を用います。整数基底における形式 $Q$ の行列を $P$ とすると、整数座標列 $x,y$ に対して
+[整数対称双線形形式](../TOP4D2/index.md#def-top4d2-integral-form)の行列表示を用います。整数基底における形式 $Q$ の行列を $P$ とすると、整数座標列 $x,y$ に対して（上付き $\mathsf T$ は転置）
 
 $$
 Q(x,y)=x^{\mathsf T}Py
 $$
 
-です。上付き $\mathsf T$ は転置です。単模性は $\det P=\pm1$、[偶性](../TOP4D2/index.md#def-top4d2-parity)は全ての整数座標 $x$ について $Q(x,x)\in2\mathbb Z$ となることを意味します。
+です。単模性は $\det P=\pm1$、[偶性](../TOP4D2/index.md#def-top4d2-parity)は全ての整数座標 $x$ について $Q(x,x)\in2\mathbb Z$ となることを意味します。
 
 二つの形式 $Q_1,Q_2$ の直和 $Q_1\oplus Q_2$ は、異なる成分の間の交叉を零とした形式です。各成分の整数基底を並べると行列はブロック対角になり、それぞれの対角ブロックを $P_1,P_2$ と書きます。従って
 
@@ -51,7 +51,7 @@ $$
 仮に $M$ に滑らかな構造があれば、それが与える安定接束のPL（区分線形）構造によって[Kirby–Siebenmann不変量](../TOP4D3/index.md#def-top4d3-ks)は0となります。しかし実現条件から1と計算したので矛盾です。
 <!-- proof-end -->
 
-E8多様体の構成は整数格子を出発点とします。[Freedmanの存在定理](../TOP4D17/index.md#thm-top4d17-freedman-existence)の構成の見取り図では、絡み行列が $E_8$ の2ハンドル体を作り、[境界ホモロジーの余核公式](../TOP4D6/index.md#thm-top4d6-boundary-cokernel)により境界の第1ホモロジーは $\mathbb Z^8/E_8\mathbb Z^8=0$ となります。行列式1なので逆行列も整数行列であり、像が $\mathbb Z^8$ 全体になるからです。その整数ホモロジー3球面を可縮位相多様体で充填しました。充填が滑らかであることは要求していません。
+E8多様体の構成は整数格子を出発点とします。[Freedmanの存在定理](../TOP4D17/index.md#thm-top4d17-freedman-existence)の構成の見取り図では、絡み行列が $E_8$ の2ハンドル体を作り、[絡み行列による境界の第1ホモロジー群](../TOP4D6/index.md#thm-top4d6-boundary-cokernel)により境界の第1ホモロジーは $\mathbb Z^8/E_8\mathbb Z^8=0$ となります。行列式1なので逆行列も整数行列であり、像が $\mathbb Z^8$ 全体になるからです。その整数ホモロジー3球面を可縮位相多様体で充填しました。充填が滑らかであることは要求していません。
 
 ## 2. KSとRokhlinの符号数条件
 
