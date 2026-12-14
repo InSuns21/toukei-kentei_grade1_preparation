@@ -1,0 +1,40 @@
+chapter: HM1-11
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-10]
+concepts:
+  - id: hms.curve-spin-structure
+    name: 曲線のspin構造
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: hms.fredholm-determinant-line
+    name: Fredholm作用素の行列式線
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: hms.curve-grading-shift
+    name: 曲線のgrading変更と演算次数
+    kind: proposition
+    introduction: formal
+    requires: [hms.curve-angle-grading]
+  - id: hms.curve-local-system
+    name: 曲線上の局所系
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: hms.polygon-local-system-coefficient
+    name: 多角形の局所系係数
+    kind: definition
+    introduction: formal
+    requires: [hms.curve-local-system, hms.area-weighted-polygon-operation]
+  - id: hms.polygon-local-system-gluing
+    name: 境界分裂と局所系輸送の合成
+    kind: proposition
+    introduction: formal
+    requires: [hms.polygon-local-system-coefficient]
+  - id: hms.signed-polygon-boundary
+    name: 符号付き多角形境界恒等式
+    kind: theorem
+    introduction: formal
+    requires: [hms.curve-spin-structure, hms.fredholm-determinant-line, hms.polygon-local-system-gluing, hms.polygon-boundary-identity, hms.suspended-stasheff-identities]
