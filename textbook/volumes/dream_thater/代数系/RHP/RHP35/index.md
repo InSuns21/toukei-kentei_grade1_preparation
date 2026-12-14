@@ -22,7 +22,27 @@
 > 固定した尺度・定数の下で候補集合を $\mathcal U$、共通の前提を満たす部分集合を $\mathcal V\subseteq\mathcal U$ とする。正整数 $s$ と候補 $d$ 上の条件 $Q_1,\ldots,Q_s$ を考える。$d\in\mathcal V$ であって、すべての $i=1,\ldots,s$ に対して $Q_i(d)$ が成立するものを、これらの条件に対する同一許容データとする。
 <!-- formal-statement-end -->
 
-例えば $\mathcal U=\{1,2,3,4\}$、$\mathcal V=\{2,3,4\}$ とし、$Q_1(d)$ は偶数、$Q_2(d)$ は $d\ge3$ とする。候補2は第二条件を、3は第一条件を満たさない。4は $\mathcal V$ に属し偶数かつ3以上なので、同一許容データは4だけである。$\mathcal V$ を $\{2,3\}$ に変えると消滅する。
+<!-- definition-example-start: def-rhp35-admissible -->
+**定義の確認**
+
+候補集合と共通の前提を満たす部分集合を
+
+$$
+\mathcal U=\{1,2,3,4\},\qquad
+\mathcal V=\{2,3,4\}
+$$
+
+とする。条件の個数は $s=2$ とし、$Q_1(d)$ は「偶数」、$Q_2(d)$ は「3以上」とする。
+
+| 候補 | 共通の前提を満たすか | 偶数か | 3以上か |
+|---|---|---|---|
+| 1 | いいえ | いいえ | いいえ |
+| 2 | はい | はい | いいえ |
+| 3 | はい | いいえ | はい |
+| 4 | はい | はい | はい |
+
+4だけが部分集合への所属と二条件のすべてを満たす。従って同一許容データの集合は $\{4\}$ である。共通の前提を強めて $\mathcal V=\{2,3\}$ とすると、各条件を満たす候補は個別には存在するが、両条件を満たす候補は存在しない。
+<!-- definition-example-end -->
 
 原版の [SzRowとVal](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/PairRowIffQdRows.lean) は、存在と条件付きの一様評価を区別する。正確には、$0<\epsilon<1/52$ と標準定数 $C$（原版の述語 Std を満たすもの）を先に固定した後、
 
