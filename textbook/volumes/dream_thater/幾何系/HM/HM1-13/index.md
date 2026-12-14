@@ -6,7 +6,7 @@
 
 本講の中心は、曲線と付加データを対象として固定し、すべての対象列に対する演算を同時に扱うことにある。前講の曲率消去を複数対象に拡張し、通常の圏として比較できる段階まで進む。
 
-係数は標数2とし、$R=\mathbb F_2[[t]]$、$K=\mathbb F_2((t))$ と置く。前者は非負整数指数の形式冪級数、後者は負の指数の項が有限個だけ許される形式Laurent級数の体である。非零級数 $f$ の最低指数を $v(f)$ とすれば $f=t^{v(f)}(1+g)$、$g\in tR$ と書ける。$(1+g)^{-1}=\sum_{j\ge0}g^j$ は各指数について有限個の寄与しかないので収束し、掛け合わせると標数2により1となる。従って $K$ では非零元を逆にできる。
+係数は標数2とし、$R=\mathbb F_2[[t]]$、$K=\mathbb F_2((t))$ と置く。前者は非負整数指数の[形式冪級数](../../../計算系/COMB/COMB9/index.md#def-comb9-formal-series)、後者は負の指数の項が有限個だけ許される形式Laurent級数の体である。COMB9の複素係数を二元体へ置き換え、和は係数ごと、積は各指数に対する有限和で定める。非零級数 $f$ の最低指数を $v(f)$ とすれば $f=t^{v(f)}(1+g)$、$g\in tR$ と書ける。$(1+g)^{-1}=\sum_{j\ge0}g^j$ は各指数について有限個の寄与しかないので収束し、掛け合わせると標数2により1となる。従って $K$ では非零元を逆にできる。
 
 以下の幾何計数は、面積（摂動を用いる場合には適切に正規化した重み）が共通単位の非負整数倍になる離散模型で扱う。一般の実数重みでは実数指数を持つNovikov係数が必要になる。入力は左から右に進む射の順に並べ、前講の $\mu^n$ の代わりに [A∞圏](../HM1-06/index.md#def-hm1-06-category) と同じ $m_n$ を用いる。標数2では懸垂の符号が消える。通常の写像合成 $\circ$ は右から左に読む。
 
@@ -45,7 +45,7 @@ m_n(a_1,\ldots,a_n)=
 \sum_{q}\sum_u t^{N(u)}F_u(a_1,\ldots,a_n)\,q.
 $$
 
-入力列の隣り合う始域・終域が一致する場合だけ演算を定める。$n=1$ は [Floer微分](../HM1-08/index.md#def-hm1-08-cochain-differential)、$n=2$ は [面積重み付き三角形積](../HM1-09/index.md#def-hm1-09-weighted-triangle) の入力順を逆にした表記である。零入力の円板計数を許すと、対象ごとに次数2の曲率 $c_X$ が生じる。
+入力列の隣り合う始域・終域が一致する場合だけ演算を定める。ここでの[多重線形写像](../../../計算系/TSP/TSP1/index.md#def-tsp1-multilinear-map) は係数体を環 $R$ に広げたものであり、他の入力を固定したとき各入力の位置で $R$ 係数の線形結合を保つという条件である。有限自由加群では各入力の基底を選ぶと、その基底の組への値から全入力への値が多重線形性によって定まる。$n=1$ は [Floer微分](../HM1-08/index.md#def-hm1-08-cochain-differential)、$n=2$ は [面積重み付き三角形積](../HM1-09/index.md#def-hm1-09-weighted-triangle) の入力順を逆にした表記である。零入力の円板計数を許すと、対象ごとに次数2の曲率 $c_X$ が生じる。
 
 以下では、解析的な計数が存在して恒等式を満たすことを仮定する場合と、それから代数的に圏を作る部分を区別する。恒等射に対応する元には、[厳密単位元](../HM1-06/index.md#def-hm1-06-strict-unit) の左右の単位条件と高次演算の消滅条件を要求する。この区別は自己射・同じ対象の反復・障害付き対象を扱うために必要である。
 
@@ -441,4 +441,4 @@ $$
 
 - D. Auroux, [A beginner's introduction to Fukaya categories](https://arxiv.org/abs/1301.7056) — 横断摂動、Fukaya圏の構成、単位と導来圏。
 - P. Seidel, [Fukaya Categories and Picard–Lefschetz Theory](https://ems.press/books/zlam/2/contents) — 整合的摂動とA∞圏の構成。
-- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, [Lagrangian Intersection Floer Theory: Anomaly and Obstruction](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484934490905) — 曲率と障害理論。
+- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, [Lagrange交叉Floer理論：異常と障害（原著書誌）](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484934490905) — 曲率と障害理論。
