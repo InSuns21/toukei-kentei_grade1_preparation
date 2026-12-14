@@ -4,9 +4,15 @@
 
 ## 1. 光的法線の尺度を変える座標
 
-空間的な二次元の固定角 $C$ を考えます。四脚が角に適合するとは、時間方向と第1空間方向の余標構 $e^0,e^1$ の角への引き戻しが零で、残りの $e^2,e^3$ が角上の正規直交余標構になることです。正向きの面積2形式を $\varepsilon=e^2\wedge e^3$、面積を $A=\int_C\varepsilon>0$ とします。内部計量は $(-,+,+,+)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ です。
+空間的な二次元の固定角 $C$ を考えます。四脚が角に適合するとは、時間方向と第1空間方向の余標構 $e^0,e^1$ の角への引き戻しが零で、残りの $e^2,e^3$ が角上の正規直交余標構になることです。
 
-[AQG18の固定Lorentzパラメータの表面電荷](../AQG18/index.md#prop-aqg18-fixed-lorentz-charge)と同じ混合添字の生成元 $K$（$K^0{}_1=K^1{}_0=1$、他は零）を使います。法線平面の内部正規直交基底を $n_0,n_1$（時間方向、空間方向の順）とすると、$K(n_0+n_1)=n_0+n_1$、$K(n_0-n_1)=-(n_0-n_1)$ です。
+正向きの面積2形式を $\varepsilon=e^2\wedge e^3$、面積を $A=\int_C\varepsilon>0$ とします。
+
+内部計量は $(-,+,+,+)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ です。
+
+[AQG18の固定Lorentzパラメータの表面電荷](../AQG18/index.md#prop-aqg18-fixed-lorentz-charge)と同じ混合添字の生成元 $K$（$K^0{}_1=K^1{}_0=1$、他は零）を使います。
+
+法線平面の内部正規直交基底を $n_0,n_1$（時間方向、空間方向の順）とすると、$K(n_0+n_1)=n_0+n_1$、$K(n_0-n_1)=-(n_0-n_1)$ です。
 
 二つの光的方向の一方を正の定数倍し、他方を逆数倍すれば相互の内積を保存します。倍率そのものより、その対数を座標にすると、連続する変換は足し算になります。
 
@@ -41,7 +47,11 @@ u^{\mathsf T}\eta_Nu
 =\eta_N.
 $$
 
-行列式は $25/16-9/16=1$、時間成分 $u^0{}_0=5/4>0$ なので正時向きの固有Lorentz群に属します。$k=(n_0+n_1)/\sqrt 2$、$\ell=(n_0-n_1)/\sqrt 2$ とすれば、$uk=2k$、$u\ell=\ell/2$ です。法線内積 $g(k,\ell)=-1$ は変化しません。角上の定数関数は滑らかで、指定した一パラメータの参照枠を与えています。逆に $uk=2k$ から $e^\chi=2$ となり、実数の座標は $\chi=\log 2$ に一意に定まります。
+行列式は $25/16-9/16=1$、時間成分 $u^0{}_0=5/4>0$ なので正時向きの固有Lorentz群に属します。
+
+$k=(n_0+n_1)/\sqrt 2$、$\ell=(n_0-n_1)/\sqrt 2$ とすれば、$uk=2k$、$u\ell=\ell/2$ です。法線内積 $g(k,\ell)=-1$ は変化しません。
+
+角上の定数関数は滑らかで、指定した一パラメータの参照枠を与えています。逆に $uk=2k$ から $e^\chi=2$ となり、実数の座標は $\chi=\log 2$ に一意に定まります。
 <!-- definition-example-end -->
 
 $\chi$ は選んだバルクの表示に依存します。バルクも参照枠も動かす左の同時変換と、参照枠だけを動かす右作用は区別します。前者は[AQG19のLorentzエッジ項による角電荷の相殺](../AQG19/index.md#prop-aqg19-edge-cancellation)によって拡張形式の零方向になります。
@@ -151,7 +161,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[面積密度とブーストの角形式](#prop-aqg20-area-boost-form)で $\delta_i\chi$ が角上で一定であることを使います。固定角なので $\int_C\delta_i\varepsilon=\delta_i A$ です。座標 $(A,\chi)$ における接ベクトルの成分を $W=(w_A,w_\chi)$、$V=(v_A,v_\chi)$ と書くと
+[面積密度とブーストの角形式](#prop-aqg20-area-boost-form)で $\delta_i\chi$ が角上で一定であることを使います。固定角なので $\int_C\delta_i\varepsilon=\delta_i A$ です。
+
+座標 $(A,\chi)$ における接ベクトルの成分を $W=(w_A,w_\chi)$、$V=(v_A,v_\chi)$ と書くと
 
 $$
 \Omega_C(W,V)
@@ -160,7 +172,9 @@ $$
 
 すべての $W$ に対してこれが零なら、$(w_A,w_\chi)=(1,0)$ から $v_\chi=0$、$(0,1)$ から $v_A=0$ です。逆に $V=0$ なら零となるので核は零です。
 
-$p=\sigma A/\kappa$ は $A>0$ 上で微分が零にならず、逆変換 $A=\sigma\kappa p$ を持ちます。従って $(\chi,p)$ は座標であり $\Omega_C=\mathbb dp\wedge\mathbb d\chi$ です。$V=\partial_\chi$ を入れれば $v_\chi=1,v_p=0$ なので $\Omega_C(W,V)=w_p=W(p)$ です。これは[AQG19の可換エッジ模型の簡約](../AQG19/index.md#prop-aqg19-finite-quotient)の商形式と同じ形です。
+$p=\sigma A/\kappa$ は $A>0$ 上で微分が零にならず、逆変換 $A=\sigma\kappa p$ を持ちます。従って $(\chi,p)$ は座標であり $\Omega_C=\mathbb dp\wedge\mathbb d\chi$ です。
+
+$V=\partial_\chi$ を入れれば $v_\chi=1,v_p=0$ なので $\Omega_C(W,V)=w_p=W(p)$ です。これは[AQG19の可換エッジ模型の簡約](../AQG19/index.md#prop-aqg19-finite-quotient)の商形式と同じ形です。
 <!-- proof-end -->
 
 ### 許容解族で独立性を確認する
@@ -171,13 +185,19 @@ $$
 e=(dt,dx,A\,dy,dz),\qquad \omega=0
 $$
 
-を使います。$A>0$ では四脚の行列式は $A$、時空方向の外微分と接続はともに零です。従って捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。$t=x=s$、$0\le s\le1$ の切片を向き $ds\wedge dy\wedge dz$ で取ります。$s=1$ の角では $e^0,e^1$ の引き戻しは零、面積形式は $A\,dy\wedge dz$ なので面積は $A$ です。この角の参照枠だけを $u=\exp(\chi K)$ とし、他端の参照枠を固定します。$\chi$ を変えてもバルクの解は変わりません。$A,\chi$ はそれぞれ独立に動き、接続変分が零なのでバルクポテンシャルのこの族への引き戻しも零です。
+を使います。$A>0$ では四脚の行列式は $A$、時空方向の外微分と接続はともに零です。従って捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。
+
+$t=x=s$、$0\le s\le1$ の切片を向き $ds\wedge dy\wedge dz$ で取ります。$s=1$ の角では $e^0,e^1$ の引き戻しは零、面積形式は $A\,dy\wedge dz$ なので面積は $A$ です。
+
+この角の参照枠だけを $u=\exp(\chi K)$ とし、他端の参照枠を固定します。$\chi$ を変えてもバルクの解は変わりません。$A,\chi$ はそれぞれ独立に動き、接続変分が零なのでバルクポテンシャルのこの族への引き戻しも零です。
 
 従って正向きの端の拡張形式の引き戻しは $\Omega_C=\mathbb d A\wedge\mathbb d\chi/\kappa$ そのものです。この実例は二変数の独立性を示しますが、重力の全解空間でこの二変数だけが自由度を尽くすことまでは示しません。
 
 ### 電荷との対応と固定面積の限界
 
-右作用 $u\mapsto u\exp(tK)$ では $\chi\mapsto\chi+t$ となります。[参照枠の右作用と表面電荷](../AQG19/index.md#prop-aqg19-right-charge)の $B=K$ では $uKu^{-1}=K$ なので $H_K=p$ です。これは角形式の計算で得た $W(p)$ と一致します。前講の $b=-\chi$ では同じ右作用の生成子が $-\partial_b$ であり、電荷の符号を勝手に反転する必要はありません。
+右作用 $u\mapsto u\exp(tK)$ では $\chi\mapsto\chi+t$ となります。[参照枠の右作用と表面電荷](../AQG19/index.md#prop-aqg19-right-charge)の $B=K$ では $uKu^{-1}=K$ なので $H_K=p$ です。これは角形式の計算で得た $W(p)$ と一致します。
+
+前講の $b=-\chi$ では同じ右作用の生成子が $-\partial_b$ であり、電荷の符号を勝手に反転する必要はありません。
 
 面積を固定する条件 $A=A_*$ を課すと許容方向は $w_A=v_A=0$ です。角形式はその部分空間への制限で零になります。これは面積の独立な変分を許す場合の非退化性と矛盾しません。
 
@@ -373,7 +393,9 @@ $$
 \mathbb d\alpha=\frac1\kappa\mathbb d\chi\wedge\mathbb d A.
 $$
 
-第2式を $(\partial_\chi,\partial_A)$ に評価すると $1/\kappa\ne0$ です。もし $\alpha=\mathbb dH$ と書ければ $\mathbb d\alpha=\mathbb d^2H=0$ となるため矛盾です（[表面電荷の積分可能性の障害](../AQG18/index.md#prop-aqg18-charge-obstruction)）。候補 $A\chi/\kappa$ の微分には余分な $A\mathbb d\chi/\kappa$ が現れます。固定重みという仮定を失うと、前節の電荷の導出が成立しないことが分かります。
+第2式を $(\partial_\chi,\partial_A)$ に評価すると $1/\kappa\ne0$ です。もし $\alpha=\mathbb dH$ と書ければ $\mathbb d\alpha=\mathbb d^2H=0$ となるため矛盾です（[表面電荷の積分可能性の障害](../AQG18/index.md#prop-aqg18-charge-obstruction)）。
+
+候補 $A\chi/\kappa$ の微分には余分な $A\mathbb d\chi/\kappa$ が現れます。固定重みという仮定を失うと、前節の電荷の導出が成立しないことが分かります。
 <!-- solution-end -->
 
 <a id="ex-aqg20-c01"></a>
