@@ -20,7 +20,7 @@ $$
 
 場の変化に関する外微分は $\mathbb d$、時空の外微分は $d$ と区別します。滑らかな有限パラメータ族に引き戻せば、$\mathbb d$ はその座標に関する通常の外微分です。切片形式は $\Omega_\Sigma=\mathbb d\Theta_\Sigma$ とし、前講と同じく第2引数に変換を入れます。境界条件は以下の変換と角の変分を許すものに限ります。
 
-[AQG4の局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz)で扱った群を $G=SO^+(1,3)$ とし、角の各点に別の内部参照枠を表す行列 $u$ を置きます。例えば角に住む観測者が自分の基底でベクトル $v$ を記述するとき、バルクの内部表示を $uv$ とすれば、バルクの表示変更 $g$ に合わせて $u$ を $gu$ に変えることで $v$ は同じままです。
+[AQG4の局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz)で扱った群を $G=SO^+(1,3)$ とし、角の各点に別の内部参照枠を表す行列 $u$ を置きます。例えば角に住む観測者が自分の基底でベクトル $v$ を記述するとき、バルクの内部表示を $uv$ とすれば、バルクの表示変更 $g$ に合わせて $u$ を $gu$ に変えることで $v$ は同じままです。Lorentz Lie代数は [無限小Lorentz変換](../AQG4/index.md#prop-aqg4-infinitesimal) の行列条件 $B^{\mathsf T}\eta+\eta B=0$ を満たす行列全体です。
 
 <a id="def-aqg19-edge-frame"></a>
 
@@ -78,14 +78,14 @@ $$
 <!-- definition-example-start: def-aqg19-extended-potential -->
 ### 一枚の角への寄与
 
-**定義の確認**：前節の定数ブースト参照枠を正向きの適合四脚の角一枚に置きます。面積を $A>0$ とし、$A,b$ を独立に変えられる滑らかなデータ族を考えます。[固定Lorentzパラメータの表面電荷](../AQG18/index.md#prop-aqg18-fixed-lorentz-charge)の01・10両成分の縮約から $\int_C\langle P,K\rangle=A/\kappa$ です。
+**定義の確認**：前節の定数ブースト参照枠を正向きの適合四脚の角一枚に置きます。面積を $A>0$ とします。具体的には AQG18 の平坦トーラス模型と同じ四脚 $e=(dt,dx,A\,dy,dz)$、接続 $\omega=0$ を取り、$y,z$ は周期1とします。$A>0$ なら非退化で各四脚は閉じ、曲率も零なので宇宙定数零の真空解です。$A$ と角の参照枠 $b$ は独立に変えられ、接続の変分は零なのでこの族へのバルクポテンシャルの引き戻しは零です。他の角がある場合はそこで参照枠を固定します。[固定Lorentzパラメータの表面電荷](../AQG18/index.md#prop-aqg18-fixed-lorentz-charge)の01・10両成分の縮約から $\int_C\langle P,K\rangle=A/\kappa$ です。
 
 $$
 \Theta_{\rm edge}=-\frac A\kappa\mathbb d b,\qquad
 \mathbb d\Theta_{\rm edge}=-\frac1\kappa\mathbb d A\wedge\mathbb d b.
 $$
 
-例えば $A$ の変化を1、$b$ の変化を1とする二つの座標方向に順に入れると $-1/\kappa$ です。これは拡張形式の角の加算項であり、まだバルク項も含めた商の形式ではありません。
+例えば $A$ の変化を1、$b$ の変化を1とする二つの座標方向に順に入れると $-1/\kappa$ です。この族への拡張ポテンシャルと2形式の引き戻しはこの角の寄与そのものです。ただし族への制限と、全許容解空間の商とは異なります。
 <!-- definition-example-end -->
 
 非可換なLorentz変換では、$r$ 自身が $u$ に依存するため、$\mathbb d P$ だけでなく $r$ の変分も計算する必要があります。
@@ -108,7 +108,7 @@ $$
 \Omega_{\rm ext}(\delta,\delta_\lambda)=0
 $$
 
-> が成り立つ。また場によらない有限Lorentz変換の同時作用は拡張ポテンシャルを保つ。
+> が成り立つ。また境界条件を保つ、場によらない有限Lorentz変換の同時作用は拡張ポテンシャルを保つ。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -253,7 +253,13 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（可換エッジ模型の簡約）**
-> $M=\mathbb R^3$ の座標を $(q,b,p)$ とし、1形式 $\vartheta=p(dq-db)$ と2形式 $\Omega=d\vartheta$ を置く。同時並進 $(q,b,p)\mapsto(q+a,b+a,p)$ を同一視する。商は座標 $(x,p)=(q-b,p)$ を持つ $\mathbb R^2$ であり、その非退化な2形式は
+> $M=\mathbb R^3$ の座標を $(q,b,p)$ とし、1形式 $\vartheta=p(dq-db)$ と2形式 $\Omega=d\vartheta$ を置く。任意の実数 $a$ による同時並進
+
+$
+(q,b,p)\mapsto(q+a,b+a,p)
+$
+
+> を同一視する。商は座標 $(x,p)=(q-b,p)$ を持つ $\mathbb R^2$ であり、その非退化な2形式は
 
 $$
 \bar\Omega=dp\wedge dx
@@ -292,7 +298,7 @@ $$
 商の接ベクトル $(v_x,v_p)$ をすべての $(w_x,w_p)$ と組にして零なら、$w_p=1,w_x=0$ および $w_p=0,w_x=1$ を順に選べば $v_x=v_p=0$ です。従って商の形式は非退化です。
 <!-- proof-end -->
 
-これを制約から作ることもできます。四変数 $(q,b,p_q,p_b)$ と $\vartheta_0=p_qdq+p_bdb$ を取り、同時並進の電荷 $J=p_q+p_b$ を零にします。$dJ=dp_q+dp_b$ が全射なので零レベルは正則です（[正則値と接空間](../../../幾何系/GMECH/GMECH4/index.md#prop-gmech4-tangent-regular)）。制約上では $p_q=p,p_b=-p$ なので $\vartheta_0|_{J=0}=\vartheta$ です。同時並進は自由で、移動量は二つの点の $q$ の差だから固有でもあります。これは [Marsden–Weinstein簡約](../../../幾何系/GMECH/GMECH5/index.md#thm-gmech5-marsden-weinstein)の有限次元版を符号の規約を変えて実行した例です。GMECHでは $\omega=-d\vartheta_0$ と第1引数への挿入を採用するので、ここでの電荷の微分と一致します。
+これを制約から作ることもできます。四変数 $(q,b,p_q,p_b)$ と $\vartheta_0=p_qdq+p_bdb$ を取り、同時並進の電荷 $J=p_q+p_b$ を零にします。$dJ=dp_q+dp_b$ が全射なので零レベルは正則です（[正則値と接空間](../../../幾何系/GMECH/GMECH4/index.md#prop-gmech4-tangent-regular)）。制約上では $p_q=p,p_b=-p$ なので $\vartheta_0|_{J=0}=\vartheta$ です。同時並進は自由です。作用写像のコンパクト集合の逆像では始点・終点が有界であり、移動量 $a$ は二つの点の $q$ の差なので有界です。この逆像は連続性により閉じてもいるため、有限次元Euclid空間内でコンパクトです。従って [自由作用と固有作用](../../../幾何系/GMECH/GMECH4/index.md#def-gmech4-free-proper) の両条件を満たします。可換群なので電荷は同変で、零レベルを保ちます。これは [Marsden–Weinstein簡約](../../../幾何系/GMECH/GMECH5/index.md#thm-gmech5-marsden-weinstein)の有限次元版を符号の規約を変えて実行した例です。GMECHでは $\omega=-d\vartheta_0$ と第1引数への挿入を採用するので、ここでの電荷の微分と一致します。
 
 反対に、角項を $+p\,db$ と誤って選ぶと、同時並進 $V=(1,1,0)$ に対し $\Omega(W,V)=2w_p$ となります。$p$ を変えられる限り零方向にはなりません。補償項の符号は商の存在に直接関わっています。
 
@@ -363,7 +369,7 @@ $$
 u\exp(tB)=\exp(-(b-2t)K).
 $$
 
-よって $R_Bb=-2$ です。角の2形式 $-dA\wedge db/\kappa$ に第2引数として入れても $2\delta A/\kappa$ となります。
+よって $R_Bb=-2$ です。角の2形式 $-\mathbb d A\wedge\mathbb d b/\kappa$ に第2引数として入れても $2\delta A/\kappa$ となります。
 <!-- solution-end -->
 
 <a id="ex-aqg19-b01"></a>
