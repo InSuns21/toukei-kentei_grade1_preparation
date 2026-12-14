@@ -80,7 +80,7 @@ $$
 f(D)=\prod_T f(T)^{n_T}
 $$
 
-とします。次数0なら $cf(D)$ という略記は用いず、$(cf)(D)=c^{\deg D}f(D)=f(D)$ と評価するので定数倍は消えます。
+とします。次数0なら、$(cf)(D)=c^{\deg D}f(D)=f(D)$ と評価するので定数倍は消えます。
 
 [次数0の因子と群の点](../../../代数系/EC/EC4/index.md#lem-ec4-divisor-sum)から、点の和が $O$ になる次数0の因子は主因子です。この性質を使い、整数の倍加を関数の積へ移します。
 
@@ -268,14 +268,14 @@ $r\mid q^k-1$ となる最小の正整数 $k$ を埋め込み次数と呼びま�
 <!-- formal-statement-start -->
 > **定義（Tateペアリングと最終冪乗）**
 >
-> $K$ を有限体、$r$ を標数と異なる奇素数、$r\mid \#K^\times$ とする。$P\in E(K)[r]$ と $Q\in E(K)$ に対し、$D_Q\sim(Q)-(O)$ を $K$ 上の次数0の因子で $f_{r,P}$ の因子と台が交わらないものとする。Tateペアリングの値は
+> $K$ を標数 $p>3$ の有限体、$E/K$ を非特異な短いWeierstrass曲線、$r\ne p$ を奇素数とし、$r\mid \#K^\times$ とする。$P\in E(K)[r]$ と $Q\in E(K)$ に対し、$D_Q\sim(Q)-(O)$ を $K$ 上の次数0の因子で $f_{r,P}$ の因子と台が交わらないものとする。$\overline Q$ を商群 $E(K)/[r]E(K)$ における $Q$ の類とする。Tateペアリングの値は
 
-$$
+$
 t_r(P,\overline Q)=f_{r,P}(D_Q)
 \pmod{(K^\times)^r}
 $$
 
-> とする。ここで $\overline Q$ は商群 $E(K)/[r]E(K)$ の元である。reduced Tate pairing は次の冪乗で $\mu_r$ に値を取る。
+> とする。reduced Tate pairing は次の冪乗で $\mu_r$ に値を取る。
 
 $$
 \widehat t_r(P,\overline Q)=f_{r,P}(D_Q)^{(\#K^\times)/r}.
@@ -311,7 +311,7 @@ $$
 
 となるので商群の値は変わらない。$D_Q$ に $rD_S$ を加えれば点の和は $Q+[r]S$ となり、評価は $f_{r,P}(D_S)^r$ 倍なので変化しない。第2変数の和には因子の和を用い、評価の積がそのまま得られる。
 
-第1変数について $P,P'$ の点の和に対応するMillerの直線補正関数 $g_{P,P'}$ は第3節の因子式を満たす。従って
+第1変数について $P,P'$ の点の和に対応するMillerの直線補正関数 $g_{P,P'}$ は[Miller関数の加算漸化式](#thm-mcr34-miller-recurrence)の証明で示した因子式を満たす。従って
 
 $$
 \operatorname{div}\left(
