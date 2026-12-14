@@ -22,7 +22,7 @@
 
 <!-- formal-statement-start -->
 > **定義（角の法線ブースト座標）**
-> 空間的な固定角に適合する内部四脚の表示で、法線平面の生成元を $K^0{}_1=K^1{}_0=1$（他成分は零）とする。参照枠 $u:C\to SO^+(1,3)$ を滑らかな実関数 $\chi:C\to\mathbb R$ により
+> 空間的な固定角 $C$ に適合する内部四脚の表示で、法線平面の生成元を $K^0{}_1=K^1{}_0=1$（他成分は零）とする。参照枠 $u:C\to SO^+(1,3)$ を滑らかな実関数 $\chi:C\to\mathbb R$ により
 
 $$
 u=\exp(\chi K)
@@ -184,7 +184,7 @@ $$
 
 角の各点で異なる $\chi$ を許す場合には面積の分布が効きますが、$\chi$ が角上で一定なら積分をまとめられます。まずこの二変数の場合を調べます。
 
-[非退化交代形式](../../../幾何系/SYM/SYM1/index.md#def-sym1-nondegenerate-form)とは、全ての $W$ と組にして零になる方向 $V$ が零ベクトルに限られる2形式です。これは一般の双線形形式の非退化性を交代形式に適用した条件です。ここでは $\Omega_C=\mathbb dp\wedge\mathbb d\chi$ と書けるときに $p$ を $\chi$ の共役運動量と呼びます。
+[非退化交代形式](../../../幾何系/SYM/SYM1/index.md#def-sym1-nondegenerate-form)とは、全ての $W$ と組にして零になる方向 $V$ が零ベクトルに限られる2形式です。これは一般の双線形形式の非退化性を交代形式に適用した条件です。ここでは面積を使って新たな座標 $p$ を作り、$\Omega_C=\mathbb dp\wedge\mathbb d\chi$ と書けるときに $p$ を $\chi$ の共役運動量と呼びます。
 
 <a id="prop-aqg20-area-boost-pair"></a>
 
@@ -233,7 +233,9 @@ $$
 \Omega_C(W,\partial_\chi)
 =W(p)\partial_\chi(\chi)-\partial_\chi(p)W(\chi)
 =W(p).
-$$これは[AQG19の可換エッジ模型の簡約](../AQG19/index.md#prop-aqg19-finite-quotient)の商形式と同じ形です。
+$$
+
+これは[AQG19の可換エッジ模型の簡約](../AQG19/index.md#prop-aqg19-finite-quotient)の商形式と同じ形です。
 <!-- proof-end -->
 
 ### 許容解族で独立性を確認する
@@ -244,17 +246,17 @@ $$
 e=(dt,dx,A\,dy,dz),\qquad \omega=0
 $$
 
-を使います。ここで $t,x$ は時空座標、$A$ は各解で時空に依存しない定数です。[四脚場の座標表示](../AQG4/index.md#def-aqg4-tetrad)の係数行列は座標順 $(t,x,y,z)$ で $\operatorname{diag}(1,1,A,1)$ です。行列式は $A>0$ なので非退化で向きに適合します。各 $de^a=0$ と $\omega=0$ を構造方程式 $T^a=de^a+\omega^a{}_b\wedge e^b$、$F=d\omega+\omega\wedge\omega$ に代入すると捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。
+を使います。ここで $t,x$ は時空座標、$A$ は各解で時空に依存しない定数です。[四脚場の座標表示](../AQG4/index.md#def-aqg4-tetrad)の係数行列は座標順 $(t,x,y,z)$ で $\operatorname{diag}(1,1,A,1)$ です。行列式は $A>0$ なので非退化で向きに適合します。各 $de^a=0$ と $\omega=0$ を[AQG5の捩率と曲率の構造方程式](../AQG5/index.md#def-aqg5-torsion-form) $T^a=de^a+\omega^a{}_b\wedge e^b$、$F=d\omega+\omega\wedge\omega$ に代入すると捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。
 
 $t=x=s$、$0\le s\le1$ の切片を向き $ds\wedge dy\wedge dz$ で取ります。$s=1$ の角では $e^0,e^1$ の引き戻しは零、面積形式は $A\,dy\wedge dz$ なので面積は $A$ です。
 
-この角の参照枠だけを $u=\exp(\chi K)$ とし、他端の参照枠を固定します。$\chi$ を変えてもバルクの解は変わりません。ここでは面積変化と右作用をともに許す境界条件を選びます。$A,\chi$ はそれぞれ独立に動き、族全体で $\omega=0$ だから $\delta\omega=0$ なのでバルクポテンシャルのこの族への引き戻しも零です。
+この角の参照枠だけを $u=\exp(\chi K)$ とし、他端の参照枠を固定します。$\chi$ を変えてもバルクの解は変わりません。ここでは面積変化と右作用をともに許す境界条件を選びます。$A,\chi$ はそれぞれ独立に動き、族全体で $\omega=0$ なので $\delta\omega=0$ です。[拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)のバルク項 $\int_\Sigma P_{cd}\wedge\delta\omega^{cd}$ のこの族への引き戻しも零です。
 
 従って正向きの端の拡張形式の引き戻しは $\Omega_C=\mathbb d A\wedge\mathbb d\chi/\kappa$ そのものです。この実例は二変数の独立性を示しますが、重力の全解空間でこの二変数だけが自由度を尽くすことまでは示しません。
 
 ### 電荷との対応と固定面積の限界
 
-右作用 $u\mapsto u\exp(tK)$ では $\chi\mapsto\chi+t$ となります。[参照枠の右作用と表面電荷](../AQG19/index.md#prop-aqg19-right-charge)の $B=K$ では $uKu^{-1}=K$ なので $H_K=p$ です。これは角形式の計算で得た $W(p)$ と一致します。
+右作用 $u\mapsto u\exp(\tau K)$（$\tau$ は変換の実パラメータ）では $\chi\mapsto\chi+\tau$ となります。[参照枠の右作用と表面電荷](../AQG19/index.md#prop-aqg19-right-charge)の $B=K$ では $uKu^{-1}=K$ なので $H_K=p$ です。これは角形式の計算で得た $W(p)$ と一致します。
 
 前講の $b=-\chi$ では同じ右作用の生成子が $-\partial_b$ であり、電荷の符号を勝手に反転する必要はありません。
 
@@ -316,7 +318,7 @@ $$
 
 従ってこの変分が許容されるとき $\delta H_f=\sigma/(2\kappa)$ です。これは角データの変分の計算であり、この形の任意の角データが全バルク制約を満たすことを仮定していません。
 
-二つの角 $C_1-C_0$ が境界なら、両方を正向きに測った面積を $A_1,A_0$ として、一定ブーストの角寄与の和は
+二つの角 $C_1-C_0$ が境界なら、両方を正向きに測った面積を $A_1,A_0$ として、[一定ブーストと面積の共役性](#prop-aqg20-area-boost-pair)を各角に適用した角寄与の和は
 
 $$
 \Omega_{\partial\Sigma}
@@ -429,7 +431,7 @@ $$
 周期1の正向きトーラスで、$\varepsilon=(a+c\cos(2\pi y))dy\wedge dz$、$a>|c|$ とする。$\chi=x+z_1\cos(2\pi y)$ とする角データ模型（$a,c,x,z_1$ は族の実パラメータ、$y,z$ は角の座標）に角ポテンシャルと2形式を引き戻し、核を求めよ。
 
 <!-- solution-start -->
-$a>|c|$ は面積密度が正である条件です。[面積密度とブーストの角形式](#prop-aqg20-area-boost-form)に代入します。角の点 $y,z$ を固定して場の微分を取るので、$m(y)=\cos(2\pi y)$ と置けば $\mathbb d\chi=\mathbb dx+m(y)\mathbb dz_1$ です。
+$a>|c|$ なら $a+c\cos(2\pi y)\ge a-|c|>0$ なので面積密度は正です。[面積密度とブーストの角形式](#prop-aqg20-area-boost-form)に代入します。角の点 $y,z$ を固定して場の微分を取るので、$m(y)=\cos(2\pi y)$ と置けば $\mathbb d\chi=\mathbb dx+m(y)\mathbb dz_1$ です。
 
 $$
 \begin{aligned}
@@ -483,9 +485,9 @@ $$
 \mathbb d\alpha=\frac1\kappa\mathbb d\chi\wedge\mathbb d A.
 $$
 
-第2式を $(\partial_\chi,\partial_A)$ に評価すると $1/\kappa\ne0$ です。もし $\alpha=\mathbb dH$ と書ければ $\mathbb d\alpha=\mathbb d^2H=0$ となるため矛盾です（[表面電荷の積分可能性の障害](../AQG18/index.md#prop-aqg18-charge-obstruction)）。
+第2式を $(\partial_\chi,\partial_A)$ に評価すると $1/\kappa\ne0$ です。もし $\alpha=\mathbb dH$ と書ければ[外微分の二乗は零](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)なので $\mathbb d\alpha=\mathbb d^2H=0$ となるため矛盾です（[表面電荷の積分可能性の障害](../AQG18/index.md#prop-aqg18-charge-obstruction)）。
 
-候補 $A\chi/\kappa$ の微分には余分な $A\mathbb d\chi/\kappa$ が現れます。固定重みという仮定を失うと、前節の電荷の導出が成立しないことが分かります。
+候補を $H=A\chi/\kappa$ とすると $\mathbb dH=(\chi\,\mathbb dA+A\,\mathbb d\chi)/\kappa$ で、$\alpha$ にはない第2項が現れます。固定重みという仮定を失うと、前節の電荷の導出が成立しないことが分かります。
 <!-- solution-end -->
 
 <a id="ex-aqg20-c01"></a>
