@@ -63,7 +63,7 @@ chapters:
     title: "楕円曲線の直線Lagrange部分多様体とdual torusの線束"
   - id: HM1-15
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-15
-    status: planned
+    status: completed
     title: "三角形の計数とtheta関数、積の対応を具体係数で照合"
   - id: HM1-16
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-16
