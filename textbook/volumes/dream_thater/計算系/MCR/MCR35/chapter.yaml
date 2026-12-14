@@ -2,7 +2,7 @@ id: MCR35
 title: "BLS署名と集約"
 volume: foundations
 status: supplementary
-prerequisites: [MCR20, MCR30, MCR34]
+prerequisites: [MCR20, MCR24, MCR30, MCR34]
 official_scope: []
 learning_objectives:
   - BLS署名の正当性と一意性をペアリングから証明できる
