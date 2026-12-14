@@ -2,9 +2,9 @@
 
 ## 1. 最小費用を二階微分する理由
 
-[Perelmanの簡約距離](../PCP7/index.md#def-pcp7-reduced-distance) は、熱核の指数に似た量でした。次に必要なのは、曲線の最小化で定めた関数が熱方程式とどのような不等式で結ばれるかです。平坦な空間では $l=|q-p|^2/(4T)$ なので、$\Delta l=n/(2T)$ となります。曲がった時空間でもこの値を基準に、曲率と速度による補正を求めます。
+[Perelmanの簡約距離](../PCP7/index.md#def-pcp7-reduced-distance) は、熱核の指数に似た量でした。次に必要なのは、曲線の最小化で定めた関数が熱方程式とどのような不等式で結ばれるかです。[平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) は $l=|q-p|^2/(4T)$ であり、終点 $q$ で二階微分して各座標方向の和（Laplace 作用素 $\Delta$）を取ると $\Delta l=n/(2T)$ となります。曲がった時空間でもこの値を基準に、曲率と速度による補正を求めます。
 
-以下、連結な $n$ 次元閉多様体上で滑らかな後退 Ricci フロー $g_\tau$ が $[0,T_*]$ に与えられ、基点 $p$ と終端時刻 $0<T<T_*$ を固定します。
+以下、連結な $n$ 次元閉多様体 $M$ 上で滑らかな後退 Ricci フロー $g_\tau$ が $[0,T_*]$ に与えられ、基点 $p$ と終端時刻 $0<T<T_*$ を固定します。
 
 - [PCP7：L長さ・第一変分・L測地線](../PCP7/index.md)
 - [RCG3：Jacobi場とRiccati方程式・Laplace比較](../../RCG/RCG3/index.md)
@@ -19,7 +19,9 @@ $$
 U=c'=\frac{dc}{ds},\qquad X=\gamma'=\frac{d\gamma}{d\tau},\qquad U(s)=2sX(s^2)
 $$
 
-です。$X$ は $\tau>0$ で用います。$D_s,D_\tau$ はそれぞれの時間での [曲線に沿う共変微分](../../GEO/GEO13/index.md#def-geo13-curve-covariant-derivative) で、同じ場を時間変更すると $D_s=2sD_\tau$ です。$D_h$ は時刻を固定した変分パラメータ $h$ 方向の共変微分です。内積・ノルムは評価時刻の計量により、$\mathrm{Rm}(A,B)C$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) の規約に従います。$\operatorname{Ric}$ と $R$ は [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。$\operatorname{Ric}^\sharp$ は $\langle\operatorname{Ric}^\sharp V,W\rangle=\operatorname{Ric}(V,W)$ で定まる線形作用素です。$\nabla^2R(V,W)=\langle\nabla_V\nabla R,W\rangle$ はスカラー曲率の Hessian、$\Delta R$ は正規直交基底でのその跡です。
+です。$X$ は $\tau>0$ で用います。$D_s,D_\tau$ はそれぞれの時間での [曲線に沿う共変微分](../../GEO/GEO13/index.md#def-geo13-curve-covariant-derivative) で、同じ場を時間変更すると $D_s=2sD_\tau$ です。$D_h$ は時刻を固定した変分パラメータ $h$ 方向の共変微分です。
+
+内積・ノルムは評価時刻の計量によります。$\mathrm{Rm}(A,B)C$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) の規約に従います。$\operatorname{Ric}$ と $R$ は [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。$\operatorname{Ric}^\sharp$ は $\langle\operatorname{Ric}^\sharp V,W\rangle=\operatorname{Ric}(V,W)$ で定まる線形作用素です。$\nabla^2R(V,W)=\langle\nabla_V\nabla R,W\rangle$ はスカラー曲率の Hessian、$\Delta R$ は正規直交基底でのその跡です。
 
 ## 2. 動く接続を交換する
 
@@ -95,7 +97,7 @@ $$
 
 ## 3. L長さの第二変分
 
-最小曲線に沿って終点方向を指定し、曲線を少し曲げます。各固定時刻の [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) を使って変分すれば、変分方向の加速度を零にできます。$\delta^2\mathcal L(Y)$ はその費用を変分パラメータ $h$ で二回微分して $h=0$ で評価した値です。真の最小費用は、このように作った試験曲線の費用以下です。そこで試験曲線を二回微分すれば、最小費用の二階微分の上界が得られます。
+[L測地線](../PCP7/index.md#def-pcp7-l-geodesic) は L長さの第一変分が固定端点で零になる曲線でした。ここでは最小曲線に沿って終点方向を指定し、曲線を少し曲げます。各固定時刻の [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) を使って変分すれば、変分方向の加速度を零にできます。$\delta^2\mathcal L(Y)$ はその費用を変分パラメータ $h$ で二回微分して $h=0$ で評価した値です。真の最小費用は、このように作った試験曲線の費用以下です。そこで試験曲線を二回微分すれば、最小費用の二階微分の上界が得られます。
 
 <a id="thm-pcp8-second-variation"></a>
 
@@ -227,7 +229,7 @@ $dF_T(v)$ は $T_v(T_pM)\simeq T_pM$ から $T_{F_T(v)}M$ への線形写像で�
 <!-- formal-statement-start -->
 > **定義（L切断点集合）**
 >
-> 連結閉多様体上の滑らかな後退 Ricci フローで基点 $p$ を固定し、$T>0$ とする。
+> 連結閉多様体 $M$ 上の $[0,T]$ で滑らかな後退 Ricci フローで基点 $p$ を固定し、$T>0$ とする。
 >
 > 初期条件
 
@@ -235,7 +237,7 @@ $$
 c(0)=p,\qquad U(0)=v
 $$
 
-> を満たす L測地線の終点 $c(\sqrt T)$ を返す写像を $F_T$ とする。
+> を満たす L測地線の終点 $c(\sqrt T)$ を返す写像を $F_T:T_pM\to M$ とする。
 >
 > 時刻 $T$ の点 $q$ について、最小 L測地線が複数存在するか、最小 L測地線の初速度 $v$ において $dF_T(v)$ が可逆でないとき、その点を L切断点集合に含める。
 <!-- formal-statement-end -->
@@ -256,7 +258,7 @@ $$
 
 ## 5. 終点の時刻微分と空間微分
 
-切断点であっても、一本の最小曲線を選んで近傍の試験曲線を作れます。値が一致し、その近傍で上から押さえる滑らかな関数を用意するのが重要です。
+切断点であっても、一本の最小曲線を選んで近傍の試験曲線を作れます。値が一致し、その近傍で上から押さえる滑らかな関数を上側支持関数と呼びます。
 
 <a id="def-pcp8-upper-support"></a>
 
@@ -273,7 +275,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp8-upper-support -->
-**定義の確認**：$f(x)=-|x|$ では $\phi(x)=x$ と $\phi(x)=-x$ のいずれも零で値が一致し、全実数で $f\le\phi$。滑らかなので定義を満たします。$f$ 自身は零で微分できません。
+**定義の確認**：$f(x)=-|x|$ では $\phi(x)=x$ と $\phi(x)=-x$ のいずれも零で値が一致します。$|x|\ge x$ かつ $|x|\ge -x$ なので $-|x|\le -x$ かつ $-|x|\le x$。いずれの $\phi$ も滑らかで、定義の条件を満たします。一方 $f$ の左微分は $1$、右微分は $-1$ なので零で微分できません。
 <!-- definition-example-end -->
 
 時刻 $T$ の最小曲線 $c$ を [最小曲線の存在定理](../PCP7/index.md#thm-pcp7-minimizer) によって選びます。終点で正規直交基底 $e_i$ を取り、曲線に沿って
@@ -303,7 +305,15 @@ c_y(s)=\exp^{g_{s^2}}_{c(s)}
 \left(\sum_i y_i Y_i(s)\right).
 $$
 
-終端時刻を $T'$ に変える際は $S'=\sqrt{T'}$ として、$[0,S']$ 上の曲線を $c_y(sS/S')$ とします。この曲線の L長さを $\Phi(z,T')$ と書くと、端点条件を満たすため $\Phi\ge L$ で、$(q,T)$ では等号です。従って $\phi(z,T')=\Phi(z,T')/(2\sqrt{T'})$ は $l$ の滑らかな上側支持関数です。
+終端時刻を $T'$ に変える際は $S'=\sqrt{T'}$ として、$[0,S']$ 上の曲線を $c_y(sS/S')$ とします。この曲線の L長さを $\Phi(z,T')$ と書きます。積分変数を $r=sS/S'$ に置き換えると、$S'>0$ なので [平方根時間による L長さの表示](../PCP7/index.md#prop-pcp7-root-time) から
+
+$$
+\Phi(z,T')=\int_0^S
+\left(\frac{S}{2S'}|c_y'(r)|^2_{(rS'/S)^2}
++\frac{2r^2 S'^3}{S^3}R_{(rS'/S)^2}(c_y(r))\right)dr.
+$$
+
+固定区間上の滑らかな被積分関数なので $\Phi$ は $(z,T')$ について滑らかです。端点条件を満たすため $\Phi\ge L$ で、$(q,T)$ では等号です。従って $\phi(z,T')=\Phi(z,T')/(2\sqrt{T'})$ は $l$ の滑らかな上側支持関数です。
 
 <a id="prop-pcp8-support-derivatives"></a>
 
@@ -347,7 +357,9 @@ $$
 \partial_T\phi&=\frac{\partial_T\Phi}{2S}-\frac{\Phi(q,T)}{4S^3}\\
 &=\frac{R_T-|X(T)|^2}{2}-\frac{l(q,T)}{2T}.
 \end{aligned}
-$$滑らかな $l$ と $\phi$ の差は接点で最小値零を持つため、一次微分は一致します。
+$$
+
+滑らかな $l$ と $\phi$ の差は接点で最小値零を持つため、一次微分は一致します。
 <!-- proof-end -->
 
 ## 6. 第二変分の跡から微分不等式へ
@@ -395,7 +407,9 @@ $$
 $$
 -2\sqrt\tau\sum_i\langle\mathrm{Rm}(Y_i,X)X,Y_i\rangle
 =-\frac{2\tau^{3/2}}T\operatorname{Ric}(X,X).
-$$第2節で示した接続変分の跡は零です。以上より
+$$
+
+第2節で示した接続変分の跡は零です。以上より
 
 $$
 \begin{aligned}
@@ -527,7 +541,7 @@ D_h f(x,\tau)={}&\sum_k
 \end{aligned}
 $$
 
-と置きます。この節の $D_h$ は第2節の共変微分とは別の空間差分演算子です。方向は中心 $(x,\tau)$ で評価し固定します。$B_h f=(f(x,\tau)-f(x,\tau-h))/h$ とします。
+と置きます。この節の $D_h$ は第2節の共変微分とは別の空間差分演算子です。方向は中心 $(x,\tau)$ で評価し固定します。$B_h f=(f(x,\tau)-f(x,\tau-h))/h$ は空間点を固定した後退時間差分です。
 
 上側支持関数に対して、接点で $D_h l\le D_h\phi$、$B_h l\ge B_h\phi$ です。Taylor 展開の剰余は上側支持関数の一様微分界から $O(h)$ です。偏微分が存在する点で勾配を一致させ、[微分不等式](#thm-pcp8-reduced-inequality) を使うと
 
@@ -564,7 +578,9 @@ $$
 $$
 \begin{aligned}
 \partial_\tau\psi&=\psi(-n/(2\tau)-\partial_\tau\phi),\\
-\Delta\psi&=\psi(-\Delta\phi+|\nabla\phi|^2).
+\nabla\psi&=-\psi\nabla\phi,\\
+\Delta\psi&=-\langle\nabla\psi,\nabla\phi\rangle-\psi\Delta\phi\\
+&=\psi(-\Delta\phi+|\nabla\phi|^2).
 \end{aligned}
 $$
 
@@ -707,7 +723,7 @@ A01 の $|V|^2/S$ の $4/3$ 倍です。両者の終点変分は同じですが�
 平坦円の対蹠点近傍で $l=(\pi-|x|)^2/(4T)$ とする。$l''$ の特異部分を部分積分で求めよ。
 
 <!-- solution-start -->
-$x<0$ で $l'=(\pi+x)/(2T)$、$x>0$ で $l'=-(\pi-x)/(2T)$ です。零を含む小区間に台を持つ滑らかな試験関数 $\eta$ に対して $-\int l'\eta'$ を両側に分割して部分積分します。通常の微分は両側で $1/(2T)$。ここでプライムは時刻 $T$ を固定した $x$ 微分です。試験関数の台を含む区間を $(-\varepsilon,\varepsilon)$ とすれば
+プライムは時刻 $T$ を固定した $x$ 微分です。$x<0$ で $l'=(\pi+x)/(2T)$、$x>0$ で $l'=-(\pi-x)/(2T)$ です。零を含む小区間に台を持つ滑らかな試験関数 $\eta$ に対して $-\int l'\eta'$ を両側に分割して部分積分します。通常の微分は両側で $1/(2T)$。試験関数の台を含む区間を $(-\varepsilon,\varepsilon)$ とすれば
 
 $$
 \begin{aligned}
