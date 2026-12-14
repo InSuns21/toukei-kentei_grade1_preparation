@@ -1,0 +1,31 @@
+chapter: RHP35
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP11, RHP12, RHP30]
+forward_references: []
+concepts:
+  - id: rh-proof-study.same-admissible-data
+    name: "同一許容データ"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.uniform-conjunction
+    name: "共通閾値による条件の結合"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.same-admissible-data]
+  - id: rh-proof-study.block-length-bounds
+    name: "四つのブロック長の多項式評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.first-gap-exponent
+    name: "第一条件の指数境界"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.block-length-bounds]
+  - id: rh-proof-study.chain-lattice-comparison
+    name: "中間格子の比較費用"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.lift-gain]
