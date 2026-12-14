@@ -4,9 +4,17 @@
 
 ## 1. E8形式から多様体を作る
 
-以下、$E_8$ は[正定値E8形式](../TOP4D2/index.md#def-top4d2-e8) とし、$H$ は[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) とします。[整数対称双線形形式](../TOP4D2/index.md#def-top4d2-integral-form)の行列表示を用います。整数基底における形式 $Q$ の行列を $P$ とすると、整数座標列 $x,y$ に対して $Q(x,y)=x^{\mathsf T}Py$ です。上付き $\mathsf T$ は転置です。単模性は $\det P=\pm1$、[偶性](../TOP4D2/index.md#def-top4d2-parity)は全ての整数座標 $x$ について $Q(x,x)\in2\mathbb Z$ となることを意味します。
+以下、$E_8$ は[正定値E8形式](../TOP4D2/index.md#def-top4d2-e8) とし、$H$ は[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic) とします。以下では、形式の名前をその指定された基底での行列にも用います。
 
-二つの形式 $Q_1,Q_2$ の直和 $Q_1\oplus Q_2$ は、異なる成分の間の交叉を零とした形式です。各成分の整数基底を並べると行列はブロック対角になります。従って
+[整数対称双線形形式](../TOP4D2/index.md#def-top4d2-integral-form)の行列表示を用います。整数基底における形式 $Q$ の行列を $P$ とすると、整数座標列 $x,y$ に対して
+
+$$
+Q(x,y)=x^{\mathsf T}Py
+$$
+
+です。上付き $\mathsf T$ は転置です。単模性は $\det P=\pm1$、[偶性](../TOP4D2/index.md#def-top4d2-parity)は全ての整数座標 $x$ について $Q(x,x)\in2\mathbb Z$ となることを意味します。
+
+二つの形式 $Q_1,Q_2$ の直和 $Q_1\oplus Q_2$ は、異なる成分の間の交叉を零とした形式です。各成分の整数基底を並べると行列はブロック対角になり、それぞれの対角ブロックを $P_1,P_2$ と書きます。従って
 
 $$
 (Q_1\oplus Q_2)((x,y),(x,y))
@@ -109,7 +117,7 @@ $$
 
 ## 4. 滑らかなK3曲面との比較
 
-K3曲面は[既習の複素曲面の一種](../../CYG/CYG1-05/index.md#def-cyg1-05-k3)で、実次元4、コンパクト、単連結であり、複素座標から滑らかな構造を持ちます。複素向きにおける整数交叉形式は TOP4D3 第4.3節で使用した次の形式です。格子の同定はそこで引用した文献を入力とします。
+K3曲面は[既習の複素曲面の一種](../../CYG/CYG1-05/index.md#def-cyg1-05-k3)で、実次元4、コンパクト、単連結であり、複素座標から滑らかな構造を持ちます。複素向きにおける整数交叉形式は TOP4D3 第4.3節で使用した次の形式です。格子の同定はそこで引用した[2サイクル基底の構成](https://arxiv.org/abs/1708.05967)を入力とします。
 
 $$
 Q_{K3}=(-E_8)^{\oplus2}\oplus H^{\oplus3}.
@@ -129,7 +137,7 @@ $$
 
 [E8の偶単模性と符号数](../TOP4D2/index.md#prop-top4d2-e8-properties)と[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic)から、行列式は $1^2(-1)^3=-1$ なので単模です。各ブロックの自己交叉が偶数なので全体も偶形式です。[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)で単連結性から $b_1=0$ を入れれば $\chi=2+22=24$ です。
 
-[スピン条件と偶形式](../TOP4D3/index.md#thm-top4d3-spin-even)により、閉向き付き単連結滑らかなK3は偶形式なのでスピンです。従って[位相スピン4多様体のKSと符号数](../TOP4D3/index.md#thm-top4d3-ks-signature)を適用でき、$-16/8=-2$ を2で割った剰余が0です。正方向も負方向もある不定値形式なのでDonaldsonの定値形式の仮定には入りません。
+[スピン条件と偶形式](../TOP4D3/index.md#thm-top4d3-spin-even)により、閉向き付き単連結滑らかなK3は偶形式なのでスピンです。従って[位相スピン4多様体のKSと符号数](../TOP4D3/index.md#thm-top4d3-ks-signature)を適用でき、$-16/8=-2$ を2で割った剰余が0です。正方向も負方向もある不定値形式なので[Donaldsonの対角化定理](../TOP4D17/index.md#thm-top4d17-donaldson-diagonalization)の定値という仮定には入りません。
 
 | 交叉形式 | 正・負方向数 | 符号数 | KS | 滑らかな実現 |
 |---|---:|---:|---:|---|
@@ -146,7 +154,7 @@ $$
 
 例えば正定値 $E_8$ 上では零でない整数類 $x$ に対して $Q(x,x)>0$ です。従って自己交叉零の非零類を選べません。ここでの障害は幾何的操作以前に、消したい中間次元の類を選ぶ代数段階で生じています。
 
-一方、自己交叉零の候補がある場合にも、4次元では幾何的障害が残ります。符号が逆の交点を取り除くための [Whitney 円板](../TOP4D8/index.md#def-top4d8-whitney-circle)は2次元です。[次元による交叉の障害](../TOP4D8/index.md#prop-top4d8-dimension-obstruction)を使って比較します。円板の内部と別の2次元の面が横断的に交わるとき、交わりの期待次元は周囲の次元を $d$ として
+一方、自己交叉零の候補がある場合にも、4次元では幾何的障害が残ります。符号が逆の交点を結ぶ [Whitney 円](../TOP4D8/index.md#def-top4d8-whitney-circle)を境界とする Whitney 円板は2次元です。[次元による交叉の障害](../TOP4D8/index.md#prop-top4d8-dimension-obstruction)を使って比較します。円板の内部と別の2次元の面が横断的に交わるとき、交わりの期待次元は周囲の次元を $d$ として
 
 $$
 2+2-d=4-d
@@ -191,7 +199,7 @@ $-E_8$ を交叉形式に持つ閉向き付き単連結位相4多様体の実現
 <!-- solution-start -->
 **詳細解答**
 
-第一標準基底ベクトル $e_1$ の自己交叉は $e_1^{\mathsf T}I_ne_1=1$ です。[偶奇の定義](../TOP4D2/index.md#def-top4d2-parity)から奇形式です。整数上可逆（$\det T=\pm1$）な行列 $T$ による[整数合同](../TOP4D2/index.md#prop-top4d2-congruence) $P'=T^{\mathsf T}I_nT$ では $x=T^{-1}e_1$ が整数ベクトルであり、
+第一標準基底ベクトル $e_1$ の自己交叉は $e_1^{\mathsf T}I_ne_1=1$ です。[偶奇の定義](../TOP4D2/index.md#def-top4d2-parity)から奇形式です。行列成分が整数で $\det T=\pm1$ を満たす $T$ による[整数合同](../TOP4D2/index.md#prop-top4d2-congruence) $P'=T^{\mathsf T}I_nT$ では $x=T^{-1}e_1$ が整数ベクトルであり、
 
 $$
 x^{\mathsf T}P'x=(Tx)^{\mathsf T}I_n(Tx)=1.
@@ -211,7 +219,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-向きの反転で基本類が負になるため交叉形式は符号反転します。$E_8$ が2個で正方向16、各 $-H$ は正負各1なので全体は正19、負3です。従って符号数は $19-3=16$、第二Betti数は22です。単連結なので[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)から $2+22=24$ です。各ブロックが偶形式なので[スピン条件と偶形式](../TOP4D3/index.md#thm-top4d3-spin-even)と[KSと符号数](../TOP4D3/index.md#thm-top4d3-ks-signature)によりKSは $16/8\bmod2=0$ です。
+[整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)に続く向き反転の計算により、基本類が負になるため交叉形式は符号反転します。$E_8$ が2個で正方向16、各 $-H$ は正負各1なので全体は正19、負3です。従って符号数は $19-3=16$、第二Betti数は22です。単連結なので[閉向き付き4次元多様体のEuler標数](../TOP4D1/index.md#prop-top4d1-euler-duality)から $2+22=24$ です。向きを反転しても閉・単連結・滑らかで、各ブロックが偶形式なので[スピン条件と偶形式](../TOP4D3/index.md#thm-top4d3-spin-even)と[KSと符号数](../TOP4D3/index.md#thm-top4d3-ks-signature)によりKSは $16/8\bmod2=0$ です。
 <!-- solution-end -->
 
 <a id="ex-top4d20-a4"></a>
@@ -229,7 +237,9 @@ $$
 
 $$
 \dim(U\cap V)=\dim U+\dim V-\dim(U+V)=2+2-d.
-$$$d=4,5,6$ の順に $0,-1,-2$ です。負の次元の非空な多様体はないので横断的な交点は存在しません。次元4では点状の交わりが可能です。ただし境界となるWhitney円の充填や標構の条件、横断性の実現は別の問題です。次元の式だけでは円板の存在を証明していません。
+$$
+
+$d=4,5,6$ の順に $0,-1,-2$ です。負の次元の非空な多様体はないので横断的な交点は存在しません。次元4では点状の交わりが可能です。ただし境界となるWhitney円の充填や標構の条件、横断性の実現は別の問題です。次元の式だけでは円板の存在を証明していません。
 <!-- solution-end -->
 
 <a id="ex-top4d20-b1"></a>
@@ -243,7 +253,7 @@ $Q=E_8\oplus H$ の行列式、偶奇、正負方向数、符号数、許され�
 <!-- solution-start -->
 **詳細解答**
 
-[E8の性質](../TOP4D2/index.md#prop-top4d2-e8-properties)と[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic)のブロック対角行列なので行列式は $1\cdot(-1)=-1$ です。自己交叉は二つの偶数の和なので偶形式です。正方向は $8+1=9$、負方向は $0+1=1$、符号数は $9-1=8$ です。[実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)から $k=8/8\bmod2=1$ の実現が存在します。非零KSにより滑らかな構造はありません。正負の方向があるのでDonaldsonの定値形式の定理は使っていません。
+[E8の性質](../TOP4D2/index.md#prop-top4d2-e8-properties)と[双曲形式](../TOP4D2/index.md#def-top4d2-hyperbolic)のブロック対角行列なので行列式は $1\cdot(-1)=-1$ です。自己交叉は二つの偶数の和なので偶形式です。正方向は $8+1=9$、負方向は $0+1=1$、符号数は $9-1=8$ です。[実現条件](../TOP4D17/index.md#prop-top4d17-realizable-pairs)から $k=8/8\bmod2=1$ の実現が存在します。[KS不変量](../TOP4D3/index.md#def-top4d3-ks)が非零なので滑らかな構造はありません。正負の方向があるのでDonaldsonの定値形式の定理は使っていません。
 <!-- solution-end -->
 
 <a id="ex-top4d20-b2"></a>
@@ -263,7 +273,7 @@ $$
 k=\frac{8r}{8}\bmod2=r\bmod2.
 $$
 
-奇数 $r$ ではKSが1です。偶数 $r$ ではKSが0ですが、階数 $8r>0$ で偶定値なので[偶定値形式による障害](#prop-top4d20-even-definite)を使えます。これにより全ての正整数 $r$ で滑らかな構造が排除されます。
+奇数 $r$ ではKSが1なので[KS不変量](../TOP4D3/index.md#def-top4d3-ks)による障害で滑らかな構造を排除できます。偶数 $r$ ではKSが0ですが、階数 $8r>0$ で偶定値なので[偶定値形式による障害](#prop-top4d20-even-definite)を使えます。これにより全ての正整数 $r$ で滑らかな構造が排除されます。
 <!-- solution-end -->
 
 <a id="ex-top4d20-b3"></a>
