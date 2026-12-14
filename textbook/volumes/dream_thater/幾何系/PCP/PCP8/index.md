@@ -8,13 +8,14 @@
 
 - [PCP7：L長さ・第一変分・L測地線](../PCP7/index.md)
 - [RCG3：Jacobi場とRiccati方程式・Laplace比較](../../RCG/RCG3/index.md)
+- [VAR2：第二変分と最小性](../../../解析系/VAR/VAR2/index.md)
 - [RFL3：曲率テンソル・Ricci・スカラー曲率の発展](../../RFL/RFL3/index.md)
 
 $S=\sqrt T$、$c(s)=\gamma(s^2)$、$U=c'$ と書きます。$X=\gamma'$ は後退時間での速度です。$D_s$ は各時刻の Levi-Civita 接続による曲線方向微分、$\mathrm{Rm}(A,B)C$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) の規約に従います。$\nabla^2 R$ はスカラー曲率の Hessian、$\Delta R$ はその計量に関する跡です。
 
 ## 2. 動く接続を交換する
 
-固定計量の [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation) と違い、接続自身が時間とともに動きます。その補正を先に取り出します。$A_s=\partial_s\nabla^{g_{s^2}}$ は接続の時間微分を表す $(1,2)$ 型テンソルです。[接続変分公式](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) に計量の微分 $4s\operatorname{Ric}$ を代入すると
+[第二変分](../../../解析系/VAR/VAR2/index.md#def-var2-second-variation) は曲線族の費用を変分パラメータで二回微分する量です。固定計量の [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation) と違い、接続自身が時間とともに動きます。その補正を先に取り出します。$A_s=\partial_s\nabla^{g_{s^2}}$ は接続の時間微分を表す $(1,2)$ 型テンソルです。[接続変分公式](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) に計量の微分 $4s\operatorname{Ric}$ を代入すると
 
 $$
 \begin{aligned}
@@ -25,7 +26,7 @@ $$
 \end{aligned}
 $$
 
-各時刻の計量で縮約すると、[縮約 Bianchi 恒等式](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) により
+各時刻の計量で縮約すると、[Ricci フローで用いる Bianchi 恒等式の縮約](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) により
 
 $$
 \sum_i A_s(E_i,E_i)=0
@@ -110,7 +111,7 @@ $$
 
 [曲率テンソルの対称性](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) から $\langle\mathrm{Rm}(Y,U)Y,U\rangle=-\langle\mathrm{Rm}(Y,U)U,Y\rangle$ となります。曲率費用の第二微分は $2s^2\nabla^2R(Y,Y)$ です。これらを足して積分します。$s$ 表示の積分は滑らかな有限区間上なので微分との交換ができます。
 
-固定端点なら $h=0$ は費用の最小点です。一変数の二階微分の必要条件から非負となります。
+固定端点なら $h=0$ は費用の最小点です。[局所最小性の第一・第二必要条件](../../../解析系/VAR/VAR2/index.md#thm-var2-necessary) の二階条件により非負となります。
 <!-- proof-end -->
 
 $Y(s)=sV/S$ とする平坦模型では、第二変分は $|V|^2/S$ です。これは $L(q,T)=|q-p|^2/(2S)$ の Hessian に一致します。
@@ -245,7 +246,7 @@ $$
 <a id="prop-pcp8-support-derivatives"></a>
 
 <!-- formal-statement-start -->
-> **命題（支持関数の終点微分）**
+> **命題（上側支持関数の終点微分）**
 >
 > 連結閉多様体上の滑らかな後退 Ricci フローで基点を固定し、$(q,T)$ に至る最小 L測地線を一つ選ぶ。第5節で構成した滑らかな上側支持関数を $\phi$ とし、$X$ をその最小曲線の後退時間での速度とする。接点 $(q,T)$ で
 
@@ -360,17 +361,17 @@ $$
 +\sqrt T(|X(T)|^2-R_T)-\frac{L(q,T)}{2T}.
 $$
 
-$\Delta\phi=\Delta\Phi/(2\sqrt T)$ と [支持関数の終点微分](#prop-pcp8-support-derivatives) を使うと
+$\Delta\phi=\Delta\Phi/(2\sqrt T)$ と [上側支持関数の終点微分](#prop-pcp8-support-derivatives) を使うと
 
 $$
 \Delta\phi=\frac{n}{2T}
 +\frac{|X(T)|^2-R_T}{2}-\frac{l}{2T}.
 $$
 
-これを代入すると支持関数について不等式の左辺は零です。$l$ が滑らかなら接点で $\nabla l=\nabla\phi$、$\partial_T l=\partial_T\phi$、$\Delta l\le\Delta\phi$ なので不等式が得られます。
+これを代入すると上側支持関数について不等式の左辺は零です。$l$ が滑らかなら接点で $\nabla l=\nabla\phi$、$\partial_T l=\partial_T\phi$、$\Delta l\le\Delta\phi$ なので不等式が得られます。
 <!-- proof-end -->
 
-この結果は、支持関数の終点微分と組み合わせると滑らかな点で次の二式にも整理できます。
+この結果は、[上側支持関数の終点微分](#prop-pcp8-support-derivatives) と組み合わせると滑らかな点で次の二式にも整理できます。
 
 $
 2\partial_T l+|\nabla l|^2-R+\frac lT=0,
@@ -382,11 +383,11 @@ $
 
 第一式は第5節の時間微分に勾配の二乗を足したものです。第二式は第6節の Laplace 上界を二倍し、速度を勾配に置き換えたものです。
 
-平坦模型では [簡約距離の公式](../PCP7/index.md#prop-pcp7-flat-distance) から $\partial_T l=-|q-p|^2/(4T^2)$、$|\nabla l|^2=|q-p|^2/(4T^2)$、$\Delta l=n/(2T)$。曲率も零なので等号が成り立ちます。
+[平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) から $\partial_T l=-|q-p|^2/(4T^2)$、$|\nabla l|^2=|q-p|^2/(4T^2)$、$\Delta l=n/(2T)$。曲率も零なので等号が成り立ちます。
 
 ## 7. 切断点を越えて積分する
 
-次講では $l$ の指数から密度を作り、空間全体で積分します。切断点で微分できない場合を無視すると、二階微分の特異な寄与を失います。そこで支持関数の評価を試験関数との積分へ移します。
+次講では $l$ の指数から密度を作り、空間全体で積分します。切断点で微分できない場合を無視すると、二階微分の特異な寄与を失います。そこで上側支持関数の評価を試験関数との積分へ移します。
 
 <a id="thm-pcp8-distribution"></a>
 
@@ -408,20 +409,20 @@ $$
 > が分布の意味で成立する。ここで勾配はほとんど至る所で存在する弱勾配を使い、分布不等式は非負の滑らかなコンパクト台付き試験関数との対が同じ符号を持つことを意味する。
 <!-- formal-statement-end -->
 
-滑らかな支持関数を用意できるだけでなく、それらの微分が局所的に一様に有界なことを使います。切断点の形や測度を前提にしない方法です。
+滑らかな上側支持関数を用意できるだけでなく、それらの微分が局所的に一様に有界なことを使います。切断点の形や測度を前提にしない方法です。
 
 <!-- proof-start -->
 ### 証明
 
-**支持関数の一様性。** 時刻が零から離れたコンパクトな座標近傍を取ります。第4節の速度評価により、そこに終点を持つ全最小曲線の初速度は有界です。常微分方程式の係数と計量はコンパクトな時空間で滑らかです。第5節の試験場と指数写像は、初速度・終端時刻・終点での枠の選択がコンパクト集合内にあれば一様に滑らかです（枠は座標近傍で滑らかに選択できます）。指数写像とその逆は対角近傍で一様な半径で使えます。従って各接点で得られる支持関数は、一様な小さい座標球で三階までの微分が有界です。
+**上側支持関数の一様性。** 時刻が零から離れたコンパクトな座標近傍を取ります。第4節の速度評価により、そこに終点を持つ全最小曲線の初速度は有界です。常微分方程式の係数と計量はコンパクトな時空間で滑らかです。第5節の試験場と指数写像は、初速度・終端時刻・終点での枠の選択がコンパクト集合内にあれば一様に滑らかです（枠は座標近傍で滑らかに選択できます）。指数写像とその逆は対角近傍で一様な半径で使えます。従って各接点で得られる上側支持関数は、一様な小さい座標球で三階までの微分が有界です。
 
-接点 $a,b$ が十分近いとき、それぞれの支持関数を $\phi_a,\phi_b$ とすると
+接点 $a,b$ が十分近いとき、それぞれの上側支持関数を $\phi_a,\phi_b$ とすると
 
 $$
 l(b)-l(a)\le\phi_a(b)-\phi_a(a)\le C|b-a|
 $$
 
-であり、$a,b$ を交換して下界も得ます。従って $l$ は局所 Lipschitz です。各座標軸方向の制限は絶対連続なので、一変数の Lipschitz 関数のほとんど至る所での微分可能性と Fubini の定理から、全座標偏微分が同時にほとんど至る所で存在します。その点では支持関数の偏微分と一致します。軸に沿う部分積分から、これらは弱偏微分でもあります。
+であり、$a,b$ を交換して下界も得ます。従って $l$ は局所 Lipschitz です。各座標軸方向の制限は絶対連続なので、一変数の Lipschitz 関数のほとんど至る所での微分可能性と Fubini の定理から、全座標偏微分が同時にほとんど至る所で存在します。その点では上側支持関数の偏微分と一致します。軸に沿う部分積分から、これらは弱偏微分でもあります。
 
 **差分で二階微分を移す。** 局所座標 $x$ で Laplace 作用素を $a^{ij}\partial_i\partial_j+b^i\partial_i$ と書きます。$a^{ij}=g^{ij}$ は正定値なので、滑らかな局所正規直交枠の成分 $v_k$ によって $a^{ij}=\sum_k v_k^i v_k^j$ と書けます。$b$ は一階項の係数ベクトルです。$h>0$ に対して
 
@@ -435,7 +436,7 @@ $$
 
 と置きます。方向は中心 $(x,\tau)$ で評価し固定します。$B_h f=(f(x,\tau)-f(x,\tau-h))/h$ とします。
 
-上側支持関数に対して、接点で $D_h l\le D_h\phi$、$B_h l\ge B_h\phi$ です。Taylor 展開の剰余は支持関数の一様微分界から $O(h)$ です。偏微分が存在する点で勾配を一致させ、[微分不等式](#thm-pcp8-reduced-inequality) を使うと
+上側支持関数に対して、接点で $D_h l\le D_h\phi$、$B_h l\ge B_h\phi$ です。Taylor 展開の剰余は上側支持関数の一様微分界から $O(h)$ です。偏微分が存在する点で勾配を一致させ、[微分不等式](#thm-pcp8-reduced-inequality) を使うと
 
 $$
 B_h l-D_h l+|\nabla l|^2-R+\frac n{2\tau}\ge-Ch
@@ -459,7 +460,7 @@ $$
 
 が $\int D_h l\,\eta$ の極限となります。時間差分も変数変換によって $\int B_h l\,\eta\to-\int l\partial_\tau\eta$ です。局所有界な $l$ と一様剰余により極限交換が正当化されます。よって求める $l$ の分布不等式が成立します。座標での試験関数に正の滑らかな体積密度を掛ければ、Riemann 体積による表現にも変換できます。
 
-**密度への変換。** 各接点の上側支持関数から $\psi=(4\pi\tau)^{-n/2}e^{-\phi}$ を作ると、これは $u$ の下側支持関数です。微分して
+**密度への変換。** 各接点の上側支持関数から $\psi=(4\pi\tau)^{-n/2}e^{-\phi}$ を作ると、これは $u$ の下から接する滑らかな関数です。微分して
 
 $$
 \begin{aligned}
@@ -468,7 +469,7 @@ $$
 \end{aligned}
 $$
 
-従って $(\partial_\tau-\Delta+R)\psi\le0$。支持関数の微分界も局所的に一様です。下側支持なので今度は $B_h u\le B_h\psi$、$D_h u\ge D_h\psi$ となり、接点で $B_hu-D_hu+Ru\le Ch$ を得ます。先ほどと同じ試験関数への差分移動で極限を取れば密度の分布不等式が成立します。
+従って $(\partial_\tau-\Delta+R)\psi\le0$。この下から接する関数の微分界も局所的に一様です。下から接するため今度は $B_h u\le B_h\psi$、$D_h u\ge D_h\psi$ となり、接点で $B_hu-D_hu+Ru\le Ch$ を得ます。先ほどと同じ試験関数への差分移動で極限を取れば密度の分布不等式が成立します。
 <!-- proof-end -->
 
 例えば平坦円の対蹠点近傍で角度を $\pi+x$ と書くと
@@ -477,7 +478,7 @@ $$
 l(x,T)=\frac{(\pi-|x|)^2}{4T}.
 $$
 
-右微分は $-\pi/(2T)$、左微分は $\pi/(2T)$ です。二階分布微分は通常の $1/(2T)$ に加え、差 $-\pi/T$ の Dirac 質量を持ちます。したがって $-\Delta l$ の特異部分は正です。この例は支持関数の向きと分布不等式の符号が対応することを示します。
+右微分は $-\pi/(2T)$、左微分は $\pi/(2T)$ です。二階分布微分は通常の $1/(2T)$ に加え、差 $-\pi/T$ の Dirac 質量を持ちます。したがって $-\Delta l$ の特異部分は正です。この例は上側支持関数の向きと分布不等式の符号が対応することを示します。
 
 ## 8. 演習
 
@@ -520,7 +521,7 @@ $$
 二次元の丸い球面で $g_\tau=(a+2\tau)g_{\rm unit}$、$a>0$ とする。定点曲線に沿って単位枠 $E_i$ を具体的に求めよ。
 
 <!-- solution-start -->
-[定断面曲率の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\operatorname{Ric}=g_{\rm unit}$。固定点で $g_{\rm unit}$ の正規直交基底 $f_i$ を取り、
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から $\operatorname{Ric}=g_{\rm unit}$。固定点で $g_{\rm unit}$ の正規直交基底 $f_i$ を取り、
 
 $$
 E_i(s)=(a+2s^2)^{-1/2}f_i
@@ -538,7 +539,7 @@ $$
 平坦空間で $p=0$、$|q|=3$、$T=2$ のとき、$l,\partial_T l,|\nabla l|^2$ を求めよ。
 
 <!-- solution-start -->
-[平坦模型の公式](../PCP7/index.md#prop-pcp7-flat-distance) は $l=|q|^2/(4T)$ です。
+[平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) は $l=|q|^2/(4T)$ です。
 
 $$
 l=9/8,\quad
@@ -565,7 +566,7 @@ $$
 =2s(2\operatorname{div}\operatorname{Ric}-dR)(Z).
 $$
 
-[縮約 Bianchi 恒等式](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) で $\operatorname{div}\operatorname{Ric}=dR/2$ なので、全ての $Z$ との内積が零となります。個々の $A_s(E_i,E_i)$ が零という意味ではありません。
+[Ricci フローで用いる Bianchi 恒等式の縮約](../../RFL/RFL3/index.md#prop-rfl3-contracted-bianchi) で $\operatorname{div}\operatorname{Ric}=dR/2$ なので、全ての $Z$ との内積が零となります。個々の $A_s(E_i,E_i)$ が零という意味ではありません。
 <!-- solution-end -->
 
 <a id="ex-pcp8-b02"></a>
@@ -655,7 +656,7 @@ $$
 \Delta\Phi=\frac2{\sqrt T}-\frac{L}{2T}-\sqrt T R_T.
 $$
 
-これは第6節の端点表示に $X=0,n=2$ を入れた値と一致します。真の $\Delta L$ とは支持関数を介した上界である点に注意します。
+これは第6節の端点表示に $X=0,n=2$ を入れた値と一致します。真の $\Delta L$ とは上側支持関数を介した上界である点に注意します。
 <!-- solution-end -->
 
 ## 9. 次の講義へ
