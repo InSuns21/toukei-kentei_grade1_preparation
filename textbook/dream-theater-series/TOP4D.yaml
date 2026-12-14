@@ -1,7 +1,7 @@
 version: 1
 id: TOP4D
 title: "4次元位相トポロジーとFreedman理論"
-plan: textbook/plans_progress/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: TOP4D1, path: textbook/volumes/dream_thater/幾何系/TOP4D/TOP4D1, status: completed, title: "閉向き付き4次元多様体・Euler標数・符号数・交叉形式" }
