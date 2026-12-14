@@ -214,7 +214,7 @@ $$
 
 $P\in E[r]$ なら $r((P)-(O))$ は主因子であり、[Miller関数](#def-mcr34-miller)で $m=r$ とすればこれを実現します。別の点 $Q$ で値を取るだけでは $O$ の極や代表の選択が問題になります。点を同じ因子類の別の次数0因子へ移し、評価の比または冪乗を使います。
 
-[Weilペアリング](../../../代数系/BSD/BSD8/index.md#def-bsd8-weil-pairing) は平行移動による関数値の商で構成しました。ここでは同じ写像（引数順の規約によって逆数）を因子の評価で表す方法を扱います。この二つの構成の一致は標準的な外部結果として使用します（[Stanfordの解説](https://crypto.stanford.edu/pbc/notes/elliptic/weil2.html)）。
+[Weilペアリング](../../../代数系/BSD/BSD8/index.md#def-bsd8-weil-pairing) は平行移動による関数値の商で構成しました。ここでは因子の評価による表示を扱います。BSD8の規約では $e_r(S,T)=g_T(X+S)/g_T(X)$ ですが、以下の $w_r(P,Q)$ は $g_P(X+Q)/g_P(X)$ に対応するため、$w_r(P,Q)=e_r(Q,P)=e_r(P,Q)^{-1}$ です。この構成の同値は、一般化Weil相互律を用いる外部結果として使用します（[Enge, Bilinear pairings on elliptic curves, §3](https://ems.press/content/serial-article-files/44297?nt=1), 式(7)–(9), Remark 9）。
 
 因子の線形同値を使う理由は、点の和を保ったまま評価点を移せることです。[次数0の因子と群の点](../../../代数系/EC/EC4/index.md#lem-ec4-divisor-sum)から $(Q+R)-(R)\sim(Q)-(O)$ です。代数閉包上では $R$ を動かして有限個の禁止点を避けられます。一般の因子についても、有限個の点を避ける代表が存在するという移動補題を用います。
 
@@ -326,7 +326,7 @@ $$
 これは $w_r(P,Q)w_r(P',Q)$ に一致する。定義の比を逆転すると $w_r(Q,P)=w_r(P,Q)^{-1}$ であるため、第2変数でも加法を乗法に移す。$Q=P$ とすれば $w_r(P,P)^2=1$ であり、既に $w_r(P,P)^r=1$、$r$ は奇素数なので $w_r(P,P)=1$。
 <!-- proof-end -->
 
-さらに、[Weilペアリングの性質](../../../代数系/BSD/BSD8/index.md#thm-bsd8-weil-properties) から、標数と位数が互いに素な場合の非退化性が従います。ここではその位数に奇素数 $r$ を代入します。因子評価表示は平行移動による構成と一致（規約によって逆数）するため、値が1となる点の組は変わりません。
+さらに、[Weilペアリングの性質](../../../代数系/BSD/BSD8/index.md#thm-bsd8-weil-properties) から、標数と位数が互いに素な場合の非退化性が従います。ここではその位数に奇素数 $r$ を代入します。前述の構成の同値により $w_r(P,Q)=e_r(Q,P)$ なので、非退化性が移ります。
 
 従って任意の非零点 $Q\in E[r]$ に対し、ある $P\in E[r]$ が存在して $w_r(P,Q)\ne1$ です。第1変数についても同じ性質を持ちます。非退化性の証明は、全ての平行移動で不変な関数が倍数写像を通じて下の曲線の関数に降りることを使っており、上記BSD8の定理に詳述されています。
 
@@ -373,7 +373,7 @@ $$
 |E(K)/[r]E(K)|=|E(K)[r]|.
 $$
 
-両群は $r$ 倍で零になるため $\mathbb F_r$ 上のベクトル空間とみなせます。一方の核が零である双線形写像を $\mu_r$ の生成元の指数で表すと、同じ有限次元の双対空間への単射になります。従って全射でもあり、逆方向の核も零です。非退化性の一般証明には有限体上の因子類とKummer理論の対応を要するので、ここではその定理の主張と仮定を用い、代表選択・双線形性・最終冪乗の代数を確認します。
+両群は $r$ 倍で零になるため $\mathbb F_r$ 上の同じ有限次元 $d$ のベクトル空間とみなせます。最終冪乗の値を $\mu_r$ の生成元の指数（法 $r$）で表すと、第1変数を固定した写像は第2変数に関する線形汎関数です。第2変数の空間の基底 $d$ 個への値を自由に指定できるので、そのような汎関数は $r^d$ 個あります。第1変数から汎関数への写像は第1変数側の非退化性で単射、定義域も $r^d$ 個なので全射です。第2変数の非零元は基底の一つに取れ、その元に値1を割り当てる汎関数が存在します。全射性によりこれを実現する第1変数が存在するので、逆方向の核も零です。非退化性の一般証明には有限体上の因子類とKummer理論の対応を要するので、ここではその定理の主張と仮定を用い、代表選択・双線形性・最終冪乗の代数を確認します。
 
 <a id="thm-mcr34-tate-power"></a>
 
@@ -628,6 +628,7 @@ $7-1=6$ なので [最終冪乗](#thm-mcr34-tate-power) から $2^{6/3}=4$。$[2
 ## 7. 参考文献と次の講義
 
 - [MIT 18.783 Elliptic Curves, Lecture 23: Divisors and the Weil Pairing](https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec23.pdf)：Weilペアリングの構成と性質、Miller計算。
+- [Andreas Enge, Bilinear pairings on elliptic curves (2015)](https://ems.press/content/serial-article-files/44297?nt=1)：第3節のWeilペアリングの三つの定義の同値と引数順、第4節のTateペアリング。
 - [Stanford PBC notes: Computing the Tate Pairing](https://crypto.stanford.edu/pbc/notes/elliptic/tate.html)：因子評価とMillerループ。
 - [Galbraith and Menezes, Algebraic Curves and Cryptography](https://cacr.uwaterloo.ca/techreports/2005/cacr2005-02.pdf)：Tateペアリングと暗号への応用。
 
