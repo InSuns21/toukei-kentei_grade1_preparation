@@ -1,0 +1,23 @@
+id: PCP6
+title: "局所非崩壊 II：局所化・曲率上界・背理法"
+volume: foundations
+status: supplementary
+prerequisites: [PCP5]
+official_scope: []
+learning_objectives:
+  - 微小球の体積比の極限を正規座標から導出できる
+  - 半径半減によって二半径間の体積比を制御できる
+  - 有限時間閉Ricciフローの局所非崩壊を背理法と一様定数で証明できる
+  - 空間曲率上界版と放物近傍版の仮定を区別できる
+definitions: []
+theorems:
+  - { id: PCP6-LEM-01, name: "微小球の体積比の極限" }
+  - { id: PCP6-LEM-02, name: "半径半減による尺度選択" }
+  - { id: PCP6-THM-01, name: "有限時間閉Ricciフローの局所非崩壊" }
+  - { id: PCP6-COR-01, name: "空間曲率上界と放物近傍からの非崩壊" }
+canonical_examples: [半径半減, 平坦トーラス, 放物近傍の時間条件]
+problem_patterns: [PCP6-A01, PCP6-A02, PCP6-A03, PCP6-A04, PCP6-B01, PCP6-B02, PCP6-B03, PCP6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
