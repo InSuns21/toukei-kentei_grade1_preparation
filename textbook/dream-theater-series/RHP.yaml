@@ -143,7 +143,7 @@ chapters:
     title: "形式証明と人間向け証明責務の照合"
   - id: RHP35
     path: textbook/volumes/dream_thater/代数系/RHP/RHP35
-    status: planned
+    status: completed
     title: "同一許容データと鎖のブロック長"
   - id: RHP36
     path: textbook/volumes/dream_thater/代数系/RHP/RHP36

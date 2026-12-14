@@ -1,0 +1,24 @@
+id: "RHP35"
+title: "同一許容データと鎖のブロック長"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP11, RHP12, RHP30]
+official_scope: []
+learning_objectives:
+  - 同じ許容データに対する一様条件の量化順と結合を再現する
+  - 原版の四つのブロック長比較と402・755・1000の違いを証明する
+  - HCValの節点幅・初期値・合同と尺度の整合を計算する
+  - 中間格子の比較費用を全鎖の利得へ伝播させる
+definitions:
+  - { id: RHP35-DEF-01, name: "同一許容データ" }
+theorems:
+  - { id: RHP35-PROP-01, name: "共通閾値による条件の結合" }
+  - { id: RHP35-PROP-02, name: "四つのブロック長の多項式評価" }
+  - { id: RHP35-PROP-03, name: "第一条件の指数境界" }
+  - { id: RHP35-PROP-04, name: "中間格子の比較費用" }
+canonical_examples: ["共通候補", "四つの要求量", "HCValの添字", "中間格子の変更"]
+problem_patterns: [RHP35-A1, RHP35-A2, RHP35-A3, RHP35-A4, RHP35-B1, RHP35-B2, RHP35-B3, RHP35-B4, RHP35-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
