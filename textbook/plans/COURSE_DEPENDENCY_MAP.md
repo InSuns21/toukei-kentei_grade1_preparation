@@ -94,7 +94,7 @@ EOM107・EOM0とは証拠評価で接続するが、数学的証明の正本はF
 
 ## 現代数理暗号理論（2026-12-09：106講設計確定）
 
-[横断履修ルート](DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。既存CPLX/INFO/NT/EC/抽象代数/QINF/FFTを再利用する。全系列未着手。
+[横断履修ルート](DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。既存CPLX/INFO/NT/EC/抽象代数/QINF/FFTを再利用する。MCRは進行中、他の4系列は未着手。
 
 | MCR | [現代暗号理論 I・II・III](../plans_progress/DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
 | PQC | [耐量子計算機暗号](DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
@@ -110,6 +110,6 @@ MCR→PQC・ZKP・MPC・QCR。PQC9–13→MPC14–18、ZKP3–5→MPC10–12。Q
 |---|---|---|
 | ATG 76講 | [ATG1–76](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md) | TSP4–6/9–16、MMX8–10、VNP2–7、FFT7–13、ANF2/5/9–12/19、TRN1–2等 → ATG1–32（二誤差・算術移送）→ ATG33–76（アデール比較・Hodge測定）。標準Hodge・複素幾何・解析の必要章を後半で使用 |
 | SCH 100講 | [SCH1–100](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md) | TRN・NDA・AG・CATB・ETO等 → SCH1–20（古典・周期基盤）。ATG33–76＋SCH11–20 → SCH21–40（周期軌道）→ SCH41–48（複素Schanuel）、49–56（MZV）、57–64（Mumford–Tate）。ANF/IWA＋ATG1–32＋必要な周期基盤 → SCH65–80（弱p進・regulator）。ATG33–76＋周期・弱p進の必要結果 → SCH81–100（完全p進・総合監査） |
-
-既存TRN14講は新規数に含まない。新理論の形式検証と自然言語の全証明の独立査読を区別し、章別の直接依存は着手時に確定する。2系列は未着手であり、公開目次や進行中manifestに先行登録しない。
 | ERH 60講 | [ERH1–60](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md) | ANF/ANT・有限体・表現論・必要な既存解析 → ERH1–13（P）。ATG1–4/7–29の必要結果、ATG31/33–40 → ERH14–25（比較と読み出し）→ ERH26–41（U）→ ERH42–55（L）→ ERH56–59（ERHと帰結）。ERH60はRHPとの比較。ATG41–76/SCHは必修ではない。 |
+
+既存TRN14講は新規数に含まない。新理論の形式検証と自然言語の全証明の独立査読を区別し、章別の直接依存は着手時に確定する。3系列は未着手であり、公開目次や進行中manifestに先行登録しない。
