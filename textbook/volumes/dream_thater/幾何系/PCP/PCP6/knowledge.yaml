@@ -1,0 +1,26 @@
+chapter: PCP6
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP5]
+forward_references: []
+concepts:
+  - id: perelman.small-ball-volume-limit
+    name: 微小球の体積比の極限
+    kind: lemma
+    introduction: formal
+    requires: [geometry.distance-smoothness-off-cut-locus, geometry.riemannian-volume-coordinate]
+  - id: perelman.dyadic-scale-selection
+    name: 半径半減による尺度選択
+    kind: lemma
+    introduction: formal
+    requires: [perelman.small-ball-volume-limit]
+  - id: perelman.closed-flow-local-noncollapse
+    name: 有限時間閉Ricciフローの局所非崩壊
+    kind: theorem
+    introduction: formal
+    requires: [perelman.dyadic-scale-selection, perelman.mu-local-volume-upper-bound, perelman.mu-nu-monotonicity, perelman.mu-uniform-lower-bound]
+  - id: perelman.parabolic-noncollapse
+    name: 空間曲率上界と放物近傍からの非崩壊
+    kind: corollary
+    introduction: formal
+    requires: [perelman.closed-flow-local-noncollapse]
