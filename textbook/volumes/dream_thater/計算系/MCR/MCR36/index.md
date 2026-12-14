@@ -36,7 +36,9 @@ IDを点に写す関数 $H:\{0,1\}^*\to G$ を選びます。主秘密スカラ�
 <!-- formal-statement-start -->
 > **定義（ペアリング型IDベース暗号）**
 >
-> 上記の対称型ペアリングと関数 $H$ を公開する。主秘密スカラー $a$ を $\mathbb F_q$ から一様に選び、公開点を $A=[a]P$ とする。
+> 共通の素数位数 $q$ の巡回群 $G,G_T$ と、対称型の非退化な暗号用ペアリングを取る。$P$ は加法群 $G$ の生成元とする。
+> ペアリング $e:G\times G\to G_T$ と関数 $H:\{0,1\}^*\to G$ を公開する。
+> 主秘密スカラー $a$ を $\mathbb F_q$ から一様に選び、公開点を $A=[a]P$ とする。
 > IDの秘密鍵は $d_{ID}=[a]H(ID)$ とする。平文 $m\in G_T$ に対し、独立一様な $c\in\mathbb F_q$ を選び暗号文を
 $$
 (U,V)=([c]P,\ m\,e(H(ID),A)^c)
@@ -287,7 +289,9 @@ $$
 <!-- formal-statement-start -->
 > **定義（線形分散を用いるCP-ABE構成）**
 >
-> 位数 $q$ の対称型ペアリングと生成元 $P,z=e(P,P)$ を用いる。Setupは独立一様な $\alpha,a\in\mathbb F_q$ を選び、$A=[a]P,Z=z^\alpha$ と属性点 $H_x$ を公開する。主秘密鍵は $[\alpha]P$ とする。
+> 共通の素数位数 $q$ の対称型ペアリング $e:G\times G\to G_T$ と、生成元 $P\in G$、$z=e(P,P)$ を用いる。
+> 有限属性全体を $\mathcal U$ とし、Setupは属性点 $H_x\in G$ を各属性に対して独立一様に選ぶ。
+> 独立一様な $\alpha,a\in\mathbb F_q$ を選び、公開点 $A=[a]P$、公開値 $Z=z^\alpha$ と属性点を公開する。主秘密鍵は $[\alpha]P$ とする。
 > KeyGenは属性集合 $S$ に対し独立一様な $t\in\mathbb F_q$ を選び、鍵を
 $$
 K=[\alpha]P+[t]A,\quad L=[t]P,\quad
