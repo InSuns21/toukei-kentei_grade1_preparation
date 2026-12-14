@@ -1,0 +1,24 @@
+id: PCP10
+title: "point picking・parabolic rescaling・特異点極限"
+volume: foundations
+status: supplementary
+prerequisites: [PCP6, RFL10, RFL14]
+official_scope: []
+learning_objectives:
+  - 点選択と放物拡大の曲率・時間・体積の尺度換算を計算できる
+  - 非崩壊から基点単射半径下界を導ける
+  - Hamiltonのコンパクト性定理の仮定を確認し非平坦古代極限を構成できる
+  - Hamilton–Ivey評価から極限の曲率作用素の非負性を導ける
+  - 球包含を用いて任意の固定尺度の非崩壊を極限へ移せる
+  - 球と円柱の拡大極限を計算できる
+definitions: []
+theorems:
+  - { id: PCP10-PROP-01, name: "非崩壊から拡大列の単射半径下界" }
+  - { id: PCP10-THM-01, name: "有限時間閉フローの非平坦古代拡大極限" }
+  - { id: PCP10-PROP-02, name: "拡大極限の全尺度体積下界" }
+canonical_examples: [縮小丸球面, 球面と円周の積, 点選択の時間換算, 平坦トーラス]
+problem_patterns: [PCP10-A01, PCP10-A02, PCP10-A03, PCP10-A04, PCP10-B01, PCP10-B02, PCP10-B03, PCP10-B04, PCP10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

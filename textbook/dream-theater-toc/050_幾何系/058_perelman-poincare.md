@@ -10,3 +10,4 @@
 7. [PCP7 L長さ・第一変分・L測地線](textbook/volumes/dream_thater/幾何系/PCP/PCP7/index.md)
 8. [PCP8 L長さの第二変分とreduced distance不等式](textbook/volumes/dream_thater/幾何系/PCP/PCP8/index.md)
 9. [PCP9 reduced volume単調性とrigidity](textbook/volumes/dream_thater/幾何系/PCP/PCP9/index.md)
+10. [PCP10 point picking・parabolic rescaling・特異点極限](textbook/volumes/dream_thater/幾何系/PCP/PCP10/index.md)
