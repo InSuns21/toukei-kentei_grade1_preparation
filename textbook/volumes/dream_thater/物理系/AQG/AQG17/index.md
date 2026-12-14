@@ -37,7 +37,7 @@ $$
 
 $L_P$ は Palatini 作用の被積分4形式です。第一変分の内部項とは、四脚と接続の方程式にそれぞれの変分を掛けた項の積分を指します。
 
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)の係数を $P$ と書きます。
+[Palatiniのシンプレクティックポテンシャル](../AQG16/index.md#prop-aqg16-palatini-potential)の係数を $P$ と書きます。
 
 $$
 P_{cd}=\frac{1}{4\kappa}\epsilon_{abcd}e^a\wedge e^b.
@@ -92,7 +92,7 @@ $$
 
 です。すべての $Y$ で零となるのは $v=w=0$ のときなので、核は光線方向 $\mathbb R\partial_s$ です。
 
-許容族は面上の四脚の引き戻しと接続の引き戻しを固定する族とします。他の境界片では変分が零です。$B=0$ と選べば、[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)に現れる $j^*(P_{cd}\wedge\delta\omega^{cd})$ は接続の引き戻しの変分が零なので消えます。よって第一変分は内部項だけです。内部で小さな滑らかな変形を加える族も許容され、四脚の非退化性は十分小さい変形で保たれます。面上の四脚を固定したので光的性質も保たれます。
+許容族は面上の四脚の引き戻しと接続の引き戻しを固定する族とします。他の境界片では変分が零です。$B=0$ と選べば、[Palatiniのシンプレクティックポテンシャル](../AQG16/index.md#prop-aqg16-palatini-potential)に現れる $j^*(P_{cd}\wedge\delta\omega^{cd})$ は接続の引き戻しの変分が零なので消えます。よって第一変分は内部項だけです。内部で小さな滑らかな変形を加える族も許容され、四脚の非退化性は十分小さい変形で保たれます。面上の四脚を固定したので光的性質も保たれます。
 <!-- definition-example-end -->
 
 ## 2. 接続固定から四脚固定へ
@@ -381,7 +381,7 @@ $$
 平坦四脚で面 $t=x=s$ を取る。面の内部に台を持つ滑らかな関数 $f$ に対し、接続の引き戻しの変分を零、四脚の変分を $j^*\delta e^2=f\,dy$ とする。他の境界の変分は零とする。元の作用の境界変分を求めよ。
 
 <!-- solution-start -->
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、四脚の第2空間成分を
+[Palatiniのシンプレクティックポテンシャル](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、四脚の第2空間成分を
 
 $$
 e_h^2=(1+hf)dy
@@ -404,7 +404,7 @@ $$
 
 - Level: A
 
-平坦面 $t=x=s$ を $ds\wedge dy\wedge dz$ で向き付け、$a=3ds$ とする。$0\le s\le2$、切断面は周期1の二次元トーラスで $\varepsilon=dy\wedge dz$ とする。$I_\perp$ を求めよ。
+平坦面 $t=x=s$ の[向き形式](../../../幾何系/GEO/GEO8/index.md#def-geo8-orientation-form)を $ds\wedge dy\wedge dz$ とし、$a=3ds$ とする。$0\le s\le2$、切断面は周期1の二次元トーラスで $\varepsilon=dy\wedge dz$ とする。$I_\perp$ を求めよ。
 
 <!-- solution-start -->
 [四脚固定境界項](#prop-aqg17-fixed-tetrad)の直後で求めた $P_{01}=dy\wedge dz/(2\kappa)$ を用います。10成分との縮約は同じ寄与を二回含みます。従って
@@ -469,7 +469,7 @@ $$
 光的面が二つの面片 $N_1,N_2$ に分かれているとする。面の向きは領域の境界から誘導する。$N_1$ で四脚を、$N_2$ で接続を固定し、他の面の変分を零とする。整合する作用を作れ。
 
 <!-- solution-start -->
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)により元の作用の境界項は各面の $P\wedge\delta\omega$ の積分です。$N_2$ では接続固定のため零ですが、$N_1$ では一般に零でありません。[四脚固定境界項](#prop-aqg17-fixed-tetrad)を $N_1$ のみに加えて
+[Palatiniのシンプレクティックポテンシャル](../AQG16/index.md#prop-aqg16-palatini-potential)により元の作用の境界項は各面の $P\wedge\delta\omega$ の積分です。$N_2$ では接続固定のため零ですが、$N_1$ では一般に零でありません。[四脚固定境界項](#prop-aqg17-fixed-tetrad)を $N_1$ のみに加えて
 
 $$
 S=\int_U L_P-\int_{N_1}P_{cd}\wedge\omega^{cd}
