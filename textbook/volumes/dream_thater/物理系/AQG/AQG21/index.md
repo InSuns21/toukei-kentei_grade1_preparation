@@ -6,7 +6,11 @@
 
 ## 1. 制約を解いた変数で変分する
 
-時空の計量符号は $(-,+,+,+)$、光速は1、$\kappa_G=8\pi G_N>0$ とします。以下では場の外微分を $\mathbb d$、時空の外微分を $d$ と区別します。有限パラメータ族上では $\mathbb d$ はパラメータ座標についての[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)です。接方向 $\delta$ に対し $\delta f=\mathbb df(\delta)$ と書きます。2形式は二つの接方向を取る交代的な[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)であり、外微分が零なら閉形式です。固定のコンパクトな光的切片 $H$ とその角を取り、滑らかな許容解族を考えます。
+時空の計量符号は $(-,+,+,+)$、光速は1、$\kappa_G=8\pi G_N>0$ とします。
+
+以下では場の外微分を $\mathbb d$、時空の外微分を $d$ と区別します。有限パラメータ族上では $\mathbb d$ はパラメータ座標についての[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)です。接方向 $\delta$ に対し $\delta f=\mathbb df(\delta)$ と書きます。
+
+2形式は二つの接方向を取る交代的な[双線形形式](../../../基礎科目/LA/LA3E/index.md#def-la3e-bilinear-form)であり、外微分が零なら閉形式です。固定のコンパクトな光的切片 $H$ とその角を取り、滑らかな許容解族を考えます。
 
 [AQG16のPalatiniポテンシャル](../AQG16/index.md#prop-aqg16-palatini-potential)と[AQG19の拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)で使った内部添字の縮約を採用します。独立な初期データを $x=(x^1,\ldots,x^m)$ とし、制約を解いて四脚・接続・角の参照枠を復元する滑らかな写像を $F(x)$ とします。有限次元の滑らかなパラメータ族で計算し、無限次元の全解空間の滑らかさは別に考えます。
 
@@ -69,7 +73,11 @@ $$
 
 研究論文 Chandrasekaran, [An algebraic quantization of gravity from the null cone, v1](https://arxiv.org/html/2611.34924v1) の付録A.3、式(A.30)–(A.32)を、一つの光線について計算します。角座標を固定し、角の基準面積要素で割った密度を $r=\rho^2>0$ とします。全角積分では以下の式に基準面積要素と各面の向きを掛けます。
 
-形状計量 $h$ は固定した角座標の接基底で表した2行2列の正定値対称行列です。行列式を $b_0^2$ に固定すると、$\sqrt{\det q}=\rho^2 b_0$ なので、面積を変えずに形状だけを動かす方向が残ります。対称行列の独立成分は3個であり、正値領域では行列式の微分が零写像ではないため、固定行列式の条件は独立な1条件です。例えば $h_{11}>0$ なら $h_{22}=(b_0^2+h_{12}^2)/h_{11}$ と復元できます。その局所座標を $z^\alpha$（$\alpha=1,2$）とし、形状の変化の内積を $g_{\alpha\beta}(z)$ と書きます。規格化は、$H_\alpha=\partial h/\partial z^\alpha$ として
+形状計量 $h$ は固定した角座標の接基底で表した2行2列の正定値対称行列です。行列式を $b_0^2$ に固定すると、$\sqrt{\det q}=\rho^2 b_0$ なので、面積を変えずに形状だけを動かす方向が残ります。
+
+対称行列の独立成分は3個であり、正値領域では行列式の微分が零写像ではないため、固定行列式の条件は独立な1条件です。例えば $h_{11}>0$ なら $h_{22}=(b_0^2+h_{12}^2)/h_{11}$ と復元できます。
+
+その局所座標を $z^\alpha$（$\alpha=1,2$）とし、形状の変化の内積を $g_{\alpha\beta}(z)$ と書きます。規格化は、$H_\alpha=\partial h/\partial z^\alpha$ として
 
 $$
 g_{\alpha\beta}=\tfrac12\operatorname{tr}(h^{-1}H_\alpha h^{-1}H_\beta)
@@ -186,7 +194,17 @@ $$
 
 ## 3. 面積の従属変分を求める
 
-ここからは $V\in[0,L]$ の両端を固定し、$\mathbb d$ を固定 $V$ の変分とします。ドットは引き続き $V$ 微分です。$a(V)=g_{\alpha\beta}\dot Z^\alpha\dot Z^\beta/2\ge0$ とおけば[再媒介後の制約](#prop-aqg21-reparametrized-potential)は $\ddot R+aR=0$ です。変分方向 $U$ に対し $\delta_U R$ は固定 $V$ での方向微分です。応答の積分核 $G(V,s)$ は時刻 $s$ の強制項が時刻 $V$ に及ぼす応答を表す関数で、後で扱う2形式の零方向の核とは別の概念です。形状を変えれば係数 $a$ が変わるので、面積の変分は非斉次方程式を満たします。
+ここからは $V\in[0,L]$ の両端を固定し、$\mathbb d$ を固定 $V$ の変分とします。ドットは引き続き $V$ 微分です。
+
+$$
+a(V)=g_{\alpha\beta}\dot Z^\alpha\dot Z^\beta/2\ge0
+$$
+
+とおけば[再媒介後の制約](#prop-aqg21-reparametrized-potential)は $\ddot R+aR=0$ です。
+
+変分方向 $U$ に対し $\delta_U R$ は固定 $V$ での方向微分です。
+
+応答の積分核 $G(V,s)$ は時刻 $s$ の強制項が時刻 $V$ に及ぼす応答を表す関数で、後で扱う2形式の零方向の核とは別の概念です。形状を変えれば係数 $a$ が変わるので、面積の変分は非斉次方程式を満たします。
 
 <a id="prop-aqg21-area-response"></a>
 
@@ -353,7 +371,11 @@ $$
 
 制約解への引き戻しは閉2形式を与えます。しかしそれが非退化とは限りません。[AQG19の可換エッジ模型の簡約](../AQG19/index.md#prop-aqg19-finite-quotient)では同時並進が零方向でした。ここでは、より一般の有限座標模型でその判定を確認します。
 
-核とは、すべての許容方向 $W$ との組 $\Omega_U(W,V)$ が零となる方向 $V$ 全体です（ここで $V$ は接方向の名前であり、前節の光線媒介ではありません）。[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)では第1引数の核を使いましたが、2形式の交代性により第2引数の核と一致します。核が零だけの2形式を非退化と呼びます。[双線形形式の行列表示と非退化性](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い、有限次元で基底 $e_1,\ldots,e_n$ を選び、$M_{ij}=\Omega_U(e_i,e_j)$ と置けば、$W=\sum_i w_i e_i$、$V=\sum_j v_j e_j$ に対し
+核とは、すべての許容方向 $W$ との組 $\Omega_U(W,V)$ が零となる方向 $V$ 全体です（ここで $V$ は接方向の名前であり、前節の光線媒介ではありません）。
+
+[双線形形式の非退化性](../../../基礎科目/LA/LA3E/index.md#def-la3e-nondegenerate-bilinear-form)では第1引数の核を使いましたが、2形式の交代性により第2引数の核と一致します。核が零だけの2形式を非退化と呼びます。
+
+[双線形形式の行列表示と非退化性](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)に従い、有限次元で基底 $e_1,\ldots,e_n$ を選び、$M_{ij}=\Omega_U(e_i,e_j)$ と置けば、$W=\sum_i w_i e_i$、$V=\sum_j v_j e_j$ に対し
 
 $$
 \Omega_U(W,V)=\sum_{i,j} w_i M_{ij}v_j=w^{\mathsf T}Mv.
@@ -381,7 +403,7 @@ $$
 \Omega_U=\tfrac12\sum_{i,j}A_{ij}(x,y)dx^i\wedge dx^j,\qquad A_{ij}=-A_{ji}.
 $$
 
-[外微分の座標に依らない公式](../../../幾何系/GEO/GEO7/index.md#thm-geo7-exterior-invariant-formula)を使います。座標ベクトルは交換し、$y$ 方向との組の値は恒等的に零なので、閉性を $(\partial_{y^a},\partial_{x^i},\partial_{x^j})$ に評価すると
+[外微分の座標に依らない表示](../../../幾何系/GEO/GEO7/index.md#thm-geo7-exterior-invariant-formula)を使います。座標ベクトルは交換し、$y$ 方向との組の値は恒等的に零なので、閉性を $(\partial_{y^a},\partial_{x^i},\partial_{x^j})$ に評価すると
 
 $$
 0=(d\Omega_U)(\partial_{y^a},\partial_{x^i},\partial_{x^j})
