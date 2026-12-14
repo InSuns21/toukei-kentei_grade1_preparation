@@ -1,13 +1,13 @@
 chapter: HM1-13
 scope: dream-theater
 coverage: complete
-prerequisites: [HM1-12]
+prerequisites: [HM1-12, TSP1, COMB9]
 concepts:
   - id: hms.curved-multiobject-count-data
     name: 多対象の曲率付きA∞計数データ
     kind: definition
     introduction: formal
-    requires: [hms.ainfty-category, hms.ainfty-strict-unit, hms.curved-ainfty-algebra]
+    requires: [hms.ainfty-category, hms.ainfty-strict-unit, hms.curved-ainfty-algebra, tensor.multilinear-map, combinatorics.formal-power-series]
   - id: hms.objectwise-curvature-twist
     name: 対象別の曲率消去
     kind: theorem
