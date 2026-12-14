@@ -1,0 +1,180 @@
+# DREAM THEATER 算術テンソル幾何 I–XI 計画
+
+構成確定日: 2026-12-15 JST
+状態: 設計確定・未着手
+系列予約ID: ATG（着手時に章ID衝突再確認）
+講数: **全76講（ATG1–ATG76）**
+
+## 1. 中心問い・到達点
+
+テンソルネットワークの幾何的な情報輸送コストが、代数的数の共役・有限素点での近似を同時に制約するのはなぜか。通常のテンソルrankと幾何的スペクトル汎関数から、二種類の誤差に頑健な下界、跡による数体間の移送、アデール比較、Hodgeフィルトレーションの同時測定へ進む。
+
+計算モデルの定理は既存TSP/VNP/MMX/FFTが所有する。ここではその共通機構と算術への移送を明示し、別の計算量モデル、P vs NP、任意の数体の無条件の比較に主張を拡大しない。12月版の新理論を標準書の既成定理と混同しない。算術テンソル幾何は tensor triangular geometry や物理的テンソル解析の別名ではない。
+
+## 2. 直接依存と責務分担
+
+- TSP4–6/9–16、MMX8–10、VNP2–7、FFT7–13の必要箇所を使用。TSPのrestriction・スペクトル双対性、MMXのEuclid幾何とFFTの頑健性を重複証明しない。MMX11–14の圧縮、VNP16–20のネットワーク、FFT14–19の精度技法はIII部の比較参照。計算量各系列の全講は必修でない。
+- ANF2/5/9–12/19の跡・格子・付値・アデール、TRN1–2の整数性、NDAの近似、AG・複素幾何・Hodge理論・CA・FOU・FA・NPCGの必要結果を再利用。高さ・格子の新しい比較はATGが担当。Hodgeフィルトレーションの標準定義・Kähler幾何は既存正本を優先し、不足する変動・混合構造は必要な講で定義例と補題を補う。
+- ATG1–32は計算複雑性側の基盤と算術移送。ATG33–76は後続の周期モノドロミーのためのアデール比較。ATGはSCHの結果を前提にしない。SCHの標準超越数論部分はATGと並行履修できる。
+- 各講は前講の必要結果に加え該当する外部前提を使用する。厳密な最小prerequisiteとstable anchorは実装前に本文・knowledge.yamlで照合し、未実装の外部依存を発見したら先に解消する。系列IDのみを章IDとして登録しない。
+
+## 3. 講義構成
+
+### I 基盤と計算複雑性からの橋（標準理論／ATG §1–4）（ATG1–ATG6）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG1 | 多partyテンソルと共有添字：TSP4–6の局所写像でwireと対角を区別し、3頂点例を計算 |
+| ATG2 | 平面配置と幾何費用：MMX8–10の半周長・平均幅・正規化を再利用し、三角形と退化配置を比較 |
+| ATG3 | スペクトル汎関数の互換性：TSP11–12、MMX9のスケールと自明因子の追加・削除を照合 |
+| ATG4 | 幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認 |
+| ATG5 | 数体の高さ・積公式：ANF2/5/9–12/19を使い、局所次数と分母の寄与を有理数・二次体で計算 |
+| ATG6 | 局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く |
+
+### II 二種類の誤差の下でのスペクトル幾何（ATG §2–8）（ATG7–ATG16）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG7 | 二誤差rank下界：flatteningの小行列式の非零合同と整数下界 |
+| ATG8 | 特異値による上界とrank安定性：相対誤差、閾値、分母の台帳 |
+| ATG9 | modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性 |
+| ATG10 | modularスペクトル点：通常のスペクトル点への制限・和と積・正規化 |
+| ATG11 | 測地線延長とEuclid flat：距離テストへの還元と有限配置の選択 |
+| ATG12 | wire置換の別々の精度評価：ノルム誤差と合同誤差の合成 |
+| ATG13 | 高精度の共有添字下界：コピーとwire costの比較・量化順序 |
+| ATG14 | 境界からの下界回復：添字移動、遠方の復号、境界データの保持 |
+| ATG15 | 共有添字積の二誤差定理：wireテストと相関・同時テストの評価 |
+| ATG16 | 跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合 |
+
+### III modular flatの存在証明（ATG §9–15）（ATG17–ATG26）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG17 | flat次元の帰納と計算の複製：帰納仮定と出力の区別 |
+| ATG18 | 置換時の精度伝播：局所置換を積にしたときの誤差・分母上界 |
+| ATG19 | 内部wireの圧縮：指定精度とエネルギーの減少 |
+| ATG20 | 開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価 |
+| ATG21 | 有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳 |
+| ATG22 | 正確な置換呼出しへの還元：local distance testの契約 |
+| ATG23 | タグ付き置換のrouting：wire長、切断した和、項分類 |
+| ATG24 | データ輸送の正しさと反復圧縮：回数・誤差の累積を評価 |
+| ATG25 | controllerとpin区間：入力・rail・加速縮約の整合 |
+| ATG26 | 元の因子上の実行と帰納閉包：flat存在からII部の条件を消去 |
+
+### IV 数体間移送と付録（ATG §16–17・付録）（ATG27–ATG32）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG27 | 多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡 |
+| ATG28 | Archimedes移送：共役の寄与を制御して比較不等式を導く |
+| ATG29 | 有限素点移送：パラメータ多様体の枝・補間・合同の同時制御 |
+| ATG30 | 行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択 |
+| ATG31 | 可換codeテンソル：Gaussian cut公式・押出しと射影順序 |
+| ATG32 | 得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復 |
+
+### V アデール比較（AC A.1–A.10）（ATG33–ATG40）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG33 | 局所汎関数とテンソル積不等式：スカラー積公式への還元 |
+| ATG34 | 有界blockでのスペクトル比較：規格化した局所差の定義 |
+| ATG35 | 高さ評価と平方上の増幅：次数・誤差・高さのスケール |
+| ATG36 | 保持点上の比較と写像のlift：不要因子の除去条件 |
+| ATG37 | 跡を取る比較：ATGの移送定理の仮定・係数の照合 |
+| ATG38 | 局所汎関数の包絡：積不等式と共有ラベルの評価 |
+| ATG39 | 連続性・定常性・多重劣調和性：適用する解析定理を明示 |
+| ATG40 | Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理 |
+
+### VI テンソル表示の距離（AC B.1–B.10）（ATG41–ATG46）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG41 | 正規化対数体積と線形表示：格子・付値・体積の計算例 |
+| ATG42 | 格子表示間の距離と非正曲率：距離公理、測地線、双対性 |
+| ATG43 | 小さい格子とテンソル積：格子の規格化・双対・積の評価 |
+| ATG44 | 一つのregisterで二つのフィルトレーションを表示：交叉次元と区間 |
+| ATG45 | 低温極限のGaussian則・mask表現：wireとapartmentの具体計算 |
+| ATG46 | 局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる |
+
+### VII 複素補間と輸送エネルギー（AC C.1–C.12）（ATG47–ATG52）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG47 | 有理型切断と輸送エネルギー：正則族・arrayの定義と例 |
+| ATG48 | 穴のある曲面の境界条件：円板補間と比較原理 |
+| ATG49 | 境界円の第一変分と内在的エネルギー：変分・境界項を計算 |
+| ATG50 | 閉曲面への移行・貼合せ・反射公式：境界条件を照合 |
+| ATG51 | 曲面の安定性と小円板の熱流：近似誤差と不等式 |
+| ATG52 | 軌道のエネルギー密度と有理型輸送上界：局所から大域へ |
+
+### VIII 有限測定と実基底変換（AC D/E）（ATG53–ATG60）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG53 | 有限群上の測定：安定化、積のテスト、anchor lineの読み取り |
+| ATG54 | エントロピーと矢印：温度・shear変位の評価 |
+| ATG55 | 積への射影、部分群と商：測定値の保存・変化 |
+| ATG56 | 巨視的順序・格子・区間・clippingと純粋性：極限の契約 |
+| ATG57 | binary registerの桁と局在化：読み取りから状態を構成 |
+| ATG58 | 置換極限による線形作用：grading・slicingと片側評価 |
+| ATG59 | defect・回転対称性・Maxwell状態：構成と検証 |
+| ATG60 | 巨視的順序と有限制限・輸送エネルギーと整数モノドロミー |
+
+### IX 楕円曲線の二つのHodge直線（AC F.1–F.14）（ATG61–ATG67）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG61 | Hodge構造・楕円曲線の二直線：既存複素幾何を照合、正則gateと変位 |
+| ATG62 | 温度間の小行列成分の伝送・対角位相の変位上界 |
+| ATG63 | 二つの巡回registerの交差と位相テストの下界 |
+| ATG64 | 正則円板による達成・回転平均：上下界の一致と仮定 |
+| ATG65 | 共役activationのmeet/join：格子演算の具体例 |
+| ATG66 | 楕円関数・thetaとcuspのエネルギー：関数の規格化・knot測定 |
+| ATG67 | 古典registerへの降下と読み取り・固定モジュラー曲線の熱比較 |
+
+### X 一般Hodgeフィルトレーション（AC G.1–G.10）（ATG68–ATG72）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG68 | 隣接Hodge成分と楕円エネルギー：二節点の比較 |
+| ATG69 | 対角対の第一変分とsweeping：長さ保存 |
+| ATG70 | clamping・双曲熱流・双方向延長：横断性の条件 |
+| ATG71 | 逆の複素向き・有限bandのgrid：解像度と誤差 |
+| ATG72 | Hodge構造の変動の係数体・二つの旗を分離して読む：比較に渡す条件 |
+
+### XI 算術輸送と横断検証（AC H.1–H.10）（ATG73–ATG76）
+
+| ID | 中心問い・証明責務 |
+|---|---|
+| ATG73 | 二組の埋込み・有限温度の再中心化・swap実験：Cauchy輸送の較正 |
+| ATG74 | rank-two輸送・blockサイズ・同一loopの選択：選択の量化順序 |
+| ATG75 | 行列級数の高さ、annulusでの下界伝播、正規化対数体積の比較 |
+| ATG76 | 埋込み・位相の同時選択定理：全仮定、証明依存、SCHへのインターフェースと検証台帳 |
+
+## 4. 文献設計
+
+標準書は既存講義の重複を避けるための範囲と順序の基準、一次資料は新理論の証明の正本候補。出版社の公開概要・目次、公開ソースの章節を照合した。未閲覧の有料本文・原論文の全証明を検算済みとはしない。
+
+| 文献 | 採用範囲 |
+|---|---|
+| Landsberg, [Tensors: Geometry and Applications](https://doi.org/10.1090/gsm/128), Geometry and Complexity Theory | rank、secant、軌道、複雑性。TSP/MMXの再利用範囲を設定 |
+| Bürgisser–Clausen–Shokrollahi, [Algebraic Complexity Theory](https://link.springer.com/book/10.1007/978-3-662-03338-8) | 双線形計算・算術モデルの停止線 |
+| Wigderson–Zuiddam, [Asymptotic spectra](https://doi.org/10.1090/bull/1880) | 通常スペクトルとmodular比較の区別 |
+| Bombieri–Gubler, [Heights in Diophantine Geometry](https://doi.org/10.1017/CBO9780511542879) | 局所次数・高さ・積公式・近似の標準基盤 |
+| Peters–Steenbrink, [Mixed Hodge Structures](https://link.springer.com/book/10.1007/978-3-540-77017-6) | フィルトレーション・変動・退化の定義 |
+| Huber–Müller-Stach, [Periods and Nori Motives](https://link.springer.com/book/10.1007/978-3-319-50926-6) | 比較同型・周期への出口 |
+
+一次資料（2026-12-11版のディレクトリ、本文の日付は別途記録する）：
+- [Euclidean geometry in the asymptotic spectrum of tensors, 11月24日版](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026)（既存MMX9–10）
+- ATG = [Arithmetic tensor geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026)：I–IV部、付録。原文の本文日付12月9日。
+- AC = [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026)：A–H。
+- [family 382の形式化範囲](https://github.com/openai/math/blob/main/lean/docs/382.md) と [研究履歴](https://github.com/openai/math/blob/main/history.md)。後続の[SCH計画](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md)に周期応用を委ねる。
+
+## 5. 完成・検証条件
+
+- [ ] 初回実装時にplans_progressへ移動し、ATG1–76をmanifestに登録。未実装章の目次先行登録なし。
+- [ ] 原論文・Leanの版をcommit SHAで固定し、各節の主要定理・補題・使用箇所・仮定・証明責務を章別に台帳化。二誤差の絶対/相対精度、分母、複製数、項数、極限の順序を全て追う。未解決の証明責務は明示し、後続の無条件定理にしない。
+- [ ] 具体例（2点/3点共有、dyadic行列のminor、二次体の跡、格子、楕円曲線の二直線）を手で検算。小規模数値実験は証明の代替にしない。
+- [ ] 各講で導入順・直接例・核心証明・既習定理の実使用箇所リンク、原則A4/B3/C1以上と全詳細解答。区分Cの全件再計算と別観点再読を記録。
+- [ ] comparatorの主張・公理依存・kernel検証・自然言語証明・第三者審査を区別。形式化範囲を超えて合格としない。自身では再ビルド未実施。
+- [ ] chapter/knowledge/DAG・索引・KaTeX・CI・公開導線・ATG/SCHの依存照合を完了し、初めてplan_doneへ移す。76講は現行確定数で、証明責務の追加が必要なら理由付き計画改訂で増補する。
