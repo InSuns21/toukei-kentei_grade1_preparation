@@ -11,11 +11,19 @@
 - [VAR2：第二変分と最小性](../../../解析系/VAR/VAR2/index.md)
 - [RFL3：曲率テンソル・Ricci・スカラー曲率の発展](../../RFL/RFL3/index.md)
 
-$S=\sqrt T$、$c(s)=\gamma(s^2)$、$U=c'$ と書きます。$X=\gamma'$ は後退時間での速度です。$D_s$ は各時刻の Levi-Civita 接続による曲線方向微分、$\mathrm{Rm}(A,B)C$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) の規約に従います。$\nabla^2 R$ はスカラー曲率の Hessian、$\Delta R$ はその計量に関する跡です。
+$\mathcal L$ は一本の曲線の [L長さ](../PCP7/index.md#def-pcp7-l-length)、$L(q,T)$ はその最小値、$l(q,T)=L(q,T)/(2\sqrt T)$ は簡約距離です。後退 Ricci フローでは $\partial_\tau g_\tau=2\operatorname{Ric}_\tau$ です。
+
+$S=\sqrt T$、$c(s)=\gamma(s^2)$ と書きます。プライムは曲線の引数による微分で、連鎖律から
+
+$$
+U=c'=\frac{dc}{ds},\qquad X=\gamma'=\frac{d\gamma}{d\tau},\qquad U(s)=2sX(s^2)
+$$
+
+です。$X$ は $\tau>0$ で用います。$D_s,D_\tau$ はそれぞれの時間での [曲線に沿う共変微分](../../GEO/GEO13/index.md#def-geo13-curve-covariant-derivative) で、同じ場を時間変更すると $D_s=2sD_\tau$ です。$D_h$ は時刻を固定した変分パラメータ $h$ 方向の共変微分です。内積・ノルムは評価時刻の計量により、$\mathrm{Rm}(A,B)C$ は [曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) の規約に従います。$\operatorname{Ric}$ と $R$ は [Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) です。$\operatorname{Ric}^\sharp$ は $\langle\operatorname{Ric}^\sharp V,W\rangle=\operatorname{Ric}(V,W)$ で定まる線形作用素です。$\nabla^2R(V,W)=\langle\nabla_V\nabla R,W\rangle$ はスカラー曲率の Hessian、$\Delta R$ は正規直交基底でのその跡です。
 
 ## 2. 動く接続を交換する
 
-[第二変分](../../../解析系/VAR/VAR2/index.md#def-var2-second-variation) は曲線族の費用を変分パラメータで二回微分する量です。固定計量の [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation) と違い、接続自身が時間とともに動きます。その補正を先に取り出します。$A_s=\partial_s\nabla^{g_{s^2}}$ は接続の時間微分を表す $(1,2)$ 型テンソルです。[接続変分公式](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) に計量の微分 $4s\operatorname{Ric}$ を代入すると
+[第二変分](../../../解析系/VAR/VAR2/index.md#def-var2-second-variation) は曲線族の費用を変分パラメータで二回微分する量です。固定計量の [エネルギーの第二変分公式](../../GEO/GEO17/index.md#thm-geo17-second-variation) と違い、接続自身が時間とともに動きます。その補正を先に取り出します。$A_s=\partial_s\nabla^{g_{s^2}}$ は空間点と入力を固定した接続の時間微分で、二つのベクトルを受け取って一つのベクトルを返す $(1,2)$ 型テンソルです。[接続変分公式](../../RFL/RFL2/index.md#prop-rfl2-connection-variation) に計量の微分 $4s\operatorname{Ric}$ を代入すると
 
 $$
 \begin{aligned}
@@ -52,14 +60,30 @@ $$
 <!-- proof-start -->
 ### 証明
 
-座標成分で $D_s W^i=\partial_s W^i+\Gamma^i_{jk}U^jW^k$、$D_h W^i=\partial_h W^i+\Gamma^i_{jk}Y^jW^k$ と書きます。$\partial_h U=\partial_sY$ なのでこれらの項は交換子で消え、$W$ の一階微分の項も相殺します。残る接続係数の微分は
+[共変微分の座標公式](../../GEO/GEO13/index.md#prop-geo13-coordinate-formula) に従い、固定した局所座標で成分を表します。$\Gamma^i_{jk}$ は時刻 $s^2$ の接続係数で、繰り返す添字は $1,\ldots,n$ で和を取ります。
+
+$$
+\begin{aligned}
+(D_s W)^i&=\partial_s W^i+\Gamma^i_{jk}U^jW^k,\\
+(D_h W)^i&=\partial_h W^i+\Gamma^i_{jk}Y^jW^k.
+\end{aligned}
+$$
+
+$W^i(h,s)$ は曲線族上の成分です。$\partial_h U=\partial_sY$ なのでこれらの項は交換子で消え、$W$ の一階微分の項も相殺します。残る接続係数の微分は
 
 $$
 (\partial_a\Gamma^i_{bk}-\partial_b\Gamma^i_{ak})
 Y^a U^b W^k-(\partial_s\Gamma^i_{ak})Y^a W^k.
 $$
 
-ここで最後の $\partial_s$ は座標点を固定した時間微分です。接続係数の積からは
+ここで $\partial_a,\partial_b$ は時刻を固定した座標微分、最後の $\partial_s$ は座標点を固定した時間微分です。曲線に沿う全微分は連鎖律から
+
+$$
+\frac{d}{ds}\Gamma^i_{ak}(s,c_h(s))
+=\partial_s\Gamma^i_{ak}+U^b\partial_b\Gamma^i_{ak}
+$$
+
+となり、最初の項が交換子の時間補正になります。接続係数の積からは
 
 $$
 (\Gamma^i_{aj}\Gamma^j_{bk}
@@ -71,7 +95,7 @@ $$
 
 ## 3. L長さの第二変分
 
-最小曲線に沿って終点方向を指定し、曲線を少し曲げます。真の最小費用は、このように作った試験曲線の費用以下です。そこで試験曲線を二回微分すれば、最小費用の二階微分の上界が得られます。
+最小曲線に沿って終点方向を指定し、曲線を少し曲げます。各固定時刻の [指数写像](../../GEO/GEO14/index.md#def-geo14-exponential-map) を使って変分すれば、変分方向の加速度を零にできます。$\delta^2\mathcal L(Y)$ はその費用を変分パラメータ $h$ で二回微分して $h=0$ で評価した値です。真の最小費用は、このように作った試験曲線の費用以下です。そこで試験曲線を二回微分すれば、最小費用の二階微分の上界が得られます。
 
 <a id="thm-pcp8-second-variation"></a>
 
@@ -97,7 +121,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[平方根時間による L長さの表示](../PCP7/index.md#prop-pcp7-root-time) を二回微分します。$h$ 方向には計量が時間変化しないため、運動項の第一微分は $\langle D_sY,U\rangle$ です。第二微分は
+[平方根時間による L長さの表示](../PCP7/index.md#prop-pcp7-root-time) を二回微分します。計算中は $U=\partial_s c_h,Y=\partial_h c_h$ を族全体で考え、最後に $h=0$ とします。接続の捩率が零なので [変分の共変微分の交換](../../GEO/GEO17/index.md#lem-geo17-variation-commutation) と同じ座標計算で $D_hU=D_sY$ です。$h$ 方向には計量が時間変化しないため、運動項の第一微分は $\langle D_hU,U\rangle=\langle D_sY,U\rangle$ です。第二微分は
 
 $$
 |D_sY|^2+\langle D_hD_sY,U\rangle.
@@ -118,7 +142,7 @@ $Y(s)=sV/S$ とする平坦模型では、第二変分は $|V|^2/S$ です。こ
 
 ## 4. L測地線族のずれと切断点
 
-固定計量では [Jacobi 場](../../GEO/GEO17/index.md#def-geo17-jacobi) が測地線の初期速度の変化を追跡しました。ここでも同じ発想で、初期速度を変えたときの L測地線のずれを調べます。平方根時間では通常の滑らかな常微分方程式なので、初期値からの解の微分を取れます。
+固定計量では [Jacobi 場](../../GEO/GEO17/index.md#def-geo17-jacobi) が測地線の初期速度の変化を追跡しました。ここでも同じ発想で、[L測地線](../PCP7/index.md#def-pcp7-l-geodesic) の初期位置・初期速度を変えたときのずれを変分場で調べます。これを L-Jacobi 場と呼びます。平方根時間では通常の滑らかな常微分方程式なので、初期値からの解の微分を取れます。
 
 <a id="def-pcp8-l-jacobi"></a>
 
@@ -170,7 +194,33 @@ $$
 逆に初期値 $J(0)=a,D_sJ(0)=b$ が与えられたとします。初期点を速度 $a$ で動かし、その曲線に沿う $g_0$ 平行輸送で初速度 $U(0)+hb$ を運びます。この初期データを L測地線方程式へ入れ、常微分方程式の初期値に関する滑らかな依存性を使うと、もとの解が存在するコンパクト時間区間上で十分小さい $h$ に対し解の族が得られます。その変分場は初期値 $(a,b)$ を持ち、先ほどの線形方程式を満たします。線形常微分方程式の一意性により与えられた $J$ と一致します。
 <!-- proof-end -->
 
-基点を固定し初速度 $v=U(0)$ から時刻 $T$ の終点を返す写像を $F_T(v)$ とします。初速度の変分 $w$ に対して、上の方程式を $J(0)=0,D_sJ(0)=w$ で解くと $dF_T(v)w=J(S)$ です。従って終点の微分の退化は、零でない場が両端で消えることと同値です。
+基点を固定し初速度 $v=U(0)\in T_pM$ から時刻 $T$ の終点を返す写像を $F_T(v)$ とします。任意の初速度についてこの写像が定義できることを確認します。[L測地線方程式](../PCP7/index.md#thm-pcp7-l-geodesic) と [動く内積の微分](../PCP7/index.md#prop-pcp7-moving-product) によれば
+
+$$
+\begin{aligned}
+\frac{d}{ds}|U|^2
+&=2\langle D_sU,U\rangle+4s\operatorname{Ric}(U,U)\\
+&=4s^2\langle\nabla R,U\rangle-4s\operatorname{Ric}(U,U).
+\end{aligned}
+$$
+
+閉多様体上のコンパクトな時間区間で $\nabla R,\operatorname{Ric}$ は有界なので、ある $C$ について $|d(1+|U|^2)/ds|\le C(1+|U|^2)$ です。正の $1+|U|^2$ で割って対数の微分を積分すると
+
+$$
+1+|U(s)|^2\le(1+|v|^2)e^{Cs}.
+$$
+
+位置と速度が有限時間でコンパクト集合から逃げないため、滑らかな常微分方程式の解は $S$ まで延長でき、終点写像は初速度と正の終端時刻について滑らかです。
+
+初速度を $v+hw$ とすると、[L-Jacobi 方程式](#thm-pcp8-jacobi-equation) を $J(0)=0,D_sJ(0)=w$ で解いた場について
+
+$$
+dF_T(v)w=\left.\frac{d}{dh}F_T(v+hw)\right|_{h=0}=J(S).
+$$
+
+$dF_T(v)$ は $T_v(T_pM)\simeq T_pM$ から $T_{F_T(v)}M$ への線形写像です。双方とも $n$ 次元なので可逆でないことは零でない $w$ が核に入ること、つまり零でない L-Jacobi 場が両端で消えることと同値です。$J(0)=D_sJ(0)=0$ なら線形方程式の一意性により $J=0$ です。
+
+固定計量での [切断点集合の外での距離の滑らかさ](../../RCG/RCG2/index.md#thm-rcg2-distance-regularity) と同様に、最小曲線が複数ある場合と終点写像の微分が可逆でない場合を区別します。
 
 <a id="def-pcp8-l-cut"></a>
 
@@ -191,17 +241,18 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp8-l-cut -->
-**定義の確認**：長さ $2\pi$ の平坦円で基点を角度零とします。対蹠点では持ち上げた終点 $\pi,-\pi$ の二つが同じ最小費用 $\pi^2/(2S)$ を与えます。終点写像は角度 $Sv$ を $2\pi$ で割った剰余なので各初速度で微分は $S\ne0$。第一の条件だけで集合に属します。角度 $0<\theta<\pi$ では最小初速度は $\theta/S$ のみで微分も可逆なので集合の外です。
+**定義の確認**：長さ $2\pi$ の平坦円で基点を角度零とします。角度 $\theta$ の点へ向かう曲線を実数直線へ持ち上げると、その終点は $\theta+2\pi k$（$k\in\mathbb Z$）です。曲率は零なので Cauchy–Schwarz の不等式から
+
+$$
+\frac12\int_0^S|U|^2ds
+\ge\frac{(\int_0^S U\,ds)^2}{2S}
+=\frac{(\theta+2\pi k)^2}{2S}.
+$$
+
+等号は一定速度 $v=(\theta+2\pi k)/S$ のときに限ります。対蹠点 $\theta=\pi$ では $k=0,-1$ が同じ最小費用 $\pi^2/(2S)$ を与えます。終点写像は $F_T(v)=Sv\pmod{2\pi}$ で、局所角度座標での微分は $dF_T(v)w=Sw$。$S>0$ なので逆は $w\mapsto w/S$ です。第一の条件だけで集合に属します。角度 $0<\theta<\pi$ では $k=0$ のみが最小費用を達成し、微分も可逆なので集合の外です。
 <!-- definition-example-end -->
 
-切断点集合の外では [逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function) で最小曲線族を滑らかに選べます。このとき「停留曲線の枝」が最小の枝のままであることも確認します。終点と終端時刻がコンパクトな近傍で動く場合、試験曲線による費用の一様上界と曲率の下界から最小曲線の $\int|U|^2 ds$ が一様有界です。さらに L測地線方程式と [動く内積の微分](../PCP7/index.md#prop-pcp7-moving-product) から
-
-$$
-\frac{d}{ds}|U|^2
-=4s^2\langle\nabla R,U\rangle-4s\operatorname{Ric}(U,U).
-$$
-
-従って $|d(1+|U|^2)/ds|\le C(1+|U|^2)$ です。終端時刻が零から離れていれば、積分平均から速度が有界な時刻が一つ存在し、対数を積分して全区間の速度を一様に抑えられます。初速度列は有界なので収束部分列を持ち、常微分方程式の連続依存性により極限曲線を得ます。試験曲線を端点・時刻とともに滑らかに調整すると費用の上極限はもとの最小費用以下であり、極限曲線も最小です。もとの最小曲線が一意なら全初速度列がその初速度へ収束します。従って逆関数定理で得た枝以外に近傍で最小曲線は現れません。
+切断点集合の外では $(v,T')\mapsto(F_{T'}(v),T')$ の微分が可逆です。実際、その微分は $(w,a)\mapsto(dF_T(v)w+a\partial_T F_T(v),a)$ であり、時間成分から $a$、空間成分から $w$ が一意に定まります。[逆関数定理](../../../基礎科目/RA/RA6A/index.md#thm-ra6a-inverse-function) により終点と時刻の近傍で滑らかな L測地線の枝を選べます。このとき「停留曲線の枝」が最小の枝のままであることも確認します。終点と終端時刻がコンパクトな近傍で動く場合、試験曲線による費用の一様上界と曲率の下界から最小曲線の $\int|U|^2 ds$ が一様有界です。先ほどの速度評価 $|d(1+|U|^2)/ds|\le C(1+|U|^2)$ は全最小曲線で共通の定数 $C$ により成立します。終端時刻が零から離れていれば、積分平均から速度が有界な時刻が一つ存在し、対数を積分して全区間の速度を一様に抑えられます。初速度列は有界なので収束部分列を持ち、常微分方程式の連続依存性により極限曲線を得ます。試験曲線を端点・時刻とともに滑らかに調整すると費用の上極限はもとの最小費用以下であり、極限曲線も最小です。もとの最小曲線が一意なら全初速度列がその初速度へ収束します。従って逆関数定理で得た枝以外に近傍で最小曲線は現れません。
 
 ## 5. 終点の時刻微分と空間微分
 
@@ -232,9 +283,20 @@ D_sE_i=-2s\operatorname{Ric}^\sharp(E_i),
 \qquad E_i(S)=e_i
 $$
 
-を解きます。[動く内積の微分](../PCP7/index.md#prop-pcp7-moving-product) に代入すると $d\langle E_i,E_j\rangle/ds=0$ なので常に正規直交です。$Y_i(s)=sE_i(s)/S$ とします。
+を解きます。[動く内積の微分](../PCP7/index.md#prop-pcp7-moving-product) に代入すると
 
-$z$ が $q$ の近傍なら、終端計量の指数写像の逆を使い $z=\exp^{g_T}_q(\sum_i y_i e_i)$ と表せます。次の試験曲線を、元の区間 $[0,S]$ 上で作ります。
+$$
+\begin{aligned}
+\frac{d}{ds}\langle E_i,E_j\rangle
+&=-2s\operatorname{Ric}(E_i,E_j)
+-2s\operatorname{Ric}(E_j,E_i)\\
+&\quad+4s\operatorname{Ric}(E_i,E_j)=0.
+\end{aligned}
+$$
+
+終点で $\langle e_i,e_j\rangle=\delta_{ij}$ なので常に正規直交です。$Y_i(s)=sE_i(s)/S$ とします。
+
+$z$ が $q$ の近傍なら、終端計量の [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) を使い $z=\exp^{g_T}_q(\sum_i y_i e_i)$ と表せます。次の試験曲線を、元の区間 $[0,S]$ 上で作ります。
 
 $$
 c_y(s)=\exp^{g_{s^2}}_{c(s)}
@@ -276,7 +338,16 @@ $$
 =2S^2R_T-\tfrac12|U(S)|^2.
 $$
 
-$dS'/dT'=1/(2S')$ と $U(S)=2SX(T)$ を使うと $\partial_T\Phi=S(R_T-|X(T)|^2)$。最後に $\phi=\Phi/(2\sqrt{T'})$ を微分すれば結論です。滑らかな $l$ と $\phi$ の差は接点で最小値零を持つため、一次微分は一致します。
+終点 $z=q$ を固定し、$\partial_T$ は $T'=T$ で評価した $T'$ の偏微分とします。$dS'/dT'=1/(2S')$ と $U(S)=2SX(T)$ を使えば
+
+$$
+\begin{aligned}
+\partial_T\Phi&=\frac{2S^2R_T-\tfrac12|U(S)|^2}{2S}\\
+&=S(R_T-|X(T)|^2),\\
+\partial_T\phi&=\frac{\partial_T\Phi}{2S}-\frac{\Phi(q,T)}{4S^3}\\
+&=\frac{R_T-|X(T)|^2}{2}-\frac{l(q,T)}{2T}.
+\end{aligned}
+$$滑らかな $l$ と $\phi$ の差は接点で最小値零を持つため、一次微分は一致します。
 <!-- proof-end -->
 
 ## 6. 第二変分の跡から微分不等式へ
@@ -303,14 +374,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第5節の $\Phi$ を使います。終点での座標 $y$ は $g_T$ の正規座標なので、$\Delta\Phi$ は各 $y_i$ についての二階微分の和です。[第二変分公式](#thm-pcp8-second-variation) を $Y_i$ に適用します。後退時間表示で $Y_i=\sqrt{\tau/T}E_i$、$D_\tau E_i=-\operatorname{Ric}^\sharp E_i$ なので
+第5節の $\Phi$ を使います。終点での座標 $y$ は $g_T$ の正規座標です。[正規座標の性質](../../GEO/GEO14/index.md#thm-geo14-normal-coordinate-properties) から $y=0$ で $g_{ij}=\delta_{ij},\Gamma^k_{ij}=0$ です。従って時刻 $T$ を固定した Hessian の成分はそこで通常の二階偏微分と一致し、$\Delta\Phi=\sum_i\partial^2\Phi/\partial y_i^2$ です。[第二変分公式](#thm-pcp8-second-variation) を $Y_i$ に適用します。後退時間表示で $Y_i=\sqrt{\tau/T}E_i$、$D_\tau E_i=-\operatorname{Ric}^\sharp E_i$ なので
 
 $$
 D_\tau Y_i=\sqrt{\tau/T}
 \left(\frac{E_i}{2\tau}-\operatorname{Ric}^\sharp E_i\right).
 $$
 
-平方根時間の式から後退時間へ戻す際、$D_sY_i=2\sqrt\tau D_\tau Y_i$、$ds=d\tau/(2\sqrt\tau)$、$U=2\sqrt\tau X$ を用います。曲率項の係数は $-2\sqrt\tau$、速度項の係数は $2\sqrt\tau$、Hessian 項の係数は $\sqrt\tau$ となります。正規直交枠での二乗和は
+平方根時間の式から後退時間へ戻す際、$D_sY_i=2\sqrt\tau D_\tau Y_i$、$ds=d\tau/(2\sqrt\tau)$、$U=2\sqrt\tau X$ を用います。曲率項の係数は $-2\sqrt\tau$、速度項の係数は $2\sqrt\tau$、Hessian 項の係数は $\sqrt\tau$ となります。各方向の二乗を展開します。正規直交基底では $\sum_i\langle E_i,\operatorname{Ric}^\sharp E_i\rangle=R$、$\sum_i|\operatorname{Ric}^\sharp E_i|^2=|\operatorname{Ric}|^2$ なので、二乗和は
 
 $$
 \sum_i |D_\tau Y_i|^2
@@ -319,7 +390,12 @@ $$
 +|\operatorname{Ric}|^2\right).
 $$
 
-曲率項の和は $-(2\tau^{3/2}/T)\operatorname{Ric}(X,X)$。第2節で示した接続変分の跡は零です。以上より
+曲率項の和は [Ricci 曲率の縮約の定義](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) から
+
+$$
+-2\sqrt\tau\sum_i\langle\mathrm{Rm}(Y_i,X)X,Y_i\rangle
+=-\frac{2\tau^{3/2}}T\operatorname{Ric}(X,X).
+$$第2節で示した接続変分の跡は零です。以上より
 
 $$
 \begin{aligned}
@@ -354,7 +430,17 @@ $$
 \end{aligned}
 $$
 
-この式の負を先ほどの積分に入れると、余る項は $-\sqrt\tau(R+|X|^2)/2$ です。$\tau\downarrow0$ で $X=U/(2\sqrt\tau)$ かつ $U$ は有界なので境界項 $\tau^{3/2}(R-|X|^2)$ は零へ収束します。全ての積分は $\tau=0$ 近傍で可積分です。従って
+この式を使うと、$n$ の項を除いた被積分関数は
+
+$$
+\begin{aligned}
+&-\tau^{3/2}(\partial_\tau R+2\operatorname{Ric}(X,X))-2\sqrt\tau R\\
+&=-\frac{d}{d\tau}[\tau^{3/2}(R-|X|^2)]
+-\frac{\sqrt\tau}{2}(R+|X|^2).
+\end{aligned}
+$$
+
+最後の項の積分は [L長さの定義](../PCP7/index.md#def-pcp7-l-length) により $-L(q,T)/2$ です。$\tau\downarrow0$ で $X=U/(2\sqrt\tau)$ かつ $U$ は有界なので境界項 $\tau^{3/2}(R-|X|^2)$ は零へ収束します。全ての積分は $\tau=0$ 近傍で可積分です。従って
 
 $$
 \Delta\Phi=\frac{n}{\sqrt T}
@@ -387,7 +473,7 @@ $$
 
 ## 7. 切断点を越えて積分する
 
-次講では $l$ の指数から密度を作り、空間全体で積分します。切断点で微分できない場合を無視すると、二階微分の特異な寄与を失います。そこで上側支持関数の評価を試験関数との積分へ移します。
+次講では $l$ の指数から密度を作り、空間全体で積分します。切断点で微分できない場合を無視すると、二階微分の特異な寄与を失います。そこで上側支持関数の評価を試験関数との積分へ移します。局所座標で局所可積分な関数 $f$ を分布として扱うとは、滑らかなコンパクト台付き試験関数 $\eta$ に $\int f\eta$ を対応させることです。分布微分は部分積分で定め、例えば $\langle\partial_i f,\eta\rangle=-\int f\partial_i\eta$ です。この微分が局所可積分な関数で表されるならその関数を弱偏微分と呼びます。非負の分布とは非負の試験関数に対する値が非負である分布です。
 
 <a id="thm-pcp8-distribution"></a>
 
@@ -424,7 +510,14 @@ $$
 
 であり、$a,b$ を交換して下界も得ます。従って $l$ は局所 Lipschitz です。各座標軸方向の制限は絶対連続なので、一変数の Lipschitz 関数のほとんど至る所での微分可能性と [Fubini](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02) の定理から、全座標偏微分が同時にほとんど至る所で存在します。その点では上側支持関数の偏微分と一致します。軸に沿う部分積分から、これらは弱偏微分でもあります。
 
-**差分で二階微分を移す。** 局所座標 $x$ で Laplace 作用素を $a^{ij}\partial_i\partial_j+b^i\partial_i$ と書きます。$a^{ij}=g^{ij}$ は正定値なので、滑らかな局所正規直交枠の成分 $v_k$ によって $a^{ij}=\sum_k v_k^i v_k^j$ と書けます。$b$ は一階項の係数ベクトルです。$h>0$ に対して
+**差分で二階微分を移す。** 局所座標 $x$ で $\partial_i=\partial/\partial x^i$ と書き、時刻を固定します。Hessian の成分は $\partial_i\partial_j f-\Gamma^m_{ij}\partial_m f$ なので
+
+$$
+\Delta f=a^{ij}\partial_i\partial_j f+b^m\partial_m f,\qquad
+a^{ij}=g^{ij},\quad b^m=-g^{ij}\Gamma^m_{ij}.
+$$
+
+滑らかな局所正規直交枠を $v_k=v_k^i\partial_i$ とします。二つの共変ベクトル $\alpha,\beta$ の逆計量による内積は $\sum_k\alpha(v_k)\beta(v_k)$ です。特に $\alpha=dx^i,\beta=dx^j$ とすれば $a^{ij}=\sum_kv_k^iv_k^j$ となり、各枠方向での二階差分により Laplace 作用素の二階部分を近似できます。$h>0$ に対して
 
 $$
 \begin{aligned}
@@ -434,7 +527,7 @@ D_h f(x,\tau)={}&\sum_k
 \end{aligned}
 $$
 
-と置きます。方向は中心 $(x,\tau)$ で評価し固定します。$B_h f=(f(x,\tau)-f(x,\tau-h))/h$ とします。
+と置きます。この節の $D_h$ は第2節の共変微分とは別の空間差分演算子です。方向は中心 $(x,\tau)$ で評価し固定します。$B_h f=(f(x,\tau)-f(x,\tau-h))/h$ とします。
 
 上側支持関数に対して、接点で $D_h l\le D_h\phi$、$B_h l\ge B_h\phi$ です。Taylor 展開の剰余は上側支持関数の一様微分界から $O(h)$ です。偏微分が存在する点で勾配を一致させ、[微分不等式](#thm-pcp8-reduced-inequality) を使うと
 
@@ -458,7 +551,13 @@ $$
 -\partial_i(b^i\eta)\right\}dx\,d\tau
 $$
 
-が $\int D_h l\,\eta$ の極限となります。時間差分も変数変換によって $\int B_h l\,\eta\to-\int l\partial_\tau\eta$ です。局所有界な $l$ と一様剰余により極限交換が正当化されます。よって求める $l$ の分布不等式が成立します。座標での試験関数に正の滑らかな体積密度を掛ければ、Riemann 体積による表現にも変換できます。
+が $\int D_h l\,\eta$ の極限となります。時間差分も変数変換によって $\int B_h l\,\eta\to-\int l\partial_\tau\eta$ です。局所有界な $l$ と一様剰余により極限交換が正当化されます。よって求める $l$ の分布不等式が成立します。座標での試験関数に正の滑らかな体積密度 $\rho=\sqrt{\det(g_{ij})}$ を掛ければ、Riemann 体積による表現にも変換できます。[体積要素の変分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) から後退時間で $\partial_\tau\rho=R\rho$ なので、例えば $\partial_\tau l$ の分布と試験関数 $\zeta$ の対は
+
+$$
+-\int l(\partial_\tau\zeta+R\zeta)\,d\mu_{g_\tau}\,d\tau
+$$
+
+となります。空間方向は各時刻の体積で部分積分するため $\Delta$ は自己共役です。
 
 **密度への変換。** 各接点の上側支持関数から $\psi=(4\pi\tau)^{-n/2}e^{-\phi}$ を作ると、これは $u$ の下から接する滑らかな関数です。微分して
 
@@ -469,7 +568,13 @@ $$
 \end{aligned}
 $$
 
-従って $(\partial_\tau-\Delta+R)\psi\le0$。この下から接する関数の微分界も局所的に一様です。下から接するため今度は $B_h u\le B_h\psi$、$D_h u\ge D_h\psi$ となり、接点で $B_hu-D_hu+Ru\le Ch$ を得ます。先ほどと同じ試験関数への差分移動で極限を取れば密度の分布不等式が成立します。
+従って $(\partial_\tau-\Delta+R)\psi\le0$。この下から接する関数の微分界も局所的に一様です。下から接するため今度は $B_h u\le B_h\psi$、$D_h u\ge D_h\psi$ となり、接点で $B_hu-D_hu+Ru\le Ch$ を得ます。先ほどと同じ試験関数への差分移動で極限を取れば密度の分布不等式が成立します。[共役熱方程式](../PCP1/index.md#def-pcp1-conjugate-heat) と同じ作用素です。上の体積表示では時間微分の体積補正 $-Ru$ と作用素の $+Ru$ が相殺するため、
+
+$$
+\int u(-\partial_\tau\zeta-\Delta\zeta)\,d\mu_{g_\tau}\,d\tau\le0
+$$
+
+となります。ここで $\zeta\ge0$ は時間区間の内側にコンパクト台を持つ滑らかな試験関数です。
 <!-- proof-end -->
 
 例えば平坦円の対蹠点近傍で角度を $\pi+x$ と書くと
@@ -527,7 +632,12 @@ $$
 E_i(s)=(a+2s^2)^{-1/2}f_i
 $$
 
-と置くと内積は $\delta_{ij}$ です。微分は $-2s(a+2s^2)^{-3/2}f_i$。一方 $\operatorname{Ric}^\sharp E_i=(a+2s^2)^{-1}E_i$ なので $D_sE_i=-2s\operatorname{Ric}^\sharp E_i$ と一致します。
+と置くと内積は $\delta_{ij}$ です。微分は $-2s(a+2s^2)^{-3/2}f_i$。一方 $\operatorname{Ric}^\sharp E_i=(a+2s^2)^{-1}E_i$ です。定点曲線では共変微分の接続速度項が零なので
+
+$$
+D_sE_i=\frac{dE_i}{ds}=-2s(a+2s^2)^{-3/2}f_i
+=-2s\operatorname{Ric}^\sharp E_i.
+$$
 <!-- solution-end -->
 
 <a id="ex-pcp8-a04"></a>
@@ -597,7 +707,18 @@ A01 の $|V|^2/S$ の $4/3$ 倍です。両者の終点変分は同じですが�
 平坦円の対蹠点近傍で $l=(\pi-|x|)^2/(4T)$ とする。$l''$ の特異部分を部分積分で求めよ。
 
 <!-- solution-start -->
-$x<0$ で $l'=(\pi+x)/(2T)$、$x>0$ で $l'=-(\pi-x)/(2T)$ です。零を含む小区間に台を持つ滑らかな試験関数 $\eta$ に対して $-\int l'\eta'$ を両側に分割して部分積分します。通常の微分は両側で $1/(2T)$。零での境界項は
+$x<0$ で $l'=(\pi+x)/(2T)$、$x>0$ で $l'=-(\pi-x)/(2T)$ です。零を含む小区間に台を持つ滑らかな試験関数 $\eta$ に対して $-\int l'\eta'$ を両側に分割して部分積分します。通常の微分は両側で $1/(2T)$。ここでプライムは時刻 $T$ を固定した $x$ 微分です。試験関数の台を含む区間を $(-\varepsilon,\varepsilon)$ とすれば
+
+$$
+\begin{aligned}
+-\int_{-\varepsilon}^{\varepsilon}l'\eta'\,dx
+={}&\int_{-\varepsilon}^0\frac{\eta}{2T}\,dx
++\int_0^\varepsilon\frac{\eta}{2T}\,dx\\
+&-l'(0-)\eta(0)+l'(0+)\eta(0).
+\end{aligned}
+$$
+
+零での境界項は
 
 $$
 (l'(0+)-l'(0-))\eta(0)=-\pi\eta(0)/T.
@@ -634,7 +755,7 @@ $$
 二次元球面で $g_\tau=(a+2\tau)g_{\rm unit}$、$a>0$ とする。基点を終点にした定点曲線を選び、試験場の第二変分の跡を積分表示と端点表示で照合せよ。
 
 <!-- solution-start -->
-曲率は空間的に一定で $R=2/(a+2\tau)$。運動項は非負なので定点曲線は最小です。$X=0$、$n=2$ であり、$R$ の空間 Hessian と曲率速度項は零です。$b(\tau)=a+2\tau$ と置くと $\operatorname{Ric}^\sharp=b^{-1}\mathrm{Id}$、$|\operatorname{Ric}|^2=2/b^2$。
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から曲率は空間的に一定で $R=2/(a+2\tau)$。運動項は非負なので定点曲線は最小です。$X=0$、$n=2$ であり、$R$ の空間 Hessian と曲率速度項は零です。$b(\tau)=a+2\tau$ と置くと $\operatorname{Ric}^\sharp=b^{-1}\mathrm{Id}$、$|\operatorname{Ric}|^2=2/b^2$。
 
 [第二変分の跡の計算](#thm-pcp8-reduced-inequality) に代入すれば
 
