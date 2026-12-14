@@ -14,7 +14,22 @@
 
 法線平面の内部正規直交基底を $n_0,n_1$（時間方向、空間方向の順）とすると、$K(n_0+n_1)=n_0+n_1$、$K(n_0-n_1)=-(n_0-n_1)$ です。
 
-[光的法線の規格化](../AQG17/index.md#prop-aqg17-boost-connection)と同じく、$k=(n_0+n_1)/\sqrt 2$、$\ell=(n_0-n_1)/\sqrt 2$ と取ると、内部計量から $g(k,k)=g(\ell,\ell)=0$、$g(k,\ell)=-1$ です（$g$ は双対四脚で内部法線を時空の法線に移したときの内積）。二つの光的方向の一方を正の定数倍し、他方を逆数倍すれば相互の内積を保存します。倍率そのものより、その対数を座標にすると、連続する変換は足し算になります。
+[光的法線の規格化](../AQG17/index.md#prop-aqg17-boost-connection)と同じく、光的方向を
+
+$$
+k=(n_0+n_1)/\sqrt 2,\qquad
+\ell=(n_0-n_1)/\sqrt 2
+$$
+
+と取ります。$g$ は双対四脚で内部法線を時空の法線に移したときの内積です。内部計量から
+
+$$
+g(k,k)=g(\ell,\ell)=0,\qquad g(k,\ell)=-1
+$$
+
+となります。
+
+二つの光的方向の一方を正の定数倍し、他方を逆数倍すれば相互の内積を保存します。倍率そのものより、その対数を座標にすると、連続する変換は足し算になります。
 
 [角のLorentzエッジモード](../AQG19/index.md#def-aqg19-edge-frame)の参照枠 $u$ は観測者の内部成分列をバルクの内部成分列に移す滑らかな行列値関数です。値域は[局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz)の群 $SO^+(1,3)$、すなわち内部計量・向き・時間向きを保つ行列の群です。ここでは法線平面内のブーストだけを残し、接平面内の二方向は固定します。$\exp$ は行列指数関数です。
 
@@ -56,7 +71,13 @@ U=\begin{pmatrix}5/4&3/4\\3/4&5/4\end{pmatrix},
 \qquad u=\operatorname{diag}(U,I_2).
 $$
 
-群への所属を確かめます。法線計量は $\eta_N=\operatorname{diag}(-1,1)$ です。任意の法線成分列 $v,w$ の変換後の内積は $(Uv)^{\mathsf T}\eta_N(Uw)=v^{\mathsf T}(U^{\mathsf T}\eta_N U)w$ です。従って全ての内積を保つ条件は $U^{\mathsf T}\eta_N U=\eta_N$ と同値です。接平面では恒等変換で法線と直交するため、法線ブロックだけを調べれば十分です。
+群への所属を確かめます。法線計量は $\eta_N=\operatorname{diag}(-1,1)$ です。任意の法線成分列 $v,w$ の変換後の内積は
+
+$$
+(Uv)^{\mathsf T}\eta_N(Uw)=v^{\mathsf T}(U^{\mathsf T}\eta_N U)w
+$$
+
+です。従って全ての内積を保つ条件は $U^{\mathsf T}\eta_N U=\eta_N$ と同値です。接平面では恒等変換で法線と直交するため、法線ブロックだけを調べれば十分です。
 
 $$
 U^{\mathsf T}\eta_N U
@@ -82,7 +103,17 @@ $\chi$ は選んだバルクの表示に依存します。バルクも参照枠�
 
 ## 2. 角ポテンシャルの係数を四脚から求める
 
-前講の[拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)の角部分を法線ブーストに制限します。場の族を微分する記号を $\mathbb d$ とし、時空の外微分 $d$ と区別します。例えばパラメータ $s$ の族では、角の点 $q$ を固定して $\delta\chi(q)=\left.\partial_s\chi(s,q)\right|_{s=0}$ とします。$\mathbb d\chi$ は接方向 $\delta$ に対して $\delta\chi$ を返す1形式です。許容解族とはバルク方程式と選んだ境界条件を満たす滑らかな解の族であり、変分はその接方向です。角のポテンシャルを $\Theta_C$、その場の外微分を $\Omega_C$ と書きます。角は固定かつコンパクトとし、正向きの面積形式を基準にした[境界向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-boundary-orientation)の符号を $\sigma\in\{1,-1\}$ とします。
+前講の[拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)の角部分を法線ブーストに制限します。場の族を微分する記号を $\mathbb d$ とし、時空の外微分 $d$ と区別します。例えばパラメータ $s$ の族では、角の点 $q$ を固定して
+
+$$
+\delta\chi(q)=\left.\partial_s\chi(s,q)\right|_{s=0}
+$$
+
+とします。$\mathbb d\chi$ は接方向 $\delta$ に対して $\delta\chi$ を返す1形式です。
+
+許容解族とはバルク方程式と選んだ境界条件を満たす滑らかな解の族であり、変分はその接方向です。角のポテンシャルを $\Theta_C$、その場の外微分を $\Omega_C$ と書きます。
+
+角は固定かつコンパクトとし、正向きの面積形式を基準にした[境界向き](../../../幾何系/GEO/GEO8/index.md#def-geo8-boundary-orientation)の符号を $\sigma\in\{1,-1\}$ とします。
 
 <a id="prop-aqg20-area-boost-form"></a>
 
@@ -246,7 +277,16 @@ $$
 e=(dt,dx,A\,dy,dz),\qquad \omega=0
 $$
 
-を使います。ここで $t,x$ は時空座標、$A$ は各解で時空に依存しない定数です。[四脚場の座標表示](../AQG4/index.md#def-aqg4-tetrad)の係数行列は座標順 $(t,x,y,z)$ で $\operatorname{diag}(1,1,A,1)$ です。行列式は $A>0$ なので非退化で向きに適合します。各 $de^a=0$ と $\omega=0$ を[AQG5の捩率と曲率の構造方程式](../AQG5/index.md#def-aqg5-torsion-form) $T^a=de^a+\omega^a{}_b\wedge e^b$、$F=d\omega+\omega\wedge\omega$ に代入すると捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。
+を使います。ここで $t,x$ は時空座標、$A$ は各解で時空に依存しない定数です。[四脚場の座標表示](../AQG4/index.md#def-aqg4-tetrad)の係数行列は座標順 $(t,x,y,z)$ で $\operatorname{diag}(1,1,A,1)$ です。行列式は $A>0$ なので非退化で向きに適合します。
+
+[AQG5の捩率と曲率の構造方程式](../AQG5/index.md#def-aqg5-torsion-form)は
+
+$$
+T^a=de^a+\omega^a{}_b\wedge e^b,
+\qquad F=d\omega+\omega\wedge\omega
+$$
+
+です。各 $de^a=0$ と $\omega=0$ を代入すると捩率・曲率は零で、[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を宇宙定数零で満たします。
 
 $t=x=s$、$0\le s\le1$ の切片を向き $ds\wedge dy\wedge dz$ で取ります。$s=1$ の角では $e^0,e^1$ の引き戻しは零、面積形式は $A\,dy\wedge dz$ なので面積は $A$ です。
 
