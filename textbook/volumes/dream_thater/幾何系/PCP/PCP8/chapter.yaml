@@ -2,7 +2,7 @@ id: PCP8
 title: "L長さの第二変分とreduced distance不等式"
 volume: foundations
 status: supplementary
-prerequisites: [PCP7, RCG3, RFL3]
+prerequisites: [PCP7, RCG3, RFL3, VAR2]
 official_scope: []
 learning_objectives:
   - 時間依存接続の交換補正とL長さの第二変分を導出できる
@@ -18,7 +18,7 @@ theorems:
   - { id: PCP8-LEM-01, name: "時間依存接続の変分交換公式" }
   - { id: PCP8-THM-01, name: "L長さの第二変分公式" }
   - { id: PCP8-THM-02, name: "L-Jacobi 方程式" }
-  - { id: PCP8-PROP-01, name: "支持関数の終点微分" }
+  - { id: PCP8-PROP-01, name: "上側支持関数の終点微分" }
   - { id: PCP8-THM-03, name: "簡約距離の微分不等式" }
   - { id: PCP8-THM-04, name: "簡約距離と簡約密度の分布不等式" }
 canonical_examples: [平坦 Euclid 空間, 平坦円の対蹠点, 丸い球面]
