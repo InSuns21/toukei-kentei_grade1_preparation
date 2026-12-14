@@ -8,7 +8,7 @@ concepts:
     name: 微小球の体積比の極限
     kind: lemma
     introduction: formal
-    requires: [geometry.distance-smoothness-off-cut-locus, geometry.riemannian-volume-coordinate]
+    requires: [geometry.normal-coordinates, geometry.normal-distance, geometry.normal-coordinate-properties, geometry.riemannian-volume-coordinate]
   - id: perelman.dyadic-scale-selection
     name: 半径半減による尺度選択
     kind: lemma
