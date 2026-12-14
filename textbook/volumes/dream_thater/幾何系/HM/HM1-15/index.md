@@ -44,6 +44,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-hm1-15-normalized-theta -->
+**定義の確認**。正整数の次数、剰余類ごとの添字、級数の収束を具体的に確認する。
+
 例えば $\tau=i,d=2,b=t=0$ とする。偶数の剰余類では
 
 $$
