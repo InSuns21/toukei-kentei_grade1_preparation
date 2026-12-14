@@ -1,0 +1,42 @@
+chapter: MCR33
+scope: dream-theater
+coverage: complete
+prerequisites: [EC2, EC7, MCR24, MCR32]
+forward_references: []
+concepts:
+  - id: cryptography.ec-parameters
+    name: "楕円曲線暗号の領域パラメータ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（楕円曲線暗号の領域パラメータ）"]
+    requires: [elliptic-curve.discriminant-criterion, elliptic-curve.finite-subgroup, elliptic-curve.chord-tangent-addition]
+  - id: cryptography.ec-subgroup
+    name: "楕円曲線の素数位数部分群の判定"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（楕円曲線の素数位数部分群の判定）"]
+    requires: [cryptography.ec-parameters]
+  - id: cryptography.ec-ecdh
+    name: "ECDH鍵共有"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ECDH鍵共有）"]
+    requires: [cryptography.ec-parameters, cryptography.diffie-hellman-key-agreement, cryptography.ec-subgroup]
+  - id: cryptography.ec-ecdh-correct
+    name: "ECDHの正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ECDHの正当性）"]
+    requires: [cryptography.ec-ecdh, elliptic-curve.associativity]
+  - id: cryptography.ec-ecdsa
+    name: "ECDSA署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ECDSA署名）"]
+    requires: [cryptography.ec-parameters, cryptography.ec-subgroup, cryptography.dsa-signature]
+  - id: cryptography.ec-ecdsa-correct
+    name: "ECDSAの正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ECDSAの正当性）"]
+    requires: [cryptography.ec-ecdsa]

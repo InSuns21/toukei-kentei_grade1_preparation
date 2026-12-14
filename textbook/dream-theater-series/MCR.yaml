@@ -135,7 +135,7 @@ chapters:
     title: "Schnorr・DSA系署名"
   - id: MCR33
     path: textbook/volumes/dream_thater/計算系/MCR/MCR33
-    status: planned
+    status: completed
     title: "楕円曲線暗号"
   - id: MCR34
     path: textbook/volumes/dream_thater/計算系/MCR/MCR34
