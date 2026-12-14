@@ -14,7 +14,19 @@ $$
 
 を満たすとき、短いWeierstrass形 $y^2=x^3+ax+b$ は非特異です。無限遠点 $O$ を含めた有理点集合を $E(\mathbb F_p)$ と書きます。[有限体上の点は有限部分群](../../../代数系/EC/EC7/index.md#prop-ec7-finite-subgroup)なので、割線・接線による加法で有限可換群になります。
 
-[割線・接線による加法](../../../代数系/EC/EC2/index.md#def-ec2-chord-tangent-addition)を短い形に適用します。有限点 $P=(x_1,y_1),Q=(x_2,y_2)$ で $x_1\ne x_2$ なら傾きは $\lambda=(y_2-y_1)/(x_2-x_1)$ です。$P=Q$ かつ $y_1\ne0$ なら $\lambda=(3x_1^2+a)/(2y_1)$ です。いずれも法 $p$ の除法です。直線を曲線式へ代入すると三次式の根の和が $\lambda^2$ となるため、第3交点の横座標は $\lambda^2-x_1-x_2$ です。第3交点を反転して和を得ます。
+[割線・接線による加法](../../../代数系/EC/EC2/index.md#def-ec2-chord-tangent-addition)を短い形に適用します。有限点を $P=(x_1,y_1)$、$Q=(x_2,y_2)$ とします。
+
+横座標が異なる場合は割線、同一点で縦座標が零でない場合は接線の傾きを使います。
+
+$$
+\lambda=
+\begin{cases}
+(y_2-y_1)/(x_2-x_1)&(x_1\ne x_2),\\
+(3x_1^2+a)/(2y_1)&(P=Q,\ y_1\ne0).
+\end{cases}
+$$
+
+いずれも法 $p$ の除法です。直線を曲線式へ代入すると三次式の根の和が $\lambda^2$ となるため、第3交点の横座標は $\lambda^2-x_1-x_2$ です。第3交点を反転して和を得ます。
 
 $$
 x_3=\lambda^2-x_1-x_2,\qquad
@@ -113,7 +125,36 @@ $Q\in\langle G\rangle$ なら $Q=[j]G$ なので $[n]Q=[j]([n]G)=O$ です。
 
 逆に $[n]Q=O$ とする。$Q=O$ なら結論は成立する。$Q\ne O$ ならその位数は素数 $n$ である。$H=\langle G\rangle$、$K=\langle Q\rangle$ とする。$Q\notin H$ と仮定すると $H\cap K=\{O\}$ である。実際、共通の非零点があれば、素数位数なのでその点が $H,K$ の両方を生成する。
 
-写像 $H\times K\to E(\mathbb F_p)$ を $(U,V)\mapsto U+V$ とする。$U+V=U'+V'$ なら $U-U'=V'-V\in H\cap K$ なので $U=U',V=V'$ となる。この写像は単射である。さらに $U+V$ と $U'+V'$ の差は $(U-U')+(V-V')$ であり、$H,K$ の元の和に戻る。像は $O$ も含むので部分群である。その位数は $n^2$。[群の Lagrange の定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange)によれば $n^2$ は $hn$ を割る必要があるが、$n$ と $h$ は互いに素なので矛盾する。
+写像を次のように定める。
+
+$$
+\begin{gathered}
+H\times K\longrightarrow E(\mathbb F_p),\\
+(U,V)\longmapsto U+V.
+\end{gathered}
+$$
+
+二つの像が等しいと仮定すると、
+
+$$
+U+V=U'+V'\quad\Longrightarrow\quad U-U'=V'-V\in H\cap K=\{O\}.
+$$
+
+従って $U=U'$、$V=V'$ となり、写像は単射である。
+
+さらに可換性によって、像の任意の二元の差は
+
+$$
+(U+V)-(U'+V')=(U-U')+(V-V')
+$$
+
+と書け、再び像に属する。像は単位元も含むので部分群である。その位数は単射性より $n^2$ である。[群の Lagrange の定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange)によれば
+
+$$
+n^2\mid hn\quad\Longrightarrow\quad n\mid h.
+$$
+
+これは $n$ と $h$ が互いに素であることに矛盾する。
 
 最後に任意の $Q$ に対し、[群の Lagrange の定理](../../../代数系/GRP/GRP2/index.md#thm-grp2-lagrange)で $[hn]Q=O$。従って $[n]([h]Q)=O$ であり、先に示した同値性から $[h]Q\in H$ となる。
 <!-- proof-end -->
@@ -143,7 +184,36 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-mcr33-ecdh -->
-**定義の確認**：第1節の法17の曲線で $d_A=2,d_B=3$ が選ばれたとします。独立一様な選択でこの組が出る確率は $1/18^2$ です。$Q_A=(6,3),Q_B=(10,6)$ は標準範囲の整数座標で、表から非零の位数19の点です。$Q_B$ の二倍は傾き $(3\cdot100+2)/12\equiv13/12\equiv11$ から横座標 $121-20\equiv16$、縦座標 $11(10-16)-6\equiv13$ です。従って $S_A=(16,13)$。$S_B=[3]([2]G)=[6]G=(16,13)$ でもあります。
+**定義の確認**：第1節の法17の曲線で $d_A=2,d_B=3$ が選ばれたとします。独立一様な選択でこの組が出る確率は $1/18^2$ です。
+
+$$
+Q_A=[2]G=(6,3),\qquad Q_B=[3]G=(10,6).
+$$
+
+両点は標準範囲の整数座標で、表から非零の位数19の点です。従って点検査を通ります。
+
+$Q_B$ の二倍の傾きは
+
+$$
+\lambda=(3\cdot100+2)/12\equiv13/12\equiv11\pmod{17}.
+$$
+
+横座標と縦座標は順に
+
+$$
+\begin{gathered}
+x\equiv121-20\equiv16,\\
+y\equiv11(10-16)-6\equiv13.
+\end{gathered}
+$$
+
+従って $S_A=(16,13)$ です。もう一方でも
+
+$$
+S_B=[3]([2]G)=[6]G=(16,13)
+$$
+
+となり、同じ非零点が得られます。
 <!-- definition-example-end -->
 
 <a id="thm-mcr33-ecdh-correct"></a>
@@ -325,7 +395,32 @@ ECDSAの正当性は [署名のEUF-CMA安全性](../MCR30/index.md#def-mcr30-sig
 第1節の法17の曲線で $[5]G$ を二進展開を使って求めよ。途中の二倍と加算の座標を全て示せ。
 
 <!-- solution-start -->
-**詳細解答**：$5=(101)_2$ なので、$O$ から始めると $G,[2]G,[4]G,[5]G$ と進む。[割線・接線による加法](../../../代数系/EC/EC2/index.md#def-ec2-chord-tangent-addition)を使う。最初の二倍では $\lambda=77/2\equiv13$ で $(6,3)$。次の二倍では $\lambda=(3\cdot36+2)/6\equiv8/6\equiv7$（$6^{-1}=3$）。横座標は $49-12=37\equiv3$、縦座標は $7(6-3)-3=18\equiv1$ なので $(3,1)$。最後に $G$ を加えると $\lambda=(1-1)/(5-3)=0$、横座標は $-3-5\equiv9$、縦座標は $-1\equiv16$。従って $[5]G=(9,16)$。
+**詳細解答**：$5=(101)_2$ なので、$O$ から始めると $G,[2]G,[4]G,[5]G$ と進む。
+
+[割線・接線による加法](../../../代数系/EC/EC2/index.md#def-ec2-chord-tangent-addition)を使う。最初の二倍では $\lambda=77/2\equiv13$ で $(6,3)$。
+
+次の二倍では $6^{-1}=3$ であるから、
+
+$$
+\lambda=(3\cdot36+2)/6\equiv8/6\equiv7.
+$$
+
+横座標、縦座標はそれぞれ
+
+$$
+\begin{gathered}
+x\equiv49-12=37\equiv3,\\
+y\equiv7(6-3)-3=18\equiv1.
+\end{gathered}
+$$
+
+よって $[4]G=(3,1)$ となる。最後に $G$ を加えると $\lambda=(1-1)/(5-3)=0$ なので、
+
+$$
+x\equiv-3-5\equiv9,\qquad y\equiv-1\equiv16.
+$$
+
+従って $[5]G=(9,16)$。
 <!-- solution-end -->
 
 <a id="mcr33-b02"></a>
@@ -336,7 +431,25 @@ ECDSAの正当性は [署名のEUF-CMA安全性](../MCR30/index.md#def-mcr30-sig
 位数 $hn$ の有限可換群で $n$ は素数、$\gcd(h,n)=1$ とし、位数 $n$ の点 $G$ が存在するとする。$Q=[j]G$ が非零なら $[h]Q$ は非零であることを証明せよ。また $\gcd(h,n)=1$ を落としたときに $[n]Q=O$ から $Q\in\langle G\rangle$ が従わない例を構成せよ。
 
 <!-- solution-start -->
-**詳細解答**：非零の $Q$ は位数 $n$ の点なので $j\not\equiv0\pmod n$ である。$h$ は法 $n$ で逆元を持ち、$hj\not\equiv0$。従って $[h]Q=[hj]G\ne O$。反例は加法群 $(\mathbb Z/3\mathbb Z)^2$、$n=h=3$、$G=(1,0),Q=(0,1)$ とすればよい。両者は位数3だが、$\langle G\rangle=\{(0,0),(1,0),(2,0)\}$ に $Q$ は属さない。一方で $[3]Q=(0,0)$ である。これは [素数位数部分群の判定](#thm-mcr33-subgroup)の証明で $n^2$ が群の位数を割らないという仮定が必要だったことを示す。
+**詳細解答**：非零の $Q$ は位数 $n$ の点なので $j\not\equiv0\pmod n$ である。$h$ は法 $n$ で逆元を持つから、
+
+$$
+hj\not\equiv0\pmod n,\qquad [h]Q=[hj]G\ne O.
+$$
+
+反例は加法群 $(\mathbb Z/3\mathbb Z)^2$ で構成する。$n=h=3$ として、
+
+$$
+G=(1,0),\qquad Q=(0,1)
+$$
+
+とおく。両者は位数3だが、
+
+$$
+\langle G\rangle=\{(0,0),(1,0),(2,0)\}
+$$
+
+に $Q$ は属さない。一方で $[3]Q=(0,0)$ である。これは [素数位数部分群の判定](#thm-mcr33-subgroup)の証明で $n^2$ が群の位数を割らないという仮定が必要だったことを示す。
 <!-- solution-end -->
 
 <a id="mcr33-b03"></a>
