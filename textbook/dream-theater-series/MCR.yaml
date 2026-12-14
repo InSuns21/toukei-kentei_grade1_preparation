@@ -147,7 +147,7 @@ chapters:
     title: "BLS署名と集約"
   - id: MCR36
     path: textbook/volumes/dream_thater/計算系/MCR/MCR36
-    status: planned
+    status: completed
     title: "IDベース・属性ベース暗号"
   - id: MCR37
     path: textbook/volumes/dream_thater/計算系/MCR/MCR37
