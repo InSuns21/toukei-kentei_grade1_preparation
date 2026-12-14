@@ -248,7 +248,7 @@ $$
 \bigr).
 $$
 
-添字を交換した式を引けば混合偏微分の交換により命題の式が残ります。もし $\alpha_\lambda=d_VQ$ なら同じ交換則から $d_V\alpha_\lambda=0$ であるため、非零なら原始関数は存在しません。
+添字を交換した式を引けば[混合偏微分の交換](../../../基礎科目/RA/RA6/index.md#thm-ra6-mixed-partials)により命題の式が残ります。もし $\alpha_\lambda=d_VQ$ なら[混合偏微分の交換](../../../基礎科目/RA/RA6/index.md#thm-ra6-mixed-partials)から $d_V\alpha_\lambda=0$ であるため、非零なら原始関数は存在しません。
 
 逆に長方形領域を座標 $(p,q)$ で表し、$\alpha_\lambda=f(p,q)dp+g(p,q)dq$ とします。閉性は $\partial_p g=\partial_q f$ です。領域の一点 $(p_0,q_0)$ を固定して
 
