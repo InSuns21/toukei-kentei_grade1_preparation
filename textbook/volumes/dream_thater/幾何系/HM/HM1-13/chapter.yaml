@@ -1,0 +1,23 @@
+id: "HM1-13"
+title: "Fukaya圏の対象・射・合成を正確に組み立てる"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-12]
+official_scope: []
+learning_objectives:
+  - 曲線と付加データを対象として固定し自己射の横断摂動の必要性を説明できる
+  - 局所系付き射の型と階数を求め多角形の計数を合成可能な入力列で扱える
+  - 多対象の曲率付き恒等式から混合射の微分の二乗を計算できる
+  - 対象別の曲率消去の収束と恒等式および単位の保存を証明できる
+  - コホモロジー圏と分裂閉包の違いを説明しトーラスの積の係数を計算できる
+definitions:
+  - { id: HM1-13-DEF-01, name: "多対象の曲率付きA∞計数データ" }
+  - { id: HM1-13-DEF-02, name: "Fukaya圏の離散係数模型" }
+theorems:
+  - { id: HM1-13-THM-01, name: "対象別の曲率消去" }
+canonical_examples: [平坦トーラスの自己射の摂動, 二対象の曲率付き写像模型, 三直線の三角形級数]
+problem_patterns: [HM1-13-A01, HM1-13-A02, HM1-13-A03, HM1-13-A04, HM1-13-B01, HM1-13-B02, HM1-13-B03, HM1-13-B04, HM1-13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
