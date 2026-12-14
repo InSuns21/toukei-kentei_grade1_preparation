@@ -292,7 +292,7 @@ $$
 <!-- definition-example-start: def-pcp8-l-cut -->
 **定義の確認**：長さ $2\pi$ の平坦円で基点を角度零とします。角度 $\theta$ の点へ向かう曲線を実数直線へ持ち上げると、その終点は $\theta+2\pi k$（$k\in\mathbb Z$）です。
 
-曲率は零なので Cauchy–Schwarz の不等式から
+曲率は零なので [Cauchy–Schwarz の不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を区間 $[0,S]$ の速度 $U$ と定数関数 $1$ に適用すると
 
 $$
 \frac12\int_0^S|U|^2ds
