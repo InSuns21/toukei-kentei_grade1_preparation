@@ -1,0 +1,54 @@
+chapter: MCR35
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR20, MCR30, MCR34]
+forward_references: []
+concepts:
+  - id: cryptography.bls
+    name: "BLS署名方式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（BLS署名方式）"]
+    requires: [cryptography.digital-signature, cryptography.pairing]
+  - id: cryptography.bls-correctness
+    name: "BLS署名の正当性と一意性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（BLS署名の正当性と一意性）"]
+    requires: [cryptography.bls, cryptography.pairing-exponents]
+  - id: cryptography.bls-augmented-co-cdh
+    name: "両源群の公開倍数付きCDH問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（両源群の公開倍数付きCDH問題）"]
+    requires: [cryptography.pairing, cryptography.computational-diffie-hellman]
+  - id: cryptography.bls-rom-reduction
+    name: "BLS署名のランダムオラクル帰着"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（BLS署名のランダムオラクル帰着）"]
+    requires: [cryptography.bls, cryptography.bls-augmented-co-cdh, cryptography.bls-correctness, cryptography.signature-euf-cma, cryptography.fresh-oracle-programming]
+  - id: cryptography.bls-aggregate
+    name: "BLS集約署名"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（BLS集約署名）"]
+    requires: [cryptography.bls]
+  - id: cryptography.bls-aggregate-correctness
+    name: "BLS集約検証の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（BLS集約検証の正当性）"]
+    requires: [cryptography.bls-aggregate, cryptography.bls-correctness]
+  - id: cryptography.bls-rogue-key
+    name: "同一メッセージ集約における公開鍵相殺"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（同一メッセージ集約における公開鍵相殺）"]
+    requires: [cryptography.bls-aggregate-correctness]
+  - id: cryptography.bls-registered-key-reduction
+    name: "秘密スカラー既知の登録モデルでの集約帰着"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（秘密スカラー既知の登録モデルでの集約帰着）"]
+    requires: [cryptography.bls-aggregate, cryptography.bls-correctness, cryptography.signature-euf-cma]
