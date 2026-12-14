@@ -110,15 +110,14 @@
 | MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |
 | QCR | [量子暗号理論](DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 10 | QCR1–QCR10 |
 
-### 算術テンソル幾何・超越数論（2026-12-15追加）
+### 算術テンソル幾何・超越数論・拡張Riemann予想（2026-12-15追加）
 
-新規3系列・全236講（設計確定、未着手）。TSP/VNP/MMX/FFTの幾何的スペクトル理論・TRNの古典超越数論は既存正本を再利用する。ATGは二誤差下界・数体間移送・アデール比較とHodgeフィルトレーションを、SCHは古典超越数論の発展・周期モノドロミー・複素/p進Schanuel・奇数ゼータ値・Mumford–Tate・Leopoldt/Gross–Kuz'minの証明研究を所有する。
+新規3系列・全236講（設計確定、未着手）。TSP/VNP/MMX/FFTの幾何的スペクトル理論・TRNの古典超越数論は既存正本を再利用する。ATGは二誤差下界・数体間移送・アデール比較とHodgeフィルトレーションを、SCHは古典超越数論の発展・周期モノドロミー・複素/p進Schanuel・奇数ゼータ値・Mumford–Tate・Leopoldt/Gross–Kuz'minの証明研究を所有する。ERHは素数過剰とテンソル比較から拡張Riemann予想を導く独立証明を所有する。
 
 | 系列 | PLAN | 講数 |
 |---|---|---:|
 | ATG | [算術テンソル幾何](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md) | 76 |
 | SCH | [超越数論 II–IX：シャヌエル予想・周期・奇数ゼータ値](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md) | 100 |
-
 | ERH | [拡張Riemann予想：OpenAI証明の数学的再構成](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md) | 60 |
 
 ERH1–13はATGと並行履修可能。ERH14以降はATG1–40の必要結果を選択し、RHP52講の完了は必修にしない。ERH60で両証明を比較する。SCH1–20はATGと並行履修可能。周期研究部分はATGの必要結果に接続する。新規本文・manifestは初回着手時に作成する。
