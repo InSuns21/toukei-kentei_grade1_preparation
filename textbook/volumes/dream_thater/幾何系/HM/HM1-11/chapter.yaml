@@ -12,7 +12,6 @@ learning_objectives:
   - 向き付けの解析的条件から符号付き境界恒等式を導ける
 definitions:
   - { id: HM1-11-DEF-01, name: "曲線のspin構造" }
-  - { id: HM1-11-DEF-02, name: "Fredholm作用素の行列式線" }
   - { id: HM1-11-DEF-03, name: "曲線上の局所系" }
   - { id: HM1-11-DEF-04, name: "多角形の局所系係数" }
 theorems:

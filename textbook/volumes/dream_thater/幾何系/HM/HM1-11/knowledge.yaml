@@ -7,12 +7,7 @@ concepts:
     name: 曲線のspin構造
     kind: definition
     introduction: formal
-    requires: []
-  - id: hms.fredholm-determinant-line
-    name: Fredholm作用素の行列式線
-    kind: definition
-    introduction: formal
-    requires: []
+    requires: [gauge.spin-structure]
   - id: hms.curve-grading-shift
     name: 曲線のgrading変更と演算次数
     kind: proposition
@@ -37,4 +32,4 @@ concepts:
     name: 符号付き多角形境界恒等式
     kind: theorem
     introduction: formal
-    requires: [hms.curve-spin-structure, hms.fredholm-determinant-line, hms.polygon-local-system-gluing, hms.polygon-boundary-identity, hms.suspended-stasheff-identities]
+    requires: [hms.curve-spin-structure, floer.determinant-line, hms.polygon-local-system-gluing, hms.polygon-boundary-identity, hms.suspended-stasheff-identities]
