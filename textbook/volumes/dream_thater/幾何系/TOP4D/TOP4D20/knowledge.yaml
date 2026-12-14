@@ -1,0 +1,16 @@
+chapter: TOP4D20
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D17, TOP4D18, TOP4D19]
+forward_references: []
+concepts:
+  - id: top4d.e8-manifold-obstruction
+    name: "E8多様体の存在と非平滑化可能性"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.e8-properties, top4d.freedman-realizable-pairs, top4d.freedman-classification, top4d.kirby-siebenmann-invariant]
+  - id: top4d.even-definite-obstruction
+    name: "正の階数の偶定値形式による障害"
+    kind: proposition
+    introduction: formal
+    requires: [top4d.donaldson-diagonalization, top4d.form-parity, top4d.integral-congruence-invariants]
