@@ -1,0 +1,29 @@
+id: PCP8
+title: "L長さの第二変分とreduced distance不等式"
+volume: foundations
+status: supplementary
+prerequisites: [PCP7, RCG3, RFL3]
+official_scope: []
+learning_objectives:
+  - 時間依存接続の交換補正とL長さの第二変分を導出できる
+  - L-Jacobi 方程式と終点写像の退化を説明できる
+  - L切断点集合と滑らかな上側支持関数を区別できる
+  - 終点の時間微分と試験場の跡から簡約距離の微分不等式を導出できる
+  - 支持関数から分布不等式と簡約密度の共役熱不等式を導出できる
+definitions:
+  - { id: PCP8-DEF-01, name: "L-Jacobi 場" }
+  - { id: PCP8-DEF-02, name: "L切断点集合" }
+  - { id: PCP8-DEF-03, name: "上側支持関数" }
+theorems:
+  - { id: PCP8-LEM-01, name: "時間依存接続の変分交換公式" }
+  - { id: PCP8-THM-01, name: "L長さの第二変分公式" }
+  - { id: PCP8-THM-02, name: "L-Jacobi 方程式" }
+  - { id: PCP8-PROP-01, name: "支持関数の終点微分" }
+  - { id: PCP8-THM-03, name: "簡約距離の微分不等式" }
+  - { id: PCP8-THM-04, name: "簡約距離と簡約密度の分布不等式" }
+canonical_examples: [平坦 Euclid 空間, 平坦円の対蹠点, 丸い球面]
+problem_patterns: [PCP8-A01, PCP8-A02, PCP8-A03, PCP8-A04, PCP8-B01, PCP8-B02, PCP8-B03, PCP8-B04, PCP8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 1 }
