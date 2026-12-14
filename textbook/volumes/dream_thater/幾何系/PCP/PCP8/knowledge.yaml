@@ -1,0 +1,51 @@
+chapter: PCP8
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP7, RCG3, RFL3]
+forward_references: []
+concepts:
+  - id: perelman.moving-connection-commutator
+    name: 時間依存接続の変分交換公式
+    kind: lemma
+    introduction: formal
+    requires: [ricci-flow.connection-variation, geometry.variation-covariant-derivative-commutation]
+  - id: perelman.l-second-variation
+    name: L長さの第二変分公式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.moving-connection-commutator, perelman.l-root-time, geometry.riemann-curvature-symmetries]
+  - id: perelman.l-jacobi-field
+    name: L-Jacobi 場
+    kind: definition
+    introduction: formal
+    requires: [perelman.l-geodesic, geometry.jacobi-field]
+  - id: perelman.l-jacobi-equation
+    name: L-Jacobi 方程式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.l-jacobi-field, perelman.l-geodesic-equation, perelman.moving-connection-commutator]
+  - id: perelman.l-cut-locus
+    name: L切断点集合
+    kind: definition
+    introduction: formal
+    requires: [perelman.l-jacobi-equation, perelman.l-minimizer-existence]
+  - id: perelman.reduced-distance-upper-support
+    name: 上側支持関数
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: perelman.support-endpoint-derivatives
+    name: 支持関数の終点微分
+    kind: proposition
+    introduction: formal
+    requires: [perelman.reduced-distance-upper-support, perelman.l-first-variation, perelman.l-geodesic-equation]
+  - id: perelman.reduced-distance-differential-inequality
+    name: 簡約距離の微分不等式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.l-second-variation, perelman.support-endpoint-derivatives, ricci-flow.contracted-bianchi, ricci-flow.scalar-evolution, geometry.laplace-beltrami]
+  - id: perelman.reduced-distance-distribution-inequality
+    name: 簡約距離と簡約密度の分布不等式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.reduced-distance-differential-inequality, perelman.reduced-distance-upper-support]
