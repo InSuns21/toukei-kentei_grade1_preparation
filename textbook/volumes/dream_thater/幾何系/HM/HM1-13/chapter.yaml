@@ -2,7 +2,7 @@ id: "HM1-13"
 title: "Fukaya圏の対象・射・合成を正確に組み立てる"
 volume: foundations
 status: supplementary
-prerequisites: [HM1-12]
+prerequisites: [HM1-12, TSP1, COMB9]
 official_scope: []
 learning_objectives:
   - 曲線と付加データを対象として固定し自己射の横断摂動の必要性を説明できる
