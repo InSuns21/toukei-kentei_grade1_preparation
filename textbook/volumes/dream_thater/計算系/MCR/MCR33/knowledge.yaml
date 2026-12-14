@@ -1,7 +1,7 @@
 chapter: MCR33
 scope: dream-theater
 coverage: complete
-prerequisites: [EC2, EC7, MCR24, MCR32]
+prerequisites: [GRP2, EC2, EC7, MCR24, MCR32]
 forward_references: []
 concepts:
   - id: cryptography.ec-parameters
@@ -15,7 +15,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（楕円曲線の素数位数部分群の判定）"]
-    requires: [cryptography.ec-parameters]
+    requires: [cryptography.ec-parameters, algebra.lagrange-theorem]
   - id: cryptography.ec-ecdh
     name: "ECDH鍵共有"
     kind: definition

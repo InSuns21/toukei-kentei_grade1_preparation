@@ -2,7 +2,7 @@ id: MCR33
 title: "楕円曲線暗号"
 volume: foundations
 status: supplementary
-prerequisites: [EC2, EC7, MCR24, MCR32]
+prerequisites: [GRP2, EC2, EC7, MCR24, MCR32]
 official_scope: []
 learning_objectives:
   - 有限体上の楕円曲線で点の加法と倍数を計算できる
