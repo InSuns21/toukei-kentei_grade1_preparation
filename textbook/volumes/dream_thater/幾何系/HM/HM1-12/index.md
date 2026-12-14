@@ -151,7 +151,7 @@ $$
 \mu_b^0=c+\mu^1(b)+\mu^2(b,b)+\cdots
 $$
 
-である。$b$ を $tA$ に制限すると $b$ が $r$ 個ある項は $t^r A$ に入るため、任意の精度では有限個しか残らない。各項の次数は $r+2-r=2$ となる。曲率を打ち消す条件はこの級数を零にすることである。この零条件を Maurer–Cartan 方程式といい、その解を bounding cochain とする。
+である。$b$ を $tA$ に制限すると $b$ が $r$ 個ある項は $t^r A$ に入るため、任意の精度では有限個しか残らない。各項の次数は $r+2-r=2$ となる。曲率を打ち消す条件はこの級数を零にすることである。この零条件を Maurer–Cartan 方程式という。
 
 <a id="def-hm1-12-bounding-cochain"></a>
 
@@ -307,7 +307,13 @@ $$
 
 厳密単位元 $e$（積の左右単位で、二入力以外の正の入力数の演算に入れると零になる次数0の元）がある状況では、$\mu_b^0=W(b)e$ という弱い条件を考えることもある。ここで $W(b)$ は次数2の係数であり、本講の整数次数かつ次数0だけの係数環では非零のそのような係数はない。非零のポテンシャルを扱うには、例えば偶奇次数を用いるか、次数を持つ係数環へ拡張する必要がある。
 
-標数2で偶奇次数を使う曲率付き圏において、二つの対象 $L_0,L_1$ の変形後の曲率がそれぞれ $W_0e_0,W_1e_1$ で、左右の単位作用が成立すると仮定する。入力 $a:L_0\to L_1$ に一入力の恒等式を適用すると
+標数2で偶奇次数を使う曲率付き圏において、二つの対象 $L_0,L_1$ の変形後の曲率がそれぞれ $W_0e_0,W_1e_1$ で、左右の単位作用が成立すると仮定する。入力 $a:L_0\to L_1$ について、一入力の場合に要求される恒等式は次の形である。
+
+$$
+(\mu^1)^2(a)+\mu^2(W_0e_0,a)+\mu^2(a,W_1e_1)=0.
+$$
+
+標数2と左右の単位作用により
 
 $$
 (\mu^1)^2(a)=W_0 a+W_1 a.
@@ -511,5 +517,5 @@ $$
 
 ## 参考文献
 
-- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, *Lagrangian Intersection Floer Theory: Anomaly and Obstruction*, AMS/IP, 2009.
+- K. Fukaya, Y.-G. Oh, H. Ohta, K. Ono, [Lagrangian Intersection Floer Theory: Anomaly and Obstruction](https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484934490905), AMS/IP, 2009.
 - [D. Auroux, Lagrangian Floer Theory, from Geometry to Algebra and Back Again](https://epubs.siam.org/doi/full/10.1137/25M181526X) — 円板泡による障害と bounding cochain の幾何的背景。
