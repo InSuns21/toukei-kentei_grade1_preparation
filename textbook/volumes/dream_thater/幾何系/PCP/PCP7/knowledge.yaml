@@ -1,0 +1,52 @@
+chapter: PCP7
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP1, RCG2]
+forward_references: []
+concepts:
+  - id: perelman.l-length
+    name: Perelmanの L長さ
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.scalar-curvature]
+  - id: perelman.l-root-time
+    name: 平方根時間による L長さの表示
+    kind: proposition
+    introduction: formal
+    requires: [perelman.l-length]
+  - id: perelman.backward-metric-product
+    name: 後退 Ricci フロー上の内積の微分
+    kind: proposition
+    introduction: formal
+    requires: [ricci-flow.unnormalized, geometry.metric-compatible-connection, geometry.covariant-derivative-along-curve]
+  - id: perelman.l-first-variation
+    name: L長さの第一変分公式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.l-root-time, perelman.backward-metric-product, geometry.variation-covariant-derivative-commutation, geometry.riemannian-gradient]
+  - id: perelman.l-geodesic
+    name: L測地線
+    kind: definition
+    introduction: formal
+    requires: [perelman.l-first-variation, geometry.fixed-endpoint-variation]
+  - id: perelman.l-geodesic-equation
+    name: L測地線方程式
+    kind: theorem
+    introduction: formal
+    requires: [perelman.l-geodesic, perelman.l-first-variation, geometry.exponential-map]
+  - id: perelman.reduced-distance
+    name: Perelmanの簡約距離
+    aliases: [簡約距離, reduced distance]
+    kind: definition
+    introduction: formal
+    requires: [perelman.l-length]
+  - id: perelman.flat-reduced-distance
+    name: 平坦 Euclid 空間の簡約距離
+    kind: proposition
+    introduction: formal
+    requires: [perelman.reduced-distance, perelman.l-root-time]
+  - id: perelman.l-endpoint-gradient
+    name: 最小 L長さの終点微分
+    kind: proposition
+    introduction: formal
+    requires: [perelman.l-geodesic-equation, perelman.reduced-distance, geometry.riemannian-gradient]
