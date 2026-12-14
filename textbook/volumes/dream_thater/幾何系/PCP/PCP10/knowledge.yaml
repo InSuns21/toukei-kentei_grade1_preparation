@@ -1,0 +1,21 @@
+chapter: PCP10
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP6, RFL10, RFL14]
+forward_references: []
+concepts:
+  - id: perelman.rescaled-injectivity-bound
+    name: 非崩壊から拡大列の単射半径下界
+    kind: proposition
+    introduction: formal
+    requires: [perelman.parabolic-noncollapse, geometry.uniform-injectivity-radius-lower-bound, ricci-flow.parabolic-scaling]
+  - id: perelman.closed-flow-ancient-blowup
+    name: 有限時間閉フローの非平坦古代拡大極限
+    kind: theorem
+    introduction: formal
+    requires: [perelman.rescaled-injectivity-bound, ricci-flow.backward-rescaling-sequence, ricci-flow.noncollapsed-blowup-limit, ricci-flow.hamilton-ivey-nonnegative-limit]
+  - id: perelman.blowup-limit-volume-bound
+    name: 拡大極限の全尺度体積下界
+    kind: proposition
+    introduction: formal
+    requires: [perelman.closed-flow-ancient-blowup, perelman.closed-flow-local-noncollapse, ricci-flow.pointed-smooth-spacetime-convergence]
