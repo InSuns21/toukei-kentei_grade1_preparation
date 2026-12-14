@@ -16,7 +16,7 @@
 
 <!-- formal-statement-start -->
 > **命題（光的制約を解いた族への形式の引き戻し）**
-> 固定の切片と角を持つ滑らかなPalatini許容解族を $F:U\to\mathcal F$ とし、$U$ は有限次元座標領域とする。$\Theta$ は[AQG19のLorentzエッジ拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)であり、$\Omega=\mathbb d\Theta$ とする。制約解の代入後のポテンシャルと2形式は
+> 固定の切片と角を持つ滑らかなPalatini許容解族を $F:U\to\mathcal F$ とし、$U$ は有限次元座標領域、$\mathcal F$ は許容場の集合とする。$\Theta$ は[AQG19のLorentzエッジ拡張ポテンシャル](../AQG19/index.md#def-aqg19-extended-potential)であり、$\Omega=\mathbb d\Theta$ とする。制約解の代入後のポテンシャルと2形式は
 
 $$
 \Theta_U=F^*\Theta,\qquad
@@ -229,7 +229,7 @@ $$
 \Theta_{\rm rad}(\delta)=\frac1{2\kappa_G}\int_0^L R\,g(\dot Z,\delta Z)dV.
 $$
 
-$g(X,Y)=g_{\alpha\beta}X^\alpha Y^\beta$ と略記します。形状座標の計量に対応するLevi-Civita接続を $\nabla$ とし、曲線に沿った微分を $\nabla_V U^\alpha=\dot U^\alpha+\Gamma^\alpha_{\beta\gamma}\dot Z^\beta U^\gamma$ と書きます。ここで $\Gamma$ は $g$ の接続係数であり、角のブースト角ではありません。計量両立性は内積の微分を二つの共変微分に分けられること、捩率零は交換するパラメータ方向で混合微分が交換することを意味します（[Levi-Civita接続の計量両立性と捩率零](../../../幾何系/LORG/LORG4/index.md#thm-lorg4-lorentz-levi-civita)）。
+$g(X,Y)=g_{\alpha\beta}X^\alpha Y^\beta$ と略記します。形状座標の計量に対応するLevi-Civita接続を $\nabla$ とし、曲線に沿った微分を $\nabla_V U^\alpha=\dot U^\alpha+\Gamma^\alpha_{\beta\gamma}\dot Z^\beta U^\gamma$ と書きます。ここで $\Gamma$ は $g$ の接続係数であり、角のブースト角ではありません。計量両立性は内積の微分を二つの共変微分に分けられること、捩率零は交換するパラメータ方向で混合微分が交換することを意味します（[Levi-Civita接続の計量両立性と捩率零](../../../幾何系/GEO/GEO13/index.md#thm-geo13-levi-civita-existence)）。
 
 <a id="prop-aqg21-radiative-pullback"></a>
 
