@@ -8,7 +8,24 @@
 
 四次元の向き付き時空の一つの座標・四脚表示を取り、コンパクトな閉包を持つ領域を $U$ とします。場は閉包の近傍で滑らか、境界は区分的に滑らかとします。光的な境界片を $N$ とし、埋め込み $j:N\to M$ を固定します。以下では面の向きは領域の境界として誘導されるものとし、面の上の形式はすべて[微分形式の引き戻し](../../../幾何系/GEO/GEO7/index.md#def-geo7-pullback-form)で評価します。光的という条件は[AQG9の光的超曲面の定義](../AQG9/index.md#def-aqg9-null-induced-form)に従います。
 
-[AQG6のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)と同じく、内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ です。宇宙定数 $\Lambda$ も固定します。[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e$ と[内部計量保存接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega$ を独立に変分し、内部添字は0から3まで総和します。接続行列は混合添字 $\omega^c{}_d$ で表し、$\omega_{cd}=\eta_{cb}\omega^b{}_d$ と $\omega^{cd}=\omega^c{}_b\eta^{bd}$ は反対称です。混合添字の行列自体は通常の反対称行列とは限りません。
+[AQG6のPalatini作用](../AQG6/index.md#def-aqg6-palatini-action)と同じく、内部計量と定数の規約は
+
+$$
+\eta=\operatorname{diag}(-1,1,1,1),\qquad
+\epsilon_{0123}=1,\qquad
+\kappa=8\pi G_N>0
+$$
+
+です。宇宙定数 $\Lambda$ も固定します。
+
+[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad) $e$ と[内部計量保存接続](../AQG5/index.md#def-aqg5-spin-connection) $\omega$ を独立に変分し、内部添字は0から3まで総和します。接続行列は混合添字 $\omega^c{}_d$ で表します。内部計量で添字を上下させた成分
+
+$$
+\omega_{cd}=\eta_{cb}\omega^b{}_d,\qquad
+\omega^{cd}=\omega^c{}_b\eta^{bd}
+$$
+
+は反対称です。混合添字の行列自体は通常の反対称行列とは限りません。
 
 場の滑らかな族を $\phi_h=(e_h,\omega_h)$、$\phi=\phi_0$ とします。変分 $\delta$ は時空点を固定した $h=0$ での微分です。$d$ は逆に $h$ を固定した時空上の[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)です。
 
@@ -60,7 +77,22 @@ $$
 j^*g=-ds^2+ds^2+dy^2+dz^2=dy^2+dz^2.
 $$
 
-面上のベクトル $X=u\partial_s+v\partial_y+w\partial_z$ と $Y=\tilde u\partial_s+\tilde v\partial_y+\tilde w\partial_z$ に対して $(j^*g)(X,Y)=v\tilde v+w\tilde w$ です。すべての $Y$ で零となるのは $v=w=0$ のときなので、核は光線方向 $\mathbb R\partial_s$ です。許容族は面上の四脚の引き戻しと接続の引き戻しを固定する族とします。他の境界片では変分が零です。$B=0$ と選べば、[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)に現れる $j^*(P_{cd}\wedge\delta\omega^{cd})$ は接続の引き戻しの変分が零なので消えます。よって第一変分は内部項だけです。内部で小さな滑らかな変形を加える族も許容され、四脚の非退化性は十分小さい変形で保たれます。面上の四脚を固定したので光的性質も保たれます。
+面上のベクトルを
+
+$$
+X=u\partial_s+v\partial_y+w\partial_z,\qquad
+Y=\tilde u\partial_s+\tilde v\partial_y+\tilde w\partial_z
+$$
+
+とすると、誘導形式の評価は
+
+$$
+(j^*g)(X,Y)=v\tilde v+w\tilde w
+$$
+
+です。すべての $Y$ で零となるのは $v=w=0$ のときなので、核は光線方向 $\mathbb R\partial_s$ です。
+
+許容族は面上の四脚の引き戻しと接続の引き戻しを固定する族とします。他の境界片では変分が零です。$B=0$ と選べば、[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)に現れる $j^*(P_{cd}\wedge\delta\omega^{cd})$ は接続の引き戻しの変分が零なので消えます。よって第一変分は内部項だけです。内部で小さな滑らかな変形を加える族も許容され、四脚の非退化性は十分小さい変形で保たれます。面上の四脚を固定したので光的性質も保たれます。
 <!-- definition-example-end -->
 
 ## 2. 接続固定から四脚固定へ
@@ -142,7 +174,16 @@ $$
 
 ## 3. 光線の規格化と接続
 
-光的面の上で、滑らかな切断面を光線に沿って並べます。ここでは $N=[s_0,s_1]\times C$ の滑らかな積表示を仮定し、$C$ は境界のないコンパクトな向き付き二次元多様体とします。一つの滑らかな適合四脚表示がこの面の近傍で選べる場合を扱います。積座標 $s$ の増加方向を光線の未来方向に合わせ、各曲線 $s\mapsto(s,c)$ が光線となるように選びます。四脚の双対ベクトルを $E_a$ と書き、$e^a(E_b)=\delta^a_b$ とします。$E_2,E_3$ は各切断面に接し、未来向きの光線方向を $\ell=(E_0+E_1)/\sqrt{2}$ とします。もう一つの光的法線を $n=(E_0-E_1)/\sqrt{2}$ とすれば $g(\ell,n)=-1$ です。
+光的面の上で、滑らかな切断面を光線に沿って並べます。ここでは $N=[s_0,s_1]\times C$ の滑らかな積表示を仮定し、$C$ は境界のないコンパクトな向き付き二次元多様体とします。一つの滑らかな適合四脚表示がこの面の近傍で選べる場合を扱います。積座標 $s$ の増加方向を光線の未来方向に合わせ、各曲線 $s\mapsto(s,c)$ が光線となるように選びます。
+
+四脚の双対ベクトルを $E_a$ と書き、$e^a(E_b)=\delta^a_b$ とします。$E_2,E_3$ は各切断面に接し、未来向きの光線方向と補助光的法線を
+
+$$
+\ell=\frac{E_0+E_1}{\sqrt{2}},\qquad
+n=\frac{E_0-E_1}{\sqrt{2}}
+$$
+
+とします。このとき $g(\ell,n)=-1$ です。
 
 [AQG9の横断切断面の正定値計量](../AQG9/index.md#prop-aqg9-cut-metric)により、適合四脚の $e^2,e^3$ は各切断面の正規直交余標構を与えます。面積2形式を $\varepsilon=j^*(e^2\wedge e^3)$ とします。これは光線方向に引数を入れると零です。向きは切断面と整合させます。$N$ の向きは $ds\wedge\varepsilon$ とします（逆向きなら以下の積分全体の符号を反転します）。
 
@@ -340,7 +381,21 @@ $$
 平坦四脚で面 $t=x=s$ を取る。面の内部に台を持つ滑らかな関数 $f$ に対し、接続の引き戻しの変分を零、四脚の変分を $j^*\delta e^2=f\,dy$ とする。他の境界の変分は零とする。元の作用の境界変分を求めよ。
 
 <!-- solution-start -->
-[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、$e^2$ を $(1+hf)dy$ にすれば、$f$ は有界なので $|h|\sup|f|<1$ なら $1+hf>0$ です。四脚の係数行列は可逆で向きも変わらず、面の誘導計量は $(1+hf)^2dy^2+dz^2$ で核は光線方向のままです。従って光的性質と非退化性を保つ許容族になります。
+[前講の境界変分公式](../AQG16/index.md#prop-aqg16-palatini-potential)は $j^*P_{cd}\wedge j^*\delta\omega^{cd}$ です。第2因子が全成分で零なので積は零です。四脚の変分は元の境界変分に直接現れません。例えば $f$ を他の境界から離れた近傍に滑らかに延長し、四脚の第2空間成分を
+
+$$
+e_h^2=(1+hf)dy
+$$
+
+にします。$f$ は有界なので $|h|\sup|f|<1$ なら $1+hf>0$ です。
+
+四脚の係数行列は可逆で向きも変わらず、面の誘導計量は
+
+$$
+j^*g_h=(1+hf)^2dy^2+dz^2
+$$
+
+で核は光線方向のままです。従って光的性質と非退化性を保つ許容族になります。
 <!-- solution-end -->
 
 <a id="ex-aqg17-a02"></a>
