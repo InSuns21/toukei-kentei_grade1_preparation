@@ -16,8 +16,8 @@ definitions:
 theorems:
   - { id: HM1-13-THM-01, name: "対象別の曲率消去" }
 canonical_examples: [平坦トーラスの自己射の摂動, 二対象の曲率付き写像模型, 三直線の三角形級数]
-problem_patterns: [HM1-13-A01, HM1-13-A02, HM1-13-A03, HM1-13-A04, HM1-13-B01, HM1-13-B02, HM1-13-B03, HM1-13-B04, HM1-13-C01]
+problem_patterns: [HM1-13-A01, HM1-13-A02, HM1-13-A03, HM1-13-A04, HM1-13-B01, HM1-13-B02, HM1-13-B03, HM1-13-B04, HM1-13-B05, HM1-13-C01]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 5, exercises: 4, review: 2 }
