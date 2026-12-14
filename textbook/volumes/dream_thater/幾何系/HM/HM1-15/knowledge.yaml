@@ -1,0 +1,30 @@
+chapter: HM1-15
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-14, HM1-09, HM1-11]
+concepts:
+  - id: hms.intersection-normalized-theta-series
+    name: 交点規格化theta級数
+    kind: definition
+    introduction: formal
+    requires: [hms.factor-line-bundle-sections]
+  - id: hms.intersection-normalized-theta-basis
+    name: 交点規格化theta基底
+    kind: theorem
+    introduction: formal
+    requires: [hms.intersection-normalized-theta-series, hms.factor-line-bundle-sections]
+  - id: hms.intersection-normalized-theta-product
+    name: 交点規格化theta積公式
+    kind: theorem
+    introduction: formal
+    requires: [hms.intersection-normalized-theta-basis]
+  - id: hms.integer-slope-triangle-area
+    name: 整数傾き三角形の面積公式
+    kind: proposition
+    introduction: formal
+    requires: [hms.torus-three-line-triangle-count, hms.surface-holomorphic-triangle-fredholm-index]
+  - id: hms.line-triangle-theta-composition
+    name: 直線三角形積と切断積の係数一致
+    kind: theorem
+    introduction: formal
+    requires: [hms.intersection-normalized-theta-product, hms.integer-slope-triangle-area, hms.polygon-local-system-coefficient]
