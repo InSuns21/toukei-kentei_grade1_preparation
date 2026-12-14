@@ -1,0 +1,23 @@
+id: AQG18
+title: "余次元2の角と表面電荷"
+volume: foundations
+status: supplementary
+prerequisites: [AQG17]
+official_scope: []
+learning_objectives:
+  - 線形化した接続方程式からLorentz変換の角公式を導出する
+  - 境界条件に応じて切片形式の零方向と表面電荷を区別する
+  - 固定パラメータの法線ブースト電荷の係数と向きを計算する
+  - 電荷の積分可能性と光的流束収支を区別する
+definitions:
+  - { id: AQG18-DEF-01, name: 表面電荷の積分可能性 }
+theorems:
+  - { id: AQG18-PROP-01, name: PalatiniのLorentz変換の角公式 }
+  - { id: AQG18-PROP-02, name: 固定Lorentzパラメータの表面電荷 }
+  - { id: AQG18-PROP-03, name: 表面電荷の積分可能性の障害 }
+canonical_examples: [平坦トーラスの面積変分, 場に依存する法線ブースト, 二角の流束]
+problem_patterns: [AQG18-A01, AQG18-A02, AQG18-A03, AQG18-A04, AQG18-B01, AQG18-B02, AQG18-B03, AQG18-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }

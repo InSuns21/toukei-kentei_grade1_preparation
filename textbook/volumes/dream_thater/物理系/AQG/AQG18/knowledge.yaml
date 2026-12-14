@@ -1,0 +1,29 @@
+chapter: AQG18
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG17]
+concepts:
+  - id: aqg.lorentz-corner-current
+    name: PalatiniのLorentz変換の角公式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（PalatiniのLorentz変換の角公式）]
+    requires: [aqg.palatini-symplectic-current, aqg.palatini-independent-variation, geometry.general-stokes-theorem]
+  - id: aqg.surface-charge-integrability
+    name: 表面電荷の積分可能性
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（表面電荷の積分可能性）]
+    requires: [aqg.lorentz-corner-current]
+  - id: aqg.fixed-lorentz-surface-charge
+    name: 固定Lorentzパラメータの表面電荷
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（固定Lorentzパラメータの表面電荷）]
+    requires: [aqg.surface-charge-integrability, aqg.null-normal-boost-connection]
+  - id: aqg.surface-charge-obstruction
+    name: 表面電荷の積分可能性の障害
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（表面電荷の積分可能性の障害）]
+    requires: [aqg.surface-charge-integrability]
