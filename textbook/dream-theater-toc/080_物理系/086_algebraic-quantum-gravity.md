@@ -22,3 +22,4 @@
 19. [AQG19 重力のエッジモード](textbook/volumes/dream_thater/物理系/AQG/AQG19/index.md)
 20. [AQG20 面積とLorentzブーストの共役性](textbook/volumes/dream_thater/物理系/AQG/AQG20/index.md)
 21. [AQG21 簡約シンプレクティック形式](textbook/volumes/dream_thater/物理系/AQG/AQG21/index.md)
+22. [AQG22 光的初期データのPoisson括弧](textbook/volumes/dream_thater/物理系/AQG/AQG22/index.md)

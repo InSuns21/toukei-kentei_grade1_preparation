@@ -1,0 +1,29 @@
+chapter: AQG22
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG21, SYM4]
+concepts:
+  - id: aqg.reduced-form-matrix-inverse
+    name: 簡約2形式の行列反転
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（簡約2形式の行列反転）]
+    requires: [aqg.null-product-reduction, symplectic.manifold-poisson-bracket]
+  - id: aqg.area-dependent-mode-model
+    name: 面積依存二モードの閉形式模型
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積依存二モードの閉形式模型）]
+    requires: [aqg.reduced-form-matrix-inverse, aqg.null-radiative-pullback]
+  - id: aqg.null-derivative-boundary-inverse
+    name: 光線微分作用素の境界条件付き反転
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光線微分作用素の境界条件付き反転）]
+    requires: [aqg.null-radiative-pullback, aqg.reduced-form-matrix-inverse]
+  - id: aqg.fixed-background-smeared-bracket
+    name: 固定背景の平滑化括弧
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（固定背景の平滑化括弧）]
+    requires: [aqg.null-derivative-boundary-inverse, symplectic.manifold-poisson-bracket]

@@ -1,0 +1,23 @@
+id: AQG22
+title: "光的初期データのPoisson括弧"
+volume: foundations
+status: supplementary
+prerequisites: [AQG21, SYM4]
+official_scope: []
+learning_objectives:
+  - 簡約2形式の行列を符号規約とともに反転する
+  - 面積と放射の有限モードの括弧を求め混合項とJacobi恒等式を検算する
+  - 光線の微分作用素の核と像を端点条件ごとに区別する
+  - 平滑化した観測量の括弧と固定背景の適用範囲を説明する
+definitions: []
+theorems:
+  - { id: AQG22-PROP-01, name: 簡約2形式の行列反転 }
+  - { id: AQG22-PROP-02, name: 面積依存二モードの閉形式模型 }
+  - { id: AQG22-PROP-03, name: 光線微分作用素の境界条件付き反転 }
+  - { id: AQG22-PROP-04, name: 固定背景の平滑化括弧 }
+canonical_examples: [角と放射の二モード, 面積依存の混合括弧, 光線上の符号反転端点]
+problem_patterns: [AQG22-A01, AQG22-A02, AQG22-A03, AQG22-A04, AQG22-B01, AQG22-B02, AQG22-B03, AQG22-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
