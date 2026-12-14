@@ -1,0 +1,29 @@
+id: MCR34
+title: "双線形写像とpairing"
+volume: foundations
+status: supplementary
+prerequisites: [MCR33, EC4, FLD3, BSD8]
+official_scope: []
+learning_objectives:
+  - 暗号用ペアリングの双線形性と非退化性から指数積と単射性を証明できる
+  - 楕円曲線の因子と直線補正からMiller漸化式を導出し二進計算を実行できる
+  - WeilペアリングとTateペアリングの定義域・代表非依存性・非退化性を説明できる
+  - 埋め込み次数と最終冪乗の役割を説明し玩具曲線で計算できる
+  - 源群と目標群の選択およびDH判定と計算問題の違いを説明できる
+definitions:
+  - { id: MCR34-DEF-01, name: "暗号用ペアリング" }
+  - { id: MCR34-DEF-02, name: "Miller関数" }
+  - { id: MCR34-DEF-03, name: "Weilペアリングの因子評価表示" }
+  - { id: MCR34-DEF-04, name: "Tateペアリングと最終冪乗" }
+theorems:
+  - { id: MCR34-THM-01, name: "ペアリングの指数積と単射性" }
+  - { id: MCR34-THM-02, name: "Miller関数の加算漸化式" }
+  - { id: MCR34-THM-03, name: "Weilペアリングの双線形性と交代性" }
+  - { id: MCR34-THM-04, name: "Tateペアリングの商群と最終冪乗" }
+  - { id: MCR34-THM-05, name: "対称ペアリングによるDH関係の判定" }
+canonical_examples: [法7の指数積, 法7の楕円曲線上のMiller計算, Weilとreduced Tateの因子評価]
+problem_patterns: [MCR34-A01, MCR34-A02, MCR34-A03, MCR34-A04, MCR34-B01, MCR34-B02, MCR34-B03, MCR34-B04, MCR34-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

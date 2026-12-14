@@ -139,7 +139,7 @@ chapters:
     title: "楕円曲線暗号"
   - id: MCR34
     path: textbook/volumes/dream_thater/計算系/MCR/MCR34
-    status: planned
+    status: completed
     title: "双線形写像とpairing"
   - id: MCR35
     path: textbook/volumes/dream_thater/計算系/MCR/MCR35
