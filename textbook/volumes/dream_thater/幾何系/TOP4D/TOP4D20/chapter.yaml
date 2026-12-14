@@ -1,0 +1,21 @@
+id: TOP4D20
+title: "E8多様体・滑らかさの障害・高次元の手術との比較"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D17, TOP4D18, TOP4D19]
+official_scope: []
+learning_objectives:
+  - E8多様体の存在と一意性および非平滑化可能性を導く
+  - KSとRokhlinの符号数条件およびDonaldsonの障害を区別する
+  - K3の交叉形式と符号数を計算し定値形式と比較する
+  - 高次元の滑らかな手術と4次元位相手術の適用条件を比較する
+definitions: []
+theorems:
+  - { id: TOP4D20-PROP-01, name: "E8多様体の存在と非平滑化可能性" }
+  - { id: TOP4D20-PROP-02, name: "正の階数の偶定値形式による障害" }
+canonical_examples: [E8多様体, E8形式の二重直和, K3曲面]
+problem_patterns: [TOP4D20-A1, TOP4D20-A2, TOP4D20-A3, TOP4D20-A4, TOP4D20-B1, TOP4D20-B2, TOP4D20-B3, TOP4D20-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 2, exercises: 3, review: 1 }
