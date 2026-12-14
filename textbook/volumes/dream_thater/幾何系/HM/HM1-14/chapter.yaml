@@ -1,0 +1,24 @@
+id: "HM1-14"
+title: "楕円曲線の直線Lagrange部分多様体とdual torusの線束"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-13, HM1-03, CA9]
+official_scope: []
+learning_objectives:
+  - 整数傾き直線の交点数と次数を計算できる
+  - 複素トーラス上の乗法因子から正則線束と切断を構成できる
+  - Laurent係数の漸化式から切断次元と基底を求められる
+  - 傾きと次数および切片と局所系の同型条件を照合できる
+  - 傾きの異なる直線対の射の次数別次元を比較できる
+definitions:
+  - { id: HM1-14-DEF-01, name: "乗法因子による線束" }
+theorems:
+  - { id: HM1-14-THM-01, name: "乗法因子線束の切断次元" }
+  - { id: HM1-14-PROP-01, name: "乗法因子線束の次数" }
+  - { id: HM1-14-PROP-02, name: "同次数の乗法因子線束の同型判定" }
+canonical_examples: [整数傾き直線の交点, 乗法因子線束の切断基底, 次数零の線束の同型判定]
+problem_patterns: [HM1-14-A01, HM1-14-A02, HM1-14-A03, HM1-14-A04, HM1-14-B01, HM1-14-B02, HM1-14-B03, HM1-14-B04, HM1-14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
