@@ -147,7 +147,7 @@ chapters:
     title: "同一許容データと鎖のブロック長"
   - id: RHP36
     path: textbook/volumes/dream_thater/代数系/RHP/RHP36
-    status: planned
+    status: completed
     title: "局所CM jetの利得と鋭い証人"
   - id: RHP37
     path: textbook/volumes/dream_thater/代数系/RHP/RHP37
