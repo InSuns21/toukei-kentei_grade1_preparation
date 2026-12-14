@@ -1,7 +1,7 @@
 chapter: PCP8
 scope: dream-theater
 coverage: complete
-prerequisites: [PCP7, RCG3, RFL3]
+prerequisites: [PCP7, RCG3, RFL3, VAR2]
 forward_references: []
 concepts:
   - id: perelman.moving-connection-commutator
@@ -13,7 +13,7 @@ concepts:
     name: L長さの第二変分公式
     kind: theorem
     introduction: formal
-    requires: [perelman.moving-connection-commutator, perelman.l-root-time, geometry.riemann-curvature-symmetries]
+    requires: [calculus-of-variations.second-variation, calculus-of-variations.second-necessary, perelman.moving-connection-commutator, perelman.l-root-time, geometry.riemann-curvature-symmetries]
   - id: perelman.l-jacobi-field
     name: L-Jacobi 場
     kind: definition
@@ -35,7 +35,7 @@ concepts:
     introduction: formal
     requires: []
   - id: perelman.support-endpoint-derivatives
-    name: 支持関数の終点微分
+    name: 上側支持関数の終点微分
     kind: proposition
     introduction: formal
     requires: [perelman.reduced-distance-upper-support, perelman.l-first-variation, perelman.l-geodesic-equation]
