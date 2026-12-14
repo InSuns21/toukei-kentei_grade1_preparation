@@ -7,18 +7,18 @@
 - [PCP8：L長さの第二変分とreduced distance不等式](../PCP8/index.md)
 - [PCP3：Wエントロピー・規格化・単調性の全計算](../PCP3/index.md)
 
-連結な向きを定めた閉 $n$ 次元多様体 $M$（$n\ge2$）上の滑らかな後退 Ricci フロー $g_\tau$ を $0\le\tau<T_*$ で考え、基点を $(p,0)$ とします。$\partial_\tau g=2\operatorname{Ric}$ です。$dV_\tau$ は現在の計量の体積要素、$\Delta$ は Euclid 空間で $\sum_i\partial_i^2$ となる符号の Laplace 作用素です。非コンパクトな場合は第6節で仮定を追加します。
+連結な向きを定めた閉 $n$ 次元多様体 $M$（$n\ge2$）上の滑らかな後退 Ricci フロー $g_\tau$ を $0\le\tau<T_*$ で考え、基点を $(p,0)$ とします。$\partial_\tau g=2\operatorname{Ric}$ です。$R=\operatorname{tr}_{g_\tau}\operatorname{Ric}$ は[スカラー曲率](../../GEO/GEO16/index.md#def-geo16-ricci-scalar)、$dV_\tau$ は現在の計量の[Riemann 体積要素](../../GEO/GEO12/index.md#def-geo12-volume)です。$\nabla$、内積、ノルムはその時刻の計量で取り、[Laplace 作用素](../../GEO/GEO12/index.md#def-geo12-div-laplacian)は $\Delta=\operatorname{div}\nabla$ とします。$\partial_\tau$ は空間点を固定した時間微分、時間だけの関数のプライムは同じ変数についての常微分です。閉多様体とはコンパクトで境界のない多様体です。非コンパクトな場合は第6節で仮定を追加します。
 
 ## 2. 簡約体積
 
-平坦空間の熱核に似た密度を作ります。通常の熱核は質量を保存しますが、曲線最小化で作る密度には同じ規格化を課さず、その質量そのものを幾何の指標にします。この積分量を次のように定めます。
+平坦空間の熱核に似た密度を作ります。通常の熱核は質量を保存しますが、曲線最小化で作る密度には同じ規格化を課さず、その質量そのものを幾何の指標にします。簡約距離 $l(q,\tau)$ が有限で可測なら、その指数 $e^{-l}$ は正の可測関数です。時刻だけで決まる係数を掛けたものを簡約密度と呼び、現在の体積要素に関して積分した量を簡約体積とします。
 
 <a id="def-pcp9-reduced-volume"></a>
 
 <!-- formal-statement-start -->
 > **定義（Perelmanの簡約体積）**
 >
-> $n$ 次元の滑らかな後退 Ricci フロー上で基点 $(p,0)$ からの簡約距離 $l(q,\tau)$ が有限で可測であるとする。$\tau>0$ で
+> $n$ 次元多様体 $M$ 上の滑らかな後退 Ricci フローで基点 $(p,0)$ からの簡約距離 $l(q,\tau)$ が有限で可測であるとする。$\tau>0$ で
 
 $$
 u(q,\tau)=(4\pi\tau)^{-n/2}e^{-l(q,\tau)}
@@ -34,7 +34,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp9-reduced-volume -->
-**定義の確認**：静的な $\mathbb R^n$ は Ricci 曲率零なので後退 Ricci フローを満たします。基点を原点とすると [平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) は $l=|q|^2/(4\tau)$。有限で連続です。体積要素は Lebesgue 測度です。$q=2\sqrt\tau\,z$ と置換すると
+**定義の確認**：静的な $\mathbb R^n$ は Ricci 曲率零なので後退 Ricci フローを満たします。基点を原点とすると [平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) は $l=|q|^2/(4\tau)$。有限で連続です。標準座標では計量行列が $I_n$ なので、[体積要素の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) により $dV=\sqrt{\det I_n}\,dq=dq$ です。時刻 $\tau>0$ を固定して $q=2\sqrt\tau\,z$ と置換すると、この線形写像は可逆で、微分行列は $2\sqrt\tau I_n$ です。従って $dq=(2\sqrt\tau)^n dz$ となり、指数は $-|z|^2$ へ、前因子は $(4\pi\tau)^{-n/2}(2\sqrt\tau)^n=\pi^{-n/2}$ へ変わります。
 
 $$
 \widetilde V(\tau)=\pi^{-n/2}
@@ -63,7 +63,7 @@ $$
 > 連結な向きを定めた閉 $n$ 次元多様体上の滑らかな後退 Ricci フロー $g_\tau$（$0\le\tau<T_*$）と基点 $(p,0)$ に対する簡約体積は、$0<\tau<T_*$ で非増加である。
 <!-- formal-statement-end -->
 
-切断点で $l$ は滑らかとは限りません。そこで積分を先に弱い形で扱います。
+[L切断点](../PCP8/index.md#def-pcp8-l-cut)では、最小曲線が一意でないか終点写像が退化するため、$l$ は滑らかとは限りません。そこで積分を先に弱い形で扱います。
 
 <!-- proof-start -->
 ### 証明
@@ -74,7 +74,14 @@ $$
 (\partial_\tau-\Delta+R)u\le0.
 $$
 
-非負の滑らかな試験関数 $\eta(q,\tau)$ を正の開時間区間にコンパクト台を持つように選びます。時間部分積分で体積要素の微分から $-Ru\eta$ が発生し、作用素の $+Ru\eta$ と相殺します。空間部分積分は境界がないので Laplace 作用素を試験関数に移せます。従って
+非負の滑らかな試験関数 $\eta(q,\tau)$ を正の開時間区間にコンパクト台を持つように選びます。時間部分積分では、$u$ の弱微分を試験関数と体積密度へ移します。[Riemann 体積要素の時間微分](../../RFL/RFL2/index.md#prop-rfl2-volume-variation) に $h=2\operatorname{Ric}$ を入れた式を使うと
+
+$$
+\int\!\!\int_M (\partial_\tau u)\eta\,dV_\tau d\tau
+=-\int\!\!\int_M u(\partial_\tau\eta+R\eta)\,dV_\tau d\tau.
+$$
+
+この $-Ru\eta$ が作用素の $+Ru\eta$ と相殺します。空間部分積分は境界がないので Laplace 作用素を試験関数に移せます。従って
 
 $$
 \int\!\!\int_M u(-\partial_\tau\eta-\Delta\eta)
@@ -105,7 +112,7 @@ $$
 (1-C\tau)g_0\le g_s\le(1+C\tau)g_0,\qquad |R|\le C
 $$
 
-となる定数 $C$ を選べます。任意の曲線の運動項について、重み付き Cauchy–Schwarz から
+となる定数 $C$ を選べます。[L長さの定義](../PCP7/index.md#def-pcp7-l-length) の積分変数を $s$ とし、$\gamma'=d\gamma/ds$ とします。任意の許容曲線について $d_0(p,q)\le\int_0^\tau|\gamma'|_0ds$ です。被積分関数を $s^{1/4}|\gamma'|_0$ と $s^{-1/4}$ の積に分け、重み付き Cauchy–Schwarz を使うと
 
 $$
 d_0(p,q)^2
@@ -113,7 +120,15 @@ d_0(p,q)^2
 \left(\int_0^\tau s^{-1/2}ds\right).
 $$
 
-右端の第二因子は $2\sqrt\tau$ です。逆に $g_0$ の最短測地線を平方根時間で等速に動けばこの下界を達成します。曲率項の絶対値は $2C\tau^{3/2}/3$ 以下なので、費用の最小値を $2\sqrt\tau$ で割って
+右端の第二因子は $2\sqrt\tau$ です。逆に $g_0$ の最短測地線を単位区間で一定速度 $d_0(p,q)$ となるよう $\alpha$ として取り、$\gamma(s)=\alpha(\sqrt{s/\tau})$ と置きます。連鎖律により $|\gamma'(s)|_0=d_0(p,q)/(2\sqrt{\tau s})$ なので
+
+$$
+\int_0^\tau\sqrt{s}\,|\gamma'|_0^2ds
+=\frac{d_0(p,q)^2}{4\tau}\,2\sqrt\tau
+=\frac{d_0(p,q)^2}{2\sqrt\tau}.
+$$
+
+これで運動項の下界を達成します。曲率項の絶対値は $2C\tau^{3/2}/3$ 以下なので、費用の最小値を $2\sqrt\tau$ で割って
 
 $$
 (1-C\tau)\frac{d_0^2}{4\tau}-\frac{C\tau}{3}
@@ -121,13 +136,13 @@ $$
 (1+C\tau)\frac{d_0^2}{4\tau}+\frac{C\tau}{3}.
 $$
 
-基点の正規座標 $x$ の小球で $d_0=|x|$ とし、$x=2\sqrt\tau\,z$ を代入します。体積密度は $(x,\tau)=(0,0)$ で1、近傍で一様有界です。上の評価により被積分関数は定数倍の $e^{-|z|^2/2}$ で抑えられ、各固定 $z$ で $\pi^{-n/2}e^{-|z|^2}$ に収束します。球外では $d_0\ge\epsilon>0$ なので積分は定数倍の $\tau^{-n/2}e^{-\epsilon^2/(8\tau)}$ 以下となり零に収束します。Gaussian 積分と優収束から極限は1です。従って閉フローでは $0<\widetilde V(\tau)\le1$ です。
+基点の[正規座標における距離](../../GEO/GEO14/index.md#cor-geo14-normal-distance)を使い、十分小さい座標球で $d_0=|x|$ とし、$x=2\sqrt\tau\,z$ を代入します。体積密度は $(x,\tau)=(0,0)$ で1、近傍で一様有界です。上の評価により被積分関数は定数倍の $e^{-|z|^2/2}$ で抑えられ、各固定 $z$ で $\pi^{-n/2}e^{-|z|^2}$ に収束します。球外では $d_0\ge\epsilon>0$ なので積分は定数倍の $\tau^{-n/2}e^{-\epsilon^2/(8\tau)}$ 以下となり零に収束します。Gaussian 積分と優収束から極限は1です。従って閉フローでは $0<\widetilde V(\tau)\le1$ です。
 
 ## 4. 初速度から見た密度と Jacobian
 
-[平方根時間による L長さの表示](../PCP7/index.md#prop-pcp7-root-time) で $s=\sqrt\tau$ とし、$c'(0)=v\in T_pM$ を初速度とします。終点写像を $F_\tau(v)=c(\sqrt\tau)$ と書きます。終点写像が局所微分同相で最小曲線が一意な開領域では、$J(v,\tau)$ を $g_0(p)$ の接空間体積に対する $F_\tau^*dV_\tau$ の密度とします。すなわち正の Jacobian です。
+[平方根時間による L長さの表示](../PCP7/index.md#prop-pcp7-root-time) で $s=\sqrt\tau$、$c(s)=\gamma(s^2)$ とし、$c'(0)=dc/ds|_{s=0}=v\in T_pM$ を初速度とします。$X=d\gamma/d\tau=c'(\sqrt\tau)/(2\sqrt\tau)$ は元の後退時間の速度です。終点写像を $F_\tau(v)=c(\sqrt\tau)$ と書きます。終点写像が局所微分同相で最小曲線が一意な開領域では、$J(v,\tau)$ を $g_0(p)$ の接空間体積に対する $F_\tau^*dV_\tau$ の密度とします。すなわち正の Jacobian です。
 
-平坦空間なら $F_\tau(v)=p+\sqrt\tau\,v$、$J=\tau^{n/2}$、$l=|v|^2/4$ です。引き戻した密度は時間に依存しない $(4\pi)^{-n/2}e^{-|v|^2/4}$ になります。
+平坦空間なら $F_\tau(v)=p+\sqrt\tau\,v$ です。標準正規直交基底で $dF_\tau=\sqrt\tau I_n$ なので、体積倍率は $J=|\det dF_\tau|=\tau^{n/2}$ です。[平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) に $q=F_\tau(v)$ を代入すると $l=|v|^2/4$ です。引き戻した密度は時間に依存しない $(4\pi)^{-n/2}e^{-|v|^2/4}$ になります。
 
 一般の滑らかな最小領域で終点速度は [最小 L長さの終点微分](../PCP7/index.md#prop-pcp7-endpoint) により $X=\nabla l$ です。局所写像 $F_\tau$ の時間微分は $X\circ F_\tau$ なので、体積の引き戻しを微分すると
 
@@ -136,9 +151,38 @@ $$
 =R+\operatorname{div}X=R+\Delta l.
 $$
 
-具体的には座標で $J=\sqrt{\det g_\tau(F_\tau)}|\det dF_\tau|$（接空間の固定体積係数で割る）と書きます。第一因子の対数微分は $R+X(\log\sqrt{\det g_\tau})$。第二因子は $\partial_\tau dF_\tau=(dX)dF_\tau$ より $\partial_i X^i$ です。和は上式になります。
+この式を座標でも確認します。接空間には $g_0(p)$ の正規直交基底を選び、終点近傍には固定座標 $x^i$ を取ります。$D=(\partial F_\tau^i/\partial v^j)_{ij}$ は初速度の微小変化を終点の微小変化に移す行列です。[体積要素の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate)と変数変換により
 
-$\rho=(4\pi\tau)^{-n/2}e^{-l(F_\tau,\tau)}J$ とすると
+$$
+J(v,\tau)=m(F_\tau(v),\tau)|\det D|,
+\qquad m(x,\tau)=\sqrt{\det(g_{ij}(x,\tau))}.
+$$
+
+局所微分同相の仮定から $\det D\ne0$ なので対数微分が可能です。$v$ を固定した合成関数の微分は
+
+$$
+\frac{d}{d\tau}\log m(F_\tau(v),\tau)
+=R(F_\tau(v),\tau)+X^i\partial_i\log m.
+$$
+
+ここで空間添字の反復は和を表し、$\partial_i=\partial/\partial x^i$ です。$\partial_\tau F_\tau^i=X^i(F_\tau,\tau)$ を $v^j$ で微分すれば $\partial_\tau D=(d_x X)D$ です。[体積要素の時間微分の証明](../../RFL/RFL2/index.md#prop-rfl2-volume-variation)で用いた行列式の対数微分と跡の巡回性から
+
+$$
+\frac{d}{d\tau}\log|\det D|
+=\operatorname{tr}(D^{-1}(d_xX)D)
+=\sum_i\partial_iX^i.
+$$
+
+二つを足すと、[発散の座標表示](../../GEO/GEO12/index.md#prop-geo12-div-laplacian-coordinate)の $m^{-1}\partial_i(mX^i)$ が現れ、$R+\operatorname{div}X$ となります。
+
+$\rho(v,\tau)=(4\pi\tau)^{-n/2}e^{-l(F_\tau(v),\tau)}J(v,\tau)$ とします。以下は $v$ 固定の微分であり、$l$ の偏微分は終点を固定した時間微分です。連鎖律により
+
+$$
+\frac{d}{d\tau}l(F_\tau(v),\tau)
+=\partial_\tau l+\langle\nabla l,X\rangle
+$$
+
+となるので
 
 $$
 \begin{aligned}
@@ -161,7 +205,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（簡約体積の等号剛性）**
 >
-> 簡約体積の単調性定理と同じ閉後退 Ricci フローで $0<a<b<T_*$ とする。$\widetilde V(a)=\widetilde V(b)$ なら $M\times(a,b)$ 上で $l$ は滑らかとなり、
+> 連結な向きを定めた閉 $n$ 次元多様体（$n\ge2$）上の滑らかな後退 Ricci フロー $g_\tau$（$0\le\tau<T_*$）と基点 $(p,0)$ に対し、$0<a<b<T_*$ とする。$\widetilde V(a)=\widetilde V(b)$ なら $M\times(a,b)$ 上で $l$ は滑らかとなり、
 
 $$
 \operatorname{Ric}+\nabla^2l=\frac{1}{2\tau}g_\tau
@@ -175,18 +219,26 @@ $$
 <!-- proof-start -->
 ### 証明
 
-第3節の弱い不等式の左辺を線形汎関数 $D(\eta)$ と書きます。単調性より質量は $(a,b)$ 上で一定です。任意の非負の試験関数 $\eta$ に対し、その時間台を含む区間上で十分大きい非負の滑らかな時間だけに依存する試験関数 $h$ を選んで $0\le\eta\le h$ とできます。$D(h)=0$ であり
+[簡約体積の単調性](#thm-pcp9-monotonicity) の証明で使った弱い不等式の左辺を線形汎関数 $D(\eta)$ と書きます。単調性より質量は $(a,b)$ 上で一定です。任意の非負の試験関数 $\eta$ に対し、その時間台を含む区間上で十分大きい非負の滑らかな時間だけに依存する試験関数 $h$ を選んで $0\le\eta\le h$ とできます。$D(h)=0$ であり
 
 $$
 0=D(h)=D(\eta)+D(h-\eta),\qquad
 D(\eta),D(h-\eta)\le0.
 $$
 
-従って $D(\eta)=0$。符号付き試験関数も二つの非負関数の差で書けるので $u$ は弱い意味で共役熱方程式を満たします。
+従って $D(\eta)=0$。任意の符号付き試験関数 $\zeta$ に対しても、時間台の上で $h\ge|\zeta|$ となる滑らかな非負の時間試験関数を選べば $\zeta=(h+\zeta)-h$ と書けるので $u$ は弱い意味で共役熱方程式を満たします。
 
 ここで線形一様放物型方程式の内部正則性を用います（外部入力：Ye, *On the l-function and the reduced volume of Perelman I*, Theorem 4.9 の証明で使う弱解から滑らかな解への正則性）。局所座標のコンパクトな部分円柱では主係数 $g^{ij}$ は滑らかで一様正定値、下位係数も滑らか、$u$ は局所 Lipschitz なので局所弱解のエネルギー空間に属します。従って円柱内部で $u$ は滑らかです。正値性により $l=-\log u-\frac n2\log(4\pi\tau)$ も滑らかです。
 
-[簡約距離の微分不等式](../PCP8/index.md#thm-pcp8-reduced-inequality) の直後で導いた時間微分の恒等式と、共役熱方程式を $u$ で割った式はそれぞれ
+[簡約距離の微分不等式](../PCP8/index.md#thm-pcp8-reduced-inequality) の直後で導いた時間微分の恒等式を使います。また、$u>0$ なので簡約密度の対数表示を微分すると
+
+$$
+\frac{\partial_\tau u}{u}=-\frac n{2\tau}-\partial_\tau l,
+\qquad
+\frac{\Delta u}{u}=-\Delta l+|\nabla l|^2.
+$$
+
+後者は $\nabla u=-u\nabla l$ の発散を取った式です。従って時間微分の恒等式と共役熱方程式を $u$ で割った式はそれぞれ
 
 $$
 2\partial_\tau l+|\nabla l|^2-R+l/\tau=0,
@@ -208,7 +260,7 @@ $$
 B=\partial_\tau-\Delta+2\langle\nabla l,\nabla\,\cdot\,\rangle
 $$
 
-と置きます。[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) に $t=-\tau$、$f=l$ を代入します。同命題は密度の総量1を仮定していないため適用できます。左辺 $(-\partial_\tau-\Delta)P$ と右辺 $-2\Delta P+2\langle\nabla l,\nabla P\rangle+2|A|^2$ を移項すると
+と置きます。[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) に $t=-\tau$（同命題の基準時刻 $T=0$）、$f(x,t)=l(x,-t)$ を代入します。閉多様体、$n\ge2$、正の滑らかな共役熱解という仮定を満たし、同命題は密度の総量1を仮定していないため適用できます。空間点を固定して $\partial_t=-\partial_\tau$、計量の発展は $\partial_tg=-2\operatorname{Ric}$ となります。左辺 $(-\partial_\tau-\Delta)P$ と右辺 $-2\Delta P+2\langle\nabla l,\nabla P\rangle+2|A|^2$ を移項すると
 
 $$
 BP=-2|A|^2.
@@ -233,7 +285,7 @@ $$
 \partial_\tau g_\tau=\frac1\tau g_\tau-2\nabla^2l.
 $$
 
-$\mathcal L_{\nabla l}g_\tau=2\nabla^2l$ なので、$\nabla l$ に沿う時間依存の微分同相 $\phi_\tau$（基準時刻 $a_0\in(a,b)$ で恒等写像）を取ると
+[計量の Lie 微分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) を勾配に適用すると $\mathcal L_{\nabla l}g_\tau=2\nabla^2l$ です。$\phi_\tau$ を、基準時刻 $a_0\in(a,b)$ で恒等写像となる時間依存ベクトル場 $\nabla l$ の流れ、すなわち $\partial_\tau\phi_\tau(x)=\nabla l(\phi_\tau(x),\tau)$ の解とします。[時間依存引き戻しの微分公式](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) を適用すると
 
 $$
 \partial_\tau(\phi_\tau^*g_\tau)
@@ -257,9 +309,9 @@ $$
 
 全質量がコンパクト時間区間で有界なので左辺は優収束で全質量の分布微分へ収束します。右辺の絶対値が零へ収束すれば、閉多様体と同じ単調性を得ます。例えば $\sup_{[a,b]\times M}|\Delta_\tau\chi_j|\to0$ なら右辺は $\sup|\Delta_\tau\chi_j|\int h\widetilde V\,d\tau$ 以下です。
 
-等号の場合も、任意の固定した非負試験関数を $h\chi_j$ で上から抑えられるよう、$\chi_j$ が任意の固定コンパクト集合上でやがて1となるものを取れば、第5節の分布の消滅を極限で再現できます。以後の正則性と平方の計算は局所的です。ただし非コンパクトな場合の自己相似写像を全空間に延長するには、そのベクトル場の流れの完備性も確認する必要があります。
+等号の場合も、任意の固定した非負試験関数を $h\chi_j$ で上から抑えられるよう、$\chi_j$ が任意の固定コンパクト集合上でやがて1となるものを取れば、第5節の分布の消滅を極限で再現できます。以後の正則性と平方の計算は局所的です。具体的には [Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) の証明は点ごとの計量・曲率・関数の微分のみで、空間積分や閉性を使いません。その局所計算を非コンパクトな場合にも適用します。ただし非コンパクトな場合の自己相似写像を全空間に延長するには、そのベクトル場の流れの完備性も確認する必要があります。
 
-**完備フローに適用する際の外部入力。** Rugang Ye, [On the l-function and the reduced volume of Perelman I](https://arxiv.org/abs/math/0609320), Theorems 2.20, 3.3, 4.9 を参照します。滑らかな完備後退フローで各 $[0,\tau]$ 上の断面曲率が一様有界、または曲率作用素が非負という仮定の下で、簡約距離の弱い不等式、積分に使える減衰条件と簡約体積の有限性・単調性、二時刻で等号の場合の滑らかさと勾配縮小ソリトン方程式を与えます。ここでは閉の場合の計算と、非コンパクトで境界項を消すための十分条件を導出しました。曲率仮定からの大域的減衰評価は同文献の入力とし、任意の完備フローに無条件で積分公式を適用しません。
+**完備フローに適用する際の外部入力。** Rugang Ye, [On the l-function and the reduced volume of Perelman I](https://arxiv.org/abs/math/0609320), Theorems 2.20, 3.3, 4.3, 4.5, 4.9 を参照します。滑らかな完備後退フローで各 $[0,\tau]$ 上の断面曲率が一様有界、または曲率作用素が非負という仮定の下で、簡約距離の弱い不等式、積分に使える減衰条件と簡約体積の有限性・単調性、二時刻で等号の場合の滑らかさと勾配縮小ソリトン方程式を与えます。ここでは閉の場合の計算と、非コンパクトで境界項を消すための十分条件を導出しました。曲率仮定からの大域的減衰評価は同文献の入力とし、任意の完備フローに無条件で積分公式を適用しません。
 
 ## 7. 演習
 
@@ -279,7 +331,7 @@ $$
 \int_0^\infty r e^{-r^2/(4\tau)}dr.
 $$
 
-$z=r^2/(4\tau)$ と置くと $r\,dr=2\tau dz$ です。従って $\widetilde V=\int_0^\infty e^{-z}dz=1$ となります。
+$\tau>0$ を固定して $z=r^2/(4\tau)$ と置くと、$r>0$ で $dz/dr=r/(2\tau)$ です。従って置換積分の測度因子は $r\,dr=2\tau dz$ です（原点は広義積分の端点として扱います）。従って $\widetilde V=\int_0^\infty e^{-z}dz=1$ となります。
 <!-- solution-end -->
 
 <a id="ex-pcp9-a02"></a>
@@ -291,7 +343,7 @@ $z=r^2/(4\tau)$ と置くと $r\,dr=2\tau dz$ です。従って $\widetilde V=\
 $g_\tau=(c+2\tau)g_{\rm unit}$ の二次元球面で $c>0$ とする。体積要素の時間微分が $R\,dV_\tau$ となることを確かめよ。
 
 <!-- solution-start -->
-二次元では計量を $b=c+2\tau$ 倍すると行列式は $b^2$ 倍、体積密度は $b$ 倍です。従って $dV_\tau=b\,dV_{\rm unit}$、$\partial_\tau dV_\tau=2dV_{\rm unit}$。単位球のスカラー曲率は2で、尺度変更により $R=2/b$。よって $R\,dV_\tau=(2/b)b\,dV_{\rm unit}$ となり一致します。
+二次元では計量を $b=c+2\tau$ 倍すると行列式は $b^2$ 倍、体積密度は $b$ 倍です。従って $dV_\tau=b\,dV_{\rm unit}$、$\partial_\tau dV_\tau=2dV_{\rm unit}$。[定断面曲率の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) より単位球のスカラー曲率は2です。空間的に一定の倍率 $b$ で Ricci テンソルは不変、逆計量は $b^{-1}$ 倍になるので $R=2/b$ です。よって $R\,dV_\tau=(2/b)b\,dV_{\rm unit}$ となり一致します。
 <!-- solution-end -->
 
 <a id="ex-pcp9-a03"></a>
@@ -334,7 +386,7 @@ $$
 辺の長さ $2L$ の平坦 $n$ 次元トーラスで基点を原点とする。基本領域 $[-L,L]^n$ を使って簡約体積が厳密に減少することを示せ。
 
 <!-- solution-start -->
-この領域で最短距離は $|x|$ であり、平坦な運動項の最小化により $l=|x|^2/(4\tau)$。境界の重複は零測度です。積分を各座標へ分離し $z=x_i/(2\sqrt\tau)$ と置くと
+$L>0$ とします。この領域で各座標の絶対値が $L$ 以下なので、任意の格子ベクトル $2Lk$（$k\in\mathbb Z^n$）に対し $|x+2Lk|^2\ge |x|^2$ です。トーラス上の曲線を原点から Euclid 空間に持ち上げると終点は $x+2Lk$ となり、各持ち上げの費用は [平坦 Euclid 空間の簡約距離](../PCP7/index.md#prop-pcp7-flat-distance) で最小化できます。従って $l=|x|^2/(4\tau)$ です。境界の重複は零測度です。積分を各座標へ分離し $z=x_i/(2\sqrt\tau)$ と置くと
 
 $$
 \widetilde V(\tau)=
@@ -361,7 +413,7 @@ $$
 $\widehat g_\sigma=\lambda g_{\sigma/\lambda}$、$\lambda>0$ とする。基点を同じとした簡約距離と簡約体積の変換を求めよ。
 
 <!-- solution-start -->
-$\sigma=\lambda\tau$、$\widehat\gamma(s)=\gamma(s/\lambda)$ と置きます。曲線速度は $\lambda^{-1}\gamma'$、計量は $\lambda$ 倍なので速度二乗は $\lambda^{-1}|\gamma'|^2$。スカラー曲率も $\lambda^{-1}R$ です。積分変数を $s=\lambda r$ と換えると
+$\sigma=\lambda\tau$、$\widehat\gamma(s)=\gamma(s/\lambda)$ と置きます。ここで $\gamma'=d\gamma/dr$、$r=s/\lambda$ です。連鎖律で $d\widehat\gamma/ds=\lambda^{-1}\gamma'(r)$、計量は $\lambda$ 倍なので速度二乗は $\lambda^{-1}|\gamma'|^2$ です。スカラー曲率も $\lambda^{-1}R$ です。[L長さの定義](../PCP7/index.md#def-pcp7-l-length) に代入し、正の倍率 $\lambda$ で積分変数を $s=\lambda r$ と換えると
 
 $$
 \widehat{\mathcal L}(\widehat\gamma)
@@ -417,7 +469,7 @@ $$
 =(f-n)/\tau.
 $$
 
-$f$ は時間とともに変化するので、この量は開時間区間全体では零になりません。質量保存だけでは等号剛性の仮定を満たさないことが分かります。
+$\partial_\tau f=-n/(2\tau)<0$ なので $f$ は時間とともに変化し、この量は開時間区間全体では零になりません。質量保存だけでは等号剛性の仮定を満たさないことが分かります。
 <!-- solution-end -->
 
 <a id="ex-pcp9-c01"></a>
@@ -455,7 +507,7 @@ $$
 \partial_\tau g=2\operatorname{Ric}=g/\tau-2\nabla^2l.
 $$
 
-$\nabla l$ の時間依存流れを $\phi_\tau$ とし、$\phi_{a_0}=\mathrm{id}$ とします。Lie 微分が $2\nabla^2l$ なので
+$\nabla l$ の時間依存流れを $\phi_\tau$ とし、$\phi_{a_0}=\mathrm{id}$ とします。[計量の Lie 微分](../../RFL/RFL4/index.md#prop-rfl4-metric-lie-variation) が $2\nabla^2l$ となることと、[時間依存引き戻しの微分公式](../../RFL/RFL4/index.md#rfl4-time-dependent-pullback) を使うと
 
 $$
 \partial_\tau(\tau^{-1}\phi_\tau^*g_\tau)
