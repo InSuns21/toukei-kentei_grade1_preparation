@@ -1,0 +1,27 @@
+id: MCR37
+title: "コミットメント"
+volume: foundations
+status: supplementary
+prerequisites: [MCR4, MCR23]
+official_scope: []
+learning_objectives:
+  - コミットメントの構文と正当性を説明できる
+  - 完全・統計的・計算量的な秘匿性と束縛性を区別できる
+  - Pedersen方式の完全秘匿性と離散対数への束縛性帰着を証明できる
+  - 設定の信頼条件と乱数再利用の問題を説明できる
+  - 加法準同型性と整数の範囲制約を区別できる
+definitions:
+  - { id: MCR37-DEF-01, name: "コミットメント方式" }
+  - { id: MCR37-DEF-02, name: "コミットメントの秘匿性" }
+  - { id: MCR37-DEF-03, name: "コミットメントの束縛性" }
+  - { id: MCR37-DEF-04, name: "Pedersenコミットメント" }
+theorems:
+  - { id: MCR37-THM-01, name: "Pedersenコミットメントの完全秘匿性" }
+  - { id: MCR37-THM-02, name: "Pedersenコミットメントの計算量的束縛性" }
+  - { id: MCR37-THM-03, name: "Pedersenコミットメントの加法準同型性" }
+canonical_examples: [平文の送信と一様マスク, 位数11のPedersen方式, 二重開示, 乱数再利用]
+problem_patterns: [MCR37-A01, MCR37-A02, MCR37-A03, MCR37-A04, MCR37-B01, MCR37-B02, MCR37-B03, MCR37-B04, MCR37-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
