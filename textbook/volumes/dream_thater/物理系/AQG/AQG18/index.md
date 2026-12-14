@@ -4,9 +4,9 @@
 
 ## 1. 有限の切片とその角
 
-四次元の向き付き時空の滑らかなPalatini真空解を考えます。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ とします。四脚 $e$ は非退化で向きに適合し、$\omega$ は内部計量保存接続です。以下では一つの滑らかな内部表示が使える領域に限定します。
+四次元の向き付き時空の滑らかなPalatini真空解を考えます。内部計量は $\eta=\operatorname{diag}(-1,1,1,1)$、$\epsilon_{0123}=1$、$\kappa=8\pi G_N>0$ とします。四脚 $e$ は[非退化四脚場](../AQG4/index.md#def-aqg4-tetrad)で向きに適合し、$\omega$ は[内部計量保存のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)です。内部添字 $a,b,c,d$ は $0,1,2,3$ を走り、繰り返し現れる添字は総和します。$\epsilon$ は完全交代記号です。$\delta$ は時空点を固定して滑らかな場の族を変分する操作、$d$ は時空点に関する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)です。以下では一つの滑らかな内部表示が使える領域に限定します。
 
-固定した向き付きコンパクトな三次元切片 $\Sigma$ の境界を $C=\partial\Sigma$ とします。$C$ は二次元なので時空での余次元（時空の次元から部分多様体の次元を引いた数）は2です。このような切片の端を角と呼びます。例えば $\Sigma=[0,1]\times T^2$ なら $C=C_1-C_0$ です。ここで $T^2=\mathbb R^2/\mathbb Z^2$ は二次元トーラス、負号は向きの反転を表します。境界の向きは[境界向きの定義](../../../幾何系/GEO/GEO8/index.md#def-geo8-boundary-orientation)に従います。切片と角への形式の制限は引き戻しで行います。
+固定した向き付きコンパクトな三次元切片 $\Sigma$ の境界を $C=\partial\Sigma$ とします。$C$ は二次元なので時空での余次元（時空の次元から部分多様体の次元を引いた数）は2です。このような切片の端を角と呼びます。例えば $\Sigma=[0,1]\times T^2$ なら $C=C_1-C_0$ です。ここで $T^2=\mathbb R^2/\mathbb Z^2$ は二次元トーラス、負号は向きの反転を表します。境界の向きは[境界向きの定義](../../../幾何系/GEO/GEO8/index.md#def-geo8-boundary-orientation)に従います。切片と角への形式の制限は[引き戻し](../../../幾何系/GEO/GEO7/index.md#def-geo7-pullback-form)で行います。角公式自体は角の計量の符号を問いませんが、法線ブーストの面積公式では空間的な角を扱います。
 
 [AQG16のPalatiniのシンプレクティック流の成分公式](../AQG16/index.md#prop-aqg16-palatini-current)を、四脚から作る反対称な内部添字付き2形式 $P$ で書き直します。
 
@@ -20,18 +20,27 @@ $$
 -\delta_2P_{cd}\wedge\delta_1\omega^{cd}.
 $$
 
-切片上の交代双線形形式は $\Omega_\Sigma(\delta_1,\delta_2)=\int_\Sigma\mathcal J_P(\delta_1,\delta_2)$ です。摂動は線形化方程式と、選んだ境界条件を満たすものに限定します。すべての許容摂動との組が零になる摂動をこの形式の零方向といいます。変換が場の表示を変えるだけという性質と、切片積分の零方向という性質は、角があると別の条件になります。
+[切片積分の定義](../AQG16/index.md#def-aqg16-null-symplectic-flux)に従い、切片上の交代双線形形式は $\Omega_\Sigma(\delta_1,\delta_2)=\int_\Sigma\mathcal J_P(\delta_1,\delta_2)$ です。摂動は線形化方程式と、選んだ境界条件を満たすものに限定します。すべての許容摂動との組が零になる摂動をこの形式の零方向といいます。変換が場の表示を変えるだけという性質と、切片積分の零方向という性質は、角があると別の条件になります。
 
 ## 2. 内部Lorentz変換の流を角へ移す
 
-混合添字の行列 $\lambda$ は滑らかで $\lambda^{\mathsf T}\eta+\eta\lambda=0$ を満たすとします。これは[AQG4の無限小Lorentz変換](../AQG4/index.md#prop-aqg4-infinitesimal)の条件です。ここでは符号を前講の法線ブーストに合わせ、四脚を $L_h e$、$L_h=\exp(-h\lambda)$ と変換します。$\lambda$ は場によらず固定します。[スピン接続の変換則](../AQG5/index.md#def-aqg5-spin-connection)を $h=0$ で微分すると
+混合添字の行列 $\lambda$ は滑らかで $\lambda^{\mathsf T}\eta+\eta\lambda=0$ を満たすとします。これは[AQG4の無限小Lorentz変換](../AQG4/index.md#prop-aqg4-infinitesimal)の条件です。ここでは符号を前講の法線ブーストに合わせ、四脚を $L_h e$、$L_h=\exp(-h\lambda)$ と変換します。$\lambda$ は場によらず固定します。二つの上付き添字の表示は $\lambda^{ab}=\lambda^a{}_c\eta^{cb}$ とし、$\omega$ にも同じ規則を使います。Lorentz条件から $\lambda^{ab}=-\lambda^{ba}$ ですが、混合添字の行列自体は通常の反対称行列とは限りません。
+
+変換パラメータ $h$ は時空座標とは独立な実変数で、$\delta_\lambda$ は $h=0$ での微分です。[局所ゲージポテンシャルの変換則](../../../幾何系/GBG/GBG8/index.md#thm-gbg8-local-transform)に変換行列 $L_h^{-1}$ を入れると $\omega_h=L_h\omega L_h^{-1}-(dL_h)L_h^{-1}$ です。$L_0=I$、$\partial_hL_h|_0=-\lambda$、$\partial_hL_h^{-1}|_0=\lambda$ なので
+
+$$
+\left.\partial_h\omega_h\right|_0
+=-\lambda\omega+\omega\lambda+d\lambda.
+$$
+
+ここで $d$ は $h$ でなく時空座標に作用します。従って
 
 $$
 \delta_\lambda e=-\lambda e,\qquad
 \delta_\lambda\omega=d\lambda+[\omega,\lambda]=D\lambda.
 $$
 
-括弧は行列の交換子です。共変外微分 $D$ は内部添字に接続を作用させる外微分で、0形式の $\lambda$ では上式になります。2形式 $P$ には下付き添字ごとに逆行列に対応する接続が作用します。具体的には $(DP)_{cd}=dP_{cd}-\omega^a{}_c\wedge P_{ad}-\omega^a{}_d\wedge P_{ca}$ です。
+括弧は行列の交換子 $[\omega,\lambda]=\omega\lambda-\lambda\omega$ です。共変外微分 $D$ は内部添字に接続を作用させる外微分で、0形式の $\lambda$ では上式になります。2形式 $P$ には下付き添字ごとに逆行列に対応する接続が作用します。具体的には $(DP)_{cd}=dP_{cd}-\omega^a{}_c\wedge P_{ad}-\omega^a{}_d\wedge P_{ca}$ です。
 
 縮約を $\langle P,\lambda\rangle=P_{cd}\lambda^{cd}$ と書き、全内部添字を総和します。$P$ と接続変分の縮約では外積も含めます。Lorentz変換で上下の内部添字の変換が打ち消し合うため、この縮約は不変です。ここで知りたいのは、$\delta_\lambda$ を第2引数に入れた流です。
 
@@ -73,7 +82,20 @@ $$
 +\langle P,[\lambda,B]\rangle=0.
 $$
 
-これは $P_{cd}$ に下付き添字の変換を二つ、$B^{cd}$ に上付き添字の変換を二つ作用させ、対応する添字を付け替えると相殺する関係です。$\lambda$ は0形式で、$P$ は2形式なので、$B$ を1形式に替えても積の順序による負号は加わりません。
+例えば $B$ が0形式の場合、上付き添字への作用は $[\lambda,B]^{cd}=\lambda^c{}_a B^{ad}+\lambda^d{}_a B^{ca}$ です。下付き添字への作用と縮約すると
+
+$$
+\begin{aligned}
+\langle\lambda\cdot P,B\rangle
+&=-\lambda^a{}_c P_{ad} B^{cd}
+  -\lambda^a{}_d P_{ca} B^{cd},\\
+\langle P,[\lambda,B]\rangle
+&=P_{cd}\lambda^c{}_a B^{ad}
+  +P_{cd}\lambda^d{}_a B^{ca}.
+\end{aligned}
+$$
+
+第2式の各項で総和添字 $a,c$ または $a,d$ を交換すると第1式の対応項と相殺します。$\lambda$ は0形式で、$P$ は2形式なので、$B$ を1形式に替えても積の順序による負号は加わりません。
 
 四脚の変換は $-\lambda$ の作用なので $\delta_\lambda P=-\lambda\cdot P$ です。従って
 
@@ -113,7 +135,7 @@ $$
 
 角公式は、変換を一つ選んで各摂動に実数を割り当てます。この割り当てがある実数値関数 $Q$ の微分なら、$Q$ を変換に対応する電荷と解釈できます。すべての割り当てが微分になるわけではないので、まず意味をはっきりさせます。
 
-解の滑らかな有限パラメータ族を取り、その開いたパラメータ領域を $V\subset\mathbb R^m$ とします。$\delta$ はこの族の接ベクトルです。変換 $\delta_\lambda$ は周囲の許容解空間の摂動として存在すればよく、族の接ベクトルそのものである必要はありません。各点で $\delta$ に線形な量 $\alpha_\lambda(\delta)=\Omega_\Sigma(\delta,\delta_\lambda)$ を族の上の1形式とみなします。
+解の滑らかな有限パラメータ族を取り、その開いたパラメータ領域を $V\subset\mathbb R^m$ とします。$\delta$ はこの族の接ベクトルです。変換 $\delta_\lambda$ は周囲の許容解空間の摂動として存在すればよく、族の接ベクトルそのものである必要はありません。各点で $\delta$ に線形な量 $\alpha_\lambda(\delta)=\Omega_\Sigma(\delta,\delta_\lambda)$ を族の上の[1形式](../../../幾何系/GEO/GEO7/index.md#def-geo7-differential-form)とみなします。パラメータを $p^1,\ldots,p^m$ とすれば、$\delta=\sum_i u^i\partial_{p^i}$ に対して $\alpha_\lambda(\delta)=\sum_i\alpha_i u^i$ と書けます。$d_VQ$ は $d_VQ(\delta)=\sum_i(\partial_{p^i}Q)u^i$ を与える微分です。すべての $\delta$ について一致することを積分可能性の条件にします。
 
 <a id="def-aqg18-surface-charge-integrability"></a>
 
@@ -133,19 +155,39 @@ $$
 
 **定義の確認**：解族、許容変換、角での1形式、原始関数を順に確かめます。
 
-$\Lambda=0$ とし、時空を局所的に $(t,x,y,z)$ で表し、$y,z$ は周期1とします。$A>0$ として
+宇宙定数 $\Lambda=0$ とし、時空を局所的に $(t,x,y,z)$ で表し、$y,z$ は周期1とします。$A>0$ として
 
 $$
 e=(dt,dx,A\,dy,dz),\qquad\omega=0
 $$
 
-を取ります。[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)に対し、四脚の行列式は $A>0$、各四脚の外微分も接続の曲率も零なので真空解です。$V=(0,\infty)$ が解族のパラメータ領域です。
+を取ります。[非退化四脚場の定義](../AQG4/index.md#def-aqg4-tetrad)に従い、座標基底 $(\partial_t,\partial_x,\partial_y,\partial_z)$ から内部成分へ移す行列は
 
-$\Sigma$ を $t=x=s$、$0\le s\le1$ の光的切片、向きを $ds\wedge dy\wedge dz$ とします。誘導計量は $A^2dy^2+dz^2$ で光線方向が核に入り、$C_1,C_0$ の面積はともに $A$ です。
+$$
+E=(e^a(\partial_\mu))=\operatorname{diag}(1,1,A,1).
+$$
 
-法線の混合添字の行列 $K$ を $K^0{}_1=K^1{}_0=1$、他の成分を零とします。$K^{\mathsf T}\eta+\eta K=0$ です。$\lambda=sK$ を切片の近傍に滑らかに延長して使います。[光的法線の規格化と法線接続](../AQG17/index.md#prop-aqg17-boost-connection)の変換は計量を保存します。境界で内部四脚の表示を自由に変えられると仮定し、面積変化も許します。
+$\det E=A>0$ なので線形同型かつ向き適合です。各時空点で $\omega=0$ は内部計量保存条件を満たします。$A$ は時空方向に一定なので $de^a=0$、$\omega=0$ から[捩率](../AQG5/index.md#def-aqg5-torsion-form) $T^a=de^a+\omega^a{}_b\wedge e^b=0$、曲率も零です。[Palatiniの真空停留条件](../AQG6/index.md#thm-aqg6-vacuum-equivalence)を満たします。$V=(0,\infty)$ が解族のパラメータ領域です。
 
-$P_{01}=A\,dy\wedge dz/(2\kappa)$、$\lambda^{01}=s$、10成分も同じ寄与を持つので、[角公式](#prop-aqg18-lorentz-corner-current)から
+$\Sigma$ を $t=x=s$、$0\le s\le1$ の光的切片、向きを $ds\wedge dy\wedge dz$ とします。[四脚場による計量復元](../AQG4/index.md#prop-aqg4-metric)から $g=-dt^2+dx^2+A^2dy^2+dz^2$ です。切片上では $dt=dx=ds$ なので誘導計量は $A^2dy^2+dz^2$ となり、$\partial_s$ が核に入ります。角では $e^2\wedge e^3=A\,dy\wedge dz$ が面積形式であり、周期1の各方向を積分すると $C_1,C_0$ の面積はともに $A$ です。
+
+法線の混合添字の行列 $K$ を $K^0{}_1=K^1{}_0=1$、他の成分を零とします。時間・第1空間の2次元ブロックで
+
+$$
+\eta K=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad K^{\mathsf T}\eta=(\eta K)^{\mathsf T}.
+$$
+
+和は零で、他のブロックも零です。[無限小Lorentz変換の条件](../AQG4/index.md#prop-aqg4-infinitesimal)を満たします。$\lambda=sK$ を切片の近傍に滑らかに延長して使います。[光的法線の規格化と法線接続](../AQG17/index.md#prop-aqg17-boost-connection)の変換は計量を保存します。境界で内部四脚の表示を自由に変えられると仮定し、面積変化も許します。
+
+角に引き戻すと $e^0=e^1=0$ です。$\epsilon_{2301}=1$、$\epsilon_{3201}=-1$ から
+
+$$
+P_{01}=\frac{e^2\wedge e^3-e^3\wedge e^2}{4\kappa}
+=\frac{A}{2\kappa}dy\wedge dz.
+$$
+
+$\lambda^{01}=s$、$\lambda^{10}=-s$、$P_{10}=-P_{01}$ なので01・10成分の寄与を加えると $s\,d_VA/\kappa$ に $dy\wedge dz$ を掛けたものになります。$C_1$ では $s=1$、$C_0$ では $s=0$ であり、[角公式](#prop-aqg18-lorentz-corner-current)から
 
 $$
 \alpha_\lambda=\frac{1}{\kappa}d_V A.
@@ -153,6 +195,8 @@ $$
 
 $Q_\lambda=A/\kappa$ は $V$ 全体で滑らかで、微分は上式です。これで定義の条件を満たします。二つの角で同じ定数のブーストをすれば、両端の寄与が打ち消し合うことにも注意してください。
 <!-- definition-example-end -->
+
+空間的な角では、その接平面に直交する法線平面は時間方向1本と空間方向1本を持ちます。$e^0,e^1$ の角への引き戻しが零となり、$e^2,e^3$ が角の正規直交余標構となる四脚を適合四脚と呼びます。法線平面のブーストは前例の $K$ に実関数 $\beta$ を掛けた $\lambda=\beta K$ で表します。
 
 <a id="prop-aqg18-fixed-lorentz-charge"></a>
 
@@ -164,7 +208,7 @@ $$
 Q_\lambda=\int_C P_{cd}\lambda^{cd}
 $$
 
-> と選べる。適合四脚の角で法線ブースト $\lambda=\beta K$ を取ると、その角一枚の誘導向きにおける寄与は
+> と選べる。空間的な角に適合する四脚で法線ブースト $\lambda=\beta K$ を取ると、その角一枚の誘導向きにおける寄与は
 
 $$
 Q_\beta=\frac{1}{\kappa}\int_C\beta\varepsilon,
@@ -212,7 +256,7 @@ $$
 
 ## 4. 積分可能性と流束は別の問い
 
-パラメータを場に応じて選び直す場合には、各点でその値を固定して変換ベクトルを作るため、角公式の右辺は $\langle\delta P,\lambda\rangle$ です。$\delta\lambda$ を足した量ではありません。従って $\int_C P_{cd}\lambda^{cd}$ の微分とは一般に異なります。
+パラメータを場に応じて選び直す場合には、解族の各点でその値を固定した無限小変換を作ります。シンプレクティック流の成分公式は二つの接ベクトルについて双線形なので、その点の値を代入できます。従って、角公式の右辺は $\langle\delta P,\lambda\rangle$ です。$\delta\lambda$ を足した量ではありません。従って $\int_C P_{cd}\lambda^{cd}$ の微分とは一般に異なります。
 
 <a id="prop-aqg18-charge-obstruction"></a>
 
@@ -238,7 +282,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-交換する方向について外微分は $\delta_1(\alpha_\lambda(\delta_2))-\delta_2(\alpha_\lambda(\delta_1))$ です。積の微分により
+$d_V$ を1形式にも拡張し、[外微分の定義](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)を解族の座標に適用します。座標方向 $\delta_1=\partial_p,\delta_2=\partial_q$ では $d_V\alpha_\lambda(\delta_1,\delta_2)=\partial_p\alpha_q-\partial_q\alpha_p$ です。一般の交換する方向でも交換子の項が零なので、外微分は $\delta_1(\alpha_\lambda(\delta_2))-\delta_2(\alpha_\lambda(\delta_1))$ です。積の微分により
 
 $$
 \delta_1(\alpha_\lambda(\delta_2))
@@ -281,7 +325,7 @@ $$
 
 ### 二つの角で電荷を比較する
 
-光的面 $N=[s_0,s_1]\times C_*$ を取り、向きを $ds\wedge\varepsilon$ とします。$C_*$ は閉じた二次元切断面で、$\partial N=C_1-C_0$ です。固定 $\lambda$ に対して[角公式](#prop-aqg18-lorentz-corner-current)を $N$ 自身に適用すると
+コンパクトな光的面 $N=[s_0,s_1]\times C_*$（$s_0<s_1$）を取り、向きを $ds\wedge\varepsilon$ とします。$C_*$ は閉じた二次元切断面で、$\partial N=C_1-C_0$ です。[光的シンプレクティック流束の定義](../AQG16/index.md#def-aqg16-null-symplectic-flux)に従って $F_N=\int_N\mathcal J_P$ と書きます。固定 $\lambda$ に対して[角公式](#prop-aqg18-lorentz-corner-current)を $N$ 自身に適用すると
 
 $$
 F_N(\delta,\delta_\lambda)
@@ -369,7 +413,14 @@ $$
 \alpha_\beta(\delta)=\frac1\kappa\int_C\beta\,\delta\varepsilon=0.
 $$
 
-適合四脚を保つ摂動では角への引き戻しで $e^0=e^1=0$ が保たれ、$P$ の01・10成分以外も零のままなので、実際には全許容Lorentz変換との縮約が零です。しかし適合四脚を保つ条件を外すと、一般のLorentz変換では[角公式](#prop-aqg18-lorentz-corner-current)が全成分の $\delta P_{cd}$ を縮約するので、面積形式の固定だけでそのすべてを固定したとは限りません。例えば角の内部法線方向を変える摂動を許せば、適合表示を離れる可能性があります。全成分の引き戻しを固定するなら全許容変換について零となります。
+適合四脚を保つ摂動では角への引き戻しで $e^0=e^1=0$ が保たれ、$P$ の01・10成分以外も零のままなので、実際には全許容Lorentz変換との縮約が零です。しかし適合四脚を保つ条件を外すと、一般のLorentz変換では[角公式](#prop-aqg18-lorentz-corner-current)が全成分の $\delta P_{cd}$ を縮約するので、面積形式の固定だけでそのすべてを固定したとは限りません。具体的に、平坦トーラス解の正向きの角で、内部の1・2方向を回転させる摂動 $\delta e^1=-e^2,\ \delta e^2=e^1,\ \delta e^0=\delta e^3=0$ を許すとします。これは計量を保つLorentz変換なので面積形式も不変です。しかし $P_{02}=-e^1\wedge e^3/(2\kappa)$ なので角への引き戻しで
+
+$$
+\delta P_{02}=\frac{e^2\wedge e^3}{2\kappa}
+=\frac{\varepsilon}{2\kappa}.
+$$
+
+この角で02方向のブースト $\lambda^{02}=1,\lambda^{20}=-1$ を許すと、縮約の寄与は $\varepsilon/\kappa$ となります。二角の切片なら他方の角で $\lambda=0$ となるよう滑らかに延長すれば、全角でも $A/\kappa\ne0$ です。従って面積固定だけでは全Lorentz変換に対する零方向性は保証されません。全成分の引き戻しを固定するなら全許容変換について零となります。
 <!-- solution-end -->
 
 <a id="ex-aqg18-b01"></a>
@@ -381,11 +432,15 @@ $$
 $\Lambda=0$ の解 $e=(dt,dx,A\,dy,dz)$、$\omega=0$、$A>0$ を取り、$t=x=s$、$0\le s\le2$、周期1のトーラスの光的面を考える。第1摂動は面積の変化 $\delta A=a$、第2摂動は $\lambda=s^2K$ の変換とする。流束を直接計算し、角公式と照合せよ。
 
 <!-- solution-start -->
-第1摂動では $\delta\omega=0$、$\delta P_{01}=a\,dy\wedge dz/(2\kappa)$ です。第2摂動は $\delta_\lambda\omega=d\lambda=2sKds$ なので01成分は $2sds$、10成分はその負です。[Palatiniのシンプレクティック流の成分公式](../AQG16/index.md#prop-aqg16-palatini-current)に代入すると
+第1摂動では $\delta\omega=0$、$\delta P_{01}=a\,dy\wedge dz/(2\kappa)$ です。第2摂動では $\omega=0$ なので $\delta_\lambda\omega=d\lambda=2sKds$ です。二つの上付き添字に直すと01成分は $2sds$、10成分はその負です。[Palatiniのシンプレクティック流の成分公式](../AQG16/index.md#prop-aqg16-palatini-current)に代入すると、第2項は $\delta\omega=0$ により消え、残る01・10成分から
 
 $$
-\mathcal J_P=\frac{2sa}{\kappa}ds\wedge dy\wedge dz.
+\mathcal J_P
+=2\frac{a}{2\kappa}dy\wedge dz\wedge 2sds
+=\frac{2sa}{\kappa}ds\wedge dy\wedge dz.
 $$
+
+$ds$ を先頭に移すと二回の交換になるので符号は正です。
 
 従って
 
