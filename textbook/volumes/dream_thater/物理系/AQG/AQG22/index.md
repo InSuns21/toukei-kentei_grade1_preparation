@@ -6,7 +6,17 @@
 
 ## 1. 2形式を反転する
 
-前講と同じく計量符号は $(-,+,+,+)$、$\kappa_G=8\pi G_N>0$、場の外微分を $\mathbb d$ とします。有限次元の簡約座標を $x^1,\ldots,x^{2n}$ とし、$\Omega=\mathbb d\Theta$ とします。[SYM4のHamiltonベクトル場](../../../幾何系/SYM/SYM4/index.md#def-sym4-hamiltonian-vector-field)は正準形式 $dq\wedge dp$ に対して内部積を $+dH$ とする規約です。ここでは $\Theta=p\mathbb dq$ なので $\Omega=\mathbb dp\wedge\mathbb dq$ となります。SYM4の形式を $\omega=-\Omega$ と対応させ、次の規約を採用します。
+前講と同じく計量符号は $(-,+,+,+)$、$\kappa_G=8\pi G_N>0$ とします。場の外微分を $\mathbb d$ と書きます。
+
+有限次元の簡約座標を $x^1,\ldots,x^{2n}$ とし、$\Omega=\mathbb d\Theta$ とします。
+
+[SYM4のHamiltonベクトル場](../../../幾何系/SYM/SYM4/index.md#def-sym4-hamiltonian-vector-field)は正準形式 $dq\wedge dp$ に対して内部積を $+dH$ とする規約です。ここではポテンシャルとその外微分が
+
+$$
+\Theta=p\mathbb dq,\qquad \Omega=\mathbb dp\wedge\mathbb dq
+$$
+
+となるため、SYM4の形式を $\omega=-\Omega$ と対応させ、次の規約を採用します。
 
 $$
 \Omega(X_F,W)=-\mathbb d F(W),
@@ -45,14 +55,33 @@ $$
 
 なので $M^{\mathsf T}X_F=-\nabla F$ です。$M^{\mathsf T}=-M$ より $MX_F=\nabla F$。非退化性は行列の核が零であることなので逆行列が存在します。逆行列は余因子と非零の行列式の商であり滑らかです。
 
-$\mathbb d F(X_G)=(\nabla F)^{\mathsf T}X_G$ に代入すれば括弧の式を得ます。$(M^{-1})^{\mathsf T}=-M^{-1}$ から反対称性が、$\nabla(GH)=G\nabla H+H\nabla G$ から積の法則が従います。$\omega=-\Omega$ は閉かつ非退化であり、$\omega(X_F,W)=\mathbb d F(W)$、$\omega(X_F,X_G)=\mathbb d F(X_G)$ なので[SYM4のJacobi恒等式](../../../幾何系/SYM/SYM4/index.md#thm-sym4-jacobi)をこの $\omega$ に適用できます。従って三重の括弧の巡回和は零です。
+$\mathbb d F(X_G)=(\nabla F)^{\mathsf T}X_G$ に代入すれば括弧の式を得ます。$(M^{-1})^{\mathsf T}=-M^{-1}$ から反対称性が従います。
+
+また $\nabla(GH)=G\nabla H+H\nabla G$ から積の法則が従います。$\omega=-\Omega$ は閉かつ非退化であり、
+
+$$
+\omega(X_F,W)=\mathbb d F(W),\qquad
+\omega(X_F,X_G)=\mathbb d F(X_G)
+$$
+
+なので[SYM4のJacobi恒等式](../../../幾何系/SYM/SYM4/index.md#thm-sym4-jacobi)をこの $\omega$ に適用できます。従って三重の括弧の巡回和は零です。
 <!-- proof-end -->
 
-まだ零方向が残っているなら、例えば $\Omega=\mathbb dp\wedge\mathbb dq$ に余分な座標 $y$ があるとき、$W=\partial_y$ を入れると $0=-\partial_y F$ が必要です。$F=y$ に対して解はありません。$F=q$ なら $X_q=-\partial_p+c\partial_y$ と一意でないものの、$y$ に依存しない観測量の微分を作用させる値は $c$ に依存しません。これが商を取ってから反転する理由です。
+まだ零方向が残っているなら、例えば $\Omega=\mathbb dp\wedge\mathbb dq$ に余分な座標 $y$ があるとき、$W=\partial_y$ を入れると $0=-\partial_y F$ が必要です。
+
+$F=y$ に対して解はありません。$F=q$ なら
+
+$$
+X_q=-\partial_p+c\partial_y
+$$
+
+と一意でないものの、$y$ に依存しない観測量の微分を作用させる値は $c$ に依存しません。これが商を取ってから反転する理由です。
 
 ## 2. 光的放射モードと角の反転
 
-固定した光線のラベルと向き、$V\in[0,1]$、一方向の形状座標 $Z$、形状計量 $g_{zz}=1$ を取ります。$R>0$ は基準面積要素で割った面積密度です。[AQG21の面積応答](../AQG21/index.md#prop-aqg21-area-response)により、背景 $Z=0,R=A>0$ では初期面積と勾配を固定した形状変分による一次面積変分が零です。ここで形状を二つの係数 $s,t$ で表します。
+固定した光線のラベルと向き、$V\in[0,1]$、一方向の形状座標 $Z$、形状計量 $g_{zz}=1$ を取ります。$R>0$ は基準面積要素で割った面積密度です。
+
+[AQG21の面積応答](../AQG21/index.md#prop-aqg21-area-response)により、背景 $Z=0,R=A>0$ では初期面積と勾配を固定した形状変分による一次面積変分が零です。ここで形状を二つの係数 $s,t$ で表します。
 
 $$
 Z=sf+th,\quad f(V)=V(1-V),\quad h(V)=Vf(V).
@@ -166,7 +195,9 @@ $$
 
 ## 3. 光線上で連続な変分を扱う
 
-有限モードの反転を連続関数へ移すには、まず許容関数を決めます。背景 $Z=0$、一定面積密度 $R_0>0$、形状一方向、固定区間 $[0,L]$（$L>0$）で、角を固定した放射部分を考えます。滑らかな形状変分 $U,W$ に対し[AQG21の放射2形式](../AQG21/index.md#prop-aqg21-radiative-pullback)は
+有限モードの反転を連続関数へ移すには、まず許容関数を決めます。背景 $Z=0$、一定面積密度 $R_0>0$、形状一方向とします。
+
+固定区間 $[0,L]$（$L>0$）で角を固定した放射部分を考えます。滑らかな形状変分 $U,W$ に対し[AQG21の放射2形式](../AQG21/index.md#prop-aqg21-radiative-pullback)は
 
 $$
 \Omega_0(U,W)=\frac{R_0}{2\kappa_G}\int_0^L(U'W-W'U)dV.
@@ -181,7 +212,14 @@ $$
 
 端点の積が消える条件には複数の選択があります。例えば両端零でも、両端で符号を反転させる条件でも消えます。しかし反転の結果は同じではありません。
 
-点ごとの形状を直接扱う代わりに、滑らかな重み関数 $f$ で形状 $Z$ を積分して観測量 $F_f(Z)=\int_0^L fZ\,dV$ を作ります。この操作を平滑化（smearing）と呼びます。変分は $\mathbb dF_f(W)=\int fW$ となるので、デルタ関数を直接接ベクトルとみなす必要がなくなります。
+点ごとの形状を直接扱う代わりに、滑らかな重み関数 $f$ で形状 $Z$ を積分して観測量を作ります。この操作を平滑化（smearing）と呼びます。観測量とその変分は
+
+$$
+F_f(Z)=\int_0^L fZ\,dV,\qquad
+\mathbb dF_f(W)=\int_0^L fW\,dV
+$$
+
+となるので、デルタ関数を直接接ベクトルとみなす必要がなくなります。
 
 <a id="prop-aqg22-boundary-inverse"></a>
 
@@ -250,7 +288,14 @@ $$
 
 [境界条件付き反転](#prop-aqg22-boundary-inverse)を $\mathbb dF_f(X_g)=\int f X_g$ に代入すると表示式になります。核は引数交換で符号が反転し、固定有限区間の有界な被積分関数の積分順序を交換できるため、括弧は反対称です。
 
-有限個の線形観測量を $y_i=F_{f_i}$、$C_{ij}=\{y_i,y_j\}$ とします。$H=h(y)$ の微分は $\sum_i h_i\mathbb d y_i$ なので、$X_H=\sum_i h_i X_{f_i}$ が方程式を満たし、一意です。従って二つの滑らかな関数の括弧は $\sum_{ij} h_i C_{ij} k_j$ で、同じ有限個の観測量の滑らかな関数になります。異なる有限集合を使う場合は両方の集合を合わせます。
+有限個の線形観測量を $y_i=F_{f_i}$、$C_{ij}=\{y_i,y_j\}$ とします。$H=h(y)$ の微分とHamilton方向は
+
+$$
+\mathbb d H=\sum_i h_i\mathbb d y_i,\qquad
+X_H=\sum_i h_i X_{f_i}
+$$
+
+です。後者は反転方程式を満たす一意の解です。従って二つの滑らかな関数の括弧は $\sum_{ij} h_i C_{ij} k_j$ で、同じ有限個の観測量の滑らかな関数になります。異なる有限集合を使う場合は両方の集合を合わせます。
 
 Jacobi恒等式を検算します。$h,k,l$ の括弧のうち $\{\{h,k\},l\}$ を展開すると
 
@@ -259,7 +304,18 @@ $$
 (h_{ia}k_j+h_i k_{ja})l_b.
 $$
 
-巡回和の中で $h$ の二階微分を含むもう一つの項は、$\{\{l,h\},k\}$ から出る $\sum C_{ab}C_{ij}l_i h_{ja}k_b$ です。後者で元の添字 $(a,b,i,j)$ を $(a,j,b,i)$ に付け替えると係数は $C_{aj}C_{bi}$（$h_{ia}k_j l_b$ に対して）になります。さらに総和の $i,a$ を交換し $h_{ai}=h_{ia}$ を使うと、係数は $C_{ij}C_{ba}=-C_{ab}C_{ij}$ になります。従って二項は相殺します。$k,l$ の二階微分も巡回的に同じ組合せで消えるので巡回和は零です。
+巡回和の中で $h$ の二階微分を含むもう一つの項は、$\{\{l,h\},k\}$ から出ます。二階微分の対称性を使えるよう、総和の添字を順に付け替えると
+
+$$
+\begin{aligned}
+\sum_{a,b,i,j} C_{ab}C_{ij}l_i h_{ja}k_b
+&=\sum_{a,b,i,j} C_{aj}C_{bi}h_{ia}k_j l_b\\
+&=\sum_{a,b,i,j} C_{ij}C_{ba}h_{ai}k_j l_b\\
+&=-\sum_{a,b,i,j} C_{ab}C_{ij}h_{ia}k_j l_b.
+\end{aligned}
+$$
+
+一つ目の等号では元の添字 $(a,b,i,j)$ を $(a,j,b,i)$ に付け替え、次に $i,a$ を交換しました。最後の等号では行列の反対称性と混合偏微分の交換を使っています。従って二項は相殺します。$k,l$ の二階微分も巡回的に同じ組合せで消えるので巡回和は零です。
 <!-- proof-end -->
 
 $R_0$ を固定したことが重要です。面積や非零せん断も変化する模型では括弧係数の微分が現れます。また[面積応答を含む放射2形式](../AQG21/index.md#prop-aqg21-radiative-pullback)では、内側の作用素は単なる一階微分ではなく面積応答と終端条件付き補助方程式を含みます。全重力データでは、許容変分、角との整合、核、右辺の像を指定して反転方程式を解く必要があります。有限行列の逆が存在しても、その逆の連続極限や全ての観測量への作用は自動的には保証されません。
@@ -286,7 +342,9 @@ X_f(V)=-\frac{\kappa_G}{2\rho(V)}
 \int_0^L\operatorname{sgn}(V-u)\frac{f(u)}{\rho(u)}\,du.
 $$
 
-微分すれば右辺は $-\kappa_G f/\rho$ を与え、$Y(L)=-Y(0)$ も成立します。$\rho=\sqrt{R_0}$ なら分母は $R_0$ に戻ります。これは式(A.36)の符号関数と二点の面積因子に対応します。同式の一般の形状空間には二点間の平行移動と境界条件に依存する追加核も現れます。固定面積の模型で得た式を、面積の制約応答がある全変分へそのまま適用することはできません。
+微分すれば $-\kappa_G f/\rho$ を与え、$Y(L)=-Y(0)$ も成立します。$\rho=\sqrt{R_0}$ なら分母は $R_0$ に戻ります。
+
+これは式(A.36)の符号関数と二点の面積因子に対応します。同式の一般の形状空間には二点間の平行移動と境界条件に依存する追加核も現れます。固定面積の模型で得た式を、面積の制約応答がある全変分へそのまま適用することはできません。
 
 文献として、Reisenberger [The Poisson bracket on free null initial data for gravity](https://arxiv.org/abs/0712.2541) は交差する光的初期面の自由データの括弧を扱います。Chandrasekaran [An algebraic quantization of gravity from the null cone, v1](https://arxiv.org/html/2611.34924v1) の付録A.3は制約を解いた放射形式とその反転を扱います。本講の定数背景・符号反転端点の核は、一般の曲がった光円錐の核そのものではなく、反転の条件を手計算で調べる模型です。
 
@@ -349,7 +407,15 @@ $L=1$、$R_0,\kappa_G>0$、符号反転端点条件で $f=1,g(V)=V$ とする。
 同じ定数背景の放射形式を $U(L)=U(0)$ の滑らかな関数空間へ制限する。核、$F_f$ の方向の存在条件、存在する場合の全解を求めよ。
 
 <!-- solution-start -->
-端点の積の差は零なので、[境界条件付き反転](#prop-aqg22-boundary-inverse)の証明と同じく内点の試験関数から $X_f'=-\kappa_G f/R_0$ を得ます。積分して $X_f=C-\kappa_G\int_0^V f/R_0$。周期端点条件は $\int_0^L f=0$ と同値で $C$ は自由です。$f=0$ なら定数関数がすべて核で、逆に微分零なら定数なので核は定数方向だけです。積分零の重み $g$ では $\mathbb dF_g(C)=C\int g=0$ なので括弧は定数の選択に依存しません。
+端点の積の差は零なので、[境界条件付き反転](#prop-aqg22-boundary-inverse)の証明と同じく内点の試験関数から $X_f'=-\kappa_G f/R_0$ を得ます。積分して
+
+$$
+X_f(V)=C-\frac{\kappa_G}{R_0}\int_0^V f(u)\,du.
+$$
+
+周期端点条件は $\int_0^L f\,dV=0$ と同値で $C$ は自由です。$f=0$ なら定数関数がすべて核で、逆に微分零なら定数なので核は定数方向だけです。
+
+積分零の重み $g$ では $\mathbb dF_g(C)=C\int_0^L g\,dV=0$ なので括弧は定数の選択に依存しません。
 <!-- solution-end -->
 
 <a id="ex-aqg22-b02"></a>
@@ -411,7 +477,15 @@ $$
 
 $A^2$ の微分は $2A\mathbb dA$ なので混合項が不可欠です。外微分を取ると二項はそれぞれ $-2A\mathbb dA\wedge\mathbb ds\wedge\mathbb dt/(60\kappa_G)$ とその反対符号になり閉性が確認できます。
 
-[面積依存二モードの閉形式模型](#prop-aqg22-closed-mode-model)と同じ方法で $p=A/\kappa_G,P=-A^2s/(60\kappa_G)$ と取ります。逆変換は $A=\kappa_G p,s=-60P/(\kappa_G p^2)$。$p>0$ で滑らかなので正準形式に変換でき、非退化です。[SYM4の正準座標の括弧](../../../幾何系/SYM/SYM4/index.md#prop-sym4-coordinate-bracket)を $\omega=-\Omega$ に適用し、
+[面積依存二モードの閉形式模型](#prop-aqg22-closed-mode-model)と同じ方法で座標を取り直します。
+
+$$
+p=A/\kappa_G,\qquad P=-A^2s/(60\kappa_G).
+$$
+
+逆変換は $A=\kappa_G p,\ s=-60P/(\kappa_G p^2)$。$p>0$ で滑らかなので正準形式に変換でき、非退化です。
+
+[SYM4の正準座標の括弧](../../../幾何系/SYM/SYM4/index.md#prop-sym4-coordinate-bracket)を $\omega=-\Omega$ に適用し、
 
 $$
 \begin{aligned}
