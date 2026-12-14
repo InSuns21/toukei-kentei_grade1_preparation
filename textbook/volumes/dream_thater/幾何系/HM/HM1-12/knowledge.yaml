@@ -23,3 +23,8 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [hms.bounding-cochain, hms.curvature-square]
+  - id: hms.torus-line-no-bubbles
+    name: 平坦トーラスの直線境界の泡の排除
+    kind: proposition
+    introduction: formal
+    requires: [hms.torus-line-floer-cohomology]
