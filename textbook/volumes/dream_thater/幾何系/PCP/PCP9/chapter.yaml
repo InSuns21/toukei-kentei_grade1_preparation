@@ -1,0 +1,23 @@
+id: PCP9
+title: "reduced volume単調性とrigidity"
+volume: foundations
+status: supplementary
+prerequisites: [PCP8, PCP3]
+official_scope: []
+learning_objectives:
+  - 簡約体積の定義と平坦 Gaussian の規格化を確認できる
+  - 分布不等式から閉フローの単調性を証明できる
+  - 正則な最小曲線に沿う Jacobian と密度の微分を導出できる
+  - 等号から縮小ソリトン方程式と自己相似性を導出できる
+  - 非コンパクトな積分の境界条件と放物拡大での不変性を説明できる
+definitions:
+  - { id: PCP9-DEF-01, name: "Perelmanの簡約体積" }
+theorems:
+  - { id: PCP9-THM-01, name: "簡約体積の単調性" }
+  - { id: PCP9-THM-02, name: "簡約体積の等号剛性" }
+canonical_examples: [平坦 Euclid 空間, 平坦トーラス, 丸い球面]
+problem_patterns: [PCP9-A01, PCP9-A02, PCP9-A03, PCP9-A04, PCP9-B01, PCP9-B02, PCP9-B03, PCP9-B04, PCP9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }

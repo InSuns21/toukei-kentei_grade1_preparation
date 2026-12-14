@@ -1,0 +1,22 @@
+chapter: PCP9
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP8, PCP3]
+forward_references: []
+concepts:
+  - id: perelman.reduced-volume
+    name: Perelmanの簡約体積
+    aliases: [簡約体積, reduced volume]
+    kind: definition
+    introduction: formal
+    requires: [perelman.reduced-distance]
+  - id: perelman.reduced-volume-monotonicity
+    name: 簡約体積の単調性
+    kind: theorem
+    introduction: formal
+    requires: [perelman.reduced-volume, perelman.reduced-distance-distribution-inequality, ricci-flow.flow-variations]
+  - id: perelman.reduced-volume-rigidity
+    name: 簡約体積の等号剛性
+    kind: theorem
+    introduction: formal
+    requires: [perelman.reduced-volume-monotonicity, perelman.w-auxiliary-evolution, ricci-flow.gradient-ricci-soliton, perelman.reduced-distance-differential-inequality]
