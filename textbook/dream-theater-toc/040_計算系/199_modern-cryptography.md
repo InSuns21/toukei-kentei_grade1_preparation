@@ -35,3 +35,4 @@
 32. [MCR32 Schnorr・DSA系署名](textbook/volumes/dream_thater/計算系/MCR/MCR32/index.md)
 33. [MCR33 楕円曲線暗号](textbook/volumes/dream_thater/計算系/MCR/MCR33/index.md)
 34. [MCR34 双線形写像とpairing](textbook/volumes/dream_thater/計算系/MCR/MCR34/index.md)
+35. [MCR35 BLS署名と集約](textbook/volumes/dream_thater/計算系/MCR/MCR35/index.md)
