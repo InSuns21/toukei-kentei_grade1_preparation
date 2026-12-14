@@ -8,3 +8,4 @@
 5. [PCP5 閉多様体の局所非崩壊 I：テスト関数と対数Sobolev](textbook/volumes/dream_thater/幾何系/PCP/PCP5/index.md)
 6. [PCP6 局所非崩壊 II：局所化・曲率上界・背理法](textbook/volumes/dream_thater/幾何系/PCP/PCP6/index.md)
 7. [PCP7 L長さ・第一変分・L測地線](textbook/volumes/dream_thater/幾何系/PCP/PCP7/index.md)
+8. [PCP8 L長さの第二変分とreduced distance不等式](textbook/volumes/dream_thater/幾何系/PCP/PCP8/index.md)
