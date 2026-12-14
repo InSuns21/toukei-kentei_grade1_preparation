@@ -1,0 +1,36 @@
+chapter: RHP36
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP9, RHP10, RHP12, RHP35]
+forward_references: []
+concepts:
+  - id: rh-proof-study.nonsplit-local-scale
+    name: "非分解CMの局所尺度"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.inert-local-scale]
+  - id: rh-proof-study.scaled-frobenius-series
+    name: "尺度変更後のFrobenius級数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.nonsplit-local-scale]
+  - id: rh-proof-study.finite-jet-lower-bound
+    name: "有限次数の局所ジェット下界"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.nonsplit-local-scale, rh-proof-study.local-jet-valuation, rh-proof-study.formal-taylor-jet, rh-proof-study.binomial-prime-valuation]
+  - id: rh-proof-study.linear-congruence-cost
+    name: "線形合同の方向変更費用"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.lowest-degree-witness
+    name: "最低次数の係数証人"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.formal-taylor-jet]
+  - id: rh-proof-study.branch-column-degrees
+    name: "分岐の列数と次数"
+    kind: proposition
+    introduction: formal
+    requires: []
