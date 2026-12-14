@@ -18,6 +18,10 @@
 - ATG1–32は計算複雑性側の基盤と算術移送。ATG33–76は後続の周期モノドロミーのためのアデール比較。ATGはSCHの結果を前提にしない。SCHの標準超越数論部分はATGと並行履修できる。
 - 各講は前講の必要結果に加え該当する外部前提を使用する。厳密な最小prerequisiteとstable anchorは実装前に本文・knowledge.yamlで照合し、未実装の外部依存を発見したら先に解消する。系列IDのみを章IDとして登録しない。
 
+### ERHへの選択的履修接続（2026-12-15追記）
+
+[ERH全60講：OpenAIの拡張Riemann予想証明](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)のTheorem 4.2は、AC Section A1 Theorem A.1(1)–(3)の総虚体での比較を使う。ATG1–4（配置と幾何汎関数）、ATG7–29の必要な二誤差・移送結果、ATG31（可換コードのcut公式）、ATG33–40（アデール比較）を選択的に履修する。ATG40では局所汎関数の分布、全ての非零テンソル上の上界、局所次数で重み付けした期待値の和、同じHが全λ>0で働く量化を明示する。ERH16が総虚体から任意数体への制限と共通Hの構成・有限素点和の収束、ERH17が剰余体への降下を所有する。Dwork合同式・素数過剰・桁回路はERHに委ねる。ATG41–76およびSCHはERHの必修前提ではない。全76講は現時点で維持し、ERH側の実使用条件の照合で不足が判明したら必要なATG講を増補する。
+
 ## 3. 講義構成
 
 ### I 基盤と計算複雑性からの橋（標準理論／ATG §1–4）（ATG1–ATG6）
@@ -168,7 +172,7 @@
 - [Euclidean geometry in the asymptotic spectrum of tensors, 11月24日版](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026)（既存MMX9–10）
 - ATG = [Arithmetic tensor geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026)：I–IV部、付録。原文の本文日付12月9日。
 - AC = [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026)：A–H。
-- [family 382の形式化範囲](https://github.com/openai/math/blob/main/lean/docs/382.md) と [研究履歴](https://github.com/openai/math/blob/main/history.md)。後続の[SCH計画](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md)に周期応用を委ねる。
+- [family 382の形式化範囲](https://github.com/openai/math/blob/main/lean/docs/382.md) と [研究履歴](https://github.com/openai/math/blob/main/history.md)。後続の[SCH計画](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md)に周期応用を委ねる。ERHへの適用箇所・形式化範囲は[family 384](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md)を別に照合する。
 
 ## 5. 完成・検証条件
 
