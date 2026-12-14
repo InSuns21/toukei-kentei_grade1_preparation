@@ -188,7 +188,9 @@ $$
 &\quad+g_{ij}A^i\left(\frac{dB^j}{ds}+\Gamma^j_{km}U^kB^m\right)\\
 &=\langle D_sA,B\rangle_{s^2}+\langle A,D_sB\rangle_{s^2}.
 \end{aligned}
-$$最後の項は後退 Ricci フローの式より $4s\operatorname{Ric}_{s^2}(A,B)$ です。
+$$
+
+最後の項は後退 Ricci フローの式より $4s\operatorname{Ric}_{s^2}(A,B)$ です。
 <!-- proof-end -->
 
 例えば丸い球面の計量 $g_\tau=(a+2\tau)g_{\rm unit}$（$a>0$）を考えます。
