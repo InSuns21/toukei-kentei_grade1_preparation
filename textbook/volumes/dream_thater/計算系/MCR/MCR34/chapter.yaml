@@ -2,7 +2,7 @@ id: MCR34
 title: "双線形写像とpairing"
 volume: foundations
 status: supplementary
-prerequisites: [MCR33, EC4, FLD3]
+prerequisites: [MCR33, EC4, FLD3, BSD8]
 official_scope: []
 learning_objectives:
   - 暗号用ペアリングの双線形性と非退化性から指数積と単射性を証明できる
@@ -13,7 +13,7 @@ learning_objectives:
 definitions:
   - { id: MCR34-DEF-01, name: "暗号用ペアリング" }
   - { id: MCR34-DEF-02, name: "Miller関数" }
-  - { id: MCR34-DEF-03, name: "Weilペアリング" }
+  - { id: MCR34-DEF-03, name: "Weilペアリングの因子評価表示" }
   - { id: MCR34-DEF-04, name: "Tateペアリングと最終冪乗" }
 theorems:
   - { id: MCR34-THM-01, name: "ペアリングの指数積と単射性" }
