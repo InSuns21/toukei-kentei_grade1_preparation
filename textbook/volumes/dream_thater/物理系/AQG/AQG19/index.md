@@ -18,7 +18,7 @@ $$
 
 とします。以下、$\langle P,B\rangle=P_{cd}B^{cd}$ と書き、$B$ が時空の形式の場合は外積も含めます。内部添字は $0,1,2,3$ を走り、反復添字をすべて総和します。$B$ を内部ベクトルに作用する混合添字の行列とすると、縮約には $B^{cd}=B^c{}_a\eta^{ad}$ を使います。$\eta^{ad}$ は逆計量の成分です。例えばブースト行列では $B^0{}_1=B^1{}_0=1$ でも $B^{01}=1,\ B^{10}=-1$ になります。
 
-$\delta$ は時空点を固定した滑らかな場の族の接方向です。例えば族のパラメータ $s$ に沿うなら $\delta u=\left.\partial_s u\right|_{s=0}$ です。場の変化に関する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)は $\mathbb d$、時空の外微分は $d$ と区別します。滑らかな有限パラメータ族に引き戻せば、$\mathbb d$ はその座標に関する通常の外微分です。切片形式は $\Omega_\Sigma=\mathbb d\Theta_\Sigma$ とし、前講と同じく第2引数に変換を入れます。境界条件は以下の変換と角の変分を許すものに限ります。
+$\delta$ は時空点を固定した滑らかな場の族の接方向です。例えば四脚の族 $e(s)$ のパラメータ $s$ に沿うなら $\delta e=\left.\partial_s e\right|_{s=0}$ です。場の変化に関する[外微分](../../../幾何系/GEO/GEO7/index.md#def-geo7-exterior-derivative)は $\mathbb d$、時空の外微分は $d$ と区別します。滑らかな有限パラメータ族に引き戻せば、$\mathbb d$ はその座標に関する通常の外微分です。切片形式は $\Omega_\Sigma=\mathbb d\Theta_\Sigma$ とし、前講と同じく第2引数に変換を入れます。境界条件は以下の変換と角の変分を許すものに限ります。
 
 [AQG4の局所Lorentz変換](../AQG4/index.md#def-aqg4-local-lorentz)で扱った群を $G=SO^+(1,3)$ とし、角の各点に別の内部参照枠を表す実4次正方行列 $u$ を置きます。$G$ の条件は $u^{\mathsf T}\eta u=\eta$、$\det u=1$、$u^0{}_0>0$ です。第1条件は任意の内部成分列 $v,w$ について $(uv)^{\mathsf T}\eta(uw)=v^{\mathsf T}\eta w$ を要求するものです。第2、第3条件はそれぞれ空間時間全体の向きと時間向きを保つ条件です。
 
@@ -50,7 +50,13 @@ $$
 
 **定義の確認**：群への所属、滑らかさ、変換則、変分の値域を順に確かめます。
 
-角を $T^2$ とし、$K^0{}_1=K^1{}_0=1$、他の成分が零の行列 $K$ を取ります。$K$ は時間方向と第1空間方向を交換し、残る二方向を零に移す生成元です。01ブロックでは $K^2=I_2$ なので、[行列指数関数の級数](../AQG4/index.md#prop-aqg4-infinitesimal)を偶数次と奇数次に分けると $\exp(-bK)=\cosh b\,I_2-\sinh b\,K$ になります（この式は01ブロック上の式です）。定数 $b\in\mathbb R$ に対し $u=\exp(-bK)$ と置きます。01平面の成分は
+角を二次元トーラス $T^2=\mathbb R^2/\mathbb Z^2$ とし、$K^0{}_1=K^1{}_0=1$、他の成分が零の行列 $K$ を取ります。$K$ は時間方向と第1空間方向を交換し、残る二方向を零に移す生成元です。定数 $b\in\mathbb R$ に対し $u=\exp(-bK)$ と置きます。$K_{01}$ を $K$ の01平面への制限とすると $K_{01}^2=I_2$ です。[行列指数関数の級数](../AQG4/index.md#prop-aqg4-infinitesimal)を偶数次と奇数次に分けると
+
+$$
+\exp(-bK_{01})=\cosh b\,I_2-\sinh b\,K_{01}.
+$$
+
+従って01平面の成分は
 
 $$
 u_{01\text{ block}}=
@@ -78,7 +84,7 @@ $$
 gu=\exp(-(a+b)K),\qquad r(\delta)=-K\,\delta b.
 $$
 
-$K^{\mathsf T}\eta+\eta K=0$ なので最後の式はLie代数に値を持ちます。一般の $u$ についても群の条件を変分します。
+$g,u$ は同じ生成元の指数行列なので上の積の式が成り立ちます。また、角の点を固定して $b$ だけを変分すれば $\delta u=-K\exp(-bK)\delta b$ となり、右から $u^{-1}$ を掛けると上の $r(\delta)$ を得ます。$K^{\mathsf T}\eta+\eta K=0$ なので最後の式はLie代数に値を持ちます。一般の $u$ についても群の条件を変分します。
 
 $$
 (\delta u)^{\mathsf T}\eta u+u^{\mathsf T}\eta\delta u=0.
@@ -96,7 +102,7 @@ $$
 
 ## 2. 拡張した切片形式はどの方向を消すか
 
-前講の角公式の右辺を打ち消すには、角に $P$ と $r$ の縮約を追加します。場によらない滑らかなLie代数値関数 $\lambda$ に対し、$g(t)=\exp(-t\lambda)$ の $t=0$ の速度で同時変換を定め、$\delta_\lambda$ と書きます。参照枠では $\delta_\lambda u=-\lambda u$、従って $r(\delta_\lambda)=-\lambda$ です。この符号に合わせて角項を選びます。$\mathbb d u\,u^{-1}$ は接方向 $\delta$ に対して $r(\delta)$ を返す1形式であり、$\langle P,r(\delta)\rangle$ は角上の2形式です。その積分が場の変分に関する1形式を与えます。
+[前講の角公式](../AQG18/index.md#prop-aqg18-lorentz-corner-current)の右辺を打ち消すには、角に $P$ と $r$ の縮約を追加します。切片近傍の場によらない滑らかなLie代数値関数 $\lambda$ に対し、$g(t)=\exp(-t\lambda)$ の $t=0$ の速度で同時変換を定め、$\delta_\lambda$ と書きます。参照枠では $\delta_\lambda u=-\lambda u$、従って $r(\delta_\lambda)=-\lambda$ です。この符号に合わせて角項を選びます。$\mathbb d u\,u^{-1}$ は接方向 $\delta$ に対して $r(\delta)$ を返す1形式であり、$\langle P,r(\delta)\rangle$ は角上の2形式です。その積分が場の変分に関する1形式を与えます。
 
 <a id="def-aqg19-extended-potential"></a>
 
@@ -116,7 +122,7 @@ $$
 <!-- definition-example-start: def-aqg19-extended-potential -->
 ### 一枚の角への寄与
 
-**定義の確認**：前節の定数ブースト参照枠を正向きの適合四脚の角一枚に置きます。面積を $A>0$ とします。具体的には [AQG18の平坦トーラス模型](../AQG18/index.md#prop-aqg18-lorentz-corner-current)と同じ四脚と接続
+**定義の確認**：前節の定数ブースト参照枠を正向きの適合四脚の角一枚に置きます。面積を $A>0$ とします。具体的には [AQG18の平坦トーラス模型](../AQG18/index.md#def-aqg18-surface-charge-integrability)と同じ四脚と接続
 
 $$
 e=(dt,dx,A\,dy,dz),\qquad \omega=0
@@ -194,7 +200,7 @@ $$
 (\mathbb d r)(\delta_1,\delta_2)=[r_1,r_2].
 $$
 
-これは右側に逆行列を掛ける記法での符号です。外微分の結果は2形式なので、得られた式は任意の接方向に評価できます。従って[積の外微分則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を場の変分について適用すると角の2形式は
+これは右側に逆行列を掛ける記法での符号です。外微分の結果は2形式なので、得られた式は任意の接方向に評価できます。従って[積の外微分則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)を場の変分について適用すると角の追加ポテンシャルの外微分を $\Omega_{\rm edge}$ と書けば
 
 $$
 \Omega_{\rm edge}(\delta_1,\delta_2)=
@@ -335,7 +341,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-外微分の積の規則から
+[外微分の積の規則](../../../幾何系/GEO/GEO7/index.md#thm-geo7-graded-leibniz)から
 
 $$
 \Omega=dp\wedge dq-dp\wedge db.
@@ -355,7 +361,7 @@ $$
 \pi^*(dp\wedge dx)=dp\wedge d(q-b)=\Omega.
 $$
 
-商の接ベクトル $(v_x,v_p)$ をすべての $(w_x,w_p)$ と組にして零なら、$w_p=1,w_x=0$ および $w_p=0,w_x=1$ を順に選べば $v_x=v_p=0$ です。従って商の形式は非退化です。
+商では $\bar\Omega(W,V)=w_pv_x-v_pw_x$ です。商の接ベクトル $(v_x,v_p)$ をすべての $(w_x,w_p)$ と組にして零なら、$w_p=1,w_x=0$ および $w_p=0,w_x=1$ を順に選べば $v_x=v_p=0$ です。従って商の形式は非退化です。
 <!-- proof-end -->
 
 これを制約から作ることもできます。四変数 $(q,b,p_q,p_b)$ とポテンシャル
@@ -403,13 +409,13 @@ Donnelly–Freidelの [Local subsystems in gauge theory and gravity](https://doi
 $u=\exp(-bK)$ とし、$K$ は第1節のブースト生成元とする。$b=2$、$\delta b=3$ のとき $r(\delta)$ と $\delta u^{-1}$ を求めよ。
 
 <!-- solution-start -->
-$K$ はその指数行列と可換なので $\delta u=-3K\exp(-2K)$ です。$u^{-1}=\exp(2K)$ を右から掛けて $r=-3K$ を得ます。一方 $\delta u^{-1}=3K\exp(2K)$ です。積の変分を確認すると
+[行列指数関数の微分](../AQG4/index.md#prop-aqg4-infinitesimal)では $K$ はその指数行列と可換なので $\delta u=-3K\exp(-2K)$ です。$u^{-1}=\exp(2K)$ を右から掛けて $r=-3K$ を得ます。一方 $\delta u^{-1}=3K\exp(2K)$ です。積の変分を確認すると
 
 $$
 (-3K e^{-2K})e^{2K}+e^{-2K}(3K e^{2K})=-3K+3K=0.
 $$
 
-したがって前節で $uu^{-1}=I$ を微分して得た式とも一致します。
+したがって[逆行列の変分公式](#prop-aqg19-edge-cancellation)とも一致します。
 <!-- solution-end -->
 
 <a id="ex-aqg19-a02"></a>
@@ -466,7 +472,7 @@ $$
 
 - Level: B
 
-$K_1,K_2$ をそれぞれ01、02平面のブースト行列（該当する二つの非対角成分が1）とし、$u(s,t)=\exp(sK_1)\exp(tK_2)$ を考える。原点で $r_s,r_t$ および $\partial_s r_t-\partial_t r_s$ を求めよ。
+$K_1,K_2$ をそれぞれ01、02平面のブースト行列（該当する二つの非対角成分が1）とし、$u(s,t)=\exp(sK_1)\exp(tK_2)$ を考える。$r_s=r(\partial_s),\ r_t=r(\partial_t)$ と書く。原点で $r_s,r_t$ および $\partial_s r_t-\partial_t r_s$ を求めよ。
 
 <!-- solution-start -->
 $r_s=r(\partial_s)$、$r_t=r(\partial_t)$ とします。逆行列は $u^{-1}=e^{-tK_2}e^{-sK_1}$ です。$t$ を固定して $s$ で微分すると
@@ -548,7 +554,7 @@ $$
 
 - Level: C
 
-$p$ を自由な実数として $\vartheta_c=p(dq-c\,db)$ を考える。
+$p$ を自由な実数、$c$ を実定数として $\vartheta_c=p(dq-c\,db)$ を考える。
 
 1. 同時並進が $d\vartheta_c$ の零方向となるための $c$ の条件を求めよ。
 2. その条件のもとで二領域の商を $(x_1,p_1),(x_0,p_0)$ とし、全形式を $dp_1\wedge dx_1-dp_0\wedge dx_0$ とする。電荷を整合させる制約 $p_1=p_0$ を課したときの制限形式とその核を求めよ。
@@ -563,7 +569,7 @@ $$
 \Omega_{\rm rest}=dp\wedge(dx_1-dx_0).
 $$
 
-任意の接方向 $W$ に対し、第2引数 $V$ との組は
+任意の接方向 $W$ に対し、第2引数 $V=(v_1,v_0,v_p)$ との組は（$W=(w_1,w_0,w_p)$ という座標順序で）
 
 $$
 w_p(v_1-v_0)-v_p(w_1-w_0).
@@ -571,7 +577,7 @@ $$
 
 $W$ の $p$ 成分だけを1にすれば $v_1=v_0$、$x_1$ 成分だけを1にすれば $v_p=0$ が必要です。逆にこの条件なら全方向で零なので、核は $\partial_{x_1}+\partial_{x_0}$ の張る直線です。
 
-(3) $y=x_1-x_0$ とすると、同時並進の軌道は $y,p$ を固定した集合です。[有限模型の商の証明](#prop-aqg19-finite-quotient)と同じく代表 $(x_1,x_0,p)=(y,0,p)$ が取れ、引き戻しが一致する商形式は $dp\wedge dy$ です。この2形式は非退化です。
+(3) $y=x_1-x_0$ とすると、同時並進の軌道は $y,p$ を固定した集合です。[有限模型の商の証明](#prop-aqg19-finite-quotient)と同じく代表 $(x_1,x_0,p)=(y,0,p)$ が取れ、商射影 $(x_1,x_0,p)\mapsto(y,p)$ による引き戻しは $dp\wedge d(x_1-x_0)=\Omega_{\rm rest}$ なので、商形式は $dp\wedge dy$ です。任意の方向との組を零にする接ベクトルは、$p$ 方向と $y$ 方向を順に試せば両成分が零となるので非退化です。
 
 一方、二領域の符号をともに正にすると制限形式は $dp\wedge(dx_1+dx_0)$ になり、核は $\partial_{x_1}-\partial_{x_0}$ になります。同じ向きの並進を消そうとしても、その方向との組は $2w_p$ です。境界向きに基づく負号が、どの同時変換を消せるかを決定します。この計算は有限模型の整合であり、重力の全制約を貼り合わせたことを意味しません。
 <!-- solution-end -->
