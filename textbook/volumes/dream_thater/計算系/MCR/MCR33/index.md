@@ -32,7 +32,20 @@ $P+O=P$、$P+(-P)=O$ であり、$-P=(x_1,-y_1)$ です。$x_1=x_2$ の有限点
 <!-- formal-statement-start -->
 > **定義（楕円曲線暗号の領域パラメータ）**
 >
-> 素数 $p>3$、非特異な短いWeierstrass曲線 $E/\mathbb F_p$、有限点 $G\in E(\mathbb F_p)$、$G$ の素数位数 $n$ を固定する。$N=\#E(\mathbb F_p)=hn$ とし、正整数 $h$ は $n$ と互いに素とする。秘密スカラー $d$ は $1,\ldots,n-1$ の整数、公開点は $[d]G$ とする。座標の演算は法 $p$、スカラーの演算は法 $n$ で行う。
+> 素数 $p>3$ と非特異な短いWeierstrass曲線 $E/\mathbb F_p$ を固定する。
+> 有限点 $G$ の位数を素数 $n$ とし、正整数 $h$ は次の条件を満たす。
+
+$$
+G\in E(\mathbb F_p),\qquad N=\#E(\mathbb F_p)=hn,\qquad \gcd(h,n)=1.
+$$
+
+> 秘密スカラーと公開点は次の関係にある。
+
+$$
+1\le d<n,\qquad Q=[d]G.
+$$
+
+> 座標の演算は法 $p$、スカラーの演算は法 $n$ で行う。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-mcr33-parameters -->
@@ -121,7 +134,7 @@ $T=(5,0)$ は自分自身の逆元なので $[2]T=O$、$[3]T=T$ です。曲線�
 > **定義（ECDH鍵共有）**
 >
 > [楕円曲線暗号の領域パラメータ](#def-mcr33-parameters)を共有する。二者は独立一様な $d_A,d_B\in\{1,\ldots,n-1\}$ を選び、公開点 $Q_A=[d_A]G,Q_B=[d_B]G$ を交換する。受信点を正規の座標範囲・曲線式・非零性・$[n]Q=O$ で検査し、失敗なら中止する。成功なら共有点を次の式で計算する。
- 
+
 $$
 S_A=[d_A]Q_B,\qquad S_B=[d_B]Q_A.
 $$
