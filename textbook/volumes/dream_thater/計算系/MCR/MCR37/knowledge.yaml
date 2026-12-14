@@ -6,6 +6,7 @@ forward_references: []
 concepts:
   - id: cryptography.commitment-scheme
     name: "コミットメント方式"
+    aliases: ["コミットメント"]
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（コミットメント方式）"]
