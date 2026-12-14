@@ -12,7 +12,7 @@ chapters:
   - { id: PCP6, path: textbook/volumes/dream_thater/幾何系/PCP/PCP6, status: completed, title: "局所非崩壊 II：局所化・曲率上界・背理法" }
   - { id: PCP7, path: textbook/volumes/dream_thater/幾何系/PCP/PCP7, status: completed, title: "L長さ・第一変分・L測地線" }
   - { id: PCP8, path: textbook/volumes/dream_thater/幾何系/PCP/PCP8, status: completed, title: "L長さの第二変分とreduced distance不等式" }
-  - { id: PCP9, path: textbook/volumes/dream_thater/幾何系/PCP/PCP9, status: planned, title: "reduced volume単調性とrigidity" }
+  - { id: PCP9, path: textbook/volumes/dream_thater/幾何系/PCP/PCP9, status: completed, title: "reduced volume単調性とrigidity" }
   - { id: PCP10, path: textbook/volumes/dream_thater/幾何系/PCP/PCP10, status: planned, title: "point picking・parabolic rescaling・特異点極限" }
   - { id: PCP11, path: textbook/volumes/dream_thater/幾何系/PCP/PCP11, status: planned, title: "3次元kappa解の定義・pinching・非崩壊" }
   - { id: PCP12, path: textbook/volumes/dream_thater/幾何系/PCP/PCP12, status: planned, title: "kappa解の曲率比較・Harnack・局所微分評価" }

@@ -1,0 +1,35 @@
+chapter: AQG21
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG12, AQG13, AQG16, AQG20]
+concepts:
+  - id: aqg.null-constraint-pullback
+    name: 光的制約を解いた族への形式の引き戻し
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的制約を解いた族への形式の引き戻し）]
+    requires: [aqg.null-radius-integral-ivp, aqg.null-connection-ivp, aqg.lorentz-edge-potential]
+  - id: aqg.null-reparametrized-potential
+    name: 光的制約項と再媒介後のポテンシャル
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的制約項と再媒介後のポテンシャル）]
+    requires: [aqg.null-constraint-pullback, aqg.null-radius-integral-ivp]
+  - id: aqg.null-area-linear-response
+    name: 光的面積制約の線形応答
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（光的面積制約の線形応答）]
+    requires: [aqg.null-reparametrized-potential, aqg.null-radius-integral-ivp]
+  - id: aqg.null-radiative-pullback
+    name: 面積応答を含む放射2形式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積応答を含む放射2形式）]
+    requires: [aqg.null-area-linear-response, aqg.palatini-symplectic-current]
+  - id: aqg.null-product-reduction
+    name: 積座標での光的データの零方向簡約
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（積座標での光的データの零方向簡約）]
+    requires: [aqg.null-constraint-pullback, aqg.abelian-edge-reduction]
