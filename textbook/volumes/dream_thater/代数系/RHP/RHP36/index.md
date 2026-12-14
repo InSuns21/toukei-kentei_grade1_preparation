@@ -193,7 +193,7 @@ $$
 これが結論である。
 <!-- proof-end -->
 
-次数 $D\ge1$ の整係数微分作用素（総次数がちょうど $D$ の偏微分の線形結合）にも同じ下界を適用できる。各 $\alpha_i\le D$ の桁和は $(p-1)(1+\lfloor\log_p D\rfloor)$ 以下であり、非Archimedes三角不等式から作用素の値の付値は少なくとも
+次数 $D\ge1$ の整係数微分作用素（総次数がちょうど $D$ の偏微分の線形結合）にも同じ下界を適用できる。各 $\alpha_i\le D$ の桁和は $(p-1)(1+\lfloor\log_p D\rfloor)$ 以下であり、[非Archimedes三角不等式](../../ANF/ANF9/index.md#prop-anf9-ultrametric)から作用素の値の付値は少なくとも
 $$
 \gamma D-r(1+\lfloor\log_p D\rfloor)
 $$
