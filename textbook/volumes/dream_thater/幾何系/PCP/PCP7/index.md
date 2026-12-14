@@ -627,7 +627,7 @@ $$
 左辺は滑らかな曲線族の費用の微分です。[勾配の定義](../../GEO/GEO12/index.md#def-geo12-gradient) と $V$ の任意性により最初の勾配公式が成立します。$T$ は固定なので $2\sqrt T$ で割れば第二式です。
 <!-- proof-end -->
 
-平坦 Euclid 模型では [平坦 Euclid 空間の簡約距離](#prop-pcp7-flat-distance) を微分すると $\nabla l=(q-p)/(2T)$ です。最小曲線の終端速度も $(q-p)/(2T)$ で一致します。上の円の対蹠点の例では最小曲線の選択が切り替わり、簡約距離の左右微分は符号が異なります。したがって一般に終点の滑らかな最小曲線族を仮定せずに勾配公式を使うことはできません。
+平坦 Euclid 模型では [平坦 Euclid 空間の簡約距離](#prop-pcp7-flat-distance) を微分すると $\nabla l=(q-p)/(2T)$ です。最小曲線の終端速度も $(q-p)/(2T)$ で一致します。上の円の対蹠点の例では最小曲線の選択が切り替わり、簡約距離の左右微分は符号が異なります。したがって、終点について滑らかな最小曲線族が存在するという仮定は重要です。対蹠点では [最小 L長さの終点微分](#prop-pcp7-endpoint) の仮定が成立しません。
 
 ## 6. 演習
 
@@ -683,7 +683,7 @@ $$
 内積の微分を直接計算し、後退フローの公式と照合せよ。
 
 <!-- solution-start -->
-[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により $\operatorname{Ric}_{g_\tau}=g_{\rm unit}$ であり、後退フローの式を満たします。直接計算では
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) により $\operatorname{Ric}_{g_\tau}=g_{\rm unit}$ であり、後退フローの式を満たします。直接計算では
 
 $$
 \langle A,B\rangle_{s^2}=s(3+2s^2),
@@ -780,7 +780,7 @@ $$
 単位二次元球面上で $g_\tau=(2+2\tau)g_{\rm unit}$、$T=1$ とする。定点曲線の L測地線性と費用を求めよ。
 
 <!-- solution-start -->
-[定断面曲率空間の縮約公式](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) より $\operatorname{Ric}=g_{\rm unit}$ で、$R_\tau=2/(2+2\tau)=1/(1+\tau)$ です。これは空間的に一定なので $\nabla R_\tau=0$ です。定点曲線の $U$ は零であり、[L測地線方程式](#thm-pcp7-l-geodesic) の全項が零となります。
+[定断面曲率空間の Ricci 曲率とスカラー曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) より $\operatorname{Ric}=g_{\rm unit}$ で、$R_\tau=2/(2+2\tau)=1/(1+\tau)$ です。これは空間的に一定なので $\nabla R_\tau=0$ です。定点曲線の $U$ は零であり、[L測地線方程式](#thm-pcp7-l-geodesic) の全項が零となります。
 
 曲率項だけが残るため、[平方根時間による表示](#prop-pcp7-root-time) から
 
