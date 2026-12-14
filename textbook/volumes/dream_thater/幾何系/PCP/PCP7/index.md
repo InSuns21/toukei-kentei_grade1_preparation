@@ -37,6 +37,7 @@ $$
 > $X=d\gamma/d\tau$ は各滑らかな区間の内部で評価する。
 <!-- formal-statement-end -->
 
+<!-- definition-example-start: def-pcp7-l-length -->
 **定義の確認**：固定標準計量の $\mathbb R$ は曲率零の Ricci フローです。
 
 $T=1$、$\gamma(\tau)=2\sqrt{\tau}$ は $p=0,q=2$ を結び、$c(s)=2s$ は端まで滑らかです。
@@ -49,6 +50,7 @@ $$
 $$
 
 曲線は $\tau=0$ で通常の微分可能性を持ちませんが、費用は有限です。一方、$R_\tau$ は負になり得るので L長さは一般に非負の距離ではありません。時間の進み方も費用の一部です。
+<!-- definition-example-end -->
 
 ## 2. 平方根時間で原点の特異性を取り除く
 
@@ -339,6 +341,7 @@ $\tau>0$ では $D_sU=2X+4\tau D_\tau X$、$4s\operatorname{Ric}^\sharp(U)=8\tau
 逆方向は同じ変形を戻し、連続性により $s=0$ まで延長します。
 <!-- proof-end -->
 
+<!-- definition-example-start: def-pcp7-l-geodesic -->
 **定義の確認**：平坦な Euclid 空間では $\operatorname{Ric}=0$、$R=0$、$D_sU=dU/ds$ です。
 
 任意の $p,v$ に対して $c(s)=p+sv$ は端まで滑らかで $dU/ds=0$。
@@ -346,6 +349,7 @@ $\tau>0$ では $D_sU=2X+4\tau D_\tau X$、$4s\operatorname{Ric}^\sharp(U)=8\tau
 [L測地線方程式](#thm-pcp7-l-geodesic) により全ての固定端点変分で第一変分が零なので、$\gamma(\tau)=p+\sqrt{\tau}v$ は L測地線です。
 
 $v\ne0$ なら $X=v/(2\sqrt\tau)$ は発散しますが、$\sqrt\tau X=v/2$ は有限です。
+<!-- definition-example-end -->
 
 平方根時間の方程式は原点でも通常の二階常微分方程式です。初期データは $c(0)=p$ と $U(0)=2v$、すなわち $\lim_{\tau\downarrow0}\sqrt\tau X=v$ で指定できます。局所座標の加速度について解けば滑らかな右辺を持つ一階連立系となります。ここでいう初速度は $\tau$ の通常の微分とは違います。
 
@@ -421,6 +425,7 @@ $$
 最後に $2S$ で割ると $l=|q-p|^2/(4T)$ を得ます。
 <!-- proof-end -->
 
+<!-- definition-example-start: def-pcp7-reduced-distance -->
 **定義の確認**：例えば $p=(0,0),q=(3,4),T=4$ では最小曲線の速度は平方根時間で $(3/2,2)$、費用は $25/4$ です。
 
 規格化分母は $4$ なので $l=25/16$ となります。
@@ -432,6 +437,7 @@ $$
 $k=0,-1$ が同じ最小値を与えます。
 
 下限は $\pi^2/(2\sqrt T)$、簡約距離は $\pi^2/(4T)$ です。
+<!-- definition-example-end -->
 
 [PCP1 の平坦熱核](../PCP1/index.md#def-pcp1-log-density) の指数にも $|q-p|^2/(4T)$ が現れました。この一致が後で $e^{-l}$ を使う動機になります。一般のフローで対数密度と簡約距離が等しいという意味ではありません。
 
