@@ -1,0 +1,35 @@
+chapter: AQG19
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG18, GMECH4, GMECH5]
+concepts:
+  - id: aqg.lorentz-edge-frame
+    name: 角のLorentzエッジモード
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（角のLorentzエッジモード）]
+    requires: [aqg.lorentz-corner-current]
+  - id: aqg.lorentz-edge-potential
+    name: Lorentzエッジ拡張ポテンシャル
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Lorentzエッジ拡張ポテンシャル）]
+    requires: [aqg.lorentz-edge-frame, aqg.palatini-symplectic-current]
+  - id: aqg.lorentz-edge-cancellation
+    name: Lorentzエッジ項による角電荷の相殺
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Lorentzエッジ項による角電荷の相殺）]
+    requires: [aqg.lorentz-edge-potential, aqg.lorentz-corner-current]
+  - id: aqg.edge-right-charge
+    name: 参照枠の右作用と表面電荷
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（参照枠の右作用と表面電荷）]
+    requires: [aqg.lorentz-edge-cancellation, aqg.fixed-lorentz-surface-charge]
+  - id: aqg.abelian-edge-reduction
+    name: 可換エッジ模型の簡約
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（可換エッジ模型の簡約）]
+    requires: [aqg.lorentz-edge-cancellation, mechanics.regular-momentum-level-tangent, mechanics.marsden-weinstein-reduction]
