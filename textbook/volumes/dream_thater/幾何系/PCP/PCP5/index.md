@@ -187,7 +187,16 @@ $$
 
 各平滑化を多様体へ戻して有限和 $u_\varepsilon$ を作ると、滑らかで非負、一様に $v$ に収束し、[共変微分によるSobolevノルム](../../GA/GA2/index.md#prop-ga2-intrinsic-h1) により勾配も $L^2$ で収束します。
 
-逆三角不等式により $a_\varepsilon=\|u_\varepsilon\|_2$ は1に収束するので、小さい $\varepsilon$ では正です。$v_\varepsilon=u_\varepsilon/a_\varepsilon$ とすれば二乗積分は1です。差を
+有限体積なので一様収束は $L^2$ 収束を導きます。$L^2$ ノルムに [逆三角不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-reverse-triangle-inequality) を適用すると
+
+$$
+|a_\varepsilon-1|
+=\big|\|u_\varepsilon\|_2-\|v\|_2\big|
+\le\|u_\varepsilon-v\|_2
+\longrightarrow0
+$$
+
+です。ただし $a_\varepsilon=\|u_\varepsilon\|_2$ です。従って小さい $\varepsilon$ では $a_\varepsilon>0$ です。$v_\varepsilon=u_\varepsilon/a_\varepsilon$ とすれば二乗積分は1です。差を
 
 $$
 v_\varepsilon-v
