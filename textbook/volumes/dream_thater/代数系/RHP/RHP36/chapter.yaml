@@ -1,0 +1,25 @@
+id: "RHP36"
+title: "局所CM jetの利得と鋭い証人"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP9, RHP10, RHP12, RHP35]
+official_scope: []
+learning_objectives:
+  - 惰性・分岐の局所尺度とFrobenius級数を導出する
+  - 有限次数の合同から全微分の付値下界と方向変更費用を計算する
+  - 最低次数の単元係数による証人を構成し六・十二コピーの補正と区別する
+  - 分岐の列数と整数格子の補正を同じ局所データ上で追う
+definitions:
+  - { id: RHP36-DEF-01, name: "非分解CMの局所尺度" }
+theorems:
+  - { id: RHP36-PROP-01, name: "尺度変更後のFrobenius級数" }
+  - { id: RHP36-THM-01, name: "有限次数の局所ジェット下界" }
+  - { id: RHP36-PROP-02, name: "線形合同の方向変更費用" }
+  - { id: RHP36-THM-02, name: "最低次数の係数証人" }
+  - { id: RHP36-PROP-03, name: "分岐の列数と次数" }
+canonical_examples: ["惰性と分岐の尺度", "指数整係数化", "単元係数の証人", "分岐の列数"]
+problem_patterns: [RHP36-A1, RHP36-A2, RHP36-A3, RHP36-A4, RHP36-B1, RHP36-B2, RHP36-B3, RHP36-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
