@@ -9,6 +9,7 @@ learning_objectives:
   - 変動計量の内積の微分から第一変分の境界項とRicci曲率項を導出できる
   - 停留性とL測地線方程式の同値性を証明できる
   - 平坦模型の簡約距離を最小化で導出し終点速度と勾配を照合できる
+  - 閉多様体上の最小曲線の存在と正則性を変分法で証明できる
   - 滑らかな最小曲線族という終点勾配公式の仮定を説明できる
 definitions:
   - { id: PCP7-DEF-01, name: "Perelmanの L長さ" }
@@ -20,6 +21,7 @@ theorems:
   - { id: PCP7-THM-01, name: "L長さの第一変分公式" }
   - { id: PCP7-THM-02, name: "L測地線方程式" }
   - { id: PCP7-PROP-03, name: "平坦 Euclid 空間の簡約距離" }
+  - { id: PCP7-THM-03, name: "閉多様体上の最小 L測地線の存在" }
   - { id: PCP7-PROP-04, name: "最小 L長さの終点微分" }
 canonical_examples: [平坦直線, Euclid空間, 平坦円, 丸い球面]
 problem_patterns: [PCP7-A01, PCP7-A02, PCP7-A03, PCP7-A04, PCP7-B01, PCP7-B02, PCP7-B03, PCP7-C01]
