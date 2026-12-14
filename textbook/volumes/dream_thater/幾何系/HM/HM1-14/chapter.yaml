@@ -2,7 +2,7 @@ id: "HM1-14"
 title: "楕円曲線の直線Lagrange部分多様体とdual torusの線束"
 volume: foundations
 status: supplementary
-prerequisites: [HM1-13, HM1-03]
+prerequisites: [HM1-13, HM1-03, CA9]
 official_scope: []
 learning_objectives:
   - 整数傾き直線の交点数と次数を計算できる
