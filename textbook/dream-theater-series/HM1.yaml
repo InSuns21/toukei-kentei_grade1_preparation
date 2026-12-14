@@ -47,7 +47,7 @@ chapters:
     title: "多角形計数と高次$\\mu^k$、境界分裂から$A_\\infty$恒等式"
   - id: HM1-11
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-11
-    status: planned
+    status: completed
     title: "向き・spin・grading・局所系と符号の管理"
   - id: HM1-12
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-12

@@ -1,0 +1,26 @@
+id: "HM1-11"
+title: "向き・spin・grading・局所系と符号の管理"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-10]
+official_scope: []
+learning_objectives:
+  - 曲線の向きとspin構造の区別を二重被覆で説明できる
+  - Fredholm作用素の行列式線と整合的向き付けの役割を説明できる
+  - grading変更による交点次数の変化を計算できる
+  - 局所系の輸送と多角形の係数写像を計算できる
+  - 向き付けの解析的条件から符号付き境界恒等式を導ける
+definitions:
+  - { id: HM1-11-DEF-01, name: "曲線のspin構造" }
+  - { id: HM1-11-DEF-03, name: "曲線上の局所系" }
+  - { id: HM1-11-DEF-04, name: "多角形の局所系係数" }
+theorems:
+  - { id: HM1-11-PROP-01, name: "曲線のgrading変更と演算次数" }
+  - { id: HM1-11-PROP-02, name: "境界分裂と局所系輸送の合成" }
+  - { id: HM1-11-THM-01, name: "符号付き多角形境界恒等式" }
+canonical_examples: [閉曲線の二つのspin構造, 有限次元作用素の行列式線, 非可換な局所系係数]
+problem_patterns: [HM1-11-A01, HM1-11-A02, HM1-11-A03, HM1-11-A04, HM1-11-B01, HM1-11-B02, HM1-11-B03, HM1-11-B04, HM1-11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
