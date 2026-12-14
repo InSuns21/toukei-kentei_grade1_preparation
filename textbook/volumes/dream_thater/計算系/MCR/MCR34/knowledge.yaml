@@ -1,7 +1,7 @@
 chapter: MCR34
 scope: dream-theater
 coverage: complete
-prerequisites: [MCR33, EC4, FLD3]
+prerequisites: [MCR33, EC4, FLD3, BSD8]
 forward_references: []
 concepts:
   - id: cryptography.pairing
@@ -16,12 +16,12 @@ concepts:
     introduction: formal
     introduction_aliases: ["定義（Miller関数）"]
     requires: [elliptic-curve.pic-zero-group, elliptic-curve.rational-function]
-  - id: cryptography.weil-pairing
-    name: "Weilペアリング"
+  - id: cryptography.weil-divisor-evaluation
+    name: "Weilペアリングの因子評価表示"
     kind: definition
     introduction: formal
-    introduction_aliases: ["定義（Weilペアリング）"]
-    requires: [cryptography.miller-function, elliptic-curve.n-torsion]
+    introduction_aliases: ["定義（Weilペアリングの因子評価表示）"]
+    requires: [cryptography.miller-function, elliptic-curve.weil-pairing]
   - id: cryptography.tate-pairing
     name: "Tateペアリングと最終冪乗"
     kind: definition
@@ -45,7 +45,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（Weilペアリングの双線形性と交代性）"]
-    requires: [cryptography.weil-pairing]
+    requires: [cryptography.weil-divisor-evaluation]
   - id: cryptography.tate-power
     name: "Tateペアリングの商群と最終冪乗"
     kind: theorem
