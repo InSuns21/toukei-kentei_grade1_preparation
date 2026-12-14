@@ -229,13 +229,26 @@ $$
 \Theta_{\rm rad}(\delta)=\frac1{2\kappa_G}\int_0^L R\,g(\dot Z,\delta Z)dV.
 $$
 
-$g(X,Y)=g_{\alpha\beta}X^\alpha Y^\beta$ と略記します。形状座標の計量に対応するLevi-Civita接続を $\nabla$ とし、曲線に沿った微分を $\nabla_V U^\alpha=\dot U^\alpha+\Gamma^\alpha_{\beta\gamma}\dot Z^\beta U^\gamma$ と書きます。ここで $\Gamma$ は $g$ の接続係数であり、角のブースト角ではありません。計量両立性は内積の微分を二つの共変微分に分けられること、捩率零は交換するパラメータ方向で混合微分が交換することを意味します（[Levi-Civita接続の計量両立性と捩率零](../../../幾何系/GEO/GEO13/index.md#thm-geo13-levi-civita-existence)）。
+$g(X,Y)=g_{\alpha\beta}X^\alpha Y^\beta$ と略記します。形状座標の計量に対応するLevi-Civita接続を $\nabla$ とし、曲線に沿った微分は
+
+$$
+\nabla_V U^\alpha=\dot U^\alpha+\Gamma^\alpha_{\beta\gamma}\dot Z^\beta U^\gamma
+$$
+
+と書きます。ここで $\Gamma$ は $g$ の接続係数であり、角のブースト角ではありません。計量両立性は内積の微分を二つの共変微分に分けられること、捩率零は交換するパラメータ方向で混合微分が交換することを意味します（[Levi-Civita接続の計量両立性と捩率零](../../../幾何系/GEO/GEO13/index.md#thm-geo13-levi-civita-existence)）。
 
 <a id="prop-aqg21-radiative-pullback"></a>
 
 <!-- formal-statement-start -->
 > **命題（面積応答を含む放射2形式）**
-> 固定 $V$ 区間の形状曲線 $Z$ と正値制約解 $R$ の滑らかな族について、$U=\delta_1Z,\ W=\delta_2Z,\ X_U=\delta_1 R,\ X_W=\delta_2 R$ とする。$\Theta_{\rm rad}$ の外微分は
+> 固定 $V$ 区間の形状曲線 $Z$ と正値制約解 $R$ の滑らかな族について、二つの変分を次のように表す。
+
+$$
+U=\delta_1Z,\quad W=\delta_2Z,\quad
+X_U=\delta_1 R,\quad X_W=\delta_2 R.
+$$
+
+> $\Theta_{\rm rad}$ の外微分は
 
 $$
 \begin{aligned}
