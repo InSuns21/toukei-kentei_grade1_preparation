@@ -300,6 +300,10 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 
 ## 6. 状態と今後の更新
 
+### 2026-12-15：独立したOpenAI ERH経路
+
+OpenAIの12/11付原稿（12/12公開）とfamily 384は任意数体のERHおよびRH・原始Dirichlet GRH・有限位数Hecke/Artin L関数に関する五命題を対象とする。これを[ERH全60講の独立PLAN](../plans/DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)に分離し、[ATG76講](../plans/DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の幾何汎関数・アデール比較を再利用する。RHPの52講と五残存責務は維持し、OpenAI経路の形式検証をRHP固有の証明責務の完了根拠にしない。ERH60で両者の解析的還元、重複度、上界、非消滅構成、積公式を対比する。Alpögeの12/7追加発表は既存11月の形式証明とは別に、公開ソースと検証範囲を追跡する。追加責務が明確になった場合はRHPの講数も理由付きで改訂可能。
+
 RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜52を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
 
 **現行52講（12/13改訂、既存34講＋追加18講）**。11/28時点では34講を維持したが、新文献から具体的な未照合の中心問いを追加した。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。全体講数はANF22+IWA20+AFR24+RHP52=118講。
