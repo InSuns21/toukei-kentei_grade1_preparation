@@ -40,7 +40,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（簡約2形式の行列反転）**
-> 開座標領域上の滑らかな閉2形式 $\Omega$ が非退化であるとする。係数行列を $M_{ij}=\Omega(\partial_i,\partial_j)$、関数 $F$ の偏微分の列を $\nabla F$ とする。$\Omega(X_F,W)=-\mathbb dF(W)$ を満たす方向は一意であり、括弧は
+> $\mathbb R^{2n}$（$n\ge1$）の開座標領域上の滑らかな閉2形式 $\Omega$ が非退化であるとする。係数行列を $M_{ij}=\Omega(\partial_i,\partial_j)$、滑らかな実数値関数 $F,G$ の偏微分の列をそれぞれ $\nabla F,\nabla G$ とする。$\Omega(X_F,W)=-\mathbb dF(W)$ を満たす方向は一意であり、括弧は
 
 $$
 X_F=M^{-1}\nabla F,\qquad
@@ -194,7 +194,20 @@ $$
 -\frac{A\,\mathbb ds\wedge\mathbb dt+s\,\mathbb dA\wedge\mathbb dt}{60\kappa_G}.
 $$
 
-閉性は[外微分の二乗が零](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)となることから従います。$p=A/\kappa_G$、$P=-As/(60\kappa_G)$ とすると逆変換は $A=\kappa_G p,\ s=-60P/p$。$p>0$ で双方滑らかなので $(\chi,p,t,P)$ は座標になります。この座標では $\Theta=p\mathbb d\chi+P\mathbb dt$。2形式は $\mathbb dp\wedge\mathbb d\chi+\mathbb dP\wedge\mathbb dt$ となります。座標順 $(\chi,p,t,P)$ で係数行列は $-J$ を二つ並べたブロック対角行列であり、各ブロックの二乗が $-I$（$I$ は2次の単位行列）なので可逆です。従って[行列による非退化性の判定](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)により非退化です。
+閉性は[外微分の二乗が零](../../../幾何系/GEO/GEO7/index.md#thm-geo7-d-square-zero)となることから従います。新しい運動量を
+
+$$
+p=A/\kappa_G,\qquad P=-As/(60\kappa_G)
+$$
+
+とすると逆変換は $A=\kappa_G p,\ s=-60P/p$ です。$p>0$ で双方滑らかなので $(\chi,p,t,P)$ は座標になります。この座標では
+
+$$
+\Theta=p\mathbb d\chi+P\mathbb dt,\qquad
+\Omega=\mathbb dp\wedge\mathbb d\chi+\mathbb dP\wedge\mathbb dt.
+$$
+
+座標順 $(\chi,p,t,P)$ で係数行列は $-J$ を二つ並べたブロック対角行列であり、各ブロックの二乗が $-I$（$I$ は2次の単位行列）なので可逆です。従って[行列による非退化性の判定](../../../基礎科目/LA/LA3E/index.md#prop-la3e-bilinear-nondegenerate-matrix)により非退化です。
 
 [SYM4の正準座標の括弧](../../../幾何系/SYM/SYM4/index.md#prop-sym4-coordinate-bracket)を $\omega=-\Omega$ に適用すると $\{\chi,p\}=\{t,P\}=1$ です。よって
 
@@ -261,8 +274,8 @@ $$
 >
 > とする。プライムは $d/dV$、$F_f(Z)=\int_0^L fZ\,dV$、$f$ は滑らかな実関数とする。形状 $Z$ と全ての許容方向は各項で同じ端点条件を満たすものとする。
 > 
-> 1. 両端零の空間では核は零だが、$\Omega_0(X_f,W)=-\mathbb dF_f(W)$ が解を持つ必要十分条件は $\int_0^L f\,dV=0$ である。
-> 2. $U(L)=-U(0)$ を満たす空間では任意の $f$ に対して解が一意に存在し、
+> 1. $U(0)=U(L)=0$ を満たす空間では核は零だが、$\Omega_0(X_f,W)=-\mathbb dF_f(W)$ が解を持つ必要十分条件は $\int_0^L f\,dV=0$ である。
+> 2. $U(L)=-U(0)$ を満たす空間では任意の $f$ に対して同じ反転方程式の解 $X_f$ が一意に存在し、
 
 $$
 X_f(V)=-\frac{\kappa_G}{2R_0}\int_0^L
@@ -359,7 +372,7 @@ $$
 
 これは同じ有限個の観測量の滑らかな関数です。異なる有限集合を使う場合は両方の集合を合わせます。$y_i$ が独立な座標である必要はありません。もし $H$ に二通りの表示があっても、全許容方向への微分 $\mathbb dH$ は同じなので一意な $X_H$ と括弧は表示に依存しません。
 
-以下では $h,k,l$ をそれぞれ観測量 $h(y),k(y),l(y)$ の略記としてJacobi恒等式を検算します。$C_{ij}$ は定数なので、積の微分は $\partial_a(h_i C_{ij}k_j)=C_{ij}(h_{ia}k_j+h_i k_{ja})$ です。総和を明示すると $\{\{h,k\},l\}$ は
+以下では $h,k,l$ をそれぞれ観測量 $h(y),k(y),l(y)$ の略記としてJacobi恒等式を検算します。$C_{ij}$ は定数なので、固定した $i,j$ に対する積の微分は $\partial_a(h_i C_{ij}k_j)=C_{ij}(h_{ia}k_j+h_i k_{ja})$ です。総和を明示すると $\{\{h,k\},l\}$ は
 
 $$
 \sum_{a,b,i,j} C_{ab}C_{ij}
@@ -571,7 +584,18 @@ $$
 -\frac{A^2\mathbb ds\wedge\mathbb dt+2As\mathbb dA\wedge\mathbb dt}{60\kappa_G}.
 $$
 
-$A^2$ の微分は $2A\mathbb dA$ なので混合項が不可欠です。外微分を取ると二項はそれぞれ $-2A\mathbb dA\wedge\mathbb ds\wedge\mathbb dt/(60\kappa_G)$ とその反対符号になり閉性が確認できます。
+$A^2$ の微分は $2A\mathbb dA$ なので混合項が不可欠です。外微分を取ると、角項は零となり、残る二項は
+
+$$
+\begin{aligned}
+\mathbb d\Omega
+&=-\frac{2A}{60\kappa_G}\mathbb dA\wedge\mathbb ds\wedge\mathbb dt
+-\frac{2A}{60\kappa_G}\mathbb ds\wedge\mathbb dA\wedge\mathbb dt\\
+&=0.
+\end{aligned}
+$$
+
+ここで $\mathbb dA\wedge\mathbb dA=0$ と外積の反対称性を使いました。
 
 [面積依存二モードの閉形式模型](#prop-aqg22-closed-mode-model)と同じ方法で座標を取り直します。
 
