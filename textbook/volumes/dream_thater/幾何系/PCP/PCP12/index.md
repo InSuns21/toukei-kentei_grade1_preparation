@@ -1,0 +1,423 @@
+# PCP12 kappa解の曲率比較・Harnack・局所微分評価
+
+## 1. 一点の曲率からどこまで制御できるか
+
+[3次元κ解](../PCP11/index.md#def-pcp11-kappa-solution) は特異点を拡大して得られる模型です。前講では各有限時間区間の曲率が有界であることを条件にしました。しかしその上界は解ごとに異なります。異なる模型を比較するには、基点の曲率だけを使って周辺の曲率を一様に抑える必要があります。
+
+以下、固定した $\kappa>0$ に対する3次元κ解 $g(t)$、$t\le0$ を考えます。$R$ はスカラー曲率、$q=|\mathrm{Rm}|$ は曲率テンソルノルム、$d_t$ は時刻 $t$ の距離です。前講の非負固有値の計算から $q\le R\le\sqrt3 q$ です。基点 $(p,t_0)$ では $Q=R(p,t_0)>0$ と置きます。
+
+[κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) を使うと
+
+$$
+\widehat g(s)=Qg(t_0+s/Q)
+$$
+
+で基点曲率は1になります。拡大後の距離は $\widehat d_0=\sqrt Q\,d_{t_0}$ です。したがって元の距離 $d_{t_0}(p,y)$ がいくらであっても、積 $\sqrt Q\,d_{t_0}(p,y)$ が同じなら基点曲率から見た相対的な距離は同じです。
+
+## 2. 時間をずらした曲率比較
+
+[古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) を $V=0$ に適用すると $R_t\ge0$ です。また $\operatorname{Ric}\ge0$ なので、フロー方程式から固定した接ベクトル $w$ に対して
+
+$$
+\partial_t g(t)(w,w)=-2\operatorname{Ric}(w,w)\le0.
+$$
+
+従って $a\le s\le b$ なら $g(s)\le g(a)$ が二次形式として成立します。曲線の長さを取って下限を取ると $d_b\le d_a$ です。時間が進むと球が点集合として広がる向きに注意します。
+
+<a id="prop-pcp12-two-time"></a>
+
+<!-- formal-statement-start -->
+> **命題（κ解の二時刻曲率比較）**
+>
+> 3次元κ解の任意の点 $x,y$ と時刻 $a<b\le0$ に対して
+
+$$
+R(x,a)\le R(y,b)\exp\left(\frac{d_a(x,y)^2}{2(b-a)}\right).
+$$
+
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+完備性と [Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により時刻 $a$ の最短測地線を取ります。これを区間 $[a,b]$ に等速で配分した曲線 $\gamma$ とすると
+
+$$
+|\dot\gamma(s)|_{g(a)}=\frac{d_a(x,y)}{b-a}.
+$$
+
+計量の単調性により $\gamma$ の速度の二乗は、時刻 $s$ の計量で測ってもこの右辺の二乗以下です。
+
+[古代解の経路に沿う曲率比較](../../RFL/RFL16/index.md#prop-rfl16-path-comparison) の仮定である曲率の正値性はκ解の定義で成立します。従って
+
+$$
+\log R(y,b)-\log R(x,a)
+\ge-\frac12\int_a^b|\dot\gamma(s)|_{g(s)}^2ds
+\ge-\frac{d_a(x,y)^2}{2(b-a)}.
+$$
+
+指数を取り、正の曲率で割ると結論です。$b=0$ のときは中間時刻から滑らかな極限を取れます。
+<!-- proof-end -->
+
+同じ点なら指数は1です。異なる点を固定したまま $b-a$ を0に近づけると指数の上界が発散します。この議論だけでは同時刻の曲率比較は得られません。
+
+## 3. 同時刻の距離比較
+
+同じ基点曲率1に揃えた全κ解について、距離が有限の領域で曲率が一様有界になることが必要です。ここには Harnack とは別の幾何学的入力があります。
+
+Kleiner–Lott, [Notes on Perelman's papers](https://math.berkeley.edu/~lott/ricciflow/perelman), Geometry & Topology 12 (2008), Corollary 42.1 (1) の二方向を用います。半径を $r$、中心を $z$ とすると、規格化体積 $r^{-3}\operatorname{Vol}B_t(z,r)$ の正の下界と規格化曲率 $r^2R(z,t)$ の有限上界が互いを制御する結果です。具体的には、固定した次元と非崩壊定数に対し、任意の $A>0$ に対する $v(A)>0$ と任意の $v>0$ に対する有限の $C(v)$ が存在し、
+
+$$
+r^2R(z,t)\le A
+\ \Longrightarrow\
+r^{-3}\operatorname{Vol}B_t(z,r)\ge v(A),
+$$
+
+$$
+r^{-3}\operatorname{Vol}B_t(z,r)\ge v
+\ \Longrightarrow\
+r^2R(z,t)\le C(v).
+$$
+
+この結果は外部定理として使います。原典の第一方向（体積下界から曲率上界）の証明では点選択・拡大極限と Proposition 41.13 の非コンパクト解の体積成長に関する定理を用います。逆方向では体積比が中間値になる尺度で拡大し、平坦極限と全尺度非崩壊の矛盾を用います。次講の漸近縮小解の構成や標準近傍定理は前提にしません。体積成長に関する原典の結果は §41 の独立の議論からの入力であり、次講でその結論を再び扱う際に本講の距離比較から逆向きに証明したことにはしません。
+
+PCP11のノルム版の非崩壊は、スカラー曲率が $r^{-2}$ 以下なら $q\le R$ によって原典のスカラー版の条件を満たします。完備・古代・正スカラー・非負曲率作用素・有限区間曲率有界の条件も満たしています。ここから具体的な距離比較を導きます。
+
+<a id="thm-pcp12-distance"></a>
+
+<!-- formal-statement-start -->
+> **定理（κ解の有界距離での曲率上界）**
+>
+> $\kappa>0$ にのみ依存する有限値の非減少関数 $\omega:[0,\infty)\to[1,\infty)$ が存在する。任意の3次元κ解、任意の同時刻の点 $p,y$ で
+
+$$
+R(y,t)\le R(p,t)\omega\left(\sqrt{R(p,t)}\,d_t(p,y)\right).
+$$
+
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+基点の単位球の体積下界を得て、その球を離れた点の大きい球に含めます。Ricci 曲率非負の体積比較によって離れた点の単位球の体積も下から抑え、原典の逆方向を適用します。
+
+<!-- proof-start -->
+### 証明
+
+[κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) で時刻を0、基点の曲率を1にします。以降この規格化計量で考えます。
+
+上記 Corollary 42.1 (1) の曲率上界から体積下界への方向に $A=r=1$ を代入すると
+
+$$
+\operatorname{Vol}B_0(p,1)\ge v(1)=v_0>0.
+$$
+
+$d_0(p,y)\le D$ とします。三角不等式から $B_0(p,1)\subset B_0(y,D+1)$ です。非負 Ricci 曲率の下での Bishop–Gromov 体積比較（半径を大きくすると体積を半径の3乗で割った値は非増加）を、中心 $y$ と半径 $1,D+1$ に適用します。
+
+$$
+\operatorname{Vol}B_0(y,1)
+\ge\frac{\operatorname{Vol}B_0(y,D+1)}{(D+1)^3}
+\ge\frac{v_0}{(D+1)^3}.
+$$
+
+Corollary 42.1 (1) の体積下界から曲率上界への方向を半径1で使うと
+
+$$
+R(y,0)\le C(v_0/(D+1)^3).
+$$
+
+各 $D$ に対して、基点曲率1の全κ解とその距離 $D$ 以下の点の曲率の上限、および1の大きい方を $\omega(D)$ と取ります。今の評価で有限であり、対象集合は $D$ とともに広がるため非減少です。クラスが空なら1と取ればよいです。
+
+規格化を戻すと曲率の比は $R(y,t)/R(p,t)$、距離は $\sqrt{R(p,t)}d_t(p,y)$ となり結論が従います。
+<!-- proof-end -->
+
+この関数の数値や増大速度はここでは求めていません。球面・円柱では同じ時刻のスカラー曲率は空間的に一定なので $\omega=1$ で足ります。一般のκ解にその定数を共通使用できるとは限りません。
+
+## 4. 曲率上界を時間方向へ延ばし、微分を評価する
+
+同時刻の評価を過去側の動く球へ延ばします。任意の $s\le t_0$ と $y\in B_s(p,Q^{-1/2})$ について $d_{t_0}(p,y)\le d_s(p,y)<Q^{-1/2}$ です。さらに固定点の $R_s\ge0$ と [κ解の有界距離での曲率上界](#thm-pcp12-distance) によって
+
+$$
+q(y,s)\le R(y,s)\le R(y,t_0)\le Q\omega(1).
+$$
+
+時間区間を $[t_0-Q^{-1},t_0]$ に制限すれば、曲率上界・半径・時間幅がすべて $Q$ から決まります。
+
+<a id="thm-pcp12-derivatives"></a>
+
+<!-- formal-statement-start -->
+> **定理（κ解の尺度不変な局所微分評価）**
+>
+> 各整数 $m\ge1$ について $\kappa,m$ のみに依存する定数 $D_m$ が存在し、3次元κ解の任意の $(p,t_0)$、$Q=R(p,t_0)$ に対して
+
+$$
+|\nabla^m\mathrm{Rm}|(y,t_0)\le D_m Q^{1+m/2}
+\quad(d_{t_0}(p,y)\le Q^{-1/2}/2).
+$$
+
+> 特に $\kappa$ のみから定まる正定数 $\eta$ により基点で
+
+$$
+|\nabla R|\le\eta R^{3/2},\qquad
+0\le\partial_tR\le\eta R^2.
+$$
+
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+$W=\omega(1)$、$r=Q^{-1/2}$、$K=QW$ とします。時間を $u=s-(t_0-Q^{-1})$ に移すと区間は $[0,Q^{-1}]$ です。上で示した動く半径 $r$ の球の曲率上界は $K$ です。完備性もあるので [Shi の高階局所導関数評価](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) を適用できます。終端の $u=Q^{-1}$ では
+
+$$
+\begin{aligned}
+|\nabla^m\mathrm{Rm}|
+&\le C_{3,m}K(1/u+K+r^{-2})^{m/2}\\
+&=C_{3,m} WQ\big((2+W)Q\big)^{m/2}.
+\end{aligned}
+$$
+
+従って $D_m=C_{3,m}W(2+W)^{m/2}$ です。
+
+計量と接続は共変微分について整合しているため、スカラー曲率を取る二重縮約と共変微分は交換します。点で正規直交枠を選ぶと $\nabla_a R$ は9個の $\nabla_a\mathrm{Rm}_{ijij}$ の和です。Cauchy–Schwarz 不等式で和の二乗は各項の二乗和の9倍以下となります。添字 $a$ で和を取って
+
+$$
+|\nabla R|\le3|\nabla\mathrm{Rm}|.
+$$
+
+さらに $\Delta R$ は27個の $\nabla_a\nabla_a\mathrm{Rm}_{ijij}$ の和ですから
+
+$$
+|\Delta R|\le\sqrt{27}\,|\nabla^2\mathrm{Rm}|.
+$$
+
+非負 Ricci 曲率の固有値 $\rho_i\ge0$ の和は $R$ なので $|\operatorname{Ric}|^2=\sum_i\rho_i^2\le R^2$ です。[スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) に代入し、基点で
+
+$$
+\partial_tR=\Delta R+2|\operatorname{Ric}|^2
+\le(\sqrt{27}D_2+2)Q^2.
+$$
+
+下界0は [古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) です。従って $\eta=\max(3D_1,\sqrt{27}D_2+2,1)$ と取れます。
+<!-- proof-end -->
+
+なぜ指数が $3/2$ と2になるのでしょうか。計量を定数 $Q$ 倍にすると接続は変わらず、スカラー曲率は $Q^{-1}$ 倍です。勾配ノルムは逆計量による縮約でさらに $Q^{-1/2}$ 倍されます。時間は $s=Q(t-t_0)$ なので微分はさらに $Q^{-1}$ 倍されます。したがって
+
+$$
+\frac{|\widehat\nabla\widehat R|}{\widehat R^{3/2}}
+=\frac{|\nabla R|}{R^{3/2}},
+\qquad
+\frac{\partial_s\widehat R}{\widehat R^2}
+=\frac{\partial_tR}{R^2}.
+$$
+
+例えば前講の丸球面では $R=6/(a-4t)$ なので空間微分は0、時間微分は $24/(a-4t)^2$、比は $2/3$ です。円柱では $R=2/(b-2t)$、時間微分は $4/(b-2t)^2$ なので比は1です。
+
+## 5. 微分評価で近くの曲率を両側から挟む
+
+曲率が正なので逆平方根と逆数を使うことができます。これらは曲率の大小を長さと時間の尺度へ変換した量です。
+
+<a id="prop-pcp12-inverse"></a>
+
+<!-- formal-statement-start -->
+> **命題（逆曲率尺度の局所比較）**
+>
+> 3次元κ解で上の微分評価の定数を $\eta>0$ とする。同時刻の点 $p,y$ について $Q=R(p,t)$、$u=\eta\sqrt Q\,d_t(p,y)/2$ と置く。$u<1$ なら
+
+$$
+\frac{Q}{(1+u)^2}\le R(y,t)\le\frac{Q}{(1-u)^2}.
+$$
+
+> 固定した点 $p$ の時刻 $s\le t$ では
+
+$$
+\frac{R(p,t)}{1+\eta R(p,t)(t-s)}
+\le R(p,s)\le R(p,t).
+$$
+
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+[κ解の尺度不変な局所微分評価](#thm-pcp12-derivatives) は基点を任意に選べるので、全点で
+
+$$
+|\nabla(R^{-1/2})|
+=\tfrac12 R^{-3/2}|\nabla R|\le\eta/2.
+$$
+
+固定した時刻の最短測地線に沿って積分すると
+
+$$
+|R(y,t)^{-1/2}-Q^{-1/2}|\le\eta d_t(p,y)/2.
+$$
+
+上下界に $\sqrt Q$ を掛けると $1-u\le\sqrt{Q/R(y,t)}\le1+u$ です。$u<1$ なら両端が正なので、逆数の二乗を取って空間評価を得ます。
+
+同じ点の時間変化については
+
+$$
+-\eta\le\partial_t(R^{-1})=-R^{-2}R_t\le0.
+$$
+
+これを $s$ から $t$ まで積分すると
+
+$$
+0\le R(p,s)^{-1}-R(p,t)^{-1}\le\eta(t-s).
+$$
+
+正の数の逆数を取れば時間評価です。
+<!-- proof-end -->
+
+空間では $u\le1/2$ なら $4Q/9\le R(y,t)\le4Q$ です。時間では $t-s\le1/(\eta Q)$ なら $Q/2\le R(p,s)\le Q$ です。近くの点の比較を距離任意の評価と混同してはいけません。逆平方根の下界が0以下になった場合、その下界から曲率の有限上界を得ることはできないためです。
+
+## 6. 演習
+
+<a id="ex-pcp12-a01"></a>
+### PCP12-A01 放物スケール
+
+- Level: A
+
+基点曲率が9、同時刻の点までの距離が2/3である。曲率1に規格化した距離を求めよ。
+
+<!-- solution-start -->
+[κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) で計量を9倍する。距離は3倍なので $3\cdot2/3=2$ です。
+<!-- solution-end -->
+
+<a id="ex-pcp12-a02"></a>
+### PCP12-A02 二時刻比較
+
+- Level: A
+
+κ解で $a=-2,b=0$、$d_a(x,y)=2$、$R(y,b)=5$ とする。$R(x,a)$ の上界を求めよ。
+
+<!-- solution-start -->
+[κ解の二時刻曲率比較](#prop-pcp12-two-time) の指数は $2^2/(2\cdot2)=1$ です。従って $R(x,a)\le5e$ です。
+<!-- solution-end -->
+
+<a id="ex-pcp12-a03"></a>
+### PCP12-A03 Shi評価の尺度
+
+- Level: A
+
+基点曲率 $Q=4$、$\omega(1)=3$ と仮定する。第4節の Shi 評価で使う半径、時間幅、曲率上界と $1/u+K+r^{-2}$ を計算せよ。
+
+<!-- solution-start -->
+$r=4^{-1/2}=1/2$、終端の $u=1/4$、$K=4\cdot3=12$。従って $1/u+K+r^{-2}=4+12+4=20$ です。一次微分の上界は $12C_{3,1}\sqrt{20}$、二次微分の上界は $240C_{3,2}$ となります。
+<!-- solution-end -->
+
+<a id="ex-pcp12-a04"></a>
+### PCP12-A04 円柱の時間微分
+
+- Level: A
+
+$g(t)=(6-2t)\sigma_2+dy^2$ の時刻 $t=-1$ における $R$ と $R_t/R^2$ を求めよ。
+
+<!-- solution-start -->
+前講の円柱の曲率式は $R=2/(6-2t)$ です。微分すると $R_t=4/(6-2t)^2$。時刻 $-1$ では分母の倍率は8なので $R=1/4$、$R_t=1/16$、比は1です。
+<!-- solution-end -->
+
+<a id="ex-pcp12-b01"></a>
+### PCP12-B01 体積下界の伝播
+
+- Level: B
+
+基点曲率1のκ解で $\operatorname{Vol}B(p,1)\ge v_0>0$ とする。同じ時刻の点 $y$ が $d(p,y)\le4$ を満たすとき、$B(y,2)$ の規格化体積の下界を求めよ。
+
+<!-- solution-start -->
+三角不等式で $B(p,1)\subset B(y,5)$ です。非負 Ricci 曲率による Bishop–Gromov 体積比較を中心 $y$ の半径2と5に使います。
+
+$$
+\frac{\operatorname{Vol}B(y,2)}{8}
+\ge \frac{\operatorname{Vol}B(y,5)}{125}
+\ge v_0/125.
+$$
+
+Corollary 42.1 (1) を半径2に適用すると $4R(y)\le C(v_0/125)$ となります。中心を動かすだけで元の単位球と同じ体積下界を主張してはいけません。
+<!-- solution-end -->
+
+<a id="ex-pcp12-b02"></a>
+### PCP12-B02 空間の両側評価
+
+- Level: B
+
+あるκ解で $\eta=2$ が微分評価の定数として使えるとする。$R(p,t)=4$、$d_t(p,y)\le1/8$ の場合に曲率の両側評価を求めよ。距離が1の場合は同じ方法で上界を得られるか。
+
+<!-- solution-start -->
+[逆曲率尺度の局所比較](#prop-pcp12-inverse) で $u=\eta\sqrt Q\,d/2\le1/4$。よって
+
+$$
+64/25\le R(y,t)\le64/9.
+$$
+
+距離1の場合は $u=2$ で逆平方根の下界 $1-u$ が負です。正の量を負の数で下から抑えても有限の曲率上界は出ません。その場合でも [κ解の有界距離での曲率上界](#thm-pcp12-distance) により $R(y,t)\le4\omega(2)$ です。
+<!-- solution-end -->
+
+<a id="ex-pcp12-b03"></a>
+### PCP12-B03 時間の両側評価
+
+- Level: B
+
+$\eta=3$、$R(p,0)=2$ のκ解で、時刻 $-1/6$ における曲率の下界と上界を求めよ。また $t=0$ より未来にこの解が存在するとは結論できない理由を述べよ。
+
+<!-- solution-start -->
+[逆曲率尺度の局所比較](#prop-pcp12-inverse) で $1+\eta R(p,0)(0-s)=1+3\cdot2/6=2$。従って $1\le R(p,-1/6)\le2$。κ解の定義は $t\le0$ の存在しか要求していません。微分評価は既に解が存在する点で成立する不等式なので、それだけでは未来の存在区間は得られません。
+<!-- solution-end -->
+
+<a id="ex-pcp12-b04"></a>
+### PCP12-B04 スカラー曲率の縮約
+
+- Level: B
+
+3次元で $|\nabla\mathrm{Rm}|\le2Q^{3/2}$、$|\nabla^2\mathrm{Rm}|\le Q^2$、非負 Ricci 曲率、基点のスカラー曲率 $Q>0$ が分かっている。$|\nabla R|$ と $R_t$ の上界を求めよ。
+
+<!-- solution-start -->
+$\nabla R$ の各成分は9項の和なのでそのノルムは $3|\nabla\mathrm{Rm}|$ 以下です。Laplace 作用素は27項の和なので $|\Delta R|\le\sqrt{27}Q^2$。非負な Ricci 固有値の二乗和は和の二乗以下で $|\operatorname{Ric}|^2\le Q^2$ です。[スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) を用いて
+
+$$
+|\nabla R|\le6Q^{3/2},\qquad
+R_t\le(\sqrt{27}+2)Q^2.
+$$
+
+ここで古代性を追加しない限り $R_t\ge0$ はこの計算だけからは得られません。
+<!-- solution-end -->
+
+<a id="ex-pcp12-c01"></a>
+### PCP12-C01 一点から時空間評価へ
+
+- Level: C
+
+3次元κ解で $R(p,0)=Q>0$ とする。$L>0$ を固定し、$s\in[-L^2/Q,0]$、$d_s(p,y)<L/\sqrt Q$ の動く球を考える。
+
+1. この領域の曲率ノルムを $Q$ と $\omega$ で抑えよ。
+2. 時刻0で $d_0(p,y)\le L/(2\sqrt Q)$ の点の $m$ 階曲率微分の上界を求めよ。
+3. $L$ を固定したとき $Q$ に依存しない規格化微分上界が得られる理由を述べよ。
+
+<!-- solution-start -->
+1. 非負 Ricci 曲率から $d_0(p,y)\le d_s(p,y)$、[古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) から $R(y,s)\le R(y,0)$ です。[κ解の有界距離での曲率上界](#thm-pcp12-distance) と $q\le R$ により
+
+$$
+q(y,s)\le R(y,0)\le Q\omega(L).
+$$
+
+2. [Shi の高階局所導関数評価](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) に外側半径 $r=L/\sqrt Q$、時間幅 $u=L^2/Q$、曲率上界 $K=Q\omega(L)$ を代入する。動く球全体での曲率条件は1で確認済みです。
+
+$$
+1/u+K+r^{-2}=Q(2/L^2+\omega(L)).
+$$
+
+従って内側半径 $r/2$ で
+
+$$
+|\nabla^m\mathrm{Rm}|
+\le C_{3,m}\omega(L)(2/L^2+\omega(L))^{m/2}Q^{1+m/2}.
+$$
+
+3. 計量を $Q$ 倍すると $(0,4)$ 曲率テンソルは $Q$ 倍、$m$ 回共変微分したテンソルのノルムは逆計量による $4+m$ 個の縮約のため $Q^{1-(4+m)/2}=Q^{-1-m/2}$ 倍です。従って2の右辺の $Q^{1+m/2}$ は消え、残る係数は $\kappa,L,m$ にのみ依存します。時間幅は規格化後に $L^2$、外側半径は $L$ です。
+<!-- solution-end -->
+
+## 7. 次講への接続
+
+一点の曲率で規格化すると、距離が有界な領域の曲率と局所微分を一様に制御できます。次講では遠い過去へ時刻を移しながら基点と尺度を選び、漸近縮小解と体積成長を調べます。上で引用した体積・曲率の比較に含まれる外部定理と、次講で新たに構成する縮小極限とを区別します。
+
+参考：Perelman, [The entropy formula for the Ricci flow and its geometric applications](https://arxiv.org/abs/math/0211159), §11。Kleiner–Lott, Notes on Perelman's papers, §41–42, Corollary 42.1。Morgan–Tian, [Ricci Flow and the Poincaré Conjecture](https://www.claymath.org/resource/ricci-flow-and-the-poincare-conjecture/), Chapter 9。
