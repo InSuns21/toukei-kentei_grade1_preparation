@@ -1,0 +1,41 @@
+chapter: RHP37
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP13, RHP14, RHP15, RHP36]
+forward_references: []
+concepts:
+  - id: rh-proof-study.cleared-central-projection
+    name: "分母を払った中心射影"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.central-projection-bound
+    name: "中心射影の整性とノルム損失"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.cleared-central-projection]
+  - id: rh-proof-study.ramifying-difference-span
+    name: "分岐部分の整数差分生成"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.gain-normalizing-rational
+    name: "利得を相殺する有理数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.gain-normalizing-bound
+    name: "局所相殺と丸め費用"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.gain-normalizing-rational]
+  - id: rh-proof-study.short-form-estimate
+    name: "Theorem A(a) の短形式評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.central-projection-bound, rh-proof-study.ramifying-difference-span, rh-proof-study.gain-normalizing-bound]
+  - id: rh-proof-study.normalized-family-index
+    name: "Theorem A(b) の対数指数評価"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.central-projection-bound, rh-proof-study.ramifying-difference-span, rh-proof-study.gain-normalizing-bound]
