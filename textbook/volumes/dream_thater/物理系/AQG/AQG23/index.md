@@ -143,7 +143,7 @@ $$
  +j(b(t),t)\dot b-j(a(t),t)\dot a.
 $$
 
-これは固定した基準端点からの二つの積分の差に、微積分の基本定理を適用したものです。速度に由来する端点項をポテンシャルからHamiltonianへ移すと負号が付きます。v1 (B.22b) では、光的面の各部分の元の媒介 $u$ とその規格化関数 $f$ に対して端点密度が
+これは固定した基準端点からの二つの積分の差に、微積分の基本定理を適用したものです。速度に由来する端点項をポテンシャルからHamiltonianへ移すと負号が付きます。v1 (B.22b) では、光的面の各部分の元の媒介 $u$ とその法線の規格化を表す関数 $f$ に対して端点密度が
 
 $$
 (2\partial_u\rho^2-\rho^2\partial_u f)/(2\kappa_G)
@@ -173,9 +173,9 @@ n=N^{-1}\left(\partial_t-V^A\partial_A
  -\frac F{2N}\partial_v\right).
 $$
 
-> さらに $\operatorname{Ric}(\ell,\ell)=0$ なら、固定した光線ラベルで
+> さらに $\operatorname{Ric}(\ell,\ell)=0$ なら、固定した時刻と光線ラベルで
 
-$$
+$
 D_v=h^{AC}h^{BD}(\partial_v h_{AB})(\partial_v h_{CD}),
 \qquad
 \partial_v\log N=\frac{vD_v}{8}.
@@ -312,7 +312,7 @@ $$
 \partial_v\eta_{AB}=J_{AB}+q_{AB}K^{CD}\eta_{CD}.
 $$
 
-これは既知の滑らかな係数を持つ線形の常微分方程式です。初期の跡が零ならその微分も零となるため、跡零条件が維持されます。$\eta$ を求めれば第二式は右辺が既知の積分になります。最後に葉の選択に伴う $\partial_t\log\rho_S^2$ を指定すると、
+これは既知の滑らかな係数を持つ線形の常微分方程式です。実際、この全成分の方程式から $\partial_v(q^{AB}\eta_{AB})=q^{AB}J_{AB}=\Theta_{(\ell)}q^{AB}\eta_{AB}/2$ です。跡についての斉次一次方程式で初期値が零なので、跡零条件が維持されます。$\eta$ を求めれば第二式は右辺が既知の積分になります。最後に葉の選択に伴う $\partial_t\log\rho_S^2$ を指定すると、
 
 $$
 F=Nv(\partial_t\log\rho_S^2-D_AV^A-\vartheta)
@@ -328,7 +328,7 @@ $$
 > **命題（閉切断面での発散項の還元）**
 > 閉じた向き付き2次元切断面 $C$ が境界を持たず、滑らかな面積要素 $dA=\rho^2\epsilon_0$ を持つとする。$\epsilon_0$ は $v$ に依存しない正の基準面積要素とする。$N>0$、$f=-\log N$、$\varpi=w-Df/2$ とし、上の $\vartheta$ の輸送式を満たすとする。このとき
 
-$$
+$
 \begin{aligned}
 &N\rho^2(-R[q]-|Df|_q^2/2+2|w|_q^2+2\Lambda)\\
 &\qquad=2\partial_v(\rho^2\vartheta)-2\rho^2 D_A(N\varpi^A).
