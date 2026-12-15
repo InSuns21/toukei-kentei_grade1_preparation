@@ -119,3 +119,16 @@
 | SCH | [超越数論 II–IX：シャヌエル予想・周期・奇数ゼータ値](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md) | 100 |
 
 SCH1–20はATGと並行履修可能。周期研究部分はATGの必要結果に接続する。新規本文・manifestは初回着手時に作成する。
+
+### abc予想・Diophantine幾何（2026-12-15追加）
+
+新規4系列・全144講（設計確定、未着手）。標準高さ機械・Witt jetの共通基盤はDIOG、直接abc・最適定数・高次元版はABC、切断高さ不等式と強Bombieri–LangはVJT、混合Shimura多様体のunlikely intersectionsはZP。ATG・SCHおよび既存整数論の正本を再利用する。
+
+| 系列 | PLAN | 講数 | 章ID |
+|---|---|---:|---|
+| DIOG | [Diophantine幾何・高さ理論](DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md) | 28 | DIOG1–28 |
+| ABC | [abc予想・有効不等式・高次元abc](DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md) | 36 | ABC1–36 |
+| VJT | [Vojta予想・強Bombieri–Lang](DREAM_THEATER_VOJTA_BOMBIERI_LANG_PLAN.md) | 44 | VJT1–44 |
+| ZP | [混合Shimura多様体・有効Zilber–Pink](DREAM_THEATER_ZILBER_PINK_MIXED_SHIMURA_PLAN.md) | 36 | ZP1–36 |
+
+ABC1–28の直接証明はVJTの結論に依存せず、ABC29–32の有効版はVJTの必要定理を利用する。IUTとAlpöge版は比較・証拠査定であり別証明全体の再構成は範囲外。family 383の外部検証には未合格・未完の項目があり、各PLANで区別する。
