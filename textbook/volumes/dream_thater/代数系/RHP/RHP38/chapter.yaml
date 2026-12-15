@@ -1,0 +1,27 @@
+id: "RHP38"
+title: "seesawと測度付き周期写像"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP10, RHP16, RHP33, RHP37]
+official_scope: []
+learning_objectives:
+  - 安定化群を含む商測度と有限レベルの体積を計算する
+  - 共通核の積分交換と測度変更の係数を導く
+  - 同じ周期写像の規格化とPeterssonブロックの係数を照合する
+  - 枠の分離と減衰から絶対収束および切断誤差を導く
+  - ブロック関係から共変性を証明しF0–F7の役割を区別する
+definitions:
+  - { id: RHP38-DEF-01, name: "安定化群付き軌道重み" }
+  - { id: RHP38-DEF-02, name: "体積規格化周期写像" }
+theorems:
+  - { id: RHP38-PROP-01, name: "有限商の積分と安定化群" }
+  - { id: RHP38-PROP-02, name: "共通核の測度付き随伴関係" }
+  - { id: RHP38-PROP-03, name: "周期ブロックの体積因子" }
+  - { id: RHP38-PROP-04, name: "重み付き計数による減衰和" }
+  - { id: RHP38-THM-01, name: "周期ブロックからの共変性" }
+canonical_examples: ["有限軌道の重み", "一点測度の共通核", "体積規格化", "枠の分離", "符号表現と共変性"]
+problem_patterns: [RHP38-A1, RHP38-A2, RHP38-A3, RHP38-A4, RHP38-B1, RHP38-B2, RHP38-B3, RHP38-B4, RHP38-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
