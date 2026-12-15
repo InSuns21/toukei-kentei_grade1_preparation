@@ -1,0 +1,26 @@
+chapter: PCP12
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP11, RFL12, RFL16]
+forward_references: []
+concepts:
+  - id: perelman.kappa-two-time-comparison
+    name: κ解の二時刻曲率比較
+    kind: proposition
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, ricci-flow.ancient-path-comparison]
+  - id: perelman.kappa-bounded-distance-curvature
+    name: κ解の有界距離での曲率上界
+    kind: theorem
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, perelman.kappa-scaling-invariance]
+  - id: perelman.kappa-local-derivatives
+    name: κ解の尺度不変な局所微分評価
+    kind: theorem
+    introduction: formal
+    requires: [perelman.kappa-bounded-distance-curvature, ricci-flow.ancient-harnack, ricci-flow.shi-local-higher]
+  - id: perelman.inverse-curvature-scale-comparison
+    name: 逆曲率尺度の局所比較
+    kind: proposition
+    introduction: formal
+    requires: [perelman.kappa-local-derivatives]
