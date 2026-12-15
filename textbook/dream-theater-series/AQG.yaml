@@ -98,7 +98,7 @@ chapters:
     title: "簡約Hamiltonianとdressed観測量"
   - id: AQG24
     path: textbook/volumes/dream_thater/物理系/AQG/AQG24
-    status: planned
+    status: completed
     title: "古典データの貼り合わせ"
   - id: AQG25
     path: textbook/volumes/dream_thater/物理系/AQG/AQG25
