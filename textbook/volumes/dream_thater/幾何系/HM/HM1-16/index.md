@@ -25,7 +25,13 @@ $i<j$ なら $A_{ij}$ を交点が張る複素ベクトル空間、$i=j$ なら 
 <!-- formal-statement-start -->
 > **定理（三直線の順方向鏡像関手）**
 >
-> 平坦トーラス上で $L_i:y=m_i x+b_i$（法1）、整数傾き $m_0<m_1<m_2$、三重交点なし、面積 $A>0$ とする。上の実角度gradingと階数1のユニタリ局所系、[前講の三角形符号規約](../HM1-15/index.md#thm-hm1-15-product-match) を仮定する。$\tau=B+iA$、$q=e^{2\pi i\tau}$ とし、鏡側の線束を $M_i=M(m_i,q^{-m_i/2+b_i}e^{2\pi i\theta_i})$ とする。対象を $L_i\mapsto M_i$、順方向の交点を [交点規格化theta級数](../HM1-15/index.md#def-hm1-15-normalized-theta) の対応する基底元へ、単位を単位へ送る線形写像は、順方向模型 $\mathcal A_{\to}$ と $\mathcal B_{\to}$ の圏同型を与える。両圏を次数0に集中する厳密単位的A∞圏と見れば、一次成分以外が零の準同値を与える。
+> 平坦トーラス上で $L_i:y=m_i x+b_i$（法1）、整数傾き $m_0<m_1<m_2$、三重交点なし、面積 $A>0$ とする。上の実角度gradingと階数1のユニタリ局所系、[前講の三角形符号規約](../HM1-15/index.md#thm-hm1-15-product-match) を仮定する。$\tau=B+iA$、$q=e^{2\pi i\tau}$ とし、鏡側の線束を次で定める。
+
+$$
+M_i=M(m_i,q^{-m_i/2+b_i}e^{2\pi i\theta_i}).
+$$
+
+> 対象を $L_i\mapsto M_i$、順方向の交点を [交点規格化theta級数](../HM1-15/index.md#def-hm1-15-normalized-theta) の対応する基底元へ、単位を単位へ送る線形写像は、順方向模型 $\mathcal A_{\to}$ と $\mathcal B_{\to}$ の圏同型を与える。両圏を次数0に集中する厳密単位的A∞圏と見れば、一次成分以外が零の準同値を与える。
 <!-- formal-statement-end -->
 
 見取り図：射の基底対応が全単射であり、唯一の非単位同士の二入力合成を前講の計算で照合する。
