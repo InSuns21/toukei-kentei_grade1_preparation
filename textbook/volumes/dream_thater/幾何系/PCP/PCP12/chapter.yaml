@@ -2,7 +2,7 @@ id: PCP12
 title: "kappa解の曲率比較・Harnack・局所微分評価"
 volume: foundations
 status: supplementary
-prerequisites: [PCP11, RFL12, RFL16]
+prerequisites: [PCP11, RFL12, RFL16, RCG4]
 official_scope: []
 learning_objectives:
   - Harnack評価から二時刻曲率比較を導ける
