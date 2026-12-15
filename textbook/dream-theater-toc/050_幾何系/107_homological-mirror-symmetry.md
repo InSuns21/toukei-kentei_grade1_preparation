@@ -16,3 +16,4 @@
 13. [HM1-13 Fukaya圏の対象・射・合成を正確に組み立てる](textbook/volumes/dream_thater/幾何系/HM/HM1-13/index.md)
 14. [HM1-14 楕円曲線の直線Lagrange部分多様体とdual torusの線束](textbook/volumes/dream_thater/幾何系/HM/HM1-14/index.md)
 15. [HM1-15 三角形の計数とtheta関数、積の対応を具体係数で照合](textbook/volumes/dream_thater/幾何系/HM/HM1-15/index.md)
+16. [HM1-16 楕円曲線HMSの関手と準同値――必要な生成元・完全忠実性・本質的全射性の証明担当を分離](textbook/volumes/dream_thater/幾何系/HM/HM1-16/index.md)

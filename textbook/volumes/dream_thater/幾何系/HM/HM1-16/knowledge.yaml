@@ -1,0 +1,30 @@
+chapter: HM1-16
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-15, HM1-06, HM1-03]
+concepts:
+  - id: hms.directed-three-line-mirror-functor
+    name: 三直線の順方向鏡像関手
+    kind: theorem
+    introduction: formal
+    requires: [hms.line-triangle-theta-composition, hms.intersection-normalized-theta-basis, hms.ainfty-quasi-equivalence]
+  - id: hms.twisted-full-faithfulness
+    name: twisted complexesへの充満忠実性の延長
+    kind: theorem
+    introduction: formal
+    requires: [hms.twisted-functor-extension, hms.ainfty-additive-enlargement, category.quasi-isomorphism]
+  - id: hms.karoubi-comparison
+    name: 冪等射を持ち上げる比較
+    kind: proposition
+    introduction: formal
+    requires: [hms.split-derived-category, category.karoubi-envelope]
+  - id: hms.split-generation-essential-surjectivity
+    name: 分裂生成による本質的全射性の判定
+    kind: theorem
+    introduction: formal
+    requires: [hms.karoubi-comparison, hms.split-derived-category, category.essentially-surjective-functor]
+  - id: hms.elliptic-structure-point-generation
+    name: 楕円曲線の構造層と点層による分裂生成
+    kind: theorem
+    introduction: formal
+    requires: [hms.bounded-coherent-derived-category, hms.point-sheaf, algebraic-geometry.divisor-line-bundle]
