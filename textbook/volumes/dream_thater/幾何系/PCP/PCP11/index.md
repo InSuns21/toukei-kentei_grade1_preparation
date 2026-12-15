@@ -33,7 +33,7 @@ $$
 q\le R\le\sqrt3\,q.
 $$
 
-左は $(\sum_i\lambda_i)^2-\sum_i\lambda_i^2=2\sum_{i<j}\lambda_i\lambda_j\ge0$、右は3成分の Cauchy–Schwarz 不等式 $(\sum_i\lambda_i)^2\le3\sum_i\lambda_i^2$ によります。このため $R=0$ と $q=0$ は同値です。しかし例えば固有値 $(0,0,1)$ では $R=2$ でも曲率作用素は正定値ではありません。
+左は $(\sum_i\lambda_i)^2-\sum_i\lambda_i^2=2\sum_{i<j}\lambda_i\lambda_j\ge0$、右は3成分の [Cauchy–Schwarz 不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) $(\sum_i\lambda_i)^2\le3\sum_i\lambda_i^2$ によります。このため $R=0$ と $q=0$ は同値です。しかし例えば固有値 $(0,0,1)$ では $R=2$ でも曲率作用素は正定値ではありません。
 
 非崩壊とは、半径 $r$ に対して曲率が $r^{-2}$ 以下に抑えられた球で、体積が一定の正の比率で $r^3$ を下回らない性質です。この下界は、曲率の大小を問わず全ての球に要求するものではありません。特に同じ正定数を全時刻・全中心・全半径で使いたいのです。
 
