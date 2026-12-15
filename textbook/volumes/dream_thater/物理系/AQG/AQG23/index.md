@@ -136,6 +136,21 @@ $$
 
 元の重力作用では v1 (B.21) によって、動く埋め込み $X_t:\Sigma\to M$ の速度 $\xi_t=\partial_t X_t\circ X_t^{-1}$ がポテンシャルに入ります。ここで逆写像は像上で取り、速度を像の近傍に滑らかに延長します。原論文の拡張ポテンシャルは、内部の $\theta$ と Lagrangian 4形式 $L$ の寄与に加え、境界の $\int_{\partial\Sigma_t}Q_{\xi_t}$ を含みます。従って[時間依存の簡約Hamiltonian](#prop-aqg23-moving-reduction)の負号により、移動に伴う電荷は $-\int_{\partial\Sigma_t}Q_{\xi_t}$ として入ります。これは v1 (B.19)、(3.53b) の対応です。境界・角作用を二重に加えないよう、同じ作用のポテンシャルと $H$ を組にして使います。
 
+切断面の端点が動くときの符号は一次元積分でも確認できます。$J(t)=\int_{a(t)}^{b(t)} j(u,t)\,du$ とおけば、
+
+$$
+\frac{dJ}{dt}=\int_{a(t)}^{b(t)}\partial_tj\,du
+ +j(b(t),t)\dot b-j(a(t),t)\dot a.
+$$
+
+これは固定した基準端点からの二つの積分の差に、微積分の基本定理を適用したものです。速度に由来する端点項をポテンシャルからHamiltonianへ移すと負号が付きます。v1 (B.22b) では、光的面の各部分の元の媒介 $u$ とその規格化関数 $f$ に対して端点密度が
+
+$$
+(2\partial_u\rho^2-\rho^2\partial_u f)/(2\kappa_G)
+$$
+
+となります。角の積分と向きの符号も伴います。内部切断面で両側の密度と変位が一致すれば、一方の上端と他方の下端の寄与が相殺されます。空間的な蓋と角からの寄与も別に保持します。
+
 ## 3. せん断から計量と境界電荷を復元する
 
 光線が交差せず、面積半径が増加する区間を考えます。時間座標 $t$、光線方向の面積座標 $v>0$、角座標 $y^A$ ($A=1,2$) を用い、v1 (B.1) に従って局所計量を
@@ -145,7 +160,7 @@ g=-Fdt^2-2Ndt\,dv+
  q_{AB}(dy^A+V^A dt)(dy^B+V^B dt)
 $$
 
-と書きます。$N>0$ は時間変位の光的法線方向の係数、$V^A$ は角方向のずれ、$F$ は残りの時間成分です。$q$ は正定値、$\rho(v,y)=v\rho_S(y)>0$ とし、$q=\rho^2 h$、$\det h$ は $v$ に依存しないものとします（時間依存は必要な位置で明記します）。
+と書きます。$N>0$ は時間変位の光的法線方向の係数、$V^A$ は角方向のずれ、$F$ は残りの時間成分です。$q$ は正定値、$\rho(v,y)=v\rho_S(y)>0$ とし、$q=\rho^2 h$、$\det h$ は $v$ に依存しないものとします。以下では基準密度を時間にも依存させず、$\det h$ は角ラベルだけの関数とします。
 
 <a id="prop-aqg23-null-coordinate-reconstruction"></a>
 
@@ -255,7 +270,49 @@ $$
 -N\rho^2(R[q]/2-D_A\varpi^A-\varpi_A\varpi^A-\Lambda)
 $$
 
-を積分します。$\eta$ と $\mu_c$ は v1 (B.5b,c) の一次輸送式でこの順に決めます。$\eta$ の跡は零なので、跡を除く成分を輸送するときも $q$ の変化を考慮します。最後に葉の選択に伴う $\partial_t\log\rho_S^2$ を指定すると、
+を積分します。例えば $\vartheta$ の解は初期点 $v_0$ から
+
+$$
+\begin{aligned}
+\rho^2(v)\vartheta(v)={}&\rho^2(v_0)\vartheta(v_0)\\
+&-\int_{v_0}^v N\rho^2
+ (R[q]/2-D_A\varpi^A-|\varpi|_q^2-\Lambda)\,ds.
+\end{aligned}
+$$
+
+右辺の被積分量は $s$ で評価します。次に v1 (B.5b,c) の残りの二式は
+
+$$
+\begin{aligned}
+(\partial_v\eta_{AB})^{\rm TF}={}&
+ \frac{\Theta_{(\ell)}}2\eta_{AB}
+ -\frac{\vartheta}2\sigma_{AB}\\
+ &+N(D_{(A}\varpi_{B)}+\varpi_A\varpi_B)^{\rm TF},
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\partial_v\mu_c={}&\sigma^{AB}\eta_{AB}
+-\Theta_{(\ell)}\vartheta/2\\
+&+N(-R[q]/2-|Df|_q^2/4
+ +3|w|_q^2+w^AD_Af).
+\end{aligned}
+$$
+
+丸括弧の添字は対称化（2項の平均）、TF は $q$ による跡を除く操作です。$\eta$ は跡零ですが、その成分の微分は一般には跡零ではありません。$q^{AB}\eta_{AB}=0$ を微分し、$\partial_v q^{AB}=-2K^{AB}$ を代入すると
+
+$$
+q^{AB}\partial_v\eta_{AB}=2K^{AB}\eta_{AB}.
+$$
+
+したがって第一式の右辺を $J_{AB}$ と書けば、全成分を運ぶ式は
+
+$$
+\partial_v\eta_{AB}=J_{AB}+q_{AB}K^{CD}\eta_{CD}.
+$$
+
+これは既知の滑らかな係数を持つ線形の常微分方程式です。初期の跡が零ならその微分も零となるため、跡零条件が維持されます。$\eta$ を求めれば第二式は右辺が既知の積分になります。最後に葉の選択に伴う $\partial_t\log\rho_S^2$ を指定すると、
 
 $$
 F=Nv(\partial_t\log\rho_S^2-D_AV^A-\vartheta)
