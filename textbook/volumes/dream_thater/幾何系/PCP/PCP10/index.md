@@ -4,7 +4,17 @@
 
 有限時間で曲率が発散するとき、元の計量のままではその付近の形が見えません。曲率が1になるよう長さと時間の単位を変更し、その単位で一様に制御された時空間を取り出します。[RFL13の後方時間区間の点選択](../../RFL/RFL13/index.md#prop-rfl13-point-picking) は時間と曲率を制御し、[RFL14の非崩壊条件付きの特異点拡大極限](../../RFL/RFL14/index.md#cor-rfl14-blowup-limit) は単射半径の下界がある場合に極限を与えました。今回は [PCP6の有限時間閉Ricciフローの局所非崩壊](../PCP6/index.md#thm-pcp6-noncollapse) でその不足条件を満たします。
 
-以下、$M$ は連結な向き付き滑らかな閉3次元多様体、$g(t)$ は [非正規化Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow)、$0\le t<T$、$0<T<\infty$ は最大存在時刻とします。$q(x,t)=|\mathrm{Rm}_{g(t)}|(x)$ は正規直交基底で曲率テンソルの全成分の二乗和の平方根です（[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) の最大値とは区別します）。$B_h(p,r)$ は計量 $h$ の距離で中心 $p$ から距離 $r$ 未満の開球、$\operatorname{Vol}_h$ はその計量による体積です。閉多様体はコンパクトで境界がなく、各時刻の計量は [Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により完備です。
+以下、$M$ は連結な向き付き滑らかな閉3次元多様体、$g(t)$ は [非正規化Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) とします。時間区間は $0\le t<T$、有限最大存在時刻は $0<T<\infty$ です。閉多様体はコンパクトで境界がなく、各時刻の計量は [Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により完備です。
+
+曲率の大きさを測る記号を
+
+$$
+q(x,t)=|\mathrm{Rm}_{g(t)}|(x)
+$$
+
+と置きます。これは正規直交基底で曲率テンソルの全成分の二乗和の平方根を取ったもので、[断面曲率](../../GEO/GEO16/index.md#def-geo16-sectional-curvature) の最大値とは区別します。
+
+$B_h(p,r)$ は計量 $h$ の距離で中心 $p$ から距離 $r$ 未満の開球、$\operatorname{Vol}_h$ はその計量による体積です。
 
 ## 2. 点選択と尺度の換算
 
@@ -14,7 +24,19 @@ $$
 H_j=\max_{M\times[0,b_j]}tq(x,t)
 $$
 
-の最大点を $(p_j,t_j)$、$Q_j=q(p_j,t_j)$ と置きます。[有限最大存在時刻での曲率下界](../../RFL/RFL13/index.md#cor-rfl13-blowup-rate) により $\max_M q(x,b_j)\to\infty$、従って $H_j\to\infty$ です。以下では有限個の添字を除いて $H_j>0$、従って $t_j>0$、$Q_j>0$ とします。$H_j=t_jQ_j\le TQ_j$ なので $Q_j\to\infty$。任意の $\eta>0$ について $[0,T-\eta]$ の曲率はコンパクト性により有界なので $t_j\to T$ です。
+の最大点を $(p_j,t_j)$、$Q_j=q(p_j,t_j)$ と置きます。[有限最大存在時刻での曲率下界](../../RFL/RFL13/index.md#cor-rfl13-blowup-rate) により時刻 $b_j$ の最大曲率は発散するので、
+
+$$
+H_j\ge b_j\max_{x\in M}q(x,b_j)\longrightarrow\infty.
+$$
+
+以下では有限個の添字を除き、$H_j>0$ とします。従って $t_j>0$、$Q_j>0$ です。さらに
+
+$$
+H_j=t_jQ_j\le TQ_j
+$$
+
+なので $Q_j\to\infty$ です。任意の $0<\eta<T$ について $M\times[0,T-\eta]$ の曲率はコンパクト性により有界です。従って $t_j$ は最終的に $T-\eta$ より大きくなり、$t_j\to T$ が従います。
 
 [後方時間区間の点選択](../../RFL/RFL13/index.md#prop-rfl13-point-picking) の最大性から、$t_j/2\le t\le t_j$ なら
 
@@ -100,7 +122,19 @@ $a>0$ と模型球体積の正値性によりこの定数は正で、添字に�
 
 ## 4. 特異点を拡大した極限
 
-基点付き滑らかな時空間収束とは、[RFL14の定義](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) のように、極限多様体の増大する開集合から元の多様体への基点を保つ比較埋込みを取り、引き戻した計量が各コンパクト時空間領域で全階微分とともに収束することです。比較写像は時間に依存しません。過去へ無限に続く解を古代解（ancient solution）といいます。 [曲率作用素の行列表現](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) では、曲率を有限次元の2次外積空間上の線形写像として扱います。3次元では正規直交枠 $e_1,e_2,e_3$ から作る外積基底 $E_1=e_2\wedge e_3$、$E_2=e_3\wedge e_1$、$E_3=e_1\wedge e_2$ を用います。曲率作用素を $\mathcal A$、その行列を $A$ とすると $A_{ab}=\langle E_a,\mathcal A E_b\rangle$ です。曲率テンソルの対交換対称性から $A^{\mathsf T}=A$（$\mathsf T$ は転置）となります。
+基点付き滑らかな時空間収束とは、[RFL14の定義](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) のように、極限多様体の増大する開集合から元の多様体への基点を保つ比較埋込みを取り、引き戻した計量が各コンパクト時空間領域で全階微分とともに収束することです。比較写像は時間に依存しません。過去へ無限に続く解を古代解（ancient solution）といいます。 [曲率作用素の行列表現](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) では、曲率を有限次元の2次外積空間上の線形写像として扱います。3次元では正規直交枠 $e_1,e_2,e_3$ から次の外積基底を作ります。
+
+$$
+E_1=e_2\wedge e_3,\quad E_2=e_3\wedge e_1,\quad E_3=e_1\wedge e_2.
+$$
+
+曲率作用素を $\mathcal A$、この基底での行列を $A$ とすると、行列要素は
+
+$$
+A_{ab}=\langle E_a,\mathcal A E_b\rangle
+$$
+
+です。曲率テンソルの対交換対称性から $A^{\mathsf T}=A$（$\mathsf T$ は転置）となります。
 
 非負性とは任意の $\omega=\sum_{a=1}^3 v_aE_a$ について $\langle\omega,\mathcal A\omega\rangle\ge0$ となることです。基底の正規直交性から
 
@@ -193,7 +227,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-時刻 $s$ を固定し、$h=g_\infty(s)$、$h_j=\Phi_j^*g_j(s)$ とします。$\Phi_j^*$ は [計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) を表し、極限側の接ベクトルを $d\Phi_j$ で移した先で $g_j(s)$ を評価する操作です。任意の $0<\epsilon<1/2$ を取り $r'=(1-\epsilon)r$、$R=(1-\epsilon/2)r$ とします。[Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により閉球 $\overline B_h(x,R)$ はコンパクトで、十分大きな $j$ で比較写像の定義域に含まれます。この閉球上で $h_j\to h$ が滑らかに成立するため、任意の十分小さい $\delta>0$ に対して
+時刻 $s$ を固定し、極限計量と比較写像による引き戻しをそれぞれ
+
+$$
+h=g_\infty(s),\qquad h_j=\Phi_j^*g_j(s)
+$$
+
+と置きます。$\Phi_j^*$ は [計量の引き戻し](../../GEO/GEO12/index.md#def-geo12-isometry) を表し、極限側の接ベクトルを $d\Phi_j$ で移した先で $g_j(s)$ を評価する操作です。
+
+任意の $0<\epsilon<1/2$ に対して、半径の異なる二つの球を用意します。
+
+$$
+r'=(1-\epsilon)r,\qquad R=(1-\epsilon/2)r.
+$$
+
+[Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により閉球 $\overline B_h(x,R)$ はコンパクトで、十分大きな $j$ で比較写像の定義域に含まれます。この閉球上で $h_j\to h$ が滑らかに成立するため、任意の十分小さい $\delta>0$ に対して
 
 $$
 (1-\delta)^2 h\le h_j\le(1+\delta)^2 h
@@ -240,7 +288,19 @@ $$
 
 ## 6. 球と円柱で極限を計算する
 
-単位丸球面 $S^m$ の計量を $\sigma_m$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により $S^3$ の縮小解は $g(t)=4(T-t)\sigma_3$ です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により断面曲率は $k=1/(4(T-t))$ です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) では、3つの座標平面それぞれについて絶対値 $k$ の成分が4個あり、他は0です。従って曲率テンソルのノルムは $\sqrt{3\cdot4k^2}=\sqrt{12}/(4(T-t))$ です。$\tau_j\uparrow T$、$Q_j=\sqrt{12}/(4(T-\tau_j))$ とすると
+単位丸球面 $S^m$ の計量を $\sigma_m$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) により $S^3$ の縮小解は
+
+$$
+g(t)=4(T-t)\sigma_3
+$$
+
+です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) により断面曲率は $k=1/(4(T-t))$ です。[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) では、3つの座標平面それぞれについて絶対値 $k$ の成分が4個あり、他は0です。従って曲率テンソルのノルムは
+
+$$
+\sqrt{3\cdot4k^2}=\frac{\sqrt{12}}{4(T-t)}
+$$
+
+です。$\tau_j\uparrow T$ とし、曲率尺度を $Q_j=\sqrt{12}/(4(T-\tau_j))$ と選ぶと
 
 $$
 g_j(s)=(\sqrt{12}-4s)\sigma_3.
@@ -260,7 +320,22 @@ $$
 g_j(s)=(2-2s)\sigma_2+Q_jd\theta^2.
 $$
 
-円周の長さは $2\pi\sqrt{Q_j}\to\infty$。$S^2\times(-\pi\sqrt{Q_j},\pi\sqrt{Q_j})$ から元の積多様体へ $(z,y)\mapsto(z,\theta=y/\sqrt{Q_j})$ と写します（$\theta$ は $2\pi$ を法として読む）。指定区間内で $\theta$ は $(-\pi,\pi)$ に入り、逆写像は $y=\sqrt{Q_j}\theta$ なので像への微分同相です。球面座標は固定し、円周座標だけを空間微分すると $d\theta=Q_j^{-1/2}dy$ です。$d\theta^2$ と $dy^2$ はそれぞれ $d\theta\otimes d\theta$ と $dy\otimes dy$ を表します。よって時間に依存しない写像の引き戻しは
+円周の長さは $2\pi\sqrt{Q_j}\to\infty$ です。比較写像を
+
+$$
+\Phi_j:S^2\times(-\pi\sqrt{Q_j},\pi\sqrt{Q_j})\longrightarrow S^2\times S^1,
+\qquad (z,y)\longmapsto(z,y/\sqrt{Q_j})
+$$
+
+とします。円周座標 $\theta=y/\sqrt{Q_j}$ は $2\pi$ を法として読みます。指定区間内で $\theta$ は $(-\pi,\pi)$ に入り、逆写像は $y=\sqrt{Q_j}\theta$ なので像への微分同相です。
+
+球面座標は固定し、円周座標だけを空間微分すると
+
+$$
+d\theta=Q_j^{-1/2}dy
+$$
+
+です。$d\theta^2$ と $dy^2$ はそれぞれ $d\theta\otimes d\theta$ と $dy\otimes dy$ を表します。よって時間に依存しない写像の引き戻しは
 
 $$
 \Phi_j^*g_j(s)=(2-2s)\sigma_2+dy^2.
@@ -428,7 +503,20 @@ Q_j^{3/2}\kappa_*\ell^3
 =\kappa_*(1-\epsilon)^3r^3
 $$
 
-以上となります。比較像内に拡大半径 $r'$ の球が収まるので、引き戻し計量 $h_j=\Phi_j^*g_j(s)$ の半径 $R$ の固定領域の体積は $\kappa_*(1-\epsilon)^3r^3$ 以上です。第5節の体積要素の比較から $j\to\infty$ でこの体積は $\operatorname{Vol}_{g_\infty(s)}B_{g_\infty(s)}(x,R)$ に収束します。$R<r$ なので半径 $r$ の球も同じ下界を持ち、その後 $\epsilon\downarrow0$ とすれば極限球の体積は $\kappa_*r^3$ 以上です。同じ定数は元の初期計量と最大存在時刻にだけ依存するので任意の固定半径に使えます。
+以上となります。比較像内に拡大半径 $r'$ の球が収まるので、引き戻し計量 $h_j=\Phi_j^*g_j(s)$ に対して
+
+$$
+\operatorname{Vol}_{h_j} B_{g_\infty(s)}(x,R)
+\ge \kappa_*(1-\epsilon)^3r^3
+$$
+
+です。第5節の体積要素の比較から $j\to\infty$ で左辺は極限計量による半径 $R$ の球の体積に収束します。$R<r$ なので半径 $r$ の球も同じ下界を持ちます。その後 $\epsilon\downarrow0$ とすれば
+
+$$
+\operatorname{Vol}_{g_\infty(s)}B_{g_\infty(s)}(x,r)\ge \kappa_*r^3
+$$
+
+を得ます。同じ定数は元の初期計量と最大存在時刻にだけ依存するので任意の固定半径に使えます。
 <!-- solution-end -->
 
 ## 8. 次講への接続
