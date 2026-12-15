@@ -175,7 +175,7 @@ $$
 
 > さらに $\operatorname{Ric}(\ell,\ell)=0$ なら、固定した時刻と光線ラベルで
 
-$
+$$
 D_v=h^{AC}h^{BD}(\partial_v h_{AB})(\partial_v h_{CD}),
 \qquad
 \partial_v\log N=\frac{vD_v}{8}.
@@ -328,7 +328,7 @@ $$
 > **命題（閉切断面での発散項の還元）**
 > 閉じた向き付き2次元切断面 $C$ が境界を持たず、滑らかな面積要素 $dA=\rho^2\epsilon_0$ を持つとする。$\epsilon_0$ は $v$ に依存しない正の基準面積要素とする。$N>0$、$f=-\log N$、$\varpi=w-Df/2$ とし、上の $\vartheta$ の輸送式を満たすとする。このとき
 
-$
+$$
 \begin{aligned}
 &N\rho^2(-R[q]-|Df|_q^2/2+2|w|_q^2+2\Lambda)\\
 &\qquad=2\partial_v(\rho^2\vartheta)-2\rho^2 D_A(N\varpi^A).
