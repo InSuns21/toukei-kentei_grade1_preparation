@@ -1,0 +1,29 @@
+chapter: AQG24
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG23, AQG20, AQG19, AQG11, AQG5]
+concepts:
+  - id: aqg.overlap-tetrad-connection-matching
+    name: 重複領域での四脚と接続の整合
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（重複領域での四脚と接続の整合）]
+    requires: [aqg.tetrad-metric-reconstruction, aqg.tetrad-spin-connection, aqg.local-lorentz-transformation]
+  - id: aqg.cut-normal-boost-matching
+    name: 切断面の法線ブースト整合式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（切断面の法線ブースト整合式）]
+    requires: [aqg.corner-normal-boost, aqg.corner-connection-matching, aqg.normal-boost-coordinate]
+  - id: aqg.angular-identification-variation
+    name: 角の同定写像の変分分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（角の同定写像の変分分解）]
+    requires: [aqg.moving-reference-metric-variation, aqg.edge-right-charge]
+  - id: aqg.matched-internal-boundary-cancellation
+    name: 整合した内部境界積分の相殺
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（整合した内部境界積分の相殺）]
+    requires: [aqg.fixed-lorentz-surface-charge, aqg.angular-identification-variation]
