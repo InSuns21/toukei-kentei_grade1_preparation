@@ -23,3 +23,4 @@
 20. [AQG20 面積とLorentzブーストの共役性](textbook/volumes/dream_thater/物理系/AQG/AQG20/index.md)
 21. [AQG21 簡約シンプレクティック形式](textbook/volumes/dream_thater/物理系/AQG/AQG21/index.md)
 22. [AQG22 光的初期データのPoisson括弧](textbook/volumes/dream_thater/物理系/AQG/AQG22/index.md)
+23. [AQG23 簡約Hamiltonianとdressed観測量](textbook/volumes/dream_thater/物理系/AQG/AQG23/index.md)
