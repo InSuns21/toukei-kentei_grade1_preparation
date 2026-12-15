@@ -17,3 +17,4 @@
 14. [HM1-14 楕円曲線の直線Lagrange部分多様体とdual torusの線束](textbook/volumes/dream_thater/幾何系/HM/HM1-14/index.md)
 15. [HM1-15 三角形の計数とtheta関数、積の対応を具体係数で照合](textbook/volumes/dream_thater/幾何系/HM/HM1-15/index.md)
 16. [HM1-16 楕円曲線HMSの関手と準同値――必要な生成元・完全忠実性・本質的全射性の証明担当を分離](textbook/volumes/dream_thater/幾何系/HM/HM1-16/index.md)
+17. [HM1-17 Dehn twist・完全三角形と導来圏の対応を例で検証](textbook/volumes/dream_thater/幾何系/HM/HM1-17/index.md)
