@@ -1,0 +1,24 @@
+id: PCP11
+title: "3次元kappa解の定義・pinching・非崩壊"
+volume: foundations
+status: supplementary
+prerequisites: [PCP10, RFL16]
+official_scope: []
+learning_objectives:
+  - 3次元κ解の定義の各条件と量化順序を説明できる
+  - 球と円柱の曲率および全尺度非崩壊を検証できる
+  - 非平坦古代解のスカラー曲率の正値性を距離障壁とHarnack評価から証明できる
+  - 曲率ピンチングと非崩壊の継承からκ解極限を導ける
+  - 放物スケールによる規格化と体積比の不変性を計算できる
+definitions:
+  - { id: PCP11-DEF-01, name: "3次元κ解" }
+theorems:
+  - { id: PCP11-THM-01, name: "非平坦古代解のスカラー曲率の正値性" }
+  - { id: PCP11-COR-01, name: "有限時間閉フローのκ解極限" }
+  - { id: PCP11-PROP-01, name: "κ解の放物スケール不変性" }
+canonical_examples: [縮小丸球面, 縮小円柱, 平坦Euclid空間, 平坦円周因子を持つ積]
+problem_patterns: [PCP11-A01, PCP11-A02, PCP11-A03, PCP11-A04, PCP11-B01, PCP11-B02, PCP11-B03, PCP11-B04, PCP11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

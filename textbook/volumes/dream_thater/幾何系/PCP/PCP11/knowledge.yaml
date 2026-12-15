@@ -1,0 +1,26 @@
+chapter: PCP11
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP10, RFL16]
+forward_references: []
+concepts:
+  - id: perelman.three-dimensional-kappa-solution
+    name: 3次元κ解
+    kind: definition
+    introduction: formal
+    requires: [ricci-flow.ancient-solution, perelman.parabolic-noncollapse]
+  - id: perelman.ancient-positive-scalar
+    name: 非平坦古代解のスカラー曲率の正値性
+    kind: theorem
+    introduction: formal
+    requires: [ricci-flow.ancient-harnack]
+  - id: perelman.kappa-blowup-limit
+    name: 有限時間閉フローのκ解極限
+    kind: corollary
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, perelman.ancient-positive-scalar, perelman.closed-flow-ancient-blowup, perelman.blowup-limit-volume-bound]
+  - id: perelman.kappa-scaling-invariance
+    name: κ解の放物スケール不変性
+    kind: proposition
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, ricci-flow.parabolic-scaling]
