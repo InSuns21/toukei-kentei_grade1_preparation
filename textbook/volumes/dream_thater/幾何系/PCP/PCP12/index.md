@@ -4,7 +4,7 @@
 
 [3次元κ解](../PCP11/index.md#def-pcp11-kappa-solution) は特異点を拡大して得られる模型です。前講では各有限時間区間の曲率が有界であることを条件にしました。しかしその上界は解ごとに異なります。異なる模型を比較するには、基点の曲率だけを使って周辺の曲率を一様に抑える必要があります。
 
-以下、固定した $\kappa>0$ に対する3次元κ解 $g(t)$、$t\le0$ を考えます。$R$ はスカラー曲率、$q=|\mathrm{Rm}|$ は曲率テンソルノルム、$d_t$ は時刻 $t$ の距離です。前講の非負固有値の計算から $q\le R\le\sqrt3 q$ です。基点 $(p,t_0)$ では $Q=R(p,t_0)>0$ と置きます。
+以下、固定した $\kappa>0$ に対する3次元κ解 $g(t)$、$t\le0$ を考えます。$R$ はスカラー曲率、$q=|\mathrm{Rm}|$ は曲率テンソルノルム、$d_t$ は時刻 $t$ の距離です。[前講の曲率固有値の計算](../PCP11/index.md#def-pcp11-kappa-solution) に先立つ縮約式から $q\le R\le\sqrt3 q$ です。基点 $(p,t_0)$ では $Q=R(p,t_0)>0$ と置きます。
 
 [κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) を使うと
 
@@ -111,7 +111,7 @@ $$
 \operatorname{Vol}B_0(p,1)\ge v(1)=v_0>0.
 $$
 
-$d_0(p,y)\le D$ とします。三角不等式から $B_0(p,1)\subset B_0(y,D+1)$ です。非負 Ricci 曲率の下での Bishop–Gromov 体積比較（半径を大きくすると体積を半径の3乗で割った値は非増加）を、中心 $y$ と半径 $1,D+1$ に適用します。
+$d_0(p,y)\le D$ とします。三角不等式から $B_0(p,1)\subset B_0(y,D+1)$ です。非負 Ricci 曲率の下での [Bishop–Gromov 体積比較定理](../../RCG/RCG4/index.md#thm-rcg4-bishop-gromov)（半径を大きくすると体積を半径の3乗で割った値は非増加）を、中心 $y$ と半径 $1,D+1$ に適用します。$D=0$ の場合は半径が等しく、体積比較は等号です。
 
 $$
 \operatorname{Vol}B_0(y,1)
@@ -221,7 +221,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（逆曲率尺度の局所比較）**
 >
-> 3次元κ解で上の微分評価の定数を $\eta>0$ とする。同時刻の点 $p,y$ について $Q=R(p,t)$、$u=\eta\sqrt Q\,d_t(p,y)/2$ と置く。$u<1$ なら
+> 3次元κ解で[κ解の尺度不変な局所微分評価](#thm-pcp12-derivatives) の定数を $\eta>0$ とする。同時刻の点 $p,y$ について $Q=R(p,t)$、$u=\eta\sqrt Q\,d_t(p,y)/2$ と置く。$u<1$ なら
 
 $$
 \frac{Q}{(1+u)^2}\le R(y,t)\le\frac{Q}{(1-u)^2}.
@@ -325,7 +325,7 @@ $g(t)=(6-2t)\sigma_2+dy^2$ の時刻 $t=-1$ における $R$ と $R_t/R^2$ を�
 基点曲率1のκ解で $\operatorname{Vol}B(p,1)\ge v_0>0$ とする。同じ時刻の点 $y$ が $d(p,y)\le4$ を満たすとき、$B(y,2)$ の規格化体積の下界を求めよ。
 
 <!-- solution-start -->
-三角不等式で $B(p,1)\subset B(y,5)$ です。非負 Ricci 曲率による Bishop–Gromov 体積比較を中心 $y$ の半径2と5に使います。
+三角不等式で $B(p,1)\subset B(y,5)$ です。非負 Ricci 曲率による [Bishop–Gromov 体積比較定理](../../RCG/RCG4/index.md#thm-rcg4-bishop-gromov) を中心 $y$ の半径2と5に使います。
 
 $$
 \frac{\operatorname{Vol}B(y,2)}{8}
