@@ -112,3 +112,14 @@ MCR→PQC・ZKP・MPC・QCR。PQC9–13→MPC14–18、ZKP3–5→MPC10–12。Q
 | SCH 100講 | [SCH1–100](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md) | TRN・NDA・AG・CATB・ETO等 → SCH1–20（古典・周期基盤）。ATG33–76＋SCH11–20 → SCH21–40（周期軌道）→ SCH41–48（複素Schanuel）、49–56（MZV）、57–64（Mumford–Tate）。ANF/IWA＋ATG1–32＋必要な周期基盤 → SCH65–80（弱p進・regulator）。ATG33–76＋周期・弱p進の必要結果 → SCH81–100（完全p進・総合監査） |
 
 既存TRN14講は新規数に含まない。新理論の形式検証と自然言語の全証明の独立査読を区別し、章別の直接依存は着手時に確定する。2系列は未着手であり、公開目次や進行中manifestに先行登録しない。
+
+## abc予想・Diophantine幾何（2026-12-15：144講設計確定）
+
+| 系列 | 個別PLAN | 直接依存の概形 |
+|---|---|---|
+| DIOG 28講 | [DIOG1–28](DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md) | NT/NDA/ANF/AG/EC/BSD/CYC/CAの必要結果→高さ・有限性→Vojta辞書・Witt jet。ATG5の基本算術を共有し、研究定理には依存しない |
+| ABC 36講 | [ABC1–36](DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md) | NT・EC9・BSD4–6・DIOG必要章→ABC1–8。DIOG23–28＋ATG1–40の必要結果→ABC9–24（有限障害）→ABC25–28（直接abc・marked curves）。VJTの必要定理＋ABC1–28→ABC29–32（有効版・高次元）、33–36（比較・監査） |
+| VJT 44講 | [VJT1–44](DREAM_THEATER_VOJTA_BOMBIERI_LANG_PLAN.md) | DIOG17–28、AG/CYC/ANF、ATG7–16/27–40、ABC9–24の必要結果→VJT（切断高さ・一般型・有限性・有効化）。ABC29以降を前提にしない |
+| ZP 36講 | [ZP1–36](DREAM_THEATER_ZILBER_PINK_MIXED_SHIMURA_PLAN.md) | AG/MF/AFR/ETO/CATB・DIOG必要章→ZP1–12。ATG33–76＋SCH13–17/21–40の必要結果→ZP13–36（有限精度周期比較・optimum列挙）。ABC/VJTの結論は必修でない |
+
+新規4系列は未着手。DIOGとABCの初等部分・ZPの標準幾何は並行履修可。実装時に章単位の最小前提を確定し循環を検査。公開目次・manifestの先行登録なし。
