@@ -1,0 +1,29 @@
+chapter: AQG23
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG22, AQG2, AQG10, AQG13, AQG14, AQG18]
+concepts:
+  - id: aqg.time-dependent-reduced-hamiltonian
+    name: 時間依存の簡約Hamiltonian
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時間依存の簡約Hamiltonian）]
+    requires: [aqg.reduced-form-matrix-inverse]
+  - id: aqg.area-coordinate-clock-reconstruction
+    name: 面積座標の光的法線と時計
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積座標の光的法線と時計）]
+    requires: [aqg.shear-clock-integral]
+  - id: aqg.closed-cut-divergence-reduction
+    name: 閉切断面での発散項の還元
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（閉切断面での発散項の還元）]
+    requires: [aqg.null-connection-ivp, aqg.area-coordinate-clock-reconstruction]
+  - id: aqg.moving-reference-metric-variation
+    name: 動く参照写像での計量変分
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（動く参照写像での計量変分）]
+    requires: [aqg.relational-metric-invariance]
