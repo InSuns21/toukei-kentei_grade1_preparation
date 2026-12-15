@@ -1,0 +1,27 @@
+id: MCR39
+title: "PKI・TLS 1.3・暗号プロトコル"
+volume: foundations
+status: supplementary
+prerequisites: [MCR38, MCR30, MCR19, MCR18, MCR15]
+official_scope: []
+learning_objectives:
+  - 証明書の信頼モデルとパス・名前の検証を説明し未発行証明書の受理を署名偽造に帰着できる
+  - TLS 1.3のメッセージ順序と通信記録の構成を説明し署名とハッシュの役割を証明できる
+  - PSKなしのTLS 1.3の鍵スケジュールとFinishedを導出できる
+  - レコードnonceの単射性を証明しAEADによる保護と鍵更新の条件を説明できる
+  - 数理モデルの保証と誤発行・再配送・端末漏洩等の実環境の境界を説明できる
+definitions:
+  - { id: MCR39-DEF-01, name: "限定モデルでの証明書パス" }
+  - { id: MCR39-DEF-02, name: "TLS通信記録ハッシュ" }
+  - { id: MCR39-DEF-03, name: "TLSのラベル付き鍵導出" }
+  - { id: MCR39-DEF-04, name: "TLSレコードnonce" }
+theorems:
+  - { id: MCR39-THM-01, name: "単一CAの未発行証明書受理界" }
+  - { id: MCR39-PROP-01, name: "異なる通信記録への署名転用とハッシュ衝突" }
+  - { id: MCR39-THM-02, name: "固定IVにおけるレコードnonceの単射性" }
+canonical_examples: [二段の証明書パス, ハンドシェイク符号列, HKDF用途情報, 12バイトIVと番号]
+problem_patterns: [MCR39-A01, MCR39-A02, MCR39-A03, MCR39-A04, MCR39-B01, MCR39-B02, MCR39-B03, MCR39-B04, MCR39-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

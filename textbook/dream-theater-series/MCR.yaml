@@ -159,7 +159,7 @@ chapters:
     title: "認証付き鍵交換"
   - id: MCR39
     path: textbook/volumes/dream_thater/計算系/MCR/MCR39
-    status: planned
+    status: completed
     title: "PKI・TLS 1.3・暗号プロトコル"
   - id: MCR40
     path: textbook/volumes/dream_thater/計算系/MCR/MCR40
