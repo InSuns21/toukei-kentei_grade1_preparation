@@ -8,7 +8,19 @@
 
 $B_t(x,r)$ は時刻 $t$ の距離による開球、$V_t(x,r)$ はその3次元体積、$q=|\mathrm{Rm}|$ は正規直交枠で測った曲率テンソルのノルム、$R$ はスカラー曲率です。
 
-[曲率作用素の行列表現](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) に従って、曲率を2次外積空間上の対称行列 $A$ として表します。断面曲率と同じ尺度で測った固有値を $\lambda_1,\lambda_2,\lambda_3$ とします。行列の非負性はこれらが全て0以上という条件です。[Ricci・スカラー曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) と [曲率ノルム恒等式の証明](../../RCG/RCG1/index.md#prop-rcg1-curvature-norm) から
+[曲率作用素の行列表現](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) に従って、曲率を2次外積空間上の対称行列 $A$ として表します。時刻と点を固定し、接空間の正規直交基底 $e_1,e_2,e_3$ から、2次外積空間の正規直交基底 $e_2\wedge e_3,e_3\wedge e_1,e_1\wedge e_2$ を取ります。この順に添字対を $P_1,P_2,P_3$ とし、$P_a=(i,j)$、$P_b=(k,\ell)$ に対して
+
+$$
+A_{ab}=\operatorname{Rm}(e_i,e_j,e_\ell,e_k)
+$$
+
+です。対角成分は断面曲率です。曲率作用素の非負性とは、任意の2次外積の成分列 $v$ に対して二次形式 $v^{\mathsf T}Av\ge0$ となることです。[実対称行列のスペクトル定理](../../../基礎科目/F0/F0-00F1/index.md#thm-real-symmetric-spectral) により固有値を $\lambda_1,\lambda_2,\lambda_3$ とし、固有ベクトル基底での成分を $z_i$ とすれば
+
+$$
+v^{\mathsf T}Av=\sum_{i=1}^3\lambda_i z_i^2.
+$$
+
+従って全ての固有値が0以上であることと非負性は同値です。正定値性では非零の成分列に対する厳密な正値を要求します。[Ricci・スカラー曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) と [曲率ノルム恒等式の証明](../../RCG/RCG1/index.md#prop-rcg1-curvature-norm) から
 
 $$
 R=2\sum_{i=1}^3\lambda_i,\qquad
@@ -21,7 +33,7 @@ $$
 q\le R\le\sqrt3\,q.
 $$
 
-左は非負な固有値の和の二乗を展開し、右は3成分の Cauchy–Schwarz 不等式を使った結果です。このため $R=0$ と $q=0$ は同値です。しかし例えば固有値 $(0,0,1)$ では $R=2$ でも曲率作用素は正定値ではありません。
+左は $(\sum_i\lambda_i)^2-\sum_i\lambda_i^2=2\sum_{i<j}\lambda_i\lambda_j\ge0$、右は3成分の [Cauchy–Schwarz 不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) $(\sum_i\lambda_i)^2\le3\sum_i\lambda_i^2$ によります。このため $R=0$ と $q=0$ は同値です。しかし例えば固有値 $(0,0,1)$ では $R=2$ でも曲率作用素は正定値ではありません。
 
 非崩壊とは、半径 $r$ に対して曲率が $r^{-2}$ 以下に抑えられた球で、体積が一定の正の比率で $r^3$ を下回らない性質です。この下界は、曲率の大小を問わず全ての球に要求するものではありません。特に同じ正定数を全時刻・全中心・全半径で使いたいのです。
 
@@ -45,7 +57,14 @@ $$
 
 <!-- formal-statement-end -->
 
-ここでは終端時刻の空間球に曲率上界を課す形を採用します。過去の時空間近傍にも曲率条件を課す形の非崩壊を直ちに含みます。非負曲率の場合、スカラー曲率を使う定義とも定数を変更すれば同等です。例えば $q\le r^{-2}$ なら $R\le\sqrt3\,r^{-2}$ であり、半径 $r/3^{1/4}$ の内球には $R$ を用いた条件が成立します。その体積下界は元の球にも成立します。逆に $R\le r^{-2}$ なら $q\le r^{-2}$ です。
+ここでは終端時刻の空間球に曲率上界を課す形を採用します。過去の時空間近傍にも曲率条件を課す形の非崩壊を直ちに含みます。非負曲率の場合、スカラー曲率を使う定義とも定数を変更すれば同等です。例えば $q\le r^{-2}$ なら $R\le\sqrt3\,r^{-2}$ であり、半径 $r/3^{1/4}$ の内球には $R$ を用いた条件が成立します。スカラー曲率による非崩壊定数を $\kappa_R>0$ とすると、内球の包含により
+
+$$
+V_t(x,r)\ge V_t(x,r/3^{1/4})
+\ge 3^{-3/4}\kappa_R r^3.
+$$
+
+逆に $R\le r^{-2}$ なら $q\le r^{-2}$ なので、曲率ノルムによる非崩壊定数をそのまま使えます。
 
 ## 2. 球と円柱で定義を確認する
 
@@ -53,14 +72,14 @@ $$
 
 **定義の確認**
 
-単位丸球面の計量を $\sigma_m$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) と [Ricci フローの直積解](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により、定数 $a,b>0$ について次の二つは Ricci フローです。
+単位丸球面 $S^m$ の計量を $\sigma_m$、直線因子の座標を $y$ とします。$dy^2$ は直線上の標準計量 $dy\otimes dy$ です。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) と [Ricci フローの直積解](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により、定数 $a,b>0$ について次の二つは Ricci フローです。
 
 $$
 g_S(t)=(a-4t)\sigma_3,\qquad
 g_C(t)=(b-2t)\sigma_2+dy^2.
 $$
 
-後者は $S^2\times\mathbb R$ 上の計量です。球面因子の Ricci は単位計量の $m-1$ 倍、平坦な直線の Ricci は0なので、それぞれ計量の時間微分 $-4\sigma_3$ と $-2\sigma_2$ がフロー方程式の右辺に一致します。係数は全ての $t\le0$ で正です。球面は閉多様体なので完備であり、積距離の Cauchy 列は各因子でも Cauchy 列になるため円柱も完備です。
+後者は $S^2\times\mathbb R$ 上の計量です。球面因子の Ricci は単位計量の $m-1$ 倍、平坦な直線の Ricci は0なので、それぞれ計量の時間微分 $-4\sigma_3$ と $-2\sigma_2$ がフロー方程式の右辺に一致します。係数は全ての $t\le0$ で正です。球面は閉多様体なので [Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) により完備であり、積距離の Cauchy 列は各因子でも Cauchy 列になるため円柱も完備です。
 
 [定断面曲率空間の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) と [積の曲率](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) により、球の三固有値は全て $(a-4t)^{-1}$、円柱の三固有値は $((b-2t)^{-1},0,0)$ です。従って
 
@@ -74,7 +93,27 @@ $$
 
 両方とも曲率作用素は非負、スカラー曲率は正であり、曲率ノルムは $t=0$ の値以下です。
 
-残る非崩壊は体積を計算して確認します。丸球面の実半径を $h$ とすると、中心を北極に取った座標 $(u,\omega)$ は $(h\cos(u/h),h\sin(u/h)\omega)$ と書けます。ここで $0<u<\pi h$、$\omega$ は単位球面 $S^{m-1}$ の点です。$u$ 微分の長さは1、角方向は長さが $h\sin(u/h)$ 倍、両者の内積は0なので、計量と体積要素は
+残る非崩壊は体積を計算して確認します。丸球面の実半径を $h$ とし、中心を北極に取ります。北極からの測地距離を $u$、単位球面 $S^{m-1}$ の点を $\omega$ とすると、球面上の点は
+
+$$
+(h\cos(u/h),h\sin(u/h)\omega),\qquad 0<u<\pi h
+$$
+
+と書けます。角座標を固定して距離で微分すると
+
+$$
+(-\sin(u/h),\cos(u/h)\omega)
+$$
+
+となり、長さは1です。
+
+逆に距離を固定し、単位球面の接ベクトル $\xi$ の方向に微分すると
+
+$$
+(0,h\sin(u/h)\xi)
+$$
+
+となります。$\omega$ と $\xi$ は直交するため、二つの微分の内積は0です。角方向の長さは $h\sin(u/h)$ 倍となり、独立な $m-1$ 方向の体積倍率はその $m-1$ 乗です。従って計量と体積要素は
 
 $$
 du^2+h^2\sin^2(u/h)\sigma_{m-1},
@@ -126,17 +165,23 @@ $$
 <!-- proof-start -->
 ### 証明
 
-任意の有限区間 $[a,b]\subset(-\infty,0]$ を取り、$R$ の上界を $H>0$ とします。非負曲率作用素から Ricci の固有値は非負で、その和は $R$ です。よって
+任意の有限区間 $[a,b]\subset(-\infty,0]$ を取り、$R$ の上界を $H>0$ とします。[曲率作用素の行列表現](../../RCG/RCG1/index.md#ref-rcg1-curvature-matrix) で Ricci 行列は $(R/2)I-A$ です。第1節の固有値表示から、その固有値 $\mu_i$ は $\mu_i=\sum_{j\ne i}\lambda_j\ge0$ で、和は $R$ です。よって $\sum_i\mu_i^2\le(\sum_i\mu_i)^2$ から
 
 $$
 |\operatorname{Ric}|^2\le R^2\le HR.
 $$
 
-[スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) により、$L=\partial_t-\Delta_{g(t)}$ と書くと $LR\le2HR$ です。$u=e^{-2H(t-a)}R$ と置けば $Lu\le0$、$0\le u\le H$ です。
+[スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) により、$L=\partial_t-\Delta_{g(t)}$ と書くと $LR=2|\operatorname{Ric}|^2\le2HR$ です。ここで $\partial_t$ は空間点を固定した時刻微分、$\Delta_{g(t)}$ は時刻を固定した空間 Laplace 作用素です。$u=e^{-2H(t-a)}R$ と置きます。指数因子は空間に依存しないので
+
+$$
+Lu=e^{-2H(t-a)}(LR-2HR)\le0.
+$$
+
+また $t\ge a$ なので $0\le u\le H$ です。
 
 全空間で $R(\cdot,a)=0$ と仮定します。中心 $p$ を固定し、$d_t$ を時刻 $t$ の距離とします。
 
-[動く距離の滑らかな上側評価](../../RFL/RFL11/index.md#lem-rfl11-distance-support) の構成は [Shi の高階局所導関数評価の証明](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) で完備非コンパクトの場合にも適用されています。最短測地線が存在し、区間内で曲率ノルムの共通の有限上界 $K>0$ を取れます。
+[動く距離の滑らかな上側評価](../../RFL/RFL11/index.md#lem-rfl11-distance-support) の構成は [Shi の高階局所導関数評価の証明](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) で完備非コンパクトの場合にも適用されています。各時刻の完備性と [Hopf–Rinow の定理](../../GEO/GEO15/index.md#thm-geo15-hopf-rinow) から最短測地線が存在し、区間内で曲率ノルムの共通の有限上界 $K>0$ を取れます。
 
 距離が正である点を取り、そこでの距離を $\ell=d_t(p,x)>0$ とします。通常の距離を近傍で上から評価する滑らかな関数 $\rho$ が得られ、接点では
 
@@ -152,7 +197,7 @@ L(\rho^2)=2\rho L\rho-2|\nabla\rho|^2
 \ge-6-\frac{22}{3}K\ell^2.
 $$
 
-中心 $x=p$ では距離二乗が近傍で滑らかで、その点で時間微分0、Laplace 作用素は6です。これは正規座標で距離二乗が座標の二乗和となるためです。従ってそこでも同じ下界を使えます。
+中心 $x=p$ では距離二乗が近傍で滑らかで、その点で時間微分0、Laplace 作用素は6です。これは [正規座標](../../GEO/GEO14/index.md#def-geo14-normal-coordinates) で距離二乗が座標の二乗和となり、中心で勾配が0、Hessian の対角成分が全て2となるためです。従ってそこでも同じ下界を使えます。
 
 $C=7+8K$ と置き、$F=e^{C(t-a)}(1+d_t(p,x)^2)$ を考えます。$\rho$ を $d_t(p,x)$ の代わりに入れた滑らかな $F_{\rm loc}$ は接点で
 
@@ -161,7 +206,7 @@ LF_{\rm loc}\ge e^{C(t-a)}
 \left[C(1+\ell^2)-6-\frac{22}{3}K\ell^2\right]>0.
 $$
 
-任意の $\varepsilon>0$ で $w=u-\varepsilon F$ とします。初期時刻で $w<0$ です。正の値を取る点は $d_t(p,x)^2<H/\varepsilon$ の領域に限られ、[動く距離球のコンパクト包含](../../RFL/RFL12/index.md#lem-rfl12-compact-balls) により正の時空最大値が存在するなら実際に達成されます。
+任意の $\varepsilon>0$ で $w=u-\varepsilon F$ とします。初期時刻で $w<0$ です。正の値を取る点は $d_t(p,x)^2<H/\varepsilon$ の領域に限られ、[動く距離球のコンパクト包含](../../RFL/RFL12/index.md#lem-rfl12-compact-balls) によりこの領域は一つのコンパクト集合に含まれ、距離も連続です。もし $w$ がどこかで正なら、その集合と閉時間区間の積で連続関数 $w$ は正の最大値を達成します。集合の外では $w\le0$ なので、それは全時空間の最大値でもあります。
 
 その接点で $w_{\rm loc}=u-\varepsilon F_{\rm loc}$ は $w$ 以下で等号となるので同じ点で最大です。初期時刻以外での左時間微分は非負、空間 Laplace 作用素は非正です。一方
 
@@ -177,7 +222,21 @@ $a<t_*$ で全空間が平坦なら、今の議論を区間 $[a,t_*]$ に適用�
 
 一方、$a\ge t_*$ の場合は [古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) に $V=0$ を代入します。固定点でスカラー曲率は時間に関して非減少なので、曲率が正であった点では、その後も正のままです。端点0の結論は滑らかな収束で得ます。
 
-任意の $(x,t)$ に対して $a<t$ を取り、$R(y,a)>0$ の点 $y$ を選びます。連結多様体上の滑らかな経路 $\gamma:[a,t]\to M$ で $y$ と $x$ を結びます。Harnack の仮定は全て成立し、$V=\dot\gamma/2$ を代入して
+任意の時空点 $(x,t)$ に対して $a<t$ を取り、$R(y,a)>0$ の点 $y$ を選びます。連結多様体上の滑らかな経路
+
+$$
+\gamma:[a,t]\to M,\qquad \gamma(a)=y,\quad\gamma(t)=x
+$$
+
+を取ります。速度を $\dot\gamma(s)=d\gamma/ds$ とします。$dR$ は時刻を固定した空間微分、$d/ds$ は点と時刻をともに動かした合成関数の微分です。
+
+[古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) の完備性・有界性・非負性の仮定は全て成立します。$s<0$ で $V=\dot\gamma/2$ を代入すれば
+
+$$
+\partial_s R+dR(\dot\gamma)+\tfrac12\operatorname{Ric}(\dot\gamma,\dot\gamma)\ge0.
+$$
+
+従って連鎖律により
 
 $$
 \frac{d}{ds}R(\gamma(s),s)
@@ -185,7 +244,7 @@ $$
 \ge-\frac12\operatorname{Ric}(\dot\gamma,\dot\gamma).
 $$
 
-非負な Ricci 固有値は各々 $R$ 以下なので、右辺は $-\tfrac12 R|\dot\gamma|_{g(s)}^2$ 以上です。$f(s)=R(\gamma(s),s)$、$c(s)=|\dot\gamma|_{g(s)}^2/2$ とすれば
+非負な Ricci 固有値は各々 $R$ 以下なので、右辺は $-\tfrac12 R|\dot\gamma|_{g(s)}^2$ 以上です。$f(s)=R(\gamma(s),s)$、$c(s)=|\dot\gamma|_{g(s)}^2/2$ とすれば、プライムを $s$ による常微分として $f'=df/ds\ge-cf$ です。積分中の $v$ は時刻を走る積分変数です。よって
 
 $$
 \frac{d}{ds}\left(e^{\int_a^s c(v)\,dv}f(s)\right)
@@ -199,7 +258,7 @@ R(x,t)\ge R(y,a)
 \exp\left(-\frac12\int_a^t|\dot\gamma|_{g(s)}^2ds\right)>0.
 $$
 
-曲率が正と分かる前に対数を取る必要はありません。
+終点が $t=0$ の場合も、負の時刻からの連続性により同じ下界が成立します。曲率が正と分かる前に対数を取る必要はありません。
 <!-- proof-end -->
 
 ## 4. 特異点極限がκ解になる
@@ -217,16 +276,30 @@ $$
 <!-- proof-start -->
 ### 証明
 
-PCP10 の点選択により $Q_j\to\infty$、$g_j(s)=Q_jg(t_j+s/Q_j)$ であり、極限の各時刻は完備、全時空間の曲率ノルムは2以下です。基点時刻0でノルムは1なので非平坦です。
+[有限時間閉フローの非平坦古代拡大極限](../PCP10/index.md#thm-pcp10-ancient-limit) の点選択で得る $Q_j$ は曲率尺度、$t_j$ は元の観測時刻です。$Q_j\to\infty$ であり、
 
-任意の極限時空間点で曲率ノルムが $c>0$ なら、元の対応点での曲率行列の Frobenius ノルム $N_j$ は $N_j/Q_j\to c/2$ となります。従って $N_j\to\infty$ であり、負の最小固有値の大きさ $w_j$ に [Hamilton–Ivey の相対消失](../../RFL/RFL10/index.md#cor-rfl10-nonnegative-limit) を適用できます。
+$$
+g_j(s)=Q_jg(t_j+s/Q_j).
+$$
+
+ここで $s$ は拡大後の時刻です。同定された極限について、極限の各時刻は完備、全時空間の曲率ノルムは2以下です。基点時刻0でノルムは1なので非平坦です。
+
+任意の極限時空間点で曲率ノルムが $c>0$ なら、元の対応点での曲率行列を $A_j$、その Frobenius ノルム（全成分の二乗和の平方根）を $N_j$ とします。第1節の $q=2N_j$ と放物スケールの曲率倍率から $N_j/Q_j\to c/2$ となります。従って $N_j\to\infty$ であり、初期計量は閉多様体上で滑らかなので最小断面曲率に共通の有限下界があります。最小固有値の負の部分を $w_j=\max(0,-\lambda_{\min}(A_j))$ と定め、これに [Hamilton–Ivey の相対消失](../../RFL/RFL10/index.md#cor-rfl10-nonnegative-limit) を適用できます。
 
 $$
 \frac{w_j}{Q_j}
 =\frac{w_j}{N_j}\frac{N_j}{Q_j}\longrightarrow0.
 $$
 
-曲率行列の滑らかな収束から極限の全固有値が非負です。曲率ノルムが0の点では行列自体が0です。これで [非平坦古代解のスカラー曲率の正値性](#thm-pcp11-positive-scalar) の仮定が揃い、$R>0$ を得ます。
+拡大計量の正規直交枠では曲率行列は $A_j/Q_j$ です。比較写像による滑らかな収束のもとでこれが極限行列 $A_\infty$ に収束するので、任意の単位成分列 $v$ に対して
+
+$$
+v^{\mathsf T}A_\infty v
+=\lim_{j\to\infty}v^{\mathsf T}(A_j/Q_j)v
+\ge-\lim_{j\to\infty}w_j/Q_j=0.
+$$
+
+従って極限の全固有値が非負です。曲率ノルムが0の点では行列自体が0です。これで [非平坦古代解のスカラー曲率の正値性](#thm-pcp11-positive-scalar) の仮定が揃い、$R>0$ を得ます。
 
 最後に [拡大極限の全尺度体積下界](../PCP10/index.md#prop-pcp10-limit-volume) により、共通定数 $\kappa_*>0$ が存在して各時刻・各中心・任意の有限半径 $r>0$ で $q\le r^{-2}$ の球の体積は $\kappa_*r^3$ 以上です。ここで $\kappa_*$ は半径や時刻に依存しません。従って定義の全条件を満たします。
 <!-- proof-end -->
@@ -256,7 +329,7 @@ $$
 
 [放物スケール変換](../../RFL/RFL1/index.md#prop-rfl1-parabolic-scaling) で時間区間は再び過去無限、Ricci フロー方程式も保存されます。距離は $\sqrt Q$ 倍なので完備性は保存されます。有限時間区間は有限時間区間に写り、曲率ノルムと曲率作用素の固有値は $Q^{-1}$ 倍なので、有界性・非負性・正スカラー曲率も保存されます。
 
-$\widehat q\le r^{-2}$ の拡大球を考えます。対応する元の半径を $\ell=r/\sqrt Q$ と置くと $q=Q\widehat q\le Qr^{-2}=\ell^{-2}$ です。元の非崩壊条件と体積要素の倍率から
+拡大時刻 $s\le0$ を固定し、元の時刻を $t=t_0+s/Q$ とします。帽子付きの記号は拡大計量で測る量です。$\widehat q\le r^{-2}$ の拡大球を考えます。対応する元の半径を $\ell=r/\sqrt Q$ と置くと $q=Q\widehat q\le Qr^{-2}=\ell^{-2}$ です。[3次元κ解の非崩壊条件](#def-pcp11-kappa-solution) と体積要素の倍率から
 
 $$
 \widehat V(x,r)=Q^{3/2}V(x,\ell)
@@ -328,7 +401,7 @@ $$
 元の曲率条件を満たす半径 $1/3$ の球の体積が $1/100$ である。計量を9倍したときの半径、体積、体積比を求めよ。
 
 <!-- solution-start -->
-長さは3倍、体積は27倍なので半径1、体積 $27/100$ となります。元の比も
+[放物スケール変換](../../RFL/RFL1/index.md#prop-rfl1-parabolic-scaling) の計量倍率 $Q=9$ に対して、長さは $\sqrt9=3$ 倍、3次元体積は $9^{3/2}=27$ 倍なので半径1、体積 $27/100$ となります。元の比も
 
 $$
 \frac{1/100}{(1/3)^3}=\frac{27}{100}
@@ -363,7 +436,13 @@ $$
 曲率行列 $A_j=\operatorname{diag}(-j,2j^2,j^2)$ を曲率テンソルノルム $Q_j$ で割った極限を計算せよ。これは行列による尺度の例であり、Ricci フローの実現は仮定しない。
 
 <!-- solution-start -->
-[曲率ノルム恒等式の証明](../../RCG/RCG1/index.md#prop-rcg1-curvature-norm) から $Q_j=2j^2\sqrt{5+j^{-2}}$ です。よって
+[曲率ノルム恒等式の証明](../../RCG/RCG1/index.md#prop-rcg1-curvature-norm) から（$j$ は正整数）
+
+$$
+Q_j=2\sqrt{j^2+4j^4+j^4}=2j^2\sqrt{5+j^{-2}}.
+$$
+
+よって
 
 $$
 A_j/Q_j=\operatorname{diag}
@@ -383,7 +462,7 @@ $$
 第3節の経路について $R(y,a)=2$、経路上の速度ノルムが一定で3、時間幅が2とする。終点のスカラー曲率の下界を求めよ。またなぜ途中で $\log R$ を取らずに済むか説明せよ。
 
 <!-- solution-start -->
-[古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) に $V=\dot\gamma/2$ を代入すると $f'\ge-(9/2)f$ です。従って
+[古代解の微分 Harnack 評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) に $V=\dot\gamma/2$ を代入します。第3節と同じく $f(s)=R(\gamma(s),s)$、$f'=df/ds$ です。速度ノルムは3なので、連鎖律と Ricci の上界 $\operatorname{Ric}(\dot\gamma,\dot\gamma)\le R|\dot\gamma|^2$ により $f'\ge-(9/2)f$ です。従って
 
 $$
 \frac{d}{ds}\left(e^{9(s-a)/2}f(s)\right)\ge0.
@@ -421,7 +500,7 @@ PCP10 の極限で曲率ノルムは2以下、基点時刻0で1、各時刻完�
 3. 基点でスカラー曲率を1に規格化した後、半径2の球で曲率条件が成立する場合の元の半径・曲率条件・拡大球体積下界を求めよ。
 
 <!-- solution-start -->
-1. 任意の極限点で $q=c>0$ なら元の曲率行列のノルムは $N_j/Q_j\to c/2$（ここで $Q_j$ は PCP10 の拡大尺度）。[高曲率における負曲率の相対消失](../../RFL/RFL10/index.md#cor-rfl10-nonnegative-limit) から $w_j/N_j\to0$ なので $w_j/Q_j\to0$ です。曲率ノルム0の点では作用素も0。従って極限は全点で非負曲率作用素です。非平坦性は基点ノルム1から得られ、完備・有限時間区間の有界性・古代性もあるため [非平坦古代解のスカラー曲率の正値性](#thm-pcp11-positive-scalar) により全点で $R>0$ です。
+1. [有限時間閉フローの非平坦古代拡大極限](../PCP10/index.md#thm-pcp10-ancient-limit) の比較写像と第4節の記法を使います。任意の極限点で $q=c>0$ なら元の曲率行列の Frobenius ノルムは $N_j/Q_j\to c/2$（ここで $Q_j$ は PCP10 の拡大尺度）。[高曲率における負曲率の相対消失](../../RFL/RFL10/index.md#cor-rfl10-nonnegative-limit) から $w_j/N_j\to0$ なので $w_j/Q_j\to0$ です。曲率ノルム0の点では作用素も0。従って極限は全点で非負曲率作用素です。非平坦性は基点ノルム1から得られ、完備・有限時間区間の有界性・古代性もあるため [非平坦古代解のスカラー曲率の正値性](#thm-pcp11-positive-scalar) により全点で $R>0$ です。
 2. 第1節で示した非負固有値の不等式 $q\le R\le\sqrt3 q$ に基点の $q=1$ を代入します。
 
 $$
