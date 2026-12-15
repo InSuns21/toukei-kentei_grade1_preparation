@@ -1,0 +1,23 @@
+id: AQG23
+title: "簡約Hamiltonianとdressed観測量"
+volume: foundations
+status: supplementary
+prerequisites: [AQG22, AQG2, AQG10, AQG13, AQG14, AQG18]
+official_scope: []
+learning_objectives:
+  - 制約により内部Hamiltonianが消え境界電荷が残る機構を説明する
+  - 時間依存の写像と完全微分による簡約Hamiltonianの補正を導出する
+  - 面積座標で光的法線と時計を復元し閉切断面の発散項を還元する
+  - 動く参照写像の計量変分を導出し同時変換と相対変換を区別する
+definitions: []
+theorems:
+  - { id: AQG23-PROP-01, name: 時間依存の簡約Hamiltonian }
+  - { id: AQG23-PROP-02, name: 面積座標の光的法線と時計 }
+  - { id: AQG23-PROP-03, name: 閉切断面での発散項の還元 }
+  - { id: AQG23-PROP-04, name: 動く参照写像での計量変分 }
+canonical_examples: [移動座標の運動, 面積座標の時計, Minkowski計量の境界電荷, 参照写像の同時変換]
+problem_patterns: [AQG23-A01, AQG23-A02, AQG23-A03, AQG23-A04, AQG23-B01, AQG23-B02, AQG23-B03, AQG23-B04, AQG23-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
