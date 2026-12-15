@@ -1,0 +1,48 @@
+chapter: MCR38
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR24, MCR30, MCR19]
+forward_references: []
+concepts:
+  - id: cryptography.ake-session
+    name: "鍵交換セッションと通信記録"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（鍵交換セッションと通信記録）"]
+    requires: [cryptography.diffie-hellman-key-agreement]
+  - id: cryptography.ake-authentication
+    name: "限定モデルでの相互認証"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（限定モデルでの相互認証）"]
+    requires: [cryptography.ake-session, cryptography.negligible-function]
+  - id: cryptography.ake-key-secrecy
+    name: "限定モデルでの鍵秘匿性と前方秘匿性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（限定モデルでの鍵秘匿性と前方秘匿性）"]
+    requires: [cryptography.ake-session, cryptography.distinguishing-advantage]
+  - id: cryptography.ake-signed-dh
+    name: "署名付きDH鍵交換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（署名付きDH鍵交換）"]
+    requires: [cryptography.ake-session, cryptography.digital-signature, cryptography.diffie-hellman-key-agreement]
+  - id: cryptography.ake-correctness
+    name: "署名付きDHの正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（署名付きDHの正当性）"]
+    requires: [cryptography.ake-signed-dh, cryptography.diffie-hellman-correctness]
+  - id: cryptography.ake-authentication-bound
+    name: "署名付きDHの認証界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（署名付きDHの認証界）"]
+    requires: [cryptography.ake-signed-dh, cryptography.ake-authentication, cryptography.signature-euf-cma]
+  - id: cryptography.ake-secrecy
+    name: "署名付きDHの限定鍵秘匿性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（署名付きDHの限定鍵秘匿性）"]
+    requires: [cryptography.ake-signed-dh, cryptography.ake-key-secrecy, cryptography.decisional-diffie-hellman]

@@ -1,0 +1,27 @@
+id: MCR38
+title: "認証付き鍵交換"
+volume: foundations
+status: supplementary
+prerequisites: [MCR24, MCR30, MCR19]
+official_scope: []
+learning_objectives:
+  - 局所セッション・通信記録・対応と相互認証の条件を説明できる
+  - 署名付きDHの構成と正当性を説明できる
+  - 署名の偽造困難性への認証失敗の帰着を証明できる
+  - DDHへの限定鍵秘匿性帰着と他セッションの鍵独立性を証明できる
+  - 前方秘匿性・鍵確認・鍵導出の条件と限界を説明できる
+definitions:
+  - { id: MCR38-DEF-01, name: "鍵交換セッションと通信記録" }
+  - { id: MCR38-DEF-02, name: "限定モデルでの相互認証" }
+  - { id: MCR38-DEF-03, name: "限定モデルでの鍵秘匿性と前方秘匿性" }
+  - { id: MCR38-DEF-04, name: "署名付きDH鍵交換" }
+theorems:
+  - { id: MCR38-THM-01, name: "署名付きDHの正当性" }
+  - { id: MCR38-THM-02, name: "署名付きDHの認証界" }
+  - { id: MCR38-THM-03, name: "署名付きDHの限定鍵秘匿性" }
+canonical_examples: [通信記録の対応, 位数11の署名付きDH, 最終応答の遮断, 署名鍵と指数の漏洩]
+problem_patterns: [MCR38-A01, MCR38-A02, MCR38-A03, MCR38-A04, MCR38-B01, MCR38-B02, MCR38-B03, MCR38-B04, MCR38-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

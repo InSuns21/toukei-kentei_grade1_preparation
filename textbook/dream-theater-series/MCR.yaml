@@ -155,7 +155,7 @@ chapters:
     title: "コミットメント"
   - id: MCR38
     path: textbook/volumes/dream_thater/計算系/MCR/MCR38
-    status: planned
+    status: completed
     title: "認証付き鍵交換"
   - id: MCR39
     path: textbook/volumes/dream_thater/計算系/MCR/MCR39
