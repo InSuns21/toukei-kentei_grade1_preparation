@@ -39,3 +39,4 @@
 36. [MCR36 IDベース・属性ベース暗号](textbook/volumes/dream_thater/計算系/MCR/MCR36/index.md)
 37. [MCR37 コミットメント](textbook/volumes/dream_thater/計算系/MCR/MCR37/index.md)
 38. [MCR38 認証付き鍵交換](textbook/volumes/dream_thater/計算系/MCR/MCR38/index.md)
+39. [MCR39 PKI・TLS 1.3・暗号プロトコル](textbook/volumes/dream_thater/計算系/MCR/MCR39/index.md)
