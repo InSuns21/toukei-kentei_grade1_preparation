@@ -50,6 +50,9 @@ $$
 ## 2. 球と円柱で定義を確認する
 
 <!-- definition-example-start: def-pcp11-kappa-solution -->
+
+**定義の確認**
+
 単位丸球面の計量を $\sigma_m$ とします。[Einstein 計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) と [Ricci フローの直積解](../../RFL/RFL1/index.md#prop-rfl1-product-flow) により、定数 $a,b>0$ について次の二つは Ricci フローです。
 
 $$
