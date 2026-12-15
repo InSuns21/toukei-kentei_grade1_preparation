@@ -1,0 +1,27 @@
+id: "RHP37"
+title: "Hecke射影・局所分母と短形式の生成"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP13, RHP14, RHP15, RHP36]
+official_scope: []
+learning_objectives:
+  - 有限群の中心射影の分母とレベル指数を評価する
+  - 短い整な源形式の生成と分岐部分の次元を説明する
+  - 局所利得の整数丸めと誤差の総和を計算する
+  - Theorem A(a) と A(b) の定数と量化を区別して導出する
+  - 旧稿の share と Z1 の仮定を比較する
+definitions:
+  - { id: RHP37-DEF-01, name: "分母を払った中心射影" }
+  - { id: RHP37-DEF-02, name: "利得を相殺する有理数" }
+theorems:
+  - { id: RHP37-PROP-01, name: "中心射影の整性とノルム損失" }
+  - { id: RHP37-THM-01, name: "分岐部分の整数差分生成" }
+  - { id: RHP37-PROP-02, name: "局所相殺と丸め費用" }
+  - { id: RHP37-THM-02, name: "Theorem A(a) の短形式評価" }
+  - { id: RHP37-THM-03, name: "Theorem A(b) の対数指数評価" }
+canonical_examples: [位数2の中心射影, 巡回群の差分, 有理数による付値補正]
+problem_patterns: [RHP37-A1, RHP37-A2, RHP37-A3, RHP37-A4, RHP37-B1, RHP37-B2, RHP37-B3, RHP37-B4, RHP37-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

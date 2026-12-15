@@ -37,3 +37,4 @@
 34. [RHP34 形式証明と人間向け証明責務の照合](textbook/volumes/dream_thater/代数系/RHP/RHP34/index.md)
 35. [RHP35 同一許容データと鎖のブロック長](textbook/volumes/dream_thater/代数系/RHP/RHP35/index.md)
 36. [RHP36 局所CM jetの利得と鋭い証人](textbook/volumes/dream_thater/代数系/RHP/RHP36/index.md)
+37. [RHP37 Hecke射影・局所分母と短形式の生成](textbook/volumes/dream_thater/代数系/RHP/RHP37/index.md)
