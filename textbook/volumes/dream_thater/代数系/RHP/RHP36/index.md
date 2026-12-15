@@ -8,11 +8,22 @@
 
 ## 2. CM局所座標の尺度
 
-奇素数 $p$ を固定し、[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を延長した標数0の非Archimedes付値体 $C$ を取る。付値を $v(p)=1$ に規格化し、必要な根を含む代数拡大へ移ってよい。[数体の局所体の付値の性質](../../ANF/ANF9/index.md#prop-anf9-number-field-completion) と同じく、積では付値を足し、和では最小値以上となる。$v(0)=+\infty$ とし、付値環 $\mathcal O=\{a:v(a)\ge0\}$、その極大イデアル $\mathfrak m=\{a:v(a)>0\}$ を用いる。非零の $a$ について $v(a^{-1})=-v(a)$ だから、逆元も $\mathcal O$ に入る単元の条件は $v(a)=0$ である。
+奇素数 $p$ を固定し、[p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) を延長した標数0の非Archimedes付値体 $C$ を取る。付値を $v(p)=1$ に規格化し、必要な根を含む代数拡大へ移ってよい。
+
+[数体の局所体の付値の性質](../../ANF/ANF9/index.md#prop-anf9-number-field-completion) と同じく、積では付値を足し、和では最小値以上となる。零の付値は $+\infty$ とする。付値環とその極大イデアルを
+$$
+\mathcal O=\{a:v(a)\ge0\},\qquad
+\mathfrak m=\{a:v(a)>0\}
+$$
+とする。非零の元の逆元の付値は元の付値の符号を反転したものだから、逆元も付値環に入る単元の条件は $v(a)=0$ である。
 
 以下の形式級数では収束を要求せず、各次数の有限計算を行う。$\mathcal O[[z]]$ は全係数が $\mathcal O$ に入る級数環、$[z^n]H$ は級数 $H$ の $n$ 次係数とする。法 $a\mathcal O$ の合同は差が $a\mathcal O$ に属すること、級数では各係数がそのイデアルに属することをいう。非零の $a$ に対し $u/a\in\mathcal O$ と $v(u)\ge v(a)$ は同値である。
 
-1以外の平方因子を持たない正整数 $d$ に対し、虚二次体 $K=\mathbb Q(\sqrt{-d})$ は [CM数体](../RHP6/index.md#def-rhp6-cm-field) である。素数 $p$ の分解とは整数環での素イデアルへの分解を指す。[完全分裂・惰性・分岐](../../ANF/ANF4/index.md#def-anf4-splitting-types) と [分岐指数と剰余次数](../../ANF/ANF4/index.md#def-anf4-ramification-residue) により、二次体では、惰性なら一つの素点で剰余次数（剰余体の拡大次数）2、分岐なら一つの素点で剰余次数1となる。ここでは分岐を奇素数 $p=d$ の場合に限定する。このとき $\pi=\sqrt{-d}$ は $\pi^2=-p$ を満たす。分解する素数では二つの素点が現れ、以下の非分解モデルをそのまま使用しない。剰余体の元の個数を $q$ とし、指数部の最初の対象次数を $i_0$ とする。
+1以外の平方因子を持たない正整数 $d$ に対し、虚二次体 $K=\mathbb Q(\sqrt{-d})$ は [CM数体](../RHP6/index.md#def-rhp6-cm-field) である。素数の分解とは整数環での素イデアルへの分解を指す。
+
+[完全分裂・惰性・分岐](../../ANF/ANF4/index.md#def-anf4-splitting-types) と [分岐指数と剰余次数](../../ANF/ANF4/index.md#def-anf4-ramification-residue) により、二次体では惰性なら一つの素点で剰余次数（剰余体の拡大次数）2、分岐なら一つの素点で剰余次数1となる。
+
+ここでは分岐を奇素数 $p=d$ の場合に限定する。このとき $\pi=\sqrt{-d}$ は $\pi^2=-p$ を満たす。分解する素数では二つの素点が現れ、以下の非分解モデルをそのまま使用しない。剰余体の元の個数を $q$ とし、指数部の最初の対象次数を $i_0$ とする。
 
 局所座標の変数を $\varpi$ 倍して縮めるとき、各次数の係数の付値は次数に $v(\varpi)$ を掛けた分だけ増える。[惰性素数の局所尺度と利得](../RHP9/index.md#def-rhp9-local-scale) を分岐にも広げるため、次のように尺度を選ぶ。
 
@@ -187,7 +198,23 @@ $$
 
 なら、その合同を各Frobenius冪へ代入できる。法 $\pi$ の誤差は $s$ を掛けても指数級数を整係数に保つことを次で示す。
 
-[形式的Taylorジェット](../RHP7/index.md#def-rhp7-jet) の記法を先に固定する。$w=(w_1,\ldots,w_r)$、$\alpha=(\alpha_1,\ldots,\alpha_r)$ は非負整数の多重指数とし、$|\alpha|=\sum_i\alpha_i$、$w^\alpha=\prod_iw_i^{\alpha_i}$、$\alpha!=\prod_i\alpha_i!$ とする。$\partial_{w_i}$ は他の変数を固定した形式的偏微分、$\partial^\alpha=\prod_i\partial_{w_i}^{\alpha_i}$ とする。原点での値は定数項を意味し、$\partial^\alpha f(0)=\alpha![w^\alpha]f$ である。$B$ は $n$ 行 $r$ 列の整係数行列で、$z_j=\sum_i B_{ji}w_i$ と代入する。$s_p(t)$ は非負整数 $t$ の $p$ 進表示の桁の和（$s_p(0)=0$）である。
+[形式的Taylorジェット](../RHP7/index.md#def-rhp7-jet) の記法を先に固定する。$w=(w_1,\ldots,w_r)$ を変数組、$\alpha=(\alpha_1,\ldots,\alpha_r)$ を非負整数の多重指数とする。
+$$
+|\alpha|=\sum_i\alpha_i,\qquad
+w^\alpha=\prod_iw_i^{\alpha_i},\qquad
+\alpha!=\prod_i\alpha_i!
+$$
+と書く。
+
+$\partial_{w_i}$ は他の変数を固定した形式的偏微分である。反復微分と原点での係数抽出の関係は
+$$
+\partial^\alpha=\prod_i\partial_{w_i}^{\alpha_i},
+\qquad
+\partial^\alpha f(0)=\alpha![w^\alpha]f
+$$
+である。原点での値は定数項を意味する。
+
+$B$ は $n$ 行 $r$ 列の整係数行列で、$z_j=\sum_i B_{ji}w_i$ と代入する。$s_p(t)$ は非負整数 $t$ の $p$ 進表示の桁の和で、0の桁和は0である。
 
 <a id="thm-rhp36-lower"></a>
 
@@ -442,7 +469,21 @@ $$
 
 同じ局所データで次数を追うには、複素表現の分岐と整数格子の間の写像を区別する必要がある。例えば有理数係数の射影 $(x,y)\mapsto x$ を複素数へ拡張すると標準内積で作用素ノルム1である。他方、同じ係数の写像を $\mathbb Q_p^2$ で考えると、格子 $\mathbb Z_p(1/p,0)+\mathbb Z_p(0,1)$ の元 $(1/p,0)$ の像は $1/p\notin\mathbb Z_p$ となる。複素側のノルム評価から局所整数性は従わない。
 
-ここで分岐は素数の分岐ではなく、表現を小さい階数の群に制限する操作である。最高ウェイト（ここでは表現の型を指定する整数列）を非増加の整数列 $\lambda=(\lambda_1,\ldots,\lambda_n)$、$\nu=(\nu_1,\ldots,\nu_{n-1})$ とし、$\lambda_i\ge\nu_i\ge\lambda_{i+1}$ を仮定する。まず全成分から $\lambda_n$ を引く。表現では行列式の $-\lambda_n$ 乗を掛ける捻りに対応する。交錯条件から $\nu_{n-1}\ge\lambda_n$ なので両方の列が非負になり、入力の最後の成分は0となる。第4節で導入したYoung図形で、高さがちょうど $i$ の列数は、第 $i$ 行にはあるが第 $i+1$ 行にはない箱の数 $\lambda_i-\lambda_{i+1}$ となる。各高さ $i$ の列を保持する数と1箱短縮する数に分ける。$|\lambda|=\sum_i\lambda_i$、$|\nu|=\sum_i\nu_i$ は全箱数を表す。
+ここで分岐は素数の分岐ではなく、表現を小さい階数の群に制限する操作である。最高ウェイト（ここでは表現の型を指定する整数列）を
+$$
+\lambda=(\lambda_1,\ldots,\lambda_n),\qquad
+\nu=(\nu_1,\ldots,\nu_{n-1})
+$$
+とする。両者は非増加の整数列で、各 $1\le i<n$ について交錯条件 $\lambda_i\ge\nu_i\ge\lambda_{i+1}$ を仮定する。
+
+まず全成分から $\lambda_n$ を引く。表現では行列式の $-\lambda_n$ 乗を掛ける捻りに対応する。交錯条件から両方の列が非負になり、入力の最後の成分は0となる。
+
+第4節で導入したYoung図形で、高さがちょうど $i$ の列数は、第 $i$ 行にはあるが第 $i+1$ 行にはない箱の数 $\lambda_i-\lambda_{i+1}$ となる。各高さの列を保持する数と1箱短縮する数に分ける。全箱数は
+$$
+|\lambda|=\sum_i\lambda_i,\qquad
+|\nu|=\sum_i\nu_i
+$$
+で表す。
 
 <a id="prop-rhp36-branch"></a>
 
@@ -485,7 +526,27 @@ c\le D!(\sum|H_\alpha|)^2\le L^{3L}.
 $$
 最初の不等式は $D!/\alpha!$ が正の整数であることと、$\sum_\alpha|H_\alpha|^2\le(\sum_\alpha|H_\alpha|)^2$ から従う。次に $D!\le L^D\le L^L$ を使った。
 
-この $c$ を整数分岐写像の補正に用いるには、表現の整数構造を与えるWeyl格子の基底 $e_1,\ldots,e_h$ を取り、その内積のGram行列 $G=(\langle e_i,e_j\rangle)_{ij}$ を考える。実内積の場合も複素Hermitian内積の場合も、第二変数を線形とする規約で計算する。射影したいベクトル $v_0$ について $P_i=\langle e_i,v_0\rangle$ と置く。$v_0=\sum_j x_je_j$ と基底展開すれば $P_i=\sum_jG_{ij}x_j$ である。[Hermitian形式の非退化性と基底表示](../RHP7/index.md#def-rhp7-cm-hermitian) と同様に、非零の座標列 $x$ に対して $x^*Gx=\|\sum_jx_je_j\|^2>0$ だから $Gx=0$ は不可能である。従って $G$ は可逆で、$x=G^{-1}P$ となる。従って $cv_0$ が整数格子に属するには、$cG^{-1}P$ が整数係数であるという恒等式が必要となる。
+この $c$ を整数分岐写像の補正に用いるには、表現の整数構造を与えるWeyl格子の基底 $e_1,\ldots,e_h$ を取る。その内積のGram行列を
+$$
+G=(\langle e_i,e_j\rangle)_{ij}
+$$
+とする。実内積の場合も複素Hermitian内積の場合も、第二変数を線形とする規約で計算する。
+
+射影したいベクトル $v_0$ の基底展開と、基底との内積値をそれぞれ
+$$
+v_0=\sum_jx_je_j,\qquad P_i=\langle e_i,v_0\rangle
+$$
+と置く。第二変数の線形性から
+$$
+P_i=\sum_jG_{ij}x_j,\qquad P=Gx
+$$
+となる。[Hermitian形式の非退化性と基底表示](../RHP7/index.md#def-rhp7-cm-hermitian) と同様に、非零の座標列 $x$ に対して
+$$
+x^*Gx=\left\|\sum_jx_je_j\right\|^2>0
+$$
+だから $Gx=0$ は不可能である。従って $G$ は可逆で、$x=G^{-1}P$ となる。
+
+よって $cv_0$ が整数格子に属するには、座標列 $cG^{-1}P$ が整数係数であるという恒等式が必要となる。
 
 実際、
 
