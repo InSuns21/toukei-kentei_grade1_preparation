@@ -24,3 +24,4 @@
 21. [AQG21 簡約シンプレクティック形式](textbook/volumes/dream_thater/物理系/AQG/AQG21/index.md)
 22. [AQG22 光的初期データのPoisson括弧](textbook/volumes/dream_thater/物理系/AQG/AQG22/index.md)
 23. [AQG23 簡約Hamiltonianとdressed観測量](textbook/volumes/dream_thater/物理系/AQG/AQG23/index.md)
+24. [AQG24 古典データの貼り合わせ](textbook/volumes/dream_thater/物理系/AQG/AQG24/index.md)
