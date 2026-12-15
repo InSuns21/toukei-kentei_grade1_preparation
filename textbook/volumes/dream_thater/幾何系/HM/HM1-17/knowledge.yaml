@@ -1,0 +1,35 @@
+chapter: HM1-17
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-16, HM1-03, CATB7-04]
+concepts:
+  - id: hms.annular-dehn-twist
+    name: 環状近傍でのDehn twist
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: hms.dehn-twist-lattice-action
+    name: トーラスのねじりの整数格子作用
+    kind: theorem
+    introduction: formal
+    requires: [hms.annular-dehn-twist]
+  - id: hms.evaluation-cone-object
+    name: 評価射の錐によるねじり対象
+    kind: definition
+    introduction: formal
+    requires: [category.mapping-cone, category.cochain-shift, category.derived-hom]
+  - id: hms.twist-triangle-transport
+    name: 完全関手によるねじり三角形の移送
+    kind: proposition
+    introduction: formal
+    requires: [hms.evaluation-cone-object, hms.split-generation-essential-surjectivity, category.distinguished-triangle]
+  - id: hms.point-line-bundle-twist-cones
+    name: 点層と可逆層の評価錐
+    kind: theorem
+    introduction: formal
+    requires: [hms.evaluation-cone-object, hms.line-bundle-ext, hms.point-sheaf-cohomology, category.short-exact-derived-triangle, category.derived-triangle-rotation]
+  - id: hms.twist-numerical-lattice
+    name: ねじりの数値格子の一致
+    kind: proposition
+    introduction: formal
+    requires: [hms.dehn-twist-lattice-action, hms.point-line-bundle-twist-cones, hms.point-sheaf-ext, hms.cubic-twist-ext]
