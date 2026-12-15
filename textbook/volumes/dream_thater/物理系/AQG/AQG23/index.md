@@ -160,13 +160,19 @@ g=-Fdt^2-2Ndt\,dv+
  q_{AB}(dy^A+V^A dt)(dy^B+V^B dt)
 $$
 
-と書きます。$N>0$ は時間変位の光的法線方向の係数、$V^A$ は角方向のずれ、$F$ は残りの時間成分です。$q$ は正定値、$\rho(v,y)=v\rho_S(y)>0$ とし、$q=\rho^2 h$、$\det h$ は $v$ に依存しないものとします。以下では基準密度を時間にも依存させず、$\det h$ は角ラベルだけの関数とします。
+と書きます。$N>0$ は時間変位の光的法線方向の係数、$V^A$ は角方向のずれ、$F$ は残りの時間成分です。$q$ は正定値、$\rho(t,v,y)=v\rho_S(t,y)>0$ とし、$q=\rho^2 h$、$\det h$ は $v$ に依存しないものとします。以下では基準密度を時間にも依存させず、$\det h$ は角ラベルだけの関数とします。
 
 <a id="prop-aqg23-null-coordinate-reconstruction"></a>
 
 <!-- formal-statement-start -->
 > **命題（面積座標の光的法線と時計）**
-> 上の形の滑らかな計量を、正定値な $q=\rho^2h$、$\rho=v\rho_S$、$\partial_v\det h=0$、$N>0$ の領域で考える。$\ell=\partial_v$ とし、$K_{AB}=\partial_vq_{AB}/2$、$\Theta_{(\ell)}=q^{AB}K_{AB}$、$\sigma=K-\Theta_{(\ell)}q/2$ とする。切断面に直交して $g(\ell,n)=-1$ となる反対向きの光的法線は
+> 座標 $(t,v,y^1,y^2)$ における滑らかな計量
+
+$$
+g=-Fdt^2-2Ndt\,dv+q_{AB}(dy^A+V^A dt)(dy^B+V^B dt)
+$$
+
+> を考える。$N>0$、$q$ は正定値、$q=\rho^2h$、$\rho=v\rho_S(t,y)>0$、$\partial_v\det h=0$ とする。$\ell=\partial_v$ とし、$K_{AB}=\partial_vq_{AB}/2$、$\Theta_{(\ell)}=q^{AB}K_{AB}$、$\sigma=K-\Theta_{(\ell)}q/2$ とする。切断面に直交して $g(\ell,n)=-1$ となる反対向きの光的法線は
 
 $$
 n=N^{-1}\left(\partial_t-V^A\partial_A
@@ -196,7 +202,7 @@ $$
 
 ### 証明の見取り図
 
-まず計量から光的法線を構成します。次に面積座標での膨張とせん断を求め、アフィン媒介に直して[AQG10の時計の積分表示](../AQG10/index.md#thm-aqg10-clock-integral)を使います。
+まず計量から光的法線を構成します。次に面積座標での膨張とせん断を求め、アフィン媒介に直して[AQG10の面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)を使います。
 
 <!-- proof-start -->
 ### 証明
@@ -234,14 +240,35 @@ $$
 
 $\partial_v\log\det h=h^{AB}\partial_vh_{AB}=0$ を使えば $\Theta_{(\ell)}=2/v$、$\sigma_{AB}=\rho^2\partial_vh_{AB}/2$ です。逆計量 $q^{AB}=\rho^{-2}h^{AB}$ で二回縮約すると $\sigma_{AB}\sigma^{AB}=D_v/4$ となります。
 
-[AQG10の時計の積分表示](../AQG10/index.md#thm-aqg10-clock-integral)の真空の仮定は、アフィン方向 $k$ についても $\operatorname{Ric}(k,k)=(cN)^{-2}\operatorname{Ric}(\ell,\ell)=0$ なので満たされます。$d\rho/du=\rho_S/(cN)>0$ で、$v$ は面積座標として使用できます。同結果の微分式
+アフィン方向 $k$ についても $\operatorname{Ric}(k,k)=(cN)^{-2}\operatorname{Ric}(\ell,\ell)=0$ です。[AQG10の面積半径密度の発展式](../AQG10/index.md#prop-aqg10-radius-equation)により
 
 $$
-\partial_v\log(d\rho/du)=-vD_v/8
+\frac{d^2\rho}{du^2}=-\frac{\rho}{8}D_u.
 $$
 
-に $d\rho/du=\rho_S/(cN)$ を代入すると目的の $\partial_v\log N=vD_v/8$ を得ます。積分して初期値を入れれば $N$ の一意な式です。最後に $c=1/N(v_-)$ と選べば規格化条件を満たすので、$du/dv=cN$ を積分して時計の式を得ます。
+$p=d\rho/du=\rho_S/(cN)>0$ と置きます。$dv/du=p/\rho_S$ なので、連鎖律から
+
+$$
+D_u=(p/\rho_S)^2D_v,\qquad
+\frac{d^2\rho}{du^2}=\frac p{\rho_S}\frac{dp}{dv}.
+$$
+
+発展式に代入し、$\rho=v\rho_S$ と $p>0$ を使って整理すると
+
+$$
+\frac{1}{p}\frac{dp}{dv}=-\frac v8D_v.
+$$
+
+$p=\rho_S/(cN)$ の対数微分は $-\partial_v\log N$ なので、目的の式を得ます。積分して初期値を入れれば $N$ が一意に決まります。最後に $c=1/N(v_-)$ と選べば規格化条件を満たすので、$du/dv=cN$ を積分してアフィン媒介の増分を得ます。
 <!-- proof-end -->
+
+[AQG10の重力時計](../AQG10/index.md#def-aqg10-clock)の読み $U$ は、アフィン媒介の増分に始点での面積半径密度の増加率 $p_0$ を掛けたものです。今回の規格化では $p_0=\rho_S$ なので
+
+$$
+U=\rho_S\bigl(u(v_+)-u(v_-)\bigr).
+$$
+
+この積はアフィン媒介の正の定数倍による規格化の変更に依存しません。$\rho_S=1$ の場合に限り、今回の増分と数値が一致します。
 
 例えば $v\in[1/2,1]$、$\rho_S=1$、$h=\operatorname{diag}(v^2,v^{-2})$ とします。正定値で行列式は1です。$h^{-1}\partial_vh$ は対角成分 $2/v,-2/v$ を持つので $D_v=8/v^2$。$N(1)=2$ とすれば $N(v)=2v$ です。時計の読みの増分は
 
@@ -326,7 +353,14 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（閉切断面での発散項の還元）**
-> 閉じた向き付き2次元切断面 $C$ が境界を持たず、滑らかな面積要素 $dA=\rho^2\epsilon_0$ を持つとする。$\epsilon_0$ は $v$ に依存しない正の基準面積要素とする。$N>0$、$f=-\log N$、$\varpi=w-Df/2$ とし、上の $\vartheta$ の輸送式を満たすとする。このとき
+> 境界を持たないコンパクトな向き付き2次元切断面 $C$ と区間 $[v_-,v_+]$ 上で、滑らかな正定値計量 $q$ の面積要素を $dA=\rho^2\epsilon_0$ とする。$\rho>0$、$\epsilon_0$ は $v$ に依存しない正の基準面積要素である。$D$ は $q$ の共変微分、$R[q]$ はスカラー曲率、$\Lambda$ は定数、$w$ は角方向の1形式とする。滑らかな $N>0$、$f=-\log N$、$\varpi=w-Df/2$、実関数 $\vartheta$ が
+
+$$
+\partial_v(\rho^2\vartheta)=
+-N\rho^2(R[q]/2-D_A\varpi^A-|\varpi|_q^2-\Lambda)
+$$
+
+> を満たすとする。添字の上げ下げとノルムには $q$ を用いる。このとき
 
 $$
 \begin{aligned}
@@ -373,7 +407,7 @@ $$
 =2|w|_q^2-|Df|_q^2/2.
 $$
 
-従って点ごとの恒等式が得られます。角積分では $\rho^2\epsilon_0=dA$ なので、閉じた $C$ 上の発散積分は零です。残る $v$ 微分を積分し、$\epsilon_0$ が $v$ に依存しないことを用いれば切断面の差になります。
+従って点ごとの恒等式が得られます。角積分では $\rho^2\epsilon_0=dA$ なので、$D_A(N\varpi^A)dA=d(i_{N\varpi^\sharp}dA)$（$\varpi^\sharp$ は $q$ で添字を上げたベクトル）なので、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により境界のない $C$ 上の発散積分は零です。残る $v$ 微分を積分し、$\epsilon_0$ が $v$ に依存しないことを用いれば切断面の差になります。
 <!-- proof-end -->
 
 これは v1 (B.7) の座標密度に依存しない書き方です。角に境界がある場合には角発散の境界積分も残ります。全作用の境界・角項を合わせた v1 (3.54) の固定切断面の電荷は
@@ -548,7 +582,7 @@ $\dot q=p+ct$、$\dot p=-c$。従って $\dot Q=P$、$\dot P=\dot p+c=0$ です�
 
 - Level: B
 
-$v\in[1/2,1]$、$\rho_S=2$、$h=\operatorname{diag}(v^4,v^{-4})$、$N(1)=1$ とする。真空の光的集束制約を仮定し、$D_v,N$、始点で $du/dv=1$ とした時計の増分を求めよ。
+$v\in[1/2,1]$、$\rho_S=2$、$h=\operatorname{diag}(v^4,v^{-4})$、$N(1)=1$ とする。真空の光的集束制約を仮定し、$D_v,N$、始点で $du/dv=1$ としたアフィン媒介の増分と、AQG10の重力時計の読みを求めよ。
 
 <!-- solution-start -->
 $v>0$ なので $h$ は正定値で行列式1。$h^{-1}\partial_vh=\operatorname{diag}(4/v,-4/v)$ だから $D_v=32/v^2$ です。[面積座標の光的法線と時計](#prop-aqg23-null-coordinate-reconstruction)から
@@ -564,7 +598,11 @@ u(1)-u(1/2)=16\int_{1/2}^1 v^4dv
 =\frac{16}{5}(1-1/32)=31/10.
 $$
 
-$\rho_S$ は固定した面積座標の倍率であり、今回の $du/dv=1$ の規格化では式に残りません。
+$\rho_S$ は今回の規格化におけるアフィン媒介の増分には残りません。一方、[AQG10の重力時計](../AQG10/index.md#def-aqg10-clock)の読みは始点の増加率 $p_0=\rho_S=2$ を掛けるので
+
+$$
+U=2\cdot31/10=31/5.
+$$
 <!-- solution-end -->
 
 <a id="ex-aqg23-b03"></a>
