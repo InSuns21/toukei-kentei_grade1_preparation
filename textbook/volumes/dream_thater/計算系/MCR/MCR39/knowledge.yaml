@@ -1,0 +1,48 @@
+chapter: MCR39
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR38, MCR30, MCR19, MCR18, MCR15]
+forward_references: []
+concepts:
+  - id: cryptography.tls-cert-path
+    name: "限定モデルでの証明書パス"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（限定モデルでの証明書パス）"]
+    requires: [cryptography.digital-signature]
+  - id: cryptography.tls-cert-bound
+    name: "単一CAの未発行証明書受理界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（単一CAの未発行証明書受理界）"]
+    requires: [cryptography.tls-cert-path, cryptography.signature-euf-cma]
+  - id: cryptography.tls-transcript-hash
+    name: "TLS通信記録ハッシュ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（TLS通信記録ハッシュ）"]
+    requires: [cryptography.ake-session]
+  - id: cryptography.tls-transcript-binding
+    name: "異なる通信記録への署名転用とハッシュ衝突"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["命題（異なる通信記録への署名転用とハッシュ衝突）"]
+    requires: [cryptography.tls-transcript-hash, cryptography.collision-resistant-hash, cryptography.signature-euf-cma]
+  - id: cryptography.tls-derive
+    name: "TLSのラベル付き鍵導出"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（TLSのラベル付き鍵導出）"]
+    requires: [cryptography.hkdf, cryptography.tls-transcript-hash]
+  - id: cryptography.tls-record-nonce
+    name: "TLSレコードnonce"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（TLSレコードnonce）"]
+    requires: [cryptography.aead]
+  - id: cryptography.tls-nonce-injection
+    name: "固定IVにおけるレコードnonceの単射性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（固定IVにおけるレコードnonceの単射性）"]
+    requires: [cryptography.tls-record-nonce]
