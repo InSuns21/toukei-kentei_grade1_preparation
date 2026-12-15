@@ -6,7 +6,7 @@
 
 ## 1. 制約を解いた後に残る電荷
 
-[四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)を時間成分と空間成分に分けます。$t$ は選んだ葉の時間ラベル、$\Sigma$ は向き付き三次元の葉です。[Plebański作用](../AQG8/index.md#def-aqg8-plebanski-action)で $B$ は独立に変分する2形式で、単純性制約を解く重力部門では四脚から構成されます。ここでは原論文の規格化（作用の外に $1/(2\kappa_G)$ を出す）を用います。$B_t$ は葉上の1形式、$B_\Sigma$ は2形式、$\omega_t$ は0形式です。内部Lorentz添字の上下の反復は全添字について和を取ります。
+[四脚表示のスピン接続](../AQG5/index.md#def-aqg5-spin-connection)を時間成分と空間成分に分けます。$t$ は選んだ葉の時間ラベル、$\Sigma$ は向き付き三次元の葉です。[Plebański作用](../AQG8/index.md#def-aqg8-plebanski-action)で $B$ は独立に変分する2形式で、単純性制約を解く重力部門では四脚から構成されます。ここでは原論文の規格化（作用の外に $1/(2\kappa_G)$ を出す）を用います。$B_t$ は葉上の1形式、$B_\Sigma$ は2形式、$\omega_t$ は0形式、$\omega_\Sigma$ は1形式です。内部Lorentz添字は $0,1,2,3$ を走り、上下の反復は全添字について和を取ります。$\partial_t$ は葉の座標を固定した偏微分です。
 
 $$
 B=dt\wedge B_t+B_\Sigma,\qquad
@@ -43,7 +43,7 @@ H_\Sigma={}&-\frac1{2\kappa_G}\int_\Sigma
 \end{aligned}
 $$
 
-$\Phi$ は単純性制約を課す乗数です。第1行と第2行はそれぞれ $B_t,\omega_t$ の変分が課す制約に比例します。制約を満たすデータでは両行が零なので、第3行だけが残ります。全ての変分に対して境界項が零という意味ではありません。
+$\Phi$ は原論文での単純性制約の乗数を宇宙定数の寄与と合わせた記号です。第1行と第2行はそれぞれ $B_t,\omega_t$ の変分が課す制約に比例します。制約を満たすデータでは両行が零なので、第3行だけが残ります。全ての変分に対して境界項が零という意味ではありません。
 
 例えば葉の境界が内側と外側の閉切断面 $C_-,C_+$ からなり、同じ角座標の向きで両者を積分するなら、誘導された向きの差により積分は外側から内側を引いたものになります。固定Lorentz変換の電荷の符号についても[AQG18の表面電荷](../AQG18/index.md#prop-aqg18-fixed-lorentz-charge)と同じく境界の向きが必要です。
 
@@ -169,7 +169,7 @@ $$
 
 と書きます。$N>0$ は時間変位の光的法線方向の係数、$V^A$ は角方向のずれ、$F$ は残りの時間成分です。$q_{AB}=g(\partial_A,\partial_B)$ は切断面の計量成分、$\partial_A=\partial/\partial y^A$ です。角添字の上下の反復は $1,2$ について足し、$q^{AB}$ と $h^{AB}$ はそれぞれの逆行列の成分です。偏微分 $\partial_v$ は $t,y$ を、$\partial_t$ は $v,y$ を固定し、成分の偏微分と共変微分を区別します。
 
-[AQG10の面積・形状分解](../AQG10/index.md#def-aqg10-area-shape)を用い、正定値の $q$ を $q=\rho^2h$、$\rho(t,v,y)=v\rho_S(t,y)>0$ とします。角の基準面積要素を $\epsilon_0=b_0(y)dy^1\wedge dy^2$ と選ぶと、$\det h=b_0^2$ であり、$\sqrt{\det q}=\rho^2 b_0$ です。光的法線とは切断面に直交し、自分自身との計量の値が零になる非零ベクトルです。$\ell=\partial_v$ に沿った第二基本形式 $K$ は計量の変化の半分で、[AQG10の光学分解](../AQG10/index.md#prop-aqg10-radius-equation)と同じく膨張はその $q$ による跡、せん断は跡零部分です。ただし $v$ はまだアフィン媒介ではありません。アフィン媒介 $u$ は接ベクトル $k=\partial_u$ が $\nabla_k k=0$ を満たす媒介です。
+[AQG10の面積・形状分解](../AQG10/index.md#def-aqg10-area-shape)を用い、正定値の $q$ を $q=\rho^2h$、$\rho(t,v,y)=v\rho_S(t,y)>0$ とします。角の基準面積要素を $\epsilon_0=b_0(y)dy^1\wedge dy^2$ と選ぶと、$\det h=b_0^2$ であり、$\sqrt{\det q}=\rho^2 b_0$ です。光的法線とは切断面に直交し、自分自身との計量の値が零になる非零ベクトルです。$\ell=\partial_v$ に沿った第二基本形式 $K$ は計量の変化の半分で、[AQG10の光学分解](../AQG10/index.md#prop-aqg10-radius-equation)と同じく膨張はその $q$ による跡、せん断は跡零部分です。ただし $v$ はまだアフィン媒介ではありません。アフィン媒介 $u$ は接ベクトル $k=\partial_u$ が $\nabla_k k=0$ を満たす媒介です。$\operatorname{Ric}(\ell,\ell)$ はRicciテンソルを $\ell$ 二本で縮約した値で、$D_v$ は形状計量の $v$ 微分を逆計量で二回縮約した二乗量です。
 
 <a id="prop-aqg23-null-coordinate-reconstruction"></a>
 
@@ -244,7 +244,7 @@ $$
 
 これは上で計算した四つの内積を並べたものです。実対称行列の二つの実固有値の積が負なので、一方が正、一方が負です。角ブロックは正定値で、法線平面と直交するため、全計量は非退化でLorentz符号 $(-,+,+,+)$ を持ちます。
 
-座標接続の式で $g_{vv}=0$、$g_{vA}=0$、$g_{vt}=-N$ なので
+時空の座標接続係数は $\nabla_{\partial_b}\partial_c=\Gamma^a_{bc}\partial_a$ で定まります。$g_{vv}=g_{vA}=0$、$g_{vt}=-N$ なので、Levi-Civita接続の座標式を使うと
 
 $$
 \Gamma^a_{vv}=g^{at}(-\partial_v N)
@@ -311,7 +311,7 @@ h^{-1}\partial_vh=\operatorname{diag}(2/v,-2/v),
 \qquad D_v=8/v^2.
 $$
 
-$N(1)=2$ とすれば $N(v)=2v$ です。時計の読みの増分は
+$N(1)=2$ とすれば $\partial_v\log N=1/v$ なので、積分して $N(v)=2v$ です。時計の読みの増分は
 
 $$
 \int_{1/2}^1 2v\,dv=3/4.
@@ -321,7 +321,52 @@ $$
 
 ### 残りの成分と電荷
 
-ここからは真空方程式 $\operatorname{Ric}=\Lambda g$（$\Lambda$ は宇宙定数）の残りの投影も課します。角方向の運動量を $\Pi_A$、$f=-\log N$、$w_A=-q_{AB}\partial_vV^B/(2N)$ と書きます。$\Pi_A=-2\rho^2 w_A$ なので、$\partial_vV^A=Nq^{AB}\Pi_B/\rho^2$ です。$D_A$ は固定した $(t,v)$ の切断面計量の共変微分で、スカラーには $D_A f=\partial_A f$ です。$\varpi_A=w_A-D_Af/2$ は[AQG13の光的法線接続](../AQG13/index.md#prop-aqg13-normal-transport)に対応する成分です。$K^{(n)}_{AB}=g(\nabla_{\partial_A}n,\partial_B)$ は $n$ 方向の第二基本形式（[AQG13の反対側光的第二基本形式](../AQG13/index.md#prop-aqg13-transverse-transport)の $C_{AB}$ に対応）、$\vartheta=Nq^{AB}K^{(n)}_{AB}$、$\eta_{AB}=NK^{(n)}_{AB}-\vartheta q_{AB}/2$ はその跡と跡零成分です。さらに $\mu_c=(\partial_t-V^AD_A)f+\partial_vF/(2N)$ とします。
+ここからは真空方程式 $\operatorname{Ric}=\Lambda g$（$\Lambda$ は宇宙定数）の残りの投影も課します。$D_A$ は固定した $(t,v)$ の切断面計量 $q$ の共変微分で、スカラーには $D_A f=\partial_A f$ です。$w_A$ は角方向のずれ $V$ の光線方向の変化を測る1形式、$\Pi_A$ はそれを面積で重み付けした角方向の運動量です。
+
+$$
+f=-\log N,\qquad w_A=-\frac{q_{AB}\partial_v V^B}{2N},
+\qquad \Pi_A=-2\rho^2w_A.
+$$
+
+$q^{AC}q_{CB}=\delta^A_B$ と $N,\rho>0$ を用いて最後の二式を解くと
+
+$$
+\partial_v V^A=\frac{N}{\rho^2}q^{AB}\Pi_B.
+$$
+
+[AQG13の光的法線接続](../AQG13/index.md#prop-aqg13-normal-transport)に対応する面積座標の成分を $\varpi_A=-g(\nabla_{\partial_A}\ell,n)$ とします。座標接続の式で
+
+$$
+\begin{aligned}
+g(\nabla_{\partial_A}\ell,\partial_t)
+ &=\tfrac12[-\partial_A N+\partial_v(q_{AB}V^B)],\\
+g(\nabla_{\partial_A}\ell,\partial_B)
+ &=\tfrac12\partial_v q_{AB},\\
+g(\nabla_{\partial_A}\ell,\ell)&=0.
+\end{aligned}
+$$
+
+$n$ の表示を代入すると $V^B\partial_v q_{AB}$ の項が相殺されるので
+
+$$
+\varpi_A=\frac{\partial_A N-q_{AB}\partial_v V^B}{2N}
+=w_A-\frac12D_Af.
+$$
+
+反対方向の第二基本形式 $K^{(n)}_{AB}=g(\nabla_{\partial_A}n,\partial_B)$ は[AQG13の反対側光的第二基本形式](../AQG13/index.md#prop-aqg13-transverse-transport)の $C_{AB}$ に対応します。その $N$ 倍を跡と跡零部分に分けます。
+
+$$
+\vartheta=Nq^{AB}K^{(n)}_{AB},
+\qquad \eta_{AB}=NK^{(n)}_{AB}-\frac{\vartheta}{2}q_{AB}.
+$$
+
+$q^{AB}\eta_{AB}=\vartheta-(\vartheta/2)2=0$ です。さらに横断方向の接続成分を
+
+$$
+\mu_c=(\partial_t-V^AD_A)f+\frac{\partial_v F}{2N}
+$$
+
+とします。
 
 [AQG13の接続制約の逐次積分](../AQG13/index.md#thm-aqg13-connection-ivp)で行ったアフィン座標の輸送を面積座標で行う式が v1 (B.4)–(B.6) です。ここでは原典の輸送式を入力として、復元順と電荷に必要な発散項を確認します。$\Lambda$ は宇宙定数、$R[q]$ は切断面のスカラー曲率です。
 
@@ -467,7 +512,7 @@ $$
 =2|w|_q^2-|Df|_q^2/2.
 $$
 
-従って点ごとの恒等式が得られます。角積分では $\rho^2\epsilon_0=dA$ なので、$D_A(N\varpi^A)dA=d(i_{N\varpi^\sharp}dA)$（$\varpi^\sharp$ は $q$ で添字を上げたベクトル）なので、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により境界のない $C$ 上の発散積分は零です。残る $v$ 微分を積分し、$\epsilon_0$ が $v$ に依存しないことを用いれば切断面の差になります。
+従って点ごとの恒等式が得られます。角積分では $\rho^2\epsilon_0=dA$ です。[発散の定義](../../../幾何系/GEO/GEO12/index.md#def-geo12-div-laplacian)により、$D_A(N\varpi^A)dA=d(i_{N\varpi^\sharp}dA)$（$\varpi^\sharp$ は $q$ で添字を上げたベクトル）なので、[一般Stokesの定理](../../../幾何系/GEO/GEO8/index.md#thm-geo8-general-stokes)により境界のない $C$ 上の発散積分は零です。残る $v$ 微分を積分し、$\epsilon_0$ が $v$ に依存しないことを用いれば切断面の差になります。
 <!-- proof-end -->
 
 これは v1 (B.7) の座標密度に依存しない書き方です。角に境界がある場合には角発散の境界積分も残ります。全作用の境界・角項を合わせた v1 (3.54) の固定切断面の電荷は
@@ -750,7 +795,7 @@ $$
 
 従って $\dot Q=\dot q+a'=p+b=P$、$\dot P=\dot p+b'=0$ で元の運動に一致します。
 
-測定値は $(Q+a)-(R+a)=Q-R$ なので同時変換では不変です。一方、参照位置のみを動かすと $Q-(R+a)=Q-R-a$ となり、一般には変化します。第4節の幾何学的な同時変換と参照枠の相対変換の違いを表す有限模型です。
+測定値は $(Q+a)-(R+a)=Q-R$ なので同時変換では不変です。一方、参照位置のみを動かすと $Q-(R+a)=Q-R-a$ となり、一般には変化します。[動く参照写像での計量変分](#prop-aqg23-dressed-variation)に続く同時変換と参照枠の相対変換の違いを表す有限模型です。
 <!-- solution-end -->
 
 ## 6. まとめ
