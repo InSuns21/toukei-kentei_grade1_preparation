@@ -1,7 +1,7 @@
 chapter: PCP12
 scope: dream-theater
 coverage: complete
-prerequisites: [PCP11, RFL12, RFL16]
+prerequisites: [PCP11, RFL12, RFL16, RCG4]
 forward_references: []
 concepts:
   - id: perelman.kappa-two-time-comparison
@@ -13,7 +13,7 @@ concepts:
     name: κ解の有界距離での曲率上界
     kind: theorem
     introduction: formal
-    requires: [perelman.three-dimensional-kappa-solution, perelman.kappa-scaling-invariance]
+    requires: [perelman.three-dimensional-kappa-solution, perelman.kappa-scaling-invariance, geometry.bishop-gromov-volume-comparison]
   - id: perelman.kappa-local-derivatives
     name: κ解の尺度不変な局所微分評価
     kind: theorem
