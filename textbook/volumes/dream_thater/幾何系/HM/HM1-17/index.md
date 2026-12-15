@@ -250,7 +250,7 @@ Seidel–Thomasの球面対象の理論ではさらに、合成による相補�
 
 層の階数は一般点でのファイバーの次元、線束の次数はその点因子の係数和である。点層は階数0、次数1とし、複体の数値対は各項の交代和で数える。この規約で $O$ の数値対は $(1,0)$、$P$ は $(0,1)$ である。シフト $[1]$ で符号が反転する。以下の格子計算はこの二つの基底の整数線形結合に関するもので、任意の層の分類ではない。
 
-射の次数を交代符号で数える量を
+各 Ext 群の次元を交代符号で数える量を
 
 $$
 \chi(S,X)=\sum_j(-1)^j\dim_k\operatorname{Ext}^j(S,X)
@@ -455,6 +455,6 @@ $$
 ## 参考文献
 
 - [P. Seidel, Fukaya Categories and Picard–Lefschetz Theory](https://ems.press/books/zlam/2/contents), §17j：幾何側の完全三角形。
-- [Y. Lekili, T. Perutz, Fukaya categories of the torus and Dehn surgery](https://arxiv.org/abs/1102.3160)：一点を除いたトーラスの三角形。
+- [Y. Lekili, T. Perutz (2011), arXiv:1102.3160](https://arxiv.org/abs/1102.3160)：一点を除いたトーラスの三角形。
 - [Y. Lekili, T. Perutz, Arithmetic mirror symmetry for the 2-torus](https://arxiv.org/abs/1211.4632)：二生成元、Tate 曲線、ねじりと鏡像の比較。
 - [P. Seidel, R. Thomas, Braid group actions on derived categories of coherent sheaves](https://arxiv.org/abs/math/0001043)：球面対象とねじり関手の理論。
