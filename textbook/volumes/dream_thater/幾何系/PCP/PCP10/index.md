@@ -221,7 +221,7 @@ $$
 =\kappa_* (r')^3.
 $$
 
-球の包含と引き戻しによる体積の変数変換から $\operatorname{Vol}_{h_j}B_h(x,R)\ge\kappa_*(r')^3$ です。[Riemann 体積の座標公式](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) によれば、局所座標での体積要素は計量行列の行列式の平方根を密度とします。上の二次形式比較を $h$ の正規直交枠で読むと $h_j$ の行列の各固有値は $(1-\delta)^2$ 以上、$(1+\delta)^2$ 以下です。従って3次元の体積要素の比は
+球の包含と引き戻しによる体積の変数変換から $\operatorname{Vol}_{h_j}B_h(x,R)\ge\kappa_*(r')^3$ です。[Riemann 体積形式の座標表示](../../GEO/GEO12/index.md#prop-geo12-volume-coordinate) によれば、局所座標での体積要素は計量行列の行列式の平方根を密度とします。上の二次形式比較を $h$ の正規直交枠で読むと $h_j$ の行列の各固有値は $(1-\delta)^2$ 以上、$(1+\delta)^2$ 以下です。従って3次元の体積要素の比は
 
 $$
 (1-\delta)^3\le \frac{dV_{h_j}}{dV_h}\le(1+\delta)^3.
