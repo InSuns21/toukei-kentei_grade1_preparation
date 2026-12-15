@@ -1,0 +1,41 @@
+chapter: RHP38
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP10, RHP16, RHP33, RHP37]
+forward_references: []
+concepts:
+  - id: rh-proof-study.stabilizer-orbit-weight
+    name: "安定化群付き軌道重み"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.finite-quotient-integration
+    name: "有限商の積分と安定化群"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.stabilizer-orbit-weight]
+  - id: rh-proof-study.measured-kernel-adjoint
+    name: "共通核の測度付き随伴関係"
+    kind: proposition
+    introduction: formal
+    requires: [automorphic-forms.seesaw-identity]
+  - id: rh-proof-study.volume-scaled-period-map
+    name: "体積規格化周期写像"
+    kind: definition
+    introduction: formal
+    requires: [rh-proof-study.automorphic-period-map]
+  - id: rh-proof-study.period-block-normalization
+    name: "周期ブロックの体積因子"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.volume-scaled-period-map, rh-proof-study.bessel-unfold]
+  - id: rh-proof-study.weighted-count-decay
+    name: "重み付き計数による減衰和"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.period-block-equivariance
+    name: "周期ブロックからの共変性"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.period-block-normalization]
