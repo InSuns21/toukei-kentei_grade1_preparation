@@ -10,32 +10,38 @@
 
 ## 2. 周期環と濾過の次数
 
-$K$ を $\mathbb Q_\ell$ の有限拡大、$G_K$ をその絶対Galois群とします。$\mathbb Q_\ell$ 上の有限次元連続表現 $V$ に、Galois作用を持つ周期環をテンソルし、不変元を取ります。Fontaineの周期環 $B_{\mathrm{cris}}$ は結晶的比較のための Frobenius 付き環、$B_{\mathrm{dR}}$ は de Rham 比較のための濾過付き体です。$K_0$ を $K$ の最大不分岐部分体とすると
+$K$ を $\mathbb Q_\ell$ の有限拡大、$G_K=\operatorname{Gal}(\overline K/K)$ をその絶対Galois群とします。$\mathbb Q_\ell$ 上の有限次元連続表現 $V$ に、Galois作用を持つ周期環をテンソルし、不変元を取ります。Fontaineの周期環 $B_{\mathrm{cris}}$ は結晶的比較のための Frobenius 付き環、$B_{\mathrm{dR}}$ は de Rham 比較のための濾過付き体です。$K_0$ を $K$ の最大不分岐部分体とすると
 
 $$
 D_{\mathrm{cris}}(V)=(B_{\mathrm{cris}}\otimes_{\mathbb Q_\ell}V)^{G_K}
 $$
 
-は $K_0$ 上の空間です。結晶的表現とは $\dim_{K_0}D_{\mathrm{cris}}(V)=\dim_{\mathbb Q_\ell}V$ となる表現です。対応する de Rham 空間 $D_{\mathrm{dR}}(V)=(B_{\mathrm{dR}}\otimes V)^{G_K}$ は下降濾過 $\mathrm{Fil}^i$ を持ち、$\mathrm{gr}^i=\mathrm{Fil}^i/\mathrm{Fil}^{i+1}$ が非零となる整数を濾過次数とします。
+は $K_0$ 上の空間です。結晶的表現とは $\dim_{K_0}D_{\mathrm{cris}}(V)=\dim_{\mathbb Q_\ell}V$ となる表現です。対応する de Rham 空間 $D_{\mathrm{dR}}(V)=(B_{\mathrm{dR}}\otimes_{\mathbb Q_\ell} V)^{G_K}$ は $K$ 上の下降濾過（$\mathrm{Fil}^{i+1}\subset\mathrm{Fil}^{i}$）を持ち、$\mathrm{gr}^i=\mathrm{Fil}^i/\mathrm{Fil}^{i+1}$ が非零となる整数を濾過次数とします。
 
-符号の規約を確認します。円分指標を $\chi_\ell$ とすると周期元 $t$ は $g(t)=\chi_\ell(g)t$ で、$\mathrm{Fil}^i B_{\mathrm{dR}}=t^iB_{\mathrm{dR}}^+$ です。$\mathbb Q_\ell(1)$ の基底 $e$ は $g(e)=\chi_\ell(g)e$ を満たします。従って $t^{-1}\otimes e$ は不変で、濾過次数は $-1$ です。この章では濾過次数をHodge–Tate重みとする規約を使います。反対符号を採用する文献を読むときには範囲 $[-h,0]$ と $[0,h]$ を交換します。
+符号の規約を確認します。[Tate twist](../RHP24/index.md#def-rhp24-tate-twist)の円分指標を $\chi_\ell$ とすると周期元 $t$ は $g(t)=\chi_\ell(g)t$ で、$\mathrm{Fil}^i B_{\mathrm{dR}}=t^iB_{\mathrm{dR}}^+$ です。$\mathbb Q_\ell(1)$ の基底 $e$ は $g(e)=\chi_\ell(g)e$ を満たします。テンソル積には両因子への対角作用を入れるため、
+
+$$
+g(t^{-1}\otimes e)=\chi_\ell(g)^{-1}t^{-1}\otimes\chi_\ell(g)e=t^{-1}\otimes e.
+$$
+
+この元は $\mathrm{Fil}^{-1}$ に属しますが $\mathrm{Fil}^{0}$ には属しません（$t^{-1}\notin B_{\mathrm{dR}}^+$）。従って濾過次数は $-1$ です。この章では濾過次数をHodge–Tate重みとする規約を使います。反対符号を採用する文献を読むときには範囲 $[-h,0]$ と $[0,h]$ を交換します。
 
 周期環はここで整数係数の格子を自動的に同定するものではありません。例えば $V=\mathbb Q_\ell$ の二つの格子 $\mathbb Z_\ell,\ell^2\mathbb Z_\ell$ は有理表現が同じでも、包含の商は長さ2です。
 
 ## 3. Kisin加群とWach加群
 
-Kisin加群では剰余体 $k$ の Witt 環 $W(k)$、形式変数 $u$ の環 $S=W(k)[[u]]$、$\varphi(u)=u^\ell$ と Witt 環の Frobenius を使います。$K/K_0$ の素元の Eisenstein 多項式 $E(u)$ を取り、これで線形化の余核を零化する冪を測ります。Eisenstein多項式とは首一で最高次以外の係数が $\ell$ で割れ、定数項は $\ell^2$ では割れないものです。
+Kisin加群では $K$ の剰余体 $k$ の Witt 環 $W(k)$（この有限体 $k$ に対応する不分岐整数環）、形式変数 $u$ の冪級数環 $S=W(k)[[u]]$ を使います。環準同型 $\varphi$ は係数上で剰余体の $\ell$ 乗写像を持ち上げる Frobenius、変数上で $\varphi(u)=u^\ell$ とします。$K/K_0$ の素元の Eisenstein 多項式 $E(u)$ を取り、これで線形化の余核を零化する冪を測ります。Eisenstein多項式とは首一で最高次以外の係数が $\ell$ で割れ、定数項は $\ell^2$ では割れないものです。
 
 一方、古典的なWach加群は不分岐な $K$ と円分塔を用い、変数 $\pi$ に $\varphi(\pi)=(1+\pi)^\ell-1$、$\Gamma$ の作用に $\gamma(\pi)=(1+\pi)^{\chi_\ell(\gamma)}-1$ を入れます。ここで $\Gamma$ は円分塔のGalois群です。$q=\varphi(\pi)/\pi$ が高さの判定に現れます。正の結晶的表現（上の規約では重みが非正）に対応する整数Wach加群では、$\Gamma$ が $\pi$ を法として自明に作用することも重要です。
 
-両者に共通する線形化をまず調べます。半線形写像とは $\varphi_M(bx)=\varphi(b)\varphi_M(x)$ を満たす加法写像です。テンソル積 $S\otimes_{\varphi,S}M$ では $b\varphi(c)\otimes x=b\otimes cx$ という関係があり、これにより半線形写像を通常の線形写像に変えられます。
+両者に共通する線形化をまず調べます。以下では単位元を持つ可換環 $S$ と単位元を保つ自己準同型 $\varphi$ を使います。有限自由加群とは有限個の基底を持つ加群、非零因子 $a$ とは $ax=0$ なら $x=0$ となる元です。写像 $\Phi$ の余核 $\operatorname{coker}\Phi$ は終域を像で割った商であり、これを $a^r$ が零化するとは商の全元に $a^r$ を掛けると零になることです。半線形写像とは $\varphi_M(bx)=\varphi(b)\varphi_M(x)$ を満たす加法写像です。テンソル積 $S\otimes_{\varphi,S}M$ では $b\varphi(c)\otimes x=b\otimes cx$ という関係があり、これにより半線形写像を通常の線形写像に変えられます。
 
 <a id="def-rhp48-height"></a>
 
 <!-- formal-statement-start -->
 > **定義（Frobenius加群の有界高さ）**
 >
-> 環 $S$、環自己準同型 $\varphi:S\to S$、非零因子 $a\in S$、整数 $r\ge0$ を取る。有限自由 $S$ 加群 $M$ の半線形写像 $\varphi_M$ の線形化を
+> 単位元を持つ可換環 $S$、単位元を保つ環自己準同型 $\varphi:S\to S$、非零因子 $a\in S$、整数 $r\ge0$ を取る。有限自由 $S$ 加群 $M$ の半線形写像 $\varphi_M$ の線形化を
 
 $$
 \Phi:S\otimes_{\varphi,S}M\longrightarrow M,\qquad
@@ -49,8 +55,23 @@ $$
 <!-- definition-example-start: def-rhp48-height -->
 **定義の確認**
 
-$S=\mathbb Z_3[[u]]$、$\varphi(u)=u^3$、$\varphi$ は $\mathbb Z_3$ 上恒等、$a=u-3$ とします。自由階数1の $M=Se$ に $\varphi_M(be)=\varphi(b)ae$ と置きます。半線形性は $\varphi(cb)=\varphi(c)\varphi(b)$ から従います。線形化の基底 $1\otimes e$ は $ae$ に写るため、線形化は非零元 $a$ による乗算で単射です。余核 $S/aS$ は $a$ で零化されるので高さは1以下。$a$ は非単元なので余核は零でなく、最小の高さは1です。これは高さ条件の確認であり、この条件だけで元の全Galois表現が結晶的だとは主張しません。
+$S=\mathbb Z_3[[u]]$、$\varphi(u)=u^3$、$\varphi$ は $\mathbb Z_3$ 上恒等、$a=u-3$ とします。自由階数1の $M=Se$ に $\varphi_M(be)=\varphi(b)ae$ と置きます。半線形性は $\varphi(cb)=\varphi(c)\varphi(b)$ から従います。テンソル積の関係から $b\otimes ce=b\varphi(c)(1\otimes e)$ となるので、$1\otimes e$ が始域の自由基底です。線形化は
+
+$$
+\Phi(b\otimes e)=bae
+$$
+
+です。$S$ は整域で $a=u-3\ne0$ なので $ba=0$ なら $b=0$、すなわち単射です。像は $aSe$ なので余核は $S/aS$ に同型であり、任意の剰余類 $[b]$ について $a[b]=[ab]=0$ です。$a$ は極大イデアル $(3,u)$ に含まれる非単元なので余核は零でなく、高さ0では足りません。従って最小の高さは1です。これは高さ条件の確認であり、この条件だけで元の全Galois表現が結晶的だとは主張しません。
 <!-- definition-example-end -->
+
+一般に自由基底 $e_1,\ldots,e_d$ を選び、$\varphi_M(e_j)=\sum_{i=1}^d A_{ij}e_i$ と書きます。始域の基底は $1\otimes e_j$、終域の基底は $e_i$ です。従って
+
+$$
+\Phi\left(\sum_{j=1}^d x_j\otimes e_j\right)
+=\sum_{i=1}^d\left(\sum_{j=1}^d A_{ij}x_j\right)e_i.
+$$
+
+つまり $d$ 次正方行列 $A=(A_{ij})$ は半線形写像そのものではなく、通常の $S$ 線形写像 $\Phi$ を表します。$\Phi$ の単射性と $a^rM\subset\Phi(S\otimes_{\varphi,S}M)$ が元の[高さの定義](#def-rhp48-height)の二条件です。整域上で $A$ が分数体上可逆なら第一条件が成立するので、次は第二条件を計算で判定します。
 
 <a id="prop-rhp48-matrix-height"></a>
 
@@ -73,7 +94,13 @@ $S=\mathbb Z_3[[u]]$、$\varphi(u)=u^3$、$\varphi$ は $\mathbb Z_3$ 上恒等�
 <!-- proof-end -->
 
 
-例えば線形化の行列 $A=\operatorname{diag}(a,a^3)$ では $a^3 A^{-1}=\operatorname{diag}(a^2,1)$ なので高さ3以下です。$a$ が非単元なら $r=2$ では第二成分が $a^{-1}$ となるため不足します。
+例えば線形化の行列 $A=\operatorname{diag}(a,a^3)$ は $a\ne0$ のとき分数体上可逆です。[有界高さの行列判定](#prop-rhp48-matrix-height)では
+
+$$
+a^3 A^{-1}=\operatorname{diag}(a^2,1)
+$$
+
+が $S$ 上の行列なので高さ3以下です。$a$ が非単元なら $r=2$ では第二成分が $a^{-1}$ となるため不足します。
 
 Kisinの表現と加群の比較は、指定した素元の $\ell$ 冪根を添加する塔への制限と有限 $E(u)$ 高さを関係付けます。Wach加群は円分塔の $(\varphi,\Gamma)$ 構造と濾過を関係付けます。古典的Wach加群を任意の分岐した $K$ にそのまま使うことはできません。参照として [Kisin, Crystalline representations and F-crystals](https://doi.org/10.1007/978-0-8176-4532-8_7)、[Berger, Limites de représentations cristallines](https://doi.org/10.1112/S0010437X04000707)、[Wach Modules, Regulator Maps, and ε-Isomorphisms in Families](https://academic.oup.com/imrn/article/2019/16/5127/4599188) が扱う基礎体・重み範囲を区別します。実際に必要となる整数格子上の余サイクルの持上げは次の別の問題です。
 
@@ -87,7 +114,7 @@ $$
 
 という形で定まります。整数格子 $T\subset V$ ではその逆像を $H_f^1(K,T)$ と取ることができます。ただし有限係数表現の局所条件を、整数格子からの像とするのか有理・周期環の条件から別に定めるのかは問題ごとに指定する必要があります。
 
-局所比較で欲しいのは、指定された条件を満たす類を持ち上げるとき何回 $\ell$ を掛ければよいかという上界です。係数環を離散付値環として、有限生成の模型で計算します。
+局所比較で欲しいのは、指定された条件を満たす類を持ち上げるとき何回 $\ell$ を掛ければよいかという上界です。[局所体の整数環が離散付値環となる定理](../../ANF/ANF11/index.md#thm-anf11-local-dvr)に沿って、係数環 $O$ の極大イデアルの生成元（素元）を $\varpi$ とします。持上げ可能な部分を像として取り除いた商を欠陥とし、その組成長（単純な商の個数）を有限生成の模型で計算します。
 
 <a id="prop-rhp48-lift-defect"></a>
 
@@ -129,14 +156,14 @@ $$
 
 [RHP23の成分別合同指数による長さ上界](../RHP23/index.md#prop-rhp23-bound)では、合同イデアルの元を掛けて上側格子を下側格子へ戻しました。[行列式による合同指数のFitting評価](../RHP23/index.md#thm-rhp23-fitting)は、関係行列と同時に必要な整数的消失の仮定を要求します。表現の持上げの欠陥はその関係行列の長さ評価へ入りますが、実際の Hecke 固有系、整数theta格子、捻りの比較写像が一致していることも必要です。
 
-固定版 [finite.tex の central-average](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/canonical/sections/finite.tex) では階数1のtheta lift $\phi$ に対する直交射影を使う場合に、中心の有限和で二つの直交条件を結び付けています。ここで必要な計算を取り出します。
+固定版 [finite.tex の central-average](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/canonical/sections/finite.tex) では階数1のtheta lift $\phi$ に対する直交射影を使う場合に、中心の有限和で二つの直交条件を結び付けています。ここで必要な計算を取り出します。$P$ は $\phi$ の張る直線への射影で、第一変数が共役線形の内積では $Px=\phi\langle\phi,x\rangle/\langle\phi,\phi\rangle$ です。$S^*$ は複素線形写像 $S$ の随伴、すなわち $\langle Sx,y\rangle=\langle x,S^*y\rangle$ を満たす写像です。以下の絶対値は複素絶対値ではなく、代数的なペアリングの値に適用する非Archimedes絶対値です。
 
 <a id="prop-rhp48-clearing-once"></a>
 
 <!-- formal-statement-start -->
 > **命題（中心平均による一回の分母除去）**
 >
-> 複素内積空間 $V$（第一変数について共役線形）と非零 $\phi\in V$ を取り、$P$ を $\mathbb C\phi$ への直交射影とする。$S:V\to V$ は複素線形で随伴を持ち、$S\phi=N\phi$ ($N$ は正整数) とする。$\Xi,\Xi'\in V$、$\mu\ne0$ とし、全ての関連するペアリング・スカラーが数体に属しているとする。実数 $\gamma$ と、その数体上の非Archimedes絶対値について
+> 複素内積空間 $V$（第一変数について共役線形）と非零 $\phi\in V$ を取り、$P$ を $\mathbb C\phi$ への直交射影とする。$S:V\to V$ は複素線形で随伴を持ち、$S\phi=N\phi$ ($N$ は正整数) とする。$\Xi,\Xi'\in V$、$\mu\ne0$ とし、全ての関連するペアリング・スカラーが共通の複素数体内の数体に属しているとする。実数 $\gamma$ と、その数体上の非Archimedes絶対値について
 
 $$
 |\langle\Xi,\mu P S^*\Xi'\rangle|\le1,\qquad |\mu|\ge e^{-\gamma}
@@ -230,7 +257,7 @@ $$
 
 この値を $1/2$ 以下にする $L$ の下界を選べば、残る費用に半分の予算が残ります。
 
-ここで足したのは全有理素数に対応する非負の**許容値**です。実際の素点別の長さを入れるには、各局所の係数環で $v(\ell)=1$ に正規化し、[RHP24の正規化](../RHP24/index.md#prop-rhp24-normalization)と整合させます。符号付きの差を欠陥そのものとして扱わず、分母は非負の長さで抑えます。生成元に選ばれた素点だけでなく、非生成素点も含む実際の局所比較を確認しない限り、全体の誤差の上界を得たとは言えません。
+ここで足したのは全有理素数に対応する非負の**許容値**です。実際の素点別の長さを入れるには、各局所の係数環で $v(\ell)=1$ に正規化し、[RHP25の係数拡大と正規化長さ](../RHP25/index.md#prop-rhp25-coeff-length)と整合させます。具体的に $\ell O=\varpi^eO$ なら組成長を $e$ で割ります。符号付きの差を欠陥そのものとして扱わず、分母は非負の長さで抑えます。生成元に選ばれた素点だけでなく、非生成素点も含む実際の局所比較を確認しない限り、全体の誤差の上界を得たとは言えません。
 
 | 照合対象 | ここで確認したこと／必要な入力 |
 |---|---|
@@ -262,7 +289,7 @@ $S=\mathbb Z_5[[u]],a=u-5$、線形化の行列を $\operatorname{diag}(1,a^2)$ 
 $O=\mathbb Z_3$、$C_f=O/27O$、$f(B_f)=9C_f$ とする。商の長さを求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 商は $O/9O$ に同型。$9=3^2$ なので長さ2。商は $3^2$ で零化され、1個で生成されるため[局所持上げ欠陥の長さ](#prop-rhp48-lift-defect)の上界 $2\cdot1=2$ と一致する。
+**詳細解答。** $O\to C_f/9C_f$ を $x\mapsto[[x]_{27}]$ とすると全射で、核は $9O+27O=9O$。従って商は $O/9O$ に同型。$9=3^2$ なので長さ2。商は $3^2$ で零化され、1個で生成されるため[局所持上げ欠陥の長さ](#prop-rhp48-lift-defect)の上界 $2\cdot1=2$ と一致する。
 <!-- solution-end -->
 
 <a id="ex-rhp48-a3"></a>
@@ -273,7 +300,7 @@ $O=\mathbb Z_3$、$C_f=O/27O$、$f(B_f)=9C_f$ とする。商の長さを求め�
 $\ell O=\varpi^3 O$ の係数離散付値環で、商の組成長が7である。$v(\ell)=1$ での長さを求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $O/\ell O$ の組成長は3であるから、それを1にするには3で割る。従って $7/3$。数体の別の局所次数をここで掛けない。
+**詳細解答。** [局所持上げ欠陥の長さ](#prop-rhp48-lift-defect)の正規化により、$O/\ell O$ の組成長は3であるから、それを1にするには3で割る。従って $7/3$。数体の別の局所次数をここで掛けない。
 <!-- solution-end -->
 
 <a id="ex-rhp48-a4"></a>
@@ -295,7 +322,13 @@ $M=72$ とする。$\sum_{\ell\in\{2,3,5\}}v_\ell(M)\log\ell$ を求めよ。
 $S=\mathbb Z_3[[u]]$、$a=u-3$、$A=\begin{pmatrix}a&1\\0&a\end{pmatrix}$ とする。最小の高さを求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $A^{-1}=\begin{pmatrix}a^{-1}&-a^{-2}\\0&a^{-1}\end{pmatrix}$ なので $aA^{-1}$ の右上は $-a^{-1}\notin S$。一方 $a^2A^{-1}=\begin{pmatrix}a&-1\\0&a\end{pmatrix}\in M_2(S)$。[有界高さの行列判定](#prop-rhp48-matrix-height)より高さ2。対角の指数だけを読めば1と誤る。
+**詳細解答。** $a=u-3$ は非零なので $\det(A)=a^2\ne0$、分数体上で可逆です。逆行列は
+
+$$
+A^{-1}=\begin{pmatrix}a^{-1}&-a^{-2}\\0&a^{-1}\end{pmatrix}
+$$
+
+であり、左から $A$ を掛けると対角成分が1、右上が $-a^{-1}+a^{-1}=0$ になります。$a$ は非単元なので $aA^{-1}$ の右上は $-a^{-1}\notin S$。一方 $a^2A^{-1}=\begin{pmatrix}a&-1\\0&a\end{pmatrix}\in M_2(S)$。[有界高さの行列判定](#prop-rhp48-matrix-height)より高さ2。対角の指数だけを読めば1と誤る。
 <!-- solution-end -->
 
 <a id="ex-rhp48-b2"></a>
@@ -339,7 +372,13 @@ $\ell=3$ の絶対値を $|x|=3^{-v_3(x)}$ とし、$N=9,\mu=27$ とする。[�
 [局所損失許容値の対数和](#prop-rhp48-global-allowance)の仮定を満たし、$m^2\le4x$、$B_0=fxbL^3/(mk)$ とする。固定稿の緩い係数 $4\cdot10^6 e^{180}$ を使い、局所損失の大域予算への比の上界を求めよ。比が $1/2$ 以下となる十分条件を示せ。また、局所欠陥の上界が必要な理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答。** 局所許容値の和は $4\cdot10^6 e^{180} f(m/k)bL$ 以下である（$28<e^{180}$）。これを $B_0$ で割ると $4\cdot10^6 e^{180}m^2/(xL^2)$。$m^2\le4x$ より $16\cdot10^6 e^{180}/L^2$ 以下。従って $L^2\ge32\cdot10^6 e^{180}$ は十分である。これは許容値の和であって、各実際の結晶的余サイクルの欠陥が許容値以下であるという整数比較定理を仮定しなければ、実際の分母をこの予算に入れられない。
+**詳細解答。** 局所許容値の和は $4\cdot10^6 e^{180} f(m/k)bL$ 以下である（$28<e^{180}$）。これを正の $B_0$ で割ると
+
+$$
+\frac{4\cdot10^6 e^{180}fmbL/k}{fxbL^3/(mk)}
+=\frac{4\cdot10^6 e^{180}m^2}{xL^2}.
+$$
+$m^2\le4x$ より $16\cdot10^6 e^{180}/L^2$ 以下。従って $L^2\ge32\cdot10^6 e^{180}$ は十分である。これは許容値の和であって、各実際の結晶的余サイクルの欠陥が許容値以下であるという整数比較定理を仮定しなければ、実際の分母をこの予算に入れられない。
 <!-- solution-end -->
 
 ## 8. 次講へ
