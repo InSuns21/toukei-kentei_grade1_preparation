@@ -1,0 +1,23 @@
+id: AQG33
+title: "エッジモード・面積・ブーストの量子化"
+volume: foundations
+status: supplementary
+prerequisites: [AQG20, AQG24, AQG32, AQG31, QM6, QM3]
+official_scope: []
+learning_objectives:
+  - 面積とブースト電荷の係数・向きを古典形式から量子化へ移す
+  - 面積スペクトル射影と時計射影による状態制限を区別する
+  - 二領域の同時ブースト不変性と面積整合を証明する
+  - 連続スペクトルの零射影と全境界条件の追加責務を説明する
+definitions:
+  - { id: AQG33-DEF-01, name: "面積と時計で制限した準備空間" }
+theorems:
+  - { id: AQG33-PROP-01, name: "面積による一定ブーストの量子表現" }
+  - { id: AQG33-PROP-02, name: "同時ブースト不変性と面積整合" }
+  - { id: AQG33-PROP-03, name: "連続面積の対角条件と零部分空間" }
+canonical_examples: ["面積とブースト電荷の係数・向きを古典形式から量子化へ移す","面積スペクトル射影と時計射影による状態制限を区別する","二領域の同時ブースト不変性と面積整合を証明する","連続スペクトルの零射影と全境界条件の追加責務を説明する"]
+problem_patterns: [AQG33-A01, AQG33-A02, AQG33-A03, AQG33-A04, AQG33-B01, AQG33-B02, AQG33-B03, AQG33-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
