@@ -112,7 +112,7 @@ TR(y,\tau)\le (T/\tau)Cl(y,\tau)
 \le 2^{a+1}C(\sqrt{3/2}+\sqrt C L/2)^2.
 $$
 
-非負曲率作用素により曲率テンソルのノルムも同じ上界で制御されます。$T^{-1}g$ による距離は $T^{-1/2}$ 倍、スカラー曲率は $T$ 倍なので、これは規格化した半径 $L$ の領域上の一様曲率上界です。非崩壊は放物スケール不変であり、小さい固定半径の球に適用して単射半径を下から抑えられます。Kleiner–Lott Appendix E の局所コンパクト性（同 Proposition 39.1 の適用）から、$T_i\to\infty$ の部分列について完備な滑らかな基点付き極限を得ます。
+非負曲率作用素の固有値の非負性から曲率テンソルのノルムはスカラー曲率以下となり、同じ上界で制御されます。$T^{-1}g$ による距離は $T^{-1/2}$ 倍、スカラー曲率は $T$ 倍なので、これは規格化した半径 $L$ の領域上の一様曲率上界です。非崩壊は放物スケール不変であり、小さい固定半径の球に適用して単射半径を下から抑えられます。Kleiner–Lott Appendix E の局所コンパクト性（同 Proposition 39.1 の適用）から、$T_i\to\infty$ の部分列について完備な滑らかな基点付き極限を得ます。
 
 次に簡約密度の積分を考えます。基点 $q_T$ と各時刻の小費用点 $q(sT)$ の距離は同じ時刻で $O(\sqrt T)$ です。実際、時間評価に $y=q_T$ を入れると $l(q_T,sT)\le2^a(3/2)$ となり、上記の二次下界から
 
@@ -137,7 +137,7 @@ $
 \partial_s f=\Delta f-|\nabla f|^2+R-3/(2s).
 $
 
-$P=2\Delta f-|\nabla f|^2+R$、$H=sP+f-3$、$\mathcal B=\partial_s-\Delta+2\nabla f\cdot\nabla$ と置きます。[W汎関数の補助量の発展式](../PCP3/index.md#prop-pcp3-p-evolution) を後退時間で使うと
+$P=2\Delta f-|\nabla f|^2+R$、$H=sP+f-3$、$\mathcal B=\partial_s-\Delta+2\nabla f\cdot\nabla$ と置きます。[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) の証明は点ごとの微分恒等式であり、閉多様体上の積分や境界条件を使っていません。従って滑らかな非コンパクト極限でも局所的に成立します。$t=-s$ として $\partial_t=-\partial_s$ を代入し、移流項を左辺に移すと
 
 $
 \mathcal BP=-2|\operatorname{Ric}+\nabla^2f|^2,\qquad
