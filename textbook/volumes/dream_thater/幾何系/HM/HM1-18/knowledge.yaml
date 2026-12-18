@@ -1,0 +1,20 @@
+chapter: HM1-18
+scope: dream-theater
+coverage: complete
+prerequisites: [HM1-17, CATB7-05, MIR1-03, MIR2-12]
+concepts:
+  - id: hms.fermat-quintic-holomorphic-sphere
+    name: Fermat五次超曲面の正則球面
+    kind: proposition
+    introduction: formal
+    requires: [mirror.quintic-numeric-signature]
+  - id: hms.coordinate-point-self-ext
+    name: 座標原点加群の自己Extの次元
+    kind: theorem
+    introduction: formal
+    requires: [category.projective-resolution, category.ext, category.cochain-shift, category.distinguished-triangle]
+  - id: hms.two-component-generation-obstruction
+    name: 二成分の複体圏における生成の不足
+    kind: proposition
+    introduction: formal
+    requires: [category.derived-category, category.distinguished-triangle, hms.split-generation-essential-surjectivity]
