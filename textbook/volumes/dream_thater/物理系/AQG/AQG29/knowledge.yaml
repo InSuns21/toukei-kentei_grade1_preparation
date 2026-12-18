@@ -1,7 +1,7 @@
 chapter: AQG29
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5]
+prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5, MQ3]
 concepts:
   - id: aqg.mode-gaussian-moments
     name: 一正準対のGaussian波動関数のモーメント
@@ -26,4 +26,4 @@ concepts:
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（固定面積Gaussian励起の内積）]
-    requires: [aqg.mode-gaussian-moments, aqg.finite-product-state-consistency, qft.fock-ladder-operators]
+    requires: [aqg.mode-gaussian-moments, aqg.finite-product-state-consistency, qft.fock-ladder-operators, mathematical-quantum.hermite-completeness]

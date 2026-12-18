@@ -2,7 +2,7 @@ id: AQG29
 title: "Gaussian状態と無限自由度"
 volume: foundations
 status: supplementary
-prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5]
+prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5, MQ3]
 official_scope: []
 learning_objectives:
   - Gaussian波動関数の平均・分散・順序付き二次モーメントを導出する
