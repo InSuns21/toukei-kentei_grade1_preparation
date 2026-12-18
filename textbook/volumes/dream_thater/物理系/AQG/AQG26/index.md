@@ -215,7 +215,19 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（固定角重みの貼り合わせトレースの発散）**
-> $K_L,K_R$ を有限実数、$\hbar>0$、$A$ を $\mathcal H_\ell$ から別のHilbert空間への等長線形写像とする。$C=\exp[-\pi(K_L+K_R)/\hbar]A$、$W=C^*C$ と置く。このとき $W$ は正で、$\operatorname{Tr}W=\infty$ である。
+> $K_L,K_R$ を有限実数、$\hbar>0$ とする。$A$ は $\mathcal H_\ell$ から別のHilbert空間への等長線形写像とする。準備写像とその貼り合わせを
+
+$$
+C=\exp[-\pi(K_L+K_R)/\hbar]A,\qquad W=C^*C
+$$
+
+> と置く。このとき $W$ は正作用素であり、
+
+$$
+\operatorname{Tr}W=\infty
+$$
+
+> である。
 <!-- formal-statement-end -->
 
 <!-- proof-start -->
