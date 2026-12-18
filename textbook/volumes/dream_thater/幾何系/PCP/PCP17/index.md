@@ -109,7 +109,24 @@ $$
 \end{aligned}
 $$
 
-単位球面の曲率は1なので、第1項は括弧内の式です。半径成分は $\nabla^\sigma\sigma=0$ と接続の捩れがないことから消えます。さらに $\mathcal R(U,V)S_0=0$ は $\nabla_U((f'/f)V)-\nabla_V((f'/f)U)-\nabla_{[U,V]}S_0=0$ から従います。よって半径平面と球面平面の間の曲率作用素の非対角成分は零です。
+単位球面の曲率は1なので、第1項は括弧内の式です。半径成分についても、$\nabla_U\nabla_VW$ の係数は
+
+$$
+-ff'\{\sigma(U,\nabla_V^\sigma W)+U(\sigma(V,W))\}
+$$
+
+です。$U,V$ を交換して引き、$\nabla_{[U,V]}W$ の半径成分を引くと、括弧内の差は
+
+$$
+\begin{aligned}
+&\sigma(U,\nabla_V^\sigma W)+U(\sigma(V,W))\\
+&\quad-\sigma(V,\nabla_U^\sigma W)-V(\sigma(U,W))\\
+&\quad-\sigma([U,V],W)\\
+&=\sigma(\nabla_U^\sigma V-\nabla_V^\sigma U-[U,V],W)=0 .
+\end{aligned}
+$$
+
+最後は[計量との両立性](../../GEO/GEO13/index.md#def-geo13-metric-compatibility)で球面内積の微分を展開し、[捩れが零であること](../../GEO/GEO13/index.md#def-geo13-torsion)を使いました。さらに $\mathcal R(U,V)S_0=0$ は $\nabla_U((f'/f)V)-\nabla_V((f'/f)U)-\nabla_{[U,V]}S_0=0$ から従います。よって半径平面と球面平面の間の曲率作用素の非対角成分は零です。
 
 $\sigma$ に関して単位直交な $U,V$ を選ぶと $g(U,U)=g(V,V)=f^2$。球面平面の断面曲率は分子 $(1-(f')^2)f^2$ を分母 $f^4$ で割ったものです。ここで $e_0=S_0,\ e_1=U/f,\ e_2=V/f$ は $g$ に関する正規直交基底です。半径方向の式から、$i,j\in\{1,2\}$ について
 
@@ -376,7 +393,7 @@ $f'=\cos(s/a)$、$f''=-a^{-1}\sin(s/a)=-f/a^2$ です。したがって [断面�
 $g_c(0)=dz^2+8\sigma$ の円柱解の球面半径と特異時間を求めてください。
 
 <!-- solution-start -->
-球面成分の係数を $B$ とすると $B'=-2$ なので $B=8-2t$ です。半径は $\sqrt{8-2t}$、正である時間は $0\le t<4$。$R=2/(8-2t)=1/(4-t)$ から時刻4で曲率が発散します。
+球面成分の係数を $B$ とすると [積計量のRicciフロー](../../RFL/RFL1/index.md#prop-rfl1-product-flow)から、球面因子のRicciテンソルは $\sigma$ なので $B'=dB/dt=-2$ です。初期値 $B(0)=8$ を使えば $B=8-2t$ です。半径は $\sqrt{8-2t}$、正である時間は $0\le t<4$。$R=2/(8-2t)=1/(4-t)$ から時刻4で曲率が発散します。
 <!-- solution-end -->
 
 <a id="ex-pcp17-a04"></a>
@@ -398,7 +415,7 @@ $g_c(0)=dz^2+8\sigma$ の円柱解の球面半径と特異時間を求めてく�
 第3節の $\chi$ の対称性から $\theta(b+w)=\pi/2$ を示してください。さらに $w=a\pi/2$ の場合の $b$ を求めてください。
 
 <!-- solution-start -->
-$I=\int_0^1\chi(u)du$ とすると置換 $u=1-v$ で $I=\int_0^1(1-\chi(v))dv=1-I$、したがって $I=1/2$。積分区間 $[0,b]$ では被積分関数が1、$[b,b+w]$ では置換 $u=(v-b)/w$ により積分は $wI$ です。よって $\theta(b+w)=(b+w/2)/a=\pi/2$。$w=a\pi/2$ なら $b=a\pi/4$ です。
+[移行関数の定義](#def-pcp17-warped-cap)より $\chi(1-u)=1-\chi(u)$ です。$I=\int_0^1\chi(u)du$ とすると置換 $u=1-v$ で $I=\int_0^1(1-\chi(v))dv=1-I$、したがって $I=1/2$。積分区間 $[0,b]$ では被積分関数が1、$[b,b+w]$ では置換 $u=(v-b)/w$ により積分は $wI$ です。よって $\theta(b+w)=(b+w/2)/a=\pi/2$。$w=a\pi/2$ なら $b=a\pi/4$ です。
 <!-- solution-end -->
 
 <a id="ex-pcp17-b02"></a>
@@ -420,7 +437,7 @@ $f'=a\theta'\cos\theta$ なので $(f')^2\le\cos^2\theta$。また $f''=a\theta'
 $R\ge10$ の範囲で $|\partial_tR|\le3R^2$ とします。ある点の曲率が10から40へ増加するとき、その間に必要な時間の下限を求めてください。
 
 <!-- solution-start -->
-最後の $R=10$ から最初の $R=40$ までの区間では評価が使えます。$|\partial_tR^{-1}|=R^{-2}|\partial_tR|\le3$ なので $1/10-1/40=3/40\le3\Delta t$。よって $\Delta t\ge1/40$ です。単調な増加を仮定する必要はありません。
+最初に40へ達する時刻を終端とし、それより前で最後に10であった時刻を始端とします。その区間では $R\ge10$ が保たれるため評価が使えます。$|\partial_tR^{-1}|=R^{-2}|\partial_tR|\le3$ なので $1/10-1/40=3/40\le3\Delta t$。よって $\Delta t\ge1/40$ です。単調な増加を仮定する必要はありません。
 <!-- solution-end -->
 
 <a id="ex-pcp17-c01"></a>
