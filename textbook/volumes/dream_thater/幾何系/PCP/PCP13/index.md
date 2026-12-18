@@ -10,6 +10,10 @@
 
 [簡約距離](../PCP7/index.md#def-pcp7-reduced-distance) $l(q,\tau)$ は固定基点 $(p,0)$ から過去の点 $(q,-\tau)$ へ至る費用です。遠い過去でも費用の小さな点を選び、時間幅 $\tau$ を1に合わせると、極限の自己相似性を調べられます。
 
+各固定時刻で $\operatorname{Ric}+\nabla^2 f=\lambda g$、$\lambda>0$ を満たすものは [縮小型の勾配 Ricci soliton](../../RFL/RFL15/index.md#def-rfl15-gradient-soliton) です。$\nabla^2 f$ はその時刻の計量による空間 Hessian です。
+
+ここでは規格化後の後退時間 $s=\tau/\tau_i$ に対して $\lambda=1/(2s)$ となる極限を扱います。[基点付き滑らかな時空間収束](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) では、極限の基点を含む各コンパクト領域からの時間に依存しない比較埋込みを通じて、計量とその空間・時間微分が収束することです。
+
 <a id="def-pcp13-asymptotic-shrinker"></a>
 
 <!-- formal-statement-start -->
@@ -38,14 +42,27 @@ $$
 l(p,\tau)\le\frac{1}{2\sqrt\tau}\int_0^\tau u^{-1/2}du=1.
 $$
 
-座標変換 $y=\sqrt{\tau_i}z$ の後に引き戻すと
+ここで $q_i=p$ が基点の条件を満たします。直線座標 $y$ をそのまま使うと直線成分は $\tau_i^{-1}dy^2$ となり零へ退化するため、新しい座標 $z$ から $y=\sqrt{\tau_i}z$ と写します。各 $\tau_i>0$ でこれは微分同相です。引き戻しでは次の関係が成り立ちます。
+
+$$
+dy=\sqrt{\tau_i}dz,\qquad \tau_i^{-1}dy^2=dz^2.
+$$
+
+球面座標を変えず、同じ写像を全時刻で使うと
 
 $$
 g_i(s)=(b/\tau_i+2s)\sigma_2+dz^2
 \longrightarrow 2s\sigma_2+dz^2.
 $$
 
-係数が正の時間区間では全階の微分も収束します。球面方向のRicciテンソルは $\sigma_2$、直線方向は零です。$f(z,s)=z^2/(4s)+1$ のHessianは $(2s)^{-1}dz^2$ なので和は $g_\infty(s)/(2s)$ です。スカラー曲率は $1/s>0$ で、非平坦性も確認できます。
+係数が正の時間区間では全階の微分も収束します。[勾配 Ricci soliton の定義](../../RFL/RFL15/index.md#def-rfl15-gradient-soliton) のテンソル方程式を積の各方向で検査します。[積の曲率](../../RCG/RCG1/index.md#ref-rcg1-product-curvature) と [定断面曲率空間の縮約](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) から球面方向の Ricci テンソルは $\sigma_2$、直線・混合方向は零です。$f(z,s)=z^2/(4s)+1$ は $s>0$ で滑らかで、積接続では球面方向・混合方向の Hessian は零、固定した $s$ で $\partial_z^2 f=1/(2s)$ です。従って任意の接ベクトルに対してテンソルの和は
+
+$$
+\operatorname{Ric}+\nabla^2 f=\sigma_2+(2s)^{-1}dz^2
+=\frac{g_\infty(s)}{2s}.
+$$
+
+となります。スカラー曲率は $1/s>0$ で、非平坦性も確認できます。
 <!-- definition-example-end -->
 
 この定義は部分列の存在を問題にしており、全ての選択で同じ極限になるとは要求していません。
@@ -54,7 +71,7 @@ $$
 
 以下の解析的入力は Kleiner–Lott, *Notes on Perelman's papers*, Geometry & Topology 12 (2008), §24、式(25.5)、Proposition 39.1 の証明（pp.2671–2673、式(39.6)）に従います。論文では簡約体積の規格化が $(4\pi)^{3/2}$ 倍異なるため、ここでは [Perelmanの簡約体積](../PCP9/index.md#def-pcp9-reduced-volume) の規格化を使います。
 
-- 完備・古代・非負曲率作用素・各有限時間区間で曲率有界・全尺度κ非崩壊の下で、各 $\tau>0$ に $q(\tau)$ があり $0\le l(q(\tau),\tau)\le3/2$。
+- 完備・古代・非負曲率作用素・各有限時間区間で曲率有界・全尺度κ非崩壊の下で、簡約距離は正時間で局所 Lipschitz であり、各 $\tau>0$ に $q(\tau)$ があり $0\le l(q(\tau),\tau)\le3/2$。
 - 同じ仮定の下で、ある有限定数 $C$ により $\tau R\le Cl$、$\tau|\nabla l|^2\le Cl$ が成立し、簡約距離の時間微分はほとんど至る所で
 
 $$
@@ -99,6 +116,8 @@ l(y,T)\le
 \left(\sqrt{3/2}+\sqrt{C/(4T)}\,d_T(y,q_T)\right)^2.
 $$
 
+ここで空間勾配は時刻 $-\tau$ の計量で取り、$\partial_\tau$ は空間点 $y$ を固定した後退時間微分です。局所 Lipschitz 性と [Fubini の定理](../../../解析系/F0/F0-00D2C/index.md#thm-f0-00d2c-02)により、ほとんど全ての空間点で時間評価を絶対連続な関数の積分として用い、得た不等式を空間連続性で全ての点へ延長します。
+
 時間微分の式と $R\ge0$ から $\partial_\tau l\ge-(1+C)l/(2\tau)$ です。$a=(1+C)/2$ として $\partial_\tau(\tau^a l)\ge0$ を積分すると、$T/2\le\tau\le T$ において
 
 $$
@@ -127,9 +146,9 @@ $$
 \sum_{j\ge N}(j+1)^3 e^{-cj^2}
 $$
 
-で抑えられ、$N\to\infty$ で一様に零になります。局所収束で有界領域の積分を移し、尾部を足せば極限密度の総量は元の簡約体積の $\tau\to\infty$ の極限に等しくなります。
+で抑えられ、$N\to\infty$ で一様に零になります。局所収束で有界領域の積分を移し、尾部を足せば極限密度の総量は元の簡約体積の $\tau\to\infty$ の極限に等しくなります。実際、$dV_{g_i(s)}=T_i^{-3/2}dV_{g(-sT_i)}$ なので、$(4\pi s)^{-3/2}e^{-l(\cdot,sT_i)}dV_{g_i(s)}$ は元の $(4\pi sT_i)^{-3/2}e^{-l(\cdot,sT_i)}dV_{g(-sT_i)}$ に一致します。
 
-簡約体積は非増加で、非負です。時刻 $T$ の規格化計量で小費用点を中心とする十分小さい固定半径 $\rho>0$ の球を取ります。上で得た $L=1$ の曲率上界を $K>0$ とすれば、
+簡約体積は非増加で、非負です。[簡約体積の単調性](../PCP9/index.md#thm-pcp9-monotonicity) は閉多様体について証明しましたが、ここでは非コンパクトなκ解にも適用できる Kleiner–Lott §24・Proposition 39.1 の単調性を用います。時刻 $T$ の規格化計量で小費用点を中心とする十分小さい固定半径 $\rho>0$ の球を取ります。上で得た $L=1$ の曲率上界を $K>0$ とすれば、
 
 $$
 \rho\le\min(1,K^{-1/2})
@@ -143,13 +162,38 @@ $$
 
 元のフローは非平坦であり、Kleiner–Lott §24 の等号剛性により簡約体積の極限は1未満です（平坦Euclid空間の規格化値は1）。
 
-任意の $s\in(1/2,1)$ で $sT_i\to\infty$ となるので、極限の総量は $s$ に依らない同じ正の定数です。極限の簡約密度を表す正値関数を $u=(4\pi s)^{-3/2}e^{-f}$ とします。共役熱方程式から
+任意の $s\in(1/2,1)$ で $sT_i\to\infty$ となるので、極限の総量は $s$ に依らない同じ正の定数です。
+
+極限の簡約密度を表す正値関数と、その後退時間での共役熱方程式を次のように書きます。
+
+$$
+u=(4\pi s)^{-3/2}e^{-f},\qquad \partial_s u=\Delta u-Ru.
+$$
+
+$\Delta$ と $\nabla$ は固定した $s$ の計量の空間作用素です。$u>0$ なので $u$ で割って、
+
+$$
+\frac{\partial_s u}{u}=-\frac{3}{2s}-\partial_s f,\qquad
+\frac{\Delta u}{u}=|\nabla f|^2-\Delta f
+$$
+
+を代入すると
 
 $$
 \partial_s f=\Delta f-|\nabla f|^2+R-3/(2s).
 $$
 
-$P=2\Delta f-|\nabla f|^2+R$、$H=sP+f-3$、$\mathcal B=\partial_s-\Delta+2\nabla f\cdot\nabla$ と置きます。[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) の証明は点ごとの微分恒等式であり、閉多様体上の積分や境界条件を使っていません。従って滑らかな非コンパクト極限でも局所的に成立します。$t=-s$ として $\partial_t=-\partial_s$ を代入し、移流項を左辺に移すと
+次の補助関数と作用素を使います。
+
+$$
+P=2\Delta f-|\nabla f|^2+R,\qquad H=sP+f-3,
+$$
+
+$$
+\mathcal B=\partial_s-\Delta+2\nabla f\cdot\nabla.
+$$
+
+[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) の証明は点ごとの微分恒等式であり、閉多様体上の積分や境界条件を使っていません。従って滑らかな非コンパクト極限でも局所的に成立します。$t=-s$ として $\partial_t=-\partial_s$ を代入し、移流項を左辺に移すと（点ごとの発展式の左辺 $\partial_t P-\Delta P$ を展開し、$\partial_t P=-\partial_s P$ を使います）
 
 $$
 \mathcal BP=-2|\operatorname{Ric}+\nabla^2f|^2,\qquad
@@ -227,7 +271,7 @@ $$
 
 各体積を $r^3$ で割ったとき両端は $(1\pm D/r)^3$ と中心 $p$ の規格化体積の積です。双方が同じ極限に収束するため基点は任意です。
 
-計量 $g'=\lambda g$ では $B_{g'}(p,r)=B_g(p,r/\sqrt\lambda)$、体積要素は $\lambda^{3/2}$ 倍です。従って
+[計量の定数倍と球体積比](../../RCG/RCG4/index.md#prop-rcg4-volume-scaling) に尺度 $\sqrt\lambda$ を代入します。計量 $g'=\lambda g$ では $B_{g'}(p,r)=B_g(p,r/\sqrt\lambda)$、体積要素は $\lambda^{3/2}$ 倍です。従って
 
 $$
 r^{-3}\operatorname{Vol}_{g'}B_{g'}(p,r)
@@ -250,7 +294,9 @@ $r/\sqrt\lambda\to\infty$ なので極限は変わりません。
 <!-- proof-start -->
 ### 証明
 
-外部入力は同論文 §41、Appendix G の無限遠での点選択・直線分裂です。以下では2次元にも同じ定義を用い、体積の規格化指数を次元 $n$ に合わせます。前命題の包含・拡大の計算も指数を $n$ に替えれば成立します。正の漸近体積比を持つ非コンパクトκ解（次元 $n=2,3$）では、固定時刻0に $x_i\to\infty$ と $s_i>0$ があり、$Q_i=R(x_i,0)$ として
+外部入力は同論文 §41、Appendix G の無限遠での点選択・直線分裂です。以下では2次元にも同じ定義を用い、体積の規格化指数を次元 $n$ に合わせます。前命題の包含・拡大の計算も指数を $n$ に替えれば成立します。
+
+正の漸近体積比を持つ非コンパクトκ解（次元 $n=2,3$）では、調べたい時刻 $t_0$ を [κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) の倍率1で時刻0に移しておきます。固定時刻0に $x_i\to\infty$ と $s_i>0$ があり、$Q_i=R(x_i,0)$ として
 
 $$
 s_i/d_0(p,x_i)\to0,\quad Q_i s_i^2\to\infty,\quad
@@ -259,7 +305,7 @@ $$
 
 となります。さらにこれらの球の規格化極限は直線因子を持ちます（同 Proposition 41.13 が用いる §41 の漸近スカラー曲率比無限大と Appendix G の分裂、Appendix A の過去への分裂保存）。
 
-[古代解の微分Harnack評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) に $V=0$ を入れると固定点で $R_t\ge0$ です。計量 $Q_i g(t/Q_i)$ では基点曲率1、終端球の半径 $\sqrt{Q_i}s_i\to\infty$、全過去でその球の曲率は2以下です。非崩壊と局所コンパクト性により基点付き古代極限を得ます。曲率1を保つので非平坦です。
+[古代解の微分Harnack評価](../../RFL/RFL16/index.md#thm-rfl16-ancient-harnack) に $V=0$ を入れると固定点で $R_t\ge0$ です。計量 $Q_i g(t/Q_i)$ では基点曲率1、終端球の半径 $\sqrt{Q_i}s_i\to\infty$、全過去でその球の曲率は2以下です。非崩壊と局所コンパクト性により基点付き古代極限を得ます。曲率1を保つので非平坦です。任意の固定半径で曲率上界2が成立していたので、極限は全空間・全過去でも同じ上界を持ちます。
 
 漸近体積比を $v>0$ と仮定すると、Bishop–Gromov体積比較と基点・拡大不変性により各規格化球の体積は半径 $r$ に対し $vr^n$ 以上です。固定半径で極限へ移すと極限もこの下界を持ちます。分裂した極限を $\mathbb R\times N$ とします。積球の包含より
 
@@ -268,7 +314,21 @@ vr^n\le\operatorname{Vol}B_{\mathbb R\times N}((0,z),r)
 \le2r\operatorname{Vol}_N B_N(z,r).
 $$
 
-従って $N$ は正の $(n-1)$ 次元漸近体積比を持ちます。積の曲率は $N$ の曲率であり非平坦です。次元降下で全尺度非崩壊も保存されます。実際、$N$ の曲率条件を満たす球と時間区間に対し積の同半径球は同じ曲率条件を満たし、積の体積下界 $\kappa r^n$ を $2r$ で割ると $N$ の下界 $(\kappa/2)r^{n-1}$ が得られます。
+両辺を $2r^n$ で割ると
+
+$$
+r^{-(n-1)}\operatorname{Vol}_N B_N(z,r)\ge v/2.
+$$
+
+$n=3$ なら積因子 $N$ は完備な2次元多様体で非負 Ricci 曲率を持ち、Bishop–Gromov により極限が存在するので正の2次元漸近体積比を持ちます。$n=2$ では次元1の体積比の極限を必要としません。積の曲率は $N$ の曲率であり非平坦です。
+
+次元降下で全尺度非崩壊も保存されます。実際、$N$ の曲率条件を満たす球と時間区間に対し積の同半径球は同じ曲率条件を満たし、積の体積下界を使うと、
+
+$$
+\operatorname{Vol}_N B_N(z,r)\ge \frac{\kappa r^n}{2r}=\frac{\kappa}{2}r^{n-1}.
+$$
+
+従って積因子にも非崩壊条件が成立します。
 
 $n=2$ なら $N$ は1次元で曲率零ですから、積の基点曲率1に矛盾します。$n=3$ なら $N$ は2次元の非平坦κ解であり、正の漸近体積比を持つという同じ問題が2次元に帰着し、先ほどの矛盾が生じます。
 <!-- proof-end -->
@@ -322,7 +382,7 @@ $T=16$ の後退時間規格化で元の距離8、スカラー曲率 $1/4$、時
 $C=3$、$l(y,T)=2$ とする。$\tau=T/2$ での上界を求めよ。
 
 <!-- solution-start -->
-$a=(1+C)/2=2$ です。$\tau^a l$ が非減少なので $l(y,T/2)\le (T/(T/2))^2\cdot2=8$ です。
+[漸近縮小解の存在の証明](#thm-pcp13-asymptotic-existence) の時間評価で $a=(1+C)/2=2$ です。$\tau^a l$ が非減少なので $l(y,T/2)\le (T/(T/2))^2\cdot2=8$ です。
 <!-- solution-end -->
 
 
@@ -334,7 +394,7 @@ $a=(1+C)/2=2$ です。$\tau^a l$ が非減少なので $l(y,T/2)\le (T/(T/2))^2
 $g(s)=2s\sigma_2+dz^2$ と $f=z^2/(4s)+1$ が縮小方程式を満たすことを確認せよ。
 
 <!-- solution-start -->
-球面方向の Ricci テンソルは $\sigma_2$、直線方向は零です。積接続のため混合Hessianは零、直線成分は $\partial_z^2 f=1/(2s)$ です。和は $\sigma_2+(2s)^{-1}dz^2=g(s)/(2s)$ です。
+[漸近縮小解の定義例](#def-pcp13-asymptotic-shrinker) と同じ積計量です。球面方向の Ricci テンソルは $\sigma_2$、直線方向は零です。積接続のため混合Hessianは零、直線成分は $\partial_z^2 f=1/(2s)$ です。和は $\sigma_2+(2s)^{-1}dz^2=g(s)/(2s)$ です。
 <!-- solution-end -->
 
 
@@ -358,7 +418,7 @@ $c>0$ に対して $\sum_{j\ge N}(j+1)^3e^{-cj^2}$ の尾部が零へ向かう�
 $\mathbb R\times N^2$ の球が $vr^3$ 以上の体積を持つとき、$N$ の規格化体積を下から抑えよ。
 
 <!-- solution-start -->
-積距離から積球は $(-r,r)\times B_N(z,r)$ に含まれます。従って $vr^3\le 2r\operatorname{Vol}_N B_N(z,r)$。$2r^3$ で割り、$r^{-2}\operatorname{Vol}_N B_N(z,r)\ge v/2$ を得ます。
+[次元降下の体積比較](#thm-pcp13-avr-zero) で使う積距離により積球は $(-r,r)\times B_N(z,r)$ に含まれます。従って $vr^3\le 2r\operatorname{Vol}_N B_N(z,r)$。$2r^3$ で割り、$r^{-2}\operatorname{Vol}_N B_N(z,r)\ge v/2$ を得ます。
 <!-- solution-end -->
 
 
@@ -370,7 +430,9 @@ $\mathbb R\times N^2$ の球が $vr^3$ 以上の体積を持つとき、$N$ の�
 円柱 $g(t)=(4-2t)\sigma_2+dy^2$ を後退時間 $T_i\to\infty$ で規格化し、縮小解の曲率と固定時刻の漸近体積比を計算せよ。極限が一意であるという一般命題がこの計算から従うか。
 
 <!-- solution-start -->
-$y=\sqrt{T_i}z$ と置くと規格化計量は $(4/T_i+2s)\sigma_2+dz^2$。極限は $2s\sigma_2+dz^2$ でありスカラー曲率は $2/(2s)=1/s$ です。固定時刻 $t$ の球面半径の二乗は $4-2t$ なので規格化体積は $8\pi(4-2t)/r^2$ 以下、極限は零です。この計算は円柱の特別な積構造を使用しています。[漸近縮小解の存在](#thm-pcp13-asymptotic-existence) は部分列を保証するだけで、一般の選択独立性や一意性は別の証明を要します。
+$y=\sqrt{T_i}z$ と置くと規格化計量は $(4/T_i+2s)\sigma_2+dz^2$。極限は $2s\sigma_2+dz^2$ でありスカラー曲率は $2/(2s)=1/s$ です。
+
+固定時刻 $t$ の球面半径の二乗は $4-2t$ なので規格化体積は $8\pi(4-2t)/r^2$ 以下、極限は零です。この計算は円柱の特別な積構造を使用しています。[漸近縮小解の存在](#thm-pcp13-asymptotic-existence) は部分列を保証するだけで、一般の選択独立性や一意性は別の証明を要します。
 <!-- solution-end -->
 
 ## 6. 次講への接続
