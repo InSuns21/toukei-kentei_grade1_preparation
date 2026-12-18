@@ -12,3 +12,4 @@
 9. [PCP9 reduced volume単調性とrigidity](textbook/volumes/dream_thater/幾何系/PCP/PCP9/index.md)
 10. [PCP10 point picking・parabolic rescaling・特異点極限](textbook/volumes/dream_thater/幾何系/PCP/PCP10/index.md)
 11. [PCP11 3次元kappa解の定義・pinching・非崩壊](textbook/volumes/dream_thater/幾何系/PCP/PCP11/index.md)
+12. [PCP12 kappa解の曲率比較・Harnack・局所微分評価](textbook/volumes/dream_thater/幾何系/PCP/PCP12/index.md)

@@ -15,7 +15,7 @@ chapters:
   - { id: PCP9, path: textbook/volumes/dream_thater/幾何系/PCP/PCP9, status: completed, title: "reduced volume単調性とrigidity" }
   - { id: PCP10, path: textbook/volumes/dream_thater/幾何系/PCP/PCP10, status: completed, title: "point picking・parabolic rescaling・特異点極限" }
   - { id: PCP11, path: textbook/volumes/dream_thater/幾何系/PCP/PCP11, status: completed, title: "3次元kappa解の定義・pinching・非崩壊" }
-  - { id: PCP12, path: textbook/volumes/dream_thater/幾何系/PCP/PCP12, status: planned, title: "kappa解の曲率比較・Harnack・局所微分評価" }
+  - { id: PCP12, path: textbook/volumes/dream_thater/幾何系/PCP/PCP12, status: completed, title: "kappa解の曲率比較・Harnack・局所微分評価" }
   - { id: PCP13, path: textbook/volumes/dream_thater/幾何系/PCP/PCP13, status: planned, title: "非コンパクトkappa解の漸近縮小解・体積比" }
   - { id: PCP14, path: textbook/volumes/dream_thater/幾何系/PCP/PCP14, status: planned, title: "kappa解の標準近傍：neck／cap／compact" }
   - { id: PCP15, path: textbook/volumes/dream_thater/幾何系/PCP/PCP15, status: planned, title: "標準近傍定理 I：反証列・blow-up極限" }
