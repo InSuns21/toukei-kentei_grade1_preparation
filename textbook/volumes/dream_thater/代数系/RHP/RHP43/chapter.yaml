@@ -1,0 +1,25 @@
+id: "RHP43"
+title: "Fockのhook数・Hall代数とGiambelli再帰"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP14, RHP20, RHP41]
+official_scope: []
+learning_objectives:
+  - "分割のbeta数とFrobenius座標でhook積を計算する"
+  - "Fockノルムの一列追加とGiambelli恒等式を証明する"
+  - "Hall積のTate規格化と有限素点のq-hook表示を区別する"
+definitions:
+  - { id: RHP43-DEF-01, name: "分割のhook積とFrobenius座標" }
+theorems:
+  - { id: RHP43-PROP-01, name: "hook積のbeta数表示" }
+  - { id: RHP43-THM-02, name: "Fockのhook恒等式" }
+  - { id: RHP43-THM-03, name: "hook積のGiambelli表示" }
+  - { id: RHP43-PROP-04, name: "有限Hall積のTate規格化" }
+  - { id: RHP43-THM-05, name: "環上のGiambelli恒等式" }
+  - { id: RHP43-PROP-06, name: "有限素点のq-hook行列式" }
+canonical_examples: ["分割のhook積、Fockノルム、有限Hall積"]
+problem_patterns: [RHP43-A1, RHP43-A2, RHP43-A3, RHP43-A4, RHP43-B1, RHP43-B2, RHP43-B3, RHP43-B4, RHP43-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 6, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

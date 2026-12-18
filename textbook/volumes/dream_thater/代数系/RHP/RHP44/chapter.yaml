@@ -1,0 +1,24 @@
+id: "RHP44"
+title: "深いレベルの高さ・補完基底と一様誤差"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP21, RHP22, RHP42, RHP43]
+official_scope: []
+learning_objectives:
+  - "共通乗数による鎖の高さ評価と一様な尺度を導く"
+  - "深いレベルの双対座標・射影・分母の会計を追う"
+  - "補完階数の費用と原稿ごとの外部入力を区別する"
+definitions:
+  - { id: RHP44-DEF-01, name: "族の一様高さの証人" }
+theorems:
+  - { id: RHP44-PROP-01, name: "共通乗数の積による高さ会計" }
+  - { id: RHP44-PROP-02, name: "Gram逆行列による整数座標の回復" }
+  - { id: RHP44-THM-03, name: "鎖の一様高さへの移行" }
+  - { id: RHP44-THM-04, name: "有限群射影による補完生成元" }
+  - { id: RHP44-PROP-05, name: "補完階数に比例する高さ誤差" }
+canonical_examples: ["Gram座標、有限群射影、共通乗数"]
+problem_patterns: [RHP44-A1, RHP44-A2, RHP44-A3, RHP44-A4, RHP44-B1, RHP44-B2, RHP44-B3, RHP44-B4, RHP44-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 6, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []
