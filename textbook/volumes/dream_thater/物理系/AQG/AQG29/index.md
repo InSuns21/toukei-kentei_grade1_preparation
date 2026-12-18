@@ -201,7 +201,7 @@ $$
 \|\Omega_{K\setminus J}\|^2=\omega_J(A).
 $$
 
-Weyl代数の有限モード表現は第2節のユニタリで実現します。[AQFT7のWeyl表現のノルム評価](../../../解析系/AQFT/AQFT7/index.md#thm-aqft7-quasifree-state)によって、この表現の作用素ノルムは有限支持CCR代数のC*ノルム以下です。単位ベクトルでのCauchy–Schwarz不等式を使うと $|\omega_J(A)|\le\|A\|$ です。有限和 $B=\sum_r\lambda_r W(u_r)$ のラベルの支持の合併を $J$ とすれば
+Weyl代数の有限モード表現は第2節のユニタリで実現します。[AQFT7のWeyl表現のノルム評価](../../../解析系/AQFT/AQFT7/index.md#thm-aqft7-quasifree-state)によって、この表現の作用素ノルムは有限支持CCR代数のC*ノルム以下です。単位ベクトルでの[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を使うと $|\omega_J(A)|\le\|A\|$ です。有限和 $B=\sum_r\lambda_r W(u_r)$ のラベルの支持の合併を $J$ とすれば
 
 $$
 \omega(B^*B)=
@@ -365,7 +365,7 @@ t^{-k}(W(t,0)-1)^k\Omega
 =\left(\frac{e^{itx/\hbar}-1}{t}\right)^k\Omega.
 $$
 
-これは有限個の準備ベクトルの線形和です。$t\to0$ で点ごとに $(ix/\hbar)^k\Omega$ へ収束し、絶対値は $(|x|/\hbar)^k|\Omega|$ 以下です。その二乗が可積分なので優収束定理により $L^2$ ノルムでも収束します。従って多項式を掛けたGaussianは準備ベクトルの閉線形包に属します。実際、生成演算子を多項式 $f(x)$ とGaussianの積に適用すると（$f'=df/dx$）、
+これは有限個の準備ベクトルの線形和です。$t\to0$ で点ごとに $(ix/\hbar)^k\Omega$ へ収束し、絶対値は $(|x|/\hbar)^k|\Omega|$ 以下です。差の絶対値の二乗は $4(|x|/\hbar)^{2k}|\Omega|^2$ 以下で可積分です。[Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01)をこの二乗の差に適用すると、$L^2$ ノルムでも収束します。従って多項式を掛けたGaussianは準備ベクトルの閉線形包に属します。実際、生成演算子を多項式 $f(x)$ とGaussianの積に適用すると（$f'=df/dx$）、
 
 $$
 A^\dagger(f\Omega)=(Xf/s-s f')\Omega
