@@ -10,6 +10,7 @@ learning_objectives:
   - 有界距離の曲率制御と終端極限の構成を説明する
 definitions:
   - { id: PCP15-DEF-01, name: "Φほぼ非負曲率" }
+  - { id: PCP15-DEF-02, name: "非負曲率の Alexandrov 空間" }
 theorems:
   - { id: PCP15-THM-01, name: "Φほぼ非負曲率の拡大極限" }
   - { id: PCP15-THM-02, name: "高曲率の悪点選択" }

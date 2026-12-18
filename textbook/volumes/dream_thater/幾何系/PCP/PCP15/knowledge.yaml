@@ -24,8 +24,13 @@ concepts:
     kind: lemma
     introduction: formal
     requires: [perelman.bad-point-selection, perelman.kappa-local-derivatives]
+  - id: perelman.alexandrov-nonnegative-curvature
+    name: "非負曲率の Alexandrov 空間"
+    kind: definition
+    introduction: formal
+    requires: []
   - id: perelman.bad-point-bounded-distance
     name: "選択した悪点列の有界距離曲率上界"
     kind: theorem
     introduction: formal
-    requires: [perelman.pinching-blowup-limit, perelman.good-point-local-curvature, perelman.rescaled-injectivity-bound, perelman.kappa-normalized-compactness]
+    requires: [perelman.pinching-blowup-limit, perelman.good-point-local-curvature, perelman.rescaled-injectivity-bound, perelman.kappa-normalized-compactness, perelman.alexandrov-nonnegative-curvature]
