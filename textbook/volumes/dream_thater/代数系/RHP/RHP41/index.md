@@ -172,7 +172,24 @@ $$
 |(\bar\gamma\gamma)^s g_\xi|_\lambda\le p^{2d_p}.
 $$
 
-指数の係数2はこの二つの変換から生じます。さらに分母の高さ $b_{\rm denom}$ は $(\bar\gamma\gamma)^{-1}$、体積比の高さ $b_{\rm vol}$ は $g/g_\xi$ を評価します。具体的には、素点で異なる数の族 $(f_\lambda)_\lambda$ に対し、一つの非零 $H\in K$ が全埋込みで $|\sigma H|\le e^\alpha$、全 $\lambda\mid p$ で $|Hf_\lambda|_\lambda\le p^{u_p}$ を満たすなら、費用は $\alpha+\sum_p u_p\log p$ 以下です。二つの族には補助元の積を使え、費用は加算されます。$(\bar\gamma\gamma)^s g_\xi$ に $2\delta$、$(\bar\gamma\gamma)^{-s}$ に $s b_{\rm denom}$、$g/g_\xi$ に $b_{\rm vol}$ を払うと、三つの族の積は素点によらない $g$ になります。無限側の $\log|\sigma g|\le c+s b_{\rm short}$ を合わせると同節の会計式は
+指数の係数2はこの二つの変換から生じます。分母の高さ $b_{\rm denom}$ は $(\bar\gamma\gamma)^{-1}$ を、体積比の高さ $b_{\rm vol}$ は $g/g_\xi$ を評価します。
+
+具体的には、素点で異なる数の族 $(f_\lambda)_\lambda$ に対し、一つの非零 $H\in K$ が全埋込みと有限素点で
+
+$$
+|\sigma H|\le e^\alpha,\qquad
+|Hf_\lambda|_\lambda\le p^{u_p}\quad(\lambda\mid p)
+$$
+
+を満たすなら、費用は $\alpha+\sum_p u_p\log p$ 以下です。二つの族には補助元の積を使え、費用は加算されます。
+
+| 評価する族 | 費用の上界 |
+| --- | --- |
+| $(\bar\gamma\gamma)^s g_\xi$ | $2\delta$ |
+| $(\bar\gamma\gamma)^{-s}$ | $s b_{\rm denom}$ |
+| $g/g_\xi$ | $b_{\rm vol}$ |
+
+三つの族の積は素点によらない $g$ になります。無限側の $\log|\sigma g|\le c+s b_{\rm short}$ を合わせると同節の会計式は
 
 $$
 0\le c+2\delta+s(b_{\rm short}+b_{\rm denom})+b_{\rm vol}
@@ -241,11 +258,9 @@ $$
 
 ## 6. 演習
 
-### Level A
-
 <a id="ex-rhp41-a1"></a>
 
-#### A1. 分岐素点
+### A1. 分岐素点
 - Level: A
 - ID: RHP41-A1
 
@@ -259,7 +274,7 @@ $K=\mathbb Q(i)$ で $x=2$ の積公式を確認してください。
 
 <a id="ex-rhp41-a2"></a>
 
-#### A2. 指数とGram行列式
+### A2. 指数とGram行列式
 - Level: A
 - ID: RHP41-A2
 
@@ -273,7 +288,7 @@ $U=\begin{pmatrix}2&1\\0&3\end{pmatrix}$ の行列式は6。指数は6です。$
 
 <a id="ex-rhp41-a3"></a>
 
-#### A3. 基底に依存しない比
+### A3. 基底に依存しない比
 - Level: A
 - ID: RHP41-A3
 
@@ -287,7 +302,7 @@ $\det B=3$、$G_1=9$、$Z_\xi=1^2\cdot4^2=16$。$G_\xi=9\cdot16=144$ より比16
 
 <a id="ex-rhp41-a4"></a>
 
-#### A4. 随伴側指数
+### A4. 随伴側指数
 - Level: A
 - ID: RHP41-A4
 
@@ -299,11 +314,9 @@ $g=5,t=2$ で隣接段の指数を直接計算してください。
 次の階数は7,9です。$-5\cdot7-2(2+10)+7\cdot9=-35-24+63=4=t^2$。
 <!-- solution-end -->
 
-### Level B
-
 <a id="ex-rhp41-b1"></a>
 
-#### B1. 共役側の局所費用
+### B1. 共役側の局所費用
 - Level: B
 - ID: RHP41-B1
 
@@ -317,7 +330,7 @@ $p=3,s=2$、両側の行列式の絶対値が $3^{-2},3^{-1}$、変換後のGram
 
 <a id="ex-rhp41-b2"></a>
 
-#### B2. 補完ベクトルの直交化
+### B2. 補完ベクトルの直交化
 - Level: B
 - ID: RHP41-B2
 
@@ -331,7 +344,7 @@ Gram行列は $\begin{pmatrix}4&6\\6&10\end{pmatrix}$ なので行列式4です�
 
 <a id="ex-rhp41-b3"></a>
 
-#### B3. ノルム冪と残るEuler因子
+### B3. ノルム冪と残るEuler因子
 - Level: B
 - ID: RHP41-B3
 
@@ -343,11 +356,9 @@ $m=2,r=1,t=2,d=3,Q=\{w\},q_w=5$ とし、$L$ 値比とRallis比を1と仮定し�
 $e/2=-4$ なので前方は $5^{-12}$。各 $c_Q=5^2(1-5^{-3})$、二段でその三乗を掛けると $5^{12}(1-5^{-3})^6$。従って比は $(124/125)^6$。冪は消えますがEuler因子は残ります。
 <!-- solution-end -->
 
-### Level C
-
 <a id="ex-rhp41-c1"></a>
 
-#### C1. 共通補助元と会計
+### C1. 共通補助元と会計
 - Level: C
 - ID: RHP41-C1
 
