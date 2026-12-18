@@ -1,0 +1,23 @@
+chapter: AQG30
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG29, AQG27, OA5, AQFT10]
+concepts:
+  - id: aqg.restriction-gns-isometric-embedding
+    name: 状態の制限による準備空間の等長埋め込み
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（状態の制限による準備空間の等長埋め込み）]
+    requires: [aqg.finite-product-state-consistency, operator-algebra.gns-construction, operator-algebra.gns-quotient-inner-product]
+  - id: aqg.pullback-gns-unitary
+    name: 状態を引き戻したGNS空間のユニタリ同値
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（状態を引き戻したGNS空間のユニタリ同値）]
+    requires: [aqg.restriction-gns-isometric-embedding, operator-algebra.gns-uniqueness]
+  - id: aqg.faithful-trace-null-criterion
+    name: 正のトレース重みでの零作用素判定
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（正のトレース重みでの零作用素判定）]
+    requires: [operator-algebra.state]
