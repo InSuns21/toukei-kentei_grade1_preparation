@@ -159,11 +159,11 @@ chapters:
     title: "seesawと測度付き周期写像"
   - id: RHP39
     path: textbook/volumes/dream_thater/代数系/RHP/RHP39
-    status: planned
+    status: completed
     title: "有限・無限軌道積分と二つのモーメント"
   - id: RHP40
     path: textbook/volumes/dream_thater/代数系/RHP/RHP40
-    status: planned
+    status: completed
     title: "内形式の跡比較と貪欲な次元充填"
   - id: RHP41
     path: textbook/volumes/dream_thater/代数系/RHP/RHP41
