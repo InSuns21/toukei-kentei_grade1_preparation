@@ -1,0 +1,29 @@
+chapter: ATG6
+scope: dream-theater
+coverage: complete
+prerequisites: [ATG5, ANF2, ANF9, ANF11, ANF19]
+concepts:
+  - id: arithmetic-tensor.dyadic-size-bound
+    name: 二進有理数とその大きさ制約
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二進有理数とその大きさ制約）"]
+    requires: [arithmetic-tensor.rational-height-denominator]
+  - id: arithmetic-tensor.dyadic-lattice-congruence
+    name: 二進格子での合同
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二進格子での合同）"]
+    requires: [arithmetic-tensor.dyadic-size-bound, number-theory.p-adic-valuation]
+  - id: arithmetic-tensor.dyadic-grid-separation
+    name: 二進格子上の非零差の下界
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二進格子上の非零差の下界）"]
+    requires: [arithmetic-tensor.dyadic-lattice-congruence]
+  - id: arithmetic-tensor.trace-two-error-decomposition
+    name: 跡から二誤差への分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（跡から二誤差への分解）"]
+    requires: [arithmetic-tensor.dyadic-lattice-congruence, number-theory.trace-norm-embedding-formulas, number-theory.trace-norm-properties]
