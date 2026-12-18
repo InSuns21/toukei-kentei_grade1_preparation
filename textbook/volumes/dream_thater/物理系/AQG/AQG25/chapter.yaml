@@ -1,0 +1,23 @@
+id: AQG25
+title: "JT＋質量なしスカラーの重力時計"
+volume: foundations
+status: supplementary
+prerequisites: [AQG10, AQG24, BHI19]
+official_scope: []
+learning_objectives:
+  - 二次元JT方程式と質量なしスカラーの跡零条件から光的制約を導出する
+  - 固定曲率の因果ダイヤモンドで時計と幅の全単射を導出する
+  - 同じ物質と両角の値を保つdilaton同次モードを求める
+  - 動く初期曲線のポテンシャルを計算し時計運動量の自由度を示す
+definitions: []
+theorems:
+  - { id: AQG25-PROP-01, name: JT光線の時計と幅の対応 }
+  - { id: AQG25-PROP-02, name: JT光的dilaton制約の積分解 }
+  - { id: AQG25-PROP-03, name: 両角固定のJT同次モード }
+  - { id: AQG25-PROP-04, name: 固定角のdilatonモードと時計運動量の変化 }
+canonical_examples: [規格化光線, 線形物質プロファイル, 両角固定の同次モード, 幅変分の境界項]
+problem_patterns: [AQG25-A01, AQG25-A02, AQG25-A03, AQG25-A04, AQG25-B01, AQG25-B02, AQG25-B03, AQG25-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

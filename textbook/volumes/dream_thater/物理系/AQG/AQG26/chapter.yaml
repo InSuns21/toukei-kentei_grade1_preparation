@@ -1,0 +1,24 @@
+id: AQG26
+title: "JT量子化・貼り合わせの反例"
+volume: foundations
+status: supplementary
+prerequisites: [AQG25, QM8]
+official_scope: []
+learning_objectives:
+  - 光線物質の境界2形式から電流の括弧と定数方向の共役係数を求める
+  - 時計区間の直交射影と同一時計確率を持つ無限直交族を構成する
+  - 正の半直線上の伸縮生成作用素による位相の識別を導出する
+  - 空間的な角の整合と時間的な内積を区別し固定角重みのトレース発散を証明する
+definitions: []
+theorems:
+  - { id: AQG26-PROP-01, name: JT光線電流の括弧 }
+  - { id: AQG26-PROP-02, name: 時計区間の射影と状態空間 }
+  - { id: AQG26-THM-01, name: 有限時計区間の同一確率直交族 }
+  - { id: AQG26-PROP-03, name: 位相直交族の伸縮生成作用素の期待値 }
+  - { id: AQG26-THM-02, name: 固定角重みの貼り合わせトレースの発散 }
+canonical_examples: [内部支持の電流, 有限時計射影, 位相直交族, 角電荷の相殺, 一定重みと可算和]
+problem_patterns: [AQG26-A01, AQG26-A02, AQG26-A03, AQG26-A04, AQG26-B01, AQG26-B02, AQG26-B03, AQG26-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
