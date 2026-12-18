@@ -1,0 +1,29 @@
+chapter: AQG25
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG10, AQG24, BHI19]
+concepts:
+  - id: aqg.jt-clock-width
+    name: JT光線の時計と幅の対応
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（JT光線の時計と幅の対応）]
+    requires: [aqg.gravitational-clock, black-hole-information.jt-curvature-equation]
+  - id: aqg.jt-null-dilaton-integral
+    name: JT光的dilaton制約の積分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（JT光的dilaton制約の積分解）]
+    requires: [black-hole-information.jt-trace-hessian, black-hole-information.jt-matter-stress-source]
+  - id: aqg.jt-fixed-corner-mode
+    name: 両角固定のJT同次モード
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（両角固定のJT同次モード）]
+    requires: [black-hole-information.jt-trace-hessian]
+  - id: aqg.jt-clock-momentum-shift
+    name: 固定角のdilatonモードと時計運動量の変化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（固定角のdilatonモードと時計運動量の変化）]
+    requires: [aqg.jt-fixed-corner-mode, aqg.jt-clock-width]
