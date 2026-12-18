@@ -102,11 +102,11 @@ chapters:
     title: "古典データの貼り合わせ"
   - id: AQG25
     path: textbook/volumes/dream_thater/物理系/AQG/AQG25
-    status: planned
+    status: completed
     title: "JT＋質量なしスカラーの重力時計"
   - id: AQG26
     path: textbook/volumes/dream_thater/物理系/AQG/AQG26
-    status: planned
+    status: completed
     title: "JT量子化・貼り合わせの反例"
   - id: AQG27
     path: textbook/volumes/dream_thater/物理系/AQG/AQG27
