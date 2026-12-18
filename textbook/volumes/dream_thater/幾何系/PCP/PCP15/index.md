@@ -4,7 +4,7 @@
 
 [有限時間閉フローの非平坦古代拡大極限](../PCP10/index.md#thm-pcp10-ancient-limit) では、曲率を大きくするように選んだ点から古代解を取り出しました。しかし手術で調べたい点は、そのように選ばれた最大曲率点に限りません。[3次元κ解の標準近傍](../PCP14/index.md#thm-pcp14-canonical-neighborhoods) が任意の高曲率点にも現れることを示すには、より曲率の高い悪点だけを探して移動する反証法が必要です。
 
-今回は閉3次元多様体の滑らかな [Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) を扱います。$R$ はスカラー曲率、$A$ は2次外積空間上の曲率作用素、$d_t$ と $B_t(p,L)$ は時刻 $t$ の距離と開球です。Kleiner–Lott, [Notes on Perelman's papers](https://math.berkeley.edu/~lott/gt-2008-12-059p.pdf), Geometry & Topology 12 (2008), §52 の証明を二講に分けます。初期時刻を0、観察点の時刻を1以上とする同書の規格は、任意の正の観察開始時刻に放物拡大で移せます。
+今回は向き付けられた連結閉3次元多様体の滑らかな [Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) を扱います。$R$ はスカラー曲率、$A$ は2次外積空間上の曲率作用素、$d_t$ と $B_t(p,L)$ は時刻 $t$ の距離と開球です。Kleiner–Lott, [Notes on Perelman's papers](https://math.berkeley.edu/~lott/gt-2008-12-059p.pdf), Geometry & Topology 12 (2008), §52 の証明を二講に分けます。初期時刻を0、観察点の時刻を1以上とする同書の規格は、任意の正の観察開始時刻に放物拡大で移せます。
 
 ## 2. 曲率の負の部分を制御する
 
@@ -90,7 +90,7 @@ $$
 <!-- formal-statement-start -->
 > **補題（高曲率の悪点選択）**
 >
-> 閉3次元多様体上の滑らかなフローの悪点列（固定した近さとκ、初期時刻0、$\hat t_j\ge1$、$\hat Q_j=R(\hat p_j,\hat t_j)\to\infty$）から、悪点 $(p_j,t_j)$ と $H_j\to\infty$ を選べる。$Q_j=R(p_j,t_j)\ge\hat Q_j$、$t_j\ge1/2$ であり、時空間領域
+> 向き付けられた連結閉3次元多様体上の滑らかなフローの悪点列（固定した近さとκ、初期時刻0、$\hat t_j\ge1$、$\hat Q_j=R(\hat p_j,\hat t_j)\to\infty$）から、悪点 $(p_j,t_j)$ と $H_j\to\infty$ を選べる。$Q_j=R(p_j,t_j)\ge\hat Q_j$、$t_j\ge1/2$ であり、時空間領域
 
 $$
 M_j\times[t_j-H_j/Q_j,t_j]
@@ -206,7 +206,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（選択した悪点列の有界距離曲率上界）**
 >
-> 共通のΦほぼ非負曲率と、固定した $\sigma>0$ 未満での共通の [放物的κ非崩壊](../PCP6/index.md#cor-pcp6-parabolic)を持つ閉3次元Ricciフローの悪点列を [高曲率の悪点選択](#lem-pcp15-bad-point-selection) により選び直す。$\varepsilon$ はκに依存して十分小さいとする。曲率1に規格化したとき、各固定した $L<\infty$ について
+> 共通のΦほぼ非負曲率と、固定した $\sigma>0$ 未満での共通の [放物的κ非崩壊](../PCP6/index.md#cor-pcp6-parabolic)を持つ向き付けられた連結閉3次元Ricciフローの悪点列を [高曲率の悪点選択](#lem-pcp15-bad-point-selection) により選び直す。$\varepsilon$ はκに依存して十分小さいとする。曲率1に規格化したとき、各固定した $L<\infty$ について
 
 $$
 \sup_j\sup_{B_{\widehat g_j(0)}(p_j,L)}
