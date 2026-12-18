@@ -29,14 +29,21 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（階数1作用素を与える有限モード記号）**
-> $u,v\in\mathcal S(\mathbb R^n)$ に対して
+> $n\ge1$、$\hbar>0$ とし、$u,v\in\mathcal S(\mathbb R^n)$ に対して
 
 $$
 f_{uv}(q,p)=\int_{\mathbb R^n} e^{-ip\cdot y/\hbar}
 u(q+y/2)\overline{v(q-y/2)}\,dy
 $$
 
-> と置く。上のWeyl積分核による量子化では $\mathcal Q(f_{uv})=R_{uv}$ であり、$\overline{f_{uv}}=f_{vu}$ である。
+> と置く。記号 $f$ の量子化を核
+
+$$
+K_f(x,z)=(2\pi\hbar)^{-n}
+\int e^{ip\cdot(x-z)/\hbar}f((x+z)/2,p)\,dp
+$$
+
+> を持つ積分作用素とする。このとき $\mathcal Q(f_{uv})\xi=u\langle v,\xi\rangle$、$\overline{f_{uv}}=f_{vu}$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -46,7 +53,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$(q,y)\mapsto(q+y/2,q-y/2)$ は可逆線形写像です。$u(x)\overline{v(z)}$ はSchwartz関数なのでこの変換後もSchwartz関数であり、$y$ についてのFourier変換もSchwartz関数です。Fourier逆変換をこの関数の $y$ 変数に適用します。規格化は通常の周波数 $k=p/\hbar$、$dp=\hbar^n dk$ に対応します。従って
+$(q,y)\mapsto(q+y/2,q-y/2)$ は可逆線形写像です。$u(x)\overline{v(z)}$ はSchwartz関数なのでこの変換後もSchwartz関数であり、$y$ についてのFourier変換もSchwartz関数です。[Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) をこの関数の $y$ 変数に適用します。多変数では各座標について反転し、Schwartz関数の絶対可積分性から積分順序を交換できます。規格化は通常の周波数 $k=p/\hbar$、$dp=\hbar^n dk$ に対応します。従って
 
 $$
 \frac1{(2\pi\hbar)^n}
@@ -64,7 +71,7 @@ u(q+y/2)u(q-y/2)
 =(\pi s^2)^{-1/2}e^{-q^2/s^2-y^2/(4s^2)}.
 $$
 
-GaussianのFourier積分を行うと $f_{uu}=2e^{-q^2/s^2-s^2p^2/\hbar^2}$ です。$\|u\|=1$ なのでこれは恒等作用素ではなく $u$ への直交射影を表す記号です。
+[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform) を適用すると $f_{uu}=2e^{-q^2/s^2-s^2p^2/\hbar^2}$ です。$\|u\|=1$ なのでこれは恒等作用素ではなく $u$ への直交射影を表す記号です。
 
 次に原論文(C.18)–(C.19)に沿って、実記号 $f$ に対する源が利用可能と仮定します。$j(t)$ を積分1の実滑らかな時間関数とし、作用への変形を $\lambda\int j(t) f(q(t),p(t))\,dt$ とすると、基準作用での生成子が固定した $\mathcal Q(f)$ に比例する場合、相異なる時刻の生成子が交換します。積分方程式の反復展開は通常の指数にまとまり、源ユニタリは $Y_f(\lambda)=e^{i\lambda\mathcal Q(f)/\hbar}$ です。[AQG27の基準作用の変更](../AQG27/index.md#prop-aqg27-relative-source)によってこの対応を別の基準作用に移すには、その同型が存在することが必要です。
 
@@ -94,7 +101,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（有限モード射影の真空への強収束）**
-> 可算個の単位基準ベクトル $\Omega_j$ から作る上の積Hilbert空間 $K$ で
+> 可算個のHilbert空間 $H_j$ と単位基準ベクトル $\Omega_j\in H_j$ を取る。有限個の因子だけが基準ベクトルと異なる積ベクトルの線形包を積内積で完備化した空間を $K$、全因子が基準ベクトルの積を $\Omega$ とする。$R_{uv}\xi=u\langle v,\xi\rangle$ と置くと
 
 $$
 E_N=\bigotimes_{j=1}^{N}R_{\Omega_j\Omega_j}
@@ -133,7 +140,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（固定面積の源による全有界作用素の生成）**
-> 上の積Hilbert空間 $K$ と単位的C*-部分代数 $\mathcal B\subset B(K)$ を取る。全ての有限モードに対するSchwartzベクトル間の階数1作用素を残りのモードの恒等作用素とテンソル積にしたものが $\mathcal B$ に属すると仮定する。このとき
+> 各因子 $H_j=L^2(\mathbb R)$ と単位Schwartz基準ベクトル $\Omega_j$ を取り、有限励起の積ベクトルから積Hilbert空間 $K$ を作る。全因子が基準の積を $\Omega$ とする。単位的C*-部分代数 $\mathcal B\subset B(K)$ が、各有限モードのSchwartzベクトル間の階数1作用素を残りの因子の恒等作用素とテンソル積にしたものを含むと仮定する。このとき
 
 $$
 \overline{\mathcal B}^{\mathrm{SOT}}=B(K).
@@ -170,7 +177,7 @@ $$
 
 $\|(T-TP_n)\xi\|\le\|T\|\|(I-P_n)\xi\|\to0$ なので強閉性から $T\in\mathcal M$ です。有限次元の場合は全基底を取れば完了します。
 
-純粋性も確認します。$\omega(a)=\langle\Omega,a\Omega\rangle$ を $\omega=t\omega_1+(1-t)\omega_2$ ($0<t<1$) と分解したとします。正値性から $\omega_1(a^*a)\le t^{-1}\|a\Omega\|^2$。正汎関数のCauchy–Schwarz不等式（[OA5](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)）により $\omega_1(a^*b)$ は $a\Omega,b\Omega$ だけで決まる有界な正の半双線形形式です。Riesz表現により正の有界作用素 $C$ を用いて $\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle$ と書けます。任意の $x\in\mathcal B$ に対して
+純粋性も確認します。$\omega(a)=\langle\Omega,a\Omega\rangle$ を $\omega=t\omega_1+(1-t)\omega_2$ ($0<t<1$) と分解したとします。正値性から $\omega_1(a^*a)\le t^{-1}\|a\Omega\|^2$。正汎関数のCauchy–Schwarz不等式（[OA5](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)）により $\omega_1(a^*b)$ は $a\Omega,b\Omega$ だけで決まる有界な正の半双線形形式です。[Hilbert空間のRiesz表現定理](../../../解析系/F0/F0-02C2/index.md#ref-riesz-representation) を第二変数を固定した連続半線形汎関数に適用して（複素共役を取って線形汎関数に直してもよい）、正の有界作用素 $C$ を用いて $\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle$ と書けます。任意の $x\in\mathcal B$ に対して
 
 $$
 \langle a\Omega,Cxb\Omega\rangle
@@ -187,7 +194,7 @@ $$
 
 [VN7の型分類](../../../解析系/VN/VN7/index.md#def-vn7-factor-type-classification)では、中心がスカラーであるvon Neumann環を因子といい、非零の最小射影を持つものがType Iです。$B(K)$ では単位ベクトルへの射影が最小です。実際、その射影以下の非零射影の像は同じ一次元空間になるため、元の射影と一致します。
 
-時計読みを許容範囲に限定するため、直交射影 $P$ を導入します。$PH\ne\{0\}$ と仮定し、外部状態は $PK$ に置きます。
+時計読みを許容範囲に限定するため、直交射影 $P$ を導入します。$PK\ne\{0\}$ と仮定し、外部状態は $PK$ に置きます。
 
 <a id="prop-aqg32-compressed-rank-one"></a>
 
@@ -221,7 +228,7 @@ $$
 
 像のベクトル $Pa\Omega$ は $PK$ に稠密です。従って上の階数1近似を制限空間でも使えます。一方、[AQG30で確認した外部射影と中間状態の区別](../AQG30/index.md#ex-aqg30-c01)を忘れてはいけません。$PXPYP$ と $PXYP$ の差は $PX(I-P)YP$ であり、源の積の表現を単純な圧縮で置き換えることは一般にできません。
 
-Type I というだけでは状態数が有限とはいえません。例えば $K=\ell^2(\mathbb N)$ なら $B(K)$ はType Iですが、正規直交基底は無限個です。恒等作用素の跡は $\sum_{j\ge1}1=\infty$ です。一方、$\rho e_j=2^{-j}e_j$ ($j\ge1$) は跡1の正の密度作用素です。跡1の状態が存在することと恒等作用素の跡が有限であることも異なります。また [AQFT15のType III因子のトレース障害](../../../解析系/AQFT/AQFT15/index.md#thm-aqft15-typeiii-no-nsf-trace) は固定背景の局所環がType IIIの場合との対照を与えます。ここでのType Iは特定の源と表現での強閉包についての結果であり、任意の局所部分代数がType Iになるという結論ではありません。有限次元性には後続の時計制限と面積の評価が必要です。
+Type I というだけでは状態数が有限とはいえません。例えば $K=\ell^2(\mathbb N)$ なら $B(K)$ はType Iですが、正規直交基底は無限個です。[有界作用素環の標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace) による恒等作用素の跡は $\sum_{j\ge1}1=\infty$ です。一方、$\rho e_j=2^{-j}e_j$ ($j\ge1$) は跡1の正の [密度作用素](../../../解析系/VN/VN5/index.md#def-vn5-density-operator) です。跡1の状態が存在することと恒等作用素の跡が有限であることも異なります。また [AQFT15のType III因子のトレース障害](../../../解析系/AQFT/AQFT15/index.md#thm-aqft15-typeiii-no-nsf-trace) は固定背景の局所環がType IIIの場合との対照を与えます。ここでのType Iは特定の源と表現での強閉包についての結果であり、任意の局所部分代数がType Iになるという結論ではありません。有限次元性には後続の時計制限と面積の評価が必要です。
 
 ## 6. 演習
 

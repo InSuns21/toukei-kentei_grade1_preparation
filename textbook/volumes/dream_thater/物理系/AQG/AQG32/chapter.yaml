@@ -2,7 +2,7 @@ id: AQG32
 title: "Type I因子の構成と限界"
 volume: foundations
 status: supplementary
-prerequisites: [AQG31, AQG29, VN7, AQFT15, VN2, VN1, OA5]
+prerequisites: [AQG31, AQG29, VN7, AQFT15, VN2, VN1, OA5, FOU3, VN5, F0-02C2]
 official_scope: []
 learning_objectives:
   - 階数1作用素の有限モード記号と源による構成を確認する

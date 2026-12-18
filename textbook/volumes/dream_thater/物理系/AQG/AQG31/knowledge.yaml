@@ -1,7 +1,7 @@
 chapter: AQG31
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG30, AQG28, AQG27, AQFT6]
+prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1]
 concepts:
   - id: aqg.polynomial-weyl-ordering
     name: 多項式のWeyl順序
@@ -26,10 +26,10 @@ concepts:
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（切断した時計形式の閉性）]
-    requires: [aqg.finite-mode-common-domain-ccr]
+    requires: [aqg.finite-mode-common-domain-ccr, quantum.unbounded-spectral-integral-domain-norm, quantum.self-adjoint-borel-functional-calculus]
   - id: aqg.clock-resolvent-preparation
     name: 時計のレゾルベントによる準備
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（時計のレゾルベントによる準備）]
-    requires: [aqg.truncated-clock-form-closed]
+    requires: [aqg.truncated-clock-form-closed, quantum.unbounded-self-adjoint-spectral-theorem]
