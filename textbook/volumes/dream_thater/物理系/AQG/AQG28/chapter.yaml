@@ -1,0 +1,23 @@
+id: AQG28
+title: "正準交換関係・smearing・定義域"
+volume: foundations
+status: supplementary
+prerequisites: [AQG27, AQG22, AQFT6]
+official_scope: []
+learning_objectives:
+  - 有限正準対の共通定義域上で交換子と対称性を確認する
+  - 平滑化した有限モード括弧の極限と作用素の収束を区別する
+  - 二次混合積の順序差と源の混合微分を導出する
+  - 有界な正準対が存在しないことを証明する
+definitions: []
+theorems:
+  - { id: AQG28-PROP-01, name: 有限正準モードの共通定義域での交換子 }
+  - { id: AQG28-PROP-02, name: 二乗総和可能な源の括弧の極限 }
+  - { id: AQG28-PROP-03, name: 二次混合積の対称化と接触項 }
+  - { id: AQG28-PROP-04, name: 有界な正準対の不可能性 }
+canonical_examples: [有限正準対, Weyl位相, 二乗総和可能な尾部, 離散表示, 対称化した混合積]
+problem_patterns: [AQG28-A01, AQG28-A02, AQG28-A03, AQG28-A04, AQG28-B01, AQG28-B02, AQG28-B03, AQG28-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

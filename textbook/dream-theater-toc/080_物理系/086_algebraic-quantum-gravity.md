@@ -27,3 +27,5 @@
 24. [AQG24 古典データの貼り合わせ](textbook/volumes/dream_thater/物理系/AQG/AQG24/index.md)
 25. [AQG25 JT＋質量なしスカラーの重力時計](textbook/volumes/dream_thater/物理系/AQG/AQG25/index.md)
 26. [AQG26 JT量子化・貼り合わせの反例](textbook/volumes/dream_thater/物理系/AQG/AQG26/index.md)
+27. [AQG27 観測量代数と源変形](textbook/volumes/dream_thater/物理系/AQG/AQG27/index.md)
+28. [AQG28 正準交換関係・smearing・定義域](textbook/volumes/dream_thater/物理系/AQG/AQG28/index.md)
