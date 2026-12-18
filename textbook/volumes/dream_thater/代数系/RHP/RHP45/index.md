@@ -19,7 +19,14 @@
 <!-- formal-statement-start -->
 > **定義（指標評価の繊維）**
 >
-> 有限群 $A$、非空な指標集合 $\mathcal X\subset\operatorname{Hom}(A,\mathbb C^\times)$、$q\in A$ に対し、評価写像を $E_q(\psi)=\psi(q)^{-1}$ とする。$z$ の繊維とは $\{\psi\in\mathcal X:E_q(\psi)=z\}$ であり、その濃度を評価の重複数とする。
+> 有限群 $A$、非空な指標集合 $\mathcal X\subset\operatorname{Hom}(A,\mathbb C^\times)$、$q\in A$ を取る。評価写像とその繊維を
+
+$$
+E_q(\psi)=\psi(q)^{-1},\qquad
+E_q^{-1}(z)=\{\psi\in\mathcal X:E_q(\psi)=z\}
+$$
+
+> と定める。繊維の濃度を評価の重複数とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp45-evaluation-fiber -->
@@ -33,7 +40,15 @@ $A=\mathbb Z/8\mathbb Z$ を加法群とし、$\zeta=\exp(2\pi i/8)$、$\psi_a(t
 <!-- formal-statement-start -->
 > **命題（同一核の指標評価の重複数）**
 >
-> 有限アーベル群 $A$、部分群 $H$、元 $q\in A$ を取り、核が $H$ である複素指標の集合 $\mathcal X$ は非空とする。$m=|A/H|$、$d$ を $qH$ の位数とする。評価 $E_q$ の像は位数 $d$ の複素根全体であり、各繊維の濃度は $r=\varphi(m)/\varphi(d)$ である。ここで $\varphi(m)$ は法 $m$ の単元の個数であり、$\varphi(1)=1$ とする。
+> 有限アーベル群 $A$、部分群 $H$、元 $q\in A$ を取る。核が $H$ である複素指標の集合 $\mathcal X$ は非空とする。
+>
+> $m=|A/H|$、$d=\operatorname{ord}(qH)$ とする。評価 $E_q$ の像は位数 $d$ の複素根全体であり、各繊維の濃度は
+
+$$
+r=\frac{\varphi(m)}{\varphi(d)}
+$$
+
+> である。ここで $\varphi(m)$ は法 $m$ の単元の個数であり、$\varphi(1)=1$ とする。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -71,7 +86,27 @@ OneChar は指標別の長さを有限集合の跡の差で上から抑える入
 <!-- formal-statement-start -->
 > **命題（重複度を含む付値予算）**
 >
-> 有限非空集合 $\mathcal X$ と全射 $E:\mathcal X\to Z$ を取り、全繊維の濃度を $r$ とする。各 $\psi$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があり、$\ell$ 進付値 $v_\ell$（$v_\ell(\ell)=1$）を延長した体の非零な元 $\Delta(z,\rho)$ に対して $L_\psi\le2\sum_{\rho\in X_\psi}v_\ell(\Delta(E(\psi),\rho))$ とする。さらに一つの非零整数 $M$ が、各 $z$ につき任意に選んだ一つの $X_\psi$（$E(\psi)=z$）の族に対して $\sum_z\sum_{\rho\in X_\psi}v_\ell(\Delta(z,\rho))\le v_\ell(M)$ を満たすとする。このとき $\sum_\psi L_\psi\le2v_\ell(M^r)$ である。
+> 有限非空集合 $\mathcal X$ と全射 $E:\mathcal X\to Z$ を取り、全繊維の濃度を $r$ とする。
+>
+> 各 $\psi$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があるとする。$\ell$ 進付値を延長した体の非零元 $\Delta(z,\rho)$ に対し、$v_\ell(\ell)=1$ と規格化し、
+
+$$
+L_\psi\le2\sum_{\rho\in X_\psi}v_\ell(\Delta(E(\psi),\rho))
+$$
+
+> と仮定する。さらに一つの非零整数 $M$ が、各 $z$ につき任意に選んだ指標 $\psi_z$（$E(\psi_z)=z$）の族に対して
+
+$$
+\sum_z\sum_{\rho\in X_{\psi_z}}v_\ell(\Delta(z,\rho))\le v_\ell(M)
+$$
+
+> を満たすとする。このとき
+
+$$
+\sum_\psi L_\psi\le2v_\ell(M^r)
+$$
+
+> である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -111,7 +146,21 @@ Selmer窓では、各素点で許されるコホモロジー類を指定しま�
 <!-- formal-statement-start -->
 > **命題（有限係数と可除係数の局所商）**
 >
-> $\mathcal O$ を有限拡大 $K/\mathbb Q_\ell$ の整数環、$\pi$ を一様化元とする。$a\in\mathcal O^\times$、$a\ne1$ とし、$s=v_\pi(a-1)$ と置く。$n\ge1$、$T_n=\mathcal O/\pi^n\mathcal O$ とする。$T_n/(a-1)T_n$ の $\mathcal O$ 上の長さは $\min(n,s)$ である。一方 $(K/\mathcal O)/(a-1)(K/\mathcal O)=0$ である。
+> $\mathcal O$ を有限拡大 $K/\mathbb Q_\ell$ の整数環、$\pi$ を一様化元とする。$a\in\mathcal O^\times$、$a\ne1$ とし、$s=v_\pi(a-1)$ と置く。
+>
+> $n\ge1$、$T_n=\mathcal O/\pi^n\mathcal O$ に対して
+
+$$
+\operatorname{length}_{\mathcal O}(T_n/(a-1)T_n)=\min(n,s).
+$$
+
+> 一方、可除係数については
+
+$$
+(K/\mathcal O)/(a-1)(K/\mathcal O)=0
+$$
+
+> である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図

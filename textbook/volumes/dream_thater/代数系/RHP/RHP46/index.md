@@ -108,7 +108,15 @@ Allen–Newton–Thorne [Compositio Mathematica 156 (2020), Theorem 4.1](https:/
 <!-- formal-statement-start -->
 > **命題（有限次元空間の有限跡検査）**
 >
-> 体 $k$ 上の有限次元ベクトル空間 $V$ と線形汎関数の族 $(f_\lambda)_{\lambda\in I}$ に対して、ある有限部分集合 $I_0\subseteq I$（$|I_0|\le\dim_k V$）が存在し、$\bigcap_{\lambda\in I_0}\ker f_\lambda=\bigcap_{\lambda\in I}\ker f_\lambda$ となる。
+> 体 $k$ 上の有限次元ベクトル空間 $V$ と線形汎関数の族 $(f_\lambda)_{\lambda\in I}$ に対して、ある有限部分集合 $I_0\subseteq I$ が存在し、
+
+$$
+|I_0|\le\dim_k V,\qquad
+\bigcap_{\lambda\in I_0}\ker f_\lambda
+=\bigcap_{\lambda\in I}\ker f_\lambda
+$$
+
+> となる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
