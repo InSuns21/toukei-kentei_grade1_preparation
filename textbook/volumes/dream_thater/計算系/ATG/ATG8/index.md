@@ -33,7 +33,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-核とは $Bx=0$ となるベクトルの空間です。階数・退化次数の関係からその次元は $r-s$ です。[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の Gram–Schmidt による実数の場合の構成で、核の正規直交基底を全空間の正規直交基底 $v_1,\ldots,v_r$ に延長します。最初の $r-s$ 本について $Bv_j=0$、従って $Ev_j=v_j$ です。
+核とは $Bx=0$ となるベクトルの空間です。[階数・退化次数の定理](../../../基礎科目/F0/F0-00F/index.md#thm-f0-00f-01) からその次元は $r-s$ です。[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の Gram–Schmidt による実数の場合の構成で、核の正規直交基底を全空間の正規直交基底 $v_1,\ldots,v_r$ に延長します。最初の $r-s$ 本について $Bv_j=0$、従って $Ev_j=v_j$ です。
 
 各行ベクトルを $e_i^{\mathsf T}$ と書きます。正規直交基底に展開すると $e_i=\sum_j (e_i^{\mathsf T}v_j)v_j$ です。内積を取ると交差項が零なので
 
@@ -79,7 +79,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[特異値分解](../../../基礎科目/F0/F0-00F2/index.md#thm-f0-00f2-svd) により、正規直交基底 $u_i,v_i$ と非負の特異値 $\sigma_i$ を使って $M=U\Sigma V^{\mathsf T}$ と書けます。$U,V$ は直交行列、$\Sigma$ は対角行列です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置不変性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) により、$\det(U^{\mathsf T}U)=(\det U)^2=1$、$V$ も同様に絶対値1です。従って
+[特異値分解](../../../基礎科目/F0/F0-00F2/index.md#thm-f0-00f2-svd) により、正規直交基底 $u_i,v_i$ と非負の特異値 $\sigma_i$ を使って $M=U\Sigma V^{\mathsf T}$ と書けます。$U,V$ は直交行列、$\Sigma$ は対角行列です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置不変性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) により、$\det(U^{\mathsf T}U)=(\det U)^2=1$、$V^{\mathsf T}V=I_s$ から $(\det V)^2=1$ も得られます。従って
 
 $$
 |\det M|=\prod_{i=1}^s\sigma_i.
@@ -360,7 +360,7 @@ $$
 R\ge \frac{12}{5}\left(4-\log_2(1+1/\sqrt3)\right).
 $$
 
-この右辺は約8.019です。厳密には $1+1/\sqrt3<2^{2/3}$ です。両辺を三乗すると左辺は $2+10/(3\sqrt3)<4$（$100<108$ より $10<6\sqrt3$）、右辺は4です。従って対数は $2/3$ より小さく、右辺は $12(4-2/3)/5=8$ より大きいので $R\ge9$ です。
+この右辺は約8.022です。厳密には $1+1/\sqrt3<2^{2/3}$ です。両辺を三乗すると左辺は $2+10/(3\sqrt3)<4$（$100<108$ より $10<6\sqrt3$）、右辺は4です。従って対数は $2/3$ より小さく、右辺は $12(4-2/3)/5=8$ より大きいので $R\ge9$ です。
 
 直接比較も行います。$R\le8$ と仮定すると $R<s$ であり、[整除下界](../ATG7/index.md#lem-atg7-minor-divisibility) により非零な位数 $s$ の小行列式 $D$ は
 
