@@ -23,7 +23,22 @@ R_{uv}^*=R_{vu},\qquad R_{uv}R_{xy}
 =\langle v,x\rangle R_{uy}.
 $$
 
-実際、$\langle R_{uv}\xi,\eta\rangle=\overline{\langle v,\xi\rangle}\langle u,\eta\rangle=\langle\xi,R_{vu}\eta\rangle$ なので随伴の式が従います。積を $\xi$ に作用させると $u\langle v,x\langle y,\xi\rangle\rangle=u\langle v,x\rangle\langle y,\xi\rangle$ となります。単位ベクトル $u$ では $R_{uu}^*=R_{uu}=R_{uu}^2$ なので [直交射影の判定条件](../../../解析系/OA/OA3/index.md#def-oa3-projection) を満たします。例えば $\mathbb C^2$ の標準基底 $e_1,e_2$ で、行列の第 $j$ 列は $R_{e_1e_2}e_j=e_1\langle e_2,e_j\rangle$ の座標です。従って第1列は零、第2列は $e_1$ となり、行列は
+実際、内積の第一変数の共役線形性から
+
+$$
+\langle R_{uv}\xi,\eta\rangle
+=\overline{\langle v,\xi\rangle}\langle u,\eta\rangle
+=\langle\xi,R_{vu}\eta\rangle
+$$
+
+となるので随伴の式が従います。積を $\xi$ に作用させると
+
+$$
+u\langle v,x\langle y,\xi\rangle\rangle
+=u\langle v,x\rangle\langle y,\xi\rangle
+$$
+
+となります。単位ベクトル $u$ では $R_{uu}^*=R_{uu}=R_{uu}^2$ なので [直交射影の判定条件](../../../解析系/OA/OA3/index.md#def-oa3-projection) を満たします。例えば $\mathbb C^2$ の標準基底 $e_1,e_2$ で、行列の第 $j$ 列は $R_{e_1e_2}e_j=e_1\langle e_2,e_j\rangle$ の座標です。従って第1列は零、第2列は $e_1$ となり、行列は
 
 $$
 R_{e_1e_2}=E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
@@ -105,7 +120,25 @@ $$
 
 したがって $f_{uu}=2e^{-q^2/s^2-s^2p^2/\hbar^2}$ です。$\|u\|=1$ なのでこれは恒等作用素ではなく $u$ への直交射影を表す記号です。
 
-次に原論文(C.18)–(C.19)に沿って、実記号 $f$ に対する源が利用可能と仮定します。$j(t)$ を積分1の実滑らかな時間関数とし、作用への変形を $\lambda\int j(t) f(q(t),p(t))\,dt$ とすると、基準作用での生成子が固定した $\mathcal Q(f)$ に比例する場合、相異なる時刻の生成子が交換します。相互作用表示の生成子を $K_\lambda(t)=-\lambda j(t)\mathcal Q(f)$ とするので、$n$ 回の積分では時間順序付き領域の積分が $(\int j(t)dt)^n/n!=1/n!$ です。積分方程式の反復展開は通常の指数にまとまり、源ユニタリは $Y_f(\lambda)=e^{i\lambda\mathcal Q(f)/\hbar}$ です。[AQG27の基準作用の変更](../AQG27/index.md#prop-aqg27-relative-source)によってこの対応を別の基準作用に移すには、その同型が存在することが必要です。
+次に原論文(C.18)–(C.19)に沿って、実記号 $f$ に対する源が利用可能と仮定します。$j(t)$ を積分1の実滑らかな時間関数とし、作用への変形を
+
+$$
+\lambda\int j(t) f(q(t),p(t))\,dt
+$$
+
+とします。基準作用での生成子が固定した量子化作用素に比例する場合、相異なる時刻の生成子が交換します。相互作用表示の生成子は
+
+$$
+K_\lambda(t)=-\lambda j(t)\mathcal Q(f)
+$$
+
+です。従って $n$ 回の時間順序付き積分の係数は $(\int j(t)dt)^n/n!=1/n!$ となります。積分方程式の反復展開は通常の指数にまとまり、源ユニタリは
+
+$$
+Y_f(\lambda)=e^{i\lambda\mathcal Q(f)/\hbar}
+$$
+
+です。[AQG27の基準作用の変更](../AQG27/index.md#prop-aqg27-relative-source)によってこの対応を別の基準作用に移すには、その同型が存在することが必要です。
 
 単位ベクトル $u$ に対し $E=R_{uu}$ なら $E^k=E$ ($k\ge1$) より
 
@@ -127,7 +160,15 @@ $$
 
 ## 3. 無限モードでの強収束
 
-[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルである積を真空ベクトル $\Omega$ と呼びます。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない作用素を $E_N$ とします。有限積の内積の規則により各因子の射影は有限励起の線形包上で対称かつ二乗しても同じです。従って $\|E_N\xi\|^2=\langle\xi,E_N\xi\rangle\le\|\xi\|\|E_N\xi\|$ であり、ノルム1以下の有界作用素として完備化に延長できます。$E_N\Omega=\Omega$ なのでノルムは1です。
+[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルである積を真空ベクトル $\Omega$ と呼びます。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない作用素を $E_N$ とします。テンソル積の内積は各因子の内積を掛け合わせた値です。この規則により各因子の射影は有限励起の線形包上で対称かつ二乗しても同じです。
+
+従って
+
+$$
+\|E_N\xi\|^2=\langle\xi,E_N\xi\rangle\le\|\xi\|\|E_N\xi\|
+$$
+
+であり、ノルム1以下の有界作用素として完備化に延長できます。$E_N\Omega=\Omega$ なのでノルムは1です。
 
 <a id="prop-aqg32-vacuum-projection"></a>
 
@@ -166,9 +207,15 @@ $$
 
 ## 4. 全有界作用素の強閉包と純粋性
 
-有限モードの実記号による源が許され、その作用素が前節までの表現で実現されると仮定します。$B(K)$ は $K$ 上の有界線形作用素全体です。源の積・線形和・随伴・ノルム極限で作られる [単位的C*-部分代数](../../../解析系/OA/OA3/index.md#def-oa3-cstar-algebra) を $\mathcal B\subset B(K)$ とします。$S'$ は集合 $S$ の全作用素と可換な有界作用素全体（[可換子](../../../解析系/VN/VN2/index.md#def-vn2-commutant)）、$S''=(S')'$ は二重可換子です。[生成されたvon Neumann環](../../../解析系/VN/VN2/index.md#def-vn2-generated-von-neumann-algebra)を $\mathcal M=\mathcal B''$ とします。これは [二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant) によって $\mathcal B$ の強閉包です。
+有限モードの実記号による源が許され、その作用素が前節までの表現で実現されると仮定します。$B(K)$ は $K$ 上の有界線形作用素全体です。
 
-ここで [状態](../../../解析系/OA/OA5/index.md#def-oa5-state) は正で単位元での値が1の線形汎関数です。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。単位ベクトル $\Omega$ のベクトル状態は $\omega(a)=\langle\Omega,a\Omega\rangle$ です。
+源の積・線形和・随伴・ノルム極限で作られる [単位的C*-部分代数](../../../解析系/OA/OA3/index.md#def-oa3-cstar-algebra) を $\mathcal B\subset B(K)$ とします。
+
+$S'$ は集合 $S$ の全作用素と可換な有界作用素全体（[可換子](../../../解析系/VN/VN2/index.md#def-vn2-commutant)）、$S''=(S')'$ は二重可換子です。
+
+[生成されたvon Neumann環](../../../解析系/VN/VN2/index.md#def-vn2-generated-von-neumann-algebra)を $\mathcal M=\mathcal B''$ とします。これは [二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant) によって $\mathcal B$ の強閉包です。
+
+ここで [C*-代数上の状態の定義](../../../解析系/OA/OA5/index.md#def-oa5-state) を思い出します。正で単位元での値が1の線形汎関数です。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。単位ベクトル $\Omega$ のベクトル状態は $\omega(a)=\langle\Omega,a\Omega\rangle$ です。
 
 <a id="prop-aqg32-source-factor"></a>
 
