@@ -398,5 +398,3 @@ $B=4,C=9,\zeta_0=2,M=16$ とする。交換恒等式から $R,|c_+|,|c_-|$ を�
 - [Rubinstein, v1.5.15, Step 14(a)–(d)](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)：塔、Siegel–Weilの収束範囲、Rallis公式と階数2の端点。
 
 次講ではFock空間のhook数、Hall代数とGiambelli再帰から局所規格化因子を調べます。
-
-<!-- DT-REVIEW: RHP42 -->

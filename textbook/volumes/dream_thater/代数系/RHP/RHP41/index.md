@@ -366,5 +366,3 @@ $Hg_\xi=1$、$Jg/g_\xi=9(1/36)/(1/4)=1$ で全有限素点の費用は0です。
 - [Hook-RH, 固定コミット](https://github.com/DataDotFoundation/Hook-RH/tree/4538757eb0ba0c5b9de6cdaca481639cc2c12858)：ExactE、ExactFinal、GramPlaces の対応する等式。
 
 次講では、ここで残った局所・無限側の積分因子について、塔の定数項と等階数の交換恒等式を学びます。
-
-<!-- DT-REVIEW: RHP41 -->
