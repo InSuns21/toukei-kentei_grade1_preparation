@@ -68,7 +68,7 @@ K_f(x,z)=(2\pi\hbar)^{-n}
 \int e^{ip\cdot(x-z)/\hbar}f((x+z)/2,p)\,dp
 $$
 
-> を持つ積分作用素とする。このとき $\mathcal Q(f_{uv})\xi=u\langle v,\xi\rangle$、$\overline{f_{uv}}=f_{vu}$ である。
+> を持つ積分作用素とする。このとき $f_{uv}\in\mathcal S(\mathbb R^{2n})$ であり、すべての $\xi\in L^2(\mathbb R^n)$ に対して $\mathcal Q(f_{uv})\xi=u\langle v,\xi\rangle$、$\overline{f_{uv}}=f_{vu}$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -127,7 +127,7 @@ $$
 
 ## 3. 無限モードでの強収束
 
-[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルであるものを $\Omega$ とします。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない作用素を $E_N$ とします。有限積の内積の規則により各因子の射影は有限励起の線形包上で対称かつ二乗しても同じです。従って $\|E_N\xi\|^2=\langle\xi,E_N\xi\rangle\le\|\xi\|\|E_N\xi\|$ であり、ノルム1以下の有界作用素として完備化に延長できます。$E_N\Omega=\Omega$ なのでノルムは1です。
+[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルである積を真空ベクトル $\Omega$ と呼びます。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない作用素を $E_N$ とします。有限積の内積の規則により各因子の射影は有限励起の線形包上で対称かつ二乗しても同じです。従って $\|E_N\xi\|^2=\langle\xi,E_N\xi\rangle\le\|\xi\|\|E_N\xi\|$ であり、ノルム1以下の有界作用素として完備化に延長できます。$E_N\Omega=\Omega$ なのでノルムは1です。
 
 <a id="prop-aqg32-vacuum-projection"></a>
 
@@ -140,7 +140,7 @@ E_N=\bigotimes_{j=1}^{N}R_{\Omega_j\Omega_j}
 \otimes I_{>N}
 $$
 
-> は $R_{\Omega\Omega}$ に強収束する。
+> は $R_{\Omega\Omega}$ に強収束する。ここで $I_{>N}$ は第 $N+1$ 因子以降に何も作用させないことを表す。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -203,7 +203,7 @@ $$
 \le\|u_k-u\|\|v_k\|+\|u\|\|v_k-v\|\to0.
 $$
 
-$\mathcal M$ はノルム閉でもあるため任意の $R_{uv}\in\mathcal M$ です。可分な $K$ の正規直交基底 $(e_j)$ を取り、$P_n=\sum_{j=1}^n R_{e_je_j}$ と置きます。任意の $T\in B(K)$ について
+$\mathcal M$ はノルム閉でもあるため任意の $R_{uv}\in\mathcal M$ です。各 $L^2(\mathbb R)$ の可算な正規直交基底を $\Omega_j$ を含むように選べば、有限個の基底ベクトルだけを変更した積は可算個で、その線形包は稠密です。従って $K$ は可分です。正規直交基底 $(e_j)$ を取り、$P_n=\sum_{j=1}^n R_{e_je_j}$ と置きます。任意の $T\in B(K)$ について
 
 $$
 TP_n=\sum_{j=1}^n R_{Te_j,e_j}\in\mathcal M.
@@ -243,7 +243,9 @@ $$
 
 $$
 \omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle.
-$$任意の $x\in\mathcal B$ に対して
+$$
+
+任意の $x\in\mathcal B$ に対して
 
 $$
 \langle a\Omega,Cxb\Omega\rangle
@@ -361,7 +363,9 @@ Type I というだけでは状態数が有限とはいえません。例えば 
 $$
 f_{uu}=\pi^{-1/2}e^{-q^2}\int e^{-ipy-y^2/4}dy
 =2e^{-q^2-p^2}.
-$$二つのGaussian積分はともに $\sqrt\pi$ なので規格化積分は $2\pi/(2\pi)=1$ です。射影の跡1と整合します。
+$$
+
+二つのGaussian積分はともに $\sqrt\pi$ なので規格化積分は $2\pi/(2\pi)=1$ です。射影の跡1と整合します。
 <!-- solution-end -->
 
 <a id="ex-aqg32-b02"></a>
