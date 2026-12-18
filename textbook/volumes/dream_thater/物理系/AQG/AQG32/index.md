@@ -4,7 +4,7 @@
 
 ## 1. 状態を一つずつ選び出す作用素
 
-Hilbert空間 $H$ の内積は第二変数について線形とします。二つのベクトル $u,v$ から $R_{uv}\xi=u\langle v,\xi\rangle$ を作ります。$u,v$ が非零なら像は $u$ の張る一次元空間なので階数1です。Cauchy–Schwarz不等式から $\|R_{uv}\xi\|\le\|u\|\|v\|\|\xi\|$ であり、$\xi=v/\|v\|$ を取ると等号になります。従って $\|R_{uv}\|=\|u\|\|v\|$ です（零ベクトルの場合も成立）。随伴と積は
+Hilbert空間 $H$ の内積は第二変数について線形とします。二つのベクトル $u,v$ から $R_{uv}\xi=u\langle v,\xi\rangle$ を作ります。$u,v$ が非零なら像は $u$ の張る一次元空間なので階数1です。[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から $\|R_{uv}\xi\|\le\|u\|\|v\|\|\xi\|$ であり、$\xi=v/\|v\|$ を取ると等号になります。従って $\|R_{uv}\|=\|u\|\|v\|$ です（零ベクトルの場合も成立）。随伴と積は
 
 $$
 R_{uv}^*=R_{vu},\qquad R_{uv}R_{xy}
@@ -23,7 +23,7 @@ K_f(x,z)=\frac{1}{(2\pi\hbar)^n}
  f((x+z)/2,p)\,dp.
 $$
 
-作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。[Schwartz空間のFourier変換による不変性](../../MQFC/MQFC1/index.md#thm-mqfc1-fourier) を運動量変数に適用し、中点と差から元の位置変数へ線形変換すれば核はSchwartz関数なので二乗可積分で、Cauchy–Schwarz不等式で $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ です。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
+作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。[Schwartz空間のFourier変換による不変性](../../MQFC/MQFC1/index.md#thm-mqfc1-fourier) を運動量変数に適用し、中点と差から元の位置変数へ線形変換すれば核はSchwartz関数なので二乗可積分で、[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ です。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
 
 <a id="prop-aqg32-rank-one-symbol"></a>
 
@@ -189,7 +189,7 @@ $$
 \omega_1(a^*a)\le t^{-1}\|a\Omega\|^2.
 $$
 
-[正汎関数のCauchy–Schwarz不等式](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)により
+[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)の[正汎関数版](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)により
 
 $$
 |\omega_1(a^*b)|^2
