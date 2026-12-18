@@ -1,0 +1,24 @@
+id: RHP48
+title: "Kisin・Wach加群と整数theta合同"
+volume: foundations
+status: supplementary
+prerequisites: [RHP23, RHP24, RHP46, RHP47]
+official_scope: []
+learning_objectives:
+  - "周期環と濾過の次数を区別する"
+  - "Kisin・Wach加群の高さの線形化を検算する"
+  - "局所持上げの欠陥と整数theta合同を比較する"
+  - "許容局所損失の対数和を評価する"
+definitions:
+  - { id: RHP48-DEF-01, name: "Frobenius加群の有界高さ" }
+theorems:
+  - { id: RHP48-PROP-01, name: "有界高さの行列判定" }
+  - { id: RHP48-PROP-02, name: "局所持上げ欠陥の長さ" }
+  - { id: RHP48-PROP-03, name: "中心平均による一回の分母除去" }
+  - { id: RHP48-PROP-04, name: "局所損失許容値の対数和" }
+canonical_examples: ["高さの計算", "非対角の高さ"]
+problem_patterns: [RHP48-A1, RHP48-A2, RHP48-A3, RHP48-A4, RHP48-B1, RHP48-B2, RHP48-B3, RHP48-B4, RHP48-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
