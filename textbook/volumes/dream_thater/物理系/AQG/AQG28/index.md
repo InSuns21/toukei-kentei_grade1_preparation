@@ -6,7 +6,7 @@
 
 ## 1. 有限個の正準対を量子化する
 
-[AQG22の簡約2形式の行列反転](../AQG22/index.md#prop-aqg22-matrix-inverse)で $\Omega=\sum_j dp_j\wedge dq_j$ とすると、座標の順序を $(q_1,p_1,\ldots,q_N,p_N)$ とすると、各対の係数行列と逆行列は
+[AQG22の簡約2形式の行列反転](../AQG22/index.md#prop-aqg22-matrix-inverse)で $\Omega=\sum_j dp_j\wedge dq_j$ の場合、座標の順序を $(q_1,p_1,\ldots,q_N,p_N)$ とすると、各対の係数行列と逆行列は
 
 $$
 M_j=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
@@ -107,7 +107,7 @@ $$
 e^{it^2a\cdot b/(2\hbar)}e^{it a\cdot x/\hbar}\psi(x+tb)
 $$
 
-なので、原点では第1因子の微分が零、第2因子の微分が $ia\cdot x/\hbar$、第3因子の微分が $\sum_j b_j\partial_j\psi(x)$ です。[有限正準モードの作用素](#prop-aqg28-finite-ccr)により後者は $(i/\hbar)b\cdot P\psi$ です。微分は $L^2$ ノルムでも成立します。実際、コンパクト支持の近傍で$(W(ta,tb)\psi-\psi)/t$ は一様に有界で点ごとに収束するので、二乗積分でも収束します。従ってこの群は試験関数上で強連続です。一般の $\xi\in L^2$ に対して試験関数 $\psi$ を近似に使えば、ユニタリ性から
+なので、原点では第1因子の微分が零、第2因子の微分が $ia\cdot x/\hbar$、第3因子の微分が $\sum_j b_j\partial_j\psi(x)$ です。[有限正準モードの作用素](#prop-aqg28-finite-ccr)により後者は $(i/\hbar)b\cdot P\psi$ です。微分は $L^2$ ノルムでも成立します。実際、十分小さい $|t|$ について共通のコンパクト集合の外では差分商は零であり、その集合上で $(W(ta,tb)\psi-\psi)/t$ は一様に有界で点ごとに収束するので、二乗積分でも収束します。従ってこの群は試験関数上で強連続です。一般の $\xi\in L^2$ に対して試験関数 $\psi$ を近似に使えば、ユニタリ性から
 
 $$
 \|(W(ta,tb)-1)\xi\|
