@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" data-layout-lint="strict" role="img" aria-labelledby="cap-title cap-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" data-layout-lint="strict" role="img" aria-labelledby="cap-title cap-desc">
   <title id="cap-title">Capと円柱端の半径模式図</title>
   <desc id="cap-desc">横方向の半径座標sに沿い球面の半径が零から増加し、b+w以降では一定となる。円柱領域の内部に接続断面s_cを選ぶ。</desc>
-  <rect x="0" y="0" width="480" height="210" fill="#ffffff"/>
+  <rect x="0" y="0" width="480" height="230" fill="#ffffff"/>
   <g fill="#e1edf5" stroke="#234d68" stroke-width="2.4" stroke-linejoin="round">
     <path d="M 40 100 C 72 68 115 45 185 45 H 440 V 155 H 185 C 115 155 72 132 40 100 Z"/>
   </g>
@@ -16,10 +16,10 @@
     <line x1="330" y1="165" x2="330" y2="173"/>
   </g>
   <g font-family="sans-serif" font-size="17" text-anchor="middle" fill="#111827">
-    <text x="40" y="195">0</text>
-    <text x="185" y="195">b+w</text>
-    <text x="330" y="195">s_c</text>
-    <text x="451" y="195">s</text>
+    <text x="40" y="216">0</text>
+    <text x="185" y="216">b+w</text>
+    <text x="330" y="216">s_c</text>
+    <text x="451" y="216">s</text>
     <text x="257" y="29">f(s)=a</text>
   </g>
 </svg>
