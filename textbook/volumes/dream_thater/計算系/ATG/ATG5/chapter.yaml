@@ -1,0 +1,21 @@
+id: ATG5
+title: "数体の高さ・積公式：ANF2/5/9–12/19を使い、局所次数と分母の寄与を有理数・二次体で計算"
+volume: foundations
+status: supplementary
+prerequisites: [ATG4, ANF2, ANF5, ANF9, ANF10, ANF11, ANF12, ANF19]
+official_scope: []
+learning_objectives:
+  - "局所次数を付けた積公式と既習の規格化を対応させられる"
+  - "有理数・二次体の高さを有限素点と無限素点に分けて計算できる"
+  - "高さの演算評価と共通分母の上界を導ける"
+definitions:
+  - { id: ATG5-DEF-01, name: "数体上のスカラーの対数高さ" }
+theorems:
+  - { id: ATG5-THM-01, name: "有理数の高さと既約分母" }
+  - { id: ATG5-PROP-01, name: "固定数体での高さの演算評価" }
+canonical_examples: ["12/5の積公式","実二次体の局所次数","虚二次体の複素素点","共通分母"]
+problem_patterns: [ATG5-A01, ATG5-A02, ATG5-A03, ATG5-A04, ATG5-B01, ATG5-B02, ATG5-B03, ATG5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
