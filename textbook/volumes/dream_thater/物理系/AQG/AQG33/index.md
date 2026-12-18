@@ -41,7 +41,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[非有界自己共役作用素のスペクトル定理](../../../解析系/QM/QM6/index.md#thm-qm6-unbounded-self-adjoint-spectral)により $\widehat A$ の射影値測度を $E_A$ とします。[Borel関数計算](../../../解析系/QM/QM6/index.md#def-qm6-borel-functional-calculus)では $B_\sigma(\tau)$ は関数 $b_\tau(a)=e^{-i\tau\sigma a/(\kappa\hbar)}$ に対応します。$|b_\tau|=1$ なので [スペクトル位相作用素のユニタリ性](../../../解析系/QM/QM6/index.md#prop-qm6-spectral-phase-unitary)が適用でき、逆作用素は $B_\sigma(-\tau)$ です。$b_\tau b_s=b_{\tau+s}$ から群の積が従います。任意のBorel集合 $I$ の射影は指示関数 $1_I$ に対応するので $b_\tau1_I=1_I b_\tau$ です。
+[非有界自己共役作用素のスペクトル定理](../../../解析系/QM/QM6/index.md#thm-qm6-unbounded-self-adjoint-spectral)により $\widehat A$ の射影値測度を $E_A$ とします。[Borel関数計算](../../../解析系/QM/QM6/index.md#def-qm6-borel-functional-calculus)では $B_\sigma(\tau)$ は関数 $b_\tau(a)=e^{-i\tau\sigma a/(\kappa\hbar)}$ に対応します。$|b_\tau|=1$ なので [スペクトル位相作用素のユニタリ性](../../../解析系/QM/QM6/index.md#prop-qm6-spectral-phase-unitary)が適用できます。
+
+逆作用素は $B_\sigma(-\tau)$ です。$b_\tau b_s=b_{\tau+s}$ から群の積が従います。
+
+任意のBorel集合 $I$ の射影は指示関数 $1_I$ に対応するので $b_\tau1_I=1_I b_\tau$ です。
 
 $\mu_\psi(I)=\langle\psi,E_A(I)\psi\rangle$ と置きます。この有限測度に対し
 
