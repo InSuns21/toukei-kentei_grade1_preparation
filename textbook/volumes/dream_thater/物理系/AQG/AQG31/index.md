@@ -4,7 +4,7 @@
 
 ## 1. 古典的な積を量子化する
 
-一正準対で $Q\psi(x)=x\psi(x)$、$P\psi(x)=-i\hbar\psi'(x)$ と置きます。[AQG28の共通定義域での交換子](../AQG28/index.md#prop-aqg28-finite-ccr)は、全ての導関数が急減少する滑らかな関数からなるSchwartz空間 $\mathcal S(\mathbb R)$ 上で $QP-PQ=i\hbar$ です。この空間は $Q,P$ の作用で保たれ、有限回の積が意味を持ちます。最大定義域での位置・運動量作用素の自己共役性は [QM5の位置作用素](../../../解析系/QM/QM5/index.md#thm-qm5-position-self-adjoint) と [運動量のFourier表示](../../../解析系/QM/QM5/index.md#thm-qm5-momentum-fourier) で確認しました。
+一正準対で $Q\psi(x)=x\psi(x)$、$P\psi(x)=-i\hbar\psi'(x)$ と置きます。[AQG28の共通定義域での交換子](../AQG28/index.md#prop-aqg28-finite-ccr)は、全ての導関数が急減少する滑らかな関数からなる[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz) $\mathcal S(\mathbb R)$ 上で $QP-PQ=i\hbar$ です。この空間は $Q,P$ の作用で保たれ、有限回の積が意味を持ちます。最大定義域での位置・運動量作用素の自己共役性は [QM5の位置作用素](../../../解析系/QM/QM5/index.md#thm-qm5-position-self-adjoint) と [運動量のFourier表示](../../../解析系/QM/QM5/index.md#thm-qm5-momentum-fourier) で確認しました。
 
 [AQG28の二次混合積の対称化](../AQG28/index.md#prop-aqg28-ordering)により、古典的な $qp$ の対称な量子化は $(QP+PQ)/2$ です。三次以上でも全ての順序を同じ重みで平均すると、古典的には同じ単項式に一つの演算子を対応させられます。これを多項式に線形に延長します。以下の命題ではこの対応を $\mathcal Q$ と書きます。
 
@@ -57,7 +57,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-形式変数 $a,b$ に対して $D(a,b)=e^{i(aQ+bP)}$ とします。ここでは指数を形式冪級数として扱うため、無限級数の作用素ノルム収束を主張しません。$a^m b^n$ の係数は
+形式変数 $a,b$ に対して $D(a,b)=e^{i(aQ+bP)}$ とします。ここでは指数を[形式冪級数](../../../計算系/COMB/COMB9/index.md#def-comb9-formal-series)として扱うため（非可換作用素係数でも各次数の積は有限和です）、無限級数の作用素ノルム収束を主張しません。$a^m b^n$ の係数は
 
 $$
 \frac{i^{m+n}}{m!n!}\mathcal Q(q^mp^n).

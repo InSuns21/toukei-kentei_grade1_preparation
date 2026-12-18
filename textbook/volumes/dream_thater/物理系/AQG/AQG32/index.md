@@ -200,7 +200,17 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（時計射影の圧縮と階数1作用素）**
-> Hilbert空間 $K$ の非零直交射影 $P$ に対し、$u,v\in K$ なら $PR_{uv}P=R_{Pu,Pv}$ が成り立つ。$P B(K)P$ を $PK$ に制限した作用素全体は $B(PK)$ に一致する。
+> Hilbert空間 $K$ の非零直交射影 $P$ を取る。任意の $u,v\in K$ について、$R_{uv}\xi=u\langle v,\xi\rangle$ とすると
+
+$$
+PR_{uv}P=R_{Pu,Pv}.
+$$
+
+> 圧縮した作用素全体を $PK$ に制限すると
+
+$$
+\{(PXP)|_{PK}:X\in B(K)\}=B(PK).
+$$
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -228,7 +238,7 @@ $$
 
 像のベクトル $Pa\Omega$ は $PK$ に稠密です。従って上の階数1近似を制限空間でも使えます。一方、[AQG30で確認した外部射影と中間状態の区別](../AQG30/index.md#ex-aqg30-c01)を忘れてはいけません。$PXPYP$ と $PXYP$ の差は $PX(I-P)YP$ であり、源の積の表現を単純な圧縮で置き換えることは一般にできません。
 
-Type I というだけでは状態数が有限とはいえません。例えば $K=\ell^2(\mathbb N)$ なら $B(K)$ はType Iですが、正規直交基底は無限個です。[有界作用素環の標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace) による恒等作用素の跡は $\sum_{j\ge1}1=\infty$ です。一方、$\rho e_j=2^{-j}e_j$ ($j\ge1$) は跡1の正の [密度作用素](../../../解析系/VN/VN5/index.md#def-vn5-density-operator) です。跡1の状態が存在することと恒等作用素の跡が有限であることも異なります。また [AQFT15のType III因子のトレース障害](../../../解析系/AQFT/AQFT15/index.md#thm-aqft15-typeiii-no-nsf-trace) は固定背景の局所環がType IIIの場合との対照を与えます。ここでのType Iは特定の源と表現での強閉包についての結果であり、任意の局所部分代数がType Iになるという結論ではありません。有限次元性には後続の時計制限と面積の評価が必要です。
+Type I というだけでは状態数が有限とはいえません。例えば $K=\ell^2(\mathbb N)$ なら $B(K)$ はType Iですが、正規直交基底は無限個です。[有界作用素環の標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace) による恒等作用素の跡は $\sum_{j\ge1}1=\infty$ です。一方、$\rho e_j=2^{-j}e_j$ ($j\ge1$) は跡1の正の [密度作用素](../../../解析系/VN/VN5/index.md#def-vn5-density-operator) です。跡1の状態が存在することと恒等作用素の跡が有限であることも異なります。また [AQFT15のType III因子のトレース障害](../../../解析系/AQFT/AQFT15/index.md#thm-aqft15-typeiii-no-nsf-trace) は固定背景の局所観測量のvon Neumann環がType IIIの場合との対照を与えます。ここでのType Iは特定の源と表現での強閉包についての結果であり、任意の局所部分代数がType Iになるという結論ではありません。有限次元性には後続の時計制限と面積の評価が必要です。
 
 ## 6. 演習
 

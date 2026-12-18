@@ -2,7 +2,7 @@ id: AQG31
 title: "Weyl順序・接触項と境界演算子"
 volume: foundations
 status: supplementary
-prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1]
+prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1, MQFC1, COMB9]
 official_scope: []
 learning_objectives:
   - 有限正準対でWeyl積の補正を導出する

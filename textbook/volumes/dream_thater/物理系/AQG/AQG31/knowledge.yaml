@@ -1,20 +1,20 @@
 chapter: AQG31
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1]
+prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1, MQFC1, COMB9]
 concepts:
   - id: aqg.polynomial-weyl-ordering
     name: 多項式のWeyl順序
     kind: definition
     introduction: formal
     introduction_aliases: [定義（多項式のWeyl順序）]
-    requires: [aqg.quadratic-ordering-contact]
+    requires: [aqg.quadratic-ordering-contact, mqfc.schwartz]
   - id: aqg.polynomial-weyl-star
     name: 有限多項式のWeyl積
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（有限多項式のWeyl積）]
-    requires: [aqg.polynomial-weyl-ordering, aqft.weyl-ccr]
+    requires: [aqg.polynomial-weyl-ordering, aqft.weyl-ccr, combinatorics.formal-power-series]
   - id: aqg.second-source-contact
     name: 源の二階微分の接触項
     kind: proposition
@@ -26,10 +26,10 @@ concepts:
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（切断した時計形式の閉性）]
-    requires: [aqg.finite-mode-common-domain-ccr, quantum.unbounded-spectral-integral-domain-norm, quantum.self-adjoint-borel-functional-calculus]
+    requires: [evolution.closed-graph-norm-completeness, quantum.unbounded-spectral-integral-domain-norm, quantum.self-adjoint-borel-functional-calculus]
   - id: aqg.clock-resolvent-preparation
     name: 時計のレゾルベントによる準備
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（時計のレゾルベントによる準備）]
-    requires: [aqg.truncated-clock-form-closed, quantum.unbounded-self-adjoint-spectral-theorem]
+    requires: [quantum.unbounded-self-adjoint-spectral-theorem]

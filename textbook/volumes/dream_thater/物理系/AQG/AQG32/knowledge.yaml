@@ -8,7 +8,7 @@ concepts:
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（階数1作用素を与える有限モード記号）]
-    requires: [aqg.polynomial-weyl-ordering]
+    requires: [aqg.polynomial-weyl-ordering, fourier.fou3-inversion, mqfc.schwartz]
   - id: aqg.finite-mode-vacuum-projection
     name: 有限モード射影の真空への強収束
     kind: proposition
