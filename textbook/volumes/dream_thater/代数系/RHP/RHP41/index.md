@@ -29,9 +29,8 @@ RHP40では多くのベクトルを得るための次元評価を学びました
 <!-- formal-statement-start -->
 > **命題（局所次数付き積公式）**
 >
-> $x\in K^\times$ について
->
-> 
+> 数体 $K$ と $x\in K^\times$ を取り、[素点の絶対値と局所次数](#def-rhp41-place-normalization) の規約を用いる。このとき
+
 $$
 \sum_{\sigma:K\hookrightarrow\mathbb C}\log|\sigma x|
 +\sum_p\sum_{\lambda\mid p} n_\lambda\log|x|_\lambda=0.
@@ -94,9 +93,9 @@ $w=(y_1,\ldots,y_r,z_1,\ldots,z_s)$ を $D=r+s$ 本の基底とし、$y$ は既�
 <!-- formal-statement-start -->
 > **定理（補完基底による積公式の会計）**
 >
-> 正定値の有理対称行列 $Q$ と $K$ 上の基底行列 $B=(Y,Z)$ に対して $g=\det(B^*QB)\ne0$ とする。全埋込み $\sigma$ で $\det((\sigma Y)^*Q\sigma Y)\le e^c$、各補完列の $Q$-二乗ノルムが $e^b$ 以下とする。
+> 複素共役で閉じた数体 $K\subset\mathbb C$、正定値の有理対称 $n\times n$ 行列 $Q$ と、$K^n$ 内の独立な $D=r+s$ 列からなる $n\times D$ 行列 $B=(Y,Z)$（$Y$ は $r$ 列、$Z$ は $s$ 列）に対して $g=\det(B^*QB)\ne0$ とする。全埋込み $\sigma$ で $\det((\sigma Y)^*Q\sigma Y)\le e^c$、各補完列の $Q$-二乗ノルムが $e^b$ 以下とする。
 >
-> 各 $p,\lambda\mid p$ に対応する捻りのGram行列式を $g_\xi$ とし、非零の代数的な共通補助元 $H,J$、正の数 $d_p,u_p,v_p$（零も可）、実数 $h,j$ が次を満たすとする。
+> 各 $p,\lambda\mid p$ に対応する捻りの非零Gram行列式を $g_\xi\in K_\lambda^\times$ とし、共通補助元 $H,J\in K^\times$、非負実数 $d_p,u_p,v_p$、実数 $h,j$ が次を満たすとする。
 >
 > - $|Hg_\xi|_\lambda\le p^{2d_p+su_p}$、$|Jg/g_\xi|_\lambda\le p^{v_p}$。
 > - 全 $\sigma$ で $|\sigma(HJ)|\le e^{h+j}$。
@@ -124,7 +123,7 @@ $$
 \le\sqrt{\det(A_{\sigma^c}^*A_{\sigma^c})\det(A_\sigma^*A_\sigma)}.
 $$
 
-これは外積 $\bigwedge^D A_\tau$ の内積にCauchy–Schwarzを適用したものです。$Y$ の張る空間への直交射影を $P$ とすると、Gram–Schmidtの体積分解により
+これは外積 $\bigwedge^D A_\tau$ の内積にCauchy–Schwarzを適用したものです。$Q^{1/2}\tau Y$ の列空間への直交射影を $P$ とすると、Gram–Schmidtの体積分解により
 
 $$
 \det(A_\tau^*A_\tau)
@@ -160,13 +159,13 @@ $$
 (\bar\gamma\gamma)^s g_\xi.
 $$
 
-左辺が局所整数、二つの $\det U$ の絶対値がそれぞれ $p^{-d_p}$ 以上なら
+左辺が局所整数、$|\det U_\lambda|_\lambda$ と $|\det U_{\bar\lambda}|_{\bar\lambda}=|\overline{\det U_{\bar\lambda}}|_\lambda$ がそれぞれ $p^{-d_p}$ 以上なら
 
 $$
 |(\bar\gamma\gamma)^s g_\xi|_\lambda\le p^{2d_p}.
 $$
 
-指数の係数2はこの二つの変換から生じます。さらに分母の高さ $b_{\rm denom}$ は $(\bar\gamma\gamma)^{-1}$、体積比の高さ $b_{\rm vol}$ は $g/g_\xi$ を評価します。共通の補助元を掛け合わせると有限素点の指数と無限素点の対数上界が加算されます。よって同節の会計式は
+指数の係数2はこの二つの変換から生じます。さらに分母の高さ $b_{\rm denom}$ は $(\bar\gamma\gamma)^{-1}$、体積比の高さ $b_{\rm vol}$ は $g/g_\xi$ を評価します。具体的には、素点で異なる数の族 $(f_\lambda)_\lambda$ に対し、一つの非零 $H\in K$ が全埋込みで $|\sigma H|\le e^\alpha$、全 $\lambda\mid p$ で $|Hf_\lambda|_\lambda\le p^{u_p}$ を満たすなら、費用は $\alpha+\sum_p u_p\log p$ 以下です。二つの族には補助元の積を使え、費用は加算されます。$(\bar\gamma\gamma)^s g_\xi$ に $2\delta$、$(\bar\gamma\gamma)^{-s}$ に $s b_{\rm denom}$、$g/g_\xi$ に $b_{\rm vol}$ を払うと、三つの族の積は素点によらない $g$ になります。無限側の $\log|\sigma g|\le c+s b_{\rm short}$ を合わせると同節の会計式は
 
 $$
 0\le c+2\delta+s(b_{\rm short}+b_{\rm denom})+b_{\rm vol}
