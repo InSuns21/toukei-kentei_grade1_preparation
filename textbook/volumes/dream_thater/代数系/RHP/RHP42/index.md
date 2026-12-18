@@ -32,7 +32,7 @@ $$
 $F=\mathbb Q_p$、$\phi=1_{\mathbb Z_p^\times}$、$\chi=1$、単元群の乗法測度1とします。$1_A$ は集合 $A$ の指示関数です。単元群はコンパクトかつ開閉なので、その指示関数は局所定数でコンパクト台を持ちます。定数指標は連続で乗法的です。単元 $u$ は $v(u)=0$ なので $|u|^s=1$、単元の外では $\phi=0$ です。従って
 
 $$
-\int_{F^\times}|\phi(x)\chi(x)|x|^s|\,d^\times x
+\int_{F^\times}\left|\phi(x)\chi(x)|x|^s\right|\,d^\times x
 =\int_{\mathbb Z_p^\times}1\,d^\times x=1.
 $$
 
@@ -81,7 +81,7 @@ $$
 \frac{du}{dr}=4\pi r>0,\qquad r^2=\frac{u}{2\pi}.
 $$
 
-置換積分で $du=4\pi r\,dr$ と書けるのはこの導関数によります。まず $0<\varepsilon<r<R$ の積分区間で置換し、その後 $\varepsilon\downarrow0,R\uparrow\infty$ とします。
+置換積分で $du=4\pi r\,dr$ と書けるのはこの導関数によります。まず $0<\varepsilon<R$ として $r\in[\varepsilon,R]$ の積分で置換し、その後 $\varepsilon\downarrow0,R\uparrow\infty$ とします。
 
 $$
 4\pi r^{2s-1}\,dr
