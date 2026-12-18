@@ -163,7 +163,7 @@ $$
 \left(\int_{D_2}|K(x,y)|^2\,d\mu_2(y)\right)\|g\|_{\mu_2}^2.
 $$
 
-これを $x$ に関して積分し、Tonelli の定理を使えば
+これを $x$ に関して積分し、[Tonelli の定理](../../../解析系/F0/F0-00D2C/index.md#thm-tonelli) を使えば
 
 $$
 \|Tg\|_{\mu_1}^2
