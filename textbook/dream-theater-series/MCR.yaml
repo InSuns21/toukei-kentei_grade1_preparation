@@ -163,5 +163,5 @@ chapters:
     title: "PKI・TLS 1.3・暗号プロトコル"
   - id: MCR40
     path: textbook/volumes/dream_thater/計算系/MCR/MCR40
-    status: planned
+    status: completed
     title: "具体的安全性・実装・統合演習"
