@@ -16,7 +16,7 @@ $$
 
 です。右光線では $d\tau=d\sigma$ なので $-*d\varphi=(\partial_\tau\varphi+\partial_\sigma\varphi)d\sigma=d\varphi$。左光線では $d\tau=-d\sigma$ なので $-*d\varphi=-d\varphi$ です。積分曲線は左角から右角へ向かうので、左光線の積分方向は $v$ の減少方向です。従って左右とも $\int_\epsilon^1\partial_v\varphi_i\,\delta\varphi_i\,dv$ となります。中央切断面では $-*d\varphi=\partial_\tau\varphi\,d\sigma$ なので、固定ラベルで $\pi_\varphi\,dx=\partial_\tau\varphi\,d\sigma$ と表せます（切断面は $\tau$ 一定）。
 
-角の向きを含めたブースト変数を $\Gamma_i$、電荷を $K_i=\Phi(S_i)$ とします。光線上のプライムは固定した光線ラベル $v$ に関する微分、$\varphi_i'=d\varphi_i/dv$ を表します。論文の式(2.7)の簡約表示を
+角の向きを含めたブースト変数を $\Gamma_i$、電荷を $K_i=\Phi(S_i)$ とします。$p_U$ は前講の時計運動量で、$\delta U$ の係数です。$\hbar>0$ は量子化で用いるPlanck定数を $2\pi$ で割った定数です。光線上のプライムは固定した光線ラベル $v$ に関する微分、$\varphi_i'=d\varphi_i/dv$ を表します。論文の式(2.7)の簡約表示を
 
 $$
 \Theta=p_U\delta U+\sum_{i=L,R}
@@ -228,7 +228,7 @@ $\Psi_n$ との内積では位相が相殺され、第一項は $n=0$ の期待�
 
 ## 5. 貼り合わせと有限トレースの失敗
 
-[AQG24の整合した内部境界積分の相殺](../AQG24/index.md#prop-aqg24-internal-boundary-cancel)と同様に、JTの二つの空間区間を接合する角では外向きの向きが逆になります。角のdilatonを一致させて $K_L=K_R=K$ とすると、二つの角の寄与は $K\delta\Gamma_R-K\delta\Gamma_L$ です。共通ブースト $\delta\Gamma_R=\delta\Gamma_L$ では零ですが、相対角 $\Gamma_R-\Gamma_L$ の変分は残ります。これは空間的接合の条件であって、時計波動関数の位相を一つに固定する条件ではありません。
+[AQG24の整合した内部境界積分の相殺](../AQG24/index.md#prop-aqg24-internal-boundary-cancel)と同様に、JTの二つの空間区間を接合する角では外向きの向きが逆になります。この接合の式では、両側のブーストを共通の法線枠で比較するため、向きを含めた第1節の角変数とは区別して $\gamma_R=\Gamma_R,\ \gamma_L=-\Gamma_L$ と書きます。角のdilatonを一致させて $K_L=K_R=K$ とすると、二つの角の寄与は $K\delta\gamma_R-K\delta\gamma_L$ です。共通ブースト $\delta\gamma_R=\delta\gamma_L$ では零ですが、相対角 $\gamma_R-\gamma_L$ の変分は残ります。これは空間的接合の条件であって、時計波動関数の位相を一つに固定する条件ではありません。
 
 時間方向の接合では、一方の境界状態を他方の境界状態と内積で合わせます。二状態 $a,b$ のテンソル積の有限和近似に現れる物質ベクトル全体は可算個です。その閉線形包は可分なので、そこで有限または可算の正規直交基底 $(e_j)$ を取れます。物質空間全体の可分性は必要ありません。境界の状態を $a(U)=\sum_j a_j(U)e_j$、$b(U)=\sum_j b_j(U)e_j$ と書けば
 
@@ -328,7 +328,7 @@ $$
 <a id="ex-aqg26-a04"></a>
 ### 演習 AQG26-A4：角の向き
 - Level: A
-- 問題: 角の寄与が $K_R\delta\Gamma_R-K_L\delta\Gamma_L$ であるとき、$K_R=K_L=3$ とする。共通変分 $(2,2)$ と相対変分 $(2,-1)$（順序は右、左）への評価を求めよ。
+- 問題: 第5節と同じ向きの規約で、角の寄与が $K_R\delta\gamma_R-K_L\delta\gamma_L$ であるとき、$K_R=K_L=3$ とする。共通変分 $(2,2)$ と相対変分 $(2,-1)$（順序は右、左）への評価を求めよ。
 
 <!-- solution-start -->
 **詳細解答。** 共通変分では $3\cdot2-3\cdot2=0$。相対変分では $3\cdot2-3(-1)=9$。同じ電荷を課すと消えるのは共通方向であって、全ての角の変分ではありません。
