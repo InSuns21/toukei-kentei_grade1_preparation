@@ -10,7 +10,7 @@ $$
 R_{uv}\xi=u\langle v,\xi\rangle
 $$
 
-を作ります。$u,v$ が非零なら像は $u$ の張る一次元空間なので階数1です。[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
+を作ります。$u,v$ が非零なら像は $u$ の張る一次元空間なので階数1です。[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を複素内積に使います。既習の実内積での証明からは、$\langle v,\xi\rangle$ が非零なら $\xi$ に絶対値1の複素数を掛けて内積を非負実数にし、実内積 $\operatorname{Re}\langle\cdot,\cdot\rangle$ に不等式を適用すれば同じ評価が従います。したがって
 
 $$
 \|R_{uv}\xi\|\le\|u\|\|v\|\|\xi\|
