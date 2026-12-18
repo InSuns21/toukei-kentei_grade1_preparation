@@ -131,48 +131,48 @@ $$
 
 簡約体積は非増加で、非負です。時刻 $T$ の規格化計量で小費用点を中心とする十分小さい固定半径 $\rho>0$ の球を取ります。上で得た $L=1$ の曲率上界を $K>0$ とすれば、
 
-$
+$$
 \rho\le\min(1,K^{-1/2})
-$
+$$
 
 のとき非崩壊が使え、体積は $\kappa\rho^3$ 以上です。球上で $l\le M=(\sqrt{3/2}+\sqrt C/2)^2$ なので、簡約体積には次の下界があります。
 
-$
+$$
 \widetilde V(T)\ge (4\pi)^{-3/2}e^{-M}\kappa\rho^3>0.
-$
+$$
 
 元のフローは非平坦であり、Kleiner–Lott §24 の等号剛性により簡約体積の極限は1未満です（平坦Euclid空間の規格化値は1）。
 
 任意の $s\in(1/2,1)$ で $sT_i\to\infty$ となるので、極限の総量は $s$ に依らない同じ正の定数です。極限の簡約密度を表す正値関数を $u=(4\pi s)^{-3/2}e^{-f}$ とします。共役熱方程式から
 
-$
+$$
 \partial_s f=\Delta f-|\nabla f|^2+R-3/(2s).
-$
+$$
 
 $P=2\Delta f-|\nabla f|^2+R$、$H=sP+f-3$、$\mathcal B=\partial_s-\Delta+2\nabla f\cdot\nabla$ と置きます。[Wの補助関数の発展式](../PCP3/index.md#prop-pcp3-p-evolution) の証明は点ごとの微分恒等式であり、閉多様体上の積分や境界条件を使っていません。従って滑らかな非コンパクト極限でも局所的に成立します。$t=-s$ として $\partial_t=-\partial_s$ を代入し、移流項を左辺に移すと
 
-$
+$$
 \mathcal BP=-2|\operatorname{Ric}+\nabla^2f|^2,\qquad
 \mathcal Bf=|\nabla f|^2+R-3/(2s).
-$
+$$
 
 従って $A=\operatorname{Ric}+\nabla^2f$ と書けば
 
-$
+$$
 \mathcal BH=P-2s|A|^2+|\nabla f|^2+R-3/(2s).
-$
+$$
 
 $P$ の定義を代入すると $\operatorname{tr}A=R+\Delta f$ により
 
-$
+$$
 \mathcal BH=-2s|A|^2+2\operatorname{tr}A-3/(2s).
-$
+$$
 
 $|g|^2=3$、$\langle A,g\rangle=\operatorname{tr}A$ を使い平方完成します。
 
-$
+$$
 \mathcal BH=-2s|A-g/(2s)|^2.
-$
+$$
 
 外部入力で得た $H=0$ を代入すると左辺は零です。$s>0$ なので $A=g/(2s)$ が従います。もし平坦なら、全尺度非崩壊の平坦極限は Euclid 空間です（同 Proposition 39.1 最終段落）。縮小方程式を積分すると $f=|z-z_0|^2/(4s)+c_0$ となり、$H=0$ は $c_0=0$ を与えます。Gaussian 積分から簡約体積は1となりますが、これは1未満であることと矛盾します。
 <!-- proof-end -->
