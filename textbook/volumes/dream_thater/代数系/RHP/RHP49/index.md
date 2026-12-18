@@ -83,7 +83,7 @@ $H$ をレベル3合同部分群、$I=[\mathrm{GL}_N(\mathcal O_L):H]$、$T=|H_i
 <!-- formal-statement-start -->
 > **命題（旧K理論経路の定数吸収）**
 >
-> 整数 $u\ge4$、実数 $Y\ge\log2$、$B\ge1$、有限Abel $p$ 群 $A$ を取り、次を仮定する。
+> 素数 $p$、整数 $i\ge2,I,T\ge1,u\ge4$、実数 $Y\ge\log2$、$B\ge1$、有限Abel $p$ 群 $A$ を取り、次を仮定する。
 >
 > $$
 > r\le u^4Y,\quad \log B\le u^{23}Y,\quad
@@ -220,7 +220,9 @@ $X$ は正整数の積なので $h$ と各 $Y_e^{y^{20}}$ は $X$ を割り切�
 | 一様性 | $d,D,e$ の上界 | $N,t,h_E$ による共通整数 |
 | 版 | 旧稿の代替証明 | 可読Lean版の実際の補題 |
 
-[11月24日固定稿](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec17_twisted.tex) §17.4.3 は代替案と明示しています。[後続稿のREADME](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/README.md) は元のコホモロジー論証へ戻したと述べています。代替案の定数計算が正しくても、可読版の奇成分の補題の証明になりません。逆に可読版の補題を証明しても一般の全虚数体についての代替案を無条件に検証したことにはなりません。
+[11月24日固定稿](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/aa9c86bf2a7d29b08575641fecea19a2a603e87c/manuscript/sec17_twisted.tex) §17.4.3 は代替案と明示しています。[後続稿のREADME](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/README.md) は元のコホモロジー論証へ戻したと述べています。同じ固定版の [sec17_twisted.tex（第17節冒頭の仮定(I)/(II)の直後）](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex#L153) を見ると、(I)の2および悪い素数にはPoitou–Tate双対性、局所双対性、$\mathrm{GL}_{4e+4}$ のホモロジーへ写る中間加群からの全射が挙げられます。(II)の負成分にはStickelberger関係とGauss和のKolyvagin系が挙げられています。したがって旧稿の $N=4e+1$ の安定範囲の直接比較と、後続稿の中間加群を経る経路を取り違えてはいけません。後続稿自身は(I)/(II)の完全な証明を提示していないため、ここではその仮定を独立に成立済みとはしません。
+
+代替案の定数計算が正しくても、可読版の奇成分の補題の証明になりません。逆に可読版の補題を証明しても一般の全虚数体についての代替案を無条件に検証したことにはなりません。
 
 ## 7. 演習
 
