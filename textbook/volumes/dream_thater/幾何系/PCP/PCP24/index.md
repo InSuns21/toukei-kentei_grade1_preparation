@@ -17,7 +17,17 @@
 <!-- formal-statement-start -->
 > **定義（解析的球面掃引族）**
 >
-> 閉Riemann多様体 $M$ への写像 $F:S^2\times[0,1]\to M$ が連続で、各断面 $F_s=F(\cdot,s)$ は $C^0\cap W^{1,2}$ に属し、その位相で $s\mapsto F_s$ が連続であるとする。両端 $F_0,F_1$ は定値写像とする。このような族の集合を $\Omega$ とする。
+> 閉Riemann多様体 $M$ への連続写像
+$$
+F:S^2\times[0,1]\to M
+$$
+> を考える。各断面 $F_s=F(\cdot,s)$ について
+$$
+[0,1]\to C^0\cap W^{1,2}(S^2,M),\quad s\mapsto F_s
+$$
+> が連続であるとする。
+>
+> 両端 $F_0,F_1$ は定値写像とする。このような族の集合を $\Omega$ とする。
 >
 > 二つの族をこの条件を保つ連続な変形で結べるとき同値とし、族 $\beta$ の同値類を $\Omega_\beta$ とする。
 <!-- formal-statement-end -->
