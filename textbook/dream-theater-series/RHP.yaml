@@ -155,7 +155,7 @@ chapters:
     title: "Hecke射影・局所分母と短形式の生成"
   - id: RHP38
     path: textbook/volumes/dream_thater/代数系/RHP/RHP38
-    status: planned
+    status: completed
     title: "seesawと測度付き周期写像"
   - id: RHP39
     path: textbook/volumes/dream_thater/代数系/RHP/RHP39

@@ -1,0 +1,23 @@
+id: AQG24
+title: "古典データの貼り合わせ"
+volume: foundations
+status: supplementary
+prerequisites: [AQG23, AQG20, AQG19, AQG11, AQG5]
+official_scope: []
+learning_objectives:
+  - 重複領域上の四脚と接続の整合から計量と平行移動の一致を導出する
+  - 切断面の二つの第二基本形式と法線接続のブースト整合式を導出する
+  - 外向き角電荷の相殺と相対ブースト・角の同定写像の変分を区別する
+  - 内部境界項の相殺と特性初期値問題の局所再構成の条件を区別する
+definitions: []
+theorems:
+  - { id: AQG24-PROP-01, name: 重複領域での四脚と接続の整合 }
+  - { id: AQG24-PROP-02, name: 切断面の法線ブースト整合式 }
+  - { id: AQG24-PROP-03, name: 角の同定写像の変分分解 }
+  - { id: AQG24-PROP-04, name: 整合した内部境界積分の相殺 }
+canonical_examples: [位置依存Lorentz枠, 平坦計量の切断面のブースト, 面積一致の角模型, 角ラベルの平行移動, 区間の内部端点]
+problem_patterns: [AQG24-A01, AQG24-A02, AQG24-A03, AQG24-A04, AQG24-B01, AQG24-B02, AQG24-B03, AQG24-B04, AQG24-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

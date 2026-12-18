@@ -71,7 +71,7 @@ chapters:
     title: "楕円曲線HMSの関手と準同値――必要な生成元・完全忠実性・本質的全射性の証明担当を分離"
   - id: HM1-17
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-17
-    status: planned
+    status: completed
     title: "Dehn twist・完全三角形と導来圏の対応を例で検証"
   - id: HM1-18
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-18
