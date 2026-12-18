@@ -22,9 +22,9 @@ $$
 >
 > $Y>1,K>0,0<\kappa<1$ とする。有限列 $Y=x_0<x_1<\cdots<x_\nu=Y^{3/2}$ が
 >
-> $$
-> x_{j+1}-x_j\le Kx_j^{1-\kappa}\quad(0\le j<\nu)
-> $$
+$$
+x_{j+1}-x_j\le Kx_j^{1-\kappa}\quad(0\le j<\nu)
+$$
 >
 > を満たすとき、定数 $K,\kappa$ の疎メッシュと呼ぶ。
 <!-- formal-statement-end -->
@@ -57,11 +57,20 @@ $$
 <!-- formal-statement-start -->
 > **命題（疎標本からの片側上界の伝播）**
 >
-> $G,\psi,\Theta$ を上記の中心化平滑和、素数冪和、非自明零点の実部の上限とする。$0<\theta<1$ とし、疎メッシュの各点で $G(x_j)\le Cx_j^\theta$ が成立すると仮定する。$C,K,\kappa$ は窓と独立とする。上の明示公式の評価を仮定すれば、十分大きな $Y$ に対し、すべての $Y\le y\le Y^{3/2}$ で
+> $G,\psi,\Theta$ を上記の平滑化した素数冪余項、素数冪和、非自明零点の実部の上限とする。
+> $0<\theta<1$ とし、疎メッシュの各点で
 >
-> $$
-> G(y)\le 2Cy^\theta+4AKy^{\Theta-\kappa}\log^2(2y)
-> $$
+$$
+G(x_j)\le Cx_j^\theta
+$$
+>
+> が成立すると仮定する。$C,K,\kappa$ は窓と独立とする。
+> 上の明示公式の評価を仮定すれば、十分大きな $Y$ に対し、
+> すべての $Y\le y\le Y^{3/2}$ で
+>
+$$
+G(y)\le 2Cy^\theta+4AKy^{\Theta-\kappa}\log^2(2y)
+$$
 >
 > が成立する。
 <!-- formal-statement-end -->
@@ -114,7 +123,14 @@ $yu^{\Theta-1-\kappa}=y^{\Theta-\kappa}(y/u)^{1+\kappa-\Theta}$ です。指数�
 <!-- formal-statement-start -->
 > **定理（疎メッシュ上の零点排除）**
 >
-> $0<\theta<1$ とする。固定定数 $C,K>0,0<\kappa<1$ を持つ疎メッシュが任意に大きな窓 $[Y,Y^{3/2}]$ に存在し、そのすべての点で $G(x_j)\le Cx_j^\theta$ が成立すると仮定する。するとζのすべての非自明零点の実部は $\theta$ 以下である。
+> $0<\theta<1$ とする。固定定数 $C,K>0,0<\kappa<1$ を持つ疎メッシュが
+> 任意に大きな窓 $[Y,Y^{3/2}]$ に存在し、そのすべての点で
+>
+$$
+G(x_j)\le Cx_j^\theta
+$$
+>
+> が成立すると仮定する。するとζのすべての非自明零点の実部は $\theta$ 以下である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -154,7 +170,7 @@ D_{u_0}\le x^{5\varepsilon}\mathcal B,\qquad
 \mathcal B=N_Txb(1+m^2/k)+2nm^2bx^\varepsilon
 $$
 
-となることが Hypothesis 6.1 の算術的入力です。$m$ は持上げ回数、$k$ は初期空間の正指数です。これは各点の全シフトで上界を要求していませんが、七条件を別々のシフトで満たすだけでも不十分です。[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) の量化順を保持します。
+となることが Hypothesis 6.1 の算術的入力です。$m$ は持上げ回数、$k$ は最初の二次空間の正指数です。これは各点の全シフトで上界を要求していませんが、七条件を別々のシフトで満たすだけでも不十分です。[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) の量化順を保持します。
 
 ## 5. 規格化と零点への接続
 
@@ -212,10 +228,10 @@ $$
 >
 > $x\ge1,0<\varepsilon<1/52$、$m,k,n,N_T,b,\delta_2>0$ とし、
 >
-> $$
-> x^{1/2-\varepsilon}\le m\le x^{1/2+\varepsilon/2},\quad k\ge xm,\quad
-> \delta_2\ge x^{-\varepsilon},\quad n/N_T\le2x^{\varepsilon/8}
-> $$
+$$
+x^{1/2-\varepsilon}\le m\le x^{1/2+\varepsilon/2},\quad k\ge xm,\quad
+\delta_2\ge x^{-\varepsilon},\quad n/N_T\le2x^{\varepsilon/8}
+$$
 >
 > とする。$Q=N_Tmb\delta_2/2$、$\mathcal B=N_Txb(1+m^2/k)+2nm^2bx^\varepsilon$ とおく。このとき $x^{5\varepsilon}\mathcal B/Q\le12x^{1/2+8\varepsilon}$。
 <!-- formal-statement-end -->
