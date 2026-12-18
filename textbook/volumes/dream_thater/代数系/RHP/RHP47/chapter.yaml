@@ -1,0 +1,23 @@
+id: RHP47
+title: "Euler系・Stickelberger関係と捻りの同時選択"
+volume: foundations
+status: supplementary
+prerequisites: [RHP25, RHP45, RHP46]
+official_scope: []
+learning_objectives:
+  - "Euler系のノルム関係とStickelberger整数係数を計算する"
+  - "重み付きGauss付値の積と根回避を導出する"
+  - "全冪に共通する特殊化を証明する"
+  - "算術的供給と導手費用を区別する"
+definitions:
+  - { id: RHP47-DEF-01, name: "重み付きGauss付値" }
+theorems:
+  - { id: RHP47-PROP-01, name: "重み付きGauss付値の積公式" }
+  - { id: RHP47-PROP-02, name: "一変数の根回避" }
+  - { id: RHP47-THM-03, name: "捻りの同時特殊化" }
+canonical_examples: ["円分根の付値", "根の重複を数える"]
+problem_patterns: [RHP47-A1, RHP47-A2, RHP47-A3, RHP47-A4, RHP47-B1, RHP47-B2, RHP47-B3, RHP47-B4, RHP47-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

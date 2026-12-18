@@ -191,11 +191,11 @@ chapters:
     title: "可約残余表現・階数3と階数4の保型性"
   - id: RHP47
     path: textbook/volumes/dream_thater/代数系/RHP/RHP47
-    status: planned
+    status: completed
     title: "Euler系・Stickelberger関係と捻りの同時選択"
   - id: RHP48
     path: textbook/volumes/dream_thater/代数系/RHP/RHP48
-    status: planned
+    status: completed
     title: "Kisin・Wach加群と整数theta合同"
   - id: RHP49
     path: textbook/volumes/dream_thater/代数系/RHP/RHP49

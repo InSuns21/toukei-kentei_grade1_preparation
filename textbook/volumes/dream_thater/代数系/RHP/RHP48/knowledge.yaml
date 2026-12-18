@@ -1,0 +1,31 @@
+chapter: RHP48
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP23, RHP24, RHP46, RHP47]
+forward_references: []
+concepts:
+  - id: rh-proof-study.bounded-frobenius-height
+    name: "Frobenius加群の有界高さ"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.height-matrix-test
+    name: "有界高さの行列判定"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.bounded-frobenius-height]
+  - id: rh-proof-study.local-lift-defect
+    name: "局所持上げ欠陥の長さ"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.central-average-clearing
+    name: "中心平均による一回の分母除去"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.local-allowance-sum
+    name: "局所損失許容値の対数和"
+    kind: proposition
+    introduction: formal
+    requires: []

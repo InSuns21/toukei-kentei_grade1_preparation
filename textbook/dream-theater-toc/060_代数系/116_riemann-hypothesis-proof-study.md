@@ -47,3 +47,5 @@
 44. [RHP44 深いレベルの高さ・補完基底と一様誤差](textbook/volumes/dream_thater/代数系/RHP/RHP44/index.md)
 45. [RHP45 指標の分離とSelmer窓の局所条件](textbook/volumes/dream_thater/代数系/RHP/RHP45/index.md)
 46. [RHP46 可約残余表現・階数3と階数4の保型性](textbook/volumes/dream_thater/代数系/RHP/RHP46/index.md)
+47. [RHP47 Euler系・Stickelberger関係と捻りの同時選択](textbook/volumes/dream_thater/代数系/RHP/RHP47/index.md)
+48. [RHP48 Kisin・Wach加群と整数theta合同](textbook/volumes/dream_thater/代数系/RHP/RHP48/index.md)

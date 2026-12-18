@@ -1,0 +1,26 @@
+chapter: RHP47
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP25, RHP45, RHP46]
+forward_references: []
+concepts:
+  - id: rh-proof-study.weighted-gauss-valuation
+    name: "重み付きGauss付値"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.weighted-gauss-product
+    name: "重み付きGauss付値の積公式"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-gauss-valuation]
+  - id: rh-proof-study.root-avoidance
+    name: "一変数の根回避"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-gauss-product]
+  - id: rh-proof-study.common-twist-specialization
+    name: "捻りの同時特殊化"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.weighted-gauss-product, rh-proof-study.root-avoidance]
