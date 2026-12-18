@@ -2,7 +2,7 @@ chapter: ATG4
 scope: dream-theater
 coverage: complete
 prerequisites: [ATG3, MMX10, VNP7, FFT13]
-forward_references: []
+forward_references: [number-theory.number-field]
 concepts:
   - id: arithmetic-tensor.equal-cut-price-gap
     name: 等しい切断階数を持つテンソルの平面価格差
