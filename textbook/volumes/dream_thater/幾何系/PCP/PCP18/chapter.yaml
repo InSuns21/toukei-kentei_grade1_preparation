@@ -2,7 +2,7 @@ id: PCP18
 title: "手術パラメータ：epsilon、r、delta、hと切断曲率"
 volume: foundations
 status: supplementary
-prerequisites: [PCP17, PCP16]
+prerequisites: [PCP16, PCP17, RFL10]
 official_scope: []
 learning_objectives:
   - 標準近傍の尺度と切断尺度の違いを説明する
