@@ -33,3 +33,5 @@
 30. [AQG30 物理内積・零ノルム商・完備化](textbook/volumes/dream_thater/物理系/AQG/AQG30/index.md)
 31. [AQG31 Weyl順序・接触項と境界演算子](textbook/volumes/dream_thater/物理系/AQG/AQG31/index.md)
 32. [AQG32 Type I因子の構成と限界](textbook/volumes/dream_thater/物理系/AQG/AQG32/index.md)
+33. [AQG33 エッジモード・面積・ブーストの量子化](textbook/volumes/dream_thater/物理系/AQG/AQG33/index.md)
+34. [AQG34 Lorentz型振幅と貼り合わせ](textbook/volumes/dream_thater/物理系/AQG/AQG34/index.md)

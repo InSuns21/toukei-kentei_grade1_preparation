@@ -134,11 +134,11 @@ chapters:
     title: "Type I因子の構成と限界"
   - id: AQG33
     path: textbook/volumes/dream_thater/物理系/AQG/AQG33
-    status: planned
+    status: completed
     title: "エッジモード・面積・ブーストの量子化"
   - id: AQG34
     path: textbook/volumes/dream_thater/物理系/AQG/AQG34
-    status: planned
+    status: completed
     title: "Lorentz型振幅と貼り合わせ"
   - id: AQG35
     path: textbook/volumes/dream_thater/物理系/AQG/AQG35

@@ -1,0 +1,29 @@
+chapter: AQG34
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG33, AQG24, AQG27, AQG30, AQG32, F0-00E2]
+concepts:
+  - id: aqg.lorentz-boundary-amplitude
+    name: Lorentz型境界振幅
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Lorentz型境界振幅）]
+    requires: [aqg.source-deformation-unitary, aqg.matched-boost-sector]
+  - id: aqg.reversed-boundary-amplitude
+    name: 境界反転と振幅の複素共役
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（境界反転と振幅の複素共役）]
+    requires: [aqg.lorentz-boundary-amplitude]
+  - id: aqg.finite-cut-composition
+    name: 切断面の恒等分解による振幅合成
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（切断面の恒等分解による振幅合成）]
+    requires: [aqg.lorentz-boundary-amplitude, aqg.source-causal-factorization, aqg.matched-internal-boundary-cancellation]
+  - id: aqg.cut-identification-invariance
+    name: 切断面のユニタリ同定による振幅の不変性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（切断面のユニタリ同定による振幅の不変性）]
+    requires: [aqg.finite-cut-composition, aqg.pullback-gns-unitary]
