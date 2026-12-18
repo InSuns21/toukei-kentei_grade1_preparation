@@ -1,0 +1,20 @@
+id: ATG7
+title: "二誤差rank下界：flatteningの小行列式の非零合同と整数下界"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG6","ATG1","LA3C"]
+official_scope: []
+learning_objectives:
+  - "共有添字積の平坦化を単位行列のブロックに分け、誤差を局所化できる"
+  - "行列式の行多重線形性から二進格子の整除下界を導ける"
+  - "階数と分母・合同精度の関係を具体例で検算できる"
+definitions: []
+theorems:
+  - { id: ATG7-PROP-01, name: "共有添字積の単位行列ブロック表示" }
+  - { id: ATG7-LEM-01, name: "二誤差行列の小行列式の整除下界" }
+canonical_examples: ["内部ラベルを持つ単位行列ブロック","対角行列で整除下界の等号"]
+problem_patterns: ["ATG7-A01","ATG7-A02","ATG7-A03","ATG7-A04","ATG7-B01","ATG7-B02","ATG7-B03","ATG7-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

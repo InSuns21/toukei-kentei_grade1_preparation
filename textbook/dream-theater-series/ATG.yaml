@@ -30,11 +30,11 @@ chapters:
     title: "局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く"
   - id: ATG7
     path: textbook/volumes/dream_thater/計算系/ATG/ATG7
-    status: planned
+    status: completed
     title: "二誤差rank下界：flatteningの小行列式の非零合同と整数下界"
   - id: ATG8
     path: textbook/volumes/dream_thater/計算系/ATG/ATG8
-    status: planned
+    status: completed
     title: "特異値による上界とrank安定性：相対誤差、閾値、分母の台帳"
   - id: ATG9
     path: textbook/volumes/dream_thater/計算系/ATG/ATG9
