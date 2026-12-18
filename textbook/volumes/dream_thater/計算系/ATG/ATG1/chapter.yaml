@@ -1,0 +1,20 @@
+id: ATG1
+title: "多地点テンソルと共有添字：wireと対角テンソル"
+volume: foundations
+status: supplementary
+prerequisites: [TSP6, TSP15, MMX8]
+official_scope: []
+learning_objectives:
+  - "地点ごとに脚をまとめ、共有ラベルと独立な配線を座標で区別できる"
+  - "中央の一致選択を局所線形写像で実現できる"
+  - "独立ラベル積の切断階数を計算し、制限の必要条件を判断できる"
+definitions: []
+theorems:
+  - { id: ATG1-PROP-01, name: "中央地点の一致選択" }
+  - { id: ATG1-PROP-02, name: "独立ラベル積の切断階数" }
+canonical_examples: ["三地点の二本wire", "中央での一致選択"]
+problem_patterns: [ATG1-A01, ATG1-A02, ATG1-A03, ATG1-A04, ATG1-B01, ATG1-B02, ATG1-B03, ATG1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

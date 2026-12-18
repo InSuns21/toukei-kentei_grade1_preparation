@@ -1,0 +1,20 @@
+id: ATG2
+title: "平面配置と幾何費用：半周長とスペクトル価格"
+volume: foundations
+status: supplementary
+prerequisites: [ATG1, MMX9]
+official_scope: []
+learning_objectives:
+  - "平面の共有ラベル積の半周長費用を計算できる"
+  - "Gaussian平均幅の平面での半周長公式を確認できる"
+  - "スペクトル価格の単調性を使い、厳密制限の必要条件を導ける"
+definitions: 
+  - { id: ATG2-DEF-01, name: "平面共有費用" }
+theorems:
+  - { id: ATG2-THM-01, name: "平面共有費用の厳密比較" }
+canonical_examples: ["3-4-5三角形", "退化線分", "単位正三角形"]
+problem_patterns: [ATG2-A01, ATG2-A02, ATG2-A03, ATG2-A04, ATG2-B01, ATG2-B02, ATG2-B03, ATG2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

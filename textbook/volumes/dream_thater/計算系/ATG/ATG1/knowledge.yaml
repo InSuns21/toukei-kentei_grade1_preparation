@@ -1,0 +1,18 @@
+chapter: ATG1
+scope: dream-theater
+coverage: complete
+prerequisites: [TSP6, TSP15, MMX8]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.central-equality-selection
+    name: 中央地点の一致選択
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（中央地点の一致選択）"]
+    requires: [matrix-exponent.shared-label-tensor, tensor.local-linear-map, tensor.kronecker-product]
+  - id: arithmetic-tensor.shared-label-cut-rank
+    name: 独立ラベル積の切断階数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（独立ラベル積の切断階数）"]
+    requires: [matrix-exponent.shared-label-tensor, tensor.flattening, tensor.kronecker-product]

@@ -1,0 +1,310 @@
+version: 1
+id: ATG
+title: "算術テンソル幾何 I–XI"
+plan: textbook/plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - id: ATG1
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG1
+    status: completed
+    title: "多地点テンソルと共有添字：wireと対角テンソル"
+  - id: ATG2
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG2
+    status: completed
+    title: "平面配置と幾何費用：半周長とスペクトル価格"
+  - id: ATG3
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG3
+    status: planned
+    title: "スペクトル汎関数の互換性：TSP11–12、MMX9のスケールと自明因子の追加・削除を照合"
+  - id: ATG4
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG4
+    status: planned
+    title: "幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認"
+  - id: ATG5
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG5
+    status: planned
+    title: "数体の高さ・積公式：ANF2/5/9–12/19を使い、局所次数と分母の寄与を有理数・二次体で計算"
+  - id: ATG6
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG6
+    status: planned
+    title: "局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く"
+  - id: ATG7
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG7
+    status: planned
+    title: "二誤差rank下界：flatteningの小行列式の非零合同と整数下界"
+  - id: ATG8
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG8
+    status: planned
+    title: "特異値による上界とrank安定性：相対誤差、閾値、分母の台帳"
+  - id: ATG9
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG9
+    status: planned
+    title: "modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性"
+  - id: ATG10
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG10
+    status: planned
+    title: "modularスペクトル点：通常のスペクトル点への制限・和と積・正規化"
+  - id: ATG11
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG11
+    status: planned
+    title: "測地線延長とEuclid flat：距離テストへの還元と有限配置の選択"
+  - id: ATG12
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG12
+    status: planned
+    title: "wire置換の別々の精度評価：ノルム誤差と合同誤差の合成"
+  - id: ATG13
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG13
+    status: planned
+    title: "高精度の共有添字下界：コピーとwire costの比較・量化順序"
+  - id: ATG14
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG14
+    status: planned
+    title: "境界からの下界回復：添字移動、遠方の復号、境界データの保持"
+  - id: ATG15
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG15
+    status: planned
+    title: "共有添字積の二誤差定理：wireテストと相関・同時テストの評価"
+  - id: ATG16
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG16
+    status: planned
+    title: "跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合"
+  - id: ATG17
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG17
+    status: planned
+    title: "flat次元の帰納と計算の複製：帰納仮定と出力の区別"
+  - id: ATG18
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG18
+    status: planned
+    title: "置換時の精度伝播：局所置換を積にしたときの誤差・分母上界"
+  - id: ATG19
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG19
+    status: planned
+    title: "内部wireの圧縮：指定精度とエネルギーの減少"
+  - id: ATG20
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG20
+    status: planned
+    title: "開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価"
+  - id: ATG21
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG21
+    status: planned
+    title: "有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳"
+  - id: ATG22
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG22
+    status: planned
+    title: "正確な置換呼出しへの還元：local distance testの契約"
+  - id: ATG23
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG23
+    status: planned
+    title: "タグ付き置換のrouting：wire長、切断した和、項分類"
+  - id: ATG24
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG24
+    status: planned
+    title: "データ輸送の正しさと反復圧縮：回数・誤差の累積を評価"
+  - id: ATG25
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG25
+    status: planned
+    title: "controllerとpin区間：入力・rail・加速縮約の整合"
+  - id: ATG26
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG26
+    status: planned
+    title: "元の因子上の実行と帰納閉包：flat存在からII部の条件を消去"
+  - id: ATG27
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG27
+    status: planned
+    title: "多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡"
+  - id: ATG28
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG28
+    status: planned
+    title: "Archimedes移送：共役の寄与を制御して比較不等式を導く"
+  - id: ATG29
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG29
+    status: planned
+    title: "有限素点移送：パラメータ多様体の枝・補間・合同の同時制御"
+  - id: ATG30
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG30
+    status: planned
+    title: "行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択"
+  - id: ATG31
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG31
+    status: planned
+    title: "可換codeテンソル：Gaussian cut公式・押出しと射影順序"
+  - id: ATG32
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG32
+    status: planned
+    title: "得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復"
+  - id: ATG33
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG33
+    status: planned
+    title: "局所汎関数とテンソル積不等式：スカラー積公式への還元"
+  - id: ATG34
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG34
+    status: planned
+    title: "有界blockでのスペクトル比較：規格化した局所差の定義"
+  - id: ATG35
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG35
+    status: planned
+    title: "高さ評価と平方上の増幅：次数・誤差・高さのスケール"
+  - id: ATG36
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG36
+    status: planned
+    title: "保持点上の比較と写像のlift：不要因子の除去条件"
+  - id: ATG37
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG37
+    status: planned
+    title: "跡を取る比較：ATGの移送定理の仮定・係数の照合"
+  - id: ATG38
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG38
+    status: planned
+    title: "局所汎関数の包絡：積不等式と共有ラベルの評価"
+  - id: ATG39
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG39
+    status: planned
+    title: "連続性・定常性・多重劣調和性：適用する解析定理を明示"
+  - id: ATG40
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG40
+    status: planned
+    title: "Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理"
+  - id: ATG41
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG41
+    status: planned
+    title: "正規化対数体積と線形表示：格子・付値・体積の計算例"
+  - id: ATG42
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG42
+    status: planned
+    title: "格子表示間の距離と非正曲率：距離公理、測地線、双対性"
+  - id: ATG43
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG43
+    status: planned
+    title: "小さい格子とテンソル積：格子の規格化・双対・積の評価"
+  - id: ATG44
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG44
+    status: planned
+    title: "一つのregisterで二つのフィルトレーションを表示：交叉次元と区間"
+  - id: ATG45
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG45
+    status: planned
+    title: "低温極限のGaussian則・mask表現：wireとapartmentの具体計算"
+  - id: ATG46
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG46
+    status: planned
+    title: "局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる"
+  - id: ATG47
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG47
+    status: planned
+    title: "有理型切断と輸送エネルギー：正則族・arrayの定義と例"
+  - id: ATG48
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG48
+    status: planned
+    title: "穴のある曲面の境界条件：円板補間と比較原理"
+  - id: ATG49
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG49
+    status: planned
+    title: "境界円の第一変分と内在的エネルギー：変分・境界項を計算"
+  - id: ATG50
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG50
+    status: planned
+    title: "閉曲面への移行・貼合せ・反射公式：境界条件を照合"
+  - id: ATG51
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG51
+    status: planned
+    title: "曲面の安定性と小円板の熱流：近似誤差と不等式"
+  - id: ATG52
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG52
+    status: planned
+    title: "軌道のエネルギー密度と有理型輸送上界：局所から大域へ"
+  - id: ATG53
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG53
+    status: planned
+    title: "有限群上の測定：安定化、積のテスト、anchor lineの読み取り"
+  - id: ATG54
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG54
+    status: planned
+    title: "エントロピーと矢印：温度・shear変位の評価"
+  - id: ATG55
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG55
+    status: planned
+    title: "積への射影、部分群と商：測定値の保存・変化"
+  - id: ATG56
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG56
+    status: planned
+    title: "巨視的順序・格子・区間・clippingと純粋性：極限の契約"
+  - id: ATG57
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG57
+    status: planned
+    title: "binary registerの桁と局在化：読み取りから状態を構成"
+  - id: ATG58
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG58
+    status: planned
+    title: "置換極限による線形作用：grading・slicingと片側評価"
+  - id: ATG59
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG59
+    status: planned
+    title: "defect・回転対称性・Maxwell状態：構成と検証"
+  - id: ATG60
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG60
+    status: planned
+    title: "巨視的順序と有限制限・輸送エネルギーと整数モノドロミー"
+  - id: ATG61
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG61
+    status: planned
+    title: "Hodge構造・楕円曲線の二直線：既存複素幾何を照合、正則gateと変位"
+  - id: ATG62
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG62
+    status: planned
+    title: "温度間の小行列成分の伝送・対角位相の変位上界"
+  - id: ATG63
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG63
+    status: planned
+    title: "二つの巡回registerの交差と位相テストの下界"
+  - id: ATG64
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG64
+    status: planned
+    title: "正則円板による達成・回転平均：上下界の一致と仮定"
+  - id: ATG65
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG65
+    status: planned
+    title: "共役activationのmeet/join：格子演算の具体例"
+  - id: ATG66
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG66
+    status: planned
+    title: "楕円関数・thetaとcuspのエネルギー：関数の規格化・knot測定"
+  - id: ATG67
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG67
+    status: planned
+    title: "古典registerへの降下と読み取り・固定モジュラー曲線の熱比較"
+  - id: ATG68
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG68
+    status: planned
+    title: "隣接Hodge成分と楕円エネルギー：二節点の比較"
+  - id: ATG69
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG69
+    status: planned
+    title: "対角対の第一変分とsweeping：長さ保存"
+  - id: ATG70
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG70
+    status: planned
+    title: "clamping・双曲熱流・双方向延長：横断性の条件"
+  - id: ATG71
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG71
+    status: planned
+    title: "逆の複素向き・有限bandのgrid：解像度と誤差"
+  - id: ATG72
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG72
+    status: planned
+    title: "Hodge構造の変動の係数体・二つの旗を分離して読む：比較に渡す条件"
+  - id: ATG73
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG73
+    status: planned
+    title: "二組の埋込み・有限温度の再中心化・swap実験：Cauchy輸送の較正"
+  - id: ATG74
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG74
+    status: planned
+    title: "rank-two輸送・blockサイズ・同一loopの選択：選択の量化順序"
+  - id: ATG75
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG75
+    status: planned
+    title: "行列級数の高さ、annulusでの下界伝播、正規化対数体積の比較"
+  - id: ATG76
+    path: textbook/volumes/dream_thater/計算系/ATG/ATG76
+    status: planned
+    title: "埋込み・位相の同時選択定理：全仮定、証明依存、SCHへのインターフェースと検証台帳"

@@ -14,7 +14,7 @@ Schanuel予想の複素版は、任意の有理一次独立な複素数 z_1,...,
 ## 2. 依存・停止線
 
 - TRN1–14のHermite–Lindemann・Lindemann–Weierstrass、NDA6のLiouville法は再証明しない。FLD/ANF・CA・AG・複素幾何・Hodge・CATB・ETO・IWAの実在する必要結果を使用する。特にANF7/9–14/19、IWA1–6/10–16、ETO2/5/8/9を候補とする。章の実装前に本文・knowledge.yamlで最小直接前提とstable anchorを照合し、不足する微分代数・Tannaka・混合Hodge・motivic MZVを使用前に導入する。
-- SCH1–20（古典と周期基盤）はATGの研究結果を前提にしない。SCH21–40（周期の算術軌道・特殊化）は[ATG1–76](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の該当定理を使用。SCH41–48・49–56・57–64はこの基盤から分岐する。MTは先行するSchanuelやMZVの結論を暗黙に仮定しない。
+- SCH1–20（古典と周期基盤）はATGの研究結果を前提にしない。SCH21–40（周期の算術軌道・特殊化）は[ATG1–76](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の該当定理を使用。SCH41–48・49–56・57–64はこの基盤から分岐する。MTは先行するSchanuelやMZVの結論を暗黙に仮定しない。
 - SCH65–80はANF/IWA、ATG1–32（特に二誤差・行列積・跡移送）、必要な周期基盤に接続する。SCH81–100はATG33–76とMON・弱p進の必要結果を使用。分岐部分を全講必修にしない。各講は前講の必要結果および上記外部前提を使用するが、厳密なDAGは着手時に確定する。
 - Grothendieck周期予想の一般形、一般の混合モチーフの全理論、全L特殊値の代数的独立性、Ax–Schanuelの全一般化、Bakerの定量定数の全最適化、実指数体の決定手続きの全証明は停止線外。関連主張は適用する条件を明示する。
 - 原論文の主張、Lean comparatorの正確な定理文、第三者のkernel検査、自然言語証明の独立査読、出版を分離する。形式化で認証された具体的な定理を周辺論文の全主張まで拡張しない。
