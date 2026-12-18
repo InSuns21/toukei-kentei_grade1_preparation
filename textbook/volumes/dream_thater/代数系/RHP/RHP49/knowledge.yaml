@@ -1,0 +1,21 @@
+chapter: RHP49
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP28, RHP29, RHP45, RHP48]
+forward_references: []
+concepts:
+  - id: rh-proof-study.annihilator-valuation-budget
+    name: "消去整数の付値予算"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.k-route-constant-absorption
+    name: "旧K理論経路の定数吸収"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.annihilator-valuation-budget]
+  - id: rh-proof-study.odd-component-common-integer-product
+    name: "奇成分の共通整数の積評価"
+    kind: proposition
+    introduction: formal
+    requires: []

@@ -1,0 +1,24 @@
+id: RHP50
+title: "素数窓の一シフト判定と疎な標本化"
+volume: foundations
+status: supplementary
+prerequisites: [RHP3, RHP4, RHP30, RHP31, RHP35]
+official_scope: []
+learning_objectives:
+  - "素数窓の疎メッシュと量化順を説明する"
+  - "素数冪和の明示公式から標本間の変化を評価する"
+  - "七誤差と一シフトの規格化を再計算する"
+  - "片側零点排除と第四冪累積標本の相違を説明する"
+definitions:
+  - { id: RHP50-DEF-01, name: "素数窓の疎メッシュ" }
+theorems:
+  - { id: RHP50-PROP-01, name: "疎標本からの片側上界の伝播" }
+  - { id: RHP50-THM-02, name: "疎メッシュ上の零点排除" }
+  - { id: RHP50-PROP-03, name: "一シフト誤差の平方根尺度" }
+  - { id: RHP50-THM-04, name: "一シフト算術上界からのRH" }
+canonical_examples: ["メッシュの再帰構成", "厚い節点と薄い節点の比"]
+problem_patterns: [RHP50-A1, RHP50-A2, RHP50-A3, RHP50-A4, RHP50-B1, RHP50-B2, RHP50-B3, RHP50-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

@@ -49,3 +49,5 @@
 46. [RHP46 可約残余表現・階数3と階数4の保型性](textbook/volumes/dream_thater/代数系/RHP/RHP46/index.md)
 47. [RHP47 Euler系・Stickelberger関係と捻りの同時選択](textbook/volumes/dream_thater/代数系/RHP/RHP47/index.md)
 48. [RHP48 Kisin・Wach加群と整数theta合同](textbook/volumes/dream_thater/代数系/RHP/RHP48/index.md)
+49. [RHP49 K1の二経路・K理論とエタール比較の原典](textbook/volumes/dream_thater/代数系/RHP/RHP49/index.md)
+50. [RHP50 素数窓の一シフト判定と疎な標本化](textbook/volumes/dream_thater/代数系/RHP/RHP50/index.md)

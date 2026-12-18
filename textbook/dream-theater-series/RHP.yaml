@@ -199,11 +199,11 @@ chapters:
     title: "Kisin・Wach加群と整数theta合同"
   - id: RHP49
     path: textbook/volumes/dream_thater/代数系/RHP/RHP49
-    status: planned
+    status: completed
     title: "K1の二経路・K理論とエタール比較の原典"
   - id: RHP50
     path: textbook/volumes/dream_thater/代数系/RHP/RHP50
-    status: planned
+    status: completed
     title: "素数窓の一シフト判定と疎な標本化"
   - id: RHP51
     path: textbook/volumes/dream_thater/代数系/RHP/RHP51
