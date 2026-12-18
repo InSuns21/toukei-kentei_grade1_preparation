@@ -183,11 +183,11 @@ chapters:
     title: "深いレベルの高さ・補完基底と一様誤差"
   - id: RHP45
     path: textbook/volumes/dream_thater/代数系/RHP/RHP45
-    status: planned
+    status: completed
     title: "指標の分離とSelmer窓の局所条件"
   - id: RHP46
     path: textbook/volumes/dream_thater/代数系/RHP/RHP46
-    status: planned
+    status: completed
     title: "可約残余表現・階数3と階数4の保型性"
   - id: RHP47
     path: textbook/volumes/dream_thater/代数系/RHP/RHP47

@@ -1,0 +1,26 @@
+chapter: RHP45
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP23, RHP24, RHP25, RHP35]
+forward_references: []
+concepts:
+  - id: rh-proof-study.evaluation-fiber
+    name: "指標評価の繊維"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.evaluation-fiber-size
+    name: "同一核の指標評価の重複数"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.evaluation-fiber]
+  - id: rh-proof-study.multiplicity-valuation-budget
+    name: "重複度を含む付値予算"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.finite-divisible-local-quotients
+    name: "有限係数と可除係数の局所商"
+    kind: proposition
+    introduction: formal
+    requires: []

@@ -1,0 +1,24 @@
+id: "RHP46"
+title: "可約残余表現・階数3と階数4の保型性"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP26, RHP27, RHP45]
+official_scope: []
+learning_objectives:
+  - "階数3・4の随伴係数を計算する"
+  - "変形環の点における成分消失と局所零根基を比較する"
+  - "有限個の跡の検出と剛性の仮定を区別する"
+  - "保型性伝播・随伴消失・Katoの局所条件を照合する"
+definitions:
+  - { id: RHP46-DEF-01, name: "点における成分消失条件" }
+theorems:
+  - { id: RHP46-PROP-01, name: "対角表現の随伴指標" }
+  - { id: RHP46-PROP-02, name: "成分消失と局所零根基" }
+  - { id: RHP46-PROP-03, name: "有限次元空間の有限跡検査" }
+  - { id: RHP46-PROP-04, name: "可除群から有限群への像" }
+canonical_examples: ["随伴指標", "有限試験の選択"]
+problem_patterns: [RHP46-A1, RHP46-A2, RHP46-A3, RHP46-A4, RHP46-B1, RHP46-B2, RHP46-B3, RHP46-B4, RHP46-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
