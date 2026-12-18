@@ -1,0 +1,24 @@
+id: AQG31
+title: "Weyl順序・接触項と境界演算子"
+volume: foundations
+status: supplementary
+prerequisites: [AQG30, AQG28, AQG27, AQFT6, AQG10, AQG23, QM5, QM6, EVOL1, MQFC1, COMB9]
+official_scope: []
+learning_objectives:
+  - 有限正準対でWeyl積の補正を導出する
+  - 二階源微分の接触項を時間順序付き積から導出する
+  - 正の時計形式の切断と閉性を検証する
+  - 時計のレゾルベントと極限定義域を区別する
+definitions:
+  - { id: AQG31-DEF-01, name: "多項式のWeyl順序" }
+theorems:
+  - { id: AQG31-PROP-01, name: "有限多項式のWeyl積" }
+  - { id: AQG31-PROP-02, name: "源の二階微分の接触項" }
+  - { id: AQG31-PROP-03, name: "切断した時計形式の閉性" }
+  - { id: AQG31-PROP-04, name: "時計のレゾルベントによる準備" }
+canonical_examples: ["有限正準対でWeyl積の補正を導出する", "二階源微分の接触項を時間順序付き積から導出する", "正の時計形式の切断と閉性を検証する", "時計のレゾルベントと極限定義域を区別する"]
+problem_patterns: [AQG31-A01, AQG31-A02, AQG31-A03, AQG31-A04, AQG31-B01, AQG31-B02, AQG31-B03, AQG31-B04, AQG31-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

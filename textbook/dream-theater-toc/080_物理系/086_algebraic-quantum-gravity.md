@@ -31,3 +31,5 @@
 28. [AQG28 正準交換関係・smearing・定義域](textbook/volumes/dream_thater/物理系/AQG/AQG28/index.md)
 29. [AQG29 Gaussian状態と無限自由度](textbook/volumes/dream_thater/物理系/AQG/AQG29/index.md)
 30. [AQG30 物理内積・零ノルム商・完備化](textbook/volumes/dream_thater/物理系/AQG/AQG30/index.md)
+31. [AQG31 Weyl順序・接触項と境界演算子](textbook/volumes/dream_thater/物理系/AQG/AQG31/index.md)
+32. [AQG32 Type I因子の構成と限界](textbook/volumes/dream_thater/物理系/AQG/AQG32/index.md)
