@@ -28,6 +28,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp41-place-normalization -->
+**定義の確認**
+
 例えば $K=\mathbb Q(i)$、$p=2$ では $(2)=(1+i)^2$（単元を除く）なので $e_\lambda=2,f_\lambda=1$ です。$|1+i|_\lambda=2^{-1/2}$ で、局所次数2を掛けた対数は $-\log2$ です。二つの複素埋込みの絶対値はともに $\sqrt2$ であり、無限側の対数和は $\log2$ です。有限と無限の寄与が打ち消し合います。
 <!-- definition-example-end -->
 
@@ -84,6 +86,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp41-twist-gram -->
+**定義の確認**
+
 標準内積の $\mathbb C^2$ で $\Theta_1=I$、$\Theta_\xi=\operatorname{diag}(2,3)$、$w=(e_1,2e_2)$ とします。$G_1=4$、$G_\xi=4\cdot36=144$、$Z_1=1$、$Z_\xi=4\cdot9=36$ です。$G_\xi/G_1=36$ となり、基底の伸縮が比から消えます。
 <!-- definition-example-end -->
 

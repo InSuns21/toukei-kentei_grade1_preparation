@@ -25,6 +25,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp42-tate-integral -->
+**定義の確認**
+
 $F=\mathbb Q_p$、$\phi=1_{\mathbb Z_p^\times}$、$\chi=1$、単元群の測度1とします。被積分関数は単元上で1、外で0なので、全 $s$ について絶対収束し $Z=1$ です。台を整数環全体に広げると無限個の付値殻を足す必要があります。
 <!-- definition-example-end -->
 
