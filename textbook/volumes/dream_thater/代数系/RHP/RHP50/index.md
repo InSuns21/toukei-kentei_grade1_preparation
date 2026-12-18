@@ -182,7 +182,29 @@ $$
 O\left(\delta_2^{-1}\{2nx\omega+x^{-1}+x^{-1}\|K_x\|_1\}\right)=o(1)
 $$
 
-です。ここで $\|K_x\|_1\ll1+\log Z$、$n<2x^{2+8\varepsilon}$、$\varepsilon<1/52$ を使います。重み集合の平行移動ごとの計数誤差も別途一様に抑えます。補助素数の選択と重み集合の存在の証明は [§4](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec4_auxiliary_field.tex) と [§5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec5_weights.tex) に依存します。
+です。ここで $\|K_x\|_1\ll1+\log Z$、$n<2x^{2+8\varepsilon}$、$\varepsilon<1/52$ を使います。重み集合の平行移動ごとの計数誤差も別途一様に抑えます。具体的に $C_s=|T\cap(T_2+s)|$ と置きます。原稿では選択確率 $p_*=x^{-\varepsilon/8}$、$N_2=|T_2|$ に対して
+
+$$
+\eta=\sqrt{\frac{12\log n}{p_*N_2}},\qquad
+\left|\frac{C_s}{N_T\delta_2}-1\right|\le4\eta
+$$
+
+となる集合を選びます（$\eta$ は原稿で $\kappa$ と書く計数誤差であり、メッシュの $\kappa$ とは別です）。独立に確率 $p_*$ で重みを選ぶと各 $C_s$ の平均は $p_*N_2$ です。二項分布のChernoff上界と $n$ 個のシフトについての和から、平均からの相対誤差が $\eta$ を超える確率は合計 $2n\exp(-\eta^2p_*N_2/3)=2n^{-3}<1$ です。各重みがちょうど $N_2$ 回数えられるので $n^{-1}\sum_s C_s=N_T\delta_2$。従って両方が平均の $(1\pm\eta)$ の範囲にあれば、比の誤差は $2\eta/(1-\eta)\le4\eta$ です。
+
+厚い点から生じる規格化後の式は
+
+$$
+4\sum_{h\in H}\frac{C_{u_0-h}}{N_T\delta_2}F_x(1,0,h).
+$$
+
+各 $h$ に対して厚い点に移る重みの個数が $C_{u_0-h}$、持上げ回数が $m$、各重みの係数が $2b$ であり、$2bm/Q=4/(N_T\delta_2)$ となるためです。比を1に変える誤差は $16\eta x\|K_x\|_1$ 以下です。$p_*N_2\ge x^{2+55\varepsilon/8}$ より
+
+$$
+\eta x\|K_x\|_1
+=O\left(\sqrt{\log x}\,x^{-55\varepsilon/16+\varepsilon/3}\right)=o(1).
+$$
+
+こうして一つのシフトについての式が全シフトに一様な誤差で得られます。補助素数の選択と重み集合の存在の証明は [§4](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec4_auxiliary_field.tex) と [§5](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec5_weights.tex) に依存します。
 
 <a id="prop-rhp50-one-shift-budget"></a>
 <!-- formal-statement-start -->
