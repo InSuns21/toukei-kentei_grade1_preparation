@@ -16,7 +16,7 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-aqg31-polynomial-weyl -->
-**定義の確認。** $q^2p$ なら並べ方は $QQP,QPQ,PQQ$ の3通りです。交換関係を使うと $QPQ=Q^2P-i\hbar Q$、$PQ^2=Q^2P-2i\hbar Q$ となるので
+**定義の確認**。 $q^2p$ なら並べ方は $QQP,QPQ,PQQ$ の3通りです。交換関係を使うと $QPQ=Q^2P-i\hbar Q$、$PQ^2=Q^2P-2i\hbar Q$ となるので
 
 $$
 \mathcal Q(q^2p)=Q^2P-i\hbar Q.
