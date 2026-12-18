@@ -16,12 +16,18 @@ concepts:
     introduction: formal
     introduction_aliases: ["定理（modular比較と半環演算の両立）"]
     requires: ["arithmetic-tensor.integral-supply","arithmetic-tensor.modular-preorder","arithmetic-tensor.modular-flattening","tensor.strassen-preorder","tensor.tensor-semiring"]
-  - id: arithmetic-tensor.modular-spectrum
-    name: "modularスペクトル点とmodularスペクトル"
+  - id: arithmetic-tensor.modular-spectral-point
+    name: modularスペクトル点
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（modularスペクトル点とmodularスペクトル）"]
-    requires: ["tensor.spectral-point","arithmetic-tensor.semiring-order"]
+    requires: [tensor.spectral-point, arithmetic-tensor.semiring-order]
+  - id: arithmetic-tensor.modular-spectrum
+    name: modularスペクトル
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（modularスペクトル点とmodularスペクトル）"]
+    requires: [arithmetic-tensor.modular-spectral-point, tensor.asymptotic-spectrum]
   - id: arithmetic-tensor.modular-duality
     name: "modularスペクトルによる比較"
     kind: theorem
