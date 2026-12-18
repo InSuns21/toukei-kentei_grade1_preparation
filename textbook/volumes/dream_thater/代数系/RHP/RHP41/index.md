@@ -17,7 +17,14 @@ RHP40では多くのベクトルを得るための次元評価を学びました
 <!-- formal-statement-start -->
 > **定義（素点の絶対値と局所次数）**
 >
-> $K$ の有限素点 $\lambda\mid p$ で $|x|_\lambda=p^{-v_\lambda(x)/e_\lambda}$、$n_\lambda=[K_\lambda:\mathbb Q_p]=e_\lambda f_\lambda$ とする。無限素点は埋込み $\sigma:K\hookrightarrow\mathbb C$ を一つずつ数え、通常の絶対値 $|\sigma x|$ を用いる。
+> 数体 $K$ の有限素点 $\lambda\mid p$ で絶対値と局所次数を
+
+$$
+|x|_\lambda=p^{-v_\lambda(x)/e_\lambda},\qquad
+n_\lambda=[K_\lambda:\mathbb Q_p]=e_\lambda f_\lambda
+$$
+
+> と定める。$x=0$ の絶対値は0とする。無限素点は埋込み $\sigma:K\hookrightarrow\mathbb C$ を一つずつ数え、通常の絶対値 $|\sigma x|$ を用いる。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp41-place-normalization -->
@@ -82,7 +89,7 @@ $$
 
 正規直交基底に関する $w$ の座標行列を $B$ とすれば $G_\xi=\det(B^*\Theta_\xi^*\Theta_\xi B)=|\det B|^2 Z_\xi$ です。ゆえに $G_\xi/G_1=Z_\xi/Z_1$ です。
 
-部分格子の基底変換 $U$ によるGram行列式の変化も $|\det U|^2$ です。[RHP18の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length) と合わせると、指数の対数が二倍される理由が分かります。複素共役を伴う場合、有限素点 $\lambda$ では $\overline{\lambda}$ における変換も確認します。片側だけ整除されても積の評価は保証されません。
+部分格子の基底行列を右から $U$ 倍したときのGram行列式の変化も $|\det U|^2$ です。[RHP18の指数と局所長さ](../RHP18/index.md#prop-rhp18-index-length) と合わせると、指数の対数が二倍される理由が分かります。複素共役を伴う場合、有限素点 $\lambda$ では $\overline{\lambda}$ における変換も確認します。片側だけ整除されても積の評価は保証されません。
 
 ## 4. 補完基底を含む積公式
 
@@ -239,6 +246,8 @@ $$
 <a id="ex-rhp41-a1"></a>
 
 #### A1. 分岐素点
+- Level: A
+- ID: RHP41-A1
 
 $K=\mathbb Q(i)$ で $x=2$ の積公式を確認してください。
 
@@ -251,6 +260,8 @@ $K=\mathbb Q(i)$ で $x=2$ の積公式を確認してください。
 <a id="ex-rhp41-a2"></a>
 
 #### A2. 指数とGram行列式
+- Level: A
+- ID: RHP41-A2
 
 $\mathbb Z^2$ の部分格子を列 $(2,0),(1,3)$ で生成します。指数とGram行列式を計算してください。
 
@@ -263,6 +274,8 @@ $U=\begin{pmatrix}2&1\\0&3\end{pmatrix}$ の行列式は6。指数は6です。$
 <a id="ex-rhp41-a3"></a>
 
 #### A3. 基底に依存しない比
+- Level: A
+- ID: RHP41-A3
 
 $\Theta_1=I,\Theta_\xi=\operatorname{diag}(1,4)$、$B=\begin{pmatrix}1&2\\0&3\end{pmatrix}$ のときGram比を計算してください。
 
@@ -275,6 +288,8 @@ $\det B=3$、$G_1=9$、$Z_\xi=1^2\cdot4^2=16$。$G_\xi=9\cdot16=144$ より比16
 <a id="ex-rhp41-a4"></a>
 
 #### A4. 随伴側指数
+- Level: A
+- ID: RHP41-A4
 
 $g=5,t=2$ で隣接段の指数を直接計算してください。
 
@@ -289,6 +304,8 @@ $g=5,t=2$ で隣接段の指数を直接計算してください。
 <a id="ex-rhp41-b1"></a>
 
 #### B1. 共役側の局所費用
+- Level: B
+- ID: RHP41-B1
 
 $p=3,s=2$、両側の行列式の絶対値が $3^{-2},3^{-1}$、変換後のGram行列式の絶対値が1以下なら $|(\bar\gamma\gamma)^2g_\xi|_\lambda$ の上界を求めてください。
 
@@ -301,6 +318,8 @@ $p=3,s=2$、両側の行列式の絶対値が $3^{-2},3^{-1}$、変換後のGram
 <a id="ex-rhp41-b2"></a>
 
 #### B2. 補完ベクトルの直交化
+- Level: B
+- ID: RHP41-B2
 
 標準内積で $y=(2,0),z=(3,1)$ のGram行列式と、射影による上界を計算してください。
 
@@ -313,6 +332,8 @@ Gram行列は $\begin{pmatrix}4&6\\6&10\end{pmatrix}$ なので行列式4です�
 <a id="ex-rhp41-b3"></a>
 
 #### B3. ノルム冪と残るEuler因子
+- Level: B
+- ID: RHP41-B3
 
 $m=2,r=1,t=2,d=3,Q=\{w\},q_w=5$ とし、$L$ 値比とRallis比を1と仮定します。最終比を求めてください。
 
@@ -327,6 +348,8 @@ $e/2=-4$ なので前方は $5^{-12}$。各 $c_Q=5^2(1-5^{-3})$、二段でそ�
 <a id="ex-rhp41-c1"></a>
 
 #### C1. 共通補助元と会計
+- Level: C
+- ID: RHP41-C1
 
 $K=\mathbb Q$、$g=1/36$、$g_\xi=1/4$、$H=4,J=9$ とする。有限側の二つの積、無限側の $HJg$ を計算し、積公式の会計を確認してください。さらに $H,J$ が素点ごとに異なるだけでは何が不足するか述べてください。
 
