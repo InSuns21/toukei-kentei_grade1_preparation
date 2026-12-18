@@ -1,0 +1,29 @@
+chapter: AQG29
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5]
+concepts:
+  - id: aqg.mode-gaussian-moments
+    name: 一正準対のGaussian波動関数のモーメント
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（一正準対のGaussian波動関数のモーメント）]
+    requires: [aqg.finite-mode-common-domain-ccr]
+  - id: aqg.gaussian-weyl-expectation
+    name: Gaussian波動関数のWeyl期待値
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Gaussian波動関数のWeyl期待値）]
+    requires: [aqg.mode-gaussian-moments, aqft.weyl-ccr]
+  - id: aqg.finite-product-state-consistency
+    name: 有限モードGaussian状態の整合と正値性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限モードGaussian状態の整合と正値性）]
+    requires: [aqg.gaussian-weyl-expectation, aqft.finite-mode-ccr-algebra, operator-algebra.state]
+  - id: aqg.fixed-area-excitation-inner-product
+    name: 固定面積Gaussian励起の内積
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（固定面積Gaussian励起の内積）]
+    requires: [aqg.mode-gaussian-moments, aqg.finite-product-state-consistency, qft.fock-ladder-operators]
