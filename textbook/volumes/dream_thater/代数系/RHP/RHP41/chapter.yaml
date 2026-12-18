@@ -1,0 +1,23 @@
+id: "RHP41"
+title: "積公式と捻り付き格子の行列式比"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP18, RHP19, RHP40]
+official_scope: []
+learning_objectives:
+  - "素点の絶対値と局所次数から積公式を導く"
+  - "補完基底と共役側の指数の係数2を導出する"
+  - "鎖の行列式比のノルム冪を相殺し残る因子を区別する"
+definitions:
+  - { id: RHP41-DEF-01, name: "素点の絶対値と局所次数" }
+  - { id: RHP41-DEF-02, name: "捻り付き格子のGram比" }
+theorems:
+  - { id: RHP41-PROP-01, name: "局所次数付き積公式" }
+  - { id: RHP41-THM-02, name: "補完基底による積公式の会計" }
+  - { id: RHP41-PROP-03, name: "鎖のノルム冪の相殺" }
+canonical_examples: ["Gaussian整数の積公式、格子指数とGram行列式"]
+problem_patterns: [RHP41-A1, RHP41-A2, RHP41-A3, RHP41-A4, RHP41-B1, RHP41-B2, RHP41-B3, RHP41-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

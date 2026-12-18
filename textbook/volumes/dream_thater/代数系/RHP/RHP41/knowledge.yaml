@@ -1,0 +1,31 @@
+chapter: RHP41
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP18, RHP19, RHP40]
+forward_references: []
+concepts:
+  - id: rh-proof-study.place-normalization
+    name: "素点の絶対値と局所次数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.weighted-product-formula
+    name: "局所次数付き積公式"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.place-normalization]
+  - id: rh-proof-study.twist-gram-ratio
+    name: "捻り付き格子のGram比"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.completion-product-budget
+    name: "補完基底による積公式の会計"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.weighted-product-formula, rh-proof-study.twist-gram-ratio]
+  - id: rh-proof-study.chain-norm-cancellation
+    name: "鎖のノルム冪の相殺"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.twist-gram-ratio]
