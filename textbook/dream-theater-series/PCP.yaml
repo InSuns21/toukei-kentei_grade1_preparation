@@ -20,8 +20,8 @@ chapters:
   - { id: PCP14, path: textbook/volumes/dream_thater/幾何系/PCP/PCP14, status: completed, title: "kappa解の標準近傍：neck／cap／compact" }
   - { id: PCP15, path: textbook/volumes/dream_thater/幾何系/PCP/PCP15, status: completed, title: "標準近傍定理 I：反証列・blow-up極限" }
   - { id: PCP16, path: textbook/volumes/dream_thater/幾何系/PCP/PCP16, status: completed, title: "標準近傍定理 II：スケールと時間の一様性" }
-  - { id: PCP17, path: textbook/volumes/dream_thater/幾何系/PCP/PCP17, status: planned, title: "標準解・capモデルの構成と存続" }
-  - { id: PCP18, path: textbook/volumes/dream_thater/幾何系/PCP/PCP18, status: planned, title: "手術パラメータ：epsilon、r、delta、hと切断曲率" }
+  - { id: PCP17, path: textbook/volumes/dream_thater/幾何系/PCP/PCP17, status: completed, title: "標準解・capモデルの構成と存続" }
+  - { id: PCP18, path: textbook/volumes/dream_thater/幾何系/PCP/PCP18, status: completed, title: "手術パラメータ：epsilon、r、delta、hと切断曲率" }
   - { id: PCP19, path: textbook/volumes/dream_thater/幾何系/PCP/PCP19, status: planned, title: "strong neckの同定・切断・cap貼付と曲率制御" }
   - { id: PCP20, path: textbook/volumes/dream_thater/幾何系/PCP/PCP20, status: planned, title: "手術後の標準近傍と短時間局所制御" }
   - { id: PCP21, path: textbook/volumes/dream_thater/幾何系/PCP/PCP21, status: planned, title: "手術付き非崩壊定理：L曲線と手術障害" }
