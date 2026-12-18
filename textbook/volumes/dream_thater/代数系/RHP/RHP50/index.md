@@ -51,7 +51,23 @@ $$
 |\psi(t)-t|\le A t^\Theta\log^2(2t)\quad(t\ge2).
 $$
 
-この評価の導出には、半整数での打切り明示公式と零点の単位高さ区間の計数を使います。$z=\lfloor t\rfloor+1/2$ とすれば $\psi(z)=\psi(t)$ です。高さ $T\asymp z$ までの各零点項は $z^\Theta/|\rho|$ 以下で、高さ $k$ から $k+1$ にある零点数が $O(\log(2+k))$ なので、和は $O(z^\Theta\log^2(2z))$ です。実際、$\sum_{k\le T}\log(2+k)/k=O(\log^2(2T))$ となります。打切り誤差 $O(\log^2(2z))$ と $|z-t|\le1/2$ を足しても同じ上界です。明示公式と零点計数の原典は [Paper 1 §2](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec2_criterion.tex) の sampling-psi の引用先です。
+この評価の導出には、半整数での打切り
+
+明示公式と零点の単位高さ区間の計数を使います。
+
+$z=\lfloor t\rfloor+1/2$ とすれば $\psi(z)=\psi(t)$ です。
+
+高さ $T\asymp z$ までの各零点項は $z^\Theta/|\rho|$ 以下で、高さ $k$ から $k+1$ にある零点数が $O(\log(2+k))$ なので、和は $O(z^\Theta\log^2(2z))$ です。
+
+実際、高さごとにまとめた和は
+
+$$
+\sum_{1\le k\le T}\frac{\log(2+k)}{k}=O(\log^2(2T))
+$$
+
+となります。
+
+打切り誤差 $O(\log^2(2z))$ と $|z-t|\le1/2$ を足しても同じ上界です。明示公式と零点計数の原典は [Paper 1 §2](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec2_criterion.tex) の sampling-psi の引用先です。
 
 <a id="prop-rhp50-mesh-propagation"></a>
 <!-- formal-statement-start -->
@@ -335,7 +351,23 @@ $$
 =\frac C{s-\theta}-\frac1s\sum_{j\ge1}4j^{3-4s}R_d(j^4).
 $$
 
-この等式は各段階の累積項を $y=j^4$ から無限大まで積分することで得られます。求積差の正則性により候補零点の極が右辺に残り、収束横座標 $v$ は $\beta\le v\le1$ になります。原稿の式(4)はこの変換が $1$ で正則であり、選んだ捻りの非零性から $v\in[\beta,1)$ であり得る極の留数が $-N/(\phi v^2(1-v))<0$ になることを示します（$N>0$ は捻りなしの零点の重複度の合計です）。この符号では $s\downarrow v$ の実数上で変換が負になり、$g\ge0$ と矛盾します。もし極がなければ [非負積分の収束境界の特異性](../RHP3/index.md#thm-rhp3-positive-integral) に反します。これが第四冪標本からの零点排除の構造です。大篩による捻り選択は独立の入力であり、一シフト仮定から導かれるものではありません。
+この等式は各段階の累積項を $y=j^4$ から無限大まで積分することで得られます。
+
+求積差の正則性により候補零点の極が右辺に残り、収束横座標 $v$ は $\beta\le v\le1$ になります。
+
+原稿の式(4)はこの変換が $1$ で正則であり、選んだ捻りの非零性から $v\in[\beta,1)$ であり得る極の留数が
+
+$$
+-\frac{N}{\phi v^2(1-v)}<0
+$$
+
+になることを示します。$N>0$ は捻りなしの零点の重複度の合計です。
+
+この符号では $s\downarrow v$ の実数上で変換が負になり、$g\ge0$ と矛盾します。
+
+もし極がなければ [非負積分の収束境界の特異性](../RHP3/index.md#thm-rhp3-positive-integral) に反します。
+
+これが第四冪標本からの零点排除の構造です。大篩による捻り選択は独立の入力であり、一シフト仮定から導かれるものではありません。
 
 | 比較 | Adriazola | Holtz |
 | --- | --- | --- |
