@@ -46,7 +46,27 @@ $$
 **定義の確認：** 追跡できる固定点で $R(s)=-2$、空間速度が零、$\tau=1$ なら $R_+=0$ なので $\mathcal L_+=0$ です。通常の積分は $-2\int_0^1\sqrt u\,du=-4/3$ です。負の曲率を除くだけであり、速度項は変更しません。
 <!-- definition-example-end -->
 
-規格化初期条件とは、閉3次元多様体の初期計量で曲率ノルムが1以下、全ての単位球の体積が Euclid 単位球の半分以上であることです（原典 Definition 77.1）。曲率のノルムは同書の規約を採用します。特に初期に $R\ge-6$ です。滑らかな時間区間で [スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) と $|\operatorname{Ric}|^2\ge R^2/3$ より、空間最小値は常微分方程式 $y'=2y^2/3$ の解で下から比較できます。$y(0)=-6$ と置くと $(1/y)'=-2/3$ なので $y=-3/(2(t+1/4))$ です。手術では正曲率部分を変更し新設部も正曲率であり、負の下界を悪化させません。従って $R\ge-6$ が続きます（原典 Lemma 79.11）。
+非崩壊の初期データを一様に扱うため、初期計量の曲率と体積を同時に制約します。
+
+<a id="def-pcp21-normalized-initial"></a>
+
+<!-- formal-statement-start -->
+> **定義（規格化初期条件）**
+>
+> 閉向き付け可能3次元多様体の初期計量 $g_0$ が次の二条件を満たすことを規格化初期条件とします（原典 Definition 77.1）。
+
+$$
+|\operatorname{Rm}_{g_0}|\le1,\qquad
+\operatorname{Vol}_{g_0} B_{g_0}(x,1)\ge\tfrac12\cdot\tfrac{4\pi}{3}\quad(x\in M).
+$$
+
+> 曲率のノルムは原典の規約を採用します。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-pcp21-normalized-initial -->
+**定義の確認：** 辺長4の平坦3次元トーラス $\mathbb R^3/(4\mathbb Z)^3$ は閉かつ向き付け可能です。曲率は零、単射半径は2なので半径1の球は Euclid 単位球と等長で、体積は $4\pi/3$ です。従って両条件を満たします。
+<!-- definition-example-end -->
+特に初期に $R\ge-6$ です。滑らかな時間区間で [スカラー曲率発展式](../../RFL/RFL3/index.md#thm-rfl3-scalar-evolution) と $|\operatorname{Ric}|^2\ge R^2/3$ より、空間最小値は常微分方程式 $y'=2y^2/3$ の解で下から比較できます。$y(0)=-6$ と置くと $(1/y)'=-2/3$ なので $y=-3/(2(t+1/4))$ です。手術では正曲率部分を変更し新設部も正曲率であり、負の下界を悪化させません。従って $R\ge-6$ が続きます（原典 Lemma 79.11）。
 
 <a id="prop-pcp21-cost-difference"></a>
 
