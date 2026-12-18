@@ -175,11 +175,11 @@ chapters:
     title: "塔の定数項・交換恒等式と収束範囲"
   - id: RHP43
     path: textbook/volumes/dream_thater/代数系/RHP/RHP43
-    status: planned
+    status: completed
     title: "Fockのhook数・Hall代数とGiambelli再帰"
   - id: RHP44
     path: textbook/volumes/dream_thater/代数系/RHP/RHP44
-    status: planned
+    status: completed
     title: "深いレベルの高さ・補完基底と一様誤差"
   - id: RHP45
     path: textbook/volumes/dream_thater/代数系/RHP/RHP45

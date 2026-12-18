@@ -43,3 +43,5 @@
 40. [RHP40 内形式の跡比較と貪欲な次元充填](textbook/volumes/dream_thater/代数系/RHP/RHP40/index.md)
 41. [RHP41 積公式と捻り付き格子の行列式比](textbook/volumes/dream_thater/代数系/RHP/RHP41/index.md)
 42. [RHP42 塔の定数項・交換恒等式と収束範囲](textbook/volumes/dream_thater/代数系/RHP/RHP42/index.md)
+43. [RHP43 Fockのhook数・Hall代数とGiambelli再帰](textbook/volumes/dream_thater/代数系/RHP/RHP43/index.md)
+44. [RHP44 深いレベルの高さ・補完基底と一様誤差](textbook/volumes/dream_thater/代数系/RHP/RHP44/index.md)

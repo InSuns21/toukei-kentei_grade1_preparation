@@ -1,0 +1,36 @@
+chapter: RHP44
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP21, RHP22, RHP42, RHP43]
+forward_references: []
+concepts:
+  - id: rh-proof-study.uniform-height-witness
+    name: "族の一様高さの証人"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.uniform-height-product
+    name: "共通乗数の積による高さ会計"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.integral-gram-compression
+    name: "Gram逆行列による整数座標の回復"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.uniform-chain-height
+    name: "鎖の一様高さへの移行"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.projected-complement-generators
+    name: "有限群射影による補完生成元"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.complement-rank-budget
+    name: "補完階数に比例する高さ誤差"
+    kind: proposition
+    introduction: formal
+    requires: []

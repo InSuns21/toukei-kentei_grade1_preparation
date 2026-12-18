@@ -1,0 +1,46 @@
+chapter: RHP43
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP14, RHP20, RHP41]
+forward_references: []
+concepts:
+  - id: rh-proof-study.finite-group-class-function
+    name: "類関数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.hook-product-frobenius-coordinates
+    name: "分割のhook積とFrobenius座標"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.hook-beta-numbers
+    name: "hook積のbeta数表示"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.fock-hook-identity
+    name: "Fockのhook恒等式"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.hook-giambelli-determinant
+    name: "hook積のGiambelli表示"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.finite-hall-tate-specialization
+    name: "有限Hall積のTate規格化"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.ring-giambelli-identity
+    name: "環上のGiambelli恒等式"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.finite-q-hook-determinant
+    name: "有限素点のq-hook行列式"
+    kind: proposition
+    introduction: formal
+    requires: []
