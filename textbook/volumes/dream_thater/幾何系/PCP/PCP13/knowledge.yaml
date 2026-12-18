@@ -1,0 +1,31 @@
+chapter: PCP13
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP9, PCP11, PCP12, RCG4]
+forward_references: []
+concepts:
+  - id: perelman.asymptotic-shrinker
+    name: "漸近縮小解"
+    kind: definition
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, perelman.reduced-distance, ricci-flow.gradient-ricci-soliton]
+  - id: perelman.asymptotic-volume-ratio
+    name: "漸近体積比"
+    kind: definition
+    introduction: formal
+    requires: [geometry.bishop-gromov-volume-comparison]
+  - id: perelman.asymptotic-shrinker-existence
+    name: "漸近縮小解の存在"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.asymptotic-shrinker, perelman.reduced-volume, perelman.reduced-volume-rigidity, perelman.w-auxiliary-evolution]
+  - id: perelman.asymptotic-volume-ratio-invariance
+    name: "漸近体積比の不変性"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.asymptotic-volume-ratio, geometry.metric-scaling-volume-ratio]
+  - id: perelman.kappa-asymptotic-volume-ratio-zero
+    name: "非コンパクトκ解の漸近体積比零"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.asymptotic-volume-ratio-invariance, perelman.three-dimensional-kappa-solution, ricci-flow.ancient-harnack]
