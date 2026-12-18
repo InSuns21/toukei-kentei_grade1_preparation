@@ -14,6 +14,11 @@ concepts:
     kind: definition
     introduction: formal
     requires: [perelman.surgery-admissible-curve, perelman.l-length]
+  - id: perelman.normalized-initial-condition
+    name: "規格化初期条件"
+    kind: definition
+    introduction: formal
+    requires: []
   - id: perelman.negative-cost-correction
     name: "負曲率の費用補正"
     kind: proposition
