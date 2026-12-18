@@ -12,7 +12,7 @@
 
 各固定時刻で $\operatorname{Ric}+\nabla^2 f=\lambda g$、$\lambda>0$ を満たすものは [縮小型の勾配 Ricci soliton](../../RFL/RFL15/index.md#def-rfl15-gradient-soliton) です。$\nabla^2 f$ はその時刻の計量による空間 Hessian です。
 
-ここでは規格化後の後退時間 $s=\tau/\tau_i$ に対して $\lambda=1/(2s)$ となる極限を扱います。基点付き滑らかな収束とは、極限の基点を含む各コンパクト領域からの時間に依存しない比較埋込みを通じて、計量とその空間・時間微分が収束することです。
+ここでは規格化後の後退時間 $s=\tau/\tau_i$ に対して $\lambda=1/(2s)$ となる極限を扱います。[基点付き滑らかな時空間収束](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) では、極限の基点を含む各コンパクト領域からの時間に依存しない比較埋込みを通じて、計量とその空間・時間微分が収束することです。
 
 <a id="def-pcp13-asymptotic-shrinker"></a>
 
