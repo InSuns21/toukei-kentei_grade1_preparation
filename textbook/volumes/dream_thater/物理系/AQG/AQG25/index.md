@@ -8,6 +8,8 @@
 
 [BHI19のJT重力のdilaton場](../../BHI/BHI19/index.md#def-bhi19-dilaton)は二次元時空上の実スカラー場です。BHI19のdilatonを $D$ と書き、本講では結合定数を吸収した $\Phi=D/(8\pi G_2)$ を用います。$G_2>0$、曲率半径 $L>0$、計量符号 $(-,+)$ とします。実数値の質量なしスカラー $\varphi$ はdilatonと直接結合しない物質です。
 
+添字 $a,b,c,d$ は二つの時空座標を走り、上下に反復する添字は和を取ります。体積要素 $\sqrt{-g}$ の中の $g$ は $\det(g_{ab})$ の略記で、$g^{ab}$ は計量行列の逆行列の成分、$R$ はスカラー曲率です。$\partial_a$ は他の座標を固定した偏微分、$\nabla_a$ は計量の共変微分、$\Box_g=g^{ab}\nabla_a\nabla_b$ とします。
+
 境界値を固定した内部変分に用いる作用は
 
 $$
@@ -17,7 +19,7 @@ I_{\mathrm{bulk}}=\int \sqrt{-g}\left[
 \right]d^2x.
 $$
 
-[BHI19の一定負曲率の方程式](../../BHI/BHI19/index.md#prop-bhi19-curvature-eom)と[物質を含むJT計量方程式](../../BHI/BHI19/index.md#prop-bhi19-metric-eom)にこの規格化を代入します。物質の応力テンソルは
+[BHI19の一定負曲率の方程式](../../BHI/BHI19/index.md#prop-bhi19-curvature-eom)と[物質を含むJT計量方程式](../../BHI/BHI19/index.md#prop-bhi19-metric-eom)にこの規格化を代入します。[BHI19の物質応力テンソルの定義](../../BHI/BHI19/index.md#def-bhi19-stress-source)をこの物質作用に適用すると、物質の応力テンソルは
 
 $$
 T_{ab}=\partial_a\varphi\partial_b\varphi
@@ -75,13 +77,26 @@ $$
 =\tan\sigma.
 $$
 
-例えば $\Gamma^\sigma_{\tau\tau}=-\tfrac12g^{\sigma\sigma}\partial_\sigma g_{\tau\tau}=\tan\sigma$ です。右向き光線では $\dot\tau=\dot\sigma$ なので、$\sigma$ の測地線方程式は $\ddot\sigma+2\tan\sigma\,\dot\sigma^2=0$ です。点は仮のアフィンパラメータ $a$ による微分を表します。従って
+例えば $\Gamma^\sigma_{\tau\tau}=-\tfrac12g^{\sigma\sigma}\partial_\sigma g_{\tau\tau}=\tan\sigma$ です。点は仮のアフィンパラメータ $a$ による微分を表します。右向き光線では $\dot\tau=\dot\sigma$ なので、$\sigma$ の測地線方程式は
+
+$$
+\ddot\sigma+2\tan\sigma\,\dot\sigma^2=0
+$$
+
+です。ここで $a$ はパラメータ名で、時空添字ではありません。測地線方程式の座標表示はLorentz計量でも同じ接続の定義から成立します。積の微分により
+
+$$
+\frac{d}{da}(\sec^2\sigma\,\dot\sigma)
+=\sec^2\sigma(\ddot\sigma+2\tan\sigma\,\dot\sigma^2).
+$$
+
+従って
 
 $$
 \frac{d}{da}(\sec^2\sigma\,\dot\sigma)=0.
 $$
 
-頂点で $d\lambda/da=1$ とすると $\dot\sigma(0)=1/L$ ですから $da/d\sigma=L\sec^2\sigma$、$a=L\tan\sigma$ です。距離の積分から
+頂点 $\sigma=0$ で $a=0$、$d\lambda/da=1$ とします。連鎖律 $d\lambda/da=L\sec\sigma\,\dot\sigma$ から $\dot\sigma(0)=1/L$ です。従って保存量は $1/L$、すなわち $\dot\sigma=\cos^2\sigma/L>0$ です。光線の内部では逆関数の微分が使えるので $da/d\sigma=L\sec^2\sigma$ となり、積分して $a=L\tan\sigma$ を得ます。距離の積分から
 
 $$
 \lambda=L\log(\sec\sigma+\tan\sigma),
@@ -112,7 +127,19 @@ $$
 
 ## 3. 光線上の物質源
 
-幅を変えなくてもdilatonを変えられるか調べます。光線上の接ベクトル $k^a=dx^a/du$ は $g_{ab}k^ak^b=0$ と $\nabla_k k=0$ を満たします。したがって Hessian の縮約は $k^ak^b\nabla_a\nabla_b\Phi=d^2\Phi/du^2$ です。
+幅を変えなくてもdilatonを変えられるか調べます。光線上の接ベクトル $k^a=dx^a/du$ は $g_{ab}k^ak^b=0$ と $\nabla_k k=0$ を満たします。Hessian はスカラー場の二階共変微分です。光線に制限した場にはプライムを用い、$\Phi'(u)=d(\Phi(x(u)))/du=k^a\partial_a\Phi$ とします。座標に沿ってもう一度微分すると
+
+$$
+\Phi''=\frac{dk^b}{du}\partial_b\Phi+k^ak^b\partial_a\partial_b\Phi.
+$$
+
+Hessian の座標表示 $\nabla_a\nabla_b\Phi=\partial_a\partial_b\Phi-\Gamma^c_{ab}\partial_c\Phi$ と接ベクトルの共変微分 $(\nabla_k k)^c=dk^c/du+\Gamma^c_{ab}k^ak^b$ を代入し直すと、接続係数の項が相殺します。よって
+
+$$
+\Phi''(u)=k^ak^b\nabla_a\nabla_b\Phi+(\nabla_k k)^b\partial_b\Phi.
+$$
+
+アフィン条件により第二項が零になるので、Hessian の縮約は $\Phi''(u)$ です。$\varphi'$ にも同じ規約を用います。
 
 <a id="prop-aqg25-dilaton-flux"></a>
 
@@ -141,7 +168,32 @@ $$
 
 例えば $\varphi(u)=qu$ なら $\Phi(U)=A+BU-q^2U^2/2$ です。$A=5,B=0,q=1,U=2$ では $\Phi(U)=3$、無流束では5です。これは光線上の制約計算です。完全な二次元解を指定するには他の成分と切断面のデータも整合させます。
 
-物質場の内部方程式はこの座標で $\Box_g\varphi=L^{-2}\cos^2\sigma(-\partial_\tau^2+\partial_\sigma^2)\varphi=0$ です。$x^\pm=\tau\pm\sigma$ と置くと $\partial_+\partial_-\varphi=0$ ですから、座標長方形では $\varphi=f(x^+)+h(x^-)$ と書けます。実際、$\partial_-\partial_+\varphi=0$ から $\partial_+\varphi$ は $x^+$ だけの関数となり、積分の定数が $x^-$ の関数になります。右光線では $x^-$ が一定なので、指定された滑らかな光線プロファイルを局所的に物質方程式へ延長できます。
+物質場の内部方程式は、$\sqrt{-g}=L^2\sec^2\sigma$ と逆計量を発散表示 $\Box_g\varphi=(\sqrt{-g})^{-1}\partial_a(\sqrt{-g}g^{ab}\partial_b\varphi)$ に代入すると
+
+$$
+\Box_g\varphi=L^{-2}\cos^2\sigma(-\partial_\tau^2+\partial_\sigma^2)\varphi=0
+$$
+
+となります。
+
+$x^\pm=\tau\pm\sigma$ と置き、$\partial_\pm$ を反対側の光的座標を固定した偏微分とします。逆変換と連鎖律による微分演算子の対応は
+
+$$
+\tau=(x^++x^-)/2,\qquad \sigma=(x^+-x^-)/2,
+$$
+
+$$
+\partial_\tau=\partial_++\partial_-,\qquad
+\partial_\sigma=\partial_+-\partial_-.
+$$
+
+滑らかな場では混合偏微分が交換するため、これらを二乗して差を取ると
+
+$$
+-\partial_\tau^2+\partial_\sigma^2=-4\partial_+\partial_-
+$$
+
+です。従って $\partial_+\partial_-\varphi=0$ ですから、座標長方形では $\varphi=f(x^+)+h(x^-)$ と書けます。実際、$\partial_-\partial_+\varphi=0$ から $\partial_+\varphi$ は $x^+$ だけの関数となり、積分の定数が $x^-$ の関数になります。右光線では $x^-$ が一定なので、指定された滑らかな光線プロファイルを局所的に物質方程式へ延長できます。
 
 ## 4. 角の値を固定しても残るdilaton
 
@@ -167,7 +219,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-接続係数を使うと方程式の三成分は
+添字 $\tau,\sigma$ を付けた $H_\tau,H_{\tau\sigma}$ はそれぞれ $\partial_\tau H,\partial_\tau\partial_\sigma H$ を表します。Hessian の座標成分は $\nabla_a\nabla_b H=\partial_a\partial_b H-\Gamma^c_{ab}\partial_cH$ です。対称性により独立な三成分を取れば十分です。[時計と幅の対応](#prop-aqg25-clock-width)で求めた接続係数を使うと方程式の三成分は
 
 $$
 H_{\tau\tau}-\tan\sigma H_\sigma=-\sec^2\sigma H,
@@ -178,7 +230,7 @@ H_{\tau\sigma}-\tan\sigma H_\tau=0,
 \qquad H_{\sigma\sigma}-\tan\sigma H_\sigma=\sec^2\sigma H.
 $$
 
-$H=b(\tau)\sec\sigma$ と置くと混合成分は $b'\sec\sigma\tan\sigma-\tan\sigma b'\sec\sigma=0$。空間成分の左辺は $b\sec\sigma(\tan^2\sigma+\sec^2\sigma)-b\sec\sigma\tan^2\sigma=b\sec^3\sigma$ です。時間成分は $b''\sec\sigma-b\sec\sigma\tan^2\sigma$ なので $b''=-b$ のとき右辺と一致します。従って $b=\cos\tau,\sin\tau$ の二解が得られます。
+時間だけの関数 $b(\tau)$ を取り、$H=b(\tau)\sec\sigma$ と置きます。この段落のプライムは $\tau$ に関する常微分です。混合成分は $b'\sec\sigma\tan\sigma-\tan\sigma b'\sec\sigma=0$。空間成分の左辺は $b\sec\sigma(\tan^2\sigma+\sec^2\sigma)-b\sec\sigma\tan^2\sigma=b\sec^3\sigma$ です。時間成分は $b''\sec\sigma-b\sec\sigma\tan^2\sigma$ なので $b''=-b$ のとき右辺と一致します。従って $b=\cos\tau,\sin\tau$ の二解が得られます。
 
 第三の解 $H=\tan\sigma$ では混合成分は零、時間成分は $-\tan\sigma\sec^2\sigma$、空間成分は $2\sec^2\sigma\tan\sigma-\tan\sigma\sec^2\sigma=\sec^2\sigma\tan\sigma$ です。
 
@@ -200,7 +252,7 @@ $$
 
 値を固定した角でのブースト電荷に加え、動く切断面に対する変分を考えます。[AQG20の面積密度とブーストの角形式](../AQG20/index.md#prop-aqg20-area-boost-form)の二次元版では、角は点であり、dilatonがブーストの係数になります。
 
-一次形式では $e^0=L\sec\sigma\,d\tau$、$e^1=L\sec\sigma\,d\sigma$、$\omega=\omega^{01}=\tan\sigma\,d\tau$ です。捩率を $T^0=de^0+\omega\wedge e^1$、$T^1=de^1+\omega\wedge e^0$ とすれば両方とも零です。曲率は $d\omega=-\sec^2\sigma\,d\tau\wedge d\sigma=-e^0\wedge e^1/L^2$。一次作用の内部2形式は
+[AQG5の捩率2形式](../AQG5/index.md#def-aqg5-torsion-form)と同じ構成を内部計量 $\operatorname{diag}(-1,1)$ の二脚で行います。二脚は $g=-(e^0)^2+(e^1)^2$ を再現する余枠で、$\omega$ はその計量を保存する接続の独立なブースト成分です。一次形式では $e^0=L\sec\sigma\,d\tau$、$e^1=L\sec\sigma\,d\sigma$、$\omega=\omega^{01}=\tan\sigma\,d\tau$ です。捩率を $T^0=de^0+\omega\wedge e^1$、$T^1=de^1+\omega\wedge e^0$ とすれば、$de^0=-L\sec\sigma\tan\sigma\,d\tau\wedge d\sigma$ は $\omega\wedge e^1$ と相殺し、$de^1=0=\omega\wedge e^0$ なので両方とも零です。曲率は $d\omega=-\sec^2\sigma\,d\tau\wedge d\sigma=-e^0\wedge e^1/L^2$。一次作用の内部2形式は
 
 $$
 Y_\mu T^\mu+\Phi(d\omega+e^0\wedge e^1/L^2)
@@ -264,7 +316,14 @@ $$
 従って $\Delta\theta=-c\,d(\cos\tau\sec\sigma\,\delta\sigma)$ です。曲線を左から右に積分すると、両角で $\tau=0$、変位は $\delta\sigma_R=\delta s$、$\delta\sigma_L=-\delta s$ なので $\Delta\Theta=-2c\sec s\,\delta s$。一方 $w=2L\int_0^s\sec z\,dz$ より $\delta w=2L\sec s\,\delta s$ です。さらに[時計と幅の対応](#prop-aqg25-clock-width)により $\delta U=U'(w)\delta w$、$U'(w)>0$ なので結論を得ます。
 <!-- proof-end -->
 
-この計算は共役運動量の差を特定しています。絶対値はポテンシャルに加える完全変分の選択に依存し得ますが、$\delta\Theta$ の共役方向は失われません。例えば $c=0$ から $c=LU'(w)$ だけ変えると運動量の差は $-1$ です。両角のdilatonと物質を固定しても時計の位相空間が一点にはなりません。dilatonの正値制約や追加境界条件を別途課す模型では、任意の $c$ が許されるかを再確認する必要があります。
+この計算は共役運動量の差を特定しています。$c$ を独立な解のパラメータとして動かすと、解空間の外微分 $\delta$ により
+
+$$
+\delta(\Delta\Theta)=-\frac1L\delta c\wedge\delta w
+=-\frac1{LU'(w)}\delta c\wedge\delta U.
+$$
+
+ここでは $L,\epsilon$ は固定です。係数が零でないため時計とこのモードの二方向は非退化な共役対をなします。絶対値はポテンシャルに加える完全変分の選択に依存し得ますが、$\delta\Theta$ の共役方向は失われません。例えば $c=0$ から $c=LU'(w)$ だけ変えると運動量の差は $-1$ です。両角のdilatonと物質を固定しても時計の位相空間が一点にはなりません。dilatonの正値制約や追加境界条件を別途課す模型では、任意の $c$ が許されるかを再確認する必要があります。
 
 ## 6. 演習
 
@@ -340,7 +399,7 @@ $$
 <a id="ex-aqg25-c01"></a>
 ### 演習 AQG25-C1：同じ時計・同じ物質・異なる運動量
 - Level: C
-- 問題: $s>0$ のダイヤモンドで物質と計量を固定した滑らかなJT解が一つ存在するとする。両角のdilatonを保存しつつ時計運動量を任意の実数 $r$ だけ変える解を構成せよ。なぜ単に曲率の式からはこの結論が出ないか説明せよ。
+- 問題: $0<s<\pi/2$ のダイヤモンドで物質と計量を固定した滑らかなJT解が一つ存在するとする。追加のdilaton正値条件は課さず、実数値の場を許す。両角のdilatonを保存しつつ時計運動量を任意の実数 $r$ だけ変える解を構成せよ。なぜ単に曲率の式からはこの結論が出ないか説明せよ。
 
 <!-- solution-start -->
 **詳細解答。** 同じ物質を固定すると差のHessian方程式は同次になります。[両角固定の同次モード](#prop-aqg25-fixed-corner-mode)より $H=c\sin\tau\sec\sigma$ は両角で零で、全成分の同次方程式を満たします。元の $\Phi$ に加えれば線形な計量方程式を満たし、物質の波動方程式も曲率方程式も変更されません。幅は計量の距離から求めるので同じです。[時計運動量の変化](#prop-aqg25-clock-momentum-shift)は $\Delta p_U=-c/(LU'(w))$。$U'(w)>0$ より $c=-rLU'(w)$ とすれば $\Delta p_U=r$ です。曲率方程式は計量の条件であって、dilatonのHessian方程式と境界ポテンシャルの情報を持ちません。後二者を用いなければ共役運動量の自由度は分かりません。
