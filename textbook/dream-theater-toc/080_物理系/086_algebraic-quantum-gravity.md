@@ -29,3 +29,5 @@
 26. [AQG26 JT量子化・貼り合わせの反例](textbook/volumes/dream_thater/物理系/AQG/AQG26/index.md)
 27. [AQG27 観測量代数と源変形](textbook/volumes/dream_thater/物理系/AQG/AQG27/index.md)
 28. [AQG28 正準交換関係・smearing・定義域](textbook/volumes/dream_thater/物理系/AQG/AQG28/index.md)
+29. [AQG29 Gaussian状態と無限自由度](textbook/volumes/dream_thater/物理系/AQG/AQG29/index.md)
+30. [AQG30 物理内積・零ノルム商・完備化](textbook/volumes/dream_thater/物理系/AQG/AQG30/index.md)

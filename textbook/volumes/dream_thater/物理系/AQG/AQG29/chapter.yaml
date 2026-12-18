@@ -1,0 +1,23 @@
+id: AQG29
+title: "Gaussian状態と無限自由度"
+volume: foundations
+status: supplementary
+prerequisites: [AQG28, QFT4, AQFT7, AQFT10, OA5, MQ3]
+official_scope: []
+learning_objectives:
+  - Gaussian波動関数の平均・分散・順序付き二次モーメントを導出する
+  - Weyl期待値と共分散の正値性を確認する
+  - 有限モード状態の整合性と無限支持への拡張条件を区別する
+  - 励起の内積とFock空間の完備化・変位表現の非同値性を説明する
+definitions: []
+theorems:
+  - { id: AQG29-PROP-01, name: 一正準対のGaussian波動関数のモーメント }
+  - { id: AQG29-PROP-02, name: Gaussian波動関数のWeyl期待値 }
+  - { id: AQG29-PROP-03, name: 有限モードGaussian状態の整合と正値性 }
+  - { id: AQG29-PROP-04, name: 固定面積Gaussian励起の内積 }
+canonical_examples: [Gaussian波動関数, 幅付き共分散, 有限積状態, 占有数ベクトル, 無限変位]
+problem_patterns: [AQG29-A01, AQG29-A02, AQG29-A03, AQG29-A04, AQG29-B01, AQG29-B02, AQG29-B03, AQG29-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
