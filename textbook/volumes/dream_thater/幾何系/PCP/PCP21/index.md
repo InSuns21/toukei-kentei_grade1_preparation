@@ -135,7 +135,7 @@ $\theta>1-e^{-H/c}$ と選べば右辺は $H$ を超えます。
 
 早く離れる場合は、固定した $\theta<1$ までの標準解の全曲率上界から、Ricciフロー方程式を固定接ベクトルに積分して、初期計量に対する比較計量の下界 $m g_{\rm std}(0)$ を得ます。$m>0$ は $\theta$ に依存しますが $A$ に依存しません。例えば標準解の $|\operatorname{Ric}|\le C_\theta$ と計量近似の係数 $1/2$ を取れば $m=e^{-2C_\theta\theta}/2$ です。
 
-固定した初期球の半径 $A/2$ から境界 $A$ への移動には、初期距離で少なくとも $A/2$ の長さが必要です。比較写像を使っても境界と始点の距離に余裕を取れば少なくとも $A/5$ です。Cauchy–Schwarzの不等式により
+固定した初期球の半径 $A/2$ から境界 $A$ への移動には、初期距離で少なくとも $A/2$ の長さが必要です。比較写像を使っても境界と始点の距離に余裕を取れば少なくとも $A/5$ です。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)により
 
 $$
 \int_0^{u_\gamma}|\widehat\gamma'|^2\,du
@@ -400,7 +400,7 @@ $\int_0^\theta 2/(1-u)\,du=-2\log(1-\theta)=8$ です。正の下界であるた
 終点までの残り時間が $\Delta=1/100$ の区間で空間長が1以上なら、重み付き速度二乗積分の下界を求めてください。
 
 <!-- solution-start -->
-Cauchy–Schwarz により、長さの二乗は $\int\sqrt{t_0-s}|\dot\gamma|^2 ds$ と $\int(t_0-s)^{-1/2}ds=2\sqrt\Delta=1/5$ の積以下です。従って前者は $1/(1/5)=5$ 以上です。
+[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) により、長さの二乗は $\int\sqrt{t_0-s}|\dot\gamma|^2 ds$ と $\int(t_0-s)^{-1/2}ds=2\sqrt\Delta=1/5$ の積以下です。従って前者は $1/(1/5)=5$ 以上です。
 <!-- solution-end -->
 
 <a id="ex-pcp21-b02"></a>
