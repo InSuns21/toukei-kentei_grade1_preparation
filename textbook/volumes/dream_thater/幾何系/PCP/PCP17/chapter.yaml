@@ -2,7 +2,7 @@ id: PCP17
 title: "標準解・capモデルの構成と存続"
 volume: foundations
 status: supplementary
-prerequisites: [PCP13, PCP14, RFL6]
+prerequisites: [PCP13, PCP14, PCP16, RFL6, RFL12, RFL14, GEO13]
 official_scope: []
 learning_objectives:
   - 回転対称計量の断面曲率を導出する
