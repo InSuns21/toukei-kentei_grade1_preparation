@@ -1,0 +1,18 @@
+chapter: ATG2
+scope: dream-theater
+coverage: complete
+prerequisites: [ATG1, MMX9]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.planar-shared-cost
+    name: 平面共有費用
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（平面共有費用）"]
+    requires: [matrix-exponent.shared-label-tensor, matrix-exponent.gaussian-mean-width]
+  - id: arithmetic-tensor.exact-planar-comparison
+    name: 平面共有費用の厳密比較
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平面共有費用の厳密比較）"]
+    requires: [arithmetic-tensor.planar-shared-cost, matrix-exponent.flat-law, matrix-exponent.price-rules, tensor.restriction]

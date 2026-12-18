@@ -1,8 +1,8 @@
 # DREAM THEATER 算術テンソル幾何 I–XI 計画
 
 構成確定日: 2026-12-15 JST
-状態: 設計確定・未着手
-系列予約ID: ATG（着手時に章ID衝突再確認）
+状態: 実装進行中（ATG1–2、次はATG3）
+系列ID: ATG（[系列manifest](../dream-theater-series/ATG.yaml)）
 講数: **全76講（ATG1–ATG76）**
 
 ## 1. 中心問い・到達点
@@ -168,13 +168,21 @@
 - [Euclidean geometry in the asymptotic spectrum of tensors, 11月24日版](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026)（既存MMX9–10）
 - ATG = [Arithmetic tensor geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026)：I–IV部、付録。原文の本文日付12月9日。
 - AC = [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026)：A–H。
-- [family 382の形式化範囲](https://github.com/openai/math/blob/main/lean/docs/382.md) と [研究履歴](https://github.com/openai/math/blob/main/history.md)。後続の[SCH計画](DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md)に周期応用を委ねる。
+- [family 382の形式化範囲](https://github.com/openai/math/blob/main/lean/docs/382.md) と [研究履歴](https://github.com/openai/math/blob/main/history.md)。後続の[SCH計画](../plans/DREAM_THEATER_SCHANUEL_PERIODS_TRANSCENDENCE_PLAN.md)に周期応用を委ねる。
 
 ## 5. 完成・検証条件
 
-- [ ] 初回実装時にplans_progressへ移動し、ATG1–76をmanifestに登録。未実装章の目次先行登録なし。
+- [x] 初回実装時にplans_progressへ移動し、ATG1–76をmanifestに登録。未実装章の目次先行登録なし。
 - [ ] 原論文・Leanの版をcommit SHAで固定し、各節の主要定理・補題・使用箇所・仮定・証明責務を章別に台帳化。二誤差の絶対/相対精度、分母、複製数、項数、極限の順序を全て追う。未解決の証明責務は明示し、後続の無条件定理にしない。
 - [ ] 具体例（2点/3点共有、dyadic行列のminor、二次体の跡、格子、楕円曲線の二直線）を手で検算。小規模数値実験は証明の代替にしない。
 - [ ] 各講で導入順・直接例・核心証明・既習定理の実使用箇所リンク、原則A4/B3/C1以上と全詳細解答。区分Cの全件再計算と別観点再読を記録。
 - [ ] comparatorの主張・公理依存・kernel検証・自然言語証明・第三者審査を区別。形式化範囲を超えて合格としない。自身では再ビルド未実施。
 - [ ] chapter/knowledge/DAG・索引・KaTeX・CI・公開導線・ATG/SCHの依存照合を完了し、初めてplan_doneへ移す。76講は現行確定数で、証明責務の追加が必要なら理由付き計画改訂で増補する。
+
+
+## 6. 章別責務台帳
+
+- 固定資料: [ATG §1.1–1.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)（2026-12-09本文、commit d8a83e95f2784780115951f4e26343f0de305676）。
+- ATG1: 共有添字の積、地点別基底、中央の一致選択と切断階数を再計算。TSP4–6・15、MMX8の定義を使用。
+- ATG2: 半周長、Gaussian平均幅の平面計算、既存MMX9の平坦空間公式と価格の演算則から厳密制限の必要条件を導出。原稿Theorem 1.1の存在部分を参照し、二誤差部分はATG7以降の責務とする。
+- ATG3以降および原稿全体・Lean comparatorの固定版再構築は未完了。
