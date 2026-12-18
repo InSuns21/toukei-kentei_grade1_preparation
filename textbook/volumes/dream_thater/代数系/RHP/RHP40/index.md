@@ -73,7 +73,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$T=1$ を使うと $n=\dim M=\dim N$。$n=0$ なら[特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)と行列式はともに1です。$n>0$ とし、一方の固有値を代数的重複度込みで $\lambda_i$ とします。[Schur の三角化](../../../基礎科目/LA/LA5/index.md#thm-la5-schur) により、複素行列 $T_M$ はユニタリ相似変換で対角成分 $\lambda_i$ を持つ上三角行列になります。その $j$ 乗の対角成分は $\lambda_i^j$ なので
+$T=1$ を使うと $n=\dim M=\dim N$。$n=0$ なら[特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial)と行列式はともに1です。
+
+$n>0$ とし、一方の固有値を代数的重複度込みで $\lambda_i$ とします。[Schur の三角化](../../../基礎科目/LA/LA5/index.md#thm-la5-schur) により、複素行列 $T_M$ はユニタリ相似変換で対角成分 $\lambda_i$ を持つ上三角行列になります。
+
+その $j$ 乗の対角成分は $\lambda_i^j$ なので
 
 $$
 p_j=\operatorname{tr}((T_M)^j)=\sum_{i=1}^n\lambda_i^j.
@@ -180,7 +184,23 @@ $L$ の固有値ごとに跡を取り出し、各部分空間上の $P$ の行�
 <!-- proof-start -->
 ### 証明
 
-両空間の $L$ の非零固有値の和集合を $\alpha_1,\ldots,\alpha_n$ とします。[一般化固有空間](../../../基礎科目/LA/LA4/index.md#def-la4-generalized-eigenspace) $B_\alpha=\ker(L-\alpha I)^m$（$m$ は空間の次元以上）を考えます。[一般化固有空間の直和分解](../../../基礎科目/LA/LA4/index.md#thm-la4-generalized-decomposition) により全空間をこれらの直和として扱えます。$B_\alpha$ 上で $L=\alpha I+N$ と書けば $N^m=0$ で、$P$ は $L$ と可換なので $N$ とも可換します。$i\ge1$ では $N^iP^j$ は冪零です（十分大きい冪を取ると $N$ の冪が0）。その跡は0なので二項展開から
+両空間の $L$ の非零固有値の和集合を $\alpha_1,\ldots,\alpha_n$ とします。[一般化固有空間](../../../基礎科目/LA/LA4/index.md#def-la4-generalized-eigenspace)
+
+$$
+B_\alpha=\ker(L-\alpha I)^m
+$$
+
+（$m$ は空間の次元以上）を考えます。[一般化固有空間の直和分解](../../../基礎科目/LA/LA4/index.md#thm-la4-generalized-decomposition) により全空間をこれらの直和として扱えます。
+
+$B_\alpha$ 上で $L=\alpha I+N$ と書けば $N^m=0$ です。$P$ は $L$ と可換なので $N$ とも可換します。
+
+$i\ge1$ では
+
+$$
+(N^iP^j)^m=N^{im}P^{jm}=0
+$$
+
+となるので $N^iP^j$ は冪零です。その跡は0なので二項展開から
 
 $$
 \operatorname{tr}(L^aP^j|_{B_\alpha})
@@ -195,7 +215,18 @@ $$
 
 を満たします。係数行列は各列から $\alpha_i$ を括ると Vandermonde 行列となり、その行列式は $\prod_{i<j}(\alpha_j-\alpha_i)\prod_i\alpha_i\ne0$ です。従って各 $v_i=0$。存在しない固有空間は零空間とします。
 
-$PP^*$ は全空間で正定値なので $P$ は可逆です。$P,P^*,E_0$ は $L$ と可換なので $(L-\alpha I)^m B= B(L-\alpha I)^m$（$B=P,P^*,E_0$）から $B_\alpha$ を保ちます。このため、制限された $P^*$ は制限された $P$ の随伴であり、制限上でも同じ正定値恒等式が成り立ちます。従って非零固有値しか持ちません。二つの制限の固有値の和集合について同じ Vandermonde の議論を $j$ に適用すれば、全非零固有値の代数的重複度が一致します。従って両 $B_\alpha$ の次元 $n_\alpha$ と $P$ の行列式が一致します。
+$PP^*$ は全空間で正定値なので $P$ は可逆です。$P,P^*,E_0$ は $L$ と可換なので
+
+$$
+(L-\alpha I)^m B=B(L-\alpha I)^m
+\qquad(B=P,P^*,E_0)
+$$
+
+が成り立ちます。従ってこれらの作用素は $B_\alpha$ を保ちます。
+
+このため、制限された $P^*$ は制限された $P$ の随伴であり、制限上でも同じ正定値恒等式が成り立ちます。従って制限された $P$ は非零固有値しか持ちません。
+
+二つの制限の固有値の和集合について同じ Vandermonde の議論を $j$ に適用すれば、全非零固有値の代数的重複度が一致します。従って両 $B_\alpha$ の次元 $n_\alpha$ と $P$ の行列式が一致します。
 
 $E_0|_{B_\alpha}$ の階数を $m_\alpha$ とすると、恒等式の行列式を取って
 
@@ -396,7 +427,21 @@ $$
 <!-- proof-start -->
 ### 証明
 
-まず $S$ ではなく全 $X$ を使います。$F$ の余次元を $c=d_T-\dim F$、$\alpha=\dim F/d_T$ と置きます。$Q\rho(g)A:X\to Y_T$ を $Y_T/F$ へ合成した写像の核は $(Q\rho(g)A)^{-1}(F)$ です。合成写像を $B:X\to Y_T/F$ と書きます。[線形写像の第一同型定理](../../../基礎科目/LA/LA2/index.md#thm-la2-first-isomorphism) による $X/\ker B\cong\operatorname{Im}B$ と [商空間の次元公式](../../../基礎科目/LA/LA2/index.md#thm-la2-quotient-dimension) を使うと、新たに増える次元は
+まず $S$ ではなく全 $X$ を使います。$F$ の余次元を $c=d_T-\dim F$、$\alpha=\dim F/d_T$ と置きます。
+
+$Q\rho(g)A:X\to Y_T$ に商写像を合成した写像を $B:X\to Y_T/F$ と書きます。その核は
+
+$$
+\ker B=(Q\rho(g)A)^{-1}(F)
+$$
+
+です。[線形写像の第一同型定理](../../../基礎科目/LA/LA2/index.md#thm-la2-first-isomorphism) により
+
+$$
+X/\ker B\cong\operatorname{Im}B
+$$
+
+です。[商空間の次元公式](../../../基礎科目/LA/LA2/index.md#thm-la2-quotient-dimension) を使うと、新たに増える次元は
 
 $$
 \begin{aligned}
