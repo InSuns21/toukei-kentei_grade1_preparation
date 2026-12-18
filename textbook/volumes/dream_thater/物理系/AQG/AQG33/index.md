@@ -47,7 +47,15 @@ $$
 
 任意のBorel集合 $I$ の射影は指示関数 $1_I$ に対応するので $b_\tau1_I=1_I b_\tau$ です。
 
-$\mu_\psi(I)=\langle\psi,E_A(I)\psi\rangle$ と置きます。全測度は $\mu_\psi(\mathbb R)=\|\psi\|^2$ です。以下、集合としての $I$ と恒等作用素としての $I$ は文脈で区別し、$a$ は積分変数、$\psi$ は固定ベクトルです。[Borel関数計算](../../../解析系/QM/QM6/index.md#def-qm6-borel-functional-calculus)のノルム公式から
+$\mu_\psi(I)=\langle\psi,E_A(I)\psi\rangle$ と置きます。全測度は $\mu_\psi(\mathbb R)=\|\psi\|^2$ です。以下、集合としての $I$ と恒等作用素としての $I$ は文脈で区別し、$a$ は積分変数、$\psi$ は固定ベクトルです。[有界 Borel 関数の射影値積分](../../../解析系/QM/QM3/index.md#def-qm3-spectral-integral)の構成では、互いに素な集合に対応する射影の像は直交します。単関数 $s=\sum_j c_j1_{I_j}$ については
+
+$$
+\left\|\sum_j c_j E_A(I_j)\psi\right\|^2
+=\sum_j |c_j|^2\mu_\psi(I_j)
+=\int |s(a)|^2\,d\mu_\psi(a).
+$$
+
+有界関数 $b_\tau-1$ を単関数で一様近似すると、作用素ノルム収束と有限測度上の積分の収束から、この等式は $b_\tau-1$ にも成り立ちます。従って
 
 $$
 \|(B_\sigma(\tau)-I)\psi\|^2
@@ -62,10 +70,10 @@ $$
 g_\tau(a)=\frac{e^{-i\tau ca}-1}{\tau}+ica
 $$
 
-です。$\tau$ を零に近づけ、$a$ と $\psi$ は固定します。指数関数の微分から各 $a$ で $g_\tau(a)\to0$ であり、上の不等式と三角不等式から
+です。$\tau$ を零に近づけ、$a$ と $\psi$ は固定します。指数関数の微分から各 $a$ で $g_\tau(a)\to0$ です。$|u+v|\le |u|+|v|$ を差商の二項に適用し、上で導いた $|e^{ix}-1|\le |x|$ に $x=-\tau ca$ を代入すると
 
 $$
-|g_\tau(a)|\le |ca|+|ca|=\frac{2a}{\kappa\hbar}.
+|g_\tau(a)|\le \frac{|e^{-i\tau ca}-1|}{|\tau|}+|ca|\le |ca|+|ca|=\frac{2a}{\kappa\hbar}.
 $$
 
 [非有界スペクトル積分の定義域とノルム](../../../解析系/QM/QM6/index.md#prop-qm6-unbounded-integral-domain)により $\psi\in D(\widehat A)$ なら $\int a^2\,d\mu_\psi(a)<\infty$ です。[Borel関数計算](../../../解析系/QM/QM6/index.md#def-qm6-borel-functional-calculus)による誤差のノルム二乗は
