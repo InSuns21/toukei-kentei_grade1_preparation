@@ -74,7 +74,17 @@ $\ell=3$、$g=3+Y$ を取ります。係数の付値は1と0、次数は0と1な
 <!-- formal-statement-start -->
 > **命題（重み付きGauss付値の積公式）**
 >
-> 素数 $\ell$ と $\overline{\mathbb Q}_\ell$ 上の付値 $v(\ell)=1$ を固定する。非零多項式 $g,h\in\overline{\mathbb Q}_\ell[Y]$ と $w\ge0$ に対して $v_w(gh)=v_w(g)+v_w(h)$。また $y\in\overline{\mathbb Q}_\ell$ が $v(y)\ge w$ なら $v(g(y))\ge v_w(g)$。
+> 素数 $\ell$ と $\overline{\mathbb Q}_\ell$ 上の付値 $v(\ell)=1$ を固定する。非零多項式 $g,h\in\overline{\mathbb Q}_\ell[Y]$ と実数 $w\ge0$ に対して、
+
+$
+v_w(gh)=v_w(g)+v_w(h).
+$
+
+> また $y\in\overline{\mathbb Q}_\ell$ が $v(y)\ge w$ を満たすなら、
+
+$
+v(g(y))\ge v_w(g).
+$
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
