@@ -1,7 +1,7 @@
 version: 1
 id: HM1
 title: "ホモロジカル・ミラー対称性"
-plan: textbook/plans_progress/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_HOMOLOGICAL_MIRROR_SYMMETRY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 
 chapters:
@@ -75,5 +75,5 @@ chapters:
     title: "Dehn twist・完全三角形と導来圏の対応を例で検証"
   - id: HM1-18
     path: textbook/volumes/dream_thater/幾何系/HM/HM1-18
-    status: planned
+    status: completed
     title: "一般Calabi–Yauへの拡張の限界、Kontsevich予想の正確な射程、総合演習"
