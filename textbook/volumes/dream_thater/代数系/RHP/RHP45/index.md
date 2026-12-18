@@ -64,14 +64,38 @@ $$
 E_q(\psi_a)=\exp(-2\pi iab'/d).
 $$
 
-$d=1$ なら全ての値は1なので結論は直ちに成り立ちます。$d>1$ のとき、単元の還元 $(\mathbb Z/m)^\times\to(\mathbb Z/d)^\times$ は全射です。実際、$d$ と互いに素な整数 $u$ を選び、$d$ を割らないが $m$ を割る各素数 $p$ に対して $a\equiv1\pmod p$、かつ $a\equiv u\pmod d$ と指定します。法は互いに素なので中国剰余定理で解があり、どの $p\mid m$ でも $p\nmid a$ です。還元は群準同型なので各繊維は核の剰余類です。従ってその大きさは $\varphi(m)/\varphi(d)$。$-b'$ の乗算は法 $d$ の単元の置換なので、像は全ての原始 $d$ 乗根となります。
+$d=1$ なら全ての値は1なので結論は直ちに成り立ちます。$d>1$ のとき、単元の還元
+
+$$
+(\mathbb Z/m)^\times\longrightarrow(\mathbb Z/d)^\times
+$$
+
+は全射です。実際、$d$ と互いに素な整数 $u$ を選び、$d$ を割らないが $m$ を割る各素数 $p$ に対して
+
+$$
+a\equiv1\pmod p,\qquad a\equiv u\pmod d
+$$
+
+と指定します。法は互いに素なので中国剰余定理で解があり、どの $p\mid m$ でも $p\nmid a$ です。
+
+還元は群準同型なので各繊維は核の剰余類です。従ってその大きさは $\varphi(m)/\varphi(d)$。$-b'$ の乗算は法 $d$ の単元の置換なので、像は全ての原始 $d$ 乗根となります。
 <!-- proof-end -->
 
 例えば $m=12,d=3$ では $\varphi(12)=4,\varphi(3)=2$ で $r=2$ です。評価が単射であるために $d=m$ は十分ですが必要ではありません。$m=6,d=3$ では両方の $\varphi$ が2です。
 
 ## 3. 重複を残した付値会計
 
-固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=\operatorname{N}w$ を補助素点 $w$ のノルムとした上の計算を使用します。$e\ge1$ とし、円分指標を $\chi$、有限位数指標を $\psi$ とします。算術Frobeniusで $\chi=q,\psi=\psi(q)$ なので、幾何Frobeniusで $\Psi=\chi^e\psi$ の値は $q^{-e}z$、逆指標の値は $q^ez^{-1}$ です。従って三成分 $\Psi,1,\Psi^{-1}$ の跡は
+固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=\operatorname{N}w$ を補助素点 $w$ のノルムとした上の計算を使用します。
+
+$e\ge1$ とし、円分指標を $\chi$、有限位数指標を $\psi$ とします。算術Frobeniusで $\chi=q$、指標の値は $\psi(q)$ です。幾何Frobeniusでは逆元を取り、
+
+$
+\Psi=\chi^e\psi,\qquad
+\Psi(\mathrm{Frob}_{\mathrm{geom}})=q^{-e}z,\qquad
+\Psi^{-1}(\mathrm{Frob}_{\mathrm{geom}})=q^ez^{-1}
+$
+
+となります。従って三成分 $\Psi,1,\Psi^{-1}$ の跡は
 
 $$
 t(z)=q^{-e}z+1+q^ez^{-1}.
@@ -189,7 +213,11 @@ $$
 
 例えば $\mathbb Z_2^2$ で $c(x,y)=(y,x)$ とすると、正の固有加群は $\mathbb Z_2(1,1)$、負は $\mathbb Z_2(1,-1)$。両者の和の各座標は同じ偶奇を持つので $(1,0)$ を含みません。逆に同じ偶奇なら $(x+y)/2,(x-y)/2$ がともに整数となるので和に属します。指数は2です。これは [RHP25の局所消失群の指標分解](../RHP25/index.md#thm-rhp25-character-selmer) の可逆性条件が必要な理由です。
 
-[canonical finite.tex の捻り多項式](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/canonical/sections/finite.tex) はこれとは別の、$\ell$ 冪位数の動く捻りを扱います。係数素点、許容長さ $\beta_i$、有限係数の切断 $M_0>\beta_i+1$、十分大きな剰余体、補助素点での慣性条件を設定し、同じ捻り $\psi$ の指定された有限個の冪について長さを抑える多項式を要求します。$\ell$ 冪位数の根の $1-\zeta$ は一般に単元ではありません。固定した $\ell$ と $j$ だけを調べることと、$j=1,\ldots,m$ 全体で同時に局所条件を保つことを区別します。
+[canonical finite.tex の捻り多項式](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/canonical/sections/finite.tex) はこれとは別の、$\ell$ 冪位数の動く捻りを扱います。
+
+係数素点、許容長さ $\beta_i$、有限係数の切断 $M_0>\beta_i+1$、十分大きな剰余体、補助素点での慣性条件を設定し、同じ捻り $\psi$ の指定された有限個の冪について長さを抑える多項式を要求します。
+
+$\ell$ 冪位数の根の $1-\zeta$ は一般に単元ではありません。固定した $\ell$ と $j$ だけを調べることと、$j=1,\ldots,m$ 全体で同時に局所条件を保つことを区別します。
 
 ## 6. 窓へ入れる前に揃えるもの
 

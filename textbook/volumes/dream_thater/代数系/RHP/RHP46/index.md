@@ -78,7 +78,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$S=B\setminus\mathfrak p$ とします。$S$ と交わらない素イデアル $\mathfrak q$ はちょうど $\mathfrak q\subseteq\mathfrak p$ であり、その拡大 $S^{-1}\mathfrak q$ が $B_{\mathfrak p}$ の素イデアルに対応します。逆向きは縮約です。従って全ての $\mathfrak q\subseteq\mathfrak p$ に $J$ が含まれることは、全ての局所環の素イデアルに $JB_{\mathfrak p}$ が含まれることと同値です。全素イデアルの共通部分は零根基です。実際、冪零元は素性から全素イデアルに入ります。冪零でない元 $x$ に対しては $1,x,x^2,\ldots$ を可逆にした環が非零なので、その極大イデアルを縮約すると $x$ を含まない素イデアルが得られます。これで両方向が従います。
+$S=B\setminus\mathfrak p$ とします。$S$ と交わらない素イデアル $\mathfrak q$ はちょうど $\mathfrak q\subseteq\mathfrak p$ であり、その拡大 $S^{-1}\mathfrak q$ が $B_{\mathfrak p}$ の素イデアルに対応します。逆向きは縮約です。
+
+従って全ての $\mathfrak q\subseteq\mathfrak p$ に $J$ が含まれることは、全ての局所環の素イデアルに $JB_{\mathfrak p}$ が含まれることと同値です。
+
+全素イデアルの共通部分は零根基です。実際、冪零元は素性から全素イデアルに入ります。冪零でない元 $x$ に対しては $1,x,x^2,\ldots$ を可逆にした環が非零なので、その極大イデアルを縮約すると $x$ を含まない素イデアルが得られます。これで両方向が従います。
 <!-- proof-end -->
 
 反例として $B=k[x,y]/(xy)$、$\mathfrak p=(x,y)$、$J=(x)$ を取ると、$\mathfrak q=(y)\subset\mathfrak p$ は素ですが $x\notin\mathfrak q$ です。二つの成分が一点で交わるだけでは伝播しません。[RHP26の成分鎖による保型性の伝播](../RHP26/index.md#prop-rhp26-component-chain)は、各辺に必要な移行条件を仮定していました。
@@ -145,7 +149,15 @@ Newton–Thorne Theorem A は、CM体上の正則代数的・尖点的・ユニ�
 
 原版 [AdjointLiftingOfCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean) は HypothesesH' から AdjointLiftingTheorem を導き、CountII・CountIII を構成する経路でこれを使います。[AdjointVanishingGsp4RigidPoint.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointVanishingGsp4RigidPoint.lean) では階数4の連続表現、相似因子、制限の既約性、保型性、局所で自由加群からなる不変部分加群の旗を持つこと等から、所定の商群を通る表現と AdZero を得ます。階数4の剛性は階数2の消失の単純な繰り返しではありません。
 
-可約な特性零の点では二次元の表現 $W$ とその二次指標捻りを扱う別経路があります。固定稿の [S4 Kato・Thorne 比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md) が参照する Kato Theorem 14.2(1) は、重み $k$ の新形式に対する非中央の臨界捻り $1\le r\le k-1$、$2r\ne k$ の有限性です。ここでは同台帳の規格化を採用し、$W\otimes\chi^{-e}$ が重み $2e+1$ の新形式に付随すると仮定します。$r=e$ なら $1\le e\le2e$、$2e\ne2e+1$ であり、整数条件を満たします。実際の係数環、局所条件、付随表現の同定は別に必要です。
+可約な特性零の点では二次元の表現 $W$ とその二次指標捻りを扱う別経路があります。固定稿の [S4 Kato・Thorne 比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md) が参照する Kato Theorem 14.2(1) は、重み $k$ の新形式に対する非中央の臨界捻り $1\le r\le k-1$、$2r\ne k$ の有限性です。
+
+ここでは同台帳の規格化を採用し、$W\otimes\chi^{-e}$ が重み $2e+1$ の新形式に付随すると仮定します。$r=e$ なら
+
+$
+1\le e\le 2e,\qquad 2e\ne2e+1
+$
+
+であり、整数条件を満たします。実際の係数環、局所条件、付随表現の同定は別に必要です。
 
 有限性を有理係数の消失へ移すためには、どの写像の像が有限なのかを確かめます。次の補題はその線形代数的な部分です。
 
