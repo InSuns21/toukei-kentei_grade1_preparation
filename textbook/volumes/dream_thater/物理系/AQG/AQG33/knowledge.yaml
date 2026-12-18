@@ -1,14 +1,14 @@
 chapter: AQG33
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG20, AQG24, AQG32, AQG31, QM6, QM3]
+prerequisites: [AQG20, AQG24, AQG32, AQG31, QM6, QM3, F0-00D2B]
 concepts:
   - id: aqg.quantum-uniform-boost
     name: 面積による一定ブーストの量子表現
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（面積による一定ブーストの量子表現）]
-    requires: [aqg.constant-area-boost-pair, quantum.self-adjoint-borel-functional-calculus, quantum.spectral-phase-unitary]
+    requires: [aqg.constant-area-boost-pair, quantum.self-adjoint-borel-functional-calculus, quantum.spectral-phase-unitary, measure.dominated-convergence-theorem]
   - id: aqg.area-clock-sector
     name: 面積と時計で制限した準備空間
     kind: definition
