@@ -2,7 +2,7 @@ id: AQG33
 title: "エッジモード・面積・ブーストの量子化"
 volume: foundations
 status: supplementary
-prerequisites: [AQG20, AQG24, AQG32, AQG31, QM6, QM3]
+prerequisites: [AQG20, AQG24, AQG32, AQG31, QM6, QM3, F0-00D2B]
 official_scope: []
 learning_objectives:
   - 面積とブースト電荷の係数・向きを古典形式から量子化へ移す
