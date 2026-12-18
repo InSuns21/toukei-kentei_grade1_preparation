@@ -119,7 +119,9 @@ $$
 |t(z)|\ge |q^ez^{-1}|-|1+q^{-e}z|
 \ge q^e-1-q^{-e}
 \ge7-1-1/7>3.
-$$比較先の階数3の固有値が複素絶対値1を持つと仮定すれば、その跡の絶対値は3以下であり差は非零になります。純性からその絶対値1を得る算術的責務は跡の絶対値の比較とは別です。
+$$
+
+比較先の階数3の固有値が複素絶対値1を持つと仮定すれば、その跡の絶対値は3以下であり差は非零になります。純性からその絶対値1を得る算術的責務は跡の絶対値の比較とは別です。
 
 OneChar は指標別の長さを有限集合の跡の差で上から抑える入力、Count は評価値ごとに選ぶ有限集合の積を一つの非零整数で支配する入力です。次の命題は、この二入力の量化を保ったまま重複を処理します。
 
@@ -130,7 +132,7 @@ OneChar は指標別の長さを有限集合の跡の差で上から抑える入
 >
 > 有限非空集合 $\mathcal X$ と全射 $E:\mathcal X\to Z$ を取り、全繊維の濃度を $r$ とする。
 >
-> 各 $\psi$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があるとする。素数 $\ell$ に対し、$\mathbb Q_\ell$ の付値を延長した体で非零元 $\Delta(z,\rho)$ を取る（$z\in Z$、$\rho\in\bigcup_{E(\psi)=z}X_\psi$）。$v_\ell(\ell)=1$ と規格化し、
+> 各 $\psi\in\mathcal X$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があるとする。素数 $\ell$ に対し、$\mathbb Q_\ell$ の付値を延長した体で非零元 $\Delta(z,\rho)$ を取る（$z\in Z$、$\rho\in\bigcup_{E(\psi)=z}X_\psi$）。$v_\ell(\ell)=1$ と規格化し、
 
 $$
 L_\psi\le2\sum_{\rho\in X_\psi}v_\ell(\Delta(E(\psi),\rho))
@@ -181,7 +183,7 @@ $$
 
 Selmer窓では、各素点で許されるコホモロジー類を指定します。[RHP24のTate twistの局所消失群](../RHP24/index.md#def-rhp24-sha-twist)のように、全局所制限が零である条件と、慣性への制限だけが零である不分岐条件を区別します。
 
-離散付値環 $\mathcal O$、一様化元 $\pi$（極大イデアルの生成元）、分数体 $K$ を取ります。$v_\pi(\pi)=1$ と規格化した付値を $v_\pi$ とします。分岐指数を $h=v_\pi(\ell)$ とすれば $v_\ell=v_\pi/h$ です。正整数 $n$ に対する有限係数 $T_n=\mathcal O/\pi^n\mathcal O$ と可除係数 $D=K/\mathcal O$ では、同じFrobenius作用でも商が異なります。可除係数とは、任意の非零 $b\in\mathcal O$ について $b$ 倍写像が全射となる係数です。例えば $x+\mathcal O$ の原像は $x/b+\mathcal O$ です。
+$K$ を $\mathbb Q_\ell$ の有限拡大とし、その整数環である離散付値環 $\mathcal O$、一様化元 $\pi$（極大イデアルの生成元）を取ります。$v_\pi(\pi)=1$ と規格化した付値を $v_\pi$ とします。分岐指数を $h=v_\pi(\ell)$ とすれば $v_\ell=v_\pi/h$ です。正整数 $n$ に対する有限係数 $T_n=\mathcal O/\pi^n\mathcal O$ と可除係数 $D=K/\mathcal O$ では、同じFrobenius作用でも商が異なります。可除係数とは、任意の非零 $b\in\mathcal O$ について $b$ 倍写像が全射となる係数です。例えば $x+\mathcal O$ の原像は $x/b+\mathcal O$ です。
 
 <a id="prop-rhp45-local-quotients"></a>
 
