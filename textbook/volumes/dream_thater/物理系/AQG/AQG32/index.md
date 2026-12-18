@@ -1,6 +1,6 @@
 # AQG32 Type I因子の構成と限界
 
-前講では、源の微分や境界演算子の正値性を定義域と分けて調べました。今度は個々の演算子ではなく、源変形から作れる有界作用素全体を調べます。固定面積のGaussian準備空間で任意の二つの状態を結ぶ階数1作用素が作れれば、任意の有界作用素を強作用素位相で近似できます。[Chandrasekaran, §4.2・付録C.3](https://arxiv.org/html/2611.34924v1#A3.SS3) の議論をこの順に再構成します。計量符号は $(-+++)$、$\hbar>0$ とします。
+前講では、源の微分や境界演算子の正値性を定義域と分けて調べました。今度は個々の演算子ではなく、源変形から作れる有界作用素全体を調べます。固定面積のGaussian準備空間で任意の二つの状態ベクトルを結ぶ、像が一次元の階数1作用素が作れれば、任意の有界作用素を [強作用素位相](../../../解析系/VN/VN1/index.md#def-vn1-sot)（各入力ベクトルに対する作用のノルム収束）で近似できます。[Chandrasekaran, §4.2・付録C.3](https://arxiv.org/html/2611.34924v1#A3.SS3) の議論をこの順に再構成します。計量符号は $(-+++)$、$\hbar>0$ とします。
 
 ## 1. 状態を一つずつ選び出す作用素
 
@@ -16,18 +16,24 @@ $$
 \|R_{uv}\xi\|\le\|u\|\|v\|\|\xi\|
 $$
 
-であり、$\xi=v/\|v\|$ を取ると等号になります。従って $\|R_{uv}\|=\|u\|\|v\|$ です（零ベクトルの場合も成立）。随伴と積は
+であり、$\xi=v/\|v\|$ を取ると等号になります。従って $\|R_{uv}\|=\|u\|\|v\|$ です（零ベクトルの場合も成立）。作用素の随伴 $R^*$ は $\langle R\xi,\eta\rangle=\langle\xi,R^*\eta\rangle$ を満たすものです。随伴と積は
 
 $$
 R_{uv}^*=R_{vu},\qquad R_{uv}R_{xy}
 =\langle v,x\rangle R_{uy}.
 $$
 
-実際、積を $\xi$ に作用させると $u\langle v,x\langle y,\xi\rangle\rangle=u\langle v,x\rangle\langle y,\xi\rangle$ となります。単位ベクトル $u$ では $R_{uu}^*=R_{uu}=R_{uu}^2$ なので直交射影です。例えば $\mathbb C^2$ の標準基底で $R_{e_1e_2}=E_{12}$ は第二成分だけを第一成分へ移します。
+実際、$\langle R_{uv}\xi,\eta\rangle=\overline{\langle v,\xi\rangle}\langle u,\eta\rangle=\langle\xi,R_{vu}\eta\rangle$ なので随伴の式が従います。積を $\xi$ に作用させると $u\langle v,x\langle y,\xi\rangle\rangle=u\langle v,x\rangle\langle y,\xi\rangle$ となります。単位ベクトル $u$ では $R_{uu}^*=R_{uu}=R_{uu}^2$ なので [直交射影の判定条件](../../../解析系/OA/OA3/index.md#def-oa3-projection) を満たします。例えば $\mathbb C^2$ の標準基底 $e_1,e_2$ で、行列の第 $j$ 列は $R_{e_1e_2}e_j=e_1\langle e_2,e_j\rangle$ の座標です。従って第1列は零、第2列は $e_1$ となり、行列は
+
+$$
+R_{e_1e_2}=E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
+$$
+
+一般に $E_{ij}$ は標準基底の第 $j$ 成分だけを第 $i$ 成分に移す行列単位です。
 
 ## 2. 有限モードの源から階数1作用素へ
 
-$n$ 正準対の位置表示を $L^2(\mathbb R^n)$ とします。前講の [多項式のWeyl順序](../AQG31/index.md#def-aqg31-polynomial-weyl)に対応する、急減少する滑らかな記号 $f(q,p)$ の積分表示を使います。$\mathcal Q(f)$ の積分核は
+$n$ 正準対の位置表示を $L^2(\mathbb R^n)$ とします。$q,p\in\mathbb R^n$ は古典的な位置・運動量変数、$x,z\in\mathbb R^n$ は出力・入力の位置変数、$p\cdot(x-z)=\sum_{j=1}^n p_j(x_j-z_j)$ です。前講の [多項式のWeyl順序](../AQG31/index.md#def-aqg31-polynomial-weyl)に対応する、急減少する滑らかな記号 $f(q,p)$ の積分表示を使います。$\mathcal Q(f)$ の積分核は
 
 $$
 K_f(x,z)=\frac{1}{(2\pi\hbar)^n}
@@ -35,7 +41,14 @@ K_f(x,z)=\frac{1}{(2\pi\hbar)^n}
  f((x+z)/2,p)\,dp.
 $$
 
-作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。[Schwartz空間のFourier変換による不変性](../../MQFC/MQFC1/index.md#thm-mqfc1-fourier) を運動量変数に適用し、中点と差から元の位置変数へ線形変換すれば核はSchwartz関数なので二乗可積分で、[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ です。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
+作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz) の関数 $f$ に対し、[Schwartz空間のFourier変換による不変性](../../MQFC/MQFC1/index.md#thm-mqfc1-fourier) を運動量変数に適用し、中点と差から元の位置変数へ線形変換すれば核はSchwartz関数なので二乗可積分で、[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を入力変数 $z$ に用いると
+
+$$
+\left|\int K_f(x,z)\xi(z)\,dz\right|^2
+\le\left(\int |K_f(x,z)|^2\,dz\right)\|\xi\|^2.
+$$
+
+$x$ で積分して $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ を得ます。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
 
 <a id="prop-aqg32-rank-one-symbol"></a>
 
@@ -76,16 +89,23 @@ $$
 $q=(x+z)/2,w=x-z$ を代入すると $q+w/2=x,q-w/2=z$ です。よって $K_{f_{uv}}(x,z)=u(x)\overline{v(z)}$、核を $\xi(z)$ に掛けて積分すれば $u(x)\langle v,\xi\rangle$ です。複素共役を取ると指数の符号が逆転しますが、$y\mapsto-y$ の置換によって $u,v$ が交換され、$\overline{f_{uv}}=f_{vu}$ となります。
 <!-- proof-end -->
 
-例えば $n=1$、$u=v=(\pi s^2)^{-1/4}e^{-x^2/(2s^2)}$ なら
+例えば $n=1$、幅 $s>0$ の単位ベクトル $u=v=(\pi s^2)^{-1/4}e^{-x^2/(2s^2)}$ なら
 
 $$
 u(q+y/2)u(q-y/2)
 =(\pi s^2)^{-1/2}e^{-q^2/s^2-y^2/(4s^2)}.
 $$
 
-[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform) を適用すると $f_{uu}=2e^{-q^2/s^2-s^2p^2/\hbar^2}$ です。$\|u\|=1$ なのでこれは恒等作用素ではなく $u$ への直交射影を表す記号です。
+[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform) を $a=1/(4s^2)$、周波数 $p/\hbar$ に適用すると
 
-次に原論文(C.18)–(C.19)に沿って、実記号 $f$ に対する源が利用可能と仮定します。$j(t)$ を積分1の実滑らかな時間関数とし、作用への変形を $\lambda\int j(t) f(q(t),p(t))\,dt$ とすると、基準作用での生成子が固定した $\mathcal Q(f)$ に比例する場合、相異なる時刻の生成子が交換します。積分方程式の反復展開は通常の指数にまとまり、源ユニタリは $Y_f(\lambda)=e^{i\lambda\mathcal Q(f)/\hbar}$ です。[AQG27の基準作用の変更](../AQG27/index.md#prop-aqg27-relative-source)によってこの対応を別の基準作用に移すには、その同型が存在することが必要です。
+$$
+\int e^{-y^2/(4s^2)-ipy/\hbar}\,dy
+=2s\sqrt\pi\,e^{-s^2p^2/\hbar^2}.
+$$
+
+したがって $f_{uu}=2e^{-q^2/s^2-s^2p^2/\hbar^2}$ です。$\|u\|=1$ なのでこれは恒等作用素ではなく $u$ への直交射影を表す記号です。
+
+次に原論文(C.18)–(C.19)に沿って、実記号 $f$ に対する源が利用可能と仮定します。$j(t)$ を積分1の実滑らかな時間関数とし、作用への変形を $\lambda\int j(t) f(q(t),p(t))\,dt$ とすると、基準作用での生成子が固定した $\mathcal Q(f)$ に比例する場合、相異なる時刻の生成子が交換します。相互作用表示の生成子を $K_\lambda(t)=-\lambda j(t)\mathcal Q(f)$ とするので、$n$ 回の積分では時間順序付き領域の積分が $(\int j(t)dt)^n/n!=1/n!$ です。積分方程式の反復展開は通常の指数にまとまり、源ユニタリは $Y_f(\lambda)=e^{i\lambda\mathcal Q(f)/\hbar}$ です。[AQG27の基準作用の変更](../AQG27/index.md#prop-aqg27-relative-source)によってこの対応を別の基準作用に移すには、その同型が存在することが必要です。
 
 単位ベクトル $u$ に対し $E=R_{uu}$ なら $E^k=E$ ($k\ge1$) より
 
@@ -142,11 +162,11 @@ $$
 第二項は十分大きな $N$ で零です。$\delta$ は任意なので全ての $\eta$ で収束します。これが [VN1の強作用素位相](../../../解析系/VN/VN1/index.md#def-vn1-sot)での収束です。
 <!-- proof-end -->
 
-各因子に非零の励起があれば、$N+1$ 番目だけを基準ベクトルに直交する単位ベクトルに替えた $\xi_N$ は $E_N\xi_N=\xi_N$、$R_{\Omega\Omega}\xi_N=0$ を満たします。従って $\|E_N-R_{\Omega\Omega}\|\ge1$ です。ベクトルごとの収束は作用素ノルム収束ではありません。
+各因子に基準ベクトルと直交する非零ベクトルがあれば、$N+1$ 番目だけを基準ベクトルに直交する単位ベクトルに替えた $\xi_N$ は $E_N\xi_N=\xi_N$、$R_{\Omega\Omega}\xi_N=0$ を満たします。従って $\|E_N-R_{\Omega\Omega}\|\ge1$ です。ベクトルごとの収束は作用素ノルム収束ではありません。
 
 ## 4. 全有界作用素の強閉包と純粋性
 
-有限モードの実記号による源が許され、その作用素が前節までの表現で実現されると仮定します。源の積・線形和・随伴・ノルム極限で作られる単位的C*-部分代数を $\mathcal B\subset B(K)$ とし、[生成されたvon Neumann環](../../../解析系/VN/VN2/index.md#def-vn2-generated-von-neumann-algebra)を $\mathcal M=\mathcal B''$ とします。これは [二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant) によって $\mathcal B$ の強閉包です。
+有限モードの実記号による源が許され、その作用素が前節までの表現で実現されると仮定します。$B(K)$ は $K$ 上の有界線形作用素全体です。源の積・線形和・随伴・ノルム極限で作られる [単位的C*-部分代数](../../../解析系/OA/OA3/index.md#def-oa3-cstar-algebra) を $\mathcal B\subset B(K)$ とします。$S'$ は集合 $S$ の全作用素と可換な有界作用素全体（[可換子](../../../解析系/VN/VN2/index.md#def-vn2-commutant)）、$S''=(S')'$ は二重可換子です。[生成されたvon Neumann環](../../../解析系/VN/VN2/index.md#def-vn2-generated-von-neumann-algebra)を $\mathcal M=\mathcal B''$ とします。これは [二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant) によって $\mathcal B$ の強閉包です。
 
 <a id="prop-aqg32-source-factor"></a>
 
@@ -189,7 +209,7 @@ $$
 
 $\|(T-TP_n)\xi\|\le\|T\|\|(I-P_n)\xi\|\to0$ なので強閉性から $T\in\mathcal M$ です。有限次元の場合は全基底を取れば完了します。
 
-純粋性も確認します。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。具体的に $\omega(a)=\langle\Omega,a\Omega\rangle$ を
+純粋性も確認します。[状態](../../../解析系/OA/OA5/index.md#def-oa5-state) は正で単位元での値が1の線形汎関数です。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。具体的に $\omega(a)=\langle\Omega,a\Omega\rangle$ を
 
 $$
 \omega=t\omega_1+(1-t)\omega_2,\qquad 0<t<1
@@ -211,13 +231,17 @@ $$
 
 従って $a\Omega=0$ または $b\Omega=0$ ならこの値は零となり、代表元を変えても値は変わりません。この式は稠密部分空間上の正の半双線形形式を定め、全空間へ有界に延長できます。
 
-[Hilbert空間のRiesz表現定理](../../../解析系/F0/F0-02C2/index.md#ref-riesz-representation) を第二変数を固定した連続半線形汎関数に適用して（複素共役を取って線形汎関数に直してもよい）、正の有界作用素 $C$ を用いて
+延長した形式を $h(\xi,\eta)$ と書きます。第一変数に共役線形、第二変数に線形で、$|h(\xi,\eta)|\le t^{-1}\|\xi\|\|\eta\|$ です。既習の [Riesz表現定理](../../../解析系/F0/F0-02C2/index.md#ref-riesz-representation) は実Hilbert空間版なので、$K$ を実内積 $\operatorname{Re}\langle\xi,\eta\rangle$ の空間と見て、$\eta$ を固定した実線形汎関数 $\operatorname{Re}h(\xi,\eta)$ に適用します。一意なベクトル $C\eta$ が存在して
 
 $$
-\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle
+\operatorname{Re}h(\xi,\eta)=\operatorname{Re}\langle\xi,C\eta\rangle.
 $$
 
-と書けます。任意の $x\in\mathcal B$ に対して
+第一変数を $i\xi$ に替えると共役線形性により両辺は元の複素数の虚部になります。実部・虚部を合わせて $h(\xi,\eta)=\langle\xi,C\eta\rangle$ です。第二変数の線形性と代表ベクトルの一意性から $C$ は複素線形、$\xi=C\eta$ を入れた評価から $\|C\eta\|\le t^{-1}\|\eta\|$ です。さらに $h(\eta,\eta)\ge0$ なので $C$ は正です。特に
+
+$$
+\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle.
+$$任意の $x\in\mathcal B$ に対して
 
 $$
 \langle a\Omega,Cxb\Omega\rangle
@@ -225,14 +249,14 @@ $$
 =\langle x^*a\Omega,Cb\Omega\rangle.
 $$
 
-稠密性から $Cx=xC$。$C$ は強極限にも可換なので $B(K)$ の全作用素と可換です。[VN7の全有界作用素環はfactor](../../../解析系/VN/VN7/index.md#thm-vn7-bh-factor)より $C=cI$、$\omega_1(1)=1$ から $c=1$ です。従って $\omega_1=\omega$ であり、分解式から $\omega_2=\omega$。非自明な凸分解はありません。
+稠密性から $Cx=xC$。$x_\alpha\in\mathcal B$ が $T\in B(K)$ に強収束するとき、$Cx_\alpha\xi\to CT\xi$（$C$ は有界）、$x_\alpha C\xi\to TC\xi$ ですから $CT=TC$ です。従って $C$ は $B(K)$ の全作用素と可換です。[VN7の全有界作用素環はfactor](../../../解析系/VN/VN7/index.md#thm-vn7-bh-factor)より $C=cI$、$\omega_1(1)=1$ から $c=1$ です。従って $\omega_1=\omega$ であり、分解式から $\omega_2=\omega$。非自明な凸分解はありません。
 <!-- proof-end -->
 
 この結果と [AQG30の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) を組み合わせると、固定面積の準備を全代数の表現へ保つことができます。ただし純粋状態の延長の存在はC*-代数の別の定理を要し、延長が一意であることや、異なる選択で同じ重力理論を得ることまではここから分かりません。
 
 ## 5. 時計射影で制限した空間とType Iの意味
 
-[VN7の型分類](../../../解析系/VN/VN7/index.md#def-vn7-factor-type-classification)では、中心がスカラーであるvon Neumann環を因子といい、非零の最小射影を持つものがType Iです。$B(K)$ では単位ベクトルへの射影が最小です。実際、その射影以下の非零射影の像は同じ一次元空間になるため、元の射影と一致します。
+[VN7の因子の定義](../../../解析系/VN/VN7/index.md#def-vn7-factor) では、中心（代数の全元と可換する代数内の元）がスカラー倍の恒等作用素だけであるvon Neumann環を因子といいます。[型分類](../../../解析系/VN/VN7/index.md#def-vn7-factor-type-classification) でいうType Iは、非零の [最小射影](../../../解析系/VN/VN7/index.md#def-vn7-minimal-projection) を持つ因子です。非零の $K$ に対して [全有界作用素環が因子となる定理](../../../解析系/VN/VN7/index.md#thm-vn7-bh-factor) より $B(K)$ は因子で、単位ベクトルへの射影が最小です。実際、その射影以下の非零射影の像は同じ一次元空間になるため、元の射影と一致します。
 
 時計読みを許容範囲に限定するため、直交射影 $P$ を導入します。$PK\ne\{0\}$ と仮定し、外部状態は $PK$ に置きます。
 
@@ -267,7 +291,7 @@ PR_{uv}P\xi=Pu\langle v,P\xi\rangle
 =Pu\langle Pv,\xi\rangle.
 $$
 
-従って主張した階数1作用素です。任意の $T\in B(PK)$ に対し、$\widetilde T\xi=T(P\xi)$ を $K$ の元として定めます。$\|\widetilde T\xi\|\le\|T\|\|\xi\|$、$P\widetilde TP=\widetilde T$ で、その $PK$ への制限は $T$ です。逆に $PXP$ は $PK$ へ有界に作用するので両集合が一致します。
+従って主張した形の作用素です。$Pu,Pv$ のどちらかが零なら階数0、両方とも非零なら階数1です。任意の $T\in B(PK)$ に対し、$\widetilde T\xi=T(P\xi)$ を $K$ の元として定めます。$\|\widetilde T\xi\|\le\|T\|\|\xi\|$、$P\widetilde TP=\widetilde T$ で、その $PK$ への制限は $T$ です。逆に $PXP$ は $PK$ へ有界に作用するので両集合が一致します。
 <!-- proof-end -->
 
 原論文(C.22)では $PaE_Nb^*P$ を強極限へ移します。実際、$\xi$ を固定して $b^*P\xi$ を強収束の入力にすると、差のノルムは次の式以下です。
@@ -276,7 +300,13 @@ $$
 \|Pa\|\|(E_N-R_{\Omega\Omega})b^*P\xi\|\to0.
 $$
 
-像のベクトル $Pa\Omega$ は $PK$ に稠密です。従って上の階数1近似を制限空間でも使えます。一方、[AQG30で確認した外部射影と中間状態の区別](../AQG30/index.md#ex-aqg30-c01)を忘れてはいけません。$PXPYP$ と $PXYP$ の差は $PX(I-P)YP$ であり、源の積の表現を単純な圧縮で置き換えることは一般にできません。
+像のベクトル $Pa\Omega$ は $PK$ に稠密です。従って上の階数1近似を制限空間でも使えます。一方、[AQG30で確認した外部射影と中間状態の区別](../AQG30/index.md#ex-aqg30-c01)を忘れてはいけません。恒等作用素を $I=P+(I-P)$ と分けて挿入すると
+
+$$
+PXYP-PXPYP=PX(I-P)YP
+$$
+
+です。右辺が非零なら、源の積の表現を単純な圧縮で置き換えることは一般にできません。
 
 Type I というだけでは状態数が有限とはいえません。例えば $K=\ell^2(\mathbb N)$ なら $B(K)$ はType Iですが、正規直交基底は無限個です。[有界作用素環の標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace) による恒等作用素の跡は $\sum_{j\ge1}1=\infty$ です。一方、$\rho e_j=2^{-j}e_j$ ($j\ge1$) は跡1の正の [密度作用素](../../../解析系/VN/VN5/index.md#def-vn5-density-operator) です。跡1の状態が存在することと恒等作用素の跡が有限であることも異なります。また [AQFT15のType III因子のトレース障害](../../../解析系/AQFT/AQFT15/index.md#thm-aqft15-typeiii-no-nsf-trace) は固定背景の局所観測量のvon Neumann環がType IIIの場合との対照を与えます。ここでのType Iは特定の源と表現での強閉包についての結果であり、任意の局所部分代数がType Iになるという結論ではありません。有限次元性には後続の時計制限と面積の評価が必要です。
 
@@ -324,7 +354,12 @@ Type I というだけでは状態数が有限とはいえません。例えば 
 - 問題: $\hbar=s=1$、$u=\pi^{-1/4}e^{-x^2/2}$ とする。$f_{uu}$ を計算し、$(2\pi)^{-1}\int_{\mathbb R^2}f_{uu}\,dq\,dp$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [階数1作用素の記号](#prop-aqg32-rank-one-symbol)に代入すると $f_{uu}=\pi^{-1/2}e^{-q^2}\int e^{-ipy-y^2/4}dy=2e^{-q^2-p^2}$。二つのGaussian積分はともに $\sqrt\pi$ なので規格化積分は $2\pi/(2\pi)=1$ です。射影の跡1と整合します。
+**詳細解答。** [階数1作用素の記号](#prop-aqg32-rank-one-symbol) に代入し、[GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform) を $a=1/4$、周波数 $p$ で用いると
+
+$$
+f_{uu}=\pi^{-1/2}e^{-q^2}\int e^{-ipy-y^2/4}dy
+=2e^{-q^2-p^2}.
+$$二つのGaussian積分はともに $\sqrt\pi$ なので規格化積分は $2\pi/(2\pi)=1$ です。射影の跡1と整合します。
 <!-- solution-end -->
 
 <a id="ex-aqg32-b02"></a>
@@ -351,5 +386,5 @@ Type I というだけでは状態数が有限とはいえません。例えば 
 - 問題: $K=\ell^2(\mathbb N)$、$P$ を偶数番目の基底への直交射影、$S e_j=e_{j+1}$ とする。$PSP$ と $PS^2P$ を $PK$ 上で比較し、$B(PK)$ の恒等作用素の跡と $\rho e_{2j}=2^{-j}e_{2j}$ の跡を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $PSPe_{2j}=Pe_{2j+1}=0$ なので圧縮は零。一方 $PS^2Pe_{2j}=e_{2j+2}$ であり非零です。中間の奇数成分を捨てると積が変わります。[圧縮と階数1作用素](#prop-aqg32-compressed-rank-one)によれば制限空間の作用素環は $B(PK)$ で、偶数番目の基底が無限個あるので恒等作用素の跡は $\sum_{j\ge1}1=\infty$。密度作用素の跡は $\sum_{j\ge1}2^{-j}=1$。従ってType I因子で正規化された密度作用素があっても、状態空間が有限次元とは限りません。
+**詳細解答。** $PSPe_{2j}=Pe_{2j+1}=0$ なので圧縮は零。一方 $PS^2Pe_{2j}=e_{2j+2}$ であり非零です。中間の奇数成分を捨てると積が変わります。[圧縮と階数1作用素](#prop-aqg32-compressed-rank-one)によれば制限空間の作用素環は $B(PK)$ で、偶数番目の基底が無限個あるので [標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace) により恒等作用素の跡は $\sum_{j\ge1}1=\infty$。密度作用素の跡は $\sum_{j\ge1}2^{-j}=1$。従ってType I因子で正規化された密度作用素があっても、状態空間が有限次元とは限りません。
 <!-- solution-end -->
