@@ -14,7 +14,7 @@ $$
 v^{\mathsf T}Av=\sum_{i=1}^3\lambda_i v_i^2.
 $$
 
-従って任意の $v$ に対する下界 $v^{\mathsf T}Av\ge-\Phi(R)|v|^2$ は全固有値の下界と同値です。逆向きは各単位固有ベクトルを代入すれば確認できます。これが以下の条件を固有値で判定する理由です。
+従って、実数 $b$ を固定したとき、任意の $v$ に対する下界 $v^{\mathsf T}Av\ge b|v|^2$ と全固有値が $b$ 以上であることは同値です。逆向きは各単位固有ベクトルを代入すれば確認できます。これが以下の条件を固有値で判定する理由です。
 
 <a id="def-pcp15-almost-nonnegative"></a>
 
@@ -85,7 +85,7 @@ $$
 
 と規格化します。時刻0の半径 $\varepsilon^{-1/2}$ の球と時間区間 $[-\varepsilon^{-1},0]$ を調べます。$\varepsilon$ は0と1の間の数です。
 
-同書 Theorem 52.7 の意味で、規格化したこの時空間領域がある [3次元κ解](../PCP11/index.md#def-pcp11-kappa-solution) の対応する領域と $\varepsilon$ だけ近いとき良い点と呼びます。近さは [基点付き滑らかな時空間収束](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) と同じく、基点を対応させる時間に依らない比較写像で計量を引き戻し、十分高い階数の微分まで評価するものです。必要な時間が存在しない場合も良い点には含めません。それ以外の正スカラー曲率点を悪点とします。
+同書 Theorem 52.7 の意味で、規格化したこの時空間領域がある向き付けられた [3次元κ解](../PCP11/index.md#def-pcp11-kappa-solution) の対応する領域と $\varepsilon$ だけ近いとき良い点と呼びます。近さは [基点付き滑らかな時空間収束](../../RFL/RFL14/index.md#def-rfl14-spacetime-convergence) と同じく、基点を対応させる時間に依らない比較写像で計量を引き戻し、十分高い階数の微分まで評価するものです。必要な時間が存在しない場合も良い点には含めません。それ以外の正スカラー曲率点を悪点とします。
 
 円柱 $g(t)=(8-2t)\sigma_2+dy^2$（$\sigma_2$ は単位2球面の計量、$y$ は直線座標）では、球面因子の断面曲率が $(8-2t)^{-1}$、混合断面曲率が0なので $R=2/(8-2t)$ です。$t=0$ の $Q=1/4$ に対して
 
@@ -251,7 +251,7 @@ $D(L)=\sup_j\sup_{d_0(x,p_j)<L}\widehat R_j(x,0)$ とし、$\rho_*=\sup\{L:D(L)<
 
 $0<L<L'<\rho_*$ を固定します。[Φほぼ非負曲率の拡大極限](#prop-pcp15-pinching-limit) と $D(L')<\infty$ から終端球 $B_0(p_j,L')$ 上の $|\widehat R_j|$ に共通の上界 $B$ が得られます。各点を $z$ として [後方局所曲率制御](#lem-pcp15-local-curvature) を適用し、$S=1+|\widehat R_j(z,0)|\le1+B$ とすれば、固定空間領域 $B_0(p_j,L')$ 全体で時間幅 $\delta=c/(1+B)$ のスカラー曲率上界 $4(1+B)$ を得ます。十分大きな $j$ で $H_j\ge\delta$ です。再びピンチングから同じ領域で $|\mathrm{Rm}|\le K$ となる共通の $K\ge1$ を選べます。
 
-例えばこの領域で $|\operatorname{Ric}|\le\sqrt3 K$ と置くと、固定した接ベクトル $v$ に対するフロー方程式から
+以下の計量比較では規格化した列の添字と帽子を省きます。例えばこの領域で $|\operatorname{Ric}|\le\sqrt3 K$ と置くと、固定した接ベクトル $v$ に対するフロー方程式から
 
 $$
 |\partial_t\log g(t)(v,v)|\le2\sqrt3 K
@@ -260,7 +260,7 @@ $$
 
 積分して $e^{-2\sqrt3 K\delta}g(0)\le g(t)\le e^{2\sqrt3 K\delta}g(0)$ を得ます。$B_0(p_j,L)$ 内の点から固定領域の外に出る曲線は、出るまでの終端計量での長さが少なくとも $L'-L$ です。従って時間 $t$ の長さも $e^{-\sqrt3 K\delta}(L'-L)$ 以上です。この余裕より小さい動く球は固定領域内に収まるので、[Shiの局所高階評価](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) を短い時間区間で適用できます。
 
-単射半径については大域曲率上界を仮定しません。$0<r$ を $8r<L'-L$、$8r<\pi/\sqrt K$、$r^2\le\delta$、$K\le r^{-2}$ となるよう固定します。規格化後の非崩壊半径 $\sqrt{Q_j}\sigma$ は発散するため、十分先の列の各 $z\in B_0(p_j,L)$ では半径 $r$ の固定終端球と後方時間幅 $r^2$ に非崩壊を適用でき、$V_z(r)\ge\kappa r^3$ です。断面曲率は $B_0(z,8r)$ 上で $[-K,K]$ に入ります。[局所単射半径下界](../../RCG/RCG5/index.md#thm-rcg5-local-injectivity) に $H=-K$、$\Lambda=K$ を代入すると
+単射半径については大域曲率上界を仮定しません。$0<r$ を $8r<L'-L$、$8r<\pi/\sqrt K$、$r^2\le\delta$、$K\le r^{-2}$ となるよう固定します。規格化後の非崩壊半径 $\sqrt{Q_j}\sigma$ は発散するため、十分先の列の各 $z\in B_0(p_j,L)$ では半径 $r$ の固定終端球と後方時間幅 $r^2$ に非崩壊を適用でき、終端球の体積を $V_z(r)=\operatorname{Vol}_0 B_0(z,r)$ と書けば $V_z(r)\ge\kappa r^3$ です。断面曲率は $B_0(z,8r)$ 上で $[-K,K]$ に入ります。[局所単射半径下界](../../RCG/RCG5/index.md#thm-rcg5-local-injectivity) に $H=-K$、$\Lambda=K$ を代入すると
 
 $$
 i(z)\ge\frac r2\frac{\kappa r^3}{\kappa r^3+v_{-K}(2r)}>0
@@ -305,7 +305,14 @@ $$
 \nabla_X\partial_r=\frac1r X
 $$
 
-となります。実際、断面上のベクトル場 $X,Y$ を $r$ に依存しないように延ばすと、[Koszul公式](../../GEO/GEO13/index.md#thm-geo13-koszul) から $2g(\nabla_X\partial_r,Y)=\partial_r(r^2h(X,Y))=2rh(X,Y)$、半径成分は零です。さらに $\nabla_{\partial_r}\partial_r=0$、$\nabla_{\partial_r}X=X/r$ なので $[\partial_r,X]=0$ です。[Riemann曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) を $\mathcal R$ と書いてスカラー曲率 $R$ と区別すると、
+となります。実際、断面上のベクトル場 $X,Y$ を $r$ に依存しないように延ばすと、$[\partial_r,X]=[\partial_r,Y]=0$ です。[Koszul公式](../../GEO/GEO13/index.md#thm-geo13-koszul) から
+
+$$
+2g(\nabla_X\partial_r,Y)
+=\partial_r(r^2h(X,Y))=2rh(X,Y)
+$$
+
+であり、半径成分は零です。また $g(\partial_r,\partial_r)=1$、$g(\partial_r,X)=0$ から同じ公式で $\nabla_{\partial_r}\partial_r=0$ です。Levi-Civita接続の捩率が零なので $\nabla_{\partial_r}X=\nabla_X\partial_r=X/r$ となります。[Riemann曲率作用素](../../GEO/GEO16/index.md#def-geo16-curvature) を $\mathcal R$ と書いてスカラー曲率 $R$ と区別すると、
 
 $$
 \mathcal R(X,\partial_r)\partial_r
@@ -399,7 +406,7 @@ $R_j$ の正値下界を使っていないので、規格化後の曲率が零�
 
 - Level: B
 
-良い点の逆平方根の勾配上界が $D$ とする。曲率が $2S$ から $8S$ に達する最短測地線部分の長さの下界を求めよ。ただしこの部分は全て良い点とする。
+$S,D>0$ とする。良い点の逆平方根の勾配上界が $D$ とする。曲率が $2S$ から $8S$ に達する最短測地線部分の長さの下界を求めよ。ただしこの部分は全て良い点とする。
 
 <!-- solution-start -->
 $S,D>0$ とし、測地線 $\gamma(s)$ を弧長 $s$ でパラメータ化します。固定時刻の曲線上で $f(s)=R(\gamma(s))^{-1/2}$ と置くと、連鎖律と $|\gamma'(s)|=1$ から $|df/ds|=|\langle\nabla R^{-1/2},\gamma'(s)\rangle|\le D$ です。従って両端の値の差は長さ $\ell$ に対して
@@ -417,7 +424,7 @@ $$
 
 - Level: B
 
-ある固定点で終端曲率が $3S$ 以下であり、$R\ge2S$ の場所で $|(R^{-1})_t|\le D$ とする。時間幅 $1/(24DS)$ をさかのぼっても曲率が $4S$ 以下であることを示せ。
+$S,D>0$ とする。ある固定点で終端曲率が $3S$ 以下であり、$R\ge2S$ の場所で $|(R^{-1})_t|\le D$ とする。時間幅 $1/(24DS)$ をさかのぼっても曲率が $4S$ 以下であることを示せ。
 
 <!-- solution-start -->
 もし途中で $4S$ を超えれば、連続性から $3S$ と $4S$ を結ぶ時間区間を取れます。その区間では曲率は $3S$ 以上です。逆数の両端の差は $1/(3S)-1/(4S)=1/(12S)$。一方、時間幅による上界は $D/(24DS)=1/(24S)$ です。前者の方が大きいので矛盾します。
