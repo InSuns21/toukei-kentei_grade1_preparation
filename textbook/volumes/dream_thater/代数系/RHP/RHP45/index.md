@@ -97,7 +97,7 @@ $$
 
 ## 3. 重複を残した付値会計
 
-固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=\operatorname{N}w$ を補助素点 $w$ のノルムとした上の計算を使用します。ここで $N$ は指標の法、$p\ge7$ は $w$ の下の補助素数です。$p$ が $N$ と係数素数 $\ell$ を割らない設定で、$q$ の法 $N$ の剰余類を群の元として評価します。以下の $q^{-e}$ は剰余類の逆元ではなく正整数 $q$ の負冪です。
+固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=\operatorname{N}w$ を補助素点 $w$ のノルムとした上の計算を使用します。ここで $N$ は指標の法、$p\ge7$ は虚二次体 $K$ の素点 $w$ の下の補助素数です（$d_K$ は体の判別式）。固定稿では $p\nmid Nd_K$、係数素数について $\ell\ne2,p$ を課します。この設定で、$q$ の法 $N$ の剰余類を群の元として評価します。以下の $q^{-e}$ は剰余類の逆元ではなく正整数 $q$ の負冪です。
 
 正整数 $e\ge1$ とし、円分指標を $\chi$、有限位数指標を $\psi$ とします。両者が $w$ で不分岐であるとし、[Tate twist](../RHP24/index.md#def-rhp24-tate-twist) のFrobeniusの規約に従います。算術Frobeniusで $\chi=q$、指標の値は $\psi(q)$ です。$z=E_q(\psi)=\psi(q)^{-1}$ と置き、幾何Frobeniusでは逆元を取ると、
 
@@ -123,7 +123,7 @@ $$
 
 比較先の階数3の固有値が複素絶対値1を持つと仮定すれば、その跡の絶対値は3以下であり差は非零になります。純性からその絶対値1を得る算術的責務は跡の絶対値の比較とは別です。
 
-OneChar は指標別の長さを有限集合の跡の差で上から抑える入力、Count は評価値ごとに選ぶ有限集合の積を一つの非零整数で支配する入力です。次の命題は、この二入力の量化を保ったまま重複を処理します。
+OneChar は指標別の長さを有限集合の跡の差で上から抑える入力、Count は評価値ごとに選ぶ有限集合の積を一つの非零整数で支配する入力です。次の命題は、この二入力の量化を保ったまま重複を処理します。固定稿の Count は、各評価値に対して許容表現の互いに非同型な有限集合を任意に選んでも同じ整数が使えるという仮定です。OneChar は [RHP25で述べた generic position](../RHP25/index.md#prop-rhp25-two-primes) にある指標について、跡の差が非零であるときに適用されます。実際の軌道全体に適用するには、核を保つ指標の冪への移行で generic position が保存されることも使います。次の抽象命題はこれらの適用条件が満たされた後の付値計算です。
 
 <a id="prop-rhp45-multiplicity-budget"></a>
 
