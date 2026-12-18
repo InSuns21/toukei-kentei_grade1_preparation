@@ -18,7 +18,19 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（多項式のWeyl順序）**
-> $q,p$ を一正準対の古典変数とし、$Q\psi=x\psi$、$P\psi=-i\hbar\,d\psi/dx$ を $\mathcal S(\mathbb R)$ 上の作用素とする。$m,n$ は非負整数とする。$\mathcal Q(q^mp^n)$ を、$m$ 個の $Q$ と $n$ 個の $P$ の異なる並べ方の作用素積をすべて足し、並べ方の数 $\binom{m+n}{m}$ で割ったものとする。定数1は恒等作用素に写し、多項式全体には線形に延長する。
+> $q,p$ を一正準対の古典変数とする。Schwartz空間 $\mathcal S(\mathbb R)$ 上の作用素を
+
+$$
+Q\psi=x\psi,\qquad P\psi=-i\hbar\,\frac{d\psi}{dx}
+$$
+
+> とする。非負整数 $m,n$ について、$m$ 個の $Q$ と $n$ 個の $P$ の異なる並べ方からなる集合を $\mathcal W_{m,n}$ とする。各並べ方を作用素積として
+
+$$
+\mathcal Q(q^mp^n)=\frac{1}{\binom{m+n}{m}}\sum_{W\in\mathcal W_{m,n}}W
+$$
+
+> と定める。分母は並べ方の数である。定数1は恒等作用素に写し、多項式全体には線形に延長する。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-aqg31-polynomial-weyl -->
