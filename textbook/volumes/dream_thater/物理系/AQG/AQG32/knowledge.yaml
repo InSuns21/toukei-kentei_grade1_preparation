@@ -1,0 +1,29 @@
+chapter: AQG32
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG31, AQG29, VN7, AQFT15, VN2, VN1, OA5]
+concepts:
+  - id: aqg.rank-one-weyl-symbol
+    name: 階数1作用素を与える有限モード記号
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（階数1作用素を与える有限モード記号）]
+    requires: [aqg.polynomial-weyl-ordering]
+  - id: aqg.finite-mode-vacuum-projection
+    name: 有限モード射影の真空への強収束
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限モード射影の真空への強収束）]
+    requires: [aqg.fixed-area-excitation-inner-product, operator-algebra.strong-operator-topology]
+  - id: aqg.fixed-area-source-factor
+    name: 固定面積の源による全有界作用素の生成
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（固定面積の源による全有界作用素の生成）]
+    requires: [aqg.rank-one-weyl-symbol, aqg.finite-mode-vacuum-projection, operator-algebra.bh-factor, operator-algebra.von-neumann-bicommutant-theorem]
+  - id: aqg.clock-compressed-rank-one
+    name: 時計射影の圧縮と階数1作用素
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時計射影の圧縮と階数1作用素）]
+    requires: [aqg.fixed-area-source-factor, operator-algebra.projection-element]

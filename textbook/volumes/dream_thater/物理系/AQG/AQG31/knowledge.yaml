@@ -1,0 +1,35 @@
+chapter: AQG31
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG30, AQG28, AQG27, AQFT6]
+concepts:
+  - id: aqg.polynomial-weyl-ordering
+    name: 多項式のWeyl順序
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（多項式のWeyl順序）]
+    requires: [aqg.quadratic-ordering-contact]
+  - id: aqg.polynomial-weyl-star
+    name: 有限多項式のWeyl積
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限多項式のWeyl積）]
+    requires: [aqg.polynomial-weyl-ordering, aqft.weyl-ccr]
+  - id: aqg.second-source-contact
+    name: 源の二階微分の接触項
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（源の二階微分の接触項）]
+    requires: [aqg.source-insertion-derivative]
+  - id: aqg.truncated-clock-form-closed
+    name: 切断した時計形式の閉性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（切断した時計形式の閉性）]
+    requires: [aqg.finite-mode-common-domain-ccr]
+  - id: aqg.clock-resolvent-preparation
+    name: 時計のレゾルベントによる準備
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時計のレゾルベントによる準備）]
+    requires: [aqg.truncated-clock-form-closed]

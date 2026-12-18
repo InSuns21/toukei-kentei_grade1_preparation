@@ -126,11 +126,11 @@ chapters:
     title: "物理内積・零ノルム商・完備化"
   - id: AQG31
     path: textbook/volumes/dream_thater/物理系/AQG/AQG31
-    status: planned
+    status: completed
     title: "Weyl順序・接触項と境界演算子"
   - id: AQG32
     path: textbook/volumes/dream_thater/物理系/AQG/AQG32
-    status: planned
+    status: completed
     title: "Type I因子の構成と限界"
   - id: AQG33
     path: textbook/volumes/dream_thater/物理系/AQG/AQG33

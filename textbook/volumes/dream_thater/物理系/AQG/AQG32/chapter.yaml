@@ -1,0 +1,23 @@
+id: AQG32
+title: "Type I因子の構成と限界"
+volume: foundations
+status: supplementary
+prerequisites: [AQG31, AQG29, VN7, AQFT15, VN2, VN1, OA5]
+official_scope: []
+learning_objectives:
+  - 階数1作用素の有限モード記号と源による構成を確認する
+  - 有限モード射影の強収束と純粋性を証明する
+  - 全有界作用素の強閉包を構成する
+  - 時計射影とType I因子の有限次元性の違いを説明する
+definitions: []
+theorems:
+  - { id: AQG32-PROP-01, name: "階数1作用素を与える有限モード記号" }
+  - { id: AQG32-PROP-02, name: "有限モード射影の真空への強収束" }
+  - { id: AQG32-PROP-03, name: "固定面積の源による全有界作用素の生成" }
+  - { id: AQG32-PROP-04, name: "時計射影の圧縮と階数1作用素" }
+canonical_examples: ["階数1作用素の有限モード記号と源による構成を確認する", "有限モード射影の強収束と純粋性を証明する", "全有界作用素の強閉包を構成する", "時計射影とType I因子の有限次元性の違いを説明する"]
+problem_patterns: [AQG32-A01, AQG32-A02, AQG32-A03, AQG32-A04, AQG32-B01, AQG32-B02, AQG32-B03, AQG32-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
