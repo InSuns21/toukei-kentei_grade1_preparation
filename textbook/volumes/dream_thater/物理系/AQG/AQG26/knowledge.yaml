@@ -1,0 +1,35 @@
+chapter: AQG26
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG25, QM8]
+concepts:
+  - id: aqg.jt-null-current-bracket
+    name: JT光線電流の括弧
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（JT光線電流の括弧）]
+    requires: [aqg.jt-clock-momentum-shift, aqg.fixed-background-smeared-bracket]
+  - id: aqg.jt-clock-projection
+    name: 時計区間の射影と状態空間
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時計区間の射影と状態空間）]
+    requires: [aqg.jt-clock-momentum-shift]
+  - id: aqg.jt-same-clock-orthogonal-family
+    name: 有限時計区間の同一確率直交族
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（有限時計区間の同一確率直交族）]
+    requires: [aqg.jt-clock-projection]
+  - id: aqg.jt-dilation-phase-expectation
+    name: 位相直交族の伸縮生成作用素の期待値
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（位相直交族の伸縮生成作用素の期待値）]
+    requires: [aqg.jt-same-clock-orthogonal-family, quantum.stone-theorem]
+  - id: aqg.jt-gluing-trace-divergence
+    name: 固定角重みの貼り合わせトレースの発散
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（固定角重みの貼り合わせトレースの発散）]
+    requires: [aqg.jt-same-clock-orthogonal-family, aqg.matched-internal-boundary-cancellation]
