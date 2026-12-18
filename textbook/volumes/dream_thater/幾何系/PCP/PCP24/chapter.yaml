@@ -1,0 +1,25 @@
+id: PCP24
+title: "極小曲面／minimax幅の定義と正値性"
+volume: foundations
+status: supplementary
+prerequisites: [PCP22, M3T11, VAR7, VAR11]
+official_scope: []
+learning_objectives:
+  - 基点付き掃引と解析的球面掃引の違いを説明する
+  - エネルギーと面積の比較および幅を定義する
+  - 非零次数の掃引に対する幅の正値性を証明する
+  - 幅の一致と引き締め定理の仮定および結論を説明する
+definitions:
+  - { id: PCP24-DEF-01, name: "解析的球面掃引族" }
+  - { id: PCP24-DEF-02, name: "球面写像のエネルギーと面積" }
+  - { id: PCP24-DEF-03, name: "球面掃引の幅" }
+theorems:
+  - { id: PCP24-PROP-01, name: "面積とエネルギーの比較" }
+  - { id: PCP24-THM-02, name: "非零次数の掃引幅の正値性" }
+  - { id: PCP24-THM-03, name: "幅を実現する引き締め掃引族" }
+canonical_examples: ["丸い3球面の緯度掃引", "非等角な微分", "平均と管状近傍"]
+problem_patterns: [PCP24-A01, PCP24-A02, PCP24-A03, PCP24-A04, PCP24-B01, PCP24-B02, PCP24-B03, PCP24-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }

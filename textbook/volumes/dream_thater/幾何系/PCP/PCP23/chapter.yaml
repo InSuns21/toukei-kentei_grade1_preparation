@@ -1,0 +1,23 @@
+id: PCP23
+title: "体積減少・discardされる成分・有限時間の手術数"
+volume: foundations
+status: supplementary
+prerequisites: [PCP22, M3T7, M3T10]
+official_scope: []
+learning_objectives:
+  - 体積の発展と時間依存の積分因子を導く
+  - 手術時刻ごとの体積損失の下界と尺度の関係を説明する
+  - 切断時刻数と切断総数を区別する
+  - 成分除去の収支から有限時間の特異時刻の有限性を導く
+definitions:
+  - { id: PCP23-DEF-01, name: "手術の成分収支記録" }
+theorems:
+  - { id: PCP23-PROP-01, name: "時間依存の体積収支" }
+  - { id: PCP23-COR-02, name: "切断を伴う手術時刻の上界" }
+  - { id: PCP23-PROP-03, name: "成分除去回数の上界" }
+canonical_examples: ["時間依存の体積上界", "尺度下界の反例", "成分収支"]
+problem_patterns: [PCP23-A01, PCP23-A02, PCP23-A03, PCP23-A04, PCP23-B01, PCP23-B02, PCP23-B03, PCP23-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
