@@ -15,3 +15,5 @@
 12. [PCP12 kappa解の曲率比較・Harnack・局所微分評価](textbook/volumes/dream_thater/幾何系/PCP/PCP12/index.md)
 13. [PCP13 非コンパクトkappa解の漸近縮小解・体積比](textbook/volumes/dream_thater/幾何系/PCP/PCP13/index.md)
 14. [PCP14 kappa解の標準近傍：neck／cap／compact](textbook/volumes/dream_thater/幾何系/PCP/PCP14/index.md)
+15. [PCP15 標準近傍定理 I：反証列・blow-up極限](textbook/volumes/dream_thater/幾何系/PCP/PCP15/index.md)
+16. [PCP16 標準近傍定理 II：スケールと時間の一様性](textbook/volumes/dream_thater/幾何系/PCP/PCP16/index.md)

@@ -1,0 +1,23 @@
+id: PCP15
+title: "標準近傍定理 I：反証列・blow-up極限"
+volume: foundations
+status: supplementary
+prerequisites: [PCP10, PCP11, PCP12, PCP14]
+official_scope: []
+learning_objectives:
+  - ピンチング条件から拡大極限の非負曲率を導く
+  - 悪点選択の時間予算と局所曲率上界を計算する
+  - 有界距離の曲率制御と終端極限の構成を説明する
+definitions:
+  - { id: PCP15-DEF-01, name: "Φほぼ非負曲率" }
+theorems:
+  - { id: PCP15-THM-01, name: "Φほぼ非負曲率の拡大極限" }
+  - { id: PCP15-THM-02, name: "高曲率の悪点選択" }
+  - { id: PCP15-THM-03, name: "良い高曲率点からの後方局所曲率制御" }
+  - { id: PCP15-THM-04, name: "選択した悪点列の有界距離曲率上界" }
+canonical_examples: [拡大円柱, 負曲率の相対消失, 距離錐]
+problem_patterns: [PCP15-A01, PCP15-A02, PCP15-A03, PCP15-A04, PCP15-B01, PCP15-B02, PCP15-B03, PCP15-B04, PCP15-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

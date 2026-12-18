@@ -1,0 +1,26 @@
+chapter: PCP16
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP15, PCP6, RFL10, RFL13, RFL16, GEO17]
+forward_references: []
+concepts:
+  - id: perelman.finite-past-harnack-bound
+    name: "有限の過去端を持つ非負曲率フローのHarnack上界"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: perelman.finite-past-distance-distortion
+    name: "有限の過去端までの加法的距離制御"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.finite-past-harnack-bound]
+  - id: perelman.high-curvature-kappa-approximation
+    name: "高曲率点のκ解による一様近似"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.bad-point-selection, perelman.bad-point-bounded-distance, perelman.finite-past-distance-distortion, perelman.blowup-limit-volume-bound, perelman.three-dimensional-kappa-solution]
+  - id: perelman.closed-flow-uniform-neighborhood-threshold
+    name: "有限時間閉フローの標準近傍の一様閾値"
+    kind: corollary
+    introduction: formal
+    requires: [perelman.high-curvature-kappa-approximation, perelman.closed-flow-local-noncollapse]
