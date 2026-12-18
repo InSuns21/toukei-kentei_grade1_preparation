@@ -118,11 +118,11 @@ chapters:
     title: "正準交換関係・smearing・定義域"
   - id: AQG29
     path: textbook/volumes/dream_thater/物理系/AQG/AQG29
-    status: planned
+    status: completed
     title: "Gaussian状態と無限自由度"
   - id: AQG30
     path: textbook/volumes/dream_thater/物理系/AQG/AQG30
-    status: planned
+    status: completed
     title: "物理内積・零ノルム商・完備化"
   - id: AQG31
     path: textbook/volumes/dream_thater/物理系/AQG/AQG31

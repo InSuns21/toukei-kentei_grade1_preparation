@@ -1,7 +1,7 @@
 # DREAM THEATER 算術テンソル幾何 I–XI 計画
 
 構成確定日: 2026-12-15 JST
-状態: 実装進行中（ATG1–2、次はATG3）
+状態: 実装進行中（ATG1–4、次はATG5）
 系列ID: ATG（[系列manifest](../dream-theater-series/ATG.yaml)）
 講数: **全76講（ATG1–ATG76）**
 
@@ -185,4 +185,6 @@
 - 固定資料: [ATG §1.1–1.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)（2026-12-09本文、commit d8a83e95f2784780115951f4e26343f0de305676）。
 - ATG1: 共有添字の積、地点別基底、中央の一致選択と切断階数を再計算。TSP4–6・15、MMX8の定義を使用。
 - ATG2: 半周長、Gaussian平均幅の平面計算、既存MMX9の平坦空間公式と価格の演算則から厳密制限の必要条件を導出。原稿Theorem 1.1の存在部分を参照し、二誤差部分はATG7以降の責務とする。
-- ATG3以降および原稿全体・Lean comparatorの固定版再構築は未完了。
+- ATG3: Theorem 1.1前半の地点追加時の正規化変換、全系上限、通常の和の項数上界とCorollary 1.2の厳密比較部分。二誤差部分は扱わない。TSP11–12、MMX8–9を再利用。
+- ATG4: §1.2の等切断階数例（対角とlittle Coppersmith–Winograd型）、平面での行列積価格、VNP2–7の被覆回路モデル、FFT7–13の四脚価格から回路下界への接続。算術誤差・分母との区別を明示。
+- ATG5以降および原稿全体・Lean comparatorの固定版再構築は未完了。

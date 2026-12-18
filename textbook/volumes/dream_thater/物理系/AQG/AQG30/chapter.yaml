@@ -1,0 +1,22 @@
+id: AQG30
+title: "物理内積・零ノルム商・完備化"
+volume: foundations
+status: supplementary
+prerequisites: [AQG29, AQG27, OA5, AQFT10]
+official_scope: []
+learning_objectives:
+  - 準備のGram行列の正半定値性と商の非退化性を区別する
+  - GNS構成の左乗法と固定面積からの等長埋め込みを導出する
+  - 状態引き戻しと境界表示変更での内積保存を確認する
+  - 時計制限の商と正のトレース重みの零判定を説明する
+definitions: []
+theorems:
+  - { id: AQG30-PROP-01, name: 状態の制限による準備空間の等長埋め込み }
+  - { id: AQG30-PROP-02, name: 状態を引き戻したGNS空間のユニタリ同値 }
+  - { id: AQG30-PROP-03, name: 正のトレース重みでの零作用素判定 }
+canonical_examples: [行列準備, GNS商, 状態制限, 境界位相, 正のトレース重み, 外部射影]
+problem_patterns: [AQG30-A01, AQG30-A02, AQG30-A03, AQG30-A04, AQG30-B01, AQG30-B02, AQG30-B03, AQG30-B04, AQG30-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

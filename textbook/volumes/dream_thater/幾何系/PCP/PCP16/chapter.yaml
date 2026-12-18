@@ -1,0 +1,22 @@
+id: PCP16
+title: "標準近傍定理 II：スケールと時間の一様性"
+volume: foundations
+status: supplementary
+prerequisites: [PCP15, PCP6, RFL10, RFL13, RFL16, GEO17]
+official_scope: []
+learning_objectives:
+  - Harnack評価と第二変分から距離の加法的制御を導く
+  - 有限の過去端の排除と全尺度非崩壊を説明する
+  - 固定初期計量の一様閾値と有限段の標準近傍を導く
+definitions: []
+theorems:
+  - { id: PCP16-THM-01, name: "有限の過去端を持つ非負曲率フローのHarnack上界" }
+  - { id: PCP16-THM-02, name: "有限の過去端までの加法的距離制御" }
+  - { id: PCP16-THM-03, name: "高曲率点のκ解による一様近似" }
+  - { id: PCP16-THM-04, name: "有限時間閉フローの標準近傍の一様閾値" }
+canonical_examples: [Harnack積分, 非崩壊半径, 時空間近似]
+problem_patterns: [PCP16-A01, PCP16-A02, PCP16-A03, PCP16-A04, PCP16-B01, PCP16-B02, PCP16-B03, PCP16-B04, PCP16-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
