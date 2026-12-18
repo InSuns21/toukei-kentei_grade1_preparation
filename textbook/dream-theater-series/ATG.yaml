@@ -38,11 +38,11 @@ chapters:
     title: "特異値による上界とrank安定性：相対誤差、閾値、分母の台帳"
   - id: ATG9
     path: textbook/volumes/dream_thater/計算系/ATG/ATG9
-    status: planned
+    status: completed
     title: "modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性"
   - id: ATG10
     path: textbook/volumes/dream_thater/計算系/ATG/ATG10
-    status: planned
+    status: completed
     title: "modularスペクトル点：通常のスペクトル点への制限・和と積・正規化"
   - id: ATG11
     path: textbook/volumes/dream_thater/計算系/ATG/ATG11
