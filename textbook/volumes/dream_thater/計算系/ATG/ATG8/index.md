@@ -3,13 +3,11 @@
 
 [前講の小行列式の整除下界](../ATG7/index.md#lem-atg7-minor-divisibility) は、近似行列の階数が低いほど非零小行列式が大きくなることを示しました。今回は逆に、小さいノルム誤差から小行列式の上界を作ります。二つの評価が両立する条件を解けば、近似テンソルの切断階数が元の切断階数から大きく落ちないことが分かります。
 
-一次資料：
-[Arithmetic tensor geometry, §2, Theorem (Rank under a norm error and a divisible error)](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L522)
-。
+一次資料：[Arithmetic tensor geometry, §2, Theorem (Rank under a norm error and a divisible error)](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L522)。
 
 ## 1. 消せる独立方向の数
 
-[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と誤差平均から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると、$B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の行列に対してもこの計算が成立します。
+[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と誤差平均から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると、$B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の行列に対してもこの計算が成立します。核とは $Bx=0$ となるベクトル全体の空間です。
 
 
 <a id="lem-atg8-kernel-error"></a>
@@ -79,7 +77,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[特異値分解](../../../基礎科目/F0/F0-00F2/index.md#thm-f0-00f2-svd) により、正規直交基底 $u_i,v_i$ と非負の特異値 $\sigma_i$ を使って $M=U\Sigma V^{\mathsf T}$ と書けます。$U,V$ は直交行列、$\Sigma$ は対角行列です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置不変性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) により、$\det(U^{\mathsf T}U)=(\det U)^2=1$、$V^{\mathsf T}V=I_s$ から $(\det V)^2=1$ も得られます。従って
+[特異値分解](../../../基礎科目/F0/F0-00F2/index.md#thm-f0-00f2-svd) では正の特異値に対応する左右の正規直交系が得られます。右側は $M^{\mathsf T}M$ の正規直交固有基底を用い、零特異値の方向では $\|Mv_i\|^2=0$ です。左側の正規直交系も [正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の実数の場合の構成で全空間の基底へ延長します。これにより零特異値も含む $s$ 本の左右の基底 $u_i,v_i$ が揃い、$Mv_i=\sigma_i u_i$ です。列を並べた行列を $U,V$ とすれば $MV=U\Sigma$、右から $V^{\mathsf T}$ を掛けると $M=U\Sigma V^{\mathsf T}$ です。$U,V$ は直交行列、$\Sigma$ は対角行列です。[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) と [転置不変性](../../../基礎科目/LA/LA3B/index.md#thm-la3b-det-transpose) により、$\det(U^{\mathsf T}U)=(\det U)^2=1$、$V^{\mathsf T}V=I_s$ から $(\det V)^2=1$ も得られます。従って
 
 $$
 |\det M|=\prod_{i=1}^s\sigma_i.
@@ -122,7 +120,7 @@ Y=Z+G+E,\quad Z\in 2^{-b}\mathbb Z,\quad
 G\in2^q\mathbb Z,\quad \|E\|_F\le\epsilon\|Y\|_F.
 $$
 
-> 格子条件は成分ごとに課す。任意の非自明な切断による平坦化を $F$ とし、$r=\operatorname{rank}F(Y)$、$R=\operatorname{rank}F(Z)$ とする。このとき
+> 格子条件は成分ごとに課す。地点集合を両側非空の二集合に分ける任意の切断による平坦化を $F$ とし、$r=\operatorname{rank}F(Y)$、$R=\operatorname{rank}F(Z)$ とする。このとき
 
 $$
 R\ge (1-\epsilon^2)r\,
@@ -280,7 +278,7 @@ $1>\log_2(1+\epsilon/\sqrt{1-\epsilon^2})$ は $2>1+\epsilon/\sqrt{1-\epsilon^2}
 
 - Level: B
 
-$B=I_9-E$、$\|E\|_F\le1$ とします。$B$ の階数と、その任意の非零な位数8の小行列式 $D$ の上界を求めてください。
+$B=I_9-E$、$\|E\|_F\le1$ とします。$B$ の階数の下界と、その任意の非零な位数8の小行列式 $D$ の絶対値の上界を求めてください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -298,7 +296,7 @@ $$
 
 - Level: B
 
-二誤差分解の分母を評価します。$Z=AB+C$ の行列積の内側の次元を $d\ge1$ とし、$A,B,C$ の成分の分母指数がそれぞれ $a,b,c\ge0$ 以下なら $Z$ の分母指数を求めてください。
+二誤差分解の分母を評価します。$Z=AB+C$ の行列積の内側の次元を $d\ge1$ とし、$A,B,C$ の成分の分母指数がそれぞれ $a,b,c\ge0$ 以下なら $Z$ の分母指数の上界を求めてください。
 
 <!-- solution-start -->
 **詳細解答**

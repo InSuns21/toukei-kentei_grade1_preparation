@@ -3,13 +3,11 @@
 
 [前講の跡から二誤差への分解](../ATG6/index.md#prop-atg6-trace-two-errors) では、実ノルムの小さい誤差と $2^q$ の整数倍の誤差を分離しました。今度は、その二つを許しても共有添字の情報量をどこまで保たなければならないかを調べます。合同成分は大きくてもよく、それ自身が高い階数を持つ場合もあります。そこで行列式を展開し、近似側の階数だけを取り出します。
 
-一次資料：
-[Arithmetic tensor geometry, §2, Theorem (Rank under a norm error and a divisible error)](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L522)
-。
+一次資料：[Arithmetic tensor geometry, §2, Theorem (Rank under a norm error and a divisible error)](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L522)。
 
 ## 1. 切断した行列に並ぶ単位行列
 
-[共有添字テンソル](../../MMX/MMX8/index.md#def-mmx8-shared-label) の積を $Y=\bigboxtimes_\nu D_{I_\nu}(d_\nu)$ とします。各ラベル $\nu$ の値は $1,\ldots,d_\nu$ から一つ選び、地点集合 $I_\nu$ のすべてのコピーが一致するときだけ係数が1です。積の係数は各ラベルの係数の積です。地点を空でない二集合 $S_1,S_2$ に分け、[テンソルの平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) によって左側の添字の組を行、右側の添字の組を列にまとめます。両側に現れるラベルを横断ラベルと呼びます。
+[共有添字テンソル](../../MMX/MMX8/index.md#def-mmx8-shared-label) の積を $Y=\bigboxtimes_\nu D_{I_\nu}(d_\nu)$ とします。各ラベル $\nu$ の値は $1,\ldots,d_\nu$ から一つ選び、地点集合 $I_\nu$ のすべてのコピーが一致するときだけ係数が1です。積の係数は各ラベルの係数の積です。地点を空でない二集合 $S_1,S_2$ に分け、[テンソルの平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) によって左側の添字の組を行、右側の添字の組を列にまとめます。この平坦化を $F$ と書きます。両側に現れるラベルを横断ラベルと呼びます。Frobenius ノルム $\|Y\|_F$ は全係数の絶対値の二乗和の平方根です。
 
 例えば $D_{ab}(2)\boxtimes D_a(2)$ を $a|b$ で切ります。左だけのラベルを $i$、横断ラベルを $j$ として行を $(i,j)=(1,1),(1,2),(2,1),(2,2)$ の順に置くと、
 
@@ -27,7 +25,7 @@ $$
 >
 > 有限地点集合 $S$ 上の共有添字テンソルの積 $Y$ を、$S=S_1\sqcup S_2$（両側非空）の切断で平坦化する。横断ラベルの次元の積を $r$、左だけ・右だけにあるラベルの次元の積をそれぞれ $u,v$ とする。空積は1とする。
 >
-> 不一致による零行・零列を除き、行列の行と列を並べ替えると、$u$ 行 $v$ 列のブロックがすべて $r$ 次単位行列 $I_r$ となる。特に
+> この平坦化を $F$ とする。不一致による零行・零列を除き、行と列を並べ替えると、縦に $u$ 個、横に $v$ 個のブロックが並び、各ブロックが $r$ 次単位行列 $I_r$ となる。特に
 
 $$
 \operatorname{rank} F(Y)=r,\qquad
@@ -60,7 +58,7 @@ $$
 \le \|E\|_F^2\le \epsilon^2uvr.
 $$
 
-ここで [単位行列ブロック表示](#prop-atg7-identity-blocks) のノルム公式を使いました。もしすべてのブロックで二乗ノルムが $\epsilon^2r$ より大きければ、左辺は $\epsilon^2uvr$ より大きくなり矛盾します。従って少なくとも一つについて
+ここで [共有添字積の単位行列ブロック表示](#prop-atg7-identity-blocks) による等式 $\|Y\|_F^2=uvr$ を使いました。もしすべてのブロックで二乗ノルムが $\epsilon^2r$ より大きければ、左辺は $\epsilon^2uvr$ より大きくなり矛盾します。従って少なくとも一つについて
 
 $$
 B=Z_0+G_0=I_r-E_0,\qquad
@@ -161,7 +159,7 @@ $k=\min(1,3)=1$ です。[整除下界](#lem-atg7-minor-divisibility) の指数�
 
 - Level: A
 
-$Z=\operatorname{diag}(1/8,0)$、$G=\operatorname{diag}(0,16)$ の行列式を計算し、$b=3,q=4$ で下界と比較してください。
+$Z=\operatorname{diag}(1/8,0)$、$G=\operatorname{diag}(0,16)$ の和 $Z+G$ の行列式を計算し、$b=3,q=4$ で下界と比較してください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -189,7 +187,7 @@ $Z=I_2/4$、$G=0$ とします。$b=2,q=5$ に対して位数2の下界が $q$ �
 
 - Level: B
 
-$r=4,u=2,v=3$ で $\epsilon=1/2$ とします。六つのブロックのうち一つで $\|E_0\|_F\le1$ となることを示してください。
+単位行列ブロック表示の $r=4,u=2,v=3$ に対し、誤差が $\|E\|_F\le\|Y\|_F/2$ を満たすとします。六つのブロックのうち一つで $\|E_0\|_F\le1$ となることを示してください。
 
 <!-- solution-start -->
 **詳細解答**
