@@ -5,3 +5,5 @@
 2. [ATG2 平面配置と幾何費用：半周長とスペクトル価格](textbook/volumes/dream_thater/計算系/ATG/ATG2/index.md)
 3. [ATG3 スペクトル汎関数の互換性：TSP11–12、MMX9のスケールと自明因子の追加・削除を照合](textbook/volumes/dream_thater/計算系/ATG/ATG3/index.md)
 4. [ATG4 幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認](textbook/volumes/dream_thater/計算系/ATG/ATG4/index.md)
+5. [ATG5 数体の高さ・積公式：ANF2/5/9–12/19を使い、局所次数と分母の寄与を有理数・二次体で計算](textbook/volumes/dream_thater/計算系/ATG/ATG5/index.md)
+6. [ATG6 局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く](textbook/volumes/dream_thater/計算系/ATG/ATG6/index.md)
