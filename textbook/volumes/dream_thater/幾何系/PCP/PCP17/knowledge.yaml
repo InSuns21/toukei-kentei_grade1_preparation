@@ -1,7 +1,7 @@
 chapter: PCP17
 scope: dream-theater
 coverage: complete
-prerequisites: [PCP13, PCP14, RFL6]
+prerequisites: [PCP13, PCP14, PCP16, RFL6, RFL12, RFL14, GEO13]
 forward_references: []
 concepts:
   - id: perelman.warped-cap
@@ -13,7 +13,7 @@ concepts:
     name: "回転対称計量の断面曲率"
     kind: theorem
     introduction: formal
-    requires: [perelman.warped-cap]
+    requires: [perelman.warped-cap, geometry.koszul-formula]
   - id: perelman.cap-construction
     name: "円柱端を持つ非負曲率capの構成"
     kind: theorem
