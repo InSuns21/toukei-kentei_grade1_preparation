@@ -1,0 +1,31 @@
+chapter: PCP14
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP12, PCP13, RFL15]
+forward_references: []
+concepts:
+  - id: perelman.epsilon-neck
+    name: "ε-neck"
+    kind: definition
+    introduction: formal
+    requires: [perelman.kappa-scaling-invariance]
+  - id: perelman.strong-epsilon-neck
+    name: "strong ε-neck"
+    kind: definition
+    introduction: formal
+    requires: [perelman.epsilon-neck, perelman.kappa-scaling-invariance]
+  - id: perelman.epsilon-cap
+    name: "ε-cap"
+    kind: definition
+    introduction: formal
+    requires: [perelman.epsilon-neck]
+  - id: perelman.kappa-normalized-compactness
+    name: "3次元κ解の規格化コンパクト性"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.three-dimensional-kappa-solution, perelman.kappa-bounded-distance-curvature]
+  - id: perelman.kappa-canonical-neighborhoods
+    name: "3次元κ解の標準近傍"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.epsilon-neck, perelman.strong-epsilon-neck, perelman.epsilon-cap, perelman.kappa-normalized-compactness, perelman.asymptotic-shrinker-existence]
