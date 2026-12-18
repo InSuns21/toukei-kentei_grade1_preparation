@@ -50,11 +50,19 @@ $i\ge2$ なら $h_2(i)\le i+2$、$p>2$ なら $h_p(i)\le i+3$ です。前者は
 <!-- formal-statement-start -->
 > **命題（消去整数の付値予算）**
 >
-> $A$ を有限Abel $p$ 群、$f:A\to B$ をAbel群の準同型とする。$r=\dim_{\mathbb F_p} A/pA$ とし、正整数 $J$ が $f(A)$ を、$p^h$ が $\ker f$ を消去すると仮定する。$h$ は非負整数とする。このとき
+> $A$ を有限Abel $p$ 群、$f:A\to B$ をAbel群の準同型とする。
+> 生成元数を $r=\dim_{\mathbb F_p} A/pA$ とする。
+> 正整数 $J$ と非負整数 $h$ が
 >
-> $$
-> \log|A|\le r(h+v_p(J))\log p .
-> $$
+$$
+Jf(A)=0,\qquad p^h\ker f=0
+$$
+>
+> を満たすと仮定する。このとき
+>
+$$
+\log|A|\le r(h+v_p(J))\log p .
+$$
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -85,10 +93,10 @@ $H$ をレベル3合同部分群、$I=[\mathrm{GL}_N(\mathcal O_L):H]$、$T=|H_i
 >
 > 素数 $p$、整数 $i\ge2,I,T\ge1,u\ge4$、実数 $Y\ge\log2$、$B\ge1$、有限Abel $p$ 群 $A$ を取り、次を仮定する。
 >
-> $$
-> r\le u^4Y,\quad \log B\le u^{23}Y,\quad
-> (i+4)\log p+\log I+\log T\le Bu^3.
-> $$
+$$
+r\le u^4Y,\quad \log B\le u^{23}Y,\quad
+(i+4)\log p+\log I+\log T\le Bu^3.
+$$
 >
 > ただし $r=\dim_{\mathbb F_p}A/pA$ であり、$p^{i+4}IT$ が $A$ を消去するとする。このとき $\log|A|\le\exp(u^{24}Y)$。
 <!-- formal-statement-end -->
@@ -175,11 +183,19 @@ $$
 <!-- formal-statement-start -->
 > **命題（奇成分の共通整数の積評価）**
 >
-> $N\ge1,t\ge1$ を整数、$y=N+t+3$ とし、$0<e<t$ の各整数に対し $1\le X_e\le2^{y^6}$ とする。$Y_e=16\varphi(N)X_e^2$、正整数 $h$ に対して $X=h\prod_{0<e<t}Y_e^{y^{20}}$ と置く。このとき
+> $N\ge1,t\ge1$ を整数、$y=N+t+3$ とする。
+> $0<e<t$ の各整数に対し $1\le X_e\le2^{y^6}$ とする。
+> 正整数 $h$ に対し
 >
-> $$
-> X\le h2^{4y^{27}}
-> $$
+$$
+Y_e=16\varphi(N)X_e^2,\qquad X=h\prod_{0<e<t}Y_e^{y^{20}}
+$$
+>
+> と置く。このとき
+>
+$$
+X\le h2^{4y^{27}}
+$$
 >
 > であり、任意の素数 $\ell$ について $v_\ell(Y_e^{y^{20}})\le v_\ell(X)$ および $v_\ell(h)\le v_\ell(X)$ が成立する。
 <!-- formal-statement-end -->
