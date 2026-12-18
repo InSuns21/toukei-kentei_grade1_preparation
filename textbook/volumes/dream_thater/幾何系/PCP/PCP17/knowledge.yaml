@@ -1,0 +1,36 @@
+chapter: PCP17
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP13, PCP14, RFL6]
+forward_references: []
+concepts:
+  - id: perelman.warped-cap
+    name: "回転対称cap計量"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: perelman.warped-curvature
+    name: "回転対称計量の断面曲率"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.warped-cap]
+  - id: perelman.cap-construction
+    name: "円柱端を持つ非負曲率capの構成"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.warped-curvature]
+  - id: perelman.standard-solution
+    name: "標準解"
+    kind: definition
+    introduction: formal
+    requires: [perelman.cap-construction]
+  - id: perelman.standard-lifetime
+    name: "標準解の寿命と曲率下界"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.standard-solution, perelman.kappa-asymptotic-volume-ratio-zero, geometry.bishop-gromov-volume-comparison]
+  - id: perelman.scaled-persistence
+    name: "尺度付き標準解の存続と曲率"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.standard-lifetime, perelman.kappa-scaling-invariance]
