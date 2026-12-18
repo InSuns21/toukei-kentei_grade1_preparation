@@ -2,7 +2,7 @@ id: PCP13
 title: "非コンパクトkappa解の漸近縮小解・体積比"
 volume: foundations
 status: supplementary
-prerequisites: [PCP9, PCP11, PCP12, RCG4]
+prerequisites: [PCP9, PCP11, PCP12, RCG4, ATOP34]
 official_scope: []
 learning_objectives:
   - 漸近縮小解の存在証明で簡約距離評価と非崩壊を使える
