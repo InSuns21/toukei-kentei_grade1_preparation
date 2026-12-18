@@ -1,0 +1,23 @@
+chapter: ATG5
+scope: dream-theater
+coverage: complete
+prerequisites: [ATG4, ANF2, ANF5, ANF9, ANF10, ANF11, ANF12, ANF19]
+concepts:
+  - id: arithmetic-tensor.scalar-logarithmic-height
+    name: 数体上のスカラーの対数高さ
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（数体上のスカラーの対数高さ）"]
+    requires: [number-theory.global-product-formula, number-theory.local-ef-identity, number-theory.minkowski-number-field-embedding]
+  - id: arithmetic-tensor.rational-height-denominator
+    name: 有理数の高さと既約分母
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有理数の高さと既約分母）"]
+    requires: [arithmetic-tensor.scalar-logarithmic-height, number-theory.p-adic-valuation]
+  - id: arithmetic-tensor.scalar-height-rules
+    name: 固定数体での高さの演算評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（固定数体での高さの演算評価）"]
+    requires: [arithmetic-tensor.scalar-logarithmic-height, number-theory.global-product-formula]

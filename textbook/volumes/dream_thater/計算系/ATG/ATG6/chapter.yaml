@@ -1,0 +1,22 @@
+id: ATG6
+title: "局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く"
+volume: foundations
+status: supplementary
+prerequisites: [ATG5, ANF2, ANF9, ANF11, ANF19]
+official_scope: []
+learning_objectives:
+  - "二進有理数の分母と実絶対値を別々に制御できる"
+  - "実ノルム誤差と整数合同による誤差の違いを検算できる"
+  - "数体の跡から二誤差の分解を導き、乗数と共役の効果を説明できる"
+definitions:
+  - { id: ATG6-DEF-01, name: "二進有理数とその大きさ制約" }
+  - { id: ATG6-DEF-02, name: "二進格子での合同" }
+theorems:
+  - { id: ATG6-LEM-01, name: "二進格子上の非零差の下界" }
+  - { id: ATG6-PROP-01, name: "跡から二誤差への分解" }
+canonical_examples: ["実距離と2進距離の反転","奇素数と2での合同の違い","二次体の跡と二誤差","複素共役対"]
+problem_patterns: [ATG6-A01, ATG6-A02, ATG6-A03, ATG6-A04, ATG6-B01, ATG6-B02, ATG6-B03, ATG6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
