@@ -1,0 +1,24 @@
+id: AQG27
+title: "観測量代数と源変形"
+volume: foundations
+status: supplementary
+prerequisites: [AQG24, AQG26, OA3, OA5]
+official_scope: []
+learning_objectives:
+  - 簡約作用への源の符号とユニタリな源変形を導出する
+  - 源の一次・二次微分から時間順序付き挿入を計算する
+  - 時間分離の合成と基準作用・境界位相の同定を証明する
+  - 許容表現を仮定して普遍C*環の構成と状態の選択を区別する
+definitions:
+  - { id: AQG27-DEF-01, name: 源変形演算子 }
+theorems:
+  - { id: AQG27-PROP-01, name: 源微分による挿入 }
+  - { id: AQG27-PROP-02, name: 時間分離した源の合成 }
+  - { id: AQG27-PROP-03, name: 基準作用の変更と境界位相 }
+  - { id: AQG27-THM-01, name: 源関係の普遍ノルムによる完備化 }
+canonical_examples: [二準位の源, 非可換な時間順序, 背景源の補正, 境界位相, 対角代数]
+problem_patterns: [AQG27-A01, AQG27-A02, AQG27-A03, AQG27-A04, AQG27-B01, AQG27-B02, AQG27-B03, AQG27-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

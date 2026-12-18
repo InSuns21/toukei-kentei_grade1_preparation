@@ -1,0 +1,35 @@
+chapter: AQG27
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG24, AQG26, OA3, OA5]
+concepts:
+  - id: aqg.source-deformation-unitary
+    name: 源変形演算子
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（源変形演算子）]
+    requires: [operator-algebra.unitary-element, aqg.time-dependent-reduced-hamiltonian]
+  - id: aqg.source-insertion-derivative
+    name: 源微分による挿入
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（源微分による挿入）]
+    requires: [aqg.source-deformation-unitary]
+  - id: aqg.source-causal-factorization
+    name: 時間分離した源の合成
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時間分離した源の合成）]
+    requires: [aqg.source-deformation-unitary]
+  - id: aqg.relative-source-reference
+    name: 基準作用の変更と境界位相
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（基準作用の変更と境界位相）]
+    requires: [aqg.source-causal-factorization, aqg.matched-internal-boundary-cancellation]
+  - id: aqg.source-universal-completion
+    name: 源関係の普遍ノルムによる完備化
+    kind: theorem
+    introduction: formal
+    introduction_aliases: [定理（源関係の普遍ノルムによる完備化）]
+    requires: [aqg.source-deformation-unitary, operator-algebra.cstar-algebra]

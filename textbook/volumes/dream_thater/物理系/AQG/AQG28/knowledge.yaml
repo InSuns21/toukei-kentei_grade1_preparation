@@ -1,0 +1,29 @@
+chapter: AQG28
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG27, AQG22, AQFT6]
+concepts:
+  - id: aqg.finite-mode-common-domain-ccr
+    name: 有限正準モードの共通定義域での交換子
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限正準モードの共通定義域での交換子）]
+    requires: [aqg.reduced-form-matrix-inverse, aqft.weyl-ccr]
+  - id: aqg.smeared-cutoff-bracket-limit
+    name: 二乗総和可能な源の括弧の極限
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二乗総和可能な源の括弧の極限）]
+    requires: [aqg.finite-mode-common-domain-ccr, aqft.weyl-ccr]
+  - id: aqg.quadratic-ordering-contact
+    name: 二次混合積の対称化と接触項
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二次混合積の対称化と接触項）]
+    requires: [aqg.finite-mode-common-domain-ccr, aqg.source-insertion-derivative]
+  - id: aqg.no-bounded-canonical-pair
+    name: 有界な正準対の不可能性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有界な正準対の不可能性）]
+    requires: [aqg.finite-mode-common-domain-ccr]
