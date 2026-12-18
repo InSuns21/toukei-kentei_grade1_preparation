@@ -1,0 +1,31 @@
+chapter: RHP46
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP26, RHP27, RHP45]
+forward_references: []
+concepts:
+  - id: rh-proof-study.point-component-vanishing
+    name: "点における成分消失条件"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.diagonal-adjoint-weights
+    name: "対角表現の随伴指標"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.component-local-nilradical
+    name: "成分消失と局所零根基"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.point-component-vanishing]
+  - id: rh-proof-study.finite-trace-tests
+    name: "有限次元空間の有限跡検査"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.divisible-finite-image
+    name: "可除群から有限群への像"
+    kind: proposition
+    introduction: formal
+    requires: []

@@ -45,3 +45,5 @@
 42. [RHP42 塔の定数項・交換恒等式と収束範囲](textbook/volumes/dream_thater/代数系/RHP/RHP42/index.md)
 43. [RHP43 Fockのhook数・Hall代数とGiambelli再帰](textbook/volumes/dream_thater/代数系/RHP/RHP43/index.md)
 44. [RHP44 深いレベルの高さ・補完基底と一様誤差](textbook/volumes/dream_thater/代数系/RHP/RHP44/index.md)
+45. [RHP45 指標の分離とSelmer窓の局所条件](textbook/volumes/dream_thater/代数系/RHP/RHP45/index.md)
+46. [RHP46 可約残余表現・階数3と階数4の保型性](textbook/volumes/dream_thater/代数系/RHP/RHP46/index.md)

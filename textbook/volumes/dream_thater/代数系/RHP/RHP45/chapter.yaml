@@ -1,0 +1,23 @@
+id: "RHP45"
+title: "指標の分離とSelmer窓の局所条件"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP23, RHP24, RHP25, RHP35]
+official_scope: []
+learning_objectives:
+  - "同一核の指標評価の繊維数を導く"
+  - "重複度を含むOneChar・Countの費用を計算する"
+  - "有限係数・可除係数と慣性の条件を区別する"
+  - "2進符号分解と同時捻りの条件を比較する"
+definitions:
+  - { id: RHP45-DEF-01, name: "指標評価の繊維" }
+theorems:
+  - { id: RHP45-PROP-01, name: "同一核の指標評価の重複数" }
+  - { id: RHP45-PROP-02, name: "重複度を含む付値予算" }
+  - { id: RHP45-PROP-03, name: "有限係数と可除係数の局所商" }
+canonical_examples: ["繊維の計算", "評価値の重複予算"]
+problem_patterns: [RHP45-A1, RHP45-A2, RHP45-A3, RHP45-A4, RHP45-B1, RHP45-B2, RHP45-B3, RHP45-B4, RHP45-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
