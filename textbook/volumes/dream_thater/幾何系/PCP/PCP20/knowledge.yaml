@@ -1,0 +1,31 @@
+chapter: PCP20
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP19, PCP17, PCP12, PCP15]
+forward_references: []
+concepts:
+  - id: perelman.unscathed
+    name: "手術の影響を受けない時空間領域"
+    kind: definition
+    introduction: formal
+    requires: [perelman.scaled-persistence]
+  - id: perelman.postsurgery-neighborhood
+    name: "手術直後の標準近傍"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.cap-gluing, perelman.epsilon-cap]
+  - id: perelman.short-curvature
+    name: "逆曲率による短時間上界"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.kappa-local-derivatives]
+  - id: perelman.cap-evolution
+    name: "手術capの局所時空間比較"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.unscathed, perelman.cap-gluing, perelman.standard-lifetime, perelman.short-curvature, perelman.postsurgery-neighborhood]
+  - id: perelman.local-bounds
+    name: "手術cap近傍の曲率と時間尺度"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.cap-evolution, perelman.scaled-persistence]
