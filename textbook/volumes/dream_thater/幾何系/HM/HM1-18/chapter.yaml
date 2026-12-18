@@ -1,0 +1,23 @@
+id: "HM1-18"
+title: "一般Calabi–Yauへの拡張の限界、Kontsevich予想の正確な射程、総合演習"
+volume: foundations
+status: supplementary
+prerequisites: [HM1-17, CATB7-05, MIR1-03, MIR2-12]
+official_scope: []
+learning_objectives:
+  - KontsevichのHMS予想の圏と係数を特定し数値的ミラー対称性と区別できる
+  - Fermat五次超曲面の正則球面からトーラスの無泡論法の限界を説明できる
+  - 座標原点加群の自由分解を構成し全次数の自己Extを導出できる
+  - 曲率消去と射の擬同型および分裂生成の責務を区別できる
+  - 楕円曲線の評価錐と数値作用を照合し一般化の限界を説明できる
+definitions: []
+theorems:
+  - { id: HM1-18-PROP-01, name: "Fermat五次超曲面の正則球面" }
+  - { id: HM1-18-THM-01, name: "座標原点加群の自己Extの次元" }
+  - { id: HM1-18-PROP-02, name: "二成分の複体圏における生成の不足" }
+canonical_examples: [Fermat五次超曲面の直線, 三座標の自由分解, 双対数の関手, 二成分の複体圏, 点層の評価錐]
+problem_patterns: [HM1-18-A01, HM1-18-A02, HM1-18-A03, HM1-18-A04, HM1-18-B01, HM1-18-B02, HM1-18-B03, HM1-18-B04, HM1-18-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 2 }
