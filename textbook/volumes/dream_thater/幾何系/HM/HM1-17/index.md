@@ -138,7 +138,15 @@ HF^*(S,L)\otimes S \xrightarrow{\mathrm{ev}} L
 \longrightarrow (HF^*(S,L)\otimes S)[1].
 $$
 
-$HF^j$ の一つの基底元につき始域に $S[-j]$ が一つ入る。ここでは体係数、有限次元の射、通常のねじりに対応する自明な階数1局所系を軸に用いる。閉トーラスでは $\int_T dx\wedge dy=1$ である。一方、面積形式が $d\lambda$ なら境界がないためStokesの定理により積分は0になる。従って閉トーラスの面積形式はこの意味で完全ではない。
+$HF^j$ の一つの基底元につき始域に $S[-j]$ が一つ入る。ここでは体係数、有限次元の射、通常のねじりに対応する自明な階数1局所系を軸に用いる。閉トーラスでは $\int_T dx\wedge dy=1$ である。一方、トーラスの1形式 $\lambda$ を平面に持ち上げて $\lambda=A(x,y)dx+B(x,y)dy$ と書くと、係数 $A,B$ は各変数について周期1である。従って
+
+$$
+\int_{[0,1]^2}d\lambda
+=\int_0^1(B(1,y)-B(0,y))dy
+-\int_0^1(A(x,1)-A(x,0))dx=0.
+$$
+
+ここでは $d\lambda=(\partial B/\partial x-\partial A/\partial y)dx\wedge dy$ を積分した。従って閉トーラスの面積形式はこの意味で完全ではない。
 
 この定理の幾何的証明は Seidel, *Fukaya Categories and Picard–Lefschetz Theory*, §17j に委ねる。一点を除いたトーラスでの具体的な三曲線の三角形は [Lekili–Perutz (2011), PNAS 108, 8106–8113](https://doi.org/10.1073/pnas.1018918108) に論証がある。円板計数の比較、摂動、向き、コンパクト性はこの外部定理が担う。整数格子のせん断だけで三角形の完全性が証明されるわけではない。
 
