@@ -138,7 +138,7 @@ $$
 
 [有限正準モードの交換子](#prop-aqg28-finite-ccr)を使えば、$[a_jQ_j,d_kP_k]=i\hbar a_jd_k\delta_{jk}1$、$[b_jP_j,c_kQ_k]=-i\hbar b_jc_k\delta_{jk}1$ です。同種の項は零です。$k=j$ の項だけ残って $C_N$ の式になります。
 
-Cauchy–Schwarzの不等式から
+[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 \sum_{j>N}|a_jd_j|
