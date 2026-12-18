@@ -127,7 +127,7 @@ $$
 
 ## 3. 無限モードでの強収束
 
-[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルであるものを $\Omega$ とします。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない有界作用素を $E_N$ とします。
+[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)により、基準ベクトル $\Omega_j$ と有限個だけ異なる積ベクトルから固定面積のHilbert空間 $K$ を完備化できます。全ての因子が基準ベクトルであるものを $\Omega$ とします。最初の $N$ 因子だけを基準ベクトルに射影し、それより後は何もしない作用素を $E_N$ とします。有限積の内積の規則により各因子の射影は有限励起の線形包上で対称かつ二乗しても同じです。従って $\|E_N\xi\|^2=\langle\xi,E_N\xi\rangle\le\|\xi\|\|E_N\xi\|$ であり、ノルム1以下の有界作用素として完備化に延長できます。$E_N\Omega=\Omega$ なのでノルムは1です。
 
 <a id="prop-aqg32-vacuum-projection"></a>
 
@@ -167,6 +167,8 @@ $$
 ## 4. 全有界作用素の強閉包と純粋性
 
 有限モードの実記号による源が許され、その作用素が前節までの表現で実現されると仮定します。$B(K)$ は $K$ 上の有界線形作用素全体です。源の積・線形和・随伴・ノルム極限で作られる [単位的C*-部分代数](../../../解析系/OA/OA3/index.md#def-oa3-cstar-algebra) を $\mathcal B\subset B(K)$ とします。$S'$ は集合 $S$ の全作用素と可換な有界作用素全体（[可換子](../../../解析系/VN/VN2/index.md#def-vn2-commutant)）、$S''=(S')'$ は二重可換子です。[生成されたvon Neumann環](../../../解析系/VN/VN2/index.md#def-vn2-generated-von-neumann-algebra)を $\mathcal M=\mathcal B''$ とします。これは [二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant) によって $\mathcal B$ の強閉包です。
+
+ここで [状態](../../../解析系/OA/OA5/index.md#def-oa5-state) は正で単位元での値が1の線形汎関数です。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。単位ベクトル $\Omega$ のベクトル状態は $\omega(a)=\langle\Omega,a\Omega\rangle$ です。
 
 <a id="prop-aqg32-source-factor"></a>
 
@@ -209,7 +211,7 @@ $$
 
 $\|(T-TP_n)\xi\|\le\|T\|\|(I-P_n)\xi\|\to0$ なので強閉性から $T\in\mathcal M$ です。有限次元の場合は全基底を取れば完了します。
 
-純粋性も確認します。[状態](../../../解析系/OA/OA5/index.md#def-oa5-state) は正で単位元での値が1の線形汎関数です。純粋状態とは、二つの状態を正の重みで平均して元の状態を表した場合、両方とも元の状態に一致するものです。具体的に $\omega(a)=\langle\Omega,a\Omega\rangle$ を
+純粋性も確認します。具体的に $\omega(a)=\langle\Omega,a\Omega\rangle$ を
 
 $$
 \omega=t\omega_1+(1-t)\omega_2,\qquad 0<t<1
@@ -249,7 +251,7 @@ $$
 =\langle x^*a\Omega,Cb\Omega\rangle.
 $$
 
-稠密性から $Cx=xC$。$x_\alpha\in\mathcal B$ が $T\in B(K)$ に強収束するとき、$Cx_\alpha\xi\to CT\xi$（$C$ は有界）、$x_\alpha C\xi\to TC\xi$ ですから $CT=TC$ です。従って $C$ は $B(K)$ の全作用素と可換です。[VN7の全有界作用素環はfactor](../../../解析系/VN/VN7/index.md#thm-vn7-bh-factor)より $C=cI$、$\omega_1(1)=1$ から $c=1$ です。従って $\omega_1=\omega$ であり、分解式から $\omega_2=\omega$。非自明な凸分解はありません。
+稠密性から $Cx=xC$。$x_\alpha\in\mathcal B$ が $T\in B(K)$ に強収束するとき、$Cx_\alpha\xi\to CT\xi$（$C$ は有界）、$x_\alpha C\xi\to TC\xi$ ですから $CT=TC$ です。従って $C$ は $B(K)$ の全作用素と可換です。$C\in B(K)$ なので中心に属し、[VN7の全有界作用素環はfactor](../../../解析系/VN/VN7/index.md#thm-vn7-bh-factor)より $C=cI$、$\omega_1(1)=1$ から $c=1$ です。従って $\omega_1=\omega$ であり、分解式から $\omega_2=\omega$。非自明な凸分解はありません。
 <!-- proof-end -->
 
 この結果と [AQG30の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) を組み合わせると、固定面積の準備を全代数の表現へ保つことができます。ただし純粋状態の延長の存在はC*-代数の別の定理を要し、延長が一意であることや、異なる選択で同じ重力理論を得ることまではここから分かりません。
