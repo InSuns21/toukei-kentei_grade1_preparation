@@ -50,7 +50,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（JT光線の時計と幅の対応）**
-> 上記の二次元計量、切断面の比率 $0<\epsilon<1$、幅 $w>0$ のもとで、規格化した時計の読みは
+> 曲率半径 $L>0$ の二次元計量 $g=L^2\sec^2\sigma(-d\tau^2+d\sigma^2)$ を取る。幅 $w>0$ の対称ダイヤモンドで、切断面の外向き距離を $\lambda_c=\epsilon w/2$、$0<\epsilon<1$ とする。そこで $u=0$、$d\lambda/du=1$ と規格化したアフィン光線の角での読みは
 
 $$
 U(w)=L\frac{\sinh x-\sinh(\epsilon x)}{\cosh(\epsilon x)},
