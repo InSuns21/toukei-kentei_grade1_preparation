@@ -4,28 +4,46 @@
 
 ## 1. 古典的な積を量子化する
 
-一正準対で $Q\psi(x)=x\psi(x)$、$P\psi(x)=-i\hbar\psi'(x)$ と置きます。[AQG28の共通定義域での交換子](../AQG28/index.md#prop-aqg28-finite-ccr)は、全ての導関数が急減少する滑らかな関数からなる[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz) $\mathcal S(\mathbb R)$ 上で $QP-PQ=i\hbar$ です。この空間は $Q,P$ の作用で保たれ、有限回の積が意味を持ちます。最大定義域での位置・運動量作用素の自己共役性は [QM5の位置作用素](../../../解析系/QM/QM5/index.md#thm-qm5-position-self-adjoint) と [運動量のFourier表示](../../../解析系/QM/QM5/index.md#thm-qm5-momentum-fourier) で確認しました。
+一正準対で $Q\psi(x)=x\psi(x)$、$P\psi(x)=-i\hbar\psi'(x)$ と置きます。ここで $\psi'=d\psi/dx$ です。全ての導関数が急減少する滑らかな関数からなる[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz) $\mathcal S(\mathbb R)$ を共通定義域にします。[AQG28の共通定義域での交換子](../AQG28/index.md#prop-aqg28-finite-ccr) はコンパクト台の滑らかな関数上で証明しましたが、Schwartz空間でも乗算・微分で空間が保たれ、積の微分から
 
-[AQG28の二次混合積の対称化](../AQG28/index.md#prop-aqg28-ordering)により、古典的な $qp$ の対称な量子化は $(QP+PQ)/2$ です。三次以上でも全ての順序を同じ重みで平均すると、古典的には同じ単項式に一つの演算子を対応させられます。これを多項式に線形に延長します。以下の命題ではこの対応を $\mathcal Q$ と書きます。
+$$
+(QP-PQ)\psi=-i\hbar x\psi'+i\hbar(x\psi)'=i\hbar\psi
+$$
+
+です。部分積分の境界項も急減少性により零なので、両作用素はこの空間上で対称です。以下、恒等作用素を $I$ と書きます。最大定義域での位置・運動量作用素の自己共役性は [QM5の位置作用素](../../../解析系/QM/QM5/index.md#thm-qm5-position-self-adjoint) と [運動量のFourier表示](../../../解析系/QM/QM5/index.md#thm-qm5-momentum-fourier) で確認しました。
+
+[AQG28の二次混合積の対称化](../AQG28/index.md#prop-aqg28-ordering)と同じ計算をこの共通定義域で行うと、古典的な位置・運動量の変数 $q,p$ の積 $qp$ の対称な量子化は $(QP+PQ)/2$ です。三次以上でも全ての順序を同じ重みで平均すると、古典的には同じ単項式に一つの演算子を対応させられます。これを多項式に線形に延長します。以下の命題ではこの対応を $\mathcal Q$ と書きます。
 
 <a id="def-aqg31-polynomial-weyl"></a>
 
 <!-- formal-statement-start -->
 > **定義（多項式のWeyl順序）**
-> $q,p$ を一正準対の古典変数とし、$Q,P$ は $\mathcal S(\mathbb R)$ 上の乗算・微分作用素とする。$\mathcal Q(q^mp^n)$ を、$m$ 個の $Q$ と $n$ 個の $P$ の異なる並べ方の作用素積をすべて足し、並べ方の数 $\binom{m+n}{m}$ で割ったものとする。定数1は恒等作用素に写し、多項式全体には線形に延長する。
+> $q,p$ を一正準対の古典変数とする。Schwartz空間 $\mathcal S(\mathbb R)$ 上の作用素を
+
+$$
+Q\psi=x\psi,\qquad P\psi=-i\hbar\,\frac{d\psi}{dx}
+$$
+
+> とする。非負整数 $m,n$ について、$m$ 個の $Q$ と $n$ 個の $P$ の異なる並べ方からなる集合を $\mathcal W_{m,n}$ とする。各並べ方を作用素積として
+
+$$
+\mathcal Q(q^mp^n)=\frac{1}{\binom{m+n}{m}}\sum_{W\in\mathcal W_{m,n}}W
+$$
+
+> と定める。分母は並べ方の数である。定数1は恒等作用素に写し、多項式全体には線形に延長する。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-aqg31-polynomial-weyl -->
-**定義の確認**。 $q^2p$ なら並べ方は $QQP,QPQ,PQQ$ の3通りです。交換関係を使うと $QPQ=Q^2P-i\hbar Q$、$PQ^2=Q^2P-2i\hbar Q$ となるので
+**定義の確認**。 $q^2p$ なら並べ方は $QQP,QPQ,PQQ$ の3通りです。上で共通定義域へ拡張した [交換関係](../AQG28/index.md#prop-aqg28-finite-ccr) を使うと $QPQ=Q^2P-i\hbar Q$、$PQ^2=Q^2P-2i\hbar Q$ となるので
 
 $$
 \mathcal Q(q^2p)=Q^2P-i\hbar Q.
 $$
 
-各積はSchwartz空間を保ち、平均の係数は合計1です。実係数単項式の場合、内積の中で随伴を取ると積の順序が逆転しますが、逆転は並べ方の置換なので平均が不変です。これは共通定義域上での対称性であり、最大定義域での自己共役性とは区別します。
+各積はSchwartz空間を保ち、平均の係数は合計1です。例えば定数項を含む $2+3q^2p$ なら線形延長は $2I+3(Q^2P-i\hbar Q)$ となり、定数1の規則も確認できます。実係数単項式の場合、内積の中で随伴を取ると積の順序が逆転しますが、逆転は並べ方の置換なので平均が不変です。これは共通定義域上での対称性であり、最大定義域での自己共役性とは区別します。
 <!-- definition-example-end -->
 
-古典的には $fg=gf$ でも演算子積は一般に交換しません。そこで $\mathcal Q(f)\mathcal Q(g)$ に対応する古典側の積を求めます。
+古典的には $fg=gf$ でも演算子積は一般に交換しません。そこで $\mathcal Q(f)\mathcal Q(g)$ に対応する古典側の積を求めます。$\partial_q,\partial_p$ は他方の古典変数を固定した偏微分、上付きの非負整数は微分回数（0回なら恒等操作）を表します。
 
 <a id="prop-aqg31-polynomial-star"></a>
 
@@ -63,14 +81,26 @@ $$
 \frac{i^{m+n}}{m!n!}\mathcal Q(q^mp^n).
 $$
 
-[AQG28で確認したWeylの正準交換関係](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-weyl-ccr)をラベル $(\hbar a,\hbar b)$ に適用すると
+この形式級数に [Weylの正準交換関係](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-weyl-ccr) と同じ積の公式が成り立つことを、共通定義域上の代数計算で確認します。$X=i(aQ+bP)$、$Y=i(cQ+dP)$ と置くと
+
+$$
+[X,Y]=-i\hbar(ad-bc)I.
+$$
+
+補助形式変数 $\tau$ で微分すると、$e^{\tau X}Ye^{-\tau X}$ の導関数は $e^{\tau X}[X,Y]e^{-\tau X}=[X,Y]$ です。定数項は $Y$ なので、この共役は $Y+\tau[X,Y]$ です。したがって $F(\tau)=e^{\tau X}e^{\tau Y}$ は
+
+$$
+\frac{dF}{d\tau}=(X+Y+\tau[X,Y])F,\qquad F(0)=I
+$$
+
+を満たします。交換子はスカラーなので $G(\tau)=e^{\tau(X+Y)+\tau^2[X,Y]/2}$ も同じ式を満たします。各次数の係数は微分方程式と定数項から順次一意に決まるため $F=G$ です。$a,b,c,d$ の各全次数で係数を比較して $\tau=1$ とすれば
 
 $$
 D(a,b)D(c,d)
 =e^{-i\hbar(ad-bc)/2}D(a+c,b+d).
 $$
 
-Schwartzベクトル上の有限階微分にこの関係を使えます。実際、乗算による位相と平行移動の微分はSchwartz関数の多項式倍と導関数になり、任意の有限階で二乗可積分です。
+この操作は有限次数ごとの等式であり、非有界作用素の指数の収束を必要としません。
 
 古典側で $f=e^{i(aq+bp)}$、$g=e^{i(cq+dp)}$ を形式的に代入します。微分によって $\partial_q f=iaf$、$\partial_p f=ibf$、$\partial_q g=icg$、$\partial_p g=idg$ となるため、第 $r$ 項の内側の和は $(-ad+bc)^r fg$ です。したがって
 
@@ -98,13 +128,19 @@ $$
 K_j(t)=-jA(t)-\frac{j^2}{2}B(t)+o(j^2)
 $$
 
-と書きます。$j$ は実数、$A(t),B(t)$ はそれぞれ負の一階・二階源微分を基準発展で共役したものです。基準発展での共役は $U_0(t,a)^*XU_0(t,a)$ の形で行います。符号は $i\hbar\partial_t U=HU$ とします。
+と書きます。$j$ は実数、$A(t),B(t)$ はそれぞれHamiltonianの負の一階・二階源微分を基準発展で共役したものです。$j$ で微分するときは $t$ を固定します。基準発展での共役は $U_0(t,a)^*XU_0(t,a)$ の形で行います。符号は $i\hbar\partial_t U=HU$ とします。$S_j(t)$ は時刻 $t$ までの相互作用表示の発展、$S_j$ は終点 $S_j(b)$ の略記です。プライムは時刻微分ではなく源についての微分を表します。
+
+$$
+S'_0=\left.\frac{dS_j(b)}{dj}\right|_{j=0},
+\qquad
+S''_0=\left.\frac{d^2S_j(b)}{dj^2}\right|_{j=0}
+$$
 
 <a id="prop-aqg31-second-source"></a>
 
 <!-- formal-statement-start -->
 > **命題（源の二階微分の接触項）**
-> 有限時間区間 $[a,b]$ で有界自己共役作用素値の連続関数 $K_j(t)$ が $j=0$ の近傍で作用素ノルムについて連続二階微分可能とし、$K_0(t)=0$ とする。$A(t)=-\partial_j K_0(t)$、$B(t)=-\partial_j^2 K_0(t)$ とし、Taylor展開の剰余は時間について一様とする。$S_j$ を $i\hbar\partial_t S_j(t)=K_j(t)S_j(t)$、$S_j(a)=I$ で定まる発展の終点での値とすると
+> 有限時間区間 $[a,b]$ で有界自己共役作用素値の関数 $K_j(t)$ が $j=0$ の近傍で $j$ について作用素ノルムで二階微分可能とし、$K_j(t)$ とその一階・二階源微分は $(j,t)$ についてノルム連続、$K_0(t)=0$ とする。$A(t)=-\partial_j K_j(t)|_{j=0}$、$B(t)=-\partial_j^2 K_j(t)|_{j=0}$ とする。$S_j$ を $i\hbar\partial_t S_j(t)=K_j(t)S_j(t)$、$S_j(a)=I$ で定まる発展の終点での値とすると
 
 $$
 S'_0=\frac{i}{\hbar}\int_a^b A(t)\,dt,
@@ -124,7 +160,29 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$S_j(t)=1-(i/\hbar)\int_a^t K_j(s)S_j(s)\,ds$ に右辺を反復代入します。$M_j=\sup_t\|K_j(t)\|$ とすると、第 $n$ 項のノルムは $(M_j(b-a)/\hbar)^n/n!$ 以下です。$M_j=O(|j|)$ なので3項以上の和は $O(|j|^3)$ です。従って
+発展の積分方程式
+
+$$
+S_j(t)=I-\frac{i}{\hbar}\int_a^t K_j(s)S_j(s)\,ds
+$$
+
+の右辺を反復代入します。$M_j=\sup_t\|K_j(t)\|$ とすると、第 $n$ 項のノルムは次の量以下です。
+
+$$
+\frac{(M_j(b-a)/\hbar)^n}{n!}
+$$
+
+$M_j=O(|j|)$ なので三次以上の和は $O(|j|^3)$ です。
+
+さらに源の原点近傍の閉区間と時間区間の積上で、生成子とその一階・二階源微分は共通の定数 $C\ge1$ でノルム有界です。第 $n$ 項の一階・二階微分のノルムは積の微分により、それぞれ次の量以下です。
+
+$$
+\frac{nC^n((b-a)/\hbar)^n}{n!},
+\qquad
+\frac{n^2C^n((b-a)/\hbar)^n}{n!}
+$$
+
+これらの級数は収束するので項別微分が二階まで可能です。従って終点の発展も二階微分可能であり、Taylor係数から導関数を読み取れます。従って
 
 $$
 S_j(b)=1-\frac{i}{\hbar}\int_a^b K_j(t)\,dt
@@ -175,7 +233,13 @@ $$
 
 と置きます。$\det L=1$、$D$ は正定値で $\det D=1$ なので $\bar q$ も正定値で行列式1です。逆に任意の対称正定値行列 $\bar q$ で行列式が1なら $a=\bar q_{11}>0$、$b=\bar q_{12}/a$ と取ると $\bar q_{22}=a^{-1}+ab^2$ となり、この形を尽くします。
 
-二方向の変分 $\delta,\delta'$ の内積を $\frac12\operatorname{Tr}(\bar q^{-1}\delta\bar q\,\bar q^{-1}\delta'\bar q)$ とします。積の微分と $\delta a=a\delta z^1$ から
+ここで二方向の変分 $\delta,\delta'$ は $z^1,z^2$ をそれぞれ指定した方向へ動かす方向微分であり、プライムは微分回数ではなく第二の方向を区別する印です。例えば $\delta a=a\delta z^1$、$\delta b=\delta z^2$ です。形状の内積を $\frac12\operatorname{Tr}(\bar q^{-1}\delta\bar q\,\bar q^{-1}\delta'\bar q)$ とします。積の微分により
+
+$$
+\delta\bar q=(\delta L)^{\mathsf T}DL+L^{\mathsf T}(\delta D)L+L^{\mathsf T}D\delta L.
+$$
+
+$\delta D=\operatorname{diag}(a\delta z^1,-a^{-1}\delta z^1)$、$\delta L\,L^{-1}=\begin{pmatrix}0&\delta z^2\\0&0\end{pmatrix}$ を代入すると
 
 $$
 L^{-\mathsf T}(\delta\bar q)L^{-1}
@@ -200,7 +264,7 @@ $$
 \delta z^1\delta' z^1+e^{2z^1}\delta z^2\delta' z^2
 $$
 
-となります。これが原論文(4.21)の形状変数の計量です。面積座標の変数を $v$ とすれば、同じ方向の変分を $\partial_v$ として用いたときのせん断に関係する積分は、原論文の規格化では
+となります。これが原論文(4.21)の形状変数の計量です。面積座標の変数を $v$ とし、積分内で動く同じ座標を $s$ と書きます。角方向の座標を固定して $\delta z^A=\delta'z^A=\partial_s z^A$ ($A=1,2$) とすると、上の内積は形状の変化速度の二乗になります。せん断に関係する積分は原論文の規格化では
 
 $$
 \Xi(v)=\frac14\int_\epsilon^v s
@@ -214,14 +278,14 @@ A=-i\hbar(x\partial_x+1/2),\qquad
 \mathcal Q(f^2)=A^2-\hbar^2 I/4.
 $$
 
-単位ノルムの滑らかなコンパクト台を持つ関数 $g$ を選び、$L>0$ に対して正の半直線で $\psi_L(x)=L^{-1/2}x^{-1/2}g((\log x)/L)$、それ以外で零とします。各 $L$ で台は原点から離れているので $\psi_L$ はSchwartz関数です。$y=\log x$、$dy=dx/x$ と変数変換すると
+単位ノルムの滑らかなコンパクト台を持つ関数 $g$ を選び、$L>0$ に対して正の半直線で $\psi_L(x)=L^{-1/2}x^{-1/2}g((\log x)/L)$、それ以外で零とします。各 $L$ で台は原点から離れているので $\psi_L$ はSchwartz関数です。$x>0$ 上で $y=\log x$ は全実数への可逆な変換で、$dy/dx=1/x>0$ です。置換積分で $dx/x=dy$ とすると
 
 $$
 \|\psi_L\|^2
 =\frac1L\int_{\mathbb R}|g(y/L)|^2\,dy=1.
 $$
 
-積の微分で $x\partial_x$ の $-1/2$ の項が相殺され、
+$g'$ は $g$ の引数についての導関数であり、連鎖律により $d[g((\log x)/L)]/dx=g'((\log x)/L)/(Lx)$ です。積の微分で $x\partial_x$ の $-1/2$ の項が相殺され、
 
 $$
 A\psi_L=-i\hbar L^{-3/2}x^{-1/2}g'((\log x)/L).
@@ -400,7 +464,7 @@ $$
 - 問題: $\mathcal Q(qp^2)$ を $QP^2$ と $P$ で表せ。
 
 <!-- solution-start -->
-**詳細解答。** 並べ方は $QP^2,PQP,P^2Q$ です。$PQ=QP-i\hbar I$ より $PQP=QP^2-i\hbar P$、$P^2Q=P(QP-i\hbar I)=QP^2-2i\hbar P$。平均は $QP^2-i\hbar P$ です。
+**詳細解答。** [多項式のWeyl順序](#def-aqg31-polynomial-weyl) に従うと、並べ方は $QP^2,PQP,P^2Q$ です。$PQ=QP-i\hbar I$ より $PQP=QP^2-i\hbar P$、$P^2Q=P(QP-i\hbar I)=QP^2-2i\hbar P$。平均は $QP^2-i\hbar P$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg31-a02"></a>
@@ -418,7 +482,14 @@ $$
 - 問題: $\hbar=1$、区間の長さ2、$K_j=-3jI-j^2I$ のとき $S'_0,S''_0$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $S_j=e^{i(6j+2j^2)}I$ なので $S'_0=6iI$、$S''_0=(4i+(6i)^2)I=(4i-36)I$。一次挿入の積だけでは $4iI$ が失われます。
+**詳細解答。** $S_j=e^{i(6j+2j^2)}I$ なので、$j$ について微分すると
+
+$$
+\frac{dS_j}{dj}=i(6+4j)S_j,\qquad
+\frac{d^2S_j}{dj^2}=(4i-(6+4j)^2)S_j.
+$$
+
+$j=0$ で $S'_0=6iI$、$S''_0=(4i-36)I$ です。一次挿入の積だけでは $4iI$ が失われます。
 <!-- solution-end -->
 
 <a id="ex-aqg31-a04"></a>
@@ -445,7 +516,13 @@ $$
 - 問題: $\hbar=1$、$A(t)=X$ が $0<t<1$、$A(t)=Y$ が $1<t<2$、$B=0$ とする。$X,Y$ は有界自己共役作用素とし、区分一定の発展 $S_j=e^{ijY}e^{ijX}$ の二階微分を計算せよ。
 
 <!-- solution-start -->
-**詳細解答。** 二つの指数を二次まで展開すると $S_j=I+ij(X+Y)-j^2(X^2/2+YX+Y^2/2)+O(j^3)$。よって $S''_0=-X^2-2YX-Y^2$。二重積分の各三角領域の面積は $1/2$、後半と前半を組み合わせる長方形の面積は1で、積は $YX$ です。$XY$ に取り替えると一般に値が変わります。
+**詳細解答。** 二つの指数を二次まで展開すると
+
+$$
+S_j=I+ij(X+Y)-j^2(X^2/2+YX+Y^2/2)+O(j^3).
+$$
+
+よって $S''_0=-X^2-2YX-Y^2$。[二階源微分の接触項の命題](#prop-aqg31-second-source) の積分表示と比較できます（この問題では区分一定の二つの発展を直接計算しており、切断時刻での連続性は仮定していません）。二重積分の各三角領域の面積は $1/2$、後半と前半を組み合わせる長方形の面積は1で、積は $YX$ です。$XY$ に取り替えると一般に値が変わります。
 <!-- solution-end -->
 
 <a id="ex-aqg31-b03"></a>
@@ -454,7 +531,7 @@ $$
 - 問題: A4のセルで $\epsilon=1/2$、$X_1=0,X_2=(\log 3)I$、$\psi=(1,2)^{\mathsf T}$ とする。時計形式と上下限を計算せよ。
 
 <!-- solution-start -->
-**詳細解答。** $R_1 a^{-1/2}\psi=(\sqrt2,0)^{\mathsf T}$、$R_2 a^{-1/2}\psi=(0,2\sqrt2)^{\mathsf T}$。指数の二乗の効果は第二セルで3倍です。よって $q_M=(2+3\cdot8)/2=13$。[時計形式の評価](#prop-aqg31-normalized-clock)の下限は $(1/2)4(5/2)=5$、上限は $3\cdot5=15$。確かに $5\le13\le15$ です。
+**詳細解答。** [A4の結果](#ex-aqg31-a04) を使うと $R_1 a^{-1/2}\psi=(\sqrt2,0)^{\mathsf T}$、$R_2 a^{-1/2}\psi=(0,2\sqrt2)^{\mathsf T}$。指数の二乗の効果は第二セルで3倍です。よって $q_M=(2+3\cdot8)/2=13$。[時計形式の評価](#prop-aqg31-normalized-clock)の下限は $(1/2)4(5/2)=5$、上限は $3\cdot5=15$。確かに $5\le13\le15$ です。
 <!-- solution-end -->
 
 
