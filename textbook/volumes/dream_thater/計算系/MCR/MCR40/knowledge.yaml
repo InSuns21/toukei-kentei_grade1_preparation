@@ -1,0 +1,24 @@
+chapter: MCR40
+scope: dream-theater
+coverage: complete
+prerequisites: [MCR4, MCR15, MCR18, MCR19, MCR20, MCR32, MCR39]
+forward_references: []
+concepts:
+  - id: cryptography.concrete-resource-bound
+    name: "具体的安全性界"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（具体的安全性界）"]
+    requires: [cryptography.distinguishing-advantage]
+  - id: cryptography.linear-reduction-budget
+    name: "線形帰着による資源付き安全性界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（線形帰着による資源付き安全性界）"]
+    requires: [cryptography.concrete-resource-bound]
+  - id: cryptography.independent-key-multiuser-bound
+    name: "独立鍵の複数利用者識別界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立鍵の複数利用者識別界）"]
+    requires: [cryptography.concrete-resource-bound, cryptography.hybrid-argument]

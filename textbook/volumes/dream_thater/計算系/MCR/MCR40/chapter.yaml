@@ -1,0 +1,23 @@
+id: MCR40
+title: "具体的安全性・実装・統合演習"
+volume: foundations
+status: supplementary
+prerequisites: [MCR4, MCR15, MCR18, MCR19, MCR20, MCR32, MCR39]
+official_scope: []
+learning_objectives:
+  - 資源上限を指定して具体的安全性界と確率指数を評価できる
+  - 帰着の時間・問い合わせ・確率損失を合成して計算できる
+  - 独立鍵の複数利用者識別界を証明しnonce反復の予算を計算できる
+  - 乱数・定数時間・入力検証・鍵管理と安全性モデルの対応を説明できる
+  - 公開テストベクトルの再現と論文の安全性主張の査定ができる
+definitions:
+  - { id: MCR40-DEF-01, name: "具体的安全性界" }
+theorems:
+  - { id: MCR40-THM-01, name: "線形帰着による資源付き安全性界" }
+  - { id: MCR40-THM-02, name: "独立鍵の複数利用者識別界" }
+canonical_examples: [一様秘密の推測, 帰着の確率損失, 独立鍵の利用量評価, RFC5869公開テストベクトル]
+problem_patterns: [MCR40-A01, MCR40-A02, MCR40-A03, MCR40-A04, MCR40-A05, MCR40-B01, MCR40-B02, MCR40-B03, MCR40-B04, MCR40-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 5, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
