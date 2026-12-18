@@ -1,0 +1,24 @@
+id: PCP13
+title: "非コンパクトkappa解の漸近縮小解・体積比"
+volume: foundations
+status: supplementary
+prerequisites: [PCP9, PCP11, PCP12, RCG4, ATOP34]
+official_scope: []
+learning_objectives:
+  - 漸近縮小解の存在証明で簡約距離評価と非崩壊を使える
+  - 簡約体積の等号から縮小方程式を導ける
+  - 漸近体積比の基点・尺度不変性を示せる
+  - 非コンパクトκ解の体積比零を次元降下で説明できる
+definitions:
+  - { id: PCP13-DEF-01, name: "漸近縮小解" }
+  - { id: PCP13-DEF-02, name: "漸近体積比" }
+theorems:
+  - { id: PCP13-THM-01, name: "漸近縮小解の存在" }
+  - { id: PCP13-PROP-02, name: "漸近体積比の不変性" }
+  - { id: PCP13-THM-03, name: "非コンパクトκ解の漸近体積比零" }
+canonical_examples: [縮小円柱, Euclid空間, 積球の体積比較]
+problem_patterns: [PCP13-A01, PCP13-A02, PCP13-A03, PCP13-A04, PCP13-B01, PCP13-B02, PCP13-B03, PCP13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
