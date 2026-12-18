@@ -4,7 +4,13 @@
 
 [有限時間閉フローの非平坦古代拡大極限](../PCP10/index.md#thm-pcp10-ancient-limit) では、曲率を大きくするように選んだ点から古代解を取り出しました。しかし手術で調べたい点は、そのように選ばれた最大曲率点に限りません。[3次元κ解の標準近傍](../PCP14/index.md#thm-pcp14-canonical-neighborhoods) が任意の高曲率点にも現れることを示すには、より曲率の高い悪点だけを探して移動する反証法が必要です。
 
-今回は向き付けられた連結閉3次元多様体の滑らかな [Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) を扱います。$R$ はスカラー曲率、$A$ は2次外積空間上の曲率作用素、$d_t$ と $B_t(p,L)$ は時刻 $t$ の距離と開球です。$\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間微分で、$g_t=\partial_t g$、$R_t=\partial_t R$ とも書きます。$\nabla$ はその時刻の計量による空間勾配または共変微分、$|\mathrm{Rm}|$ は同じ計量で測った曲率テンソルのノルムです。上に帽子を付けた量は規格化した計量に対応します。Kleiner–Lott, [Notes on Perelman's papers](https://math.berkeley.edu/~lott/gt-2008-12-059p.pdf), Geometry & Topology 12 (2008), §52 の証明を二講に分けます。初期時刻を0、観察点の時刻を1以上とする同書の規格は、任意の正の観察開始時刻に放物拡大で移せます。
+今回は向き付けられた連結閉3次元多様体の滑らかな [Ricciフロー](../../RFL/RFL1/index.md#def-rfl1-ricci-flow) を扱います。$R$ はスカラー曲率、$A$ は2次外積空間上の曲率作用素、$d_t$ と $B_t(p,L)$ は時刻 $t$ の距離と開球です。
+
+$\partial_t=\partial/\partial t$ は空間点と座標基底を固定した時間微分で、$g_t=\partial_t g$、$R_t=\partial_t R$ とも書きます。
+
+$\nabla$ はその時刻の計量による空間勾配または共変微分、$|\mathrm{Rm}|$ は同じ計量で測った曲率テンソルのノルムです。上に帽子を付けた量は規格化した計量に対応します。
+
+Kleiner–Lott, [Notes on Perelman's papers](https://math.berkeley.edu/~lott/gt-2008-12-059p.pdf), Geometry & Topology 12 (2008), §52 の証明を二講に分けます。初期時刻を0、観察点の時刻を1以上とする同書の規格は、任意の正の観察開始時刻に放物拡大で移せます。
 
 ## 2. 曲率の負の部分を制御する
 
@@ -33,7 +39,15 @@ $$
 <!-- definition-example-start: def-pcp15-almost-nonnegative -->
 **定義の確認**：断面曲率が $-1$ の閉双曲3多様体を考えます。[定断面曲率空間のRicci曲率](../../GEO/GEO16/index.md#cor-geo16-constant-curvature-contractions) より $\operatorname{Ric}(g(0))=-2g(0)$ です。[Einstein計量からの定数倍解](../../RFL/RFL1/index.md#prop-rfl1-einstein-flow) は $g(t)=(1+4t)g(0)$ を与えます。$t\ge0$ で倍率は正であり、定数倍で二共変Ricciテンソルは変わらないので $\partial_tg=4g(0)=-2\operatorname{Ric}(g(t))$ です。
 
-[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) により初期の外積基底で $A=-I_3$（$I_3$ は単位行列）です。[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を倍率 $1+4t$ に適用すると、新しい正規直交外積基底で $A=-(1+4t)^{-1}I_3$ となります。従って各固有値は $-1/(1+4t)$、スカラー曲率は $-6/(1+4t)$ です。$\Phi(s)=1$ は滑らかで正、非減少で、正の $s$ に対して $1/s$ は減少して0に収束します。$t\ge0$ で各固有値は $-1$ 以上ですから条件が成立します。従ってこの条件そのものは非負曲率を意味しません。
+[定断面曲率の曲率テンソル](../../GEO/GEO16/index.md#prop-geo16-constant-curvature-tensor) により初期の外積基底で $A=-I_3$（$I_3$ は単位行列）です。
+
+[曲率の定数倍変換](../../RCG/RCG8/index.md#prop-rcg8-curvature-derivative-scaling) を倍率 $1+4t$ に適用すると、新しい正規直交外積基底で $A=-(1+4t)^{-1}I_3$ となります。
+
+従って各固有値は $-1/(1+4t)$、スカラー曲率は $-6/(1+4t)$ です。
+
+$\Phi(s)=1$ は滑らかで正、非減少で、正の $s$ に対して $1/s$ は減少して0に収束します。
+
+$t\ge0$ で各固有値は $-1$ 以上ですから条件が成立します。従ってこの条件そのものは非負曲率を意味しません。
 <!-- definition-example-end -->
 
 [Ricci・スカラー曲率の縮約](../../GEO/GEO16/index.md#def-geo16-ricci-scalar) による曲率の和 $R=2(\lambda_1+\lambda_2+\lambda_3)$ から、例えば
@@ -249,7 +263,18 @@ $$
 
 $D(L)=\sup_j\sup_{d_0(x,p_j)<L}\widehat R_j(x,0)$ とし、$\rho_*=\sup\{L:D(L)<\infty\}$ と置きます。[後方局所曲率制御](#lem-pcp15-local-curvature) を基点に適用すると $S=2$ であるため $\rho_*>0$ です。$\rho_*<\infty$ と仮定します。
 
-$0<L<L'<\rho_*$ を固定します。[Φほぼ非負曲率の拡大極限](#prop-pcp15-pinching-limit) と $D(L')<\infty$ から終端球 $B_0(p_j,L')$ 上の $|\widehat R_j|$ に共通の上界 $B$ が得られます。各点を $z$ として [後方局所曲率制御](#lem-pcp15-local-curvature) を適用し、$S=1+|\widehat R_j(z,0)|\le1+B$ とすれば、固定空間領域 $B_0(p_j,L')$ 全体で時間幅 $\delta=c/(1+B)$ のスカラー曲率上界 $4(1+B)$ を得ます。十分大きな $j$ で $H_j\ge\delta$ です。再びピンチングから同じ領域で $|\mathrm{Rm}|\le K$ となる共通の $K\ge1$ を選べます。
+$0<L<L'<\rho_*$ を固定します。[Φほぼ非負曲率の拡大極限](#prop-pcp15-pinching-limit) と $D(L')<\infty$ から終端球 $B_0(p_j,L')$ 上の $|\widehat R_j|$ に共通の上界 $B$ が得られます。
+
+各点を $z$ として [後方局所曲率制御](#lem-pcp15-local-curvature) を適用します。$S=1+|\widehat R_j(z,0)|\le1+B$ なので、固定空間領域 $B_0(p_j,L')$ 全体で
+
+$$
+\delta=\frac{c}{1+B},\qquad
+\widehat R_j(z,t)\le4(1+B)\quad(-\delta\le t\le0)
+$$
+
+を得ます。
+
+十分大きな $j$ で $H_j\ge\delta$ です。再びピンチングから同じ領域で $|\mathrm{Rm}|\le K$ となる共通の $K\ge1$ を選べます。
 
 以下の計量比較では規格化した列の添字と帽子を省きます。例えばこの領域で $|\operatorname{Ric}|\le\sqrt3 K$ と置くと、固定した接ベクトル $v$ に対するフロー方程式から
 
@@ -260,7 +285,22 @@ $$
 
 積分して $e^{-2\sqrt3 K\delta}g(0)\le g(t)\le e^{2\sqrt3 K\delta}g(0)$ を得ます。$B_0(p_j,L)$ 内の点から固定領域の外に出る曲線は、出るまでの終端計量での長さが少なくとも $L'-L$ です。従って時間 $t$ の長さも $e^{-\sqrt3 K\delta}(L'-L)$ 以上です。この余裕より小さい動く球は固定領域内に収まるので、[Shiの局所高階評価](../../RFL/RFL12/index.md#thm-rfl12-shi-local-higher) を短い時間区間で適用できます。
 
-単射半径については大域曲率上界を仮定しません。$0<r$ を $8r<L'-L$、$8r<\pi/\sqrt K$、$r^2\le\delta$、$K\le r^{-2}$ となるよう固定します。規格化後の非崩壊半径 $\sqrt{Q_j}\sigma$ は発散するため、十分先の列の各 $z\in B_0(p_j,L)$ では半径 $r$ の固定終端球と後方時間幅 $r^2$ に非崩壊を適用でき、終端球の体積を $V_z(r)=\operatorname{Vol}_0 B_0(z,r)$ と書けば $V_z(r)\ge\kappa r^3$ です。断面曲率は $B_0(z,8r)$ 上で $[-K,K]$ に入ります。[局所単射半径下界](../../RCG/RCG5/index.md#thm-rcg5-local-injectivity) に $H=-K$、$\Lambda=K$ を代入すると
+単射半径については大域曲率上界を仮定しません。正の半径 $r$ を次の条件を満たすよう固定します。
+
+$$
+8r<L'-L,\qquad 8r<\pi/\sqrt K,\qquad
+r^2\le\delta,\qquad K\le r^{-2}.
+$$
+
+規格化後の非崩壊半径 $\sqrt{Q_j}\sigma$ は発散します。従って十分先の列の各 $z\in B_0(p_j,L)$ では、半径 $r$ の固定終端球と後方時間幅 $r^2$ に非崩壊を適用できます。終端球の体積を $V_z(r)=\operatorname{Vol}_0 B_0(z,r)$ と書けば
+
+$$
+V_z(r)\ge\kappa r^3
+$$
+
+です。
+
+断面曲率は $B_0(z,8r)$ 上で $[-K,K]$ に入ります。[局所単射半径下界](../../RCG/RCG5/index.md#thm-rcg5-local-injectivity) に $H=-K$、$\Lambda=K$ を代入すると
 
 $$
 i(z)\ge\frac r2\frac{\kappa r^3}{\kappa r^3+v_{-K}(2r)}>0
@@ -299,7 +339,15 @@ $$
 
 頂点から距離1の点の周りで小さな球を取ります。上の錐を構成する再拡大列に [後方局所曲率制御](#lem-pcp15-local-curvature) を適用すると、同じ球を少し縮めた領域の曲率が一様な正の過去時間幅にわたって制御されます。Φの負曲率部分は再拡大でも消えます。局所コンパクト性により、その非平坦な錐の部分を終端断面に持つ非負曲率Ricciフローが得られます。
 
-これが不可能な理由を確認します。滑らかな距離錐の計量は $dr^2+r^2h$ です。$h$ は2次元断面の計量で、$r$ は頂点からの距離です。半径方向の断面曲率は零で、非平坦な点では非負曲率により断面方向の曲率が正です。Ricciテンソルの核はそこで半径方向の1次元です。ここで使う Hamilton の強最大値原理（Kleiner–Lott Appendix A Theorem A.7）は、連結な滑らかな非負曲率Ricciフローの正の経過時間で、曲率作用素の像が空間の平行移動で保たれる部分束になると述べます。局所フローにも適用でき、完備性は仮定にありません。非負曲率では、単位ベクトル $v$ について $\operatorname{Ric}(v,v)$ は $v$ を含む二つの断面の曲率の和です。よって $\operatorname{Ric}(v,v)=0$ と、それら二つの外積が曲率作用素の核に属することは同値です（非負対称作用素では二次形式が零のベクトルは核に属します）。曲率作用素の像が平行移動で保たれれば、内積を保存する平行移動はその直交補空間である核も保ちます。従ってRicciの核も平行な分布、すなわち共変微分で保たれる部分空間になります。一方、錐では断面に接するベクトル $X$ に対して
+これが不可能な理由を確認します。滑らかな距離錐の計量は $dr^2+r^2h$ です。$h$ は2次元断面の計量で、$r$ は頂点からの距離です。半径方向の断面曲率は零で、非平坦な点では非負曲率により断面方向の曲率が正です。Ricciテンソルの核はそこで半径方向の1次元です。
+
+ここで使う Hamilton の強最大値原理（Kleiner–Lott Appendix A Theorem A.7）は、連結な滑らかな非負曲率Ricciフローの正の経過時間で、曲率作用素の像が空間の平行移動で保たれる部分束になると述べます。局所フローにも適用でき、完備性は仮定にありません。
+
+非負曲率では、単位ベクトル $v$ について $\operatorname{Ric}(v,v)$ は $v$ を含む二つの断面の曲率の和です。よって $\operatorname{Ric}(v,v)=0$ と、それら二つの外積が曲率作用素の核に属することは同値です（非負対称作用素では二次形式が零のベクトルは核に属します）。
+
+曲率作用素の像が平行移動で保たれれば、内積を保存する平行移動はその直交補空間である核も保ちます。従ってRicciの核も平行な分布、すなわち共変微分で保たれる部分空間になります。
+
+一方、錐では断面に接するベクトル $X$ に対して
 
 $$
 \nabla_X\partial_r=\frac1r X
