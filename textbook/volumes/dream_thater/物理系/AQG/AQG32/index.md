@@ -23,7 +23,7 @@ K_f(x,z)=\frac{1}{(2\pi\hbar)^n}
  f((x+z)/2,p)\,dp.
 $$
 
-作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。核はSchwartz関数なので二乗可積分で、Cauchy–Schwarz不等式で $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ です。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
+作用は $(\mathcal Q(f)\xi)(x)=\int K_f(x,z)\xi(z)\,dz$ です。[Schwartz空間のFourier変換による不変性](../../MQFC/MQFC1/index.md#thm-mqfc1-fourier) を運動量変数に適用し、中点と差から元の位置変数へ線形変換すれば核はSchwartz関数なので二乗可積分で、Cauchy–Schwarz不等式で $\|\mathcal Q(f)\xi\|^2\le\|K_f\|_{L^2}^2\|\xi\|^2$ です。従って有界作用素へ延長できます。$f$ が実なら $K_f(z,x)=\overline{K_f(x,z)}$ となるので自己共役です。ここで $f$ は源に結合する古典関数であり、単なる定数交換関係から全ての記号の源が許されるとはいえません。
 
 <a id="prop-aqg32-rank-one-symbol"></a>
 
@@ -156,7 +156,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-各有限モードの基準GaussianはSchwartz関数であり、$E_N\in\mathcal B$ です。[有限モード射影の強収束](#prop-aqg32-vacuum-projection)から $R_{\Omega\Omega}\in\mathcal M$。$a,b\in\mathcal B$ に対し
+仮定した各有限モードの単位基準ベクトルはSchwartz関数であり、$E_N\in\mathcal B$ です。[有限モード射影の強収束](#prop-aqg32-vacuum-projection)から $R_{\Omega\Omega}\in\mathcal M$。$a,b\in\mathcal B$ に対し
 
 $$
 aR_{\Omega\Omega}b^*=R_{a\Omega,b\Omega}\in\mathcal M.
@@ -177,7 +177,7 @@ $$
 
 $\|(T-TP_n)\xi\|\le\|T\|\|(I-P_n)\xi\|\to0$ なので強閉性から $T\in\mathcal M$ です。有限次元の場合は全基底を取れば完了します。
 
-純粋性も確認します。$\omega(a)=\langle\Omega,a\Omega\rangle$ を $\omega=t\omega_1+(1-t)\omega_2$ ($0<t<1$) と分解したとします。正値性から $\omega_1(a^*a)\le t^{-1}\|a\Omega\|^2$。正汎関数のCauchy–Schwarz不等式（[OA5](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)）により $\omega_1(a^*b)$ は $a\Omega,b\Omega$ だけで決まる有界な正の半双線形形式です。[Hilbert空間のRiesz表現定理](../../../解析系/F0/F0-02C2/index.md#ref-riesz-representation) を第二変数を固定した連続半線形汎関数に適用して（複素共役を取って線形汎関数に直してもよい）、正の有界作用素 $C$ を用いて $\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle$ と書けます。任意の $x\in\mathcal B$ に対して
+純粋性も確認します。状態が純粋であるとは、異なる二つの状態の非自明な凸結合として書けないことです。$\omega(a)=\langle\Omega,a\Omega\rangle$ を $\omega=t\omega_1+(1-t)\omega_2$ ($0<t<1$) と分解したとします。正値性から $\omega_1(a^*a)\le t^{-1}\|a\Omega\|^2$。正汎関数のCauchy–Schwarz不等式（[OA5](../../../解析系/OA/OA5/index.md#thm-oa5-positive-cauchy-schwarz)）により $\omega_1(a^*b)$ は $a\Omega,b\Omega$ だけで決まる有界な正の半双線形形式です。[Hilbert空間のRiesz表現定理](../../../解析系/F0/F0-02C2/index.md#ref-riesz-representation) を第二変数を固定した連続半線形汎関数に適用して（複素共役を取って線形汎関数に直してもよい）、正の有界作用素 $C$ を用いて $\omega_1(a^*b)=\langle a\Omega,Cb\Omega\rangle$ と書けます。任意の $x\in\mathcal B$ に対して
 
 $$
 \langle a\Omega,Cxb\Omega\rangle
@@ -230,7 +230,7 @@ $$
 従って主張した階数1作用素です。任意の $T\in B(PK)$ に対し、$\widetilde T\xi=T(P\xi)$ を $K$ の元として定めます。$\|\widetilde T\xi\|\le\|T\|\|\xi\|$、$P\widetilde TP=\widetilde T$ で、その $PK$ への制限は $T$ です。逆に $PXP$ は $PK$ へ有界に作用するので両集合が一致します。
 <!-- proof-end -->
 
-原論文(C.22)では $PaE_Nb^*P$ を強極限へ移します。実際、$\xi$ を固定して $b^*P\xi$ を強収束の入力にすると、差のノルムは
+原論文(C.22)では $PaE_Nb^*P$ を強極限へ移します。実際、$\xi$ を固定して $b^*P\xi$ を強収束の入力にすると、差のノルムは次の式以下です。
 
 $$
 \|Pa\|\|(E_N-R_{\Omega\Omega})b^*P\xi\|\to0.
