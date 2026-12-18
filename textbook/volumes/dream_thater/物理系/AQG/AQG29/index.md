@@ -200,7 +200,9 @@ $$
 $$
 A_j\Omega_j
 =\left(\frac{X_j}{2s_j}-\frac{X_j}{2s_j}\right)\Omega_j=0.
-$$これは [Fock生成・消滅演算子](../../QFT/QFT4/index.md#def-qft4-ladder-operators) をこの波動関数で実現したものです。
+$$
+
+これは [Fock生成・消滅演算子](../../QFT/QFT4/index.md#def-qft4-ladder-operators) をこの波動関数で実現したものです。
 
 <a id="prop-aqg29-excitation-inner-product"></a>
 
