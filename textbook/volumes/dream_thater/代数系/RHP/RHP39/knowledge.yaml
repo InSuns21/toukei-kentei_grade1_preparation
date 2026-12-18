@@ -1,0 +1,36 @@
+chapter: RHP39
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP17, RHP38]
+forward_references: []
+concepts:
+  - id: rh-proof-study.link-energy
+    name: "リンク別エネルギー"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.link-expansion
+    name: "リンク分割と交差項の上界"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.link-energy]
+  - id: rh-proof-study.cutoff-error
+    name: "切断誤差の二乗和"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.weighted-count-decay]
+  - id: rh-proof-study.projected-moment
+    name: "良い型の射影後の下側評価"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.period-block-equivariance, rh-proof-study.cutoff-error, rh-proof-study.link-expansion]
+  - id: rh-proof-study.singular-minor
+    name: "正定値型重みによる特異小行列の評価"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.global-moment
+    name: "固定部分群からの全体モーメント"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.singular-minor, rh-proof-study.link-expansion, rh-proof-study.cutoff-error]

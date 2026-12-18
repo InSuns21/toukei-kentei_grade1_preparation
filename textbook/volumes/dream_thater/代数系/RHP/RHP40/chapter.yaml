@@ -1,0 +1,26 @@
+id: "RHP40"
+title: "内形式の跡比較と貪欲な次元充填"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP17, RHP39]
+official_scope: []
+learning_objectives:
+  - 共通 Hecke 代数の跡一致と単位元の次元比較を区別する
+  - 尖点方向の消滅・楕円軌道の符号・細レベルの跡復元を追う
+  - 自由レベルの類数と重み次元の積から標的次元を評価する
+  - 同一写像の二モーメントを部分空間への一回の次元増加へ変換する
+  - 貪欲選択の個数と分岐部分への制限損失を同じ移動集合で評価する
+definitions:
+  - { id: RHP40-DEF-01, name: "共通代数の跡一致" }
+theorems:
+  - { id: RHP40-PROP-01, name: "跡一致からの行列式比較" }
+  - { id: RHP40-PROP-02, name: "細レベルの跡から元の跡の復元" }
+  - { id: RHP40-PROP-03, name: "自由レベルでの質量と次元" }
+  - { id: RHP40-PROP-04, name: "二つのモーメントによる一回の次元増加" }
+  - { id: RHP40-THM-01, name: "平行移動の貪欲な次元充填" }
+canonical_examples: ["次元と非恒等元の跡", "細レベルの自由軌道", "Weyl次元", "巡回置換の像"]
+problem_patterns: [RHP40-A1, RHP40-A2, RHP40-A3, RHP40-A4, RHP40-B1, RHP40-B2, RHP40-B3, RHP40-B4, RHP40-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

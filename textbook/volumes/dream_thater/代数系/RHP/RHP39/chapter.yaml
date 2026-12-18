@@ -1,0 +1,26 @@
+id: "RHP39"
+title: "有限・無限軌道積分と二つのモーメント"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP17, RHP38]
+official_scope: []
+learning_objectives:
+  - 軌道積分を非零リンクと零判別式の対に分け、計数と振幅の寄与を区別する
+  - 行和から切断誤差の全群二乗和を導く
+  - 近軌道の評価と有限指標の共役平均から良い型への射影損失を求める
+  - 有限体の Fourier 平均により特異小行列の重みを評価する
+  - 開軌道の主項係数を固定部分群の最大化により全体モーメントへ移す
+definitions:
+  - { id: RHP39-DEF-01, name: "リンク別エネルギー" }
+theorems:
+  - { id: RHP39-PROP-01, name: "リンク分割と交差項の上界" }
+  - { id: RHP39-PROP-02, name: "切断誤差の二乗和" }
+  - { id: RHP39-PROP-03, name: "良い型の射影後の下側評価" }
+  - { id: RHP39-PROP-04, name: "正定値型重みによる特異小行列の評価" }
+  - { id: RHP39-THM-01, name: "固定部分群からの全体モーメント" }
+canonical_examples: ["リンク別振幅の二乗", "行和による切断誤差", "有限指標の平均", "特異行列の加法指標和"]
+problem_patterns: [RHP39-A1, RHP39-A2, RHP39-A3, RHP39-A4, RHP39-B1, RHP39-B2, RHP39-B3, RHP39-B4, RHP39-C1]
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

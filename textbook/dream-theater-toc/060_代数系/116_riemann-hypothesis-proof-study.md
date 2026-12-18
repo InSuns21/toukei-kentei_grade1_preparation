@@ -39,3 +39,5 @@
 36. [RHP36 局所CM jetの利得と鋭い証人](textbook/volumes/dream_thater/代数系/RHP/RHP36/index.md)
 37. [RHP37 Hecke射影・局所分母と短形式の生成](textbook/volumes/dream_thater/代数系/RHP/RHP37/index.md)
 38. [RHP38 seesawと測度付き周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP38/index.md)
+39. [RHP39 有限・無限軌道積分と二つのモーメント](textbook/volumes/dream_thater/代数系/RHP/RHP39/index.md)
+40. [RHP40 内形式の跡比較と貪欲な次元充填](textbook/volumes/dream_thater/代数系/RHP/RHP40/index.md)

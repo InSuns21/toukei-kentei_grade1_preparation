@@ -1,0 +1,38 @@
+chapter: RHP40
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP17, RHP39]
+forward_references: []
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
+concepts:
+  - id: rh-proof-study.common-trace
+    name: "共通代数の跡一致"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.common-determinant
+    name: "跡一致からの行列式比較"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.common-trace, linear.characteristic-polynomial]
+  - id: rh-proof-study.level-trace
+    name: "細レベルの跡から元の跡の復元"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.free-level-mass
+    name: "自由レベルでの質量と次元"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.stabilizer-orbit-weight]
+  - id: rh-proof-study.new-translate
+    name: "二つのモーメントによる一回の次元増加"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.projected-moment, rh-proof-study.global-moment]
+  - id: rh-proof-study.greedy-spreading
+    name: "平行移動の貪欲な次元充填"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.new-translate]
