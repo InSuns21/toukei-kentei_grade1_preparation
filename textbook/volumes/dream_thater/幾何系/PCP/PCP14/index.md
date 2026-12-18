@@ -4,7 +4,7 @@
 
 [κ解の尺度不変な局所微分評価](../PCP12/index.md#thm-pcp12-derivatives) は基点曲率から近くの変化を制御しました。[漸近縮小解の存在](../PCP13/index.md#thm-pcp13-asymptotic-existence) と空間無限遠の分裂は、さらに大域的な模型を与えます。ここでは3次元κ解の各点を、長い円柱の途中、片側が閉じた端部、または閉多様体全体のいずれかで囲めることを調べます。
 
-向き付けられた連結3次元κ解 $g(t)$、$t\le0$ を扱います。時刻 $t_0$、点 $p$ のスカラー曲率を $Q=R(p,t_0)>0$ とします。[κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) による規格化は
+[向き付け](../../ATOP/ATOP34/index.md#def-atop34-orientation) を持つ連結3次元κ解 $g(t)$、$t\le0$ を扱います。時刻 $t_0$、点 $p$ のスカラー曲率を $Q=R(p,t_0)>0$ とします。[κ解の放物スケール不変性](../PCP11/index.md#prop-pcp11-scaling) による規格化は
 
 $$
 \widehat g(s)=Qg(t_0+s/Q).
