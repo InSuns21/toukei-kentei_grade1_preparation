@@ -1,0 +1,23 @@
+id: AQG36
+title: "重力子対生成・消滅振幅"
+volume: foundations
+status: supplementary
+prerequisites: [AQG35, AQG29]
+official_scope: []
+learning_objectives:
+  - 中心化した二次挿入と二粒子励起のノルムを計算する
+  - モードの位相回転と対生成・消滅振幅を導出する
+  - 二重対数関数の級数の絶対収束と尾部誤差を評価する
+  - 有限切断での摂動係数の発散と非解析的補正を区別する
+definitions:
+  - { id: AQG36-DEF-01, name: "中心化した二次挿入" }
+theorems:
+  - { id: AQG36-PROP-01, name: "二粒子励起ベクトルのノルム" }
+  - { id: AQG36-PROP-02, name: "位相回転した対生成・消滅振幅" }
+  - { id: AQG36-PROP-03, name: "摂動係数の発散と非解析的な補正" }
+canonical_examples: ["中心化した二次挿入と二粒子励起のノルムを計算する","モードの位相回転と対生成・消滅振幅を導出する","二重対数関数の級数の絶対収束と尾部誤差を評価する","有限切断での摂動係数の発散と非解析的補正を区別する"]
+problem_patterns: [AQG36-A01, AQG36-A02, AQG36-A03, AQG36-A04, AQG36-B01, AQG36-B02, AQG36-B03, AQG36-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
