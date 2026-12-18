@@ -10,13 +10,26 @@
 
 [AQG23の時間依存の簡約Hamiltonian](../AQG23/index.md#prop-aqg23-moving-reduction)で作用を $I=\int(p\dot q-H)\,dt$ の形にしたとします。源 $j$ は外から指定する実関数で、作用に $F[j]=\int j(t)O_f(t)\,dt$ を加えます。速度に依存しない変形なら Hamiltonian は $H-jO_f$ となります。作用に加える符号と Hamiltonian に加える符号が逆になることが重要です。
 
-まず有限次元複素内積空間で、$H(t),O(t)$ は連続なHermitian行列、$j$ は区分的連続な実関数とします。$U_j(t,s)$ は初期値 $U_j(s,s)=1$ を持ち、$i\hbar\partial_t U_j=(H-jO)U_j$ を満たす発展行列です。$\partial_t(U_j^*U_j)=0$ なので、初期条件からユニタリです。$U_0$ は源が零の場合です。発展のあとに源のない逆発展を作用させると、源だけの効果を初期面上で比較できます。
+まず有限次元複素内積空間で、$H(t),O(t)$ は連続なHermitian行列、$j$ は区分的連続な実関数とします。$U_j(t,s)$ は初期値 $U_j(s,s)=1$ を持ち、$i\hbar\partial_t U_j=(H-jO)U_j$ を満たす発展行列です。$K=H-jO$ はHermitianなので、積の微分は
+
+$$
+\partial_t(U_j^*U_j)
+=\frac{i}{\hbar}U_j^*KU_j-\frac{i}{\hbar}U_j^*KU_j=0.
+$$
+
+初期値から $U_j^*U_j=1$。有限次元の正方行列なので逆元も存在し、$U_jU_j^*=1$ です。$U_0$ は源が零の場合です。発展のあとに源のない逆発展を作用させると、源だけの効果を初期面上で比較できます。
 
 <a id="def-aqg27-source-unitary"></a>
 
 <!-- formal-statement-start -->
 > **定義（源変形演算子）**
-> $t_i<t_f$ とし、実源 $j$ に対する発展 $U_j$ と無源発展 $U_0$ がユニタリであるとする。作用の変形 $F[j]=\int_{t_i}^{t_f}j(t)O_f(t)\,dt$ に対し、初期面上の源変形演算子を
+> $t_i<t_f$ とし、作用 $I$ および実変形を加えた作用 $I+F$ の発展が、同じ入出力Hilbert空間の間のユニタリ写像であるとする。実源 $j$ と観測量 $O_f$ から
+
+$$
+F[j]=\int_{t_i}^{t_f}j(t)O_f(t)\,dt
+$$
+
+> を作る場合、対応する発展を $U_j$、無源発展を $U_0$ と書く。初期面上の源変形演算子を
 
 $$
 S_I(F[j])=U_0(t_f,t_i)^*U_j(t_f,t_i)
@@ -45,7 +58,13 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（源微分による挿入）**
-> 上の有限次元模型で実試験源 $j,k$ を取り、$S(a,b)=S_I(F[aj+bk])$ とする。$a,b$ は実パラメータである。このとき
+> 有限次元複素Hilbert空間で、有限時間区間 $[t_i,t_f]$ 上の連続なHermitian行列 $H,O$ と区分的連続な実関数 $j,k$ を取る。実パラメータ $a,b$ に対し Hamiltonian $H-(aj+bk)O$ による源変形演算子を $S(a,b)$ と書く。無源発展を $U_0$ として
+
+$$
+O_I(t)=U_0(t,t_i)^*O(t)U_0(t,t_i)
+$$
+
+> と置くと、
 
 $$
 \partial_a S(0,0)=\frac{i}{\hbar}\int_{t_i}^{t_f}j(t)O_I(t)\,dt,
@@ -67,7 +86,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$V(t)=U_0(t,t_i)^*U_{aj+bk}(t,t_i)$ とすると、無源発展の微分が相殺されて
+$V(t)=U_0(t,t_i)^*U_{aj+bk}(t,t_i)$ とします。$U=U_{aj+bk}$、$J=aj+bk$ と略すと、積の微分は
+
+$$
+V'=\frac{i}{\hbar}U_0^*HU-\frac{i}{\hbar}U_0^*(H-JO)U
+=\frac{i}{\hbar}JO_IV.
+$$
+
+従って
 
 $$
 V'(t)=\frac i\hbar(aj(t)+bk(t))O_I(t)V(t),\quad V(t_i)=1.
@@ -127,7 +153,7 @@ $$
 I+F^s+\Delta_s I=(I+F)^s.
 $$
 
-これは古典作用の等式です。積分変数の変更が測度、境界条件、制約を保つ量子化では $S_I(F^s+\Delta_s I)=S_I(F)$ を課します。例えば有限分割の内部座標 $x\in\mathbb R$ について $\int_{\mathbb R}e^{-x^2}dx=\int_{\mathbb R}e^{-(x+s)^2}dx$ は $y=x+s,dy=dx$ によります。切断区間 $[0,1]$ に同じ変換をして積分範囲を固定すれば、一般には等しくありません。重力の連続な積分測度の存在をこの有限例から証明したわけではありません。制約 $\mathfrak S=\mathfrak T=0$ と境界項を保存する許容変形に関係を限定します。
+これは古典作用の等式です。積分変数の変更が測度、境界条件、制約を保つ量子化では $S_I(F^s+\Delta_s I)=S_I(F)$ を課します。例えば有限分割の内部座標 $x\in\mathbb R$ について $\int_{\mathbb R}e^{-x^2}dx=\int_{\mathbb R}e^{-(x+s)^2}dx$ は $y=x+s,dy=dx$ によります。切断区間 $[0,1]$ に同じ変換をして積分範囲を固定すれば、一般には等しくありません。重力の連続な積分測度の存在をこの有限例から証明したわけではありません。重力では制約面と境界条件を保存する許容変形に関係を限定します。
 
 ## 4. 基準を変えても同じ測定を記述する
 
@@ -255,7 +281,7 @@ $$
 <a id="ex-aqg27-b01"></a>
 ### 演習 AQG27-B1：非可換な順序
 - Level: B
-- 問題: $\hbar=1$、早い源 $b$ は $X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$、遅い源 $a$ は $Z=\operatorname{diag}(1,-1)$ に結合し、各源の時間積分は1とする。$S(a,b)$ と混合微分を求めよ。
+- 問題: $\hbar=1$、$H=0$ とする。早い源 $b$ は $X=\begin{pmatrix}0&1\\1&0\end{pmatrix}$、遅い源 $a$ は $Z=\operatorname{diag}(1,-1)$ に結合し、各源の時間積分は1とする。$S(a,b)$ と原点での混合微分を求めよ。
 
 <!-- solution-start -->
 **詳細解答。** 早い発展が右なので $S=e^{iaZ}e^{ibX}$。混合微分は $(iZ)(iX)=-ZX=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$。逆順なら $-XZ=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ で符号が逆です。[源微分による挿入](#prop-aqg27-source-derivative)の時間順序と一致します。
@@ -282,7 +308,7 @@ $$
 <a id="ex-aqg27-c01"></a>
 ### 演習 AQG27-C1：基準変更とノルム
 - Level: C
-- 問題: ユニタリ源を二つ $S_I(V),S_I(V+F)$ 持つ代数で $R=R_V(F)$、$x=2R-3R^*$ とする。$R$ のユニタリ性、逆基準変更、$p(x)\le5$ および $p(x^*x)\le25$ を導け。
+- 問題: 第5節の普遍半ノルムを持つ源変形代数で、実変形 $V,F$ に対し $R=R_V(F)$、$x=2R-3R^*$ とする。$R$ のユニタリ性、逆基準変更、$p(x)\le5$ および $p(x^*x)\le25$ を導け。
 
 <!-- solution-start -->
 **詳細解答。** [基準作用の変更と境界位相](#prop-aqg27-relative-source)より $R=S_I(V)^*S_I(V+F)$ です。$R^*R=S_I(V+F)^*S_I(V)S_I(V)^*S_I(V+F)=1$、逆順も1。$R_V(-V)=S_I(V)^*$、$R_V(-V+F)=S_I(V)^*S_I(F)$ なので前者の逆を後者に掛けると $S_I(F)$ です。各表現で $\|\pi(R)\|=\|\pi(R^*)\|=1$ なので三角不等式で $\|\pi(x)\|\le2+3=5$。[普遍ノルムによる完備化](#thm-aqg27-universal-completion)のC*恒等式で $p(x^*x)=p(x)^2\le25$。これは状態の選択を使わない評価です。

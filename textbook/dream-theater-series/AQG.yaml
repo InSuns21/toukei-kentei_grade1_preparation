@@ -110,11 +110,11 @@ chapters:
     title: "JT量子化・貼り合わせの反例"
   - id: AQG27
     path: textbook/volumes/dream_thater/物理系/AQG/AQG27
-    status: planned
+    status: completed
     title: "観測量代数と源変形"
   - id: AQG28
     path: textbook/volumes/dream_thater/物理系/AQG/AQG28
-    status: planned
+    status: completed
     title: "正準交換関係・smearing・定義域"
   - id: AQG29
     path: textbook/volumes/dream_thater/物理系/AQG/AQG29
