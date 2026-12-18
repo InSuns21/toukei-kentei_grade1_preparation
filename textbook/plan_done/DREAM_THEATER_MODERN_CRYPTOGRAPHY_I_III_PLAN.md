@@ -1,6 +1,6 @@
 # DREAM THEATER 現代暗号理論 I・II・III（MCR1–MCR40・全40講）
 
-設計確定: 2026-12-09。状態: 進行中（MCR1–40を実装、残りは全講完了後の横断監査）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
+設計確定: 2026-12-09。状態: 完了（MCR1–40全講実装、部間横断監査・完了処理。2026-12-19）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
 
 ## 中心問い・前提・文献
 
@@ -73,3 +73,14 @@ Boneh–Shoup [v0.6](https://toc.cryptobook.us/) I–III、[Katz–Lindell 改�
 - 各講は最低A4/B3/C1の独自演習と全詳細解答。例：小さな有限群・有限体、ゲームのhybrid、正当性計算、仮定を落とした反例、帰着の再構成。全証明・全演習の再計算、完成稿の別観点再読、初出・リンク・DAG監査を実施する。規格や研究の状態は執筆時に再確認する。
 - 教育用計算は小規模な公開・合成データと公開test vectorで正当性を検証する。玩具パラメータ・自作実装は実用安全性を保証しない。実運用は審査済みライブラリを使う。
 - chapter.yaml / knowledge.yaml / 本文 / 目次 / manifestを同一PRで更新し、変更区分Cの必須査読とCIを通す。全講完了後に部間の依存・重複・安全性モデル・出典・公開導線を横断監査してplan_doneへ移動する。
+
+## 系列完了記録（2026-12-19）
+
+- 40/40講の本文・chapter.yaml・knowledge.yaml・系列manifest・公開目次を照合。I（MCR1–12）・II（MCR13–20）・III（MCR21–40）で、実本文のLevel A/B/Cの問題数と詳細解答ブロックを確認（合計363題、全講A4/B3/C1以上、MCR6/12/18/40は10題、MCR33は8題、その他は9題）。全40講のchapter/knowledgeの直接prerequisiteが一致し、系列内に後続章を必修にする辺はない。MCR22の数体・代数的整数は篩法の予告であり、平方合同による因数抽出の証明には使わない。
+- 部間接続：Iの識別優位性・PRF/PRP・IND-CPAからIIのMAC/AEAD/KDFへ、IIのnonce非反復秘匿性・完全性をIIIのKEM/DEM合成へ接続。MCR27の同一カプセルへの合法な改変問い合わせとMCR28のCCA2実験の対応を確認。MACのEUF/SUFとMCR30の署名のEUF/SUFは構文とゲームの違いを保ち、耐衝突性をhash-and-signの条件として用いる。MCR24の未認証DHとMCR38の限定認証・鍵秘匿性、MCR19の抽出条件とMCR38の群共有値、MCR39のTLSの用途分離とMCR40の具体的資源界を照合。MCR38の限定定理をTLS全体の保証へ拡張していない。
+- 系列内の章間stable anchorの実在を検査。III→I/IIの異なる参照先32件を含め欠落なし。全40講のformal結果・knowledge概念の一覧を照合し、共通の定義と方式固有のゲームを区別。MCR6のHILL一般定理、MCR29のOAEP外部定理、MCR34のペアリング非退化性の外部結果、MCR35の限定登録モデルとMCR36のABE正当性／安全性の境界を確認。古典ROM、標準モデル、理想PRF、具体的実装を同一視しない。
+- 出典：各講の参照文献・規格リンクの棚卸しを実施。MCR39とMCR40間でTLSの現行規格RFC 9846（2026年7月、RFC 8446を廃止）に統一。MCR40のRFC 5869 A.1は公開入力からPython標準HMACでPRKとOKMを再現。外部論文の全証明の独立再計算や全書籍本文の再読はこの横断監査の対象ではない。
+- MCR40の追跡監査では主要定義1・主要定理2・全10演習を再計算し、局所修正（区分B）。詳細な検算と指摘は完了PR本文に記録。MCR1–39の追跡監査をこの作業で再実施したという意味ではない。系列の横断接続・参照・範囲確認と既存の章完成状態を区別する。
+- 公開導線：`textbook/dream-theater-toc/040_計算系/199_modern-cryptography.md` のMCR1–40とmanifestの40件が一致。共通routerと公開目次は変更せず、個別manifestのplan、横断履修ルート、PLAN一覧、依存マップを完了パスに統一する。横断履修ルート106講はMCRの完了だけでは完了扱いにしない。
+
+実施主体：同一担当者による数学的再計算・読者導線の別観点確認および横断監査。第三者による独立査読ではない。
