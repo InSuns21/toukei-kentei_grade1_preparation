@@ -1,0 +1,26 @@
+chapter: PCP22
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP21, PCP16]
+forward_references: []
+concepts:
+  - id: perelman.weighted-volume-count
+    name: "重み付き体積と手術回数"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.cap-gluing]
+  - id: perelman.inductive-parameter-order
+    name: "延長における定数の選択順序"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.interval-noncollapse]
+  - id: perelman.first-failure-extension
+    name: "標準近傍条件の帰納的延長"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.inductive-parameter-order, perelman.weighted-volume-count, perelman.high-curvature-kappa-approximation, perelman.cap-evolution, perelman.postsurgery-neighborhood]
+  - id: perelman.surgery-flow-existence
+    name: "帰納的手術付きRicciフローの存在"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.first-failure-extension, perelman.weighted-volume-count]
