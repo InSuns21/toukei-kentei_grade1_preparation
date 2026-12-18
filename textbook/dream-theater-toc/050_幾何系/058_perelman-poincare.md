@@ -13,3 +13,5 @@
 10. [PCP10 point picking・parabolic rescaling・特異点極限](textbook/volumes/dream_thater/幾何系/PCP/PCP10/index.md)
 11. [PCP11 3次元kappa解の定義・pinching・非崩壊](textbook/volumes/dream_thater/幾何系/PCP/PCP11/index.md)
 12. [PCP12 kappa解の曲率比較・Harnack・局所微分評価](textbook/volumes/dream_thater/幾何系/PCP/PCP12/index.md)
+13. [PCP13 非コンパクトkappa解の漸近縮小解・体積比](textbook/volumes/dream_thater/幾何系/PCP/PCP13/index.md)
+14. [PCP14 kappa解の標準近傍：neck／cap／compact](textbook/volumes/dream_thater/幾何系/PCP/PCP14/index.md)
