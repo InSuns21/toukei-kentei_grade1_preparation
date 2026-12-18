@@ -1,0 +1,24 @@
+id: PCP20
+title: "手術後の標準近傍と短時間局所制御"
+volume: foundations
+status: supplementary
+prerequisites: [PCP19, PCP17, PCP12, PCP15]
+official_scope: []
+learning_objectives:
+  - 手術直後の標準近傍をcapと残存近傍に分けて理解する
+  - 影響を受けない時空間領域と放物規格化を説明する
+  - 逆曲率の上界から標準解との局所比較を再構成する
+  - 手術capの曲率下界を元の尺度へ戻し時間積分を評価する
+definitions:
+  - { id: PCP20-DEF-01, name: "手術の影響を受けない時空間領域" }
+theorems:
+  - { id: PCP20-PROP-01, name: "手術直後の標準近傍" }
+  - { id: PCP20-LEM-02, name: "逆曲率による短時間上界" }
+  - { id: PCP20-THM-03, name: "手術capの局所時空間比較" }
+  - { id: PCP20-PROP-04, name: "手術cap近傍の曲率と時間尺度" }
+canonical_examples: ["固定初期球の追跡", "曲率上界の短時間伝播", "比較領域の曲率積分"]
+problem_patterns: [PCP20-A01, PCP20-A02, PCP20-A03, PCP20-A04, PCP20-B01, PCP20-B02, PCP20-B03, PCP20-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
