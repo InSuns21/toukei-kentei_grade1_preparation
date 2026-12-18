@@ -1,7 +1,7 @@
 chapter: AQG34
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG33, AQG24, AQG27, AQG30, AQG32]
+prerequisites: [AQG33, AQG24, AQG27, AQG30, AQG32, F0-00E2]
 concepts:
   - id: aqg.lorentz-boundary-amplitude
     name: Lorentz型境界振幅
