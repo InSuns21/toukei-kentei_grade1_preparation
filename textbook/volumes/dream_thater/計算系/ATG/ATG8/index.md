@@ -60,7 +60,7 @@ $$
 
 元の行列の行数を $m$ とすると $C$ は $m\times s$ 行列です。ここで位数 $s$ の [小行列式](../ATG7/index.md#atg7-minor-definition) とは、$s$ 行と $s$ 列を選んだ正方部分行列の行列式を指します。
 
-$C$ の行ベクトルが $\mathbb R^s$ を張らなければ、[直交分解](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-orthogonal-decomposition) により行空間に直交する非零ベクトル $x$ が存在します。このとき
+$C$ の行ベクトルが $\mathbb R^s$ を張らないと仮定します。行空間の基底に [Gram–Schmidt直交化法](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-gram-schmidt) を適用し、その正規直交基底を得ます。行空間が全空間ではないので、[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の実数の場合の構成で少なくとも一本の単位ベクトルを追加できます。その一本を $x$ とすれば、すべての行ベクトルと直交し、$x\ne0$ です。このとき
 
 $$
 Cx=0
