@@ -2,7 +2,7 @@ id: AQG34
 title: "Lorentz型振幅と貼り合わせ"
 volume: foundations
 status: supplementary
-prerequisites: [AQG33, AQG24, AQG27, AQG30, AQG32]
+prerequisites: [AQG33, AQG24, AQG27, AQG30, AQG32, F0-00E2]
 official_scope: []
 learning_objectives:
   - 境界反転を随伴と内積で表す
