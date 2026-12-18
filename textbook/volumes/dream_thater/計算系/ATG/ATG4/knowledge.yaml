@@ -1,0 +1,12 @@
+chapter: ATG4
+scope: dream-theater
+coverage: complete
+prerequisites: [ATG3, MMX10, VNP7, FFT13]
+forward_references: [number-theory.number-field]
+concepts:
+  - id: arithmetic-tensor.equal-cut-price-gap
+    name: 等しい切断階数を持つテンソルの平面価格差
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（等しい切断階数を持つテンソルの平面価格差）"]
+    requires: [arithmetic-tensor.planar-sum-bound, arithmetic-tensor.exact-planar-comparison, tensor.flattening]
