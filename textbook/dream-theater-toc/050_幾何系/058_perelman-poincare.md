@@ -19,3 +19,5 @@
 16. [PCP16 標準近傍定理 II：スケールと時間の一様性](textbook/volumes/dream_thater/幾何系/PCP/PCP16/index.md)
 17. [PCP17 標準解・capモデルの構成と存続](textbook/volumes/dream_thater/幾何系/PCP/PCP17/index.md)
 18. [PCP18 手術パラメータ：epsilon、r、delta、hと切断曲率](textbook/volumes/dream_thater/幾何系/PCP/PCP18/index.md)
+19. [PCP19 strong neckの同定・切断・cap貼付と曲率制御](textbook/volumes/dream_thater/幾何系/PCP/PCP19/index.md)
+20. [PCP20 手術後の標準近傍と短時間局所制御](textbook/volumes/dream_thater/幾何系/PCP/PCP20/index.md)

@@ -1,0 +1,22 @@
+id: PCP19
+title: "strong neckの同定・切断・cap貼付と曲率制御"
+volume: foundations
+status: supplementary
+prerequisites: [PCP18, PCP17, M3T10]
+official_scope: []
+learning_objectives:
+  - 強いδ-neckの規格化座標と切断面を区別する
+  - 共形円柱の断面曲率と近似円柱の曲率改善を導く
+  - Hamilton–Ivey条件の保存と接続計量の構成を再現する
+definitions: []
+theorems:
+  - { id: PCP19-PROP-01, name: "共形円柱の曲率" }
+  - { id: PCP19-LEM-02, name: "近似円柱の曲率改善" }
+  - { id: PCP19-PROP-03, name: "正スカラー曲率域のピンチング保存" }
+  - { id: PCP19-THM-04, name: "ピンチングを保つcapの貼付" }
+canonical_examples: ["共形円柱の曲率", "平坦な端点を持つ丸め関数", "正曲率の補間帯"]
+problem_patterns: [PCP19-A01, PCP19-A02, PCP19-A03, PCP19-A04, PCP19-B01, PCP19-B02, PCP19-B03, PCP19-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }

@@ -1,0 +1,26 @@
+chapter: PCP19
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP18, PCP17, M3T10]
+forward_references: []
+concepts:
+  - id: perelman.conformal-cylinder
+    name: "共形円柱の曲率"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.warped-curvature]
+  - id: perelman.neck-rounding
+    name: "近似円柱の曲率改善"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.conformal-cylinder, geometry.koszul-formula]
+  - id: perelman.pinching-preservation
+    name: "正スカラー曲率域のピンチング保存"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: perelman.cap-gluing
+    name: "ピンチングを保つcapの貼付"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.neck-rounding, perelman.pinching-preservation, perelman.cap-construction, perelman.horn-cutoff, m3t.sphere-cut-cap]
