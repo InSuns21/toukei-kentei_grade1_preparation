@@ -53,7 +53,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（重み付きGauss付値）**
 >
-> 素数 $\ell$、$\overline{\mathbb Q}_\ell$ の付値 $v(\ell)=1$、その付値環 $\mathcal O$、非零多項式 $g(Y)=\sum_{k=0}^d a_kY^k$ と実数 $w\ge0$ に対し、
+> 素数 $\ell$、$\overline{\mathbb Q}_\ell$ の付値 $v(\ell)=1$、その付値環 $\mathcal O$、非零多項式 $g(Y)=\sum_{k=0}^d a_kY^k\in\overline{\mathbb Q}_\ell[Y]$ と実数 $w\ge0$ に対し、
 
 $$
 v_w(g)=\min_{0\le k\le d}\{v(a_k)+kw\}
@@ -74,7 +74,7 @@ $\ell=3$、$g=3+Y$ を取ります。係数の付値は1と0、次数は0と1な
 <!-- formal-statement-start -->
 > **命題（重み付きGauss付値の積公式）**
 >
-> 上の付値を用いる。非零多項式 $g,h\in\mathcal O[Y]$ と $w\ge0$ に対して $v_w(gh)=v_w(g)+v_w(h)$。また $v(y)\ge w$ なら $v(g(y))\ge v_w(g)$。
+> 素数 $\ell$ と $\overline{\mathbb Q}_\ell$ 上の付値 $v(\ell)=1$ を固定する。非零多項式 $g,h\in\overline{\mathbb Q}_\ell[Y]$ と $w\ge0$ に対して $v_w(gh)=v_w(g)+v_w(h)$。また $y\in\overline{\mathbb Q}_\ell$ が $v(y)\ge w$ なら $v(g(y))\ge v_w(g)$。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -92,7 +92,7 @@ $$
 
 です。ここで $i+j=k$ です。非Archimedes付値の和の不等式より全係数で下界が成立します。最小値を達成する最小の添字をそれぞれ $i_0,j_0$ とします。$k=i_0+j_0$ で下界を達成する別の組 $(i,j)$ があれば両因子で最小値が達成されるため $i\ge i_0,j\ge j_0$ となります。和が $k$ なので等号は唯一です。最小付値の項が一つなら和で相殺されず、積公式が成立します。
 
-評価については $v(a_ky^k)=v(a_k)+kv(y)\ge v(a_k)+kw$ なので、各項の和も $v_w(g)$ 以上です。
+評価について、$y=0$ なら定数項の付値は最小値以上です。$y\ne0$ では $v(a_ky^k)=v(a_k)+kv(y)\ge v(a_k)+kw$ なので、各項の和も $v_w(g)$ 以上です。
 <!-- proof-end -->
 
 
@@ -105,7 +105,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（一変数の根回避）**
 >
-> 素数 $\ell$、$u>0$、$B\ge0$、$0<\delta<1$ を固定する。ある正整数 $H$ が存在して、任意の非零 $g\in\mathcal O[Y]$ で $v_u(g)\le B$ を満たすものに対し、位数 $\ell^h$ ($1\le h\le H$) の原始根 $\zeta$ を
+> 素数 $\ell$、$\overline{\mathbb Q}_\ell$ 上の付値 $v(\ell)=1$ とその付値環 $\mathcal O$、実数 $u>0$、$B\ge0$、$0<\delta<1$ を固定する。ある正整数 $H$ が存在して、任意の非零 $g\in\mathcal O[Y]$ で $v_u(g)\le B$ を満たすものに対し、位数 $\ell^h$ ($1\le h\le H$) の原始根 $\zeta$ を
 
 $$
 v(\zeta-1)\le u,\qquad
@@ -124,7 +124,7 @@ $$
 
 $\rho_h=1/(\ell^{h-1}(\ell-1))$ と置きます。円分多項式の値 $\Phi_{\ell^h}(1)=\ell$ より原始根の $(1-\zeta)$ の積の付値は1です。付値は $\mathbb Q_\ell$ 上の共役で不変なので、それぞれの付値は $\rho_h$ になります。
 
-$g=c\prod_i(Y-\alpha_i)$ と代数閉包上で分解します。重複根も数え、$v(0)=+\infty$ とします。[重み付きGauss付値の積公式](#prop-rhp47-gauss-product) の証明は係数が体にある場合にもそのまま成立するため、
+$g=c\prod_i(Y-\alpha_i)$ と代数閉包上で分解します。重複根も数え、$v(0)=+\infty$ とします。[重み付きGauss付値の積公式](#prop-rhp47-gauss-product)を一次因子ごとに適用すると、
 
 $$
 v_w(g)=v(c)+\sum_i\min\{w,v(\alpha_i)\}.
@@ -165,7 +165,7 @@ $y=\zeta-1$ とすると、$v(\alpha_i)\ne\rho_h$ の場合には $v(y-\alpha_i)
 <!-- formal-statement-start -->
 > **定理（捻りの同時特殊化）**
 >
-> 素数 $\ell$、正整数 $s_0,m$、実数 $0<u<1$、$\beta\ge0$、$\epsilon>0$ を固定する。ある正整数 $H$ が存在する。任意の $1\le s\le s_0$、有限個の整数係数多項式 $P_i\in\mathcal O[Y_1,\ldots,Y_s]$ と点 $x_i\in\mathcal O^s$ が
+> 素数 $\ell$、$\overline{\mathbb Q}_\ell$ 上の付値 $v(\ell)=1$ と付値環 $\mathcal O$、正整数 $s_0,m$、実数 $0<u<1$、$\beta\ge0$、$\epsilon>0$ を固定する。ある正整数 $H$ が存在する。任意の $1\le s\le s_0$、有限個の整数係数多項式 $P_i\in\mathcal O[Y_1,\ldots,Y_s]$ と点 $x_i\in\mathcal O^s$ が
 
 $$
 v(x_{ia})\ge u,\qquad

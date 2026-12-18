@@ -57,7 +57,7 @@ $S=\mathbb Z_3[[u]]$、$\varphi(u)=u^3$、$\varphi$ は $\mathbb Z_3$ 上恒等�
 <!-- formal-statement-start -->
 > **命題（有界高さの行列判定）**
 >
-> 整域 $S$、非零 $a\in S$、正整数 $d$、$r\ge0$ とする。$d$ 次正方行列 $A$ が分数体上で可逆なら、写像 $A:S^d\to S^d$ の余核が $a^r$ で零化されることと、$a^r A^{-1}$ の全成分が $S$ に属することは同値である。
+> 整域 $S$、非零 $a\in S$、正整数 $d$、非負整数 $r$ とする。行列 $A\in M_d(S)$ が分数体上で可逆なら、写像 $A:S^d\to S^d$ の余核が $a^r$ で零化されることと、$a^r A^{-1}$ の全成分が $S$ に属することは同値である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -94,13 +94,13 @@ $$
 <!-- formal-statement-start -->
 > **命題（局所持上げ欠陥の長さ）**
 >
-> 離散付値環 $O$ の素元を $\varpi$ とし、$B,C$ を $O$ 加群、$f:B\to C$ を線形写像とする。$B_f\subset B$、$C_f\subset C$ は $f(B_f)\subset C_f$ を満たす部分加群とする。$C_f$ が $d$ 個以下で生成され、$\varpi^n C_f\subset f(B_f)$ ($n\ge0$) なら
+> 離散付値環 $O$ の素元を $\varpi$ とし、$B,C$ を $O$ 加群、$f:B\to C$ を線形写像とする。$B_f\subset B$、$C_f\subset C$ は $f(B_f)\subset C_f$ を満たす部分加群とする。$C_f$ が $d$ 個以下で生成され、$\varpi^n C_f\subset f(B_f)$ （$n,d$ は非負整数）なら
 
 $$
 \operatorname{length}_O(C_f/f(B_f))\le nd.
 $$
 
-> $v(\ell)=1$、$\ell O=\varpi^e O$ の正規化では上界は $nd/e$ となる。
+> 素数 $\ell$ に対し $\ell O=\varpi^e O$（$e\ge1$）であれば、$v(\ell)=1$ の正規化では上界は $nd/e$ となる。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -136,7 +136,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（中心平均による一回の分母除去）**
 >
-> 複素内積空間 $V$（第一変数について共役線形）と非零 $\phi\in V$ を取り、$P$ を $\mathbb C\phi$ への直交射影とする。$S:V\to V$ は随伴を持ち、$S\phi=N\phi$ ($N$ は正整数) とする。$\Xi,\Xi'\in V$、$\mu\ne0$ とし、全ての関連するペアリング・スカラーが数体に属しているとする。ある非Archimedes絶対値について
+> 複素内積空間 $V$（第一変数について共役線形）と非零 $\phi\in V$ を取り、$P$ を $\mathbb C\phi$ への直交射影とする。$S:V\to V$ は複素線形で随伴を持ち、$S\phi=N\phi$ ($N$ は正整数) とする。$\Xi,\Xi'\in V$、$\mu\ne0$ とし、全ての関連するペアリング・スカラーが数体に属しているとする。実数 $\gamma$ と、その数体上の非Archimedes絶対値について
 
 $$
 |\langle\Xi,\mu P S^*\Xi'\rangle|\le1,\qquad |\mu|\ge e^{-\gamma}
@@ -204,7 +204,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-正整数 $A$ の素因数分解を $A=\prod_\ell\ell^{v_\ell(A)}$ と書き、対数を取ると全素数和は $\log A$ です。各項非負なので部分和は $\log A$ 以下です。これを $A=M,(2b)!,\Pi$ に適用し、$\lambda_\ell$ の括弧内を合計すると
+正整数 $A$ の素因数分解を $A=\prod_\ell\ell^{v_\ell(A)}$ と書き、対数を取ると全素数和は $\log A$ です。各項非負なので部分和は $\log A$ 以下です。これを $A=M,(2b)!,\Pi$ に適用し、$\lambda_\ell$ の括弧内に $\log\ell$ を掛けて $F$ 上で合計した値は、次で上から抑えられます。
 
 $$
 b\log M+\log((2b)!)+h^3\log\Pi.
