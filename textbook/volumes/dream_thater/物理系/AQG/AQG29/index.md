@@ -133,7 +133,14 @@ $$
 g_s(y)=\frac{e^{-y^2/(2s^2)}}{\sqrt{2\pi s^2}}
 $$
 
-とします。$F'(t)=dF/dt$ は Fourier 変数 $t$ の微分で、積分変数 $y$ は固定して被積分関数を微分します。$|y|g_s(y)$ は可積分なので微分と積分を交換できます。一方 $dg_s/dy=-yg_s/s^2$ ですから、
+とします。$F'(t)=dF/dt$ は Fourier 変数 $t$ の微分で、積分変数 $y$ は固定して被積分関数を微分します。差分商の絶対値は $|y|g_s(y)$ 以下です。実際、実数 $h\ne0$ について
+
+$$
+\left|\frac{e^{i(t+h)y}-e^{ity}}{h}\right|
+=\left|\frac{e^{ihy}-1}{h}\right|\le |y|
+$$
+
+です。この可積分な上界と点ごとの微分可能性から、[Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01)により微分と積分を交換できます。一方 $dg_s/dy=-yg_s/s^2$ ですから、
 
 $$
 \begin{aligned}
@@ -219,7 +226,7 @@ V(u,u)=\sum_j\left(s_j^2a_j^2+
 \frac{\hbar^2 b_j^2}{4s_j^2}\right).
 $$
 
-無限支持のラベルに対して同じ有限の平均・共分散を持つ規則的なGaussian状態へ拡張するときは、これらの和の存在が追加条件です。例えば中心零で
+無限支持のラベルに対して同じ有限の平均・共分散を持つGaussian状態へ拡張するときは、これらの和の存在が追加条件です。特に[AQFT6の規則的表現](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-regular-representation)では、各実ラベル方向のWeyl演算子が強連続なので状態の期待値も連続になります。例えば中心零で
 
 $$
 s_j=1/j,\qquad a_j=0,\qquad b_j=1/j
@@ -365,7 +372,7 @@ t^{-k}(W(t,0)-1)^k\Omega
 =\left(\frac{e^{itx/\hbar}-1}{t}\right)^k\Omega.
 $$
 
-これは有限個の準備ベクトルの線形和です。$t\to0$ で点ごとに $(ix/\hbar)^k\Omega$ へ収束し、絶対値は $(|x|/\hbar)^k|\Omega|$ 以下です。差の絶対値の二乗は $4(|x|/\hbar)^{2k}|\Omega|^2$ 以下で可積分です。[Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01)をこの二乗の差に適用すると、$L^2$ ノルムでも収束します。従って多項式を掛けたGaussianは準備ベクトルの閉線形包に属します。実際、生成演算子を多項式 $f(x)$ とGaussianの積に適用すると（$f'=df/dx$）、
+これは有限個の準備ベクトルの線形和です。$t\to0$ で点ごとに $(ix/\hbar)^k\Omega$ へ収束し、絶対値は $(|x|/\hbar)^k|\Omega|$ 以下です。差の絶対値の二乗は $4(|x|/\hbar)^{2k}|\Omega|^2$ 以下で可積分です。[Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01)を差の絶対値の二乗に適用すると、$L^2$ ノルムでも収束します。従って多項式を掛けたGaussianは準備ベクトルの閉線形包に属します。実際、生成演算子を多項式 $f(x)$ とGaussianの積に適用すると（$f'=df/dx$）、
 
 $$
 A^\dagger(f\Omega)=(Xf/s-s f')\Omega
