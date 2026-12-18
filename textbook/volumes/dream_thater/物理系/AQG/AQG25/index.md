@@ -8,7 +8,7 @@
 
 [BHI19のJT重力のdilaton場](../../BHI/BHI19/index.md#def-bhi19-dilaton)は二次元時空上の実スカラー場です。BHI19のdilatonを $D$ と書き、本講では結合定数を吸収した $\Phi=D/(8\pi G_2)$ を用います。$G_2>0$、曲率半径 $L>0$、計量符号 $(-,+)$ とします。実数値の質量なしスカラー $\varphi$ はdilatonと直接結合しない物質です。
 
-添字 $a,b,c,d$ は二つの時空座標を走り、上下に反復する添字は和を取ります。$g=\det(g_{ab})$、$g^{ab}$ は計量行列の逆行列の成分、$R$ はスカラー曲率です。$\partial_a$ は他の座標を固定した偏微分、$\nabla_a$ は計量の共変微分、$\Box_g=g^{ab}\nabla_a\nabla_b$ とします。
+添字 $a,b,c,d$ は二つの時空座標を走り、上下に反復する添字は和を取ります。体積要素 $\sqrt{-g}$ の中の $g$ は $\det(g_{ab})$ の略記で、$g^{ab}$ は計量行列の逆行列の成分、$R$ はスカラー曲率です。$\partial_a$ は他の座標を固定した偏微分、$\nabla_a$ は計量の共変微分、$\Box_g=g^{ab}\nabla_a\nabla_b$ とします。
 
 境界値を固定した内部変分に用いる作用は
 
@@ -77,7 +77,13 @@ $$
 =\tan\sigma.
 $$
 
-例えば $\Gamma^\sigma_{\tau\tau}=-\tfrac12g^{\sigma\sigma}\partial_\sigma g_{\tau\tau}=\tan\sigma$ です。右向き光線では $\dot\tau=\dot\sigma$ なので、$\sigma$ の測地線方程式は $\ddot\sigma+2\tan\sigma\,\dot\sigma^2=0$ です。点は仮のアフィンパラメータ $a$ による微分を表します。ここで $a$ はパラメータ名で、時空添字ではありません。測地線方程式の座標表示はLorentz計量でも同じ接続の定義から成立します。積の微分により
+例えば $\Gamma^\sigma_{\tau\tau}=-\tfrac12g^{\sigma\sigma}\partial_\sigma g_{\tau\tau}=\tan\sigma$ です。点は仮のアフィンパラメータ $a$ による微分を表します。右向き光線では $\dot\tau=\dot\sigma$ なので、$\sigma$ の測地線方程式は
+
+$$
+\ddot\sigma+2\tan\sigma\,\dot\sigma^2=0
+$$
+
+です。ここで $a$ はパラメータ名で、時空添字ではありません。測地線方程式の座標表示はLorentz計量でも同じ接続の定義から成立します。積の微分により
 
 $$
 \frac{d}{da}(\sec^2\sigma\,\dot\sigma)
@@ -121,7 +127,13 @@ $$
 
 ## 3. 光線上の物質源
 
-幅を変えなくてもdilatonを変えられるか調べます。光線上の接ベクトル $k^a=dx^a/du$ は $g_{ab}k^ak^b=0$ と $\nabla_k k=0$ を満たします。Hessian はスカラー場の二階共変微分です。光線に制限した場にはプライムを用い、$\Phi'(u)=d(\Phi(x(u)))/du=k^a\partial_a\Phi$ とします。共変微分の積の法則から
+幅を変えなくてもdilatonを変えられるか調べます。光線上の接ベクトル $k^a=dx^a/du$ は $g_{ab}k^ak^b=0$ と $\nabla_k k=0$ を満たします。Hessian はスカラー場の二階共変微分です。光線に制限した場にはプライムを用い、$\Phi'(u)=d(\Phi(x(u)))/du=k^a\partial_a\Phi$ とします。座標に沿ってもう一度微分すると
+
+$$
+\Phi''=\frac{dk^b}{du}\partial_b\Phi+k^ak^b\partial_a\partial_b\Phi.
+$$
+
+Hessian の座標表示 $\nabla_a\nabla_b\Phi=\partial_a\partial_b\Phi-\Gamma^c_{ab}\partial_c\Phi$ と接ベクトルの共変微分 $(\nabla_k k)^c=dk^c/du+\Gamma^c_{ab}k^ak^b$ を代入し直すと、接続係数の項が相殺します。よって
 
 $$
 \Phi''(u)=k^ak^b\nabla_a\nabla_b\Phi+(\nabla_k k)^b\partial_b\Phi.
@@ -162,7 +174,26 @@ $$
 \Box_g\varphi=L^{-2}\cos^2\sigma(-\partial_\tau^2+\partial_\sigma^2)\varphi=0
 $$
 
-となります。$x^\pm=\tau\pm\sigma$ と置き、$\partial_\pm$ を反対側の光的座標を固定した偏微分とします。逆変換は $\tau=(x^++x^-)/2,\ \sigma=(x^+-x^-)/2$ です。連鎖律から $\partial_\tau=\partial_++\partial_-$、$\partial_\sigma=\partial_+-\partial_-$ なので、滑らかな場では混合偏微分が交換し、$-\partial_\tau^2+\partial_\sigma^2=-4\partial_+\partial_-$ です。従って $\partial_+\partial_-\varphi=0$ ですから、座標長方形では $\varphi=f(x^+)+h(x^-)$ と書けます。実際、$\partial_-\partial_+\varphi=0$ から $\partial_+\varphi$ は $x^+$ だけの関数となり、積分の定数が $x^-$ の関数になります。右光線では $x^-$ が一定なので、指定された滑らかな光線プロファイルを局所的に物質方程式へ延長できます。
+となります。
+
+$x^\pm=\tau\pm\sigma$ と置き、$\partial_\pm$ を反対側の光的座標を固定した偏微分とします。逆変換と連鎖律による微分演算子の対応は
+
+$$
+\tau=(x^++x^-)/2,\qquad \sigma=(x^+-x^-)/2,
+$$
+
+$$
+\partial_\tau=\partial_++\partial_-,\qquad
+\partial_\sigma=\partial_+-\partial_-.
+$$
+
+滑らかな場では混合偏微分が交換するため、これらを二乗して差を取ると
+
+$$
+-\partial_\tau^2+\partial_\sigma^2=-4\partial_+\partial_-
+$$
+
+です。従って $\partial_+\partial_-\varphi=0$ ですから、座標長方形では $\varphi=f(x^+)+h(x^-)$ と書けます。実際、$\partial_-\partial_+\varphi=0$ から $\partial_+\varphi$ は $x^+$ だけの関数となり、積分の定数が $x^-$ の関数になります。右光線では $x^-$ が一定なので、指定された滑らかな光線プロファイルを局所的に物質方程式へ延長できます。
 
 ## 4. 角の値を固定しても残るdilaton
 
