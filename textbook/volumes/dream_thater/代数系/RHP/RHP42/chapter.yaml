@@ -1,0 +1,23 @@
+id: "RHP42"
+title: "塔の定数項・交換恒等式と収束範囲"
+volume: "foundations"
+status: supplementary
+prerequisites: [RHP20, RHP33, RHP41]
+official_scope: []
+learning_objectives:
+  - "有限・複素素点のTate積分と導手1のGauss和を計算する"
+  - "塔の定数項と等階数の強近似の適用条件を区別する"
+  - "doublingの絶対収束条件と階数2端点の交換恒等式を導出する"
+definitions:
+  - { id: RHP42-DEF-01, name: "局所Tate積分" }
+theorems:
+  - { id: RHP42-PROP-01, name: "二種類の局所Tate因子" }
+  - { id: RHP42-PROP-02, name: "導手1の局所Gauss積分" }
+  - { id: RHP42-PROP-03, name: "絶対収束下の二重積分恒等式" }
+  - { id: RHP42-THM-04, name: "等階数の交換による相対ノルム" }
+canonical_examples: ["有限素点のTate積分、Gauss和、等階数の交換"]
+problem_patterns: [RHP42-A1, RHP42-A2, RHP42-A3, RHP42-A4, RHP42-B1, RHP42-B2, RHP42-B3, RHP42-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 5, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

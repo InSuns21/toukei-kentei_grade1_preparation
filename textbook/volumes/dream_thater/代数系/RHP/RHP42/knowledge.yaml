@@ -1,0 +1,31 @@
+chapter: RHP42
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP20, RHP33, RHP41]
+forward_references: []
+concepts:
+  - id: rh-proof-study.local-tate-integral
+    name: "局所Tate積分"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.two-tate-factors
+    name: "二種類の局所Tate因子"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.local-tate-integral]
+  - id: rh-proof-study.conductor-one-gauss-integral
+    name: "導手1の局所Gauss積分"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.local-tate-integral]
+  - id: rh-proof-study.absolute-doubling-identity
+    name: "絶対収束下の二重積分恒等式"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.equal-rank-exchange-norm
+    name: "等階数の交換による相対ノルム"
+    kind: theorem
+    introduction: formal
+    requires: []

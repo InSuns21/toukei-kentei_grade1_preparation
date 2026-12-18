@@ -41,3 +41,5 @@
 38. [RHP38 seesawと測度付き周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP38/index.md)
 39. [RHP39 有限・無限軌道積分と二つのモーメント](textbook/volumes/dream_thater/代数系/RHP/RHP39/index.md)
 40. [RHP40 内形式の跡比較と貪欲な次元充填](textbook/volumes/dream_thater/代数系/RHP/RHP40/index.md)
+41. [RHP41 積公式と捻り付き格子の行列式比](textbook/volumes/dream_thater/代数系/RHP/RHP41/index.md)
+42. [RHP42 塔の定数項・交換恒等式と収束範囲](textbook/volumes/dream_thater/代数系/RHP/RHP42/index.md)
