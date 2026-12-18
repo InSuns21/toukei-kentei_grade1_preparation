@@ -7,7 +7,9 @@
 
 ## 1. 消せる独立方向の数
 
-[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と [誤差の小さいブロックの選択](../ATG7/index.md#atg7-small-error-block) から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。ここで $I_r$ は $r$ 次単位行列、$\operatorname{diag}$ は対角行列を表します。例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると $B=\operatorname{diag}(0,1,1,1)$ です。第1座標だけが核の自由変数となり、残る3列は独立なので $B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の行列に対してもこの計算が成立します。[核](../../../基礎科目/F0/F0-00F/index.md#def-f0-00f-kernel-image) とは $Bx=0$ となるベクトル全体の空間です。
+[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と [誤差の小さいブロックの選択](../ATG7/index.md#atg7-small-error-block) から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。ここで $I_r$ は $r$ 次単位行列、$\operatorname{diag}$ は対角行列を表します。[核](../../../基礎科目/F0/F0-00F/index.md#def-f0-00f-kernel-image) とは $Bx=0$ となるベクトル全体の空間です。
+
+例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると $B=\operatorname{diag}(0,1,1,1)$ です。第1座標だけが核の自由変数となり、残る3列は独立なので $B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の実正方行列に対しても、消える方向の数をこのように評価できます。
 
 
 <a id="lem-atg8-kernel-error"></a>
@@ -54,7 +56,7 @@ $$
 
 階数 $s>0$ の行列には非零な位数 $s$ の小行列式があります。実際、独立な $s$ 列を取り出して行列 $C$ を作ります。
 
-元の行列の行数を $m$ とすると $C$ は $m\times s$ 行列です。ここで位数 $s$ の [小行列式](../ATG7/index.md#lem-atg7-minor-divisibility) とは、$s$ 行と $s$ 列を選んだ正方部分行列の行列式を指します。$C$ の行ベクトルが $\mathbb R^s$ を張らなければ、[直交分解](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-orthogonal-decomposition) により行空間に直交する非零ベクトル $x$ が存在します。このとき
+元の行列の行数を $m$ とすると $C$ は $m\times s$ 行列です。ここで位数 $s$ の [小行列式](../ATG7/index.md#atg7-minor-definition) とは、$s$ 行と $s$ 列を選んだ正方部分行列の行列式を指します。$C$ の行ベクトルが $\mathbb R^s$ を張らなければ、[直交分解](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-orthogonal-decomposition) により行空間に直交する非零ベクトル $x$ が存在します。このとき
 
 $$
 Cx=0
@@ -62,7 +64,9 @@ $$
 
 となりますが、これは列の独立性に反します。従って独立な $s$ 行を選べます。この正方行列は可逆なので [行列式による可逆性判定](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) により行列式は非零です。
 
-小行列式を作った正方行列 $M$ の [特異値](../../../基礎科目/F0/F0-00F2/index.md#def-f0-00f2-singular-values-right-vectors) は、$M^{\mathsf T}M$ の固有値の非負平方根です。例えば $M=\operatorname{diag}(3,4)$ では
+小行列式を作った正方行列 $M$ の [特異値](../../../基礎科目/F0/F0-00F2/index.md#def-f0-00f2-singular-values-right-vectors) は、$M^{\mathsf T}M$ の固有値の非負平方根です。
+
+例えば $M=\operatorname{diag}(3,4)$ では
 
 $$
 M^{\mathsf T}M=\operatorname{diag}(9,16).
@@ -355,7 +359,9 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$A$ を $m\times d$、$B$ を $d\times n$、$C$ を $m\times n$ とします。$i=1,\ldots,m$ は出力の行、$k=1,\ldots,n$ は列、$j=1,\ldots,d$ は積で和を取る添字です。二進格子の条件により $A_{ij}=2^{-a}u_{ij}$、$B_{jk}=2^{-b}v_{jk}$、$C_{ik}=2^{-c}w_{ik}$ と整数 $u_{ij},v_{jk},w_{ik}$ で表します。すると
+$A$ を $m\times d$、$B$ を $d\times n$、$C$ を $m\times n$ とします。$i=1,\ldots,m$ は出力の行、$k=1,\ldots,n$ は列、$j=1,\ldots,d$ は積で和を取る添字です。
+
+二進格子の条件により $A_{ij}=2^{-a}u_{ij}$、$B_{jk}=2^{-b}v_{jk}$、$C_{ik}=2^{-c}w_{ik}$ と整数 $u_{ij},v_{jk},w_{ik}$ で表します。すると
 
 $$
 Z_{ik}=2^{-(a+b)}\sum_{j=1}^d u_{ij}v_{jk}
