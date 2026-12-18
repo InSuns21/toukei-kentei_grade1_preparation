@@ -1,0 +1,19 @@
+id: ATG4
+title: "幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認"
+volume: foundations
+status: supplementary
+prerequisites: [ATG3, MMX10, VNP7, FFT13]
+official_scope: []
+learning_objectives:
+  - "全切断階数が同じでも幾何的価格に差が生じる例を証明できる"
+  - "行列積・多項式回路・有限Fourier変換の下界の入力と出力を区別できる"
+  - "幾何価格が分母を測らない理由を説明できる"
+definitions: []
+theorems:
+  - { id: ATG4-THM-01, name: "等しい切断階数を持つテンソルの平面価格差" }
+canonical_examples: ["三地点の共有ラベルと三本のwireの和","行列積の指数2","矩形価格","スカラーによる分母変化"]
+problem_patterns: [ATG4-A01, ATG4-A02, ATG4-A03, ATG4-A04, ATG4-B01, ATG4-B02, ATG4-B03, ATG4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

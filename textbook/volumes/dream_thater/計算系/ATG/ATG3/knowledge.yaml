@@ -1,0 +1,24 @@
+chapter: ATG3
+scope: dream-theater
+coverage: complete
+prerequisites: [ATG2, TSP12]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.padding-normalization
+    name: 地点追加時の正規化変換
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（地点追加時の正規化変換）"]
+    requires: [matrix-exponent.compatible-system, arithmetic-tensor.exact-planar-comparison]
+  - id: arithmetic-tensor.planar-envelope
+    name: 平面スペクトル価格の上限
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（平面スペクトル価格の上限）"]
+    requires: [matrix-exponent.compatible-system, matrix-exponent.network-rank-price]
+  - id: arithmetic-tensor.planar-sum-bound
+    name: 和の平面価格上界
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（和の平面価格上界）"]
+    requires: [arithmetic-tensor.planar-envelope, tensor.direct-sum, arithmetic-tensor.exact-planar-comparison]

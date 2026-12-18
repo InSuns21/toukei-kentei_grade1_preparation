@@ -1,0 +1,21 @@
+id: ATG3
+title: "スペクトル汎関数の互換性：TSP11–12、MMX9のスケールと自明因子の追加・削除を照合"
+volume: foundations
+status: supplementary
+prerequisites: [ATG2, TSP12]
+official_scope: []
+learning_objectives:
+  - "地点追加に伴うスペクトル点の尺度変換を導出できる"
+  - "全整合的価格系の上限と個別系を区別できる"
+  - "直和から通常の和の価格上界を導き項数の漸近費用を評価できる"
+definitions: 
+  - { id: ATG3-DEF-01, name: "平面スペクトル価格の上限" }
+theorems:
+  - { id: ATG3-THM-01, name: "地点追加時の正規化変換" }
+  - { id: ATG3-THM-02, name: "和の平面価格上界" }
+canonical_examples: ["二値wireへの地点追加","直和と追加の非可換性","劣指数項数の評価"]
+problem_patterns: [ATG3-A01, ATG3-A02, ATG3-A03, ATG3-A04, ATG3-B01, ATG3-B02, ATG3-B03, ATG3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

@@ -14,11 +14,11 @@ chapters:
     title: "平面配置と幾何費用：半周長とスペクトル価格"
   - id: ATG3
     path: textbook/volumes/dream_thater/計算系/ATG/ATG3
-    status: planned
+    status: completed
     title: "スペクトル汎関数の互換性：TSP11–12、MMX9のスケールと自明因子の追加・削除を照合"
   - id: ATG4
     path: textbook/volumes/dream_thater/計算系/ATG/ATG4
-    status: planned
+    status: completed
     title: "幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認"
   - id: ATG5
     path: textbook/volumes/dream_thater/計算系/ATG/ATG5
