@@ -7,3 +7,5 @@
 4. [ATG4 幾何的価格と計算量：VNP2–7・MMX8–10・FFT7–13の入力と下界の対象を対比し、算術モデルとの差を確認](textbook/volumes/dream_thater/計算系/ATG/ATG4/index.md)
 5. [ATG5 数体の高さ・積公式：ANF2/5/9–12/19を使い、局所次数と分母の寄与を有理数・二次体で計算](textbook/volumes/dream_thater/計算系/ATG/ATG5/index.md)
 6. [ATG6 局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く](textbook/volumes/dream_thater/計算系/ATG/ATG6/index.md)
+7. [ATG7 二誤差rank下界：flatteningの小行列式の非零合同と整数下界](textbook/volumes/dream_thater/計算系/ATG/ATG7/index.md)
+8. [ATG8 特異値による上界とrank安定性：相対誤差、閾値、分母の台帳](textbook/volumes/dream_thater/計算系/ATG/ATG8/index.md)

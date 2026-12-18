@@ -1,0 +1,17 @@
+chapter: ATG7
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG6","ATG1","LA3C"]
+concepts:
+  - id: arithmetic-tensor.identity-blocks
+    name: 共有添字積の単位行列ブロック表示
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（共有添字積の単位行列ブロック表示）"]
+    requires: ["arithmetic-tensor.shared-label-cut-rank","tensor.flattening"]
+  - id: arithmetic-tensor.minor-divisibility
+    name: 二誤差行列の小行列式の整除下界
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二誤差行列の小行列式の整除下界）"]
+    requires: ["linear.determinant-alternating-multilinear","arithmetic-tensor.dyadic-size-bound"]

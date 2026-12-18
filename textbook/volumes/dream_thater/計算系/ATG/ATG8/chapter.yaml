@@ -1,0 +1,21 @@
+id: ATG8
+title: "特異値による上界とrank安定性：相対誤差、閾値、分母の台帳"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG7","LA5","F0-00F2"]
+official_scope: []
+learning_objectives:
+  - "核の次元をFrobeniusノルムで評価できる"
+  - "特異値の積と二乗和を結び付け小行列式の上界を導ける"
+  - "二誤差切断階数定理を証明し、閾値と分母指数の比を説明できる"
+definitions: []
+theorems:
+  - { id: ATG8-LEM-01, name: "単位行列の近似と核の次元" }
+  - { id: ATG8-LEM-02, name: "Frobeniusノルムによる行列式の上界" }
+  - { id: ATG8-THM-01, name: "二誤差のもとでの切断階数の下界" }
+canonical_examples: ["方向を一つ消す誤差","対角行列の上界","合同精度と分母指数の閾値"]
+problem_patterns: ["ATG8-A01","ATG8-A02","ATG8-A03","ATG8-A04","ATG8-B01","ATG8-B02","ATG8-B03","ATG8-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

@@ -1,0 +1,23 @@
+chapter: ATG8
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG7","LA5","F0-00F2"]
+concepts:
+  - id: arithmetic-tensor.kernel-error
+    name: 単位行列の近似と核の次元
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（単位行列の近似と核の次元）"]
+    requires: ["linear.orthonormal-extension"]
+  - id: arithmetic-tensor.determinant-upper
+    name: Frobeniusノルムによる行列式の上界
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Frobeniusノルムによる行列式の上界）"]
+    requires: ["linear.singular-value-decomposition","linear.determinant-multiplicativity"]
+  - id: arithmetic-tensor.robust-cut-rank
+    name: 二誤差のもとでの切断階数の下界
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二誤差のもとでの切断階数の下界）"]
+    requires: ["arithmetic-tensor.identity-blocks","arithmetic-tensor.minor-divisibility","arithmetic-tensor.kernel-error","arithmetic-tensor.determinant-upper"]
