@@ -3,6 +3,8 @@ scope: dream-theater
 coverage: complete
 prerequisites: [RHP17, RHP39]
 forward_references: []
+contextual_alias_bindings:
+  特性多項式: linear.characteristic-polynomial
 concepts:
   - id: rh-proof-study.common-trace
     name: "共通代数の跡一致"
@@ -13,7 +15,7 @@ concepts:
     name: "跡一致からの行列式比較"
     kind: proposition
     introduction: formal
-    requires: [rh-proof-study.common-trace]
+    requires: [rh-proof-study.common-trace, linear.characteristic-polynomial]
   - id: rh-proof-study.level-trace
     name: "細レベルの跡から元の跡の復元"
     kind: proposition
