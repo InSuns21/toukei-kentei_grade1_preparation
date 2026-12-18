@@ -33,7 +33,7 @@ $A=\mathbb Z/8\mathbb Z$ を加法群とし、$\zeta=\exp(2\pi i/8)$、$\psi_a(t
 <!-- formal-statement-start -->
 > **命題（同一核の指標評価の重複数）**
 >
-> 有限アーベル群 $A$ と部分群 $H$ を取り、核が $H$ である複素指標の集合 $\mathcal X$ は非空とする。$m=|A/H|$、$d$ を $qH$ の位数とする。評価 $E_q$ の像は位数 $d$ の複素根全体であり、各繊維の濃度は $r=\varphi(m)/\varphi(d)$ である。ここで $\varphi(1)=1$ とする。
+> 有限アーベル群 $A$、部分群 $H$、元 $q\in A$ を取り、核が $H$ である複素指標の集合 $\mathcal X$ は非空とする。$m=|A/H|$、$d$ を $qH$ の位数とする。評価 $E_q$ の像は位数 $d$ の複素根全体であり、各繊維の濃度は $r=\varphi(m)/\varphi(d)$ である。ここで $\varphi(m)$ は法 $m$ の単元の個数であり、$\varphi(1)=1$ とする。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -56,7 +56,7 @@ $d=1$ なら全ての値は1なので結論は直ちに成り立ちます。$d>1
 
 ## 3. 重複を残した付値会計
 
-固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=Nw$ を補助素点 $w$ のノルムとした上の計算を使用します。$e\ge1$ とし、円分指標を $\chi$、有限位数指標を $\psi$ とします。算術Frobeniusで $\chi=q,\psi=\psi(q)$ なので、幾何Frobeniusで $\Psi=\chi^e\psi$ の値は $q^{-e}z$、逆指標の値は $q^ez^{-1}$ です。従って三成分 $\Psi,1,\Psi^{-1}$ の跡は
+固定稿 [sec17_twisted.tex の PropGK](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/manuscript/sec17_twisted.tex) は、$A=(\mathbb Z/N\mathbb Z)^\times$、$q=\operatorname{N}w$ を補助素点 $w$ のノルムとした上の計算を使用します。$e\ge1$ とし、円分指標を $\chi$、有限位数指標を $\psi$ とします。算術Frobeniusで $\chi=q,\psi=\psi(q)$ なので、幾何Frobeniusで $\Psi=\chi^e\psi$ の値は $q^{-e}z$、逆指標の値は $q^ez^{-1}$ です。従って三成分 $\Psi,1,\Psi^{-1}$ の跡は
 
 $$
 t(z)=q^{-e}z+1+q^ez^{-1}.
@@ -71,7 +71,7 @@ OneChar は指標別の長さを有限集合の跡の差で上から抑える入
 <!-- formal-statement-start -->
 > **命題（重複度を含む付値予算）**
 >
-> 有限非空集合 $\mathcal X$ と全射 $E:\mathcal X\to Z$ を取り、全繊維の濃度を $r$ とする。各 $\psi$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があり、非零な差 $\Delta(z,\rho)$ と付値 $v_\ell$ に対して $L_\psi\le2\sum_{\rho\in X_\psi}v_\ell(\Delta(E(\psi),\rho))$ とする。さらに一つの非零整数 $M$ が、各 $z$ につき任意に選んだ一つの $X_\psi$（$E(\psi)=z$）の族に対して $\sum_z\sum_{\rho\in X_\psi}v_\ell(\Delta(z,\rho))\le v_\ell(M)$ を満たすとする。このとき $\sum_\psi L_\psi\le2v_\ell(M^r)$ である。
+> 有限非空集合 $\mathcal X$ と全射 $E:\mathcal X\to Z$ を取り、全繊維の濃度を $r$ とする。各 $\psi$ に有限集合 $X_\psi$ と非負量 $L_\psi$ があり、$\ell$ 進付値 $v_\ell$（$v_\ell(\ell)=1$）を延長した体の非零な元 $\Delta(z,\rho)$ に対して $L_\psi\le2\sum_{\rho\in X_\psi}v_\ell(\Delta(E(\psi),\rho))$ とする。さらに一つの非零整数 $M$ が、各 $z$ につき任意に選んだ一つの $X_\psi$（$E(\psi)=z$）の族に対して $\sum_z\sum_{\rho\in X_\psi}v_\ell(\Delta(z,\rho))\le v_\ell(M)$ を満たすとする。このとき $\sum_\psi L_\psi\le2v_\ell(M^r)$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -111,7 +111,7 @@ Selmer窓では、各素点で許されるコホモロジー類を指定しま�
 <!-- formal-statement-start -->
 > **命題（有限係数と可除係数の局所商）**
 >
-> $\mathcal O$ を有限拡大 $K/\mathbb Q_\ell$ の整数環、$\pi$ を一様化元とする。$a\in\mathcal O^\times$、$a\ne1$ とし、$s=v_\pi(a-1)$ と置く。$n\ge1$ について $T_n/(a-1)T_n$ の $\mathcal O$ 上の長さは $\min(n,s)$ である。一方 $(K/\mathcal O)/(a-1)(K/\mathcal O)=0$ である。
+> $\mathcal O$ を有限拡大 $K/\mathbb Q_\ell$ の整数環、$\pi$ を一様化元とする。$a\in\mathcal O^\times$、$a\ne1$ とし、$s=v_\pi(a-1)$ と置く。$n\ge1$、$T_n=\mathcal O/\pi^n\mathcal O$ とする。$T_n/(a-1)T_n$ の $\mathcal O$ 上の長さは $\min(n,s)$ である。一方 $(K/\mathcal O)/(a-1)(K/\mathcal O)=0$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -190,7 +190,7 @@ $\varphi(10)=4,\varphi(5)=4$。各繊維の大きさは1なので単射です。
 
 - Level: A
 
-$\mathcal O=\mathbb Z_3$、$a=10,n=4$ の有限係数商と可除係数商を求めよ。
+$K=\mathbb Q_3$、$\mathcal O=\mathbb Z_3$、$a=10,n=4$ の有限係数商と可除係数商を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -218,7 +218,7 @@ $q=7,e=2,|z|=1$ のとき $|t(z)|$ の下界と、絶対値3以下の跡との�
 
 - Level: B
 
-$m=15,d=3$、$v_5(M)=3$ とする。重複を含む長さ総和の上界を求めよ。
+$m=15,d=3$、$v_5(M)=3$ とし、重複度を含む付値予算の仮定を満たすとする。重複を含む長さ総和の上界を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -246,7 +246,7 @@ $(3,1)=2(1,1)+(1,-1)$ です。$(2,1)$ では係数が $3/2,1/2$ となり、い
 
 - Level: B
 
-$\zeta$ が位数5の根、$\ell=5$ とする。剰余体における $\zeta$ の値を求め、$1-\zeta$ が単元か判定せよ。
+$\ell=5$ とし、$\zeta$ を位数5の根、$\mathcal O$ をそれを含む有限拡大の整数環とする。剰余体における $\zeta$ の値を求め、$1-\zeta$ が単元か判定せよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -274,7 +274,7 @@ $\zeta$ が位数5の根、$\ell=5$ とする。剰余体における $\zeta$ �
 
 - Level: C
 
-$m=20,d=5$、$\ell=3$、共通整数 $M=3^4\cdot5$ とする。OneChar・Count の仮定を満たすとき全指標の正規化長さの上界を求めよ。さらに局所作用 $a=28$ と切断 $n=2,4$ の局所商の長さを比較し、可除係数の結果だけで有限切断の評価を代用できるか述べよ。
+$m=20,d=5$、$\ell=3$、共通整数 $M=3^4\cdot5$ とする。OneChar・Count の仮定を満たすとき全指標の正規化長さの上界を求めよ。さらに $\mathcal O=\mathbb Z_3$ で局所作用 $a=28$ と切断 $n=2,4$ の局所商の長さを比較し、可除係数の結果だけで有限切断の評価を代用できるか述べよ。
 
 <!-- solution-start -->
 **詳細解答**

@@ -99,9 +99,9 @@ Allen–Newton–Thorne [Compositio Mathematica 156 (2020), Theorem 4.1](https:/
 
 ## 4. 正則元で有限個の跡を検出する
 
-RegDet の役割は単一の行列式が非零だと主張することではありません。原版 [RegDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/GaloisRepresentationTypes/RegDet.lean) の regDet は、有限次元の捻り付き行列余サイクル空間から、正則元 $\sigma$ での $\operatorname{tr}(z(\sigma)\rho(\sigma)^k)$ を線形汎関数として取り出します。有限個の正則元での全ての冪の跡条件から、全ての正則元の跡条件を復元するために有限次元性を使います。
+正則半単純な行列とは、ここでは代数閉包上で相異なる固有値を持つ行列です。以下ではそのような行列を像に持つ群の元を正則元と呼びます。RegDet の役割は単一の行列式が非零だと主張することではありません。原版 [RegDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/GaloisRepresentationTypes/RegDet.lean) の regDet は、有限次元の捻り付き行列余サイクル空間から、正則元 $\sigma$ での $\operatorname{tr}(z(\sigma)\rho(\sigma)^k)$ を線形汎関数として取り出します。有限個の正則元での全ての冪の跡条件から、全ての正則元の跡条件を復元するために有限次元性を使います。
 
-正則半単純な行列とは、ここでは代数閉包上で相異なる固有値を持つ行列です。[RHP26の正則半単純元による跡の検出](../RHP26/index.md#prop-rhp26-trace-detection)の機構を有限個の評価へ接続します。
+[RHP26の正則半単純元による跡の検出](../RHP26/index.md#prop-rhp26-trace-detection)の機構を有限個の評価へ接続します。
 
 <a id="prop-rhp46-finite-tests"></a>
 
@@ -135,7 +135,7 @@ regDet の実際の証明は PhiCond（余サイクル空間の有限次元性�
 
 Newton–Thorne Theorem A は、CM体上の正則代数的・尖点的・ユニタリ型（共役双対な）保型表現に付随する Galois 表現の、円分拡大上の像が同論文 Definition 2.23 の enormous 条件を満たすとき、随伴 Bloch–Kato Selmer 群の消失を示します。これは局所条件付きの一次変形を消す結果であり、まだ保型性が分からない任意の点を保型にする結果ではありません。固定稿の NiceI や N3 と enormous の条件を同一視せず、実際の像と局所条件を照合します。
 
-原版 [AdjointLiftingOfCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean) は HypothesesH' から AdjointLiftingTheorem を導き、CountII・CountIII を構成する経路でこれを使います。[AdjointVanishingGsp4RigidPoint.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointVanishingGsp4RigidPoint.lean) では階数4の連続表現、相似因子、制限の既約性、保型性、局所自由旗等から、所定の商群を通る表現と AdZero を得ます。階数4の剛性は階数2の消失の単純な繰り返しではありません。
+原版 [AdjointLiftingOfCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean) は HypothesesH' から AdjointLiftingTheorem を導き、CountII・CountIII を構成する経路でこれを使います。[AdjointVanishingGsp4RigidPoint.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointVanishingGsp4RigidPoint.lean) では階数4の連続表現、相似因子、制限の既約性、保型性、局所で自由加群からなる不変部分加群の旗を持つこと等から、所定の商群を通る表現と AdZero を得ます。階数4の剛性は階数2の消失の単純な繰り返しではありません。
 
 可約な特性零の点では二次元の表現 $W$ とその二次指標捻りを扱う別経路があります。固定稿の [S4 Kato・Thorne 比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md) が参照する Kato Theorem 14.2(1) は、重み $k$ の新形式に対する非中央の臨界捻り $1\le r\le k-1$、$2r\ne k$ の有限性です。ここでは同台帳の規格化を採用し、$W\otimes\chi^{-e}$ が重み $2e+1$ の新形式に付随すると仮定します。$r=e$ なら $1\le e\le2e$、$2e\ne2e+1$ であり、整数条件を満たします。実際の係数環、局所条件、付随表現の同定は別に必要です。
 
@@ -202,12 +202,12 @@ Adriazola の固定稿、Liu v2 Part IV、Rubinstein Step14(f) はこれらの�
 
 - Level: A
 
-標準交代形式を保つ一次変形の $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ に対し $D$ を求めよ。
+標準交代形式を保つ一次変形のブロック行列 $X$ の左上ブロック $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ に対し $D$ を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
 
-第右上ブロックの条件 $A^{\mathsf T}+D=0$ より $D=\begin{pmatrix}-1&-3\\-2&-4\end{pmatrix}$ です。左下ブロックの条件 $-D^{\mathsf T}-A=0$ もこの代入で成立します。
+右上ブロックの条件 $A^{\mathsf T}+D=0$ より $D=\begin{pmatrix}-1&-3\\-2&-4\end{pmatrix}$ です。左下ブロックの条件 $-D^{\mathsf T}-A=0$ もこの代入で成立します。
 <!-- solution-end -->
 
 <a id="ex-rhp46-a3"></a>
@@ -258,7 +258,7 @@ $f_3=f_1+f_2$ なので最初の二つで十分です。$x=-y,z=-y$ から共通
 
 - Level: B
 
-$\rho=\operatorname{diag}(1,2,4)$、$Z$ の対角成分 $(u,v,w)$ に対し $\operatorname{tr}(Z\rho^k)=0$ ($k=0,1,2$) から対角成分を求め、非対角成分の反例を与えよ。
+標数0の体上で $\rho=\operatorname{diag}(1,2,4)$、$Z$ の対角成分 $(u,v,w)$ に対し $\operatorname{tr}(Z\rho^k)=0$ ($k=0,1,2$) から対角成分を求め、非対角成分の反例を与えよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -286,7 +286,7 @@ $t^3=0$ なので全ての素イデアルは $t$ を含みます。$B/(t)=k$ よ
 
 - Level: B
 
-有理係数のSelmer群 $D$ から有限群 $C$（位数9）への準同型を考える。さらに二次拡大での制限が零となったクラス $u$ があるとき、余制限との合成が2倍なら $u$ はどうなるか。
+標数0の体上のSelmer群 $D$ から有限群 $C$（位数9）への準同型を考える。さらに二次拡大での制限が零となったクラス $u$ があるとき、余制限との合成が2倍なら $u$ はどうなるか。
 
 <!-- solution-start -->
 **詳細解答**
@@ -300,7 +300,7 @@ $D$ は体上のベクトル空間なので $d=9(d/9)$。$C$ の任意の元の9
 
 - Level: C
 
-残余表現が三つの相異なる指標で、ある特性零の点の局所環が $k[t]/(t^2)$ と同型、Hecke核が $(t)$ に対応する模型を考える。成分消失条件、環の同一性、随伴Selmer消失、Allen–Newton–Thorne Theorem 4.1 の適用可否を個別に判定せよ。
+$k$ を標数0の体とする。残余表現が三つの相異なる指標で、ある特性零の点の局所環が $k[t]/(t^2)$ と同型、Hecke核が $(t)$ に対応する模型を考える。成分消失条件、環の同一性、随伴Selmer消失、Allen–Newton–Thorne Theorem 4.1 の適用可否を個別に判定せよ。
 
 <!-- solution-start -->
 **詳細解答**
