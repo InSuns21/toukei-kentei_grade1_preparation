@@ -2,7 +2,7 @@ chapter: ATG9
 scope: dream-theater
 coverage: complete
 prerequisites: ["ATG8","TSP11"]
-forward_references: []
+forward_references: ["arithmetic-tensor.modular-spectral-point"]
 concepts:
   - id: arithmetic-tensor.modular-order
     name: "modular比較"
