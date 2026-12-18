@@ -12,6 +12,7 @@ learning_objectives:
 definitions:
   - { id: PCP21-DEF-01, name: "手術時空間の許容曲線" }
   - { id: PCP21-DEF-02, name: "正部分L長さ" }
+  - { id: PCP21-DEF-03, name: "規格化初期条件" }
 theorems:
   - { id: PCP21-PROP-01, name: "負曲率の費用補正" }
   - { id: PCP21-LEM-02, name: "capから離れる曲線の費用" }
