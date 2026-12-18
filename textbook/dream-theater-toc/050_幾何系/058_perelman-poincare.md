@@ -21,3 +21,5 @@
 18. [PCP18 手術パラメータ：epsilon、r、delta、hと切断曲率](textbook/volumes/dream_thater/幾何系/PCP/PCP18/index.md)
 19. [PCP19 strong neckの同定・切断・cap貼付と曲率制御](textbook/volumes/dream_thater/幾何系/PCP/PCP19/index.md)
 20. [PCP20 手術後の標準近傍と短時間局所制御](textbook/volumes/dream_thater/幾何系/PCP/PCP20/index.md)
+21. [PCP21 手術付き非崩壊定理：L曲線と手術障害](textbook/volumes/dream_thater/幾何系/PCP/PCP21/index.md)
+22. [PCP22 帰納的手術フロー存在：パラメータ選択と局所有限性](textbook/volumes/dream_thater/幾何系/PCP/PCP22/index.md)

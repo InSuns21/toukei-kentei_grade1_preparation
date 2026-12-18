@@ -1,0 +1,41 @@
+chapter: PCP21
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP9, PCP18, PCP20]
+forward_references: []
+concepts:
+  - id: perelman.surgery-admissible-curve
+    name: "手術時空間の許容曲線"
+    kind: definition
+    introduction: formal
+    requires: [perelman.unscathed]
+  - id: perelman.positive-l-cost
+    name: "正部分L長さ"
+    kind: definition
+    introduction: formal
+    requires: [perelman.surgery-admissible-curve, perelman.l-length]
+  - id: perelman.normalized-initial-condition
+    name: "規格化初期条件"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: perelman.negative-cost-correction
+    name: "負曲率の費用補正"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.positive-l-cost]
+  - id: perelman.cap-exit-cost
+    name: "capから離れる曲線の費用"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.cap-evolution, perelman.local-bounds, perelman.positive-l-cost]
+  - id: perelman.surgery-l-barrier
+    name: "手術境界のL費用障害"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.cap-exit-cost, perelman.horn-cutoff]
+  - id: perelman.interval-noncollapse
+    name: "手術付き非崩壊の区間伝播"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.surgery-l-barrier, perelman.negative-cost-correction, perelman.reduced-volume-monotonicity, perelman.kappa-local-derivatives]

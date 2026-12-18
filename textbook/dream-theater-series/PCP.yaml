@@ -24,8 +24,8 @@ chapters:
   - { id: PCP18, path: textbook/volumes/dream_thater/幾何系/PCP/PCP18, status: completed, title: "手術パラメータ：epsilon、r、delta、hと切断曲率" }
   - { id: PCP19, path: textbook/volumes/dream_thater/幾何系/PCP/PCP19, status: completed, title: "strong neckの同定・切断・cap貼付と曲率制御" }
   - { id: PCP20, path: textbook/volumes/dream_thater/幾何系/PCP/PCP20, status: completed, title: "手術後の標準近傍と短時間局所制御" }
-  - { id: PCP21, path: textbook/volumes/dream_thater/幾何系/PCP/PCP21, status: planned, title: "手術付き非崩壊定理：L曲線と手術障害" }
-  - { id: PCP22, path: textbook/volumes/dream_thater/幾何系/PCP/PCP22, status: planned, title: "帰納的手術フロー存在：パラメータ選択と局所有限性" }
+  - { id: PCP21, path: textbook/volumes/dream_thater/幾何系/PCP/PCP21, status: completed, title: "手術付き非崩壊定理：L曲線と手術障害" }
+  - { id: PCP22, path: textbook/volumes/dream_thater/幾何系/PCP/PCP22, status: completed, title: "帰納的手術フロー存在：パラメータ選択と局所有限性" }
   - { id: PCP23, path: textbook/volumes/dream_thater/幾何系/PCP/PCP23, status: planned, title: "体積減少・discardされる成分・有限時間の手術数" }
   - { id: PCP24, path: textbook/volumes/dream_thater/幾何系/PCP/PCP24, status: planned, title: "極小曲面／minimax幅の定義と正値性" }
   - { id: PCP25, path: textbook/volumes/dream_thater/幾何系/PCP/PCP25, status: planned, title: "球面積の変分・Gauss–Bonnet・幅の微分不等式" }

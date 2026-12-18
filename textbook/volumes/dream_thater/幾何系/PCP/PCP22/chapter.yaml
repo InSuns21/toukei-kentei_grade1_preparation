@@ -1,0 +1,23 @@
+id: PCP22
+title: "帰納的手術フロー存在：パラメータ選択と局所有限性"
+volume: foundations
+status: supplementary
+prerequisites: [PCP21, PCP16]
+official_scope: []
+learning_objectives:
+  - 手術による体積損失と局所有限性の関係を導く
+  - 非崩壊定数・標準近傍尺度・手術精度の選択順を説明する
+  - 反証列の後方時間端の二場合を区別する
+  - 区間ごとの延長定理から全時間存在を導く
+definitions: []
+theorems:
+  - { id: PCP22-LEM-01, name: "重み付き体積と手術回数" }
+  - { id: PCP22-PROP-02, name: "延長における定数の選択順序" }
+  - { id: PCP22-THM-03, name: "標準近傍条件の帰納的延長" }
+  - { id: PCP22-THM-04, name: "帰納的手術付きRicciフローの存在" }
+canonical_examples: ["指数重み付き体積の収支", "倍増する時間区間", "手術後模型の消滅時刻"]
+problem_patterns: [PCP22-A01, PCP22-A02, PCP22-A03, PCP22-A04, PCP22-B01, PCP22-B02, PCP22-B03, PCP22-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
