@@ -45,26 +45,26 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-pcp18-horn -->
-**定義の確認（局所幾何の模型）**：$s>0$ で
+**定義の確認**（局所幾何の模型）：$s>0$ で
 
-$
+$$
 g=ds^2+e^{-2\alpha s}\sigma
-$
+$$
 
 とします。$\alpha>0$ を十分小さく取ります。[回転対称計量の断面曲率](../PCP17/index.md#thm-pcp17-warped-curvature)において $f=e^{-\alpha s}$ なので
 
-$
+$$
 \begin{gathered}
 K_{\rm rad}=-\alpha^2,\qquad K_{\rm tan}=e^{2\alpha s}-\alpha^2,\\
 R=2e^{2\alpha s}-6\alpha^2 .
 \end{gathered}
-$
+$$
 
 低曲率端 $s\downarrow0$ では有界、高曲率端 $s\to\infty$ では曲率が無限大になります。点 $s_0$ で $f_0=e^{-\alpha s_0}$ とし、計量を $2/f_0^2$ 倍して座標を $z=\sqrt2(s-s_0)/f_0$ に変えます。
 
-$
+$$
 (2/f_0^2)g=dz^2+2e^{-\sqrt2\alpha f_0z}\sigma .
-$
+$$
 
 $z\in(-2/\varepsilon,2/\varepsilon)$ で、この計量と所定の有限階までの微分は $\alpha\to0$ により円柱に一様に近づきます。実際、$f_0\le1$ なので指数とその導関数を一様に制御できます。$s_0\ge3/\varepsilon$ ならこの座標区間は $s>0$ 内に収まります。
 
@@ -81,12 +81,12 @@ $z\in(-2/\varepsilon,2/\varepsilon)$ で、この計量と所定の有限階ま�
 
 各時刻 $t<T$（手術時刻では前後の両方の断面）で $R(x,t)\ge r(t)^{-2}$ の点では、同書 Definition 69.1, 69.6 の標準近傍仮定を満たすものとします。具体的には、同書の標準近傍定数 $C_1,C_2$（特に $C_1\ge30/\varepsilon$）に対して、次の半径と近傍 $U$ が存在します。
 
-$
+$$
 \begin{gathered}
 R(x,t)^{-1/2}<\widehat r<C_1R(x,t)^{-1/2},\\
 \overline B(x,\widehat r)\subset U\subset B(x,2\widehat r).
 \end{gathered}
-$
+$$
 
 $U$ は次のいずれかです。
 
@@ -97,13 +97,13 @@ $U$ は次のいずれかです。
 
 全ての場合に曲率比が一定範囲にあり、最初の3種類には体積下界、3番目には断面曲率下界を要求します。具体的には
 
-$
+$$
 \begin{gathered}
 C_2^{-1}\le R(y,t)/R(x,t)\le C_2\quad(y\in U),\\
 \operatorname{Vol}(U)>C_2^{-1}R(x,t)^{-3/2},\\
 \inf_U K>C_2^{-1}R(x,t)
 \end{gathered}
-$
+$$
 
 です（最後の2行は該当する場合のみ）。加えて次の微分評価を要求します。
 
