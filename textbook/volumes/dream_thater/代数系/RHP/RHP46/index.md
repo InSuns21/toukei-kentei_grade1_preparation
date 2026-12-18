@@ -194,7 +194,7 @@ Newton–Thorne Theorem A は、CM体上の正則代数的・尖点的・ユニ�
 
 原版 [AdjointLiftingOfCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean) は HypothesesH' から AdjointLiftingTheorem を導き、CountII・CountIII を構成する経路でこれを使います。[AdjointVanishingGsp4RigidPoint.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointVanishingGsp4RigidPoint.lean) では階数4の連続表現、相似因子、制限の既約性、保型性、局所で自由加群からなる不変部分加群の旗を持つこと等から、所定の商群を通る表現と AdZero を得ます。階数4の剛性は階数2の消失の単純な繰り返しではありません。
 
-可約な特性零の点では二次元の表現 $W$ とその二次指標捻りを扱う別経路があります。固定稿の [S4 Kato・Thorne 比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md) が参照する Kato Theorem 14.2(1) は、重み $k$ の新形式に対する非中央の臨界捻り $1\le r\le k-1$、$2r\ne k$ の有限性です。
+可約な特性零の点では二次元の表現 $W$ とその二次指標捻りを扱う別経路があります。固定稿の [S4 Kato・Thorne 比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md) が参照する Kato Theorem 14.2(1) は、重み $k$ の正規化新形式、有限アーベル拡大 $F/\mathbb Q$、係数体の有限素点とGalois安定格子を取り、非中央の臨界捻り $1\le r\le k-1$、$2r\ne k$ に対する離散係数のSelmer群の有限性を与えます。局所条件は、係数素数の外で有理係数の不分岐類の像、係数素数の上で結晶的な類の像、無限素点で零です。これらの条件を満たす係数・格子・基礎体で適用する必要があります。
 
 ここでは同台帳の規格化を採用し、$W\otimes\chi^{-e}$ が重み $2e+1$ の新形式に付随すると仮定します。正整数 $e\ge1$ に対し $r=e$ なら
 
@@ -234,7 +234,7 @@ $$
 
 境界全体 $U=\{g\mapsto gv-v:v\in V\}$ は $V$ からの線形写像の像なので有限次元です。$U$ において各 $g$ での各座標を取り出す線形汎関数の共通核は零です。[有限次元空間の有限跡検査](#prop-rhp46-finite-tests) の線形代数を使って、有限個の座標評価だけで単射な線形写像 $U\to E^m$ を選びます。基底を固定すると、この写像は列独立な行列であり、可逆な正方小行列を選ぶことで評価値から基底係数を連続的に復元できます。従って境界列が一様収束すれば基底係数も収束し、その極限の線形結合が境界列の極限となります。ゆえに $c$ は自身も境界となり、有理係数の類は零です。ここでは有限拡大係数で述べ、代数閉包係数への下降と局所条件の比較は個別に行います。
 
-また二次指標 $\theta$ が切り出す二次体上で $W$ と $W\otimes\theta$ の制限は一致します。特性0の係数では制限と余制限の合成が拡大次数倍になるので、次数2が可逆なことから制限は単射です。具体的には二次拡大 $L/F$ への制限を $\operatorname{res}$、余制限を $\operatorname{cor}$ とすれば $\operatorname{cor}\operatorname{res}(u)=2u$ です。制限先で類が零なら $2u=0$ となり、特性0なので $u=0$ です。従って局所条件と制限の整合を確認した上で、拡大体上の消失から元の体上の消失を導けます。逆向き（元の体上の消失から拡大体上の全類の消失）はこの単射だけでは導けません。
+また二次指標 $\theta$ が切り出す二次体を含む円分体上では、$\theta$ が自明になります。そのような有限アーベル拡大で上記のKatoの条件を満たすことを確認できれば、両捻りの制限を同じ係数で比較できます。特に二次指標 $\theta$ が切り出す二次体上で $W$ と $W\otimes\theta$ の制限は一致します。特性0の係数では制限と余制限の合成が拡大次数倍になるので、次数2が可逆なことから制限は単射です。具体的には二次拡大 $L/F$ への制限を $\operatorname{res}$、余制限を $\operatorname{cor}$ とすれば $\operatorname{cor}\operatorname{res}(u)=2u$ です。制限先で類が零なら $2u=0$ となり、特性0なので $u=0$ です。従って局所条件と制限の整合を確認した上で、拡大体上の消失から元の体上の消失を導けます。逆向き（元の体上の消失から拡大体上の全類の消失）はこの単射だけでは導けません。
 
 ## 6. 階数3・4で原典を取り違えない
 
