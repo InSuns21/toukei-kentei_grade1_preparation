@@ -9,6 +9,7 @@ learning_objectives:
   - "Fockノルムの一列追加とGiambelli恒等式を証明する"
   - "Hall積のTate規格化と有限素点のq-hook表示を区別する"
 definitions:
+  - { id: RHP43-DEF-02, name: "類関数" }
   - { id: RHP43-DEF-01, name: "分割のhook積とFrobenius座標" }
 theorems:
   - { id: RHP43-PROP-01, name: "hook積のbeta数表示" }

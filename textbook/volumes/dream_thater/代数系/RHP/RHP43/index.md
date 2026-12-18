@@ -179,7 +179,29 @@ $$
 
 ## 5. 有限素点：Hall積の規格化
 
-$G_n=GL_n(\mathbb F_q)$ とし、共役で値が変わらない複素値関数を**類関数**と呼びます。すなわち、任意の $M,U\in G_n$ に対して $f(UMU^{-1})=f(M)$ を満たす関数です。
+有限群の共役類ごとに値が一定な関数を使います。単位元だけを区別する関数は、この性質を満たします。
+
+<a id="def-rhp43-class-function"></a>
+
+<!-- formal-statement-start -->
+> **定義（類関数）**
+>
+> 有限群 $G$ 上の複素値関数 $f:G\to\mathbb C$ が、任意の $M,U\in G$ に対し
+>
+$$
+f(UMU^{-1})=f(M)
+$$
+>
+> を満たすとき、類関数という。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-rhp43-class-function -->
+**定義の確認**
+
+$G=GL_2(\mathbb F_q)$ とします。単位行列を $I$ として、$f(I)=1$、それ以外の元で $f(M)=0$ と定めます。$UMU^{-1}=I$ と $M=I$ は同値なので、どの $U$ に対しても両辺の値は一致します。したがって $f$ は類関数です。
+<!-- definition-example-end -->
+
+$G_n=GL_n(\mathbb F_q)$ とします。
 
 ここでのHall代数はこれらの類関数の直和で、積は部分空間を固定する放物部分群からの誘導で作ります。具体的には $a+b=n$、$f$ は $G_a$、$g$ は $G_b$ の類関数として、$M\in G_n$ に対し
 

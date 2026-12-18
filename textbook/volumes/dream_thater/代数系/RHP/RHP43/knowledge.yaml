@@ -7,7 +7,7 @@ concepts:
   - id: rh-proof-study.finite-group-class-function
     name: "類関数"
     kind: definition
-    introduction: inline
+    introduction: formal
     requires: []
   - id: rh-proof-study.hook-product-frobenius-coordinates
     name: "分割のhook積とFrobenius座標"
