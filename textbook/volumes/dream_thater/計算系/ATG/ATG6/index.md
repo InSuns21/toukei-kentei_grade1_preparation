@@ -195,7 +195,7 @@ $$
 G_j=2^q\operatorname{Tr}_{K/\mathbb Q}(u_j)\in2^q\mathbb Z.
 $$
 
-局所的にこの十分条件を確かめる場合、$\xi T_j$ が全有限素点で整で、さらに2の上の各素点 $v$ で $\operatorname{ord}_v(\xi T_j)\ge q e_v$ であることを確認します。[前講の局所次数と付値の規格化](../ATG5/index.md#def-atg5-scalar-height) における $e_v=\operatorname{ord}_v(2)$ を使い、付値の積の法則で
+局所的にこの十分条件を確かめる場合、$\xi T_j$ が全有限素点で整で、さらに2の上の各素点 $v$ で $\operatorname{ord}_v(\xi T_j)\ge q e_v$ であることを確認します。[局所拡大の分岐指数・剰余次数](../../../代数系/ANF/ANF11/index.md#def-anf11-e-f) における $e_v=\operatorname{ord}_v(2)$ を使い、付値の積の法則で
 
 $$
 \operatorname{ord}_v(2^{-q}\xi T_j)
