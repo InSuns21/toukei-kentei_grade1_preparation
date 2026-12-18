@@ -30,7 +30,7 @@ $$
 | $\rho=\delta r$ | 長さ | 残存領域の境界曲率の基準 |
 | $h$ | 長さ | 切断点の曲率 $h^{-2}$ |
 
-特異時刻では最大曲率は無限大です。そのため、上の尺度は有限の最大曲率を発動条件とするものではありません。
+特異時刻へ近づくと最大曲率（上限）は無限大に発散します。残存領域の各点の極限曲率は有限でも、その空間全体での上限は有限とは限りません。そのため、上の尺度は有限の最大曲率を発動条件とするものではありません。
 
 ## 3. 首が連なる領域
 
@@ -91,7 +91,7 @@ $$
 $U$ は次のいずれかです。
 
 - [強い ε-neck](../PCP14/index.md#def-pcp14-strong-neck)。
-- [κ解](../PCP11/index.md#def-pcp11-kappa-solution)または[標準解](../PCP17/index.md#def-pcp17-standard-solution)に近い [ε-cap](../PCP14/index.md#def-pcp14-cap)。
+- 固定された非崩壊定数 $\kappa_0$ に対する[κ解](../PCP11/index.md#def-pcp11-kappa-solution)または[標準解](../PCP17/index.md#def-pcp17-standard-solution)に近い [ε-cap](../PCP14/index.md#def-pcp14-cap)。
 - 正曲率の $S^3$ または $\mathbb RP^3$ の閉成分。
 - ほぼ定正曲率の閉成分。
 
@@ -158,7 +158,7 @@ $$
 \rho_j-Q_j^{-1/2}\le\frac{\eta}{2}\ell_j.
 $$
 
-[放物スケール変換](../../RFL/RFL1/index.md#prop-rfl1-parabolic-scaling)により、$u=Q_j(t-T_j)$、$g_j^\sharp(u)=Q_jg_j(T_j+u/Q_j)$ とします。規格化後のスカラー曲率は $R_j^\sharp=R_j/Q_j$、基点では $R_j^\sharp(x_j,0)=1$ です。長さは $\sqrt{Q_j}$ 倍なので、
+[放物スケール変換](../../RFL/RFL1/index.md#prop-rfl1-parabolic-scaling)の計算を、履歴が存在する滑らかな時空間領域ごとに適用して、$u=Q_j(t-T_j)$、$g_j^\sharp(u)=Q_jg_j(T_j+u/Q_j)$ とします。規格化後のスカラー曲率は $R_j^\sharp=R_j/Q_j$、基点では $R_j^\sharp(x_j,0)=1$ です。長さは $\sqrt{Q_j}$ 倍なので、
 
 $$
 \sqrt{Q_j}\ell_j\ge
@@ -177,7 +177,7 @@ $$
 
 #### 時間方向への延長
 
-積の空間極限はスカラー曲率が全空間で正かつ有界です。極限の任意の点で $R_\infty>0$ なので、それに対応する有限段の点の元の曲率は $Q_jR_j^\sharp\to\infty$ となります。積構造によって、対応する標準近傍は強い ε-neck でなければなりません。
+積の空間極限はスカラー曲率が全空間で正かつ有界です。球面因子の曲率は正で連続であり、コンパクトな球面上の最大値は有限です。直線因子の混合断面曲率は零なので、積全体でも同じ上界を使えます。極限の任意の点で $R_\infty>0$ なので、それに対応する有限段の点の元の曲率は $Q_jR_j^\sharp\to\infty$ となります。積構造によって、対応する標準近傍は強い ε-neck でなければなりません。
 
 強い ε-neck の定義は過去方向に曲率の逆数程度の時間幅を持つため、空間極限の曲率上界と組み合わせると、任意の固定半径球で共通の短い過去時間幅が取れます。コンパクト性で時間方向にも極限を得ます。同じHamiltonの曲率作用素に関する剛性結果により、非負曲率で終端に直線因子を持つ極限の分裂は過去にも持続します（同書 Lemma 61.1 の証明と §71）。
 
@@ -206,7 +206,7 @@ hornの有限曲率境界から高曲率端へ連続な曲線を取ります。�
 
 特異時刻を待つ方式とは別に、有限の最大曲率で手術を開始する方式もあります。ここで使う $D$ は、その方式で高曲率側に要求する曲率比を表します。
 
-Bessières–Besson–Maillot, [Ricci flow on open 3-manifolds and positive scalar curvature](https://arxiv.org/abs/1001.1458), Theorem 5.1 および §6 では、同論文の正曲率方向へのピンチング条件と $(CN)_r$（高曲率点の標準近傍条件）を満たす完備有界曲率の手術付き解に対し、$h<\delta r$ と $D>10$ を選びます。比較には低曲率点 $x$、切断候補 $y$、高曲率点 $z$ と、それらを順に通る曲線 $\gamma$ が必要です。
+Bessières–Besson–Maillot, [Ricci flow on open 3-manifolds and positive scalar curvature](https://arxiv.org/abs/1001.1458), Theorem 5.1（同論文の出版版 Theorem 6.5 として再掲）では、同論文の正曲率方向へのピンチング条件と $(CN)_r$（高曲率点の標準近傍条件）を満たす完備有界曲率の手術付き解に対し、$h<\delta r$ と $D>10$ を選びます。比較には低曲率点 $x$、切断候補 $y$、高曲率点 $z$ と、それらを順に通る曲線 $\gamma$ が必要です。
 
 $$
 R(x)\le2r^{-2},\qquad R(y)=h^{-2},\qquad
