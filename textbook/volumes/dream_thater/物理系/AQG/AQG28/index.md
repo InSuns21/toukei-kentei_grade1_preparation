@@ -6,15 +6,38 @@
 
 ## 1. 有限個の正準対を量子化する
 
-[AQG22の簡約2形式の行列反転](../AQG22/index.md#prop-aqg22-matrix-inverse)で $\Omega=\sum_j dp_j\wedge dq_j$ とすると、各ブロックの逆行列から $\{q_j,p_k\}=\delta_{jk}$、同種同士は零です。$\delta_{jk}$ は $j=k$ なら1、それ以外なら0です。量子化ではこの定数括弧に $i\hbar$ を掛けた交換子を課します。
+[AQG22の簡約2形式の行列反転](../AQG22/index.md#prop-aqg22-matrix-inverse)で $\Omega=\sum_j dp_j\wedge dq_j$ の場合、座標の順序を $(q_1,p_1,\ldots,q_N,p_N)$ とすると、各対の係数行列と逆行列は
 
-$N$ 個のモードについて空間を $L^2(\mathbb R^N,d^Nx)$ とします。内積は第1引数を共役線形とします。$\mathcal D_N=C_c^\infty(\mathbb R^N,\mathbb C)$ は滑らかでコンパクトな支持を持つ複素関数全体で、$L^2$ に稠密です。コンパクト支持の滑らかな関数に微分や座標の乗算を行っても再び同じ空間に入ります。従って演算子の積を任意の有限回数作用させられます。
+$$
+M_j=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad M_j^{-1}=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+
+異なる対の成分は零です。座標関数の勾配は対応する標準基底ベクトルなので、逆行列の成分を取り出すと $\{q_j,p_k\}=\delta_{jk}$、同種同士は零です。$\delta_{jk}$ は $j=k$ なら1、それ以外なら0です。量子化ではこの定数括弧に $i\hbar$ を掛けた交換子を課します。
+
+$N$ 個のモードについて空間を $L^2(\mathbb R^N,d^Nx)$ とします。$x=(x_1,\ldots,x_N)$ は位置座標、$d^Nx$ は $N$ 次元Lebesgue測度（以下 $dx$ とも書きます）です。内積は第1引数を共役線形とします。
+
+$$
+\langle\phi,\psi\rangle=\int\bar\phi\psi\,dx
+$$
+
+です。$\partial_k=\partial/\partial x_k$ は他の座標を固定して $x_k$ を微分する記法です。
+
+$\mathcal D_N=C_c^\infty(\mathbb R^N,\mathbb C)$ は滑らかでコンパクトな支持を持つ複素関数全体で、$L^2$ に稠密です。コンパクト支持の滑らかな関数に微分や座標の乗算を行っても再び同じ空間に入ります。従ってこれらの演算子の積を任意の有限回数作用させられます。
+
+稠密な定義域 $\mathcal D_N$ 上で、全ての $\phi,\psi\in\mathcal D_N$ に対して
+
+$$
+\langle\phi,A\psi\rangle=\langle A\phi,\psi\rangle
+$$
+
+が成立することを、作用素 $A$ が対称であるといいます。交換子 $[A,B]=AB-BA$ は両方の積が定義できるベクトルに作用させます。
 
 <a id="prop-aqg28-finite-ccr"></a>
 
 <!-- formal-statement-start -->
 > **命題（有限正準モードの共通定義域での交換子）**
-> $N\ge1$、$\hbar>0$ とし、$\mathcal D_N=C_c^\infty(\mathbb R^N,\mathbb C)$ 上で
+> 正整数 $N\ge1$、$1\le j,k\le N$、$\hbar>0$ とし、$\mathcal D_N=C_c^\infty(\mathbb R^N,\mathbb C)$ 上で
 
 $$
 (Q_j\psi)(x)=x_j\psi(x),\qquad
@@ -44,7 +67,15 @@ $$
 P_kQ_j\psi=-i\hbar(\delta_{jk}\psi+x_j\partial_k\psi).
 $$
 
-差は $i\hbar\delta_{jk}\psi$ です。座標の積は可換で、滑らかな関数の混合偏微分の順序は交換できるため同種同士の交換子は零です。$Q_j$ について $\langle\phi,Q_j\psi\rangle=\langle Q_j\phi,\psi\rangle$ は座標が実数であることから従います。$P_k$ について
+差は $i\hbar\delta_{jk}\psi$ です。座標の積は可換で、滑らかな関数の混合偏微分の順序は交換できるため同種同士の交換子は零です。$Q_j$ については座標 $x_j$ が実数なので
+
+$$
+\langle\phi,Q_j\psi\rangle
+=\int\bar\phi x_j\psi\,dx
+=\int\overline{x_j\phi}\psi\,dx
+=\langle Q_j\phi,\psi\rangle.
+$$
+$P_k$ について
 
 $$
 \langle\phi,P_k\psi\rangle
@@ -56,7 +87,7 @@ $$
 境界項が零なのは両関数がコンパクト支持だからです。積・微分で支持は拡大せず、滑らかさも保つので各積の定義域は $\mathcal D_N$ を含みます。
 <!-- proof-end -->
 
-この対称性は指定した狭い定義域での性質です。自己共役性は随伴作用素の定義域まで一致するという、別の条件です。例えば $L^2(\mathbb R)$ の関数 $\psi(x)=1/(1+|x|)$ は二乗可積分ですが、$x\psi(x)$ の絶対値は無限遠で1に近づくため二乗可積分ではありません。$Q$ の最大乗算定義域は $x\psi\in L^2$ を満たす $\psi\in L^2$ の集合であり、全Hilbert空間ではありません。
+この対称性は指定した狭い定義域での性質です。自己共役性は随伴作用素と作用も定義域も一致するという、別の条件です。対称性だけからその条件を結論することはできません。例えば $L^2(\mathbb R)$ の関数 $\psi(x)=1/(1+|x|)$ は二乗可積分ですが、$x\psi(x)$ の絶対値は無限遠で1に近づくため二乗可積分ではありません。$Q$ の最大乗算定義域は $x\psi\in L^2$ を満たす $\psi\in L^2$ の集合であり、全Hilbert空間ではありません。
 
 有界な演算子は直接作れます。有限モードの実ベクトル $a,b\in\mathbb R^N$ に対し、
 
@@ -65,7 +96,15 @@ $$
 (T(b)\psi)(x)=\psi(x+b)
 $$
 
-と置くと、位相の絶対値が1であり、Lebesgue測度は平行移動不変なので両者ともユニタリです。$T(b)M(a)=e^{ia\cdot b/\hbar}M(a)T(b)$ は関数へ代入して確認できます。対称な順序で
+と置くと、位相の絶対値が1であり、Lebesgue測度は平行移動不変なので両者ともユニタリです。逆写像はそれぞれ $M(-a),T(-b)$ です。内積の保存と逆写像の存在から [Weylの正準交換関係のユニタリ性の条件](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-weyl-ccr) を満たします。積の順序を変えると
+
+$$
+(T(b)M(a)\psi)(x)
+=e^{ia\cdot(x+b)/\hbar}\psi(x+b)
+=e^{ia\cdot b/\hbar}(M(a)T(b)\psi)(x)
+$$
+
+となります。対称な順序で
 
 $$
 W(a,b)=e^{ia\cdot b/(2\hbar)}M(a)T(b)
@@ -78,27 +117,79 @@ $$
 =\frac{i}{\hbar}(a\cdot Q+b\cdot P)\psi.
 $$
 
-微分は $L^2$ ノルムでも成立します。実際、コンパクト支持の近傍で$(W(ta,tb)\psi-\psi)/t$ は一様に有界で点ごとに収束するので、二乗積分でも収束します。従ってこの群は試験関数上で強連続です。一般の $L^2$ ベクトルは試験関数で近似でき、各 $W$ がユニタリであるため強連続性が全空間に及びます。この意味で正準対の指数形を実現します。積の位相は
+ここで微分変数は群の実パラメータ $t$ であり、$a,b,x$ は固定します。実際、$W(ta,tb)\psi(x)$ は
+
+$$
+e^{it^2a\cdot b/(2\hbar)}e^{it a\cdot x/\hbar}\psi(x+tb)
+$$
+
+なので、原点では第1因子の微分が零、第2因子の微分が $ia\cdot x/\hbar$、第3因子の微分が $\sum_j b_j\partial_j\psi(x)$ です。[有限正準モードの作用素](#prop-aqg28-finite-ccr)により後者は $(i/\hbar)b\cdot P\psi$ です。微分は $L^2$ ノルムでも成立します。
+
+実際、十分小さい非零の $t$ について、微分を定義する次の商を考えます。
+
+$$
+\frac{W(ta,tb)\psi-\psi}{t}.
+$$
+
+共通のコンパクト集合の外ではこの関数は零です。その集合上で一様に有界であり、点ごとに収束するので、二乗積分でも収束します。従ってこの群は試験関数上で強連続です。一般の $\xi\in L^2$ に対して試験関数 $\psi$ を近似に使えば、ユニタリ性から
+
+$$
+\|(W(ta,tb)-1)\xi\|
+\le 2\|\xi-\psi\|+\|(W(ta,tb)-1)\psi\|.
+$$
+
+先に $\|\xi-\psi\|$ を任意に小さくし、次に $t\to0$ とすることで強連続性が全空間に及びます。群の積によって原点以外の連続性も従います。この意味で正準対の指数形を実現します。積の位相は
 
 $$
 W(a,b)W(c,d)
 =e^{-i(a\cdot d-b\cdot c)/(2\hbar)}W(a+c,b+d).
 $$
 
-実際、$T(b)M(c)=e^{ic\cdot b/\hbar}M(c)T(b)$ を使い、左の位相の指数から $(a+c)\cdot(b+d)/(2\hbar)$ を引くと $(b\cdot c-a\cdot d)/(2\hbar)$ となります。[AQFT6のWeylの正準交換関係](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-weyl-ccr) の交代形式を $\sigma((a,b),(c,d))=(a\cdot d-b\cdot c)/\hbar$ としたものです。$W(0,0)=1$、逆ラベルを掛ければ位相が零なので $W(a,b)^*=W(-a,-b)$ です。
+実際、$T(b)M(c)=e^{ic\cdot b/\hbar}M(c)T(b)$ を使い、左の位相の指数の実係数から、合成後の位相の実係数を引くと
+
+$$
+\frac{a\cdot b+c\cdot d+2b\cdot c-(a+c)\cdot(b+d)}{2\hbar}
+=\frac{b\cdot c-a\cdot d}{2\hbar}
+$$
+
+となります。[AQFT6のWeylの正準交換関係](../../../解析系/AQFT/AQFT6/index.md#def-aqft6-weyl-ccr) の交代形式を $\sigma((a,b),(c,d))=(a\cdot d-b\cdot c)/\hbar$ としたものです。$W(0,0)=1$、逆ラベルを掛ければ位相が零なので $W(a,b)^*=W(-a,-b)$ です。
 
 ## 2. 平滑化と無限モードの入口
 
 点の場を直接演算子とするのでなく、試験関数と積分して観測します。[AQG22の固定背景の平滑化括弧](../AQG22/index.md#prop-aqg22-smeared-brackets) は古典側でも境界条件を選んだ上で平滑化する必要性を示しました。ここでは正準対に展開できる実試験関数の係数列を考えます。
 
-例えば光線ラベルの有限測度領域に実正規直交基底 $(e_j)$ を選び、$f,g$ を二乗可積分な実関数とします。係数を $a_j=\int f e_j$、$b_j=\int g e_j$ とします。有限直交射影の残差について
+例えば光線ラベルの有限測度領域に実正規直交基底 $(e_j)$ を選び、$f,g$ を二乗可積分な実関数とします。基底関数の内積は $\langle e_j,e_k\rangle=\delta_{jk}$ です。係数を $a_j=\int f e_j$、$b_j=\int g e_j$ とします。有限射影の残差を二乗展開すると、交差項と射影のノルム二乗はそれぞれ
+
+$$
+-2\sum_{j=1}^N a_j\langle f,e_j\rangle,\qquad
+\sum_{j=1}^N a_j^2
+$$
+
+です。有限直交射影の残差について
 
 $$
 0\le\left\|f-\sum_{j=1}^N a_je_j\right\|_2^2
 =\|f\|_2^2-\sum_{j=1}^N a_j^2
 $$
 
-となるので、部分和は単調かつ有界であり、$a$ は二乗総和可能です。$b$ にも同じ議論を適用します。正準モードの線形観測量を $X_N(a,b)=\sum_{j=1}^N(a_jQ_j+b_jP_j)$ と置きます。異なる正準座標の単位を係数に吸収し、各項は同じ作用の単位になるよう選びます。基底の存在は論文の固定面積の可分なモード空間を入力としており、重力の制約の反転を省略して全場へ適用するものではありません。
+となるので、部分和は単調かつ有界であり、$a$ は二乗総和可能です。実際 $g$ についても $\sum_{j=1}^N b_j^2\le\|g\|_2^2$ です。
+
+このように $\sum_{j=1}^\infty a_j^2<\infty$ となる実数列全体を $\ell^2$ と書きます。内積とノルムは
+
+$$
+\langle a,d\rangle=\sum_j a_jd_j,\qquad
+\|a\|_2=\left(\sum_j a_j^2\right)^{1/2}
+$$
+
+です。内積の収束は次の命題で確認します。
+
+正準モードの線形観測量を
+
+$$
+X_N(a,b)=\sum_{j=1}^N(a_jQ_j+b_jP_j)
+$$
+
+と置きます。異なる正準座標の単位を係数に吸収し、各項は同じ作用の単位になるよう選びます。基底の存在は論文の固定面積の可分なモード空間を入力としており、重力の制約の反転を省略して全場へ適用するものではありません。
 
 <a id="prop-aqg28-cutoff-bracket"></a>
 
@@ -136,7 +227,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[有限正準モードの交換子](#prop-aqg28-finite-ccr)を使えば、$[a_jQ_j,d_kP_k]=i\hbar a_jd_k\delta_{jk}1$、$[b_jP_j,c_kQ_k]=-i\hbar b_jc_k\delta_{jk}1$ です。同種の項は零です。$k=j$ の項だけ残って $C_N$ の式になります。
+[有限正準モードの交換子](#prop-aqg28-finite-ccr)を使えば、$[a_jQ_j,d_kP_k]=i\hbar a_jd_k\delta_{jk}1$、$[b_jP_j,c_kQ_k]=-i\hbar b_jc_k\delta_{jk}1$ です。同種の項は零です。二重和の全ての項をまとめると
+
+$$
+[X_N(a,b),X_N(c,d)]
+=i\hbar\sum_{j,k=1}^N(a_jd_k-b_jc_k)\delta_{jk}1
+=i\hbar C_N1.
+$$
+
 
 [Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
@@ -146,14 +244,22 @@ $$
 \left(\sum_{j>N}d_j^2\right)^{1/2}
 $$
 
-です。$b,c$ についても同じ評価を足せば誤差式を得ます。二乗総和可能性から各尾部ノルムが零に近づくので結論です。
+です。もう一方の積も $\sum_{j>N}|b_jc_j|\le\|b_{>N}\|_2\|c_{>N}\|_2$ です。まず有限尾部に不等式を適用し、上端を無限大に移すと絶対値の部分和は有界かつ単調なので収束します。両方を足して $|C-C_N|$ を評価すれば誤差式を得ます。二乗総和可能性から各尾部ノルムが零に近づくので結論です。
 <!-- proof-end -->
 
 例えば $a_j=d_j=2^{-j}$、$b=c=0$ とすると $C_N=(1-4^{-N})/3$ なので $C=1/3$、誤差は $4^{-N}/3$ です。一方 $a_j=d_j=1$ なら $C_N=N$ となり、点的な指定を無制限に足せばよいという推論は失敗します。
 
 ## 3. 連続極限で何を保証したか
 
-前節の $C$ は実交代双線形形式です。双線形性は級数の絶対収束から、交代性は $C(a,b;a,b)=\langle a,b\rangle-\langle b,a\rangle=0$ から確認できます。従って [AQFT6のWeyl関係を満たす有界な模型](../../../解析系/AQFT/AQFT6/index.md#prop-aqft6-twisted-translation) を実空間 $\ell^2\oplus\ell^2$ と交代形式 $C/\hbar$ に適用できます。ラベル $u=(a,b)$ に対する有界な $W(u)$ の積は
+[前節の括弧の極限](#prop-aqg28-cutoff-bracket)で得た $C$ は、実ベクトルの対 $u=(a,b),v=(c,d)$ に対して各引数で線形、かつ $C(u;u)=0$ となる実交代双線形形式です。双線形性は級数の絶対収束から、交代性は
+
+$$
+C(a,b;a,b)=\langle a,b\rangle-\langle b,a\rangle=0
+$$
+
+から確認できます。
+
+従って [AQFT6のWeyl関係を満たす有界な模型](../../../解析系/AQFT/AQFT6/index.md#prop-aqft6-twisted-translation) を実空間 $\ell^2\oplus\ell^2$ と交代形式 $C/\hbar$ に適用できます。ラベル $u=(a,b)$ に対する有界な $W(u)$ の積は
 
 $$
 W(u)W(v)=e^{-iC(u;v)/(2\hbar)}W(u+v)
@@ -196,14 +302,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[有限正準モードの交換子](#prop-aqg28-finite-ccr)より $PQ=QP-i\hbar1$。代入して第一の式、$QP\psi=-i\hbar x\psi'$ から微分表示を得ます。共通定義域が保存されるので
+[有限正準モードの交換子](#prop-aqg28-finite-ccr)より $PQ=QP-i\hbar1$。代入して第一の式、$QP\psi=-i\hbar x\psi'$ から微分表示を得ます。ここでは空間座標が1個なので $\psi'(x)=d\psi/dx$ は第1節の $\partial_1\psi$ と同じです。共通定義域が保存されるので
 
 $$
 \langle\phi,QP\psi\rangle=\langle Q\phi,P\psi\rangle
 =\langle PQ\phi,\psi\rangle
 $$
 
-となります。$PQ$ についても $QP$ と入れ替えた式が成立し、両式の平均で対称性が従います。交換子は
+となります。$PQ$ についても $QP$ と入れ替えた式が成立し、両式の平均で対称性が従います。積の交換子の恒等式 $[XY,Z]=X[Y,Z]+[X,Z]Y$ は、右辺を展開して中間の $XZY$ を相殺すれば得られます。これを共通定義域上で使うと
 
 $$
 [QP,Q]=Q[P,Q]=-i\hbar Q,\quad
@@ -215,7 +321,21 @@ $$
 
 実関数の試験ベクトル $\psi$ で $\|\psi\|=1$ なら $\int x\psi\psi'\,dx=-1/2$（$(x\psi^2)'=\psi^2+2x\psi\psi'$ を積分）です。従って $\langle\psi,QP\psi\rangle=i\hbar/2$、$\langle\psi,D\psi\rangle=0$ です。非対称な順序の期待値を実数と仮定してはいけません。
 
-[源微分による挿入](../AQG27/index.md#prop-aqg27-source-derivative)の二次微分は通常の時間順序積です。一方、同時刻の二つの変形を一つの指数として扱う場合、$\exp(i(aQ+bP)/\hbar)$ の二次係数では $QP+PQ$ が現れます。この差を具体的に見るため、上の $W$ の関数表示を $\mathcal D_1$ 上で微分すると
+[源微分による挿入](../AQG27/index.md#prop-aqg27-source-derivative)の二次微分は通常の時間順序積です。一方、同時刻の二つの変形を一つの指数として扱う場合、$\exp(i(aQ+bP)/\hbar)$ の二次係数では $QP+PQ$ が現れます。この差を具体的に見るため、上の $W$ の関数表示
+
+$$
+W(a,b)\psi(x)=e^{iab/(2\hbar)}e^{iax/\hbar}\psi(x+b)
+$$
+
+を使います。$x,a$ を固定して $b$ を微分すると
+
+$$
+\partial_b W(a,b)\psi(x)
+=e^{iab/(2\hbar)}e^{iax/\hbar}
+\left(\frac{ia}{2\hbar}\psi(x+b)+\psi'(x+b)\right).
+$$
+
+続いて $x,b$ を固定して $a$ を微分し、原点 $(a,b)=(0,0)$ を代入すると
 
 $$
 \partial_a\partial_b W(0,0)\psi
@@ -314,7 +434,18 @@ $$
 - 問題: $\mathcal D_1$ 上で $[Q,P^3]$ を展開せよ。有限行列で同じ定数交換子を実現できない理由も述べよ。
 
 <!-- solution-start -->
-**詳細解答。** $[Q,P^2]=[Q,P]P+P[Q,P]=2i\hbar P$。従って $[Q,P^3]=[Q,P^2]P+P^2[Q,P]=3i\hbar P^2$。有限行列では $\operatorname{Tr}(AB)=\sum_{j,k}A_{jk}B_{kj}=\operatorname{Tr}(BA)$ なので交換子の跡は零です。しかし $i\hbar1$ の跡は $i\hbar N\ne0$ です。
+**詳細解答。** [有限正準モードの交換子](#prop-aqg28-finite-ccr)と [積の交換子の法則](#prop-aqg28-no-bounded-ccr) の証明にある展開を共通定義域上で使います。
+
+$$
+[Q,P^2]=[Q,P]P+P[Q,P]=2i\hbar P.
+$$
+
+従って
+
+$$
+[Q,P^3]=[Q,P^2]P+P^2[Q,P]=3i\hbar P^2.
+$$
+有限行列では $\operatorname{Tr}(AB)=\sum_{j,k}A_{jk}B_{kj}=\operatorname{Tr}(BA)$ なので交換子の跡は零です。しかし非零の $N$ 次元行列では $i\hbar1$ の跡は $i\hbar N\ne0$ です（この $N$ は行列の次元です）。
 <!-- solution-end -->
 
 <a id="ex-aqg28-b03"></a>
@@ -323,7 +454,17 @@ $$
 - 問題: $\mathcal D_1$ 上で $[D,Q^2]$ と $[D,P^2]$ を求めよ。ここで $D=(QP+PQ)/2$ とする。
 
 <!-- solution-start -->
-**詳細解答。** [対称化と接触項](#prop-aqg28-ordering)から $[D,Q]=-i\hbar Q,[D,P]=i\hbar P$。積の法則により $[D,Q^2]=[D,Q]Q+Q[D,Q]=-2i\hbar Q^2$、$[D,P^2]=2i\hbar P^2$。全作用素が $\mathcal D_1$ を保つので三重積も定義できます。
+**詳細解答。** [対称化と接触項](#prop-aqg28-ordering)から $[D,Q]=-i\hbar Q,[D,P]=i\hbar P$。[積の交換子の法則](#prop-aqg28-no-bounded-ccr)の展開により
+
+$$
+[D,Q^2]=[D,Q]Q+Q[D,Q]=-2i\hbar Q^2,
+$$
+
+$$
+[D,P^2]=[D,P]P+P[D,P]=2i\hbar P^2
+$$
+
+です。全作用素が $\mathcal D_1$ を保つので三重積も定義できます。
 <!-- solution-end -->
 
 <a id="ex-aqg28-c01"></a>
