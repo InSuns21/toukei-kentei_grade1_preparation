@@ -6,13 +6,19 @@
 
 ## 1. 場所ごとの空間
 
-体 $K$ と有限非空の地点集合 $S$ を固定します。地点 $x$ の有限次元空間を $V_x$ と書きます。地点の順序は一つ固定します。テンソルは $\bigotimes_{x\in S} V_x$ の元です。脚はテンソルの因子を指します。同じ地点に複数の脚がある場合は [partyの併合](../../TSP/TSP15/index.md#def-tsp15-grouping) に従ってまとめ、各地点で一つの線形写像を使います。未使用地点には一次元の空間 $K$ と基底1を置きます。
+体 $K$ と有限非空の地点集合 $S$ を固定します。地点 $x$ の有限次元空間を $V_x$ と書きます。
+
+地点の順序は一つ固定します。テンソルは $\bigotimes_{x\in S} V_x$ の元です。脚はテンソルの因子を指します。
+
+同じ地点に複数の脚がある場合は [partyの併合](../../TSP/TSP15/index.md#def-tsp15-grouping) に従ってまとめ、各地点で一つの線形写像を使います。未使用地点には一次元の空間 $K$ と基底1を置きます。
 
 [テンソルの制限](../../TSP/TSP4/index.md#def-tsp4-restriction) $U\preceq T$ は、各地点の入力空間から出力空間への線形写像 $L_x$ によって $U=(\bigotimes_x L_x)T$ を得られることです。例えば二つの脚を持つ地点では、二つの添字を同時に調べる写像が許されます。別の地点をまとめて操作することは許されません。
 
 ## 2. 一つのラベルと独立なラベル
 
-[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) の記号を原稿に合わせます。非空集合 $I\subseteq S$、整数 $d\ge1$ について、$I$ 内の各地点の基底を $e_1,\ldots,e_d$ とし、他の地点の因子1を省略して
+[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) の記号を原稿に合わせます。
+
+非空集合 $I\subseteq S$、整数 $d\ge1$ について、$I$ 内の各地点の基底を $e_1,\ldots,e_d$ とし、他の地点の因子1を省略して
 
 
 $$
@@ -24,7 +30,11 @@ $$
 
 例えば $S=\{a,b,c\}$ で、三地点の共通ラベル $D_{abc}(2)$ の座標は $(1,1,1),(2,2,2)$ だけが1です。他の6座標は0です。対して $D_{ab}(2)$ の第三地点の空間は一次元で、非零座標は $(1,1,1),(2,2,1)$ です。
 
-独立な添字を組にする積には [テンソルのKronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) $\boxtimes$ を用います。例えば $P=D_{ab}(2)\boxtimes D_{bc}(2)$ では $a,c$ の次元は2、$b$ の次元は4です。$b$ の基底を $f_{ij}=e_i\otimes e_j$ と書けば
+独立な添字を組にする積には [テンソルのKronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) $\boxtimes$ を用います。
+
+例えば $P=D_{ab}(2)\boxtimes D_{bc}(2)$ では $a,c$ の次元は2、$b$ の次元は4です。
+
+$b$ の基底を $f_{ij}=e_i\otimes e_j$ と書けば
 
 
 $$
@@ -84,7 +94,18 @@ $d=2$ では $f_{11}\mapsto e_1$、$f_{22}\mapsto e_2$、$f_{12},f_{21}\mapsto0$
 
 ## 4. 切断するといくつのラベルが見えるか
 
-二本のwireの積と三地点の共通ラベルを比べるには、中央地点だけを片側にした [テンソルの平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) を作ります。行を中央の基底番号、列を両端の基底番号の組とします。$P$ では行 $(i,j)$ と列 $(i,j)$ に1が現れるので、行列は単位行列です。共通ラベルでは行 $i$ と列 $(i,i)$ に1が現れ、他は零です。前者の階数は $d^2$、後者は $d$ です。$d>1$ なら [制限による階数の単調性](../../TSP/TSP4/index.md#thm-tsp4-restriction-bounds) により逆の制限はできません。
+二本のwireの積と三地点の共通ラベルを比べるには、中央地点だけを片側にした [テンソルの平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) を作ります。行を中央の基底番号、列を両端の基底番号の組とします。
+
+ここでは第3節の一般の次元 $d$ の入力を $P=D_{ab}(d)\boxtimes D_{bc}(d)$ と書きます。行と列の番号が同じ組 $(i,j)$ のときだけ係数1が現れるので、平坦化は単位行列です。
+
+共通ラベルでは行 $i$ と列 $(i,i)$ に1が現れ、他は零です。各行の非零成分の列番号は異なるため、行は一次独立です。従って
+
+$$
+\operatorname{rank} P_{b|ac}=d^2,\qquad
+\operatorname{rank}(D_{abc}(d))_{b|ac}=d.
+$$
+
+$d>1$ なら [制限による階数の単調性](../../TSP/TSP4/index.md#thm-tsp4-restriction-bounds) により逆の制限はできません。
 
 この計算を任意の独立ラベル積に広げます。切断とは $S$ を互いに素な非空部分 $A,B$ に分けることです。
 <a id="prop-atg1-cut-count"></a>
@@ -205,7 +226,13 @@ $D_{ab}(2)\boxtimes D_{bc}(3)$ から $D_{abc}(2)$ を取り出す写像を作�
 <!-- solution-start -->
 **詳細解答**
 
-$a$ を恒等写像、$c$ を $e_1,e_2$ はそのまま、$e_3$ は零にする射影とします。中央では $f_{11}\mapsto e_1,f_{22}\mapsto e_2$ とし、他の4基底を零にします。六つの項から $(1,1),(2,2)$ だけが残ります。逆方向は [独立ラベル積の切断階数](#prop-atg1-cut-count) を中央対両端に適用すると入力の階数2、必要な出力の階数 $2\cdot3=6$ です。[制限による階数の単調性](../../TSP/TSP4/index.md#thm-tsp4-restriction-bounds) に反します。
+$a$ を恒等写像、$c$ を $e_1,e_2$ はそのまま、$e_3$ は零にする射影とします。
+
+中央では $f_{11}\mapsto e_1,f_{22}\mapsto e_2$ とし、他の4基底を零にします。
+
+六つの項から $(1,1),(2,2)$ だけが残ります。
+
+逆方向は [独立ラベル積の切断階数](#prop-atg1-cut-count) を中央対両端に適用すると入力の階数2、必要な出力の階数 $2\cdot3=6$ です。[制限による階数の単調性](../../TSP/TSP4/index.md#thm-tsp4-restriction-bounds) に反します。
 <!-- solution-end -->
 
 <a id="ex-atg1-b02"></a>
@@ -219,7 +246,9 @@ $a$ を恒等写像、$c$ を $e_1,e_2$ はそのまま、$e_3$ は零にする�
 <!-- solution-start -->
 **詳細解答**
 
-[独立ラベル積の切断階数](#prop-atg1-cut-count) で横切る集合を調べます。$ab|cd$ では $abc$ だけが両側と交わります。$cd$ と $ab$ は片側だけなので階数2です。$ac|bd$ では $abc$ に $b$、$cd$ に $d$、$ab$ に $b$ が含まれ、すべて両側にまたがります。階数は $2\cdot3\cdot5=30$ です。
+[独立ラベル積の切断階数](#prop-atg1-cut-count) で横切る集合を調べます。$ab|cd$ では $abc$ だけが両側と交わります。$cd$ と $ab$ は片側だけなので階数2です。
+
+$ac|bd$ では $abc$ に $b$、$cd$ に $d$、$ab$ に $b$ が含まれ、すべて両側にまたがります。階数は $2\cdot3\cdot5=30$ です。
 <!-- solution-end -->
 
 <a id="ex-atg1-b03"></a>
@@ -233,7 +262,13 @@ $D_{ab}(d)\boxtimes D_{bc}(d)\boxtimes D_{cd}(d)$ から $D_{abcd}(d)$ を制限
 <!-- solution-start -->
 **詳細解答**
 
-入力項は $e_i\otimes f_{ij}\otimes g_{jk}\otimes e_k$（$i,j,k$ は1から $d$）です。$b$ は $f_{ij}$ を $i=j$ のとき $e_i$、それ以外は零へ送ります。$c$ は $g_{jk}$ を $j=k$ のとき $e_j$、それ以外は零へ送ります。両端は恒等写像です。非零になるには $i=j=k$ が必要十分なので、出力は $\sum_i e_i\otimes e_i\otimes e_i\otimes e_i$ です。
+入力項は $e_i\otimes f_{ij}\otimes g_{jk}\otimes e_k$（$i,j,k$ は1から $d$）です。
+
+$b$ は $f_{ij}$ を $i=j$ のとき $e_i$、それ以外は零へ送ります。
+
+$c$ は $g_{jk}$ を $j=k$ のとき $e_j$、それ以外は零へ送ります。
+
+両端は恒等写像です。非零になるには $i=j=k$ が必要十分なので、出力は $\sum_i e_i\otimes e_i\otimes e_i\otimes e_i$ です。
 <!-- solution-end -->
 
 <a id="ex-atg1-c01"></a>
@@ -249,7 +284,15 @@ $D_{ab}(d)\boxtimes D_{bc}(d)\boxtimes D_{cd}(d)$ から $D_{abcd}(d)$ を制限
 
 [独立ラベル積の切断階数](#prop-atg1-cut-count) より各一地点を切り出す階数は $2\cdot4=8,\ 2\cdot3=6,\ 3\cdot4=12$ です。目標の各階数は $d$ なので、[制限による階数の単調性](../../TSP/TSP4/index.md#thm-tsp4-restriction-bounds) から $d\le\min(8,6,12)=6$ です。
 
-入力の基底項を $f_{ik}\otimes g_{ij}\otimes h_{jk}$ と書きます。範囲は $i\in[2],j\in[3],k\in[4]$ です（$[n]$ は1から $n$）。$a$ は $k=1$ のときだけ $f_{ik}\mapsto e_i$、$b$ は $i=j$ のときだけ $g_{ij}\mapsto e_i$、$c$ は $k=1$ かつ $j\le2$ のときだけ $h_{jk}\mapsto e_j$ とし、他は零にします。生き残る組は $(1,1,1),(2,2,1)$ で、出力は $D_{abc}(2)$ です。上界6は必要条件であり、この構成から達成可能とは言えません。
+入力の基底項を $f_{ik}\otimes g_{ij}\otimes h_{jk}$ と書きます。範囲は $i\in[2],j\in[3],k\in[4]$ です（$[n]$ は1から $n$）。
+
+$a$ は $k=1$ のときだけ $f_{ik}\mapsto e_i$、
+
+$b$ は $i=j$ のときだけ $g_{ij}\mapsto e_i$、
+
+$c$ は $k=1$ かつ $j\le2$ のときだけ $h_{jk}\mapsto e_j$ とし、他は零にします。
+
+生き残る組は $(1,1,1),(2,2,1)$ で、出力は $D_{abc}(2)$ です。上界6は必要条件であり、この構成から達成可能とは言えません。
 <!-- solution-end -->
 
 ## 6. 次講へ
