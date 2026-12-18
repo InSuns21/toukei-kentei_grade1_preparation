@@ -1,7 +1,7 @@
 chapter: PCP13
 scope: dream-theater
 coverage: complete
-prerequisites: [PCP9, PCP11, PCP12, RCG4]
+prerequisites: [PCP9, PCP11, PCP12, RCG4, ATOP34]
 forward_references: []
 concepts:
   - id: perelman.asymptotic-shrinker
@@ -18,7 +18,7 @@ concepts:
     name: "漸近縮小解の存在"
     kind: theorem
     introduction: formal
-    requires: [perelman.asymptotic-shrinker, perelman.reduced-volume, perelman.reduced-volume-rigidity, perelman.w-auxiliary-evolution]
+    requires: [perelman.asymptotic-shrinker, atop.manifold-orientation, perelman.reduced-volume, perelman.reduced-volume-rigidity, perelman.w-auxiliary-evolution]
   - id: perelman.asymptotic-volume-ratio-invariance
     name: "漸近体積比の不変性"
     kind: proposition
