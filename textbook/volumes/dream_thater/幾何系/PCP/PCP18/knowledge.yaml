@@ -1,0 +1,21 @@
+chapter: PCP18
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP16, PCP17, RFL10]
+forward_references: []
+concepts:
+  - id: perelman.horn
+    name: "ε-horn"
+    kind: definition
+    introduction: formal
+    requires: [perelman.epsilon-neck]
+  - id: perelman.horn-cutoff
+    name: "ε-hornにおけるδ-neckの選択"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.horn, perelman.strong-epsilon-neck, perelman.pinching-blowup-limit]
+  - id: perelman.finite-trigger
+    name: "有限発動方式の切断曲率と発動曲率"
+    kind: definition
+    introduction: formal
+    requires: []

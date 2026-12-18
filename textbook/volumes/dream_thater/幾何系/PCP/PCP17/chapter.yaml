@@ -1,0 +1,25 @@
+id: PCP17
+title: "標準解・capモデルの構成と存続"
+volume: foundations
+status: supplementary
+prerequisites: [PCP13, PCP14, PCP16, RFL6, RFL12, RFL14, GEO13]
+official_scope: []
+learning_objectives:
+  - 回転対称計量の断面曲率を導出する
+  - 円柱端を持つ非負曲率capを構成する
+  - 標準解の寿命と曲率下界を説明する
+  - 手術尺度への時間・曲率の変換を計算する
+definitions:
+  - { id: PCP17-DEF-01, name: "回転対称cap計量" }
+  - { id: PCP17-DEF-02, name: "標準解" }
+theorems:
+  - { id: PCP17-THM-01, name: "回転対称計量の断面曲率" }
+  - { id: PCP17-THM-02, name: "円柱端を持つ非負曲率capの構成" }
+  - { id: PCP17-THM-03, name: "標準解の寿命と曲率下界" }
+  - { id: PCP17-THM-04, name: "尺度付き標準解の存続と曲率" }
+canonical_examples: [丸い先端, 円柱端, 尺度付き標準解]
+problem_patterns: [PCP17-A01, PCP17-A02, PCP17-A03, PCP17-A04, PCP17-B01, PCP17-B02, PCP17-B03, PCP17-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
