@@ -1668,3 +1668,41 @@ r≥max(n,1)、η(u)=[u]^(−e)ψ₀(u mod ℓ) と置く。第28回の逆元差
 [LawMono.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/LawMono.lean) の pinOf は hM=meas3 の cO,L,κ,φ,n₀,r₁ と hE=hExpl2 の κ₀,vv,m₀,c₀ を取得し、hCoef により cf' と cO を含む c' を選ぶ。第12回の cg_scale と cg_cases により κ₀/κ の精度損失を閾値 N で処理、m≥max(m₀,N,1) で p²=s²=1 なら p=s または p=−s の2分岐。κ₀/κ≠0、φ⁻¹ と ψ₀ の一致、n₀+r の非零合同が Pin7 の実フィールドに入る。hSm は上記同一 Z,y を平滑化し、hMono で Sys と IwSys2 を cf' から c' へ移す。glue2 の最終出力は c',y_sm,S',ν,chiK ψ₀,Z_sm と Sys,IwSys2,SpLink,Pin7。Pin7 の対象 Z_sm が別の存在証明の Z にすり替わっていないことを hPin/hSm の引数および最終タプルから確認した。
 
 **判定。** 固定版の glue2 における hK4/hK5 の同一許容データ、同一 Y の再利用、平滑化の8項展開、非零モーメント、係数環の包含、スケールと特殊化の可換性、Pin7 の同一 Z への結合を再計算・別観点照合した。Kato の全残責務の完了判定ではない。hAdm/hCh の実供給の全葉、hRhs/Meas3 の解析的原典対応、hK4/hK5 の上流残責務、局所体・関数体の外部原典との完全同定は引き続き残す。特にこの同一データは glue2 内部に限り、後続の Liu v2/Hypothesis 7.9 を含む全証明経路の canonical 同一許容データとは区別する。PLANのみ追記、講義・manifest・規約は不変。同一担当者による計算と別観点照合、第三者独立査読・外部 Lean 全再ビルドは承認済みの完了条件外。
+
+### 横断監査第30回（2026-12-20）：中心拡大の2乗消去と4乗の合同レベル降下
+
+第27回で保留した coprime-level descent を固定版40e56babの [Sl2CentralExtensionCommutatorSq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/Sl2CentralExtensionCommutatorSq.lean)、[ExistsHomToKernelSqCentralExtensionSlTwoZMod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsHomToKernelSqCentralExtensionSlTwoZMod.lean)、[ClassInvariantDescentCoprimeLevelModPow.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ClassInvariantDescentCoprimeLevelModPow.lean) の実証明から再計算する。ℓ は係数素数、m=ℓ^n>0、p は補助素数で p≥5,p≠ℓ。群の核が有限であるとは仮定しない。
+
+#### 1. transfer と素数冪レベルの交換子
+
+全射 π:E→G、K=ker π⊂Z(E)、G 有限とする。g∈G に対し A=π⁻¹(〈g〉)、e∈E を π(e)=g の持ち上げとする。任意の a∈A は e^i k (k∈K,i∈ℤ) と書けるため A は可換、[E:A]=|G|/ord(g)。x∈K∩[E,E] に対し transfer V:E→A は準同型なので V(x)=1。各剰余類を x が固定し、代表での共役は中心性から x のまま。従って V(x)=x^[E:A]、すなわち x^(|G|/ord(g))=1。Lean の transfer_eq_pow の条件 x^i の任意代表による共役が同じこともここで検算した。有限指数が必要であって E 自体の有限性は不要。
+
+G=SL₂(Z/p^a) (a>0) の mod p 還元は全射。核の元は I+pY と書け、(I+p^(j+1)Y)^p≡I mod p^(j+2)。1次項の係数は p、2次以上は p^(2j+2) の倍数で 2j+2≥j+2。帰納的に核の元の p^(a−1) 乗は I。有限核は p 群、位数 p^k。GL₂(F_p) の列選択は (p²−1)(p²−p) 通り、det の F_p^× への全射より |SL₂(F_p)|=p(p−1)(p+1)。従って |G|=p^(k+1)(p−1)(p+1)。
+
+F_p^× の生成元 u から diag(u,u⁻¹) は位数 p−1。F_(p²)^× の生成元 v から ζ=v^(p−1) は位数 p+1、Norm(ζ)=ζ^(p+1)=1。F_p 上の2次元空間への左乗算 L_ζ は det=Norm=1、L_ζ^j=I iff ζ^j=1 なので SL₂(F_p) 内の位数 p+1 の元となる。両者を G に持ち上げると位数はそれぞれ p−1,p+1 の倍数。transfer の結論から ord(x)(p−1)| |G|、ord(x)(p+1)| |G|。x^m=1 より ord(x) は ℓ 冪で p と互いに素なので、整数の整除消去により ord(x)|p+1 および ord(x)|p−1。差2を取れば ord(x)|2、x²=1。a=0 の G は自明、A=E の transfer で x=1。ℓ が奇素数の場合には ord(x)|2 と ord(x)|ℓ^n から x=1 まで言えるが、原版は一般に x²=1 を使う。
+
+#### 2. CRT による一般レベルと核への平方準同型
+
+[ExistsHomToKernelSqCentralExtensionSlTwoZMod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsHomToKernelSqCentralExtensionSlTwoZMod.lean)。M>0,gcd(M,6ℓ)=1 とする。SL₂(Z/M) は完全群：D=diag(2,2⁻¹)、U(t)=[[1,t],[0,1]] とすれば [D,U(t)]=U(3t)、t=3⁻¹ で T=U(1) は交換子。S=[[0,−1],[1,0]]=T⁻¹(S⁻¹T⁻¹S)T⁻¹（行列積で確認）、交換子部分群の正規性から S も属す。SL₂(Z) の S,T 生成と mod M 全射により全体を得る。M=1 の群は自明。
+
+互いに素な M₁,M₂ について CRT は成分ごとの det=1 と両還元の単射性を保つので G=G₁×G₂。E_i を G_i の逆像、π_i:E_i→G_i とする。y∈E₁,z∈E₂ なら [y,z]∈K⊂Z(E)。固定 z に対する y↦[y,z] は [yy',z]=y[y',z]y⁻¹[y,z]=[y,z][y',z] により中心への準同型。K 上自明なので完全群 G₁ を経由して自明。従って E₁,E₂ は可換し E₁×E₂→E の積写像は全射（第1成分を持ち上げて残差を第2成分へ）。交換子部分群の像も全射。x∈K∩[E,E] を y z (y∈[E₁,E₁],z∈[E₂,E₂]) と分解すると射影の2成分から y,z は各 π_i の核に属す。帰納仮定で y²=z²=1、可換性から x²=1。素数冪と M=1 の基底から任意の M に成立。
+
+G が完全群なので各 e∈E を e=a_e c_e (a_e∈K,c_e∈[E,E]) と分解できる。[E,E] の π 像が [G,G]=G だからである。別分解 e=b d に対し b⁻¹a_e=d c_e⁻¹∈K∩[E,E]、中心性と2乗消去から a_e²=b²。ψ(e)=a_e² は分解によらず K 値。ef=(a_e a_f)(c_e c_f) より ψ(ef)=a_e²a_f²、ψ(x)=x² (x∈K) は分解 x=x·1 から従う。この ψ が次節の semidirect product に渡る。
+
+#### 3. 1-cocycle の降下と2回目の平方
+
+[ClassInvariantDescentCoprimeLevelModPow.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ClassInvariantDescentCoprimeLevelModPow.lean) の exists_cocycle。Q が可換群 A に左作用 φ を持ち、φ_q(f)=f g_q^m、m-torsion 上の作用が自明とする。E={(g,q)∈A⋊Q:φ_q(f)=f g^m}。積 (g,q)(h,r)=(gφ_q(h),qr) が条件を保つのは φ_qφ_r(f)=φ_q(f)φ_q(h)^m=f(gφ_q(h))^m。逆元も同様に φ_q⁻¹ を等式へ適用して条件を保つ。E→Q は g_q の存在で全射、核は {(g,1):g^m=1}、m-torsion の作用が自明なので中心。前節の ψ を適用し、χ(e) を ψ(e) の A 成分と置く。χ は準同型、χ(e)^m=1、χ(g,1)=g²。
+
+C(g,q)=g²χ(g,q)⁻¹ とすると C(ee')=C(e)φ_q(C(e'))（χ(e') は m-torsion なので φ_q 固定）。核で C=1、同じ q を持つ元の差は核なので C は c(q) へ降下。c(qr)=c(q)φ_q(c(r))、φ_q(f²)=f²c(q)^m。ここが1回目の2乗。
+
+exists_invariant の右作用 τ(qr)=τ(r)∘τ(q) に対して φ_q=τ(q⁻¹)。b(q)=c(q⁻¹)² と置くと b(qr)=b(r)τ(r)(b(q))。τ(q)=id ⇒ q²=1 という追加仮定から c(q⁻¹)c(q⁻¹)=c(1)=1、従って b は作用の核で1。[ExistsUnitOfCocycleRightActionCharZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsUnitOfCocycleRightActionCharZero.lean) は F_B(z)=Σ_q b(q)⁻¹τ(q)(z) を作る。τ(r)(b(q)⁻¹)=b(r)b(qr)⁻¹ と右剰余の置換 q↦qr から τ(r)F_B(z)=b(r)F_B(z)。異なる体準同型の線形独立性を用い、恒等作用に対応する係数は作用の核の位数（b=1）で標数0より非零。従ってある z で h=F_B(z)≠0、τ(q)(h)=b(q)h。φ の cocycle 式を q⁻¹ に適用して τ(q)(f²)=f²c(q⁻¹)^m、両辺平方して τ(q)(f⁴)=f⁴b(q)^m。よって τ(q)(f⁴h^(−m))=f⁴h^(−m)。これが2回目の2乗であり、原版が h⁻¹ を返す符号とも一致。作用の忠実性を仮定せず、核で b=1 を確認している。
+
+#### 4. 合同部分群の作用への適用と仮定の供給
+
+[SpecialLinearGroupIntMapZmodSurjective.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SpecialLinearGroupIntMapZmodSurjective.lean) は [ExistsIsSymplecticBasisToMatrixOffDiagDvd.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsIsSymplecticBasisToMatrixOffDiagDvd.lean) の specialLinearGroup_map_zmod_surjective を呼ぶ。2×2 の場合を具体化する。R=Z/M (M>1)、行列 A=[[a,b],[c,d]]、ad−bc=1。各素因子 p|M で a,c の少なくとも一方は非零なので t_p を a+t_pc≠0 mod p となるよう選べる（a≠0 なら0、a=0 なら1）。CRT で t を選ぶと a'=a+tc は R の単元。左から U(t) を掛け、その後 L((1−c)/a')、U(1−a') を掛けると第1列は順に (a',c),(a',1),(1,1)。さらに L(−1) により (1,0)。det=1 より下右=1、行列は上三角 unipotent U(b')。各 elementary matrix は成分を整数に持ち上げれば det=1、逆積により A が持ち上がる。原版の有限極大スペクトル、単元corner、block分解による一般次元の証明の2次元の場合に対応。M=1 は自明、M=0 は ZMod 0=ℤ。
+
+Ma,Mb>0,6ℓ|Ma,gcd(Ma,Mb)=1 とし f と全補正 g_γ が level MaMb、γ∈Γ(Ma)。上記全射と CRT で q∈SL₂(Z/Mb) を (I,q) mod MaMb に持ち上げる s(q)∈Γ(Ma)。同一還元を持つ2元の差 s(q)γ⁻¹∈Γ(Ma)∩Γ(Mb)=Γ(MaMb) は level field F を固定。よって τ_q=sl(s(q))|F は右作用として定義でき、f の不変性 mod m powers が引き継がれる。m 乗根の1は代数閉な定数体 Ω に属するため Ω 線形な sl により固定。
+
+[JTranslatesLevelAndScalarMod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/JTranslatesLevelAndScalarMod.lean) の lev_and_scalar。G₁=diag(Mb,1)、G₂=diag(1,Mb)、G₃=[[1,1],[0,Mb]] の j translate は level Mb（従って MaMb）。γ=[[a,b],[c,d]]∈Γ(Mb) なら各 G_i γ G_i⁻¹ の成分は整数、det=1 なので j の不変性から translate を固定。具体的に G₁ では c/Mb、G₂ では b/Mb、G₃ では (b+d−a−c)/Mb が整数。逆に translate を固定すると G_iγ=λ_iσ_iG_i、σ_i∈SL₂(Z),λ_i∈Q^× となる j-stabilizer 入力を使い、det の比較から λ_i²=1。第1、第2の成分から Mb|c,b、第3の上段2成分の差から Mb|(b+d−a−c)。従って mod Mb で γ は scalar aI、a²=1。τ(q)=id なら3 translate を固定するから q²=I。これが3節の作用の核の条件。以上で exists_invariant を適用し、f⁴h^m が Γ(Ma) 不変となる。第27回のその後の prime-to-ℓ orbit product と結合する。
+
+**判定。** 中心拡大の2乗補正、transfer の有限指数、split/non-split torus、CRT による合成、平方 cocycle と非忠実右作用に対する Hilbert 90、2×2 還元全射、j translate の行列成分と最終4乗降下を再計算した。第27回の4乗補正の内部保留を解消する。j-stabilizer の解析的供給、関数体の同定、全外部原典との対応は引き続き残る。Kato 全体・Pin7全経路の完了とは判定しない。PLANのみ追記、講義・manifest・規約は不変。同一担当者による再計算と別観点照合、第三者独立査読と外部Lean全再ビルドは承認済みの完了条件外。
