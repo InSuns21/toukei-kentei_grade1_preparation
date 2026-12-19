@@ -1209,7 +1209,7 @@ S=Σ_{x∈P/ker M}z(x) とおけば左乗法の置換により S=d z(s)+W(s)S。
 
 #### 2. 慣性 cocycle / 整数余境界の有限生成性
 
-[FgInertiaCocyclesModCoboundariesCoefRing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/FgInertiaCocyclesModCoboundariesCoefRing.lean)。Z=coc W c I は整数値連続 cocycle、B=cob W c I は I 上で整数係数余境界となる関数。M は Z の quotient map による像。Y⊂Z を P 上零の cocycle の加群とする。第1節の v を引けば任意 z∈Z に同じ類の y∈Y がある。cobound_mem_coc は δv(st)=W(st)v−v=δv(s)+W(s)δv(t) と連続性・整数性を確認する。
+[FgInertiaCocyclesModCoboundariesCoefRing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/FgInertiaCocyclesModCoboundariesCoefRing.lean)。Z=coc W c I は整数値連続 cocycle、B=cob W c I は I 上で Qbar_l² のベクトルによる余境界となる関数の O_c 部分加群。M は Z の quotient map による像。Y⊂Z を P 上零の cocycle の加群とする。第1節の v を引けば任意 z∈Z に同じ類の y∈Y がある。cobound_mem_coc は δv(st)=W(st)v−v=δv(s)+W(s)δv(t) と連続性・整数性を確認する。
 
 [InertiaCocycleEqZeroOfVanishWildTameGenerator.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/InertiaCocycleEqZeroOfVanishWildTameGenerator.lean)：tame generator γ と P が I を位相的に生成。z|_P=0, z(γ)=0 なら積・逆元の cocycle 恒等式で生成部分群上零、連続性で I 上零。従って ev_γ:Y→O_c² について ker ev_γ⊂ker(Y→M)。像 ev_γ(Y) は Noetherian 環 O_c 上の有限自由加群 O_c² の部分加群で有限生成。Y/ker ev_γ≅ev_γ(Y) から M への全射があるので M は有限生成。Y 全体の有限生成性や M の自由性は必要ない。
 
@@ -1223,7 +1223,7 @@ G=F^(ℓ−1) とし K_a=ker((G^(ℓ^a)−I)|_M)。a≤b なら K_a⊂K_b（冪�
 
 [ShiftedCocycleLimitIntegral.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ShiftedCocycleLimitIntegral.lean#L136-L211) で M を第2節の像、F を φ の共役作用として代入する。I 上で円分指標1、φ 上で N なので
 W(φ)Y_r(φ^−1 sφ,x)−Y_r(s,x u_r)=W(s)Y_r(φ,xu_r)−Y_r(φ,xu_r)。
-右辺は整数係数余境界。よって上記 F の条件成立。norm compatibility は reduction fiber の和そのもの。全 r,x の類が0となり、Σ_x η_r(x)Y_r(s,x) も整数係数余境界（η_r∈O_c）。ここで個別層の非分岐性を実際に得る。
+右辺は整数係数余境界。よって上記 F の条件成立。norm compatibility は reduction fiber の和そのもの。全 r,x の類が0となり、Σ_x η_r(x)Y_r(s,x) も Qbar_l² のベクトルによる余境界（η_r∈O_c）。ここで個別層の非分岐性を実際に得る。
 
 #### 4. 通常版の余境界極限の線形代数
 
@@ -1232,3 +1232,46 @@ W(φ)Y_r(φ^−1 sφ,x)−Y_r(s,x u_r)=W(s)Y_r(φ,xu_r)−Y_r(φ,xu_r)。
 r→∞ で厳密な余境界。v_r の有界性や Qbar_l の完備性を仮定しない。v* は有限個の値の線形結合として同じ体に属す。通常版 unr_of_limit_spec から第18回の untwist と middle_glue2 への橋が閉じる。
 
 **判定。** 第18回で残した通常版の有限生成性、Frobenius 消滅、極限余境界を実装本体から再構成した。局所構造（野生慣性 fixed_of_pow_fixed、tame generator、TameQuotient_holds）の原典との照合は依然残る。Siegel 単元の分布・生成、局所特殊化の Euler 因子全接続、Pin7 も残る。PLAN のみ更新、講義status・manifest・規約は不変。同一担当者の再計算・別観点照合であって第三者査読ではない。
+
+### 横断監査第20回（2026-12-19）：Siegel 単元の生成体・二方向の分布公式
+
+第17回の生成体と第18–19回の Euler 系への入力を固定版40e56babで追う。第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
+
+#### 1. 平滑化 theta の整数周期と収束
+
+[SmoothedSiegelUnitIndexAddIntVector.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SmoothedSiegelUnitIndexAddIntVector.lean)、[CthFacMultipliable.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/CthFacMultipliable.lean)。q=e^(2πiτ)、t=e^(2πi(x₀τ+x₁))、τ∈上半平面、0<|q|<1、t≠0。T(q,t)=(1−t)∏_(n≥1)(1−q^n t)(1−q^n/t)。平滑化 c>1, gcd(c,6)=1、cx∉Z² に対し a=(c²−1)/12、b=(c−c²)/2=−binom(c,2) は整数。cth_c(q,t)=q^a(−t)^b T(q,t)^(c²)/T(q,t^c)。cx∉Z² より q^n t^c≠1 (全 n∈Z)：指数が1なら虚部から n+cx₀=0、実部から cx₁∈Z。よって分母の各因子は非零。Σ |q^n t^±c|<∞ なので分母の積も非零。平滑化の各比の因子は u=q^n と置いた有理関数 G(u)（分母は u=0 で1）で G(0)=1、G(u)−1=O(u)。Σ|G(q^n)−1|<∞ から積が収束する。
+
+添字を1つずらすと T(q,qt)=−t^−1 T(q,t)、帰納で T(q,q^k t)=(−t^−1)^k q^(-binom(k,2))T(q,t)。従って t→qt で theta 比の乗数は (−t^−1)^(c²)/[(−t^(-c))^c q^(-binom(c,2))]=q^binom(c,2)（符号 c²−c は偶数）。(−t)^b の乗数 q^b と打ち消す。x₀ の整数移動は ±1 の反復、x₁ の整数移動は t 不変。cx の非整数条件も保たれる。これで添字を mod M で正規化できる。
+
+#### 2. Γ(M) 固定体の生成
+
+[SiegelInvarianceImpliesCongruence.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SiegelInvarianceImpliesCongruence.lean)、[PrincipalCongruenceFunctionMemAdjoinJSiegelUnits.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/PrincipalCongruenceFunctionMemAdjoinJSiegelUnits.lean)。M>0、c≡1 mod M かつ c>1, gcd(c,6)=1（例 c=1+6M）。非零行 x=(a,b) mod M は cx≠0 mod M。Γ(M) の右作用は x/M を整数ベクトルだけ移すため g_c(x/M) は固定される。
+
+0≤a<M とし c=1+kM、k>0。q_M=e^(2πiτ/M) における最小指数 E=expo(c,M,a) を原版の leading coefficient 非零・support 下界の補題で特定する。E の計算は q^A (A=(c²−1)/12) の M A、(−t)^B (B=(c−c²)/2) の aB、分母の負指数を持つ因子からの補正 Σ_(j=1)^(ka)(ca−jM) の和（末尾が0の場合を含む）。floor(ca/M)=ka なので
+2E=2MA+a(c−c²)+2ka·ca−Mka(ka+1)
+   =2MA+k(2+kM)(a²−Ma)。
+従って同じ Siegel 単元なら E(a)=E(a')、k(2+kM)≠0 より (a−a')(a+a'−M)=0。これは第一座標 a'≡±a mod M を導くが、単独では第二座標や二つの符号の一致を保証しない。
+
+全非零行で g_c(xγ/M)=g_c(x/M) を仮定。M=1 は自明。M≥2 で x=(0,1) を取り γ₁₀≡0、x=(1,0) で γ₀₀≡±1。後者の関数等式に S=[[0,−1],[1,0]] の slash を適用すると第一座標 γ₀₁ と0を比較できるので γ₀₁≡0。det γ=1 より γ₁₁≡γ₀₀（±1 は mod M の単元、M が合成数でも成立）。ゆえに γ≡±I mod M。
+
+FM を Γ(M) 固定体、ρ(γ)f=f|γ⁻¹ とすると左作用の準同型。Γ(M) は正規なので作用が FM を保存し、像 G は有限（mod M を通る）。G の固定体は全 SL₂(Z) 固定体で、原版の modularTower_mem_adjoin_j_of_slTwoInt_invariant により Ω(j) に含まれる。L=Ω(j,全非零行の Siegel 単元)⊂FM はこの固定体を含む。L を固定する G の元は上の合同判定で ±Γ(M) の像。−I は τ の変換を変えず関数に自明なので FM 上恒等。Artin 固定体定理で FM/FM^G は有限 Galois、G が全自己同型群、Gal(FM/L)=1 より FM=L。作用の忠実性を SL₂(Z) 自体に要求しない。この生成体の証明を第17回の関数体降下に使う。q 展開と変換公式の供給元（SiegelUnitQExpansionCoefficientsStatement、SmoothedSiegelUnitQExpansionCoeffsIntegral、ModularTowerMemAdjoinJOfSlTwoIntInvariantStatement）の全証明・原典対応は別に残す。
+
+#### 3. 根 of unity 方向と q 方向の分布公式
+
+[SmoothedThetaQProductDistributionRelation.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SmoothedThetaQProductDistributionRelation.lean)、[ProdSmoothedThetaQProductDistribution.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ProdSmoothedThetaQProductDistribution.lean)。m>0、gcd(c,m)=1、ζ は原始 m 乗根。∏_(j=0)^(m−1)(z−tζ^j)=z^m−t^m。z=0,1 から ∏(−tζ^j)=−t^m、∏(1−tζ^j)=1−t^m。ζ^c も原始根なので c 乗の分母にも同じ式を適用できる。各 n の平滑化因子の積は q^m,t^m の因子に一致。有限積と収束する無限積の交換、q^a の m 乗、(−t)^b の積から
+∏_j cth_c(q,tζ^j)=cth_c(q^m,t^m)。
+
+第二の公式 ∏_j cth_c(q^m,t q^j)=cth_c(q,t) は単なる第一公式の置換ではない。E(q,u)=∏_(n≥0)(1−q^n u) とすると T(q,u)=E(q,u)E(q,q/u)。有限積で n↦mn+j が 0,…,mN−1 を全単射し、極限で ∏_j E(q^m,q^j u)=E(q,u)。逆数側は j↦m−1−j の置換で ∏_j T(q^m,q^j u)=T(q,u)。分母では cj=mk_j+r_j (0≤r_j<m) と分ける。r_j は全剰余の置換。T(Q,u)=(−u)^k Q^binom(k,2)T(Q,Q^k u) を Q=q^m,u=q^r_j t^c,k=k_j に適用。c は奇数なので (−t^c)^k_j=(−t)^(c k_j)。分母のシフト補正は (−t)^(cΣk_j) q^(Σ(r_j k_j+m binom(k_j,2)))。Σr_j=Σj=m(m−1)/2、Σr_j²=Σj²=m(m−1)(2m−1)/6 から
+mΣk_j=(c−1)Σj、
+2m Σ(r_j k_j+m binom(k_j,2))=(c²−1)Σj²−m(c−1)Σj。
+従って mb+cΣk_j=b、m²a+bΣj+Σ(r_j k_j+m binom(k_j,2))=a（12a=c²−1, 2b=c−c² を代入して検算）。符号・q の指数が完全に相殺し第二公式を得る。分母の非零性は q^n t^c≠1 (n∈Z) から q^(mn+cj)t^c≠1 として全シフトで維持する。
+
+[SgDistribution.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SgDistribution.lean)、[IsAdmissibleSmoothingFactorDividedIndices.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsAdmissibleSmoothingFactorDividedIndices.lean)。t_a=e^((2πi/m)((x₀+a)τ+x₁)) とすると t_a^m=t q^a。b 方向の根 of unity 積を先に取り cth_c(q^m,t q^a)、a 方向の第二公式で cth_c(q,t)。従って ∏_(a,b=0)^(m−1)g_c((x+(a,b))/m;τ)=g_c(x;τ)。各分割添字が許容される理由：c(x_i+a_i)/m が二成分で整数なら cx_i=m z_i−ca_i も整数となり矛盾。解析写像 an の単射性で関数体上の等式へ移す。
+
+#### 4. 有限レベルの行と symbol の分布への接続
+
+[SgDist.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/SgDist.lean)、[SgIsog.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/SgIsog.lean)。dn:Row(kM)→Row(M) の x の fiber は各座標 u_i=x_i.val+M j_i (0≤j_i<k) で一意。逆写像 j_i=u_i.val div M、u_i/(kM)=(x_i.val/M+j_i)/k。非零 x なら上の行も非零。第3節の二方向積を fiber の積に変換する。isogeny の方は u₀=k x₀.val、u₁=x₁.val+Mj、第一座標 x₀.val/M を維持し第二座標のみ分割する。t=e^(2πi(x₀τ+x₁/k)) に根 of unity 方向の公式を適用し q^k,t^k を τ'=kτ の値へ同定。slash diag(k,1) の方向を照合した。
+
+[RtRt.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/RtRt.lean)、[Square.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/Square.lean)。pDist は下層の Ok x y から全 fiber の Ok を供給し、上層の symbol points の和を SumB で選ぶ。その IsPt の二つの引数は上層単元の積で、第3節により下層の二単元に一致する。Galois 作用には gr(s⁻¹)、行列作用には rt(γ⁻¹) が fiber 間の逆向き全単射を与えるので SumMv で移動後の積を比較する。和として選んだ点と下層で別途選んだ点の一致を仮定せず、Square.cmp の a∈Un(m) を用いた差・coboundary によって Eqv を得る。SymEx.lean の実際の供給は symEx_of secEx pSymb pCoc pRed pLev pDist pIsog pTop。今回は単元分布から pDist の接続を確認した段階であり、symbol point/section の存在・残りの構成や tame Euler 因子全体を同時に閉じたとはしない。
+
+**訂正と判定。** 第19回の cob は係数環上の部分加群だが余境界を与えるベクトルは Qbar_l² に属すればよく、O_c² である必要はない（[MemCoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/MemCoc.lean)）。野生慣性平均化の補正だけは整数で、有限生成性の証明はその区別を必要とする。該当記述を修正した。Siegel 単元の周期・生成体・二方向分布と有限 fiber の接続の主要計算を再構成した。symbol point/section、Euler 因子全接続、Pin7、上流の変換/q展開および局所・関数体定理の原典対応は残る。PLAN のみ更新、章・manifest・規約は不変。同一担当者による再計算・別観点照合。
