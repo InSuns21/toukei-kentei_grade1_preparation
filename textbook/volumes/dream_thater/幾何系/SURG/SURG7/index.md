@@ -19,7 +19,21 @@ $$
 > を次数 $i$ の手術核という。
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-surg7-kernel -->
-**定義の確認**：上の積の例では、球面の接束は外向き法方向を一つ加えると自明になります。積の接束は両因子の接束の引戻しの直和なので、$T(S^2\times S^4)\oplus\varepsilon^2\cong\varepsilon^8$。従って安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。整数係数の[Künneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) では球面のホモロジーは自由なので Tor 項は零、次数2のテンソル積は $H_2(S^2)\otimes H_0(S^4)\cong\mathbb Z$ だけです。従って $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
+**定義の確認**：上の積の例では、球面の接束は外向き法方向を一つ加えると自明になります。積の接束は両因子の接束の引戻しの直和なので、
+
+$$
+T(S^2\times S^4)\oplus\varepsilon^2\cong\varepsilon^8
+$$
+
+となります。従って安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。
+
+整数係数の[Künneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) では球面のホモロジーは自由なので Tor 項は零です。次数2のテンソル積は
+
+$$
+H_2(S^2)\otimes H_0(S^4)\cong\mathbb Z
+$$
+
+だけです。従って $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
 <!-- definition-example-end -->
 
 ## 2. 次数1が与える整数係数の分裂
@@ -62,7 +76,17 @@ $$
 
 ## 3. 相対ホモトピー群による核の検出
 
-[写像柱](../../HTOP/HTOP5/index.md#def-htop5-mapping-cylinder) $C_f$ は $M\times[0,1]$ と $X$ を、$(x,1)$ と $f(x)$ を同一視して貼り合わせた空間です。$M$ は時刻0に入ります。[写像柱の縮約](../../HTOP/HTOP5/index.md#prop-htop5-cylinder-retraction) により $C_f$ は $X$ へ縮約され、$M$ の包含は $f$ に対応します。$f$ が $p$ 連結とは、対 $(C_f,M)$ の $\pi_i$ が $1\le i\le p$ で自明になることとします。[対のホモトピー長完全列](../../HTOP/HTOP1/index.md#thm-htop1-exact) により、これは $i<p$ の $\pi_i$ の同型と $i=p$ の全射を意味します。
+[写像柱](../../HTOP/HTOP5/index.md#def-htop5-mapping-cylinder) $C_f$ は $M\times[0,1]$ と $X$ を、$(x,1)$ と $f(x)$ を同一視して貼り合わせた空間です。$M$ は時刻0に入ります。
+
+[写像柱の縮約](../../HTOP/HTOP5/index.md#prop-htop5-cylinder-retraction) により $C_f$ は $X$ へ縮約され、$M$ の包含は $f$ に対応します。
+
+$f$ が $p$ 連結とは、対の相対ホモトピー群について
+
+$$
+\pi_i(C_f,M)=0\qquad (1\le i\le p)
+$$
+
+となることとします。[対のホモトピー長完全列](../../HTOP/HTOP1/index.md#thm-htop1-exact) により、これは $i<p$ の $\pi_i$ の同型と $i=p$ の全射を意味します。
 
 滑らかな閉多様体は有限CW型を持ちます（滑らかな三角形分割定理）。写像を [胞体近似定理](../../HTOP/HTOP4/index.md#thm-htop4-cellular-approximation) により胞体写像に変形し [写像柱のCW対](../../HTOP/HTOP5/index.md#lem-htop5-cylinder-cw) として扱えます。従って相対Hurewicz定理の適用条件を満たせます。
 
