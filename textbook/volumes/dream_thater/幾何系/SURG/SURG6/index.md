@@ -41,11 +41,9 @@ $$
 直交分解の写像 $(u,v)\mapsto di(u)+v$ は各点で線形同型です。逆は接空間と法空間への直交射影なので滑らかです。従って第一式が成立します。別の余次元 $\ell$ の埋め込みの法束を $\nu_j$ とすると、
 
 $$
-\begin{aligned}
 \nu_i\oplus\varepsilon^{n+\ell}
-&\cong\nu_i\oplus TM\oplus\nu_j\\
-&\cong\varepsilon^{n+k}\oplus\nu_j.
-\end{aligned}
+\cong\nu_i\oplus TM\oplus\nu_j
+\cong\varepsilon^{n+k}\oplus\nu_j.
 $$
 
 よって安定同値です。これは [ベクトル束の安定同値](../../HTOP/HTOP13/index.md#def-htop13-stable) の条件そのものです。
@@ -132,6 +130,8 @@ $$
 
 ## 4. 法写像を変形しても残るもの
 
+積 $M\times I$ の向きは時間方向を先に置く規約にします。すなわち $I\times M$ の積の向きを因子の交換で移します。これにより境界の向きは $-M$ と $M$ になります。相対基本類の積表示も時間因子を先に取ります。
+
 通常のホモトピーでは法同型を保持する条件がありません。手術跡は境界付き多様体なので、一つ上の次元で法データを持つ写像を考えるのが自然です。$W$ の安定法束は境界を含む多様体の Euclid 空間への埋め込みから得て、境界上では $TW|_{\partial W}\cong T\partial W\oplus\varepsilon^1$ により境界の安定法束へ制限できます。
 
 <a id="def-surg6-invariant"></a>
@@ -150,8 +150,8 @@ $$
 $W=M\times I$、$F=f\times\operatorname{id}_I$、$\Xi=\operatorname{pr}_X^*\xi$ とします。積埋め込みを取れば法束は $\operatorname{pr}_M^*\nu_M$ であり、$B$ は $b$ の引戻しです。境界の向きは始端で負、終端で正です。両端でデータが積になり、積基本類の自然性から
 
 $$
-F_*([M]\times[I,\partial I])
-=[X]\times[I,\partial I].
+F_*([I,\partial I]\times[M])
+=[I,\partial I]\times[X].
 $$
 
 従って自己法コボルディズムの全条件が成立します。
@@ -211,7 +211,7 @@ $S^4\subset\mathbb R^5$ の法束の階数と $TS^4\oplus\varepsilon^1$ を求�
 
 - Level: A
 
-球面の一座標反射 $f:S^n\to S^n$ は標構付き自明法束の同型を持つとしても次数1法写像になりますか。
+$n\ge1$ とします。球面の一座標反射 $f:S^n\to S^n$ は標構付き自明法束の同型を持つとしても次数1法写像になりますか。
 
 <!-- solution-start -->
 **詳細解答**
@@ -258,7 +258,7 @@ $W=M\times I$ の安定法束が両端で $\nu_M$ に制限される理由と、
 <!-- solution-start -->
 **詳細解答**
 
-埋め込み $(x,t)\mapsto(i(x),t)$ の接空間は $di(T_xM)\oplus\mathbb R$、直交補は $\nu_{i,x}\oplus0$ です。各端の制限は $\nu_i$ となります。$F=f\times\operatorname{id}$ なら相対基本類の像は $f_*[M]\times[I,\partial I]=[X]\times[I,\partial I]$ なので相対次数1です。
+埋め込み $(x,t)\mapsto(i(x),t)$ の接空間は $di(T_xM)\oplus\mathbb R$、直交補は $\nu_{i,x}\oplus0$ です。各端の制限は $\nu_i$ となります。$F=f\times\operatorname{id}$ なら相対基本類の像は $[I,\partial I]\times f_*[M]=[I,\partial I]\times[X]$ なので相対次数1です。
 <!-- solution-end -->
 
 <a id="ex-surg6-c01"></a>
