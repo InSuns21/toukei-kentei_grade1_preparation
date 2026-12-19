@@ -31,7 +31,13 @@ $$
 
 [二円板除去後の基本群](../../CBO/CBO11/index.md#lem-cbo11-punctures-pi1) を $n=5$ で適用できます。$\pi_1(\Sigma)=1$ なので $\pi_1(W)=1$ です。
 
-[二円板除去後のホモロジーと境界包含](../../CBO/CBO11/index.md#prop-cbo11-punctures-homology) の計算を $n=5$ に代入します。切除で $H_i(\Sigma,W)=0$ ($i\ne5$)、$H_5(\Sigma,W)=\mathbb Z^2$ となります。両円板の向きを $\Sigma$ から選ぶと、基本類からの写像は $1\mapsto(1,1)$ です。対の長完全列の部分は
+[二円板除去後のホモロジーと境界包含](../../CBO/CBO11/index.md#prop-cbo11-punctures-homology) の計算を $n=5$ に代入します。
+
+切除で $H_i(\Sigma,W)=0$ ($i\ne5$)、$H_5(\Sigma,W)=\mathbb Z^2$ となります。
+
+両円板の向きを $\Sigma$ から選ぶと、基本類からの写像は $1\mapsto(1,1)$ です。
+
+対の長完全列の部分は
 
 $$
 0\to H_5(W)\to\mathbb Z
@@ -39,7 +45,17 @@ $$
 \to H_4(W)\to0.
 $$
 
-対角写像は単射なので $H_5(W)=0$ です。写像 $(a,b)\mapsto a-b$ は全射で核が対角部分群なので $H_4(W)\cong\mathbb Z$ です。二つの円板の基本鎖の境界の像はそれぞれ $(1,0),(0,1)$ の類（境界の向きの選択により符号が変わります）であり、差を取る写像で $1,-1$ に移ります。従って両境界の4次ホモロジー包含は同型です。$1\le i\le3$ では $H_{i+1}(\Sigma,W)=H_i(\Sigma)=0$ なので $H_i(W)=0$、$H_0(W)=\mathbb Z$ は連結性によります。$i>5$ は次元から零です。
+対角写像は単射なので $H_5(W)=0$ です。
+
+写像 $(a,b)\mapsto a-b$ は全射で核が対角部分群なので $H_4(W)\cong\mathbb Z$ です。
+
+二つの円板の基本鎖の境界の像はそれぞれ $(1,0),(0,1)$ の類（境界の向きの選択により符号が変わります）であり、差を取る写像で $1,-1$ に移ります。
+
+従って両境界の4次ホモロジー包含は同型です。
+
+$1\le i\le3$ では $H_{i+1}(\Sigma,W)=H_i(\Sigma)=0$ なので $H_i(W)=0$、$H_0(W)=\mathbb Z$ は連結性によります。
+
+$i>5$ は次元から零です。
 
 各境界の包含は全次数で整数ホモロジー同型です。$S_\pm$ と $W$ は単連結で CW 型を持つので [境界包含と相対ホモロジーの判定](../../CBO/CBO2/index.md#prop-cbo2-relative-homology-criterion) によりホモトピー同値となります。対の長完全列で包含の前後の写像が同型なので各相対群は零です。$W$ は5次元多様体の部分多様体で内部を持つため次元は5です。
 <!-- proof-end -->
@@ -81,7 +97,13 @@ Smale の1961年論文には高次元の一般化 Poincaré 予想そのもの�
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg12-theta-five -->
-**定義の確認**：$W=S^5\times I$ の二つの境界はともに $S^5$ です。境界の向きは入口で負、出口で正です。射影 $(x,t)\mapsto x$ は各包含のホモトピー逆であり、$(x,t)\mapsto(x,(1-u)t)$ で入口へ、$(x,t)\mapsto(x,(1-u)t+u)$ で出口へ変形できます（$0\le u\le1$）。従って標準球面は自分自身と h-cobordic で、基点の類を表します。
+**定義の確認**：$W=S^5\times I$ の二つの境界はともに $S^5$ です。
+
+境界の向きは入口で負、出口で正です。
+
+射影 $(x,t)\mapsto x$ は各包含のホモトピー逆であり、$(x,t)\mapsto(x,(1-u)t)$ で入口へ、$(x,t)\mapsto(x,(1-u)t+u)$ で出口へ変形できます（$0\le u\le1$）。
+
+従って標準球面は自分自身と h-cobordic で、基点の類を表します。
 <!-- definition-example-end -->
 
 
@@ -117,7 +139,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\Sigma$ は $S^5$ とホモトピー同値なので連結かつ単連結です。向き付け可能なので一つ向きを選びます。[Kervaire–Milnorの5次元計算](#thm-surg12-km-five) から $[\Sigma]=[S^5]$。従って [5次元ホモトピー球面のコボルディズム類](#def-surg12-theta-five) の同値関係により、両者を境界とする向き付き h-cobordism $V$ が存在します。
+$\Sigma$ は $S^5$ とホモトピー同値なので連結かつ単連結です。
+
+向き付け可能なので一つ向きを選びます。
+
+[Kervaire–Milnorの5次元計算](#thm-surg12-km-five) から $[\Sigma]=[S^5]$。
+
+従って [5次元ホモトピー球面のコボルディズム類](#def-surg12-theta-five) の同値関係により、両者を境界とする向き付き h-cobordism $V$ が存在します。
 
 入口・出口はともに5次元なので $\dim V=6$ です。入口包含がホモトピー同値であるため $\pi_1(V)\cong\pi_1(\Sigma)=1$ です。$V$ はコンパクト滑らかで単連結、次元6、両境界包含が同値という [Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism) の条件を全て満たします。
 
@@ -218,7 +246,13 @@ A02 の同型を用いると像は $1,-1$ です。どちらの整数倍も全�
 <!-- solution-start -->
 **詳細解答**
 
-入口包含 $i:\Sigma\to V$ はホモトピー同値なので $\pi_1(i)$ は同型です。$\pi_1(\Sigma)\cong\pi_1(S^5)=1$ から $\pi_1(V)=1$。境界の次元5に1を足して $\dim V=6$ です。従ってコンパクト滑らかで両包含が同値という仮定と合わせ [Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism) を適用できます。
+入口包含 $i:\Sigma\to V$ はホモトピー同値なので $\pi_1(i)$ は同型です。
+
+$\pi_1(\Sigma)\cong\pi_1(S^5)=1$ から $\pi_1(V)=1$。
+
+境界の次元5に1を足して $\dim V=6$ です。
+
+従ってコンパクト滑らかで両包含が同値という仮定と合わせ [Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism) を適用できます。
 <!-- solution-end -->
 
 <a id="ex-surg12-b03"></a>
@@ -246,7 +280,19 @@ A02 の同型を用いると像は $1,-1$ です。どちらの整数倍も全�
 <!-- solution-start -->
 **詳細解答**
 
-まず [Smaleの5次元位相球面定理](#thm-surg12-smale-five) の仮定は閉滑らか、次元5、$S^5$ とホモトピー同値なので全て満たします。従って位相同相です。次に [Kervaire–Milnorの5次元計算](#thm-surg12-km-five) によって $\Sigma$ と $S^5$ は同じ h-cobordism 類です。両者を結ぶ $V$ が存在し、次元は $5+1=6$、入口包含によって $\pi_1(V)=1$ です。[Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism) から $V\cong\Sigma\times I$ となり、出口制限が微分同相を与えます。一方 [5次元の穿孔部分の相対ホモロジー](#prop-surg12-punctured) は二円板除去後も h-cobordism になることを保証しますが、その全体の次元は5なので積構造定理を適用できません。二つの $W,V$ の次元と境界を混同しないことが論証の核心です。
+まず [Smaleの5次元位相球面定理](#thm-surg12-smale-five) の仮定は閉滑らか、次元5、$S^5$ とホモトピー同値なので全て満たします。
+
+従って位相同相です。
+
+次に [Kervaire–Milnorの5次元計算](#thm-surg12-km-five) によって $\Sigma$ と $S^5$ は同じ h-cobordism 類です。
+
+両者を結ぶ $V$ が存在し、次元は $5+1=6$、入口包含によって $\pi_1(V)=1$ です。
+
+[Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism) から $V\cong\Sigma\times I$ となり、出口制限が微分同相を与えます。
+
+一方 [5次元の穿孔部分の相対ホモロジー](#prop-surg12-punctured) は二円板除去後も h-cobordism になることを保証しますが、その全体の次元は5なので積構造定理を適用できません。
+
+二つの $W,V$ の次元と境界を混同しないことが論証の核心です。
 <!-- solution-end -->
 
 ## 6. まとめ
