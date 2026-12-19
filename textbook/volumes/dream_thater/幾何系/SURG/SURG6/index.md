@@ -14,7 +14,7 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-stable-normal -->
-単位球面 $S^n\subset\mathbb R^{n+1}$ では $T_xS^n=\{v:x\cdot v=0\}$ です。法空間は $\mathbb R x$ であり、$x$ 自身が全点で長さ1の滑らかな標構です。従って法束は $\varepsilon^1$、安定法束は自明です。さらに周囲に二座標を追加しても法束は $\varepsilon^3$ となり、元の束に $\varepsilon^2$ を足したものと同型です。
+**定義の確認**：単位球面 $S^n\subset\mathbb R^{n+1}$ では $T_xS^n=\{v:x\cdot v=0\}$ です。法空間は $\mathbb R x$ であり、$x$ 自身が全点で長さ1の滑らかな標構です。従って法束は $\varepsilon^1$、安定法束は自明です。さらに周囲に二座標を追加しても法束は $\varepsilon^3$ となり、元の束に $\varepsilon^2$ を足したものと同型です。
 <!-- definition-example-end -->
 
 ここでは [ベクトル束の安定同値](../../HTOP/HTOP13/index.md#def-htop13-stable) を用いるため、実際の法束の階数は代表により変わります。
@@ -81,7 +81,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-normal-map -->
-$M=X=S^n$、$f=\operatorname{id}$、$\xi=\varepsilon^1$ を取ります。恒等写像は基本類を保存します。前節の標構 $x$ により $\nu_i\cong\varepsilon^1$ なので、$b_x(tx)=(x,t)$ と置けば各点の同型が滑らかで向きを保つよう標準の法方向を選べます。階数は両辺1、$a=c=0$ です。従って三つのデータを満たします。
+**定義の確認**：$M=X=S^n$、$f=\operatorname{id}$、$\xi=\varepsilon^1$ を取ります。恒等写像は基本類を保存します。前節の標構 $x$ により $\nu_i\cong\varepsilon^1$ なので、$b_x(tx)=(x,t)$ と置けば各点の同型が滑らかで向きを保つよう標準の法方向を選べます。階数は両辺1、$a=c=0$ です。従って三つのデータを満たします。
 <!-- definition-example-end -->
 
 $b$ を $X$ 上の束への写像と見る場合、引戻し束の射影を合成して、基底写像 $f$ を覆うファイバーごとの線形同型を得ます。逆にそのような束写像 $\widehat b$ から $v\mapsto(x,\widehat b(v))$ によって引戻しへの同型を得ます。この二つの表現は同じデータです。$df$ の法方向版を自動的に得たわけではありません。
@@ -147,7 +147,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-invariant -->
-$W=M\times I$、$F=f\times\operatorname{id}_I$、$\Xi=\operatorname{pr}_X^*\xi$ とします。積埋め込みを取れば法束は $\operatorname{pr}_M^*\nu_M$ であり、$B$ は $b$ の引戻しです。境界の向きは始端で負、終端で正です。両端でデータが積になり、積基本類の自然性から
+**定義の確認**：$W=M\times I$、$F=f\times\operatorname{id}_I$、$\Xi=\operatorname{pr}_X^*\xi$ とします。積埋め込みを取れば法束は $\operatorname{pr}_M^*\nu_M$ であり、$B$ は $b$ の引戻しです。境界の向きは始端で負、終端で正です。両端でデータが積になり、積基本類の自然性から
 
 $$
 F_*([I,\partial I]\times[M])
