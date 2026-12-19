@@ -1,0 +1,23 @@
+id: SURG7
+title: "次数1法写像から手術問題を構成する"
+volume: foundations
+status: supplementary
+prerequisites: [SURG4, SURG6, HTOP6]
+official_scope: []
+learning_objectives:
+  - 次数1写像の整数ホモロジーの分裂を導出できる
+  - 相対ホモトピー群から有限生成の低次核を取り出せる
+  - 中間次元未満の法手術の標構条件と群の変化を説明できる
+  - 中間次元核が自由な単模格子であることを導出できる
+definitions:
+  - { id: SURG7-DEF-01, name: 手術核 }
+theorems:
+  - { id: SURG7-THM-01, name: 次数1写像の整数ホモロジー分裂 }
+  - { id: SURG7-THM-02, name: 中間次元未満の法手術 }
+  - { id: SURG7-THM-03, name: 中間次元核の整数格子 }
+canonical_examples: [球面の積の次数1写像, ねじれを持つ鎖模型]
+problem_patterns: [SURG7-A01, SURG7-A02, SURG7-A03, SURG7-A04, SURG7-B01, SURG7-B02, SURG7-B03, SURG7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

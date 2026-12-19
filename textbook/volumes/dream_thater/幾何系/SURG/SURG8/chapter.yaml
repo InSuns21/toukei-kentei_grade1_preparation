@@ -1,0 +1,25 @@
+id: SURG8
+title: "中間次元のquadratic refinement・偶奇・Arf不変量"
+volume: foundations
+status: supplementary
+prerequisites: [SURG4, SURG7, SYM1]
+official_scope: []
+learning_objectives:
+  - 整数格子の二次精密化の条件を確認できる
+  - 偶数中間次元における偶性と精密化の一意性を証明できる
+  - 奇数中間次元の精密化の座標表示を導出できる
+  - 符号和からArf不変量の基底独立性と加法性を証明できる
+  - 精密化が直交商に降りる条件を判定できる
+definitions:
+  - { id: SURG8-DEF-01, name: 整数格子の二次精密化 }
+  - { id: SURG8-DEF-02, name: Arf不変量 }
+theorems:
+  - { id: SURG8-THM-01, name: 偶数中間次元の二次精密化の判定 }
+  - { id: SURG8-THM-02, name: 奇数中間次元の二次精密化の座標表示 }
+  - { id: SURG8-THM-03, name: Arf不変量の基底独立性 }
+canonical_examples: [二次元の二次形式, 符号和による零値個数]
+problem_patterns: [SURG8-A01, SURG8-A02, SURG8-A03, SURG8-A04, SURG8-B01, SURG8-B02, SURG8-B03, SURG8-B04, SURG8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
