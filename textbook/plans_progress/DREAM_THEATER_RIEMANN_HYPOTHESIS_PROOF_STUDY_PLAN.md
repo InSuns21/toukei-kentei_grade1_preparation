@@ -1442,3 +1442,49 @@ rdH は単元類の mod p と mod ℓ^r への還元の対であり、rdH の上
 ここで ℓ の逆元は mod p の単元群で取る。これが level の比較で生じる determinant の正二乗を相殺する。したがって kato_normRelation_levelTowerの結論 KatoTwistedClassCompatibleModPowers の n 方向の CohB 整合性を得る。r 方向の円分塔の norm relation とは別の命題である。
 
 **判定。** 第23回の残件だった XiDist の有限 fiber の存在・一意性・重み、tame 行の n 方向の合同と determinant shift を再計算した。入力である law.red/dist、sXiScal、TopRel/Bridge、sSlD を同一データへ適用する箇所も照合した。XiInv/XiAct/sTrM の供給の全内部、他の塔の比較、局所特殊化・Eichler–Shimura・Pin7 および関数体・解析・局所体の原典は未完。PLAN の追記のみ、章と manifest は不変。同一担当者による計算と別観点照合。
+
+### 横断監査第25回（2026-12-19）：Xi の不変性・trace の作用と通常版二方向の塔
+
+#### 1. 有限剰余類の trace と InvM
+
+[OrbitSum.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/OrbitSum.lean)、[LiftsWith.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/LiftsWith.lean)。G=GL₂(Z/M)、Γ=Gam(N,ℓ)=Γ₁(N)∩Γ₀(ℓ)、ρ:SL₂(Z)→G とし K=ρ(Γ)。Xi の Cnd と determinant filter を満たす集合 S は右からの K 作用で安定。γ∈Γ なら γ₀₀≡γ₁₁≡1 mod N、γ₁₀≡0 mod N,ℓ。Hγ の第一列は mod N で H の第一列と同じ、mod ℓ で γ₀₀ 倍。Cnd の三条件を保存し det(ργ)=1 だから P も保存する。従って S を互いに素な左剰余類 mK に分け、Xi の和は各 mK の和の和。K が正規部分群である必要はない。
+
+D_N=diag(N,1)、γ'=D_N γD_N⁻¹=[[γ₀₀,Nγ₀₁],[γ₁₀/N,γ₁₁]] は整数行列で det=1。cD(Hργ)=cD(H)γ' mod M₀。Eqv の m 乗補正を slashD_N で移すと FU(H)=slashD_N(a(xcD(H),ycD(H))) は非分岐単元、slashγ(FU(H))≡FU(Hργ) mod (K×)^{ℓ^n}。ここで m は指数と混同しないよう行列 H と書いた。λ(H) を第一行の整数代表とすると λ(H)γ≡λ(Hργ) mod ℓ^n。従って (λ(H)γu)^w と (λ(Hργ)u)^w は mod ℓ^n で等しい。Kummer class の移送との差は
+    k^w A−k'^w B=(k^w−k'^w)A+k'^w(A−B)
+の二項とも評価で零になる。
+
+kerρ=Γ(M)⊂Γ∩Γ(ℓ^n) なので K の各元から Γ の lift を選ぶと Γ(M) の剰余類代表系 IsTr になる。δ∈Γ(M) では FU(Hρδ)=FU(H) だから InvH を得る。各 orbit sum は固定 det(H)⁻¹ を掛けた trH と CgF で一致する。trc の多項式表示 PolMod と Γ 不変性、および LiftsWith の持ち上げ b を同じ trH へ適用することで InvM の三条件（多項式表示・Γ 不変性・LiftB）を得る。有限和と合同で保存して sXiInv に至る。特に LiftsWith は各 orbit ごとに分母指数を選び直す命題ではなく cL が n,H,代表系,単元より先に固定される。trc/LiftsWith の上流供給の全内部は別責務。
+
+#### 2. diamond 型作用と determinant=1 の trace
+
+[ClsStep.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/ClsStep.lean) の sXiAct。δ∈Γ₀(N)∩Γ₀(ℓ)、ν∈(Z/M)×、ν≡δ₀₀ mod N、ν≡1 mod ℓ^n、P(zν²)↔P(z)。H' =ν⁻¹ Hρ(δ) は G の全単射。第一列は mod N で H'₀=H₀（δ₀₀δ₁₁≡1 により消去可）、mod ℓ で H'₀=δ₀₀H₀（δ₀₀ は mod ℓ の単元）。Cnd は同値、det H=ν²det H' なので P は仮定から同値。d=det H⁻¹、d'=det H'⁻¹ なら d'=ν²d。mod ℓ^n で d'≡d と Hρδ≡H'。従って det⁻¹(λu)^w の重みが一致する。δ'=D_NδD_N⁻¹ によって cD(H)δ'=νcD(H')、したがって元の symbol の行は (νx)cD(H'),(νy)cD(H') となる。Eqv を適用して得る Kummer 合同と重み合同を前節の二項分解で合わせ、全単射で総和すると sXiAct。第23回の diamond 項で必要だった ν の平方による filter 不変性をここで確認した。
+
+[CndIff.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/CndIff.lean) の sXiOne。g の下左成分は N の倍数。h∈SL₂(Z) に対して Cnd(g,h mod M) ↔ g⁻¹h∈Γ を示す。g⁻¹h の下左成分は −g₁₀h₀₀+g₀₀h₁₀、上左は g₁₁h₀₀−g₀₁h₁₀。mod N で g₁₀=0、g₀₀g₁₁=1 だから Cnd の h₁₀=0,h₀₀=g₀₀ と Γ₁(N) の条件が同値（下右=1 は det=1 から従う）。mod ℓ の第三条件は下左=0 の符号反転。det=1 の H は SL₂(Z/M) の元なので還元全射で h を lift し、Cnd により g⁻¹h∈Γ。従って H↔ρ(g)ρ(γ), γ∈Γ/Γ(M) が全単射。重み det⁻¹=1 と λ(h) の合同を使い、Xi の P=(det=1) の和を trM(clsK(slashD_N a)) に同定する。ここでも CgF の合同であって代表元の厳密等式ではない。
+
+#### 3. sTrM の非分岐単元・円分固定群との可換性
+
+[MemGamIff.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/MemGamIff.lean) の sTrM。trM は g を先に作用させ、第一行 λ(g) を重みにした trH と一致する。a の InvH(Γ(M)) は Γ(M) の正規性を使って slash_g(a) に移る。第1節と同じ trc と LiftsWith から InvM を得る。
+
+σ∈fixMu(M) に対し、a が固定される modular level M₁ を選び、原始 M₁M 乗根 ζ と σζ=ζ^i, σ⁻¹ζ=ζ^j を取る。ij≡1 mod M₁M、σ は ζ^{M₁} を固定するので i≡1 mod M、従って j≡1 mod M。h=[[a₀,b₀],[c₀,d₀]] の係数を [[a₀,jb₀],[ic₀,d₀]] に変えると det=a₀d₀−ijb₀c₀=1 mod M₁M。還元全射で γ を lift すれば γ≡h mod M なので δ=γh⁻¹∈Γ(M)。X.recip を適用して galσ slash_{δh}(a)=slash_h galσ(a)。InvH により slashδ(a)=a·k^{ℓ^n}（適切な slash 順序は X.sl_mul で照合）。従って二つの Kummer class は mod ℓ^n で一致する。
+
+ℓ^n|M かつ fixMu(M) なので ℓ-adic 円分指標 χ_ℓ(σ)≡1 mod ℓ^n。u=(u₀,u₁) を (u₀,χ_ℓu₁) に変えたとき一次形式の差は h₀₁(χ_ℓ−1)u₁∈ℓ^nℤ_ℓ。その w 乗の差も ℓ^n の倍数。Kummer class の合同と同時に評価すれば各 trace 項が一致し、有限和で galBσ trM(clsK(a))≡trM(clsK(galσ a))。TopRel が使用した InvM と gal 可換性の内部をここまで具体化した。関数体側の X.recip、SL₂(Z)→SL₂(Z/m) の全射および一様 lift の供給は原典を含め別途残る。
+
+#### 4. 通常版の n 方向と r 方向
+
+[ZetaClassCohomologyCompat.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/ZetaClassCohomologyCompat.lean)、[OneLeLevel.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/OneLeLevel.lean)。tame 因子なしの場合、L=r+n、M₀=Nℓ^L、M=N²ℓ^L、U_L=(N+x.val t_Lℓ^L,0), V_L=(t_Lℓ^L,N)。t_L=topT(l,L,N) について第24回の合同がそのまま使え、dn(U_{L+1})=U_L, dn(V_{L+1})=V_L。mod ℓ で det=N²≠0、2N≠0 から Bas,Ok。各整数成分 a の a/M₀ と toQ の差は整数。Hyp の gcd(c,6ℓN)=gcd(d,6ℓN)=1 は Lv を上層でも保証する。
+
+n→n+1 は brg の上層 A を精度 n に落とし、sXiMul で係数還元、SXiCoh law.red、sXiDist で行の幾何還元、SXiCoh law.dist、下層 brg F の逆比較を連結する。π₁=π₀∘red（いずれも mod ℓ^r）により同じ κ_r の CohB。tame 成分の ν² 補正は不要。r→r+1 は n を固定し、上層の brg を redLh で push して下層へ移す。redLh∘redMh_{r+1}=redMh_r∘red により二重 fiber 和を一つの det filter にまとめられる。具体的に各 z は t'=redMh_{r+1}(z) に一度だけ属し、redLh(t')=t の条件は redMh_r(red(z))=t と同値。その和を sXiDist と law.dist に適用し下層 brg の逆へ接続。κ_{r+1} の redLh 像は κ_r なので余境界の push も同じ作用を保つ。両命題とも n=0 は mod 1 で別処理。
+
+#### 5. tame r 方向の push と補正
+
+[KatoNormRelationTwistTower.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationTwistTower.lean#L175-L495) の down は n を固定して sXiDist、SXiCoh law.dist、SXiScal を合成する。第24回と同じ L=r+n の行比較を使うが、ここでは CRT で k≡1 mod N²ℓ^L, k≡ℓ mod p を選んでいる。従って mod M の単元 ν の rdH 像は (ℓ,1)、還元された行は ν 倍。ν は mod M₀ でも単元なので、2x,2y≠0 から 2νx,2νy≠0 が従い SXiCoh の Ok を確保する。ν^w,ν²≡1 mod ℓ^n、filter は π(zν⁻²)=t ⇔ πz=t(πν)²。n の係数還元 law.red はこの r 方向には現れない。
+
+π=rdT_{r+1}, f=redL_r, π'=rdH_r∘red とおくと (id×f)π=π'。u=ℓ^(-2(r+1+n))∈(Z/p)×、y=(a,b)。push_push は上層 y'=(a,b') に対する push(π)Y(s,(au,b')) の和を、π'(z)=(au,b) の一重和に変える。各 z が対応する y' は ((πz)₁u⁻¹,(πz)₂) のただ一つであるため重複も脱落もない。円分指標も π' を通して kT_r へ還元する。TopRel/Bridge の上層 CohB、down、下層 CohB の逆を合成し、ν の正二乗を u に掛けると (u,1)rdH_r(ν)²=(ℓ^(-2(r+n)),1)。よって kato_normRelation_twistTower の push_{id×redL} YT_{r+1}≡YT_r を同じ κ=kT_r の余境界合同として得る。これで通常・tame の各 n/r 方向が区別して接続された。
+
+#### 6. TopCoc の有限レベル連続性と余境界
+
+[TopCocG.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/TopCocG.lean) の sTopCocG。TopRel による z(σ)≡Xi(u(σ);det=1)+σβ−β と β∈InvM を用いる。σ∈fixMu(M) なら cycM(σ)=1 なので sXiTw の determinant filter は変わらない。symbol law.coc を sXiMul で加法化すると X_{στ}≡X_σ+σX_τ。補正は (στ)β−β=(σβ−β)+σ(τβ−β) であり z も cocycle になる。InvM は sXiInv と sGalAct の保存から得る。
+
+局所定数性について β は精度 n で PolMod の同次多項式 t と合同。各係数 c_i に対応する単元 f_i について GalCont.fix_fin の有限集合 E_i を取り、円分指標 χ_ℓ≡1 mod ℓ^n を保証する有限集合 E_z と合わせ E=E_z∪⋃E_i とする。E を固定する s では Kummer class c_i の評価が変わらず、u₁→χ_ℓ(s)u₁ による各冪の差も ℓ^n の倍数なので galB_s(t)≡t。β≡t から galB_s(β)≡β。u の law.loc の有限集合 T と E の和集合で σ,τ が一致すれば τ⁻¹σ は E を固定し σβ≡τβ、X_σ≡X_τ は T の条件から従う。従って z(σ)≡z(τ)。有限集合は各 σ,τ の前に一度選ぶ。GalCont の関数体側供給、sGalAct、sXiTw 自体の上流定理の全内部はここでは再計算していない。
+
+**判定。** sXiInv/sXiAct/sXiOne/sTrM の有限和・作用・合同、通常版二塔、tame r 方向の push と TopCoc の内部を再計算し、各 n/r 方向と cocycle の有限レベル供給を具体化した。trc/LiftsWith、GalCont・sGalAct・sXiTw の上流供給、解析・関数体・局所体の原典、Eichler–Shimura の一様例外集合、局所特殊化および Pin7 の全体結合は未完。PLAN のみ更新、章・manifest は不変。同一担当者の再計算と別観点照合。
