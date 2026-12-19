@@ -1,0 +1,48 @@
+chapter: ATG22
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG21","ATG11","ATG17"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.tagged-permutation
+    name: "タグ付き置換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（タグ付き置換）"]
+    requires: []
+  - id: arithmetic-tensor.local-distance-discrepancy
+    name: "局所距離テストの不一致度"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局所距離テストの不一致度）"]
+    requires: ["arithmetic-tensor.modular-space"]
+  - id: arithmetic-tensor.bregman-divergence
+    name: "Bregmanダイバージェンス"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Bregmanダイバージェンス）"]
+    requires: []
+  - id: arithmetic-tensor.packet-verification
+    name: "短い履歴のパケット検証"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（短い履歴のパケット検証）"]
+    requires: ["arithmetic-tensor.tagged-permutation","arithmetic-tensor.bounded-task"]
+  - id: arithmetic-tensor.exact-permutation-reduction
+    name: "一段の圧縮と正確な置換への還元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（一段の圧縮と正確な置換への還元）"]
+    requires: ["arithmetic-tensor.packet-verification","arithmetic-tensor.task-compression","arithmetic-tensor.sort-lifting"]
+  - id: arithmetic-tensor.local-flattening
+    name: "局所平坦化による符号付き変位の読取り"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所平坦化による符号付き変位の読取り）"]
+    requires: ["arithmetic-tensor.local-distance-discrepancy","arithmetic-tensor.cube-test"]
+  - id: arithmetic-tensor.probe-activation
+    name: "プローブによる距離変化の強制"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（プローブによる距離変化の強制）"]
+    requires: ["arithmetic-tensor.local-flattening","arithmetic-tensor.bregman-divergence"]
