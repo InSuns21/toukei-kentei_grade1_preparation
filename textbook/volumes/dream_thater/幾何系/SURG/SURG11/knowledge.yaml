@@ -1,0 +1,26 @@
+chapter: SURG11
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG6, SURG10, CBO10]
+forward_references: []
+concepts:
+  - id: surg.structure-set
+    name: 構造集合
+    kind: definition
+    introduction: formal
+    requires: [surg.normal-invariant]
+  - id: surg.normal-invariant-zero-obstruction
+    name: 法不変量の零障害判定
+    kind: theorem
+    introduction: formal
+    requires: [surg.structure-set, surg.simply-connected-surgery-theorem]
+  - id: surg.smooth-surgery-sequence
+    name: 滑らかな手術完全列
+    kind: theorem
+    introduction: formal
+    requires: [surg.normal-invariant-zero-obstruction, cbo.s-cobordism-theorem]
+  - id: surg.base-fiber-cosets
+    name: 基点の逆像の剰余類表示
+    kind: proposition
+    introduction: formal
+    requires: [surg.smooth-surgery-sequence]

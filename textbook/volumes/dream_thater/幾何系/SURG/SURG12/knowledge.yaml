@@ -1,0 +1,31 @@
+chapter: SURG12
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG11, CBO12]
+forward_references: []
+concepts:
+  - id: surg.five-punctured-relative-homology
+    name: 5次元の穿孔部分の相対ホモロジー
+    kind: proposition
+    introduction: formal
+    requires: [cbo.two-puncture-fundamental-group, cbo.two-puncture-homology, cbo.relative-homology-criterion]
+  - id: surg.smale-five-topological-sphere
+    name: Smaleの5次元位相球面定理
+    kind: theorem
+    introduction: formal
+    requires: [cbo.smooth-homotopy-sphere]
+  - id: surg.theta-five
+    name: 5次元ホモトピー球面のコボルディズム類
+    kind: definition
+    introduction: formal
+    requires: [cbo.smooth-homotopy-sphere, cbo.h-cobordism]
+  - id: surg.kervaire-milnor-five
+    name: Kervaire–Milnorの5次元計算
+    kind: theorem
+    introduction: formal
+    requires: [surg.theta-five]
+  - id: surg.smooth-five-sphere-standard
+    name: 5次元滑らかなホモトピー球面の標準性
+    kind: theorem
+    introduction: formal
+    requires: [surg.kervaire-milnor-five, cbo.smale-h-cobordism]

@@ -1,0 +1,24 @@
+id: SURG12
+title: "n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート"
+volume: foundations
+status: supplementary
+prerequisites: [SURG11, CBO12]
+official_scope: []
+learning_objectives:
+  - 5次元の穿孔部分の相対群を計算できる
+  - Smaleの5次元の位相同相定理を適用できる
+  - Theta_5の計算を引用して滑らかな標準性を導ける
+  - 二つのコボルディズムの次元を区別できる
+definitions:
+  - { id: SURG12-DEF-01, name: 5次元ホモトピー球面のコボルディズム類 }
+theorems:
+  - { id: SURG12-PROP-01, name: 5次元の穿孔部分の相対ホモロジー }
+  - { id: SURG12-THM-02, name: Smaleの5次元位相球面定理 }
+  - { id: SURG12-THM-03, name: Kervaire–Milnorの5次元計算 }
+  - { id: SURG12-COR-04, name: 5次元滑らかなホモトピー球面の標準性 }
+canonical_examples: [二円板除去, 標準球面の積, 6次元h-cobordism]
+problem_patterns: [SURG12-A01, SURG12-A02, SURG12-A03, SURG12-A04, SURG12-B01, SURG12-B02, SURG12-B03, SURG12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
