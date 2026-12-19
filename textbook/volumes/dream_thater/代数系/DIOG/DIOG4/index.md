@@ -152,3 +152,120 @@ $$
 
 例えば $F=(T+1)^2=T^2+2T+1$ は $M(F)=1,C(F)=2$ であり、$1/2\le1\le\sqrt6$ です。係数の増大と根の大きさの増大は同じではありません。
 
+## 3. 共通根を一つの数で検出する
+
+二つの非零多項式が共通根を持つかどうかを、根そのものを計算せず係数から判定したいとします。次数 $n,m\ge1$ の多項式 $F,G$ について、次数 $m$ 未満の $U$ と次数 $n$ 未満の $V$ を選び、$UF+VG$ を作ります。この線形写像の行列は係数だけで決まります。
+
+<a id="def-diog4-resultant"></a>
+
+<!-- formal-statement-start -->
+> **定義（結果式）**
+>
+> $F,G\in\mathbb C[T]$ の次数をそれぞれ $n,m\ge1$ とする。線形写像
+
+$$
+(U,V)\longmapsto UF+VG
+$$
+
+> の定義域を次数 $m$ 未満および次数 $n$ 未満の多項式空間の直和、値域を次数 $n+m$ 未満の多項式空間とする（零多項式を含む）。各空間で高次から低次へ並べた単項式基底を用い、定義域は $U$ 側を先に置く。この正方行列の行列式を $\operatorname{Res}(F,G)$ とする。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-diog4-resultant -->
+**定義の確認**：$F=2T-1,G=T-3$ はともに次数1なので、$U,V$ は定数、$UF+VG=(2U+V)T-U-3V$ です。指定された基底順で係数行列は
+
+$$
+\begin{pmatrix}2&1\\-1&-3\end{pmatrix},
+\qquad \operatorname{Res}(F,G)=-6+1=-5.
+$$
+
+定義域と値域はともに次元2です。
+<!-- definition-example-end -->
+
+## 4. 結果式の根による計算
+
+<a id="thm-diog4-resultant-product"></a>
+
+<!-- formal-statement-start -->
+> **定理（結果式の根の積公式）**
+>
+> $F=a\prod_{i=1}^n(T-\alpha_i)$、$G=b\prod_{j=1}^m(T-\beta_j)$ を次数 $n,m\ge1$ の複素係数多項式とし、根は重複度込みで数える。このとき
+
+$$
+\operatorname{Res}(F,G)
+=a^m\prod_iG(\alpha_i)
+=a^mb^n\prod_{i,j}(\alpha_i-\beta_j).
+$$
+
+> 従って結果式が零であることと、両者が共通根を持つことは同値である。
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+値域を $F$ による商と余りで分解します。余りに $G$ を掛ける作用は、根が相異なるとき各根での評価値の座標で対角化できます。重根の場合は極限を取ります。
+
+<!-- proof-start -->
+### 証明
+
+まず $F$ の根は相異なるとします。[体上の多項式の除法](../../RNG/RNG4/index.md#thm-rng4-division-algorithm) により値域の元は一意に $FQ+R$（$\deg Q<m,\deg R<n$）と書けます。写像 $(Q,R)\mapsto FQ+R$ の行列は高次からの基底順で、左上の $m\times m$ ブロックは対角が $a$ の三角行列、右上は零、右下は単位行列です。従って行列式は $a^m$ です。
+
+$VG=FQ_V+R_V$ と割り算します。$(U,V)\mapsto UF+VG$ は商・余り座標では $(U+Q_V,R_V)$ となり、その行列は左上が単位行列、左下が零、右下が $V\mapsto R_V$ の行列です。
+
+次数 $n$ 未満の多項式を $(V(\alpha_1),\ldots,V(\alpha_n))$ に写すと線形同型になります。核の元は相異なる $n$ 個の根を持つ次数 $n$ 未満の多項式なので零であり、双方の次元が $n$ だからです。
+
+$R_V(\alpha_i)=V(\alpha_i)G(\alpha_i)$ なので、この座標で右下の作用は対角成分 $G(\alpha_i)$ を持ちます。基底変換は行列式を変えないため、[結果式の定義](#def-diog4-resultant) より
+
+$$
+\operatorname{Res}(F,G)=a^m\prod_iG(\alpha_i).
+$$
+
+重根があるときは、根のリストを相異なる複素数のリストへ近づけた列を取り、先頭係数 $a$ を固定して対応する多項式を作ります。根から係数への写像も、係数行列の行列式も多項式で連続です。従って相異なる根の場合の等式の両辺の極限を取れば重根の場合も成立します。
+
+最後に $G(\alpha_i)=b\prod_j(\alpha_i-\beta_j)$ を代入します。$a,b$ は非零なので積が零となる条件はある $\alpha_i=\beta_j$ が成立することです。
+<!-- proof-end -->
+
+## 5. 整数性から下界を得る
+
+整数係数の場合は [結果式](#def-diog4-resultant) の行列が整数行列なので、行列式も整数です。共通根を持たなければ絶対値1以上となり、一方で根の大きさから上界も得られます。
+
+<a id="thm-diog4-resultant-bound"></a>
+
+<!-- formal-statement-start -->
+> **定理（整数係数多項式の結果式評価）**
+>
+> 次数 $n,m\ge1$ の整数係数多項式 $F,G$ が共通複素根を持たないとする。このとき
+
+$$
+1\le|\operatorname{Res}(F,G)|
+\le 2^{nm}M(F)^mM(G)^n.
+$$
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+非零整数であることから下界を得ます。上界は根の差をそれぞれの根の大きさから抑え、全ての組について掛けます。
+
+<!-- proof-start -->
+### 証明
+
+[結果式の根の積公式](#thm-diog4-resultant-product) により行列式は非零なので下界1を得ます。
+
+各 $i,j$ に対して $A_i=\max(1,|\alpha_i|)$、$B_j=\max(1,|\beta_j|)$ とすると $A_i,B_j\ge1$ なので
+
+$$
+|\alpha_i-\beta_j|\le A_i+B_j\le2A_iB_j.
+$$
+
+これを [根の積公式](#thm-diog4-resultant-product) に代入します。$A_i$ は $j$ を動かすと $m$ 回、$B_j$ は $i$ を動かすと $n$ 回現れます。従って
+
+$$
+|\operatorname{Res}(F,G)|
+\le2^{nm}|a|^m|b|^n
+\prod_iA_i^m\prod_jB_j^n
+=2^{nm}M(F)^mM(G)^n.
+$$
+
+共通根があれば結果式は零となり、上界は維持されますが下界1は失われます。
+<!-- proof-end -->
+
+[係数最大値との比較](#thm-diog4-coefficient-bounds) を代入すれば上界は係数だけで計算できます。$F,G$ がともに原始整数係数なら係数最大値は係数高さそのものです。一般の整数係数では共通因子も含めなければなりません。
+
