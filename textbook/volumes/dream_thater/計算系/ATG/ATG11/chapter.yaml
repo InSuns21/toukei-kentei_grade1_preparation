@@ -9,6 +9,7 @@ learning_objectives:
   - "有限テストから比較を構成し新地点を消す二誤差評価を再現する"
   - "中点・完備化・超極限でmodular単調性を保存する理由を説明する"
   - "立方体の有限距離テストから平坦空間の存在を導く"
+  - "全次元の存在を仮定して合同不変なmodular価格を選ぶ手順を説明する"
 definitions:
   - { id: ATG11-DEF-01, name: "modularスペクトル空間と平坦空間" }
 theorems:
@@ -16,9 +17,10 @@ theorems:
   - { id: ATG11-THM-01, name: "modular価格保存測地拡張" }
   - { id: ATG11-LEM-02, name: "立方体頂点から内部への延長" }
   - { id: ATG11-THM-02, name: "modular平坦空間の有限距離テスト" }
+  - { id: ATG11-COR-01, name: "条件付き合同不変modular価格" }
 canonical_examples: ["二点の階数価格","小さい添字束の伝送","単位立方体の距離表"]
-problem_patterns: ["ATG11-A01","ATG11-A02","ATG11-A03","ATG11-A04","ATG11-B01","ATG11-B02","ATG11-B03","ATG11-C01"]
+problem_patterns: ["ATG11-A01","ATG11-A02","ATG11-A03","ATG11-A04","ATG11-B01","ATG11-B02","ATG11-B03","ATG11-B04","ATG11-C01"]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
 estimated_hours: { reading: 4, exercises: 3, review: 1 }

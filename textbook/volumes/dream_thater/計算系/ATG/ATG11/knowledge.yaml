@@ -27,10 +27,16 @@ concepts:
     kind: lemma
     introduction: formal
     introduction_aliases: ["補題（立方体頂点から内部への延長）"]
-    requires: ["matrix-exponent.curvature"]
+    requires: ["metric-geometry.flat-quadrilateral-equality","matrix-exponent.curvature"]
   - id: arithmetic-tensor.cube-test
     name: "modular平坦空間の有限距離テスト"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（modular平坦空間の有限距離テスト）"]
     requires: ["arithmetic-tensor.geodesic","arithmetic-tensor.cube","matrix-exponent.ultralimit"]
+  - id: arithmetic-tensor.invariant-modular-price
+    name: "条件付き合同不変modular価格"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（条件付き合同不変modular価格）"]
+    requires: ["arithmetic-tensor.modular-space","arithmetic-tensor.geodesic","matrix-exponent.homogenize","matrix-exponent.congruence"]
