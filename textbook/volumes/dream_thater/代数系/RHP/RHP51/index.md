@@ -298,7 +298,7 @@ $$
 
 ### 係数体を取り替えても局所条件が保存される理由
 
-同じnewformのFourier係数を $a_j$ とします。原典の数体を $F=\mathbb Q(a_j:j\ge1)$ とし、選んだ $\ell$ 進埋め込みを $\iota^{-1}$ とします。[係数体の定義](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/QuotRepMk.lean) は
+同じ古典的newformのFourier係数を $a_j$ とします。原典の数体を $F=\mathbb Q(a_j:j\ge1)$ とします。複素数体と $\overline{\mathbb Q}_\ell$ の間の体同型 $\iota^{-1}$ を $F$ に制限した埋め込みを使います。[係数体の定義](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/QuotRepMk.lean) は
 
 $$
 E=\mathbb Q_\ell(\iota^{-1}(a_j):j\ge1)
@@ -308,11 +308,19 @@ $$
 
 逆にこの閉包には $\mathbb Q$ の閉包である $\mathbb Q_\ell$ と各係数の像が含まれます。従って閉包は $E$ そのものです。これは、$\iota^{-1}$ が定める有限素点での完備化との一致です。別のnewformを使った場合まで係数体が一致するわけではありません。
 
-局所条件の係数拡大について、有限拡大 $E'/E$ 上で見つけた余境界の証人を $E$ へ戻す操作を考えます。表現行列は $E$ に属すると仮定します。$E'$ の $E$ 基底を $1,b_2,\ldots,b_d$ と選び、第一成分を取る $E$ 線形写像を $r:E'\to E$ とします。
+局所条件の係数拡大について、有限拡大 $E'/E$ 上で見つけた余境界の証人を $E$ へ戻す操作を考えます。表現行列は $E$ に属すると仮定します。
+
+$E'$ の $E$ 基底を $1,b_2,\ldots,b_d$ と選び、第一成分を取る $E$ 線形写像を $r:E'\to E$ とします。
 
 結晶周期環を係数に加えた空間でこの写像を各座標に作用させます。周期環の因子には恒等写像を作用させます。Galois作用を $g\cdot$ と書くと、表現行列の成分が $E$ に属するため、この写像は作用と可換です。
 
-例えば $E'=E(\alpha)$ が二次拡大であれば $r(u+v\alpha)=u$ です。表現が $E$ 上の行列 $M$ で作用する場合、$r(M(u+v\alpha))=Mu$ となります。したがって、拡大係数の証人 $x'$ に対して
+例えば $E'=E(\alpha)$ が二次拡大であれば $r(u+v\alpha)=u$ です。$u,v$ が $E$ 係数の列ベクトルで、表現が $E$ 上の行列 $M$ で作用する場合は
+
+$$
+r(M(u+v\alpha))=Mu
+$$
+
+です。ここで $r$ は各座標に適用します。元の表現の連続な余サイクルを $c$ とします。したがって、拡大係数の証人 $x'$ に対して
 
 $$
 c(g)\otimes1=g\cdot x'-x'
@@ -336,7 +344,9 @@ $$
 
 ### 有理係数の消滅までの極限
 
-有限係数体上のGalois安定格子 $T$ を固定します。連続な余サイクル $c$ の離散係数への像が零であっても、ただちに $c$ が有理係数の余境界だとはいえません。
+有限係数体上のGalois安定格子 $T$ を固定します。Katoの有限性定理が適用でき、有理局所条件を満たす類が有限な離散Selmer群へ写るとします。上で確認した可除性により、その像は零です。
+
+連続な余サイクル $c$ の離散係数への像が零であっても、ただちに $c$ が有理係数の余境界だとはいえません。
 
 各整数 $n\ge1$ について $\ell^{-n}c$ も有理局所条件を満たすので、その離散係数の類も零になります。従って離散余境界の証人を持ち上げた $v_n$ が存在して、
 
@@ -350,7 +360,7 @@ $$
 c(g)-(gw_n-w_n)\in\ell^nT.
 $$
 
-格子は有限生成なのである定数 $C$ で有界です。従ってこの誤差の上限は $C\ell^{-n}$ で、$g$ に関して一様に零へ収束します。
+格子は有限生成なのである定数 $C$ で有界です。従って誤差の上限は $C\ell^{-n}$ 以下であり、$g$ に関して一様に零へ収束します。
 
 連続写像の空間で $w\mapsto(g\mapsto gw-w)$ の像を考えます。これは有限次元空間からの線形写像の像であり、有限係数体上の有限次元部分空間なので上限ノルムに関して閉じています。従って一様極限 $c$ も余境界です。
 
