@@ -6,7 +6,7 @@
 
 実際には、二つの異なる球面の交叉の情報とは別に、一つの球面の自己交叉と法標構に関する情報が必要です。二次精密化（quadratic refinement）はこの追加情報を代数的に記録します。まず整数上で偶数中間次元と奇数中間次元を分け、その後、奇数中間次元の二次情報を有限体上で計算します。
 
-$K$ は有限階数の自由アーベル群、$\varepsilon=(-1)^k$ とします。$\lambda:K\times K\to\mathbb Z$ は $\lambda(y,x)=\varepsilon\lambda(x,y)$ を満たす双線形形式です。整数群を
+$K$ は有限階数の自由アーベル群、$\varepsilon=(-1)^k\in\{1,-1\}$ とします。$\lambda:K\times K\to\mathbb Z$ は $\lambda(y,x)=\varepsilon\lambda(x,y)$ を満たす双線形形式です。整数群を
 
 $$
 Q_\varepsilon=\mathbb Z/(1-\varepsilon)\mathbb Z
@@ -18,7 +18,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定義（整数格子の二次精密化）**
-> 自由アーベル群 $K$ の整数値 $\varepsilon$ 対称双線形形式 $\lambda$ に対し、写像 $\mu:K\to Q_\varepsilon$ が二次精密化であるとは、全ての $x,y\in K$ と $a\in\mathbb Z$ について
+> $\varepsilon\in\{1,-1\}$、$Q_\varepsilon=\mathbb Z/(1-\varepsilon)\mathbb Z$ とする。自由アーベル群 $K$ の整数値 $\varepsilon$ 対称双線形形式 $\lambda$ に対し、写像 $\mu:K\to Q_\varepsilon$ が二次精密化であるとは、全ての $x,y\in K$ と $a\in\mathbb Z$ について
 >
 $$
 \begin{aligned}
@@ -27,10 +27,10 @@ $$
 \lambda(x,x)&=(1+\varepsilon)\mu(x)
 \end{aligned}
 $$
-> が成立することをいう。第三式は上で定めた $Q_\varepsilon\to\mathbb Z$ によって解釈する。さらに $\lambda$ が単模なら、この組を非退化な $\varepsilon$ 二次形式という。
+> が成立することをいう。第三式は $[t]\mapsto(1+\varepsilon)t$ という $Q_\varepsilon\to\mathbb Z$ の写像によって解釈する。さらに $\lambda$ が単模なら、この組を非退化な $\varepsilon$ 二次形式という。
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-surg8-quadratic -->
-**定義の確認**：$K=\mathbb Z^2$、$\lambda((a,b),(c,d))=ad+bc$、$\mu(a,b)=ab$ とします。これは [双曲対の直交分解](../SURG4/index.md#prop-surg4-hyperbolic-splitting) の対称な平面です。和の値は $(a+c)(b+d)=ab+cd+ad+bc$、整数 $t$ 倍で $\mu(ta,tb)=t^2ab$、対角値は $2ab=2\mu(a,b)$ なので全条件が成立します。基底での交叉行列は $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ で行列式は $-1$、従って単模です。
+**定義の確認**：$K=\mathbb Z^2$、$\lambda((a,b),(c,d))=ad+bc$、$\mu(a,b)=ab$ とします。これは [双曲対の直交分解](../SURG4/index.md#prop-surg4-hyperbolic-splitting) の対称な平面です。和の値は $(a+c)(b+d)=ab+cd+ad+bc$、整数 $t$ 倍で $\mu(ta,tb)=t^2ab$、対角値は $2ab=2\mu(a,b)$ なので全条件が成立します。基底 $e=(1,0),f=(0,1)$ を両方の入力に順に代入すると $\lambda(e,e)=\lambda(f,f)=0$、$\lambda(e,f)=\lambda(f,e)=1$ なので交叉行列は $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ です。行列式は $-1$ で整数逆行列を持ち、整数双対への写像が同型なので単模です。
 <!-- definition-example-end -->
 
 幾何との接続には、Ranicki, *Algebraic and Geometric Surgery* (2002), §11.2, Definition 11.37, Proposition 11.38 の核形式の構成を用います。閉向き付き単連結な $2k$ 次元多様体間の $k$ 連結な次数1法写像（$k\ge3$）では、中間核に交叉形式と法データ付きの自己交叉情報から上の二次精密化が得られます。自己交叉情報は法データと円板による零ホモトピーを含む幾何的構成であり、任意の格子上の精密化を勝手に選ぶことではありません。ここではこの幾何的構成を文献から入力し、その代数的性質・計算を証明します。中間次元の埋め込みへの変更と手術の実現は後続講で別に扱います。
@@ -127,7 +127,7 @@ $$
 | $(0,1)$ | 0 | 1 |
 | $(1,1)$ | 1 | 1 |
 
-両者の双線形化は同じ $B((a,b),(c,d))=ad+bc$ です。しかし $q_0$ では非零の零値ベクトルが二つ、$q_1$ では一つもありません。これが次の不変量の最小例です。
+両者の双線形化は [座標表示](#thm-surg8-odd) の計算の通り $B((a,b),(c,d))=ad+bc$ です。しかし $q_0$ では非零の零値ベクトルが二つ、$q_1$ では一つもありません。これが次の不変量の最小例です。
 
 ## 4. Arf不変量を座標によらず計算する
 
@@ -160,7 +160,7 @@ $$
 
 <!-- formal-statement-start -->
 > **定理（Arf不変量の基底独立性）**
-> $q$ を $2m$ 次元 $\mathbb F_2$ ベクトル空間上の非退化交代形式の精密化とする。任意のシンプレクティック基底 $\mathcal B$ について
+> $q$ を $2m$ 次元 $\mathbb F_2$ ベクトル空間 $V$ 上の非退化交代形式の精密化とし、$S(q)=\sum_{v\in V}(-1)^{q(v)}$ とする。任意のシンプレクティック基底 $\mathcal B$ について
 >
 $$
 S(q)=2^m(-1)^{A_{\mathcal B}(q)}
@@ -300,7 +300,7 @@ $x=(a,b),y=(c,d)$ とすると差は $2ac+3ad+3bc+4bd$ です。各基底の組�
 
 - Level: B
 
-非退化交代形式 $B$ の同じ空間上の二つの精密化 $q,q'$ に対して $q'-q$ が線形汎関数であることと、任意の線形汎関数を加えても精密化であることを示してください。
+有限次元 $\mathbb F_2$ ベクトル空間 $V$ 上の非退化交代形式 $B$ を取ります。二つの精密化 $q,q'$ に対して $q'-q$ が線形汎関数であることと、任意の線形汎関数を加えても精密化であることを示してください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -314,7 +314,7 @@ $\ell=q'-q$ とすると $\ell(x+y)=q'(x)+q'(y)+B(x,y)-q(x)-q(y)-B(x,y)=\ell(x)+
 
 - Level: B
 
-$q(a,b)=a^2+ab$ を $\mathbb F_2^2$ 上で考える。$e=(1,0), f=(0,1)$ から $e'=e+f,f'=f$ に替え、Arf不変量を比較してください。
+$q(a,b)=a^2+ab$ を標準交代形式 $B((a,b),(c,d))=ad+bc$ を持つ $\mathbb F_2^2$ 上で考える。$e=(1,0), f=(0,1)$ から $e'=e+f,f'=f$ に替え、Arf不変量を比較してください。
 
 <!-- solution-start -->
 **詳細解答**

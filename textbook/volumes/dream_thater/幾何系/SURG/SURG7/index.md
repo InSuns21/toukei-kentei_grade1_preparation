@@ -19,7 +19,7 @@ $$
 > を次数 $i$ の手術核という。
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-surg7-kernel -->
-**定義の確認**：上の積の例では、積の球面は安定接束が自明なので安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。球面の積のホモロジーより $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
+**定義の確認**：上の積の例では、球面の接束は外向き法方向を一つ加えると自明になります。積の接束は両因子の接束の引戻しの直和なので、$T(S^2\times S^4)\oplus\varepsilon^2\cong\varepsilon^8$。従って安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。整数係数のKünneth公式では球面のホモロジーは自由なので Tor 項は零、次数2のテンソル積は $H_2(S^2)\otimes H_0(S^4)\cong\mathbb Z$ だけです。従って $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
 <!-- definition-example-end -->
 
 ## 2. 次数1が与える整数係数の分裂
@@ -62,9 +62,9 @@ $$
 
 ## 3. 相対ホモトピー群による核の検出
 
-[写像柱](../../HTOP/HTOP5/index.md#def-htop5-mapping-cylinder) $C_f$ は $M\times[0,1]$ と $X$ を、$(x,1)$ と $f(x)$ を同一視して貼り合わせた空間です。$M$ は時刻0に入ります。[写像柱の縮約](../../HTOP/HTOP5/index.md#prop-htop5-cylinder-retraction) により $C_f$ は $X$ へ縮約され、$M$ の包含は $f$ に対応します。$f$ が $p$ 連結とは、対 $(C_f,M)$ の $\pi_i$ が $1\le i\le p$ で自明になることとします。対の長完全列により、これは $i<p$ の $\pi_i$ の同型と $i=p$ の全射を意味します。
+[写像柱](../../HTOP/HTOP5/index.md#def-htop5-mapping-cylinder) $C_f$ は $M\times[0,1]$ と $X$ を、$(x,1)$ と $f(x)$ を同一視して貼り合わせた空間です。$M$ は時刻0に入ります。[写像柱の縮約](../../HTOP/HTOP5/index.md#prop-htop5-cylinder-retraction) により $C_f$ は $X$ へ縮約され、$M$ の包含は $f$ に対応します。$f$ が $p$ 連結とは、対 $(C_f,M)$ の $\pi_i$ が $1\le i\le p$ で自明になることとします。[対のホモトピー長完全列](../../HTOP/HTOP1/index.md#thm-htop1-exact) により、これは $i<p$ の $\pi_i$ の同型と $i=p$ の全射を意味します。
 
-滑らかな閉多様体は有限CW型を持ちます（滑らかな三角形分割定理）。写像を胞体近似し [写像柱のCW対](../../HTOP/HTOP5/index.md#lem-htop5-cylinder-cw) として扱えます。従って相対Hurewicz定理の適用条件を満たせます。
+滑らかな閉多様体は有限CW型を持ちます（滑らかな三角形分割定理）。写像を [胞体近似定理](../../HTOP/HTOP4/index.md#thm-htop4-cellular-approximation) により胞体写像に変形し [写像柱のCW対](../../HTOP/HTOP5/index.md#lem-htop5-cylinder-cw) として扱えます。従って相対Hurewicz定理の適用条件を満たせます。
 
 [相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) の部分列は
 
@@ -109,11 +109,11 @@ $$
 \pi_i(SO(j+1))\to\pi_i(S^j)
 $$
 
-を $j\ge q$、$i=p-1,p$ に適用します。$i+1\le p+1<q$ なので両端は零です（球面の低次ホモトピー群の消滅）。中央は同型であり、何度階数を上げてもこの二つの次数では情報が失われません。[球面上の法束の貼付判定](../SURG3/index.md#prop-surg3-clutching) の貼付写像は安定化すると零なので、元の $\pi_{p-1}(SO(q))$ でも零です。従って法束は自明です。
+を $j\ge q$、$i=p-1,p$ に適用します。$i+1\le p+1<q$ なので両端は零です（[相対胞体の次元と相対群の消滅](../../HTOP/HTOP4/index.md#thm-htop4-relative-vanishing) を一点に $j$ 次胞体を付ける球面に適用）。中央は同型であり、何度階数を上げてもこの二つの次数では情報が失われません。[球面上の法束の貼付判定](../SURG3/index.md#prop-surg3-clutching) の貼付写像は安定化すると零なので、元の $\pi_{p-1}(SO(q))$ でも零です。従って法束は自明です。
 
-**3. 法同型の延長。** 任意の標構で [埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) により手術跡 $W$ を作れます。近傍で基底写像を芯へ縮約してから、ハンドル $D^{p+1}\times D^q$ 上で $(z,v)\mapsto h(z)$ と置きます。付着面では両者が $f(e(u))$ に一致します。時間座標は入口0・出口1とし、両端のカラーで積となるように延長します。
+**3. 法同型の延長。** 任意の標構で [埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) により手術跡 $W$ を作れます。近傍の小さい部分で基底写像を芯へ縮約します。この変形は元の法写像と法コボルディックです。実際、変形を $f_t$ とすれば積 $M\times I$ 上の引戻し束は時刻0の束の引戻しに同型です。束の計量接続に沿う時間方向の平行移動を用いて $b$ を時刻1まで延長できます。縮約後に小さい方の近傍を手術データに取り直し、ハンドル $D^{p+1}\times D^q$ 上で $(z,v)\mapsto h(z)$ と置きます。付着面では両者が $f(e(u))$ に一致します。時間座標は入口0・出口1とし、両端のカラーで積となるように延長します。
 
-ここで法束の延長は別に確認します。ハンドルと標的円板上では束は自明です。付着面 $S^p\times D^q$ は芯球面へ縮約されるため、境界の二つの安定標構の差は $S^p\to SO(N)$（$N$ は十分大きい階数）で表されます。差が零ホモトピックなら円板に延長できるので、ハンドル全体へ延長できます。法束標構を $g:S^p\to SO(q)$ で変更すると、接方向は固定され、法方向だけが回転するため、この差の安定類に $g$ の安定化（向きの取り方によってはその逆元）が加わります。先ほどの $i=p$ の同型を用いて差を打ち消す $g$ を選びます。これが法データに適合する標構です。このハンドル上の法同型の貼付は Ranicki, *Algebraic and Geometric Surgery* (2002), §10.1, §10.4 Proposition 10.25 の低次手術の構成です。ここでは安定範囲で障害が消える機構を使っています。
+ここで法束の延長は別に確認します。ハンドルと標的円板上では束は自明です。付着面 $S^p\times D^q$ は芯球面へ縮約されるため、境界の二つの安定標構の差は $S^p\to SO(R)$（$R$ は十分大きい階数）で表されます。差が零ホモトピックなら円板に延長できるので、ハンドル全体へ延長できます。法束標構を $g:S^p\to SO(q)$ で変更すると、接方向は固定され、法方向だけが回転するため、この差の安定類に $g$ の安定化（向きの取り方によってはその逆元）が加わります。先ほどの $i=p$ の同型を用いて差を打ち消す $g$ を選びます。これが法データに適合する標構です。このハンドル上の法同型の貼付は Ranicki, *Algebraic and Geometric Surgery* (2002), §10.1, §10.4 Proposition 10.25 の低次手術の構成です。ここでは安定範囲で障害が消える機構を使っています。
 
 従って $F:W\to X\times I$ と $\operatorname{pr}_X^*\xi$ への安定法同型が得られます。時間方向を先に取ると $\partial[W,\partial W]=-[M]+[N]$。境界の自然性により $F_*[W,\partial W]$ の入口成分は $-[X]$ です。標的の相対基本類の整数倍を $d$ 倍とすると入口成分は $-d[X]$ なので $d=1$。出口成分から $f'_*[N]=[X]$ も従います。[法不変量](../SURG6/index.md#def-surg6-invariant) の条件が成立します。
 
@@ -147,16 +147,16 @@ $p=2,3,\ldots,k-1$ と反復すると $k$ 連結になります。
 <!-- proof-start -->
 ### 証明
 
-相対Hurewicz定理を $n$ の代わりに $k+1$ へ適用すると $H_j(C_f,M)=0$ が $j\le k$ で成立します。第3節から $K_i=0$ が $i<k$ で得られ、整数分裂によって $f_*$ はその次数で同型です。
+[単連結な部分空間に対する相対Hurewicz定理](../../HTOP/HTOP6/index.md#thm-htop6-relative-hurewicz) を $k+1$ 次に適用すると $H_j(C_f,M)=0$ が $j\le k$ で成立します。第3節から $K_i=0$ が $i<k$ で得られ、整数分裂によって $f_*$ はその次数で同型です。
 
-$i>k$ と置き $j=2k-i<k$ とします。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の自然な短完全列
+$k<i\le2k$ と置き $j=2k-i<k$ とします。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) の自然な短完全列
 
 $$
 0\to\operatorname{Ext}^1(H_{j-1}(Y),\mathbb Z)
 \to H^j(Y)\to\operatorname{Hom}(H_j(Y),\mathbb Z)\to0
 $$
 
-で $Y=M,X$ を比較します。$j=0$ では負次数を零とします。両端の写像は低次ホモロジーの同型により同型であるため、完全性から中央 $f^*$ も同型です（核・像を順に追う短完全列の比較）。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で $s_i=D_M f^*D_X^{-1}$ は同型となり、$f_*s_i=1$ から $K_i=0$ です。
+で $Y=M,X$ を比較します。$j=0$ では負次数を零とします。両端の写像は低次ホモロジーの同型により同型であるため、中央 $f^*$ が単射であることは、零に写る元の Hom 成分が零であり、残った Ext 成分も単射性で零になることから従います。全射性は、目的の元の Hom 成分を標的側から持ち上げて差を取り、その差を Ext 成分としてさらに持ち上げることで従います。従って中央 $f^*$ も同型です。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) で $s_i=D_M f^*D_X^{-1}$ は同型となり、$f_*s_i=1$ から $K_i=0$ です。
 
 $i=k$ では普遍係数定理により $H_k(Y)\cong H^k(Y)$ のねじれ部分は $\operatorname{Ext}^1(H_{k-1}(Y),\mathbb Z)$ に一致します。右端の Hom は自由群であり、左端の Ext は有限群だからです。$H_{k-1}(M)\cong H_{k-1}(X)$ なのでねじれ部分の位数は等しいです。整数分裂で $\operatorname{Tor}H_k(M)\cong\operatorname{Tor}H_k(X)\oplus\operatorname{Tor}K_k$ ですから $\operatorname{Tor}K_k=0$。有限生成であるため $K_k$ は自由群です。
 
@@ -168,7 +168,7 @@ $$
 \det\lambda_M=\det\lambda_X\cdot\det(\lambda_M|_{K_k}).
 $$
 
-従って最後の行列式も $\pm1$ で、$K_k$ の形式は単模です。交換符号は制限しても $(-1)^k$ のままです。
+従って最後の行列式も $\pm1$ で、$K_k$ の形式は単模です。交換符号は制限しても $(-1)^k$ のままです。$i>2k$ では両多様体の次元からホモロジー群が零です。
 <!-- proof-end -->
 
 $K_k=0$ なら全次数でホモロジー同型になり、[単連結CW複体のホモロジー同値判定](../../HTOP/HTOP6/index.md#cor-htop6-homological-whitehead) によって $f$ はホモトピー同値になります。
@@ -245,7 +245,7 @@ $SO(j)\to SO(j+1)\to S^j$ の長完全列で $j\ge5$ とすると、$\pi_i(S^j)=
 
 - Level: B
 
-$M,X$ を単連結、$f$ を次数1とし、写像柱の対が2連結であるとします。$H_2(M)=\mathbb Z^2\oplus\mathbb Z/3$、$H_2(X)=\mathbb Z$、$f_*(a,b,c)=a$ のとき $\pi_3(C_f,M)$ と消すべき $\pi_2$ の核を求めてください。
+$M,X$ を閉連結向き付き単連結な同次元滑らかな多様体、$f$ を次数1写像とし、写像柱の対が2連結であるとします。$H_2(M)=\mathbb Z^2\oplus\mathbb Z/3$、$H_2(X)=\mathbb Z$、$f_*(a,b,c)=a$ のとき $\pi_3(C_f,M)$ と消すべき $\pi_2$ の核を求めてください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -259,7 +259,7 @@ $M,X$ を単連結、$f$ を次数1とし、写像柱の対が2連結である�
 
 - Level: B
 
-$e:S^p\hookrightarrow M$ の標構付き近傍で $f\circ e$ が零ホモトピックとします。近傍で $f$ を芯に依存する写像へ変形し、ハンドル上の写像を貼る手順を示してください。写像の延長だけで法コボルディズムになりますか。
+閉滑らかな $n$ 次元多様体 $M$ と滑らかな写像 $f:M\to X$ を取り、$e:S^p\hookrightarrow M$ が標構付き近傍を持ち、$f\circ e$ が零ホモトピックとします。$q=n-p$ とします。近傍で $f$ を芯に依存する写像へ変形し、ハンドル上の写像を貼る手順を示してください。写像の延長だけで法コボルディズムになりますか。
 
 <!-- solution-start -->
 **詳細解答**
@@ -273,7 +273,7 @@ $e:S^p\hookrightarrow M$ の標構付き近傍で $f\circ e$ が零ホモトピ�
 
 - Level: B
 
-$n=8$ の4連結な次数1写像で $H_3(M)\cong H_3(X)\cong\mathbb Z/5$ とする。$H_4(X)\cong\mathbb Z^2\oplus\mathbb Z/5$、$H_4(M)\cong\mathbb Z^6\oplus\mathbb Z/5$ なら中間核の階数とねじれを求めてください。
+閉連結向き付き単連結な滑らかな8次元多様体 $M,X$ の4連結な次数1法写像で $H_3(M)\cong H_3(X)\cong\mathbb Z/5$ とする。$H_4(X)\cong\mathbb Z^2\oplus\mathbb Z/5$、$H_4(M)\cong\mathbb Z^6\oplus\mathbb Z/5$ なら中間核の階数とねじれを求めてください。
 
 <!-- solution-start -->
 **詳細解答**
