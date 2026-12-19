@@ -1,0 +1,36 @@
+chapter: QCR6
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR5, QINF11]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.reconciliation-transcript
+    name: "情報整合の公開記録"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（情報整合の公開記録）"]
+    requires: [quantum-cryptography.cq-state]
+  - id: quantum-cryptography.transcript-leakage
+    name: "有限公開記録の最小エントロピー損失"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有限公開記録の最小エントロピー損失）"]
+    requires: [quantum-cryptography.guess-min-equivalence, quantum-cryptography.reconciliation-transcript]
+  - id: quantum-cryptography.privacy-amplification
+    name: "秘密性増幅"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（秘密性増幅）"]
+    requires: [quantum-cryptography.cq-state, cryptography.two-universal, quantum.trace-distance]
+  - id: quantum-cryptography.quantum-leftover-hash
+    name: "量子情報付き leftover hash lemma"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（量子情報付き leftover hash lemma）"]
+    requires: [quantum-cryptography.conditional-min-entropy, quantum-cryptography.privacy-amplification]
+  - id: quantum-cryptography.approximate-key-bound
+    name: "近似状態からの有限鍵評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（近似状態からの有限鍵評価）"]
+    requires: [quantum-cryptography.quantum-leftover-hash, quantum.trace-distance-data-processing]
