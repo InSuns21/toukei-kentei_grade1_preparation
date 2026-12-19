@@ -2,7 +2,8 @@ chapter: DIOG13
 scope: dream-theater
 coverage: complete
 prerequisites: [DIOG12, DIOG6, AG3-11]
-forward_references: []
+forward_references:
+  - diophantine-geometry.abelian-mordell-weil
 concepts:
   - id: diophantine-geometry.curve-s-integral-points
     name: 曲線のS整数点と無限遠点
