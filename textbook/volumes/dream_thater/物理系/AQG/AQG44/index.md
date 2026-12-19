@@ -10,7 +10,7 @@
 
 例えば二次元の空間に $v_1=(1,0)^T$、$v_2=(0,1)^T$、$v_3=(1,1)^T$ を用意すると、三つの準備は互いに異なりますが、三つ目は最初の二つの和です。準備のラベルの数ではなく、内積で判定できる線形独立な状態の数を求めます。
 
-[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) では、準備の重なりを保つことが重要でした。ここでは重なりを各行・各列に準備の番号を割り当てた一つの行列にまとめます。複素内積空間では $\langle v,w\rangle$ は第1引数の係数を複素共役して外に出し、$\langle v,v\rangle=\|v\|^2$ は $v=0$ のときに限り零となります。$T$ を転置、$\dagger$ を共役転置の記号として使います（後の証明で線形写像自体を $T$ と名付けますが、上付き $T$ は転置です）。
+[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) では、準備の重なりを保つことが重要でした。ここでは重なりを各行・各列に準備の番号を割り当てた一つの行列にまとめます。複素内積空間では $\langle v,w\rangle$ は第1引数の係数を複素共役して外に出し、$\langle v,v\rangle=\|v\|^2$ は $v=0$ のときに限り零となります。上付き $T$ を転置、$\dagger$ を共役転置の記号として使います（後の証明で線形写像自体を $T$ と名付けますが、上付き $T$ は転置です）。
 
 <a id="def-aqg44-gram"></a>
 
@@ -92,7 +92,14 @@ $$
 =c^\dagger Gc'.
 $$
 
-従って内積は代表元に依存しません。半正定値の Hermitian 行列なら正規直交固有基底で $c^\dagger Gc=\sum_i\lambda_i|c_i|^2$（$\lambda_i\ge0$）です。これが零なら全ての $\lambda_i c_i=0$ となるため $Gc=0$ であり、商上の内積は正値です。商の次元は $m-\dim\ker G=\operatorname{rank}G$ です。
+従って内積は代表元に依存しません。半正定値性から $c^\dagger Gc=0$ なら $Gc=0$ であることも確かめます。任意の $z\in\mathbb C^m$ と実数 $t$ に対して
+
+$$
+0\le(c+tz)^\dagger G(c+tz)
+=2t\operatorname{Re}(z^\dagger Gc)+t^2z^\dagger Gz.
+$$
+
+$t$ を正負両側から零に近づけると $\operatorname{Re}(z^\dagger Gc)=0$ です。$z$ を $iz$ に替えれば虚部も零となります。従って任意の $z$ について $z^\dagger Gc=0$、特に $z=Gc$ で $Gc=0$ です。よって商上の内積は正値です。商の次元は $m-\dim\ker G=\operatorname{rank}G$ です。
 
 原論文(5.70)では同じ境界 $\Sigma$ を持つ内部の幾何から $v_i$ を準備し、片方を時間反転して貼った振幅を内積とします。有限次元性と正値性、貼り合わせが物理内積に一致することを使うと上の命題が適用できます。異なるハンドルの準備は振幅を変えても、既に全物理空間を張っている準備集合へ新しい独立方向を必ず増やすわけではありません。これは各トポロジーの振幅が同じという意味ではありません。
 
@@ -169,7 +176,7 @@ $$
 |Uu_i\rangle\otimes|\overline u_i\rangle.
 $$
 
-右を観測せず左だけの期待値を求める操作は右の正規直交基底について部分トレースを取ることです。純粋状態の密度行列は $\rho=|\Psi_A\rangle\langle\Psi_A|$（$|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表す作用素）なので
+右を観測せず左だけの期待値を求める操作は右の正規直交基底について[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)を取ることです。純粋状態の密度行列は $\rho=|\Psi_A\rangle\langle\Psi_A|$（$|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表す作用素）なので
 
 $$
 \rho=\frac1{d_A}\sum_{i,j}
@@ -184,7 +191,13 @@ $$
 =\frac{I_{d_A}}{d_A}.
 $$
 
-従って von Neumann エントロピー $-\operatorname{Tr}(\rho_L\log\rho_L)=\log d_A$ です。$d_A=2$ では二つの固有値が $1/2$ で、エントロピーは $\log2$ となります。
+[von Neumann エントロピー](../../../応用系/QINF/QINF17/index.md#def-qinf17-entropy) の定義を自然対数で表すと（単位は nat）、$\rho_L$ の $d_A$ 個の固有値はすべて $1/d_A$ なので
+
+$$
+-\operatorname{Tr}(\rho_L\log\rho_L)
+=-\sum_{i=1}^{d_A}\frac{1}{d_A}\log\frac{1}{d_A}
+=\log d_A.
+$$$d_A=2$ では二つの固有値が $1/2$ で、エントロピーは $\log2$ となります。
 
 この例は連結した内部の振幅を非連結の二境界の相関を持つ量子状態として表せることを示します。ER=EPR は、Einstein–Rosen 橋と量子もつれの関係に関する研究上の提案です。すべてのもつれ状態が滑らかな幾何を持つという一般定理ではありません。
 
@@ -329,7 +342,7 @@ $$
 - 問題: $d_A=4$ の規格化した固定面積状態の左密度行列とエントロピーを求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 右基底の内積が $\delta_{ij}$ なので部分トレースに残る係数は各 $1/4$。$\rho_L=I_4/4$ で $-\sum_{i=1}^4(1/4)\log(1/4)=\log4$ です。
+**詳細解答。** [部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace) で右基底の内積が $\delta_{ij}$ なので残る係数は各 $1/4$。$\rho_L=I_4/4$ で $-\sum_{i=1}^4(1/4)\log(1/4)=\log4$ です。
 <!-- solution-end -->
 
 
@@ -337,7 +350,7 @@ $$
 
 ### 演習 AQG44-B1：残差のノルム
 - Level: B
-- 問題: 正規直交系 $q_{ij}$ に対する重なり行列が $N=\operatorname{diag}(1,2)$、$\|v\|^2=7$ の場合、積状態展開からの残差のノルムを求めよ。
+- 問題: 正規直交系 $q_{ij}$（$1\le i,j\le2$）に対する重なり行列が $N=\operatorname{diag}(1,2)$、$\|v\|^2=7$ の場合、積状態展開からの残差のノルムを求めよ。
 
 <!-- solution-start -->
 **詳細解答。** $w=q_{11}+2q_{22}$ とすると $\|w\|^2=1+4=5$、$\langle w,v\rangle=5$。従って $\|v-w\|^2=7-10+5=2$ で残差は $\sqrt2$。 [貼り合わせ内積による積状態展開](#prop-aqg44-gluing-factorization) の全ノルム条件が不成立です。
