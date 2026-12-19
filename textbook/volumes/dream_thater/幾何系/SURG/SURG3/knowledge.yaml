@@ -1,7 +1,7 @@
 chapter: SURG3
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG2, MORS4, MORS14]
+prerequisites: [SURG2, MORS4, MORS14, LIE3]
 forward_references: []
 concepts:
   - id: surg.sphere-general-position
@@ -13,7 +13,7 @@ concepts:
     name: 球面上の法束の貼付判定
     kind: proposition
     introduction: formal
-    requires: [mors.normal-framing]
+    requires: [mors.normal-framing, lie.special-orthogonal-group]
   - id: surg.framed-sphere-criterion
     name: 埋め込み球面の手術可能性
     kind: theorem
