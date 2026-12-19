@@ -1,0 +1,21 @@
+id: PCP27
+title: "有限時間消滅：微分不等式の積分と位相条件"
+volume: foundations
+status: supplementary
+prerequisites: [PCP23, PCP25, PCP26]
+official_scope: []
+learning_objectives:
+  - 曲率下界から重み付き幅の積分評価を導く
+  - 手術を跨ぐ残存成分の履歴に沿って幅を評価する
+  - 消滅時刻の上界と位相的仮定を説明する
+definitions: []
+theorems:
+  - { id: PCP27-PROP-01, name: "重み付き幅の積分評価" }
+  - { id: PCP27-THM-02, name: "残存成分の履歴に沿う幅上界" }
+  - { id: PCP27-THM-03, name: "球面掃引幅による有限時間消滅" }
+canonical_examples: ["積分因子", "手術を跨ぐ幅", "平坦トーラス"]
+problem_patterns: [PCP27-A01, PCP27-A02, PCP27-A03, PCP27-A04, PCP27-B01, PCP27-B02, PCP27-B03, PCP27-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }

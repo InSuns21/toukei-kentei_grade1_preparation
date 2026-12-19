@@ -1,0 +1,21 @@
+chapter: PCP28
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP27, PCP23, PCP14, M3T7, M3T10, M3T12]
+forward_references: []
+concepts:
+  - id: perelman.neck-chain-topology
+    name: "首と端からなる閉成分の位相"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.epsilon-neck, perelman.epsilon-cap, m3t.multiple-sphere-reconstruction]
+  - id: perelman.reverse-surgery-topology
+    name: "手術直前の位相の復元"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.neck-chain-topology, m3t.spherical-space-form, m3t.multiple-sphere-reconstruction]
+  - id: perelman.extinction-factors
+    name: "有限消滅する手術フローの初期位相"
+    kind: corollary
+    introduction: formal
+    requires: [perelman.reverse-surgery-topology, perelman.finite-extinction, m3t.extinction-reconstruction]

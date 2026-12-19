@@ -1,0 +1,21 @@
+chapter: PCP27
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP23, PCP25, PCP26]
+forward_references: []
+concepts:
+  - id: perelman.weighted-width
+    name: "重み付き幅の積分評価"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.sphere-width-dini, perelman.volume-budget]
+  - id: perelman.lineage-width
+    name: "残存成分の履歴に沿う幅上界"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.weighted-width, perelman.surgery-width, perelman.cut-time-bound, perelman.discard-count]
+  - id: perelman.finite-extinction
+    name: "球面掃引幅による有限時間消滅"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.lineage-width, perelman.positive-sweep-width, perelman.surgery-flow-existence]

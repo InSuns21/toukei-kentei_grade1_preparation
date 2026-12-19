@@ -1,0 +1,21 @@
+id: PCP28
+title: "消滅した成分の位相分類・連結和復元"
+volume: foundations
+status: supplementary
+prerequisites: [PCP27, PCP23, PCP14, M3T7, M3T10, M3T12]
+official_scope: []
+learning_objectives:
+  - 首と端の接続から閉成分の位相を判定する
+  - 手術の逆操作と許された因子を区別する
+  - 有限消滅したフローの初期位相を復元する
+definitions: []
+theorems:
+  - { id: PCP28-PROP-01, name: "首と端からなる閉成分の位相" }
+  - { id: PCP28-THM-02, name: "手術直前の位相の復元" }
+  - { id: PCP28-COR-03, name: "有限消滅する手術フローの初期位相" }
+canonical_examples: ["円周型の管", "三成分の接続", "空断面からの復元"]
+problem_patterns: [PCP28-A01, PCP28-A02, PCP28-A03, PCP28-A04, PCP28-B01, PCP28-B02, PCP28-B03, PCP28-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
