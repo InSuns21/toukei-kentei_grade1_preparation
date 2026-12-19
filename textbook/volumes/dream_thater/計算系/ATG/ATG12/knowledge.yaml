@@ -1,0 +1,24 @@
+chapter: ATG12
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG11"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.wire-template
+    name: "wire置換テンプレート"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（wire置換テンプレート）"]
+    requires: ["arithmetic-tensor.modular-order","matrix-exponent.shared-label-tensor"]
+  - id: arithmetic-tensor.wire-templates
+    name: "精度独立のwire置換テンプレート"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（精度独立のwire置換テンプレート）"]
+    requires: ["arithmetic-tensor.wire-template","arithmetic-tensor.modular-duality","arithmetic-tensor.dyadic-size-bound"]
+  - id: arithmetic-tensor.batch-templates
+    name: "置換テンプレートの幅別誤差合成"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（置換テンプレートの幅別誤差合成）"]
+    requires: ["arithmetic-tensor.wire-templates"]

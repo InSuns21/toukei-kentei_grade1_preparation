@@ -1,0 +1,22 @@
+id: ATG12
+title: "wire置換の別々の精度評価：ノルム誤差と合同誤差の合成"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG11"]
+official_scope: []
+learning_objectives:
+  - "二種類の誤差を個別に指定する置換テンプレートを構成する"
+  - "ブロック化と二進桁展開で通常項の指数率を抑える"
+  - "出力座標の再展開により精度に依存しない補正項数を証明する"
+  - "幅別に捨てた項の絶対誤差と合同誤差を評価する"
+definitions:
+  - { id: ATG12-DEF-01, name: "wire置換テンプレート" }
+theorems:
+  - { id: ATG12-THM-01, name: "精度独立のwire置換テンプレート" }
+  - { id: ATG12-COR-01, name: "置換テンプレートの幅別誤差合成" }
+canonical_examples: ["二値wireの二誤差分解","二進桁行列","幅別合成での相殺"]
+problem_patterns: ["ATG12-A01","ATG12-A02","ATG12-A03","ATG12-A04","ATG12-B01","ATG12-B02","ATG12-B03","ATG12-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

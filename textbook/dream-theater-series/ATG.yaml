@@ -46,11 +46,11 @@ chapters:
     title: "modularスペクトル点：通常のスペクトル点への制限・和と積・正規化"
   - id: ATG11
     path: textbook/volumes/dream_thater/計算系/ATG/ATG11
-    status: planned
+    status: completed
     title: "測地線延長とEuclid flat：距離テストへの還元と有限配置の選択"
   - id: ATG12
     path: textbook/volumes/dream_thater/計算系/ATG/ATG12
-    status: planned
+    status: completed
     title: "wire置換の別々の精度評価：ノルム誤差と合同誤差の合成"
   - id: ATG13
     path: textbook/volumes/dream_thater/計算系/ATG/ATG13
