@@ -161,7 +161,17 @@ $$
 <!-- formal-statement-start -->
 > **定理（低次ホモトピー群の安定範囲）**
 > 連結な向き付き閉滑らかな $n$ 次元多様体 $M$ の $p$ 次元手術で $W$ を手術跡、$N$ を出口とし、$1\le p$、$q=n-p\ge2$ とする。基点を道で対応させる。入口包含 $i:M\to W$ は $1\le s<p$ で $\pi_s$ 上同型、$s=p$ で全射である。出口包含 $j:N\to W$ は $1\le s<q-1$ で $\pi_s$ 上同型、$s=q-1$ で全射である。
-> 従って $1\le s<\min(p,q-1)$ では $\pi_s(M)\cong\pi_s(N)$ である。さらに $p<q-1$ なら $\pi_p(M)\to\pi_p(N)$ を $j_*^{-1}i_*$ として定められ、この写像は全射である。
+> 従って $1\le s<\min(p,q-1)$ では次の同型が成立する。
+
+$
+\pi_s(M)\cong\pi_s(N).
+$
+
+> さらに $p<q-1$ なら、次の合成が定義でき、全射である。
+
+$
+j_*^{-1}i_*:\pi_p(M)\longrightarrow\pi_p(N).
+$
 <!-- formal-statement-end -->
 
 <!-- proof-start -->

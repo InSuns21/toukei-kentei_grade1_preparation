@@ -2,7 +2,7 @@ chapter: SURG1
 scope: dream-theater
 coverage: complete
 prerequisites: [CBO1]
-forward_references: []
+forward_references: [atop.fundamental-group]
 concepts:
   - id: surg.surgery-data
     name: 手術データ
