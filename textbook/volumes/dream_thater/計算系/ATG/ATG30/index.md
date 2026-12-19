@@ -48,9 +48,9 @@ $$
 >
 > 段階 A ではさらに $k$ を保存し、補助因子の行列ブロックは
 
-$
+$$
 k,\quad E+\mu(k,C),\quad F+\nu(k,C,D)
-$
+$$
 
 > だけに依存する。$\mu,\nu$ は A 全体で固定された、対応する巡回群の直積への関数である。
 >
@@ -433,13 +433,13 @@ $z=u'=3,v'=1,r_0=-5$ なので移動側 $\gamma=-2\cdot1\cdot3+2\cdot6(-5)=-66$�
 <!-- solution-start -->
 [和の平面価格上界](../ATG3/index.md#thm-atg3-sum) に代入すると
 
-$
+$$
 \begin{aligned}
 \mathcal P(\mathrm{read}+\mathrm{corr})
 &\le\Delta\log(2^{A/\Delta}+2^{(A-600\tau\log s)/\Delta})\\
 &= A+\Delta\log(1+s^{-600\tau/\Delta}).
 \end{aligned}
-$
+$$
 
 $\Delta\le2\tau$ から $600\tau/\Delta\ge300$。$s>1$ なので $s^{-600\tau/\Delta}\le s^{-300}$。$\log_2(1+x)\le x/\ln2$ より増加は高々 $2\tau s^{-300}/\ln2$ です。帯が高々 $O(s^5)$ 個なら $\tau=s^{-11}$ から総増加は $O(s^{5-11-300})=O(s^{-306})$。
 <!-- solution-end -->
@@ -467,14 +467,14 @@ $C$ の半分は B を経由して超過 $\eta^2 h_B n_C$、$D$ は弦上で超�
 <!-- solution-start -->
 元の行列とスライスは
 
-$
+$$
 M=aI+uv^\top
 =\begin{pmatrix}a+u_0v_0&u_0v_1\\u_1v_0&a+u_1v_1\end{pmatrix},
-$
+$$
 
-$
+$$
 P_1(0)M=\begin{pmatrix}a+u_0v_0&u_0v_1\\0&0\end{pmatrix}.
-$
+$$
 
 次数は最大2、各成分の係数絶対値和は左上で2、右上で1、下段で0です。どの値を代入しても読み取りの対角成分はともに $a$。補正の各列は $v_j u$ なので像が $\operatorname{span}\{u\}$ に入り階数は高々1です。
 
