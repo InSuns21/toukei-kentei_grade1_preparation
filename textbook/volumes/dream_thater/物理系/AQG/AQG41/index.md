@@ -68,7 +68,17 @@ $$
 U(\eta)=\exp(i\eta S/(2\pi))
 $$
 
-です。有限次元なので固有値ごとの指数を複素 $\eta$ に拡張できます。半回転に対応する $\eta=i\pi$ では $U(i\pi)=e^{-S/2}$ となります。時間発展 $V:H\to K$ が等長なら、切断面 $K$ で状態を完全に足すことは $V^\dagger V=I$ を挿入することです。ここで $\dagger$ は Hilbert 空間の随伴で、等長性とは内積を保存することです。[AQG34の切断面の恒等分解による振幅合成](../AQG34/index.md#prop-aqg34-identity-composition)を用いて、準備作用素 $C=Ve^{-S/2}$ を閉じると
+です。有限次元なので固有値ごとの指数を複素 $\eta$ に拡張できます。半回転に対応する $\eta=i\pi$ では
+
+$$
+U(i\pi)=e^{-S/2}
+$$
+
+となります。
+
+時間発展 $V:H\to K$ が等長なら、切断面 $K$ で状態を完全に足すことは $V^\dagger V=I$ を挿入することです。ここで $\dagger$ は Hilbert 空間の随伴で、等長性とは内積を保存することです。
+
+[AQG34の切断面の恒等分解による振幅合成](../AQG34/index.md#prop-aqg34-identity-composition)を用いて、準備作用素 $C=Ve^{-S/2}$ を閉じると
 
 $$
 C^\dagger C=e^{-S/2}V^\dagger Ve^{-S/2}=e^{-S}.
@@ -177,7 +187,15 @@ $$
 $0<a<1$ なら積分の向きを反転して同じ結果です。$Y/Z$ の比は1へ収束するので $Z(aL)/Z(L)\to a^p$ です。$a=1$ は恒等式です。
 <!-- proof-end -->
 
-例えば $t_i=i$（$i=1,2,\ldots$）、$w_i=1$ なら $N=\lfloor L\rfloor$ として $Z(L)=N$、$m(L)=(N+1)/2$ です。従って $q=1/2$、$p=1$ で実際に $Z(aL)/Z(L)\to a$ です。これは時計の模型であって、重力の集束条件を課した面積模型ではありません。反対に $t_i=i$、時刻 $i$ に $2^i$ 個の状態（各重み1）を持たせると $Z(N)=2^{N+1}-2$ です。$N-m(N)$ は $\sum_{j=0}^{N-1}j2^{-j}/\sum_{j=0}^{N-1}2^{-j}\le2$ なので $q=1$ となり、対数成長の仮定が壊れます。
+例えば $t_i=i$（$i=1,2,\ldots$）、$w_i=1$ なら $N=\lfloor L\rfloor$ として $Z(L)=N$、$m(L)=(N+1)/2$ です。従って $q=1/2$、$p=1$ で実際に $Z(aL)/Z(L)\to a$ です。これは時計の模型であって、重力の集束条件を課した面積模型ではありません。
+
+反対に $t_i=i$、時刻 $i$ に $2^i$ 個の状態（各重み1）を持たせると $Z(N)=2^{N+1}-2$ です。差を $j=N-i$ で数え直すと
+
+$$
+N-m(N)=\frac{\sum_{j=0}^{N-1}j2^{-j}}{\sum_{j=0}^{N-1}2^{-j}}\le2.
+$$
+
+分母は1以上、分子は無限和 $\sum_{j\ge0}j2^{-j}=2$ 以下です。非整数の $L$ についても $N=\lfloor L\rfloor$ との差は1未満なので $q=1$ となり、対数成長の仮定が壊れます。
 
 ## 5. Schwarzschild の面積へ戻す
 
@@ -195,7 +213,19 @@ $$
 x^2\le\frac{\langle t^2\rangle_L}{L^2}\le\frac{m(L)}{L}.
 $$
 
-一方、原論文(5.53)の半古典的仮定は $\langle t-(1-\epsilon)\sqrt{A/(4\pi)}\rangle_L=o(r_h)$ です。確率重み付きの Cauchy–Schwarz により $\langle\sqrt A\rangle_L\le\sqrt{\langle A\rangle_L}$ なので $m(L)/L\le x+o(1)$ です。$x$ が一定の $0<x<1$ に近づき、平均時計比の極限 $q$ が存在すれば $x^2\le q\le x<1$ です。極限の存在と半古典的仮定は別個の要請であり、集束だけからは従いません。
+一方、原論文(5.53)の半古典的仮定は
+
+$$
+\langle t-(1-\epsilon)\sqrt{A/(4\pi)}\rangle_L=o(r_h)
+$$
+
+です。確率重み付きの Cauchy–Schwarz により $\langle\sqrt A\rangle_L\le\sqrt{\langle A\rangle_L}$ なので
+
+$$
+\frac{m(L)}L\le x+o(1).
+$$
+
+$x$ が一定の $0<x<1$ に近づき、平均時計比の極限 $q$ が存在すれば $x^2\le q\le x<1$ です。極限の存在と半古典的仮定は別個の要請であり、集束だけからは従いません。
 
 [時計切断の成長指数](#prop-aqg41-clock-growth)に $\ell_P=\sqrt{G_N\hbar}$、$\bar s=\pi r_h^2/\ell_P^2$ を代入します。$L/r_h$ が一定の正数に近づくので
 
