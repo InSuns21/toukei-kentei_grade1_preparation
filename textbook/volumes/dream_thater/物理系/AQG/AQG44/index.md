@@ -10,7 +10,7 @@
 
 例えば二次元の空間に $v_1=(1,0)^T$、$v_2=(0,1)^T$、$v_3=(1,1)^T$ を用意すると、三つの準備は互いに異なりますが、三つ目は最初の二つの和です。準備のラベルの数ではなく、内積で判定できる線形独立な状態の数を求めます。
 
-[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) では、準備の重なりを保つことが重要でした。ここでは重なりを各行・各列に準備の番号を割り当てた一つの行列にまとめます。複素内積空間では $\langle v,w\rangle$ は第1引数の係数を複素共役して外に出し、$\langle v,v\rangle=\|v\|^2$ は $v=0$ のときに限り零となります。上付き $T$ を転置、$\dagger$ を共役転置の記号として使います（後の証明で線形写像自体を $T$ と名付けますが、上付き $T$ は転置です）。
+[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) では、準備の重なりを保つことが重要でした。ここでは重なりを各行・各列に準備の番号を割り当てた一つの行列にまとめます。[複素内積の定義](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) により、$\langle v,w\rangle$ は第1引数の係数を複素共役して外に出し、$\langle v,v\rangle=\|v\|^2$ は $v=0$ のときに限り零となります。上付き $T$ を転置、$\dagger$ を共役転置（正規直交基底における[随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint)）の記号として使います（後の証明で線形写像自体を $T$ と名付けますが、上付き $T$ は転置です）。
 
 <a id="def-aqg44-gram"></a>
 
@@ -105,7 +105,7 @@ $t$ を正負両側から零に近づけると $\operatorname{Re}(z^\dagger Gc)=
 
 ## 3. 二つの境界と行列成分
 
-境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。複素共役空間では $a\overline u=\overline{\overline a u}$ です。テンソル積 $\otimes$ は二つの境界の状態を組にした積状態を表します。共役空間の内積は $\langle\overline v,\overline w\rangle_{\overline H}=\overline{\langle v,w\rangle_H}$ とします。積の内積は両側の内積の積なので
+境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。複素共役空間では $a\overline u=\overline{\overline a u}$ です。テンソル積 $\otimes$ は二つの境界の状態を組にした積状態を表します。共役空間の内積は $\langle\overline v,\overline w\rangle_{\overline H}=\overline{\langle v,w\rangle_H}$ とします。[積基底と複合系の内積](../../../応用系/QINF/QINF1/index.md#thm-qinf1-product-basis) により積の内積は両側の内積の積なので
 
 $$
 \langle u_i\otimes\overline u_j,u_k\otimes\overline u_l\rangle
@@ -176,7 +176,7 @@ $$
 |Uu_i\rangle\otimes|\overline u_i\rangle.
 $$
 
-右を観測せず左だけの期待値を求める操作は右の正規直交基底について[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)を取ることです。純粋状態の密度行列は $\rho=|\Psi_A\rangle\langle\Psi_A|$（$|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表す作用素）なので
+右を観測せず左だけの期待値を求める操作は右の正規直交基底について[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)を取ることです。純粋状態の[密度行列](../../../応用系/QINF/QINF2/index.md#def-qinf2-ensemble-density) は $\rho=|\Psi_A\rangle\langle\Psi_A|$（$|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表す作用素）なので
 
 $$
 \rho=\frac1{d_A}\sum_{i,j}
@@ -261,7 +261,22 @@ $z=\log(u_L/u_R)$ では $4\cosh^2(z/2)=(u_L+u_R)^2/(u_Lu_R)$ です。従って
 
 ## 6. せん断と面積揺らぎ
 
-[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) の真空・アフィン媒介・回転零の場合は $d\theta/du=-\theta^2/2-\sigma_{AB}\sigma^{AB}$ です。ここで $u$ は各生成線に沿うアフィン媒介変数、プライムは切断の生成線ラベルを固定した $d/du$ を表します。摂動の大きさを $\varepsilon$ とし、背景の膨張とせん断が零、一次の膨張も零とします。$\theta=O(\varepsilon^2)$、$\sigma_{AB}=\varepsilon\sigma^{(1)}_{AB}+O(\varepsilon^2)$ と展開し、$A^{(2)}$ は $\varepsilon^2$ の係数（階乗を含めない）とします。固定した生成線ラベルで面積要素を微分すると $(dA)'=\theta dA$ です。滑らかな切断で積分と微分を交換できると仮定し、
+[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) の真空・アフィン媒介・回転零の場合は
+
+$$
+\frac{d\theta}{du}=-\frac{\theta^2}{2}-\sigma_{AB}\sigma^{AB}
+$$
+
+です。ここで $u$ は各生成線に沿うアフィン媒介変数、プライムは切断の生成線ラベルを固定した $d/du$ を表します。
+
+摂動の大きさを $\varepsilon$ とし、背景の膨張とせん断が零、一次の膨張も零とします。従って
+
+$$
+\theta=O(\varepsilon^2),\qquad
+\sigma_{AB}=\varepsilon\sigma^{(1)}_{AB}+O(\varepsilon^2).
+$$
+
+$A^{(2)}$ は $\varepsilon^2$ の係数（階乗を含めない）とします。固定した生成線ラベルで面積要素を微分すると $(dA)'=\theta dA$ です。滑らかな切断で積分と微分を交換できると仮定し、
 
 $$
 A''=\int(\theta'+\theta^2)dA
@@ -386,7 +401,36 @@ $$
 - 問題: 背景と一次の膨張が零、回転零の真空で、規格化された一モードのせん断を $X(u)Y_{AB}$ とする。$\langle X_LX_R\rangle=-c_\perp/(u_L+u_R)^2$ の零平均 Gaussian 状態について二次面積微分の連結相関を導出し、一般の ER=EPR を証明したことにならない理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答。** $A''=\int(\theta'+\theta^2)dA$。[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) より $\theta'+\theta^2=\theta^2/2-\sigma_{AB}\sigma^{AB}$。本文と同じ摂動パラメータ $\varepsilon$ で $\theta=O(\varepsilon^2)$、$\sigma_{AB}=\varepsilon X Y_{AB}+O(\varepsilon^2)$ と展開するので、$\theta^2$ は四次以上です。$\varepsilon^2$ の係数を取り出すと $A^{(2)\prime\prime}=-\int X^2Y_{AB}Y^{AB}dA_0=-X^2$。二つの負号は積で正です。Wick の三通りの組合せのうち $\langle X_L^2\rangle\langle X_R^2\rangle$ は連結相関の定義で消え、残りは $2\langle X_LX_R\rangle^2$。代入すると $2c_\perp^2/(u_L+u_R)^4$。両側で同じ物理内積が貼り合わせから得られること、Gaussian 近似、近地平線、単一モード、真空とアフィン規格化を使用しました。任意の状態や全ての幾何観測量には外挿できません。
+**詳細解答。** [光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) より
+
+$$
+A''=\int(\theta'+\theta^2)dA
+=\int(\theta^2/2-\sigma_{AB}\sigma^{AB})dA.
+$$
+
+本文と同じ摂動パラメータ $\varepsilon$ で
+
+$$
+\theta=O(\varepsilon^2),\qquad
+\sigma_{AB}=\varepsilon X Y_{AB}+O(\varepsilon^2).
+$$
+
+と展開するので、$\theta^2$ は四次以上です。$\varepsilon^2$ の係数を取り出し、モードの規格化を使うと
+
+$$
+A^{(2)\prime\prime}
+=-\int X^2Y_{AB}Y^{AB}dA_0=-X^2.
+$$
+
+二つの負号は積で正です。Wick の三通りの組合せのうち $\langle X_L^2\rangle\langle X_R^2\rangle$ は連結相関の定義で消え、残りは二通りの交差項です。代入して
+
+$$
+\langle A_L^{(2)\prime\prime}A_R^{(2)\prime\prime}\rangle_c
+=2\langle X_LX_R\rangle^2
+=\frac{2c_\perp^2}{(u_L+u_R)^4}.
+$$
+
+を得ます。両側で同じ物理内積が貼り合わせから得られること、Gaussian 近似、近地平線、単一モード、真空とアフィン規格化を使用しました。任意の状態や全ての幾何観測量には外挿できません。
 <!-- solution-end -->
 
 ## 8. 次の講義へ
