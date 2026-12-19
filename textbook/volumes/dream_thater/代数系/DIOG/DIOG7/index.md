@@ -220,6 +220,8 @@ $$
 
 <a id="ref-diog7-height-pairing"></a>
 
+### 高さペアリングの加法性
+
 二次性があれば二点間の高さの相互作用は
 $$
 B_L(P,Q)=\frac{H_L(P+Q)-H_L(P-Q)}4
