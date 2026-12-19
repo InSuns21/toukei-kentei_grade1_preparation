@@ -1,0 +1,20 @@
+id: ATG18
+title: "置換時の精度伝播：局所置換を積にしたときの誤差・分母上界"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG17","ATG12"]
+official_scope: []
+learning_objectives:
+  - "整数縮約の経路数による絶対誤差増幅を評価する"
+  - "倍率指数の窓を選ぶ"
+  - "低補正を先にまとめて高補正の整除性を導く"
+  - "反復置換の誤差と分母を評価する"
+definitions: []
+theorems:
+  - { id: ATG18-LEM-01, name: "指定指数での置換" }
+canonical_examples: ["整数重みと二誤差","二進桁の符号付き表","二つの置換ブロック"]
+problem_patterns: ["ATG18-A01","ATG18-A02","ATG18-A03","ATG18-A04","ATG18-B01","ATG18-B02","ATG18-B03","ATG18-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }

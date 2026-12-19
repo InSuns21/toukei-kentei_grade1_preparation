@@ -70,11 +70,11 @@ chapters:
     title: "跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合"
   - id: ATG17
     path: textbook/volumes/dream_thater/計算系/ATG/ATG17
-    status: planned
+    status: completed
     title: "flat次元の帰納と計算の複製：帰納仮定と出力の区別"
   - id: ATG18
     path: textbook/volumes/dream_thater/計算系/ATG/ATG18
-    status: planned
+    status: completed
     title: "置換時の精度伝播：局所置換を積にしたときの誤差・分母上界"
   - id: ATG19
     path: textbook/volumes/dream_thater/計算系/ATG/ATG19
