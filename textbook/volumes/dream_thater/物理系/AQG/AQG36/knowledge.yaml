@@ -1,0 +1,29 @@
+chapter: AQG36
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG35, AQG29]
+concepts:
+  - id: aqg.centered-quadratic-insertion
+    name: 中心化した二次挿入
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（中心化した二次挿入）]
+    requires: [aqg.fixed-area-excitation-inner-product]
+  - id: aqg.pair-excitation-norm
+    name: 二粒子励起ベクトルのノルム
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二粒子励起ベクトルのノルム）]
+    requires: [aqg.centered-quadratic-insertion, aqg.fixed-area-excitation-inner-product]
+  - id: aqg.pair-creation-annihilation-amplitude
+    name: 位相回転した対生成・消滅振幅
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（位相回転した対生成・消滅振幅）]
+    requires: [aqg.pair-excitation-norm, aqg.single-cut-absolute-convergence]
+  - id: aqg.pair-amplitude-nonuniform-expansion
+    name: 摂動係数の発散と非解析的な補正
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（摂動係数の発散と非解析的な補正）]
+    requires: [aqg.pair-creation-annihilation-amplitude]

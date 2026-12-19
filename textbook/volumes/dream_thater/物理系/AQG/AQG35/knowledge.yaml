@@ -1,0 +1,23 @@
+chapter: AQG35
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG34, F0-00E2]
+concepts:
+  - id: aqg.absolute-state-sum
+    name: 中間状態和の絶対収束
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（中間状態和の絶対収束）]
+    requires: [aqg.finite-cut-composition]
+  - id: aqg.single-cut-absolute-convergence
+    name: 単一切断の絶対収束と尾部評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（単一切断の絶対収束と尾部評価）]
+    requires: [aqg.absolute-state-sum, aqg.finite-cut-composition]
+  - id: aqg.rectangular-cut-limit
+    name: 複数切断の長方形部分和の極限
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（複数切断の長方形部分和の極限）]
+    requires: [aqg.single-cut-absolute-convergence]
