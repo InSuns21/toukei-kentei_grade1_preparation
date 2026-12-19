@@ -2,7 +2,7 @@ id: DIOG4
 title: "多項式の高さ・Mahler測度・結果式"
 volume: foundations
 status: supplementary
-prerequisites: [DIOG3, DIOG2, RNG4]
+prerequisites: [DIOG3, DIOG2, RNG4, NDA7]
 official_scope: []
 learning_objectives:
   - "係数高さとMahler測度を定義し計算できる"

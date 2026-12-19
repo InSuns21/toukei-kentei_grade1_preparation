@@ -1,14 +1,14 @@
 chapter: DIOG4
 scope: dream-theater
 coverage: complete
-prerequisites: [DIOG3, DIOG2, RNG4]
+prerequisites: [DIOG3, DIOG2, RNG4, NDA7]
 forward_references: []
 concepts:
   - id: diophantine-geometry.polynomial-height
     name: 多項式の係数高さ
     kind: definition
     introduction: formal
-    requires: [diophantine-geometry.rational-projective-height]
+    requires: [diophantine-geometry.rational-projective-height, diophantine.polynomial-height]
   - id: diophantine-geometry.mahler
     name: Mahler測度
     kind: definition
