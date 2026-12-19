@@ -16,7 +16,7 @@ $$
 
 ## 2. 狭い面積帯に集中する状態では何が見えなくなるか
 
-[AQG33の面積による一定ブーストの量子表現](../AQG33/index.md#prop-aqg33-boost-representation)から、角の相対ブーストのラピディティ（双曲回転の無次元パラメータ）を $\eta$ とすると、向きを原論文に合わせた作用は $U_\eta=\exp(i\eta S/(2\pi))$ です。全状態が同じ面積ならこれは単一の位相になり、期待値には影響しません。
+[AQG33の面積による一定ブーストの量子表現](../AQG33/index.md#prop-aqg33-boost-representation)から、角の相対ブーストのラピディティ（双曲回転の無次元パラメータ）を $\eta$ とすると、$\kappa=8\pi G_N$、向き $\sigma=-1$、$\tau=\eta$ を用いると、原論文に合わせた作用は $U_\eta=\exp(i\eta S/(2\pi))$ です。全状態が同じ面積ならこれは単一の位相になり、期待値には影響しません。
 
 面積が完全に一致しない場合も位相のずれを評価できます。$C:H\to K$ を有界な準備作用素とし、$W=C^\dagger C$ と置きます。$P$ は有限階数の非零直交射影です。$PH$ の正規直交基底 $(e_i)_{i=1}^n$ を取り、共役Hilbert空間 $\bar H$ のベクトル $\bar e_i$ を用います。これは内積の複素共役を取った空間で、基底の取り替えによらず次のベクトルが定まります。
 
@@ -31,7 +31,7 @@ $N_P>0$ のとき $\psi_P=\Phi_P/\sqrt{N_P}$ です。$\bar H$ 側のブース�
 
 <!-- formal-statement-start -->
 > **命題（有限切断のブースト応答評価）**
-> $S$ を有界自己共役作用素、$C$ を有界作用素、$P$ を有限階数直交射影とし、上で定めた $N_P>0$ を仮定する。$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とする。$\psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P$、$D_P=PWP/N_P$ とおく。任意の実数 $s_0,\eta$ について
+> $S$ を有界自己共役作用素、$C$ を有界作用素、$P$ を有限階数直交射影とし、$PH$ の正規直交基底 $(e_i)$ に対して、$\Phi_P=\sum_i Ce_i\otimes\bar e_i$、$N_P=\|\Phi_P\|^2>0$、$\psi_P=\Phi_P/\sqrt{N_P}$ とする。$U_\eta=\exp(i\eta S/(2\pi))$ とし、$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とする。$\psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P$、$D_P=PWP/N_P$ とおく。任意の実数 $s_0,\eta$ について
 
 $$
 \left|\langle O\rangle_{\eta,P}-\langle O\rangle_{0,P}\right|
@@ -162,7 +162,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（振幅の符号による条件付き有限次元性）**
-> $H\ne\{0\}$、$0\le S\le s_*I$、$0<mI\le W=C^\dagger C\le MI$ とする。上記の有限切断のブースト応答を $d_P$ とし、固定した $\eta$ と有界自己共役作用素 $O$ を用いる。切断なしの振幅について、ある $\delta>0$、$N>0$、実数 $d>\delta/2$ が存在すると仮定する。
+> $H\ne\{0\}$、$0\le S\le s_*I$、$0<mI\le W=C^\dagger C\le MI$ とする。有限切断での二つの規格化期待値の差 $d_P=\langle O\rangle_{\eta,P}-\langle O\rangle_{0,P}$ を取り、固定した $\eta$ と有界自己共役作用素 $O$ を用いる。切断なしの振幅について、ある $\delta>0$、$N>0$、実数 $d>\delta/2$ が存在すると仮定する。
 >
 > さらに面積帯に適合した基底の有限部分集合全体に沿って、次の貼り合わせの一致が成立すると仮定する。
 
