@@ -8,8 +8,8 @@ chapters:
   - { id: SURG2, path: textbook/volumes/dream_thater/幾何系/SURG/SURG2, status: completed, title: "手術と基本群・低次ホモトピー群" }
   - { id: SURG3, path: textbook/volumes/dream_thater/幾何系/SURG/SURG3, status: completed, title: "一般位置・法束自明化・手術可能性の条件" }
   - { id: SURG4, path: textbook/volumes/dream_thater/幾何系/SURG/SURG4, status: completed, title: "中間次元の交叉形式・手術核と双対性" }
-  - { id: SURG5, path: textbook/volumes/dream_thater/幾何系/SURG/SURG5, status: planned, title: "Pontryagin–Thom構成・framed cobordism" }
-  - { id: SURG6, path: textbook/volumes/dream_thater/幾何系/SURG/SURG6, status: planned, title: "安定法束・法写像・normal invariant" }
+  - { id: SURG5, path: textbook/volumes/dream_thater/幾何系/SURG/SURG5, status: completed, title: "Pontryagin–Thom構成・framed cobordism" }
+  - { id: SURG6, path: textbook/volumes/dream_thater/幾何系/SURG/SURG6, status: completed, title: "安定法束・法写像・normal invariant" }
   - { id: SURG7, path: textbook/volumes/dream_thater/幾何系/SURG/SURG7, status: planned, title: "次数1法写像から手術問題を構成する" }
   - { id: SURG8, path: textbook/volumes/dream_thater/幾何系/SURG/SURG8, status: planned, title: "中間次元のquadratic refinement・偶奇・Arf不変量" }
   - { id: SURG9, path: textbook/volumes/dream_thater/幾何系/SURG/SURG9, status: planned, title: "群環上のL群・単連結L群の主張と具体例" }

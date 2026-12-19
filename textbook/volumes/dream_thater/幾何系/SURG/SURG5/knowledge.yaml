@@ -1,0 +1,21 @@
+chapter: SURG5
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG3, HTOP9, MORS2, MORS4, ATOP23]
+forward_references: []
+concepts:
+  - id: surg.framed-bordism
+    name: 安定標構付きコボルディズム
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-framing, htop.stable-sphere-group]
+  - id: surg.pt-collapse
+    name: Pontryagin–Thom潰し写像
+    kind: definition
+    introduction: formal
+    requires: [surg.framed-bordism, mors.framing-product]
+  - id: surg.pt-correspondence
+    name: Pontryagin–Thom対応
+    kind: theorem
+    introduction: formal
+    requires: [surg.pt-collapse, mors.transverse-preimage, mors.relative-transversality, htop.stable-sphere-group]
