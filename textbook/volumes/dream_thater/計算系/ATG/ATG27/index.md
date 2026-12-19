@@ -332,7 +332,7 @@ $$
 
 と書けます。共通の非零整数 $m_0$ で各球を掛け、全ての有限素点で中心が局所整数、指数が非負になるようにします。
 
-非零の指数を持つ有限個の素イデアル冪について中国剰余定理を適用します。局所中心は有限商の元で指定でき、$\mathcal O_K/\mathfrak p^n$ とその完備化の同じ商は一致します。従って整元 $a$ を同時に選べます。
+非零の指数を持つ有限個の素イデアル冪は互いに素です。異なる極大イデアルから $a+b=1$ となる元を取れば、$(a+b)^{n+m-1}=1$ の各項が一方の冪イデアルに入るからです。[中国剰余定理：二つのイデアル](../../../代数系/RNG/RNG2/index.md#thm-rng2-crt-two) を有限個に反復して使います。局所中心は有限商の元で指定できます。局所化で加えた分母は $\mathfrak p^n$ を法として可逆で、完備化でも局所化の像が稠密なので、剰余類は既に $\mathcal O_K/\mathfrak p^n$ の元で表せます。従って整元 $a$ を同時に選べます。
 
 $c=a/m_0$ とすると元の有限球に入ります。[Dedekind整域の素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、元の尺度に戻した解全体は $c+\mathfrak b$ です。ここで
 
@@ -391,7 +391,7 @@ $$
 
 整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) です。余異なるの座標列 $a$ は $Ma\in\mathbb Z^r$ と同値なので、その基底の座標行列は $M^{-1}$ です。$\mathcal O_K$ の基底を座標の単位とした相対共体積は $|\det M|^{-1}$ となります。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
 
-$L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より、イデアルの包含と相対共体積の大小（必要なら両方に同じ整数を掛けて整イデアルにする）を比べます。主イデアルのノルムは元の体ノルムの絶対値なので
+$L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より、イデアルの包含と相対共体積の大小（必要なら両方に同じ整数を掛けて整イデアルにする）を比べます。主イデアルの相対共体積は、乗法写像 $x\mapsto yx$ の有理行列の行列式の絶対値です。[跡とノルム](../../../代数系/ANF/ANF2/index.md#def-anf2-field-norm) の定義によってこれは体ノルムの絶対値なので
 
 $$
 |N_{K/\mathbb Q}y|\ge (N\mathfrak b\,|\mathrm{disc}(K)|)^{-1}.
