@@ -1,0 +1,21 @@
+chapter: RHP51
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP33, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50]
+forward_references: []
+concepts:
+  - id: rh-proof-study.quotient-measure-scaling
+    name: "商測度の倍率の伝播"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.moment-metric-scaling
+    name: "内積変更によるモーメントの倍率"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.prime-ideal-descent
+    name: "素イデアル条件の降下"
+    kind: proposition
+    introduction: formal
+    requires: []
