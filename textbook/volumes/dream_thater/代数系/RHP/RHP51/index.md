@@ -65,6 +65,8 @@ $$
 
 周期積分から定義される線形写像の上界を比較する際、始域と終域の内積が別々の倍率で変わる場合があります。Petersson内積は保型形式の積（片方を複素共役します）を所定の商測度に関して積分したものです。
 
+有限次元複素内積空間 $V,W$ と線形写像 $A:V\to W$ を固定します。
+
 以下では [LA5の複素内積](../../../基礎科目/LA/LA5/index.md#def-la5-complex-inner-product) の第2変数線形の規約を複素共役し、RHP39と同じ第1変数線形の規約を用います。[有限次元随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint) を異なる空間間で使い、$A^*:W\to V$ は $\langle Av,w\rangle_W=\langle v,A^*w\rangle_V$ をすべての $v,w$ について満たす写像です。
 
 $V,W$ の正規直交基底をそれぞれ $(e_i),(f_j)$ とし、$Ae_i=\sum_j a_{ji}f_j$ と展開します。Hilbert–Schmidt二乗ノルムは
@@ -150,7 +152,7 @@ J_{\mathcal S_1}R_{\mathcal S_1}\subseteq Q
 \quad \quad (\text{すべての素イデアル }Q\subseteq\mathfrak p)
 $$
 
-を得ます。原典の条件 (i)–(vi) には、$J_{\mathcal S_1}R_{\mathcal S_1}\subseteq\mathfrak p$、genericity、所定の補助素点における局所条件、残余表現のprimitive・Schur条件、円分拡大後の条件、$\ell>3$ と $\ell\nmid n$ が含まれます。ここで $n$ は表現の階数です。補助素点の条件には、$\ell^N$ が $q_v-1$ をちょうど割る場合の $\ell^N>n$ も含まれます。
+を得ます。原典の条件 (i)–(vi) には、$J_{\mathcal S_1}R_{\mathcal S_1}\subseteq\mathfrak p$、genericity、所定の補助素点における局所条件、残余表現のprimitive・Schur条件、円分拡大後の条件、$\ell>3$ と $\ell\nmid n$ が含まれます。ここで $n$ は表現の階数です。補助素点 $v$ の剰余体の位数を $q_v$ とします。補助素点の条件には、$\ell^N$ が $q_v-1$ をちょうど割る場合の $\ell^N>n$ も含まれます。
 
 例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。比較報告には局所体の拡大次数が階数3では4より大きく、階数4では7より大きいという条件も記載されています。原典の正確な定義と全仮定をさらに照合する必要があります。
 
@@ -233,7 +235,7 @@ $$
 
 [RHP44の連鎖の高さ評価](../RHP44/index.md#thm-rhp44-chain-height)や[RHP48の局所許容値](../RHP48/index.md#prop-rhp48-global-allowance)を結合するとき、有限個の場所ごとの定数と、変動するデータに依存する定数を区別します。例えば $\eta>0$ を固定すると、固定した $q$ に対する $C(q)x^{-\eta}$ は $x\to\infty$ で零になりますが、$q=x$ と動かして $C(q)=q$ とすると $\eta<1$ では発散します。
 
-また内積を $s>0$ 倍する場合を考えます。[Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) で扱ったように、独立なベクトル $v_1,\ldots,v_n$ のGram行列は内積を成分に並べた $K=(\langle v_i,v_j\rangle)_{i,j=1}^n$ です。その正定値性から $\det K>0$ であり、二乗共体積がこの行列式で表されます。新しい内積では各成分が $s$ 倍なので $K'=sK$ です。行列式の各列から $s$ をくくると
+また内積を $s>0$ 倍する場合を考えます。[Arakelov次数の基底独立性](../RHP18/index.md#thm-rhp18-degree-independence) で扱ったように、独立なベクトル $v_1,\ldots,v_n$ のGram行列は内積を成分に並べた $K=(\langle v_i,v_j\rangle)_{i,j=1}^n$ です。RHP18の第2変数線形の規約と3節の第1変数線形の規約ではGram行列が互いに複素共役になります。その行列式は正の実数なので、どちらの規約でも同じ二乗共体積を表します。新しい内積では各成分が $s$ 倍なので $K'=sK$ です。行列式の各列から $s$ をくくると
 
 $$
 \det K'=s^n\det K,\qquad
