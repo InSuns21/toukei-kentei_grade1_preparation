@@ -270,7 +270,26 @@ $$
 n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))
 $$
 
-とします（全て零なら0）。整性は全ての有限素点で位数が非負であることなので、整元 $x$ に対して全ての $xa_i$ が局所整数であることは $\operatorname{ord}_{\mathfrak p}x\ge n_{\mathfrak p}$ と同値です。よって共同分母イデアルは $\prod_{\mathfrak p}\mathfrak p^{n_{\mathfrak p}}$ です。$N\mathfrak a$ をこの [イデアルのノルム](../../../代数系/ANF/ANF4/index.md#def-anf4-ideal-norm) とし、[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
+とします（全て零なら0）。整性は全ての有限素点で位数が非負であることなので、整元 $x$ に対して全ての $xa_i$ が局所整数であることは $\operatorname{ord}_{\mathfrak p}x\ge n_{\mathfrak p}$ と同値です。よって共同分母イデアルは
+
+$$
+\mathfrak a(A)=\prod_{\mathfrak p}\mathfrak p^{n_{\mathfrak p}}
+$$
+
+です。$N\mathfrak a$ をこの [イデアルのノルム](../../../代数系/ANF/ANF4/index.md#def-anf4-ideal-norm) とし、[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より
+
+$$
+N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}.
+$$
+
+各有限素点の寄与は
+
+$$
+d_vh_v=\frac{ef}{r}\frac{n_{\mathfrak p}}{e}\log p
+=\frac{f n_{\mathfrak p}}r\log p.
+$$
+
+従って有限項は $(\log N\mathfrak a)/r$ となります。
 
 積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) の絶対値は非Archimedes三角不等式を満たします。実際、共通の小さい位数を一様化元の冪としてくくれば、残りの和は局所整数です。整係数の局所絶対値は1以下なので、多項式の値は $2^{Dh_v(A)}$ 以下です。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
 
@@ -408,7 +427,25 @@ $$
 \end{aligned}
 $$
 
-ここで $j(y)$ は上で定めた実座標表示です。$C$ は複素座標の虚部の符号だけを変え、$D$ と可換なので二乗ノルムは $\sum_{\sigma}2^{2R_{v(\sigma)}}|\sigma(y)|^2$ になります。仮定の代入で $\lambda_1(L^*)\ge r^{3/2}\ge r$。[Banaszczyk移送定理](#thm-atg27-banaszczyk) から $\mu(L)\le r/(2r^{3/2})\le1/2$。縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
+ここで $j(y)$ は上で定めた実座標表示です。$C$ は複素座標の虚部の符号だけを変え、$D$ と可換なので、二乗ノルムは
+
+$$
+\|DCj(y)\|_2^2=\sum_{\sigma}2^{2R_{v(\sigma)}}|\sigma(y)|^2
+$$
+
+になります。仮定を代入すると最短ベクトルの長さは
+
+$$
+\lambda_1(L^*)\ge r^{3/2}\ge r.
+$$
+
+[Banaszczyk移送定理](#thm-atg27-banaszczyk) から
+
+$$
+\mu(L)\le\frac{r}{2r^{3/2}}\le\frac12.
+$$
+
+縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
 <!-- proof-end -->
 
 $K=\mathbb Q$ で有限条件を $x\equiv1\pmod 8$、他の素数では整数とすると半径の対数和は $-3$。無限球の半径8なら和は0、$r=|\mathrm{disc}(K)|=1$ なので条件を満たします。中心20なら候補17または25があり、距離は3または5です。次講では中心1または $1/2$ の非常に小さな球と、別の埋め込みの大きな球を組み合わせます。
