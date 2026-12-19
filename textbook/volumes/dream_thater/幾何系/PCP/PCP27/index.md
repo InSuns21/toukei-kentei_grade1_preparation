@@ -299,7 +299,9 @@ $$
 Y'=IW'+I'W
 \le -4\pi I+\left(\frac{3I}{4(t+C)}+I'\right)W
 =-4\pi I.
-$$絶対連続性で積分し、手術時には非増加を挟むと [履歴幅上界](#thm-pcp27-lineage-width) より
+$$
+
+絶対連続性で積分し、手術時には非増加を挟むと [履歴幅上界](#thm-pcp27-lineage-width) より
 
 $$
 0<Y(t)\le C^{-3/4}W_0-16\pi((t+C)^{1/4}-C^{1/4}).
