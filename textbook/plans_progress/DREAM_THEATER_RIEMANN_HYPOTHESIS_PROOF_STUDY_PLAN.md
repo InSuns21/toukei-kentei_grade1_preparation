@@ -1,7 +1,7 @@
-# DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP52）
+# DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP56）
 
-設計初版: 2026-11-23 JST / 文献更新: 2026-12-13 JST（11/28までの資料に加え、Liu、Dehaye–Fröhlich、Holtz、RubinsteinとAdriazolaの12/11改訂稿）  
-状態: **進行中・計画上52講**（独立研究講読、2026-12-13改訂）。RHP1〜34実装済み、RHP35〜52は追加の研究講読・横断監査単位としてplanned。系列manifestで進捗を管理する。横断責務の完了後にPLANをdoneへ移す。  
+設計初版: 2026-11-23 JST / 文献更新: 2026-12-19 JST（12/13改訂を継承）（11/28までの資料に加え、Liu、Dehaye–Fröhlich、Holtz、RubinsteinとAdriazolaの12/11改訂稿）  
+状態: **進行中・全56講（既存52講＋追加4講）**。12/19のmainでRHP1〜52完了、RHP53〜56は追加計画。進捗の正本は系列manifest。横断責務は残り、PLANはplans_progressに保持。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
@@ -13,7 +13,7 @@
 
 既存完成`ANT7/8`・`MF1〜8`・`EC`と、新規`ANF`（数体・類体論）・`IWA`（円分塔）・`AFR`（保型表現）を基盤として使う。`AFR23/24`は**解析的還元／検証状況の短い横断導入**に留め、長大な証明を二講で済ませたことにしない。本PLANは形式的正しさの事実を認めたうえで、数学的機構を**定義・仮定・核心計算・外部入力まで区別して紙上で再構成する**独立の研究講読である。
 
-**定理のスコープ:** 認証された定理は`RiemannHypothesis`とDirichlet指標のL関数のGRH（全法・原始／非原始を含む）。一般Hecke L関数、非可換／一般数体のDedekind ζ、全保型L関数のGRHやExtended RHをLeanが直接形式証明したとは主張しない。ただし**Abel数体のDedekind ζのRH**はDirichlet L関数の積分解からの論理的帰結なので、結果の数学的帰結と直接形式化した命題を明確に分ける。
+**定理のスコープ（11月20日公開の原版）:** 認証された定理は`RiemannHypothesis`とDirichlet指標のL関数のGRH（全法・原始／非原始を含む）。一般Hecke L関数、非可換／一般数体のDedekind ζ、全保型L関数のGRHやExtended RHをLeanが直接形式証明したとは主張しない。ただし**Abel数体のDedekind ζのRH**はDirichlet L関数の積分解からの論理的帰結なので、結果の数学的帰結と直接形式化した命題を明確に分ける。
 
 ## 2. 文献と検証：エビデンスの階層
 
@@ -173,7 +173,7 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 
 以上は資料の版・主張範囲と一部具体的推論の照合であり、五責務全部の独立再構成ではない。外部原典の全件閲覧、Liu全698頁の全証明、最新community Lean全体のビルドは未実施。以後の各講の成果物で残責務を実際に閉じる。旧稿の経路が新しい経路で不要と判明した場合も、対応する型・使用箇所と独立な帰結を証明して「当該経路では不採用」と記録し、無条件の定理へ昇格させない。
 
-## 3. 全52講の中心問いと証明責務
+## 3. 全56講の中心問いと証明責務
 
 初版の1〜5講の解析的出口を保ち、旧6〜23講を再配置・分割する。RHPは系列manifestの章IDを正本とし、実装済み章のIDは改名しない。以下の節番号はAdriazola 11/24固定版、H番号はRubinstein v2である。
 
@@ -264,7 +264,16 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 | RHP51 | 外部定理の適用・測度・定数の総合照合 | RHP33, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50 | Liu v2、Rubinstein v1.5.15、Adriazola literature ledger、community REFERENCES | 原典の定理・版・仮定を実際に読み、適用の二方向橋渡し、Haar/Petersson・mass/formal degree・相互法則、未入手原典の識別。 |
 | RHP52 | 全経路の同時性と自然言語証明の完成判定 | RHP34, RHP37, RHP40, RHP44, RHP49, RHP50, RHP51 | Liu §§46–47・全6部、Rubinstein 15 steps、canonical Appendix E、JustRH、arXiv:2612.13303 | 責務ごとの証拠を統合し、同一データ、定数・量化、最終命題まで追跡。原版・可読版・代替経路を混同せず、未証明／不採用／原典未確認を分類。 |
 
-候補の直接依存は着手時に実在するchapter.yaml/knowledge.yamlとcanonical anchorで確定する。章本文・meta・公開目次は各講の実装時に追加する。既存RHP1〜34のIDと公開anchorは維持する。五責務を横断する最後のRHP52では、責務ごとの結果表に参照先と再計算を残し、未確認事項を完了扱いしない。
+### 12/19追加：一シフト算術経路の残責務（RHP53–56）
+
+| ID | 主題 | 直接依存候補 | 原典 | 証明責務 |
+|---|---|---|---|---|
+| RHP53 | 正規化格子指数と有理周期写像 | RHP19, RHP38, RHP39, RHP41, RHP51 | JustRH §13 period-index-mean | 整数像の最大部分格子、指数の有限性、複素化とノルム不変、傾きの減少 2log(index)/([F:Q]d)、全方向に均等に損失が分配されるという誤推論を反例で排除 |
+| RHP54 | 全区間傾き積分とGram欠損 | RHP39, RHP40, RHP44, RHP53 | JustRH §13 period-full、FullInterval.lean | 区間[s−H,s+U]での計数積分、Cauchy–Schwarz、二次不等式、e=η=0の簡約と半rank鋭い格子例、有限Lean命題の仮定 |
+| RHP55 | Paper 2と一シフト算術入力 | RHP35–37, RHP40, RHP44, RHP48–50, RHP53–54 | Adriazola Paper 2、JustRH §18 | Paper 2本文を取得・全定理番号を確定してから着手。周期・高さ・余長・局所利得を同一データに揃え、Paper 1 Hypothesis 6.1の窓・素数対・全mesh点と照合。未証明入力を明記 |
+| RHP56 | 一シフト経路の閉包・残責務の再判定 | RHP34, RHP50–55 | JustRH §18、Paper 1/2、canonical、検証記録 | 指数費用を含む誤差予算と量化順を再計算、原版・可読版・独立のPaper 1/2を区別。五責務の未閉鎖・外部原典・認証と自然言語査読を再分類し、ERH/AHLへの比較インターフェースを確定 |
+
+候補の直接依存は着手時に実在するchapter.yaml/knowledge.yamlとcanonical anchorで確定する。章本文・meta・公開目次は各講の実装時に追加する。既存RHP1〜52のIDと公開anchorは維持する。五責務を横断するRHP52では、責務ごとの結果表に参照先と再計算を残し、未確認事項を完了扱いしない。
 
 ## 4. 直接依存と導入順
 
@@ -300,10 +309,19 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 
 ## 6. 状態と今後の更新
 
-RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜52を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
+RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜56を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
 
-**現行52講（12/13改訂、既存34講＋追加18講）**。11/28時点では34講を維持したが、新文献から具体的な未照合の中心問いを追加した。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。全体講数はANF22+IWA20+AFR24+RHP52=118講。
+**12/13時点の52講（既存34講＋追加18講）**。11/28時点では34講を維持したが、新文献から具体的な未照合の中心問いを追加した。Yu自然言語版の原典・型照合、Sernau短縮版の比較査読、Adriazolaの次版、Rubinsteinの次版、専門家の原典照合・K1の検証結果が出れば、§18.7と責務表を版ごとに差分比較し、確かめられた論証だけを確定へ昇格させる。当時の全体講数はANF22+IWA20+AFR24+RHP52=118講。現行はANF22+IWA20+AFR24+RHP56=122講。
 
 ### 2026-12-19：最終講義の教材化と残責務
 
 RHP51・52で測度・形式次数・モーメント、環間の比較、固定法の誤差、同一データのA/B/Cの組立て、五責務の到達点を教材化。系列manifestで52講の実装状態を管理する。教材の講義完了と自然言語証明の全責務の解消を区別し、本PLANは引き続き plans_progress に保持する。残る確認事項は、Kato原典の直接照合、PCVB-V15/D-11の環比較と局所仮定、PCVB-V13/Fth-2、PCVB-D-9、GC-1.9、GC-1.0、canonicalの同一許容データでの構成責務、Liu v2全体の独立再計算など。別経路の認証をこれらの解消とみなさない。
+
+
+### 2026-12-19再設計：保型経路とERH・Artin正則性を分冊
+
+- [Adriazola 12/17固定版](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/5a695b7518e8c81ba9a92c0bb457d55a9b291149)（旧固定版4996191から4コミット進行）、[§13全区間評価](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/JustRH/sec13_period_slopes.tex)、[§18組立て](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/JustRH/sec18_assembly.tex)、[有限不等式のLean・鋭い指数損失例](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/5a695b7518e8c81ba9a92c0bb457d55a9b291149/audit/full_interval_slopes)をRHP53–54で扱う。保持率a=1/2、Gram誤差ゼロなら損失≤U+2ℓで、全指数損失が保持方向に集中しうる。有限不等式のLean検証は点ごとのframe比較を仮定し、theta族・一様尺度・ゼータ零点への適用を証明していない。
+- [Paper 1](https://arxiv.org/abs/2612.19682) と [JustRH-Lean固定版](https://github.com/jimjamzola/JustRH-Lean/tree/288e5cf1ae313f04122e1276fb7ada73cf6c1939)：Hypothesis 6.1 ⇒ RH。12/10のNadiminti独立再現336モジュールは条件付き命題の検証。 [Paper 2](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/Paper_2_Automorphic_Periods/Paper_2_Automorphic_Periods.pdf) は12/17公開を確認したが、PDF本文は未取得。RHP55着手前に取得して定理型、未証明入力、章粒度を再確認する。題名から仮定解消を推定しない。
+- OpenAIのERHは[別系列ERH60講](../plans/DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)（family 384、12/12公開）に委ねる。既存未マージPR #5684の設計を現行mainに統合し、重複するRHP53以降のテンソル応用を作らない。[ATG76講](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の一般理論からERH14–18への選択依存とし、ERHはRHP全56講を必修としない。
+- 12/16 Liuの二つのArtin正則性・ERH証明（arXiv:2612.28560v1）とAlpöge–Anonymous–Claudeのproject 14の検証は[AHL24講](../plans/DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)に委ねる。共通の12/14一般理論は[ATX48講](../plans/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)が所有。Artinの帯内の零点・極の位置と全平面での整関数性を区別する。Liu稿のLean形式化は進行中で、別版の独立認証を代用しない。
+- RHP56と横断監査が完了した後にのみPLAN doneを判定。ERH/AHLの全講完了をRHPの完了条件にしない。原稿の更新で追加責務が必要なら理由付きで計画改訂する。
