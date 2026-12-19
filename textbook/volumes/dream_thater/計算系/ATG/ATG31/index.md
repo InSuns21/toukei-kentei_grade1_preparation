@@ -24,7 +24,7 @@ $$
 
 
 <!-- definition-example-start: def-atg31-abelian-code -->
-**定義の確認。** $A_1=A_2=A_3=\mathbb Z/2$ とし、$C=\{(a,b,a+b):a,b\in\mathbb Z/2\}$ とします。零語は $(0,0,0)$ です。二語の和は $(a+a',b+b',(a+a')+(b+b'))$、各語の逆元も同じ形ですから部分群です。四つの語を並べると
+**定義の確認**。 $A_1=A_2=A_3=\mathbb Z/2$ とし、$C=\{(a,b,a+b):a,b\in\mathbb Z/2\}$ とします。零語は $(0,0,0)$ です。二語の和は $(a+a',b+b',(a+a')+(b+b'))$、各語の逆元も同じ形ですから部分群です。四つの語を並べると
 
 $$
 T_C=e_0\otimes e_0\otimes e_0+
