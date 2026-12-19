@@ -16,7 +16,7 @@ $$
 
 ## 1. 何を同時には達成できないか
 
-目標 $X$ 自体への近似に加え、$X$ と成分ごとに $2^q$ を法として合同な巨大な整数テンソル $Y$ への近似も扱います。合同とは、固定した同じ積基底で対応する全成分の差が $2^q$ の整数倍であることです。$Y$ はその大きさのため、$Y^{\otimes t}$ と $T^{\otimes t}$ の単純な比較では誤差が増幅される可能性があります。そこで少数の差の因子を補正として残します。
+$q=\lfloor P^{1/10}\rfloor$ とします。目標 $X$ 自体への近似に加え、$X$ と成分ごとに $2^q$ を法として合同な巨大な整数テンソル $Y$ への近似も扱います。合同とは、固定した同じ積基底で対応する全成分の差が $2^q$ の整数倍であることです。$Y$ はその大きさのため、$Y^{\otimes t}$ と $T^{\otimes t}$ の単純な比較では誤差が増幅される可能性があります。そこで少数の差の因子を補正として残します。
 
 <a id="thm-atg28-transfer"></a>
 
@@ -218,7 +218,7 @@ $$
 - 特別な素点：$|\iota(\xi)-1/e_\iota|\le2^{-4tH}$。
 - その他の無限素点：$|\xi|_v\le2^{-4tH}$。
 
-有限球の重み付き半径対数和を計算します。素イデアル $\mathfrak p_v$ に対する $\mathfrak a(U)$ の指数を $n_v$ とすれば、$2^q\mathfrak a(U)$ の局所指数は $n_v+q\operatorname{ord}_{\mathfrak p_v}(2)$ です。従って各有限球の半径は $|2|_v^q p^{-n_v/e_v}$ で、値群に属します。2の上の有限素点では $|2|_v=1/2$ かつ重みの総和が1、他の有限素点では $|2|_v=1$ です。これと前講の分母ノルムの計算を足すと、有限球の重み付き半径対数和は
+有限球の重み付き半径対数和を計算します。素イデアル $\mathfrak p_v$ に対する $\mathfrak a(U)$ の指数を $n_v$ とすれば、$2^q\mathfrak a(U)$ の局所指数は $n_v+q\operatorname{ord}_{\mathfrak p_v}(2)$ です。従って各有限球の半径は $|2|_v^q p^{-n_v/e_v}$ で、値群に属します。2の上の有限素点では $|2|_v=1/2$、[次数の基本等式](../../../代数系/ANF/ANF4/index.md#thm-anf4-fundamental-identity) により重みの総和は $\sum_{v\mid2}e_vf_v/r=1$ です。他の有限素点では $|2|_v=1$ です。これと前講の分母ノルムの計算を足すと、有限球の重み付き半径対数和は
 
 $$
 -q-\frac{\log N\mathfrak a(U)}r\ge-q-tH.
@@ -234,7 +234,7 @@ $$
 
 最後の行では $\rho Q\ge H/g^4$ を使いました。$g\to0$、$q\le P^{1/10}\le H$、$t\ge1$ なのでこれは $tH$ を上回り、$\log r+\log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly}$ を超えます。被覆補題の仮定が全て成立します。
 
-共同分母イデアルの定義から、各成分 $u$ について $\xi u/2^q$ は全有限素点で整です。従って大域の整数環に属し、$\xi U$ の全成分は $2^q\mathcal O_K$ に属します。[跡・ノルムの演算則と整性](../../../代数系/ANF/ANF2/index.md#prop-anf2-trace-norm-properties) から $F=\operatorname{Tr}_{K/\mathbb Q}(\xi U)$ は成分ごとに $2^q\mathbb Z$ に属します。
+[係数列の共同サイズ](../ATG27/index.md#def-atg27-joint-size) における共同分母イデアルの定義から、各成分 $u$ について $\xi u/2^q$ は全有限素点で整です。従って大域の整数環に属し、$\xi U$ の全成分は $2^q\mathcal O_K$ に属します。[跡・ノルムの演算則と整性](../../../代数系/ANF/ANF2/index.md#prop-anf2-trace-norm-properties) から $F=\operatorname{Tr}_{K/\mathbb Q}(\xi U)$ は成分ごとに $2^q\mathbb Z$ に属します。
 
 [埋め込みによる跡・ノルムの公式](../../../代数系/ANF/ANF2/index.md#thm-anf2-embedding-formulas) を成分ごとに使って $F=\sum_{\sigma}\sigma(\xi)\sigma(U)$ と分けます。
 
