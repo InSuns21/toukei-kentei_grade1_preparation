@@ -110,11 +110,11 @@ $$
 
 分母を共通整数 $\mathfrak d$ で払い、整数幅 $\mathfrak d v,\mathfrak d u'$ を持つwire積にします。価格の対数の不等式を指数関数で戻し、[精度独立のwire置換テンプレート](../ATG12/index.md#thm-atg12-wire-templates) を冪 $m/\mathfrak d$ に適用します。通常項は高々 $m/\mathfrak d$ 個の供給候補の積です。候補を連結すると幅ベクトルが加算されます。重み付き内積のCauchy–Schwarzから
 
-$
+$$
 \|a+b\|_q^2
 =\|a\|_q^2+2\sum_e a_e b_e/q_e+\|b\|_q^2
 \le(\|a\|_q+\|b\|_q)^2.
-$
+$$
 
 これを繰り返すと供給ノルムは $(m/\mathfrak d)\lambda\mathfrak d=\lambda m$ 以下です。
 
@@ -296,10 +296,10 @@ $$
 >
 > $(k+1)$ 次元modular平坦空間が存在しないとする。任意に大きな2冪の位数 $D_0$ の連結・対称・自己ループなし多重グラフで、固定2冪次数 $d_H$ と固定定数 $\gamma_H$ を持ち、全modular wire距離について
 
-$
+$$
 D_0^{-2}\sum_{u,v}d(u,v)^2
 \le\frac{\gamma_H}{D_0d_H}\sum_{(u,v)\ {\rm arc}}d(u,v)^2
-$
+$$
 
 > が成立する族が存在する。両和は順序付きとする。
 <!-- formal-statement-end -->
