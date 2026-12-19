@@ -1,0 +1,30 @@
+id: QCR2
+title: "量子Fourier変換とShor"
+volume: foundations
+status: supplementary
+prerequisites: [QCR1, FFT1, NT7, MCR23]
+official_scope: []
+learning_objectives:
+  - 量子Fourier変換のユニタリ性と二進回路分解を証明できる
+  - 位相推定の測定分布と最近整数の確率下界を導出できる
+  - 剰余乗算の固有位相と連分数から位数を復元できる
+  - 位数からの因数抽出の条件と基数選択の成功率を説明できる
+  - 位相対による離散対数の復元と理想計算モデルの資源を説明できる
+definitions:
+  - { id: QCR2-DEF-01, name: "量子Fourier変換" }
+  - { id: QCR2-DEF-02, name: "量子位相推定" }
+theorems:
+  - { id: QCR2-THM-01, name: "量子Fourier変換のユニタリ性" }
+  - { id: QCR2-THM-02, name: "量子Fourier変換の回路分解" }
+  - { id: QCR2-THM-03, name: "位相推定の測定確率と近接保証" }
+  - { id: QCR2-THM-04, name: "剰余乗算の位相と位数" }
+  - { id: QCR2-THM-05, name: "連分数による小分母復元" }
+  - { id: QCR2-THM-06, name: "2標本による位数復元" }
+  - { id: QCR2-THM-07, name: "位数からの因数抽出" }
+  - { id: QCR2-THM-08, name: "奇合成数に対する基数選択の成功率" }
+canonical_examples: [4点量子Fourier変換, 厳密位相, 連分数復元, 法15の因数分解, 位相対と離散対数]
+problem_patterns: [QCR2-A01, QCR2-A02, QCR2-A03, QCR2-A04, QCR2-B01, QCR2-B02, QCR2-B03, QCR2-B04, QCR2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
