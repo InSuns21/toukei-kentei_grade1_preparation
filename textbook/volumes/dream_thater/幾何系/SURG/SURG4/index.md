@@ -356,23 +356,9 @@ $k=3$ の中間次元手術で、$H_4(M,C),H_3(M,C),H_4(N,C),H_3(N,C)$ を有理
 <!-- solution-start -->
 **詳細解答**
 
-長完全列により両類は $H_{k+1}(W,\partial W;\mathbb Q)$ の境界です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) で相対類は $\alpha\frown[W,\partial W],\beta\frown[W,\partial W]$。capの境界公式により境界の双対類は符号を除いて $i^*\alpha,i^*\beta$ です。交叉数は符号を除き $\langle i^*(\alpha\smile\beta),[\partial W]\rangle=\langle\alpha\smile\beta,i_*[\partial W]\rangle=0$。最後は境界基本類が相対基本類の境界であるため長完全列で零に写るからです。
+長完全列により両類は $H_{k+1}(W,\partial W;\mathbb Q)$ の境界です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) で相対類は $\alpha\frown[W,\partial W],\beta\frown[W,\partial W]$。[cap積の境界公式](../../ATOP/ATOP35/index.md#thm-atop35-boundary) により境界の双対類は符号を除いて $i^*\alpha,i^*\beta$ です。交叉数は符号を除き $\langle i^*(\alpha\smile\beta),[\partial W]\rangle=\langle\alpha\smile\beta,i_*[\partial W]\rangle=0$。最後は境界基本類が相対基本類の境界であるため長完全列で零に写るからです。
 <!-- solution-end -->
 
-
-<a id="ex-surg4-c01"></a>
-
-### SURG4-C01 2組の双曲対から1組を消す
-
-- Level: C
-
-$k=4$、$M$ の有理中間交叉形式が直交する二組の双曲対 $(a,b),(c,d)$ を基底に持つとします。$a$ を表す標構付き球面が存在すると仮定し、出口の基底、交叉行列、次元を完全列による商を使って求めてください。さらに整数類 $2a$ に双曲対の相手があるか答えてください。最後の問いでは4元が整数格子の基底でもあると仮定します。
-
-<!-- solution-start -->
-**詳細解答**
-
-$v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$。従って共通部分から入口への像は [中間次元手術の直交商](#thm-surg4-middle-surgery) の完全列計算により $a^\perp=\mathbb Qa\oplus\mathbb Qc\oplus\mathbb Qd$ です。出口の円板境界は $a$ なので $\mathbb Qa$ で割り、$\bar c,\bar d$ が基底となります。両自己交叉は零、交換符号は $+1$ なので交叉行列は $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、次元は2です。整数基底では $s$ は整数なので $\lambda(2a,v)=2s$ は1になりません。$2a$ は自己交叉零ですが双曲対の相手を持ちません。標構付き埋め込みの存在もこの代数計算とは別です。
-<!-- solution-end -->
 
 <a id="ex-surg4-b04"></a>
 
@@ -386,6 +372,20 @@ $v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$。従って共通部分から入�
 **詳細解答**
 
 [次数1写像の中間ホモロジー核の直交分解](#thm-surg4-degree-one-kernel) で $s=D_M f^*D_P^{-1}$ は $f_*s=1$ を満たします。したがって $s$ は単射、$f_*$ は全射です。次元6の空間から次元2の空間への全射の核は $6-2=4$ 次元です。核の元が核の全元と直交すれば、$sH_4(P;\mathbb Q)$ とも直交するため $H_4(M;\mathbb Q)$ の全元と直交します。中間交叉形式は非退化なのでその元は零です。したがって核の制限形式も非退化です。
+<!-- solution-end -->
+
+<a id="ex-surg4-c01"></a>
+
+### SURG4-C01 2組の双曲対から1組を消す
+
+- Level: C
+
+$k=4$、$M$ の有理中間交叉形式が直交する二組の双曲対 $(a,b),(c,d)$ を基底に持つとします。$a$ を表す標構付き球面が存在すると仮定し、出口の基底、交叉行列、次元を完全列による商を使って求めてください。さらに整数類 $2a$ に双曲対の相手があるか答えてください。最後の問いでは4元が整数格子の基底でもあると仮定します。
+
+<!-- solution-start -->
+**詳細解答**
+
+$v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$。従って共通部分から入口への像は [中間次元手術の直交商](#thm-surg4-middle-surgery) の完全列計算により $a^\perp=\mathbb Qa\oplus\mathbb Qc\oplus\mathbb Qd$ です。出口の円板境界は $a$ なので $\mathbb Qa$ で割り、$\bar c,\bar d$ が基底となります。両自己交叉は零、交換符号は $+1$ なので交叉行列は $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、次元は2です。整数基底では $s$ は整数なので $\lambda(2a,v)=2s$ は1になりません。$2a$ は自己交叉零ですが双曲対の相手を持ちません。標構付き埋め込みの存在もこの代数計算とは別です。
 <!-- solution-end -->
 
 ## 7. まとめ
