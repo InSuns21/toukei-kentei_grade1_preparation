@@ -126,11 +126,11 @@ chapters:
     title: "行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択"
   - id: ATG31
     path: textbook/volumes/dream_thater/計算系/ATG/ATG31
-    status: planned
+    status: completed
     title: "可換codeテンソル：Gaussian cut公式・押出しと射影順序"
   - id: ATG32
     path: textbook/volumes/dream_thater/計算系/ATG/ATG32
-    status: planned
+    status: completed
     title: "得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復"
   - id: ATG33
     path: textbook/volumes/dream_thater/計算系/ATG/ATG33

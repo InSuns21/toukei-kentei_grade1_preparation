@@ -1,0 +1,15 @@
+id: "ATG31"
+title: "可換codeテンソル：Gaussian cut公式・押出しと射影順序"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG30","MMX9","GRP2","FLD2","TSP12","F0-00D2B"]
+official_scope: []
+learning_objectives: ["群符号の切断階数を剰余類から導く","線分とゾノトープの押出し公式を証明する","射影順序の桁を構成し価格を上下から評価する","Gaussian切断公式を導出し具体配置で計算する"]
+definitions: [{"id":"ATG31-DEF-01","name":"可換群符号テンソル"}]
+theorems: [{"id":"ATG31-PROP-01","name":"群符号の切断階数"},{"id":"ATG31-LEM-01","name":"線分押出し公式"},{"id":"ATG31-LEM-02","name":"射影順序の独立桁"},{"id":"ATG31-PROP-02","name":"射影順序の価格公式"},{"id":"ATG31-THM-01","name":"Gaussian切断公式"}]
+canonical_examples: ["偶数パリティ符号","二層押出し","二つの射影順序"]
+problem_patterns: ["ATG31-A01","ATG31-A02","ATG31-A03","ATG31-A04","ATG31-B01","ATG31-B02","ATG31-B03","ATG31-B04","ATG31-C01","ATG31-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":10,"exercises":5,"review":3}

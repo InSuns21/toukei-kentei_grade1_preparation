@@ -1,0 +1,42 @@
+chapter: ATG31
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG30","MMX9","GRP2","FLD2","TSP12","F0-00D2B"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.abelian-code-tensor
+    name: "可換群符号テンソル"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（可換群符号テンソル）"]
+    requires: ["algebra.group-kernel","algebra.group-image"]
+  - id: arithmetic-tensor.code-cut-rank
+    name: "群符号の切断階数"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（群符号の切断階数）"]
+    requires: ["arithmetic-tensor.abelian-code-tensor","algebra.coset-partition"]
+  - id: arithmetic-tensor.code-segment-extrusion
+    name: "線分押出し公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（線分押出し公式）"]
+    requires: ["arithmetic-tensor.abelian-code-tensor","matrix-exponent.placement-convexity","matrix-exponent.specialization-price","tensor.strassen-duality","matrix-exponent.copy-increment","matrix-exponent.flat-law"]
+  - id: arithmetic-tensor.code-successive-digits
+    name: "射影順序の独立桁"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（射影順序の独立桁）"]
+    requires: ["arithmetic-tensor.abelian-code-tensor","algebra.coset-partition"]
+  - id: arithmetic-tensor.code-projection-order
+    name: "射影順序の価格公式"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（射影順序の価格公式）"]
+    requires: ["arithmetic-tensor.code-successive-digits","arithmetic-tensor.code-segment-extrusion","measure.dominated-convergence-theorem"]
+  - id: arithmetic-tensor.gaussian-code-cut
+    name: "Gaussian切断公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Gaussian切断公式）"]
+    requires: ["arithmetic-tensor.code-cut-rank","arithmetic-tensor.code-projection-order"]

@@ -1,0 +1,42 @@
+chapter: ATG32
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG31","MMX9","LA3E","F0-02C6","MT5","F0-00D2B","F0-00P6","OPT2"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.scored-exterior-sector
+    name: "得点付き外積の次数成分"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（得点付き外積の次数成分）"]
+    requires: ["matrix-exponent.compatible-system"]
+  - id: arithmetic-tensor.exterior-finite-error
+    name: "色分割による有限長誤差"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（色分割による有限長誤差）"]
+    requires: ["arithmetic-tensor.scored-exterior-sector","matrix-exponent.price-rules","matrix-exponent.wire-transport"]
+  - id: arithmetic-tensor.exterior-list-submodular
+    name: "列の張る空間と共通入力の劣モジュラ性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（列の張る空間と共通入力の劣モジュラ性）"]
+    requires: ["arithmetic-tensor.exterior-finite-error","matrix-exponent.placement-convexity"]
+  - id: arithmetic-tensor.exterior-common-segment
+    name: "全列に共通の線分を加える公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（全列に共通の線分を加える公式）"]
+    requires: ["arithmetic-tensor.exterior-list-submodular"]
+  - id: arithmetic-tensor.exterior-logistic-scalar
+    name: "階数1のロジスティック支持関数公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（階数1のロジスティック支持関数公式）"]
+    requires: ["arithmetic-tensor.exterior-common-segment","functional.hahn-banach-theorem","measure.riesz-markov-positive","measure.dominated-convergence-theorem","prob.levy-continuity-theorem-finite-dimensional"]
+  - id: arithmetic-tensor.scored-exterior-basis-max
+    name: "得点付き外積の基底最大値公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（得点付き外積の基底最大値公式）"]
+    requires: ["arithmetic-tensor.exterior-logistic-scalar","arithmetic-tensor.exterior-list-submodular","arithmetic-tensor.exterior-finite-error","matrix-exponent.flat-law"]
