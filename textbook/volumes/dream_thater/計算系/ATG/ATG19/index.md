@@ -29,7 +29,7 @@ $$
 Y^2=2(2^2+6^2)=80.
 $$
 
-内部添字は計8個です。同じ総幅でも幅4と4ならエネルギーは64になります。質量の和が1の場合、Cauchy–Schwarz の不等式を $b_e/\sqrt{p_e}$ と $\sqrt{p_e}$ に適用すると
+内部添字は計8個です。同じ総幅でも幅4と4ならエネルギーは64になります。質量の和が1の場合、[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) の不等式を $b_e/\sqrt{p_e}$ と $\sqrt{p_e}$ に適用すると
 
 $$
 \left(\sum_e b_e\right)^2\le
@@ -92,7 +92,7 @@ $$
 
 $\sqrt J<\lambda<\lambda'<\sqrt{J'}$ を選びます。非負の $p$ 単位球面を各成分について上向きに有理格子へ丸めます。有限集合上の丸め誤差は格子幅を小さくすれば一様に小さくなります。正の $\epsilon$ と格子を選び、丸めた全ての $v$ が $\sqrt J\|v\|_p\le\lambda-2\epsilon$ を満たすようにします。
 
-$t=(\sum_{\rm sup}q_e d_e^2)^{1/2}$ と置きます。仮定とCauchy–Schwarz により
+$t=(\sum_{\rm sup}q_e d_e^2)^{1/2}$ と置きます。仮定と[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) により
 
 $$
 \sum_{\rm dem}v_e d_e
@@ -108,7 +108,7 @@ $$
 
 を満たします。$t=0$ なら需要値も0です。全てのスペクトル点に対し同じ有限候補リストが使えます。
 
-分母を共通整数 $\mathfrak d$ で払い、整数幅 $\mathfrak d v,\mathfrak d u'$ を持つwire積にします。価格の対数の不等式を指数関数で戻し、[精度独立のwire置換テンプレート](../ATG12/index.md#thm-atg12-wire-templates) を冪 $m/\mathfrak d$ に適用します。通常項は高々 $m/\mathfrak d$ 個の供給候補の積です。候補を連結すると幅ベクトルが加算されます。二つのベクトル $(a_e/\sqrt{q_e})_e,(b_e/\sqrt{q_e})_e$ にCauchy–Schwarzの不等式を使うと
+分母を共通整数 $\mathfrak d$ で払い、整数幅 $\mathfrak d v,\mathfrak d u'$ を持つwire積にします。価格の対数の不等式を指数関数で戻し、[精度独立のwire置換テンプレート](../ATG12/index.md#thm-atg12-wire-templates) を冪 $m/\mathfrak d$ に適用します。通常項は高々 $m/\mathfrak d$ 個の供給候補の積です。候補を連結すると幅ベクトルが加算されます。二つのベクトル $(a_e/\sqrt{q_e})_e,(b_e/\sqrt{q_e})_e$ に[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を使うと
 
 $$
 \|a+b\|_q^2
@@ -195,7 +195,7 @@ $$
 E\ge3(AU^2+BV^2)/4+CD^2+MN^2.
 $$
 
-比較三角形 $CMN$ の対応する分点間距離は $MN/3$ なので $UV\le MN/3$。従って $AB\le AU+BV+MN/3$ です。重み付きCauchy–Schwarz の係数は $4/3+4/3+1/9=25/9$。よって
+比較三角形 $CMN$ の対応する分点間距離は $MN/3$ なので $UV\le MN/3$。従って $AB\le AU+BV+MN/3$ です。重み付き[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) の係数は $4/3+4/3+1/9=25/9$。よって
 
 $$
 AB^2/3\le\frac{25}{27}\left(3(AU^2+BV^2)/4+MN^2\right).
@@ -252,7 +252,7 @@ $$
 
 新位置は $n'=n/K$ 個、各位置には $A,B$ がそれぞれ $dQ$ 回出現します。太い $D$ は入出辺から $dK/2$ 回、細い $D$ は $dK/4$ 回です。後者は各スロットに均等で、配置2では各入辺の固定変位に従って移されるため各位置の総数は保たれます。従って $D^*$ も $dQ$ 回です。
 
-束の質量は $(K/4)p=Qp/3$ なので、束ねる際のCauchy–Schwarz と均等分割の端数評価から、全需要エネルギーは $Y^2+O(n^2)$ 以下です。[局所置換の二乗幅評価](#lem-atg19-motif-energy) を相対質量に適用し、各結果を $1/p$ 倍して足します。モチーフ数は $O(n)$ ですから、$31/16<J_s'<2$ に対し供給エネルギーは
+束の質量は $(K/4)p=Qp/3$ なので、束ねる際の[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) と均等分割の端数評価から、全需要エネルギーは $Y^2+O(n^2)$ 以下です。[局所置換の二乗幅評価](#lem-atg19-motif-energy) を相対質量に適用し、各結果を $1/p$ 倍して足します。モチーフ数は $O(n)$ ですから、$31/16<J_s'<2$ に対し供給エネルギーは
 
 $$
 J_s'Y^2+O(n^2m^2+n\sum f^2).
@@ -512,7 +512,7 @@ $$
 (f-C(L+1)U)_+\le C\sum_{x\in{\rm list}}(\ell(x)-U)_+.
 $$
 
-再びCauchy–Schwarz と使用回数上界を使うと最後の式を得ます。定数を全評価に共通な $A_r$ へ拡大しても不等式は保たれます。
+再び[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) と使用回数上界を使うと最後の式を得ます。定数を全評価に共通な $A_r$ へ拡大しても不等式は保たれます。
 <!-- proof-end -->
 
 補正重みの二乗和がまだ残っています。例えば総重み100が一か所に集まれば二乗和は10000、10か所へ10ずつ分かれれば1000です。次講では開いた添字を壊さずに複製を再梱包し、この集中を制御します。

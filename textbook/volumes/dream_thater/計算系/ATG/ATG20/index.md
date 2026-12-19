@@ -115,7 +115,7 @@ $$
 \mathbb E_M\chi_u(M(g_1+g_2)).
 $$
 
-$u=0$ の項は旧行平均の積です。非自明文字の和の絶対値は $1/R$ とCauchy–Schwarz、正規直交展開の二乗和保存により
+$u=0$ の項は旧行平均の積です。非自明文字の和の絶対値は $1/R$ と[Cauchy–Schwarz](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)、正規直交展開の二乗和保存により
 
 $$
 R^{-1}\bigl(\mathbb E_l F_1(l)^2\bigr)^{1/2}
