@@ -2,7 +2,11 @@
 
 [共有添字積の二誤差定理](../ATG15/index.md#thm-atg15-two-error) は、小さいFrobenius相対誤差と大きい整除指数を持つ合同誤差を同時に許しながら共有ラベルの幾何費用を下から評価しました。数体の跡から得る近似には、補正テンソルの構造が分からず、分母も成長する場合があります。この講では形状だけで補正の費用を抑え、テンソル冪のコピー当たりの評価へ移ります。最後に、対向座標のwireでは分母に対するより鋭い評価ができる理由を説明します。
 
-一次資料：[Arithmetic tensor geometry, §1.3, §8.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L225-L306)、[対向座標の評価](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L2467-L2528)。以下 $\log$ は底2、$k\ge1$ とし、[modularスペクトル平坦空間](../ATG11/index.md#def-atg11-modular-space) の $k$ 次元版が存在すると仮定します。係数体 $F$ は $\mathbb R$ または $\mathbb C$ とします。前講と同じく、通常価格系の上限を $\mathcal P_k$、共有添字積の幾何費用を $w(Y)$、[Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) を $\Delta(S)$ とします。平面の場合は $F=\mathbb C,k=2$ を代入します。存在証明は後続の課題です。
+一次資料：[Arithmetic tensor geometry, §1.3, §8.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L225-L306)、[対向座標の評価](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L2467-L2528)。
+
+以下 $\log$ は底2、$k\ge1$ とし、[modularスペクトル平坦空間](../ATG11/index.md#def-atg11-modular-space) の $k$ 次元版が存在すると仮定します。係数体 $F$ は実数体または複素数体とします。
+
+前講と同じく、通常価格系の上限を $\mathcal P_k$、共有添字積の幾何費用を $w(Y)$、[Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) を $\Delta(S)$ とします。平面の場合は $F=\mathbb C,k=2$ を代入します。存在証明は後続の課題です。
 
 ## 1. 形状だけで補正費用を評価する
 
