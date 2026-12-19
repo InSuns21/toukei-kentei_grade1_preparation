@@ -1706,3 +1706,37 @@ Ma,Mb>0,6ℓ|Ma,gcd(Ma,Mb)=1 とし f と全補正 g_γ が level MaMb、γ∈Γ
 [JTranslatesLevelAndScalarMod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/JTranslatesLevelAndScalarMod.lean) の lev_and_scalar。G₁=diag(Mb,1)、G₂=diag(1,Mb)、G₃=[[1,1],[0,Mb]] の j translate は level Mb（従って MaMb）。γ=[[a,b],[c,d]]∈Γ(Mb) なら各 G_i γ G_i⁻¹ の成分は整数、det=1 なので j の不変性から translate を固定。具体的に G₁ では c/Mb、G₂ では b/Mb、G₃ では (b+d−a−c)/Mb が整数。逆に translate を固定すると G_iγ=λ_iσ_iG_i、σ_i∈SL₂(Z),λ_i∈Q^× となる j-stabilizer 入力を使い、det の比較から λ_i²=1。第1、第2の成分から Mb|c,b、第3の上段2成分の差から Mb|(b+d−a−c)。従って mod Mb で γ は scalar aI、a²=1。τ(q)=id なら3 translate を固定するから q²=I。これが3節の作用の核の条件。以上で exists_invariant を適用し、f⁴h^m が Γ(Ma) 不変となる。第27回のその後の prime-to-ℓ orbit product と結合する。
 
 **判定。** 中心拡大の2乗補正、transfer の有限指数、split/non-split torus、CRT による合成、平方 cocycle と非忠実右作用に対する Hilbert 90、2×2 還元全射、j translate の行列成分と最終4乗降下を再計算した。第27回の4乗補正の内部保留を解消する。j-stabilizer の解析的供給、関数体の同定、全外部原典との対応は引き続き残る。Kato 全体・Pin7全経路の完了とは判定しない。PLANのみ追記、講義・manifest・規約は不変。同一担当者による再計算と別観点照合、第三者独立査読と外部Lean全再ビルドは承認済みの完了条件外。
+
+### 横断監査第31回（2026-12-20）：ULim の核と有限生成逆極限の構成
+
+固定版40e56bab。第7回までのパッチング供給の監査を補い、[UltraDefs.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/UltraDefs.lean)、[Imports.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/Imports.lean)、[ULimKer.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/ULimKer.lean)、[ULimTrans.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/ULimTrans.lean)、[TowerFin.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/TowerFin.lean)、[TowerCompl.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/TowerCompl.lean) の本体を再計算する。以下 R は可換環、F は自然数上のフィルターで F≤atTop、M_N は R 加群、I_j は降下するイデアル列。F の順序は F における eventually が atTop の eventually を含む向き。有限生成と有限集合、自由加群と有限生成加群を区別する。
+
+#### 1. ULim の定義と対角精度
+
+uNull は直積 Π_N M_N のうち各 j について F-eventually p_N∈I_jM_N となる列。各固定 j で二つの eventually の共通部分を取れば和について閉じ、スカラー倍も閉じるので部分加群。ULim はこの部分加群で割った商であって通常の逆極限とは別物。商写像 [p] は全射、[p]=0 iff ∀j ∀^F N, p_N∈I_jM_N。I_j⊂I'_j と各 N の R 線形写像 f_N があれば f_N(I_jM_N)⊂I'_jM'_N なので成分写像は商へ降りる。I_j=0 の UProd では eventually p_N=0 が零判定。pure i₀ の場合だけ評価 p↦p_i₀ が直接同型となる。
+
+exists_diag：∀j ∀^F N P(j,N) とする。固定 j について有限集合 {0,…,j} の共通部分を取ると ∀^F N ∀i≤j P(i,N)。ν(N)=max{t≤N:∀i≤t P(i,N)}（空集合のとき0）と定義する。固定 j に対して N≥j と上の有限共通部分が eventually 成立するので ν(N)≥j が eventually 成立。P(0,N) も eventually 成立するので非空の枝で最大元の性質から全 i≤ν(N) の P(i,N) が成り立つ。従って ν→∞ と増加精度での条件が同時に得られる。ν が単調である必要はなく、無限個の eventually を一度に交差させてはいない。
+
+#### 2. 有限生成イデアルとの交換と遷移核
+
+a=(g₁,…,g_t) を固定の有限生成イデアルとする。任意の加群 M で aM の元は Σ_i g_i q_i と書ける。実際、一般の生成項 r x（r=Σ_i g_i b_i）を Σ_i g_i(b_i x) とし、有限和を各 i で集める。ULimKer の結論は
+    [p]∈a ULim(F,I,M) ⇔ ∀j ∀^F N, p_N∈(a+I_j)M_N.
+順方向は [p]=Σ_i g_i[q_i] の代表を取れば p_N−Σ_i g_i q_{i,N}∈I_jM_N が eventually。逆方向は P(j,N) を右辺の条件に取り、ν(N) の精度で p_N=y_N+z_N、y_N=Σ_i g_i q_{i,N}∈aM_N、z_N∈I_{ν(N)}M_N と分解する（条件が成立しない N では q=0 を選ぶ）。固定 j で ν(N)≥j と分解条件が eventually なので z_N∈I_jM_N。従って [p]=Σ_i g_i[q_i]。生成元が N に依存する無限集合ではこの有限和による証明は使えない。
+
+b⊂a、U_b=ULim(F,b+I_j,M)、U_a=ULim(F,a+I_j,M) とする。代表を変えずに送る q:U_b→U_a は全射。a+(b+I_j)=a+I_j なので q([p])=0 iff [p]∈aU_b。さらに a+(a+I_j)=a+I_j から aU_a=0。これを a=Y^k,b=Y^(k+1)（Y=(y_s)、添字集合有限）で使用すると、遷移 U_(k+1)→U_k の核は Y^k U_(k+1)、Y^k U_k=0。I_j=m^j であり j と k は別の精度。
+
+#### 3. 完備環上の逆極限の有限生成性
+
+TowerFin の仮定は R が a-adically complete、π_k:P_(k+1)→P_k が全射、ker π_k=a^kP_(k+1)、a^kP_k=0、P_1 が有限生成。k=0 では a^0=R より P_0=0。P_1 の r 個の生成元から E=R^r→P_1 を全射とし、E の自由性で順に π_k に沿って持ち上げる。ψ_k:E→P_k が互換になる。各 ψ_(k+1) の像 S は、ψ_k の全射性から P_(k+1)=S+a^kP_(k+1)⊂S+aP_(k+1)（k≥1）。P=S+aP なら P=S+a^iP を i について帰納（aS⊂S）。a^(k+1)P=0 なので S=P。従って全 ψ_k は全射。通常の Nakayama の補題の Jacobson radical 条件を暗黙に追加せず、冪零性で消去している。
+
+K_k=ker ψ_k とおく。互換性で K_(k+1)⊂K_k、a^kE⊂K_k。v∈K_k なら ψ_(k+1)(v)∈a^kP_(k+1)=ψ_(k+1)(a^kE)（全射性による）。従って v=g+h、g∈a^kE,h∈K_(k+1)。ゆえに K_k=a^kE+K_(k+1)（逆包含も明らかな二包含から確認）。M=lim← P_k を互換列の部分加群とし、φ:E→M、v↦(ψ_k(v)) を作る。m=(m_k)∈M に対し ψ_0(s_0)=m_0=0 として s_0=0。ψ_n(s_n)=m_n のとき ψ_(n+1)(t)=m_(n+1) を選ぶと t−s_n∈K_n。上の分解で t−s_n=g+h として s_(n+1)=s_n+g。よって ψ_(n+1)(s_(n+1))=m_(n+1)、s_(n+1)−s_n∈a^nE。n≤m なら差は a^nE に入り Cauchy。有限自由 E は各座標の完備性から precomplete（a^nE は全座標が a^n に属す部分加群）。lim s_n=s を取ると s_n−s∈a^nE⊂K_n、全 n で ψ_n(s)=m_n。φ は全射、M は有限生成。M が自由とはまだ言えない。
+
+#### 4. 逆極限の射影核を正確に同定
+
+q_k:M→P_k は座標射影、q_kφ=ψ_k なので全射。a^kP_k=0 より a^kM⊂ker q_k。逆向きは tf_key を使う。q_k(x)=0、φ(v)=x とすれば v∈K_k。v=w₀ とし w_j∈K_(k+j) を z_j+w_(j+1)、z_j∈a^(k+j)E と分解。v−Σ_{i<j}z_i=w_j。部分和 S_j の差は a^jE に入る（k≥0 から a^(k+i)⊂a^i）。完備性で z を S_j−z∈a^jE となるよう選ぶ。特に S_k∈a^kE と S_k−z∈a^kE より z∈a^kE。各 n について v−z=w_n+(S_n−z)∈K_n（w_n∈K_(k+n)⊂K_n、a^nE⊂K_n）。従って φ(v−z)=0、x=φ(z)∈a^kM。結論 ker q_k=a^kM。全 q_k(x)=0 なら互換列の全成分0なので x=0。特に ∩_k a^kM=0。一般の有限生成加群の完備性を無条件に仮定せず E の具体的な持ち上げで核を確認した。
+
+#### 5. 元の環が完備でない場合
+
+TowerCompl で a は有限生成、A=AdicCompletion_a R、a_A=aA。a^kP_k=0 から P_k は R/a^k 加群、評価 A→R/a^k を通して A 加群。A の元 s について、mod a^(k+1) の代表 r∈R は mod a^k の代表にもなるため π_k(sx)=π_k(rx)=rπ_k(x)=sπ_k(x)。元の R 線形遷移は A 線形でもある。R からのスカラー制限と A の作用の整合は評価の乗法性で従う。任意の A 加群 N について a_A^kN=a^kN（(aA)^k=a^kA、(ra)x=r(ax) による有限和の両包含）。従って核と冪零条件は A 上に移り、P_1 の R 生成元は A 生成元でもある。a の有限生成性から A が a_A-adically complete という Mathlib の AdicCompletion.isAdicComplete_self を使用して4節の定理を適用。得た M は A 上有限生成、R 上の射影核も a^kM と同定できる。R 上での有限生成性は結論に含まれない。
+
+**判定。** ULim の商・零判定、有限精度の対角選択、有限生成イデアルと商の交換、遷移の全射性と核、TowerFin の自由加群からの持ち上げ・Cauchy 列・射影核、TowerCompl のスカラー拡大を再計算し、別観点で量化順・添字・有限性を照合した。AdicCompletion.isAdicComplete_self 等の Mathlib 基礎定理は入力として区別する。次は Patched の局所化・準正則列・近似消滅と同一加群への接続を扱う。Kisin/Thorne 原典との全同定、変形環と自由性の供給は残る。PLANのみ追記、講義・manifest・規約は変更しない。同一担当者の再計算・再読であり、第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
