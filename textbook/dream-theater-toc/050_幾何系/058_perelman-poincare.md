@@ -27,3 +27,5 @@
 24. [PCP24 極小曲面／minimax幅の定義と正値性](textbook/volumes/dream_thater/幾何系/PCP/PCP24/index.md)
 25. [PCP25 球面積の変分・Gauss–Bonnet・幅の微分不等式](textbook/volumes/dream_thater/幾何系/PCP/PCP25/index.md)
 26. [PCP26 手術を跨ぐ幅の制御・掃引族の変形](textbook/volumes/dream_thater/幾何系/PCP/PCP26/index.md)
+27. [PCP27 有限時間消滅：微分不等式の積分と位相条件](textbook/volumes/dream_thater/幾何系/PCP/PCP27/index.md)
+28. [PCP28 消滅した成分の位相分類・連結和復元](textbook/volumes/dream_thater/幾何系/PCP/PCP28/index.md)
