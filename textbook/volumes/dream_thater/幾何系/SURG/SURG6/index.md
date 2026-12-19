@@ -57,7 +57,7 @@ $$
 を得ます。右辺から階数を分離すれば主張の第二式です。
 <!-- proof-end -->
 
-例えば $S^2$ の接束は非自明ですが、$TS^2\oplus\varepsilon^1\cong\varepsilon^3$ です。[球面上の法束の貼付判定](../SURG3/index.md#prop-surg3-clutching) の直後で見た $TS^2$ の回転の巻き数は絶対値2でした。接束の非自明性と安定自明性は両立します。
+例えば $S^2$ の接束は非自明ですが、$TS^2\oplus\varepsilon^1\cong\varepsilon^3$ です。[球面上の法束の貼付判定](../SURG3/index.md#prop-surg3-clutching) の直後で見た $TS^2$ の回転ループの[円周ループの巻き数](../../ATOP/ATOP6/index.md#def-atop6-winding-number)は絶対値2でした。接束の非自明性と安定自明性は両立します。
 
 ## 2. 多様体の写像に束の情報を付ける
 
@@ -244,7 +244,7 @@ $TM\oplus E\cong\varepsilon^{10}$、$TM\oplus F\cong\varepsilon^{13}$ です。�
 <!-- solution-start -->
 **詳細解答**
 
-直交分解から $p(TM)p(\nu_M)=1$ です。法同型は安定同型なので直和公式により $p(\nu_M)=f^*p(\xi)$。次数4の部分は $p_1(TM)+f^*(2u)=0$ です。よって $p_1(TM)=-2f^*u$ です。
+[安定法束の一意性](#thm-surg6-normal-unique) の直交分解から $p(TM)p(\nu_M)=1$ です。法同型は安定同型なので[実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) により $p(\nu_M)=f^*p(\xi)$。次数4の部分は $p_1(TM)+f^*(2u)=0$ です。よって $p_1(TM)=-2f^*u$ です。
 <!-- solution-end -->
 
 <a id="ex-surg6-b03"></a>
