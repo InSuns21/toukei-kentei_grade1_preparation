@@ -51,3 +51,5 @@
 48. [RHP48 Kisin・Wach加群と整数theta合同](textbook/volumes/dream_thater/代数系/RHP/RHP48/index.md)
 49. [RHP49 K1の二経路・K理論とエタール比較の原典](textbook/volumes/dream_thater/代数系/RHP/RHP49/index.md)
 50. [RHP50 素数窓の一シフト判定と疎な標本化](textbook/volumes/dream_thater/代数系/RHP/RHP50/index.md)
+51. [RHP51 外部定理の適用・測度・定数の総合照合](textbook/volumes/dream_thater/代数系/RHP/RHP51/index.md)
+52. [RHP52 全経路の同時性と自然言語証明の完成判定](textbook/volumes/dream_thater/代数系/RHP/RHP52/index.md)
