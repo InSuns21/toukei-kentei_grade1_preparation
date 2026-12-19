@@ -1004,3 +1004,50 @@ Poitou–Tate の末尾写像 t に対し ker t=im res⊆ker q'。C の各元 c 
 [TranslDD.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/TranslDD.lean) の mk2(P,Z) は DD の ε'_j 成分 P_j と η 成分 Z のみを持つ。DD.epM(Y)·mk2(P,Z)=mk2(0,ΣY_jP_j)、逆順は mk2(0,ΣP_jY_j)。したがって基底変換後の η 成分は W⁻¹(Z+Σ[Y_j,P_j])W（符号は原版の wi1·mk2·w1 に対応）。P_j が偶、Y_j が奇なら交換子は奇で、型保存基底変換後の対角成分は 0。[Transl.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/Transl.lean) はこの係数・ブロック構成、ℓ 上の triN、ℓ 外の urLift、複素共役での補正を translGen に渡す。従って二次障害を消去した cocycle を実際の変形条件に移す経路を確認した。
 
 判定：局所条件を保持する完全性、Poitou–Tate による余核評価の使用条件、二次障害の移送を再計算。CohP の外部定理供給の全監査、RootEquality.unrBare の上流、変形環・極限加群との全接続は残る。今回も PLAN の監査証拠を追記するのみ。第三者独立査読と外部 Lean 全再ビルドは除外済み。自己検算と別観点での読み直しを行い、定理の無条件成立や PLAN 完了を宣言しない。
+
+### 横断監査第15回（2026-12-19）：Kato の平滑化と Hodge–Tate 合同の組立て
+
+第12・13回で残した PCVB-V4/D-12 の局所表示・係数合同を追う。固定 Lean 版 40e56bab の [SmoothedZetaClassHodgeTateLawStatement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/SmoothedZetaClassHodgeTateLawStatement.lean) と [SmoothedZetaClassHodgeTateLaw.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SmoothedZetaClasses/SmoothedZetaClassHodgeTateLaw.lean) を照合。実装は K5.top で、[Imports.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SmoothedZetaClasses/Imports.lean) が law_of_inputs に K5.hco と exists_pres_smoothed を渡す。Euler 系の存在を仮定する h4 とこの h5 は別責務である。
+
+#### 1. 同一の入力・固定指数・二種類の局所法則
+
+[IsZetaSystemFixedExponent.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsZetaSystemFixedExponent.lean) では c₀ は r,n の前で固定し、各 r,n で Betti 側の lift bB と整数係数の余境界 b を取る。近似式は Y_r(s,y) ≡ YfB_r(s,y)+ρ_K(s)b(y·cyc(s)⁻¹)−b(y) (mod ℓ^n)。単に Y_r が有限レベルに存在するだけではない。[IsZWc](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsZetaSystemFixedExponent.lean) は同じ c₀ を用いる Y^x の有限和 Y=Σ_x cw(x)Y^x。第15回の h5 はこの Y、ShCoc、有限集合固定による一様合同、係数環への所属、j の valuation 比較、IsLamFR2 を入力とする。
+
+[HtCoLOfEq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/HtCoLOfEq.lean) の HTCoL は慣性かつ cyc mod ℓ^m=1 の s で ℓ^c Z_m(s,y) ≡ ℓ^c h·lamv(s)+Σ_i o_i(j(s w_i)−j(w_i)) (mod ℓ^m) を要求し、o_i は FixIc かつノルム≤1、w_i も |j(w_i)|≤1。[HTPresNuOfPolys.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/HTPresNuOfPolys.lean) は一方で慣性固定の整数係数 P_i、P_i(ζ)≠0、KumPres と係数環を要求する。HTLawCsOfCoef は互換な原始根列 ζ_m、レベルごとの同じ多項式データに対する全原始指標の合同を組み合わせる。HTCoL の存在だけから HTLaw や非零性は出ない。
+
+#### 2. 平滑化による局所単元表示
+
+[SmoothedPresOfShCoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SmoothedPresOfShCoc.lean) を再計算。ρ_K が分解群上で上三角、可逆なので下右成分 ν(s)≠0、慣性上では ν=1。下成分 z_s(y)=Y_m(s,y)_1 は z_{st}(y)=z_s(y)+ν(s)z_t(y cyc(s)⁻¹)。H=I∩ker(cyc mod ℓ^m)、d₀ と ℓ が互いに素として u=d₀ mod ℓ^m。円分指標の慣性上全射を用いて ρ∈I, cyc(ρ)=u, ρζ=ζ^d₀ を選ぶ。s∈H では ν(s)=ν(ρ)=ν(ρ⁻¹)=1。すると
+- z_{ρ⁻¹sρ}(1)=z_{ρ⁻¹}(1)+z_{sρ}(u)
+- z_{sρ}(u)=z_s(u)+z_ρ(u)
+- 0=z_1(1)=z_{ρ⁻¹}(1)+z_ρ(u)
+
+より z_s(u)=z_{ρ⁻¹sρ}(1)。H は ρ の共役で保たれる。係数座標 crd mod ℓ^m を取り、H 上の加法的かつ開部分群で消える座標を Kummer 指標として実現する。元 U_i∈Ω^H×、ℓ^m 乗根 V_i を取ると s(V_i)/V_i=ζ^{a_i(s)}。平滑化した元 W_i=U_i/ρ(U_i) は非零、分解群が valuation を保つので valuation(W_i)=1、共役で H 固定。根 V_i/ρ(V_i) の s による比は ζ^{a_i(s)−d₀a_i(ρ⁻¹sρ)}。従って平滑化係数は d₀ であり d₀⁻¹ ではない。HTPres に必要な P_i(ζ)=W_i は CycIne.exists_poly_of_fixed から供給し、P_i の全係数は A に入り I 固定。有限座標の合同を超距離不等式で合成し、平滑化 Z_s(y)=Y_s(y)_1−d₀Y_s(yu)_1 の表示を得る。単元性は元 U_i に仮定せず比に対して導出した。cw=0 の分岐は Y=0 なので空の表示で処理される。
+
+ここで用いた慣性上の円分全射・KumFix.exists_kumVal・係数座標・CycIne.exists_poly_of_fixed の構成は原版呼出しを確認したが、各定理の証明本体はこの回で全件閉じていない。
+
+#### 3. diamond 平均と係数の精度
+
+[CmValuationNewformCongruence.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/CmValuationNewformCongruence.lean) の inChi_avg。Δ=(Z/NZ)×、M=|Δ|>0、χ:Δ→Z_ℓ×、u(δ)=χ(δ)⁻¹。fχ=Σ_δ u(δ)D_δ f。D_d fχ=Σ_δ u(δ)D_{δd}f=χ(d)Σ_γ u(γ)D_γ f。従って fχ は InChi に入る。pr(D_δ f)=χ(δ)pr(f) より pr(fχ)=M pr(f)。ここでは M を ℓ 進単元と仮定しない。[IsLamFR2.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsLamFR2.lean) の diamond 同変性と IsLamFR を両方必要とする。
+
+有限支持 S の λ_i=lam(1_i) に対し |λ_i|≤ℓ^k を一様に選ぶ。ℓ^kλ_i は整数ノルム。さらに |ℓ^v|≤|M| を選ぶと |ℓ^v/M|≤1。fχ の theta 級数の係数合同は各 u(δ) を Z_ℓ の mod ℓ^n の整数代表で近似して加える。各係数が整数ノルムなら誤差≤ℓ^-n、有限和の項数で精度が悪化しない。per(n) は単位ノルム、Cg(n,per(n+1),per(n)) なので任意 n≥m に対し |per(n)−per(m)|≤ℓ^-m（望遠和の最大値）。完備性や極限 per(∞) をこの計算には要求しない。
+
+[Hco.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SmoothedZetaClasses/Hco.lean) は c₁,κ'≠0 を thdiam から取り、c'=c₁+k+v、κ₀=κ'/M≠0 と固定する。対象 m,s,y とは独立に c' を選ぶ。補助量 E=(ℓ^c₀ κ')Σ_δ χ(δ)⁻¹ lam(ℓ^m Qf_δ) のノルムに応じて k_E を選び n=m+k_E+c_L と深くする。これにより n−c_L≥m、|Eℓ^n|≤ℓ^-m。ここで E によって変化するのは近似深さ n で、結論の損失 c' ではない。λ の支持、χ の逆元、固定係数性、整数ノルムが各補正係数に保存されることを確認。
+
+#### 4. 合同 chain の中間式
+
+同ファイル chain の記号を用いる。μ=ℓ^m、ν=ℓ^n、|μ|<1、|v|,|u|,|P|,|C|,|lc|≤1、|p_n|=|p_m|=1。t=a(1+μv)+νu。仮定は |Y−P|,|F−p_nP|,|lcF−lcEt−C|,|p_n−p_m|,|Eν|≤|μ|。まず |1+μv|=1。恒等式
+    lcEa(1+μv)=lc(F−p_nP)+lc p_nP−C−(lcF−lcEt−C)−lc u Eν
+の各項がノルム≤1 なので |lcEa|≤1。従って
+    p_np_m[lcY−lc p_m⁻¹Ea−p_n⁻¹C]
+      =p_np_m lc(Y−P)−p_m lc(F−p_nP)
+       +p_m(lcF−lcEt−C)+p_m lcEa vμ+p_m lc uEν−lcEa(p_n−p_m).
+各項が |μ| 以下、左の前因子は単位ノルム。これで |lcY−lc p_m⁻¹Ea−p_n⁻¹C|≤|μ| を得る。Hco における Y=M·Y_m(s,y)_1、P=M·pr(f)_1、lc=ℓ^(c₁+k)、a=lamv(s) の代入後、ℓ^v/M を掛けても精度が落ちず、c' と κ₀ を含む HTCoL が得られる。E 単独のノルム≤1 を仮定する誤った簡略化を避けた。
+
+#### 5. 指標の移動と Hodge–Tate law の接続
+
+[SumTranslate.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SumTranslate.lean) の law_of_inputs。各 m で γ≡d₀ mod ℓ^m, γ≡1 mod N、β(y)≡y mod ℓ^m, β(y)≡1 mod N を CRT で選ぶ。β(yu⁻¹)γ は同じ代表条件を満たす。Σ_y ψ(y)V(β(y))=R が全代表選択で一定なら、y'=yu により
+    Σ_y ψ(y)V(β(y)γ)=ψ(u)⁻¹ Σ_y' ψ(y')V(β(y'u⁻¹)γ)=ψ(u)⁻¹R.
+従って平滑化した和は (1−d₀ψ⁻¹(d₀))R。χ(δ⁻¹)=χ(δ)⁻¹ は法 N の単元上で乗法性と周期性から従う。sum_chiVal で δ↔δ⁻¹ の置換、二重和交換、λ の線形性を使い、元の Fourier 和は −N^(2−k)·Gauss(ψ)·ψ⁻¹(N)·lam(up(χ-projection))。k=2e+1≥3、m≥1、ℓ∤Ncd、ψ 原始という条件を維持する。これを sum_translate と有限 x の cw 重み和に適用する。局所表示に同じ平滑化を用いるので、law_of_parts には hco、hpres、localGlue が揃う。得られる右辺は per に対応する単位列 v(m)、κ≠0、Gauss 和、ψ⁻¹(N)、平滑化因子を含む上記 Statement と一致する。−N^(2−k)≠0 は N>0 と標数0による。
+
+判定：h5 の平滑化・局所単元表示・diamond 平均・精度損失の固定化・指標移動の主要計算を再構成。thdiam 内部、sum_unitVal と pieceT_unitSet_muModel_smoothedSb の全展開、localGlue・law_of_parts の内部、Kummer/円分全射/多項式表示の上流、および h4 の Euler 系の実供給は残る。Pin7 の非零性は第12・13回の別経路と合わせる必要がある。第三者独立査読・外部 Lean 全再ビルドは完了条件外。PLAN のみ更新し、講義status・manifest・共通規約は不変。
