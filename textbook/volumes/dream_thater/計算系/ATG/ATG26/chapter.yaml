@@ -1,0 +1,15 @@
+id: "ATG26"
+title: "元の因子上の実行と帰納閉包：flat存在からII部の条件を消去"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG25","ATG21","ATG17","ATG16","ATG11","ATG15","ATG22"]
+official_scope: []
+learning_objectives: ["側履歴の分割検査と一意延長を導出する","多尺度配分とrail移動を計算し容量を検証する","自己入力による符号付き和の等式を証明する","二誤差の分母障壁による全次元の帰納と平面版の適用を説明する"]
+definitions: [{"id":"ATG26-DEF-01","name":"分散タスク計画"}]
+theorems: [{"id":"ATG26-LEM-01","name":"側履歴の分割検査"},{"id":"ATG26-LEM-02","name":"多尺度の因子配分"},{"id":"ATG26-THM-01","name":"元因子への計画実装"},{"id":"ATG26-THM-02","name":"自己入力による恒等表の抽出"},{"id":"ATG26-THM-03","name":"全有限次元のmodular平坦空間の存在"}]
+canonical_examples: ["共有メッセージと符号","多尺度配分","二誤差の帰納矛盾"]
+problem_patterns: ["ATG26-A01","ATG26-A02","ATG26-A03","ATG26-A04","ATG26-B01","ATG26-B02","ATG26-B03","ATG26-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":11,"exercises":5,"review":3}

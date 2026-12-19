@@ -1,0 +1,42 @@
+chapter: ATG26
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG25","ATG21","ATG17","ATG16","ATG11","ATG15","ATG22"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.distributed-task-plan
+    name: "分散タスク計画"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（分散タスク計画）"]
+    requires: ["arithmetic-tensor.bounded-task"]
+  - id: arithmetic-tensor.side-trace-tiles
+    name: "側履歴の分割検査"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（側履歴の分割検査）"]
+    requires: ["arithmetic-tensor.distributed-task-plan","arithmetic-tensor.controller-recompression","arithmetic-tensor.unique-check-extension"]
+  - id: arithmetic-tensor.multi-coordinate-balancing
+    name: "多尺度の因子配分"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（多尺度の因子配分）"]
+    requires: ["arithmetic-tensor.side-trace-tiles"]
+  - id: arithmetic-tensor.original-factor-execution
+    name: "元因子への計画実装"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（元因子への計画実装）"]
+    requires: ["arithmetic-tensor.multi-coordinate-balancing","arithmetic-tensor.interval-routing","arithmetic-tensor.controller-input"]
+  - id: arithmetic-tensor.diagonal-identity
+    name: "自己入力による恒等表の抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（自己入力による恒等表の抽出）"]
+    requires: ["arithmetic-tensor.original-factor-execution","arithmetic-tensor.controller-recompression"]
+  - id: arithmetic-tensor.all-modular-flats
+    name: "全有限次元のmodular平坦空間の存在"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（全有限次元のmodular平坦空間の存在）"]
+    requires: ["arithmetic-tensor.diagonal-identity","arithmetic-tensor.controller-gap","arithmetic-tensor.coordinate-denominator-barrier","arithmetic-tensor.cube-test"]
