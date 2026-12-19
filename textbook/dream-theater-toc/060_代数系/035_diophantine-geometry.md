@@ -9,3 +9,5 @@
 6. [DIOG6 Weil高さ機械](textbook/volumes/dream_thater/代数系/DIOG/DIOG6/index.md)
 7. [DIOG7 正準高さ：反復極限とAbel多様体](textbook/volumes/dream_thater/代数系/DIOG/DIOG7/index.md)
 8. [DIOG8 Hermitian格子とArakelov次数](textbook/volumes/dream_thater/代数系/DIOG/DIOG8/index.md)
+9. [DIOG9 S整数とS単数](textbook/volumes/dream_thater/代数系/DIOG/DIOG9/index.md)
+10. [DIOG10 Thue方程式とRothの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG10/index.md)
