@@ -17,7 +17,7 @@ $B$ の像が $C$ に属する元だけを集めます。元の格子のうち�
 <!-- formal-statement-start -->
 > **定義（整数像部分格子と正規化指数費用）**
 >
-> 上の $N,C,B$ に対して、整数像部分格子 $N^{\mathrm{int}}$ と正規化指数費用 $\ell^{\mathrm{int}}$ を
+> 総虚数体 $F$（次数 $n=[F:\mathbb Q]$）上のHermitian格子 $N,C$、$d=\operatorname{rk}N>0$、$F$ 線形写像 $B:N_F\to C_F$ に対して、整数像部分格子 $N^{\mathrm{int}}$ と正規化指数費用 $\ell^{\mathrm{int}}$ を
  
 $$
 N^{\mathrm{int}}=\{x\in N:B(x)\in C\},\qquad
@@ -36,7 +36,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（指数による平均傾きの変化）**
 >
-> [整数像部分格子](#def-rhp53-integral-source) は有限指数で、$B$ が $C$ に値を取る $N$ の最大部分格子である。各埋め込みで複素化した包含は等長同型で、非零 $B$ の高さは変化しない。倍化した傾きでは
+> 総虚数体 $F$ 上のHermitian格子 $N,C$（$\operatorname{rk}N>0$）と $F$ 線形写像 $B:N_F\to C_F$ に対して、[整数像部分格子](#def-rhp53-integral-source) は有限指数で、$B$ が $C$ に値を取る $N$ の最大部分格子である。各埋め込みで複素化した包含は等長同型で、非零 $B$ の高さは変化しない。倍化した傾きでは
 
 $$
 \mu(N^{\mathrm{int}})=\mu(N)-\ell^{\mathrm{int}},
@@ -62,7 +62,7 @@ $N$ は加法群として階数 $nd$ の自由整数格子です。従って $[N
 
 有限指数包含は $F$ 上で同じ空間を張り、複素化した空間の計量は制限計量から同じになります。作用素ノルムは全ベクトル空間で測るので $B$ の高さも同一です。
 
-指数を $I$ とします。実Minkowski空間の基本領域は $I$ 個の元の基本領域の体積を持つので、共体積は $I$ 倍です。[RHP19の倍化傾きの共体積表示](../RHP19/index.md#def-rhp19-map-height) では同一数体、同一階数なら共体積以外の項が相殺されます。
+指数を $I$ とします。実Minkowski空間の基本領域は $I$ 個の元の基本領域の体積を持つので、共体積は $I$ 倍です。[RHP18のArakelov次数の共体積表示](../RHP18/index.md#def-rhp18-arakelov-degree) を2倍した正規化傾きでは同一数体、同一階数なら共体積以外の項が相殺されます。
 
 $$
 \mu(N^{\mathrm{int}})-\mu(N)
