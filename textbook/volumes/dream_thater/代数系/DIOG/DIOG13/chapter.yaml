@@ -1,0 +1,21 @@
+id: DIOG13
+title: "曲線の整数点とSiegelの定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG12, DIOG6, AG3-11]
+official_scope: []
+learning_objectives:
+  - "曲線のS整数点と幾何学的無限遠点を区別する"
+  - "種数0の三点条件からS単数方程式を導く"
+  - "正種数の場合の有限写像と局所近似による有限性の論理を再現する"
+  - "整数点有限性と有理点有限性・有効性を区別する"
+definitions:
+  - { id: DIOG13-DEF-01, name: "曲線のS整数点と無限遠点" }
+theorems:
+  - { id: DIOG13-THM-01, name: "Siegelの整数点有限性定理" }
+canonical_examples: ["双曲線のS整数点","三点の分数一次変換","滑らかな三次曲線"]
+problem_patterns: [DIOG13-A01, DIOG13-A02, DIOG13-A03, DIOG13-A04, DIOG13-B01, DIOG13-B02, DIOG13-B03, DIOG13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

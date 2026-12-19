@@ -1,0 +1,21 @@
+chapter: DIOG14
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG13, DIOG7, EC6]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.curve-jacobian
+    name: 曲線のJacobian
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.curve-genus, diophantine-geometry.abelian-quadratic-height]
+  - id: diophantine-geometry.abelian-weak-mordell-weil
+    name: Abel多様体の弱Mordell–Weil定理
+    kind: theorem
+    introduction: formal
+    requires: [elliptic-curve.numberfield-s-squareclasses-finite, elliptic-curve.weak-mw-two-quotient]
+  - id: diophantine-geometry.abelian-mordell-weil
+    name: Abel多様体のMordell–Weil定理
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.abelian-weak-mordell-weil, diophantine-geometry.abelian-quadratic-height, diophantine-geometry.ample-height-finiteness]
