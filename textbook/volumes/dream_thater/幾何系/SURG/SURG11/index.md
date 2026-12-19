@@ -10,12 +10,19 @@
 
 <!-- formal-statement-start -->
 > **定義（構造集合）**
+> $X$ を閉連結向き付き単連結滑らかな $n$ 次元多様体、$n\ge6$ とする。
 > 対 $(M,f)$ は閉連結向き付き滑らかな $n$ 次元多様体 $M$ と向きを保つホモトピー同値 $f:M\to X$ からなる。
-> 二つの対 $(M,f),(N,g)$ が同値とは、向きを保つ微分同相 $d:M\to N$ が存在し、$g\circ d\simeq f$ となることをいう。この同値類の集合を $\mathcal S(X)$ とし、基点を $s_0=[X,\operatorname{id}_X]$ とする。
+> 二つの対 $(M,f),(N,g)$ が同値とは、向きを保つ微分同相 $d:M\to N$ が存在し、次の条件を満たすことをいう。
+
+$$
+g\circ d\simeq f.
+$$
+
+> この同値類の集合を $\mathcal S(X)$ とし、基点を $s_0=[X,\operatorname{id}_X]$ とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg11-structure -->
-**定義の確認**：$X=S^6$ として、向きを保つ回転 $R:S^6\to S^6$ を取ります。逆回転が逆写像なので $R$ はホモトピー同値であり、向きも保ちます。$(S^6,R)$ と $(S^6,\operatorname{id})$ の間では $d=R$ とすると $\operatorname{id}\circ d=R$ です。従って両者は同じ基点を表します。
+**定義の確認**：$X=S^6\subset\mathbb R^7$ として、$R(x_1,\ldots,x_7)=(-x_1,-x_2,x_3,\ldots,x_7)$ を取ります。長さが保存されるので球面に制限でき、$R^2=\operatorname{id}$ なので滑らかな逆写像を持ちます。周囲の線形写像の行列式は $(-1)^2=1$ で外向き法線を外向き法線へ移すため、球面の境界向きも保ちます。従って向きを保つホモトピー同値です。$(S^6,R)$ と $(S^6,\operatorname{id})$ の間では $d=R$ とすると $\operatorname{id}\circ d=R$ です。従って両者は同じ基点を表します。
 <!-- definition-example-end -->
 
 
