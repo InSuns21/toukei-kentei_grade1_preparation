@@ -1,0 +1,23 @@
+id: AQG47
+title: "Lorentz型公理とEuclid型再構成"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG30","AQG34","AQG39","AQG40","MQFC8","MQFC9","MQFC10"]
+official_scope: []
+learning_objectives:
+  - Lorentz型振幅の五つの要求と有限行列模型の合成・反転を確認する
+  - 円筒の反射陽性と連続正半群からの有限次元再構成を導く
+  - エネルギー制限付きトレースと無制限の熱的トレースを区別する
+  - 付録Eの条件付き再構成と固定背景のOS再構成の差を説明する
+definitions:
+  - { id: AQG47-DEF-01, name: "有限境界の準備内積" }
+theorems:
+  - { id: AQG47-PROP-01, name: "有限境界行列の合成と正値性" }
+  - { id: AQG47-PROP-02, name: "有限境界の円筒再構成" }
+  - { id: AQG47-PROP-03, name: "エネルギー制限付き円筒のトレース評価" }
+canonical_examples: ["Lorentz型振幅の五つの要求と有限行列模型の合成・反転を確認する","円筒の反射陽性と連続正半群からの有限次元再構成を導く","エネルギー制限付きトレースと無制限の熱的トレースを区別する","付録Eの条件付き再構成と固定背景のOS再構成の差を説明する"]
+problem_patterns: ["AQG47-A01","AQG47-A02","AQG47-A03","AQG47-A04","AQG47-B01","AQG47-B02","AQG47-B03","AQG47-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

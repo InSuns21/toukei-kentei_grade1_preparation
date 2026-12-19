@@ -47,3 +47,5 @@
 44. [AQG44 空間トポロジー・零状態・ER=EPR](textbook/volumes/dream_thater/物理系/AQG/AQG44/index.md)
 45. [AQG45 古典解の再現](textbook/volumes/dream_thater/物理系/AQG/AQG45/index.md)
 46. [AQG46 重力子揺らぎと1ループ逆反応](textbook/volumes/dream_thater/物理系/AQG/AQG46/index.md)
+47. [AQG47 Lorentz型公理とEuclid型再構成](textbook/volumes/dream_thater/物理系/AQG/AQG47/index.md)
+48. [AQG48 全構成の再査定と比較](textbook/volumes/dream_thater/物理系/AQG/AQG48/index.md)

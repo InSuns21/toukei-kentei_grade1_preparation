@@ -1,0 +1,29 @@
+chapter: AQG47
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG30","AQG34","AQG39","AQG40","MQFC8","MQFC9","MQFC10"]
+concepts:
+  - id: aqg.matrix-preparation
+    name: 有限境界の準備内積
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（有限境界の準備内積）]
+    requires: ["aqg.lorentz-boundary-amplitude"]
+  - id: aqg.matrix-gluing
+    name: 有限境界行列の合成と正値性
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限境界行列の合成と正値性）]
+    requires: ["aqg.finite-cut-composition","aqg.matrix-preparation"]
+  - id: aqg.cylinder
+    name: 有限境界の円筒再構成
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限境界の円筒再構成）]
+    requires: ["aqg.matrix-preparation","mqfc.os-nonnegative-generator"]
+  - id: aqg.local-trace
+    name: エネルギー制限付き円筒のトレース評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（エネルギー制限付き円筒のトレース評価）]
+    requires: ["aqg.thermal-energy-band-count"]

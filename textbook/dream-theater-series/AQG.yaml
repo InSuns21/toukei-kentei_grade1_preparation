@@ -190,9 +190,9 @@ chapters:
     title: "重力子揺らぎと1ループ逆反応"
   - id: AQG47
     path: textbook/volumes/dream_thater/物理系/AQG/AQG47
-    status: planned
+    status: completed
     title: "Lorentz型公理とEuclid型再構成"
   - id: AQG48
     path: textbook/volumes/dream_thater/物理系/AQG/AQG48
-    status: planned
+    status: completed
     title: "全構成の再査定と比較"
