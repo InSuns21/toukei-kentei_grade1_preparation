@@ -130,7 +130,7 @@ $$
 となります。$\xi$ と $\nu_X$ が安定同値なら右辺は零です。[安定束と被約群の対応](../../HTOP/HTOP13/index.md#thm-htop13-reduced) の単射性を使うと接束の安定同値が得られます。次数1はこの束の計算には不要ですが、手術理論の対象を指定する条件として残ります。
 <!-- proof-end -->
 
-例えば [実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) を用いると、実数係数の全Pontryagin類は自明束を足しても変わりません。自明束には平坦接続を取り、その全類は1だからです。$p(E)=1+p_1(E)+p_2(E)+\cdots$ と書き、$p_j(E)$ の次数は $4j$ です。[安定法束の一意性](#thm-surg6-normal-unique) と法同型に直和公式を適用すると
+例えば [実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) を用いると、実数係数の全Pontryagin類は自明束を足しても変わりません。自明束には平坦接続を取り、その全類は1だからです。$p(E)=1+p_1(E)+p_2(E)+\cdots$ と書き、$p_j(E)$ の次数は $4j$ です。[安定法束の一意性](#thm-surg6-normal-unique) により接束と法束の直和は自明束です。その直和と法同型に、先ほどの [実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) を適用すると
 $$
 1=p(TM)p(\nu_i)=p(TM)f^*p(\xi)
 $$
