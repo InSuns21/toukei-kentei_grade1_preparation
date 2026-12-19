@@ -174,11 +174,11 @@ chapters:
     title: "1ループ行列式と熱核"
   - id: AQG43
     path: textbook/volumes/dream_thater/物理系/AQG/AQG43
-    status: planned
+    status: completed
     title: "Schwarzschild固定質量の対数補正"
   - id: AQG44
     path: textbook/volumes/dream_thater/物理系/AQG/AQG44
-    status: planned
+    status: completed
     title: "空間トポロジー・零状態・ER=EPR"
   - id: AQG45
     path: textbook/volumes/dream_thater/物理系/AQG/AQG45

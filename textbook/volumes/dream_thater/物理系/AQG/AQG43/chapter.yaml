@@ -1,0 +1,21 @@
+id: AQG43
+title: "Schwarzschild固定質量の対数補正"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG42","GEO19"]
+official_scope: []
+learning_objectives:
+  - 角の曲率積分と球面の Gauss–Bonnet を用いる
+  - 面積窓の規格化を証明する
+  - 時計比と固定質量密度の係数を再計算する
+  - Sen の異なる ensemble の係数を区別する
+definitions: []
+theorems:
+  - { id: AQG43-PROP-01, name: "面積窓の規格化" }
+  - { id: AQG43-PROP-02, name: "面積密度から質量密度への変換" }
+canonical_examples: ["角の曲率積分と球面の Gauss–Bonnet を用いる","面積窓の規格化を証明する","時計比と固定質量密度の係数を再計算する","Sen の異なる ensemble の係数を区別する"]
+problem_patterns: ["AQG43-A01","AQG43-A02","AQG43-A03","AQG43-A04","AQG43-B01","AQG43-B02","AQG43-B03","AQG43-B04","AQG43-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

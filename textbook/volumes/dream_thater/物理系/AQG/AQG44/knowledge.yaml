@@ -1,0 +1,23 @@
+chapter: AQG44
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG40","AQG41","BHI15","BHI31","CA4","FOU3","MORS8"]
+concepts:
+  - id: aqg.preparation-gram
+    name: 準備状態の Gram 行列
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（準備状態の Gram 行列）]
+    requires: []
+  - id: aqg.preparation-rank
+    name: 準備状態の階数と零結合
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（準備状態の階数と零結合）]
+    requires: ["aqg.preparation-gram"]
+  - id: aqg.gluing-product-expansion
+    name: 貼り合わせ内積による積状態展開
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（貼り合わせ内積による積状態展開）]
+    requires: []
