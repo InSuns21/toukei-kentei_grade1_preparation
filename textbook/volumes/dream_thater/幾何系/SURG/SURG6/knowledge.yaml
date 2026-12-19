@@ -1,0 +1,31 @@
+chapter: SURG6
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG5, SURG4, HTOP13, GBG24]
+forward_references: []
+concepts:
+  - id: surg.stable-normal-bundle
+    name: 安定法束
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-bundle, htop.stable-bundle-equivalence]
+  - id: surg.stable-normal-uniqueness
+    name: 安定法束の一意性
+    kind: theorem
+    introduction: formal
+    requires: [surg.stable-normal-bundle, htop.bundle-complement, htop.reduced-ko-stable-bundles]
+  - id: surg.degree-one-normal-map
+    name: 次数1法写像
+    kind: definition
+    introduction: formal
+    requires: [surg.stable-normal-bundle]
+  - id: surg.normal-tangent-difference
+    name: 法写像の安定接束差
+    kind: proposition
+    introduction: formal
+    requires: [surg.degree-one-normal-map, surg.stable-normal-uniqueness]
+  - id: surg.normal-invariant
+    name: 法不変量
+    kind: definition
+    introduction: formal
+    requires: [surg.degree-one-normal-map]

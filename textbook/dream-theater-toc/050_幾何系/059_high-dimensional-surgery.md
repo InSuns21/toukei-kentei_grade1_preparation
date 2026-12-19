@@ -5,3 +5,5 @@
 2. [SURG2 手術と基本群・低次ホモトピー群](textbook/volumes/dream_thater/幾何系/SURG/SURG2/index.md)
 3. [SURG3 一般位置・法束自明化・手術可能性の条件](textbook/volumes/dream_thater/幾何系/SURG/SURG3/index.md)
 4. [SURG4 中間次元の交叉形式・手術核と双対性](textbook/volumes/dream_thater/幾何系/SURG/SURG4/index.md)
+5. [SURG5 Pontryagin–Thom構成・framed cobordism](textbook/volumes/dream_thater/幾何系/SURG/SURG5/index.md)
+6. [SURG6 安定法束・法写像・normal invariant](textbook/volumes/dream_thater/幾何系/SURG/SURG6/index.md)

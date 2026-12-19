@@ -1,0 +1,24 @@
+id: SURG6
+title: "安定法束・法写像・normal invariant"
+volume: foundations
+status: supplementary
+prerequisites: [SURG5, SURG4, HTOP13, GBG24]
+official_scope: []
+learning_objectives:
+  - 安定法束の埋め込み非依存性を証明できる
+  - 次数1法写像の条件を確認できる
+  - 法写像の安定接束差を計算できる
+  - 法不変量と単なる安定束の類を区別できる
+definitions:
+  - { id: SURG6-DEF-01, name: 安定法束 }
+  - { id: SURG6-DEF-02, name: 次数1法写像 }
+  - { id: SURG6-DEF-03, name: 法不変量 }
+theorems:
+  - { id: SURG6-THM-01, name: 安定法束の一意性 }
+  - { id: SURG6-PROP-02, name: 法写像の安定接束差 }
+canonical_examples: [球面の安定法束, 恒等法写像]
+problem_patterns: [SURG6-A01, SURG6-A02, SURG6-A03, SURG6-A04, SURG6-B01, SURG6-B02, SURG6-B03, SURG6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
