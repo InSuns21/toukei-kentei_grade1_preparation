@@ -8,24 +8,18 @@
 
 古典的な値 $x$ が確率 $p_x$ で選ばれ、その値に応じてEveのメモリ $E$ が [密度演算子](../../../応用系/QINF/QINF2/index.md#def-qinf2-ensemble-density) $\rho_E^x$ になるとします。古典レジスタは互いに直交するラベル用ベクトル $|x\rangle$ で表します。確率で重み付けした行列 $A_x=p_x\rho_E^x$ を使うと、値が0確率の場合も統一して記述できます。
 
-<a id="def-qcr5-cq"></a>
-
-<!-- formal-statement-start -->
-> **定義（古典量子状態）**
->
-> 非空有限集合 $\mathcal X$ と有限次元量子系 $E$ を取る。古典レジスタ $X$ の直交基底を $(|x\rangle)_{x\in\mathcal X}$ とする。非負作用素 $A_x$ が $\sum_x\operatorname{Tr}A_x=1$ を満たすとき、
+既習の[古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state)を、非空有限集合 $\mathcal X$ のラベルと量子系 $E$ のブロックで表すと
 
 $$
-\rho_{XE}=\sum_x |x\rangle\langle x|\otimes A_x
+\rho_{XE}=\sum_x |x\rangle\langle x|\otimes A_x,
+\qquad A_x=p_x\rho_E^x.
 $$
 
-> を古典量子状態（cq状態）とする。$p_x=\operatorname{Tr}A_x$ は古典値の確率であり、$p_x>0$ のとき条件付き状態は $\rho_E^x=A_x/p_x$ である。
-<!-- formal-statement-end -->
+逆に、非負行列 $A_x$ のトレース総和が1なら、$p_x=\operatorname{Tr}A_x$ は確率分布です。$p_x>0$ の場合は $\rho_E^x=A_x/p_x$ が密度演算子となります。$p_x=0$ なら非負の固有値の総和が0なので $A_x=0$ であり、条件付き状態は任意に選べます。したがって、このブロック表示は既習の定義と同値です。
 
-<!-- definition-example-start: def-qcr5-cq -->
-**定義の確認**：公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。全体の行列は直交ラベルごとのブロック対角行列で、固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
-<!-- definition-example-end -->
+<a id="ref-qcr5-cq-blocks"></a>
 
+**例：直交記録**。公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。全体の行列は直交ラベルごとのブロック対角行列で、固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
 [部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace) を古典レジスタに取ると $\rho_E=\sum_x A_x$ になります。古典値だけを見れば上の例は公平ですが、Eveは計算基底で測ると値を確実に復元できます。
 
 ## 2. 一回で当てる確率とエントロピー
@@ -37,7 +31,7 @@ Eveがどんな測定を選んでもよいとします。測定結果を直接�
 <!-- formal-statement-start -->
 > **定義（量子情報付き推測確率）**
 >
-> 有限の [古典量子状態](#def-qcr5-cq) $\rho_{XE}$ に対し、量子情報付き推測確率を
+> 有限の [古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) $\rho_{XE}$ に対し、量子情報付き推測確率を
 
 $$
 p_{\rm g}(X|E)=\max_{\substack{M_x\ge0\\\sum_x M_x=I_E}}
@@ -48,7 +42,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-qcr5-guess -->
-**定義の確認**：[古典量子状態の例](#def-qcr5-cq) の直交記録では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。対して両条件付き状態が同一なら、常に最も起こりやすい値を答える方策が最適です。
+**定義の確認**：[直交記録の例](#ref-qcr5-cq-blocks) の直交記録では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。対して両条件付き状態が同一なら、常に最も起こりやすい値を答える方策が最適です。
 <!-- definition-example-end -->
 
 一般に $p_{\rm g}\ge\max_x p_x\ge1/|\mathcal X|$ です。測定は $0\le M_x\le I_E$ を満たすので実行可能集合は閉かつ有界、有限次元でコンパクトです。連続な目的関数は最大値を取ります。
@@ -60,14 +54,14 @@ $$
 <!-- formal-statement-start -->
 > **定義（量子条件付き最小エントロピー）**
 >
-> 有限の [古典量子状態](#def-qcr5-cq) に対し、量子条件付き最小エントロピー（conditional min-entropy）を
+> 有限の [古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) に対し、量子条件付き最小エントロピー（conditional min-entropy）を
 
 $$
 H_{\min}(X|E)=-\log_2 m,\qquad
 m=\min_{Y\ge A_x\ (\forall x)}\operatorname{Tr}Y
 $$
 
-> と定める。最小化の変数 $Y$ は $E$ 上の自己共役作用素である。
+> と定める。最小化の変数 $Y$ は $E$ 上の自己共役行列である。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-qcr5-min -->
@@ -81,7 +75,7 @@ $Y=\rho_E$ は実行可能であり、任意の実行可能な $Y$ は非負で�
 <!-- formal-statement-start -->
 > **定理（最小エントロピーの推測確率表示）**
 >
-> 有限の [古典量子状態](#def-qcr5-cq) に対して
+> 有限の [古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) に対して
 
 $$
 2^{-H_{\min}(X|E)}=p_{\rm g}(X|E)
@@ -92,7 +86,7 @@ $$
 
 ### 証明の見取り図
 
-上界行列 $Y$ はどんな測定の成功率も上から抑えます。逆向きは、測定の完全性と成功率の組が作る閉凸錐に対して、達成不可能な成功率を分離する行列を構成します。
+上界行列 $Y$ はどんな測定の成功率も上から抑えます。逆向きは、測定の完全性と成功率の組が作る閉じた[凸錐](../../../応用系/OPT/OPT1/index.md#def-opt1-convex-cone)に対して、達成不可能な成功率を分離する行列を構成します。
 
 <!-- proof-start -->
 ### 証明
@@ -105,7 +99,7 @@ $$
 =\operatorname{Tr}Y.
 $$
 
-最大値を $p$ と書くと $p\le m$ です。逆を示すため、自己共役作用素 $S$ と実数 $v$ の組の集合
+最大値を $p$ と書くと $p\le m$ です。逆を示すため、自己共役行列 $S$ と実数 $v$ の組の集合
 
 $$
 \mathcal C=\left\{
@@ -114,9 +108,17 @@ N_x\ge0,\ t\ge0
 \right\}
 $$
 
-を考えます。非負倍と加算に閉じた凸錐です。収束する組の列を取ると、$0\le N_x\le S$ より各 $N_x$ のトレースは一様有界です。有限次元なので全ての $N_x$ が収束する共通部分列を選べます。$t=\sum_x\operatorname{Tr}(A_xN_x)-v$ もそこで収束し、非負性は極限で保たれます。よって $\mathcal C$ は閉です。
+を考えます。非負倍と加算に閉じた[凸錐](../../../応用系/OPT/OPT1/index.md#def-opt1-convex-cone)です。収束する組の列を取ると、$0\le N_x\le S$ より各 $N_x$ のトレースは一様有界です。有限次元なので全ての $N_x$ が収束する共通部分列を選べます。$t=\sum_x\operatorname{Tr}(A_xN_x)-v$ もそこで収束し、非負性は極限で保たれます。よって $\mathcal C$ は閉です。
 
-任意の $\eta>0$ に対して $w=(I_E,p+\eta)$ は $\mathcal C$ の外にあります。もし含まれれば $N_x$ は和が $I_E$ の測定となり、成功率が $p+\eta+t>p$ となるからです。組の実内積を $\langle(S,v),(T,u)\rangle=\operatorname{Tr}(ST)+vu$ とします。$w$ に最も近い錐の点 $z$ が存在します（距離の最小化を有界な閉集合に制限できるためです）。任意の $c\in\mathcal C$ に対して線分 $z+s(c-z)$ も錐に入るので、距離二乗の $s=0$ での右微分から $\langle z-w,c-z\rangle\ge0$ を得ます。$c=0,2z$ を代入すると $\langle z-w,z\rangle=0$。従って $z-w=(Y,-a)$ と書けば、
+任意の $\eta>0$ に対して $w=(I_E,p+\eta)$ は $\mathcal C$ の外にあります。もし含まれれば $N_x$ は和が $I_E$ の測定となり、成功率が $p+\eta+t>p$ となるからです。
+
+組の実内積を $\langle(S,v),(T,u)\rangle=\operatorname{Tr}(ST)+vu$ とします。
+
+$w$ に最も近い錐の点 $z$ が存在します（距離の最小化を有界な閉集合に制限できるためです）。
+
+任意の $c\in\mathcal C$ に対して線分 $z+s(c-z)$ も錐に入るので、距離二乗の $s=0$ での右微分から $\langle z-w,c-z\rangle\ge0$ を得ます。
+
+$c=0,2z$ を代入すると $\langle z-w,z\rangle=0$。従って $z-w=(Y,-a)$ と書けば、
 
 $$
 \langle(Y,-a),c\rangle\ge0,\qquad
@@ -257,7 +259,7 @@ BB84の二基底では [二基底の測定確率](../QCR4/index.md#prop-qcr4-bas
 <!-- solution-start -->
 **詳細解答**
 
-[古典量子状態](#def-qcr5-cq) の各ブロックは
+[古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) の各ブロックは
 
 $$
 A_0=\frac12\begin{pmatrix}1&0\\0&0\end{pmatrix},
@@ -343,7 +345,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-[古典条件付き最大エントロピー](#def-qcr5-max) の対数の中身は各 $b$ で $(\sqrt{0.9}+\sqrt{0.1})^2=1+2\sqrt{0.09}=1.6$。重み $1/2$ で平均しても1.6です。[相補基底不確定性](#thm-qcr5-uncertainty) の $c=1/2$ に代入すると $H_{\min}\ge1-\log_2 1.6=-\log_2 0.8$、すなわち推測確率は高々0.8です。
+[古典条件付き最大エントロピー](#def-qcr5-max) の対数の中身は各 $d$ で $(\sqrt{0.9}+\sqrt{0.1})^2=1+2\sqrt{0.09}=1.6$。重み $1/2$ で平均しても1.6です。[相補基底不確定性](#thm-qcr5-uncertainty) の $c=1/2$ に代入すると $H_{\min}\ge1-\log_2 1.6=-\log_2 0.8$、すなわち推測確率は高々0.8です。
 <!-- solution-end -->
 
 <a id="qcr5-c01"></a>

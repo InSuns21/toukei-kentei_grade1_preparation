@@ -1,33 +1,27 @@
 chapter: QCR5
 scope: dream-theater
 coverage: complete
-prerequisites: [QCR4, QINF10, MCR3]
+prerequisites: [QCR4, QINF10, QINF21, MCR3, OPT1]
 forward_references: []
 concepts:
-  - id: quantum-cryptography.cq-state
-    name: "古典量子状態"
-    kind: definition
-    introduction: formal
-    introduction_aliases: ["定義（古典量子状態）"]
-    requires: [quantum.finite-density-operator, quantum.composite-system]
   - id: quantum-cryptography.guessing-probability
     name: "量子情報付き推測確率"
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（量子情報付き推測確率）"]
-    requires: [quantum-cryptography.cq-state, quantum.povm]
+    requires: [quantum.classical-quantum-state, quantum.povm]
   - id: quantum-cryptography.conditional-min-entropy
     name: "量子条件付き最小エントロピー"
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（量子条件付き最小エントロピー）"]
-    requires: [quantum-cryptography.cq-state, cryptography.min-entropy]
+    requires: [quantum.classical-quantum-state, cryptography.min-entropy]
   - id: quantum-cryptography.guess-min-equivalence
     name: "最小エントロピーの推測確率表示"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（最小エントロピーの推測確率表示）"]
-    requires: [quantum-cryptography.guessing-probability, quantum-cryptography.conditional-min-entropy]
+    requires: [quantum-cryptography.guessing-probability, quantum-cryptography.conditional-min-entropy, convex.convex-cone]
   - id: quantum-cryptography.classical-conditional-max-entropy
     name: "古典条件付き最大エントロピー"
     kind: definition

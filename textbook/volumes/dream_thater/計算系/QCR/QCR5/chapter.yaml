@@ -2,7 +2,7 @@ id: QCR5
 title: "量子サイド情報と不確定性"
 volume: foundations
 status: supplementary
-prerequisites: [QCR4, QINF10, MCR3]
+prerequisites: [QCR4, QINF10, QINF21, MCR3, OPT1]
 official_scope: []
 learning_objectives:
   - "古典量子状態と周辺状態を計算できる"
@@ -10,10 +10,9 @@ learning_objectives:
   - "古典条件付き最大エントロピーを計算できる"
   - "別々の補助系と相補基底の不確定性を導出し仮定を説明できる"
 definitions:
-  - { id: QCR5-DEF-01, name: "古典量子状態" }
-  - { id: QCR5-DEF-02, name: "量子情報付き推測確率" }
-  - { id: QCR5-DEF-03, name: "量子条件付き最小エントロピー" }
-  - { id: QCR5-DEF-04, name: "古典条件付き最大エントロピー" }
+  - { id: QCR5-DEF-01, name: "量子情報付き推測確率" }
+  - { id: QCR5-DEF-02, name: "量子条件付き最小エントロピー" }
+  - { id: QCR5-DEF-03, name: "古典条件付き最大エントロピー" }
 theorems:
   - { id: QCR5-THM-01, name: "最小エントロピーの推測確率表示" }
   - { id: QCR5-THM-02, name: "測定済み補助情報との相補基底不確定性" }
