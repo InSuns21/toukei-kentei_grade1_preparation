@@ -43,7 +43,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$P$ を $\sum_u A_uV_u$ の直交補への直交射影とし、$T=\operatorname{tr}Q$ とします。$E_u=A_u^*A_u-I_{d_u}$ とおけば、成分に対するCauchy–Schwarz不等式により
+$P$ を $\sum_u A_uV_u$ の直交補への直交射影とし、$T=\operatorname{tr}Q$ とします。$E_u=A_u^*A_u-I_{d_u}$ とおけば、成分に対する[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)により
 
 $$
 |T-\Delta|=\left|\sum_u\operatorname{tr}E_u\right|
@@ -83,7 +83,7 @@ $$
 =\operatorname{tr}(Q^2)-T^2/D'\le\eta T^2/D'.
 $$
 
-二行列の成分にCauchy–Schwarz不等式を適用して $\operatorname{tr}(PQ)/T\ge z-\sqrt{\eta z(1-z)}$ を得ます。上界と合わせて主張が従います。
+二行列の成分に[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を適用して $\operatorname{tr}(PQ)/T\ge z-\sqrt{\eta z(1-z)}$ を得ます。上界と合わせて主張が従います。
 <!-- proof-end -->
 
 $e=\eta=0$ なら $z\le p$ です。捨てた方向の割合以上に終域の割合を失わないことを意味します。
@@ -159,7 +159,7 @@ $$
 a(s+U-\mu)\le a\int_I q(x)\,dx\le Z,\qquad 0\le Z\le L.
 $$
 
-Cauchy–Schwarz不等式により
+[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)により
 
 $$
 \int_I\sqrt{p(x)}\,dx\le\sqrt{L\int_I p(x)\,dx}\le\sqrt{LM},
@@ -275,7 +275,7 @@ $(a^{-1}-1)U+a^{-1}\ell=(2-1)2+2\cdot3=8$ です。
 $D'=4,P=\operatorname{diag}(1,1,0,0)$、$Q=\operatorname{diag}(1,1,3,3)$ とします。$z,T$ と中心化した二つのノルムを計算してください。
 
 <!-- solution-start -->
-$z=2/4=1/2,T=8$。$P-zI$ の対角は $(1/2,1/2,-1/2,-1/2)$ なので二乗和は1。$Q-TI/4$ の対角は $(-1,-1,1,1)$ なので二乗和は4です。内積は $-2$、実際 $\operatorname{tr}(PQ)-zT=2-4=-2$ でCauchy–Schwarzの等号です。
+$z=2/4=1/2,T=8$。$P-zI$ の対角は $(1/2,1/2,-1/2,-1/2)$ なので二乗和は1。$Q-TI/4$ の対角は $(-1,-1,1,1)$ なので二乗和は4です。内積は $-2$、実際 $\operatorname{tr}(PQ)-zT=2-4=-2$ で[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)の等号です。
 <!-- solution-end -->
 
 <a id="ex-rhp54-b2"></a>
@@ -292,7 +292,7 @@ $L=4,M=1,v=0,\eta=1,a=1,U=1$ の全区間上界を求めてください。
 ### RHP54-B3 有限セルへの置換
 - Level: B
 
-幅が1,2の二セルにおける始域欠損割合を $1/4,1$ とします。$p_i$ と $\sum_i\sqrt{w_ip_i}$ を求め、Cauchy–Schwarzの上界と比較してください。
+幅が1,2の二セルにおける始域欠損割合を $1/4,1$ とします。$p_i$ と $\sum_i\sqrt{w_ip_i}$ を求め、[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)の上界と比較してください。
 
 <!-- solution-start -->
 $p_1=1/4,p_2=2$、合計 $9/4$。平方根の和は $1/2+2=5/2$。幅の合計3より上界は $\sqrt{3\cdot9/4}=3\sqrt3/2$。二乗比較で $25/4\le27/4$ です。
