@@ -60,7 +60,15 @@ $$
 T(\Lambda(\rho_{i-1}),\Lambda(\rho_i))\le\epsilon_i.
 $$
 
-さらに [トレース距離の測定特徴づけ](../../../応用系/QINF/QINF11/index.md#thm-qinf11-operational-distance)を効果 $V$ に適用して $|q_{i-1}-q_i|\le\epsilon_i$ を得ます。望遠和に三角不等式を用いれば和の上界が従います。確率差は1以下でもあるので最小値を取れます。
+さらに [トレース距離の測定特徴づけ](../../../応用系/QINF/QINF11/index.md#thm-qinf11-operational-distance)を効果 $V$ に適用して $|q_{i-1}-q_i|\le\epsilon_i$ を得ます。従って、差の絶対値を各項の絶対値の和で評価すると
+
+$$
+|q_0-q_s|
+\le\sum_{i=1}^s|q_{i-1}-q_i|
+\le\sum_{i=1}^s\epsilon_i.
+$$
+
+確率差は1以下でもあるので最小値を取れます。
 <!-- proof-end -->
 
 例えば認証の理想化と鍵配送の理想化を順に比較します。
