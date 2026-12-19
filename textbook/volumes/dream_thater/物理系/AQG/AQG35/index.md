@@ -52,7 +52,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（単一切断の絶対収束と尾部評価）**
-> 可分Hilbert空間 $H$ の完全な正規直交基底 $(e_j)$ と $x,y\in H$ を取る。$P_N$ を最初の $N$ 個の基底への直交射影とする。このとき
+> 無限次元の可分Hilbert空間 $H$ の完全な正規直交基底 $(e_j)$ と $x,y\in H$ を取る。$P_N$ を最初の $N$ 個の基底への直交射影とする。このとき
 
 $$
 \sum_{j\ge1}|\langle y,e_j\rangle\langle e_j,x\rangle|
@@ -143,7 +143,7 @@ $$
 \end{aligned}
 $$
 
-[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)と有界性を適用し、$\|P_Nx\|\le\|x\|$ を使うと所望の評価になります。[恒等分解による振幅合成](../AQG34/index.md#prop-aqg34-identity-composition)と同様に、各射影は任意の固定ベクトル上で恒等作用素へノルム収束します。任意の $\epsilon>0$ に対して第一項が $\epsilon/2$ 未満になる $N$、第二項が $\epsilon/2$ 未満になる $M$ を独立に選べます。
+[Cauchy–Schwarz不等式の複素内積への拡張](../AQG34/index.md#prop-aqg34-identity-composition)と有界性を適用し、$\|P_Nx\|\le\|x\|$ を使うと所望の評価になります。[恒等分解による振幅合成](../AQG34/index.md#prop-aqg34-identity-composition)と同様に、各射影は任意の固定ベクトル上で恒等作用素へノルム収束します。任意の $\epsilon>0$ に対して第一項が $\epsilon/2$ 未満になる $N$、第二項が $\epsilon/2$ 未満になる $M$ を独立に選べます。
 <!-- proof-end -->
 
 一般の有限個の切断でも、一つずつ外して差を有限個の項に分解できます。各項では、未切断側の固定されたベクトルへの射影誤差を、残りの有界作用素のノルム積で抑えます。切断の個数が増える極限を取るには、その積や誤差の和を制御する別の評価が必要です。
@@ -270,5 +270,5 @@ $$
 \end{aligned}
 $$
 
-ここで使う評価は[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)です。固定ベクトル $x,Tx,y$ 上で射影誤差が零へ収束するので三項とも独立に小さくでき、極限は $\langle y,STx\rangle$ です。第4節の例により、これだけで三重絶対和の収束を主張することはできません。
+ここで使う評価は[Cauchy–Schwarz不等式の複素内積への拡張](../AQG34/index.md#prop-aqg34-identity-composition)です。固定ベクトル $x,Tx,y$ 上で射影誤差が零へ収束するので三項とも独立に小さくでき、極限は $\langle y,STx\rangle$ です。第4節の例により、これだけで三重絶対和の収束を主張することはできません。
 <!-- solution-end -->
