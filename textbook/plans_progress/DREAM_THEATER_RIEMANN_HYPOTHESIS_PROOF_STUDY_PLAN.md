@@ -376,3 +376,57 @@ RHP51・52で測度・形式次数・モーメント、環間の比較、固定�
 | Paper 2 Hyp.7.9 | 未立証 | 式(7.35)、(7.48)と全条件を満たす同一 theta データ |
 
 全56講 completed を維持する。原典取得・条件付き橋の解消によって自然言語全証明の閉包を宣言せず、横断監査ゲートの未充足のため PLAN は plans_progress に留める。
+
+### 2026-12-19 横断監査第2回：Kato の係数・結晶周期環・有限係数降下
+
+開始 17:55 JST。対象 PCVB-V4/D-12 の前回残件。固定アーカイブ 40e56bab026552e089d7afcfeff08d2defb9c005 の実定義を読み、原典 §14.1–14.2 の前回照合を出発点に論証を再計算した。外部 Lean 再ビルドや独立第三者査読ではない。
+
+#### 1. 係数体と格子
+
+[CoefFieldEq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/CoefFieldEq.lean) の coefF、[QuotRepMk.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/QuotRepMk.lean) の coefField/IsLat、[Newform.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean) の a/Att を確認。
+
+古典的な正規化 newform f の数体 F=Q(a_j:j≥1) を同じ Fourier 係数の埋め込み i=ι⁻¹ で Qbar_l に写す。E=Q_l(i(a_j):j≥1) は有限拡大：F は有限次元であるから、増大する有限生成部分体は有限段で止まり、F を生成する有限個の a_j を選べる。E は有限 Q_l 拡大なので完備・閉。i(F)⊂E から閉包⊂E。逆に i(F) の閉包は体（非零点で逆元演算は連続）で、Q_l と全 i(a_j) を含むので E⊂閉包。従って E=F_λ（選択した埋め込みの像として）。coefF f と coefField g の式も同じ f=g.f なら同一。古典的 newform であること自体の証明とは区別する。
+
+IsLat の fg・span・int・stable に対し、有限生成 Z_l 加群 T はコンパクトで閉、Q_l 基底を T から選べるのでその Z_l 線形結合が開な格子をなし T は開。従って V/T は離散で各元は l-primary torsion（任意の v に対し十分大きい m で l^m v∈T）。int は O_E 全元による安定性。有限個の Z_l 生成元は O_E 生成元でもある。O_E は DVR、T は捩れなしなので自由で、E-span が E² であるから階数2。この条件は Kato が要求する格子と一致する。Galois作用の安定性は IsLat.stable が担う。
+
+表現の同型：同じ古典的 newform に対する Kato/Deligne の半単純表現と Newform.Att の半単純表現が逆算術 Frobenius で同じ多項式を持つ場合、有限例外集合外の Frobenius 共役類の稠密性と連続性から全群で跡が一致する。標数0の Brauer–Nesbitt により Qbar_l 上で同型。参考 [Kedlaya, Weil cohomology, §9](https://kskedlaya.org/weil-cohom/chapter-9.html)。同型行列の有限個の成分を係数体に添加すれば同型は有限拡大上で定義される。これは同じ古典的 newform・連続・半単純・Frobenius 規約の仮定の下での同定。Newform の cofinite 固有値条件と Primitive の Petersson 直交条件から古典的 newform を得る論証、および実際の供給経路の照合を残す。KatoLitN/KatoN/KatoLitO/KatoO と Published.Kato の論理型は異なり、存在する V の帰結を条件化した版を無条件の表現存在の供給に読み替えない。
+
+#### 2. Bcr と Fontaine の B_cris：具体的構成までの比較
+
+前回の「抽象周期環との同定」を以下の構成で閉じる。
+
+| 段階 | 固定アーカイブの実定義・検証 |
+|---|---|
+| Tilt、Ainf、θ | [SpanNatCastLeComap.lean L86–90, L203](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CrystallinePeriods/SpanNatCastLeComap.lean#L86-L90) の PreTilt、WittVector、AinfInv と FontaineTheta |
+| 分冪と完備化 | [TruncLogEqOfPowEqZero.lean L171–186](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CrystallinePeriods/TruncLogEqOfPowEqZero.lean#L171-L186) の AinfInv.gamma、acrisZero、Acris |
+| 対数と局所化 | [同 L216–280](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CrystallinePeriods/TruncLogEqOfPowEqZero.lean#L216-L280) の logPartial/log/logTeich/periods/Bcris |
+| 一つの周期だけを逆にする比較 | [Period.lean L88–156](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CrystallinePeriods/Period.lean#L88-L156) の IsPrimitive.isLocalization_away、Bcris.isLocalization_away_alt、map_t |
+| 基礎環と作用 | [InstIsAdicCompleteOCSpanSingletonSetCast.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/AdicCompletionLocal/InstIsAdicCompleteOCSpanSingletonSetCast.lean) の OC=PadicComplexInt、Per.Ainf/Acris/Bcris、σO、σB |
+| 抽象データとの結合 | [LocTied.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/AdicCompletionLocal/LocTied.lean) の eB,zB,actB、[ExistsLocalPrimeAinf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsLocalPrimeAinf.lean) の prime/tied/exists_locPrime_tied、[FiniteCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/FiniteCohomology.lean) の PP/AIP/tiedP/Bcr/actC |
+
+標準構成の比較資料は [Anschütz, Lectures on the Fargues–Fontaine curve, Definition 4.11, p.25](https://janschuetz.perso.math.cnrs.fr/skripte/vorlesung_the_curve.pdf#page=25)（本文・ページ画像確認）。[O'Desky の定義 PHT.D253](https://andrewodesky.com/rh/lean/Reformulated.AutPerF.BdRPlus/) は対応の索引に使い、同ページの査読未完表示を尊重する。
+
+具体計算：R=O_{C_l}、Ainf=W_l(R^flat)、θ は Fontaine 写像。acrisZero は ker θ の全 x の x^m/m! を Ainf[1/l] 内で添加した代数。ker θ=(ξ) なら x=aξ に対して x^m/m!=a^m ξ^m/m! なので、全 x を添加する定義と ξ だけを用いる標準定義は一致する。逆包含は x=ξ。両者の l-adic 完備化は同じ A_cris。logPartial の k 番目（k=0 始まり）は (-1)^k k! γ_{k+1}([ε]-1)=(-1)^k([ε]-1)^{k+1}/(k+1)。k≥l^n なら l^n が k! を割り、以後の各項は l^n A_cris^0 に属する。各商環 mod l^n で安定するので定義された log は標準 t と同じ対数の l-adic 極限。原始的な別の ε' は ε^a (a∈Z_l^×) で、logTeich_padicPow は t'=at を与える。a は B_cris^+ の単元。従って全原始周期を逆にする局所化と一つの t を逆にする局所化は互いの普遍性で同型である。この比較は単なる文字列一致ではない。Galois作用は O_C から tilt→Witt→分冪→完備化→局所化へ誘導される。分冪の像は σ(x^m/m!)=σ(x)^m/m!、各 mod l^n の写像は一致し、局所化で σ(t)=χ_l(σ)t。よって標準 B_cris の作用を得る。
+
+LocTied.eB は PP.R.B から Per.Bcris への環同型で、zB は Z_l 上の一致、actB は G_Q_l 作用の可換性。任意の q∈Q_l は l^{-m}z と書けるため eB(q)=q が従う（両環で l は可逆）。従って Q_l 線形同型として使える。V⊗_{Q_l}Bcr から V⊗_{Q_l}B_cris へ U=id⊗eB を適用すると、純テンソルで U((ρ(g)⊗σ(g))(v⊗b))=ρ(g)v⊗σ(g)eB(b)=(ρ(g)⊗σ(g))U(v⊗b)。また U(c(g)⊗1)=c(g)⊗1。ゆえに結晶的な余境界の証人は両方向に移せる。これで選択された PP の内部抽象環を標準構成と同定し、その局所余境界条件を比較する数学的橋を閉じた。原典の全 p-adic Hodge 理論の独立再証明や外部 Lean の kernel replay は行っていない。
+
+#### 3. 局所選択・連続コホモロジーと有限係数体への降下
+
+[SeparatedDvrSecondCohomologyMem.lean L42–66](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean#L42-L66) の ReciprocityTheory.Gal.Z1 は連続性と c(gh)=c(g)+ρ(g)c(h) を同時に要求し、B1 は d0 の像、H1 は Z1 をその中の余境界で割る。別名前空間 ReciprocityTheory.Def の局所定数コホモロジーと混同しない。IsLat の開性から離散商の位相も一致する。
+
+(a) 分解群を一つ選ぶ場合と全て選ぶ場合。c(hgh⁻¹)=ρ(h)c(g)+(1−ρ(hgh⁻¹))c(h) は c(hg)+ρ(hg)c(h⁻¹) と c(h⁻¹)=−ρ(h⁻¹)c(h) から従う。慣性群 I 上で c(g)=ρ(g)v−v なら I'=hIh⁻¹ 上の証人は ρ(h)v−c(h)。同じ局所埋め込み τ:K→Qbar_l を延長する j,j' は j'=j∘h⁻¹ と書けるので、decJ の元 (g,σ) を (hgh⁻¹,σ) へ移す。周期環上では作用の第二因子 σ が変わらないため、証人 x は (ρ(h)⊗id)x−c(h)⊗1 へ移せる。IsSelAll の全選択と IsSel/IsBK の存在選択の数学的差はこの共役によって解消する（存在する延長・付値を選ぶ標準の代数閉包/分解群の性質を使用）。無限素点の s²=1 なら c(s)+ρ(s)c(s)=0 なので v=−c(s)/2 に対して ρ(s)v−v=c(s)。ℓ=2 も有理係数では2が可逆。V/T へ写せば無限素点の離散条件を満たす。
+
+(b) decJ の局所群との対応。jΩ は Qbar_l 内の Q 上代数的な元全体（代数閉体 Ω が Q の代数閉包であるため）。Q_l の任意の有限拡大の元 α の最小多項式は標数0で分離的。係数を Q で十分精密に近似すれば、Hensel の根の近似により α の任意に近くに Q 上代数的な根を取れる。従って jΩ は Qbar_l に稠密。付値を保つ大域自己同型はこの稠密埋め込みを介して完備化 C_l に一意に延長し、Q_l を固定するので Qbar_l を保つ。逆に τ(K) を固定する局所自己同型は Q 上代数的な元を保ち jΩ 上へ制限できる。これで decJ の各射影は指定の局所絶対Galois群と大域分解群の同型を与える。局所→大域の制限は有限個の代数的元の固定群を開集合に戻すので連続、コンパクト群から Hausdorff 群への全単射なので逆も連続。ℓ 以外の有限素点でも対応する分解群・慣性群の標準同定を用いる。数学的比較はここまで。固定ソースの位相インスタンスの全等値検査は未実施。
+
+(c) 代数閉包係数の有限降下。E/Q_l 有限上で定義された表現 ρ、コンパクト G、連続 c:G→Qbar_l^d を取る。E の有限拡大は各次数で有限個（Krasner による標準結果、[Davtorsky, Algebraic Number Theory, Local Fields](https://web.ma.utexas.edu/users/gdavtor/notes/alg_nt_notes.pdf#page=36)）。固定代数閉包内の埋め込みも有限なので全有限拡大を E_i と可算列挙できる。H_i={g:c(g)∈E_i^d} は E_i が完備で閉、c が連続なので閉。c(gh) の式と逆元の式、ρ(g)∈GL_d(E) により部分群。全 G を被覆するので Baire の定理によりある H_i は内部を持つ。部分群だから開、コンパクト性から有限指数。左剰余類代表 g_1,…,g_m を取り、その c(g_j) の全成分を E_i へ添加した有限拡大 E_0 を作る。g=g_j h なら c(g)=c(g_j)+ρ(g_j)c(h)∈E_0^d。連続性だけで任意のコンパクト部分集合が有限体に入ると誤推論せず、余サイクルの閉部分群構造を使用した。
+
+(d) 局所証人の降下と基礎体への戻し。Qbar_l の E_0 線形基底に 1 を含め、1 成分を取る E_0 線形写像 r:Qbar_l→E_0 を選ぶ。r|E_0=id。ρ の成分は E にあるため r(ρ(g)v)=ρ(g)r(v)。不分岐証人に r を適用する。結晶条件の証人 x' は代数的テンソル積 Qbar_l^d⊗_{Q_l}B_cris の元で、r⊗id を作用させれば同じ可換性により証人が E_0^d⊗B_cris に降下する。この操作は有限テンソルの等式にのみ用い、r の連続性や無限完備テンソルへの延長を仮定しない。大域 c は既に E_0^d 値で誘導位相について連続。次に E_0 の E 基底 b_1,…,b_s で各座標を展開し、c=Σ b_i c_i と書く。成分射影 E_0→E は有限次元局所体線形写像なので連続。各 c_i は同じ局所条件を満たす E 係数の連続余サイクル。Kato の有限性から前回再計算した有理消滅の橋を E 上で適用すれば c_i(g)=ρ(g)v_i−v_i。よって c(g)=ρ(g)(Σ b_i v_i)−Σ b_i v_i。これで有限拡大への降下・基礎体での消滅から代数閉包係数への移送を閉じた。
+
+(e) 有限位数指標による捻り。指標 φ が有限円分拡大 K/Q で自明なら、両表現の K への制限が同じ。有限拡大への制限で慣性上の余境界および周期環上の余境界が保存される。従って K 上で Kato を適用し、restriction–corestriction の合成が [K:Q] 倍であることから Q 上へ戻せる。標数0なので [K:Q] は可逆。KatoTwoW の二次指標 θ ではこの次数は1または2。KatoUse の KillsMu M は円分体上の自明性として読む場合にこの橋が成立する（実際の Used/KillsMu の全供給条件の追跡は次回）。
+
+#### 4. 判定と未解消の入力
+
+- 同一古典的 newform の係数体と格子の一致、Bcr の具体構成・Galois作用の一致、共役による局所選択の移送、有限係数体降下を数学的に閉じた。RHP51 §5 へ係数体・線形射影と極限の説明を反映した。
+- 原典の newform と Lean の Newform/Primitive の比較（特に cofinite 固有値条件と old-space に対する直交性）、同一表現への半単純性・連続性の実供給、KatoUse/KatoTwoW の実際の円分拡大と Used/WitAQ の条件、Hecke 射影 IsLamFR2 の独立の構成は未解消。外部台帳 PCVB-V4/D-12 の行全体を閉じない。
+- ここでの数学的同定は既存 Lean の型を読んだことと独立に再ビルドしたことを区別する。定義比較の根拠を記録したが全依存宣言の独立 kernel 検証を行っていない。Kato原典PDFの再取得は今回失敗（前回の定理文照合を参照）。
+- 次の実作業：Newform/Primitive の古典的 newform への橋と射影の供給元を特定する。その後 PCVB-V15/D-11・PCVB-D-9 の原版環と patching の比較へ進む。その他の責務の状態は第1回表を維持する。56講 completed、予定講義0、PLANは plans_progress。
