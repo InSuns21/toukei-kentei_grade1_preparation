@@ -19,7 +19,7 @@ $$
 > を次数 $i$ の手術核という。
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-surg7-kernel -->
-**定義の確認**：上の積の例では、球面の接束は外向き法方向を一つ加えると自明になります。積の接束は両因子の接束の引戻しの直和なので、$T(S^2\times S^4)\oplus\varepsilon^2\cong\varepsilon^8$。従って安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。整数係数のKünneth公式では球面のホモロジーは自由なので Tor 項は零、次数2のテンソル積は $H_2(S^2)\otimes H_0(S^4)\cong\mathbb Z$ だけです。従って $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
+**定義の確認**：上の積の例では、球面の接束は外向き法方向を一つ加えると自明になります。積の接束は両因子の接束の引戻しの直和なので、$T(S^2\times S^4)\oplus\varepsilon^2\cong\varepsilon^8$。従って安定法束も自明です（[安定法束の一意性](../SURG6/index.md#thm-surg6-normal-unique)）。標的の球面も同様で、$\xi$ を自明束に取り、向きを合わせた安定法同型を選べます。円板の内部で向きを保つ次数1写像を取れば法写像になります。整数係数の[Künneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) では球面のホモロジーは自由なので Tor 項は零、次数2のテンソル積は $H_2(S^2)\otimes H_0(S^4)\cong\mathbb Z$ だけです。従って $H_2(M)=\mathbb Z$、$H_2(X)=0$ なので $K_2=\mathbb Z$ です。$H_0$ と $H_6$ では写像は同型なので核は零です。
 <!-- definition-example-end -->
 
 ## 2. 次数1が与える整数係数の分裂
