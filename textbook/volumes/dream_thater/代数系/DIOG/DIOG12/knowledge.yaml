@@ -1,0 +1,16 @@
+chapter: DIOG12
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG9, DIOG11]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.nondegenerate-s-unit-solution
+    name: 非退化S単数方程式の解
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.s-unit-equation]
+  - id: diophantine-geometry.s-unit-finiteness
+    name: 非退化S単数方程式の有限性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.nondegenerate-s-unit-solution, diophantine-geometry.schmidt-subspace-theorem]
