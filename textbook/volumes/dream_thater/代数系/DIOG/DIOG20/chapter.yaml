@@ -1,0 +1,25 @@
+id: DIOG20
+title: "Nevanlinnaの第一主要定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG19, CA6]
+official_scope: []
+learning_objectives:
+  - "極の積分計数を有限和で計算する"
+  - "近接関数と特性関数を定義から計算する"
+  - "一次因子の平均からJensen公式を証明する"
+  - "Jensen公式と平行移動の評価から第一主要定理を導く"
+  - "切断計数との違いを具体例で確認する"
+definitions:
+  - { id: DIOG20-DEF-01, name: "Nevanlinnaの積分計数関数" }
+  - { id: DIOG20-DEF-02, name: "Nevanlinnaの近接関数と特性関数" }
+theorems:
+  - { id: DIOG20-LEM-01, name: "一次因子の円周対数平均" }
+  - { id: DIOG20-THM-02, name: "有理型関数のJensen公式" }
+  - { id: DIOG20-THM-03, name: "Nevanlinnaの第一主要定理" }
+canonical_examples: ["原点の極と積分計数","有理型関数のJensen公式","多項式の三値計数"]
+problem_patterns: [DIOG20-A01, DIOG20-A02, DIOG20-A03, DIOG20-A04, DIOG20-B01, DIOG20-B02, DIOG20-B03, DIOG20-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

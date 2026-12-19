@@ -1,0 +1,31 @@
+chapter: DIOG20
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG19, CA6]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.integrated-counting
+    name: "Nevanlinnaの積分計数関数"
+    kind: definition
+    introduction: formal
+    requires: [complex-analysis.meromorphic-function]
+  - id: diophantine-geometry.proximity-characteristic
+    name: "Nevanlinnaの近接関数と特性関数"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.integrated-counting]
+  - id: diophantine-geometry.circle-log
+    name: "一次因子の円周対数平均"
+    kind: lemma
+    introduction: formal
+    requires: [complex-analysis.harmonic-mean-value-property]
+  - id: diophantine-geometry.jensen
+    name: "有理型関数のJensen公式"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.circle-log, diophantine-geometry.integrated-counting, complex-analysis.isolated-singularity-classification]
+  - id: diophantine-geometry.first-main
+    name: "Nevanlinnaの第一主要定理"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.jensen, diophantine-geometry.proximity-characteristic]
