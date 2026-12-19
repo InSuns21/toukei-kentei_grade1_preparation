@@ -14,7 +14,13 @@ $$
 
 ## 2. 源格子の広がりと粗い予算
 
-$x>1,\varepsilon>0,y=x^\varepsilon$ とします。$\mathcal B>0$ は [RHP50の一シフト尺度](../RHP50/index.md#prop-rhp50-one-shift-budget)、$e_{2,u}$ は語ごとの源格子損失の上界、$\bar e_2=\langle e_{2,u}\rangle$ です。各語の基準格子を $M_u$、[平均傾きと最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) を $\mu^M_u,\mu_{\max}(M_u)$、正のスカラーを $T_u$ とします。$A\ge0$ は高さの会計係数です。
+$x>1,\varepsilon>0,y=x^\varepsilon$ とします。$\mathcal B>0$ は [RHP50の一シフト尺度](../RHP50/index.md#prop-rhp50-one-shift-budget) です。
+
+$e_{2,u}$ は語ごとの源格子損失の上界で、その階数加重平均を $\bar e_2=\langle e_{2,u}\rangle$ と書きます。
+
+各語の基準格子を $M_u$、[平均傾きと最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) を $\mu^M_u,\mu_{\max}(M_u)$ とします。
+
+正のスカラーを $T_u$、高さの会計係数を $A\ge0$ として
 
 $$
 V_M=\max_u(\mu_{\max}(M_u)+A\log T_u)
@@ -114,7 +120,13 @@ $$
 
 ## 4. 全区間評価による小さい係数
 
-粗い係数9は、下側の欠損を大きく見積もった結果です。[全区間の傾き欠損評価](../RHP54/index.md#thm-rhp54-full-interval)は上側の寄与も使います。以下では記号 $a$ を切り替え、終域の階数 $D$ と中間空間の次元 $D'$ の比（保持率）$a=D/D'\ge1/2$ とします。元の高さを引いた始域傾きの平均を $s$ とし、その整数像への制限後の平均は $s-\ell$、元の上側の広がりは $U$、終域の傾きの下端は $s-H$ 以上とします。$\ell\ge0$ は階数加重平均した指数費用で、制限不要の場合は0です。$v$ と $\eta$ は [RHP54の中心化射影の評価](../RHP54/index.md#lem-rhp54-centered-projector) に現れるGram誤差です。
+粗い係数9は、下側の欠損を大きく見積もった結果です。[全区間の傾き欠損評価](../RHP54/index.md#thm-rhp54-full-interval)は上側の寄与も使います。
+
+以下では記号 $a$ を切り替えます。終域の階数 $D$ と中間空間の次元 $D'$ の比（保持率）を $a=D/D'\ge1/2$ とします。
+
+元の高さを引いた始域傾きの平均を $s$、整数像への制限後の平均を $s-\ell$ とします。$\ell\ge0$ は階数加重平均した指数費用で、制限不要の場合は0です。
+
+元の上側の広がりは $U$、終域の傾きの下端は $s-H$ 以上です。$v$ と $\eta$ は [RHP54の中心化射影の評価](../RHP54/index.md#lem-rhp54-centered-projector) に現れるGram誤差です。
 
 <a id="thm-rhp56-refined-budget"></a>
 
