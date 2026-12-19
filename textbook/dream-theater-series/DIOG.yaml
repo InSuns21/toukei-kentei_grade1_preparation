@@ -78,11 +78,11 @@ chapters:
     title: "切断計数N^(1)：接触回数と重複度、根判別式と相対different"
   - id: DIOG19
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG19
-    status: planned
+    status: completed
     title: "標準因子・対数標準因子・big/ample：曲線と射影空間の計算"
   - id: DIOG20
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG20
-    status: planned
+    status: completed
     title: "Nevanlinnaの第一主要定理：Jensen公式、特性関数と局所計数"
   - id: DIOG21
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG21
