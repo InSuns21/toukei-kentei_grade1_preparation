@@ -15,3 +15,5 @@
 12. [DIOG12 S単数方程式の有限性](textbook/volumes/dream_thater/代数系/DIOG/DIOG12/index.md)
 13. [DIOG13 曲線の整数点とSiegelの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG13/index.md)
 14. [DIOG14 JacobianとAbel多様体のMordell–Weil定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG14/index.md)
+15. [DIOG15 Mordell予想とFaltingsの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG15/index.md)
+16. [DIOG16 有効性の階層とBaker法](textbook/volumes/dream_thater/代数系/DIOG/DIOG16/index.md)

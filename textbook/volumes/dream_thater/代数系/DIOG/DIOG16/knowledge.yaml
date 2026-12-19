@@ -1,0 +1,26 @@
+chapter: DIOG16
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG15, DIOG10]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.effective-height
+    name: "高さ上界の有効性"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.projective-height]
+  - id: diophantine-geometry.effective-rational-enumeration
+    name: "有理点の高さ上界と完全列挙"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.effective-height]
+  - id: diophantine-geometry.baker-bound
+    name: "Baker型の乗法的下界"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: diophantine-geometry.effective-s-unit
+    name: "有理数上の二変数S単数方程式の有効有限性"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.baker-bound, diophantine-geometry.s-unit-equation, diophantine-geometry.effective-height]

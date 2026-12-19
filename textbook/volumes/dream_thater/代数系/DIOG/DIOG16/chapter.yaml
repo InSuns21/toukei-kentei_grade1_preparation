@@ -1,0 +1,23 @@
+id: DIOG16
+title: "有効性の階層とBaker法"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG15, DIOG10]
+official_scope: []
+learning_objectives:
+  - "有限性と有効な高さ上界と完全列挙を区別する"
+  - "Baker型下界の適用条件と指数の上界を計算する"
+  - "有理数の二変数S単数方程式の完全列挙を証明する"
+  - "有効Siegelの具体例とRoth・Mordellの古典的証明の差を理解する"
+definitions:
+  - { id: DIOG16-DEF-01, name: "高さ上界の有効性" }
+theorems:
+  - { id: DIOG16-THM-01, name: "有理点の高さ上界と完全列挙" }
+  - { id: DIOG16-THM-02, name: "Baker型の乗法的下界" }
+  - { id: DIOG16-THM-03, name: "有理数上の二変数S単数方程式の有効有限性" }
+canonical_examples: ["整数平方根の全探索","S単数の指数評価","二進単数方程式"]
+problem_patterns: [DIOG16-A01, DIOG16-A02, DIOG16-A03, DIOG16-A04, DIOG16-B01, DIOG16-B02, DIOG16-B03, DIOG16-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

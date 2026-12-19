@@ -1,0 +1,22 @@
+id: DIOG15
+title: "Mordell予想とFaltingsの定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG14]
+official_scope: []
+learning_objectives:
+  - "Jacobianの正準高さから有限次元の内積空間を作る"
+  - "Vojtaの幾何的不等式とMumfordの等式の役割を区別する"
+  - "方向の有限被覆と高さの有限性からMordell予想を証明する"
+  - "外部定理と有限性の有効性の限界を区別する"
+definitions:
+  - { id: DIOG15-DEF-01, name: "Jacobianの高さ内積" }
+theorems:
+  - { id: DIOG15-THM-01, name: "Vojtaの幾何的不等式" }
+  - { id: DIOG15-THM-02, name: "Faltingsの定理：Mordell予想" }
+canonical_examples: ["高さ行列の模型","Mumfordの等式の数値例","単位球面の有限被覆"]
+problem_patterns: [DIOG15-A01, DIOG15-A02, DIOG15-A03, DIOG15-A04, DIOG15-B01, DIOG15-B02, DIOG15-B03, DIOG15-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
