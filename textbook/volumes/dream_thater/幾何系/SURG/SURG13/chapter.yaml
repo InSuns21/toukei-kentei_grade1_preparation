@@ -2,7 +2,7 @@ id: SURG13
 title: "PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化"
 volume: foundations
 status: supplementary
-prerequisites: [SURG11, SURG12]
+prerequisites: [SURG11, SURG12, HTOP12]
 official_scope: []
 learning_objectives:
   - TOP・PL・DIFFの同型条件と比較写像を説明できる

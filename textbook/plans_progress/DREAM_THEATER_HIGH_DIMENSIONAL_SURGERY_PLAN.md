@@ -28,8 +28,8 @@
 | SURG10 | 手術障害・零障害とホモトピー同値への手術 | SURG7–9 | 障害零から許される手術で同値を得る定理を引用し核・次元・π条件を追う | hyperbolic核の模型 |
 | SURG11 | 構造集合・normal invariant・手術完全列 | SURG6,10,CBO10 | 構造集合とnormal invariantの写像、完全性の意味を定式化（一般には群の完全列でない） | 基点の逆像の計算 |
 | SURG12 | n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート | CBO12,SURG1–11 | n=5のSmale定理とTheta₅計算の外部入力を個別に固定。W=5にh-cobordismを使わない | 次元別仮定の照合 |
-| SURG13 | PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化 | SURG11–12 | TOP/PL/DIFFの構造と比較写像、Stallings/Zeeman等のカテゴリー別定理を引用 | 同相と微分同相の含意図 |
-| SURG14 | MilnorのS^7束の例・ホモトピー球面判定・微分同相障害 | SURG4–6,HTOP13,CBO12 | MilnorのS³束のclutching・Gysin/ホモロジー計算と滑らかな障害の入力を分離 | Euler数1の束、交叉形式 |
+| SURG13 | PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化 | SURG11–12,HTOP12 | TOP/PL/DIFFの構造と比較写像、Stallings/Zeeman等のカテゴリー別定理を引用 | 同相と微分同相の含意図 |
+| SURG14 | MilnorのS^3束から7次元球面を作る・ホモトピー球面判定・微分同相障害 | SURG4–6,HTOP13,CBO12 | MilnorのS³束のclutching・Gysin/ホモロジー計算と滑らかな障害の入力を分離 | Euler数1の束、交叉形式 |
 | SURG15 | Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28 | SURG5,9,14,HTOP14 | 連結和とTheta群、bP、J余核の正確な関係とTheta₇=Z/28の引用範囲 | 群の位数と標準球面 |
 | SURG16 | 次元別総合：高次元Poincaréの証明・滑らかな版の反例と4次元への境界 | SURG12–15,CBO12 | n≥6の自力証明、n=5の引用、TOP一般とDIFFの反例を別々に結論。4次元ではWhitney trickの次元条件を点検し、2026年反例主張の論理と検証範囲を紹介する（4次元の核心証明は別系列） | 次元・カテゴリー別証明台帳、同相と微分同相の論理、形式証明の対象の比較 |
 

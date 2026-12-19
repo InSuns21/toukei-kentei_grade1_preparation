@@ -1,7 +1,7 @@
 chapter: SURG13
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG11, SURG12]
+prerequisites: [SURG11, SURG12, HTOP12]
 forward_references: []
 concepts:
   - id: surg.categories
@@ -18,7 +18,7 @@ concepts:
     name: "安定構造の比較空間"
     kind: theorem
     introduction: formal
-    requires: [surg.categories, htop.bundle-classification]
+    requires: [surg.categories, htop.bundle-classification, htop.homotopy-fiber, htop.eilenberg-mac-lane-space]
   - id: surg.ks
     name: "Kirby–SiebenmannのPL障害"
     kind: theorem
