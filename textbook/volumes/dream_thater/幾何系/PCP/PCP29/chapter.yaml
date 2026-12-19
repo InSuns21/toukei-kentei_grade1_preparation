@@ -1,0 +1,19 @@
+id: PCP29
+title: "Poincaré予想の完全な論理鎖と依存監査"
+volume: foundations
+status: supplementary
+prerequisites: [PCP27, PCP28, M3T12]
+official_scope: []
+learning_objectives:
+  - 手術フロー存在と幅比較の精度条件を両立させる
+  - 有限時間消滅と初期位相の復元から球面商の連結和表示を得る
+  - 自由積の各因子を単連結性によって排除する
+definitions: []
+theorems: 
+  - { id: PCP29-THM-01, name: "Poincaré予想" }
+canonical_examples: ["球面商と積因子", "時間尺度と消滅条件"]
+problem_patterns: [PCP29-A01, PCP29-A02, PCP29-A03, PCP29-A04, PCP29-B01, PCP29-B02, PCP29-B03, PCP29-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 2 }
