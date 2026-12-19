@@ -1,14 +1,14 @@
 chapter: SURG15
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14]
+prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14, M3T3]
 forward_references: []
 concepts:
   - id: surg.theta-group
     name: "ホモトピー球面の群"
     kind: definition
     introduction: formal
-    requires: [cbo.smooth-homotopy-sphere, surg.theta-five]
+    requires: [cbo.smooth-homotopy-sphere, surg.theta-five, m3t.connected-sum]
   - id: surg.bp-subgroup
     name: "平行化可能多様体の境界部分群"
     kind: definition

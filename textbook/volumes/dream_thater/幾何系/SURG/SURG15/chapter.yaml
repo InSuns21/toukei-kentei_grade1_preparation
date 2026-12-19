@@ -2,7 +2,7 @@ id: SURG15
 title: "Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28"
 volume: foundations
 status: supplementary
-prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14]
+prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14, M3T3]
 official_scope: []
 learning_objectives:
   - "連結和によるホモトピー球面の群を説明できる"

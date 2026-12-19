@@ -13,7 +13,7 @@ $$
 
 ## 2. 6次元以上の証明を組み立てる
 
-滑らかなホモトピー球面 $\Sigma^n$ から二つの閉円板の内部を除きます。残り $W$ を球面から球面へ行くコボルディズムと見れば、h-cobordism 定理を使うための条件を検査できます。
+滑らかなホモトピー球面 $\Sigma^n$ から二つの閉円板の内部を除きます。残り $W$ を球面から球面へ行くコボルディズムと見れば、[Smale の h-cobordism 定理](../../CBO/CBO7/index.md#thm-cbo7-smale-h-cobordism)を使うための条件を検査できます。
 
 [高次元ホモトピー球面の二円板表示](../../CBO/CBO11/index.md#thm-cbo11-two-disks) と [次元6以上の滑らかなホモトピー球面の位相同相](../../CBO/CBO12/index.md#thm-cbo12-high-dimensional-poincare) を組み合わせると次の経路になります。$n\ge6$ とする。閉滑らかなホモトピー球面 $\Sigma^n$ は二つの滑らかな $n$ 円板の境界を微分同相で貼り合わせた多様体として表され、位相同相型は標準 $S^n$ である。
 
@@ -69,7 +69,7 @@ $$
 - 滑らかなカテゴリーで $n=7$ には標準球面と微分同相でないものが存在する。
 - 位相カテゴリーで $n=4$ なら標準球面と位相同相である。
 
-第一・第二の主張は [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) と [高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) です。第三は [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five)、第四は [Milnorの滑らかな障害](../SURG14/index.md#thm-surg14-obstruction) の $h=2,j=-1$ の例です。第五は Freedman, *The topology of four-dimensional manifolds*, J. Differential Geometry 17 (1982), 357–453, Theorem 1.6 の位相分類から得る位相的4次元 Poincaré 定理を引用します。4次元の位相分類の証明はこの講の範囲を越えます。
+第一・第二の主張は [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) と [高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) です。第三は [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five)、第四は [Milnorの滑らかな障害](../SURG14/index.md#thm-surg14-obstruction) の $h=2,j=-1$ の例です。第五は [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) です。Freedman, *The topology of four-dimensional manifolds*, J. Differential Geometry 17 (1982), 357–453, Theorem 1.6 の位相分類から得る位相的な結論を得ます。4次元の位相分類の証明はこの講の範囲を越えます。
 
 | 次元 | 位相同相への経路 | 滑らかな分類 |
 |---|---|---|
@@ -105,11 +105,11 @@ $$
 
 例えば $\mathbb R^4$ で $\mathbb R^2\times\{0\}$ と $\{0\}\times\mathbb R^2$ は原点だけで交わり、接空間の和は全空間です。4次元では円板同士や円板と2次元面の内部交叉が新たに生じ得ます。この次元計算だけで全ての高次元Whitney操作が可能とは言えませんが、4次元で単純な一般位置による除去が破綻する理由は分かります。
 
-また、4次元ホモトピー球面の連結和の微分同相類は可換モノイド（結合的・可換な演算と単位元を持つ集合）として扱えます。逆元の存在は追加条件です。高次元の $\Theta_n$ の定理を4次元に外挿しません。
+また、4次元ホモトピー球面の [連結和](../SURG15/index.md#def-surg15-theta) による微分同相類は可換モノイド（結合的・可換な演算と単位元を持つ集合）として扱えます。逆元の存在は追加条件です。高次元の $\Theta_n$ の定理を4次元に外挿しません。
 
 ## 5. 2026年12月の研究報告の読み方
 
-古典的な位相定理は、滑らかな4次元ホモトピー球面が標準球面と同相であることを保証します。従って滑らかな予想への反例が存在しても位相定理と矛盾しません。
+[位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) は、滑らかな4次元ホモトピー球面が標準球面と同相であることを保証します。従って滑らかな予想への反例が存在しても位相定理と矛盾しません。
 
 2026年12月20日の資料確認時点では、反例の存在について二つの形式証明と第三者による検証報告があります。
 
@@ -119,7 +119,7 @@ $$
 
 命題の対応を数学の言葉で読むと、OpenAI の比較命題 O は Hausdorff 滑らかな4次元多様体でホモトピー同値から微分同相が常には従わないという否定命題です。Anthropic の A はコンパクト、Hausdorff、第二可算の滑らかな4次元多様体で、ホモトピー同値は存在し微分同相は存在しないという存在命題です。OpenAI の内部命題 H は位相同相が存在し微分同相が存在しない多様体の存在です。
 
-A から O へは反例を全称命題に代入すれば矛盾します。H から A へは位相同相がホモトピー同値を与え、標準球面のコンパクト性・Hausdorff性・第二可算性が同相で移ることを使います。A から H へは Freedman の位相定理を使います。検証報告は O から A への逆向きも、球面とホモトピー同値な Hausdorff 多様体のコンパクト性などを確立して形式化したと述べています。
+A から O へは反例を全称命題に代入すれば矛盾します。H から A へは位相同相がホモトピー同値を与え、標準球面のコンパクト性・Hausdorff性・第二可算性が同相で移ることを使います。A から H へは [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) を使います。検証報告は O から A への逆向きも、球面とホモトピー同値な Hausdorff 多様体のコンパクト性などを確立して形式化したと述べています。
 
 存在命題の形式検証は重要ですが、付随する全論文の証明、Yamabe不変量の具体的な値、無限個の相異なる微分同相型、連結和モノイドの逆元の有無まで一括して検証したものではありません。本講の到達点はこれらの命題の差と、高次元の手術論の適用範囲を理解することです。新しい4次元固有の証明の再構成は別の学習段階に委ねます。
 
@@ -220,7 +220,7 @@ $f(u)=Au/\|Au\|$、$A=\operatorname{diag}(2,1,\ldots,1)$、$n\ge2$ とします�
 <!-- solution-start -->
 **詳細解答**
 
-[次元とカテゴリーによるPoincaréの結論](#ref-surg16-summary) の位相4次元の部分により $M$ は $S^4$ と位相同相です。しかし位相同相から微分同相は従いません。従って両立します。また存在命題は一つの非標準元の存在だけです。連結和に関する逆元の存在は別の全称命題であり、存在命題からは従いません。
+[位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) により $M$ は $S^4$ と位相同相です。しかし位相同相から微分同相は従いません。従って両立します。また存在命題は一つの非標準元の存在だけです。連結和に関する逆元の存在は別の全称命題であり、存在命題からは従いません。
 <!-- solution-end -->
 
 <a id="ex-surg16-b04"></a>
@@ -252,7 +252,7 @@ $f(u)=Au/\|Au\|$、$A=\operatorname{diag}(2,1,\ldots,1)$、$n\ge2$ とします�
 <!-- solution-start -->
 **詳細解答**
 
-(1) 6と7では二円板除去後のコボルディズムの次元がそれぞれ6と7です。境界包含がホモトピー同値で単連結なので [ホモトピー球面の穿孔部分の積構造](../../CBO/CBO11/index.md#thm-cbo11-punctures-product) を適用し、二円板表示を経て [Alexander trickによる円板への同相延長](../../CBO/CBO12/index.md#thm-cbo12-alexander-extension) で位相同相を得ます。5では穿孔部分の次元が5で積構造の定理を適用できないので [Smaleの5次元位相球面定理](../SURG12/index.md#thm-surg12-smale-five) を引用します。4では Freedman の位相定理を引用します。
+(1) 6と7では二円板除去後のコボルディズムの次元がそれぞれ6と7です。境界包含がホモトピー同値で単連結なので [ホモトピー球面の穿孔部分の積構造](../../CBO/CBO11/index.md#thm-cbo11-punctures-product) を適用し、二円板表示を経て [Alexander trickによる円板への同相延長](../../CBO/CBO12/index.md#thm-cbo12-alexander-extension) で位相同相を得ます。5では穿孔部分の次元が5で積構造の定理を適用できないので [Smaleの5次元位相球面定理](../SURG12/index.md#thm-surg12-smale-five) を引用します。4では [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) を使います。
 
 (2) 5では [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five) により全て標準です。7では [7次元ホモトピー球面群の計算](../SURG15/index.md#thm-surg15-theta-seven) により向き付き28類です。特に7次元では非標準類が存在しますが、個々の入力の微分同相型までは次元だけで決まりません。
 

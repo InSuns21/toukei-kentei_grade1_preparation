@@ -2,7 +2,7 @@ id: SURG16
 title: "次元別総合：高次元Poincaréの証明・滑らかな版の反例と4次元への境界"
 volume: foundations
 status: supplementary
-prerequisites: [SURG3, SURG12, SURG13, SURG14, SURG15, CBO12]
+prerequisites: [SURG3, SURG12, SURG13, SURG14, SURG15, CBO12, TOP4D19]
 official_scope: []
 learning_objectives:
   - "6次元以上の位相同相の証明を再構成できる"
