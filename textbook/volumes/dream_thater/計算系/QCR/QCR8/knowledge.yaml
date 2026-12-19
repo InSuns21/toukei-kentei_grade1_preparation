@@ -1,0 +1,30 @@
+chapter: QCR8
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR7, QINF16]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.single-round-di-model
+    name: "単一試行の装置非依存鍵配送模型"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（単一試行の装置非依存鍵配送模型）"]
+    requires: [quantum.povm, quantum.binary-quantum-chsh-operator]
+  - id: quantum-cryptography.no-signalling-chsh-bias
+    name: "無信号CHSH表の周辺バイアス上界"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（無信号CHSH表の周辺バイアス上界）"]
+    requires: [quantum.bell-no-signalling, quantum.chsh-correlator]
+  - id: quantum-cryptography.chsh-quantum-guess-bound
+    name: "CHSH相関による量子情報付き乱数保証"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（CHSH相関による量子情報付き乱数保証）"]
+    requires: [quantum-cryptography.single-round-di-model, quantum-cryptography.no-signalling-chsh-bias, quantum-cryptography.guess-min-equivalence]
+  - id: quantum-cryptography.iid-di-finite-key
+    name: "独立試行のBell検査付き有限鍵評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立試行のBell検査付き有限鍵評価）"]
+    requires: [quantum-cryptography.chsh-quantum-guess-bound, quantum-cryptography.transcript-leakage, quantum-cryptography.quantum-leftover-hash, quantum-cryptography.abort-key-security]
