@@ -234,7 +234,7 @@ $$
 
 最後の行では $\rho Q\ge H/g^4$ を使いました。$g\to0$、$q\le P^{1/10}\le H$、$t\ge1$ なのでこれは $tH$ を上回り、$\log r+\log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly}$ を超えます。被覆補題の仮定が全て成立します。
 
-[係数列の共同サイズ](../ATG27/index.md#def-atg27-joint-size) における共同分母イデアルの定義から、各成分 $u$ について $\xi u/2^q$ は全有限素点で整です。従って大域の整数環に属し、$\xi U$ の全成分は $2^q\mathcal O_K$ に属します。[跡・ノルムの演算則と整性](../../../代数系/ANF/ANF2/index.md#prop-anf2-trace-norm-properties) から $F=\operatorname{Tr}_{K/\mathbb Q}(\xi U)$ は成分ごとに $2^q\mathbb Z$ に属します。
+[係数列の共同サイズ](../ATG27/index.md#def-atg27-joint-size) で共同分母イデアルを定めました。乗数の有限条件は、各成分 $u$ に対して $\xi u/2^q$ が全有限素点で整であることを保証します。従って大域の整数環に属し、$\xi U$ の全成分は $2^q\mathcal O_K$ に属します。[跡・ノルムの演算則と整性](../../../代数系/ANF/ANF2/index.md#prop-anf2-trace-norm-properties) から $F=\operatorname{Tr}_{K/\mathbb Q}(\xi U)$ は成分ごとに $2^q\mathbb Z$ に属します。
 
 [埋め込みによる跡・ノルムの公式](../../../代数系/ANF/ANF2/index.md#thm-anf2-embedding-formulas) を成分ごとに使って $F=\sum_{\sigma}\sigma(\xi)\sigma(U)$ と分けます。
 
@@ -440,7 +440,14 @@ $$
 Y^{\otimes t}=F-cZ_\sigma-L_1-L_2
 $$
 
-となります。各成分の積は整数の積で、対応する因子ごとの差が $2^q$ の倍数です。一因子ずつ取り替える積の差の恒等式により $D=Y^{\otimes t}-X^{\otimes t}$ は成分ごとに $2^q\mathbb Z$ に入ります。
+となります。各成分では対応する整数因子を $y_i,x_i$ と書きます。一因子ずつ取り替えると
+
+$$
+\prod_{i=1}^t y_i-\prod_{i=1}^t x_i
+=\sum_{j=1}^t\left(\prod_{i<j}y_i\right)(y_j-x_j)\left(\prod_{i>j}x_i\right).
+$$
+
+各項は $y_j-x_j$ を含み、他は整数ですから $2^q$ の倍数です。従って $D=Y^{\otimes t}-X^{\otimes t}$ は成分ごとに $2^q\mathbb Z$ に入ります。
 
 従って $X^{\otimes t}=Z+G+L$ とするには
 
