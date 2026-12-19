@@ -1,0 +1,22 @@
+id: SURG4
+title: "中間次元の交叉形式・手術核と双対性"
+volume: foundations
+status: supplementary
+prerequisites: [SURG3, ATOP42]
+official_scope: []
+learning_objectives:
+  - 中間交叉格子の交換符号と単模性を導出できる
+  - 標構付き中間球面の手術を直交商として計算できる
+  - 双曲対の整数直交分解を証明できる
+definitions:
+  - { id: SURG4-DEF-01, name: 偶数次元の中間交叉格子 }
+theorems:
+  - { id: SURG4-THM-01, name: 中間交叉格子の符号と単模性 }
+  - { id: SURG4-THM-02, name: 中間次元手術の直交商 }
+  - { id: SURG4-PROP-01, name: 双曲対の直交分解 }
+canonical_examples: [球面の積の交叉行列, 双曲対の消去]
+problem_patterns: [SURG4-A01, SURG4-A02, SURG4-A03, SURG4-A04, SURG4-B01, SURG4-B02, SURG4-B03, SURG4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
