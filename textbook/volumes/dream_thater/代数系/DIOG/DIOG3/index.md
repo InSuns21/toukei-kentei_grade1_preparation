@@ -170,3 +170,119 @@ $$
 
 代数的整数の全複素共役の絶対値が1以下なら、[最小多項式による整性判定](../../ANF/ANF1/index.md#thm-anf1-minimal-polynomial) から $a_d=1$ です。[高さ公式](#thm-diog3-minimal-height) により高さ1なので零または1の根です。
 
+
+## 5. 演習
+
+<a id="ex-diog3-a01"></a>
+
+### DIOG3-A01
+
+- Level: A
+
+$-3/5$ の原始整数係数の最小多項式と高さを求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+モニック式 $T+3/5$ の分母を払うと $5T+3$。最大公約数は1です。[高さ公式](#thm-diog3-minimal-height) で $H=5\max(1,3/5)=5$、$h=\log_2 5$ です。
+<!-- solution-end -->
+
+<a id="ex-diog3-a02"></a>
+
+### DIOG3-A02
+
+- Level: A
+
+$\sqrt3$ の高さを求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$T^2-3$ は [Eisensteinの既約判定](../../RNG/RNG4/index.md#thm-rng4-eisenstein) を $p=3$ で満たします。両根は $\pm\sqrt3$、先頭係数1なので [高さ公式](#thm-diog3-minimal-height) で $H^2=3$、$H=\sqrt3$ です。
+<!-- solution-end -->
+
+<a id="ex-diog3-a03"></a>
+
+### DIOG3-A03
+
+- Level: A
+
+次数2、高さ2以下の数の原始整数係数の最小多項式の係数範囲を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[係数評価](#thm-diog3-minimal-height) で $H^2\le4$、二項係数は1,2,1です。従って $1\le a_2\le4$、$|a_1|\le8$、$|a_0|\le4$ です。
+<!-- solution-end -->
+
+<a id="ex-diog3-a04"></a>
+
+### DIOG3-A04
+
+- Level: A
+
+$i$ と $1/2$ の高さを求め、1の根か判定してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$i$ の式は $T^2+1$ で、有理根がなく両根の絶対値は1です。[高さ公式](#thm-diog3-minimal-height) で $H(i)=1$、実際 $i^4=1$。$1/2$ の式は $2T-1$ で $H=2$ なので [Kroneckerの定理](#thm-diog3-kronecker) により1の根ではありません。
+<!-- solution-end -->
+
+<a id="ex-diog3-b01"></a>
+
+### DIOG3-B01
+
+- Level: B
+
+$2T^2-3$ の2進、3進での係数最大値と、各根の絶対値を1以上に切り上げた値の積を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+2進で係数の値は $1/2,1$、3進で $1,1/3$ なので両方とも最大値1です。[係数最大値の乗法性](#lem-diog3-local-coefficient-product) により根の切り上げ値の積は $1/|2|_p$。2進では2、3進では1です。実際、根は $\beta^2=3/2$ を満たすので2進で各 $\sqrt2$、3進で各 $1/\sqrt3$ となります。
+<!-- solution-end -->
+
+<a id="ex-diog3-b02"></a>
+
+### DIOG3-B02
+
+- Level: B
+
+次数1、高さ2以下の代数的数を列挙してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[原始整数座標による射影高さの計算](../DIOG2/index.md#thm-diog2-rational-height) により既約分数 $a/b$（$b>0$）では高さ $\max(|a|,b)$。$b=1$ なら $-2,-1,0,1,2$、$b=2$ なら互いに素で $a=-1,1$。合計7個です。
+<!-- solution-end -->
+
+<a id="ex-diog3-b03"></a>
+
+### DIOG3-B03
+
+- Level: B
+
+$1-\sqrt2$ は絶対値1未満の代数的整数ですが、1の根ではないことを示してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+式は $T^2-2T-1$ で、有理根候補 $\pm1$ は根でないため既約です。共役 $1+\sqrt2$ は1より大きく、$|1-\sqrt2|=\sqrt2-1<1$。[高さ公式](#thm-diog3-minimal-height) で $H^2=1+\sqrt2>1$ なので [Kroneckerの定理](#thm-diog3-kronecker) から1の根ではありません。
+<!-- solution-end -->
+
+<a id="ex-diog3-c01"></a>
+
+### DIOG3-C01
+
+- Level: C
+
+固定した正整数 $D$ に対して、次数 $D$ 以下の非零代数的数で1の根でないものの対数高さには正の一様下界が存在することを示してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[Kroneckerの定理](#thm-diog3-kronecker) により対数高さは正です。$0<h\le1$ の対象は $H\le2$ なので [Northcottの有限性](#thm-diog3-northcott) を $B=2$ で適用すると有限です。空集合なら下界1を取れます。空でなければ有限個の正数の最小値 $\delta>0$ を取り、$h>1$ の対象も含めて $h\ge\min(1,\delta)>0$ です。次数に依存しない下界はこの証明では得られません。
+<!-- solution-end -->
+
+次講では最小多項式の根の積を一般の多項式に広げます。
