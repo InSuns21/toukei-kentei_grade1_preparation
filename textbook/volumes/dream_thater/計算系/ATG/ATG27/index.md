@@ -33,7 +33,14 @@ $$
 <!-- formal-statement-start -->
 > **定義（多項式証明書）**
 >
-> 複素テンソル $V$ の上界 $u$ の多項式証明書とは、同形状の整数係数多項式テンソル $\Phi$ と複素パラメータ列 $z$ の組で、$V=\Phi(z)$ かつ全ての複素代入 $z'$ で $\mathcal P(\Phi(z'))\le u$ を満たすものをいう。
+> 複素テンソル $V$ の上界 $u$ の多項式証明書とは、同形状の整数係数多項式テンソル $\Phi$ と複素パラメータ列 $z$ の組で、
+
+$
+V=\Phi(z),\qquad
+\mathcal P(\Phi(z'))\le u\quad(\forall z')
+$
+
+> を満たすものをいう。ここで $z'$ は任意の複素代入である。
 >
 > 各成分の全次数および係数絶対値和に1を足した数の対数は $\mathrm{poly}$ 以下、与えた代入の各パラメータは $\log^+|z_i|\le2^{\mathrm{poly}}$ とする。ここで $\log^+x=\log\max(1,x)$。一つの適用内ではこれらの上界は一様とする。
 <!-- formal-statement-end -->
@@ -83,11 +90,44 @@ $g$ は $1/\mathrm{poly}\le g=o(1)$ を満たす正数とします。$q=\lfloor 
 <!-- formal-statement-start -->
 > **補題（多項式証明書の二誤差障壁）**
 >
-> 非空の共有ラベル積 $X$、その地点集合 $S$、価格 $w=\mathcal P(X)$ について $1\le\Delta(S)\le3$、$\log D_X\le\mathrm{poly}$ とする。$J\to\infty$ で $P$ は超多項式的に増大し $\log P\le\mathrm{poly}$、$1/\mathrm{poly}\le g=o(1)$ とする。$q=\lfloor P^{1/10}\rfloor$、固定正整数 $B$ に対し $t=\lceil J^B\rceil$ とする。全ての固定 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
+> 非空の共有ラベル積 $X$、その地点集合 $S$、価格 $w=\mathcal P(X)$ について
+
+$
+1\le\Delta(S)\le3,\qquad \log D_X\le\mathrm{poly}
+$
+
+> とする。$J\to\infty$ で $P$ は超多項式的に増大し、
+
+$
+\log P\le\mathrm{poly},\qquad
+1/\mathrm{poly}\le g=o(1)
+$
+
+> とする。固定正整数 $B$ に対し
+
+$
+q=\lfloor P^{1/10}\rfloor,\qquad t=\lceil J^B\rceil
+$
+
+> とする。全ての固定 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
 >
 > $X^{\otimes t}=Z+G+L$、$G\in 2^q\mathbb Z$ が成分ごとに成立し、$\|L\|_F=J^{-\omega(1)}$ とする。
 >
-> $Z=\sum_{j=1}^m c_j\bigotimes_{i=1}^t V_{ji}$、$m\ge1$、$\log m\le tg/100+\mathrm{poly}+O(\log t)$ とする。各 $V_{ji}$ は $X$ と同形状で上界 $u_{ji}$ の多項式証明書を持ち、各 $j$ で $\sum_i u_{ji}\le t(w-g/2)$ とする。
+> $m\ge1$ として
+
+$
+Z=\sum_{j=1}^m c_j\bigotimes_{i=1}^t V_{ji},
+\qquad
+\log m\le tg/100+\mathrm{poly}+O(\log t)
+$
+
+> とする。各 $V_{ji}$ は $X$ と同形状で上界 $u_{ji}$ の多項式証明書を持ち、各 $j$ で
+
+$
+\sum_i u_{ji}\le t(w-g/2)
+$
+
+> とする。
 >
 > 証明書の次数・係数の上界および項数の多項式上界は $B$ に関して一様とし、係数 $c_j$ と指定パラメータの正の対数には $(1+t)^{O(1)}2^{\mathrm{poly}}$ まで許す。その暗黙の指数も $B$ に依存しない。
 <!-- formal-statement-end -->
@@ -160,7 +200,9 @@ $$
 >
 > 数体 $K$ の有限非空係数列 $A=(a_i)$ に対し $h_v(A)=\log\max(1,\max_i|a_i|_v)$ とし、
 >
-> $\operatorname{size}(A)=\max_{v\mid\infty}h_v(A)+\sum_{v\nmid\infty}d_v h_v(A)$
+$
+\operatorname{size}(A)=\max_{v\mid\infty}h_v(A)+\sum_{v\nmid\infty}d_v h_v(A)
+$
 >
 > とする。共同分母イデアルは $\mathfrak a(A)=\{x\in\mathcal O_K:x a_i\in\mathcal O_K\ \text{for all }i\}$ とする。
 <!-- formal-statement-end -->
@@ -177,6 +219,28 @@ $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下で�
 
 有理数なら合同条件をまとめた等差数列の隣接間隔より長い区間には必ず候補が入ります。数体では有限素点の合同条件を一つの分数イデアルの剰余類にし、無限素点の制約を格子点探索にします。
 
+ここで全階数格子 $L\subset\mathbb R^r$ に対し、[双対格子](../../QMC/QMC3/index.md#def-qmc3-dual-lattice) の内積が整数になるという条件を一般の格子に適用します。
+
+$
+L^*=\{y:\langle y,x\rangle\in\mathbb Z\ (\forall x\in L)\}.
+$
+
+実際、QMC3 の格子 $L=\mathbb Z^s+\mathbb Z\,\boldsymbol z/N$ なら、標準基底との内積が整数なので $y\in\mathbb Z^s$、$\boldsymbol z/N$ との内積が整数なので $y\cdot\boldsymbol z\equiv0\pmod N$ となり、同講の定義に戻ります。$\lambda_1(L^*)$ は最短非零ベクトルの長さ、$\mu(L)=\sup_{z\in\mathbb R^r}\inf_{x\in L}\|z-x\|_2$ は被覆半径です。例えば $L=a\mathbb Z$（$a>0$）なら $L^*=a^{-1}\mathbb Z$、$\lambda_1(L^*)=1/a$、$\mu(L)=a/2$ です。
+
+<a id="thm-atg27-banaszczyk"></a>
+
+<!-- formal-statement-start -->
+> **定理（Banaszczyk移送定理）**
+>
+> 全階数のEuclid格子 $L\subset\mathbb R^r$ に対して
+
+$
+\mu(L)\lambda_1(L^*)\le r/2.
+$
+<!-- formal-statement-end -->
+
+この外部定理は W. Banaszczyk, *New bounds in some transference theorems in the geometry of numbers*, Math. Ann. 296 (1993), 625–635, (2.2) から引用します。定理自体の証明は幾何学的数論の独立した主題なので本講では扱わず、以下で適用条件と計算を示します。上の一次元格子では積が $1/2=r/2$ となります。
+
 <a id="lem-atg27-cover"></a>
 
 <!-- formal-statement-start -->
@@ -184,14 +248,16 @@ $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下で�
 >
 > 数体 $K$ の各素点 $v$ に半径 $2^{R_v}$ の閉球を一つずつ指定する。有限素点の半径は値群に属し、ほとんど全ての有限素点で球は $\mathcal O_{K_v}$ とする。$\mathrm{disc}(K)$ を数体の判別式とし、
 >
-> $\sum_v d_vR_v\ge\log(r|\mathrm{disc}(K)|^{1/r})$
+$
+\sum_v d_vR_v\ge\log(r|\mathrm{disc}(K)|^{1/r})
+$
 >
 > ならば全ての球に同時に属する $x\in K$ が存在する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
 
-有限球が定める格子を無限素点の半径で縮尺し、双対格子の最短非零ベクトルが長いことから元の格子の被覆半径を抑えます。ここで格子 $L\subset\mathbb R^r$ の双対は $L^*=\{y:\langle y,x\rangle\in\mathbb Z\ (\forall x\in L)\}$、$\lambda_1(L^*)$ は最短非零ベクトルの長さ、被覆半径 $\mu(L)=\sup_{z\in\mathbb R^r}\inf_{x\in L}\|z-x\|_2$ です。全階数Euclid格子のBanaszczyk移送定理 $\mu(L)\lambda_1(L^*)\le r/2$ を使います。この定理自体の証明は幾何学的数論の独立した主題なので本講では扱いません（W. Banaszczyk, New bounds in some transference theorems in the geometry of numbers, Math. Ann. 296 (1993), 625–635, (2.2)）。
+有限球が定める格子を無限素点の半径で縮尺し、双対格子の最短非零ベクトルが長いことから [Banaszczyk移送定理](#thm-atg27-banaszczyk) を適用して元の格子の被覆半径を抑えます。
 
 <!-- proof-start -->
 ### 証明
@@ -226,7 +292,7 @@ $$
 \end{aligned}
 $$
 
-ここで $\sigma(y)$ は上記の実座標表示を意味します。仮定の代入で $\lambda_1(L^*)\ge r^{3/2}\ge r$。移送定理から $\mu(L)\le r/(2r^{3/2})\le1/2$。縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
+ここで $\sigma(y)$ は上記の実座標表示を意味します。仮定の代入で $\lambda_1(L^*)\ge r^{3/2}\ge r$。[Banaszczyk移送定理](#thm-atg27-banaszczyk) から $\mu(L)\le r/(2r^{3/2})\le1/2$。縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
 <!-- proof-end -->
 
 $K=\mathbb Q$ で有限条件を $x\equiv1\pmod 8$、他の素数では整数とすると半径の対数和は $-3$。無限球の半径8なら和は0、$r=|\mathrm{disc}(K)|=1$ なので条件を満たします。中心20なら候補17または25があり、距離は3または5です。次講では中心1または $1/2$ の非常に小さな球と、別の埋め込みの大きな球を組み合わせます。
