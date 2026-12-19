@@ -96,7 +96,9 @@ $$
 0<d_v(P,Q)\le 2^{-\epsilon h_M(P)}
 $$
 
-を満たす $P\in C(K)$ は有限です（距離の定数倍を許しても、指数を少し小さくすれば同じ有限性が得られます）。これは一般の射影直線上の近似評価ではありません。正種数の曲線をJacobian（次数0の因子類を表すAbel多様体）へ埋め込み、倍写像で高さを二次的に縮め、数体・有限素点に対するRoth–Ridoutの近似定理に帰着する結果です。近似定理の証明には、倍写像の商の有限性も必要です。これは次講で証明するAbel多様体のMordell–Weil定理から従います。本講ではこれらの算術結果を独立した外部入力として近似定理自体を引用し、以下の有限性への帰着を証明します。参考：[Orr, Shafarevich and Siegel's theorems](https://www.martinorr.name/blog/2011/10/07/shafarevich-and-siegels-theorems/) の近似定理の節、Hindry–Silverman, *Diophantine Geometry*, Part D。
+を満たす $P\in C(K)$ は有限です（距離の定数倍を許しても、指数を少し小さくすれば同じ有限性が得られます）。これは一般の射影直線上の近似評価ではありません。正種数の曲線をJacobian（次数0の因子類を表すAbel多様体）へ埋め込み、倍写像で高さを二次的に縮め、数体・有限素点に対するRoth–Ridoutの近似定理に帰着する結果です。近似定理の原証明には、倍写像の商の有限性という算術的事実も必要です。本講では近似定理自体を外部入力として引用し、以下の有限性への帰着を証明します。参考：[Orr, Shafarevich and Siegel's theorems](https://www.martinorr.name/blog/2011/10/07/shafarevich-and-siegels-theorems/) の近似定理の節、Hindry–Silverman, *Diophantine Geometry*, Part D。
+
+次講の予告： [Abel多様体のMordell–Weil定理](../DIOG14/index.md#thm-diog14-mw) を学びます。
 
 ### 有限写像から近似指数を作る
 
