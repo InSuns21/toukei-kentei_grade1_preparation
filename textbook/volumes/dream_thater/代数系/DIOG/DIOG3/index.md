@@ -33,7 +33,7 @@ $$
 
 $R=\{x\in L:|x|_v\le1\}$、$\mathfrak m=\{x\in L:|x|_v<1\}$ と置きます。[非Archimedes三角不等式](../../ANF/ANF9/index.md#prop-anf9-ultrametric)と乗法性から $R$ は環、$\mathfrak m$ はイデアルです。$1\notin\mathfrak m$ なので真のイデアルです。商環 $R/\mathfrak m$ で非零な剰余類の代表 $x$ は $x\in R\setminus\mathfrak m$、すなわち $|x|_v=1$ を満たします。すると $|x^{-1}|_v=1$ なので $x^{-1}\in R$ であり、その剰余類が逆元になります。このように商環は体（剰余体）です。
 
-係数を商体に移した $P',Q'$ はともに非零多項式であり、その積も非零です。従って $P'Q'$ の少なくとも一係数の絶対値は1です。他の係数は[非Archimedes三角不等式](../../ANF/ANF9/index.md#prop-anf9-ultrametric)により1以下なので $\|P'Q'\|_v=1$。元の尺度に戻すと
+係数を剰余体に移した $P',Q'$ はともに非零多項式であり、その積も非零です。従って $P'Q'$ の少なくとも一係数の絶対値は1です。他の係数は[非Archimedes三角不等式](../../ANF/ANF9/index.md#prop-anf9-ultrametric)により1以下なので $\|P'Q'\|_v=1$。元の尺度に戻すと
 
 $$
 \|PQ\|_v=|p_jq_k|_v\|P'Q'\|_v
@@ -190,7 +190,7 @@ $$
 
 ## 4. 高さ0の特徴付け
 
-非零数のある正整数乗が1になるとき、その数は1の根です（1の根は複素数に限らずこの条件で判定します）。
+非零数のある正整数乗が1になるとき、その数は1の根です。
 
 <a id="thm-diog3-kronecker"></a>
 
@@ -219,7 +219,9 @@ $$
 
 $$
 H(\alpha^n)=\prod_v\max(1,a_v(\alpha))^{nn_v/d}=H(\alpha)^n=1.
-$$また $\mathbb Q(\alpha^n)\subset K$ なので [塔の公式](../../FLD/FLD1/index.md#thm-fld1-tower-law) により次数は $[K:\mathbb Q]$ 以下です。
+$
+
+また $\mathbb Q(\alpha^n)\subset K$ なので [塔の公式](../../FLD/FLD1/index.md#thm-fld1-tower-law) により次数は $[K:\mathbb Q]$ 以下です。
 
 [Northcottの有限性](#thm-diog3-northcott) を $D=[K:\mathbb Q],B=1$ で適用すると累乗の集合は有限です。従って $1\le r<s$ で $\alpha^r=\alpha^s$ となり、非零なので $\alpha^{s-r}=1$ です。
 <!-- proof-end -->
@@ -324,7 +326,7 @@ $1-\sqrt2$ は絶対値1未満の代数的整数ですが、1の根ではない�
 <!-- solution-start -->
 **詳細解答**
 
-$(\alpha-1)^2=2$ から式は $T^2-2T-1$ です。[有理根の判定](../../RNG/RNG4/index.md#thm-rng4-rational-root) により有理根候補は $\pm1$ だけですが、代入値はそれぞれ $-2,2$ です。[次数2・3の既約判定](../../RNG/RNG4/index.md#prop-rng4-degree23-root) により既約です。またモニック整数係数式なので代数的整数です。共役 $1+\sqrt2$ は1より大きく、$|1-\sqrt2|=\sqrt2-1<1$。[高さ公式](#thm-diog3-minimal-height) で $H^2=1+\sqrt2>1$ なので [Kroneckerの定理](#thm-diog3-kronecker) から1の根ではありません。
+$\alpha=1-\sqrt2$ と置くと、$(\alpha-1)^2=2$ から式は $T^2-2T-1$ です。[有理根の判定](../../RNG/RNG4/index.md#thm-rng4-rational-root) により有理根候補は $\pm1$ だけですが、代入値はそれぞれ $-2,2$ です。[次数2・3の既約判定](../../RNG/RNG4/index.md#prop-rng4-degree23-root) により既約です。またモニック整数係数式なので代数的整数です。共役 $1+\sqrt2$ は1より大きく、$|1-\sqrt2|=\sqrt2-1<1$。[高さ公式](#thm-diog3-minimal-height) で $H^2=1+\sqrt2>1$ なので [Kroneckerの定理](#thm-diog3-kronecker) から1の根ではありません。
 <!-- solution-end -->
 
 <a id="ex-diog3-c01"></a>
