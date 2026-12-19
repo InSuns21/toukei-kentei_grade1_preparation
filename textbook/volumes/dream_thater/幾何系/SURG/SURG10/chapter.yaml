@@ -1,0 +1,23 @@
+id: SURG10
+title: "手術障害・零障害とホモトピー同値への手術"
+volume: foundations
+status: supplementary
+prerequisites: [SURG7, SURG9]
+official_scope: []
+learning_objectives:
+  - 法コボルディズム不変な手術障害を説明できる
+  - 偶数次元の符号数差・Arfから障害を計算できる
+  - 双曲核の直交商を計算し幾何的実現と区別できる
+  - 単連結手術障害定理の仮定と結論を確認できる
+definitions:
+  - { id: SURG10-DEF-01, name: 手術障害 }
+theorems:
+  - { id: SURG10-THM-01, name: 偶数次元障害の検出 }
+  - { id: SURG10-THM-02, name: 双曲核の逐次消去 }
+  - { id: SURG10-THM-03, name: 単連結手術障害定理 }
+canonical_examples: [双曲核の直交商, 符号数差, Arf障害]
+problem_patterns: [SURG10-A01, SURG10-A02, SURG10-A03, SURG10-A04, SURG10-B01, SURG10-B02, SURG10-B03, SURG10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

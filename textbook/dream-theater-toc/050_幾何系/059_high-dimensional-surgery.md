@@ -9,3 +9,5 @@
 6. [SURG6 安定法束・法写像・normal invariant](textbook/volumes/dream_thater/幾何系/SURG/SURG6/index.md)
 7. [SURG7 次数1法写像から手術問題を構成する](textbook/volumes/dream_thater/幾何系/SURG/SURG7/index.md)
 8. [SURG8 中間次元のquadratic refinement・偶奇・Arf不変量](textbook/volumes/dream_thater/幾何系/SURG/SURG8/index.md)
+9. [SURG9 群環上のL群・単連結L群の主張と具体例](textbook/volumes/dream_thater/幾何系/SURG/SURG9/index.md)
+10. [SURG10 手術障害・零障害とホモトピー同値への手術](textbook/volumes/dream_thater/幾何系/SURG/SURG10/index.md)

@@ -1,0 +1,31 @@
+chapter: SURG9
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG8, CBO9]
+forward_references: []
+concepts:
+  - id: surg.group-ring-involution
+    name: 群環の反転
+    kind: definition
+    introduction: formal
+    requires: [cbo.integral-group-ring]
+  - id: surg.quadratic-lagrangian
+    name: ラグランジュ部分群
+    kind: definition
+    introduction: formal
+    requires: [surg.integral-quadratic-refinement]
+  - id: surg.quadratic-metabolic-splitting
+    name: ラグランジュ部分群からの双曲分解
+    kind: theorem
+    introduction: formal
+    requires: [surg.quadratic-lagrangian, surg.integral-quadratic-refinement]
+  - id: surg.even-quadratic-l-group
+    name: 偶数次元の二次L群
+    kind: definition
+    introduction: formal
+    requires: [surg.quadratic-metabolic-splitting, surg.group-ring-involution]
+  - id: surg.simply-connected-l-groups
+    name: 単連結L群の計算
+    kind: theorem
+    introduction: formal
+    requires: [surg.even-quadratic-l-group, surg.arf-basis-independence]

@@ -1,0 +1,26 @@
+chapter: SURG10
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG7, SURG9]
+forward_references: []
+concepts:
+  - id: surg.surgery-obstruction
+    name: 手術障害
+    kind: definition
+    introduction: formal
+    requires: [surg.degree-one-normal-map, surg.simply-connected-l-groups, surg.integral-middle-kernel]
+  - id: surg.even-obstruction-detection
+    name: 偶数次元障害の検出
+    kind: theorem
+    introduction: formal
+    requires: [surg.surgery-obstruction, surg.simply-connected-l-groups, surg.degree-one-middle-kernel]
+  - id: surg.hyperbolic-kernel-reduction
+    name: 双曲核の逐次消去
+    kind: theorem
+    introduction: formal
+    requires: [surg.quadratic-metabolic-splitting, surg.middle-surgery-quotient]
+  - id: surg.simply-connected-surgery-theorem
+    name: 単連結手術障害定理
+    kind: theorem
+    introduction: formal
+    requires: [surg.surgery-obstruction, surg.below-middle-normal-surgery, surg.hyperbolic-kernel-reduction]

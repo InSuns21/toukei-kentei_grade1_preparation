@@ -12,8 +12,8 @@ chapters:
   - { id: SURG6, path: textbook/volumes/dream_thater/幾何系/SURG/SURG6, status: completed, title: "安定法束・法写像・normal invariant" }
   - { id: SURG7, path: textbook/volumes/dream_thater/幾何系/SURG/SURG7, status: completed, title: "次数1法写像から手術問題を構成する" }
   - { id: SURG8, path: textbook/volumes/dream_thater/幾何系/SURG/SURG8, status: completed, title: "中間次元のquadratic refinement・偶奇・Arf不変量" }
-  - { id: SURG9, path: textbook/volumes/dream_thater/幾何系/SURG/SURG9, status: planned, title: "群環上のL群・単連結L群の主張と具体例" }
-  - { id: SURG10, path: textbook/volumes/dream_thater/幾何系/SURG/SURG10, status: planned, title: "手術障害・零障害とホモトピー同値への手術" }
+  - { id: SURG9, path: textbook/volumes/dream_thater/幾何系/SURG/SURG9, status: completed, title: "群環上のL群・単連結L群の主張と具体例" }
+  - { id: SURG10, path: textbook/volumes/dream_thater/幾何系/SURG/SURG10, status: completed, title: "手術障害・零障害とホモトピー同値への手術" }
   - { id: SURG11, path: textbook/volumes/dream_thater/幾何系/SURG/SURG11, status: planned, title: "構造集合・normal invariant・手術完全列" }
   - { id: SURG12, path: textbook/volumes/dream_thater/幾何系/SURG/SURG12, status: planned, title: "n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート" }
   - { id: SURG13, path: textbook/volumes/dream_thater/幾何系/SURG/SURG13, status: planned, title: "PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化" }
