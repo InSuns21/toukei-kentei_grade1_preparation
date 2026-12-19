@@ -147,13 +147,13 @@ $$
 a_v(d_\alpha y^\alpha)\le a_v(d_\alpha).
 $$
 
-有限素点では強三角不等式を適用して
+有限素点の絶対値は強三角不等式を満たします。これは [p進絶対値の非Archimedes三角不等式](../../ANF/ANF9/index.md#prop-anf9-ultrametric) と同じ性質で、数体上では付値の和が二つの付値の小さい方以上であることから従います。すなわち二項について $a_v(z+z')\le\max(a_v(z),a_v(z'))$ です。これを有限個の項に繰り返すと、各単項式の評価と合わせて
 
 $$
 a_v(c(y))\le\max_\alpha a_v(d_\alpha)
 $$
 
-を得ます。一方、無限素点では通常の三角不等式を適用して
+を得ます。一方、無限素点の絶対値は [局所重みの規約](../DIOG1/index.md#def-diog1-place-weight) における通常の実または複素絶対値です。二項の三角不等式 $a_v(z+z')\le a_v(z)+a_v(z')$ を有限回繰り返すと
 
 $$
 a_v(c(y))\le\sum_\alpha a_v(d_\alpha)
