@@ -1,0 +1,21 @@
+chapter: SURG3
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG2, MORS4, MORS14]
+forward_references: []
+concepts:
+  - id: surg.sphere-general-position
+    name: 球面写像の一般位置による埋め込み
+    kind: theorem
+    introduction: formal
+    requires: [mors.transverse-preimage, mors.double-point-dimension, mors.proper-injective-immersion]
+  - id: surg.sphere-normal-clutching
+    name: 球面上の法束の貼付判定
+    kind: proposition
+    introduction: formal
+    requires: [mors.normal-framing]
+  - id: surg.framed-sphere-criterion
+    name: 埋め込み球面の手術可能性
+    kind: theorem
+    introduction: formal
+    requires: [surg.surgery-data, mors.normal-framing, mors.tubular-neighborhood-theorem]

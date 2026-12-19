@@ -3,3 +3,5 @@
 
 1. [SURG1 標構付き球面の手術と手術跡](textbook/volumes/dream_thater/幾何系/SURG/SURG1/index.md)
 2. [SURG2 手術と基本群・低次ホモトピー群](textbook/volumes/dream_thater/幾何系/SURG/SURG2/index.md)
+3. [SURG3 一般位置・法束自明化・手術可能性の条件](textbook/volumes/dream_thater/幾何系/SURG/SURG3/index.md)
+4. [SURG4 中間次元の交叉形式・手術核と双対性](textbook/volumes/dream_thater/幾何系/SURG/SURG4/index.md)

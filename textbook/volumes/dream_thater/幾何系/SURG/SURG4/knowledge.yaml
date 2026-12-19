@@ -1,0 +1,31 @@
+chapter: SURG4
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG3, ATOP42]
+forward_references: []
+concepts:
+  - id: surg.middle-intersection-lattice
+    name: 偶数次元の中間交叉格子
+    kind: definition
+    introduction: formal
+    requires: [atop.homological-intersection-pairing]
+  - id: surg.middle-intersection-duality
+    name: 中間交叉格子の符号と単模性
+    kind: theorem
+    introduction: formal
+    requires: [surg.middle-intersection-lattice, atop.cup-graded-commutativity, atop.cohomology-universal-coefficient, atop.poincare-duality, atop.cap-cup-evaluation]
+  - id: surg.middle-surgery-quotient
+    name: 中間次元手術の直交商
+    kind: theorem
+    introduction: formal
+    requires: [surg.middle-intersection-duality, surg.framed-sphere-criterion, surg.trace-boundary, atop.submanifold-relative-dual-existence, atop.transverse-intersection-cup, atop.homology-kunneth, atop.poincare-lefschetz-duality]
+  - id: surg.hyperbolic-pair-splitting
+    name: 双曲対の直交分解
+    kind: proposition
+    introduction: formal
+    requires: [surg.middle-intersection-duality]
+  - id: surg.degree-one-middle-kernel
+    name: 次数1写像の中間ホモロジー核の直交分解
+    kind: theorem
+    introduction: formal
+    requires: [surg.middle-intersection-duality, atop.poincare-duality, atop.cap-cup-evaluation, atop.cup-naturality]
