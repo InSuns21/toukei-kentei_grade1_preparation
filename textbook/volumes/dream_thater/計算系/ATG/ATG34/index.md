@@ -2,7 +2,7 @@
 
 前講の [局所比較差](../ATG33/index.md#def-atg33-gap) を小さくする局所汎関数を構成するには、あるテンソルの冪を別のテンソルの冪から近似的に得る必要があります。[ATG9のmodular比較](../ATG9/index.md#def-atg9-modular-order) ではコピー全体に一つの巨大な写像を作用させられました。しかし、後で係数を選んだ埋め込みに合わせて調整する場合、巨大な写像をそのまま持ち上げると係数の個数も大きくなります。写像が作用するコピーの個数を一定以下にすれば、使う写像の種類を有限個に固定できます。
 
-一次資料：[Adelic comparison for tensors and Hodge filtrations, A.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L510-L839)。以下は自然対数を使います。二進精度の指数だけは従来どおり底2です。今回は数体上の有界ブロック比較、そのスペクトルによる特徴付け、後続で使う平面上の幾何汎関数の選択を扱います。局所汎関数の構成そのものは次講以降です。
+一次資料：[Adelic comparison for tensors and Hodge filtrations, A.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L510-L839)。以下は自然対数を使います。二進精度の指数だけは従来どおり底2です。今回は数体上のテンソルのコピーを有界長の組に分けて比較し、そのスペクトルによる特徴付けと後続で使う平面上の幾何汎関数の選択を扱います。局所汎関数の構成そのものは次講以降です。
 
 ## 1. コピーをまとめるが、指定された組は壊さない
 
