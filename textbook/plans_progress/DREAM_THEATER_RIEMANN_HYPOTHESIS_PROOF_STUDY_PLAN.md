@@ -882,3 +882,82 @@ n₀,r₁ を右の各項が |A|/2 未満となるよう選べば r≥r₁ で�
 
 判定：第6回の未確認だった hCh と hv の内部ルート、MeasMu の有限指標射影、meas3 の非零合同、hPin の証明本体を再計算・照合。PCVB-V4/D-12 の解析的葉と Euler 系/HT law は未閉鎖。第三者独立査読・外部 Lean 全再ビルドは完了条件外。講義本文・manifest・共有規約は不変。
 
+### 2026-12-19 横断監査第13回：端点非零性の正値性証明・Rankin の積分交換・Amice 係数
+
+開始20:42 JST。第12回の解析的葉を固定版40e56babから追跡。ユーザー再確認により第三者独立査読・外部Lean全再ビルドは引き続き完了条件外。以下は同一担当者による再計算と別観点の照合である。
+
+#### 1. 二段漸化式と Hecke 根の排除
+
+[RootsNormLeOfBoundedTwoStepRecurrence.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RootsNormLeOfBoundedTwoStepRecurrence.lean)：c₀=1、c₁=x+y、c_(r+2)=(x+y)c_(r+1)−xyc_r。差 d_r=c_(r+1)−yc_r は d₀=x、d_(r+1)=x d_r より d_r=x^(r+1)。したがって |c_r|≤CR^r (R≥0) なら |x|^(r+1)≤C(R+|y|)R^r。もし |x|>R なら |x|>0、両辺を |x|^r で割って r→∞ とすると |x|≤0、矛盾。x,y の交換で双方≤R。重根 x=y でもこの導出は割り算 x−y を必要としない。
+
+[HeckeRootsNePrimePowMulRootOfUnity.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/HeckeRootsNePrimePowMulRootOfUnity.lean) の factors_ne_zero：u=χ⁻¹(ℓ)、c_r=u^r g(ℓ^r)。良い素点の Hecke 漸化式と uχ(ℓ)=1 により上記漸化式の x=α,y=β、xy=uℓ^{2e}。Rankin mean square の点ごとの評価 |g(n)|²≤C n^{2e+1} により R=ℓ^{e+1/2}。α が根 of unity なら複素絶対値1、|β|=ℓ^{2e}>R（e≥1）に矛盾。β=ℓζ なら ℓ進ノルムは ℓ⁻¹ だが、|α|_ℓ=1 と積から |β|_ℓ=ℓ^(−2e)、矛盾。α=ℓ^jζ (j≥1) も単位根条件と矛盾。Deligne の鋭い Ramanujan 評価を仮定する必要はない。
+
+#### 2. 局所 Euler 因子の正値性
+
+[TwoStepRecursionLocalEulerFactors.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/TwoStepRecursionLocalEulerFactors.lean) と [LocalPositivityEulerFactorPrime.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/LocalPositivityEulerFactorPrime.lean)：b(p^r)=c_r、x+y=b(p)、xy=ω(p)、|ω|=1、|b(n)|²≤Cn。前節から |x|,|y|≤√p。T=p^(−1−s), s>0 では T<1、|x|²T,|y|²T≤p^(−s)<1。c_r=Σ_{i=0}^r x^i y^(r−i)（帰納法）から c_r z^r の絶対値≤(r+1)max(|xz|,|yz|)^r。よって以下の級数は絶対収束する。
+
+    F(z)=Σ_r c_r z^r=1/[(1−xz)(1−yz)].
+    V(T)=Σ_r |c_r|²T^r.
+
+後者は c_(r+1)=yc_r+x^(r+1) を二乗展開し、絶対収束の下で和を取る。A=|x|²T、B=|y|²T、D=x conj(y)T、W=F(conj(x)T)=1/[(1−A)(1−conj(D))] と置くと
+
+    V−1=B V + conj(D) W + D conj(W) + A/(1−A).
+    (1−B)V=[1+conj(D)/(1−conj(D))+D/(1−D)]/(1−A)
+           =(1−|D|²)/[(1−A)|1−D|²].
+    V=(1−|xy|²T²)/[(1−A)(1−B)|1−D|²].
+
+|D|²=AB、各分母は非零。重根の場合も同じ式。|xy|=1 より分子1−T²。
+
+[ExpNormProductLeOne.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExpNormProductLeOne.lean)：z=(1,x,y) とし各 |z_i conj(z_j)T|<1。複素対数の原点中心の級数 −log(1−w)=Σ_{n≥1}w^n/n の実部は −log|1−w|。有限の i,j 和を取り
+
+    −Σ_ij log|1−z_i conj(z_j)T|
+      = Σ_{n≥1} T^n/n · |Σ_i z_i^n|²
+      ≥ T|1+x+y|².
+
+非負項の n=1 を残すため、複素数の順序や対数の分枝の加法性を仮定しない。指数化し9個の因子を列挙すると
+
+    exp(T|1+x+y|²)(1−T)|1−xT|²|1−yT|²
+      ·(1−A)(1−B)|1−D|² ≤ 1.
+
+上記 F(T),V(T) の恒等式を代入して
+
+    exp(T|1+b(p)|²) ≤ (1−T)^(-1)|F(T)|² V(T)(1−T²)^(-1).
+
+これは局所正値性の実証明を閉じる計算であり、局所根の絶対値1を仮定したものではない。
+
+#### 3. 大域化・実端点での非零性
+
+[GlobalPositivityIneqMultiplicativeCoeff.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/GlobalPositivityIneqMultiplicativeCoeff.lean)：S(s)=Σ_{n≥1}|b(n)|²/n^{1+s}。絶対収束は 2|b(n)|≤|b(n)|²+1 と ζ(1+s)<∞。Euler 積は multiplicativity と絶対収束により L(1+s) に収束。有限素数積の V_p は smooth numbers 上の非負級数なので≤S(s)。p|M では b(p^r)=0 (r≥1) より F_p=V_p=1。[ProdPrimesBelowInvOneSubOneDivRpowLe.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ProdPrimesBelowInvOneSubOneDivRpowLe.lean) の ζ(1+s)≤1+1/s は Σ_{n≥2} n^(−1−s)≤∫₁^∞x^(−1−s)dx。[ProdPrimesBelowZetaTwoAddLeTwo.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ProdPrimesBelowZetaTwoAddLeTwo.lean) のもう一方の積は各因子≥1、(1−p^(−2−2s))^(-1)≤(1−p^(-2))^(-1) であり、全整数 n=2,…,K まで増やすと ∏ n²/[(n−1)(n+1)]=2K/(K+1)<2。X を固定し N≥X の有限積を取って N→∞ とすれば
+
+    exp(Σ_{p<X,p∤M}|1+b(p)|²/p^{1+s})
+      ≤2(1+1/s)|L(1+s)|² S(s).
+
+[LseriesNeZeroReGeOneOfPositivity.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/LseriesNeZeroReGeOneOfPositivity.lean)：w>1 の実点の零は X=0 で左辺1に矛盾。w=1 で Λ(1)=0 と仮定し複素微分可能性から |Λ(1+s)|≤cs (0<s≪1)。sS(s)≤C なら右辺≤2c²(s+1)C≤4c²C。p≡−1 (mod M) なら p∤M（p|M なら p|p+1）かつ Re b(p)=0 なので |1+b(p)|²≥1。exp(u)≥1+u から
+
+    Σ_{p<X,p≡−1 mod M}p^(−1−s)≤4c²C.
+
+X は任意に固定し s↓0 の有限和の連続性を適用、X に独立の上界を得る。[NotSummableInvPrimesCongrNegOne.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NotSummableInvPrimesCongrNegOne.lean)：算術級数の対数密度 apLogDensity は (t−1)Σ_{p≡−1}log(p)p^(−t)→1/φ(M)>0。もし Σ1/p が収束なら (t−1)log p/p^(t−1)≤1（u≤exp u）より各項を1/pで支配、各固定 p の極限0、優収束で全体も0となり矛盾。従って Λ(1)≠0。t→1 の後に X→∞ を使っており、発散する無限和との無条件の極限交換はない。apLogDensity の上流は別途監査対象。結論は実数 w≥1 に限られ、複素半平面の全点または中心点の非零性へ拡張しない。
+
+#### 4. Rankin 展開・収束・正則化
+
+[RankinConvolutionCoeff.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RankinConvolutionCoeff.lean) と [RankinDirichletSeriesIdentityHecke.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RankinDirichletSeriesIdentityHecke.lean)：g(m)g(n)=Σ_{δ|gcd(m,n)}χ(δ)δ^{2e}g(mn/δ²)、b(n)=Σ_{ab=n}ψ(a)a^{e−1}θ(b)。畳み込みの添字 (m,n,δ) から (δ,a=m/δ,b=n/δ) へ全単射、mn=δ²ab。ψ(m)m^{e−1}θ(n)χ(δ)δ^{2e} = χψθ(δ)δ^{3e−1}ψ(a)a^{e−1}θ(b)。Dirichlet 変数 u=2e+s で平方支持部分の指数は δ^{3e−1−2u}=δ^{−(e+1+2s)}。従って L(χψθ,e+1+2s)·L(gb,2e+s)=L(ψg,e+1+s)·L(θg,2e+s)。χψθ は第12回の φ に対応し、因子のキャンセルはこの等式を使用する。s>0 で各積の絶対収束を要求する。
+
+[RankinUnfoldingPeterssonEisensteinLatticeSum.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RankinUnfoldingPeterssonEisensteinLatticeSum.lean)：h は cusp、b は重み e の modular form、k=2e+1、j=e+1、y=Im τ。|b(n)|≤C d(n)n^{e−1} と Σ d(n)²/n^{1+s}<∞ より Σ|b(n)|²/n^{2e−1+s}<∞。cusp の平均二乗級数 Σ|h(n)|²/n^{2e+1+s}<∞ と Cauchy–Schwarz により Σ|h(n)b(n)|/n^{2e+s}<∞。Ψ=conj(qs h)qs b·y^{k+s}。γ∈Γ₀(L)、J=cτ+d≠0 として y(γτ)=y/|J|²、指標 χ=φε（単元上）、h の変換は ε(d)J^k、b は χ(d)J^e。ゆえに Ψ(γτ)=φ(d)J^{e−k}|J|^(−2s)Ψ(τ)=φ(d)J^(−j)|J|^(−2s)Ψ(τ)。d は法 L,N の単元、ε の絶対値1を使用した。φ≠1 で法 L の指標和が零、latF_kills が成立。原版は regularized lattice sum の絶対収束形→gcd 分解→primitive pair の unfolding→unit strip の積分を用いる。
+
+unit strip の測度 dxdy/y²、x∈[0,1) の Fourier 直交性と h(0)=0 により対角項のみ。各 n≥1 の y 積分は
+
+    ∫₀^∞ exp(−4πny)y^{k+s−2}dy
+       = Γ(2e+s)/(4πn)^{2e+s}.
+
+指数 k+s−2=2e+s−1 を確認。絶対積分可能性、primitive pair の商測度・重複度、正則化級数の変換を供給する各定理の本体は残る。この段階で Rankin unfolding 全体を独立に閉じた扱いにしない。
+
+[RankinIntegralTendstoAtZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RankinIntegralTendstoAtZero.lean)：0≤s≤1 のとき y^s≤y+y⁻¹（y≥1なら≤y、0<y≤1なら≤1≤y⁻¹）。regularized lat に一様な C(y^A+y^(−A)) を取り、|qs b|·C(y^A+y^(−A))(y+y⁻¹) は moderate growth。cusp h とこの関数の Petersson integrability で s に独立な可積分優関数を得る。各 τ で lat_j(s)→lat_j(0)、y^s→1、可測性を確保して優収束を適用。e=1 の j=2 も regularized lat の仮定 j≥2 に入るが、通常の絶対収束する重み>2の Eisenstein 級数に置換しない。ここで必要な moderate growth・integrability の上流は残る。
+
+#### 5. Amice 変換の係数・打切り評価
+
+[NormSubOnePowThreeLe.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormSubOnePowThreeLe.lean) の amice は互換な μ_R(x)∈c.O から a_n(R)=Σ_{x mod ℓ^R}μ_R(x) binom(x.val,n) を定義。整数 binomial と有限和で a_n(R)∈c.O。c.O はコンパクトな有限係数環。同一の hyperfilter（atTop を細分する ultrafilter）に沿って各 n の極限 b_n∈c.O を取り L=Σ b_n X^n。原版は通常の列の極限を証明する方式ではなく、共通 ultrafilter で有限個の係数の極限を同時に取る。
+
+ζ^{ℓ^r}=1、w=ζ−1 とすると |ζ|_ℓ=1、|w|_ℓ≤1。中間 binomial ℓ|binom(ℓ^r,j) (0<j<ℓ^r) は標数ℓで (1+X)^{ℓ^r}=1+X^{ℓ^r} から従う。ζ^{ℓ^r}−1=0 を展開して w^{ℓ^r}=−ℓΣ_{j=1}^{ℓ^r−1}(binom(ℓ^r,j)/ℓ)w^j。従って |w|^{ℓ^r}≤ℓ⁻¹。N=ℓ^{3r} とすると |w|^N≤ℓ^(−ℓ^{2r})≤ℓ^(−2r)（ℓ≥2）。有限 binomial 展開の N 以上の尾は |w|^N 以下。全 x の μ_R(x) 倍を加えても超距離性で同じ上界。R≥r なら ζ^x は mod ℓ^r のみに依存し、μ の整合から Σ_{x mod ℓ^R} μ_R(x)ζ^x=Σ_{x mod ℓ^r} μ_r(x)ζ^x。N は r 固定で有限なので共通 ultrafilter の係数極限をこの不等式に移して Cg(2r) を得る。係数の compactness と互換性を使用し、形式冪級数の無限評価や測度の存在一意性を勝手に追加しない。第12回の AmiceDist.amice の未監査本体をこの計算で再構成した。
+
+判定：Hecke 根の排除、局所正値性・大域実端点非零性、Rankin の畳み込み・重み・収束・正則化への橋、Amice 係数と打切り精度を再計算。AP対数密度・cusp平均二乗・primitive pair unfolding・regularized Eisenstein の上流、Euler系と Hodge–Tate law の本体、外部原典との全対応は残る。PCVB-V4/D-12 を完全解消済みとはしない。PLAN のみを更新し、講義status・manifest・共通規約は不変。
+
