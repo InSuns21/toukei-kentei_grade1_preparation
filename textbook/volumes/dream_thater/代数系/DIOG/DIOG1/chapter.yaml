@@ -1,0 +1,20 @@
+id: DIOG1
+title: "絶対値の規格化と積公式"
+volume: foundations
+status: supplementary
+prerequisites: [ANF19, ATG5]
+official_scope: []
+learning_objectives:
+  - "有理数・二次体の局所絶対値と局所次数を計算できる"
+  - "既習の積公式を重み付き表記へ変換できる"
+  - "数体拡大で局所重みが保存される理由を説明できる"
+definitions:
+  - { id: DIOG1-DEF-01, name: "素点ごとの局所重み" }
+theorems:
+  - { id: DIOG1-THM-01, name: "数体拡大における局所重みの保存" }
+canonical_examples: ["有理数の分母","実二次体の分岐と惰性","複素素点","拡大時の重み"]
+problem_patterns: [DIOG1-A01, DIOG1-A02, DIOG1-A03, DIOG1-A04, DIOG1-B01, DIOG1-B02, DIOG1-B03, DIOG1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

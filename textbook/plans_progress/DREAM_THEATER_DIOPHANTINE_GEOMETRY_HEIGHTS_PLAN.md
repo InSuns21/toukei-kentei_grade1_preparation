@@ -1,15 +1,15 @@
 # DREAM THEATER Diophantine幾何・高さ理論 I–IV 計画
 
 構成確定日: 2026-12-15 JST
-状態: 設計確定・未着手
-系列予約ID: DIOG（着手時に実在章IDと再照合）
+状態: 実装進行中（DIOG1–2実装、DIOG3–28予定）
+系列ID: DIOG（[系列manifest](../dream-theater-series/DIOG.yaml)）
 講数: **全28講（DIOG1–DIOG28）**
 
 ## 中心問い・直接依存・停止線
 
 有理点の分母・素点ごとの近似・幾何学的な複雑さを高さで統合し、なぜ有理点や整数点の有限性が導かれるかを学ぶ。Hindry–SilvermanのPart A–E、Bombieri–Gublerの高さ・近似・abc/Vojta関連章を設計基準とする。既存NT、NDA1–8（特にNDA7のRoth）、ANF2/5/7/9–12/19、AG I–III、EC5–6/9、BSD2–6、CYC、CAを必要箇所だけ再利用。数体の基本積公式はATG5でも使用するため独立に定義を競合させない。ATG5の初等的算術と本系列の一般のWeil高さ機械を分担。Roth・楕円曲線Mordell–Weilの既存証明を繰り返さない。一般Abelian variety、Faltingsの全証明・分解定理等は必要な核心ルートと外部定理の適用を区別する。Witt環とjetの一般基盤はDIOG23–28で所有し、後続ABC/VJTで共有する。
 
-章別の最小直接前提は着手時に確定する。未実装系列を既習の定理と扱わない。全系列の関係は[依存マップ](COURSE_DEPENDENCY_MAP.md)を参照。
+章別の最小直接前提は着手時に確定する。未実装系列を既習の定理と扱わない。全系列の関係は[依存マップ](../plans/COURSE_DEPENDENCY_MAP.md)を参照。
 
 ## 確定講義構成
 

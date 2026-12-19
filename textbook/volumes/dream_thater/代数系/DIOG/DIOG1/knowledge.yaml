@@ -1,0 +1,16 @@
+chapter: DIOG1
+scope: dream-theater
+coverage: complete
+prerequisites: [ANF19, ATG5]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.place-weight
+    name: 素点ごとの局所重み
+    kind: definition
+    introduction: formal
+    requires: [number-theory.local-ef-identity, number-theory.minkowski-number-field-embedding]
+  - id: diophantine-geometry.weight-refinement
+    name: 数体拡大における局所重みの保存
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.place-weight, number-theory.local-ef-identity]

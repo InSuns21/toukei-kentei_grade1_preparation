@@ -1,0 +1,26 @@
+chapter: DIOG2
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG1, AG2-01]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.projective-height
+    name: 射影高さ
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.place-weight, algebraic-geometry.projective-space]
+  - id: diophantine-geometry.height-invariance
+    name: 射影高さの不変性と非負性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.projective-height, diophantine-geometry.weight-refinement, number-theory.global-product-formula]
+  - id: diophantine-geometry.rational-projective-height
+    name: 原始整数座標による射影高さの計算
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.height-invariance]
+  - id: diophantine-geometry.rational-height-finiteness
+    name: 有界高さの有理射影点の有限性
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.rational-projective-height]
