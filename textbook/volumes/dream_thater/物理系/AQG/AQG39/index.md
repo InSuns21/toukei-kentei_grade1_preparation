@@ -32,22 +32,22 @@ $N_P>0$ のとき $\psi_P=\Phi_P/\sqrt{N_P}$ です。$\bar H$ 側のブース�
 <!-- formal-statement-start -->
 > **命題（有限切断のブースト応答評価）**
 > Hilbert空間 $H,K$ を取り、$H$ 上の有界自己共役作用素を $S$、有界写像を $C:H\to K$、非零有限階数直交射影を $P$ とする。$PH$ の正規直交基底を $(e_i)$ とし、実数 $\eta,s_0$ に対し、
->
-> $$
-> W=C^\dagger C,\qquad \Phi_P=\sum_i Ce_i\otimes\bar e_i,\qquad
-> N_P=\|\Phi_P\|^2>0
-> $$
->
+
+$$
+W=C^\dagger C,\qquad \Phi_P=\sum_i Ce_i\otimes\bar e_i,\qquad
+N_P=\|\Phi_P\|^2>0
+$
+
 > と仮定する。$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とし、
->
-> $$
-> \psi_P=\Phi_P/\sqrt{N_P},\quad U_\eta=\exp(i\eta S/(2\pi)),
-> $$
->
-> $$
-> \psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P,\quad D_P=PWP/N_P
-> $$
->
+
+$$
+\psi_P=\Phi_P/\sqrt{N_P},\quad U_\eta=\exp(i\eta S/(2\pi)),
+$$
+
+$$
+\psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P,\quad D_P=PWP/N_P
+$
+
 > とおく。このとき、
 
 $$
