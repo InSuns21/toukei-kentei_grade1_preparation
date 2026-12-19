@@ -61,7 +61,7 @@ q_1^2\Omega=\tfrac14(a+a^\dagger)^2\Omega
 =\tfrac14(\Omega+(a^\dagger)^2\Omega).
 $$
 
-真空と二粒子励起は直交するため、$\langle B_1\rangle=1/4$ です。従って
+ここで $|2_1\rangle=(a^\dagger)^2\Omega/\sqrt2$ は規格化された二粒子励起です。真空と二粒子励起は直交するため、$\langle B_1\rangle=1/4$ です。従って
 
 $$
 \xi_1=(B_1-\tfrac14 I)\Omega
