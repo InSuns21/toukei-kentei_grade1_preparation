@@ -1,0 +1,26 @@
+id: SURG14
+title: "MilnorのS^7束の例・ホモトピー球面判定・微分同相障害"
+volume: foundations
+status: supplementary
+prerequisites: [SURG5, SURG6, SURG4, HTOP13, CBO12]
+official_scope: []
+learning_objectives:
+  - 四元数貼り合わせによる円板束と球面束を構成できる
+  - Euler数と球面束のホモロジーを計算しホモトピー球面を判定できる
+  - 円板束の相対交叉形式と特性数を計算できる
+  - Milnor不変量の境界独立性と非標準性を導出できる
+definitions:
+  - { id: SURG14-DEF-01, name: "Milnorの四元数貼り合わせ束" }
+  - { id: SURG14-DEF-02, name: "Milnor不変量" }
+theorems:
+  - { id: SURG14-PROP-01, name: "貼り合わせのEuler数" }
+  - { id: SURG14-THM-02, name: "球面束のホモロジー計算" }
+  - { id: SURG14-PROP-03, name: "Milnor円板束の交叉形式" }
+  - { id: SURG14-THM-04, name: "Milnor不変量の境界独立性" }
+  - { id: SURG14-THM-05, name: "Milnorの滑らかな障害" }
+canonical_examples: [自明四元数束, Euler数1の球面束, k=3のエキゾチック球面]
+problem_patterns: [SURG14-A01, SURG14-A02, SURG14-A03, SURG14-A04, SURG14-B01, SURG14-B02, SURG14-B03, SURG14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

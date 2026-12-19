@@ -1,0 +1,25 @@
+id: SURG13
+title: "PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化"
+volume: foundations
+status: supplementary
+prerequisites: [SURG11, SURG12]
+official_scope: []
+learning_objectives:
+  - TOP・PL・DIFFの同型条件と比較写像を説明できる
+  - 安定比較空間と平滑化コンコーダンスを区別できる
+  - Kirby–Siebenmann障害の存在と選択を計算できる
+  - PL版から位相Poincaré定理を導出できる
+definitions:
+  - { id: SURG13-DEF-01, name: "多様体のTOP・PL・DIFF構造" }
+theorems:
+  - { id: SURG13-PROP-01, name: "構造集合の比較" }
+  - { id: SURG13-THM-02, name: "安定構造の比較空間" }
+  - { id: SURG13-THM-03, name: "Kirby–SiebenmannのPL障害" }
+  - { id: SURG13-THM-04, name: "高次元PL Poincaré定理" }
+  - { id: SURG13-THM-05, name: "高次元位相Poincaré定理" }
+canonical_examples: [実直線の区分線形同相, 球面のPL障害]
+problem_patterns: [SURG13-A01, SURG13-A02, SURG13-A03, SURG13-A04, SURG13-B01, SURG13-B02, SURG13-B03, SURG13-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

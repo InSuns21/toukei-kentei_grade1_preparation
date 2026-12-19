@@ -16,7 +16,7 @@ chapters:
   - { id: SURG10, path: textbook/volumes/dream_thater/幾何系/SURG/SURG10, status: completed, title: "手術障害・零障害とホモトピー同値への手術" }
   - { id: SURG11, path: textbook/volumes/dream_thater/幾何系/SURG/SURG11, status: completed, title: "構造集合・normal invariant・手術完全列" }
   - { id: SURG12, path: textbook/volumes/dream_thater/幾何系/SURG/SURG12, status: completed, title: "n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート" }
-  - { id: SURG13, path: textbook/volumes/dream_thater/幾何系/SURG/SURG13, status: planned, title: "PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化" }
-  - { id: SURG14, path: textbook/volumes/dream_thater/幾何系/SURG/SURG14, status: planned, title: "MilnorのS^7束の例・ホモトピー球面判定・微分同相障害" }
+  - { id: SURG13, path: textbook/volumes/dream_thater/幾何系/SURG/SURG13, status: completed, title: "PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化" }
+  - { id: SURG14, path: textbook/volumes/dream_thater/幾何系/SURG/SURG14, status: completed, title: "MilnorのS^7束の例・ホモトピー球面判定・微分同相障害" }
   - { id: SURG15, path: textbook/volumes/dream_thater/幾何系/SURG/SURG15, status: planned, title: "Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28" }
   - { id: SURG16, path: textbook/volumes/dream_thater/幾何系/SURG/SURG16, status: planned, title: "次元別総合：高次元Poincaréの証明・滑らかな版の反例と4次元への境界" }

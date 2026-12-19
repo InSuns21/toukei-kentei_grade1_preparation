@@ -1,0 +1,36 @@
+chapter: SURG13
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG11, SURG12]
+forward_references: []
+concepts:
+  - id: surg.categories
+    name: "多様体のTOP・PL・DIFF構造"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: surg.compare
+    name: "構造集合の比較"
+    kind: proposition
+    introduction: formal
+    requires: [surg.structure-set, surg.categories]
+  - id: surg.fibers
+    name: "安定構造の比較空間"
+    kind: theorem
+    introduction: formal
+    requires: [surg.categories, htop.bundle-classification]
+  - id: surg.ks
+    name: "Kirby–SiebenmannのPL障害"
+    kind: theorem
+    introduction: formal
+    requires: [surg.fibers]
+  - id: surg.pl-poincare
+    name: "高次元PL Poincaré定理"
+    kind: theorem
+    introduction: formal
+    requires: [surg.categories]
+  - id: surg.top-poincare
+    name: "高次元位相Poincaré定理"
+    kind: theorem
+    introduction: formal
+    requires: [surg.ks, surg.pl-poincare]
