@@ -1,0 +1,16 @@
+chapter: RHP52
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP31, RHP34, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50, RHP51]
+forward_references: []
+concepts:
+  - id: rh-proof-study.fixed-modulus-tail-bound
+    name: "固定法の補助尺度誤差"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.exceptional-prime-reciprocal-selection
+    name: "例外素数の逆数和による選択"
+    kind: proposition
+    introduction: formal
+    requires: []
