@@ -1571,3 +1571,58 @@ j↦jM mod q は置換。jM=r+qt と書くと A_j=[[1,t],[0,1]][[1,r],[0,q]]、�
 BSet の生成元から線形に B 全体へ拡張する。q の例外集合は n,u,b より先に固定、F と γ の選択は後。これが Euler 三項を Betti 上で成立させる SEs の内部接続である。
 
 **判定。** Gauss 付値の有限特殊化証明、係数次数評価、低次数余りの単元性、4倍降下のうち prime-to-ℓ の orbit product 部、EsOf の各行列・指数・評価から極限への移行を再計算した。中心拡大の4倍消去、解析的根・sat、Kummer 代表供給、SL₂ 還元全射・Frobenius/Hecke 可換性の完全な原典照合は引き続き未完。射影後の det/trace と局所特殊化・Pin7 は次の接続。PLAN のみ更新、56講・manifest・規約は不変。同一担当者による計算と別観点照合であり、第三者査読とはしない。
+
+### 横断監査第28回（2026-12-20）：射影 Euler 因子・有限指標特殊化・tame 押し出し
+
+固定版40e56bab。w=2e−1、e≥1、係数環 O=cf.O、ρ=ρ_K=θ⁻¹W、θ=ε_ℓ^(−e)ψ(cyc mod ℓ)。p は tame 素数、ℓ は係数素数。Cg/Cv は成分別ノルムによる精度、CgF は Betti 側の評価合同であり同じ述語ではない。
+
+#### 1. diamond character と射影の非零・零分岐
+
+[DiamChar.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/DiamChar.lean)。Γ₀(N)∩Γ₀(ℓ) の行列 γ の下右成分 mod N は積に関して乗法的。同じ下右成分の二行列 σ,τ に対し τσ⁻¹ は下左0 mod N,ℓ、下右1 mod N、det=1 より上左1 mod N。従って Gam(N,ℓ) に属し、B の元上の作用は同じ。右作用の順序も dc_mul で確認できる。Dirichlet の算術級数定理により各 u∈(Z/N)× に素数 Q(u)>ℓN を選び、射影の diamond 固有値 δ'(Q(u)) を δ(u) とする。pr(b₀)≠0 の b₀∈B を一つ取れば、γ(u)γ(v) と γ(uv) の作用一致、B の安定性から δ(uv)pr(b₀)=δ(u)δ(v)pr(b₀)。非零ベクトルで消去して乗法性、恒等作用から δ(1)=1、δ(u)δ(u⁻¹)=1。従って δ は単元値 character である。pr(B)=0 の場合に固有値の消去を行わない。
+
+[SInteg.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/SInteg.lean)。ψ は Galois character と円分還元の全射から ψ(1)=1、ψ(uv)=ψ(u)ψ(v)。従って ψ(u)^(ℓ−1)=1。原始 (ℓ−1) 乗根を ℤ_ℓ に持ち上げる補題で各 ψ(u)∈O。ε_ℓ は ℤ_ℓ の単元値、θ と θ⁻¹ は O に入り両者のノルム≤1、よって |θ|=1。W の行列成分が O なら ρ の成分も O。θ の乗法性で ρ(st)=ρ(s)ρ(t)。有限自由性または整最小多項式の係数評価により O の元のノルム≤1。IsZetaSystemFixedExponent の精度0の整数 lift と余境界の和に Cv(0) を適用すると |Y_i|≤1 を得る。これは任意精度での整数性を仮定してノルム評価を済ませる議論ではない。
+
+[FrobeniusConjugateInertia.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/FrobeniusConjugateInertia.lean)、[DetChar.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/DetChar.lean)。pr(B) の線形包 U は Galois 同変性と B の安定性で ρ 不変、ρ と W の差は非零 scalar twist なので W 不変。pr(B)≠0 なら hNf.irr（指定部分群上既約）から U=Qbar_ℓ²。第27回の Betti 関係に pr を適用し、a=ι⁻¹(g_N.a(p))、χ=ε_ℓ^(2e)δ∘cls_N として R=ρ(σ) に対し
+    (R−aI+χ(σ)R⁻¹)v=0 (v∈pr(B))
+を得る。U 全体で零なので R²−aR+χ(σ)I=0。ここでは w+1=2e を使用する。2×2 Cayley–Hamilton との差は (trR−a)R+(χ−detR)I=0。R が非 scalar なら I,R は線形独立なので detR=χ、trR=a。
+
+非 scalar の条件は r₀₁≠0 または r₁₀≠0 または r₀₀≠r₁₁ で開。detρ=χ は閉条件。有限例外外の Frobenius が稠密である入力を用いて非 scalar 全元で等式を得る。既約性により非 scalar 元 s₀ が存在（全元 scalar なら一次元部分空間が不変）。ρ(s)=tI の場合は t≠0、ρ(ss₀) は非 scalar。detρ(ss₀)=χ(ss₀) と s₀ の等式を乗法的に消去して detρ(s)=χ(s)。よって scalar Frobenius でも Cayley–Hamilton との差を可逆な R で消去し trace=a。非 scalar に限って trace を識別したまま終えない。
+
+pr(B)=0 の分岐では固定 Frobenius σ₀ を選び a=trρ(σ₀)、δ=p^(−2e)detρ(σ₀) とする。射影固有値式は両辺0、他の Frobenius に対して W の trace/det の共役・不分岐性と同一の円分値から同じ a,δ。両分岐で a,δ∈O は ρ の成分の整数性、trace/det の有限演算および p が ℓ-adic 単元であることによる。S'=S∪{normV∈S₀}∪{normV|ℓNcd} を選ぶので例外集合は n,ψ_w より先に固定される。
+
+#### 2. 一様指数による tame 三項の射影
+
+[SN2rho.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/SN2rho.lean)。第17回の pur と cL を用い m=cP+cL を固定する。通常/上層 Rel の lift β,β' と補正 b₁,b₂、CohB の補正 B₀ を取り、L(y)∈B を ℓ^cL B₀(y) の精度 n の lift とする。i=inv1(p mod ℓ^r)、κ=cyc_r(s)⁻¹、作用を G_s と略記。差
+    E=ℓ^cL[pΣ_t β'(t,y)−ℓ^c₁(pβ(y)−T_pβ(yi)+p^w D_pβ(yi²))]−ℓ^(c₀+c₁)(G_sL(yκ)−L(y))
+は B の安定性で B に属し、各 lift の CgF と CohB により CgF(E,0)。pur から ℓ^cP E=ℓ^n E'、E'∈B。pr(E') の整数性により各成分 |pr(ℓ^cP E)|≤ℓ^(−n)。pr に評価合同を直接適用するのではなく、この格子内の等式を経由する。
+
+a,δ の固有値と pr の同変性を代入する。補正
+    b(y)=ℓ^m pΣ_t b₂(t,y)−ℓ^(m+c₁)[p b₁(y)−a b₁(yi)+p^wδ b₁(yi²)]+ℓ^(cP+c₀+c₁)pr L(y)
+は O²。t↦t cycM(p,s)⁻¹ は置換、yiκ=yκi。従って各補正は同じ ρ(s)b(yκ)−b(y) にまとまる。Rel の誤差は整数係数との積および超距離三角不等式で精度 n を保つ。結論は
+    ℓ^m pΣ_t Y'(s,t,y) ≡ ℓ^(m+c₁)[pY(s,y)−aY(s,yi)+p^wδY(s,yi²)]+ρ(s)b(yκ)−b(y)
+の Cv(n)。m は p,c₀,c₁,r,n より先に固定されている。
+
+#### 3. 有限指標の重みと特殊化後の Euler 因子
+
+[InvCg.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/InvCg.lean)。r>0、y の整数代表を [y]、η(y)=[y]^(−e)ψ(y mod ℓ) と置く。[y] は ℤ_ℓ の単元。t が τ∈ℤ_ℓ× の mod ℓ^r 像なら [yt]≡[y]τ mod ℓ^r。a₁=[yt]、a₂=[y]τ として a₁^(−e)−a₂^(−e)=(a₂^e−a₁^e)/(a₁^e a₂^e)、分母は単元、分子は a₂−a₁ の倍数。よって η(yt)≡η(y)τ^(−e)ψ(t mod ℓ) の精度 r。η 自体は整数係数でノルム≤1。
+
+任意の F(y) の成分ノルム≤1 なら Σ_y η(y)F(yt⁻¹)=Σ_y η(yt)F(y)。差の各項に上の評価を適用して精度 r。p≡1 mod ℓ より t=p,p² では係数 p^(−e),p^(−2e)。t=cyc_r(s) では θ(s)。前節 n=r の三項式にこの線形汎関数を適用し、V(s,y)=ℓ^mΣ_t Y'(s,t,y)、k=ℓ^(m+c₁)、Spec(Y)=Σ_yη(y)Y(s,y) と置く。p は単元なので p で割ると
+    Spec(V) ≡ k(1−a p^(−e−1)+δ p^(w−2e−1))Spec(Y)+W(s)b'−b',
+    b'=p⁻¹Σ_yη(y)b(y)∈O².
+ここで ρ(s)θ(s)=W(s)、w−2e−1=−2。従って P=eul=1−a p^(−e−1)+δ p^(−2)。r=0 では (Z/1)× の代表が0、e≥1 で Lean の逆元規約により η=0、Spec=0、b'=0 とする別分岐。mod 1 の代表を単元整数と仮定しない。
+
+[InvMemO.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/InvMemO.lean)。n≥1、p−1=ℓ^n j、p≡1 mod ℓ なので θ(σ)=p^(−e)（Frobenius ε_ℓ=p、ψ(1)=1）。tr W=p^(−e)a、det W=δ（detρ=p^(2e)δ）。2×2 では det(W−I)=1−tr W+det W。従って
+    P−det(W−I)=(p−1)[a p^(−e−1)−δ p^(−2)(1+p)].
+角括弧内は O、j∈ℕ なので |P−det(W−I)|≤ℓ^(−n)。P∈O。一般の p で P と det(W−I) が完全に等しいという主張ではなく、p≡1 mod ℓ^n による合同。sEulCg の unit u=1 を明示的に確認した。
+
+#### 4. tame 指標への押し出しと全成分に共通な指数
+
+[PushPsi.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/PushPsi.lean)。A=(Z/p)×、c:G→A は原始 p 乗根への作用、ψ_w:G→C（C=Multiplicative(Z/ℓ^n)）。KillsMu p により ker c⊂ker ψ_w。c.range の各剰余類代表 a₀ を選び、a に対し c(σ_a)=a⁻¹a₀ として f(a)=ψ_w(σ_a)。a'=a c(s)⁻¹ は同じ剰余類、c(σ_a')=c(σ_a s) なので f(a')=f(a)ψ_w(s)。f が群準同型または全射である必要はなく、この等変性で足りる。Y_w(s,a,y)=Σ_{t:f(t)=a}Y_t(s,t,y) と置く。c(s)⁻¹ による t の置換と f の等変性で cocycle の添字が ψ_w(s) と κ に移り、円分塔の push とは二重和の交換で可換。有限和で連続性と O 値を保つ。各 t はただ一つの fiber に属すので Σ_a Y_w(s,a,y)=Σ_t Y_t(s,t,y)。
+
+[KatoTameRelationProjected.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoTameRelationProjected.lean)。cw(x)≠0 の成分だけを有限集合 I とし、各 m_x と共通 c₁ から M=max_I m_x、k=M+c₁ を選ぶ。Y_t=Σ_x cw(x)ℓ^M Y'_x、補正 B_r=Σ_x cw(x)ℓ^(M−m_x)b'_{x,r}。各重みのノルム≤1、ℓ^(M−m_x)ℓ^(m_x+c₁)=ℓ^k。よって特殊化の誤差精度 r を失わず、tame push の全 fiber 和は Pℓ^k Spec(Y)+W(s)B_r−B_r に Cv(r)。Y_t の cocycle・push・連続性・整数性も有限線形和で保存し、上の pushPsi を適用する。S' 外の不分岐性は S⊂S' と Nf.unr から別途供給。これで第16回の k の選択から h4 の局所 Euler 入力までを具体化した。
+
+#### 5. 原典の指数比較（限定的照合）
+
+[Kato, Astérisque 295 (2004), Proposition 8.10, 8.12, §13.3, pp.186, 225](https://www.numdam.org/item/AST_2004__295__117_0/) の公開PDF本文テキストで三項の係数と norm map の仮定を照合。原典の重み k_K=2e+1、特殊化指数 r_K=e+1 を形式的に代入すると k_K−1−2r_K=−2、一次項の指数 −r_K=−e−1。原典の §13.3 では Frobenius 多項式に ℓ⁻¹σ_ℓ⁻¹ を代入してこの係数が出る。ここで原典 ℓ は tame prime（本記録 p）であり、原典 p は係数素数（本記録 ℓ）。原典の双対・複素共役の固有値規約、Galois 作用、コホモロジー群、平滑化および同じ許容データへの同定は別の確認を要する。PDFのページ画像取得はエラーとなり目視未実施、本文テキストによる係数比較に限定する。
+
+**判定。** 射影の零/非零分岐、det/trace の稠密性と scalar 分岐、格子内の精度移送、逆元の合同、Euler 因子の指数と det(W−I) 合同、tame 指標 fiber、全成分の固定指数を再計算した。Chebotarev 稠密性、円分全射、原典での同一対象・全仮定の同定、上流の解析/関数体/局所体の残責務、h4・h5 と Pin7 の統合監査は未完。PLAN のみ更新、章・manifest・規約は不変。同一担当者の再計算と別観点照合。外部 Lean 全再ビルド・第三者独立査読は承認済みの完了条件外。
