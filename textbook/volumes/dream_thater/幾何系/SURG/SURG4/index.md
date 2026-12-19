@@ -4,9 +4,9 @@
 
 $M^{2k}$ を閉連結向き付き滑らかな多様体、$k\ge2$ とします。[低次ホモトピー群の安定範囲](../SURG2/index.md#thm-surg2-stable-range) では $p<q-1$ が重要でした。ところが $p=q=k$ ではこの不等式は成立しません。中間次元の球面を消すと、相手の球面との交叉も変わります。
 
-まず $H_k(M;\mathbb Z)$ から有限位数の元（ねじれ元）を除いた自由アーベル群を $L$ と書きます。滑らかな閉多様体ではホモロジーは有限生成です（[ATOP42 の有限生成性の説明](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)）。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の同型を $D_M:H^k(M;\mathbb Z)\to H_k(M;\mathbb Z)$ と書きます。$a=D_M^{-1}x$ はホモロジー類 $x$ と双対なコホモロジー類です。
+まず $H_k(M;\mathbb Z)$ を有限位数の元全体がなす部分群 $\operatorname{Tor}H_k(M;\mathbb Z)$（ねじれ部分群）で割った自由アーベル群を $L$ と書きます。滑らかな閉多様体ではホモロジーは有限生成です（[ATOP42 の有限生成性の説明](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity)）。[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の同型を $D_M:H^k(M;\mathbb Z)\to H_k(M;\mathbb Z)$ と書きます。$a=D_M^{-1}x$ はホモロジー類 $x$ と双対なコホモロジー類です。
 
-既習の [ホモロジー類の交叉対](../../ATOP/ATOP42/index.md#def-atop42-intersection-pairing) を二つの中間次元類に適用します。整数値なので、例えば $mx=0$ なら $mJ_M(x,y)=0$ から $J_M(x,y)=0$ となり、ねじれ元を加えても値は変わりません。
+基本類を $[M]$、コホモロジー類のホモロジー類への評価を $\langle-,-\rangle$、コホモロジー類の積を $\smile$ と書きます。既習の [ホモロジー類の交叉対](../../ATOP/ATOP42/index.md#def-atop42-intersection-pairing) を二つの中間次元類に適用します。整数値なので、例えば $mx=0$ なら $mJ_M(x,y)=0$ から $J_M(x,y)=0$ となり、ねじれ元を加えても値は変わりません。二つの入力のそれぞれについて加法と整数倍を保つ整数値の写像を整数値双線形形式と呼びます。ここではこの交叉対を自由部分に降ろしたものがその形式です。
 
 <a id="def-surg4-middle-pairing"></a>
 
@@ -24,6 +24,8 @@ $$
 ## 2. 交叉の符号と整数双対
 
 二つの向き付き $k$ 次元部分多様体が横断的に交われば、各交点では接空間の基底を二組並べた向きが周囲と一致するかを調べます。順番を入れ替えるには $k$ 本の基底ベクトルをもう一組の $k$ 本の向こう側まで動かすので、$k^2$ 回の交換が必要です。
+
+形式の二つの入力を交換して値が等しいとき対称、全ての自己交叉が零のとき交代的といいます。自由アーベル群 $L$ の整数双対 $\operatorname{Hom}(L,\mathbb Z)$ は $L$ から整数への群準同型の全体です。各 $x$ に汎関数 $y\mapsto\lambda(x,y)$ を対応させる写像が同型であることを単模性といいます。4次元の場合は既習の [整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) で扱いました。
 
 <a id="thm-surg4-parity-duality"></a>
 
@@ -51,7 +53,7 @@ $$
 \xrightarrow{\ e\ }\operatorname{Hom}(H_k(M),\mathbb Z)\to0.
 $$
 
-$H_{k-1}(M)$ は有限生成で、自由部分の Ext は零、有限巡回成分 $\mathbb Z/m$ の Ext は $\mathbb Z/m$ です。後者は $\mathbb Z\xrightarrow{m}\mathbb Z$ を双対にした写像の余核です。従って左端は有限群、右端は自由群なので、$e$ の核はちょうどねじれ部分です。
+$H_{k-1}(M)$ は有限生成で、自由部分の $\operatorname{Ext}(-,\mathbb Z)=\operatorname{Ext}^1_{\mathbb Z}(-,\mathbb Z)$ は零、有限巡回成分 $\mathbb Z/m$ の Ext は $\mathbb Z/m$ です。後者は自由分解 $0\to\mathbb Z\xrightarrow{m}\mathbb Z\to\mathbb Z/m\to0$ を整数双対にした写像の余核です。整数双対を取っても中央の写像は $m$ 倍なので、余核は $\mathbb Z/m\mathbb Z$ となります。従って左端は有限群、右端は自由群なので、$e$ の核はちょうどねじれ部分です。
 
 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) はねじれ部分も同型に移すため、$D_M^{-1}$ と $e$ を合成して商へ降ろすと、$L\to\operatorname{Hom}(L,\mathbb Z)$ の同型が得られます。[cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) によれば、この同型は $x$ を $y\mapsto\lambda(y,x)$ に送ります。先の交換符号から $(-1)^k$ 倍すれば $x\mapsto\lambda(x,y)$ となり、これも同型です。
 <!-- proof-end -->
@@ -66,22 +68,45 @@ $$
 \lambda(b,a)=(-1)^k.
 $$
 
-従って行列は
+ここで交叉行列とは、順序付き基底 $(a,b)$ の第 $i$ 元と第 $j$ 元の交叉数を第 $(i,j)$ 成分とする行列 $G$ です。従って
 
 $$
-\begin{pmatrix}0&1\\(-1)^k&0\end{pmatrix}
+G=\begin{pmatrix}0&1\\(-1)^k&0\end{pmatrix}.
 $$
 
-で、行列式は $-(-1)^k$ です。ここで $M$ は閉連結向き付き滑らかな偶数次元多様体であり、上の群はねじれを持ちません。整数係数の二つの類をこの基底で展開すれば、交叉数は行列による整数値の双線形評価になります。従って中間交叉格子の定義の条件を満たしています。
+任意の $x=ra+sb$ と $y=ua+vb$ に双線形性を適用すれば
+
+$$
+\begin{aligned}
+\lambda(x,y)
+&=ru\lambda(a,a)+rv\lambda(a,b)\\
+&\quad+su\lambda(b,a)+sv\lambda(b,b)\\
+&=rv+(-1)^ksu\\
+&=\begin{pmatrix}r&s\end{pmatrix}G
+\begin{pmatrix}u\\v\end{pmatrix}.
+\end{aligned}
+$$
+
+つまり整数双対写像を双対基底で表す列は $G^{\mathsf T}(r,s)^{\mathsf T}$ です。行列式は $-(-1)^k=\pm1$ で、整数逆行列を持つのでこの写像は整数上でも同型になります。ここで $M$ は閉連結向き付き滑らかな偶数次元多様体であり、上の群はねじれを持ちません。整数係数の二つの類をこの基底で展開すれば、交叉数は上の基底展開のとおり整数値の双線形評価になります。従って中間交叉格子の定義の条件を満たしています。
 <!-- definition-example-end -->
 
 このように両方の自己交叉が零で相互交叉が単位となる組を双曲対と呼びます。
 
 ## 3. 標構付き球面を消すための直交補空間
 
-$e:S^k\hookrightarrow M$ が標構付きで、$x=e_*[S^k]$ とします。管状近傍内で $S^k\times\{0\}$ を $S^k\times\{v\}$ へ平行移動すると、両者は交わらず、$(u,t)\mapsto\phi(u,tv)$ が両者を結ぶホモトピーです。[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) により $\lambda(x,x)=0$ です。つまり標構付きの芯は自己交叉が零です。逆向きはこの議論からは従いません。
+[埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) に従い、$e:S^k\hookrightarrow M$ が標構付きで、手術データを $\phi:S^k\times D^k\hookrightarrow M$ とします。$e_*$ はホモロジーの誘導写像、$x=e_*[S^k]$ は芯の類です。管状近傍内で $S^k\times\{0\}$ を $S^k\times\{v\}$ へ平行移動すると、両者は交わらず、$(u,t)\mapsto\phi(u,tv)$ が両者を結ぶホモトピーです。[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) により $\lambda(x,x)=0$ です。つまり標構付きの芯は自己交叉が零です。逆向きはこの議論からは従いません。
 
-以後この節では有理係数を使い、$V=H_k(M;\mathbb Q)$、同じ記号 $\lambda$ で有理数へ拡張した交叉形式を表します。$x^\perp=\{y\in V:\lambda(x,y)=0\}$ と書きます。これは芯と代数的に交わらない類の空間です。
+以下では有理係数を使います。整数係数からの変更は、整数の非零元で分母を払う操作です。特異鎖の境界は整数線形なので、有理サイクルは共通分母を掛けると整数サイクルになります。有理境界の関係も同様に分母を払えます。従ってホモロジーは整数ホモロジーを有理化したものです。
+
+$$
+H_j(X,A;\mathbb Q)\cong H_j(X,A;\mathbb Z)\otimes_{\mathbb Z}\mathbb Q.
+$$
+
+これによりねじれは消えます。コンパクトな滑らかな多様体とその境界対ではホモロジー群は有限生成です。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) でも、有理係数なら Ext が零になります（有限巡回成分では非零整数倍が $\mathbb Q$ 上で可逆であり、自由成分でも零）。整数係数の Ext は有限群で有理化により消えます。従ってコホモロジーも整数係数の有理化で得られます。これは境界対の相対鎖についても成り立ちます。
+
+cup積、cap積、基本類による評価は鎖・コチェインの式を有理数へ拡張して得られるので、既習の整数係数の双対性と評価公式はここで使う有理係数でも成立します。例えば整数係数のcap積による同型を有理化すれば、[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) および [Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) の有理係数での同型になります。
+
+$V=H_k(M;\mathbb Q)$ とし、同じ記号 $\lambda$ で有理数へ拡張した交叉形式を表します。$x^\perp=\{y\in V:\lambda(x,y)=0\}$ と書きます。これは芯と代数的に交わらない類の空間です。
 
 <a id="thm-surg4-middle-surgery"></a>
 
@@ -98,7 +123,7 @@ $e:S^k\hookrightarrow M$ が標構付きで、$x=e_*[S^k]$ とします。管状
 
 **1. 共通部分のホモロジー。** $T=\phi(S^k\times D^k)$、$C=M\setminus\operatorname{int}T$ とします。係数は全て $\mathbb Q$ とし、$H_j$ と略記します。
 
-カラー近傍を使った [切除定理](../../ATOP/ATOP19/index.md#thm-atop19-excision) と [ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) の相対版で
+カラー近傍を使った [切除定理](../../ATOP/ATOP19/index.md#thm-atop19-excision) と、[相対双対類の構成](../../ATOP/ATOP42/index.md#thm-atop42-relative-dual) で確認した相対積の鎖同値（Eilenberg–Zilber の鎖写像を相対鎖の商に降ろす操作）、[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) で
 
 $$
 H_j(M,C)\cong H_j(S^k\times D^k,S^k\times S^{k-1})
@@ -109,7 +134,7 @@ $$
 
 この最後の群は、固定点の法円板の相対基本類で生成されます。[部分多様体の相対双対類](../../ATOP/ATOP42/index.md#def-atop42-relative-dual) をこの法円板に評価すると1です。[相対双対類の存在とcapによる復元](../../ATOP/ATOP42/index.md#thm-atop42-relative-dual) によりその絶対像は $D_M^{-1}x$ です。従って $H_k(M)\to H_k(M,C)$ の係数は $y$ をこの絶対像で評価した $\langle D_M^{-1}x,y\rangle=\lambda(y,x)$ です（法円板の向きを逆に取れば全体の符号が逆になります）。
 
-この核は交換符号により $x^\perp$ と一致します。対の長完全列
+この核は [中間交叉格子の符号と単模性](#thm-surg4-parity-duality) の交換符号により $x^\perp$ と一致します。[相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact)
 
 $$
 0\to H_k(C)\xrightarrow{i_M} H_k(M)\to H_k(M,C)
@@ -132,9 +157,9 @@ $$
 
 左端の生成元は $D^{k+1}\times\{v\}$ です。その境界は貼付面の $S^k\times\{v\}$ です。$M$ の中では元の芯と同じ類 $x$ なので、先の単射 $i_M$ により $\operatorname{im}\partial$ はちょうど $\mathbb Qx$ に対応します。$x\ne0$ によりこの像は1次元です。これで群の同型 $H_k(N)\cong x^\perp/\mathbb Qx$ が得られました。
 
-**3. 交叉形式の一致。** 手術跡 $W$ の境界は $(-M)\sqcup N$ です。包含で誘導される写像 $H_k(\partial W)\to H_k(W)$ の核に注目します。この核は対の長完全列により $H_{k+1}(W,\partial W)$ からの境界写像の像です。
+**3. 交叉形式の一致。** [手術跡の境界と逆手術](../SURG1/index.md#thm-surg1-trace-boundary) により手術跡 $W$ は次元 $2k+1$、境界は $(-M)\sqcup N$ です。包含で誘導される写像 $H_k(\partial W)\to H_k(W)$ の核に注目します。この核は [相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) により $H_{k+1}(W,\partial W)$ からの境界写像の像です。
 
-[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) を次数 $k$ に適用すれば、各相対類は $\alpha\frown[W,\partial W]$ と書けます。[cap積の境界公式](../../ATOP/ATOP35/index.md#thm-atop35-boundary) により、その境界は符号を除いて $i^*\alpha\frown[\partial W]$ です。ここで $i:\partial W\to W$ は包含です。
+[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) を次数 $k$ に適用すれば、各相対類は $\alpha\frown[W,\partial W]$ と書けます。ここで $\alpha\in H^k(W;\mathbb Q)$、$\frown$ はcap積で、次数は $(2k+1)-k=k+1$ です。[cap積の境界公式](../../ATOP/ATOP35/index.md#thm-atop35-boundary) により、その境界は符号を除いて $i^*\alpha\frown[\partial W]$ です。ここで $i:\partial W\to W$ は包含です。
 
 従って核の二つの類の双対コホモロジー類は符号を除いて $i^*\alpha,i^*\beta$ と書けます。その交叉数は
 
@@ -160,7 +185,7 @@ $$
 
 ## 4. 次数1写像の核と双対性
 
-同じ次元の閉向き付き連結多様体の間の写像 $f:M\to P$ が次数1であるとは、基本類を $f_*[M]=[P]$ と送ることです。ここでは有理係数で、写像によって消える中間類の核 $K=\ker(f_*:H_k(M;\mathbb Q)\to H_k(P;\mathbb Q))$ を考えます。法データの保存条件は後の講義で扱います。
+同じ次元の閉向き付き連結多様体の間の連続写像 $f:M\to P$ が次数1であるとは、整数係数の基本類を $f_*[M]=[P]$ と送ることです。$f_*$ はホモロジーの誘導写像、$f^*$ はコホモロジーの引戻しです。前節で説明した有理係数への拡張で $D_P^{-1}$、$D_M$ も有理係数の双対同型として使います。ここでは有理係数で、写像によって消える中間類の核 $K=\ker(f_*:H_k(M;\mathbb Q)\to H_k(P;\mathbb Q))$ を考えます。法データの保存条件は後の講義で扱います。
 
 <a id="thm-surg4-degree-one-kernel"></a>
 
@@ -206,7 +231,7 @@ $$
 
 ## 5. 双曲対の消去
 
-この核の中から幾何的に消せる組を探すため、代数的な消去の模型を考えます。$K$ を交叉形式が定義された自由アーベル群または有理ベクトル空間とし、$x,y$ を自己交叉零、$\lambda(x,y)=1$ の双曲対とします。
+この核の中から幾何的に消せる組を探すため、代数的な消去の模型を考えます。$K$ を交叉形式が定義された自由アーベル群または有理ベクトル空間とし、$x,y$ を自己交叉零、$\lambda(x,y)=1$ の双曲対とします。$\varepsilon\in\{1,-1\}$ に対し $\lambda(v,u)=\varepsilon\lambda(u,v)$ を満たす形式を $\varepsilon$ 対称と呼びます。ここでは第2節の交換符号を抽象化した条件です。部分群 $U$ の直交補を $U^\perp=\{v\in K:\lambda(u,v)=0\text{ for all }u\in U\}$ と書きます。交換符号により入力を逆にしても零条件は同じです。
 
 <a id="prop-surg4-hyperbolic-splitting"></a>
 
@@ -245,7 +270,7 @@ $$
 $x^\perp$ に属する $v$ では $\lambda(v,x)=0$ なので $y$ 成分が零です。よって $x^\perp=\mathbb Zx\oplus(\mathbb Zx\oplus\mathbb Zy)^\perp$。$\mathbb Zx$ で割れば直交補空間となり、互いに直交しているので形式も保存されます。有理数の場合も全ての式がそのまま成り立ちます。
 <!-- proof-end -->
 
-例として $S^k\times S^k$ の第一因子に手術を行います。標構は [積の球面の法束](../SURG3/index.md#thm-surg3-framed-criterion) の計算で得られます。第一因子の類 $a$ は非零で、交叉対の行列より $a^\perp=\mathbb Qa$ なので [中間次元手術の直交商](#thm-surg4-middle-surgery) により出口の中間ホモロジーは零です。
+例として $S^k\times S^k$ の第一因子に手術を行います。第二因子の固定点の接空間が法空間なので法束は積束です。[埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) により、第二因子の標準的な座標円板を用いた手術データを取れます。第一因子の類 $a$ は非零で、交叉対の行列より $a^\perp=\mathbb Qa$ なので [中間次元手術の直交商](#thm-surg4-middle-surgery) により出口の中間ホモロジーは零です。
 
 実際、第二因子 $S^k$ の円板を除いた部分は $D^k$ なので出口は
 
@@ -287,7 +312,24 @@ $S^3\times S^3$ の二つの因子の類を $a,b$ とし、$v=2a+3b,w=-a+4b$ の
 <!-- solution-start -->
 **詳細解答**
 
-行列は $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ です。自己交叉項は零、$\lambda(a,b)=1,\lambda(b,a)=-1$ より $\lambda(v,w)=2\cdot4+3\cdot(-1)\cdot(-1)=11$。逆順は $-11$ です。
+[中間交叉格子の符号と単模性](#thm-surg4-parity-duality) と第2節の積の例から、基底 $(a,b)$ の交叉行列は
+
+$$
+\begin{pmatrix}0&1\\-1&0\end{pmatrix}
+$$
+
+です。自己交叉項は零なので
+
+$$
+\begin{aligned}
+\lambda(v,w)
+&=2(-1)\lambda(a,a)+2\cdot4\lambda(a,b)\\
+&\quad+3(-1)\lambda(b,a)+3\cdot4\lambda(b,b)\\
+&=0+8+3+0=11.
+\end{aligned}
+$$
+
+逆順は $-11$ です。
 <!-- solution-end -->
 
 
@@ -317,7 +359,7 @@ $M^8$ の4球面の手術で入口と出口のハンドル指数を答え、な�
 <!-- solution-start -->
 **詳細解答**
 
-$p=q=4$。 [手術跡の境界と逆手術](../SURG1/index.md#thm-surg1-trace-boundary) から入口指数5、出口指数4です。低次の商定理には $p<q-1$ が必要ですが $4<3$ は偽です。したがって中間次元の交叉を含む別の計算が必要です。
+$p=q=4$。 [手術跡の境界と逆手術](../SURG1/index.md#thm-surg1-trace-boundary) から入口指数5、出口指数4です。[単連結低次手術の核](../SURG2/index.md#thm-surg2-kernel) には $p<q-1$ が必要ですが $4<3$ は偽です。したがって中間次元の交叉を含む別の計算が必要です。
 <!-- solution-end -->
 
 
@@ -332,7 +374,29 @@ $k=3$ の中間次元手術で、$H_4(M,C),H_3(M,C),H_4(N,C),H_3(N,C)$ を有理
 <!-- solution-start -->
 **詳細解答**
 
-入口側は円板対 $(D^3,S^2)$ を使い、次数が3移動します。従って $H_4(M,C)=H_1(S^3)=0,H_3(M,C)=H_0(S^3)=\mathbb Q$。出口側は $(D^4,S^3)$ と $S^2$ の積で次数4移動するので $H_4(N,C)=H_0(S^2)=\mathbb Q,H_3(N,C)=H_{-1}(S^2)=0$。これらを完全列に入れると $H_3(C)$ は入口の群に単射、出口の群に全射です。
+[中間次元手術の直交商](#thm-surg4-middle-surgery) の相対積の計算を $k=3$ に適用します。入口側は円板対 $(D^3,S^2)$ を使い、次数が3移動します。
+
+$$
+H_4(M,C)=H_1(S^3)=0,\qquad H_3(M,C)=H_0(S^3)=\mathbb Q.
+$$
+
+出口側は $(D^4,S^3)$ と $S^2$ の積で次数4移動します（負次数のホモロジー群は零とします）。
+
+$$
+H_4(N,C)=H_0(S^2)=\mathbb Q,\qquad H_3(N,C)=H_{-1}(S^2)=0.
+$$
+
+[相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) に入れると
+
+$$
+0\to H_3(C)\to H_3(M)\to\mathbb Q,
+$$
+
+$$
+\mathbb Q\to H_3(C)\to H_3(N)\to0
+$$
+
+なので、$H_3(C)$ は入口の群に単射、出口の群に全射です。
 <!-- solution-end -->
 
 
@@ -362,7 +426,17 @@ $k=3$ の中間次元手術で、$H_4(M,C),H_3(M,C),H_4(N,C),H_3(N,C)$ を有理
 <!-- solution-start -->
 **詳細解答**
 
-長完全列により両類は $H_{k+1}(W,\partial W;\mathbb Q)$ の境界です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) で相対類は $\alpha\frown[W,\partial W],\beta\frown[W,\partial W]$。[cap積の境界公式](../../ATOP/ATOP35/index.md#thm-atop35-boundary) により境界の双対類は符号を除いて $i^*\alpha,i^*\beta$ です。交叉数は符号を除き $\langle i^*(\alpha\smile\beta),[\partial W]\rangle=\langle\alpha\smile\beta,i_*[\partial W]\rangle=0$。最後は境界基本類が相対基本類の境界であるため長完全列で零に写るからです。
+[相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) により両類は $H_{k+1}(W,\partial W;\mathbb Q)$ の境界です。[Poincaré–Lefschetz双対性](../../ATOP/ATOP37/index.md#thm-atop37-pl-duality) で相対類は $\alpha\frown[W,\partial W],\beta\frown[W,\partial W]$。[cap積の境界公式](../../ATOP/ATOP35/index.md#thm-atop35-boundary) により境界の双対類は符号を除いて $i^*\alpha,i^*\beta$ です。ここで $i:\partial W\to W$ は包含です。交叉数は符号を除き
+
+$$
+\begin{aligned}
+\langle i^*(\alpha\smile\beta),[\partial W]\rangle
+&=\langle\alpha\smile\beta,i_*[\partial W]\rangle\\
+&=0
+\end{aligned}
+$$
+
+です。最後は [相対基本類の存在一意性と境界の誘導向き](../../ATOP/ATOP37/index.md#thm-atop37-relative-fundamental) により境界基本類が相対基本類の境界であるため、長完全列で零に写るからです。
 <!-- solution-end -->
 
 
