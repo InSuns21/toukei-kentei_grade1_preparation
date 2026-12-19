@@ -16,11 +16,11 @@ Jimmie Adriazola, [From Automorphic Periods to an Arithmetic Criterion for the R
 
 一つの複素埋め込みで、共通のHilbert空間 $\mathcal H$（次元 $D'\ge D$）を取ります。全射と線形写像
 
-$
+$$
 \rho:\mathcal H\to C_{\mathbb C},\quad
 A_u:\mathbb C^{d_u}\to\mathcal H,\quad
 I_u:\mathbb C^{d_u}\to N_{u,\mathbb C}
-$
+$$
 
 が
 
@@ -39,9 +39,9 @@ $$
 > 各固有値 $\lambda$ を $\min(1,\lambda)$ で置き換えた作用素を $Z_u$ とする。
 > 有限な語の集合 $W$ について
 
-$
+$$
 Z=\sum_{u\in W}Z_u,\qquad T=\operatorname{tr} Z
-$
+$$
 
 > と置く。
 <!-- formal-statement-end -->
@@ -74,9 +74,9 @@ $$
 
 非零固有値が $A_u^*A_u$ と $A_uA_u^*$ で一致するので
 
-$
+$$
 T=d_W-\sum_u\operatorname{tr}(I-A_u^*A_u)_+\ge\chi d_W.
-$
+$$
 
 また $Z_u^2\le Z_u$ であり、正半定値作用素 $X,Y$ について $\operatorname{tr}(XY)=\operatorname{tr}(Y^{1/2}XY^{1/2})\ge0$ です。従って
 
@@ -184,17 +184,17 @@ $$
 
 凹性の定義（$0\le a\le1$）
 
-$
+$$
 af(t)+(1-a)f(t')\le f(at+(1-a)t')
-$
+$$
 
 を使います。二項を重み $w_1/(w_1+w_2)$ と $w_2/(w_1+w_2)$ で合成し、重み $w_1+w_2$ の一項に置き換えると左辺は増加します。残りの項も順に合成すると
 
-$
+$$
 L^{-1}\int_0^L f(t(r))\,dr
 =\sum_i w_i f(t_i)
 \le f\left(\sum_i w_i t_i\right).
-$
+$$
 
 $\sum_i w_i t_i$ は始域の切断区間長の総和を $LT_0$ で割った値です。これを代入すると主張の上界が得られます。
 <!-- proof-end -->
@@ -340,11 +340,11 @@ $$
 
 従って次の尺度条件
 
-$
+$$
 \langle J_u\rangle\le J\mathcal B,\quad
 \mu_{\min}(C)\ge s-H\mathcal B,\quad
 H>0,\quad q_{\rm dim}\ge D'/D
-$
+$$
 
 が成り立つなら[傾き移送](#thm-rhp55-cap-transfer)を $L=H\mathcal B$ として適用でき、
 

@@ -256,13 +256,13 @@ $$
 
 同講の尺度条件は
 
-$
+$$
 x^{1/2-\varepsilon}\le m\le x^{1/2+\varepsilon/2},\quad k\ge xm,
-$
+$$
 
-$
+$$
 \delta_2\ge x^{-\varepsilon},\quad n/N_T\le2x^{\varepsilon/8}
-$
+$$
 
 です。これらを適用すると第一項は $2x^{1/2+2\varepsilon}$、第二項は $2x^\varepsilon$ 以下です。
 
@@ -388,15 +388,15 @@ $P\le3y^5\mathcal B,\ b\le\mathcal B$ とし、残りの誤差が $2y\mathcal B+
 <!-- solution-start -->
 目標尺度で割った残りの誤差は
 
-$
+$$
 2y^{-4}+4\sqrt3\,y^{-5/2}
-$
+$$
 
 以下です。各項を $1/4$ 以下にするには
 
-$
+$$
 y^4\ge8,\qquad y^{5/2}\ge16\sqrt3
-$
+$$
 
 で十分です。例えば $y\ge4$ なら $y^4\ge256$、$y^{5/2}\ge32>16\sqrt3$ なので両条件を満たします。
 
