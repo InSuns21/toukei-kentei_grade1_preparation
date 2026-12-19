@@ -326,7 +326,30 @@ $$
 全体を $[F:\mathbb Q]$ で割れば定理が得られます。
 <!-- proof-end -->
 
-例えば $F=\mathbb Q(\sqrt2)$ の [整数基底](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) $(1,\sqrt2)$ では $\operatorname{Tr}(\sqrt2)=0$、$\operatorname{Tr}(2)=4$ です。従って跡行列は対角成分2,4の対角行列で $\Delta_F=8$ です。2の上の素点では $e=2$ なので $\operatorname{ord}_v(2)=2$、$\operatorname{ord}_v(\sqrt2)=1$ です。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を $T^2-2$ に適用すると異なるは $(2\sqrt2)$、付値は $2+1=3$ です。
+例えば $F=\mathbb Q(\sqrt2)$ の [整数基底](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) は $(1,\sqrt2)$ です。共役を足して
+
+$$
+\operatorname{Tr}(1)=2,\qquad
+\operatorname{Tr}(\sqrt2)=0,\qquad
+\operatorname{Tr}(2)=4
+$$
+
+を得ます。従って跡行列は対角成分2,4の対角行列で、$\Delta_F=8$ です。
+
+[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) より2の上の素点は一つで、$e=2,f=1$ です。その整数値付値について
+
+$$
+\operatorname{ord}_v(2)=2,\qquad
+2\operatorname{ord}_v(\sqrt2)=\operatorname{ord}_v(2)=2
+$$
+
+となります。局所次数は2、局所整数環は $\mathbb Z_2[\sqrt2]$ なので [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を最小多項式 $T^2-2$ に適用できます。異なるは $(2\sqrt2)$ で、指数は
+
+$$
+d_v=\operatorname{ord}_v(2)+\operatorname{ord}_v(\sqrt2)=2+1=3
+$$
+
+です。
 
 従って $d_{\mathbb Q}(F)=3/2$ です。切断計数での重みの減少 $1-1/2$ と、異なるの寄与 $3/2$ は別の量です。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) では、最小多項式の導関数に現れる係数の付値も寄与します。
 
