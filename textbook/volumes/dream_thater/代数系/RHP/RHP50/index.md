@@ -43,7 +43,7 @@ $$
 
 ## 3. 標本間の変化を零点の位置で抑える
 
-$\psi(t)=\sum_{n\le t}\Lambda(n)$ とし、$\Theta$ をζの非自明零点の実部の上限とします。$\Theta$ は最大値である必要はなく、$1/2\le\Theta\le1$ です。
+[Chebyshevの素数冪和](../../NT/NT8/index.md#def-nt8-chebyshev-psi) $\psi(t)=\sum_{n\le t}\Lambda(n)$ とし、$\Theta$ をζの非自明零点の実部の上限とします。$\Theta$ は最大値である必要はなく、$1/2\le\Theta\le1$ です。
 
 Paper 1 §2 は次の素数冪和の明示公式の帰結を使用します。
 
@@ -317,7 +317,7 @@ $$
 
 $\theta=1/2+8\varepsilon<1$ とします。十分大きい窓では $|o(1)|\le1$ なので $G(x)\le16x^\theta$ です。一様性により同じ定数16を使用できます。[疎メッシュ上の零点排除](#thm-rhp50-sparse-window) を適用すると、任意の非自明零点 $\rho$ は $\operatorname{Re}\rho\le1/2+8\varepsilon$ です。
 
-もし $\operatorname{Re}\rho>1/2$ なら、その差の $1/8$ より小さな許容 $\varepsilon$ を選んで矛盾します。従って $\operatorname{Re}\rho\le1/2$。ζの関数等式により $1-\rho$ も非自明零点なので $1-\operatorname{Re}\rho\le1/2$ です。両方を合わせて $\operatorname{Re}\rho=1/2$ です。
+もし $\operatorname{Re}\rho>1/2$ なら、その差の $1/8$ より小さな許容 $\varepsilon$ を選んで矛盾します。従って $\operatorname{Re}\rho\le1/2$。[ζの関数等式](../../../解析系/CA/CA12/index.md#thm-ca12-functional-equation) により $1-\rho$ も非自明零点なので $1-\operatorname{Re}\rho\le1/2$ です。両方を合わせて $\operatorname{Re}\rho=1/2$ です。
 <!-- proof-end -->
 
 固定したLean版の [arithmetic_rh](https://github.com/jimjamzola/JustRH-Lean/blob/a2961ca27047a5af607afc42a85296b28f3496ce/JustRHLean/ArithmeticBound.lean#L309) も型は OneShiftArithmetic → RiemannHypothesis です。この仮定を算術的に供給する段階は、含意そのものとは区別します。
@@ -372,7 +372,7 @@ $$
 
 この等式は各段階の累積項を $y=j^4$ から無限大まで積分することで得られます。
 
-求積差の正則性により候補零点の極が右辺に残り、収束横座標 $v$ は $\beta\le v\le1$ になります。
+求積差の正則性により候補零点の極が右辺に残り、[収束横座標](../RHP3/index.md#def-rhp3-abscissa) $v$ は $\beta\le v\le1$ になります。
 
 原稿の式(4)はこの変換が $1$ で正則であり、選んだ捻りの非零性から $v\in[\beta,1)$ であり得る極の留数が
 
@@ -406,7 +406,7 @@ $$
 $Y=25,K=1,\kappa=1/2$ の定義例と同じ再帰で最初の2点と終点を求めよ。
 
 <!-- solution-start -->
-$x_0=25,x_1=25+5=30$ です。終点は $25^{3/2}=125$ です。各増分は $\sqrt{x_j}$ または終点までの残りの長さなので定義の不等式を満たします。
+$x_0=25,x_1=25+5=30$ です。終点は $25^{3/2}=125$ です。$x_j<125$ なら次の点は $x_j$ より大きく125以下です。終点以外の増分は $\sqrt{x_j}\ge5$、最後の増分は $125-x_j\le\sqrt{x_j}$ です。従って有限回で終点に達し、[素数窓の疎メッシュ](#def-rhp50-window-mesh) の全条件を満たします。
 <!-- solution-end -->
 
 <a id="ex-rhp50-a2"></a>
@@ -426,7 +426,7 @@ $Q=20\cdot5\cdot2\cdot(1/2)/2=50$ なので $D_{u_0}/Q=6$ です。$Q>0$ なの�
 $A=10$、すべての $e_i=2$ のとき会計上界を求めよ。
 
 <!-- solution-start -->
-$e_6$ 以外は6項なので12、$Ae_6=20$ です。合計32です。$e_6$ を他と同様に足した14では不足します。
+[七条件の会計不等式](../RHP31/index.md#thm-rhp31-accounting) では $e_6$ 以外は6項なので12、$Ae_6=20$ です。合計32です。$e_6$ を他と同様に足した14では不足します。
 <!-- solution-end -->
 
 <a id="ex-rhp50-a4"></a>
@@ -466,7 +466,7 @@ $\varepsilon=1/100$ の場合、[一シフト誤差の平方根尺度](#prop-rhp
 シフトが $0,1$ の二つ、七条件のうち第一条件は0だけ、第二条件は1だけで成立し、残り五条件は両方で成立するとする。会計不等式を適用できるか。
 
 <!-- solution-start -->
-第一・第二条件の成立集合の共通部分は $\{0\}\cap\{1\}=\varnothing$ です。各条件について成立するシフトが存在することと、すべてを満たす一つのシフトが存在することは異なります。従ってこの情報だけでは適用できません。
+[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) と同じ量化順で考えます。第一・第二条件の成立集合の共通部分は $\{0\}\cap\{1\}=\varnothing$ です。各条件について成立するシフトが存在することと、すべてを満たす一つのシフトが存在することは異なります。従ってこの情報だけでは適用できません。
 <!-- solution-end -->
 
 <a id="ex-rhp50-c1"></a>
@@ -483,7 +483,7 @@ G(x)\le7x^{1/2+6\varepsilon}+3x^{1/2+\varepsilon}+1
 \le11x^{1/2+6\varepsilon}.
 $$
 
-$x\ge1$ と $\varepsilon>0$ を最後に使いました。$\theta=1/2+6\varepsilon<1$ なら [疎メッシュ上の零点排除](#thm-rhp50-sparse-window) により全非自明零点の実部は $\theta$ 以下です。もし実部 $\beta>1/2$ の零点があれば $\varepsilon<(\beta-1/2)/6$ を選べるため矛盾します。関数等式で $\operatorname{Re}(1-\rho)\le1/2$ も得られ、RHが従います。ただし最初の算術仮定を構成した証明はこの推論に含まれていません。
+$x\ge1$ と $\varepsilon>0$ を最後に使いました。$\theta=1/2+6\varepsilon<1$ なら [疎メッシュ上の零点排除](#thm-rhp50-sparse-window) により全非自明零点の実部は $\theta$ 以下です。もし実部 $\beta>1/2$ の零点があれば $\varepsilon<(\beta-1/2)/6$ を選べるため矛盾します。[ζの関数等式](../../../解析系/CA/CA12/index.md#thm-ca12-functional-equation) で $\operatorname{Re}(1-\rho)\le1/2$ も得られ、RHが従います。ただし最初の算術仮定を構成した証明はこの推論に含まれていません。
 <!-- solution-end -->
 
 ## 8. 次講へ
