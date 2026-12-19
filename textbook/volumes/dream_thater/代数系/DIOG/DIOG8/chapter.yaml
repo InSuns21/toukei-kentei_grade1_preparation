@@ -1,0 +1,24 @@
+id: DIOG8
+title: "Hermitian格子とArakelov次数"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG1, ANF5]
+official_scope: []
+learning_objectives:
+  - "整数構造と無限素点の計量から格子を構成する"
+  - "共体積からArakelov次数を定義し判別式因子と指数を区別する"
+  - "実素点と複素素点の体積倍率を導く"
+  - "傾きから短い非零ベクトルの存在を証明する"
+definitions:
+  - { id: DIOG8-DEF-01, name: "Hermitian格子" }
+  - { id: DIOG8-DEF-02, name: "Arakelov次数と正規化次数" }
+  - { id: DIOG8-DEF-03, name: "Hermitian格子の傾き" }
+theorems:
+  - { id: DIOG8-THM-01, name: "計量と指数による次数公式" }
+  - { id: DIOG8-THM-02, name: "傾きによる短いベクトル評価" }
+canonical_examples: ["直交格子の計量", "複素二次体のイデアル", "同じ傾きで異なる最短長"]
+problem_patterns: [DIOG8-A01, DIOG8-A02, DIOG8-A03, DIOG8-A04, DIOG8-B01, DIOG8-B02, DIOG8-B03, DIOG8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

@@ -1,0 +1,31 @@
+chapter: DIOG8
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG1, ANF5]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.hermitian-lattice
+    name: Hermitian格子
+    kind: definition
+    introduction: formal
+    requires: [number-theory.minkowski-number-field-embedding, diophantine.full-rank-lattice]
+  - id: diophantine-geometry.arakelov-degree
+    name: Arakelov次数と正規化次数
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.hermitian-lattice, number-theory.number-ideal-lattice-covolume]
+  - id: diophantine-geometry.arakelov-degree-formula
+    name: 計量と指数による次数公式
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.arakelov-degree, diophantine.covolume-basis-independence]
+  - id: diophantine-geometry.hermitian-lattice-slope
+    name: Hermitian格子の傾き
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.arakelov-degree]
+  - id: diophantine-geometry.slope-short-vector
+    name: 傾きによる短いベクトル評価
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.hermitian-lattice-slope, diophantine.minkowski-convex-body-theorem]
