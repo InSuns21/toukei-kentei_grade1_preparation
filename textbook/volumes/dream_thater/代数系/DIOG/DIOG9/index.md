@@ -4,9 +4,9 @@
 
 ## 1. 分母を許す素点を選ぶ
 
-数体 $K$ の整数環を $A=\mathcal O_K$ とします。有限素点は $A$ の非零素イデアルに対応します。[素イデアル付値](../../ANF/ANF9/index.md#def-anf9-prime-valuation)を $\operatorname{ord}_{\mathfrak p}$ と書き、零の付値は $\infty$ とします。無限素点は実埋め込みと複素共役対に対応します。
+[数体](../../ANF/ANF1/index.md#def-anf1-number-field) $K$ の[整数環](../../ANF/ANF1/index.md#def-anf1-ring-of-integers)を $A=\mathcal O_K$ とします。有限素点は $A$ の非零素イデアルに対応します。[素イデアル付値](../../ANF/ANF9/index.md#def-anf9-prime-valuation)の $v_{\mathfrak p}(x)$ を、本講では $\operatorname{ord}_{\mathfrak p}(x)$ と書きます。非零元 $x$ の局所表示 $x=\pi^e u$（$\pi$ は一様化元、$u$ は局所環の単元）における指数 $e$ です。零の付値は $\infty$ とします。無限素点は実埋め込みと非実埋め込みの複素共役対に対応します。
 
-例えば有理数体では $x=3/8$ の2進付値は $-3$、3進付値は1、その他の有限素点の付値は0です。2だけを有限素点として許せば、負の付値を持ってもよい場所は2だけになります。集合 $S$ には全無限素点を入れる約束とし、有限素点の集合を $S_f$ と書きます。
+有理数体の場合、[素数 $p$ に対する付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation)は既約分数の分子の $p$ の指数から分母の指数を引いたものです。例えば $x=3/8=3\cdot2^{-3}$ では2進付値は $-3$、3進付値は1、その他の有限素点の付値は0です。2だけを有限素点として許せば、負の付値を持ってもよい場所は2だけになります。集合 $S$ には全無限素点を入れる約束とし、有限素点の集合を $S_f$ と書きます。
 
 <a id="def-diog9-s-integer"></a>
 
@@ -40,7 +40,7 @@ $$
 
 $3/8$ はS整数ですが、逆数 $8/3$ は3で付値 $-1$ なのでS単数ではありません。
 
-非零元の逆数は $\operatorname{ord}_{\mathfrak p}(u^{-1})=-\operatorname{ord}_{\mathfrak p}(u)$ を満たします。よって双方が非負である条件は
+[付値の積の性質](../../ANF/ANF9/index.md#prop-anf9-number-field-completion)を $uu^{-1}=1$ に使うと、$\operatorname{ord}_{\mathfrak p}(u)+\operatorname{ord}_{\mathfrak p}(u^{-1})=0$ です。よって双方が非負である条件は
 
 $$
 u\in K^\times,\qquad
@@ -48,7 +48,13 @@ u\in K^\times,\qquad
 \quad(\mathfrak p\notin S_f)
 $$
 
-と同値です。[局所重みの定義](../DIOG1/index.md#def-diog1-place-weight)の絶対値 $a_v=p^{-\operatorname{ord}_{\mathfrak p}/e_v}$ で表せば、S整数の条件は $a_v(x)\le1$、S単数の条件は $a_v(u)=1$ です。正の指数 $e_v$ で割っていても判定は変わりません。
+と同値です。[局所重みの定義](../DIOG1/index.md#def-diog1-place-weight)では、有限素点 $v$ に対応する素イデアル $\mathfrak p$ の下にある有理素数を $p$、分岐指数を $e_v>0$ とします。非零元 $x$ の絶対値は
+
+$$
+a_v(x)=p^{-\operatorname{ord}_{\mathfrak p}(x)/e_v}.
+$$
+
+$p>1$ なので、付値が非負であることと $a_v(x)\le1$ は同値です。零でも $a_v(0)=0$ なので同じ判定が成立します。S単数の条件は、$S_f$ の外の全有限素点で $a_v(u)=1$ となることです。
 
 有理数体で $S_f=\{p_1,\ldots,p_t\}$ の場合、既約分数の分子・分母の素因数分解から
 
@@ -65,7 +71,7 @@ $$
 
 ## 3. 数体でも生成元の個数を有限にする
 
-$S_f=\{\mathfrak p_1,\ldots,\mathfrak p_t\}$ とします。S単数の有限素点での付値を並べると、整数ベクトルが得られます。付値0のベクトルに写る元は、分母にも分子にも有限素点の因子がない普通の単数です。
+$S_f=\{\mathfrak p_1,\ldots,\mathfrak p_t\}$ とします。S単数の有限素点での付値を並べると、整数ベクトルが得られます。零ベクトルに写る元は、分母にも分子にも有限素点の因子がない[普通の単数](../../ANF/ANF7/index.md#def-anf7-unit-group)です。これに [Dirichletの単数定理](../../ANF/ANF7/index.md#thm-anf7-dirichlet-unit)で得た自由部分の階数（整数冪の指数を独立に選べる生成元の個数）と、有限位数の元である1の冪根の群を組み合わせます。
 
 <a id="thm-diog9-s-unit-rank"></a>
 
@@ -105,7 +111,7 @@ $$
 \mathfrak p_j^h=(\alpha_j)
 $$
 
-となります。素イデアル分解から $\alpha_j$ の有限素点での付値は第 $j$ 座標だけが $h$、他は0です。よって $\alpha_j\in U_S$ で $\nu(\alpha_j)=h e_j$ です。像 $L=\nu(U_S)$ について
+となります。素イデアル分解から $\alpha_j$ の有限素点での付値は第 $j$ 座標だけが $h$、他は0です。ここで $e_j$ は $\mathbb Z^t$ の第 $j$ 座標が1、その他が0の標準基底ベクトルです。よって $\alpha_j\in U_S$ で $\nu(\alpha_j)=h e_j$ です。像 $L=\nu(U_S)$ について
 
 $$
 h\mathbb Z^t\subseteq L\subseteq\mathbb Z^t
@@ -265,7 +271,7 @@ $S=\{\infty,2\}$、$K=\mathbb Q$ のS単数方程式で負の元を含む解を�
 
 一方が負として $x=-2^a,y=2^b$、$a,b\in\mathbb Z$ と置くと $y=1+2^a>1$ なので $b\ge1$。
 
-$2^a=2^b-1$ は正の奇整数なので $a\ge0$ かつ $a=0$ です。
+$2^a=2^b-1$ は正の奇整数です。$a<0$ なら $0<2^a<1$ で整数にならず、$a>0$ なら偶数になります。従って $a=0$ です。
 
 $2^b-1=1$ より $b=1$。
 
@@ -299,7 +305,15 @@ $K=\mathbb Q(\sqrt{-5})$、$A=\mathbb Z[\sqrt{-5}]$ とし、$S_f=\{\mathfrak p\
 <!-- solution-start -->
 **詳細解答**
 
-$a+b\sqrt{-5}\in A$ のノルムは $a^2+5b^2$ です。
+$a,b\in\mathbb Z$ とします。$a+b\sqrt{-5}\in A$ の共役は $a-b\sqrt{-5}$ なので、体ノルム（共役との積）は
+
+$$
+N_{K/\mathbb Q}(a+b\sqrt{-5})
+=(a+b\sqrt{-5})(a-b\sqrt{-5})
+=a^2+5b^2.
+$$
+
+積のノルムはそれぞれのノルムの積です。
 
 単数なら逆元も整数環にあり、両者の正整数ノルムの積は1なので $a^2+5b^2=1$。
 
