@@ -180,14 +180,14 @@ $$
 
 を得ます。大きい根が $F_\eta(j)$ です。従って $k/D\le\min(1,qF_\eta(j(r)))$。$Y=\sum_u\operatorname{im} B_{u,\mathbb C}$ とすれば各 $PA_u=0$ なので $j=0$ の同じ計算から $D-h\le DqF_\eta(0)$ も得られます。
 
-$\eta=0$ なら $F_0(j)=j$。$\eta>0$ のとき $R=\sqrt{\eta^2+4\eta j(1-j)}$ と書くと
+$\eta=0$ なら $F_0(j)=j$。$\eta>0$ のとき、プライムは $\eta$ を固定した $j$ による微分とします。$R=\sqrt{\eta^2+4\eta j(1-j)}$ と書くと
 
 $$
 F_\eta'(j)=\frac{1+\eta(1-2j)/R}{1+\eta}\ge0,\qquad
 F_\eta''(j)=-\frac{2\eta^2}{R^3}\le0.
 $$
 
-ここでプライムは $\eta$ を固定した $j$ による通常の微分です。実際、$R'=2\eta(1-2j)/R$ なので、商の微分から
+実際、$R'=2\eta(1-2j)/R$ なので、商の微分から
 
 $$
 F_\eta''(j)=-\frac{2\eta R^2+2\eta^2(1-2j)^2}{(1+\eta)R^3}.
@@ -305,7 +305,7 @@ J_w+c_w=D\operatorname{ord}_w Q_{\rm den}
 +\operatorname{ord}_w\det P_w+\operatorname{ord}_{\bar w}\det P_{\bar w}.
 $$
 
-規格化重みで和を取り、共役で添字を入れ替えると最後の二項の和は $2\sum_w\ell_w\operatorname{ord}_w\det P_w$。一方、[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) を2倍して階数で割ると
+規格化重みで和を取り、共役で添字を入れ替えると最後の二項の和は $2\sum_w\ell_w\operatorname{ord}_w\det P_w$。一方、[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) を2倍して数体の次数と階数の積で割る規約では
 
 $$
 \mu(C)=\frac{-2\sum_w\ell_w\operatorname{ord}_w\det P_w
