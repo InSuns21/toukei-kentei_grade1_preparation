@@ -1,0 +1,26 @@
+chapter: SURG2
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG1, CBO2, ATOP7]
+forward_references: []
+concepts:
+  - id: surg.fundamental-group-change
+    name: 手術跡と基本群の変化
+    kind: theorem
+    introduction: formal
+    requires: [surg.trace-boundary, cbo.handle-core-reduction, atop.van-kampen]
+  - id: surg.relative-range
+    name: 手術跡の相対ホモトピーの消滅範囲
+    kind: lemma
+    introduction: formal
+    requires: [surg.trace-boundary, cbo.handle-core-reduction, htop.disk-cell-pushing, htop.relative]
+  - id: surg.stable-range
+    name: 低次ホモトピー群の安定範囲
+    kind: theorem
+    introduction: formal
+    requires: [surg.relative-range, htop.exact]
+  - id: surg.simply-connected-kernel
+    name: 単連結低次手術の核
+    kind: theorem
+    introduction: formal
+    requires: [surg.stable-range, htop.relative-hurewicz, cbo.one-handle-homology, htop.boundary]

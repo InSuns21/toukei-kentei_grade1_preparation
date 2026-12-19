@@ -1,6 +1,6 @@
 # DREAM THEATER — SURG — 高次元手術理論・エキゾチック球面（16講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。実装着手済（2026-12-19）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 2026-12-13 改訂: 4次元滑らかなPoincaré予想の反例主張と二系統のLean検証を反映。高次元手術の16講と既存IDは維持し、4次元の専門的証明は別系列に委ねる。
 
@@ -68,7 +68,7 @@ SURG16では、古典的に確立した高次元の議論と4次元の新しい�
 
 ### 5.2 系列の分担と演習
 
-SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)は位相分類、[DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)は滑らかな障害・ゲージ理論と新しい研究への入口を担当する。SURG1–4からTOP4Dへの既存の依存を逆転させず、SURG16の研究紹介で未完成のDIFF4Dを必修前提にしない。4次元の非可換モノポール論・skein lasagna module・原論文全証明の再構成は、必要な前提と独立した論証単位を調査した上で独立した研究講読 [E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）で担当する。
+SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)は位相分類、[DIFF4D](../plans/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)は滑らかな障害・ゲージ理論と新しい研究への入口を担当する。SURG1–4からTOP4Dへの既存の依存を逆転させず、SURG16の研究紹介で未完成のDIFF4Dを必修前提にしない。4次元の非可換モノポール論・skein lasagna module・原論文全証明の再構成は、必要な前提と独立した論証単位を調査した上で独立した研究講読 [E4S](../plans/DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）で担当する。
 
 演習には、(i) Whitney円板の一般位置の次元計算、(ii) ホモトピー同値・同相・微分同相の含意と逆の可否、(iii) 反例を仮定したとき位相予想と両立すること、(iv) 連結和のモノイドと群の違い、(v) 存在命題の形式検証が随伴主張を含まないこと、を含める。形式証明の読解は定理文と仮定の対応を評価し、未導入のLeanやモノポール理論の実装を必修演習にしない。
 
@@ -81,4 +81,4 @@ SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../
 
 ## 状態管理
 
-初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+初回実装で本PLANをplans_progressへ移し、[系列manifest](../dream-theater-series/SURG.yaml) と実装章の索引を登録した。SURG1・SURG2を実装し、SURG3–16および系列内の証明・依存・公開監査を残す。
