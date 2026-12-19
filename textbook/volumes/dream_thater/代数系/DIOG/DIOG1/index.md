@@ -2,11 +2,13 @@
 
 有理数 $1/1000$ は実数として小さい一方、分母には $2^3$ と $5^3$ が現れます。有理点の複雑さを測るには、実数での大きさだけでなく分母も同時に追う必要があります。本系列では、その情報を射影座標の代表元に依存しない量へまとめます。
 
+ここでいう素点とは、通常の実絶対値や $p$ 進絶対値を数体に延長して得られる絶対値の種類を表すものです。数体での具体的な分類は第2節で行います。
+
 本講では既習の [数体の大域積公式](../../ANF/ANF19/index.md#thm-anf19-product-formula) を、絶対値と重みを分ける形に書き直します。さらに数体を拡大したときに重みがどう配分されるかを証明します。次講の射影高さの構成にはこの二つが必要です。
 
 ## 1. 有理数の分子と分母を同時に測る
 
-非零有理数 $x$ を $x=\pm\prod_p p^{k_p}$ と書きます。$p$ は素数、$k_p$ は整数です。素因数分解により非零の指数は有限個だけです。
+非零有理数 $x$ を $x=\pm\prod_p p^{k_p}$ と書きます。$p$ は有理素数全体を動き、$k_p$ はその素数の分子での指数から分母での指数を引いた整数です。素因数分解により非零の指数は有限個だけです。
 
 [p進付値](../../ANF/ANF9/index.md#def-anf9-p-adic-valuation) は $v_p(x)=k_p$ であり、[p進絶対値](../../ANF/ANF9/index.md#def-anf9-p-adic-absolute) は $|x|_p=p^{-k_p}$ です。
 
@@ -37,7 +39,7 @@ $$
 
 有限素点は [数体の整数環](../../ANF/ANF1/index.md#def-anf1-ring-of-integers) $\mathcal O_K$ の非零素イデアル $\mathfrak p$ に対応し、ある有理素数 $p$ の上にあります。
 
-[数体の素イデアル付値と局所完備化](../../ANF/ANF9/index.md#def-anf9-prime-valuation) の付値を $\operatorname{ord}_{\mathfrak p}$、完備化を $K_v$ と書きます。有限素点では [局所拡大の分岐指数・剰余次数](../../ANF/ANF11/index.md#def-anf11-e-f) を
+[数体の素イデアル付値と局所完備化](../../ANF/ANF9/index.md#def-anf9-prime-valuation) の付値 $v_{\mathfrak p}$ を本講では $\operatorname{ord}_{\mathfrak p}$、完備化 $K_{\mathfrak p}$ を $K_v$ と書きます。$v$ は素点の添字であり、付値そのものではありません。局所環 $R=\mathcal O_{K,\mathfrak p}$ の極大イデアルを生成する元を一様化元 $\pi$ と呼び、非零元 $x=u\pi^m$（$u$ は $R$ の単元、$m\in\mathbb Z$）に対して $\operatorname{ord}_{\mathfrak p}(x)=m$ です。有限素点では [局所拡大の分岐指数・剰余次数](../../ANF/ANF11/index.md#def-anf11-e-f) を
 
 $$
 e_v=\operatorname{ord}_{\mathfrak p}(p),\qquad
@@ -52,9 +54,9 @@ $K$ の有限個の代数的生成元を $\mathbb Q_p$ に添加した部分体 
 
 従って $F$ は $K_v$ の閉部分体です。しかも $K$ を含み、$K$ は完備化に稠密なので $F=K_v$ です。これで有限拡大という仮定が確認できました。
 
-完備化は剰余体と規格化付値を保ちます。
+[局所体へ向かう基本構造](../../ANF/ANF9/index.md#prop-anf9-number-field-completion) により完備化は剰余体と規格化付値を保ちます。実際、$n=1$ の商環の同型から、完備化の整数環を極大イデアルで割った剰余体は $\mathcal O_K/\mathfrak p$ です。$\operatorname{ord}_{\mathfrak p}(p)$ も元の付値のままです。
 
-[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) により $[K_v:\mathbb Q_p]=e_v f_v$ です。そこで、基礎体の絶対値をそのまま延長する値と、埋め込みの個数を数える重みを別々に扱います。
+[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) により $[K_v:\mathbb Q_p]=e_v f_v$ です。ここで $e_v$ は正整数、$f_v$ は剰余体の $\mathbb F_p$ 上の次元です。そこで、基礎体の絶対値をそのまま延長する値と、局所次数による重みを別々に扱います。以下では $a_v:K\to\mathbb R_{\ge0}$ を絶対値、$n_v$ を局所次数と呼びます。
 
 <a id="def-diog1-place-weight"></a>
 
@@ -74,14 +76,34 @@ $$
 <!-- definition-example-start: def-diog1-place-weight -->
 **定義の確認**：$K=\mathbb Q(i)$ では $d=2$、複素素点は一つで、$a_v(i)=1$、$n_v/d=2/2=1$ です。
 
-2の上では $(2)=(1+i)^2$（生成元は単元倍まで）です。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) より $\mathcal O_K=\mathbb Z[i]$ で、法 $(1+i)$ の商は $i=-1=1$ となる $\mathbb F_2$ です。
+[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) より $\mathcal O_K=\mathbb Z[i]$ です。2の上の付値を調べるには、まず $(1+i)^2=2i$ を使います。$i$ は単元なのでイデアルとして $(2)=(1+i)^2$ です。
 
-従って $e_v=2$、$f_v=1$、$n_v=2$ であり、$a_v(1+i)=2^{-1/2}$、$n_v/d=1$ です。
+さらに剰余体を確認します。$\mathbb Z[i]\cong\mathbb Z[T]/(T^2+1)$ であり、$1+i$ を零にすることは $T=-1$ と置くことです。関係式 $T^2+1=0$ から $2=0$ が従うため、
+
+$$
+\mathbb Z[i]/(1+i)\cong\mathbb Z/(2)=\mathbb F_2.
+$$
+
+商が体なので $(1+i)$ は素イデアルです。[素イデアル分解の一意性](../../ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により2の上の素イデアルはこれだけです。局所環では $1+i$ が一様化元になるので、
+
+$$
+\operatorname{ord}_{(1+i)}(1+i)=1,\qquad
+e_v=\operatorname{ord}_{(1+i)}(2)=2,\qquad f_v=1.
+$$
+
+従って定義式に代入すると $a_v(1+i)=2^{-1/2}$、$n_v=e_vf_v=2$、$n_v/d=1$ です。
 
 実素点の例は $K=\mathbb Q$ で $a_\infty(-3)=3$、$n_\infty/d=1$ です。どの例も絶対値は共役の選択や一様化元の選択に依存しません。
 <!-- definition-example-end -->
 
-有限素点で $t\in\mathbb Q^\times$ なら [局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) の制限則により $\operatorname{ord}_{\mathfrak p}(t)=e_v v_p(t)$ です。したがって $a_v(t)=p^{-v_p(t)}$ となり、基礎体の絶対値を延長します。複素素点も通常の複素絶対値を使うので三角不等式を満たします。二乗した複素絶対値は一般には三角不等式を満たさないことに注意します。
+有限素点で $t\in\mathbb Q^\times$ なら [局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) の制限則により $\operatorname{ord}_{\mathfrak p}(t)=e_v v_p(t)$ です。したがって $a_v(t)=p^{-v_p(t)}$ となり、基礎体の絶対値を延長します。有限素点で絶対値の乗法性と強三角不等式が成立するのは、[局所体へ向かう基本構造](../../ANF/ANF9/index.md#prop-anf9-number-field-completion) の付値の積・和の評価を使うからです。非零元の積について
+
+$$
+a_v(xy)=p^{-(\operatorname{ord}_{\mathfrak p}(x)+\operatorname{ord}_{\mathfrak p}(y))/e_v}
+=a_v(x)a_v(y).
+$$
+
+和の付値は二つの付値の最小値以上なので $a_v(x+y)\le\max(a_v(x),a_v(y))$ です。零元を含む場合も定義から成立します。複素素点も通常の複素絶対値を使うので三角不等式を満たします。二乗した複素絶対値は一般には三角不等式を満たさないことに注意します。
 
 ## 3. 積公式の三つの表記
 
@@ -93,7 +115,7 @@ a_v(x)^{n_v}
 =(p^{f_v})^{-\operatorname{ord}_{\mathfrak p}(x)}.
 $$
 
-剰余体の個数が $p^{f_v}=N\mathfrak p$ なので、ANF19の因子と一致します。実・複素素点についても $n_v=1,2$ により一致します。従って非零元 $x$ に対して
+[イデアルノルム](../../ANF/ANF4/index.md#def-anf4-ideal-norm) $N\mathfrak p$ は剰余体の元の個数です。剰余体は $\mathbb F_p$ 上 $f_v$ 次元なので $N\mathfrak p=p^{f_v}$ となり、ANF19での因子と一致します。つまり ANF19 の記法 $|x|_v$ と本講の記法 $a_v(x)$ の対応は $|x|_v=a_v(x)^{n_v}$ です。実・複素素点についても $n_v=1,2$ により一致します。従って非零元 $x$ に対して
 
 $$
 \prod_v a_v(x)^{n_v}=1,
@@ -107,15 +129,22 @@ $$
 \sum_v \frac{n_v}{d}\log_2 a_v(x)=0.
 $$
 
-非自明な有限因子は [分数イデアルの素イデアル分解](../../ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により有限個だけです。ここでは同じ定理を別の規格化で書いたのであり、積公式の証明そのものはANF19で学んだものを再利用しています。[ATG5のスカラー高さ](../../../計算系/ATG/ATG5/index.md#def-atg5-scalar-height) でもこの重みと底2の対数を使用しています。
+非自明な有限因子が有限個であることも [数体の大域積公式](../../ANF/ANF19/index.md#thm-anf19-product-formula) の主張です。ここでは同じ定理を別の規格化で書いたのであり、積公式の証明そのものはANF19で学んだものを再利用しています。[ATG5のスカラー高さ](../../../計算系/ATG/ATG5/index.md#def-atg5-scalar-height) でもこの重みと底2の対数を使用しています。
 
 ### 実二次体の計算
 
 $K=\mathbb Q(\sqrt2)$、$x=3/\sqrt2$ とします。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) より $\mathcal O_K=\mathbb Z[\sqrt2]$ です。
 
-2の上の素イデアルは $(\sqrt2)$ だけです。実際、$(\sqrt2)^2=(2)$ で、商は $\mathbb F_2$ です。
+2の上の素イデアルは $(\sqrt2)$ だけです。実際、$(\sqrt2)^2=(2)$ であり、$\mathbb Z[T]/(T^2-2,T)\cong\mathbb F_2$ なので $(\sqrt2)$ は素イデアルです。[素イデアル分解の一意性](../../ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) から他の素イデアルはなく、$e_v=2,f_v=1$ です。
 
-3の上では $T^2-2$ は法3で根を持たず、[整数環が単項生成されるときの素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) より $(3)$ は素イデアルで $e=1,f=2$ です。従って次の表を得ます。
+3の上では $T^2-2$ は法3で根を持たず、[整数環が単項生成されるときの素イデアル分解](../../ANF/ANF4/index.md#thm-anf4-monogenic-factorization) より $(3)$ は素イデアルで $e=1,f=2$ です。従って2の上では3が単元であり、3の上では $\sqrt2$ が単元です。後者は $(\sqrt2)^2=2$ で2が3の上の素イデアルに入らないことから分かります。各付値は
+
+$$
+\operatorname{ord}_{(\sqrt2)}(3/\sqrt2)=0-1=-1,\qquad
+\operatorname{ord}_{(3)}(3/\sqrt2)=1-0=1.
+$$
+
+第2節の [局所重みの定義](#def-diog1-place-weight) に代入すると次の表を得ます。
 
 | 素点 | $a_v(x)$ | $n_v$ |
 | --- | ---: | ---: |
@@ -130,7 +159,7 @@ $K=\mathbb Q(\sqrt2)$、$x=3/\sqrt2$ とします。[二次体の整数環](../.
 
 同じ有理数を $\mathbb Q$ と $\mathbb Q(i)$ の両方で測れるように、一般の数体拡大 $L/K$ でも値を比較します。
 
-$w$ が $v$ の上にあるとは、$L$ の素点 $w$ の絶対値を $K$ に制限すると素点 $v$ の絶対値になることです。有限素点では素イデアルの縮約、無限素点では埋め込みの制限に対応します。
+$L$ の素点 $w$ が $K$ の素点 $v$ の上にあることを $w\mid v$ と書きます。有限素点では $w$ に対応する素イデアルを $\mathcal O_K$ に縮約すると $v$ に対応する素イデアルになること、無限素点では $w$ を表す埋め込みを $K$ に制限すると $v$ を表す埋め込み（またはその複素共役）になることを意味します。この対応のもとで規格化した絶対値が等しくなることも、以下で示します。
 
 <a id="thm-diog1-weight-refinement"></a>
 
@@ -183,7 +212,7 @@ $$
 
 まず $K$ の $u$ 上の素点 $v$ に対応する埋め込み $K\to\Omega$ の個数を数えます。無限素点では実埋め込み一つ、または複素共役二つなので、個数は $n_v$ です。
 
-有限素点では、$K_v$ は $\mathbb Q_p$ の次数 $n_v$ の有限拡大です。標数0なので分離的であり、$\mathbb Q_p$ 上の埋め込み $K_v\to\Omega$ は $n_v$ 個あります。
+有限素点では、$K_v$ は第2節で確認した $\mathbb Q_p$ の次数 $n_v$ の有限拡大です。標数0なので分離的（各最小多項式に重根がない）であり、$\mathbb Q_p$ 上の埋め込み $K_v\to\Omega$ は $n_v$ 個あります。
 
 これを数えるには有限個の生成元を一つずつ加えれば十分です。各段階で最小多項式の次数だけ相異なる根が $\Omega$ にあり、各根が延長を一つ定めます。段階ごとの次数の積は全拡大次数です。
 
@@ -201,7 +230,7 @@ $$
 
 一方、それらを $L$ の素点 $w\mid v$ ごとに分けると各組は $n_w$ 個です。無限素点では共役対の制限、有限素点では絶対値の制限によって組分けされます。
 
-有限素点の値は基礎体の絶対値の一意延長、無限素点の値は通常の絶対値により $a_w|_K=a_v$ です。従って個数を比較すると
+有限素点について、$w$ を誘導する埋め込みを $L\to\Omega$ として選びます。その $K$ への制限は縮約した素イデアルに対応します。上で示した絶対値の同定を $L$ と $K$ の双方に適用すると、両方の値は同じ像の $p$ 進絶対値です。従って $a_w|_K=a_v$ です。無限素点では埋め込みを制限しても通常の絶対値は変わらず、複素共役の選択にも依存しません。従って個数を比較すると
 
 $$
 \sum_{w\mid v} n_w=n_v[L:K].
@@ -321,7 +350,7 @@ $\mathbb Q\subset\mathbb Q(\sqrt2)$ における2、3、7と実素点の局所�
 <!-- solution-start -->
 **詳細解答**
 
-第3節とB02で求めた分解から、2は $n_v=2$ の素点一つ、3も $n_v=2$ の素点一つ、7は $n_v=1$ の素点二つ。実素点も $n_v=1$ の素点二つです。
+第3節の計算と [B02の分解計算](#ex-diog1-b02) から、2は $n_v=2$ の素点一つ、3も $n_v=2$ の素点一つ、7は $n_v=1$ の素点二つ。実素点も $n_v=1$ の素点二つです。
 
 次数2で割ると順に $1,1,1/2+1/2,1/2+1/2$ です。[局所重みの保存](#thm-diog1-weight-refinement) の右辺は有理数体で全て1なので一致します。
 <!-- solution-end -->
@@ -332,7 +361,7 @@ $\mathbb Q\subset\mathbb Q(\sqrt2)$ における2、3、7と実素点の局所�
 
 - Level: C
 
-数体の有限拡大 $L/K$ と非零元 $x\in K$ に対し、固定した $K$ の素点 $v$ の正規化対数寄与が、上の素点の寄与の和に等しいことを示してください。さらに $K\subset L\subset E$ の二段階で同じ結論になることを示してください。
+数体の有限拡大 $L/K$ と非零元 $x\in K$ に対し、固定した $K$ の素点 $v$ の正規化対数寄与（$n_v\log_2 a_v(x)/[K:\mathbb Q]$）が、上の素点の同じ形式の寄与の和に等しいことを示してください。さらに $K\subset L\subset E$ の二段階で同じ結論になることを示してください。
 
 <!-- solution-start -->
 **詳細解答**
