@@ -252,7 +252,7 @@ $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下で�
 
 有限素点で $n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))$ とします（全て零なら0）。[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
 
-積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で非Archimedes三角不等式により $2^{Dh_v(A)}$ 以下。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
+積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で[非Archimedes三角不等式](../../../代数系/ANF/ANF9/index.md#prop-anf9-ultrametric) により $2^{Dh_v(A)}$ 以下。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
 
 ## 5. 跡乗数を局所球から選ぶ
 
