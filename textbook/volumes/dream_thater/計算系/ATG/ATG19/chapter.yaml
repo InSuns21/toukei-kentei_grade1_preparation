@@ -1,0 +1,19 @@
+id: ATG19
+title: "内部wireの圧縮：指定精度とエネルギーの減少"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG18","ATG11"]
+official_scope: []
+learning_objectives:
+  - "幅と質量の二乗評価を導く"
+  - "距離比較から補正付き置換を作る"
+  - "六地点の配置と次数復元の費用を評価する"
+  - "圧縮ブロックのエネルギーと負荷評価を導く"
+definitions: [{"id":"ATG19-DEF-01","name":"wireエネルギー"}]
+theorems: [{"id":"ATG19-LEM-01","name":"局所置換の二乗幅評価"},{"id":"ATG19-LEM-02","name":"六地点の距離二乗比較"},{"id":"ATG19-PROP-01","name":"圧縮ブロックの反復評価"}]
+canonical_examples: ["幅と質量","六地点の配置","次数復元"]
+problem_patterns: ["ATG19-A01","ATG19-A02","ATG19-A03","ATG19-A04","ATG19-B01","ATG19-B02","ATG19-B03","ATG19-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 5, review: 3 }

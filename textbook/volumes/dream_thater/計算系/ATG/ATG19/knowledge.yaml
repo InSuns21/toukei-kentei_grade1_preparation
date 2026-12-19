@@ -1,0 +1,30 @@
+chapter: ATG19
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG18","ATG11"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.wire-energy
+    name: "wireエネルギー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（wireエネルギー）"]
+    requires: ["arithmetic-tensor.trivalent-program"]
+  - id: arithmetic-tensor.motif-energy
+    name: "局所置換の二乗幅評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所置換の二乗幅評価）"]
+    requires: ["arithmetic-tensor.wire-energy","arithmetic-tensor.wire-templates"]
+  - id: arithmetic-tensor.six-site-comparison
+    name: "六地点の距離二乗比較"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（六地点の距離二乗比較）"]
+    requires: ["arithmetic-tensor.geodesic"]
+  - id: arithmetic-tensor.compression-block
+    name: "圧縮ブロックの反復評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（圧縮ブロックの反復評価）"]
+    requires: ["arithmetic-tensor.motif-energy","arithmetic-tensor.six-site-comparison","arithmetic-tensor.cube-test","arithmetic-tensor.lane-permutation"]

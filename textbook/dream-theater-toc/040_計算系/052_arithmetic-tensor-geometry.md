@@ -19,3 +19,5 @@
 16. [ATG16 跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合](textbook/volumes/dream_thater/計算系/ATG/ATG16/index.md)
 17. [ATG17 flat次元の帰納と計算の複製：帰納仮定と出力の区別](textbook/volumes/dream_thater/計算系/ATG/ATG17/index.md)
 18. [ATG18 置換時の精度伝播：局所置換を積にしたときの誤差・分母上界](textbook/volumes/dream_thater/計算系/ATG/ATG18/index.md)
+19. [ATG19 内部wireの圧縮：指定精度とエネルギーの減少](textbook/volumes/dream_thater/計算系/ATG/ATG19/index.md)
+20. [ATG20 開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価](textbook/volumes/dream_thater/計算系/ATG/ATG20/index.md)
