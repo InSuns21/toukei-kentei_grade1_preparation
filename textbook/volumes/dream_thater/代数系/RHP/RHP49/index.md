@@ -4,7 +4,13 @@
 
 [RHP28](../RHP28/index.md) と [RHP29](../RHP29/index.md) では、数体のコホモロジー群の位数を、その生成元数と指数に分けて評価しました。ここでは、その評価の適用条件を原典まで遡り、円分体に含まれるCM体の奇成分を扱う別経路と比較します。K1は旧稿における証明責務の名称であり、代数的K群の第1群 $K_1$ を意味しません。
 
-全虚数体 $L$（実数への体埋め込みを持たない数体）の次数を $d=[L:\mathbb Q]$、絶対判別式を $D=|\Delta_L|$、素数 $p$ 上の全有限素点の集合を $S$ とします。旧稿の経路では、[偶数次K群との同定](../RHP28/index.md#prop-rhp28-even-k-comparison) の仮定として、奇 $p$ なら $\mu_p\subset L$、$p=2$ なら $\mu_4\subset L$ を課します。$\mu_j$ は1の $j$ 乗根の群です。整数 $e\ge1$ に対し、$\mathbb Z_p(e+1)$ は $p$ 進整数環に円分指標の $(e+1)$ 乗で作用させるTate twistです。$G_{L,S}$ は $S$ の外で不分岐な最大拡大のGalois群です。比較したい群は
+全虚数体 $L$（実数への体埋め込みを持たない数体）の次数を $d=[L:\mathbb Q]$、絶対判別式を $D=|\Delta_L|$、素数 $p$ 上の全有限素点の集合を $S$ とします。
+
+旧稿の経路では、[偶数次K群との同定](../RHP28/index.md#prop-rhp28-even-k-comparison) の仮定として、奇 $p$ なら $\mu_p\subset L$、$p=2$ なら $\mu_4\subset L$ を課します。$\mu_j$ は1の $j$ 乗根の群です。
+
+整数 $e\ge1$ に対し、$\mathbb Z_p(e+1)$ は $p$ 進整数環に円分指標の $(e+1)$ 乗で作用させるTate twistです。
+
+$G_{L,S}$ は $S$ の外で不分岐な最大拡大のGalois群です。比較したい群は
 
 $$
 A=H^2(G_{L,S},\mathbb Z_p(e+1))
@@ -44,7 +50,11 @@ $$
 
 $i\ge2$ なら $h_2(i)\le i+2$、$p>2$ なら $h_p(i)\le i+3$ です。前者は $(i-1)/2\le i-1$、後者は $(i+2)/(2p-2)\le i+2$ と右辺が整数であることから従います。よって旧稿の $i+4$ は両方を支配します。$i=2$ なら $h_2=4,h_3=2$ です。大きな素数で成立するHurewicz同型を2や3へ無条件に使う必要はありません。
 
-ここで消去整数とは、群のすべての元を整数倍で零にする正整数です。$v_p(J)$ は正整数 $J$ を割り切る最大の $p$ 冪の指数です。有限Abel $p$ 群とは位数が $p$ の冪である可換有限群です。$pA=\{pa:a\in A\}$ とすると商 $A/pA$ は $p$ 倍で零になるので $\mathbb F_p=\mathbb Z/p$ 上のベクトル空間です。[生成元数と指数による位数評価](../RHP28/index.md#prop-rhp28-generator-exponent) により、その次元が最小生成元数です。写像の像だけを消去しても、元は核に残る可能性があります。
+ここで消去整数とは、群のすべての元を整数倍で零にする正整数です。$v_p(J)$ は正整数 $J$ を割り切る最大の $p$ 冪の指数です。有限Abel $p$ 群とは位数が $p$ の冪である可換有限群です。
+
+$pA=\{pa:a\in A\}$ とすると商 $A/pA$ は $p$ 倍で零になるので $\mathbb F_p=\mathbb Z/p$ 上のベクトル空間です。
+
+[生成元数と指数による位数評価](../RHP28/index.md#prop-rhp28-generator-exponent) により、その次元が最小生成元数です。写像の像だけを消去しても、元は核に残る可能性があります。
 
 <a id="prop-rhp49-valuation-budget"></a>
 <!-- formal-statement-start -->
@@ -91,7 +101,11 @@ $$
 
 旧稿で $u=id\ge4,Y=\log(2D)$ と置く理由は、次数と判別式だけに依存する上界を作るためです。以下は [絶対定数による条件付き一様評価](../RHP29/index.md#prop-rhp29-uniform-bound) の最終段を、個々の外部入力から区別した計算です。
 
-$H$ を [レベル3合同部分群](../RHP29/index.md#prop-rhp29-level-three)（法3の還元写像の核）、$I=[\mathrm{GL}_N(\mathcal O_L):H]$ をその指数、$T=|H_i(H,\mathbb Z)_{\rm tors}|$ を整数係数の第 $i$ ホモロジーのねじれ部分の位数とします。$\mathcal O_L$ は $L$ の整数環です。[有限指数移送による消去](../RHP29/index.md#prop-rhp29-transfer) により像は $IT$ で消去されます。$p=3$ で $I$ の3部分を捨ててはいけません。
+$H$ を [レベル3合同部分群](../RHP29/index.md#prop-rhp29-level-three)（法3の還元写像の核）、$I=[\mathrm{GL}_N(\mathcal O_L):H]$ をその指数とします。
+
+$T=|H_i(H,\mathbb Z)_{\rm tors}|$ を整数係数の第 $i$ ホモロジーのねじれ部分の位数とします。$\mathcal O_L$ は $L$ の整数環です。
+
+[有限指数移送による消去](../RHP29/index.md#prop-rhp29-transfer) により像は $IT$ で消去されます。$p=3$ で $I$ の3部分を捨ててはいけません。
 
 <a id="prop-rhp49-constant-check"></a>
 <!-- formal-statement-start -->
@@ -154,7 +168,13 @@ $$
 \log B\le u^5+u^{21}Y\le u^{23}Y.
 $$
 
-ここでは [レベル3合同部分群の指数評価](../RHP29/index.md#prop-rhp29-level-three) から $\log I\le dN^2\log3\le u^5$ を使い、$(s+1)^2\le u^8$ を掛けました。最後の不等式は $u^5\le2u^5Y\le u^{21}Y$ と $2\le u^2$ によります。[生成元数の一様評価と指数への帰着](../RHP28/index.md#prop-rhp28-uniform) と同じ根の条件を使います。奇 $p$ では $\mathbb Q(\mu_p)\subset L$ です。円分体の $\mathbb Q$ 上の基底と $L$ の円分体上の基底の積が $L$ の $\mathbb Q$ 上の基底になるので
+ここでは [レベル3合同部分群の指数評価](../RHP29/index.md#prop-rhp29-level-three) から $\log I\le dN^2\log3\le u^5$ を使い、$(s+1)^2\le u^8$ を掛けました。
+
+最後の不等式は $u^5\le2u^5Y\le u^{21}Y$ と $2\le u^2$ によります。
+
+[生成元数の一様評価と指数への帰着](../RHP28/index.md#prop-rhp28-uniform) と同じ根の条件を使います。奇 $p$ では $\mathbb Q(\mu_p)\subset L$ です。
+
+円分体の $\mathbb Q$ 上の基底と $L$ の円分体上の基底の積が $L$ の $\mathbb Q$ 上の基底になるので
 
 $$
 d=[L:\mathbb Q(\mu_p)](p-1).
