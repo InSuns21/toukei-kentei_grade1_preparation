@@ -1,0 +1,19 @@
+id: ATG20
+title: "開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG19","ATG18"]
+official_scope: []
+learning_objectives:
+  - "基底平均と高位座標を使って再梱包する"
+  - "共通座標の存在を二つの平均評価で導く"
+  - "補正重みを制御して参照負荷を半減する"
+  - "切断幅と二誤差の総和を評価する"
+definitions: [{"id":"ATG20-DEF-01","name":"再梱包の負荷条件"}]
+theorems: [{"id":"ATG20-LEM-01","name":"共通座標変換の平均評価"},{"id":"ATG20-THM-01","name":"再梱包後の負荷半減"}]
+canonical_examples: ["基底別負荷","二進文字の平均","負荷半減"]
+problem_patterns: ["ATG20-A01","ATG20-A02","ATG20-A03","ATG20-A04","ATG20-B01","ATG20-B02","ATG20-B03","ATG20-B04","ATG20-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 5, review: 3 }

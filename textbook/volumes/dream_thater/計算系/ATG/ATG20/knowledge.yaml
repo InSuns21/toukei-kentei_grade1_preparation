@@ -1,0 +1,24 @@
+chapter: ATG20
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG19","ATG18"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.repacking-load
+    name: "再梱包の負荷条件"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（再梱包の負荷条件）"]
+    requires: ["arithmetic-tensor.compression-block"]
+  - id: arithmetic-tensor.repacking-mixing
+    name: "共通座標変換の平均評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（共通座標変換の平均評価）"]
+    requires: ["arithmetic-tensor.repacking-load"]
+  - id: arithmetic-tensor.load-halving
+    name: "再梱包後の負荷半減"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（再梱包後の負荷半減）"]
+    requires: ["arithmetic-tensor.repacking-mixing","arithmetic-tensor.compression-block","arithmetic-tensor.prescribed-exponent-substitution"]
