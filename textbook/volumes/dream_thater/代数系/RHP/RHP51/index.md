@@ -145,7 +145,7 @@ $$
 
 [RHP46の点における成分消失条件](../RHP46/index.md#def-rhp46-component-condition) は、指定した素イデアル以下のすべての素イデアルに一つのイデアルが含まれるかを問う条件です。素イデアルは商環が整域となる真のイデアルです。ここでは原典と応用で環が異なるため、環準同型に沿ってこの条件を移す必要があります。
 
-Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。原典の第3.2節では、$P_{\mathcal S_1}$ を表現変形環の中でFrobenius特性多項式の係数が位相的に生成する部分環としています。$J_{\mathcal S_1}$ はこの部分環から指定のHecke環への写像の核です。普遍行列式変形環そのものと同一視するには別の根拠が要ります。仮定のもとで、そのイデアルを表現変形環へ拡大したものについて
+Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。原典の第3.2節では、Frobenius の作用行列 $M$ に対して [行列の特性多項式](../../../基礎科目/LA/LA4/index.md#def-la4-characteristic-polynomial) $\det(XI_n-M)$ を考えます。$P_{\mathcal S_1}$ は、その係数が表現変形環の中で位相的に生成する部分環です。$J_{\mathcal S_1}$ はこの部分環から指定のHecke環への写像の核です。普遍行列式変形環そのものと同一視するには別の根拠が要ります。仮定のもとで、そのイデアルを表現変形環へ拡大したものについて
 
 $$
 J_{\mathcal S_1}R_{\mathcal S_1}\subseteq Q
@@ -154,7 +154,15 @@ $$
 
 を得ます。原典の条件 (i)–(vi) には、$J_{\mathcal S_1}R_{\mathcal S_1}\subseteq\mathfrak p$、genericity、所定の補助素点における局所条件、残余表現のprimitive・Schur条件、円分拡大後の条件、$\ell>3$ と $\ell\nmid n$ が含まれます。ここで $n$ は表現の階数です。補助素点 $v$ の剰余体の位数を $q_v$ とします。補助素点の条件には、$\ell^N$ が $q_v-1$ をちょうど割る場合の $\ell^N>n$ も含まれます。
 
-例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。原典第4.2節には局所体の拡大次数が階数3では4より大きく、階数4では7より大きいという条件もあります。これは各 $\ell$ 上の素点で $[L_v^+:\mathbb Q_\ell]>n(n-1)/2+1$ を要求するためです。
+例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。
+
+原典第4.2節には局所体の拡大次数の条件もあります。各 $\ell$ 上の素点で
+
+$$
+[L_v^+:\mathbb Q_\ell]>\frac{n(n-1)}2+1
+$$
+
+を要求するため、階数3では4より大きく、階数4では7より大きいことが必要です。
 
 [原典のDefinition 3.7とTheorem 4.1](https://doi.org/10.1112/S0010437X20007484) では、各 $\ell$ 上の素点で指標が相異なるだけでなく、ある一つの慣性群の元で指標値が乗法的に独立であることを要求します。さらに商環が整域で、その分数体上の表現が絶対既約であることも必要です。
 
