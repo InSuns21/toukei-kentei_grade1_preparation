@@ -56,6 +56,9 @@ $H_{k-1}(M)$ は有限生成で、自由部分の Ext は零、有限巡回成�
 [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) はねじれ部分も同型に移すため、$D_M^{-1}$ と $e$ を合成して商へ降ろすと、$L\to\operatorname{Hom}(L,\mathbb Z)$ の同型が得られます。[cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) によれば、この同型は $x$ を $y\mapsto\lambda(y,x)$ に送ります。先の交換符号から $(-1)^k$ 倍すれば $x\mapsto\lambda(x,y)$ となり、これも同型です。
 <!-- proof-end -->
 
+<!-- definition-example-start: def-surg4-middle-pairing -->
+**定義の確認：球面の積。**
+
 直接例として $M=S^k\times S^k$ に積の向きを入れ、$a=[S^k\times\{v\}],b=[\{u\}\times S^k]$ を取ります。[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) で $L=\mathbb Za\oplus\mathbb Zb$ です。異なる点を固定した平行な球面は元とホモロジー同値で交わらないため $\lambda(a,a)=\lambda(b,b)=0$。二つの因子は一点で横断的に交わり、接基底を積の順に並べると正です。[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) から
 
 $$
@@ -69,7 +72,10 @@ $$
 \begin{pmatrix}0&1\\(-1)^k&0\end{pmatrix}
 $$
 
-で、行列式は $-(-1)^k$ です。このように両方の自己交叉が零で相互交叉が単位となる組を双曲対と呼びます。
+で、行列式は $-(-1)^k$ です。ここで $M$ は閉連結向き付き滑らかな偶数次元多様体であり、上の群はねじれを持ちません。整数係数の二つの類をこの基底で展開すれば、交叉数は行列による整数値の双線形評価になります。従って中間交叉格子の定義の条件を満たしています。
+<!-- definition-example-end -->
+
+このように両方の自己交叉が零で相互交叉が単位となる組を双曲対と呼びます。
 
 ## 3. 標構付き球面を消すための直交補空間
 
