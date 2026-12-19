@@ -315,7 +315,7 @@ $$
 EB=\operatorname{diag}(G(\alpha_1),\ldots,G(\alpha_n))E.
 $$
 
-$E$ は可逆なので行列式の乗法性から $\det B=\prod_iG(\alpha_i)$。商・余り座標への変換を戻す行列式は $a^m$ でした。従って [結果式の定義](#def-diog4-resultant) より
+$E$ は可逆なので[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative) から $\det B=\prod_iG(\alpha_i)$。商・余り座標への変換を戻す行列式は $a^m$ でした。従って [結果式の定義](#def-diog4-resultant) より
 
 $$
 \operatorname{Res}(F,G)=a^m\prod_iG(\alpha_i).
