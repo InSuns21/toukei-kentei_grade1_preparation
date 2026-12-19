@@ -1,0 +1,15 @@
+id: "ATG23"
+title: "タグ付き置換のrouting：wire長、切断した和、項分類"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG22","ATG18"]
+official_scope: []
+learning_objectives: ["輸送ポテンシャルの最大化点と一次変化を計算する","不一致球の局所置換とプローブによる費用減少を導く","全回の二誤差切断をセル別記述子で分離する","除外項の価格不足と保持項の輸送長上界を区別する"]
+definitions: [{"id":"ATG23-DEF-01","name":"輸送ポテンシャル"},{"id":"ATG23-DEF-02","name":"輸送記述子"}]
+theorems: [{"id":"ATG23-LEM-01","name":"不一致球の局所置換"},{"id":"ATG23-LEM-02","name":"輸送長の一様評価"},{"id":"ATG23-THM-01","name":"二誤差切断と輸送項の分類"}]
+canonical_examples: ["一次元最大化","ヒストグラム","セル別補正幅","層間長による分類"]
+problem_patterns: ["ATG23-A01","ATG23-A02","ATG23-A03","ATG23-A04","ATG23-B01","ATG23-B02","ATG23-B03","ATG23-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":10,"exercises":5,"review":3}

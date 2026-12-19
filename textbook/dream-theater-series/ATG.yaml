@@ -94,11 +94,11 @@ chapters:
     title: "正確な置換呼出しへの還元：local distance testの契約"
   - id: ATG23
     path: textbook/volumes/dream_thater/計算系/ATG/ATG23
-    status: planned
+    status: completed
     title: "タグ付き置換のrouting：wire長、切断した和、項分類"
   - id: ATG24
     path: textbook/volumes/dream_thater/計算系/ATG/ATG24
-    status: planned
+    status: completed
     title: "データ輸送の正しさと反復圧縮：回数・誤差の累積を評価"
   - id: ATG25
     path: textbook/volumes/dream_thater/計算系/ATG/ATG25

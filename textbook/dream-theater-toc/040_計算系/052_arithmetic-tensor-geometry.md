@@ -23,3 +23,5 @@
 20. [ATG20 開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価](textbook/volumes/dream_thater/計算系/ATG/ATG20/index.md)
 21. [ATG21 有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳](textbook/volumes/dream_thater/計算系/ATG/ATG21/index.md)
 22. [ATG22 正確な置換呼出しへの還元：local distance testの契約](textbook/volumes/dream_thater/計算系/ATG/ATG22/index.md)
+23. [ATG23 タグ付き置換のrouting：wire長、切断した和、項分類](textbook/volumes/dream_thater/計算系/ATG/ATG23/index.md)
+24. [ATG24 データ輸送の正しさと反復圧縮：回数・誤差の累積を評価](textbook/volumes/dream_thater/計算系/ATG/ATG24/index.md)
