@@ -2,11 +2,19 @@
 
 基底照合の後、AliceとBobの列には誤りが残り得ます。さらに [量子条件付き最小エントロピー](../QCR5/index.md#def-qcr5-min) が正でも、その列をそのまま鍵として使えるとは限りません。本講は二つの処理を分けます。まず公開通信で列の不一致を減らし、次に短い列へ写してEveの情報との相関を減らします。いずれも認証済みの公開通信を仮定し、公開値はEveが全て知るとします。
 
-全ての系は正の有限次元、対数の底は2です。$T(\rho,\sigma)=\|\rho-\sigma\|_1/2$ は[トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance)、$\|\cdot\|_1$ は[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm)です。$A\le B$ は $B-A$ が半正定値であること、$I_E$ は系 $E$ の恒等作用素、$\dagger$ は随伴を表します。
+全ての系は正の有限次元、対数の底は2です。[トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance)を $T$、[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm)を $\|\cdot\|_1$ と書きます。
+
+$$
+T(\rho,\sigma)=\|\rho-\sigma\|_1/2.
+$$
+
+$A\le B$ は $B-A$ が半正定値であること、$I_E$ は系 $E$ の恒等作用素、$\dagger$ は随伴を表します。
 
 ## 1. 情報整合：不一致を直すための公開通信
 
-例えば2ビット列の不一致を調べたいなら、パリティ（2を法とする和）を伝えると、不一致が奇数個か偶数個かを調べられます。位置までは分かりません。しかし伝えた値はEveにも分かります。そこで公開した全メッセージを一つの古典変数 $C$ として記録します。Aliceの値 $X=x$ と記録 $C=c$ の組を古典ラベルとすれば、[古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) を使えます。$(x,c)$ の確率を $p(x,c)$、その条件下のEveの密度演算子を $\rho_E^{x,c}$ とし、非正規化ブロックを $A_{x,c}=p(x,c)\rho_E^{x,c}$ と書きます。確率0の組ではブロックを0とします。
+例えば2ビット列の不一致を調べたいなら、パリティ（2を法とする和）を伝えると、不一致が奇数個か偶数個かを調べられます。位置までは分かりません。しかし伝えた値はEveにも分かります。そこで公開した全メッセージを一つの古典変数 $C$ として記録します。
+
+Aliceの値 $X=x$ と記録 $C=c$ の組を古典ラベルとすれば、[古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) を使えます。$(x,c)$ の確率を $p(x,c)$、その条件下のEveの密度演算子を $\rho_E^{x,c}$ とし、非正規化ブロックを $A_{x,c}=p(x,c)\rho_E^{x,c}$ と書きます。確率0の組ではブロックを0とします。
 
 <a id="def-qcr6-reconcile"></a>
 
@@ -23,7 +31,20 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-qcr6-reconcile -->
-**定義の確認**：$X$ を公平な2ビット列、$Y$ を高々1ビットだけ異なる列とし、Aliceが列全体を送るとします。Bobは受け取った列をそのまま $\widehat X$ とするので誤り確率は0です。公開記録は $C=X$、Eveの条件付き状態が常に $\rho_E$ なら、各 $x$ は確率 $1/4$ で、$C=X$ なので $p(x,c)=1/4$ は $c=x$ のとき、他のときは0です。従って $A_{x,x}=\rho_E/4$、$c\ne x$ なら $A_{x,c}=0$ です。非零の4ブロックは非負、総トレースは1です。確実に一致しても秘密性は全て失われます。
+**定義の確認**：$X$ を公平な2ビット列、$Y$ を高々1ビットだけ異なる列とし、Aliceが列全体を送るとします。Bobは受け取った列をそのまま $\widehat X$ とするので誤り確率は0です。
+
+公開記録は $C=X$ とします。Eveの条件付き状態が常に $\rho_E$ なら、各入力は確率 $1/4$ で、同時確率と非正規化ブロックは次のようになります。
+
+$$
+p(x,c)=
+\begin{cases}
+1/4 & (c=x),\\
+0 & (c\ne x),
+\end{cases}
+\qquad A_{x,c}=p(x,c)\rho_E.
+$$
+
+非零の4ブロックは非負で各トレースが $1/4$、総トレースは1です。確実に一致しても秘密性は全て失われます。
 <!-- definition-example-end -->
 
 より短く整合する例として、3ビット列で誤りが高々1箇所なら、Aliceが $x_1+x_3,\ x_2+x_3$ の2ビットを公開します。Bobが自分の列から計算した値との差は、誤りなしなら00、1番目なら10、2番目なら01、3番目なら11です。差が異なるので誤り位置を直せます。誤りが2箇所の場合は異なる誤り配置の差が一致し得るため、この保証はありません。
@@ -49,7 +70,23 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$C$ の値の集合を $\mathcal C$、その個数を $L_0\le L$ とします。公開後のEveの測定は $C=c$ ごとの [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) $(M_x^c)_x$ と表せます。実際、$CE$ 上で回答 $x$ を表す測定効果を $N_x$ と置き、$M_x^c=(\langle c|\otimes I_E)N_x(|c\rangle\otimes I_E)$ と定めます。任意の $v$ に対して $\langle v|M_x^c|v\rangle=\langle c,v|N_x|c,v\rangle\ge0$ であり、$\sum_xN_x=I_{CE}$ から $\sum_xM_x^c=I_E$ です。[量子情報付き推測確率](../QCR5/index.md#def-qcr5-guess) の目的関数は
+$C$ の値の集合を $\mathcal C$、その個数を $L_0\le L$ とします。公開後のEveの測定は $C=c$ ごとの [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) $(M_x^c)_x$ と表せます。
+
+実際、$CE$ 上で回答 $x$ を表す測定効果を $N_x$ と置き、次の圧縮を考えます。
+
+$$
+M_x^c=(\langle c|\otimes I_E)N_x(|c\rangle\otimes I_E).
+$$
+
+任意の $v$ に対して
+
+$$
+\langle v|M_x^c|v\rangle=\langle c,v|N_x|c,v\rangle\ge0
+$$
+
+であり、$\sum_xN_x=I_{CE}$ から $\sum_xM_x^c=I_E$ です。
+
+[量子情報付き推測確率](../QCR5/index.md#def-qcr5-guess) の目的関数は
 
 $$
 \sum_x\operatorname{Tr}\left[N_x
@@ -88,7 +125,11 @@ $$
 
 ## 2. 短い鍵に変換する
 
-[MCR3の2-universal ハッシュ族](../../MCR/MCR3/index.md#def-mcr3-two-universal) では、異なる入力の衝突確率が出力集合の逆数以下になるよう写像を抽選しました。例えば長さ $n$ の2進列に、各成分が独立公平な $\ell\times n$ のランダム行列を掛けます（演算は2を法とします）。異なる入力の差 $v$ には $v_i=1$ となる座標 $i$ があり、行の他の成分を固定しても第 $i$ 成分を変えると内積が反転します。従って各行との積は公平ビットで、独立な $\ell$ 行が全て0になる確率は $2^{-\ell}$ です。
+[MCR3の2-universal ハッシュ族](../../MCR/MCR3/index.md#def-mcr3-two-universal) では、異なる入力の衝突確率が出力集合の逆数以下になるよう写像を抽選しました。
+
+例えば長さ $n$ の2進列に、各成分が独立公平な $\ell\times n$ のランダム行列を掛けます（演算は2を法とします）。異なる入力の差 $v$ には $v_i=1$ となる座標 $i$ があり、行の他の成分を固定しても第 $i$ 成分を変えると内積が反転します。
+
+従って各行との積は公平ビットで、独立な $\ell$ 行が全て0になる確率は $2^{-\ell}$ です。
 
 短い鍵を作るときは、写像を選ぶ乱数（種）を公開しても出力がEveにとって一様に近くなることを要求します。近さは [トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance) で測ります。
 
@@ -139,7 +180,20 @@ $m=2^{-k}$、$M=2^\ell$ と書きます。[条件付き最小エントロピー�
 
 $\sigma$ の核に属する $v$ について $0\le\langle v|A_x|v\rangle\le0$ なので $\sqrt{A_x}v=0$、従って $A_xv=0$。全ブロックは $\sigma$ の台（正の固有値の空間）に載ります。以下の逆べきはこの台に制限します。
 
-$\sigma$ の台上で正の固有値を $s_a$、対応する正規直交固有ベクトルを $|a\rangle$ とします。実数 $r$ に対し $\sigma^r=\sum_a s_a^r|a\rangle\langle a|$ とし、以下の恒等作用素もこの台上のものです。$T_x=\sigma^{-1/4}A_x\sigma^{-1/4}$ と置きます。任意の $v$ に対して $\langle v|T_x|v\rangle=\langle \sigma^{-1/4}v|A_x|\sigma^{-1/4}v\rangle\ge0$ なので非負です。トレースの巡回性と $\sigma^{-1/2}A_x\sigma^{-1/2}\le mI$ より
+$\sigma$ の台上で正の固有値を $s_a$、対応する正規直交固有ベクトルを $|a\rangle$ とします。実数 $r$ に対し
+
+$$
+\sigma^r=\sum_a s_a^r|a\rangle\langle a|
+$$
+
+とし、以下の恒等作用素もこの台上のものです。$T_x=\sigma^{-1/4}A_x\sigma^{-1/4}$ と置きます。任意の $v$ に対して
+
+$$
+\langle v|T_x|v\rangle
+=\langle \sigma^{-1/4}v|A_x|\sigma^{-1/4}v\rangle\ge0
+$$
+
+なので非負です。トレースの巡回性と $\sigma^{-1/2}A_x\sigma^{-1/2}\le mI$ より
 
 $$
 \operatorname{Tr}T_x^2
@@ -162,7 +216,16 @@ B_{f,j}=\sum_x
 \left(\mathbf1_{h_f(x)=j}-\frac1M\right)T_x.
 $$
 
-自己共役 $D_{f,j}$ の符号作用素 $U$ を、正固有空間で $+1$、負で $-1$、核で0とします。すると $\|D_{f,j}\|_1=\operatorname{Tr}(UD_{f,j})$。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) の固有値表示です。$D_{f,j}=\sigma^{1/4}B_{f,j}\sigma^{1/4}$ なので、トレースの巡回性から $\operatorname{Tr}(UD_{f,j})=\operatorname{Tr}[(\sigma^{1/4}U\sigma^{1/4})B_{f,j}]$ です。両因子は自己共役です。行列成分に[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を適用すると
+自己共役 $D_{f,j}$ の符号作用素 $U$ を、正固有空間で $+1$、負で $-1$、核で0とします。すると $\|D_{f,j}\|_1=\operatorname{Tr}(UD_{f,j})$。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) の固有値表示です。
+
+$D_{f,j}=\sigma^{1/4}B_{f,j}\sigma^{1/4}$ なので、トレースの巡回性から
+
+$$
+\operatorname{Tr}(UD_{f,j})
+=\operatorname{Tr}[(\sigma^{1/4}U\sigma^{1/4})B_{f,j}]
+$$
+
+です。両因子は自己共役です。行列成分に[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を適用すると
 
 $$
 \|D_{f,j}\|_1^2
@@ -253,7 +316,13 @@ $$
 V_{f,x}=\frac{|h_f(x),f\rangle\langle x|\otimes I_E}{\sqrt{|\mathcal F|}}
 $$
 
-と置くと、出力は $\sum_{f,x}V_{f,x}\rho V_{f,x}^\dagger$ です。各 $V_{f,x}^\dagger V_{f,x}=|x\rangle\langle x|\otimes I_E/|\mathcal F|$ なので総和は $I_{XE}$ となります。[Kraus表示からの完全正値性とトレース保存条件](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp) により、この写像は量子チャネルです。
+と置くと、出力は $\sum_{f,x}V_{f,x}\rho V_{f,x}^\dagger$ です。各作用素について
+
+$$
+V_{f,x}^\dagger V_{f,x}=|x\rangle\langle x|\otimes I_E/|\mathcal F|
+$$
+
+なので総和は $I_{XE}$ となります。[Kraus表示からの完全正値性とトレース保存条件](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp) により、この写像は量子チャネルです。
 
 [トレース距離のデータ処理不等式](../../../応用系/QINF/QINF11/index.md#thm-qinf11-trace-contractivity) により出力状態の距離は $\eta$ 以下です。さらに鍵を部分トレースしても距離は $\eta$ 以下で、一様鍵を付けても増えません。実際、$M=2^\ell$ とし、差 $V$ の固有値を $v_i$ とすると、$\tau_K\otimes V$ の固有値は $v_i/M$ が各 $M$ 個ずつ現れます。
 
@@ -317,7 +386,7 @@ Aliceの和は $1+0+1=0$（2を法とする）、Bobの和は $1+0+0=1$ なの�
 <!-- solution-start -->
 **詳細解答**
 
-[量子情報付き leftover hash lemma](#thm-qcr6-leftover) より 保証された上界を目標以下にするには $\frac12 2^{(\ell-80)/2}\le2^{-11}$ とします。両辺の底2の対数を取ると $-1+(\ell-80)/2\le-11$、従って $\ell\le60$。最大は60ビットです。
+[量子情報付き leftover hash lemma](#thm-qcr6-leftover) より、保証された上界を目標以下にするには $\frac12 2^{(\ell-80)/2}\le2^{-11}$ とします。両辺の底2の対数を取ると $-1+(\ell-80)/2\le-11$、従って $\ell\le60$。最大は60ビットです。
 <!-- solution-end -->
 
 <a id="qcr6-a04"></a>
