@@ -1,0 +1,26 @@
+chapter: SURG1
+scope: dream-theater
+coverage: complete
+prerequisites: [CBO1]
+forward_references: [atop.fundamental-group]
+concepts:
+  - id: surg.surgery-data
+    name: 手術データ
+    kind: definition
+    introduction: formal
+    requires: [mors.normal-framing, mors.framing-product, mors.boundary-surgery]
+  - id: surg.trace
+    name: 手術跡
+    kind: definition
+    introduction: formal
+    requires: [surg.surgery-data, cbo.oriented-cobordism, mors.handle]
+  - id: surg.trace-boundary
+    name: 手術跡の境界と逆手術
+    kind: theorem
+    introduction: formal
+    requires: [surg.trace, mors.handle-boundary-surgery, mors.dual-handle]
+  - id: surg.standard-sphere-surgery
+    name: 標準球面の積手術
+    kind: proposition
+    introduction: formal
+    requires: [surg.surgery-data, surg.trace-boundary]

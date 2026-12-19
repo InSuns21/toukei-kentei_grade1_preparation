@@ -1,0 +1,23 @@
+id: SURG2
+title: "手術と基本群・低次ホモトピー群"
+volume: foundations
+status: supplementary
+prerequisites: [SURG1, CBO2, ATOP7]
+official_scope: []
+learning_objectives:
+  - 芯への縮約と正逆の相対円板を説明できる
+  - 基本群の正規閉包による商を導出できる
+  - 長完全列から低次ホモトピー群の安定範囲を導出できる
+  - 単連結で十分低次の手術の核を計算できる
+definitions: []
+theorems:
+  - { id: SURG2-THM-01, name: 手術跡と基本群の変化 }
+  - { id: SURG2-LEM-01, name: 手術跡の相対ホモトピーの消滅範囲 }
+  - { id: SURG2-THM-02, name: 低次ホモトピー群の安定範囲 }
+  - { id: SURG2-THM-03, name: 単連結低次手術の核 }
+canonical_examples: [積の円周を消す手術, 余次元2の反例]
+problem_patterns: [SURG2-A01, SURG2-A02, SURG2-A03, SURG2-A04, SURG2-B01, SURG2-B02, SURG2-B03, SURG2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

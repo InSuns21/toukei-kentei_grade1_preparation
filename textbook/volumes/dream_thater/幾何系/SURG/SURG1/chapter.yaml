@@ -1,0 +1,22 @@
+id: SURG1
+title: "標構付き球面の手術と手術跡"
+volume: foundations
+status: supplementary
+prerequisites: [CBO1]
+official_scope: []
+learning_objectives:
+  - 標構付き球面の近傍と貼付座標を検証できる
+  - 手術跡と正逆のハンドル指数を導出できる
+  - 標準球面の積手術と逆手術を再構成できる
+definitions:
+  - { id: SURG1-DEF-01, name: 手術データ }
+  - { id: SURG1-DEF-02, name: 手術跡 }
+theorems:
+  - { id: SURG1-THM-01, name: 手術跡の境界と逆手術 }
+  - { id: SURG1-PROP-01, name: 標準球面の積手術 }
+canonical_examples: [標準球面の円周手術, 余次元1の手術]
+problem_patterns: [SURG1-A01, SURG1-A02, SURG1-A03, SURG1-A04, SURG1-B01, SURG1-B02, SURG1-B03, SURG1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
