@@ -3,3 +3,5 @@
 
 1. [DIOG1 絶対値の規格化と積公式](textbook/volumes/dream_thater/代数系/DIOG/DIOG1/index.md)
 2. [DIOG2 射影高さと数体拡大不変性](textbook/volumes/dream_thater/代数系/DIOG/DIOG2/index.md)
+3. [DIOG3 Northcottの有限性とKroneckerの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG3/index.md)
+4. [DIOG4 多項式の高さ・Mahler測度・結果式](textbook/volumes/dream_thater/代数系/DIOG/DIOG4/index.md)

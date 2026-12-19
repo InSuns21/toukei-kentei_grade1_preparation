@@ -1,0 +1,26 @@
+chapter: DIOG3
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG2, DIOG1, FLD1, FLD2, RNG4, ANF1]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.local-coefficient-product
+    name: 有限素点での係数最大値の乗法性
+    kind: lemma
+    introduction: formal
+    requires: [diophantine-geometry.place-weight]
+  - id: diophantine-geometry.minimal-height
+    name: 最小多項式の高さ公式と係数評価
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.local-coefficient-product, diophantine-geometry.projective-height, algebra.minimal-polynomial, algebra.primitive-polynomial, diophantine-geometry.weight-refinement]
+  - id: diophantine-geometry.northcott
+    name: Northcottの有限性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.minimal-height, diophantine-geometry.height-invariance]
+  - id: diophantine-geometry.kronecker
+    name: Kroneckerの定理
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.northcott]

@@ -1,0 +1,22 @@
+id: DIOG3
+title: "Northcottの有限性とKroneckerの定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG2, DIOG1, FLD1, FLD2, RNG4, ANF1]
+official_scope: []
+learning_objectives:
+  - "最小多項式の係数最大値と高さを局所絶対値から結び付けられる"
+  - "次数と高さの制限からNorthcottの有限性を証明できる"
+  - "高さ0の代数的数を累乗列の有限性から特徴付けられる"
+definitions: []
+theorems:
+  - { id: DIOG3-LEM-01, name: "有限素点での係数最大値の乗法性" }
+  - { id: DIOG3-THM-01, name: "最小多項式の高さ公式と係数評価" }
+  - { id: DIOG3-THM-02, name: "Northcottの有限性" }
+  - { id: DIOG3-THM-03, name: "Kroneckerの定理" }
+canonical_examples: ["2T²−1 の高さ","次数と高さの制限の反例","1の根"]
+problem_patterns: [DIOG3-A01, DIOG3-A02, DIOG3-A03, DIOG3-A04, DIOG3-B01, DIOG3-B02, DIOG3-B03, DIOG3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
