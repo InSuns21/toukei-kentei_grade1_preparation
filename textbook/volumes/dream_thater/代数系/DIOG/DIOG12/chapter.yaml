@@ -1,0 +1,21 @@
+id: DIOG12
+title: "S単数方程式の有限性"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG9, DIOG11]
+official_scope: []
+learning_objectives:
+  - "最大座標を和で置き換え局所線形形式積を計算する"
+  - "非退化性の意味と必要性を確認する"
+  - "部分空間定理と帰納法から非退化解の有限性を証明する"
+  - "有限性と実際の列挙を区別する"
+definitions:
+  - { id: DIOG12-DEF-01, name: "非退化S単数方程式の解" }
+theorems:
+  - { id: DIOG12-THM-01, name: "非退化S単数方程式の有限性" }
+canonical_examples: ["二変数の局所積", "退化解の無限族", "縮約と比の固定"]
+problem_patterns: [DIOG12-A01, DIOG12-A02, DIOG12-A03, DIOG12-A04, DIOG12-B01, DIOG12-B02, DIOG12-B03, DIOG12-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

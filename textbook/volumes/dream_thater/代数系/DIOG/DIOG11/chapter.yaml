@@ -1,0 +1,24 @@
+id: DIOG11
+title: "Schmidt部分空間定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG3, DIOG10, FLD0]
+official_scope: []
+learning_objectives:
+  - "局所線形形式積の不変性と独立性を確認する"
+  - "Schmidt部分空間定理の仮定と結論を説明する"
+  - "指数の有限離散化とねじれ高さへの帰着を再現する"
+  - "外部定理の役割と独立性の必要性を説明する"
+definitions:
+  - { id: DIOG11-DEF-01, name: "局所線形形式積" }
+  - { id: DIOG11-DEF-02, name: "ねじれ高さ" }
+  - { id: DIOG11-DEF-03, name: "真の線形部分空間" }
+theorems:
+  - { id: DIOG11-THM-01, name: "Schmidt部分空間定理" }
+  - { id: DIOG11-THM-02, name: "パラメータ付き部分空間定理" }
+canonical_examples: ["局所比の計算", "指数の離散化", "独立性を外した反例"]
+problem_patterns: [DIOG11-A01, DIOG11-A02, DIOG11-A03, DIOG11-A04, DIOG11-B01, DIOG11-B02, DIOG11-B03, DIOG11-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

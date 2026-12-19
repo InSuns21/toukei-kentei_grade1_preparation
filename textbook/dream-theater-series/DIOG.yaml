@@ -46,11 +46,11 @@ chapters:
     title: "Thue方程式とRothの適用：有理近似への変換・例外の有限性"
   - id: DIOG11
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG11
-    status: planned
+    status: completed
     title: "Schmidt部分空間定理：正確な仮定と線形形式積、部分空間の例、証明の核心と外部補題"
   - id: DIOG12
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG12
-    status: planned
+    status: completed
     title: "S単数方程式の有限性：部分空間定理の適用と退化解の処理"
   - id: DIOG13
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG13

@@ -1,0 +1,31 @@
+chapter: DIOG11
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG3, DIOG10, FLD0]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.local-linear-form-product
+    name: 局所線形形式積
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.projective-height]
+  - id: diophantine-geometry.proper-linear-subspace
+    name: 真の線形部分空間
+    kind: definition
+    introduction: formal
+    requires: [linear.linear-subspace, linear.subspace-test-over-field]
+  - id: diophantine-geometry.twisted-height
+    name: ねじれ高さ
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.projective-height]
+  - id: diophantine-geometry.parametric-subspace-theorem
+    name: パラメータ付き部分空間定理
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.twisted-height, diophantine-geometry.proper-linear-subspace]
+  - id: diophantine-geometry.schmidt-subspace-theorem
+    name: Schmidt部分空間定理
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.local-linear-form-product, diophantine-geometry.parametric-subspace-theorem, diophantine-geometry.northcott]
