@@ -1,0 +1,19 @@
+id: ATG22
+title: "正確な置換呼出しへの還元：local distance testの契約"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG21","ATG11","ATG17"]
+official_scope: []
+learning_objectives:
+  - "タグ付き置換と短い履歴の検証を構成する"
+  - "圧縮の精度を維持して正確な置換呼出しへ還元する"
+  - "局所距離テストの不一致度を定義し符号付き変位を読む"
+  - "プローブによる距離変化をBregmanダイバージェンスで評価する"
+definitions: [{"id":"ATG22-DEF-01","name":"タグ付き置換"},{"id":"ATG22-DEF-02","name":"局所距離テストの不一致度"},{"id":"ATG22-DEF-03","name":"Bregmanダイバージェンス"}]
+theorems: [{"id":"ATG22-LEM-01","name":"短い履歴のパケット検証"},{"id":"ATG22-THM-01","name":"一段の圧縮と正確な置換への還元"},{"id":"ATG22-LEM-02","name":"局所平坦化による符号付き変位の読取り"},{"id":"ATG22-THM-02","name":"プローブによる距離変化の強制"}]
+canonical_examples: ["タグの検証","循環配布","符号付き変位","プローブ費用"]
+problem_patterns: ["ATG22-A01","ATG22-A02","ATG22-A03","ATG22-A04","ATG22-B01","ATG22-B02","ATG22-B03","ATG22-B04","ATG22-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 5, review: 3 }
