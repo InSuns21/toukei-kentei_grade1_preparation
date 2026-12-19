@@ -4,7 +4,7 @@
 
 [AQG39の振幅の符号による条件付き有限次元性](../AQG39/index.md#prop-aqg39-sign-contradiction)では、有限の因果ダイヤモンドの物理空間が有限次元になるための条件を調べました。本講はその条件が満たされた場合の帰結と、反射境界を持つ反 de Sitter（AdS）時空のエネルギー制限を分けて扱います。[原論文 §5.2](https://arxiv.org/html/2611.34924v1#S5.SS2) の式(5.39)–(5.49)に対応します。
 
-$H_{\mathscr D}$ は非零有限次元Hilbert空間、$S=\widehat{\mathscr A}/(4G_N\hbar)$ は $0\le S\le s_*I$ を満たす自己共役作用素とします。$G_N,\hbar>0$ です。重み $e^{-S}$ のトレースを $Z_{\mathscr D}$、規格化した正作用素を $\rho_{\mathscr D}$ と書きます。正作用素をトレース1に規格化したものは量子状態の密度作用素です。
+$H_{\mathscr D}$ は非零有限次元Hilbert空間、$S=\widehat{\mathscr A}/(4G_N\hbar)$ は $0\le S\le s_*I$ を満たす自己共役作用素とします。$G_N,\hbar>0$ です。重み $e^{-S}$ のトレースを $Z_{\mathscr D}$、規格化した正作用素を $\rho_{\mathscr D}$ と書きます。正でトレース1の作用素は[密度作用素](../../../解析系/VN/VN5/index.md#def-vn5-density-operator)です。内積は第二変数で線形とし、$\mathcal L(H)$ は空間 $H$ 上の全有界線形作用素とします。$E_S(J)$ は[射影値測度](../../../解析系/QM/QM3/index.md#def-qm3-pvm)による面積帯 $J$ への直交射影です。
 
 <a id="prop-aqg40-area-spectrum"></a>
 
@@ -29,7 +29,7 @@ $$
 
 ### 証明の見取り図
 
-有限次元の自己共役作用素を正規直交固有基底で表すと、重みも同じ基底で対角化されます。各固有ベクトルが一個ずつ正の重みを持ちます。
+[自己共役作用素のスペクトル定理](../../../解析系/QM/QM6/index.md#thm-qm6-unbounded-self-adjoint-spectral)を有限次元の場合に使い、正規直交固有基底で表すと、重みも同じ基底で対角化されます。各固有ベクトルが一個ずつ正の重みを持ちます。
 
 <!-- proof-start -->
 ### 証明
@@ -49,7 +49,13 @@ Z_{\mathscr D}\operatorname{Tr}(\rho_{\mathscr D}e^S)
 $$
 <!-- proof-end -->
 
-面積 $\mathscr A_j=4G_N\hbar s_j$ はこの空間では有限種類です。例えば $S=\operatorname{diag}(0,\log2,\log2)$ なら $Z_{\mathscr D}=1+1/2+1/2=2$、$\rho_{\mathscr D}=\operatorname{diag}(1/2,1/4,1/4)$ です。面積0の確率も面積 $4G_N\hbar\log2$ の確率も $1/2$ です。面積固有値の重複度を数え忘れてはいけません。
+面積 $\mathscr A_j=4G_N\hbar s_j$ はこの空間では有限種類です。例えば $H_{\mathscr D}=\mathbb C^3$ の標準正規直交基底で $S=\operatorname{diag}(0,\log2,\log2)$ とします。対角成分は非負の実数であり、$S$ は自己共役で $0\le S\le (\log2)I$ です。$Z_{\mathscr D}=1+1/2+1/2=2$ なので
+
+$$
+\rho_{\mathscr D}=\operatorname{diag}(1/2,1/4,1/4).
+$$
+
+この行列は自己共役で、任意の $x=(x_1,x_2,x_3)$ について $\langle x,\rho_{\mathscr D}x\rangle=|x_1|^2/2+|x_2|^2/4+|x_3|^2/4\ge0$、トレースは $1$ です。面積0の確率も面積 $4G_N\hbar\log2$ の確率も $1/2$ です。面積固有値の重複度を数え忘れてはいけません。
 
 この離散性は選んだ有限ダイヤモンド内での結果です。サイズを拡大した空間の合併や無切断の面積作用素の全スペクトルについては別途検討が必要です。また離散スペクトルだけから有限次元性は従いません。
 
@@ -64,7 +70,7 @@ $$
 
 実際 $P_kU_\eta=e^{i\eta s_k/(2\pi)}P_k$、$U_\eta^\dagger P_j=e^{-i\eta s_j/(2\pi)}P_j$ です。全ての非対角ブロックが零ならブースト後も $R$ は不変です。従って非零の応答があれば、異なる面積を結ぶ非零のブロックが存在します。逆に非零ブロックがあっても、特定の $\eta$ では位相が一致したり、特定の状態で期待値が相殺したりすることがあります。
 
-[AQG38の非零準備状態からの射影された生成空間](../AQG38/index.md#prop-aqg38-preparation-span)が成立すると仮定します。観測量の表現を $\pi$、代数の元を $X$ と書きます。異なる面積間の非零ブロック $P_kRP_j$ に対し、全ての準備ベクトルで
+[AQG38の非零準備状態からの射影された生成空間](../AQG38/index.md#prop-aqg38-preparation-span)が成立すると仮定します。観測量の表現を $\pi$、代数の元を $X$、非零の単位準備ベクトルを $\psi$ と書きます。ここでは $\pi$ の像の強閉包が $\mathcal L(H_{\mathscr D})$ であると仮定し、引用した命題を $P=I$ に対して適用します。従って $\pi(X)\psi$ は全空間で稠密であり、有界な射影 $P_j$ を掛けた集合は $P_jH_{\mathscr D}$ に稠密です。$\psi$ が最初から面積帯 $j$ に属する必要はありません。異なる面積間の非零ブロック $P_kRP_j$ に対し、全ての準備ベクトルで
 
 $$
 P_kRP_j\pi(X)\psi=0
@@ -74,22 +80,30 @@ $$
 
 従って式(5.41)のような面積間遷移を実現する準備が存在します。
 
-例えば $S=\operatorname{diag}(0,1)$、$R=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ なら $\eta=\pi$ で上右成分は $-i$、下左成分は $i$ になります。対角作用素ではこの変化は起きません。
+例えば標準正規直交基底で $S=\operatorname{diag}(0,1)$、$R=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ とします。$\eta=\pi$ では $U_\eta=\operatorname{diag}(1,i)$ なので
+
+$$
+U_\eta R U_\eta^\dagger=\begin{pmatrix}0&-i\\i&0\end{pmatrix}.
+$$対角作用素ではこの変化は起きません。
 
 ## 3. AdS境界のエネルギーと零になるはずの振幅
 
-境界の時間発展を生成する自己共役Hamiltonianを $H_\partial$、その有限な下界を $E_0$ とします。反射境界により境界での時間発展を扱う設定です。逆温度 $\beta>0$ はエネルギーの逆数の単位を持ち、原論文の半周期に対応する作用素は
+境界Hilbert空間を $H$、その時間発展を生成する自己共役Hamiltonianを $H_\partial$、その有限な下界を $E_0$ とします。$H_\partial$ 自体は非有界でも構いません。反射境界により境界での時間発展を扱う設定です。逆温度 $\beta>0$ はエネルギーの逆数の単位を持ち、原論文の半周期に対応する作用素は
 
 $$
 C=\exp[-\beta(H_\partial-E_0 I)/2],\qquad
 W=C^\dagger C=e^{-\beta(H_\partial-E_0 I)} .
 $$
 
-スペクトル上で $0<W\le I$（厳密な正とは核が零という意味で、正の一様下界を意味しません）。境界Hilbert空間の正規直交基底 $(u_i)$ に対し $w_i=\langle u_i,Wu_i\rangle$ と置きます。
+[自己共役作用素の Borel 関数計算](../../../解析系/QM/QM6/index.md#def-qm6-borel-functional-calculus)で $E\ge E_0$ なら $0<e^{-\beta(E-E_0)}\le1$ なので、$C,W$ は全空間上の有界作用素であり $0<W\le I$ です（厳密な正とは核が零という意味で、正の一様下界を意味しません）。境界Hilbert空間の正規直交基底 $(u_i)$ に対し $w_i=\langle u_i,Wu_i\rangle$ と置きます。
 
-前節の有限ダイヤモンドで異なる面積が存在し、面積帯 $J$ がその一部だけを含むとします。面積固有基底を $(e_a)_{a=1}^n$、密度作用素の対角成分を $v_a>0$ とすれば、$\sum_a v_a=1$ です。帯に入る確率 $p=\sum_{a:s_a\in J}v_a$ は $0<p<1$ です。
+前節の有限ダイヤモンドで異なる面積が存在し、面積帯 $J$ がその一部だけを含むとします。面積固有基底を $(e_a)_{a=1}^n$ とし、ここでは重複度を含めて $Se_a=s_a e_a$ と添字を振り直します。[有限次元の面積分解と熱的重み](#prop-aqg40-area-spectrum)から密度作用素の対角成分は $v_a=e^{-s_a}/Z_{\mathscr D}>0$ であり、$\sum_a v_a=1$ です。帯に入る確率 $p=\sum_{a:s_a\in J}v_a$ は $0<p<1$ です。
 
-ダイヤモンド側の挿入を $E_S(J)-pI$ とすると、期待値は零です。境界側とダイヤモンド側が独立に時間発展し、振幅が積に分解されるなら、有限個の対 $(i,a)$ の集合 $F$ に対する振幅は
+$\mathbf1_J(s)$ は $s\in J$ のとき1、それ以外は0となる指示関数です。ダイヤモンド側の挿入を $E_S(J)-pI$ とすると、各基底での期待値を足して
+
+$$
+\operatorname{Tr}(\rho_{\mathscr D}(E_S(J)-pI))=\sum_a v_a\mathbf1_J(s_a)-p\sum_a v_a=0.
+$$境界側とダイヤモンド側が独立に時間発展し、振幅が積に分解されるなら、有限個の対 $(i,a)$ の集合 $F$ に対する振幅は
 
 $$
 T_F=\sum_{(i,a)\in F}w_i v_a(\mathbf1_J(s_a)-p).
@@ -147,7 +161,13 @@ $$
 
 ## 4. 熱的トレースから有限エネルギー帯を数える
 
-正作用素のトレースは正規直交系の有限部分和の上限として定められ、有限ならトレース級です。境界側で前節の貼り合わせが成立すれば
+正作用素のトレースは正規直交系の有限部分和の上限として定められ、有限ならトレース級です。可分空間での基底和による定義は[標準トレース](../../../解析系/VN/VN5/index.md#thm-vn5-standard-bh-trace)で学びました。一般の基底でも、有限集合の包含順の非負和として扱えます。実際、任意の有限正規直交系 $(x_k)$ に対し、完全正規直交基底 $(u_i)$ で $W^{1/2}x_k$ を展開すると
+
+$$
+\sum_k\langle x_k,Wx_k\rangle=\sum_i\sum_k|\langle W^{1/2}u_i,x_k\rangle|^2\le\sum_i\|W^{1/2}u_i\|^2=\sum_i w_i.
+$$
+
+最後の不等号は有限正規直交系への直交射影でノルムが増えないことによります。逆向きは基底の有限部分集合を取ればよいので、基底和と上限は一致します。境界側で前節の貼り合わせが成立すれば
 
 $$
 Z_\beta=\operatorname{Tr}e^{-\beta(H_\partial-E_0 I)}<\infty.
@@ -198,7 +218,7 @@ $$
 
 ## 5. 基底状態から生成する境界代数
 
-原論文(5.47)–(5.49)はさらに境界観測量の代数を調べます。境界のvon Neumann代数 $\mathcal M$ は有界作用素の単位的な随伴閉代数で、強作用素位相で閉じています。$H_\partial$ の有界スペクトル関数が $\mathcal M$ に属すると仮定します。最低固有値の射影 $Q_0$ は有限階数で $\mathcal M$ に属します。
+原論文(5.47)–(5.49)はさらに境界観測量の代数を調べます。境界の[von Neumann代数](../../../解析系/VN/VN2/index.md#def-vn2-von-neumann-algebra) $\mathcal M$ は有界作用素の単位的な随伴閉代数で、[二重可換子定理](../../../解析系/VN/VN2/index.md#thm-vn2-bicommutant)により強作用素位相でも閉じています。強収束とは各ベクトルへの作用がノルム収束することです。$H_\partial$ の有界スペクトル関数が $\mathcal M$ に属すると仮定します。最低固有値の射影 $Q_0$ は有限階数で $\mathcal M$ に属します。
 
 角の代数とは異なり、$Q_0$ の像の全ての行列を最初から観測できるとは仮定しません。$Q_0\mathcal M Q_0$ の非零射影の中で階数が最小のものを $P_0$ と取ります。
 
@@ -223,7 +243,13 @@ $$
 <!-- proof-start -->
 ### 証明
 
-もし $P_0\mathcal M P_0$ にスカラーでない自己共役作用素 $A$ があれば、$P_0H$ 上の異なる固有値を一つ選んで固有射影を取れます。有限次元なのでこの射影は $A$ と単位 $P_0$ の多項式で書け、代数に属します。階数は0より大きく $\operatorname{rank}P_0$ より小さいので矛盾です。任意の作用素は自己共役な実部と虚部の和で表せるため $P_0\mathcal M P_0=\mathbb CP_0$ です。
+もし $P_0\mathcal M P_0$ にスカラーでない自己共役作用素 $A$ があれば、$P_0H$ 上の異なる固有値を一つ選んで固有射影を取れます。有限次元なので、異なる固有値を $\lambda_1,\ldots,\lambda_q$ と書けば、$P_0H$ 内の第1固有空間への射影は
+
+$$
+\prod_{j=2}^q\frac{A-\lambda_j P_0}{\lambda_1-\lambda_j}
+$$
+
+です。固有値 $\lambda_1$ のベクトルには1、それ以外の固有ベクトルには0を掛けるためです。従って代数に属します。階数は0より大きく $\operatorname{rank}P_0$ より小さいので矛盾です。任意の作用素は自己共役な実部と虚部の和で表せるため $P_0\mathcal M P_0=\mathbb CP_0$ です。
 
 $B\in\mathcal M$ に対し $P_0BP_0=\lambda P_0$ とおくと、$\xi=P_0\xi$ から $\lambda=\langle\xi,B\xi\rangle$ です。従って
 
@@ -237,7 +263,11 @@ $$
 (AP_0B^\dagger)|_K=|v\rangle\langle w|.
 $$
 
-任意の $v,w\in K$ を $\mathcal M\xi$ の列で近似すると、対応する階数1作用素は作用素ノルムで収束します。実際 $\||v\rangle\langle w|\|=\|v\|\|w\|$ であり、差を二つの階数1作用素に分けて三角不等式を適用できます。[AQG32の固定面積の源による全有界作用素の生成](../AQG32/index.md#prop-aqg32-source-factor)と同じ強閉包の論証により全有限階数作用素を含みます。任意の $T\in\mathcal L(K)$ に対して有限階数射影 $P$ を恒等作用素へ強収束させると $TP\to T$ が強収束するので主張を得ます。
+ここで $|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表します。任意の $v,w\in K$ を $\mathcal M\xi$ の列 $v_n,w_n$ で近似すると、対応する階数1作用素は作用素ノルムで収束します。実際 $\||v\rangle\langle w|\|=\|v\|\|w\|$ なので
+
+$$
+\||v_n\rangle\langle w_n|-|v\rangle\langle w|\|\le\|v_n-v\|\|w_n\|+\|v\|\|w_n-w\|\to0.
+$$[AQG32の固定面積の源による全有界作用素の生成](../AQG32/index.md#prop-aqg32-source-factor)と同じ強閉包の論証により全有限階数作用素を含みます。任意の $T\in\mathcal L(K)$ に対して有限階数射影 $P$ を恒等作用素へ強収束させると $TP\to T$ が強収束するので主張を得ます。
 <!-- proof-end -->
 
 ここでは境界代数の強閉包を明示しました。制限されたvon Neumann代数が既に強閉であるという標準的な制限表現の結果を併用すれば、原論文の代数の等号になります。
@@ -328,7 +358,7 @@ $\rho=Z^{-1}e^{-\beta H_\partial}|_K$ は正でトレース1です。これが�
 - 問題: $H=\mathbb C^2\otimes\mathbb C^2$、$\mathcal M=\mathcal L(\mathbb C^2)\otimes I_2$、$Q_0=I_4$ とする。$P_0=|e_1\rangle\langle e_1|\otimes I_2$、$\xi=e_1\otimes e_1$ に対し $K$ と $P_0|_K$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $\mathcal M$ の射影は第一因子の射影と $I_2$ の積なので非零階数の最小値は2で、$P_0$ は最小です。$(B\otimes I_2)\xi=Be_1\otimes e_1$ であり $Be_1$ は任意の第一因子のベクトルを取れるので $K=\mathbb C^2\otimes\mathbb Ce_1$。$P_0|_K$ は $e_1\otimes e_1$ への階数1射影です。全空間では階数2であることと両立します。
+**詳細解答。** $B\otimes I_2$ が直交射影である条件は $B=B^\dagger$、$B^2=B$ です。第一因子の射影 $B$ の像をテンソル積で表すと $\operatorname{ran}(B\otimes I_2)=\operatorname{ran}B\otimes\mathbb C^2$ なので階数は $2\operatorname{rank}B$ です。非零階数の最小値は2で、$P_0$ は最小です。$(B\otimes I_2)\xi=Be_1\otimes e_1$ であり $Be_1$ は任意の第一因子のベクトルを取れるので $K=\mathbb C^2\otimes\mathbb Ce_1$。$P_0|_K$ は $e_1\otimes e_1$ への階数1射影です。全空間では階数2であることと両立します。
 <!-- solution-end -->
 
 
