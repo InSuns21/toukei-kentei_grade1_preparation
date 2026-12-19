@@ -1,0 +1,15 @@
+id: "ATG33"
+title: "局所汎関数とテンソル積不等式：スカラー積公式への還元"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG5","ATG32","MMX8","MMX9"]
+official_scope: []
+learning_objectives: ["局所次数と自然対数の規格化を照合する","局所係数ノルムと高さを計算する","幾何汎関数と局所汎関数の演算条件を区別する","積不等式と期待比較差の高さ評価の同値性を証明する","対角テンソルの局所値を計算する"]
+definitions: [{"id":"ATG33-DEF-01","name":"局所係数ノルムとテンソルの対数高さ"},{"id":"ATG33-DEF-02","name":"アデール比較の幾何汎関数と局所汎関数"},{"id":"ATG33-DEF-03","name":"局所比較差"}]
+theorems: [{"id":"ATG33-THM-01","name":"積不等式と比較差の高さ評価の同値性"},{"id":"ATG33-PROP-01","name":"二地点の対角テンソルの局所値"}]
+canonical_examples: ["虚二次体の二成分高さ","単一地点の局所汎関数","対角行列の比較差"]
+problem_patterns: ["ATG33-A01","ATG33-A02","ATG33-A03","ATG33-A04","ATG33-B01","ATG33-B02","ATG33-B03","ATG33-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":4,"exercises":3,"review":2}
