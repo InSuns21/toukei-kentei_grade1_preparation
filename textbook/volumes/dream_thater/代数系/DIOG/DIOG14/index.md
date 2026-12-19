@@ -29,7 +29,17 @@ Jacobianの存在、次元が種数と一致すること、$K$ 有理基点を�
 <!-- definition-example-start: def-diog14-jacobian -->
 
 **定義の確認**
-楕円曲線 $E$ と原点 $O$ では、Jacobianは $E$ と同型です。ここで点を因子として書く場合は $[P]$ を $P$ と略記し、因子類は外側の括弧 $[P-O]$ で表します。標数0のWeierstrass形で、有限点を通る非垂直な直線が $P,Q,R$ で交わる場合（接線の場合も重複度込み）を考えます。[超平面因子](../../AG/AG3-11/index.md#def-ag3-11-hyperplane-divisor) と [位数・主因子](../../AG/AG2-07/index.md#def-ag2-07-order-principal) により、二つの直線の方程式の比の主因子は交点因子の差です。無限遠直線 $Z=0$ の交点因子は $3O$ なので、非垂直な直線との比は $P+Q+R-3O$ を与えます。$R$ を通る縦の直線の交点因子は $R+(-R)+O$ なので、無限遠直線との比から $R+(-R)-2O$ も主因子です。二式の差は $P+Q-(-R)-O$ であり、[弦接線による和](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) $P\oplus Q=-R$ として
+楕円曲線 $E$ と原点 $O$ では、Jacobianは $E$ と同型です。ここで点を因子として書く場合は $[P]$ を $P$ と略記し、因子類は外側の括弧 $[P-O]$ で表します。
+
+標数0のWeierstrass形で、有限点を通る非垂直な直線が $P,Q,R$ で交わる場合（接線の場合も重複度込み）を考えます。[超平面因子](../../AG/AG3-11/index.md#def-ag3-11-hyperplane-divisor) と [位数・主因子](../../AG/AG2-07/index.md#def-ag2-07-order-principal) により、二つの直線の方程式の比の主因子は交点因子の差です。
+
+無限遠直線 $Z=0$ の交点因子は $3O$ なので、非垂直な直線との比は $P+Q+R-3O$ を与えます。$R$ を通る縦の直線の交点因子は $R+(-R)+O$ なので、無限遠直線との比から $R+(-R)-2O$ も主因子です。二式の差は
+
+$$
+(P+Q+R-3O)-(R+(-R)-2O)=P+Q-(-R)-O
+$$
+
+であり、[弦接線による和](../../EC/EC2/index.md#def-ec2-chord-tangent-addition) $P\oplus Q=-R$ として
 
 $$
 [P-O]+[Q-O]=[(P\oplus Q)-O]
@@ -49,7 +59,13 @@ $$
 v=u^3-uv^2,\qquad v(1+uv)=u^3
 $$
 
-を得ます。$v-u^3+uv^2$ の $v$ 偏微分は $O$ で1なので $u$ が局所パラメータです。$1+uv$ は単元であり、$\operatorname{ord}_O(v)=3$、$x=X/Z=u/v$ なので $\operatorname{ord}_O(x)=1-3=-2$ です。他の有限点に零点・極はありません。従って $\operatorname{div}(x)=2T-2O$ となり、次数0の因子類で $2[T-O]=0$ が実際に確認できます。
+を得ます。$v-u^3+uv^2$ の $v$ 偏微分は $O$ で1なので $u$ が局所パラメータです。$1+uv$ は単元であり、$\operatorname{ord}_O(v)=3$ です。$x=X/Z=u/v$ なので
+
+$$
+\operatorname{ord}_O(x)=1-3=-2
+$$
+
+です。他の有限点に零点・極はありません。従って $\operatorname{div}(x)=2T-2O$ となり、次数0の因子類で $2[T-O]=0$ が実際に確認できます。
 <!-- definition-example-end -->
 
 正種数の曲線で $[P-P_0]=[Q-P_0]$ とすると、$P-Q$ が主因子です。$P\ne Q$ ならその有理関数は単純極一つだけを持ち、射影直線への次数1の有限射となります。滑らかな射影曲線間の次数1の有限射は同型なので種数0となり矛盾します。したがって因子類への写像は点を識別します。
@@ -80,13 +96,15 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$L/K$ を全2位数点を有理にする有限Galois拡大とします。任意の $P\in A(K)$ に対して $2Q=P$ となる $Q\in A(\overline K)$ を選びます。$L$ を固定する自己同型 $\sigma\in\operatorname{Gal}(\overline K/L)$ は点の座標に作用します。群演算は $K$ 上で定義されているため $\sigma(2Q)=2\sigma Q$ です。$P$ は $K$ 有理なので
+$L/K$ を全2位数点を有理にする有限Galois拡大とします。
+
+任意の $P\in A(K)$ に対して $2Q=P$ となる $Q\in A(\overline K)$ を選びます。$L$ を固定する自己同型 $\sigma\in\operatorname{Gal}(\overline K/L)$ は点の座標に作用します。群演算は $K$ 上で定義されているため $\sigma(2Q)=2\sigma Q$ です。$P$ は $K$ 有理です。従って
 
 $$
 2(\sigma Q-Q)=\sigma P-P=0
 $$
 
-なので $c(\sigma)=\sigma Q-Q$ は $A[2](L)$ に属します。さらに
+となるため $c(\sigma)=\sigma Q-Q$ は $A[2](L)$ に属します。さらに
 
 $$
 c(\sigma\tau)=\sigma(\tau Q-Q)+\sigma Q-Q
@@ -159,7 +177,7 @@ $$
 H(P+R)+H(P-R)=2H(P)+2H(R).
 $$
 
-さらに [引戻しによる正確な高さ倍率](../DIOG7/index.md#thm-diog7-polarized-height) から $|H(P)-h_L(P)|\le C$ となる固定定数 $C$ が存在します。$H(P)\le B$ なら $h_L(P)\le B+C$ であり、 [豊富な可逆層の高さの有限性](../DIOG6/index.md#thm-diog6-ample-northcott) により、任意の固定実数 $B$ で $H(P)\le B$ となる $K$ 有理点は有限です。
+さらに [引戻しによる正確な高さ倍率](../DIOG7/index.md#thm-diog7-polarized-height) から $|H(P)-h_L(P)|\le C$ となる固定定数 $C$ が存在します。$H(P)\le B$ なら $h_L(P)\le B+C$ であり、[豊富な可逆層の高さの有限性](../DIOG6/index.md#thm-diog6-ample-northcott) により、任意の固定実数 $B$ で $H(P)\le B$ となる $K$ 有理点は有限です。
 
 [弱Mordell–Weil定理](#thm-diog14-weak-mw) によって有限個の剰余類代表 $R_1,\ldots,R_s$ を取ります。$M=\max_i H(R_i)$ と置きます。任意の $P$ について、ある $i$ と $Q\in A(K)$ が存在して $P=R_i+2Q$ です。平行四辺形則と非負性から
 
