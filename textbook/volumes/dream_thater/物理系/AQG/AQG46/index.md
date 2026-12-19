@@ -8,7 +8,11 @@
 
 ## 2. 初期データの共分散を内部へ運ぶ
 
-有限個の実座標 $\phi^I$（$I=1,\ldots,d$）で初期データを表します。中心 $\phi_0$ と揺らぎ $\Delta\phi=\phi-\phi_0$ の二次モーメント行列を考えます。量子状態では積の順序によって異なる値を取るので対称化します。全ての積が定義された有限モード状態を仮定し、期待値を $\langle\cdot\rangle$ と書きます。
+有限個の実座標 $\phi^I$（$I=1,\ldots,d$）で初期データを表します。中心 $\phi_0$ と揺らぎ $\Delta\phi=\phi-\phi_0$ の二次モーメント行列を考えます。量子状態では積の順序によって異なる値を取るので対称化します。
+
+ここで有限モードとは正準変数の個数が有限であることで、Hilbert空間の次元が有限という意味ではありません。各正準変数は[自己共役作用素](../../../解析系/QM/QM5/index.md#def-qm5-self-adjoint)（作用素とその随伴が定義域も含めて一致する作用素）です。状態は単位ベクトル $\psi$ とし、期待値 $\langle A\rangle=\langle\psi,A\psi\rangle$ を用います。
+
+中心を引いた作用素を $Y^I$ と書きます。二重積の共通定義域とは、全ての順序 $I,J$ について $Y^J\psi$ に $Y^I$ を作用させられる領域です。対称化した期待値を成分として並べた行列を共分散とします。
 
 <a id="def-aqg46-covariance"></a>
 
@@ -27,19 +31,48 @@ $$
 
 <!-- definition-example-start: def-aqg46-covariance -->
 
-[AQG29の一正準対のGaussian波動関数のモーメント](../AQG29/index.md#prop-aqg29-mode-moments)で、位置分散 $s^2=\hbar/2$ の波動関数を選びます。Schwartz空間に属するので位置・運動量の積の期待値が存在します。中心を零として $\psi(x)=(\pi\hbar)^{-1/4}e^{-x^2/(2\hbar)}$ とすれば、$q=x$、$p=-i\hbar\,d/dx$ から $p\psi=ix\psi$ です。$\langle qp\rangle=i\hbar/2$、$\langle pq\rangle=-i\hbar/2$ なので交差項の対称化は零です。従って
+[AQG29の一正準対のGaussian波動関数のモーメント](../AQG29/index.md#prop-aqg29-mode-moments)で、位置分散 $s^2=\hbar/2$ の波動関数を選びます。Schwartz空間に属するので位置・運動量の積の期待値が存在します。中心を零とした規格化波動関数を
+
+$$
+\psi(x)=(\pi\hbar)^{-1/4}e^{-x^2/(2\hbar)}
+$$
+
+とします。成分の順序は $(Y^1,Y^2)=(q,p)$ です。ここで $q$ は位置 $x$ の乗算、$p=-i\hbar\,d/dx$ は位置変数 $x$ の微分作用素です。微分を実行すると
+
+$$
+\psi'(x)=\frac{d\psi}{dx}=-\frac{x}{\hbar}\psi(x),
+\qquad p\psi=ix\psi.
+$$
+
+積の微分から
+
+$$
+qp\psi=ix^2\psi,\qquad
+pq\psi=-i\hbar(\psi+x\psi')
+=i(x^2-\hbar)\psi.
+$$
+
+位置の二次モーメントが $\hbar/2$ なので、$\langle qp\rangle=i\hbar/2$、$\langle pq\rangle=-i\hbar/2$ です。また $\langle p^2\rangle=\|p\psi\|^2=\langle q^2\rangle=\hbar/2$ です。定義の対角成分は二次モーメント、非対角成分は二つの順序の平均です。従って
 
 $$
 \Sigma=\frac{\hbar}{2}\begin{pmatrix}1&0\\0&1\end{pmatrix}.
 $$
 
-**定義の確認**。 $\|\psi\|^2=(\pi\hbar)^{-1/2}\int_{\mathbb R}e^{-x^2/\hbar}dx=1$ です。$q,p$ は位置・運動量の自己共役作用素で、$\psi$ はSchwartz空間に属し二重積の共通定義域に入ります。平均は奇関数の積分から $\langle q\rangle=\langle p\rangle=0$。上の行列は実対称で、各成分は対称化積の期待値です。
+**定義の確認**。 $\|\psi\|^2=(\pi\hbar)^{-1/2}\int_{\mathbb R}e^{-x^2/\hbar}dx=1$ です。$q,p$ の自己共役実現は[位置作用素](../../../解析系/QM/QM5/index.md#thm-qm5-position-self-adjoint)と[運動量のFourier表示](../../../解析系/QM/QM5/index.md#thm-qm5-momentum-fourier)によります。$\psi$ は[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz)に属し、乗算と微分でこの空間が保たれるため二重積の共通定義域に入ります。平均は奇関数の積分から $\langle q\rangle=\langle p\rangle=0$。上の行列は実対称で、各成分は対称化積の期待値です。
 
-実ベクトル $v$ に対して $v^T\Sigma v=\langle(\sum_I v_IY^I)^2\rangle\ge0$ です。この例では $\hbar\|v\|^2/2$ であり、揺らぎの分散が $\hbar$ に比例します。
+実係数 $v=(v_1,\ldots,v_d)^T$ による線形結合 $A_v=\sum_I v_IY^I$ の二次モーメントを求めます。共通定義域上の対称性から $\langle A_v^2\rangle=\|A_v\psi\|^2$ であり、添字を入れ替えて二つの順序を平均すると
+
+$$
+\|A_v\psi\|^2
+=\sum_{I,J}v_Iv_J\Sigma^{IJ}
+=v^T\Sigma v\ge0.
+$$
+
+この行列は実係数による線形結合の分散を表します。半正定値性はこの二次形式の非負性であり、全ての非零 $v$ に対する厳密な正値性を仮定しているわけではありません。この例では $\hbar\|v\|^2/2$ であり、揺らぎの分散が $\hbar$ に比例します。
 
 <!-- definition-example-end -->
 
-一般の観測量 $F$ が滑らかな初期データの関数なら、その一次微分は揺らぎを内部へ伝えます。以下で有限次元の確率模型を厳密に計算します。量子側では対称化した積に同じ縮約が現れます。
+一般の観測量 $F$ が滑らかな初期データの関数なら、その一次微分は揺らぎを内部へ伝えます。以下で有限次元の確率模型を厳密に計算します。量子側では対称化した積に同じ縮約が現れます。確率模型の中心化したGaussianベクトルとは平均零の多変量正規変数であり、共分散は $C^{IJ}=\mathbb E Z^IZ^J$ です。以後、重複した初期データ添字 $I,J,K$ は $1,\ldots,d$ の和を表します。$F_I=\partial F/\partial\phi^I$ は他の初期データ座標を固定した偏微分、$F_{IJ}=\partial_J\partial_I F$ です。
 
 <a id="prop-aqg46-pushforward"></a>
 
@@ -67,7 +100,7 @@ Gaussianの奇数次モーメントは対称性により零です。四次のモ
 <!-- proof-start -->
 ### 証明
 
-直線 $t\mapsto\phi_0+tY$ について三次までTaylor展開すると
+$F_0=F(\phi_0)$ とし、各実現 $Y$ を固定した直線 $t\mapsto\phi_0+tY$ で $b(t)=F(\phi_0+tY)$ と置きます。$b'(t)=\partial_I F(\phi_0+tY)Y^I$、$b''(t)=\partial_J\partial_I F(\phi_0+tY)Y^IY^J$ です。さらに微分して三階項を求め、$t=0$ から $1$ へのTaylor展開を使うと
 
 $$
 F(\phi_0+Y)=F_0+F_IY^I+
@@ -77,7 +110,20 @@ $$
 
 四階微分が有界なので $|R_F|\le M\|Y\|^4/24$ と評価できます。$Y$ の分布は $-Y$ と同じで一次・三次の平均は零です。$\mathbb E\|Y\|^4=\hbar^2\mathbb E\|Z\|^4$ なので平均の式が従います。
 
-共分散については $A=F-F_0$、$B=G-G_0$ と置き、二次まで展開します。$A=L_F+Q_F+r_F$、$B=L_G+Q_G+r_G$ と分け、$L_F=F_IY^I$、$Q_F=F_{IJ}Y^IY^J/2$、$|r_F|\le M'\|Y\|^3/6$ とします。$L_FQ_G$ と $Q_FL_G$ は三次なので平均零。残りの $Q_FQ_G$、$L_Fr_G$、$r_FL_G$ は四次のモーメントで $O(\hbar^2)$。$Q_Fr_G$、$r_FQ_G$、$r_Fr_G$ も五次・六次の絶対モーメントが有限なので $0<\hbar\le1$ で $O(\hbar^2)$ です。従って
+共分散については $A=F-F_0$、$B=G-G_0$ と置き、二次まで展開します。一次項・二次項・剰余に分けます。
+
+$$
+A=L_F+Q_F+r_F,\qquad B=L_G+Q_G+r_G,
+$$
+
+$$
+L_F=F_IY^I,\quad Q_F=F_{IJ}Y^IY^J/2,
+\quad |r_F|\le M'\|Y\|^3/6.
+$$
+
+$G$ についても同じ分解を用います。$L_FQ_G$ と $Q_FL_G$ は三次なので平均零です。
+
+残りの $Q_FQ_G$、$L_Fr_G$、$r_FL_G$ は四次のモーメントで $O(\hbar^2)$。$Q_Fr_G$、$r_FQ_G$、$r_Fr_G$ もそれぞれ五次・五次・六次の絶対モーメントで抑えられます。$\mathbb E\|Y\|^k=\hbar^{k/2}\mathbb E\|Z\|^k$ なので、$0<\hbar\le1$ でこれらは $O(\hbar^2)$ です。従って
 
 $$
 \mathbb EAB=F_IG_J\mathbb E(Y^IY^J)+O(\hbar^2).
@@ -88,7 +134,7 @@ $\mathbb EA,\mathbb EB=O(\hbar)$ の積を引くと、共分散の式を得ま�
 
 具体例として $F(x)=\cos x$、$G(x)=\sin x$、$\phi_0=0$、$\Sigma=\hbar$ とします。平均は $\mathbb E\cos Y=e^{-\hbar/2}=1-\hbar/2+O(\hbar^2)$、$\mathbb E\sin Y=0$。$\operatorname{Var}(\sin Y)=(1-e^{-2\hbar})/2=\hbar+O(\hbar^2)$ であり、$G'(0)=1$ を代入した結果と一致します。
 
-量子側では $[Y^I,Y^J]=i\hbar J^{IJ}$ が定数となる有限正準モードを考えます。積を対称部分と反対称部分に分ければ
+量子側では交換子 $[Y^I,Y^J]=Y^IY^J-Y^JY^I=i\hbar J^{IJ}I$ が恒等作用素 $I$ の定数倍となる有限正準モードを考えます。$J^{IJ}$ は実反対称な交換関係の係数です。積を対称部分と反対称部分に分ければ
 
 $$
 \langle Y^IY^J\rangle=\Sigma^{IJ}+i\hbar J^{IJ}/2.
@@ -98,7 +144,7 @@ $$
 
 ## 3. 参照写像と観測点の移動
 
-古典解の族 $g(\phi)$ を取り、$g_0=g(\phi_0)$、$h_I=\partial_Ig(\phi_0)$、$k_{IJ}=\partial_I\partial_Jg(\phi_0)$ とします。これらは境界に結び付けた参照点で読む計量の微分です。参照写像 $X$ も変わるので、固定した座標点の計量だけを微分してはいけません。
+古典解の族 $g(\phi)$ を取り、$g_0=g(\phi_0)$、$h_I=\partial_Ig(\phi_0)$、$k_{IJ}=\partial_I\partial_Jg(\phi_0)$ とします。これらは境界に結び付けた参照点で読む計量の微分です。以下の変分式では区別のため、参照点へ引き戻す前の計量も $g$ と書き、参照写像 $X$ による引き戻しを $X^*g$ と明記します。参照写像 $X$ も変わるので、固定した座標点の計量だけを微分してはいけません。
 
 [AQG23の動く参照写像での計量変分](../AQG23/index.md#prop-aqg23-dressed-variation)によると、$\chi=\delta X\circ X^{-1}$ に対して
 
@@ -106,7 +152,7 @@ $$
 \delta(X^*g)=X^*(\delta g+\mathcal L_\chi g).
 $$
 
-もう一つの変分を $\delta'$、対応するベクトル場を $\chi'$ とします。変分が可換と仮定して右辺を再び微分すると
+ここで $\delta$ は初期データの一方向のパラメータ微分、$\mathcal L_\chi$ はベクトル場 $\chi$ に沿うLie微分です。もう一つのパラメータ方向の変分を $\delta'$、対応するベクトル場を $\chi'=\delta'X\circ X^{-1}$ とします。このプライムは $x$ 微分ではなく、もう一つの変分方向を区別する印です。変分が可換と仮定して右辺を再び微分すると
 
 $$
 \delta'\delta(X^*g)
@@ -129,19 +175,25 @@ $$
 
 ## 4. 二次のEinstein方程式
 
-Einsteinテンソルを $G_{ab}=R_{ab}-Rg_{ab}/2$、$E[g]=G[g]+\Lambda g$ とします。背景 $g_0$ は $E[g_0]=0$ を満たすとします。$L=DE[g_0]$、$B=\tfrac12D^2E[g_0]$ と置きます。$B[h,k]$ は二つの摂動に線形で、引数交換に対して対称です。ここでの $B$ は前節の一時的なテンソル記号とは別です。
+[Einsteinテンソルの定義](../../GR/GR7/index.md#def-gr7-einstein-tensor)に従い $G_{ab}=R_{ab}-Rg_{ab}/2$、$E[g]=G[g]+\Lambda g$ とします。背景 $g_0$ は $E[g_0]=0$ を満たすとします。$D$ は計量を変数とする全微分（ノルム空間ではFréchet微分）です。一次の線形作用素と二次のTaylor係数をそれぞれ
+
+$$
+L=DE[g_0],\qquad B=\tfrac12D^2E[g_0]
+$$
+
+とします。$B[h,k]$ は二つの摂動に線形で、引数交換に対して対称です。ここでの $B$ は前節の一時的なテンソル記号とは別です。
 
 <a id="prop-aqg46-backreaction"></a>
 
 <!-- formal-statement-start -->
 > **命題（解の族の二階変分と逆反応）**
-> ノルム空間の開集合上の写像 $E$ と $\mathbb R^d$ の開集合からその定義域への解の族 $g(\phi)$ が二回連続微分可能で、近傍の全ての $\phi$ で $E[g(\phi)]=0$ とする。$L=DE[g_0]$、$B=\tfrac12D^2E[g_0]$、$h_I=\partial_Ig$、$k_{IJ}=\partial_I\partial_Jg$ を $\phi_0$ で評価すると、
+> 実ノルム空間 $V,W$、開集合 $U\subset V$、$\Omega\subset\mathbb R^d$ と $\phi_0\in\Omega$ を取る。写像 $E:U\to W$ と解の族 $g:\Omega\to U$ が二回連続Fréchet微分可能で、$\phi_0$ の近傍の全ての $\phi$ で $E[g(\phi)]=0$ とする。$g_0=g(\phi_0)$ とする。$L=DE[g_0]$、$B=\tfrac12D^2E[g_0]$、$h_I=\partial_Ig$、$k_{IJ}=\partial_I\partial_Jg$ を $\phi_0$ で評価すると、
 
 $$
 Lh_I=0,\qquad Lk_{IJ}=-2B[h_I,h_J].
 $$
 
-> 任意の有限の対称行列 $\Sigma$ に対し、$u=\tfrac12 k_{IJ}\Sigma^{IJ}$ と置けば
+> 任意の実対称 $d\times d$ 行列 $\Sigma$ に対し、$u=\tfrac12 k_{IJ}\Sigma^{IJ}$ と置けば
 
 $$
 Lu=-\Sigma^{IJ}B[h_I,h_J].
@@ -179,7 +231,20 @@ $$
 これで係数2と負号が確定します。
 <!-- proof-end -->
 
-具体的な代数模型として $E(x,y)=y-x^2$、解の族 $g(\phi)=(\phi,\phi^2)$、中心を零とします。$L(h_x,h_y)=h_y$、$B[h,h]=-h_x^2$、$h_1=(1,0)$、$k_{11}=(0,2)$ です。$\Sigma=\hbar$ なら $u=(0,\hbar)$、$Lu=\hbar$、$-\Sigma B[h_1,h_1]=\hbar$ と一致します。各実現は $E=0$ ですが平均 $(0,\hbar)$ は $E=\hbar$ です。非線形方程式は平均と可換ではありません。
+具体的な代数模型として $E(x,y)=y-x^2$、解の族 $g(\phi)=(\phi,\phi^2)$、中心を零とします。$E(\phi,\phi^2)=0$ です。$E(\epsilon h_x,\epsilon h_y)=\epsilon h_y-\epsilon^2h_x^2$ から $L(h_x,h_y)=h_y$、$B[h,h]=-h_x^2$ です。解の族を微分し、中心で評価します。
+
+$$
+g'(\phi)=(1,2\phi),\quad g''(\phi)=(0,2),
+\qquad h_1=(1,0),\quad k_{11}=(0,2).
+$$
+
+$\Sigma=\hbar$ を代入すると
+
+$$
+u=(0,\hbar),\qquad Lu=\hbar=-\Sigma B[h_1,h_1].
+$$
+
+各実現は $E=0$ ですが平均 $(0,\hbar)$ は $E=\hbar$ です。非線形方程式は平均と可換ではありません。
 
 重力で有限モードのGaussian展開が適用でき、微分の剰余も $O(\hbar^2)$ に制御される範囲で、平均計量は $\bar g=g_0+u+O(\hbar^2)$。$u=O(\hbar)$ なので
 
@@ -187,14 +252,21 @@ $$
 E[\bar g]=Lu+O(\hbar^2).
 $$
 
-一次揺らぎの対称二点関数を
+一次揺らぎを $h(x)=\sum_I h_I(x)Y^I$ とします。時空座標の添字 $a,b$ は点 $x$、プライム付きの $c',d'$ は独立な点 $x'$ での成分を表します。初期データ添字 $I,J$ とは区別します。[対称化した初期揺らぎの共分散](#def-aqg46-covariance)を線形結合の積に代入した二点関数を
 
 $$
 \mathcal G_{abc'd'}(x,x')
 =h_{I,ab}(x)\Sigma^{IJ}h_{J,c'd'}(x')
 $$
 
-とすると、二次の微分式 $B$ の各項をこの二点関数で縮約した量が逆反応源です。式(6.13)に対応する方程式は
+とすると、双線形性から有限モードの逆反応源は
+
+$$
+\langle B[h,h]\rangle_{\mathcal G}
+=\sum_{I,J}\Sigma^{IJ}B[h_I,h_J].
+$$
+
+微分を含む各項では次節以降のように二点を分けて微分してから一致させます。式(6.13)に対応する方程式は
 
 $$
 E[\bar g]+\langle B[h,h]\rangle_{\mathcal G}
@@ -205,13 +277,13 @@ $$
 
 ## 5. 保存則と遅延解
 
-背景の共変微分を $\nabla_0$ とします。Einsteinテンソルは[GR7のEinsteinテンソルの発散零](../../GR/GR7/index.md#thm-gr7-einstein-divergence-free)と計量両立性により $\nabla_g^a E_{ab}[g]=0$ を満たします。微分作用素 $D_g T=\nabla_g^aT_{ab}$ 自身も計量に依存します。
+背景の共変微分を $\nabla_0$ とします。[共変発散の定義](../../GR/GR7/index.md#def-gr7-covariant-divergence)に従い $\nabla_0^a T_{ab}=g_0^{ac}\nabla_{0,c}T_{ab}$ です。Einsteinテンソルは[GR7のEinsteinテンソルの発散零](../../GR/GR7/index.md#thm-gr7-einstein-divergence-free)と計量両立性により $\nabla_g^a E_{ab}[g]=0$ を満たします。微分作用素 $D_g T=\nabla_g^aT_{ab}$ 自身も計量に依存します。
 
 <a id="prop-aqg46-conservation"></a>
 
 <!-- formal-statement-start -->
 > **命題（一次解から作る二次源の保存）**
-> 滑らかなEinstein背景 $E[g_0]=0$ と一次摂動 $h$ が $Lh=0$ を満たすとする。$E[g]=\operatorname{Ric}(g)-R(g)g/2+\Lambda g$（$\Lambda$ は定数）、$L=DE[g_0]$、$B=\tfrac12 D^2E[g_0]$ とすると、
+> 滑らかなLorentz計量 $g_0$ が $E[g_0]=0$ を満たし、滑らかな対称二階共変テンソル $h$ が一次方程式 $Lh=0$ を満たすとする。$E[g]=\operatorname{Ric}(g)-R(g)g/2+\Lambda g$（$\Lambda$ は定数）、$L=DE[g_0]$、$B=\tfrac12 D^2E[g_0]$ とすると、
 
 $$
 \nabla_0^a B_{ab}[h,h]=0.
@@ -264,7 +336,7 @@ $$
 
 ## 6. 点を分けてから微分する
 
-二点関数の積を同じ点で評価する前に、それぞれの点について微分します。例えば
+二点関数を同じ点で評価する前に、それぞれの点について微分します。$\nabla_e$ は第一点 $x$ の共変微分、$\nabla_{f'}$ は第二点 $x'$ の共変微分で、それぞれの点の他方は固定します。滑らかな有限モードでは $\nabla_e\nabla_{f'}\mathcal G$ の各項は $(\nabla_e h_{I,ab})(x)\Sigma^{IJ}(\nabla_{f'}h_{J,c'd'})(x')$ です。例えば
 
 $$
 \langle\nabla_e h_{ab}\nabla_f h_{cd}\rangle
@@ -281,7 +353,7 @@ $$
 =\frac{\tau^2-s^2}{(\tau^2+s^2)^2}.
 $$
 
-第一の等号は $\int_0^\infty e^{-z\omega}d\omega=1/z$ を $\operatorname{Re}z>0$ で微分して得られます。$\tau\downarrow0$ では $-1/s^2$、$s=0$ では $1/\tau^2$ です。離れた点での極限が存在しても同一点の値にはなりません。
+第一の等号は $\int_0^\infty e^{-z\omega}d\omega=1/z$ に $-\partial_z$ を作用させ、$z=\tau-is$ と置いて実部を取ったものです。$\operatorname{Re}z>0$ の近傍では $\omega e^{-\omega\operatorname{Re}z}$ を可積分な指数減衰で一様に抑えられるため積分内微分ができます。$\tau\downarrow0$ では $-1/s^2$、$s=0$ では $1/\tau^2$ です。離れた点での極限が存在しても同一点の値にはなりません。
 
 式(5.29)と(D.21)に対応する比較を、正の規格化定数 $C$ を残して行います。二点を $u=-d,\ u'=e^\eta d$（$d>0$）に選び、第二点の微分にブーストの倍率 $e^\eta$ を含めると、上の逆二乗の核は
 
@@ -310,7 +382,16 @@ $$
 -\tfrac{i\hbar}{2}j^TK^{-1}j.
 $$
 
-正則化した積分の極限で $Z(j)/Z(0)=\exp(-i\hbar j^TK^{-1}j/2)$。従って $-\partial_{j_L}\partial_{j_R}\log Z|_0=i\hbar l^TK^{-1}r$ です。実際のLorentz型の境界状態では処方を含む逆作用素が必要で、二つの順序の平均を取ると対称化相関になります。単なる実行列のFresnel積分は正の状態の共分散を構成しません。付録の式(D.17)–(D.19)の係数の検算と、場の理論の存在・繰り込みの問題は分離します。
+正則化は $e^{-\epsilon x^Tx/2}$（$\epsilon>0$）を掛けるものとします。$A_\epsilon=\epsilon I-iK/\hbar$ は実部が正で、Gaussian積分の比は $\exp(-j^TA_\epsilon^{-1}j/2)$ です。$K$ が可逆なので $A_\epsilon^{-1}\to i\hbar K^{-1}$。従って
+
+$$
+\log\frac{Z(j)}{Z(0)}
+=-\frac{i\hbar}{2}
+(j_L^2 l^TK^{-1}l+2j_Lj_R l^TK^{-1}r
++j_R^2r^TK^{-1}r).
+$$
+
+対数は $j=0$ で零となる局所的な枝です。$j_L,j_R$ の各偏微分では他方を固定します。混合項の係数から $-\partial_{j_L}\partial_{j_R}\log Z|_0=i\hbar l^TK^{-1}r$ です。実際のLorentz型の境界状態では処方を含む逆作用素が必要で、二つの順序の平均を取ると対称化相関になります。単なる実行列のFresnel積分は正の状態の共分散を構成しません。付録の式(D.17)–(D.19)の係数の検算と、場の理論の存在・繰り込みの問題は分離します。
 
 ## 7. 演習
 
@@ -332,7 +413,7 @@ $$
 - 問題: $Y\sim N(0,\hbar)$、$F(y)=y^2$ とする。平均と分散を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $\mathbb EY^2=\hbar$。標準正規変数 $Z$ の四次モーメントは部分積分で $\mathbb EZ^4=3\mathbb EZ^2=3$。よって $\mathbb EY^4=3\hbar^2$、分散は $3\hbar^2-\hbar^2=2\hbar^2$。一次微分が零なので共分散の一次係数も零です。
+**詳細解答。** $\mathbb EY^2=\hbar$。標準正規変数 $Z$ の四次モーメントは部分積分で $\mathbb EZ^4=3\mathbb EZ^2=3$。よって $\mathbb EY^4=3\hbar^2$、分散は $3\hbar^2-\hbar^2=2\hbar^2$。一次微分が零なので分散の $\hbar$ の一次係数も零です。ただし $F(y)=y^2$ の一階微分は全実数上では有界でないため、[Gaussian揺らぎの平均と共分散の伝播](#prop-aqg46-pushforward)を直接適用したのではなく、有限なGaussianモーメントを直接計算しました。
 <!-- solution-end -->
 
 
@@ -373,7 +454,7 @@ $$
 
 ### 演習 AQG46-B2：参照写像の移動
 - Level: B
-- 問題: $X_\lambda(x)=(1+\lambda)x$、$g_\lambda=(1+2\lambda)dx^2$ とする。$\lambda=0$ の引き戻しの二階微分を求めよ。
+- 問題: $\lambda=0$ の近傍で $X_\lambda(x)=(1+\lambda)x$、$g_\lambda=(1+2\lambda)dx^2$ とする。$\lambda=0$ の引き戻しの二階微分を求めよ。
 
 <!-- solution-start -->
 **詳細解答。** $dX_\lambda=(1+\lambda)dx$ なので $X_\lambda^*g_\lambda=(1+2\lambda)(1+\lambda)^2dx^2$。展開すると $(1+4\lambda+5\lambda^2+2\lambda^3)dx^2$ で二階微分は $10dx^2$。計量の二階微分は零ですが、参照写像の二次効果と交差項が残ります。
@@ -395,10 +476,10 @@ $$
 
 ### 演習 AQG46-B4：Lorentz型の平方完成
 - Level: B
-- 問題: $K=\begin{pmatrix}2&1\\1&2\end{pmatrix}$、$l=(1,0)^T,r=(0,1)^T$ とする。正則化した振動積分の $-\partial_{j_L}\partial_{j_R}\log Z$ を求めよ。
+- 問題: $K=\begin{pmatrix}2&1\\1&2\end{pmatrix}$、$l=(1,0)^T,r=(0,1)^T$ とする。第6節の正則化した振動積分について、$j_L=j_R=0$ での $-\partial_{j_L}\partial_{j_R}\log Z$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $\det K=3$、$K^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$。第6節の平方完成により $\log(Z/Z(0))=-i\hbar(2j_L^2-2j_Lj_R+2j_R^2)/6$。混合微分の負号を取ると $-i\hbar/3$ です。これは正の確率分布の共分散ではありません。
+**詳細解答。** $\det K=3$、$K^{-1}=\frac13\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$。第6節の平方完成（[測度付きGaussian積分](../AQG42/index.md#prop-aqg42-gaussian-measure)の振動積分への適用）により $\log(Z/Z(0))=-i\hbar(2j_L^2-2j_Lj_R+2j_R^2)/6$。混合微分の負号を取ると $-i\hbar/3$ です。これは正の確率分布の共分散ではありません。
 <!-- solution-end -->
 
 

@@ -14,7 +14,9 @@ $$
 \operatorname{Var}(p)=\frac{m\omega\hbar}{2}.
 $$
 
-中心は固定したまま両方の分散が零へ向かいます。量子力学の位置と運動量は同時に鋭い固有値を取れませんが、この族は古典位相空間の一点の周りに集中します。以下では交換子を $[A,B]=AB-BA$、Poisson括弧を $\{f,g\}=f_qg_p-f_pg_q$ とします。
+中心は固定したまま両方の分散が零へ向かいます。量子力学の位置と運動量は同時に鋭い固有値を取れませんが、この族は古典位相空間の一点の周りに集中します。以下では交換子を $[A,B]=AB-BA$ とします。下付きの $f_q=\partial f/\partial q$ は $p$ を固定した偏微分、$f_p=\partial f/\partial p$ は $q$ を固定した偏微分です。Poisson括弧は $\{f,g\}=f_qg_p-f_pg_q$ とします。
+
+[多項式のWeyl順序](../AQG31/index.md#def-aqg31-polynomial-weyl)による量子化を $Q(f)$ と書きます。位置・運動量の多項式を作用させても共通定義域である[Schwartz空間](../../MQFC/MQFC1/index.md#def-mqfc1-schwartz)は保たれます。$H$ は古典Hamiltonian（時間発展を決めるエネルギー関数）です。量子側の調和振動子では、自己共役Hamiltonianのユニタリ発展を $U(t)=e^{-itQ(H)/\hbar}$、Heisenberg表示を $\widehat f(t)=U(t)^*Q(f)U(t)$ と書きます。
 
 [AQG31の有限多項式のWeyl積](../AQG31/index.md#prop-aqg31-polynomial-star)を使うと、量子化された多項式を掛けたときの記号は微分演算で求められます。左右の多項式に作用する演算を
 
@@ -22,7 +24,17 @@ $$
 D(f,g)=f_qg_p-f_pg_q
 $$
 
-と書き、$D^k$ は二つの独立な変数組に同じ双微分を $k$ 回作用させてから変数を一致させるものとします。すると Weyl 積の第 $k$ 項は $(i\hbar/2)^kD^k(f,g)/k!$ です。交換子では順序を逆にして偶数次項が消えます。
+と書きます。ここで $D^k(f,g)$ は $D(f,g)$ の数値の累乗ではありません。独立な変数 $(q,p),(q',p')$ を用いて
+
+$$
+D^k(f,g)=
+\left[
+(\partial_q\partial_{p'}-\partial_p\partial_{q'})^k
+f(q,p)g(q',p')
+\right]_{(q',p')=(q,p)}.
+$$
+
+例えば $D^3(p^3,q^3)=-6\cdot6$ です。すると Weyl 積の第 $k$ 項は $(i\hbar/2)^kD^k(f,g)/k!$ です。交換子では順序を逆にして偶数次項が消えます。
 
 <a id="prop-aqg45-weyl-classical"></a>
 
@@ -52,14 +64,21 @@ H\star f-f\star H
 \frac{2(i\hbar/2)^k}{k!}D^k(H,f).
 $$
 
-二次以下の $H$ では和が零になり、$i/\hbar$ を掛けると $-\{H,f\}=\{f,H\}$ です。調和振動子の自己共役Hamiltonianが生成する発展をSchwartz空間で考え、$f=q,p$ を代入すると
+二次以下の $H$ では和が零になり、$i/\hbar$ を掛けると $-\{H,f\}=\{f,H\}$ です。調和振動子の自己共役Hamiltonianが生成する発展をSchwartz空間で考えます。ドットは時間 $t$ による常微分を表します。積の微分により
+
+$$
+\frac{d}{dt}\widehat f(t)
+=U(t)^*\frac{i}{\hbar}[Q(H),Q(f)]U(t).
+$$
+
+古典側では $\{q,H\}=\partial_pH=p/m$、$\{p,H\}=-\partial_qH=-m\omega^2q$ なので、$f=q,p$ を代入すると
 
 $$
 \dot{\widehat q}=\widehat p/m,\qquad
 \dot{\widehat p}=-m\omega^2\widehat q.
 $$
 
-第一式を微分して第二式を代入すれば $\ddot{\widehat q}=-\omega^2\widehat q$。初期条件を合わせた解は
+第一式を微分して第二式を代入すれば $\ddot{\widehat q}=\dot{\widehat p}/m=-\omega^2\widehat q$ です。余弦と正弦の係数をそれぞれ $\widehat q(0)$ と $\dot{\widehat q}(0)/\omega=\widehat p(0)/(m\omega)$ に合わせ、$\widehat p(t)=m\dot{\widehat q}(t)$ とすれば
 
 $$
 \widehat q(t)=\widehat q(0)\cos\omega t+
@@ -108,14 +127,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$F(x)=e^{if(x)}$、$Y=X_\hbar-x_0$ とします。微分の連鎖律より
+$F(x)=e^{if(x)}$、$Y=X_\hbar-x_0$ とします。この節の $D$ は前節の双微分とは異なり、関数の全微分です。$DF(x)v$ は方向 $v$ の一次微分、$D^2F(x)[v,w]$ は二方向の二階微分です。$(Df\otimes Df)[v,w]=(Df\,v)(Df\,w)$ とします。微分の連鎖律と積の微分より
 
 $$
 DF=iF Df,\qquad
 D^2F=F(iD^2f-Df\otimes Df).
 $$
 
-従って二階微分の作用素ノルムはある定数 $M$ 以下です。直線 $x_0+tY$ に沿い、$t=0$ から $1$ へ積分剰余付きTaylor展開を適用します。
+従って二階微分の作用素ノルムはある定数 $M$ 以下です。各実現 $Y$ を固定して $b(t)=F(x_0+tY)$ と置きます。連鎖律から $b'(t)=DF(x_0+tY)Y$、$b''(t)=D^2F(x_0+tY)[Y,Y]$ です。$t=0$ から $1$ へ積分剰余付きTaylor展開を適用します。
 
 $$
 F(x_0+Y)=F(x_0)+DF(x_0)Y+
@@ -145,7 +164,7 @@ $k$ を固定して指数を展開すると補正は $-\hbar k^2/2$ です。逆
 
 ## 4. 停留位相と境界条件
 
-$C_c^\infty$ はコンパクトな台を持つ滑らかな関数の空間です。古典作用が停留するとは、許される変分の全てに対して一次変化が零であることです。位相が速く振動する振幅で停留点が重要になる仕組みを、有限次元の積分で確かめます。
+$C_c^\infty$ はコンパクトな台を持つ滑らかな関数の空間です。古典作用が停留するとは、許される変分の全てに対して一次変化が零であることです。一変数関数ではプライムを $x$ による微分 $S'=dS/dx$ とし、$S'(x_*)=0$ となる点を停留点と呼びます。位相が速く振動する振幅で停留点が重要になる仕組みを、有限次元の積分で確かめます。
 
 <a id="prop-aqg45-nonstationary"></a>
 
@@ -165,7 +184,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-台の近傍で $1/S'$ は滑らかです。$a/S'$ は台の外で零として延長できます。
+台の近傍で $1/S'$ は滑らかです。$a/S'$ は台の外で零として延長できます。次の指数の微分式は $S'\ne0$ の近傍で用います。
 
 $$
 e^{iS/\hbar}=\frac{\hbar}{iS'}\frac{d}{dx}e^{iS/\hbar}.
@@ -198,7 +217,16 @@ $$
 
 停留点の二次揺らぎが振幅の位相と規模を決めます。$k=0$ や複数の停留点ではこの単一の二次模型を使えません。
 
-境界データを固定する意味を自由粒子で確認します。$m,T>0$ とし、作用 $S[q]=\int_0^T m\dot q^2/2\,dt$、変分 $s$ は $s(0)=s(T)=0$ とします。微分して部分積分すると
+境界データを固定する意味を自由粒子で確認します。$m,T>0$ とし、作用 $S[q]=\int_0^T m\dot q^2/2\,dt$、滑らかな軌道 $q$ と変分 $s$ を取り、$s(0)=s(T)=0$ とします。$\delta_s S$ は $q_\epsilon=q+\epsilon s$ に対する $\epsilon=0$ での微分です。時間微分 $\dot q_\epsilon=\dot q+\epsilon\dot s$ を作用に入れると
+
+$$
+\delta_sS=\left.\frac{d}{d\epsilon}
+\int_0^T\frac{m}{2}(\dot q+\epsilon\dot s)^2dt
+\right|_{\epsilon=0}
+=m\int_0^T\dot q\dot s\,dt.
+$$
+
+部分積分すると
 
 $$
 \delta_sS=m[\dot q s]_0^T-m\int_0^T\ddot q\,s\,dt
@@ -289,7 +317,15 @@ $$
 - 問題: $H=p^3$、$f=q^3$ とする。Weyl積から $(i/\hbar)[Q(H),Q(f)]$ の記号を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** [有限多項式のWeyl積](../AQG31/index.md#prop-aqg31-polynomial-star)で $D(H,f)=-9p^2q^2$、$D^3(H,f)=-6\cdot6=-36$。五階以上は零です。交換子に $i/\hbar$ を掛けると $-D(H,f)+\hbar^2D^3(H,f)/24$ なので $9p^2q^2-3\hbar^2/2$。二次Hamiltonianの仮定を外すと補正が現れます。
+**詳細解答。** [有限多項式のWeyl積](../AQG31/index.md#prop-aqg31-polynomial-star)で $D(H,f)=-9p^2q^2$、$D^3(H,f)=-6\cdot6=-36$。五階以上は零です。奇数次の係数を残し、交換子に $i/\hbar$ を掛けると
+
+$$
+\frac{i}{\hbar}\left(i\hbar D(H,f)
++\frac{2(i\hbar/2)^3}{3!}D^3(H,f)\right)
+=-D(H,f)+\frac{\hbar^2}{24}D^3(H,f).
+$$
+
+よって記号は $9p^2q^2-3\hbar^2/2$ です。二次Hamiltonianの仮定を外すと補正が現れます。
 <!-- solution-end -->
 
 
@@ -311,7 +347,14 @@ $$
 - 問題: $S(x)=x^2$、$a\in C_c^\infty((1,2))$ とする。[停留点のない領域の振幅評価](#prop-aqg45-nonstationary)の二回の部分積分で現れる $L^2a$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $S'=2x$ なので $La=a'/(2x)-a/(2x^2)$。再び $2x$ で割って微分すると $L^2a=a''/(4x^2)-3a'/(4x^3)+3a/(4x^4)$。台は $[1,2]$ 内にあるので全て可積分、絶対値は $\hbar^2\int|L^2a|dx$ 以下です。
+**詳細解答。** $S'=2x$ なので $La=a'/(2x)-a/(2x^2)$。再び $2x$ で割り、積の微分を使うと
+
+$$
+L^2a=\frac{d}{dx}\left(\frac{a'}{4x^2}-\frac{a}{4x^3}\right)
+=\frac{a''}{4x^2}-\frac{3a'}{4x^3}+\frac{3a}{4x^4}.
+$$
+
+台は $[1,2]$ 内にあるので全て可積分、絶対値は $\hbar^2\int|L^2a|dx$ 以下です。
 <!-- solution-end -->
 
 
@@ -319,7 +362,7 @@ $$
 
 ### 演習 AQG45-C1：中間切断面の選択
 - Level: C
-- 問題: 自由粒子で $T_1,T_2>0$、端点 $a,b$ を固定し、中間点を $z$ とする。作用 $S(z)=m(z-a)^2/(2T_1)+m(b-z)^2/(2T_2)$ の停留点と停留値を求め、なぜ量子振幅の合成だけから一般の古典極限は従わないか説明せよ。
+- 問題: 質量 $m>0$ の自由粒子で $T_1,T_2>0$、端点 $a,b$ を固定し、中間点を $z$ とする。作用 $S(z)=m(z-a)^2/(2T_1)+m(b-z)^2/(2T_2)$ の停留点と停留値を求め、なぜ量子振幅の合成だけから一般の古典極限は従わないか説明せよ。
 
 <!-- solution-start -->
 **詳細解答。** $S'(z)=m[(z-a)/T_1-(b-z)/T_2]$ を零にすると、$T_2(z-a)=T_1(b-z)$、従って $z_*=(T_2a+T_1b)/(T_1+T_2)$。$S''=m(1/T_1+1/T_2)>0$ なので一意です。$z_*-a=T_1(b-a)/(T_1+T_2)$、$b-z_*=T_2(b-a)/(T_1+T_2)$ を作用に入れると $m(b-a)^2/[2(T_1+T_2)]$ です。速度が一致するので切断面の運動量の境界項も相殺します。[振幅合成](../AQG34/index.md#prop-aqg34-identity-composition)は作用素の合成を保証しますが、一般には停留点の一意性・局在・極限と積分の交換が別途必要です。
