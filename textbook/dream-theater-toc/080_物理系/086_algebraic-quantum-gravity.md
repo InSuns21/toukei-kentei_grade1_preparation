@@ -43,3 +43,5 @@
 40. [AQG40 面積離散性・AdS境界の状態数](textbook/volumes/dream_thater/物理系/AQG/AQG40/index.md)
 41. [AQG41 Lorentz型トレースと面積則](textbook/volumes/dream_thater/物理系/AQG/AQG41/index.md)
 42. [AQG42 1ループ行列式と熱核](textbook/volumes/dream_thater/物理系/AQG/AQG42/index.md)
+43. [AQG43 Schwarzschild固定質量の対数補正](textbook/volumes/dream_thater/物理系/AQG/AQG43/index.md)
+44. [AQG44 空間トポロジー・零状態・ER=EPR](textbook/volumes/dream_thater/物理系/AQG/AQG44/index.md)

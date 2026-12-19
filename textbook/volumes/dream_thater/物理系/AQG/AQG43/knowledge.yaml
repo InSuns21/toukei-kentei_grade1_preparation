@@ -1,0 +1,17 @@
+chapter: AQG43
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG42","GEO19"]
+concepts:
+  - id: aqg.area-window-normalization
+    name: 面積窓の規格化
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積窓の規格化）]
+    requires: []
+  - id: aqg.mass-density-transform
+    name: 面積密度から質量密度への変換
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積密度から質量密度への変換）]
+    requires: []

@@ -1,0 +1,22 @@
+id: AQG44
+title: "空間トポロジー・零状態・ER=EPR"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG40","AQG41","BHI15","BHI31"]
+official_scope: []
+learning_objectives:
+  - 準備状態の Gram 行列から零結合を求める
+  - 貼り合わせ内積から積状態展開を証明する
+  - 固定面積および熱的な二境界状態の相関を計算する
+  - 面積揺らぎの連結相関と ER=EPR の適用範囲を説明する
+definitions:
+  - { id: AQG44-DEF-01, name: "準備状態の Gram 行列" }
+theorems:
+  - { id: AQG44-PROP-01, name: "準備状態の階数と零結合" }
+  - { id: AQG44-PROP-02, name: "貼り合わせ内積による積状態展開" }
+canonical_examples: ["準備状態の Gram 行列から零結合を求める","貼り合わせ内積から積状態展開を証明する","固定面積および熱的な二境界状態の相関を計算する","面積揺らぎの連結相関と ER=EPR の適用範囲を説明する"]
+problem_patterns: ["AQG44-A01","AQG44-A02","AQG44-A03","AQG44-A04","AQG44-B01","AQG44-B02","AQG44-B03","AQG44-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
