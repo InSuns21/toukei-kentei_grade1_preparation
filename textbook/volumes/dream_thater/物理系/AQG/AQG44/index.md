@@ -207,7 +207,9 @@ $$
 -\operatorname{Tr}(\rho_L\log\rho_L)
 =-\sum_{i=1}^{d_A}\frac{1}{d_A}\log\frac{1}{d_A}
 =\log d_A.
-$$$d_A=2$ では二つの固有値が $1/2$ で、エントロピーは $\log2$ となります。
+$$
+
+$d_A=2$ では二つの固有値が $1/2$ で、エントロピーは $\log2$ となります。
 
 この例は連結した内部の振幅を非連結の二境界の相関を持つ量子状態として表せることを示します。ER=EPR は、Einstein–Rosen 橋と量子もつれの関係に関する研究上の提案です。すべてのもつれ状態が滑らかな幾何を持つという一般定理ではありません。
 
@@ -226,7 +228,9 @@ $$
 a_La_R|\Psi_x\rangle
 =\sqrt{1-x^2}\sum_{n=1}^\infty n x^n
 |n-1\rangle_L|\overline{n-1}\rangle_R.
-$$二乗ノルムは $(1-x^2)\sum_{n\ge1}n^2x^{2n}<\infty$ なので、この状態は積 $a_La_R$ の定義域にあります。
+$$
+
+二乗ノルムは $(1-x^2)\sum_{n\ge1}n^2x^{2n}<\infty$ なので、この状態は積 $a_La_R$ の定義域にあります。
 
 $$
 \langle a_La_R\rangle

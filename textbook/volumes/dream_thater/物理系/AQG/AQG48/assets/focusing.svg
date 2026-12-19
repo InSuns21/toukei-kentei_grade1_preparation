@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" data-layout-lint="strict" role="img">
+<title>Focusing</title><desc>The solid radius turns at pi/4 and vanishes at 3pi/4; the dashed incoming flat radius vanishes at u=1.</desc>
+<rect width="360" height="230" fill="#fff"/>
+<g font-family="sans-serif" font-size="13" fill="#172554">
+<line x1="54" y1="44" x2="54" y2="174" stroke="#334155"/>
+<line x1="54" y1="174" x2="332" y2="174" stroke="#334155"/>
+<text x="8" y="22" text-anchor="start">ρ</text>
+<line x1="49" y1="174.0" x2="54" y2="174.0" stroke="#334155"/>
+<text x="34" y="178.0" text-anchor="end">0</text>
+<line x1="49" y1="130.66666666666666" x2="54" y2="130.66666666666666" stroke="#334155"/>
+<text x="34" y="134.66666666666666" text-anchor="end">0.5</text>
+<line x1="49" y1="87.33333333333333" x2="54" y2="87.33333333333333" stroke="#334155"/>
+<text x="34" y="91.33333333333333" text-anchor="end">1</text>
+<line x1="49" y1="44.0" x2="54" y2="44.0" stroke="#334155"/>
+<text x="34" y="48.0" text-anchor="end">1.5</text>
+<line x1="54.0" y1="174" x2="54.0" y2="179" stroke="#334155"/>
+<text x="54.0" y="204" text-anchor="middle">0</text>
+<line x1="146.66666666666669" y1="174" x2="146.66666666666669" y2="179" stroke="#334155"/>
+<text x="146.66666666666669" y="204" text-anchor="middle">π/4</text>
+<line x1="239.33333333333334" y1="174" x2="239.33333333333334" y2="179" stroke="#334155"/>
+<text x="239.33333333333334" y="204" text-anchor="middle">π/2</text>
+<line x1="332.0" y1="174" x2="332.0" y2="179" stroke="#334155"/>
+<text x="332.0" y="204" text-anchor="middle">3π/4</text>
+<text x="344" y="224" text-anchor="end">u</text>
+<polyline points="54.00,87.33 62.69,81.19 71.38,75.55 80.06,70.45 88.75,65.91 97.44,61.95 106.12,58.60 114.81,55.87 123.50,53.79 132.19,52.36 140.88,51.58 149.56,51.47 158.25,52.03 166.94,53.24 175.62,55.11 184.31,57.62 193.00,60.76 201.69,64.52 210.38,68.87 219.06,73.79 227.75,79.26 236.44,85.23 245.12,91.69 253.81,98.59 262.50,105.91 271.19,113.59 279.88,121.60 288.56,129.89 297.25,138.42 305.94,147.15 314.62,156.02 323.31,164.98 332.00,174.00" fill="none" stroke="#1d4ed8" stroke-width="2.5" data-series-group="focus" data-series-label="shear"/>
+<polyline points="54.00,87.33 171.99,174.00" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" data-series-group="focus" data-series-label="flat"/>
+<line x1="93" y1="18" x2="109" y2="18" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="124" y="22" text-anchor="start">cos u + sin u</text>
+<line x1="242" y1="18" x2="256" y2="18" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="271" y="22" text-anchor="start">1 - u</text>
+</g>
+</svg>

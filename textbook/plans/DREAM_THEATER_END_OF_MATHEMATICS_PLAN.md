@@ -242,7 +242,7 @@ MQFCからの使用候補（EOM執筆時に各定理の仮定を再照合し、�
 
 ### 関連研究の独立発展ルート：代数的量子重力
 
-2026-11-25 UTC提出の [arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924) は [AQG I・II（全48講）](DREAM_THEATER_ALGEBRAIC_QUANTUM_GRAVITY_I_II_PLAN.md) で光的境界の古典理論から研究上の主張まで体系的に扱う。量子重力の非摂動的構成とMQFC/EOMYMのYang–Mills構成を区別する。EOMの46講には追加せず、独立検証未完了の研究として参照する。
+2026-11-25 UTC提出の [arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1) は [AQG I・II（全48講）](../plan_done/DREAM_THEATER_ALGEBRAIC_QUANTUM_GRAVITY_I_II_PLAN.md) で光的境界の古典理論から研究上の主張まで体系的に扱う。量子重力の非摂動的構成とMQFC/EOMYMのYang–Mills構成を区別する。EOMの46講には追加せず、独立検証未完了の研究として参照する。
 
 ## 4. EOM各章の統一フォーマットと検証状態
 

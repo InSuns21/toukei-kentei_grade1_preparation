@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" data-layout-lint="strict" role="img">
+<title>Gram spectrum</title><desc>Eigenvalues 0, 1 and 3. The single zero eigenvalue gives one null combination and rank two.</desc>
+<rect width="360" height="230" fill="#fff"/>
+<g font-family="sans-serif" font-size="13" fill="#172554">
+<line x1="54" y1="44" x2="54" y2="174" stroke="#334155"/>
+<line x1="54" y1="174" x2="332" y2="174" stroke="#334155"/>
+<text x="8" y="22" text-anchor="start">λ</text>
+<line x1="49" y1="174.0" x2="54" y2="174.0" stroke="#334155"/>
+<text x="34" y="178.0" text-anchor="end">0</text>
+<line x1="49" y1="136.85714285714286" x2="54" y2="136.85714285714286" stroke="#334155"/>
+<text x="34" y="140.85714285714286" text-anchor="end">1</text>
+<line x1="49" y1="99.71428571428571" x2="54" y2="99.71428571428571" stroke="#334155"/>
+<text x="34" y="103.71428571428571" text-anchor="end">2</text>
+<line x1="49" y1="62.57142857142857" x2="54" y2="62.57142857142857" stroke="#334155"/>
+<text x="34" y="66.57142857142857" text-anchor="end">3</text>
+<line x1="123.5" y1="174" x2="123.5" y2="179" stroke="#334155"/>
+<text x="123.5" y="204" text-anchor="middle">1</text>
+<line x1="193.0" y1="174" x2="193.0" y2="179" stroke="#334155"/>
+<text x="193.0" y="204" text-anchor="middle">2</text>
+<line x1="262.5" y1="174" x2="262.5" y2="179" stroke="#334155"/>
+<text x="262.5" y="204" text-anchor="middle">3</text>
+<text x="344" y="224" text-anchor="end">index</text>
+<circle cx="123.5" cy="174" r="3" fill="#1d4ed8"/>
+<text x="123.5" y="154.0" text-anchor="middle">0</text>
+<rect x="176.0" y="136.85714285714286" width="34" height="37.14285714285714" fill="#1d4ed8"/>
+<text x="193.0" y="116.85714285714286" text-anchor="middle">1</text>
+<rect x="245.5" y="62.57142857142857" width="34" height="111.42857142857143" fill="#1d4ed8"/>
+<text x="262.5" y="42.57142857142857" text-anchor="middle">3</text>
+</g>
+</svg>
