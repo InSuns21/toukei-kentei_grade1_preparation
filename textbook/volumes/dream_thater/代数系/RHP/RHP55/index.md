@@ -266,7 +266,7 @@ $$
 
 $G_0G_w^{-1}$ についても、整可逆変換の後に各行の付値下界を括り出すと残りは整行列となります。負の下界でも同じ計算が成立するため $c_w\ge T_w$ です。
 
-行列式の乗法性から
+[行列式の乗法性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-multiplicative)から
 
 $$
 J_w+c_w=D\operatorname{ord}_w Q_{\rm den}
