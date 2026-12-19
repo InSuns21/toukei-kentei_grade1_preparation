@@ -1,0 +1,15 @@
+id: "ATG25"
+title: "controllerとpin区間：入力・rail・加速縮約の整合"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG24","ATG21","ATG22","ATG17"]
+official_scope: []
+learning_objectives: ["制御プログラムの合法な入力とpin容量を確認する","全設定で二誤差と価格不足を保つ","集中配線と区間配線の規模を導出する","外側の和と主グラフを分けて再圧縮の精度を評価する"]
+definitions: [{"id":"ATG25-DEF-01","name":"制御プログラムと合法な選択子"}]
+theorems: [{"id":"ATG25-THM-01","name":"制御入力に一様な価格不足"},{"id":"ATG25-LEM-01","name":"自由な対応を許す集中配線"},{"id":"ATG25-THM-02","name":"均等区間の複製配線"},{"id":"ATG25-THM-03","name":"主グラフ再圧縮と指数切断"}]
+canonical_examples: ["区間の剰余配置","選択子の多重度","指数切断"]
+problem_patterns: ["ATG25-A01","ATG25-A02","ATG25-A03","ATG25-A04","ATG25-B01","ATG25-B02","ATG25-B03","ATG25-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":11,"exercises":5,"review":3}

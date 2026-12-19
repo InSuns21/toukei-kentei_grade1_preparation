@@ -1,0 +1,36 @@
+chapter: ATG25
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG24","ATG21","ATG22","ATG17"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.controller-input
+    name: "制御プログラムと合法な選択子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（制御プログラムと合法な選択子）"]
+    requires: ["arithmetic-tensor.replication-scale","arithmetic-tensor.trivalent-program"]
+  - id: arithmetic-tensor.controller-gap
+    name: "制御入力に一様な価格不足"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（制御入力に一様な価格不足）"]
+    requires: ["arithmetic-tensor.controller-input","arithmetic-tensor.cube-exclusion-acceleration"]
+  - id: arithmetic-tensor.interval-concentrator
+    name: "自由な対応を許す集中配線"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（自由な対応を許す集中配線）"]
+    requires: ["arithmetic-tensor.sparse-compaction"]
+  - id: arithmetic-tensor.interval-routing
+    name: "均等区間の複製配線"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（均等区間の複製配線）"]
+    requires: ["arithmetic-tensor.interval-concentrator","arithmetic-tensor.lane-permutation"]
+  - id: arithmetic-tensor.controller-recompression
+    name: "主グラフ再圧縮と指数切断"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（主グラフ再圧縮と指数切断）"]
+    requires: ["arithmetic-tensor.controller-input","arithmetic-tensor.interval-routing","arithmetic-tensor.task-compression"]
