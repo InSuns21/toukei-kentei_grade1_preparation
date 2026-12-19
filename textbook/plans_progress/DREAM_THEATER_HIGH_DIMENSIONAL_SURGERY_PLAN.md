@@ -26,7 +26,7 @@
 | SURG8 | 中間次元のquadratic refinement・偶奇・Arf不変量 | SURG4,7 | quadratic refinementと双線形化、mod 2 Arfの基底不変性を示す | 二次元F₂形式の分類 |
 | SURG9 | 群環上のL群・単連結L群の主張と具体例 | SURG7–8,CBO8–9 | L群の同値関係と単連結周期表の適用条件を明示、一般群環の分類は引用 | signature/Arfの例 |
 | SURG10 | 手術障害・零障害とホモトピー同値への手術 | SURG7–9 | 障害零から許される手術で同値を得る定理を引用し核・次元・π条件を追う | hyperbolic核の模型 |
-| SURG11 | 構造集合・normal invariant・手術完全列 | SURG6,10,CBO10 | 構造集合とnormal invariantの写像、完全性の意味を定式化（一般には群の完全列でない） | 基点の逆像の計算 |
+| SURG11 | 構造集合・normal invariant・手術完全列 | SURG6,10,CBO10,HTOP12 | 構造集合とnormal invariantの写像、完全性の意味を定式化（一般には群の完全列でない） | 基点の逆像の計算 |
 | SURG12 | n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート | CBO12,SURG1–11 | n=5のSmale定理とTheta₅計算の外部入力を個別に固定。W=5にh-cobordismを使わない | 次元別仮定の照合 |
 | SURG13 | PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化 | SURG11–12 | TOP/PL/DIFFの構造と比較写像、Stallings/Zeeman等のカテゴリー別定理を引用 | 同相と微分同相の含意図 |
 | SURG14 | MilnorのS^7束の例・ホモトピー球面判定・微分同相障害 | SURG4–6,HTOP13,CBO12 | MilnorのS³束のclutching・Gysin/ホモロジー計算と滑らかな障害の入力を分離 | Euler数1の束、交叉形式 |
