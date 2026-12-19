@@ -207,9 +207,9 @@ chapters:
     title: "素数窓の一シフト判定と疎な標本化"
   - id: RHP51
     path: textbook/volumes/dream_thater/代数系/RHP/RHP51
-    status: planned
+    status: completed
     title: "外部定理の適用・測度・定数の総合照合"
   - id: RHP52
     path: textbook/volumes/dream_thater/代数系/RHP/RHP52
-    status: planned
+    status: completed
     title: "全経路の同時性と自然言語証明の完成判定"
