@@ -1,0 +1,30 @@
+chapter: ATG16
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG15","ATG6"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.trace-shape-bound
+    name: "跡への二誤差上界の形状版"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（跡への二誤差上界の形状版）"]
+    requires: ["arithmetic-tensor.two-error-shared-label"]
+  - id: arithmetic-tensor.per-copy-geometric-bound
+    name: "コピー当たりの幾何費用下界"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（コピー当たりの幾何費用下界）"]
+    requires: ["arithmetic-tensor.trace-shape-bound","matrix-exponent.compatible-system"]
+  - id: arithmetic-tensor.copy-error-ledger
+    name: "コピー尺度での二誤差条件"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（コピー尺度での二誤差条件）"]
+    requires: ["arithmetic-tensor.per-copy-geometric-bound","arithmetic-tensor.trace-two-error-decomposition"]
+  - id: arithmetic-tensor.coordinate-denominator-barrier
+    name: "対向座標wireの分母障壁"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（対向座標wireの分母障壁）"]
+    requires: ["arithmetic-tensor.two-error-shared-label"]
