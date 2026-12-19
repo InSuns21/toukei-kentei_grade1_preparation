@@ -106,7 +106,7 @@ $$
 
 この定理は外部結果として使います。根拠は Evertse–Ferretti, [A further improvement of the Quantitative Subspace Theorem](https://doi.org/10.4007/annals.2013.177.2.4), Annals of Mathematics 177 (2013), pp. 514–515 の式 (1.3) と Absolute Parametric Subspace Theorem です。ここでは同定理を $K$ 上の点に制限しています。$K$ 上で定義された部分空間を $K^n$ と交わらせても真の部分空間になります。外部定理の完全証明は本講では扱いません。
 
-## 4. 部分空間定理とその証明
+## 4. Schmidt部分空間定理
 
 <a id="thm-diog11-subspace"></a>
 
