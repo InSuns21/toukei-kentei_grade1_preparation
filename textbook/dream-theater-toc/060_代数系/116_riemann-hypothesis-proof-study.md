@@ -53,3 +53,5 @@
 50. [RHP50 素数窓の一シフト判定と疎な標本化](textbook/volumes/dream_thater/代数系/RHP/RHP50/index.md)
 51. [RHP51 外部定理の適用・測度・定数の総合照合](textbook/volumes/dream_thater/代数系/RHP/RHP51/index.md)
 52. [RHP52 全経路の同時性と自然言語証明の完成判定](textbook/volumes/dream_thater/代数系/RHP/RHP52/index.md)
+53. [RHP53 正規化格子指数と有理周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP53/index.md)
+54. [RHP54 全区間傾き積分とGram欠損](textbook/volumes/dream_thater/代数系/RHP/RHP54/index.md)

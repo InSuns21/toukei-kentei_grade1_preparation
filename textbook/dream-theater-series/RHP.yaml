@@ -215,11 +215,11 @@ chapters:
     title: "全経路の同時性と自然言語証明の完成判定"
   - id: RHP53
     path: textbook/volumes/dream_thater/代数系/RHP/RHP53
-    status: planned
+    status: completed
     title: "正規化格子指数と有理周期写像"
   - id: RHP54
     path: textbook/volumes/dream_thater/代数系/RHP/RHP54
-    status: planned
+    status: completed
     title: "全区間傾き積分とGram欠損"
   - id: RHP55
     path: textbook/volumes/dream_thater/代数系/RHP/RHP55

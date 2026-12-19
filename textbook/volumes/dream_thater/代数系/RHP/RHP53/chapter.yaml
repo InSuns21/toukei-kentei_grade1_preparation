@@ -1,0 +1,21 @@
+id: RHP53
+title: "正規化格子指数と有理周期写像"
+volume: foundations
+status: supplementary
+prerequisites: [RHP19, RHP38, RHP39, RHP41, RHP51]
+official_scope: []
+learning_objectives:
+  - "整数像部分格子の有限指数性と最大性を証明する"
+  - "正規化指数費用と傾きの変化を計算する"
+  - "切断欠損積分の上界を導き周期写像に接続する"
+definitions:
+  - { id: RHP53-DEF-01, name: "整数像部分格子と正規化指数費用" }
+theorems:
+  - { id: RHP53-THM-01, name: "指数による平均傾きの変化" }
+  - { id: RHP53-PROP-01, name: "指数費用を含む切断欠損積分" }
+canonical_examples: ["一座標の分母","傾き損失の集中","切断欠損の鋭さ"]
+problem_patterns: [RHP53-A1, RHP53-A2, RHP53-A3, RHP53-A4, RHP53-B1, RHP53-B2, RHP53-B3, RHP53-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

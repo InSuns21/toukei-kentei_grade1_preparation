@@ -1,0 +1,16 @@
+chapter: RHP54
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP39, RHP40, RHP44, RHP53]
+forward_references: []
+concepts:
+  - id: rh-proof-study.centered-projector-deficit
+    name: "中心化射影による階数欠損"
+    kind: lemma
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.full-interval-slope-deficit
+    name: "全区間の傾き欠損評価"
+    kind: theorem
+    introduction: formal
+    requires: []

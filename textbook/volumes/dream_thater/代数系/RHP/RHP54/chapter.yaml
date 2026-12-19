@@ -1,0 +1,21 @@
+id: RHP54
+title: "全区間傾き積分とGram欠損"
+volume: foundations
+status: supplementary
+prerequisites: [RHP39, RHP40, RHP44, RHP53]
+official_scope: []
+learning_objectives:
+  - "中心化射影からGram欠損の上界を導く"
+  - "整数像のフィルトレーションと全射による余次元を比較する"
+  - "全区間積分を二次不等式に帰着し半階数の鋭さを示す"
+  - "有限Lean命題の仮定と算術入力を区別する"
+definitions: []
+theorems:
+  - { id: RHP54-LEM-01, name: "中心化射影による階数欠損" }
+  - { id: RHP54-THM-01, name: "全区間の傾き欠損評価" }
+canonical_examples: ["中心化射影","無誤差frame","半階数での指数費用集中"]
+problem_patterns: [RHP54-A1, RHP54-A2, RHP54-A3, RHP54-A4, RHP54-B1, RHP54-B2, RHP54-B3, RHP54-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []

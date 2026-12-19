@@ -1,7 +1,7 @@
 # DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP56）
 
 設計初版: 2026-11-23 JST / 文献更新: 2026-12-19 JST（12/13改訂を継承）（11/28までの資料に加え、Liu、Dehaye–Fröhlich、Holtz、RubinsteinとAdriazolaの12/11改訂稿）  
-状態: **進行中・全56講（既存52講＋追加4講）**。12/19のmainでRHP1〜52完了、RHP53〜56は追加計画。進捗の正本は系列manifest。横断責務は残り、PLANはplans_progressに保持。  
+状態: **進行中・全56講（既存52講＋追加4講）**。12/19のmainでRHP1〜52完了、追加4講のうちRHP53〜54を実装。進捗の正本は系列manifest。横断責務は残り、PLANはplans_progressに保持。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
@@ -325,3 +325,7 @@ RHP51・52で測度・形式次数・モーメント、環間の比較、固定�
 - OpenAIのERHは[別系列ERH60講](../plans/DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)（family 384、12/12公開）に委ねる。既存未マージPR #5684の設計を現行mainに統合し、重複するRHP53以降のテンソル応用を作らない。[ATG76講](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の一般理論からERH14–18への選択依存とし、ERHはRHP全56講を必修としない。
 - 12/16 Liuの二つのArtin正則性・ERH証明（arXiv:2612.28560v1）とAlpöge–Anonymous–Claudeのproject 14の検証は[AHL24講](../plans/DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)に委ねる。共通の12/14一般理論は[ATX48講](../plans/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)が所有。Artinの帯内の零点・極の位置と全平面での整関数性を区別する。Liu稿のLean形式化は進行中で、別版の独立認証を代用しない。
 - RHP56と横断監査が完了した後にのみPLAN doneを判定。ERH/AHLの全講完了をRHPの完了条件にしない。原稿の更新で追加責務が必要なら理由付きで計画改訂する。
+
+### RHP53–54の到達点
+
+固定版JustRH §13の整数像部分格子、正規化指数費用、切断欠損積分、中心化射影、全区間の二次不等式と半階数での鋭い格子例を教材化した。FullInterval.leanの有限セル命題の仮定を区別した。実際の周期族に対する一様なGram条件、指数上界、Paper 2の全定理照合と算術入力の供給は残責務である。次講はRHP55。

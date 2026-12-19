@@ -1,0 +1,21 @@
+chapter: RHP53
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP19, RHP38, RHP39, RHP41, RHP51]
+forward_references: []
+concepts:
+  - id: rh-proof-study.integral-source-index
+    name: "整数像部分格子と正規化指数費用"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.index-slope-change
+    name: "指数による平均傾きの変化"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.truncated-index-deficit
+    name: "指数費用を含む切断欠損積分"
+    kind: proposition
+    introduction: formal
+    requires: []
