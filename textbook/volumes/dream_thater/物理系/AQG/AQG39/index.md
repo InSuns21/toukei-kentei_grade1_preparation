@@ -16,9 +16,9 @@ $$
 
 ## 2. 狭い面積帯に集中する状態では何が見えなくなるか
 
-[AQG33の面積による一定ブーストの量子表現](../AQG33/index.md#prop-aqg33-boost-representation)から、角の相対ブーストのラピディティ（双曲回転の無次元パラメータ）を $\eta$ とすると、$\kappa=8\pi G_N$、向き $\sigma=-1$、$\tau=\eta$ を用いると、原論文に合わせた作用は $U_\eta=\exp(i\eta S/(2\pi))$ です。全状態が同じ面積ならこれは単一の位相になり、期待値には影響しません。
+[AQG33の面積による一定ブーストの量子表現](../AQG33/index.md#prop-aqg33-boost-representation)から、角の相対ブーストのラピディティ（双曲回転の無次元パラメータ）を $\eta$ とします。$\kappa=8\pi G_N$、向き $\sigma=-1$、$\tau=\eta$ を用いると、原論文に合わせた作用は $U_\eta=\exp(i\eta S/(2\pi))$ です。全状態が同じ面積ならこれは単一の位相になり、期待値には影響しません。
 
-面積が完全に一致しない場合も位相のずれを評価できます。$C:H\to K$ を有界な準備作用素とし、$W=C^\dagger C$ と置きます。$P$ は有限階数の非零直交射影です。$PH$ の正規直交基底 $(e_i)_{i=1}^n$ を取り、共役Hilbert空間 $\bar H$ のベクトル $\bar e_i$ を用います。これは内積の複素共役を取った空間で、基底の取り替えによらず次のベクトルが定まります。
+面積が完全に一致しない場合も位相のずれを評価できます。$C:H\to K$ を有界な準備作用素とし、$W=C^\dagger C$ と置きます。$P$ は有限階数の非零直交射影です。$PH$ の正規直交基底 $(e_i)_{i=1}^n$ を取り、[共役Hilbert空間](../../../解析系/AQFT/AQFT19/index.md#def-aqft19-conjugate-hilbert) $\bar H$ のベクトル $\bar e_i$ を用います。これは内積の複素共役を取った空間で、基底の取り替えによらず次のベクトルが定まります。
 
 $$
 \Phi_P=\sum_{i=1}^n Ce_i\otimes\bar e_i,\quad
@@ -31,7 +31,24 @@ $N_P>0$ のとき $\psi_P=\Phi_P/\sqrt{N_P}$ です。$\bar H$ 側のブース�
 
 <!-- formal-statement-start -->
 > **命題（有限切断のブースト応答評価）**
-> $S$ を有界自己共役作用素、$C$ を有界作用素、$P$ を有限階数直交射影とし、$PH$ の正規直交基底 $(e_i)$ に対して、$\Phi_P=\sum_i Ce_i\otimes\bar e_i$、$N_P=\|\Phi_P\|^2>0$、$\psi_P=\Phi_P/\sqrt{N_P}$ とする。$U_\eta=\exp(i\eta S/(2\pi))$ とし、$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とする。$\psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P$、$D_P=PWP/N_P$ とおく。任意の実数 $s_0,\eta$ について
+> Hilbert空間 $H,K$ を取り、$H$ 上の有界自己共役作用素を $S$、有界写像を $C:H\to K$、非零有限階数直交射影を $P$ とする。$PH$ の正規直交基底を $(e_i)$ とし、実数 $\eta,s_0$ に対し、
+>
+> $$
+> W=C^\dagger C,\qquad \Phi_P=\sum_i Ce_i\otimes\bar e_i,\qquad
+> N_P=\|\Phi_P\|^2>0
+> $$
+>
+> と仮定する。$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とし、
+>
+> $$
+> \psi_P=\Phi_P/\sqrt{N_P},\quad U_\eta=\exp(i\eta S/(2\pi)),
+> $$
+>
+> $$
+> \psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P,\quad D_P=PWP/N_P
+> $$
+>
+> とおく。このとき、
 
 $$
 \left|\langle O\rangle_{\eta,P}-\langle O\rangle_{0,P}\right|
@@ -55,7 +72,7 @@ $$
 =\langle\chi-\psi,O\chi\rangle+\langle\psi,O(\chi-\psi)\rangle .
 $$
 
-Cauchy–Schwarzの不等式により絶対値は $2\|O\|\|\chi-\psi\|$ 以下です。
+[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)により絶対値は $2\|O\|\|\chi-\psi\|$ 以下です。
 
 有限和を展開すると、任意の有界作用素 $B$ に対して
 

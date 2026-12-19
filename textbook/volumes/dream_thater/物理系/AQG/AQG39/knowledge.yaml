@@ -1,14 +1,14 @@
 chapter: AQG39
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG35, AQG38, AQG37, AQG33]
+prerequisites: [AQG35, AQG38, AQG37, AQG33, AQFT19]
 concepts:
   - id: aqg.finite-cut-boost-bound
     name: 有限切断のブースト応答評価
     kind: proposition
     introduction: formal
     introduction_aliases: [命題（有限切断のブースト応答評価）]
-    requires: [aqg.quantum-uniform-boost]
+    requires: [aqg.quantum-uniform-boost, aqft.conjugate-hilbert-space]
   - id: aqg.infinite-area-band-concentration
     name: 無限次元空間の面積帯への集中
     kind: proposition

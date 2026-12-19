@@ -2,7 +2,7 @@ id: AQG39
 title: "有限次元性の背理法"
 volume: foundations
 status: supplementary
-prerequisites: [AQG35, AQG38, AQG37, AQG33]
+prerequisites: [AQG35, AQG38, AQG37, AQG33, AQFT19]
 official_scope: []
 learning_objectives:
   - 有限階数切断のブースト応答をスペクトル関数から評価する

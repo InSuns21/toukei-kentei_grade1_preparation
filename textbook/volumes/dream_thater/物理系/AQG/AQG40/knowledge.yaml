@@ -1,7 +1,7 @@
 chapter: AQG40
 scope: dream-theater
 coverage: complete
-prerequisites: [AQG39, AQG38, AQG32]
+prerequisites: [AQG39, AQG38, AQG32, AQFT24]
 concepts:
   - id: aqg.finite-area-spectrum-weight
     name: 有限次元の面積分解と熱的重み

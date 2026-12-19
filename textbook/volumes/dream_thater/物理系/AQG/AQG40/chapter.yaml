@@ -2,7 +2,7 @@ id: AQG40
 title: "面積離散性・AdS境界の状態数"
 volume: foundations
 status: supplementary
-prerequisites: [AQG39, AQG38, AQG32]
+prerequisites: [AQG39, AQG38, AQG32, AQFT24]
 official_scope: []
 learning_objectives:
   - 有限次元面積空間の固有値分解と規格化トレースを計算する
