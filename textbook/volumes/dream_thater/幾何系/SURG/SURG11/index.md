@@ -54,9 +54,19 @@ $(S^6,R)$ と $(S^6,\operatorname{id})$ の間では $d=R$ とすると $\operat
 
 [SURG6 の法不変量](../SURG6/index.md#def-surg6-invariant) の集合を $\mathcal N(X)$ と書きます。基点 $0_{\mathcal N}$ は標準法データを付けた恒等写像です。法コボルディズムでは標的を $X\times I$ とし、両端の法データを同時に延長します。
 
-構造の標識 $f$ は連続写像でもよいので、まず滑らかな代表を作ります。一般に閉滑らかな多様体 $P,Q$ と連続写像 $h:P\to Q$ を取ります。[コンパクト滑らかな多様体の Euclid 埋め込み](../../GEO/GEO4/index.md#thm-geo4-compact-euclidean-embedding) により $Q\subset\mathbb R^N$ とみなし、[管状近傍から部分多様体への収縮](../../MORS/MORS4/index.md#prop-mors4-tube-retraction) から開近傍 $U$ と滑らかな射影 $r:U\to Q$（$r|_Q=\operatorname{id}_Q$）を取ります。$Q$ のコンパクト性から、$Q$ の各点を中心とする半径 $\varepsilon>0$ の球が $U$ に含まれるようにできます。
+構造の標識 $f$ は連続写像でもよいので、まず滑らかな代表を作ります。一般に閉滑らかな多様体 $P,Q$ と連続写像 $h:P\to Q$ を取ります。
 
-連続性から、各開集合 $U_j$ で代表点 $x_j\in U_j$ との差 $\|h(x)-h(x_j)\|<\varepsilon$ が成立する有限開被覆を取ります。[開被覆に従属する滑らかな 1 の分割の存在](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を使い、非負の滑らかな関数 $\rho_j$ で $\operatorname{supp}\rho_j\subset U_j$、$\sum_j\rho_j=1$ を満たすものを取ります。細分して得た関数は対応する $U_j$ ごとに足し合わせます。滑らかな写像 $g:P\to\mathbb R^N$ を
+[コンパクト滑らかな多様体の Euclid 埋め込み](../../GEO/GEO4/index.md#thm-geo4-compact-euclidean-embedding) により $Q\subset\mathbb R^N$ とみなします。
+
+[管状近傍から部分多様体への収縮](../../MORS/MORS4/index.md#prop-mors4-tube-retraction) から開近傍 $U$ と滑らかな射影 $r:U\to Q$（$r|_Q=\operatorname{id}_Q$）を取ります。
+
+$Q$ のコンパクト性から、$Q$ の各点を中心とする半径 $\varepsilon>0$ の球が $U$ に含まれるようにできます。
+
+連続性から、各開集合 $U_j$ で代表点 $x_j\in U_j$ との差 $\|h(x)-h(x_j)\|<\varepsilon$ が成立する有限開被覆を取ります。
+
+[開被覆に従属する滑らかな 1 の分割の存在](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を使い、非負の滑らかな関数 $\rho_j$ で $\operatorname{supp}\rho_j\subset U_j$、$\sum_j\rho_j=1$ を満たすものを取ります。
+
+細分して得た関数は対応する $U_j$ ごとに足し合わせます。滑らかな写像 $g:P\to\mathbb R^N$ を
 
 $$
 g(x)=\sum_j\rho_j(x)h(x_j)
@@ -69,9 +79,19 @@ $$
 \le\sum_j\rho_j(x)\|h(x_j)-h(x)\|<\varepsilon.
 $$
 
-従って $0\le t\le1$ で線分 $(1-t)h(x)+tg(x)$ は $U$ 内にあります。$r((1-t)h(x)+tg(x))$ は $h$ から滑らかな写像 $r\circ g$ へのホモトピーです。これを $P=M,Q=X$ として適用すると、比較写像を恒等写像に取れるので構造を変えずに標識を滑らかにできます。以下ではその代表を $f$ と書きます。
+従って $0\le t\le1$ で線分 $(1-t)h(x)+tg(x)$ は $U$ 内にあります。
 
-[ホモトピー同値](../../ATOP/ATOP2/index.md#def-atop2-homotopy-equivalence) $f:M\to X$ はホモトピー逆写像 $u:X\to M$ を持ちます。$u$ も滑らかな代表に取り替えます。[安定法束](../SURG6/index.md#def-surg6-stable-normal) $\nu_M$ の代表を引き戻して標的束 $\xi=u^*\nu_M$ を取ります。ここで $f^*$ と $u^*$ はそれぞれの写像による束の引き戻し、$\cong$ は束同型を表します。すると、
+$r((1-t)h(x)+tg(x))$ は $h$ から滑らかな写像 $r\circ g$ へのホモトピーです。
+
+これを $P=M,Q=X$ として適用すると、比較写像を恒等写像に取れるので構造を変えずに標識を滑らかにできます。以下ではその代表を $f$ と書きます。
+
+[ホモトピー同値](../../ATOP/ATOP2/index.md#def-atop2-homotopy-equivalence) $f:M\to X$ はホモトピー逆写像 $u:X\to M$ を持ちます。
+
+$u$ も滑らかな代表に取り替えます。
+
+[安定法束](../SURG6/index.md#def-surg6-stable-normal) $\nu_M$ の代表を引き戻して標的束 $\xi=u^*\nu_M$ を取ります。
+
+ここで $f^*$ と $u^*$ はそれぞれの写像による束の引き戻し、$\cong$ は束同型を表します。すると、
 
 $$
 f^*\xi=f^*(u^*\nu_M)\cong(u\circ f)^*\nu_M\cong\nu_M.
@@ -87,7 +107,11 @@ $$
 
 $G$ は安定球面の自己ホモトピー同値を表す空間であって基本群ではなく、$O$ は安定直交群です。
 
-$BO$ と $BG$ はそれぞれ安定ベクトル束と安定球面ファイブレーションの分類空間であり、$J:BO\to BG$ は前者から後者を取る写像です。$BG$ の基点 $b_G$ 上の [ホモトピーファイバー](../../HTOP/HTOP12/index.md#def-htop12-hofiber) として $G/O$ を記述できます。具体的には $b\in BO$ と、$\gamma(0)=b_G,\ \gamma(1)=J(b)$ を満たす道 $\gamma:[0,1]\to BG$ の組 $(b,\gamma)$ を記録します。
+$BO$ と $BG$ はそれぞれ安定ベクトル束と安定球面ファイブレーションの分類空間であり、$J:BO\to BG$ は前者から後者を取る写像です。
+
+$BG$ の基点 $b_G$ 上の [ホモトピーファイバー](../../HTOP/HTOP12/index.md#def-htop12-hofiber) として $G/O$ を記述できます。
+
+具体的には $b\in BO$ と、$\gamma(0)=b_G,\ \gamma(1)=J(b)$ を満たす道 $\gamma:[0,1]\to BG$ の組 $(b,\gamma)$ を記録します。
 
 分類定理により $\mathcal N(X)\cong[X,G/O]$ となります。
 
