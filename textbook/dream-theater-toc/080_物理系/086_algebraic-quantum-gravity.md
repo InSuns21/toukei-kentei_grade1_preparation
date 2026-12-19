@@ -39,3 +39,5 @@
 36. [AQG36 重力子対生成・消滅振幅](textbook/volumes/dream_thater/物理系/AQG/AQG36/index.md)
 37. [AQG37 量子的集束と時計のスペクトル制限](textbook/volumes/dream_thater/物理系/AQG/AQG37/index.md)
 38. [AQG38 因果ダイヤモンドの状態存在](textbook/volumes/dream_thater/物理系/AQG/AQG38/index.md)
+39. [AQG39 有限次元性の背理法](textbook/volumes/dream_thater/物理系/AQG/AQG39/index.md)
+40. [AQG40 面積離散性・AdS境界の状態数](textbook/volumes/dream_thater/物理系/AQG/AQG40/index.md)

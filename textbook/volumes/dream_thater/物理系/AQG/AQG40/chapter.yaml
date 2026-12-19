@@ -1,0 +1,24 @@
+id: AQG40
+title: "面積離散性・AdS境界の状態数"
+volume: foundations
+status: supplementary
+prerequisites: [AQG39, AQG38, AQG32, AQFT24]
+official_scope: []
+learning_objectives:
+  - 有限次元面積空間の固有値分解と規格化トレースを計算する
+  - 面積間行列要素とブースト位相の関係を説明する
+  - 独立成分の合同切断の収束から熱的トレースを評価する
+  - 有限エネルギー帯の次元と最低固有値を証明する
+  - 最小射影から境界の生成空間を構成する
+definitions: []
+theorems:
+  - { id: AQG40-PROP-01, name: "有限次元の面積分解と熱的重み" }
+  - { id: AQG40-PROP-02, name: "独立な二成分の部分和と熱的トレース" }
+  - { id: AQG40-PROP-03, name: "熱的トレースと有限エネルギー帯の状態数" }
+  - { id: AQG40-PROP-04, name: "最小射影からの境界生成空間" }
+canonical_examples: ["有限次元面積空間の固有値分解と規格化トレースを計算する","面積間行列要素とブースト位相の関係を説明する","独立成分の合同切断の収束から熱的トレースを評価する","有限エネルギー帯の次元と最低固有値を証明する","最小射影から境界の生成空間を構成する"]
+problem_patterns: [AQG40-A01, AQG40-A02, AQG40-A03, AQG40-A04, AQG40-B01, AQG40-B02, AQG40-B03, AQG40-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

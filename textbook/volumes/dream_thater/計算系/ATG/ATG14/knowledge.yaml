@@ -33,7 +33,7 @@ concepts:
     kind: lemma
     introduction: formal
     introduction_aliases: ["補題（外積挿入と除去の恒等式）"]
-    requires: []
+    requires: ["linear.exterior-power", "linear.wedge-product", "linear.interior-product", "linear.exterior-power-basis-dimension"]
   - id: arithmetic-tensor.integer-index-interpolation
     name: "整数添字移動による準備の補間"
     kind: lemma

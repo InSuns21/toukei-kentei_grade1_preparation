@@ -1,0 +1,23 @@
+id: ATG16
+title: "跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG15","ATG6"]
+official_scope: []
+learning_objectives:
+  - "二誤差下界の補正費用を全成分数と直径で抑える"
+  - "コピー尺度の分母比と相対誤差から幾何費用下界を導く"
+  - "成分誤差とFrobenius相対誤差を区別する"
+  - "対向座標wireの分母損失をエントロピーで対数評価する"
+definitions: []
+theorems:
+  - { id: ATG16-THM-01, name: "跡への二誤差上界の形状版" }
+  - { id: ATG16-COR-01, name: "コピー当たりの幾何費用下界" }
+  - { id: ATG16-PROP-01, name: "コピー尺度での二誤差条件" }
+  - { id: ATG16-COR-02, name: "対向座標wireの分母障壁" }
+canonical_examples: ["三地点ラベルの全成分数と非零成分数","正三角形でのコピー当たり下界","対向座標wireの分母比"]
+problem_patterns: ["ATG16-A01","ATG16-A02","ATG16-A03","ATG16-A04","ATG16-B01","ATG16-B02","ATG16-B03","ATG16-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }

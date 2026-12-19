@@ -158,11 +158,11 @@ chapters:
     title: "因果ダイヤモンドの状態存在"
   - id: AQG39
     path: textbook/volumes/dream_thater/物理系/AQG/AQG39
-    status: planned
+    status: completed
     title: "有限次元性の背理法"
   - id: AQG40
     path: textbook/volumes/dream_thater/物理系/AQG/AQG40
-    status: planned
+    status: completed
     title: "面積離散性・AdS境界の状態数"
   - id: AQG41
     path: textbook/volumes/dream_thater/物理系/AQG/AQG41
