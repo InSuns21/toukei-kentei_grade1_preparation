@@ -109,7 +109,9 @@ $\varepsilon=-1$ なら $A$ は交代行列です。$i<j$ で $C_{ij}=A_{ij},C_{
 
 $$
 L_{4j}(\mathbb Z)\cong\mathbb Z,\quad L_{4j+1}(\mathbb Z)=0,
-$$$$
+$$
+
+$$
 L_{4j+2}(\mathbb Z)\cong\mathbb Z/2,\quad L_{4j+3}(\mathbb Z)=0.
 $$
 > 偶数次元の同型はそれぞれ偶単模対称形式の符号数を8で割った値、および二次精密化の Arf不変量で与えられる。
