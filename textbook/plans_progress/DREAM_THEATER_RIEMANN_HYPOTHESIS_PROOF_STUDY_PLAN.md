@@ -1740,3 +1740,47 @@ q_k:M→P_k は座標射影、q_kφ=ψ_k なので全射。a^kP_k=0 より a^kM�
 TowerCompl で a は有限生成、A=AdicCompletion_a R、a_A=aA。a^kP_k=0 から P_k は R/a^k 加群、評価 A→R/a^k を通して A 加群。A の元 s について、mod a^(k+1) の代表 r∈R は mod a^k の代表にもなるため π_k(sx)=π_k(rx)=rπ_k(x)=sπ_k(x)。元の R 線形遷移は A 線形でもある。R からのスカラー制限と A の作用の整合は評価の乗法性で従う。任意の A 加群 N について a_A^kN=a^kN（(aA)^k=a^kA、(ra)x=r(ax) による有限和の両包含）。従って核と冪零条件は A 上に移り、P_1 の R 生成元は A 生成元でもある。a の有限生成性から A が a_A-adically complete という Mathlib の AdicCompletion.isAdicComplete_self を使用して4節の定理を適用。得た M は A 上有限生成、R 上の射影核も a^kM と同定できる。R 上での有限生成性は結論に含まれない。
 
 **判定。** ULim の商・零判定、有限精度の対角選択、有限生成イデアルと商の交換、遷移の全射性と核、TowerFin の自由加群からの持ち上げ・Cauchy 列・射影核、TowerCompl のスカラー拡大を再計算し、別観点で量化順・添字・有限性を照合した。AdicCompletion.isAdicComplete_self 等の Mathlib 基礎定理は入力として区別する。次は Patched の局所化・準正則列・近似消滅と同一加群への接続を扱う。Kisin/Thorne 原典との全同定、変形環と自由性の供給は残る。PLANのみ追記、講義・manifest・規約は変更しない。同一担当者の再計算・再読であり、第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
+
+### 横断監査第32回（2026-12-20）：局所化したパッチ加群・準正則列・近似消滅
+
+固定版40e56bab。第31回の ULim と逆極限を [Patched.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/Patched.lean) の実構成に接続する。R は可換環、Y=(y_s) は有限生成イデアル、m は精度のイデアル、f∈R、S=R[1/f]、𝔶=YS、BB=AdicCompletion_𝔶 S とする。U_k=ULim(F,Y^k+m^j,M_N)（j を精度の変数とする）。P_k=S⊗_R U_k。記号 Y をイデアルに限定し、原版の localized module の引数 Y は以下 L と記す。
+
+#### 1. テンソル積と遷移の核
+
+第31回から U_(k+1)→U_k は全射、核 Y^kU_(k+1)、Y^kU_k=0。一般に t:X→X' が全射で ker t=aX、aX'=0 なら右完全性により S⊗_R ker t→S⊗_R X→S⊗_R X'→0 が完全。ker(t_S) は左の像。x=Σ_i r_i x_i∈aX (r_i∈a) に対して s⊗x=Σ_i image(r_i)(s⊗x_i)∈aS·(S⊗X)。テンソルの有限和で全ての核がこの部分加群に入る。逆向きは a が X' を零化するから各純テンソル上 image(r)(s⊗x')=s⊗(rx')=0、従って aS も全体を零化する。よって ker(t_S)=(aS)(S⊗X)。平坦性による左端の単射を余分に必要としない（S は実際に局所化なので平坦）。(Y^k)S=(YS)^k により P_(k+1)→P_k は全射、核 𝔶^k P_(k+1)、𝔶^k P_k=0。
+
+g:U_1→L が f に関する局所化写像で L は S 上有限生成なら、局所化の普遍性から P_1≃_S L。第31回の TowerCompl を S,𝔶,P_k に適用して MM と全射 q_k:MM→P_k、ker q_k=𝔶^kMM、∩ker q_k=0、BB 上の有限生成性を得る。q=e₁∘q₁:MM→L（e₁ は上の同型）なので ker q=𝔶MM。これは一度構成した MM に対する結論である。
+
+#### 2. 冪級数の有限商から QRegAt へ
+
+[QRegPS.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/QRegPS.lean) と [MemSpanVariable.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/MemSpanVariable.lean)。Λ を可換環、σ を有限集合、A=Λ[[X_s:s∈σ]]、J=(X_s)、I⊂Λ とする。定数項0の級数 g の非零次数の各モノミアル X^α について α_i>0 の一つの i を選び、その係数を h_i の X^(α−e_i) に配分すれば g=Σ_i X_i h_i。添字集合 σ が有限なので有限和で J に属す。J^(a+1) の元は次数≤a の係数が零（積の Cauchy 和の次数加法性、有限和）。I A の元の各係数は I に属す（係数を Λ/I へ写す環準同型で消える）。
+
+Σ_{|β|=a} X^β c_β ∈ J^(a+1)+IA とする。次数 a の α 係数を取ると、β≤α かつ |β|=|α| なら β=α なので左は c_α の定数項に等しい。右の J^(a+1) 部分は0、IA 部分は I。従って c_α−C(constantCoeff c_α)∈J、C(constantCoeff c_α)∈IA、すなわち c_α∈J+IA。これが QRegAt(A,X,IA,a)。
+
+[QuotientRegularAtOfQuotientFreeOverPowerSeries.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/QuotientRegularAtOfQuotientFreeOverPowerSeries.lean) では s:A→R、y_s=s(X_s)、m=(m_Λ)R、K=Y^(a+1)+m^j とする。M/KM≃(A/(J^(a+1)+m_Λ^j A))^r の加法同型が A 作用と整合するという入力を使う。c_β の像の i 座標を t_(β,i)∈A へ持ち上げる。元の関係式 Σ y^β c_β∈KM を商へ写せば各 i で Σ X^β t_(β,i)∈J^(a+1)+m_Λ^j A。上の係数比較から t_(α,i)∈J+m_Λ^j A。標準基底の逆像 m_i∈M を持ち上げると c_α−Σ_i s(t_(α,i))m_i∈KM。K⊂Y+m^j かつ各 s(t_(α,i))∈Y+m^j なので c_α∈(Y+m^j)M。ここで M 自体の R 自由性は不要、商の A 作用と有限自由性を使う。
+
+#### 3. 準正則性の ULim・局所化・逆極限への移送
+
+[QRegLim.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/QRegLim.lean)。a<k とし、U_k 上の関係 Σ_{|β|=a} y^β c_β∈Y^(a+1)U_k を取る。各 c_β の列代表 p_(β,N) を選ぶ。第31回の有限生成イデアルの判定により、各 j で eventually Σ y^β p_(β,N)∈(Y^(a+1)+Y^k+m^j)M_N=(Y^(a+1)+m^j)M_N（a+1≤k）。仮定の QRegAt(M_N,y,m^j,a) と同時に成立する添字集合で p_(α,N)∈(Y+m^j)M_N。Y+Y^k=Y（k≥1）と同じ判定から c_α∈YU_k。よって QRegAt(U_k,y,0,a)。
+
+[QRegScal.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/QRegScal.lean)。局所化 i:M→T⁻¹M について有限個の係数 c'_β の共通分母 s∈T を取って i(c_β)=s c'_β。関係式 Σ y^β c'_β∈K T⁻¹M（K=Y^(a+1)+J）を s 倍して i(z)∈K T⁻¹M, z=Σ y^β c_β。有限和による K T⁻¹M の表示から別の分母 t₀ を払い t₀i(z)=i(w), w∈KM。同じ像の等式から u∈T が存在し u(t₀z−w)=0。t=ut₀ として tz∈KM。QRegAt(M,y,J,a) を t c_β に適用すると t c_α∈(Y+J)M。像を取り ts c'_α∈(Y+J)T⁻¹M、ts は局所化で可逆だから c'_α∈(Y+J)T⁻¹M。i の単射性を仮定して分母を消してはいない。R→S のスカラー拡大に関しても、拡大イデアルの作用 (KS)P=KP と単項式の環準同型による像の一致から QRegAt の表現が等価。従って P_k 上 QRegAt(P_k,image(y),0,a)。
+
+[QRegTower.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/QRegTower.lean)。MM 上の次数 a の関係が 𝔶^(a+1)MM に入るなら q_(a+1) で0になる。P_(a+1) の QRegAt を適用すると各 q_(a+1)(c_α)∈𝔶P_(a+1)。q_(a+1) が全射なので c_α∈𝔶MM+ker q_(a+1)=𝔶MM+𝔶^(a+1)MM=𝔶MM。全 a について成立するので準正則列。さらに S→BB の上のスカラー移送で BB 上の準正則性も同じ MM に成立する。a=0 の場合も k=a+1=1 で処理できる。通常の正則列・非零性・Cohen–Macaulay 性を追加で主張していない。
+
+#### 4. 近似消滅を実消滅へ移す指数の量化
+
+[ULimScal.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/ULimScal.lean) の零判定から、r∈R について ∀k ∃e_k ∀j ∀^F N ∀x∈M_N, f^(e_k)r x∈(Y^k+m^j)M_N なら f^(e_k)r が U_k を零化。テンソルに移し f が S で単元なので r が P_k を零化する。q_k(rx)=r q_k(x)=0 が全 k に成立、分離性から rx=0 in MM。e_k は k に依存できるが j より先に選ぶ必要がある。
+
+[ExistsPowMaximalIdealSmulFiniteEqZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/ExistsPowMaximalIdealSmulFiniteEqZero.lean)、[FiniteModuleMaximalIdealAnnihilation.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/FiniteModuleMaximalIdealAnnihilation.lean)。Λ は Noetherian 局所環、有限剰余体、X は Λ 上有限生成、Λ→R の作用が整合、R は局所環。X/(Y+m^j)X は X/m_Λ^jX の商なので有限集合（m_Λ^i/m_Λ^(i+1) の有限生成剰余体ベクトル空間を順に用いる）。有限 R 加群 Q の降鎖 m_R^i Q は停止し L=m_R L となる。L は有限集合なので有限生成、Nakayama（m_R は Jacobson radical）から L=0。従って固定 j について m_R^c Q=0 となる c が存在。有限商の φψ=f id より a∈m_R^c, x∈M_N/(Y+m^j)M_N に対し fa x=φ(aψx)=0。従って f m_R^c M_N⊂(Y+m^j)M_N eventually。
+
+[SmulPowLeOfStep.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/SmulPowLeOfStep.lean)。B=(f)m_R^c とすると B M_N⊂(Y+m^j)M_N から帰納で B^kM_N⊂(Y^k+m^j)M_N： (Y^k+m^j)(Y+m^j)⊂Y^(k+1)+m^j、各イデアル作用が可換。従って各 k,j について f^k m_R^(ck) M_N⊂(Y^k+m^j)M_N。c は j 依存、k 依存も許されるが f の指数は k に固定される。k=0 は Y^0=R で自明。
+
+[PmodEx.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/PmodEx.lean) の hnil：ii=(Gs)、ある e について各 r∈Gs と任意精度 c' で eventually a_N M_N=0, (fr)^e−a_N∈m_R^(c')。固定 k,j に上の ck を c' として選び f^k(fr)^e x=f^k((fr)^e−a_N)x∈(Y^k+m^j)M_N。4節冒頭を r'=(fr)^e に適用（e_k=k）すれば (fr)^e MM=0。S 上の単元 f^e を消去し r^e MM=0、BB の作用とも整合するので r∈comap_R(rad Ann_BB MM)。生成元全部について成り立つから ii⊂comap_R(rad Ann_BB MM)。ii⊂Ann や任意の r に同じ e が成り立つことまでは結論していない。
+
+#### 5. 特殊化 fiber の同定
+
+[YCplMemOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/YCplMemOf.lean) は BB→S/𝔶^n の評価核が 𝔶^n BB であることを有限生成イデアルの完備化定理から得る。従って S/𝔶≃BB/𝔶BB：全射は各評価の代表、単射は s の像の評価が s mod 𝔶 であること。IsYCpl の dense は b∈BB の mod 𝔶^n の代表 s=r/f^k を選んで f^k b−r∈Y^nBB、strict は r の像が Y^nBB に属せば r/1∈Y^nS からある k で f^k r∈Y^n を得る局所化の整除判定。Noetherian 性は R の Noetherian 性から局所化と完備化の定理を利用する。
+
+[FibEquiv.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/FibEquiv.lean) で y_s X=0 なら YX=0。純テンソル b⊗x に対し image(y_s)b⊗x=b⊗y_s x=0 なので YBB と YS が対応テンソルを零化。S⊗X→BB⊗X は S/𝔶≃BB/𝔶BB を通して同型：任意の b の代表 s を選べば b⊗x=s⊗x、代表の差は 𝔶 に入るので逆写像は選択に依存せず、加法性・R バランスも代表の差を同様に消去して従う。q:MM→S⊗X の核は 𝔶MM=𝔶BB·MM。合成 φ:MM→BB⊗X は BB 線形：b≡s mod 𝔶BB とすれば b m−s m∈ker q、対象側も 𝔶BB が零化するので φ(bm)=bφ(m)。全射と核から MM/(YBB)MM≃_BB BB⊗_R X。hqr' と hnil' も同じ MM を使う。これは PMod の fin,qr,fib,nil をまとめて供給する内部構成。
+
+**判定。** Patched の全本体の主要代数計算（遷移核、局所化、QRegAt、完備化、近似消滅、fiber）および PmodEx の接続を第31回と合わせ再構成した。有限商からの二方向写像の具体的供給、X の自由性・変形環の表現可能性、annihilator の生成関係、chainAbs/galOut への接続を次の責務とする。局所化・完備化の基礎定理は入力であり外部原典の完全同定ではない。PLANのみ追記、講義・manifest・規約は不変。同一担当者の再計算と別観点照合、第三者独立査読と外部Lean全再ビルドは承認済みの完了条件外。
