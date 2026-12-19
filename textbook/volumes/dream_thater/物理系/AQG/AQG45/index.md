@@ -352,7 +352,9 @@ $$
 $$
 L^2a=\frac{d}{dx}\left(\frac{a'}{4x^2}-\frac{a}{4x^3}\right)
 =\frac{a''}{4x^2}-\frac{3a'}{4x^3}+\frac{3a}{4x^4}.
-$$台は $[1,2]$ 内にあるので全て可積分、絶対値は $\hbar^2\int|L^2a|dx$ 以下です。
+$$
+
+台は $[1,2]$ 内にあるので全て可積分、絶対値は $\hbar^2\int|L^2a|dx$ 以下です。
 <!-- solution-end -->
 
 
