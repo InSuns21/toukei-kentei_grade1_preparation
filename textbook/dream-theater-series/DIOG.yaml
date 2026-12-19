@@ -70,11 +70,11 @@ chapters:
     title: "有効性の階層：存在・計算可能な上界・列挙、Baker法・有効SiegelとRoth/Mordellの差"
   - id: DIOG17
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG17
-    status: planned
+    status: completed
     title: "近接関数と計数関数：S内外の局所Weil関数、整数点条件"
   - id: DIOG18
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG18
-    status: planned
+    status: completed
     title: "切断計数N^(1)：接触回数と重複度、根判別式と相対different"
   - id: DIOG19
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG19

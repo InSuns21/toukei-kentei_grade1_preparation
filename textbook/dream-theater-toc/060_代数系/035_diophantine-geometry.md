@@ -17,3 +17,5 @@
 14. [DIOG14 JacobianとAbel多様体のMordell–Weil定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG14/index.md)
 15. [DIOG15 Mordell予想とFaltingsの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG15/index.md)
 16. [DIOG16 有効性の階層とBaker法](textbook/volumes/dream_thater/代数系/DIOG/DIOG16/index.md)
+17. [DIOG17 近接関数と計数関数](textbook/volumes/dream_thater/代数系/DIOG/DIOG17/index.md)
+18. [DIOG18 切断計数と判別式](textbook/volumes/dream_thater/代数系/DIOG/DIOG18/index.md)
