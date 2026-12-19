@@ -1,0 +1,11 @@
+chapter: PCP29
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP27, PCP28, M3T12]
+forward_references: []
+concepts:
+  - id: perelman.poincare-theorem
+    name: "Poincaré予想"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.surgery-flow-existence, perelman.surgery-width, perelman.finite-extinction, perelman.extinction-factors, m3t.conditional-sphere-reconstruction]

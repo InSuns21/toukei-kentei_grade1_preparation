@@ -29,3 +29,5 @@
 26. [PCP26 手術を跨ぐ幅の制御・掃引族の変形](textbook/volumes/dream_thater/幾何系/PCP/PCP26/index.md)
 27. [PCP27 有限時間消滅：微分不等式の積分と位相条件](textbook/volumes/dream_thater/幾何系/PCP/PCP27/index.md)
 28. [PCP28 消滅した成分の位相分類・連結和復元](textbook/volumes/dream_thater/幾何系/PCP/PCP28/index.md)
+29. [PCP29 Poincaré予想の完全な論理鎖と依存監査](textbook/volumes/dream_thater/幾何系/PCP/PCP29/index.md)
+30. [PCP30 幾何化の長時間側との区別・総合証明・典型的循環の排除](textbook/volumes/dream_thater/幾何系/PCP/PCP30/index.md)
