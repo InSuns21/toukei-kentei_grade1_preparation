@@ -1,0 +1,19 @@
+id: ATG21
+title: "有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG20","ATG17"]
+official_scope: []
+learning_objectives:
+  - "有界符号付きタスクとポート・記録を区別する"
+  - "指定精度での圧縮のサイズ・精度・一意延長を追う"
+  - "疎な詰め替えの存在と構成を証明する"
+  - "短い整列器の長さ拡張の計算量を導く"
+definitions: [{"id":"ATG21-DEF-01","name":"有界符号付きタスク"}]
+theorems: [{"id":"ATG21-THM-01","name":"指定精度圧縮のタスク契約"},{"id":"ATG21-LEM-01","name":"線形時間の疎な詰め替え"},{"id":"ATG21-LEM-02","name":"短い整列器の長さ拡張"}]
+canonical_examples: ["共有ビットと読み出し","グループの負荷と分散","予約側近傍と整列窓"]
+problem_patterns: ["ATG21-A01","ATG21-A02","ATG21-A03","ATG21-A04","ATG21-B01","ATG21-B02","ATG21-B03","ATG21-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 10, exercises: 5, review: 3 }
