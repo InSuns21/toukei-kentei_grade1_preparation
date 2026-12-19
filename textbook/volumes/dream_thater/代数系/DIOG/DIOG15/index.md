@@ -82,7 +82,7 @@ $$
 D=(\delta_1-1)p_1^*\alpha+(\delta_2-1)p_2^*\alpha+\Delta
 $$
 
-を考えます。有理係数は共通分母を掛けて整数係数の可逆層に戻せます。高さはその整数倍の高さを同じ分母で割ったものです。[Weil高さ機械](../DIOG6/index.md#thm-diog6-weil-height-machine) の加法性で、各項の高さに分解できます。さらにJacobianと対角因子の引戻し公式を用いると、次のMumfordの等式が得られます（上記Yuan Theorem 2.3。ここでは等式を引用）。
+を考えます。有理係数は共通分母を掛けて整数係数の可逆層に戻せます。高さはその整数倍の高さを同じ分母で割ったものです。[Weil高さ機械](../DIOG6/index.md#thm-diog6-height-machine) の加法性で、各項の高さに分解できます。さらにJacobianと対角因子の引戻し公式を用いると、次のMumfordの等式が得られます（上記Yuan Theorem 2.3。ここでは等式を引用）。
 
 $$
 h_D(P,Q)=\frac{\delta_1}{g}H(P)+
