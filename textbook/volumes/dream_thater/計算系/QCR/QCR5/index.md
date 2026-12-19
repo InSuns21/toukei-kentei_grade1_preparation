@@ -19,7 +19,16 @@ $$
 
 <a id="ref-qcr5-cq-blocks"></a>
 
-**例：直交記録**。公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。全体の行列を順に $|0\rangle_X|0\rangle_E, |0\rangle_X|1\rangle_E, |1\rangle_X|0\rangle_E, |1\rangle_X|1\rangle_E$ の積基底で表示すると、$A_0,A_1$ が対角ブロックに並びます。各積基底ベクトルへの作用を調べると固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
+**例：直交記録**。公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。
+
+全体の行列を次の順の積基底で表示します。
+
+$$
+|0\rangle_X|0\rangle_E,\quad |0\rangle_X|1\rangle_E,
+\quad |1\rangle_X|0\rangle_E,\quad |1\rangle_X|1\rangle_E.
+$$
+
+すると $A_0,A_1$ が対角ブロックに並びます。各積基底ベクトルへの作用を調べると固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
 
 [部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace) を古典レジスタに取ると $\rho_E=\sum_x A_x$ になります。古典値だけを見れば上の例は公平ですが、Eveは計算基底で測ると値を確実に復元できます。
 
@@ -43,7 +52,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-qcr5-guess -->
-**定義の確認**：[直交記録の例](#ref-qcr5-cq-blocks) では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。対して全ての条件付き状態が同じ $\rho$ なら、$t_x=\operatorname{Tr}(M_x\rho)$ は非負で $\sum_x t_x=\operatorname{Tr}\rho=1$ です。成功率 $\sum_x p_xt_x$ は $\max_x p_x$ 以下であり、最大の事前確率を持つ値にだけ恒等作用素を割り当てれば等号になります。
+**定義の確認**：[直交記録の例](#ref-qcr5-cq-blocks) では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。
+
+対して全ての条件付き状態が同じ $\rho$ なら、$t_x=\operatorname{Tr}(M_x\rho)$ は非負で $\sum_x t_x=\operatorname{Tr}\rho=1$ です。成功率 $\sum_x p_xt_x$ は $\max_x p_x$ 以下であり、最大の事前確率を持つ値にだけ恒等作用素を割り当てれば等号になります。
 <!-- definition-example-end -->
 
 一般に $p_{\rm g}\ge\max_x p_x\ge1/|\mathcal X|$ です。測定は $0\le M_x\le I_E$ を満たすので実行可能集合は閉かつ有界、有限次元でコンパクトです。連続な目的関数は最大値を取ります。
@@ -336,7 +347,9 @@ $$
 \qquad \Delta^2=I_2/8.
 $$
 
-自己共役行列なので固有値は実数で、$\Delta^2=I_2/8$ から各固有値の二乗は $1/8$ です。トレース0なので符号は逆で、固有値は $\pm1/(2\sqrt2)$ です。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は固有値の絶対値の和なので $\|\Delta\|_1=1/\sqrt2$。Helstrom界に代入すると $p_{\rm g}=(1+1/\sqrt2)/2$ です。[推測確率表示](#thm-qcr5-guess) に代入して $H_{\min}=-\log_2((1+1/\sqrt2)/2)$ を得ます。
+自己共役行列なので固有値は実数で、$\Delta^2=I_2/8$ から各固有値の二乗は $1/8$ です。トレース0なので符号は逆で、固有値は $\pm1/(2\sqrt2)$ です。
+
+[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は固有値の絶対値の和なので $\|\Delta\|_1=1/\sqrt2$。Helstrom界に代入すると $p_{\rm g}=(1+1/\sqrt2)/2$ です。[推測確率表示](#thm-qcr5-guess) に代入して $H_{\min}=-\log_2((1+1/\sqrt2)/2)$ を得ます。
 <!-- solution-end -->
 
 <a id="qcr5-b02"></a>
@@ -372,7 +385,22 @@ AliceとBobの二量子ビットは $(|00\rangle+|11\rangle)/\sqrt2$、Eveの状
 <!-- solution-start -->
 **詳細解答**
 
-$|0\rangle=(|+\rangle+|-\rangle)/\sqrt2$、$|1\rangle=(|+\rangle-|-\rangle)/\sqrt2$ を代入します。$|00\rangle+|11\rangle=|++\rangle+|--\rangle$ なので、Hadamard基底の $+$ を0、$-$ を1と記録すれば、同時結果は00と11が各 $1/2$ です。Bobの結果を知ればAliceのHadamard基底結果が確定し、[古典条件付き最大エントロピー](#def-qcr5-max) は $\log_2(1)=0$ です。[相補基底不確定性](#thm-qcr5-uncertainty) は $H_{\min}(Z|E)\ge1$ を与えます。二値なので最大1、実際にEveは独立で公平ビットを当てる確率は $1/2$ です。
+計算基底のベクトルをHadamard基底で展開します。
+
+$$
+|0\rangle=(|+\rangle+|-\rangle)/\sqrt2,\quad
+|1\rangle=(|+\rangle-|-\rangle)/\sqrt2.
+$$
+
+二つの積を展開して足すと交差項が相殺され、
+
+$$
+|00\rangle+|11\rangle=|++\rangle+|--\rangle
+$$
+
+となります。Hadamard基底の $+$ を0、$-$ を1と記録すれば、同時結果は00と11が各 $1/2$ です。
+
+Bobの結果を知ればAliceのHadamard基底結果が確定し、[古典条件付き最大エントロピー](#def-qcr5-max) は $\log_2(1)=0$ です。[相補基底不確定性](#thm-qcr5-uncertainty) は $H_{\min}(Z|E)\ge1$ を与えます。二値なので最大1、実際にEveは独立で公平ビットを当てる確率は $1/2$ です。
 
 BobとEveを交換すればEveは計算基底測定でAliceの値を確実に知り、条件付き最小エントロピーは0。Bobは独立なのでHadamard基底結果の条件付き最大エントロピーは1、下界は0に変わります。相補性の下界は二人が別の物理系を持つという仮定に依存します。
 <!-- solution-end -->
