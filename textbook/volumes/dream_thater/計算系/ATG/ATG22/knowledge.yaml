@@ -21,7 +21,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（Bregmanダイバージェンス）"]
-    requires: []
+    requires: ["convex.convex-function"]
   - id: arithmetic-tensor.packet-verification
     name: "短い履歴のパケット検証"
     kind: lemma
