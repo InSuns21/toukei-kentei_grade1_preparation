@@ -35,3 +35,5 @@
 32. [AQG32 Type I因子の構成と限界](textbook/volumes/dream_thater/物理系/AQG/AQG32/index.md)
 33. [AQG33 エッジモード・面積・ブーストの量子化](textbook/volumes/dream_thater/物理系/AQG/AQG33/index.md)
 34. [AQG34 Lorentz型振幅と貼り合わせ](textbook/volumes/dream_thater/物理系/AQG/AQG34/index.md)
+35. [AQG35 中間状態和の絶対収束](textbook/volumes/dream_thater/物理系/AQG/AQG35/index.md)
+36. [AQG36 重力子対生成・消滅振幅](textbook/volumes/dream_thater/物理系/AQG/AQG36/index.md)

@@ -1,0 +1,31 @@
+chapter: RHP50
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP3, RHP4, RHP30, RHP31, RHP35]
+forward_references: []
+concepts:
+  - id: rh-proof-study.prime-window-sparse-mesh
+    name: "素数窓の疎メッシュ"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.sparse-sample-upper-propagation
+    name: "疎標本からの片側上界の伝播"
+    kind: proposition
+    introduction: formal
+    requires: [rh-proof-study.prime-window-sparse-mesh]
+  - id: rh-proof-study.sparse-mesh-zero-exclusion
+    name: "疎メッシュ上の零点排除"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.sparse-sample-upper-propagation]
+  - id: rh-proof-study.one-shift-square-root-budget
+    name: "一シフト誤差の平方根尺度"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.one-shift-conditional-rh
+    name: "一シフト算術上界からのRH"
+    kind: theorem
+    introduction: formal
+    requires: [rh-proof-study.sparse-mesh-zero-exclusion, rh-proof-study.one-shift-square-root-budget]

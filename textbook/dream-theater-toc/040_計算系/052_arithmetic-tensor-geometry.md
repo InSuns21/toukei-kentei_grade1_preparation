@@ -9,3 +9,5 @@
 6. [ATG6 局所近似と跡：dyadic有理数・付値・合同・Euclidノルムの異なる誤差を例示し、跡で同時誤差が生じる理由を導く](textbook/volumes/dream_thater/計算系/ATG/ATG6/index.md)
 7. [ATG7 二誤差rank下界：flatteningの小行列式の非零合同と整数下界](textbook/volumes/dream_thater/計算系/ATG/ATG7/index.md)
 8. [ATG8 特異値による上界とrank安定性：相対誤差、閾値、分母の台帳](textbook/volumes/dream_thater/計算系/ATG/ATG8/index.md)
+9. [ATG9 modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性](textbook/volumes/dream_thater/計算系/ATG/ATG9/index.md)
+10. [ATG10 modularスペクトル点：通常のスペクトル点への制限・和と積・正規化](textbook/volumes/dream_thater/計算系/ATG/ATG10/index.md)

@@ -7,7 +7,9 @@
 
 ## 1. 消せる独立方向の数
 
-[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と誤差平均から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると、$B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の行列に対してもこの計算が成立します。核とは $Bx=0$ となるベクトル全体の空間です。
+[前講の単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と [誤差の小さいブロックの選択](../ATG7/index.md#atg7-small-error-block) から、あるブロックで $B=Z_0+G_0=I_r-E_0$、$\|E_0\|_F\le\epsilon\sqrt r$ となりました。ここで $I_r$ は $r$ 次単位行列、$\operatorname{diag}$ は対角行列を表します。[核](../../../基礎科目/F0/F0-00F/index.md#def-f0-00f-kernel-image) とは $Bx=0$ となるベクトル全体の空間です。
+
+例えば $r=4$ で $E_0=\operatorname{diag}(1,0,0,0)$ とすると $B=\operatorname{diag}(0,1,1,1)$ です。第1座標だけが核の自由変数となり、残る3列は独立なので $B$ の階数は3です。独立な方向を一つ消すだけで誤差の二乗ノルムを1使っています。任意の実正方行列に対しても、消える方向の数をこのように評価できます。
 
 
 <a id="lem-atg8-kernel-error"></a>
@@ -31,9 +33,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-核とは $Bx=0$ となるベクトルの空間です。[階数・退化次数の定理](../../../基礎科目/F0/F0-00F/index.md#thm-f0-00f-01) からその次元は $r-s$ です。[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の Gram–Schmidt による実数の場合の構成で、核の正規直交基底を全空間の正規直交基底 $v_1,\ldots,v_r$ に延長します。最初の $r-s$ 本について $Bv_j=0$、従って $Ev_j=v_j$ です。
+核とは $Bx=0$ となるベクトルの空間です。[階数・退化次数の定理](../../../基礎科目/F0/F0-00F/index.md#thm-f0-00f-01) からその次元は $r-s$ です。
 
-各行ベクトルを $e_i^{\mathsf T}$ と書きます。正規直交基底に展開すると $e_i=\sum_j (e_i^{\mathsf T}v_j)v_j$ です。内積を取ると交差項が零なので
+[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の Gram–Schmidt による実数の場合の構成で、核の正規直交基底を全空間の正規直交基底 $v_1,\ldots,v_r$ に延長します。最初の $r-s$ 本について $Bv_j=0$、従って $Ev_j=v_j$ です。
+
+$E$ の第 $i$ 行を $e_i^{\mathsf T}$ と書きます（$e_i$ はその転置であって標準基底ベクトルではありません）。ここで $\mathsf T$ は実行列の転置を表します。正規直交基底に展開すると $e_i=\sum_j (e_i^{\mathsf T}v_j)v_j$ です。内積を取ると交差項が零なので
 
 $$
 \sum_{j=1}^r |e_i^{\mathsf T}v_j|^2=\|e_i\|^2.
@@ -54,7 +58,9 @@ $$
 
 階数 $s>0$ の行列には非零な位数 $s$ の小行列式があります。実際、独立な $s$ 列を取り出して行列 $C$ を作ります。
 
-その行ベクトルが $\mathbb R^s$ を張らなければ、行空間に直交する非零ベクトル $x$ が存在します。このとき
+元の行列の行数を $m$ とすると $C$ は $m\times s$ 行列です。ここで位数 $s$ の [小行列式](../ATG7/index.md#atg7-minor-definition) とは、$s$ 行と $s$ 列を選んだ正方部分行列の行列式を指します。
+
+$C$ の行ベクトルが $\mathbb R^s$ を張らないと仮定します。行空間の基底に [Gram–Schmidt直交化法](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-gram-schmidt) を適用し、その正規直交基底を得ます。行空間が全空間ではないので、[正規直交系の延長](../../../基礎科目/LA/LA5/index.md#thm-la5-orthonormal-extension) の実数の場合の構成で少なくとも一本の単位ベクトルを追加できます。その一本を $x$ とすれば、すべての行ベクトルと直交し、$x\ne0$ です。このとき
 
 $$
 Cx=0
@@ -62,7 +68,15 @@ $$
 
 となりますが、これは列の独立性に反します。従って独立な $s$ 行を選べます。この正方行列は可逆なので [行列式による可逆性判定](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible) により行列式は非零です。
 
-小行列式を作った正方行列 $M$ の [特異値](../../../基礎科目/F0/F0-00F2/index.md#def-f0-00f2-singular-values-right-vectors) は、$M^{\mathsf T}M$ の固有値の非負平方根です。例えば対角行列 $\operatorname{diag}(3,4)$ の特異値は3と4で、行列式の絶対値は12、Frobenius ノルムは5です。特異値の積は、二乗平均の冪で上から抑えられます。
+小行列式を作った正方行列 $M$ の [特異値](../../../基礎科目/F0/F0-00F2/index.md#def-f0-00f2-singular-values-right-vectors) は、$M^{\mathsf T}M$ の固有値の非負平方根です。
+
+例えば $M=\operatorname{diag}(3,4)$ では
+
+$$
+M^{\mathsf T}M=\operatorname{diag}(9,16).
+$$
+
+標準基底の二方向がそれぞれ固有値9、16に対応します。非負平方根を取ると特異値は3と4です。[三角行列の行列式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-triangular-determinant) より行列式の絶対値は12、Frobenius ノルムは $\sqrt{3^2+4^2}=5$ です。特異値の積は、二乗平均の冪で上から抑えられます。
 
 
 <a id="lem-atg8-determinant-upper"></a>
@@ -93,13 +107,13 @@ $$
 Mv_i=\sigma_i u_i
 $$
 
-が成り立ちます。列を並べた行列を $U,V$ とし、特異値を並べた対角行列を $\Sigma$ とすれば
+が成り立ちます。$u_i,v_i$ をそれぞれ第 $i$ 列に並べた $s\times s$ 行列を $U,V$ とし、$\Sigma=\operatorname{diag}(\sigma_1,\ldots,\sigma_s)$ とすれば、各列の等式をまとめて
 
 $$
 MV=U\Sigma
 $$
 
-です。右から転置行列を掛けると
+です。$V$ の列は正規直交基底なので $V^{\mathsf T}V=VV^{\mathsf T}=I_s$ です。右から $V^{\mathsf T}$ を掛けると
 
 $$
 M=U\Sigma V^{\mathsf T}
@@ -171,7 +185,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と前講第2節の平均によって、$r\times r$ の部分行列で
+[単位行列ブロック表示](../ATG7/index.md#prop-atg7-identity-blocks) と [誤差の小さいブロックの選択](../ATG7/index.md#atg7-small-error-block) によって、$r\times r$ の部分行列で
 
 $$
 B=Z_0+G_0=I_r-E_0,\qquad
@@ -228,6 +242,18 @@ q>\log_2(1+\epsilon/\sqrt{1-\epsilon^2}).
 $$
 
 両辺の底2の指数を取り、$2^q-1>0$ と $\sqrt{1-\epsilon^2}>0$ を使うと、これは
+
+$$
+\frac{\epsilon}{\sqrt{1-\epsilon^2}}<2^q-1
+$$
+
+と同値です。両辺は非負で分母は正なので、二乗して整理すると
+
+$$
+\epsilon^2<(2^q-1)^2(1-\epsilon^2)
+$$
+
+すなわち
 
 $$
 \epsilon^2<\frac{(2^q-1)^2}{1+(2^q-1)^2}
@@ -305,7 +331,7 @@ $q=1$ で正の下界となる $\epsilon$ の範囲を求めてください。
 <!-- solution-start -->
 **詳細解答**
 
-$1>\log_2(1+\epsilon/\sqrt{1-\epsilon^2})$ は $2>1+\epsilon/\sqrt{1-\epsilon^2}$ と同値です。非負の両辺を二乗すると $1-\epsilon^2>\epsilon^2$。従って $0\le\epsilon<1/\sqrt2$ です。境界では下界は零です。
+$1>\log_2(1+\epsilon/\sqrt{1-\epsilon^2})$ は $2>1+\epsilon/\sqrt{1-\epsilon^2}$ と同値です。両辺から1を引くと $1>\epsilon/\sqrt{1-\epsilon^2}$ です。$0\le\epsilon<1$ なので分母は正であり、両辺に分母を掛けてから非負の両辺を二乗すると $1-\epsilon^2>\epsilon^2$ です。従って $0\le\epsilon<1/\sqrt2$ です。境界では下界は零です。
 <!-- solution-end -->
 
 <a id="ex-atg8-b01"></a>
@@ -337,7 +363,9 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-$A_{ij}=2^{-a}u_{ij}$、$B_{jk}=2^{-b}v_{jk}$、$C_{ik}=2^{-c}w_{ik}$ と整数で表します。すると
+$A$ を $m\times d$、$B$ を $d\times n$、$C$ を $m\times n$ とします。$i=1,\ldots,m$ は出力の行、$k=1,\ldots,n$ は列、$j=1,\ldots,d$ は積で和を取る添字です。
+
+二進格子の条件により $A_{ij}=2^{-a}u_{ij}$、$B_{jk}=2^{-b}v_{jk}$、$C_{ik}=2^{-c}w_{ik}$ と整数 $u_{ij},v_{jk},w_{ik}$ で表します。すると
 
 $$
 Z_{ik}=2^{-(a+b)}\sum_{j=1}^d u_{ij}v_{jk}
@@ -381,7 +409,7 @@ $n\to\infty$ で $\sqrt{n^2-1}\to\infty$、対数は0に収束します。従っ
 
 - Level: C
 
-$Y=D_{ab}(16)\boxtimes D_a(2)$ を $a|b$ で切り、$\|E\|_F\le\|Y\|_F/2$、$Z$ は $1/2$ の整数倍、$G$ は16の整数倍とします。定理の下界を計算し、さらに選んだブロックで $s\ge12$ を使って $R\le8$ が矛盾することを示してください。
+$Y=D_{ab}(16)\boxtimes D_a(2)$ を $a|b$ で切ります。同じ形状のテンソルについて $Y=Z+G+E$、$\|E\|_F\le\|Y\|_F/2$ とし、$Z$ の各成分は $1/2$ の整数倍、$G$ の各成分は16の整数倍とします。定理の下界を計算し、さらに選んだブロックで $s\ge12$ を使って $R\le8$ が矛盾することを示してください。
 
 <!-- solution-start -->
 **詳細解答**

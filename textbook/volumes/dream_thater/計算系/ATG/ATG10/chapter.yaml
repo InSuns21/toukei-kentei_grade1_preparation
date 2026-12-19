@@ -1,0 +1,24 @@
+id: ATG10
+title: "modularスペクトル点：通常のスペクトル点への制限・和と積・正規化"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG9","TSP12"]
+official_scope: []
+learning_objectives:
+  - "整数代表の有限コピー供給を構成し直和と積の誤差・コピー数を評価できる"
+  - "modularスペクトル点の条件を平坦化階数で確認し、通常のスペクトル内の閉性を説明できる"
+  - "固定長ブロックと余りを用いてStrassen双対性からmodular比較を導ける"
+  - "偶数底の比較から二進比較への誤差評価を再現できる"
+definitions:
+  - { id: ATG10-DEF-01, name: "modularスペクトル点とmodularスペクトル" }
+theorems:
+  - { id: ATG10-LEM-01, name: "整数代表による有限コピー供給" }
+  - { id: ATG10-THM-01, name: "modular比較と半環演算の両立" }
+  - { id: ATG10-THM-02, name: "modularスペクトルによる比較" }
+  - { id: ATG10-LEM-02, name: "偶数底の比較から二進比較へ" }
+canonical_examples: ["対角行列から整数写像で単位を取り出す","直和の語ブロックとコピー共用","切断階数の和と積","底6から二進への移行"]
+problem_patterns: ["ATG10-A01","ATG10-A02","ATG10-A03","ATG10-A04","ATG10-B01","ATG10-B02","ATG10-B03","ATG10-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

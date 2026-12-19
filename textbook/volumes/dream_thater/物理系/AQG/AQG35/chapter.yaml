@@ -1,0 +1,22 @@
+id: AQG35
+title: "中間状態和の絶対収束"
+volume: foundations
+status: supplementary
+prerequisites: [AQG34, F0-00E2]
+official_scope: []
+learning_objectives:
+  - 単一切断の絶対収束を有限ノルムから導出する
+  - 状態和の尾部と順序独立性を評価する
+  - 複数切断の長方形極限と二重絶対和を区別する
+  - 無限細分化に必要な追加条件を説明する
+definitions:
+  - { id: AQG35-DEF-01, name: "中間状態和の絶対収束" }
+theorems:
+  - { id: AQG35-PROP-01, name: "単一切断の絶対収束と尾部評価" }
+  - { id: AQG35-PROP-02, name: "複数切断の長方形部分和の極限" }
+canonical_examples: ["単一切断の絶対収束を有限ノルムから導出する","状態和の尾部と順序独立性を評価する","複数切断の長方形極限と二重絶対和を区別する","無限細分化に必要な追加条件を説明する"]
+problem_patterns: [AQG35-A01, AQG35-A02, AQG35-A03, AQG35-A04, AQG35-B01, AQG35-B02, AQG35-B03, AQG35-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

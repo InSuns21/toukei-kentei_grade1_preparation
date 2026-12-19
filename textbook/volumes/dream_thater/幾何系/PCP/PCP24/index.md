@@ -85,13 +85,20 @@ $$
 <!-- formal-statement-start -->
 > **命題（面積とエネルギーの比較）**
 >
-> 球面写像 $u\in C^0\cap W^{1,2}(S^2,M)$ では $A_g(u)\le E_g(u)$ である。等号成立は、ほとんど至る所で微分の二つの像が直交し等長であることと同値である。
+> 球面写像 $u\in C^0\cap W^{1,2}(S^2,M)$ では $A_g(u)\le E_g(u)$ である。等号成立は、ほとんど至る所で微分の二つの像が直交し、長さが等しいことと同値である。
 <!-- formal-statement-end -->
 
 <!-- proof-start -->
 ### 証明
 
-$a=|v_1|_g^2,\ b=|v_2|_g^2,\ c=\langle v_1,v_2\rangle_g$ とする。Gram行列が半正定値なので $ab-c^2\ge0$ である。
+$a=|v_1|_g^2,\ b=|v_2|_g^2,\ c=\langle v_1,v_2\rangle_g$ とする。Gram行列は $G_{ij}=\langle du(e_i),du(e_j)\rangle_g$ である。任意の実数 $\alpha,\beta$ に対して
+
+$$
+(\alpha,\beta)G(\alpha,\beta)^{\mathsf T}
+=|\alpha v_1+\beta v_2|_g^2\ge0
+$$
+
+なので半正定値である。また Cauchy–Schwarz の不等式から $c^2\le ab$ となり、平方根の中身は非負である。
 
 $$
 \left(\frac{a+b}{2}\right)^2-(ab-c^2)
@@ -203,15 +210,40 @@ $$
 \le \pi\int_0^\rho|du(\gamma_{x,\theta}(q))|^2\,dq
 $$
 
-となる。$q$ を固定すると、$x$ と単位接方向 $\theta$ の回転不変な測度を $\gamma_{x,\theta}(q)$ で押し出した測度も回転不変である。全質量は $2\pi A$ なので、その測度は球面面積測度の $2\pi$ 倍である。したがって積分順序を交換すると
+となる。ここではまず滑らかな $u$ について計算する。$f(z)=|du(z)|^2$ と置く。非負の積分なので $q$ と $\rho$ の順序を交換でき、
 
 $$
-\begin{aligned}
-\int_{S^2}\int_{S^2}|u(x)-u(y)|^2\,d\omega_y\,d\omega_x
-&\le 2\pi^2\int_0^\pi\rho\sin\rho\,d\rho
-          \int_{S^2}|du|^2\\
-&=2\pi^3\int_{S^2}|du|^2 .
-\end{aligned}
+\int_q^\pi\sin\rho\,d\rho=1+\cos q
+$$
+
+となる。従って二重積分 $I$ は
+
+$$
+I\le \pi\int_{S^2}\int_0^{2\pi}\int_0^\pi
+f(\gamma_{x,\theta}(q))(1+\cos q)\,dq\,d\theta\,d\omega_x .
+$$
+
+固定した $x$ に対し、再び測地極座標で $z=\gamma_{x,\theta}(q)$ と置く。$q=\operatorname{dist}_{g_0}(x,z)$ であり、$d\omega_z=\sin q\,dq\,d\theta$ だから
+
+$$
+I\le\pi\int_{S^2}\int_{S^2}
+f(z)\frac{1+\cos\operatorname{dist}_{g_0}(x,z)}
+{\sin\operatorname{dist}_{g_0}(x,z)}\,d\omega_z\,d\omega_x .
+$$
+
+分母が零となる中心と対蹠点は積分から除いてよい。今度は $z$ を固定して $x$ を極座標で積分する。面積要素の $\sin q$ と分母が打ち消し合い、
+
+$$
+\int_{S^2}
+\frac{1+\cos\operatorname{dist}_{g_0}(x,z)}
+{\sin\operatorname{dist}_{g_0}(x,z)}\,d\omega_x
+=2\pi\int_0^\pi(1+\cos q)\,dq=2\pi^2 .
+$$
+
+よって
+
+$$
+I\le2\pi^3\int_{S^2}|du|^2\,d\omega .
 $$
 
 ここでも滑らかな近似により評価は $W^{1,2}$ に拡張される。$r\ge\pi/2$ では $|B_r|\ge2\pi$ であるから、平均の最小性を使って
