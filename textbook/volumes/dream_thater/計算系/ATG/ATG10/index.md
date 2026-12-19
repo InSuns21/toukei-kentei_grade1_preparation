@@ -2,7 +2,11 @@
 
 前講の [modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) により、二つの誤差を許しても比較を合成できます。また [切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) が比較の必要条件を与えました。今回はテンソルの直和や積との両立を確認し、すべての適切な測り方による不等式が比較の十分条件にもなることを示します。
 
-一次資料：[Arithmetic tensor geometry, §5.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)。以下、対数は底2です。地点数 $k\ge2$ を固定し、有理数体上の [テンソルの半環構成](../../TSP/TSP10/index.md#thm-tsp10-tensor-semiring) による制限同値類を扱います。和は地点ごとの直和、積は地点ごとのKronecker積です。
+一次資料：[Arithmetic tensor geometry, §5.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)。以下、対数は底2です。地点数 $k\ge2$ を固定し、有理数体上の [テンソルの半環構成](../../TSP/TSP10/index.md#thm-tsp10-tensor-semiring) による制限同値類を扱います。
+
+和は地点ごとの [直和](../../TSP/TSP5/index.md#def-tsp5-direct-sum) $\oplus$、積は地点ごとの [Kronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) $\boxtimes$ です。$X^n$ は後者の $n$ 乗、$RX$ は前者の $R$ 個のコピーを意味します。
+
+$X\preceq Y$ は正確な有理数係数の [制限](../../TSP/TSP4/index.md#def-tsp4-restriction)、$X\preceq_{\rm M}Y$ は [modular比較](../ATG9/index.md#def-atg9-modular-order) です。$D_r$ は [対角テンソル](../../TSP/TSP4/index.md#def-tsp4-diagonal) で、零元は $D_0$ の同値類、単位元は $D_1$ の同値類です。
 
 ## 1. 直和の中でコピーを共用する
 
@@ -27,7 +31,9 @@
 
 有理数係数テンソルの共通分母を掛け、非零な整数係数の最大公約数で割れば、全係数の最大公約数が1となります。これは一地点の非零有理数スカラー倍であり、逆も正確な有理数制限です。
 
-$Y$ の成分を $y_\alpha$ とします。これらの整数線形結合で表される正整数の最小値を $d$ とします（非零係数の符号を変えれば正の候補があります）。各 $y_\alpha$ を $d$ で割った余りも整数線形結合なので、最小性から余りは0。従って $d$ は全成分の公約数です。最大公約数が1なので $d=1$、ある整数 $b_\alpha$ があって
+$Y$ の成分を $y_\alpha$ とします。$\alpha=(\alpha_1,\ldots,\alpha_k)$ は指定された基底の番号の組です。
+
+これらの整数線形結合で表される正整数の最小値を $d$ とします（非零係数の符号を変えれば正の候補があります）。各 $y_\alpha$ を $d$ で割った余りも整数線形結合なので、最小性から余りは0。従って $d$ は全成分の公約数です。最大公約数が1なので $d=1$、ある整数 $b_\alpha$ があって
 
 $$
 \sum_\alpha b_\alpha y_\alpha=1.
@@ -35,14 +41,23 @@ $$
 
 係数一個を取り出すには、各地点で番号 $\alpha_i$ の座標汎関数を作用させればよいです。第一地点でさらに $b_\alpha$ を掛けます。係数の個数を $M$ とすると、$M$ 個の直和コピーでそれぞれこの操作を行い、出力を各地点の同じ一次元空間に写せば、直和の非零ブロックの和として1が得られます。
 
-$X$ を係数 $x_\beta$ と標準基底ベクトルの積に展開します。一つの単位テンソルから第一地点で $x_\beta e_{\beta_1}$ を、残りの地点で $e_{\beta_i}$ を送れば、その一項が作れます。$X$ の係数の個数を $N$ とすれば、$N$ 個の単位テンソルの直和からそれらの写像で $X$ が得られます。従って $R=MN$（零空間の場合は $R=1$ として零写像）で、整数係数制限の合成が得られます。
+目標 $X$ の各地点の標準基底を $e_{i,\beta_i}$ とし、$\beta=(\beta_1,\ldots,\beta_k)$ をその基底番号の組とします。係数展開は
+
+$$
+X=\sum_{\beta}x_\beta
+e_{1,\beta_1}\otimes\cdots\otimes e_{k,\beta_k}.
+$$
+
+です。一つの単位テンソルから第一地点で $1\mapsto x_\beta e_{1,\beta_1}$、残りの地点で $1\mapsto e_{i,\beta_i}$ と写せば、その一項が作れます。
+
+$X$ の係数の個数を $N$ とすれば、$N$ 個の単位テンソルの直和からそれらの写像で $X$ が得られます。従って $R=MN$（零空間の場合は $R=1$ として零写像）で、整数係数制限の合成が得られます。
 <!-- proof-end -->
 
 例えば二地点の行列 $Y=\operatorname{diag}(2,3)$ では、第一コピーから3を取り出し、第二コピーから2を取り出して符号を変えると $3-2=1$ です。二つのコピーを用いた写像はどちらの地点でも整数係数です。$Y=\operatorname{diag}(2,4)$ では全係数が偶数のため、そのままでは整数写像で1を作れません。代表を $\operatorname{diag}(1,2)$ に変えると条件が回復します。
 
 ## 2. 半環としての比較
 
-直和・積の比較を証明します。積では固定したテンソルの大きさを誤差に掛けます。直和では $Y$ の出現回数が $n$ に比例する語と少ない語を分けることが鍵です。
+[Strassen前順序](../../TSP/TSP10/index.md#def-tsp10-strassen-preorder) にするには、和と積の単調性に加えて自然数上の順序の忠実性と非零供給の有界性が必要です。まず直和・積の比較を証明します。積では固定したテンソルの大きさを誤差に掛けます。直和では $Y$ の出現回数が $n$ に比例する語と少ない語を分けることが鍵です。
 
 <a id="thm-atg10-semiring-order"></a>
 
@@ -66,7 +81,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) により整数代表を選びます。$Y=0$ なら [切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) から $X=0$ なので結論は成立します。以下 $Y\ne0$ とし、全係数の最大公約数が1の整数代表に取ります。$Z=0$ の場合は半環の零元の性質で結論が従うので、以下では $Z\ne0$ としてよいです。$\|Z\|_\infty\le2^A$ となる非負整数 $A$ を選びます。
+[modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) により整数代表を選びます。$Y=0$ なら [切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) から $X=0$ なので結論は成立します。
+
+以下 $Y\ne0$ とし、全係数の最大公約数が1の整数代表に取ります。
+
+$Z=0$ の場合は半環の零元の性質で結論が従うので、以下では $Z\ne0$ としてよいです。$\|Z\|_\infty\le2^A$ となる非負整数 $A$ を選びます。
 
 **積。** 目標の精度 $c$、コピー指数 $\epsilon$ を固定します。$X\preceq_{\rm M}Y$ を精度 $q=c+A$、コピー指数 $\epsilon$ で実現し、$X^n=P+G+L$ と書きます。$Z^n$ は整数係数で、全成分の絶対値は $2^{An}$ 以下です。積の差を展開すると
 
@@ -75,7 +94,9 @@ $$
 =P\boxtimes Z^n+G\boxtimes Z^n+L\boxtimes Z^n
 $$
 
-です（各地点の因子の順序は並べ替えます）。高誤差は $2^{qn}$ の整数倍、低誤差の最大値は $2^{-qn}2^{An}=2^{-cn}$ 以下です。$P\boxtimes Z^n$ を作るには $Y^n$ から $P$ を作る写像と $Z^n$ の恒等写像の積を使います。入力は $(Y\boxtimes Z)^n$ の同じコピー数の直和で、高さの線形上界も保存されます。
+です（各地点の因子の順序は並べ替えます）。高誤差は $2^{qn}$ の整数倍、低誤差の最大値は $2^{-qn}2^{An}=2^{-cn}$ 以下です。
+
+$P\boxtimes Z^n$ を作るには $Y^n$ から $P$ を作る写像と $Z^n$ の恒等写像の積を使います。入力は $(Y\boxtimes Z)^n$ の同じコピー数の直和で、高さの線形上界も保存されます。
 
 **直和。** 目標 $(\epsilon,c)$ を固定します。[整数代表による有限コピー供給](#lem-atg10-integral-supply) の整数 $R$ を選び、$0<\theta<1$ で
 
@@ -83,7 +104,9 @@ $$
 \theta\log_2 R<\epsilon/2
 $$
 
-を満たすものを固定します（$R=1$ なら任意の $\theta$ で成立します）。$Y$ と $Z$ の長さ $n$ の語で、$Y$ の出現回数を $j$ とします。その語に対応する各地点の座標ブロックは、因子を並べ替えると $Y^j\boxtimes Z^{n-j}$ のものになります。目標側は同じ語で $Y$ を $X$ に替えたブロックです。
+を満たすものを固定します（$R=1$ なら任意の $\theta$ で成立します）。
+
+$Y$ と $Z$ の長さ $n$ の語で、$Y$ の出現回数を $j$ とします。その語に対応する各地点の座標ブロックは、因子を並べ替えると $Y^j\boxtimes Z^{n-j}$ のものになります。目標側は同じ語で $Y$ を $X$ に替えたブロックです。
 
 $j\ge\theta n$ の語では、$X\preceq_{\rm M}Y$ を冪 $j$、コピー指数 $\epsilon/2$、整数精度 $q\ge(c+A+1)/\theta$ で適用します。$j\ge\theta n$ なので十分大きい $n$ ではすべての該当語で比較が利用できます。そのコピー数は $2^{\epsilon j/2}\le2^{\epsilon n/2}$。$Z^{n-j}$ を掛けると高誤差は $2^{qj}$ の整数倍で、$qj\ge cn$。低誤差は
 
@@ -102,13 +125,21 @@ $$
 
 です。固定した整数写像の $j$ 乗の成分は元の成分の $j$ 個の積なので高さは $O(j)$ 以下です。$j=0$ では一コピーに恒等写像を使います。
 
-全ての語で必要とされたコピー数の最大値を $m$ とします。$m\le2^{\epsilon n/2}$ なので目標のコピー上界を満たします。各地点で、コピー番号と語の組を添字として基底を並べ直します。各語の中だけで上の局所写像を作用させ、使わないコピーには零写像を入れます。異なる語の間の写像成分は零とします。このブロック対角写像により、入力の全地点で同じ語の係数だけが、その語の出力ブロックへ写ります。
+全ての語で必要とされたコピー数の最大値を $m$ とします。$m\le2^{\epsilon n/2}$ なので目標のコピー上界を満たします。各地点で、コピー番号と語の組を添字として基底を並べ直します。
+
+例えば第 $i$ 地点で語 $w$ に必要なコピー数を $m_w$ とすると、入力基底を $(h,w,\alpha_i)$（$1\le h\le m$）、出力基底を $(w',\beta_i)$ と表せます。
+
+$w'=w$ かつ $h\le m_w$ の成分にその語の局所写像を入れ、それ以外を0とします。このブロック対角写像により、入力の全地点で同じ語の係数だけが、その語の出力ブロックへ写ります。
 
 したがって高誤差は各出力係数で所定の整数倍、低誤差は各出力係数で最大 $2^{-cn}$ 以下です。語の総数は $2^n$ ですが、異なる語の誤差を同じ成分に足さないため、これによる誤差増幅はありません。写像高さも各語の最大値で抑えられます。
 
 **前順序付き半環。** [modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) と上の二つの証明から、和と積に関して単調な前順序です。
 
-[Strassen前順序](../../TSP/TSP10/index.md#def-tsp10-strassen-preorder) の自然数の比較については、通常の $a\le b$ なら $D_a$ は $D_b$ の正確な制限です。逆に $D_a\preceq_{\rm M}D_b$ なら前講の切断階数単調性から $a\le b$ です。
+[Strassen前順序](../../TSP/TSP10/index.md#def-tsp10-strassen-preorder) の自然数の比較については、通常の $a\le b$ なら $D_a$ は $D_b$ の正確な制限です。
+
+逆に $D_a\preceq_{\rm M}D_b$ なら [切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) から $a\le b$ です。
+
+実際、任意の二分割で $D_a,D_b$ の階数はそれぞれ $a,b$ です（$D_0$ の階数は0）。
 
 また非零 $Y$ からは非零係数を一つ取り出して有理数スカラーで1にでき、任意の $X$ は有限個の単位テンソルの直和から座標展開で作れます。
 
@@ -128,7 +159,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（modularスペクトル点とmodularスペクトル）**
 >
-> 固定した $k\ge2$ 地点上の有理数係数テンソルの制限同値類の半環を $S$ とする。写像 $\phi:S\to\mathbb R_{\ge0}$ が次を満たすとき modularスペクトル点とする。
+> 固定した $k\ge2$ 地点上の有理数係数テンソルの制限同値類の半環を $S$ とする。写像 $\phi:S\to\mathbb R_{\ge0}$ が次を満たすとき modularスペクトル点とする。等式・含意は任意の $X,Y\in S$ に対して要求する。
 
 $$
 \begin{gathered}
@@ -143,7 +174,18 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg10-modular-spectrum -->
-**定義の確認**：任意の二分割 $I|J$ を固定し、$\phi(X)=\operatorname{rank}_{\mathbb Q}F_I(X)$ を考えます。[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) を $K=\mathbb Q$ に適用すると、零の階数0、単位の階数1、直和の階数の和、Kronecker積の階数の積、制限同値類での値の一致が得られます。さらに [modular比較の切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) で最後の単調性を確認できるので、この写像は modularスペクトル点です。例えば二地点で $X=D_2,Y=D_3$ なら、値は2と3、直和の値は5、積の値は6です。
+**定義の確認**：任意の二分割 $I|J$ を固定し、前講と同じ [平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) の略記 $F_I=F_{I|J}$ を用います。$I$ 側の基底番号の組を行、$J$ 側の組を列に置き、$\phi(X)=\operatorname{rank}_{\mathbb Q}F_I(X)$（有理数体上の列空間の次元）とします。
+
+[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) を $K=\mathbb Q$ に適用すると、零の階数0、単位の階数1、直和の階数の和、Kronecker積の階数の積、制限同値類での値の一致が得られます。さらに [modular比較の切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) で最後の単調性を確認できるので、この写像は modularスペクトル点です。
+
+例えば二地点では、$D_2,D_3$ の係数は行・列の番号が同じときだけ1です。従って平坦化は単位行列 $I_2,I_3$ であり、
+
+$$
+F_I(D_2\oplus D_3)=\operatorname{diag}(I_2,I_3),\qquad
+F_I(D_2\boxtimes D_3)=I_2\otimes I_3=I_6
+$$
+
+です。ここで行列の $\otimes$ はKronecker積を表し、積の行と列はそれぞれ二つの基底番号の組になります。各行列の独立な列の本数から、値は2と3、直和の値は5、積の値は6と確認できます。
 <!-- definition-example-end -->
 
 [modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) によれば正確な有理数制限は modular比較に含まれます。従って全 modularスペクトル点は有理数体上の通常のスペクトル点です。逆に通常の点が modular比較にも単調かは追加で調べる必要があります。またどの二分割の階数も modularスペクトルに属するので、この集合は空でありません。
@@ -183,7 +225,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-前向きは [modularスペクトル点](#def-atg10-modular-spectrum) の最後の条件です。逆向きを仮定します。[modular比較と半環演算の両立](#thm-atg10-semiring-order) で Strassen前順序の仮定を確認したので、[Strassen漸近スペクトル双対性](../../TSP/TSP12/index.md#thm-tsp12-duality) を $S$ の前順序 $\preceq_{\rm M}$ に適用できます。正整数列 $K_j$ で
+前向きは [modularスペクトル点](#def-atg10-modular-spectrum) の最後の条件です。逆向きを仮定します。[modular比較と半環演算の両立](#thm-atg10-semiring-order) で Strassen前順序の仮定を確認したので、[Strassen漸近スペクトル双対性](../../TSP/TSP12/index.md#thm-tsp12-duality) を $S$ の前順序 $\preceq_{\rm M}$ に適用できます。
+
+[漸近前順序](../../TSP/TSP12/index.md#def-tsp12-asymptotic-preorder) の定義により、$K_j^{1/j}\to1$ を満たす正整数列 $K_j$ が得られます。底2の対数の連続性から $\log_2(K_j^{1/j})=(\log_2 K_j)/j\to0$ なので
 
 $$
 X^j\preceq_{\rm M}K_jY^j,\qquad
@@ -234,7 +278,9 @@ $$
 qt\ge cjt+cr+A=cn+A.
 $$
 
-従って $G\boxtimes X^r$ は係数ごとに $2^{cn}$ の整数倍で、低誤差 $L\boxtimes X^r$ は最大 $2^{-qt}2^A\le2^{-cn}$ です。写像高さは $O(t)$ と余りの固定上界の和なので $O(n)$。比較を始められる十分大きい $t$ は、固定 $j,q,\epsilon$ に依存して構いません。$n\to\infty$ なら $t\to\infty$ なので、すべての十分大きい $n$ で条件を満たします。
+従って $G\boxtimes X^r$ は係数ごとに $2^{cn}$ の整数倍で、低誤差 $L\boxtimes X^r$ は最大 $2^{-qt}2^A\le2^{-cn}$ です。
+
+写像高さは $O(t)$ と余りの固定上界の和なので $O(n)$。比較を始められる十分大きい $t$ は、固定 $j,q,\epsilon$ に依存して構いません。$n\to\infty$ なら $t\to\infty$ なので、すべての十分大きい $n$ で条件を満たします。
 
 こうして任意の $(\epsilon,c)$ に対し [modular比較](../ATG9/index.md#def-atg9-modular-order) の条件が得られ、$X\preceq_{\rm M}Y$ です。
 <!-- proof-end -->
@@ -313,7 +359,7 @@ $2\cdot4-7=1$ を利用します。二つの直和コピーのうち第一の第
 
 - Level: A
 
-固定した切断の階数が $X$ で2、$Y$ で5であるとき、$X\oplus Y$ と $X\boxtimes Y$ での同じ modularスペクトル点の値を求めてください。
+固定した切断の階数が $X$ で2、$Y$ で5であるとき、その切断階数を測る modularスペクトル点 $\phi$ について $\phi(X\oplus Y)$ と $\phi(X\boxtimes Y)$ を求めてください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -403,7 +449,9 @@ $10^{5n}=2^{5n}5^{5n}$ なので高誤差は $2^{5n}$ の整数倍、特に $2^{
 
 - Level: C
 
-全 modularスペクトル点について $\phi(X)\le\phi(Y)$ とします。非零な整数代表 $X,Y$ で、$Y$ の全係数の最大公約数は1です。双対性で得た列から $j=30,K_j=2$ が選べたと仮定します。$\epsilon=1/5,c=3,R=4$ とし、余り $X^r$ の成分の絶対値が全 $0\le r<30$ で $2^{29}$ 以下とします。必要なブロック精度、コピー数、最終誤差を評価してください。
+全 modularスペクトル点について $\phi(X)\le\phi(Y)$ とします。非零な整数代表 $X,Y$ で、$Y$ の全係数の最大公約数は1です。双対性で得た列から $j=30,K_j=2$ が選べたと仮定します。
+
+$\epsilon=1/5,c=3,R=4$ とし、余り $X^r$ の成分の絶対値が全 $0\le r<30$ で $2^{29}$ 以下とします。必要なブロック精度、コピー数、最終誤差を評価してください。
 
 <!-- solution-start -->
 **詳細解答**
