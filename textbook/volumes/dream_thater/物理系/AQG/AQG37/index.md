@@ -158,7 +158,7 @@ $c$ を代入して所望の上限になります。
 
 ## 4. 1ループの放射モードを数える
 
-原論文付録D.3では球対称の角を持つ背景の二次の摂動を扱います。角方向のテンソル調和関数の番号を $j\ge2$、磁気番号を $-j\le m\le j$、偏極を2種類とします。一つの調和関数に沿う実数値の摂動を $h(v)$ とし、両端で $h(\epsilon)=h(1)=0$ を課します。法線接続の摂動を $w(v)$ と書きます。以下、プライムは角番号・偏極を固定した $v$ による常微分（例えば $h'=dh/dv$）です。滑らかな摂動を考え、線形化した角制約(D.39)を
+原論文付録D.3では球対称の角を持つ背景の二次の摂動を扱います。角方向のテンソル調和関数の番号を $j\ge2$、磁気番号を $-j\le m\le j$、偏極を2種類とします。一つの調和関数に沿う実数値の摂動を $h(v)$ とし、両端で $h(\epsilon)=h(1)=0$ を課します。法線接続の摂動を $w(v)$ と書きます。以下、プライムは角番号・偏極を固定した $v$ による常微分（例えば $h'=dh/dv$）です。滑らかな摂動を考えます。線形化した角制約(D.39)は次式です。
 
 $$
 (v^2w)'=-\frac{t_j}{2}v^2h',\qquad
@@ -181,9 +181,15 @@ $$
 =\frac{2}{t_j}\int_\epsilon^1 v^2w_hg'\,dv.
 $$
 
-境界項が零であり、$\|w\|_2\le\sqrt{Q[h]}$、$\|g'\|_2\le\sqrt{8Q[g]}/\epsilon$ なので絶対値は $2\sqrt8\sqrt{Q[h]Q[g]}/(\epsilon t_j)$ 以下です。$h,g$ を交換して引けば、原論文(D.42)のシンプレクティック形式の積分部分は $1/t_j$ で抑えられます。
+境界項が零です。$v\ge\epsilon$ なので $\|w_h\|_2\le\sqrt{Q[h]}$、$\|g'\|_2\le\sqrt{8Q[g]}/\epsilon$ です。$v^2\le1$ とCauchy–Schwarzにより
 
-径方向について $x=vh,\ y=vg$ と置くと、積の微分を展開して $x'y-y'x=v^2(h'g-g'h)$ を得ます。また $h(\epsilon)=0$ から $h(v)=\int_\epsilon^v h'(r)dr$ です。Cauchy–Schwarzで $|h(v)|^2\le(1-\epsilon)\|h'\|_2^2$ となり、区間全体で積分して $\|h\|_2\le(1-\epsilon)\|h'\|_2$ を得ます。$x'=h+vh'$、$v\le1$ なので $\|x'\|_2\le\|h\|_2+\|h'\|_2$、従って $\|x'\|_2\le(2-\epsilon)\sqrt{8Q[h]}/\epsilon$ です。長さ $d=1-\epsilon$ の区間で $x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和 $x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)$ では正弦と余弦の直交性から
+$$
+\left|\int_\epsilon^1 v^2 h'g\,dv\right|
+\le \frac{2}{t_j}\|w_h\|_2\|g'\|_2
+\le\frac{2\sqrt8}{\epsilon t_j}\sqrt{Q[h]Q[g]}.
+$$$h,g$ を交換して引けば、原論文(D.42)のシンプレクティック形式の積分部分は $1/t_j$ で抑えられます。
+
+径方向について $x=vh,\ y=vg$ と置くと、積の微分を展開して $x'y-y'x=v^2(h'g-g'h)$ を得ます。また $h(\epsilon)=0$ から $h(v)=\int_\epsilon^v h'(r)dr$ です。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で $|h(v)|^2\le(1-\epsilon)\|h'\|_2^2$ となり、区間全体で積分して $\|h\|_2\le(1-\epsilon)\|h'\|_2$ を得ます。$x'=h+vh'$、$v\le1$ なので $\|x'\|_2\le\|h\|_2+\|h'\|_2$、従って $\|x'\|_2\le(2-\epsilon)\sqrt{8Q[h]}/\epsilon$ です。長さ $d=1-\epsilon$ の区間で $x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和 $x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)$ では正弦と余弦の直交性から
 
 $$
 \|x\|_2^2=\sum_{n\ge N}|a_n|^2,\qquad
@@ -306,7 +312,7 @@ $K$ を増やすと許容占有数を全て含むので同じ上界が $D$ に�
 - 問題: $R=\operatorname{diag}(2,1)$, $X=(\log2)\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$, $\eta=(1,0)^{\mathsf T}$ とする。$\|e^{X/2}R\eta\|^2$ を求め、上下界を確認せよ。
 
 <!-- solution-start -->
-**詳細解答。** $F=\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$ は $F^*=F,F^2=F$ なので $e^X=I+F$ です。$R\eta=(2,0)^{\mathsf T}$ から $\|e^{X/2}R\eta\|^2=\langle R\eta,(I+F)R\eta\rangle=4+2=6$。固有値は $1,2$ なので [時計形式の下界](#prop-aqg37-form-bound) の点ごとの評価は $4\le6\le8$ です。実際に
+**詳細解答。** $F=\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$ は $F^*=F,F^2=F$ を満たす直交射影です。$F$ はその像で恒等作用素、核で零作用素なので $e^X=(I-F)+2F=I+F$ です。$R\eta=(2,0)^{\mathsf T}$ から $\|e^{X/2}R\eta\|^2=\langle R\eta,(I+F)R\eta\rangle=4+2=6$。固有値は $1,2$ なので [時計形式の下界](#prop-aqg37-form-bound) の点ごとの評価は $4\le6\le8$ です。実際に
 
 $$
 RF=\tfrac12\begin{pmatrix}2&2\\1&1\end{pmatrix},\qquad
@@ -346,5 +352,11 @@ $$
 - 問題: [占有数の上界](#prop-aqg37-mode-count) の仮定を $N(u)\le C(su)^2$ に変更し、$Q_*>0$ の場合の対数上界を導け。
 
 <!-- solution-start -->
-**詳細解答。** 本文と同じ有限モードの幾何級数を使い、$t\int_0^\infty e^{-tu}C(su)^2du=2Cs^2/t^2$ を得ます。$t=m\beta$ なので $\log D_K\le\beta Q_*+2C(s/\beta)^2\sum_{m\ge1}m^{-3}$。級数は収束します。$N(Q_*)$ が有限で、各占有数が有限だから $D$ は有限で $D_K\to D$ です。$\beta=(s^2/Q_*)^{1/3}$ では $\beta Q_*=(sQ_*)^{2/3}$ かつ $(s/\beta)^2=(sQ_*)^{2/3}$。従って $\log D\le(1+2C\sum_{m\ge1}m^{-3})(sQ_*)^{2/3}$ です。角・径方向の有効な個数増加率が変われば状態数の指数も変わります。
+**詳細解答。** 本文と同じ有限モードの幾何級数を使い、$z=tu$（$t>0$）と置換し、部分積分を2回用いると
+
+$$
+t\int_0^\infty e^{-tu}C(su)^2du
+=\frac{Cs^2}{t^2}\int_0^\infty e^{-z}z^2dz
+=\frac{2Cs^2}{t^2}.
+$$$t=m\beta$ なので $\log D_K\le\beta Q_*+2C(s/\beta)^2\sum_{m\ge1}m^{-3}$。級数は収束します。$N(Q_*)$ が有限で、各占有数が有限だから $D$ は有限で $D_K\to D$ です。$\beta=(s^2/Q_*)^{1/3}$ では $\beta Q_*=(sQ_*)^{2/3}$ かつ $(s/\beta)^2=(sQ_*)^{2/3}$。従って $\log D\le(1+2C\sum_{m\ge1}m^{-3})(sQ_*)^{2/3}$ です。角・径方向の有効な個数増加率が変われば状態数の指数も変わります。
 <!-- solution-end -->
