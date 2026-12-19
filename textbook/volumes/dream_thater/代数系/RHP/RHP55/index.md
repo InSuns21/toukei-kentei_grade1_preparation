@@ -8,7 +8,7 @@ Jimmie Adriazola, [From Automorphic Periods to an Arithmetic Criterion for the R
 
 ## 2. 周期行列のスペクトルを切り詰める
 
-数体上のHermitian格子を $N_u,C$、階数を $d_u,D>0$ とします。添字 $u$ は有限非空な語の集合 $W$ を走り、$d_W=\sum_u d_u$ とします。整数格子写像 $B_u:N_u\to C$ の高さの上界を $h_u$ とします（[写像の高さ](../RHP19/index.md#def-rhp19-map-height)）。一つの複素埋め込みで、共通のHilbert空間 $\mathcal H$（次元 $D'\ge D$）、全射 $\rho:\mathcal H\to C_{\mathbb C}$、線形写像 $A_u:\mathbb C^{d_u}\to\mathcal H$ と $I_u:\mathbb C^{d_u}\to N_{u,\mathbb C}$ が
+総虚数体 $F$ 上で共役埋め込み間の計量が整合するHermitian格子を $N_u,C$、階数を $d_u,D>0$ とします。添字 $u$ は有限非空な語の集合 $W$ を走り、$d_W=\sum_u d_u$ とします。整数格子写像 $B_u:N_u\to C$ の高さの上界を $h_u$ とします。零写像の場合は高さの対数を取らず、任意の有限な $h_u$ を割り当てます（[写像の高さ](../RHP19/index.md#def-rhp19-map-height)）。一つの複素埋め込みで、共通のHilbert空間 $\mathcal H$（次元 $D'\ge D$）、全射 $\rho:\mathcal H\to C_{\mathbb C}$、線形写像 $A_u:\mathbb C^{d_u}\to\mathcal H$ と $I_u:\mathbb C^{d_u}\to N_{u,\mathbb C}$ が
 
 $$
 \rho A_u=B_{u,\mathbb C} I_u
@@ -24,7 +24,9 @@ $$
 > 有限次元複素Hilbert空間上の正半定値作用素 $A_u A_u^*$ を直交固有分解し、各固有値 $\lambda$ を $\min(1,\lambda)$ で置き換えた作用素を $Z_u$ とする。$Z=\sum_{u\in W}Z_u$、$T=\operatorname{tr} Z$ と置く。
 <!-- formal-statement-end -->
 
-<!-- definition-example-start -->
+<!-- definition-example-start: def-rhp55-unit-cap -->
+**定義の確認**
+
 例えば $A=\operatorname{diag}(2,1/2)$ なら $AA^*=\operatorname{diag}(4,1/4)$ です。固有値を切り詰めると $Z=\operatorname{diag}(1,1/4)$、$T=5/4$ となります。第一方向は1、第二方向は元の $1/4$ です。従って $0\le Z\le I$ と $Z\le AA^*$ の両方が成り立ちます。
 <!-- definition-example-end -->
 
@@ -151,7 +153,7 @@ Paper 2 の定理2.1・系2.2のうち、この非圧縮・単位上限の場合
 
 ## 4. 同じ格子で局所行列式を評価する
 
-局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。共役素点を $\bar w$ と書き、$\ell_{\bar w}=\ell_w$ とします。基底行列 $P_w$ と局所非退化行列 $G_w$、有理な基準行列 $G_0$ を用い、ほとんど全ての $w$ で $G_w=G_0$ とします。分母を払う正整数 $Q_{\rm den}$ を選んで
+この節の行列式会計は一般の数体でも成立します。局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。共役素点を $\bar w$ と書き、$\ell_{\bar w}=\ell_w$ とします。基底行列 $P_w$ と局所非退化行列 $G_w$、有理な基準行列 $G_0$ を用い、ほとんど全ての $w$ で $G_w=G_0$ とします。分母を払う正整数 $Q_{\rm den}$ を選んで
 
 $$
 M_w=Q_{\rm den}P_w^tG_wP_{\bar w}
@@ -226,7 +228,7 @@ $J_w\ge0$ ですが $c_w$ は負にもなります。局所利得の絶対値を
 
 ## 5. 整数像を作る費用を計上する
 
-整数像条件は局所包含の形で確認します。基準格子 $M^0_u$、実数 $z_{uw}$ について
+整数像条件は局所包含の形で確認します。全ての格子に共通の無限素点計量を使い、有限素点の変更は有限個とします。基準格子 $M^0_u$、実数 $z_{uw}$ について
 
 $$
 N_{u,w}\subseteq \pi_w^{-\lfloor z_{uw}\rfloor}M^0_{u,w}
@@ -423,10 +425,10 @@ $h=2$、Smith指数が $(1,3)$ のとき $n_w=3$ までの最小生成元数と�
 ### RHP55-A4 整数像
 - Level: A
 
-$\mathbb Z^2$ から $\mathbb Z^2$ への有理写像 $\operatorname{diag}(1/3,1)$ の全整数像部分格子と平均傾きの費用を標準計量で求めてください。
+$O=\mathbb Z[i]$ として $O^2$ から $O^2$ への有理写像 $\operatorname{diag}(1/3,1)$ の全整数像部分格子と平均傾きの費用を標準計量で求めてください。
 
 <!-- solution-start -->
-第一座標が3の倍数である必要十分条件から $3\mathbb Z\oplus\mathbb Z$。指数は3で、階数2なので[RHP53の指数による平均傾きの変化](../RHP53/index.md#thm-rhp53-index-slope)より費用は $2\log3/2=\log3$ です。
+第一座標が3の倍数である必要十分条件から $3O\oplus O$。整数格子としての指数は9で、数体次数2、階数2なので[RHP53の指数による平均傾きの変化](../RHP53/index.md#thm-rhp53-index-slope)より費用は $2\log9/(2\cdot2)=\log3$ です。
 <!-- solution-end -->
 
 <a id="ex-rhp55-b1"></a>

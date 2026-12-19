@@ -1,7 +1,7 @@
 # DREAM THEATER Riemann予想・Dirichlet GRH形式証明の数学的再構成（RHP1〜RHP56）
 
 設計初版: 2026-11-23 JST / 文献更新: 2026-12-19 JST（12/13改訂を継承）（11/28までの資料に加え、Liu、Dehaye–Fröhlich、Holtz、RubinsteinとAdriazolaの12/11改訂稿）  
-状態: **進行中・全56講（既存52講＋追加4講）**。12/19のmainでRHP1〜52完了、追加4講のうちRHP53〜54を実装。進捗の正本は系列manifest。横断責務は残り、PLANはplans_progressに保持。  
+状態: **進行中・全56講（既存52講＋追加4講）**。RHP1〜56の予定講義を実装。進捗の正本は系列manifest。横断責務は残り、PLANはplans_progressに保持。  
 系列ID: `RHP`。分類: 代数系／解析系を横断する数学研究講読。  
 履修ルート: [岩澤理論・保型表現・RH研究ルート](../plans/DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)。
 
@@ -321,11 +321,17 @@ RHP51・52で測度・形式次数・モーメント、環間の比較、固定�
 ### 2026-12-19再設計：保型経路とERH・Artin正則性を分冊
 
 - [Adriazola 12/17固定版](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/5a695b7518e8c81ba9a92c0bb457d55a9b291149)（旧固定版4996191から4コミット進行）、[§13全区間評価](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/JustRH/sec13_period_slopes.tex)、[§18組立て](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/JustRH/sec18_assembly.tex)、[有限不等式のLean・鋭い指数損失例](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/5a695b7518e8c81ba9a92c0bb457d55a9b291149/audit/full_interval_slopes)をRHP53–54で扱う。保持率a=1/2、Gram誤差ゼロなら損失≤U+2ℓで、全指数損失が保持方向に集中しうる。有限不等式のLean検証は点ごとのframe比較を仮定し、theta族・一様尺度・ゼータ零点への適用を証明していない。
-- [Paper 1](https://arxiv.org/abs/2612.19682) と [JustRH-Lean固定版](https://github.com/jimjamzola/JustRH-Lean/tree/288e5cf1ae313f04122e1276fb7ada73cf6c1939)：Hypothesis 6.1 ⇒ RH。12/10のNadiminti独立再現336モジュールは条件付き命題の検証。 [Paper 2](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/Paper_2_Automorphic_Periods/Paper_2_Automorphic_Periods.pdf) は12/17公開を確認したが、PDF本文は未取得。RHP55着手前に取得して定理型、未証明入力、章粒度を再確認する。題名から仮定解消を推定しない。
+- [Paper 1](https://arxiv.org/abs/2612.19682) と [JustRH-Lean固定版](https://github.com/jimjamzola/JustRH-Lean/tree/288e5cf1ae313f04122e1276fb7ada73cf6c1939)：Hypothesis 6.1 ⇒ RH。12/10のNadiminti独立再現336モジュールは条件付き命題の検証。 [Paper 2](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/Paper_2_Automorphic_Periods/Paper_2_Automorphic_Periods.pdf) は12/17公開を確認したが、当初PDF本文は未取得だったが、RHP55着手時に固定版の本文を取得し定理型、未証明入力、章粒度を再確認した。題名から仮定解消を推定しない。
 - OpenAIのERHは[別系列ERH60講](../plans/DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)（family 384、12/12公開）に委ねる。既存未マージPR #5684の設計を現行mainに統合し、重複するRHP53以降のテンソル応用を作らない。[ATG76講](DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)の一般理論からERH14–18への選択依存とし、ERHはRHP全56講を必修としない。
 - 12/16 Liuの二つのArtin正則性・ERH証明（arXiv:2612.28560v1）とAlpöge–Anonymous–Claudeのproject 14の検証は[AHL24講](../plans/DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)に委ねる。共通の12/14一般理論は[ATX48講](../plans/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)が所有。Artinの帯内の零点・極の位置と全平面での整関数性を区別する。Liu稿のLean形式化は進行中で、別版の独立認証を代用しない。
 - RHP56と横断監査が完了した後にのみPLAN doneを判定。ERH/AHLの全講完了をRHPの完了条件にしない。原稿の更新で追加責務が必要なら理由付きで計画改訂する。
 
 ### RHP53–54の到達点
 
-固定版JustRH §13の整数像部分格子、正規化指数費用、切断欠損積分、中心化射影、全区間の二次不等式と半階数での鋭い格子例を教材化した。FullInterval.leanの有限セル命題の仮定を区別した。実際の周期族に対する一様なGram条件、指数上界、Paper 2の全定理照合と算術入力の供給は残責務である。次講はRHP55。
+固定版JustRH §13の整数像部分格子、正規化指数費用、切断欠損積分、中心化射影、全区間の二次不等式と半階数での鋭い格子例を教材化した。FullInterval.leanの有限セル命題の仮定を区別した。実際の周期族に対する一様なGram条件、指数上界、Paper 2の番号付き結果の照合はRHP55で行い、算術入力の供給は残責務とする。
+
+### RHP55–56の到達点（2026-12-19）
+
+- Paper 2固定版（81頁、Git blob SHA 5b3269fcbef59d182e77d7890bb85e63f9146046）を取得し、本文のテキストとPDF内の番号付き参照先を照合。2.1–2.6、3.1–3.4、4.1–4.4、5.1–5.5、6.1/6.2/6.4、7.1–7.10、例8.1–8.4、A.1–A.4、B.1–B.5を識別（6.3は証明節）。PDFの目視組版確認と外部Leanの再ビルドは未実施。RHP55で単位上限・非圧縮・下端付き移送、符号付き局所行列式、源指数と七項の節点予算を再構成。一般圧縮・双対次数の全証明は対象外。
+- RHP56でJustRH §18の粗い係数9、全区間の係数2、分母・指数費用、固定余裕、逆判定、窓と正規化を再計算。Paper 2 Hypothesis 7.9 ⇒ Theorem 7.10 ⇒ Paper 1 Hypothesis 6.1 ⇒ RH の条件付き連鎖と原版・可読版の形式証明を区別。実際のtheta族を供給する仮説7.9は未立証のまま。式(7.35)、(7.48)、補正係数と全条件の同時性が残る。
+- 予定56講の教材実装と横断責務を区別する。上記のKato等の原典・環比較・canonical構成・Liu v2独立再計算の残件を閉じていないため、本PLANは plans_progress に保持し、ERH/AHLとは独立に完了判定する。次の予定講義はない。

@@ -223,9 +223,9 @@ chapters:
     title: "全区間傾き積分とGram欠損"
   - id: RHP55
     path: textbook/volumes/dream_thater/代数系/RHP/RHP55
-    status: planned
+    status: completed
     title: "Paper 2と一シフト算術入力"
   - id: RHP56
     path: textbook/volumes/dream_thater/代数系/RHP/RHP56
-    status: planned
+    status: completed
     title: "一シフト経路の閉包・残責務の再判定"
