@@ -1,0 +1,24 @@
+id: DIOG18
+title: "切断計数と判別式"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG17, ANF11, ANF4]
+official_scope: []
+learning_objectives:
+  - "切断計数を素因数の重複なしで計算する"
+  - "定義体拡大による切断計数の変化を証明する"
+  - "相対異なると相対判別式を計算する"
+  - "根判別式と相対正規化判別式の関係を証明する"
+definitions:
+  - { id: DIOG18-DEF-01, name: "切断計数関数" }
+  - { id: DIOG18-DEF-02, name: "相対異なると正規化判別式" }
+theorems:
+  - { id: DIOG18-THM-01, name: "切断による重複の除去" }
+  - { id: DIOG18-THM-02, name: "切断計数の定義体依存性" }
+  - { id: DIOG18-THM-03, name: "根判別式の相対分解" }
+canonical_examples: ["相異なる素因数の積","二次体での分岐","跡双対と根判別式"]
+problem_patterns: [DIOG18-A01, DIOG18-A02, DIOG18-A03, DIOG18-A04, DIOG18-B01, DIOG18-B02, DIOG18-B03, DIOG18-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

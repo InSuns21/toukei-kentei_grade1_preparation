@@ -1,0 +1,31 @@
+chapter: DIOG17
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG6, DIOG9]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.proximity-counting
+    name: "近接関数と計数関数"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.local-weil-function, diophantine-geometry.place-weight]
+  - id: diophantine-geometry.height-splitting
+    name: "高さの近接・計数分解"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.proximity-counting, diophantine-geometry.generated-line-height, diophantine-geometry.weight-refinement, diophantine-geometry.bounded-height-difference]
+  - id: diophantine-geometry.local-contact
+    name: "有限素点での接触重複度"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.local-weil-function, number-theory.local-uniformizer-valuation]
+  - id: diophantine-geometry.contact-formula
+    name: "有限素点の計数と整数模型"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.local-contact, diophantine-geometry.place-weight]
+  - id: diophantine-geometry.integrality-counting
+    name: "計数関数による整数点判定"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.contact-formula, diophantine-geometry.proximity-counting]

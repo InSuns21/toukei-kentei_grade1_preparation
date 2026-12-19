@@ -1,0 +1,24 @@
+id: DIOG17
+title: "近接関数と計数関数"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG6, DIOG9]
+official_scope: []
+learning_objectives:
+  - "素点の分割で高さを近接と計数に分解する"
+  - "定義体拡大とノルム変更の影響を証明する"
+  - "整数係数斉次多項式の接触重複度を算出する"
+  - "計数関数とS整数点条件の同値を示す"
+definitions:
+  - { id: DIOG17-DEF-01, name: "近接関数と計数関数" }
+  - { id: DIOG17-DEF-02, name: "有限素点での接触重複度" }
+theorems:
+  - { id: DIOG17-THM-01, name: "高さの近接・計数分解" }
+  - { id: DIOG17-THM-02, name: "有限素点の計数と整数模型" }
+  - { id: DIOG17-THM-03, name: "計数関数による整数点判定" }
+canonical_examples: ["射影直線の零点","有限素点での還元","三点を除いた直線"]
+problem_patterns: [DIOG17-A01, DIOG17-A02, DIOG17-A03, DIOG17-A04, DIOG17-B01, DIOG17-B02, DIOG17-B03, DIOG17-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

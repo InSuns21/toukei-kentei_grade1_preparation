@@ -1,0 +1,31 @@
+chapter: DIOG18
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG17, ANF11, ANF4]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.truncated-counting
+    name: "切断計数関数"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.local-contact, diophantine-geometry.proximity-counting]
+  - id: diophantine-geometry.truncation
+    name: "切断による重複の除去"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-counting, diophantine-geometry.contact-formula]
+  - id: diophantine-geometry.truncated-extension
+    name: "切断計数の定義体依存性"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.truncated-counting, number-theory.local-ramification-index-residue-degree]
+  - id: diophantine-geometry.relative-different
+    name: "相対異なると正規化判別式"
+    kind: definition
+    introduction: formal
+    requires: [number-theory.local-codifferent-different, number-theory.field-discriminant]
+  - id: diophantine-geometry.relative-discriminant-decomposition
+    name: "根判別式の相対分解"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.relative-different, number-theory.basis-discriminant]

@@ -1,0 +1,331 @@
+# DIOG18 切断計数と判別式
+
+[DIOG17の計数関数](../DIOG17/index.md#def-diog17-proximity-counting) は、素点で因子と出会った回数に相当する接触重複度を全部数えました。例えば2進で $2^{20}$ と $2$ は同じ素数で零に近づきますが、前者の重複度は20、後者は1です。今回は重複を除いて出会った素点だけを数える量を作ります。また点の定義体が変わる場合に、数体の分岐を測る判別式をどのように正規化するかを学びます。
+
+## 1. 接触した素点だけを数える
+
+数体 $K$、有限拡大 $F/K$、全無限素点を含む有限集合 $S$ と、射影空間上の整数係数斉次多項式 $G$ による固定した因子 $D$ を取ります。$P$ は因子の台の外の $F$ 上の点です。$v$ は $F$ の有限素点、$\kappa_v$ は剰余体、$S_F$ は $S$ の上の素点全体とします。[有限素点での接触重複度](../DIOG17/index.md#def-diog17-local-contact) は $i_v\ge0$ で、最大座標で割った後の $G$ の規格化付値です。対数は底2とします。
+
+$G$ の高い冪を取っても還元が零になる素点は変わりません。そこで $i_v$ の値を1で切り、分岐指数を含む絶対値の規格化ではなく整数値付値を切ります。
+
+<a id="def-diog18-truncated-counting"></a>
+
+<!-- formal-statement-start -->
+> **定義（切断計数関数）**
+>
+> 上記の整数模型の因子 $D$ と台の外の点 $P\in\mathbb P^n(F)$ について、切断計数関数を
+
+$$
+N_{D,S}^{(1)}(P;F)
+=\frac1{[F:\mathbb Q]}\sum_{v\notin S_F}
+\min(1,i_v(P,D))\log_2|\kappa_v|
+$$
+
+> とする。定義体 $F$ は明示的に固定する。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-diog18-truncated-counting -->
+**定義の確認**：$F=\mathbb Q$、$S=\{\infty\}$、$G=Y$、$P=[1:72]$ とします。$G(P)\ne0$、$72=2^3 3^2$ なので $i_2=3,i_3=2$、他は0です。剰余体の濃度は2と3で次数は1。切断すると $N^{(1)}=\log_2 2+\log_2 3=\log_2 6$ です。通常の $N=\log_2 72$ とは異なります。
+<!-- definition-example-end -->
+
+<a id="prop-diog18-truncation"></a>
+
+<!-- formal-statement-start -->
+> **命題（切断による重複の除去）**
+>
+> 固定した整数模型と上記の点に対し、
+
+$$
+0\le N_{D,S}^{(1)}(P;F)\le N_{D,S}(P).
+$$
+
+> 右の等号が成り立つ必要十分条件は全 $v\notin S_F$ で $i_v\in\{0,1\}$ となることである。左の等号が成り立つ必要十分条件は $N_{D,S}=0$ である。正整数 $k$ に対し $G^k$ を用いる模型では切断計数は変わらない。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+各素点で $0\le\min(1,i_v)\le i_v$、係数 $\log_2|\kappa_v|/[F:\mathbb Q]$ は正です。[有限素点の計数と整数模型](../DIOG17/index.md#prop-diog17-contact-formula) を用い有限和を取れば不等式が出ます。右辺との差は $i_v\ge2$ のとき正で、それ以外は0です。左辺は全 $i_v=0$ のときに限り零になります。$G^k$ の局所評価は $G(z)^k$ なので接触重複度は $ki_v$。$i_v$ が非負整数、$k\ge1$ なら $\min(1,ki_v)=\min(1,i_v)$ です。
+<!-- proof-end -->
+
+$F=\mathbb Q$、原始整数座標 $P=[a:b]$、$G=XY(Y-X)$、$ab(b-a)\ne0$ では、正整数 $m$ の相異なる素因数の積を $\operatorname{rad}(m)=\prod_{p\mid m}p$ と書くと、$S=\{\infty\}$ で
+
+$$
+N^{(1)}=\log_2\operatorname{rad}(|ab(b-a)|).
+$$
+
+例えば $a=9,b=8$ なら $|ab(b-a)|=72$ で、$N^{(1)}=\log_2 6$、$N=\log_2 72$ です。後の三点直線の不等式では、この重複を除いた量が重要になります。
+
+## 2. 定義体を拡大すると何が変わるか
+
+$E/F$ を有限拡大とし、$u$ を $v$ の上の素点とします。相対分岐指数 $e(u/v)$ は $F$ の一様化元を $E$ の規格化付値で測った値です。相対剰余次数 $f(u/v)$ は剰余体の拡大次数です。[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) により $\sum_{u\mid v} e(u/v)f(u/v)=[E:F]$ です。
+
+<a id="thm-diog18-extension"></a>
+
+<!-- formal-statement-start -->
+> **定理（切断計数の定義体依存性）**
+>
+> 上記の固定模型と $P\in\mathbb P^n(F)\setminus |D|$、有限拡大 $E/F$ について
+
+$$
+N_{D,S}^{(1)}(P;E)\le N_{D,S}^{(1)}(P;F).
+$$
+
+> 等号が成立する必要十分条件は、$i_v>0$ である全 $v\notin S_F$ の上で全相対分岐指数が1となることである。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+絶対値は延長されるので $F$ で選んだ最大座標は $E$ でも最大です。$G(z)\in F^\times$ に対し $\operatorname{ord}_u(G(z))=e(u/v)\operatorname{ord}_v(G(z))$。よって $i_u=e(u/v)i_v$ で、$i_u>0$ と $i_v>0$ は同値です。剰余体の濃度は $|\kappa_u|=|\kappa_v|^{f(u/v)}$ です。
+
+$i_v>0$ の素点一つについて、$E$ での寄与の和は
+
+$$
+\frac{\log_2|\kappa_v|}{[E:\mathbb Q]}
+\sum_{u\mid v} f(u/v).
+$$
+
+$e(u/v)\ge1$ と [分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) から
+
+$$
+\sum_{u\mid v}f(u/v)\le[E:F].
+$$
+
+等号は全 $e(u/v)=1$ の場合に限ります。$[E:\mathbb Q]=[E:F][F:\mathbb Q]$ で割ると元の寄与以下です。$i_v=0$ なら両方零です。$S$ の外の全素点で足し合わせれば結論が出ます。
+<!-- proof-end -->
+
+例えば $P=[1:2]$、$G=Y$、$S=\{\infty\}$ では有理数体上で切断計数は1です。$E=\mathbb Q(\sqrt2)$ に拡大すると2の上は分岐指数2、剰余次数1の一素点です（[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting)）。通常の接触は $i_u=2$ で、通常の計数は $2/2=1$ のままですが、切断計数は $1/2$ です。代数的点の切断計数を用いる際は、座標比が生成する最小の定義体 $K(P)$ など、どの体を使うかを固定します。
+
+## 3. 分岐の大きさと異なる
+
+切断計数では分岐した上の素点の重みが減りました。分岐そのものを測るには数体の判別式が使えます。[基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) は基底の積の跡を並べた行列の行列式です。[数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant) $\Delta_F$ は整数基底で測った値です。
+
+相対拡大 $F/K$ の場合、整数環が大域的に自由加群とは限りません。そこで各有限素点 $v$ の完備化 $F_v$ と、その下の素点 $q$ の $K_q$ を用います。跡 $\operatorname{Tr}_{F_v/K_q}$ は、元による乗法を $K_q$ 線形写像として見たトレースです。局所整数環を $A=\mathcal O_{K_q}, B=\mathcal O_{F_v}$ とします。既習の [余異なる・異なる](../../ANF/ANF11/index.md#def-anf11-codifferent) をこの相対拡大に適用します。
+
+$$
+B^\vee=\{x\in F_v:\operatorname{Tr}_{F_v/K_q}(xB)\subseteq A\},
+\qquad
+\mathfrak D_{v/q}=(B^\vee)^{-1}.
+$$
+
+$B^\vee$ は非退化な跡形式の双対格子なので非零分数イデアルです。実際、$B$ の $A$ 基底で跡行列を取ればその逆行列で双対格子を記述できます。$B$ の元同士の積は整で、跡も $A$ に入るので $B\subseteq B^\vee$。従って逆イデアル $\mathfrak D_{v/q}$ は整イデアルであり、$B$ は離散付値環なので $\mathfrak D_{v/q}=\mathfrak m_v^{d_v}$ と書けます。$d_v\ge0$ を異なる指数とします。
+
+ほとんどすべての素点で $d_v=0$ となることを確認します。$F/K$ の原始元を整数倍して整な原始元 $\theta$ を選ぶと、冪基底の相対判別式 $\delta$ は非零の $K$ の整数です。$q\nmid\delta$ では $A[\theta]$ の跡行列が単元行列式を持ち、跡双対は $A[\theta]$ 自身です。ここで $F\otimes_K K_q$ は各 $F_v$ の積、跡は成分の跡の和です。整数環の積は跡双対に含まれ、反対の包含は冪基底の整性から従います。よってこの素点で各整数環の跡双対は自身、$d_v=0$ です。
+
+<a id="def-diog18-relative-different"></a>
+
+<!-- formal-statement-start -->
+> **定義（相対異なると正規化判別式）**
+>
+> 数体の有限拡大 $F/K$ に対し、局所異なる指数 $d_v=\operatorname{ord}_v(\mathfrak D_{v/q})$ を用いて相対異なると相対判別式イデアルを
+
+$$
+\mathfrak D_{F/K}=\prod_{v\text{ finite}}\mathfrak p_v^{d_v},
+\qquad
+\mathfrak d_{F/K}=\operatorname{Norm}_{F/K}(\mathfrak D_{F/K})
+$$
+
+> とする。ここで相対イデアルノルムは $\mathfrak p_v\mapsto\mathfrak p_q^{f(v/q)}$ を積に拡張したものとする。対数正規化判別式を
+
+$$
+d_K(F)=\frac{\log_2|\mathcal O_K/\mathfrak d_{F/K}|}{[F:\mathbb Q]}
+=\frac1{[F:\mathbb Q]}\sum_v d_v\log_2|\kappa_v|
+$$
+
+> とする。単位イデアルのノルムは1とする。また絶対根判別式を $\operatorname{rd}(F)=|\Delta_F|^{1/[F:\mathbb Q]}$ とする。
+<!-- formal-statement-end -->
+
+<!-- definition-example-start: def-diog18-relative-different -->
+**定義の確認**：$F=\mathbb Q(\sqrt5)$、$K=\mathbb Q$ とします。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) から $\theta=(1+\sqrt5)/2$ の冪基底が整数基底です。最小多項式は $T^2-T-1$、微分は $2T-1$ なので $\theta$ で $\sqrt5$。各完備化で [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を適用します。5以外では $\sqrt5$ は単元、5では一つの分岐素点で付値1、剰余体は $\mathbb F_5$。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。整数基底の跡行列は $\operatorname{Tr}(1)=2,\operatorname{Tr}(\theta)=1,\operatorname{Tr}(\theta^2)=3$ より行列式 $6-1=5$。根判別式は $\sqrt5$ です。
+<!-- definition-example-end -->
+
+## 4. 根判別式と相対項の関係
+
+正規化判別式に現れる剰余体の重みは計数関数の重みと同じです。ただし計数では点と因子の出会い、判別式では体の拡大の異なる指数を数えます。
+
+<a id="thm-diog18-discriminant"></a>
+
+<!-- formal-statement-start -->
+> **定理（根判別式の相対分解）**
+>
+> 数体の有限拡大 $F/K$ に対して
+
+$$
+\log_2\operatorname{rd}(F)
+=\log_2\operatorname{rd}(K)+d_K(F).
+$$
+
+> 特に $K=\mathbb Q$ なら $d_{\mathbb Q}(F)=\log_2\operatorname{rd}(F)$ である。
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+整数環の跡双対を用いて塔の異なるの積公式を導きます。絶対判別式の素数指数は跡行列の行列式の付値として回収します。
+
+<!-- proof-start -->
+### 証明
+
+まず局所体の塔 $L/M/H$ を取ります。整数環を $C,B,A$ とします。$B$ は $A$ 上、$C$ は $B$ 上の有限自由加群です。$B$ の $A$ 基底を $b_i$、$C$ の $B$ 基底を $c_j$ とし、非退化な跡形式に関する双対基底を $b_i^*,c_j^*$ とします。従って
+
+$$
+\operatorname{Tr}_{M/H}(b_i b_k^*)=\delta_{ik},
+\qquad
+\operatorname{Tr}_{L/M}(c_j c_l^*)=\delta_{jl}.
+$$
+
+ここで $\delta$ は添字が等しいとき1、それ以外0です。積 $b_i c_j$ は $C$ の $A$ 基底です。跡の推移性（乗法行列を $M$ 基底で作り、各対角成分の $H$ 上の跡を取れば確認できます）から
+
+$$
+\operatorname{Tr}_{L/H}(b_i c_j b_k^*c_l^*)
+=\operatorname{Tr}_{M/H}(b_i b_k^*\delta_{jl})
+=\delta_{ik}\delta_{jl}.
+$$
+
+従って双対格子は $b_k^*c_l^*$ の $A$ 線形包です。一方 $C^\vee_{L/M}$ は $c_l^*$ の $B$ 線形包、$B^\vee_{M/H}$ は $b_k^*$ の $A$ 線形包です。$B B^\vee_{M/H}=B^\vee_{M/H}$ より
+
+$$
+C^\vee_{L/H}=B^\vee_{M/H} C^\vee_{L/M}.
+$$
+
+分数イデアルの逆を取ると $\mathfrak D_{L/H}=\mathfrak D_{L/M}\mathfrak D_{M/H}C$ です。各素点に適用すれば
+
+$$
+d_{v/\mathbb Q_p}=d_{v/q}+e(v/q)d_{q/\mathbb Q_p}.
+$$
+
+次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。$p$ 進整数環上で双対格子の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。これは離散付値環上の行・列基本変形で対角成分を $p^{a_i}$ にしたとき、商の濃度が $\prod_i p^{a_i}$ となることから従います。完備化による素点分解 $\mathcal O_F\otimes\mathbb Z_p=\prod_{v\mid p}\mathcal O_{F_v}$ で、跡は各成分の跡の和です。従って双対格子の商は各 $\mathfrak m_v^{-d_{v/\mathbb Q_p}}/\mathcal O_{F_v}$ の直積になります。各段階商の元数は $|\kappa_v|$ なので
+
+$$
+\operatorname{ord}_p(\Delta_F)=\sum_{v\mid p} f(v/p)d_{v/\mathbb Q_p}.
+$$
+
+全素数で足し合わせると $\log_2|\Delta_F|=\sum_v d_{v/\mathbb Q_p}\log_2|\kappa_v|$ です。先ほどの塔の公式を代入し、$|\kappa_v|=|\kappa_q|^{f(v/q)}$ を使うと
+
+$$
+\log_2|\Delta_F|
+=\sum_v d_{v/q}\log_2|\kappa_v|
++\sum_q d_{q/\mathbb Q_p}\log_2|\kappa_q|
+\sum_{v\mid q}e(v/q)f(v/q).
+$$
+
+[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) で内側の和は $[F:K]$ です。$K$ にも絶対判別式の式を適用して、第二項は $[F:K]\log_2|\Delta_K|$ になります。全体を $[F:\mathbb Q]$ で割れば定理が得られます。
+<!-- proof-end -->
+
+例えば $F=\mathbb Q(\sqrt2)$ の整数基底 $(1,\sqrt2)$ では跡行列の対角が2,4なので $\Delta_F=8$。2の上の素点で異なるは $(2\sqrt2)$、付値は $2+1=3$。従って $d_{\mathbb Q}(F)=3/2$ です。切断計数での重みの減少 $1-1/2$ と、異なるの寄与 $3/2$ は別の量です。分岐指数が同じでも剰余標数によって異なる指数が違うことは [単項生成の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) から確認できます。
+
+次講では曲線の標準因子と対数標準因子を計算し、これらの算術量と比較する幾何学的な高さを準備します。
+
+## 演習
+
+<a id="ex-diog18-a01"></a>
+
+### DIOG18-A01
+
+- Level: A
+
+$G=Y$、$P=[1:108]$、$F=\mathbb Q$、$S=\{\infty\}$ で $N,N^{(1)}$ を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$108=2^2 3^3$ なので接触は2と3です。[切断計数関数](#def-diog18-truncated-counting) により $N^{(1)}=\log_2 6$、通常の $N=2+3\log_2 3=\log_2 108$ です。
+<!-- solution-end -->
+
+<a id="ex-diog18-a02"></a>
+
+### DIOG18-A02
+
+- Level: A
+
+$G=Y^4$、$P=[1:15]$、$S=\{\infty,3\}$ で二つの計数を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$15^4=3^4 5^4$ で3は除外するので $N=4\log_2 5$、[切断による重複の除去](#prop-diog18-truncation) から $N^{(1)}=\log_2 5$ です。
+<!-- solution-end -->
+
+<a id="ex-diog18-a03"></a>
+
+### DIOG18-A03
+
+- Level: A
+
+$F$ の次数が4、有限素点の剰余体濃度が9、$i_v=2$ とするとき通常と切断の寄与を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+通常は $2\log_2 9/4=\log_2 3$。切断後は $\log_2 9/4=(\log_2 3)/2$ です。整数付値を1で切ってから重みを掛けています。
+<!-- solution-end -->
+
+<a id="ex-diog18-a04"></a>
+
+### DIOG18-A04
+
+- Level: A
+
+$F=\mathbb Q(i)$ の根判別式と $d_{\mathbb Q}(F)$ を整数基底 $(1,i)$ から求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+跡は $2,0,-2$ なので跡行列の対角は2と-2、行列式は-4。[根判別式の相対分解](#thm-diog18-discriminant) により $\operatorname{rd}(F)=4^{1/2}=2$、$d_{\mathbb Q}(F)=1$ です。
+<!-- solution-end -->
+
+<a id="ex-diog18-b01"></a>
+
+### DIOG18-B01
+
+- Level: B
+
+次数4の拡大 $E/F$ で、接触のある素点 $v$ の上に $(e,f)=(2,1),(1,2)$ の二素点があるとします。切断計数の寄与の比を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+次数公式は $2\cdot1+1\cdot2=4$。$i_v>0$ なら両方で切断後は1です。[切断計数の定義体依存性](#thm-diog18-extension) の計算より比は $(1+2)/4=3/4$。通常の計数の比は $(2\cdot1+1\cdot2)/4=1$ です。
+<!-- solution-end -->
+
+<a id="ex-diog18-b02"></a>
+
+### DIOG18-B02
+
+- Level: B
+
+$F=\mathbb Q(\sqrt3)$ の整数基底 $(1,\sqrt3)$ から $\Delta_F$、根判別式、$d_{\mathbb Q}(F)$ を求め、2と3の異なる指数を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+跡行列の対角は2と6、行列式12です。整数基底であるため [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) が体の判別式になります。根判別式は $\sqrt{12}$、対数正規化判別式は $\tfrac12\log_2 12=1+\tfrac12\log_2 3$。2と3はいずれも [二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) により一つの素点に分岐し $e=2,f=1$ です。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) から微分 $2\sqrt3$ の付値は2の上で $2+0=2$、3の上で $0+1=1$。他では単元です。
+<!-- solution-end -->
+
+<a id="ex-diog18-b03"></a>
+
+### DIOG18-B03
+
+- Level: B
+
+$K$ の根判別式が4、$[F:\mathbb Q]=6$、相対判別式の絶対ノルムが $2^6 3^3$ であるとします。$d_K(F)$ と $\operatorname{rd}(F)$ を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+定義より $d_K(F)=(6+3\log_2 3)/6=1+\tfrac12\log_2 3$。[根判別式の相対分解](#thm-diog18-discriminant) より $\log_2\operatorname{rd}(F)=2+1+\tfrac12\log_2 3$、従って $\operatorname{rd}(F)=8\sqrt3$。これは与えた数値からの計算で、実際にその体が存在するという主張ではありません。
+<!-- solution-end -->
+
+<a id="ex-diog18-c01"></a>
+
+### DIOG18-C01
+
+- Level: C
+
+$P=[1:8]$、$G=Y$、$S=\{\infty\}$ を $\mathbb Q$ と $E=\mathbb Q(\sqrt2)$ で測り、通常の計数、切断計数、$d_{\mathbb Q}(E)$ を比較してください。さらに $G$ を $G^2$ に変えたときの値を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+有理数体では $i_2=3$ なので $N=3,N^{(1)}=1$。$E$ では2の上の一素点が $e=2,f=1$ で、$i_v=6$、剰余体濃度2、次数2です。従って $N=6/2=3,N^{(1)}=1/2$。[根判別式の相対分解](#thm-diog18-discriminant) と整数基底 $(1,\sqrt2)$ の判別式8から $d_{\mathbb Q}(E)=\log_2 8/2=3/2$ です。$G^2$ なら接触が2倍になり $N=6$（両体）、[切断による重複の除去](#prop-diog18-truncation) により切断計数はそれぞれ1と $1/2$ のままです。異なるは体のみに依存するので $3/2$ のままです。
+<!-- solution-end -->
