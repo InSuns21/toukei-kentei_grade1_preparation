@@ -269,3 +269,146 @@ $$
 
 [係数最大値との比較](#thm-diog4-coefficient-bounds) を代入すれば上界は係数だけで計算できます。$F,G$ がともに原始整数係数なら係数最大値は係数高さそのものです。一般の整数係数では共通因子も含めなければなりません。
 
+
+## 6. 演習
+
+<a id="ex-diog4-a01"></a>
+
+### DIOG4-A01
+
+- Level: A
+
+$F=4T^2-10T+4$ の $C(F),H_{\rm coeff}(F),M(F)$ を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+最大値10、最大公約数2なので [係数高さ](#def-diog4-polynomial-height) は5です。$F=4(T-2)(T-1/2)$ より [Mahler測度](#def-diog4-mahler) は $4\cdot2\cdot1=8$ です。
+<!-- solution-end -->
+
+<a id="ex-diog4-a02"></a>
+
+### DIOG4-A02
+
+- Level: A
+
+$M((T-2)^3(T+1)^2)$ を求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+各一次因子の先頭係数は1、根の絶対値は2と1です。[Mahler測度の乗法性](#prop-diog4-mahler-product) により $2^3\cdot1^2=8$ です。
+<!-- solution-end -->
+
+<a id="ex-diog4-a03"></a>
+
+### DIOG4-A03
+
+- Level: A
+
+$F=T^2+3T+2$ に対して係数比較の上下界を計算し、実際の値を確認してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$C=3,n=2$、係数の二乗和は $1+9+4=14$。[係数比較](#thm-diog4-coefficient-bounds) により $3/4\le M\le\sqrt{14}$ です。因数分解 $(T+1)(T+2)$ から $M=2$ となり範囲内です。
+<!-- solution-end -->
+
+<a id="ex-diog4-a04"></a>
+
+### DIOG4-A04
+
+- Level: A
+
+$F=3T-2,G=2T+1$ の結果式を行列式と根の積の両方から求めてください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[結果式](#def-diog4-resultant) の行列は $\begin{pmatrix}3&2\\-2&1\end{pmatrix}$ なので行列式は $3+4=7$。根は $2/3,-1/2$、[根の積公式](#thm-diog4-resultant-product) では $3\cdot2(2/3+1/2)=7$ です。
+<!-- solution-end -->
+
+<a id="ex-diog4-b01"></a>
+
+### DIOG4-B01
+
+- Level: B
+
+$F=T^2-2,G=T-1$ の結果式を計算し、整数下界と上界を検算してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[根の積公式](#thm-diog4-resultant-product) により $(\sqrt2-1)(-\sqrt2-1)=1-2=-1$。$M(F)=2,M(G)=1,n=2,m=1$ なので [結果式評価](#thm-diog4-resultant-bound) の上界は $2^2\cdot2^1\cdot1^2=8$、実際 $1\le1\le8$ です。
+<!-- solution-end -->
+
+<a id="ex-diog4-b02"></a>
+
+### DIOG4-B02
+
+- Level: B
+
+$F=(T-1)^2,G=T+2$ の結果式を行列式と根の積で計算してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$U$ は定数、$V=v_1T+v_0$ です。$UF+VG$ の係数列は $(U+v_1,-2U+2v_1+v_0,U+2v_0)$。 [結果式](#def-diog4-resultant) の行列は
+
+$$
+\begin{pmatrix}1&1&0\\-2&2&1\\1&0&2\end{pmatrix}
+$$
+
+で、行列式は $4-(-4-1)=9$ です。[根の積公式](#thm-diog4-resultant-product) でも $G(1)^2=3^2=9$。重根を一度しか数えないと3になり誤りです。
+<!-- solution-end -->
+
+<a id="ex-diog4-b03"></a>
+
+### DIOG4-B03
+
+- Level: B
+
+次数 $n,m\ge1$ の非零整数係数多項式 $F,G$ と非零整数 $c,d$ について $\operatorname{Res}(cF,dG)$ を $\operatorname{Res}(F,G)$ で表してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+根は変わらず先頭係数だけが $ca,db$ になります。[根の積公式](#thm-diog4-resultant-product) に代入すると $(ca)^m(db)^n\prod_{i,j}(\alpha_i-\beta_j)=c^md^n\operatorname{Res}(F,G)$ です。共通根がある場合も両辺が零で成立します。係数高さの尺度不変性と結果式の尺度変化を区別します。
+<!-- solution-end -->
+
+<a id="ex-diog4-c01"></a>
+
+### DIOG4-C01
+
+- Level: C
+
+$\alpha$ を次数 $n\ge2$ の代数的数、$F$ をその原始整数係数の最小多項式、$b$ を正整数、$a$ を整数とします。$G=bT-a$ を用いて
+
+$$
+|\alpha-a/b|\ge
+\frac{1}{2^{n-1}b^nM(F)\max(1,|a/b|)^{n-1}}
+$$
+
+を示してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+$F$ は $\mathbb Q$ 上既約で次数2以上なので有理根を持たず、$G$ と共通根を持ちません。$F=A\prod_i(T-\alpha_i)$、$\alpha_1=\alpha$ とします。[根の積公式](#thm-diog4-resultant-product) と整数性により
+
+$$
+1\le|\operatorname{Res}(F,G)|
+=|A|b^n|\alpha-a/b|\prod_{i=2}^n|\alpha_i-a/b|.
+$$
+
+$B=\max(1,|a/b|)$ とすれば各 $i\ge2$ について $|\alpha_i-a/b|\le2B\max(1,|\alpha_i|)$ です。従って残りの積は
+
+$$
+(2B)^{n-1}\prod_{i=2}^n\max(1,|\alpha_i|)
+\le(2B)^{n-1}M(F)/|A|.
+$$
+
+これを代入すると $1\le b^n|\alpha-a/b|(2B)^{n-1}M(F)$。正の因子で割れば結論を得ます。[最小多項式の高さ公式](../DIOG3/index.md#thm-diog3-minimal-height) により $M(F)=H(\alpha)^n$ とも書けます。分母の $n$ 乗は結果式が全共役での値の積だから現れます。
+<!-- solution-end -->
+
+次講では因子と有理関数を用いた局所Weil関数へ進みます。
