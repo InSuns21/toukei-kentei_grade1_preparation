@@ -126,7 +126,7 @@ $$
 
 ## 4. 面積固定と左右のエンタングルメント
 
-面積固有空間の次元を $d_A\ge1$ とし、原論文の面積固定準備が $N=c_A U$（$U$ はユニタリ、$c_A=e^{-A/(8G_N\hbar)}>0$）を与えるとします。左の基底を $Uu_i$、右を $\overline u_i$ に選べば、成分は $c_A\delta_{ij}$ です。[貼り合わせ内積による積状態展開](#prop-aqg44-gluing-factorization) よりノルム二乗は $d_A|c_A|^2$ なので、規格化状態は
+面積固有空間の次元を $d_A\ge1$ とし、原論文の面積固定準備が $N=c_A U$（$U$ はユニタリ、$G_N,\hbar>0$、$c_A=e^{-A/(8G_N\hbar)}>0$）を与えるとします。左の基底を $Uu_i$、右を $\overline u_i$ に選べば、成分は $c_A\delta_{ij}$ です。[貼り合わせ内積による積状態展開](#prop-aqg44-gluing-factorization) よりノルム二乗は $d_A|c_A|^2$ なので、規格化状態は
 
 $$
 |\Psi_A\rangle=\frac{1}{\sqrt{d_A}}\sum_{i=1}^{d_A}
@@ -174,7 +174,7 @@ $$
 
 $c_\perp$ はモードの規格化から決まる定数です。ここで積分は零近傍で有限、無限遠で指数減衰するので絶対収束します。積分の値を確認します。
 
-実変数 $z$ に対する関数 $F(z)=1/(4\cosh^2(z/2))$ の Fourier 変換は $\widehat F(\nu)=\pi\nu/\sinh(\pi\nu)$（符号は $e^{i\nu z}$ の規約）です。例えば複素平面で $e^{i\nu z}F(z)$ を高さ $2\pi i$ の長方形で積分すると、上辺は下辺の逆向きで倍率 $e^{-2\pi\nu}$ です。左右の辺は $|\operatorname{Re}z|\to\infty$ で指数減衰します。内部の唯一の極 $z=i\pi$ では $F(z)=-1/(z-i\pi)^2+O(1)$ なので留数は $-i\nu e^{-\pi\nu}$。留数定理により $(1-e^{-2\pi\nu})\widehat F(\nu)=2\pi\nu e^{-\pi\nu}$ となります（$\nu=0$ は連続極限、負の値は偶性）。関数と変換が共に可積分なので Fourier 反転が使え、偶性から
+実変数 $z$ に対する関数 $F(z)=1/(4\cosh^2(z/2))$ の Fourier 変換は $\widehat F(\nu)=\pi\nu/\sinh(\pi\nu)$（[FOU3のFourier変換](../../../解析系/FOU/FOU3/index.md#def-fou3-fourier-transform) は負の符号の規約ですが、$F$ が偶関数なので正の符号でも値は同じです）です。例えば複素平面で $e^{i\nu z}F(z)$ を高さ $2\pi i$ の長方形で積分すると、上辺は下辺の逆向きで倍率 $e^{-2\pi\nu}$ です。左右の辺は $|\operatorname{Re}z|\to\infty$ で指数減衰します。内部の唯一の極 $z=i\pi$ では $F(z)=-1/(z-i\pi)^2+O(1)$ なので留数は $-i\nu e^{-\pi\nu}$。[留数定理](../../../解析系/CA/CA4/index.md#thm-ca4-residue) により $(1-e^{-2\pi\nu})\widehat F(\nu)=2\pi\nu e^{-\pi\nu}$ となります（$\nu=0$ は連続極限、負の値は偶性）。関数と変換が共に可積分なので [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) が使え、偶性から
 
 $$
 \int_0^\infty\frac{\nu\cos(\nu z)}{\sinh(\pi\nu)}d\nu
@@ -185,7 +185,7 @@ $z=\log(u_L/u_R)$ では $4\cosh^2(z/2)=(u_L+u_R)^2/(u_Lu_R)$ です。従って
 
 ## 6. せん断と面積揺らぎ
 
-[AQG10の膨張とせん断](../AQG10/index.md) で扱った真空・アフィン媒介・回転零の Raychaudhuri 方程式は $d\theta/du=-\theta^2/2-\sigma_{AB}\sigma^{AB}$ です。背景の膨張とせん断が零で、一次の膨張も零とします。面積要素 $dA$ は $d(dA)/du=\theta dA$ を満たすので、二次の面積の二階微分は $-\int dA_0\,\sigma^{(1)}_{AB}\sigma_{(1)}^{AB}$ です。実際二階微分は $(d\theta/du+\theta^2)dA$ であり、$\theta^2$ は四次以上です。
+[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) の真空・アフィン媒介・回転零の場合は $d\theta/du=-\theta^2/2-\sigma_{AB}\sigma^{AB}$ です。背景の膨張とせん断が零で、一次の膨張も零とします。面積要素 $dA$ は $d(dA)/du=\theta dA$ を満たすので、二次の面積の二階微分は $-\int dA_0\,\sigma^{(1)}_{AB}\sigma_{(1)}^{AB}$ です。実際二階微分は $(d\theta/du+\theta^2)dA$ であり、$\theta^2$ は四次以上です。
 
 正規化した一つのテンソル調和モード $Y_{AB}$（$\int Y_{AB}Y^{AB}dA_0=1$）に対し $\sigma^{(1)}_{AB}=X(u)Y_{AB}$ と書けば、その二階微分は $-X(u)^2$ となります。量子化後、原論文は自由落下真空に関する正規順序を使います。零平均の Gaussian 状態で Wick の組合せを数えると、二乗演算子の連結相関は
 
