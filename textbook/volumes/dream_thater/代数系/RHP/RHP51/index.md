@@ -154,7 +154,9 @@ $$
 
 を得ます。原典の条件 (i)–(vi) には、$J_{\mathcal S_1}R_{\mathcal S_1}\subseteq\mathfrak p$、genericity、所定の補助素点における局所条件、残余表現のprimitive・Schur条件、円分拡大後の条件、$\ell>3$ と $\ell\nmid n$ が含まれます。ここで $n$ は表現の階数です。補助素点 $v$ の剰余体の位数を $q_v$ とします。補助素点の条件には、$\ell^N$ が $q_v-1$ をちょうど割る場合の $\ell^N>n$ も含まれます。
 
-例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。比較報告には局所体の拡大次数が階数3では4より大きく、階数4では7より大きいという条件も記載されています。原典の正確な定義と全仮定をさらに照合する必要があります。
+例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。比較報告には局所体の拡大次数が階数3では4より大きく、階数4では7より大きいという条件も記載されています。[原典のDefinition 3.7とTheorem 4.1](https://doi.org/10.1112/S0010437X20007484) では、各 $\ell$ 上の素点で指標が相異なるだけでなく、ある一つの慣性群の元で指標値が乗法的に独立であることを要求します。さらに商環が整域で、その分数体上の表現が絶対既約であることも必要です。
+
+例えばある位数無限の指標 $\alpha$ から作った $\alpha,\alpha^2,\alpha^3$ は相異なりますが、任意の元 $s$ で $\alpha^2(s)=\alpha(s)^2$ です。従って一つの元での乗法的独立性を満たしません。単なる指標の相異性では不十分です。
 
 [AdriazolaのPCVB-V15/D-11比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)によれば、原版の P1core は通常性・極性を課した行列式変形環（ordinary polarized determinant ring）$B$ のイデアル $J$ と指定の点 $f$ を扱います。
 
@@ -201,15 +203,19 @@ $(5)$ は商が $\mathbb F_5$ なので素イデアルです。$p$ 以下の素�
 
 ## 5. Selmer群と相互法則
 
-同じ[比較報告の PCVB-V4/D-12](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)は、Kato の [p-adic Hodge theory and values of zeta functions of modular forms](https://www.numdam.org/item/AST_2004__295__117_0/), Astérisque 295 (2004), Thm 14.2(1), pp.234–235 を候補に挙げます。本講では当該ページの原典本文を直接取得できていないため、以下は比較報告の記述からの条件付き検算です。
+同じ[比較報告の PCVB-V4/D-12](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)は、Kato の [p-adic Hodge theory and values of zeta functions of modular forms](https://www.numdam.org/item/AST_2004__295__117_0/), Astérisque 295 (2004), Thm 14.2(1), pp.234–235 を候補に挙げます。[原典の第14.1–14.2節（印刷頁234–235）](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=119) で局所条件と定理の仮定・結論を確認します。
 
-報告による仮定には、重さ $k$ の正規化newform、有限Abel拡大、係数体の有限素点でのGalois安定格子と所定の局所条件が含まれます。整数 $r$ の範囲条件は
+原典の仮定には、重さ $k\ge2$ の正規化newform、有限Abel拡大 $K/\mathbb Q$、係数体の有限素点 $\lambda$ でのGalois安定格子が含まれます。整数 $r$ の範囲条件は
 
 $$
 1\le r\le k-1,\qquad 2r\ne k.
 $$
 
-比較報告が述べる結論は、その格子 $T$ と捻った表現空間 $V$ について、離散係数 $V/T$ のSelmer群が有限であることです。Selmer群はここでは大域コホモロジー類のうち指定した各局所条件を満たす類の群を指します。
+結論は、その格子 $T$ と捻った表現空間 $V$ について、離散係数 $V/T$ のSelmer群が有限であることです。ほとんどすべての有限素点 $\lambda$ では零になります。非中心捻りを扱う(1)にはL値非消滅や通常性の仮定はありません。偶数重さの中心捻りを扱う(2)とは区別します。
+
+Selmer群はここでは大域コホモロジー類のうち指定した各局所条件を満たす類の群を指します。係数体を $\mathbb Q_\ell$ 上の有限拡大とし、$\lambda$ は $\ell$ 上にあるとします。局所条件は有理係数で先に課します。$\ell$ 以外の有限素点では不分岐拡大への制限の核、$\ell$ 上では結晶周期環 $B_{\rm cris}$ を係数に加える写像の核です。無限素点の有理一次コホモロジーは零です。
+
+離散係数の条件は、これらの有理局所条件を $V\to V/T$ で写した像です。離散係数で独立に不分岐条件を課すことと同一とは限りません。
 
 $k=2e+1,r=e,e\ge1$ を代入すると
 
@@ -274,7 +280,7 @@ $$
 
 [community版 REFERENCES](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/REFERENCES.md)の別集計は225件（88件は直接位置確認、7件は位置なし、31件は二次文献で位置確認、99件は著作のみ特定）で、119ファイルは対象外です。旧Sernau版の228件とも別の集計です。引用箇所の特定は、適用の全条件の証明とは異なります。
 
-優先的に閉じるべき原典は P1core の環比較、Kato の係数・局所条件、ユニタリ群の定数項公式 PCVB-V13/Fth-2、Taylor–Wiles–Kisin PCVB-D-9、Harris–Taylor GC-1.9、Row0b GC-1.0 です。[Liu v2](https://arxiv.org/abs/2611.38136v2)と[Rubinsteinの解説資料](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)は別の自然言語化の経路として次講で比較します。
+優先的に閉じるべき適用責務は P1core の環比較、Kato の係数・局所条件の一致、ユニタリ群の定数項公式 PCVB-V13/Fth-2、Taylor–Wiles–Kisin PCVB-D-9、Harris–Taylor GC-1.9、Row0b GC-1.0 です。[Liu v2](https://arxiv.org/abs/2611.38136v2)と[Rubinsteinの解説資料](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)は別の自然言語化の経路として次講で比較します。
 
 ## 9. 演習
 
@@ -361,7 +367,7 @@ $x>1$ なので $\log x>0$、従って $24\log x>16\log x$ となり、予算を
 ある論証で Allen–Newton–Thorne Thm 4.1 の適用を検討します。階数4、$\ell=5$ とし、質量8、形式次数3の積を次元の評価に利用するとします。質量の測度だけ2倍になり、変形環間の素イデアルの持ち上げは未確認です。さらにKatoの重さが $k=5,r=2$ です。どの条件を満たし、何が不足していますか。
 
 <!-- solution-start -->
-整数条件は $5>3$、$5\nmid4$ です。Katoの報告された範囲は $1\le2\le4$ と $4\ne5$ で満たされます。しかし前者には環と素イデアルの比較、genericity等が、後者には係数格子と局所条件の比較が残ります。
+整数条件は $5>3$、$5\nmid4$ です。Katoの原典の範囲は $1\le2\le4$ と $4\ne5$ で満たされます。しかし前者には環と素イデアルの比較、genericity等が、後者には係数格子と局所条件の比較が残ります。
 
 質量だけを2倍すると $16\cdot3=48$ となり、元の積 $8\cdot3=24$ と異なります。同じ測度へそろえれば形式次数も $3/2$ に変わり、$16\cdot3/2=24$ です。したがって測度の整合を示すことと、二つの原典の適用を示すことが別々に必要です。成立した整数条件から全経路の成立を結論することはできません。
 <!-- solution-end -->
