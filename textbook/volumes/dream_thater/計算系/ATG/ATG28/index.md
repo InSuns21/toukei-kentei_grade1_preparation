@@ -25,26 +25,26 @@ $$
 >
 > $J\to\infty$、非空の共有ラベル積 $X$ の地点集合 $S$ と価格 $w=\mathcal P(X)$ に対し
 
-$
+$$
 1\le\Delta(S)\le3,\qquad \log D_X\le\mathrm{poly}
-$
+$$
 
 > とする。$P$ は超多項式的に増大し、
 
-$
+$$
 \log P\le\mathrm{poly},\quad
 1/\mathrm{poly}\le g=o(1),\quad q=\lfloor P^{1/10}\rfloor
-$
+$$
 
 > とする。数体 $K$ の次数 $r$ と判別式、サイズ上限は
 
-$
+$$
 \log r,\ \log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly},
-$
+$$
 
-$
+$$
 P\le H\le2^{\mathrm{poly}}
-$
+$$
 
 > を満たすとする。次の全てを満たす $K$ 係数テンソル $T$（$X$ と同形状、係数列の共同サイズは $H$ 以下）の列は存在しない。
 >
@@ -56,13 +56,13 @@ $
 >
 > また (ii) を次に置き換えても同じ排除が成立する。$P\le H_0\le H$ を満たす $H_0$ と、上界 $w+1$ の多項式証明書を持つ同形状の整数テンソル $Y$ があり、
 
-$
+$$
 Y\equiv X\pmod{2^q},\qquad \|Y\|_F\le 2^{H_0},
-$
+$$
 
-$
+$$
 \|\iota(T)-Y\|_F\le2^{-H_0/g^4}
-$
+$$
 
 > とする。
 >
@@ -86,17 +86,17 @@ $n$ 個のテンソル積に対する Frobenius ノルムは各ノルムの積�
 >
 > [Archimedes移送](#thm-atg28-transfer) の条件 (i) と (ii)（またはその合同版）を仮定する。直接近似の場合は $Y=X$、$U=T^{\otimes t}$ とし、合同版の場合は
 >
-$
+$$
 U=\sum_{j=0}^{k}[z^j](T+z(Y-T))^{\otimes t}
-$
+$$
 >
 > とする。ここで $[z^j]$ は $z^j$ の係数を表す。すると固定 $B$ に対して $U$ は $K$ 係数で、
 
-$
+$$
 \|\iota(U)-Y^{\otimes t}\|_F=J^{-\omega(1)},
 \qquad
 \|\sigma(U)\|_F\le2^{2tH}\quad(\forall\sigma)
-$
+$$
 
 > が成立し、共同サイズの有限素点項は高々 $tH$ である（十分大きい $J$）。
 <!-- formal-statement-end -->
@@ -143,9 +143,9 @@ $g\to0$、$H_0\ge P$ なのでこれも $J^{-\omega(1)}$ です。
 >
 > [Archimedes移送](#thm-atg28-transfer) の条件 (i)–(iii)（(ii) は合同版でもよい）と [特別な素点での冪の補正](#lem-atg28-truncation) の $U,k$ を用いる。選択素点上の各埋め込み $\sigma$ で、符号付き積の和 $Z_\sigma$ が存在して
 >
-$
+$$
 \|\sigma(U)-Z_\sigma\|_F\le2^{3tH-g^2tQ}
-$
+$$
 >
 > を満たす。各積の $t$ 因子の証明書上界の和は $t(w-g/2)$ 以下であり、積の数は高々 $2^{2k}(\sum_{j=0}^k\binom tj)^2$、その対数は $O(tg^2\log(1/g))=o(tg)$ である。
 <!-- formal-statement-end -->

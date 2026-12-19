@@ -39,10 +39,10 @@ $$
 >
 > 複素テンソル $V$ の上界 $u$ の多項式証明書とは、同形状の整数係数多項式テンソル $\Phi$ と複素パラメータ列 $z$ の組で、
 
-$
+$$
 V=\Phi(z),\qquad
 \mathcal P(\Phi(z'))\le u\quad(\forall z')
-$
+$$
 
 > を満たすものをいう。ここで $z'$ は任意の複素代入である。
 >
@@ -50,6 +50,8 @@ $
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg27-certificate -->
+**定義の確認**：
+
 二地点を距離1に置き、行列
 
 $$
@@ -107,22 +109,22 @@ $g$ は $1/\mathrm{poly}\le g=o(1)$ を満たす正数とします。$q=\lfloor 
 >
 > 非空の共有ラベル積 $X$、その地点集合 $S$、価格 $w=\mathcal P(X)$ について
 
-$
+$$
 1\le\Delta(S)\le3,\qquad \log D_X\le\mathrm{poly}
-$
+$$
 
 > とする。$J\to\infty$ で $P$ は超多項式的に増大し、
 
-$
+$$
 \log P\le\mathrm{poly},\qquad
 1/\mathrm{poly}\le g=o(1)
-$
+$$
 
 > とする。固定正整数 $B$ に対し
 
-$
+$$
 q=\lfloor P^{1/10}\rfloor,\qquad t=\lceil J^B\rceil
-$
+$$
 
 > とする。全ての固定 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
 >
@@ -130,17 +132,17 @@ $
 >
 > $m\ge1$ として
 
-$
+$$
 Z=\sum_{j=1}^m c_j\bigotimes_{i=1}^t V_{ji},
 \qquad
 \log m\le tg/100+\mathrm{poly}+O(\log t)
-$
+$$
 
 > とする。各 $V_{ji}$ は $X$ と同形状で上界 $u_{ji}$ の多項式証明書を持ち、各 $j$ で
 
-$
+$$
 \sum_i u_{ji}\le t(w-g/2)
-$
+$$
 
 > とする。
 >
@@ -235,14 +237,16 @@ $$
 >
 > 数体 $K$ の有限非空係数列 $A=(a_i)$ に対し $h_v(A)=\log\max(1,\max_i|a_i|_v)$ とし、
 >
-$
+$$
 \operatorname{size}(A)=\max_{v\mid\infty}h_v(A)+\sum_{v\nmid\infty}d_v h_v(A)
-$
+$$
 >
 > とする。共同分母イデアルは $\mathfrak a(A)=\{x\in\mathcal O_K:x a_i\in\mathcal O_K\ \text{for all }i\}$ とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg27-joint-size -->
+**定義の確認**：
+
 $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下です。2進絶対値の最大は4、3進絶対値の最大は3、他は高々1。重みはいずれも1なのでサイズは $2+\log3=\log12$。$x$ が整数のとき $4\mid x$ かつ $6\mid x$ が整性の必要十分条件で、共同分母イデアルは $12\mathbb Z$ です。分母4と6を掛けて24と数える必要はありません。
 <!-- definition-example-end -->
 
@@ -256,9 +260,9 @@ $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下で�
 
 ここで全階数格子 $L\subset\mathbb R^r$ に対し、[双対格子](../../QMC/QMC3/index.md#def-qmc3-dual-lattice) の内積が整数になるという条件を一般の格子に適用します。
 
-$
+$$
 L^*=\{y:\langle y,x\rangle\in\mathbb Z\ (\forall x\in L)\}.
-$
+$$
 
 実際、QMC3 の格子 $L=\mathbb Z^s+\mathbb Z\,\boldsymbol z/N$ なら、標準基底との内積が整数なので $y\in\mathbb Z^s$、$\boldsymbol z/N$ との内積が整数なので $y\cdot\boldsymbol z\equiv0\pmod N$ となり、同講の定義に戻ります。$\lambda_1(L^*)$ は最短非零ベクトルの長さ、$\mu(L)=\sup_{z\in\mathbb R^r}\inf_{x\in L}\|z-x\|_2$ は被覆半径です。例えば $L=a\mathbb Z$（$a>0$）なら $L^*=a^{-1}\mathbb Z$、$\lambda_1(L^*)=1/a$、$\mu(L)=a/2$ です。
 
@@ -269,9 +273,9 @@ $
 >
 > 全階数のEuclid格子 $L\subset\mathbb R^r$ に対して
 
-$
+$$
 \mu(L)\lambda_1(L^*)\le r/2.
-$
+$$
 <!-- formal-statement-end -->
 
 この外部定理は W. Banaszczyk, *New bounds in some transference theorems in the geometry of numbers*, Math. Ann. 296 (1993), 625–635, (2.2) から引用します。定理自体の証明は幾何学的数論の独立した主題なので本講では扱わず、以下で適用条件と計算を示します。上の一次元格子では積が $1/2=r/2$ となります。
@@ -283,9 +287,9 @@ $
 >
 > 数体 $K$ の各素点 $v$ に半径 $2^{R_v}$ の閉球を一つずつ指定する。有限素点の半径は値群に属し、ほとんど全ての有限素点で球は $\mathcal O_{K_v}$ とする。$\mathrm{disc}(K)$ を数体の判別式とし、
 >
-$
+$$
 \sum_v d_vR_v\ge\log(r|\mathrm{disc}(K)|^{1/r})
-$
+$$
 >
 > ならば全ての球に同時に属する $x\in K$ が存在する。
 <!-- formal-statement-end -->
