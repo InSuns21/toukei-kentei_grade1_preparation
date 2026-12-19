@@ -2,7 +2,7 @@ id: SURG9
 title: "群環上のL群・単連結L群の主張と具体例"
 volume: foundations
 status: supplementary
-prerequisites: [SURG8]
+prerequisites: [SURG8, CBO9]
 official_scope: []
 learning_objectives:
   - 群環と反転による交叉情報の保持を説明できる
@@ -10,7 +10,7 @@ learning_objectives:
   - 安定同値と直交和による偶数次元L群を説明できる
   - 単連結L群の周期表と符号数・Arfを使って具体的に計算できる
 definitions:
-  - { id: SURG9-DEF-01, name: 群環と反転 }
+  - { id: SURG9-DEF-01, name: 群環の反転 }
   - { id: SURG9-DEF-02, name: ラグランジュ部分群 }
   - { id: SURG9-DEF-03, name: 偶数次元の二次L群 }
 theorems:

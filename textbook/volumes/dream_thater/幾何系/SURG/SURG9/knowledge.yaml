@@ -1,14 +1,14 @@
 chapter: SURG9
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG8]
+prerequisites: [SURG8, CBO9]
 forward_references: []
 concepts:
   - id: surg.group-ring-involution
-    name: 群環と反転
+    name: 群環の反転
     kind: definition
     introduction: formal
-    requires: []
+    requires: [cbo.integral-group-ring]
   - id: surg.quadratic-lagrangian
     name: ラグランジュ部分群
     kind: definition
