@@ -58,7 +58,13 @@ $$
 
 ## 2. 定義体を拡大すると何が変わるか
 
-$E/F$ を有限拡大とし、$u$ を $v$ の上の素点とします。相対分岐指数 $e(u/v)$ は $F$ の一様化元を $E$ の規格化付値で測った値です。相対剰余次数 $f(u/v)$ は剰余体の拡大次数です。[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) により $\sum_{u\mid v} e(u/v)f(u/v)=[E:F]$ です。
+$E/F$ を有限拡大とし、$u$ を $v$ の上の素点とします。相対分岐指数 $e(u/v)$ は $F$ の一様化元を $E$ の規格化付値で測った値です。相対剰余次数 $f(u/v)$ は剰余体の拡大次数です。ここで有理素数 $p$ に対する分岐指数を $e_u,e_v$、剰余次数を $f_u,f_v$ とします。$F$ の一様化元の付値が $e(u/v)$ 倍になるので $e_u=e(u/v)e_v$ です。剰余体の次数の塔の公式により $f_u=f(u/v)f_v$ です。よって局所次数は $n_u=e_u f_u=e(u/v)f(u/v)n_v$ です。[数体拡大における局所重みの保存](../DIOG1/index.md#thm-diog1-weight-refinement) の $\sum_{u\mid v}n_u=[E:F]n_v$ に代入し、正の $n_v$ で割ると、相対次数の公式
+
+$$
+\sum_{u\mid v}e(u/v)f(u/v)=[E:F]
+$$
+
+を得ます。
 
 <a id="thm-diog18-extension"></a>
 
@@ -86,7 +92,7 @@ $$
 \sum_{u\mid v} f(u/v).
 $$
 
-$e(u/v)\ge1$ と [分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) から
+$e(u/v)\ge1$ と 先ほど導いた相対次数の公式から
 
 $$
 \sum_{u\mid v}f(u/v)\le[E:F].
@@ -111,7 +117,7 @@ $$
 
 相対局所拡大でも整数環 $B$ は $A$ 上有限自由です。理由は、整な原始元 $\eta$ を選んだ冪基底の $A$ 線形包 $A[\eta]$ とその跡双対の間に $B$ が挟まれるからです。実際、整元の積の跡は整であり、跡行列は標数0の分離拡大なので非退化です。冪基底の跡双対は逆行列で表される有限自由加群です。$A$ は離散付値環なのでその部分加群は有限自由で、冪基底を含むため階数は $[F_v:K_q]$ です。これは [局所体の整数環が有限自由になる証明](../../ANF/ANF11/index.md#thm-anf11-local-dvr) と同じ構成を相対拡大に適用したものです。
 
-$B^\vee$ は非退化な跡形式の双対格子なので非零分数イデアルです。実際、$B$ の $A$ 基底で跡行列を取ればその逆行列で双対格子を記述できます。$B$ の元同士の積は整で、跡も $A$ に入るので $B\subseteq B^\vee$。従って逆イデアル $\mathfrak D_{v/q}$ は整イデアルであり、$B$ は離散付値環なので $\mathfrak D_{v/q}=\mathfrak m_v^{d_v}$ と書けます。$d_v\ge0$ を異なる指数とします。
+$B^\vee$ は非退化な跡形式に関する双対加群であり、$B$ を掛けても閉じています。実際、$x\in B^\vee,b,b'\in B$ なら $\operatorname{Tr}(xb b')\in A$ です。有限生成で分母を払えるので、非零分数イデアルです。実際、$B$ の $A$ 基底で跡行列を取ればその逆行列で跡に関する双対加群を記述できます。$B$ の元同士の積は整で、跡も $A$ に入るので $B\subseteq B^\vee$。従って逆イデアル $\mathfrak D_{v/q}$ は整イデアルであり、$B$ は離散付値環なので $\mathfrak D_{v/q}=\mathfrak m_v^{d_v}$ と書けます。$d_v\ge0$ を異なる指数とします。
 
 ここで完備化による積への分解を確認します。$\mathfrak p_q$ の $\mathcal O_F$ での素イデアル分解を $\prod_{v\mid q}\mathfrak p_v^{e(v/q)}$ とします（[素イデアル分解](../../ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization)）。各冪を取ると異なる素イデアルの冪は互いに素なので、中国剰余定理により
 
@@ -146,6 +152,16 @@ $$
 
 > とする。単位イデアルのノルムは1とする。また絶対根判別式を $\operatorname{rd}(F)=|\Delta_F|^{1/[F:\mathbb Q]}$ とする。
 <!-- formal-statement-end -->
+
+定義中の二つの $d_K(F)$ の式が一致する理由は、[素イデアル冪のノルム](../../ANF/ANF4/index.md#lem-anf4-prime-power-norm) と中国剰余定理によって
+
+$$
+|\mathcal O_K/\mathfrak d_{F/K}|
+=\prod_q|\kappa_q|^{\sum_{v\mid q} f(v/q)d_v}
+=\prod_v|\kappa_v|^{d_v}
+$$
+
+となるからです。
 
 <!-- definition-example-start: def-diog18-relative-different -->
 **定義の確認**：$F=\mathbb Q(\sqrt5)$、$K=\mathbb Q$ とします。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) から $\theta=(1+\sqrt5)/2$ の冪基底が整数基底です。最小多項式は $T^2-T-1$、微分は $2T-1$ なので $\theta$ で $\sqrt5$。各完備化で [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を適用します。5以外では $\sqrt5$ は単元、5では一つの分岐素点で付値1、剰余体は $\mathbb F_5$。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。整数基底の跡行列は $\operatorname{Tr}(1)=2,\operatorname{Tr}(\theta)=1,\operatorname{Tr}(\theta^2)=3$ より行列式 $6-1=5$。根判別式は $\sqrt5$ です。
@@ -193,7 +209,7 @@ $$
 =\delta_{ik}\delta_{jl}.
 $$
 
-従って双対格子は $b_k^*c_l^*$ の $A$ 線形包です。一方 $C^\vee_{L/M}$ は $c_l^*$ の $B$ 線形包、$B^\vee_{M/H}$ は $b_k^*$ の $A$ 線形包です。$B B^\vee_{M/H}=B^\vee_{M/H}$ より
+従って跡に関する双対加群は $b_k^*c_l^*$ の $A$ 線形包です。一方 $C^\vee_{L/M}$ は $c_l^*$ の $B$ 線形包、$B^\vee_{M/H}$ は $b_k^*$ の $A$ 線形包です。$B B^\vee_{M/H}=B^\vee_{M/H}$ より
 
 $$
 C^\vee_{L/H}=B^\vee_{M/H} C^\vee_{L/M}.
@@ -205,7 +221,7 @@ $$
 d_{v/\mathbb Q_p}=d_{v/q}+e(v/q)d_{q/\mathbb Q_p}.
 $$
 
-次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。$p$ 進整数環上で双対格子の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。理由は、離散付値環上で付値最小の非零成分を左上に移すと、それは全成分を割るので行・列の加減で同じ行と列の残りを零にできるからです。残った小行列にも繰り返せば対角化でき、単元倍で対角成分を $p^{a_i}$ にできます。基本変形は格子指数を変えず、各一次元の商は $p^{-a_i}\mathbb Z_p/\mathbb Z_p$ で濃度 $p^{a_i}$ です。行列式の付値は $\sum_i a_i$ なので主張の指数になります。完備化による素点分解 $\mathcal O_F\otimes\mathbb Z_p=\prod_{v\mid p}\mathcal O_{F_v}$ で、跡は各成分の跡の和です。従って双対格子の商は各 $\mathfrak m_v^{-d_{v/\mathbb Q_p}}/\mathcal O_{F_v}$ の直積になります。各段階商の元数は $|\kappa_v|$ なので
+次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。$p$ 進整数環上で跡に関する双対加群の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。理由は、離散付値環上で付値最小の非零成分を左上に移すと、それは全成分を割るので行・列の加減で同じ行と列の残りを零にできるからです。残った小行列にも繰り返せば対角化でき、単元倍で対角成分を $p^{a_i}$ にできます。基本変形は格子指数を変えず、各一次元の商は $p^{-a_i}\mathbb Z_p/\mathbb Z_p$ で濃度 $p^{a_i}$ です。行列式の付値は $\sum_i a_i$ なので主張の指数になります。完備化による素点分解 $\mathcal O_F\otimes\mathbb Z_p=\prod_{v\mid p}\mathcal O_{F_v}$ で、跡は各成分の跡の和です。従って跡に関する双対加群の商は各 $\mathfrak m_v^{-d_{v/\mathbb Q_p}}/\mathcal O_{F_v}$ の直積になります。各段階商の元数は $|\kappa_v|$ なので
 
 $$
 \operatorname{ord}_p(\Delta_F)=\sum_{v\mid p} f(v/p)d_{v/\mathbb Q_p}.
@@ -220,14 +236,16 @@ $$
 \sum_{v\mid q}e(v/q)f(v/q).
 $$
 
-[分岐指数・剰余次数の次数公式](../../ANF/ANF4/index.md#thm-anf4-fundamental-identity) で内側の和は $[F:K]$ です。$K$ にも絶対判別式の式を適用して、第二項は $[F:K]\log_2|\Delta_K|$ になります。全体を $[F:\mathbb Q]$ で割れば定理が得られます。
+第2節で [数体拡大における局所重みの保存](../DIOG1/index.md#thm-diog1-weight-refinement) から導いた相対次数の公式を $F/K$ に適用すると、内側の和は $[F:K]$ です。$K$ にも絶対判別式の式を適用して、第二項は $[F:K]\log_2|\Delta_K|$ になります。全体を $[F:\mathbb Q]$ で割れば定理が得られます。
 <!-- proof-end -->
 
-例えば $F=\mathbb Q(\sqrt2)$ の整数基底 $(1,\sqrt2)$ では跡行列の対角が2,4なので $\Delta_F=8$。2の上の素点で異なるは $(2\sqrt2)$、付値は $2+1=3$。従って $d_{\mathbb Q}(F)=3/2$ です。切断計数での重みの減少 $1-1/2$ と、異なるの寄与 $3/2$ は別の量です。分岐指数が同じでも剰余標数によって異なる指数が違うことは [単項生成の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) から確認できます。
+例えば $F=\mathbb Q(\sqrt2)$ の整数基底 $(1,\sqrt2)$ では跡行列の対角が2,4なので $\Delta_F=8$。2の上の素点で異なるは $(2\sqrt2)$、付値は $2+1=3$。従って $d_{\mathbb Q}(F)=3/2$ です。切断計数での重みの減少 $1-1/2$ と、異なるの寄与 $3/2$ は別の量です。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) では、最小多項式の導関数に現れる係数の付値も寄与します。このため分岐指数だけでは異なる指数は決まりません。
 
 次講では曲線の標準因子と対数標準因子を計算し、これらの算術量と比較する幾何学的な高さを準備します。
 
 ## 演習
+
+指定がない場合、射影点の計算は基礎体・定義体を有理数体、ノルムを全単項式生成系によるものとします。有限素点の寄与を問う問題では、その素点は許された集合の外にあるとします。
 
 <a id="ex-diog18-a01"></a>
 

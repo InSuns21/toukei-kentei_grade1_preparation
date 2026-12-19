@@ -18,7 +18,7 @@ concepts:
     name: "切断計数の定義体依存性"
     kind: theorem
     introduction: formal
-    requires: [diophantine-geometry.truncated-counting, number-theory.local-ramification-index-residue-degree]
+    requires: [diophantine-geometry.truncated-counting, number-theory.local-ramification-index-residue-degree, diophantine-geometry.weight-refinement]
   - id: diophantine-geometry.relative-different
     name: "相対異なると正規化判別式"
     kind: definition
