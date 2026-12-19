@@ -1360,3 +1360,56 @@ F=wGen · (gal(s)(a)/a) · h^m
 [SymEx.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/SymEx.lean)、[SymExOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/SymExOf.lean)：各 n に m=ℓ^n の section t_n を選び、各許容 M について pSymb の w_nM を選ぶ。pCoc、pRed、pLev、pDist、pIsog、pTop はその選択に対して適用する。n+1 の係数還元は ℓ·ℓ^n、下層の Lv 条件は整除と互いに素の条件から従う。法則ごとに別の w を選ぶわけではない。第20・21回と合わせ、この内部構成の各比較インターフェースを再計算した。
 
 **判定。** Symbol の構成と比較の内部接続を進めた。なお Recip の関数体側供給、TopEta/TopW の存在、SumB/SumMv の全内部計算、非分岐 Kummer 類、局所体・関数体定理と原典照合は残責務。Euler 因子への最終接続と Pin7 は未完であり、Kato 経路全体を閉じたとはしない。PLAN のみ更新、講義・manifest・規約は不変。同一担当者による再計算と別観点照合。
+
+### 横断監査第23回（2026-12-19）：symbol の有限和から tame Hecke Euler 因子への接続
+
+第16回で確定した三項の係数を、固定版40e56babの有限行・点の和・Hecke 比較の側から再構成する。局所特殊化後の Euler 因子そのものは区別して残す。
+
+#### 1. symbol point の有限和と移動の積
+
+[PtOfDif.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/PtOfDif.lean)、[KumCongr.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SymmetricPowerSymbols/KumCongr.lean)。空でない有限集合 A,B と単元 u_i,v_j の各対の点 P_ij を取る。i₀∈A,j₀∈B を固定して α_i=P_i,j₀.a, β_j=P_i₀,j.b と選べば、全 i,j について α_i^m=u_i, β_j^m=v_j。A_i(h)=ka(α_i,h), B_j(h)=ka(β_j,h)、r_ij=lg(P_ij.a,α_i), t_ij=lg(P_ij.b,β_j) と置く。η'_ij=η_ij+A_i t_ij−r_ij B_j とすれば dif(P_ij,(α_i,β_j,η'_ij))=0。根比の補正は加法指標だから余境界は変えず、有限集合による局所定数性と慣性消滅も保つ。ここで全 i,j で同じ根を初めから選んだと仮定しない。
+
+P_sum=(∏_i α_i,∏_j β_j,Σ_iΣ_j η'_ij)。根の m 乗は各単元の積、Kummer 指標は根の積から Σ_i A_i と Σ_j B_j。cup product は (Σ_i A_i(g))(Σ_j B_j(h))=Σ_iΣ_j A_i(g)B_j(h) なので余境界式は各対の式の和。局所定数性を決める集合は有限和のため有限個の和集合でよく、慣性でも和は零。これが SumB の構成である。
+
+SumMv では移動先の添字から元の添字への全単射 e,e' と一つの共通 lift σ を取る。各対で当初選んだ lift は異なっても MvEx の lift 独立性と dif=0 の根調整により同じ σ に換えられる。各移動 witness θ_ij を掛けて Θ=∏_i∏_j θ_ij とすれば Θ^m=∏_i∏_j f_ij。移動先の根比の指数は各 i または j の指数の和、η の差は χ²Σ_iΣ_j η'_ij(σ⁻¹hσ)−Σ_iΣ_j η''_ij(h)。全単射で和を置換し、二つの混合項に積和公式を適用すると dif(P_sum.mv σ χ,Q_sum)(h)=Σ_iΣ_j dif(P'_ij.mv σ χ,Q'_ij)(h)=ka(Θ,h)。従って witness の積が実際に有限和点の移動になる。Σ と ∏ の添字が二重である理由は二つの単元積の cup 積の展開である。
+
+#### 2. tame 行の全 fiber と独立・従属の分解
+
+[ExistsRowsHeckeCompatibleLevelPrimePow.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeckeLevelRows/ExistsRowsHeckeCompatibleLevelPrimePow.lean)：L≥1、M₀=Nℓ^L、p∤ℓN。b=bar(l,L,N,p) は bp≡1 mod M₀。元の整数行 aU,aV に対し xb=rz(M₀,b aU)、yb=rz(M₀,b aV) とすれば p xb=rz(M₀,aU)、p yb=rz(M₀,aV)。差の各成分は (bp−1)a_i の倍数。上層の整数行 aUT,aVT は pb aU+M₀(1,0)、pb aV+M₀(0,1) の形。従って up(p,M₀,xb)+tp(p,M₀,(1,0)) と対応し、分母 pM₀ の有理行の差は整数。下層 Ok は ok_UV、上層 Ok は ok_UVT を供給として用いる。p が単元だから p xb,p yb の Ok から xb,yb も Ok。ℓ≠2 と L≥1 は ok_UV/ok_UVT の仮定であり落とさない。
+
+[ProdPairs.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/ProdPairs.lean)：dn の px の fiber を up(p,M₀,x)+M₀t、t∈F_p² で表す。M₀ t の各成分が0 mod pM₀ なら t=0、逆に dn の核では整数代表が M₀ の倍数だから全射。行対の積 F(t,t') を det≠0 と det=0 に分ける。N≠0 mod p なので一次元部分空間の代表は (0,1) および (1,Nj), j∈F_p で p+1 本。従属かつ (t,t')≠(0,0) なら一方が非零で、その張る直線が一意、同じ直線内の二つの係数も一意。一方 (0,0) は各直線に一度現れるため p+1 回数えられる。全行対の積では一度だけ数える。この差から
+    pushB(a)(x,y) · pushL(a)(x,y)
+      = pushD(a)(px,py) · a(up x,up y)^p
+を得る。点ごとの単元積の厳密等式である。個数の検算は独立対 (p²−1)(p²−p)、従属非零対 (p+1)(p²−1)、零対1、合計 p⁴。p^2 の因子は後の外側 p 倍とこの重複 p から生じる。
+
+#### 3. Xi の tame fiber と直線積
+
+[XiTame.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiTame.lean)：M=NM₀、M'=pM、p∤M。GL₂(Z/M')→GL₂(Z/M) の各 fiber は CRT により GL₂(F_p) と全単射。下左成分が N の倍数の行列 H に対する cD の mod p は diag(N,1) H diag(N,1)⁻¹（上右 N 倍、下左 N⁻¹ 倍）。初期行 t,t' は独立なので、この二行を並べた行列 T は可逆。従って fiber 上で T cD(H) mod p は全 GL₂(F_p) を一度ずつ走る。Cnd は N,ℓ への還元で決まり、det の条件も M への還元で保存。up(z)+tp(t) を cD(H) に右から掛けると、up(z·cD(H mod M)) と tp(t·cD(H mod p)) の和になる。これは整数代表の差に p または M₀ を掛けて pM₀ の倍数にする計算。det⁻¹ および一次形式の整数代表の変更は ℓ^n|M により精度 n で消える。Kummer cls が積を和へ移すので、上層 Xi の fiber 和を下層 Xi(pushB) に置き換えられる。独立行の条件なしにこの全単射は使えない。
+
+[LineCoh.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/LineCoh.lean)：γ_none=I、γ_j=[[0,−1],[1,Nj]] の下行が各直線の代表。D=diag(p,1)、zr_γ(x)=rt(x,γ⁻¹)diag(1,p)。γ の下行を使えば、縦方向 isogeny fiber の行 up(rt(x,γ⁻¹))+tp(0,i) に γ を掛けたものは up(x)+tp(i lin_γ)。従って Eqv と pIsog の比較から各直線の積を slashγ(slashD(w(zr_γ x,zr_γ y))) と補正 a の twisted coboundary で表せる。
+
+Hecke 行列 hP は δ D γ（δ∈SL₂(Z)）と分解される。有限 j では δ=[[0,1],[-1,0]]、hP=[[1,Nj],[0,p]]。none では sgD の成分を a,b,c,d とし N|c、δ=[[a,Nb],[c/N,d]]、det δ=ad−bc=1。adj(hP)=γ⁻¹ diag(1,p) δ⁻¹ なので x adj(hP)=rt(zr_γ(x),δ⁻¹)。δ の等変性によって上の直線積の主項は heF の各因子になる。
+
+補正 A_γ(x,y)=slashγ(a(zr_γ x,zr_γ y)) を全直線で掛ける。γ'γ⁻¹∈Γ₀(p) なら EqvH によって A_γ'≡A_γ。Γ₀(p) の左剰余類は下行の張る直線で分類されるので右作用は代表の置換を誘導する。従って積の補正は Eqv。Galois との交換は各有限レベルに合わせた reciprocity を用い、cyc(p,s) が単元であるため直線の置換を保存し、twisted 冪 χ を全積に分配する。この結果 pushL と heF の Coh は同じ補正の積で与えられる。各 s ごとに補正元を取り直さない。関数体側の reciprocity はなお上流供給。
+
+#### 4. Hecke 項と diamond 項の係数
+
+[XiHecke.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiHecke.lean)：各 h の det=p なので p∤M から H→Hh は GL₂(Z/M) の全単射。D_N=diag(N,1) に対し D_N h=h' D_N なら cD(Hh)=cD(H)h'、h' adj(h')=p I より x cD(Hh)adj(h')=p x cD(H)。det(Hh)=p det(H) なので det(H)⁻¹=p det(Hh)⁻¹。一次形式は (H(hu))₀=((Hh)u)₀、重み w の冪をとっても精度 n の合同を保つ。これが Hecke 和 = p Xi(heF) の外側 p。Cnd の不変性は h₁₀≡0 mod N,ℓ、h₀₀≡1 mod N、h₀₀≠0 mod ℓ を使う。最後の非零は det h=p が mod ℓ で非零であることから従う。slash の移送と Kummer cls の加法性を併用するので、単なる行列の個数計算ではない。
+
+[HeckeMatrixMemGammaZeroInfAndExistsUnitInv.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeckeLevelRows/HeckeMatrixMemGammaZeroInfAndExistsUnitInv.lean)：δ=sgD の a,d は ad≡1 mod N、d≡p mod N。uℓ^L+vN²=1 を用いて ν の整数代表を 1+(a−1)uℓ^L=a+(1−a)vN² と選ぶ。ν≡a mod N²、ν≡1 mod ℓ^L で各素因子と互いに素、従って mod ℓ^L N² の単元。νp≡1 mod N、ν≡1 mod ℓ^n、πν=1（π は mod ℓ^r、L=r+n）。
+
+[XiScal.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiScal.lean) と [KatoNormRelationTamePrime.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationTamePrime.lean) の xi_hecke_third_relation：q は p の単元類、μ=νq。μ≡1 mod N、μ≡p mod ℓ^n。行列を μ 倍すると det が μ² 倍、一次形式の w 乗が μ^w 倍、det⁻¹ が μ⁻² 倍になる。従って sXiScal は μ^w Xi(μx,μy;P)≡μ² Xi(x,y;P(zμ⁻²)) を与える。P(z): πz=t(πq)⁻² とすると P(zμ⁻²) は πz=t。sXiAct は δ の作用を ν 倍の行に移すため、
+    p² Xi(x,y;t) ≡ p^w δ·Xi(px,py;t(πq)⁻²)
+となる。μ の整数代表を p に置換できるのは μ≡p mod ℓ^n と a^j−b^j=(a−b)Σ_{i=0}^{j−1}a^(j−1−i)b^i による（j=0 なら差は零）。円分指標の冪と行列の det の冪を混同しない。
+
+#### 5. CohB での三項組立てと top cocycle の橋渡し
+
+[SXiCoh.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/SXiCoh.lean)：Coh の補正 a を Xi(a) に写し、tw の関係から determinant filter は π(z cyc(s))=t ⇔ πz=t(πcyc(s))⁻¹ となる。よって単元の乗法的補正は Betti 側の加法的余境界に移る。2節の積公式を Xi で加法化し p 倍すると tame の項は p Xi(pushD)+p² Xi(up の symbol)−p Xi(pushL)。pDist,pLev,sLineCoh をそれぞれ適用し、4節の Hecke 項および diamond 項を使うと p Xi(px,py;t)−T_p Xi(px,py;t(πq)⁻¹)+p^w D_p Xi(px,py;t(πq)⁻²)。減算は直線積を左辺から右辺へ移したためである。
+
+[TopRel.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/TopRel.lean)：PTop の補正 a と wGen の等式 F=wGen·gal(σ)(a)/a·h^m を cls と trace に写すと tr(F)≡tr(wGen)+σ tr(a)−tr(a)（精度 n）。従って β=−tr(cls(a)) と置けば clsG(σ)≡Xi(w(σ);det=1)+σβ−β。ここで β の負号が必要。β の InvM は sTrM の仮定で供給する。
+
+[Bridge.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/Bridge.lean)：v∈(Z/M)× に τ=repM(v)、τ'=repM(v cyc(s)⁻¹)、σ=τ⁻¹sτ' を置く。cyc(σ)=v⁻¹cyc(s)v cyc(s)⁻¹=1。τσ=sτ' の cocycle 等式から、u(s)≡tw(τ,u(σ))u(τ)/tw(s,u(τ'))。B(v)=Xi(u(τ);det=v)+τβ と置けば、
+    shB(z)(s,v) ≡ Xi(u(s);det=v)+s B(v cyc(s)⁻¹)−B(v)。
+π の fiber で和をとると v→v cyc(s)⁻¹ が πv=t から πv=t(πcyc(s))⁻¹ への全単射なので、右の補正も fiber 和による一つの余境界になる。したがって三項公式を Y0,YT へ運べる。最後に rdT の第一成分のずれ a→a·e は有限群の全単射。各 v についてただ一つの a が対応するため Σ_a YT(s,(a,y)) は π' の fiber 和に一致。n=0 は mod 1 の CohB で別処理。
+
+**判定。** SumB/SumMv、tame 行の分割・CRT・Hecke および diamond の係数、TopRel/Bridge の符号と余境界を再計算し、第16回の有限レベル三項式の供給を具体化した。残るのは ℓ 方向の level tower の各行計算、XiInv/XiAct/sTrM の内部、Eichler–Shimura と局所特殊化、Pin7 の最終結合、関数体・解析・局所体の上流定理および原典対応。Kato 全体の完了とはしない。PLAN のみ追記、章・manifest・規約変更なし。同一担当者による再計算と別観点照合。
