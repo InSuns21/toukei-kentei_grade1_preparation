@@ -1413,3 +1413,32 @@ Hecke 行列 hP は δ D γ（δ∈SL₂(Z)）と分解される。有限 j で�
 π の fiber で和をとると v→v cyc(s)⁻¹ が πv=t から πv=t(πcyc(s))⁻¹ への全単射なので、右の補正も fiber 和による一つの余境界になる。したがって三項公式を Y0,YT へ運べる。最後に rdT の第一成分のずれ a→a·e は有限群の全単射。各 v についてただ一つの a が対応するため Σ_a YT(s,(a,y)) は π' の fiber 和に一致。n=0 は mod 1 の CohB で別処理。
 
 **判定。** SumB/SumMv、tame 行の分割・CRT・Hecke および diamond の係数、TopRel/Bridge の符号と余境界を再計算し、第16回の有限レベル三項式の供給を具体化した。残るのは ℓ 方向の level tower の各行計算、XiInv/XiAct/sTrM の内部、Eichler–Shimura と局所特殊化、Pin7 の最終結合、関数体・解析・局所体の上流定理および原典対応。Kato 全体の完了とはしない。PLAN のみ追記、章・manifest・規約変更なし。同一担当者による再計算と別観点照合。
+
+### 横断監査第24回（2026-12-19）：ℓ 方向の行列 fiber と tame 係数塔の整合性
+
+#### 1. 同じ素数での持ち上げ（tame CRT とは異なる）
+
+[XiDist.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiDist.lean#L22-L125) の sc1, sc2, lift_mat。M=NM₀、M'=ℓM、gcd(ℓ,N)=1。下層の成分 s と上層の指定値 t が mod M₀ で整合する場合、j=1,N に対し s'=s+NM₀k とおく。j s'≡t mod ℓM₀ は jNk≡(t−js)/M₀ mod ℓ に帰着する。jN は mod ℓ の単元なので k が一意。下左成分は N|s を仮定し、t が s/N の持ち上げなら s'=Nt とすればよい。N が掛かるため mod ℓNM₀ の s' は t の mod ℓM₀ の類だけで決まる。cD の四成分 (a,Nb,c/N,d) に適用すると、指定された下層行列 H と整合する上層 cD 行列 Z に対し H' が一意に得られる。cD_red は整数代表 v の変更 v→v mod NM₀ に対し (v mod NM₀)/N≡v/N mod M₀ も確認している。
+
+[solve_mat / solve_rows](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiDist.lean#L127-L196)。R=Z/(ℓM₀)、ρ:R→Z/M₀、I=ker ρ とおくと ℓI=0。上層行対を行列 D に並べ、det D≠0 mod ℓ とする。下層の指定 W と上層の目標行対 T は ρ(T)=ρ(D)W を満たす。W の任意の lift W₀ に対し E=T−DW₀ は成分ごとに I に属す。δ det D≡1 mod ℓ となる δ を選び、Z=W₀+δ adj(D)E とおく。ρ(Z)=W、DZ=DW₀+δ det(D)E=DW₀+E=T。二解の差 F は成分が I に属し DF=0 なので F=δ det(D)F=δ adj(D)DF=0。一意性は det D が R 全体で単元との仮定を必要としない。ℓI=0 と mod ℓ での可逆性で足りる。
+
+[fibre / sum_fibre / wt_red](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiDist.lean#L210-L296)。ℓ|M₀ により M と M' の素因子集合が等しい。det H' の還元 det H が単元なら det H' も単元。よって GL₂(Z/M') の還元 fiber と二つの行の dn fiber の直積との全単射が得られる。各行の lift は ℓ² 通り、対では ℓ⁴ 通りであり、tame の GL₂(F_p) 個数を使う箇所ではない。Cnd は N と ℓ への還元で保存、det の filter は red_det で保存。ℓ^n|M₀ から det⁻¹ と第一行の一次形式の係数は mod ℓ^n で一致し、積および w 乗も一致する。従って上層 Xi の各 fiber の重みを下層の重みへ移せる。[sXiDist](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/XiDist.lean#L313-L348) では cls の積→和を二重 fiber に適用して、下層の pushD に接続する。単元の m 乗誤差を落とす精度は n であり、厳密等式へ置き換えない。
+
+#### 2. tame 行の n→n+1 の比較
+
+[KatoNormRelationLevelTower.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationLevelTower.lean) の rU,rV,rows_succ。L=r+n、n≥1、M₀=Nℓ^L p、M=NM₀、gcd(p,Nℓ)=gcd(N,ℓ)=1。b_L=bar(l,L,N,p)、t_L=topT(l,L,N) はそれぞれ p の mod Nℓ^L の逆元の代表と ℓ^L の mod N の逆元の代表。整数行は
+    U_L=(b_L(N+x.val t_L ℓ^L)p+Nℓ^L,0),
+    V_L=(b_L t_L ℓ^L p,b_L Np+Nℓ^L)。
+有理行 ixUT,ixVT はこれらを M₀ で割ったもの。整数成分 a に対して a/M₀=(a mod M₀)/M₀+floor(a/M₀) なので toQ と整数差で一致する。mod ℓ では U_L=(N,0), V_L=(0,N)。行対の det は N²≠0 mod ℓ。Ok の 2 倍非零には ℓ≠2 も使う。
+
+t_{L+1}ℓ^{L+1}≡t_Lℓ^L mod Nℓ^L：mod N では両者1、mod ℓ^L では両者0。b_{L+1}p≡b_Lp≡1 mod Nℓ^L。従って U_{L+1},V_{L+1} は U_L,V_L と mod Nℓ^L で一致する。一方 mod p では b を含む項が消え、U_L=(Nℓ^L,0), V_L=(0,Nℓ^L) なので上層の各行は下層の ℓ 倍。CRT で k≡1 mod Nℓ^L、k≡ℓ mod p を選ぶと、mod M₀ で U_{L+1}=kU_L, V_{L+1}=kV_L。k は N,ℓ,p の全てと互いに素なので M=N²ℓ^Lp でも単元 ν を与える。N² まで k≡1 とする必要はない。
+
+#### 3. down の cohomology chain と determinant の補正
+
+同ファイルの down は (i) Xi の係数精度 n+1→n、(ii) law.red と SXiCoh による symbol の係数還元、(iii) sXiDist と上記行の比較による幾何 level の還元、(iv) sXiScal による ν 倍の行から元の行への移送、(v) law.dist と SXiCoh の pushD 比較を合成する。ν≡1 mod N,ℓ^n なので ν^w,ν²≡1 mod ℓ^n。determinant filter P(zν⁻²) は πz=t(πν)²。従って shift は逆二乗でなく正二乗である。cycM の還元と π の合成を sSlD で照合し、各比較が同じ κ(s)=(πcycM(s))⁻¹ の CohB に属することを確認する。n=0 は mod 1 の比較として分離される。
+
+rdH は単元類の mod p と mod ℓ^r への還元の対であり、rdH の上層と下層の合成一致は環準同型の合成から従う。ν の rdH 像は (ℓ,1)。topXi で TopRel/Bridge を適用し、上層の YT の添字補正を下層へ移すと、
+    (ℓ^(-2(r+n+1)),1) · rdH(ν)^2 = (ℓ^(-2(r+n)),1)。
+ここで ℓ の逆元は mod p の単元群で取る。これが level の比較で生じる determinant の正二乗を相殺する。したがって kato_normRelation_levelTowerの結論 KatoTwistedClassCompatibleModPowers の n 方向の CohB 整合性を得る。r 方向の円分塔の norm relation とは別の命題である。
+
+**判定。** 第23回の残件だった XiDist の有限 fiber の存在・一意性・重み、tame 行の n 方向の合同と determinant shift を再計算した。入力である law.red/dist、sXiScal、TopRel/Bridge、sSlD を同一データへ適用する箇所も照合した。XiInv/XiAct/sTrM の供給の全内部、他の塔の比較、局所特殊化・Eichler–Shimura・Pin7 および関数体・解析・局所体の原典は未完。PLAN の追記のみ、章と manifest は不変。同一担当者による計算と別観点照合。
