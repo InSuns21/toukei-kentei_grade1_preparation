@@ -1,0 +1,36 @@
+chapter: ATG23
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG22","ATG18"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.routing-potential
+    name: "輸送ポテンシャル"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（輸送ポテンシャル）"]
+    requires: ["arithmetic-tensor.bregman-divergence"]
+  - id: arithmetic-tensor.routing-local-substitution
+    name: "不一致球の局所置換"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（不一致球の局所置換）"]
+    requires: ["arithmetic-tensor.local-distance-discrepancy","arithmetic-tensor.wire-templates"]
+  - id: arithmetic-tensor.routing-cost
+    name: "輸送長の一様評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（輸送長の一様評価）"]
+    requires: ["arithmetic-tensor.routing-potential","arithmetic-tensor.routing-local-substitution","arithmetic-tensor.probe-activation"]
+  - id: arithmetic-tensor.routing-descriptor
+    name: "輸送記述子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（輸送記述子）"]
+    requires: ["arithmetic-tensor.tagged-permutation"]
+  - id: arithmetic-tensor.routing-classification
+    name: "二誤差切断と輸送項の分類"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二誤差切断と輸送項の分類）"]
+    requires: ["arithmetic-tensor.routing-cost","arithmetic-tensor.routing-descriptor","arithmetic-tensor.prescribed-exponent-substitution"]
