@@ -1,0 +1,22 @@
+id: AQG39
+title: "有限次元性の背理法"
+volume: foundations
+status: supplementary
+prerequisites: [AQG35, AQG38, AQG37, AQG33, AQFT19]
+official_scope: []
+learning_objectives:
+  - 有限階数切断のブースト応答をスペクトル関数から評価する
+  - 無限次元の面積帯に直交状態を追加して重みを集中させる
+  - 二点関数のブースト比と符号の背理法を再構成する
+  - 切断収束と未切断振幅の一致を独立の仮定として区別する
+definitions: []
+theorems:
+  - { id: AQG39-PROP-01, name: "有限切断のブースト応答評価" }
+  - { id: AQG39-PROP-02, name: "無限次元空間の面積帯への集中" }
+  - { id: AQG39-PROP-03, name: "振幅の符号による条件付き有限次元性" }
+canonical_examples: ["有限階数切断のブースト応答をスペクトル関数から評価する","無限次元の面積帯に直交状態を追加して重みを集中させる","二点関数のブースト比と符号の背理法を再構成する","切断収束と未切断振幅の一致を独立の仮定として区別する"]
+problem_patterns: [AQG39-A01, AQG39-A02, AQG39-A03, AQG39-A04, AQG39-B01, AQG39-B02, AQG39-B03, AQG39-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
