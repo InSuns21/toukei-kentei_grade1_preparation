@@ -4,7 +4,7 @@
 
 ## 1. 二つの基底
 
-[量子ビットと計算基底](../../../応用系/QINF/QINF1/index.md#def-qinf1-qubit) の $|0\rangle,|1\rangle$ を $Z$ 基底と書きます。もう一つ、Hadamard作用で得られる
+[量子ビットと計算基底](../../../応用系/QINF/QINF1/index.md#def-qinf1-qubit) の $|0\rangle,|1\rangle$ を $Z$ 基底と書きます。もう一つ、[Hadamard作用](../QCR1/index.md#def-qcr1-circuit) で得られる
 
 $$
 |+\rangle=\frac{|0\rangle+|1\rangle}{\sqrt2},
