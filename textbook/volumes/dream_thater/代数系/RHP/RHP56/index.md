@@ -44,7 +44,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（一シフトの粗い誤差予算）**
 >
-> $x>1,\varepsilon>0,y=x^\varepsilon,\mathcal B>0$ とする。全ての誤差上界 $e_i,\bar e_2,V_M$、源格子評価の正の尺度 $b$ は非負、$U\ge0,A\ge0$ とし、同一の許容データで
+> $x>1,\varepsilon>0,y=x^\varepsilon,\mathcal B>0$ とする。全ての誤差上界 $e_i,\bar e_2,V_M$、源格子評価の尺度 $b$ は非負、$U\ge0,A\ge0$ とし、同一の許容データで
 >
 $$
 D_{u_0}\le e_1+\bar e_2+e_3+e_4+e_5+Ae_6+e_7,
