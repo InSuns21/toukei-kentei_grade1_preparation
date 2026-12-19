@@ -1186,3 +1186,49 @@ tame 版 exists_cob_of_limit は近似補正 v_r の有界性を仮定しない�
 [NormSubMulAddLeOfUltrametricReplace.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormSubMulAddLeOfUltrametricReplace.lean#L124-L253) の middle_glue2 は有限集合 S に対し m=max_(q∈S) m_q を固定。tame 系は q≠w,ℓ で ψ,θ が慣性上自明なので第2節で rational coboundary。q∈S は補正に ℓ^(m−m_q) を乗じる。q∉S は W が慣性上恒等のため Yt=0、補正0。y,Yt,b',Y_r の下成分に同じ ℓ^m を掛けるので norm 関係・IwSys2・SpLink は維持。P と u は変更しない。Frob 条件の誤差 Cg n P (u det(W(σ)−1)) もそのまま。最後に [TameOfShCoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/TameOfShCoc.lean) で Yt(s,ofAdd(−a)) と置き、乗法添字 a ψ(s) を加法添字 a−ψ(s) に変換する。負号は Σ_a の全単射と整合する。
 
 **判定。** middle_glue2 の主経路、特殊化の誤差、tame 側 fiber 軌道による非分岐性、補正の極限、階数別の一様分母を再構成した。通常版の有限生成 O_c コホモロジー加群と Frobenius 消滅補題、局所慣性群構造の供給、Siegel 単元分布からの実入力、Pin7 の最終組立は残る。今回も PLAN のみ更新し講義status、manifest、規約は不変。第16回の抽象呼出しを具体化したもので、全数学的残責務の完了判定ではない。
+
+### 横断監査第19回（2026-12-19）：有限生成慣性コホモロジーと Frobenius 軌道による消滅
+
+第18回の通常版の残責務を固定版40e56babで追跡する。tame 版の Qbar_l 線形商による消滅と通常版の O_c 加群による消滅を混同しない。第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
+
+#### 1. 野生慣性の整数余境界
+
+[ExistsIntegralCoboundaryWildInertiaAwayFromL.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsIntegralCoboundaryWildInertiaAwayFromL.lean)。q≠ℓ、P=Wild(B)。整数係数 cocycle z と W から affine 行列
+M(s)=[[W(s),z(s)],[0,1]]
+を作る。積の右上成分は W(s)z(t)+z(s)=z(st) なので M は P 上の準同型。M(1)=I。連続性と全成分の整数性を使用。
+
+任意の野生慣性元 σ と1の近傍 V に対し σ^m∈V, ℓ∤m を得る。有限指数の固定部分群に入る冪 N を N=ℓ^a m と分ける。剰余標数 q≠ℓ なので ℓ^a は付値環の単元。wild の fixed_of_pow_fixed / mem_of_wild を使い σ^m も同部分群に入れる。この野生慣性の上流補題の原典との照合は残す。
+
+A=I+X、r=max_ij|X_ij|<1。もし X≠0 なら r>0。R_m=A^m−I−mX とすると
+R_(m+1)=R_m+R_m X+m X²。
+行列積の成分ノルムは積の上界以下（超距離三角不等式）。|m|≤1 なので帰納法で |R_m|_max≤r²。m を ℓ と互いに素、|A^m−I|_max<r に選べば |m X|_max=r なのに max(|A^m−I|_max,|R_m|_max)<r、矛盾。従って M(s) が I に1未満の距離の元は核に入る。Krull 位相で開部分群を含むので核は有限指数。有限像の位数 d が ℓ で割れるなら位数ℓの元を選び、ℓ と互いに素な冪が核に入ることに矛盾。よって d は ℓ 進単元。
+
+S=Σ_{x∈P/ker M}z(x) とおけば左乗法の置換により S=d z(s)+W(s)S。従って v=−d^−1 S∈O_c² で z(s)=W(s)v−v。符号を確認した。有限像は z のみの像ではなく affine 表現の像を取る。これにより野生慣性上で整数余境界を引ける。
+
+第18回の tame 版の J=ineKer ℓ についても、[UnivNormUnramOfOrderOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/UnivNormUnramOfOrderOf.lean#L36-L233) は affine 表現を使う。N_ε={s:|M(s)−I|_max≤ε} は開正規部分群。ε≤|ℓ| のとき M(s)^ℓ−I=(Σ_{j<ℓ}M(s)^j)(M(s)−I) の第一因子は |ℓ| 以下（ℓI+Σ(M(s)^j−I)）。よって s^ℓ∈N_(|ℓ|ε)。商の指数が ℓ と互いに素なら s∈N_(|ℓ|ε)。反復で M(s)=I。prime-to-ℓ の有限商で同じ平均化ができる。この経路は J の全開正規部分群の指数に関する TameQuotient_holds の仮定に依存する。
+
+#### 2. 慣性 cocycle / 整数余境界の有限生成性
+
+[FgInertiaCocyclesModCoboundariesCoefRing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/FgInertiaCocyclesModCoboundariesCoefRing.lean)。Z=coc W c I は整数値連続 cocycle、B=cob W c I は I 上で整数係数余境界となる関数。M は Z の quotient map による像。Y⊂Z を P 上零の cocycle の加群とする。第1節の v を引けば任意 z∈Z に同じ類の y∈Y がある。cobound_mem_coc は δv(st)=W(st)v−v=δv(s)+W(s)δv(t) と連続性・整数性を確認する。
+
+[InertiaCocycleEqZeroOfVanishWildTameGenerator.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/InertiaCocycleEqZeroOfVanishWildTameGenerator.lean)：tame generator γ と P が I を位相的に生成。z|_P=0, z(γ)=0 なら積・逆元の cocycle 恒等式で生成部分群上零、連続性で I 上零。従って ev_γ:Y→O_c² について ker ev_γ⊂ker(Y→M)。像 ev_γ(Y) は Noetherian 環 O_c 上の有限自由加群 O_c² の部分加群で有限生成。Y/ker ev_γ≅ev_γ(Y) から M への全射があるので M は有限生成。Y 全体の有限生成性や M の自由性は必要ない。
+
+#### 3. Frobenius 作用の安定指数と norm tower 消滅
+
+[NormCompatibleSystemFrobeniusEqZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormCompatibleSystemFrobeniusEqZero.lean) の normCompatible_eq_zero。R=O_c は Noetherian 局所環、ℓ は非単元、M は有限生成 R 加群。F は M を保つ線形作用、c_r(x)∈M は F c_r(x)=c_r(xu_r)（u_r=N mod ℓ^r、N=normV q≥2, ℓ∤N）と norm compatibility を満たす。
+
+G=F^(ℓ−1) とし K_a=ker((G^(ℓ^a)−I)|_M)。a≤b なら K_a⊂K_b（冪の整除）。Noetherian 性で K_a は a₀ 以降一定。U_r の位数は r≥1 で (ℓ−1)ℓ^(r−1)、r=0 で1。従って c_r(x) は G^(ℓ^r) で固定、全 r,x で G^(ℓ^a₀) 固定。ここは M の torsion を許すので固有値の議論ではなく核の昇鎖条件を使う。
+
+下層 r と x を固定、s=max(a₀,r)、E=(ℓ−1)ℓ^s。任意 K≥0 について上層 R' を N^(Eℓ^K)<ℓ^R' かつ R'≥r となるように選ぶ。u_R'^E は下層へ1として移り、下層 x の fiber を置換する。位数 o は ℓ 冪（E が ℓ−1 を含む）であり、(u_R'^E)^(ℓ^K)≠1（2≤N^(Eℓ^K)<ℓ^R'）だから ℓ^K|o。c_R'(g u_R'^E)=F^E c_R'(g)=c_R'(g)。fiber を o 個ずつの巡回軌道に分割して各和 o c_R'(g)∈ℓ^K M。有限和で c_r(x)∈ℓ^K M、K 任意。Krull intersection ∩_K ℓ^K M=0 により c_r(x)=0。M の有限生成性と R の局所性、ℓ 非単元が必要。Qbar_l 上の全空間で「任意の ℓ 冪で割れるから零」とする誤った論証を避けた。
+
+[ShiftedCocycleLimitIntegral.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ShiftedCocycleLimitIntegral.lean#L136-L211) で M を第2節の像、F を φ の共役作用として代入する。I 上で円分指標1、φ 上で N なので
+W(φ)Y_r(φ^−1 sφ,x)−Y_r(s,x u_r)=W(s)Y_r(φ,xu_r)−Y_r(φ,xu_r)。
+右辺は整数係数余境界。よって上記 F の条件成立。norm compatibility は reduction fiber の和そのもの。全 r,x の類が0となり、Σ_x η_r(x)Y_r(s,x) も整数係数余境界（η_r∈O_c）。ここで個別層の非分岐性を実際に得る。
+
+#### 4. 通常版の余境界極限の線形代数
+
+[CoboundaryOfPadicAlgClUniformApprox.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/CoboundaryOfPadicAlgClUniformApprox.lean) は第18回の tame 版の分離汎関数による証明とは別。有限個 T⊂I を選び、∩_(t∈T) ker(W(t)−I)=∩_(s∈I) ker(W(s)−I) とする。有限次元なので有限交叉のうち最小次元のものを取れば、さらに1元加えても次元は減らず等しい。e:v↦((W(t)−I)v)_(t∈T) に対して im e の線形右逆を全有限次元標的へ延長した L を取る。e L e=e より (W(s)−I)L e(v)=(W(s)−I)v (s∈I)。y の T 上の有限値を Y として v*=L Y。近似 f_r=δv_r、|y−f_r|≤ℓ^−r に対し u_r=L(Y−e v_r)。有限行列の係数絶対値の和から |u_r|_max≤C ℓ^−r。δv*=f_r+δu_r なので
+|y(s)_i−δv*(s)_i|≤(1+3C)ℓ^−r。
+r→∞ で厳密な余境界。v_r の有界性や Qbar_l の完備性を仮定しない。v* は有限個の値の線形結合として同じ体に属す。通常版 unr_of_limit_spec から第18回の untwist と middle_glue2 への橋が閉じる。
+
+**判定。** 第18回で残した通常版の有限生成性、Frobenius 消滅、極限余境界を実装本体から再構成した。局所構造（野生慣性 fixed_of_pow_fixed、tame generator、TameQuotient_holds）の原典との照合は依然残る。Siegel 単元の分布・生成、局所特殊化の Euler 因子全接続、Pin7 も残る。PLAN のみ更新、講義status・manifest・規約は不変。同一担当者の再計算・別観点照合であって第三者査読ではない。
