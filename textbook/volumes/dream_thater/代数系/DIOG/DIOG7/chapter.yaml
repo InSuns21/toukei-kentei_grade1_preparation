@@ -1,0 +1,23 @@
+id: DIOG7
+title: "正準高さ：反復極限とAbel多様体"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG6, BSD3]
+official_scope: []
+learning_objectives:
+  - "反復極限の存在・誤差・一意性を証明する"
+  - "高さ機械と引戻しから倍率と有限軌道判定を導く"
+  - "対称可逆層の幾何学的同型から二次性を導く"
+  - "EC・BSDの正規高さの規約を換算する"
+definitions:
+  - { id: DIOG7-DEF-01, name: "反復極限による高さ" }
+theorems:
+  - { id: DIOG7-THM-01, name: "反復高さの存在・一意性" }
+  - { id: DIOG7-THM-02, name: "引戻しによる正確な高さ倍率" }
+  - { id: DIOG7-THM-03, name: "対称可逆層の高さの二次性" }
+canonical_examples: ["射影直線の冪写像", "楕円曲線の有限位数点", "高さの規約換算"]
+problem_patterns: [DIOG7-A01, DIOG7-A02, DIOG7-A03, DIOG7-A04, DIOG7-B01, DIOG7-B02, DIOG7-B03, DIOG7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

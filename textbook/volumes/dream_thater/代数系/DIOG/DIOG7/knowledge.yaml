@@ -1,0 +1,26 @@
+chapter: DIOG7
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG6, BSD3]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.iterate-height
+    name: 反復極限による高さ
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.projective-height]
+  - id: diophantine-geometry.iterate-height-limit
+    name: 反復高さの存在・一意性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.iterate-height]
+  - id: diophantine-geometry.polarized-height
+    name: 引戻しによる正確な高さ倍率
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.iterate-height-limit, diophantine-geometry.weil-height-machine, diophantine-geometry.ample-height-finiteness]
+  - id: diophantine-geometry.abelian-quadratic-height
+    name: 対称可逆層の高さの二次性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.polarized-height, elliptic-curve.canonical-height-quadratic]
