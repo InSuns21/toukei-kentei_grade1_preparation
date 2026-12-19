@@ -161,7 +161,22 @@ $Q\subseteq p$ を任意に取り、第一条件で $Q'$ を選びます。任�
 
 また $s>0$ 倍の内積を持つ $n$ 個の独立ベクトルのGram行列を $K$ とすれば、新しいGram行列は $sK$、行列式は $s^n\det K$ なので、その対数は $n\log s+\log\det K$ です。二乗共体積に加えるこの補正を無視してはいけません。定数の倍率が深いレベルで変わる場合は、$n\log s$ が許容する誤差の範囲内に入るかを別に調べます。
 
-## 7. 原典・適用の照合表
+## 7. Rallis公式の使用範囲の改訂
+
+[Rubinstein v1.5.15, pp.6–7](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf#page=7)（12月11日改訂）の比較表では、Theorem C の各段で必要となる定理を明確にしています。変更は説明上のもので、Lean証明を変更したのではありません。
+
+| 段階 | 今回の版で区別する入力 |
+| --- | --- |
+| 14(a) | Rallisのtower argument、Tate積分と小さいtheta積分、等階数での強近似 |
+| 14(b) | Weilの絶対収束範囲 $m>2n$ のSiegel–Weil公式 |
+| 14(c) | この範囲でのdoubling methodによるRallis内積公式 |
+| 14(d) | $z>1$ での内積公式と不分岐Euler積、$z=1$ での等階数2の交換恒等式 |
+| 14(e) | 相対的な高さを制御するStickelbergerノルム関係とGaussノルム評価 |
+| 14(f) | 分母を制御するGalois表現・Selmer群・Euler系・Taylor–Wiles |
+
+例えば $n=2,m=5$ なら $5>4$ で絶対収束範囲内ですが、$m=4$ は境界であり、同じ定理を直接使うことはできません。$z=1$ の恒等式にも別の根拠が必要です。一般の正則化Siegel–Weil公式や$\ell$を法とするL値の非消滅をこの版の必須入力に数えないことも重要です。ただしこの版は A・B・C の証明を概説しており、原典の全適用を証明したものではありません。
+
+## 8. 原典・適用の照合表
 
 | 責務 | 比較する資料・確認できたこと | 残る接続 |
 | --- | --- | --- |
@@ -178,7 +193,7 @@ $Q\subseteq p$ を任意に取り、第一条件で $Q'$ を選びます。任�
 
 優先的に閉じるべき原典は P1core の環比較、Kato の係数・局所条件、ユニタリ群の定数項公式 PCVB-V13/Fth-2、Taylor–Wiles–Kisin PCVB-D-9、Harris–Taylor GC-1.9、Row0b GC-1.0 です。[Liu v2](https://arxiv.org/abs/2611.38136v2)と[Rubinsteinの解説資料](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)は別の自然言語化の経路として次講で比較します。
 
-## 8. 演習
+## 9. 演習
 
 <a id="ex-rhp51-a1"></a>
 ### RHP51-A1 商測度の倍率
