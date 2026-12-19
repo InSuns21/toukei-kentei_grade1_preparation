@@ -118,11 +118,11 @@ chapters:
     title: "Archimedes移送：共役の寄与を制御して比較不等式を導く"
   - id: ATG29
     path: textbook/volumes/dream_thater/計算系/ATG/ATG29
-    status: planned
+    status: completed
     title: "有限素点移送：パラメータ多様体の枝・補間・合同の同時制御"
   - id: ATG30
     path: textbook/volumes/dream_thater/計算系/ATG/ATG30
-    status: planned
+    status: completed
     title: "行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択"
   - id: ATG31
     path: textbook/volumes/dream_thater/計算系/ATG/ATG31
