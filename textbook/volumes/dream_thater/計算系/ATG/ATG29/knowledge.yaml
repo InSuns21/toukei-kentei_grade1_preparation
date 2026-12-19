@@ -1,0 +1,24 @@
+chapter: ATG29
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG28","ATG27","ATG26","ATG16","ATG8","ANF2","ANF9","AG1-03","FLD4","F0-00D2C"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.positive-measure-interpolation
+    name: "正測度集合上の補間"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（正測度集合上の補間）"]
+    requires: ["measure.fubini-theorem"]
+  - id: arithmetic-tensor.finite-place-transfer
+    name: "有限素点移送"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有限素点移送）"]
+    requires: ["arithmetic-tensor.positive-measure-interpolation","arithmetic-tensor.polynomial-modular-obstruction","arithmetic-tensor.local-ball-covering","arithmetic-tensor.joint-coefficient-size","arithmetic-tensor.archimedean-transfer","algebra.finite-separable-embedding-count","algebraic-geometry.coordinate-ring"]
+  - id: arithmetic-tensor.finite-transfer-variants
+    name: "有限素点移送の切断版と直線版"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["系（有限素点移送の切断版と直線版）"]
+    requires: ["arithmetic-tensor.finite-place-transfer","arithmetic-tensor.cut-rank-archimedean-transfer"]
