@@ -1,7 +1,7 @@
 chapter: SURG11
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG6, SURG10, CBO10]
+prerequisites: [SURG6, SURG10, CBO10, HTOP12]
 forward_references: []
 concepts:
   - id: surg.structure-set

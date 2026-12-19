@@ -4,7 +4,7 @@
 
 前講の [単連結手術障害定理](../SURG10/index.md#thm-surg10-wall) では、法写像を法コボルディズムで変更してホモトピー同値にできる条件を求めました。今度は得られた同値を分類します。固定した標的に対し、元の多様体だけでなく、どの写像によって標的と同値になるかも記録します。この記録を標識と考えます。
 
-以下 $X$ は閉連結向き付き単連結滑らかな $n$ 次元多様体、$n\ge6$ とします。向きを保つホモトピー同値とは、最上次整数ホモロジー上で基本類を基本類に送る同値です。
+以下 $X$ は閉連結向き付き単連結滑らかな $n$ 次元多様体、$n\ge6$ とします。向きを保つホモトピー同値とは、最上次整数ホモロジー上で基本類を基本類に送る同値です。写像間の $\simeq$ はホモトピーを表します。
 
 <a id="def-surg11-structure"></a>
 
@@ -26,7 +26,17 @@ $$
 
 長さが保存されるので球面に制限でき、$R^2=\operatorname{id}$ なので滑らかな逆写像を持ちます。
 
-周囲の線形写像の行列式は $(-1)^2=1$ で外向き法線を外向き法線へ移すため、球面の境界向きも保ちます。
+球面の向きは、外向き単位法線 $x$ を先頭に置いた組 $(x,v_1,\ldots,v_6)$ が $\mathbb R^7$ の正の基底となるとき、接基底 $(v_1,\ldots,v_6)$ を正とする境界向きです。
+
+$R$ の周囲の標準基底での行列は $\operatorname{diag}(-1,-1,1,1,1,1,1)$ です。球面上の微分はこの線形写像の接空間への制限で、$x$ を $Rx$ に、$v_i$ を $Rv_i$ に移します。
+
+$$
+\det(Rx,Rv_1,\ldots,Rv_6)
+=\det(R)\det(x,v_1,\ldots,v_6)
+=\det(x,v_1,\ldots,v_6).
+$$
+
+ここで $\det(R)=(-1)^2=1$ です。従って正の接基底を正の接基底へ送り、境界向きを保ちます。
 
 従って向きを保つホモトピー同値です。
 
@@ -44,13 +54,50 @@ $(S^6,R)$ と $(S^6,\operatorname{id})$ の間では $d=R$ とすると $\operat
 
 [SURG6 の法不変量](../SURG6/index.md#def-surg6-invariant) の集合を $\mathcal N(X)$ と書きます。基点 $0_{\mathcal N}$ は標準法データを付けた恒等写像です。法コボルディズムでは標的を $X\times I$ とし、両端の法データを同時に延長します。
 
-ホモトピー同値 $f:M\to X$ はホモトピー逆写像 $u:X\to M$ を持ちます。安定法束 $\nu_M$ から標的束 $\xi=u^*\nu_M$ を取ると、
+構造の標識 $f$ は連続写像でもよいので、まず滑らかな代表を作ります。一般に閉滑らかな多様体 $P,Q$ と連続写像 $h:P\to Q$ を取ります。
+
+[コンパクト滑らかな多様体の Euclid 埋め込み](../../GEO/GEO4/index.md#thm-geo4-compact-euclidean-embedding) により $Q\subset\mathbb R^N$ とみなします。
+
+[管状近傍から部分多様体への収縮](../../MORS/MORS4/index.md#prop-mors4-tube-retraction) から開近傍 $U$ と滑らかな射影 $r:U\to Q$（$r|_Q=\operatorname{id}_Q$）を取ります。
+
+$Q$ のコンパクト性から、$Q$ の各点を中心とする半径 $\varepsilon>0$ の球が $U$ に含まれるようにできます。
+
+連続性から、各開集合 $U_j$ で代表点 $x_j\in U_j$ との差 $\|h(x)-h(x_j)\|<\varepsilon$ が成立する有限開被覆を取ります。
+
+[開被覆に従属する滑らかな 1 の分割の存在](../../GEO/GEO4/index.md#thm-geo4-partition-of-unity) を使い、非負の滑らかな関数 $\rho_j$ で $\operatorname{supp}\rho_j\subset U_j$、$\sum_j\rho_j=1$ を満たすものを取ります。
+
+細分して得た関数は対応する $U_j$ ごとに足し合わせます。滑らかな写像 $g:P\to\mathbb R^N$ を
 
 $$
-f^*\xi=(u\circ f)^*\nu_M\simeq\nu_M.
+g(x)=\sum_j\rho_j(x)h(x_j)
 $$
 
-最後の安定束同型は $u\circ f\simeq\operatorname{id}_M$ から得ます。従って [次数1法写像](../SURG6/index.md#def-surg6-normal-map) に必要な束同型を作れます。ただし任意の束同型を独立に選んで法不変量が決まると主張しているわけではありません。
+と置くと、各 $x$ について
+
+$$
+\|g(x)-h(x)\|
+\le\sum_j\rho_j(x)\|h(x_j)-h(x)\|<\varepsilon.
+$$
+
+従って $0\le t\le1$ で線分 $(1-t)h(x)+tg(x)$ は $U$ 内にあります。
+
+$r((1-t)h(x)+tg(x))$ は $h$ から滑らかな写像 $r\circ g$ へのホモトピーです。
+
+これを $P=M,Q=X$ として適用すると、比較写像を恒等写像に取れるので構造を変えずに標識を滑らかにできます。以下ではその代表を $f$ と書きます。
+
+[ホモトピー同値](../../ATOP/ATOP2/index.md#def-atop2-homotopy-equivalence) $f:M\to X$ はホモトピー逆写像 $u:X\to M$ を持ちます。
+
+$u$ も滑らかな代表に取り替えます。
+
+[安定法束](../SURG6/index.md#def-surg6-stable-normal) $\nu_M$ の代表を引き戻して標的束 $\xi=u^*\nu_M$ を取ります。
+
+ここで $f^*$ と $u^*$ はそれぞれの写像による束の引き戻し、$\cong$ は束同型を表します。すると、
+
+$$
+f^*\xi=f^*(u^*\nu_M)\cong(u\circ f)^*\nu_M\cong\nu_M.
+$$
+
+最初の同型は引き戻しの合成則、最後は $u\circ f\simeq\operatorname{id}_M$ とホモトピックな写像による引き戻し束の同型性から得ます。従って [次数1法写像](../SURG6/index.md#def-surg6-normal-map) に必要な束同型を作れます。ただし任意の束同型を独立に選んで法不変量が決まると主張しているわけではありません。
 
 標準的な滑らかな手術理論では、ホモトピー同値による安定球面ファイブレーション（安定法束の各ファイバーの球面からなる、ファイバーごとのホモトピー型のデータ）の同一視を含めて、標識から法不変量を定めます。
 
@@ -60,7 +107,11 @@ $$
 
 $G$ は安定球面の自己ホモトピー同値を表す空間であって基本群ではなく、$O$ は安定直交群です。
 
-$G/O$ はこの比較のホモトピー論的ファイバーとして扱います。
+$BO$ と $BG$ はそれぞれ安定ベクトル束と安定球面ファイブレーションの分類空間であり、$J:BO\to BG$ は前者から後者を取る写像です。
+
+$BG$ の基点 $b_G$ 上の [ホモトピーファイバー](../../HTOP/HTOP12/index.md#def-htop12-hofiber) として $G/O$ を記述できます。
+
+具体的には $b\in BO$ と、$\gamma(0)=b_G,\ \gamma(1)=J(b)$ を満たす道 $\gamma:[0,1]\to BG$ の組 $(b,\gamma)$ を記録します。
 
 分類定理により $\mathcal N(X)\cong[X,G/O]$ となります。
 
@@ -68,7 +119,7 @@ $G/O$ はこの比較のホモトピー論的ファイバーとして扱いま�
 
 分類空間の構成・分類定理の証明はここでは引用し、単なるベクトル束の等式とは区別します。
 
-構造から法不変量への写像を $\eta:\mathcal S(X)\to\mathcal N(X)$ と書きます。標準構造では $\eta(s_0)=0_{\mathcal N}$ です。[手術障害](../SURG10/index.md#def-surg10-obstruction) の不変性により、代表を取り替えても障害は変わりません。そこで $\sigma:\mathcal N(X)\to L_n(\mathbb Z)$ を法不変量の手術障害とします。恒等法写像の障害は零です。
+構造から法不変量への写像を $\eta:\mathcal S(X)\to\mathcal N(X)$ と書きます。標準構造では $\eta(s_0)=0_{\mathcal N}$ です。[手術障害](../SURG10/index.md#def-surg10-obstruction) の不変性により、代表を取り替えても障害は変わりません。そこで $\sigma:\mathcal N(X)\to L_n(\mathbb Z)$ を法不変量の手術障害とします。恒等法写像の障害は零です。$\operatorname{im}\eta$ は $\eta$ の値全体、$\sigma^{-1}(0)$ は障害が零である法不変量全体を表し、逆写像の存在を仮定しません。
 
 ## 3. どの法不変量から構造を得られるか
 
@@ -140,7 +191,7 @@ $$
 
 
 
-**文献入力**：Wall, *Surgery on Compact Manifolds*, 2nd ed., 1999, Jonathan Rosenberg の序説 §3.1, eq. (3.1) および Wall の手術完全列の構成を用います。単連結では [自明群のWhitehead群の消滅](../../CBO/CBO10/index.md#prop-cbo10-wh-trivial) により単純ホモトピー同値とホモトピー同値の区別がなく、[s-cobordism定理](../../CBO/CBO10/index.md#thm-cbo10-s-cobordism) により同値関係を微分同相によるものとできます。相対手術の実現定理と分類空間の全証明は外部入力です。
+**文献入力**：Rosenberg, *Surgery theory today — what it is and where it’s going*, §3.1, eq. (3.1), p.13（像と軌道の完全性）、および Wall, *Surgery on Compact Manifolds*, 2nd ed., §10（相対手術と完全列）を用います。単連結では [自明群のWhitehead群の消滅](../../CBO/CBO10/index.md#prop-cbo10-wh-trivial) により単純ホモトピー同値とホモトピー同値の区別がなく、[s-cobordism定理](../../CBO/CBO10/index.md#thm-cbo10-s-cobordism) により同値関係を微分同相によるものとできます。相対手術の実現定理と分類空間の全証明は外部入力です。
 
 ここから集合としての分類を計算できます。特に $\eta^{-1}(0_{\mathcal N})$ は基点の軌道です。$A=L_{n+1}(\mathbb Z)$、$H=\operatorname{im}\sigma_\partial$ と置くと、基点を動かさない元はちょうど $H$ です。
 
@@ -164,7 +215,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[滑らかな手術完全列](#thm-surg11-sequence) により $H$ は基点を固定する元の集合です。作用の公理からこれは部分群です。実際、$a,b$ が基点を固定するなら $(a-b)\cdot s_0=a\cdot((-b)\cdot s_0)=s_0$ です。
+[滑らかな手術完全列](#thm-surg11-sequence) により $H$ は基点を固定する元の集合です。作用の公理からこれは部分群です。実際、$0$ は基点を固定し、$b$ が基点を固定するなら $(-b)\cdot s_0=(-b)\cdot(b\cdot s_0)=0\cdot s_0=s_0$ です。従って $a,b$ が基点を固定するなら $(a-b)\cdot s_0=a\cdot((-b)\cdot s_0)=s_0$ です。
 
 $a+H=b+H$ なら $a-b\in H$ なので
 $$
@@ -181,7 +232,7 @@ $$
 
 この仮定は計算法の例であり、特定の多様体で $H=28\mathbb Z$ を証明したわけではありません。
 
-$n$ が偶数なら $A=0$ なので、各非空逆像は一点です。
+[単連結L群の計算](../SURG9/index.md#thm-surg9-period) により $n$ が偶数なら $A=L_{n+1}(\mathbb Z)=0$ なので、各非空逆像は一点です。
 
 この場合 $\eta$ は単射であり、零障害法不変量と構造が一対一に対応します。
 
@@ -284,7 +335,7 @@ $n=7$ では $\eta$ が全射になる理由を説明してください。
 <!-- solution-start -->
 **詳細解答**
 
-[偶数次元障害の検出](../SURG10/index.md#thm-surg10-even) から障害は $0/8=0$ と $8/8=1$。従って [法不変量の零障害判定](#thm-surg11-image) により前者は非空、後者は空です。さらに $L_9=0$ なので前者の軌道は一点です。答えは順に1と0です。
+[偶数次元障害の検出](../SURG10/index.md#thm-surg10-even) から障害は $0/8=0$ と $8/8=1$。従って [法不変量の零障害判定](#thm-surg11-image) により前者は非空、後者は空です。さらに [単連結L群の計算](../SURG9/index.md#thm-surg9-period) で $L_9(\mathbb Z)=0$ となり、[滑らかな手術完全列](#thm-surg11-sequence) により前者の非空逆像は一点です。答えは順に1と0です。
 <!-- solution-end -->
 
 <a id="ex-surg11-c01"></a>
@@ -319,5 +370,6 @@ $w$ の逆像は空です。
 
 ## 参考文献
 
-- C. T. C. Wall, *Surgery on Compact Manifolds*, 2nd ed., AMS, 1999. Jonathan Rosenberg, introduction §3.1, eq. (3.1), p.13. [公開版](https://webhomes.maths.ed.ac.uk/~v1ranick/books/wall2.pdf)
+- J. Rosenberg, *Surgery theory today — what it is and where it’s going*, in *Surveys on Surgery Theory*, Vol. 2, Princeton University Press, 2000, §3.1, eq. (3.1), p.13. [公開版](https://www.maths.ed.ac.uk/~v1ranick/books/wall2.pdf)
+- C. T. C. Wall, *Surgery on Compact Manifolds*, 2nd ed., AMS, 1999, §10. [公開版](https://www.maths.ed.ac.uk/~v1ranick/books/scm.pdf)
 - A. Ranicki, *Algebraic and Geometric Surgery*, Oxford University Press, 2002, Chapters 9–12.
