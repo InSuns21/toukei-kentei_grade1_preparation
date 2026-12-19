@@ -1141,3 +1141,48 @@ A=tr_H(γ,x)(u)、B=tr_H(zγ,x)(u)、C=tr_H(γ,S_z x)(u) と置く。zγ は交�
 2E=ℓ^s u (u 単元) と分解し u⁻¹b∈B を選ぶと u⁻¹b≡ℓ^(c+s)A。固定指数 c+s は n,H,lam,a,x に依存しない。w 偶数では符号が反転せず、この証明をそのまま適用できない。
 
 **判定。** pur の格子飽和、h90、eb の一様次数、liftL のノルムと極限、liftH の奇数重みの符号・固定指数の主要論証を再構成した。第16回の pur/liftH の抽象呼出しは実装本体へ到達したが、Tsen・類群可除性・Siegel単元の生成と分布・解析/付値比較・Kummer 基本定理の供給を全件閉鎖したとはしない。middle_glue2 と局所特殊化を次に追う。PLAN のみ更新、章・manifest・共通規約は変更しない。同一担当者の再計算と別観点の照合である。
+
+### 横断監査第18回（2026-12-19）：Shapiro 系の特殊化・慣性群の非分岐性・一様分母
+
+第16回の `middle_glue2` の供給を固定版40e56babの実ファイルまで追跡し、第17回で得た Betti 格子側の供給との接続を確認する。第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
+
+#### 1. 特殊化と極限での cocycle 恒等式
+
+[SpecCauchy.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SpecCauchy.lean)、[SpecApproxCocycle.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/SpecApproxCocycle.lean)、[NormSubMulAddLeOfUltrametricReplace.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormSubMulAddLeOfUltrametricReplace.lean#L23-L113)。U_r=(Z/ℓ^rZ)×、π:U_(r+1)→U_r、κ_r(s)=cyc_r(s)^−1。η_r(x)=val(x)^−e χ_r(x)。r≥1 で val(x) は ℓ 進単元。r=0 は精度0のみを要求し、mod 1 の代表0を単元とは見なさない。係数環 O_c 内に η_r,Y_r があり、|η_(r+1)(x')−η_r(πx')|≤ℓ^−r、|η_r(x cyc_r(s))−θ(s)η_r(x)|≤ℓ^−r。W(s)=θ(s)ρ(s)。
+
+A_r(s)=Σ_x η_r(x)Y_r(s,x) と置くと、fiber push の恒等式から
+A_(r+1)(s)−A_r(s)=Σ_x' [η_(r+1)(x')−η_r(πx')]Y_(r+1)(s,x')。
+整数係数と超距離三角不等式で全 s・成分についてノルム≤ℓ^−r。r'≥r に対する差も≤ℓ^−r。有限係数環 O_c のコンパクト性・完備性で y(s)=lim_r A_r(s)∈O_c²、同じ誤差評価が成立する。Qbar_l 自身の完備性は仮定しない。
+
+ShCoc から A_r(st)=A_r(s)+ρ(s)Σ_x η_r(x)Y_r(t,x κ_r(s))。x'=x κ_r(s) と置換し、差は
+A_r(st)−A_r(s)−W(s)A_r(t)=ρ(s)Σ_x'[η_r(x' cyc_r(s))−θ(s)η_r(x')]Y_r(t,x')。
+全行列成分が整数ノルムなので≤ℓ^−r。極限で y(st)=y(s)+W(s)y(t)。各有限和の連続性と s に一様な近似で y は連続。SpLink は成分1の誤差評価。同時に ρ(s)ρ(t)=ρ(st) を θ(s)θ(t)≠0 から得る。分解群上の下行 ρ(s)_{10}=0、ρ(s)_{11}=ν(s) より (ρ(s)ρ(t))_{11}=ν(s)ν(t)、よって下成分の層は IwSys2 を満たす。
+
+#### 2. 非分岐性を与える無限塔の機構
+
+[UnivNormUnramOfOrderOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/UnivNormUnramOfOrderOf.lean#L199-L343)、[TameShapiroSystemLimitUnramifiedAwayFromL.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/TameShapiroSystemLimitUnramifiedAwayFromL.lean)。q≠ℓ、I 慣性群、J は prime-to-ℓ 型の野生・tame 部分を吸収する部分群、I は J と tame generator γ で位相的に生成される。円分指標は I で自明。Frobenius φ に対し φγφ^−1=γ^N j (j∈J,N=normV q≥2)、φ は J を共役保存する。この局所構造の供給は原典との照合を残す。
+
+各層の J 上 cocycle を平均して余境界化する。有限商の位数 d は ℓ と互いに素なので 1/d は整数ノルム。作用が有限商を通るように開核を選び、その核上の加法的 cocycle は prime-to-ℓ 性で零となることが必要である。原版の exists_open_ker と exists_cob_of_coprime がこの経路を担う。J 上の余境界 v_r,x を引いた γ の残差 a_r(x) を考え、W_o={(ρ(γ)−1)v : v∈V^J} とする。J 上の補正の選択差は V^J に入るため残差の剰余類は well-defined。Frobenius の共役関係と cocycle の等比和から
+a_r(x κ_r(φ)) ≡ T a_r(x) mod W_o,
+T=ρ(φ)^−1 Σ_(i=0)^(N−1)ρ(γ)^i。
+T は W_o を保存する（等比和×(ρ(γ)−1)=ρ(γ)^N−1 と φγφ^−1=γ^N j を使用）。有限次元商上の線形作用 S に対し周期点を固定する共通の正整数 E を取る：S の特性多項式の有限個の根のうち根 of unity の位数の最小公倍数でよい。S^d v=v なら X^d−1 は標数0で重根なしなので周期部分は半単純、S^E v=v。よって a_r の剰余類は x→x κ_r(φ)^E で不変。
+
+Frobenius の円分像 N の有限レベルの位数の ℓ 部分は非有界。仮に ℓ 部分が ℓ^k に有界なら、位数は (ℓ−1)ℓ^k を割り N^((ℓ−1)ℓ^k)−1 が任意の ℓ^r で割れることになり N≥2 に矛盾。tame 版では固定下層を保つ冪 M を使い、u_r^M の位数の ℓ 部分も非有界。有限 fiber 上で u_r^(ME) の巡回軌道を取ると、各軌道和は商空間で o_r 倍の代表値（o_r=order(u_r^(ME))）。代表値の和のノルムは≤1、|o_r| を任意に小さくできる。norm compatibility で同じ下層残差 b がこれらの和に合同だから b は W_o の閉包、有限次元線形部分空間 W_o は閉なので b∈W_o。γ 上でも余境界を調整でき、J と γ の稠密生成・連続性で I 全体で成立する。
+
+通常版の [ShiftedCocycleLimitIntegral.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ShiftedCocycleLimitIntegral.lean#L136-L211) は別の有限生成 O_c 加群による議論を使う。z_r,x=Y_r(−,x)|_I の類を coc/cob に置き、Frob 作用 F[z](s)=W(φ)z(φ^−1 sφ) とする。ShCoc により F[z_r,x]=[z_r,x cyc_r(φ)]、差は W(s)Y_r(φ,x cyc_r(φ))−Y_r(φ,x cyc_r(φ))。同じ fiber 和互換性が成立する。有限生成性および normCompatible_system_frobenius_eq_zero の供給により各層が余境界となる。この二補題の本体は次回追跡し、通常版を tame 版の証明で置換したとはしない。
+
+#### 3. 余境界条件が極限で保存される理由と twist の戻し
+
+tame 版 exists_cob_of_limit は近似補正 v_r の有界性を仮定しない。全 (s,i) の行 a=(W(s)−I)_{i,*} と右辺 f_i(s) の組 (a,f_i(s)) が張る線形部分空間 U⊂Qbar_l³ を考える。各行で f_i(s)−a·v_r→0。有限線形結合でも同じ極限0。もし (0,1)∈U なら定数1→0 の矛盾。よって U を消し (0,1) を消さない線形汎関数 g を取り v_j=−g(e_j,0)/g(0,1) とすれば a·v=f_i(s)。通常版の coboundary_of_padicAlgCl_uniform_approx の呼出しはこの補題と区別する。
+
+[UnramifiedAwayFromLOfTwistedShapiroLimit.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/UnramifiedAwayFromLOfTwistedShapiroLimit.lean)：通常版はまず ρ=θ^−1W に対し y|_I が余境界となることを得る。θ|_I=1 なら W の余境界そのもの。そうでなければ s∈I,θ(s)≠1 を取り、W と ρ の両 cocycle 恒等式を比較すると (1−θ(s)^−1)W(s)y(t)=0 (t∈I)。W(s) 可逆・係数非零ゆえ y(t)=0。従ってこの場合も W の余境界（補正0）。twist の非分岐性を暗黙に仮定しない。
+
+#### 4. tame 系の極限と全悪素点で共通の分母
+
+[TameClassLimitOfNormCompatibleShapiroSystem.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/TameClassLimitOfNormCompatibleShapiroSystem.lean)：a∈Z/ℓ^nZ の添字を固定して A_r(s,a)=Σ_x η_r(x)Yw_r(s,(a,x))。第1節と同じ誤差で Yt(s,a) を得、Yt(st,a)=Yt(s,a)+W(s)Yt(t,a ψ(s))。仮定の Σ_a A_r(s,a)≈P A_r(s)+δ_W b_r を、|P|≤1 により右辺 P y(s)+δ_W b_r に変更しても精度は悪化しない。b_r∈O_c² はコンパクトなので部分列 r_k→∞ と b'∈O_c² を取る。同一部分列を全 s に対して使う。有限和・線形写像の連続性と誤差→0 から Σ_a Yt(s,a)=P y(s)+δ_W b'。b_r 自身が Cauchy であるとは主張しない。
+
+[RatUnramToIntUnram.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RatUnramToIntUnram.lean)：各 q の慣性上 A_s=W(s)−I の行の張る階数で場合分けする。非零な x∈O_c は x u=ℓ^k となる u∈O_c を持つ（x の整関係から非零定数項 a∈Z_l を x の倍数として得、a の単元部分を除く）。階数2では独立な二行 α,β の行列式 D に適用し、D u=ℓ^m。Cramer の公式で ℓ^m v∈O_c²。階数1では非零行 α の j 成分 α_j を選び α_j u=ℓ^m、t_j=u Y_i(s)、他成分0。全行が α の倍数なので A_t t=ℓ^m Y(t)。階数0なら Y=0 で m=0。m は W,c,I のみに依存し、Y や余境界補正 v に依存しない。
+
+[NormSubMulAddLeOfUltrametricReplace.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormSubMulAddLeOfUltrametricReplace.lean#L124-L253) の middle_glue2 は有限集合 S に対し m=max_(q∈S) m_q を固定。tame 系は q≠w,ℓ で ψ,θ が慣性上自明なので第2節で rational coboundary。q∈S は補正に ℓ^(m−m_q) を乗じる。q∉S は W が慣性上恒等のため Yt=0、補正0。y,Yt,b',Y_r の下成分に同じ ℓ^m を掛けるので norm 関係・IwSys2・SpLink は維持。P と u は変更しない。Frob 条件の誤差 Cg n P (u det(W(σ)−1)) もそのまま。最後に [TameOfShCoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/TameOfShCoc.lean) で Yt(s,ofAdd(−a)) と置き、乗法添字 a ψ(s) を加法添字 a−ψ(s) に変換する。負号は Σ_a の全単射と整合する。
+
+**判定。** middle_glue2 の主経路、特殊化の誤差、tame 側 fiber 軌道による非分岐性、補正の極限、階数別の一様分母を再構成した。通常版の有限生成 O_c コホモロジー加群と Frobenius 消滅補題、局所慣性群構造の供給、Siegel 単元分布からの実入力、Pin7 の最終組立は残る。今回も PLAN のみ更新し講義status、manifest、規約は不変。第16回の抽象呼出しを具体化したもので、全数学的残責務の完了判定ではない。
