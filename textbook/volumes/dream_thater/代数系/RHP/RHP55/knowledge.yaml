@@ -1,0 +1,26 @@
+chapter: RHP55
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP15, RHP19, RHP35, RHP36, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50, RHP53, RHP54]
+forward_references: []
+concepts:
+  - id: rh-proof-study.unit-cap-period
+    name: "単位上限付き周期作用素"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.unit-cap-transfer
+    name: "単位上限付き周期の傾き移送"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.signed-local-accounting
+    name: "符号付き局所行列式会計"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.one-shift-period-budget
+    name: "同一周期データによる一シフト予算"
+    kind: theorem
+    introduction: formal
+    requires: []
