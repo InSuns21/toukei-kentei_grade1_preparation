@@ -8,7 +8,7 @@ learning_objectives: ["行列積のスライスと読み取り条件を理解す
 definitions: [{"id":"ATG30-DEF-01","name":"二段階回路の制限付き読み取り"}]
 theorems: [{"id":"ATG30-LEM-01","name":"二段階回路のスペクトル価格上界"},{"id":"ATG30-LEM-02","name":"二乗指数による遷移選択"}]
 canonical_examples: ["二次元の読み取りスライス","二乗指数の遷移選択","混合基数の桁上がり"]
-problem_patterns: ["ATG30-A01","ATG30-A02","ATG30-A03","ATG30-A04","ATG30-B01","ATG30-B02","ATG30-B03","ATG30-C01","ATG30-B04","ATG30-C02"]
+problem_patterns: ["ATG30-A01","ATG30-A02","ATG30-A03","ATG30-A04","ATG30-B01","ATG30-B02","ATG30-B03","ATG30-B04","ATG30-C01","ATG30-C02"]
 past_exam_alignment: []
 integrated_exam_problems: []
 exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
