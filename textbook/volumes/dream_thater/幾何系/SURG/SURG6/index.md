@@ -38,7 +38,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-直交分解の写像 $(u,v)\mapsto di(u)+v$ は各点で線形同型です。逆は接空間と法空間への直交射影なので滑らかです。従って第一式が成立します。別の余次元 $\ell$ の埋め込みの法束を $\nu_j$ とすると、
+接束と法束の直和から周囲の自明束への写像 $(u,v)\mapsto di(u)+v$ は各点で線形同型です。逆は接空間と法空間への直交射影なので滑らかです。従って第一式が成立します。別の余次元 $\ell$ の埋め込みの法束を $\nu_j$ とすると、
 
 $$
 \nu_i\oplus\varepsilon^{n+\ell}
@@ -48,7 +48,7 @@ $$
 
 よって安定同値です。これは [ベクトル束の安定同値](../../HTOP/HTOP13/index.md#def-htop13-stable) の条件そのものです。
 
-連結な $M$ について [安定束と被約群の対応](../../HTOP/HTOP13/index.md#thm-htop13-reduced) により、$\nu_i$ の安定類は $[\nu_i]-[\varepsilon^k]$ に対応します。直交分解をKO群に移して
+連結な $M$ について [安定束と被約群の対応](../../HTOP/HTOP13/index.md#thm-htop13-reduced) により、$\nu_i$ の安定類は $[\nu_i]-[\varepsilon^k]$ に対応します。この直和同型をKO群に移して
 
 $$
 [TM]+[\nu_i]=[\varepsilon^{n+k}]
@@ -174,7 +174,7 @@ $S^4\subset\mathbb R^5$ の法束の階数と $TS^4\oplus\varepsilon^1$ を求�
 <!-- solution-start -->
 **詳細解答**
 
-法空間は各点で $\mathbb R x$ なので階数1、単位法線 $x$ が標構です。[安定法束の一意性](#thm-surg6-normal-unique) の直交分解により $TS^4\oplus\varepsilon^1\cong\varepsilon^5$ です。
+法空間は各点で $\mathbb R x$ なので階数1、単位法線 $x$ が標構です。[安定法束の一意性](#thm-surg6-normal-unique) の接束と法束の直和同型により $TS^4\oplus\varepsilon^1\cong\varepsilon^5$ です。
 <!-- solution-end -->
 
 <a id="ex-surg6-a02"></a>
@@ -225,7 +225,7 @@ $n\ge1$ とします。球面の一座標反射 $f:S^n\to S^n$ は標構付き�
 
 - Level: B
 
-同じ $M^6$ を余次元4と7で埋め込んだ法束を $E,F$ とします。接束の直交分解から安定同型を構成してください。
+同じ $M^6$ を余次元4と7で埋め込んだ法束を $E,F$ とします。接束と法束の直和が自明束となることから安定同型を構成してください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -244,7 +244,7 @@ $TM\oplus E\cong\varepsilon^{10}$、$TM\oplus F\cong\varepsilon^{13}$ です。�
 <!-- solution-start -->
 **詳細解答**
 
-[安定法束の一意性](#thm-surg6-normal-unique) の直交分解から $p(TM)p(\nu_M)=1$ です。法同型は安定同型なので[実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) により $p(\nu_M)=f^*p(\xi)$。次数4の部分は $p_1(TM)+f^*(2u)=0$ です。よって $p_1(TM)=-2f^*u$ です。
+[安定法束の一意性](#thm-surg6-normal-unique) の接束と法束の直和同型から $p(TM)p(\nu_M)=1$ です。法同型は安定同型なので[実束の Pontryagin・Euler 直和公式](../../GBG/GBG24/index.md#prop-gbg24-sum) により $p(\nu_M)=f^*p(\xi)$。次数4の部分は $p_1(TM)+f^*(2u)=0$ です。よって $p_1(TM)=-2f^*u$ です。
 <!-- solution-end -->
 
 <a id="ex-surg6-b03"></a>
