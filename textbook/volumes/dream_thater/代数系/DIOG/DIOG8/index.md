@@ -10,11 +10,19 @@
 
 整数環上の有限生成加群 $M$ を $K$ ベクトル空間 $V$ の部分加群とし、$K$ 係数で生成すると $V$ 全体になるとします。これが整数構造です。$V$ の次元 $r>0$ が加群の階数です。無限素点 $\sigma$ ごとに、実または複素の空間 $V_\sigma=V\otimes_{K,\sigma}K_\sigma$ を取ります。ここで $K_\sigma$ は実素点では $\mathbb R$、複素素点では $\mathbb C$ です。
 
-内積は基底を選べば行列 $G_\sigma$ で表せます。実素点では正定値対称行列、複素素点では正定値Hermitian行列（共役転置が自分に等しい行列）を用い、$z^*G_\sigma z>0$ が非零 $z$ で成立するようにします。複素共役のもう一方では共役された行列を使う規約です。これにより長さは $\|z\|_\sigma=\sqrt{z^*G_\sigma z}$ となります。
+各素点で基底 $e_1,\ldots,e_r$ を選び、内積を第一変数について共役線形、第二変数について線形とします（実素点では共役は恒等写像です）。Gram行列 $G_\sigma=(\langle e_i,e_j\rangle_\sigma)_{i,j=1}^r$ は基底ベクトル同士の内積を並べた行列です。ベクトルの座標列を $z=(z_i)_i$、$w=(w_j)_j$ と書くと、内積の線形性から
+
+$$
+\left\langle\sum_i z_i e_i,\sum_j w_j e_j\right\rangle_\sigma
+=\sum_{i,j}\overline{z_i}w_j\langle e_i,e_j\rangle_\sigma
+=z^*G_\sigma w.
+$$
+
+ここで $z^*$ は共役転置です。逆にこの式で内積を作るには、共役対称性と正定値性を確かめればよいことが分かります。実素点では正定値対称行列、複素素点では正定値Hermitian行列（共役転置が自分に等しい行列）を用い、$z^*G_\sigma z>0$ が非零 $z$ で成立するようにします。複素共役のもう一方では共役された行列を使う規約です。これにより長さは $\|z\|_\sigma=\sqrt{z^*G_\sigma z}$ となります。
 
 この組は[RHP18の数体上のHermitian格子](../../RHP/RHP18/index.md#def-rhp18-hermitian-lattice)です。全複素埋め込みを使う表現では、実埋め込みについて共役不変な実部分空間を取り、非実埋め込みでは共役対の一方を選びます。残りの計量は共役条件で決まるので、同じ情報を表しています。以下、この格子を $\overline M$ と書きます。
 
-**例**：$K=\mathbb Q,\ V=\mathbb Q^2,\ M=\mathbb Z^2$ とし、唯一の無限素点で $G=\operatorname{diag}(4,9)$ とします。二つの標準整数ベクトルで $V$ を生成し、内積は対称です。非零の実ベクトル $(a,b)$ に対し $4a^2+9b^2>0$ なので正定値です。複素素点はありません。長さは標準基底でそれぞれ2と3です。
+**例**：$K=\mathbb Q,\ V=\mathbb Q^2,\ M=\mathbb Z^2$ とし、唯一の無限素点で $G=\operatorname{diag}(4,9)$ とします。$\operatorname{diag}$ は指定した値を対角に並べ、非対角成分を0とした行列です。$M$ は二つの標準整数ベクトルで有限生成され、それらは $V$ の $\mathbb Q$ 基底です。上の座標表示で内積は $\langle (a,b),(c,d)\rangle=4ac+9bd$ となり、対称かつ双線形です。非零の実ベクトル $(a,b)$ に対し $4a^2+9b^2>0$ なので正定値です。複素素点はなく、実埋め込みでの複素化のGram行列は実成分なので共役条件も満たします。長さは標準基底でそれぞれ2と3です。
 
 整数構造が本当に実空間の格子になることも確かめましょう。$M$ から $K$ 基底 $e_1,\ldots,e_r$ を選び、$N=\bigoplus_i Re_i$ とします。$M$ の有限生成元の基底座標は $K$ に属し、共通の正整数 $a$ を掛ければすべて $R$ に入ります。従って
 $$
@@ -37,7 +45,15 @@ c_K=2^{-r_2}\sqrt{|D_K|}.
 $$
 $D_K$ は[数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant)です。何も計量を変えていない $R^r$ の共体積は $c_K^r$ なので、これを基準に比を取ります。共体積が小さければ次数が大きくなるよう、対数に負号を付けます。
 
-[RHP18のArakelov次数](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree)は、整数構造の指数と各埋め込みのGram行列から定義されます。本講では自然対数の値を $\ln 2$ で割った底2の値を $\widehat{\deg}(\overline M)$ とします。数体を越えた比較には、さらに数体次数で割った量が便利です。
+[RHP18のArakelov次数](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree)は、整数構造の指数と各埋め込みのGram行列から定義されます。本講では自然対数の値を $\ln 2$ で割った底2の値を $\widehat{\deg}(\overline M)$ とします。第1節で選んだ自由部分加群 $N=\bigoplus_i Re_i$ に対し、指数 $I=|M/N|$ は剰余類の個数です。実埋め込みを一度、非実埋め込みを共役対ごとに二度数えるので、次数公式は
+
+$$
+\widehat{\deg}(\overline M)=
+\log_2 I-\frac12\sum_{\sigma\ {\rm real}}\log_2\det G_\sigma
+-\sum_{\tau\ {\rm complex}}\log_2\det G_\tau.
+$$
+
+ここで $G_\sigma$ は $N$ を生成する $K$ 基底に関するGram行列です。正定値性によって行列式は正なので対数が定義されます。数体を越えた比較には、さらに数体次数で割った量が便利です。
 
 <a id="def-diog8-degree"></a>
 
@@ -54,7 +70,12 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog8-degree -->
-**定義の確認**：先の $\mathbb Q$ 上の格子では標準基底が整数構造を生成するので指数は1、Gram行列式は36です。RHP18の次数公式を底2に直すと次数は $-\frac12\log_2 36=-\log_2 6$ です。数体次数は1なので正規化次数も $-\log_2 6$ になります。
+**定義の確認**：先の $\mathbb Q$ 上の格子では標準基底が整数構造を生成するので $N=M$、$I=1$ です。第1節で正定値性まで確かめたGram行列の行列式は $4\cdot9=36$ です。[Arakelov次数の定義](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree) を実素点一つに適用すると
+
+$$
+\widehat{\deg}(\overline M)=\log_2 1-\frac12\log_2 36=-\log_2 6.
+$$
+数体次数は1なので正規化次数も $-\log_2 6$ になります。
 <!-- definition-example-end -->
 
 <a id="ref-diog8-covolume"></a>
@@ -72,13 +93,19 @@ $$
 
 既に $N\subseteq M\subseteq a^{-1}N$ を示したので $I$ は有限です。標準計量において $N$ の像は $r$ 個の整数環格子の直積で共体積 $c_K^r$ です。
 
-実素点で内積行列 $G$ を使うとき、正定値性から計量に関するGram–Schmidtの操作が可能です。基底から既に作った直交規格化ベクトルへの成分を除きます。
+実素点で内積行列 $G$ を使うとき、正定値性から計量に関するGram–Schmidtの操作が可能です。基底から既に作った直交規格化ベクトル $u_i$（$i<j$）への成分を除きます。
 $$
 v_j=e_j-\sum_{i<j}\langle u_i,e_j\rangle u_i.
 $$
 $v_j$ は基底の一次独立性により非零です。正の長さで割り、$u_j=v_j/\|v_j\|$ とします。
 
-元の基底座標から規格化基底座標への変換行列を $T$ とすると、内積の一致から
+元の基底座標から規格化基底座標への変換行列を $T$ とします。すなわち $e_j=\sum_i u_iT_{ij}$ です。規格化基底では $\langle u_i,u_k\rangle=\delta_{ik}$（$i=k$ なら1、そうでなければ0）なので、実の場合は
+
+$$
+G_{jk}=\langle e_j,e_k\rangle=\sum_i T_{ij}T_{ik}.
+$$
+
+従って
 $$
 G=T^{\mathsf T}T,\qquad
 (\det T)^2=\det G.
@@ -135,7 +162,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（傾きによる短いベクトル評価）**
 >
-> 数体 $K$ 上の階数 $r>0$ の Hermitian 格子 $\overline M$ を取る。$n=[K:\mathbb Q]$、$N=nr$ とし、無限素点の長さの二乗の和の平方根を $\|x\|_W$ とする。このとき非零 $x\in M$ が存在して
+> 数体 $K$ 上の階数 $r>0$ の Hermitian 格子 $\overline M$ を取る。$n=[K:\mathbb Q]$、$N=nr$ とし（この節の $N$ は実次元）、無限素点の長さの二乗の和の平方根を $\|x\|_W$ とする。$c_K=2^{-r_2}\sqrt{|D_K|}$ は標準計量の整数環の共体積、$\mu(\overline M)=\widehat{\deg}(\overline M)/(nr)$ は底2の正規化傾きとする。このとき非零 $x\in M$ が存在して
 >
 $$
 \|x\|_W\le \sqrt{N}\,c_K^{1/n}2^{-\mu(\overline M)}
@@ -213,7 +240,7 @@ $K=\mathbb Q(i)$、$M=\mathcal O_K$、$\|z\|=2|z|$ のとき次数、正規化�
 <!-- solution-start -->
 **詳細解答**
 
-複素素点一つ、$n=2,r=1$ です。行列 $G=(4)$ なので [次数公式](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree) の複素項は $-\log_2 4=-2$ です。正規化次数は $-2/2=-1$、傾きも $-1$ です。
+複素素点一つ、$n=2,r=1$ です。標準基底 $1$ が $M$ を生成するので指数は1です。長さが $2|z|$ であることから内積は $4\overline z w$、行列 $G=(4)$ なので [次数公式](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree) の複素項は $-\log_2 4=-2$ です。正規化次数は $-2/2=-1$、傾きも $-1$ です。
 <!-- solution-end -->
 
 <a id="ex-diog8-a04"></a>
@@ -269,7 +296,13 @@ $\mathbb Q$ 上の $M=\mathbb Z^2$、計量 $G=\begin{pmatrix}5&1\\1&1\end{pmatr
 <!-- solution-start -->
 **詳細解答**
 
-二次形式は $5a^2+2ab+b^2=4a^2+(a+b)^2$ で非零なら正です。行列式 $5-1=4$ なので共体積2、次数 $-1$、傾き $-1/2$。定理の上界は $\sqrt2\cdot2^{1/2}=2$ です。$(0,1)$ の長さの二乗は1なので長さ1で上界を満たします。
+対称行列であり、座標列 $(a,b)^{\mathsf T}$ に対する二次形式は
+
+$$
+5a^2+2ab+b^2=4a^2+(a+b)^2
+$$
+
+です。右辺が0なら $a=0$ かつ $a+b=0$ なので $b=0$ です。従って正定値です。行列式 $5-1=4$ より [共体積による次数の計算](#ref-diog8-covolume) で共体積は $\sqrt4=2$、次数は $-\log_2 2=-1$、[傾き](../../RHP/RHP18/index.md#def-rhp18-slope) は $-1/2$ です。[短いベクトル評価](#thm-diog8-short-vector) の上界は $\sqrt2\cdot2^{1/2}=2$ です。$(0,1)$ の長さの二乗は1なので長さ1で上界を満たします。
 <!-- solution-end -->
 
 <a id="ex-diog8-c01"></a>
@@ -283,7 +316,7 @@ $\mathbb Q$ 上の $M=\mathbb Z^2$ と計量 $G=\operatorname{diag}(s^2,s^{-2})$
 <!-- solution-start -->
 **詳細解答**
 
-$s>0$ なので二つの固有値は正です。行列式は1なので共体積も1となり、[共体積による次数の計算](#ref-diog8-covolume) と [傾き](../../RHP/RHP18/index.md#def-rhp18-slope) はともに0です。
+$s>0$ であり、非零の実座標列 $(a,b)^{\mathsf T}$ に対し $s^2a^2+s^{-2}b^2>0$ です。対称かつ正定値で、行列式は $s^2s^{-2}=1$ なので共体積も1となり、[共体積による次数の計算](#ref-diog8-covolume) と [傾き](../../RHP/RHP18/index.md#def-rhp18-slope) はともに0です。
 
 非零整数対 $(a,b)$ の長さの二乗は
 $$
