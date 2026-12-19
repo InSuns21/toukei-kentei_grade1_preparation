@@ -2,7 +2,7 @@ id: DIOG11
 title: "Schmidt部分空間定理"
 volume: foundations
 status: supplementary
-prerequisites: [DIOG3, DIOG10]
+prerequisites: [DIOG3, DIOG10, FLD0]
 official_scope: []
 learning_objectives:
   - "局所線形形式積の不変性と独立性を確認する"
@@ -12,6 +12,7 @@ learning_objectives:
 definitions:
   - { id: DIOG11-DEF-01, name: "局所線形形式積" }
   - { id: DIOG11-DEF-02, name: "ねじれ高さ" }
+  - { id: DIOG11-DEF-03, name: "真の線形部分空間" }
 theorems:
   - { id: DIOG11-THM-01, name: "Schmidt部分空間定理" }
   - { id: DIOG11-THM-02, name: "パラメータ付き部分空間定理" }
