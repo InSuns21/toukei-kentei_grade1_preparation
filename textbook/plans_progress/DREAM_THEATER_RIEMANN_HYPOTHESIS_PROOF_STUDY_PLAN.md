@@ -753,3 +753,91 @@ exp(T)≤A ht(h)^{k₁} を代入し ||θ|| qht(g)^{N₁}≤K' p(f) ht(h)^{k₁(
 
 判定：第8回の積分展開に対する測度比例の正・有限性、格子和の積分比較、full-rank の小行列式による任意減衰、通常・特殊の収束指数と実供給入口を再計算。第三者独立査読と外部Lean全再ビルドは完了条件外。講義本文・manifest・共有規約に変更なし。
 
+### 2026-12-19 横断監査第11回：同時補助素点・双対Selmerの有限レベル評価・二次障害
+
+固定版40e56babの PatchingModules を第7回から継続する。有限レベルで一様な増加率・障害上界を得ることと、全双対Selmer群が零になることは異なる。後者を仮定または結論として追加しない。記号 A=K[[t]], Q=|K|, A_e=A/(t^e) とし、K は標数ℓの有限体、Q>1。
+
+#### 1. Choice：複数の変形点に共通する有限検出集合
+
+[Choice.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/Choice.lean) は有限個の NP x_i に対して S={σ∈Γ' | 全 i で charpoly(ρ_i(σ)) が分離的} を作り、Det.omDense の稠密性、detection、Det.detFin を順に用いる。[DetFin.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/DetFin.lean) では DD(A,g) を A⊕A^g⊕A^g⊕A（階数2g+2）と同定。adically continuous な twisted cocycle の A 加群 Zb は Det.matFg により有限生成。各 σ の評価 f_σ(z)=η(tr(z(σ)ρ₁(σ))) は A 線形。B=∩_{σ∈S}ker f_σ とし、Det.finSub は有限 T⊂S の評価が零ならある s≥0 で t^s z∈B を与える。全 σ で t^s f_σ(z)=0、A は整域なので f_σ(z)=0。従って S での検出性が有限 T に移る。有限集合 T_i の和集合 T は全点で検出性を保つ。Det.onePt の各点から得た非零 d_i の積 d=∏d_i は非零かつ全 d_i で割り切れるので、共通 d で係数拡大・固有値分解・階数条件を揃える。別々の補助素点を選んで後から同一視する議論ではない。
+
+#### 2. ArPl：Frobenius の向き、補助素点の同時近似、有限性
+
+[ArPl.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/ArPl.lean) は PhiCond を phiGS から得て、hEx の開正規部分群 H と frat の W_N⊂H を用いる。sg_j の持ち上げ g_j は cycZ(g_j)=1。ρ:G_L→Γ として U_N=ρ⁻¹(W_N)∩ker(cycMod_N) は開部分群。chebFam に g_j⁻¹ と除外集合 S を渡し、相異なる v_{Nj}、上の w_{Nj}、分解群の算術 Frobenius σ_{Nj} を選ぶ。σ_{Nj}g_j∈U_N と cycMod_N(g_j)=1 より cycMod_N(σ_{Nj})=1。円分指標の Frobenius 公式から Norm(w_{Nj})≡1 mod ℓ^N。原版の ph は σ_{Nj}⁻¹ であり、p(ph)sg_j⁻¹=ρ(σ_{Nj})⁻¹ρ(g_j)⁻¹=(ρ(g_j)ρ(σ_{Nj}g_j)ρ(g_j)⁻¹)⁻¹∈W_N。正規性で近似が保存される。算術・幾何 Frobenius を逆に置換しない。tame 生成元 ta と p の kernel に対して kerLe は p(ta)=1、ker p⊂closure(normalClosure(ta)∨PL)、(ta^Norm)⁻¹ph⁻¹ta ph∈PL を供給する。
+
+[HomBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/HomBound.lean)：H_N=p⁻¹H なら全射 p により [Γ_N:H_N]=[Γ:H]。連続指標 H_N→Z/ℓ の値を q 個の ta_j と剰余類代表の共役上で記録する。評価が同じ二指標の差は全共役で零、PL と閉包でも零となるので ker p を殺し H に降下する。降下の連続性はコンパクト Hausdorff 商と開核で得る。従って
+
+    |HomL(H_N)| ≤ |HomL(H)| ℓ^(q[Γ:H]).
+
+これは各 N の有限性と明示的上界であって、Selmer 群消滅を主張しない。chebFam、frat、kerLe、hEx の上流の証明は残る。
+
+#### 3. 双対一次コホモロジーと B1 の評価
+
+[DualN.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/DualN.lean)：m を固定し N を十分大きくする。双対係数表現 rep' で ta の作用は自明。局所条件を満たす cocycle z には ph,ta の双方で同じ余境界元 Y が存在するので z(ta)=0。複素共役 c に対する z(c)=0 の規格化を行い、descend で base の TwZ に写す。ph の表現行列が sg と一致する精度で R=ρ₁(sg) と置くと
+
+    z(sg)R=(RYR⁻¹−Y)R=RY−YR,
+    tr(z(sg)R)=0.
+
+η 成分の評価も零。c で規格化した cocycle の集合から検出条件付き TwZ への単射は descend と polZ の G₀ および c での再構成から得る。規格化した余境界から base TwB への全射も確認。Z を局所条件付き cocycle、Z₀={z∈Z|z(c)=0}、B を余境界、B₀={b∈B|b(c)=0} とすると cCount の等式 |Z| |B₀|=|Z₀| |B|。ℓ≠2 の仮定を使用する。検出付き評価から |Z₀|≤Q^C |B₀|、零余境界があるので |B₀|>0、従って |Z|≤Q^C |B|。量化は ∃C ∀m ∀ᶠN であり、一つの N が全 m に通用することは求めていない。
+
+[OneLevel.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/OneLevel.lean) と [W1BoundArithmeticRankTwo.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/EpsilonEtaMatrices/W1BoundArithmeticRankTwo.lean) の B1 で ν=nu(n,x.a,k.g)、d=[L⁺:Q]、∑_v d'_v=∑_v dv_v=d。ℓ 上の局所指数 e_v=m[n(d'_v+1)+ν(1+dv_v)]+C_v、補助素点 j の指数 f_j=mn+C_j、Option.none の指数 c₀ とすると
+
+    c₁+c₂+Σ_v e_v+Σ_j f_j+c₀
+      = m(nd+nq)+C + m(n+ν)|L.Vl|+mνd,
+    C=c₁+c₂+c₀+Σ_v C_v+Σ_j C_j.
+
+OneLevel の hP が局所側の Q^{m(n+ν)|L.Vl|}、hfixP が実無限素点側の Q^{mνd} を供給する。Greenberg–Wiles と双対側上界を組み合わせ、共通因子 Q^{m(n+ν)|L.Vl|+mνd}>0 を cancel_pow で除く。B1 の指数 nd+nq を再現した。対角・実素点の因子を無断で捨てていない。ここで B1 を一般の tangent 次元の等式と読み替えない。
+
+#### 4. 基準 Selmer 群と補助レベルの増加率
+
+[ImgCard.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ImgCard.lean) の sel0：基準レベルの SelZ は k.κ の g=k.g 個の生成元と余境界 Bd を用い、truncated locally constant matrix solutions の有限性・有限誤差 C₀ を与える定理へ接続する。各係数は A_e で Q^e 通り、g 個で Q^{ge} 通り。|SelZ|≤|Bd|Q^{ge+C₀} と |Sel||Bd|≤|SelZ| を合わせる。|Bd|≥1 なので |Sel₀|≤Q^{ge+C₀}。truncated solution 定理の内部全証明は未監査。
+
+[ExistsCore.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ExistsCore.lean) の selN：cocycle の式 z(gh)=z(g)+ρ(g)z(h) から、ρ(u)=1 のとき
+
+    z(u^k)=k z(u),   z(gug⁻¹)=ρ(g)z(u).
+
+前者は帰納法、後者は z(g)+ρ(g)z(g⁻¹)=0 を引く。係数 M は有限で ℓM=0、action と z が同時に自明な開正規核 U を coc_ker で作る。PL の power 条件によってある k で ρ(g^{ℓ^k})=1 なら z(g^{ℓ^{k+1}})=ℓ z(g^{ℓ^k})=0。従って PL⊂U。ta の作用は自明で z(ta) は余境界を変えても不変。tame 関係と Norm≡1 mod ℓ より
+
+    ρ(ph⁻¹)z(ta)=z(ph⁻¹ta ph)
+      =z(ta^Norm)=Norm·z(ta)=z(ta).
+
+ph を sg へ近似する精度で、z(ta) は ρ(sg) と可換な odd block 行列。分離固有値をもつ ρ(sg) は K((t)) 上で odd block の可換元を零にする（block ごとの固有値が互いに素）。odd_kill の分母除去で非零 d が得られ、d=unit·t^s と書くと A_e の可換元の各成分は t^s に殺される。|ker(t^s:A_e→A_e)|=Q^{min(s,e)}≤Q^s、成分 n² 個から fix_count の Q^{sn²}。
+
+Sel→∏_j{許容される z(ta_j)} の線形評価の核では全 ta_j で z=0、U の正規性・閉性と kerLe により ker p⊂U。よって基準 G₀ に cocycle が降下する。th_sel で局所条件も戻す。核は基準 Sel の像、像は上記有限集合に含まれるので |Sel_N|≤|Sel₀|Q^{C_N}、C_N は e,m,N に依存しない定数（∑_j の固定上界）。ここまでで Sel の増加率を抑えるが、消滅は結論しない。
+
+#### 5. 局所不変元・双対 Hom・H² の大きさ
+
+[H0LocalCardBoundedOfClsKerLeKer.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/H0LocalCardBoundedOfClsKerLeKer.lean)：各異なる局所指標 ψ_i,ψ_j に対しある g で b_ij=ψ_i(g)/ψ_j(g)−1≠0。有限個の積 d₀≠0。上三角 B,B' について (BZB')_ij=Σ_{a≥i,b≤j} B_ia Z_ab B'_bj。i>j では (a,b)≠(i,j) の項は a−b>i−j。gap が大きい成分から帰納し、(BZB'−Z)_ij=0 を用いて b_ij を掛けるごとに一段消滅させる。d₀^n が全 strictly lower 成分を殺す。d₀^n=unit·t^s なら前節の torsion cardinal で各成分≤Q^s。原版はこの方法で e に依存しない Ch を取る。distinct characters の仮定が必要。[DualBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/DualBound.lean) は G' の像の span が t^s を掛けた elementary matrix を含むこと、ε=1 の G' に対して双対 f が左・右作用を交換することから t^s M を殺す。従って f は有限個の低次係数の値で決まり、原版の上界 Q^{Cd} を得る。span 条件自体は NP の入力である。
+
+[OdCount.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/OdCount.lean) の count：D.M は off-diagonal odd block の係数加群。r=a(n−a) と置き N₀=|A_e|^r、|M|=N₀²。複素共役は負転置によって2ブロックを交換し不変元は一方のブロックで決まるので |M^{c}|=N₀。大域 Euler 標数は |H¹|=|H⁰||H²|N₀^d。ℓ 上の局所 Euler 標数は |H¹(Q_v)|=|H⁰(Q_v)||H²(Q_v)|N₀^{dv_v}、ℓ 外は指数0と不分岐局所条件を使う。∑dv_v=d を用いて共通因子を消す。count と hC.ck により
+
+    |H2LocalConditions_e| ≤ |Sel_e| · ∏_{v|ℓ}|H⁰(Q_v)| · |Ck2_e|,
+    |Ck2_e| ≤ |Hom_Γ(M,ZMod ℓ(cyc))| ≤ Q^{Cd}.
+
+CardKerRange の有限加群の像・核の評価と CohAx の全供給は別の責務。これに前節までの上界を代入して |H2LocalConditions_e|≤Q^{ge+C₀+C_N+Ch|L.Vl|+Cd}。
+
+#### 6. 二次障害の有限レベル比較と primitive relation
+
+[AmMaps.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/AmMaps.lean)：0≤e≤m で 2 本の完全列
+
+    0→A_(m−e) --t^e→ A_m → A_e→0,
+    0→A_e --t^(m−e)→ A_m → A_(m−e)→0
+
+を作る。乗法写像の単射性は t^e a∈(t^m) iff a∈(t^(m−e))、射影の核は対応するイデアル。二本の射影 r と挿入 f の合成 f∘r=t^e。[ObstructionBoundOfDuality.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ObstructionBoundOfDuality.lean) ではこの合成を H=H2LocalConditions_m に移す。H'=H2LocalConditions_(m−e)、H''=H2LocalConditions_e として exactMid、odLam と大域 H² の onto 条件により ker g⊂im f、cokerBound により |H'/im r|≤|Ck2_e|。R=t^e H⊂im f なので
+
+    |H/R| = |H/im f|·|im f/R|
+           ≤ |H''|·|H'/im r|
+           ≤ |H''|·|Ck2_e|
+           ≤ Q^{ge+C},
+
+C=C₀+C_N+Ch|L.Vl|+2Cd。Cd が二回現れるのは二次余核の評価が二箇所にあるため。全域にわたる短完全列を仮定していない。
+
+[GenTrick.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/GenTrick.lean)：有限 A 加群 H が t^m で殺され、全 0≤e≤m に対し |H/t^eH|≤Q^{ge+C} とする。任意の ξ₁,…,ξ_(g+1)∈H に対し少なくとも一つの c_i が単元で t^C Σ c_i ξ_i=0 を示す。m≤C なら任意の一つに係数1を取ればよい。m>C なら e=C+1。N=Σ Aξ_i、φ:A^(g+1)→N。primitive relation がないと仮定する。φ(d)∈t^eN に対し φ(d)=t^eφ(d₀)。もし v=min_i ord_t d_i<e なら d=t^v d'、d' は primitive。t^vφ(d'−t^(e−v)d₀)=0 で、括弧は e−v≥1 より primitive のまま、v≤C より t^C でも零となり矛盾。従って d∈t^e A^(g+1)、A_e^(g+1)→N/t^eN は単射。有限加群の乗法 t^e の核と余核の濃度が等しいことから
+
+    Q^{(g+1)e} ≤ |N/t^eN| = |N[t^e]|
+       ≤ |H[t^e]| = |H/t^eH| ≤ Q^{ge+C}.
+
+e=C+1 と Q>1 に矛盾。これが obstructionBoundOfDuality の genTrick に与える代数的根拠。最後に transl でこの関係を second coboundary として Ψ に戻す。B2 は二次障害の bounded relation であって H²=0 ではない。PfromAut は ArPl、Choice、BoundW1Arithmetic、TaylorWilesObstructionBound を実際に渡して pFromAut_of を適用する。
+
+判定：同時補助素点の選択と規格化、双対 cocycle の trace 検出、有限レベルの増加率、Euler 標数を使う指数の相殺、局所不変元と双対 Hom の一様評価、二次障害の primitive relation を原版経路に沿って再計算した。残るのは detection/Det.matFg、Chebotarev と開核の上流構成、CohP/CohAx、truncated solution、odd dual の span 供給、exactMid/odLam/cokerBound/transl および raw 以降の整合を閉じる作業。Kato の解析的非零性と同一許容データ構成も未解消。PCVB-V15/D-11、D-9 を全面的に解消したとはしない。第三者独立査読・外部 Lean 全再ビルドは完了条件外、同一担当者による再計算・別観点再読は維持。講義本文・manifest・共有規約を変更しない。
+
