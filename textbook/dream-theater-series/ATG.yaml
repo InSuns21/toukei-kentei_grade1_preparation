@@ -86,11 +86,11 @@ chapters:
     title: "開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価"
   - id: ATG21
     path: textbook/volumes/dream_thater/計算系/ATG/ATG21
-    status: planned
+    status: completed
     title: "有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳"
   - id: ATG22
     path: textbook/volumes/dream_thater/計算系/ATG/ATG22
-    status: planned
+    status: completed
     title: "正確な置換呼出しへの還元：local distance testの契約"
   - id: ATG23
     path: textbook/volumes/dream_thater/計算系/ATG/ATG23

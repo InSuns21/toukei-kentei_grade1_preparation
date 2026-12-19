@@ -1,0 +1,30 @@
+chapter: ATG21
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG20","ATG17"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.bounded-task
+    name: "有界符号付きタスク"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有界符号付きタスク）"]
+    requires: ["arithmetic-tensor.trivalent-program"]
+  - id: arithmetic-tensor.task-compression
+    name: "指定精度圧縮のタスク契約"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（指定精度圧縮のタスク契約）"]
+    requires: ["arithmetic-tensor.bounded-task","arithmetic-tensor.load-halving","arithmetic-tensor.unique-check-extension"]
+  - id: arithmetic-tensor.sparse-compaction
+    name: "線形時間の疎な詰め替え"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（線形時間の疎な詰め替え）"]
+    requires: []
+  - id: arithmetic-tensor.sort-lifting
+    name: "短い整列器の長さ拡張"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（短い整列器の長さ拡張）"]
+    requires: []

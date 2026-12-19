@@ -21,3 +21,5 @@
 18. [ATG18 置換時の精度伝播：局所置換を積にしたときの誤差・分母上界](textbook/volumes/dream_thater/計算系/ATG/ATG18/index.md)
 19. [ATG19 内部wireの圧縮：指定精度とエネルギーの減少](textbook/volumes/dream_thater/計算系/ATG/ATG19/index.md)
 20. [ATG20 開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価](textbook/volumes/dream_thater/計算系/ATG/ATG20/index.md)
+21. [ATG21 有界タスクへの分割とレコードの照合・整列：サイズ・精度台帳](textbook/volumes/dream_thater/計算系/ATG/ATG21/index.md)
+22. [ATG22 正確な置換呼出しへの還元：local distance testの契約](textbook/volumes/dream_thater/計算系/ATG/ATG22/index.md)
