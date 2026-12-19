@@ -166,11 +166,11 @@ chapters:
     title: "面積離散性・AdS境界の状態数"
   - id: AQG41
     path: textbook/volumes/dream_thater/物理系/AQG/AQG41
-    status: planned
+    status: completed
     title: "Lorentz型トレースと面積則"
   - id: AQG42
     path: textbook/volumes/dream_thater/物理系/AQG/AQG42
-    status: planned
+    status: completed
     title: "1ループ行列式と熱核"
   - id: AQG43
     path: textbook/volumes/dream_thater/物理系/AQG/AQG43
