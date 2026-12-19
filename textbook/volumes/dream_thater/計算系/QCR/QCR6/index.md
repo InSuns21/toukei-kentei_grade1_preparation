@@ -196,7 +196,7 @@ $$
 \le m.
 $$
 
-種は独立一様なので、鍵と種の直交ブロックごとの差のトレースノルムは $\mathbb E_F\sum_j\|D_{F,j}\|_1$ です（ブロックごとに固有値を集めます）。出力と種についてそれぞれCauchy–Schwarz不等式を適用し、
+種は独立一様なので、鍵と種の直交ブロックごとの差の [有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は $\mathbb E_F\sum_j\|D_{F,j}\|_1$ です（ブロックごとに固有値を集めます）。出力と種についてそれぞれCauchy–Schwarz不等式を適用し、
 
 $$
 2\delta\le\mathbb E_F\sum_j
