@@ -1,0 +1,23 @@
+id: QCR8
+title: "エンタングルメント型・device independent QKD"
+volume: foundations
+status: supplementary
+prerequisites: [QCR7, QINF16]
+official_scope: []
+learning_objectives:
+  - "もつれ対とBell検査を組み合わせた鍵配送の設定を計算できる"
+  - "装置非依存模型の信頼仮定と破れた場合の反例を説明できる"
+  - "無信号表の周辺バイアス上界からEveの推測確率を評価できる"
+  - "独立試行での有限鍵評価を証明し一般の逐次模型との違いを説明できる"
+definitions:
+  - { id: QCR8-DEF-01, name: "単一試行の装置非依存鍵配送模型" }
+theorems:
+  - { id: QCR8-THM-01, name: "無信号CHSH表の周辺バイアス上界" }
+  - { id: QCR8-THM-02, name: "CHSH相関による量子情報付き乱数保証" }
+  - { id: QCR8-THM-03, name: "独立試行のBell検査付き有限鍵評価" }
+canonical_examples: ["Bell対と鍵用設定", "設定依存模型", "有限鍵の収支"]
+problem_patterns: [QCR8-A01, QCR8-A02, QCR8-A03, QCR8-A04, QCR8-B01, QCR8-B02, QCR8-B03, QCR8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

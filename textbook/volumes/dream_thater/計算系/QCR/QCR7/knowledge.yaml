@@ -1,0 +1,30 @@
+chapter: QCR7
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR6, QINF4]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.abort-key-security
+    name: "中止付き鍵配送の正当性と秘密性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（中止付き鍵配送の正当性と秘密性）"]
+    requires: [quantum.trace-distance, quantum.classical-quantum-state]
+  - id: quantum-cryptography.ideal-key-output-distance
+    name: "鍵配送の理想出力との距離"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（鍵配送の理想出力との距離）"]
+    requires: [quantum-cryptography.abort-key-security, quantum.trace-distance-data-processing]
+  - id: quantum-cryptography.phase-error-sampling
+    name: "ランダム分割の位相誤り評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ランダム分割の位相誤り評価）"]
+    requires: []
+  - id: quantum-cryptography.ideal-bb84-finite-key
+    name: "理想二基底QKDの有限鍵上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（理想二基底QKDの有限鍵上界）"]
+    requires: [quantum-cryptography.phase-error-sampling, quantum-cryptography.measured-memory-uncertainty, quantum-cryptography.transcript-leakage, quantum-cryptography.quantum-leftover-hash, quantum-cryptography.abort-key-security]
