@@ -11,3 +11,5 @@
 8. [ATG8 特異値による上界とrank安定性：相対誤差、閾値、分母の台帳](textbook/volumes/dream_thater/計算系/ATG/ATG8/index.md)
 9. [ATG9 modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性](textbook/volumes/dream_thater/計算系/ATG/ATG9/index.md)
 10. [ATG10 modularスペクトル点：通常のスペクトル点への制限・和と積・正規化](textbook/volumes/dream_thater/計算系/ATG/ATG10/index.md)
+11. [ATG11 測地線延長とEuclid flat：距離テストへの還元と有限配置の選択](textbook/volumes/dream_thater/計算系/ATG/ATG11/index.md)
+12. [ATG12 wire置換の別々の精度評価：ノルム誤差と合同誤差の合成](textbook/volumes/dream_thater/計算系/ATG/ATG12/index.md)

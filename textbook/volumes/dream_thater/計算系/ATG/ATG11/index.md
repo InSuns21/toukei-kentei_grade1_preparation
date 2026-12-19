@@ -15,9 +15,9 @@
 >
 > 有理数体上の整合的スペクトル価格系を備えた距離空間 $(X,d)$ について、正の直径をもつ任意の有限集合 $S\subset X$ で、その価格 $H$ から得る規格化
 
-$
+$$
 F_S(T)=2^{H(T)/H(\Delta_S(2))}
-$
+$$
 
 > （零テンソルには値0）が [modularスペクトル点](../ATG10/index.md#def-atg10-modular-spectrum) であるとき、modularスペクトル空間とする。Euclid 距離を備えた $\mathbb R^k$ 全体がこのような価格系を持つ場合を $k$ 次元modular平坦空間とする。
 <!-- formal-statement-end -->
@@ -41,9 +41,9 @@ $
 >
 > 任意の $\rho\in[0,1]$ に対し、旧配置の全価格を保存する有限modularスペクトル空間への拡張と点 $p$ が存在し、
 
-$
+$$
 d(a,p)=\rho d,\qquad d(p,b)=(1-\rho)d
-$
+$$
 
 > が成り立つ。$p$ は旧点と一致してもよい。
 <!-- formal-statement-end -->
@@ -215,7 +215,7 @@ $$
 >
 > このときある $\eta_n>0$ が存在し、任意のmodularスペクトル空間とその $2^n$ 個のラベル付き点 $x_v$ について
 
-$
+$$
 \max_{v,w\in\{0,1\}^n}
 |d(x_v,x_w)-|v-w|_2|\ge\eta_n.
 $$
