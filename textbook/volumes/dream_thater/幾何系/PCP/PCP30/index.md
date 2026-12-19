@@ -15,7 +15,7 @@
 | PCP11–16 | [κ解の標準近傍](../PCP14/index.md#thm-pcp14-canonical-neighborhoods) と [高曲率点の一様近似](../PCP16/index.md#thm-pcp16-canonical-neighborhood) | 首を切断できる尺度を得る |
 | PCP17–20 | [cap貼付](../PCP19/index.md#thm-pcp19-cap-gluing) と [手術capの局所比較](../PCP20/index.md#thm-pcp20-cap-evolution) | 手術直後の曲率を制御する |
 | PCP21–23 | [手術付き非崩壊の区間伝播](../PCP21/index.md#thm-pcp21-interval-noncollapse)、[手術フロー存在](../PCP22/index.md#thm-pcp22-surgery-existence)、[体積収支](../PCP23/index.md#prop-pcp23-volume-budget) | 次の区間を延長し、操作の有限性を得る |
-| PCP24–26 | [幅の正値性](../PCP24/index.md#thm-pcp24-positive-width)、[幅の微分不等式](../PCP25/index.md#thm-pcp25-width-dini)、[手術時の幅の非増加](../PCP26/index.md#thm-pcp26-surgery-width) | 一つの残存成分に沿って幅を比較する |
+| PCP24–26 | [非零次数の掃引幅の正値性](../PCP24/index.md#thm-pcp24-positive-width)、[幅の微分不等式](../PCP25/index.md#thm-pcp25-width-dini)、[手術時の幅の非増加](../PCP26/index.md#thm-pcp26-surgery-width) | 一つの残存成分に沿って幅を比較する |
 | PCP27–29 | [有限時間消滅](../PCP27/index.md#thm-pcp27-finite-extinction)、[初期位相の復元](../PCP28/index.md#cor-pcp28-extinction-factors)、[Poincaré予想](../PCP29/index.md#thm-pcp29-poincare) | 空断面から元の型を復元し、非自明因子を排除する |
 
 最初の五行は主として解析的な構成です。最終二行で単連結性を用いることにより、一般の手術付きフローから特定の位相結論へ進みます。局所の標準近傍と廃棄される閉成分の大域的分類は異なる主張です。
@@ -24,7 +24,7 @@
 
 非規格化Ricciフロー $\partial_t g=-2\operatorname{Ric}$ を使います。時間依存の計量 $g(t)$ に対しスカラー曲率を $R(t)$ とし、初期下界から $C>0$ を選びます。幅とは [球面掃引の幅](../PCP24/index.md#def-pcp24-width) のうちエネルギー幅です。時刻 $t$ の残存成分の祖先を、初期時刻までたどります。
 
-[幅の上右微分不等式](../PCP25/index.md#thm-pcp25-width-dini) により、滑らかな区間では幅は局所Lipschitz連続で、最小スカラー曲率 $m(t)$ に対して
+[球面掃引幅の上右微分不等式](../PCP25/index.md#thm-pcp25-width-dini) により、滑らかな区間では幅は局所Lipschitz連続で、最小スカラー曲率 $m(t)$ に対して
 
 $$
 D^+W(t)\le-4\pi-\frac{m(t)}2W(t).
@@ -59,7 +59,7 @@ $$
 -16\pi((t+C)^{1/4}-C^{1/4})
 $$
 
-を得ます（[残存成分の履歴に沿う幅上界](../PCP27/index.md#thm-pcp27-lineage-width)）。この式の左側は「成分が残存している」という仮定から [幅の正値性](../PCP24/index.md#thm-pcp24-positive-width) で得ました。右辺が0になる時刻は
+を得ます（[残存成分の履歴に沿う幅上界](../PCP27/index.md#thm-pcp27-lineage-width)）。この式の左側は「成分が残存している」という仮定から [非零次数の掃引幅の正値性](../PCP24/index.md#thm-pcp24-positive-width) で得ました。右辺が0になる時刻は
 
 $$
 (T_*+C)^{1/4}=C^{1/4}+\frac{W_0}{16\pi C^{3/4}}.
@@ -243,7 +243,7 @@ $$
 
 [局所非崩壊](../PCP6/index.md#thm-pcp6-noncollapse) と曲率拡大によって特異点の模型を調べ、[高曲率点の一様近似](../PCP16/index.md#thm-pcp16-canonical-neighborhood) から首と端を選びます。[帰納的手術付きRicciフローの存在](../PCP22/index.md#thm-pcp22-surgery-existence) と [手術における幅の非増加](../PCP26/index.md#thm-pcp26-surgery-width) の精度条件を同時に満たすフローを選びます。
 
-[幅の正値性](../PCP24/index.md#thm-pcp24-positive-width) と [幅の上右微分不等式](../PCP25/index.md#thm-pcp25-width-dini) を使い、重み付き幅について [残存成分の履歴に沿う幅上界](../PCP27/index.md#thm-pcp27-lineage-width) を得ます。右辺は時刻の四分の一乗に比例して負に発散するため有限時刻以降の残存成分はありません。[有限消滅する手術フローの初期位相](../PCP28/index.md#cor-pcp28-extinction-factors) と自由積による因子排除を適用するのが [Poincaré予想の証明](../PCP29/index.md#thm-pcp29-poincare) です。
+[非零次数の掃引幅の正値性](../PCP24/index.md#thm-pcp24-positive-width) で正の幅があることを確認します。[球面掃引幅の上右微分不等式](../PCP25/index.md#thm-pcp25-width-dini) を積分し、重み付き幅について [残存成分の履歴に沿う幅上界](../PCP27/index.md#thm-pcp27-lineage-width) を得ます。右辺は時刻の四分の一乗に比例して負に発散するため有限時刻以降の残存成分はありません。[有限消滅する手術フローの初期位相](../PCP28/index.md#cor-pcp28-extinction-factors) と自由積による因子排除を適用するのが [Poincaré予想の証明](../PCP29/index.md#thm-pcp29-poincare) です。
 
 平坦トーラスでは $\operatorname{Ric}=0$ なので $g(t)=g_0$ が全時刻で解です。普遍被覆 $\mathbb R^3$ は可縮で、$S^3$ からトーラスへの写像はそこに持ち上がるため零次数しか持ちません。従って初期の正の非零次数の幅を選ぶ段階が使えません。長時間残存する断面の幾何を調べるには別の理論が要ります。
 <!-- solution-end -->
