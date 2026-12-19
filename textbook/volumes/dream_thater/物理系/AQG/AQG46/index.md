@@ -8,7 +8,11 @@
 
 ## 2. 初期データの共分散を内部へ運ぶ
 
-有限個の実座標 $\phi^I$（$I=1,\ldots,d$）で初期データを表します。中心 $\phi_0$ と揺らぎ $\Delta\phi=\phi-\phi_0$ の二次モーメント行列を考えます。量子状態では積の順序によって異なる値を取るので対称化します。ここで有限モードとは正準変数の個数が有限であることで、Hilbert空間の次元が有限という意味ではありません。各正準変数は[自己共役作用素](../../../解析系/QM/QM5/index.md#def-qm5-self-adjoint)（作用素とその随伴が定義域も含めて一致する作用素）です。状態は単位ベクトル $\psi$ とし、期待値 $\langle A\rangle=\langle\psi,A\psi\rangle$ を用います。二重積の共通定義域とは、全ての順序 $I,J$ について $Y^J\psi$ に $Y^I$ を作用させられる領域です。対称化した期待値を成分として並べた行列を共分散とします。
+有限個の実座標 $\phi^I$（$I=1,\ldots,d$）で初期データを表します。中心 $\phi_0$ と揺らぎ $\Delta\phi=\phi-\phi_0$ の二次モーメント行列を考えます。量子状態では積の順序によって異なる値を取るので対称化します。
+
+ここで有限モードとは正準変数の個数が有限であることで、Hilbert空間の次元が有限という意味ではありません。各正準変数は[自己共役作用素](../../../解析系/QM/QM5/index.md#def-qm5-self-adjoint)（作用素とその随伴が定義域も含めて一致する作用素）です。状態は単位ベクトル $\psi$ とし、期待値 $\langle A\rangle=\langle\psi,A\psi\rangle$ を用います。
+
+中心を引いた作用素を $Y^I$ と書きます。二重積の共通定義域とは、全ての順序 $I,J$ について $Y^J\psi$ に $Y^I$ を作用させられる領域です。対称化した期待値を成分として並べた行列を共分散とします。
 
 <a id="def-aqg46-covariance"></a>
 
@@ -27,7 +31,20 @@ $$
 
 <!-- definition-example-start: def-aqg46-covariance -->
 
-[AQG29の一正準対のGaussian波動関数のモーメント](../AQG29/index.md#prop-aqg29-mode-moments)で、位置分散 $s^2=\hbar/2$ の波動関数を選びます。Schwartz空間に属するので位置・運動量の積の期待値が存在します。中心を零として $\psi(x)=(\pi\hbar)^{-1/4}e^{-x^2/(2\hbar)}$ とします。成分の順序は $(Y^1,Y^2)=(q,p)$ です。ここで $q$ は位置 $x$ の乗算、$p=-i\hbar\,d/dx$ は位置変数 $x$ の微分作用素です。$\psi'(x)=d\psi/dx=-x\psi(x)/\hbar$ より $p\psi=ix\psi$ です。積の微分から
+[AQG29の一正準対のGaussian波動関数のモーメント](../AQG29/index.md#prop-aqg29-mode-moments)で、位置分散 $s^2=\hbar/2$ の波動関数を選びます。Schwartz空間に属するので位置・運動量の積の期待値が存在します。中心を零とした規格化波動関数を
+
+$$
+\psi(x)=(\pi\hbar)^{-1/4}e^{-x^2/(2\hbar)}
+$$
+
+とします。成分の順序は $(Y^1,Y^2)=(q,p)$ です。ここで $q$ は位置 $x$ の乗算、$p=-i\hbar\,d/dx$ は位置変数 $x$ の微分作用素です。微分を実行すると
+
+$$
+\psi'(x)=\frac{d\psi}{dx}=-\frac{x}{\hbar}\psi(x),
+\qquad p\psi=ix\psi.
+$$
+
+積の微分から
 
 $$
 qp\psi=ix^2\psi,\qquad
@@ -93,7 +110,20 @@ $$
 
 四階微分が有界なので $|R_F|\le M\|Y\|^4/24$ と評価できます。$Y$ の分布は $-Y$ と同じで一次・三次の平均は零です。$\mathbb E\|Y\|^4=\hbar^2\mathbb E\|Z\|^4$ なので平均の式が従います。
 
-共分散については $A=F-F_0$、$B=G-G_0$ と置き、二次まで展開します。$A=L_F+Q_F+r_F$、$B=L_G+Q_G+r_G$ と分け、$L_F=F_IY^I$、$Q_F=F_{IJ}Y^IY^J/2$、$|r_F|\le M'\|Y\|^3/6$ とします。$L_FQ_G$ と $Q_FL_G$ は三次なので平均零。残りの $Q_FQ_G$、$L_Fr_G$、$r_FL_G$ は四次のモーメントで $O(\hbar^2)$。$Q_Fr_G$、$r_FQ_G$、$r_Fr_G$ もそれぞれ五次・五次・六次の絶対モーメントで抑えられます。$\mathbb E\|Y\|^k=\hbar^{k/2}\mathbb E\|Z\|^k$ なので、$0<\hbar\le1$ でこれらは $O(\hbar^2)$ です。従って
+共分散については $A=F-F_0$、$B=G-G_0$ と置き、二次まで展開します。一次項・二次項・剰余に分けます。
+
+$$
+A=L_F+Q_F+r_F,\qquad B=L_G+Q_G+r_G,
+$$
+
+$$
+L_F=F_IY^I,\quad Q_F=F_{IJ}Y^IY^J/2,
+\quad |r_F|\le M'\|Y\|^3/6.
+$$
+
+$G$ についても同じ分解を用います。$L_FQ_G$ と $Q_FL_G$ は三次なので平均零です。
+
+残りの $Q_FQ_G$、$L_Fr_G$、$r_FL_G$ は四次のモーメントで $O(\hbar^2)$。$Q_Fr_G$、$r_FQ_G$、$r_Fr_G$ もそれぞれ五次・五次・六次の絶対モーメントで抑えられます。$\mathbb E\|Y\|^k=\hbar^{k/2}\mathbb E\|Z\|^k$ なので、$0<\hbar\le1$ でこれらは $O(\hbar^2)$ です。従って
 
 $$
 \mathbb EAB=F_IG_J\mathbb E(Y^IY^J)+O(\hbar^2).
@@ -145,7 +175,13 @@ $$
 
 ## 4. 二次のEinstein方程式
 
-[Einsteinテンソルの定義](../../GR/GR7/index.md#def-gr7-einstein-tensor)に従い $G_{ab}=R_{ab}-Rg_{ab}/2$、$E[g]=G[g]+\Lambda g$ とします。背景 $g_0$ は $E[g_0]=0$ を満たすとします。$D$ は計量を変数とする全微分（ノルム空間ではFréchet微分）です。$L=DE[g_0]$ は一次の線形作用素、$B=\tfrac12D^2E[g_0]$ は二次のTaylor係数とします。$B[h,k]$ は二つの摂動に線形で、引数交換に対して対称です。ここでの $B$ は前節の一時的なテンソル記号とは別です。
+[Einsteinテンソルの定義](../../GR/GR7/index.md#def-gr7-einstein-tensor)に従い $G_{ab}=R_{ab}-Rg_{ab}/2$、$E[g]=G[g]+\Lambda g$ とします。背景 $g_0$ は $E[g_0]=0$ を満たすとします。$D$ は計量を変数とする全微分（ノルム空間ではFréchet微分）です。一次の線形作用素と二次のTaylor係数をそれぞれ
+
+$$
+L=DE[g_0],\qquad B=\tfrac12D^2E[g_0]
+$$
+
+とします。$B[h,k]$ は二つの摂動に線形で、引数交換に対して対称です。ここでの $B$ は前節の一時的なテンソル記号とは別です。
 
 <a id="prop-aqg46-backreaction"></a>
 
@@ -195,7 +231,20 @@ $$
 これで係数2と負号が確定します。
 <!-- proof-end -->
 
-具体的な代数模型として $E(x,y)=y-x^2$、解の族 $g(\phi)=(\phi,\phi^2)$、中心を零とします。$E(\phi,\phi^2)=0$ です。$E(\epsilon h_x,\epsilon h_y)=\epsilon h_y-\epsilon^2h_x^2$ から $L(h_x,h_y)=h_y$、$B[h,h]=-h_x^2$ です。$g'(\phi)=(1,2\phi)$、$g''(\phi)=(0,2)$ を中心で評価すると $h_1=(1,0)$、$k_{11}=(0,2)$ です。$\Sigma=\hbar$ なら $u=(0,\hbar)$、$Lu=\hbar$、$-\Sigma B[h_1,h_1]=\hbar$ と一致します。各実現は $E=0$ ですが平均 $(0,\hbar)$ は $E=\hbar$ です。非線形方程式は平均と可換ではありません。
+具体的な代数模型として $E(x,y)=y-x^2$、解の族 $g(\phi)=(\phi,\phi^2)$、中心を零とします。$E(\phi,\phi^2)=0$ です。$E(\epsilon h_x,\epsilon h_y)=\epsilon h_y-\epsilon^2h_x^2$ から $L(h_x,h_y)=h_y$、$B[h,h]=-h_x^2$ です。解の族を微分し、中心で評価します。
+
+$$
+g'(\phi)=(1,2\phi),\quad g''(\phi)=(0,2),
+\qquad h_1=(1,0),\quad k_{11}=(0,2).
+$$
+
+$\Sigma=\hbar$ を代入すると
+
+$$
+u=(0,\hbar),\qquad Lu=\hbar=-\Sigma B[h_1,h_1].
+$$
+
+各実現は $E=0$ ですが平均 $(0,\hbar)$ は $E=\hbar$ です。非線形方程式は平均と可換ではありません。
 
 重力で有限モードのGaussian展開が適用でき、微分の剰余も $O(\hbar^2)$ に制御される範囲で、平均計量は $\bar g=g_0+u+O(\hbar^2)$。$u=O(\hbar)$ なので
 
