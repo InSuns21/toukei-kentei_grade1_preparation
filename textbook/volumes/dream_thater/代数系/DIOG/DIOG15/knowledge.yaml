@@ -1,0 +1,21 @@
+chapter: DIOG15
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG14]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.jacobian-height-pairing
+    name: "Jacobianの高さ内積"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.curve-jacobian, diophantine-geometry.abelian-quadratic-height, diophantine-geometry.abelian-mordell-weil]
+  - id: diophantine-geometry.vojta-gap
+    name: "Vojtaの幾何的不等式"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.jacobian-height-pairing]
+  - id: diophantine-geometry.faltings-mordell
+    name: "Faltingsの定理：Mordell予想"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.vojta-gap, diophantine-geometry.ample-height-finiteness, diophantine-geometry.abelian-mordell-weil]

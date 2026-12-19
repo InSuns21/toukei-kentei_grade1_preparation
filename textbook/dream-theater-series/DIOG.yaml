@@ -62,11 +62,11 @@ chapters:
     title: "Jacobian・Abelian varietyのMordell–Weil：既存ECの降下を一般化、必要な高さと有限生成性"
   - id: DIOG15
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG15
-    status: planned
+    status: completed
     title: "Mordell予想とFaltingsの定理：Vojtaの幾何的不等式と高さ証明の核心、外部定理の切り分け"
   - id: DIOG16
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG16
-    status: planned
+    status: completed
     title: "有効性の階層：存在・計算可能な上界・列挙、Baker法・有効SiegelとRoth/Mordellの差"
   - id: DIOG17
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG17
