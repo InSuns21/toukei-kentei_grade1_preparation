@@ -2,7 +2,7 @@ id: DIOG9
 title: "S整数とS単数"
 volume: foundations
 status: supplementary
-prerequisites: [DIOG1, ANF7, ANF9]
+prerequisites: [DIOG1, ANF7, ANF9, IWA11]
 official_scope: []
 learning_objectives:
   - "有限素点の付値でS整数とS単数を判定する"
@@ -10,7 +10,6 @@ learning_objectives:
   - "具体的なS単数方程式の解を調べる"
 definitions:
   - { id: DIOG9-DEF-01, name: "S整数" }
-  - { id: DIOG9-DEF-02, name: "S単数" }
   - { id: DIOG9-DEF-03, name: "S単数方程式" }
 theorems:
   - { id: DIOG9-THM-01, name: "S単数群の有限生成性と階数" }
