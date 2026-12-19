@@ -23,6 +23,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog13-integral-points -->
+
+**定義の確認**
 双曲線 $xy=1$ を考えます。座標環は $K[x,x^{-1}]$ で、$x$ をパラメータにすると射影完備化は $\mathbb P^1$、無限遠点は $x=0,\infty$ の二点です。勾配 $(y,x)$ は曲線上で消えず、座標環は代数閉包上でも整域です。$K=\mathbb Q$、$S=\{\infty,2\}$ なら $(2^n,2^{-n})$ は任意の整数 $n$ について両座標がS整数で積1です。よってこの埋め込みには無限個のS整数点があります。
 <!-- definition-example-end -->
 
