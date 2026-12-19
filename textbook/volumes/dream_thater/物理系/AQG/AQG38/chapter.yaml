@@ -1,0 +1,22 @@
+id: AQG38
+title: "因果ダイヤモンドの状態存在"
+volume: foundations
+status: supplementary
+prerequisites: [AQG37, AQG31, AQG32, AQG33]
+official_scope: []
+learning_objectives:
+  - レゾルベント準備から時計射影の誤差を評価する
+  - 切断を外した時計の定義域と失われる状態を区別する
+  - 角密度の評価と量子集束の切断極限の未証明条件を区別する
+  - 非零準備状態から許容空間が生成される条件を証明する
+definitions: []
+theorems:
+  - { id: AQG38-PROP-01, name: "レゾルベント準備による時計射影の誤差" }
+  - { id: AQG38-PROP-02, name: "切断極限で失われる準備状態の成分" }
+  - { id: AQG38-PROP-03, name: "非零準備状態からの射影された生成空間" }
+canonical_examples: ["レゾルベント準備から時計射影の誤差を評価する","切断を外した時計の定義域と失われる状態を区別する","角密度の評価と量子集束の切断極限の未証明条件を区別する","非零準備状態から許容空間が生成される条件を証明する"]
+problem_patterns: [AQG38-A01, AQG38-A02, AQG38-A03, AQG38-A04, AQG38-B01, AQG38-B02, AQG38-B03, AQG38-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

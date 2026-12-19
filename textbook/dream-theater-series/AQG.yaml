@@ -150,11 +150,11 @@ chapters:
     title: "重力子対生成・消滅振幅"
   - id: AQG37
     path: textbook/volumes/dream_thater/物理系/AQG/AQG37
-    status: planned
+    status: completed
     title: "量子的集束と時計のスペクトル制限"
   - id: AQG38
     path: textbook/volumes/dream_thater/物理系/AQG/AQG38
-    status: planned
+    status: completed
     title: "因果ダイヤモンドの状態存在"
   - id: AQG39
     path: textbook/volumes/dream_thater/物理系/AQG/AQG39

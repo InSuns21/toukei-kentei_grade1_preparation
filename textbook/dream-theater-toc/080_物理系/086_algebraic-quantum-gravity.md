@@ -37,3 +37,5 @@
 34. [AQG34 Lorentz型振幅と貼り合わせ](textbook/volumes/dream_thater/物理系/AQG/AQG34/index.md)
 35. [AQG35 中間状態和の絶対収束](textbook/volumes/dream_thater/物理系/AQG/AQG35/index.md)
 36. [AQG36 重力子対生成・消滅振幅](textbook/volumes/dream_thater/物理系/AQG/AQG36/index.md)
+37. [AQG37 量子的集束と時計のスペクトル制限](textbook/volumes/dream_thater/物理系/AQG/AQG37/index.md)
+38. [AQG38 因果ダイヤモンドの状態存在](textbook/volumes/dream_thater/物理系/AQG/AQG38/index.md)

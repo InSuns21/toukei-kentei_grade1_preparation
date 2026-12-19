@@ -1,0 +1,22 @@
+id: AQG37
+title: "量子的集束と時計のスペクトル制限"
+volume: foundations
+status: supplementary
+prerequisites: [AQG10, AQG31, AQG33, AQG36]
+official_scope: []
+learning_objectives:
+  - 非可換な集束作用素から時計形式の上下界を導く
+  - 時計の許容区間から面積のスペクトル上限を導く
+  - 角方向・径方向の二次集束評価を計算する
+  - モード個数評価を仮定して占有数の上界を導く
+definitions: []
+theorems:
+  - { id: AQG37-PROP-01, name: "量子集束の時計形式の下界" }
+  - { id: AQG37-PROP-02, name: "許容時計からの面積スペクトル上限" }
+  - { id: AQG37-PROP-03, name: "二次集束コストによる占有数の上界" }
+canonical_examples: ["非可換な集束作用素から時計形式の上下界を導く","時計の許容区間から面積のスペクトル上限を導く","角方向・径方向の二次集束評価を計算する","モード個数評価を仮定して占有数の上界を導く"]
+problem_patterns: [AQG37-A01, AQG37-A02, AQG37-A03, AQG37-A04, AQG37-B01, AQG37-B02, AQG37-B03, AQG37-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
