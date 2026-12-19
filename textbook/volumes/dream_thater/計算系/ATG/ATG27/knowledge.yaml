@@ -1,0 +1,36 @@
+chapter: ATG27
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG26","ATG16","ATG5","MMX8","MMX9","ANF2","ANF4","ANF5","ANF11"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.polynomial-certificate
+    name: "多項式証明書"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（多項式証明書）"]
+    requires: ["matrix-exponent.compatible-system"]
+  - id: arithmetic-tensor.laurent-coefficient-price
+    name: "Laurent族の最低次係数の価格"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Laurent族の最低次係数の価格）"]
+    requires: ["arithmetic-tensor.polynomial-certificate"]
+  - id: arithmetic-tensor.polynomial-modular-obstruction
+    name: "多項式証明書の二誤差障壁"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（多項式証明書の二誤差障壁）"]
+    requires: ["arithmetic-tensor.polynomial-certificate","arithmetic-tensor.trace-shape-bound","arithmetic-tensor.all-modular-flats"]
+  - id: arithmetic-tensor.joint-coefficient-size
+    name: "係数列の共同サイズ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（係数列の共同サイズ）"]
+    requires: ["arithmetic-tensor.scalar-logarithmic-height"]
+  - id: arithmetic-tensor.local-ball-covering
+    name: "局所球の同時被覆"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所球の同時被覆）"]
+    requires: ["arithmetic-tensor.joint-coefficient-size","number-theory.number-ideal-lattice-covolume","number-theory.trace-norm-embedding-formulas"]
