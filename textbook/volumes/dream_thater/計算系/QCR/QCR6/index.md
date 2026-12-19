@@ -154,7 +154,7 @@ B_{f,j}=\sum_x
 \left(\mathbf1_{h_f(x)=j}-\frac1M\right)T_x.
 $$
 
-自己共役 $D_{f,j}$ の符号作用素 $U$ を、正固有空間で $+1$、負で $-1$、核で0とします。すると $\|D_{f,j}\|_1=\operatorname{Tr}(UD_{f,j})$。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) の固有値表示です。行列成分にCauchy–Schwarz不等式を適用すると
+自己共役 $D_{f,j}$ の符号作用素 $U$ を、正固有空間で $+1$、負で $-1$、核で0とします。すると $\|D_{f,j}\|_1=\operatorname{Tr}(UD_{f,j})$。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) の固有値表示です。行列成分に[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を適用すると
 
 $$
 \|D_{f,j}\|_1^2
@@ -196,7 +196,7 @@ $$
 \le m.
 $$
 
-種は独立一様なので、鍵と種の直交ブロックごとの差の [有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は $\mathbb E_F\sum_j\|D_{F,j}\|_1$ です（ブロックごとに固有値を集めます）。出力と種についてそれぞれCauchy–Schwarz不等式を適用し、
+種は独立一様なので、鍵と種の直交ブロックごとの差の [有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は $\mathbb E_F\sum_j\|D_{F,j}\|_1$ です（ブロックごとに固有値を集めます）。出力と種についてそれぞれ[Cauchy–Schwarz不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)を適用し、
 
 $$
 2\delta\le\mathbb E_F\sum_j
