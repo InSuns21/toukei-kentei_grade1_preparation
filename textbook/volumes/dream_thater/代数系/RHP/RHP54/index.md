@@ -24,7 +24,12 @@ $$
 <!-- formal-statement-start -->
 > **補題（中心化射影による階数欠損）**
 >
-> 上のGram条件を満たす行列族と部分空間 $V_u\subseteq\mathbb C^{d_u}$ に対し、$p=\Delta^{-1}\sum_u\operatorname{codim}V_u$、$z=(D')^{-1}\operatorname{codim}\sum_u A_u V_u$、$v=\sqrt e$ とする。このとき
+> $W$ を有限非空集合、$d_u,D'$ を正整数、$\Delta=\sum_u d_u$、$A_u:\mathbb C^{d_u}\to\mathbb C^{D'}$、$Q=\sum_u A_uA_u^*$ とする。$0\le e\le1/4,\eta\ge0$ のもとで
+$$
+\sum_u\|A_u^*A_u-I_{d_u}\|_{\rm HS}^2\le e\Delta,\qquad
+\operatorname{tr}(Q^2)\le(1+\eta)(\operatorname{tr}Q)^2/D'.
+$$
+> この行列族と部分空間 $V_u\subseteq\mathbb C^{d_u}$ に対し、$p=\Delta^{-1}\sum_u\operatorname{codim}V_u$、$z=(D')^{-1}\operatorname{codim}\sum_u A_u V_u$、$v=\sqrt e$ とする。このとき
 
 $$
 z\le\frac{p+v\sqrt p}{1-v}+\sqrt{\eta z(1-z)}.
