@@ -8,7 +8,7 @@ Jimmie Adriazola, [From Automorphic Periods to an Arithmetic Criterion for the R
 
 ## 2. 周期行列のスペクトルを切り詰める
 
-総虚数体 $F$ 上で共役埋め込み間の計量が整合するHermitian格子を $N_u,C$、階数を $d_u,D>0$ とします。
+実埋め込みを持たない総虚数体 $F$ 上の [Hermitian格子](../RHP18/index.md#def-rhp18-hermitian-lattice) を $N_u,C$、階数を $d_u,D>0$ とします。傾きと高さは [RHP19の倍化規約](../RHP19/index.md#def-rhp19-map-height) に従い、対数は自然対数とします。
 
 添字 $u$ は有限非空な語の集合 $W$ を走り、$d_W=\sum_u d_u$ とします。
 
@@ -28,7 +28,13 @@ $$
 \rho A_u=B_{u,\mathbb C} I_u
 $$
 
-を満たすと仮定します。ここでは $I_u$ が同型である必要はありません。正作用素の固有値が極端に大きいと少数方向が跡を支配するので、各固有値を1以下へ切り詰めます。
+を満たすと仮定します。ここでは $I_u$ が同型である必要はありません。$*$ は [随伴](../../../基礎科目/LA/LA5/index.md#def-la5-adjoint) で、正規直交基底では共役転置です。任意の $x\in\mathcal H$ に対して
+
+$$
+\langle x,A_uA_u^*x\rangle=\|A_u^*x\|^2\ge0
+$$
+
+なので $A_uA_u^*$ は [正半定値作用素](../../../基礎科目/LA/LA6/index.md#def-la6-psd) です。[正規行列のスペクトル定理](../../../基礎科目/LA/LA5/index.md#thm-la5-normal-spectral) により正規直交固有基底が取れます。$\operatorname{tr}$ は跡、すなわち対角成分の和です。固有値が極端に大きいと少数方向が跡を支配するので、各固有値を1以下へ切り詰めます。作用素の不等式 $X\le Y$ は $Y-X$ が正半定値であることを表します。
 
 <a id="def-rhp55-unit-cap"></a>
 
@@ -49,7 +55,19 @@ $$
 <!-- definition-example-start: def-rhp55-unit-cap -->
 **定義の確認**
 
-例えば $A=\operatorname{diag}(2,1/2)$ なら $AA^*=\operatorname{diag}(4,1/4)$ です。固有値を切り詰めると $Z=\operatorname{diag}(1,1/4)$、$T=5/4$ となります。第一方向は1、第二方向は元の $1/4$ です。従って $0\le Z\le I$ と $Z\le AA^*$ の両方が成り立ちます。
+例えば $W=\{u\}$、$\mathcal H=\mathbb C^2$、$d_u=2$ とし、標準正規直交基底で $A_u=A=\operatorname{diag}(2,1/2)$ とします。対角行列の共役転置はここでは元の行列と等しく、
+
+$$
+AA^*=\operatorname{diag}(4,1/4)
+$$
+
+です。$x=(x_1,x_2)^t$ に対する二次形式は $4|x_1|^2+|x_2|^2\ge0$ で、標準基底の各ベクトルは固有ベクトルです。従って固有値 $4,1/4$ をそれぞれ $1,1/4$ に置き換えます。一語の場合は $Z=Z_u$ なので
+
+$$
+Z=\operatorname{diag}(1,1/4),\qquad T=1+1/4=5/4.
+$$
+
+$Z,I-Z,AA^*-Z$ の対角成分は順に $(1,1/4),(0,3/4),(3,0)$ です。どの二次形式も各 $|x_i|^2$ に非負係数を掛けた和となるので、$0\le Z\le I$ と $Z\le AA^*$ が確認できます。
 <!-- definition-example-end -->
 
 二つのモーメントの条件を
@@ -130,7 +148,7 @@ $$
 
 $r\in[0,L]$ に対し $Y=C_{\ge s-r,\mathbb C}$、$k=\operatorname{codim}_C Y$ とします。$P$ を $(\rho^{-1}Y)^\perp$ への直交射影とすれば、全射性から $\operatorname{rk}P=k$ です。
 
-$V_u=I_u^{-1}(N_{u,\ge s-r+h_u,\mathbb C})$ の余次元は、始域の閾値未満の傾きの数 $m_u(r)$ 以下です。
+$V_u=I_u^{-1}(N_{u,\ge s-r+h_u,\mathbb C})$ とします。ここで $I_u^{-1}$ は逆写像ではなく逆像です。商空間への合成 $\mathbb C^{d_u}\xrightarrow{I_u}N_{u,\mathbb C}\to N_{u,\mathbb C}/N_{u,\ge s-r+h_u,\mathbb C}$ の核が $V_u$ で、商の次元は始域の閾値未満の傾きの数 $m_u(r)$ です。従って階数・退化次数の関係から $\operatorname{codim}V_u\le m_u(r)$ です。
 
 [像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope)と因子分解により $PA_u$ は $V_u$ 上で零です。従って $\operatorname{rk}(PA_u)\le m_u(r)$。さらに
 
@@ -169,7 +187,13 @@ F_\eta'(j)=\frac{1+\eta(1-2j)/R}{1+\eta}\ge0,\qquad
 F_\eta''(j)=-\frac{2\eta^2}{R^3}\le0.
 $$
 
-$R\ge\eta$ を用いました。従って $t\mapsto\min(1,qF_\eta(\min(1,t)))$ は $t\ge0$ で凹かつ非減少です。実際、凹関数の上からの定数切断は凹性を保ち、非減少な凹関数への凹関数の合成も凹性を保ちます。
+ここでプライムは $\eta$ を固定した $j$ による通常の微分です。実際、$R'=2\eta(1-2j)/R$ なので、商の微分から
+
+$$
+F_\eta''(j)=-\frac{2\eta R^2+2\eta^2(1-2j)^2}{(1+\eta)R^3}.
+$$
+
+$R^2+\eta(1-2j)^2=\eta^2+\eta$ を代入すると上の二階微分になります。一階微分の非負性には $R\ge\eta$ と $|1-2j|\le1$ を用いました。従って $t\mapsto\min(1,qF_\eta(\min(1,t)))$ は $t\ge0$ で凹かつ非減少です。実際、凹関数の上からの定数切断は凹性を保ち、非減少な凹関数への凹関数の合成も凹性を保ちます。
 
 $L=0$ なら全ての終域傾きが $s$ 以上です。$L>0$ では下端条件から
 
@@ -203,11 +227,11 @@ Paper 2 の定理2.1・系2.2のうち、この非圧縮・単位上限の場合
 
 ## 4. 同じ格子で局所行列式を評価する
 
-この節の行列式会計は一般の数体でも成立します。局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。
+この節の行列式会計では、複素共役に対応する体の対合（恒等写像も可）を指定した数体を扱います。対合は二回適用すると恒等写像となる体の自己同型です。CM体ではCM共役、後の有理数体の計算例では恒等写像を用います。有限素点の対応はこの対合によるものです。局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。
 
 共役素点を $\bar w$ と書き、$\ell_{\bar w}=\ell_w$ とします。
 
-基底行列 $P_w$ と局所非退化行列 $G_w$、有理な基準行列 $G_0$ を用い、ほとんど全ての $w$ で $G_w=G_0$ とします。
+固定した大域の有理基底に対する局所格子基底の座標を列に並べた可逆な $D\times D$ 行列を $P_w$ とします。局所非退化行列 $G_w$ と大域的な非退化基準行列 $G_0$ も $D\times D$ とし、ほとんど全ての $w$ で $G_w=G_0$、$P_w$ は整可逆とします。
 
 分母を払う正整数 $Q_{\rm den}$ を選んで
 
@@ -215,7 +239,14 @@ $$
 M_w=Q_{\rm den}P_w^tG_wP_{\bar w}
 $$
 
-を整行列とします。共役側の成分は $w$ の局所体へ移してから掛けます。無限素点の計量行列を $X_\sigma$ とし、$\mathbb E_\sigma$ は埋め込みについての規格化平均です。積公式の規格化は $\sum_w\ell_w\operatorname{ord}_w b=\mathbb E_\sigma\log|\sigma b|$ とします。
+を整行列とします。共役側の成分は $w$ の局所体へ移してから掛けます。無限素点の正定値Hermitian計量行列を同じ大域基底で $X_\sigma$ とし、$\mathbb E_\sigma$ は全埋め込み（共役も別々）についての平均です。[局所次数付き積公式](../RHP41/index.md#prop-rhp41-product-formula) を数体の次数で割った規格化
+
+$$
+\ell_w=\frac{f_w\log p}{[F:\mathbb Q]}\quad(w\mid p),\qquad
+\sum_w\ell_w\operatorname{ord}_w b=\mathbb E_\sigma\log|\sigma b|
+$$
+
+を用います。$f_w$ は剰余体次数です。行列式が非零なので付値は有限であり、$X_\sigma$ は正定値なので $\log\det X_\sigma$ が定義されます。
 
 <a id="prop-rhp55-signed-local"></a>
 
@@ -274,7 +305,7 @@ J_w+c_w=D\operatorname{ord}_w Q_{\rm den}
 +\operatorname{ord}_w\det P_w+\operatorname{ord}_{\bar w}\det P_{\bar w}.
 $$
 
-規格化重みで和を取り、共役で添字を入れ替えると最後の二項の和は $2\sum_w\ell_w\operatorname{ord}_w\det P_w$。一方、格子の次数を階数で割ると
+規格化重みで和を取り、共役で添字を入れ替えると最後の二項の和は $2\sum_w\ell_w\operatorname{ord}_w\det P_w$。一方、[Arakelov次数](../RHP18/index.md#def-rhp18-arakelov-degree) を2倍して階数で割ると
 
 $$
 \mu(C)=\frac{-2\sum_w\ell_w\operatorname{ord}_w\det P_w
@@ -327,7 +358,19 @@ $$
 
 と置きます。$U_u\ge\mu_{\max}(M^0_u)$ なら、格子包含から $\lambda_i(N_u)+A\log T_u\le K_0+U_u-b'_u-R_u$ です。理由は、任意の部分格子の次数が同じ部分空間上の大きい格子の次数以下であり、スカラー倍で全傾きが同じ量だけ移動するためです。
 
-$z_i=\lambda_i(N_u)+A\log T_u$、$V_u=K_0+U_u-b'_u-R_u$ と書けば、$z_i\le V_u$ より $(K_0-z_i)_+\le\max(K_0,V_u)-z_i$。上の平均傾きの等式を代入し整理すると
+ここでは $z_i=\lambda_i(N_u)+A\log T_u$、実数の上界を $V_u=K_0+U_u-b'_u-R_u$ と書きます（第3節の部分空間 $V_u$ とは別です）。$z_i\le V_u$ より $(K_0-z_i)_+\le\max(K_0,V_u)-z_i$。また $s+h_u=K_0-A\log T_u$ です。平均傾きの等式から
+
+$$
+\frac1{d_u}\sum_i z_i=K_0+\mu(M_u^0)-b'_u-R_u-I_u^{\rm len}.
+$$
+
+従って平均した欠損は
+
+$$
+\max(0,U_u-b'_u-R_u)-\mu(M_u^0)+b'_u+R_u+I_u^{\rm len}
+$$
+
+以下です。ここで $\max(0,a-b)+b=\max(a,b)$ を使うと
 
 $$
 \frac1{d_u}\sum_i(s+h_u-\lambda_i(N_u))_+
@@ -367,7 +410,18 @@ Paper 2 の命題7.8では、素数和を $S$、主項を $\mathcal M=H_\Omega+m
 | $E_6$ | $A(P_T-\langle\log T_u\rangle)$ |
 | $E_7$ | $-\langle\mu(M_u)\rangle$ |
 
-指数の等式を $Z_G$ に代入すると $E_2+E_5+E_6+E_7=K_0-Z_G$ です。$E_3$ を足せば $s-\mu(C)$。さらに $E_1+E_4$ を足せば
+指数の等式から
+
+$$
+Z_G=\langle\mu(M_u^0)-E_u-R_u-I_u^{\rm len}+A\log T_u\rangle+\Gamma+\mathcal L.
+$$
+
+表の $E_2,E_7$ を足すと $\mu(M_u)$ が相殺され、さらに $E_5,E_6$ を足した結果は
+
+$$
+\langle-\mu(M_u^0)+I_u^{\rm len}+R_u+E_u-A\log T_u\rangle-mAg+AP_T
+=K_0-Z_G.
+$$$E_3$ を足せば $s-\mu(C)$。さらに $E_1+E_4$ を足せば
 
 $$
 S-\mathcal M=E_1+(s-\mu(C))+E_4=\sum_{i=1}^7 E_i.
