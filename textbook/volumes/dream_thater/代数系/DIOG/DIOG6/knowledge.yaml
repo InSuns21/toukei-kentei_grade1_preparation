@@ -1,0 +1,31 @@
+chapter: DIOG6
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG5, DIOG3, AG3-09, AG3-06, AG2-03]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.global-generation-twist
+    name: ねじりによる大域生成
+    kind: lemma
+    introduction: formal
+    requires: [algebraic-geometry.proj-standard-open-affine, algebraic-geometry.projective-twist]
+  - id: diophantine-geometry.generated-line-height
+    name: 生成切断による高さ
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.generated-fiber-norm, diophantine-geometry.projective-height]
+  - id: diophantine-geometry.bounded-height-difference
+    name: 生成切断系による高さの一様有界差
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.generated-line-height, diophantine-geometry.weight-refinement]
+  - id: diophantine-geometry.weil-height-machine
+    name: Weil高さ機械
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.global-generation-twist, diophantine-geometry.bounded-height-difference, algebraic-geometry.cartier-picard]
+  - id: diophantine-geometry.ample-height-finiteness
+    name: 豊富な可逆層の高さの有限性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.weil-height-machine, diophantine-geometry.northcott]

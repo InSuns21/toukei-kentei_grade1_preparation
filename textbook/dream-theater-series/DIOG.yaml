@@ -22,11 +22,11 @@ chapters:
     title: "多項式の高さ：Mahler測度・係数高さ・結果式の積と上界"
   - id: DIOG5
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG5
-    status: planned
+    status: completed
     title: "Cartier因子・線束・有理関数による局所Weil関数：零点と極の符号"
   - id: DIOG6
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG6
-    status: planned
+    status: completed
     title: "Weil高さ機械：加法性・関手性・有界差・ample高さによる有限性"
   - id: DIOG7
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG7
