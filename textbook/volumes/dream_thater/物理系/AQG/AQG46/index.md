@@ -14,7 +14,7 @@
 
 <!-- formal-statement-start -->
 > **定義（対称化した初期揺らぎの共分散）**
-> 自己共役な正準変数 $\widehat\phi^I$ の共通の積の定義域で規格化した状態を取り、$\phi_0^I=\langle\widehat\phi^I\rangle$、$Y^I=\widehat\phi^I-\phi_0^I$ とする。実対称行列 $\Sigma$ の成分を
+> 有限個の自己共役な正準変数 $\widehat\phi^I$（$I=1,\ldots,d$）について全ての二重積の共通定義域に属する単位ベクトルを状態として取り、$\phi_0^I=\langle\widehat\phi^I\rangle$、$Y^I=\widehat\phi^I-\phi_0^I$ とする。実対称行列 $\Sigma$ の成分を
 
 $$
 \Sigma^{IJ}=\tfrac12\langle Y^IY^J+Y^JY^I\rangle
@@ -43,7 +43,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（Gaussian揺らぎの平均と共分散の伝播）**
-> $Y=\sqrt{\hbar}Z$、$Z$ は中心化した有限次元実Gaussianベクトルで共分散 $C$ とする。実関数 $F,G$ は四回連続微分可能で、1〜4階の微分が有界とする。$\Sigma=\hbar C$、$F_I,F_{IJ}$ は $\phi_0$ での偏微分とする。
+> $\hbar>0$、$\phi_0\in\mathbb R^d$ を固定し（極限では $\hbar$ のみ変える）、$Y=\sqrt{\hbar}Z$、$Z$ は中心化した有限次元実Gaussianベクトルで共分散 $C$ とする。実関数 $F,G:\mathbb R^d\to\mathbb R$ は四回連続微分可能で、1〜4階の微分が有界とする。$\Sigma=\hbar C$、$F_I,F_{IJ}$ は $\phi_0$ での偏微分とする。
 
 $$
 \mathbb EF(\phi_0+Y)
@@ -133,7 +133,7 @@ Einsteinテンソルを $G_{ab}=R_{ab}-Rg_{ab}/2$、$E[g]=G[g]+\Lambda g$ とし
 
 <!-- formal-statement-start -->
 > **命題（解の族の二階変分と逆反応）**
-> $E$ と解の族 $g(\phi)$ が二回連続微分可能で、近傍の全ての $\phi$ で $E[g(\phi)]=0$ とする。$L=DE[g_0]$、$B=\tfrac12D^2E[g_0]$、$h_I=\partial_Ig$、$k_{IJ}=\partial_I\partial_Jg$ を $\phi_0$ で評価すると、
+> ノルム空間の開集合上の写像 $E$ と $\mathbb R^d$ の開集合からその定義域への解の族 $g(\phi)$ が二回連続微分可能で、近傍の全ての $\phi$ で $E[g(\phi)]=0$ とする。$L=DE[g_0]$、$B=\tfrac12D^2E[g_0]$、$h_I=\partial_Ig$、$k_{IJ}=\partial_I\partial_Jg$ を $\phi_0$ で評価すると、
 
 $$
 Lh_I=0,\qquad Lk_{IJ}=-2B[h_I,h_J].
@@ -203,13 +203,13 @@ $$
 
 ## 5. 保存則と遅延解
 
-背景の共変微分を $\nabla_0$ とします。Einsteinテンソルは縮約Bianchi恒等式により $\nabla_g^a E_{ab}[g]=0$ を満たします。微分作用素 $D_g T=\nabla_g^aT_{ab}$ 自身も計量に依存します。
+背景の共変微分を $\nabla_0$ とします。Einsteinテンソルは[GR7のEinsteinテンソルの発散零](../../GR/GR7/index.md#thm-gr7-einstein-divergence-free)と計量両立性により $\nabla_g^a E_{ab}[g]=0$ を満たします。微分作用素 $D_g T=\nabla_g^aT_{ab}$ 自身も計量に依存します。
 
 <a id="prop-aqg46-conservation"></a>
 
 <!-- formal-statement-start -->
 > **命題（一次解から作る二次源の保存）**
-> 滑らかなEinstein背景 $E[g_0]=0$ と一次摂動 $h$ が $Lh=0$ を満たすとする。$B[h,h]$ を前節の二次係数とすると、
+> 滑らかなEinstein背景 $E[g_0]=0$ と一次摂動 $h$ が $Lh=0$ を満たすとする。$E[g]=\operatorname{Ric}(g)-R(g)g/2+\Lambda g$（$\Lambda$ は定数）、$L=DE[g_0]$、$B=\tfrac12 D^2E[g_0]$ とすると、
 
 $$
 \nabla_0^a B_{ab}[h,h]=0.
@@ -271,7 +271,7 @@ $$
 
 は滑らかな有限モードなら文字通り計算できます。一般の量子場では二点関数は分布であり、対角線への制限は発散し得ます。[QCURV15の二状態の局所観測量差](../../QCURV/QCURV15/index.md#def-qcurv15-observable-difference)と[QCURV17の半古典方程式の保存整合性](../../QCURV/QCURV17/index.md#prop-qcurv17-conservation)を比較すると、局所差引きと保存的な繰り込みの両方が必要だと分かります。重力ではゲージ・ghost・角の寄与と局所曲率項の規格化も指定します。
 
-付録D.2では光的なせん断の二点関数を比較します。平坦な光的近似で trace-free 放射摂動を $h_{AB}$ とすれば一次せん断は $\sigma_{AB}=\partial_u h_{AB}/2$。対称化した二点関数の係数は $1/2$ と各微分の $1/2$ の積で $1/8$ です。離れたアフィン座標の差を $s=u-u'\ne0$、減衰パラメータを $\tau>0$ とすると
+付録D.2では光的なせん断の二点関数を比較します。平坦な光的近似で 跡零の放射摂動を $h_{AB}$ とすれば一次せん断は $\sigma_{AB}=\partial_u h_{AB}/2$。対称化した二点関数の係数は $1/2$ と各微分の $1/2$ の積で $1/8$ です。離れたアフィン座標の差を $s=u-u'\ne0$、減衰パラメータを $\tau>0$ とすると
 
 $$
 \int_0^\infty\omega e^{-\tau\omega}\cos(s\omega)d\omega
@@ -280,6 +280,15 @@ $$
 $$
 
 第一の等号は $\int_0^\infty e^{-z\omega}d\omega=1/z$ を $\operatorname{Re}z>0$ で微分して得られます。$\tau\downarrow0$ では $-1/s^2$、$s=0$ では $1/\tau^2$ です。離れた点での極限が存在しても同一点の値にはなりません。
+
+式(D.20)–(D.21)に対応する比較を、正の規格化定数 $C$ を残して行います。二点を $u=-d,\ u'=e^\eta d$（$d>0$）に選び、第二点の微分にブーストの倍率 $e^\eta$ を含めると、上の逆二乗の核は
+
+$$
+-\frac{Ce^\eta}{d^2(1+e^\eta)^2}
+=-\frac{C}{4d^2\cosh^2(\eta/2)}.
+$$
+
+$\eta=0$ の値を引いた差は $C\tanh^2(\eta/2)/(4d^2)$ です。分母を $e^\eta$ で割れば $e^{-\eta}+2+e^\eta=4\cosh^2(\eta/2)$ となることが係数の検算です。これは離れた二点での模型であり、同一点における繰り込み済み期待値とは区別します。
 
 [AQG42の二次揺らぎと測度付き行列式](../AQG42/index.md#prop-aqg42-gaussian-measure)で扱ったGaussian積分を振幅に適用します。実対称可逆な有限行列 $K$ と二つの実挿入ベクトル $l,r$ に対し、$j=j_Ll+j_Rr$ として振動積分を減衰正則化した上で平方完成すると
 
