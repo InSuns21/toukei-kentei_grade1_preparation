@@ -1488,3 +1488,50 @@ n→n+1 は brg の上層 A を精度 n に落とし、sXiMul で係数還元、
 局所定数性について β は精度 n で PolMod の同次多項式 t と合同。各係数 c_i に対応する単元 f_i について GalCont.fix_fin の有限集合 E_i を取り、円分指標 χ_ℓ≡1 mod ℓ^n を保証する有限集合 E_z と合わせ E=E_z∪⋃E_i とする。E を固定する s では Kummer class c_i の評価が変わらず、u₁→χ_ℓ(s)u₁ による各冪の差も ℓ^n の倍数なので galB_s(t)≡t。β≡t から galB_s(β)≡β。u の law.loc の有限集合 T と E の和集合で σ,τ が一致すれば τ⁻¹σ は E を固定し σβ≡τβ、X_σ≡X_τ は T の条件から従う。従って z(σ)≡z(τ)。有限集合は各 σ,τ の前に一度選ぶ。GalCont の関数体側供給、sGalAct、sXiTw 自体の上流定理の全内部はここでは再計算していない。
 
 **判定。** sXiInv/sXiAct/sXiOne/sTrM の有限和・作用・合同、通常版二塔、tame r 方向の push と TopCoc の内部を再計算し、各 n/r 方向と cocycle の有限レベル供給を具体化した。trc/LiftsWith、GalCont・sGalAct・sXiTw の上流供給、解析・関数体・局所体の原典、Eichler–Shimura の一様例外集合、局所特殊化および Pin7 の全体結合は未完。PLAN のみ更新、章・manifest は不変。同一担当者の再計算と別観点照合。
+
+### 横断監査第26回（2026-12-20）：Eichler–Shimura の一様例外集合と Kummer 根の降下
+
+固定版40e56bab。以下 v は乗法的付値、v(0)=0、v(1)=1 とする。Ω は Q の代数閉包、K=X.K、ℓ は素数、M₀>0、ℓ|M₀。レベル M=M₀ℓ^k と係数 m=ℓ^n は別の変数である。
+
+#### 1. 固定レベルから深いレベルの primitive quotient へ
+
+[ExistsPrimitiveQuotientLevelPrimeTo.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsPrimitiveQuotientLevelPrimeTo.lean) の quot_prim と exists_finset_lev_mem_closure_bddRing。P=M₀ℓ と置き、固定レベル (2P)² の Ω(j) 上の有限 spanning set T を先に選ぶ。各 t∈T の全 Hahn 係数 a_r に対し Tower.bdd は D_t>0 と各 r の e_r≥0 で D_t^{e_r}a_r が Z 上整という条件を供給する。q が ∏D_t の素因子でなければ v(q)<1 でも v(D_t)=1（Bézout の等式 aq+bD_t=1 から両方が非単元なら矛盾）。従って各係数は V に属す。e_r の一様有界性は不要である。
+
+B=レベル (2P)^{k+2} で非零定数倍により全係数が V に入る元の環。積は係数の有限畳み込み、和は二つの定数 c,d の比 c/d または d/c が V に入ることから共通のスカラーを選べる。よって Ω-代数。T と j が B に属すので固定レベル (2P)² の全関数は Frac(B) に入る。さらに m'= (2P)^{k+2} の三つの j translate diag(m',1), diag(1,m'), [[1,1],[0,m']] は level m' であり、上三角行列の Hahn 展開変換で係数は整数と根の積だから B に入る。
+
+この三つを固定する γ∈Γ((2P)²) は JTranslatesLevelAndScalarMod の供給から mod m' でスカラー。γ の対角成分を a,d とすると a≡d, off-diagonal≡0, ad−bc=1 より a²≡1 mod m'。x=a−1=(2P)²y とおけば (2P)^{k+2}|x(x+2) なので (2P)^k|2y(2P²y+1)。P と 2P²y+1 は互いに素、従って P^k|2y。ゆえに 2P^{k+2}|x、特に M₀ℓ^k|x。同じことは d−1 にも従う。これで γ∈Γ(M₀ℓ^k)。ArtinFix.mem_closure_of_fixed に有限指数の作用と上記固定条件を渡し、任意の f∈Lev(M₀ℓ^k) が Frac(B) に属す。単なる q 展開の有限性から全深度の一様性を推測していない。
+
+非零 f=y/z、y,z∈B について、各非零元 h の係数は一つの数体に属し、定数倍で有界。ValMax.exists_max_valuation は最大付値の非零係数 α を与える。h/α は全係数が V に入り一つが値1、すなわち Prim。従って y=αa,z=βb、f=c a/b, c=α/β≠0。S₁=素因子(∏D_t)∪素因子(2P) を先に選べば m' は q と互いに素で M₀ℓ^k|m'。T、X.bdd、三つの j translate、最大係数の数体補題はさらに上流であり本節では入力として区別する。
+
+#### 2. Kronecker 合同の二つの定数補正
+
+[KroneckerCongruenceModularFunctionTowerLevel.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/KroneckerCongruenceModularFunctionTowerLevel.lean)。上の f=c a/b について Prim の非零係数は Galois が V を双方向に保存するため値1のまま。Dom X V W の条件で primitive 元とその Galois 像の W-付値は1。q 個の translate の積 N_q は乗法的で定数を q 乗する。レベル変更の積の一致を使うと
+    (s(c)/c^q) N_q(f)/s(f) = (N_q(a)/s(a))/(N_q(b)/s(b)).
+同様に D=diag(q,1) として
+    (s⁻¹(c)^q/c) slash_D(f)/(s⁻¹(f)^q)
+      = (slash_D(a)/s⁻¹(a)^q)/(slash_D(b)/s⁻¹(b)^q).
+slash は Ω 線形、gal は Ω 係数に s を作用させるのでこの二つの定数は異なる。各分子・分母の比が1と剰余合同であることは nq_sub_gal_small と KroneckerCongruenceFrobeniusDiag を適用する。v(x−1),v(y−1)<1 なら v(y)=1、v(x/y−1)=v(x−y)/v(y)<1。従って補正済みの二比とも1に合同。例外集合は第1節の固定集合であり、c,a,b,m' は後から選ばれる。
+
+#### 3. 固定レベルの全 Kummer 類を含む有限拡大
+
+[ModularTowerUnitsFiniteModPowersAtLevel.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ModularTowerUnitsFiniteModPowersAtLevel.lean) の finite_mod_powers。固定 Γ(M₀) は SL₂(Z) の有限指数部分群なので有限生成。f∈Un(ℓ) の meromorphic ℓ 乗根を a/b とすると、Γ(M₀) の各生成元での変換は ℓ 乗根の一つを掛ける（RootRel）。生成元が d 個なら signature は高々 ℓ^d 通り。同じ signature の二元 f,r の根の商は全 Γ(M₀) で不変。これは共通の根の比を相殺する交差積の恒等式と、生成元上の一致が積・逆で保たれることによる。Tower.sat によりその商を level M₀ の g∈K× へ戻し f=r g^ℓ を得る。一般の定理は非零定数 c も許す。meromorphic 根の存在、恒等定理、sat の実供給は別責務。
+
+[GaussValuationUniqueOnLthRootLevelFields.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/GaussValuationUniqueOnLthRootLevelFields.lean)。有限代表 R と level M₀ の有限 spanning set T を選び、K の代数閉包の中で T の像と各 r∈R の全 ℓ 乗根を添加した Ω(j) 上の有限拡大 L_* を取る。j の Hahn 展開の負次数係数が非零なので j は定数でなく、Ω が代数閉だから超越的。T の span から levF(M₀)⊂L_*。f=r g^ℓ c と θ^ℓ=f に対して d^ℓ=c を Ω に選び u=gd≠0 とすれば (θ/u)^ℓ=r。全根を添加したので θ/u∈L_*、u∈L_* より θ∈L_*。従って任意の θ に対する levF(M₀)(θ) は同じ L_* に入る。BertiniNoether.gauss_extension_unique_of_gauss をこの一つの拡大に適用して S_* を選び、二つの Gauss 付値環は S_* 外で L_* 上一致。これが S_* を n,k,U より先に選ぶ根拠。Bertini–Noether の定理自体と有限 span の解析的供給は本節で独立再証明していない。
+
+#### 4. rootF の有限 Galois ℓ 群と付値環の安定性
+
+[RootFFiniteGaloisIsPGroup.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/RootFFiniteGaloisIsPGroup.lean)。F=levF(M₀)、E=rootF(M₀,M₀ℓ^k,ℓ^n,U)。level M の任意の f の Γ(M₀) 軌道は有限で、軌道多項式 ∏_c(T^m−c) の係数は Γ(M₀) 不変、従って F に属す。次数は m·|SL₂(Z/M)| 以下。m=1 の一様次数上限から最大次数を持つ f₀ を選び、任意の f との合成体を標数0の原始元で生成すると最大性により F(f₀,f)=F(f₀)。よって level M 全体は単純有限拡大。f₀ の軌道多項式と U の m 乗根の軌道多項式の積の分解体が E。従って有限 Galois。
+
+τ∈Gal(E/F) は f₀ をある γ∈Γ(M₀) の translate に送るので level M 上では slash_γ に一致。γ=I+M₀A の ℓ 乗は I mod M₀ℓ（中間二項係数は ℓ の倍数、末項 M₀^ℓ は ℓM₀ の倍数）。帰納的に γ^{ℓ^k}∈Γ(M₀ℓ^k)。τ^{ℓ^k} は level M を固定する。根 y^m=slash_δ(U) に対して ρ=τ^{ℓ^k} とすれば ρ(y)/y∈μ_m⊂Ω⊂F（y=0 は直接）。ρ^m(y)=y。全生成元で固定なので τ^{ℓ^{k+n}}=1。有限 Galois 群は ℓ 群。m=1,n=0 の場合もこの議論は成立。
+
+[ValuationSubringGaloisStableOfKummer.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ValuationSubringGaloisStableOfKummer.lean)。D を E の付値環を保存する自己同型の部分群とする。D≠G なら有限 ℓ 群 G の極大真部分群 H⊃D を取る。H は正規・指数 ℓ（nilpotence の normalizer 条件と素数位数商の議論）。固定体 E^H/F は巡回 ℓ 次。μ_ℓ⊂F の Kummer 定理で E^H=F(α), α≠0, α^ℓ∈F。α の根の条件を満たす部分体で付値環の trace が全 τ に対して一致するなら、付値延長の Galois 共役定理により τ のずれを σ∈Gal(E/E^H)=H で補正して τσ∈D にできる。τ∉H を取れば D⊂H から矛盾。ここで H の正規性が必要、任意の部分群で代用できない。
+
+[IsPowOfGaussValuationCongrOneAlmostAllPrimes.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsPowOfGaussValuationCongrOneAlmostAllPrimes.lean) は W を代数閉包へ延長し、E に引き戻す。τ を代数閉包へ延長すれば Ω と j を固定するので引戻しも Gauss。θ^ℓ∈F の各根について、rootF_le と mem_modularUnits_of_root_mem_kummer_adjoin が θ^ℓ に対応する f∈Un(ℓ) を供給し、第3節の一様集合 S_* 外で上の trace 条件を得る。従って E の付値環は全 Galois 群で安定。根の局所非分岐性から Un(ℓ) への移送と付値共役定理は別責務。
+
+#### 5. 根の固定と Eichler–Shimura の組立て
+
+同ファイル fix_root。q∉S_*∪{ℓ}、v(q)<1 から gcd(q,m)=1 と Bézout により v(m)=1。y^m=U, v(U−1)<1 なら v(y)=1。∏_{i=0}^{m−1}(y−ζ^i)=y^m−1 より少なくとも一つの i で v(y−ζ^i)<1。τ が付値環を保存し F を固定するため v(τy−ζ^i)<1 も成立し、v(τy−y)<1。τ が U を固定するなら z=τy/y は m 乗根で v(z−1)<1。z≠1 と仮定すると Σz^i=0、各 v(1−z^i)<1 は 1−z^{i+1}=z(1−z^i)−(z−1) から帰納的。従って v(m)=v(Σ(1−z^i))<1 に矛盾。ゆえに τy=y。固定体定理を E∩levF(M) に適用し y∈levF(M)⊂K の像を得る。これが pow_of_gauss_congr_one の大域根降下であり、単なる局所 Hensel 根の存在ではない。
+
+[EichlerShimuraKummerFunctionUniformExceptionalPr.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/EichlerShimuraKummerFunctionUniformExceptionalPr.lean)。S=S₁∪S₂∪primeFactors(M₀) とし S₂=S_*∪{ℓ}。f'=slash_γ f は Γ(M) の正規性から level M、gal(s) の level 保持は reciprocity で Γ(M) の剰余行列を恒等として適用。A=gal_s f, B=gal_{s⁻¹} f', N=N_q f, T=slash_D f' と書く。第2節の定数 c₁,c₂ は v(c₁N/A−1)<1, v(c₂T/B^q−1)<1 なので非零。v(x−1),v(y−1)<1 なら v(x)=1 と xy−1=x(y−1)+(x−1) から v(xy−1)<1。従って U₀=c₁c₂NT/(AB^q) は値1に合同。Un(m) の乗法・逆・slash・gal・定数での閉性から U₀∈Un(m)。lev_heckeProd が NT の level M を供給するので U₀ の level M も確認できる。第5節の根降下で U₀=g₀^m。Ω の代数閉性で b^m=(c₁c₂)⁻¹ を選べば g=bg₀ に対し NT=AB^q g^m。これが一様例外集合を持つ Eichler–Shimura Kummer 関係。S は n,k,f,V,s,γ より先、g は全入力の後に存在する。
+
+**判定。** 一様集合の合併、primitive quotient の固定レベルからの生成、定数補正二式、固定レベル Kummer 類から単一有限拡大、有限 ℓ 群と付値環の安定性、根の固定、最終乗法式を再計算した。上流の Bertini–Noether、有限 span・meromorphic 根・sat、JTranslatesLevelAndScalarMod、Gauss Dom・付値共役、nq/diag の Kronecker 合同、lev_heckeProd、Un の閉性の完全な原典照合は未完。EsOf による Betti 作用と局所 Euler 因子への接続を次に扱う。PLAN のみ追記、講義・manifest・規約は不変。同一担当者の再計算と別観点照合。第三者独立査読・外部 Lean 全再ビルドは承認済みの完了条件外。
