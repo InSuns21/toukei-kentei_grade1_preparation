@@ -91,7 +91,7 @@ $$
 \qquad R=2(K_{12}+K_{13}+K_{23}).
 $$
 
-従って接平面の縮約は $K_{12}+R/2$ です。周囲の計量が平坦とは限らないので、Euclid空間内の公式をそのまま使わずGauss方程式を導きます。周囲の接続を $\overline\nabla$、曲面の接続を $\nabla^\Sigma$ とし、$B(X,Y)=\langle\overline\nabla_XY,n\rangle$ と置きます。$\overline\nabla_XY=\nabla^\Sigma_XY+B(X,Y)n$ であり、法線と接ベクトル $W$ の内積を微分すると $\langle\overline\nabla_Xn,W\rangle=-B(X,W)$ です。周囲の曲率作用素の定義へこの分解を代入し、接ベクトル $W$ との内積を取ると
+従って接平面の縮約は $K_{12}+R/2$ です。周囲の計量が平坦とは限らないので、[Euclid空間内の Gauss 方程式](../../GEO/GEO11/index.md#thm-geo11-gauss-codazzi) の平坦性の仮定を外し、周囲の曲率項を含む等式を導きます。周囲の接続を $\overline\nabla$、曲面の接続を $\nabla^\Sigma$ とし、$B(X,Y)=\langle\overline\nabla_XY,n\rangle$ と置きます。$\overline\nabla_XY=\nabla^\Sigma_XY+B(X,Y)n$ であり、法線と接ベクトル $W$ の内積を微分すると $\langle\overline\nabla_Xn,W\rangle=-B(X,W)$ です。周囲の曲率作用素の定義へこの分解を代入し、接ベクトル $W$ との内積を取ると
 
 $$
 \begin{aligned}
@@ -135,7 +135,7 @@ $$
 =4\pi+2\pi\sum_i b_i.
 $$
 
-局所的に $K_\Sigma dA=-\Delta_{\mathbb R^2}\phi\,dx\,dy$（原点を除く）なので、この積分は収束します。面積密度は $|z|^{2b}e^{2\phi}$ で可積分、周囲の曲率は有界です。上で導いた周囲の曲率項を含む等式 $K_\Sigma=K_M-|B|^2/2$ から、$|B|^2dA$ の積分も有限になります。
+局所的に $K_\Sigma dA=-\Delta_{\mathbb R^2}\phi\,dx\,dy$（原点を除く）なので、この積分は収束します。面積密度は $|z|^{2b}e^{2\phi}$ で可積分、周囲の曲率は有界です。上で導いた周囲の曲率項を含む等式 $K_\Sigma=K_{12}-|B|^2/2$ から、$|B|^2dA$ の積分も有限になります。
 
 以上から
 
@@ -304,7 +304,7 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-主曲率の和は0です。Gauss方程式に代入して $K_\Sigma=2+3(-3)=-7$ です。二乗ノルムは $9+9=18$ で、$2-|B|^2/2=2-9=-7$ と一致します。
+主曲率の和は0です。第2節で導いた等式 $K_\Sigma=K_{12}+k_1k_2$ に代入して $K_\Sigma=2+3(-3)=-7$ です。二乗ノルムは $9+9=18$ で、$2-|B|^2/2=2-9=-7$ と一致します。
 <!-- solution-end -->
 
 <a id="ex-pcp25-a03"></a>
