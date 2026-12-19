@@ -1,0 +1,30 @@
+chapter: ATG28
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG27","ATG8","ANF2"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.archimedean-transfer
+    name: "Archimedes移送"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Archimedes移送）"]
+    requires: ["arithmetic-tensor.polynomial-modular-obstruction","arithmetic-tensor.local-ball-covering","arithmetic-tensor.joint-coefficient-size"]
+  - id: arithmetic-tensor.special-place-power-truncation
+    name: "特別な素点での冪の補正"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（特別な素点での冪の補正）"]
+    requires: ["arithmetic-tensor.joint-coefficient-size"]
+  - id: arithmetic-tensor.selected-embedding-low-price-products
+    name: "選択埋め込みでの低価格積"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（選択埋め込みでの低価格積）"]
+    requires: ["arithmetic-tensor.special-place-power-truncation","arithmetic-tensor.polynomial-certificate"]
+  - id: arithmetic-tensor.cut-rank-archimedean-transfer
+    name: "切断階数によるArchimedes移送"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（切断階数によるArchimedes移送）"]
+    requires: ["arithmetic-tensor.archimedean-transfer","arithmetic-tensor.robust-cut-rank"]

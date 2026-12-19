@@ -110,11 +110,11 @@ chapters:
     title: "元の因子上の実行と帰納閉包：flat存在からII部の条件を消去"
   - id: ATG27
     path: textbook/volumes/dream_thater/計算系/ATG/ATG27
-    status: planned
+    status: completed
     title: "多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡"
   - id: ATG28
     path: textbook/volumes/dream_thater/計算系/ATG/ATG28
-    status: planned
+    status: completed
     title: "Archimedes移送：共役の寄与を制御して比較不等式を導く"
   - id: ATG29
     path: textbook/volumes/dream_thater/計算系/ATG/ATG29

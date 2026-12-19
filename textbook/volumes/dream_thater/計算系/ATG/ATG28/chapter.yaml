@@ -1,0 +1,15 @@
+id: "ATG28"
+title: "Archimedes移送：共役の寄与を制御して比較不等式を導く"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG27","ATG8","ANF2"]
+official_scope: []
+learning_objectives: ["Archimedes移送の量化順序・精度とサイズ条件を読む","二段階の冪の切断で誤差と価格を抑える","局所球の被覆と跡の整除性を合わせ二誤差障壁を導く","平坦空間なしの固定切断版を証明する"]
+definitions: []
+theorems: [{"id":"ATG28-THM-01","name":"Archimedes移送"},{"id":"ATG28-LEM-01","name":"特別な素点での冪の補正"},{"id":"ATG28-LEM-02","name":"選択埋め込みでの低価格積"},{"id":"ATG28-THM-02","name":"切断階数によるArchimedes移送"}]
+canonical_examples: ["実二次体での精度閾値","三因子の補正展開","複素共役と跡"]
+problem_patterns: ["ATG28-A01","ATG28-A02","ATG28-A03","ATG28-A04","ATG28-B01","ATG28-B02","ATG28-B03","ATG28-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":8,"exercises":4,"review":3}
