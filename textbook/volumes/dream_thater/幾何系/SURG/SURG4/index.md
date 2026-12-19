@@ -94,7 +94,15 @@ $$
 
 ## 3. 標構付き球面を消すための直交補空間
 
-[埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) に従い、$e:S^k\hookrightarrow M$ が標構付きで、手術データを $\phi:S^k\times D^k\hookrightarrow M$ とします。$e_*$ はホモロジーの誘導写像、$x=e_*[S^k]$ は芯の類です。管状近傍内で $S^k\times\{0\}$ を $S^k\times\{v\}$ へ平行移動すると、両者は交わらず、$(u,t)\mapsto\phi(u,tv)$ が両者を結ぶホモトピーです。[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) により $\lambda(x,x)=0$ です。つまり標構付きの芯は自己交叉が零です。逆向きはこの議論からは従いません。
+[埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) に従い、$e:S^k\hookrightarrow M$ が標構付きで、手術データを $\phi:S^k\times D^k\hookrightarrow M$ とします。$e_*$ はホモロジーの誘導写像、$x=e_*[S^k]$ は芯の類です。
+
+管状近傍内で $S^k\times\{0\}$ を $S^k\times\{v\}$（$0<\|v\|<1$）へ平行移動すると、両者は交わりません。次の写像が両者を結ぶホモトピーです。
+
+$$
+(u,t)\mapsto\phi(u,tv),\qquad 0\le t\le1.
+$$
+
+[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) により $\lambda(x,x)=0$ です。つまり標構付きの芯は自己交叉が零です。逆向きはこの議論からは従いません。
 
 以下では有理係数を使います。整数係数からの変更は、整数の非零元で分母を払う操作です。特異鎖の境界は整数線形なので、有理サイクルは共通分母を掛けると整数サイクルになります。有理境界の関係も同様に分母を払えます。従ってホモロジーは整数ホモロジーを有理化したものです。
 
