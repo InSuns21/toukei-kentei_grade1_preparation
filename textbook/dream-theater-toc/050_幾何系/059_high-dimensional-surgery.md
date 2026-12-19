@@ -11,3 +11,5 @@
 8. [SURG8 中間次元のquadratic refinement・偶奇・Arf不変量](textbook/volumes/dream_thater/幾何系/SURG/SURG8/index.md)
 9. [SURG9 群環上のL群・単連結L群の主張と具体例](textbook/volumes/dream_thater/幾何系/SURG/SURG9/index.md)
 10. [SURG10 手術障害・零障害とホモトピー同値への手術](textbook/volumes/dream_thater/幾何系/SURG/SURG10/index.md)
+11. [SURG11 構造集合・normal invariant・手術完全列](textbook/volumes/dream_thater/幾何系/SURG/SURG11/index.md)
+12. [SURG12 n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート](textbook/volumes/dream_thater/幾何系/SURG/SURG12/index.md)

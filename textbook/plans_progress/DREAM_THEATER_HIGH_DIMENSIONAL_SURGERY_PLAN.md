@@ -81,4 +81,4 @@ SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../
 
 ## 状態管理
 
-初回実装で本PLANをplans_progressへ移し、[系列manifest](../dream-theater-series/SURG.yaml) と実装章の索引を登録した。SURG1–8を実装し、SURG9–16および系列内の証明・依存・公開監査を残す。
+初回実装で本PLANをplans_progressへ移し、[系列manifest](../dream-theater-series/SURG.yaml) と実装章の索引を登録した。SURG1–12を実装し、SURG13–16および系列内の証明・依存・公開監査を残す。
