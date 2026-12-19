@@ -41,7 +41,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-cup積の次数付き可換性を次数 $k,k$ に適用すると、二つの因子の交換で符号 $(-1)^{k^2}=(-1)^k$ が掛かります。基本類で評価すれば最初の等式です。奇数なら $\lambda(x,x)=-\lambda(x,x)$ なので $2\lambda(x,x)=0$。値が整数であるため零となります。
+[cup積の次数付き可換性](../../ATOP/ATOP31/index.md#thm-atop31-graded-commutativity) を次数 $k,k$ に適用すると、二つの因子の交換で符号 $(-1)^{k^2}=(-1)^k$ が掛かります。基本類で評価すれば最初の等式です。奇数なら $\lambda(x,x)=-\lambda(x,x)$ なので $2\lambda(x,x)=0$。値が整数であるため零となります。
 
 単模性（整数双対への同型）は [整数交叉格子の単模性](../../ATOP/ATOP42/index.md#thm-atop42-unimodularity) の証明を一般の次数で実行します。[コホモロジーの普遍係数定理](../../ATOP/ATOP29/index.md#thm-atop29-cohomology-uct) により
 
@@ -92,7 +92,7 @@ $e:S^k\hookrightarrow M$ が標構付きで、$x=e_*[S^k]$ とします。管状
 
 **1. 共通部分のホモロジー。** $T=\phi(S^k\times D^k)$、$C=M\setminus\operatorname{int}T$ とします。係数は全て $\mathbb Q$ とし、$H_j$ と略記します。
 
-カラー近傍を使った切除と [ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) の相対版で
+カラー近傍を使った [切除定理](../../ATOP/ATOP19/index.md#thm-atop19-excision) と [ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) の相対版で
 
 $$
 H_j(M,C)\cong H_j(S^k\times D^k,S^k\times S^{k-1})
@@ -152,9 +152,55 @@ $$
 
 この計算は手術が実行可能で芯の有理類が非零であることを仮定しています。零類を手術するときは長完全列の別の項が関係し、2減るとは言えません。また有理係数では整数ねじれを見ていません。
 
-## 4. 手術核の模型と双曲対
+## 4. 次数1写像の核と双対性
 
-後の次数1写像の手術では、写像が消してしまう中間ホモロジー類をまとめた核が中心になります。今は代数的な消去の模型を考えます。$K$ を交叉形式が定義された自由アーベル群または有理ベクトル空間とし、$x,y$ を自己交叉零、$\lambda(x,y)=1$ の双曲対とします。
+同じ次元の閉向き付き連結多様体の間の写像 $f:M\to P$ が次数1であるとは、基本類を $f_*[M]=[P]$ と送ることです。ここでは有理係数で、写像によって消える中間類の核 $K=\ker(f_*:H_k(M;\mathbb Q)\to H_k(P;\mathbb Q))$ を考えます。法データの保存条件は後の講義で扱います。
+
+<a id="thm-surg4-degree-one-kernel"></a>
+
+<!-- formal-statement-start -->
+> **定理（次数1写像の中間ホモロジー核の直交分解）**
+> $M,P$ を閉連結向き付き滑らかな $2k$ 次元多様体、$f:M\to P$ を連続な次数1写像とする。有理係数で $s=D_M f^* D_P^{-1}$ と置くと $f_*s=1$ であり、
+>
+$$
+H_k(M;\mathbb Q)=sH_k(P;\mathbb Q)\oplus\ker f_*
+$$
+>
+> は交叉形式について直交分解である。第一因子の形式は $P$ の形式と同型であり、第二因子の制限形式は非退化である。
+<!-- formal-statement-end -->
+
+<!-- proof-start -->
+### 証明
+
+$u\in H_k(P;\mathbb Q),v\in H_k(M;\mathbb Q)$ とし、$a=D_P^{-1}u$、$b=D_M^{-1}v$ とします。[cup積とcap積の評価関係](../../ATOP/ATOP35/index.md#thm-atop35-cup-evaluation) と評価の自然性から
+
+$$
+\begin{aligned}
+\lambda_M(v,su)
+&=\langle b\smile f^*a,[M]\rangle\\
+&=\langle f^*a,v\rangle\\
+&=\langle a,f_*v\rangle
+=\lambda_P(f_*v,u).
+\end{aligned}
+$$
+
+さらに $w\in H_k(P;\mathbb Q)$ とすると、[cup積の自然性](../../ATOP/ATOP31/index.md#thm-atop31-naturality) によって
+
+$$
+\lambda_M(sw,su)=\langle f^*(D_P^{-1}w\smile a),[M]\rangle
+=\lambda_P(w,u)
+$$
+
+です。最後は $f_*[M]=[P]$ を使いました。二つの等式で $v=sw$ とすれば、全ての $u$ に対して $\lambda_P(f_*sw-w,u)=0$ です。[中間交叉格子の符号と単模性](#thm-surg4-parity-duality) の非退化性から $f_*sw=w$ です。
+
+任意の $v$ は $s(f_*v)+(v-s(f_*v))$ と分解され、後者は $f_*$ で零に写ります。両空間の共通元 $su$ が核に属すなら $f_*su=u=0$ なので直和です。第一の等式から核と第一因子は直交します。核の元が核全体とも直交すれば直和の全体と直交するので、$M$ の形式の非退化性によりその元は零です。
+<!-- proof-end -->
+
+例えば $S^k\times S^k$ で向き付き座標円板の外部を一点に潰すと、商は $D^{2k}/S^{2k-1}\cong S^{2k}$ です。円板内部の局所基本類が標的の局所基本類に正の符号で移るので次数は1です。標的の中間ホモロジーは零で、核は積の中間ホモロジー全体です。その交叉行列は第2節で計算した双曲対の行列です。
+
+## 5. 双曲対の消去
+
+この核の中から幾何的に消せる組を探すため、代数的な消去の模型を考えます。$K$ を交叉形式が定義された自由アーベル群または有理ベクトル空間とし、$x,y$ を自己交叉零、$\lambda(x,y)=1$ の双曲対とします。
 
 <a id="prop-surg4-hyperbolic-splitting"></a>
 
@@ -207,7 +253,7 @@ $$
 
 一般の格子では自己交叉が零の $x$ があっても、$\lambda(x,y)=1$ の相手や標構付き埋め込みが存在するとは限りません。例えば $x=2a$ とすると $\lambda(x,ra+sb)=2s$ は偶数で1になりません。代数的な直交分解と手術可能性を区別することが後の手術障害の入口です。
 
-## 5. 演習
+## 6. 演習
 
 <a id="ex-surg4-a01"></a>
 
@@ -328,7 +374,21 @@ $k=4$、$M$ の有理中間交叉形式が直交する二組の双曲対 $(a,b),
 $v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$。従って共通部分から入口への像は [中間次元手術の直交商](#thm-surg4-middle-surgery) の完全列計算により $a^\perp=\mathbb Qa\oplus\mathbb Qc\oplus\mathbb Qd$ です。出口の円板境界は $a$ なので $\mathbb Qa$ で割り、$\bar c,\bar d$ が基底となります。両自己交叉は零、交換符号は $+1$ なので交叉行列は $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、次元は2です。整数基底では $s$ は整数なので $\lambda(2a,v)=2s$ は1になりません。$2a$ は自己交叉零ですが双曲対の相手を持ちません。標構付き埋め込みの存在もこの代数計算とは別です。
 <!-- solution-end -->
 
-## 6. まとめ
+<a id="ex-surg4-b04"></a>
+
+### SURG4-B04 次数1写像の核
+
+- Level: B
+
+次数1写像 $f:M^8\to P^8$ について有理中間ホモロジーの次元がそれぞれ6と2であるとします。核の次元と、核上の形式の非退化性を説明してください。
+
+<!-- solution-start -->
+**詳細解答**
+
+[次数1写像の中間ホモロジー核の直交分解](#thm-surg4-degree-one-kernel) で $s=D_M f^*D_P^{-1}$ は $f_*s=1$ を満たします。したがって $s$ は単射、$f_*$ は全射です。次元6の空間から次元2の空間への全射の核は $6-2=4$ 次元です。核の元が核の全元と直交すれば、$sH_4(P;\mathbb Q)$ とも直交するため $H_4(M;\mathbb Q)$ の全元と直交します。中間交叉形式は非退化なのでその元は零です。したがって核の制限形式も非退化です。
+<!-- solution-end -->
+
+## 7. まとめ
 
 中間次元では交叉形式の直交補空間を取って芯の類で割ることが必要です。有理係数で芯が非零なら二次元が消えます。整数格子の単模性と幾何的標構は、後の手術障害の理論につながります。
 
