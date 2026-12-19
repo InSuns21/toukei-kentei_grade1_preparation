@@ -1,0 +1,26 @@
+chapter: DIOG9
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG1, ANF7, ANF9]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.s-integer
+    name: S整数
+    kind: definition
+    introduction: formal
+    requires: [number-theory.prime-ideal-valuation-completion]
+  - id: diophantine-geometry.s-unit
+    name: S単数
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.s-integer]
+  - id: diophantine-geometry.s-unit-rank
+    name: S単数群の有限生成性と階数
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.s-unit, number-theory.dirichlet-unit-theorem, number-theory.minkowski-class-number-bound]
+  - id: diophantine-geometry.s-unit-equation
+    name: S単数方程式
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.s-unit]

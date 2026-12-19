@@ -1,0 +1,21 @@
+chapter: DIOG10
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG9, NDA7]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.thue-equation
+    name: Thue方程式
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: diophantine-geometry.thue-root-approximation
+    name: 同次方程式から実根への近似
+    kind: lemma
+    introduction: formal
+    requires: [diophantine-geometry.thue-equation]
+  - id: diophantine-geometry.thue-finiteness
+    name: Thue方程式の有限性
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.thue-root-approximation, diophantine.roth-uniform-bound]

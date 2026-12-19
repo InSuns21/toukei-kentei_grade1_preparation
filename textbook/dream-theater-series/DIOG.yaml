@@ -38,11 +38,11 @@ chapters:
     title: "格子とArakelov次数：Hermitian格子・共体積・傾き・短いベクトル、正規化"
   - id: DIOG9
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG9
-    status: planned
+    status: completed
     title: "S整数・S単数：局所条件、有限生成性、単数方程式の具体例"
   - id: DIOG10
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG10
-    status: planned
+    status: completed
     title: "Thue方程式とRothの適用：有理近似への変換・例外の有限性"
   - id: DIOG11
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG11

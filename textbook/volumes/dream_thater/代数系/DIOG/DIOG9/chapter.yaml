@@ -1,0 +1,22 @@
+id: DIOG9
+title: "S整数とS単数"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG1, ANF7, ANF9]
+official_scope: []
+learning_objectives:
+  - "有限素点の付値でS整数とS単数を判定する"
+  - "付値写像とイデアル類群からS単数群の階数を証明する"
+  - "具体的なS単数方程式の解を調べる"
+definitions:
+  - { id: DIOG9-DEF-01, name: "S整数" }
+  - { id: DIOG9-DEF-02, name: "S単数" }
+  - { id: DIOG9-DEF-03, name: "S単数方程式" }
+theorems:
+  - { id: DIOG9-THM-01, name: "S単数群の有限生成性と階数" }
+canonical_examples: ["有理数体の分母制限", "S単数群の階数", "2だけを許した単数方程式"]
+problem_patterns: [DIOG9-A01, DIOG9-A02, DIOG9-A03, DIOG9-A04, DIOG9-B01, DIOG9-B02, DIOG9-B03, DIOG9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
