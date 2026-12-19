@@ -5,11 +5,11 @@ status: "supplementary"
 prerequisites: ["ATG29","ATG27","ATG3","ATG2","MMX8"]
 official_scope: []
 learning_objectives: ["行列積のスライスと読み取り条件を理解する","迂回と弦の重み付き配線長の差を導く","二乗指数と桁の移動解除で正しい遷移を選ぶ","低階数補正と二段階退化から多項式証明書を作る"]
-definitions: []
+definitions: [{"id":"ATG30-DEF-01","name":"二段階回路の制限付き読み取り"}]
 theorems: [{"id":"ATG30-LEM-01","name":"二段階回路のスペクトル価格上界"},{"id":"ATG30-LEM-02","name":"二乗指数による遷移選択"}]
 canonical_examples: ["二次元の読み取りスライス","二乗指数の遷移選択","混合基数の桁上がり"]
-problem_patterns: ["ATG30-A01","ATG30-A02","ATG30-A03","ATG30-A04","ATG30-B01","ATG30-B02","ATG30-B03","ATG30-C01"]
+problem_patterns: ["ATG30-A01","ATG30-A02","ATG30-A03","ATG30-A04","ATG30-B01","ATG30-B02","ATG30-B03","ATG30-C01","ATG30-B04","ATG30-C02"]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
 estimated_hours: {"reading":10,"exercises":4,"review":3}
