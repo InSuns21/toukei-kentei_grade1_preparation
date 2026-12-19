@@ -1,8 +1,8 @@
 # DREAM THEATER 岩澤理論・保型形式／保型表現・リーマン予想（履修ルート）
 
-設計初版: 2026-11-21 JST／改訂: 2026-12-13 JST  
-状態: 4系列を横断する設計。**現行案118講（ANF22・IWA20・AFR24・RHP52）**。ANF22講・IWA20講・AFR24講は完了、RHP1〜34は実装済み、RHP35〜52はplanned。系列manifestで進捗を管理する。横断ルート自身は講義を所有しない。  
-正本: [ANF 22講](../plan_done/DREAM_THEATER_ALGEBRAIC_NUMBER_THEORY_CLASS_FIELD_THEORY_PLAN.md)、[IWA 20講](../plan_done/DREAM_THEATER_IWASAWA_THEORY_PLAN.md)、[AFR 24講](../plan_done/DREAM_THEATER_AUTOMORPHIC_FORMS_REPRESENTATIONS_PLAN.md)、[RHP 52講](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)。
+設計初版: 2026-11-21 JST／改訂: 2026-12-19 JST  
+状態: 4系列を横断する設計。**現行案122講（ANF22・IWA20・AFR24・RHP56）**。ANF22講・IWA20講・AFR24講は完了、RHP1〜52は実装済み、RHP53〜56はplanned。系列manifestで進捗を管理する。横断ルート自身は講義を所有しない。  
+正本: [ANF 22講](../plan_done/DREAM_THEATER_ALGEBRAIC_NUMBER_THEORY_CLASS_FIELD_THEORY_PLAN.md)、[IWA 20講](../plan_done/DREAM_THEATER_IWASAWA_THEORY_PLAN.md)、[AFR 24講](../plan_done/DREAM_THEATER_AUTOMORPHIC_FORMS_REPRESENTATIONS_PLAN.md)、[RHP 56講](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)。
 
 ## 0. なぜ基礎3系列とRHの独立研究講読を分けるか
 
@@ -12,9 +12,9 @@
 1. **ANF1〜ANF22**（22講）: 数体・イデアル・局所体・局所／大域類体論を自力で計算できる基盤にする。
 2. **IWA1〜IWA20**（20講）: 円分`Z_p`塔を通して類群・単数・p進L関数がどうつながるか。
 3. **AFR1〜AFR24**（24講）: 古典的`MF`から保型表現、theta対応・周期・跡公式に進む。AFR23/24は解析的還元と形式的認証の橋渡しをする。
-4. **RHP1〜RHP52**（計画上52講）: RH・Dirichlet GRH形式証明の数学的再構成。主不等式(M)、CM素点、theta kernel、格子傾き、相対跡公式、Galoisコホモロジー、形式的検証まで独立した学習サイクルで扱う。
+4. **RHP1〜RHP56**（計画上56講）: RH・Dirichlet GRH形式証明の数学的再構成。主不等式(M)、CM素点、theta kernel、格子傾き、相対跡公式、Galoisコホモロジー、形式的検証まで独立した学習サイクルで扱う。
 
-**現行設計の合計: 22 + 20 + 24 + 52 = 118講。** 既存の完了教材`NT/ANT/MF/EC`の講数は含まない。66講への固定は撤廃。2026-11-21以降にLean/Mathlibの認証と人間可読な証明の解説が進んだため、長大な証明の核心をAFR23/24の2講へ押し込まずRHPに独立させた。52講は論証単位から導いた**現行設計値**であり、証明の自然言語化が進めば必要な分割・統合を明示的に行う。未検証の補題を水増しせず証明済みとも扱わない。
+**現行設計の合計: 22 + 20 + 24 + 56 = 122講。** 既存の完了教材`NT/ANT/MF/EC`の講数は含まない。66講への固定は撤廃。2026-11-21以降にLean/Mathlibの認証と人間可読な証明の解説が進んだため、長大な証明の核心をAFR23/24の2講へ押し込まずRHPに独立させた。56講は論証単位から導いた**現行設計値**であり、証明の自然言語化が進めば必要な分割・統合を明示的に行う。未検証の補題を水増しせず証明済みとも扱わない。
 
 ~~~text
 RNG / FLD / GRP / AG1 / NT
@@ -35,7 +35,7 @@ RNG / FLD / GRP / AG1 / NT
                                             ↓
                               AFR23-24（解析的還元・形式認証の入口）
                                             ↓
-                                 RHP1-52（RH/Dirichlet GRH証明の専門研究講読）
+                                 RHP1-56（RH/Dirichlet GRH証明の専門研究講読）
 ~~~
 
 - `AFR1〜7`は`MF/ANT`だけで独立に開始可能。`ANF`が未完了だから全AFRを一括ブロックしない。
@@ -52,7 +52,7 @@ RNG / FLD / GRP / AG1 / NT
 | 数体から局所・大域 | Neukirch *Algebraic Number Theory* / Milne *Algebraic Number Theory*・*Class Field Theory* / MIT 18.785 | 類群・単数・局所相互法則をIWAの暗黙前提にしない |
 | 無限円分塔からp進L | Washington *Introduction to Cyclotomic Fields* / Coates–Sujatha *Cyclotomic Fields and Zeta Values* / Sharifiの講義ノート | 岩澤代数・成長公式・主予想を段階的に配置 |
 | 古典からアデール・表現 | Bump / Gelbart / Deitmar / Goldfeld–Hundley | 既存MFの再学習ではなく、局所・大域`GL_2`を新しい中心問にする |
-| 形式的に認証されたRH／Dirichlet GRHの数学的再構成 | 2026-11-20付発表者メモ、Lean/Mathlib 11/21共同声明、Rubinsteinのv2・265頁作業稿（2026-11-22）、Robin Zhang／Slijepčevićの予備ノート、MIT・Waterlooの検証ログ | 形式的正しさは認証済み。一方で主不等式(M)の自然言語による全証明は未完なので、独立RHP（当初34講、現行52講）として核心論証を段階的に整理。v2で追加された§III.10の構成対象、§III.11の(H0)〜(H12)への還元、§III.12のレムニスケート例、§III.13の195形式エントリを独立の証明責務に分ける |
+| 形式的に認証されたRH／Dirichlet GRHの数学的再構成 | 2026-11-20付発表者メモ、Lean/Mathlib 11/21共同声明、Rubinsteinのv2・265頁作業稿（2026-11-22）、Robin Zhang／Slijepčevićの予備ノート、MIT・Waterlooの検証ログ | 形式的正しさは認証済み。一方で主不等式(M)の自然言語による全証明は未完なので、独立RHP（当初34講、現行56講）として核心論証を段階的に整理。v2で追加された§III.10の構成対象、§III.11の(H0)〜(H12)への還元、§III.12のレムニスケート例、§III.13の195形式エントリを独立の証明責務に分ける |
 
 参照URL・各文献の適用範囲は個別PLANに記す。教科書の説明・問題の転載をせず、現行本文のprerequisiteに沿って独自の中間式と演習を執筆する。
 
@@ -161,3 +161,8 @@ Rubinstein v1.5.15（12/11）、Liu arXiv:2611.38136v2、Dehaye–Fröhlich arXi
 - **RHP1:** 既存`ANT3/7/8`と`CA12`の実在する完成本文を参照して、Leanの到達命題とRH/Dirichlet GRHの条件・例外を講義化できる。RHP中盤の高階保型・Galoisコホモロジーは完成したAFRの実在する必要結果を照合し、未導入の理論は暗黙前提にしない。
 
 講義IDと現行118講の内容を変更するときはこのルートと個別PLANの**双方**を同じPRで同期する。完了済み`NT/ANT/MF/EC` PLANは改稿しない。
+
+
+### 2026-12-19改訂（122講）
+
+RHP53–56を正規化格子指数、全区間傾き不等式、Paper 2、残責務の再判定として追加する。旧118講は12/13時点の設計値。RHPの予定講は56講、既存52講は完成済み。OpenAI版は独立した[ERH60講](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)、Artin正則性は[AHL24講](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)で扱う。共通テンソル理論は[ATG76講](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)・[ATX48講](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)。4系列の保型履修ルートの122講にこれら別ルートを加算しない。
