@@ -1626,3 +1626,45 @@ a,δ の固有値と pr の同変性を代入する。補正
 [Kato, Astérisque 295 (2004), Proposition 8.10, 8.12, §13.3, pp.186, 225](https://www.numdam.org/item/AST_2004__295__117_0/) の公開PDF本文テキストで三項の係数と norm map の仮定を照合。原典の重み k_K=2e+1、特殊化指数 r_K=e+1 を形式的に代入すると k_K−1−2r_K=−2、一次項の指数 −r_K=−e−1。原典の §13.3 では Frobenius 多項式に ℓ⁻¹σ_ℓ⁻¹ を代入してこの係数が出る。ここで原典 ℓ は tame prime（本記録 p）であり、原典 p は係数素数（本記録 ℓ）。原典の双対・複素共役の固有値規約、Galois 作用、コホモロジー群、平滑化および同じ許容データへの同定は別の確認を要する。PDFのページ画像取得はエラーとなり目視未実施、本文テキストによる係数比較に限定する。
 
 **判定。** 射影の零/非零分岐、det/trace の稠密性と scalar 分岐、格子内の精度移送、逆元の合同、Euler 因子の指数と det(W−I) 合同、tame 指標 fiber、全成分の固定指数を再計算した。Chebotarev 稠密性、円分全射、原典での同一対象・全仮定の同定、上流の解析/関数体/局所体の残責務、h4・h5 と Pin7 の統合監査は未完。PLAN のみ更新、章・manifest・規約は不変。同一担当者の再計算と別観点照合。外部 Lean 全再ビルド・第三者独立査読は承認済みの完了条件外。
+
+### 横断監査第29回（2026-12-20）：glue2 における同一許容データと Pin7 の統合
+
+固定版40e56babの [AdmissibleHeckeAlgebraOfGenerated.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/AdmissibleHeckeAlgebraOfGenerated.lean) の glue2 本体を、[SmoothedZetaClassHodgeTateLawStatement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/SmoothedZetaClassHodgeTateLawStatement.lean) の hK4/hK5 の量化順序、[KatoGlobalUnitLawOfSmoothedClasses.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/KatoGlobalUnitLawOfSmoothedClasses.lean) の実引数と照合する。個別の存在命題を独立に選び直して結合していないかを重点的に検査する。
+
+#### 1. 一度選ばれる許容データと同一の Y
+
+hSrc の χg,hkill,hatt,hine から hPsi で ψ、hJ で付値と整合する埋め込み j を選ぶ。hCh の N,χ,θ,α,v,B,cc,c₁,d₁ は同じ g,ψ から得る。ε:Ω→ℂ、hTow の X を一度選択。ψ₀=ι⁻¹∘ψ、cw(x)=ι⁻¹(hatθ(x.val)/2)。hHat が cw の非零性と係数の整性を供給し、hCoef で W の行列成分と cw の有限集合を含む係数環 c00 を選ぶ。hAdm が同じ X,W,N,j,χ,α の pr,cf,χd,lam,κA と、加法性・ℤ_ℓ線形性・整数性・Galois/Hecke/diamond/U 作用・IsLamFR を供給する。hGm の gm も以後固定。
+
+hWn の全成分 x について同じ pr,cf,gm,ψ₀,c₁,d₁ を渡す。c₁,d₁ と 6ℓN の互いに素条件、N と ℓ の互いに素条件、hgm の Γ₁(N) 条件を使用する。hK4 の出力は c₀',m,cf',S',Y,y と IsZWc(hZW), ShCoc(hSh), push,連続性,有限集合局所定数性(hYE),整性(hYO),cf⊂cf'、および ℓ^m y,ℓ^m Y の第二成分について Sys,IwSys2,SpLink。
+
+[ChiFix.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/ChiFix.lean) の χ' は gcd(a,N)=1 なら χd(a)、そうでなければ0。χd の単元上での複素指標との一致と埋め込みの単射性から χ'(ab)=χ'(a)χ'(b)、単元上 χ'(a)^φ(N)=1、mod N 周期性を得る。非単元が一つでもあれば積も非単元なので積公式の両辺0。N=0 の単元条件は a=1 の別分岐、glue2 では N≥5。hFR' は単元上の χ' と χd の等式を IsLamFR の入力に代入、hFR2 は hpdiam を同じ等式で移す。lam を取り直さない。
+
+hK5 の呼出しに hK4 と同一の X,pr,N,cw,c₁,d₁,gm,ψ₀,cf,c₀',Y,j と hZW,hSh,hYE,hYO の第二成分を実際に渡している。hK5 の追加条件 AdmissibleHodgeTateZetaClassParams は N≥5、gm の合同条件、α のノルム1、pr の U 固有値式から供給。d₀=ℓ+1 は gcd(d₀,ℓ)=1、d₀≥2、d₀≡1 mod ℓ。したがって hK5 の出力 hHT は新しい任意の Y ではなく Z₀(r,s,u)=Y(r,s,u)_1−d₀Y(r,s,ud₀)_1 の HTLaw。
+
+#### 2. 4項から8項への平滑化・係数・非零モーメント
+
+hK5 が κ5≠0,v5,m₀,c₂ を返す。hRhs が AvgEq/AvgMF を用いて lam の chiProj の有限和を明示式へ移す。b4=smB、t4=smT とし、β=(b4,−d₀b4)、t=(t4,d₀t4) と連結。任意の指標 ψ' の逆指標について、乗法性から
+    Σ_{i<8} β_i ψ'⁻¹(t_i)=(1−d₀ψ'⁻¹(d₀)) Σ_{i<4} b4_i ψ'⁻¹(t4_i).
+第二ブロックの各項は −d₀ψ'⁻¹(d₀)b4_iψ'⁻¹(t4_i)。[HtLawCongr.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/HtLawCongr.lean) は RHS の等式を m≥max(m₀,1) で代入するので合同精度を変更しない。hExpl の係数 κ5κAφ(N) は3因子とも非零。ここで hRhs の入力は同じ lam,χ',N,c₁,d₁ である。
+
+hSmNz の元の t4_i は ℓ と互いに素、d₀ もそうなので全 t_i が単元。ψ(d₀)=1 と t の第2ブロックから複素数のモーメント
+    Σ_{i<8} ι(β_i)ψ⁻¹(t_i)t_i^e=(1−d₀^(e+1)) Σ_{i<4}ι(b4_i)ψ⁻¹(t4_i)t4_i^e.
+元の和 S4≠0 は hSmNz、前因子≠0 は d₀>1,e≥1 より従う。この非零性は同じ係数・点の組に対して hPin に渡される。複素数側の非零を ℓ-adic 単元性と混同しない。
+
+[ExplSmul.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/ExplSmul.lean) は hK4 の m で hExpl を拡大：κ↦ℓ^mκ、o_i↦ℓ^mo_i、|ℓ^m|≤1 より Cg の精度を保持、κ≠0 を保持。hMono で cf⊂cf' に移し、ℓ^m smZ(Y_1)=smZ(ℓ^mY_1) を分配則で確認する。よって hExpl2 の Z は hK4 のスケール済み IwSys2 に対する平滑化と同じ。
+
+#### 3. Sys/IwSys2/SpLink を同時に平滑化する検算
+
+[SmNormNat.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/SmNormNat.lean) の smSys は Z=ℓ^mY_1、y₀=ℓ^m y に適用される。a=1−d₀^(e+1)∈cf'.O として y_sm=a y₀、Z_sm(r,s,u)=Z(r,s,u)−d₀Z(r,s,ud₀)。sm_sys は y の cocycle、整数性、非分岐 coboundary、tame の Y,b,t をすべて a 倍し、Euler 因子 P と unit u およびその合同は変更しない。行列作用と a 倍の可換性から各 coboundary は a 倍されたものと一致。sm_iw の積の添字は単元群が可換なので ud₀κ=uκd₀、push の fiber は u'↦u'd₀ により全単射、還元写像は d₀ の像と可換。整数性は差と整数 d₀ 倍で保存する。
+
+r≥max(n,1)、η(u)=[u]^(−e)ψ₀(u mod ℓ) と置く。第28回の逆元差と d₀≡1 mod ℓ から |η(u)−d₀^eη(ud₀)|≤|ℓ|^n。Σ_uη(ud₀)Z(ud₀)=Σ_uη(u)Z(u) を単元置換で得る。F=sp_η(Z)、F_sm=sp_η(Z_sm) とすると
+    a(y₀)_1−F_sm=a((y₀)_1−F)+d₀Σ_u(η(u)−d₀^eη(ud₀))Z(ud₀).
+右辺第1項は元の SpLink と |a|≤1、第2項は上の η の合同と |Z|≤1, |d₀|=1、非archimedean有限和評価でいずれも精度 n。閾値は max(r₀,n,1)。従って同じ y_sm,Z_sm で SpLink が得られ、hSys/hIw/hSp の3系統が一致する。係数 a が単元であることは不要。
+
+#### 4. Pin7 の引数と最終出力
+
+ν=nuD W e ψ₀ は ρK の (1,1) 成分が非零ならその成分を取る。hDet と hine の determinant/慣性関係を hρ=ε_ℓ^eχg⁻¹W₁₁ へ代入して慣性上 ρK₁₁=1、従って ν=1。Frobenius σ について hFrob の ε_ℓ,W₁₁ のノルム1、χg の有限位数によるノルム1から |ρK₁₁(σ)|=1、非零なので fallback ではない。これらと hExpl2, hMeasMu, hsumne, 全 t の単元条件を同一の hPin に渡す。
+
+[LawMono.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/FrobeniusHodgeTateLaws/LawMono.lean) の pinOf は hM=meas3 の cO,L,κ,φ,n₀,r₁ と hE=hExpl2 の κ₀,vv,m₀,c₀ を取得し、hCoef により cf' と cO を含む c' を選ぶ。第12回の cg_scale と cg_cases により κ₀/κ の精度損失を閾値 N で処理、m≥max(m₀,N,1) で p²=s²=1 なら p=s または p=−s の2分岐。κ₀/κ≠0、φ⁻¹ と ψ₀ の一致、n₀+r の非零合同が Pin7 の実フィールドに入る。hSm は上記同一 Z,y を平滑化し、hMono で Sys と IwSys2 を cf' から c' へ移す。glue2 の最終出力は c',y_sm,S',ν,chiK ψ₀,Z_sm と Sys,IwSys2,SpLink,Pin7。Pin7 の対象 Z_sm が別の存在証明の Z にすり替わっていないことを hPin/hSm の引数および最終タプルから確認した。
+
+**判定。** 固定版の glue2 における hK4/hK5 の同一許容データ、同一 Y の再利用、平滑化の8項展開、非零モーメント、係数環の包含、スケールと特殊化の可換性、Pin7 の同一 Z への結合を再計算・別観点照合した。Kato の全残責務の完了判定ではない。hAdm/hCh の実供給の全葉、hRhs/Meas3 の解析的原典対応、hK4/hK5 の上流残責務、局所体・関数体の外部原典との完全同定は引き続き残す。特にこの同一データは glue2 内部に限り、後続の Liu v2/Hypothesis 7.9 を含む全証明経路の canonical 同一許容データとは区別する。PLANのみ追記、講義・manifest・規約は不変。同一担当者による計算と別観点照合、第三者独立査読・外部 Lean 全再ビルドは承認済みの完了条件外。
