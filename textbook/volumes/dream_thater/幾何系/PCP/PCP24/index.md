@@ -98,7 +98,7 @@ $$
 =|\alpha v_1+\beta v_2|_g^2\ge0
 $$
 
-なので半正定値である。また Cauchy–Schwarz の不等式から $c^2\le ab$ となり、平方根の中身は非負である。
+なので半正定値である。また [Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) から $c^2\le ab$ となり、平方根の中身は非負である。
 
 $$
 \left(\frac{a+b}{2}\right)^2-(ab-c^2)
