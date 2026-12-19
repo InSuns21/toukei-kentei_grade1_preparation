@@ -1,0 +1,24 @@
+id: SURG9
+title: "群環上のL群・単連結L群の主張と具体例"
+volume: foundations
+status: supplementary
+prerequisites: [SURG8]
+official_scope: []
+learning_objectives:
+  - 群環と反転による交叉情報の保持を説明できる
+  - 整数二次形式のラグランジュ部分群を判定し双曲分解を導出できる
+  - 安定同値と直交和による偶数次元L群を説明できる
+  - 単連結L群の周期表と符号数・Arfを使って具体的に計算できる
+definitions:
+  - { id: SURG9-DEF-01, name: 群環と反転 }
+  - { id: SURG9-DEF-02, name: ラグランジュ部分群 }
+  - { id: SURG9-DEF-03, name: 偶数次元の二次L群 }
+theorems:
+  - { id: SURG9-THM-01, name: ラグランジュ部分群からの双曲分解 }
+  - { id: SURG9-THM-02, name: 単連結L群の計算 }
+canonical_examples: [双曲平面, E8格子, Arf不変量による安定分類]
+problem_patterns: [SURG9-A01, SURG9-A02, SURG9-A03, SURG9-A04, SURG9-B01, SURG9-B02, SURG9-B03, SURG9-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }
