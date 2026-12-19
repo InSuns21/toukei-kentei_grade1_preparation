@@ -2,7 +2,7 @@ id: SURG3
 title: "一般位置・法束自明化・手術可能性の条件"
 volume: foundations
 status: supplementary
-prerequisites: [SURG2, MORS4, MORS14]
+prerequisites: [SURG2, MORS4, MORS14, LIE3]
 official_scope: []
 learning_objectives:
   - 一般位置による階数不足と二点一致の次元を導出できる
