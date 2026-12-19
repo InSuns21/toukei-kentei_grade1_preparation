@@ -2,7 +2,7 @@ id: "ATG26"
 title: "元の因子上の実行と帰納閉包：flat存在からII部の条件を消去"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG25","ATG21","ATG17","ATG16","ATG11","ATG15","ATG22"]
+prerequisites: ["ATG25","ATG21","ATG17","ATG16","ATG11","ATG15","ATG22","MMX15"]
 official_scope: []
 learning_objectives: ["側履歴の分割検査と一意延長を導出する","多尺度配分とrail移動を計算し容量を検証する","自己入力による符号付き和の等式を証明する","二誤差の分母障壁による全次元の帰納と平面版の適用を説明する"]
 definitions: [{"id":"ATG26-DEF-01","name":"分散タスク計画"}]

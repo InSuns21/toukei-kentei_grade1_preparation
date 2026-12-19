@@ -2,7 +2,7 @@ id: "ATG25"
 title: "controllerとpin区間：入力・rail・加速縮約の整合"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG24","ATG21","ATG22","ATG17"]
+prerequisites: ["ATG24","ATG21","ATG22","ATG17","MMX15"]
 official_scope: []
 learning_objectives: ["制御プログラムの合法な入力とpin容量を確認する","全設定で二誤差と価格不足を保つ","集中配線と区間配線の規模を導出する","外側の和と主グラフを分けて再圧縮の精度を評価する"]
 definitions: [{"id":"ATG25-DEF-01","name":"制御プログラムと合法な選択子"}]
