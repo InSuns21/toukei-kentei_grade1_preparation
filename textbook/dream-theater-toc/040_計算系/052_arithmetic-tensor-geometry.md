@@ -29,3 +29,5 @@
 26. [ATG26 元の因子上の実行と帰納閉包：flat存在からII部の条件を消去](textbook/volumes/dream_thater/計算系/ATG/ATG26/index.md)
 27. [ATG27 多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡](textbook/volumes/dream_thater/計算系/ATG/ATG27/index.md)
 28. [ATG28 Archimedes移送：共役の寄与を制御して比較不等式を導く](textbook/volumes/dream_thater/計算系/ATG/ATG28/index.md)
+29. [ATG29 有限素点移送：パラメータ多様体の枝・補間・合同の同時制御](textbook/volumes/dream_thater/計算系/ATG/ATG29/index.md)
+30. [ATG30 行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択](textbook/volumes/dream_thater/計算系/ATG/ATG30/index.md)
