@@ -101,7 +101,27 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[ラグランジュ部分群](#def-surg9-lagrangian) $U$ の基底 $e_1,\ldots,e_m$ を選びます。$U^*=\operatorname{Hom}(U,\mathbb Z)$ を整数双対とします。直和因子なので $K=U\oplus V$ と書き、$U$ の任意の整数汎関数を $V$ 上で零とすれば $K$ へ延長できます。$\lambda$ の単模性から $K\to U^*$、$x\mapsto\lambda(-,x)|_U$ は全射です。核は $U^\perp=U$。各双対基底を持ち上げて $f_j$ を選ぶと $\lambda(e_i,f_j)=\delta_{ij}$ で、任意の $x$ は $x-\sum_i\lambda(e_i,x)f_i\in U$。独立性も $e_i$ との交叉から $f$ の係数が零と分かるので、$e_i,f_i$ は整数基底です。
+[ラグランジュ部分群](#def-surg9-lagrangian) $U$ の基底 $e_1,\ldots,e_m$ を選びます。$U^*=\operatorname{Hom}(U,\mathbb Z)$ を整数双対とします。
+
+直和因子なので $K=U\oplus V$ と書き、$U$ の任意の整数汎関数を $V$ 上で零とすれば $K$ へ延長できます。$\lambda$ の単模性から次の写像は全射です。
+
+$$
+K\longrightarrow U^*,\qquad x\longmapsto\lambda(-,x)|_U.
+$$
+
+核は $U^\perp=U$ です。各双対基底を持ち上げて $f_j$ を選ぶと
+
+$$
+\lambda(e_i,f_j)=\delta_{ij}.
+$$
+
+従って任意の $x$ について
+
+$$
+\lambda\left(e_j,x-\sum_i\lambda(e_i,x)f_i\right)=0.
+$$
+
+この差は核である $U$ に入ります。これで全体が基底候補により生成されることが分かります。一次関係式を各 $e_i$ と交叉させると $f_i$ の係数が全て零となり、残りも $U$ の基底の独立性から零です。従って $e_i,f_i$ は整数基底です。
 
 $A_{ij}=\lambda(f_i,f_j)$ とし、整数行列 $C=(C_{ij})$ を使って $f'_j=f_j+\sum_{i=1}^m e_i C_{ij}$ と変えます（添字 $i,j$ は $1,\ldots,m$）。逆変換は $f_j=f'_j-\sum_i e_i C_{ij}$ なので整数基底を保ちます。$\lambda(e_i,e_j)=0$、$\lambda(f_i,e_j)=\varepsilon\delta_{ij}$ を用いて展開すると
 $$
@@ -112,7 +132,16 @@ $$
 $$
 $\varepsilon=1$ なら $A$ は対称で対角は偶数です（[偶数中間次元の二次精密化の判定](../SURG8/index.md#thm-surg8-even)）。$C_{ii}=-A_{ii}/2$、$i<j$ に対し $C_{ij}=-A_{ij}, C_{ji}=0$ と取れば全成分が零になります。従って $\mu(f'_j)=0$ も対角条件から従います。
 
-$\varepsilon=-1$ なら $A$ は交代行列です。$i<j$ で $C_{ij}=A_{ij},C_{ji}=0$ とし、対角を後で選びます。これで非対角成分が零、対角は常に零です。$\mu(f'_j)=\mu(f_j)+[\lambda(f_j,\sum_i e_i C_{ij})]=\mu(f_j)-[C_{jj}]$ なので、$C_{jj}$ を $\mu(f_j)$ の整数代表に取れば精密化も零です。$e_i$ の精密化はもともと零であり、$\lambda(e_i,f'_j)=\delta_{ij}$ は保存されます。
+$\varepsilon=-1$ なら $A$ は交代行列です。$i<j$ で $C_{ij}=A_{ij},C_{ji}=0$ とし、対角を後で選びます。これで非対角成分が零、対角は常に零です。
+
+ラグランジュ部分群上で精密化が零であることから、
+
+$$
+\mu(f'_j)=\mu(f_j)+[\lambda(f_j,\sum_i e_i C_{ij})]
+=\mu(f_j)-[C_{jj}].
+$$
+
+従って $C_{jj}$ を $\mu(f_j)$ の整数代表に取れば精密化も零です。$e_i$ の精密化はもともと零であり、$\lambda(e_i,f'_j)=\delta_{ij}$ は保存されます。
 
 これで $e_i,f'_i$ が張る各平面は互いに直交します。精密化の和と整数倍の条件を用いれば各平面で $\mu(ae_i+bf'_i)=[ab]$ となります。従って全体は双曲平面の直交和です。
 <!-- proof-end -->
@@ -294,7 +323,21 @@ Arf 1 の平面を二つ直交和にしたとき、$u=e_1+e_2,\ v=f_1+f_2$ が�
 <!-- solution-start -->
 **詳細解答**
 
-$\mu(u)=1+1=0$、$\mu(v)=1+1=0$ ですが整数交叉数は $\lambda(u,v)=2$ で零ではありません。$v'=f_1-f_2$ とすれば $\lambda(u,v')=1-1=0$、$\mu(v')=1+1=0$。$u,e_2,v',f_2$ は整数基底（逆に $e_1=u-e_2,f_1=v'+f_2$）です。$x=a_1e_1+a_2e_2+b_1f_1+b_2f_2$ が $u,v'$ に直交する条件は $b_1+b_2=0,\ a_1-a_2=0$。従って $x=a_1u+b_1v'$ です。精密化は $U$ 上零で、[ラグランジュ部分群](#def-surg9-lagrangian) の条件を満たします。
+$\mu(u)=1+1=0$、$\mu(v)=1+1=0$ ですが整数交叉数は $\lambda(u,v)=2$ で零ではありません。$v'=f_1-f_2$ とすれば
+
+$$
+\lambda(u,v')=1-1=0,\qquad \mu(v')=1+1=0.
+$$
+
+$u,e_2,v',f_2$ は整数基底です。実際、逆に $e_1=u-e_2,f_1=v'+f_2$ と書けます。
+
+任意の元を
+
+$$
+x=a_1e_1+a_2e_2+b_1f_1+b_2f_2
+$$
+
+とすると、$u,v'$ に直交する条件は $b_1+b_2=0,\ a_1-a_2=0$ です。従って $x=a_1u+b_1v'$ となります。精密化は $U=\mathbb Zu+\mathbb Zv'$ 上零であり、[ラグランジュ部分群](#def-surg9-lagrangian) の条件を満たします。
 <!-- solution-end -->
 
 <a id="ex-surg9-b03"></a>
