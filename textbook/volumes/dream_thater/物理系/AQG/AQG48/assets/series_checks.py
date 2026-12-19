@@ -31,13 +31,13 @@ def curve(points, group, name, color, width, dash=''):
 
 
 def axes(ymax, yvalues, xmax, xvalues, xlabel, ylabel):
-    x = lambda t: 48 + 284 * t / xmax
-    y = lambda t: 184 - 140 * t / ymax
-    a = [line(48,44,48,184,stroke='#334155'), line(48,184,332,184,stroke='#334155'), label(8,22,ylabel)]
+    x = lambda t: 54 + 278 * t / xmax
+    y = lambda t: 174 - 130 * t / ymax
+    a = [line(54,44,54,174,stroke='#334155'), line(54,174,332,174,stroke='#334155'), label(8,22,ylabel)]
     for v in yvalues:
-        a += [line(43,y(v),48,y(v),stroke='#334155'), label(38,y(v)+4,f'{v:g}','end')]
+        a += [line(49,y(v),54,y(v),stroke='#334155'), label(34,y(v)+4,f'{v:g}','end')]
     for v, s in xvalues:
-        a += [line(x(v),184,x(v),189,stroke='#334155'), label(x(v),204,s,'middle')]
+        a += [line(x(v),174,x(v),179,stroke='#334155'), label(x(v),204,s,'middle')]
     a += [label(344,224,xlabel,'end')]
     return x, y, a
 
@@ -61,8 +61,8 @@ def focusing():
         assert abs(r-expected)<2e-6
     a += [curve([(x(u),y(max(0,v))) for u,v in zip(us,values)],'focus','shear','#1d4ed8',2.5),
           curve([(x(0),y(1)),(x(1),y(0))],'focus','flat','#b45309',2,'6 4'),
-          line(95,18,115,18,stroke='#1d4ed8',stroke_width='2.5'),label(120,22,'cos u + sin u'),
-          line(243,18,263,18,stroke='#b45309',stroke_width='2',stroke_dasharray='6 4'),label(268,22,'1 - u')]
+          line(93,18,109,18,stroke='#1d4ed8',stroke_width='2.5'),label(124,22,'cos u + sin u'),
+          line(242,18,256,18,stroke='#b45309',stroke_width='2',stroke_dasharray='6 4'),label(271,22,'1 - u')]
     svg('focusing.svg','Focusing','The solid radius turns at pi/4 and vanishes at 3pi/4; the dashed incoming flat radius vanishes at u=1.',a)
 
 
@@ -77,8 +77,8 @@ def cutoff():
     x,y,a=axes(6,[0,2,4,6],7,[(0,'1'),(2,'4'),(4,'16'),(6,'64'),(7,'128')],'N (log₂)','sum')
     a += [curve([(x(log2(n)),y(v)) for n,v in zip(ns,absolute)],'cutoff','absolute','#1d4ed8',2.5),
           curve([(x(log2(n)),y(v)) for n,v in zip(ns,harmonic)],'cutoff','harmonic','#b45309',2,'6 4'),
-          line(83,18,103,18,stroke='#1d4ed8',stroke_width='2.5'),label(108,22,'Σ 1/(2k²)'),
-          line(226,18,246,18,stroke='#b45309',stroke_width='2',stroke_dasharray='6 4'),label(251,22,'Σ 1/k')]
+          line(82,18,98,18,stroke='#1d4ed8',stroke_width='2.5'),label(113,22,'Σ 1/(2k²)'),
+          line(225,18,241,18,stroke='#b45309',stroke_width='2',stroke_dasharray='6 4'),label(256,22,'Σ 1/k')]
     svg('cutoff.svg','Cutoff and coefficient','At s=1 the sum of moduli stays below pi squared over 12, while the magnitude of the cubic coefficient grows with the harmonic sum.',a)
 
 
@@ -93,10 +93,10 @@ def gram():
     for j,(lam,_) in enumerate(pairs,1):
         cx=x(j)
         if lam:
-            a.append(f'<rect x="{cx-17}" y="{y(lam)}" width="34" height="{184-y(lam)}" fill="#1d4ed8"/>')
+            a.append(f'<rect x="{cx-17}" y="{y(lam)}" width="34" height="{174-y(lam)}" fill="#1d4ed8"/>')
         else:
-            a.append(f'<circle cx="{cx}" cy="184" r="3" fill="#1d4ed8"/>')
-        a.append(label(cx,y(lam)-9,str(lam),'middle'))
+            a.append(f'<circle cx="{cx}" cy="174" r="3" fill="#1d4ed8"/>')
+        a.append(label(cx,y(lam)-20,str(lam),'middle'))
     svg('gram.svg','Gram spectrum','Eigenvalues 0, 1 and 3. The single zero eigenvalue gives one null combination and rank two.',a)
 
 
