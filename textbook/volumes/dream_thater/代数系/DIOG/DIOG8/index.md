@@ -1,6 +1,6 @@
 # DIOG8 Hermitian格子とArakelov次数
 
-これまで高さは点や可逆層を局所的に測り、それらを数体全体で足し合わせて作りました。今度は複数のベクトルを同時に測ることを考えます。例えば整数格子の基底が $(2,0),(0,3)$ なら基本平行四辺形の面積は6です。しかし同じ整数格子でも長さを測る計量を変えると面積は変わります。格子そのものの算術的情報と、無限素点での計量を統合する量がArakelov次数です。
+これまで高さは点の座標を局所的に測り、それらを数体全体で足し合わせて作りました。今度は複数のベクトルを同時に測ることを考えます。例えば整数格子の基底が $(2,0),(0,3)$ なら基本領域の面積は6です。しかし同じ整数格子でも長さを測る計量を変えると面積は変わります。格子そのものの算術的情報と、無限素点での計量を統合する量がArakelov次数です。
 
 対数は底2です。数体 $K$ の次数を $n=[K:\mathbb Q]$、実埋め込みの数を $r_1$、複素共役対の数を $r_2$ とし、$n=r_1+2r_2$ とします。[整数環](../../ANF/ANF1/index.md#def-anf1-ring-of-integers)を $R=\mathcal O_K$ と書きます。
 
@@ -12,17 +12,9 @@
 
 内積は基底を選べば行列 $G_\sigma$ で表せます。実素点では正定値対称行列、複素素点では正定値Hermitian行列（共役転置が自分に等しい行列）を用い、$z^*G_\sigma z>0$ が非零 $z$ で成立するようにします。複素共役のもう一方では共役された行列を使う規約です。これにより長さは $\|z\|_\sigma=\sqrt{z^*G_\sigma z}$ となります。
 
-<a id="def-diog8-hermitian-lattice"></a>
+この組は[RHP18の数体上のHermitian格子](../../RHP/RHP18/index.md#def-rhp18-hermitian-lattice)です。同講の全複素埋め込みでの定義から、実埋め込みでは共役不変な実部分空間を取り、非実埋め込みでは共役対の一方を選びます。残りの計量は共役条件で決まるので、同じ情報を表しています。以下、この格子を $\overline M$ と書きます。
 
-<!-- formal-statement-start -->
-> **定義（Hermitian格子）**
->
-> 数体 $K$ 上の有限次元ベクトル空間 $V$ と、$V$ を生成する有限生成 $\mathcal O_K$ 部分加群 $M$ を取る。各無限素点で $V_\sigma$ に正定値の内積（実では対称双線形、複素ではHermitian）を入れ、複素共役で両立させた組を Hermitian 格子 $\overline M$ と呼ぶ。
-<!-- formal-statement-end -->
-
-<!-- definition-example-start: def-diog8-hermitian-lattice -->
-**定義の確認**：$K=\mathbb Q,\ V=\mathbb Q^2,\ M=\mathbb Z^2$ とし、唯一の無限素点で $G=\operatorname{diag}(4,9)$ とします。二つの標準整数ベクトルで $V$ を生成し、内積は対称です。非零の実ベクトル $(a,b)$ に対し $4a^2+9b^2>0$ なので正定値です。複素素点はありません。長さは標準基底でそれぞれ2と3です。
-<!-- definition-example-end -->
+**例**：$K=\mathbb Q,\ V=\mathbb Q^2,\ M=\mathbb Z^2$ とし、唯一の無限素点で $G=\operatorname{diag}(4,9)$ とします。二つの標準整数ベクトルで $V$ を生成し、内積は対称です。非零の実ベクトル $(a,b)$ に対し $4a^2+9b^2>0$ なので正定値です。複素素点はありません。長さは標準基底でそれぞれ2と3です。
 
 整数構造が本当に実空間の格子になることも確かめましょう。$M$ から $K$ 基底 $e_1,\ldots,e_r$ を選び、$N=\bigoplus_i Re_i$ とします。$M$ の有限生成元の基底座標は $K$ に属し、共通の正整数 $a$ を掛ければすべて $R$ に入ります。従って
 $$
@@ -45,54 +37,53 @@ c_K=2^{-r_2}\sqrt{|D_K|}.
 $$
 $D_K$ は[数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant)です。何も計量を変えていない $R^r$ の共体積は $c_K^r$ なので、これを基準に比を取ります。共体積が小さければ次数が大きくなるよう、対数に負号を付けます。
 
+[RHP18のArakelov次数](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree)は、整数構造の指数と各埋め込みのGram行列から定義されます。本講では自然対数の値を $\ln 2$ で割った底2の値を $\widehat{\deg}(\overline M)$ とします。数体を越えた比較には、さらに数体次数で割った量が便利です。
+
 <a id="def-diog8-degree"></a>
 
 <!-- formal-statement-start -->
-> **定義（Arakelov次数と正規化次数）**
+> **定義（数体次数で正規化したArakelov次数）**
 >
-> 数体 $K$ 上の階数 $r>0$ の Hermitian 格子 $\overline M$ に対し、無限素点の実内積で測った共体積を $\operatorname{vol}(\overline M)$ とする。標準整数環の共体積を $c_K=2^{-r_2}\sqrt{|D_K|}$ と置き、
+> 数体 $K$ 上の階数 $r>0$ のHermitian格子 $\overline M$ の底2によるArakelov次数を $\widehat{\deg}(\overline M)$ とする。正規化次数を
 >
 $$
-\widehat{\deg}(\overline M)
-=-\log_2\frac{\operatorname{vol}(\overline M)}{c_K^r},
-\qquad
-\deg_{\rm norm}(\overline M)=\frac{\widehat{\deg}(\overline M)}{[K:\mathbb Q]}
+\deg_{\rm norm}(\overline M)
+=\frac{\widehat{\deg}(\overline M)}{[K:\mathbb Q]}
 $$
 > と定める。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog8-degree -->
-**定義の確認**：先の $\mathbb Q$ の例では $c_{\mathbb Q}=1,\ r=2,\ n=1$ です。標準基底は計量上で直交し長さが2,3なので基本領域の面積は6。正の共体積の比は6で、次数と正規化次数はともに $-\log_2 6$ です。標準計量なら面積1なので次数0です。
+**定義の確認**：先の $\mathbb Q$ 上の格子では標準基底が整数構造を生成するので指数は1、Gram行列式は36です。RHP18の次数公式を底2に直すと次数は $-\frac12\log_2 36=-\log_2 6$ です。数体次数は1なので正規化次数も $-\log_2 6$ になります。
 <!-- definition-example-end -->
 
-共体積を直接測る代わりに、計量の行列式と整数構造の指数を使って計算できます。
+<a id="ref-diog8-covolume"></a>
 
-<a id="thm-diog8-degree-formula"></a>
+### 共体積からの計算
 
-<!-- formal-statement-start -->
-> **定理（計量と指数による次数公式）**
->
-> 数体 $K$ 上の階数 $r$ の Hermitian 格子 $\overline M$ を取る。$M$ 内の $K$ 基底 $e_i$ が生成する $R$ 加群を $N=\bigoplus_i Re_i$、指数を $I=|M/N|$ とする。各無限素点でこの基底に関する内積行列を $G_\sigma$ とすれば
->
+$M$ 内の $K$ 基底 $e_i$ が生成する自由部分加群を $N$、指数を $I=|M/N|$ とします。[Arakelov次数の定義](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree)で全埋め込みの和を実埋め込みと非実共役対に分けると、
 $$
 \widehat{\deg}(\overline M)=
 \log_2 I
 -\frac12\sum_{\sigma\ {\rm real}}\log_2\det G_\sigma
 -\sum_{\tau\ {\rm complex}}\log_2\det G_\tau.
 $$
-> $I$ は有限であり、式の値は選んだ基底によらない。
-<!-- formal-statement-end -->
-
-### 証明の見取り図
-
-まず自由な部分加群の共体積を計量変更の体積倍率から求めます。複素行列の倍率は実体積では二乗になるため、実素点と複素素点で係数が異なります。最後に指数で割ります。
-
-<!-- proof-start -->
-### 証明
+ここで $G_\sigma$ は選んだ基底に関する内積行列です。[RHP18の次数の基底独立性](../../RHP/RHP18/index.md#thm-rhp18-degree-independence)に対応する共体積の計算を確認します。まず自由部分加群の共体積を求め、複素方向では実次元が二倍であることを使い、最後に指数で割ります。
 
 既に $N\subseteq M\subseteq a^{-1}N$ を示したので $I$ は有限です。標準計量において $N$ の像は $r$ 個の整数環格子の直積で共体積 $c_K^r$ です。
 
-実素点で内積行列 $G$ を使うとき、正定値性から計量に関するGram–Schmidtの操作が可能です。基底 $e_j$ から既に作った直交規格化ベクトル $u_i$ への成分を除き、$v_j=e_j-\sum_{i<j}\langle u_i,e_j\rangle u_i$ を作ります。$v_j$ は先行する基底の張る空間に $e_j$ が属さないため非零で、正の長さで割って $u_j=v_j/\|v_j\|$ とします。元の基底座標から規格化基底座標への変換行列を $T$ とすると、内積の一致から $G=T^{\mathsf T}T$ です。従って $(\det T)^2=\det G$ となり、体積倍率は $|\det T|=\sqrt{\det G}$ です。
+実素点で内積行列 $G$ を使うとき、正定値性から計量に関するGram–Schmidtの操作が可能です。基底から既に作った直交規格化ベクトルへの成分を除きます。
+$$
+v_j=e_j-\sum_{i<j}\langle u_i,e_j\rangle u_i.
+$$
+$v_j$ は基底の一次独立性により非零です。正の長さで割り、$u_j=v_j/\|v_j\|$ とします。
+
+元の基底座標から規格化基底座標への変換行列を $T$ とすると、内積の一致から
+$$
+G=T^{\mathsf T}T,\qquad
+(\det T)^2=\det G.
+$$
+従って体積倍率は $|\det T|=\sqrt{\det G}$ です。
 
 複素素点でも同じ直交化を使います。内積は第一変数で共役線形、第二変数で線形なので、上の射影係数はそのまま使えます。座標変換行列は $G=T^*T$ を満たします。直交化の順序から $T$ は上三角行列で、対角成分 $t_{jj}=\|v_j\|$ は正の実数です。複素成分を実部・虚部の順に並べると、実行列はブロック上三角で、対角ブロックは $t_{jj}I_2$ です。従って実体積倍率は $\prod_j t_{jj}^2=|\det T|^2=\det G$ です。従って
 $$
@@ -102,8 +93,12 @@ $$
 $$
 指数 $I$ は $M$ の $N$ による剰余類数です。$M$ の基本領域を $I$ 個の剰余類代表で平行移動すれば、境界を半開に取ることで $N$ の基本領域が得られます。よって $\operatorname{vol}(\overline N)=I\operatorname{vol}(\overline M)$ です。
 
-この二式を [Arakelov次数と正規化次数](#def-diog8-degree) に代入し、対数の積を和に直すと所望の式になります。共体積による定義が基底によらないため、右辺の指数と計量の組合せも基底によらない値です。
-<!-- proof-end -->
+この二式で共体積を表し、対数の積を和に直すと、
+$$
+-\log_2\frac{\operatorname{vol}(\overline M)}{c_K^r}
+=\widehat{\deg}(\overline M).
+$$
+これは先ほどの次数公式と一致します。共体積が基底によらないので、右辺の指数と計量の組合せも基底によらない値です。特に最初の実格子では共体積6、基準共体積1なので次数は $-\log_2 6$ と再確認できます。
 
 特に自由加群で基底が整数構造全体を生成すると $I=1$ です。例えば $K=\mathbb Q(i)$ では $c_K=1$ です。$M=R$ の複素計量で $\|z\|=3|z|$ とすると $G=(9)$ なので次数は $-\log_2 9=-2\log_2 3$、正規化次数は $-\log_2 3$ です。複素方向を実一次元と誤解すると次数が半分になってしまいます。
 
@@ -120,22 +115,14 @@ $$
 
 次数は格子の階数によって増減するので、異なる階数の格子を比べるには一階数あたりの値が必要です。数体の次数による正規化も同時に行います。
 
-<a id="def-diog8-slope"></a>
-
-<!-- formal-statement-start -->
-> **定義（Hermitian格子の傾き）**
->
-> 数体 $K$ 上の階数 $r>0$ の Hermitian 格子 $\overline M$ の正規化された傾きを
->
+[RHP18のHermitian格子の傾き](../../RHP/RHP18/index.md#def-rhp18-slope)は次数を階数で割った量で、同講では数体次数でも割った正規化傾きが導入されています。本講の $\mu$ は、その正規化傾きを底2に換算した量です。
 $$
-\mu(\overline M)=\frac{\widehat{\deg}(\overline M)}{[K:\mathbb Q]r}
+\mu(\overline M)=\frac{\widehat{\deg}(\overline M)}{[K:\mathbb Q]r}.
 $$
-> と定める。
-<!-- formal-statement-end -->
 
-<!-- definition-example-start: def-diog8-slope -->
-**定義の確認**：$\mathbb Q$ 上の $M=\mathbb Z^2$、計量 $G=\operatorname{diag}(1/4,4)$ は対称かつ非零 $(a,b)$ に対し $a^2/4+4b^2>0$ です。階数2、行列式1なので次数0、傾き0です。一方、第一軸の部分加群 $\mathbb Z(1,0)$ は階数1、長さ $1/2$ の基底を持つので次数1、傾き1です。全体の傾きは部分加群の傾きを上から抑えるとは限りません。
-<!-- definition-example-end -->
+**例**：$\mathbb Q$ 上の $M=\mathbb Z^2$ に対し $G=\operatorname{diag}(1/4,4)$ とします。非零の $(a,b)$ に対し $a^2/4+4b^2>0$ なので正定値です。階数2、行列式1なので次数0、傾き0です。
+
+一方、第一軸の部分加群 $\mathbb Z(1,0)$ は階数1、基底の長さは $1/2$ なので次数1、傾き1です。全体の傾きは部分加群の傾きを上から抑えるとは限りません。
 
 二つの格子の直和に各素点で直交和の計量を入れると、基本領域も直積になります。従って共体積の積と基準値 $c_K^{r+s}=c_K^rc_K^s$ から次数は加法的で、傾きは階数による重み付き平均になります。
 
@@ -173,7 +160,7 @@ $$
 $$
 \|x\|_W^2=\sum_{j=1}^N x_j^2\le Nt^2.
 $$
-[Arakelov次数](#def-diog8-degree) と [傾き](#def-diog8-slope) の式を順に解くと
+[共体積による次数の計算](#ref-diog8-covolume) と [傾き](../../RHP/RHP18/index.md#def-rhp18-slope) の式を順に解くと
 $$
 v=c_K^r2^{-\widehat{\deg}(\overline M)}
 =c_K^r2^{-nr\mu(\overline M)}.
@@ -198,7 +185,7 @@ $\mathbb Q$ 上の $M=\mathbb Z^2$ に計量 $G=\operatorname{diag}(4,16)$ を�
 <!-- solution-start -->
 **詳細解答**
 
-基底の長さは2,4で直交するので共体積は8です。[Arakelov次数](#def-diog8-degree) で $c_{\mathbb Q}=1$ だから $-\log_2 8=-3$、[傾き](#def-diog8-slope) は $-3/2$ です。
+基底の長さは2,4で直交するので共体積は8です。[共体積による次数の計算](#ref-diog8-covolume) で $c_{\mathbb Q}=1$ だから $-\log_2 8=-3$、[傾き](../../RHP/RHP18/index.md#def-rhp18-slope) は $-3/2$ です。
 <!-- solution-end -->
 
 <a id="ex-diog8-a02"></a>
@@ -212,7 +199,7 @@ $\mathbb Q$ 上の $M=3\mathbb Z$ に標準計量を入れます。次数と傾�
 <!-- solution-start -->
 **詳細解答**
 
-基底3の長さが3で、共体積も3です。$c_{\mathbb Q}=1,n=r=1$ なので [Arakelov次数](#def-diog8-degree) と [傾き](#def-diog8-slope) はともに $-\log_2 3$ です。
+基底3の長さが3で、共体積も3です。$c_{\mathbb Q}=1,n=r=1$ なので [共体積による次数の計算](#ref-diog8-covolume) と [傾き](../../RHP/RHP18/index.md#def-rhp18-slope) はともに $-\log_2 3$ です。
 <!-- solution-end -->
 
 <a id="ex-diog8-a03"></a>
@@ -226,7 +213,7 @@ $K=\mathbb Q(i)$、$M=\mathcal O_K$、$\|z\|=2|z|$ のとき次数、正規化�
 <!-- solution-start -->
 **詳細解答**
 
-複素素点一つ、$n=2,r=1$ です。行列 $G=(4)$ なので [次数公式](#thm-diog8-degree-formula) の複素項は $-\log_2 4=-2$ です。正規化次数は $-2/2=-1$、傾きも $-1$ です。
+複素素点一つ、$n=2,r=1$ です。行列 $G=(4)$ なので [次数公式](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree) の複素項は $-\log_2 4=-2$ です。正規化次数は $-2/2=-1$、傾きも $-1$ です。
 <!-- solution-end -->
 
 <a id="ex-diog8-a04"></a>
@@ -240,7 +227,7 @@ $\mathbb Q$ 上の $M=\mathbb Z^2$ の標準計量について、$N=2\mathbb Z\o
 <!-- solution-start -->
 **詳細解答**
 
-$I=|M/N|=2\cdot3=6$、$N$ の基底で $G=\operatorname{diag}(4,9)$ なので $\det G=36$ です。[次数公式](#thm-diog8-degree-formula) は $\log_2 6-\frac12\log_2 36=0$ となり、$M$ 自身の標準基底で計算した値と一致します。
+$I=|M/N|=2\cdot3=6$、$N$ の基底で $G=\operatorname{diag}(4,9)$ なので $\det G=36$ です。[次数公式](../../RHP/RHP18/index.md#def-rhp18-arakelov-degree) は $\log_2 6-\frac12\log_2 36=0$ となり、$M$ 自身の標準基底で計算した値と一致します。
 <!-- solution-end -->
 
 <a id="ex-diog8-b01"></a>
@@ -254,7 +241,7 @@ $I=|M/N|=2\cdot3=6$、$N$ の基底で $G=\operatorname{diag}(4,9)$ なので $\
 <!-- solution-start -->
 **詳細解答**
 
-実空間の次元は $nr$ なので全方向の長さを $s$ 倍すると共体積は $s^{nr}$ 倍です。[Arakelov次数](#def-diog8-degree) から新次数は旧次数 $-nr\log_2 s$。これを $nr$ で割ると新傾きは旧傾き $-\log_2 s$ です。複素素点の各方向が実二次元であることが次元 $nr$ に反映されています。
+実空間の次元は $nr$ なので全方向の長さを $s$ 倍すると共体積は $s^{nr}$ 倍です。[共体積による次数の計算](#ref-diog8-covolume) から新次数は旧次数 $-nr\log_2 s$。これを $nr$ で割ると新傾きは旧傾き $-\log_2 s$ です。複素素点の各方向が実二次元であることが次元 $nr$ に反映されています。
 <!-- solution-end -->
 
 <a id="ex-diog8-b02"></a>
@@ -268,7 +255,7 @@ $K=\mathbb Q(i)$、$\mathfrak a=(1+i)$ に標準計量を入れます。整数�
 <!-- solution-start -->
 **詳細解答**
 
-整数環の基底 $1,i$ に掛けると $\mathfrak a$ の基底は $1+i,-1+i$ です。実座標の列は $(1,1),(-1,1)$ なので行列式は $1-(-1)=2$。$c_K=1$ より [Arakelov次数](#def-diog8-degree) は $-\log_2 2=-1$ です。行列式の絶対値は指数2でもあり、イデアル公式と一致します。
+整数環の基底 $1,i$ に掛けると $\mathfrak a$ の基底は $1+i,-1+i$ です。実座標の列は $(1,1),(-1,1)$ なので行列式は $1-(-1)=2$。$c_K=1$ より [共体積による次数の計算](#ref-diog8-covolume) は $-\log_2 2=-1$ です。行列式の絶対値は指数2でもあり、イデアル公式と一致します。
 <!-- solution-end -->
 
 <a id="ex-diog8-b03"></a>
@@ -296,5 +283,17 @@ $\mathbb Q$ 上の $M=\mathbb Z^2$ と計量 $G=\operatorname{diag}(s^2,s^{-2})$
 <!-- solution-start -->
 **詳細解答**
 
-$s>0$ なので二つの固有値は正です。$\det G=s^2s^{-2}=1$ より共体積1、[Arakelov次数](#def-diog8-degree) と [傾き](#def-diog8-slope) は0です。非零整数対 $(a,b)$ の長さの二乗は $s^2a^2+s^{-2}b^2$。$a\ne0$ なら $s^2a^2\ge s^2$、$b\ne0$ なら $s^{-2}b^2\ge s^{-2}$ で、少なくとも一方が成立するため長さは $\min(s,s^{-1})$ 以上です。二つの基底ベクトルが長さ $s,s^{-1}$ を持つので下限は達成され、最短長は $\min(s,s^{-1})$ です。$s\to0$ とすれば傾きは常に0なのに最短長は0へ近づきます。短いベクトルの存在定理の上界は $\sqrt2$ ですが、逆向きの正の一様下界を意味しません。
+$s>0$ なので二つの固有値は正です。行列式は1なので共体積も1となり、[共体積による次数の計算](#ref-diog8-covolume) と [傾き](../../RHP/RHP18/index.md#def-rhp18-slope) はともに0です。
+
+非零整数対 $(a,b)$ の長さの二乗は
+$$
+\|(a,b)\|_W^2=s^2a^2+s^{-2}b^2.
+$$
+$a\ne0$ なら第一項が $s^2$ 以上、$b\ne0$ なら第二項が $s^{-2}$ 以上です。少なくとも一方が成立するため長さは $\min(s,s^{-1})$ 以上です。
+
+二つの基底ベクトルの長さはそれぞれ $s,s^{-1}$ なので、最短長は
+$$
+\min(s,s^{-1})
+$$
+です。$s\to0$ とすれば傾きは常に0なのに最短長は0へ近づきます。[短いベクトル評価](#thm-diog8-short-vector) の上界は $\sqrt2$ ですが、逆向きの正の一様下界を意味しません。
 <!-- solution-end -->
