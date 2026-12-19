@@ -2,7 +2,7 @@ id: SURG11
 title: "構造集合・normal invariant・手術完全列"
 volume: foundations
 status: supplementary
-prerequisites: [SURG6, SURG10, CBO10]
+prerequisites: [SURG6, SURG10, CBO10, HTOP12]
 official_scope: []
 learning_objectives:
   - 標識付きの構造集合の同値関係を説明できる
