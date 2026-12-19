@@ -1,0 +1,24 @@
+id: ATG17
+title: "flat次元の帰納と計算の複製：帰納仮定と出力の区別"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG16","ATG11"]
+official_scope: []
+learning_objectives:
+  - "対向座標wireの下界と矛盾条件を結び付ける"
+  - "三価プログラムの符号付き和と補助検査を説明する"
+  - "複製の尺度と辺の置換を計算する"
+  - "加速の出力と等号テンソルを区別する"
+definitions:
+  - { id: ATG17-DEF-01, name: "三価プログラム" }
+theorems:
+  - { id: ATG17-PROP-01, name: "次元帰納の矛盾条件" }
+  - { id: ATG17-LEM-01, name: "補助検査による符号付き和の保存" }
+  - { id: ATG17-PROP-02, name: "複製尺度の評価" }
+  - { id: ATG17-LEM-02, name: "複製辺の置換性" }
+canonical_examples: ["ANDと符号表の縮約","複製のpin数","XOR変位"]
+problem_patterns: ["ATG17-A01","ATG17-A02","ATG17-A03","ATG17-A04","ATG17-B01","ATG17-B02","ATG17-B03","ATG17-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }
