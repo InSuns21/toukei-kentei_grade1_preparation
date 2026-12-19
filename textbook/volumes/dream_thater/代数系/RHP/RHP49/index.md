@@ -154,7 +154,13 @@ $$
 \log B\le u^5+u^{21}Y\le u^{23}Y.
 $$
 
-ここでは [レベル3合同部分群の指数評価](../RHP29/index.md#prop-rhp29-level-three) から $\log I\le dN^2\log3\le u^5$ を使い、$(s+1)^2\le u^8$ を掛けました。最後の不等式は $u^5\le2u^5Y\le u^{21}Y$ と $2\le u^2$ によります。奇 $p$ では $\mathbb Q(\mu_p)\subset L$ だから塔の次数公式により $p-1\mid d$、従って $p\le d+1\le id=u$ です。$p=2$ でも $u\ge4$ から $p\le u$ です。また [境界行列の列ノルムによるねじれ評価](../RHP29/index.md#prop-rhp29-boundary-torsion) の $\log T\le B\log(i+2)$、$\log I\le I\le B$、$i+4\le2u$ より
+ここでは [レベル3合同部分群の指数評価](../RHP29/index.md#prop-rhp29-level-three) から $\log I\le dN^2\log3\le u^5$ を使い、$(s+1)^2\le u^8$ を掛けました。最後の不等式は $u^5\le2u^5Y\le u^{21}Y$ と $2\le u^2$ によります。[生成元数の一様評価と指数への帰着](../RHP28/index.md#prop-rhp28-uniform) と同じ根の条件を使います。奇 $p$ では $\mathbb Q(\mu_p)\subset L$ です。円分体の $\mathbb Q$ 上の基底と $L$ の円分体上の基底の積が $L$ の $\mathbb Q$ 上の基底になるので
+
+$$
+d=[L:\mathbb Q(\mu_p)](p-1).
+$$
+
+従って $p-1\mid d$、$p\le d+1\le id=u$ です。$p=2$ でも $u\ge4$ から $p\le u$ です。また [境界行列の列ノルムによるねじれ評価](../RHP29/index.md#prop-rhp29-boundary-torsion) の $\log T\le B\log(i+2)$、$\log I\le I\le B$、$i+4\le2u$ より
 
 $$
 (i+4)\log p+\log I+\log T
