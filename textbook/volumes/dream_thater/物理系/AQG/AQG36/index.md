@@ -16,9 +16,17 @@ $$
 
 ## 2. 二次挿入が作る二粒子状態
 
-[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)に従い、消滅・生成演算子を $a_k,a_k^\dagger$ と書きます。有限占有数ベクトルの線形包を共通定義域に取り、$a_k\Omega=0$ とします。座標は $q_k=\sqrt{v_k}(a_k+a_k^\dagger)$ です。これはAQG29の標準偏差 $s_k$ を $\sqrt{v_k}$ と置いた表示です。
+[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)に従い、消滅・生成演算子を $a_k,a_k^\dagger$ と書きます。ここで $a_k=A_k$、$a_k^\dagger=A_k^\dagger$ はAQG29の記号を小文字にしたものです。$\Omega$ はノルム1の真空であり、各モードの粒子数が零の状態です。占有数は各モードの励起の個数を表します。
 
-座標の二乗を作用させると真空の成分も残るため、二つの挿入の相関から独立な平均の積を除きます。有限切断 $N$ で $B_N=\sum_{k=1}^N q_k^2$ とし、期待値を $\langle B_N\rangle=\langle\Omega,B_N\Omega\rangle$ と書きます。内積は第二変数で線形です。
+有限個のモードだけを励起した占有数基底ベクトルの有限線形結合を共通定義域に取ります。$a_k\Omega=0$ とし、二粒子励起の記号を
+
+$$
+|2_k\rangle=\frac{(a_k^\dagger)^2}{\sqrt{2!}}\Omega
+$$
+
+とします。[励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)によりこのベクトルのノルムは1で、真空とは直交します。座標は $q_k=\sqrt{v_k}(a_k+a_k^\dagger)$ です。これはAQG29の標準偏差 $s_k$ を $\sqrt{v_k}$ と置いた表示です。
+
+座標の二乗を作用させると真空の成分も残るため、二つの挿入の相関から独立な平均の積を除きます。これを連結相関と呼びます。有限切断 $N$ で $B_N=\sum_{k=1}^N q_k^2$ とし、期待値を $\langle B_N\rangle=\langle\Omega,B_N\Omega\rangle$ と書きます。内積は第二変数で線形です。
 
 <a id="def-aqg36-connected-insertion"></a>
 
@@ -54,7 +62,7 @@ $B_N\Omega=\xi_N+\langle B_N\rangle\Omega$ を両辺のベクトルに代入し�
 
 <!-- definition-example-start: def-aqg36-connected-insertion -->
 
-$s=2$、$N=1$ とすると分散は $v_1=1/4$ です。[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)で構成した真空と励起の基底を使い、$a=a_1$ と略記します。消滅・生成作用の積を順に計算すると
+$s=2$、$N=1$ とすると分散は $v_1=1/4$ です。[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)で構成した真空と励起の基底を使い、$a=a_1$ と略記します。交換関係 $aa^\dagger-a^\dagger a=I$ と $a\Omega=0$ により、$a^2\Omega=a^\dagger a\Omega=0$、$aa^\dagger\Omega=\Omega$ です。従って消滅・生成作用の積を順に計算すると
 
 $$
 q_1^2\Omega=\tfrac14(a+a^\dagger)^2\Omega
@@ -129,7 +137,15 @@ $$
 最後の評価は単調減少関数 $x^{-2}$ の $[N,\infty)$ 上の積分によります。従ってCauchy列であり、Hilbert空間の完備性により極限が存在します。
 <!-- proof-end -->
 
-同じ計算を真空期待値で行えば、$\langle q_k^4\rangle=3v_k^2$ に対して中心化した二次挿入の分散は $3v_k^2-v_k^2=2v_k^2$ です。この係数2はGaussian四点関数の二つの連結Wick収縮に対応します。異なるモードの平均の積を除くと相関は零になります。
+同じ計算を真空期待値で確認します。共通定義域上で $q_k$ は対称で、$q_k^2\Omega$ もその定義域に属するので
+
+$$
+\langle q_k^4\rangle
+=\|q_k^2\Omega\|^2
+=v_k^2(1+2)=3v_k^2.
+$$
+
+従って中心化した二次挿入の分散は $3v_k^2-v_k^2=2v_k^2$ です。この係数2はGaussian四点関数の二つの連結Wick収縮に対応します。異なるモードの平均の積を除くと相関は零になります。
 
 ## 3. 位相を与えて対を消滅させる
 
@@ -211,7 +227,7 @@ $$
 
 以下で $O(t^a)$ は、十分小さい正の $t$ に対して絶対値が定数倍の $t^a$ 以下となる誤差を表します。添字 $N$ を付けた $O_N$ では定数が切断数に依存してよいとします。
 
-有限個の指数関数ならTaylor展開できます。しかし無限和で同じ操作ができるとは限りません。
+有限個の指数関数ならTaylor展開できます。しかし無限和で同じ操作ができるとは限りません。以下の $f_N'''(0)$ は切断数 $N$ を固定したまま、実変数 $t$ に関する三階の常微分 $d^3 f_N/dt^3$ を $t=0$ で評価したものです。有限和の式は $t=0$ を含む実数全体で定義できます。
 
 <a id="prop-aqg36-nonuniform-expansion"></a>
 
@@ -249,7 +265,13 @@ $$
 
 調和和は $\log(N+1)\le\sum_{k=1}^N 1/k\le1+\log N$ と積分比較できるので三次係数は発散します。
 
-次に無限和を調べます。$0<t<1/2$ として $K=\lfloor 1/t\rfloor$ と置きます。実数 $u$ に対して $|e^{-iu}-1+iu|\le u^2/2$ が成り立ちます。これは $e^{-iu}$ の二階微分の絶対値が1であることから積分形のTaylor剰余を評価したものです。
+次に無限和を調べます。$0<t<1/2$ として $K=\lfloor 1/t\rfloor$ と置きます。実数 $u$ に対して $|e^{-iu}-1+iu|\le u^2/2$ が成り立ちます。実変数 $u$ に関して二階微分は $-e^{-iu}$ です。積分形のTaylor剰余を使うと
+
+$$
+e^{-iu}-1+iu=-\int_0^u(u-v)e^{-iv}\,dv.
+$$
+
+絶対値を取れば、$u\ge0$ では $\int_0^u(u-v)\,dv=u^2/2$ です。$u<0$ の場合も積分の向きを反転させると同じ上界が得られます。
 
 $k\le K$ で $u=2kt$ を代入すると
 
@@ -333,7 +355,7 @@ $$
 - 問題: $N=3$ で $f_N(t)$ の二次・三次Taylor係数を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $e^{-2ikt}=1-2ikt+O(t^2)$ を有限和へ代入します。二次は $(1+1/4+1/9)/2=49/72$ です。三次は $-i(1+1/2+1/3)=-11i/6$ です。
+**詳細解答。** [摂動係数の発散と非解析的な補正](#prop-aqg36-nonuniform-expansion)の有限和の展開を使い、$e^{-2ikt}=1-2ikt+O(t^2)$ を代入します。二次は $(1+1/4+1/9)/2=49/72$ です。三次は $-i(1+1/2+1/3)=-11i/6$ です。
 <!-- solution-end -->
 
 <a id="ex-aqg36-b02"></a>
