@@ -1,0 +1,36 @@
+chapter: PCP24
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP22, M3T11, VAR7, VAR11]
+forward_references: []
+concepts:
+  - id: perelman.analytic-sweepout
+    name: "解析的球面掃引族"
+    kind: definition
+    introduction: formal
+    requires: [m3t.based-sphere-sweepout]
+  - id: perelman.sphere-energy-area
+    name: "球面写像のエネルギーと面積"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: perelman.area-energy-comparison
+    name: "面積とエネルギーの比較"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.sphere-energy-area]
+  - id: perelman.sphere-width
+    name: "球面掃引の幅"
+    kind: definition
+    introduction: formal
+    requires: [perelman.analytic-sweepout, perelman.sphere-energy-area]
+  - id: perelman.positive-sweep-width
+    name: "非零次数の掃引幅の正値性"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.sphere-width, m3t.nontrivial-sphere-sweepout]
+  - id: perelman.tightened-sweepout
+    name: "幅を実現する引き締め掃引族"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.sphere-width, perelman.positive-sweep-width, calculus-of-variations.minimal-surface-definition]

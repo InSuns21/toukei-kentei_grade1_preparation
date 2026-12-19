@@ -1,0 +1,26 @@
+chapter: PCP23
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP22, M3T7, M3T10]
+forward_references: []
+concepts:
+  - id: perelman.volume-budget
+    name: "時間依存の体積収支"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.weighted-volume-count]
+  - id: perelman.cut-time-bound
+    name: "切断を伴う手術時刻の上界"
+    kind: corollary
+    introduction: formal
+    requires: [perelman.volume-budget]
+  - id: perelman.component-ledger
+    name: "手術の成分収支記録"
+    kind: definition
+    introduction: formal
+    requires: [m3t.sphere-cut-cap]
+  - id: perelman.discard-count
+    name: "成分除去回数の上界"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.component-ledger, m3t.sphere-cut-components]

@@ -23,3 +23,5 @@
 20. [PCP20 手術後の標準近傍と短時間局所制御](textbook/volumes/dream_thater/幾何系/PCP/PCP20/index.md)
 21. [PCP21 手術付き非崩壊定理：L曲線と手術障害](textbook/volumes/dream_thater/幾何系/PCP/PCP21/index.md)
 22. [PCP22 帰納的手術フロー存在：パラメータ選択と局所有限性](textbook/volumes/dream_thater/幾何系/PCP/PCP22/index.md)
+23. [PCP23 体積減少・discardされる成分・有限時間の手術数](textbook/volumes/dream_thater/幾何系/PCP/PCP23/index.md)
+24. [PCP24 極小曲面／minimax幅の定義と正値性](textbook/volumes/dream_thater/幾何系/PCP/PCP24/index.md)
