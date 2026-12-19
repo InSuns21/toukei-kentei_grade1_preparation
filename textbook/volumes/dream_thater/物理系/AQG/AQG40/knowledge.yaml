@@ -1,0 +1,29 @@
+chapter: AQG40
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG39, AQG38, AQG32]
+concepts:
+  - id: aqg.finite-area-spectrum-weight
+    name: 有限次元の面積分解と熱的重み
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限次元の面積分解と熱的重み）]
+    requires: [aqg.conditional-diamond-finite-dimension]
+  - id: aqg.joint-cut-thermal-trace
+    name: 独立な二成分の部分和と熱的トレース
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（独立な二成分の部分和と熱的トレース）]
+    requires: [aqg.finite-area-spectrum-weight, aqg.single-cut-absolute-convergence]
+  - id: aqg.thermal-energy-band-count
+    name: 熱的トレースと有限エネルギー帯の状態数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（熱的トレースと有限エネルギー帯の状態数）]
+    requires: [aqg.joint-cut-thermal-trace]
+  - id: aqg.boundary-ground-cyclic-sector
+    name: 最小射影からの境界生成空間
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（最小射影からの境界生成空間）]
+    requires: [aqg.thermal-energy-band-count, aqg.fixed-area-source-factor]
