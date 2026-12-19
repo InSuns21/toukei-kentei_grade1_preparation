@@ -36,7 +36,7 @@ $N_P>0$ のとき $\psi_P=\Phi_P/\sqrt{N_P}$ です。$\bar H$ 側のブース�
 $$
 W=C^\dagger C,\qquad \Phi_P=\sum_i Ce_i\otimes\bar e_i,\qquad
 N_P=\|\Phi_P\|^2>0
-$
+$$
 
 > と仮定する。$O$ は $K\otimes\bar H$ 上の有界自己共役作用素とし、
 
@@ -46,7 +46,7 @@ $$
 
 $$
 \psi_{\eta,P}=(I\otimes\overline{U_\eta})\psi_P,\quad D_P=PWP/N_P
-$
+$$
 
 > とおく。このとき、
 
