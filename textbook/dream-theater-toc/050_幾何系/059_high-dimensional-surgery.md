@@ -15,3 +15,5 @@
 12. [SURG12 n=5の別処理：Smaleの結果と境界次元を区別、Theta_5=0への文献ルート](textbook/volumes/dream_thater/幾何系/SURG/SURG12/index.md)
 13. [SURG13 PL／TOP／DIFFの区別・TOP/PL・PL/Oの役割、位相多様体への一般化](textbook/volumes/dream_thater/幾何系/SURG/SURG13/index.md)
 14. [SURG14 MilnorのS^3束から7次元球面を作る・ホモトピー球面判定・微分同相障害](textbook/volumes/dream_thater/幾何系/SURG/SURG14/index.md)
+15. [SURG15 Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28](textbook/volumes/dream_thater/幾何系/SURG/SURG15/index.md)
+16. [SURG16 次元別総合：高次元Poincaréの証明・滑らかな版の反例と4次元への境界](textbook/volumes/dream_thater/幾何系/SURG/SURG16/index.md)

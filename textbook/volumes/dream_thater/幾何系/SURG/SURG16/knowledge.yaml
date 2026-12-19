@@ -1,0 +1,21 @@
+chapter: SURG16
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG3, SURG12, SURG13, SURG14, SURG15, CBO12]
+forward_references: []
+concepts:
+  - id: surg.smooth-poincare-route
+    name: "高次元滑らかな球面の二円板経路"
+    kind: theorem
+    introduction: formal
+    requires: [cbo.two-puncture-fundamental-group, cbo.two-puncture-homology, cbo.punctured-sphere-product, cbo.homotopy-sphere-two-disks, cbo.high-dimensional-homotopy-sphere-homeomorphism]
+  - id: surg.poincare-dimension-summary
+    name: "次元とカテゴリーによるPoincaréの結論"
+    kind: theorem
+    introduction: formal
+    requires: [surg.smooth-poincare-route, surg.smale-five-topological-sphere, surg.top-poincare, surg.pl-poincare, surg.smooth-five-sphere-standard, surg.theta-seven]
+  - id: surg.whitney-dimension
+    name: "Whitney円板の次元計算"
+    kind: proposition
+    introduction: formal
+    requires: []

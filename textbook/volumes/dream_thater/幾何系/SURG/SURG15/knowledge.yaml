@@ -1,0 +1,31 @@
+chapter: SURG15
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14]
+forward_references: []
+concepts:
+  - id: surg.theta-group
+    name: "ホモトピー球面の群"
+    kind: definition
+    introduction: formal
+    requires: [cbo.smooth-homotopy-sphere, surg.theta-five]
+  - id: surg.bp-subgroup
+    name: "平行化可能多様体の境界部分群"
+    kind: definition
+    introduction: formal
+    requires: [surg.theta-group]
+  - id: surg.km-map
+    name: "Kervaire–Milnorの余核写像"
+    kind: theorem
+    introduction: formal
+    requires: [surg.theta-group, surg.pt-correspondence, htop.framing-change, htop.stable-j]
+  - id: surg.km-kernel
+    name: "Kervaire–Milnorの核の定理"
+    kind: theorem
+    introduction: formal
+    requires: [surg.km-map, surg.bp-subgroup]
+  - id: surg.theta-seven
+    name: "7次元ホモトピー球面群の計算"
+    kind: theorem
+    introduction: formal
+    requires: [surg.km-kernel, htop.image-j]
