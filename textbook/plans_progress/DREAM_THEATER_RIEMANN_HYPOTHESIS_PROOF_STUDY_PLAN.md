@@ -688,3 +688,68 @@ LGC II Theorem 1.1 の一般結論は F-ss の monodromy dominance（Shin-regula
 
 判定：GC-1.9 の完全版と限定 recT、TypeLaw の慣性公式と正則軌道による一意性、segment の特性多項式、GC-1.0 の内部 Row0b 供給と外部 BLGGT の適用範囲を区別して確認した。GC-1.9 の epsilon/prod/sph/sat/全域 uniqueness/FieldCompatible の全消費箇所、recT の上流補題、CoreAll の実際の geometry・congruence・theta lift、GC-1.10–13 の period/WD/Artin/有限群の全対応は残る。第三者独立査読と外部Lean全再ビルドは完了ゲート外、数学的再計算と原典比較は維持する。講義status・manifest・共有規約は変更しない。
 
+### 2026-12-19 横断監査第10回：測度比例・格子和・特殊空間の減衰指数
+
+固定版 40e56bab の Rallis 型収束経路を第8回から継続。形式化された個別評価の数学的再計算と、外部の既知定理への全面的な還元を区別する。
+
+#### 1. Haar 比例の構成と正・有限性
+
+[UnfAbs.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/SmallCones/UnfAbs.lean) の haar_eq では P=NH T、G=PK、K はコンパクト。N×H×T の閉埋込みを η、μ_T の密度 χ(t) を付けた積測度を ρ とし、l=η_*ρ、m=mult_*(l×μ_K) とする。N の左移動・H の共役は μ_N を保存し、T の共役による押出しは χ(t) 倍。T 側の左移動による重み χ(t₀⁻¹t)=χ(t₀)⁻¹χ(t) と相殺するので m は左 P 不変。右 K 不変性はコンパクト群の Haar 測度の全質量が正・有限であることから右移動の比例係数が1になることによる。コンパクト C⊂G について gk∈C なら g∈CK⁻¹、η⁻¹(CK⁻¹) はコンパクト、μ_N×μ_H×χμ_T はコンパクト上有限なので m(C)<∞。
+
+[RightOfCompact.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/SmallCones/RightOfCompact.lean) の conv_eq / cross_le / eq_smul は左 P・右 K 不変だけから全 G の左 Haar に比例することを証明する（左 P 不変だけで Haar 一意性を適用していない）。非負可測 b が右 K 不変なら、g=pk に対し J(g)=∫ b(x⁻¹g) dm(x)=∫ b(x⁻¹) dm(x)。左 p 移動と右 k 不変性を用いたもの。非負 f に Tonelli と ν の左不変性を用いると
+
+    ∫ b(g) [∫ f(xg) dm(x)] dν(g)
+      = [∫ b(x⁻¹) dm(x)] [∫ f(g) dν(g)].
+
+コンパクト台の非負連続 f,f₀ を取り A=ν(f₀), B=ν(f)。仮に A m(f)<B m(f₀) なら、畳込みの連続性と右 K 不変性により K を含む右 K 不変の相対コンパクト開集合 W 上でも A∫f(xg)dm(x)<B∫f₀(xg)dm(x)。b=1_W で上式を両辺に適用すると積分はともに AB m(W⁻¹) で矛盾する。W の ν 測度は正で、m(W⁻¹) は有限なので厳密不等号の積分が正当化できる。f と f₀ を交換して A m(f)=B m(f₀)。ν(f₀)>0 となる f₀ を選べば c=m(f₀)/ν(f₀)<∞、コンパクト台連続関数で測度を同定し m=cν。m≠0 は積測度の全質量と χ(1)=1、χ の連続性、Haar の全台から得るため c>0。
+
+同じ UnfAbs の fold：Γ_N の可測切断 D_N と l=nn_*μ_N に対し a=l(D_N)。D_N の可算移動が全域を覆い l≠0 なので a>0。N がコンパクト C の Γ_N 移動で覆われる条件から
+
+    a ≤ Σ_δ l(D_N∩δ nn(C))
+      = Σ_δ l(δ⁻¹D_N∩nn(C)) = l(nn(C)) <∞.
+
+Q=ι(Γ_H)Γ_N の一意分解と Σ_{q∈Q} β(qx)=1 によって、任意 x で Σ_{γ∈Γ_H}∫ β(nn(p)ι(γ)x)dμ_N(p)=a。H の共役保存性で γ を左へ移し、Γ_N の切断上で和を取る。非負 φ が N,Q 不変なら ∫_H∫_N βφ = a∫_{D_H}φ。unfold の係数 a/c は正・有限。これに第8回の絶対積分を接続する。ここでは Q の一意分解、Γ_N のコンパクト被覆、可測切断が実際に供給されることが条件であり、任意の離散部分群にコンパクト基本領域を仮定していない。
+
+#### 2. 格子和の次元・分母・full-rank への制限
+
+[OneVar.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/OneVar.lean) の oneVar_core：V の実次元 D、離散加法格子 Λ、N>D。半径 ε>0 の格子点中心の球を互いに素に取る。0<c≤1, y∈B(x,ε) なら 1+c||y||≤(1+ε)(1+c||x||)。したがって
+
+    vol(Bε) Σ_{x∈Λ}(1+c||x||)^(-N)
+      ≤ (1+ε)^N ∫_V (1+c||y||)^(-N)dy
+      = (1+ε)^N c^(-D) ∫_V (1+||z||)^(-N)dz.
+
+最後の積分は N>D で有限（半径2^jの殻の寄与 O(2^{j(D−N)})、単位球は有限）。c=exp(−max(0,l)) で元の exp(−l) を下から抑え、Σ≤K exp(D max(0,l))。離散性のみを用い、格子が V の全次元を張る必要はない。
+
+[LatTor.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/LatTor.lean) と [IntMvPolynomialCoeffAbsSumMulLe.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/IntMvPolynomialCoeffAbsSumMulLe.lean) の diag_coords：E の次数 D=[E:Q]、n×d 行列の基底変換 ξ=b⁻¹x(b'⁻¹)^T。有限アデール支持のコンパクト性から固定整数 m>0 で mξ_kl が整数環に入る。各実無限素点上の縮尺は exp(−λ_k(s)−λ'_l(t))。行列成分数 nd と N₀=D+1 から N=N₀nd、各成分の oneMaj を掛けて全格子和を上から評価する。ξ への写像は単射。非負級数の積分解で exp(D Σ_{kl}max(0,λ_k+λ'_l))。Witt 重みは ±s_i,0 および ±t_j,0。s,t≥0 に対して四符号の寄与は s+t+max(0,s−t)+max(0,t−s)+0=2max(s,t)。零重みも含めて
+
+    W=posWt(n,d,s,t)=2Σ_ij max(s_i,t_j)+(d−2y)S+(n−2q)T,
+
+S=Σs_i,T=Σt_j、q,y は Witt rank。よって W≤dS+nT。全格子和 ≤K exp(DW)。
+
+[ExistsColsDetNeZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/ExistsColsDetNeZero.lean) の minor_of：V=viol(s,t)=max_{0≤i≤q}(Σ_{j<i}s_j−Σ_{j<i}t_j)≥0（空和を含む）。最大を達成する i に対し full-rank ξ の負重み −s_0,…,−s_{i−1} の行は独立なので、i 本の列 c_a を選んだ小行列 M の det は非零。m^i det M は非零代数的整数、絶対ノルムが非零整数だからある複素埋込み τ で m^i|τ(det M)|≥1。列の相異性と t の降順・非負性により Σ_a λ'_{c_a}(t)≤Σ_{j<i}t_j（i>y なら全正重みの和）。縮尺を含む小行列 M̃ の行列式は
+
+    |det M̃|=exp(Σ_{j<i}s_j−Σ_a λ'_{c_a}(t)) |τ(det M)|
+             ≥ m^(−i) exp(V).
+
+一方各成分の絶対値≤K(1+z)、z=sz(変換後行列)≥0、Leibniz 展開から |det M̃|≤i! [K(1+z)]^i。したがって exp(V)≤[n! m K(1+z)]^(n+1)。i=0 は空行列の det=1。[LatFull.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/LatFull.lean) で任意の M≥0 に対し分母指数を N+M(n+1) に増やすと、c=(n!mK)⁻¹ として (1+z)^(-M(n+1))≤c^(-M(n+1)) exp(−MV)。残余の和は LatTor の全格子和で上から抑え、特殊格子和≤K_M exp(DW−MV)。ここで full-rank が決定的であり、通常の Schwartz 空間への流用は不可。
+
+#### 3. Siegel 測度・通常収束範囲・特殊減衰
+
+[SiegelOfCore.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/Reductions/SiegelOfCore.lean) の lintegral_logCone：u_i=exp(s_i), Jacobian=∏u_i、modulus=exp(D ρ₂(n,s))、D=2[F:Q]、ρ₂(n,s)=Σ_{i=0}^{q−1}(n−2i−1)s_i。ゆえに (modulus·∏u_i)^(-1)du=exp(−Dρ₂)ds。c>0 の元の multiplicative cone では u_i≥c^(q−i)、2q≤n より各指数 −D(n−2i−1)−1<−1。各半直線積分は有限なので Siegel 集合の測度は有限。[SiegelAll.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/SiegelAll.lean) の log_mem_Cone の平行移動は定数の指数因子のみ変え、積分の指数を変えない。siegelAll_of は歪 Hermitian を非零スカラーで Hermitian へ移し、Witt 枠と群を同定している。
+
+[DomWeil.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/DomWeil.lean) と [SquareIntegrableWeilRange.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/SquareIntegrableWeilRange.lean)：通常の格子和の平方根は h=1 で exp(Dd S/2)。Haar 密度を掛けた指数の係数 c_i=D(d/2−n+2i+1)。降順錐を x_j=s_{j−1}−s_j (1≤j≤q, s_q=0) に変換、三角 Jacobian の絶対値1。Σ_i c_i s_i=Σ_{j=1}^q x_j Σ_{i<j}c_i、前半和=Dj(d/2−n+j)。全 j で負となる条件は d+2q<2n（q=0 は空積1）。逆側の指数 D(n T−ρ₂(d,t)) の前半和 Dj(n−d+j) も y=0 または n+y<d で負。境界の等号ではこの比較積分が発散するので厳密不等号を維持。これは当該上界の発散であり、theta 積分自体の発散を直ちに証明するものではない。
+
+[SoSemi.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/SoSemi.lean)：qht(g)≤C exp(k₀ S)、full-rank 上の二乗評価 ||θ||²≤p(f)² K exp(DW−MV)。任意の N₁≥0 を固定、M=Dd+2k₀N₁ と選び、S≤T+V および W≤dS+nT を使うと
+
+    (DW−MV)/2+N₁ k₀ S
+       ≤ [M(S−V)+Dn T]/2
+       ≤ (M+Dn) T/2 ≤ (M+Dn)T.
+
+exp(T)≤A ht(h)^{k₁} を代入し ||θ|| qht(g)^{N₁}≤K' p(f) ht(h)^{k₁(M+Dn)}。平方根・係数2・N₁依存性を検算。[LatSumRedH.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/LatSumRedH.lean) の高さの劣乗法性と逆元不変性で h=1 の格子 majorant に target 側の多項式高さを分離する通常ルートとは別。特殊側は N₁=0 と有限体積で DomSoU、[ThickFrames.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/ThickFrames.lean) の有限純テンソル分解・三角不等式と共通指数化で SoDecay と WeilConv へ接続。
+
+#### 4. 実供給と残責務の切分け
+
+[SiegelSetUnitary.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicSpectrum/Proofs/GlobalProofs/SiegelSetUnitary.lean) の siegelSetUnitary は siegel_of_core siegelCore により内部供給される。siegelCore は exists_kInf、unitary_adelic_iwasawa_compact、exists_compact_iwasawa、unitary_siegel_domain_exists、conj_compact、cusp_form_siegel_bound、cusp_form_rapid_decay を組み合わせる。外部の reduction theory 一語で全入力を埋めた扱いにしない。[WeilConv.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/WeilConv.lean) の sqAll/sqSo は coefSum、coefEq_of、coefBd_of coefReal_of に依存し、sqSo のみ soFin_of、soCut_of、parity_of を追加する。[SqAllC.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/FrameEstimates/SqAllC.lean) の exists_ratEquiv は [E:F]=2 と両側次元2nd、単射→全射で有理点を係数対に移し、theta_mul_le と sq_le_of_coef で係数和を majorant に移す。SoCut の局所 full-rank 消滅、係数の Schwartz seminorm 評価、上記 reduction theory の各供給、SiegelHaar の modulus 計算、Rallis の直接原典比較はなお個別に閉じる必要がある。PCVB-V13/Fth-2 の全部を解消済みとはしない。
+
+判定：第8回の積分展開に対する測度比例の正・有限性、格子和の積分比較、full-rank の小行列式による任意減衰、通常・特殊の収束指数と実供給入口を再計算。第三者独立査読と外部Lean全再ビルドは完了条件外。講義本文・manifest・共有規約に変更なし。
+
