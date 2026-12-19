@@ -1,0 +1,27 @@
+id: ATG14
+title: "境界からの下界回復：添字移動、遠方の復号、境界データの保持"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG13","NPCG8"]
+official_scope: []
+learning_objectives:
+  - "一様価格上界と有限配置の非拡大延長を使う"
+  - "方向ごとの復号条件から境界fluxを計算する"
+  - "補助ラベルの相殺を用いた整数添字移動・複製を証明する"
+  - "遠方での復号と二誤差保存から境界下界を導く"
+definitions:
+  - { id: ATG14-DEF-01, name: "一様価格上界" }
+  - { id: ATG14-DEF-02, name: "境界flux" }
+  - { id: ATG14-DEF-03, name: "補助ラベル付き準備の調整上界" }
+theorems:
+  - { id: ATG14-LEM-01, name: "Euclid有限配置の非拡大延長" }
+  - { id: ATG14-LEM-02, name: "外積挿入と除去の恒等式" }
+  - { id: ATG14-LEM-03, name: "整数添字移動による準備の補間" }
+  - { id: ATG14-LEM-04, name: "一致ラベルの整数複製" }
+  - { id: ATG14-THM-01, name: "境界fluxによる高精度下界" }
+canonical_examples: ["二地点共有ラベルのflux","三脚XOR支持の復号","外積の符号付き挿入・除去","実直線の遠方復号"]
+problem_patterns: ["ATG14-A01","ATG14-A02","ATG14-A03","ATG14-A04","ATG14-B01","ATG14-B02","ATG14-B03","ATG14-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 3, review: 2 }

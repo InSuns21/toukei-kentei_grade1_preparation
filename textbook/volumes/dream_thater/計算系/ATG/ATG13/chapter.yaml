@@ -1,0 +1,21 @@
+id: ATG13
+title: "高精度の共有添字下界：コピーとwire costの比較・量化順序"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG12"]
+official_scope: []
+learning_objectives:
+  - "端点上のスペクトル上界を定義し幾何費用と比較する"
+  - "部分列上の二誤差近似を固定ブロックからmodular比較に移す"
+  - "分母選択子の費用を含む高精度共有添字下界を証明する"
+definitions:
+  - { id: ATG13-DEF-01, name: "端点上のスペクトル上界" }
+theorems:
+  - { id: ATG13-LEM-01, name: "部分列からのmodular比較" }
+  - { id: ATG13-THM-01, name: "高精度の共有添字下界" }
+canonical_examples: ["距離3の二地点の行列階数","分母が指数的に増える階数1近似","固定ブロックの分母選択子"]
+problem_patterns: ["ATG13-A01","ATG13-A02","ATG13-A03","ATG13-A04","ATG13-B01","ATG13-B02","ATG13-B03","ATG13-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }

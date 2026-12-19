@@ -1,0 +1,54 @@
+chapter: ATG14
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG13","NPCG8"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.uniform-price-bound
+    name: "一様価格上界"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（一様価格上界）"]
+    requires: ["matrix-exponent.compatible-system","arithmetic-tensor.terminal-spectral-bound"]
+  - id: arithmetic-tensor.finite-nonexpansive-extension
+    name: "Euclid有限配置の非拡大延長"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Euclid有限配置の非拡大延長）"]
+    requires: ["metric-geometry.barycenter-variance-inequality","metric-geometry.cn-interpolation"]
+  - id: arithmetic-tensor.boundary-flux
+    name: "境界flux"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（境界flux）"]
+    requires: ["matrix-exponent.gaussian-mean-width"]
+  - id: arithmetic-tensor.adjusted-preparation-bound
+    name: "補助ラベル付き準備の調整上界"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（補助ラベル付き準備の調整上界）"]
+    requires: ["arithmetic-tensor.terminal-spectral-bound","matrix-exponent.shared-label-rate"]
+  - id: arithmetic-tensor.exterior-insertion-removal
+    name: "外積挿入と除去の恒等式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（外積挿入と除去の恒等式）"]
+    requires: []
+  - id: arithmetic-tensor.integer-index-interpolation
+    name: "整数添字移動による準備の補間"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（整数添字移動による準備の補間）"]
+    requires: ["arithmetic-tensor.adjusted-preparation-bound","arithmetic-tensor.exterior-insertion-removal"]
+  - id: arithmetic-tensor.integer-label-copy
+    name: "一致ラベルの整数複製"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（一致ラベルの整数複製）"]
+    requires: ["arithmetic-tensor.adjusted-preparation-bound","matrix-exponent.shared-label-rate"]
+  - id: arithmetic-tensor.boundary-flux-lower-bound
+    name: "境界fluxによる高精度下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（境界fluxによる高精度下界）"]
+    requires: ["arithmetic-tensor.boundary-flux","arithmetic-tensor.uniform-price-bound","arithmetic-tensor.finite-nonexpansive-extension","arithmetic-tensor.integer-index-interpolation","arithmetic-tensor.integer-label-copy","arithmetic-tensor.high-precision-lower-bound"]
