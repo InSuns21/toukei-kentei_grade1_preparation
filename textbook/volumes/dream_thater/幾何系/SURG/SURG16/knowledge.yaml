@@ -1,0 +1,11 @@
+chapter: SURG16
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG3, SURG12, SURG13, SURG14, SURG15, CBO12, TOP4D19]
+forward_references: []
+concepts:
+  - id: surg.whitney-dimension
+    name: "Whitney円板の次元計算"
+    kind: proposition
+    introduction: formal
+    requires: []

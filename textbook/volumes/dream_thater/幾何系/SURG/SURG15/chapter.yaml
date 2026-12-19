@@ -1,0 +1,24 @@
+id: SURG15
+title: "Kervaire–MilnorのTheta_n・bP群・J準同型・Theta_7の位数28"
+volume: foundations
+status: supplementary
+prerequisites: [SURG5, SURG9, SURG12, SURG14, HTOP14, M3T3]
+official_scope: []
+learning_objectives:
+  - "連結和によるホモトピー球面の群を説明できる"
+  - "平行化可能な境界を持つ類を判定できる"
+  - "J余核写像の選択独立性と核を説明できる"
+  - "7次元の群の位数と向きの違いを計算できる"
+definitions:
+  - { id: SURG15-DEF-01, name: "ホモトピー球面の群" }
+  - { id: SURG15-DEF-02, name: "平行化可能多様体の境界部分群" }
+theorems:
+  - { id: SURG15-THM-01, name: "Kervaire–Milnorの余核写像" }
+  - { id: SURG15-THM-02, name: "Kervaire–Milnorの核の定理" }
+  - { id: SURG15-THM-03, name: "7次元ホモトピー球面群の計算" }
+canonical_examples: ["標準球面の境界", "J余核の有限群模型", "7次元の巡回群"]
+problem_patterns: [SURG15-A01, SURG15-A02, SURG15-A03, SURG15-A04, SURG15-B01, SURG15-B02, SURG15-B03, SURG15-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

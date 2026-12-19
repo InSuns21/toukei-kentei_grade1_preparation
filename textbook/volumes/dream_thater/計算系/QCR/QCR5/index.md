@@ -2,7 +2,7 @@
 
 [BB84の基底照合](../QCR4/index.md#def-qcr4-bb84)では、公開した基底に条件付けても送信ビットは一様でした。しかし、盗聴者が量子メモリを持てば、後から基底を知って測定を選べます。ビット列の周辺分布が一様であることと、盗聴者にとって未知であることは違います。本講では一回の最適推測を数値化し、別々の物理系を持つ二人の予測精度が相補的な測定によってどう制約されるかを調べます。
 
-以下、全ての量子系は正の有限次元を持ち、対数の底は2です。$A\ge B$ は自己共役行列の差 $A-B$ が非負（任意のベクトルの二次形式が非負）であることを表します。
+以下、全ての量子系は正の有限次元を持ち、対数の底は2です。$I_E$ は系 $E$ の恒等作用素、$\operatorname{Tr}$ は作用素のトレースを表します。$A\ge B$ は自己共役行列の差 $A-B$ が非負（任意のベクトルの二次形式が非負）であることを表します。
 
 ## 1. ビットと量子メモリを一つの状態にする
 
@@ -19,7 +19,18 @@ $$
 
 <a id="ref-qcr5-cq-blocks"></a>
 
-**例：直交記録**。公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。全体の行列は直交ラベルごとのブロック対角行列で、固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
+### 例：直交記録
+
+公平なビットを直交する状態で記録した場合、$A_0=|0\rangle\langle0|/2$、$A_1=|1\rangle\langle1|/2$ です。各射影の固有値は0または1なので両ブロックは非負であり、各トレースは $1/2$、総和は1です。
+
+全体の行列を次の順の積基底で表示します。
+
+$$
+|0\rangle_X|0\rangle_E,\quad |0\rangle_X|1\rangle_E,
+\quad |1\rangle_X|0\rangle_E,\quad |1\rangle_X|1\rangle_E.
+$$
+
+すると $A_0,A_1$ が対角ブロックに並びます。各積基底ベクトルへの作用を調べると固有値は $1/2,0,0,1/2$ です。したがって全体も非負・トレース1です。
 
 [部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace) を古典レジスタに取ると $\rho_E=\sum_x A_x$ になります。古典値だけを見れば上の例は公平ですが、Eveは計算基底で測ると値を確実に復元できます。
 
@@ -43,7 +54,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-qcr5-guess -->
-**定義の確認**：[直交記録の例](#ref-qcr5-cq-blocks) では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。対して両条件付き状態が同一なら、常に最も起こりやすい値を答える方策が最適です。
+**定義の確認**：[直交記録の例](#ref-qcr5-cq-blocks) では $M_x=|x\rangle\langle x|$ とすれば非負で総和が $I_2$ です。各寄与が $1/2$ なので成功率は1です。確率は1を超えないため最適です。
+
+対して全ての条件付き状態が同じ $\rho$ なら、$t_x=\operatorname{Tr}(M_x\rho)$ は非負で $\sum_x t_x=\operatorname{Tr}\rho=1$ です。成功率 $\sum_x p_xt_x$ は $\max_x p_x$ 以下であり、最大の事前確率を持つ値にだけ恒等作用素を割り当てれば等号になります。
 <!-- definition-example-end -->
 
 一般に $p_{\rm g}\ge\max_x p_x\ge1/|\mathcal X|$ です。測定は $0\le M_x\le I_E$ を満たすので実行可能集合は閉かつ有界、有限次元でコンパクトです。連続な目的関数は最大値を取ります。
@@ -117,7 +130,14 @@ $$
 
 $w$ に最も近い錐の点 $z$ が存在します（距離の最小化を有界な閉集合に制限できるためです）。
 
-任意の $c\in\mathcal C$ に対して線分 $z+s(c-z)$ も錐に入るので、距離二乗の $s=0$ での右微分から $\langle z-w,c-z\rangle\ge0$ を得ます。
+任意の $c\in\mathcal C$ に対して線分 $z+s(c-z)$ も錐に入るので、$s\in[0,1]$ を動かし、$z,w,c$ は固定します。距離二乗を展開すると
+
+$$
+\|z+s(c-z)-w\|^2
+=\|z-w\|^2+2s\langle z-w,c-z\rangle+s^2\|c-z\|^2.
+$$
+
+$s=0$ で最小なので、$s>0$ で差を $s$ で割って $s\downarrow0$ とすると $\langle z-w,c-z\rangle\ge0$ を得ます。
 
 $c=0,2z$ を代入すると $\langle z-w,z\rangle=0$。従って $z-w=(Y,-a)$ と書けば、
 
@@ -203,13 +223,20 @@ $$
 
 $p_d>0$ なら $\rho^d_{AE}=R_d/p_d$ を純粋状態の混合とみなせます。ここではスペクトル分解 $\rho^d=\sum_j r_j|\psi_j\rangle\langle\psi_j|$ から、補助レジスタ $R$ に直交ベクトル $|j\rangle$ を付けて $|\Psi\rangle=\sum_j\sqrt{r_j}|\psi_j\rangle|j\rangle$ と作ります。部分トレースで $R$ を除けば交差項が消え、$\rho^d$ に戻ります。
 
-$W$ 基底で展開して
+$|\phi_w\rangle=(\langle w|\otimes I_{ER})|\Psi\rangle$ と置き、$W$ 基底の完全性 $\sum_w|w\rangle\langle w|=I_A$ を使って展開すると
 
 $$
 |\Psi\rangle=\sum_w |w\rangle_A|\phi_w\rangle_{ER}.
 $$
 
-$\|\phi_w\|^2=p(w|d)$ です。Eveの任意の推測測定 $(M_z)$ に対し、条件付き成功率 $s_d$ は
+[POVMの測定確率](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm)から、$\|\phi_w\|^2=p(w|d)$ です。$Z$ 基底の結果が $z$ であるときの非正規化ベクトルを $|\chi_z\rangle$ とすると、
+
+$$
+|\chi_z\rangle=(\langle z|\otimes I_{ER})|\Psi\rangle
+=\sum_w\langle z|w\rangle|\phi_w\rangle.
+$$
+
+Eveの任意の推測測定 $(M_z)$ に対し、Aliceの結果とEveの回答がともに $z$ となる確率は $\langle\chi_z|(M_z\otimes I_R)|\chi_z\rangle$ です。これは $(\sqrt{M_z}\otimes I_R)|\chi_z\rangle$ のノルム二乗なので、条件付き成功率 $s_d$ は
 
 $$
 s_d=\sum_z
@@ -322,7 +349,9 @@ $$
 \qquad \Delta^2=I_2/8.
 $$
 
-トレース0なので固有値は $\pm1/(2\sqrt2)$、ノルムは $1/\sqrt2$ です。よって $p_{\rm g}=(1+1/\sqrt2)/2$。[推測確率表示](#thm-qcr5-guess) に代入して $H_{\min}=-\log_2((1+1/\sqrt2)/2)$ を得ます。
+自己共役行列なので固有値は実数で、$\Delta^2=I_2/8$ から各固有値の二乗は $1/8$ です。トレース0なので符号は逆で、固有値は $\pm1/(2\sqrt2)$ です。
+
+[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm) は固有値の絶対値の和なので $\|\Delta\|_1=1/\sqrt2$。Helstrom界に代入すると $p_{\rm g}=(1+1/\sqrt2)/2$ です。[推測確率表示](#thm-qcr5-guess) に代入して $H_{\min}=-\log_2((1+1/\sqrt2)/2)$ を得ます。
 <!-- solution-end -->
 
 <a id="qcr5-b02"></a>
@@ -358,7 +387,22 @@ AliceとBobの二量子ビットは $(|00\rangle+|11\rangle)/\sqrt2$、Eveの状
 <!-- solution-start -->
 **詳細解答**
 
-$|0\rangle=(|+\rangle+|-\rangle)/\sqrt2$、$|1\rangle=(|+\rangle-|-\rangle)/\sqrt2$ を代入します。$|00\rangle+|11\rangle=|++\rangle+|--\rangle$ なので、同時結果は00と11が各 $1/2$。Bobの結果を知ればAliceのHadamard基底結果が確定し、[古典条件付き最大エントロピー](#def-qcr5-max) は $\log_2(1)=0$ です。[相補基底不確定性](#thm-qcr5-uncertainty) は $H_{\min}(Z|E)\ge1$ を与えます。二値なので最大1、実際にEveは独立で公平ビットを当てる確率は $1/2$ です。
+計算基底のベクトルをHadamard基底で展開します。
+
+$$
+|0\rangle=(|+\rangle+|-\rangle)/\sqrt2,\quad
+|1\rangle=(|+\rangle-|-\rangle)/\sqrt2.
+$$
+
+二つの積を展開して足すと交差項が相殺され、
+
+$$
+|00\rangle+|11\rangle=|++\rangle+|--\rangle
+$$
+
+となります。Hadamard基底の $+$ を0、$-$ を1と記録すれば、同時結果は00と11が各 $1/2$ です。
+
+Bobの結果を知ればAliceのHadamard基底結果が確定し、[古典条件付き最大エントロピー](#def-qcr5-max) は $\log_2(1)=0$ です。[相補基底不確定性](#thm-qcr5-uncertainty) は $H_{\min}(Z|E)\ge1$ を与えます。二値なので最大1、実際にEveは独立で公平ビットを当てる確率は $1/2$ です。
 
 BobとEveを交換すればEveは計算基底測定でAliceの値を確実に知り、条件付き最小エントロピーは0。Bobは独立なのでHadamard基底結果の条件付き最大エントロピーは1、下界は0に変わります。相補性の下界は二人が別の物理系を持つという仮定に依存します。
 <!-- solution-end -->
