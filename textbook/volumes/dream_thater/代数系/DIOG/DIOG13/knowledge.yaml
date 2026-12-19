@@ -1,0 +1,16 @@
+chapter: DIOG13
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG12, DIOG6, AG3-11]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.curve-s-integral-points
+    name: 曲線のS整数点と無限遠点
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.s-integer, algebraic-geometry.curve-genus]
+  - id: diophantine-geometry.siegel-integral-finiteness
+    name: Siegelの整数点有限性定理
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.curve-s-integral-points, diophantine-geometry.s-unit-finiteness, diophantine-geometry.weil-height-machine, diophantine-geometry.northcott]
