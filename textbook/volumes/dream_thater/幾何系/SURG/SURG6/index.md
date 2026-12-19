@@ -14,7 +14,21 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-stable-normal -->
-**定義の確認**：単位球面 $S^n\subset\mathbb R^{n+1}$ では球面を定義する関数 $g(x)=x\cdot x$ の微分が $dg_x(v)=2x\cdot v$ です。$x$ は単位ベクトルなので微分は全射であり、[横断的な逆像](../../MORS/MORS2/index.md#thm-mors2-transverse-preimage)により接空間は $\ker dg_x=\{v:x\cdot v=0\}$ です。法空間はその直交補 $\mathbb R x$ であり、$x$ 自身が全点で長さ1の滑らかな標構です。従って法束は $\varepsilon^1$、安定法束は自明です。さらに周囲に二座標を追加しても法束は $\varepsilon^3$ となり、元の束に $\varepsilon^2$ を足したものと同型です。
+**定義の確認**：単位球面 $S^n\subset\mathbb R^{n+1}$ では球面を定義する関数を $g(x)=x\cdot x$ とします。点 $x$ での微分は
+
+$$
+dg_x(v)=2x\cdot v.
+$$
+
+$x$ は単位ベクトルなので微分は全射です。[横断的な逆像](../../MORS/MORS2/index.md#thm-mors2-transverse-preimage)により接空間は
+
+$$
+T_xS^n=\ker dg_x=\{v:x\cdot v=0\}
+$$
+
+です。法空間はその直交補 $\mathbb R x$ であり、$x$ 自身が全点で長さ1の滑らかな標構です。従って法束は $\varepsilon^1$、安定法束は自明です。
+
+さらに周囲に二座標を追加しても法束は $\varepsilon^3$ となり、元の束に $\varepsilon^2$ を足したものと同型です。
 <!-- definition-example-end -->
 
 実際の法束の階数は代表により変わります。連結な閉滑らかな多様体は有限CW複体の型を持つため、[安定束と被約群の対応](../../HTOP/HTOP13/index.md#thm-htop13-reduced)を利用できます。$[E]$ を実束 $E$ のKO群での類、$\widetilde{KO}^0(M)$ を階数写像の核（被約KO群）とし、整数 $k$ は階数 $k$ の自明束の類 $[\varepsilon^k]$ の略記とします。
@@ -85,7 +99,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-normal-map -->
-**定義の確認**：$M=X=S^n$、$f=\operatorname{id}$、$\xi=\varepsilon^1$ を取ります。恒等写像は基本類を保存します。前節の標構 $x$ により $\nu_i\cong\varepsilon^1$ なので、標構 $x$ の向きを法束と標的自明束でそろえ、$b_x(tx)=(x,t)$ と置きます。逆は $(x,t)\mapsto tx$ なので滑らかな束同型で、向き付き基底の座標表示は $1$ となり向きを保ちます。階数は両辺1、$a=c=0$ です。従って三つのデータを満たします。
+**定義の確認**：$M=X=S^n$、$f=\operatorname{id}$、$\xi=\varepsilon^1$ を取ります。恒等写像は基本類を保存します。
+
+前節の標構 $x$ により $\nu_i\cong\varepsilon^1$ なので、標構 $x$ の向きを法束と標的自明束でそろえ、$b_x(tx)=(x,t)$ と置きます。
+
+逆は $(x,t)\mapsto tx$ なので滑らかな束同型で、向き付き基底の座標表示は $1$ となり向きを保ちます。階数は両辺1、$a=c=0$ です。従って三つのデータを満たします。
 <!-- definition-example-end -->
 
 $b$ を $X$ 上の束への写像と見る場合、引戻し束の射影を合成して、基底写像 $f$ を覆うファイバーごとの線形同型を得ます。逆にそのような束写像 $\widehat b$ から $v\mapsto(x,\widehat b(v))$ によって引戻しへの同型を得ます。この二つの表現は同じデータです。$df$ の法方向版を自動的に得たわけではありません。
@@ -161,7 +179,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-surg6-invariant -->
-**定義の確認**：$W=M\times I$、$F=f\times\operatorname{id}_I$、$\Xi=\operatorname{pr}_X^*\xi$ とします。$\operatorname{pr}_M,\operatorname{pr}_X$ はそれぞれ時間因子を忘れる射影です。積埋め込み $(x,t)\mapsto(i(x),t)$ の微分は $(u,s)\mapsto(di_xu,s)$ なので法空間は $\nu_{i,x}\oplus0$ です。周囲の向きも時間方向を先に取ると法束の向きは元の法束の向きと一致します。従って法束は $\operatorname{pr}_M^*\nu_i$ であり、$B$ は $b$ の引戻しです。境界の向きは始端で負、終端で正です。両端でデータが積になり、積基本類の自然性から
+**定義の確認**：$W=M\times I$、$F=f\times\operatorname{id}_I$、$\Xi=\operatorname{pr}_X^*\xi$ とします。$\operatorname{pr}_M,\operatorname{pr}_X$ はそれぞれ時間因子を忘れる射影です。
+
+積埋め込み $(x,t)\mapsto(i(x),t)$ の微分は $(u,s)\mapsto(di_xu,s)$ なので法空間は $\nu_{i,x}\oplus0$ です。周囲の向きも時間方向を先に取ると法束の向きは元の法束の向きと一致します。
+
+従って法束は $\operatorname{pr}_M^*\nu_i$ であり、$B$ は $b$ の引戻しです。境界の向きは始端で負、終端で正です。両端でデータが積になり、積基本類の自然性から
 
 $$
 F_*([I,\partial I]\times[M])
@@ -171,7 +193,9 @@ $$
 従って自己法コボルディズムの全条件が成立します。
 <!-- definition-example-end -->
 
-時間反転を $r(t)=1-t$ とすると、逆向きの法コボルディズムの写像は $(\operatorname{id}_X\times r)\circ F$、標的束は $(\operatorname{id}_X\times r)^*\Xi$ です。$W$ とその周囲の向きをともに反転して法束の向きを保ちます。元の $B$ は引戻しの同一視により使えます。$[{-W},\partial W]=-[W,\partial W]$ であり、時間反転も標的の相対基本類の符号を反転するため、二つの負号が消えて相対次数1が保たれます。二つの法コボルディズムは共通端で束の代表を安定化してそろえ、カラー上の積同型を使って貼り合わせます。相対基本類は二片の基本鎖の和で、共通端の境界鎖は逆符号なので消えます。両片の像が各半分の標的の基本類であることから、全体の像も標的の相対基本類です。これで同値関係となります。
+時間反転を $r(t)=1-t$ とすると、逆向きの法コボルディズムの写像は $(\operatorname{id}_X\times r)\circ F$、標的束は $(\operatorname{id}_X\times r)^*\Xi$ です。$W$ とその周囲の向きをともに反転して法束の向きを保ちます。元の $B$ は引戻しの同一視により使えます。$[{-W},\partial W]=-[W,\partial W]$ であり、時間反転も標的の相対基本類の符号を反転するため、二つの負号が消えて相対次数1が保たれます。
+
+二つの法コボルディズムは共通端で束の代表を安定化してそろえ、カラー上の積同型を使って貼り合わせます。相対基本類は二片の基本鎖の和で、共通端の境界鎖は逆符号なので消えます。両片の像が各半分の標的の基本類であることから、全体の像も標的の相対基本類です。これで同値関係となります。
 
 法不変量は法写像の組全体の同値類であり、単なる $\overline\xi$ の記録ではありません。滑らかな手術理論で使う分類空間 $G/O$（安定球面ファイブレーションの自明化データを含む空間）による記述は、ここで証明した束の等式だけからは導けません。後の構造集合の講で、分類定理の入力を区別して扱います。
 
@@ -230,7 +254,16 @@ $n\ge1$ とします。球面の一座標反射 $f:S^n\to S^n$ は標構付き�
 <!-- solution-start -->
 **詳細解答**
 
-球面は外向き法線と周囲の標準向きで向き付けます。反射の周囲での線形写像を $R=\operatorname{diag}(-1,1,\ldots,1)$ とすると $\det R=-1$ です。$R x=f(x)$ なので、正向きの接基底 $(e_1,\ldots,e_n)$ と外向き法線 $x$ からなる周囲の基底 $(x,e_1,\ldots,e_n)$ の像 $(Rx,Re_1,\ldots,Re_n)$ は負向きです。第一成分は像の外向き法線そのものなので接方向の向きが反転します。反射は微分同相で各点の逆像は一点だから、[正則値による写像度の計算](../../ATOP/ATOP23/index.md#thm-atop23-regular-value-degree) により $f_*[S^n]=-[S^n]$。束同型とは独立に次数条件が失敗するのでなりません。
+球面は外向き法線と周囲の標準向きで向き付けます。反射の周囲での線形写像を $R=\operatorname{diag}(-1,1,\ldots,1)$ とすると $\det R=-1$ です。$R x=f(x)$ なので、正向きの接基底を $(e_1,\ldots,e_n)$ とします。外向き法線を先にした周囲の基底は、反射により
+
+$$
+(x,e_1,\ldots,e_n)\longmapsto
+(Rx,Re_1,\ldots,Re_n)
+$$
+
+と移り、負向きになります。第一成分は像の外向き法線そのものなので接方向の向きが反転します。
+
+反射は微分同相で各点の逆像は一点だから、[正則値による写像度の計算](../../ATOP/ATOP23/index.md#thm-atop23-regular-value-degree) により $f_*[S^n]=-[S^n]$。束同型とは独立に次数条件が失敗するのでなりません。
 <!-- solution-end -->
 
 <a id="ex-surg6-b01"></a>
