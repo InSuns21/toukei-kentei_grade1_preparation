@@ -307,6 +307,8 @@ RHP1〜34は系列manifest上すべてcompleted。最終章の追跡監査はPR 
 4. **演習:** A4/B3/C1は下限。Mellin・付値・Fock形式・Smith余長・Gram行列・Arakelov次数・合同イデアル・Kummer列・有限アーベルp群の位数・セル境界行列の捩れ・誤差の釣合いなど、各講の主要論証を自力再現できる問題と詳細解答を設計する。既存章の問題を転載しない。
 5. **査読:** 新規講義は区分C。全主要証明・全演習の再計算、別観点からの再読、初出語・参照の検証を実施。第三者独立査読をしていないなら称さない。一般Hecke/保型L関数や非Abel数体のGRHへの無条件拡張を避ける。
 
+**2026-12-19 18:58 JST ユーザー承認による完了条件の明確化（RHP限定）:** 第三者による独立査読の取得および外部Leanアーカイブの全再ビルドをPLAN完了の必須条件から除外する。同一担当者による数学的再計算・別観点再読、固定版ソースと原典の照合、実際の仮定供給と未立証部分の解消、対象リポジトリの必要なCIは維持する。「Liu v2の独立再計算」は既存の結論を鵜呑みにせず数学を再構成する意味であり、別の人間やエージェントの査読取得を指さない。過去の監査で第三者査読や再ビルドを未実施と記録した事実は変更せず、それだけを理由にdoneを保留しない。RHP以外の系列・共通規約は変更しない。
+
 ## 6. 状態と今後の更新
 
 RHPはRHP1の実装に着手したためplans_progressへ移動。RHP.yamlにRHP1〜56を登録し、本文・メタデータ・査読・CI完了時のみcompletedにする。全講と横断監査完了時にplan_doneへ移す。講数は数学的証明のまとまりを基準に再評価してよく、実装後は既存IDを保護しつつ必要な追加・分割と参照同期を行う。
@@ -518,3 +520,42 @@ P1core の場合、chain_of の長さ h=0 を採る。ker f は整域 K[[t]] へ
 - V15/D-11: Thorne の二成分定理は直接適用不可。ANT との B→P_S の Pair・J・点・素イデアル鎖の比較は未証明。代替の内部 pFromAut から P1core への最終論理と主要供給経路を再構成した。HasAut の実際の供給、CohP/LocCFT と各局所条件の実現、Norm/Choice/ArPl・双対性・raw の全依存をなお監査する。
 - D-9: Kisin 3.3.1 と原版の pmodEx は別命題。pmodEx の実証明を特定し、局所化による両方向写像の同型化と近似 annihilator の根基包含を再計算。exists_patched_module、ultralimit、有限商比較、QRegAt、s5・chainAbs・galOut の供給をまだ全件再計算していない。直接原典同定と内部全証明完了を宣言しない。
 - 査読主体は同一担当者。原典の該当ページ画像・固定版ソースを照合した数学的な部分監査であり、第三者独立査読や Lean の再ビルドではない。RHPの講義本文・status は今回変更せず、PLAN は plans_progress。次は HasAut と各 patching input の実呼出し、KatoTwoW/LamChi の残入力を追い、その後 PCVB-V13/Fth-2 と GC-1.9/1.0 へ進む。
+
+### 2026-12-19 横断監査第5回：KatoTwoW の実入力と LamChi の周期汎関数
+
+開始18:59 JST。固定原版40e56bab026552e089d7afcfeff08d2defb9c005。第2〜4回の数学的比較を入力とし、実際の呼出しと条件の消費を追跡する。
+
+#### 1. KatoTwo と KatoTwoW の二つの捻り
+
+[KatoTwoOfUseN.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/KatoTwoOfUseN.lean) の Used は l_odd、e_pos、quad、imag、θ_ker、θ_sq、level、ord、irr などを持つ。第3回の KatoUse 導出に必要な W の連続性は Used.level.cont、e≥1 は Used.e_pos、ℓ≠2 は Used.l_odd が直接供給する。θ_ker は galOf Q K Ω との等式で、quad は [K:Q]=2、imag は全虚性を与える。標数0の二次体は Galois・アーベルであるため、Kato §14.2(1) の K を実際の K として選べる。θ の円分導手を改めて同定する必要はない。θ|G_K=1 なので (W⊗θ)|G_K=W|G_K。θ_sq だけから K との一致を推測せず θ_ker を使う。
+
+f.Att が与える半単純性と逆算術 Frobenius 多項式を第2・3回の係数・新形式比較へ入力する。k=2e+1、r=e について k≥3、1≤r≤k−1、2r=k−1≠k。自明指標の捻りには K=Q を選び、二次指標の捻りには上記 K を選ぶ。c が W⊗θ の局所条件を満たす余サイクルなら制限後も満たす。K 上で Kato の有限性から有理 Selmer 消滅、有限係数降下を適用する。H=G_K、ρ=W⊗θ、c|H=δv として c'=c−δv を作ると c'|H=0。商 Δ=G_Q/H 上の V^H 値余サイクルとなり、Δ の非自明元 t に対し c'(t)+ρ(t)c'(t)=c'(t²)=0。w=−c'(t)/2 と置くと ρ(t)w−w=c'(t)。よって c=δ(v+w)。この計算は二次拡大への制限の単射性を具体的に再現する。ℓ=2 でも有理係数では2は可逆だが、実際の Used は ℓ≠2 を要求する。
+
+以上から、古典的付随表現の存在・半単純性と原典 Kato §14.2(1)、第2〜3回の比較を用いる数学的導出では Used と f.Att で KatoTwo の結論を得られる。[KatoTwoW.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SphericalDecomposition/KatoTwoW.lean) の KatoTwoW は追加で WitAQ を仮定するため、同じ強い数学的入力からならその追加仮定を使わず結論できる。WitAQ の他の使用箇所まで不要と主張しない。また KatoLitN/KatoN の弱い含意型から表現存在を取り出す論理は採用しない。
+
+#### 2. Used の供給と9次元随伴表現での消費
+
+[UsedOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/UsedOf.lean) の used_of は CohInp、Dat、Marked、IsPt、TypeII、D.IsExt r W、Continuous W、Wfun との行列一致、det W=D.η、D.IsModular ι W から Used を構成する。θ は整数単元指標 D.η の係数拡大、ψ は Dirichlet 指標の Galois 化。θ_ker は D.η_ker、θ_sq は整数単元の平方が1、level と ord は typeII_ord、irr は typeII_irr_cyc から供給する。行列の trace 比較を再計算すると W(g) の跡は θ(g)r(g)₀₀+r(g)₂₂。残余対角成分が Ψ(g)、Ψ(g)⁻¹ と合同なら、その差は θ(g)(r₀₀−Ψ)+(r₂₂−Ψ⁻¹)。|θ|_ℓ=1 と非Archimedes三角不等式により差のノルムは二誤差の最大以下で1未満。これは used_of の red の実際の計算である。
+
+[TypeIIOfBlochKatoLocalPoint.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/SphericalDecomposition/TypeIIOfBlochKatoLocalPoint.lean) の typeII_of_blochKato_localPoint は typeII_facts から W, hext, hWc, hW, hWd を得て、同じ D・r・W と hmod を used_of へ供給し、kUse から hB1,hB2（W と W⊗θ の消滅）を得る。実際の消費先は随伴表現の2次元成分であり、Katoから随伴表現全体の消滅が直接出るわけではない。
+
+[ReducibleThreeDim.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/ReducibleThreeDim.lean) の pA/sA、pB/sB、pC を照合する。3×3行列 X に対し pA は行・列0,2の角ブロック、pC は中央成分、t=±1 の pB_t=(X₀₁+tX₁₂, X₂₁−tX₁₀)。sB_t(v) の非零候補成分は (0,1)=v₀、(1,0)=−tv₁、(1,2)=tv₀、(2,1)=v₁。pB_t sB_t=2 id、pB_t sB_{−t}=0。二つの符号を平均すると (0,1) は ((X₀₁+X₁₂)+(X₀₁−X₁₂))/2=X₀₁、(1,0) は (−(X₂₁−X₁₀)+(X₂₁+X₁₀))/2=X₁₀。他の二成分も (1,2)=(X₀₁+X₁₂−X₀₁+X₁₂)/2、(2,1)=(X₂₁−X₁₀+X₂₁+X₁₀)/2。従って4+2+2+1=9次元の直和分解であり、sA pA X+(sB_+pB_+ X+sB_-pB_- X)/2+pC X=X。原版は pB_ad/ad_sB で各成分の Galois 共変性を証明する。bk_map は余サイクルと不分岐条件・結晶周期環上の余境界証人を線形写像で移す。hB1,hB2 の余境界証人を x₁,x₂、別入力 hR と非正重み消滅の証人を xA,xC とすると、全体の証人は sA(xA)+(sB_+(x₁)+sB_-(x₂))/2+pC(xC)。線形性・作用との可換性から余境界を取る操作がこの和と可換。Katoの二つの結果がどこに必要かを実呼出しと再計算で確認した。
+
+未確認：typeII_facts、typeII_ord、typeII_irr_cyc、hmod の供給元を全再計算したわけではなく、随伴成分 hR と非正重み消滅は別責務。KatoTwoW の追加仮定 WitAQ の全用途も対象外。Katoの数学的適用の橋と Used の実際の消費は以上で説明できるが、外部台帳の射影を含む PCVB-V4/D-12 全体の完了とはしない。
+
+#### 3. LamChi の実証明と非零性の条件
+
+[ApplyPolyOfStable.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ApplyPolyOfStable.lean) L169–334 の GlobalTheory.LamChi.exists_pr_isLamFR を取得。入力は前回の P, π_i, σ_i, ev に加え、局所三角行列条件 ρ(s)₁₀=0（分解群）、ρ(s)₁₁=1（慣性群）、有限集合 F 固定時の ρ(s)₀₀=χ_ℓ(s)^(w+1)、奇数重み w、有限支持 lam、固定性 FixIc、近似 Hecke 固有条件。結論は pr の表示と IsLamFR であり、pr≠0 ではない。
+
+(1) χ 固有部分 chiPart の Hecke/Galois 不変性を作用の交換関係で得る。exists_period が C_ℓ 値線形汎関数 L、κ_i、per を供給する。ℓ進近似 λ_n(b)=lam(seqN(thN b)) に対し |λ_n(b)−L(b)|≤Cℓ^(−n)。近似固有条件 |λ_n(Tb)−ev(T)λ_n(b)|≤ℓ^(−(n−c₂)) を足し引きして、|L(Tb)−ev(T)L(b)|≤(C+ℓ^c₂+|ev(T)|C)ℓ^(−n)。全ての十分大きな n で成立するので左辺は零。P が admitted generator の多項式で ev(P)=1 のため、積の長さに関する帰納法と線形性で L(Pb)=L(b)。P(b)=Σσ_iπ_i(b) と Lσ_i(v)=per κ_i v₁ から L(b)=per·pr₀(b)₁、pr₀=Σκ_iπ_i。
+
+(2) 慣性上の不変性：ρ(s) の第1行（添字0始まりで行1）は (0,1) なので (ρ(s)v)₁=v₁、π_i の共変性から L(sb)=L(b)。有限支持 lam の固定条件と係数への Galois 作用の比較から、λ_n(b) の各慣性自己同型 τ に対して |τλ_n−λ_n|≤Cℓ^(−n)。ここでは exists_inertiaFixed_near_almostFixed_coefficients の一様な指数損失を使用し、近似不変性だけで厳密固定を仮定しない。exists_fixed_near は ℓ^k C の逆のスケーリング（ℓ^k を掛けて整数化、最後に割る）により任意精度で FixIc の元を得る。
+
+(3) 非零の L(b₀) を y とする枝では、FixIc の z_n を |z_n−y|≤ℓ^(−(n+1))|y| で選ぶ。非Archimedes性より |z_n|=|y|。a=z₀≠0、u=y/a、p_n=z_n/a と置くと |u|=|p_n|=1、|p_n−u|≤ℓ^(−(n+1))。p_n は固定体内の商なので FixIc を満たし、|p_(n+1)−p_n|≤max(ℓ^(−(n+2)),ℓ^(−(n+1)))≤ℓ^(−n)。L(b₀)=per·pr₀(b₀)₁≠0 から pr₀(b₀)₁≠0。t=a/pr₀(b₀)₁ とすれば L(b)=u·t pr₀(b)₁。r=t pr₀(b)₁ に対して |r|=|L(b)|≤C。従って |λ_n(b)−p_n r|≤max(Cℓ^(−n),|r|ℓ^(−n))≤Cℓ^(−n)。C≤ℓ^k を選べば要求合同精度 n−k を得る。L が χ 部分で恒等的に零なら、証明は明示的に t=0、u=1、p_n=1 を選び pr=0 とする。定理名から非零性を読み取れないことが証明本体でも確定した。
+
+(4) [CuspFunctionalValueModPrimePowUniqueOddWeight.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/CuspFunctionalValueModPrimePowUniqueOddWeight.lean) の isThB_coeff_cong は同じ Betti class の二つの theta q 展開の係数合同を供給する。異なる選択の q 展開を同一と仮定していない。有限支持 lam は係数有限和なので、一様に有界な係数倍率を考慮して合同評価に使う。第3回の整数化証明に以上の LamChi を接続する。
+
+未確認：exists_period の供給（周期と Lσ_i の関係）、慣性固定元近似の一様指数、実際の P・π_i・σ_i・lam の構成、非零の L(b₀) を保証する実際の下界入力は残る。Kato と異なり IsLamFR 自体では非零性を保証しないので、非零入力の供給を別責務として保持する。
+
+判定：KatoTwo の具体的適用に必要な Used のフィールドと実呼出し、9次元成分の消費、LamChi の証明後半（極限での固有性、慣性固定近似から周期規格化、合同の移送）を数学的に再計算した。既存本文・manifest・章 status は変更しない。第三者査読と外部Lean再ビルドはユーザー承認により完了ゲート外とするが、上記の数学的未解決は維持。次は exists_period と非零汎関数の供給、HasAut・極限加群、Rallis型公式へ進む。
+
