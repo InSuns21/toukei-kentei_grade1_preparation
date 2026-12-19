@@ -21,7 +21,15 @@ $$
 <!-- formal-statement-start -->
 > **定義（単位上限付き周期作用素）**
 >
-> 有限次元複素Hilbert空間上の正半定値作用素 $A_u A_u^*$ を直交固有分解し、各固有値 $\lambda$ を $\min(1,\lambda)$ で置き換えた作用素を $Z_u$ とする。$Z=\sum_{u\in W}Z_u$、$T=\operatorname{tr} Z$ と置く。
+> 有限次元複素Hilbert空間上の正半定値作用素 $A_u A_u^*$ を直交固有分解する。
+> 各固有値 $\lambda$ を $\min(1,\lambda)$ で置き換えた作用素を $Z_u$ とする。
+> 有限な語の集合 $W$ について
+
+$
+Z=\sum_{u\in W}Z_u,\qquad T=\operatorname{tr} Z
+$
+
+> と置く。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-rhp55-unit-cap -->
