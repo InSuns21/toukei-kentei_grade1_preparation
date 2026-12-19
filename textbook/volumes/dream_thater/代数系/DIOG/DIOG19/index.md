@@ -165,7 +165,7 @@ $$
 
 $D$ の方程式 $F$ を標準開集合 $X_i\ne0$ で $F/X_i^d$ と表示すると、局所方程式の比は $(X_j/X_i)^d$ です。その逆数で作る線束の局所基底は [ねじり層](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) の $X_i^d$ と同じ遷移を持ちます。従って $\mathcal O(D)\simeq\mathcal O(d)$。
 
-[標準束の公式](../../AG/AG2-09/index.md#thm-ag2-09-canonical-projective) と [テンソル積の公式](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) から $\omega_{\mathbb P^n}\otimes\mathcal O(d)\simeq\mathcal O(d-n-1)$ です。
+[射影空間の標準束](../../AG/AG2-09/index.md#thm-ag2-09-canonical-projective) を適用して $\omega_{\mathbb P^n}\simeq\mathcal O(-n-1)$ を得ます。次に [ねじれ層のテンソル積と双対](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) を指数 $-n-1,d$ に適用すると、$\omega_{\mathbb P^n}\otimes\mathcal O(d)\simeq\mathcal O(d-n-1)$ です。
 
 $q=d-n-1>0$ とします。[大域切断の公式](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) を $\mathcal O(mq)$ に適用すると
 
