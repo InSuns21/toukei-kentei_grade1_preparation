@@ -233,7 +233,9 @@ $$
 &\le\|u-v\|\|E_zu\|+\|v\|\|E_z(u-v)\|\\
 &\le2\|u-v\|.
 \end{aligned}
-$$正解あり実行の出力確率を $p_z$、全0実行の出力確率を $q_z$ とすれば $p_z-q_z\le2d_z$ です。$p_z\ge p$ と $\sum_z q_z\le1$ を使って平均すると
+$$
+
+正解あり実行の出力確率を $p_z$、全0実行の出力確率を $q_z$ とすれば $p_z-q_z\le2d_z$ です。$p_z\ge p$ と $\sum_z q_z\le1$ を使って平均すると
 
 $$
 p-\frac1N\le\frac1N\sum_z(p_z-q_z)
