@@ -23,7 +23,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg19-energy -->
-例えば内部辺が2本、幅が2と6、質量が各 $1/2$ なら
+**定義の確認**：例えば内部辺が2本、幅が2と6、質量が各 $1/2$ なら
 
 $$
 Y^2=2(2^2+6^2)=80.
@@ -108,7 +108,7 @@ $$
 
 を満たします。$t=0$ なら需要値も0です。全てのスペクトル点に対し同じ有限候補リストが使えます。
 
-分母を共通整数 $\mathfrak d$ で払い、整数幅 $\mathfrak d v,\mathfrak d u'$ を持つwire積にします。価格の対数の不等式を指数関数で戻し、[精度独立のwire置換テンプレート](../ATG12/index.md#thm-atg12-wire-templates) を冪 $m/\mathfrak d$ に適用します。通常項は高々 $m/\mathfrak d$ 個の供給候補の積です。候補を連結すると幅ベクトルが加算されます。重み付き内積のCauchy–Schwarzから
+分母を共通整数 $\mathfrak d$ で払い、整数幅 $\mathfrak d v,\mathfrak d u'$ を持つwire積にします。価格の対数の不等式を指数関数で戻し、[精度独立のwire置換テンプレート](../ATG12/index.md#thm-atg12-wire-templates) を冪 $m/\mathfrak d$ に適用します。通常項は高々 $m/\mathfrak d$ 個の供給候補の積です。候補を連結すると幅ベクトルが加算されます。二つのベクトル $(a_e/\sqrt{q_e})_e,(b_e/\sqrt{q_e})_e$ にCauchy–Schwarzの不等式を使うと
 
 $$
 \|a+b\|_q^2
