@@ -7,3 +7,5 @@
 4. [SURG4 中間次元の交叉形式・手術核と双対性](textbook/volumes/dream_thater/幾何系/SURG/SURG4/index.md)
 5. [SURG5 Pontryagin–Thom構成・framed cobordism](textbook/volumes/dream_thater/幾何系/SURG/SURG5/index.md)
 6. [SURG6 安定法束・法写像・normal invariant](textbook/volumes/dream_thater/幾何系/SURG/SURG6/index.md)
+7. [SURG7 次数1法写像から手術問題を構成する](textbook/volumes/dream_thater/幾何系/SURG/SURG7/index.md)
+8. [SURG8 中間次元のquadratic refinement・偶奇・Arf不変量](textbook/volumes/dream_thater/幾何系/SURG/SURG8/index.md)

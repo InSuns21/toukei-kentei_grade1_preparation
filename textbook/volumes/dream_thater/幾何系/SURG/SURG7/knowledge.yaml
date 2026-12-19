@@ -1,0 +1,26 @@
+chapter: SURG7
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG4, SURG6, HTOP6]
+forward_references: []
+concepts:
+  - id: surg.integral-surgery-kernel
+    name: 手術核
+    kind: definition
+    introduction: formal
+    requires: [surg.degree-one-normal-map]
+  - id: surg.integral-degree-one-splitting
+    name: 次数1写像の整数ホモロジー分裂
+    kind: theorem
+    introduction: formal
+    requires: [surg.integral-surgery-kernel, atop.cap-naturality, atop.poincare-duality]
+  - id: surg.below-middle-normal-surgery
+    name: 中間次元未満の法手術
+    kind: theorem
+    introduction: formal
+    requires: [surg.degree-one-normal-map, surg.normal-invariant, surg.sphere-general-position, surg.sphere-normal-clutching, surg.simply-connected-kernel, surg.integral-degree-one-splitting, htop.relative-hurewicz]
+  - id: surg.integral-middle-kernel
+    name: 中間次元核の整数格子
+    kind: theorem
+    introduction: formal
+    requires: [surg.integral-degree-one-splitting, surg.below-middle-normal-surgery, surg.middle-intersection-duality, surg.degree-one-middle-kernel, atop.cohomology-universal-coefficient]
