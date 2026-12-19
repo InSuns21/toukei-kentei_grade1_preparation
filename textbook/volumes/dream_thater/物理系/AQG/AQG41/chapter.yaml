@@ -1,0 +1,23 @@
+id: AQG41
+title: "Lorentz型トレースと面積則"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG40","AQG33","AQG34","AQG37","AQG10","BHT9","BHT12"]
+official_scope: []
+learning_objectives:
+  - 局所的な限界捕捉面と事象地平線を区別する
+  - 角の複素ブーストと時間反転から熱的重みを計算する
+  - 面積項と規格化項のエントロピー分解を証明する
+  - 時計切断の積算恒等式と成長指数を導出する
+  - 平均遅延条件の下で面積則の補正と状態数を評価する
+definitions:
+  - { id: AQG41-DEF-01, name: "未来外向き限界捕捉面" }
+theorems:
+  - { id: AQG41-PROP-01, name: "面積重みのエントロピー分解" }
+  - { id: AQG41-PROP-02, name: "時計切断の成長指数" }
+canonical_examples: ["局所的な限界捕捉面と事象地平線を区別する","角の複素ブーストと時間反転から熱的重みを計算する","面積項と規格化項のエントロピー分解を証明する","時計切断の積算恒等式と成長指数を導出する","平均遅延条件の下で面積則の補正と状態数を評価する"]
+problem_patterns: ["AQG41-A01","AQG41-A02","AQG41-A03","AQG41-A04","AQG41-B01","AQG41-B02","AQG41-B03","AQG41-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

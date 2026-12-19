@@ -1,0 +1,35 @@
+chapter: AQG42
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG41","QFT22","QFT23"]
+concepts:
+  - id: aqg.gaussian-measure
+    name: 二次揺らぎと測度付き行列式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二次揺らぎと測度付き行列式）]
+    requires: []
+  - id: aqg.eliminate
+    name: 補助変数の消去と二次形式
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（補助変数の消去と二次形式）]
+    requires: [aqg.gaussian-measure]
+  - id: aqg.heat-trace
+    name: 正のスペクトルの熱トレース
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（正のスペクトルの熱トレース）]
+    requires: []
+  - id: aqg.relative-logdet
+    name: 有限次元の相対行列式と熱積分
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（有限次元の相対行列式と熱積分）]
+    requires: [aqg.heat-trace]
+  - id: aqg.laplace-type-operator
+    name: Laplace 型作用素
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Laplace 型作用素）]
+    requires: []
