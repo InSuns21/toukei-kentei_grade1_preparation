@@ -16,7 +16,9 @@ $$
 \sum_\lambda w_\lambda\prod_i u_{i,\lambda}
 $$
 
-です。係数 $2^j$ が付く項が複数ある場合には、その設定も $\lambda$ に含めます。経路数の上界を指定する実数 $U\ge1,b>0$ を取り、すべての残りの整数経路の絶対重みの和が $2^{bU}$ 以下なら、各積に一様な絶対値上界 $D$ があるとき、倍率を掛ける前の各実数項を $a_\lambda=w_\lambda\prod_i u_{i,\lambda}$ と置きます。$-|a_\lambda|\le a_\lambda\le |a_\lambda|$ を全割当について足せば、$|\sum_\lambda a_\lambda|\le\sum_\lambda|a_\lambda|$ です。これに積の上界を代入すると
+です。係数 $2^j$ が付く項が複数ある場合には、その設定も $\lambda$ に含めます。経路数の上界を指定する実数 $U\ge1,b>0$ を取り、すべての残りの整数経路の絶対重みの和が $2^{bU}$ 以下なら、各積に一様な絶対値上界 $D$ があるとします。
+
+倍率を掛ける前の各実数項を $a_\lambda=w_\lambda\prod_i u_{i,\lambda}$ と置きます。$-|a_\lambda|\le a_\lambda\le |a_\lambda|$ を全割当について足せば、$|\sum_\lambda a_\lambda|\le\sum_\lambda|a_\lambda|$ です。これに積の上界を代入すると
 
 $$
 \left|\sum_\lambda w_\lambda\prod_i u_{i,\lambda}\right|
