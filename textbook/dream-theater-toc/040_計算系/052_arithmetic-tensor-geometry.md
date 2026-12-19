@@ -25,3 +25,5 @@
 22. [ATG22 正確な置換呼出しへの還元：local distance testの契約](textbook/volumes/dream_thater/計算系/ATG/ATG22/index.md)
 23. [ATG23 タグ付き置換のrouting：wire長、切断した和、項分類](textbook/volumes/dream_thater/計算系/ATG/ATG23/index.md)
 24. [ATG24 データ輸送の正しさと反復圧縮：回数・誤差の累積を評価](textbook/volumes/dream_thater/計算系/ATG/ATG24/index.md)
+25. [ATG25 controllerとpin区間：入力・rail・加速縮約の整合](textbook/volumes/dream_thater/計算系/ATG/ATG25/index.md)
+26. [ATG26 元の因子上の実行と帰納閉包：flat存在からII部の条件を消去](textbook/volumes/dream_thater/計算系/ATG/ATG26/index.md)
