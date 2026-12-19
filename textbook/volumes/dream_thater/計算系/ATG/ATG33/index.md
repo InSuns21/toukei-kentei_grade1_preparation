@@ -25,14 +25,14 @@ $$
 >
 > 基底付き有限次元空間のテンソル積の非零元 $T$ を取り、その係数を $t_I\in K$ とする。$I$ は全脚の基底添字をまとめたものとする。局所係数ノルムと高さを
 >
-> $$
-> F_v(T)=
-> \begin{cases}
-> (\sum_I|t_I|_v^2)^{1/2}&v\text{ が無限素点},\\
-> \max_I|t_I|_v&v\text{ が有限素点},
-> \end{cases}
-> \qquad h(T)=\sum_v n_v\ln F_v(T)
-> $$
+$$
+F_v(T)=
+\begin{cases}
+(\sum_I|t_I|_v^2)^{1/2}&v\text{ が無限素点},\\
+\max_I|t_I|_v&v\text{ が有限素点},
+\end{cases}
+\qquad h(T)=\sum_v n_v\ln F_v(T)
+$$
 >
 > と定める。零テンソルのノルムは0とするが、高さは非零元に対して定義する。
 <!-- formal-statement-end -->
@@ -98,9 +98,9 @@ $H$ のスカラー値は0です。積の単位1について $H(1)=H(1)+H(1)$ �
 >
 > 非零 $T$ と上界 $P_v(T)\le H(T)+\lambda\ln F_v(T)$ を満たす局所汎関数に対し
 >
-> $$
-> D_v(T)=H(T)+\lambda\ln F_v(T)-P_v(T)
-> $$
+$$
+D_v(T)=H(T)+\lambda\ln F_v(T)-P_v(T)
+$$
 >
 > を局所比較差とする。これは非負である。
 <!-- formal-statement-end -->
@@ -116,15 +116,15 @@ $H$ のスカラー値は0です。積の単位1について $H(1)=H(1)+H(1)$ �
 >
 > 非零 $K$ テンソル $T$ に対し、各素点の局所汎関数の確率分布が局所上界を満たすとする。期待値は拡張実数として扱う。このとき
 >
-> $$
-> \sum_v n_v(\mathbb E P_v(T)-H(T))\ge0
-> $$
+$$
+\sum_v n_v(\mathbb E P_v(T)-H(T))\ge0
+$$
 >
 > と
 >
-> $$
-> \sum_v n_v\mathbb E D_v(T)\le\lambda h(T)
-> $$
+$$
+\sum_v n_v\mathbb E D_v(T)\le\lambda h(T)
+$$
 >
 > は同値である。いずれかが成立すれば両方の級数は有限値に収束する。スカラー $c\in K^\times$ に対しては両辺の比較差が0となり、積不等式は積公式に一致する。
 <!-- formal-statement-end -->
@@ -168,10 +168,10 @@ $B$ を全素点へ増やすと、右辺第二項は非負項の和で単調増�
 >
 > 距離 $a>0$ の二地点に置いた $T=\operatorname{diag}(c_1,\ldots,c_q)$、$c_j\in K^\times$ に対し、上記汎関数の演算則が成り立つなら
 >
-> $$
-> H(T)=a\ln q,\qquad
-> P_v(T)=w_v\ln\sum_{j=1}^q |c_j|_v^{\lambda/w_v},
-> $$
+$$
+H(T)=a\ln q,\qquad
+P_v(T)=w_v\ln\sum_{j=1}^q |c_j|_v^{\lambda/w_v},
+$$
 >
 > ただし $w_v=a+\lambda/2$（無限素点）、$w_v=a$（有限素点）である。
 <!-- formal-statement-end -->
@@ -216,104 +216,144 @@ $$
 
 ### ATG33-A01
 
+- Level: A
+
 **問題**
 
 $K=\mathbb Q(i)$、$c=3/2$ に対して重み付き対数の和を求めてください。
 
+<!-- solution-start -->
 **詳細解答**
 
 有理数の絶対値を延長しているので、同じ有理素数の上では値が等しく、局所重みの和は1です。無限素点の寄与は $\ln(3/2)$、2の上では $\ln2$、3の上では $-\ln3$。合計は $\ln3-\ln2+\ln2-\ln3=0$ です。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-a02"></a>
 
 ### ATG33-A02
+
+- Level: A
 
 **問題**
 
 $T=(1,2)$ の高さを $K=\mathbb Q(i)$ で求めてください。
 
+<!-- solution-start -->
 **詳細解答**
 
 無限素点では $F_v(T)=\sqrt{1+4}=\sqrt5$、有限素点では1が単元で2が整なので $F_v(T)=1$。従って $h(T)=\frac12\ln5$ です。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-a03"></a>
 
 ### ATG33-A03
+
+- Level: A
 
 **問題**
 
 距離3の二地点の次元4のwireについて、$\lambda=2$ で幾何値と二種類の局所値を計算してください。
 
+<!-- solution-start -->
 **詳細解答**
 
 [二地点の対角テンソルの局所値](#prop-atg33-diagonal)で4個の係数を全て1とすると、$H=3\ln4$、有限素点で $P_v=3\ln4$、無限素点で $P_v=(3+2/2)\ln4=4\ln4$。無限素点で増えた $\ln4$ は $2\ln\sqrt4$ に等しいです。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-a04"></a>
 
 ### ATG33-A04
+
+- Level: A
 
 **問題**
 
 $T$ を非零スカラー $c$ 倍したとき局所比較差が変わらないことを示してください。
 
+<!-- solution-start -->
 **詳細解答**
 
 [局所比較差](#def-atg33-gap)に $H(cT)=H(T)$、$P_v(cT)=P_v(c)+P_v(T)$、$F_v(cT)=|c|_vF_v(T)$ を代入します。$\lambda\ln|c|_v$ が正負両側に1回ずつ現れて消え、$D_v(cT)=D_v(T)$ です。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-b01"></a>
 
 ### ATG33-B01
+
+- Level: B
 
 **問題**
 
 $T=\operatorname{diag}(1,2^m)$、距離1、$\lambda=1$ とします。2の上の比較差が $m$ に関して狭義増加し、極限が $\ln2$ になることを示してください。
 
+<!-- solution-start -->
 **詳細解答**
 
 [二地点の対角テンソルの局所値](#prop-atg33-diagonal)より $P_v=\ln(1+2^{-m})$。$F_v=1$、$H=\ln2$ なので $D_v=\ln2-\ln(1+2^{-m})$。$2^{-m}$ は狭義減少し0に収束し、対数は増加連続関数なので差は狭義増加して $\ln2$ に収束します。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-b02"></a>
 
 ### ATG33-B02
+
+- Level: B
 
 **問題**
 
 非零テンソル $S,T$ について $F_v(S\otimes T)=F_v(S)F_v(T)$ を二種類の素点で直接示してください。
 
+<!-- solution-start -->
 **詳細解答**
 
 係数は $s_it_j$。無限素点では $\sum_{i,j}|s_it_j|^2=(\sum_i|s_i|^2)(\sum_j|t_j|^2)$ を平方根にします。有限素点では各積が二つの最大値の積以下で、最大値を与える $i,j$ を同時に選べば等号です。従って両方で乗法的です。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-b03"></a>
 
 ### ATG33-B03
+
+- Level: B
 
 **問題**
 
 非零の $K$ 線形写像 $L$ の幾何値の一様増加上界を $a$ とします。原論文の作用素比較条件があるとき、$LT\ne0$ かつ $\|L\|_v=1/4$、$\lambda=2$ の局所増加上界を求め、幾何値の上界よりどれだけ小さいか答えてください。
 
+<!-- solution-start -->
 **詳細解答**
 
 作用素比較条件の右辺は $a+\lambda\ln\|L\|_v=a+2\ln(1/4)=a-4\ln2$ です。$a$ より $4\ln2$ 小さい値です。入力に補助脚があっても一様増加の定義がそれを許しているので同じ評価が成り立ちます。
 
 
+<!-- solution-end -->
+
 <a id="ex-atg33-c01"></a>
 
 ### ATG33-C01
+
+- Level: C
 
 **問題**
 
 $T=\operatorname{diag}(1,2)$、距離1、$\lambda=2$、$K=\mathbb Q(i)$ とします。無限素点、2の上、その他の有限素点で $P_v,H,F_v,D_v$ を求め、積不等式を直接検算してください。
 
+<!-- solution-start -->
 **詳細解答**
 
 [二地点の対角テンソルの局所値](#prop-atg33-diagonal)より $H=\ln2$。無限素点では $w_v=2$ なので $P_v=2\ln(1+2)=2\ln3$、$F_v=\sqrt5$、$D_v=\ln2+\ln5-2\ln3=\ln(10/9)$。2の上では $w_v=1$、$P_v=\ln(1+1/4)=\ln(5/4)$、$F_v=1$、$D_v=\ln(8/5)$。他の素点では全ての非零係数の絶対値が1で $P_v=\ln2$、$F_v=1$、$D_v=0$。無限素点と2の上の重みの総和はそれぞれ1です。差の和は $\ln(10/9)+\ln(8/5)=\ln(16/9)$ で、高さ予算 $\lambda h(T)=\ln5$ 以下です。実際、積不等式の左辺は $2\ln3+\ln(5/4)-2\ln2=\ln(45/16)>0$ であり、$\ln5-\ln(16/9)$ と一致します。
+
+<!-- solution-end -->
 
 ## 6. 次講へ
 
