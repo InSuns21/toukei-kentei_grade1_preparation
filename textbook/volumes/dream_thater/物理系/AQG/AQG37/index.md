@@ -221,7 +221,47 @@ $$
 
 $h,g$ を交換して引けば、原論文(D.42)のシンプレクティック形式の積分部分は $1/t_j$ で抑えられます。
 
-径方向について $x=vh,\ y=vg$ と置くと、積の微分を展開して $x'y-y'x=v^2(h'g-g'h)$ を得ます。また $h(\epsilon)=0$ から $h(v)=\int_\epsilon^v h'(r)dr$ です。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で $|h(v)|^2\le(1-\epsilon)\|h'\|_2^2$ となり、区間全体で積分して $\|h\|_2\le(1-\epsilon)\|h'\|_2$ を得ます。$x'=h+vh'$、$v\le1$ なので $\|x'\|_2\le\|h\|_2+\|h'\|_2$、従って $\|x'\|_2\le(2-\epsilon)\sqrt{8Q[h]}/\epsilon$ です。長さ $d=1-\epsilon$ の区間で $x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和 $x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)$ では正弦と余弦の直交性から
+径方向について $x=vh,\ y=vg$ と置きます。積の微分を展開すると、次の恒等式を得ます。
+
+$$
+x'y-y'x=v^2(h'g-g'h).
+$$
+
+境界条件 $h(\epsilon)=0$ から
+
+$$
+h(v)=\int_\epsilon^v h'(r)\,dr
+$$
+
+です。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で積分を評価すると、
+
+$$
+|h(v)|^2\le (v-\epsilon)\int_\epsilon^v|h'(r)|^2\,dr
+\le(1-\epsilon)\|h'\|_2^2
+$$
+
+となります。区間全体で積分して平方根を取れば、
+
+$$
+\|h\|_2\le(1-\epsilon)\|h'\|_2
+$$
+
+を得ます。積の微分 $x'=h+vh'$ と $v\le1$ を使うと、
+
+$$
+\|x'\|_2\le\|h\|_2+\|h'\|_2
+\le(2-\epsilon)\frac{\sqrt{8Q[h]}}{\epsilon}
+$$
+
+です。
+
+長さ $d=1-\epsilon$ の区間で、$x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和を
+
+$$
+x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)
+$$
+
+と書けば、正弦と余弦の直交性から
 
 $$
 \|x\|_2^2=\sum_{n\ge N}|a_n|^2,\qquad
