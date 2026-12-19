@@ -16,11 +16,11 @@ chapters:
   - id: QCR3
     title: "Grover探索と量子安全性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR3
-    status: planned
+    status: completed
   - id: QCR4
     title: "BB84と盗聴検出"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR4
-    status: planned
+    status: completed
   - id: QCR5
     title: "量子サイド情報と不確定性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR5

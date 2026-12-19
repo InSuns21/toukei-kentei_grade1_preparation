@@ -1,0 +1,27 @@
+id: QCR4
+title: "BB84と盗聴検出"
+volume: foundations
+status: supplementary
+prerequisites: [QCR1, QINF1, MCR14]
+official_scope: []
+learning_objectives:
+  - 二基底の測定確率を内積から導出できる
+  - 基底照合後の一致数と条件付き分布を求められる
+  - 独立な測定・再送攻撃の誤り確率を証明できる
+  - 標本検査の通過確率と限界を評価できる
+  - 認証の必要性を別々のセッションの例で説明できる
+definitions:
+  - { id: QCR4-DEF-01, name: "理想BB84の基底照合" }
+  - { id: QCR4-DEF-02, name: "測定・再送攻撃" }
+  - { id: QCR4-DEF-03, name: "量子ビット誤り率" }
+theorems:
+  - { id: QCR4-THM-01, name: "BB84の二基底の測定確率" }
+  - { id: QCR4-THM-02, name: "理想通信の基底一致数" }
+  - { id: QCR4-THM-03, name: "測定・再送攻撃の誤り確率" }
+  - { id: QCR4-THM-04, name: "独立な測定・再送攻撃の標本検査" }
+canonical_examples: [二基底測定, 基底照合, 測定・再送攻撃, 標本検査]
+problem_patterns: [QCR4-A01, QCR4-A02, QCR4-A03, QCR4-A04, QCR4-B01, QCR4-B02, QCR4-B03, QCR4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
