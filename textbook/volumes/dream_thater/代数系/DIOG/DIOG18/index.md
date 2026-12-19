@@ -226,16 +226,22 @@ $$
 <!-- definition-example-start: def-diog18-relative-different -->
 **定義の確認**：$F=\mathbb Q(\sqrt5)$、$K=\mathbb Q$ とします。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) から $\theta=(1+\sqrt5)/2$ の冪基底が整数基底です。
 
-最小多項式を $g(T)=T^2-T-1$ と書きます。$T$ は多項式の変数であり、$g'(T)=dg/dT=2T-1$ はその形式微分です。$\theta$ を代入すると $g'(\theta)=2\theta-1=\sqrt5$ となります。整数環は $\mathbb Z[\theta]$ であり、完備化した積の各成分も $\theta$ の像で生成されます。各完備化で [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を適用します。
+まず整数基底 $(1,\theta)$ に関する [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) を計算します。$\theta$ の共役は $1-\theta$ なので跡は1、$\theta^2=\theta+1$ なので跡は3です。従って跡行列とその行列式は
 
-5以外では $(\sqrt5)^2=5$ が単元なので $\sqrt5$ も単元です。[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) では5は一つの素点に分岐し、$e=2,f=1$ です。その整数値付値は $2\operatorname{ord}_v(\sqrt5)=\operatorname{ord}_v(5)=2$ より1で、剰余体は $\mathbb F_5$ です。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。
-
-整数基底 $(1,\theta)$ に関する [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) を計算します。$\theta$ の共役は $1-\theta$ なので跡は1、$\theta^2=\theta+1$ なので跡は3です。従って跡行列とその行列式は
 $$
 \begin{pmatrix}2&1\\1&3\end{pmatrix},
 \qquad \Delta_F=2\cdot3-1^2=5.
 $$
+
 これは整数基底の行列式なので [数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant) そのものです。根判別式は $\sqrt5$ です。
+
+5以外の素数ではこの跡行列の行列式5が単元なので、先ほどの跡双対の判定により各局所整数環は自身の双対となり、異なる指数は0です。
+
+[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) では5は一つの素点 $v$ に分岐し、$e=2,f=1$ です。従って $F_v/\mathbb Q_5$ は次数2であり、整数環は $\mathbb Z_5[\theta]$ です。
+
+$\theta$ の最小多項式を $g(T)=T^2-T-1$ と書きます。ここで $T$ は多項式の変数であり、$g'(T)=dg/dT=2T-1$ はその形式微分です。$\theta$ を代入すると $g'(\theta)=2\theta-1=\sqrt5$ となります。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) の仮定を満たすので、異なるは $(\sqrt5)$ です。
+
+その整数値付値は $2\operatorname{ord}_v(\sqrt5)=\operatorname{ord}_v(5)=2$ より1で、剰余体は $\mathbb F_5$ です。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。根判別式から直接得た対数値とも一致します。
 <!-- definition-example-end -->
 
 ## 4. 根判別式と相対項の関係
