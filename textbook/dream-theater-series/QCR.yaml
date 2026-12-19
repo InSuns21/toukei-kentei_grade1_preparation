@@ -1,6 +1,9 @@
-series: QCR
+version: 1
+id: QCR
 title: "量子暗号理論"
 plan: textbook/plans_progress/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
 chapters:
   - id: QCR1
     title: "量子回路・量子敵対者"
