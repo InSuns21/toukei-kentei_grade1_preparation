@@ -1,0 +1,30 @@
+chapter: ATG15
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG14"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.two-error-shared-label
+    name: "共有添字積の二誤差定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（共有添字積の二誤差定理）"]
+    requires: ["arithmetic-tensor.boundary-flux-lower-bound","matrix-exponent.flat-law"]
+  - id: arithmetic-tensor.flat-wire-test
+    name: "wireによる平坦価格上界の検査"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（wireによる平坦価格上界の検査）"]
+    requires: ["matrix-exponent.limit-prices","matrix-exponent.wire-transport"]
+  - id: arithmetic-tensor.shared-label-correlation
+    name: "共有添字との相関下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（共有添字との相関下界）"]
+    requires: ["arithmetic-tensor.two-error-shared-label","matrix-exponent.flat-law"]
+  - id: arithmetic-tensor.simultaneous-correlation
+    name: "相関テストの同時平均"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（相関テストの同時平均）"]
+    requires: ["arithmetic-tensor.shared-label-correlation","measure.riesz-markov-c0-real"]

@@ -1,0 +1,24 @@
+id: ATG15
+title: "共有添字積の二誤差定理：wireテストと相関・同時テストの評価"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG14"]
+official_scope: []
+learning_objectives:
+  - "wireによる平坦価格上限の一様化と通常価格系の存在を示す"
+  - "境界回路の復号とfluxを計算する"
+  - "ランダム符号付き置換と整除性で二誤差を分離する"
+  - "局所の個数選択をエントロピーで評価して二誤差定理を導く"
+  - "相関下界と全テストの同時平均を証明する"
+definitions: []
+theorems:
+  - { id: ATG15-THM-01, name: "共有添字積の二誤差定理" }
+  - { id: ATG15-LEM-01, name: "wireによる平坦価格上界の検査" }
+  - { id: ATG15-THM-02, name: "共有添字との相関下界" }
+  - { id: ATG15-COR-01, name: "相関テストの同時平均" }
+canonical_examples: ["距離3の共有ラベルの幾何的余剰","三種類の選択数","対角成分を残す相関の等号","二地点の境界回路","二つのテストの同時平均"]
+problem_patterns: ["ATG15-A01","ATG15-A02","ATG15-A03","ATG15-A04","ATG15-B01","ATG15-B02","ATG15-B03","ATG15-B04","ATG15-C01","ATG15-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 2, level_d: 0 }
+estimated_hours: { reading: 8, exercises: 4, review: 3 }
