@@ -2,7 +2,7 @@
 
 基底照合の後、AliceとBobの列には誤りが残り得ます。さらに [量子条件付き最小エントロピー](../QCR5/index.md#def-qcr5-min) が正でも、その列をそのまま鍵として使えるとは限りません。本講は二つの処理を分けます。まず公開通信で列の不一致を減らし、次に短い列へ写してEveの情報との相関を減らします。いずれも認証済みの公開通信を仮定し、公開値はEveが全て知るとします。
 
-全ての系は正の有限次元、対数の底は2です。$T(\rho,\sigma)=\|\rho-\sigma\|_1/2$ は[トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance)、$\|\cdot\|_1$ は[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm)です。$A\le B$ は $B-A$ が半正定値であること、$I_E$ は系 $E$ の恒等作用素を表します。
+全ての系は正の有限次元、対数の底は2です。$T(\rho,\sigma)=\|\rho-\sigma\|_1/2$ は[トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance)、$\|\cdot\|_1$ は[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm)です。$A\le B$ は $B-A$ が半正定値であること、$I_E$ は系 $E$ の恒等作用素、$\dagger$ は随伴を表します。
 
 ## 1. 情報整合：不一致を直すための公開通信
 
@@ -233,7 +233,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（近似状態からの有限鍵評価）**
 >
-> 同じ有限レジスタ $XE$ 上の正規化古典量子状態 $\rho,\widetilde\rho$ が $T(\rho,\widetilde\rho)\le\eta$ を満たすとする。$\widetilde\rho$ の最小エントロピーが $k$ ビット以上であるとする。両者に同じ独立一様な種と2-universal ハッシュを適用すると、実状態 $\rho$ の秘密性の距離は
+> 同じ有限レジスタ $XE$ 上の正規化古典量子状態 $\rho,\widetilde\rho$ が $T(\rho,\widetilde\rho)\le\eta$ を満たすとする。$\widetilde\rho$ の [量子条件付き最小エントロピー](../QCR5/index.md#def-qcr5-min) $H_{\min}(X|E)_{\widetilde\rho}$ が $k$ ビット以上であるとする。両者に同じ独立一様な種と2-universal ハッシュを適用すると、実状態 $\rho$ の秘密性の距離は
 
 $$
 \delta_\rho\le2\eta+\frac12\sqrt{2^{\ell-k}}.
@@ -253,7 +253,7 @@ $$
 V_{f,x}=\frac{|h_f(x),f\rangle\langle x|\otimes I_E}{\sqrt{|\mathcal F|}}
 $$
 
-と置くと、出力は $\sum_{f,x}V_{f,x}\rho V_{f,x}^\dagger$ です。$\dagger$ は随伴を表します。各 $V_{f,x}^\dagger V_{f,x}=|x\rangle\langle x|\otimes I_E/|\mathcal F|$ なので総和は $I_{XE}$ となり、トレースを保存する完全正値写像です。
+と置くと、出力は $\sum_{f,x}V_{f,x}\rho V_{f,x}^\dagger$ です。各 $V_{f,x}^\dagger V_{f,x}=|x\rangle\langle x|\otimes I_E/|\mathcal F|$ なので総和は $I_{XE}$ となります。[Kraus表示からの完全正値性とトレース保存条件](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp) により、この写像は量子チャネルです。
 
 [トレース距離のデータ処理不等式](../../../応用系/QINF/QINF11/index.md#thm-qinf11-trace-contractivity) により出力状態の距離は $\eta$ 以下です。さらに鍵を部分トレースしても距離は $\eta$ 以下で、一様鍵を付けても増えません。実際、$M=2^\ell$ とし、差 $V$ の固有値を $v_i$ とすると、$\tau_K\otimes V$ の固有値は $v_i/M$ が各 $M$ 個ずつ現れます。
 
@@ -317,7 +317,7 @@ Aliceの和は $1+0+1=0$（2を法とする）、Bobの和は $1+0+0=1$ なの�
 <!-- solution-start -->
 **詳細解答**
 
-[量子情報付き leftover hash lemma](#thm-qcr6-leftover) より $\frac12 2^{(\ell-80)/2}\le2^{-11}$ が必要です。両辺の底2の対数を取ると $-1+(\ell-80)/2\le-11$、従って $\ell\le60$。最大は60ビットです。
+[量子情報付き leftover hash lemma](#thm-qcr6-leftover) より 保証された上界を目標以下にするには $\frac12 2^{(\ell-80)/2}\le2^{-11}$ とします。両辺の底2の対数を取ると $-1+(\ell-80)/2\le-11$、従って $\ell\le60$。最大は60ビットです。
 <!-- solution-end -->
 
 <a id="qcr6-a04"></a>
