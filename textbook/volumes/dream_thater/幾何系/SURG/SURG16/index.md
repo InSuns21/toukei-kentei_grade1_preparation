@@ -15,12 +15,7 @@ $$
 
 滑らかなホモトピー球面 $\Sigma^n$ から二つの閉円板の内部を除きます。残り $W$ を球面から球面へ行くコボルディズムと見れば、h-cobordism 定理を使うための条件を検査できます。
 
-<a id="thm-surg16-route"></a>
-
-<!-- formal-statement-start -->
-> **定理（高次元滑らかな球面の二円板経路）**
-> $n\ge6$ とする。閉滑らかなホモトピー球面 $\Sigma^n$ は二つの滑らかな $n$ 円板の境界を微分同相で貼り合わせた多様体として表され、位相同相型は標準 $S^n$ である。
-<!-- formal-statement-end -->
+[高次元ホモトピー球面の二円板表示](../../CBO/CBO11/index.md#thm-cbo11-two-disks) と [次元6以上の滑らかなホモトピー球面の位相同相](../../CBO/CBO12/index.md#thm-cbo12-high-dimensional-poincare) を組み合わせると次の経路になります。$n\ge6$ とする。閉滑らかなホモトピー球面 $\Sigma^n$ は二つの滑らかな $n$ 円板の境界を微分同相で貼り合わせた多様体として表され、位相同相型は標準 $S^n$ である。
 
 見取り図：二つの穴を開けた部分 $W$ が積になることを示し、片方の円板と積を一つの円板にまとめます。最後の貼り合わせは Alexander trick でほどきます。
 
@@ -52,18 +47,17 @@ $$
 
 任意の位相多様体は初めから滑らかな座標を持つとは限りません。[Kirby–SiebenmannのPL障害](../SURG13/index.md#thm-surg13-ks) は次元5以上で PL 構造を持つ障害を $H^4(M;\mathbb Z/2)$ に置きます。$M\simeq S^n$、$n\ge5$ ならこの群は零です。従って PL 構造が存在し、[高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) で PL 同相を得れば、構造を忘れて位相同相になります。これは [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) の経路です。
 
-<a id="thm-surg16-summary"></a>
+<a id="ref-surg16-summary"></a>
 
-<!-- formal-statement-start -->
-> **定理（次元とカテゴリーによるPoincaréの結論）**
-> 閉 $n$ 次元多様体 $M$ が $S^n$ とホモトピー同値とする。
->
-> - 位相カテゴリーで $n\ge5$ なら標準球面と位相同相である。
-> - PL カテゴリーで $n\ge5$ なら標準PL球面とPL同相である。
-> - 滑らかなカテゴリーで $n=5$ なら標準球面と微分同相である。
-> - 滑らかなカテゴリーで $n=7$ には標準球面と微分同相でないものが存在する。
-> - 位相カテゴリーで $n=4$ なら標準球面と位相同相である。
-<!-- formal-statement-end -->
+### 次元とカテゴリーによるPoincaréの結論
+
+閉 $n$ 次元多様体 $M$ が $S^n$ とホモトピー同値とする。
+
+- 位相カテゴリーで $n\ge5$ なら標準球面と位相同相である。
+- PL カテゴリーで $n\ge5$ なら標準PL球面とPL同相である。
+- 滑らかなカテゴリーで $n=5$ なら標準球面と微分同相である。
+- 滑らかなカテゴリーで $n=7$ には標準球面と微分同相でないものが存在する。
+- 位相カテゴリーで $n=4$ なら標準球面と位相同相である。
 
 第一・第二の主張は [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) と [高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) です。第三は [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five)、第四は [Milnorの滑らかな障害](../SURG14/index.md#thm-surg14-obstruction) の $h=2,j=-1$ の例です。第五は Freedman, *The topology of four-dimensional manifolds*, J. Differential Geometry 17 (1982), 357–453, Theorem 1.6 の位相分類から得る位相的4次元 Poincaré 定理を引用します。4次元の位相分類の証明はこの講の範囲を越えます。
 
@@ -71,7 +65,7 @@ $$
 |---|---|---|
 | 5 | Smaleの別定理／PL経路 | 標準（$\Theta_5=0$） |
 | 6以上 | 滑らかな場合は二円板経路、一般TOPはPL経路 | 次元ごとに異なる |
-| 7 | 二円板経路 | 向き付き28類 |
+| 7 | 二円板経路 | [向き付き28類](../SURG15/index.md#thm-surg15-theta-seven) |
 | 4 | Freedmanの位相定理 | 高次元の証明は適用できない |
 
 ## 4. 4次元ではどの操作が止まるのか
@@ -216,7 +210,7 @@ $f(u)=Au/\|Au\|$、$A=\operatorname{diag}(2,1,\ldots,1)$、$n\ge2$ とします�
 <!-- solution-start -->
 **詳細解答**
 
-[次元とカテゴリーによるPoincaréの結論](#thm-surg16-summary) の位相4次元の部分により $M$ は $S^4$ と位相同相です。しかし位相同相から微分同相は従いません。従って両立します。また存在命題は一つの非標準元の存在だけです。連結和に関する逆元の存在は別の全称命題であり、存在命題からは従いません。
+[次元とカテゴリーによるPoincaréの結論](#ref-surg16-summary) の位相4次元の部分により $M$ は $S^4$ と位相同相です。しかし位相同相から微分同相は従いません。従って両立します。また存在命題は一つの非標準元の存在だけです。連結和に関する逆元の存在は別の全称命題であり、存在命題からは従いません。
 <!-- solution-end -->
 
 <a id="ex-surg16-b04"></a>

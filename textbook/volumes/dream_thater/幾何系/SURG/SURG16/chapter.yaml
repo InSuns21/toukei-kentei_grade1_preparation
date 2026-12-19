@@ -11,8 +11,6 @@ learning_objectives:
   - "4次元の反例存在命題と形式検証の範囲を区別できる"
 definitions: []
 theorems:
-  - { id: SURG16-THM-01, name: "高次元滑らかな球面の二円板経路" }
-  - { id: SURG16-THM-02, name: "次元とカテゴリーによるPoincaréの結論" }
   - { id: SURG16-PROP-03, name: "Whitney円板の次元計算" }
 canonical_examples: ["二円板貼り合わせ", "4次元の横断交叉", "可換モノイドの逆元"]
 problem_patterns: [SURG16-A01, SURG16-A02, SURG16-A03, SURG16-A04, SURG16-B01, SURG16-B02, SURG16-B03, SURG16-B04, SURG16-C01]
