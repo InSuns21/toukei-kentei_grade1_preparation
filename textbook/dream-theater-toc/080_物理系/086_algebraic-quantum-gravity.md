@@ -41,3 +41,5 @@
 38. [AQG38 因果ダイヤモンドの状態存在](textbook/volumes/dream_thater/物理系/AQG/AQG38/index.md)
 39. [AQG39 有限次元性の背理法](textbook/volumes/dream_thater/物理系/AQG/AQG39/index.md)
 40. [AQG40 面積離散性・AdS境界の状態数](textbook/volumes/dream_thater/物理系/AQG/AQG40/index.md)
+41. [AQG41 Lorentz型トレースと面積則](textbook/volumes/dream_thater/物理系/AQG/AQG41/index.md)
+42. [AQG42 1ループ行列式と熱核](textbook/volumes/dream_thater/物理系/AQG/AQG42/index.md)
