@@ -17,3 +17,5 @@
 14. [ATG14 境界からの下界回復：添字移動、遠方の復号、境界データの保持](textbook/volumes/dream_thater/計算系/ATG/ATG14/index.md)
 15. [ATG15 共有添字積の二誤差定理：wireテストと相関・同時テストの評価](textbook/volumes/dream_thater/計算系/ATG/ATG15/index.md)
 16. [ATG16 跡に使う二誤差定理：subexponential項数、精度と分母の比、例外条件の照合](textbook/volumes/dream_thater/計算系/ATG/ATG16/index.md)
+17. [ATG17 flat次元の帰納と計算の複製：帰納仮定と出力の区別](textbook/volumes/dream_thater/計算系/ATG/ATG17/index.md)
+18. [ATG18 置換時の精度伝播：局所置換を積にしたときの誤差・分母上界](textbook/volumes/dream_thater/計算系/ATG/ATG18/index.md)
