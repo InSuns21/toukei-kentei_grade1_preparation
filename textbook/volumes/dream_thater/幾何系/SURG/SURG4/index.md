@@ -57,7 +57,7 @@ $H_{k-1}(M)$ は有限生成で、自由部分の Ext は零、有限巡回成�
 <!-- proof-end -->
 
 <!-- definition-example-start: def-surg4-middle-pairing -->
-**定義の確認：球面の積。**
+**定義の確認**：球面の積。
 
 直接例として $M=S^k\times S^k$ に積の向きを入れ、$a=[S^k\times\{v\}],b=[\{u\}\times S^k]$ を取ります。[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) で $L=\mathbb Za\oplus\mathbb Zb$ です。異なる点を固定した平行な球面は元とホモロジー同値で交わらないため $\lambda(a,a)=\lambda(b,b)=0$。二つの因子は一点で横断的に交わり、接基底を積の順に並べると正です。[横断交叉とcup積の一致](../../ATOP/ATOP42/index.md#thm-atop42-geometric-intersection) から
 
