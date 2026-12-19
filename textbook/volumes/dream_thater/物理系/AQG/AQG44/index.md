@@ -105,7 +105,17 @@ $t$ を正負両側から零に近づけると $\operatorname{Re}(z^\dagger Gc)=
 
 ## 3. 二つの境界と行列成分
 
-境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。複素共役空間では $a\overline u=\overline{\overline a u}$ です。テンソル積 $\otimes$ は二つの境界の状態を組にした積状態を表します。共役空間の内積は $\langle\overline v,\overline w\rangle_{\overline H}=\overline{\langle v,w\rangle_H}$ とします。[積基底と複合系の内積](../../../応用系/QINF/QINF1/index.md#thm-qinf1-product-basis) により積の内積は両側の内積の積なので
+境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。
+
+片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。
+
+複素共役空間では $a\overline u=\overline{\overline a u}$ です。
+
+テンソル積 $\otimes$ は二つの境界の状態を組にした積状態を表します。
+
+共役空間の内積は $\langle\overline v,\overline w\rangle_{\overline H}=\overline{\langle v,w\rangle_H}$ とします。
+
+[積基底と複合系の内積](../../../応用系/QINF/QINF1/index.md#thm-qinf1-product-basis) により積の内積は両側の内積の積なので
 
 $$
 \langle u_i\otimes\overline u_j,u_k\otimes\overline u_l\rangle
