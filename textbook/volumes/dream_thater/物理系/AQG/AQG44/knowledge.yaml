@@ -1,7 +1,7 @@
 chapter: AQG44
 scope: dream-theater
 coverage: complete
-prerequisites: ["AQG40","AQG41","BHI15","BHI31","CA4","FOU3"]
+prerequisites: ["AQG40","AQG41","BHI15","BHI31","CA4","FOU3","MORS8"]
 concepts:
   - id: aqg.preparation-gram
     name: 準備状態の Gram 行列

@@ -2,7 +2,7 @@ id: AQG44
 title: "空間トポロジー・零状態・ER=EPR"
 volume: foundations
 status: supplementary
-prerequisites: ["AQG40","AQG41","BHI15","BHI31","CA4","FOU3"]
+prerequisites: ["AQG40","AQG41","BHI15","BHI31","CA4","FOU3","MORS8"]
 official_scope: []
 learning_objectives:
   - 準備状態の Gram 行列から零結合を求める
