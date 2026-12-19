@@ -31,3 +31,5 @@
 28. [ATG28 Archimedes移送：共役の寄与を制御して比較不等式を導く](textbook/volumes/dream_thater/計算系/ATG/ATG28/index.md)
 29. [ATG29 有限素点移送：パラメータ多様体の枝・補間・合同の同時制御](textbook/volumes/dream_thater/計算系/ATG/ATG29/index.md)
 30. [ATG30 行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択](textbook/volumes/dream_thater/計算系/ATG/ATG30/index.md)
+31. [ATG31 可換codeテンソル：Gaussian cut公式・押出しと射影順序](textbook/volumes/dream_thater/計算系/ATG/ATG31/index.md)
+32. [ATG32 得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復](textbook/volumes/dream_thater/計算系/ATG/ATG32/index.md)

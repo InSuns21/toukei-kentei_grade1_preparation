@@ -1,0 +1,15 @@
+id: "ATG32"
+title: "得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG31","MMX9","LA3E","F0-02C6","MT5","F0-00D2B","F0-00P6","OPT2"]
+official_scope: []
+learning_objectives: ["外積の次数成分を色ごとの基底選択から構成する","色分割の符号と有限長誤差を導く","列の劣モジュラ性と共通線分の加法性を示す","階数1のロジスティック法則を支持測度から構成する","閾値の階数を用いて最大基底の期待値と小行列式の評価を導く"]
+definitions: [{"id":"ATG32-DEF-01","name":"得点付き外積の次数成分"}]
+theorems: [{"id":"ATG32-LEM-01","name":"色分割による有限長誤差"},{"id":"ATG32-LEM-02","name":"列の張る空間と共通入力の劣モジュラ性"},{"id":"ATG32-LEM-03","name":"全列に共通の線分を加える公式"},{"id":"ATG32-LEM-04","name":"階数1のロジスティック支持関数公式"},{"id":"ATG32-THM-01","name":"得点付き外積の基底最大値公式"}]
+canonical_examples: ["二色の符号付き置換","二地点の階数1の極限","平行列を含む階数2の最大基底","剪断行列の小行列式"]
+problem_patterns: ["ATG32-A01","ATG32-A02","ATG32-A03","ATG32-A04","ATG32-B01","ATG32-B02","ATG32-B03","ATG32-B04","ATG32-B05","ATG32-C01","ATG32-C02","ATG32-C03"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":5,"level_c":3,"level_d":0}
+estimated_hours: {"reading":12,"exercises":6,"review":4}
