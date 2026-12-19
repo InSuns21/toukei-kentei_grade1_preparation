@@ -10,7 +10,7 @@
 
 点を次数0の類へ移す写像を $i_\alpha(P)=[\mathcal O_C(P)\otimes\alpha^{-1}]$ とします。これは通常の基点による埋め込みの平行移動です。$i_\alpha(C)$ の $g-1$ 個の点の和がなす因子を theta 因子 $\Theta$ と呼びます。この選び方では $\Theta$ が対称かつ豊富であることをJacobianの偏極理論から引用します（下記文献、Yuan §2.1）。対称とは逆元写像による引戻しで可逆層が同型になることです。
 
-[対称可逆層の高さの二次性](../DIOG7/index.md#thm-diog7-abel-quadratic) による正準高さを $H$ と書きます。[Mordell–Weil定理](../DIOG14/index.md#thm-diog14-mw) により $J(L)$ は有限生成です。有限位数の元を除いた自由部分の階数を $r$ とすると、実ベクトル空間 $V=J(L)\otimes_{\mathbb Z}\mathbb R$ は $r$ 次元です。
+[対称可逆層の高さの二次性](../DIOG7/index.md#thm-diog7-abel-quadratic) による正準高さを $H$ と書きます。[Abel多様体のMordell–Weil定理](../DIOG14/index.md#thm-diog14-mw) により $J(L)$ は有限生成です。有限位数の元を除いた自由部分の階数を $r$ とすると、実ベクトル空間 $V=J(L)\otimes_{\mathbb Z}\mathbb R$ は $r$ 次元です。
 
 二次形式から二つのベクトルの相関を表す量を作ります。高さの平行四辺形則と整数倍の二次性により、次の偏極式は双線形で、有限位数の元を消します。実係数へ延長して内積を得ます。
 
