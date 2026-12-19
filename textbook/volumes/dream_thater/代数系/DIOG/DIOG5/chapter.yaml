@@ -1,0 +1,22 @@
+id: DIOG5
+title: "Cartier因子と局所Weil関数"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG2, AG2-07]
+official_scope: []
+learning_objectives:
+  - "Cartier因子の局所方程式と可逆層の切断を対応させる"
+  - "生成切断によるノルムと局所Weil関数を計算する"
+  - "零点・極の符号、加法性と主因子の積公式を説明できる"
+definitions:
+  - { id: DIOG5-DEF-01, name: "生成切断による繊維ノルム" }
+  - { id: DIOG5-DEF-02, name: "局所Weil関数" }
+theorems:
+  - { id: DIOG5-PROP-01, name: "局所方程式とWeil関数の関係" }
+  - { id: DIOG5-PROP-02, name: "局所Weil関数の加法性と主因子" }
+canonical_examples: ["射影直線の零点と無限遠点", "主因子の局所関数", "生成切断の変更"]
+problem_patterns: [DIOG5-A01, DIOG5-A02, DIOG5-A03, DIOG5-A04, DIOG5-B01, DIOG5-B02, DIOG5-B03, DIOG5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

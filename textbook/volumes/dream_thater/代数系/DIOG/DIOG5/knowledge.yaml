@@ -1,0 +1,26 @@
+chapter: DIOG5
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG2, AG2-07]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.generated-fiber-norm
+    name: 生成切断による繊維ノルム
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.invertible-sheaf, diophantine-geometry.place-weight]
+  - id: diophantine-geometry.local-weil-function
+    name: 局所Weil関数
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.generated-fiber-norm, algebraic-geometry.divisor-line-bundle]
+  - id: diophantine-geometry.local-weil-expression
+    name: 局所方程式とWeil関数の関係
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.local-weil-function, algebraic-geometry.cartier-divisor]
+  - id: diophantine-geometry.local-weil-add-principal
+    name: 局所Weil関数の加法性と主因子
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.local-weil-function, algebraic-geometry.cartier-picard]

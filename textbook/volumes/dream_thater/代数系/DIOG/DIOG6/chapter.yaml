@@ -1,0 +1,24 @@
+id: DIOG6
+title: "Weil高さ機械"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG5, DIOG3, AG3-09, AG3-06, AG2-03]
+official_scope: []
+learning_objectives:
+  - "ねじりによる大域生成を局所化から証明する"
+  - "生成切断の選択による高さの差を一様評価する"
+  - "高さ機械の加法性・関手性・主因子の有界性を証明する"
+  - "豊富な可逆層の高さによる有界次数点の有限性を導く"
+definitions:
+  - { id: DIOG6-DEF-01, name: "生成切断による高さ" }
+theorems:
+  - { id: DIOG6-LEM-01, name: "ねじりによる大域生成" }
+  - { id: DIOG6-THM-02, name: "生成切断系による高さの一様有界差" }
+  - { id: DIOG6-THM-03, name: "Weil高さ機械" }
+  - { id: DIOG6-THM-04, name: "豊富な可逆層の高さの有限性" }
+canonical_examples: ["射影直線の正負次数の高さ", "切断系の変更", "Veronese写像とNorthcott"]
+problem_patterns: [DIOG6-A01, DIOG6-A02, DIOG6-A03, DIOG6-A04, DIOG6-B01, DIOG6-B02, DIOG6-B03, DIOG6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
