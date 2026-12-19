@@ -19,6 +19,7 @@ $$
 > が成立する面を未来外向き限界捕捉面と呼ぶ。
 <!-- formal-statement-end -->
 
+<!-- definition-example-start: def-aqg41-marginal-surface -->
 例えば質量 $M>0$ の Schwarzschild 計量を、地平線でも正則な入射座標 $(v,r)$ で書きます。
 
 $$
@@ -33,6 +34,8 @@ $$
 $$
 
 $r_h=2G_NM$ なら第一式は零、第二式は負です。誘導計量は半径 $r_h>0$ の球面計量なので空間的で閉じており、定義を全て満たします。$r>r_h$ では外向き膨張は正です。$l\mapsto e^\gamma l,\ n\mapsto e^{-\gamma}n$ でも膨張はそれぞれ正の倍率を受けるだけなので符号条件は保存されます。
+
+<!-- definition-example-end -->
 
 この静的な例では限界捕捉面と事象地平線の球面切断は一致します。一般の時空での一致は仮定しません。[BHT12の非極限静的地平線のEuclid正則周期](../../BHT/BHT12/index.md#thm-bht12-nonextremal-period)は静的背景全体の時間の周期を決める別の議論です。
 
