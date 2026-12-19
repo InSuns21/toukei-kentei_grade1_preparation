@@ -117,12 +117,12 @@ MCR→PQC・ZKP・MPC・QCR。PQC9–13→MPC14–18、ZKP3–5→MPC10–12。Q
 
 | 系列 | 個別PLAN | 直接依存の概形 |
 |---|---|---|
-| DIOG 28講 | [DIOG1–28](DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md) | NT/NDA/ANF/AG/EC/BSD/CYC/CAの必要結果→高さ・有限性→Vojta辞書・Witt jet。ATG5の基本算術を共有し、研究定理には依存しない |
+| DIOG 28講 | [DIOG1–28](../plans_progress/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md) | NT/NDA/ANF/AG/EC/BSD/CYC/CAの必要結果→高さ・有限性→Vojta辞書・Witt jet。ATG5の基本算術を共有し、研究定理には依存しない |
 | ABC 36講 | [ABC1–36](DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md) | NT・EC9・BSD4–6・DIOG必要章→ABC1–8。DIOG23–28＋ATG1–40の必要結果→ABC9–24（有限障害）→ABC25–28（直接abc・marked curves）。VJTの必要定理＋ABC1–28→ABC29–32（有効版・高次元）、33–36（比較・監査） |
 | VJT 44講 | [VJT1–44](DREAM_THEATER_VOJTA_BOMBIERI_LANG_PLAN.md) | DIOG17–28、AG/CYC/ANF、ATG7–16/27–40、ABC9–24の必要結果→VJT（切断高さ・一般型・有限性・有効化）。ABC29以降を前提にしない |
 | ZP 36講 | [ZP1–36](DREAM_THEATER_ZILBER_PINK_MIXED_SHIMURA_PLAN.md) | AG/MF/AFR/ETO/CATB・DIOG必要章→ZP1–12。ATG33–76＋SCH13–17/21–40の必要結果→ZP13–36（有限精度周期比較・optimum列挙）。ABC/VJTの結論は必修でない |
 
-新規4系列は未着手。DIOGとABCの初等部分・ZPの標準幾何は並行履修可。実装時に章単位の最小前提を確定し循環を検査。公開目次・manifestの先行登録なし。
+DIOGは初回実装に着手済み。ABC・VJT・ZPはそれぞれの計画状態に従う。DIOGとABCの初等部分・ZPの標準幾何は並行履修可。実装時に章単位の最小前提を確定し循環を検査。公開目次には実装済み章のみを載せる。
 
 
 ## ERH・Artin正則性と共通テンソル理論（2026-12-19）

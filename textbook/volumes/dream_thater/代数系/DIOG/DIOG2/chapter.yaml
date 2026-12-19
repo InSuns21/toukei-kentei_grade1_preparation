@@ -1,0 +1,23 @@
+id: DIOG2
+title: "射影高さと数体拡大不変性"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG1, AG2-01]
+official_scope: []
+learning_objectives:
+  - "射影高さを各素点の最大値から構成できる"
+  - "代表元と数体拡大に対する不変性を証明できる"
+  - "原始整数座標から高さと有界高さの有限性を導ける"
+definitions:
+  - { id: DIOG2-DEF-01, name: "射影高さ" }
+  - { id: DIOG2-DEF-02, name: "原始整数座標" }
+theorems:
+  - { id: DIOG2-THM-01, name: "射影高さの不変性と非負性" }
+  - { id: DIOG2-THM-02, name: "原始整数座標による射影高さの計算" }
+  - { id: DIOG2-PROP-01, name: "有界高さの有理射影点の有限性" }
+canonical_examples: ["有理射影点の分母払い","二次体の射影点","有界高さの列挙"]
+problem_patterns: [DIOG2-A01, DIOG2-A02, DIOG2-A03, DIOG2-A04, DIOG2-B01, DIOG2-B02, DIOG2-B03, DIOG2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

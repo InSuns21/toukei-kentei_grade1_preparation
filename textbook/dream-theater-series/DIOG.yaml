@@ -1,0 +1,118 @@
+version: 1
+id: DIOG
+title: "Diophantine幾何・高さ理論 I–IV"
+plan: textbook/plans_progress/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - id: DIOG1
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG1
+    status: completed
+    title: "絶対値の規格化と積公式"
+  - id: DIOG2
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG2
+    status: completed
+    title: "射影高さと数体拡大不変性"
+  - id: DIOG3
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG3
+    status: planned
+    title: "Northcottの有限性とKronecker：次数・高さの両方が必要な理由、最小多項式の係数評価"
+  - id: DIOG4
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG4
+    status: planned
+    title: "多項式の高さ：Mahler測度・係数高さ・結果式の積と上界"
+  - id: DIOG5
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG5
+    status: planned
+    title: "Cartier因子・線束・有理関数による局所Weil関数：零点と極の符号"
+  - id: DIOG6
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG6
+    status: planned
+    title: "Weil高さ機械：加法性・関手性・有界差・ample高さによる有限性"
+  - id: DIOG7
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG7
+    status: planned
+    title: "正準高さ：反復極限と有界誤差、BSD2–3の楕円曲線からAbelian varietyへ"
+  - id: DIOG8
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG8
+    status: planned
+    title: "格子とArakelov次数：Hermitian格子・共体積・傾き・短いベクトル、正規化"
+  - id: DIOG9
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG9
+    status: planned
+    title: "S整数・S単数：局所条件、有限生成性、単数方程式の具体例"
+  - id: DIOG10
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG10
+    status: planned
+    title: "Thue方程式とRothの適用：有理近似への変換・例外の有限性"
+  - id: DIOG11
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG11
+    status: planned
+    title: "Schmidt部分空間定理：正確な仮定と線形形式積、部分空間の例、証明の核心と外部補題"
+  - id: DIOG12
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG12
+    status: planned
+    title: "S単数方程式の有限性：部分空間定理の適用と退化解の処理"
+  - id: DIOG13
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG13
+    status: planned
+    title: "曲線の整数点とSiegelの定理：種数・無限遠点、有限写像と近似の論理"
+  - id: DIOG14
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG14
+    status: planned
+    title: "Jacobian・Abelian varietyのMordell–Weil：既存ECの降下を一般化、必要な高さと有限生成性"
+  - id: DIOG15
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG15
+    status: planned
+    title: "Mordell予想とFaltingsの定理：Vojtaの幾何的不等式と高さ証明の核心、外部定理の切り分け"
+  - id: DIOG16
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG16
+    status: planned
+    title: "有効性の階層：存在・計算可能な上界・列挙、Baker法・有効SiegelとRoth/Mordellの差"
+  - id: DIOG17
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG17
+    status: planned
+    title: "近接関数と計数関数：S内外の局所Weil関数、整数点条件"
+  - id: DIOG18
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG18
+    status: planned
+    title: "切断計数N^(1)：接触回数と重複度、根判別式と相対different"
+  - id: DIOG19
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG19
+    status: planned
+    title: "標準因子・対数標準因子・big/ample：曲線と射影空間の計算"
+  - id: DIOG20
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG20
+    status: planned
+    title: "Nevanlinnaの第一主要定理：Jensen公式、特性関数と局所計数"
+  - id: DIOG21
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG21
+    status: planned
+    title: "第二主要定理の三点版と切断計数：対数微分の評価・例外半径と算術辞書"
+  - id: DIOG22
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG22
+    status: planned
+    title: "Vojtaの予想群：有理点・有界次数・例外集合、三標点直線と一般型への特殊化"
+  - id: DIOG23
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG23
+    status: planned
+    title: "p-typical Witt多項式・ghost座標：長さ2・3の和と積を導出"
+  - id: DIOG24
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG24
+    status: planned
+    title: "Witt環の整数係数性と関手性：ghost写像の単射条件とtorsionの注意"
+  - id: DIOG25
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG25
+    status: planned
+    title: "Frobenius・Verschiebung・Teichmüller代表：有限体とZ/p^nの具体例"
+  - id: DIOG26
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG26
+    status: planned
+    title: "p進桁とWitt座標の違い：持ち上げ・合同・carry、切断の整合"
+  - id: DIOG27
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG27
+    status: planned
+    title: "通常Taylor jet・Hasse微分・算術p-derivation：積則と座標変換の比較"
+  - id: DIOG28
+    path: textbook/volumes/dream_thater/代数系/DIOG/DIOG28
+    status: planned
+    title: "Witt jetの置換・移動・消滅次数：小さい系の行列計算、後続の補助多項式への入口"
