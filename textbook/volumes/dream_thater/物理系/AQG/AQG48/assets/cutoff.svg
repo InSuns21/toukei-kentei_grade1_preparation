@@ -2,33 +2,33 @@
 <title>Cutoff and coefficient</title><desc>At s=1 the sum of moduli stays below pi squared over 12, while the magnitude of the cubic coefficient grows with the harmonic sum.</desc>
 <rect width="360" height="230" fill="#fff"/>
 <g font-family="sans-serif" font-size="13" fill="#172554">
-<line x1="48" y1="44" x2="48" y2="184" stroke="#334155"/>
-<line x1="48" y1="184" x2="332" y2="184" stroke="#334155"/>
+<line x1="54" y1="44" x2="54" y2="174" stroke="#334155"/>
+<line x1="54" y1="174" x2="332" y2="174" stroke="#334155"/>
 <text x="8" y="22" text-anchor="start">sum</text>
-<line x1="43" y1="184.0" x2="48" y2="184.0" stroke="#334155"/>
-<text x="38" y="188.0" text-anchor="end">0</text>
-<line x1="43" y1="137.33333333333334" x2="48" y2="137.33333333333334" stroke="#334155"/>
-<text x="38" y="141.33333333333334" text-anchor="end">2</text>
-<line x1="43" y1="90.66666666666667" x2="48" y2="90.66666666666667" stroke="#334155"/>
-<text x="38" y="94.66666666666667" text-anchor="end">4</text>
-<line x1="43" y1="44.0" x2="48" y2="44.0" stroke="#334155"/>
-<text x="38" y="48.0" text-anchor="end">6</text>
-<line x1="48.0" y1="184" x2="48.0" y2="189" stroke="#334155"/>
-<text x="48.0" y="204" text-anchor="middle">1</text>
-<line x1="129.14285714285714" y1="184" x2="129.14285714285714" y2="189" stroke="#334155"/>
-<text x="129.14285714285714" y="204" text-anchor="middle">4</text>
-<line x1="210.28571428571428" y1="184" x2="210.28571428571428" y2="189" stroke="#334155"/>
-<text x="210.28571428571428" y="204" text-anchor="middle">16</text>
-<line x1="291.42857142857144" y1="184" x2="291.42857142857144" y2="189" stroke="#334155"/>
-<text x="291.42857142857144" y="204" text-anchor="middle">64</text>
-<line x1="332.0" y1="184" x2="332.0" y2="189" stroke="#334155"/>
+<line x1="49" y1="174.0" x2="54" y2="174.0" stroke="#334155"/>
+<text x="34" y="178.0" text-anchor="end">0</text>
+<line x1="49" y1="130.66666666666666" x2="54" y2="130.66666666666666" stroke="#334155"/>
+<text x="34" y="134.66666666666666" text-anchor="end">2</text>
+<line x1="49" y1="87.33333333333333" x2="54" y2="87.33333333333333" stroke="#334155"/>
+<text x="34" y="91.33333333333333" text-anchor="end">4</text>
+<line x1="49" y1="44.0" x2="54" y2="44.0" stroke="#334155"/>
+<text x="34" y="48.0" text-anchor="end">6</text>
+<line x1="54.0" y1="174" x2="54.0" y2="179" stroke="#334155"/>
+<text x="54.0" y="204" text-anchor="middle">1</text>
+<line x1="133.42857142857144" y1="174" x2="133.42857142857144" y2="179" stroke="#334155"/>
+<text x="133.42857142857144" y="204" text-anchor="middle">4</text>
+<line x1="212.85714285714286" y1="174" x2="212.85714285714286" y2="179" stroke="#334155"/>
+<text x="212.85714285714286" y="204" text-anchor="middle">16</text>
+<line x1="292.2857142857143" y1="174" x2="292.2857142857143" y2="179" stroke="#334155"/>
+<text x="292.2857142857143" y="204" text-anchor="middle">64</text>
+<line x1="332.0" y1="174" x2="332.0" y2="179" stroke="#334155"/>
 <text x="332.0" y="204" text-anchor="middle">128</text>
 <text x="344" y="224" text-anchor="end">N (log₂)</text>
-<polyline points="48.00,172.33 88.57,169.42 129.14,167.39 169.71,166.18 210.29,165.52 250.86,165.17 291.43,164.99 332.00,164.90" fill="none" stroke="#1d4ed8" stroke-width="2.5" data-series-group="cutoff" data-series-label="absolute"/>
-<polyline points="48.00,160.67 88.57,149.00 129.14,135.39 169.71,120.58 210.29,105.12 250.86,89.30 291.43,73.31 332.00,57.23" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" data-series-group="cutoff" data-series-label="harmonic"/>
-<line x1="83" y1="18" x2="103" y2="18" stroke="#1d4ed8" stroke-width="2.5"/>
-<text x="108" y="22" text-anchor="start">Σ 1/(2k²)</text>
-<line x1="226" y1="18" x2="246" y2="18" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="251" y="22" text-anchor="start">Σ 1/k</text>
+<polyline points="54.00,163.17 93.71,160.46 133.43,158.58 173.14,157.45 212.86,156.84 252.57,156.51 292.29,156.35 332.00,156.26" fill="none" stroke="#1d4ed8" stroke-width="2.5" data-series-group="cutoff" data-series-label="absolute"/>
+<polyline points="54.00,152.33 93.71,141.50 133.43,128.86 173.14,115.11 212.86,100.75 252.57,86.07 292.29,71.22 332.00,56.28" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" data-series-group="cutoff" data-series-label="harmonic"/>
+<line x1="82" y1="18" x2="98" y2="18" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="113" y="22" text-anchor="start">Σ 1/(2k²)</text>
+<line x1="225" y1="18" x2="241" y2="18" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="256" y="22" text-anchor="start">Σ 1/k</text>
 </g>
 </svg>
