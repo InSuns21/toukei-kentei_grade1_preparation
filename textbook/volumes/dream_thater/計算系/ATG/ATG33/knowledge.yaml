@@ -1,0 +1,36 @@
+chapter: ATG33
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG5","ATG32","MMX8","MMX9"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.local-coefficient-height
+    name: "局所係数ノルムとテンソルの対数高さ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局所係数ノルムとテンソルの対数高さ）"]
+    requires: ["arithmetic-tensor.scalar-logarithmic-height"]
+  - id: arithmetic-tensor.adelic-functional-rules
+    name: "アデール比較の幾何汎関数と局所汎関数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（アデール比較の幾何汎関数と局所汎関数）"]
+    requires: ["matrix-exponent.compatible-system","matrix-exponent.gaussian-mean-width"]
+  - id: arithmetic-tensor.adelic-local-gap
+    name: "局所比較差"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局所比較差）"]
+    requires: ["arithmetic-tensor.local-coefficient-height","arithmetic-tensor.adelic-functional-rules"]
+  - id: arithmetic-tensor.adelic-gap-budget
+    name: "積不等式と比較差の高さ評価の同値性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（積不等式と比較差の高さ評価の同値性）"]
+    requires: ["arithmetic-tensor.adelic-local-gap","number-theory.global-product-formula"]
+  - id: arithmetic-tensor.adelic-diagonal-values
+    name: "二地点の対角テンソルの局所値"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（二地点の対角テンソルの局所値）"]
+    requires: ["arithmetic-tensor.adelic-functional-rules","arithmetic-tensor.adelic-local-gap"]
