@@ -51,7 +51,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog11-proper-subspace -->
-**定義の確認**：$K=\mathbb Q$、$n=3$ で、$x_1+x_2-x_3=0$ を満たす点の集合 $W$ を考えます。零ベクトルは入り、二元 $u,v\in W$ の線形結合 $au+bv$ に対しても第1・第2座標の和から第3座標を引くと $a\cdot0+b\cdot0=0$ です。よって [体上の部分空間判定法](../../FLD/FLD0/index.md#prop-fld0-subspace-test-over-field) から部分空間です。一方 $(1,0,0)$ は条件を満たさないので $W\ne K^3$ です。点は $(a,b,a+b)$ と書け、$(1,0,1),(0,1,1)$ は一次独立な生成元なので次元は2です。
+**定義の確認**：$K=\mathbb Q$、$n=3$ で、$x_1+x_2-x_3=0$ を満たす点の集合 $W$ を考えます。
+
+零ベクトルは入り、二元 $u,v\in W$ の線形結合 $au+bv$ に対しても第1・第2座標の和から第3座標を引くと $a\cdot0+b\cdot0=0$ です。よって [体上の部分空間判定法](../../FLD/FLD0/index.md#prop-fld0-subspace-test-over-field) から部分空間です。
+
+一方 $(1,0,0)$ は条件を満たさないので $W\ne K^3$ です。
+
+点は $(a,b,a+b)$ と書け、$(1,0,1),(0,1,1)$ は一次独立な生成元なので次元は2です。
 <!-- definition-example-end -->
 
 真の部分空間は必ず非零の線形形式の核に含まれます。[一般の体上の基底延長](../../FLD/FLD0/index.md#thm-fld0-steinitz-basis-extension-over-field) により、$W$ の基底を $K^n$ の基底へ延長します。$W$ が真なので少なくとも一つ追加されます。その追加した基底ベクトル一つで1、他で0となる線形形式を選べば、$W$ の全ての基底ベクトルで0となり、線形性から $W$ 上で消えます。
