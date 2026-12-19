@@ -1,0 +1,30 @@
+chapter: ATG9
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG8","TSP11"]
+forward_references: ["arithmetic-tensor.modular-spectral-point"]
+concepts:
+  - id: arithmetic-tensor.modular-order
+    name: "modular比較"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（modular比較）"]
+    requires: ["arithmetic-tensor.dyadic-size-bound","tensor.restriction","tensor.direct-sum","tensor.kronecker-product"]
+  - id: arithmetic-tensor.map-loss
+    name: "局所写像による二誤差の伝播"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所写像による二誤差の伝播）"]
+    requires: ["arithmetic-tensor.dyadic-size-bound","tensor.local-linear-map"]
+  - id: arithmetic-tensor.modular-preorder
+    name: "modular比較の前順序性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（modular比較の前順序性）"]
+    requires: ["arithmetic-tensor.modular-order","arithmetic-tensor.map-loss","tensor.restriction-equivalence"]
+  - id: arithmetic-tensor.modular-flattening
+    name: "modular比較の切断階数単調性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（modular比較の切断階数単調性）"]
+    requires: ["arithmetic-tensor.modular-preorder","tensor.flattening-spectral-point","arithmetic-tensor.determinant-upper","linear.singular-value-decomposition"]

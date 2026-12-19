@@ -1,0 +1,42 @@
+chapter: ATG10
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG9","TSP12"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.integral-supply
+    name: "整数代表による有限コピー供給"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（整数代表による有限コピー供給）"]
+    requires: ["tensor.restriction","tensor.direct-sum"]
+  - id: arithmetic-tensor.semiring-order
+    name: "modular比較と半環演算の両立"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（modular比較と半環演算の両立）"]
+    requires: ["arithmetic-tensor.integral-supply","arithmetic-tensor.modular-preorder","arithmetic-tensor.modular-flattening","tensor.strassen-preorder","tensor.tensor-semiring"]
+  - id: arithmetic-tensor.modular-spectral-point
+    name: modularスペクトル点
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（modularスペクトル点とmodularスペクトル）"]
+    requires: [tensor.spectral-point, arithmetic-tensor.semiring-order]
+  - id: arithmetic-tensor.modular-spectrum
+    name: modularスペクトル
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（modularスペクトル点とmodularスペクトル）"]
+    requires: [arithmetic-tensor.modular-spectral-point, tensor.asymptotic-spectrum]
+  - id: arithmetic-tensor.modular-duality
+    name: "modularスペクトルによる比較"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（modularスペクトルによる比較）"]
+    requires: ["arithmetic-tensor.modular-spectrum","arithmetic-tensor.integral-supply","tensor.strassen-duality"]
+  - id: arithmetic-tensor.even-radix
+    name: "偶数底の比較から二進比較へ"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（偶数底の比較から二進比較へ）"]
+    requires: ["arithmetic-tensor.modular-order","arithmetic-tensor.modular-preorder"]

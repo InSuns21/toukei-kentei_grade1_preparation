@@ -1,0 +1,22 @@
+id: ATG9
+title: "modular比較の定義：dyadic近似・精度の尺度・漸近順序のwell-defined性"
+volume: foundations
+status: supplementary
+prerequisites: ["ATG8","TSP11"]
+official_scope: []
+learning_objectives:
+  - "任意のコピー指数・精度に対するmodular比較の量化順序を説明できる"
+  - "二進高さ・入力次元による高誤差と低誤差の伝播を見積もり、前順序性と代表の独立性を証明できる"
+  - "非零整数行列式と特異値の評価を用いて切断階数の単調性を証明できる"
+definitions:
+  - { id: ATG9-DEF-01, name: "modular比較" }
+theorems:
+  - { id: ATG9-LEM-01, name: "局所写像による二誤差の伝播" }
+  - { id: ATG9-THM-01, name: "modular比較の前順序性" }
+  - { id: ATG9-THM-02, name: "modular比較の切断階数単調性" }
+canonical_examples: ["係数3から単位への二進丸め","写像の分母と低誤差の損失","対角テンソルの切断階数比較"]
+problem_patterns: ["ATG9-A01","ATG9-A02","ATG9-A03","ATG9-A04","ATG9-B01","ATG9-B02","ATG9-B03","ATG9-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

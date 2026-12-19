@@ -1,0 +1,22 @@
+id: RHP49
+title: "K1の二経路・K理論とエタール比較の原典"
+volume: foundations
+status: supplementary
+prerequisites: [RHP28, RHP29, RHP45, RHP48]
+official_scope: []
+learning_objectives:
+  - "係数比較の根と全虚性の条件を原典で照合する"
+  - "安定範囲・有限指数移送・Hurewicz核の小素数費用を検算する"
+  - "旧K理論経路の絶対定数を吸収する"
+  - "奇成分の共通整数の積と二経路の違いを説明する"
+definitions: []
+theorems:
+  - { id: RHP49-PROP-01, name: "消去整数の付値予算" }
+  - { id: RHP49-PROP-02, name: "旧K理論経路の定数吸収" }
+  - { id: RHP49-PROP-03, name: "奇成分の共通整数の積評価" }
+canonical_examples: ["小素数の係数作用", "消去整数の付値予算"]
+problem_patterns: [RHP49-A1, RHP49-A2, RHP49-A3, RHP49-A4, RHP49-B1, RHP49-B2, RHP49-B3, RHP49-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
