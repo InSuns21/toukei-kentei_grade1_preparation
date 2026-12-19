@@ -1051,3 +1051,38 @@ Poitou–Tate の末尾写像 t に対し ker t=im res⊆ker q'。C の各元 c 
 従って平滑化した和は (1−d₀ψ⁻¹(d₀))R。χ(δ⁻¹)=χ(δ)⁻¹ は法 N の単元上で乗法性と周期性から従う。sum_chiVal で δ↔δ⁻¹ の置換、二重和交換、λ の線形性を使い、元の Fourier 和は −N^(2−k)·Gauss(ψ)·ψ⁻¹(N)·lam(up(χ-projection))。k=2e+1≥3、m≥1、ℓ∤Ncd、ψ 原始という条件を維持する。これを sum_translate と有限 x の cw 重み和に適用する。局所表示に同じ平滑化を用いるので、law_of_parts には hco、hpres、localGlue が揃う。得られる右辺は per に対応する単位列 v(m)、κ≠0、Gauss 和、ψ⁻¹(N)、平滑化因子を含む上記 Statement と一致する。−N^(2−k)≠0 は N>0 と標数0による。
 
 判定：h5 の平滑化・局所単元表示・diamond 平均・精度損失の固定化・指標移動の主要計算を再構成。thdiam 内部、sum_unitVal と pieceT_unitSet_muModel_smoothedSb の全展開、localGlue・law_of_parts の内部、Kummer/円分全射/多項式表示の上流、および h4 の Euler 系の実供給は残る。Pin7 の非零性は第12・13回の別経路と合わせる必要がある。第三者独立査読・外部 Lean 全再ビルドは完了条件外。PLAN のみ更新し、講義status・manifest・共通規約は不変。
+
+### 横断監査第16回（2026-12-19）：Kato の有限レベルから整数係数 Euler 系への接続
+
+**対象・固定版。** 第15回で残した h4 の実供給を追う。原版の [ZetaUr](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/UnramifiedZeta/ZetaUr.lean) は `kato_global_unit_law_of_smoothed_classes` に実際に `UpperTheory.Kd.K4.kato_eulerSystem_integrality`、`UpperTheory.V.Z.Kato.K5.smoothedZetaClass_hodgeTateLaw`、Hecke 射影の存在定理を渡す。以下、固定 commit `40e56bab026552e089d7afcfeff08d2defb9c005` の h4 経路を読む。定理名による成立の推測ではなく、量化順序・係数・誤差の接続を再計算する。
+
+#### 1. Betti 格子内部での一様な持ち上げ
+
+- [PushLoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/PushLoc.lean#L232-L345) の `mlB` は格子 B に対する持ち上げ指数 c_L と飽和損失 c_P を用い、まず c_1=c_L+c_P を固定する。任意の c_0≥c_1 を c_L+j と書けば j≥c_P。二つの近似 a,a' に対する持ち上げ b_1,b_2 は精度 n で一致し、飽和仮定により ℓ^{c_P}(b_1−b_2)=ℓ^n d (d∈B)。従って b−b'=ℓ^j(b_1−b_2)=ℓ^n(ℓ^{j−c_P}d)∈ℓ^n B。ここで格子外の商を取っていない。c_0 は r,n に依存しない。
+- `coh_step` は CohB の余境界 b_0 自身も同じ指数で持ち上げ、F'−F_0−(s·b(yκ(s))−b(y))∈ℓ^n B を得る。有限レベルの合同を、点ごとの同値から格子内の余境界付き合同へ移す。ℓ^k の消去 `tf` は Kummer 完備化の ℓ-torsion-free を用いるため、この条件なしには成立しない。
+- [Bcompl.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/Bcompl.lean) の完備性：f_k−f_{k+1}=ℓ^k d_k, d_k∈B とする。各 d_k を w+1 個の同次多項式係数で表し、係数ごとに adic 和を取る。有限精度で単元評価による表示が保たれ、Gam 不変性は全評価で等しいことと Hausdorff 性から極限にも残る。t_n=Σ_{j≥0}ℓ^j d_{n+j}∈B なら t_0=Σ_{k<n}ℓ^k d_k+ℓ^n t_n。f_∞=f_0−t_0 と置けば f_n−f_∞=ℓ^n t_n∈ℓ^n B。周囲の加群での収束だけでは不十分で、尾和も B に属することが必要。
+- [CauchyFar.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/CauchyFar.lean) の係数復元では u=(j,1), j=0,…,w の値から Vandermonde 行列を使う。行列式は ∏_{0≤i<j≤w}(j−i)≠0。有限個の逆行列係数の分母を ℓ の固定冪で払えば、各精度 n+k の値の合同が係数の合同になる。固定の損失で同次多項式に戻せる。原版の `mlB` は以上と有限レベルの cocycle・push・余境界合同から `ml3` を呼ぶ。`ml3` の同時代表選択の内部および飽和 `pur` の供給は未監査。
+
+#### 2. ShCoc と円分塔の整合性
+
+[IsCompactIntegralCoefficients.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/IsCompactIntegralCoefficients.lean#L86-L212) の `mlOf2` は M=ℓ^{n+r}N²、κ_r(s)=cyc_{ℓ^r}(s)^{-1} を使う。rep(y) の円分像を y とすると h(s,y)=rep(y)^{-1}s rep(y·cyc_M(s)^{-1}) の円分像は y^{-1}cyc_M(s)y cyc_M(s)^{-1}=1。h(st,y)=h(s,y)h(t,y·cyc_M(s)^{-1}) なので、核上の cocycle z から F(s,y)=rep(y)·z(h(s,y)) を作れば F(st,y)=F(s,y)+s·F(t,yκ(s))。π が円分作用と可換なら、各 fiber の y→yκ(s) が全単射となり、push はこの恒等式を保存する。
+
+[Ml.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/Ml.lean) が渡す二つの実定理は `kato_norm_compatible_cyclotomic_tower` と `katoZetaElement_normCompatible_in_lTower`。前者は r 方向の push と余境界合同、後者は n 方向の係数精度と余境界合同であり、同じ方向ではない。原版は `mlB` の結果 Y_B を pr で写す。pr の加法性・ℤ_ℓ 線形性・Galois 同変性により cocycle と push が保たれ、d∈B のとき |pr(ℓ^n d)_i|=ℓ^{-n}|pr(d)_i|≤ℓ^{-n}。従って任意 ε>0 に対し ℓ^{-n}<ε を選んで連続性を得る。値は cf.O 内。ここまでで IsZetaSystemFixedExponent、ShCoc、push 互換性、連続性、整数性という五条件の接続を確認した。
+
+#### 3. tame 素点のノルム関係：係数と添字
+
+[KatoTwistedClassNormCompatibleCyclotomic.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoTwistedClassNormCompatibleCyclotomic.lean#L220-L238) の `KatoClassHeckeEulerFactorRelation` では p∤ℓNcd に対して、CohB の意味で
+
+    p Σ_{a∈(ℤ/p)×} Y_T(s,(a,y))
+      ≡ p Y_0(s,y) − T_p Y_0(s,yp^{-1})
+          + p^w D_p Y_0(s,yp^{-2}).
+
+w=2e−1。p は ℤ_ℓ の単元であるため、p で割ると係数は 1, −p^{-1}T_p, p^{w−1}D_p となる。これは Betti 側であり、特殊化後の Euler 多項式と無条件に同一視しない。[KatoNormRelationTamePrime.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationTamePrime.lean) は tame fiber 和、Hecke 行列の関係、sTopRel/sBridge を介してこの三項を結ぶ。[KatoNormRelationLevelTower.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationLevelTower.lean) 末尾の補正は tame 成分の ℓ^{-2(r+n+1)} と reduction の ℓ² の積が ℓ^{-2(r+n)} になること。逆元の存在は p∤ℓ に依存する。twist 塔の r 方向と level 塔の n 方向の補正を混同しない。個々の row 計算、Siegel 単元の分布関係および Eichler–Shimura の一様例外集合の導出は別の残責務。
+
+#### 4. 全成分に共通な指数、局所特殊化と h4
+
+[AdmissibleWeightedDataMonoCoef.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/AdmissibleWeightedDataMonoCoef.lean#L15-L77) の g3 は各 x に `ml` を適用して c_1(x) を得る。有限集合 ℤ/N 上の C=max_x c_1(x) を選び、各 x の閾値以上である同一の C において Y_x を構成する。Y=Σ_x cw(x)Y_x。整数係数環に属する cw と線形性により ShCoc、push、連続性、整数性を保つ。∃C∀x∀r∀n の順序であり、レベル別の指数の存在から一様性を推測したのではない。
+
+[KatoTameRelationProjected.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoTameRelationProjected.lean#L50-L201) では tame 版の閾値 c_1 と cw(x)≠0 の各成分の指数 m(x) を得て、M=max m(x) とする。係数 cw(x)ℓ^{M−m(x)} のノルムは ≤1。各成分の合同をこの係数で掛けて有限和にすれば、超距離三角不等式から同じ精度 r が保たれる。右辺の指数は ℓ^{M−m(x)}ℓ^{m(x)+c_1}=ℓ^{M+c_1} で成分に依存しない。余境界の補正も同じ係数で加える。S' は先に選ばれ、後から各 n,w,ψ_w を量化する。ここで得た共通の k=M+c_1 を用い、`top` は Y'=ℓ^kY、指数 C+k として `isZWc_raise` に渡す。ℓ^k 倍は Cg の精度を悪化させず、整数係数性と push を保つ。さらに `middle_glue2` に twist、Frobenius、局所条件、tame 特殊化の仮定を渡して Sys、IwSys2、SpLink と同じ Y' を得る（[top](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/AdmissibleWeightedDataMonoCoef.lean#L132-L209)）。これが h4 の実引数である。固定指数、有限和、余境界、二方向の塔、射影後のノルム評価の接続を確認したが、`middle_glue2` の内部と各局所特殊化の全証明は未監査。
+
+**判定。** h4 の供給元の特定と、一様指数・格子内の合同・円分塔・tame 係数・有限成分和の整合性を再計算した。未閉鎖：`pur`、`liftH`、`ml3`、各 Siegel 分布・row/Hecke 関係、`middle_glue2`、局所特殊化、原典との完全対応。第15回の Hodge–Tate 側の残責務も維持する。第13–16回の進展は PLAN の監査記録に限り、既存講義と manifest の完成状態は変更しない。第三者独立査読および外部 Lean 全再ビルドはユーザー承認に従い完了条件外。
