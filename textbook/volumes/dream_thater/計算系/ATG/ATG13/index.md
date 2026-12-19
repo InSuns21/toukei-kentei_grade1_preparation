@@ -34,7 +34,19 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg13-spectral-bound -->
-**定義の確認**：$S=\{0,3\}\subset\mathbb R$ とし、$A=\operatorname{diag}(1,1,1,0)$ とします。各地点の標準基底を $e_i,f_j$ とすると、係数行列 $A$ はテンソル $\sum_{i,j}A_{ij}e_i\otimes f_j$ を表します。局所写像の行列を $U,V$ とすると係数行列は $UAV^{\mathsf T}$ になります（[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) の基底展開）。この例では両地点で第4座標を捨てる射影により $A$ から $D_S(3)$ を得られ、逆に零座標を追加する基底注入で $A$ に戻ります。よって任意のスペクトル点 $f$ で両者の値が一致します。
+**定義の確認**：$S=\{0,3\}\subset\mathbb R$ とし、$A=\operatorname{diag}(1,1,1,0)$ とします。各地点の標準基底を $e_i,f_j$ とすると、係数行列 $A$ は次のテンソルを表します。
+
+$$
+\sum_{i,j}A_{ij}e_i\otimes f_j.
+$$
+
+局所写像の行列を $U,V$ とすると、[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) の基底展開により、変換後の係数行列は
+
+$$
+UAV^{\mathsf T}
+$$
+
+となります。この例では両地点で第4座標を捨てる射影により $A$ から $D_S(3)$ を得られ、逆に零座標を追加する基底注入で $A$ に戻ります。よって任意のスペクトル点 $f$ で両者の値が一致します。
 
 $D_S(3)$ は単位の3個の直和、$D_S(2)$ は2個の直和なので $f(A)=3$、$f(D_S(2))=2$ です。最大値を取る支持は $S$ だけで、$\Delta(S)=3$ から $t_f=1/3$。非負な $c=3\log_2 3$ を選ぶと
 
