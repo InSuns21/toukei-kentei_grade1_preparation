@@ -4,7 +4,7 @@
 
 [RHP31](../RHP31/index.md) では七つの会計条件から素数冪和の上界を取り出しました。ここでは Adriazola の [Paper 1（2026年12月11日版）](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/Paper_1_Arithmetic_Criterion/sec6_arithmetic_bound.tex) が示す、各点で一つのシフトだけを選び、さらに点自体も疎にしてよいという解析的帰着を学びます。算術的な上界を作ることと、その上界から零点を排除することは別の仕事です。
 
-[RHP4の原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) の法1の場合を使います。von Mangoldt関数 $\Lambda(n)$、Euler定数 $\gamma$ に対し
+[RHP4の原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) の法1の場合を使います。[von Mangoldt関数](../../NT/NT8/index.md#def-nt8-von-mangoldt) $\Lambda(n)$、Euler定数 $\gamma$ に対し、法1の中心化平滑和を $G$ と書きます。実変数 $x\ge1$ に対し
 
 $$
 G(x)=\sum_{n\le x}\Lambda(n)(x/n-1)-x\log x+(1+\gamma)x .
@@ -36,14 +36,14 @@ $$
 x_{j+1}=\min(x_j+\sqrt{x_j},64)
 $$
 
-と定めます。最初は $16,20,20+\sqrt{20},\ldots$ です。最後の点以外では増分が $\sqrt{x_j}$、最後の増分はそれ以下です。終点に達しない増分は4以上なので有限回で64に達します。すべての条件を満たします。
+と定めます。最初は $16,20,20+\sqrt{20},\ldots$ です。$16\le x_j<64$ の間は $\sqrt{x_j}>0$ なので、次の点は $x_j$ より大きく64以下です。終点に達しない増分は $\sqrt{x_j}\ge4$、終点で切った最後の増分は $0<64-x_j\le\sqrt{x_j}$ です。従って有限回で64に達したところで再帰を止めれば、両端・厳密な増加・間隔の三条件を満たします。
 <!-- definition-example-end -->
 
 各 $\varepsilon$ に対して $K,\kappa$ を先に固定し、その同じ定数で任意に大きな窓を取ります。窓ごとに $K$ を無制限に大きくすると、始点と終点だけの標本でも条件を満たしてしまいます。
 
 ## 3. 標本間の変化を零点の位置で抑える
 
-$\psi(t)=\sum_{n\le t}\Lambda(n)$ とし、$\Theta$ をζの非自明零点の実部の上限とします。$\Theta$ は最大値である必要はなく、$1/2\le\Theta\le1$ です。
+[Chebyshevの素数冪和](../../NT/NT8/index.md#def-nt8-chebyshev-psi) $\psi(t)=\sum_{n\le t}\Lambda(n)$ とし、$\Theta$ をζの非自明零点の実部の上限とします。$\Theta$ は最大値である必要はなく、$1/2\le\Theta\le1$ です。
 
 Paper 1 §2 は次の素数冪和の明示公式の帰結を使用します。
 
@@ -51,9 +51,7 @@ $$
 |\psi(t)-t|\le A t^\Theta\log^2(2t)\quad(t\ge2).
 $$
 
-この評価の導出には、半整数での打切り
-
-明示公式と零点の単位高さ区間の計数を使います。
+この評価の導出には、半整数での打切り明示公式と零点の単位高さ区間の計数を使います。
 
 $z=\lfloor t\rfloor+1/2$ とすれば $\psi(z)=\psi(t)$ です。
 
@@ -74,7 +72,7 @@ $$
 > **命題（疎標本からの片側上界の伝播）**
 >
 > $G,\psi,\Theta$ を上記の平滑化した素数冪余項、素数冪和、非自明零点の実部の上限とする。
-> $0<\theta<1$ とし、疎メッシュの各点で
+> $0<\theta<1$、$C>0$ とし、[素数窓の疎メッシュ](#def-rhp50-window-mesh) の各点で
 >
 $$
 G(x_j)\le Cx_j^\theta
@@ -98,7 +96,7 @@ $G$ の値を単に微分の一様上界で補間すると、ギャップの大�
 <!-- proof-start -->
 ### 証明
 
-整数でない $t$ では、有限和の各項を微分できます。
+整数でない実数 $t$ では、近傍で和の添字集合が変わらないので有限和の各項を微分できます。$G'(t)=dG(t)/dt$ は $t$ に関する通常の導関数です。
 
 $$
 G'(t)=\sum_{n\le t}\frac{\Lambda(n)}n-\log t+\gamma .
@@ -110,7 +108,15 @@ $$
 tG'(t)-G(t)=\psi(t)-t .
 $$
 
-各整数に達したときに新たに加わる項は零なので $G$ は連続です。従って整数で区切って $(G(t)/t)'$ を積分し、区間を足すと、$2\le u\le y$ に対し
+各整数に達したときに新たに加わる項は零なので $G$ は連続です。$t>0$ で商の微分を取ると、整数でない点で
+
+$$
+\frac{d}{dt}\left(\frac{G(t)}t\right)
+=\frac{tG'(t)-G(t)}{t^2}
+=\frac{\psi(t)-t}{t^2}.
+$$
+
+$G(t)/t$ は連続で、有限区間内の整数で区切れば各小区間で微積分の基本定理が使えます。端点の値が相殺されるので $G(y)/y-G(u)/u$ が右辺の積分に等しくなります。両辺に $y>0$ を掛けると、$2\le u\le y$ に対し
 
 $$
 G(y)=\frac yuG(u)+y\int_u^y\frac{\psi(t)-t}{t^2}\,dt .
@@ -167,7 +173,7 @@ $\Theta>\theta$ と仮定します。$\kappa>0$ だから $a=\max(\theta,\Theta-
 
 窓を覆う $[U,U^J]$ で、補助素数 $q,d$ を一度だけ選びます。Paper 1 §4 の条件は、$q\equiv3\pmod8$、$d\equiv7\pmod{16}$、$d\equiv-1\pmod q$ と、三つの非主文字の中心化和についての上界および大引数での一様評価です。$q=3,d=23$ は合同式を満たしますが、それだけで解析的評価まで成立するとは限りません。
 
-各メッシュ点 $x$ では、$b=\exp(x^\varepsilon)$、$Z=\exp(x^{\varepsilon/3})$、$n$ を $x^{2+8\varepsilon}$ 以上の最小の2冪とします。$H$ を位数 $n$ の円分方向の群、$T_2\subset H$、$\delta_2=|T_2|/n\ge x^{-\varepsilon}$ とし、重み集合 $T$ の大きさを $N_T$ とします。Paper 1 §5 の重み条件は、すべての $s\in H$ で $|T\cap(T_2+s)|$ が $N_T\delta_2$ に近くなることと、$n/N_T\le2x^{\varepsilon/8}$ です。
+各メッシュ点 $x$ では、$b=\exp(x^\varepsilon)$、$Z=\exp(x^{\varepsilon/3})$、$n$ を $x^{2+8\varepsilon}$ 以上の最小の2冪とします。$H$ を位数 $n$ の円分方向の有限群（加法で表記）、$T_2\subset H$ を厚い節点に対応する集合、$\delta_2=|T_2|/n\ge x^{-\varepsilon}$ をその割合とし、重み集合 $T\subset H$ の大きさを $N_T$ とします。$T_2+s=\{h+s:h\in T_2\}$ は平行移動です。Paper 1 §5 の重み条件は、すべての $s\in H$ で $|T\cap(T_2+s)|$ が $N_T\delta_2$ に近くなることと、$n/N_T\le2x^{\varepsilon/8}$ です。
 
 シフト $u_0\in H$ ごとに節点の厚い部分を移動させます。重み $a_t$ は $|a_t/b-x|\le1/x$、厚い節点 $w$ は $b\le w\le b(1+x^{-2})$、薄い節点は $0<w\le2xb/Z$ を満たすものとします。厚い点では比 $a_t/w$ が $x$ に近くなり、薄い点では大引数評価を使えます。
 
@@ -186,7 +192,14 @@ D_{u_0}\le x^{5\varepsilon}\mathcal B,\qquad
 \mathcal B=N_Txb(1+m^2/k)+2nm^2bx^\varepsilon
 $$
 
-となることが Hypothesis 6.1 の算術的入力です。$m$ は持上げ回数、$k$ は最初の二次空間の正指数です。これは各点の全シフトで上界を要求していませんが、七条件を別々のシフトで満たすだけでも不十分です。[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) の量化順を保持します。
+となることが Hypothesis 6.1 の算術的入力です。$m$ は持上げ回数、$k$ は最初の二次空間の正指数です。規格化のため、同じ許容データは次の尺度条件も満たすものとします。
+
+$$
+x^{1/2-\varepsilon}\le m\le x^{1/2+\varepsilon/2},
+\qquad k\ge xm .
+$$
+
+この条件を含めて一シフトの算術仮定と呼びます。これは各点の全シフトで上界を要求していませんが、七条件を別々のシフトで満たすだけでも不十分です。[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) の量化順を保持します。
 
 ## 5. 規格化と零点への接続
 
@@ -196,7 +209,17 @@ $$
 \frac{D_{u_0}}Q=4\sum_{h\in H}F_x(1,0,h)+o(1)
 $$
 
-と評価します。$F_x$ は位数 $4n$ の群 $\mathcal G=(\mathbb Z/2)^2\times H$ 上で $G_{\chi}$ の指標展開を $1/(4n)$ で規格化したものです。$h$ について和を取ると $H$ 上非自明な指標は消えます。残る四つは $1,\chi_{-q},\chi_{-d},\chi_{-q}\chi_{-d}$ で、第一成分が1の点では $\chi_{-d}$ を含むものだけが負になります。従って
+と評価します。$F_x$ は位数 $4n$ の群 $\mathcal G=(\mathbb Z/2)^2\times H$ 上の関数です。
+
+$G_\chi(x)$ は [原始文字の中心化平滑和](../RHP4/index.md#def-rhp4-centered-sum) に対応する指標ごとの係数で、主文字の係数が $G(x)$ です。
+
+指標のFourier反転では $F_x(g)$ を指標係数と逆指標 $\overline{\chi(g)}$ の積の和を $4n$ で割って表します。
+
+$H$ 上の非自明な指標 $\xi$ に対し $\xi(h_0)\ne1$ となる $h_0\in H$ を取ると、平行移動で $\sum_h\xi(h)=\xi(h_0)\sum_h\xi(h)$ となるので和は零です。
+
+自明な指標では和は $n$ です。従って $h$ について和を取って4倍すると、$4n$ の分母と $4n$ の因子が相殺されます。
+
+残る四つは $1,\chi_{-q},\chi_{-d},\chi_{-q}\chi_{-d}$ で、第一成分が1の点では $\chi_{-d}$ を含むものだけが負になります。従って
 
 $$
 4\sum_h F_x(1,0,h)=G(x)+G_{\chi_{-q}}(x)-G_{\chi_{-d}}(x)-G_{\chi_{-q}\chi_{-d}}(x).
@@ -208,7 +231,13 @@ $$
 G(x)\le D_{u_0}/Q+3x^{1/2+\varepsilon}+o(1).
 $$
 
-$o(1)$ が窓・点・シフトについて一様であることが重要です。原稿 §5 の証明では $K_v(g)=F_v(g)/v$ とし、$\sum_g|K'_v(g)|\ll1/v$ を使います。厚い節点の比は $[x-2/x,x+2/x]$ にあるので変化は $O(x^{-2})$、薄い点の比は $Z/3$ 以上なので大引数評価 $\omega=\exp(-x^{\varepsilon/8})$ を使えます。これらを $Q$ で割った費用は
+$o(1)$ が窓・点・シフトについて一様であることが重要です。原稿 §5 の証明では $K_v(g)=F_v(g)/v$ とし、群の元 $g$ を固定して正の実変数 $v$ で微分した $K'_v(g)=\partial K_v(g)/\partial v$ について $\sum_g|K'_v(g)|\ll1/v$ を使います。$\|K_v\|_1=\sum_{g\in\mathcal G}|K_v(g)|$ と書きます。厚い節点では、$a_t/b\in[x-1/x,x+1/x]$、$w/b\in[1,1+x^{-2}]$ なので
+
+$$
+\frac{x-1/x}{1+x^{-2}}\le\frac{a_t}{w}\le x+1/x .
+$$
+
+左端は $x-2/x$ 以上です。従って $v$ の変化幅は $2/x$ 以下で、導関数の和の評価をこの範囲で積分すると変化は $O(x^{-2})$ です。薄い点では $a_t/w\ge Z(1-x^{-2})/2\ge Z/3$（$x\ge2$）なので大引数評価 $\omega=\exp(-x^{\varepsilon/8})$ を使えます。これらを $Q$ で割った費用は
 
 $$
 O\left(\delta_2^{-1}\{2nx\omega+x^{-1}+x^{-1}\|K_x\|_1\}\right)=o(1)
@@ -229,7 +258,7 @@ $$
 4\sum_{h\in H}\frac{C_{u_0-h}}{N_T\delta_2}F_x(1,0,h).
 $$
 
-各 $h$ に対して厚い点に移る重みの個数が $C_{u_0-h}$、持上げ回数が $m$、各重みの係数が $2b$ であり、$2bm/Q=4/(N_T\delta_2)$ となるためです。比を1に変える誤差は $16\eta x\|K_x\|_1$ 以下です。$p_*N_2\ge x^{2+55\varepsilon/8}$ より
+各 $h$ に対して厚い点に移る重みの個数が $C_{u_0-h}$、持上げ回数が $m$、各重みの係数が $2b$ であり、$2bm/Q=4/(N_T\delta_2)$ となるためです。比を1に変える誤差は $16\eta x\|K_x\|_1$ 以下です。$p_*N_2=x^{-\varepsilon/8}n\delta_2\ge x^{-\varepsilon/8}x^{2+8\varepsilon}x^{-\varepsilon}=x^{2+55\varepsilon/8}$ より
 
 $$
 \eta x\|K_x\|_1
@@ -298,7 +327,7 @@ $$
 
 $\theta=1/2+8\varepsilon<1$ とします。十分大きい窓では $|o(1)|\le1$ なので $G(x)\le16x^\theta$ です。一様性により同じ定数16を使用できます。[疎メッシュ上の零点排除](#thm-rhp50-sparse-window) を適用すると、任意の非自明零点 $\rho$ は $\operatorname{Re}\rho\le1/2+8\varepsilon$ です。
 
-もし $\operatorname{Re}\rho>1/2$ なら、その差の $1/8$ より小さな許容 $\varepsilon$ を選んで矛盾します。従って $\operatorname{Re}\rho\le1/2$。ζの関数等式により $1-\rho$ も非自明零点なので $1-\operatorname{Re}\rho\le1/2$ です。両方を合わせて $\operatorname{Re}\rho=1/2$ です。
+もし $\operatorname{Re}\rho>1/2$ なら、その差の $1/8$ より小さな許容 $\varepsilon$ を選んで矛盾します。従って $\operatorname{Re}\rho\le1/2$。[ζの関数等式](../../../解析系/CA/CA12/index.md#thm-ca12-functional-equation) により $1-\rho$ も非自明零点なので $1-\operatorname{Re}\rho\le1/2$ です。両方を合わせて $\operatorname{Re}\rho=1/2$ です。
 <!-- proof-end -->
 
 固定したLean版の [arithmetic_rh](https://github.com/jimjamzola/JustRH-Lean/blob/a2961ca27047a5af607afc42a85296b28f3496ce/JustRHLean/ArithmeticBound.lean#L309) も型は OneShiftArithmetic → RiemannHypothesis です。この仮定を算術的に供給する段階は、含意そのものとは区別します。
@@ -321,14 +350,14 @@ $$
 
 となることです。十分多くの許容素数の集合を使う弱い形もあります。
 
-なぜ $4j^3$ を掛けるかというと、$y=t^4$ によるMellin積分の変数変換で $dy=4t^3dt$ となるためです。
+なぜ $4j^3$ を掛けるかというと、$y=t^4$ は $t\ge1$ で微分可能、導関数 $4t^3>0$ の単調な置換だからです。$dy=4t^3dt$ は置換積分のJacobianを表す記法です。有限区間 $1\le y\le V$ で $1\le t\le V^{1/4}$ と置換し、まず絶対収束する $\operatorname{Re}s>1$ で $V\to\infty$ とします。
 
 $$
 \int_1^\infty R_d(y)y^{-s}\,dy
 =\int_1^\infty 4t^{3-4s}R_d(t^4)\,dt .
 $$
 
-$R_d$ とその導関数の変動を使う第四冪求積補題により、右辺を整数標本の級数に変えても $\operatorname{Re}s>1/2$ の極が保存されます。ここで求積差が正則になる理由を確認します。$R=R_d$、$\Psi(y)$ を対応する重み付き素数冪の累積和、$\phi=\varphi(Q_H)$ と書きます。整数点を除き
+$R_d$ とその導関数の変動を使う第四冪求積補題により、右辺を整数標本の級数に変えても $\operatorname{Re}s>1/2$ の極が保存されます。ここで求積差が正則になる理由を確認します。$R=R_d$、$\Psi(y)=\sum_{a\le y,\ a\equiv1\bmod Q_H}\Lambda(a)(1-\chi_d(a))$ を対応する重み付き素数冪の累積和、$\phi=\varphi(Q_H)$ と書きます。整数点を除き、$d$ を固定して $y$ で微分すると
 
 $$
 R'(y)=\Psi(y)/y^2-1/(\phi y).
@@ -336,7 +365,7 @@ $$
 
 $\Psi$ は非減少で $\Psi(y)=O_d(y)$ なので、$Y\le y\le16Y$ における $R'$ の上限ノルムと全変動は $O_d(Y^{-1})$ です。全変動は分割に沿う増分の絶対値の総和の上限です。積の全変動は、一方の上限ノルムと他方の全変動の積を二通り足せば評価できます。従って $\Psi$ の全変動 $O_d(Y)$ と $y^{-2}$ の上限・全変動 $O(Y^{-2})$ を掛けて上の評価になります。$R$ 自身は有界であり、この区間での全変動も $O_d(1)$ です。
 
-$f_s(t)=4t^{3-4s}R(t^4)$ と書くと
+$f_s(t)=4t^{3-4s}R(t^4)$ と書きます。$s,d$ を固定して実変数 $t$ で微分します。$t^4$ が整数でない点では連鎖律により $dR(t^4)/dt=4t^3R'(t^4)$ です。積の微分と合わせると
 
 $$
 f'_s(t)=4(3-4s)t^{2-4s}R(t^4)+16t^{6-4s}R'(t^4).
@@ -353,7 +382,7 @@ $$
 
 この等式は各段階の累積項を $y=j^4$ から無限大まで積分することで得られます。
 
-求積差の正則性により候補零点の極が右辺に残り、収束横座標 $v$ は $\beta\le v\le1$ になります。
+求積差の正則性により候補零点の極が右辺に残り、[収束横座標](../RHP3/index.md#def-rhp3-abscissa) $v$ は $\beta\le v\le1$ になります。
 
 原稿の式(4)はこの変換が $1$ で正則であり、選んだ捻りの非零性から $v\in[\beta,1)$ であり得る極の留数が
 
@@ -387,7 +416,7 @@ $$
 $Y=25,K=1,\kappa=1/2$ の定義例と同じ再帰で最初の2点と終点を求めよ。
 
 <!-- solution-start -->
-$x_0=25,x_1=25+5=30$ です。終点は $25^{3/2}=125$ です。各増分は $\sqrt{x_j}$ または終点までの残りの長さなので定義の不等式を満たします。
+$x_0=25,x_1=25+5=30$ です。終点は $25^{3/2}=125$ です。$x_j<125$ なら次の点は $x_j$ より大きく125以下です。終点以外の増分は $\sqrt{x_j}\ge5$、最後の増分は $125-x_j\le\sqrt{x_j}$ です。従って有限回で終点に達し、[素数窓の疎メッシュ](#def-rhp50-window-mesh) の全条件を満たします。
 <!-- solution-end -->
 
 <a id="ex-rhp50-a2"></a>
@@ -407,7 +436,7 @@ $Q=20\cdot5\cdot2\cdot(1/2)/2=50$ なので $D_{u_0}/Q=6$ です。$Q>0$ なの�
 $A=10$、すべての $e_i=2$ のとき会計上界を求めよ。
 
 <!-- solution-start -->
-$e_6$ 以外は6項なので12、$Ae_6=20$ です。合計32です。$e_6$ を他と同様に足した14では不足します。
+[七条件の会計不等式](../RHP31/index.md#thm-rhp31-accounting) では $e_6$ 以外は6項なので12、$Ae_6=20$ です。合計32です。$e_6$ を他と同様に足した14では不足します。
 <!-- solution-end -->
 
 <a id="ex-rhp50-a4"></a>
@@ -447,7 +476,7 @@ $\varepsilon=1/100$ の場合、[一シフト誤差の平方根尺度](#prop-rhp
 シフトが $0,1$ の二つ、七条件のうち第一条件は0だけ、第二条件は1だけで成立し、残り五条件は両方で成立するとする。会計不等式を適用できるか。
 
 <!-- solution-start -->
-第一・第二条件の成立集合の共通部分は $\{0\}\cap\{1\}=\varnothing$ です。各条件について成立するシフトが存在することと、すべてを満たす一つのシフトが存在することは異なります。従ってこの情報だけでは適用できません。
+[同一許容データと鎖のブロック長](../RHP35/index.md#prop-rhp35-uniform-conjunction) と同じ量化順で考えます。第一・第二条件の成立集合の共通部分は $\{0\}\cap\{1\}=\varnothing$ です。各条件について成立するシフトが存在することと、すべてを満たす一つのシフトが存在することは異なります。従ってこの情報だけでは適用できません。
 <!-- solution-end -->
 
 <a id="ex-rhp50-c1"></a>
@@ -464,7 +493,7 @@ G(x)\le7x^{1/2+6\varepsilon}+3x^{1/2+\varepsilon}+1
 \le11x^{1/2+6\varepsilon}.
 $$
 
-$x\ge1$ と $\varepsilon>0$ を最後に使いました。$\theta=1/2+6\varepsilon<1$ なら [疎メッシュ上の零点排除](#thm-rhp50-sparse-window) により全非自明零点の実部は $\theta$ 以下です。もし実部 $\beta>1/2$ の零点があれば $\varepsilon<(\beta-1/2)/6$ を選べるため矛盾します。関数等式で $\operatorname{Re}(1-\rho)\le1/2$ も得られ、RHが従います。ただし最初の算術仮定を構成した証明はこの推論に含まれていません。
+$x\ge1$ と $\varepsilon>0$ を最後に使いました。$\theta=1/2+6\varepsilon<1$ なら [疎メッシュ上の零点排除](#thm-rhp50-sparse-window) により全非自明零点の実部は $\theta$ 以下です。もし実部 $\beta>1/2$ の零点があれば $\varepsilon<(\beta-1/2)/6$ を選べるため矛盾します。[ζの関数等式](../../../解析系/CA/CA12/index.md#thm-ca12-functional-equation) で $\operatorname{Re}(1-\rho)\le1/2$ も得られ、RHが従います。ただし最初の算術仮定を構成した証明はこの推論に含まれていません。
 <!-- solution-end -->
 
 ## 8. 次講へ
