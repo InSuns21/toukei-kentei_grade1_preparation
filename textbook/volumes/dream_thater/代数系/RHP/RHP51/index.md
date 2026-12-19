@@ -10,7 +10,7 @@
 
 ## 2. Haar測度・商測度・形式次数
 
-局所コンパクト群の左平行移動で変わらない非零のRadon測度を左Haar測度といいます。閉部分群 $H$ をもつ局所コンパクト群 $G$ で、左剰余類 $gH=\{gh:h\in H\}$ の集合 $G/H$（群になるとは限りません）上の測度と部分群上の左Haar測度を組み合わせて群上の積分を表せる場合を考えます。ここで商測度の存在や不変性を一般の群について仮定なしに主張するわけではありません。以下では積分分解が成立する場合に限ります。
+各点がコンパクトな近傍をもつ位相群を局所コンパクト群といいます。その左平行移動で変わらない非零の正則Borel測度（コンパクト集合上で有限）を左Haar測度といいます。閉部分群 $H$ をもつ局所コンパクト群 $G$ で、左剰余類 $gH=\{gh:h\in H\}$ の集合 $G/H$（群になるとは限りません）上の測度と部分群上の左Haar測度を組み合わせて群上の積分を表せる場合を考えます。ここで商測度の存在や不変性を一般の群について仮定なしに主張するわけではありません。以下では積分分解が成立する場合に限ります。
 
 <a id="prop-rhp51-quotient-scale"></a>
 <!-- formal-statement-start -->
@@ -127,18 +127,18 @@ $V=W=\mathbb C$ に標準内積を入れ、$A=U=1$（恒等写像）、$\alpha=2
 
 [RHP46の点における成分消失条件](../RHP46/index.md#def-rhp46-component-condition) は、指定した素イデアル以下のすべての素イデアルに一つのイデアルが含まれるかを問う条件です。素イデアルは商環が整域となる真のイデアルです。ここでは原典と応用で環が異なるため、環準同型に沿ってこの条件を移す必要があります。
 
-Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。Hecke環への指定の写像の核 $J_{\mathcal S_1}$ について、仮定のもとで
+Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。[原典比較報告](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)によれば、$J_{\mathcal S_1}$ は行列式変形環からHecke環への指定の写像の核です。仮定のもとで、そのイデアルを表現変形環へ拡大したものについて
 
 $$
 J_{\mathcal S_1}R_{\mathcal S_1}\subseteq Q
-\quad (Q\subseteq\mathfrak p,\ Q\text{ は素イデアル})
+\quad \quad (\text{すべての素イデアル }Q\subseteq\mathfrak p)
 $$
 
 を得ます。原典の条件 (i)–(vi) には、$J_{\mathcal S_1}R_{\mathcal S_1}\subseteq\mathfrak p$、genericity、所定の補助素点における局所条件、残余表現のprimitive・Schur条件、円分拡大後の条件、$\ell>3$ と $\ell\nmid n$ が含まれます。ここで $n$ は表現の階数です。補助素点の条件には、$\ell^N$ が $q_v-1$ をちょうど割る場合の $\ell^N>n$ も含まれます。
 
-例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity や Schur条件は確認できません。
+例えば $n=3,4$ と $\ell=5$ の組は、$5>3$、$5\nmid 3,4$ を満たします。$N=1$ なら $5^N>4$ も満たします。しかし、これらの整数条件だけでは genericity（指定した慣性群の元で要求される指標の乗法的独立性など）や Schur条件（残余表現の自己準同型に関する条件）は確認できません。比較報告には局所体の拡大次数が階数3では4より大きく、階数4では7より大きいという条件も記載されています。原典の正確な定義と全仮定をさらに照合する必要があります。
 
-[AdriazolaのPCVB-V15/D-11比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)によれば、原版の P1core は ordinary polarized determinant ring $B$ のイデアル $J$ と指定の点 $f$ を扱います。欲しい結論は、点 $f$ に対応する素イデアル $\ker f$ に対し、$Q\subseteq\ker f$ である全ての素イデアル $Q$ が $J$ を含むことです。ここで $\ker f$ は点を与える体への写像の核です。原典は表現変形環についての結果なので、両者の環の写像と素イデアルの対応を示す必要があります。
+[AdriazolaのPCVB-V15/D-11比較](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)によれば、原版の P1core は通常性・極性を課した行列式変形環（ordinary polarized determinant ring）$B$ のイデアル $J$ と指定の点 $f$ を扱います。欲しい結論は、点 $f$ に対応する素イデアル $\ker f$ に対し、$Q\subseteq\ker f$ である全ての素イデアル $Q$ が $J$ を含むことです。ここで $\ker f$ は点を与える体への写像の核です。原典は表現変形環についての結果なので、両者の環の写像と素イデアルの対応を示す必要があります。
 
 環準同型 $\varphi$ によるイデアルの逆像 $\varphi^{-1}(Q')$ は $\varphi(b)\in Q'$ となる元 $b$ 全体です。拡大イデアル $\varphi(J)R$ は $\varphi(j)$（$j\in J$）を生成元とする $R$ のイデアルです。逆像の等式を満たす $Q'$ を選ぶことをここでは持ち上げと呼びます。
 
@@ -172,9 +172,9 @@ $Q\subseteq p$ を任意に取り、第一条件で $Q'$ を選びます。任�
 
 同じ[比較報告の PCVB-V4/D-12](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)は、Kato の [p-adic Hodge theory and values of zeta functions of modular forms](https://www.numdam.org/item/AST_2004__295__117_0/), Astérisque 295 (2004), Thm 14.2(1), pp.234–235 を候補に挙げます。本講では当該ページの原典本文を直接取得できていないため、以下は比較報告の記述からの条件付き検算です。
 
-報告による仮定は重さ $k$ の正規化newform、有限Abel拡大、整数 $1\le r\le k-1$、$2r\ne k$、係数体の有限素点での安定格子と所定の局所条件です。$k=2e+1,r=e,e\ge1$ を代入すると $1\le e\le2e$、$2e\ne2e+1$ です。従ってこの範囲条件は満たされますが、係数体、局所条件、Hecke射影の対応は別に示す必要があります。
+報告による仮定は重さ $k$ の正規化newform、有限Abel拡大、整数 $1\le r\le k-1$、$2r\ne k$、係数体の有限素点でのGalois安定格子と所定の局所条件です。比較報告が述べる結論は、その格子 $T$ と捻った表現空間 $V$ について、離散係数 $V/T$ のSelmer群が有限であることです。Selmer群はここでは大域コホモロジー類のうち指定した各局所条件を満たす類の群を指します。$k=2e+1,r=e,e\ge1$ を代入すると $1\le e\le2e$、$2e\ne2e+1$ です。従ってこの範囲条件は満たされますが、係数体、局所条件、Hecke射影の対応は別に示す必要があります。
 
-有理Selmer群の像が有限な群に入る場合も、単に「有限だからゼロ」とはいえません。像が $\ell$ で割れる群で、かつ有限 $\ell$ 冪位数群であるとします。位数が $\ell^h$ 以下なら十分大きな $m$ で $\ell^m$ が群全体を零にします。任意の像の元 $z$ に対し $\ell^m w=z$ となる像の元 $w$ が取れるので、$z=0$ です。これは [可除群から有限群への像](../RHP46/index.md#prop-rhp46-divisible-finite) のうち $\ell$ 冪位数群の場合です。像の $\ell$ 倍写像が全射であることを用いており、元の余サイクルの消滅には係数比較も要ります。
+有理Selmer群の像が有限な群に入る場合も、単に「有限だからゼロ」とはいえません。像の $\ell$ 倍写像が全射であり、かつ像が有限 $\ell$ 冪位数群であるとします。位数が $\ell^h$ 以下なら十分大きな $m$ で $\ell^m$ が群全体を零にします。任意の像の元 $z$ に対し $\ell^m w=z$ となる像の元 $w$ が取れるので、$z=0$ です。これは [可除群から有限群への像](../RHP46/index.md#prop-rhp46-divisible-finite) のうち $\ell$ 冪位数群の場合です。像の $\ell$ 倍写像が全射であることを用いており、元の余サイクルの消滅には係数比較も要ります。
 
 相互法則の正規化では、素点の一様化元に対応するFrobeniusを算術型にするか、その逆の幾何型にするかを区別します。例えば指標 $\chi$ が算術Frobeniusに $\zeta_3=\exp(2\pi i/3)$ を割り当てるなら、幾何Frobeniusでは $\zeta_3^{-1}$ です。これらは異なります。GC-1.9 は Harris–Taylor におけるFrobeniusの向きと構成側の規約の比較であり、[台帳](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/README.md)で未照合事項です。逆元を取ることが必要な場合の式を確認しただけで、実際の対応が確定したわけではありません。
 
