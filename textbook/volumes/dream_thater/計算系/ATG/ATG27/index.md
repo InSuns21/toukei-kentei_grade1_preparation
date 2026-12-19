@@ -18,9 +18,15 @@ $$
 w=\mathcal P(X)=\sum_j\Delta(R_j)\log d_j .
 $$
 
-ここで $\Delta$ は [Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) です。以下 $X$ は非空の共有ラベル積、$1\le\Delta(S)\le3$、全成分数 $D_X$ は $\log D_X\le\mathrm{poly}$ とします。平面では直径は幅以下です（任意の二点を含む集合の幅はその二点の幅以上で、二点の幅は距離です）。
+ここで $\Delta$ は [Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) です。以下 $X$ は非空の共有ラベル積、$1\le\Delta(S)\le3$、零成分も含む全成分数 $D_X$ は $\log D_X\le\mathrm{poly}$ とします。平面では直径は幅以下です（任意の二点を含む集合の幅はその二点の幅以上で、二点の幅は距離です）。
 
-[和の平面価格上界](../ATG3/index.md#thm-atg3-sum) を、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から、対数を取る前の直和の加法性を使って強めます。各価格系 $H$ について $2^{H(\sum_j V_j)/\Delta(S)}\le\sum_j2^{H(V_j)/\Delta(S)}$ なので、各項を共通上界で置き換えてから $H$ にわたる上限を取ると
+[和の平面価格上界](../ATG3/index.md#thm-atg3-sum) を、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から、対数を取る前の直和の加法性を使って強めます。各価格系 $H$ について
+
+$$
+2^{H(\sum_j V_j)/\Delta(S)}\le\sum_j2^{H(V_j)/\Delta(S)}
+$$
+
+なので、各項を共通上界で置き換えてから $H$ にわたる上限を取ると
 
 $$
 \mathcal P\left(\sum_{j=1}^m V_j\right)
@@ -258,7 +264,13 @@ $$
 $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下です。2進では $|3/4|_2=4, |5/6|_2=2$、3進では $|3/4|_3=1/3, |5/6|_3=3$ なので最大はそれぞれ4と3、他は高々1です。重みはいずれも1なのでサイズは $2+\log3=\log12$。$x$ が整数のとき $4\mid x$ かつ $6\mid x$ が整性の必要十分条件で、共同分母イデアルは $12\mathbb Z$ です。分母4と6を掛けて24と数える必要はありません。
 <!-- definition-example-end -->
 
-有限素点の $\operatorname{ord}_{\mathfrak p}$ は上の規格化付値で、一様化元の位数を1とします。整性は全ての有限素点で位数が非負であることなので、$xa_i$ の整性は $\operatorname{ord}_{\mathfrak p}x\ge n_{\mathfrak p}$ と同値です。ここで $n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))$ とします（全て零なら0）。[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
+有限素点の $\operatorname{ord}_{\mathfrak p}$ は上の規格化付値で、一様化元の位数を1とします。まず
+
+$$
+n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))
+$$
+
+とします（全て零なら0）。整性は全ての有限素点で位数が非負であることなので、整元 $x$ に対して全ての $xa_i$ が局所整数であることは $\operatorname{ord}_{\mathfrak p}x\ge n_{\mathfrak p}$ と同値です。よって共同分母イデアルは $\prod_{\mathfrak p}\mathfrak p^{n_{\mathfrak p}}$ です。$N\mathfrak a$ をこの [イデアルのノルム](../../../代数系/ANF/ANF4/index.md#def-anf4-ideal-norm) とし、[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
 
 積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) の絶対値は非Archimedes三角不等式を満たします。実際、共通の小さい位数を一様化元の冪としてくくれば、残りの和は局所整数です。整係数の局所絶対値は1以下なので、多項式の値は $2^{Dh_v(A)}$ 以下です。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
 
@@ -311,7 +323,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-有限球の指数 $n_v$ は整数（負でもよい）で、規格化付値による条件 $\operatorname{ord}_{\mathfrak p_v}(x-c_v)\ge n_v$ から、[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) により有限球は
+有限球の半径を $2^{R_v}=p^{-n_v/e_v}$ と表したときの指数 $n_v$ は整数（負でもよい）です。規格化付値による条件 $\operatorname{ord}_{\mathfrak p_v}(x-c_v)\ge n_v$ から、[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) により有限球は
 
 $$
 c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v},
@@ -345,7 +357,7 @@ $$
 \langle j(x),Cj(y)\rangle=\operatorname{Tr}(xy).
 $$
 
-具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。
+具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。これは [埋め込みによる跡・ノルムの公式](../../../代数系/ANF/ANF2/index.md#thm-anf2-embedding-formulas) の二つの共役の和に一致します。
 
 $\mathfrak b$ の整数基底 $\beta_1,\ldots,\beta_r$ に関する跡行列
 
@@ -353,7 +365,13 @@ $$
 M_{\mathfrak b}=(\operatorname{Tr}(\beta_i\beta_j))_{ij}
 $$
 
-は有理係数です。跡双線形形式は、非零 $y\in K$ に対し $x=y^{-1}$ とすれば $\operatorname{Tr}(xy)=r\ne0$ となるため非退化です。基底展開 $y=\sum_j a_j\beta_j$ を代入すると、条件 $\operatorname{Tr}(\beta_i y)=n_i$ は $\sum_j(M_{\mathfrak b})_{ij}a_j=n_i$ になります。従って跡双線形形式の非退化性から $M_{\mathfrak b}$ は可逆で、任意の整数列 $(n_i)$ に対して逆行列を使い
+は有理係数です。跡双線形形式は、非零 $y\in K$ に対し $x=y^{-1}$ とすれば [跡・ノルムの演算則と整性](../../../代数系/ANF/ANF2/index.md#prop-anf2-trace-norm-properties) から $\operatorname{Tr}(xy)=r\ne0$ となるため非退化です。基底展開 $y=\sum_j a_j\beta_j$ を代入すると、条件 $\operatorname{Tr}(\beta_i y)=n_i$ は
+
+$$
+\sum_j(M_{\mathfrak b})_{ij}a_j=n_i
+$$
+
+になります。従って跡双線形形式の非退化性から $M_{\mathfrak b}$ は可逆で、任意の整数列 $(n_i)$ に対して逆行列を使い
 
 $$
 \operatorname{Tr}(\beta_i y)=n_i
