@@ -13,3 +13,5 @@
 10. [ATG10 modularスペクトル点：通常のスペクトル点への制限・和と積・正規化](textbook/volumes/dream_thater/計算系/ATG/ATG10/index.md)
 11. [ATG11 測地線延長とEuclid flat：距離テストへの還元と有限配置の選択](textbook/volumes/dream_thater/計算系/ATG/ATG11/index.md)
 12. [ATG12 wire置換の別々の精度評価：ノルム誤差と合同誤差の合成](textbook/volumes/dream_thater/計算系/ATG/ATG12/index.md)
+13. [ATG13 高精度の共有添字下界：コピーとwire costの比較・量化順序](textbook/volumes/dream_thater/計算系/ATG/ATG13/index.md)
+14. [ATG14 境界からの下界回復：添字移動、遠方の復号、境界データの保持](textbook/volumes/dream_thater/計算系/ATG/ATG14/index.md)

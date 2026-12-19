@@ -54,11 +54,11 @@ chapters:
     title: "wire置換の別々の精度評価：ノルム誤差と合同誤差の合成"
   - id: ATG13
     path: textbook/volumes/dream_thater/計算系/ATG/ATG13
-    status: planned
+    status: completed
     title: "高精度の共有添字下界：コピーとwire costの比較・量化順序"
   - id: ATG14
     path: textbook/volumes/dream_thater/計算系/ATG/ATG14
-    status: planned
+    status: completed
     title: "境界からの下界回復：添字移動、遠方の復号、境界データの保持"
   - id: ATG15
     path: textbook/volumes/dream_thater/計算系/ATG/ATG15
