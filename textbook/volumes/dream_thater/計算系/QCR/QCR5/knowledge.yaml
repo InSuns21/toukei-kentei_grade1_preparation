@@ -1,0 +1,36 @@
+chapter: QCR5
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR4, QINF10, QINF21, MCR3, OPT1]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.guessing-probability
+    name: "量子情報付き推測確率"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子情報付き推測確率）"]
+    requires: [quantum.classical-quantum-state, quantum.povm]
+  - id: quantum-cryptography.conditional-min-entropy
+    name: "量子条件付き最小エントロピー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子条件付き最小エントロピー）"]
+    requires: [quantum.classical-quantum-state, cryptography.min-entropy]
+  - id: quantum-cryptography.guess-min-equivalence
+    name: "最小エントロピーの推測確率表示"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最小エントロピーの推測確率表示）"]
+    requires: [quantum-cryptography.guessing-probability, quantum-cryptography.conditional-min-entropy, convex.convex-cone]
+  - id: quantum-cryptography.classical-conditional-max-entropy
+    name: "古典条件付き最大エントロピー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（古典条件付き最大エントロピー）"]
+    requires: []
+  - id: quantum-cryptography.measured-memory-uncertainty
+    name: "測定済み補助情報との相補基底不確定性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（測定済み補助情報との相補基底不確定性）"]
+    requires: [quantum-cryptography.guess-min-equivalence, quantum-cryptography.classical-conditional-max-entropy, quantum.partial-trace]

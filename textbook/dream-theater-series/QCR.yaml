@@ -24,11 +24,11 @@ chapters:
   - id: QCR5
     title: "量子サイド情報と不確定性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR5
-    status: planned
+    status: completed
   - id: QCR6
     title: "情報整合とprivacy amplification"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR6
-    status: planned
+    status: completed
   - id: QCR7
     title: "QKDの合成可能安全性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR7

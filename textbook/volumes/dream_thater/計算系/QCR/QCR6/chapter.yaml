@@ -1,0 +1,24 @@
+id: QCR6
+title: "情報整合とprivacy amplification"
+volume: foundations
+status: supplementary
+prerequisites: [QCR5, QINF11]
+official_scope: []
+learning_objectives:
+  - "情報整合と公開記録の漏洩上界を導出できる"
+  - "独立種と2-universal 条件の役割を説明できる"
+  - "量子情報付き leftover hash lemma を行列の二乗和から証明できる"
+  - "有限鍵の長さと近似誤差を計算できる"
+definitions:
+  - { id: QCR6-DEF-01, name: "情報整合の公開記録" }
+  - { id: QCR6-DEF-02, name: "秘密性増幅" }
+theorems:
+  - { id: QCR6-THM-01, name: "有限公開記録の最小エントロピー損失" }
+  - { id: QCR6-THM-02, name: "量子情報付き leftover hash lemma" }
+  - { id: QCR6-THM-03, name: "近似状態からの有限鍵評価" }
+canonical_examples: ["3ビット誤り訂正", "線形ハッシュ", "有限鍵収支"]
+problem_patterns: [QCR6-A01, QCR6-A02, QCR6-A03, QCR6-A04, QCR6-B01, QCR6-B02, QCR6-B03, QCR6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
