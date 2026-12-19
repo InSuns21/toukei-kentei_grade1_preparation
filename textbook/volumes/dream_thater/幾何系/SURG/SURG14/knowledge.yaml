@@ -1,0 +1,41 @@
+chapter: SURG14
+scope: dream-theater
+coverage: complete
+prerequisites: [SURG5, SURG6, SURG4, HTOP13, CBO12]
+forward_references: []
+concepts:
+  - id: surg.milnor-bundle
+    name: "Milnorの四元数貼り合わせ束"
+    kind: definition
+    introduction: formal
+    requires: [htop.bundle-classification]
+  - id: surg.milnor-euler
+    name: "貼り合わせのEuler数"
+    kind: proposition
+    introduction: formal
+    requires: [surg.milnor-bundle, atop.homology-kunneth, atop.cohomology-universal-coefficient]
+  - id: surg.milnor-homology
+    name: "球面束のホモロジー計算"
+    kind: theorem
+    introduction: formal
+    requires: [surg.milnor-euler]
+  - id: surg.milnor-intersection
+    name: "Milnor円板束の交叉形式"
+    kind: proposition
+    introduction: formal
+    requires: [surg.milnor-homology, surg.middle-intersection-lattice]
+  - id: surg.milnor-lambda
+    name: "Milnor不変量"
+    kind: definition
+    introduction: formal
+    requires: [surg.milnor-intersection]
+  - id: surg.milnor-invariance
+    name: "Milnor不変量の境界独立性"
+    kind: theorem
+    introduction: formal
+    requires: [surg.milnor-lambda]
+  - id: surg.milnor-obstruction
+    name: "Milnorの滑らかな障害"
+    kind: theorem
+    introduction: formal
+    requires: [surg.milnor-invariance, surg.milnor-intersection, cbo.high-dimensional-homotopy-sphere-homeomorphism]
