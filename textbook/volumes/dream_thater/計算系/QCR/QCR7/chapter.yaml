@@ -1,0 +1,23 @@
+id: QCR7
+title: "QKDの合成可能安全性"
+volume: foundations
+status: supplementary
+prerequisites: [QCR6, QINF4]
+official_scope: []
+learning_objectives:
+  - "中止を含む正当性と秘密性を定式化し理想出力との距離を証明できる"
+  - "独立なランダム分割の位相誤り評価を導出できる"
+  - "理想BB84の位相誤りから有限鍵評価までの証明を再構成できる"
+  - "有限鍵の誤差収支と漸近率の成立条件を説明できる"
+definitions:
+  - { id: QCR7-DEF-01, name: "中止付き鍵配送の正当性と秘密性" }
+theorems:
+  - { id: QCR7-THM-01, name: "鍵配送の理想出力との距離" }
+  - { id: QCR7-THM-02, name: "ランダム分割の位相誤り評価" }
+  - { id: QCR7-THM-03, name: "理想二基底QKDの有限鍵上界" }
+canonical_examples: ["中止確率と秘密性", "非復元抽出", "有限鍵収支"]
+problem_patterns: [QCR7-A01, QCR7-A02, QCR7-A03, QCR7-A04, QCR7-B01, QCR7-B02, QCR7-B03, QCR7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 1 }
