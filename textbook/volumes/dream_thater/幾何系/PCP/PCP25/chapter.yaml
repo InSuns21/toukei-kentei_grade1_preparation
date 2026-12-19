@@ -1,0 +1,23 @@
+id: PCP25
+title: "球面積の変分・Gauss–Bonnet・幅の微分不等式"
+volume: foundations
+status: supplementary
+prerequisites: [PCP24, RFL2, RFL7, GEO19]
+official_scope: []
+learning_objectives:
+  - 固定球面写像の面積変分と一様Taylor評価を導く
+  - Gauss方程式と分岐を含むGauss--Bonnetから極小球面の面積減少率を導く
+  - 上右Dini導関数を定義し引き締め掃引を用いて幅の微分不等式を証明する
+  - 曲率下限を代入して有限消滅のための不等式を得る
+definitions:
+  - { id: PCP25-DEF-01, name: "上右Dini導関数" }
+theorems:
+  - { id: PCP25-PROP-01, name: "固定球面写像の面積変分" }
+  - { id: PCP25-LEM-02, name: "極小球面の面積減少率" }
+  - { id: PCP25-THM-03, name: "球面掃引幅の上右微分不等式" }
+canonical_examples: ["丸い3球面の赤道", "分岐の境界補正", "絶対値関数の右差商"]
+problem_patterns: [PCP25-A01, PCP25-A02, PCP25-A03, PCP25-A04, PCP25-B01, PCP25-B02, PCP25-B03, PCP25-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }

@@ -1,0 +1,26 @@
+chapter: PCP25
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP24, RFL2, RFL7, GEO19]
+forward_references: []
+concepts:
+  - id: perelman.fixed-sphere-area-variation
+    name: "固定球面写像の面積変分"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.sphere-energy-area, ricci-flow.volume-variation]
+  - id: perelman.minimal-sphere-area-rate
+    name: "極小球面の面積減少率"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.fixed-sphere-area-variation, geometry.gauss-bonnet-theorem, geometry.gauss-bonnet-boundary-theorem]
+  - id: perelman.upper-dini
+    name: "上右Dini導関数"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: perelman.sphere-width-dini
+    name: "球面掃引幅の上右微分不等式"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.minimal-sphere-area-rate, perelman.upper-dini, perelman.tightened-sweepout, perelman.positive-sweep-width]
