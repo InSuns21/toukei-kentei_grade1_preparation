@@ -1,7 +1,7 @@
 chapter: SURG8
 scope: dream-theater
 coverage: complete
-prerequisites: [SURG4, SURG7]
+prerequisites: [SURG4, SURG7, SYM1]
 forward_references: []
 concepts:
   - id: surg.integral-quadratic-refinement
@@ -18,7 +18,7 @@ concepts:
     name: 奇数中間次元の二次精密化の座標表示
     kind: theorem
     introduction: formal
-    requires: [surg.integral-quadratic-refinement]
+    requires: [surg.integral-quadratic-refinement, symplectic.non-degenerate-form, symplectic.symplectic-basis, symplectic.pair-splitting]
   - id: surg.arf-invariant
     name: Arf不変量
     kind: definition

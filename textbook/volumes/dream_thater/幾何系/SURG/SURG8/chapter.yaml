@@ -2,7 +2,7 @@ id: SURG8
 title: "中間次元のquadratic refinement・偶奇・Arf不変量"
 volume: foundations
 status: supplementary
-prerequisites: [SURG4, SURG7]
+prerequisites: [SURG4, SURG7, SYM1]
 official_scope: []
 learning_objectives:
   - 整数格子の二次精密化の条件を確認できる
