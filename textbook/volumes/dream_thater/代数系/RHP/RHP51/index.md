@@ -145,7 +145,7 @@ $$
 
 [RHP46の点における成分消失条件](../RHP46/index.md#def-rhp46-component-condition) は、指定した素イデアル以下のすべての素イデアルに一つのイデアルが含まれるかを問う条件です。素イデアルは商環が整域となる真のイデアルです。ここでは原典と応用で環が異なるため、環準同型に沿ってこの条件を移す必要があります。
 
-Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。[原典比較報告](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/literature/S4-kato-thorne.md)によれば、$J_{\mathcal S_1}$ は行列式変形環からHecke環への指定の写像の核です。仮定のもとで、そのイデアルを表現変形環へ拡大したものについて
+Allen–Newton–Thorne, [Automorphy lifting for residually reducible l-adic Galois representations, II, Theorem 4.1](https://doi.org/10.1112/S0010437X20007484)（Compositio Math. 156, 2020）では、所定の大域変形環 $R_{\mathcal S_1}$ の標数 $\ell$ の素イデアル $\mathfrak p$ で $\dim(R_{\mathcal S_1}/\mathfrak p)=1$ となるものを扱います。原典の第3.2節では、$P_{\mathcal S_1}$ を表現変形環の中でFrobenius特性多項式の係数が位相的に生成する部分環としています。$J_{\mathcal S_1}$ はこの部分環から指定のHecke環への写像の核です。普遍行列式変形環そのものと同一視するには別の根拠が要ります。仮定のもとで、そのイデアルを表現変形環へ拡大したものについて
 
 $$
 J_{\mathcal S_1}R_{\mathcal S_1}\subseteq Q
@@ -200,6 +200,27 @@ $(5)$ は商が $\mathbb F_5$ なので素イデアルです。$p$ 以下の素�
 また $\varphi(J)R=(0)$ はどちらにも含まれます。よって二条件を満たし、下の環で結論が成立します。
 
 第一条件がないと、例えば $B=\mathbb Z,R=\mathbb F_5,p=(5),P=(0),J=(5)$ において $\varphi$ を剰余写像とすれば、上の環では $\varphi(J)R=0$ です。しかし下の素イデアル $(0)\subseteq(5)$ は上へ持ち上がらず、$J\not\subseteq(0)$ です。これが環の比較を省略できない理由です。
+
+ただし原典の二つの環の間では、素イデアルの持ち上げをさらに説明できます。[Allen–Newton–ThorneのProposition 3.2](https://doi.org/10.1112/S0010437X20007484) は、同論文の仮定の下で
+
+$$
+P_{\mathcal S}=R_{\mathcal S}^{\mu_2^d}
+$$
+
+を与えます。ここでは $R_{\mathcal S}$ は普遍表現変形環、$d$ は残余表現の既約成分数です。$\mu_2^d$ は各成分に符号を掛ける有限群で、右辺はこの作用で不変な元からなる環です。
+
+この包含は原典の第3.2節で有限環準同型とされています。有限性から整拡大です。下の環の素イデアルの鎖 $Q\subseteq\mathfrak q$ に対して、整拡大の素イデアルの存在と上昇性を使うと、上の環で $Q'\subseteq P'$ を取り、逆像をそれぞれ $Q,\mathfrak q$ にできます。
+
+一方、定理4.1を適用する素イデアルを $\mathfrak p$ とし、その下の環への逆像を $\mathfrak q$ とします。Genericityの絶対既約性の条件により、原典のProposition 3.2(ii)で $\mathfrak q$ 上の素イデアルには群が推移的に作用します。従ってある群の元 $\gamma$ で $\gamma P'=\mathfrak p$ となり、
+
+$$
+\gamma Q'\subseteq\mathfrak p,\qquad
+(\gamma Q')\cap P_{\mathcal S}=Q
+$$
+
+です。最後の等式は群が下の環の元を固定することから従います。このように、原典内の二環の間では指定した素イデアルの下に持ち上げられます。上の[素イデアル条件の降下](#prop-rhp51-prime-descent)で定理4.1の結論を $P_{\mathcal S}$ に戻せます。
+
+残るのは応用側の環 $B$ からこの部分環への比較です。点、Hecke写像の核、局所変形条件を対応させなければ、原典内での降下だけでは $B$ 上の結論は得られません。
 
 ## 5. Selmer群と相互法則
 
