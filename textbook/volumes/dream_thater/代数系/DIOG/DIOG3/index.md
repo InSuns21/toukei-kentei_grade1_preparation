@@ -219,7 +219,7 @@ $$
 
 $$
 H(\alpha^n)=\prod_v\max(1,a_v(\alpha))^{nn_v/d}=H(\alpha)^n=1.
-$
+$$
 
 また $\mathbb Q(\alpha^n)\subset K$ なので [塔の公式](../../FLD/FLD1/index.md#thm-fld1-tower-law) により次数は $[K:\mathbb Q]$ 以下です。
 
