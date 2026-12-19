@@ -64,7 +64,15 @@ $$
 
 ## 3. 素数和の剰余への移行
 
-[OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) の Data.primeRemainder_le と eventually_primeRemainder_natCast_le を追います。$q_0$ は固定した正整数で $18480$ の倍数、$d$ は $d\equiv q_0/2-1\pmod{q_0}$ を満たす素数です。$\chi_d$ をここで使う二次指標、$\Lambda$ をvon Mangoldt関数とします。$q$ を $q_0$ または1とし、
+[OneSidedBound.lean](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean) の Data.primeRemainder_le と eventually_primeRemainder_natCast_le を追います。
+
+$q_0$ は固定した正整数で $18480$ の倍数、$d$ は次の合同式を満たす素数です。
+
+$
+d\equiv q_0/2-1\pmod{q_0}.
+$
+
+$\chi_d$ をここで使う二次指標、$\Lambda$ をvon Mangoldt関数とします。$q$ を $q_0$ または1とし、
 
 $$
 \lambda_q(n)=\Lambda(n)(1-\chi_d(n))
@@ -308,7 +316,7 @@ $q_0=36960,d_0=18479$ です。$36960-2\cdot18479=2$ なので最大公約数は
 ### RHP52-B1 会計不等式の符号
 - Level: B
 
-$d_T=10,n=8,M=30,L=1,I_0=2$ とし、2節の三つの不等式を仮定します。$mR$ の上界を直接求め、非正項を捨てた評価と比較してください。
+2節の移項だけを数値例で確認します。ここでは誤差パラメータを独立に $d_T=10,n=8,M=30,L=1,I_0=2$ とし、共体積・指数・下界の三つの不等式を仮定します。$mR$ の上界を直接求め、非正項を捨てた評価と比較してください。
 
 <!-- solution-start -->
 移項した式へ代入します。
