@@ -1,6 +1,6 @@
 # DREAM THEATER 量子暗号理論（QCR1–QCR10・全10講）
 
-設計確定: 2026-12-09。状態: 進行中（QCR1–6実装、QCR7–10予定）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
+設計確定: 2026-12-09。状態: 進行中（QCR1–8実装、QCR9–10予定）。横断履修ルート: [現代数理暗号理論](../plans/DREAM_THEATER_MODERN_MATHEMATICAL_CRYPTOGRAPHY_ROUTE_PLAN.md)。
 
 ## 中心問い・前提・文献
 

@@ -32,11 +32,11 @@ chapters:
   - id: QCR7
     title: "QKDの合成可能安全性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR7
-    status: planned
+    status: completed
   - id: QCR8
     title: "エンタングルメント型・device independent QKD"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR8
-    status: planned
+    status: completed
   - id: QCR9
     title: "量子暗号の可能性と不可能性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR9
