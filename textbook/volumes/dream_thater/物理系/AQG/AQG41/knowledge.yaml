@@ -1,0 +1,23 @@
+chapter: AQG41
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG40","AQG33","AQG34","AQG37","AQG10","BHT9","BHT12"]
+concepts:
+  - id: aqg.marginal-surface
+    name: 未来外向き限界捕捉面
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（未来外向き限界捕捉面）]
+    requires: []
+  - id: aqg.entropy-split
+    name: 面積重みのエントロピー分解
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（面積重みのエントロピー分解）]
+    requires: [aqg.finite-area-spectrum-weight]
+  - id: aqg.clock-growth
+    name: 時計切断の成長指数
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（時計切断の成長指数）]
+    requires: []
