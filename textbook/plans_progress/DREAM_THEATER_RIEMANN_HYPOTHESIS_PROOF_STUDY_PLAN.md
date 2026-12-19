@@ -1097,3 +1097,47 @@ w=2e−1。p は ℤ_ℓ の単元であるため、p で割ると係数は 1, �
 - B の ℓ-adic 完備性から Y_r(s,x)=lim_n G_{r,n}(s,x) が存在し、Y_r−G_{r,n}∈N_{r,n}。余境界の cocycle defect は 0、F の defect は N_{r,n}、Galois 作用は ℓ^n B を保存するので、Y の defect は全 n で ℓ^n B に属する。Hausdorff 性（∩_n ℓ^n B=0）により厳密な ShCoc。push の差も同じ議論で 0。連続性は任意の n に対し F_{r,n} と作用 σ が局所合同、κ が局所定数であることから G_{r,n} が局所合同となり、Y との差は精度 n で消えることによる。
 
 したがって ml3 の代数的 Mittag–Leffler 型の対角補正と完備化への移行は今回の確認範囲に追加する。1節・4節に掲げた他の残責務、とりわけ `pur`・`liftH` の実供給と `middle_glue2` の内部は維持する。
+
+### 横断監査第17回（2026-12-19）：Betti格子の飽和・奇数重みの持ち上げ・関数体ノルム
+
+開始21:33 JST。第16回の pur と liftH の残件を固定版40e56babの実装で再計算する。第三者独立査読・外部Lean全再ビルドは承認済みの完了条件外。
+
+#### 1. 飽和損失 pur の固定値
+
+[MemAOfPow.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/MemAOfPow.lean) の pur（第16回PRコメントの検算を正本へ反映）。b(u)=Σ_{i=0}^w u₀^i u₁^(w−i)c_i、c_i∈A、Gam 不変。V_{ti}=t^i (0≤t,i≤w)、D=det V=∏_{0≤i<j≤w}(j−i)≠0。adj(V)V=D I より D c_i=Σ_t adj(V)_{it}b(t,1)。b の全評価が精度 n で零なら D c_i∈ℓ^n Khat。D=ℓ^c u（u は単元、c=v_ℓ(D)）を分解し ℓ^n k_i=ℓ^c c_i を得る。c は w,ℓ のみに依存し、n や b に依存しない。
+
+mem_A_of_pow は ℓ^e k∈A から k∈A を示す。m 任意、精度 m+e で ℓ^e k の類を f∈Un(ℓ^(m+e))、k の類を g∈K× で表示。cls の積→和と核の ℓ^(m+e) 乗表示から g^(ℓ^e)=f t^(ℓ^(m+e))。局所冪単元の積閉性・根降下より g∈Un(ℓ^m)。評価を m へ落として k の ASet 条件を得る。従って k_i∈A。b'(u)=Σ_i u₀^i u₁^(w−i)k_i とすれば ℓ^n b'=ℓ^c b。γ∈Gam に対し ℓ^n(γb'−b')=0、Kummer 完備化の ℓ-torsion-free を各 u で使い b' の不変性を得る。これで b'∈B。A の飽和は周囲の完備加群の飽和から自動で従うのではない。局所冪単元の根降下・Kummer 核・無捩れの上流定理は残す。
+
+#### 2. Hilbert 90 と中央合同行列
+
+[GamMono.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/GamMono.lean) の h90。互いに素な A,R に対し sA+rR=1、P=AR、c=sA−rR、j=−4sr とおく。c²=1+Pj。z=[[c,P],[-Pj²,c(1−Pj)]] の行列式は c²(1−Pj)+P²j²=(1+Pj)(1−Pj)+P²j²=1。z≡−I mod A、z≡I mod R、mod P では cI なので全 γ の交換子 γzγ⁻¹z⁻¹ は Γ(P) に入る。A は WNℓ^v の ℓ-primary 部分、R はその prime-to-ℓ 部分を取る。ℓ^v|A、N|R、W|AR。W は a と有限個の m 乗根代表 U_γ の全レベルを固定するように選ぶ。従って z は Γ(W) 固定体上で slash 作用と可換で、−z∈Γ(ℓ^v)、z∈Γ(N)。
+
+slash を右作用 S_{pq}=S_q S_p とする。InvH から S_p(a)=a U_p^m。S_{pq}(a)=a(U_q S_q U_p)^m なので U_{pq}/(U_q S_q U_p) は m 乗根 of unity。Ω が代数閉、slash が Ω を固定するのでこの比は S_z で固定。t_p=U_p/S_z U_p とすると t_{pq}=t_q S_q(t_p)。U の選択で変わる根 of unity は分子分母で消える。有限個の異なる制限作用 res_p 上で t は well-defined。乗法指標の線形独立性により H(y)=Σ_p t_p res_p(y)≠0 となる y を選ぶ（和は異なる制限作用のみ）。右作用の添字置換から S_q H=t_q⁻¹ H、β=H⁻¹ で S_qβ=t_qβ。従って f=a/(S_z a β^m) は H 固定：S_q(a/S_z a)=(a/S_z a)t_q^m、S_qβ^m=t_q^mβ^m。ここで m 乗根の一貫した選択を仮定しない。
+
+#### 3. 付値の一様指数 eb
+
+[BddOrder.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/BddOrder.lean) の jan：q=e^(2πiz)、j の q 展開の先頭が q⁻¹。高い虚部では |q j−1|≤1/2。G=qj−1 の半径1の円板の Cauchy 評価は |G'|≤1/2。j'(z)=0 と仮定すれば |G'|=2π|qj|≥π>1/2 に矛盾。j が a∈C を取らないと仮定すると (j−a)⁻¹ は正則かつ SL₂(Z) 不変、高い虚部で有界なので不変有界関数の定数性を使い j'=0 に矛盾。基本領域の虚部下限 √3/2、実部絶対値≤1/2、高い虚部では j'≠0。残るコンパクト集合で j' の零点次数は有限上界 E。正則関数の孤立零点性と有限被覆を用いる。j(z)−j(τ) の零点次数は j' の次数+1。Möbius 変換の微分 (cz+d)⁻²≠0 なので次数を保ち、全上半平面で E+1 の上界を得る。
+
+[SlFixPoly.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/SlFixPoly.lean#L337-L520) の eb：上の次数上界を E₀ とし E=E₀!。x≠0 はある有限レベル体 F に属す。F/Ω(j) は有限 Galois（固定体が Ω(j) であることを使用）。W が affine j-line の上の付値で (j−c)⁻¹∉W となる c があれば j(τ)=ε(c) となる τ を取る。W と解析点 τ の付値は Ω(j) に同じ制限を持つので Galois 共役で比較する。σx の解析分子分母の次数を n_A,n_B、j−c の次数を d (1≤d≤E₀) とする。d|E なので m₁−m₂=E(n_A−n_B)/d を非負整数 m₁,m₂ の差で実現。y=(j−c)^(m₁−m₂) は全 SL₂(Z) 固定、x^E/y の解析次数は E(n_A−n_B)−d(m₁−m₂)=0。単元とその逆が付値環に入るため valuation=1。W がすべての (j−c)⁻¹ を含む場合は Ω(j) で自明、有限代数拡大でも自明となり y=1。E は W,x の前で固定する。解析点付値の存在、同じ制限を持つ付値の共役、不変有界関数の定数性等の呼出しは別責務。
+
+#### 4. liftL のノルム降下と格子への極限
+
+[CountSpanEqZero.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/CountSpanEqZero.lean) の cdAbs：各 affine 素点で f の位数が m の倍数なら (f)=I^m。類群の m' 可除性で [I]=[J]^m'。従って I(x)=J^m' となる x≠0 があり J^(mm')=(f x^m)=(f/h^m)、h=x⁻¹。この補正によって位数が mm' の倍数に上がる。類群そのものの可除性は原典供給を要する。
+
+[RelOfComap.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/RelOfComap.lean) の nsAbs：有限 Galois 関数体拡大 K⊂L、定数体は代数閉。Tsen/C1 によるノルム全射から N(g₀)=f を選び g₀=a/b、g=ab^(m−1)=g₀b^m。N(g)=f N(b)^m なので下の全素点の位数は m の倍数。剰余体が定数体に等しいため各素点の inertia degree は1（ramification index が1という主張ではない）。上の同じ下素点を覆う素イデアルは Galois 共役で移せる。P(x)=E^m とするには類群補正が必要で、原版は (x)P=(y)E^m を用いる。e を P→Q の共役とすると (x e(y))P e(E)^m=(y e(x))Q E^m、N(xe(y))=N(ye(x))。全素イデアルの有限積にこの関係を適用し、下の各素点の総出現数が m の倍数なので、選んだ上の代表素点に集めた積が D^m となる。関係から (xg)/(y) の局所位数は m の倍数、N(x)=N(y)。f'=g₀x/y なら N(f')=f、g=g₀ b^m により局所 m 冪単元条件も保持する。Tsen と類群可除性、任意の付値環へのイデアル表示の移送は残す。
+
+[ProdEqNorm.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/ProdEqNorm.lean#L143-L252) の step は H' 正規⊂H、−I∉H で、固定体 F⊂F' の Galois 群を H/H' の作用と照合する。[ExistsOfFixed.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/ExistsOfFixed.lean) の faith は Siegel 単元から作用核が ±H' であることを供給する。−I∉H より H 内で核は H'。剰余類代表 δ_i が全自己同型に一対一対応するので ∏_i S_{δ_i} f'=N(f')=f h^m。ここで h は cdAbs の補正の逆元。faith の根拠となる Siegel 単元の生成・合同判定は未閉鎖。
+
+[EvalSmulCong.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/EvalSmulCong.lean) の trc：H⊂Γ(ℓ^n) なので各 h∈H に対し lam·hu≡lam·u mod ℓ^n、S_h(a)/a は ℓ^n 乗冪ゆえ cls(S_h(a))=cls(a)。よって余剰類の代表変更は trace の合同を保つ。H'⊂H の代表 δ_i、H⊂Gam の代表 γ_j の積 δ_i γ_j が H'⊂Gam の代表となる。積のノルム関係を cls で和に変えると Σ_i cls(S_{δ_i}a')=cls(a)、従って trace の精度 n が保たれる。[NegOneNot.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/NegOneNot.lean) の St.next は H'=H∩Γ(ℓ^(n+1)) を取り、m=ℓ^n,m'=ℓ として step を適用。−I∉H は ℓ≠2,n≥1 から従う。再帰で精度 n+k の trace t_k を作り、trc による同次多項式表示と不変性を用いて CauchyFar.lim の固定指数 c で B に持ち上げる。liftL はこの c を n,H の前で選ぶ。
+
+#### 5. liftH の最終符号と分母
+
+[TraceHeckeCongruenceVanish.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/IwahoriReduction/NormProducts/TraceHeckeCongruenceVanish.lean) の liftH。n=0 は mod 1 の零商。n≥1 では h90 により a/(S_z a)=f h^(ℓ^n) を得る。a と S_z a の局所単元表示を g,g' で取り、eb を g/g'/h に適用して y∈Ω(j)×、valuation((g/g'/h)^E/y)=1 とする。すると
+    f^E/y^(ℓ^n) = [(a/g^(ℓ^n))/(S_z a/(g')^(ℓ^n))]^E · [((g/g'/h)^E)/y]^(ℓ^n)
+の両因子の付値は1。f^E は H 固定で非零、LUnH を満たす。cls(f^E)=E(cls(a)−cls(S_z a))。liftL に入れて B の b が得られる。
+
+A=tr_H(γ,x)(u)、B=tr_H(zγ,x)(u)、C=tr_H(γ,S_z x)(u) と置く。zγ は交換子が H に属するため同じ代表系を与え、trc より A−B≡0。z≡−I mod ℓ^n かつ w が奇数なので B+C≡0。liftL から b−ℓ^c E(A−C)≡0。よって
+    b−2ℓ^c E A = [b−ℓ^c E(A−C)]−ℓ^c E(A−B)−ℓ^c E(B+C) ≡0.
+2E=ℓ^s u (u 単元) と分解し u⁻¹b∈B を選ぶと u⁻¹b≡ℓ^(c+s)A。固定指数 c+s は n,H,lam,a,x に依存しない。w 偶数では符号が反転せず、この証明をそのまま適用できない。
+
+**判定。** pur の格子飽和、h90、eb の一様次数、liftL のノルムと極限、liftH の奇数重みの符号・固定指数の主要論証を再構成した。第16回の pur/liftH の抽象呼出しは実装本体へ到達したが、Tsen・類群可除性・Siegel単元の生成と分布・解析/付値比較・Kummer 基本定理の供給を全件閉鎖したとはしない。middle_glue2 と局所特殊化を次に追う。PLAN のみ更新、章・manifest・共通規約は変更しない。同一担当者の再計算と別観点の照合である。
