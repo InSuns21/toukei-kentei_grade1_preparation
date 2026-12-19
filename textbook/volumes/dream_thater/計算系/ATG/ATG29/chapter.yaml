@@ -2,14 +2,14 @@ id: "ATG29"
 title: "有限素点移送：パラメータ多様体の枝・補間・合同の同時制御"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG28","ATG27","ATG26","ATG16","ATG8","ANF2","ANF9"]
+prerequisites: ["ATG28","ATG27","ATG26","ATG16","ATG8","ANF2","ANF9","AG1-03","FLD4","F0-00D2C"]
 official_scope: []
 learning_objectives: ["固定表示と全枝の係数回収を理解する","正測度補間の乗数上界を導く","有限球の乗数・局所補正・跡の整除性を証明する","価格・誤差の一様性と切断・直線版を照合する"]
 definitions: []
 theorems: [{"id":"ATG29-LEM-01","name":"正測度集合上の補間"},{"id":"ATG29-THM-01","name":"有限素点移送"},{"id":"ATG29-COR-01","name":"有限素点移送の切断版と直線版"}]
 canonical_examples: ["二次の枝の補間","有限素点の合同補正"]
-problem_patterns: ["ATG29-A01","ATG29-A02","ATG29-A03","ATG29-A04","ATG29-B01","ATG29-B02","ATG29-B03","ATG29-C01"]
+problem_patterns: ["ATG29-A01","ATG29-A02","ATG29-A03","ATG29-A04","ATG29-B01","ATG29-B02","ATG29-B03","ATG29-C01","ATG29-C02"]
 past_exam_alignment: []
 integrated_exam_problems: []
-exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+exercise_counts: {"level_a":4,"level_b":3,"level_c":2,"level_d":0}
 estimated_hours: {"reading":8,"exercises":4,"review":3}
