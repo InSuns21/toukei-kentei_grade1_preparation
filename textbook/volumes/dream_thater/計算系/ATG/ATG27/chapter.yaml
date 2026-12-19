@@ -2,7 +2,7 @@ id: "ATG27"
 title: "多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG26","ATG16","ATG5","MMX8","MMX9","ANF2","ANF4","ANF5","ANF11"]
+prerequisites: ["ATG26","ATG16","ATG5","ATG3","MMX8","MMX9","ANF2","ANF3","ANF4","ANF5","ANF11"]
 official_scope: []
 learning_objectives: ["全パラメータに一様な価格上界を確認する","Laurent係数の補間と分母切断から二誤差障壁を証明する","共同分母と局所球の重みを計算する","双対格子を用いて跡乗数の存在条件を導出する"]
 definitions: [{"id":"ATG27-DEF-01","name":"多項式証明書"},{"id":"ATG27-DEF-02","name":"係数列の共同サイズ"}]

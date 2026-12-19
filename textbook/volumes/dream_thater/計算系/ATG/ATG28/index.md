@@ -13,7 +13,7 @@
 <!-- formal-statement-start -->
 > **定理（Archimedes移送）**
 >
-> 上記の $X,w,J,P,g,K,H$ の条件の下で、次の全てを満たす $K$ 係数テンソル $T$（$X$ と同形状、係数列の共同サイズは $H$ 以下）の列は存在しない。
+> $J\to\infty$、非空の共有ラベル積 $X$ の地点集合 $S$ と価格 $w=\mathcal P(X)$ に対し $1\le\Delta(S)\le3$、$\log D_X\le\mathrm{poly}$ とする。$P$ は超多項式的に増大し $\log P\le\mathrm{poly}$、$1/\mathrm{poly}\le g=o(1)$、$q=\lfloor P^{1/10}\rfloor$ とする。数体 $K$ の次数 $r$ と判別式は $\log r,\log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly}$、サイズ上限は $P\le H\le2^{\mathrm{poly}}$ とする。次の全てを満たす $K$ 係数テンソル $T$（$X$ と同形状、係数列の共同サイズは $H$ 以下）の列は存在しない。
 >
 > (i) 全ての埋め込み $\sigma:K\hookrightarrow\mathbb C$ で $\sigma(T)$ は上界 $w+1$ の多項式証明書を持つ。
 >
@@ -41,7 +41,7 @@ $n$ 個のテンソル積に対する Frobenius ノルムは各ノルムの積�
 <!-- formal-statement-start -->
 > **補題（特別な素点での冪の補正）**
 >
-> Archimedes移送定理の条件 (i) と (ii)（またはその合同版）を仮定する。直接近似の場合は $Y=X$、$U=T^{\otimes t}$ とし、合同版の場合は
+> [Archimedes移送](#thm-atg28-transfer) の条件 (i) と (ii)（またはその合同版）を仮定する。直接近似の場合は $Y=X$、$U=T^{\otimes t}$ とし、合同版の場合は
 >
 > $U=\sum_{j=0}^{k}[z^j](T+z(Y-T))^{\otimes t}$
 >
@@ -88,7 +88,7 @@ $g\to0$、$H_0\ge P$ なのでこれも $J^{-\omega(1)}$ です。
 <!-- formal-statement-start -->
 > **補題（選択埋め込みでの低価格積）**
 >
-> Archimedes移送定理の条件 (i)–(iii)（(ii) は合同版でもよい）と特別な素点での冪の補正の $U,k$ を用いる。選択素点上の各埋め込み $\sigma$ で、符号付き積の和 $Z_\sigma$ が存在して
+> [Archimedes移送](#thm-atg28-transfer) の条件 (i)–(iii)（(ii) は合同版でもよい）と [特別な素点での冪の補正](#lem-atg28-truncation) の $U,k$ を用いる。選択素点上の各埋め込み $\sigma$ で、符号付き積の和 $Z_\sigma$ が存在して
 >
 > $\|\sigma(U)-Z_\sigma\|_F\le2^{3tH-g^2tQ}$
 >
@@ -207,7 +207,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（切断階数によるArchimedes移送）**
 >
-> 各目標 $X$ に両側非空の一つの地点切断を固定し、Archimedes移送定理の $\mathcal P$ を全てこの切断での平坦化行列の階数の底2対数に置き換える。$w$ もその対数階数、証明書の上界 $u$ は全複素代入で階数が $2^u$ 以下である条件とする。その他の精度・サイズ・形状・素点の条件はそのままとする。この場合は平坦空間の存在定理なしに同じ排除が成立する。
+> 各目標 $X$ に両側非空の一つの地点切断を固定し、[Archimedes移送](#thm-atg28-transfer) の $\mathcal P$ を全てこの切断での平坦化行列の階数の底2対数に置き換える。$w$ もその対数階数、証明書の上界 $u$ は全複素代入で階数が $2^u$ 以下である条件とする。その他の精度・サイズ・形状・素点の条件はそのままとする。この場合は平坦空間の存在定理なしに同じ排除が成立する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -224,7 +224,7 @@ p(A\otimes B)=p(A)+p(B),\qquad
 p\left(\sum_{j=1}^m A_j\right)\le\max_j p(A_j)+\log m.
 $$
 
-非零スカラー倍と複素共役は階数を変えません。前節までの $U,Z_\sigma,\xi,G,Z,L$ の構成はこれらの演算則以外に価格の特殊な性質を使っていません。
+非零スカラー倍と複素共役は階数を変えません。前節までの $U,Z_\sigma,\xi,G,Z,L$ の構成はこれらの演算則以外に価格の特殊な性質を使っていません。共有ラベル積は成分が0または1なのでノルムの見積もりもそのまま成立します。
 
 [多項式証明書の二誤差障壁](../ATG27/index.md#lem-atg27-obstruction) の実部・丸め・Laurent係数切断・補間の操作をそのまま適用します。整数係数と共役対があるので $Z_0$ は実二進有理数、$G$ は整除された整数のまま。上側の和の係数だけが1になり
 

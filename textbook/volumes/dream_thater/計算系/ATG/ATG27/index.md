@@ -6,9 +6,9 @@
 
 ## 1. パラメータを変えても価格を保つ
 
-地点集合 $S$ 上の複素テンソルについて平面全体の価格の上限を $\mathcal P$ と書きます。[整合的スペクトル価格系](../../MMX/MMX9/index.md#def-mmx9-compatible) の各価格はテンソル積に対して加法的、局所制限に対して単調です。従って $\mathcal P(A\otimes B)\le\mathcal P(A)+\mathcal P(B)$、同一テンソルの冪では $\mathcal P(A^{\otimes n})=n\mathcal P(A)$ です。非零スカラー倍は可逆な局所制限なので価格を変えません。零テンソルの価格は $-\infty$ とします。
+地点集合 $S$ と各地点の空間を固定し、[平面スペクトル価格の上限](../ATG3/index.md#def-atg3-envelope) $\mathcal P(T)=\sup_{H\in\mathscr H}H(T)$ を使います。$\mathscr H$ は複素数体上で平面全体に定義された整合的な価格系の非空な族です。ここでのテンソル積は同じ地点の脚をまとめる積なので、冪を取っても $S$ は変わりません。[整合的スペクトル価格系](../../MMX/MMX9/index.md#def-mmx9-compatible) の各価格はテンソル積に対して加法的、局所制限に対して単調です。従って $\mathcal P(A\otimes B)\le\mathcal P(A)+\mathcal P(B)$、同一テンソルの冪では $\mathcal P(A^{\otimes n})=n\mathcal P(A)$ です。非零スカラー倍は可逆な局所制限なので価格を変えません。零テンソルの価格は $-\infty$ とします。
 
-[平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) から、共有ラベル積 $X=\bigotimes_j D_{R_j}(d_j)$ の価格は
+[平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) から、[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) を掛け合わせた $X=\bigotimes_j D_{R_j}(d_j)$（$R_j$ は共有する地点の集合、$d_j\ge1$ はラベル数、$S=\bigcup_jR_j$） の価格は
 
 $$
 w=\mathcal P(X)=\sum_j\Delta(R_j)\log d_j .
@@ -16,7 +16,7 @@ $$
 
 ここで $\Delta$ は [Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) です。以下 $X$ は非空の共有ラベル積、$1\le\Delta(S)\le3$、全成分数 $D_X$ は $\log D_X\le\mathrm{poly}$ とします。平面では直径は幅以下です（任意の二点を含む集合の幅はその二点の幅以上で、二点の幅は距離です）。
 
-[スペクトル価格の演算則](../../MMX/MMX8/index.md#prop-mmx8-price-rules) の和の評価は、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から
+[和の平面価格上界](../ATG3/index.md#thm-atg3-sum) の評価は、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から
 
 $$
 \mathcal P\left(\sum_{j=1}^m V_j\right)
@@ -42,7 +42,7 @@ $$
 二地点を距離1に置き、行列 $\Phi(a,b)=\begin{pmatrix}a&ab\\1&b\end{pmatrix}$ を考えます。これは列 $(a,1)^\top$ と行 $(1,b)$ の外積なので、任意の代入で非零の単純テンソル（階数1）、価格0です。例えば $a=3/8,b=i$ を代入すると成分は $3/8,3i/8,1,i$ です。全次数は高々2、各成分の係数絶対値和は1、両パラメータの正の対数は0です。従って $u=0$ の条件を全て満たします。これに対し $\operatorname{diag}(1,z)$ は $z=0$ で階数1でも、$z=1$ では二値wireになり価格1です。代入一点での価格だけでは上界0の証明書になりません。
 <!-- definition-example-end -->
 
-配線網を使う場合には局所写像の全成分を変数にして [配線網と階数分解の価格評価](../../MMX/MMX8/index.md#thm-mmx8-network-rank) を適用します。wireの長さ $\ell_e$ と次元 $d_e$ の積算 $\sum_e\ell_e\log d_e$ は変数値に依存しません。次数・係数絶対値和・指定代入の大きさは別に点検します。
+配線網を使う場合には局所写像の全成分を変数にして [配線網と階数分解の価格評価](../../MMX/MMX8/index.md#thm-mmx8-network-rank) を適用します。wireの長さ $\ell_e$ と次元 $d_e$ の積算 $\sum_e\ell_e\log d_e$ は変数値に依存しません。次数・係数絶対値和・指定代入の大きさは別に点検します。非零の単純テンソルの価格が0であるのは、全地点が1次元の積から局所制限で得られ、逆に非零の成分を一つずつ取り出せるためです。
 
 ## 2. Laurent多項式の最低次項を取り出す
 
@@ -83,7 +83,7 @@ $g$ は $1/\mathrm{poly}\le g=o(1)$ を満たす正数とします。$q=\lfloor 
 <!-- formal-statement-start -->
 > **補題（多項式証明書の二誤差障壁）**
 >
-> 第1節の $X,S,w$ と上記の $J,P,g,q,t$ を用いる。全ての固定正整数 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
+> 非空の共有ラベル積 $X$、その地点集合 $S$、価格 $w=\mathcal P(X)$ について $1\le\Delta(S)\le3$、$\log D_X\le\mathrm{poly}$ とする。$J\to\infty$ で $P$ は超多項式的に増大し $\log P\le\mathrm{poly}$、$1/\mathrm{poly}\le g=o(1)$ とする。$q=\lfloor P^{1/10}\rfloor$、固定正整数 $B$ に対し $t=\lceil J^B\rceil$ とする。全ての固定 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
 >
 > $X^{\otimes t}=Z+G+L$、$G\in 2^q\mathbb Z$ が成分ごとに成立し、$\|L\|_F=J^{-\omega(1)}$ とする。
 >
@@ -151,7 +151,7 @@ $$
 
 ## 4. 数体の分母と局所球
 
-次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。局所絶対値は $\mathbb Q$ の標準絶対値を延長し、局所次数の比を $d_v=[K_v:\mathbb Q_{v_0}]/r$ とします。[数体上のスカラーの対数高さ](../ATG5/index.md#def-atg5-scalar-height) と同じ重みで、無限素点の総重みは1です。有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$ とすれば $d_v=ef/r$、$|\pi|_v=p^{-1/e}$ です。
+次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。局所絶対値は $\mathbb Q$ の標準絶対値を延長し、局所次数の比を $d_v=[K_v:\mathbb Q_{v_0}]/r$ とします。[数体上のスカラーの対数高さ](../ATG5/index.md#def-atg5-scalar-height) と同じ重みで、無限素点の総重みは1です。有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$、下の有理素数を $p$ とします。[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) より $d_v=ef/r$ です。[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) の一様化元 $\pi$ には $|\pi|_v=p^{-1/e}$ となる絶対値を使います。
 
 <a id="def-atg27-joint-size"></a>
 
@@ -196,7 +196,7 @@ $K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下で�
 <!-- proof-start -->
 ### 証明
 
-有限球は $c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v}$ で、$2^{R_v}=p^{-n_v/e_v}$ と書けます。共通の非零整数で中心とイデアルを整にし、有限個の素イデアル冪について中国剰余定理を適用します。局所中心は有限商の元で指定でき、$\mathcal O_K/\mathfrak p^n$ とその完備化の同じ商は一致します。従って条件を満たす元 $c$ が存在し、元の尺度に戻した解全体は $c+\mathfrak b$、$\mathfrak b=\prod_v\mathfrak p_v^{n_v}$ です。ノルムは
+有限球は $c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v}$ で、$2^{R_v}=p^{-n_v/e_v}$ と書けます。共通の非零整数 $m_0$ で各球を掛け、全ての有限素点で中心が局所整数、指数が非負になるようにします。非零の指数を持つ有限個の素イデアル冪について中国剰余定理を適用します。局所中心は有限商の元で指定でき、$\mathcal O_K/\mathfrak p^n$ とその完備化の同じ商は一致します。従って整元 $a$ を同時に選べます。$c=a/m_0$ とすると元の有限球に入ります。[Dedekind整域の素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、元の尺度に戻した解全体は $c+\mathfrak b$、$\mathfrak b=\prod_{v\nmid\infty}\mathfrak p_v^{n_v}$ です。分数イデアルのノルムは素イデアル冪の積として負指数にも拡張でき、
 
 $$
 N\mathfrak b=\prod_{v\nmid\infty}p^{f_v n_v}
@@ -205,9 +205,11 @@ $$
 
 無限球の中心から $c$ の各像を引きます。[Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) で実座標をそのまま、複素座標は実部と虚部をそれぞれ $\sqrt2$ 倍した $\mathbb R^r$ に置きます。各無限素点の座標（複素なら二座標）を $2^{R_v}$ で割る対角変換を $D^{-1}$ とし、$\mathfrak b$ の像を変換した格子を $L$ とします。
 
-内積は第二引数の複素座標の共役を介して体の跡に一致します。具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。従って変換前の格子の双対は跡双対イデアル $\mathfrak b^{-1}\mathfrak D_K^{-1}$ の像の複素座標を共役にしたものです。$\mathfrak D_K^{-1}=\{y\in K:\operatorname{Tr}(y\mathcal O_K)\subset\mathbb Z\}$ と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、$\mathfrak b$ はイデアルなので $y\mathfrak b\subset\mathfrak D_K^{-1}$、逆も成立し、双対がこの積になることが分かります。整数基底の跡行列の行列式は判別式なので、双対基底の座標行列はその逆行列、指数は $|\mathrm{disc}(K)|$。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
+[整数環とイデアルの共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume) の格子性は分数イデアルにも非零整数倍して適用できるため、$L$ は全階数の格子です。変換前の像を $L_0$、複素座標を共役にする実線形写像を $C$、Minkowski埋め込みを $j$ とします。内積 $\langle j(x),Cj(y)\rangle$ は体の跡 $\operatorname{Tr}(xy)$ に一致します。具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。$\mathfrak b$ の整数基底 $\beta_1,\ldots,\beta_r$ に関する跡行列 $(\operatorname{Tr}(\beta_i\beta_j))_{ij}$ は有理係数で非退化なので、その逆行列から $\operatorname{Tr}(\beta_i y)=n_i$ を任意の整数列 $(n_i)$ に対して解いた $y\in K$ を得ます。従って $L_0^*$ の全ての元はこの形の $Cj(y)$ です。
 
-$L^*$ では双対の座標は $D$ 倍されます。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より
+大域的な余異なるを $\mathfrak D_K^{-1}=\{y\in K:\operatorname{Tr}(y\mathcal O_K)\subset\mathbb Z\}$ と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、$\mathfrak b$ はイデアルなので $y\mathfrak b\subset\mathfrak D_K^{-1}$、逆も成立します。[非零分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) により $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ と同値です。整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) なので、余異なるの基底の座標行列は $M^{-1}$、$\mathcal O_K$ に対する相対共体積は $|\det M|^{-1}$。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
+
+$L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より
 
 $$
 |N_{K/\mathbb Q}y|\ge (N\mathfrak b\,|\mathrm{disc}(K)|)^{-1}.
