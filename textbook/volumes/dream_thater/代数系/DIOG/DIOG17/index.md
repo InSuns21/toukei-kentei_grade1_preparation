@@ -97,7 +97,21 @@ $$
 \lambda_{D,v}(P)=\log_2\frac{\max_i a_v(x_i)^d}{a_v(G(x))}.
 $$
 
-有限素点で最大座標 $x_j$ を選んだとき、$z_i=x_i/x_j$ と置けば、$G(z)=G(x)/x_j^d$ となります。$\operatorname{ord}_v$ は [一様化元と規格化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) に従い、一様化元の付値を1とする整数値付値です。$e_v,f_v$ は有理素数 $p$ に対する [分岐指数・剰余次数](../../ANF/ANF11/index.md#def-anf11-e-f) とし、$a_v(b)=p^{-\operatorname{ord}_v(b)/e_v}$（$b\ne0$）です。射影点での $G(P)\ne0$ は代表座標での評価が非零という意味です。斉次性により代表の非零スカラー倍でもこの条件は変わりません。
+有限素点で最大座標 $x_j$ を選び、$z_i=x_i/x_j$ と置きます。斉次性から
+
+$$
+G(z)=\frac{G(x)}{x_j^d}
+$$
+
+となります。$\operatorname{ord}_v$ は [一様化元と規格化付値](../../ANF/ANF11/index.md#def-anf11-uniformizer-valuation) に従い、一様化元の付値を1とする整数値付値です。
+
+$e_v,f_v$ は有理素数 $p$ に対する [分岐指数・剰余次数](../../ANF/ANF11/index.md#def-anf11-e-f) とします。絶対値との対応は
+
+$$
+a_v(b)=p^{-\operatorname{ord}_v(b)/e_v}\qquad (b\ne0)
+$$
+
+です。射影点での $G(P)\ne0$ は代表座標での評価が非零という意味です。斉次性により代表の非零スカラー倍でもこの条件は変わりません。
 
 <a id="def-diog17-local-contact"></a>
 
