@@ -4,11 +4,23 @@
 
 [SURG7 の中間次元核の整数格子](../SURG7/index.md#thm-surg7-middle) は、偶数次元の法写像の問題を一つの自由整数格子に集約しました。[偶数次元の二次L群](../SURG9/index.md#def-surg9-lgroup) では双曲平面を加えても変わらない類を作りました。核が残っている写像でも、核が双曲平面だけなら、適切な手術で消せることが期待されます。
 
-本講では閉連結向き付き単連結な滑らかな $n$ 次元多様体 $M,X$、$n\ge6$ と [次数1法写像](../SURG6/index.md#def-surg6-normal-map) $(f,b,\xi)$ を対象にします。法コボルディックとは二つの法写像が境界に現れるコボルディズム上の写像と安定法同型を持つことです。
+本講では閉連結向き付き単連結な滑らかな $n$ 次元多様体 $M,X$、$n\ge6$ と [次数1法写像](../SURG6/index.md#def-surg6-normal-map) $(f,b,\xi)$ を対象にします。二つの法写像が法コボルディックである条件は [法不変量の定義](../SURG6/index.md#def-surg6-invariant) で学びました。
 
-具体的には $W$ の境界を $-M\sqcup M'$ とし、$F:W\to X\times I$ が両端の写像を延長し、$\operatorname{pr}_X^*\xi$ に対応する安定法同型が両端と適合します。
+ここでは $I=[0,1]$、$\operatorname{pr}_X:X\times I\to X$ は時間座標を忘れる射影です。向き付きコボルディズム $W$ の境界を $-M\sqcup M'$（入口の向きを反転）とし、対の写像 $F:W\to X\times I$ が両端の写像を延長します。標的上の束を $\operatorname{pr}_X^*\xi$ とする場合には安定法同型 $\nu_W\simeq F^*\operatorname{pr}_X^*\xi$ が両端と適合し、端のカラーでは積になり、相対基本類について
 
-手術で核を消し切れるかどうかを、一つの群の元で判定したいと考えます。偶数次元では低次手術の後に中間核が現れ、奇数次元では中間付近の核を formation で記録するという [L群の区別](../SURG9/index.md#thm-surg9-period) が必要になります。
+$$
+F_*[W,\partial W]=[X\times I,X\times\partial I]
+$$
+
+が成立することも必要です。
+
+手術で核を消し切れるかどうかを、一つの群の元で判定したいと考えます。偶数次元 $n=2k$ では [中間次元未満の法手術](../SURG7/index.md#thm-surg7-low) により $k$ 連結な写像 $g:N\to X$ に変更できます。ここで $k$ 連結とはホモトピー群の誘導写像が次数 $i<k$ で同型、次数 $k$ で全射になることです。整数ホモロジーの中間核を
+
+$$
+K=K_k(g)=\ker(g_*:H_k(N;\mathbb Z)\to H_k(X;\mathbb Z))
+$$
+
+と書きます。[中間次元核の整数格子](../SURG7/index.md#thm-surg7-middle) と [整数格子の二次精密化](../SURG8/index.md#def-surg8-quadratic) から、法データに由来する非退化二次形式 $(K,\lambda,\mu)$ が得られます。奇数次元では中間付近の核を二次 formation（非退化二次形式と二つのラグランジュ部分群を指定したもの）で記録します。偶奇で異なる安定化を用いることは [L群の計算](../SURG9/index.md#thm-surg9-period) につながります。
 
 <a id="def-surg10-obstruction"></a>
 
@@ -17,7 +29,7 @@
 > 閉連結向き付き単連結滑らかな $n$ 次元多様体間の次数1法写像 $(f,b,\xi)$ に対し、Wall の手術障害 $\sigma(f,b)\in L_n(\mathbb Z)$ を次のように取る。$n=2k\ge6$ では低次の法手術で $k$ 連結に変更した法写像の中間次元核の非退化二次形式の安定同値類とする。$n=2k+1\ge7$ では中間次元付近の二次 formation の安定コボルディズム類を取る。これらの構成と法コボルディズムによる不変性は Wall の手術理論の定理である。
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-surg10-obstruction -->
-**定義の確認**：$S^n$ の恒等写像に標準の安定法同型を選ぶと次数は1で、すべてのホモロジー核は零です。偶数次元で中間核の二次形式は零階数なので障害は零です。奇数次元でも [単連結L群の計算](../SURG9/index.md#thm-surg9-period) により属する群自体が零です。
+**定義の確認**：$M=X=S^n$（$n\ge6$）とします。閉連結向き付き滑らかな単連結多様体であり、$f=\operatorname{id}_{S^n}$ は基本類を保つので次数1です。$\xi=\nu_{S^n}$ とし、$b$ を恒等安定法同型に取れば [次数1法写像](../SURG6/index.md#def-surg6-normal-map) になります。恒等写像は全てのホモトピー群で同型なので低次手術を要しません。全ての整数ホモロジーの誘導写像も恒等で、核は零です。偶数次元では零群上の唯一の二次形式が整数双対 $0$ への同型を与えるため非退化で、[偶数次元の二次L群](../SURG9/index.md#def-surg9-lgroup) の零類です。奇数次元でも [単連結L群の計算](../SURG9/index.md#thm-surg9-period) により属する群自体が零です。
 <!-- definition-example-end -->
 
 
@@ -25,7 +37,7 @@
 
 ## 2. 偶数次元の障害の計算
 
-偶数次元 $2k$ の法写像を [中間次元未満の法手術](../SURG7/index.md#thm-surg7-low) によって $k$ 連結に変更したものを $g:N\to X$ と書きます。$k$ が偶数なら $n$ は4の倍数です。閉向き付き $4j$ 次元多様体 $Y$ の符号数 $\operatorname{sign}(Y)$ はその中間次元実交叉形式の符号数です。$k$ が奇数なら中間核の二次精密化の Arf が必要になります。
+偶数次元 $2k$ の法写像を [中間次元未満の法手術](../SURG7/index.md#thm-surg7-low) によって $k$ 連結に変更したものを $g:N\to X$ と書きます。$k$ が偶数なら $n$ は4の倍数です。閉向き付き $4j$ 次元多様体 $Y$ の符号数 $\operatorname{sign}(Y)$ はその中間次元実交叉形式の符号数です。$k$ が奇数なら $Q_{-1}=\mathbb Z/2$ への精密化 $\mu$ を使います。[奇数中間次元の二次精密化の座標表示](../SURG8/index.md#thm-surg8-odd) により $\mu(x+2y)=\mu(x)$ なので、$q([x])=\mu(x)$ と置くことで $K/2K$ 上の精密化 $q$ を得ます（ここで $[x]$ は $x$ の剰余類です）。この $q$ の [Arf不変量](../SURG8/index.md#def-surg8-arf) が必要になります。
 
 <a id="thm-surg10-even"></a>
 
@@ -42,11 +54,56 @@ $$
 <!-- proof-start -->
 ### 証明
 
-法コボルディズムによる障害の不変性から $\sigma(f,b)=\sigma(g,b')=[K,\lambda,\mu]$ です。[単連結L群の計算](../SURG9/index.md#thm-surg9-period) を適用すると $n=4j$ では座標は $\operatorname{sign}(\lambda)/8$、$n=4j+2$ では前講の有限体へ降りた精密化の Arf になります。
+変更後の法同型を $b'$ と書きます。[手術障害](#def-surg10-obstruction) の法コボルディズム不変性により、$L_n(\mathbb Z)$ における等式
 
-対称の場合、[次数1写像の中間ホモロジー核の直交分解](../SURG4/index.md#thm-surg4-degree-one-kernel) により実交叉形式は $N$ の中で $X$ の引き上げと $K\otimes\mathbb R$ の直交和です。正負の指数はそれぞれ直和で足されるので $\operatorname{sign}(\lambda)=\operatorname{sign}(N)-\operatorname{sign}(X)$ です。
+$$
+\sigma(f,b)=\sigma(g,b')=[K,\lambda,\mu]
+$$
 
-さらに $M,N$ は向き付きコボルディックなので符号数が一致します。この不変性は向き付きコボルディズム上の符号数の不変性という外部定理を用います。理由は境界 $Y=-M\sqcup N$ の実中間ホモロジーからコボルディズム内部へ送る写像の核が自分自身の直交補になるためです（Poincaré–Lefschetz 双対性と対の長完全列）。非退化対称実形式にこの部分空間があれば双曲平面の直和に分解でき、符号数は零です。従って $-\operatorname{sign}(M)+\operatorname{sign}(N)=0$。以上を代入すると主張の式です。
+を得ます。右辺の角括弧は二次形式の安定同値類を表します。[単連結L群の計算](../SURG9/index.md#thm-surg9-period) を適用すると $n=4j$ では座標は $\operatorname{sign}(\lambda)/8$、$n=4j+2$ では前講の有限体へ降りた精密化の Arf になります。
+
+対称の場合、$g$ は次数1なので [次数1写像の中間ホモロジー核の直交分解](../SURG4/index.md#thm-surg4-degree-one-kernel) を $g:N\to X$ に適用し、実係数へ拡張すると
+
+$$
+H_k(N;\mathbb R)=sH_k(X;\mathbb R)\oplus(K\otimes\mathbb R)
+$$
+
+を得ます。$s=D_Ng^*D_X^{-1}$ は Poincaré 双対写像 $D_N,D_X$ を使った分裂です。第一因子は $X$ の中間交叉形式と同型です。各因子を正負の平方項に対角化した基底を合わせると、正負の指数はそれぞれ直和で足されるので
+
+$$
+\operatorname{sign}(N)=\operatorname{sign}(X)+\operatorname{sign}(\lambda)
+$$
+
+となります。
+
+さらに $M,N$ は向き付きコボルディックです。符号数のコボルディズム不変性の根拠を確認します。$W$ は次元 $2k+1$、境界は $Y=-M\sqcup N$ であり、$i:Y\hookrightarrow W$ は包含写像とします。以下のホモロジー・コホモロジーは実係数です。[相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) から
+
+$$
+U=\ker(i_*:H_k(Y)\to H_k(W))
+=\operatorname{im}(\partial:H_{k+1}(W,Y)\to H_k(Y))
+$$
+
+です。境界をもつ多様体の Poincaré–Lefschetz 双対性（外部入力）により $H_{k+1}(W,Y)$ は $H^k(W)$ に対応し、境界写像 $\partial$ は境界への制限 $i^*:H^k(W)\to H^k(Y)$ に符号を除いて対応します。$Y$ の [Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality) の写像を $D_Y$ とすると
+
+$$
+U=D_Y(\operatorname{im} i^*)
+$$
+
+です。境界の交叉形式 $\lambda_Y$ について、$v\in H_k(Y)$ と $a\in H^k(W)$ を取ると
+
+$$
+\lambda_Y(v,D_Y i^*a)=\langle i^*a,v\rangle
+=\langle a,i_*v\rangle
+$$
+
+です。実係数の評価はホモロジーとその双対の間の完全なペアリングなので、全ての $a$ に対して右辺が零となる条件は $i_*v=0$ です。従って $U^\perp=U$。非退化対称実形式でこの条件が成立すれば $\dim U=\dim H_k(Y)/2$ です。$U$ の基底とその交叉双対を選ぶと交叉行列は $\begin{pmatrix}0&I\\I&A\end{pmatrix}$ となり、双対側の基底を $A/2$ だけ $U$ 方向に補正すれば $A$ が零になります。各双曲平面の固有値は $1,-1$ で符号数は零です。従って
+
+$$
+0=\operatorname{sign}(Y)
+=-\operatorname{sign}(M)+\operatorname{sign}(N).
+$$
+
+以上から $\operatorname{sign}(\lambda)=\operatorname{sign}(M)-\operatorname{sign}(X)$ を得て、8で割れば主張の式です。
 <!-- proof-end -->
 
 
@@ -54,7 +111,7 @@ $$
 
 ## 3. 代数的な核の消去を追跡する
 
-零障害は安定同値類が零であることです。安定化後に双曲平面の直交和を得ると、そのラグランジュ部分群に沿って一つずつ核を減らす計算ができます。まずこの計算を幾何的な実現から分離します。
+零障害は [偶数次元の二次L群](../SURG9/index.md#def-surg9-lgroup) における安定同値類が零であることです。$H_\varepsilon^s$ は双曲平面 $H_\varepsilon$ の $s$ 個の直交和を表し、$s=0$ の場合は零階数形式です。安定化後の双曲基底を $e_i,f_i$（$1\le i\le s$）と書くと、交叉は $\lambda(e_i,f_j)=\delta_{ij}$、$\lambda(f_i,e_j)=\varepsilon\delta_{ij}$ で、同じ種類の基底間の交叉は零です。[ラグランジュ部分群](../SURG9/index.md#def-surg9-lagrangian) の一部 $U_1=\mathbb Ze_1$ に沿って一つずつ核を減らす計算ができます。直交商 $U_1^\perp/U_1$ とは $U_1$ と直交する元を $U_1$ の元の違いで同一視した群です。まずこの計算を幾何的な実現から分離します。
 
 <a id="thm-surg10-reduction"></a>
 
@@ -70,7 +127,14 @@ $$
 $$
 U_1^\perp=\mathbb Ze_1\oplus\bigoplus_{i=2}^s(\mathbb Ze_i\oplus\mathbb Zf_i).
 $$
-商では第一項が消えます。$v,w\in U_1^\perp$ と $u,u'\in U_1$ に対し $\lambda(v+u,w+u')=\lambda(v,w)$ です。交差項は直交条件と $\varepsilon$ 対称性によって零です。精密化も $\mu(v+u)=\mu(v)+\mu(u)+[\lambda(v,u)]=\mu(v)$ なので良定義です。残った基底の行列と精密化は元の第2平面以降と一致し、単模性も保たれます。階数は $2s$ から $2(s-1)$ へ減ります。これを繰り返し $s=0$ に達します。
+商では第一項が消えます。$v,w\in U_1^\perp$ と $u,u'\in U_1$ に対し
+
+$$
+\lambda(v+u,w+u')=\lambda(v,w)+\lambda(u,w)+\lambda(v,u')+\lambda(u,u')
+=\lambda(v,w)
+$$
+
+です。後の三項は直交条件と $\varepsilon$ 対称性によって零です。精密化も $\mu(v+u)=\mu(v)+\mu(u)+[\lambda(v,u)]=\mu(v)$ なので良定義です。商の元は $e_i,f_i$（$2\le i\le s$）の剰余類で一意に表示できます。残った基底の交叉行列は元の第2平面以降のブロックと一致し、精密化も $\mu(v)=[\sum_{i=2}^s a_i b_i]$ です。各ブロックの行列式が $-\varepsilon=\pm1$ なので積も $\pm1$、整数双対への同型が保たれます。階数は $2s$ から $2(s-1)$ へ減ります。これを繰り返し $s=0$ に達します。
 <!-- proof-end -->
 
 
@@ -136,12 +200,12 @@ $$
 
 - Level: A
 
-8次元の次数1法写像で $\operatorname{sign}M=24,\operatorname{sign}X=8$ とします。障害の整数座標を求めてください。
+閉連結向き付き単連結滑らかな8次元多様体間の次数1法写像で $\operatorname{sign}(M)=24,\operatorname{sign}(X)=8$ とします。障害の整数座標を求めてください。
 
 <!-- solution-start -->
 **詳細解答**
 
-[偶数次元障害の検出](#thm-surg10-even) によって $(24-8)/8=2$。非零なので法コボルディックなホモトピー同値は存在しません。
+[偶数次元障害の検出](#thm-surg10-even) によって $(24-8)/8=2$。非零なので [単連結手術障害定理](#thm-surg10-wall) により法コボルディックなホモトピー同値は存在しません。
 <!-- solution-end -->
 
 <a id="ex-surg10-a03"></a>
@@ -164,12 +228,12 @@ $$
 
 - Level: A
 
-$f\circ e$ が零ホモトピックであることだけで法手術が許されるといえますか。
+球面の埋め込み $e:S^p\to M$ と次数1法写像の基底写像 $f:M\to X$ を取ります。$f\circ e$ が零ホモトピックであることだけで法手術が許されるといえますか。
 
 <!-- solution-start -->
 **詳細解答**
 
-円板写像 $h$ は $f\circ e$ を延長しますが、ハンドルを取り付けるには実際の法標構が必要です。さらに既存の安定法同型がハンドル上に延長する必要があります。[中間次元未満の法手術](../SURG7/index.md#thm-surg7-low) では低次の安定範囲がその延長を助けますが、中間次元では核の精密化を調べます。
+零ホモトピーにより円板写像 $h:D^{p+1}\to X$ を取り、境界上で $h|_{S^p}=f\circ e$ とできます。ただしハンドルを取り付けるには [埋め込み球面の手術可能性](../SURG3/index.md#thm-surg3-framed-criterion) の実際の法標構が必要です。さらに既存の安定法同型がハンドル上に延長する必要があります。[中間次元未満の法手術](../SURG7/index.md#thm-surg7-low) では低次の安定範囲がその延長を助けますが、中間次元では核の精密化を調べます。
 <!-- solution-end -->
 
 <a id="ex-surg10-b01"></a>
@@ -192,7 +256,7 @@ $v=\sum(a_ie_i+b_if_i)$ について $\lambda(e_1,v)=b_1$ なので $U_1^\perp=\
 
 - Level: B
 
-6次元の法写像が3連結で、中間核の整数交代形式が標準平面2個、精密化の基底値が $(1,1,0,0)$ とします。障害と消去可能性を答えてください。
+本講の仮定を満たす6次元の次数1法写像が3連結で、中間核の整数交代形式が標準平面2個、順序付き基底 $(e_1,f_1,e_2,f_2)$ における精密化の値が $(1,1,0,0)$ とします。障害と消去可能性を答えてください。
 
 <!-- solution-start -->
 **詳細解答**
@@ -220,12 +284,12 @@ $v=\sum(a_ie_i+b_if_i)$ について $\lambda(e_1,v)=b_1$ なので $U_1^\perp=\
 
 - Level: C
 
-8次元の単連結法写像を4連結にしたところ、核が $E_8\oplus(-E_8)$ となったとします。障害、代数的消去の回数、幾何的実現に必要な追加の論証、最終的な結論を説明してください。
+本講の仮定を満たす8次元の次数1法写像を4連結にしたところ、核の二次形式が $E_8\oplus(-E_8)$ となったとします。障害、代数的消去の回数、幾何的実現に必要な追加の論証、最終的な結論を説明してください。
 
 <!-- solution-start -->
 **詳細解答**
 
-[単連結L群の計算](../SURG9/index.md#thm-surg9-period) により $(8-8)/8=0$。[ラグランジュ部分群からの双曲分解](../SURG9/index.md#thm-surg9-split) と SURG9 の対角部分群の例から階数16の核は双曲平面8個に分解します。[双曲核の逐次消去](#thm-surg10-reduction) による代数的な商は各回階数を2減らすので8回で零です。ただし格子の基底だけでは実際の埋め込みや法標構の存在を示していません。中間次元の球面代表・法標構・交叉の除去・法同型の延長は [単連結手術障害定理](#thm-surg10-wall) の幾何的入力により保証され、必要な安定化を含む実際の手術の回数を8と断定はできません。結論は法コボルディックなホモトピー同値の存在であって、元の写像のホモトピー同値性や微分同相性ではありません。
+[単連結L群の計算](../SURG9/index.md#thm-surg9-period) により $(8-8)/8=0$。[ラグランジュ部分群からの双曲分解](../SURG9/index.md#thm-surg9-split) と [対角部分群の計算](../SURG9/index.md#ex-surg9-c01) から階数16の核は双曲平面8個に分解します。[双曲核の逐次消去](#thm-surg10-reduction) による代数的な商は各回階数を2減らすので8回で零です。ただし格子の基底だけでは実際の埋め込みや法標構の存在を示していません。中間次元の球面代表・法標構・交叉の除去・法同型の延長は [単連結手術障害定理](#thm-surg10-wall) の幾何的入力により保証され、必要な安定化を含む実際の手術の回数を8と断定はできません。結論は法コボルディックなホモトピー同値の存在であって、元の写像のホモトピー同値性や微分同相性ではありません。
 <!-- solution-end -->
 
 ## 6. まとめ
