@@ -55,7 +55,7 @@ $$
 
 ## 2. ブースト応答から面積を変える行列要素を探す
 
-面積基底でブースト $U_\eta=e^{i\eta S/(2\pi)}$ を計算します。$P_j=E_S(\{s_j\})$ と書くと、任意の有界作用素 $R$ のブロックは
+[AQG33の面積による一定ブーストの量子表現](../AQG33/index.md#prop-aqg33-boost-representation)を使い、面積基底でブースト $U_\eta=e^{i\eta S/(2\pi)}$ を計算します。$P_j=E_S(\{s_j\})$ と書くと、任意の有界作用素 $R$ のブロックは
 
 $$
 P_k U_\eta R U_\eta^\dagger P_j
