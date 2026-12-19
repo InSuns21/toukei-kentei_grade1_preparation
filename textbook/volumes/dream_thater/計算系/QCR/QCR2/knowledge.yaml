@@ -1,0 +1,73 @@
+chapter: QCR2
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR1, FFT1, NT7, MCR23]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.quantum-fourier-transform
+    name: "量子Fourier変換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子Fourier変換）"]
+    requires: [finite-fourier.cyclic-transform, quantum-cryptography.quantum-circuit]
+  - id: quantum-cryptography.qft-unitary
+    name: "量子Fourier変換のユニタリ性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（量子Fourier変換のユニタリ性）"]
+    requires: [quantum-cryptography.quantum-fourier-transform, finite-fourier.cyclic-character-orthogonality]
+  - id: quantum-cryptography.qft-circuit
+    name: "量子Fourier変換の回路分解"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（量子Fourier変換の回路分解）"]
+    requires: [quantum-cryptography.qft-unitary]
+  - id: quantum-cryptography.phase-estimation
+    name: "量子位相推定"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子位相推定）"]
+    requires: [quantum-cryptography.qft-unitary, quantum-cryptography.quantum-circuit]
+  - id: quantum-cryptography.phase-estimation-distribution
+    name: "位相推定の測定確率と近接保証"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（位相推定の測定確率と近接保証）"]
+    requires: [quantum-cryptography.phase-estimation]
+  - id: quantum-cryptography.order-spectrum
+    name: "剰余乗算の位相と位数"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（剰余乗算の位相と位数）"]
+    requires: [number-theory.unit-group, algebra.element-order, finite-fourier.cyclic-character-orthogonality]
+  - id: quantum-cryptography.small-denominator-recovery
+    name: "連分数による小分母復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（連分数による小分母復元）"]
+    requires: [number-theory.convergent-fraction, number-theory.convergent-determinant]
+  - id: quantum-cryptography.order-recovery
+    name: "2標本による位数復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（2標本による位数復元）"]
+    requires: [quantum-cryptography.phase-estimation-distribution, quantum-cryptography.order-spectrum, quantum-cryptography.small-denominator-recovery]
+  - id: quantum-cryptography.order-factor-extraction
+    name: "位数からの因数抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（位数からの因数抽出）"]
+    requires: [quantum-cryptography.order-spectrum, number-theory.modular-inverse-criterion, cryptography.integer-factorization-problem]
+  - id: quantum-cryptography.shor-base-success
+    name: "奇合成数に対する基数選択の成功率"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（奇合成数に対する基数選択の成功率）"]
+    requires: [quantum-cryptography.order-factor-extraction, number-theory.constructive-crt, number-theory.primitive-root-prime-power]
+
+  - id: quantum-cryptography.discrete-log-phase-recovery
+    name: "位相対による離散対数の復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（位相対による離散対数の復元）"]
+    requires: [cryptography.discrete-logarithm-problem, quantum-cryptography.phase-estimation-distribution, quantum-cryptography.order-recovery]

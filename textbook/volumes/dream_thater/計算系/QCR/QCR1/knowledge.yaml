@@ -1,0 +1,54 @@
+chapter: QCR1
+scope: dream-theater
+coverage: complete
+prerequisites: [QINF5, MCR4, CPLX18]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.quantum-circuit
+    name: "ユニタリ量子回路"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ユニタリ量子回路）"]
+    requires: [quantum.composite-system, quantum.computational-basis]
+  - id: quantum-cryptography.query-model
+    name: "古典問い合わせと量子問い合わせ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（古典問い合わせと量子問い合わせ）"]
+    requires: [quantum-cryptography.quantum-circuit]
+  - id: quantum-cryptography.oracle-unitarity
+    name: "排他的論理和オラクルのユニタリ性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（排他的論理和オラクルのユニタリ性）"]
+    requires: [quantum-cryptography.query-model]
+  - id: quantum-cryptography.phase-kickback
+    name: "位相キックバック"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（位相キックバック）"]
+    requires: [quantum-cryptography.query-model]
+  - id: quantum-cryptography.qpt
+    name: "量子多項式時間判定者"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子多項式時間判定者）"]
+    requires: [quantum-cryptography.quantum-circuit]
+  - id: quantum-cryptography.bqp
+    name: "有界誤り量子多項式時間 BQP"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有界誤り量子多項式時間 BQP）"]
+    requires: [quantum-cryptography.qpt]
+  - id: quantum-cryptography.amplification
+    name: "独立反復による量子判定の誤り低減"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立反復による量子判定の誤り低減）"]
+    requires: [quantum-cryptography.bqp]
+  - id: quantum-cryptography.quantum-indistinguishability
+    name: "古典分布の量子計算量的識別不可能性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（古典分布の量子計算量的識別不可能性）"]
+    requires: [quantum-cryptography.qpt, cryptography.negligible-function, cryptography.distinguishing-advantage]

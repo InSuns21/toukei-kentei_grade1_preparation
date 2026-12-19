@@ -1,0 +1,28 @@
+id: QCR1
+title: "量子回路・量子敵対者"
+volume: foundations
+status: supplementary
+prerequisites: [QINF5, MCR4, CPLX18]
+official_scope: []
+learning_objectives:
+  - 少数のユニタリゲートを組み合わせて計算基底測定の確率を導出できる
+  - 古典問い合わせと量子問い合わせを区別し可逆なオラクルを構成できる
+  - 位相キックバックと干渉による問い合わせの差を証明できる
+  - 一様量子多項式時間とBQPの資源および正答条件を説明できる
+  - 独立反復と量子計算量的識別不可能性を評価できる
+definitions:
+  - { id: QCR1-DEF-01, name: "ユニタリ量子回路" }
+  - { id: QCR1-DEF-02, name: "古典問い合わせと量子問い合わせ" }
+  - { id: QCR1-DEF-03, name: "量子多項式時間判定者" }
+  - { id: QCR1-DEF-04, name: "有界誤り量子多項式時間 BQP" }
+  - { id: QCR1-DEF-05, name: "古典分布の量子計算量的識別不可能性" }
+theorems:
+  - { id: QCR1-THM-01, name: "排他的論理和オラクルのユニタリ性" }
+  - { id: QCR1-THM-02, name: "位相キックバック" }
+  - { id: QCR1-THM-03, name: "独立反復による量子判定の誤り低減" }
+canonical_examples: [Hadamard回路, 制御NOT, 可逆AND, Deutschの手続き, 二世界ゲーム]
+problem_patterns: [QCR1-A01, QCR1-A02, QCR1-A03, QCR1-A04, QCR1-B01, QCR1-B02, QCR1-B03, QCR1-B04, QCR1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
