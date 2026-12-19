@@ -12,6 +12,7 @@ learning_objectives:
   - 零モードと境界条件を含む適用条件を説明する
 definitions:
   - { id: AQG42-DEF-01, name: "正のスペクトルの熱トレース" }
+  - { id: AQG42-DEF-02, name: "Laplace 型作用素" }
 theorems:
   - { id: AQG42-PROP-01, name: "二次揺らぎと測度付き行列式" }
   - { id: AQG42-PROP-02, name: "補助変数の消去と二次形式" }
