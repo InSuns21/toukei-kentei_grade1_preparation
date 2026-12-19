@@ -45,7 +45,7 @@
 | WebGL2・OpenGL系リアルタイムCG／GPUプログラミング | [DREAM_THEATER_WEBGL_OPENGL_GRAPHICS_PROGRAMMING_PLAN.md](../plans_progress/DREAM_THEATER_WEBGL_OPENGL_GRAPHICS_PROGRAMMING_PLAN.md)（WGL1〜20・全20講確定、進行中。座標・shader・陰影・FBO・GPGPUと共通の編集実行ラボを担当。FCGと共有） |
 | Navier--Stokes millennium problem への専門ルート | `DREAM_THEATER_NAVIER_STOKES_MILLENNIUM_PLAN.md` |
 | 整数論・Diophantine近似・解析的整数論・楕円曲線・モジュラー形式の5科目間の履修ルート | [完了済みの整数論横断ルート](../plan_done/DREAM_THEATER_NUMBER_THEORY_MODULARITY_ROUTE_PLAN.md)（楕円関数は既存 `CA8` / `CA9` を再利用） |
-| 代数的整数論・岩澤理論・保型形式と、認証済みRH／Dirichlet GRH形式証明の数学的再構成（現行計118講） | [横断ルート](DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)、[ANF22講（完了）](../plan_done/DREAM_THEATER_ALGEBRAIC_NUMBER_THEORY_CLASS_FIELD_THEORY_PLAN.md)、[IWA20講（完了）](../plan_done/DREAM_THEATER_IWASAWA_THEORY_PLAN.md)、[AFR24講（完了）](../plan_done/DREAM_THEATER_AUTOMORPHIC_FORMS_REPRESENTATIONS_PLAN.md)、[RHP52講（34講実装済・18講planned）](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)。Lean/Mathlibおよび独立kernelの11/21〜22認証を前提に、Adriazola 11/24版の§18.7の責務と12/11までの新文献・Lean対応をRHPで分けて検証する。講数は証明論証単位に応じ増減可能。 |
+| 代数的整数論・岩澤理論・保型形式と、認証済みRH／Dirichlet GRH形式証明の数学的再構成（現行計122講） | [横断ルート](DREAM_THEATER_IWASAWA_AUTOMORPHIC_RH_ROUTE_PLAN.md)、[ANF22講（完了）](../plan_done/DREAM_THEATER_ALGEBRAIC_NUMBER_THEORY_CLASS_FIELD_THEORY_PLAN.md)、[IWA20講（完了）](../plan_done/DREAM_THEATER_IWASAWA_THEORY_PLAN.md)、[AFR24講（完了）](../plan_done/DREAM_THEATER_AUTOMORPHIC_FORMS_REPRESENTATIONS_PLAN.md)、[RHP56講（52講実装済・4講planned）](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)。Lean/Mathlibおよび独立kernelの11/21〜22認証を前提に、Adriazola 11/24版の§18.7の責務と12/11までの新文献・Lean対応をRHPで分けて検証する。講数は証明論証単位に応じ増減可能。 |
 | 円積問題の2科目（古典作図SQC1〜7・Tarski等分解SQC8〜12）の履修ルート | [完了済みの円積問題横断ルート](../plan_done/DREAM_THEATER_CIRCLE_SQUARING_COURSE_PLAN.md)（SQC1–SQC12、独立科目。指数値の超越性の完全証明はTRN） |
 | オリガミクス・計算折り紙（ORI1〜30） | [進行中のORI計画](../plans_progress/DREAM_THEATER_ORIGAMICS_MATHEMATICAL_ORIGAMI_PLAN.md)（ORI1完成、ORI2以降とSVG動画は未完了。定規・コンパスの作図不可能性はSQC/FLDを正本とする） |
 | 超越数論Ⅰ・Hermiteの $e$ の超越性・Hermite–Lindemann・Lindemann–Weierstrass | `DREAM_THEATER_TRANSCENDENTAL_NUMBER_THEORY_I_PLAN.md`（TRN1–TRN14、独立科目。Liouville定理・Liouville数は整数論ルート `NDA6` が正本） |
@@ -111,7 +111,7 @@
 
 ### 算術テンソル幾何・超越数論（2026-12-15追加）
 
-新規2系列・全176講（ATG1–2実装、SCH設計確定・未着手）。TSP/VNP/MMX/FFTの幾何的スペクトル理論・TRNの古典超越数論は既存正本を再利用する。ATGは二誤差下界・数体間移送・アデール比較とHodgeフィルトレーションを、SCHは古典超越数論の発展・周期モノドロミー・複素/p進Schanuel・奇数ゼータ値・Mumford–Tate・Leopoldt/Gross–Kuz'minの証明研究を所有する。
+ATG・SCHの2系列・全176講（ATG進行中、SCH設計済み・未着手）。TSP/VNP/MMX/FFTの幾何的スペクトル理論・TRNの古典超越数論は既存正本を再利用する。ATGは二誤差下界・数体間移送・アデール比較とHodgeフィルトレーションを、SCHは古典超越数論の発展・周期モノドロミー・複素/p進Schanuel・奇数ゼータ値・Mumford–Tate・Leopoldt/Gross–Kuz'minの証明研究を所有する。
 
 | 系列 | PLAN | 講数 |
 |---|---|---:|
@@ -132,3 +132,14 @@ SCH1–20はATGと並行履修可能。周期研究部分はATGの必要結果�
 | ZP | [混合Shimura多様体・有効Zilber–Pink](DREAM_THEATER_ZILBER_PINK_MIXED_SHIMURA_PLAN.md) | 36 | ZP1–36 |
 
 ABC1–28の直接証明はVJTの結論に依存せず、ABC29–32の有効版はVJTの必要定理を利用する。IUTとAlpöge版は比較・証拠査定であり別証明全体の再構成は範囲外。family 383の外部検証には未合格・未完の項目があり、各PLANで区別する。
+
+
+### 算術テンソル幾何の発展とERH・Artin正則性（2026-12-19）
+
+| 系列 | PLAN | 講数 | 責務・着手条件 |
+|---|---|---:|---|
+| ERH | [OpenAI ERH証明](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md) | 60 | family 384のP/U/L。ERH1–13は数論基盤、ERH14以降はATG1–40の必要部分。ATG後半を必修にしない |
+| ATX | [同時アデール比較・絶対スペクトル高さ](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md) | 48 | 12/14版の一般理論。ATG1–40・DIOG23–28の必要部分から分岐し、応用系列に依存しない |
+| AHL | [Artin正則性とFrobenius相関](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md) | 24 | Liuの二経路と12/16検証の別形式版、ATXの濾過jet体積比較を応用 |
+
+3系列132講は設計のみ。初回着手時に各manifestを初期化する。RHP56講は保型経路の正本、ATG76講は変更せず、ERH/AHLの全講をRHPの必修にしない。ATXはSCHやABC/VJTの既存依存を自動的に増やさない。
