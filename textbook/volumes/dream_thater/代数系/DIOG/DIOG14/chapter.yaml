@@ -1,0 +1,22 @@
+id: DIOG14
+title: "JacobianとAbel多様体のMordell–Weil定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG13, DIOG7, EC6]
+official_scope: []
+learning_objectives:
+  - "次数0の因子類とJacobianへの点の写像を理解する"
+  - "2倍写像と有限平方類を用いて弱Mordell–Weil定理を導く"
+  - "正準高さを用いる降下法から有限生成性を証明する"
+  - "有限生成性と曲線上の有理点の有限性を区別する"
+definitions:
+  - { id: DIOG14-DEF-01, name: "曲線のJacobian" }
+theorems:
+  - { id: DIOG14-THM-01, name: "Abel多様体の弱Mordell–Weil定理" }
+  - { id: DIOG14-THM-02, name: "Abel多様体のMordell–Weil定理" }
+canonical_examples: ["楕円曲線の因子類","2倍商","高さ降下"]
+problem_patterns: [DIOG14-A01, DIOG14-A02, DIOG14-A03, DIOG14-A04, DIOG14-B01, DIOG14-B02, DIOG14-B03, DIOG14-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
