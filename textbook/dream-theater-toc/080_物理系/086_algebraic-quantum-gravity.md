@@ -45,3 +45,5 @@
 42. [AQG42 1ループ行列式と熱核](textbook/volumes/dream_thater/物理系/AQG/AQG42/index.md)
 43. [AQG43 Schwarzschild固定質量の対数補正](textbook/volumes/dream_thater/物理系/AQG/AQG43/index.md)
 44. [AQG44 空間トポロジー・零状態・ER=EPR](textbook/volumes/dream_thater/物理系/AQG/AQG44/index.md)
+45. [AQG45 古典解の再現](textbook/volumes/dream_thater/物理系/AQG/AQG45/index.md)
+46. [AQG46 重力子揺らぎと1ループ逆反応](textbook/volumes/dream_thater/物理系/AQG/AQG46/index.md)

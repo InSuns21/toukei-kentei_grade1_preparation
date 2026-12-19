@@ -1,0 +1,23 @@
+chapter: AQG45
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG34","AQG38","AQG31","AQG29","AQG27","AQG8","AQG6","AQG14"]
+concepts:
+  - id: aqg.quadratic-classical-flow
+    name: 二次Hamiltonianの厳密な古典発展
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二次Hamiltonianの厳密な古典発展）]
+    requires: ["aqg.polynomial-weyl-star"]
+  - id: aqg.localized-source-phase
+    name: 局在した初期データの位相評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（局在した初期データの位相評価）]
+    requires: []
+  - id: aqg.nonstationary-phase-estimate
+    name: 停留点のない領域の振幅評価
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（停留点のない領域の振幅評価）]
+    requires: []

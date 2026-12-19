@@ -182,11 +182,11 @@ chapters:
     title: "空間トポロジー・零状態・ER=EPR"
   - id: AQG45
     path: textbook/volumes/dream_thater/物理系/AQG/AQG45
-    status: planned
+    status: completed
     title: "古典解の再現"
   - id: AQG46
     path: textbook/volumes/dream_thater/物理系/AQG/AQG46
-    status: planned
+    status: completed
     title: "重力子揺らぎと1ループ逆反応"
   - id: AQG47
     path: textbook/volumes/dream_thater/物理系/AQG/AQG47
