@@ -1,0 +1,24 @@
+id: AQG42
+title: "1ループ行列式と熱核"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG41","QFT22","QFT23"]
+official_scope: []
+learning_objectives:
+  - 有限次元Gaussian積分とLorentz型の位相を計算する
+  - 縮約したHessianと測度の変換を説明する
+  - 熱トレースと相対行列式の関係を証明する
+  - 重力子とghostの局所熱核係数を検算する
+  - 零モードと境界条件を含む適用条件を説明する
+definitions:
+  - { id: AQG42-DEF-01, name: "正のスペクトルの熱トレース" }
+theorems:
+  - { id: AQG42-PROP-01, name: "二次揺らぎと測度付き行列式" }
+  - { id: AQG42-PROP-02, name: "補助変数の消去と二次形式" }
+  - { id: AQG42-PROP-03, name: "有限次元の相対行列式と熱積分" }
+canonical_examples: ["有限次元Gaussian積分とLorentz型の位相を計算する","縮約したHessianと測度の変換を説明する","熱トレースと相対行列式の関係を証明する","重力子とghostの局所熱核係数を検算する","零モードと境界条件を含む適用条件を説明する"]
+problem_patterns: ["AQG42-A01","AQG42-A02","AQG42-A03","AQG42-A04","AQG42-B01","AQG42-B02","AQG42-B03","AQG42-B04","AQG42-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
