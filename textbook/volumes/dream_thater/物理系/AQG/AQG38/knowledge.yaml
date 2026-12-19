@@ -1,0 +1,23 @@
+chapter: AQG38
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG37, AQG31, AQG32, AQG33]
+concepts:
+  - id: aqg.clock-projection-tail-bound
+    name: レゾルベント準備による時計射影の誤差
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（レゾルベント準備による時計射影の誤差）]
+    requires: [aqg.clock-resolvent-preparation, aqg.area-clock-sector]
+  - id: aqg.clock-cutoff-domain-loss
+    name: 切断極限で失われる準備状態の成分
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（切断極限で失われる準備状態の成分）]
+    requires: [aqg.clock-projection-tail-bound]
+  - id: aqg.projected-preparation-span
+    name: 非零準備状態からの射影された生成空間
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（非零準備状態からの射影された生成空間）]
+    requires: [aqg.fixed-area-source-factor, aqg.clock-compressed-rank-one]

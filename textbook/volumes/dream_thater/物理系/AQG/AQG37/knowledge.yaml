@@ -1,0 +1,23 @@
+chapter: AQG37
+scope: dream-theater
+coverage: complete
+prerequisites: [AQG10, AQG31, AQG33, AQG36]
+concepts:
+  - id: aqg.quantum-focusing-form-bound
+    name: 量子集束の時計形式の下界
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（量子集束の時計形式の下界）]
+    requires: [aqg.truncated-clock-form-closed, aqg.average-clock-area-bound]
+  - id: aqg.clock-area-spectral-cap
+    name: 許容時計からの面積スペクトル上限
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（許容時計からの面積スペクトル上限）]
+    requires: [aqg.quantum-focusing-form-bound, aqg.area-clock-sector]
+  - id: aqg.quadratic-focusing-occupation-bound
+    name: 二次集束コストによる占有数の上界
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（二次集束コストによる占有数の上界）]
+    requires: []
