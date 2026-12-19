@@ -213,3 +213,19 @@ chapters:
     path: textbook/volumes/dream_thater/代数系/RHP/RHP52
     status: completed
     title: "全経路の同時性と自然言語証明の完成判定"
+  - id: RHP53
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP53
+    status: planned
+    title: "正規化格子指数と有理周期写像"
+  - id: RHP54
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP54
+    status: planned
+    title: "全区間傾き積分とGram欠損"
+  - id: RHP55
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP55
+    status: planned
+    title: "Paper 2と一シフト算術入力"
+  - id: RHP56
+    path: textbook/volumes/dream_thater/代数系/RHP/RHP56
+    status: planned
+    title: "一シフト経路の閉包・残責務の再判定"
