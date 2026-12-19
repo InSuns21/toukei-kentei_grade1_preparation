@@ -4,11 +4,17 @@
 
 [RHP55の同一周期データによる一シフト予算](../RHP55/index.md#thm-rhp55-node-budget)は、局所行列式の利得と傾きの損失を一つの式にまとめました。本講では、もう一つの会計である [JustRH §18](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/JustRH/sec18_assembly.tex) の誤差評価を導き、両者の条件付き帰結と残る存在問題を区別します。
 
-同じ点 $x$ における全語を階数で重み付けした平均を $\langle\cdot\rangle$ とします。以下の $e_i$ は JustRH の誤差上界であり、Paper 2 の符号付き会計項 $E_i$ と同一ではありません。
+同じ点 $x$ における有限非空な語集合 $W$ の平均を、正の階数 $d_u=\operatorname{rk}N_u$ を重みとして
+
+$$
+\langle f_u\rangle=\frac{\sum_{u\in W}d_u f_u}{\sum_{u\in W}d_u}
+$$
+
+とします。以下の $e_i$ は JustRH の非負の誤差上界であり、Paper 2 の符号付き会計項 $E_i$ と同一ではありません。$D_{u_0}$ は [RHP50の一シフト判定](../RHP50/index.md#thm-rhp50-conditional-rh) に使う許容シフト $u_0$ の算術的超過量です。
 
 ## 2. 源格子の広がりと粗い予算
 
-$y=x^\varepsilon$、$\mathcal B>0$ は算術的尺度、$\bar e_2=\langle e_{2,u}\rangle$ とします。各語の基準格子を $M_u$、平均傾きを $\mu^M_u$、正のスカラーを $T_u$ として
+$x>1,\varepsilon>0,y=x^\varepsilon$ とします。$\mathcal B>0$ は [RHP50の一シフト尺度](../RHP50/index.md#prop-rhp50-one-shift-budget)、$e_{2,u}$ は語ごとの源格子損失の上界、$\bar e_2=\langle e_{2,u}\rangle$ です。各語の基準格子を $M_u$、[平均傾きと最大傾き](../RHP19/index.md#def-rhp19-extreme-slopes) を $\mu^M_u,\mu_{\max}(M_u)$、正のスカラーを $T_u$ とします。$A\ge0$ は高さの会計係数です。
 
 $$
 V_M=\max_u(\mu_{\max}(M_u)+A\log T_u)
@@ -17,21 +23,28 @@ $$
 
 と置きます。これは最大傾きが全語の平均よりどれだけ大きいかを表します。最大値が平均以上なので $V_M\ge0$ です。
 
-各語の補正 $\xi_u=E_u-mAg$ が $|\xi_u|\le e_5$ を満たし、丸め損失が非負、源格子の制限損失の平均が $\bar e_2$ 以下なら、補正後の上端と平均の差 $U$ は
+第55講の源格子の会計と同様に、JustRH §13 の式 period-spread が使える状況を仮定します。$E_u$ は語ごとの補正、$m,A,g$ は共通の会計パラメータ、$R_u\ge0$ は丸め損失、$h_u=h_*-A\log T_u$ は高さの上界です。補正後の上端と平均の差を $U\ge0$ とします。源格子評価から
+
+$$
+U\le\max_u(\mu_{\max}(M_u)-E_u-h_u-R_u)
+-\langle\mu^M_u-E_u-h_u\rangle+\bar e_2
+$$
+
+を得ているとします。ここでは $\bar e_2$ がこの平均比較に必要な全費用を抑えていることが必要です。$\xi_u=E_u-mAg$ が $|\xi_u|\le e_5$ を満たせば、共通の $mAg,h_*$ は差で消えます。$R_u\ge0$ を最大値の上界で落とすと
 
 $$
 U\le V_M+\bar e_2+\langle\xi_u\rangle-\min_u\xi_u
 \le V_M+\bar e_2+2e_5
 $$
 
-です。第一の不等式では、上端を大きくする最大側の補正を $-\min\xi_u$ で抑え、平均側の補正をその平均で評価しています。
+です。第一の不等式では、上端を大きくする最大側の補正を $-\min\xi_u$ で抑え、平均側の補正をその平均で評価しています。$\langle\xi_u\rangle\le e_5$、$\min_u\xi_u\ge-e_5$ なので最後の二項の差は $2e_5$ 以下です。
 
 <a id="prop-rhp56-coarse-budget"></a>
 
 <!-- formal-statement-start -->
 > **命題（一シフトの粗い誤差予算）**
 >
-> $x>1,\varepsilon>0,y=x^\varepsilon,\mathcal B>0$ とする。全ての誤差上界 $e_i,\bar e_2,V_M,b$ は非負、$A\ge0$ とし、同一の許容データで
+> $x>1,\varepsilon>0,y=x^\varepsilon,\mathcal B>0$ とする。全ての誤差上界 $e_i,\bar e_2,V_M$、源格子評価の正の尺度 $b$ は非負、$U\ge0,A\ge0$ とし、同一の許容データで
 >
 $$
 D_{u_0}\le e_1+\bar e_2+e_3+e_4+e_5+Ae_6+e_7,
@@ -71,7 +84,7 @@ $$
 仮定された一様上界で最後の五項をまとめます。$V_M$ についても同じ一様上界があれば吸収できます。
 <!-- proof-end -->
 
-例えば原典で使う源格子評価が $\max\mu_{\max}(M_u)=O_\varepsilon(N_Tay)$、$-\langle\mu^M_u\rangle=O_\varepsilon(N_Tay(1+m/k))$ を上から抑え、$m/k\le1/x$、$A\le2N_Ta$、$\log(T_{\max}/T_{\min})=O(\log k)$、$\log k=O_\varepsilon(y)$、$N_Ta\le\mathcal B$ なら
+例えば原典で使う源格子評価では、$N_T$ は重み集合の大きさ、$m$ は持上げ回数、$k$ は重みパラメータ、$a$ は算術的な規模のパラメータです（次節以降の保持率 $a=D/D'$ とは別です）。原典の上界が $\max\mu_{\max}(M_u)=O_\varepsilon(N_Tay)$、$-\langle\mu^M_u\rangle=O_\varepsilon(N_Tay(1+m/k))$ を上から抑え、$m/k\le1/x$、$A\le2N_Ta$、$\log(T_{\max}/T_{\min})=O(\log k)$、$\log k=O_\varepsilon(y)$、$N_Ta\le\mathcal B$ なら
 
 $$
 V_M\le\max\mu_{\max}(M_u)-\langle\mu^M_u\rangle+
@@ -101,7 +114,7 @@ $$
 
 ## 4. 全区間評価による小さい係数
 
-粗い係数9は、下側の欠損を大きく見積もった結果です。[全区間の傾き欠損評価](../RHP54/index.md#thm-rhp54-full-interval)は上側の寄与も使います。以下では $a=D/D'\ge1/2$ とし、元の平均と整数像へ制限後の平均の差を $\ell\ge0$ とします。制限不要の場合は $\ell=0$ です。
+粗い係数9は、下側の欠損を大きく見積もった結果です。[全区間の傾き欠損評価](../RHP54/index.md#thm-rhp54-full-interval)は上側の寄与も使います。以下では記号 $a$ を切り替え、終域の階数 $D$ と中間空間の次元 $D'$ の比（保持率）$a=D/D'\ge1/2$ とします。元の高さを引いた始域傾きの平均を $s$ とし、その整数像への制限後の平均は $s-\ell$、元の上側の広がりは $U$、終域の傾きの下端は $s-H$ 以上とします。$\ell\ge0$ は階数加重平均した指数費用で、制限不要の場合は0です。$v$ と $\eta$ は [RHP54の中心化射影の評価](../RHP54/index.md#lem-rhp54-centered-projector) に現れるGram誤差です。
 
 <a id="thm-rhp56-refined-budget"></a>
 
@@ -109,7 +122,7 @@ $$
 > **定理（全区間評価による一シフト予算の改善）**
 >
 > $x\to\infty$、$y=x^\varepsilon$（固定 $\varepsilon>0$）、$\mathcal B>0$ とする。[粗い誤差予算](#prop-rhp56-coarse-budget)の第一会計不等式と広がりの評価を仮定し、$V_M,e_5,e_4,Ae_6,e_7=O_\varepsilon(y\mathcal B)$、$0\le b\le\mathcal B$ とする。
-> $P=U+\ell$、$L=H+U$、$M=\min(L,P)$ とし、$H\ge0,\ 0\le v<1,\eta\ge0$ とする。全区間評価により
+> $U,\ell\ge0$、$P=U+\ell$、$L=H+U$、$M=\min(L,P)$ とし、$H\ge0,\ 0\le v<1,\eta\ge0$ とする。全区間評価により
 >
 $$
 e_3\le\frac1a
@@ -154,7 +167,14 @@ $$
 \le B+c^2+c\sqrt B .
 $$
 
-最後は $\sqrt{c^2+4B}\le c+2\sqrt B$ を用いました。$c\sqrt B=O(\sqrt{(\sigma P+b)(P+b)})$ なので、平方根の劣加法性と $\sigma\to0$ から $o(P)+O(b+\sqrt{bP})$ です。ゆえに $1/a\le2$ と $P=U+\ell$ により
+最後は $\sqrt{c^2+4B}\le c+2\sqrt B$ を用いました。$c\sqrt B=O(\sqrt{(\sigma P+b)(P+b)})$ です。積を展開して非負の各項の平方根の和で抑えると
+
+$$
+\sqrt{(\sigma P+b)(P+b)}
+\le\sqrt{\sigma}P+\sqrt{\sigma bP}+\sqrt{bP}+b.
+$$
+
+$0<\sigma\le1$、$\sigma\to0$ より第一項は $o(P)$、第二項は $\sqrt{bP}$ 以下です。従って全体は $o(P)+O(b+\sqrt{bP})$ となります。ゆえに $1/a\le2$ と $P=U+\ell$ により
 
 $$
 e_3\le U+2\ell+o(P)+O(b+\sqrt{bP}).
@@ -246,7 +266,13 @@ $$
 
 の窓を取ることで、全ての点で $C_\varepsilon x^\varepsilon\le\delta x^{5\varepsilon}$ です。全区間の改善予算なら[改善定理](#thm-rhp56-refined-budget)の一様収束から同じ結論になります。
 
-[RHP50の一シフト尺度比較](../RHP50/index.md#prop-rhp50-one-shift-budget)に戻します。解析側の正規化因子は $Q_{\rm an}=N_Tmb\delta_2/2>0$ であり、局所行列式の分母を払う整数 $Q_{\rm den}$ とは異なります。
+[RHP50の一シフト尺度比較](../RHP50/index.md#prop-rhp50-one-shift-budget)に戻します。ここでは同講の記法に戻り、$b=\exp(x^\varepsilon)$、$N_T=|T|$ は重み集合の大きさ、$n=|H|$ は円分方向の有限群の位数、$\delta_2=|T_2|/n$ は厚い節点の割合とします。第4節の $H$（傾きの下端幅）とは別です。$m$ は持上げ回数、$k$ は重みパラメータです。
+
+$$
+\mathcal B=N_Txb(1+m^2/k)+2nm^2bx^\varepsilon
+$$
+
+を解析側の正規化因子 $Q_{\rm an}=N_Tmb\delta_2/2>0$ で割ります。$Q_{\rm an}$ はRHP55で局所行列式の分母を払う整数 $Q_{\rm den}$ とは異なります。
 
 $$
 \frac{\mathcal B}{Q_{\rm an}}
@@ -264,7 +290,7 @@ $$
 \delta_2\ge x^{-\varepsilon},\quad n/N_T\le2x^{\varepsilon/8}
 $$
 
-です。これらを適用すると第一項は $2x^{1/2+2\varepsilon}$、第二項は $2x^\varepsilon$ 以下です。
+です。これらを適用すると第一項は $2x^{1/2+2\varepsilon}$ 以下、第二項は $2x^\varepsilon$ 以下です。
 
 第三項は $8x^{1/2+21\varepsilon/8}$ 以下です。全て $x^{1/2+3\varepsilon}$ の倍数で抑えられるので、$D_{u_0}\le x^{5\varepsilon}\mathcal B$ から
 
