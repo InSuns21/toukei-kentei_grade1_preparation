@@ -430,3 +430,43 @@ LocTied.eB は PP.R.B から Per.Bcris への環同型で、zB は Z_l 上の一
 - 原典の newform と Lean の Newform/Primitive の比較（特に cofinite 固有値条件と old-space に対する直交性）、同一表現への半単純性・連続性の実供給、KatoUse/KatoTwoW の実際の円分拡大と Used/WitAQ の条件、Hecke 射影 IsLamFR2 の独立の構成は未解消。外部台帳 PCVB-V4/D-12 の行全体を閉じない。
 - ここでの数学的同定は既存 Lean の型を読んだことと独立に再ビルドしたことを区別する。定義比較の根拠を記録したが全依存宣言の独立 kernel 検証を行っていない。Kato原典PDFの再取得は今回失敗（前回の定理文照合を参照）。
 - 次の実作業：Newform/Primitive の古典的 newform への橋と射影の供給元を特定する。その後 PCVB-V15/D-11・PCVB-D-9 の原版環と patching の比較へ進む。その他の責務の状態は第1回表を維持する。56講 completed、予定講義0、PLANは plans_progress。
+
+### 2026-12-19 横断監査第3回：古典的新形式・有限指標捻り・Hecke射影
+
+対象は第2回で残した Newform/Primitive の数学的比較、KatoUse への適用、および射影の供給経路。参照する Lean 版は引き続き 40e56bab026552e089d7afcfeff08d2defb9c005。PCVB-V4/D-12 全体の解消とは区別する。
+
+#### 1. Newform と Primitive の古典的比較
+
+- [Newform.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean) の HasChar は Γ₀(M) の右下成分 d に χ(d) を作用させる規約。IsEigAt は p∤M の Hecke 作用の q 展開係数条件。Newform.new は真の約数 M' の任意の χ' について、ほとんど全ての素数 p で f と固有値が一致する尖点形式 g が零であることを要求する。
+- [CoefFieldEq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/CoefFieldEq.lean) の Primitive.new は χ' をレベル M に引き上げたものが χ となる場合の dil d g への Petersson 直交条件。pet は SL₂(Z)/Γ₁(M) の剰余類ごとに基本領域で積分する式、dil d g は g(dz)。Primitive.eig は良い素数で固有値の存在、one は a₁=1。
+- 文献：[Stein, Modular Forms: A Computational Approach, §9.1–9.2, Theorem 9.4](https://www.wstein.org/books/modform/modform/newforms.html#atkin-lehner-li-theory) の Γ₁(N) と指標別の古典的分解、[Diamond–Im, Modular forms and modular curves, Theorem 6.2.3, Corollary 6.3.1, Remarks 6.3.3–4, pp.62–64](https://www.math.mcgill.ca/darmon/courses/16-17/mf/Diamond-Im.pdf#page=25) の異レベルを含む強重複度1を本文で照合。Diamond–Im のPDF画像取得は失敗。Li (1975), DOI 10.1007/BF01344466 の本文は取得できず、原論文全証明の再計算ではない。
+
+数学的な橋：重さ k≥2、レベル M>0、指標 χ の尖点形式空間を、真の新形式 h の引き上げ h(dz)（h のレベル L|M、d|M/L、指標は χ に引き上がる）の直和に分解する。p∤M なら p∤d。h(dz) の n 番係数は d|n のとき a_{n/d}(h)、それ以外は 0。d∤n なら d∤pn かつ p|n でも d∤n/p。d|n なら q=n/d として、Hecke の二項は a_{pq}(h)+χ_L(p)p^{k-1}a_{q/p}(h)（p∤q では第二項0）。χ_L(p)=χ(p) だから a_p(h)a_q(h) となる。よって引き上げは良い素数で固有値を保存する。
+
+Newform.eig を各直和成分へ射影すると、係数が非零の成分 h(dz) は全て p∤M で a_p(h)=a_p(f)。もし L<M なら h 自身（非零、a₁(h)=1）は Newform.new の低レベル反例となる。従って L=M かつ d=1。強重複度1により該当する正規化新形式は高々1個。f の a₁=1 から係数は1。ゆえに f は古典的正規化新形式であり、old 空間と直交する。Primitive.eig の存在する固有値も n=1 の IsEigAt から a_p(f) と一致する。
+
+逆に Primitive の直交条件は χ 成分の old 空間全体に対する直交だから f は new 空間にある。良い素数での共通固有ベクトル・a₁=1 から全 Hecke に対する正規化新形式になる。真の約数 M' の任意の χ' を持つ g が cofinite 固有値条件を満たすと仮定し、g≠0 なら g の古典的分解からレベル L|M'<M の新形式 h を一つ取れる。有限例外集合（M,M' の素因子も含む）外で a_p(h)=a_p(f)。異レベル・異指標を許す強重複度1に矛盾する。従って g=0。この逆方向では同一レベルの強重複度1だけでは足りない。ペテルソン積分の剰余類表示は通常の商領域積分（中心の有限重複があっても一定の正の倍率）と直交零条件を共有する。q 展開原理と古典的 Hecke 係数公式を使用した数学的比較であり、mathlib の全積分・作用定義を kernel 上で同定したという主張ではない。
+
+#### 2. KatoUse への有限指標捻りの橋
+
+[KatoUse.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/KatoUse.lean) は ℓ≠2、e≥1、W の連続性、f.Att による Wχ_l^{-e} の付随性、M≥1 と KillsMu M φ を仮定し、Wφ の BlochKatoSelmerVanishes を要求する。[BlochKatoSelmerVanishes.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean) の KillsMu は全 M 乗根を固定する元で φ=1、tw_val はスカラー倍、IsBK は ℓ 外の慣性余境界と ℓ 上の結晶周期環上の余境界。従って K=Q(μ_M) は有限アーベル拡大であり、φ は Gal(K/Q) を経由する有限像の連続指標。M=1 も K=Q としてよい。
+
+前回の係数・局所条件比較と上の newform 比較の下で、古典的付随半単純連続表現 V_f と Wχ_l^{-e} は逆算術 Frobenius の多項式がほとんど全ての素点で一致する。Chebotarev と標数0の Brauer–Nesbitt を適用する際の半単純性は f.Att の IsSSRep および古典的 V_f の半単純性から得る。よって W≅V_f(e)（同型は有限係数拡大に含まれる）。k=2e+1 では r=e が 1≤e≤k−1, 2e≠k を満たす。V_f の係数体で安定格子を選ぶにはコンパクトな表現像の下で標準格子の全移動の和を取り、有限次元局所体で像の有界性からある有界格子内に含まれることを使う。和は整数環の有限生成加群で全空間を張り安定である。第2回の有限性→有理消滅、有限係数への降下・拡大の論証を K に適用できる。
+
+Wφ の任意の有理 Selmer cocycle c の K への制限は W の制限上の Selmer cocycle である（φ|G_K=1、局所条件は制限で保存）。従って制限は余境界。これを大域へ戻す際は、H=G_K 上で c(h)=ρ(h)v−v となる v を引いて c'|H=0 とする。c'(gh)=c'(g) かつ c'(hg)=ρ(h)c'(g)=c'(g(g⁻¹hg))=c'(g) なので c' は有限商 Δ=G_Q/H 上の V^H 値 cocycle。S=Σ_{s∈Δ}c'(s) とおくと Σ_s c'(ts)=S=|Δ|c'(t)+ρ(t)S。従って c'(t)=ρ(t)(−S/|Δ|)−(−S/|Δ|)。標数0だから |Δ| は可逆。これで KatoUse の結論に必要な大域余境界を得る。OrdPoly を仮定する KatoUseN も、同じ強い Published.Kato の数学的入力を使う限り適用範囲内。
+
+注意：上記は原典の定理14.2(1)と古典的付随表現の存在を入力とした数学的な KatoUse 導出である。KatoNOfKato.lean の KatoLitN/KatoN の ∃V, Continuous V ∧ Att ∧ OrdPoly → ... という含意の型だけから、仮定を満たす V の存在を取り出したわけではない。KatoTwoW の Used/WitAQ の供給元、実際の呼出しでの一致、個々の外部定理の kernel 確認は引き続き対象。
+
+#### 3. Hecke射影の実供給本体と整数化の検算
+
+[ExistsAdmissibleHeckeProjectionNonvanishingStatement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsAdmissibleHeckeProjectionNonvanishingStatement.lean) の GlobalTheory.T.exists_admissible_hecke_projection_nonvanishing は、同版の [ExistsAdmissibleHeckeProjectionNonvanishing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsAdmissibleHeckeProjectionNonvanishing.lean) の GlobalTheory.AdmProj.exists_admissible_hecke_projection_nonvanishing_alt へ委譲する。後者は単なる仮定宣言ではなく証明本体を持つ。入力には admissible 作用素 P、固有値評価 ev(P)=1、分解の射影 π_i・埋込み σ_i と直交関係 π_iσ_j=δ_ij id、P(x)=Σ_iσ_iπ_i(x)、Galois・Hecke 共変条件、有限支持の lam と合同評価がある。これらを Kato の Selmer 消滅だけから得たわけではない。
+
+本体は GlobalTheory.LamChi.exists_pr_isLamFR から pr₀ と係数 κ_i を得て、pr₀(b)=Σ_iκ_iπ_i(1⊗b) の表示で加法・Z_l 線形性・Galois 作用・admitted Hecke 作用との可換性を示す。例えば T が admitted なら π_i(Tx)=ev(T)π_i(x) より pr₀(Tb)=Σ_iκ_i ev(T)π_i(1⊗b)=ev(T)pr₀(b)。次に B_free_finite で B の有限 Z_l 基底 (b_j) を選ぶ。全ての i=0,1 と j に対し |pr₀(b_j)_i|_l≤S=Σ_{j,i}|pr₀(b_j)_i|_l。S≤ℓ^a となる a≥0 を選び pr=ℓ^a pr₀ とすれば、各基底成分の絶対値は ℓ^{-a}|pr₀(b_j)_i|_l≤1。有限個の整数を含む拡大係数環 cf.O を exists_coef_ge_finset で選び、元の係数環と W の行列成分も含める。任意の b∈B は b=Σ_j z_j b_j, z_j∈Z_l と書けるので pr(b)_i=Σ_j z_j pr(b_j)_i∈cf.O。a は基底全体に共通で b に依存しない。共変性はスカラー倍で保たれる。
+
+[IsLamFROfIsLamF.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsLamFROfIsLamF.lean) の IsLamFR は有限支持・固定条件、単位ノルムの per(n) の合同整合、指定された InChi/IsThB に対する誤差合同を要求する。[IsLamFR2.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsLamFR2.lean) は更に diamond 作用の固有条件を追加する。元の誤差 δ=lam(seqN(φ))−per(n)pr₀(b)_1 に対し lam'=ℓ^a lam と pr=ℓ^a pr₀ を同時に採用すると δ'=ℓ^aδ、|δ'|_l=ℓ^{-a}|δ|_l≤|δ|_l。従って既存の合同精度 n−cL を損なわず IsLamFR を移送し、diamond 条件を付加して IsLamFR2 が得られる。lam だけ又は pr だけを整数化してはならない。
+
+ただし theorem 名に nonvanishing が含まれても、結論の IsLamFR2 自体には pr≠0 という命題はない。例えば pr=0, lam=0, per(n)=1 はこの局所的条件を満たし得る。実際の非零性は適用側の非零固有汎関数・入力元・合同精度から示す必要がある。例えば固定 b の適合する φ_n で |lam'(seqN(φ_n))|_l≥η>0 が任意に大きな n に成立し、pr(b)_1=0 とすれば合同の上界 ℓ^{-(n-cL)}→0 と矛盾する。ここではその η を供給したわけではない。
+
+判定：射影定理の wrapper→証明本体、pr₀ の共変性・有限基底での一様整数化・IsLamFR2 へのスカラー移送まで独立に数学を再計算。LamChi.exists_pr_isLamFR 自身の証明・その前提（P,π,σ,lam）の供給と実際の非零入力、B_free_finite 等の全依存は未監査。PCVB-V4/D-12 を閉じない。第2回から進んだのは newform の数学的同定、強い Kato 入力からの有限指標捻り導出、および射影本体の後半。教材の定理・演習・講義 status は変更なし。この監査は同一担当者の再計算と再読であり、第三者独立査読・Lean 再ビルドではない。
+
+次の着手は KatoTwoW / LamChi の入力供給を特定し、PCVB-V15/D-11・PCVB-D-9 の実際の変形環の比較へ進む。PLAN は plans_progress のまま。
