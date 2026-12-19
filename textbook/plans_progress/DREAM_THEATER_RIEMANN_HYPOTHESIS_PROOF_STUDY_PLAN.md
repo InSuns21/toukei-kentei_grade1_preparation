@@ -430,3 +430,91 @@ LocTied.eB は PP.R.B から Per.Bcris への環同型で、zB は Z_l 上の一
 - 原典の newform と Lean の Newform/Primitive の比較（特に cofinite 固有値条件と old-space に対する直交性）、同一表現への半単純性・連続性の実供給、KatoUse/KatoTwoW の実際の円分拡大と Used/WitAQ の条件、Hecke 射影 IsLamFR2 の独立の構成は未解消。外部台帳 PCVB-V4/D-12 の行全体を閉じない。
 - ここでの数学的同定は既存 Lean の型を読んだことと独立に再ビルドしたことを区別する。定義比較の根拠を記録したが全依存宣言の独立 kernel 検証を行っていない。Kato原典PDFの再取得は今回失敗（前回の定理文照合を参照）。
 - 次の実作業：Newform/Primitive の古典的 newform への橋と射影の供給元を特定する。その後 PCVB-V15/D-11・PCVB-D-9 の原版環と patching の比較へ進む。その他の責務の状態は第1回表を維持する。56講 completed、予定講義0、PLANは plans_progress。
+
+### 2026-12-19 横断監査第3回：古典的新形式・有限指標捻り・Hecke射影
+
+対象は第2回で残した Newform/Primitive の数学的比較、KatoUse への適用、および射影の供給経路。参照する Lean 版は引き続き 40e56bab026552e089d7afcfeff08d2defb9c005。PCVB-V4/D-12 全体の解消とは区別する。
+
+#### 1. Newform と Primitive の古典的比較
+
+- [Newform.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean) の HasChar は Γ₀(M) の右下成分 d に χ(d) を作用させる規約。IsEigAt は p∤M の Hecke 作用の q 展開係数条件。Newform.new は真の約数 M' の任意の χ' について、ほとんど全ての素数 p で f と固有値が一致する尖点形式 g が零であることを要求する。
+- [CoefFieldEq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/CoefFieldEq.lean) の Primitive.new は χ' をレベル M に引き上げたものが χ となる場合の dil d g への Petersson 直交条件。pet は SL₂(Z)/Γ₁(M) の剰余類ごとに基本領域で積分する式、dil d g は g(dz)。Primitive.eig は良い素数で固有値の存在、one は a₁=1。
+- 文献：[Stein, Modular Forms: A Computational Approach, §9.1–9.2, Theorem 9.4](https://www.wstein.org/books/modform/modform/newforms.html#atkin-lehner-li-theory) の Γ₁(N) と指標別の古典的分解、[Diamond–Im, Modular forms and modular curves, Theorem 6.2.3, Corollary 6.3.1, Remarks 6.3.3–4, pp.62–64](https://www.math.mcgill.ca/darmon/courses/16-17/mf/Diamond-Im.pdf#page=25) の異レベルを含む強重複度1を本文で照合。Diamond–Im のPDF画像取得は失敗。Li (1975), DOI 10.1007/BF01344466 の本文は取得できず、原論文全証明の再計算ではない。
+
+数学的な橋：重さ k≥2、レベル M>0、指標 χ の尖点形式空間を、真の新形式 h の引き上げ h(dz)（h のレベル L|M、d|M/L、指標は χ に引き上がる）の直和に分解する。p∤M なら p∤d。h(dz) の n 番係数は d|n のとき a_{n/d}(h)、それ以外は 0。d∤n なら d∤pn かつ p|n でも d∤n/p。d|n なら q=n/d として、Hecke の二項は a_{pq}(h)+χ_L(p)p^{k-1}a_{q/p}(h)（p∤q では第二項0）。χ_L(p)=χ(p) だから a_p(h)a_q(h) となる。よって引き上げは良い素数で固有値を保存する。
+
+Newform.eig を各直和成分へ射影すると、係数が非零の成分 h(dz) は全て p∤M で a_p(h)=a_p(f)。もし L<M なら h 自身（非零、a₁(h)=1）は Newform.new の低レベル反例となる。従って L=M かつ d=1。強重複度1により該当する正規化新形式は高々1個。f の a₁=1 から係数は1。ゆえに f は古典的正規化新形式であり、old 空間と直交する。Primitive.eig の存在する固有値も n=1 の IsEigAt から a_p(f) と一致する。
+
+逆に Primitive の直交条件は χ 成分の old 空間全体に対する直交だから f は new 空間にある。良い素数での共通固有ベクトル・a₁=1 から全 Hecke に対する正規化新形式になる。真の約数 M' の任意の χ' を持つ g が cofinite 固有値条件を満たすと仮定し、g≠0 なら g の古典的分解からレベル L|M'<M の新形式 h を一つ取れる。有限例外集合（M,M' の素因子も含む）外で a_p(h)=a_p(f)。異レベル・異指標を許す強重複度1に矛盾する。従って g=0。この逆方向では同一レベルの強重複度1だけでは足りない。ペテルソン積分の剰余類表示は通常の商領域積分（中心の有限重複があっても一定の正の倍率）と直交零条件を共有する。q 展開原理と古典的 Hecke 係数公式を使用した数学的比較であり、mathlib の全積分・作用定義を kernel 上で同定したという主張ではない。
+
+#### 2. KatoUse への有限指標捻りの橋
+
+[KatoUse.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/KatoUse.lean) は ℓ≠2、e≥1、W の連続性、f.Att による Wχ_l^{-e} の付随性、M≥1 と KillsMu M φ を仮定し、Wφ の BlochKatoSelmerVanishes を要求する。[BlochKatoSelmerVanishes.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean) の KillsMu は全 M 乗根を固定する元で φ=1、tw_val はスカラー倍、IsBK は ℓ 外の慣性余境界と ℓ 上の結晶周期環上の余境界。従って K=Q(μ_M) は有限アーベル拡大であり、φ は Gal(K/Q) を経由する有限像の連続指標。M=1 も K=Q としてよい。
+
+前回の係数・局所条件比較と上の newform 比較の下で、古典的付随半単純連続表現 V_f と Wχ_l^{-e} は逆算術 Frobenius の多項式がほとんど全ての素点で一致する。Chebotarev と標数0の Brauer–Nesbitt を適用する際の半単純性は f.Att の IsSSRep および古典的 V_f の半単純性から得る。よって W≅V_f(e)（同型は有限係数拡大に含まれる）。k=2e+1 では r=e が 1≤e≤k−1, 2e≠k を満たす。V_f の係数体で安定格子を選ぶにはコンパクトな表現像の下で標準格子の全移動の和を取り、有限次元局所体で像の有界性からある有界格子内に含まれることを使う。和は整数環の有限生成加群で全空間を張り安定である。第2回の有限性→有理消滅、有限係数への降下・拡大の論証を K に適用できる。
+
+Wφ の任意の有理 Selmer cocycle c の K への制限は W の制限上の Selmer cocycle である（φ|G_K=1、局所条件は制限で保存）。従って制限は余境界。これを大域へ戻す際は、H=G_K 上で c(h)=ρ(h)v−v となる v を引いて c'|H=0 とする。c'(gh)=c'(g) かつ c'(hg)=ρ(h)c'(g)=c'(g(g⁻¹hg))=c'(g) なので c' は有限商 Δ=G_Q/H 上の V^H 値 cocycle。S=Σ_{s∈Δ}c'(s) とおくと Σ_s c'(ts)=S=|Δ|c'(t)+ρ(t)S。従って c'(t)=ρ(t)(−S/|Δ|)−(−S/|Δ|)。標数0だから |Δ| は可逆。これで KatoUse の結論に必要な大域余境界を得る。OrdPoly を仮定する KatoUseN も、同じ強い Published.Kato の数学的入力を使う限り適用範囲内。
+
+注意：上記は原典の定理14.2(1)と古典的付随表現の存在を入力とした数学的な KatoUse 導出である。KatoNOfKato.lean の KatoLitN/KatoN の ∃V, Continuous V ∧ Att ∧ OrdPoly → ... という含意の型だけから、仮定を満たす V の存在を取り出したわけではない。KatoTwoW の Used/WitAQ の供給元、実際の呼出しでの一致、個々の外部定理の kernel 確認は引き続き対象。
+
+#### 3. Hecke射影の実供給本体と整数化の検算
+
+[ExistsAdmissibleHeckeProjectionNonvanishingStatement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsAdmissibleHeckeProjectionNonvanishingStatement.lean) の GlobalTheory.T.exists_admissible_hecke_projection_nonvanishing は、同版の [ExistsAdmissibleHeckeProjectionNonvanishing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsAdmissibleHeckeProjectionNonvanishing.lean) の GlobalTheory.AdmProj.exists_admissible_hecke_projection_nonvanishing_alt へ委譲する。後者は単なる仮定宣言ではなく証明本体を持つ。入力には admissible 作用素 P、固有値評価 ev(P)=1、分解の射影 π_i・埋込み σ_i と直交関係 π_iσ_j=δ_ij id、P(x)=Σ_iσ_iπ_i(x)、Galois・Hecke 共変条件、有限支持の lam と合同評価がある。これらを Kato の Selmer 消滅だけから得たわけではない。
+
+本体は GlobalTheory.LamChi.exists_pr_isLamFR から pr₀ と係数 κ_i を得て、pr₀(b)=Σ_iκ_iπ_i(1⊗b) の表示で加法・Z_l 線形性・Galois 作用・admitted Hecke 作用との可換性を示す。例えば T が admitted なら π_i(Tx)=ev(T)π_i(x) より pr₀(Tb)=Σ_iκ_i ev(T)π_i(1⊗b)=ev(T)pr₀(b)。次に B_free_finite で B の有限 Z_l 基底 (b_j) を選ぶ。全ての i=0,1 と j に対し |pr₀(b_j)_i|_l≤S=Σ_{j,i}|pr₀(b_j)_i|_l。S≤ℓ^a となる a≥0 を選び pr=ℓ^a pr₀ とすれば、各基底成分の絶対値は ℓ^{-a}|pr₀(b_j)_i|_l≤1。有限個の整数を含む拡大係数環 cf.O を exists_coef_ge_finset で選び、元の係数環と W の行列成分も含める。任意の b∈B は b=Σ_j z_j b_j, z_j∈Z_l と書けるので pr(b)_i=Σ_j z_j pr(b_j)_i∈cf.O。a は基底全体に共通で b に依存しない。共変性はスカラー倍で保たれる。
+
+[IsLamFROfIsLamF.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsLamFROfIsLamF.lean) の IsLamFR は有限支持・固定条件、単位ノルムの per(n) の合同整合、指定された InChi/IsThB に対する誤差合同を要求する。[IsLamFR2.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/IsLamFR2.lean) は更に diamond 作用の固有条件を追加する。元の誤差 δ=lam(seqN(φ))−per(n)pr₀(b)_1 に対し lam'=ℓ^a lam と pr=ℓ^a pr₀ を同時に採用すると δ'=ℓ^aδ、|δ'|_l=ℓ^{-a}|δ|_l≤|δ|_l。従って既存の合同精度 n−cL を損なわず IsLamFR を移送し、diamond 条件を付加して IsLamFR2 が得られる。lam だけ又は pr だけを整数化してはならない。
+
+ただし theorem 名に nonvanishing が含まれても、結論の IsLamFR2 自体には pr≠0 という命題はない。例えば pr=0, lam=0, per(n)=1 はこの局所的条件を満たし得る。実際の非零性は適用側の非零固有汎関数・入力元・合同精度から示す必要がある。例えば固定 b の適合する φ_n で |lam'(seqN(φ_n))|_l≥η>0 が任意に大きな n に成立し、pr(b)_1=0 とすれば合同の上界 ℓ^{-(n-cL)}→0 と矛盾する。ここではその η を供給したわけではない。
+
+判定：射影定理の wrapper→証明本体、pr₀ の共変性・有限基底での一様整数化・IsLamFR2 へのスカラー移送まで独立に数学を再計算。LamChi.exists_pr_isLamFR 自身の証明・その前提（P,π,σ,lam）の供給と実際の非零入力、B_free_finite 等の全依存は未監査。PCVB-V4/D-12 を閉じない。第2回から進んだのは newform の数学的同定、強い Kato 入力からの有限指標捻り導出、および射影本体の後半。教材の定理・演習・講義 status は変更なし。この監査は同一担当者の再計算と再読であり、第三者独立査読・Lean 再ビルドではない。
+
+次の着手は KatoTwoW / LamChi の入力供給を特定し、PCVB-V15/D-11・PCVB-D-9 の実際の変形環の比較へ進む。PLAN は plans_progress のまま。
+
+### 2026-12-19 横断監査第4回：PCVB-V15/D-11・D-9 の変形環と内部パッチング
+
+対象は固定版 40e56bab026552e089d7afcfeff08d2defb9c005 の実際の P1core / pFromAut / pmodEx。外部台帳は [S4-kato-thorne.md](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/literature/S4-kato-thorne.md) と [Literature_Ledger.tsv](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/literature/Literature_Ledger.tsv) を参照。V15/D-11 は環・仮定の比較が必要、D-9 は pmodEx の直接原典未特定。ここでは原典との比較と、別の内部証明経路の監査を分離する。
+
+#### 1. 外部定理をそのまま適用できる範囲
+
+[Thorne, Automorphy lifting for residually reducible l-adic Galois representations, author manuscript 2014, §4.6 pp.46–48](https://www.dpmms.cam.ac.uk/~jat58/reducible_lifting.pdf#page=47) の定理4.19・系4.20を本文とページ画像で照合。定理4.19は残余表現の絶対既約な二成分への分解、generic point の絶対既約性、局所指標の相異性と局所次数、補助素点の条件、分数体の一致、Taylor–Wiles data と一様に有界な捩れ部分を仮定する。系4.20の忠実平坦降下は、上の環で J の冪が零なら下の環でも同じ冪が零になることを使う。任意の Q⊂p に対し Q を含む側の最小素イデアル q₀⊂Q を選ぶと J⊂q₀⊂Q。これは二成分の場合の定理であり、原版の n=3,4 個の相異なる一次元成分に直接適用できない。
+
+[Kisin 2009, Moduli of finite flat group schemes, and modularity, §3.3, Proposition 3.3.1, Lemma 3.3.4, pp.1157–1159](https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf#page=75) も本文・ページ画像で照合。命題3.3.1は O 上の平坦な完備局所整域 B（次元 d+1、B[1/p] が形式的に滑らか）、非零 M、各 n の R_n と M_n から R と M への全射、変数 y_1,…,y_h による特殊化、有限自由性と群環型 annihilator の包含、B 上 h+j−d 変数の冪級数環からの全射を仮定する。極限の次元計算は h+j+1=(d+1)+(h+j−d)。これと有限性・正則性による忠実射影加群の議論を組み合わせる。原版 pmodEx は任意の f で局所化した環、超フィルター、近似 annihilator の根基包含を扱うため、命題3.3.1と同じ命題ではない。Taylor–Wiles 系統の比較原典として位置づけ、D-9 に対する一対一の外部定理同定は未解消とする。
+
+#### 2. 原版 determinant ring と Allen–Newton–Thorne の表現変形環の比較
+
+[UniversalOrdinaryDeterminantRing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeilGroupCharacters/UniversalOrdinaryDeterminantRing.lean) の Resid は chib の単射性を要求し、Pair は determinant D と順序付き局所指標 ψ、連続性・残余還元・極性・通常性・慣性条件を持つ。B は IsCO の対象環上でこの Pair を表現する普遍環である。Point の値域 A=K[[t]]（K は有限体）、ρ・対称極性形式・局所 flag・慣性条件から IsPt を定義する。NiceI は N1（指標相異・円分捻り回避）、TypeI（指定部分群上の絶対既約性）、N3（指定稠密条件での分離的特性多項式）、N4（円分捻り付き行列可換条件の消滅）の連言。P1core は、NiceI と IsPt の f:B→A について J⊂ker f なら全素イデアル q⊂ker f が J を含むという主張である。
+
+前回の ANT 定理4.1との比較では、点の値域が K[[t]] であるだけで B/ker f の次元が1とはいえない（定数項への特殊化は次元0）。N1 の指標相異だけから一つの慣性元上の値の乗法的独立性も従わない（θ,θ² は相異なっても θ²/(θ)^2=1）。これは NiceI 全体の反例ではなく、個々の仮定を取り違えないための検算。ANT の残余 Schur・primitive 条件、局所次数・局所変形型、genericity、点の次元を原版の実データから示す作業が残る。
+
+B の普遍性を用いて ANT 側の determinant subring P_S へ写すには、P_S が適切な IsCO 対象であり同じ残余・極性・順序付き局所指標・通常性・慣性を備える Pair を持つことが必要。写像 u:B→P_S が得られ、u(J)⊂J_S、p=ker f=u⁻¹(p_S)、任意の q⊂p に対し q_S⊂p_S で u⁻¹(q_S)=q となるものがあれば、ANT の J_S⊂q_S から b∈J ⇒ u(b)∈J_S⊂q_S ⇒ b∈q を導ける。前回の P_S⊂R_S の素イデアル持ち上げに加えて、この B→P_S の移送が必要である。単なる商写像では十分でない。例えば B=k[z], P=k, u(z)=0, J=(z), p=(z), q=(0) では u(J)=0 でも J⊄q。環同型や平坦性を推定しない。
+
+#### 3. pFromAut の内部供給経路を実宣言から追跡
+
+[PfromAut.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/PfromAut.lean) は pFromAut_of に norm, choice, arPl, b1Ar, b2Ar, raw を与える実定理。[TaylorWilesObstructionBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/TaylorWilesObstructionBound.lean) の PfromAut は CohP（局所・大域コホモロジーの有限性、局所 Tate 双対、Euler 標数、Greenberg–Wiles、Poitou–Tate、tame local）、n>0、指定素点集合、LocCFT、mod ℓ 円分指標が非自明な元、HasAut B J を入力として P1core と P3core を同時に結論する。HasAut は各 TWPl を備えた TWGrp について、TWAut の存在を要求する。ここで automorphic data が既に供給されたという主張ではない。
+
+[PFromAutOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/PFromAutOf.lean) の chain_of では Norm により各点の係数環を有限単射局所写像 j_i で拡大し、Choice と ArPl から同じ補助素点データを選ぶ。HasAut から A を得る。Pt は固有値条件・B1・B2・determinant/ψ の整合と f_i を持つ。B1 の上界パラメータは n[L⁺:Q]+nq（q=T.q）、B2 は別の obstruction 条件であり、ANT の q−[L⁺:Q]n(n−1)/2 という自由階数公式とは同じ量ではない。[BoundW1Arithmetic.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/BoundW1Arithmetic.lean) と [TaylorWilesObstructionBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/TaylorWilesObstructionBound.lean) はそれぞれ b1abs、obstructionBound_of_duality による供給本体を呼ぶ。係数拡大 j'_i∘j_i が単射なので ker(j'_i∘j_i∘f_i)=ker f_i。従って raw の chain 結論を元の点へ戻せる。
+
+P1core の場合、chain_of の長さ h=0 を採る。ker f は整域 K[[t]] への写像の核なので素イデアルである。TypeI の仮定から Det.typeIDisc が与える DiscSt を用い、開始素イデアルを ker f 自身に選ぶ（J⊂ker f）。chain 結論に q⊂ker f と DiscSt の条件を入力し J⊂q を得る。P3core の場合は隣接点をつなぐ各 thick 素イデアル、最初の stable 素イデアルにおける J の包含、終点の stable または thick 条件を使う。P1core を単に既成の ANT 定理の別名とみなさず、この内部経路で導出されていることを確認した。
+
+[Raw.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/Raw.lean) → [RawMain.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/RawMain.lean) の raw_main coreBC は pro-ℓ 商への Resid/Pair/TWAut/Pt の降下と kernel 一致を実行する。[CoreBC.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/CoreBC.lean) では係数拡大・chain_tens と prime の持ち上げ、DiscSt/NonSS の比較を経て core に接続し、最後は素イデアルの contraction で元の J の包含を戻す。これらの全補助定理の内部証明は今回の完了対象ではない。
+
+#### 4. PCVB-D-9 の pmodEx と近似 annihilator の検算
+
+[PatchedSupportCompletions.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/PatchedSupportCompletions.lean) の S5 は Λ,R の Noetherian 局所性、Λ の完備性と有限剰余体、有限個の冪級数変数 y、U≤atTop の ultrafilter、各有限商での最終的な自由性、X と M_N の商の間の両方向写像、近似 annihilator の仮定を要求する。kjIdeal は変数イデアルの k 乗と係数環の極大イデアルの j 乗の和である。S5 の X は Λ 上有限自由である一方、pmodEx 自体は有限生成までを要求する。
+
+[PmodEx.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/PmodEx.lean) の UpperTheory.V.Pa.Core.pmodEx は実証明であり、次の論理を持つ。
+
+1. Λ の有限生成元は作用の整合から R 上の生成元でもある。各有限商での自由性から変数列の QRegAt を得る。M_N が R 上自由であると仮定しない。
+2. exists_ultraLimit_pair_of_eventual_quotient_maps から Φ,Ψ と ΦΨ=f id, ΨΦ=f id を得る。S=R[1/f] 上では f が単元なので、Φ の逆は f⁻¹Ψ である。loc_of_pair はこの論理を localized module の条件へ移す。exists_patched_module が MM を、fibEquiv が特殊化の比較を供給する。BB は S の変数イデアルに関する完備化。
+3. ii の生成元 r に対し共通の指数 e があり、各精度 j について U-almost all N で a M_N=0 かつ (fr)^e−a∈m_R^j。有限商を比較できる範囲で f^k(fr)^e x=f^k((fr)^e−a)x となるため、この差は対応する近似零条件を満たす。hann が要求する全精度の条件を満たして (fr)^e が MM を消す。BB で f が単元なので f^e r^e x=0 ⇒ r^e x=0。従って r∈rad(Ann_BB MM) の逆像となり、生成元全体を取れば ii⊂(rad(Ann_BB MM))∩R。この包含は ii 自体が MM を消すこと、又は ii=Ann MM を意味しない。
+
+[AnnBc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/AnnBc.lean) の s5 は pmodEx を直接呼び、yPrime・pmDim・pmFib・pmMove・outOfNil で各点の完備化における support の次元・fiber・移動条件を得る。ann_bc の基礎は a∈Ann M なら b⊗m に対し a(b⊗m)=b⊗am=0 であること。テンソル積の全元は有限和なので Ann の像が base-changed module を消す。一般には逆包含や equality を使わない。
+
+[LiftPt.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/LiftPt.lean) の core は s4, rrEx, rmapsEx, spoCo, piKer, piSurj から quotient map を構成し、BC.chain_lift と lift_pt で点の kernel を合わせる。s5 へ freeN と eventual quotient maps、A.ex+1 という共通指数、ker/pol/ord/ine/q1/q2 の近似 annihilator を入力する。regular completion の次元は 1+D、変数数 nq の分だけ support 次元が 1+D+nq になる。chainAbs と galOut でこの support を比較し、patchedModule_annihilator_le_comap_iff_ideal_le によって元の ideal J の包含へ戻す。
+
+#### 5. 判定と未確認
+
+- V15/D-11: Thorne の二成分定理は直接適用不可。ANT との B→P_S の Pair・J・点・素イデアル鎖の比較は未証明。代替の内部 pFromAut から P1core への最終論理と主要供給経路を再構成した。HasAut の実際の供給、CohP/LocCFT と各局所条件の実現、Norm/Choice/ArPl・双対性・raw の全依存をなお監査する。
+- D-9: Kisin 3.3.1 と原版の pmodEx は別命題。pmodEx の実証明を特定し、局所化による両方向写像の同型化と近似 annihilator の根基包含を再計算。exists_patched_module、ultralimit、有限商比較、QRegAt、s5・chainAbs・galOut の供給をまだ全件再計算していない。直接原典同定と内部全証明完了を宣言しない。
+- 査読主体は同一担当者。原典の該当ページ画像・固定版ソースを照合した数学的な部分監査であり、第三者独立査読や Lean の再ビルドではない。RHPの講義本文・status は今回変更せず、PLAN は plans_progress。次は HasAut と各 patching input の実呼出し、KatoTwoW/LamChi の残入力を追い、その後 PCVB-V13/Fth-2 と GC-1.9/1.0 へ進む。
