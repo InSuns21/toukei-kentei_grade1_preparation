@@ -27,3 +27,9 @@ concepts:
     introduction: formal
     introduction_aliases: [命題（有限次元の相対行列式と熱積分）]
     requires: [aqg.heat-trace]
+  - id: aqg.laplace-type-operator
+    name: Laplace 型作用素
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（Laplace 型作用素）]
+    requires: []
