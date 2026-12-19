@@ -78,11 +78,11 @@ chapters:
     title: "置換時の精度伝播：局所置換を積にしたときの誤差・分母上界"
   - id: ATG19
     path: textbook/volumes/dream_thater/計算系/ATG/ATG19
-    status: planned
+    status: completed
     title: "内部wireの圧縮：指定精度とエネルギーの減少"
   - id: ATG20
     path: textbook/volumes/dream_thater/計算系/ATG/ATG20
-    status: planned
+    status: completed
     title: "開区間を保つ再梱包と負荷半減：エネルギーの一様減少・誤差評価"
   - id: ATG21
     path: textbook/volumes/dream_thater/計算系/ATG/ATG21
