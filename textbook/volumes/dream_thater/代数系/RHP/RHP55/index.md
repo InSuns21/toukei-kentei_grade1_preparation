@@ -421,7 +421,9 @@ $$
 $$
 \langle-\mu(M_u^0)+I_u^{\rm len}+R_u+E_u-A\log T_u\rangle-mAg+AP_T
 =K_0-Z_G.
-$$$E_3$ を足せば $s-\mu(C)$。さらに $E_1+E_4$ を足せば
+$$
+
+$E_3$ を足せば $s-\mu(C)$。さらに $E_1+E_4$ を足せば
 
 $$
 S-\mathcal M=E_1+(s-\mu(C))+E_4=\sum_{i=1}^7 E_i.
