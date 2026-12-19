@@ -1,0 +1,22 @@
+id: RHP51
+title: "外部定理の適用・測度・定数の総合照合"
+volume: foundations
+status: supplementary
+prerequisites: [RHP33, RHP37, RHP40, RHP44, RHP48, RHP49, RHP50]
+official_scope: []
+learning_objectives:
+  - "商測度・形式次数・二モーメントの倍率を計算する"
+  - "保型性持ち上げ原典の仮定と環比較を区別する"
+  - "Selmer群の係数・局所条件と相互法則の規約を照合する"
+  - "原典台帳と適用責務を区別し一様定数を検算する"
+definitions: []
+theorems:
+  - { id: RHP51-PROP-01, name: "商測度の倍率の伝播" }
+  - { id: RHP51-PROP-02, name: "内積変更によるモーメントの倍率" }
+  - { id: RHP51-PROP-03, name: "素イデアル条件の降下" }
+canonical_examples: ["有限群の商測度", "変形環間の素イデアルの比較"]
+problem_patterns: [RHP51-A1, RHP51-A2, RHP51-A3, RHP51-A4, RHP51-B1, RHP51-B2, RHP51-B3, RHP51-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 3, review: 2 }
+past_exam_alignment: []
+integrated_exam_problems: []
