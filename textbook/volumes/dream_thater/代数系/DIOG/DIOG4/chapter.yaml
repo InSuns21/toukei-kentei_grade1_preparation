@@ -1,0 +1,25 @@
+id: DIOG4
+title: "多項式の高さ・Mahler測度・結果式"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG3, DIOG2, RNG4]
+official_scope: []
+learning_objectives:
+  - "係数高さとMahler測度を定義し計算できる"
+  - "Mahler測度の乗法性と係数評価を証明できる"
+  - "結果式を線形写像と根の積で表し整数下界と上界を導ける"
+definitions:
+  - { id: DIOG4-DEF-01, name: "多項式の係数高さ" }
+  - { id: DIOG4-DEF-02, name: "Mahler測度" }
+  - { id: DIOG4-DEF-03, name: "結果式" }
+theorems:
+  - { id: DIOG4-PROP-01, name: "Mahler測度の乗法性" }
+  - { id: DIOG4-THM-01, name: "Mahler測度と係数最大値の比較" }
+  - { id: DIOG4-THM-02, name: "結果式の根の積公式" }
+  - { id: DIOG4-THM-03, name: "整数係数多項式の結果式評価" }
+canonical_examples: ["2(T−3)(T−1/2)","重根を持つ結果式","有理近似の下界"]
+problem_patterns: [DIOG4-A01, DIOG4-A02, DIOG4-A03, DIOG4-A04, DIOG4-B01, DIOG4-B02, DIOG4-B03, DIOG4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

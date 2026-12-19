@@ -50,6 +50,8 @@ $$
 
 ## 2. 積と係数の評価
 
+まず、多項式を掛けたときに測度がどのように変わるかを確認します。
+
 <a id="prop-diog4-mahler-product"></a>
 
 <!-- formal-statement-start -->

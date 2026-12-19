@@ -14,11 +14,11 @@ chapters:
     title: "射影高さと数体拡大不変性"
   - id: DIOG3
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG3
-    status: planned
+    status: completed
     title: "Northcottの有限性とKronecker：次数・高さの両方が必要な理由、最小多項式の係数評価"
   - id: DIOG4
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG4
-    status: planned
+    status: completed
     title: "多項式の高さ：Mahler測度・係数高さ・結果式の積と上界"
   - id: DIOG5
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG5

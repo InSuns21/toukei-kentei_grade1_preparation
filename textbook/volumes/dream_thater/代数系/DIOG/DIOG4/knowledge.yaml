@@ -1,0 +1,41 @@
+chapter: DIOG4
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG3, DIOG2, RNG4]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.polynomial-height
+    name: 多項式の係数高さ
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.rational-projective-height]
+  - id: diophantine-geometry.mahler
+    name: Mahler測度
+    kind: definition
+    introduction: formal
+    requires: [algebra.polynomial-ring]
+  - id: diophantine-geometry.mahler-product
+    name: Mahler測度の乗法性
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.mahler]
+  - id: diophantine-geometry.coefficient-bounds
+    name: Mahler測度と係数最大値の比較
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.mahler]
+  - id: diophantine-geometry.resultant
+    name: 結果式
+    kind: definition
+    introduction: formal
+    requires: [algebra.polynomial-division-algorithm]
+  - id: diophantine-geometry.resultant-product
+    name: 結果式の根の積公式
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.resultant]
+  - id: diophantine-geometry.resultant-bound
+    name: 整数係数多項式の結果式評価
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.resultant-product, diophantine-geometry.mahler]
