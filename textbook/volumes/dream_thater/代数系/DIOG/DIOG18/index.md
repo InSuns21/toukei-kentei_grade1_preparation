@@ -13,7 +13,7 @@ $G$ の高い冪を取っても還元が零になる素点は変わりません�
 <!-- formal-statement-start -->
 > **定義（切断計数関数）**
 >
-> 上記の整数模型の因子 $D$ と台の外の点 $P\in\mathbb P^n(F)$ について、切断計数関数を
+> 数体 $K$ の有限拡大 $F$、全無限素点を含む $K$ の素点の有限集合 $S$、非零整数係数斉次多項式 $G$（正次数）による因子 $D$ と台の外の点 $P\in\mathbb P^n(F)$ を取る。$S_F$ を $S$ の上の素点集合、$i_v$ をこの模型の接触重複度、$\kappa_v$ を有限素点の剰余体とし、切断計数関数を
 
 $$
 N_{D,S}^{(1)}(P;F)
@@ -33,7 +33,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（切断による重複の除去）**
 >
-> 固定した整数模型と上記の点に対し、
+> 数体 $K$ の有限拡大 $F$、全無限素点を含む有限集合 $S$、非零整数係数斉次多項式 $G$（正次数）による固定模型とその因子 $D$ の台の外の点 $P\in\mathbb P^n(F)$ を取る。通常の計数は次数 $\deg G$ の全単項式によるノルムで測る。このとき
 
 $$
 0\le N_{D,S}^{(1)}(P;F)\le N_{D,S}(P).
@@ -65,7 +65,7 @@ $E/F$ を有限拡大とし、$u$ を $v$ の上の素点とします。相対�
 <!-- formal-statement-start -->
 > **定理（切断計数の定義体依存性）**
 >
-> 上記の固定模型と $P\in\mathbb P^n(F)\setminus |D|$、有限拡大 $E/F$ について
+> 数体の塔 $K\subseteq F\subseteq E$（有限拡大）、$K$ の全無限素点を含む有限集合 $S$、非零整数係数斉次多項式 $G$（正次数）で定めた固定模型の因子 $D$ と $P\in\mathbb P^n(F)\setminus |D|$ を取る。このとき
 
 $$
 N_{D,S}^{(1)}(P;E)\le N_{D,S}^{(1)}(P;F).
@@ -109,7 +109,18 @@ B^\vee=\{x\in F_v:\operatorname{Tr}_{F_v/K_q}(xB)\subseteq A\},
 \mathfrak D_{v/q}=(B^\vee)^{-1}.
 $$
 
+相対局所拡大でも整数環 $B$ は $A$ 上有限自由です。理由は、整な原始元 $\eta$ を選んだ冪基底の $A$ 線形包 $A[\eta]$ とその跡双対の間に $B$ が挟まれるからです。実際、整元の積の跡は整であり、跡行列は標数0の分離拡大なので非退化です。冪基底の跡双対は逆行列で表される有限自由加群です。$A$ は離散付値環なのでその部分加群は有限自由で、冪基底を含むため階数は $[F_v:K_q]$ です。これは [局所体の整数環が有限自由になる証明](../../ANF/ANF11/index.md#thm-anf11-local-dvr) と同じ構成を相対拡大に適用したものです。
+
 $B^\vee$ は非退化な跡形式の双対格子なので非零分数イデアルです。実際、$B$ の $A$ 基底で跡行列を取ればその逆行列で双対格子を記述できます。$B$ の元同士の積は整で、跡も $A$ に入るので $B\subseteq B^\vee$。従って逆イデアル $\mathfrak D_{v/q}$ は整イデアルであり、$B$ は離散付値環なので $\mathfrak D_{v/q}=\mathfrak m_v^{d_v}$ と書けます。$d_v\ge0$ を異なる指数とします。
+
+ここで完備化による積への分解を確認します。$\mathfrak p_q$ の $\mathcal O_F$ での素イデアル分解を $\prod_{v\mid q}\mathfrak p_v^{e(v/q)}$ とします（[素イデアル分解](../../ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization)）。各冪を取ると異なる素イデアルの冪は互いに素なので、中国剰余定理により
+
+$$
+\mathcal O_F/\mathfrak p_q^m\mathcal O_F
+\simeq\prod_{v\mid q}\mathcal O_F/\mathfrak p_v^{m e(v/q)}.
+$$
+
+$m$ を増やして逆極限を取ると、右辺は各素点での完備整数環 $B$ の積です。左辺は $\mathcal O_F$ の $\mathfrak p_q$ での完備化であり、局所化した有限自由 $\mathcal O_{K,\mathfrak p_q}$ 加群の基底ごとに完備化すれば $\mathcal O_F\otimes_{\mathcal O_K}A$ となります。$A$ の一様化元を逆にすれば $F\otimes_K K_q\simeq\prod_{v\mid q}F_v$ です。乗法写像の行列はこの積表示でブロック対角になるため、跡は成分ごとの跡の和です。
 
 ほとんどすべての素点で $d_v=0$ となることを確認します。$F/K$ の原始元を整数倍して整な原始元 $\theta$ を選ぶと、冪基底の相対判別式 $\delta$ は非零の $K$ の整数です。$q\nmid\delta$ では $A[\theta]$ の跡行列が単元行列式を持ち、跡双対は $A[\theta]$ 自身です。ここで $F\otimes_K K_q$ は各 $F_v$ の積、跡は成分の跡の和です。整数環の積は跡双対に含まれ、反対の包含は冪基底の整性から従います。よってこの素点で各整数環の跡双対は自身、$d_v=0$ です。
 
@@ -194,7 +205,7 @@ $$
 d_{v/\mathbb Q_p}=d_{v/q}+e(v/q)d_{q/\mathbb Q_p}.
 $$
 
-次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。$p$ 進整数環上で双対格子の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。これは離散付値環上の行・列基本変形で対角成分を $p^{a_i}$ にしたとき、商の濃度が $\prod_i p^{a_i}$ となることから従います。完備化による素点分解 $\mathcal O_F\otimes\mathbb Z_p=\prod_{v\mid p}\mathcal O_{F_v}$ で、跡は各成分の跡の和です。従って双対格子の商は各 $\mathfrak m_v^{-d_{v/\mathbb Q_p}}/\mathcal O_{F_v}$ の直積になります。各段階商の元数は $|\kappa_v|$ なので
+次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。$p$ 進整数環上で双対格子の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。理由は、離散付値環上で付値最小の非零成分を左上に移すと、それは全成分を割るので行・列の加減で同じ行と列の残りを零にできるからです。残った小行列にも繰り返せば対角化でき、単元倍で対角成分を $p^{a_i}$ にできます。基本変形は格子指数を変えず、各一次元の商は $p^{-a_i}\mathbb Z_p/\mathbb Z_p$ で濃度 $p^{a_i}$ です。行列式の付値は $\sum_i a_i$ なので主張の指数になります。完備化による素点分解 $\mathcal O_F\otimes\mathbb Z_p=\prod_{v\mid p}\mathcal O_{F_v}$ で、跡は各成分の跡の和です。従って双対格子の商は各 $\mathfrak m_v^{-d_{v/\mathbb Q_p}}/\mathcal O_{F_v}$ の直積になります。各段階商の元数は $|\kappa_v|$ なので
 
 $$
 \operatorname{ord}_p(\Delta_F)=\sum_{v\mid p} f(v/p)d_{v/\mathbb Q_p}.
