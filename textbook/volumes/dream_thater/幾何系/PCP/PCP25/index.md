@@ -91,7 +91,11 @@ $$
 \qquad R=2(K_{12}+K_{13}+K_{23}).
 $$
 
-従って接平面の縮約は $K_{12}+R/2$ です。周囲の計量が平坦とは限らないので、[Euclid空間内の Gauss 方程式](../../GEO/GEO11/index.md#thm-geo11-gauss-codazzi) の平坦性の仮定を外し、周囲の曲率項を含む等式を導きます。周囲の接続を $\overline\nabla$、曲面の接続を $\nabla^\Sigma$ とし、$B(X,Y)=\langle\overline\nabla_XY,n\rangle$ と置きます。$\overline\nabla_XY=\nabla^\Sigma_XY+B(X,Y)n$ であり、法線と接ベクトル $W$ の内積を微分すると $\langle\overline\nabla_Xn,W\rangle=-B(X,W)$ です。周囲の曲率作用素の定義へこの分解を代入し、接ベクトル $W$ との内積を取ると
+従って接平面の縮約は $K_{12}+R/2$ です。周囲の計量が平坦とは限らないので、[Euclid空間内の Gauss 方程式](../../GEO/GEO11/index.md#thm-geo11-gauss-codazzi) の平坦性の仮定を外し、周囲の曲率項を含む等式を導きます。
+
+周囲の接続を $\overline\nabla$、曲面の接続を $\nabla^\Sigma$ とし、$B(X,Y)=\langle\overline\nabla_XY,n\rangle$ と置きます。
+
+$\overline\nabla_XY=\nabla^\Sigma_XY+B(X,Y)n$ であり、法線と接ベクトル $W$ の内積を微分すると $\langle\overline\nabla_Xn,W\rangle=-B(X,W)$ です。周囲の曲率作用素の定義へこの分解を代入し、接ベクトル $W$ との内積を取ると
 
 $$
 \begin{aligned}
