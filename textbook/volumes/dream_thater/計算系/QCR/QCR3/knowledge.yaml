@@ -1,0 +1,36 @@
+chapter: QCR3
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR1, MCR15]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.grover-iteration
+    name: "Grover反復"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Grover反復）"]
+    requires: [quantum-cryptography.phase-kickback]
+  - id: quantum-cryptography.grover-rotation
+    name: "Grover反復の二次元回転"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Grover反復の二次元回転）"]
+    requires: [quantum-cryptography.grover-iteration]
+  - id: quantum-cryptography.grover-iteration-count
+    name: "既知の正解数に対する探索回数"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（既知の正解数に対する探索回数）"]
+    requires: [quantum-cryptography.grover-rotation]
+  - id: quantum-cryptography.grover-query-lower-bound
+    name: "単一解探索の量子問い合わせ下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（単一解探索の量子問い合わせ下界）"]
+    requires: [quantum-cryptography.query-model]
+  - id: quantum-cryptography.quantum-collision-upper-bound
+    name: "ランダム関数の量子衝突探索上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ランダム関数の量子衝突探索上界）"]
+    requires: [quantum-cryptography.grover-iteration-count, cryptography.collision-resistant-hash]

@@ -1,0 +1,48 @@
+chapter: QCR4
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR1, QINF1, MCR14]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.bb84-basis-probabilities
+    name: "BB84の二基底の測定確率"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（BB84の二基底の測定確率）"]
+    requires: [quantum.computational-basis, quantum.local-born-distribution]
+  - id: quantum-cryptography.bb84-sifting
+    name: "理想BB84の基底照合"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（理想BB84の基底照合）"]
+    requires: [quantum-cryptography.bb84-basis-probabilities]
+  - id: quantum-cryptography.bb84-sift-count
+    name: "理想通信の基底一致数"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（理想通信の基底一致数）"]
+    requires: [quantum-cryptography.bb84-sifting]
+  - id: quantum-cryptography.bb84-intercept-resend
+    name: "測定・再送攻撃"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（測定・再送攻撃）"]
+    requires: [quantum-cryptography.bb84-sifting]
+  - id: quantum-cryptography.bb84-qber
+    name: "量子ビット誤り率"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（量子ビット誤り率）"]
+    requires: [quantum-cryptography.bb84-sifting]
+  - id: quantum-cryptography.bb84-intercept-error
+    name: "測定・再送攻撃の誤り確率"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（測定・再送攻撃の誤り確率）"]
+    requires: [quantum-cryptography.bb84-intercept-resend, quantum-cryptography.bb84-qber]
+  - id: quantum-cryptography.bb84-sample-test
+    name: "独立な測定・再送攻撃の標本検査"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立な測定・再送攻撃の標本検査）"]
+    requires: [quantum-cryptography.bb84-intercept-error]

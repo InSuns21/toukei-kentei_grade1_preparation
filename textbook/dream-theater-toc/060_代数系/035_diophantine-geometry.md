@@ -13,3 +13,5 @@
 10. [DIOG10 Thue方程式とRothの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG10/index.md)
 11. [DIOG11 Schmidt部分空間定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG11/index.md)
 12. [DIOG12 S単数方程式の有限性](textbook/volumes/dream_thater/代数系/DIOG/DIOG12/index.md)
+13. [DIOG13 曲線の整数点とSiegelの定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG13/index.md)
+14. [DIOG14 JacobianとAbel多様体のMordell–Weil定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG14/index.md)

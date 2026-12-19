@@ -54,11 +54,11 @@ chapters:
     title: "S単数方程式の有限性：部分空間定理の適用と退化解の処理"
   - id: DIOG13
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG13
-    status: planned
+    status: completed
     title: "曲線の整数点とSiegelの定理：種数・無限遠点、有限写像と近似の論理"
   - id: DIOG14
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG14
-    status: planned
+    status: completed
     title: "Jacobian・Abelian varietyのMordell–Weil：既存ECの降下を一般化、必要な高さと有限生成性"
   - id: DIOG15
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG15
