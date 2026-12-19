@@ -33,7 +33,7 @@ $$
 \Sigma=\frac{\hbar}{2}\begin{pmatrix}1&0\\0&1\end{pmatrix}.
 $$
 
-**定義の確認。** $\|\psi\|^2=(\pi\hbar)^{-1/2}\int_{\mathbb R}e^{-x^2/\hbar}dx=1$ です。$q,p$ は位置・運動量の自己共役作用素で、$\psi$ はSchwartz空間に属し二重積の共通定義域に入ります。平均は奇関数の積分から $\langle q\rangle=\langle p\rangle=0$。上の行列は実対称で、各成分は対称化積の期待値です。
+**定義の確認**。 $\|\psi\|^2=(\pi\hbar)^{-1/2}\int_{\mathbb R}e^{-x^2/\hbar}dx=1$ です。$q,p$ は位置・運動量の自己共役作用素で、$\psi$ はSchwartz空間に属し二重積の共通定義域に入ります。平均は奇関数の積分から $\langle q\rangle=\langle p\rangle=0$。上の行列は実対称で、各成分は対称化積の期待値です。
 
 実ベクトル $v$ に対して $v^T\Sigma v=\langle(\sum_I v_IY^I)^2\rangle\ge0$ です。この例では $\hbar\|v\|^2/2$ であり、揺らぎの分散が $\hbar$ に比例します。
 
