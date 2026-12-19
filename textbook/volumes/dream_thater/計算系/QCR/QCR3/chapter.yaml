@@ -1,0 +1,24 @@
+id: QCR3
+title: "Grover探索と量子安全性"
+volume: foundations
+status: supplementary
+prerequisites: [QCR1, MCR15]
+official_scope: []
+learning_objectives:
+  - Grover反復を二次元の回転として証明できる
+  - 既知の正解数に応じて反復回数と成功確率を評価できる
+  - 単一解探索の問い合わせ下界を導出し適用範囲を説明できる
+  - 鍵・原像・衝突探索の資源を区別できる
+definitions:
+  - { id: QCR3-DEF-01, name: "Grover反復" }
+theorems:
+  - { id: QCR3-THM-01, name: "Grover反復の二次元回転" }
+  - { id: QCR3-THM-02, name: "既知の正解数に対する探索回数" }
+  - { id: QCR3-THM-03, name: "単一解探索の量子問い合わせ下界" }
+  - { id: QCR3-THM-04, name: "ランダム関数の量子衝突探索上界" }
+canonical_examples: [4候補の探索, 反復の過剰適用, 表を使う衝突探索]
+problem_patterns: [QCR3-A01, QCR3-A02, QCR3-A03, QCR3-A04, QCR3-B01, QCR3-B02, QCR3-B03, QCR3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
