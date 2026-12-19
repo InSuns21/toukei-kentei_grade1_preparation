@@ -50,7 +50,37 @@ $$
 
 $B_N\Omega=\xi_N+\langle B_N\rangle\Omega$ を両辺のベクトルに代入します。$\langle\Omega,\xi_N\rangle=0$ で、$U^*\Omega=\Omega$ なので交差項は零になります。残る真空の項は実数 $\langle B_N\rangle$ の二乗です。ここで使う有限モード位相回転は有限占有数ベクトルを保つため左辺も定義できます。
 
-例えば一モードで $v_1=1/4$ のとき、$\langle B_1\rangle=1/4$ です。平均を引けば真空との内積が零となり、次の計算で示すように二粒子成分だけが残ります。
+### 定義の具体例
+
+<!-- definition-example-start: def-aqg36-connected-insertion -->
+
+$s=2$、$N=1$ とすると分散は $v_1=1/4$ です。[AQG29の固定面積Gaussian励起の内積](../AQG29/index.md#prop-aqg29-excitation-inner-product)で構成した真空と励起の基底を使い、$a=a_1$ と略記します。消滅・生成作用の積を順に計算すると
+
+$$
+q_1^2\Omega=\tfrac14(a+a^\dagger)^2\Omega
+=\tfrac14(\Omega+(a^\dagger)^2\Omega).
+$$
+
+真空と二粒子励起は直交するため、$\langle B_1\rangle=1/4$ です。従って
+
+$$
+\xi_1=(B_1-\tfrac14 I)\Omega
+=\frac{\sqrt2}{4}|2_1\rangle.
+$$
+
+ここでは $U=I$ と選びます。真空を固定するユニタリ写像です。有限占有数の線形包上で二次挿入を二回作用させても有限占有数の線形包に留まります。
+
+$$
+\langle\Omega,B_1^2\Omega\rangle
+=\|B_1\Omega\|^2
+=\frac1{16}+\frac2{16}=\frac3{16}.
+$$
+
+平均の二乗を引いた相関は $3/16-1/16=1/8$ で、$\|\xi_1\|^2=2/16=1/8$ と一致します。
+
+**定義の確認**：有限モードのGaussian状態で平均を引き、真空との内積が零のベクトルを得ました。選んだ写像は真空を固定し、演算子積は共通定義域上で定義できます。連結相関と中心化ベクトルの内積も一致します。
+
+<!-- definition-example-end -->
 
 <a id="prop-aqg36-pair-vector"></a>
 
