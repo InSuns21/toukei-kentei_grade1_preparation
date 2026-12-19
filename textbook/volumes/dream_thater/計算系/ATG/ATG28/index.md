@@ -2,7 +2,17 @@
 
 [多項式証明書の二誤差障壁](../ATG27/index.md#lem-atg27-obstruction) は、共有ラベル積を価格の低い積の和、整除される成分、小さな誤差に分けると矛盾することを示しました。今回は数体の異なる埋め込みでの近似から、まさにその分解を作ります。無限素点を実または複素埋め込みに対応するArchimedes素点と呼びます。特別な埋め込みでは目標テンソルに近く、他のいくつかの埋め込みでは価格の低いテンソルに近いという状況を比較します。
 
-一次資料：[Arithmetic tensor geometry, §16.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5915-L6115)。対数は底2。前講の $J,P,g,X,S,w,D_X,q,t,\mathcal P$ の条件を引き継ぎます。数体 $K$ は $J$ とともに変化してよく、$r=[K:\mathbb Q]$、$\log r,\log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly}$ とします。$H$ は係数の大きさの上限で $P\le H\le 2^{\mathrm{poly}}$。無限素点の重み $d_v$ は前講と同じです。複素素点の二つの埋め込みは同じ一素点として扱い、跡では両方の値を数えます。
+一次資料：[Arithmetic tensor geometry, §16.3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5915-L6115)。対数は底2。前講の記号と条件を引き継ぎます。
+
+数体 $K$ は $J$ とともに変化してよく、次数 $r=[K:\mathbb Q]$ について
+
+$$
+\log r,\quad \log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly}
+$$
+
+とします。$H$ は係数の大きさの上限で $P\le H\le 2^{\mathrm{poly}}$ です。
+
+無限素点の重み $d_v$ は前講と同じです。複素素点の二つの埋め込みは同じ一素点として扱い、跡では両方の値を数えます。
 
 ## 1. 何を同時には達成できないか
 
@@ -29,10 +39,11 @@ $
 > とする。数体 $K$ の次数 $r$ と判別式、サイズ上限は
 
 $
-\begin{gathered}
-\log r,\ \log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly},\\
+\log r,\ \log|\mathrm{disc}(K)|^{1/r}\le\mathrm{poly},
+$
+
+$
 P\le H\le2^{\mathrm{poly}}
-\end{gathered}
 $
 
 > を満たすとする。次の全てを満たす $K$ 係数テンソル $T$（$X$ と同形状、係数列の共同サイズは $H$ 以下）の列は存在しない。
@@ -46,10 +57,11 @@ $
 > また (ii) を次に置き換えても同じ排除が成立する。$P\le H_0\le H$ を満たす $H_0$ と、上界 $w+1$ の多項式証明書を持つ同形状の整数テンソル $Y$ があり、
 
 $
-\begin{gathered}
-Y\equiv X\pmod{2^q},\qquad \|Y\|_F\le 2^{H_0},\\
+Y\equiv X\pmod{2^q},\qquad \|Y\|_F\le 2^{H_0},
+$
+
+$
 \|\iota(T)-Y\|_F\le2^{-H_0/g^4}
-\end{gathered}
 $
 
 > とする。
@@ -383,7 +395,29 @@ $\rho g^2tQ/3=(1/2)(1/100)10(2\cdot10^6)/3=100000/3$。全半径対数和は $-3
 仮に二次体で特別側の跡の寄与が $Y^{\otimes t}+L_1$、選択側の寄与が $cZ_\sigma+L_2$、跡 $F$ が $2^q$ の整数倍、$Y\equiv X\bmod 2^q$ とします。$\|L_1\|_F,\|L_2\|_F\le J^{-a}$ が全固定 $a$ で十分大きい $J$ に成立し、$cZ_\sigma$ は価格上界 $t(w-g/2)$ の積の和で項数条件も満たすとします。前講の障壁に代入する三成分を作り、選択側の符号と合同条件を確認してください。
 
 <!-- solution-start -->
-跡の式は $F=Y^{\otimes t}+L_1+cZ_\sigma+L_2$。移項して $Y^{\otimes t}=F-cZ_\sigma-L_1-L_2$。冪の合同により $D=Y^{\otimes t}-X^{\otimes t}$ は成分ごとに $2^q\mathbb Z$ に入ります。従って $X^{\otimes t}=Z+G+L$ で $Z=-cZ_\sigma$、$G=F-D$、$L=-L_1-L_2$ と置けば、$G\in2^q\mathbb Z$、$\|L\|_F\le2J^{-a}$。任意の固定指数を選べるので $J^{-\omega(1)}$ です。負号はスカラーに吸収でき、積数と価格上界を変えません。前講の証明書と係数の大きさの条件も一様に満たし、全固定 $B$ でこの分解が構成できるなら [多項式証明書の二誤差障壁](../ATG27/index.md#lem-atg27-obstruction) に矛盾します。合同を確認せず $G=F-D$ としては整除性が失われます。
+跡の式は
+
+$$
+F=Y^{\otimes t}+L_1+cZ_\sigma+L_2.
+$$
+
+移項して
+
+$$
+Y^{\otimes t}=F-cZ_\sigma-L_1-L_2
+$$
+
+となります。冪の合同により $D=Y^{\otimes t}-X^{\otimes t}$ は成分ごとに $2^q\mathbb Z$ に入ります。
+
+従って $X^{\otimes t}=Z+G+L$ とするには
+
+$$
+Z=-cZ_\sigma,\quad G=F-D,\quad L=-L_1-L_2
+$$
+
+と置けばよく、$G\in2^q\mathbb Z$、$\|L\|_F\le2J^{-a}$ です。任意の固定指数を選べるので $J^{-\omega(1)}$ です。
+
+負号はスカラーに吸収でき、積数と価格上界を変えません。前講の証明書と係数の大きさの条件も一様に満たし、全固定 $B$ でこの分解が構成できるなら [多項式証明書の二誤差障壁](../ATG27/index.md#lem-atg27-obstruction) に矛盾します。合同を確認せず $G=F-D$ としては整除性が失われます。
 <!-- solution-end -->
 
 ## 6. 次講へ

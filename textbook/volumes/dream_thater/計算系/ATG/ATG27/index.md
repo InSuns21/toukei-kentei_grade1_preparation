@@ -2,7 +2,11 @@
 
 [全有限次元のmodular平坦空間の存在](../ATG26/index.md#thm-atg26-all-flats) により平面の二誤差評価を使えるようになりました。数体の各埋め込みから集めたテンソルは、まだ二進有理数の格子上にあるとは限りません。しかも単に成分を丸めると価格の上界を失います。ここでは価格の上界を全てのパラメータ値で保証し、分母を短くしてから跡に掛ける数を選びます。
 
-一次資料：[Arithmetic tensor geometry, §16.1–16.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5556-L5915)。対数は底2。$J\to\infty$ とし、$\mathrm{poly}$ は固定データに依存してよい $J$ の多項式上界、$J^{-\omega(1)}$ は任意固定 $a>0$ に対して $O(J^{-a})$ となる誤差を表します。$P$ は任意固定 $a>0$ に対して $P/J^a\to\infty$ を満たし、$\log P\le\mathrm{poly}$ とします。
+一次資料：[Arithmetic tensor geometry, §16.1–16.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5556-L5915)。対数は底2。
+
+$J\to\infty$ とし、$\mathrm{poly}$ は固定データに依存してよい $J$ の多項式上界です。$J^{-\omega(1)}$ は任意固定 $a>0$ に対して $O(J^{-a})$ となる誤差を表します。
+
+$P$ は任意固定 $a>0$ に対して $P/J^a\to\infty$ を満たし、$\log P\le\mathrm{poly}$ とします。
 
 ## 1. パラメータを変えても価格を保つ
 
@@ -46,7 +50,18 @@ $
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg27-certificate -->
-二地点を距離1に置き、行列 $\Phi(a,b)=\begin{pmatrix}a&ab\\1&b\end{pmatrix}$ を考えます。これは列 $(a,1)^\top$ と行 $(1,b)$ の外積なので、任意の代入で非零の単純テンソル（階数1）、価格0です。例えば $a=3/8,b=i$ を代入すると成分は $3/8,3i/8,1,i$ です。全次数は高々2、各成分の係数絶対値和は1、両パラメータの正の対数は0です。従って $u=0$ の条件を全て満たします。これに対し $\operatorname{diag}(1,z)$ は $z=0$ で階数1でも、$z=1$ では二値wireになり価格1です。代入一点での価格だけでは上界0の証明書になりません。
+二地点を距離1に置き、行列
+
+$$
+\Phi(a,b)=\begin{pmatrix}a&ab\\1&b\end{pmatrix}
+=(a,1)^\top(1,b)
+$$
+
+を考えます。外積なので、任意の代入で非零の単純テンソル（階数1）、価格0です。
+
+例えば $a=3/8,b=i$ を代入すると成分は $3/8,3i/8,1,i$ です。全次数は高々2、各成分の係数絶対値和は1、両パラメータの正の対数は0です。従って $u=0$ の条件を全て満たします。
+
+これに対し $\operatorname{diag}(1,z)$ は $z=0$ で階数1でも、$z=1$ では二値wireになり価格1です。代入一点での価格だけでは上界0の証明書になりません。
 <!-- definition-example-end -->
 
 配線網を使う場合には局所写像の全成分を変数にして [配線網と階数分解の価格評価](../../MMX/MMX8/index.md#thm-mmx8-network-rank) を適用します。wireの長さ $\ell_e$ と次元 $d_e$ の積算 $\sum_e\ell_e\log d_e$ は変数値に依存しません。次数・係数絶対値和・指定代入の大きさは別に点検します。非零の単純テンソルの価格が0であるのは、全地点が1次元の積から局所制限で得られ、逆に非零の成分を一つずつ取り出せるためです。
@@ -139,7 +154,15 @@ $
 <!-- proof-start -->
 ### 証明
 
-**実数化と精密丸め。** $X,G$ は実数なので実部を取れます。整数係数の証明書は共役代入で共役テンソルを表すので、$\operatorname{Re} Z=(Z+\overline Z)/2$ は高々 $2m$ 項の形のままです。$c_j/2$ も独立変数にします。成分を全てのパラメータの整数多項式とみなしたとき、その全次数 $d$ と係数絶対値和の対数 $h$ は $J,t$ の多項式で抑えられます。実際、各積では次数を足し、係数絶対値和は掛けるので対数は足し、和ではさらに $\log(2m)$ を足せばよいです。
+**実数化と精密丸め。** $X,G$ は実数なので実部を取れます。整数係数の証明書は共役代入で共役テンソルを表すので、
+
+$$
+\operatorname{Re}Z=(Z+\overline Z)/2
+$$
+
+は高々 $2m$ 項の形のままです。$c_j/2$ も独立変数にします。
+
+成分を全てのパラメータの整数多項式とみなしたとき、その全次数 $d$ と係数絶対値和の対数 $h$ は $J,t$ の多項式で抑えられます。実際、各積では次数を足し、係数絶対値和は掛けるので対数は足し、和ではさらに $\log(2m)$ を足せばよいです。
 
 変数の絶対値を $2^M$ 以下（$M\ge1$）とし、$s=\lceil2^{J^C}\rceil$ 桁まで実部と虚部を二進有理数に丸めます。共役対は共役のまま丸めます。変数一個の差は高々 $2^{1-s}$、丸め後も絶対値 $2^{M+1}$ 以下です。次数 $a\le d$ の単項式の差を、積の因子を一個ずつ取り替える $a$ 項に分けると $a2^{1-s}2^{(a-1)(M+1)}$ 以下。係数絶対値和 $2^h$ を掛け、成分誤差は
 
@@ -191,7 +214,19 @@ $$
 
 ## 4. 数体の分母と局所球
 
-次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。局所絶対値は $\mathbb Q$ の標準絶対値を延長し、局所次数の比を $d_v=[K_v:\mathbb Q_{v_0}]/r$ とします。[数体上のスカラーの対数高さ](../ATG5/index.md#def-atg5-scalar-height) と同じ重みで、無限素点の総重みは1です。有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$、下の有理素数を $p$ とします。[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) より $d_v=ef/r$ です。[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) の一様化元 $\pi$ には $|\pi|_v=p^{-1/e}$ となる絶対値を使います。
+次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。
+
+局所絶対値は $\mathbb Q$ の標準絶対値を延長し、局所次数の比を
+
+$$
+d_v=[K_v:\mathbb Q_{v_0}]/r
+$$
+
+とします。[数体上のスカラーの対数高さ](../ATG5/index.md#def-atg5-scalar-height) と同じ重みで、無限素点の総重みは1です。
+
+有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$、下の有理素数を $p$ とします。[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) より $d_v=ef/r$ です。
+
+[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) の一様化元 $\pi$ には $|\pi|_v=p^{-1/e}$ となる絶対値を使います。
 
 <a id="def-atg27-joint-size"></a>
 
@@ -262,7 +297,24 @@ $
 <!-- proof-start -->
 ### 証明
 
-有限球は $c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v}$ で、$2^{R_v}=p^{-n_v/e_v}$ と書けます。共通の非零整数 $m_0$ で各球を掛け、全ての有限素点で中心が局所整数、指数が非負になるようにします。非零の指数を持つ有限個の素イデアル冪について中国剰余定理を適用します。局所中心は有限商の元で指定でき、$\mathcal O_K/\mathfrak p^n$ とその完備化の同じ商は一致します。従って整元 $a$ を同時に選べます。$c=a/m_0$ とすると元の有限球に入ります。[Dedekind整域の素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、元の尺度に戻した解全体は $c+\mathfrak b$、$\mathfrak b=\prod_{v\nmid\infty}\mathfrak p_v^{n_v}$ です。分数イデアルのノルムは素イデアル冪の積として負指数にも拡張でき、
+有限球は
+
+$$
+c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v},
+\qquad 2^{R_v}=p^{-n_v/e_v}
+$$
+
+と書けます。共通の非零整数 $m_0$ で各球を掛け、全ての有限素点で中心が局所整数、指数が非負になるようにします。
+
+非零の指数を持つ有限個の素イデアル冪について中国剰余定理を適用します。局所中心は有限商の元で指定でき、$\mathcal O_K/\mathfrak p^n$ とその完備化の同じ商は一致します。従って整元 $a$ を同時に選べます。
+
+$c=a/m_0$ とすると元の有限球に入ります。[Dedekind整域の素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、元の尺度に戻した解全体は $c+\mathfrak b$ です。ここで
+
+$$
+\mathfrak b=\prod_{v\nmid\infty}\mathfrak p_v^{n_v}.
+$$
+
+分数イデアルのノルムは素イデアル冪の積として負指数にも拡張でき、
 
 $$
 N\mathfrak b=\prod_{v\nmid\infty}p^{f_v n_v}
@@ -271,9 +323,41 @@ $$
 
 無限球の中心から $c$ の各像を引きます。[Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) で実座標をそのまま、複素座標は実部と虚部をそれぞれ $\sqrt2$ 倍した $\mathbb R^r$ に置きます。各無限素点の座標（複素なら二座標）を $2^{R_v}$ で割る対角変換を $D^{-1}$ とし、$\mathfrak b$ の像を変換した格子を $L$ とします。
 
-[整数環とイデアルの共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume) の格子性は分数イデアルにも非零整数倍して適用できるため、$L$ は全階数の格子です。変換前の像を $L_0$、複素座標を共役にする実線形写像を $C$、Minkowski埋め込みを $j$ とします。内積 $\langle j(x),Cj(y)\rangle$ は体の跡 $\operatorname{Tr}(xy)$ に一致します。具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。$\mathfrak b$ の整数基底 $\beta_1,\ldots,\beta_r$ に関する跡行列 $(\operatorname{Tr}(\beta_i\beta_j))_{ij}$ は有理係数で非退化なので、その逆行列から $\operatorname{Tr}(\beta_i y)=n_i$ を任意の整数列 $(n_i)$ に対して解いた $y\in K$ を得ます。従って $L_0^*$ の全ての元はこの形の $Cj(y)$ です。
+[整数環とイデアルの共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume) の格子性は分数イデアルにも非零整数倍して適用できるため、$L$ は全階数の格子です。
 
-大域的な余異なるを $\mathfrak D_K^{-1}=\{y\in K:\operatorname{Tr}(y\mathcal O_K)\subset\mathbb Z\}$ と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、$\mathfrak b$ はイデアルなので $y\mathfrak b\subset\mathfrak D_K^{-1}$、逆も成立します。[非零分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) により $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ と同値です。整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) なので、余異なるの基底の座標行列は $M^{-1}$、$\mathcal O_K$ に対する相対共体積は $|\det M|^{-1}$。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
+変換前の像を $L_0$、複素座標を共役にする実線形写像を $C$、Minkowski埋め込みを $j$ とします。
+
+$$
+\langle j(x),Cj(y)\rangle=\operatorname{Tr}(xy).
+$$
+
+具体的に複素対の寄与は $2\operatorname{Re}(\sigma(x)\sigma(y))$ です。
+
+$\mathfrak b$ の整数基底 $\beta_1,\ldots,\beta_r$ に関する跡行列
+
+$$
+M_{\mathfrak b}=(\operatorname{Tr}(\beta_i\beta_j))_{ij}
+$$
+
+は有理係数で非退化です。任意の整数列 $(n_i)$ に対して逆行列を使い
+
+$$
+\operatorname{Tr}(\beta_i y)=n_i
+$$
+
+を解いた $y\in K$ を得ます。従って $L_0^*$ の全ての元はこの形の $Cj(y)$ です。
+
+大域的な余異なるを
+
+$$
+\mathfrak D_K^{-1}=\{y\in K:\operatorname{Tr}(y\mathcal O_K)\subset\mathbb Z\}
+$$
+
+と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、$\mathfrak b$ はイデアルなので $y\mathfrak b\subset\mathfrak D_K^{-1}$、逆も成立します。
+
+[非零分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) により $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ と同値です。
+
+整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) です。余異なるの基底の座標行列は $M^{-1}$、$\mathcal O_K$ に対する相対共体積は $|\det M|^{-1}$。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
 
 $L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より
 
