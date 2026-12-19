@@ -10,6 +10,7 @@ learning_objectives:
   - "原始整数座標から高さと有界高さの有限性を導ける"
 definitions:
   - { id: DIOG2-DEF-01, name: "射影高さ" }
+  - { id: DIOG2-DEF-02, name: "原始整数座標" }
 theorems:
   - { id: DIOG2-THM-01, name: "射影高さの不変性と非負性" }
   - { id: DIOG2-THM-02, name: "原始整数座標による射影高さの計算" }

@@ -14,11 +14,16 @@ concepts:
     kind: theorem
     introduction: formal
     requires: [diophantine-geometry.projective-height, diophantine-geometry.weight-refinement, number-theory.global-product-formula]
+  - id: diophantine-geometry.primitive-coordinates
+    name: 原始整数座標
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.projective-space]
   - id: diophantine-geometry.rational-projective-height
     name: 原始整数座標による射影高さの計算
     kind: theorem
     introduction: formal
-    requires: [diophantine-geometry.height-invariance]
+    requires: [diophantine-geometry.height-invariance, diophantine-geometry.primitive-coordinates]
   - id: diophantine-geometry.rational-height-finiteness
     name: 有界高さの有理射影点の有限性
     kind: proposition
