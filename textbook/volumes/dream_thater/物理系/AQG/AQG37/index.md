@@ -8,7 +8,7 @@
 
 ## 2. 非可換でも成立する集束の下界
 
-固定した正の面積 $\mathscr A$ のHilbert空間 $K_{\mathscr A}$ を考えます。角の面積半径密度を表す正の作用素を $R_y$ とし、面積の規格化を
+固定した正の面積 $\mathscr A$ のHilbert空間 $K_{\mathscr A}$ を考えます。古典的な[面積半径密度](../AQG10/index.md#def-aqg10-area-shape)に対応する正の作用素を $R_y$ とし、面積の規格化を
 
 $$
 \int_S\|R_y\xi\|^2d\mu(y)=\mathscr A\|\xi\|^2
@@ -16,7 +16,7 @@ $$
 
 とします。以下ではまず可測な有界作用素の族を取り、$a=\int_S R_y d\mu(y)$ は有界で単射な正の作用素と仮定します。積分はベクトルへの作用で定義します。単射性はこの模型では規格化からも確認できます。$a\xi=0$ なら $\int\langle\xi,R_y\xi\rangle d\mu=0$ です。各項は $\|R_y^{1/2}\xi\|^2$ なのでほとんど至る所で零となり、$R_y\xi=0$ です。規格化に戻ると $\mathscr A\|\xi\|^2=0$、従って $\xi=0$ です。
 
-逆平方根 $a^{-1/2}$ は正のスペクトル上で定義し、定義域は全空間とは限りません。
+逆平方根 $a^{-1/2}$ は[非有界自己共役作用素のスペクトル定理](../../../解析系/QM/QM6/index.md#thm-qm6-unbounded-self-adjoint-spectral)で正のスペクトル値 $\lambda$ に $\lambda^{-1/2}$ を対応させます。ここで $\mu_\psi(I)=\|E_a(I)\psi\|^2$ はスペクトル射影から得る測度です。[非有界スペクトル積分の定義域とノルム](../../../解析系/QM/QM6/index.md#prop-qm6-unbounded-integral-domain)により、$D(a^{-1/2})$ は $\int_{(0,\infty)}\lambda^{-1}d\mu_\psi(\lambda)$ が有限となるベクトルの集合です。定義域は全空間とは限りません。
 
 光線の集束を表す正の自己共役作用素 $X_y(v)$ に上限 $M\ge0$ を課した $X_{y,M}(v)=\min(X_y(v),M)$ をスペクトルで定めます。$R_y$ と $X_y(v)$ が可換であるとは仮定しません。角方向の和も含めた時計の順序を、[AQG31の切断した時計形式の閉性](../AQG31/index.md#prop-aqg31-normalized-clock)を踏まえ、原論文(4.27)のようにノルム二乗で表します。
 
@@ -24,7 +24,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（量子集束の時計形式の下界）**
-> 固定面積 $\mathscr A>0$、$0<\epsilon<1$、$\mu(S)=4\pi$ とする。正の有界作用素 $R_y$ が $\int_S\|R_y\xi\|^2d\mu=\mathscr A\|\xi\|^2$ を満たし、$a=\int_S R_y d\mu$ は正の単射とする。
+> Hilbert空間 $K_{\mathscr A}$、固定面積 $\mathscr A>0$、$0<\epsilon<1$、$\mu(S)=4\pi$ とする。正の有界作用素 $R_y$ が $\int_S\|R_y\xi\|^2d\mu=\mathscr A\|\xi\|^2$ を満たし、$a=\int_S R_y d\mu$ は正の単射とする。
 > 正自己共役な $X_y(v)\ge0$ とそのスペクトル切断 $X_{y,M}=\min(X_y,M)$（$M\ge0$）を取り、以下の積分が可測であるとする。$\psi\in D(a^{-1/2})$ に対する形式
 
 $$
@@ -85,13 +85,33 @@ $$
 第一の下界に代入して結論を得ます。$M$ を増やすと、各 $X_y(v)$ に対する同じスペクトル上で指数の値が増加するので $q_M[\psi]$ は単調増加します。上限を取っても下界は保存されます。
 <!-- proof-end -->
 
-例えば角を二つの等面積セルに分け、$K_{\mathscr A}=\mathbb C^2$、$R_1=R_2=bI$、$b>0$ とします。このとき $\mathscr A=4\pi b^2$、$a=4\pi bI$ です。$\epsilon=1/2$、両セルの $X_{y,M}$ が $\operatorname{diag}(0,\log 3)$ のとき、時計行列は
+例えば角を二つの等面積セルに分け、$K_{\mathscr A}=\mathbb C^2$、$R_1=R_2=bI$、$b>0$ とします。このとき $\mathscr A=4\pi b^2$、$a=4\pi bI$ です。$\epsilon=1/2$、両セルの $X_{y,M}$ が標準正規直交基底で $\operatorname{diag}(0,\log 3)$（$M\ge\log 3$）のとき、$R_ya^{-1/2}=\sqrt{b/(4\pi)}I$ です。従って時計形式は
+
+$$
+q_M[\psi]=\frac b2(|\psi_1|^2+3|\psi_2|^2)
+$$
+
+となり、時計行列は
 
 $$
 T_M=\frac b2\operatorname{diag}(1,3).
 $$
 
 両固有値は下界 $b/2$ 以上です。同じ面積でも第二成分の時計は長くなります。一般には $a$ と $X_{y,M}$ を交換してこのような対角表示を作ることはできませんが、証明した評価は使えます。
+
+連続角積分の模型でも、命題の可測性と規格化の仮定のもとで各 $q_M$ は稠密な定義域上の閉形式です。まず $a$ は単射なので $E_a([1/n,\infty))$ は恒等作用素へ強収束します。その像は逆平方根の定義域に含まれるため $D(a^{-1/2})$ は稠密です。次に命題の両側評価で $B=(1-\epsilon)\mathscr A>0$ と書くと、
+
+$$
+\min(1,B)(\|\psi\|^2+\|a^{-1/2}\psi\|^2)
+\le \|\psi\|^2+q_M[\psi]
+$$
+
+$$
+\|\psi\|^2+q_M[\psi]
+\le\max(1,Be^M)(\|\psi\|^2+\|a^{-1/2}\psi\|^2).
+$$
+
+$q_M$ の半双線形形式は被積分ベクトルの内積を積分して得られます。両側評価により、その形式ノルムは $a^{-1/2}$ のグラフノルムと同値です。逆平方根はスペクトル積分で得た閉作用素なので、[閉作用素のグラフノルムの完備性](../../../解析系/EVOL/EVOL1/index.md#thm-evol1-graph-norm-complete)から形式ノルムでも完備になります。[AQG31の切断した時計形式の閉性](../AQG31/index.md#prop-aqg31-normalized-clock)で用いた閉形式の表現定理を適用すれば、$q_M$ を表す正自己共役な時計 $T_M$ が得られます。
 
 切断を外す場合、増加する閉形式の極限の定義域の閉包を $K_0$ とします。閉形式の表現定理を適用できる条件のもとでは極限時計 $T$ は $K_0$ 上の正自己共役作用素となります。$K_0=K_{\mathscr A}$ かどうかはこの下界からは分かりません。これについては [AQG31のレゾルベントの議論](../AQG31/index.md#prop-aqg31-clock-resolvent)を使い、次講で検討します。
 
@@ -103,7 +123,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（許容時計からの面積スペクトル上限）**
-> 正の自己共役作用素 $\widehat A,T$ が強可換で、同時スペクトル測度が $t\ge c\sqrt{a}$（$c=(1-\epsilon)/\sqrt{4\pi}$）に支持されるとする。$P=E_T([0,\ell])$ に対し、$PH$ は $\widehat A$ の定義域に含まれ、
+> Hilbert空間 $H$ 上の正の自己共役作用素 $\widehat A,T$ が強可換で、$0<\epsilon<1$、$\ell>0$ とする。同時スペクトル測度が $t\ge c\sqrt{a}$（$c=(1-\epsilon)/\sqrt{4\pi}$）に支持されるとする。$P=E_T([0,\ell])$ に対し、$PH$ は $\widehat A$ の定義域に含まれ、
 
 $$
 0\le P\widehat A P\le
@@ -152,7 +172,9 @@ $c$ を代入して所望の上限になります。
 
 ## 4. 1ループの放射モードを数える
 
-原論文付録D.3では球対称の角を持つ背景の二次の摂動を扱います。角方向のテンソル調和関数の番号を $j\ge2$、磁気番号を $-j\le m\le j$、偏極を2種類とします。一つの調和関数に沿う実数値の摂動を $h(v)$ とし、両端で $h(\epsilon)=h(1)=0$ を課します。法線接続の摂動を $w(v)$ と書けば、線形化した角制約(D.39)は
+原論文付録D.3では球対称の角を持つ背景の二次の摂動を扱います。角方向のテンソル調和関数の番号を $j\ge2$、磁気番号を $-j\le m\le j$、偏極を2種類とします。一つの調和関数に沿う実数値の摂動を $h(v)$ とし、両端で $h(\epsilon)=h(1)=0$ を課します。法線接続の摂動を $w(v)$ と書きます。以下、プライムは角番号・偏極を固定した $v$ による常微分（例えば $h'=dh/dv$）です。滑らかな摂動を考えます。
+
+線形化した角制約(D.39)は次式です。
 
 $$
 (v^2w)'=-\frac{t_j}{2}v^2h',\qquad
@@ -166,16 +188,80 @@ w(v)=\frac{\epsilon^2w(\epsilon)}{v^2}
 -\frac{t_j}{2v^2}\int_\epsilon^v r^2h'(r)dr.
 $$
 
-二次の集束量は $Q[h]=\int_\epsilon^1(|w|^2+v^2|h'|^2/8)dv$ です。両項とも非負です。$g$ も同じ端点条件を満たすと、部分積分 により
+以下の二次形式の例では $w(\epsilon)=0$ として $w=w_h$ を $h$ の線形関数として定めます。これは初期値の選択であり、一般の初期値を零と断定するものではありません。初期値も独立な摂動データとするなら、二次形式は $h$ と初期値の組に対して定められ、以下の不等式はその組にも成立します。二次の集束量を
+
+$$
+Q[h]=\int_\epsilon^1\left(|w_h|^2+\frac{v^2|h'|^2}{8}\right)dv
+$$
+
+と定めます。両項とも非負です。以下、二乗可積分ノルムは
+
+$$
+\|f\|_2^2=\int_\epsilon^1|f(v)|^2dv
+$$
+
+とします。
+
+$g$ も同じ端点条件を満たし、$Q[g]$ は対応する解 $w_g$ で定めます。角制約に $g$ を掛けて積分すると、部分積分により
 
 $$
 \int_\epsilon^1 v^2h'g\,dv
-=\frac{2}{t_j}\int_\epsilon^1 v^2wg'\,dv.
+=-\frac{2}{t_j}[v^2w_hg]_\epsilon^1
++\frac{2}{t_j}\int_\epsilon^1 v^2w_hg'\,dv
+=\frac{2}{t_j}\int_\epsilon^1 v^2w_hg'\,dv.
 $$
 
-境界項が零であり、$\|w\|_2\le\sqrt{Q[h]}$、$\|g'\|_2\le\sqrt{8Q[g]}/\epsilon$ なので絶対値は $2\sqrt8\sqrt{Q[h]Q[g]}/(\epsilon t_j)$ 以下です。$h,g$ を交換して引けば、原論文(D.42)のシンプレクティック形式の積分部分は $1/t_j$ で抑えられます。
+境界項が零です。$v\ge\epsilon$ なので $\|w_h\|_2\le\sqrt{Q[h]}$、$\|g'\|_2\le\sqrt{8Q[g]}/\epsilon$ です。$v^2\le1$ とCauchy–Schwarzにより
 
-径方向について $x=vh,\ y=vg$ と置くと、積の微分を展開して $x'y-y'x=v^2(h'g-g'h)$ を得ます。また $h(\epsilon)=0$ から $\|h\|_2\le(1-\epsilon)\|h'\|_2$、従って $\|x'\|_2\le(2-\epsilon)\sqrt{8Q[h]}/\epsilon$ です。長さ $d=1-\epsilon$ の区間で $x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和 $x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)$ では正弦と余弦の直交性から
+$$
+\left|\int_\epsilon^1 v^2 h'g\,dv\right|
+\le \frac{2}{t_j}\|w_h\|_2\|g'\|_2
+\le\frac{2\sqrt8}{\epsilon t_j}\sqrt{Q[h]Q[g]}.
+$$
+
+$h,g$ を交換して引けば、原論文(D.42)のシンプレクティック形式の積分部分は $1/t_j$ で抑えられます。
+
+径方向について $x=vh,\ y=vg$ と置きます。積の微分を展開すると、次の恒等式を得ます。
+
+$$
+x'y-y'x=v^2(h'g-g'h).
+$$
+
+境界条件 $h(\epsilon)=0$ から
+
+$$
+h(v)=\int_\epsilon^v h'(r)\,dr
+$$
+
+です。[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)で積分を評価すると、
+
+$$
+|h(v)|^2\le (v-\epsilon)\int_\epsilon^v|h'(r)|^2\,dr
+\le(1-\epsilon)\|h'\|_2^2
+$$
+
+となります。区間全体で積分して平方根を取れば、
+
+$$
+\|h\|_2\le(1-\epsilon)\|h'\|_2
+$$
+
+を得ます。積の微分 $x'=h+vh'$ と $v\le1$ を使うと、
+
+$$
+\|x'\|_2\le\|h\|_2+\|h'\|_2
+\le(2-\epsilon)\frac{\sqrt{8Q[h]}}{\epsilon}
+$$
+
+です。
+
+長さ $d=1-\epsilon$ の区間で、$x,y$ が第 $N$ 以降のDirichlet正弦モードのみからなるとします。有限正弦和を
+
+$$
+x=\sum_{n\ge N}a_n\sqrt{2/d}\sin(n\pi(v-\epsilon)/d)
+$$
+
+と書けば、正弦と余弦の直交性から
 
 $$
 \|x\|_2^2=\sum_{n\ge N}|a_n|^2,\qquad
@@ -193,7 +279,7 @@ $$
 
 この数は $J^3$ の定数倍で抑えられます。論文ではこの評価から二次の集束量で規格化した正準モードを選び、一粒子の集束コスト $\nu_i>0$ の個数評価(D.45a)を導きます。以下ではそのモード分解と個数評価を入力として、状態数の結論を独立に証明します。一般の非線形・非可換な時計に対する占有数表示をここから仮定してはいけません。
 
-$s=\mathscr A/(4G_N\hbar)>0$ と置き、集束コストの予算を $Q_*\ge0$ とします。
+Newton定数 $G_N>0$ と換算Planck定数 $\hbar>0$ を用いて $s=\mathscr A/(4G_N\hbar)>0$ と置き、集束コストの予算を $Q_*\ge0$ とします。
 
 <a id="prop-aqg37-mode-count"></a>
 
@@ -298,7 +384,14 @@ $K$ を増やすと許容占有数を全て含むので同じ上界が $D$ に�
 - 問題: $R=\operatorname{diag}(2,1)$, $X=(\log2)\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$, $\eta=(1,0)^{\mathsf T}$ とする。$\|e^{X/2}R\eta\|^2$ を求め、上下界を確認せよ。
 
 <!-- solution-start -->
-**詳細解答。** $F=\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$ は $F^*=F,F^2=F$ なので $e^X=I+F$ です。$R\eta=(2,0)^{\mathsf T}$ から $\|e^{X/2}R\eta\|^2=\langle R\eta,(I+F)R\eta\rangle=4+2=6$。固有値は $1,2$ なので [時計形式の下界](#prop-aqg37-form-bound) の点ごとの評価は $4\le6\le8$ です。$RF$ と $FR$ の非対角成分は異なるため可換性は使っていません。
+**詳細解答。** $F=\begin{pmatrix}1&1\\1&1\end{pmatrix}/2$ は $F^*=F,F^2=F$ を満たす直交射影です。$F$ はその像で恒等作用素、核で零作用素なので $e^X=(I-F)+2F=I+F$ です。$R\eta=(2,0)^{\mathsf T}$ から $\|e^{X/2}R\eta\|^2=\langle R\eta,(I+F)R\eta\rangle=4+2=6$。固有値は $1,2$ なので [時計形式の下界](#prop-aqg37-form-bound) の点ごとの評価は $4\le6\le8$ です。実際に
+
+$$
+RF=\tfrac12\begin{pmatrix}2&2\\1&1\end{pmatrix},\qquad
+FR=\tfrac12\begin{pmatrix}2&1\\2&1\end{pmatrix}
+$$
+
+なので可換性は使っていません。
 <!-- solution-end -->
 
 
@@ -320,7 +413,7 @@ $K$ を増やすと許容占有数を全て含むので同じ上界が $D$ に�
 - 問題: $\epsilon=1/2$、$\widehat A=4\pi\operatorname{diag}(1,4,9)$, $T=\operatorname{diag}(1,1,2)$, $\ell=1$ とする。下界を検査し許容状態を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** 面積からの時計下界は $\operatorname{diag}(1/2,1,3/2)$ です。時計は各対角成分でこれ以上なので条件を満たします。$P=\operatorname{diag}(1,1,0)$ で、$PH=\operatorname{span}(e_1,e_2)$。最大面積 $16\pi$ は [面積スペクトル上限](#prop-aqg37-area-cap) の $4\pi/(1/2)^2$ と一致します。
+**詳細解答。** 共通の正規直交基底 $e_1,e_2,e_3$ で両作用素が対角なので、任意のスペクトル射影も同じ基底で対角となり強可換です。各基底ベクトルに対応する面積値 $a_i=4\pi i^2$ を $c\sqrt{a_i}$ に代入すると、面積からの時計下界は $\operatorname{diag}(1/2,1,3/2)$ です。時計は各対角成分でこれ以上なので条件を満たします。$P=\operatorname{diag}(1,1,0)$ で、$PH=\operatorname{span}(e_1,e_2)$。最大面積 $16\pi$ は [面積スペクトル上限](#prop-aqg37-area-cap) の $4\pi/(1/2)^2$ と一致します。
 <!-- solution-end -->
 
 
@@ -331,5 +424,34 @@ $K$ を増やすと許容占有数を全て含むので同じ上界が $D$ に�
 - 問題: [占有数の上界](#prop-aqg37-mode-count) の仮定を $N(u)\le C(su)^2$ に変更し、$Q_*>0$ の場合の対数上界を導け。
 
 <!-- solution-start -->
-**詳細解答。** 本文と同じ有限モードの幾何級数を使い、$t\int_0^\infty e^{-tu}C(su)^2du=2Cs^2/t^2$ を得ます。$t=m\beta$ なので $\log D_K\le\beta Q_*+2C(s/\beta)^2\sum_{m\ge1}m^{-3}$。級数は収束します。$N(Q_*)$ が有限で、各占有数が有限だから $D$ は有限で $D_K\to D$ です。$\beta=(s^2/Q_*)^{1/3}$ では $\beta Q_*=(sQ_*)^{2/3}$ かつ $(s/\beta)^2=(sQ_*)^{2/3}$。従って $\log D\le(1+2C\sum_{m\ge1}m^{-3})(sQ_*)^{2/3}$ です。角・径方向の有効な個数増加率が変われば状態数の指数も変わります。
+**詳細解答。** 本文と同じ有限モードの幾何級数を使い、$z=tu$（$t>0$）と置換し、部分積分を2回用いると
+
+$$
+t\int_0^\infty e^{-tu}C(su)^2du
+=\frac{Cs^2}{t^2}\int_0^\infty e^{-z}z^2dz
+=\frac{2Cs^2}{t^2}.
+$$
+
+$t=m\beta$ なので
+
+$$
+\log D_K\le\beta Q_*+2C(s/\beta)^2\sum_{m\ge1}m^{-3}.
+$$
+
+級数は収束します。$N(Q_*)$ が有限で、各占有数が有限だから $D$ は有限で $D_K\to D$ です。
+
+$\beta=(s^2/Q_*)^{1/3}$ を代入すると
+
+$$
+\beta Q_*=(sQ_*)^{2/3},\qquad
+(s/\beta)^2=(sQ_*)^{2/3}.
+$$
+
+従って
+
+$$
+\log D\le(1+2C\sum_{m\ge1}m^{-3})(sQ_*)^{2/3}.
+$$
+
+角・径方向の有効な個数増加率が変われば状態数の指数も変わります。
 <!-- solution-end -->
