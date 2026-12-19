@@ -2,7 +2,11 @@
 
 前講の [modular比較の前順序性](../ATG9/index.md#thm-atg9-modular-preorder) により、二つの誤差を許しても比較を合成できます。また [切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) が比較の必要条件を与えました。今回はテンソルの直和や積との両立を確認し、すべての適切な測り方による不等式が比較の十分条件にもなることを示します。
 
-一次資料：[Arithmetic tensor geometry, §5.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)。以下、対数は底2です。地点数 $k\ge2$ を固定し、有理数体上の [テンソルの半環構成](../../TSP/TSP10/index.md#thm-tsp10-tensor-semiring) による制限同値類を扱います。和は地点ごとの [直和](../../TSP/TSP5/index.md#def-tsp5-direct-sum) $\oplus$、積は地点ごとの [Kronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) $\boxtimes$ です。$X^n$ は後者の $n$ 乗、$RX$ は前者の $R$ 個のコピーを意味します。$X\preceq Y$ は正確な有理数係数の [制限](../../TSP/TSP4/index.md#def-tsp4-restriction)、$X\preceq_{\rm M}Y$ は [modular比較](../ATG9/index.md#def-atg9-modular-order) です。$D_r$ は [対角テンソル](../../TSP/TSP4/index.md#def-tsp4-diagonal) で、零元は $D_0$ の同値類、単位元は $D_1$ の同値類です。
+一次資料：[Arithmetic tensor geometry, §5.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)。以下、対数は底2です。地点数 $k\ge2$ を固定し、有理数体上の [テンソルの半環構成](../../TSP/TSP10/index.md#thm-tsp10-tensor-semiring) による制限同値類を扱います。
+
+和は地点ごとの [直和](../../TSP/TSP5/index.md#def-tsp5-direct-sum) $\oplus$、積は地点ごとの [Kronecker積](../../TSP/TSP5/index.md#def-tsp5-kronecker) $\boxtimes$ です。$X^n$ は後者の $n$ 乗、$RX$ は前者の $R$ 個のコピーを意味します。
+
+$X\preceq Y$ は正確な有理数係数の [制限](../../TSP/TSP4/index.md#def-tsp4-restriction)、$X\preceq_{\rm M}Y$ は [modular比較](../ATG9/index.md#def-atg9-modular-order) です。$D_r$ は [対角テンソル](../../TSP/TSP4/index.md#def-tsp4-diagonal) で、零元は $D_0$ の同値類、単位元は $D_1$ の同値類です。
 
 ## 1. 直和の中でコピーを共用する
 
@@ -109,7 +113,9 @@ $$
 
 です。固定した整数写像の $j$ 乗の成分は元の成分の $j$ 個の積なので高さは $O(j)$ 以下です。$j=0$ では一コピーに恒等写像を使います。
 
-全ての語で必要とされたコピー数の最大値を $m$ とします。$m\le2^{\epsilon n/2}$ なので目標のコピー上界を満たします。各地点で、コピー番号と語の組を添字として基底を並べ直します。例えば第 $i$ 地点で語 $w$ に必要なコピー数を $m_w$ とすると、入力基底を $(h,w,\alpha_i)$（$1\le h\le m$）、出力基底を $(w',\beta_i)$ と表せます。$w'=w$ かつ $h\le m_w$ の成分にその語の局所写像を入れ、それ以外を0とします。各語の中だけで上の局所写像を作用させ、使わないコピーには零写像を入れます。異なる語の間の写像成分は零とします。このブロック対角写像により、入力の全地点で同じ語の係数だけが、その語の出力ブロックへ写ります。
+全ての語で必要とされたコピー数の最大値を $m$ とします。$m\le2^{\epsilon n/2}$ なので目標のコピー上界を満たします。各地点で、コピー番号と語の組を添字として基底を並べ直します。
+
+例えば第 $i$ 地点で語 $w$ に必要なコピー数を $m_w$ とすると、入力基底を $(h,w,\alpha_i)$（$1\le h\le m$）、出力基底を $(w',\beta_i)$ と表せます。$w'=w$ かつ $h\le m_w$ の成分にその語の局所写像を入れ、それ以外を0とします。このブロック対角写像により、入力の全地点で同じ語の係数だけが、その語の出力ブロックへ写ります。
 
 したがって高誤差は各出力係数で所定の整数倍、低誤差は各出力係数で最大 $2^{-cn}$ 以下です。語の総数は $2^n$ ですが、異なる語の誤差を同じ成分に足さないため、これによる誤差増幅はありません。写像高さも各語の最大値で抑えられます。
 
@@ -135,7 +141,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（modularスペクトル点とmodularスペクトル）**
 >
-> 固定した $k\ge2$ 地点上の有理数係数テンソルの制限同値類の半環を $S$ とする。写像 $\phi:S\to\mathbb R_{\ge0}$ が次を満たすとき modularスペクトル点とする。
+> 固定した $k\ge2$ 地点上の有理数係数テンソルの制限同値類の半環を $S$ とする。写像 $\phi:S\to\mathbb R_{\ge0}$ が次を満たすとき modularスペクトル点とする。等式・含意は任意の $X,Y\in S$ に対して要求する。
 
 $$
 \begin{gathered}
@@ -150,7 +156,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg10-modular-spectrum -->
-**定義の確認**：任意の二分割 $I|J$ を固定し、前講と同じ [平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) の略記 $F_I=F_{I|J}$ を用います。$I$ 側の基底番号の組を行、$J$ 側の組を列に置き、$\phi(X)=\operatorname{rank}_{\mathbb Q}F_I(X)$（有理数体上の列空間の次元）とします。[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) を $K=\mathbb Q$ に適用すると、零の階数0、単位の階数1、直和の階数の和、Kronecker積の階数の積、制限同値類での値の一致が得られます。さらに [modular比較の切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) で最後の単調性を確認できるので、この写像は modularスペクトル点です。例えば二地点では、$D_2,D_3$ の係数は行・列の番号が同じときだけ1です。従って平坦化は単位行列 $I_2,I_3$ であり、
+**定義の確認**：任意の二分割 $I|J$ を固定し、前講と同じ [平坦化](../../TSP/TSP3/index.md#def-tsp3-flattening) の略記 $F_I=F_{I|J}$ を用います。$I$ 側の基底番号の組を行、$J$ 側の組を列に置き、$\phi(X)=\operatorname{rank}_{\mathbb Q}F_I(X)$（有理数体上の列空間の次元）とします。
+
+[平坦化階数によるスペクトル点](../../TSP/TSP11/index.md#thm-tsp11-flattening-spectral-point) を $K=\mathbb Q$ に適用すると、零の階数0、単位の階数1、直和の階数の和、Kronecker積の階数の積、制限同値類での値の一致が得られます。さらに [modular比較の切断階数単調性](../ATG9/index.md#thm-atg9-modular-flattening) で最後の単調性を確認できるので、この写像は modularスペクトル点です。
+
+例えば二地点では、$D_2,D_3$ の係数は行・列の番号が同じときだけ1です。従って平坦化は単位行列 $I_2,I_3$ であり、
 
 $$
 F_I(D_2\oplus D_3)=\operatorname{diag}(I_2,I_3),\qquad
