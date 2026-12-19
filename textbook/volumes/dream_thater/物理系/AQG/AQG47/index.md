@@ -34,7 +34,28 @@ $$
 > $\|a\|_2^2=(a,a)_2$ とする。行列の積で隣接準備を貼り、随伴で反転する。
 <!-- formal-statement-end -->
 
-**定義の確認**：$d=2$、$a=\begin{pmatrix}1&i\\0&0\end{pmatrix}$ とすれば、$a^\dagger a=\begin{pmatrix}1&i\\-i&1\end{pmatrix}$ です。対角成分を足すので $\|a\|_2^2=2$、$\zeta(a)=1$ です。一般に $(a^\dagger b)_{ii}=\sum_j\overline{a_{ji}}b_{ji}$ ですから、内積は行列成分の通常の複素内積です。全成分が零のときに限りノルムが零となり、第二変数に線形です。
+### 定義の具体例
+
+<!-- definition-example-start: def-aqg47-matrix-preparation -->
+
+$d=2$ とし、
+
+$$
+a=\begin{pmatrix}1&i\\0&0\end{pmatrix},
+\qquad a^\dagger=\begin{pmatrix}1&0\\-i&0\end{pmatrix}
+$$
+
+を取ります。二つとも複素二次正方行列です。積は
+
+$$
+a^\dagger a=\begin{pmatrix}1&i\\-i&1\end{pmatrix}
+$$
+
+となり、対角成分を足すと $\|a\|_2^2=2$、閉じた振幅は $\zeta(a)=1$ です。
+
+一般に任意の二行列に対して $(a^\dagger b)_{ii}=\sum_j\overline{a_{ji}}b_{ji}$ なので、準備内積は行列成分の通常の複素内積になります。全成分が零のときに限りノルムが零で、共役対称性と第二変数の線形性も成分和から従います。隣接する準備の積は再び同じ次数の正方行列となり、随伴を二度取れば元の準備に戻ります。
+
+<!-- definition-example-end -->
 
 <a id="prop-aqg47-matrix-gluing"></a>
 
