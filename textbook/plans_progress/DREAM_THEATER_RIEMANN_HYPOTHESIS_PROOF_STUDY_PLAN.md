@@ -961,3 +961,46 @@ unit strip の測度 dxdy/y²、x∈[0,1) の Fourier 直交性と h(0)=0 によ
 
 判定：Hecke 根の排除、局所正値性・大域実端点非零性、Rankin の畳み込み・重み・収束・正則化への橋、Amice 係数と打切り精度を再計算。AP対数密度・cusp平均二乗・primitive pair unfolding・regularized Eisenstein の上流、Euler系と Hodge–Tate law の本体、外部原典との全対応は残る。PCVB-V4/D-12 を完全解消済みとはしない。PLAN のみを更新し、講義status・manifest・共通規約は不変。
 
+### 横断監査第14回（2026-12-19）：局所コホモロジーの完全性と二次障害の移送
+
+対象は D-9 / V15 / D-11 の第11回残件。固定 Lean 版 40e56bab の実ファイルから CohP → CohAx → B2 の接続を再構成する。以下の係数加群は有限離散、作用は連続、係数写像は線形かつ同変とする。
+
+#### 1. CohAx の供給と H² の右完全性
+
+[cohAxAr, b2Ar](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/TaylorWilesObstructionBound.lean) は arSum・arGlob・arLoc・arGE・arUr・arCk を集約し、基準レベルと各補助レベルに CohAx を供給する。ここで CohP の局所有限性・Tate 双対性・Euler 標数・大域有限性・大域 Euler 標数・Greenberg–Wiles・Poitou–Tate・tame local は前提であって、この集約自体で原典定理が証明されるわけではない。
+
+[ArGlob.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ArGlob.lean) は有限集合 S に ℓ 上の素点を含め、ℓ≠2 とし、ℓM=0 から同じ加法群・同じ作用を Z/ℓZ 加群に移す。微分の符号・作用が変わらないため H¹,H² と H³ の消滅を移送できる。[CohDimTwoLocalOfLocalFiniteness.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/PublishedTheorems/GaloisCohomology₂/CohDimTwoLocalOfLocalFiniteness.lean) でも同じ作用から dn が一致することを証明している。
+
+[H2RightExactModLOfH3Subsingleton.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/H2RightExactModLOfH3Subsingleton.lean) の核心を再計算する。u:M→M'' を全射、K=ker u とし、2-cocycle c'' を任意の集合切断によって連続 2-cochain c に持ち上げる（有限離散ゆえ切断は連続）。d₂c(g,h,k)=g c(h,k)−c(gh,k)+c(g,hk)−c(g,h)。u d₂c=d₂c''=0 なので d₂c は K 値。d₃d₂=0 は g(h c(k,t))=(gh)c(k,t) と積の結合律を用いた項の対消去で成立する。H³(G,K)=0 から K 値の連続 b により d₂c=d₂b。よって c−b は 2-cocycle で u(c−b)=c''。H² の右完全性を得る。単に全射の切断を cocycle と見なしてはいない。
+
+[CohAxIso.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/CohAxIso.lean) の連続群同型の輸送ではコンパクト・Hausdorff により逆写像も連続。cochain の引戻しと逆引戻しは d と可換なので H¹,H² の同型を得る。局所制限の可換図と円分指標の整合により局所化像と双対不変元も移る。従って各補助レベルの実際の群へ輸送するのが必要であり、基準レベルの有限性だけから一様評価を宣言していない。
+
+#### 2. 局所余核と Poitou–Tate
+
+[CkCastMod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/CkCastMod.lean) は全射 q:∏_{v∈S}H²(G_v,M)→∏_w H²(G_w,Q_w) を構成する。w→S の単射と分解群の同型、各局所 H² の右完全性により、各 w の持ち上げを対応する v 成分に配置し他の成分を 0 とする。q∘res=loc₂。C= coker(loc₂) への全射を q' とする。[PoitouTateNormalised.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/PublishedTheorems/GaloisCohomology₂/PoitouTateNormalised.lean) の仮定は ℓ≠2 または F が全虚、r>0、原始 ℓ^r 乗根と正規化した局所 invariant、S が ℓ 上の素点を含むこと、円分指標と有限離散表現である。
+
+Poitou–Tate の末尾写像 t に対し ker t=im res⊆ker q'。C の各元 c の持ち上げ s(c) を選び、c↦t(s(c)) とすると、二つの値が一致すれば差が ker t に入り、q' により元も一致する。従って |C|≤|target(t)|。target は Tate 捻り付き双対の H⁰ の線形双対で、有限 Fℓ ベクトル空間の双対は同じ濃度。H⁰ 条件は f(gm)=ε(g)f(m)。ここでは標準的な線形単射 C→target を構成したとは主張しない（切断は集合写像）。Poitou–Tate 自体の証明と局所 invariant の原典規格化は別責務。
+
+#### 3. 非分岐型の局所 cocycle の持ち上げ
+
+[UnrLoc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DegreeCountCohomology/UnrLoc.lean) は分解群の残余指標の積 χ:G_v→(k×)^n と J=I∩ker χ を用いる。|k|=ℓ^f なので有限像の位数は (ℓ^f−1)^n の約数であり ℓ と互いに素、ker χ は開。[UnrBare.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DegreeCountCohomology/UnrBare.lean) の degree_count₂ を再計算する。J が自明に作用する M で Z_J={z∈Z¹(G_v,M):z|J=0} と置く。I/J の位数 d は ℓ と互いに素。I 上の cocycle は I/J に降下し、S_z=Σ_{s∈I/J}z(s) と置けば S_z=d z(t)+tS_z、ゆえに z(t)=t(−S_z/d)−(−S_z/d)。したがって制限 res_I(Z_J) は M の余境界の制限像と一致する。res_I の核は I 上で消える cocycle で、Frobenius の値 m∈M^I によって決まる。実際 z(uφ)=u z(φ)、一方 z(φ(φ⁻¹uφ))=z(φ) なので m は I 不変。I と φ が稠密生成するため一意性を得る。存在は有限 M に対する ZhatFin の有限巡回商構成による。よって |ker res_I|=|M^I|=|ker(d₀|I)|、両写像の像も同じなので |Z_J|=|M|。なお unrBare の公開ラッパーは RootEquality.unrBare を呼ぶ。ここでは同ファイルの抽象証明を再現したが、ラッパー先の全構成は未監査。
+
+[CardKerRangeAlt.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/CardKerRangeAlt.lean) は H¹ur=Z_J/d₀M を用い、|H¹ur|=|M|/(|M|/|H⁰|)=|H⁰|。全射 M→M'' の核 K にも同じ議論を適用すると Z_J(M)→Z_J(M'') の核は Z_J(K)、従って像の濃度は |M|/|K|=|M''|=|Z_J(M'')|。有限性より全射。これは cohomology class のみでなく J 上で厳密に 0 となる cocycle の持ち上げである。[OdLam.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/OdLam.lean) の ℓ 上では局所余境界の元を係数全射で持ち上げ、ℓ 外ではこの Z_J 全射を使う。
+
+#### 4. 局所条件付き H² の完全性
+
+[PushforwardPreservesSelmerCocycles.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/PushforwardPreservesSelmerCocycles.lean) の組 (a,b_w) は d₂a=0、π_w res a=d₁b_w を満たす。余境界は (d₁x,π_w res x+y_w)、y_w は J_w 上で余境界となる局所 1-cocycle。通常の大域 H² とこの組の商を同一視しない。
+
+[ExactMid.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ExactMid.lean) の短完全列 D'→D→D'' は大域および各局所の係数で完全。中間の class [p] が右で 0 なら、g(p)=(dx'',π res x''+y''_w)。x'' は有限離散切断で、y''_w は前節の局所条件を保つ全射で持ち上げる。得られた余境界 b を引くと g(p−b)=0 が cochain レベルで成立。p−b は f の像に入り、各成分の f の単射性と d・π の可換性により逆像も局所条件付き cocycle となる。従って ker H²(g)⊆im H²(f)。逆包含は gf=0。
+
+[CokerBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/CokerBound.lean) は右側の (a'',b''_w) を持ち上げる際、大域 H² の右完全性を使い、余境界の持ち上げで a の像を a'' に正確に一致させる。各 b_w は係数の集合切断で持ち上げる。この段階の defect e_w=π_w res a−d₁b_w は右に写して 0、従って左の係数への一意な逆像 c_w がある。d₂e_w=0 と左の単射性から c_w は 2-cocycle。もし [c_w]_w が loc₂ の像なら c_w=π_w res z−d₁x_w と書け、(a,b_w) から (kz,kx_w) を引いて defect が 0 となる。選んだ二つの持ち上げの defect の差が loc₂ の像なら、その差が左からの補正で持ち上がるため、余核の二元は同じ。よって局所条件付き H² の余核の濃度を Ck2 で上から抑える。大域 H² 全射だけで局所条件まで自動的に持ち上がるわけではない。
+
+[OdSESInv.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/OdSESInv.lean) の係数完全列について、奇ブロック行列は同じブロックの成分が 0 の行列なので成分ごとの持ち上げが可能。基底変換 W は W D_ty=D_block W、従って W⁻¹ D_block=D_ty W⁻¹。型の異なるブロックが保たれ、局所上三角条件も成分ごとに扱える。局所商で g(q)=0 のとき、共役した像の下三角成分は 0。上三角かつ奇ブロックの成分だけを持ち上げて共役を戻した m₀ は局所商で 0、g(m−m₀)=0。大域完全性から m−m₀=f(m')、従って局所商の完全性。ℓ 外の π は同型なので直ちに従う。
+
+#### 5. 二次障害から変形条件への移送
+
+[TranslGen.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/TranslGen.lean) では i:M₀→M が同変単射、N_w は安定、ker π_w=i⁻¹(N_w)。連続 1-cochain x_i の d₁x_i が i(M₀) に入り、局所補正 b_iw が cocycle で、x_i|w−b_iw−iτ_iw∈N_w。ξ_i=(i⁻¹d₁x_i,π_w τ_iw) とすれば d₂d₁=0 および N_w の安定性から局所条件付き 2-cocycle。Σ c_i ξ_i=(d₁x₀,π res x₀+y_w) が余境界なら Ψ₀=Σ c_i x_i−ix₀ は cocycle。c₀²=1 から Ψ₀(c₀)=im₀ に対し ρ(c₀)im₀=−im₀。2 が単元なので Ψ=Ψ₀+d₀(i(m₀/2)) は Ψ(c₀)=0。局所補正 y_w の J_w 上の余境界を π_w の全射で持ち上げ、m₀/2 の補正を加えて局所条件も維持する。
+
+[TranslDD.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/TranslDD.lean) の mk2(P,Z) は DD の ε'_j 成分 P_j と η 成分 Z のみを持つ。DD.epM(Y)·mk2(P,Z)=mk2(0,ΣY_jP_j)、逆順は mk2(0,ΣP_jY_j)。したがって基底変換後の η 成分は W⁻¹(Z+Σ[Y_j,P_j])W（符号は原版の wi1·mk2·w1 に対応）。P_j が偶、Y_j が奇なら交換子は奇で、型保存基底変換後の対角成分は 0。[Transl.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/Transl.lean) はこの係数・ブロック構成、ℓ 上の triN、ℓ 外の urLift、複素共役での補正を translGen に渡す。従って二次障害を消去した cocycle を実際の変形条件に移す経路を確認した。
+
+判定：局所条件を保持する完全性、Poitou–Tate による余核評価の使用条件、二次障害の移送を再計算。CohP の外部定理供給の全監査、RootEquality.unrBare の上流、変形環・極限加群との全接続は残る。今回も PLAN の監査証拠を追記するのみ。第三者独立査読と外部 Lean 全再ビルドは除外済み。自己検算と別観点での読み直しを行い、定理の無条件成立や PLAN 完了を宣言しない。
