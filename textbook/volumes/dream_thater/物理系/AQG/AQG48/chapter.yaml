@@ -1,0 +1,19 @@
+id: AQG48
+title: "全構成の再査定と比較"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG39","AQG40","AQG41","AQG42","AQG43","AQG44","AQG45","AQG46","AQG47"]
+official_scope: []
+learning_objectives:
+  - 光的境界からの構成の各段階の条件と結論を区別する
+  - 有限次元性・状態数・エントロピー・測度の式を再計算する
+  - 零結合・古典極限・逆反応・円筒の独立した模型を検算する
+  - 摂動重力・LQG・AdS/CFTとの適用範囲と未確立の入力を比較する
+definitions: []
+theorems: []
+canonical_examples: ["光的境界からの構成の各段階の条件と結論を区別する","有限次元性・状態数・エントロピー・測度の式を再計算する","零結合・古典極限・逆反応・円筒の独立した模型を検算する","摂動重力・LQG・AdS/CFTとの適用範囲と未確立の入力を比較する"]
+problem_patterns: ["AQG48-A01","AQG48-A02","AQG48-A03","AQG48-A04","AQG48-B01","AQG48-B02","AQG48-B03","AQG48-B04","AQG48-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
