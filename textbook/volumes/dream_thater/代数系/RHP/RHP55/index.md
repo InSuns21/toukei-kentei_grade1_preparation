@@ -8,7 +8,21 @@ Jimmie Adriazola, [From Automorphic Periods to an Arithmetic Criterion for the R
 
 ## 2. 周期行列のスペクトルを切り詰める
 
-総虚数体 $F$ 上で共役埋め込み間の計量が整合するHermitian格子を $N_u,C$、階数を $d_u,D>0$ とします。添字 $u$ は有限非空な語の集合 $W$ を走り、$d_W=\sum_u d_u$ とします。整数格子写像 $B_u:N_u\to C$ の高さの上界を $h_u$ とします。零写像の場合は高さの対数を取らず、任意の有限な $h_u$ を割り当てます（[写像の高さ](../RHP19/index.md#def-rhp19-map-height)）。一つの複素埋め込みで、共通のHilbert空間 $\mathcal H$（次元 $D'\ge D$）、全射 $\rho:\mathcal H\to C_{\mathbb C}$、線形写像 $A_u:\mathbb C^{d_u}\to\mathcal H$ と $I_u:\mathbb C^{d_u}\to N_{u,\mathbb C}$ が
+総虚数体 $F$ 上で共役埋め込み間の計量が整合するHermitian格子を $N_u,C$、階数を $d_u,D>0$ とします。
+
+添字 $u$ は有限非空な語の集合 $W$ を走り、$d_W=\sum_u d_u$ とします。
+
+整数格子写像 $B_u:N_u\to C$ の高さの上界を $h_u$ とします。零写像の場合は高さの対数を取らず、任意の有限な $h_u$ を割り当てます（[写像の高さ](../RHP19/index.md#def-rhp19-map-height)）。
+
+一つの複素埋め込みで、共通のHilbert空間 $\mathcal H$（次元 $D'\ge D$）を取ります。全射と線形写像
+
+$
+\rho:\mathcal H\to C_{\mathbb C},\quad
+A_u:\mathbb C^{d_u}\to\mathcal H,\quad
+I_u:\mathbb C^{d_u}\to N_{u,\mathbb C}
+$
+
+が
 
 $$
 \rho A_u=B_{u,\mathbb C} I_u
@@ -56,7 +70,15 @@ D'\left(\chi d_W+\sum_{u\ne v}\|A_u^*A_v\|_{\rm HS}^2\right)
 \le(1+\eta)(\chi d_W)^2.
 $$
 
-ここで正部分は固有値を $\max(\lambda,0)$ に置き換える操作、Hilbert–Schmidtノルムの二乗は成分の絶対値の二乗和です。第二式の和は順序付きです。非零固有値が $A_u^*A_u$ と $A_uA_u^*$ で一致するので $T=d_W-\sum_u\operatorname{tr}(I-A_u^*A_u)_+\ge\chi d_W$。また $Z_u^2\le Z_u$ であり、正半定値作用素 $X,Y$ について $\operatorname{tr}(XY)=\operatorname{tr}(Y^{1/2}XY^{1/2})\ge0$ です。従って
+ここで正部分は固有値を $\max(\lambda,0)$ に置き換える操作、Hilbert–Schmidtノルムの二乗は成分の絶対値の二乗和です。第二式の和は順序付きです。
+
+非零固有値が $A_u^*A_u$ と $A_uA_u^*$ で一致するので
+
+$
+T=d_W-\sum_u\operatorname{tr}(I-A_u^*A_u)_+\ge\chi d_W.
+$
+
+また $Z_u^2\le Z_u$ であり、正半定値作用素 $X,Y$ について $\operatorname{tr}(XY)=\operatorname{tr}(Y^{1/2}XY^{1/2})\ge0$ です。従って
 
 $$
 \operatorname{tr} Z_u Z_v
@@ -108,7 +130,9 @@ $$
 
 $r\in[0,L]$ に対し $Y=C_{\ge s-r,\mathbb C}$、$k=\operatorname{codim}_C Y$ とします。$P$ を $(\rho^{-1}Y)^\perp$ への直交射影とすれば、全射性から $\operatorname{rk}P=k$ です。
 
-$V_u=I_u^{-1}(N_{u,\ge s-r+h_u,\mathbb C})$ の余次元は、始域の閾値未満の傾きの数 $m_u(r)$ 以下です。[像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope)と因子分解により $PA_u$ は $V_u$ 上で零です。従って $\operatorname{rk}(PA_u)\le m_u(r)$。さらに
+$V_u=I_u^{-1}(N_{u,\ge s-r+h_u,\mathbb C})$ の余次元は、始域の閾値未満の傾きの数 $m_u(r)$ 以下です。
+
+[像の最小傾き不等式](../RHP19/index.md#thm-rhp19-image-slope)と因子分解により $PA_u$ は $V_u$ 上で零です。従って $\operatorname{rk}(PA_u)\le m_u(r)$。さらに
 
 $$
 0\le PZ_uP\le PA_uA_u^*P,\qquad PZ_uP\le P .
@@ -154,7 +178,17 @@ s-\mu(C)\le\frac1D\sum_i(s-\lambda_i(C))_+
 =\frac1D\int_0^L k(r)\,dr .
 $$
 
-各始域傾きが数えられる区間長は $\min(L,(s+h_u-\lambda_i(N_u))_+)$ です。上の凹関数を $f(t)=\min(1,qF_\eta(\min(1,t)))$ と書きます。階段関数 $t(r)=\sum_u m_u(r)/T_0$ の一定区間の値を $t_i$、区間長を $Lw_i$ とすれば $w_i>0,\sum_i w_i=1$ です。凹性の定義 $af(t)+(1-a)f(t')\le f(at+(1-a)t')$ を使います。二項を重み $w_1/(w_1+w_2)$ と $w_2/(w_1+w_2)$ で合成し、重み $w_1+w_2$ の一項に置き換えると左辺は増加します。残りの項も順に合成すると
+各始域傾きが数えられる区間長は $\min(L,(s+h_u-\lambda_i(N_u))_+)$ です。
+
+上の凹関数を $f(t)=\min(1,qF_\eta(\min(1,t)))$ と書きます。階段関数 $t(r)=\sum_u m_u(r)/T_0$ の一定区間の値を $t_i$、区間長を $Lw_i$ とすれば $w_i>0,\sum_i w_i=1$ です。
+
+凹性の定義（$0\le a\le1$）
+
+$
+af(t)+(1-a)f(t')\le f(at+(1-a)t')
+$
+
+を使います。二項を重み $w_1/(w_1+w_2)$ と $w_2/(w_1+w_2)$ で合成し、重み $w_1+w_2$ の一項に置き換えると左辺は増加します。残りの項も順に合成すると
 
 $
 L^{-1}\int_0^L f(t(r))\,dr
@@ -169,7 +203,13 @@ Paper 2 の定理2.1・系2.2のうち、この非圧縮・単位上限の場合
 
 ## 4. 同じ格子で局所行列式を評価する
 
-この節の行列式会計は一般の数体でも成立します。局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。共役素点を $\bar w$ と書き、$\ell_{\bar w}=\ell_w$ とします。基底行列 $P_w$ と局所非退化行列 $G_w$、有理な基準行列 $G_0$ を用い、ほとんど全ての $w$ で $G_w=G_0$ とします。分母を払う正整数 $Q_{\rm den}$ を選んで
+この節の行列式会計は一般の数体でも成立します。局所素点 $w$ の付値を $\operatorname{ord}_w$、一様化元を $\pi_w$、正の規格化重みを $\ell_w$ とします。
+
+共役素点を $\bar w$ と書き、$\ell_{\bar w}=\ell_w$ とします。
+
+基底行列 $P_w$ と局所非退化行列 $G_w$、有理な基準行列 $G_0$ を用い、ほとんど全ての $w$ で $G_w=G_0$ とします。
+
+分母を払う正整数 $Q_{\rm den}$ を選んで
 
 $$
 M_w=Q_{\rm den}P_w^tG_wP_{\bar w}
@@ -213,14 +253,18 @@ $$
 <!-- proof-start -->
 ### 証明
 
-飽和部分格子の商は局所DVR上で捩れがなく自由なので、その基底は全格子の基底へ延長できます。行部分は階数 $h$ を持ち、[切断余長の層表示](../RHP15/index.md#prop-rhp15-length-layers)と同じSmith指数 $\nu_i\ge0$ で、法 $\pi_w^l$ の像の最小生成元数は $\#\{i:\nu_i<l\}$ です。従って
+飽和部分格子の商は局所DVR上で捩れがなく自由なので、その基底は全格子の基底へ延長できます。
+
+行部分は階数 $h$ を持ち、[切断余長の層表示](../RHP15/index.md#prop-rhp15-length-layers)と同じSmith指数 $\nu_i\ge0$ で、法 $\pi_w^l$ の像の最小生成元数は $\#\{i:\nu_i<l\}$ です。従って
 
 $$
 \sum_i\nu_i\ge\sum_{l=1}^{n_w}\#\{i:\nu_i\ge l\}
 \ge\sum_{l=1}^{n_w}(h-m_{wl})_+.
 $$
 
-整可逆な行・列変換で最初の $h$ 行をSmith形にし、各行から $\pi_w^{\nu_i}$ を括り出すと残りの全行列は整です。変換の行列式は単元なので $J_w\ge\sum_i\nu_i$ です。$G_0G_w^{-1}$ についても、整可逆変換の後に各行の付値下界を括り出すと残りは整行列となります。負の下界でも同じ計算が成立するため $c_w\ge T_w$ です。
+整可逆な行・列変換で最初の $h$ 行をSmith形にし、各行から $\pi_w^{\nu_i}$ を括り出すと残りの全行列は整です。変換の行列式は単元なので $J_w\ge\sum_i\nu_i$ です。
+
+$G_0G_w^{-1}$ についても、整可逆変換の後に各行の付値下界を括り出すと残りは整行列となります。負の下界でも同じ計算が成立するため $c_w\ge T_w$ です。
 
 行列式の乗法性から
 
@@ -258,7 +302,9 @@ I_u^{\rm len}=\frac2{d_u}\sum_w\ell_w
 (\pi_w^{-\lfloor z_{uw}\rfloor}M^0_{u,w}/N_{u,w}).
 $$
 
-Paper 2 の命題2.4では、局所指数の総和を $\Gamma+\mathcal L-E_u-R_u$ と記録します。ここで $\Gamma$ は利得、$\mathcal L$ は共通の規格化項、$E_u,R_u$ は補正項です。すなわち $2\sum_w\ell_w\lfloor z_{uw}\rfloor=\Gamma+\mathcal L-E_u-R_u$ です。[指数による平均傾きの変化](../RHP53/index.md#thm-rhp53-index-slope)から
+Paper 2 の命題2.4では、局所指数の総和を $\Gamma+\mathcal L-E_u-R_u$ と記録します。ここで $\Gamma$ は利得、$\mathcal L$ は共通の規格化項、$E_u,R_u$ は補正項です。
+
+すなわち $2\sum_w\ell_w\lfloor z_{uw}\rfloor=\Gamma+\mathcal L-E_u-R_u$ です。[指数による平均傾きの変化](../RHP53/index.md#thm-rhp53-index-slope)から
 
 $$
 \mu(N_u)=\mu(M^0_u)+\Gamma+\mathcal L-E_u-R_u-I_u^{\rm len}.
@@ -266,7 +312,9 @@ $$
 
 局所の候補 $\Xi_{uw}$ があっても、実際に使うのは $\Xi'_{uw}=\Xi_{uw}\cap B_u^{-1}(\pi_w^{\lfloor z_{uw}\rfloor}C_w)$ とそのスカラー倍です。$\Xi'_{uw}=\Xi_{uw}$ を主張するなら像の包含を証明する必要があります。これを省くと指数費用を過小評価します。
 
-重みを $d_u/d_W$ とする平均を $\langle\cdot\rangle$、正の尺度を $\mathcal B$ とします。$A,g,m,P_T,b_t$ はその点で選んだ会計パラメータ、$T_u>0$ とし、
+重みを $d_u/d_W$ とする平均を $\langle\cdot\rangle$、正の尺度を $\mathcal B$ とします。
+
+$A,g,m,P_T,b_t$ はその点で選んだ会計パラメータ、$T_u>0$ とし、
 
 $$
 K_0=\Gamma+\mathcal L-mAg+AP_T,\quad
@@ -290,7 +338,15 @@ $$
 J_u=I_u^{\rm len}-\mu(M^0_u)+\max(U_u,b'_u+R_u).
 $$
 
-従って $\langle J_u\rangle\le J\mathcal B$、最小傾き $\mu_{\min}(C)\ge s-H\mathcal B$（$H>0$）、$q_{\rm dim}\ge D'/D$ なら[傾き移送](#thm-rhp55-cap-transfer)を $L=H\mathcal B$ として適用でき、
+従って次の尺度条件
+
+$
+\langle J_u\rangle\le J\mathcal B,\quad
+\mu_{\min}(C)\ge s-H\mathcal B,\quad
+H>0,\quad q_{\rm dim}\ge D'/D
+$
+
+が成り立つなら[傾き移送](#thm-rhp55-cap-transfer)を $L=H\mathcal B$ として適用でき、
 
 $$
 s-\mu(C)\le\mathcal B D_{\rm fil},\qquad
@@ -371,7 +427,11 @@ $s-\mu(C)\le D_{\rm fil}\mathcal B$ と $E_1\le R\mathcal B$ を足し、正の 
 
 ## 7. 一つの点から一様な算術仮説へ
 
-Paper 2 の仮説7.9は、上の数値条件を満たす実際のtheta族を一様に供給する要求です。任意に小さい $0<\varepsilon<1/52$ について、窓を選ぶ前に定数 $J_{\rm win}\ge3/2,K_{\rm mesh}>0,0<\kappa<1,x_*>1,0<\delta<1,C_0\ge1$ と $x\ge x_*$ の関数群を選びます。式(7.54)は、予算右辺が $x^{5\varepsilon}$ 以下であることに加え、
+Paper 2 の仮説7.9は、上の数値条件を満たす実際のtheta族を一様に供給する要求です。
+
+任意に小さい $0<\varepsilon<1/52$ について、窓を選ぶ前に定数 $J_{\rm win}\ge3/2,K_{\rm mesh}>0,0<\kappa<1,x_*>1,0<\delta<1,C_0\ge1$ と $x\ge x_*$ の関数群を選びます。
+
+式(7.54)は、予算右辺が $x^{5\varepsilon}$ 以下であることに加え、
 
 $$
 \delta\le\chi,\quad q_{\rm dim}\le C_0,\quad
@@ -384,7 +444,9 @@ J\le C_0x^{5\varepsilon},\quad
 \max(A_\infty,Q_0)\le C_0x^\varepsilon
 $$
 
-を要求します。$Y$ を任意に大きく取り、$[Y,Y^{3/2}]$ を含む許容窓 $[U,U^{J_{\rm win}}]$ で素数対 $q,d$ を一組選び、両端を含む疎メッシュの全点に対して、各点で同じ一シフト・非空な語族の実際のtheta liftを選びます。
+を要求します。$Y$ を任意に大きく取り、$[Y,Y^{3/2}]$ を含む許容窓 $[U,U^{J_{\rm win}}]$ で素数対 $q,d$ を一組選びます。
+
+両端を含む疎メッシュの全点に対して、各点で同じ一シフト・非空な語族の実際のtheta liftを選びます。
 
 必要な構成は、局所利得・補正係数、終端の整数像（指数の全費用を含む）、Bessel因子分解とGram評価、高さ、局所の符号付き行列式下界です。点ごとの異なるシフトは許されますが、同じ点のこれらの評価を異なるデータから集めることはできません。[同一許容データの結合](../RHP35/index.md#prop-rhp35-uniform-conjunction)が必要です。
 
@@ -464,7 +526,11 @@ $O=\mathbb Z[i]$ として $O^2$ から $O^2$ への有理写像 $\operatorname{
 $\mathbb Q$ 上で $D=2,P_p=\operatorname{diag}(p,1),G_0=I,G_p=\operatorname{diag}(p^{-1},p^2),Q_{\rm den}=1,X_\infty=I$ とします。他の素点で $P_w=G_w=I$ として、符号付き会計を検算してください。
 
 <!-- solution-start -->
-共役は恒等、$M_p=P_p^tG_pP_p=\operatorname{diag}(p,p^2)$ なので $J_p=3$。$G_0G_p^{-1}=\operatorname{diag}(p,p^{-2})$ なので $c_p=-1$。$\ell_p=\log p$、$\mu(C)=-2\log p/2=-\log p$、$a_\infty=0$。よって左辺 $(3-1)\log p/2=\log p$ と右辺 $0-0-(-\log p)$ が一致します。絶対値に置換すると $2\log p$ となり誤りです。
+共役は恒等、$M_p=P_p^tG_pP_p=\operatorname{diag}(p,p^2)$ なので $J_p=3$。
+
+$G_0G_p^{-1}=\operatorname{diag}(p,p^{-2})$ なので $c_p=-1$。
+
+$\ell_p=\log p$、$\mu(C)=-2\log p/2=-\log p$、$a_\infty=0$。よって左辺 $(3-1)\log p/2=\log p$ と右辺 $0-0-(-\log p)$ が一致します。絶対値に置換すると $2\log p$ となり誤りです。
 <!-- solution-end -->
 
 <a id="ex-rhp55-b3"></a>
