@@ -2,7 +2,7 @@
 
 ## 1. 何を証明したいのか
 
-ホモトピー同値は空間の連続変形で保存される情報を表します。位相同相は点の一対一対応を、微分同相はさらに滑らかな座標の互換性を要求します。[多様体のTOP・PL・DIFF構造](../SURG13/index.md#def-surg13-categories) で区別した三つのカテゴリーを、ここでは同じ球面について比較します。
+ホモトピー同値は空間の連続変形で保存される情報を表します。位相同相は連続で逆も連続な一対一対応を、微分同相はさらに滑らかな座標の互換性を要求します。[多様体のTOP・PL・DIFF構造](../SURG13/index.md#def-surg13-categories) で区別した三つのカテゴリーを、ここでは同じ球面について比較します。
 
 $$
 \text{微分同相}\ \Longrightarrow\ \text{位相同相}
@@ -38,7 +38,9 @@ H_i(S_\pm)\longrightarrow H_i(W)
 \longrightarrow H_{i-1}(S_\pm)\longrightarrow H_{i-1}(W)
 $$
 
-となります。ここで $i$ はホモロジーの次数で、係数はすべて整数です。最初の写像が全射なので、$H_i(W)$ から相対群への写像は零です。完全性により境界準同型 $H_i(W,S_\pm)\to H_{i-1}(S_\pm)$ は単射です。一方、最後の写像が単射なので境界準同型の像は零です。従って $H_i(W,S_\pm)=0$ です（$i\ge1$）。次数0でも両者が道連結なので相対群は零です。両球面と $W$ は単連結であり、滑らかな多様体はCW型を持つため、[単連結CW複体のホモロジー同値判定](../../HTOP/HTOP6/index.md#cor-htop6-homological-whitehead) から境界包含はホモトピー同値です。
+となります。ここで $i$ はホモロジーの次数で、係数はすべて整数です。最初の写像が全射なので、$H_i(W)$ から相対群への写像は零です。完全性により境界準同型 $H_i(W,S_\pm)\to H_{i-1}(S_\pm)$ は単射です。一方、最後の写像が単射なので境界準同型の像は零です。従って $H_i(W,S_\pm)=0$ です（$i\ge1$）。次数0でも両者が道連結なので相対群は零です。
+
+両球面と $W$ は単連結であり、滑らかな多様体はCW型を持つため、[単連結CW複体のホモロジー同値判定](../../HTOP/HTOP6/index.md#cor-htop6-homological-whitehead) から境界包含はホモトピー同値です。
 
 ### 積構造を得る
 
@@ -52,7 +54,13 @@ $$
 F_{f^{-1}}(ru)=rf^{-1}(u)\quad(0<r\le1),\qquad F_{f^{-1}}(0)=0
 $$
 
-と定めます。ここで $f^{-1}$ は境界微分同相の逆であり、$F_{f^{-1}}$ はその放射状延長です。第一円板で恒等、第二円板で $F_{f^{-1}}$ とする写像は境界の $u\sim f(u)$ を $u\sim u$ に送ります。第二円板での逆は $F_f$ です。実際、$0<r\le1$ では $F_f(F_{f^{-1}}(ru))=rf(f^{-1}(u))=ru$ で、原点も固定します。逆順の合成も恒等写像なので商空間上の同相になります。恒等貼り合わせは上下半球で標準球面と同相なので結論を得ます。
+と定めます。ここで $f^{-1}$ は境界微分同相の逆であり、$F_{f^{-1}}$ はその放射状延長です。第一円板で恒等、第二円板で $F_{f^{-1}}$ とする写像は境界の $u\sim f(u)$ を $u\sim u$ に送ります。第二円板での逆は $F_f$ です。実際、$0<r\le1$ では
+
+$$
+F_f(F_{f^{-1}}(ru))=rf(f^{-1}(u))=ru.
+$$
+
+原点も固定します。逆順の合成も恒等写像なので商空間上の同相になります。[二円板の恒等貼り合わせ](../../CBO/CBO12/index.md#thm-cbo12-double-disk-sphere) は上下半球で標準球面と同相なので結論を得ます。
 <!-- proof-end -->
 
 この経路は [次元6以上の滑らかなホモトピー球面の位相同相](../../CBO/CBO12/index.md#thm-cbo12-high-dimensional-poincare) の証明を、使用した仮定ごとに組み立て直したものです。最後の放射状延長は原点で滑らかとは限りません。[放射状延長の原点での微分可能性](../../CBO/CBO12/index.md#prop-cbo12-radial-differentiability) によれば、原点で微分可能なら境界写像は直交線形写像の制限でなければなりません。これは位相版の証明が滑らかな版を与えない具体的な理由です。
@@ -75,7 +83,7 @@ $$
 - 滑らかなカテゴリーで $n=7$ には標準球面と微分同相でないものが存在する。
 - 位相カテゴリーで $n=4$ なら標準球面と位相同相である。
 
-第一・第二の主張は [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) と [高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) です。第三は [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five)、第四は [Milnorの滑らかな障害](../SURG14/index.md#thm-surg14-obstruction) の $h=2,j=-1$ の例です。第五は [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) です。Freedman, *The topology of four-dimensional manifolds*, J. Differential Geometry 17 (1982), 357–453, Theorem 1.6 の位相分類から得る位相的な結論を得ます。4次元の位相分類の証明はこの講の範囲を越えます。
+第一・第二の主張は [高次元位相Poincaré定理](../SURG13/index.md#thm-surg13-top-poincare) と [高次元PL Poincaré定理](../SURG13/index.md#thm-surg13-pl-poincare) です。第三は [5次元滑らかなホモトピー球面の標準性](../SURG12/index.md#cor-surg12-smooth-five)、第四は [Milnorの滑らかな障害](../SURG14/index.md#thm-surg14-obstruction) の $h=2,j=-1$ の例です。第五は [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) です。Freedman, *The topology of four-dimensional manifolds*, J. Differential Geometry 17 (1982), 357–453, Theorem 1.6 の位相分類から得る結論です。4次元の位相分類の証明はこの講の範囲を越えます。
 
 | 次元 | 位相同相への経路 | 滑らかな分類 |
 |---|---|---|
@@ -212,15 +220,25 @@ $f(u)=Au/\|Au\|$、$A=\operatorname{diag}(2,1,\ldots,1)$、$n\ge2$ とします�
 <!-- solution-start -->
 **詳細解答**
 
-$A$ は標準基底で第1成分だけを2倍する可逆な線形写像です。従って単位ベクトル $u$ について $Au\ne0$ であり、正規化した $f(u)$ は球面上にあります。逆写像は $v\mapsto A^{-1}v/\|A^{-1}v\|$ です。例えば $A^{-1}f(u)=u/\|Au\|$ を正規化すれば $u$ に戻ります。両写像は滑らかなので $f$ は球面の微分同相です。
+$A$ は標準基底で第1成分だけを2倍する可逆な線形写像です。従って単位ベクトル $u$ について $Au\ne0$ であり、正規化した $f(u)$ は球面上にあります。逆写像は
 
-$F_f$ は $F_f(tu)=tf(u)$（$0<t\le1$）、$F_f(0)=0$ と定める放射状延長です。各標準基底 $e_i$ について $Ae_i$ は $e_i$ の正の定数倍なので $f(e_i)=e_i$ です。もし原点で微分可能なら、[放射状延長の原点での微分可能性](../../CBO/CBO12/index.md#prop-cbo12-radial-differentiability) により原点での全微分 $L=DF_f(0):\mathbb R^n\to\mathbb R^n$ は直交線形写像で、$f(u)=Lu$ です。この関係は $t$ を正の実数として
+$
+v\longmapsto A^{-1}v/\|A^{-1}v\|
+$
+
+です。例えば $A^{-1}f(u)=u/\|Au\|$ を正規化すれば $u$ に戻ります。両写像は滑らかなので $f$ は球面の微分同相です。
+
+$F_f$ は $F_f(tu)=tf(u)$（$0<t\le1$）、$F_f(0)=0$ と定める放射状延長です。各標準基底 $e_i$ について $Ae_i$ は $e_i$ の正の定数倍なので $f(e_i)=e_i$ です。
+
+もし原点で微分可能なら、[放射状延長の原点での微分可能性](../../CBO/CBO12/index.md#prop-cbo12-radial-differentiability) により原点での全微分 $L=DF_f(0):\mathbb R^n\to\mathbb R^n$ は直交線形写像で、$f(u)=Lu$ です。この関係は $t$ を正の実数として
 
 $$
 Lu=\lim_{t\downarrow0}\frac{F_f(tu)-F_f(0)}{t}=f(u)
 $$
 
-からも確かめられます。$Le_i=e_i$ なら任意の $x=\sum_i x_i e_i$ に対して $Lx=\sum_i x_i e_i=x$ なので $L=I$ です。しかし $u=(e_1+e_2)/\sqrt2$ では $Au=(2e_1+e_2)/\sqrt2$、$\|Au\|=\sqrt{5/2}$ です。従って
+からも確かめられます。$Le_i=e_i$ なら任意の $x=\sum_i x_i e_i$ に対して $Lx=\sum_i x_i e_i=x$ なので $L=I$ です。
+
+しかし $u=(e_1+e_2)/\sqrt2$ では $Au=(2e_1+e_2)/\sqrt2$、$\|Au\|=\sqrt{5/2}$ です。従って
 
 $$
 f(u)=\frac{2e_1+e_2}{\sqrt5}\ne u.
