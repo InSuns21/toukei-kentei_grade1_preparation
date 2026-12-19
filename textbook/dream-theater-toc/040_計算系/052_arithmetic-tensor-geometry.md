@@ -27,3 +27,5 @@
 24. [ATG24 データ輸送の正しさと反復圧縮：回数・誤差の累積を評価](textbook/volumes/dream_thater/計算系/ATG/ATG24/index.md)
 25. [ATG25 controllerとpin区間：入力・rail・加速縮約の整合](textbook/volumes/dream_thater/計算系/ATG/ATG25/index.md)
 26. [ATG26 元の因子上の実行と帰納閉包：flat存在からII部の条件を消去](textbook/volumes/dream_thater/計算系/ATG/ATG26/index.md)
+27. [ATG27 多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡](textbook/volumes/dream_thater/計算系/ATG/ATG27/index.md)
+28. [ATG28 Archimedes移送：共役の寄与を制御して比較不等式を導く](textbook/volumes/dream_thater/計算系/ATG/ATG28/index.md)

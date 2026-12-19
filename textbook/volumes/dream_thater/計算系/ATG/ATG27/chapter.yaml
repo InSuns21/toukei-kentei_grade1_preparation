@@ -1,0 +1,15 @@
+id: "ATG27"
+title: "多項式証明書とdyadic近似・跡乗数：非零性と分母を追跡"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG26","ATG16","ATG5","ATG3","MMX8","MMX9","ANF2","ANF3","ANF4","ANF5","ANF11","ANF9","QMC3"]
+official_scope: []
+learning_objectives: ["全パラメータに一様な価格上界を確認する","Laurent係数の補間と分母切断から二誤差障壁を証明する","共同分母と局所球の重みを計算する","双対格子を用いて跡乗数の存在条件を導出する"]
+definitions: [{"id":"ATG27-DEF-01","name":"多項式証明書"},{"id":"ATG27-DEF-02","name":"係数列の共同サイズ"}]
+theorems: [{"id":"ATG27-LEM-01","name":"Laurent族の最低次係数の価格"},{"id":"ATG27-LEM-02","name":"多項式証明書の二誤差障壁"},{"id":"ATG27-THM-01","name":"Banaszczyk移送定理"},{"id":"ATG27-LEM-03","name":"局所球の同時被覆"}]
+canonical_examples: ["外積の多項式証明書","Laurent係数回収","有理数の共同分母と局所球"]
+problem_patterns: ["ATG27-A01","ATG27-A02","ATG27-A03","ATG27-A04","ATG27-B01","ATG27-B02","ATG27-B03","ATG27-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":9,"exercises":4,"review":3}
