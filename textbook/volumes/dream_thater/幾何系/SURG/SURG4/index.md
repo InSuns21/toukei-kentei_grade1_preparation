@@ -385,7 +385,23 @@ $k=4$、$M$ の有理中間交叉形式が直交する二組の双曲対 $(a,b),
 <!-- solution-start -->
 **詳細解答**
 
-$v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$。従って共通部分から入口への像は [中間次元手術の直交商](#thm-surg4-middle-surgery) の完全列計算により $a^\perp=\mathbb Qa\oplus\mathbb Qc\oplus\mathbb Qd$ です。出口の円板境界は $a$ なので $\mathbb Qa$ で割り、$\bar c,\bar d$ が基底となります。両自己交叉は零、交換符号は $+1$ なので交叉行列は $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、次元は2です。整数基底では $s$ は整数なので $\lambda(2a,v)=2s$ は1になりません。$2a$ は自己交叉零ですが双曲対の相手を持ちません。標構付き埋め込みの存在もこの代数計算とは別です。
+$v=ra+sb+tc+ud$ と書くと $\lambda(a,v)=s$ です。従って共通部分から入口への像は [中間次元手術の直交商](#thm-surg4-middle-surgery) の完全列計算により
+
+$$
+a^\perp=\mathbb Qa\oplus\mathbb Qc\oplus\mathbb Qd
+$$
+
+となります。出口の円板境界は $a$ なので $\mathbb Qa$ で割り、$\bar c,\bar d$ が基底となります。
+
+両自己交叉は零、交換符号は $+1$ なので交叉行列は
+
+$$
+\begin{pmatrix}0&1\\1&0\end{pmatrix}
+$$
+
+であり、次元は2です。
+
+整数基底では $s$ は整数なので $\lambda(2a,v)=2s$ は1になりません。$2a$ は自己交叉零ですが双曲対の相手を持ちません。標構付き埋め込みの存在もこの代数計算とは別です。
 <!-- solution-end -->
 
 ## 7. まとめ
