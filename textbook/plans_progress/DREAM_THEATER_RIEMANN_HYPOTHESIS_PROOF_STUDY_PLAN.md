@@ -335,3 +335,44 @@ RHP51・52で測度・形式次数・モーメント、環間の比較、固定�
 - Paper 2固定版（81頁、Git blob SHA 5b3269fcbef59d182e77d7890bb85e63f9146046）を取得し、本文のテキストとPDF内の番号付き参照先を照合。2.1–2.6、3.1–3.4、4.1–4.4、5.1–5.5、6.1/6.2/6.4、7.1–7.10、例8.1–8.4、A.1–A.4、B.1–B.5を識別（6.3は証明節）。PDFの目視組版確認と外部Leanの再ビルドは未実施。RHP55で単位上限・非圧縮・下端付き移送、符号付き局所行列式、源指数と七項の節点予算を再構成。一般圧縮・双対次数の全証明は対象外。
 - RHP56でJustRH §18の粗い係数9、全区間の係数2、分母・指数費用、固定余裕、逆判定、窓と正規化を再計算。Paper 2 Hypothesis 7.9 ⇒ Theorem 7.10 ⇒ Paper 1 Hypothesis 6.1 ⇒ RH の条件付き連鎖と原版・可読版の形式証明を区別。実際のtheta族を供給する仮説7.9は未立証のまま。式(7.35)、(7.48)、補正係数と全条件の同時性が残る。
 - 予定56講の教材実装と横断責務を区別する。上記のKato等の原典・環比較・canonical構成・Liu v2独立再計算の残件を閉じていないため、本PLANは plans_progress に保持し、ERH/AHLとは独立に完了判定する。次の予定講義はない。
+
+### 2026-12-19 横断監査第1回：Kato・Allen–Newton–Thorne の原典と係数／環比較
+
+担当：ChatGPT。同一担当の原典読解・数理再計算。第三者独立査読ではない。RHP51 §4–5 を局所改稿し、RHP52 §6–7・RHP56 の条件付き到達点を維持した。Adriazola の外部台帳の main は固定版 5a695b7518e8c81ba9a92c0bb457d55a9b291149 と一致した。原典確認の進展と外部台帳の行の完全解消は別に記録する。
+
+#### PCVB-V4 / PCVB-D-12：Kato
+
+- [Kato, Astérisque 295 (2004), §8.3 pp.181–182、§14.1–14.2 pp.234–235、§14.10(3) p.240](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=119) の本文テキストを直接取得して照合。PDF画像取得は失敗したため組版の目視は未実施。§14.2(1) の定理文を直接確認済みとする（原典の全証明を独立再計算済みとはしない）。
+- 係数体 F は Fourier 係数で生成される数体。有限素点 λ 上の完備化 Fλ、整数環 Oλ、G_Q 安定 Oλ 格子 T、有限Abel拡大 K/Q、重さ k≥2 の newform、整数 1≤r≤k−1、2r≠k が対象。離散 Sel(K,T)⊂H¹(K,V/T) の有限性、ほとんどすべての λ での消滅。§14.2(2) の中心捻りの L 値非消滅を(1)へ混入させない。§14.1 は有理 H¹_f の離散係数への像を局所条件とする。無限素点は有理 H¹=0、ℓ 以外の有限素点は最大不分岐拡大への制限の核、ℓ 上は B_crys を係数に加えた H¹ への写像の核。
+- 固定アーカイブ [KatoNOfKato.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/KatoEulerSystems/KatoNOfKato.lean) の KatoLitN/KatoN/KatoUseN と [QuotRepMk.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/QuotRepMk.lean) の IsSel/Sel/IsLat/coefField/Published.Kato を取得。IsLat は Z_l 有限生成・Q_l span 全体・整数スカラーに閉じる・Galois 安定を要求する。係数体が Fλ と同定されれば整数スカラー条件と有限生成により Oλ 格子となる（Z_l 生成元も Oλ 生成元となる）。標準格子が存在するというだけで指定 T の一致を主張しない。
+- 同固定版 [Newform.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean) の Newform.Att/heckePoly は逆 Frobenius の特性多項式を用いる。原典 §14.10(3) の逆算術 Frobenius 規約と一致する方向である。良い素点 q で χ_l(Fr_q)=q とすれば V_f(e)(Fr_q^{-1})=q^{-e} V_f(Fr_q^{-1})、多項式は X²−a_q q^{-e}X+ε(q)q^{k−1−2e}。k=2e+1,r=e なら定数項は ε(q)、1≤e≤2e かつ 2e≠2e+1。これは符号・捻りの整合であり、実際の表現同型・Newform と原典の newform の同値には別の証明が必要。
+- [BlochKatoSelmerVanishes.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean) の IsBK と [FiniteCohomology.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PadicHodgeTheory/FiniteCohomology.lean) の finiteCocycles を取得。away は慣性上の余境界、above は Bcr とのテンソル積での余境界、IsSel は有理局所余サイクルからの像を離散余境界まで要求する。原典と条件の型が対応する。局所分解群の選択・共役、アーカイブの Bcr と Fontaine B_crys の同定、連続コホモロジーの比較を完了したとはしない。
+
+有限係数体上の有理消滅への橋（条件付きの再計算）：H¹_f(K,V) が係数体線形空間で、V→V/T の写像が Kato の有限 Sel(K,T) に入るとする。その像は ℓ 可除かつ有限 ℓ-primary 群なので零。任意の c∈Z¹_f と n≥1 について ℓ^{-n}c も局所条件を満たす。離散類が零なので、離散余境界の元を V に持ち上げて v_n∈V を取ると、全 g に対し ℓ^{-n}c(g)−(g v_n−v_n)∈T。よって c(g)−(g(ℓ^n v_n)−ℓ^n v_n)∈ℓ^n T。T は有限生成格子なので有界であり、誤差の sup ノルムは Cℓ^{-n} 以下。有限拡大上の V は完備有限次元、コンパクトな G_K 上の連続写像空間で V→C(G_K,V), v↦(g↦gv−v) の像は有限次元閉部分空間。したがって c は有理余境界である。この議論は V/T の有限性そのものと有理消滅を混同せず、係数と局所比較が成立する場合の橋を閉じる。二次指標 θ が切り出す拡大では θ=1、restriction–corestriction は次数2倍なので標数0の有理係数で制限は単射。局所条件の保存を仮定すれば二つの捻りの消滅を戻せる。
+
+残件：実際の係数体同定・Galois表現の同型、局所周期環の同定・局所条件の輸送、代数閉包係数から有限拡大への連続性を含む降下、別途束ねられた Hecke 射影（IsLamFR2）の成立。Kato の原典定理文・局所条件の取得という作業単位は進展済みだが PCVB-V4/D-12 全体は未閉鎖。
+
+#### PCVB-V15 / PCVB-D-11：原典内の素イデアルの降下
+
+[Allen–Newton–Thorne, Compositio Math. 156 (2020), §3.2 Proposition 3.2、Definition 3.7、§4.1–4.2、Theorem 4.1](https://doi.org/10.1112/S0010437X20007484) を出版社本文で直接照合。P_S は R_S^univ の Frobenius 特性多項式係数で生成される部分環（有限環準同型）、J_S は P_S から指定 Hecke 環への写像の核。普遍 determinant ring と無条件に同一視しない。Proposition 3.2(i) は P_S=(R_S^univ)^(μ_2^d)、(ii) は絶対既約な特殊化における上の素イデアルの推移性とエタール性を与える。
+
+原典内の持ち上げの再計算：p を定理4.1の点、q=p∩P_S とする。任意の Q⊂q に対し、整拡大 P_S→R_S^univ の lying-over と going-up で Q'⊂P'、Q'∩P_S=Q、P'∩P_S=q を得る。Proposition 3.2(ii) により γP'=p となる γ∈μ_2^d がある。γQ'⊂p、(γQ')∩P_S=Q（不変部分環を各 γ が固定）。Theorem 4.1 で J_S R_S^univ⊂γQ'、逆像を取って J_S⊂Q。これで原典の二環の間の指定点下の素イデアル持ち上げを条件付きで閉じた。原版 B から P_S への環・点・核の比較は別に必要であり、B の nilpotence まで得たとはしない。
+
+原典の適用条件を §4.1–4.2 と Theorem 4.1(i)–(vi) に分けて確認：CM拡大の有限素点不分岐、所定のユニタリ群とレベル・残余条件、補助集合 S_a≠∅、各 ℓ 上で局所次数 > n(n−1)/2+1。n=3 では >4、n=4 では >7。残余成分は絶対既約・互いに非同型・共役自己双対の指定規約を満たす。定理4.1 の点は標数 ℓ、商の次元1、J_S R⊂p。R の素点では点の表現が自明で ℓ^N∥q_v−1 なら ℓ^N>n、S(B) では不分岐かつ Frobenius スカラー。残余表現の primitive、ζ_l∉L、指定円分拡大での Schur、残余像に位数ℓの商がないこと、ℓ>3、ℓ∤n も要求。Definition 3.7 の genericity は各 ℓ 上で慣性指標が相異なること、一つの慣性元で指標値が乗法的独立、分数体上絶対既約。相異なる α,α²,α³ は α²(s)α(s)^(-2)=1 なので前者から後者は従わない。
+
+残件：原版の B,J,f と P_S,J_S,q の整合、必要な点の持ち上げと局所条件の全実現。原典の証明は Thorne 2015 の Cor.4.20 の多成分化に委ねる箇所を含むため、PCVB-D-9 の patching 全証明を独立再計算済みとはしない。
+
+#### 残責務の継続順序
+
+| ID | 今回の進展 | 次の成立条件 |
+|---|---|---|
+| PCVB-V4/D-12 | 原典定理文と局所条件を直接照合、有限係数体の消滅への橋を条件付き再計算 | 係数体・表現・周期環の同定、有限係数降下、射影 |
+| PCVB-V15/D-11 | 原典定理と前提を直接照合、原典内部の素イデアル降下を再計算 | 原版 B,J,f との比較、全局所仮定 |
+| PCVB-V13/Fth-2 | 外部台帳で依然未閉鎖 | 定数入力の生存線軌道の公式と特別ベクトルの収束評価の原典取得・適用 |
+| PCVB-D-9 | ANT 内の patching 参照先を確認 | Thorne 2015 Cor.4.20 と Kisin 経路、実際のモジュール・環・局所変形問題の対応 |
+| GC-1.9 / GC-1.0 | 未着手 | Harris–Taylor の相互法則の向き、Row0b の出典と修正案の照合 |
+| canonical 同一データ構成 | 未閉鎖 | A_loc、F0–F7、I/R/G/F/K/Aux の存在と同時性 |
+| Liu v2 独立再計算 | 未完了 | 全補題の依存・証明の再構成 |
+| Paper 2 Hyp.7.9 | 未立証 | 式(7.35)、(7.48)と全条件を満たす同一 theta データ |
+
+全56講 completed を維持する。原典取得・条件付き橋の解消によって自然言語全証明の閉包を宣言せず、横断監査ゲートの未充足のため PLAN は plans_progress に留める。
