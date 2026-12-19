@@ -44,7 +44,17 @@ e_v=\operatorname{ord}_{\mathfrak p}(p),\qquad
 f_v=[\mathcal O_K/\mathfrak p:\mathbb F_p]
 $$
 
-と書きます。完備化は剰余体と規格化付値を保ちます。[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) により $[K_v:\mathbb Q_p]=e_v f_v$ です。そこで、基礎体の絶対値をそのまま延長する値と、埋め込みの個数を数える重みを別々に扱います。
+と書きます。
+
+完備化 $K_v$ が $\mathbb Q_p$ の有限拡大になる理由を確認します。まず $\operatorname{ord}_{\mathfrak p}(p)=e_v$ なので、有理数上の付値を $e_v$ で割ると $p$ 進付値になります。この規格化は完備化の位相を変えません。従って $K_v$ 内で $\mathbb Q$ の閉包を取ると $\mathbb Q_p$ が得られます。
+
+$K$ の有限個の代数的生成元を $\mathbb Q_p$ に添加した部分体 $F=\mathbb Q_p(K)$ は有限拡大です。[局所拡大の次数公式と絶対値の一意延長](../../ANF/ANF11/index.md#thm-anf11-ef-degree) と [局所体の整数環と完備性](../../ANF/ANF11/index.md#thm-anf11-local-dvr) により、$F$ は $K_v$ から制限した絶対値について完備です。
+
+従って $F$ は $K_v$ の閉部分体です。しかも $K$ を含み、$K$ は完備化に稠密なので $F=K_v$ です。これで有限拡大という仮定が確認できました。
+
+完備化は剰余体と規格化付値を保ちます。
+
+[局所拡大の次数公式](../../ANF/ANF11/index.md#thm-anf11-ef-degree) により $[K_v:\mathbb Q_p]=e_v f_v$ です。そこで、基礎体の絶対値をそのまま延長する値と、埋め込みの個数を数える重みを別々に扱います。
 
 <a id="def-diog1-place-weight"></a>
 
