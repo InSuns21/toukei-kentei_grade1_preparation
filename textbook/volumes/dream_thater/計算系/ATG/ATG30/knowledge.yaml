@@ -1,0 +1,18 @@
+chapter: ATG30
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG29","ATG27","ATG3","ATG2","MMX8"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.two-phase-circuit-certificate
+    name: "二段階回路のスペクトル価格上界"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二段階回路のスペクトル価格上界）"]
+    requires: ["arithmetic-tensor.polynomial-certificate","matrix-exponent.network-rank-price","arithmetic-tensor.planar-sum-bound"]
+  - id: arithmetic-tensor.square-exponent-selection
+    name: "二乗指数による遷移選択"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二乗指数による遷移選択）"]
+    requires: []
