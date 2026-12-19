@@ -30,7 +30,7 @@ chapters:
   - { id: PCP24, path: textbook/volumes/dream_thater/幾何系/PCP/PCP24, status: completed, title: "極小曲面／minimax幅の定義と正値性" }
   - { id: PCP25, path: textbook/volumes/dream_thater/幾何系/PCP/PCP25, status: completed, title: "球面積の変分・Gauss–Bonnet・幅の微分不等式" }
   - { id: PCP26, path: textbook/volumes/dream_thater/幾何系/PCP/PCP26, status: completed, title: "手術を跨ぐ幅の制御・掃引族の変形" }
-  - { id: PCP27, path: textbook/volumes/dream_thater/幾何系/PCP/PCP27, status: planned, title: "有限時間消滅：微分不等式の積分と位相条件" }
-  - { id: PCP28, path: textbook/volumes/dream_thater/幾何系/PCP/PCP28, status: planned, title: "消滅した成分の位相分類・連結和復元" }
+  - { id: PCP27, path: textbook/volumes/dream_thater/幾何系/PCP/PCP27, status: completed, title: "有限時間消滅：微分不等式の積分と位相条件" }
+  - { id: PCP28, path: textbook/volumes/dream_thater/幾何系/PCP/PCP28, status: completed, title: "消滅した成分の位相分類・連結和復元" }
   - { id: PCP29, path: textbook/volumes/dream_thater/幾何系/PCP/PCP29, status: planned, title: "Poincaré予想の完全な論理鎖と依存監査" }
   - { id: PCP30, path: textbook/volumes/dream_thater/幾何系/PCP/PCP30, status: planned, title: "幾何化の長時間側との区別・総合証明・典型的循環の排除" }
