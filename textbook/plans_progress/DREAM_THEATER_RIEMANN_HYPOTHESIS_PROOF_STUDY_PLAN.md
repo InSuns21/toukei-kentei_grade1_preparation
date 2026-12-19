@@ -1475,4 +1475,16 @@ kerρ=Γ(M)⊂Γ∩Γ(ℓ^n) なので K の各元から Γ の lift を選ぶ�
 
 n→n+1 は brg の上層 A を精度 n に落とし、sXiMul で係数還元、SXiCoh law.red、sXiDist で行の幾何還元、SXiCoh law.dist、下層 brg F の逆比較を連結する。π₁=π₀∘red（いずれも mod ℓ^r）により同じ κ_r の CohB。tame 成分の ν² 補正は不要。r→r+1 は n を固定し、上層の brg を redLh で push して下層へ移す。redLh∘redMh_{r+1}=redMh_r∘red により二重 fiber 和を一つの det filter にまとめられる。具体的に各 z は t'=redMh_{r+1}(z) に一度だけ属し、redLh(t')=t の条件は redMh_r(red(z))=t と同値。その和を sXiDist と law.dist に適用し下層 brg の逆へ接続。κ_{r+1} の redLh 像は κ_r なので余境界の push も同じ作用を保つ。両命題とも n=0 は mod 1 で別処理。
 
-**判定。** sXiInv/sXiAct/sXiOne/sTrM の有限和・作用・合同を再計算し、通常版二塔の違いを定理本体から照合。第23–24回で残した有限レベルの供給を具体化した。tame r 方向、TopCoc の局所定数性・cocycle、trc/LiftsWith の上流供給、解析・関数体・局所体の原典、Eichler–Shimura の一様例外集合、局所特殊化および Pin7 の全体結合は未完。PLAN のみ更新、章・manifest は不変。同一担当者の再計算と別観点照合。
+#### 5. tame r 方向の push と補正
+
+[KatoNormRelationTwistTower.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/KatoNormRelationTwistTower.lean#L175-L495) の down は n を固定して sXiDist、SXiCoh law.dist、SXiScal を合成する。第24回と同じ L=r+n の行比較を使うが、ここでは CRT で k≡1 mod N²ℓ^L, k≡ℓ mod p を選んでいる。従って mod M の単元 ν の rdH 像は (ℓ,1)、還元された行は ν 倍。ν は mod M₀ でも単元なので、2x,2y≠0 から 2νx,2νy≠0 が従い SXiCoh の Ok を確保する。ν^w,ν²≡1 mod ℓ^n、filter は π(zν⁻²)=t ⇔ πz=t(πν)²。n の係数還元 law.red はこの r 方向には現れない。
+
+π=rdT_{r+1}, f=redL_r, π'=rdH_r∘red とおくと (id×f)π=π'。u=ℓ^(-2(r+1+n))∈(Z/p)×、y=(a,b)。push_push は上層 y'=(a,b') に対する push(π)Y(s,(au,b')) の和を、π'(z)=(au,b) の一重和に変える。各 z が対応する y' は ((πz)₁u⁻¹,(πz)₂) のただ一つであるため重複も脱落もない。円分指標も π' を通して kT_r へ還元する。TopRel/Bridge の上層 CohB、down、下層 CohB の逆を合成し、ν の正二乗を u に掛けると (u,1)rdH_r(ν)²=(ℓ^(-2(r+n)),1)。よって kato_normRelation_twistTower の push_{id×redL} YT_{r+1}≡YT_r を同じ κ=kT_r の余境界合同として得る。これで通常・tame の各 n/r 方向が区別して接続された。
+
+#### 6. TopCoc の有限レベル連続性と余境界
+
+[TopCocG.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/KatoQuadraticCharacters/EulerFactorBounds/TopCocG.lean) の sTopCocG。TopRel による z(σ)≡Xi(u(σ);det=1)+σβ−β と β∈InvM を用いる。σ∈fixMu(M) なら cycM(σ)=1 なので sXiTw の determinant filter は変わらない。symbol law.coc を sXiMul で加法化すると X_{στ}≡X_σ+σX_τ。補正は (στ)β−β=(σβ−β)+σ(τβ−β) であり z も cocycle になる。InvM は sXiInv と sGalAct の保存から得る。
+
+局所定数性について β は精度 n で PolMod の同次多項式 t と合同。各係数 c_i に対応する単元 f_i について GalCont.fix_fin の有限集合 E_i を取り、円分指標 χ_ℓ≡1 mod ℓ^n を保証する有限集合 E_z と合わせ E=E_z∪⋃E_i とする。E を固定する s では Kummer class c_i の評価が変わらず、u₁→χ_ℓ(s)u₁ による各冪の差も ℓ^n の倍数なので galB_s(t)≡t。β≡t から galB_s(β)≡β。u の law.loc の有限集合 T と E の和集合で σ,τ が一致すれば τ⁻¹σ は E を固定し σβ≡τβ、X_σ≡X_τ は T の条件から従う。従って z(σ)≡z(τ)。有限集合は各 σ,τ の前に一度選ぶ。GalCont の関数体側供給、sGalAct、sXiTw 自体の上流定理の全内部はここでは再計算していない。
+
+**判定。** sXiInv/sXiAct/sXiOne/sTrM の有限和・作用・合同、通常版二塔、tame r 方向の push と TopCoc の内部を再計算し、各 n/r 方向と cocycle の有限レベル供給を具体化した。trc/LiftsWith、GalCont・sGalAct・sXiTw の上流供給、解析・関数体・局所体の原典、Eichler–Shimura の一様例外集合、局所特殊化および Pin7 の全体結合は未完。PLAN のみ更新、章・manifest は不変。同一担当者の再計算と別観点照合。
