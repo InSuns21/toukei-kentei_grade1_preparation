@@ -55,3 +55,5 @@
 52. [RHP52 全経路の同時性と自然言語証明の完成判定](textbook/volumes/dream_thater/代数系/RHP/RHP52/index.md)
 53. [RHP53 正規化格子指数と有理周期写像](textbook/volumes/dream_thater/代数系/RHP/RHP53/index.md)
 54. [RHP54 全区間傾き積分とGram欠損](textbook/volumes/dream_thater/代数系/RHP/RHP54/index.md)
+55. [RHP55 Paper 2と一シフト算術入力](textbook/volumes/dream_thater/代数系/RHP/RHP55/index.md)
+56. [RHP56 一シフト経路の閉包・残責務の再判定](textbook/volumes/dream_thater/代数系/RHP/RHP56/index.md)

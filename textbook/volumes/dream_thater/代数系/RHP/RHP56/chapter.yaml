@@ -1,0 +1,21 @@
+id: RHP56
+title: "一シフト経路の閉包・残責務の再判定"
+volume: foundations
+status: supplementary
+prerequisites: [RHP15, RHP34, RHP35, RHP44, RHP48, RHP50, RHP51, RHP52, RHP53, RHP54, RHP55]
+official_scope: []
+learning_objectives:
+  - "粗い誤差予算と整数像費用を再計算する"
+  - "全区間評価による係数改善と一様な余裕の吸収を証明する"
+  - "逆判定と解析尺度を検算し形式証明と未閉鎖責務を区別する"
+definitions: []
+theorems:
+  - { id: RHP56-PROP-01, name: "一シフトの粗い誤差予算" }
+  - { id: RHP56-THM-01, name: "全区間評価による一シフト予算の改善" }
+  - { id: RHP56-PROP-02, name: "傾き予算の逆判定" }
+canonical_examples: ["固定余裕の吸収", "分母費用の比較", "Gram誤差の逆判定"]
+problem_patterns: [RHP56-A1, RHP56-A2, RHP56-A3, RHP56-A4, RHP56-B1, RHP56-B2, RHP56-B3, RHP56-C1]
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 3 }
+past_exam_alignment: []
+integrated_exam_problems: []

@@ -1,0 +1,21 @@
+chapter: RHP56
+scope: dream-theater
+coverage: complete
+prerequisites: [RHP15, RHP34, RHP35, RHP44, RHP48, RHP50, RHP51, RHP52, RHP53, RHP54, RHP55]
+forward_references: []
+concepts:
+  - id: rh-proof-study.coarse-one-shift-budget
+    name: "一シフトの粗い誤差予算"
+    kind: proposition
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.refined-one-shift-budget
+    name: "全区間評価による一シフト予算の改善"
+    kind: theorem
+    introduction: formal
+    requires: []
+  - id: rh-proof-study.inverse-slope-budget
+    name: "傾き予算の逆判定"
+    kind: proposition
+    introduction: formal
+    requires: []
