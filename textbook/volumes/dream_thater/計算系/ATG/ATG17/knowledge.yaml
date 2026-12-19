@@ -1,0 +1,36 @@
+chapter: ATG17
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG16","ATG11"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.trivalent-program
+    name: "三価プログラム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（三価プログラム）"]
+    requires: []
+  - id: arithmetic-tensor.induction-contradiction
+    name: "次元帰納の矛盾条件"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（次元帰納の矛盾条件）"]
+    requires: ["arithmetic-tensor.coordinate-denominator-barrier"]
+  - id: arithmetic-tensor.unique-check-extension
+    name: "補助検査による符号付き和の保存"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（補助検査による符号付き和の保存）"]
+    requires: ["arithmetic-tensor.trivalent-program"]
+  - id: arithmetic-tensor.replication-scale
+    name: "複製尺度の評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（複製尺度の評価）"]
+    requires: []
+  - id: arithmetic-tensor.lane-permutation
+    name: "複製辺の置換性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（複製辺の置換性）"]
+    requires: ["arithmetic-tensor.replication-scale"]
