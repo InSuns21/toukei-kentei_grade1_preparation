@@ -1,0 +1,23 @@
+id: PCP26
+title: "手術を跨ぐ幅の制御・掃引族の変形"
+volume: foundations
+status: supplementary
+prerequisites: [PCP25, PCP19, PCP23, M3T10, M3T12]
+official_scope: []
+learning_objectives:
+  - 次数1の移送写像により球面掃引の非零次数とエネルギー幅を比較する
+  - 切断の分離性と残存成分の単連結性を示す
+  - 首の接続帯とcap内部で非拡大写像を構成する
+  - 手術直前のコンパクト部分の計量収束から幅の非増加を証明する
+definitions:
+  - { id: PCP26-DEF-01, name: "掃引の移送写像" }
+theorems:
+  - { id: PCP26-PROP-01, name: "移送写像による掃引幅の比較" }
+  - { id: PCP26-LEM-02, name: "首からcapへの非拡大写像" }
+  - { id: PCP26-THM-03, name: "手術における幅の非増加" }
+canonical_examples: ["計量の定数倍と恒等写像", "円柱の軸と球面方向の縮小", "二つの残存成分の幅"]
+problem_patterns: [PCP26-A01, PCP26-A02, PCP26-A03, PCP26-A04, PCP26-B01, PCP26-B02, PCP26-B03, PCP26-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 3, review: 2 }

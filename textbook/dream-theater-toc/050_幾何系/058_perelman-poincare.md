@@ -25,3 +25,5 @@
 22. [PCP22 帰納的手術フロー存在：パラメータ選択と局所有限性](textbook/volumes/dream_thater/幾何系/PCP/PCP22/index.md)
 23. [PCP23 体積減少・discardされる成分・有限時間の手術数](textbook/volumes/dream_thater/幾何系/PCP/PCP23/index.md)
 24. [PCP24 極小曲面／minimax幅の定義と正値性](textbook/volumes/dream_thater/幾何系/PCP/PCP24/index.md)
+25. [PCP25 球面積の変分・Gauss–Bonnet・幅の微分不等式](textbook/volumes/dream_thater/幾何系/PCP/PCP25/index.md)
+26. [PCP26 手術を跨ぐ幅の制御・掃引族の変形](textbook/volumes/dream_thater/幾何系/PCP/PCP26/index.md)

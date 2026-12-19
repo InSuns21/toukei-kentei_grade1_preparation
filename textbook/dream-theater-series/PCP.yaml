@@ -28,8 +28,8 @@ chapters:
   - { id: PCP22, path: textbook/volumes/dream_thater/幾何系/PCP/PCP22, status: completed, title: "帰納的手術フロー存在：パラメータ選択と局所有限性" }
   - { id: PCP23, path: textbook/volumes/dream_thater/幾何系/PCP/PCP23, status: completed, title: "体積減少・discardされる成分・有限時間の手術数" }
   - { id: PCP24, path: textbook/volumes/dream_thater/幾何系/PCP/PCP24, status: completed, title: "極小曲面／minimax幅の定義と正値性" }
-  - { id: PCP25, path: textbook/volumes/dream_thater/幾何系/PCP/PCP25, status: planned, title: "球面積の変分・Gauss–Bonnet・幅の微分不等式" }
-  - { id: PCP26, path: textbook/volumes/dream_thater/幾何系/PCP/PCP26, status: planned, title: "手術を跨ぐ幅の制御・掃引族の変形" }
+  - { id: PCP25, path: textbook/volumes/dream_thater/幾何系/PCP/PCP25, status: completed, title: "球面積の変分・Gauss–Bonnet・幅の微分不等式" }
+  - { id: PCP26, path: textbook/volumes/dream_thater/幾何系/PCP/PCP26, status: completed, title: "手術を跨ぐ幅の制御・掃引族の変形" }
   - { id: PCP27, path: textbook/volumes/dream_thater/幾何系/PCP/PCP27, status: planned, title: "有限時間消滅：微分不等式の積分と位相条件" }
   - { id: PCP28, path: textbook/volumes/dream_thater/幾何系/PCP/PCP28, status: planned, title: "消滅した成分の位相分類・連結和復元" }
   - { id: PCP29, path: textbook/volumes/dream_thater/幾何系/PCP/PCP29, status: planned, title: "Poincaré予想の完全な論理鎖と依存監査" }

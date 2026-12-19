@@ -1,0 +1,26 @@
+chapter: PCP26
+scope: dream-theater
+coverage: complete
+prerequisites: [PCP25, PCP19, PCP23, M3T10, M3T12]
+forward_references: []
+concepts:
+  - id: perelman.sweepout-transfer-map
+    name: "掃引の移送写像"
+    kind: definition
+    introduction: formal
+    requires: [perelman.analytic-sweepout]
+  - id: perelman.transfer-width
+    name: "移送写像による掃引幅の比較"
+    kind: proposition
+    introduction: formal
+    requires: [perelman.sweepout-transfer-map, perelman.sphere-width, perelman.sphere-energy-area]
+  - id: perelman.cap-contraction
+    name: "首からcapへの非拡大写像"
+    kind: lemma
+    introduction: formal
+    requires: [perelman.cap-gluing, perelman.sweepout-transfer-map]
+  - id: perelman.surgery-width
+    name: "手術における幅の非増加"
+    kind: theorem
+    introduction: formal
+    requires: [perelman.cap-contraction, perelman.transfer-width, m3t.multiple-sphere-reconstruction, m3t.simple-extinction-record]
