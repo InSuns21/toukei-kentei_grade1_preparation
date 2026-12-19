@@ -10,9 +10,9 @@ $P$ は任意固定 $a>0$ に対して $P/J^a\to\infty$ を満たし、$\log P\l
 
 ## 1. パラメータを変えても価格を保つ
 
-地点集合 $S$ と各地点の空間を固定し、[平面スペクトル価格の上限](../ATG3/index.md#def-atg3-envelope) $\mathcal P(T)=\sup_{H\in\mathscr H}H(T)$ を使います。$\mathscr H$ は複素数体上で平面全体に定義された整合的な価格系の非空な族です。ここでのテンソル積は同じ地点の脚をまとめる積なので、冪を取っても $S$ は変わりません。[整合的スペクトル価格系](../../MMX/MMX9/index.md#def-mmx9-compatible) の各価格はテンソル積に対して加法的、局所制限に対して単調です。従って $\mathcal P(A\otimes B)\le\mathcal P(A)+\mathcal P(B)$、同一テンソルの冪では $\mathcal P(A^{\otimes n})=n\mathcal P(A)$ です。非零スカラー倍は可逆な局所制限なので価格を変えません。零テンソルの価格は $-\infty$ とします。
+地点集合 $S$ と各地点の有限次元複素ベクトル空間・基底を固定し、[平面スペクトル価格の上限](../ATG3/index.md#def-atg3-envelope) $\mathcal P(T)=\sup_{H\in\mathscr H}H(T)$ を使います。$\mathscr H$ は複素数体上で平面全体に定義された整合的な価格系の非空な族です。ここでのテンソル積は同じ地点の脚をまとめる積なので、冪を取っても $S$ は変わりません。[整合的スペクトル価格系](../../MMX/MMX9/index.md#def-mmx9-compatible) の各価格は、[スペクトル価格の演算則](../../MMX/MMX8/index.md#prop-mmx8-price-rules) によりテンソル積に対して加法的、局所制限に対して単調です。従って $\mathcal P(A\otimes B)\le\mathcal P(A)+\mathcal P(B)$、同一テンソルの冪では $\mathcal P(A^{\otimes n})=n\mathcal P(A)$ です。非零スカラー倍は可逆な局所制限なので価格を変えません。零テンソルの価格は $-\infty$ とします。
 
-[平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) から、[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) を掛け合わせた $X=\bigotimes_j D_{R_j}(d_j)$（$R_j$ は共有する地点の集合、$d_j\ge1$ はラベル数、$S=\bigcup_jR_j$） の価格は
+[平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) から、[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) を掛け合わせた $X=\bigotimes_j D_{R_j}(d_j)$（$R_j$ は共有する地点の集合、$d_j\ge1$ はラベル数、$S=\bigcup_jR_j$。ここで $D_{R_j}(d_j)$ は MMX8 の $\Delta_{R_j}(d_j)$ と同じテンソルです） の価格は
 
 $$
 w=\mathcal P(X)=\sum_j\Delta(R_j)\log d_j .
@@ -20,7 +20,7 @@ $$
 
 ここで $\Delta$ は [Gaussian正規化平均幅](../../MMX/MMX9/index.md#def-mmx9-mean-width) です。以下 $X$ は非空の共有ラベル積、$1\le\Delta(S)\le3$、全成分数 $D_X$ は $\log D_X\le\mathrm{poly}$ とします。平面では直径は幅以下です（任意の二点を含む集合の幅はその二点の幅以上で、二点の幅は距離です）。
 
-[和の平面価格上界](../ATG3/index.md#thm-atg3-sum) の評価は、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から
+[和の平面価格上界](../ATG3/index.md#thm-atg3-sum) を、同形状の $V_j$ を直和して各地点でブロックを加算する局所制限から、対数を取る前の直和の加法性を使って強めます。各価格系 $H$ について $2^{H(\sum_j V_j)/\Delta(S)}\le\sum_j2^{H(V_j)/\Delta(S)}$ なので、各項を共通上界で置き換えてから $H$ にわたる上限を取ると
 
 $$
 \mathcal P\left(\sum_{j=1}^m V_j\right)
@@ -30,7 +30,7 @@ $$
 
 となります。全て零なら左辺も $-\infty$ です。
 
-近似値の一つだけに価格上界が分かっていても、丸めた値には適用できません。局所写像の成分などを変数として、整数係数の多項式でテンソルを記述し、どの値を代入しても同じ価格上界を保つようにします。
+近似値の一つだけに価格上界が分かっていても、丸めた値には適用できません。局所写像の成分などを変数として、整数係数の多項式でテンソルを記述し、どの値を代入しても同じ価格上界を保つようにします。多項式テンソルとは、固定した積基底における各成分が同じ有限個の変数の多項式であるテンソルです。全次数は一つの単項式に現れる指数の和の最大値、係数絶対値和はその成分の全単項式の係数の絶対値の総和です。
 
 <a id="def-atg27-certificate"></a>
 
@@ -46,22 +46,22 @@ $$
 
 > を満たすものをいう。ここで $z'$ は任意の複素代入である。
 >
-> 各成分の全次数および係数絶対値和に1を足した数の対数は $\mathrm{poly}$ 以下、与えた代入の各パラメータは $\log^+|z_i|\le2^{\mathrm{poly}}$ とする。ここで $\log^+x=\log\max(1,x)$。一つの適用内ではこれらの上界は一様とする。
+> 各成分の全次数そのもの、および係数絶対値和に1を足した数の対数は、それぞれ $\mathrm{poly}$ 以下、与えた代入の各パラメータは $\log^+|z_i|\le2^{\mathrm{poly}}$ とする。ここで $\log^+x=\log\max(1,x)$。一つの適用内ではこれらの上界は一様とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg27-certificate -->
 **定義の確認**：
 
-二地点を距離1に置き、行列
+二地点を距離1に置き、両地点の空間を $\mathbb C^2$ とします。標準基底をそれぞれ $e_1,e_2$ と $f_1,f_2$ とすれば、テンソル $\sum_{i,j}m_{ij}e_i\otimes f_j$ の係数を行列 $(m_{ij})$ に並べられます。単純テンソル $u\otimes v$ の成分は $u_i v_j$ なので行列は外積 $uv^\top$ になります。ここでは行列
 
 $$
 \Phi(a,b)=\begin{pmatrix}a&ab\\1&b\end{pmatrix}
 =(a,1)^\top(1,b)
 $$
 
-を考えます。外積なので、任意の代入で非零の単純テンソル（階数1）、価格0です。
+を考えます。両ベクトルは任意の複素代入でそれぞれ成分1を持つので非零です。従って外積は常に非零の単純テンソル（階数1）です。[配線網と階数分解の価格評価](../../MMX/MMX8/index.md#thm-mmx8-network-rank) から価格は0以下で、非零成分を取り出す局所制限から0以上です。これが全代入での価格上界を保証します。
 
-例えば $a=3/8,b=i$ を代入すると成分は $3/8,3i/8,1,i$ です。全次数は高々2、各成分の係数絶対値和は1、両パラメータの正の対数は0です。従って $u=0$ の条件を全て満たします。
+例えば $a=3/8,b=i$ を代入すると成分は $3/8,3i/8,1,i$ です。全次数は高々2、各成分の係数絶対値和は1（従って1を足した数の対数も1）、両パラメータの正の対数は0です。従って $u=0$ の条件を全て満たします。
 
 これに対し $\operatorname{diag}(1,z)$ は $z=0$ で階数1でも、$z=1$ では二値wireになり価格1です。代入一点での価格だけでは上界0の証明書になりません。
 <!-- definition-example-end -->
@@ -126,7 +126,7 @@ $$
 q=\lfloor P^{1/10}\rfloor,\qquad t=\lceil J^B\rceil
 $$
 
-> とする。全ての固定 $B$ に対して十分大きい $J$ で次の分解が存在することはない。
+> とする。以下の条件を満たす分解が、上界を $B$ に関して一様に保ったまま、**任意の固定正整数 $B$ について、その $B$ に応じて十分大きい $J$ で存在する**ということはない。
 >
 > $X^{\otimes t}=Z+G+L$、$G\in 2^q\mathbb Z$ が成分ごとに成立し、$\|L\|_F=J^{-\omega(1)}$ とする。
 >
@@ -176,7 +176,7 @@ $$
 
 **分母を短くする。** 丸めた数の符号付き二進展開における底2を共通変数 $z$ に置き換えます。各変数は指数が $[-s,s]$ に入るLaurent多項式で、係数は実部・虚部の数字からなるGaussian整数です。整数部も $M+1<s$ に収まります。共役の変数は係数ごとに共役にします。こうして得たテンソル $W(z)$ は $W(2)$ が丸めた実部に等しく、全指数が $[-ds,ds]$ に入ります。係数は整数です。実際、Gaussian整数係数の和で、全ての共役対を足したため係数が共役不変だからです。
 
-各変数の係数絶対値和は $O(s)$。積と和の係数絶対値和を評価すると、任意の係数テンソル $W_j=[z^j]W(z)$ について
+以下 $[z^j]W(z)$ は Laurent 多項式の指数 $j$ の係数を成分ごとに取り出す記法です。各変数の係数絶対値和は $O(s)$。積と和の係数絶対値和を評価すると、任意の係数テンソル $W_j=[z^j]W(z)$ について
 
 $$
 \|W_j\|_F\le D_X^{t/2}2^h(O(s))^d=:A.
@@ -191,7 +191,13 @@ $$
 
 固定 $B$ で $b$ は $\log A$ を任意の多項式倍率で上回ります。よって $X^{\otimes t}=Z_0+G+L_0$、$\|L_0\|_F=J^{-\omega(1)}$ となり、$b/q=J^{-\omega(1)}$ です。
 
-**価格を比較する。** 切断してから2を代入する操作はLaurent多項式上の線形汎関数です。$z^{ds}W(z)$ は次数 $2ds$ 以下なので、$2ds+1$ 個の相異なる非零点の評価から Lagrange 補間で回収できます。任意の評価点で同じ証明書を別の値で評価しているだけなので、各評価は高々 $2m$ 個の価格上界 $t(w-g/2)$ の積の和。従って
+**価格を比較する。** 切断してから2を代入する操作はLaurent多項式上の線形汎関数です。$z^{ds}W(z)$ は次数 $2ds$ 以下です。[Laurent族の最低次係数の価格](#lem-atg27-laurent) の証明と同じ補間基底を使います。非零の相異なる点 $z_i$ に対応する基底を $\ell_i(z)$、切断して2を代入する線形汎関数を $\Lambda$ とすると
+
+$$
+Z_0=\sum_{i=0}^{2ds} z_i^{ds}W(z_i)\,\Lambda(z^{-ds}\ell_i(z)).
+$$
+
+従って高々 $2ds+1$ 個の評価値のスカラー線形結合です。任意の評価点で同じ証明書を別の値で評価しているだけなので、各評価は高々 $2m$ 個の価格上界 $t(w-g/2)$ の積の和。従って
 
 $$
 \mathcal P(Z_0)\le t(w-g/2)+3\log m+3\log(4ds+2).
@@ -211,12 +217,12 @@ $$
 =tw-O(1).
 $$
 
-これは $Z_0\ne0$ も保証します。上側の多項式の指数を $A_0$、$g\ge J^{-a}/c$ とできる固定定数を $a,c>0$ とします。$B>A_0+a+1$ を選ぶと $tg\ge J^{B-a}/c$ が残りの損失を上回り矛盾します。先に $B$ を選び、その $B$ で $J\to\infty$ とする順序が重要です。
+右辺は有限なので、これは $Z_0\ne0$ も保証します。ここでは ATG16 の $\mathcal P_2$ を複素数体上で取っており、本講の $\mathcal P$ と一致します。上側の多項式の指数を $A_0$、$g\ge J^{-a}/c$ とできる固定定数を $a,c>0$ とします。$B>A_0+a+1$ を選ぶと $tg\ge J^{B-a}/c$ が残りの損失を上回り矛盾します。先に一様な上界から $B$ を選び、その $B$ で $J\to\infty$ とする順序が重要です。あらかじめ任意に指定した小さい $B$ の分解まで排除する主張ではありません。
 <!-- proof-end -->
 
 ## 4. 数体の分母と局所球
 
-次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。
+次は跡の前に掛ける数を選びます。$K$ を数体、$r=[K:\mathbb Q]$、$v$ をその素点（実・複素埋め込みに対応する無限素点、または素イデアルに対応する有限素点）とします。$K_v$ はその素点での完備化、$v_0$ は有理数体への制限、$\mathcal O_K$ は数体の整数環です。有限素点の $\mathcal O_{K_v}$ は [局所体の整数環](../../../代数系/ANF/ANF11/index.md#def-anf11-integer-ring) であり、大域の整数環と区別します。
 
 局所絶対値は $\mathbb Q$ の標準絶対値を延長し、局所次数の比を
 
@@ -226,9 +232,11 @@ $$
 
 とします。[数体上のスカラーの対数高さ](../ATG5/index.md#def-atg5-scalar-height) と同じ重みで、無限素点の総重みは1です。
 
-有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$、下の有理素数を $p$ とします。[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) より $d_v=ef/r$ です。
+有限素点で素イデアル $\mathfrak p$ の分岐指数を $e$、剰余次数を $f$、下の有理素数を $p$ とします（[分岐指数・剰余次数](../../../代数系/ANF/ANF11/index.md#def-anf11-e-f)）。[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) より $d_v=ef/r$ です。
 
 [一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) の一様化元 $\pi$ には $|\pi|_v=p^{-1/e}$ となる絶対値を使います。
+
+整数にするため各成分に掛けられる整元をまとめたイデアルを共同分母イデアルと呼びます。共同サイズは、無限素点での最悪の大きさと有限素点での共同分母の寄与を足したものです。有限素点で分母が必要な回数を同じ係数列の中で重複して数えません。
 
 <a id="def-atg27-joint-size"></a>
 
@@ -247,18 +255,18 @@ $$
 <!-- definition-example-start: def-atg27-joint-size -->
 **定義の確認**：
 
-$K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下です。2進絶対値の最大は4、3進絶対値の最大は3、他は高々1。重みはいずれも1なのでサイズは $2+\log3=\log12$。$x$ が整数のとき $4\mid x$ かつ $6\mid x$ が整性の必要十分条件で、共同分母イデアルは $12\mathbb Z$ です。分母4と6を掛けて24と数える必要はありません。
+$K=\mathbb Q$、$A=(3/4,5/6)$ なら無限素点の最大絶対値は1以下です。2進では $|3/4|_2=4, |5/6|_2=2$、3進では $|3/4|_3=1/3, |5/6|_3=3$ なので最大はそれぞれ4と3、他は高々1です。重みはいずれも1なのでサイズは $2+\log3=\log12$。$x$ が整数のとき $4\mid x$ かつ $6\mid x$ が整性の必要十分条件で、共同分母イデアルは $12\mathbb Z$ です。分母4と6を掛けて24と数える必要はありません。
 <!-- definition-example-end -->
 
-有限素点で $n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))$ とします（全て零なら0）。[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
+有限素点の $\operatorname{ord}_{\mathfrak p}$ は上の規格化付値で、一様化元の位数を1とします。整性は全ての有限素点で位数が非負であることなので、$xa_i$ の整性は $\operatorname{ord}_{\mathfrak p}x\ge n_{\mathfrak p}$ と同値です。ここで $n_{\mathfrak p}=\max(0,\max_{a_i\ne0}(-\operatorname{ord}_{\mathfrak p}a_i))$ とします（全て零なら0）。[素イデアル冪のノルム](../../../代数系/ANF/ANF4/index.md#lem-anf4-prime-power-norm) より $N\mathfrak a=\prod_{\mathfrak p}p^{f n_{\mathfrak p}}$ です。$d_vh_v=(ef/r)(n_{\mathfrak p}/e)\log p$ なので有限項は $(\log N\mathfrak a)/r$ となります。
 
-積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で[非Archimedes三角不等式](../../../代数系/ANF/ANF9/index.md#prop-anf9-ultrametric) により $2^{Dh_v(A)}$ 以下。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
+積のサイズは各因子のサイズの和以下です。整数係数の多項式群の全次数が $D$ 以下、各係数絶対値和が $M_0\ge1$ 以下なら、無限素点で各値は $M_0 2^{Dh_v(A)}$ 以下、有限素点で[局所拡大の次数公式](../../../代数系/ANF/ANF11/index.md#thm-anf11-ef-degree) の絶対値は非Archimedes三角不等式を満たします。実際、共通の小さい位数を一様化元の冪としてくくれば、残りの和は局所整数です。整係数の局所絶対値は1以下なので、多項式の値は $2^{Dh_v(A)}$ 以下です。従って出力全体のサイズは $D\operatorname{size}(A)+\log M_0$ 以下です。
 
 ## 5. 跡乗数を局所球から選ぶ
 
 有理数なら合同条件をまとめた等差数列の隣接間隔より長い区間には必ず候補が入ります。数体では有限素点の合同条件を一つの分数イデアルの剰余類にし、無限素点の制約を格子点探索にします。
 
-ここで全階数格子 $L\subset\mathbb R^r$ に対し、[双対格子](../../QMC/QMC3/index.md#def-qmc3-dual-lattice) の内積が整数になるという条件を一般の格子に適用します。
+ここで全階数格子（$\mathbb R^r$ の実基底の整数係数線形結合全体）$L\subset\mathbb R^r$ に対し、[双対格子](../../QMC/QMC3/index.md#def-qmc3-dual-lattice) の内積が整数になるという条件を一般の格子に適用します。
 
 $$
 L^*=\{y:\langle y,x\rangle\in\mathbb Z\ (\forall x\in L)\}.
@@ -279,6 +287,8 @@ $$
 <!-- formal-statement-end -->
 
 この外部定理は W. Banaszczyk, *New bounds in some transference theorems in the geometry of numbers*, Math. Ann. 296 (1993), 625–635, (2.2) から引用します。定理自体の証明は幾何学的数論の独立した主題なので本講では扱わず、以下で適用条件と計算を示します。上の一次元格子では積が $1/2=r/2$ となります。
+
+素点ごとに指定する閉球とは中心 $c_v\in K_v$ に対する $\{x\in K_v:|x-c_v|_v\le2^{R_v}\}$ です。有限素点で半径が値群に属するとは、ある非零元の絶対値として実現することです。無限素点では通常の実区間・複素円板になります。
 
 <a id="lem-atg27-cover"></a>
 
@@ -301,7 +311,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-有限球は
+有限球の指数 $n_v$ は整数（負でもよい）で、規格化付値による条件 $\operatorname{ord}_{\mathfrak p_v}(x-c_v)\ge n_v$ から、[一様化元と規格化付値](../../../代数系/ANF/ANF11/index.md#def-anf11-uniformizer-valuation) により有限球は
 
 $$
 c_v+\mathfrak p_v^{n_v}\mathcal O_{K_v},
@@ -343,7 +353,7 @@ $$
 M_{\mathfrak b}=(\operatorname{Tr}(\beta_i\beta_j))_{ij}
 $$
 
-は有理係数で非退化です。任意の整数列 $(n_i)$ に対して逆行列を使い
+は有理係数です。跡双線形形式は、非零 $y\in K$ に対し $x=y^{-1}$ とすれば $\operatorname{Tr}(xy)=r\ne0$ となるため非退化です。基底展開 $y=\sum_j a_j\beta_j$ を代入すると、条件 $\operatorname{Tr}(\beta_i y)=n_i$ は $\sum_j(M_{\mathfrak b})_{ij}a_j=n_i$ になります。従って跡双線形形式の非退化性から $M_{\mathfrak b}$ は可逆で、任意の整数列 $(n_i)$ に対して逆行列を使い
 
 $$
 \operatorname{Tr}(\beta_i y)=n_i
@@ -351,19 +361,19 @@ $$
 
 を解いた $y\in K$ を得ます。従って $L_0^*$ の全ての元はこの形の $Cj(y)$ です。
 
-大域的な余異なるを
+局所体の [余異なる](../../../代数系/ANF/ANF11/index.md#def-anf11-codifferent) と同様の跡の整性を、大域の整数環と有理数体への跡で測ります。大域的な余異なるを
 
 $$
 \mathfrak D_K^{-1}=\{y\in K:\operatorname{Tr}(y\mathcal O_K)\subset\mathbb Z\}
 $$
 
-と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、$\mathfrak b$ はイデアルなので $y\mathfrak b\subset\mathfrak D_K^{-1}$、逆も成立します。
+と置きます。$\operatorname{Tr}(y\mathfrak b)\subset\mathbb Z$ なら、任意の $b\in\mathfrak b$ と $a\in\mathcal O_K$ について $ab\in\mathfrak b$ なので $\operatorname{Tr}((yb)a)\in\mathbb Z$、つまり $yb\in\mathfrak D_K^{-1}$ です。逆向きは $a=1$ とすれば成立します。
 
 [非零分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) により $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ と同値です。
 
-整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) です。余異なるの基底の座標行列は $M^{-1}$、$\mathcal O_K$ に対する相対共体積は $|\det M|^{-1}$。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
+整数基底の跡行列 $M$ の行列式は [数体の判別式](../../../代数系/ANF/ANF2/index.md#def-anf2-field-discriminant) です。余異なるの座標列 $a$ は $Ma\in\mathbb Z^r$ と同値なので、その基底の座標行列は $M^{-1}$ です。$\mathcal O_K$ の基底を座標の単位とした相対共体積は $|\det M|^{-1}$ となります。従って $N\mathfrak D_K=|\mathrm{disc}(K)|$ です。
 
-$L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より
+$L=D^{-1}L_0$ なので、$\langle D^{-1}x,y\rangle=\langle x,D^{-1}y\rangle$ から $L^*=DL_0^*$ です。任意の非零 $y\in\mathfrak b^{-1}\mathfrak D_K^{-1}$ は $(y)\subset\mathfrak b^{-1}\mathfrak D_K^{-1}$ より、イデアルの包含と相対共体積の大小（必要なら両方に同じ整数を掛けて整イデアルにする）を比べます。主イデアルのノルムは元の体ノルムの絶対値なので
 
 $$
 |N_{K/\mathbb Q}y|\ge (N\mathfrak b\,|\mathrm{disc}(K)|)^{-1}.
@@ -373,14 +383,14 @@ $$
 
 $$
 \begin{aligned}
-\|D\,\sigma(y)\|_2
+\|D\,Cj(y)\|_2
 &\ge\sqrt r\left(\prod_{\sigma}2^{R_{v(\sigma)}}|\sigma(y)|\right)^{1/r}\\
 &\ge\sqrt r\,\frac{2^{\sum_{v\mid\infty}d_vR_v}}{(N\mathfrak b\,|\mathrm{disc}(K)|)^{1/r}}\\
 &=\sqrt r\,\frac{2^{\sum_v d_vR_v}}{|\mathrm{disc}(K)|^{1/r}}.
 \end{aligned}
 $$
 
-ここで $\sigma(y)$ は上記の実座標表示を意味します。仮定の代入で $\lambda_1(L^*)\ge r^{3/2}\ge r$。[Banaszczyk移送定理](#thm-atg27-banaszczyk) から $\mu(L)\le r/(2r^{3/2})\le1/2$。縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
+ここで $j(y)$ は上で定めた実座標表示です。$C$ は複素座標の虚部の符号だけを変え、$D$ と可換なので二乗ノルムは $\sum_{\sigma}2^{2R_{v(\sigma)}}|\sigma(y)|^2$ になります。仮定の代入で $\lambda_1(L^*)\ge r^{3/2}\ge r$。[Banaszczyk移送定理](#thm-atg27-banaszczyk) から $\mu(L)\le r/(2r^{3/2})\le1/2$。縮尺した中心の Euclid 距離1以内に格子点があり、実座標の差は1以下、複素座標の差の絶対値は $1/\sqrt2$ 以下です。縮尺を戻せば各無限球の半径以内で、$c$ を戻せば有限球にも属します。
 <!-- proof-end -->
 
 $K=\mathbb Q$ で有限条件を $x\equiv1\pmod 8$、他の素数では整数とすると半径の対数和は $-3$。無限球の半径8なら和は0、$r=|\mathrm{disc}(K)|=1$ なので条件を満たします。中心20なら候補17または25があり、距離は3または5です。次講では中心1または $1/2$ の非常に小さな球と、別の埋め込みの大きな球を組み合わせます。
@@ -396,7 +406,13 @@ $K=\mathbb Q$ で有限条件を $x\equiv1\pmod 8$、他の素数では整数と
 $\Phi(a,b)=(a,1)^\top(1,b)$ で $a=1/2,b=-3$ の値、階数、次数、係数絶対値和を求め、上界0の多項式証明書か判定してください。
 
 <!-- solution-start -->
-値は $\begin{pmatrix}1/2&-3/2\\1&-3\end{pmatrix}$。二列目は一列目の $-3$ 倍で一列目は非零なので階数1です。任意の代入でも外積の両ベクトルは非零なので単純テンソルの価格0。次数は最大2、各成分の係数絶対値和は1、指定代入の正の対数は最大 $\log3$。全ての条件を満たします。
+値は
+
+$$
+\begin{pmatrix}1/2&-3/2\\1&-3\end{pmatrix}.
+$$
+
+二列目は一列目の $-3$ 倍で一列目は非零なので階数1です。任意の代入でも外積の両ベクトルは非零なので、[多項式証明書](#def-atg27-certificate) の定義例と同じ局所制限の理由により単純テンソルの価格0です。次数は最大2、各成分の係数絶対値和は1、指定代入の正の対数は最大 $\log3$。従って係数絶対値和に1を足した数の対数は1で、全ての条件を満たします。
 <!-- solution-end -->
 
 <a id="ex-atg27-a02"></a>
