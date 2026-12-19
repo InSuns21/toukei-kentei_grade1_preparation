@@ -63,4 +63,11 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（奇合成数に対する基数選択の成功率）"]
-    requires: [quantum-cryptography.order-factor-extraction, number-theory.constructive-crt]
+    requires: [quantum-cryptography.order-factor-extraction, number-theory.constructive-crt, number-theory.primitive-root-prime-power]
+
+  - id: quantum-cryptography.discrete-log-phase-recovery
+    name: "位相対による離散対数の復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（位相対による離散対数の復元）"]
+    requires: [cryptography.discrete-logarithm-problem, quantum-cryptography.phase-estimation-distribution, quantum-cryptography.order-recovery]

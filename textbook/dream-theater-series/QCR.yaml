@@ -1,0 +1,44 @@
+series: QCR
+title: "量子暗号理論"
+plan: textbook/plans_progress/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md
+chapters:
+  - id: QCR1
+    title: "量子回路・量子敵対者"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR1
+    status: completed
+  - id: QCR2
+    title: "量子Fourier変換とShor"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR2
+    status: completed
+  - id: QCR3
+    title: "Grover探索と量子安全性"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR3
+    status: planned
+  - id: QCR4
+    title: "BB84と盗聴検出"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR4
+    status: planned
+  - id: QCR5
+    title: "量子サイド情報と不確定性"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR5
+    status: planned
+  - id: QCR6
+    title: "情報整合とprivacy amplification"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR6
+    status: planned
+  - id: QCR7
+    title: "QKDの合成可能安全性"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR7
+    status: planned
+  - id: QCR8
+    title: "エンタングルメント型・device independent QKD"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR8
+    status: planned
+  - id: QCR9
+    title: "量子暗号の可能性と不可能性"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR9
+    status: planned
+  - id: QCR10
+    title: "量子暗号研究の統合査読"
+    path: textbook/volumes/dream_thater/計算系/QCR/QCR10
+    status: planned

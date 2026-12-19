@@ -2,7 +2,7 @@ id: QCR1
 title: "量子回路・量子敵対者"
 volume: foundations
 status: supplementary
-prerequisites: [QINF5, MCR4]
+prerequisites: [QINF5, MCR4, CPLX18]
 official_scope: []
 learning_objectives:
   - 少数のユニタリゲートを組み合わせて計算基底測定の確率を導出できる

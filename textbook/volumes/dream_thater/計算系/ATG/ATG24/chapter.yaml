@@ -1,0 +1,15 @@
+id: "ATG24"
+title: "データ輸送の正しさと反復圧縮：回数・誤差の累積を評価"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG23","ATG21","ATG17"]
+official_scope: []
+learning_objectives: ["物理体積と活性体積を区別して第一の子の体積を評価する","安定な桁整列と一意なダミー挿入で遅延呼出しの体積を抑える","高さ降下とrail接続の価格不足、二誤差の伝播を評価する","反復式と置換網で共通の短縮回路を構成する"]
+definitions: [{"id":"ATG24-DEF-01","name":"物理体積と活性体積"}]
+theorems: [{"id":"ATG24-LEM-01","name":"短い呼出しによるデータ輸送"},{"id":"ATG24-LEM-02","name":"遅延呼出しによる履歴検証"},{"id":"ATG24-THM-01","name":"三価段への短縮降下"},{"id":"ATG24-THM-02","name":"立方体排除のもとでの加速"}]
+canonical_examples: ["活性バッチ","ダミータグの補集合","降順循環分配","高さ反復と誤差"]
+problem_patterns: ["ATG24-A01","ATG24-A02","ATG24-A03","ATG24-A04","ATG24-B01","ATG24-B02","ATG24-B03","ATG24-B04","ATG24-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":11,"exercises":5,"review":3}
