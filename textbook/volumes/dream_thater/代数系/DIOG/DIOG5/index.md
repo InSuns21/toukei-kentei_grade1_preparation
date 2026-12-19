@@ -238,7 +238,7 @@ $P=[1:t]$ が $v$ 進的に $t=0$ に近づくとき、$D=-2D_0$ の積・双対
 <!-- solution-start -->
 **詳細解答**
 
-$a_v(t)\le1$ の範囲で $\lambda_{D_0,v}=-\log_2 a_v(t)$ です。[加法性](#prop-diog5-add-principal) と双対ノルムの逆数により $\lambda_{-2D_0,v}=2\log_2 a_v(t)$ となります。$t\ne0$ のまま $a_v(t)\to0$ とすると負の無限大に向かいます。極の係数 $-2$ が負の発散を作ります。
+$a_v(t)\le1$ の範囲で $\lambda_{D_0,v}=-\log_2 a_v(t)$ です。[局所Weil関数の加法性と主因子](#prop-diog5-add-principal) と双対ノルムの逆数により $\lambda_{-2D_0,v}=2\log_2 a_v(t)$ となります。$t\ne0$ のまま $a_v(t)\to0$ とすると負の無限大に向かいます。極の係数 $-2$ が負の発散を作ります。
 <!-- solution-end -->
 
 <a id="ex-diog5-b02"></a>
