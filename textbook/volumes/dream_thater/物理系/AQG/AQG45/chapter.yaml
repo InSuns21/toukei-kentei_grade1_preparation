@@ -1,0 +1,22 @@
+id: AQG45
+title: "古典解の再現"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG34","AQG38","AQG31","AQG29","AQG27","AQG8","AQG6","AQG14"]
+official_scope: []
+learning_objectives:
+  - Gaussian初期状態の局在と二次Hamiltonianによる古典発展を説明する
+  - 固定した源の位相の期待値を分散で評価する
+  - 停留位相の非停留領域の評価と境界変分を計算する
+  - 内部変分からEinstein方程式と古典発展の合成へ接続する
+definitions: []
+theorems:
+  - { id: AQG45-PROP-01, name: "二次Hamiltonianの厳密な古典発展" }
+  - { id: AQG45-PROP-02, name: "局在した初期データの位相評価" }
+  - { id: AQG45-PROP-03, name: "停留点のない領域の振幅評価" }
+canonical_examples: ["Gaussian初期状態の局在と二次Hamiltonianによる古典発展を説明する","固定した源の位相の期待値を分散で評価する","停留位相の非停留領域の評価と境界変分を計算する","内部変分からEinstein方程式と古典発展の合成へ接続する"]
+problem_patterns: ["AQG45-A01","AQG45-A02","AQG45-A03","AQG45-A04","AQG45-B01","AQG45-B02","AQG45-B03","AQG45-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

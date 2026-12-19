@@ -1,0 +1,23 @@
+id: AQG46
+title: "重力子揺らぎと1ループ逆反応"
+volume: foundations
+status: supplementary
+prerequisites: ["AQG42","AQG45","AQG23","AQG29","QCURV15","QCURV17"]
+official_scope: []
+learning_objectives:
+  - 初期データの共分散から計量の二点関数と平均補正を求める
+  - 動く参照写像の二階変分を計算する
+  - 解の族の二階変分から逆反応方程式の係数と符号を導く
+  - 二次源の保存則・遅延解・点分離と繰り込み条件を区別する
+definitions:
+  - { id: AQG46-DEF-01, name: "対称化した初期揺らぎの共分散" }
+theorems:
+  - { id: AQG46-PROP-01, name: "Gaussian揺らぎの平均と共分散の伝播" }
+  - { id: AQG46-PROP-02, name: "解の族の二階変分と逆反応" }
+  - { id: AQG46-PROP-03, name: "一次解から作る二次源の保存" }
+canonical_examples: ["初期データの共分散から計量の二点関数と平均補正を求める","動く参照写像の二階変分を計算する","解の族の二階変分から逆反応方程式の係数と符号を導く","二次源の保存則・遅延解・点分離と繰り込み条件を区別する"]
+problem_patterns: ["AQG46-A01","AQG46-A02","AQG46-A03","AQG46-A04","AQG46-B01","AQG46-B02","AQG46-B03","AQG46-B04","AQG46-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }

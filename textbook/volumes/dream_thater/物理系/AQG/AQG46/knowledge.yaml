@@ -1,0 +1,29 @@
+chapter: AQG46
+scope: dream-theater
+coverage: complete
+prerequisites: ["AQG42","AQG45","AQG23","AQG29","QCURV15","QCURV17"]
+concepts:
+  - id: aqg.symmetrized-initial-covariance
+    name: 対称化した初期揺らぎの共分散
+    kind: definition
+    introduction: formal
+    introduction_aliases: [定義（対称化した初期揺らぎの共分散）]
+    requires: ["aqg.mode-gaussian-moments"]
+  - id: aqg.gaussian-fluctuation-transport
+    name: Gaussian揺らぎの平均と共分散の伝播
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（Gaussian揺らぎの平均と共分散の伝播）]
+    requires: []
+  - id: aqg.solution-family-backreaction
+    name: 解の族の二階変分と逆反応
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（解の族の二階変分と逆反応）]
+    requires: []
+  - id: aqg.quadratic-source-conservation
+    name: 一次解から作る二次源の保存
+    kind: proposition
+    introduction: formal
+    introduction_aliases: [命題（一次解から作る二次源の保存）]
+    requires: ["aqg.solution-family-backreaction"]
