@@ -174,7 +174,13 @@ $$
 
 $c_\perp$ はモードの規格化から決まる定数です。ここで積分は零近傍で有限、無限遠で指数減衰するので絶対収束します。積分の値を確認します。
 
-実変数 $z$ に対する関数 $F(z)=1/(4\cosh^2(z/2))$ の Fourier 変換は $\widehat F(\nu)=\pi\nu/\sinh(\pi\nu)$（[FOU3のFourier変換](../../../解析系/FOU/FOU3/index.md#def-fou3-fourier-transform) は負の符号の規約ですが、$F$ が偶関数なので正の符号でも値は同じです）です。例えば複素平面で $e^{i\nu z}F(z)$ を高さ $2\pi i$ の長方形で積分すると、上辺は下辺の逆向きで倍率 $e^{-2\pi\nu}$ です。左右の辺は $|\operatorname{Re}z|\to\infty$ で指数減衰します。内部の唯一の極 $z=i\pi$ では $F(z)=-1/(z-i\pi)^2+O(1)$ なので留数は $-i\nu e^{-\pi\nu}$。[留数定理](../../../解析系/CA/CA4/index.md#thm-ca4-residue) により $(1-e^{-2\pi\nu})\widehat F(\nu)=2\pi\nu e^{-\pi\nu}$ となります（$\nu=0$ は連続極限、負の値は偶性）。関数と変換が共に可積分なので [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) が使え、偶性から
+実変数 $z$ に対する関数 $F(z)=1/(4\cosh^2(z/2))$ の Fourier 変換は $\widehat F(\nu)=\pi\nu/\sinh(\pi\nu)$（[FOU3のFourier変換](../../../解析系/FOU/FOU3/index.md#def-fou3-fourier-transform) は負の符号の規約ですが、$F$ が偶関数なので正の符号でも値は同じです）です。
+
+例えば複素平面で $e^{i\nu z}F(z)$ を高さ $2\pi i$ の長方形で積分すると、上辺は下辺の逆向きで倍率 $e^{-2\pi\nu}$ です。左右の辺は $|\operatorname{Re}z|\to\infty$ で指数減衰します。
+
+内部の唯一の極 $z=i\pi$ では $F(z)=-1/(z-i\pi)^2+O(1)$ なので留数は $-i\nu e^{-\pi\nu}$。[留数定理](../../../解析系/CA/CA4/index.md#thm-ca4-residue) により $(1-e^{-2\pi\nu})\widehat F(\nu)=2\pi\nu e^{-\pi\nu}$ となります（$\nu=0$ は連続極限、負の値は偶性）。
+
+関数と変換が共に可積分なので [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) が使え、偶性から
 
 $$
 \int_0^\infty\frac{\nu\cos(\nu z)}{\sinh(\pi\nu)}d\nu
