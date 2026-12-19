@@ -4,11 +4,13 @@
 
 [AQG40の有限次元の面積分解と熱的重み](../AQG40/index.md#prop-aqg40-area-spectrum) では有限次元の物理 Hilbert 空間を仮定したとき、面積の固有空間ごとに状態を数えました。では境界のデータを固定したまま内部の[ハンドル](../../../幾何系/MORS/MORS8/index.md#def-mors8-handle) によるトポロジーの違いを許すと、物理状態もその個数だけ増えるでしょうか。ハンドル付着は円板の直積を境界の一部に沿って貼る操作です。例えば三次元の指数1では $D^1\times D^2$ を両端の円板に沿って付着します。ここでは最終的な境界データが一致する内部幾何を比較し、個々の付着操作が境界を保つとは仮定しません。
 
-[原論文 §5.4](https://arxiv.org/html/2611.34924v1#S5.SS4) は、内部の貼り合わせ方が違っても状態が線形従属しうることを示すため、重なりの内積を計算します。以下では内積は第一変数に共役線形、第二変数に線形とします。Lorentz計量は $(-+++)$、$c=k_B=1$ です。
+[原論文 §5.4](https://arxiv.org/html/2611.34924v1#S5.SS4) は、内部の貼り合わせ方が違っても状態が線形従属しうることを示すため、重なりの内積を計算します。以下では内積は第一変数に共役線形、第二変数に線形とします。Lorentz計量は $(-+++)$、$c=k_B=1$、$\hbar>0$ です。
 
 ## 2. 準備した状態の内積を並べる
 
 例えば二次元の空間に $v_1=(1,0)^T$、$v_2=(0,1)^T$、$v_3=(1,1)^T$ を用意すると、三つの準備は互いに異なりますが、三つ目は最初の二つの和です。準備のラベルの数ではなく、内積で判定できる線形独立な状態の数を求めます。
+
+[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) では、準備の重なりを保つことが重要でした。ここでは重なりを各行・各列に準備の番号を割り当てた一つの行列にまとめます。複素内積空間では $\langle v,w\rangle$ は第1引数の係数を複素共役して外に出し、$\langle v,v\rangle=\|v\|^2$ は $v=0$ のときに限り零となります。$T$ を転置、$\dagger$ を共役転置の記号として使います（後の証明で線形写像自体を $T$ と名付けますが、上付き $T$ は転置です）。
 
 <a id="def-aqg44-gram"></a>
 
@@ -26,14 +28,31 @@ $$
 <!-- definition-example-start: def-aqg44-gram -->
 先の三つのベクトルに標準内積を使います。
 
-**定義の確認**：$m=3$ で全ベクトルは $\mathbb C^2$ に属します。各成分を掛けて和を取ると $\langle v_1,v_3\rangle=1$、$\langle v_3,v_3\rangle=2$、$\langle v_1,v_2\rangle=0$。対称な成分も入れると
+**定義の確認**：$m=3$ で全ベクトルは $\mathbb C^2$ に属します。標準正規直交基底の成分を $v_{ai}$（$a=1,2$、$i=1,2,3$）と書けば、基底の内積が $\delta_{ab}$（$a=b$ のとき1、それ以外は0）なので
+
+$$
+\langle v_i,v_j\rangle
+=\sum_{a,b=1}^2\overline{v_{ai}}v_{bj}\delta_{ab}
+=\sum_{a=1}^2\overline{v_{ai}}v_{aj}.
+$$
+
+従って $\langle v_1,v_1\rangle=\langle v_2,v_2\rangle=1$、$\langle v_1,v_2\rangle=0$、$\langle v_1,v_3\rangle=\langle v_2,v_3\rangle=1$、$\langle v_3,v_3\rangle=2$ です。残りの成分は $G_{ji}=\overline{G_{ij}}$ で決まります。今回は実成分なので
 
 $$
 G=\begin{pmatrix}1&0&1\\0&1&1\\1&1&2\end{pmatrix}
 $$
 
-です。行列の第三列は第一列と第二列の和です。$G(1,1,-1)^T=0$ であり、対応する状態の線形結合も零です。
+です。行列の第三列は第一列と第二列の和です。係数列 $c=(1,1,-1)^T$ では $Gc=0$ となります。これが状態の零結合を表すのはなぜでしょうか。内積の線形性から
+
+$$
+\langle v_1+v_2-v_3,v_1+v_2-v_3\rangle
+=\sum_{i,j=1}^3\overline c_i G_{ij}c_j=c^\dagger Gc=0.
+$$
+
+内積の正値性により $v_1+v_2-v_3=0$ です。
 <!-- definition-example-end -->
+
+一般に $G=G^\dagger$ を満たす行列を Hermitian 行列と呼び、任意の係数列 $c$ について $c^\dagger Gc\ge0$ なら半正定値と呼びます。階数は行列が表す線形写像の像の次元です。$\operatorname{span}$ は指定したベクトルの有限線形結合全体を表します。以下では、例で見た零結合の判定を一般の有限個の準備へ広げます。
 
 <a id="prop-aqg44-gram-rank"></a>
 
@@ -55,7 +74,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$T:\mathbb C^m\to H$ を $Tc=\sum_i c_iv_i$ で定めます。$H$ の正規直交基底を選ぶと $T$ は $d\times m$ 行列で、第 $j$ 列は $v_j$ の成分です。従って
+[準備状態の Gram 行列](#def-aqg44-gram) の定義に従います。$T:\mathbb C^m\to H$ を $Tc=\sum_i c_iv_i$ で定めます。$H$ の正規直交基底を選ぶと $T$ は $d\times m$ 行列で、第 $j$ 列は $v_j$ の成分です。従って
 
 $$
 (T^\dagger T)_{ij}=\sum_{a=1}^d\overline{T_{ai}}T_{aj}
@@ -65,15 +84,32 @@ $$
 よって $G=T^\dagger T$ で $c^\dagger Gc=\|Tc\|^2\ge0$ です。$Gc=0$ なら $\|Tc\|^2=0$ から $Tc=0$。逆に $Tc=0$ なら $T^\dagger Tc=0$ です。二つの核の次元は等しいので階数と退化次数の関係より $\operatorname{rank}G=\operatorname{rank}T$。$T$ の像は準備ベクトルの張る空間なのでその次元は $d$ 以下です。$m>d$ なら核の次元 $m-\operatorname{rank}T$ は正となります。
 <!-- proof-end -->
 
-準備の形式的な線形結合に半正定値内積だけがある場合も、零ノルムの部分を商に取って物理内積空間を得ます。[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) と同じ考え方です。具体的には係数空間の $c,c'$ を $c-c'\in\ker G$ のとき同一視すれば、$c^\dagger Gc'$ は代表元に依存しません。商の次元は $\operatorname{rank}G$ です。
+準備の形式的な線形結合に半正定値内積だけがある場合も、零ノルムの部分を商に取って物理内積空間を得ます。[AQG30の物理内積と準備空間の等長埋め込み](../AQG30/index.md#prop-aqg30-restriction-embedding) と同じ考え方です。具体的には $\ker G=\{c:Gc=0\}$ を核と呼び、係数空間の $c,c'$ を $c-c'\in\ker G$ のとき同一視します。$n,m\in\ker G$ なら Hermitian 性から $n^\dagger G=(Gn)^\dagger=0$ なので
+
+$$
+(c+n)^\dagger G(c'+m)
+=c^\dagger Gc'+n^\dagger Gc'+c^\dagger Gm+n^\dagger Gm
+=c^\dagger Gc'.
+$$
+
+従って内積は代表元に依存しません。半正定値の Hermitian 行列なら正規直交固有基底で $c^\dagger Gc=\sum_i\lambda_i|c_i|^2$（$\lambda_i\ge0$）です。これが零なら全ての $\lambda_i c_i=0$ となるため $Gc=0$ であり、商上の内積は正値です。商の次元は $m-\dim\ker G=\operatorname{rank}G$ です。
 
 原論文(5.70)では同じ境界 $\Sigma$ を持つ内部の幾何から $v_i$ を準備し、片方を時間反転して貼った振幅を内積とします。有限次元性と正値性、貼り合わせが物理内積に一致することを使うと上の命題が適用できます。異なるハンドルの準備は振幅を変えても、既に全物理空間を張っている準備集合へ新しい独立方向を必ず増やすわけではありません。これは各トポロジーの振幅が同じという意味ではありません。
 
 ## 3. 二つの境界と行列成分
 
-境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。複素共役空間では $a\overline u=\overline{\overline a u}$ です。積の内積は両側の内積の積なので $u_i\otimes\overline u_j$ は正規直交系になります。
+境界が二つある場合、一方ずつ閉じた準備から積状態を作れます。片方を時間反転した基底として扱うため、右の空間には複素共役 Hilbert 空間 $\overline H$ を用います。$H$ の正規直交基底 $u_i$ に対し、$\overline H$ の基底は $\overline u_i$ です。複素共役空間では $a\overline u=\overline{\overline a u}$ です。テンソル積 $\otimes$ は二つの境界の状態を組にした積状態を表します。共役空間の内積は $\langle\overline v,\overline w\rangle_{\overline H}=\overline{\langle v,w\rangle_H}$ とします。積の内積は両側の内積の積なので
 
-行列 $N$ の成分をこの系の係数として並べると、例えば $N=\operatorname{diag}(1,2)$ に対して $u_1\otimes\overline u_1+2u_2\otimes\overline u_2$ が対応します。ノルムの二乗は $1+4=5$ で、$\operatorname{Tr}(N^\dagger N)$ と一致します。
+$$
+\langle u_i\otimes\overline u_j,u_k\otimes\overline u_l\rangle
+=\delta_{ik}\delta_{jl}.
+$$
+
+従って $u_i\otimes\overline u_j$ は正規直交系になります。
+
+行列 $N$ の成分をこの系の係数として並べると、例えば $N=\operatorname{diag}(1,2)$ に対して $u_1\otimes\overline u_1+2u_2\otimes\overline u_2$ が対応します。ノルムの二乗は $1+4=5$ です。$\operatorname{Tr}$ は行列の対角成分の和（トレース）を表します。$N^\dagger N=\operatorname{diag}(1,4)$ なので $\operatorname{Tr}(N^\dagger N)=5$ と一致します。
+
+このように内積から求めた係数だけで全状態を復元できるかを調べます。物理 Hilbert 空間は正値な内積を備えた完備な空間です。積状態以外の成分があると、係数の二乗和より全ノルムが大きくなる点に注目します。
 
 <a id="prop-aqg44-gluing-factorization"></a>
 
@@ -133,7 +169,15 @@ $$
 |Uu_i\rangle\otimes|\overline u_i\rangle.
 $$
 
-右を観測せず左だけの期待値を求める操作は右の正規直交基底について部分トレースを取ることです。密度行列の $i,j$ 項は右の内積 $\langle\overline u_j,\overline u_i\rangle=\delta_{ji}$ を掛けるので
+右を観測せず左だけの期待値を求める操作は右の正規直交基底について部分トレースを取ることです。純粋状態の密度行列は $\rho=|\Psi_A\rangle\langle\Psi_A|$（$|v\rangle\langle w|$ は $x\mapsto v\langle w,x\rangle$ を表す作用素）なので
+
+$$
+\rho=\frac1{d_A}\sum_{i,j}
+|Uu_i\rangle\langle Uu_j|\otimes
+|\overline u_i\rangle\langle\overline u_j|.
+$$
+
+右の作用素のトレースは $\langle\overline u_j,\overline u_i\rangle=\delta_{ji}$ です。従って $i=j$ の項だけが残り、
 
 $$
 \rho_L=\frac{1}{d_A}\sum_i |Uu_i\rangle\langle Uu_i|
@@ -153,7 +197,13 @@ $$
 x^n|n\rangle_L|\overline n\rangle_R.
 $$
 
-二乗和は $(1-x^2)\sum_n x^{2n}=1$ なので規格化されています。消滅演算子 $a|n\rangle=\sqrt n|n-1\rangle$ を両側に作用させると $n$ が係数に現れます。二乗ノルムは $(1-x^2)\sum_{n\ge1}n^2x^{2n}<\infty$ なので、この状態は積 $a_La_R$ の定義域にあります。
+二乗和は $(1-x^2)\sum_n x^{2n}=1$ なので規格化されています。消滅演算子 $a|n\rangle=\sqrt n|n-1\rangle$（$a|0\rangle=0$）を使います。$a_L=a\otimes I$、$a_R=I\otimes\overline a$ はそれぞれ左・右の因子に作用し、右の $\overline a$ も同じ実係数で粒子数を一つ下げます。従って
+
+$$
+a_La_R|\Psi_x\rangle
+=\sqrt{1-x^2}\sum_{n=1}^\infty n x^n
+|n-1\rangle_L|\overline{n-1}\rangle_R.
+$$二乗ノルムは $(1-x^2)\sum_{n\ge1}n^2x^{2n}<\infty$ なので、この状態は積 $a_La_R$ の定義域にあります。
 
 $$
 \langle a_La_R\rangle
@@ -162,7 +212,14 @@ $$
 =\frac{1}{2\sinh(b\omega)}.
 $$
 
-中央の等式は $\sum_{n\ge1}ny^{n-1}=(1-y)^{-2}$ に $y=x^2$ を代入して $x$ を掛けたものです。各側の消滅演算子の平均は零なので、これは連結相関でもあります。これが原論文(5.75)です。
+最初の等式ではブラ側の添字を $m=n-1$ とした項だけが内積に残り、$x^{m+n}=x^{2n-1}$ です。次の等式は $|y|<1$ の幾何級数 $\sum_{n\ge0}y^n=(1-y)^{-1}$ を収束半径内で項別微分し、$y=x^2$ を代入して $x$ を掛けたものです。最後の等式は $x=e^{-b\omega}$ から
+
+$$
+\frac{x}{1-x^2}=\frac{1}{e^{b\omega}-e^{-b\omega}}
+=\frac{1}{2\sinh(b\omega)}
+$$
+
+と変形しています。各側の消滅演算子の平均は零なので、これは連結相関でもあります。これが原論文(5.75)です。
 
 原論文(5.76)では二つの光的生成線の切断のアフィン距離 $u_L,u_R>0$ と周波数 $\nu=b\omega/\pi$ を使います。反射対称な規格化により、両側のモードの位相差は $\nu\log(u_L/u_R)$ です。原論文が用いる近地平線・一つの奇パリティ四重極モードの近似では、せん断の二点関数は
 
@@ -180,7 +237,7 @@ $c_\perp$ はモードの規格化から決まる定数です。ここで積分�
 
 内部の唯一の極 $z=i\pi$ では $F(z)=-1/(z-i\pi)^2+O(1)$ なので留数は $-i\nu e^{-\pi\nu}$。[留数定理](../../../解析系/CA/CA4/index.md#thm-ca4-residue) により $(1-e^{-2\pi\nu})\widehat F(\nu)=2\pi\nu e^{-\pi\nu}$ となります（$\nu=0$ は連続極限、負の値は偶性）。
 
-関数と変換が共に可積分なので [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) が使え、偶性から
+$F$ は連続で指数減衰し、$\widehat F$ も $\nu=0$ で有限（極限は1）、無限遠で $O(|\nu|e^{-\pi|\nu|})$ です。従って関数と変換が共に可積分なので [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion) が使え、偶性から
 
 $$
 \int_0^\infty\frac{\nu\cos(\nu z)}{\sinh(\pi\nu)}d\nu
@@ -191,9 +248,20 @@ $z=\log(u_L/u_R)$ では $4\cosh^2(z/2)=(u_L+u_R)^2/(u_Lu_R)$ です。従って
 
 ## 6. せん断と面積揺らぎ
 
-[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) の真空・アフィン媒介・回転零の場合は $d\theta/du=-\theta^2/2-\sigma_{AB}\sigma^{AB}$ です。背景の膨張とせん断が零で、一次の膨張も零とします。面積要素 $dA$ は $d(dA)/du=\theta dA$ を満たすので、二次の面積の二階微分は $-\int dA_0\,\sigma^{(1)}_{AB}\sigma_{(1)}^{AB}$ です。実際二階微分は $(d\theta/du+\theta^2)dA$ であり、$\theta^2$ は四次以上です。
+[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) の真空・アフィン媒介・回転零の場合は $d\theta/du=-\theta^2/2-\sigma_{AB}\sigma^{AB}$ です。ここで $u$ は各生成線に沿うアフィン媒介変数、プライムは切断の生成線ラベルを固定した $d/du$ を表します。摂動の大きさを $\varepsilon$ とし、背景の膨張とせん断が零、一次の膨張も零とします。$\theta=O(\varepsilon^2)$、$\sigma_{AB}=\varepsilon\sigma^{(1)}_{AB}+O(\varepsilon^2)$ と展開し、$A^{(2)}$ は $\varepsilon^2$ の係数（階乗を含めない）とします。固定した生成線ラベルで面積要素を微分すると $(dA)'=\theta dA$ です。滑らかな切断で積分と微分を交換できると仮定し、
 
-正規化した一つのテンソル調和モード $Y_{AB}$（$\int Y_{AB}Y^{AB}dA_0=1$）に対し $\sigma^{(1)}_{AB}=X(u)Y_{AB}$ と書けば、その二階微分は $-X(u)^2$ となります。量子化後、原論文は自由落下真空に関する正規順序を使います。零平均の Gaussian 状態で Wick の組合せを数えると、二乗演算子の連結相関は
+$$
+A''=\int(\theta'+\theta^2)dA
+=\int(\theta^2/2-\sigma_{AB}\sigma^{AB})dA.
+$$
+
+$\theta^2=O(\varepsilon^4)$ で、せん断の二乗は $\varepsilon^2$ から始まるので、面積要素と添字を上げる計量には背景の値を使えば十分です。従って
+
+$$
+(A^{(2)})''=-\int \sigma^{(1)}_{AB}\sigma_{(1)}^{AB}dA_0.
+$$
+
+正規化した一つのテンソル調和モード $Y_{AB}$（$\int Y_{AB}Y^{AB}dA_0=1$）に対し $\sigma^{(1)}_{AB}=X(u)Y_{AB}$ と書けば、その二階微分は $-X(u)^2$ となります。量子化後、原論文は自由落下真空に関する正規順序を使います。ここでは二点関数を $\langle X_LX_R\rangle$、二つの演算子の連結相関を $\langle PQ\rangle_c=\langle PQ\rangle-\langle P\rangle\langle Q\rangle$ と書きます。必要なモーメントが存在する零平均の Gaussian 状態で Wick の組合せを数えると、二乗演算子の連結相関は
 
 $$
 \langle X_L^2X_R^2\rangle-
@@ -231,7 +299,15 @@ $$
 - 問題: $v_1=(1,0)^T,v_2=(2,0)^T$ の Gram 行列と非零の零結合を求めよ。
 
 <!-- solution-start -->
-**詳細解答。** $G=\begin{pmatrix}1&2\\2&4\end{pmatrix}$。$c=(2,-1)^T$ なら $Gc=(0,0)^T$、$2v_1-v_2=0$ です。
+**詳細解答。** [準備状態の Gram 行列](#def-aqg44-gram) により $G_{11}=1$、$G_{12}=G_{21}=2$、$G_{22}=4$ なので
+
+$$
+G=\begin{pmatrix}1&2\\2&4\end{pmatrix},
+\qquad G\begin{pmatrix}2\\-1\end{pmatrix}
+=\begin{pmatrix}2-2\\4-4\end{pmatrix}=0.
+$$
+
+[準備状態の階数と零結合](#prop-aqg44-gram-rank) によりこの係数は零結合を与えます。直接計算でも $2v_1-v_2=0$ です。
 <!-- solution-end -->
 
 
@@ -297,7 +373,7 @@ $$
 - 問題: 背景と一次の膨張が零、回転零の真空で、規格化された一モードのせん断を $X(u)Y_{AB}$ とする。$\langle X_LX_R\rangle=-c_\perp/(u_L+u_R)^2$ の零平均 Gaussian 状態について二次面積微分の連結相関を導出し、一般の ER=EPR を証明したことにならない理由を述べよ。
 
 <!-- solution-start -->
-**詳細解答。** $A''=\int(\theta'+\theta^2)dA$。Raychaudhuri 方程式より $\theta'+\theta^2=\theta^2/2-\sigma_{AB}\sigma^{AB}$。$\theta=O(X^2)$ なので二次では $A^{(2)\prime\prime}=-\int X^2Y_{AB}Y^{AB}dA_0=-X^2$。二つの負号は積で正です。Wick の三通りの組合せのうち $\langle X_L^2\rangle\langle X_R^2\rangle$ は連結相関の定義で消え、残りは $2\langle X_LX_R\rangle^2$。代入すると $2c_\perp^2/(u_L+u_R)^4$。両側で同じ物理内積が貼り合わせから得られること、Gaussian 近似、近地平線、単一モード、真空とアフィン規格化を使用しました。任意の状態や全ての幾何観測量には外挿できません。
+**詳細解答。** $A''=\int(\theta'+\theta^2)dA$。[光的Raychaudhuri方程式](../../GR/GR34/index.md#thm-gr34-null-raychaudhuri) より $\theta'+\theta^2=\theta^2/2-\sigma_{AB}\sigma^{AB}$。本文と同じ摂動パラメータ $\varepsilon$ で $\theta=O(\varepsilon^2)$、$\sigma_{AB}=\varepsilon X Y_{AB}+O(\varepsilon^2)$ と展開するので、$\theta^2$ は四次以上です。$\varepsilon^2$ の係数を取り出すと $A^{(2)\prime\prime}=-\int X^2Y_{AB}Y^{AB}dA_0=-X^2$。二つの負号は積で正です。Wick の三通りの組合せのうち $\langle X_L^2\rangle\langle X_R^2\rangle$ は連結相関の定義で消え、残りは $2\langle X_LX_R\rangle^2$。代入すると $2c_\perp^2/(u_L+u_R)^4$。両側で同じ物理内積が貼り合わせから得られること、Gaussian 近似、近地平線、単一モード、真空とアフィン規格化を使用しました。任意の状態や全ての幾何観測量には外挿できません。
 <!-- solution-end -->
 
 ## 8. 次の講義へ
