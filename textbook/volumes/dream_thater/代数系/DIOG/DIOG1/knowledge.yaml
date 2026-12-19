@@ -2,7 +2,7 @@ chapter: DIOG1
 scope: dream-theater
 coverage: complete
 prerequisites: [ANF19, ATG5]
-forward_references: []
+forward_references: [diophantine-geometry.projective-height]
 concepts:
   - id: diophantine-geometry.place-weight
     name: 素点ごとの局所重み
