@@ -34,3 +34,139 @@ $R=\{x\in L:|x|_v\le1\}$、$\mathfrak m=\{x\in L:|x|_v<1\}$ と置きます。�
 係数を商体に移した $P',Q'$ はともに非零多項式であり、その積も非零です。従って $P'Q'$ の少なくとも一係数の絶対値は1です。他の係数は非Archimedes三角不等式により1以下なので $\|P'Q'\|_v=1$。元の尺度に戻すと結論を得ます。
 <!-- proof-end -->
 
+## 2. 高さと最小多項式
+
+複素共役の絶対値は無限素点の寄与を表します。有限素点の寄与は原始性を使って先頭係数に集約できます。
+
+<a id="thm-diog3-minimal-height"></a>
+
+<!-- formal-statement-start -->
+> **定理（最小多項式の高さ公式と係数評価）**
+>
+> 代数的数 $\alpha$ の次数を $d=[\mathbb Q(\alpha):\mathbb Q]$ とする。原始整数係数の最小多項式を $F_\alpha=\sum_{j=0}^d a_jT^j$（$a_d>0$）、その複素根を $\alpha_1,\ldots,\alpha_d$ とすると
+
+$$
+H(\alpha)^d=a_d\prod_{i=1}^d\max(1,|\alpha_i|).
+$$
+
+> また $0\le k\le d$ について
+
+$$
+|a_{d-k}|\le \binom{d}{k}H(\alpha)^d.
+$$
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+高さの局所因子を埋め込みごとに数え、有限素点では係数最大値の乗法性を適用します。
+
+<!-- proof-start -->
+### 証明
+
+$K=\mathbb Q(\alpha)$ とします。[局所重みの保存の証明](../DIOG1/index.md#thm-diog1-weight-refinement) により、基礎素点の上の素点 $v$ を誘導する埋め込みは $n_v$ 個です。埋め込み先は無限素点なら $\mathbb C$、有限素点 $p$ なら $\mathbb Q_p$ の代数閉包です。最小多項式は標数0で重根を持たず、各根が一つの埋め込みを定めます。
+
+[射影高さ](../DIOG2/index.md#def-diog2-projective-height) を $d$ 乗すると、無限素点の寄与は $\prod_i\max(1,|\alpha_i|)$ です。
+
+$p$ 進代数閉包での根を $\beta_{p,i}$ とします。[係数最大値の乗法性](#lem-diog3-local-coefficient-product) から
+
+$$
+\max_j|a_j|_p=|a_d|_p\prod_i\max(1,|\beta_{p,i}|_p).
+$$
+
+整数係数で原始なので左辺は1です。埋め込みを数えて有限素点の寄与をまとめると
+
+$$
+\prod_{v\mid p}\max(1,a_v(\alpha))^{n_v}=|a_d|_p^{-1}.
+$$
+
+全素数で掛ければ正整数 $a_d$ の素因数分解から $\prod_p|a_d|_p^{-1}=a_d$ となり、第一式を得ます。
+
+根から係数を展開すると
+
+$$
+a_{d-k}=(-1)^ka_d\sum_{1\le i_1<\cdots<i_k\le d}
+\alpha_{i_1}\cdots\alpha_{i_k}.
+$$
+
+$k=0$ の積は1です。各項の絶対値は $\prod_i\max(1,|\alpha_i|)$ 以下で、項数は $\binom{d}{k}$ です。三角不等式と第一式から係数評価が従います。
+<!-- proof-end -->
+
+例えば $2T^2-1$ の両根は絶対値 $1/\sqrt2$ なので、$H(1/\sqrt2)^2=2$、$h=1/2$ です。
+
+## 3. 有限性
+
+<a id="thm-diog3-northcott"></a>
+
+<!-- formal-statement-start -->
+> **定理（Northcottの有限性）**
+>
+> 整数 $D\ge1$ と実数 $B\ge1$ を固定すると、集合
+
+$$
+\{\alpha\in\overline{\mathbb Q}:
+[\mathbb Q(\alpha):\mathbb Q]\le D,\ H(\alpha)\le B\}
+$$
+
+> は有限である。さらに固定した整数 $N\ge1$ について、高さ $B$ 以下、座標比の生成体の次数 $D$ 以下の代数的射影点も有限個である。座標比は一つの非零座標を分母として得られる全座標の比である。
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+係数の整数範囲を制限し、多項式の候補数を有限にします。射影点は座標比へ還元します。
+
+<!-- proof-start -->
+### 証明
+
+[係数評価](#thm-diog3-minimal-height) により $d\le D$ の各係数について
+
+$$
+|a_{d-k}|\le \binom{d}{k}B^d\le2^DB^D.
+$$
+
+$C=\lfloor2^DB^D\rfloor$ と置けば、固定した次数 $d$ について係数列は $(2C+1)^{d+1}$ 通り以下です。各次数 $d$ の多項式の根は高々 $d$ 個なので、数の総数は
+
+$$
+\sum_{d=1}^D d(2C+1)^{d+1}
+$$
+
+以下です。
+
+射影点 $P=[x_0:\cdots:x_N]$ の非零座標 $x_j$ で割って $y_i=x_i/x_j$ とします。別の非零座標で割った比は $y_i/y_k$ なので、生成する体は変わりません。各 $y_i$ の次数は [塔の公式](../../FLD/FLD1/index.md#thm-fld1-tower-law) から $D$ 以下です。$y_j=1$ なので各素点で $\max(1,a_v(y_i))\le\max_k a_v(y_k)$。 [射影高さの不変性](../DIOG2/index.md#thm-diog2-height-invariance) と高さの定義から $H(y_i)\le H(P)\le B$ です。各座標比は第一部の有限集合に属し、$j$ の選択も有限なので結論が従います。
+<!-- proof-end -->
+
+次数だけを1に制限しても正整数 $n$ が無限個あり、高さは $n$ です。高さだけを1に制限すると、全ての1の根 $\exp(2\pi i/m)$（$m\ge1$）が入ります。各素点でその $m$ 乗の絶対値が1だから元も1です。両方の制限が必要です。
+
+## 4. 高さ0の特徴付け
+
+非零数のある正整数乗が1になるとき、その数は1の根です。
+
+<a id="thm-diog3-kronecker"></a>
+
+<!-- formal-statement-start -->
+> **定理（Kroneckerの定理）**
+>
+> 代数的数 $\alpha$ について、$h(\alpha)=0$ であることと、$\alpha=0$ または $\alpha$ が1の根であることは同値である。
+<!-- formal-statement-end -->
+
+### 証明の見取り図
+
+高さ0の累乗列に有限性を適用して重複を得ます。
+
+<!-- proof-start -->
+### 証明
+
+$H(0)=1$ です。また $\alpha^m=1$ なら各素点で $a_v(\alpha)^m=1$ なので $H(\alpha)=1$ です。
+
+逆に $\alpha\ne0,H(\alpha)=1$ とします。$K=\mathbb Q(\alpha)$ 上で
+
+$$
+\max(1,a_v(\alpha^n))=\max(1,a_v(\alpha))^n
+$$
+
+なので [射影高さ](../DIOG2/index.md#def-diog2-projective-height) により $H(\alpha^n)=H(\alpha)^n=1$ です。また $\alpha^n\in K$ なので次数は $[K:\mathbb Q]$ 以下です。
+
+[Northcottの有限性](#thm-diog3-northcott) を $D=[K:\mathbb Q],B=1$ で適用すると累乗の集合は有限です。従って $1\le r<s$ で $\alpha^r=\alpha^s$ となり、非零なので $\alpha^{s-r}=1$ です。
+<!-- proof-end -->
+
+代数的整数の全複素共役の絶対値が1以下なら、[最小多項式による整性判定](../../ANF/ANF1/index.md#thm-anf1-minimal-polynomial) から $a_d=1$ です。[高さ公式](#thm-diog3-minimal-height) により高さ1なので零または1の根です。
+
