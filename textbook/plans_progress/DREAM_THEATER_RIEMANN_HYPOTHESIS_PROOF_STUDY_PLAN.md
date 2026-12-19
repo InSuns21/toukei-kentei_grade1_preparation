@@ -470,3 +470,51 @@ Wφ の任意の有理 Selmer cocycle c の K への制限は W の制限上の 
 判定：射影定理の wrapper→証明本体、pr₀ の共変性・有限基底での一様整数化・IsLamFR2 へのスカラー移送まで独立に数学を再計算。LamChi.exists_pr_isLamFR 自身の証明・その前提（P,π,σ,lam）の供給と実際の非零入力、B_free_finite 等の全依存は未監査。PCVB-V4/D-12 を閉じない。第2回から進んだのは newform の数学的同定、強い Kato 入力からの有限指標捻り導出、および射影本体の後半。教材の定理・演習・講義 status は変更なし。この監査は同一担当者の再計算と再読であり、第三者独立査読・Lean 再ビルドではない。
 
 次の着手は KatoTwoW / LamChi の入力供給を特定し、PCVB-V15/D-11・PCVB-D-9 の実際の変形環の比較へ進む。PLAN は plans_progress のまま。
+
+### 2026-12-19 横断監査第4回：PCVB-V15/D-11・D-9 の変形環と内部パッチング
+
+対象は固定版 40e56bab026552e089d7afcfeff08d2defb9c005 の実際の P1core / pFromAut / pmodEx。外部台帳は [S4-kato-thorne.md](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/literature/S4-kato-thorne.md) と [Literature_Ledger.tsv](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/literature/Literature_Ledger.tsv) を参照。V15/D-11 は環・仮定の比較が必要、D-9 は pmodEx の直接原典未特定。ここでは原典との比較と、別の内部証明経路の監査を分離する。
+
+#### 1. 外部定理をそのまま適用できる範囲
+
+[Thorne, Automorphy lifting for residually reducible l-adic Galois representations, author manuscript 2014, §4.6 pp.46–48](https://www.dpmms.cam.ac.uk/~jat58/reducible_lifting.pdf#page=47) の定理4.19・系4.20を本文とページ画像で照合。定理4.19は残余表現の絶対既約な二成分への分解、generic point の絶対既約性、局所指標の相異性と局所次数、補助素点の条件、分数体の一致、Taylor–Wiles data と一様に有界な捩れ部分を仮定する。系4.20の忠実平坦降下は、上の環で J の冪が零なら下の環でも同じ冪が零になることを使う。任意の Q⊂p に対し Q を含む側の最小素イデアル q₀⊂Q を選ぶと J⊂q₀⊂Q。これは二成分の場合の定理であり、原版の n=3,4 個の相異なる一次元成分に直接適用できない。
+
+[Kisin 2009, Moduli of finite flat group schemes, and modularity, §3.3, Proposition 3.3.1, Lemma 3.3.4, pp.1157–1159](https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf#page=75) も本文・ページ画像で照合。命題3.3.1は O 上の平坦な完備局所整域 B（次元 d+1、B[1/p] が形式的に滑らか）、非零 M、各 n の R_n と M_n から R と M への全射、変数 y_1,…,y_h による特殊化、有限自由性と群環型 annihilator の包含、B 上 h+j−d 変数の冪級数環からの全射を仮定する。極限の次元計算は h+j+1=(d+1)+(h+j−d)。これと有限性・正則性による忠実射影加群の議論を組み合わせる。原版 pmodEx は任意の f で局所化した環、超フィルター、近似 annihilator の根基包含を扱うため、命題3.3.1と同じ命題ではない。Taylor–Wiles 系統の比較原典として位置づけ、D-9 に対する一対一の外部定理同定は未解消とする。
+
+#### 2. 原版 determinant ring と Allen–Newton–Thorne の表現変形環の比較
+
+[UniversalOrdinaryDeterminantRing.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeilGroupCharacters/UniversalOrdinaryDeterminantRing.lean) の Resid は chib の単射性を要求し、Pair は determinant D と順序付き局所指標 ψ、連続性・残余還元・極性・通常性・慣性条件を持つ。B は IsCO の対象環上でこの Pair を表現する普遍環である。Point の値域 A=K[[t]]（K は有限体）、ρ・対称極性形式・局所 flag・慣性条件から IsPt を定義する。NiceI は N1（指標相異・円分捻り回避）、TypeI（指定部分群上の絶対既約性）、N3（指定稠密条件での分離的特性多項式）、N4（円分捻り付き行列可換条件の消滅）の連言。P1core は、NiceI と IsPt の f:B→A について J⊂ker f なら全素イデアル q⊂ker f が J を含むという主張である。
+
+前回の ANT 定理4.1との比較では、点の値域が K[[t]] であるだけで B/ker f の次元が1とはいえない（定数項への特殊化は次元0）。N1 の指標相異だけから一つの慣性元上の値の乗法的独立性も従わない（θ,θ² は相異なっても θ²/(θ)^2=1）。これは NiceI 全体の反例ではなく、個々の仮定を取り違えないための検算。ANT の残余 Schur・primitive 条件、局所次数・局所変形型、genericity、点の次元を原版の実データから示す作業が残る。
+
+B の普遍性を用いて ANT 側の determinant subring P_S へ写すには、P_S が適切な IsCO 対象であり同じ残余・極性・順序付き局所指標・通常性・慣性を備える Pair を持つことが必要。写像 u:B→P_S が得られ、u(J)⊂J_S、p=ker f=u⁻¹(p_S)、任意の q⊂p に対し q_S⊂p_S で u⁻¹(q_S)=q となるものがあれば、ANT の J_S⊂q_S から b∈J ⇒ u(b)∈J_S⊂q_S ⇒ b∈q を導ける。前回の P_S⊂R_S の素イデアル持ち上げに加えて、この B→P_S の移送が必要である。単なる商写像では十分でない。例えば B=k[z], P=k, u(z)=0, J=(z), p=(z), q=(0) では u(J)=0 でも J⊄q。環同型や平坦性を推定しない。
+
+#### 3. pFromAut の内部供給経路を実宣言から追跡
+
+[PfromAut.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/PfromAut.lean) は pFromAut_of に norm, choice, arPl, b1Ar, b2Ar, raw を与える実定理。[TaylorWilesObstructionBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/TaylorWilesObstructionBound.lean) の PfromAut は CohP（局所・大域コホモロジーの有限性、局所 Tate 双対、Euler 標数、Greenberg–Wiles、Poitou–Tate、tame local）、n>0、指定素点集合、LocCFT、mod ℓ 円分指標が非自明な元、HasAut B J を入力として P1core と P3core を同時に結論する。HasAut は各 TWPl を備えた TWGrp について、TWAut の存在を要求する。ここで automorphic data が既に供給されたという主張ではない。
+
+[PFromAutOf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/PFromAutOf.lean) の chain_of では Norm により各点の係数環を有限単射局所写像 j_i で拡大し、Choice と ArPl から同じ補助素点データを選ぶ。HasAut から A を得る。Pt は固有値条件・B1・B2・determinant/ψ の整合と f_i を持つ。B1 の上界パラメータは n[L⁺:Q]+nq（q=T.q）、B2 は別の obstruction 条件であり、ANT の q−[L⁺:Q]n(n−1)/2 という自由階数公式とは同じ量ではない。[BoundW1Arithmetic.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/BoundW1Arithmetic.lean) と [TaylorWilesObstructionBound.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/TaylorWilesObstructionBound.lean) はそれぞれ b1abs、obstructionBound_of_duality による供給本体を呼ぶ。係数拡大 j'_i∘j_i が単射なので ker(j'_i∘j_i∘f_i)=ker f_i。従って raw の chain 結論を元の点へ戻せる。
+
+P1core の場合、chain_of の長さ h=0 を採る。ker f は整域 K[[t]] への写像の核なので素イデアルである。TypeI の仮定から Det.typeIDisc が与える DiscSt を用い、開始素イデアルを ker f 自身に選ぶ（J⊂ker f）。chain 結論に q⊂ker f と DiscSt の条件を入力し J⊂q を得る。P3core の場合は隣接点をつなぐ各 thick 素イデアル、最初の stable 素イデアルにおける J の包含、終点の stable または thick 条件を使う。P1core を単に既成の ANT 定理の別名とみなさず、この内部経路で導出されていることを確認した。
+
+[Raw.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/Raw.lean) → [RawMain.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/RawMain.lean) の raw_main coreBC は pro-ℓ 商への Resid/Pair/TWAut/Pt の降下と kernel 一致を実行する。[CoreBC.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/CoreBC.lean) では係数拡大・chain_tens と prime の持ち上げ、DiscSt/NonSS の比較を経て core に接続し、最後は素イデアルの contraction で元の J の包含を戻す。これらの全補助定理の内部証明は今回の完了対象ではない。
+
+#### 4. PCVB-D-9 の pmodEx と近似 annihilator の検算
+
+[PatchedSupportCompletions.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/PatchedSupportCompletions.lean) の S5 は Λ,R の Noetherian 局所性、Λ の完備性と有限剰余体、有限個の冪級数変数 y、U≤atTop の ultrafilter、各有限商での最終的な自由性、X と M_N の商の間の両方向写像、近似 annihilator の仮定を要求する。kjIdeal は変数イデアルの k 乗と係数環の極大イデアルの j 乗の和である。S5 の X は Λ 上有限自由である一方、pmodEx 自体は有限生成までを要求する。
+
+[PmodEx.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/PmodEx.lean) の UpperTheory.V.Pa.Core.pmodEx は実証明であり、次の論理を持つ。
+
+1. Λ の有限生成元は作用の整合から R 上の生成元でもある。各有限商での自由性から変数列の QRegAt を得る。M_N が R 上自由であると仮定しない。
+2. exists_ultraLimit_pair_of_eventual_quotient_maps から Φ,Ψ と ΦΨ=f id, ΨΦ=f id を得る。S=R[1/f] 上では f が単元なので、Φ の逆は f⁻¹Ψ である。loc_of_pair はこの論理を localized module の条件へ移す。exists_patched_module が MM を、fibEquiv が特殊化の比較を供給する。BB は S の変数イデアルに関する完備化。
+3. ii の生成元 r に対し共通の指数 e があり、各精度 j について U-almost all N で a M_N=0 かつ (fr)^e−a∈m_R^j。有限商を比較できる範囲で f^k(fr)^e x=f^k((fr)^e−a)x となるため、この差は対応する近似零条件を満たす。hann が要求する全精度の条件を満たして (fr)^e が MM を消す。BB で f が単元なので f^e r^e x=0 ⇒ r^e x=0。従って r∈rad(Ann_BB MM) の逆像となり、生成元全体を取れば ii⊂(rad(Ann_BB MM))∩R。この包含は ii 自体が MM を消すこと、又は ii=Ann MM を意味しない。
+
+[AnnBc.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/AnnBc.lean) の s5 は pmodEx を直接呼び、yPrime・pmDim・pmFib・pmMove・outOfNil で各点の完備化における support の次元・fiber・移動条件を得る。ann_bc の基礎は a∈Ann M なら b⊗m に対し a(b⊗m)=b⊗am=0 であること。テンソル積の全元は有限和なので Ann の像が base-changed module を消す。一般には逆包含や equality を使わない。
+
+[LiftPt.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/LiftPt.lean) の core は s4, rrEx, rmapsEx, spoCo, piKer, piSurj から quotient map を構成し、BC.chain_lift と lift_pt で点の kernel を合わせる。s5 へ freeN と eventual quotient maps、A.ex+1 という共通指数、ker/pol/ord/ine/q1/q2 の近似 annihilator を入力する。regular completion の次元は 1+D、変数数 nq の分だけ support 次元が 1+D+nq になる。chainAbs と galOut でこの support を比較し、patchedModule_annihilator_le_comap_iff_ideal_le によって元の ideal J の包含へ戻す。
+
+#### 5. 判定と未確認
+
+- V15/D-11: Thorne の二成分定理は直接適用不可。ANT との B→P_S の Pair・J・点・素イデアル鎖の比較は未証明。代替の内部 pFromAut から P1core への最終論理と主要供給経路を再構成した。HasAut の実際の供給、CohP/LocCFT と各局所条件の実現、Norm/Choice/ArPl・双対性・raw の全依存をなお監査する。
+- D-9: Kisin 3.3.1 と原版の pmodEx は別命題。pmodEx の実証明を特定し、局所化による両方向写像の同型化と近似 annihilator の根基包含を再計算。exists_patched_module、ultralimit、有限商比較、QRegAt、s5・chainAbs・galOut の供給をまだ全件再計算していない。直接原典同定と内部全証明完了を宣言しない。
+- 査読主体は同一担当者。原典の該当ページ画像・固定版ソースを照合した数学的な部分監査であり、第三者独立査読や Lean の再ビルドではない。RHPの講義本文・status は今回変更せず、PLAN は plans_progress。次は HasAut と各 patching input の実呼出し、KatoTwoW/LamChi の残入力を追い、その後 PCVB-V13/Fth-2 と GC-1.9/1.0 へ進む。
