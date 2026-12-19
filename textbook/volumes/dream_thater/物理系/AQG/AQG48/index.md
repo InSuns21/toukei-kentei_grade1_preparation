@@ -73,7 +73,7 @@ $$
 \frac{ds}{dM}=2\kappa M=2\sqrt{\kappa s}>0.
 $$
 
-任意の有限質量区間で変換前後の密度の積分値を一致させます。連続な密度の場合は[置換積分](../../../基礎科目/RA/RA4/index.md#thm-ra4-substitution)で確認でき、局所可積分な密度の場合も[AQG43の変換命題](../AQG43/index.md#prop-aqg43-mass-density)により、変換で選んだ代表元は
+任意の有限質量区間で変換前後の密度の積分値を一致させます。連続な密度の場合は[置換積分](../../../基礎科目/RA/RA4/index.md#thm-ra4-substitution)で確認できます。局所可積分な密度を含む一般の場合は、既出の[面積密度から質量密度への変換](../AQG43/index.md#prop-aqg43-mass-density)がこの計算を正当化します。変換で選んだ代表元は
 
 $$
 D_M(M)=D_s(s(M))\left|\frac{ds}{dM}\right|.
