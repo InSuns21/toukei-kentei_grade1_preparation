@@ -1,0 +1,46 @@
+chapter: DIFF4D8
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D6, DIFF4D7]
+forward_references: []
+concepts:
+  - id: diff4d.symmetric-product
+    name: "対称積"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: diff4d.ideal
+    name: "理想ASD接続"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.symmetric-product, diff4d.charge]
+  - id: diff4d.compactification
+    name: "Uhlenbeckコンパクト化"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.ideal, diff4d.compactness]
+  - id: diff4d.stratum-dimension
+    name: "正則既約部分における集中層の次元"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.ideal, diff4d.asd-virtual-dimension, diff4d.asd-regular-local-dimension]
+  - id: diff4d.parameter-surjectivity
+    name: "パラメータによる余核の補完"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.asd-kernel-cokernel]
+  - id: diff4d.determinant-line
+    name: "Fredholm作用素の行列式線"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.asd-kernel-cokernel]
+  - id: diff4d.orientation
+    name: "SU(2) ASDモジュライの向き付け"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.determinant-line, diff4d.harmonic-dual-splitting, diff4d.asd-regular-local-dimension]
+  - id: diff4d.contraction
+    name: "小さい誤差の非線形補正"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.asd-second-variation]
