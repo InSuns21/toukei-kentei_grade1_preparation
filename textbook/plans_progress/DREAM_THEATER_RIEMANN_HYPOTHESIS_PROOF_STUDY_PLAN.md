@@ -2521,3 +2521,43 @@ Choice：有限個の x_i で共通の S を OmDense により構成、kapEx で
 
 別観点再読：二次 trace の負号、内導分と dTw の符号、二つの corner の添字、c−1 と2の可逆性、空ブロック、有限分母の同時性、η の非乗法性、有限生成と自由性の区別、N3 の全近傍量化を確認。固定版にある w1sAct の宣言本体の所在は単独ファイル名として取得できず、DD の積から該当成分を再計算した。DetFr・matFg・一般の外部定理の全内部証明の再監査、外部 Lean 全再ビルド、第三者独立査読は未実施。次は ArPl の Chebotarev 近似と PFromAutOf の同一算術データへの接続（既存第11回の局所計算を重複させず供給側を確認）。Rallis・局所 Langlands、Kato の残件、Liu v2 と Hypothesis 7.9 の統合は引き続き未完了。PLAN は plans_progress、講義・manifest 不変。
 
+
+### 横断監査第53回（2026-12-20）：ArPl の算術的補助素点と PFromAutOf の同一データ供給
+
+第11回の構成骨格、第51–52回の係数拡大・検出集合を受け、固定版の [ArPl](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AutomorphicDetection/ArPl.lean)、[ChebOne](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/ChebOne.lean)、[ChebFam](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/ChebFam.lean)、[PhiGS](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/PhiGS.lean)、[StarSingle](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/StarSingle.lean)、[FrSNormal](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/FrSNormal.lean)、[LevUp](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/LevUp.lean)、[PLNormal](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/PLNormal.lean)、[HomBound](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/HomBound.lean)、[UnipPow](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/UnipPow.lean)、[ConstMap](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/ConstMap.lean)、[PFromAutOf](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ChebotarevFamilies/PFromAutOf.lean) を照合する。以下の結論は各定理の仮定の下での供給であり、外部定理を無条件に証明したとは扱わない。
+
+#### 1. 開正規部分群 H と有限性条件
+
+StarSingle の hEx では H を η=1 の部分群 G₀ 内で全残余指標 χ̄_i が1、かつ ε mod ℓ が1となる元の集合とする。各指標の開核の有限交叉で G₀ 内開、G₀ 自体も開。G₀ による共役では指標は不変。残る共役は c を介する。g∈H に対し残余体上 det(aρ̄(g)−I)=(a−1)^n。ε(g) の剰余が1なので star による指標因子は1となり、極性の等式から (a−1)^n=∏_i(aχ̄_i(cgc⁻¹)⁻¹−1)。a=χ̄_j(cgc⁻¹) を選ぶと右辺の j 因子が0、n>0、体なので a=1。従って H は全 Γ で正規。ここでは残余行列そのものが単位であるとは推論しない。
+
+PhiGS は有限コホモロジーから ΦCond を得る。開部分群 U≤Γ、有限左剰余類集合 X=Γ/U、切断 s:X→Γ を選び u(g,x)=s(x)⁻¹g s(g⁻¹x)∈U と置く。u(gh,x)=u(g,x)u(h,g⁻¹x) は中間の s(g⁻¹x) が消えることで従う。連続指標 λ:U→Fℓ に対し zλ(g)(x)=λ(u(g,x)) は置換加群 Map(X,Fℓ) の1-cocycle。連続性は有限個の剰余類と指標の開核の共役交叉から得る。x₀=U、h∈U に対し g=s(x₀)hs(x₀)⁻¹ は x₀ を固定し、u(g,x₀)=h。従って coboundary の x₀ 成分は0となり、[zλ]=[zμ] なら λ(h)=μ(h)。有限な H¹ への単射から連続指標が有限。GlobalFiniteness（CohP.gf）そのものの供給は別責務。
+
+#### 2. Frattini 近似の正確な量化
+
+W₀=H、W_{N+1}=fr(W_N)、fr(K)=∩_{λ∈HomL(K)}ker λ。共役による前合成は開核を持つ指標を保つので fr(K) は Γ で正規、ΦCond で交叉は有限かつ開。W_N は減少。PLℓ(H) は「各 h∈H に対してある e があり h^{ℓ^e}∈V」となる開正規 V 全体の交叉。この V の族は有限交叉に閉じる（e₁+e₂ を使う）。PLℓ(H)⊂V₀ で V₀ 開正規なら Γ\V₀ のコンパクト性により、この族のある V⊂V₀ が存在し、同じ冪条件が V₀ に移る。よって H の Γ/V₀ での像は有限 ℓ 群。W_N の像が非自明なら位数 ℓ^a (a≥1)、指数 ℓ の正規部分群を経由する非自明な Fℓ 指標が存在。その引戻しの核は開なので W_{N+1} の像は真に小さくなる。有限群内の真の降鎖が停止することから、十分大きい N で W_N⊂V₀。任意の開正規 V₀ への収束ではなく PLℓ(H)⊂V₀ が必要である。
+
+#### 3. Chebotarev の分裂条件と同時選択
+
+L/L⁺ は CM 二次拡大。ChebOne で c(x₀)≠x₀ となる整数 x₀∈O_L を選べる（すべての整数を固定すればその分数体も固定してしまう）。d=c(x₀)−x₀≠0。d を割る素点は有限で、除外すべき L⁺ の有限素点集合の上の素点も有限。これらを除いた絶対次数1の素点 w において O_L/w は素数位数の体で、x₀≡a mod w となる整数 a がある。w 上の付値環 B を固定する L⁺ の Galois 元の L への制限が c なら、x₀−a∈w から c(x₀)−a∈w、差 d∈w となって矛盾。従って分解群は G_L の像に含まれる。単なる「L の素点だから分裂」という推論は不可。ここで絶対次数1 Frobenius の稠密性を入力に、非空開集合 U g 内の σ を選ぶため、共役類だけでなく σg⁻¹∈U が得られる。ChebFam は各 j の選択時に既選の下の素点 v を除外集合に追加する帰納法（q=0 は空族）。同一の w,B,σ を保持する。
+
+ArPl では sg_j∈G₀ の持上げ g_j∈G_L を選ぶ。sg_j の円分指標は ℤℓ× で1である（mod ℓ だけではない）。ρ:G_L→Γ とし U_N=ρ⁻¹(W_N)∩ker(cycMod_N) は開部分群。ChebFam の対象元を g_j⁻¹ とするため、σ_Nj g_j∈U_N。cycMod_N(g_j)=1 より cycMod_N(σ_Nj)=1、算術 Frobenius の円分指標から Nw_Nj≡1 mod ℓ^N。一方 ph は σ_Nj⁻¹ の像なので、p(ph_Nj)sg_j⁻¹=ρ(σ_Nj)⁻¹ρ(g_j)⁻¹=ρ(g_j)(ρ(σ_Nj g_j))⁻¹ρ(g_j)⁻¹∈W_N（正規性）。W_N⊂H と第2節により ph_H と ph_lim を供給する。Frobenius の向きとノルム合同を別々に検算した。
+
+#### 4. レベル拡大・慣性核・一様な指標数
+
+LevUp では Q_N を選んだ v の集合とし S_N=S₀∪Q_N。許容外慣性から生成する閉正規部分群 NS(S_N)⊂NS(S₀) なので商から商への連続全射 p_N が生じる。PLNormal.kerLe では新素点慣性は p_N で消える。tame の pro-ℓ 生成元 τ_j と ineKer の像を用い、C=closure(normalClosure({ta_j})∨PLℓ(p_N⁻¹H)) を作る。ineKer→PL は prokerPL に依存し、生成元と ineKer の閉生成から選ばれた B_j の全慣性像が C に入る。別の B の慣性は付値の共役で移せ、C は閉正規。S_N 外の慣性は新商でも既に1。従って NS(S₀) の像、すなわち ker p_N⊂C。tame の関係は CohP.tame が与える Frobenius と τ の関係から PL での (ta^{Nw})⁻¹ ph⁻¹ ta ph∈PL へ移す。τ の存在や tame の原典をこの式だけで証明したとはしない。
+
+HomBound の N=p⁻¹H は有限指数の正規部分群。Γ_N/N の代表 r を取り、λ∈HomL(N) の値 λ(r ta_j r⁻¹) を全 j,r で記録する。同じ記録を持つ指標の差は N による共役不変性から全 Γ_N 共役で0。差の開核の normal core は N の全 ℓ 乗を含むから PLℓ(N) を含み、閉核は C を含む。差は ker p を殺し H に連続に降下する（コンパクトから Hausdorff への商写像）。記録ごとの代表を選べば、指標を (記録, 降下した差) へ単射に送れる。従って |HomL(N)|≤ℓ^{q[Γ_N:N]}|HomL(H)|=ℓ^{q[Γ:H]}|HomL(H)|。q と指数が N に依存しない。ArPl は同一 VN,v,w,B,σ,τ から TWGrp T と Pl を構成し、T.sg=sg、T.q=q を保つ。局所有限性は phiDec/CohP.lf への依存を残す。
+
+#### 5. 係数拡大後の PL 上自明性
+
+PFromAutOf.chain_of は同一 V₀,r,B,J と全 x_i,f_i に Norm を適用して y_i,j_i、Choice で共通 q,sg と z_i,j'_i,k_i,al_i を選ぶ。次に ArPl を q,sg に適用して T,Pl を得てから HasAut(B,J)(T,Pl) で A を選ぶ。ここを逆にして別の補助素点から A を借りることはできない。
+
+j=j'_i∘j_i とする。ConstMap：旧有限体 K の位数 Q=p^d とすれば j(Ca)^Q=j(Ca)。f=j(Ca)、b=f−C(f(0)) に対して b^Q=b、b(0)=0。b(b^{Q−1}−1)=0 で第2因子は単元、b=0。従って ι=constCoeff∘j∘C:K→K' により j(Ca)=C(ι(a))。さらに局所性で a−C(a(0)) の像は非単元、定数項0なので constCoeff∘j=ι∘constCoeff。GDet.ofRep は係数写像に関して自然、従って z_i の剰余 determinant law は旧残余 law の係数拡大と一致。H 上残余指標が全部1なので特性多項式は (X−1)^n。
+
+UnipPow：M∈Mat_n(K'[[t]]) が剰余でこの特性多項式を持つとする。D=M−I、Cayley–Hamilton により D^n∈Mat_n((t))。従って D^{nm}∈Mat_n((t^m))（行列積の各項が m 個の (t) 因子を含む）。標数 ℓ のため (I+D)^{ℓ^{nm}}−I=D^{ℓ^{nm}}、ℓ^{nm}≥nm から M^{ℓ^{nm}}≡I mod t^m。n=0 は行列成分なし。各 m に対し mod t^m 表現の核を G₀ から Γ に入れ、その normal core を取る。これは開正規（開核の有限指数性）であり、H の正規性から H の全元の ℓ^{nm} 乗が core に入る。PLℓ(H) の定義により PL の元はこの core に入るので全 m で M(g)≡I。∩_m(t^m)=0 より M(g)=I。剰余の特性多項式が (X−1)^n であることを、剰余行列が直接 I であることと混同していない。
+
+#### 6. Pt の入力追跡と元の核への帰還
+
+chain_of の Pt は同じ T 上で z_i,k_i,al_i, eig_i を持つ。B1 は h1(P,T,Pl,z_i,k_i,al_i,hS,hL,hμ,hker_i,N4_i,eig_i,detect_i)、B2 は h2(P,T,Pl,z_i,k_i,al_i,hS,hμ,hker_i,eig_i) から得る。N4 は Choice 後の係数拡大により保存される。Pt の数値パラメータは n[L⁺:ℚ]+nT.q。B1 と B2 の仮定は別であり、一方が他方を自動的に供給するとはしない。O-代数構造を ι_i 経由で定め f'_i=j'_i∘j_i∘f_i とする。ConstMap から O-線形性、determinant law と ψ の整合を旧 IsPt と二段の拡大から得る。単射性により f'_i(b)=0⇔f_i(b)=0、従って ker f'_i=ker f_i。Raw に A、同一 T、残余指標の H 上自明性、ipEq の局所条件、係数・指標の生成部分環による近似、全 Pt と共通剰余体条件を渡す。ChainConcl は核の等式で元の点へ帰る。TypeI は拡大後も保持され、typeIDisc を q⊂ker f'_i に適用する。pFromAut_of は ipEq を介した augmentationIdealKernel の一致と集合和の結合則、singleton NiceI と NiceE chain の場合分け、stableIff/thickNonSS を用いる。Norm/Choice/ArPl/B1/B2/Raw/P の外部供給を無条件化しない。
+
+数学的再計算・別観点再読：指標の共役極性、切断 cocycle の積順、Frattini の PL 条件、絶対次数1と分裂、σ と逆元、ker p の包含方向、指標数の指数、定数項の局所性、ℓ^{nm} の冪評価、同じ T/Pl/A と合成写像の核を照合した。ChebotarevDegreeOne の公表定理からの独立再導出、CohP の gf/lf/tame、prokerPL・ipEq・Raw/B1/B2 の全内部再監査、外部 Lean の全再ビルドと第三者査読は未実施。第53回で ArPl/PFromAutOf の核心的供給経路を再構成したが、全責務を閉じたとはしない。次は Rallis 型公式・局所 Langlands 対応の原典との照合、Kato の残存責務、Liu v2/Hypothesis 7.9 の統合監査。
