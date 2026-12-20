@@ -9,3 +9,5 @@
 6. [DIFF4D6 ASD変形複体・楕円性・仮想次元と指数](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D6/index.md)
 7. [DIFF4D7 Uhlenbeck局所ゲージ・エネルギー集中・bubbling](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D7/index.md)
 8. [DIFF4D8 ASDモジュライのコンパクト化・摂動・向き・gluing境界](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D8/index.md)
+9. [DIFF4D9 Donaldsonの対角化定理：正確な仮定と証明機構](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D9/index.md)
+10. [DIFF4D10 Donaldson多項式不変量・μ写像・同相と微分同相の区別](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10/index.md)

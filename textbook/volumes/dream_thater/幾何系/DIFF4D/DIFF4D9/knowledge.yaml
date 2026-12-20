@@ -1,0 +1,31 @@
+chapter: DIFF4D9
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D8, TOP4D17]
+forward_references: []
+concepts:
+  - id: diff4d.unit-pairs
+    name: "単位ベクトル対の個数"
+    kind: definition
+    introduction: formal
+    requires: [top4d.integral-symmetric-form]
+  - id: diff4d.unit-bound
+    name: "単位ベクトル対の上界と等号条件"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.unit-pairs]
+  - id: diff4d.split-charge
+    name: "可約分解の第二Chern数"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.gauge-stabilizer, gauge.su2-second-chern-number]
+  - id: diff4d.charge-one-boundary
+    name: "インスタントン数1の境界構成"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.unit-pairs, diff4d.split-charge, diff4d.compactification, diff4d.asd-virtual-dimension, diff4d.orientation]
+  - id: diff4d.boundary-inequality
+    name: "境界構成からの下界"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.charge-one-boundary, top4d.manifold-signature]

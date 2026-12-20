@@ -1,0 +1,41 @@
+chapter: DIFF4D10
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D9]
+forward_references: []
+concepts:
+  - id: diff4d.universal-adjoint
+    name: "普遍随伴束"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.gauge-stabilizer, diff4d.local-coulomb-slice]
+  - id: diff4d.mu-map
+    name: "Donaldsonのμ写像"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.universal-adjoint, diff4d.su2-adjoint-pontryagin-number]
+  - id: diff4d.mu-linearity
+    name: "μ写像の線形性"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.mu-map]
+  - id: diff4d.degree
+    name: "挿入類の次数整合"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.mu-map, diff4d.asd-virtual-dimension]
+  - id: diff4d.polynomial
+    name: "Donaldson多項式不変量"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.degree, diff4d.orientation, diff4d.compactification]
+  - id: diff4d.polynomiality
+    name: "対称多重線形性と斉次性"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.polynomial, diff4d.mu-linearity]
+  - id: diff4d.invariance
+    name: "Donaldson多項式の微分同相不変性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.polynomial, diff4d.split-charge, diff4d.stratum-dimension, diff4d.parameter-surjectivity]

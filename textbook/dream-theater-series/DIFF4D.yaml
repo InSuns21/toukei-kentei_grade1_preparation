@@ -12,8 +12,8 @@ chapters:
   - { id: DIFF4D6, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D6, status: completed, title: "ASD変形複体・楕円性・仮想次元と指数" }
   - { id: DIFF4D7, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D7, status: completed, title: "Uhlenbeck局所ゲージ・エネルギー集中・bubbling" }
   - { id: DIFF4D8, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D8, status: completed, title: "ASDモジュライのコンパクト化・摂動・向き・gluing境界" }
-  - { id: DIFF4D9, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D9, status: planned, title: "Donaldsonの対角化定理：正確な仮定と証明機構" }
-  - { id: DIFF4D10, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10, status: planned, title: "Donaldson多項式不変量・μ写像・同相と微分同相の区別" }
+  - { id: DIFF4D9, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D9, status: completed, title: "Donaldsonの対角化定理：正確な仮定と証明機構" }
+  - { id: DIFF4D10, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10, status: completed, title: "Donaldson多項式不変量・μ写像・同相と微分同相の区別" }
   - { id: DIFF4D11, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D11, status: planned, title: "Seiberg–Witten方程式・二次写像・ゲージ共変性" }
   - { id: DIFF4D12, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12, status: planned, title: "SW Weitzenböck評価・スピノル上界・曲率評価" }
   - { id: DIFF4D13, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D13, status: planned, title: "SW変形複体・指数・expected dimension" }
