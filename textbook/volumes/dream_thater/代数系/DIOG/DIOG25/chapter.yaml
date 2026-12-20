@@ -1,0 +1,26 @@
+id: DIOG25
+title: "Witt Frobenius・Verschiebung・Teichmüller代表"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG24]
+official_scope: []
+learning_objectives:
+  - "Witt Frobeniusの整数係数性と標数pでの成分公式を証明する"
+  - "Verschiebungの加法性とp倍公式を証明する"
+  - "Teichmüller代表の乗法性と展開を証明する"
+  - "素体上のWitt環と整数剰余環の同型を示し有限体で計算する"
+definitions:
+  - { id: DIOG25-DEF-01, name: "Witt Frobenius" }
+  - { id: DIOG25-DEF-02, name: "Verschiebung" }
+  - { id: DIOG25-DEF-03, name: "Teichmüller代表" }
+theorems:
+  - { id: DIOG25-THM-01, name: "Witt Frobeniusの整数係数性と還元" }
+  - { id: DIOG25-THM-02, name: "Verschiebungの加法性とFrobeniusとの関係" }
+  - { id: DIOG25-THM-03, name: "Teichmüller代表の乗法性と展開" }
+  - { id: DIOG25-THM-04, name: "素体上のWitt環と整数剰余環" }
+canonical_examples: ["長さ2のWitt Frobenius","有限体でのp倍","Teichmüller展開","W_3(F_2)とZ/8Z"]
+problem_patterns: [DIOG25-A01, DIOG25-A02, DIOG25-A03, DIOG25-A04, DIOG25-B01, DIOG25-B02, DIOG25-B03, DIOG25-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
