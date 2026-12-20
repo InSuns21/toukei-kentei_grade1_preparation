@@ -134,11 +134,11 @@ chapters:
     title: "得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復"
   - id: ATG33
     path: textbook/volumes/dream_thater/計算系/ATG/ATG33
-    status: planned
+    status: completed
     title: "局所汎関数とテンソル積不等式：スカラー積公式への還元"
   - id: ATG34
     path: textbook/volumes/dream_thater/計算系/ATG/ATG34
-    status: planned
+    status: completed
     title: "有界blockでのスペクトル比較：規格化した局所差の定義"
   - id: ATG35
     path: textbook/volumes/dream_thater/計算系/ATG/ATG35
