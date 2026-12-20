@@ -4,9 +4,15 @@
 
 前講の [素体上のWitt環と整数剰余環](../DIOG25/index.md#thm-diog25-prime-field-witt) により、素数 $p$、正整数 $n$ に対して $W_n(\mathbb F_p)$ と $\mathbb Z/p^n\mathbb Z$ を同一視できます。しかしこの同型は、組 $(x_0,\ldots,x_{n-1})$ をそのまま通常の $p$ 進桁に読み替えるものではありません。
 
-例えば $p=3,n=2$ で整数2の剰余類を考えます。通常の桁は $(2,0)$ ですが、Witt環では $2\,1_W=(2,1)$ です（[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) で $1_W+1_W$ を計算）。どちらの座標も先頭は2なのに次の桁が違います。
+例えば $p=3,n=2$ で整数2の剰余類を考えます。通常の桁は $(2,0)$ ですが、Witt環では $2\,1_W=(2,1)$ です（[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) で $1_W+1_W$ を計算）。ここでは $1_W=(1,0)$ です。上の演算公式は [Witt演算の整数係数性](../DIOG24/index.md#thm-diog24-universal-integrality) に従って、先に整数係数の式に直してから $\mathbb F_3$ で評価します。第1成分は
 
-ここでは二つの座標を相互に変換する方法を証明し、桁を一つ増やしたときにも整合することを確認します。以下、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ と書きます。$a\in\mathbb F_p$ の代表整数として $0,\ldots,p-1$ の中の唯一の整数を選べます。
+$$
+-\frac{\binom31}{3}-\frac{\binom32}{3}=-2\equiv1\pmod3
+$$
+
+です。どちらの座標も先頭は2なのに次の桁が違います。
+
+ここでは二つの座標を相互に変換する方法を証明し、桁を一つ増やしたときにも整合することを確認します。以下、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ と書きます。$a\in\mathbb F_p$ の代表整数として $0,\ldots,p-1$ の中の唯一の整数を選べます。以下、剰余環の元 $t$ に対して $t\bmod p^m$（$m\le n$）は整数代表を法 $p^m$ に還元した剰余類を表します。[剰余環の演算のwell-defined性](../../RNG/RNG1/index.md#thm-rng1-quotient-well-defined) と同様、整数代表の差が $p^n$ の倍数であるため、この還元は代表の選択に依存しません。
 
 ## 2. 乗法を保つ代表を剰余環で計算する
 
@@ -62,7 +68,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-任意の整数 $b$ で $b^p-b\in p\mathbb Z$ です。これは前講までに用いた二項係数の整除による合同です。[冪による合同の持ち上げ](../DIOG24/index.md#lem-diog24-power-congruence) を $n-1$ 回適用すると
+任意の整数 $b$ で $b^p-b\in p\mathbb Z$ です。実際、[標数 $p$ の体上の Frobenius 写像](../../FLD/FLD3/index.md#thm-fld3-frobenius-automorphism) は $\mathbb F_p$ 上で1と加法を保ちます。整数の剰余類を $\bar b=b\cdot1$ と書けば $(\bar b)^p=b\cdot1=\bar b$ です。[冪による合同の持ち上げ](../DIOG24/index.md#lem-diog24-power-congruence) を $n-1$ 回適用すると
 
 $$
 b^{p^n}-b^{p^{n-1}}\in p^n\mathbb Z.
@@ -113,7 +119,7 @@ $$
 
 ### 証明の見取り図
 
-Teichmüller代表は乗法を保ち、$p$ 乗で固定されるため、先ほど求めた持ち上げになります。素体上の成分移動は整数の $p$ 倍に対応します。
+Teichmüller代表は乗法を保ち、$p$ 乗で固定されるため、先ほど求めた持ち上げになります。素体上の成分移動は整数の $p$ 倍に対応します。以下、$V^j$ は [Verschiebung](../DIOG25/index.md#def-diog25-verschiebung) を長さを増やしながら $j$ 回適用する合成（$j=0$ は恒等写像）です。
 
 <!-- proof-start -->
 ### 証明
@@ -151,14 +157,14 @@ $$
 
 ## 4. 一桁ずつ逆変換する
 
-通常の桁では $p$ で割った余りを取り、余りを引いてから $p$ で割ります。Witt座標でも法 $p$ の余りを使いますが、引くものは普通の代表整数ではなくTeichmüller持ち上げです。剰余類を $p$ で割る操作は精度を一つ減らして行います。
+通常の桁では $p$ で割った余りを取り、余りを引いてから $p$ で割ります。Witt座標でも法 $p$ の余りを使いますが、引くものは普通の代表整数ではなくTeichmüller持ち上げです。剰余類を $p$ で割る操作は精度を一つ減らして行います。例えば法9で $6$ を表す整数として6と15を選ぶと、それぞれ3で割った商は2と5です。これらは法3で同じ剰余類になりますが、法9では同じではありません。従って次の段階の剰余環は法を一段下げます。
 
 <a id="prop-diog26-inverse-coordinates"></a>
 
 <!-- formal-statement-start -->
 > **命題（Witt座標の逐次復元）**
 >
-> 素数 $p$、整数 $n\ge1$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ の元 $z$ を取る。$z^{(0)}=z$ と置く。$0\le j<n$ の各段階で
+> 素数 $p$、整数 $n\ge1$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ の元 $z$ を取る。$z^{(0)}=z$ と置く。各段階の残りの剰余類を $z^{(j)}\in A_{n-j}$ と書く（上付きの括弧は冪ではなく段階番号である）。$0\le j<n$ の各段階で
 
 $$
 x_j=z^{(j)}\bmod p
@@ -275,7 +281,7 @@ A^p+B^p-(A+B)^p
 =-\sum_{\ell=1}^{p-1}\binom p\ell A^\ell B^{p-\ell}.
 $$
 
-素数 $p$ について $1\le\ell<p$ では二項係数が $p$ の倍数です。各係数を整数として $p$ で割ってから法 $p$ で還元すれば主張の式になります。これは [長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) の加法補正そのものです。
+[長さ2のWitt演算の整数係数形](../DIOG23/index.md#prop-diog23-low-operations) の導出と同じく、素数 $p$ について $1\le\ell<p$ では二項係数が $p$ の倍数です。各係数を整数として $p$ で割ってから法 $p$ で還元すれば主張の式になります。これは [長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) の加法補正そのものです。
 <!-- proof-end -->
 
 $p=5,a=b=2$ では通常の桁では $2+2=4$ なので繰り上がりはありません。一方 $\tau_2(2)=7$、$\tau_2(4)=24$ なので
@@ -377,7 +383,32 @@ $p=5,n=2$ で $(2,1)(3,2)$ をWitt座標で求めてください。整数剰余�
 <!-- solution-start -->
 **詳細解答**
 
-[変換公式](#thm-diog26-coordinate-conversion) から前者の像は $7+5=12$、後者は $18+5\cdot7=53\equiv3\pmod{25}$。積は $12\cdot3=36\equiv11$ です。[逐次復元](#prop-diog26-inverse-coordinates) で $x_0=1$、$(11-1)/5=2$、従って $(1,2)$ です。長さ2の積の第一成分は $2\cdot3=1$、第二成分は標数5で $2^5\cdot2+3^5\cdot1=2\cdot2+3\cdot1=7\equiv2$。一致します。
+[持ち上げの公式](#thm-diog26-teichmuller-lift) から $\tau_2(1)=1$、$\tau_2(2)=7$、$\tau_2(3)=18$ です。[変換公式](#thm-diog26-coordinate-conversion) で二つの像を求めます。
+
+$$
+\begin{aligned}
+\phi_2(2,1)&=7+5=12,\\
+\phi_2(3,2)&=18+5\cdot7=53\equiv3\pmod{25}.
+\end{aligned}
+$$
+
+$\phi_2$ は環同型なので、積の像は $12\cdot3=36\equiv11\pmod{25}$ です。[逐次復元](#prop-diog26-inverse-coordinates) で先頭成分は $x_0=1$、残りの精度での商は
+
+$$
+z^{(1)}=(11-\tau_2(1))/5=2\bmod5.
+$$
+
+従って積は $(1,2)$ です。
+
+直接計算でも [長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) の整数係数形から、第一成分は $2\cdot3=1$ です。第二成分は
+
+$$
+2^5\cdot2+3^5\cdot1+5\cdot1\cdot2
+=2\cdot2+3\cdot1=7=2
+\quad\text{in }\mathbb F_5.
+$$
+
+最後の項は標数5で消えます。両方の計算が一致しました。
 <!-- solution-end -->
 
 <a id="ex-diog26-b03"></a>
