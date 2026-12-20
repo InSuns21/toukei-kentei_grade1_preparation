@@ -6,7 +6,15 @@
 
 ## 1. 分母があるテンソルも比較する
 
-数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。$v$ は数体 $K$ の素点、$v_0$ はその下の有理素点、$K_v,\mathbb Q_{v_0}$ はそれぞれの完備化です。局所次数を $[K_v:\mathbb Q_{v_0}]$ とし、$n_v=[K_v:\mathbb Q_{v_0}]/[K:\mathbb Q]$ と書きます。絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
+数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。
+
+$v$ は数体 $K$ の素点、$v_0$ はその下の有理素点、$K_v,\mathbb Q_{v_0}$ はそれぞれの完備化です。
+
+局所次数を $[K_v:\mathbb Q_{v_0}]$ とし、$n_v=[K_v:\mathbb Q_{v_0}]/[K:\mathbb Q]$ と書きます。
+
+絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。
+
+係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
 
 尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。
 
@@ -75,7 +83,15 @@ $$
 (\ln\|Y\|_v+\ln|b|_v).
 $$
 
-[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) では、有限素点における絶対値は $(N\mathfrak p)^{-\operatorname{ord}_{\mathfrak p}(b)}$、複素素点では通常の絶対値の二乗です。本講の延長絶対値 $|\cdot|_v$ とは規格化が異なります。有限素点で分岐指数を $e_v$、剰余次数を $f_v$ とすると、$|b|_v=p^{-\operatorname{ord}_{\mathfrak p}(b)/e_v}$、$N\mathfrak p=p^{f_v}$、局所次数は $e_vf_v$ です。したがって ANF19 の絶対値は本講の $|b|_v^{[K_v:\mathbb Q_{v_0}]}$ に等しく、無限素点でも局所次数は実で1、複素で2です。積公式の対数を $[K:\mathbb Q]$ で割って
+[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) では、有限素点における絶対値は $(N\mathfrak p)^{-\operatorname{ord}_{\mathfrak p}(b)}$、複素素点では通常の絶対値の二乗です。
+
+本講の延長絶対値 $|\cdot|_v$ とは規格化が異なります。
+
+有限素点で分岐指数を $e_v$、剰余次数を $f_v$ とすると、$|b|_v=p^{-\operatorname{ord}_{\mathfrak p}(b)/e_v}$、$N\mathfrak p=p^{f_v}$、局所次数は $e_vf_v$ です。
+
+したがって ANF19 の絶対値は本講の $|b|_v^{[K_v:\mathbb Q_{v_0}]}$ に等しく、無限素点でも局所次数は実で1、複素で2です。
+
+積公式の対数を $[K:\mathbb Q]$ で割って
 
 $$
 \sum_v n_v\ln|b|_v=0
@@ -121,7 +137,17 @@ $$
 
 ## 3. 変形とNewton切断
 
-例えば順序付きの追加変数 $U=(U_1,\ldots,U_l)$ を持つ $S(X,U)$ を用意し、$U=d$ と特殊化（形式変数を指定した数 $d_j\in K$ に置き換えること）して $T(X)$ に戻せるとします。$U$ の先頭だけを残して残りを特殊化する操作を順に並べると、特殊化の鎖になります。ここで $d=(d_1,\ldots,d_l)$ は特殊化先のベクトルです。各状態には非負の重み係数である質量 $m_i$ と、保持変数を比較する追加重み $w_i$ を割り当てます。実対数半径 $\rho_j$ は変数の絶対値の基準 $e^{\rho_j}$ の対数です。冪の係数 $A$ は
+例えば順序付きの追加変数 $U=(U_1,\ldots,U_l)$ を持つ $S(X,U)$ を用意し、$U=d$ と特殊化（形式変数を指定した数 $d_j\in K$ に置き換えること）して $T(X)$ に戻せるとします。
+
+$U$ の先頭だけを残して残りを特殊化する操作を順に並べると、特殊化の鎖になります。
+
+ここで $d=(d_1,\ldots,d_l)$ は特殊化先のベクトルです。
+
+各状態には非負の重み係数である質量 $m_i$ と、保持変数を比較する追加重み $w_i$ を割り当てます。
+
+実対数半径 $\rho_j$ は変数の絶対値の基準 $e^{\rho_j}$ の対数です。
+
+冪の係数 $A$ は
 
 $$
 A=\sum_\beta d^\beta[X^\alpha U^\beta]S^{\otimes n}.
@@ -237,7 +263,11 @@ $$
 
 が含まれます。有限素点では分母が単元なので、要求した誤差 $|C_0|_w^n\le e^{-Rn}$ 以下です。
 
-全実・複素埋め込みを並べる [Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) では $\mathcal O_K$ は実次元 $[K:\mathbb Q]$ の格子です（[イデアル格子の共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume)）。格子基底を $b_1,\ldots,b_N$（$N=[K:\mathbb Q]$）、目標点を $x=\sum_j s_j b_j$ と書きます。実係数 $s_j$ の最近整数 $r_j$ を選ぶと、最大の局所絶対値で測るノルム $\|\cdot\|_{\max}$ について
+全実・複素埋め込みを並べる [Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) では $\mathcal O_K$ は実次元 $[K:\mathbb Q]$ の格子です（[イデアル格子の共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume)）。
+
+格子基底を $b_1,\ldots,b_N$（$N=[K:\mathbb Q]$）、目標点を $x=\sum_j s_j b_j$ と書きます。
+
+実係数 $s_j$ の最近整数 $r_j$ を選ぶと、最大の局所絶対値で測るノルム $\|\cdot\|_{\max}$ について
 
 $$
 \left\|x-\sum_j r_j b_j\right\|_{\max}\le\sum_j|s_j-r_j|\,\|b_j\|_{\max}\le\frac12\sum_j\|b_j\|_{\max}.
@@ -360,7 +390,17 @@ $$
 
 **分母と他の素点での大きさ。** 全変形の有限個の特殊化済み単項式係数 $d^\eta[X^\xi U^\eta]S$ と元の係数の分母を払う正整数 $D$ を一つ選びます。$D^nL_v$ は整です。各 $D_e$ が $n$ 個の単項式係数テンソルの積の和だからです。また任意の固定素点 $w$ でそれらのノルムを $F\ge1$、各変形の単項式の個数を $J\ge1$ で抑えれば、全 $L_v$ は $J^n$ 個以下の積の和です。従って $\|L_v\|_w\le (JF)^n$、$r_w(L_v)\le\lambda\ln(JF)$ で $n$ に依存しません。
 
-**一つの配列へまとめる。** 評価したい有限集合 $\mathcal T\subset\mathcal B^c$ を固定し、$D$ の上の有限素点で $\mathcal B$ にないものを加えます。この有限集合と $\mathcal B$ の上で全 $r_w(L_v)$ の共通上界 $F_0$ を取ります。$w\in\mathcal T$ で、$T$ の一つの非零成分多項式 $T_I(X)=\sum_a q_a X^a$ とその非零係数 $q_{a_0}$ を固定します。$b_w=\lambda\ln|q_{a_0}|_w-t\cdot a_0$ とします。各脚の基底成分を取り出す射影行列は成分が0または1なので整です。[付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) の制限則と [多変数Gauss付値](../ATX3/index.md#def-atx3-gauss) により
+**一つの配列へまとめる。** 評価したい有限集合 $\mathcal T\subset\mathcal B^c$ を固定し、$D$ の上の有限素点で $\mathcal B$ にないものを加えます。
+
+この有限集合と $\mathcal B$ の上で全 $r_w(L_v)$ の共通上界 $F_0$ を取ります。
+
+$w\in\mathcal T$ で、$T$ の一つの非零成分多項式 $T_I(X)=\sum_a q_a X^a$ とその非零係数 $q_{a_0}$ を固定します。
+
+$b_w=\lambda\ln|q_{a_0}|_w-t\cdot a_0$ とします。
+
+各脚の基底成分を取り出す射影行列は成分が0または1なので整です。
+
+[付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) の制限則と [多変数Gauss付値](../ATX3/index.md#def-atx3-gauss) により
 
 $$
 P_t(T)\ge -\nu_t(T_I)=\max_{a:q_a\ne0}(\lambda\ln|q_a|_w-t\cdot a)\ge b_w.
