@@ -1,0 +1,30 @@
+id: PQC16
+title: "格子署名とML-DSA"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC8","PQC12","PQC14","MCR30","MCR32"]
+official_scope: []
+learning_objectives:
+  - MSISと短い挑戦多項式の積を計算できる
+  - 上位・下位係数と補助ビットによる復元を証明できる
+  - 固定平行移動の棄却抽出の分布を導出し実方式との差を説明できる
+  - ML-DSAの署名と検証の式を導出し条件付き正当性を証明できる
+  - 短い関係の抽出と完全な安全性帰着の違いを説明できる
+definitions:
+  - { id: PQC16-DEF-01, name: "加群上の短整数解問題" }
+  - { id: PQC16-DEF-02, name: "疎な符号付き挑戦多項式" }
+  - { id: PQC16-DEF-03, name: "ML-DSAの上位係数と下位係数" }
+  - { id: PQC16-DEF-04, name: "ML-DSAの丸め補助ビット" }
+  - { id: PQC16-DEF-05, name: "ML-DSAの署名生成と検証の係数表示" }
+theorems:
+  - { id: PQC16-THM-01, name: "挑戦多項式による係数増幅の上界" }
+  - { id: PQC16-THM-02, name: "丸め補助ビットによる上位係数の復元" }
+  - { id: PQC16-THM-03, name: "固定平行移動の棄却抽出" }
+  - { id: PQC16-THM-04, name: "ML-DSAの受理された署名の正当性" }
+  - { id: PQC16-THM-05, name: "二応答からの短い加群関係の抽出" }
+canonical_examples: ["短い核ベクトル", "円周上の分解", "検証式の具体計算"]
+problem_patterns: ["PQC16-A01","PQC16-A02","PQC16-A03","PQC16-A04","PQC16-B01","PQC16-B02","PQC16-B03","PQC16-B04","PQC16-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 1 }

@@ -1,0 +1,66 @@
+chapter: PQC16
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC8","PQC12","PQC14","MCR30","MCR32"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.mldsa-msis
+    name: "加群上の短整数解問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（加群上の短整数解問題）"]
+    requires: ["post-quantum-cryptography.sis","post-quantum-cryptography.cyclotomic"]
+  - id: post-quantum-cryptography.mldsa-challenge
+    name: "疎な符号付き挑戦多項式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（疎な符号付き挑戦多項式）"]
+    requires: []
+  - id: post-quantum-cryptography.mldsa-challenge-bound
+    name: "挑戦多項式による係数増幅の上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（挑戦多項式による係数増幅の上界）"]
+    requires: ["post-quantum-cryptography.mldsa-challenge"]
+  - id: post-quantum-cryptography.mldsa-decompose
+    name: "ML-DSAの上位係数と下位係数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ML-DSAの上位係数と下位係数）"]
+    requires: []
+  - id: post-quantum-cryptography.mldsa-hint
+    name: "ML-DSAの丸め補助ビット"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ML-DSAの丸め補助ビット）"]
+    requires: ["post-quantum-cryptography.mldsa-decompose"]
+  - id: post-quantum-cryptography.mldsa-hint-recovery
+    name: "丸め補助ビットによる上位係数の復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（丸め補助ビットによる上位係数の復元）"]
+    requires: ["post-quantum-cryptography.mldsa-hint"]
+  - id: post-quantum-cryptography.mldsa-rejection
+    name: "固定平行移動の棄却抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（固定平行移動の棄却抽出）"]
+    requires: []
+  - id: post-quantum-cryptography.mldsa-signature
+    name: "ML-DSAの署名生成と検証の係数表示"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ML-DSAの署名生成と検証の係数表示）"]
+    requires: ["post-quantum-cryptography.mldsa-challenge","post-quantum-cryptography.mldsa-hint","cryptography.digital-signature"]
+  - id: post-quantum-cryptography.mldsa-verification
+    name: "ML-DSAの受理された署名の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ML-DSAの受理された署名の正当性）"]
+    requires: ["post-quantum-cryptography.mldsa-signature","post-quantum-cryptography.mldsa-hint-recovery","post-quantum-cryptography.mldsa-challenge-bound"]
+  - id: post-quantum-cryptography.mldsa-relation
+    name: "二応答からの短い加群関係の抽出"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（二応答からの短い加群関係の抽出）"]
+    requires: ["post-quantum-cryptography.mldsa-msis"]
