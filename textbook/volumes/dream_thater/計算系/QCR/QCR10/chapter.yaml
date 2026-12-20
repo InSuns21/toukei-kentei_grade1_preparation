@@ -1,0 +1,21 @@
+id: QCR10
+title: "量子暗号研究の統合査読"
+volume: foundations
+status: supplementary
+prerequisites: [QCR9, QCR2, QCR3, MCR13, MCR27, MCR30]
+official_scope: []
+learning_objectives:
+  - "QKDとPQCの敵対者模型・資源・認証の違いを説明できる"
+  - "共通出力実験で安全性誤差を合成できる"
+  - "二つの鍵を組み合わせるときの条件を証明し反例を構成できる"
+  - "乱数・有限鍵の数値評価から安全性主張の仮定と限界を判定できる"
+definitions: []
+theorems:
+  - { id: QCR10-THM-01, name: "共通出力実験の逐次置換上界" }
+  - { id: QCR10-THM-02, name: "他方の鍵を条件に含めた排他的論理和の安全性" }
+canonical_examples: ["鍵長の収支", "相関した鍵の反例", "Bell相関の保証"]
+problem_patterns: [QCR10-A01, QCR10-A02, QCR10-A03, QCR10-A04, QCR10-B01, QCR10-B02, QCR10-B03, QCR10-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

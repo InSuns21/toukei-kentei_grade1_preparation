@@ -1,0 +1,36 @@
+chapter: QCR9
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR8, QINF4, QINF11]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.commitment
+    name: "純粋状態模型のビットコミットメント"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（純粋状態模型のビットコミットメント）"]
+    requires: [quantum.purification, quantum.trace-distance]
+  - id: quantum-cryptography.perfect-commitment-impossibility
+    name: "純粋状態模型における完全秘匿コミットメントの不可能性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（純粋状態模型における完全秘匿コミットメントの不可能性）"]
+    requires: [quantum-cryptography.commitment, quantum.purification-isometry]
+  - id: quantum-cryptography.approximate-commitment-impossibility
+    name: "近似秘匿コミットメントの束縛性下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（近似秘匿コミットメントの束縛性下界）"]
+    requires: [quantum-cryptography.commitment, quantum.uhlmann-fidelity, quantum.fuchs-van-de-graaf, quantum.pure-state-trace-distance]
+  - id: quantum-cryptography.ideal-oblivious-transfer
+    name: "理想1-out-of-2選択的転送"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（理想1-out-of-2選択的転送）"]
+    requires: []
+  - id: quantum-cryptography.ot-commitment
+    name: "理想選択的転送からのコミットメント"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（理想選択的転送からのコミットメント）"]
+    requires: [quantum-cryptography.ideal-oblivious-transfer, quantum-cryptography.commitment]
