@@ -150,11 +150,11 @@ chapters:
     title: "保持点上の比較と写像のlift：不要因子の除去条件"
   - id: ATG37
     path: textbook/volumes/dream_thater/計算系/ATG/ATG37
-    status: planned
+    status: completed
     title: "跡を取る比較：ATGの移送定理の仮定・係数の照合"
   - id: ATG38
     path: textbook/volumes/dream_thater/計算系/ATG/ATG38
-    status: planned
+    status: completed
     title: "局所汎関数の包絡：積不等式と共有ラベルの評価"
   - id: ATG39
     path: textbook/volumes/dream_thater/計算系/ATG/ATG39
