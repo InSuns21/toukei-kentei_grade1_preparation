@@ -1,14 +1,14 @@
 chapter: DIFF4D15
 scope: dream-theater
 coverage: complete
-prerequisites: ["DIFF4D14","DIFF4D13","DIFF4D1"]
+prerequisites: ["DIFF4D14","DIFF4D13","DIFF4D1", "FLOER1-05"]
 forward_references: []
 concepts:
   - id: diff4d.sw-homology-orientation
     name: "SWホモロジー向き"
     kind: definition
     introduction: formal
-    requires: ["diff4d.sw-expected-dimension"]
+    requires: ["diff4d.sw-expected-dimension", "floer.determinant-line", "diff4d.harmonic-dual-splitting"]
   - id: diff4d.sw-invariant
     name: "SW不変量"
     kind: definition

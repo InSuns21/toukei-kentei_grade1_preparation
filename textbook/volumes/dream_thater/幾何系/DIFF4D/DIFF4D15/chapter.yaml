@@ -2,7 +2,7 @@ id: DIFF4D15
 title: "SW不変量・向き・cobordism不変性・b2+とwall crossing"
 volume: foundations
 status: supplementary
-prerequisites: ["DIFF4D14","DIFF4D13","DIFF4D1"]
+prerequisites: ["DIFF4D14","DIFF4D13","DIFF4D1", "FLOER1-05"]
 official_scope: []
 learning_objectives:
   - "ホモロジー向きからSWモジュライの向きを説明できる"
