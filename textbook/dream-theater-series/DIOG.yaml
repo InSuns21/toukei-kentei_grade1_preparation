@@ -94,11 +94,11 @@ chapters:
     title: "Vojtaの予想群：有理点・有界次数・例外集合、三標点直線と一般型への特殊化"
   - id: DIOG23
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG23
-    status: planned
+    status: completed
     title: "p-typical Witt多項式・ghost座標：長さ2・3の和と積を導出"
   - id: DIOG24
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG24
-    status: planned
+    status: completed
     title: "Witt環の整数係数性と関手性：ghost写像の単射条件とtorsionの注意"
   - id: DIOG25
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG25
