@@ -35,7 +35,7 @@
 <!-- formal-statement-start -->
 > **定理（共通出力実験の逐次置換上界）**
 >
-> $s\ge1$ とし、同じ有限次元出力空間上の正規化状態を $\rho_0,\ldots,\rho_s$ とする。隣接する状態の [トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance) が $T(\rho_{i-1},\rho_i)\le\epsilon_i$ であるとする。任意の共通の量子チャネル $\Lambda$ と、その出力上の受理効果 $0\le V\le I$ について
+> 正整数 $s\ge1$ を取り、同じ有限次元出力空間上の正規化状態を $\rho_0,\ldots,\rho_s$ とする。各 $i=1,\ldots,s$ について隣接する状態の [トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance) が $T(\rho_{i-1},\rho_i)\le\epsilon_i$ であるとする。任意の共通の量子チャネル $\Lambda$ と、その出力上の受理効果 $0\le V\le I$ について
 
 $$
 |\operatorname{Tr}V\Lambda(\rho_0)-\operatorname{Tr}V\Lambda(\rho_s)|
@@ -94,7 +94,7 @@ QKDで得た鍵とPQCで得た鍵を組み合わせれば、どちらかが安�
 <!-- formal-statement-start -->
 > **定理（他方の鍵を条件に含めた排他的論理和の安全性）**
 >
-> $K,L$ は長さ $\ell\ge1$ の古典鍵、$E$ は有限次元量子系とする。正規化された [古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) を $\rho_{KLE}$、一様鍵状態を $\tau_K=2^{-\ell}I_K$ とする。次を仮定する。
+> $K,L$ は長さ 正整数 $\ell\ge1$ の古典鍵、$E$ は有限次元量子系とする。正規化された [古典量子状態](../../../応用系/QINF/QINF21/index.md#def-qinf21-cq-state) を $\rho_{KLE}$、その $LE$ 周辺状態を $\rho_{LE}$、一様鍵状態を $\tau_K=2^{-\ell}I_K$ とする。次を仮定する。
 
 $$
 T(\rho_{KLE},\tau_K\otimes\rho_{LE})\le\epsilon.
@@ -168,7 +168,7 @@ $$
 
 ここで生の鍵の保証がどこから来たかを確認する必要があります。例えば [独立試行のBell検査付き有限鍵評価](../QCR8/index.md#thm-qcr8-iid-key)では、検査の統計誤差を別途加えること、独立試行の仮定を明示することが必要でした。
 
-装置非依存の研究については、観測したCHSH相関が $S=2.4$ のとき、真の相関としてこの値が保証されていると仮定します。[CHSH相関による量子情報付き乱数保証](../QCR8/index.md#thm-qcr8-guess)により
+装置非依存の研究については、真のCHSH相関の下界として $S=2.4$ が保証されていると仮定します。$A$ はQCR8の設定0におけるAliceの測定結果、$p_{\rm g}(A|E)$ はEveの推測成功確率です。[CHSH相関による量子情報付き乱数保証](../QCR8/index.md#thm-qcr8-guess)により
 
 $$
 g(2.4)=3/2-2.4/4=0.9
@@ -311,7 +311,7 @@ $$
 
 - Level: B
 
-$L$ が長さ $\ell$ の任意の古典鍵で、同長の鍵 $K$ は一様かつ $(L,E)$ と独立とします。$J$ が $L,E$ から独立一様であることを式で確かめてください。
+$L$ が長さ $\ell$ の任意の古典鍵で、同長の鍵 $K$ は一様かつ $(L,E)$ と独立とします。$J=K\oplus L$ が $L,E$ から独立一様であることを式で確かめてください。
 
 <!-- solution-start -->
 **詳細解答**
