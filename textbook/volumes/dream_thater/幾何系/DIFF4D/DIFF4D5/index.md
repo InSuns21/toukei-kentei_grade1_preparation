@@ -68,7 +68,7 @@ $$
 <a id="prop-diff4d5-energy-gap"></a>
 
 <!-- formal-statement-start -->
-> **命題（ASD接続の固定束エネルギー差）**
+> **命題（ASD接続の固定束エネルギー差）**  
 > 閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束を固定する。滑らかなASD接続 $A$ が存在するとき、同じ束の任意の滑らかな接続 $B$ について
 
 $$
@@ -117,7 +117,7 @@ ASD接続の周囲では、エネルギーの二次の変化が $d_A^+a$ だけ�
 <a id="prop-diff4d5-second-variation"></a>
 
 <!-- formal-statement-start -->
-> **命題（ASD接続でのYang–Mills二次変分）**
+> **命題（ASD接続でのYang–Mills二次変分）**  
 > 閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続 $A$ と任意の滑らかな随伴束値1形式 $a$ について、
 
 $$
