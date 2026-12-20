@@ -1,0 +1,60 @@
+chapter: ATX5
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.tap-record
+    name: "tap"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（tap）"]
+    requires: ["arithmetic-tensor.valued-functional"]
+  - id: arithmetic-tensor.infinite-leg-truncation
+    name: "無限脚と切断値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（無限脚と切断値）"]
+    requires: ["arithmetic-tensor.valued-functional"]
+  - id: arithmetic-tensor.simultaneous-integral-restriction
+    name: "同時整制限"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（同時整制限）"]
+    requires: ["arithmetic-tensor.infinite-leg-truncation"]
+  - id: arithmetic-tensor.tap-mixing
+    name: "tapの混合"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（tapの混合）"]
+    requires: ["arithmetic-tensor.tap-record","arithmetic-tensor.joint-placement-convexity"]
+  - id: arithmetic-tensor.ordinary-tap-bound
+    name: "通常のtap増分上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（通常のtap増分上界）"]
+    requires: ["arithmetic-tensor.tap-mixing"]
+  - id: arithmetic-tensor.sector-rear-cone
+    name: "sectorと背面錐"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sectorと背面錐）"]
+    requires: []
+  - id: arithmetic-tensor.rear-tap-width-limit
+    name: "背面記録による幅の極限"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（背面記録による幅の極限）"]
+    requires: ["arithmetic-tensor.sector-rear-cone","measure.dominated-convergence-theorem"]
+  - id: arithmetic-tensor.tap-context
+    name: "contextと分離tap"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（contextと分離tap）"]
+    requires: ["arithmetic-tensor.tap-record","arithmetic-tensor.infinite-leg-truncation","arithmetic-tensor.sector-rear-cone"]
+  - id: arithmetic-tensor.context-value-type
+    name: "context内の値の型"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（context内の値の型）"]
+    requires: ["arithmetic-tensor.tap-context","arithmetic-tensor.sector-rear-cone"]

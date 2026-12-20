@@ -22,11 +22,11 @@ chapters:
     title: "Newton切断付き高さ不等式"
   - id: ATX5
     path: textbook/volumes/dream_thater/計算系/ATX/ATX5
-    status: planned
+    status: completed
     title: "tapと有限切断"
   - id: ATX6
     path: textbook/volumes/dream_thater/計算系/ATX/ATX6
-    status: planned
+    status: completed
     title: "錐値とエントロピー"
   - id: ATX7
     path: textbook/volumes/dream_thater/計算系/ATX/ATX7
