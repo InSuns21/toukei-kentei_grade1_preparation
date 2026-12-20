@@ -4,7 +4,11 @@
 
 以下、$M$ は連結・閉（コンパクトで境界なし）・向き付き滑らかな4次元Riemann多様体とし、Spinᶜ構造を固定します。
 
-$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。$c(v)$ は前講の[Clifford作用](../DIFF4D2/index.md#def-diff4d2-clifford-action)、$c_a=c(e_a)$ は正規直交枠での略記です。$e^a$ は双対余標構、$I$ は作用するスピノル空間の恒等写像です。接続 $A$ と局所1形式 $\alpha$ を区別し、線束の曲率は局所的に $F_A=d\alpha$ です。
+$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。
+
+$c(v)$ は前講の[Clifford作用](../DIFF4D2/index.md#def-diff4d2-clifford-action)、$c_a=c(e_a)$ は正規直交枠での略記です。$e^a$ は双対余標構、$I$ は作用するスピノル空間の恒等写像です。
+
+接続 $A$ と局所1形式 $\alpha$ を区別し、線束の曲率は局所的に $F_A=d\alpha$ です。
 
 [曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature) の符号は
 
@@ -20,7 +24,11 @@ $$
 
 [Spinᶜの二重被覆](../DIFF4D2/index.md#prop-diff4d2-double-cover) の二つの射影を合わせた微分は Lie 環の同型です。直交枠束のLevi–Civita接続と $L$ の単位枠束の接続を直積に入れ、二重被覆の微分の逆で持ち上げます。[主束の接続1形式](../../GBG/GBG7/index.md#def-gbg7-connection-form) の再生条件は垂直ベクトルの射影が Lie 環写像で与えられることから、右同変条件はこの写像が随伴作用を保つことから従います。したがって持ち上げは接続です。
 
-局所正規直交枠 $e_1,\dots,e_4$ とそのSpinᶜ持ち上げを選びます。$\omega_{ab}(X)=\langle\nabla_X e_a,e_b\rangle$ は枠の変化を表す実行列の成分です。$\langle e_a,e_b\rangle=\delta_{ab}$ を $X$ で微分すると $\omega_{ab}(X)+\omega_{ba}(X)=0$ なので交代的です。$\psi$ を局所枠で表した複素4成分の列とし、$X\psi$ はその成分ごとの方向微分とします。スピノルの局所成分に対する接続を
+局所正規直交枠 $e_1,\dots,e_4$ とそのSpinᶜ持ち上げを選びます。$\omega_{ab}(X)=\langle\nabla_X e_a,e_b\rangle$ は枠の変化を表す実行列の成分です。
+
+$\langle e_a,e_b\rangle=\delta_{ab}$ を $X$ で微分すると $\omega_{ab}(X)+\omega_{ba}(X)=0$ なので交代的です。
+
+$\psi$ を局所枠で表した複素4成分の列とし、$X\psi$ はその成分ごとの方向微分とします。スピノルの局所成分に対する接続を
 
 $$
 \nabla^A_X\psi=X\psi+B(X)\psi+\tfrac12\alpha(X)\psi,\qquad
@@ -36,7 +44,17 @@ $$
 =\sum_b\omega_{jb}(X)c_b.
 $$
 
-これは枠の回転の無限小作用です。実際、スピン表現の微分もClifford作用との両立性を満たします。両者の差は正負を保存するため $\operatorname{diag}(P,Q)$ と表せ、全ての $c_a$ と可換です。[前講のClifford行列表現](../DIFF4D2/index.md#def-diff4d2-clifford-action) で $c_1$ の上右ブロックは $I_2$、下左ブロックは $-I_2$ なので可換性は $P=Q$ を意味します。さらに $c_2,c_3$ との可換性から $PJ_1=J_1P$、$PJ_2=J_2P$。$J_1=\operatorname{diag}(i,-i)$ の固有値は異なるので $P$ は対角行列、$J_2$ は二つの座標線を交換するのでその対角成分は等しくなります。従って $P$ はスカラー行列です。スピン表現の微分と $B$ はともに各半スピン成分で跡零（$B$ は異なる添字の積 $c_ac_b$ の和で、各対角ブロックは跡零）なので、その差は零です。
+これは枠の回転の無限小作用です。実際、スピン表現の微分もClifford作用との両立性を満たします。両者の差は正負を保存するため $\operatorname{diag}(P,Q)$ と表せ、全ての $c_a$ と可換です。
+
+[前講のClifford行列表現](../DIFF4D2/index.md#def-diff4d2-clifford-action) で $c_1$ の上右ブロックは $I_2$、下左ブロックは $-I_2$ なので可換性は $P=Q$ を意味します。さらに $c_2,c_3$ との可換性から
+
+$$
+PJ_1=J_1P,\qquad PJ_2=J_2P
+$$
+
+です。$J_1=\operatorname{diag}(i,-i)$ の固有値は異なるので $P$ は対角行列、$J_2$ は二つの座標線を交換するのでその対角成分は等しくなります。従って $P$ はスカラー行列です。
+
+スピン表現の微分と $B$ はともに各半スピン成分で跡零（$B$ は異なる添字の積 $c_ac_b$ の和で、各対角ブロックは跡零）なので、その差は零です。
 
 $B$ はスピン表現の無限小作用です。異なる添字では $(c_ac_b)^*=c_bc_a=-c_ac_b$、係数 $\omega_{ab}(X)$ は実数なので反自己共役です。
 
@@ -69,7 +87,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d3-dirac -->
-**定義の確認**。標準平坦トーラス $\mathbb R^4/(2\pi\mathbb Z)^4$ に周期的なスピン構造と自明な行列式線束の自明接続を入れます。標準枠が大域的にあり、全遷移関数を恒等元に取れるため、半スピノル束は各々自明な複素階数2の束です。標準座標では $e_a=\partial/\partial x^a$ です。接続行列は零なので $\nabla^A_{e_a}\psi=\partial\psi/\partial x^a$ となります。$\partial_a=\partial/\partial x^a$ と略記すると $D_A=\sum_a c_a\partial_a$ です。$u$ を定数の正スピノルとすると $\psi=\sin x^1 u$ は周期的な滑らかな正スピノルで、
+**定義の確認**。標準平坦トーラス $\mathbb R^4/(2\pi\mathbb Z)^4$ に周期的なスピン構造と自明な行列式線束の自明接続を入れます。標準枠が大域的にあり、全遷移関数を恒等元に取れるため、半スピノル束は各々自明な複素階数2の束です。
+
+標準座標では $e_a=\partial/\partial x^a$ です。接続行列は零なので $\nabla^A_{e_a}\psi=\partial\psi/\partial x^a$ となります。$\partial_a=\partial/\partial x^a$ と略記すると $D_A=\sum_a c_a\partial_a$ です。$u$ を定数の正スピノルとすると $\psi=\sin x^1 u$ は周期的な滑らかな正スピノルで、
 
 $$
 D_A^+\psi=\cos x^1 c_1u
@@ -287,7 +307,9 @@ $$
 
 です。これは一般の指数定理からの引用であり、ここでその一般証明は行いません。[スピンDirac型指数定理](../../GBG/GBG30/index.md#thm-gbg30-index-bridge) では別の捩り束のChern指標が掛かっていましたが、今回はSpinᶜ構造の行列式線束そのものが半分の係数で現れます。
 
-$c=c_1(L)$ と略記します。$\widehat A(TM)$ は接束のPontryagin類から作る特性類であり、$p_1(TM)$ は接束の[第一Pontryagin類](../../GBG/GBG24/index.md#def-gbg24-pontryagin) です。[スピンDirac型指数定理の導入](../../GBG/GBG30/index.md#thm-gbg30-index-bridge) と同じ低次展開 $\widehat A(TM)=1-p_1(TM)/24$ を次数4まで用います。$e^{c/2}$ はコホモロジー環での指数級数で、次数4までは $1+c/2+c^2/8$ です。$c$ は次数2、$p_1$ は次数4なので、両者の積の次数4の成分は
+$c=c_1(L)$ と略記します。$\widehat A(TM)$ は接束のPontryagin類から作る特性類であり、$p_1(TM)$ は接束の[第一Pontryagin類](../../GBG/GBG24/index.md#def-gbg24-pontryagin) です。
+
+[スピンDirac型指数定理の導入](../../GBG/GBG30/index.md#thm-gbg30-index-bridge) と同じ低次展開 $\widehat A(TM)=1-p_1(TM)/24$ を次数4まで用います。$e^{c/2}$ はコホモロジー環での指数級数で、次数4までは $1+c/2+c^2/8$ です。$c$ は次数2、$p_1$ は次数4なので、両者の積の次数4の成分は
 
 $$
 [\widehat A(TM)e^{c/2}]_4=\tfrac18c^2-\tfrac1{24}p_1(TM).
