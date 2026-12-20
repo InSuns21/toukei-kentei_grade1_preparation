@@ -11,3 +11,5 @@
 8. [PQC8 SISとハッシュ](textbook/volumes/dream_thater/計算系/PQC/PQC8/index.md)
 9. [PQC9 LWEの定式化](textbook/volumes/dream_thater/計算系/PQC/PQC9/index.md)
 10. [PQC10 LWEの困難性帰着](textbook/volumes/dream_thater/計算系/PQC/PQC10/index.md)
+11. [PQC11 LWE公開鍵暗号](textbook/volumes/dream_thater/計算系/PQC/PQC11/index.md)
+12. [PQC12 Ring-LWE・Module-LWE](textbook/volumes/dream_thater/計算系/PQC/PQC12/index.md)
