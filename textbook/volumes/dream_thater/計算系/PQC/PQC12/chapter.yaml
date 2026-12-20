@@ -1,0 +1,26 @@
+id: PQC12
+title: "Ring-LWE・Module-LWE"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC11", "SQC5", "ANF1"]
+official_scope: []
+learning_objectives:
+  - 2冪円分環の演算と係数埋込み・標準埋込みの関係を説明できる
+  - Ring-LWEとModule-LWEの標本を係数行列へ展開し通常のLWEと区別できる
+  - 負巡回積の誤差上界と埋込みにおける誤差分布の幅を評価できる
+definitions:
+  - { id: PQC12-DEF-01, name: "2冪円分環とその有限剰余環" }
+  - { id: PQC12-DEF-02, name: "円分環の係数埋込みと標準埋込み" }
+  - { id: PQC12-DEF-03, name: "係数剰余環上のRing-LWE標本" }
+  - { id: PQC12-DEF-04, name: "係数剰余環上のModule-LWE標本" }
+theorems:
+  - { id: PQC12-THM-01, name: "2冪円分環の埋込みの直交性" }
+  - { id: PQC12-THM-02, name: "負巡回乗算の係数行列" }
+  - { id: PQC12-THM-03, name: "Module-LWEのブロック行列表現" }
+  - { id: PQC12-THM-04, name: "負巡回積の係数誤差上界" }
+canonical_examples: ["円分環の積","複素評価","環の観測","加群の観測"]
+problem_patterns: ["PQC12-A01","PQC12-A02","PQC12-A03","PQC12-A04","PQC12-B01","PQC12-B02","PQC12-B03","PQC12-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

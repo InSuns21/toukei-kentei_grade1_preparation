@@ -45,3 +45,5 @@
 42. [ATG42 格子表示間の距離と非正曲率：距離公理、測地線、双対性](textbook/volumes/dream_thater/計算系/ATG/ATG42/index.md)
 43. [ATG43 小さい格子とテンソル積：格子の規格化・双対・積の評価](textbook/volumes/dream_thater/計算系/ATG/ATG43/index.md)
 44. [ATG44 一つのregisterで二つのフィルトレーションを表示：交叉次元と区間](textbook/volumes/dream_thater/計算系/ATG/ATG44/index.md)
+45. [ATG45 低温極限のGaussian則・mask表現：wireとapartmentの具体計算](textbook/volumes/dream_thater/計算系/ATG/ATG45/index.md)
+46. [ATG46 局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる](textbook/volumes/dream_thater/計算系/ATG/ATG46/index.md)

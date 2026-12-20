@@ -182,11 +182,11 @@ chapters:
     title: "一つのregisterで二つのフィルトレーションを表示：交叉次元と区間"
   - id: ATG45
     path: textbook/volumes/dream_thater/計算系/ATG/ATG45
-    status: planned
+    status: completed
     title: "低温極限のGaussian則・mask表現：wireとapartmentの具体計算"
   - id: ATG46
     path: textbook/volumes/dream_thater/計算系/ATG/ATG46
-    status: planned
+    status: completed
     title: "局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる"
   - id: ATG47
     path: textbook/volumes/dream_thater/計算系/ATG/ATG47

@@ -14,8 +14,8 @@ chapters:
   - { id: DIFF4D8, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D8, status: completed, title: "ASDモジュライのコンパクト化・摂動・向き・gluing境界" }
   - { id: DIFF4D9, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D9, status: completed, title: "Donaldsonの対角化定理：正確な仮定と証明機構" }
   - { id: DIFF4D10, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10, status: completed, title: "Donaldson多項式不変量・μ写像・同相と微分同相の区別" }
-  - { id: DIFF4D11, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D11, status: planned, title: "Seiberg–Witten方程式・二次写像・ゲージ共変性" }
-  - { id: DIFF4D12, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12, status: planned, title: "SW Weitzenböck評価・スピノル上界・曲率評価" }
+  - { id: DIFF4D11, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D11, status: completed, title: "Seiberg–Witten方程式・二次写像・ゲージ共変性" }
+  - { id: DIFF4D12, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12, status: completed, title: "SW Weitzenböck評価・スピノル上界・曲率評価" }
   - { id: DIFF4D13, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D13, status: planned, title: "SW変形複体・指数・expected dimension" }
   - { id: DIFF4D14, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D14, status: planned, title: "SWモジュライのコンパクト性・摂動・正則性" }
   - { id: DIFF4D15, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D15, status: planned, title: "SW不変量・向き・cobordism不変性・b2+とwall crossing" }

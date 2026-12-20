@@ -3,3 +3,5 @@
 
 1. [ATX1 同時アデール比較と代数閉包](textbook/volumes/dream_thater/計算系/ATX/ATX1/index.md)
 2. [ATX2 同時配置の凸性](textbook/volumes/dream_thater/計算系/ATX/ATX2/index.md)
+3. [ATX3 Gauss付値と係数抽出](textbook/volumes/dream_thater/計算系/ATX/ATX3/index.md)
+4. [ATX4 Newton切断付き高さ不等式](textbook/volumes/dream_thater/計算系/ATX/ATX4/index.md)

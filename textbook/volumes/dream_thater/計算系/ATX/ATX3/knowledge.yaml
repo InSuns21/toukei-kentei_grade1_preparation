@@ -1,0 +1,30 @@
+chapter: ATX3
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX2","ATX1","ATG39","ATG33","FA4"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.weighted-gauss-valuation
+    name: "多変数Gauss付値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（多変数Gauss付値）"]
+    requires: ["arithmetic-tensor.valued-functional"]
+  - id: arithmetic-tensor.gauss-valuation-multiplicativity
+    name: "Gauss付値の乗法性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Gauss付値の乗法性）"]
+    requires: ["arithmetic-tensor.weighted-gauss-valuation"]
+  - id: arithmetic-tensor.gauss-functional-extension
+    name: "テンソル汎関数のGauss拡張"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（テンソル汎関数のGauss拡張）"]
+    requires: ["arithmetic-tensor.weighted-gauss-valuation","arithmetic-tensor.valued-functional"]
+  - id: arithmetic-tensor.gauss-coefficient-extraction
+    name: "係数抽出によるGauss拡張"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（係数抽出によるGauss拡張）"]
+    requires: ["arithmetic-tensor.gauss-functional-extension","arithmetic-tensor.gauss-valuation-multiplicativity","arithmetic-tensor.simultaneous-adelic-comparison","arithmetic-tensor.joint-placement-convexity","arithmetic-tensor.first-order-loss","topology.compact-hausdorff-product-fa4"]
