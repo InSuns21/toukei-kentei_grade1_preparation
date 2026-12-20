@@ -1,0 +1,42 @@
+chapter: PQC8
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC7, PQC1]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.sis
+    name: "短整数解問題（SIS）"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（短整数解問題（SIS））"]
+    requires: [post-quantum-cryptography.qary-lattice]
+  - id: post-quantum-cryptography.hash
+    name: "SISに基づくハッシュ族"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（SISに基づくハッシュ族）"]
+    requires: [post-quantum-cryptography.sis]
+  - id: post-quantum-cryptography.collision-resistance
+    name: "公開ハッシュ族の衝突耐性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（公開ハッシュ族の衝突耐性）"]
+    requires: [post-quantum-cryptography.hash]
+  - id: post-quantum-cryptography.existence
+    name: "鳩の巣原理によるSIS解の存在"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（鳩の巣原理によるSIS解の存在）"]
+    requires: [post-quantum-cryptography.sis, post-quantum-cryptography.hash]
+  - id: post-quantum-cryptography.reduction
+    name: "SISからのハッシュ衝突耐性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（SISからのハッシュ衝突耐性）"]
+    requires: [post-quantum-cryptography.collision-resistance, post-quantum-cryptography.existence]
+  - id: post-quantum-cryptography.lift
+    name: "SIS解の格子点への持ち上げ"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（SIS解の格子点への持ち上げ）"]
+    requires: [post-quantum-cryptography.sis, post-quantum-cryptography.full-rank-lattice]
