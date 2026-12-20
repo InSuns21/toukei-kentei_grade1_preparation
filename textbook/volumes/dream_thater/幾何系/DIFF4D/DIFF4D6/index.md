@@ -31,7 +31,7 @@ $$
 <a id="def-diff4d6-complex"></a>
 
 <!-- formal-statement-start -->
-> **定義（ASD変形複体）**
+> **定義（ASD変形複体）**  
 > 閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続 $A$ に対して、随伴束値の滑らかな形式空間上の次の実線形微分作用素の列をASD変形複体と呼ぶ。
 
 $$
@@ -95,7 +95,7 @@ ASD変形複体で最高階に現れるのは通常の外微分です。接続�
 <a id="thm-diff4d6-symbol"></a>
 
 <!-- formal-statement-start -->
-> **定理（ASD変形複体の記号完全性）**
+> **定理（ASD変形複体の記号完全性）**  
 > 閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続に対し、変形複体は楕円複体である。各非零余接ベクトル $\xi$ での二つの主記号は
 
 $$
@@ -170,7 +170,7 @@ $$
 <a id="def-diff4d6-cohomology"></a>
 
 <!-- formal-statement-start -->
-> **定義（ASD変形複体のコホモロジー）**
+> **定義（ASD変形複体のコホモロジー）**  
 > 滑らかなASD接続の変形複体に対し、実ベクトル空間を
 
 $$
@@ -212,7 +212,7 @@ $$
 <a id="def-diff4d6-operator"></a>
 
 <!-- formal-statement-start -->
-> **定義（ゲージ固定ASD線形作用素）**
+> **定義（ゲージ固定ASD線形作用素）**  
 > 閉向き付きRiemann 4多様体上の滑らかなASD接続 $A$ に対し、実線形作用素
 
 $$
@@ -232,7 +232,7 @@ $$
 <a id="thm-diff4d6-fredholm"></a>
 
 <!-- formal-statement-start -->
-> **定理（ゲージ固定ASD作用素の核・余核）**
+> **定理（ゲージ固定ASD作用素の核・余核）**  
 > 閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続に対し、整数 $s\ge1$ のSobolev版の $D_A$ は楕円Fredholm作用素であり、
 
 $$
@@ -332,7 +332,7 @@ $$
 <a id="prop-diff4d6-adjoint-p1"></a>
 
 <!-- formal-statement-start -->
-> **命題（SU(2)随伴束のPontryagin数）**
+> **命題（SU(2)随伴束のPontryagin数）**  
 > 閉向き付き滑らかな4多様体上の滑らかな右主 $SU(2)$ 束 $P$ に対し、基本表現での第二Chern数を $k(P)$ とする。このとき
 
 $$
@@ -385,7 +385,7 @@ $$
 <a id="thm-diff4d6-index"></a>
 
 <!-- formal-statement-start -->
-> **定理（SU(2) ASD変形問題の仮想次元）**
+> **定理（SU(2) ASD変形問題の仮想次元）**  
 > 連結な閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続 $A$ に対し、
 
 $$
@@ -455,7 +455,7 @@ $H_A^2=0$ なら曲率の線形化の余核が零であり、非線形方程式�
 <a id="thm-diff4d6-regular"></a>
 
 <!-- formal-statement-start -->
-> **定理（既約かつ余核零のASD解の局所次元）**
+> **定理（既約かつ余核零のASD解の局所次元）**  
 > 連結な閉向き付きRiemann 4多様体上の滑らかな右主 $SU(2)$ 束の滑らかなASD接続 $A$ が既約で、$H_A^2=0$ とする。整数 $s\ge3$ のSobolev完備化で、$A$ を中心とする十分小さいCoulomb切片内のASD解集合は、$A$ の近傍で滑らかな有限次元多様体である。その実次元は
 
 $$
