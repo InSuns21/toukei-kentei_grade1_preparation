@@ -23,13 +23,13 @@ $1^n$ は長さ $n$ の1の列です。安全性を漸近的に評価するた�
 敵対者の内部計算が量子的であることと、通信路が量子状態を受け付けることは別です。例えば固定関数 $f:\{0,1\}^m\to\{0,1\}^k$ に対しては、次の二通りの窓口を考えます。
 
 - 古典窓口では具体的な $x$ を送信し $f(x)$ を受け取ります。量子敵対者が重ね合わせから入力を選ぶ場合も、この窓口で送られる値は測定済みのビット列です。
-- 量子窓口では応答用の $k$ ビットを別に持ち、[量子問い合わせ](../../QCR/QCR1/index.md#def-qcr1-oracle)の作用を許します。
+- 量子窓口では応答用の $k$ ビットを別に持ち、[量子問い合わせ](../../QCR/QCR1/index.md#def-qcr1-oracle)の作用を許します。$|x,y\rangle$ は入力 $x$ と応答 $y$ の計算基底状態を並べた表記で、$\oplus$ は同じ長さのビット列の排他的論理和です。
 
 $$
 O_f|x,y\rangle=|x,y\oplus f(x)\rangle.
 $$
 
-ここで $|x,y\rangle$ は入力と応答の計算基底状態を並べた表記で、$\oplus$ は同じ長さのビット列の排他的論理和です。同じ関数値を二度加えると打ち消し合います。
+同じ関数値を二度加えると打ち消し合います。
 
 $$
 O_f^2|x,y\rangle=|x,(y\oplus f(x))\oplus f(x)\rangle=|x,y\rangle.
@@ -370,7 +370,7 @@ $$
 \frac{(-1)^{f(0)}|0\rangle+(-1)^{f(1)}|1\rangle}{\sqrt2}.
 $$
 
-[Hadamardゲートの作用](../../QCR/QCR1/index.md#def-qcr1-circuit)を入力部分に適用します。$s_j=(-1)^{f(j)}$（$j=0,1$）とおくと、$H|0\rangle=(|0\rangle+|1\rangle)/\sqrt2$、$H|1\rangle=(|0\rangle-|1\rangle)/\sqrt2$ なので
+[Hadamardゲートの作用](../../QCR/QCR1/index.md#def-qcr1-circuit)を入力部分に適用します。Hadamardゲートを $H$ と書き、$s_j=(-1)^{f(j)}$（$j=0,1$）とおくと、$H|0\rangle=(|0\rangle+|1\rangle)/\sqrt2$、$H|1\rangle=(|0\rangle-|1\rangle)/\sqrt2$ なので
 
 $$
 H\frac{s_0|0\rangle+s_1|1\rangle}{\sqrt2}
