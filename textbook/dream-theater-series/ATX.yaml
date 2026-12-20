@@ -14,11 +14,11 @@ chapters:
     title: "同時配置の凸性"
   - id: ATX3
     path: textbook/volumes/dream_thater/計算系/ATX/ATX3
-    status: planned
+    status: completed
     title: "Gauss付値と係数抽出"
   - id: ATX4
     path: textbook/volumes/dream_thater/計算系/ATX/ATX4
-    status: planned
+    status: completed
     title: "Newton切断付き高さ不等式"
   - id: ATX5
     path: textbook/volumes/dream_thater/計算系/ATX/ATX5
