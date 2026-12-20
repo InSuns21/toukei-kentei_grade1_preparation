@@ -1,0 +1,24 @@
+chapter: PQC3
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC2, NDA3, F0-00E1]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.successive-minima
+    name: "格子の逐次最小値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子の逐次最小値）"]
+    requires: [post-quantum-cryptography.full-rank-lattice, post-quantum-cryptography.lattice-local-finiteness]
+  - id: post-quantum-cryptography.successive-minima-realization
+    name: "逐次最小値を実現する独立ベクトル"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（逐次最小値を実現する独立ベクトル）"]
+    requires: [post-quantum-cryptography.successive-minima]
+  - id: post-quantum-cryptography.successive-minima-volume
+    name: "Euclid球に対する逐次最小値の体積評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Euclid球に対する逐次最小値の体積評価）"]
+    requires: [post-quantum-cryptography.successive-minima-realization, diophantine.minkowski-convex-body-theorem, post-quantum-cryptography.lattice-covolume, linear.gram-schmidt, linear.determinant-multiplicativity]
