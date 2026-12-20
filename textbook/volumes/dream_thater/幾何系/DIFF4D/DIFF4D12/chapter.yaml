@@ -1,0 +1,23 @@
+id: DIFF4D12
+title: "SW Weitzenböck評価・スピノル上界・曲率評価"
+volume: foundations
+status: supplementary
+prerequisites: [DIFF4D11, DIFF4D3, GBG23, GA1]
+official_scope: []
+learning_objectives:
+  - "Weitzenböck公式に二次写像を代入しスカラー恒等式を導ける"
+  - "Laplacianの符号と最大点の性質から一様上界を導ける"
+  - "スピノルの積分評価と共変微分の評価を計算できる"
+  - "Chern類の平方と自己双対曲率から全曲率の上界と解の必要条件を導ける"
+definitions: []
+theorems:
+  - { id: DIFF4D12-PROP-01, name: "SWスピノルのスカラー恒等式" }
+  - { id: DIFF4D12-THM-02, name: "SWスピノルの一様上界" }
+  - { id: DIFF4D12-PROP-03, name: "SWスピノルの積分評価" }
+  - { id: DIFF4D12-PROP-04, name: "SW曲率のL²評価" }
+canonical_examples: [平坦4トーラス, 定数スカラー曲率, Chern数による障害]
+problem_patterns: [DIFF4D12-A1, DIFF4D12-A2, DIFF4D12-A3, DIFF4D12-A4, DIFF4D12-B1, DIFF4D12-B2, DIFF4D12-B3, DIFF4D12-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
