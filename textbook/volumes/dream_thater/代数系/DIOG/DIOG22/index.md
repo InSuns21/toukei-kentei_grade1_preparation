@@ -258,9 +258,9 @@ $2+25=27$ に対応する $P=[2:27]$ の高さ、通常の計数と切断計数�
 
 座標は互いに素で最大値27なので [原始整数座標による射影高さの計算](../DIOG2/index.md#thm-diog2-rational-height) から高さは $\log_2 27$。境界の方程式の値は $2\cdot25\cdot27=1350=2\cdot5^2\cdot3^3$ です。通常計数は重複度をそのまま足すので $\log_2 1350$ です。一方、[切断計数関数](../DIOG18/index.md#def-diog18-truncated-counting) では各重複度を1にするので
 
-$
+$$
 N^{(1)}=\log_2(2\cdot5\cdot3)=\log_2 30.
-$
+$$
 <!-- solution-end -->
 
 <a id="ex-diog22-a03"></a>
