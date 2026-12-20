@@ -1,0 +1,26 @@
+id: DIOG27
+title: "Taylor jet・Hasse微分・算術p-derivation"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG26]
+official_scope: []
+learning_objectives:
+  - "任意の可換環でTaylor jetとHasse微分を計算する"
+  - "Hasse微分の積則と合成の置換則を証明する"
+  - "算術p-derivationの加法則・積則とFrobenius持ち上げの対応を示す"
+  - "算術置換則を整数係数で計算し通常のjetと比較する"
+definitions:
+  - { id: DIOG27-DEF-01, name: "Taylor jet" }
+  - { id: DIOG27-DEF-02, name: "Hasse微分" }
+  - { id: DIOG27-DEF-03, name: "算術p-derivation" }
+theorems:
+  - { id: DIOG27-THM-01, name: "Hasse微分の展開・積則" }
+  - { id: DIOG27-THM-02, name: "Taylor jetの置換則" }
+  - { id: DIOG27-THM-03, name: "算術p-derivationとFrobenius持ち上げ" }
+  - { id: DIOG27-PROP-01, name: "算術p-derivationの置換則" }
+canonical_examples: ["整数環でのTaylor jet","標数3でのHasse微分","p=2の算術p-derivation","算術座標の置換"]
+problem_patterns: [DIOG27-A01, DIOG27-A02, DIOG27-A03, DIOG27-A04, DIOG27-B01, DIOG27-B02, DIOG27-B03, DIOG27-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

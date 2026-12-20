@@ -1,0 +1,41 @@
+chapter: DIOG27
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG26]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.taylor-jet
+    name: "Taylor jet"
+    kind: definition
+    introduction: formal
+    requires: [algebra.polynomial-ring]
+  - id: diophantine-geometry.hasse-derivative
+    name: "Hasse微分"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.taylor-jet]
+  - id: diophantine-geometry.hasse-rules
+    name: "Hasse微分の展開・積則"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.hasse-derivative]
+  - id: diophantine-geometry.taylor-substitution
+    name: "Taylor jetの置換則"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.hasse-rules]
+  - id: diophantine-geometry.p-derivation
+    name: "算術p-derivation"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.witt-low-operations]
+  - id: diophantine-geometry.p-derivation-lift
+    name: "算術p-derivationとFrobenius持ち上げ"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.p-derivation]
+  - id: diophantine-geometry.p-derivation-substitution
+    name: "算術p-derivationの置換則"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.p-derivation-lift, diophantine-geometry.hasse-rules]

@@ -1,7 +1,7 @@
 # DREAM THEATER Diophantine幾何・高さ理論 I–IV 計画
 
 構成確定日: 2026-12-15 JST
-状態: 実装進行中（DIOG1–26実装、DIOG27–28予定）
+状態: 全28講の本文実装（系列横断監査・最終検証が残るため plans_progress を維持）
 系列ID: DIOG（[系列manifest](../dream-theater-series/DIOG.yaml)）
 講数: **全28講（DIOG1–DIOG28）**
 
