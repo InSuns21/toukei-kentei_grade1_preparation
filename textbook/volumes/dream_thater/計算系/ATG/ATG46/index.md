@@ -455,7 +455,11 @@ $E'(g)=a-b\lambda^2\ln D/g^2$、$E''(g)=2b\lambda^2\ln D/g^3>0$。従って $g=\
 <!-- solution-start -->
 **詳細解答**
 
-[反復による距離損失の消失](#lem-atg46-repeat) の証明に従い、$L-X_n/n\le (L^2-(X_n/n)^2)/L$。期待値を取って $n$ 倍すると全損失は $\sqrt n/L$ 以下。[表示格子の距離公理と相対法則の連続性](../ATG42/index.md#thm-atg42-metric) を適用します。部分距離の総和は端点間の距離以上なので、部分損失の総和は全損失以下です。一つの期待損失 $\delta$ に対し $(n/4)\delta\le\sqrt n/L$。従って $\delta\le4/(L\sqrt n)$。テストの法則が $n$ に依存しないなら $\delta=0$ です。
+[反復による距離損失の消失](#lem-atg46-repeat) の証明に従い、$L-X_n/n\le (L^2-(X_n/n)^2)/L$。期待値を取って $n$ 倍すると全損失は $\sqrt n/L$ 以下。
+
+[表示格子の距離公理と相対法則の連続性](../ATG42/index.md#thm-atg42-metric) を適用します。部分距離の総和は端点間の距離以上なので、部分損失の総和は全損失以下です。
+
+一つの期待損失 $\delta$ に対し $(n/4)\delta\le\sqrt n/L$。従って $\delta\le4/(L\sqrt n)$。テストの法則が $n$ に依存しないなら $\delta=0$ です。
 <!-- solution-end -->
 
 <a id="ex-atg46-b03"></a>
