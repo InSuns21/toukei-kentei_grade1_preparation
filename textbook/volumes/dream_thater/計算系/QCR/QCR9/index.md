@@ -1,10 +1,26 @@
 # QCR9 量子暗号の可能性と不可能性
 
-[QCR7の鍵配送の理想出力との距離](../QCR7/index.md#thm-qcr7-compose)では、二人が協力し、第三者に鍵を知られないことを目指しました。二人のうち一方が不正を行う場合にも、量子通信だけで任意の暗号機能を実現できるのでしょうか。ここでは「隠しておき、後で変更できないようにする」という要求が、量子状態の精製と衝突する理由を調べます。すべての系は有限次元です。
+[QCR7の鍵配送の理想出力との距離](../QCR7/index.md#thm-qcr7-compose)では、二人が協力し、第三者に鍵を知られないことを目指しました。二人のうち一方が不正を行う場合にも、量子通信だけで任意の暗号機能を実現できるのでしょうか。ここでは「隠しておき、後で変更できないようにする」という要求が、量子状態の[精製](../../../応用系/QINF/QINF4/index.md#def-qinf4-purification)と衝突する理由を調べます。すべての系は有限次元です。
 
 ## 1. 値を隠すことと値を固定すること
 
-紙にビットを書き、封筒に入れてBobへ渡す操作を考えます。開封前にはBobが値を知れず、Aliceも開封時に値を変えられないことを目指します。量子系では封筒の代わりにBobの受信系を用います。開示の検査には二値の [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) を使います。受理に対応する効果を $V_b$ とすると、状態 $\sigma$ の受理確率は $\operatorname{Tr}(V_b\sigma)$ です。拒否の効果は $I-V_b$ です。
+紙にビットを書き、封筒に入れてBobへ渡す操作を考えます。開封前にはBobが値を知れず、Aliceも開封時に値を変えられないことを目指します。量子系では封筒の代わりにBobの受信系を用います。開示の検査には二値の [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) を使います。開示するビットを $b\in\{0,1\}$ とし、受理に対応する効果を $V_b$ とします。状態 $\sigma$ の受理確率は
+
+$$
+\Pr(\text{受理})=\operatorname{Tr}(V_b\sigma)
+$$
+
+です。$I$ を検査対象の全空間の恒等作用素とすると、拒否の効果は $I-V_b$ です。
+
+二値POVMの条件は
+
+$$
+0\le V_b\le I
+$$
+
+であり、これは受理・拒否の両効果が非負であることを表します。
+
+値を隠すコミット段階と値を宣言する開示段階を持つ手続きをビットコミットメントと呼びます。以下、$|\psi_b\rangle$ は単位ベクトルで、対応する[純粋密度演算子](../../../応用系/QINF/QINF2/index.md#def-qinf2-pure-mixed)は外積 $|\psi_b\rangle\langle\psi_b|$ です。Bobだけに見える状態はAliceの系を消去する[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)で得ます。開示時に正直な準備を受理できるかを正当性、Bobが開示前の値を知れないかを秘匿性、Aliceが開示値を後から選べないかを束縛性として区別します。
 
 <a id="def-qcr9-commitment"></a>
 
@@ -38,9 +54,37 @@ $$
 \qquad V_b=|\psi_b\rangle\langle\psi_b|
 $$
 
-とします。$V_b$ は射影で固有値0,1を持ち、正規化された準備の受理確率は1です。Bobの状態は $|b\rangle\langle b|$ なので差の固有値は $1,-1$、秘匿性誤差は1です。
+とします。計算基底の各ベクトルは単位長なので準備も単位長です。$V_b$ は $|\psi_b\rangle$ 方向への直交射影で、その方向に固有値1、直交補空間に固有値0を持ちます。従って二値POVMの受理効果になり、正直な準備の正当性は
 
-一方、任意の不正コミットでBobの状態を $\sigma_B$ とすれば、Aliceがどの開示操作をしてもBobの周辺状態は変わりません。射影の順序関係から
+$$
+\operatorname{Tr}(V_b|\psi_b\rangle\langle\psi_b|)=\langle\psi_b|V_b|\psi_b\rangle=1
+$$
+
+です。[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)でAlice側の外積のトレースを取ると
+
+$$
+\rho_b=\operatorname{Tr}(|0\rangle\langle0|)\,|b\rangle\langle b|=|b\rangle\langle b|.
+$$
+
+Bobの計算基底 $(|0\rangle,|1\rangle)$ では差 $\rho_0-\rho_1$ は対角成分 $1,-1$ の自己共役行列です。[有限次元トレースノルム](../../../応用系/QINF/QINF10/index.md#def-qinf10-trace-norm)は自己共役行列の固有値の絶対値の和なので、
+
+$$
+T(\rho_0,\rho_1)=\tfrac12(|1|+|-1|)=1.
+$$
+
+従って秘匿性誤差は1です。
+
+一方、任意の不正コミット後の全系の状態を $\sigma_{AB}$、そのBob側の縮約状態を $\sigma_B$ とします。開示前のAliceの局所操作は、中止も含めた全結果ではトレースを保存する[量子チャネル](../../../応用系/QINF/QINF7/index.md#def-qinf7-channel)です。局所操作を $\sigma_A\mapsto\sum_i K_i\sigma_AK_i^\dagger$ と表すKraus作用素を $K_i$ とすれば、[Kraus表示とチャネル](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp)より $\sum_i K_i^\dagger K_i=I$ です。$\dagger$ は随伴です。開示値を固定したときもBob上の任意の効果 $W$ の確率は
+
+$$
+\begin{aligned}
+&\sum_i\operatorname{Tr}[(I\otimes W)(K_i\otimes I)\sigma_{AB}(K_i^\dagger\otimes I)]\\
+&=\operatorname{Tr}[(\sum_i K_i^\dagger K_i\otimes W)\sigma_{AB}]\\
+&=\operatorname{Tr}[(I\otimes W)\sigma_{AB}].
+\end{aligned}
+$$
+
+よってBobの周辺状態は変わりません。中止した枝は受理に数えません。$I_A\otimes|b\rangle\langle b|-V_b=(I_A-|0\rangle\langle0|)\otimes|b\rangle\langle b|$ は非負なので、
 
 $$
 V_b\le I_A\otimes|b\rangle\langle b|,
@@ -62,7 +106,16 @@ $$
 
 Aliceが乱数を選び、結果を捨てる代わりに補助系に保存すると、Bobの観測する混合状態は変わらず、Aliceはより大きな純粋状態を保持できます。[精製](../../../応用系/QINF/QINF4/index.md#def-qinf4-purification)で学んだ自由度がここで重要になります。
 
-たとえば $|\psi_0\rangle=(|00\rangle+|11\rangle)/\sqrt2$、$|\psi_1\rangle=(|10\rangle+|01\rangle)/\sqrt2$ とします。添字の順序は $A,B$ です。どちらもAliceを部分トレースすると交差項が消え、Bobの状態は $I_B/2$ です。Aliceだけにビット反転 $X$ を適用すると $|\psi_0\rangle$ は $|\psi_1\rangle$ に変わります。Bobが値を識別できないことが、Aliceの変更を許す構造につながっています。
+たとえば $|\psi_0\rangle=(|00\rangle+|11\rangle)/\sqrt2$、$|\psi_1\rangle=(|10\rangle+|01\rangle)/\sqrt2$ とします。添字の順序は $A,B$ です。[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)ではAlice側の異なる基底の外積に対して $\operatorname{Tr}(|0\rangle\langle1|)=0$ となるため交差項が消えます。どちらもBobの状態は $I_B/2$ です。
+
+ビット反転作用素 $X$ は $X|0\rangle=|1\rangle$、$X|1\rangle=|0\rangle$ とするユニタリです。Aliceだけに適用すると
+
+$$
+(X\otimes I_B)|\psi_0\rangle
+=(|10\rangle+|01\rangle)/\sqrt2=|\psi_1\rangle.
+$$
+
+Bobが値を識別できないことが、Aliceの変更を許す構造につながっています。
 
 <a id="thm-qcr9-no-go"></a>
 
@@ -87,7 +140,7 @@ Bobの二つの状態が同じなら、両者の精製はAlice側のユニタリ
 
 完全秘匿性より $\rho_0=\rho_1=\rho$ です。$B$ の正規直交固有基底 $|j\rangle_B$ を取り、正の固有値を $\lambda_1,\ldots,\lambda_s$ とします。二つの純粋状態は同じ $\rho$ の精製です。[同一縮約を持つ精製の等長写像による関係](../../../応用系/QINF/QINF4/index.md#thm-qinf4-isometric-freedom)を、補助系を $A$、対象系を $B$ として適用します。
 
-具体的には $|a_{bj}\rangle_A=(I_A\otimes\langle j|_B)|\psi_b\rangle/\sqrt{\lambda_j}$ と置くと、縮約状態の行列要素から
+具体的には $j$ を正の固有値の番号として、$|a_{bj}\rangle_A=(I_A\otimes\langle j|_B)|\psi_b\rangle/\sqrt{\lambda_j}$ と置きます。分母は正です。$i,j$ はBobの固有基底の番号、$b$ はコミット値のまま固定します。部分トレースの[係数による縮約表示](../../../応用系/QINF/QINF3/index.md#eq-qinf3-coefficient-reduction)より、$\langle j|\rho_b|i\rangle=\sqrt{\lambda_i\lambda_j}\langle a_{bi}|a_{bj}\rangle$ です。固有基底では $\langle j|\rho|i\rangle=\lambda_i\mathbf1_{i=j}$（$\mathbf1_{i=j}$ は一致時1、それ以外0）なので
 
 $$
 \langle a_{bi}|a_{bj}\rangle
@@ -133,7 +186,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-補助系を必要なら $B$ の次元以上に拡大し、正直な状態と検査を同じ埋込みで拡張します（追加系は検査で無視してよい）。[Fuchs–van de Graaf不等式](../../../応用系/QINF/QINF11/index.md#thm-qinf11-fvdg)の平方根忠実度 $f$ に対する下界より
+補助系が小さい場合はAliceに固定単位ベクトルの追加系をテンソル積し、Alice側の次元を $B$ の次元以上にします。正直な検査は追加系を無視するので受理効果は元の効果と追加系の恒等作用素のテンソル積です。局所変換後、追加系は開示時に捨てても同じ検査確率になります。
+
+[平方根忠実度と二乗忠実度](../../../応用系/QINF/QINF11/index.md#def-qinf11-fidelity)の記法に従い、平方根版を $f\in[0,1]$、二乗版を $F=f^2$ とします。[Fuchs–van de Graaf不等式](../../../応用系/QINF/QINF11/index.md#thm-qinf11-fvdg)の平方根忠実度 $f$ に対する下界より
 
 $$
 f(\rho_0,\rho_1)\ge1-T(\rho_0,\rho_1)\ge1-\varepsilon.
@@ -152,7 +207,13 @@ $$
 受理効果 $V_1$ による確率差は [トレース距離の測定特徴づけ](../../../応用系/QINF/QINF11/index.md#thm-qinf11-operational-distance) でこの値以下です。従って、0をコミットしてから $U$ を適用する開示1では $p_1\ge1-\eta-\sqrt{2\varepsilon-\varepsilon^2}$、そのままの開示0では $p_0\ge1-\eta$ です。足せば主張を得ます。
 <!-- proof-end -->
 
-たとえば $\varepsilon=0.01,\eta=0$ では $\sqrt{0.0199}\simeq0.1411$ なので、束縛性誤差は少なくとも約0.859です。秘匿性と束縛性をともに小さくすることはできません。ここで証明したのは指定した純粋状態模型での核心です。一般の対話的プロトコルを扱うには、古典乱数や測定を可逆操作に置き換え、通信記録や環境も含めた状態で秘匿性と開示戦略を定式化する必要があります。[Mayers (1997)](https://doi.org/10.1103/PhysRevLett.78.3414) と [Lo–Chau (1997)](https://doi.org/10.1103/PhysRevLett.78.3410) はその一般的な不可能性の原典です。
+[束縛性の定義](#def-qcr9-commitment)の上限と照合すると
+
+$$
+\delta\ge\max\{0,1-2\eta-\sqrt{2\varepsilon-\varepsilon^2}\}.
+$$
+
+たとえば $\varepsilon=0.01,\eta=0$ では根号は $\sqrt{0.0199}\simeq0.1411$ なので、束縛性誤差は少なくとも約0.859です。秘匿性と束縛性をともに小さくすることはできません。ここで証明したのは指定した純粋状態模型での核心です。一般の対話的プロトコルを扱うには、古典乱数や測定を可逆操作に置き換え、通信記録や環境も含めた状態で秘匿性と開示戦略を定式化する必要があります。[Mayers (1997)](https://doi.org/10.1103/PhysRevLett.78.3414) と [Lo–Chau (1997)](https://doi.org/10.1103/PhysRevLett.78.3410) はその一般的な不可能性の原典です。
 
 ## 3. 仮定を変更すると何が変わるか
 
@@ -169,7 +230,7 @@ $$
 
 ## 4. 選択的転送と認証の境界
 
-二者計算では、一方が二つの値を提供し、他方が片方だけを取得する機能も欲しくなります。取得者の選択を提供者から隠し、同時に未選択値を取得者から隠すことが要求されます。
+二者計算では、一方が二つの値を提供し、他方が片方だけを取得する機能も欲しくなります。取得者の選択を提供者から隠し、同時に未選択値を取得者から隠すことが要求されます。この機能を選択的転送と呼びます。
 
 <a id="def-qcr9-ot"></a>
 
@@ -183,7 +244,7 @@ $$
 **定義の確認**：入力 $(0,1)$ と選択1なら受信者の出力は1です。送信者への出力は空なので選択0のときとも同じです。受信者の選択と出力が $(1,1)$ の場合、送信者の対は $(0,1)$ と $(1,1)$ のどちらでも同じ応答になります。機能への一度の入力からは $r_0$ は返りません。ただし入力に相関があれば未選択値を推測できる場合があり、機能が追加情報を返さないという条件と区別します。
 <!-- definition-example-end -->
 
-選択的転送（oblivious transfer、OT）を理想資源として使うと、コミットメントを構成できます。従って、OTを実現するという主張には、どの追加仮定で不可能性の議論を回避するのかが必要です。以下では理想資源を含む古典プロトコルについて、先ほどと同じ正当性・秘匿性・束縛性の誤差を用います。古典記録の秘匿性は記録分布が同一であることによって確認します。
+選択的転送（oblivious transfer、OT）を理想資源として使うと、コミットメントを構成できます。従って、OTを実現するという主張には、どの追加仮定で不可能性の議論を回避するのかが必要です。以下では理想資源を含む古典プロトコルについて、先ほどの[正当性・秘匿性・束縛性](#def-qcr9-commitment)と同じ誤差の規約を用います。古典記録の秘匿性は記録分布が同一であることによって確認します。ビットの排他的論理和 $u\oplus v$ は $u+v$ を2で割った余りであり、同じビットを二回足すと0になります。
 
 <a id="thm-qcr9-ot-commit"></a>
 
@@ -232,7 +293,14 @@ $$
 
 量子状態を認証するには、受信者が受理したときに入力状態（外部の参照系との相関を含む）が保たれることを目指します。例えば計算基底を測定し、その結果を古典認証するだけでは、入力 $(|0\rangle+|1\rangle)/\sqrt2$ は確率半分ずつの混合状態 $I/2$ になり、元の状態を保ちません。実際、元の状態への射影を測ると受理確率は1から $1/2$ に変わります。
 
-一方、計算基底を入れ替える $X$ と、$|1\rangle$ の符号を反転する $Z$ を考えます。ランダムなビット反転 $X^a$ と位相反転 $Z^b$ を使った量子暗号化では、$a,b$ が独立公平なら1量子ビットの平均状態は $I/2$ になります。
+一方、計算基底でのビット反転 $X$ と位相反転 $Z$ の行列を、基底への作用から
+
+$$
+X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+$$
+
+とします。右から先に作用させる約束で、鍵ビット $a,b$ による暗号化を $P=X^aZ^b$ と書きます。ここでは $b$ はコミット値ではなく位相反転の鍵ビットです。$a,b$ が独立公平なら1量子ビットの平均状態は $I/2$ になります（[演習B03](#qcr9-b03)）。
 
 しかし暗号文に $X$ が作用すると、復号後は位相を除いて入力に $X$ が作用した状態になり、改変を検出する機構がありません。秘密性と認証は別の要求です。
 
@@ -251,7 +319,15 @@ $|\psi_0\rangle=(|00\rangle+|11\rangle)/\sqrt2$ と $|\psi_1\rangle=(|00\rangle-
 <!-- solution-start -->
 **詳細解答**
 
-各密度演算子は対角項 $|00\rangle\langle00|/2,|11\rangle\langle11|/2$ と符号の異なる交差項から成ります。Alice側の部分トレースで交差項は $\langle1|0\rangle=0$ により消え、どちらも $\rho_B=I/2$。従って完全秘匿性です。$Z_A=\operatorname{diag}(1,-1)$ を適用すると前者の第2項だけが負になり後者になります。
+二つの密度演算子を展開すると
+
+$$
+|\psi_b\rangle\langle\psi_b|
+=\tfrac12(|00\rangle\langle00|+|11\rangle\langle11|)
++\tfrac{(-1)^b}{2}(|00\rangle\langle11|+|11\rangle\langle00|).
+$$
+
+ここで $b=0,1$ は前者・後者の番号です。[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)でAlice側の交差項は $\langle1|0\rangle=0$ により消えます。どちらも $\rho_B=I/2$ なので[完全秘匿性](#def-qcr9-commitment)が成り立ちます。第5節の位相反転 $Z_A$ はAliceの $|0\rangle$ を保ち $|1\rangle$ の符号を反転するため、前者の第2項だけが負になり後者になります。
 <!-- solution-end -->
 
 <a id="qcr9-a02"></a>
@@ -335,7 +411,7 @@ $\varepsilon=0.04,\eta=0.01$ のとき束縛性誤差の下界を求めてくだ
 <!-- solution-start -->
 **詳細解答**
 
-まず交差項が消えることを確認します。
+まず交差項が消えることを確認します。$\bar v$ は $v$ の複素共役で、$\operatorname{diag}(x,y)$ は対角成分が $x,y$ の行列です。
 
 $$
 \rho+Z\rho Z=\operatorname{diag}(2u,2(1-u)).
@@ -343,10 +419,14 @@ $$
 
 残りの二項の和はこの対角行列を $X$ で共役した $\operatorname{diag}(2(1-u),2u)$。四項の和は $2I$ なので平均は $I/2$ です。
 
-鍵 $P=X^aZ^b$ で復号すると改変の作用は
+鍵 $P=X^aZ^b$ の逆は随伴 $P^\dagger=Z^bX^a$ です。行列積から $X^2=Z^2=I$、$ZX=-XZ$ なので、暗号化の後に $X$ が作用して復号する場合、
 
 $$
-P^\dagger XP=(-1)^bX.
+\begin{aligned}
+P^\dagger XP
+&=Z^b X^a X X^a Z^b\\
+&=Z^b X Z^b=(-1)^b X.
+\end{aligned}
 $$
 
 密度演算子の共役では符号が消えるため、復号後は $X\rho X$ です。例えば $|0\rangle$ は $|1\rangle$ へ変わり、追加の検査がなければ受理されてしまいます。
@@ -363,9 +443,16 @@ $|\psi_0\rangle=\sqrt{0.6}|00\rangle+\sqrt{0.4}|11\rangle$、$|\psi_1\rangle=\sq
 <!-- solution-start -->
 **詳細解答**
 
-縮約はそれぞれ $\operatorname{diag}(0.6,0.4)$ と $\operatorname{diag}(0.4,0.6)$。差の固有値は $0.2,-0.2$ なので距離は $0.2$ です。
+[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)で交差項が消え、係数の絶対値の二乗がBobの計算基底での対角成分になります。
 
-正直な0を準備すると開示0の受理確率は1です。開示1の射影確率は内積の二乗です。
+$$
+\rho_0=\operatorname{diag}(0.6,0.4),\qquad
+\rho_1=\operatorname{diag}(0.4,0.6).
+$$
+
+ここで $\operatorname{diag}(u,v)$ は対角成分が $u,v$ の行列です。差の固有値は $0.2,-0.2$ なので[トレース距離](../../../応用系/QINF/QINF11/index.md#def-qinf11-trace-distance)は $(0.2+0.2)/2=0.2$ です。
+
+正直な0を準備すると開示0の受理確率は1です。開示1の射影確率は[射影の測定確率](../../../応用系/QINF/QINF2/index.md#prop-qinf2-trace-born)による内積の絶対値の二乗です。直交する計算基底の交差項が消えるため、内積は $\sqrt{0.6}\sqrt{0.4}+\sqrt{0.4}\sqrt{0.6}$ です。
 
 $$
 p_1=|2\sqrt{0.24}|^2=0.96.

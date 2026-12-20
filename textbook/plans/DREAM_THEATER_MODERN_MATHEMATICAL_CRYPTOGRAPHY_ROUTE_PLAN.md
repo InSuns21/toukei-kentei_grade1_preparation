@@ -1,6 +1,6 @@
 # DREAM THEATER 現代数理暗号理論：横断履修ルート（全106講）
 
-2026-12-09 設計確定。MCRは完了、QCRは進行中。各系列の進捗は個別PLAN・manifestを参照。学部後半から修士課程・博士初期の研究講読へ。安全性の定義・帰着・数学的構成・具体的評価を自力で再現する。既存章は新規講数に計上しない。各独立科目が本文・証明・演習を所有し、本PLANは履修接続と総合到達判定を担当する。
+2026-12-09 設計確定。MCR・QCRは完了。各系列の進捗は個別PLAN・manifestを参照。学部後半から修士課程・博士初期の研究講読へ。安全性の定義・帰着・数学的構成・具体的評価を自力で再現する。既存章は新規講数に計上しない。各独立科目が本文・証明・演習を所有し、本PLANは履修接続と総合到達判定を担当する。
 
 | 系列 | 正本PLAN | 新規講数 | ID |
 |---|---|---:|---|
@@ -8,7 +8,7 @@
 | PQC | [耐量子計算機暗号](../plans_progress/DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
 | ZKP | [ゼロ知識証明・証明システム](DREAM_THEATER_ZERO_KNOWLEDGE_PROOF_SYSTEMS_PLAN.md) | 16 | ZKP1–ZKP16 |
 | MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |
-| QCR | [量子暗号理論](../plans_progress/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 10 | QCR1–QCR10 |
+| QCR | [量子暗号理論](../plan_done/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 10 | QCR1–QCR10 |
 | 合計 | 5系列・7部 | 106 | |
 
 MCR I/II/III は12+8+20講。PQC20、ZKP16、MPC20、QCR10。講数は現行設計で確定し、執筆時に非自明な証明責務が増える場合のみ理由を記録し再設計する。
