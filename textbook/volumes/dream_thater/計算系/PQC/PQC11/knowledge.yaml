@@ -28,7 +28,7 @@ concepts:
     introduction: formal
     introduction_aliases: ["定理（復号失敗確率の分散評価）"]
     requires: ["post-quantum-cryptography.correctness"]
-  - id: post-quantum-cryptography.hash
+  - id: post-quantum-cryptography.subset-sum-hash
     name: "ランダム行列による部分和の一様近似"
     kind: theorem
     introduction: formal
@@ -39,4 +39,4 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（判定LWEからのIND-CPA安全性帰着）"]
-    requires: ["post-quantum-cryptography.regev","post-quantum-cryptography.indcpa","post-quantum-cryptography.hash","post-quantum-cryptography.lwe-decision"]
+    requires: ["post-quantum-cryptography.regev","post-quantum-cryptography.indcpa","post-quantum-cryptography.subset-sum-hash","post-quantum-cryptography.lwe-decision"]
