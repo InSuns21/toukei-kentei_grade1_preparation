@@ -551,7 +551,7 @@ $$
 =\frac{e^{-s}}2.
 $$
 
-最後の積分は部分積分で $[-ue^{-u}]_0^\infty+\int_0^\infty e^{-u}du=1$ です。[尾積分による距離公式](../ATG42/index.md#ref-atg42-tail-distance) から、低温距離二乗は $2\int_0^\infty e^{-s}ds=2$。交点は $s_*=\ln(\sqrt n/2)\ge0$。欠損一方向の積分は $\int_0^{s_*}n^{-1/2}ds+\int_{s_*}^\infty e^{-s}/2\,ds=(1+s_*)/\sqrt n$ 以下です。二方向を足して2倍すると差は $4(1+\ln(\sqrt n/2))/\sqrt n$ 以下で0へ収束します。一定の誤差を全正半直線に積分するのではなく低温の尾で切ることが重要です。
+最後の積分は部分積分で $[-ue^{-u}]_0^\infty+\int_0^\infty e^{-u}du=1$ です。[二次距離の尾積分表示](../ATG42/index.md#ref-atg42-tail-distance) を使うと、低温距離二乗は $2\int_0^\infty e^{-s}ds=2$。交点は $s_*=\ln(\sqrt n/2)\ge0$。欠損一方向の積分は $\int_0^{s_*}n^{-1/2}ds+\int_{s_*}^\infty e^{-s}/2\,ds=(1+s_*)/\sqrt n$ 以下です。二方向を足して2倍すると差は $4(1+\ln(\sqrt n/2))/\sqrt n$ 以下で0へ収束します。一定の誤差を全正半直線に積分するのではなく低温の尾で切ることが重要です。
 <!-- solution-end -->
 
 <a id="ex-atg46-b04"></a>
