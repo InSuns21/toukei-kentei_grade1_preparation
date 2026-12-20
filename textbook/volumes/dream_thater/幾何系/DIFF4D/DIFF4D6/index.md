@@ -216,7 +216,7 @@ $\xi\ne0$ で各係数を一意に回収できるため可逆です。よって 
 
 ここで閉多様体上の滑らかな係数の楕円微分作用素のFredholm定理を外部入力とします。対応するSobolev空間間の像は閉じ、核と余核は有限次元です。核および形式随伴の弱い核は滑らかで、余核は形式随伴の核と同一視できます。DIFF4D4の楕円正則性と同じく、一般のベクトル束上の楕円解析が必要です（Donaldson–Kronheimer, The Geometry of Four-Manifolds, §4.2）。
 
-まず $a\in\ker d_A^+$ を滑らかとします。[DIFF4D4の軌道と直交分解](../DIFF4D4/index.md#ex-diff4d4-b2) により $a=d_Au+b$、$d_A^*b=0$ と分解できます。滑らかな右辺から楕円正則性で $u,b$ も滑らかです。複体条件により $d_A^+b=d_A^+a-d_A^+d_Au=0$ なので $b\in\ker D_A$ です。同じ類を表す二つの切片上の代表の差が $d_Au$ なら
+まず $a\in\ker d_A^+$ を滑らかとします。[DIFF4D4の演習B2](../DIFF4D4/index.md#ex-diff4d4-b2) のゲージ軌道成分の分離により $a=d_Au+b$、$d_A^*b=0$ と分解できます。滑らかな右辺から楕円正則性で $u,b$ も滑らかです。複体条件により $d_A^+b=d_A^+a-d_A^+d_Au=0$ なので $b\in\ker D_A$ です。同じ類を表す二つの切片上の代表の差が $d_Au$ なら
 
 $$
 0=(d_A^*d_Au,u)_2=\|d_Au\|_2^2
@@ -240,7 +240,7 @@ $$
 
 従ってこの和が零であることは各項が零であることと同値です。第一の核は $H_A^0$ です。第二の核は $H_A^2$ の直交代表になります。
 
-その理由を確かめるため、任意の滑らかな $\eta\in\Omega^{2,+}$ に対して $(0,\eta)$ を閉じた像 $\operatorname{im}D_A$ とその直交補へ分解します。
+その理由を確かめるため、任意の滑らかな $\eta\in\Omega^{2,+}$ に対して $(0,\eta)$ を閉じた像 $\operatorname{im}D_A$ とその直交補へ分解します。この分解には[閉部分空間への射影と直交分解](../../../解析系/F0/F0-02C1A/index.md#thm-f0-02c1a-orthogonal-decomposition)を用います。値域の実Hilbert空間は $L^2$ で、Fredholm性によって像は閉じています。
 
 直交補の元 $(u',\eta')$ は上で見た通り
 
@@ -364,7 +364,7 @@ $$
 =8k(P)-\frac32(\chi(M)+\sigma(M)).
 $$
 
-[4次元多様体のEuler標数と符号数の関係](../../TOP4D/TOP4D1/index.md#prop-top4d1-signature-relations) より、連結性とPoincaré双対性を使い
+[4次元多様体のEuler標数と符号数の関係](../../TOP4D/TOP4D1/index.md#prop-top4d1-signature-relations) より、連結性と[Poincaré双対性](../../ATOP/ATOP36/index.md#thm-atop36-poincare-duality)（整数係数の同型から階数を比較）を使い
 
 $$
 \chi=2-2b_1+b_2^++b_2^-,
