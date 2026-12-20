@@ -86,11 +86,11 @@ chapters:
     title: "Nevanlinnaの第一主要定理：Jensen公式、特性関数と局所計数"
   - id: DIOG21
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG21
-    status: planned
+    status: completed
     title: "第二主要定理の三点版と切断計数：対数微分の評価・例外半径と算術辞書"
   - id: DIOG22
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG22
-    status: planned
+    status: completed
     title: "Vojtaの予想群：有理点・有界次数・例外集合、三標点直線と一般型への特殊化"
   - id: DIOG23
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG23
