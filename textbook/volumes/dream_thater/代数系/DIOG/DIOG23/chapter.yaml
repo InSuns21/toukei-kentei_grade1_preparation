@@ -1,0 +1,23 @@
+id: DIOG23
+title: "p-typical Witt多項式とghost座標"
+volume: foundations
+status: supplementary
+prerequisites: [RNG4, FLD3, COMB2]
+official_scope: []
+learning_objectives:
+  - "Witt多項式の最初の三つを計算する"
+  - "ghost座標の逆算をpが可逆な環で証明する"
+  - "長さ2・3の和と積を導出する"
+  - "長さ2の整数係数性と長さ3の具体計算を確認する"
+definitions:
+  - { id: DIOG23-DEF-01, name: "p-typical Witt多項式" }
+  - { id: DIOG23-DEF-02, name: "ghost写像" }
+theorems:
+  - { id: DIOG23-PROP-01, name: "pが可逆な環でのghost座標の復元" }
+  - { id: DIOG23-PROP-02, name: "長さ2・3のWitt演算公式" }
+canonical_examples: ["p=2の三座標","p=3の加法","長さ3の積"]
+problem_patterns: [DIOG23-A01, DIOG23-A02, DIOG23-A03, DIOG23-A04, DIOG23-B01, DIOG23-B02, DIOG23-B03, DIOG23-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

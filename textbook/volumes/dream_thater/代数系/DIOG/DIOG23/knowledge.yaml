@@ -1,0 +1,26 @@
+chapter: DIOG23
+scope: dream-theater
+coverage: complete
+prerequisites: [RNG4, FLD3, COMB2]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.p-typical-witt-polynomial
+    name: "p-typical Witt多項式"
+    kind: definition
+    introduction: formal
+    requires: [algebra.polynomial-ring]
+  - id: diophantine-geometry.witt-ghost-map
+    name: "ghost写像"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.p-typical-witt-polynomial]
+  - id: diophantine-geometry.witt-ghost-inverse
+    name: "pが可逆な環でのghost座標の復元"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.witt-ghost-map]
+  - id: diophantine-geometry.witt-low-operations
+    name: "長さ2・3のWitt演算公式"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.witt-ghost-inverse]

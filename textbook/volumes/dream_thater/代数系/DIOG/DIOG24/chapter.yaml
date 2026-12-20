@@ -1,0 +1,26 @@
+id: DIOG24
+title: "Witt環の整数係数性と関手性"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG23]
+official_scope: []
+learning_objectives:
+  - "ghost写像の単射性とp倍写像の関係を証明する"
+  - "冪合同とghost像の合同判定を証明する"
+  - "普遍Witt演算の整数係数性を任意の長さで証明する"
+  - "Witt環の公理と関手性・切断を証明する"
+  - "有限体の長さ2の例でghost座標が失う情報を説明する"
+definitions:
+  - { id: DIOG24-DEF-01, name: "切断Witt環" }
+theorems:
+  - { id: DIOG24-THM-01, name: "ghost写像の単射性" }
+  - { id: DIOG24-LEM-01, name: "冪による合同の持ち上げ" }
+  - { id: DIOG24-THM-02, name: "ghost像の合同判定" }
+  - { id: DIOG24-THM-03, name: "Witt演算の整数係数性" }
+  - { id: DIOG24-THM-04, name: "Witt環の環構造と関手性" }
+canonical_examples: ["整数環のghost像","W_2(F_2)とZ/4Z","W_2(F_p)とZ/p^2Z"]
+problem_patterns: [DIOG24-A01, DIOG24-A02, DIOG24-A03, DIOG24-A04, DIOG24-B01, DIOG24-B02, DIOG24-B03, DIOG24-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

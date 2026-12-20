@@ -23,3 +23,5 @@
 20. [DIOG20 Nevanlinnaの第一主要定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG20/index.md)
 21. [DIOG21 Nevanlinnaの第二主要定理と切断計数](textbook/volumes/dream_thater/代数系/DIOG/DIOG21/index.md)
 22. [DIOG22 Vojtaの予想群と算術の第二主要定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG22/index.md)
+23. [DIOG23 p-typical Witt多項式とghost座標](textbook/volumes/dream_thater/代数系/DIOG/DIOG23/index.md)
+24. [DIOG24 Witt環の整数係数性と関手性](textbook/volumes/dream_thater/代数系/DIOG/DIOG24/index.md)
