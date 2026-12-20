@@ -2,7 +2,7 @@ id: "ATG49"
 title: "境界円の第一変分と内在的エネルギー：変分・境界項を計算"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG48","ATG47","ATG43","ATG42","ATG41","AMECH3"]
+prerequisites: ["ATG48","ATG47","ATG43","ATG42","ATG41","AMECH3","VC4"]
 official_scope: []
 learning_objectives: ["境界近傍の三つの一様評価と接錐速度を導く","Laurent配列の周波数・角度局所化と回収を導く","尾積分の一次・二次モーメントから二つの第一変分を導く","完備化・共形不変性・積・被覆を照合する","穴の挿入費用と対称比較を導く"]
 definitions: [{"id":"ATG49-DEF-01","name":"内向き境界速度"}]

@@ -41,10 +41,10 @@ concepts:
     introduction_aliases: ["補題（平坦空間への極限比較）"]
     requires: ["arithmetic-tensor.intrinsic-hole-energy","arithmetic-tensor.collar-estimate","arithmetic-tensor.w-flat-interpolation"]
   - id: arithmetic-tensor.surface-reflection
-    name: "反射公式"
+    name: "閉曲面輸送エネルギーの反射公式"
     kind: theorem
     introduction: formal
-    introduction_aliases: ["定理（反射公式）"]
+    introduction_aliases: ["定理（閉曲面輸送エネルギーの反射公式）"]
     requires: ["arithmetic-tensor.surface-gluing","arithmetic-tensor.surface-flat-comparison","arithmetic-tensor.surface-dirichlet-area"]
   - id: arithmetic-tensor.surface-local-primitive
     name: "局所原始量"
