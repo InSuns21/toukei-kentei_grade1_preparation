@@ -1,7 +1,7 @@
 chapter: PQC7
 scope: dream-theater
 coverage: complete
-prerequisites: [PQC6]
+prerequisites: [PQC6, FOU3]
 forward_references: []
 concepts:
   - id: post-quantum-cryptography.discrete-gaussian
@@ -21,7 +21,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（Gaussianの格子周期化公式）"]
-    requires: [post-quantum-cryptography.discrete-gaussian, post-quantum-cryptography.dual-basis-formula]
+    requires: [post-quantum-cryptography.discrete-gaussian, post-quantum-cryptography.dual-basis-formula, fourier.fou3-gaussian-transform, fourier.fou2-fejer-uniform]
   - id: post-quantum-cryptography.flat
     name: "平滑化による重み総和の一様評価"
     kind: theorem
