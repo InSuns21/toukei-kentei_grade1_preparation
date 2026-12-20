@@ -2451,7 +2451,7 @@ Z を新環の行列、M を旧環の行列とすると p_i(j(M)Z)=M p_i(Z) は�
 
 DD(A,g) の4成分を (a,b,c,d)（b,c∈A^g）とすると積は (aa′,ab′+a′b,ac′+a′c,ad′+a′d+Σ_j(b_jc′_j+c_jb′_j))。J を j の4成分適用、P_i を p_i の4成分適用として、J は環準同型、P_i は加法写像。積の各項に第1節の線形性を適用して P_i(J(x)y)=xP_i(y)、y=Σ_i J(P_i(y))C(b_i)。P_i の eta 成分は p_i(eta(y))。pairedDualFirstOrderDualMatrixSpace の制約はブロックごとの指定成分の零なので双方の写像で保存。g′=g の添字同定を先に行う（異なる DD 次数の混同なし）。
 
-ρ′_1(g)=J(ρ_1(g)) は κ′=jκ と (I+epM κ)ρ の積から従う。epsD′=J(epsD) は ZlUniq と標数ℓ=0 の共通係数性を使用。z′∈TwZ′ に対し z_i=P_i(z′) の cocycle、polar 条件は旧係数の行列積・スカラー倍を外へ出して確認。連続性：C(t′)^{eN}=J(C(t)^N)C(u^{-N}) なので精度 eN から精度 N。検出式 ell_i=eta tr(z_iρ_1)=p_i(eta tr(z′ρ′_1))、線形性で0。旧 Detects は各 i について t^{s_i} z_i = dTw(Y_i)、Y_i の指定 DD 空間 membership と Y_iᵀ=−epsD(c)·Y_i 型の原式の対称条件を供給する（具体的な係数は DetPush の hT、TwZ の polar 条件に従う。ここで任意の Y を反対称と仮定しない）。同じ N=Σ s_i と d_i で Y′=Σ_i d_i J(Y_i) を取ると、DD の上記分解から (t′)^{eN} z′=dTw′(Y′)。空間 membership は部分加群性、transpose 条件は J のスカラー保存と加法性で移る。これで同じ候補集合 S に対して Detects k S→Detects k′ S。検出集合を拡大のたびに別の集合へ取り替えない。
+ρ′_1(g)=J(ρ_1(g)) は κ′=jκ と (I+epM κ)ρ の積から従う。epsD′=J(epsD) は ZlUniq と係数環内の ℓ·1=0 の共通係数性を使用。z′∈TwZ′ に対し z_i=P_i(z′) の cocycle、polar 条件は旧係数の行列積・スカラー倍を外へ出して確認。連続性：C(t′)^{eN}=J(C(t)^N)C(u^{-N}) なので精度 eN から精度 N。検出式 ell_i=eta tr(z_iρ_1)=p_i(eta tr(z′ρ′_1))、線形性で0。旧 Detects は各 i について t^{s_i} z_i = dTw(Y_i)、Y_i の指定 DD 空間 membership と −epsD(k,A,F.c)·Y_iᵀ=Y_i を供給する（TwB の定義。dTw(Y)(g)=epsD(k,A,g)·ρ_1(g)Yρ_1(g⁻¹)−Y。ここで任意の Y を反対称と仮定しない）。同じ N=Σ s_i と d_i で Y′=Σ_i d_i J(Y_i) を取ると、DD の上記分解から (t′)^{eN} z′=dTw′(Y′)。空間 membership は部分加群性、transpose 条件は J のスカラー保存と加法性で移る。これで同じ候補集合 S に対して Detects k S→Detects k′ S。検出集合を拡大のたびに別の集合へ取り替えない。
 
 #### 4. 分離特性多項式の整根分解と完備 DVR
 
