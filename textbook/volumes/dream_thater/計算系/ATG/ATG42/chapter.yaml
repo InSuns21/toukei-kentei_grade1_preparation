@@ -1,0 +1,15 @@
+id: "ATG42"
+title: "格子表示間の距離と非正曲率：距離公理、測地線、双対性"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG41","NPCG4"]
+official_scope: []
+learning_objectives: ["尾積分から相対法則を復元し平均と反射を導く","二次距離の三角不等式と法則の完備化への連続性を証明する","二鎖表示とソートによるCAT(0)性・測地線を導く","和・共通部分・線形部分商の縮小性と非有界表示の切り詰めを説明する","行作用の特異値評価と双対が距離を保存する条件を説明する"]
+definitions: [{"id":"ATG42-DEF-01","name":"相対尾積分"},{"id":"ATG42-DEF-02","name":"表示格子の二次距離"}]
+theorems: [{"id":"ATG42-THM-01","name":"相対尾積分が定める確率法則"},{"id":"ATG42-THM-02","name":"表示格子の距離公理と相対法則の連続性"},{"id":"ATG42-LEM-03","name":"二つのシフト列の高さ表示"},{"id":"ATG42-THM-04","name":"クラウドのCAT(0)性"},{"id":"ATG42-PROP-05","name":"和と共通部分の同時縮小性"},{"id":"ATG42-PROP-06","name":"順序反転と体積反転からの距離保存"},{"id":"ATG42-LEM-07","name":"距離保存の等号伝播"}]
+canonical_examples: ["相殺する二ブロックシフト","二鎖の最大最小","対角行作用と双対作用"]
+problem_patterns: ["ATG42-A01","ATG42-A02","ATG42-A03","ATG42-A04","ATG42-B01","ATG42-B02","ATG42-B03","ATG42-B04","ATG42-C01","ATG42-B05","ATG42-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":5,"level_c":2,"level_d":0}
+estimated_hours: {"reading":12,"exercises":5,"review":3}

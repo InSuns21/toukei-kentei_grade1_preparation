@@ -1,0 +1,15 @@
+id: "ATG41"
+title: "正規化対数体積と線形表示：格子・付値・体積の計算例"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG40","ATG39","ATG33","ATG2"]
+official_scope: []
+learning_objectives: ["生成テンソルの正規化対数体積の存在・階数低下・行変換則を導く","タグ付き直和と小費用操作の誤差を計算する","正原始線形表示の条件付き体積と基底不変性を確認する","表示格子の付値・順序・縮小性を証明しシフトを計算する"]
+definitions: [{"id":"ATG41-DEF-01","name":"生成テンソルと正規化対数体積"},{"id":"ATG41-DEF-02","name":"正原始線形表示と条件付き対数体積"},{"id":"ATG41-DEF-03","name":"表示格子の有向差と順序"}]
+theorems: [{"id":"ATG41-THM-01","name":"正規化対数体積の存在と行変換則"},{"id":"ATG41-LEM-02","name":"タグ付き直和の体積公式"},{"id":"ATG41-LEM-03","name":"クラウド内の小費用操作"},{"id":"ATG41-PROP-04","name":"表示格子の付値と縮小性"}]
+canonical_examples: ["対角行列の体積","一次元の条件付き体積","原点の二つのシフト"]
+problem_patterns: ["ATG41-A01","ATG41-A02","ATG41-A03","ATG41-A04","ATG41-B01","ATG41-B02","ATG41-B03","ATG41-B04","ATG41-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":11,"exercises":5,"review":3}

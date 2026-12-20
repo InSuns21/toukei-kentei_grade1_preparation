@@ -41,3 +41,5 @@
 38. [ATG38 局所汎関数の包絡：積不等式と共有ラベルの評価](textbook/volumes/dream_thater/計算系/ATG/ATG38/index.md)
 39. [ATG39 連続性・定常性・多重劣調和性：適用する解析定理を明示](textbook/volumes/dream_thater/計算系/ATG/ATG39/index.md)
 40. [ATG40 Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理](textbook/volumes/dream_thater/計算系/ATG/ATG40/index.md)
+41. [ATG41 正規化対数体積と線形表示：格子・付値・体積の計算例](textbook/volumes/dream_thater/計算系/ATG/ATG41/index.md)
+42. [ATG42 格子表示間の距離と非正曲率：距離公理、測地線、双対性](textbook/volumes/dream_thater/計算系/ATG/ATG42/index.md)
