@@ -2,9 +2,15 @@
 
 ## 1. 成分を動かして環の構造を調べる
 
-前講では [切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ の演算が任意の単位元付き可換環 $R$ で定まりました。ここでは素数を $p$、長さを正整数 $n$ と固定します。和・積はWitt環のものとし、特に $px$ はWitt環における加法の $p$ 倍です。$1_W=(1,0,\ldots,0)$ はWitt環の単位元です。成分の計算は $R$ で行い、$pR=0$ は全ての $a\in R$ に対して $pa=0$ となることを意味します。体の [標数・素体・有限体](../../FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) の記法に従い、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とします。
+前講では [切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ の演算が任意の単位元付き可換環 $R$ で定まりました。ここでは素数を $p$、長さを正整数 $n$ と固定します。
 
-[Witt演算の整数係数性](../DIOG24/index.md#thm-diog24-universal-integrality) により、標数 $p$ の環で長さ2・3の演算公式を使うときも、分母をその環で逆元にするのではなく、先に整数係数多項式として確定した式を成分に代入します。
+和・積はWitt環のものとし、特に $px$ はWitt環における加法の $p$ 倍です。$1_W=(1,0,\ldots,0)$ はWitt環の単位元です。
+
+成分の計算は $R$ で行い、$pR=0$ は全ての $a\in R$ に対して $pa=0$ となることを意味します。
+
+体の [標数・素体・有限体](../../FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) の記法に従い、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とします。
+
+[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) を標数 $p$ の環で評価する際は注意が必要です。[Witt演算の整数係数性](../DIOG24/index.md#thm-diog24-universal-integrality) により、先に整数係数多項式として確定した式を成分に代入できます。分母を代入先の環で逆元にする必要はありません。
 
 例えば $W_2(\mathbb F_2)$ を考えます。[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) から $1_W+1_W=(0,1)$ でした。なぜ2倍が成分の移動に見えるのでしょうか。この仕組みを任意の長さで調べれば、標数 $p$ の体の情報から標数 $p^n$ の環を組み立てられます。
 
