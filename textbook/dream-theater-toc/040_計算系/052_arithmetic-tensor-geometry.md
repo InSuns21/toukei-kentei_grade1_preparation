@@ -49,3 +49,5 @@
 46. [ATG46 局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる](textbook/volumes/dream_thater/計算系/ATG/ATG46/index.md)
 47. [ATG47 有理型切断と輸送エネルギー：正則族・arrayの定義と例](textbook/volumes/dream_thater/計算系/ATG/ATG47/index.md)
 48. [ATG48 穴のある曲面の境界条件：円板補間と比較原理](textbook/volumes/dream_thater/計算系/ATG/ATG48/index.md)
+49. [ATG49 境界円の第一変分と内在的エネルギー：変分・境界項を計算](textbook/volumes/dream_thater/計算系/ATG/ATG49/index.md)
+50. [ATG50 閉曲面への移行・貼合せ・反射公式：境界条件を照合](textbook/volumes/dream_thater/計算系/ATG/ATG50/index.md)

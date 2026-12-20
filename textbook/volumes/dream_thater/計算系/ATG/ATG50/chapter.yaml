@@ -1,0 +1,15 @@
+id: "ATG50"
+title: "閉曲面への移行・貼合せ・反射公式：境界条件を照合"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG49","ATG48","ATG43","ATG42","OTR18","GPDE8","GPDE9","STO3","MORS5"]
+official_scope: []
+learning_objectives: ["三角形曲面の共形座標と弱微分の整合を追う","距離微分の存在と半正定値二次形式を導く","穴の標本化の到達確率と挿入誤差から極限を構成する","貼合せ変更の層別費用を導く","平坦極限・反射公式・向き依存項の面積上界を導く","局所原始量の存在と固定境界の差の一意性を示す"]
+definitions: [{"id":"ATG50-DEF-01","name":"距離微分と引き戻し二次形式"},{"id":"ATG50-DEF-02","name":"距離 Dirichlet 積分と写像面積"}]
+theorems: [{"id":"ATG50-LEM-01","name":"距離微分の存在と CAT(0) 二次形式"},{"id":"ATG50-LEM-02","name":"穴による標本化"},{"id":"ATG50-LEM-03","name":"辺の貼合せ変更の評価"},{"id":"ATG50-LEM-04","name":"平坦空間への極限比較"},{"id":"ATG50-THM-05","name":"閉曲面輸送エネルギーの反射公式"},{"id":"ATG50-PROP-06","name":"局所原始量"}]
+canonical_examples: ["線形写像の距離微分","指数半径の標本化","貼合せの変更数","固定境界のエネルギー差"]
+problem_patterns: ["ATG50-A01","ATG50-A02","ATG50-A03","ATG50-A04","ATG50-B01","ATG50-B02","ATG50-B03","ATG50-B04","ATG50-C01","ATG50-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":16,"exercises":7,"review":5}

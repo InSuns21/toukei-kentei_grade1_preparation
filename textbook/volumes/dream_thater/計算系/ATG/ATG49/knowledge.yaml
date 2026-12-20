@@ -1,0 +1,48 @@
+chapter: ATG49
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG48","ATG47","ATG43","ATG42","ATG41","AMECH3","VC4"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.collar-estimate
+    name: "境界近傍の一様評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（境界近傍の一様評価）"]
+    requires: ["arithmetic-tensor.interpolation-comparison","arithmetic-tensor.w-flat-interpolation","arithmetic-tensor.interleaving-distance"]
+  - id: arithmetic-tensor.inward-normal
+    name: "内向き境界速度"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（内向き境界速度）"]
+    requires: ["arithmetic-tensor.collar-estimate","arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.boundary-localization
+    name: "対数体積損失の局所化"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（対数体積損失の局所化）"]
+    requires: ["arithmetic-tensor.collar-estimate","arithmetic-tensor.transport-two-formulas","arithmetic-tensor.holomorphic-output-maximum","arithmetic-tensor.section-jet-estimates","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.boundary-first-variation
+    name: "輸送エネルギーの第一変分"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（輸送エネルギーの第一変分）"]
+    requires: ["arithmetic-tensor.inward-normal","arithmetic-tensor.boundary-localization","arithmetic-tensor.relative-law","arithmetic-tensor.transport-convexity"]
+  - id: arithmetic-tensor.intrinsic-hole-energy
+    name: "輸送エネルギーの内在性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（輸送エネルギーの内在性）"]
+    requires: ["arithmetic-tensor.boundary-first-variation","arithmetic-tensor.w-flat-interpolation"]
+  - id: arithmetic-tensor.hole-insertion
+    name: "穴の挿入評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（穴の挿入評価）"]
+    requires: ["arithmetic-tensor.boundary-first-variation","arithmetic-tensor.interpolation-comparison"]
+  - id: arithmetic-tensor.hole-symmetric-comparison
+    name: "対称比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（対称比較）"]
+    requires: ["arithmetic-tensor.boundary-first-variation","arithmetic-tensor.intrinsic-hole-energy","arithmetic-tensor.tensor-center"]
