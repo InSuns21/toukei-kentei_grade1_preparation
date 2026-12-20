@@ -1,7 +1,7 @@
 version: 1
 id: DIOG
 title: "Diophantine幾何・高さ理論 I–IV"
-plan: textbook/plans_progress/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 chapters:
   - id: DIOG1
