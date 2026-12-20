@@ -44,7 +44,7 @@ $$
 
 とします。零成分の評価 $-\infty$ は、指数和では0として扱います。
 
-有限素点で、同一点の入力脚をまとめた基底から出力脚の基底への線形写像を行列 $A=(a_{ij})$ で表します。係数の最大絶対値を $\|z\|_\infty=\max_j|z_j|_v$ とすると、[非Archimedes三角不等式](../../../代数系/ANF/ANF9/index.md#prop-anf9-ultrametric) から
+有限素点で、同一点の入力脚をまとめた基底から出力脚の基底への線形写像を行列 $A=(a_{ij})$ で表します。係数の最大絶対値を $\|z\|_\infty=\max_j|z_j|_v$ とすると、[非Archimedes三角不等式](../../../代数系/ANF/ANF9/index.md#prop-anf9-ultrametric)（有理数上の形）と同じ不等式が、非Archimedes絶対値としての延長 $|\cdot|_v$ でも定義により成立するので
 
 $$
 \|Az\|_\infty
