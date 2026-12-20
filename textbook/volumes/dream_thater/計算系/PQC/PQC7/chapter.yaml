@@ -1,0 +1,23 @@
+id: PQC7
+title: "離散Gaussianと平滑化"
+volume: foundations
+status: supplementary
+prerequisites: [PQC6, FOU3, MCR3]
+official_scope: []
+learning_objectives:
+  - 格子上の離散Gaussian分布を正規化できる
+  - Gaussianの格子周期化公式を導出し平滑化パラメータを説明できる
+  - 裾確率と有限抽出の全変動距離を評価できる
+definitions:
+  - { id: PQC7-DEF-01, name: "格子上の離散Gaussian分布" }
+  - { id: PQC7-DEF-02, name: "格子の平滑化パラメータ" }
+theorems:
+  - { id: PQC7-THM-01, name: "Gaussianの格子周期化公式" }
+  - { id: PQC7-THM-02, name: "平滑化による重み総和の一様評価" }
+  - { id: PQC7-THM-03, name: "離散Gaussianの裾確率の比較評価" }
+canonical_examples: [整数格子の確率比, 平滑化幅の評価, 有限抽出]
+problem_patterns: [PQC7-A01, PQC7-A02, PQC7-A03, PQC7-A04, PQC7-B01, PQC7-B02, PQC7-B03, PQC7-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

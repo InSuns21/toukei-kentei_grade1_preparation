@@ -31,11 +31,11 @@ chapters:
     title: "格子問題の困難性と評価"
   - id: PQC7
     path: textbook/volumes/dream_thater/計算系/PQC/PQC7
-    status: planned
+    status: completed
     title: "離散Gaussianと平滑化"
   - id: PQC8
     path: textbook/volumes/dream_thater/計算系/PQC/PQC8
-    status: planned
+    status: completed
     title: "SISとハッシュ"
   - id: PQC9
     path: textbook/volumes/dream_thater/計算系/PQC/PQC9

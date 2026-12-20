@@ -1,0 +1,26 @@
+id: PQC8
+title: "SISとハッシュ"
+volume: foundations
+status: supplementary
+prerequisites: [PQC7, PQC1]
+official_scope: []
+learning_objectives:
+  - 短整数解問題の解を検証できる
+  - 鳩の巣原理から解の存在条件を導出できる
+  - SIS困難性からハッシュ衝突耐性を帰着で証明できる
+  - 最悪時帰着の持ち上げとその限界を説明できる
+definitions:
+  - { id: PQC8-DEF-01, name: "短整数解問題（SIS）" }
+  - { id: PQC8-DEF-02, name: "SISに基づくハッシュ族" }
+  - { id: PQC8-DEF-03, name: "公開ハッシュ族の衝突耐性" }
+theorems:
+  - { id: PQC8-THM-01, name: "鳩の巣原理によるSIS解の存在" }
+  - { id: PQC8-THM-02, name: "SISからのハッシュ衝突耐性" }
+propositions:
+  - { id: PQC8-PROP-01, name: "SIS解の格子点への持ち上げ" }
+canonical_examples: [小さな合同式のSIS解, ビット列の衝突, 格子点の持ち上げ]
+problem_patterns: [PQC8-A01, PQC8-A02, PQC8-A03, PQC8-A04, PQC8-B01, PQC8-B02, PQC8-B03, PQC8-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

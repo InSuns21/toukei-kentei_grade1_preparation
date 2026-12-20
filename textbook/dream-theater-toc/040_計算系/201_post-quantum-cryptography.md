@@ -7,3 +7,5 @@
 4. [PQC4 SVP・CVP・格子簡約](textbook/volumes/dream_thater/計算系/PQC/PQC4/index.md)
 5. [PQC5 LLLアルゴリズム](textbook/volumes/dream_thater/計算系/PQC/PQC5/index.md)
 6. [PQC6 格子問題の困難性と評価](textbook/volumes/dream_thater/計算系/PQC/PQC6/index.md)
+7. [PQC7 離散Gaussianと平滑化](textbook/volumes/dream_thater/計算系/PQC/PQC7/index.md)
+8. [PQC8 SISとハッシュ](textbook/volumes/dream_thater/計算系/PQC/PQC8/index.md)
