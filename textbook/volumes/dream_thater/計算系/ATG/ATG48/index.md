@@ -87,17 +87,17 @@ $$
 
 ここで局所座標 $w=x+iy$ に対する [Dolbeault 微分](../../../幾何系/CM/CM2-04/index.md#def-cm2-04-dolbeault-complex) は、関数なら 
 
-$
+$$
 \bar\partial f=\tfrac12(\partial_x f+i\partial_y f)d\bar w
-$
+$$
 
  です。
 
 正則枠の係数に作用させます。積の微分則で 
 
-$
+$$
 \bar\partial(\chi w^{-\ell})=(\bar\partial\chi)w^{-\ell}+\chi\bar\partial(w^{-\ell})
-$
+$$
 
  となり、極を除いて第二項は0なので、障害は
 
@@ -510,9 +510,9 @@ $$
 
 点 $z$ の相対法則 $X_{u(z),u'(z)}$ の降順分位点関数を $q_z(t)$（$0<t<1$）とします。具体的には下側の確率が少なくとも $1-t$ となる閾値の下限
 
-$
+$$
 q_z(t)=\inf\{x\in\mathbb R:\Pr(X_{u(z),u'(z)}\le x)\ge1-t\}
-$
+$$
 
 を取ります。一様乱数 $t$ を入れると元の法則になる非増加関数です。$t$ はここでは分位割合であり、前節の複素時間ではありません。$0<\alpha<1$ について
 
@@ -715,10 +715,10 @@ $$
 
 具体的には [円板の標準自己同型](../../../解析系/CA/CA6/index.md#lem-ca6-standard-disk-automorphism) 
 
-$
+$$
 \psi_z(w)=\frac{w-z}{1-\bar z w},
 \qquad\phi=\psi_{z'}^{-1}\circ\psi_z
-$
+$$
 
  を使えば $\phi(z)=z'$。コンパクト部分では分母の絶対値が一様に0から離れるので、円周での $|\phi(\zeta)-\zeta|$ は $C|z-z'|$ 以下です。
 
