@@ -87,7 +87,7 @@ $$
 
 ## 2. 任意の格子からLWEへ
 
-格子の基底 $B$ は可逆な実 $n\times n$ 行列とし、$L=B\mathbb Z^n$ と書きます。双対格子は $L^*=B^{-\mathsf T}\mathbb Z^n$ です。ここでは計算問題の入力として有限のビット列で表現できる有理基底を考えます。
+[全階数格子](../PQC2/index.md#def-pqc2-lattice) の基底 $B$ は可逆な実 $n\times n$ 行列とし、$L=B\mathbb Z^n$ と書きます。[双対格子の基底公式](../PQC2/index.md#thm-pqc2-dual-basis) により双対格子は $L^*=B^{-\mathsf T}\mathbb Z^n$ です。ここでは計算問題の入力として有限のビット列で表現できる有理基底を考えます。
 
 [PQC4の最短ベクトル問題](../PQC4/index.md#def-pqc4-svp) では非零格子点の最短長を $\lambda_1(L)$ としました。$\lambda_n(L)$ は独立な $n$ 本の格子点を含む最小半径です。近似率 $\gamma\ge1$ の GapSVP は入力格子と正の閾値 $R$ について $\lambda_1(L)\le R$ と $\lambda_1(L)>\gamma R$ を区別する約束付き問題です。SIVP は独立な $n$ 本の格子点を全て長さ $\gamma\lambda_n(L)$ 以下で出力する問題です。近似率が大きいほど要求は弱くなります。
 
