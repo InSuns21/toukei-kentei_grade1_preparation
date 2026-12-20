@@ -8,7 +8,15 @@
 
 ## 1. 高さ評価で否定したい分解
 
-総虚体 $K$ と、全無限素点および2の上の全素点を含む有限集合 $\Sigma$ を取ります。$T_0\ne0$ は $\Sigma$ の外で整係数の配置テンソル、$n_v=[K_v:\mathbb Q_{v_0}]/[K:\mathbb Q]$ です（$v_0$ は $v$ の下にある有理数体の素点）。絶対値 $|c|_v$ は有限素点で有理数体の $p$ 進絶対値の延長、無限素点で通常の実・複素絶対値とします。係数の大きさ $F_v$ は [局所係数ノルムとテンソルの対数高さ](../ATG33/index.md#def-atg33-height) の Euclid ノルム・最大ノルムを使います。
+総虚体 $K$ と、全無限素点および2の上の全素点を含む有限集合 $\Sigma$ を取ります。$T_0\ne0$ は $\Sigma$ の外で整係数の配置テンソルです。重みを
+
+$
+n_v=[K_v:\mathbb Q_{v_0}]/ [K:\mathbb Q]
+$
+
+とします（$v_0$ は $v$ の下にある有理数体の素点）。
+
+絶対値 $|c|_v$ は有限素点で有理数体の $p$ 進絶対値の延長、無限素点で通常の実・複素絶対値とします。係数の大きさ $F_v$ は [局所係数ノルムとテンソルの対数高さ](../ATG33/index.md#def-atg33-height) の Euclid ノルム・最大ノルムを使います。
 
 目標は、$\delta>0$ と $\sum_{v\in\Sigma}n_va_v<0$ の下で、任意に大きい整数 $m$ に対して同時に
 
@@ -44,7 +52,25 @@ $\Sigma$ の外で絶対値が1になる数体の非零元を $\Sigma$-単数と
 
 各有限素点 $v\in\Sigma$ の素イデアルを $\mathfrak p_v$ とします。[Minkowskiの類数上界と類群の有限性](../../../代数系/ANF/ANF6/index.md#thm-anf6-minkowski-class-bound) により、ある正整数 $k_v$ と $\pi_v\in K^\times$ が存在し $(\pi_v)=\mathfrak p_v^{k_v}$ です。従って $\ln|\pi_v|_v=-c_v$（$c_v>0$）、他の有限素点では対数0です。
 
-$-c_v j_v$ が $b_v$ の最も近い格子点になる整数 $j_v$ を選び、$w=\prod_v\pi_v^{j_v}$ と置きます。有限座標の誤差は $c_v/2$ 以下です。[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) の絶対値を $A_v$ と書くと、$A_v(c)=|c|_v^{[K_v:\mathbb Q_{v_0}]}$ です。積公式の対数を $[K:\mathbb Q]$ で割れば、$\sum_v n_v\ln|c|_v=0$ となります。$w$ は $\Sigma$ 外で絶対値1なので、$d_v=b_v-\ln|w|_v$ の $\Sigma$ 上の重み付き和も0です。無限素点集合を $I$、$s_I=\sum_{v\in I}n_v>0$ とすれば
+$-c_v j_v$ が $b_v$ の最も近い格子点になる整数 $j_v$ を選び、$w=\prod_v\pi_v^{j_v}$ と置きます。有限座標の誤差は $c_v/2$ 以下です。
+
+[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) の絶対値を $A_v$ と書くと
+
+$
+A_v(c)=|c|_v^{[K_v:\mathbb Q_{v_0}]}
+$
+
+です。積公式の対数を $[K:\mathbb Q]$ で割れば、
+
+$
+\sum_v n_v\ln|c|_v=0
+$
+
+となります。
+
+$w$ は $\Sigma$ 外で絶対値1なので、$d_v=b_v-\ln|w|_v$ の $\Sigma$ 上の重み付き和も0です。
+
+無限素点集合を $I$、$s_I=\sum_{v\in I}n_v>0$ とすれば
 
 $$
 \beta=\frac{\sum_{v\in I}n_vd_v}{s_I}
@@ -64,7 +90,13 @@ $m$ 乗では脚次元 $q_i^m$ なので、各分解の価格誤差は $m\sum_i 
 
 元の冪と $Z_v$ の両方が動くため、不足量の減少は高々 $2m\sum_i d_i\ln q_i$ です。異なる地点を異なる有理点で近似し、$2\sum_i d_i\ln q_i<\delta/2$ となるよう位置を先に選べば、冪当たり $\delta/2$ 以上の不足量が残ります。整数倍による拡大では $H$ が一次斉次なので、不足量も同じ比率で拡大します。平行移動して一地点を原点にします。
 
-固定した整数配置 $S$ の各点を結ぶ木の長さを $\ell$ とし、$W_*=1+4\ell$ と置きます。[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) の $\Delta_S(q)$ は、本系列では $D_S(q)$ と書きます。[共通ラベルの価格率](../../MMX/MMX8/index.md#thm-mmx8-label-rate) により、その価格 $p(D_S(q))=W_p(S)\ln q$ に現れる係数 $W_p(S)$ を価格 $p$ の幅とします。基準の Euclid 平面では [平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) によって価格系によらない幅になるので、$W(S)$ と略記します。一般の配置での $W_p(S)$ は二点間距離の最大値以上、木の長さ以下です。これは共有ラベルから二点wireを抽出でき、木の各辺のwireから全点で一致するラベルを作れることによります（[共通ラベルの価格率](../../MMX/MMX8/index.md#thm-mmx8-label-rate)）。幾何値は非零テンソルに対して非負です。
+固定した整数配置 $S$ の各点を結ぶ木の長さを $\ell$ とし、$W_*=1+4\ell$ と置きます。
+
+[共通ラベルテンソルとwire](../../MMX/MMX8/index.md#def-mmx8-shared-label) の $\Delta_S(q)$ は、本系列では $D_S(q)$ と書きます。[共通ラベルの価格率](../../MMX/MMX8/index.md#thm-mmx8-label-rate) により、その価格 $p(D_S(q))=W_p(S)\ln q$ に現れる係数 $W_p(S)$ を価格 $p$ の幅とします。
+
+基準の Euclid 平面では [平坦空間の共有ラベル公式](../../MMX/MMX9/index.md#thm-mmx9-flat-law) によって価格系によらない幅になるので、$W(S)$ と略記します。
+
+一般の配置での $W_p(S)$ は二点間距離の最大値以上、木の長さ以下です。これは共有ラベルから二点wireを抽出でき、木の各辺のwireから全点で一致するラベルを作れることによります（[共通ラベルの価格率](../../MMX/MMX8/index.md#thm-mmx8-label-rate)）。幾何値は非零テンソルに対して非負です。
 
 スカラーを掛けた $T_0^m$ をタイルと呼び、これを後で縮小・平行移動して敷き詰めます。各素点では同じタイル $T$ を異なる $E_v,Z_v$ に分解します。
 
@@ -515,7 +547,13 @@ CAT(0)空間で $D=2,u=v=1+\varepsilon$ の点を考えます。内分点まで�
 <!-- solution-start -->
 **詳細解答**
 
-$\varepsilon\ge0$ で内分比は $u/(u+v)=1/2$。[測地的スペクトル空間の非正曲率](../../MMX/MMX10/index.md#thm-mmx10-curvature) の内分不等式から $d(z,z')^2\le (u^2+v^2)/2-D^2/4=(1+\varepsilon)^2-1=2\varepsilon+\varepsilon^2$。$\varepsilon\downarrow0$ で0へ行きます。これは [平方増幅の上下評価](#thm-atg35-square-estimates) の行・列への接近を定量化する最小例です。
+$\varepsilon\ge0$ で内分比は $u/(u+v)=1/2$。[測地的スペクトル空間の非正曲率](../../MMX/MMX10/index.md#thm-mmx10-curvature) を適用し、内分点に対する評価を代入すると
+
+$
+d(z,z')^2\le (u^2+v^2)/2-D^2/4=(1+\varepsilon)^2-1=2\varepsilon+\varepsilon^2
+$
+
+です。$\varepsilon\downarrow0$ で0へ行きます。これは [平方増幅の上下評価](#thm-atg35-square-estimates) の行・列への接近を定量化する最小例です。
 <!-- solution-end -->
 
 <a id="ex-atg35-b04"></a>
