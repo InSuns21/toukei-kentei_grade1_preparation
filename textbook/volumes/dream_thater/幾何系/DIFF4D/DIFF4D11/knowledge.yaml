@@ -1,0 +1,31 @@
+chapter: DIFF4D11
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D3, DIFF4D4]
+forward_references: []
+concepts:
+  - id: diff4d.sw-quadratic
+    name: "SW二次写像"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-self-dual-action]
+  - id: diff4d.sw-quadratic-norm
+    name: "SW二次写像の固有値とノルム"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-quadratic]
+  - id: diff4d.sw-equations
+    name: "Seiberg–Witten方程式"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.sw-quadratic, diff4d.spinc-dirac]
+  - id: diff4d.sw-covariance
+    name: "SW方程式のゲージ共変性"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-equations, diff4d.spinc-dirac]
+  - id: diff4d.sw-stabilizer
+    name: "SW解の安定化群"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-covariance]
