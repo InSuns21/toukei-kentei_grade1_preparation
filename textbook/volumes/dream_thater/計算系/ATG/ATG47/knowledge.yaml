@@ -1,7 +1,7 @@
 chapter: ATG47
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG46","ATG43","ATG42","ATG41","ATG39","CA8","CA6","CM2-06"]
+prerequisites: ["ATG46","ATG43","ATG42","ATG41","ATG39","CA8","CA6","CM2-06","OTR15"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.array-amplification

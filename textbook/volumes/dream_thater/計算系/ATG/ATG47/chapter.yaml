@@ -2,7 +2,7 @@ id: "ATG47"
 title: "有理型切断と輸送エネルギー：正則族・arrayの定義と例"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG46","ATG43","ATG42","ATG41","ATG39","CA8","CA6","CM2-06"]
+prerequisites: ["ATG46","ATG43","ATG42","ATG41","ATG39","CA8","CA6","CM2-06","OTR15"]
 official_scope: []
 learning_objectives: ["円環の測地線エネルギーを規格化する","配列を補助レジスタで増幅する","挟み込み距離と総尺度の有向差を評価する","正則出力の体積の劣調和性を導く","超極限で境界比較を一様化する"]
 definitions: [{"id":"ATG47-DEF-01","name":"配列の増幅"},{"id":"ATG47-DEF-02","name":"挟み込み距離"},{"id":"ATG47-DEF-03","name":"正則出力族"}]
