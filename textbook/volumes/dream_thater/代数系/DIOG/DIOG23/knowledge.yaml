@@ -1,7 +1,7 @@
 chapter: DIOG23
 scope: dream-theater
 coverage: complete
-prerequisites: [RNG4]
+prerequisites: [RNG4, FLD3, COMB2]
 forward_references: []
 concepts:
   - id: diophantine-geometry.p-typical-witt-polynomial

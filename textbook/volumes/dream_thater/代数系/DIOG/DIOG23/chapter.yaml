@@ -2,7 +2,7 @@ id: DIOG23
 title: "p-typical Witt多項式とghost座標"
 volume: foundations
 status: supplementary
-prerequisites: [RNG4]
+prerequisites: [RNG4, FLD3, COMB2]
 official_scope: []
 learning_objectives:
   - "Witt多項式の最初の三つを計算する"
