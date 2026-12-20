@@ -59,7 +59,7 @@ $$
 +\tfrac12\operatorname{Re}\langle\psi,c_+(\eta)\psi\rangle.
 $$
 
-一点の実自己双対形式の正規直交基底 $(v_1,v_2,v_3)$ で $\eta=i\sum_{j=1}^3 t_jv_j$ と書きます（$t_j$ は実数、$|\eta|^2=\sum_j t_j^2$）。$c_+$ は [自己双対形式の正スピノルへのClifford作用](../DIFF4D2/index.md#prop-diff4d2-dual-action) です。すると[二次写像のノルム計算](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) のClifford行列の二乗は $c_+(\eta)^2=2\sum_jt_j^2 I$ です。Hermitian性から固有値の絶対値は $\sqrt2|\eta|$ であり、作用素ノルムもこの値です。Cauchy–Schwarz不等式を使えば
+一点の実自己双対形式の正規直交基底 $(v_1,v_2,v_3)$ で $\eta=i\sum_{j=1}^3 t_jv_j$ と書きます（$t_j$ は実数、$|\eta|^2=\sum_j t_j^2$）。$c_+$ は [自己双対形式の正スピノルへのClifford作用](../DIFF4D2/index.md#prop-diff4d2-dual-action) です。すると [二次写像のノルム計算](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) のClifford行列の二乗は $c_+(\eta)^2=2\sum_jt_j^2 I$ です。Hermitian性から固有値の絶対値は $\sqrt2|\eta|$ であり、作用素ノルムもこの値です。Cauchy–Schwarz不等式を使えば
 
 $$
 |\langle\psi,c_+(\eta)\psi\rangle|
@@ -78,7 +78,7 @@ $$
 正の $u(p)/4$ で割ると $u(p)\le-s(p)+2\sqrt2|\eta(p)|\le S+2\sqrt2 K$。$u(p)=0$ の場合も非負性から結論が成立します。
 <!-- proof-end -->
 
-この上界と $|q(\psi)|=u/(2\sqrt2)$ から
+この上界と [二次写像のノルム公式](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) の $|q(\psi)|=u/(2\sqrt2)$ から
 
 $$
 |F_A^+|\le\frac{S+2\sqrt2 K}{2\sqrt2}+K.
@@ -259,7 +259,7 @@ $s\ge-4$、$|\eta|\le\sqrt2$ とする。スピノルと自己双対曲率の上
 平坦4トーラスで $a=7\pi i\,dx_1$ とする。$g=e^{2\pi i x_1}$ で変換した接続差を求め、$[0,4\pi]$ の係数範囲に入ることを確認せよ。
 
 <!-- solution-start -->
-**詳細解答**。$g^{-1}dg=2\pi i\,dx_1$ なので $a-2g^{-1}dg=(7\pi-4\pi)i\,dx_1=3\pi i\,dx_1$。係数は指定範囲内です。外微分は両方零で曲率は変わりません。
+**詳細解答**。第一座標の周期は1とします。[SWゲージ作用](../DIFF4D11/index.md#prop-diff4d11-covariance) で $g^{-1}dg=2\pi i\,dx_1$ なので $a-2g^{-1}dg=(7\pi-4\pi)i\,dx_1=3\pi i\,dx_1$。係数は指定範囲内です。外微分は両方零で曲率は変わりません。
 <!-- solution-end -->
 
 <a id="ex-diff4d14-a3"></a>
@@ -292,7 +292,13 @@ $s\ge6$、$|\eta|\le1$ の閉4多様体で任意の摂動SW解のスピノルが
 体積 $V$、$s\ge-2$、$|\eta|\le1$、$c_1(L)^2[M]=-1$ とする。$\|F_A\|_2^2$ の上界を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$u\le2+2\sqrt2$ から $|F_A^+|\le(2+2\sqrt2)/(2\sqrt2)+1=2+1/\sqrt2$。従って $\|F_A^+\|_2^2\le V(2+1/\sqrt2)^2$。[曲率の位相的等式](../DIFF4D12/index.md#prop-diff4d12-curvature-bound) に代入して $\|F_A\|_2^2\le2V(2+1/\sqrt2)^2+4\pi^2$ です。
+**詳細解答**。[摂動SWスピノルの上界](#thm-diff4d14-bound) より $u\le2+2\sqrt2$。曲率方程式と [二次写像のノルム公式](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) から
+
+$$
+|F_A^+|\le\frac{2+2\sqrt2}{2\sqrt2}+1=2+\frac{1}{\sqrt2}.
+$$
+
+二乗して体積積分すれば $\|F_A^+\|_2^2\le V(2+1/\sqrt2)^2$。[曲率の位相的等式](../DIFF4D12/index.md#prop-diff4d12-curvature-bound) に代入して $\|F_A\|_2^2\le2V(2+1/\sqrt2)^2+4\pi^2$ です。
 <!-- solution-end -->
 
 <a id="ex-diff4d14-b2"></a>
@@ -320,7 +326,7 @@ $$
 調和自己双対形式の次元が2の場合、調和射影の座標を $(x,y)$ とし壁が $(1,0)$ にあるとする。$(0,0)$ から $(2,0)$ へ壁を通らない区分線形の道を構成せよ。
 
 <!-- solution-start -->
-**詳細解答**。直線は $(1,0)$ を通ります。代わりに $(0,0)\to(0,1)\to(2,1)\to(2,0)$ と進めば、最初と最後の区間の $x$ は0または2であり、中間では $y=1$。どの区間も $(1,0)$ を通りません。調和成分以外を一定に保てば摂動空間に持ち上がります。
+**詳細解答**。[可約解の存在条件](#prop-diff4d14-wall) により避けるべき調和射影は $(1,0)$ です。直線は $(1,0)$ を通ります。代わりに $(0,0)\to(0,1)\to(2,1)\to(2,0)$ と進めば、最初と最後の区間の $x$ は0または2であり、中間では $y=1$。どの区間も $(1,0)$ を通りません。調和成分以外を一定に保てば摂動空間に持ち上がります。
 <!-- solution-end -->
 
 <a id="ex-diff4d14-c1"></a>
