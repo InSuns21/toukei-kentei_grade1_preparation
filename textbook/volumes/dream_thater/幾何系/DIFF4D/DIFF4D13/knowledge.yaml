@@ -1,0 +1,31 @@
+chapter: DIFF4D13
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D12, DIFF4D6, DIFF4D11, DIFF4D3, GA6, TOP4D1]
+forward_references: []
+concepts:
+  - id: diff4d.sw-deformation-complex
+    name: "SW変形複体"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.sw-equations, diff4d.sw-covariance, diff4d.sw-quadratic]
+  - id: diff4d.sw-symbol-exactness
+    name: "SW変形複体の楕円性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-deformation-complex, diff4d.spinc-dirac-symbol, diff4d.asd-symbol-exactness]
+  - id: diff4d.sw-deformation-cohomology
+    name: "SW変形コホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.sw-deformation-complex, diff4d.sw-symbol-exactness]
+  - id: diff4d.sw-expected-dimension
+    name: "SW期待次元公式"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-deformation-cohomology, diff4d.spinc-index-formula, diff4d.harmonic-intersection-inertia]
+  - id: diff4d.sw-regular-local-dimension
+    name: "既約正則SW解の局所次元"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-expected-dimension, diff4d.sw-stabilizer, diff4d.local-coulomb-slice]

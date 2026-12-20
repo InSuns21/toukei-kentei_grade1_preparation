@@ -13,3 +13,5 @@
 10. [DIFF4D10 Donaldson多項式不変量・μ写像・同相と微分同相の区別](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10/index.md)
 11. [DIFF4D11 Seiberg–Witten方程式・二次写像・ゲージ共変性](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D11/index.md)
 12. [DIFF4D12 SW Weitzenböck評価・スピノル上界・曲率評価](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12/index.md)
+13. [DIFF4D13 SW変形複体・指数・expected dimension](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D13/index.md)
+14. [DIFF4D14 SWモジュライのコンパクト性・摂動・正則性](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D14/index.md)
