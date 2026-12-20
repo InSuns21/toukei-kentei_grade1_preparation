@@ -140,7 +140,7 @@ $$
 =-\sum_a(\nabla^A_{e_a}\nabla^A_{e_a}-\nabla^A_{\nabla_{e_a}e_a})
 $$
 
-とします。計量保存性と発散定理からその二次形式は $\int_M|\nabla^A\psi|^2$ です。スカラー曲率を $s=2\sum_{i<j}\langle R(e_i,e_j)e_j,e_i\rangle$ とし、虚数値2形式にもClifford作用を複素線形に延長します。
+とします。計量保存性と[発散定理](../../VC/VC4/index.md#thm-vc4-gauss-divergence)からその二次形式は $\int_M|\nabla^A\psi|^2$ です。スカラー曲率を $s=2\sum_{i<j}\langle R(e_i,e_j)e_j,e_i\rangle$ とし、虚数値2形式にもClifford作用を複素線形に延長します。
 
 <a id="thm-diff4d3-weitzenbock"></a>
 
