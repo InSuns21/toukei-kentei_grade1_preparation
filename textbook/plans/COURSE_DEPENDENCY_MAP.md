@@ -131,7 +131,7 @@ DIOGは初回実装に着手済み。ABC・VJT・ZPはそれぞれの計画状�
 |---|---|---|
 | RHP 56講 | [RHP](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md) | RHP1–52完了、53–56は周期写像・指数・全区間傾き・一シフト経路。ERH/AHLを前提にしない |
 | ERH 60講 | [ERH](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md) | ANF/ANT・有限群表現→ERH1–13、ATG1–4/7–29/31/33–40の必要結果→ERH14–60。RHPの必要結果を選択参照 |
-| ATX 48講 | [ATX](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md) | ATG1–40・DIOG23–28等→ATX1–28→ATX29–48。ATG41–76/SCHと並行可、応用系列に依存しない |
+| ATX 48講 | [ATX](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md) | ATG1–40・DIOG23–28等→ATX1–28→ATX29–48。ATG41–76/SCHと並行可、応用系列に依存しない |
 | AHL 24講 | [AHL](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md) | ANF/ANT・有限群表現→AHL1–3、ATX37/40–45の必要結果→AHL4–8→AHL9–16。別形式版と応用は17–24、ERH/RHP比較は必要章のみ |
 
 旧ATG76講は維持。ERH16–17は任意数体への拡張と剰余体への降下、ATXは後発の同時比較・濾過jet一般理論、AHLはFrobenius相関に固有の応用を担当する。ERH60のfamily 384とAHLのArtin正則性を混同しない。新規3系列は計132講。章単位の実装状態は各manifestで別管理し、既存講数に二重計上しない。

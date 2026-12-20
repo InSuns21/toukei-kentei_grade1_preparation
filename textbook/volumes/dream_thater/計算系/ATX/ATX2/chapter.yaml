@@ -1,0 +1,15 @@
+id: "ATX2"
+title: "同時配置の凸性"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX1","LA3E","MOD2","F0-00D2B","MMX9"]
+official_scope: []
+learning_objectives: ["支持関数による幅の凸性と一脚の移動評価を区別する","外積と内部積の恒等式および次数比を使った二項分解を導く","交差配置の重みの半減と帰納法から全脚の同時凸性を証明する","尺度の一次損失の凹性・比の単調性・期待値の上界を導く","整数行列の剰余体での階数落ちを評価する"]
+definitions: []
+theorems: [{"id":"ATX2-LEM-01","name":"配置の同時凸性"},{"id":"ATX2-COR-01","name":"尺度の一次損失"},{"id":"ATX2-PROP-01","name":"整数行列の階数落ちの高さ上界"}]
+canonical_examples: ["二地点の共通平行移動","外積の次数比と符号","対角行列の素数ごとの一次損失"]
+problem_patterns: ["ATX2-A01","ATX2-A02","ATX2-A03","ATX2-A04","ATX2-B01","ATX2-B02","ATX2-B03","ATX2-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":6,"review":4}

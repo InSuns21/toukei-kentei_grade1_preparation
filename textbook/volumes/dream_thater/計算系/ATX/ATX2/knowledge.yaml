@@ -1,0 +1,24 @@
+chapter: ATX2
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX1","LA3E","MOD2","F0-00D2B","MMX9"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.joint-placement-convexity
+    name: "配置の同時凸性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（配置の同時凸性）"]
+    requires: ["arithmetic-tensor.valued-functional","linear.exterior-power-basis-dimension","linear.interior-product-identities"]
+  - id: arithmetic-tensor.first-order-loss
+    name: "尺度の一次損失"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（尺度の一次損失）"]
+    requires: ["arithmetic-tensor.joint-placement-convexity","arithmetic-tensor.simultaneous-adelic-comparison","measure.monotone-convergence-theorem"]
+  - id: arithmetic-tensor.rank-drop-height-bound
+    name: "整数行列の階数落ちの高さ上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（整数行列の階数落ちの高さ上界）"]
+    requires: ["arithmetic-tensor.first-order-loss","arithmetic-tensor.adelic-diagonal-values","algebra.smith-normal-form-theorem"]

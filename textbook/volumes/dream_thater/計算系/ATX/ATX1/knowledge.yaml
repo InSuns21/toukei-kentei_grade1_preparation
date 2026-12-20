@@ -1,0 +1,30 @@
+chapter: ATX1
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG40","ATG39","ATG38","ATG33","FA4","MT5"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.valued-functional
+    name: "付値付きテンソル汎関数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（付値付きテンソル汎関数）"]
+    requires: ["arithmetic-tensor.adelic-functional-rules"]
+  - id: arithmetic-tensor.archimedean-log-mean
+    name: "無限素点対数平均"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（無限素点対数平均）"]
+    requires: ["arithmetic-tensor.local-coefficient-height"]
+  - id: arithmetic-tensor.simultaneous-adelic-comparison
+    name: "同時アデール比較"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（同時アデール比較）"]
+    requires: ["arithmetic-tensor.valued-functional","arithmetic-tensor.archimedean-log-mean","arithmetic-tensor.adelic-comparison-theorem","arithmetic-tensor.stationary-selection","topology.compact-hausdorff-product-fa4","functional.banach-alaoglu","measure.riesz-markov-positive"]
+  - id: arithmetic-tensor.simultaneous-increment-bound
+    name: "同時評価による増分の誤差上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（同時評価による増分の誤差上界）"]
+    requires: ["arithmetic-tensor.simultaneous-adelic-comparison"]

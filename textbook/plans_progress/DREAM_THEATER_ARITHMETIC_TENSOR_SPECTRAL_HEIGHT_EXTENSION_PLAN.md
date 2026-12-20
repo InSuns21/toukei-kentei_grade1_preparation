@@ -1,8 +1,8 @@
 # DREAM THEATER 算術テンソル幾何の発展：同時アデール比較と絶対スペクトル高さ
 
 構成確定日: 2026-12-19 JST
-状態: 設計済み・未着手
-系列予約ID: ATX（初回着手時に実在ID・衝突を確認）
+状態: 進行中（[ATX系列manifest](../dream-theater-series/ATX.yaml)を正本とする）
+系列ID: ATX（初回着手時にID衝突なしを確認）
 講数: **全48講（ATX1–48）**
 
 ## 1. 目的と責務分担
@@ -11,7 +11,7 @@
 
 入口はATG1–40の必要結果（特に7–16/27–40）、ANFの局所次数・格子、TSP/MMXの一般スペクトル、DIOG23–28のWitt/算術jetおよび必要なLA/AG/CA。ATG41–76・SCHの周期/Hodge応用は必修ではない。ATXとATG後半を並行実装・履修できるよう別系列とする。ATXはABC/VJT/AHL/ERHの応用結果に依存しない。ERH60講の12/11版はATG40からの比較を使い、ATXを一律必修にしない。ABC/VJTの既存計画を無断で依存増加させず、後発の強い定理を実際に用いる際にATXへ参照する。ERHで既習となる一般比較・凸性の重複は着手時にATG/ATXの正本へ参照し、ERH固有の有限読み出し・圧力・桁回路はERHに残す。
 
-[AHL](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)ではLiu arXiv:2612.28560v1 §4が使うTheorem 8.4、Lemma 6.18(a), 9.6, 9.10をATX37・40–45から参照する。AHLはFrobenius相関への適用と判別式・carry・主項の整合を担当し、ATXの一般定理の再証明をしない。ATX48の全完了をAHL初期講の着手条件にしない。
+[AHL](../plans/DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)ではLiu arXiv:2612.28560v1 §4が使うTheorem 8.4、Lemma 6.18(a), 9.6, 9.10をATX37・40–45から参照する。AHLはFrobenius相関への適用と判別式・carry・主項の整合を担当し、ATXの一般定理の再証明をしない。ATX48の全完了をAHL初期講の着手条件にしない。
 
 ## 2. 固定資料
 

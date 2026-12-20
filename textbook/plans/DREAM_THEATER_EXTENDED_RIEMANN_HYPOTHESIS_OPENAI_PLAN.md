@@ -18,7 +18,7 @@
 - [ATG1–76](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_GEOMETRY_PLAN.md)のうちTSP/MMX由来の配置汎関数（ATG1–4）、二誤差・移送（ATG7–29の必要結果）、可換コード（ATG31）、アデール比較（ATG33–40）をERH14–18及び後続で使用する。ATG41–76のHodge・周期比較、SCHは必修にしない。ERH16が総虚体から全数体・共通Hへの拡張、ERH17が剰余体のJを担当し、ATG40の一般比較定理とは区別する。ATG31のcut公式はERH24で実際に使用する。未実装のATG/NPCG等が必要な講は先に必要依存を完成させる。
 - ERH19–25は証明の契約と読み出しを定め、ERH26–41はUを閉じる。ERH42–45はLの組立てを先に理解し、桁定理の核心はERH46–55で証明する。後続の定理は予告と条件付き使用に限定し、未証明定理を既習として使わない。ERH56はU/L双方の確定後に実施。ERH57–59は56の帰結、ERH60はRHPの比較に必要な章が完成してから総合監査する。
 
-12/19再設計：ERHは12/12公開のfamily 384を固定して全60講を維持する。後発の一般理論[ATX](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)はこの版の必須入力ではなく、AHL等で使用する。ERH58は臨界線上の極の排除を担当しない。ERH60の比較対象はRHPの必要章（RHP52・56等）でありAHL完成を要求しない。
+12/19再設計：ERHは12/12公開のfamily 384を固定して全60講を維持する。後発の一般理論[ATX](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)はこの版の必須入力ではなく、AHL等で使用する。ERH58は臨界線上の極の排除を担当しない。ERH60の比較対象はRHPの必要章（RHP52・56等）でありAHL完成を要求しない。
 
 ## 3. 講義構成
 

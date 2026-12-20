@@ -1,0 +1,198 @@
+version: 1
+id: ATX
+title: "算術テンソル幾何の発展：同時アデール比較と絶対スペクトル高さ"
+plan: textbook/plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - id: ATX1
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX1
+    status: completed
+    title: "同時アデール比較と代数閉包"
+  - id: ATX2
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX2
+    status: completed
+    title: "同時配置の凸性"
+  - id: ATX3
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX3
+    status: planned
+    title: "Gauss付値と係数抽出"
+  - id: ATX4
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX4
+    status: planned
+    title: "Newton切断付き高さ不等式"
+  - id: ATX5
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX5
+    status: planned
+    title: "tapと有限切断"
+  - id: ATX6
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX6
+    status: planned
+    title: "錐値とエントロピー"
+  - id: ATX7
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX7
+    status: planned
+    title: "プローブの付着と供給"
+  - id: ATX8
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX8
+    status: planned
+    title: "長さ・欠損・容量"
+  - id: ATX9
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX9
+    status: planned
+    title: "証人とmodular格子"
+  - id: ATX10
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX10
+    status: planned
+    title: "角度分解と接合"
+  - id: ATX11
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX11
+    status: planned
+    title: "消失誤差と極限計算"
+  - id: ATX12
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX12
+    status: planned
+    title: "sector指定の回路"
+  - id: ATX13
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX13
+    status: planned
+    title: "移動と整数shadow"
+  - id: ATX14
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX14
+    status: planned
+    title: "付値体の冪と有限環query"
+  - id: ATX15
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX15
+    status: planned
+    title: "局所極限とBose測度"
+  - id: ATX16
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX16
+    status: planned
+    title: "運動量profileの格子"
+  - id: ATX17
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX17
+    status: planned
+    title: "scalar pullと任意角度"
+  - id: ATX18
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX18
+    status: planned
+    title: "profileの積とmonomial定理"
+  - id: ATX19
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX19
+    status: planned
+    title: "有限体の対数円と窓"
+  - id: ATX20
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX20
+    status: planned
+    title: "多項式tensorのsensor"
+  - id: ATX21
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX21
+    status: planned
+    title: "sensor安定性と同時増分"
+  - id: ATX22
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX22
+    status: planned
+    title: "積の読み出し下界"
+  - id: ATX23
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX23
+    status: planned
+    title: "線形対称性と次数射影"
+  - id: ATX24
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX24
+    status: planned
+    title: "単項式平均と半径"
+  - id: ATX25
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX25
+    status: planned
+    title: "有限体乗法の欠損"
+  - id: ATX26
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX26
+    status: planned
+    title: "Witt窓の局所jet"
+  - id: ATX27
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX27
+    status: planned
+    title: "jet probeとFrobenius衝突"
+  - id: ATX28
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX28
+    status: planned
+    title: "複数次数の同時容量"
+  - id: ATX29
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX29
+    status: planned
+    title: "絶対スペクトル高さの入力"
+  - id: ATX30
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX30
+    status: planned
+    title: "最適計量と旗の重み"
+  - id: ATX31
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX31
+    status: planned
+    title: "対称冪とpivot付値"
+  - id: ATX32
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX32
+    status: planned
+    title: "冪・周波数・窓の比較"
+  - id: ATX33
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX33
+    status: planned
+    title: "無限素点kernelの積公式"
+  - id: ATX34
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX34
+    status: planned
+    title: "多項式変形とtail除去"
+  - id: ATX35
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX35
+    status: planned
+    title: "三角分解と相反kernel"
+  - id: ATX36
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX36
+    status: planned
+    title: "任意次数jetの局所補正"
+  - id: ATX37
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX37
+    status: planned
+    title: "jet則と局所体積"
+  - id: ATX38
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX38
+    status: planned
+    title: "乗法gate木の較正"
+  - id: ATX39
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX39
+    status: planned
+    title: "markerと旗の偏極"
+  - id: ATX40
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX40
+    status: planned
+    title: "濾過jetの体積比較の型"
+  - id: ATX41
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX41
+    status: planned
+    title: "短い補助行と中立置換"
+  - id: ATX42
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX42
+    status: planned
+    title: "graph計量と局所体積"
+  - id: ATX43
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX43
+    status: planned
+    title: "任意計量と体積比較の閉包"
+  - id: ATX44
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX44
+    status: planned
+    title: "対称冪による体積移送"
+  - id: ATX45
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX45
+    status: planned
+    title: "packet lineと共通濾過"
+  - id: ATX46
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX46
+    status: planned
+    title: "単項式濾過のinterlacing"
+  - id: ATX47
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX47
+    status: planned
+    title: "代数的旗と独立次数"
+  - id: ATX48
+    path: textbook/volumes/dream_thater/計算系/ATX/ATX48
+    status: planned
+    title: "旗質量・埋込み・適用監査"
