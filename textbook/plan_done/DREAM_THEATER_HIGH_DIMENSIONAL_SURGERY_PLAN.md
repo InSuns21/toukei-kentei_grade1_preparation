@@ -68,7 +68,7 @@ SURG16では、古典的に確立した高次元の議論と4次元の新しい�
 
 ### 5.2 系列の分担と演習
 
-SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)は位相分類、[DIFF4D](../plans/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)は滑らかな障害・ゲージ理論と新しい研究への入口を担当する。SURG1–4からTOP4Dへの既存の依存を逆転させず、SURG16の研究紹介で未完成のDIFF4Dを必修前提にしない。4次元の非可換モノポール論・skein lasagna module・原論文全証明の再構成は、必要な前提と独立した論証単位を調査した上で独立した研究講読 [E4S](../plans/DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）で担当する。
+SURG16は上記の比較と論理の再構成までを担当する。[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)は位相分類、[DIFF4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)は滑らかな障害・ゲージ理論と新しい研究への入口を担当する。SURG1–4からTOP4Dへの既存の依存を逆転させず、SURG16の研究紹介で未完成のDIFF4Dを必修前提にしない。4次元の非可換モノポール論・skein lasagna module・原論文全証明の再構成は、必要な前提と独立した論証単位を調査した上で独立した研究講読 [E4S](../plans/DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）で担当する。
 
 演習には、(i) Whitney円板の一般位置の次元計算、(ii) ホモトピー同値・同相・微分同相の含意と逆の可否、(iii) 反例を仮定したとき位相予想と両立すること、(iv) 連結和のモノイドと群の違い、(v) 存在命題の形式検証が随伴主張を含まないこと、を含める。形式証明の読解は定理文と仮定の対応を評価し、未導入のLeanやモノポール理論の実装を必修演習にしない。
 
