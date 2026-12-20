@@ -7,3 +7,5 @@
 4. [ATX4 Newton切断付き高さ不等式](textbook/volumes/dream_thater/計算系/ATX/ATX4/index.md)
 5. [ATX5 tapと有限切断](textbook/volumes/dream_thater/計算系/ATX/ATX5/index.md)
 6. [ATX6 錐値とエントロピー](textbook/volumes/dream_thater/計算系/ATX/ATX6/index.md)
+7. [ATX7 プローブの付着と供給](textbook/volumes/dream_thater/計算系/ATX/ATX7/index.md)
+8. [ATX8 長さ・欠損・容量](textbook/volumes/dream_thater/計算系/ATX/ATX8/index.md)
