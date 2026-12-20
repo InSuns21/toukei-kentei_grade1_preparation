@@ -1,0 +1,26 @@
+chapter: DIOG21
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG20]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.truncated-analytic
+    name: "複素解析の切断積分計数関数"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.integrated-counting]
+  - id: diophantine-geometry.derivative-contact
+    name: "導関数による接触重複度の評価"
+    kind: lemma
+    introduction: formal
+    requires: [diophantine-geometry.truncated-analytic, diophantine-geometry.integrated-counting]
+  - id: diophantine-geometry.logarithmic-derivative-estimate
+    name: "対数微分の評価"
+    kind: lemma
+    introduction: formal
+    requires: [diophantine-geometry.proximity-characteristic]
+  - id: diophantine-geometry.second-main-three
+    name: "Nevanlinnaの第二主要定理の三点切断版"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.first-main, diophantine-geometry.jensen, diophantine-geometry.derivative-contact, diophantine-geometry.logarithmic-derivative-estimate]

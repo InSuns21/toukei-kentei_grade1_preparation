@@ -21,3 +21,5 @@
 18. [DIOG18 切断計数と判別式](textbook/volumes/dream_thater/代数系/DIOG/DIOG18/index.md)
 19. [DIOG19 標準因子・対数標準因子と豊富性](textbook/volumes/dream_thater/代数系/DIOG/DIOG19/index.md)
 20. [DIOG20 Nevanlinnaの第一主要定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG20/index.md)
+21. [DIOG21 Nevanlinnaの第二主要定理と切断計数](textbook/volumes/dream_thater/代数系/DIOG/DIOG21/index.md)
+22. [DIOG22 Vojtaの予想群と算術の第二主要定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG22/index.md)

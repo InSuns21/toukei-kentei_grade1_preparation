@@ -1,0 +1,21 @@
+chapter: DIOG22
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG21]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.simple-normal-crossings-boundary
+    name: "単純正規交差因子"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.log-canonical]
+  - id: diophantine-geometry.abc-from-truncated-vojta
+    name: "三標点直線の切断不等式からのabc型評価"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-counting, diophantine-geometry.projective-positivity, diophantine-geometry.weil-height-machine]
+  - id: diophantine-geometry.log-general-type-nondensity
+    name: "対数一般型に対する条件付き非稠密性"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.big, diophantine-geometry.log-canonical, diophantine-geometry.ample-height-finiteness, diophantine-geometry.truncated-counting]

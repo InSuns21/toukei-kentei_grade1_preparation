@@ -1,0 +1,23 @@
+id: DIOG22
+title: "Vojtaの予想群と算術の第二主要定理"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG21]
+official_scope: []
+learning_objectives:
+  - "単純正規交差の条件を確認する"
+  - "有理点と有界次数の不等式を区別する"
+  - "非切断形式と切断形式の論理関係を説明する"
+  - "三標点直線の高さと切断計数からabc型評価を導く"
+  - "巨大性を使い条件付き非稠密性を証明する"
+definitions:
+  - { id: DIOG22-DEF-01, name: "単純正規交差因子" }
+theorems:
+  - { id: DIOG22-PROP-01, name: "三標点直線の切断不等式からのabc型評価" }
+  - { id: DIOG22-PROP-02, name: "対数一般型に対する条件付き非稠密性" }
+canonical_examples: ["三標点直線", "1+8=9のradical", "巨大因子と豊富高さの吸収"]
+problem_patterns: [DIOG22-A01, DIOG22-A02, DIOG22-A03, DIOG22-A04, DIOG22-B01, DIOG22-B02, DIOG22-B03, DIOG22-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
