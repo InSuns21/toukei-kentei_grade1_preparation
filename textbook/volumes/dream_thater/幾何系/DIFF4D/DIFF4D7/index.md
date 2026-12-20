@@ -66,9 +66,8 @@ $$
 
 これは外部定理です。出典は K. Uhlenbeck, [Connections with L^p bounds on curvature](https://doi.org/10.1007/BF01947069), Commun. Math. Phys. 83 (1982), 31–42, Theorem 1.3 です。ここでは滑らかな接続と球の場合を使います。局所定理の存在証明そのものは引用します。以下では、なぜ小ささが評価に効くのかを計算します。
 
-<!-- definition-example-start: thm-diff4d7-local-gauge -->
 例えば定数の反Hermite跡零行列 $T$ と滑らかな実関数 $f$ に対し $a=Tdf$ とします。$da=0$ かつ $a\wedge a=0$ なので曲率は零です。$g=\exp(-Tf)$ とすれば $g^{-1}ag=a$、$g^{-1}dg=-Tdf$ であり、変換後は零形式です。発散条件・境界条件・評価をすべて満たします。元の $df$ が大きくても曲率が小さい場合の典型です。
-<!-- definition-example-end -->
+ 
 
 球上の1形式に対するHodge型評価（外部の境界付き楕円評価）を用います。法線成分零の条件下で、球には非零の調和1形式がないため、ある定数 $C_0$ で
 
@@ -97,7 +96,7 @@ $$
 d^*a=0,\qquad d^+a=-\pi_+(a\wedge a).
 $$
 
-[ASD変形複体の記号完全性](../DIFF4D6/index.md#thm-diff4d6-fredholm) で扱った $d^*\oplus d^+$ の主記号は可逆です。小さい曲率のもとでこの楕円系に内部正則性を適用することで、より小さな球の高階微分を制御します。一般の計量での局所評価とこの非線形の正則性は、次節のコンパクト性定理の解析的入力です。
+[ゲージ固定ASD作用素の核・余核](../DIFF4D6/index.md#thm-diff4d6-fredholm) で扱った $d^*\oplus d^+$ の主記号は可逆です。小さい曲率のもとでこの楕円系に内部正則性を適用することで、より小さな球の高階微分を制御します。一般の計量での局所評価とこの非線形の正則性は、次節のコンパクト性定理の解析的入力です。
 
 ## 4. 集中点と失われるエネルギー
 
@@ -156,7 +155,7 @@ $$
 > となる。点がない場合は和を零とする。
 <!-- formal-statement-end -->
 
-外部定理として Donaldson–Kronheimer, [The Geometry of Four-Manifolds](https://academic.oup.com/book/52942), §4.4 のASDコンパクト性、および Uhlenbeck, [Removable singularities in Yang–Mills fields](https://doi.org/10.1007/BF01947070), Commun. Math. Phys. 83 (1982), 11–29 を用います。前者のコンパクト性・エネルギーの整数性と後者の特異点除去は本講で全証明しません。
+外部定理として Donaldson–Kronheimer, [The Geometry of Four-Manifolds](https://academic.oup.com/book/52942), §4.4 のASDコンパクト性、および Uhlenbeck, [Removable singularities in Yang–Mills fields](https://doi.org/10.1007/BF01947068), Commun. Math. Phys. 83 (1982), 11–29 を用います。前者のコンパクト性・エネルギーの整数性と後者の特異点除去は本講で全証明しません。
 
 機構は次の通りです。集中点を避けて小球を選び、局所ゲージと内部楕円評価で滑らかな極限を作ります。重なりでのゲージ変換も制御して極限束を貼り合わせます。点を除いた球で有限エネルギーを持つASD極限は特異点除去定理により、適切な枠で点を越えて延長できます。集中点を拡大した際に得られる非平坦な有限エネルギーASD解は無限遠も除去して $S^4$ の解として扱えます。残りの尺度や環状領域に説明されないエネルギーが残らないことも解析的な定理の内容であり、単に測度を弱収束させただけでは従いません。
 
@@ -187,7 +186,7 @@ $$
 
 ## 5. BPSTで集中を目に見える計算にする
 
-点の付近を拡大して非自明な解を取り出す現象を bubbling といいます。次の計算では [BPSTの曲率ノルム](../../GBG/GBG28/index.md#thm-gbg28-action) の向きを反転してASDとしたものを用います。中心を原点、尺度を $\rho>0$ とするとエネルギー密度は
+曲率の集中に伴い、点の付近を拡大すると非自明なASD解が現れることがあります。この現象が bubbling です。次の計算では [BPSTの曲率ノルム](../../GBG/GBG28/index.md#thm-gbg28-action) の向きを反転してASDとしたものを用います。中心を原点、尺度を $\rho>0$ とするとエネルギー密度は
 
 $$
 f_\rho(x)=\frac{48\rho^4}{(|x|^2+\rho^2)^4}.
