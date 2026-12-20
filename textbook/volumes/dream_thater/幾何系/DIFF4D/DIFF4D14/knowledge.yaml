@@ -1,0 +1,31 @@
+chapter: DIFF4D14
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D13, DIFF4D12, GA2, GA6, MORS2]
+forward_references: []
+concepts:
+  - id: diff4d.sw-perturbed-moduli
+    name: "摂動SWモジュライ空間"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.sw-equations, diff4d.sw-covariance]
+  - id: diff4d.sw-perturbed-bound
+    name: "摂動SWスピノルの上界"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-perturbed-moduli, diff4d.sw-scalar-identity, diff4d.sw-quadratic-norm]
+  - id: diff4d.sw-compactness
+    name: "固定計量でのSWコンパクト性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-perturbed-bound, diff4d.sw-expected-dimension, geometric-analysis.rellich]
+  - id: diff4d.sw-reducible-wall
+    name: "SW可約解の存在条件"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-perturbed-moduli, diff4d.sw-expected-dimension, diff4d.harmonic-intersection-inertia]
+  - id: diff4d.sw-generic-regularity
+    name: "SW摂動による既約解の正則性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-compactness, diff4d.sw-reducible-wall, diff4d.sw-regular-local-dimension, mors.parametric-transversality, mors.sard-theorem]
