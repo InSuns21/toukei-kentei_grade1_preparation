@@ -1,0 +1,42 @@
+chapter: ATG45
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG44","ATG43","ATG42","ATG41","ATG39","ATG33","ATG32","ATG31"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.cold-scored-value
+    name: "得点付き低温値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（得点付き低温値）"]
+    requires: ["arithmetic-tensor.adelic-functional-rules","arithmetic-tensor.generator-volume"]
+  - id: arithmetic-tensor.cold-sector-limit
+    name: "得点成分による低温極限"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（得点成分による低温極限）"]
+    requires: ["arithmetic-tensor.cold-scored-value","arithmetic-tensor.stationary-selection","arithmetic-tensor.sum-bound","arithmetic-tensor.row-volume-rule"]
+  - id: arithmetic-tensor.cold-wire-law
+    name: "低温wireのGaussian則"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（低温wireのGaussian則）"]
+    requires: ["arithmetic-tensor.cold-sector-limit","arithmetic-tensor.scored-exterior-basis-max","arithmetic-tensor.relative-law","arithmetic-tensor.tensor-center"]
+  - id: arithmetic-tensor.mask-presentation
+    name: "マスク表示"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（マスク表示）"]
+    requires: ["arithmetic-tensor.interval-template","arithmetic-tensor.two-temperature-filtrations"]
+  - id: arithmetic-tensor.mask-volume
+    name: "マスク表示の体積と区間テンプレート"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（マスク表示の体積と区間テンプレート）"]
+    requires: ["arithmetic-tensor.mask-presentation","arithmetic-tensor.gaussian-code-cut","arithmetic-tensor.code-cut-rank","arithmetic-tensor.two-flag-intersection","arithmetic-tensor.interval-register-volume","arithmetic-tensor.walsh-register-orthogonal","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.cold-apartment-metric
+    name: "低温apartmentの距離公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（低温apartmentの距離公式）"]
+    requires: ["arithmetic-tensor.mask-volume","arithmetic-tensor.cold-wire-law","arithmetic-tensor.cloud-cat-zero","arithmetic-tensor.tensor-geodesic-box","arithmetic-tensor.tensor-center","arithmetic-tensor.small-tensor-product"]

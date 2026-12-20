@@ -1,0 +1,15 @@
+id: "ATG46"
+title: "局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG45","ATG44","ATG43","ATG42","ATG41","ATG40","ATG39"]
+official_scope: []
+learning_objectives: ["熱モデルのハブ補正と低温尾積分による上界を導く","均衡選択の橋不等式と誤差の最適化を計算する","長い線分の尾積分を再規格化し平均損失を評価する","反復テストとCAT(0)等号伝播で順序境界の等長性を導く","可算条件の選択と余分なビットの評価で全幅に拡張する"]
+definitions: [{"id":"ATG46-DEF-01","name":"熱モデルの相対尾積分"},{"id":"ATG46-DEF-02","name":"均衡選択"}]
+theorems: [{"id":"ATG46-PROP-01","name":"熱尾積分の上界"},{"id":"ATG46-LEM-02","name":"均衡選択の平均下界"},{"id":"ATG46-LEM-03","name":"反復による距離損失の消失"},{"id":"ATG46-PROP-04","name":"長い温度線分の平均損失評価"},{"id":"ATG46-LEM-05","name":"順序境界を横切る等長性"},{"id":"ATG46-THM-06","name":"熱モデルの区間テンプレート定理"}]
+canonical_examples: ["ビット温度の一致","反対位置の旗の長い線分","折れ曲がりを排除する横断線分"]
+problem_patterns: ["ATG46-A01","ATG46-A02","ATG46-A03","ATG46-A04","ATG46-B01","ATG46-B02","ATG46-B03","ATG46-B04","ATG46-B05","ATG46-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":5,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":5,"review":3}

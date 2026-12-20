@@ -1,0 +1,15 @@
+id: "ATG45"
+title: "低温極限のGaussian則・mask表現：wireとapartmentの具体計算"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG44","ATG43","ATG42","ATG41","ATG39","ATG33","ATG32","ATG31"]
+official_scope: []
+learning_objectives: ["得点付き低温値と固定Bでの極限順序を説明する","一色の外積成分とロジスティック裾の条件付き分散からGaussian則を導く","マスク表示の切断階数と体積を計算する","Walsh変換と共有周波数で適合基底・タップ独立性を導く","凸性・安定化・順序交差から距離の二次形式を決定する"]
+definitions: [{"id":"ATG45-DEF-01","name":"得点付き低温値"},{"id":"ATG45-DEF-02","name":"マスク表示"}]
+theorems: [{"id":"ATG45-LEM-01","name":"得点成分による低温極限"},{"id":"ATG45-LEM-02","name":"低温wireのGaussian則"},{"id":"ATG45-LEM-03","name":"マスク表示の体積と区間テンプレート"},{"id":"ATG45-THM-04","name":"低温apartmentの距離公式"}]
+canonical_examples: ["一色成分の二項確率","二値マスクのWalsh係数","四直線の二つの順序"]
+problem_patterns: ["ATG45-A01","ATG45-A02","ATG45-A03","ATG45-A04","ATG45-B01","ATG45-B02","ATG45-B03","ATG45-B04","ATG45-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":13,"exercises":5,"review":3}
