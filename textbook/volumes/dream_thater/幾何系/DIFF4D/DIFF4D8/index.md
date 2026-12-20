@@ -33,7 +33,14 @@ $\operatorname{Sym}^{\ell}(M)$ の元を $Z=\sum_i m_ix_i$ と書き、相異な
 
 <!-- formal-statement-start -->
 > **定義（理想ASD接続）**  
-> 第二Chern数 $k\ge0$ を固定する。整数 $0\le\ell\le k$ に対し、第二Chern数 $k-\ell$ の束の滑らかなASD接続のゲージ同値類 $[A]$ と、$\operatorname{Sym}^\ell(M)$ の元 $Z=\sum_i m_ix_i$ の組 $([A],Z)$ を全位相数 $k$ の理想ASD接続とする。
+> 第二Chern数 $k\ge0$ を固定する。整数 $0\le\ell\le k$ に対し、第二Chern数 $k-\ell$ の束の滑らかなASD接続のゲージ同値類を $[A]$ とする。
+> 対称積の元を次のように表す。
+
+$$
+Z=\sum_i m_ix_i\in\operatorname{Sym}^\ell(M).
+$$
+
+> このとき組 $([A],Z)$ を全位相数 $k$ の理想ASD接続とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d8-ideal -->
