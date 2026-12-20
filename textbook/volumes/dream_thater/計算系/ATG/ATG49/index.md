@@ -4,6 +4,8 @@
 
 一次資料：[Adelic comparison for tensors and Hodge filtrations, C.5–C.6](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L4760-L5450)。
 
+第一変分とは、データを一パラメータで動かしたときの汎関数の一次の変化です。[第一変分の基本的な考え方](../../../物理系/AMECH/AMECH3/index.md#def-amech3-first-variation) では固定端の軌道を動かしましたが、ここでは境界値や穴の半径自体を動かします。
+
 ## 1. 境界に垂直な速度
 
 閉曲面から互いに交わらない座標円板を除いた曲面を考えます。穴 $i$ の円周に定数値 $A_i$ を置き、[穴あき曲面の補間](../ATG48/index.md#prop-atg48-hole-map) を $u$ とします。値域は前講の完備小さい空間であり、[CAT(0) の内分点評価](../ATG42/index.md#thm-atg42-cloud) が成り立ちます。二点の間の測地線の比率 $q$ の点を $[A,P]_q$ と書きます。
@@ -407,7 +409,7 @@ $$
 D\frac{\log(|w|/\rho)}{\log(R/\rho)}.
 $$
 
-内向き境界速度は $D/\log(R/\rho)$ 以下です。[輸送エネルギーの第一変分](#thm-atg49-variation) の半径公式から
+内向き境界速度は $D/\log(R/\rho)$ 以下です。[輸送エネルギーの第一変分](#thm-atg49-variation)（半径を動かす場合）から
 
 $$
 0\le\frac{\partial J}{\partial\log\rho}
@@ -459,9 +461,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$0\le\tau\le1$ として比率 $\tau t_i$ で動かします。各境界の二つの速度の長さは $v_i=t_i d(f_i,g_i)$、距離は $(1-2\tau t_i)d(f_i,g_i)$ なのでその時間微分は $-2v_i$。解を $u,w$、境界距離の調和延長を $H$ とします。[補間の距離比較](../ATG48/index.md#prop-atg48-comparison) により $d(u,w)\le H$ で境界では等号です。従って内向きの距離微分は $\partial_s H$ 以下です。
+$0\le\tau\le1$ として比率 $\tau t_i$ で動かします。各境界の二つの速度の長さは $v_i=t_i d(f_i,g_i)$、距離は $(1-2\tau t_i)d(f_i,g_i)$ なのでその時間微分は $-2v_i$。解を $u,w$、境界距離の調和延長を $H$ とします。[補間の距離比較](../ATG48/index.md#prop-atg48-comparison) により $d(u,w)\le H$ で境界では等号です。従って内向きの距離の片側微分は $\partial_s H$ 以下です。
 
-動く境界では $\tau<1$ で $f_{\tau,i}\ne g_{\tau,i}$ です。標準の CAT(0) の距離第一変分を二つの引数に適用すると、内向きの距離微分と $v_i$ の積は
+動く境界では $\tau<1$ で $f_{\tau,i}\ne g_{\tau,i}$ です。標準の CAT(0) の距離第一変分を二つの引数に適用すると、内向きの距離の片側微分と $v_i$ の積は
 
 $$
 -\langle N_i^u,\partial_\tau f_{\tau,i}\rangle
@@ -528,7 +530,7 @@ $X=-2$ では $(X+sM)^2/(2s)=4^2/4=4$、$X=4$ では $10^2/4=25$。平均は $29
 <!-- solution-start -->
 **詳細解答**
 
-$\partial_x^2H=-2,\partial_y^2H=2$ なので Laplacian は0です。$H(s,0)=ts+s(t-s)=2st-s^2\le2st$。[境界近傍の一様評価](#lem-atg49-collar) でこの二次の小ささを使うと、速度の近似誤差を $s$ で割っても $O(t)$ が残るだけです。
+$\partial_x^2H=-2,\partial_y^2H=2$ なので Laplacian は0です。$H(s,0)=ts+s(t-s)=2st-s^2\le2st$。[境界近傍の一様評価](#lem-atg49-collar) でこの二次の小ささを使うと、速度の近似の誤差を $s$ で割っても $O(t)$ が残るだけです。
 <!-- solution-end -->
 
 <a id="ex-atg49-a04"></a>

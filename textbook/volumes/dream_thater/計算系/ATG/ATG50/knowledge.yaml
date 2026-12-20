@@ -1,7 +1,7 @@
 chapter: ATG50
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG49","ATG48","ATG43","ATG42"]
+prerequisites: ["ATG49","ATG48","ATG43","ATG42","OTR18","GPDE8","GPDE9","STO3","MORS5"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.surface-metric-differential
