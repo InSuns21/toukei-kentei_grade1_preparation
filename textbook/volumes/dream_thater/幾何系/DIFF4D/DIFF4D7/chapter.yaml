@@ -2,7 +2,7 @@ id: DIFF4D7
 title: "Uhlenbeck局所ゲージ・エネルギー集中・bubbling"
 volume: foundations
 status: supplementary
-prerequisites: [DIFF4D5, DIFF4D6]
+prerequisites: [DIFF4D5, DIFF4D6, MT1]
 official_scope: []
 learning_objectives:
   - "4次元での曲率エネルギーの尺度不変性を導ける"
@@ -10,7 +10,7 @@ learning_objectives:
   - "弱収束するエネルギー測度から集中点の有限性を導ける"
   - "ASD極限の電荷収支を計算しBPSTの集中と拡大を説明できる"
 definitions:
-  - { id: DIFF4D7-DEF-01, name: "エネルギー集中点" }
+  - { id: DIFF4D7-DEF-01, name: "閾値付き曲率集中点" }
 theorems:
   - { id: DIFF4D7-PROP-01, name: "4次元曲率の尺度不変性" }
   - { id: DIFF4D7-THM-01, name: "Uhlenbeck小エネルギーゲージ" }
