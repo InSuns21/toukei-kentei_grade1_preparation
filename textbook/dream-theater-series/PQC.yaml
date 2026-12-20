@@ -23,11 +23,11 @@ chapters:
     title: "SVP・CVP・格子簡約"
   - id: PQC5
     path: textbook/volumes/dream_thater/計算系/PQC/PQC5
-    status: planned
+    status: completed
     title: "LLLアルゴリズム"
   - id: PQC6
     path: textbook/volumes/dream_thater/計算系/PQC/PQC6
-    status: planned
+    status: completed
     title: "格子問題の困難性と評価"
   - id: PQC7
     path: textbook/volumes/dream_thater/計算系/PQC/PQC7
