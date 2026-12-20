@@ -1,0 +1,26 @@
+chapter: DIFF4D12
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D11, DIFF4D3, GBG23, GA1]
+forward_references: []
+concepts:
+  - id: diff4d.sw-scalar-identity
+    name: "SWスピノルのスカラー恒等式"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-weitzenbock, diff4d.sw-quadratic-norm, diff4d.sw-equations]
+  - id: diff4d.sw-spinor-bound
+    name: "SWスピノルの一様上界"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.sw-scalar-identity]
+  - id: diff4d.sw-integral-bound
+    name: "SWスピノルの積分評価"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-scalar-identity]
+  - id: diff4d.sw-curvature-bound
+    name: "SW曲率のL²評価"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sw-integral-bound, diff4d.sw-quadratic-norm, diff4d.wedge-sign]
