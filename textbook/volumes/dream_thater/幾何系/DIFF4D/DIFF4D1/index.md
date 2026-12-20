@@ -199,7 +199,7 @@ $$
 
 従って $\omega$ と $*\omega$ の線形結合である $\omega^\pm$ も調和形式です。
 
-[点ごとの直交分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
+[自己双対・反自己双対成分への分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
 <!-- proof-end -->
 
 例えば平坦トーラス $\mathbb R^4/\mathbb Z^4$ では各 $dx^i$ が周期1の大域形式を定めます。係数一定の $dx^{12}+dx^{34}$ は外微分が零で、星を取っても係数一定なので余微分も零です。従って非零の自己双対調和形式です。
@@ -216,7 +216,7 @@ $$
 
 例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は $\int_M d(\xi\wedge\eta)=0$ です。
 
-ここで境界なしの[Stokesの定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
+ここで境界なしの[一般化Stokes公式](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
 
 [4次元多様体の符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature)では交叉形式の実対称行列の正負の慣性指数を考えました。それらを $b_2^+,b_2^-$ と書きます。
 
