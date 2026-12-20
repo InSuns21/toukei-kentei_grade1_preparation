@@ -1,0 +1,66 @@
+chapter: ATX7
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.probe
+    name: "プローブ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（プローブ）"]
+    requires: ["arithmetic-tensor.tap-context","arithmetic-tensor.simultaneous-integral-restriction"]
+  - id: arithmetic-tensor.probe-attachment
+    name: "読み出しと付着"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（読み出しと付着）"]
+    requires: ["arithmetic-tensor.probe","arithmetic-tensor.context-value-type","arithmetic-tensor.context-extension"]
+  - id: arithmetic-tensor.probe-seed-value
+    name: "seed値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（seed値）"]
+    requires: ["arithmetic-tensor.probe","arithmetic-tensor.context-cone-value"]
+  - id: arithmetic-tensor.reading-increment
+    name: "読み出し増分"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（読み出し増分）"]
+    requires: ["arithmetic-tensor.probe-attachment","arithmetic-tensor.probe-seed-value"]
+  - id: arithmetic-tensor.reading-occurrence
+    name: "読み出しの出現"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（読み出しの出現）"]
+    requires: ["arithmetic-tensor.probe-attachment","arithmetic-tensor.context-value-type"]
+  - id: arithmetic-tensor.reading-nonnegativity
+    name: "読み出し増分の非負性と出現による加算"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（読み出し増分の非負性と出現による加算）"]
+    requires: ["arithmetic-tensor.reading-increment","arithmetic-tensor.reading-occurrence","arithmetic-tensor.cone-value-existence","arithmetic-tensor.cone-triangular-invariance","arithmetic-tensor.entropy-cone-tap-bound"]
+  - id: arithmetic-tensor.reading-supply
+    name: "読み出しの供給"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（読み出しの供給）"]
+    requires: ["arithmetic-tensor.reading-increment","arithmetic-tensor.context-extension"]
+  - id: arithmetic-tensor.reading-cut
+    name: "供給のcut rule"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（供給のcut rule）"]
+    requires: ["arithmetic-tensor.reading-supply","arithmetic-tensor.reading-nonnegativity"]
+  - id: arithmetic-tensor.high-tap-supply
+    name: "高いtapによる供給"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（高いtapによる供給）"]
+    requires: ["arithmetic-tensor.reading-cut","arithmetic-tensor.reading-supply","arithmetic-tensor.entropy-cone-tap-bound"]
+  - id: arithmetic-tensor.supplied-reading-addition
+    name: "供給された読み出しの加算則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（供給された読み出しの加算則）"]
+    requires: ["arithmetic-tensor.reading-supply","arithmetic-tensor.reading-nonnegativity"]
