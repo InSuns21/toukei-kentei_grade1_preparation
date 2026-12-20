@@ -2,10 +2,10 @@ id: PQC5
 title: "LLLアルゴリズム"
 volume: foundations
 status: supplementary
-prerequisites: [PQC4]
+prerequisites: [PQC4, CPLX1]
 official_scope: []
 learning_objectives:
-  - LLL簡約基底のサイズ条件とLovász条件を判定できる
+  - LLL簡約基底のサイズ簡約の条件とLovász条件を判定できる
   - 整数列操作と交換による停止性を証明できる
   - 正確な有理数演算のビット計算量を説明できる
   - SVP・CVP近似率と余体積による長さ保証を導出できる
