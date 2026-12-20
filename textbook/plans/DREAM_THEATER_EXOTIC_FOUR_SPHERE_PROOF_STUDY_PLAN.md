@@ -4,7 +4,7 @@
 
 ## 1. 目的と証拠の区分
 
-閉滑らかなホモトピー4球面の構成、位相同相、非微分同相を別々の証明責務として追う。高次元手術・Freedman分類・古典ゲージ理論は[SURG](../plans_progress/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)、[DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)を再利用し、重複執筆しない。形式数学は[FML](../plan_done/DREAM_THEATER_FORMAL_MATHEMATICS_LEAN_PLAN.md)の5–7を中心に再利用する。
+閉滑らかなホモトピー4球面の構成、位相同相、非微分同相を別々の証明責務として追う。高次元手術・Freedman分類・古典ゲージ理論は[SURG](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)、[DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)を再利用し、重複執筆しない。形式数学は[FML](../plan_done/DREAM_THEATER_FORMAL_MATHEMATICS_LEAN_PLAN.md)の5–7を中心に再利用する。
 
 2026-12-13時点: OpenAIの6原稿、別経路のLean証明、Anthropic系の別コード、Sutherlandの検証報告を区別する。MIT資料のページ内更新時刻は2026-12-08 02:12 UTC。両開発のビルド・公理・独立kernel・Comparator等の検証結果が報告され、命題間の同値性の形式化もある。公開版の原稿全体が形式検証されたことを意味しない。未検証の付随主張は条件付き研究講読とし、証明の欠陥が見つかれば明示して設計を修正する。
 
