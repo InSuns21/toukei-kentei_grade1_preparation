@@ -292,7 +292,7 @@ $W_2(\mathbb F_2)$ を例に取ります。[長さ2・3のWitt演算公式](../D
 
 ## 5. 有限体のWitt環と整数の剰余環
 
-素体 $\mathbb F_p$ では各成分の $p$ 乗が元の成分に戻ります。実際、[Frobenius写像](../../FLD/FLD3/index.md#def-fld3-frobenius) は体の準同型で1を固定するため、1の整数倍である素体の全元を固定します。この場合に $p$ 倍が桁の移動を実現します。
+素体 $\mathbb F_p$ では各成分の $p$ 乗が元の成分に戻ります。実際、[Frobenius写像の準同型性](../../FLD/FLD3/index.md#thm-fld3-frobenius-automorphism) により、この写像は体の準同型で1を固定するため、1の整数倍である素体の全元を固定します。この場合に $p$ 倍が桁の移動を実現します。
 
 <a id="thm-diog25-prime-field-witt"></a>
 
@@ -481,7 +481,7 @@ $$
 w(2,3,1)=(2,2^2+2\cdot3,2^4+2\cdot3^2+4\cdot1)=(2,10,38)
 $$
 
-となる なので [単射性](../DIOG24/index.md#thm-diog24-ghost-injective) から展開が確認できます。
+なので [単射性](../DIOG24/index.md#thm-diog24-ghost-injective) から展開が確認できます。
 <!-- solution-end -->
 
 <a id="ex-diog25-c01"></a>
