@@ -4,13 +4,13 @@
 
 前講の[ゲージ作用の微分](../DIFF4D4/index.md#prop-diff4d4-gauge-derivative)で、接続を動かす方向とゲージによる見かけの変化を区別しました。今度は、同じ束の接続のうちどれが曲率のエネルギーを最小にするかを調べます。
 
-以下、$M$ は連結な閉向き付き滑らかなRiemann 4多様体、$P\to M$ は滑らかな右主 $SU(2)$ 束とします。接続 $A$ は滑らかとします。局所行列は跡零反Hermite行列に値を持ち、係数内積は
+以下、$M$ は連結な閉（コンパクトで境界のない）向き付き滑らかなRiemann 4多様体、$P\to M$ は滑らかな右主 $SU(2)$ 束とします。接続 $A$ は滑らかとします。局所行列は跡零反Hermite行列に値を持ち、係数内積は
 
 $$
 \langle X,Y\rangle=-\operatorname{tr}(XY)
 $$
 
-です。跡は基本2次元表現の跡で、$-\operatorname{tr}(X^2)=\operatorname{tr}(X^\dagger X)>0$（$X\ne0$）だから正定値です。$\Omega^j(\operatorname{ad}P)$ は随伴束値の滑らかな $j$ 形式の空間とし、$\|\cdot\|_2$ はこの内積と計量による積分ノルムとします。
+です。$X,Y$ はLie環 $\mathfrak{su}(2)$ の元、$X^\dagger$ は共役転置です。跡は基本2次元表現の跡で、$-\operatorname{tr}(X^2)=\operatorname{tr}(X^\dagger X)>0$（$X\ne0$）だから正定値です。$\Omega^j(\operatorname{ad}P)$ は随伴束値の滑らかな $j$ 形式の空間とし、$\|\cdot\|_2$ はこの内積と計量による積分ノルムとします。
 
 [曲率の局所構造方程式](../../GBG/GBG10/index.md#thm-gbg10-local-formula) は $F_A=dA+A\wedge A$ です。積は形式の外積と行列積を組み合わせます。[2形式の自己双対直交分解](../DIFF4D1/index.md#prop-diff4d1-splitting) を係数ごとに適用すると、星の正負固有空間への射影は
 
@@ -32,7 +32,7 @@ $$
 
 となるので、ASD条件は局所枠の選び方に依存しません。また次節で定義する曲率ノルムの積分も、跡の循環性からゲージ不変になります。
 
-以下で $dx^{ij}=dx^i\wedge dx^j$ と略記します。具体的に、平坦4トーラスの自明束で $A=0$ とすれば、局所構造方程式で曲率は零となりASDです。一方、同じ束で周期 $2\pi$ の座標を用い、$T=\operatorname{diag}(i,-i)$、$A=T\sin x^1dx^2$ とすれば、行列値1形式の外積 $A\wedge A$ は零です。
+以下で $dx^{ij}=dx^i\wedge dx^j$、一般の余接基底では $e^{ij}=e^i\wedge e^j$ と略記します。平坦トーラスは $\mathbb R^4/(2\pi\mathbb Z)^4$ に標準Euclid計量と座標順の向きを入れたものです。座標の微分 $dx^j$ は周期的な貼り合わせで一致し、正の正規直交余接基底を与えます。具体的に、平坦4トーラスの自明束で $A=0$ とすれば、局所構造方程式で曲率は零となりASDです。一方、同じ束で周期 $2\pi$ の座標を用い、$T=\operatorname{diag}(i,-i)$、$A=T\sin x^1dx^2$ とすれば、行列値1形式の外積 $A\wedge A$ は零です。
 
 $$
 F_A=T\cos x^1dx^{12},\qquad
@@ -43,7 +43,7 @@ $$
 
 ## 2. 位相数からエネルギー差を読む
 
-[4次元Riemann計量によるYang–Mills作用](../../GBG/GBG27/index.md#def-gbg27-yang-mills-action) と [SU(2)束の第二Chern数](../../GBG/GBG26/index.md#def-gbg26-chern-number) を次の規約で再利用します。
+曲率の大きさを全体で積分した量をエネルギー $E$ と書きます。これは [4次元Riemann計量によるYang–Mills作用](../../GBG/GBG27/index.md#def-gbg27-yang-mills-action) と [SU(2)束の第二Chern数](../../GBG/GBG26/index.md#def-gbg26-chern-number) の規約を次のように再利用したものです。
 
 $$
 E(A)=\|F_A\|_2^2=-\int_M\operatorname{tr}(F_A\wedge *F_A),
@@ -98,7 +98,7 @@ ASD接続 $A$ には同じ式を適用して $E(A)=8\pi^2k(P)$ です。二式�
 
 ## 3. 最小点付近で接続を動かす
 
-[接続全体のアフィン空間構造](../../GBG/GBG12/index.md#thm-gbg12-connections-affine) により、任意の $a\in\Omega^1(\operatorname{ad}P)$ を用いて $A+ta$ と動かせます。$t$ は実数です。
+[接続全体のアフィン空間構造](../../GBG/GBG12/index.md#thm-gbg12-connections-affine) により、任意の $a\in\Omega^1(\operatorname{ad}P)$ を用いて $A+ta$ と動かせます。$t$ は実数で、接続の変化を指定するパラメータです。$d$ や $d_A$ は $t$ を固定して多様体の座標について微分し、$d/dt$ は $A,a$ を固定して接続の変化に沿った実関数を微分します。
 
 [曲率の差の公式](../../GBG/GBG12/index.md#prop-gbg12-curvature-variation) に $ta$ を代入します。[局所共変外微分](../../GBG/GBG11/index.md#def-gbg11-local-covariant-exterior) は1形式に対し $d_Aa=da+A\wedge a+a\wedge A$ ですから、
 
@@ -170,7 +170,27 @@ $$
 |F|^2=\frac{48\rho^4}{(r^2+\rho^2)^4}.
 $$
 
-半径 $R$ の球のエネルギーは4次元極座標と $u=r^2/\rho^2$ で
+半径 $R>0$ の球のエネルギーを4次元極座標で計算します。3次元単位球面の面積は $2\pi^2$ です（[GBG28の有限作用の計算](../../GBG/GBG28/index.md#thm-gbg28-action)）。
+
+$\rho$ を固定し、$u=r^2/\rho^2$ と置くと $r>0$ で次が成り立ちます。
+
+$$
+\frac{du}{dr}=\frac{2r}{\rho^2}>0.
+$$
+
+従って正の下端から置換積分を適用し、連続な被積分関数の積分で下端を零へ戻せます。
+
+$$
+r^2=\rho^2u,\qquad r\,dr=\frac{\rho^2}{2}\,du
+$$
+
+なので、
+
+$$
+r^3dr=\frac{\rho^4}{2}u\,du,\qquad (r^2+\rho^2)^4=\rho^8(1+u)^4.
+$$
+
+これを代入すると
 
 $$
 E_R=96\pi^2\rho^4\int_0^R
@@ -256,7 +276,7 @@ $$
 周期 $2\pi$ の平坦4トーラスの自明接続を基準とする。$a=T\sin x^1dx^2$、$-\operatorname{tr}(T^2)=1$ とするとき、$E(ta)$ を求め、二次変分と照合せよ。
 
 <!-- solution-start -->
-**詳細解答**。$a\wedge a=0$ なので $F_{ta}=tT\cos x^1dx^{12}$。他の3座標の積分は $(2\pi)^3$、$\cos^2 x^1$ の1周期の積分は $\pi$ です。
+**詳細解答**。[曲率の差の公式](../../GBG/GBG12/index.md#prop-gbg12-curvature-variation) を平坦接続に適用します。$a\wedge a=0$、$da=T\cos x^1dx^{12}$ なので $F_{ta}=tT\cos x^1dx^{12}$。他の3座標の積分は $(2\pi)^3$、$\cos^2 x^1$ の1周期の積分は $\pi$ です。
 
 $$
 E(ta)=8\pi^4 t^2.
@@ -273,10 +293,10 @@ $$
 平坦4トーラスの自明接続で、定数の跡零反Hermite行列 $X,Y$ が $[X,Y]\ne0$ を満たすとする。$a=Xdx^1+Ydx^2$ の一次変化と $E(ta)$ を計算せよ。体積を $V$ とする。
 
 <!-- solution-start -->
-**詳細解答**。係数が定数なので $da=0$、一次変化 $d^+a=0$。一方、行列積の順序を保つと
+**詳細解答**。係数が定数なので $da=0$、一次変化 $d^+a=0$。一方、交換子を $[X,Y]=XY-YX$ と書き、行列積の順序を保って外積を展開すると
 
 $$
-a\wedge a=[X,Y]dx^{12}.
+a\wedge a=XYdx^{12}+YXdx^{21}=[X,Y]dx^{12}.
 $$
 
 従って曲率は $t^2[X,Y]dx^{12}$ で、エネルギーは
@@ -307,7 +327,7 @@ $$
 第4節のBPST接続について、半径 $R>0$ の球のエネルギーの全エネルギーに対する比を $q=R^2/\rho^2$ で表せ。$R$ を固定して $\rho\to0$ とした極限を求めよ。曲率が有界なまま集中するかも答えよ。
 
 <!-- solution-start -->
-**詳細解答**。[BPST曲率ノルム](../../GBG/GBG28/index.md#thm-gbg28-action) を用い、球上の積分を極座標で計算します。置換 $u=r^2/\rho^2$ で $r^3dr=\rho^4u\,du/2$ なので
+**詳細解答**。[BPST曲率ノルム](../../GBG/GBG28/index.md#thm-gbg28-action) を用い、球上の積分を極座標で計算します。第4節と同じ置換 $u=r^2/\rho^2$ を用います。$\rho$ を固定した微分は $du/dr=2r/\rho^2>0$（$r>0$）であり、$r^3dr=\rho^4u\,du/2$ は置換積分の記法です。下端は正の値から零へ移せるので
 
 $$
 \frac{E_R}{8\pi^2}=6\int_0^q\frac{u}{(1+u)^4}du.
