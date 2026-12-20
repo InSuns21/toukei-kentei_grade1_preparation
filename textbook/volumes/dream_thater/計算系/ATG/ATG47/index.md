@@ -4,7 +4,17 @@
 
 一次資料：[Adelic comparison for tensors and Hodge filtrations, C.1–C.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L4014-L4195)。
 
-以下、[小さい表示格子](../ATG43/index.md#def-atg43-small) の完備空間を使い、$\lambda=B^{-1/2}$ とします。各 $B$ でハブ極限を取った後、固定した [自由超フィルター（非主超フィルター）](../../../基礎論系/SET/SET9/index.md#def-set9-free-ultrafilter) $\mathcal U$ に沿って $B\to\infty$ とします。$v$ は出力次元当たりの対数体積、$V_{\rm tot}$ はその次元を掛けた総体積です。$\limsup_{\mathcal U} a_B\le L$ とは、任意の $\epsilon>0$ に対し $\{B:a_B\le L+\epsilon\}$ が $\mathcal U$ に属することです。
+以下、[小さい表示格子](../ATG43/index.md#def-atg43-small) の完備空間を使い、$\lambda=B^{-1/2}$ とします。各 $B$ でハブ極限を取った後、固定した [自由超フィルター（非主超フィルター）](../../../基礎論系/SET/SET9/index.md#def-set9-free-ultrafilter) $\mathcal U$ に沿って $B\to\infty$ とします。
+
+$v$ は出力次元当たりの対数体積、$V_{\rm tot}$ はその次元を掛けた総体積です。
+
+$\limsup_{\mathcal U} a_B\le L$ とは、任意の $\epsilon>0$ に対し 
+
+$
+\{B:a_B\le L+\epsilon\}\in\mathcal U
+$
+
+となることです。
 
 ## 1. 円環に課す境界条件
 
@@ -61,7 +71,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[条件付き対数体積](../ATG41/index.md#def-atg41-pp) の記法で、元の表示の条件行を $R$、出力行を $S$ とし、生成テンソルのブロック和を $Q$ とします。$f(U)$ は独立な行 $U$ を選んだ後の総行体積です。増幅後は $R\otimes I_{p_B},S\otimes I_{p_B}$ で、条件の階数と出力次元はそれぞれ元の $p_B$ 倍です。[固定生成テンソルとの積の等長性](../ATG43/index.md#ref-atg43-fixed-generator) の行体積公式で、補助wireの正規化体積は0なので、任意の独立行の集合 $U$ について
+[条件付き対数体積](../ATG41/index.md#def-atg41-pp) の記法で、元の表示の条件行を $R$、出力行を $S$ とし、生成テンソルのブロック和を $Q$ とします。$f(U)$ は独立な行 $U$ を選んだ後の総行体積です。
+
+増幅後は $R\otimes I_{p_B},S\otimes I_{p_B}$ で、条件の階数と出力次元はそれぞれ元の $p_B$ 倍です。
+
+[固定生成テンソルとの積の等長性](../ATG43/index.md#ref-atg43-fixed-generator) の行体積公式で、補助wireの正規化体積は0なので、任意の独立行の集合 $U$ について
 
 $$
 f_{\rm new}(U\otimes I_{p_B})=p_B f(U).
@@ -253,7 +267,7 @@ $$
 
 ある $\epsilon>0$ で主張が偽なら、$\sup_K(f_B-h)>\epsilon$ となる $B$ の集合が $\mathcal U$ に属します。その集合上で $f_B(z_B)-h(z_B)>\epsilon$ となる点を選び、他の $B$ では任意の境界点を選びます。コンパクト距離空間上の超フィルターは極限点を持つので $z_B\to z$ とできます。$h$ の連続性で $h(z_B)\to h(z)$。従って $\limsup_{\mathcal U}(f_B(z_B)-h(z))\ge\epsilon$ となり矛盾です。
 
-この一様上界が成立する各 $B$ では $f_B-h$ は劣調和で、境界で $\epsilon$ 以下です。[調和関数の平均値性質](../../../解析系/CA/CA6/index.md#thm-ca6-harmonic-mean-value-property) では円周平均と中心値が一致します。劣調和の場合は中心値が円周平均以下です。この平均値不等式を使うと内部でも $\epsilon$ 以下と分かります。最大値を内部で取れば、十分小さい任意の半径の円周で、平均の上界と中心の値が一致します。円周上の値は全て最大値以下なので、連続性から円周全体で最大値を取ります。半径を動かすと小円板上で一定となるため、連結性により境界値を超える最大値は存在できません。
+この一様上界が成立する各 $B$ では $f_B-h$ は劣調和で、境界で $\epsilon$ 以下です。[調和関数の平均値性質](../../../解析系/CA/CA6/index.md#thm-ca6-harmonic-mean-value-property) では円周平均と中心値が一致します。劣調和の場合は中心値が円周平均以下です。最大値を内部で取れば、十分小さい任意の半径の円周で、平均の上界と中心の値が一致します。円周上の値は全て最大値以下なので、連続性から円周全体で最大値を取ります。半径を動かすと小円板上で一定となるため、連結性により境界値を超える最大値は存在できません。従って内部でも $\epsilon$ 以下です。
 
 連続極限 $f$ の劣調和性については任意の閉小円板で、境界値 $f$ の調和延長 $h$ を [Poisson積分によるDirichlet問題の解](../../../解析系/CA/CA6/index.md#thm-ca6-poisson-dirichlet-solution) で作ります。今の比較を使えば中心で $f_B\le h+\epsilon$。極限を取って $\epsilon\downarrow0$ とすると $f$ は円周平均以下です。これは劣調和性です。正則な変数変換でも出力行は正則なままなので同じ議論が使えます。
 <!-- proof-end -->
@@ -409,7 +423,11 @@ $$
 
 これは部分商の出力次元に依存しません。各固定 $n$ について $B$ の極限を先に取っても評価が保たれます。
 
-$g$ の [Poisson 積分](../../../解析系/CA/CA6/index.md#thm-ca6-poisson-dirichlet-solution) $h$ は境界で $g$ に一致します。固定した $n$ と $\epsilon>0$ に対し、$c_{n,B}\le h+e_n+\epsilon$ が境界全体で成り立つ $B$ の集合は $\mathcal U$ に属します。[正則出力の劣調和比較](#prop-atg47-maximum) により $c_{n,B}-h$ は内部で劣調和なので、[境界列による一様比較](#lem-atg47-uniform) の最大値原理でこの上界は内部にも延長されます。
+$g$ の [Poisson 積分](../../../解析系/CA/CA6/index.md#thm-ca6-poisson-dirichlet-solution) $h$ は境界で $g$ に一致します。
+
+固定した $n$ と $\epsilon>0$ に対し、$c_{n,B}\le h+e_n+\epsilon$ が境界全体で成り立つ $B$ の集合は $\mathcal U$ に属します。
+
+[正則出力の劣調和比較](#prop-atg47-maximum) により $c_{n,B}-h$ は内部で劣調和なので、[境界列による一様比較](#lem-atg47-uniform) の最大値原理でこの上界は内部にも延長されます。
 
 固定した内点 $z$ において体積差の評価を合わせると
 
