@@ -1,7 +1,7 @@
 chapter: DIFF4D7
 scope: dream-theater
 coverage: complete
-prerequisites: [DIFF4D5, DIFF4D6]
+prerequisites: [DIFF4D5, DIFF4D6, MT1]
 forward_references: []
 concepts:
   - id: diff4d.scaling
@@ -15,7 +15,7 @@ concepts:
     introduction: formal
     requires: [diff4d.coulomb-slice, diff4d.sobolev-gauge-space, diff4d.scaling]
   - id: diff4d.concentration
-    name: "エネルギー集中点"
+    name: "閾値付き曲率集中点"
     kind: definition
     introduction: formal
     requires: []
