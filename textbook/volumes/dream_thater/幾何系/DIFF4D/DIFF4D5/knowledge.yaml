@@ -1,0 +1,16 @@
+chapter: DIFF4D5
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D1, DIFF4D4, GBG27, GBG28]
+forward_references: []
+concepts:
+  - id: diff4d.asd-energy-gap
+    name: "ASD接続の固定束エネルギー差"
+    kind: proposition
+    introduction: formal
+    requires: [gauge.curvature-self-duality, gauge.yang-mills-topological-bound]
+  - id: diff4d.asd-second-variation
+    name: "ASD接続でのYang–Mills二次変分"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.asd-energy-gap, gauge.local-covariant-exterior-derivative, gauge.principal-connections-affine]
