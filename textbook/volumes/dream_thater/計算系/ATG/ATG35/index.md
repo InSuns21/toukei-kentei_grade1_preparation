@@ -249,9 +249,7 @@ $$
 \int_C D_J=J\left(\int_{C\setminus(C+w/J)}f_J-\int_{(C+w/J)\setminus C}f_J\right).
 $$
 
-差分の二領域の面積は $O(1/J)$ です。一様収束で $f_J$ を $f(x)=|x-b-\rho w|$ に置き換えたときの誤差は $J\,O(1/J)o(1)=o(1)$。従って極限は $\int_C-\partial_w f(x)\,dx$ です。
-
-ここで $\partial_w f(x)$ は $b,\rho,w$ を固定し、$s=0$ で $s\mapsto f(x+sw)$ を微分する方向微分です。箱の直径を $\rho|w|$ より小さく取れば $x\ne b+\rho w$ なので、二乗ノルムの平方根に連鎖律を適用できます。
+差分の二領域の面積は $O(1/J)$ です。一様収束で $f_J$ を $f(x)=|x-b-\rho w|$ に置き換えたときの誤差は $J\,O(1/J)o(1)=o(1)$。ここで $\partial_w f(x)$ は $b,\rho,w$ を固定し、$s=0$ で $s\mapsto f(x+sw)$ を微分する方向微分です。従って極限は $\int_C-\partial_w f(x)\,dx$ です。箱の直径を $\rho|w|$ より小さく取れば $x\ne b+\rho w$ なので、二乗ノルムの平方根に連鎖律を適用できます。
 
 $$
 \begin{aligned}
