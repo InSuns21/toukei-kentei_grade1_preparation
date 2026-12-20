@@ -1,0 +1,36 @@
+chapter: PQC14
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC11","MCR20","MCR27","PQC1"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.fo-base
+    name: "FO簡約模型の基礎暗号条件"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（FO簡約模型の基礎暗号条件）"]
+    requires: []
+  - id: post-quantum-cryptography.fo-kem
+    name: "暗黙的棄却を用いるFO型KEM"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（暗黙的棄却を用いるFO型KEM）"]
+    requires: ["post-quantum-cryptography.fo-base"]
+  - id: post-quantum-cryptography.fo-correctness
+    name: "FO型KEMの完全正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（FO型KEMの完全正当性）"]
+    requires: ["post-quantum-cryptography.fo-kem"]
+  - id: post-quantum-cryptography.fo-table
+    name: "FO型解除の表による模擬"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（FO型解除の表による模擬）"]
+    requires: ["post-quantum-cryptography.fo-kem"]
+  - id: post-quantum-cryptography.fo-rom
+    name: "古典ランダムオラクル模型でのFO型安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（古典ランダムオラクル模型でのFO型安全性）"]
+    requires: ["post-quantum-cryptography.fo-table"]

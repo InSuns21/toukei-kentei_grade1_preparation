@@ -1,0 +1,24 @@
+id: PQC14
+title: "CCA KEMとFujisaki–Okamoto変換"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC11","MCR20","MCR27","PQC1"]
+official_scope: []
+learning_objectives:
+  - KEMの挑戦と解除問い合わせの制約を説明できる
+  - 再暗号化検査と暗黙的棄却を計算し完全正当性を証明できる
+  - 古典ROMで表による解除模擬と一方向性への帰着を導出できる
+  - 復号失敗・QROM・実仕様で追加される証明責務を区別できる
+definitions:
+  - { id: PQC14-DEF-01, name: "FO簡約模型の基礎暗号条件" }
+  - { id: PQC14-DEF-02, name: "暗黙的棄却を用いるFO型KEM" }
+theorems:
+  - { id: PQC14-THM-01, name: "FO型KEMの完全正当性" }
+  - { id: PQC14-THM-02, name: "FO型解除の表による模擬" }
+  - { id: PQC14-THM-03, name: "古典ランダムオラクル模型でのFO型安全性" }
+canonical_examples: ["安全性ゲームの優位性","拡散条件","再暗号化の一致","挑戦の制約"]
+problem_patterns: ["PQC14-A01","PQC14-A02","PQC14-A03","PQC14-A04","PQC14-B01","PQC14-B02","PQC14-B03","PQC14-B04","PQC14-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 4, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
