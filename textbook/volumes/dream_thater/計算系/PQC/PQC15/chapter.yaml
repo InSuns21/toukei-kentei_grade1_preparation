@@ -2,7 +2,7 @@ id: PQC15
 title: "ML-KEM"
 volume: foundations
 status: supplementary
-prerequisites: ["PQC12","PQC14"]
+prerequisites: ["PQC12","PQC14","FFT4"]
 official_scope: []
 learning_objectives:
   - 係数表示でML-KEMの内部暗号と圧縮・伸長を計算できる

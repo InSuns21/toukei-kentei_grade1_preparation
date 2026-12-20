@@ -1,7 +1,7 @@
 chapter: PQC15
 scope: dream-theater
 coverage: complete
-prerequisites: ["PQC12","PQC14"]
+prerequisites: ["PQC12","PQC14","FFT4"]
 forward_references: []
 concepts:
   - id: post-quantum-cryptography.mlkem-compression

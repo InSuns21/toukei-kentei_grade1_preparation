@@ -90,7 +90,21 @@ $$
 <!-- formal-statement-start -->
 > **定義（ML-DSAの上位係数と下位係数）**
 >
-> 正整数 $\gamma_2$ に対して $g=2\gamma_2$ が $q-1$ を割り、$L=(q-1)/g\ge2$ とする。$r\in\mathbb Z_q$ に対し、$0\le a<L$、$r\equiv ga+b\pmod q$ となる $(a,b)$ を、$a=0$ なら $-\gamma_2\le b\le\gamma_2$、$a\ne0$ なら $-\gamma_2<b\le\gamma_2$ という条件で取る。
+> 正整数 $\gamma_2$ に対して $g=2\gamma_2$ が $q-1$ を割るとする。$L=(q-1)/g\ge2$ と置く。
+>
+> 各 $r\in\mathbb Z_q$ に対し、次の条件を満たす整数の組 $(a,b)$ を取る。
+
+$
+0\le a<L,\qquad r\equiv ga+b\pmod q,
+$
+
+$
+\begin{cases}
+-\gamma_2\le b\le\gamma_2 & (a=0),\\
+-\gamma_2<b\le\gamma_2 & (a\ne0).
+\end{cases}
+$
+
 >
 > $\operatorname{HighBits}(r)=a,\operatorname{LowBits}(r)=b$ と定め、ベクトルや多項式には各係数に適用する。
 <!-- formal-statement-end -->
