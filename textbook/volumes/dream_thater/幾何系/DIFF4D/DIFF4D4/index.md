@@ -326,7 +326,7 @@ $g^{-1}Ag+g^{-1}dg=A$ の両辺に左から $g$ を掛けると $dg+Ag-gA=0$。�
 
 曲線 $\gamma(t)$ 上の局所枠で $A_t=A_{\gamma(t)}(\dot\gamma(t))$ と置きます。これは接続1形式を曲線の接ベクトルに作用させた行列で、接続全体のパラメータ微分ではありません。
 
-[平行移動の局所公式](../../GBG/GBG14/index.md#prop-gbg14-local-transport) により、平行移動行列 $U(t)$ は $U(0)=I$、$U'(t)=-A_t U(t)$ を満たします。
+[局所輸送行列とsection変更](../../GBG/GBG14/index.md#prop-gbg14-local-transport) により、平行移動行列 $U(t)$ は $U(0)=I$、$U'(t)=-A_t U(t)$ を満たします。
 
 ここでプライムは $d/dt$ で、$g(t)=g(\gamma(t))$ の微分は連鎖律で $g'(t)=(dg)_{\gamma(t)}(\dot\gamma(t))$ です。
 
