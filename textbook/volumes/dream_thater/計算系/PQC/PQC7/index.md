@@ -42,7 +42,7 @@ $$
 
 中心 $c$ を格子点だけ平行移動しても $Z_{L,s,c}$ は変わりません。中心を少しずらした場合にも総和がほぼ一定となる条件を求めたいので、周期関数の周波数成分を調べます。[双対格子](../PQC2/index.md#def-pqc2-dual) $L^*$ は全ての $x\in L$ に対して内積が整数になる点の集合です。[双対基底公式](../PQC2/index.md#thm-pqc2-dual-basis)より $L^*=B^{-T}\mathbb Z^d$ です。
 
-連続関数 $g$ の Fourier 変換を $\widehat g(y)=\int_{\mathbb R^d}g(x)e^{-2\pi i\langle x,y\rangle}\,dx$ とします。Gaussian は各階の導関数が多項式と Gaussian の積で、どの多項式を掛けても有界です。このような急減少する滑らかな関数について Poisson 和公式を適用できます。
+可積分な関数 $g$ の [Fourier 変換](../../../解析系/FOU/FOU3/index.md#def-fou3-fourier-transform)を $\widehat g(y)=\int_{\mathbb R^d}g(x)e^{-2\pi i\langle x,y\rangle}\,dx$ とします。FOU3の角周波数を $2\pi y$ に置き換えた規約です。Gaussian は各階の導関数が多項式と Gaussian の積で、どの多項式を掛けても有界です。このような急減少する滑らかな関数について Poisson 和公式を適用できます。
 
 <a id="thm-pqc7-gaussian-periodization"></a>
 
@@ -66,20 +66,20 @@ Gaussian の Fourier 変換を求め、周期化の Fourier 係数を計算し�
 <!-- proof-start -->
 ### 証明
 
-一次元で $g(x)=e^{-\pi x^2}$、$F(t)=\widehat g(t)$ とします。$|x|g(x)$ は可積分なので積分内で微分でき、
+一次元の [GaussianのFourier変換](../../../解析系/FOU/FOU3/index.md#lem-fou3-gaussian-transform)に $a=\pi/s^2$、角周波数 $\xi=2\pi y$ を代入します。
 
 $$
-F'(t)=\int_{\mathbb R}(-2\pi i x)g(x)e^{-2\pi ixt}\,dx
-=i\int_{\mathbb R}g'(x)e^{-2\pi ixt}\,dx.
+\int_{\mathbb R}e^{-\pi x^2/s^2}e^{-2\pi ixy}\,dx
+=\sqrt{\frac{\pi}{\pi/s^2}}e^{-(2\pi y)^2/(4\pi/s^2)}
+=s e^{-\pi s^2 y^2}.
 $$
 
-部分積分で境界項は0となり、$F'(t)=-2\pi t F(t)$ です。Gaussian 積分から $F(0)=1$、従って $F(t)=e^{-\pi t^2}$ です。$x=su$ の置換と各座標の積分に分ける操作（絶対可積分性による）から
+$d$ 次元の積分は絶対可積分です。各座標の Gaussian に積分を分けると
 
 $$
-\widehat{\rho_s}(y)=s^d e^{-\pi s^2\|y\|^2}
+\widehat{\rho_s}(y)=\prod_{j=1}^d s e^{-\pi s^2 y_j^2}
+=s^d e^{-\pi s^2\|y\|^2}.
 $$
-
-を得ます。
 
 Poisson 和公式のこの場合を確認します。$H(t)=\sum_{z\in\mathbb Z^d}\rho_s(B(t+z))$ とします。先の正規化の評価は $t\in[0,1]^d$ で一様な上界を与えるので、この和は一様絶対収束し $H$ は連続な各座標1周期の関数です。整数 $k$ に対する Fourier 係数は
 
@@ -94,7 +94,13 @@ h_k=\int_{\mathbb R^d}\rho_s(Bu)e^{-2\pi i\langle k,u\rangle}\,du
 =\frac1D\widehat{\rho_s}(B^{-T}k).
 $$
 
-最後の等号は $x=Bu$、$du=dx/D$ の変数変換です。係数は双対格子上の Gaussian 重みなので絶対総和可能です。従ってその Fourier 級数は一様収束します。ここで連続周期関数に対する Fourier 係数の一意性（全係数が0なら関数が0、例えば Fejér 平均の一様収束から従う）を使うと、級数は $H$ と一致します。任意の $c$ について $t=B^{-1}c$ とすれば $\rho_s$ の偶対称性と $z\mapsto-z$ により $H(t)=Z_{L,s,c}$ です。$k$ を $y=B^{-T}k$ に置き換えれば主張を得ます。
+最後の等号は $x=Bu$、$du=dx/D$ の変数変換です。係数は双対格子上の Gaussian 重みなので絶対総和可能です。従ってその Fourier 級数は一様収束します。この級数と $H$ の差は連続な周期関数で、全 Fourier 係数が0です。一次元では [Fejér平均の一様近似定理](../../../解析系/FOU/FOU2/index.md#thm-fou2-fejer-uniform)（周期を $2\pi$ から1へ変数変換し、実部・虚部へ別々に適用）により差が0です。実際、全係数が0なら全ての有限 Fejér 平均が0で、一様極限も0です。多次元でも帰納法を使えます。差を $G(t_1,t')$ とし、任意の整数 $k_1$ に対して
+
+$
+G_{k_1}(t')=\int_0^1G(t_1,t')e^{-2\pi i k_1 t_1}\,dt_1
+$
+
+は連続で、残る $d-1$ 座標の全 Fourier 係数が0です。帰納法により $G_{k_1}=0$ です。各 $t'$ を固定した一次元の関数 $G(\cdot,t')$ は全係数が0なので再び一次元の結果で0です。これで級数は $H$ と一致します。任意の $c$ について $t=B^{-1}c$ とすれば $\rho_s$ の偶対称性と $z\mapsto-z$ により $H(t)=Z_{L,s,c}$ です。$k$ を $y=B^{-T}k$ に置き換えれば主張を得ます。
 <!-- proof-end -->
 
 ## 3. 平滑化パラメータ
