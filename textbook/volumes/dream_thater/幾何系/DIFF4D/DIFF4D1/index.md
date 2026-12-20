@@ -8,7 +8,7 @@
 
 ## 1. 2形式の6方向を分ける
 
-正の正規直交余接基底を $e^1,\ldots,e^4$ とし、$e^{ij}=e^i\wedge e^j$（$i<j$）と略記します。6個の $e^{ij}$ が2形式の正規直交基底です。体積形式は $dV=e^1\wedge e^2\wedge e^3\wedge e^4$ です。
+接空間の正の正規直交基底 $e_1,\ldots,e_4$ に双対な（$e^i(e_j)=\delta_{ij}$、$\delta_{ij}$ は Kronecker のデルタ）正の正規直交余接基底を $e^1,\ldots,e^4$ とし、$e^{ij}=e^i\wedge e^j$（$i<j$）と略記します。6個の $e^{ij}$ が2形式の正規直交基底です。体積形式は $dV=e^1\wedge e^2\wedge e^3\wedge e^4$ です。
 
 [Hodge星作用素](../../GA/GA6/index.md#def-ga6-hodge-star)は次の関係で定まります。
 
@@ -31,13 +31,13 @@ $$
 
 [4次元の星の二乗](../../GBG/GBG27/index.md#prop-gbg27-star-involution)で確認したとおり、この表を二回適用すると恒等写像になり、星は内積も保ちます。正定値計量を使うことが重要です。
 
-星の固有値は $+1$ と $-1$ です。この二方向を区別すると、外積の符号まで分かるようになります。
+星の二乗が恒等写像なので、非零の固有ベクトルの固有値 $\lambda$ は $\lambda^2=1$ を満たします。表から $e^{12}+e^{34}$ と $e^{12}-e^{34}$ はそれぞれ $+1,-1$ の固有ベクトルです。この二方向を区別すると、外積の符号まで分かるようになります。
 
 <a id="def-diff4d1-dual-forms"></a>
 
 <!-- formal-statement-start -->
 > **定義（自己双対・反自己双対2形式）**  
-> 向き付き4次元実内積空間の2形式 $\alpha$ について
+> 向き付き正定値4次元実内積空間の2形式 $\alpha$ について
 
 $$
 *\alpha=\alpha,\qquad *\alpha=-\alpha
@@ -56,7 +56,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（2形式の自己双対直交分解）**  
-> 向き付き4次元実内積空間では、任意の2形式 $\alpha$ が
+> 向き付き正定値4次元実内積空間では、任意の2形式 $\alpha$ が
 
 $$
 \alpha=\alpha^++\alpha^-,
@@ -105,7 +105,7 @@ $$
 
 と置きます。それぞれ星の固有値は $\pm1$ で、元の基底の直交性から各符号内で正規直交しています。六つを合わせると互いに直交する6個の非零ベクトルなので、6次元の全空間を張ります。各固有空間の次元は3です。
 
-多様体上では滑らかな局所正規直交余接基底で同じ計算ができ、二つの射影 $(I\pm *)/2$ は基底に依存せず滑らかです。従って各固有空間をファイバーとする階数3の部分ベクトル束が得られます。
+多様体上では滑らかな局所正規直交余接基底で同じ計算ができ、恒等作用素を $I$ と書くと、二つの射影 $(I\pm *)/2$ は基底に依存せず滑らかです。従って各固有空間をファイバーとする階数3の部分ベクトル束が得られます。
 <!-- proof-end -->
 
 ## 2. 外積の符号を計量で読む
@@ -116,7 +116,7 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（2形式の外積と正負成分）**  
-> 向き付き4次元実内積空間の2形式 $\alpha,\beta$ について
+> 向き付き正定値4次元実内積空間の2形式 $\alpha,\beta$ について
 
 $$
 \alpha\wedge\beta=
@@ -159,9 +159,9 @@ $$
 
 ## 3. 調和2形式にも分解が残るか
 
-点ごとの分解だけでは、コホモロジー類の分解にはなりません。閉形式 $\omega$ でも $*\omega$ が閉とは限らないからです。そこで閉性に加えて余微分が零である調和形式に限定します。
+点ごとの分解だけでは、コホモロジー類の分解にはなりません。閉形式 $\omega$ でも $*\omega$ が閉とは限らないからです。そこで閉性に加えて余微分が零である[調和形式](../../GA/GA6/index.md#def-ga6-harmonic-form)に限定します。ここで $d$ は[外微分](../../GEO/GEO7/index.md#def-geo7-exterior-derivative)で、形式の次数を1上げます。
 
-[余微分の定義](../../GA/GA6/index.md#def-ga6-codifferential)では、4次元で正の次数の形式に対して $\delta=-*d*$ です。[エネルギー恒等式と調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)によれば、閉多様体で調和形式であることは $d\omega=0$ かつ $\delta\omega=0$ と同値です。
+[余微分の定義](../../GA/GA6/index.md#def-ga6-codifferential)では、4次元で正の次数の形式に対して $\delta=-*d*$ です。[エネルギー恒等式と調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)によれば、閉多様体（コンパクトで境界なし）で調和形式であることは $d\omega=0$ かつ $\delta\omega=0$ と同値です。
 
 <a id="prop-diff4d1-harmonic-splitting"></a>
 
@@ -185,7 +185,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\omega\in\mathcal H^2$ とします。前述の[調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)で $d\omega=\delta\omega=0$ です。余微分の式から $*d(*\omega)=0$。3形式から1形式への星は可逆なので $d(*\omega)=0$ です。
+$\omega\in\mathcal H^2$ とします。前述の[調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)で $d\omega=\delta\omega=0$ です。[余微分の式](../../GA/GA6/index.md#def-ga6-codifferential)から $*d(*\omega)=0$。3形式から1形式への星は可逆なので $d(*\omega)=0$ です。
 
 また
 
@@ -195,11 +195,11 @@ $$
 
 です。
 
-再び調和性の判定を適用して $*\omega$ も調和形式と分かります。
+再び[調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)を適用して $*\omega$ も調和形式と分かります。
 
 従って $\omega$ と $*\omega$ の線形結合である $\omega^\pm$ も調和形式です。
 
-[自己双対・反自己双対成分への分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
+[自己双対・反自己双対成分への分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。ここで2形式の積分内積は $(\omega,\eta)_2=\int_M\langle\omega,\eta\rangle_g dV$ です。
 <!-- proof-end -->
 
 例えば平坦トーラス $\mathbb R^4/\mathbb Z^4$ では各 $dx^i$ が周期1の大域形式を定めます。係数一定の $dx^{12}+dx^{34}$ は外微分が零で、星を取っても係数一定なので余微分も零です。従って非零の自己双対調和形式です。
@@ -214,7 +214,13 @@ $$
 
 と書けます。
 
-例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は $\int_M d(\xi\wedge\eta)=0$ です。
+例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は[次数付きLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz)（$\xi$ の次数は1）から
+
+$$
+d(\xi\wedge\eta)=d\xi\wedge\eta-\xi\wedge d\eta=d\xi\wedge\eta
+$$
+
+となり、$\int_M d(\xi\wedge\eta)=0$ です。
 
 ここで境界なしの[一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
 
@@ -283,7 +289,7 @@ $$
 
 従って実交叉行列は $(1)$、第2 Betti数は1です。
 
-上の定理で任意のRiemann計量に対して $\dim\mathcal H^+=1$、$\dim\mathcal H^-=0$ です。
+[調和2形式と交叉形式の慣性指数](#thm-diff4d1-betti-sign)で任意のRiemann計量に対して $\dim\mathcal H^+=1$、$\dim\mathcal H^-=0$ です。
 
 非零の調和2形式は必ず自己双対となります。
 
@@ -359,7 +365,13 @@ $$
 =\alpha\wedge(-*\beta).
 $$
 
-任意の $\alpha$ に対して成り立ち、星の一意性から $*'=-*$。余微分の式には星が二度現れるため余微分は変わらず、調和空間も変わりません。固有値が交換するので $b_2^{\prime+}=b_2^-$、$b_2^{\prime-}=b_2^+$ です。
+任意の $\alpha$ に対して成り立ち、星の一意性から $*'=-*$。[余微分の式](../../GA/GA6/index.md#def-ga6-codifferential)には星が二度現れます。
+
+$$
+\delta'=-*'d*'=-(-*)d(-*)=\delta.
+$$
+
+従って [調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)により調和空間も変わりません。固有値が交換するので $b_2^{\prime+}=b_2^-$、$b_2^{\prime-}=b_2^+$ です。
 <!-- solution-end -->
 
 <a id="ex-diff4d1-b1"></a>
@@ -371,7 +383,14 @@ $$
 標準計量の平坦トーラス $\mathbb R^4/\mathbb Z^4$ で $\omega=\sin(2\pi x^1)dx^{12}$ とする。$d\omega=0$ だが $d(*\omega)$ は恒等的に零ではないことを確かめてください。
 
 <!-- solution-start -->
-係数の微分は $2\pi\cos(2\pi x^1)dx^1$ です。従って
+ここで $dx^{ij}=dx^i\wedge dx^j$ は大域的に定まる周期的な1形式の外積です。$x^1$ は周期1の局所座標で、係数 $f=\sin(2\pi x^1)$ は他の座標に依存しません。[外微分](../../GEO/GEO7/index.md#def-geo7-exterior-derivative)と連鎖律から
+
+$$
+df=\sum_{a=1}^4\frac{\partial f}{\partial x^a}dx^a
+=2\pi\cos(2\pi x^1)dx^1.
+$$
+
+各 $dx^a$ は閉形式なので、[次数付きLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz)で $d(fdx^{12})=df\wedge dx^{12}$ です。従って
 
 $$
 d\omega=2\pi\cos(2\pi x^1)dx^1\wedge dx^{12}=0.
@@ -415,7 +434,7 @@ $$
 閉向き付き滑らかな4次元Riemann多様体で、滑らかな1形式 $\xi$ に対し $\omega=d\xi$ が自己双対なら $\omega=0$ を証明してください。
 
 <!-- solution-start -->
-外微分の二乗は零なので $d\omega=0$ です。[2形式の外積と正負成分](#prop-diff4d1-wedge-sign)により $\omega\wedge\omega=|\omega|_g^2dV$。
+[外微分の二乗が零になること](../../GEO/GEO7/index.md#thm-geo7-d-square-zero)から $d\omega=0$ です。[2形式の外積と正負成分](#prop-diff4d1-wedge-sign)により $\omega\wedge\omega=|\omega|_g^2dV$。
 
 [次数付きLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数1の $\xi$ に用いると
 
@@ -452,7 +471,7 @@ $$
 u_3^\pm=(dx^{14}\pm dx^{23})/\sqrt2
 $$
 
-とします。各符号の星条件を満たし、線形結合なので調和です。基本領域の体積は1。点ごとの内積が $\delta_{ij}$ なので積分内積も $\delta_{ij}$ になります。
+とします。各符号の星条件を満たし、線形結合なので調和です。基本領域の体積は1。点ごとの同符号間の内積が $\delta_{ij}$（$i=j$ なら1、それ以外は0）なので積分内積も $\delta_{ij}$ になります。
 
 [2形式の外積と正負成分](#prop-diff4d1-wedge-sign)により同符号間の交叉値は正側で $\delta_{ij}$、負側で $-\delta_{ij}$、異符号間は0。実基底で交叉行列は $\operatorname{diag}(1,1,1,-1,-1,-1)$ です。従って正負は各3、符号数は0です。
 <!-- solution-end -->
