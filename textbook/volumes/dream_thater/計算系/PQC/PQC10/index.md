@@ -97,9 +97,9 @@ $$
 
 近似率 $\gamma\ge1$ の GapSVP は入力格子と正の閾値 $R$ について、次の二つを区別する約束付き問題です。
 
-$
+$$
 \lambda_1(L)\le R,\qquad \lambda_1(L)>\gamma R.
-$
+$$
 
 SIVP は独立な $n$ 本の格子点を全て長さ $\gamma\lambda_n(L)$ 以下で出力する問題です。
 
