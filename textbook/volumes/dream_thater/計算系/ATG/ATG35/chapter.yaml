@@ -2,7 +2,7 @@ id: "ATG35"
 title: "高さ評価と平方上の増幅：次数・誤差・高さのスケール"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG34","ATG33","ATG3","MMX8","MMX9","MMX10","ANF6","ANF7","ANF19"]
+prerequisites: ["ATG34","ATG33","ATG3","MMX8","MMX9","MMX10","ANF6","ANF7","ANF19","MT1"]
 official_scope: []
 learning_objectives: ["高さ評価の反証分解から共通単数を選ぶ","ノルム余裕と価格余裕を割合で分離する","平方増幅のタイル数とラベル次元を数える","微小変位の価格を差分・測地線で回復する","平滑化と極小性で平方の上下評価を証明する"]
 definitions: [{"id":"ATG35-DEF-01","name":"平方増幅テンソル"}]
