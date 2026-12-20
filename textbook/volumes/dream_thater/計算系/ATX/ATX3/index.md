@@ -350,8 +350,7 @@ $d=2,D=2,n=3$ の指数候補数と、$W(S)=2$ のときの誤差上界を求め
 
 $$
 V=\begin{pmatrix}1&0\\1&1\end{pmatrix},\qquad V^{-1}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}.
-$
-
+$$
 行列式は1なので整逆行列です。$A=T(0)$、$B=T(1)-T(0)$。スカラー $-1$ の付値は0、和の上界から $\Pi(A)\le b$、$\Pi(B)\le b+W\ln2$。これは命題の逆方向の補間の小さい例です。
 <!-- solution-end -->
 
@@ -372,8 +371,7 @@ $T(0)=A$、$T(2)=A+2B$ なので、係数列を評価列へ送る行列とその
 
 $$
 V=\begin{pmatrix}1&0\\1&2\end{pmatrix},\qquad V^{-1}=\begin{pmatrix}1&0\\-1/2&1/2\end{pmatrix}.
-$
-
+$$
 行列式2は単元ではありません。$B=(T(2)-T(0))/2$ なので、$\nu=\lambda\ln2\operatorname{ord}_2$ なら $\Pi(B)\le b+W\ln2+\lambda\ln2$。点0と2の還元が一致するため、費用なしの補間が壊れます。
 <!-- solution-end -->
 
