@@ -5,3 +5,5 @@
 2. [PQC2 格子の基底と双対格子](textbook/volumes/dream_thater/計算系/PQC/PQC2/index.md)
 3. [PQC3 格子の幾何](textbook/volumes/dream_thater/計算系/PQC/PQC3/index.md)
 4. [PQC4 SVP・CVP・格子簡約](textbook/volumes/dream_thater/計算系/PQC/PQC4/index.md)
+5. [PQC5 LLLアルゴリズム](textbook/volumes/dream_thater/計算系/PQC/PQC5/index.md)
+6. [PQC6 格子問題の困難性と評価](textbook/volumes/dream_thater/計算系/PQC/PQC6/index.md)

@@ -1,0 +1,24 @@
+id: PQC5
+title: "LLLアルゴリズム"
+volume: foundations
+status: supplementary
+prerequisites: [PQC4, CPLX1]
+official_scope: []
+learning_objectives:
+  - LLL簡約基底のサイズ簡約の条件とLovász条件を判定できる
+  - 整数列操作と交換による停止性を証明できる
+  - 正確な有理数演算のビット計算量を説明できる
+  - SVP・CVP近似率と余体積による長さ保証を導出できる
+definitions:
+  - { id: PQC5-DEF-01, name: "LLL簡約基底" }
+  - { id: PQC5-DEF-02, name: "LLLアルゴリズム" }
+theorems:
+  - { id: PQC5-THM-01, name: "LLLの停止と交換回数" }
+  - { id: PQC5-THM-02, name: "LLLの整数ビット計算量" }
+  - { id: PQC5-THM-03, name: "LLLの近似保証" }
+canonical_examples: [二次元のLLL条件判定, 隣接交換とGram行列式, 有理基底の整数化]
+problem_patterns: [PQC5-A01, PQC5-A02, PQC5-A03, PQC5-A04, PQC5-B01, PQC5-B02, PQC5-B03, PQC5-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

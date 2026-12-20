@@ -1,0 +1,36 @@
+chapter: PQC5
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC4, CPLX1]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.lll-reduced-basis
+    name: "LLL簡約基底"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（LLL簡約基底）"]
+    requires: [post-quantum-cryptography.basis-size-reduction]
+  - id: post-quantum-cryptography.lll-algorithm
+    name: "LLLアルゴリズム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（LLLアルゴリズム）"]
+    requires: [post-quantum-cryptography.lll-reduced-basis, post-quantum-cryptography.size-reduction-invariants]
+  - id: post-quantum-cryptography.lll-termination
+    name: "LLLの停止と交換回数"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（LLLの停止と交換回数）"]
+    requires: [post-quantum-cryptography.lll-algorithm]
+  - id: post-quantum-cryptography.lll-bit-complexity
+    name: "LLLの整数ビット計算量"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（LLLの整数ビット計算量）"]
+    requires: [post-quantum-cryptography.lll-termination, theoretical-computer-science.input-length, theoretical-computer-science.polynomial-time-machine]
+  - id: post-quantum-cryptography.lll-approximation
+    name: "LLLの近似保証"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（LLLの近似保証）"]
+    requires: [post-quantum-cryptography.lll-reduced-basis, post-quantum-cryptography.finite-lattice-search, post-quantum-cryptography.babai-distance-bound, post-quantum-cryptography.lattice-covolume]

@@ -1,0 +1,48 @@
+chapter: PQC6
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC5, CPLX6]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.qary-lattice
+    name: "q-ary格子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（q-ary格子）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.qary-kernel-covolume
+    name: "合同核格子の余体積"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（合同核格子の余体積）"]
+    requires: [post-quantum-cryptography.qary-lattice, post-quantum-cryptography.lattice-covolume]
+  - id: post-quantum-cryptography.root-hermite-factor
+    name: "根Hermite因子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（根Hermite因子）"]
+    requires: [post-quantum-cryptography.lattice-covolume]
+  - id: post-quantum-cryptography.bkz-projected-block
+    name: "BKZの射影ブロック"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（BKZの射影ブロック）"]
+    requires: [post-quantum-cryptography.full-rank-lattice, linear.orthogonal-projection]
+  - id: post-quantum-cryptography.lattice-sieve
+    name: "格子篩"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子篩）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.sieve-difference-shortening
+    name: "格子点の差による短縮条件"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（格子点の差による短縮条件）"]
+    requires: [post-quantum-cryptography.lattice-sieve, linear.inner-product]
+  - id: post-quantum-cryptography.lattice-success-rates
+    name: "最悪時成功率と平均時成功率"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（最悪時成功率と平均時成功率）"]
+    requires: [theoretical-computer-science.input-length]
