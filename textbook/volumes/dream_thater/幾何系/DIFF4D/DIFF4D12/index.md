@@ -2,13 +2,13 @@
 
 前講の[Seiberg–Witten方程式](../DIFF4D11/index.md#def-diff4d11-equations) は接続とスピノルを同時に決める非線形方程式です。接続も未知量なのに、解の大きさを計量だけから制御できるでしょうか。正から負へ写すDirac作用素と負から正へ写すDirac作用素を合成すると、曲率方程式が正符号の三次項を作ります。この符号を使って解の一様上界と曲率の積分上界を得ます。
 
-$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体です。[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure) と計量を固定し、$L$ を[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ をその滑らかなユニタリ接続、$\psi$ を正半スピノル束 $W^+$ の滑らかな切断とします。$s$ はスカラー曲率、$dV$ はRiemann体積要素です。以下は非摂動SW方程式の解についての議論です。点ごとのノルムを $|\cdot|$、その二乗の積分の平方根で定まるノルムを $\|\cdot\|_2$ と表します。例えば $\|\psi\|_2^2=\int_M|\psi|^2\,dV$ です。
+$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体です。[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure) と計量を固定し、$L$ を[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ をその滑らかなユニタリ接続、$\psi$ を[正半スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles) $W^+$ の滑らかな切断とします。$s$ はスカラー曲率、$dV$ はRiemann体積要素です。以下は非摂動SW方程式の解についての議論です。点ごとのノルムを $|\cdot|$、その二乗の積分の平方根で定まるノルムを $\|\cdot\|_2$ と表します。例えば $\|\psi\|_2^2=\int_M|\psi|^2\,dV$ です。
 
 ## 1. スピノルのノルムを微分する
 
-スピノルは束の切断なのでそのまま最大値を取るのではなく、非負の実関数 $u=|\psi|^2$ を使います。関数に対するLaplacianを $\Delta=d^*d=-\operatorname{div}\operatorname{grad}$ とします。$d$ は外微分、$d^*$ は計量と体積要素で定まる $L^2$ 形式随伴です。[GA1の発散によるLaplacian](../../GA/GA1/index.md#thm-ga1-green-first) は $\Delta_g=\operatorname{div}\operatorname{grad}$ の規約なので、本講の $\Delta$ はその負です。ユークリッド座標では $\partial_j=\partial/\partial x_j$ として $\Delta=-\sum_{j=1}^4\partial_j^2$ です。この規約では極大点で $\Delta u\ge0$ になります。
+スピノルは束の切断なのでそのまま最大値を取るのではなく、非負の実関数 $u=|\psi|^2$ を使います。関数に対するLaplacianを $\Delta=d^*d=-\operatorname{div}\operatorname{grad}$ とします。$d$ は外微分、$d^*$ は計量と体積要素で定まる $L^2$ 形式随伴です。[既習のLaplacian](../../GEO/GEO12/index.md#def-geo12-div-laplacian) は $\Delta_g=\operatorname{div}\operatorname{grad}$ の規約なので、本講の $\Delta$ はその負です。ユークリッド座標では $\partial_j=\partial/\partial x_j$ として $\Delta=-\sum_{j=1}^4\partial_j^2$ です。この規約では極大点で $\Delta u\ge0$ になります。
 
-[Spinᶜ Dirac作用素](../DIFF4D3/index.md#def-diff4d3-dirac) が誘導するスピノル接続を $\nabla^A$ とし、$\nabla^A_{e_j}\psi$ は局所正規直交接枠 $e_j$ の方向の共変微分とします。ノルムは $|\nabla^A\psi|^2=\sum_{j=1}^4|\nabla^A_{e_j}\psi|^2$ です。接続Laplacian $(\nabla^A)^*\nabla^A$ は切断に作用する二階作用素で、関数に作用する $\Delta$ とは区別します。
+[Spinᶜ Dirac作用素](../DIFF4D3/index.md#def-diff4d3-dirac) の構成で行列式線束接続 $A$ から誘導したスピノル接続を $\nabla^A$ とし、$\nabla^A_{e_j}\psi$ は局所正規直交接枠 $e_j$ の方向の共変微分とします。ノルムは $|\nabla^A\psi|^2=\sum_{j=1}^4|\nabla^A_{e_j}\psi|^2$ です。接続Laplacian $(\nabla^A)^*\nabla^A$ は切断に作用する二階作用素で、関数に作用する $\Delta$ とは区別します。
 
 <a id="prop-diff4d12-scalar-identity"></a>
 
@@ -154,7 +154,9 @@ $$
 $$
 \int_M\Delta u\,dV
 =-\int_M\operatorname{div}(\operatorname{grad}u)\,dV=0.
-$$[スカラー恒等式](#prop-diff4d12-scalar-identity) の4倍を積分すれば第一式です。
+$$
+
+[スカラー恒等式](#prop-diff4d12-scalar-identity) の4倍を積分すれば第一式です。
 
 $-s(x)\le s_-(x)$ で $u\ge0$ なので
 
