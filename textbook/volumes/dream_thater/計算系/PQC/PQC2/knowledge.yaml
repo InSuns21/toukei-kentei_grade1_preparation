@@ -1,0 +1,72 @@
+chapter: PQC2
+scope: dream-theater
+coverage: complete
+prerequisites: [F0-00E1, LA3C, RA7]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.full-rank-lattice
+    name: "全階数格子と格子基底"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（全階数格子と格子基底）"]
+    requires: [linear.basis, linear.determinant-invertibility-criterion]
+  - id: post-quantum-cryptography.integer-unimodular
+    name: "整数ユニモジュラ行列"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（整数ユニモジュラ行列）"]
+    requires: []
+  - id: post-quantum-cryptography.fundamental-parallelepiped
+    name: "格子の半開基本平行多面体"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子の半開基本平行多面体）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.lattice-covolume
+    name: "格子の余体積"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子の余体積）"]
+    requires: [post-quantum-cryptography.fundamental-parallelepiped, analysis.linear-volume-scaling]
+  - id: post-quantum-cryptography.dual-lattice
+    name: "双対格子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（双対格子）"]
+    requires: [post-quantum-cryptography.full-rank-lattice, linear.inner-product]
+  - id: post-quantum-cryptography.lattice-local-finiteness
+    name: "格子の有界集合内での有限性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（格子の有界集合内での有限性）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.integer-basis-change
+    name: "格子基底の整数変換判定"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（格子基底の整数変換判定）"]
+    requires: [post-quantum-cryptography.full-rank-lattice, post-quantum-cryptography.integer-unimodular, linear.determinant-multiplicativity, linear.adjugate-identity]
+  - id: post-quantum-cryptography.fundamental-tiling
+    name: "基本平行多面体による一意分割"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（基本平行多面体による一意分割）"]
+    requires: [post-quantum-cryptography.fundamental-parallelepiped]
+  - id: post-quantum-cryptography.covolume-invariance
+    name: "余体積の基底不変性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（余体積の基底不変性）"]
+    requires: [post-quantum-cryptography.lattice-covolume, post-quantum-cryptography.integer-basis-change]
+  - id: post-quantum-cryptography.dual-basis-formula
+    name: "双対格子の基底公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（双対格子の基底公式）"]
+    requires: [post-quantum-cryptography.dual-lattice]
+  - id: post-quantum-cryptography.dual-covolume-involution
+    name: "二重双対と余体積の逆数公式"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（二重双対と余体積の逆数公式）"]
+    requires: [post-quantum-cryptography.dual-basis-formula, post-quantum-cryptography.lattice-covolume, linear.determinant-transpose-invariance, linear.determinant-multiplicativity]
