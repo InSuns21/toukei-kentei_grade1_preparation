@@ -2,7 +2,11 @@
 
 Donaldson理論では非可換な接続の曲率を制御しました。ここでは複素線束の接続とスピノルを同時に未知量にします。線束の曲率の自己双対成分をスピノルの二次式で指定すると、Dirac方程式と曲率方程式が連結します。次講ではこの連結から解の大きさを評価します。
 
-$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体とし、[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure) を固定します。[半スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles) を $W^\pm$、[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line) を $L$ とします。$A$ は $L$ の滑らかなユニタリ接続、$\psi$ は $W^+$ の滑らかな切断です。Hermitian内積は第一変数で共役線形とします。$F_A$ は虚数値2形式、$F_A^+$ はその自己双対成分です。
+$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体とし、[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure) を固定します。
+
+[半スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles) を $W^\pm$、[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line) を $L$ とします。
+
+$A$ は $L$ の滑らかなユニタリ接続、$\psi$ は $W^+$ の滑らかな切断です。Hermitian内積は第一変数で共役線形とします。$F_A$ は虚数値2形式、$F_A^+$ はその自己双対成分です。
 
 <!-- definition-example-audit: strict -->
 
@@ -102,7 +106,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-equations -->
-**定義の確認。** 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選ぶと Dirac 方程式は満たしますが、[ノルム公式](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
+**定義の確認。** 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選ぶと Dirac 方程式は満たしますが、[SW二次写像の固有値とノルム](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
 <!-- definition-example-end -->
 
 零スピノルを持つ解はちょうど $F_A^+=0$ の接続との組です。一般の解では接続の変化がDirac作用素にも影響します。行列式接続を $A+a$（$a$ は虚数値1形式）に変えると [Spinᶜ Dirac作用素の局所式](../DIFF4D3/index.md#def-diff4d3-dirac) の位相接続が $a/2$ だけ変わり、
