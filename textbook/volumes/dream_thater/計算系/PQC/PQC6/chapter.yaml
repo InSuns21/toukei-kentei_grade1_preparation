@@ -2,21 +2,23 @@ id: PQC6
 title: "格子問題の困難性と評価"
 volume: foundations
 status: supplementary
-prerequisites: [PQC5]
+prerequisites: [PQC5, CPLX6]
 official_scope: []
 learning_objectives:
   - 合同核格子の基底と余体積を導出できる
   - 根Hermite因子と経験的な最短長の尺度を区別できる
-  - BKZの射影ブロックと篩の短縮条件および資源モデルを説明できる
+  - BKZの射影ブロックと格子篩の短縮条件および資源モデルを説明できる
   - 最悪時と平均時の成功率および困難性仮定・帰着・資源見積りを区別できる
 definitions:
   - { id: PQC6-DEF-01, name: "q-ary格子" }
   - { id: PQC6-DEF-02, name: "根Hermite因子" }
   - { id: PQC6-DEF-03, name: "BKZの射影ブロック" }
+  - { id: PQC6-DEF-05, name: "格子篩" }
   - { id: PQC6-DEF-04, name: "最悪時成功率と平均時成功率" }
 theorems:
   - { id: PQC6-THM-01, name: "合同核格子の余体積" }
-  - { id: PQC6-THM-02, name: "格子点の差による短縮条件" }
+propositions:
+  - { id: PQC6-PROP-01, name: "格子点の差による短縮条件" }
 canonical_examples: [合同核格子の整数基底, 合成数の法, 二次元の根Hermite因子, 射影ブロックと短縮, 入力分布別の成功率]
 problem_patterns: [PQC6-A01, PQC6-A02, PQC6-A03, PQC6-A04, PQC6-B01, PQC6-B02, PQC6-B03, PQC6-C01]
 past_exam_alignment: []
