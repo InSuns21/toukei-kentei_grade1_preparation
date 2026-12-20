@@ -4,7 +4,11 @@
 
 以下、$M$ は連結・閉（コンパクトで境界なし）・向き付き滑らかな4次元Riemann多様体とし、Spinᶜ構造を固定します。
 
-$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。$c(v)$ は前講のClifford作用、$c_a=c(e_a)$ は正規直交枠での略記です。
+$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。
+
+$c(v)$ は前講の[Clifford作用](../DIFF4D2/index.md#def-diff4d2-clifford-action)、$c_a=c(e_a)$ は正規直交枠での略記です。$e^a$ は双対余標構、$I$ は作用するスピノル空間の恒等写像です。
+
+接続 $A$ と局所1形式 $\alpha$ を区別し、線束の曲率は局所的に $F_A=d\alpha$ です。
 
 [曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature) の符号は
 
@@ -20,7 +24,11 @@ $$
 
 [Spinᶜの二重被覆](../DIFF4D2/index.md#prop-diff4d2-double-cover) の二つの射影を合わせた微分は Lie 環の同型です。直交枠束のLevi–Civita接続と $L$ の単位枠束の接続を直積に入れ、二重被覆の微分の逆で持ち上げます。[主束の接続1形式](../../GBG/GBG7/index.md#def-gbg7-connection-form) の再生条件は垂直ベクトルの射影が Lie 環写像で与えられることから、右同変条件はこの写像が随伴作用を保つことから従います。したがって持ち上げは接続です。
 
-局所正規直交枠 $e_1,\dots,e_4$ を選びます。$\omega_{ab}(X)=\langle\nabla_X e_a,e_b\rangle$ は実交代行列の成分です。$A$ の局所接続1形式を $\alpha$ と書き、スピノルの局所成分に対する接続を
+局所正規直交枠 $e_1,\dots,e_4$ とそのSpinᶜ持ち上げを選びます。$\omega_{ab}(X)=\langle\nabla_X e_a,e_b\rangle$ は枠の変化を表す実行列の成分です。
+
+$\langle e_a,e_b\rangle=\delta_{ab}$ を $X$ で微分すると $\omega_{ab}(X)+\omega_{ba}(X)=0$ なので交代的です。
+
+$\psi$ を局所枠で表した複素4成分の列とし、$X\psi$ はその成分ごとの方向微分とします。スピノルの局所成分に対する接続を
 
 $$
 \nabla^A_X\psi=X\psi+B(X)\psi+\tfrac12\alpha(X)\psi,\qquad
@@ -36,9 +44,19 @@ $$
 =\sum_b\omega_{jb}(X)c_b.
 $$
 
-これは枠の回転の無限小作用です。実際、スピン表現の微分もClifford作用との両立性を満たします。両者の差は全ての $c_a$ と可換であり、$c_1$ と可換することから二つの対角ブロックが等しく、残りの $c_a$ との可換性からそのブロックは四元数の虚単位の行列表現全てと可換です。従ってスカラー行列となり、各半スピン成分で跡零であることから差は零です。
+これは枠の回転の無限小作用です。実際、スピン表現の微分もClifford作用との両立性を満たします。両者の差は正負を保存するため $\operatorname{diag}(P,Q)$ と表せ、全ての $c_a$ と可換です。
 
-$B$ はスピン表現の無限小作用（反自己共役・各半スピン成分で跡零）であり、Clifford作用と両立します。
+[前講のClifford行列表現](../DIFF4D2/index.md#def-diff4d2-clifford-action) で $c_1$ の上右ブロックは $I_2$、下左ブロックは $-I_2$ なので可換性は $P=Q$ を意味します。さらに $c_2,c_3$ との可換性から
+
+$$
+PJ_1=J_1P,\qquad PJ_2=J_2P
+$$
+
+です。$J_1=\operatorname{diag}(i,-i)$ の固有値は異なるので $P$ は対角行列、$J_2$ は二つの座標線を交換するのでその対角成分は等しくなります。従って $P$ はスカラー行列です。
+
+スピン表現の微分と $B$ はともに各半スピン成分で跡零（$B$ は異なる添字の積 $c_ac_b$ の和で、各対角ブロックは跡零）なので、その差は零です。
+
+$B$ はスピン表現の無限小作用です。異なる添字では $(c_ac_b)^*=c_bc_a=-c_ac_b$、係数 $\omega_{ab}(X)$ は実数なので反自己共役です。
 
 位相については [半スピン表現](../DIFF4D2/index.md#prop-diff4d2-half-spin-reps) では $z$、行列式指標では $z^2$ が作用します。$z(t)=\exp(it\theta)$ とすればそれぞれの微分は $i\theta,2i\theta$。従って行列式接続の局所形式 $\alpha$ がスピノル上で作用するときは $\alpha/2$ です。
 
@@ -51,6 +69,8 @@ $$
 $$
 
 です。実際、$Y=\sum_j Y^je_j$ と書けば左辺から右辺の最後の項を引いたものは $\sum_j(XY^j)c_j\psi+\sum_j Y^j[B(X),c_j]\psi$ であり、上の交換子の式から $c(\nabla_XY)\psi$ です。
+
+この接続による微分の方向とClifford作用の方向を同じ正規直交枠で足し合わせます。$\Gamma(E)$ は束 $E$ の滑らかな切断全体です。接続は正負を保存し、Clifford作用は正負を交換するので、和は正スピノルから負スピノルへ、負スピノルから正スピノルへ作用します。
 
 <a id="def-diff4d3-dirac"></a>
 
@@ -67,7 +87,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d3-dirac -->
-**定義の確認**。標準平坦トーラス $\mathbb R^4/(2\pi\mathbb Z)^4$ に周期的なスピン構造と自明な行列式線束の自明接続を入れます。標準枠が大域的にあり、全遷移関数を恒等元に取れるため、半スピノル束は各々自明な複素階数2の束です。接続行列は零で、$D_A=\sum_a c_a\partial_a$ です。$u$ を定数の正スピノルとすると $\psi=\sin x^1 u$ は周期的な滑らかな正スピノルで、
+**定義の確認**。標準平坦トーラス $\mathbb R^4/(2\pi\mathbb Z)^4$ に周期的なスピン構造と自明な行列式線束の自明接続を入れます。標準枠が大域的にあり、全遷移関数を恒等元に取れるため、半スピノル束は各々自明な複素階数2の束です。
+
+標準座標では $e_a=\partial/\partial x^a$ です。接続行列は零なので $\nabla^A_{e_a}\psi=\partial\psi/\partial x^a$ となります。$\partial_a=\partial/\partial x^a$ と略記すると $D_A=\sum_a c_a\partial_a$ です。$u$ を定数の正スピノルとすると $\psi=\sin x^1 u$ は周期的な滑らかな正スピノルで、
 
 $$
 D_A^+\psi=\cos x^1 c_1u
@@ -78,7 +100,9 @@ $$
 
 ## 2. 最高次の微分と積分
 
-一階作用素で方向微分 $\partial_a$ を $i\xi_a$ に置き換えた行列を主記号と呼びます。全ての非零余接ベクトル $\xi$ でこれが可逆であれば楕円的です。正負のスピノルを交換するため、片方向の主記号についても可逆性を調べます。
+一階作用素の最高次の微分 $\partial_a$ を $i\xi_a$ に置き換えた線形写像を主記号 $\sigma$ と呼びます。ここで余接ベクトルを $\xi=\sum_a\xi_a e^a$ と表示し、計量で対応する接ベクトルを $\xi^\sharp=\sum_a\xi_a e_a$ とします。全ての非零 $\xi$ で主記号が可逆なら楕円的です。正負のスピノルを交換するため、片方向の主記号についても可逆性を調べます。
+
+また $L^2$ 内積は各点のHermitian内積（第一変数で共役線形）を体積形式で積分したものです。形式随伴 $D^*$ は滑らかな切断について $(D\phi,\psi)_{L^2}=(\phi,D^*\psi)_{L^2}$ を満たす微分作用素です。同じ束の作用素で $D^*=D$ となるときを形式的自己共役と呼びます。
 
 <a id="prop-diff4d3-symbol"></a>
 
@@ -128,7 +152,7 @@ $$
 +\sum_a\langle\phi,c_a\nabla^A_{e_a}\psi\rangle.
 $$
 
-$c_a^*=-c_a$ なので右辺は $-\langle D_A\phi,\psi\rangle+\langle\phi,D_A\psi\rangle$。閉多様体上で実部・虚部の発散の積分はともに零です。よって $L^2$ 内積に関する形式随伴の等式が従います。$\phi$ を正、$\psi$ を負に取ると最後の主張を得ます。
+$c_a^*=-c_a$ なので右辺は $-\langle D_A\phi,\psi\rangle+\langle\phi,D_A\psi\rangle$。閉向き付きRiemann多様体なので [Riemann多様体の発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を $V$ の実部・虚部に適用すると発散の積分はともに零です。よって $L^2$ 内積に関する形式随伴の等式が従います。$\phi$ を正、$\psi$ を負に取ると最後の主張を得ます。
 <!-- proof-end -->
 
 ## 3. 曲率を取り出す
@@ -140,7 +164,13 @@ $$
 =-\sum_a(\nabla^A_{e_a}\nabla^A_{e_a}-\nabla^A_{\nabla_{e_a}e_a})
 $$
 
-とします。計量保存性と[発散定理](../../VC/VC4/index.md#thm-vc4-gauss-divergence)からその二次形式は $\int_M|\nabla^A\psi|^2$ です。スカラー曲率を $s=2\sum_{i<j}\langle R(e_i,e_j)e_j,e_i\rangle$ とし、虚数値2形式にもClifford作用を複素線形に延長します。
+とします。計量保存性と[Riemann多様体の発散定理](../../GA/GA1/index.md#thm-ga1-divergence) からその二次形式は $\int_M|\nabla^A\psi|^2dV$ です。スカラー曲率を $s=2\sum_{i<j}\langle R(e_i,e_j)e_j,e_i\rangle$ とします。[2形式へのClifford作用](../DIFF4D2/index.md#prop-diff4d2-dual-action) と同じ規約で、2形式 $\beta=\sum_{i<j}\beta_{ij}e^i\wedge e^j$ に対し
+
+$$
+c(\beta)=\sum_{i<j}\beta_{ij}c_ic_j
+$$
+
+とし、虚数値係数にも複素線形に延長します。[自己双対直交分解](../DIFF4D1/index.md#prop-diff4d1-splitting) を虚数値2形式にも延長し、$F_A^\pm=(F_A\pm *F_A)/2$ と書きます。
 
 <a id="thm-diff4d3-weitzenbock"></a>
 
@@ -178,7 +208,7 @@ $$
 R^W_{ij}=[\nabla^A_{e_i},\nabla^A_{e_j}]-\nabla^A_{[e_i,e_j]}.
 $$
 
-$R_{ijab}=\langle R(e_i,e_j)e_a,e_b\rangle$ と置きます。1節で計算したLie環表現の微分は交換子を保つので、接続の曲率（局所的に $dB+B\wedge B$）にも同じ表現が作用します。位相部分はスカラーなので $B$ との交差項は交換子で零、また $\alpha\wedge\alpha=0$ です。従って
+$R_{ijab}=\langle R(e_i,e_j)e_a,e_b\rangle$ と置きます。前二添字は曲率を取る微分方向、後二添字は接ベクトルへの作用の行列成分です。1節で計算したLie環表現の微分は交換子を保つので、接続の曲率（局所的に $dB+B\wedge B$）にも同じ表現が作用します。位相部分はスカラーなので $B$ との交差項は交換子で零、また $\alpha\wedge\alpha=0$ です。従って
 
 $$
 R^W_{ij}=\tfrac14\sum_{a,b}R_{ijab}c_ac_b+\tfrac12 F_A(e_i,e_j)I.
@@ -245,7 +275,7 @@ $$
 **定義の確認**。1節の周期的な平坦4トーラスでは $s=0,F_A=0$。 [Weitzenböck公式](#thm-diff4d3-weitzenbock) を正負双方に適用すると、零モードは平行です。自明接続で平行とは全偏微分が零という意味なので連結性から定数です。逆に全ての定数切断は方程式の解です。正負とも複素階数2のため、核次元はそれぞれ2、指数は $2-2=0$ です。
 <!-- definition-example-end -->
 
-$\sigma(M)$ を[符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature) とし、$c_1(L)^2[M]$ は第一Chern類の外積平方を基本類に評価した整数とします。
+ここからの $\sigma(M)$ は主記号ではなく、交叉形式の正負の固有値数の差である[符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature) を表します。$c_1(L)$ はClifford行列 $c_1=c(e_1)$ とは別の、線束 $L$ の[第一Chern類](../../GBG/GBG23/index.md#thm-gbg23-classes) です。$c_1(L)^2[M]$ はコホモロジー積の平方を向きで定まる基本類 $[M]$ に評価した整数であり、実係数の微分形式で表せばその外積平方の積分です。
 
 <a id="thm-diff4d3-index"></a>
 
@@ -266,7 +296,7 @@ Atiyah–Singer指数定理のSpinᶜ版とHirzebruch符号数定理を入力し
 <!-- proof-start -->
 ### 証明（指数定理からの導出）
 
-符号の確認として、前講のClifford行列表現では $c_1c_2=\operatorname{diag}(J_1,-J_1)$、$c_3c_4=\operatorname{diag}(J_1,J_1)$、$J_1^2=-I$ です。従って複素体積作用素 $-c_1c_2c_3c_4$ は $\operatorname{diag}(I,-I)$ となり、指数の正負の順序は $W^+,W^-$ と一致します。
+符号の確認として、[前講の2形式のClifford作用の計算](../DIFF4D2/index.md#prop-diff4d2-dual-action) では $c_1c_2=\operatorname{diag}(J_1,-J_1)$、$c_3c_4=\operatorname{diag}(J_1,J_1)$、$J_1^2=-I$ です。従って複素体積作用素 $-c_1c_2c_3c_4$ は $\operatorname{diag}(I,-I)$ となり、指数の正負の順序は $W^+,W^-$ と一致します。
 
 Atiyah–Singer指数定理のSpinᶜ版を外部定理として用います（[Morgan, The Seiberg–Witten Equations and Applications to the Topology of Smooth Four-Manifolds, 1996, 第3章](https://www.jstor.org/stable/j.ctt7ztfpc)）。上の仮定のもとで
 
@@ -277,7 +307,9 @@ $$
 
 です。これは一般の指数定理からの引用であり、ここでその一般証明は行いません。[スピンDirac型指数定理](../../GBG/GBG30/index.md#thm-gbg30-index-bridge) では別の捩り束のChern指標が掛かっていましたが、今回はSpinᶜ構造の行列式線束そのものが半分の係数で現れます。
 
-$c=c_1(L)$ と略記します。$\widehat A(TM)=1-p_1(TM)/24$ （次数4まで）であり、$e^{c/2}=1+c/2+c^2/8$ （次数4まで）です。$c$ は次数2、$p_1$ は次数4なので、両者の積の次数4の成分は
+$c=c_1(L)$ と略記します。$\widehat A(TM)$ は接束のPontryagin類から作る特性類であり、$p_1(TM)$ は接束の[第一Pontryagin類](../../GBG/GBG24/index.md#def-gbg24-pontryagin) です。
+
+[スピンDirac型指数定理の導入](../../GBG/GBG30/index.md#thm-gbg30-index-bridge) と同じ低次展開 $\widehat A(TM)=1-p_1(TM)/24$ を次数4まで用います。$e^{c/2}$ はコホモロジー環での指数級数で、次数4までは $1+c/2+c^2/8$ です。$c$ は次数2、$p_1$ は次数4なので、両者の積の次数4の成分は
 
 $$
 [\widehat A(TM)e^{c/2}]_4=\tfrac18c^2-\tfrac1{24}p_1(TM).
@@ -368,7 +400,15 @@ $R_{1213}=R_{1312}=q$ の二項が $T$ に与える寄与を計算せよ。ま�
 $s\ge8$ かつ $c(F_A^+)$ の各点での最小固有値が $-2$ 以上であるとする。正零モードがないことを示せ。
 
 <!-- solution-start -->
-**詳細解答**。[Weitzenböck公式](#thm-diff4d3-weitzenbock) の積分形では $\langle\psi,c(F_A^+)\psi\rangle\ge-2|\psi|^2$ です。$s/4\ge2$ なので零階部分は $(2-1)|\psi|^2$ 以上。従って $\|D_A^+\psi\|_2^2\ge\|\nabla^A\psi\|_2^2+\|\psi\|_2^2$。左辺が零なら $\|\psi\|_2^2=0$、滑らかさから $\psi=0$ です。
+**詳細解答**。[Weitzenböck公式](#thm-diff4d3-weitzenbock) の積分形を用います。$c(F_A^+)$ は各点の $W^+$ 上のHermitian作用素なので、正規直交固有基底 $v_j$ を取り、固有値を $\lambda_j$、$\psi=\sum_j z_jv_j$ と書けます。仮定 $\lambda_j\ge-2$ から
+
+$$
+\langle\psi,c(F_A^+)\psi\rangle
+=\sum_j\lambda_j|z_j|^2
+\ge-2\sum_j|z_j|^2=-2|\psi|^2.
+$$
+
+$s/4\ge2$ なので零階部分は $(2-1)|\psi|^2$ 以上。従って $\|D_A^+\psi\|_2^2\ge\|\nabla^A\psi\|_2^2+\|\psi\|_2^2$。左辺が零なら $\|\psi\|_2^2=0$、滑らかさから $\psi=0$ です。
 <!-- solution-end -->
 
 <a id="ex-diff4d3-b3"></a>
@@ -390,7 +430,7 @@ Spinᶜ構造を複素線束 $E$ で捩ると行列式が $L\otimes E^2$ にな�
 K3のスピン構造から作る自明な行列式線束のSpinᶜ構造について、正スカラー曲率を全点で持つ計量が存在しないことを示せ。平坦トーラスで同じ議論が成立するかも答えよ。
 
 <!-- solution-start -->
-**詳細解答**。K3の交叉形式は4節の通り $\sigma=-16$ です。自明な行列式線束では $c=0$ かつ平坦なユニタリ接続を選べるので $F_A=0$。任意の計量について [指数公式](#thm-diff4d3-index) は指数2を与え、正核の複素次元は少なくとも2です。他方、正スカラー曲率の計量を仮定します。[Spinᶜ Weitzenböck公式](#thm-diff4d3-weitzenbock) により $\|D_A^+\psi\|_2^2\ge(\min s)/4\,\|\psi\|_2^2$。閉多様体で $\min s>0$ なので正核は零となり矛盾します。平坦トーラスでは指数0で、指数の不等式は正核の存在を強制しません。実際平坦計量では $s=0$ で消滅評価の厳密な正の下界が失われ、両核に定数切断が存在します。従ってここで用いた指数だけによる障害は同じ形では成立しません。
+**詳細解答**。[K3の交叉形式とスピン条件](../../TOP4D/TOP4D3/index.md#thm-top4d3-spin-even) から $\sigma=3-19=-16$ です。自明な行列式線束では $c=0$ かつ平坦なユニタリ接続を選べるので $F_A=0$。任意の計量について [指数公式](#thm-diff4d3-index) は指数2を与え、正核の複素次元は少なくとも2です。他方、正スカラー曲率の計量を仮定します。[Spinᶜ Weitzenböck公式](#thm-diff4d3-weitzenbock) により $\|D_A^+\psi\|_2^2\ge(\min s)/4\,\|\psi\|_2^2$。閉多様体で $\min s>0$ なので正核は零となり矛盾します。平坦トーラスでは指数0で、指数の不等式は正核の存在を強制しません。実際平坦計量では $s=0$ で消滅評価の厳密な正の下界が失われ、両核に定数切断が存在します。従ってここで用いた指数だけによる障害は同じ形では成立しません。
 <!-- solution-end -->
 
 ## 6. 次の問い
