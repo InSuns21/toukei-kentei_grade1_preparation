@@ -157,7 +157,15 @@ $$
 |\det M|=D|\det Z|\ge D.
 $$
 
-[Gram--SchmidtによるQR分解](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-qr-existence)を $M$ に適用し、$M=QR$ とします。$Q$ は直交行列、$R$ は上三角で、$R_{ii}$ は $v_i$ から以前の方向への直交成分を除いたベクトルの長さです。直交分解の二乗ノルムの和から $0<R_{ii}\le\|v_i\|=\lambda_i$。また $Q^{\mathsf T}Q=I_n$ から $|\det Q|=1$ です。[三角行列の行列式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-triangular-determinant)を $R$ に適用して
+[Gram--SchmidtによるQR分解](../../../基礎科目/F0/F0-00E1/index.md#thm-f0-00e1-qr-existence)を $M$ に適用し、$M=QR$ とします。$Q$ は直交行列、$R$ は上三角です。
+
+対角成分 $R_{ii}$ は $v_i$ から以前の方向への射影を除いたベクトルの長さです。直交分解の二乗ノルムの和から、
+
+$$
+0<R_{ii}\le\|v_i\|=\lambda_i.
+$$
+
+また $Q^{\mathsf T}Q=I_n$ から $|\det Q|=1$ です。[三角行列の行列式](../../../基礎科目/LA/LA3C/index.md#thm-la3c-triangular-determinant)を $R$ に適用して
 
 $$
 D\le|\det M|=\prod_{i=1}^n R_{ii}
@@ -274,7 +282,25 @@ $L=\{(2u+v,v):u,v\in\mathbb Z\}$ の逐次最小値とその積を求めよ。
 <!-- solution-start -->
 **詳細解答**
 
-基底は $b_1=(2,0),b_2=(1,1)$ なので、[余体積の定義](../PQC2/index.md#def-pqc2-covolume)から $D=|2\cdot1-0\cdot1|=2$ です。点の長さの二乗は $(2u+v)^2+v^2$ です。$v=0$ なら非零点の長さは2以上。$|v|\ge2$ でも長さ2以上。$v=\pm1$ のとき $2u+v$ は奇数なので絶対値1以上、長さは $\sqrt2$ 以上です。$(u,v)=(0,1),(-1,1)$ から得られる $(1,1),(-1,1)$ はともに長さ $\sqrt2$ です。二点を列とする行列の行列式は $1\cdot1-(-1)\cdot1=2$ なので、[行列式による可逆性判定](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible)より実線形独立です。従って $\lambda_1=\lambda_2=\sqrt2$、積は2です。[体積評価](#thm-pqc3-volume)の $2\le2\le8/\pi$ を満たします。
+基底は $b_1=(2,0),b_2=(1,1)$ なので、[余体積の定義](../PQC2/index.md#def-pqc2-covolume)から
+
+$$
+D=|2\cdot1-0\cdot1|=2.
+$$
+
+点の長さの二乗は $(2u+v)^2+v^2$ です。
+
+- $v=0$ なら非零点の長さは2以上です。
+- $|v|\ge2$ でも長さは2以上です。
+- $v=\pm1$ のとき $2u+v$ は奇数なので絶対値1以上、長さは $\sqrt2$ 以上です。
+
+$(u,v)=(0,1),(-1,1)$ から得られる $(1,1),(-1,1)$ はともに長さ $\sqrt2$ です。二点を列とする行列の行列式は
+
+$$
+1\cdot1-(-1)\cdot1=2
+$$
+
+なので、[行列式による可逆性判定](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-invertible)より実線形独立です。従って $\lambda_1=\lambda_2=\sqrt2$、積は2です。[体積評価](#thm-pqc3-volume)の $2\le2\le8/\pi$ を満たします。
 <!-- solution-end -->
 
 <a id="pqc3-b03"></a>
