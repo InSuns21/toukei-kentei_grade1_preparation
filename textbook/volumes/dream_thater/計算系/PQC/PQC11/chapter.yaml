@@ -1,0 +1,24 @@
+id: PQC11
+title: "LWE公開鍵暗号"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC10"]
+official_scope: []
+learning_objectives:
+  - Regev型暗号の鍵生成・暗号化・復号を再現できる
+  - 誤差の和から復号の十分条件と失敗確率を評価できる
+  - 部分和の衝突評価と判定LWEからの安全性帰着を説明できる
+definitions:
+  - { id: PQC11-DEF-01, name: "Regev型ビット公開鍵暗号" }
+  - { id: PQC11-DEF-02, name: "ビット公開鍵暗号のIND-CPAゲーム" }
+theorems:
+  - { id: PQC11-THM-01, name: "ビット復号の十分条件" }
+  - { id: PQC11-THM-02, name: "復号失敗確率の分散評価" }
+  - { id: PQC11-THM-03, name: "ランダム行列による部分和の一様近似" }
+  - { id: PQC11-THM-04, name: "判定LWEからのIND-CPA安全性帰着" }
+canonical_examples: ["ビット暗号化と復号","同距離の失敗","部分和の衝突"]
+problem_patterns: ["PQC11-A01","PQC11-A02","PQC11-A03","PQC11-A04","PQC11-B01","PQC11-B02","PQC11-B03","PQC11-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

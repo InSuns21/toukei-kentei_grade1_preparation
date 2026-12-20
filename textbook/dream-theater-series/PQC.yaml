@@ -47,11 +47,11 @@ chapters:
     title: "LWEの困難性帰着"
   - id: PQC11
     path: textbook/volumes/dream_thater/計算系/PQC/PQC11
-    status: planned
+    status: completed
     title: "LWE公開鍵暗号"
   - id: PQC12
     path: textbook/volumes/dream_thater/計算系/PQC/PQC12
-    status: planned
+    status: completed
     title: "Ring-LWE・Module-LWE"
   - id: PQC13
     path: textbook/volumes/dream_thater/計算系/PQC/PQC13
