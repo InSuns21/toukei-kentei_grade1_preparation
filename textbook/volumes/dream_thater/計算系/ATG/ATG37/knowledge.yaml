@@ -1,0 +1,30 @@
+chapter: ATG37
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG36","ATG35","ATG34","ATG33","ATG28","ATG29","ANF2","ANF3","ANF5","ANF9","RNG2"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.trace-recovery
+    name: "跡による指定成分の回復"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（跡による指定成分の回復）"]
+    requires: ["arithmetic-tensor.lift-control"]
+  - id: arithmetic-tensor.trace-local-simulation
+    name: "跡の局所供給式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（跡の局所供給式）"]
+    requires: ["arithmetic-tensor.chunk-simulation","arithmetic-tensor.lift-control"]
+  - id: arithmetic-tensor.trace-crt-simulation
+    name: "有限素点の合同による供給式の合成"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（有限素点の合同による供給式の合成）"]
+    requires: ["arithmetic-tensor.trace-local-simulation"]
+  - id: arithmetic-tensor.adelic-height-estimate
+    name: "アデール高さ評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（アデール高さ評価）"]
+    requires: ["arithmetic-tensor.trace-recovery","arithmetic-tensor.trace-crt-simulation","arithmetic-tensor.tile-slack","arithmetic-tensor.square-estimates","arithmetic-tensor.blocked-comparison"]

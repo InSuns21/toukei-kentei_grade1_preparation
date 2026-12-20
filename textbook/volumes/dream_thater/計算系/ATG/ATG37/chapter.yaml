@@ -1,0 +1,15 @@
+id: "ATG37"
+title: "跡を取る比較：ATGの移送定理の仮定・係数の照合"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG36","ATG35","ATG34","ATG33","ATG28","ATG29","ANF2","ANF3","ANF5","ANF9","RNG2"]
+official_scope: []
+learning_objectives: ["跡の指定埋め込みと残余の係数を区別する","型と基底による供給項数を評価する","有限素点の合同を分母込みで合成する","高誤差を固定して低誤差を丸める","種保存のバッチ化で高さ評価を閉じる"]
+definitions: []
+theorems: [{"id":"ATG37-LEM-01","name":"跡による指定成分の回復"},{"id":"ATG37-LEM-02","name":"跡の局所供給式"},{"id":"ATG37-LEM-03","name":"有限素点の合同による供給式の合成"},{"id":"ATG37-THM-01","name":"アデール高さ評価"}]
+canonical_examples: ["二次拡大の跡","合同代表と分母","分岐素点の整除性","二誤差の精度余裕"]
+problem_patterns: ["ATG37-A01","ATG37-A02","ATG37-A03","ATG37-A04","ATG37-B01","ATG37-B02","ATG37-B03","ATG37-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":10,"exercises":5,"review":3}

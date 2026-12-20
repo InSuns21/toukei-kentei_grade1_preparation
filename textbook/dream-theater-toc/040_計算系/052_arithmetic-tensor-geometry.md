@@ -37,3 +37,5 @@
 34. [ATG34 有界blockでのスペクトル比較：規格化した局所差の定義](textbook/volumes/dream_thater/計算系/ATG/ATG34/index.md)
 35. [ATG35 高さ評価と平方上の増幅：次数・誤差・高さのスケール](textbook/volumes/dream_thater/計算系/ATG/ATG35/index.md)
 36. [ATG36 保持点上の比較と写像のlift：不要因子の除去条件](textbook/volumes/dream_thater/計算系/ATG/ATG36/index.md)
+37. [ATG37 跡を取る比較：ATGの移送定理の仮定・係数の照合](textbook/volumes/dream_thater/計算系/ATG/ATG37/index.md)
+38. [ATG38 局所汎関数の包絡：積不等式と共有ラベルの評価](textbook/volumes/dream_thater/計算系/ATG/ATG38/index.md)
