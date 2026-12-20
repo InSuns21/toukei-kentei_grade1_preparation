@@ -102,11 +102,11 @@ chapters:
     title: "Witt環の整数係数性と関手性：ghost写像の単射条件とtorsionの注意"
   - id: DIOG25
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG25
-    status: planned
+    status: completed
     title: "Frobenius・Verschiebung・Teichmüller代表：有限体とZ/p^nの具体例"
   - id: DIOG26
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG26
-    status: planned
+    status: completed
     title: "p進桁とWitt座標の違い：持ち上げ・合同・carry、切断の整合"
   - id: DIOG27
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG27

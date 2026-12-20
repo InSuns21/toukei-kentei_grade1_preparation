@@ -1,0 +1,24 @@
+id: DIOG26
+title: "p進桁とWitt座標の違い"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG25]
+official_scope: []
+learning_objectives:
+  - "Teichmüller持ち上げの存在・一意性と合同の整合性を証明する"
+  - "Witt座標と整数剰余類を相互に変換する"
+  - "通常の桁とTeichmüller繰り上がりの違いを導出する"
+  - "切断と還元および整合する有限精度を説明する"
+definitions:
+  - { id: DIOG26-DEF-01, name: "Teichmüller持ち上げ" }
+theorems:
+  - { id: DIOG26-THM-01, name: "Teichmüller持ち上げの存在・一意性・整合性" }
+  - { id: DIOG26-THM-02, name: "Witt座標と整数剰余類の変換" }
+  - { id: DIOG26-PROP-01, name: "Witt座標の逐次復元" }
+  - { id: DIOG26-PROP-02, name: "長さ2のTeichmüller繰り上がり" }
+canonical_examples: ["法25での持ち上げ","法27での双方向変換","p=5の繰り上がり","有限精度の延長"]
+problem_patterns: [DIOG26-A01, DIOG26-A02, DIOG26-A03, DIOG26-A04, DIOG26-B01, DIOG26-B02, DIOG26-B03, DIOG26-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

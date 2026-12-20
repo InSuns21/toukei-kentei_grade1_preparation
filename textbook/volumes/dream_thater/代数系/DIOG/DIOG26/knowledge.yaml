@@ -1,0 +1,31 @@
+chapter: DIOG26
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG25]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.witt-teichmuller-lift
+    name: "Teichmüller持ち上げ"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.witt-teichmuller, algebra.prime-field]
+  - id: diophantine-geometry.witt-teichmuller-lift-existence
+    name: "Teichmüller持ち上げの存在・一意性・整合性"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-teichmuller-lift, diophantine-geometry.witt-power-congruence]
+  - id: diophantine-geometry.witt-residue-coordinates
+    name: "Witt座標と整数剰余類の変換"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-prime-field-isomorphism, diophantine-geometry.witt-teichmuller-lift-existence, diophantine-geometry.witt-teichmuller-expansion]
+  - id: diophantine-geometry.witt-residue-inverse
+    name: "Witt座標の逐次復元"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.witt-residue-coordinates]
+  - id: diophantine-geometry.witt-teichmuller-carry
+    name: "長さ2のTeichmüller繰り上がり"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.witt-residue-inverse, diophantine-geometry.witt-low-operations]
