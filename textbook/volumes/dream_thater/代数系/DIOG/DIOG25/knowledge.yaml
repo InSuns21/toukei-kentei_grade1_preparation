@@ -1,0 +1,41 @@
+chapter: DIOG25
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG24]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.witt-frobenius
+    name: "Witt Frobenius"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-witt-ring, diophantine-geometry.witt-ghost-map]
+  - id: diophantine-geometry.witt-frobenius-integrality
+    name: "Witt Frobeniusの整数係数性と還元"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-frobenius, diophantine-geometry.witt-ghost-image, diophantine-geometry.witt-power-congruence, diophantine-geometry.witt-ring-functor]
+  - id: diophantine-geometry.witt-verschiebung
+    name: "Verschiebung"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-witt-ring]
+  - id: diophantine-geometry.witt-verschiebung-identities
+    name: "Verschiebungの加法性とFrobeniusとの関係"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-verschiebung, diophantine-geometry.witt-frobenius-integrality]
+  - id: diophantine-geometry.witt-teichmuller
+    name: "Teichmüller代表"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-witt-ring]
+  - id: diophantine-geometry.witt-teichmuller-expansion
+    name: "Teichmüller代表の乗法性と展開"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-teichmuller, diophantine-geometry.witt-verschiebung-identities]
+  - id: diophantine-geometry.witt-prime-field-isomorphism
+    name: "素体上のWitt環と整数剰余環"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-verschiebung-identities, algebra.prime-field, algebra.finite-field]

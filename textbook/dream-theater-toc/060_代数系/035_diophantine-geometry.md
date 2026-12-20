@@ -25,3 +25,5 @@
 22. [DIOG22 Vojtaの予想群と算術の第二主要定理](textbook/volumes/dream_thater/代数系/DIOG/DIOG22/index.md)
 23. [DIOG23 p-typical Witt多項式とghost座標](textbook/volumes/dream_thater/代数系/DIOG/DIOG23/index.md)
 24. [DIOG24 Witt環の整数係数性と関手性](textbook/volumes/dream_thater/代数系/DIOG/DIOG24/index.md)
+25. [DIOG25 Witt Frobenius・Verschiebung・Teichmüller代表](textbook/volumes/dream_thater/代数系/DIOG/DIOG25/index.md)
+26. [DIOG26 p進桁とWitt座標の違い](textbook/volumes/dream_thater/代数系/DIOG/DIOG26/index.md)
