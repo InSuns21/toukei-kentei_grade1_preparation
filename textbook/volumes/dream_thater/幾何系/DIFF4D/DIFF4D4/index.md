@@ -18,7 +18,7 @@ $$
 
 というノルムを入れ、その完備化を $H^k(E)$ とします。ここで $H^0=L^2$。局所座標では共変微分は偏微分と滑らかな係数の低階項の和です。有限被覆の各座標でそれらの係数と必要な微分は有界です。逆に偏微分を共変微分と低階項で表せるため、次数について帰納的に両方のノルムが互いに定数倍で抑えられます。[切断座標ノルムの同値性](../../GA/GA2/index.md#thm-ga2-chart-equivalence) と同じ方法で、この完備化は固定接続や局所枠の選択によらず同じ空間を与えます。各成分に対する完備性と滑らかな切断の密度も [GA2の完備性と密度](../../GA/GA2/index.md#thm-ga2-complete-density) の局所化から従います。
 
-整数 $k\ge3$ に固定します。4次元での [Sobolev埋め込み](../../GA/GA2/index.md#thm-ga2-embedding) は $H^1\to L^4$ です。さらに $H^3$ の切断は連続な代表を持ち、その一様ノルムは $H^3$ ノルムで抑えられます。後者は次のように確認できます。切断座標でコンパクト台の滑らかな成分 $u$ を取り、Fourier変換を $\widehat u(\xi)$ とします。Fourier逆変換とCauchy–Schwarz不等式から
+整数 $k\ge3$ に固定します。4次元での [Sobolev埋め込み](../../GA/GA2/index.md#thm-ga2-embedding) は $H^1\to L^4$ です。さらに $H^3$ の切断は連続な代表を持ち、その一様ノルムは $H^3$ ノルムで抑えられます。後者は次のように確認できます。切断座標でコンパクト台の滑らかな成分 $u$ を取り、Fourier変換を $\widehat u(\xi)$ とします。Fourier逆変換と[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)から
 
 $$
 \sup_x|u(x)|\le C\int_{\mathbb R^4}|\widehat u(\xi)|d\xi
