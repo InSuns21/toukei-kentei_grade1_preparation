@@ -1,0 +1,36 @@
+chapter: DIOG28
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG27]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.witt-jet
+    name: "Witt jet"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.truncated-witt-ring]
+  - id: diophantine-geometry.witt-jet-substitution
+    name: "Witt jetの置換と切断"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-jet, diophantine-geometry.witt-ring-functor]
+  - id: diophantine-geometry.arithmetic-witt-lift
+    name: "反復FrobeniusによるWitt jet"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.p-derivation-lift, diophantine-geometry.witt-ghost-image, diophantine-geometry.witt-ghost-injective]
+  - id: diophantine-geometry.witt-vanishing-order
+    name: "Witt jetの消滅次数"
+    kind: definition
+    introduction: formal
+    requires: [diophantine-geometry.witt-residue-coordinates]
+  - id: diophantine-geometry.witt-jet-translation
+    name: "Witt jetの移動と精度"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.witt-vanishing-order, diophantine-geometry.hasse-rules]
+  - id: diophantine-geometry.vanishing-matrix
+    name: "消滅条件の係数行列"
+    kind: proposition
+    introduction: formal
+    requires: [diophantine-geometry.hasse-derivative, diophantine-geometry.witt-vanishing-order]
