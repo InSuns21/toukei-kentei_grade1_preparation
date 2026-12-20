@@ -83,7 +83,7 @@ $c_+$ は [自己双対形式の正スピノルへのClifford作用](../DIFF4D2/
 
 Hermitian性から固有値の絶対値は $\sqrt2|\eta|$ であり、作用素ノルムもこの値です。
 
-Cauchy–Schwarz不等式を使えば
+[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を使えば
 
 $$
 |\langle\psi,c_+(\eta)\psi\rangle|
