@@ -1,0 +1,21 @@
+id: DIFF4D5
+title: "ASD方程式・Yang–Millsエネルギーと位相数（GBG27–28再利用）"
+volume: foundations
+status: supplementary
+prerequisites: [DIFF4D1, DIFF4D4, GBG27, GBG28]
+official_scope: []
+learning_objectives:
+  - "曲率のASD条件とゲージ共変性を確認できる"
+  - "第二Chern数の符号と固定束のエネルギー差を導ける"
+  - "ASD接続での二次変分と非線形曲率の違いを計算できる"
+  - "BPST接続の向き・共形変化・曲率集中を定量的に説明できる"
+definitions: []
+theorems:
+  - { id: DIFF4D5-PROP-01, name: "ASD接続の固定束エネルギー差" }
+  - { id: DIFF4D5-PROP-02, name: "ASD接続でのYang–Mills二次変分" }
+canonical_examples: [平坦4トーラス, BPST接続, 向き反転したS4]
+problem_patterns: [DIFF4D5-A1, DIFF4D5-A2, DIFF4D5-A3, DIFF4D5-A4, DIFF4D5-B1, DIFF4D5-B2, DIFF4D5-B3, DIFF4D5-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 6, review: 3 }
