@@ -193,7 +193,13 @@ $$
 \delta(*\omega)=-*d(*(*\omega))=-*d\omega=0
 $$
 
-です。再び調和性の判定を適用して $*\omega$ も調和形式と分かります。従って $\omega$ と $*\omega$ の線形結合である $\omega^\pm$ も調和形式です。[点ごとの直交分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
+です。
+
+再び調和性の判定を適用して $*\omega$ も調和形式と分かります。
+
+従って $\omega$ と $*\omega$ の線形結合である $\omega^\pm$ も調和形式です。
+
+[点ごとの直交分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
 <!-- proof-end -->
 
 例えば平坦トーラス $\mathbb R^4/\mathbb Z^4$ では各 $dx^i$ が周期1の大域形式を定めます。係数一定の $dx^{12}+dx^{34}$ は外微分が零で、星を取っても係数一定なので余微分も零です。従って非零の自己双対調和形式です。
@@ -206,7 +212,11 @@ $$
 Q([\omega],[\eta])=\int_M\omega\wedge\eta
 $$
 
-と書けます。例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は $\int_M d(\xi\wedge\eta)=0$ です。ここで境界なしの[Stokesの定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
+と書けます。
+
+例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は $\int_M d(\xi\wedge\eta)=0$ です。
+
+ここで境界なしの[Stokesの定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
 
 [4次元多様体の符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature)では交叉形式の実対称行列の正負の慣性指数を考えました。それらを $b_2^+,b_2^-$ と書きます。
 
@@ -264,10 +274,20 @@ $$
 \quad p=\dim\mathcal H^+,\quad q=\dim\mathcal H^-.
 $$
 
-[慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia)により $p,q$ は交叉形式の正負の慣性指数です。全次元と符号数の定義から残りの式を得ます。交叉形式は計量によらず定義されるので $p,q$ も計量に依存しません。
+[慣性法則](../../../基礎科目/LA/LA6/index.md#thm-la6-inertia)により $p,q$ は交叉形式の正負の慣性指数です。全次元は直和の次元の和です。[4次元多様体の符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature)は正負の慣性指数の差なので、残りの式も従います。交叉形式は計量によらず定義されるので $p,q$ も計量に依存しません。
 <!-- proof-end -->
 
-複素射影平面 $\mathbb{CP}^2$ に標準の複素向きを入れます。[複素射影空間のコホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では二次の生成元 $h$ に対し $h^2$ の基本類への評価が1です。従って実交叉行列は $(1)$、第2 Betti数は1です。上の定理で任意のRiemann計量に対して $\dim\mathcal H^+=1$、$\dim\mathcal H^-=0$ です。非零の調和2形式は必ず自己双対となります。向きを反転すると体積形式と交叉形式の符号が反転するので、正負が交換されます。
+複素射影平面 $\mathbb{CP}^2$ では、局所複素座標の実部と虚部を交互に並べた順序を正とします。
+
+[複素射影空間のコホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring)では二次の生成元 $h$ に対し $h^2$ の基本類への評価が1です。
+
+従って実交叉行列は $(1)$、第2 Betti数は1です。
+
+上の定理で任意のRiemann計量に対して $\dim\mathcal H^+=1$、$\dim\mathcal H^-=0$ です。
+
+非零の調和2形式は必ず自己双対となります。
+
+向きを反転すると体積形式と交叉形式の符号が反転するので、正負が交換されます。
 
 ## 5. 演習
 
@@ -320,7 +340,7 @@ $$
 \alpha^-=5(e^{13}+e^{24})/2.
 $$
 
-長さの二乗は $1/2$ と $25/2$。差は $-12$ で[外積の符号公式](#prop-diff4d1-wedge-sign)と一致します。
+長さの二乗は $1/2$ と $25/2$。差は $-12$ で[2形式の外積と正負成分](#prop-diff4d1-wedge-sign)と一致します。
 <!-- solution-end -->
 
 <a id="ex-diff4d1-a4"></a>
@@ -395,7 +415,7 @@ $$
 閉向き付き滑らかな4次元Riemann多様体で、滑らかな1形式 $\xi$ に対し $\omega=d\xi$ が自己双対なら $\omega=0$ を証明してください。
 
 <!-- solution-start -->
-外微分の二乗は零なので $d\omega=0$ です。[外積の符号公式](#prop-diff4d1-wedge-sign)により $\omega\wedge\omega=|\omega|_g^2dV$。
+外微分の二乗は零なので $d\omega=0$ です。[2形式の外積と正負成分](#prop-diff4d1-wedge-sign)により $\omega\wedge\omega=|\omega|_g^2dV$。
 
 [次数付きLeibniz則](../../GEO/GEO7/index.md#thm-geo7-graded-leibniz)を次数1の $\xi$ に用いると
 
@@ -434,7 +454,7 @@ $$
 
 とします。各符号の星条件を満たし、線形結合なので調和です。基本領域の体積は1。点ごとの内積が $\delta_{ij}$ なので積分内積も $\delta_{ij}$ になります。
 
-[外積の符号公式](#prop-diff4d1-wedge-sign)により同符号間の交叉値は正側で $\delta_{ij}$、負側で $-\delta_{ij}$、異符号間は0。実基底で交叉行列は $\operatorname{diag}(1,1,1,-1,-1,-1)$ です。従って正負は各3、符号数は0です。
+[2形式の外積と正負成分](#prop-diff4d1-wedge-sign)により同符号間の交叉値は正側で $\delta_{ij}$、負側で $-\delta_{ij}$、異符号間は0。実基底で交叉行列は $\operatorname{diag}(1,1,1,-1,-1,-1)$ です。従って正負は各3、符号数は0です。
 <!-- solution-end -->
 
 ## 6. 次の問い
