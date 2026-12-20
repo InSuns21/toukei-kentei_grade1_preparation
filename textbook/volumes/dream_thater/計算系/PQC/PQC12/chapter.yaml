@@ -2,7 +2,7 @@ id: PQC12
 title: "Ring-LWE・Module-LWE"
 volume: foundations
 status: supplementary
-prerequisites: ["PQC11"]
+prerequisites: ["PQC11", "SQC5", "ANF1"]
 official_scope: []
 learning_objectives:
   - 2冪円分環の演算と係数埋込み・標準埋込みの関係を説明できる
