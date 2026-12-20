@@ -1,0 +1,48 @@
+chapter: ATG41
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG40","ATG39","ATG33","ATG2"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.generator-volume
+    name: "生成テンソルと正規化対数体積"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（生成テンソルと正規化対数体積）"]
+    requires: ["arithmetic-tensor.adelic-comparison-theorem"]
+  - id: arithmetic-tensor.row-volume-rule
+    name: "正規化対数体積の存在と行変換則"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（正規化対数体積の存在と行変換則）"]
+    requires: ["arithmetic-tensor.generator-volume","arithmetic-tensor.psh-family","arithmetic-tensor.adelic-diagonal-values"]
+  - id: arithmetic-tensor.tag-volume
+    name: "タグ付き直和の体積公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（タグ付き直和の体積公式）"]
+    requires: ["arithmetic-tensor.row-volume-rule","arithmetic-tensor.exact-planar-comparison"]
+  - id: arithmetic-tensor.cloud-small-map
+    name: "クラウド内の小費用操作"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（クラウド内の小費用操作）"]
+    requires: ["arithmetic-tensor.tag-volume"]
+  - id: arithmetic-tensor.pp-volume
+    name: "正原始線形表示と条件付き対数体積"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正原始線形表示と条件付き対数体積）"]
+    requires: ["arithmetic-tensor.row-volume-rule","arithmetic-tensor.tag-volume"]
+  - id: arithmetic-tensor.presentation-gap
+    name: "表示格子の有向差と順序"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（表示格子の有向差と順序）"]
+    requires: ["arithmetic-tensor.pp-volume"]
+  - id: arithmetic-tensor.presentation-calculus
+    name: "表示格子の付値と縮小性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（表示格子の付値と縮小性）"]
+    requires: ["arithmetic-tensor.presentation-gap","arithmetic-tensor.cloud-small-map"]
