@@ -12,7 +12,11 @@ $$
 
 です。どちらの座標も先頭は2なのに次の桁が違います。
 
-ここでは二つの座標を相互に変換する方法を証明し、桁を一つ増やしたときにも整合することを確認します。以下、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ と書きます。$a\in\mathbb F_p$ の代表整数として $0,\ldots,p-1$ の中の唯一の整数を選べます。以下、剰余環の元 $t$ に対して $t\bmod p^m$（$m\le n$）は整数代表を法 $p^m$ に還元した剰余類を表します。[剰余環の演算のwell-defined性](../../RNG/RNG1/index.md#thm-rng1-quotient-well-defined) と同様、整数代表の差が $p^n$ の倍数であるため、この還元は代表の選択に依存しません。
+ここでは二つの座標を相互に変換する方法を証明し、桁を一つ増やしたときにも整合することを確認します。以下、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とし、$A_n=\mathbb Z/p^n\mathbb Z$ と書きます。$a\in\mathbb F_p$ の代表整数として $0,\ldots,p-1$ の中の唯一の整数を選べます。
+
+以下、剰余環の元 $t$ に対して $t\bmod p^m$（$m\le n$）は整数代表を法 $p^m$ に還元した剰余類を表します。
+
+[剰余環の演算のwell-defined性](../../RNG/RNG1/index.md#thm-rng1-quotient-well-defined) と同様、整数代表の差が $p^n$ の倍数であるため、この還元は代表の選択に依存しません。
 
 ## 2. 乗法を保つ代表を剰余環で計算する
 
