@@ -1,8 +1,8 @@
 chapter: DIFF4D8
 scope: dream-theater
 coverage: complete
-prerequisites: [DIFF4D6, DIFF4D7]
-forward_references: []
+prerequisites: [DIFF4D6, DIFF4D7, FLOER1-05]
+forward_references: [top4d.donaldson-diagonalization]
 concepts:
   - id: diff4d.symmetric-product
     name: "対称積"
@@ -29,16 +29,11 @@ concepts:
     kind: proposition
     introduction: formal
     requires: [diff4d.asd-kernel-cokernel]
-  - id: diff4d.determinant-line
-    name: "Fredholm作用素の行列式線"
-    kind: definition
-    introduction: formal
-    requires: [diff4d.asd-kernel-cokernel]
   - id: diff4d.orientation
     name: "SU(2) ASDモジュライの向き付け"
     kind: theorem
     introduction: formal
-    requires: [diff4d.determinant-line, diff4d.harmonic-dual-splitting, diff4d.asd-regular-local-dimension]
+    requires: [floer.determinant-line, diff4d.harmonic-dual-splitting, diff4d.asd-regular-local-dimension]
   - id: diff4d.contraction
     name: "小さい誤差の非線形補正"
     kind: proposition
