@@ -59,7 +59,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（鳩の巣原理によるSIS解の存在）**
 >
-> $2^m>q^n$ かつ $\beta\ge\sqrt m$ なら、全ての $A\in\mathbb Z_q^{n\times m}$ に対して $\mathrm{SIS}_{n,m,q,\beta}$ の解が存在する。
+> 整数 $n,m\ge1,q\ge2$ に対し、$2^m>q^n$ かつ $\beta\ge\sqrt m$ なら、全ての $A\in\mathbb Z_q^{n\times m}$ に対して $\mathrm{SIS}_{n,m,q,\beta}$ の解が存在する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -140,7 +140,7 @@ $$
 
 GapSVP は与えられた閾値 $r>0$ について最短非零長が $r$ 以下の場合と $\gamma r$ より大きい場合を判別する問題です。SIVP は $n$ 本の独立な格子点を求め、各長さを第 $n$ 逐次最小値（独立な $n$ 本が入る最小半径）の $\gamma$ 倍以下にする問題です。$\gamma\ge1$ は近似率です。
 
-既知の最悪時から平均時への帰着として、Micciancio–Regev（2007）や Gentry–Peikert–Vaikuntanathan（2008）の結果があります。例えば Peikert のサーベイ定理4.1.2とその直後のGPVの条件によれば、$m,q,\beta$ が正整数 $n$ の多項式で抑えられ、$q\ge\beta\,\omega(\sqrt{n\log n})$ を満たす標準的設定で、（ここで $\omega(g(n))$ は $g(n)$ との比が無限大になる関数を表します。）EuclidノルムのSISを一様行列について無視できない確率で効率的に解ければ、任意の $n$ 次元格子の近似 GapSVP・SIVP を乱択多項式時間で解く帰着があり、近似率は $\beta\sqrt n$ に対数因子を掛けた程度です。具体的な法・近似率・計算モデルの条件は原典の定理に従います。この外部定理は無条件の計算困難性の証明ではありません。
+既知の最悪時から平均時への帰着として、Micciancio–Regev（2007）や Gentry–Peikert–Vaikuntanathan（2008）の結果があります。例えば Peikert のサーベイ定理4.1.2とその直後のGPVの条件によれば、$m,q,\beta$ が正整数 $n$ の多項式で抑えられ、$q\ge\beta\,\omega(\sqrt{n\log n})$ を満たす標準的設定では（ここで $\omega(g(n))$ は $g(n)$ との比が無限大になる関数を表します）、EuclidノルムのSISを一様行列について無視できない確率で効率的に解ければ、任意の $n$ 次元格子の近似 GapSVP・SIVP を乱択多項式時間で解く帰着があり、近似率は $\beta\sqrt n$ に対数因子を掛けた程度です。具体的な法・近似率・計算モデルの条件は原典の定理に従います。この外部定理は無条件の計算困難性の証明ではありません。
 
 核心の一段階を示します。任意の可逆基底 $B$ が張る $L=B\mathbb Z^n$ から点 $v_1,\ldots,v_m$ を選び、列行列 $V$ を作ります。$A=B^{-1}V\bmod q$ をSIS入力とします。$B^{-1}V$ は整数行列です。
 
@@ -149,7 +149,7 @@ GapSVP は与えられた閾値 $r>0$ について最短非零長が $r$ 以下�
 <!-- formal-statement-start -->
 > **命題（SIS解の格子点への持ち上げ）**
 >
-> $V\in\mathbb R^{n\times m}$ の各列が $L=B\mathbb Z^n$ に属し、長さが $R>0$ 以下とする。$A=B^{-1}V\bmod q$ に対するSIS解 $z$ が得られたなら、
+> $B$ を可逆な実 $n\times n$ 行列、$n,m\ge1,q\ge2$ を整数とする。$V\in\mathbb R^{n\times m}$ の各列が $L=B\mathbb Z^n$ に属し、長さが $R>0$ 以下とする。$A=B^{-1}V\bmod q$ に対するSIS解 $z$ が得られたなら、
 
 $$
 w=Vz/q\in L,\qquad \|w\|_2\le R\sqrt m\,\beta/q.
@@ -185,17 +185,17 @@ $z\ne0$ でも $V$ がその方向を零に写す場合があります。例え�
 
 この構成で一様入力の条件を満たすためには、点の選び方が重要です。[平滑化による重み総和の一様評価](../PQC7/index.md#thm-pqc7-flat)を $qL$ に適用すると、十分大きな幅の離散Gaussianでは $L/qL$ の各剰余類の重みがほぼ等しくなります。具体的に余体積 $D_q$ の $qL$ について各類の重みは $s^n(1+e_j)/D_q$、$|e_j|\le\varepsilon$ です。[PQC7の演習C01](../PQC7/index.md#pqc7-c01)の正規化を $q^n$ 個の剰余類に拡張します。$N=q^n$、$\bar e=N^{-1}\sum_j e_j$ と置くと、各類の確率と一様確率の差は
 
-$
+$$
 p_j-\frac1N=\frac{e_j-\bar e}{N(1+\bar e)}.
-$
+$$
 
 従って絶対値の総和の半分は $\varepsilon/(1-\varepsilon)$ 以下です。基底係数を法 $q$ で取る写像は $L/qL$ と $\mathbb Z_q^n$ の全単射です。独立抽出した $m$ 列の行列の分布は各列の積分布になります。各列の分布を $P$、一様分布を $U$ とすると、積の差は
 
-$
+$$
 \prod_{i=1}^m P(a_i)-\prod_{i=1}^m U(a_i)
 =\sum_{j=1}^m\left(\prod_{i<j}P(a_i)\right)
 (P(a_j)-U(a_j))\left(\prod_{i>j}U(a_i)\right).
-$
+$$
 
 絶対値を取り全ての $a_i$ について総和すると、各項で $i\ne j$ の確率の和は1なので、全変動距離は高々 $m\varepsilon/(1-\varepsilon)$ です。これは適切な幅を選んだときの行列分布の誤差を定量化します。
 
