@@ -332,17 +332,17 @@ $$
 
 $\mathcal D=\mathbb F_{2^m}$ の座標での文字を
 
-$
+$$
 \chi_z(x)=(-1)^{\operatorname{Tr}(z^{\mathsf T}x)}
-$
+$$
 
 と書きます。
 
 ここで
 
-$
+$$
 \operatorname{Tr}(a)=\sum_{j=0}^{m-1}a^{2^j}\in\mathbb F_2
-$
+$$
 
 は有限体から $\mathbb F_2$ への体の跡です。
 
