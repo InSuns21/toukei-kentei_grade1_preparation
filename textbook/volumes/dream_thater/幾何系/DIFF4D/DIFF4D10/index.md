@@ -18,7 +18,17 @@
 
 一点の接続について曲率や特性類を扱うだけでは、その接続がモジュライの中をどう動くかを記録できません。そこで $X$ と接続のゲージ商の直積上に束を作ります。
 
-$P$ の随伴実3次元束を $\operatorname{ad}P$ とします。これは各点のファイバーがLie環 $\mathfrak{su}(2)$ で、枠の変更に共役作用を用いるベクトル束です。ゲージ変換は接続と随伴束の元に同時に作用します。以下 $gA$ と $gv$ は、同じゲージ作用（第4講の右作用を左作用として書くなら $gA=A^{g^{-1}}$）による像を表します。中心の作用は接続を固定し、随伴束上でも共役が恒等写像になります。商の底への射影は $[(v,A)]\mapsto(y,[A])$ です。ただし $v\in(\operatorname{ad}P)_y$ とします。[滑らかな基準接続での局所Coulomb切片](../DIFF4D4/index.md#thm-diff4d4-local-slice) とSobolev完備化を用いて、既約接続の商が局所自明なベクトル束になることを外部入力とします（Donaldson–Kronheimer, The Geometry of Four-Manifolds, §5.1）。
+$P$ の随伴実3次元束を $\operatorname{ad}P$ とします。これは各点のファイバーがLie環 $\mathfrak{su}(2)$ で、枠の変更に共役作用を用いるベクトル束です。
+
+ゲージ変換は接続と随伴束の元に同時に作用します。以下 $gA$ と $gv$ は、同じゲージ作用（第4講の右作用を左作用として書くなら $gA=A^{g^{-1}}$）による像を表します。中心の作用は接続を固定し、随伴束上でも共役が恒等写像になります。
+
+商の底への射影は、$v\in(\operatorname{ad}P)_y$ に対して
+
+$$
+[(v,A)]\mapsto(y,[A])
+$$
+
+です。[滑らかな基準接続での局所Coulomb切片](../DIFF4D4/index.md#thm-diff4d4-local-slice) とSobolev完備化を用いて、既約接続の商が局所自明なベクトル束になることを外部入力とします（Donaldson–Kronheimer, The Geometry of Four-Manifolds, §5.1）。
 
 <a id="def-diff4d10-universal-adjoint"></a>
 
@@ -100,7 +110,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d10-mu-map -->
-**定義の確認**。$\alpha=[X]$ とし、既約接続の点 $[A]$ を選びます。$z$ をその点の0次ホモロジー類とすると $\alpha\times z$ は $X\times\{[A]\}$ の基本類です。[普遍随伴束の一点制限](#def-diff4d10-universal-adjoint) によりこの制限は $\operatorname{ad}P$ です。特性類の引戻しに関する自然性から $p_1(\mathbb V)$ の制限は $p_1(\operatorname{ad}P)$ になります。[SU(2)随伴束のPontryagin数](../DIFF4D6/index.md#prop-diff4d6-adjoint-p1) から
+**定義の確認**。$\alpha=[X]$ とし、既約接続の点 $[A]$ を選びます。$z$ をその点の0次ホモロジー類とすると $\alpha\times z$ は $X\times\{[A]\}$ の基本類です。
+
+[普遍随伴束の一点制限](#def-diff4d10-universal-adjoint) によりこの制限は $\operatorname{ad}P$ です。特性類の引戻しに関する自然性から $p_1(\mathbb V)$ の制限は $p_1(\operatorname{ad}P)$ になります。[SU(2)随伴束のPontryagin数](../DIFF4D6/index.md#prop-diff4d6-adjoint-p1) から
 
 $$
 \langle\mu([X]),z\rangle
@@ -149,7 +161,13 @@ $$
 d=8k-3(1+b_2^+).
 $$
 
-$b_2^+$ が奇数なら $1+b_2^+$ は偶数なので $d$ は偶数です。以下 $d\ge0$ の場合を考えます。$\mathcal M_k$ は第二Chern数 $k$ のASD接続のゲージ商、$\mathcal M_k^*$ はその既約部分です。包含写像 $j:\mathcal M_k^*\hookrightarrow\mathcal B^*$ によって $j^*\mu(h)$ などの類が得られます。モジュライ上の式ではこの引戻しを省略して $\mu(h)$ と書きます。[SU(2) ASDモジュライの向き付け](../DIFF4D8/index.md#thm-diff4d8-orientation) のホモロジー向きを一つ固定します。
+$b_2^+$ が奇数なら $1+b_2^+$ は偶数なので $d$ は偶数です。以下 $d\ge0$ の場合を考えます。
+
+$\mathcal M_k$ は第二Chern数 $k$ のASD接続のゲージ商、$\mathcal M_k^*$ はその既約部分です。
+
+包含写像 $j:\mathcal M_k^*\hookrightarrow\mathcal B^*$ によって $j^*\mu(h)$ などの類が得られます。モジュライ上の式ではこの引戻しを省略して $\mu(h)$ と書きます。
+
+[SU(2) ASDモジュライの向き付け](../DIFF4D8/index.md#thm-diff4d8-orientation) のホモロジー向きを一つ固定します。
 
 <a id="prop-diff4d10-degree"></a>
 
