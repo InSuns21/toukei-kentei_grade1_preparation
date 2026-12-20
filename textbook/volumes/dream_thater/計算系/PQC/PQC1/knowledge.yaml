@@ -1,0 +1,36 @@
+chapter: PQC1
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR1, QCR2, QCR3, MCR20, MCR27, MCR30]
+forward_references: [elliptic-curve.isogeny]
+concepts:
+  - id: post-quantum-cryptography.pq-game
+    name: "耐量子二世界ゲーム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（耐量子二世界ゲーム）"]
+    requires: [quantum-cryptography.qpt, quantum-cryptography.query-model, quantum-cryptography.quantum-indistinguishability, cryptography.negligible-function]
+  - id: post-quantum-cryptography.pq-reduction
+    name: "耐量子の安全性帰着"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（耐量子の安全性帰着）"]
+    requires: [post-quantum-cryptography.pq-game]
+  - id: post-quantum-cryptography.access-implication
+    name: "問い合わせ制限による安全性の含意"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（問い合わせ制限による安全性の含意）"]
+    requires: [post-quantum-cryptography.pq-game, quantum-cryptography.query-model]
+  - id: post-quantum-cryptography.reduction-security
+    name: "耐量子帰着による安全性の移送"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（耐量子帰着による安全性の移送）"]
+    requires: [post-quantum-cryptography.pq-reduction, cryptography.negligible-function]
+  - id: post-quantum-cryptography.quantum-game-chain
+    name: "量子敵対者に対する有限ゲーム列の評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（量子敵対者に対する有限ゲーム列の評価）"]
+    requires: [post-quantum-cryptography.pq-game, post-quantum-cryptography.reduction-security, cryptography.hybrid-argument]

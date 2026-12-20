@@ -142,11 +142,11 @@ chapters:
     title: "有界blockでのスペクトル比較：規格化した局所差の定義"
   - id: ATG35
     path: textbook/volumes/dream_thater/計算系/ATG/ATG35
-    status: planned
+    status: completed
     title: "高さ評価と平方上の増幅：次数・誤差・高さのスケール"
   - id: ATG36
     path: textbook/volumes/dream_thater/計算系/ATG/ATG36
-    status: planned
+    status: completed
     title: "保持点上の比較と写像のlift：不要因子の除去条件"
   - id: ATG37
     path: textbook/volumes/dream_thater/計算系/ATG/ATG37

@@ -1,0 +1,48 @@
+chapter: ATG36
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG35","ATG34","ATG33","ATG3","TSP11","TSP12","ANF5","ANF7","ANF10"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.typed-chunk
+    name: "型チャンクとその閉包"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（型チャンクとその閉包）"]
+    requires: ["arithmetic-tensor.square-amplification"]
+  - id: arithmetic-tensor.log-evaluation-density
+    name: "対数評価差による一様近似"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（対数評価差による一様近似）"]
+    requires: ["tensor.spectral-point","matrix-exponent.price-rules"]
+  - id: arithmetic-tensor.retained-comparison
+    name: "保持点における二方向の比較"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（保持点における二方向の比較）"]
+    requires: ["arithmetic-tensor.typed-chunk","arithmetic-tensor.log-evaluation-density","arithmetic-tensor.square-estimates","arithmetic-tensor.blocked-duality-extension"]
+  - id: arithmetic-tensor.chunk-simulation
+    name: "重み非負のチャンク積の有限ブロック代替"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（重み非負のチャンク積の有限ブロック代替）"]
+    requires: ["arithmetic-tensor.retained-comparison","tensor.strassen-duality"]
+  - id: arithmetic-tensor.discarded-norm
+    name: "低重み部分の平方次数のノルム上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（低重み部分の平方次数のノルム上界）"]
+    requires: ["arithmetic-tensor.typed-chunk","arithmetic-tensor.tile-slack","arithmetic-tensor.retained-comparison"]
+  - id: arithmetic-tensor.centered-integral-lift
+    name: "整数係数の中心化ランダム持ち上げ"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（整数係数の中心化ランダム持ち上げ）"]
+    requires: ["number-theory.dirichlet-unit-theorem","number-theory.number-ideal-lattice-covolume"]
+  - id: arithmetic-tensor.lift-control
+    name: "持ち上げ写像の指定埋め込みでの回復と他の埋め込みでの残差制御"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（持ち上げ写像の指定埋め込みでの回復と他の埋め込みでの残差制御）"]
+    requires: ["arithmetic-tensor.centered-integral-lift","arithmetic-tensor.discarded-norm","arithmetic-tensor.blocked-comparison"]

@@ -1,7 +1,7 @@
 version: 1
 id: QCR
 title: "量子暗号理論"
-plan: textbook/plans_progress/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 
 chapters:
@@ -40,8 +40,8 @@ chapters:
   - id: QCR9
     title: "量子暗号の可能性と不可能性"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR9
-    status: planned
+    status: completed
   - id: QCR10
     title: "量子暗号研究の統合査読"
     path: textbook/volumes/dream_thater/計算系/QCR/QCR10
-    status: planned
+    status: completed

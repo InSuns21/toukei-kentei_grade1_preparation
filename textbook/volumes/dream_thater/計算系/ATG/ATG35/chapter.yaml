@@ -1,0 +1,15 @@
+id: "ATG35"
+title: "高さ評価と平方上の増幅：次数・誤差・高さのスケール"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG34","ATG33","ATG3","MMX8","MMX9","MMX10","ANF6","ANF7","ANF19","MT1"]
+official_scope: []
+learning_objectives: ["高さ評価の反証分解から共通単数を選ぶ","ノルム余裕と価格余裕を割合で分離する","平方増幅のタイル数とラベル次元を数える","微小変位の価格を差分・測地線で回復する","平滑化と極小性で平方の上下評価を証明する"]
+definitions: [{"id":"ATG35-DEF-01","name":"平方増幅テンソル"}]
+theorems: [{"id":"ATG35-LEM-01","name":"有限素点を含む単数による対数近似"},{"id":"ATG35-LEM-02","name":"タイルのノルム余裕と価格余裕"},{"id":"ATG35-LEM-03","name":"微小配置での価格回復"},{"id":"ATG35-THM-01","name":"平方増幅の上下評価"}]
+canonical_examples: ["虚二次体の単数近似","タイル余裕の閾値","二地点wireの平方配置","内分点の距離評価"]
+problem_patterns: ["ATG35-A01","ATG35-A02","ATG35-A03","ATG35-A04","ATG35-B01","ATG35-B02","ATG35-B03","ATG35-B04","ATG35-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":5,"review":4}

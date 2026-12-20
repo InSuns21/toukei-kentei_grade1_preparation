@@ -1,0 +1,30 @@
+id: PQC2
+title: "格子の基底と双対格子"
+volume: foundations
+status: supplementary
+prerequisites: [F0-00E1, LA3C, RA7, NDA3, QMC3]
+official_scope: []
+learning_objectives:
+  - 格子の基底座標から格子点の有限性と所属を判定できる
+  - 整数ユニモジュラ行列による同一格子の判定を証明できる
+  - 基本平行多面体の分割と余体積の基底不変性を証明できる
+  - 双対格子の基底と二重双対および余体積を計算できる
+definitions:
+  - { id: PQC2-DEF-01, name: "全階数格子と格子基底" }
+  - { id: PQC2-DEF-02, name: "整数ユニモジュラ行列" }
+  - { id: PQC2-DEF-03, name: "格子の半開基本平行多面体" }
+  - { id: PQC2-DEF-04, name: "格子の余体積" }
+  - { id: PQC2-DEF-05, name: "全階数格子の双対" }
+theorems:
+  - { id: PQC2-THM-01, name: "格子の有界集合内での有限性" }
+  - { id: PQC2-THM-02, name: "格子基底の整数変換判定" }
+  - { id: PQC2-THM-03, name: "基本平行多面体による一意分割" }
+  - { id: PQC2-THM-04, name: "余体積の基底不変性" }
+  - { id: PQC2-THM-05, name: "双対格子の基底公式" }
+  - { id: PQC2-THM-06, name: "二重双対と余体積の逆数公式" }
+canonical_examples: [二次元の斜めの格子, 整数基底変換, 半開セル, 逆転置]
+problem_patterns: [PQC2-A01, PQC2-A02, PQC2-A03, PQC2-A04, PQC2-A05, PQC2-B01, PQC2-B02, PQC2-B03, PQC2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 5, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
