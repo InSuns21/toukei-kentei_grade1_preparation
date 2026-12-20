@@ -42,7 +42,7 @@
 | MORS/CBO | Milnor, Morse Theory; [Lectures on the h-Cobordism Theorem](https://press.princeton.edu/books/paperback/9780691273723/lectures-on-the-h-cobordism-theorem)（Morse関数による完全な証明）、Hirsch, Differential Topology; Smale, Generalized Poincaré's Conjecture in Dimensions Greater Than Four | 横断性からハンドル相殺までを閉じる。Wの次元と境界の次元を分ける |
 | [SURG](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | [Ranicki, Algebraic and Geometric Surgery](https://academic.oup.com/book/9774)、Wall, Surgery on Compact Manifolds; Kervaire–Milnor, Groups of Homotopy Spheres I | 幾何的手術、normal maps、L理論、構造集合を分離。5次元・Theta_nは個別責務 |
 | [TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | [Gompf–Stipsicz, 4-Manifolds and Kirby Calculus](https://doi.org/10.1090/gsm/020)、[Freedman–Quinn, Topology of 4-Manifolds](https://www.jstor.org/stable/j.ctt7ztz2d)、[Powellのdisk embedding講義資料](https://www.maths.gla.ac.uk/~mpowell/freedmannotes.html)、[Powell–Ray–Teichner, The 4-dimensional disc embedding theorem and dual spheres](https://doi.org/10.1007/s00029-025-01069-y) | finite towerと無限Casson handle、代数的／幾何的双対の区別。現代の証明修正も反映 |
-| [DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | [Donaldson–Kronheimer, The Geometry of Four-Manifolds](https://academic.oup.com/book/52942)、[Morgan, The Seiberg–Witten Equations and Applications](https://press.princeton.edu/books/paperback/9780691025971/the-seiberg-witten-equations-and-applications-to-the-topology-of)、[Moore, Lectures on Seiberg-Witten Invariants](https://link.springer.com/book/10.1007/978-3-540-40952-6)、[Stipsicz mini-course](https://ttss.math.gatech.edu/stipsicz-mini-course/) | ASDとSWを別の解析系として扱う。SWの具体例で位相分類と微分分類の相違を学ぶ |
+| [DIFF4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | [Donaldson–Kronheimer, The Geometry of Four-Manifolds](https://academic.oup.com/book/52942)、[Morgan, The Seiberg–Witten Equations and Applications](https://press.princeton.edu/books/paperback/9780691025971/the-seiberg-witten-equations-and-applications-to-the-topology-of)、[Moore, Lectures on Seiberg-Witten Invariants](https://link.springer.com/book/10.1007/978-3-540-40952-6)、[Stipsicz mini-course](https://ttss.math.gatech.edu/stipsicz-mini-course/) | ASDとSWを別の解析系として扱う。SWの具体例で位相分類と微分分類の相違を学ぶ |
 
 公開目次・出版社の内容紹介・講義案内・論文abstractを照合した設計であり、市販書全頁の精読ではない。証明の出典は実装時に版・節・定理番号で確定し、本文・演習の転載はしない。
 
@@ -55,7 +55,7 @@
 | [CBO](../plan_done/DREAM_THEATER_COBORDISM_THEORY_PLAN.md) | コボルディズムとh/s-cobordism | 12 | MORS、HTOP1–6、ATOP16–22,28–37,42（必要箇所） |
 | [SURG](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md) | 高次元手術理論・エキゾチック球面 | 16 | CBO、HTOP7–14、GBG20–24（特性類） |
 | [TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md) | 4次元位相トポロジーとFreedman理論 | 20 | MORS、ATOP、M3T（Dehn surgery等）、CBOの定理境界、SURG1–4（高次元との比較） |
-| [DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
+| [DIFF4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md) | 滑らかな4次元多様体とゲージ理論 | 20 | TOP4D1–8,17–20、GEO/GA、GBG20–30、VAR、関数解析・GPDE、LREP必要部分 |
 | | **基礎小計** | **96** | ATOP/M3T等の既存計画を除く |
 | [E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md) | エキゾチック4次元球面の証明研究講読（発展） | 34（案） | TOP4D19、SURG16、DIFF4Dの必要章、FML5–7等 |
 | | **総計** | **130（案）** | 基礎96＋研究34。既存FMLは別計上 |
@@ -82,4 +82,4 @@ SURG16 / TOP4D19 / DIFF4D必要章 / FML5–7 → E4S1–34（発展）
 
 ## 横断接続の確認
 
-3次元は[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の[PCP](../plan_done/DREAM_THEATER_PERELMAN_POINCARE_PLAN.md)、高次元は[CBO](../plan_done/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)・[SURG](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、4次元TOPは[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)、4次元DIFFは[DIFF4D](DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)を正本とする。HTOP6はM3T11に必要。講義開始・完了は個別PLANで判断し、6系列全96講一括完了条件は廃止する。全原典の独立再査読や章実装は今回の対象外。
+3次元は[FOUR FRONTIERS横断ルート](../plans_progress/DREAM_THEATER_FOUR_FRONTIERS_PLAN.md)の[PCP](../plan_done/DREAM_THEATER_PERELMAN_POINCARE_PLAN.md)、高次元は[CBO](../plan_done/DREAM_THEATER_COBORDISM_THEORY_PLAN.md)・[SURG](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md)、4次元TOPは[TOP4D](../plan_done/DREAM_THEATER_FOUR_MANIFOLD_TOPOLOGY_PLAN.md)、4次元DIFFは[DIFF4D](../plans_progress/DREAM_THEATER_FOUR_MANIFOLD_GAUGE_THEORY_PLAN.md)を正本とする。HTOP6はM3T11に必要。講義開始・完了は個別PLANで判断し、6系列全96講一括完了条件は廃止する。全原典の独立再査読や章実装は今回の対象外。
