@@ -8,7 +8,7 @@
 
 ## 2. Witt環で多項式を評価する
 
-$R$ を単位元付き可換環とし、$n\ge1$ とします。[切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ では整数 $c$ は $c\cdot1_W$ として作用します。アフィン直線の点とは、ここでは係数環から一つの座標を選ぶことです。
+素数 $p$ を固定し、$R$ を単位元付き可換環、$n\ge1$ を整数とします。[切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ では整数 $c$ は $c\cdot1_W$ として作用します。アフィン直線の点とは、ここでは係数環から一つの座標を選ぶことです。
 
 係数環を $W_n(R)$ にすれば、長さ $n$ の組が一つの点になります。その点に多項式を代入します。普通の成分ごとの計算ではなくWitt環の和と積を使うことが重要です。
 
@@ -29,13 +29,13 @@ $$
 <!-- definition-example-start: def-diog28-witt-jet -->
 **定義の確認**：$p=2,R=\mathbb F_2,m=1$、$u=(1,1)$、$f=X+1$ とします。
 
-[素体上のWitt環と整数剰余環](../DIOG25/index.md#thm-diog25-prime-field-witt) および [Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) から、対応する整数剰余類は
+[素体上のWitt環と整数剰余環](../DIOG25/index.md#thm-diog25-prime-field-witt) および [Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) で用いた整数剰余環への同型を、本講ではFrobenius持ち上げ $\phi$ と区別して $\theta_n$（前講の $\phi_n$）と書きます。$n=2$ のとき、対応する整数剰余類は
 
 $$
 \theta_2(u)=1+2=3\bmod4
 $$
 
-です。ここで $\theta_2$ はこの同型を表します。整数1は $(1,0)$ に対応するので、
+です。整数1は $(1,0)$ に対応するので、
 
 $$
 \theta_2(f(u))=3+1=0\bmod4
@@ -46,7 +46,9 @@ $$
 通常の成分ごとの加法なら $(0,1)$ となるので異なります。
 <!-- definition-example-end -->
 
-ghost座標を使うと、置換は各ghost成分上の通常の多項式評価に直せます。
+[ghost写像](../DIOG23/index.md#def-diog23-ghost-map) の第 $i$ 成分を $w_i$ と書きます。例えば $w_0(u)=u_0$、$w_1(u)=u_0^p+pu_1$ です。
+
+また $T_k$ は先頭 $k$ 成分を残す切断写像です。[Witt環の環構造と関手性](../DIOG24/index.md#thm-diog24-ring-functor) により、どちらも環の和・積・単位元を保ちます。従って置換は各ghost成分上の通常の多項式評価に直せます。
 
 <a id="thm-diog28-witt-substitution"></a>
 
@@ -104,7 +106,7 @@ $$
 
 ## 3. 反復した算術情報とWitt座標
 
-$R$ 上にFrobenius持ち上げ $\phi$ がある場合には、$x,\phi(x),\phi^2(x),\ldots$ をghost座標とするWitt jetを作れます。ここで $\phi^i$ は $i$ 回の合成、$\phi^0$ は恒等写像です。反復した算術p-derivationの値をどのように組み合わせるかが問題になります。
+前講で導入した [Frobenius持ち上げ](../DIOG27/index.md#thm-diog27-frobenius-lift) $\phi$（$\phi(x)-x^p\in pR$ を満たす単位元付き環自己準同型）が $R$ 上にある場合には、$x,\phi(x),\phi^2(x),\ldots$ をghost座標とするWitt jetを作れます。ここで $\phi^i$ は $i$ 回の合成、$\phi^0$ は恒等写像です。反復した算術p-derivationの値をどのように組み合わせるかが問題になります。
 
 <a id="thm-diog28-arithmetic-witt-lift"></a>
 
@@ -198,18 +200,30 @@ $$
 <!-- formal-statement-start -->
 > **定義（Witt jetの消滅次数）**
 >
-> 素数 $p$、正整数 $n$、$u\in W_n(\mathbb F_p)$ に対し、切断された消滅次数を
+> 素数 $p$、正整数 $n$、$u\in W_n(\mathbb F_p)$ に対し、$u=(u_0,\ldots,u_{n-1})$ と書き、切断された消滅次数を
 
 $$
-\nu_n(u)=\max\{r:0\le r\le n,\ 
-u_0=\cdots=u_{r-1}=0\}
+\nu_n(u)=\max\{r\in\{0,\ldots,n\}:u_0=\cdots=u_{r-1}=0\}
 $$
 
 > と定める。$r=0$ の条件は空条件とし、零元の次数は $n$ とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog28-witt-vanishing -->
-**定義の確認**：$p=3,n=3$ で $u=(0,2,1)$ は先頭1成分が零、第1成分が非零なので $\nu_3(u)=1$。持ち上げ $\tau_3(2)=26$ を使うと、[Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) による整数剰余類は $3\cdot26+9=87\equiv6\pmod{27}$ で、3では割れますが9では割れません。$u=(0,0,0)$ なら最大値は3です。
+**定義の確認**：$p=3,n=3$ で $u=(0,2,1)$ は先頭1成分が零、第1成分が非零なので $\nu_3(u)=1$。[Teichmüller持ち上げ](../DIOG26/index.md#def-diog26-teichmuller-lift) は $\tau_3(2)=26$ です。実際、
+
+$$
+26\equiv2\pmod3,\qquad
+26^3\equiv(-1)^3=-1\equiv26\pmod{27}
+$$
+
+であり、[存在・一意性](../DIOG26/index.md#thm-diog26-teichmuller-lift) により確定します。この値と $\tau_3(1)=1$ を使うと、[Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) による整数剰余類は
+
+$$
+3\cdot26+9=87\equiv6\pmod{27}
+$$
+
+で、3では割れますが9では割れません。$u=(0,0,0)$ なら最大値は3です。
 <!-- definition-example-end -->
 
 一般に $\nu_n(u)\ge r$ と $\theta_n(u)\in p^r(\mathbb Z/p^n\mathbb Z)$ は同値です。$r=0$ は両方とも全元で成立します。
@@ -261,6 +275,12 @@ $p=3,n=3$、整数剰余環で $a=1,h=3$、$f=X^2-1$ を考えます。$f(a+h)=0
 
 後続の有理点問題では、特定の点で値が零になる、あるいは高次の変化まで零になるように補助多項式を作りたい場合があります。ここでは多項式の係数に対する線形条件として解きます。Witt座標は加法補正を持つため、座標を成分ごとに線形結合するのではなく、環の中で評価し、必要な精度へ還元します。
 
+係数環を $A=\mathbb Z/p^n\mathbb Z$ とします。次数 $d$ 以下の多項式は単項式 $1,X,\ldots,X^d$ の線形結合として一意に表されます。
+
+条件数を $q$ とし、$i=1,\ldots,q$ ごとに評価点 $a_i\in A$、微分次数 $k_i\ge0$、合同の精度 $1\le r_i\le n$ を指定します。
+
+第 $i$ の条件で使う写像を $F\mapsto D^{[k_i]}F(a_i)$ とすれば、[Hasse微分の定義](../DIOG27/index.md#def-diog27-hasse) から係数に関して線形です。その写像を各単項式 $X^j$ に適用した値が第 $i$ 行の第 $j$ 列になります。従って行列は $q$ 行 $d+1$ 列であり、各行の値を指定の法 $p^{r_i}$ で零とすることが元の消滅条件です。
+
 <a id="prop-diog28-vanishing-matrix"></a>
 
 <!-- formal-statement-start -->
@@ -301,7 +321,7 @@ $$
 
 ### 具体例：二つの点で消滅させる
 
-$p=3$、$F(X)=c_0+c_1X+c_2X^2+c_3X^3$ を法3で考えます。$F(0)=0$、$F(1)=0$、$D^{[1]}F(1)=0$ を要求します。係数行列は
+$p=3$、$F(X)=c_0+c_1X+c_2X^2+c_3X^3$ を法3で考えます。$F(0)=0$、$F(1)=0$、$D^{[1]}F(1)=0$ を要求します。[消滅条件の係数行列](#prop-diog28-vanishing-matrix) で、各行は順に基底 $1,X,X^2,X^3$ の点0での値、点1での値、点1での一次Hasse微分（通常の形式微分）の値です。最後の行は $0,1,2,3$ を法3で還元します。従って
 
 $$
 M=\begin{pmatrix}
@@ -328,7 +348,7 @@ $$
 
 一方、法 $p$ の解をそのまま法 $p^n$ へ持ち上げられるとは限りません。例えば $n=2$ の環で $pc_0=0$ という式は $c_0$ が $p$ の倍数であることを強制します。
 
-法 $p$ では任意の $c_0$ が解ですが、非零の剰余類は法 $p^2$ の解へ持ち上がりません。具体例として、二行の合同条件 $c_0=0,\ c_0+pc_1=0\pmod{p^2}$ は $c_0=0,c_1\in pA$ を強制します。これらは体上の行変形と異なり $p$ で割ると精度を落とす必要があります。
+法 $p$ では任意の $c_0$ が解ですが、非零の剰余類は法 $p^2$ の解へ持ち上がりません。具体例として、$F=c_0+c_1X$ に $F(0)=F(p)=0$ を法 $p^2$ で課すと、二行の合同条件 $c_0=0,\ c_0+pc_1=0\pmod{p^2}$ を得ます。これは $c_0=0,c_1\in pA$ を強制します。法 $p$ での解 $F=X$ は法 $p^2$ に持ち上がりません。これらは体上の行変形と異なり $p$ で割ると精度を落とす必要があります。
 
 以上で、算術的な消滅条件と変位の高次係数を区別して計算し、それらを多項式の係数に関する条件として扱えるようになりました。補助多項式の構成では、さらに係数の大きさを制御し、零でない多項式を選ぶことが必要になります。合同の可解性だけから高さの上界や有理点の有限性は従いません。
 
