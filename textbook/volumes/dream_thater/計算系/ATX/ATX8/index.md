@@ -23,7 +23,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx8-probe-length -->
-**定義の確認**。単一tap $T_a$ には補助変数がなく、$s(T_a)=0$ です。[錐値の計算](../ATX6/index.md#def-atx6-cone)から $\ell(T_a)=W_I(a)\ln|X|$。$I=[\pi/3,2\pi/3]$、$a=-2e$ なら $-\ln|X|$ です。長さは普通の幾何学的な距離ではなく負にもなります。全地点を $v$ 移動すると、[錐値の平行移動則](../ATX6/index.md#prop-atx6-existence)による補助変数の移動項が相殺され、長さの変化は $W_I(v)\ln|X|$ です。
+**定義の確認**。単一tap $T_a$ には補助変数がなく、$s(T_a)=0$ です。[錐値の計算](../ATX6/index.md#def-atx6-cone)から
+
+$$
+\ell(T_a)=W_I(a)\ln|X|
+$$
+
+となります。$I=[\pi/3,2\pi/3]$、$a=-2e$ なら $-\ln|X|$ です。長さは普通の幾何学的な距離ではなく負にもなります。
+
+全地点を $v$ 移動すると、[錐値の平行移動則](../ATX6/index.md#prop-atx6-existence)による補助変数の移動項が相殺され、長さの変化は $W_I(v)\ln|X|$ です。
 <!-- definition-example-end -->
 
 二つのプローブが同じportを記録するように重ね、補助変数は独立に取ります。この結合によって長さがどれだけ増えるかを測ると、プローブの優劣を方向付きで比較できます。
@@ -142,7 +150,11 @@ $$
 \Pi((\mathcal A\times G)[F(y'-f)])
 $$
 
-に等しくなります。ここで $\mathcal A\times G$ はport $y'$ を持つ独立な $G$ との積で、$u$ は新補助変数です。$\mathcal A$ の拡張なので $F(f)$ は供給されたままです。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)と符号則により、$F(y'-f)$ を $F(y')$ に変えても増分、従って付着後の値は変わりません。この後者は $\mathcal A$ と結合プローブの独立積ですから
+に等しくなります。ここで $\mathcal A\times G$ はport $y'$ を持つ独立な $G$ との積で、$u$ は新補助変数です。
+
+これは $\mathcal A$ の拡張なので $F(f)$ は供給されたままです。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)と符号則により、$F(y'-f)$ を $F(y')$ に変えても増分、従って付着後の値は変わりません。
+
+この後者は $\mathcal A$ と結合プローブの独立積ですから
 
 $$
 \Pi((\mathcal A\times F)[G(f+y)])
@@ -159,7 +171,21 @@ $$
 最後の等号は[有向欠損](#def-atx8-probe-joint-defect)の展開です。逆に $F$ 自身には $F(x)$ が出現するので $F(x)$ は供給され、$c_F(G(x))=D(G\mid F)$ です。上界を達成する組が実在します。
 <!-- proof-end -->
 
-例えば独立な $x,y$ が温度 $a\le b$ で一回ずつtapされているとします。$y$ を $a$ へ無料でコピーし、局所計算で $x+y$ を $a$ でtapできます。従って[有向欠損による増分上界](#prop-atx8-probe-defect-bound)で $c(T_{ce}(x+y))\le D(T_{ce}\mid T_{ae})$。逆向きは[分離補題](#lem-atx8-probe-decoupling)を $x$ の単一tapと $y$ の単一tapに適用し、$c(T_{ce}(x+y))\ge c_{T_{ae}}(T_{ce}(x))$ とすればよいので、等号になります。温度 $b$ の高い記録だけでは低い温度 $a$ の入力の費用を取り除けません。
+例えば独立な $x,y$ が温度 $a\le b$ で一回ずつtapされているとします。$y$ を $a$ へ無料でコピーし、局所計算で $x+y$ を $a$ でtapできます。
+
+従って[有向欠損による増分上界](#prop-atx8-probe-defect-bound)から
+
+$$
+c(T_{ce}(x+y))\le D(T_{ce}\mid T_{ae}).
+$$
+
+逆向きは[分離補題](#lem-atx8-probe-decoupling)を二つの独立な単一tapに適用して
+
+$$
+c(T_{ce}(x+y))\ge c_{T_{ae}}(T_{ce}(x))
+$$
+
+を得ます。右辺は有向欠損の定義と一致するので等号になります。温度 $b$ の高い記録だけでは低い温度 $a$ の入力の費用を取り除けません。
 
 ## 3. 欠損0を順序とする
 
@@ -484,7 +510,19 @@ $I=[\pi/3,2\pi/3]$、$X=\mathbb Z/2\mathbb Z$ とし、独立な $x,y$ が温度
 <!-- solution-start -->
 **詳細解答**
 
-$F$ のport $x$ に $G(x),H(x)$ を付着した総増分を $q$ とします。最初は $D(G\mid F)$、次は $G(x)$ が出現するため[増分上界](#prop-atx8-probe-defect-bound)で高々 $D(H\mid G)$。従って $q\le D(G\mid F)+D(H\mid G)$。逆順では $q=D(H\mid F)+c_{F[H(x)]}(G(x))$ で第二項は非負です。よって所望の不等式です。新補助変数が独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
+$F$ のport $x$ に $G(x),H(x)$ を付着した総増分を $q$ とします。最初の増分は $D(G\mid F)$ です。次は $G(x)$ が出現するため[増分上界](#prop-atx8-probe-defect-bound)で高々 $D(H\mid G)$ です。従って
+
+$$
+q\le D(G\mid F)+D(H\mid G).
+$$
+
+逆順では
+
+$$
+q=D(H\mid F)+c_{F[H(x)]}(G(x))
+$$
+
+で第二項は非負です。両式を比較して所望の不等式を得ます。新補助変数が独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
 <!-- solution-end -->
 
 <a id="ex-atx8-b03"></a>
@@ -516,5 +554,21 @@ $I=[\pi/3,2\pi/3]$、$X=\mathbb Z/3\mathbb Z$ とし、独立な新変数 $x,y$ 
 <!-- solution-start -->
 **詳細解答**
 
-各容量は $2W_I(e)\ln3=\ln3$ です。$x,y$ を最初に温度2で読むと、それぞれが独立な新変数の床からの読み出しなので[容量上界と達成](#prop-atx8-probe-capacity-bound)により各増分 $\ln3$。その後、二つの明示tapを保持し局所写像 $(u,v)\mapsto(u,v,u+v)$ を使えば $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$、欠損量は $3\ln3-2\ln3=\ln3$。逆順の例として $x+y$ を先に読み、次に $x$ を読むと、二値が温度2で得られ $y=(x+y)-x$ もそこで計算できるので第三段は0です。第一段は[分離補題](#lem-atx8-probe-decoupling)と[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により $\ln3$。残りの総増分は順序不変性で $\ln3$ です。どの順序でも付着する三因子は同じで、補助変数はないため総増分は同じです。
+各容量は $2W_I(e)\ln3=\ln3$ です。$x,y$ を最初に温度2で読むと、それぞれが独立な新変数の床からの読み出しなので[容量上界と達成](#prop-atx8-probe-capacity-bound)により各増分は $\ln3$ です。
+
+その後、二つの明示tapを保持する局所写像
+
+$$
+(u,v)\mapsto(u,v,u+v)
+$$
+
+を使えば $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$ であり、欠損量は
+
+$$
+3\ln3-2\ln3=\ln3.
+$$
+
+逆順の例として $x+y$ を先に読み、次に $x$ を読みます。二値が温度2で得られれば $y=(x+y)-x$ もそこで計算できるので第三段は0です。
+
+第一段は[分離補題](#lem-atx8-probe-decoupling)と[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により $\ln3$ です。残りの総増分は順序不変性で $\ln3$ です。どの順序でも付着する三因子は同じで、補助変数はないため総増分は同じです。
 <!-- solution-end -->
