@@ -1,0 +1,36 @@
+chapter: PQC7
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC6]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.discrete-gaussian
+    name: "格子上の離散Gaussian分布"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子上の離散Gaussian分布）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.smoothing
+    name: "格子の平滑化パラメータ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子の平滑化パラメータ）"]
+    requires: [post-quantum-cryptography.dual-lattice, post-quantum-cryptography.discrete-gaussian]
+  - id: post-quantum-cryptography.gaussian-periodization
+    name: "Gaussianの格子周期化公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Gaussianの格子周期化公式）"]
+    requires: [post-quantum-cryptography.discrete-gaussian, post-quantum-cryptography.dual-basis-formula]
+  - id: post-quantum-cryptography.flat
+    name: "平滑化による重み総和の一様評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平滑化による重み総和の一様評価）"]
+    requires: [post-quantum-cryptography.smoothing, post-quantum-cryptography.gaussian-periodization]
+  - id: post-quantum-cryptography.tail
+    name: "離散Gaussianの裾確率の比較評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（離散Gaussianの裾確率の比較評価）"]
+    requires: [post-quantum-cryptography.discrete-gaussian]
