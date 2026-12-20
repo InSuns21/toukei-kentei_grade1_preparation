@@ -2,9 +2,11 @@
 
 ## 1. 成分を動かして環の構造を調べる
 
-前講では [切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ の演算が任意の単位元付き可換環 $R$ で定まりました。ここでは素数を $p$、長さを正整数 $n$ と固定します。和・積はWitt環のものとし、特に $px$ はWitt環における加法の $p$ 倍です。
+前講では [切断Witt環](../DIOG24/index.md#def-diog24-witt-ring) $W_n(R)$ の演算が任意の単位元付き可換環 $R$ で定まりました。ここでは素数を $p$、長さを正整数 $n$ と固定します。和・積はWitt環のものとし、特に $px$ はWitt環における加法の $p$ 倍です。$1_W=(1,0,\ldots,0)$ はWitt環の単位元です。成分の計算は $R$ で行い、$pR=0$ は全ての $a\in R$ に対して $pa=0$ となることを意味します。体の [標数・素体・有限体](../../FLD/FLD3/index.md#def-fld3-characteristic-prime-field-finite-field) の記法に従い、$\mathbb F_p=\mathbb Z/p\mathbb Z$ とします。
 
-例えば $W_2(\mathbb F_2)$ を考えます。[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) から $1+1=(0,1)$ でした。なぜ2倍が成分の移動に見えるのでしょうか。この仕組みを任意の長さで調べれば、標数 $p$ の体の情報から標数 $p^n$ の環を組み立てられます。
+[Witt演算の整数係数性](../DIOG24/index.md#thm-diog24-universal-integrality) により、標数 $p$ の環で長さ2・3の演算公式を使うときも、分母をその環で逆元にするのではなく、先に整数係数多項式として確定した式を成分に代入します。
+
+例えば $W_2(\mathbb F_2)$ を考えます。[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) から $1_W+1_W=(0,1)$ でした。なぜ2倍が成分の移動に見えるのでしょうか。この仕組みを任意の長さで調べれば、標数 $p$ の体の情報から標数 $p^n$ の環を組み立てられます。
 
 [ghost写像](../DIOG23/index.md#def-diog23-ghost-map) の第 $i$ 成分を
 
@@ -16,7 +18,7 @@ $$
 
 ## 2. ghost座標を一つ進める
 
-標数 $p$ の体での [Frobenius 写像](../../FLD/FLD3/index.md#def-fld3-frobenius) は $a\mapsto a^p$ です。Witt環では一般の環を入力に取るため、まず ghost座標を一つずらす写像を整数係数の式として作ります。長さが一つ減る点に注意します。
+標数 $p$ の体での [Frobenius 写像](../../FLD/FLD3/index.md#def-fld3-frobenius) は $a\mapsto a^p$ です。Witt環では一般の環を入力に取るため、まず ghost座標を一つずらす写像を整数係数の式として作ります。長さが一つ減る点に注意します。大文字 $X_j$ は普遍多項式の独立変数、小文字 $x_j$ は代入値です。$F_i(X)$ は出力の第 $i$ 成分を与える多項式で、$Fx=(F_0(x),\ldots,F_{n-1}(x))$ と書きます。
 
 <a id="def-diog25-witt-frobenius"></a>
 
@@ -41,7 +43,7 @@ $$
 F(x_0,x_1)=x_0^p+px_1.
 $$
 
-$p=2$、$R=\mathbb Z$、$x=(3,2)$ なら $F(x)=13$ です。整数係数の式であり、$w_0(13)=13=w_1(3,2)$ を満たします。$R=\mathbb F_2$ で評価すると第二成分の寄与は0になります。
+$p=2$、$R=\mathbb Z$、$x=(3,2)$ なら $F(x)=13$ です。普遍多項式 $X_0^p+pX_1$ は整数係数であり、変数のままでも $w_0(FX)=F_0(X)=w_1(X)$ です。代入例では $w_0(13)=13=w_1(3,2)$ を満たします。$R=\mathbb F_2$ で評価すると第二成分の寄与は0になります。
 <!-- definition-example-end -->
 
 <a id="thm-diog25-frobenius-polynomial"></a>
@@ -186,7 +188,7 @@ w_i(Vx)=\sum_{j=1}^{i}p^j x_{j-1}^{p^{i-j}}
 =pw_{i-1}(x).
 $$
 
-独立変数の整数係数多項式環で $V(X+Y)$ と $VX+VY$ を比較します。第0成分のghost座標は0、$i\ge1$ では双方とも $p(w_{i-1}(X)+w_{i-1}(Y))$ です。[ghost写像の単射性](../DIOG24/index.md#thm-diog24-ghost-injective) と整数係数の式への代入により任意の $R$ で加法性が成立します。成分の移動は入力を失わないため単射です。一般には単位元を保存しません。
+独立変数の整数係数多項式環で [Witt環の環構造と関手性](../DIOG24/index.md#thm-diog24-ring-functor) によるghost座標の加法性を使い、$V(X+Y)$ と $VX+VY$ を比較します。第0成分のghost座標は0、$i\ge1$ では双方とも $p(w_{i-1}(X)+w_{i-1}(Y))$ です。[ghost写像の単射性](../DIOG24/index.md#thm-diog24-ghost-injective) と整数係数の式への代入により任意の $R$ で加法性が成立します。成分の移動は入力を失わないため単射です。一般には単位元を保存しません。
 
 [Witt Frobenius](#def-diog25-witt-frobenius) により
 
@@ -275,7 +277,7 @@ w_i([A]_n[B]_n)=A^{p^i}B^{p^i}
 =w_i([AB]_n).
 $$
 
-[ghost写像の単射性](../DIOG24/index.md#thm-diog24-ghost-injective) で組が一致し、任意の $a,b$ へ代入します。単位元は定義から一致します。
+[ghost写像の単射性](../DIOG24/index.md#thm-diog24-ghost-injective) で組が一致し、任意の $a,b$ へ代入します。[切断Witt環の定義](../DIOG24/index.md#def-diog24-witt-ring) では単位元が $(1,0,\ldots,0)$ なので $[1]_n=1_W$ です。
 
 展開では [Verschiebungのghost公式](#thm-diog25-verschiebung-identities) を $j$ 回使います。$i<j$ なら零、$i\ge j$ なら
 
@@ -290,7 +292,7 @@ $W_2(\mathbb F_2)$ を例に取ります。[長さ2・3のWitt演算公式](../D
 
 ## 5. 有限体のWitt環と整数の剰余環
 
-素体 $\mathbb F_p$ では各成分の $p$ 乗が元の成分に戻ります。この場合に $p$ 倍が桁の移動を実現します。
+素体 $\mathbb F_p$ では各成分の $p$ 乗が元の成分に戻ります。実際、[Frobenius写像](../../FLD/FLD3/index.md#def-fld3-frobenius) は体の準同型で1を固定するため、1の整数倍である素体の全元を固定します。この場合に $p$ 倍が桁の移動を実現します。
 
 <a id="thm-diog25-prime-field-witt"></a>
 
@@ -382,7 +384,13 @@ $W_2(\mathbb F_3)$ で $[2]_2^2$ と $[1]_2+[1]_2$ を求めてください。
 <!-- solution-start -->
 **詳細解答**
 
-[Teichmüller代表の乗法性](#thm-diog25-teichmuller-expansion) により $[2]^2=[4]=[1]=(1,0)$ です。加法も計算します。[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) から $(2,-1^2\cdot1-1\cdot1^2)=(2,1)$ であり、$[2]=(2,0)$ とは異なります。
+[Teichmüller代表の乗法性](#thm-diog25-teichmuller-expansion) により $[2]^2=[4]=[1]=(1,0)$ です。加法も計算します。[長さ2・3のWitt演算公式](../DIOG23/index.md#prop-diog23-low-operations) の整数係数形を使います。$p=3$ では補正多項式が $-X_0^2Y_0-X_0Y_0^2$ です。従って $\mathbb F_3$ で
+
+$$
+[1]_2+[1]_2=(2,-1^2\cdot1-1\cdot1^2)=(2,1).
+$$
+
+これは $[2]_2=(2,0)$ とは異なります。
 <!-- solution-end -->
 
 <a id="ex-diog25-b01"></a>
@@ -396,7 +404,16 @@ $p=2$、$x=(1,2,3)\in W_3(\mathbb Z)$ で $Fx$ を計算し、成分ごとの還
 <!-- solution-start -->
 **詳細解答**
 
-$F_0=1^2+2\cdot2=5$。$w_2(x)=1+2\cdot 2^2+4\cdot3=21$ なので $5^2+2F_1=21$、$F_1=-2$ です。$(5,-2)$ を還元すると $(1,0)$。入力を還元した $(1,0,1)$ の先頭二成分を2乗しても $(1,0)$ となり、[還元公式](#thm-diog25-frobenius-polynomial) と一致します。
+[Witt Frobeniusの定義](#def-diog25-witt-frobenius) から $F_0=w_1(x)=1^2+2\cdot2=5$ です。第1 ghost座標の等式は
+
+$$
+\begin{aligned}
+w_1(Fx)&=F_0^2+2F_1=w_2(x)\\
+&=1+2\cdot2^2+4\cdot3=21.
+\end{aligned}
+$$
+
+整数環で $2F_1=21-25=-4$ を解くと $F_1=-2$ です。$(5,-2)$ を還元すると $(1,0)$。入力を還元した $(1,0,1)$ の先頭二成分を2乗しても $(1,0)$ となり、[還元公式](#thm-diog25-frobenius-polynomial) と一致します。
 <!-- solution-end -->
 
 <a id="ex-diog25-b02"></a>
@@ -448,7 +465,23 @@ $p=2$、$R=\mathbb Z$ で $(2,3,1)$ のTeichmüller展開の各項と和のghost
 <!-- solution-start -->
 **詳細解答**
 
-[Teichmüller展開](#thm-diog25-teichmuller-expansion) による項は $(2,0,0),(0,3,0),(0,0,1)$ です。それぞれのghost座標は $(2,4,16),(0,6,18),(0,0,4)$ です。成分ごとの和は $(2,10,38)$。入力のghost座標は $(2,2^2+2\cdot3,2^4+2\cdot3^2+4\cdot1)=(2,10,38)$ なので [単射性](../DIOG24/index.md#thm-diog24-ghost-injective) から展開が確認できます。
+[Teichmüller展開](#thm-diog25-teichmuller-expansion) による項は $(2,0,0),(0,3,0),(0,0,1)$ です。[ghost写像](../DIOG23/index.md#def-diog23-ghost-map) を各項に評価します。
+
+$$
+\begin{aligned}
+w(2,0,0)&=(2,4,16),\\
+w(0,3,0)&=(0,6,18),\\
+w(0,0,1)&=(0,0,4).
+\end{aligned}
+$$
+
+成分ごとの和は $(2,10,38)$ です。入力も
+
+$$
+w(2,3,1)=(2,2^2+2\cdot3,2^4+2\cdot3^2+4\cdot1)=(2,10,38)
+$$
+
+となる なので [単射性](../DIOG24/index.md#thm-diog24-ghost-injective) から展開が確認できます。
 <!-- solution-end -->
 
 <a id="ex-diog25-c01"></a>
