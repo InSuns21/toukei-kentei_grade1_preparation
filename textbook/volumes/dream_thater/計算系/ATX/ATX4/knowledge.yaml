@@ -1,0 +1,42 @@
+chapter: ATX4
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX3","ATX2","ATX1","ATG33","ANF3","ANF5","ANF19","F0-00D2B"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.denominator-comparison
+    name: "分母付きテンソルの局所・大域比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（分母付きテンソルの局所・大域比較）"]
+    requires: ["arithmetic-tensor.simultaneous-adelic-comparison","arithmetic-tensor.local-coefficient-height","number-theory.global-product-formula","number-theory.invertible-ideals-dedekind"]
+  - id: arithmetic-tensor.weighted-geometric-value
+    name: "重み付き幾何値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（重み付き幾何値）"]
+    requires: ["arithmetic-tensor.gauss-functional-extension"]
+  - id: arithmetic-tensor.deformation-specialization-chain
+    name: "変形データと特殊化の鎖"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（変形データと特殊化の鎖）"]
+    requires: ["arithmetic-tensor.weighted-geometric-value"]
+  - id: arithmetic-tensor.newton-cut
+    name: "Newton切断"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Newton切断）"]
+    requires: ["arithmetic-tensor.deformation-specialization-chain"]
+  - id: arithmetic-tensor.denominator-distributed-approximation
+    name: "分母分散付き同時近似"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（分母分散付き同時近似）"]
+    requires: ["number-theory.number-ideal-lattice-covolume"]
+  - id: arithmetic-tensor.height-inequality-newton-cuts
+    name: "Newton切断付き高さ不等式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Newton切断付き高さ不等式）"]
+    requires: ["arithmetic-tensor.denominator-comparison","arithmetic-tensor.newton-cut","arithmetic-tensor.denominator-distributed-approximation","arithmetic-tensor.gauss-coefficient-extraction","arithmetic-tensor.first-order-loss"]

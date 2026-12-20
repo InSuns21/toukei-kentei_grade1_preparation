@@ -1,0 +1,15 @@
+id: "ATX4"
+title: "Newton切断付き高さ不等式"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX3","ATX2","ATX1","ATG33","ANF3","ANF5","ANF19","F0-00D2B"]
+official_scope: []
+learning_objectives: ["分母付きの局所比較・大域比較を積公式で導く","重み付き幾何値と変形鎖のNewton切断を計算する","分母分散付き同時近似を構成する","同じ冪係数と補正を全素点で比較して高さ不等式と一次損失上界を証明する"]
+definitions: [{"id":"ATX4-DEF-01","name":"重み付き幾何値"},{"id":"ATX4-DEF-02","name":"変形データと特殊化の鎖"},{"id":"ATX4-DEF-03","name":"Newton切断"}]
+theorems: [{"id":"ATX4-PROP-01","name":"分母付きテンソルの局所・大域比較"},{"id":"ATX4-LEM-01","name":"分母分散付き同時近似"},{"id":"ATX4-THM-01","name":"Newton切断付き高さ不等式"}]
+canonical_examples: ["分母付き一地点テンソル","二変数の入れ子切断","対角多項式の高さ"]
+problem_patterns: ["ATX4-A01","ATX4-A02","ATX4-A03","ATX4-A04","ATX4-B01","ATX4-B02","ATX4-B03","ATX4-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":5}
