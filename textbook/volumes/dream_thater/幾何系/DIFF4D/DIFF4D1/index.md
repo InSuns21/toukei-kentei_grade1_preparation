@@ -8,7 +8,7 @@
 
 ## 1. 2形式の6方向を分ける
 
-接空間の正の正規直交基底 $e_1,\ldots,e_4$ に双対な（$e^i(e_j)=\delta_{ij}$、$\delta_{ij}$ は Kronecker のデルタ）正の正規直交余接基底を $e^1,\ldots,e^4$ とし、$e^{ij}=e^i\wedge e^j$（$i<j$）と略記します。6個の $e^{ij}$ が2形式の正規直交基底です。体積形式は $dV=e^1\wedge e^2\wedge e^3\wedge e^4$ です。
+接空間の正の正規直交基底を $e_1,\ldots,e_4$、双対な余接基底を $e^1,\ldots,e^4$ とします。双対とは $e^i(e_j)=\delta_{ij}$（$i=j$ なら1、それ以外は0）を満たすことです。$e^{ij}=e^i\wedge e^j$（$i<j$）と略記します。6個の $e^{ij}$ が2形式の正規直交基底です。体積形式は $dV=e^1\wedge e^2\wedge e^3\wedge e^4$ です。
 
 [Hodge星作用素](../../GA/GA6/index.md#def-ga6-hodge-star)は次の関係で定まります。
 
@@ -161,7 +161,13 @@ $$
 
 点ごとの分解だけでは、コホモロジー類の分解にはなりません。閉形式 $\omega$ でも $*\omega$ が閉とは限らないからです。そこで閉性に加えて余微分が零である[調和形式](../../GA/GA6/index.md#def-ga6-harmonic-form)に限定します。ここで $d$ は[外微分](../../GEO/GEO7/index.md#def-geo7-exterior-derivative)で、形式の次数を1上げます。
 
-[余微分の定義](../../GA/GA6/index.md#def-ga6-codifferential)では、4次元で正の次数の形式に対して $\delta=-*d*$ です。[エネルギー恒等式と調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)によれば、閉多様体（コンパクトで境界なし）で調和形式であることは $d\omega=0$ かつ $\delta\omega=0$ と同値です。
+[余微分の定義](../../GA/GA6/index.md#def-ga6-codifferential)では、4次元で正の次数の形式に対して $\delta=-*d*$ です。[エネルギー恒等式と調和性の判定](../../GA/GA6/index.md#thm-ga6-energy)によれば、閉多様体（コンパクトで境界なし）で調和形式であることは $d\omega=0$ かつ $\delta\omega=0$ と同値です。2形式の積分内積を
+
+$$
+(\omega,\eta)_2=\int_M\langle\omega,\eta\rangle_g dV
+$$
+
+と書きます。
 
 <a id="prop-diff4d1-harmonic-splitting"></a>
 
@@ -199,10 +205,10 @@ $$
 
 従って $\omega$ と $*\omega$ の線形結合である $\omega^\pm$ も調和形式です。
 
-[自己双対・反自己双対成分への分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。ここで2形式の積分内積は $(\omega,\eta)_2=\int_M\langle\omega,\eta\rangle_g dV$ です。
+[自己双対・反自己双対成分への分解](#prop-diff4d1-splitting)から一意性と各点での直交性が従い、積分しても内積は零です。
 <!-- proof-end -->
 
-例えば平坦トーラス $\mathbb R^4/\mathbb Z^4$ では各 $dx^i$ が周期1の大域形式を定めます。係数一定の $dx^{12}+dx^{34}$ は外微分が零で、星を取っても係数一定なので余微分も零です。従って非零の自己双対調和形式です。
+例えば平坦トーラス $\mathbb R^4/\mathbb Z^4$ では局所座標 $x^i$ の微分 $dx^i$ が平行移動で不変なので大域1形式を定めます。$dx^{ij}=dx^i\wedge dx^j$ と略記します。係数一定の $dx^{12}+dx^{34}$ は外微分が零で、星を取っても係数一定なので余微分も零です。従って非零の自己双対調和形式です。
 
 ## 4. 交叉形式の正負と調和形式の次元
 
