@@ -11,3 +11,5 @@
 8. [DIFF4D8 ASDモジュライのコンパクト化・摂動・向き・gluing境界](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D8/index.md)
 9. [DIFF4D9 Donaldsonの対角化定理：正確な仮定と証明機構](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D9/index.md)
 10. [DIFF4D10 Donaldson多項式不変量・μ写像・同相と微分同相の区別](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D10/index.md)
+11. [DIFF4D11 Seiberg–Witten方程式・二次写像・ゲージ共変性](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D11/index.md)
+12. [DIFF4D12 SW Weitzenböck評価・スピノル上界・曲率評価](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12/index.md)
