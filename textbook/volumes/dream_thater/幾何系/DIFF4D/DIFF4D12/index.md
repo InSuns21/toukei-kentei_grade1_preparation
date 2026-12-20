@@ -1,12 +1,14 @@
 # DIFF4D12 SW Weitzenböck評価・スピノル上界・曲率評価
 
-前講の[Seiberg–Witten方程式](../DIFF4D11/index.md#def-diff4d11-equations) は接続とスピノルを同時に決める非線形方程式です。接続も未知量なのに、解の大きさを計量だけから制御できるでしょうか。Dirac作用素を二回作用させると、曲率方程式が正符号の三次項を作ります。この符号を使って解の一様上界と曲率の積分上界を得ます。
+前講の[Seiberg–Witten方程式](../DIFF4D11/index.md#def-diff4d11-equations) は接続とスピノルを同時に決める非線形方程式です。接続も未知量なのに、解の大きさを計量だけから制御できるでしょうか。正から負へ写すDirac作用素と負から正へ写すDirac作用素を合成すると、曲率方程式が正符号の三次項を作ります。この符号を使って解の一様上界と曲率の積分上界を得ます。
 
-$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体です。Spinᶜ構造と計量を固定し、$L$ を行列式線束、$A$ を滑らかなユニタリ接続、$\psi$ を滑らかな正スピノルとします。$s$ はスカラー曲率、$dV$ はRiemann体積要素です。以下は非摂動SW方程式の解についての議論です。点ごとのノルムを $|\cdot|$、その二乗の積分で定まるノルムを $\|\cdot\|_2$ と表します。
+$M$ は連結・閉・向き付き滑らかな4次元Riemann多様体です。[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure) と計量を固定し、$L$ を[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ をその滑らかなユニタリ接続、$\psi$ を正半スピノル束 $W^+$ の滑らかな切断とします。$s$ はスカラー曲率、$dV$ はRiemann体積要素です。以下は非摂動SW方程式の解についての議論です。点ごとのノルムを $|\cdot|$、その二乗の積分の平方根で定まるノルムを $\|\cdot\|_2$ と表します。例えば $\|\psi\|_2^2=\int_M|\psi|^2\,dV$ です。
 
 ## 1. スピノルのノルムを微分する
 
-スピノルは束の切断なのでそのまま最大値を取るのではなく、非負の実関数 $u=|\psi|^2$ を使います。関数に対するLaplacianを $\Delta=d^*d=-\operatorname{div}\operatorname{grad}$ とします。ユークリッド座標では $-\sum_j\partial_j^2$ です。この規約では極大点で $\Delta u\ge0$ になります。
+スピノルは束の切断なのでそのまま最大値を取るのではなく、非負の実関数 $u=|\psi|^2$ を使います。関数に対するLaplacianを $\Delta=d^*d=-\operatorname{div}\operatorname{grad}$ とします。$d$ は外微分、$d^*$ は計量と体積要素で定まる $L^2$ 形式随伴です。[GA1の発散によるLaplacian](../../GA/GA1/index.md#thm-ga1-green-first) は $\Delta_g=\operatorname{div}\operatorname{grad}$ の規約なので、本講の $\Delta$ はその負です。ユークリッド座標では $\partial_j=\partial/\partial x_j$ として $\Delta=-\sum_{j=1}^4\partial_j^2$ です。この規約では極大点で $\Delta u\ge0$ になります。
+
+[Spinᶜ Dirac作用素](../DIFF4D3/index.md#def-diff4d3-dirac) が誘導するスピノル接続を $\nabla^A$ とし、$\nabla^A_{e_j}\psi$ は局所正規直交接枠 $e_j$ の方向の共変微分とします。ノルムは $|\nabla^A\psi|^2=\sum_{j=1}^4|\nabla^A_{e_j}\psi|^2$ です。接続Laplacian $(\nabla^A)^*\nabla^A$ は切断に作用する二階作用素で、関数に作用する $\Delta$ とは区別します。
 
 <a id="prop-diff4d12-scalar-identity"></a>
 
@@ -29,7 +31,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-Dirac方程式に $D_A^-$ を作用させ、Weitzenböck公式の正スピノル束上の式を適用します。
+[Dirac作用素の定義](../DIFF4D3/index.md#def-diff4d3-dirac) により $D_A^+$ は正から負へ、$D_A^-$ は負から正へ写します。Dirac方程式に $D_A^-$ を作用させ、[Spinᶜ Weitzenböck公式](../DIFF4D3/index.md#thm-diff4d3-weitzenbock) の正スピノル束上の式を適用します。$c_+$ は[前講のClifford作用の正側への制限](../DIFF4D11/index.md#def-diff4d11-quadratic) です。
 
 $$
 0=D_A^-D_A^+\psi
@@ -57,7 +59,19 @@ e_je_ju=2|\nabla^A_{e_j}\psi|^2
 +2\operatorname{Re}\langle\psi,\nabla^A_{e_j}\nabla^A_{e_j}\psi\rangle.
 $$
 
-$\Delta u=-\sum_j e_je_ju$、接続Laplacianもこの点で二階微分の負の和です。従って
+ここで $e_j u=du(e_j)$ は関数の方向微分で、$e_je_ju=e_j(e_j u)$ です。一般の正規直交枠では Levi–Civita 接続を $\nabla^{LC}$ と書くと、
+
+$$
+\Delta u=-\sum_j\{e_je_ju-(\nabla^{LC}_{e_j}e_j)u\},
+$$
+
+$$
+(\nabla^A)^*\nabla^A\psi
+=-\sum_j\{\nabla^A_{e_j}\nabla^A_{e_j}\psi
+-\nabla^A_{\nabla^{LC}_{e_j}e_j}\psi\}.
+$$
+
+選んだ点 $p$ では $\nabla^{LC}_{e_j}e_j=0$ なので、両式とも補正項が消えます。先ほどの二階微分の式を $j=1,\ldots,4$ について負の半分ずつ足すと
 
 $$
 \operatorname{Re}\langle\psi,(\nabla^A)^*\nabla^A\psi\rangle
@@ -135,7 +149,12 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を $\operatorname{grad}u$ に適用して $\int_M\Delta u\,dV=0$ を得ます。[スカラー恒等式](#prop-diff4d12-scalar-identity) の4倍を積分すれば第一式です。
+[発散定理](../../GA/GA1/index.md#thm-ga1-divergence) を $\operatorname{grad}u$ に適用します。$M$ は閉多様体で境界が空なので、
+
+$$
+\int_M\Delta u\,dV
+=-\int_M\operatorname{div}(\operatorname{grad}u)\,dV=0.
+$$[スカラー恒等式](#prop-diff4d12-scalar-identity) の4倍を積分すれば第一式です。
 
 $-s(x)\le s_-(x)$ で $u\ge0$ なので
 
@@ -145,7 +164,7 @@ $$
 \le\int_M s_-u\,dV.
 $$
 
-[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)により右辺は
+$u,s_-$ はコンパクトな $M$ 上の連続実関数なので二乗可積分です。実関数の $L^2$ 内積 $\langle v,w\rangle_{L^2}=\int_M vw\,dV$ に [Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) を適用すると右辺は
 
 $$
 \left(\int_M s_-^2\,dV\right)^{1/2}
@@ -155,7 +174,7 @@ $$
 以下です。$\int_M u^2=0$ なら結論は自明です。正の場合はその平方根で割り、非負の両辺を二乗すれば第二式です。
 <!-- proof-end -->
 
-この評価は接続の微分も制御します。実際、$v=\|u\|_2$、$w=\|s_-\|_2$ と置くと第一式から
+この評価はスピノルの共変微分も制御します。実際、$v=\|u\|_2$、$w=\|s_-\|_2$ と置くと第一式から
 
 $$
 4\|\nabla^A\psi\|_2^2\le wv-v^2
@@ -168,7 +187,7 @@ $$
 
 曲率方程式が指定するのは自己双対成分のみです。しかし固定線束の第一Chern類から、自己双対・反自己双対成分のノルムの差が決まります。
 
-$F_A=i f$ と書き、$f$ は実2形式とします。$F_A^\pm=i f^\pm$ と表されます。[第一Chern類の曲率表示](../../GBG/GBG23/index.md#thm-gbg23-classes) によれば $iF_A/(2\pi)=-f/(2\pi)$ は $c_1(L)$ の実係数の代表です。$C=c_1(L)^2[M]$ とし、基本類 $[M]$ へのコホモロジー積の評価を表します。
+$F_A=i f$ と書き、$f$ は実2形式とします。$F_A^\pm=i f^\pm$ と表されます。[低次Chern形式の跡表示](../../GBG/GBG23/index.md#prop-gbg23-low-chern) を階数1に適用すると $\operatorname{tr} F_A=F_A$ なので、第一Chern形式は $iF_A/(2\pi)=-f/(2\pi)$ です。[Chern形式の閉性・接続非依存性](../../GBG/GBG23/index.md#thm-gbg23-classes) に従って、これを第一Chern類 $c_1(L)$ の実係数の代表として用います。$C=c_1(L)^2[M]$ とし、基本類 $[M]$ へのコホモロジー積の評価を表します。
 
 <a id="prop-diff4d12-curvature-bound"></a>
 
@@ -205,7 +224,7 @@ $$
 f\wedge f=(|f^+|^2-|f^-|^2)dV.
 $$
 
-Chern類の代表 $-f/(2\pi)$ の外積平方を積分すると
+Chern類の代表 $-f/(2\pi)$ の外積平方は $f\wedge f/(4\pi^2)$ です。基本類への評価はこの4形式の積分であり、虚数値形式のノルムは実形式のノルムで測るので
 
 $$
 4\pi^2 C=\int_M f\wedge f
@@ -272,7 +291,7 @@ $\int_M s_-^2\,dV=80$ のとき $\int_M|\psi|^4dV$ と $\|F_A^+\|_2^2$ の上界
 Euclid座標で $u(x)=5-\sum_{j=1}^4x_j^2$ とする。原点で $\Delta u$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。各方向の二階微分は $-2$ です。ここで $\Delta=-\sum_j\partial_j^2$ なので原点では $-4(-2)=8>0$。極大点での符号は非負です。
+**詳細解答**。$x_j$ 以外の座標を固定して微分すると $\partial_j u=-2x_j$、$\partial_j^2u=-2$ です。ここで $\Delta=-\sum_{j=1}^4\partial_j^2$ なので原点では $-4(-2)=8>0$。極大点での符号は非負です。
 <!-- solution-end -->
 
 <a id="ex-diff4d12-b1"></a>
@@ -294,7 +313,7 @@ $s=-8$、$u=8$ が全点で成立する非摂動SW解を仮定する。$\nabla^A
 非摂動SW解について $C=-2$、$\|F_A^+\|_2^2=3$ とする。$\|F_A^-\|_2^2$ と $\|F_A\|_2^2$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[曲率の評価](#prop-diff4d12-curvature-bound) の導出にある差の式は $3-\|F_A^-\|_2^2=4\pi^2(-2)=-8\pi^2$。従って $\|F_A^-\|_2^2=3+8\pi^2$。正負の成分が直交するため $\|F_A\|_2^2=6+8\pi^2$ です。虚数値曲率をそのまま外積平方したときの負号をノルムと混同してはいけません。
+**詳細解答**。[曲率の評価](#prop-diff4d12-curvature-bound) の導出にある差の式は $3-\|F_A^-\|_2^2=4\pi^2(-2)=-8\pi^2$。従って $\|F_A^-\|_2^2=3+8\pi^2$。[自己双対直交分解](../DIFF4D1/index.md#prop-diff4d1-splitting) により正負の成分が直交するため $\|F_A\|_2^2=6+8\pi^2$ です。虚数値曲率をそのまま外積平方したときの負号をノルムと混同してはいけません。
 <!-- solution-end -->
 
 <a id="ex-diff4d12-b3"></a>
