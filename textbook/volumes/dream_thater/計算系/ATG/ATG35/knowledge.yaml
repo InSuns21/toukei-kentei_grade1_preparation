@@ -1,0 +1,36 @@
+chapter: ATG35
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG34","ATG33","ATG3","MMX8","MMX9","MMX10","ANF6","ANF7","ANF19"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.s-unit-log-approximation
+    name: "有限素点を含む単数による対数近似"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（有限素点を含む単数による対数近似）"]
+    requires: ["number-theory.dirichlet-unit-theorem","number-theory.minkowski-class-number-bound","number-theory.global-product-formula"]
+  - id: arithmetic-tensor.tile-slack
+    name: "タイルのノルム余裕と価格余裕"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（タイルのノルム余裕と価格余裕）"]
+    requires: ["arithmetic-tensor.s-unit-log-approximation","arithmetic-tensor.local-coefficient-height","arithmetic-tensor.blocked-minimal-plane"]
+  - id: arithmetic-tensor.square-amplification
+    name: "平方増幅テンソル"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（平方増幅テンソル）"]
+    requires: ["matrix-exponent.shared-label-tensor","arithmetic-tensor.tile-slack"]
+  - id: arithmetic-tensor.microscopic-price-recovery
+    name: "微小配置での価格回復"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（微小配置での価格回復）"]
+    requires: ["arithmetic-tensor.blocked-minimal-plane","matrix-exponent.placement-convexity","matrix-exponent.wire-transport"]
+  - id: arithmetic-tensor.square-estimates
+    name: "平方増幅の上下評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平方増幅の上下評価）"]
+    requires: ["arithmetic-tensor.square-amplification","arithmetic-tensor.microscopic-price-recovery","arithmetic-tensor.tile-slack"]
