@@ -6,7 +6,13 @@
 
 ## 1. 微分形式の零点・極から境界を加える
 
-滑らかな射影整曲線 $C$ の点 $P$ で [局所パラメータ](../../AG/AG2-07/index.md#def-ag2-07-local-parameter) $t$（局所環の極大イデアルの生成元）を取ります。[有理微分形式・標準因子](../../AG/AG2-08/index.md#def-ag2-08-rational-differential) に従い、非零有理微分形式 $\omega=g(t)dt$ に対し、係数 $g$ の位数を $\operatorname{ord}_P(\omega)$ とします。$dt$ は滑らかさにより局所基底です（平面曲線の場合は [微分の局所基底](../../AG/AG2-08/index.md#prop-ag2-08-local-basis)）。$d$ は [Kähler微分](../../AG/AG2-08/index.md#def-ag2-08-kahler) です。別の局所パラメータ $t'=ut$（$u$ は正則単元）に対し $du=q\,dt$ と書くと
+滑らかな射影整曲線 $C$ の点 $P$ で [局所パラメータ](../../AG/AG2-07/index.md#def-ag2-07-local-parameter) $t$（局所環の極大イデアルの生成元）を取ります。
+
+[有理微分形式・標準因子](../../AG/AG2-08/index.md#def-ag2-08-rational-differential) に従い、非零有理微分形式 $\omega=g(t)dt$ に対し、係数 $g$ の位数を $\operatorname{ord}_P(\omega)$ とします。
+
+$dt$ は滑らかさにより局所基底です（平面曲線の場合は [微分の局所基底](../../AG/AG2-08/index.md#prop-ag2-08-local-basis)）。$d$ は [Kähler微分](../../AG/AG2-08/index.md#def-ag2-08-kahler) です。
+
+別の局所パラメータ $t'=ut$（$u$ は正則単元）に対し $du=q\,dt$ と書くと
 
 $$
 dt'=d(ut)=(u+tq)\,dt.
@@ -22,7 +28,7 @@ $$
 
 一般に滑らかな $n$ 次元射影整多様体 $X$ では、局所的に自由な余接層の最高外冪 $\omega_X=\bigwedge^n\Omega_X^1$ が標準束です。非零有理最高次微分形式の因子 $K_X$ がこれに対応します。因子 $D$ は [Cartier因子](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor) で、局所的に一つの有理関数の方程式で記述するものです。
 
-曲線の除去点で微分形式に単純極を許せば、例えば $dt/t$ も正則な局所生成元として扱えます。除去点をまとめた因子を足すことで、許される極の情報を標準束に反映します。有効被約とは各既約成分の係数が1であることです。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) は局所方程式の逆数を基底に取ります。境界点で方程式が $t$ ならテンソル積の基底は $dt/t$、境界外では $dt$ です。この基底に正則関数を掛けたものが正則切断なので、許される極は境界点で高々1位です。
+曲線の除去点で微分形式に単純極を許せば、例えば $dt/t$ も正則な局所生成元として扱えます。除去点をまとめた因子を足すことで、許される極の情報を標準束に反映します。有効被約とは各既約成分の係数が1であることです。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) は局所方程式の逆数を基底に取ります。境界点で方程式が $t$ ならテンソル積の基底は $dt/t$、境界外では $dt$ です。この可逆層の局所切断は、基底に局所環の元（代数的正則関数）を掛けた形です。従って許される極は境界点で高々1位です。
 
 <a id="def-diog19-log-canonical"></a>
 
@@ -58,7 +64,11 @@ $$
 
 ## 2. 次数から曲線の切断の増え方を読む
 
-$L$ を射影整多様体 $X$ 上の [可逆層](../../AG/AG2-06/index.md#def-ag2-06-invertible-sheaf) とし、$H^0(X,L)$ を大域切断のベクトル空間、$h^0(X,L)=\dim_k H^0(X,L)$ と書きます。$L^{\otimes m}$ は $m$ 回のテンソル積です。豊富（ample）とは、[DIOG6の豊富性の条件](../DIOG6/index.md#thm-diog6-ample-northcott) の通り、ある正整数 $m$ で $L^{\otimes m}$ が閉埋込みによる $\mathcal O(1)$ の引き戻しになることです。豊富なら点を区別する座標が作れます。一方、すべての点を区別することまでは求めず、切断の個数が十分速く増えることだけを測る条件も必要です。
+$L$ を射影整多様体 $X$ 上の [可逆層](../../AG/AG2-06/index.md#def-ag2-06-invertible-sheaf) とし、$H^0(X,L)$ を大域切断のベクトル空間、$h^0(X,L)=\dim_k H^0(X,L)$ と書きます。
+
+$L^{\otimes m}$ は $m$ 回のテンソル積です。
+
+豊富（ample）とは、[DIOG6の豊富性の条件](../DIOG6/index.md#thm-diog6-ample-northcott) の通り、ある正整数 $m$ で $L^{\otimes m}$ が閉埋込みによる $\mathcal O(1)$ の引き戻しになることです。豊富なら点を区別する座標が作れます。一方、すべての点を区別することまでは求めず、切断の個数が十分速く増えることだけを測る条件も必要です。
 
 <a id="def-diog19-big"></a>
 
@@ -75,7 +85,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog19-big -->
-**定義の確認**：$X=\mathbb P^2$、$L=\mathcal O(2)$ とします。[射影空間上の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) は次数 $2m$ の斉次式です。$L^{\otimes m}=\mathcal O(2m)$ の基底は $X_0^{a_0}X_1^{a_1}X_2^{a_2}$（各 $a_i\ge0$、$a_0+a_1+a_2=2m$）です。$a_0=j$ を固定すると残りは $2m-j+1$ 通りなので、$j=0,\ldots,2m$ について足すと
+**定義の確認**：$X=\mathbb P^2$、$L=\mathcal O(2)$ とします。[射影空間上の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) は次数 $2m$ の斉次式です。
+
+$L^{\otimes m}=\mathcal O(2m)$ の基底は $X_0^{a_0}X_1^{a_1}X_2^{a_2}$（各 $a_i\ge0$、$a_0+a_1+a_2=2m$）です。$a_0=j$ を固定すると残りは $2m-j+1$ 通りです。
+
+$j=0,\ldots,2m$ について足すと
 
 $$
 h^0(X,L^{\otimes m})=\binom{2m+2}{2}
