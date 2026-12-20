@@ -2430,3 +2430,41 @@ N3 は G′ に交わる開集合で分離多項式を持つ元の存在であ�
 j=j₂j₁、f は分数体への延長、T の向きは ρ_new=T⁻¹f(ρ)T、Tᵀf(P)T=I。元旗 g から新分数体旗 f(g)T を取って第2–3節を適用。ψ_new=j_*ψ、N1 の相異と ε twist の非一致は j の単射性・ZlUniq で保存。極性形式・inertia の等式は分数体の相似変換で確認後 A′ に降ろす。指定 Iu⊂旧 r.Ip は norm の入力であって自動的に満たすとはしない。NP の a、ρ、form、cont、span、w、ty、ψ、psiMu、N1 の供給と、別出力 N3、N4、TypeI→a=n を照合。det_of_charpoly は全 g の特性多項式の一致から d_gext の各 λ_i 条件を満たすことで law の等式を得る（第47回の整数係数 Amitsur 経路）。群元の trace の一致だけで一般 determinant law を決めていない。
 
 数学的再計算・別観点再読済み。第49回の Norm core から規格化済み NP への接続を記録した。Jacobson density、Schur、DVR 格子理論等の基礎一般定理は利用する入力。NP.Ext2 による係数拡大後の Kap・Det 検出条件の保存、Choice/ArPl から同一補助データの供給、外部論文の全対応は未完了。外部 Lean 全再ビルド・独立査読は行っていない。
+
+### 横断監査第51回：有限係数拡大・KapPush/DetPush・onePt の固有値分解（2026-12-20）
+
+固定版40e56bab。第48回で得た Kap、第49–50回で得た NP を同じ補助素点候補に対して拡大する経路。対象は [ExtFree](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/ExtFree.lean)、[PushSel](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/PushSel.lean)、[CompSel](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/CompSel.lean)、[KapPush](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/KapPush.lean)、[DetPush](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/DetPush.lean)、[SplitEx](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/SplitEx.lean)、[CaDvrIc](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/CaDvrIc.lean)、[CaDvrPs](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AlgebraTools/CaDvrPs.lean)、[PadicHomUnique](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/PadicHomUnique.lean)（extEx, pushNP）、[ResExt](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/ResExt.lean)、[ExtTrans](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/ExtTrans.lean)、[CharPOfPadicAlt](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/DeterminantPadicFree/CharPOfPadicAlt.lean)（onePt）。A=K[[t]], A′=K′[[t′]]。j:A→A′ は有限単射局所写像。NP.Ext2 は表現・指標・ブロック数に加えて w′=j(w)、ty′=ty を指定する。単なる NP.Ext の条件のみで局所補正が保存されるとはしない。
+
+#### 1. 係数抽出写像と連続性
+
+A′ は有限 torsion-free A 加群（j の単射性、A′ の整域性）なので DVR 上自由。A′≠0 から階数 m>0。基底 b_i と座標 p_i:A′→A を取ると y=Σ_i b_i j(p_i(y))、p_i(j(a)y)=a p_i(y)、p_i(b_j)=δ_ij。p_i は加法的かつ A 線形であり一般に乗法的ではない。j(t)=u(t′)^e（単元 u、e≥1。e=0 なら局所性に反する）。y∈(t′)^{eN}A′ なら y=j(t^N)u^{-N}y₀ なので p_i(y)∈t^N A。精度 N の座標の連続性には新環の精度 eN で十分。PushSel では逆方向 j(t)^N∈(t′)^N を用いる。m と e を同一視せず、有限拡大の次数を勝手に非分岐としない。
+
+#### 2. Selmer 条件と Kap の保存
+
+Z を新環の行列、M を旧環の行列とすると p_i(j(M)Z)=M p_i(Z) は各成分 Σ_k j(M_{ak})Z_{kb} に線形性を適用して得る。p_i(Zj(M))=p_i(Z)M も係数環の可換性による。CompSel はこの両式により cocycle の共役作用、dY(g)、w′⁻¹(z−dY)w′ を旧環に降ろす。Od の零成分、transpose の符号、inertia の零条件は加法性、局所証人は p_i(Y) を用いる。第1節の精度評価で adic continuity。Bd に対しても Yᵀ=−Y が保存される。PushSel は環準同型 j の行列積・逆元・零の保存と局所性から同じ条件を上げる。p_i を環準同型として p_i(Z₁Z₂)=p_i(Z₁)p_i(Z₂) と書いていない。
+
+新基底 κ′_a=j(κ_a)、局所証人 Y′_{av}=j(Y_{av}) を取る。Σ_a c_aκ′_a∈Bd′ なら各 p_i を適用し Σ_a p_i(c_a)κ_a∈Bd、旧 indep から全 i,a で p_i(c_a)=0、従って c_a=0。gen：任意 z′∈Sel′ に対し z_i=p_i(z′)∈Sel、旧 gen より t^{s_i}z_i−Σ_a c_{ia}κ_a∈Bd。N=Σ_i s_i、d_i=u^{-N}b_i j(t^{N−s_i}) と置く。各 y∈A′ に対して
+Σ_i d_i j(t^{s_i}p_i(y))=u^{-N}j(t^N)Σ_i b_i j(p_i(y))=(t′)^{eN}y。
+従って (t′)^{eN} z′−Σ_a(Σ_i d_i j(c_{ia}))κ′_a∈Bd′（各 Bd 証人を j で上げ、d_i 倍し和を取る）。有限和 N なので N−s_i≥0。g=0 の空和も同じ式。Kap の階数 g が拡大で増えるとの仮定を不要にし、indep/gen/loc 全てを同じ κ′ で供給する。
+
+#### 3. DD と Detects の保存
+
+DD(A,g) の4成分を (a,b,c,d)（b,c∈A^g）とすると積は (aa′,ab′+a′b,ac′+a′c,ad′+a′d+Σ_j(b_jc′_j+c_jb′_j))。J を j の4成分適用、P_i を p_i の4成分適用として、J は環準同型、P_i は加法写像。積の各項に第1節の線形性を適用して P_i(J(x)y)=xP_i(y)、y=Σ_i J(P_i(y))C(b_i)。P_i の eta 成分は p_i(eta(y))。pairedDualFirstOrderDualMatrixSpace の制約はブロックごとの指定成分の零なので双方の写像で保存。g′=g の添字同定を先に行う（異なる DD 次数の混同なし）。
+
+ρ′_1(g)=J(ρ_1(g)) は κ′=jκ と (I+epM κ)ρ の積から従う。epsD′=J(epsD) は ZlUniq と標数ℓ=0 の共通係数性を使用。z′∈TwZ′ に対し z_i=P_i(z′) の cocycle、polar 条件は旧係数の行列積・スカラー倍を外へ出して確認。連続性：C(t′)^{eN}=J(C(t)^N)C(u^{-N}) なので精度 eN から精度 N。検出式 ell_i=eta tr(z_iρ_1)=p_i(eta tr(z′ρ′_1))、線形性で0。旧 Detects は各 i について t^{s_i} z_i = dTw(Y_i)、Y_i の指定 DD 空間 membership と Y_iᵀ=−epsD(c)·Y_i 型の原式の対称条件を供給する（具体的な係数は DetPush の hT、TwZ の polar 条件に従う。ここで任意の Y を反対称と仮定しない）。同じ N=Σ s_i と d_i で Y′=Σ_i d_i J(Y_i) を取ると、DD の上記分解から (t′)^{eN} z′=dTw′(Y′)。空間 membership は部分加群性、transpose 条件は J のスカラー保存と加法性で移る。これで同じ候補集合 S に対して Detects k S→Detects k′ S。検出集合を拡大のたびに別の集合へ取り替えない。
+
+#### 4. 分離特性多項式の整根分解と完備 DVR
+
+各 P_a=charpoly(ρ(sg_a)) は monic、次数 n、分数体で separable。有限個の P_a の積の分解体 L/F を取る。積自身は異なる P_a 間の重複根があり得て separable と断定しない。各根の最小多項式がある separable P_a を割るので L/F は有限分離拡大。A′=integralClosure_A(L) は有限自由 A 加群、分数体 L の完備 DVR、A→A′ は局所写像、剰余体有限（CaDvrIc；有限性、DVR、完備性の一般定理を入力にする）。[IsDiscreteValuationRingIntegralClosure](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/IsDiscreteValuationRingIntegralClosure.lean) は有限環の剰余加群と分離性から有限性を持ち上げ、maximal ideal の冪と旧 maximal ideal の像の共終性で完備性を移す。Krull–Akizuki、有限環局所完備性等の参照補題の内部全再計算は残す。根は monic P_a の根なので整、A′ に入る。分離性から重複なし、次数 n と splitting から根数 n。根の列 al_a:Fin n→A′ は単射、∏_i(X−al_ai)=P_a の写像像を分数体で確認して A′[X] の単射で降ろす。根がすべて単元や剰余体上でも相異なるとはこの段階で主張しない。
+
+#### 5. 等標数完備 DVR の冪級数表示
+
+CaDvrPs：有限剰余体 k′ の位数 q=ℓ^d>1。X^q−X の各剰余根を Hensel で持ち上げ（導関数 −1）、同じ剰余根の二つの持ち上げ x,y の差 z は z^q=z、z∈m なので z(1−z^{q−1})=0、第二因子は単元ゆえ z=0。等標数の Frobenius で根の和・積も根、剰余に一致するので一意性により持ち上げ s:k′→A′ は環準同型。任意一様化元 t′ を指定し有限打切り Σ_{i<N}s(a_i)t′^i を法 m^N で評価する環写像を作る。積は係数畳み込みで N 未満のみ、互換性から完備性で e:k′[[X]]→A′。e(X)=t′、res(e(f))=f(0)。非零 f=X^k v, v(0)≠0 なら e(f)=t′^k e(v)≠0。全射は x₀=x、x_{i+1}=(x_i−s(res x_i))/t′ として x=Σ_{i<N}s(res x_i)t′^i+t′^N x_N、全 N で一致し分離性から e(f)=x。混合標数でこの表示を無条件に使用していない。
+
+PadicHomUnique.extEx は e⁻¹∘j₀ を新係数写像にし、NP を pushNP で作る。form/cont/blk/ine/ψ_mu/w_blk/tri/N1 は j の単射、局所性、ε の係数一致と行列積保存で移る。span は旧整行列単位 E_ab について t^{s_ab}E_ab が span に入ることを使い、j(t)=u(t′)^e から新 E_ab の t′^{e s_ab} 倍を得る。有限個の指数の和を取り新 Ev の全行列を覆う。w と ty の push が含まれるので Ext2 を供給。ExtTrans は有限・単射・局所性の合成、ρ/ψ/w の map_comp、a/ty の等号の推移を確認。
+
+#### 6. onePt の共通剰余体位数
+
+SplitEx→extEx で得た NP x₁ の有限体の位数 ℓ^d、d>0 を固定する。任意 D>0,d|D なら有限体の埋め込み F_{ℓ^d}→F_{ℓ^D} が存在。ResExt は係数ごとの写像（有限体基底により有限、定数項により局所、X の像 X は既約）を供給する。もう一度 extEx、ExtTrans、KapPush、DetPush を順に適用。各根は e₁⁻¹ で x₁ の冪級数環へ戻して新係数写像で押し出す。単射性と多項式 map_prod から同じ sg に対し分離根の列と因数分解を保つ。最終 x₂ の剰余体位数は ℓ^D、Detects は保持、j は有限単射局所。Choice の有限個の点すべてについて d_i の積または公倍数 D≠0 を取れるため共通位数が選べる。ただし Choice の検出集合の存在と、その実際の補助素点への算術的移送は別責務。
+
+数学的再計算と別観点再読：p_i の非乗法性、両向きの精度、指数 eN と単元補正、DD の cross term、分解体の分離性、Hensel 導関数、根の単射と有限体次数の割り切れを点検した。外部 Lean 全再ビルド・独立査読は未実施。次は Detection の全成立、Choice/ArPl の同一データ供給と PFromAutOf への接続、外部文献の照合。
