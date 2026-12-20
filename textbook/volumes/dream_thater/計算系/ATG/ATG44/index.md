@@ -114,7 +114,19 @@ $$
 W=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
 $$
 
-$t=3,b=1$ なら $J=\{1,3\}$ を選び、$s=-\ln2/\sqrt B$ とします。[区間レジスタの体積](#prop-atg44-register-volume) から元の体積は $\ln2/\sqrt B$ です。出力シフトは $e^{s/\lambda}$ 倍なので [行変換則](../ATG41/index.md#thm-atg41-volume) の加算量は $(\lambda/d)\ln(e^{ds/\lambda})=s$ です。規格化後は体積0になります。$b=3,t=1$ の場合は同じ区間を規格化した後で上の行列を掛けます。行列式は $-1$、従ってその絶対値は1であり体積は0のままです。両者を同じテンソルと仮定していない点に注意します。
+$t=3,b=1$ なら $J=\{1,3\}$ を選び、$s=-\ln2/\sqrt B$ とします。
+
+[区間レジスタの体積](#prop-atg44-register-volume) から元の体積は $\ln2/\sqrt B$ です。
+
+出力シフトは $e^{s/\lambda}$ 倍なので [行変換則](../ATG41/index.md#thm-atg41-volume) の加算量は $(\lambda/d)\ln(e^{ds/\lambda})=s$ です。
+
+規格化後は体積0になります。
+
+$b=3,t=1$ の場合は同じ区間を規格化した後で上の行列を掛けます。
+
+行列式は $-1$、従ってその絶対値は1であり体積は0のままです。
+
+両者を同じテンソルと仮定していない点に注意します。
 <!-- definition-example-end -->
 
 <a id="lem-atg44-walsh"></a>
