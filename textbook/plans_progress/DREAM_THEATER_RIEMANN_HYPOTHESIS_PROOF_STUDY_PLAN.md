@@ -2561,3 +2561,28 @@ UnipPow：M∈Mat_n(K'[[t]]) が剰余でこの特性多項式を持つとする
 chain_of の Pt は同じ T 上で z_i,k_i,al_i, eig_i を持つ。B1 は h1(P,T,Pl,z_i,k_i,al_i,hS,hL,hμ,hker_i,N4_i,eig_i,detect_i)、B2 は h2(P,T,Pl,z_i,k_i,al_i,hS,hμ,hker_i,eig_i) から得る。N4 は Choice 後の係数拡大により保存される。Pt の数値パラメータは n[L⁺:ℚ]+nT.q。B1 と B2 の仮定は別であり、一方が他方を自動的に供給するとはしない。O-代数構造を ι_i 経由で定め f'_i=j'_i∘j_i∘f_i とする。ConstMap から O-線形性、determinant law と ψ の整合を旧 IsPt と二段の拡大から得る。単射性により f'_i(b)=0⇔f_i(b)=0、従って ker f'_i=ker f_i。Raw に A、同一 T、残余指標の H 上自明性、ipEq の局所条件、係数・指標の生成部分環による近似、全 Pt と共通剰余体条件を渡す。ChainConcl は核の等式で元の点へ帰る。TypeI は拡大後も保持され、typeIDisc を q⊂ker f'_i に適用する。pFromAut_of は ipEq を介した augmentationIdealKernel の一致と集合和の結合則、singleton NiceI と NiceE chain の場合分け、stableIff/thickNonSS を用いる。Norm/Choice/ArPl/B1/B2/Raw/P の外部供給を無条件化しない。
 
 数学的再計算・別観点再読：指標の共役極性、切断 cocycle の積順、Frattini の PL 条件、絶対次数1と分裂、σ と逆元、ker p の包含方向、指標数の指数、定数項の局所性、ℓ^{nm} の冪評価、同じ T/Pl/A と合成写像の核を照合した。ChebotarevDegreeOne の公表定理からの独立再導出、CohP の gf/lf/tame、prokerPL・ipEq・Raw/B1/B2 の全内部再監査、外部 Lean の全再ビルドと第三者査読は未実施。第53回で ArPl/PFromAutOf の核心的供給経路を再構成したが、全責務を閉じたとはしない。次は Rallis 型公式・局所 Langlands 対応の原典との照合、Kato の残存責務、Liu v2/Hypothesis 7.9 の統合監査。
+
+
+### 第54回横断監査（2026-12-20）：Rallis型定数項と局所 Langlands の原典適用範囲
+
+固定版40e56babの第8・9回に対する原典照合。文献の定理を引用したことと、原版の全仮定・定数を供給したことを区別する。比較台帳は [S2-rallis.md](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a695b7518e8c81ba9a92c0bb457d55a9b291149/literature/S2-rallis.md)。
+
+#### 1. 定数項で消える軌道の条件
+
+[Rallis, On the Howe duality conjecture, Compositio Math. 51 (1984), 333–399, Thm. I.1.1, p.345](https://www.numdam.org/article/CM_1984__51_3_333_0.pdf#page=14) は直交群・斜交群の設定と尖点入力を持つ。[Wu, Irreducibility of Theta Lifting for Unitary Groups, arXiv:1409.0770v1, Prop.3.1, pp.9–11](https://arxiv.org/pdf/1409.0770v1#page=9) のユニタリ群版では Levi の因子が χ₁(det t)|det t|^(dim Y/2)、零切片の小さい theta lift を得る。証明の (3.22) では正の階数の等方軌道で真の放物型の unipotent radical R の商上の尖点形式の積分を零とする。定数入力 f=1 ではこの積分は商の体積であり零ではない。従って Wu の結論だけを GenBig/GenSmall の定数入力へ移すことはできない。非等方ベクトルの中心指標積分による消滅と、等方ベクトルの軌道を尖点性で消す操作は別である。
+
+[Gan–Qiu–Takeda, The regularized Siegel–Weil formula (the second term identity) and the Rallis inner product formula, arXiv:1207.4709v3, Prop.7.2, pp.33–34](https://arxiv.org/pdf/1207.4709v3#page=33) では非等方 V₀ と split W_n の標準モデルで定数入力を扱う。中心 z に対し非零 v₀ のノルムが非零なら ψ(z(v₀,v₀)/2) は非自明な商指標なので積分 I は平行移動により I=ψ(z₀(v₀,v₀)/2)I、従って I=0。零ベクトルの項だけが残る。源積分は Tamagawa 測度を τ(H₀) で割り、unipotent 商は体積1で規格化されている。Prop.7.2 の χ(t)|t|^(m₀/2) は [ThetaUniq.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/SmallCones/ThetaUniq.lean#L237-L268) の GenAniso の χ_X(t)|t|^(n/2) と m₀=n で整合する。しかし GenAniso の min r s=0、任意 adapted plane・評価写像 e・測度 M.μ までの移送は別責務。定数 C≠0 を原典の規格化から一律 C=1 としてはならない。
+
+#### 2. 通常収束と正則化の境界
+
+[Yamana, The Siegel–Weil formula for unitary groups, Pacific J. Math. 264 (2013), pp.236–237, Thm.2](https://msp.org/pjm/2013/264-1/pjm-v264-n1-p11-p.pdf#page=3) の split target 次元2N、源次元 m、源の有理 Witt index w では通常の絶対収束範囲は w=0 または m−w>N。GenBig に m=n, 2N=d, 2n=d+2z を入れると N=n−z。源の署名(r+1,s+1)より w≤min(r,s)+1、z≥min(r,s)+2 なので n−w≥n−min(r,s)−1≥N+1。従って split の場合には収束範囲に入る。ただし任意非 split target への拡張はこの比較からは出ない。GenSmall は d+2=2n+2z, z≥2 より N=n+z−1≥n+1。w>0 では n−w>N が不成立であり一般の Schwartz 入力の通常収束は保証されない。原版の特別空間 M.So、SoEv、SoZeroA、CTFub と積分評価が実質的な追加責務。Yamana の正則化を通常積分と等置しない。
+
+GQT Thm.1.3 (pp.6–7) は第二項範囲、尖点表現と小さい theta lift の消滅、局所 zeta 積分・L 値を使用する。Thm.7.1 (p.33) の因子 c_{m,n}τ(H₀)/[E:F] もその定理固有の測度・範囲である。第二項恒等式と Rallis 内積公式を GenSmall の等方錐積分の絶対収束、任意 e の比較、SoEv の消滅の供給と同一視しない。原典本文とページ画像を照合済み。PCVB-V13/Fth-2 は split の収束・零軌道・Levi 指標の比較まで進展し、任意 adapted model の測度比較、等方軌道の展開と特殊空間の大域収束・評価の原典橋渡しは残る。
+
+#### 3. 局所 Langlands：相互写像と depth-zero の符号
+
+[Henniart, Une caractérisation de la correspondance de Langlands locale pour GL(n), BSMF 130 (2002), pp.588–590, §§1.1–1.5](https://www.numdam.org/article/BSMF_2002__130_4_587_0.pdf#page=2) は幾何 Frobenius を一様化元に対応させる。原版 [LocalLanglandsGL.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms%E2%82%82/LocalLanglandsGL.lean) の deg を算術 Frobenius で1とすれば ord(a(σ))=−deg σ、|a(σ)|=q^(deg σ)。非分岐指標が一様化元で α なら算術 Frobenius で α⁻¹ となる。従って Satake の逆数と絶対値捻りの指数を別々に照合した。Henniart §1.4 の一意性は階数1,…,n−1 の全 supercuspidal 試験の gamma 因子を用いる。原版 Laws.eps の隣接階数の試験からこの仮定を導くには積公式等の橋渡しが要る（他の Laws と合わせた導出も未確認）。§1.3・1.5 の公表された対応の存在と全 Laws・FieldCompatible の形式化された一意性は区別する。
+
+[Adrian–Roe, On the rectifier of Bushnell and Henniart, arXiv:1307.0469v1, Prop.3.4, Prop.9.4, Thm.9.5](https://arxiv.org/pdf/1307.0469v1) は depth-zero の非分岐拡大 E/F で rectifier が非分岐で一様化元上 (−1)^(n−1) となることを記載する。従って慣性指標は変化しないが Frobenius の巡回積は補正される。巡回基底で F e_j=e_{j+1} (j<n−1), F e_{n−1}=b e₀ と置けば特性多項式は X^n−b、det F=(−1)^(n−1)b。中心指標 ω と同じ determinant を課すなら b=(−1)^(n−1)ω(a(F))。[CentralUnit.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/CentralUnit.lean) の parEx の巡回積と整合する。n=1 の符号は正。Bushnell–Henniart の直接原典 [The essentially tame local Langlands correspondence, III](https://doi.org/10.1112/plms/pdp053) の本文取得はできず、上記の再引用・独立行列計算まで。nameCentral/resBase、有限体指標と cuspidal type の同定、一般 depth preservation、FieldCompatible、全 epsilon 規約の照合は未閉鎖。GC-1.0/1.9 を全面完了とはしない。
+
+別観点再読：源と標的の次元、w の有理 Witt index と署名の区別、零・等方・非等方軌道、普通積分と正則化、Tamagawa と確率測度、Frobenius の向き・巡回行列の符号、引用定理と原版の量化を再確認。Rallis/Wu/GQT/Yamana/Henniart/Adrian–Roe の本文画像を確認した。Kato の残存責務と Liu v2/Hypothesis 7.9 の統合は次の作業とする。PLAN のみ追記し、講義・manifest・規約を変更しない。第三者独立査読・外部 Lean 全再ビルドは承認済み完了条件外だが、数学的残件は維持する。
