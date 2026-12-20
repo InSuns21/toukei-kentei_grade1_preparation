@@ -5,10 +5,10 @@ prerequisites: ["ATX2","ATX1","ATG39","ATG33","FA4"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.weighted-gauss-valuation
-    name: "重み付きGauss付値"
+    name: "多変数Gauss付値"
     kind: definition
     introduction: formal
-    introduction_aliases: ["定義（重み付きGauss付値）"]
+    introduction_aliases: ["定義（多変数Gauss付値）"]
     requires: ["arithmetic-tensor.valued-functional"]
   - id: arithmetic-tensor.gauss-valuation-multiplicativity
     name: "Gauss付値の乗法性"

@@ -4,8 +4,8 @@ volume: "foundations"
 status: "supplementary"
 prerequisites: ["ATX2","ATX1","ATG39","ATG33","FA4"]
 official_scope: []
-learning_objectives: ["重み付きGauss付値と分数への拡張を証明する","評価と整補間による係数抽出の両方向の誤差を導く","付値群外の重みと幾何値への極限・同時凸性を説明する"]
-definitions: [{"id":"ATX3-DEF-01","name":"重み付きGauss付値"},{"id":"ATX3-DEF-02","name":"テンソル汎関数のGauss拡張"}]
+learning_objectives: ["多変数Gauss付値と分数への拡張を証明する","評価と整補間による係数抽出の両方向の誤差を導く","付値群外の重みと幾何値への極限・同時凸性を説明する"]
+definitions: [{"id":"ATX3-DEF-01","name":"多変数Gauss付値"},{"id":"ATX3-DEF-02","name":"テンソル汎関数のGauss拡張"}]
 theorems: [{"id":"ATX3-LEM-01","name":"Gauss付値の乗法性"},{"id":"ATX3-PROP-01","name":"係数抽出によるGauss拡張"}]
 canonical_examples: ["重み付き多項式と分数","一地点の拡張","二地点の対角多項式"]
 problem_patterns: ["ATX3-A01","ATX3-A02","ATX3-A03","ATX3-A04","ATX3-B01","ATX3-B02","ATX3-B03","ATX3-C01"]

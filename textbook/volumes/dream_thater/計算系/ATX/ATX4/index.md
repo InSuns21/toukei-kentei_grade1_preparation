@@ -8,7 +8,13 @@
 
 数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。$v$ の局所次数を $[K_v:\mathbb Q_{v_0}]$、大域次数との比を $n_v$ と書きます。絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
 
-尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。その条件の確率は $n_v>0$ です。$P$ はその標本の尺度 $\lambda$ の汎関数です。
+尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。その事象を $E_v$ と書くと、確率は $n_v>0$ です。[条件付き期待値](../../../解析系/F0/F0-00P3A/index.md#def-f0-00p3a-conditional-expectation) をこの有限分割に適用して、可積分な $Z$ について
+
+$$
+\mathbb E_v[Z]=\frac{1}{n_v}\int_{E_v}Z\,d\mu_p.
+$$
+
+$P$ はその標本の尺度 $\lambda$ の汎関数です。
 
 整テンソルの場合は $P(Y)\le H(Y)$ でした。分母があるときは局所ノルムを加える必要があります。
 
@@ -38,7 +44,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-非零係数が生成する分数イデアルを $\mathfrak a=\sum_I Y_I\mathcal O_K$ とします。[Dedekind環の分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) と [素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、$\mathfrak a^{-1}$ の局所指数は $\mathfrak a$ の指数の符号を変えたものです。有限素点 $v$ の素イデアル $\mathfrak p$ について $\mathfrak p\mathfrak a^{-1}$ は真部分イデアルなので、$b\in\mathfrak a^{-1}\setminus\mathfrak p\mathfrak a^{-1}$ を選べます。$b\mathfrak a\subset\mathcal O_K$ で、$v$ における指数は0。従って $bY$ は整で $|b|_v\|Y\|_v=1$ です。
+非零係数が生成する分数イデアルを $\mathfrak a=\sum_I Y_I\mathcal O_K$ とします。[Dedekind環の分数イデアルの可逆性](../../../代数系/ANF/ANF3/index.md#prop-anf3-invertible-ideals) と [素イデアル分解](../../../代数系/ANF/ANF3/index.md#thm-anf3-prime-ideal-factorization) により、$\mathfrak a^{-1}$ の局所指数は $\mathfrak a$ の指数の符号を変えたものです。
+
+有限素点 $v$ の素イデアル $\mathfrak p$ について $\mathfrak p\mathfrak a^{-1}$ は真部分イデアルなので、$b\in\mathfrak a^{-1}\setminus\mathfrak p\mathfrak a^{-1}$ を選べます。
+
+$b\mathfrak a\subset\mathcal O_K$ で、$v$ における指数は0。従って $bY$ は整で $|b|_v\|Y\|_v=1$ です。
 
 [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) を $bY$ に適用すると
 
@@ -297,9 +307,19 @@ F_e e^{\rho\cdot e}
 S(z)^{\otimes n}e^{-i e\cdot\theta}\,d\theta.
 $$
 
-この式は各単項式を代入すれば、$\int_0^{2\pi}e^{im\theta}d\theta$ が整数 $m=0$ で $2\pi$、それ以外で0になることから従います。[係数ノルムの乗法性](../../ATG/ATG33/index.md#def-atg33-height) と積分の三角不等式により $\|F_e\|_v\le e^{nM-\rho\cdot e}$。これはベクトル値のCauchy係数評価です。
+この式は各単項式を代入すれば、$\int_0^{2\pi}e^{im\theta}d\theta$ が整数 $m=0$ で $2\pi$、それ以外で0になることから従います。[係数ノルムの乗法性](../../ATG/ATG33/index.md#def-atg33-height) から $\|S(z)^{\otimes n}\|_v=\|S(z)\|_v^n\le e^{nM}$ です。
 
-非零の生存項では $d^\beta\ne0$。$\beta_j=0$ の成分は積の因子1として扱います。半径の条件と全切断の反対側の不等式から
+積分をRiemann和で近似し、各和のノルムを項のノルムの和で抑えると
+
+$$
+\|F_e\|_v e^{\rho\cdot e}
+\le\frac{1}{(2\pi)^l}\int_{[0,2\pi]^l}\|S(z)^{\otimes n}\|_v\,d\theta
+\le e^{nM}.
+$$
+
+従って $\|F_e\|_v\le e^{nM-\rho\cdot e}$。これはベクトル値のCauchy係数評価です。
+
+非零の生存項では $d^\beta\ne0$。$\beta_j=0$ の成分は積の因子1として扱います。[変形データ](#def-atx4-deformation) の半径条件を非負指数 $e$ と内積し、質量で重み付けした追加分を残すと次の評価を得ます。
 
 $$
 r_v(D_e)
@@ -312,7 +332,7 @@ $$
 \le G_v+\delta\sum_i m_i.
 $$
 
-最後は $C_i+w_i\cdot e/n>C-\delta$ と $m_i\ge0$ を用いました。生存項の和を取れば
+最後の段では、どの [Newton切断](#def-atx4-newton-cut) にも入らないため $C_i+w_i\cdot e/n>C-\delta$ であることと、質量 $m_i\ge0$ を使いました。生存項の和を取れば
 
 $$
 r_v(A-L_v)\le G_v+\delta\sum_i m_i+o(1).
