@@ -1,0 +1,30 @@
+chapter: ATG40
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG39","ATG38","ATG37","ATG34","ATG33"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.adelic-comparison-theorem
+    name: "アデール比較定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（アデール比較定理）"]
+    requires: ["arithmetic-tensor.stationary-selection","arithmetic-tensor.psh-family","arithmetic-tensor.adelic-gap-budget"]
+  - id: arithmetic-tensor.separation-margin
+    name: "脚の分離による幾何的余裕"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（脚の分離による幾何的余裕）"]
+    requires: ["arithmetic-tensor.adelic-functional-rules"]
+  - id: arithmetic-tensor.bit-exchange-insertion
+    name: "二進脚交換の挿入写像"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（二進脚交換の挿入写像）"]
+    requires: ["arithmetic-tensor.adelic-comparison-theorem","arithmetic-tensor.adelic-diagonal-values"]
+  - id: arithmetic-tensor.bridge-inequality
+    name: "橋不等式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（橋不等式）"]
+    requires: ["arithmetic-tensor.separation-margin","arithmetic-tensor.bit-exchange-insertion"]

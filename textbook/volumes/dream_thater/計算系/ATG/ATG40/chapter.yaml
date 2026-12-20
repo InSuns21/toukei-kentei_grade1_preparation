@@ -1,0 +1,15 @@
+id: "ATG40"
+title: "Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG39","ATG38","ATG37","ATG34","ATG33"]
+official_scope: []
+learning_objectives: ["総虚体の仮定と局所次数の重みおよび共通Hの量化を説明する","分離による幾何的余裕を計算する","二進脚交換写像の幾何費用・無限素点と有限素点の評価を導く","格子箱での回復と積不等式から橋不等式を証明する","一般次元の零座標拡大と余剰項を評価する"]
+definitions: [{"id":"ATG40-DEF-01","name":"脚の分離による幾何的余裕"}]
+theorems: [{"id":"ATG40-THM-01","name":"アデール比較定理"},{"id":"ATG40-LEM-01","name":"二進脚交換の挿入写像"},{"id":"ATG40-THM-02","name":"橋不等式"}]
+canonical_examples: ["単位行列と階数1の分離余裕","二進脚の交換復号","2の上の符号行列"]
+problem_patterns: ["ATG40-A01","ATG40-A02","ATG40-A03","ATG40-A04","ATG40-B01","ATG40-B02","ATG40-B03","ATG40-B04","ATG40-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":11,"exercises":5,"review":3}
