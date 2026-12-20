@@ -302,7 +302,20 @@ $\rho\to0$ とするとき、前節の $f_\rho(0)$ と任意の固定 $x\ne0$ �
 $\mu_n$ がコンパクトな計量空間上で有限非負測度 $\mu$ へ弱収束し、$\mu(\{x\})<\delta$ とする。ある閉球 $\overline B_r(x)$ と $N$ が存在し、$n\ge N$ で $\mu_n(\overline B_r(x))<\delta$ となることを示せ。閉集合の上極限評価は使ってよい。
 
 <!-- solution-start -->
-**詳細解答**。閉球 $\overline B_{1/j}(x)$ は減少し共通部分は $\{x\}$ です。全質量が有限なので[測度の上からの連続性](../../../解析系/MT/MT1/index.md#thm-mt1-continuity-from-above-finite)により、その質量は $\mu(\{x\})$ に収束します。よってある $j$ で質量が $\delta$ 未満です。$r=1/j$ とし、閉集合の上極限評価を適用すると $\limsup_n\mu_n(\overline B_r(x))\le\mu(\overline B_r(x))<\delta$。この厳密不等式から要求の $N$ が存在します。
+**詳細解答**。閉球 $\overline B_{1/j}(x)$ は減少し共通部分は $\{x\}$ です。全質量が有限なので[測度の上からの連続性](../../../解析系/MT/MT1/index.md#thm-mt1-continuity-from-above-finite)により、
+
+$$
+\lim_{j\to\infty}\mu(\overline B_{1/j}(x))=\mu(\{x\})<\delta.
+$$
+
+よってある正整数 $j$ で閉球の質量が閾値未満になります。$r=1/j$ とし、閉集合の上極限評価を適用すると、
+
+$$
+\limsup_{n\to\infty}\mu_n(\overline B_r(x))
+\le\mu(\overline B_r(x))<\delta.
+$$
+
+上極限と閾値の間に正の差があるため、十分大きなすべての $n$ で質量が閾値未満となります。これが要求の $N$ の存在です。
 <!-- solution-end -->
 
 <a id="ex-diff4d7-c1"></a>
