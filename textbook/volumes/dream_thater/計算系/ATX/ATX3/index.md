@@ -6,7 +6,17 @@
 
 ## 1. スカラーの重みを指定する
 
-$k=\overline{\mathbb Q}$ とします。有限素点では $\nu(c)=-\lambda\ln|c|_v$（$\lambda>0$）、幾何値では自明付値 $\nu(c)=0$（$c\ne0$）を使います。零の付値は $+\infty$ です。$U=(U_1,\ldots,U_d)$ を独立な形式変数とし、指数 $e=(e_1,\ldots,e_d)\in\mathbb Z_{\ge0}^d$ に対し $U^e=\prod_j U_j^{e_j}$ と書きます。$t=(t_1,\ldots,t_d)\in\mathbb R^d$ を固定した重みとし、指数の重みは $t\cdot e=\sum_j t_je_j$ です。ここで $\nu$ は [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) に使った加法付値で、積を和に移し、和の付値は各項の付値の最小値以上です。$k(U)$ は多項式環 $k[U_1,\ldots,U_d]$ の分数体（有理関数体）です。変数の値を実際の数に決めなくても、各単項式を比較できます。
+$k=\overline{\mathbb Q}$ とします。有限素点では $\nu(c)=-\lambda\ln|c|_v$（$\lambda>0$）、幾何値では自明付値 $\nu(c)=0$（$c\ne0$）を使います。
+
+零の付値は $+\infty$ です。
+
+$U=(U_1,\ldots,U_d)$ を独立な形式変数とし、指数 $e=(e_1,\ldots,e_d)\in\mathbb Z_{\ge0}^d$ に対し $U^e=\prod_j U_j^{e_j}$ と書きます。
+
+$t=(t_1,\ldots,t_d)\in\mathbb R^d$ を固定した重みとし、指数の重みは $t\cdot e=\sum_j t_je_j$ です。
+
+ここで $\nu$ は [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) に使った加法付値で、積を和に移し、和の付値は各項の付値の最小値以上です。
+
+$k(U)$ は多項式環 $k[U_1,\ldots,U_d]$ の分数体（有理関数体）です。変数の値を実際の数に決めなくても、各単項式を比較できます。
 
 <a id="def-atx3-gauss"></a>
 
@@ -109,7 +119,15 @@ $$
 
 ## 2. テンソルの値は係数の最大値だけでは決まらない
 
-脚の配置を固定したテンソル $T(U)=\sum_e T_eU^e$ を考えます。$T_e$ は定数係数のテンソルです。固定した各脚の基底添字をまとめて $I$ と書き、成分を $T_I(U)$ とします。テンソル冪 $T^{\otimes n}$ は $T$ の独立な $n$ コピーのテンソル積です。幅 $W(S)$ は [ATX1の直和則](../ATX1/index.md#def-atx1-valued-functional) に現れる、地点集合 $S$ によって決まる非負の量です。$[U^e]T$ は $T_e$ を取り出す操作です。単に $\max_e(\Pi(T_e)-t\cdot e)$ とすると、通常の和で生じる配置の費用が抜け落ちます。
+脚の配置を固定したテンソル $T(U)=\sum_e T_eU^e$ を考えます。$T_e$ は定数係数のテンソルです。
+
+固定した各脚の基底添字をまとめて $I$ と書き、成分を $T_I(U)$ とします。
+
+テンソル冪 $T^{\otimes n}$ は $T$ の独立な $n$ コピーのテンソル積です。
+
+幅 $W(S)$ は [ATX1の直和則](../ATX1/index.md#def-atx1-valued-functional) に現れる、地点集合 $S$ によって決まる非負の量です。
+
+$[U^e]T$ は $T_e$ を取り出す操作です。単に $\max_e(\Pi(T_e)-t\cdot e)$ とすると、通常の和で生じる配置の費用が抜け落ちます。
 
 [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) の直和則を使うと、有限な非空の地点集合 $S$ が全脚を含むとき、同じ形式の $J$ 個のテンソルについて
 
