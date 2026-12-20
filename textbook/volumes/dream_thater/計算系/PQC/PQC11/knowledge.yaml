@@ -1,0 +1,42 @@
+chapter: PQC11
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC10"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.regev
+    name: "Regev型ビット公開鍵暗号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Regev型ビット公開鍵暗号）"]
+    requires: ["post-quantum-cryptography.lwe-sample"]
+  - id: post-quantum-cryptography.indcpa
+    name: "ビット公開鍵暗号のIND-CPAゲーム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ビット公開鍵暗号のIND-CPAゲーム）"]
+    requires: []
+  - id: post-quantum-cryptography.correctness
+    name: "ビット復号の十分条件"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ビット復号の十分条件）"]
+    requires: ["post-quantum-cryptography.regev"]
+  - id: post-quantum-cryptography.failure
+    name: "復号失敗確率の分散評価"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（復号失敗確率の分散評価）"]
+    requires: ["post-quantum-cryptography.correctness"]
+  - id: post-quantum-cryptography.hash
+    name: "ランダム行列による部分和の一様近似"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（ランダム行列による部分和の一様近似）"]
+    requires: []
+  - id: post-quantum-cryptography.security
+    name: "判定LWEからのIND-CPA安全性帰着"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（判定LWEからのIND-CPA安全性帰着）"]
+    requires: ["post-quantum-cryptography.regev","post-quantum-cryptography.indcpa","post-quantum-cryptography.hash","post-quantum-cryptography.lwe-decision"]
