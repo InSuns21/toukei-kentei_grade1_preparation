@@ -198,11 +198,11 @@ chapters:
     title: "穴のある曲面の境界条件：円板補間と比較原理"
   - id: ATG49
     path: textbook/volumes/dream_thater/計算系/ATG/ATG49
-    status: planned
+    status: completed
     title: "境界円の第一変分と内在的エネルギー：変分・境界項を計算"
   - id: ATG50
     path: textbook/volumes/dream_thater/計算系/ATG/ATG50
-    status: planned
+    status: completed
     title: "閉曲面への移行・貼合せ・反射公式：境界条件を照合"
   - id: ATG51
     path: textbook/volumes/dream_thater/計算系/ATG/ATG51

@@ -1,0 +1,54 @@
+chapter: ATG50
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG49","ATG48","ATG43","ATG42"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.surface-metric-differential
+    name: "距離微分と引き戻し二次形式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（距離微分と引き戻し二次形式）"]
+    requires: ["arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.surface-metric-differentiation
+    name: "距離微分の存在と CAT(0) 二次形式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（距離微分の存在と CAT(0) 二次形式）"]
+    requires: ["arithmetic-tensor.surface-metric-differential","arithmetic-tensor.tensor-center"]
+  - id: arithmetic-tensor.surface-dirichlet-area
+    name: "距離 Dirichlet 積分と写像面積"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（距離 Dirichlet 積分と写像面積）"]
+    requires: ["arithmetic-tensor.surface-metric-differentiation"]
+  - id: arithmetic-tensor.surface-hole-sampling
+    name: "穴による標本化"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（穴による標本化）"]
+    requires: ["arithmetic-tensor.hole-insertion","arithmetic-tensor.intrinsic-hole-energy"]
+  - id: arithmetic-tensor.surface-gluing
+    name: "辺の貼合せ変更の評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（辺の貼合せ変更の評価）"]
+    requires: ["arithmetic-tensor.surface-hole-sampling","arithmetic-tensor.boundary-first-variation"]
+  - id: arithmetic-tensor.surface-flat-comparison
+    name: "平坦空間への極限比較"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（平坦空間への極限比較）"]
+    requires: ["arithmetic-tensor.intrinsic-hole-energy","arithmetic-tensor.collar-estimate","arithmetic-tensor.w-flat-interpolation"]
+  - id: arithmetic-tensor.surface-reflection
+    name: "反射公式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（反射公式）"]
+    requires: ["arithmetic-tensor.surface-gluing","arithmetic-tensor.surface-flat-comparison","arithmetic-tensor.surface-dirichlet-area"]
+  - id: arithmetic-tensor.surface-local-primitive
+    name: "局所原始量"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（局所原始量）"]
+    requires: ["arithmetic-tensor.surface-reflection","arithmetic-tensor.surface-dirichlet-area"]

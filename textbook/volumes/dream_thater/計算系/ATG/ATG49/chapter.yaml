@@ -1,0 +1,15 @@
+id: "ATG49"
+title: "境界円の第一変分と内在的エネルギー：変分・境界項を計算"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG48","ATG47","ATG43","ATG42","ATG41"]
+official_scope: []
+learning_objectives: ["境界近傍の三つの一様評価と接錐速度を導く","Laurent配列の周波数・角度局所化と回収を導く","尾積分の一次・二次モーメントから二つの第一変分を導く","完備化・共形不変性・積・被覆を照合する","穴の挿入費用と対称比較を導く"]
+definitions: [{"id":"ATG49-DEF-01","name":"内向き境界速度"}]
+theorems: [{"id":"ATG49-LEM-01","name":"境界近傍の一様評価"},{"id":"ATG49-PROP-02","name":"対数体積損失の局所化"},{"id":"ATG49-THM-03","name":"輸送エネルギーの第一変分"},{"id":"ATG49-PROP-04","name":"輸送エネルギーの内在性"},{"id":"ATG49-LEM-05","name":"穴の挿入評価"},{"id":"ATG49-PROP-06","name":"対称比較"}]
+canonical_examples: ["円環の内向き速度","尾積分のモーメント","二項窓の角減衰","半径の微分"]
+problem_patterns: ["ATG49-A01","ATG49-A02","ATG49-A03","ATG49-A04","ATG49-B01","ATG49-B02","ATG49-B03","ATG49-B04","ATG49-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":15,"exercises":6,"review":4}
