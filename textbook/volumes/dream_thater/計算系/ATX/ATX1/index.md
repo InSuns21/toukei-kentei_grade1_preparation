@@ -16,9 +16,9 @@ ATG33の [局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/i
 
 実際、モニックな方程式 $c^m+\sum_{j<m}a_jc^j=0$（$a_j\in\mathbb Z$）で $|c|_v>1$ と仮定すると、各 $|a_j|_v\le1$ なので
 
-$
+$$
 |c^m|_v=\left|\sum_{j<m}a_jc^j\right|_v\le|c|_v^{m-1}
-$
+$$
 
 となって矛盾します。
 
