@@ -131,7 +131,9 @@ $$
 
 $$
 D_k=\det(T_k^T)\det(U_k^TU_k)\det(T_k)=\prod_{j=1}^ks_j.
-$$整数基底なので $D_k$ は正整数になります。全ての初期部分を測る積 $P=\prod_{k=1}^nD_k$ を用います。
+$$
+
+整数基底なので $D_k$ は正整数になります。全ての初期部分を測る積 $P=\prod_{k=1}^nD_k$ を用います。
 
 <a id="thm-pqc5-termination"></a>
 
@@ -253,7 +255,9 @@ $$
 
 行列式の展開では大きさが $k!H^k$ 以下（$k$ は行列の次数、$H$ は成分の絶対値上界）です。
 
-正規方程式を $Gc=d$ と略記し、$G$ の第 $\ell$ 列を $d$ に替えた行列を $G_{\ell}$ とします。$d=\sum_a c_a G_{:a}$ と列の線形結合で表せるので、[行列式の多重線形性と交代性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-elementary-operations)により、列が重複する項は0になり、$\det G_{\ell}=c_{\ell}\det G$ が残ります。
+正規方程式を $Gc=d$ と略記し、$G$ の第 $\ell$ 列を $d$ に替えた行列を $G_{\ell}$ とします。$G_{:a}$ を $G$ の第 $a$ 列とすれば、$d=\sum_a c_aG_{:a}$ です。
+
+この列の線形結合を代入すると、[基本変形と行列式の証明で使った多重線形性と交代性](../../../基礎科目/LA/LA3C/index.md#thm-la3c-det-elementary-operations)により、列が重複する項は0になり、$\det G_{\ell}=c_{\ell}\det G$ が残ります。
 
 従ってCramerの公式 $c_{\ell}=\det G_{\ell}/\det G$ が得られ、分子・分母は多項式ビット長です。
 
