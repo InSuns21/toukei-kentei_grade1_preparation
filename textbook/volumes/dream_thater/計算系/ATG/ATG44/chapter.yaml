@@ -1,0 +1,15 @@
+id: "ATG44"
+title: "一つのregisterで二つのフィルトレーションを表示：交叉次元と区間"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG43","ATG41","ATG40","ATG33","ATG2"]
+official_scope: []
+learning_objectives: ["共有ラベル区間レジスタと正規化体積を計算する","通常順序と逆順の区間テンプレートを区別しWalsh 行列の直交性を証明する","二つのフィルトレーションへの同時適合基底を構成し交叉次元の差分から温度の組を求める","中間タップ独立性を仮定して区間包含による制御付き作用と通常順序の基底交換を証明する","テンプレート定理の距離公式と低温・有限温度の後続証明責務を区別する"]
+definitions: [{"id":"ATG44-DEF-01","name":"共有ラベル区間レジスタ"},{"id":"ATG44-DEF-02","name":"規格化区間テンプレート"},{"id":"ATG44-DEF-03","name":"二つの温度フィルトレーション"}]
+theorems: [{"id":"ATG44-PROP-01","name":"区間レジスタの体積"},{"id":"ATG44-LEM-02","name":"Walsh 行列の直交性"},{"id":"ATG44-THM-03","name":"同時適合基底と交叉次元"},{"id":"ATG44-PROP-04","name":"区間包含による制御付き操作"},{"id":"ATG44-PROP-05","name":"通常順序の基底交換"}]
+canonical_examples: ["三つのタップと一つの二進ラベル","二本の直線の一致・不一致による区間の割当て","区間包含の基本変換"]
+problem_patterns: ["ATG44-A01","ATG44-A02","ATG44-A03","ATG44-A04","ATG44-B01","ATG44-B02","ATG44-B03","ATG44-B04","ATG44-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":8,"exercises":4,"review":2}
