@@ -322,7 +322,9 @@ $L$ は総虚体で、選んだ $K$ の複素埋め込みの延長の全てを�
 $$
 \mu=\frac{r(-B')+r(d_L-1)\delta}{rd_L}
 =\frac{-B'+(d_L-1)\delta}{d_L}>0.
-$$従って $(b_\sigma-\mu)l$ は重み付き和0。[Dirichletの単数定理](../../../代数系/ANF/ANF7/index.md#thm-anf7-dirichlet-unit) により $u_l\in\mathcal O_L^\times$ を選び $\ln|\sigma(u_l)|=(b_\sigma-\mu)l+O(1)$ とできます。
+$$
+
+従って $(b_\sigma-\mu)l$ は重み付き和0。[Dirichletの単数定理](../../../代数系/ANF/ANF7/index.md#thm-anf7-dirichlet-unit) により $u_l\in\mathcal O_L^\times$ を選び $\ln|\sigma(u_l)|=(b_\sigma-\mu)l+O(1)$ とできます。
 
 [整数環とイデアルの共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume) により、固定整数基底 $\omega_1,\ldots,\omega_{[L:\mathbb Q]}$ の埋め込みは複素座標を実座標と見た空間の格子基底です。単数による乗法は整数環から整数環への全単射（逆写像は $u_l^{-1}$ による乗法）なので、単数倍 $u_l\omega_i$ も同じ整数環の基底です。各座標の絶対値は $C e^{-\mu l}e^{b_\sigma l}$ 以下です。
 
