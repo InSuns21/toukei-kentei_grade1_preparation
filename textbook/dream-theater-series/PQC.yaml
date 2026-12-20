@@ -15,11 +15,11 @@ chapters:
     title: "格子の基底と双対格子"
   - id: PQC3
     path: textbook/volumes/dream_thater/計算系/PQC/PQC3
-    status: planned
+    status: completed
     title: "格子の幾何"
   - id: PQC4
     path: textbook/volumes/dream_thater/計算系/PQC/PQC4
-    status: planned
+    status: completed
     title: "SVP・CVP・格子簡約"
   - id: PQC5
     path: textbook/volumes/dream_thater/計算系/PQC/PQC5
