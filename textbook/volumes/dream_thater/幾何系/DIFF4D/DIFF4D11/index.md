@@ -40,7 +40,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-quadratic -->
-**定義の確認**。 [自己双対2形式と半スピノルの対応](../DIFF4D2/index.md#prop-diff4d2-dual-action) の正規直交自己双対基底 $u_j^+$（$j=1,2,3$）では $c_+(u_j^+)=\sqrt2 J_j$ でした。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
+**定義の確認**。 [自己双対2形式と半スピノルの対応](../DIFF4D2/index.md#prop-diff4d2-dual-action) の正規直交自己双対基底 $u_j^+$（$j=1,2,3$）では $c_+(u_j^+)=\sqrt2 J_j$ でした（実形式にも同じ制限の記号 $c_+$ を使います）。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
 
 $$
 c_+(-i\sqrt2\,u_1^+)=-2iJ_1
@@ -83,7 +83,7 @@ $$
 
 ### 証明の見取り図
 
-スピノル自身の張る複素直線とその直交補空間に分けると固有値が決まります。Clifford作用はノルムをそのまま保つのではなく、Hilbert–Schmidtノルムを2倍にします。
+スピノル自身の張る複素直線とその直交補空間に分けると固有値が決まります。Clifford作用はノルムをそのまま保つのではなく、行列のHilbert–Schmidtノルム（$|H|_{\rm HS}^2=\operatorname{tr}(H^*H)$）は形式のノルムの2倍になります。
 
 <!-- proof-start -->
 ### 証明
@@ -194,7 +194,9 @@ $$
 $$
 D_{A'}^+(g\psi)=\sum_{j=1}^4 c(e_j)g\nabla^A_{e_j}\psi
 =gD_A^+\psi.
-$$局所位相 $f$ により $d(g^{-1}dg)=i\,d^2 f=0$。曲率差は $-2d(g^{-1}dg)=0$ です。最後に
+$$
+
+局所位相 $f$ により $d(g^{-1}dg)=i\,d^2 f=0$。曲率差は $-2d(g^{-1}dg)=0$ です。最後に
 
 $$
 (g\psi)(g\psi)^*=|g|^2\psi\psi^*=\psi\psi^*,
