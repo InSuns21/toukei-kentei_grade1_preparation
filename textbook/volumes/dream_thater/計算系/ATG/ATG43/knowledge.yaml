@@ -1,0 +1,54 @@
+chapter: ATG43
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG42","ATG41","ATG40","ATG39","ATG33"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.small-presentation
+    name: "小さい表示格子"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（小さい表示格子）"]
+    requires: ["arithmetic-tensor.pp-volume","arithmetic-tensor.cloud-distance"]
+  - id: arithmetic-tensor.complementary-rows
+    name: "Q生成テンソルの補完行公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Q生成テンソルの補完行公式）"]
+    requires: ["arithmetic-tensor.small-presentation","arithmetic-tensor.row-volume-rule","arithmetic-tensor.adelic-comparison-theorem"]
+  - id: arithmetic-tensor.small-dual
+    name: "小さい表示の双対構成"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（小さい表示の双対構成）"]
+    requires: ["arithmetic-tensor.small-presentation"]
+  - id: arithmetic-tensor.small-dual-isometry
+    name: "小さい空間の双対等長性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（小さい空間の双対等長性）"]
+    requires: ["arithmetic-tensor.small-dual","arithmetic-tensor.complementary-rows","arithmetic-tensor.cloud-duality-distance"]
+  - id: arithmetic-tensor.strip-volume
+    name: "直交する帯の体積等式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（直交する帯の体積等式）"]
+    requires: ["arithmetic-tensor.complementary-rows","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.small-tensor-product
+    name: "小さい表示のテンソル積と交換則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（小さい表示のテンソル積と交換則）"]
+    requires: ["arithmetic-tensor.strip-volume","arithmetic-tensor.relative-law"]
+  - id: arithmetic-tensor.tensor-geodesic-box
+    name: "測地線の同時積と箱の半ノルム"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（測地線の同時積と箱の半ノルム）"]
+    requires: ["arithmetic-tensor.small-tensor-product","arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.tensor-center
+    name: "テンソル積距離と中心写像"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（テンソル積距離と中心写像）"]
+    requires: ["arithmetic-tensor.tensor-geodesic-box","arithmetic-tensor.small-tensor-product"]
