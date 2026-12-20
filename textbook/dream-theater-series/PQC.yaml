@@ -63,11 +63,11 @@ chapters:
     title: "CCA KEMとFujisaki–Okamoto変換"
   - id: PQC15
     path: textbook/volumes/dream_thater/計算系/PQC/PQC15
-    status: planned
+    status: completed
     title: "ML-KEM"
   - id: PQC16
     path: textbook/volumes/dream_thater/計算系/PQC/PQC16
-    status: planned
+    status: completed
     title: "格子署名とML-DSA"
   - id: PQC17
     path: textbook/volumes/dream_thater/計算系/PQC/PQC17

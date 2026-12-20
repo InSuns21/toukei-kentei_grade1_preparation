@@ -15,3 +15,5 @@
 12. [PQC12 Ring-LWE・Module-LWE](textbook/volumes/dream_thater/計算系/PQC/PQC12/index.md)
 13. [PQC13 NTRUと多項式演算](textbook/volumes/dream_thater/計算系/PQC/PQC13/index.md)
 14. [PQC14 CCA KEMとFujisaki–Okamoto変換](textbook/volumes/dream_thater/計算系/PQC/PQC14/index.md)
+15. [PQC15 ML-KEM](textbook/volumes/dream_thater/計算系/PQC/PQC15/index.md)
+16. [PQC16 格子署名とML-DSA](textbook/volumes/dream_thater/計算系/PQC/PQC16/index.md)
