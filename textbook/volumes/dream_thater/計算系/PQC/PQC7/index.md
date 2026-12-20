@@ -205,7 +205,7 @@ $$
 
 有限集合 $F=\{x\in L:\|x-c\|\le t\}$ が空でないとします。[格子の有界集合内での有限性](../PQC2/index.md#thm-pqc2-discrete)から $F$ は有限です。実装するには $\|B^{-1}\|_{\rm op}(\|c\|+t)$ 以下の長さの整数座標を列挙し、距離で絞ります。
 
-二つの確率分布 $P,Q$ の全変動距離を $\frac12\sum_x|P(x)-Q(x)|$ とします。$P$ を元の分布、$Q$ を $F$ に条件付けた分布とし、$\delta=P(F^c)$ と置くと $x\in F$ では $Q(x)=P(x)/(1-\delta)$、外では0です。
+[MCR3の統計距離](../../MCR/MCR3/index.md#def-mcr3-statistical-distance)を可算集合上の分布へ拡張します。二つの確率分布 $P,Q$ の全変動距離を $\frac12\sum_x|P(x)-Q(x)|$ とします。$P$ を元の分布、$Q$ を $F$ に条件付けた分布とし、$\delta=P(F^c)$ と置くと $x\in F$ では $Q(x)=P(x)/(1-\delta)$、外では0です。 可算集合でも各項は $|P(x)-Q(x)|\le P(x)+Q(x)$ を満たし、右辺の総和は2なので絶対収束します。
 
 $$
 \sum_{x\in F}|Q(x)-P(x)|=\frac{\delta}{1-\delta}P(F)=\delta.
