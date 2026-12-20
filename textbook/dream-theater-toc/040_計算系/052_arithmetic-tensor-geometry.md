@@ -35,3 +35,5 @@
 32. [ATG32 得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復](textbook/volumes/dream_thater/計算系/ATG/ATG32/index.md)
 33. [ATG33 局所汎関数とテンソル積不等式：スカラー積公式への還元](textbook/volumes/dream_thater/計算系/ATG/ATG33/index.md)
 34. [ATG34 有界blockでのスペクトル比較：規格化した局所差の定義](textbook/volumes/dream_thater/計算系/ATG/ATG34/index.md)
+35. [ATG35 高さ評価と平方上の増幅：次数・誤差・高さのスケール](textbook/volumes/dream_thater/計算系/ATG/ATG35/index.md)
+36. [ATG36 保持点上の比較と写像のlift：不要因子の除去条件](textbook/volumes/dream_thater/計算系/ATG/ATG36/index.md)
