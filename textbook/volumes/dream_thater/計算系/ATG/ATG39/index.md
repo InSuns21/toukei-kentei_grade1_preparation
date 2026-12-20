@@ -2,7 +2,7 @@
 
 前講の [局所汎関数の同時選択と直和則](../ATG38/index.md#thm-atg38-selection) は有限地点集合と数体係数で成立しました。複素係数の正則な変形を測るには、任意の地点配置で同じ法則を使え、係数の極限を取れる必要があります。本講ではその拡張を行い、円板内の値を境界から評価します。
 
-一次資料：[Adelic comparison for tensors and Hodge filtrations, A.9](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L1839-L1901)。総虚数体 $K$、固定 $\lambda>0$、[極小平面の幾何汎関数](../ATG34/index.md#thm-atg34-plane) $H$ を用います。$F_v$ と $W(S),s_w$ は [局所係数ノルム](../ATG33/index.md#def-atg33-height) と [幾何汎関数・局所汎関数](../ATG33/index.md#def-atg33-functional) の規約です。全対数は自然対数です。
+一次資料：[Adelic comparison for tensors and Hodge filtrations, A.9](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L1839-L1901)。総虚体 $K$、固定 $\lambda>0$、[極小平面の幾何汎関数](../ATG34/index.md#thm-atg34-plane) $H$ を用います。$F_v$ と $W(S),s_w$ は [局所係数ノルム](../ATG33/index.md#def-atg33-height) と [幾何汎関数・局所汎関数](../ATG33/index.md#def-atg33-functional) の規約です。全対数は自然対数です。
 
 ## 1. 指数に戻して零まで連続にする
 
@@ -49,7 +49,7 @@ $$
 
 非零テンソル $T$ の係数 $t_J\ne0$ を一つ取ります。座標射影は幾何値を増やさずノルム1なので [継承不等式](../ATG38/index.md#def-atg38-inherited-bound) から $P(T_k)\ge\lambda\ln|(T_k)_J|_v$。指数の極限は $|t_J|_v^{\lambda/w}>0$ 以上です。よって対数を取って有限な $P(T)$ を復元できます。零へ近づくと指数は0へ収束するので値は $-\infty$ に近づきます。
 
-積・直和・固定線形写像・スカラー倍の係数は入力係数に連続です。指数形式で等式・不等式を極限へ渡せます。例えば $P(A\otimes B)=P(A)+P(B)$ は指数では積の等式です。直和の尺度が0なら最大値を取る演算の連続性を使います。
+積・直和・固定線形写像・スカラー倍の係数は入力係数に連続です。各形式で共通の正の指数尺度を選び、指数形式で等式・不等式を極限へ渡せます。例えば $P(A\otimes B)=P(A)+P(B)$ は指数では積の等式です。直和の尺度が0なら最大値を取る演算の連続性を使います。
 
 同一点の写像 $L$ が $K_v$ 係数の場合、行列を $K$ 係数の $L_j$ で近似します。各 $L_j$ は幾何値を増やさず、任意の補助脚を含む入力 $T$ に対し $P(L_j T)\le P(T)+\lambda\ln\|L_j\|_v$。有限次元では行列成分の収束から作用素ノルムも収束します（無限素点では差のFrobeniusノルム、有限素点では最大成分で抑えられます）。指数化して極限を取れば $P(LT)\le P(T)+\lambda\ln\|L\|_v$ です。零写像・零入力でも指数形式は成立します。
 <!-- proof-end -->
@@ -118,7 +118,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（全平面上の定常な同時選択）**
 >
-> 総虚数体 $K$、[極小平面の幾何汎関数](../ATG34/index.md#thm-atg34-plane) $H$ と任意の $\lambda>0$ に対し、各素点 $v$ で全平面上の $K_v$ 係数テンソルの局所汎関数の Radon 確率分布 $\mu_v$ を選べる。その支持上で [幾何汎関数と局所汎関数の演算則](../ATG33/index.md#def-atg33-functional)、[継承不等式](../ATG38/index.md#def-atg38-inherited-bound)、[完備化への連続拡張](#thm-atg39-completion) と [使用地点に依存する和の上界](#thm-atg39-sum) が成立する。全ての $a\in\mathbb R^2$ で $(\tau_a)_*\mu_v=\mu_v$ であり、任意の非零 $K$ テンソル $T$ で
+> 総虚体 $K$、[極小平面の幾何汎関数](../ATG34/index.md#thm-atg34-plane) $H$ と任意の $\lambda>0$ に対し、各素点 $v$ で全平面上の $K_v$ 係数テンソルの局所汎関数の Radon 確率分布 $\mu_v$ を選べる。その支持上で [幾何汎関数と局所汎関数の演算則](../ATG33/index.md#def-atg33-functional)、[継承不等式](../ATG38/index.md#def-atg38-inherited-bound)、[完備化への連続拡張](#thm-atg39-completion) と [使用地点に依存する和の上界](#thm-atg39-sum) が成立する。全ての $a\in\mathbb R^2$ で $(\tau_a)_*\mu_v=\mu_v$ であり、任意の非零 $K$ テンソル $T$ で
 
 $$
 P_v(T)\le H(T)+\lambda\ln F_v(T),
@@ -179,7 +179,7 @@ $$
 
 ## 4. 正則な係数変化を円板境界から評価する
 
-無限素点では総虚数体の仮定から $K_v=\mathbb C$ です。局所汎関数を正則な係数の変化に適用すると、円板の中心の値が境界の平均以下になることを示します。複素直線へ制限したときのこの性質が多重劣調和性です。ここでは有限次元の係数空間で扱います。
+無限素点では総虚体の仮定から $K_v=\mathbb C$ です。局所汎関数を正則な係数の変化に適用すると、円板の中心の値が境界の平均以下になることを示します。複素直線へ制限したときのこの性質が多重劣調和性です。ここでは有限次元の係数空間で扱います。
 
 <a id="def-atg39-psh"></a>
 
@@ -391,7 +391,7 @@ $K_v$ 上の非零テンソルの一つの係数が絶対値 $1/4$、$w=4,\lambd
 
 **問題**
 
-正則族 $T(z)$ に対し境界上の $P(T(e^{it}))\le h(e^{it})=2+3\cos t$ が分かっている。単なる境界最大値からの上界と、調和補正を使った上界を比較し、補正のスカラーを構成する。
+閉単位円板の近傍で正則な族 $T(z)$ に対し境界上の $P(T(e^{it}))\le h(e^{it})=2+3\cos t$ が分かっている。単なる境界最大値からの上界と、調和補正を使った上界を比較し、補正のスカラーを構成する。
 
 <!-- solution-start -->
 **詳細解答**

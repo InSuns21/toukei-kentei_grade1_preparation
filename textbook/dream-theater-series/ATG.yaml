@@ -158,11 +158,11 @@ chapters:
     title: "局所汎関数の包絡：積不等式と共有ラベルの評価"
   - id: ATG39
     path: textbook/volumes/dream_thater/計算系/ATG/ATG39
-    status: planned
+    status: completed
     title: "連続性・定常性・多重劣調和性：適用する解析定理を明示"
   - id: ATG40
     path: textbook/volumes/dream_thater/計算系/ATG/ATG40
-    status: planned
+    status: completed
     title: "Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理"
   - id: ATG41
     path: textbook/volumes/dream_thater/計算系/ATG/ATG41
