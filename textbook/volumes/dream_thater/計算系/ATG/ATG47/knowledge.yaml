@@ -1,0 +1,48 @@
+chapter: ATG47
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG46","ATG43","ATG42","ATG41","ATG39","CA8","CA6","CM2-06"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.array-amplification
+    name: "配列の増幅"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（配列の増幅）"]
+    requires: ["arithmetic-tensor.small-presentation","arithmetic-tensor.tag-volume"]
+  - id: arithmetic-tensor.interleaving-distance
+    name: "挟み込み距離"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（挟み込み距離）"]
+    requires: ["arithmetic-tensor.relative-law","arithmetic-tensor.cloud-distance"]
+  - id: arithmetic-tensor.holomorphic-output-family
+    name: "正則出力族"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（正則出力族）"]
+    requires: ["arithmetic-tensor.pp-volume","arithmetic-tensor.row-volume-rule"]
+  - id: arithmetic-tensor.array-isometry
+    name: "配列増幅の等長性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（配列増幅の等長性）"]
+    requires: ["arithmetic-tensor.array-amplification","arithmetic-tensor.relative-tail"]
+  - id: arithmetic-tensor.bounded-array-gap
+    name: "有界配列の差の評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有界配列の差の評価）"]
+    requires: ["arithmetic-tensor.interleaving-distance","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.holomorphic-output-maximum
+    name: "正則出力の劣調和比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（正則出力の劣調和比較）"]
+    requires: ["arithmetic-tensor.holomorphic-output-family","arithmetic-tensor.small-tensor-product","arithmetic-tensor.psh-family"]
+  - id: arithmetic-tensor.sequential-boundary-comparison
+    name: "境界列による一様比較"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（境界列による一様比較）"]
+    requires: ["arithmetic-tensor.holomorphic-output-maximum"]
