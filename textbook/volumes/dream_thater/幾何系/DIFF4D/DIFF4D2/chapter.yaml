@@ -1,0 +1,29 @@
+id: DIFF4D2
+title: "Spin・Spinᶜ構造・行列式線束・Clifford作用"
+volume: foundations
+status: supplementary
+prerequisites: [DIFF4D1, GBG30, TOP4D3]
+official_scope: []
+learning_objectives:
+  - Spinᶜ群と二つの射影の核を商群から計算できる
+  - Spinᶜ構造と行列式線束の貼り合わせを説明できる
+  - 第二Stiefel–Whitney類の整数持ち上げ条件を遷移関数から証明できる
+  - 半スピン表現とClifford作用の枠独立性および自己双対2形式の作用を検算できる
+definitions:
+  - { id: DIFF4D2-DEF-01, name: "Spinᶜ群" }
+  - { id: DIFF4D2-DEF-02, name: "Spinᶜ構造" }
+  - { id: DIFF4D2-DEF-03, name: "Spinᶜの行列式線束" }
+  - { id: DIFF4D2-DEF-04, name: "Spinᶜ半スピノル束" }
+  - { id: DIFF4D2-DEF-05, name: "SpinᶜスピノルへのClifford作用" }
+theorems:
+  - { id: DIFF4D2-PROP-01, name: "Spinᶜの二重被覆" }
+  - { id: DIFF4D2-THM-01, name: "Spinᶜ構造の整数持ち上げ条件" }
+  - { id: DIFF4D2-PROP-02, name: "Spinᶜ半スピン表現と行列式" }
+  - { id: DIFF4D2-PROP-03, name: "Clifford作用の関係と枠独立性" }
+  - { id: DIFF4D2-PROP-04, name: "自己双対2形式と半スピノル" }
+canonical_examples: [Euclid4空間, 複素射影平面, 4次元球面, 四元数行列]
+problem_patterns: [DIFF4D2-A1, DIFF4D2-A2, DIFF4D2-A3, DIFF4D2-A4, DIFF4D2-B1, DIFF4D2-B2, DIFF4D2-B3, DIFF4D2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 7, exercises: 4, review: 2 }

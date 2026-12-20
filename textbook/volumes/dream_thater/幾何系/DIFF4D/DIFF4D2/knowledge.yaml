@@ -1,0 +1,56 @@
+chapter: DIFF4D2
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D1, GBG30, TOP4D3]
+forward_references: []
+concepts:
+  - id: diff4d.spinc-group
+    name: "Spinᶜ群"
+    kind: definition
+    introduction: formal
+    requires: [gauge.spin-structure]
+  - id: diff4d.spinc-double-cover
+    name: "Spinᶜの二重被覆"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-group]
+  - id: diff4d.spinc-structure
+    name: "Spinᶜ構造"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-group, gauge.oriented-orthonormal-frame-bundle, gauge.principal-bundle]
+  - id: diff4d.spinc-determinant-line
+    name: "Spinᶜの行列式線束"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-structure, gauge.associated-vector-bundle]
+  - id: diff4d.spinc-integral-lift
+    name: "Spinᶜ構造の整数持ち上げ条件"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.spinc-determinant-line, diff4d.spinc-double-cover, gauge.second-stiefel-whitney-class, gauge.spin-lift-sign-cocycle, gauge.smooth-gluing-theorem]
+  - id: diff4d.spinc-half-spin-representations
+    name: "Spinᶜ半スピン表現と行列式"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-group]
+  - id: diff4d.spinc-half-spin-bundles
+    name: "Spinᶜ半スピノル束"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-half-spin-representations, diff4d.spinc-structure, gauge.associated-vector-bundle]
+  - id: diff4d.spinc-clifford-action
+    name: "SpinᶜスピノルへのClifford作用"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-half-spin-bundles, gauge.twisted-spinor-bundle]
+  - id: diff4d.spinc-clifford-relations
+    name: "Clifford作用の関係と枠独立性"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-clifford-action, diff4d.spinc-half-spin-representations]
+  - id: diff4d.spinc-self-dual-action
+    name: "自己双対2形式と半スピノル"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-clifford-relations, diff4d.dual-two-form-splitting]

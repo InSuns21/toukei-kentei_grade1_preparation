@@ -1,6 +1,6 @@
 # DREAM THEATER — DIFF4D — 滑らかな4次元多様体とゲージ理論（20講）
 
-2026-11-29 分冊・詳細設計。設計済・未着手。元の[一般化Poincaré横断ルート](DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。実装中（DIFF4D1–2）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
@@ -51,12 +51,12 @@
 
 ## 5. DIFF4D20の2026年12月研究接続
 
-2026-12-13 改訂。[SURGの研究更新](../plans_progress/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)を資料台帳として共有する。20講の構成・IDは維持する。
+2026-12-13 改訂。[SURGの研究更新](../plan_done/DREAM_THEATER_HIGH_DIMENSIONAL_SURGERY_PLAN.md#5-4次元への境界と2026年12月の研究更新)を資料台帳として共有する。20講の構成・IDは維持する。
 
 - 閉滑らかなホモトピー4球面Xについて、ホモトピー不変性からb1=b2=b2+=0、Euler標数2、signature 0、H²(X;Z)=0を導く。Spin^c構造のc1=0と通常のSW期待次元−1の計算をDIFF4D13から再現する。b2+>1を必要とする不変性・消滅定理を無条件に流用しない。これらの数値だけで標準球面との微分同相も非微分同相も決まらない。
 - OpenAIのトーラス充填と非可換モノポール計数によるLean存在証明は、通常のU(1) Seiberg–Witten不変量とは区別する。対象の構成、ホモトピー球面の判定、微分同相で保存される障害、標準球面との比較を別々の証明責務として整理する。Anthropic系の形式証明は同一の論文の形式化として扱わず、定理文・仮定・使用する不変量を比較する。
 - Khovanovホモロジー側のアプローチは、[Morrison–Walker–Wedrichの基礎論文](https://arxiv.org/abs/1907.12194)と[4次元ハンドル分解に関するManolescu–Walker–Wedrichの論文](https://www.sciencedirect.com/science/article/pii/S0001870823002141)を入口とする。定義・不変性・具体計算の証明責務を列挙し、ゲージ理論の証明と混同しない。
-- 本講は既存理論で再現可能な計算と新手法への見取り図までを必修とする。非可換モノポールの解析的構成、量子トポロジーの基礎、原論文全証明の数学的再構成およびLean依存監査は、独立した研究講読 [E4S](DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）に委ねる。未確認の新定理を既存章の証明に使わない。
+- 本講は既存理論で再現可能な計算と新手法への見取り図までを必修とする。非可換モノポールの解析的構成、量子トポロジーの基礎、原論文全証明の数学的再構成およびLean依存監査は、独立した研究講読 [E4S](../plans/DREAM_THEATER_EXOTIC_FOUR_SPHERE_PROOF_STUDY_PLAN.md)（34講設計案）に委ねる。未確認の新定理を既存章の証明に使わない。
 
 ## 完成判定と執筆時の検証
 

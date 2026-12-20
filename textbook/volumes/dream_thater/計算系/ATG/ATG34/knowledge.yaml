@@ -1,0 +1,42 @@
+chapter: ATG34
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG33","ATG9","ATG10","ATG11","ATG26","TSP12","MMX10"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.blocked-comparison
+    name: "有界ブロック比較"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有界ブロック比較）"]
+    requires: ["arithmetic-tensor.modular-order"]
+  - id: arithmetic-tensor.blocked-semiring-order
+    name: "有界ブロック比較の半環前順序性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有界ブロック比較の半環前順序性）"]
+    requires: ["arithmetic-tensor.blocked-comparison","arithmetic-tensor.semiring-order","arithmetic-tensor.map-loss"]
+  - id: arithmetic-tensor.blocked-spectral-point
+    name: "ブロック比較に単調なスペクトル点"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（ブロック比較に単調なスペクトル点）"]
+    requires: ["arithmetic-tensor.blocked-semiring-order","tensor.spectral-point"]
+  - id: arithmetic-tensor.blocked-duality-extension
+    name: "有界ブロック比較のスペクトル双対性と体拡大"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有界ブロック比較のスペクトル双対性と体拡大）"]
+    requires: ["arithmetic-tensor.blocked-spectral-point","tensor.strassen-duality","arithmetic-tensor.modular-duality"]
+  - id: arithmetic-tensor.blocked-minimal-plane
+    name: "有界ブロック比較を保つ測地拡張と極小平面"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有界ブロック比較を保つ測地拡張と極小平面）"]
+    requires: ["arithmetic-tensor.blocked-duality-extension","arithmetic-tensor.geodesic","arithmetic-tensor.all-modular-flats","matrix-exponent.homogenize"]
+  - id: arithmetic-tensor.normalized-local-gap
+    name: "冪当たりの局所比較差"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（冪当たりの局所比較差）"]
+    requires: ["arithmetic-tensor.adelic-local-gap"]

@@ -1,0 +1,24 @@
+id: DIFF4D1
+title: "4次元Hodge星・自己双対／反自己双対2形式"
+volume: foundations
+status: supplementary
+prerequisites: [TOP4D1, GA6, GBG27, ATOP41]
+official_scope: []
+learning_objectives:
+  - 4次元のHodge星の符号と正負の射影を基底で計算できる
+  - 2形式の自己双対直交分解と外積の符号公式を証明できる
+  - 星が調和2形式を保つことを余微分の式から導ける
+  - 調和代表と交叉形式を結び付け正負のBetti数を計算できる
+definitions:
+  - { id: DIFF4D1-DEF-01, name: "自己双対・反自己双対2形式" }
+theorems:
+  - { id: DIFF4D1-PROP-01, name: "2形式の自己双対直交分解" }
+  - { id: DIFF4D1-PROP-02, name: "2形式の外積と正負成分" }
+  - { id: DIFF4D1-PROP-03, name: "調和2形式の自己双対分解" }
+  - { id: DIFF4D1-THM-01, name: "調和2形式と交叉形式の慣性指数" }
+canonical_examples: [Euclid4空間, 平坦4次元トーラス, 複素射影平面]
+problem_patterns: [DIFF4D1-A1, DIFF4D1-A2, DIFF4D1-A3, DIFF4D1-A4, DIFF4D1-B1, DIFF4D1-B2, DIFF4D1-B3, DIFF4D1-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

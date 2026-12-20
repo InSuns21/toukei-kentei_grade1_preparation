@@ -1,0 +1,26 @@
+chapter: DIOG19
+scope: dream-theater
+coverage: complete
+prerequisites: [DIOG18, AG3-11, AG2-09]
+forward_references: []
+concepts:
+  - id: diophantine-geometry.log-canonical
+    name: "対数標準因子"
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.rational-one-form-divisor, algebraic-geometry.divisor-line-bundle]
+  - id: diophantine-geometry.big
+    name: "巨大な可逆層"
+    kind: definition
+    introduction: formal
+    requires: [algebraic-geometry.invertible-sheaf, algebraic-geometry.pn-od-sections]
+  - id: diophantine-geometry.curve-positivity
+    name: "曲線の対数標準次数と正値性"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.log-canonical, diophantine-geometry.big, algebraic-geometry.curve-genus]
+  - id: diophantine-geometry.projective-positivity
+    name: "射影空間の対数標準束と正値性"
+    kind: theorem
+    introduction: formal
+    requires: [diophantine-geometry.log-canonical, diophantine-geometry.big, algebraic-geometry.projective-canonical-formula]

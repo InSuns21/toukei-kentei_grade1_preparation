@@ -33,3 +33,5 @@
 30. [ATG30 行列積の多項式証明書：回路・重み付きrouting・退化による正しい遷移の選択](textbook/volumes/dream_thater/計算系/ATG/ATG30/index.md)
 31. [ATG31 可換codeテンソル：Gaussian cut公式・押出しと射影順序](textbook/volumes/dream_thater/計算系/ATG/ATG31/index.md)
 32. [ATG32 得点付き外積：列の劣モジュラ性・rank-oneのlogistic則・基底最大値の回復](textbook/volumes/dream_thater/計算系/ATG/ATG32/index.md)
+33. [ATG33 局所汎関数とテンソル積不等式：スカラー積公式への還元](textbook/volumes/dream_thater/計算系/ATG/ATG33/index.md)
+34. [ATG34 有界blockでのスペクトル比較：規格化した局所差の定義](textbook/volumes/dream_thater/計算系/ATG/ATG34/index.md)

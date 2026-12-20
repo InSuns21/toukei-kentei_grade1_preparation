@@ -31,7 +31,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog18-truncated-counting -->
-**定義の確認**：$F=\mathbb Q$、$S=\{\infty\}$、$G=Y$、$P=[1:72]$ とします。$G(P)\ne0$、$72=2^3 3^2$ なので $i_2=3,i_3=2$、他は0です。剰余体の濃度は2と3で次数は1。切断すると $N^{(1)}=\log_2 2+\log_2 3=\log_2 6$ です。通常の $N=\log_2 72$ とは異なります。
+**定義の確認**：$F=\mathbb Q$、$S=\{\infty\}$、$G=Y$、$P=[1:72]$ とします。$G(P)\ne0$ であり、座標1がすべての有限素点で単元なので、[接触重複度の定義](../DIOG17/index.md#def-diog17-local-contact) ではそのまま $G(1,72)=72$ を評価できます。$72=2^3 3^2$ なので $i_2=3,i_3=2$、他は0です。剰余体の濃度は2と3で次数は1。切断すると $N^{(1)}=\log_2 2+\log_2 3=\log_2 6$ です。通常の $N=\log_2 72$ とは異なります。
 <!-- definition-example-end -->
 
 <a id="prop-diog18-truncation"></a>
@@ -68,7 +68,7 @@ $$
 
 ## 2. 定義体を拡大すると何が変わるか
 
-$E/F$ を有限拡大とし、$u$ を $v$ の上の素点とします。相対分岐指数 $e(u/v)$ は $F$ の一様化元を $E$ の規格化付値で測った値です。相対剰余次数 $f(u/v)$ は剰余体の拡大次数です。
+$E/F$ を有限拡大とし、$u$ を $v$ の上の有限素点とします。[局所拡大の分岐指数・剰余次数](../../ANF/ANF11/index.md#def-anf11-e-f) を相対拡大 $E_u/F_v$ に適用します。相対分岐指数 $e(u/v)$ は $F_v$ の一様化元を $E_u$ の整数値付値で測った値です。相対剰余次数 $f(u/v)=[\kappa_u:\kappa_v]$ は剰余体の拡大次数です。
 
 有理素数 $p$ に対する分岐指数を $e_u,e_v$、剰余次数を $f_u,f_v$ とします。$F$ の一様化元の付値が $e(u/v)$ 倍になるので、分岐指数は
 
@@ -82,7 +82,7 @@ $$
 f_u=f(u/v)f_v
 $$
 
-です。したがって局所次数は
+です。[局所重みの定義](../DIOG1/index.md#def-diog1-place-weight) で用いる局所次数を $n_v=e_v f_v$、$n_u=e_u f_u$ とすると
 
 $$
 n_u=e_u f_u=e(u/v)f(u/v)n_v.
@@ -113,7 +113,11 @@ $$
 <!-- proof-start -->
 ### 証明
 
-絶対値は延長されるので $F$ で選んだ最大座標は $E$ でも最大です。$G(z)\in F^\times$ に対し $\operatorname{ord}_u(G(z))=e(u/v)\operatorname{ord}_v(G(z))$。よって $i_u=e(u/v)i_v$ で、$i_u>0$ と $i_v>0$ は同値です。剰余体の濃度は $|\kappa_u|=|\kappa_v|^{f(u/v)}$ です。
+絶対値は延長されるので $F$ で選んだ最大座標は $E$ でも最大です。$G(z)\in F^\times$ を $\pi_v^r a$（$r=\operatorname{ord}_v(G(z))$、$a$ は局所単元）と書きます。$a$ は拡大後も単元であり、$\operatorname{ord}_u(\pi_v)=e(u/v)$ なので
+$$
+\operatorname{ord}_u(G(z))=r e(u/v)=e(u/v)\operatorname{ord}_v(G(z)).
+$$
+よって $i_u=e(u/v)i_v$ で、$i_u>0$ と $i_v>0$ は同値です。剰余体の濃度は $|\kappa_u|=|\kappa_v|^{f(u/v)}$ です。
 
 $i_v>0$ の素点一つについて、$E$ での寄与の和は
 
@@ -141,7 +145,7 @@ $$
 
 相対拡大 $F/K$ の場合、整数環が大域的に自由加群とは限りません。そこで各有限素点 $v$ の完備化 $F_v$ と、その下の素点 $q$ の $K_q$ を用います。
 
-跡 $\operatorname{Tr}_{F_v/K_q}$ は、元による乗法を $K_q$ 線形写像として見たトレースです。局所整数環を $A=\mathcal O_{K_q}, B=\mathcal O_{F_v}$ とします。
+[体の跡](../../ANF/ANF1/index.md#def-anf1-trace-pairing) $\operatorname{Tr}_{F_v/K_q}$ は、元による乗法を $K_q$ 線形写像として見たトレースです。局所整数環を $A=\mathcal O_{K_q}, B=\mathcal O_{F_v}$ とします。
 
 既習の [余異なる・異なる](../../ANF/ANF11/index.md#def-anf11-codifferent) をこの相対拡大に適用します。
 
@@ -159,7 +163,11 @@ $A$ は離散付値環なのでその部分加群は有限自由で、冪基底�
 
 $B^\vee$ は非退化な跡形式に関する双対加群であり、$B$ を掛けても閉じています。実際、$x\in B^\vee,b,b'\in B$ なら $\operatorname{Tr}(xb b')\in A$ です。有限生成で分母を払えるので、非零分数イデアルです。
 
-実際、$B$ の $A$ 基底で跡行列を取ればその逆行列で跡に関する双対加群を記述できます。$B$ の元同士の積は整で、跡も $A$ に入るので $B\subseteq B^\vee$。
+実際、$B$ の $A$ 基底を $b_1,\ldots,b_r$ とし、$r=[F_v:K_q]$、跡行列を $T_{ij}=\operatorname{Tr}_{F_v/K_q}(b_i b_j)$ とします。任意の $x=\sum_j x_j b_j$（$x_j\in K_q$）が跡双対に入るためには、各基底元 $b_i$ との積の跡が $A$ に入れば十分です。跡の線形性から
+$$
+\operatorname{Tr}_{F_v/K_q}(b_i x)=\sum_{j=1}^r T_{ij}x_j.
+$$
+係数列を $\boldsymbol x=(x_1,\ldots,x_r)^{\mathsf T}$ とすると、条件は $T\boldsymbol x\in A^r$ です。非退化な跡形式により $T$ は可逆なので、双対加群の係数全体は $T^{-1}A^r$ となります。$B$ の元同士の積は整で、[整元の跡](../../ANF/ANF1/index.md#lem-anf1-integral-trace) と同じ理由でその跡も $A$ に入るので $B\subseteq B^\vee$ です。
 
 従って逆イデアル $\mathfrak D_{v/q}$ は整イデアルであり、$B$ は離散付値環なので $\mathfrak D_{v/q}=\mathfrak m_v^{d_v}$ と書けます。$d_v\ge0$ を異なる指数とします。
 
@@ -218,11 +226,22 @@ $$
 <!-- definition-example-start: def-diog18-relative-different -->
 **定義の確認**：$F=\mathbb Q(\sqrt5)$、$K=\mathbb Q$ とします。[二次体の整数環](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) から $\theta=(1+\sqrt5)/2$ の冪基底が整数基底です。
 
-最小多項式は $T^2-T-1$、微分は $2T-1$ なので $\theta$ で $\sqrt5$。各完備化で [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を適用します。
+まず整数基底 $(1,\theta)$ に関する [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) を計算します。$\theta$ の共役は $1-\theta$ なので跡は1、$\theta^2=\theta+1$ なので跡は3です。従って跡行列とその行列式は
 
-5以外では $\sqrt5$ は単元、5では一つの分岐素点で付値1、剰余体は $\mathbb F_5$。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。
+$$
+\begin{pmatrix}2&1\\1&3\end{pmatrix},
+\qquad \Delta_F=2\cdot3-1^2=5.
+$$
 
-整数基底の跡行列は $\operatorname{Tr}(1)=2,\operatorname{Tr}(\theta)=1,\operatorname{Tr}(\theta^2)=3$ より行列式 $6-1=5$。根判別式は $\sqrt5$ です。
+これは整数基底の行列式なので [数体の判別式](../../ANF/ANF2/index.md#def-anf2-field-discriminant) そのものです。根判別式は $\sqrt5$ です。
+
+5以外の素数ではこの跡行列の行列式5が単元なので、先ほどの跡双対の判定により各局所整数環は自身の双対となり、異なる指数は0です。
+
+[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) では5は一つの素点 $v$ に分岐し、$e=2,f=1$ です。従って $F_v/\mathbb Q_5$ は次数2であり、整数環は $\mathbb Z_5[\theta]$ です。
+
+$\theta$ の最小多項式を $g(T)=T^2-T-1$ と書きます。ここで $T$ は多項式の変数であり、$g'(T)=dg/dT=2T-1$ はその形式微分です。$\theta$ を代入すると $g'(\theta)=2\theta-1=\sqrt5$ となります。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) の仮定を満たすので、異なるは $(\sqrt5)$ です。
+
+その整数値付値は $2\operatorname{ord}_v(\sqrt5)=\operatorname{ord}_v(5)=2$ より1で、剰余体は $\mathbb F_5$ です。従って相対異なるは5の上の素イデアル、相対判別式は $(5)$、$d_{\mathbb Q}(F)=\tfrac12\log_2 5$ です。根判別式から直接得た対数値とも一致します。
 <!-- definition-example-end -->
 
 ## 4. 根判別式と相対項の関係
@@ -281,7 +300,7 @@ $$
 
 次に $F/\mathbb Q$ の整数基底 $\omega_1,\ldots,\omega_n$ の跡行列 $T$ を取ります。
 
-$p$ 進整数環上で跡に関する双対加群の係数は $T^{-1}\mathbb Z_p^n$ なので、その元の格子 $\mathbb Z_p^n$ との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。理由は、離散付値環上で付値最小の非零成分を左上に移すと、それは全成分を割るので行・列の加減で同じ行と列の残りを零にできるからです。
+$p$ 進整数環上で跡に関する双対加群の係数は $T^{-1}\mathbb Z_p^n$ なので、元の格子 $\mathbb Z_p^n$（整数環の係数全体）との商の濃度は $p^{\operatorname{ord}_p(\det T)}$ です。理由は、離散付値環上で付値最小の非零成分を左上に移すと、それは全成分を割るので行・列の加減で同じ行と列の残りを零にできるからです。
 
 残った小行列にも繰り返せば対角化でき、単元倍で対角成分を $p^{a_i}$ にできます。基本変形は格子指数を変えず、各一次元の商は $p^{-a_i}\mathbb Z_p/\mathbb Z_p$ で濃度 $p^{a_i}$ です。行列式の付値は $\sum_i a_i$ なので主張の指数になります。
 
@@ -307,7 +326,30 @@ $$
 全体を $[F:\mathbb Q]$ で割れば定理が得られます。
 <!-- proof-end -->
 
-例えば $F=\mathbb Q(\sqrt2)$ の整数基底 $(1,\sqrt2)$ では跡行列の対角が2,4なので $\Delta_F=8$。2の上の素点で異なるは $(2\sqrt2)$、付値は $2+1=3$。
+例えば $F=\mathbb Q(\sqrt2)$ の [整数基底](../../ANF/ANF1/index.md#thm-anf1-quadratic-integers) は $(1,\sqrt2)$ です。共役を足して
+
+$$
+\operatorname{Tr}(1)=2,\qquad
+\operatorname{Tr}(\sqrt2)=0,\qquad
+\operatorname{Tr}(2)=4
+$$
+
+を得ます。従って跡行列は対角成分2,4の対角行列で、$\Delta_F=8$ です。
+
+[二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) より2の上の素点は一つで、$e=2,f=1$ です。その整数値付値について
+
+$$
+\operatorname{ord}_v(2)=2,\qquad
+2\operatorname{ord}_v(\sqrt2)=\operatorname{ord}_v(2)=2
+$$
+
+となります。局所次数は2、局所整数環は $\mathbb Z_2[\sqrt2]$ なので [単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を最小多項式 $T^2-2$ に適用できます。異なるは $(2\sqrt2)$ で、指数は
+
+$$
+d_v=\operatorname{ord}_v(2)+\operatorname{ord}_v(\sqrt2)=2+1=3
+$$
+
+です。
 
 従って $d_{\mathbb Q}(F)=3/2$ です。切断計数での重みの減少 $1-1/2$ と、異なるの寄与 $3/2$ は別の量です。[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) では、最小多項式の導関数に現れる係数の付値も寄与します。
 
@@ -358,7 +400,7 @@ $F$ の次数が4、有限素点の剰余体濃度が9、$i_v=2$ とするとき
 <!-- solution-start -->
 **詳細解答**
 
-通常は $2\log_2 9/4=\log_2 3$。切断後は $\log_2 9/4=(\log_2 3)/2$ です。整数付値を1で切ってから重みを掛けています。
+[有限素点の計数と整数模型](../DIOG17/index.md#prop-diog17-contact-formula) と [切断計数関数](#def-diog18-truncated-counting) により、通常は $2\log_2 9/4=\log_2 3$。切断後は $\log_2 9/4=(\log_2 3)/2$ です。整数付値を1で切ってから重みを掛けています。
 <!-- solution-end -->
 
 <a id="ex-diog18-a04"></a>
@@ -372,7 +414,7 @@ $F=\mathbb Q(i)$ の根判別式と $d_{\mathbb Q}(F)$ を整数基底 $(1,i)$ �
 <!-- solution-start -->
 **詳細解答**
 
-跡は $2,0,-2$ なので跡行列の対角は2と-2、行列式は-4。[根判別式の相対分解](#thm-diog18-discriminant) により $\operatorname{rd}(F)=4^{1/2}=2$、$d_{\mathbb Q}(F)=1$ です。
+$i$ の共役は $-i$ なので $\operatorname{Tr}(1)=2$、$\operatorname{Tr}(i)=0$、$\operatorname{Tr}(i^2)=-2$ です。[基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) より跡行列の対角は2と-2、非対角は0、行列式は-4です。[根判別式の相対分解](#thm-diog18-discriminant) により $\operatorname{rd}(F)=4^{1/2}=2$、$d_{\mathbb Q}(F)=1$ です。
 <!-- solution-end -->
 
 <a id="ex-diog18-b01"></a>
@@ -400,11 +442,11 @@ $F=\mathbb Q(\sqrt3)$ の整数基底 $(1,\sqrt3)$ から $\Delta_F$、根判別
 <!-- solution-start -->
 **詳細解答**
 
-跡行列の対角は2と6、行列式12です。整数基底であるため [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) が体の判別式になります。根判別式は $\sqrt{12}$、対数正規化判別式は $\tfrac12\log_2 12=1+\tfrac12\log_2 3$。
+$\sqrt3$ の共役は $-\sqrt3$ なので $\operatorname{Tr}(\sqrt3)=0$、$\operatorname{Tr}(1)=2$、$\operatorname{Tr}(3)=6$ です。跡行列は対角成分2,6の対角行列で、行列式は12です。整数基底であるため [基底の判別式](../../ANF/ANF2/index.md#def-anf2-basis-discriminant) が体の判別式になります。根判別式は $\sqrt{12}$、対数正規化判別式は $\tfrac12\log_2 12=1+\tfrac12\log_2 3$。
 
 2と3はいずれも [二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) により一つの素点に分岐し $e=2,f=1$ です。
 
-[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) から微分 $2\sqrt3$ の付値は2の上で $2+0=2$、3の上で $0+1=1$。他では単元です。
+[単項生成の整数環の異なる公式](../../ANF/ANF11/index.md#thm-anf11-monogenic-different) を最小多項式 $g(T)=T^2-3$ に適用すると、異なるは $g'(\sqrt3)=2\sqrt3$ で生成されます。2の上では $\operatorname{ord}_v(2)=2$、$\operatorname{ord}_v(\sqrt3)=0$、3の上では $\operatorname{ord}_v(2)=0$、$2\operatorname{ord}_v(\sqrt3)=\operatorname{ord}_v(3)=2$ です。従って異なる指数は2の上で $2+0=2$、3の上で $0+1=1$ です。他では単元です。
 <!-- solution-end -->
 
 <a id="ex-diog18-b03"></a>
@@ -432,7 +474,7 @@ $P=[1:8]$、$G=Y$、$S=\{\infty\}$ を $\mathbb Q$ と $E=\mathbb Q(\sqrt2)$ で
 <!-- solution-start -->
 **詳細解答**
 
-有理数体では $i_2=3$ なので $N=3,N^{(1)}=1$。$E$ では2の上の一素点が $e=2,f=1$ で、$i_v=6$、剰余体濃度2、次数2です。
+有理数体では $i_2=3$ なので $N=3,N^{(1)}=1$。$E$ では [二次体の分裂判定](../../ANF/ANF4/index.md#thm-anf4-quadratic-splitting) より2の上の一素点が $e=2,f=1$ です。[切断計数の定義体依存性](#thm-diog18-extension) の証明で示した付値の変換により $i_v=2\cdot3=6$、剰余体濃度2、次数2です。
 
 従って $N=6/2=3,N^{(1)}=1/2$。[根判別式の相対分解](#thm-diog18-discriminant) と整数基底 $(1,\sqrt2)$ の判別式8から $d_{\mathbb Q}(E)=\log_2 8/2=3/2$ です。
 
