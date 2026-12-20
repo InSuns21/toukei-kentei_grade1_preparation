@@ -6,8 +6,8 @@ chapter_root: textbook/volumes/dream_thater
 chapters:
   - { id: DIFF4D1, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D1, status: completed, title: "4次元Hodge星・自己双対／反自己双対2形式" }
   - { id: DIFF4D2, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D2, status: completed, title: "Spin・Spinᶜ構造・行列式線束・Clifford作用" }
-  - { id: DIFF4D3, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D3, status: planned, title: "Dirac作用素・Weitzenböck公式・指数定理の適用" }
-  - { id: DIFF4D4, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D4, status: planned, title: "Sobolev完備化・ゲージ群・slice・既約／可約接続" }
+  - { id: DIFF4D3, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D3, status: completed, title: "Dirac作用素・Weitzenböck公式・指数定理の適用" }
+  - { id: DIFF4D4, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D4, status: completed, title: "Sobolev完備化・ゲージ群・slice・既約／可約接続" }
   - { id: DIFF4D5, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D5, status: planned, title: "ASD方程式・Yang–Millsエネルギーと位相数（GBG27–28再利用）" }
   - { id: DIFF4D6, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D6, status: planned, title: "ASD変形複体・楕円性・仮想次元と指数" }
   - { id: DIFF4D7, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D7, status: planned, title: "Uhlenbeck局所ゲージ・エネルギー集中・bubbling" }

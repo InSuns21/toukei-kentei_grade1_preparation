@@ -1,0 +1,31 @@
+chapter: DIFF4D3
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D2, GA7, GA2]
+forward_references: []
+concepts:
+  - id: diff4d.spinc-dirac
+    name: "Spinᶜ Dirac作用素"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-half-spin-bundles, diff4d.spinc-clifford-relations, gauge.twisted-dirac-operator]
+  - id: diff4d.spinc-dirac-symbol
+    name: "Spinᶜ Dirac作用素の主記号と形式随伴"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.spinc-dirac, gauge.dirac-chirality-ellipticity]
+  - id: diff4d.spinc-weitzenbock
+    name: "Spinᶜ Weitzenböck公式"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.spinc-dirac-symbol, diff4d.spinc-self-dual-action, geometric-analysis.rough-laplacian]
+  - id: diff4d.spinc-dirac-index
+    name: "Spinᶜ Dirac作用素の複素指数"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.spinc-dirac, gauge.twisted-dirac-index]
+  - id: diff4d.spinc-index-formula
+    name: "4次元Spinᶜ Dirac指数公式"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.spinc-dirac-index, gauge.spin-dirac-index-theorem, top4d.manifold-signature]

@@ -21,4 +21,4 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（Euclid球に対する逐次最小値の体積評価）"]
-    requires: [post-quantum-cryptography.successive-minima-realization, diophantine.minkowski-convex-body-theorem, post-quantum-cryptography.lattice-covolume, linear.gram-schmidt, linear.determinant-multiplicativity]
+    requires: [post-quantum-cryptography.successive-minima-realization, diophantine.minkowski-convex-body-theorem, post-quantum-cryptography.lattice-covolume, linear.gram-schmidt-qr, linear.determinant-multiplicativity]
