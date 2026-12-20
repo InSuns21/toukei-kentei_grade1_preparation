@@ -29,10 +29,10 @@ concepts:
     introduction_aliases: ["定義（格子基底のサイズ簡約）"]
     requires: [post-quantum-cryptography.full-rank-lattice, linear.gram-schmidt]
   - id: post-quantum-cryptography.size-reduction-invariants
-    name: "整数係数によるサイズ簡約の保存量"
+    name: "サイズ簡約による格子と直交残差の不変性"
     kind: theorem
     introduction: formal
-    introduction_aliases: ["定理（整数係数によるサイズ簡約の保存量）"]
+    introduction_aliases: ["定理（サイズ簡約による格子と直交残差の不変性）"]
     requires: [post-quantum-cryptography.basis-size-reduction, post-quantum-cryptography.integer-basis-change, linear.orthogonal-projection]
   - id: post-quantum-cryptography.babai-nearest-plane
     name: "Babaiの最近平面法"

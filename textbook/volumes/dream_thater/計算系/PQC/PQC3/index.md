@@ -98,7 +98,7 @@ $$
 
 $V_0=\{0\}$ とします。$i-1<n$ 本まで選んだとき、格子基底の少なくとも一本 $b$ は $V_{i-1}$ の外にあります。半径 $\|b\|$ の球にある格子点は[有限性の定理](../PQC2/index.md#thm-pqc2-discrete)から有限個で、$b$ が候補なので空ではありません。この中で $V_{i-1}$ の外にある最短点 $v_i$ を選びます。球の外の点はそれより長いため全候補の最短点です。$v_i\ne0$ なので $r_i=\|v_i\|>0$。
 
-$V_{i-1}\subset V_i$ なので候補集合は縮小し、$r_i\le r_{i+1}$ です。$v_1,\ldots,v_i$ は独立で全て長さ $r_i$ 以下ですから、[逐次最小値の定義](#def-pqc3-successive-minima)より $\lambda_i\le r_i$ です。
+$V_{i-1}\subset V_i$ なので候補集合は縮小し、$r_i\le r_{i+1}$ です。$v_1,\ldots,v_i$ は独立で全て長さ $r_i$ 以下ですから、[格子の逐次最小値の定義](#def-pqc3-successive-minima)より $\lambda_i\le r_i$ です。
 
 逆に半径 $r$ の球が $i$ 本の独立な格子ベクトルを含むなら、次元 $i-1$ の $V_{i-1}$ に全ては入りません。その外にある一本 $x$ に対して、$v_i$ の選び方より $r_i\le\|x\|\le r$。すべてのそのような $r$ について成立するので $r_i\le\lambda_i$ です。よって $r_i=\lambda_i$。最後の主張も最短点の選び方そのものです。
 <!-- proof-end -->
@@ -237,7 +237,7 @@ $a>0$ とする。$\lambda_i(aL)=a\lambda_i(L)$ と $\operatorname{covol}(aL)=a^
 <!-- solution-start -->
 **詳細解答**
 
-写像 $x\mapsto ax$ は全単射で、長さを $a$ 倍し独立性を保存します。$aL\cap C_r=a(L\cap C_{r/a})$ なので[逐次最小値の定義](#def-pqc3-successive-minima)で半径の候補集合を $a$ 倍すると下限も $a$ 倍になります。基底は $aB$ で、行列式は各列から $a$ を出して $a^n\det B$。余体積は $a^nD$ です。
+写像 $x\mapsto ax$ は全単射で、長さを $a$ 倍し独立性を保存します。$aL\cap C_r=a(L\cap C_{r/a})$ なので[格子の逐次最小値の定義](#def-pqc3-successive-minima)で半径の候補集合を $a$ 倍すると下限も $a$ 倍になります。基底は $aB$ で、行列式は各列から $a$ を出して $a^n\det B$。余体積は $a^nD$ です。
 <!-- solution-end -->
 
 <a id="pqc3-b01"></a>
@@ -293,7 +293,7 @@ $$
 
 $L=\operatorname{diag}(1,3)\mathbb Z^2$ では余体積3です。非零点の長さは1以上で $(1,0)$ が実現し、縦座標が非零なら長さ3以上です。$(0,3)$ が独立な二本目なので $\lambda_2=3$ で下界を実現します。
 
-一般の格子で長さ1の最短点 $v_1$ を選びます。もし直線 $\mathbb Rv_1$ の外に長さ $\lambda_2$ 未満の点 $x$ があるなら、$v_1,x$ は独立です。上で $\lambda_2\ge3>1$ と分かったので半径 $\max(1,\|x\|)<\lambda_2$ に独立な二本が入ることになり、[逐次最小値の定義](#def-pqc3-successive-minima)に矛盾します。
+一般の格子で長さ1の最短点 $v_1$ を選びます。もし直線 $\mathbb Rv_1$ の外に長さ $\lambda_2$ 未満の点 $x$ があるなら、$v_1,x$ は独立です。上で $\lambda_2\ge3>1$ と分かったので半径 $\max(1,\|x\|)<\lambda_2$ に独立な二本が入ることになり、[格子の逐次最小値の定義](#def-pqc3-successive-minima)に矛盾します。
 <!-- solution-end -->
 
 ## 5. 参考文献
