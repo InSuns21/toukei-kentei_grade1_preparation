@@ -1,0 +1,15 @@
+id: "ATX5"
+title: "tapと有限切断"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["tapの座標操作と凸包内の自由なコピーを説明する","無限脚の減衰条件と切断値・同時整制限を確認する","混合補題から通常のtap増分上界を証明する","sector幅を背面点の通常幅の差として取り出しcontextと値の型を定める"]
+definitions: [{"id":"ATX5-DEF-01","name":"tap"},{"id":"ATX5-DEF-02","name":"無限脚と切断値"},{"id":"ATX5-DEF-03","name":"同時整制限"},{"id":"ATX5-DEF-04","name":"sectorと背面錐"},{"id":"ATX5-DEF-05","name":"contextと分離tap"},{"id":"ATX5-DEF-06","name":"context内の値の型"}]
+theorems: [{"id":"ATX5-LEM-01","name":"tapの混合"},{"id":"ATX5-PROP-01","name":"通常のtap増分上界"},{"id":"ATX5-PROP-02","name":"背面記録による幅の極限"}]
+canonical_examples: ["相殺とtap","2進冪の無限脚","背面錐の端点","加法群の分離tap"]
+problem_patterns: ["ATX5-A01","ATX5-A02","ATX5-A03","ATX5-A04","ATX5-B01","ATX5-B02","ATX5-B03","ATX5-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":10,"exercises":6,"review":4}

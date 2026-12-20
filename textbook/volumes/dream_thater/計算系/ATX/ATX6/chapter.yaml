@@ -1,0 +1,15 @@
+id: "ATX6"
+title: "錐値とエントロピー"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX5","ATX4","ATX3","ATX2","ATX1","F0-00D2B"]
+official_scope: []
+learning_objectives: ["本体変換補題を使い錐値の有限極限・凸性・平行移動則を証明する","経験分布による選別からエントロピーtap増分上界を証明する","まれな例外の評価とcontextの拡張を適用する","sectorに沿った三角変換で錐値が不変な理由を説明する","共通参照値の相殺とFatouの補題で高さ比較を錐値に移す"]
+definitions: [{"id":"ATX6-DEF-01","name":"contextの錐値"},{"id":"ATX6-DEF-02","name":"context内の値のエントロピー"},{"id":"ATX6-DEF-03","name":"contextの拡張"},{"id":"ATX6-DEF-04","name":"sectorに沿った三角変換"}]
+theorems: [{"id":"ATX6-LEM-01","name":"context本体の変換"},{"id":"ATX6-PROP-01","name":"錐値の存在と基本性質"},{"id":"ATX6-PROP-02","name":"錐値のエントロピーtap上界"},{"id":"ATX6-PROP-03","name":"まれな例外のエントロピー上界"},{"id":"ATX6-LEM-02","name":"三角変換による錐値の不変性"},{"id":"ATX6-PROP-04","name":"錐値のアデール高さ比較"}]
+canonical_examples: ["二つの本体の縮約","単一変数の錐値","偏った出力の記録","群の三角変換"]
+problem_patterns: ["ATX6-A01","ATX6-A02","ATX6-A03","ATX6-A04","ATX6-B01","ATX6-B02","ATX6-B03","ATX6-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":4}

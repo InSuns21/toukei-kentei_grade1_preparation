@@ -1,0 +1,66 @@
+chapter: ATX6
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX5","ATX4","ATX3","ATX2","ATX1","F0-00D2B"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.context-body-conversion
+    name: "context本体の変換"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（context本体の変換）"]
+    requires: ["arithmetic-tensor.tap-context","arithmetic-tensor.simultaneous-integral-restriction"]
+  - id: arithmetic-tensor.context-cone-value
+    name: "contextの錐値"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（contextの錐値）"]
+    requires: ["arithmetic-tensor.tap-context","arithmetic-tensor.rear-tap-width-limit"]
+  - id: arithmetic-tensor.cone-value-existence
+    name: "錐値の存在と基本性質"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（錐値の存在と基本性質）"]
+    requires: ["arithmetic-tensor.context-body-conversion","arithmetic-tensor.context-cone-value","arithmetic-tensor.joint-placement-convexity"]
+  - id: arithmetic-tensor.context-value-entropy
+    name: "context内の値のエントロピー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（context内の値のエントロピー）"]
+    requires: ["arithmetic-tensor.context-value-type"]
+  - id: arithmetic-tensor.entropy-cone-tap-bound
+    name: "錐値のエントロピーtap上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（錐値のエントロピーtap上界）"]
+    requires: ["arithmetic-tensor.context-value-entropy","arithmetic-tensor.cone-value-existence","arithmetic-tensor.ordinary-tap-bound","arithmetic-tensor.context-body-conversion"]
+  - id: arithmetic-tensor.rare-value-entropy-bound
+    name: "まれな例外のエントロピー上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（まれな例外のエントロピー上界）"]
+    requires: ["arithmetic-tensor.context-value-entropy"]
+  - id: arithmetic-tensor.context-extension
+    name: "contextの拡張"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（contextの拡張）"]
+    requires: ["arithmetic-tensor.tap-context"]
+  - id: arithmetic-tensor.sector-triangular-change
+    name: "sectorに沿った三角変換"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sectorに沿った三角変換）"]
+    requires: ["arithmetic-tensor.context-value-type"]
+  - id: arithmetic-tensor.cone-triangular-invariance
+    name: "三角変換による錐値の不変性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（三角変換による錐値の不変性）"]
+    requires: ["arithmetic-tensor.sector-triangular-change","arithmetic-tensor.cone-value-existence"]
+  - id: arithmetic-tensor.cone-adelic-height-comparison
+    name: "錐値のアデール高さ比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（錐値のアデール高さ比較）"]
+    requires: ["arithmetic-tensor.cone-value-existence","arithmetic-tensor.height-inequality-newton-cuts","arithmetic-tensor.gauss-coefficient-extraction","measure.fatou-lemma"]
