@@ -28,7 +28,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$u=|\psi|^2$、$\Delta=d^*d$ とおきます。[摂動SWスピノルの上界の導出](../DIFF4D14/index.md#thm-diff4d14-bound) で得た恒等式を使います。
+$u=|\psi|^2$、$\Delta=d^*d$ とおきます。[摂動SWスピノルの上界](../DIFF4D14/index.md#thm-diff4d14-bound) の証明を参照します。そこでの等式は次の形です。
 
 $$
 0=\frac12\Delta u+|\nabla^A\psi|^2
