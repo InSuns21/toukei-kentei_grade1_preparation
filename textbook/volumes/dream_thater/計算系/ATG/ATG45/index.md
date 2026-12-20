@@ -121,7 +121,7 @@ $$
 \mathbb E_v D_\lambda\le (C_T+C_v)\lambda.
 $$
 
-ここで $\ln^+x=\max(\ln x,0)$ です。任意の $\epsilon>0$ について $C_v\lambda<\epsilon/2$ なら $|V_\lambda-H^*|>\epsilon$ のとき $D_\lambda>\epsilon/2$。Markov の不等式によりその確率は $2(C_T+C_v)\lambda/\epsilon$ 以下で0へ収束します。
+ここで $\ln^+x=\max(\ln x,0)$ です。任意の $\epsilon>0$ について $C_v\lambda<\epsilon/2$ なら $|V_\lambda-H^*|>\epsilon$ のとき $D_\lambda>\epsilon/2$。[Markovの不等式](../../../解析系/F0/F0-00P2A/index.md#thm-f0-00p2a-markov)によりその確率は $2(C_T+C_v)\lambda/\epsilon$ 以下で0へ収束します。
 
 各成分を固定するとその幾何値は配置の凸関数、総得点は得点の線形関数です（[得点付き外積の基底最大値公式](../ATG32/index.md#thm-atg32-scored-exterior) に先立つ配置凸性の利用と同じ幾何汎関数を使っています）。出現回数を固定した細分を用いているので、得点が変わっても成分の集合自体は変化しません。凸関数の上限は凸です。
 
