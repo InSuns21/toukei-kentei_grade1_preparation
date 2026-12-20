@@ -2,7 +2,7 @@ id: PQC7
 title: "離散Gaussianと平滑化"
 volume: foundations
 status: supplementary
-prerequisites: [PQC6, FOU3]
+prerequisites: [PQC6, FOU3, MCR3]
 official_scope: []
 learning_objectives:
   - 格子上の離散Gaussian分布を正規化できる
