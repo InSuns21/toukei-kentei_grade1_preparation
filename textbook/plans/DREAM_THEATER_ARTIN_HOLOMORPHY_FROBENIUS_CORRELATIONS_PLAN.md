@@ -9,7 +9,7 @@
 
 Dedekindゼータ関数の因数分解ではあるArtin因子の極が別の因子の零点で相殺されうる。Frobenius相関の算術的な不等式から各因子の零点次数の非負性を導き、有限Galois群の非自明既約複素表現のArtin L関数の整関数性とERHへ進む。2026-12-16のLiu原稿の二経路（§§1–8）を主線とし、同日検証公開のAlpöge–Anonymous–Claude形式版と比較する。Liuの残り六部は主定理の証明に不要であり、代表的な応用と限界を講読する。可解像の全分類・A5全92零点対の完全な数値再現・全40節の完全再構成・一般保型L関数やmotivic RHは本24講の対象外。追加の証明講読を行う場合は別の中心問いから計画改訂する。
 
-[RHP](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)は11月のtheta/保型経路とAdriazolaの研究、[ERH60講](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)はOpenAI family 384のP/U/L経路を所有する。AHLは臨界線上の極の排除を含む別の証明責務を所有する。ERH58の零点・極の位置とArtin正則性を同一視しない。既存ERH全60講はAHLの必修ではない。AHL1–3はANF、ANT、有限群表現の必要章、RHP1–3等と並行・選択履修。AHL4–8は[ATX48講](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)の必要な濾過jet比較（特にATX37・40–45）を使用。ATG1–40の必要部分を間接前提とし、ATG41–76/SCHを必修にしない。AHL9–16はAHL8の区間不等式を用いる。AHL17–19では形式版の実際の依存と自然言語稿の適用を別々に確かめる。AHL24ではERH56–58・RHP52/56を比較参照するが他系列の全章完成を要求しない。新しい一般テンソル定理はATXに置き、AHLに重複登録しない。
+[RHP](../plans_progress/DREAM_THEATER_RIEMANN_HYPOTHESIS_PROOF_STUDY_PLAN.md)は11月のtheta/保型経路とAdriazolaの研究、[ERH60講](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)はOpenAI family 384のP/U/L経路を所有する。AHLは臨界線上の極の排除を含む別の証明責務を所有する。ERH58の零点・極の位置とArtin正則性を同一視しない。既存ERH全60講はAHLの必修ではない。AHL1–3はANF、ANT、有限群表現の必要章、RHP1–3等と並行・選択履修。AHL4–8は[ATX48講](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)の必要な濾過jet比較（特にATX37・40–45）を使用。ATG1–40の必要部分を間接前提とし、ATG41–76/SCHを必修にしない。AHL9–16はAHL8の区間不等式を用いる。AHL17–19では形式版の実際の依存と自然言語稿の適用を別々に確かめる。AHL24ではERH56–58・RHP52/56を比較参照するが他系列の全章完成を要求しない。新しい一般テンソル定理はATXに置き、AHLに重複登録しない。
 
 ## 2. 原典・文献
 

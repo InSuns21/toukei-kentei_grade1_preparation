@@ -139,7 +139,7 @@ ABC1–28の直接証明はVJTの結論に依存せず、ABC29–32の有効版�
 | 系列 | PLAN | 講数 | 責務・着手条件 |
 |---|---|---:|---|
 | ERH | [OpenAI ERH証明](DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md) | 60 | family 384のP/U/L。ERH1–13は数論基盤、ERH14以降はATG1–40の必要部分。ATG後半を必修にしない |
-| ATX | [同時アデール比較・絶対スペクトル高さ](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md) | 48 | 12/14版の一般理論。ATG1–40・DIOG23–28の必要部分から分岐し、応用系列に依存しない |
+| ATX | [同時アデール比較・絶対スペクトル高さ](../plans_progress/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md) | 48 | 12/14版の一般理論。ATG1–40・DIOG23–28の必要部分から分岐し、応用系列に依存しない |
 | AHL | [Artin正則性とFrobenius相関](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md) | 24 | Liuの二経路と12/16検証の別形式版、ATXの濾過jet体積比較を応用 |
 
-3系列132講は設計のみ。初回着手時に各manifestを初期化する。RHP56講は保型経路の正本、ATG76講は変更せず、ERH/AHLの全講をRHPの必修にしない。ATXはSCHやABC/VJTの既存依存を自動的に増やさない。
+3系列132講を設計済み。ATXは着手済みで[系列manifest](../dream-theater-series/ATX.yaml)を正本とする。ERH・AHLは初回着手時にmanifestを初期化する。RHP56講は保型経路の正本、ATG76講は変更せず、ERH/AHLの全講をRHPの必修にしない。ATXはSCHやABC/VJTの既存依存を自動的に増やさない。

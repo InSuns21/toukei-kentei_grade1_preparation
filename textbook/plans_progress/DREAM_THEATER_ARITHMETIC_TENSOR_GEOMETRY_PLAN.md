@@ -21,7 +21,7 @@
 ### ERH・Artin正則性・後続一般理論への選択履修（2026-12-19）
 
 - [ERH60講](../plans/DREAM_THEATER_EXTENDED_RIEMANN_HYPOTHESIS_OPENAI_PLAN.md)は12/12公開のfamily 384を所有する。ATG1–4（配置・幾何汎関数）、ATG7–29の必要な二誤差・移送定理、ATG31のcut公式、ATG33–40のアデール比較を選択使用。ATG40ではAC A.1(1)–(3)の総虚体・局所次数の重み・局所汎関数の分布・全λ>0で共通Hを選ぶ量化を閉じる。ERH16–17が任意数体への拡張・剰余体への降下、ERH24がATG31の適用を担当する。P/U/L、Frobeniusの過剰、Dwork合同、圧力・桁回路のERH固有の適用をATGに持ち込まない。
-- [ATX48講](../plans/DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)は12/14公開の同時アデール比較と絶対スペクトル高さの一般理論を所有。ATG1–40の必要結果およびDIOGのWitt/算術jet基盤を使用し、ATG41–76と並行履修できる。12/11版のERHには後発ATXを一律必修にしない。ATGの講数・章ID・進捗は変更しない。
+- [ATX48講](DREAM_THEATER_ARITHMETIC_TENSOR_SPECTRAL_HEIGHT_EXTENSION_PLAN.md)は12/14公開の同時アデール比較と絶対スペクトル高さの一般理論を所有。ATG1–40の必要結果およびDIOGのWitt/算術jet基盤を使用し、ATG41–76と並行履修できる。12/11版のERHには後発ATXを一律必修にしない。ATGの講数・章ID・進捗は変更しない。
 - [AHL24講](../plans/DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md)はFrobenius相関の区間不等式とArtin正則性の証明への適用を所有。ATXの濾過jet体積比較を使用し、ATG41–76/SCHを必修にしない。ATGはERH/AHL/ATXの結果を前提にせず、既存ABC/VJT/SCHの直接依存を無断で増やさない。定理の重複候補は着手時に原稿の仮定・結論を照合し、先行canonical結果への参照で解決する。
 
 ## 3. 講義構成

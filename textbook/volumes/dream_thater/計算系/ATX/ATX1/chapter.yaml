@@ -1,0 +1,15 @@
+id: "ATX1"
+title: "同時アデール比較と代数閉包"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG40","ATG39","ATG38","ATG33","FA4","MT5"]
+official_scope: []
+learning_objectives: ["付値付きテンソル汎関数の三条件と係数の上下界を説明する","無限素点対数平均の数体拡大不変性を証明する","数体上の比較法則をコンパクト性と制限の整合性で代数閉包に拡張する","尺度変更と同一標本での増分評価を導く"]
+definitions: [{"id":"ATX1-DEF-01","name":"付値付きテンソル汎関数"},{"id":"ATX1-DEF-02","name":"無限素点対数平均"}]
+theorems: [{"id":"ATX1-THM-01","name":"同時アデール比較"},{"id":"ATX1-PROP-01","name":"同時評価による増分の誤差上界"}]
+canonical_examples: ["一地点の付値付き汎関数","二次体の無限素点対数平均","整数対角行列の全尺度比較"]
+problem_patterns: ["ATX1-A01","ATX1-A02","ATX1-A03","ATX1-A04","ATX1-B01","ATX1-B02","ATX1-B03","ATX1-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":10,"exercises":5,"review":3}
