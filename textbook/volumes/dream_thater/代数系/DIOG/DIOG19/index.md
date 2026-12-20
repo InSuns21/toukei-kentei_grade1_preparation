@@ -2,11 +2,23 @@
 
 [DIOG18の切断計数](../DIOG18/index.md#def-diog18-truncated-counting) は、因子との接触を重複なしに数えました。しかし、何点を除くと曲線自体が持つ幾何学的な量が正になるのでしょうか。射影直線では二点と三点の間に境界があります。その理由を微分形式の極と、因子に対応する線束の切断の増え方から調べます。
 
-以下、幾何学の計算は代数閉体 $k$（標数0）上で行います。数体上の曲線や因子については代数閉包への基底変換後にこれらの幾何学的条件を判定します。
+以下、幾何学の計算は代数閉体 $k$（標数0）上で行います。数体上の曲線や因子については代数閉包への基底変換後にこれらの幾何学的条件を判定します。先行AG講義の一部は複素数体や平面曲線に限定されています。本講では一般の滑らかな曲線の局所環が離散付値環、余接層が階数1の局所自由層となる事実と、射影曲線上の主因子の次数が0となる事実を標準結果として用います（Hartshorne, Algebraic Geometry, Chapter I, §6; Chapter II, §8）。射影空間のねじり層・微分・Veronese写像の局所計算は多項式と局所化だけを使うため、同じ計算が任意の代数閉体で成立します。
 
 ## 1. 微分形式の零点・極から境界を加える
 
-滑らかな射影整曲線 $C$ の点 $P$ で局所パラメータ $t$ を取ります。[有理微分形式・標準因子](../../AG/AG2-08/index.md#def-ag2-08-rational-differential) に従い、非零有理微分形式 $\omega=g(t)dt$ に対し、係数 $g$ の位数を $\operatorname{ord}_P(\omega)$ とします。$dt$ が局所基底であることは [微分の局所基底](../../AG/AG2-08/index.md#prop-ag2-08-local-basis) によります。標準因子の代表を
+滑らかな射影整曲線 $C$ の点 $P$ で [局所パラメータ](../../AG/AG2-07/index.md#def-ag2-07-local-parameter) $t$（局所環の極大イデアルの生成元）を取ります。
+
+[有理微分形式・標準因子](../../AG/AG2-08/index.md#def-ag2-08-rational-differential) に従い、非零有理微分形式 $\omega=g(t)dt$ に対し、係数 $g$ の位数を $\operatorname{ord}_P(\omega)$ とします。
+
+$dt$ は滑らかさにより局所基底です（平面曲線の場合は [微分の局所基底](../../AG/AG2-08/index.md#prop-ag2-08-local-basis)）。$d$ は [Kähler微分](../../AG/AG2-08/index.md#def-ag2-08-kahler) です。
+
+別の局所パラメータ $t'=ut$（$u$ は正則単元）に対し $du=q\,dt$ と書くと
+
+$$
+dt'=d(ut)=(u+tq)\,dt.
+$$
+
+$t(P)=0$ なので $(u+tq)(P)=u(P)\ne0$。基底を単元倍で変えても係数の位数は変わりません（[局所パラメータによる微分基底の変換](../../AG/AG2-08/index.md#thm-ag2-08-parameter-change)）。標準因子の代表を
 
 $$
 K_C=\operatorname{div}(\omega)=\sum_P\operatorname{ord}_P(\omega)[P]
@@ -16,7 +28,7 @@ $$
 
 一般に滑らかな $n$ 次元射影整多様体 $X$ では、局所的に自由な余接層の最高外冪 $\omega_X=\bigwedge^n\Omega_X^1$ が標準束です。非零有理最高次微分形式の因子 $K_X$ がこれに対応します。因子 $D$ は [Cartier因子](../../AG/AG2-07/index.md#def-ag2-07-cartier-divisor) で、局所的に一つの有理関数の方程式で記述するものです。
 
-曲線の除去点で微分形式に単純極を許せば、例えば $dt/t$ も正則な局所生成元として扱えます。除去点をまとめた因子を足すことで、許される極の情報を標準束に反映します。
+曲線の除去点で微分形式に単純極を許せば、例えば $dt/t$ も正則な局所生成元として扱えます。除去点をまとめた因子を足すことで、許される極の情報を標準束に反映します。有効被約とは各既約成分の係数が1であることです。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) は局所方程式の逆数を基底に取ります。境界点で方程式が $t$ ならテンソル積の基底は $dt/t$、境界外では $dt$ です。この可逆層の局所切断は、基底に局所環の元（代数的正則関数）を掛けた形です。従って許される極は境界点で高々1位です。
 
 <a id="def-diog19-log-canonical"></a>
 
@@ -33,7 +45,13 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog19-log-canonical -->
-**定義の確認**：$C=\mathbb P^1$、$D=[0]+[\infty]$ とします。$t=1/x$ で $dx=-t^{-2}dt$ なので $K_C=-2[\infty]$ が取れます。境界は係数1の異なる二点で、有効Cartier因子です。
+**定義の確認**：$C=\mathbb P^1$、$D=[0]+[\infty]$ とします。$x$ は有限チャートの座標、$t=1/x$ は無限遠で零になる座標です。重なりで $xt=1$、$t\ne0$ なので
+
+$$
+d(xt)=t\,dx+x\,dt=0,\qquad dx=-t^{-2}dt.
+$$
+
+無限遠での基底 $dt$ に対する係数の位数は $-2$、有限点では $dx$ 自身が基底なので位数0です。従って $K_C=-2[\infty]$ が取れます。境界は係数1の異なる二点で、有効Cartier因子です。
 
 $$
 K_C+D=[0]-[\infty]=\operatorname{div}(x).
@@ -46,7 +64,11 @@ $$
 
 ## 2. 次数から曲線の切断の増え方を読む
 
-$L$ を射影整多様体 $X$ 上の可逆層とし、$h^0(X,L)$ を大域切断のベクトル空間の次元と書きます。豊富（ample）とは、[DIOG6の豊富性の条件](../DIOG6/index.md#thm-diog6-ample-northcott) の通り、ある正整数 $m$ で $L^{\otimes m}$ が閉埋込みによる $\mathcal O(1)$ の引き戻しになることです。豊富なら点を区別する座標が作れます。一方、すべての点を区別することまでは求めず、切断の個数が十分速く増えることだけを測る条件も必要です。
+$L$ を射影整多様体 $X$ 上の [可逆層](../../AG/AG2-06/index.md#def-ag2-06-invertible-sheaf) とし、$H^0(X,L)$ を大域切断のベクトル空間、$h^0(X,L)=\dim_k H^0(X,L)$ と書きます。
+
+$L^{\otimes m}$ は $m$ 回のテンソル積です。
+
+豊富（ample）とは、[DIOG6の豊富性の条件](../DIOG6/index.md#thm-diog6-ample-northcott) の通り、ある正整数 $m$ で $L^{\otimes m}$ が閉埋込みによる $\mathcal O(1)$ の引き戻しになることです。豊富なら点を区別する座標が作れます。一方、すべての点を区別することまでは求めず、切断の個数が十分速く増えることだけを測る条件も必要です。
 
 <a id="def-diog19-big"></a>
 
@@ -63,7 +85,11 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog19-big -->
-**定義の確認**：$X=\mathbb P^2$、$L=\mathcal O(2)$ とします。[射影空間上の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) は次数 $2m$ の斉次式です。三変数の単項式の指数を足して $2m$ にする組を数えると
+**定義の確認**：$X=\mathbb P^2$、$L=\mathcal O(2)$ とします。[射影空間上の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) は次数 $2m$ の斉次式です。
+
+$L^{\otimes m}=\mathcal O(2m)$ の基底は $X_0^{a_0}X_1^{a_1}X_2^{a_2}$（各 $a_i\ge0$、$a_0+a_1+a_2=2m$）です。$a_0=j$ を固定すると残りは $2m-j+1$ 通りです。
+
+$j=0,\ldots,2m$ について足すと
 
 $$
 h^0(X,L^{\otimes m})=\binom{2m+2}{2}
@@ -73,7 +99,7 @@ $$
 次元2、$c=2$ で全正整数 $m$ が条件を満たします。逆に $\mathcal O$ は切断が定数だけで次元1なので、$1\ge cm^2$ が無限個の $m$ で成立することはありません。
 <!-- definition-example-end -->
 
-曲線では一般因子に対するRiemann–Rochの定理を使います。[AG3-11の超平面因子に対する等式](../../AG/AG3-11/index.md#thm-ag3-11-hyperplane-rr) はその特別な場合でした。以下では一般版を外部定理として明示して使います（Hartshorne, Algebraic Geometry, Chapter IV, §1）。任意の滑らかな射影整曲線 $C$ と因子 $E$ について、$g=h^1(C,\mathcal O_C)$、$\ell(E)=h^0(C,\mathcal O_C(E))$ とすると
+曲線では一般因子に対するRiemann–Rochの定理を使います。[AG3-11の超平面因子に対する等式](../../AG/AG3-11/index.md#thm-ag3-11-hyperplane-rr) はその特別な場合でした。以下では一般版を外部定理として明示して使います（Hartshorne, Algebraic Geometry, Chapter IV, §1）。任意の滑らかな射影整曲線 $C$ と因子 $E$ について、[曲線の種数](../../AG/AG3-11/index.md#def-ag3-11-genus) $g=h^1(C,\mathcal O_C)=\dim_k H^1(C,\mathcal O_C)$、$\ell(E)=h^0(C,\mathcal O_C(E))$ とすると
 
 $$
 \ell(E)-\ell(K_C-E)=\deg E+1-g.
@@ -184,7 +210,14 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$D$ の方程式 $F$ を標準開集合 $X_i\ne0$ で $F/X_i^d$ と表示すると、局所方程式の比は $(X_j/X_i)^d$ です。その逆数で作る線束の局所基底は [ねじり層](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) の $X_i^d$ と同じ遷移を持ちます。従って $\mathcal O(D)\simeq\mathcal O(d)$。
+$D$ の方程式 $F$ を標準開集合 $X_i\ne0$ で $F/X_i^d$ と表示すると、局所方程式を $f_i=F/X_i^d$ と書けば、重なりでは $f_i/f_j=(X_j/X_i)^d$ です。[因子に付随する可逆層](../../AG/AG2-07/index.md#def-ag2-07-associated-line-bundle) の基底を $e_i=1/f_i$ とすると
+
+$$
+e_j=\frac{f_i}{f_j}e_i
+=\left(\frac{X_j}{X_i}\right)^d e_i.
+$$
+
+この基底変換は [ねじり層](../../AG/AG2-06/index.md#def-ag2-06-twisting-sheaf) の $X_i^d$ と同じ遷移を持ちます。従って $\mathcal O(D)\simeq\mathcal O(d)$。
 
 [射影空間の標準束](../../AG/AG2-09/index.md#thm-ag2-09-canonical-projective) を適用して $\omega_{\mathbb P^n}\simeq\mathcal O(-n-1)$ を得ます。次に [ねじれ層のテンソル積と双対](../../AG/AG2-06/index.md#prop-ag2-06-tensor-dual) を指数 $-n-1,d$ に適用すると、$\omega_{\mathbb P^n}\otimes\mathcal O(d)\simeq\mathcal O(d-n-1)$ です。
 
@@ -270,7 +303,7 @@ $\mathbb P^2$ の $L=\mathcal O(3)$ に対し $h^0(L^{\otimes 2})$ を求め、�
 <!-- solution-start -->
 **詳細解答**
 
-次数6の三変数斉次式は $\binom{8}{2}=28$ 個の単項式を基底に持ちます。一般の冪では $\binom{3m+2}{2}=(3m+2)(3m+1)/2\ge9m^2/2$ なので [巨大性](#def-diog19-big) の $c=9/2$ が使えます。
+[射影空間上の大域切断](../../AG/AG2-06/index.md#thm-ag2-06-pn-sections) を次数6に適用すると、三変数斉次式は $\binom{8}{2}=28$ 個の単項式を基底に持ちます。一般の冪では $\binom{3m+2}{2}=(3m+2)(3m+1)/2\ge9m^2/2$ なので [巨大性](#def-diog19-big) の $c=9/2$ が使えます。
 <!-- solution-end -->
 
 <a id="ex-diog19-b01"></a>
@@ -322,7 +355,7 @@ $C$ を滑らかな射影整曲線、$E$ を次数0の因子とします。$\ell
 <!-- solution-start -->
 **詳細解答**
 
-非零切断 $f$ を取ると $\operatorname{div}(f)+2E\ge0$ で、その次数は0です。有効因子で次数0なら全係数が0なので $2E=-\operatorname{div}(f)$。よって $2mE=-\operatorname{div}(f^m)$、$f^m$ は非零切断です。他方、次数0のため切断の比は定数となり次元は高々1、従ってちょうど1です。[曲線の正値性](#thm-diog19-curve-positivity) により $E$ は巨大ではありません。
+[因子からの切断条件](../../AG/AG2-07/index.md#prop-ag2-07-associated-gluing) により非零切断 $f$ を取ると $\operatorname{div}(f)+2E\ge0$ で、その次数は0です。有効因子で次数0なら全係数が0なので $2E=-\operatorname{div}(f)$。よって $2mE=-\operatorname{div}(f^m)$、$f^m$ は非零切断です。他方、次数0のため切断の比は定数となり次元は高々1、従ってちょうど1です。[曲線の正値性](#thm-diog19-curve-positivity) により $E$ は巨大ではありません。
 <!-- solution-end -->
 
 <a id="ex-diog19-c01"></a>

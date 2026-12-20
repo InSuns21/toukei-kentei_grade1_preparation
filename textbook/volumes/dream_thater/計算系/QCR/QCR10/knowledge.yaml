@@ -1,0 +1,18 @@
+chapter: QCR10
+scope: dream-theater
+coverage: complete
+prerequisites: [QCR9, QCR2, QCR3, MCR13, MCR27, MCR30]
+forward_references: []
+concepts:
+  - id: quantum-cryptography.output-hybrid-distance
+    name: "共通出力実験の逐次置換上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（共通出力実験の逐次置換上界）"]
+    requires: [quantum.trace-distance-data-processing, quantum.trace-distance-measurement]
+  - id: quantum-cryptography.conditional-xor-key
+    name: "他方の鍵を条件に含めた排他的論理和の安全性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（他方の鍵を条件に含めた排他的論理和の安全性）"]
+    requires: [quantum.trace-distance, quantum.trace-distance-data-processing, quantum.classical-quantum-state]

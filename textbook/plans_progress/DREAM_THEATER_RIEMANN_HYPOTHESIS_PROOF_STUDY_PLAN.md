@@ -2104,3 +2104,84 @@ Bd1_m は0を含み正の有限個数。Q>1 なので (m−C)e≤mD0+C'。もし
 [KoszulThreeOfDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/SeparableMatrixStability/KoszulThreeOfDet.lean)：Λ.ph_j と Λ.ta_j が可換、ρ(ta_j)=1、ρ(ph_j)=ρ(T.sg_j)。cocycle の二通りの積展開を比較して z(ta_j)=ρ(ph_j) z(ta_j)ρ(ph_j)^{-1}。z∈SelM なら奇、ρ(ph_j) は偶、T.Eig で固有値が相異なるから OdComm で z(ta_j)=0。KerOo と CocKer により z は基準群の SelM に降下。Kap.gen の仮定 t^s y−Σ c_j κ_j∈BdM を引き戻し K3。ここで生成は t の冪を掛けた後であり、Kap.gen 自体は仮定のまま。
 
 **判定。** CohLim の K1/K2/K3 への移送を再計算：有限 cocycle の同時安定性、Artin–Rees による独立係数の精度損失、個数の指数比較、超フィルターでの単元添字と局所証人の確保、tame 元の消滅と閉正規核を通じた降下。これで前監査の GalOut に対し CohLim を入力する箇所の内部証明を追跡した。一方、T.B1/B2/ProL/Eig と点 NP/Kap の存在・有限レベル条件の供給、Lim T の構成、RRObj の存在、piKer・A.ex・NonssT、外部原典との対応は残責務。PLANのみ追記、同一担当者の再計算と別観点再読。独立第三者査読・外部Lean全再ビルドは承認済み完了条件外。
+
+### 横断監査第41回（2026-12-20）：RRObj の普遍変形環と有限レベルからの表現可能性
+
+固定版40e56bab。第33・34回の RRObj の存在を供給する。実定理 rrEx は [FiniteOpenHomsToFiniteGroup.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/FiniteOpenHomsToFiniteGroup.lean) にある。O は完備 DVR、剰余体 k は有限、標数 ℓ。P=Λ.Ph0、p=Λ.h.p₀∘πo0 は基準群への連続全射。Tup は determinant law D、局所指標 ψ、s、U、y の組であり、ここで最初から ordinary 関係・パッチ消滅関係を課した変形環ではない。
+
+#### 1. 有限性と一様接空間分離
+
+[FiniteOpenHomsToFiniteGroup.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/FiniteOpenHomsToFiniteGroup.lean)：TopFG の群から有限群 Z への開核準同型は有限稠密生成族上の値で決まる。二つの一致部分群は開核の交叉を含むので開かつ閉、生成族を含めば全群。したがって有限個の候補。開部分群の TopFG は第40回の SubgroupQuot で供給され、PhiCond(P,ℓ) が成立。基準残余指標 χ_i の p による引き戻しは p 全射により相異なり、開核性は連続性で保存。対角行列の determinant law の comap は引き戻し指標の積から得る law と一致（群環準同型がスカラーと群元上で一致するため任意係数代数上で成立）。局所群の PhiCond は T.phiV を使用。
+
+[GammaOneGammaZeroHomogeneousCocyclesFinite.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/GammaOneGammaZeroHomogeneousCocyclesFinite.lean)：Z1(χ,ψ) の a(uv)=χ(u)a(v)+a(u)ψ(v) を考える。H=kerχ∩kerψ は開正規。H 上で a は加法準同型となり、k の有限 F_ℓ 基底の各座標は開核準同型 H→F_ℓ。PhiCond で有限個。有限商 G/H の代表 r の値と H 上の座標を固定すれば g=r h に対して a(g)=χ(r)a(h)+a(r)ψ(h) が一意。従って Z1 は有限、次元の和を h として MultFree の上界を得る。[UnivDetMf.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/UnivDetMf.lean) はこの MultFree と有限剰余体に対する [FinE.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/FinE.lean) を使って残余 Cayley–Hamilton 商の有限生成を供給。FinE 内の f_level/f_limit の生成元数評価は残るが、単に残余表現が有限像だから CH 商も有限と推論してはいない。
+
+[ClosureIdeal.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ClosureIdeal.lean) の u_tan：J=closureIdeal(m_k,Dbar.CH) とし H={g:[g]−1∈J}。CH 商が有限集合なので、各非零類に対し J の定義のある精度・開正規部分群でその類が消えないことを選ぶ。有限交叉した開正規部分群の元の [g]−1 は全非零類と矛盾するため H に属し、H は開。PhiCond で H→F_ℓ の全開核加法準同型の核の交叉に含まれる開正規 U⊂G を選ぶ。任意の ℓ 倍が0の加法群 M は F_ℓ 線形空間。開核 ψ:H→M が U 上で非零なら非零ベクトルを F_ℓ 双対で分離し上の交叉と矛盾。これが frat の一様性。
+
+D を双対数 k[ε]/(ε²) 上の任意の変形とする。D の連続性から個別の開正規 H_D が [h]−1 を Kills に入れる（m²=0）。係数還元 π について J の元を D.toDet.ker の元へ持ち上げる：J⊂span(Dbar.CH, [h]−1 for h∈H_D)（k の極大イデアルは0）、CH の係数変換 g_chmap、CH⊂det kernel と H_D の消滅から各生成元が持ち上がる。全射 π による両側イデアル像は両側イデアルなので全 J へ拡張。H の [h]−1 の det 商での類は π の核の元 e_h で表せる。π の核の積は係数ごと ε²=0 なので e_h e_{h'}=0。従って [hh']−1=([h]−1)+([h']−1)+([h]−1)([h']−1) の商で最後が0、H→det 商の加法群への準同型。ℓ 倍は0、核は H_D∩H を含むので開。frat で U の像が0、すなわち全 D で U が Kills。[UQuot.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/UQuot.lean) の exists_comap_quot：群商写像の群環への拡張は全射、代表選択の加法 section σ に対し x−σ(fx) は各群元差 [g]([h]−1) の有限和。従って核は det kernel に入り d_factor で law が降下。U は全双対数変形に共通なので有限座標 (i,gU), 1≤i≤n で双対数変形を分離できる。個別の H_D を共通と見なしていない。
+
+#### 2. 有限群の determinant law と有限精度の普遍対象
+
+[UPoly.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/UPoly.lean)、[DiffTwoNatural.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DiffTwoNatural.lean)：有限群 H の群環の任意の元は H 個の係数を持つ。自然な次数 n の law は一般係数 X_g 上の値 P(X_g) で決まる。斉次性から次数 n のモノミアルのみ（別変数 b で P(bX)=b^nP(X) の係数比較）。有限個の係数 a_ν を未知数とし、残余係数 ā_ν の O への持ち上げ c_ν を固定、a_ν=c_ν+Z_ν とする。単位の式 P(δ_1)=1、積の式 P((Σ_a X_a Y_(a^{-1}g))_g)=P(X)P(Y) を一般変数で課す。両式の差の全係数で生成したイデアル J は残余 law の恒等式により極大イデアルに含まれる。O[[Z_ν]]/J は非零の IsCO。任意の係数代数 S で D_S(x)=P((x_g)_g) と評価すると積は群環の畳み込み係数公式、単位・自然性・斉次性も成り立つ。任意の変形の係数差は極大イデアル、co_ev で唯一の評価写像を作り J を零化する。逆も係数で一意。u_fin の表現可能性は有限群の場合のもので、無限群を有限個の群元で代数的に生成すると仮定しない。
+
+[UnivDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/UnivDet.lean)：σ=Fin n×G/U の有限分離座標、S=O[[X_σ]]、m_S をその極大イデアルとする。D の座標から残余持ち上げを引いた元への評価 F_D:S→A は唯一。Gen(D) は二つの A→k[ε] が全 D 座標で一致すれば同一という性質。分離座標と Gen(D) から F_D の像が相対余接空間を生成：もし生成しなければ相対余接の非零双対を ε 係数とする二つの写像で区別できる。co_span/co_surj により F_D は全射（完備性が必要）。
+
+m_A^(N+1)=0 の二つの変形を取り、個別の開正規核の交叉 K で有限群 G/K の law に降ろす（UQuot）。u_fin の R_f から A,A' への写像 f,f' を取り、B=R_f/(ker f∩ker f') とする。B は非零（1 はどちらの核にも入らない）、m_B^(N+1)=0（両写像が極大イデアルの冪を保存）。有限群の普遍性と商の全射で Gen(E) を満たす共通変形 E を得る。Gen を満たす任意の N レベルの B は S/m_S^(N+1) の商、よって有限で個数に上界。残余体が候補なので空でない。最大個数の A_N を選び、任意 A' と上の共通 B を作ると B→A_N は Gen(A_N) から全射、|B|≤|A_N|（最大性）だから同型。逆を介して A_N→A' を供給。この時点では任意の A' への存在を確立し、最終の一意性は評価写像から得る。
+
+#### 3. 無限精度の組立て
+
+同じ有限変数 S からの全射 F_N:S→A_N、J_N=ker F_N。評価写像の一意性から M≤N なら transition g_NM∘F_N=F_M、J_N⊂J_M。m_S^(N+1)⊂J_N。A_(N+1)/m^(N+1) にも N レベルの普遍性を適用し、商写像∘F_(N+1) が F_N を経由する。x∈J_N なら F_(N+1)x∈m_A_(N+1)^(N+1)、F_(N+1) 全射で y∈m_S^(N+1) を同じ像に持ち上げ、x−y∈J_(N+1)。従って J_N=J_(N+1)+m_S^(N+1)。
+
+J_∞=∩J_N。x∈J_N から x_k∈J_(N+k)、x_k−x_(k+1)∈m_S^(N+k+1) を帰納選択。完備 S で極限 x_∞、各 J_j は開かつ閉（冪を含む）、下降性から x_∞∈J_∞。x−x_∞∈m_S^(N+1)。従って J_N=J_∞+m_S^(N+1)。R=S/J_∞ は非零（J_∞⊂J_0 proper）、IsCO、A_N≃R/m_R^(N+1)。原コードでは φ_N:A_N→R/m_R^N と一段ずらした比較も使用し hρD で N+1 精度を戻す。N=0 は零商、残余体での比較は A_0 を使う。
+
+[AevalNat.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/AevalNat.lean) の u_lim：互換 law D_N の各有限 support s 上の次数 n の多項式の有限係数を完備性で持ち上げ P_s とする。support を広げても評価が同じこと、乗法、単位、斉次性はまず一般係数多項式環上で全精度の一致から示す（係数が分離）。その後任意の A 代数への評価の自然性で移送する。任意の A 代数が I-adic 分離と仮定していない。こうして R 上に D、A_N への還元は D_N、各精度での局所定数性と残余 law が成立。任意の変形 D' の F':S→R' は各 R'/m_R'^(N+1) への写像が F_N を経由するので J_∞ の像が全 m_R'^(N+1) に入り0。R→R' を得て全精度で D'=D.map、分離性と coord_ext で一致。一意性は F' の一意性と S→R の全射。これは形式的な projective limit の存在だけではなく Noetherian な有限変数表示と連続性を保証する。
+
+#### 4. 局所指標・余積・Tup
+
+[UnivLift.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/UnivLift.lean)：行列 lift の双対数変形は PhiCond から有限、異なる組ごとに相違する群元を選び有限分離族。有限精度では共通 lift の組立てと Artinian 冪級数商の核の最小性を使用（UnivDet の最大個数法とは区別）。互換 F_N と J_N=J_(N+1)+m_S^(N+1) を構成、上と同じ Cauchy 持ち上げで行列の全成分を作り、全精度比較で単位・乗法・残余・連続性を確保。ここで finite_lift_dualNumber_of_phiCond と有限精度共通 lift の詳細は参照入力。[UniversalDeformationRingLocalCharacters.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/UniversalDeformationRingLocalCharacters.lean)：指標を 1×1 行列 lift と同定（群逆元から単元）。μ 上の固定値 th に対し差 ψ(g)−th(g) の生成イデアルを課す。残余指標が μ 上で固定値と一致する理由：μ の位相的 Abel 化像は ℓ-primary、ある ℓ^m 乗が閉交換子群に入る。両指標はこれを殺し、標数 ℓ の体で x^(ℓ^m)=1 ⇒ (x−1)^(ℓ^m)=0 ⇒ x=1。従って残余体に許容点があり、[UnivCond.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/UnivCond.lean) で商イデアルが proper、任意の許容写像が差を零化し唯一に降下する。
+
+[CoCoprod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/CoCoprod.lean)、[Coprod.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/Coprod.lean)：各 IsCO の極大イデアルの有限生成元により O[[X_v]]→B_v の全射を取る。全有限添字の変数を互いに素な名前で合わせた S' と、各核を rename した像の生成イデアル J'=Σ J_v S' を取る。元の核は極大イデアルに入り、rename は定数項を保存するので J' は proper。各 B_v→S'/J' を商の普遍性で構成、任意の B_v→R' の族から全変数の評価を作ると J' を零化し一意。局所指標環と determinant 環のこの余積で R1 を得る。剰余写像が共通 O 上で可換なので環写像による連続性と残余条件も保存。
+
+rrEx の最終段：σ=Unit⊕((Fin q×Fin n)⊕(Fin q×Fin n))、R=R1[[X_σ]]。D,ψ は定数係数の inclusion で移送。s=X_0、U_ji=ut_ji+X_(1,j,i)、y_ji=X_(2,j,i)。各変数は定数項0だから極大イデアル、U−ut も同様。任意の Tup' に対し R1→R' は D',ψ' の普遍性で唯一、各 X の像を s',U'−ut,y' に指定して co_ev。逆に Tup を保存する写像は R1 上の制限が一致し、各変数像が一致するので co_ev の一意性。従って RRObj の存在を供給する。関係 ii の消滅と π の全射はこの普遍性のみから従わず別定理。
+
+**判定。** rrEx の入力から普遍対象まで、有限分離座標・有限群 law の一般係数恒等式・有限個数の最大性・降下核の完備化・局所指標の商・有限余積・1+2qn 個の変数の普遍性を再計算した。FinE の f_level/f_limit、d_factor/d_gext 等の law 一般論、UnivLift の有限精度補題、基準残余データと Lim の供給は未解決として区別。次は piKer（CharpolyElementEqAevalGroupElement）と NonssT。PLANのみ追記、同一担当者の再計算・別観点再読。第三者独立査読・外部Lean全再ビルドは承認済み完了条件外。
+
+### 横断監査第42回（2026-12-20）：determinant law の核と piKer の六関係
+
+固定版40e56bab。第34回の近似消滅とは別に、第41回で構成した RRObj の特殊化写像 π が関係イデアル ii を正確に零化することを確認する。実定理は [CharpolyElementEqAevalGroupElement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/CharpolyElementEqAevalGroupElement.lean) の piKer。R=W.R、S=Spo、p=Λ.h.p₀∘πo0、D_S=u.D.map(B→S) と置く。以下では n≥1、π_maps と Adapted を入力する。
+
+#### 1. determinant law の核は trace の零化を供給する
+
+[DkerOfKills.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DkerOfKills.lean)：E を A 代数、D を次数 n の determinant law とする。Kills(x) は全係数代数 C、h∈C⊗E に対する D_C(1+h(1⊗x))=1。ker D は全 C と y,u,v に対する D_C(y+u(1⊗x)v)=D_C(y)。Kills から後者を示す際、C[t] の全精度 t^(j+1) の商で t は冪零。c=1+ty は有限等比級数で可逆なので
+1+t(y+uxv)=c(1+c^(-1)tuxv)。
+D の乗法性、d_comm の D(1+ab)=D(1+ba) を使い v を左に移すと第二因子の law 値が1。全 j で D(1+t(y+uxv))≡D(1+ty) mod t^(j+1)。両辺は t の多項式だから係数一致。最高次数 n の係数は斉次性からそれぞれ D(y+uxv), D(y)。従って ker D の条件。逆は y=1,u=h,v=1。加法的な単純挿入不変性（全 y に対して D(y+x)=D(y)）から Kills を導く別経路では 1+(1+th)x=(1+th)((1+th)^(-1)+x) を冪零 t で評価して1、全精度で多項式等式、t=1 と加法挿入不変性で D(1+hx)=1。可逆でない 1+h を無理に逆元化していない。
+
+x∈ker D なら任意 h に対し D(1+t h x)=D(1)=1、展開の λ_i(hx) (1≤i≤n) は0。特に n≥1 で tr_D(hx)=λ_1(hx)=0。[DToDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DToDet.lean) は GDet と一般 Det の群環・テンソル同型を経由して χ, λ_i, tr, Kills を一致させる。[DGmap.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DGmap.lean) は A[X]→B[X] の自然性から χ_(D.map f)(f_*x)=f_*(χ_D(x))、従って λ_i=(-1)^i coeff_(n-i) と trace の係数変換が可換であることを供給。二つの係数写像の合成も law の自然性で一致する。
+
+#### 2. Cayley–Hamilton 関係の核所属（行列の CH 定理を無条件に流用しない）
+
+[DChKer.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DChKer.lean)：p(T)=χ_D(x) と置く。A[T]⊗E で T は中心的だから p(T)−p(x)=Q(T)(T−x)（各単項式 T^k−x^k の等比和）。任意 y について
+T−(x−y p(x))=(1−yQ(T))(T−x)+p(T)y。
+A[T]/(p(T)) に還元して determinant law の自然性・乗法性を適用すると χ_D(x−y p(x)) が p(T) のイデアルに入る。両多項式はモニック次数 n、モニック多項式での除法により等しい。ここで係数環を体と仮定しない。基底変換 A→A[T] で y=(T−x)h を選び、上の特性多項式同一性を T に評価すると
+D(T−x) D(1+h p(x))=D(T−x)。
+D(T−x)=p(T) はモニックなので A[T] の非零因子、消去して D(1+h p(x))=1、T=0 へ評価。任意係数代数への変換でも同じ議論を適用して p(x) の Kills を得る。
+
+ただし CH ideal は一般の生成元の特性多項式評価の係数で生成されるので、一点の評価が Kills だけでは十分でない。chkK は係数代数の全特殊化と全 h についての普遍 Kills 条件。t w が chkK なら t を Laurent 多項式環で逆元化して w の条件を得て、t が非零因子であることによる多項式環→Laurent 環の単射と再評価で元の任意特殊化へ戻す。t が元の係数環で可逆とは仮定しない。w=Σ t^i z_i について t=0 で z_0∈ker D。ker の加法挿入不変性で定数項を取り除き、t の saturation を使い残りを一段ずつ下げて全 z_i∈ker D。多変数では有限 support の各指数より大きい整数 N を選び X_i=t^(N^i) と置換する。指数 Σ α_i N^i の基数 N 展開の一意性により係数の混同なく一変数の場合に還元（support が定数だけなら直接）。従って一般係数の χ 評価の全係数が ker D に入り、両側イデアル CH⊂ker D。
+
+[ChEltOne.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ChEltOne.lean) と [KMem.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/KMem.lean)：任意係数代数の有限純テンソル和を一般生成元からの評価で書くため、χ(x)(x) は 1⊗CH の係数代数線形 span に属する。特に A⊗E≃E に戻せば元の χ_D(x)(x)∈CH。前段の包含で ker D に入る。これは一般 determinant law に対する主張であって、群元が実際の n×n 行列表示を持つという仮定を追加しない。基底変換・一般係数恒等式の自然性は上の DGmap と DToDet を介して使用する。
+
+#### 3. π_maps から六関係を個別に零化
+
+[CharpolyElementEqAevalGroupElement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/CharpolyElementEqAevalGroupElement.lean)：push:R[P]→S[G0.G₀] は係数 π と群写像 p の合成。単項式 [g]a↦[p(g)]π(a)、有限和で全体。特性多項式の変数 X の係数写像と群写像が可換、π_maps の determinant law 同一性を適用して
+π(λ_i^D(x))=λ_i^(D_S)(push x)。
+i=1 で trace。同時に B[G0.G₀] から S[G0.G₀] への係数変換も trace と可換。ii は Rel の六種で生成される可換係数環 R のイデアル。各生成元を検算する。
+
+- ker：πo0(k)=1 なら push([h]([k]−1))=[p(h)](1−1)=0。trace の値も0。
+- pol：g'=ct g ct^(-1) の πo0 像は c による共役。ε の両群での一致と係数写像での単元整数冪の保存から、twisted inverse の像は基準群の star([p(g)]) の係数変換そのもの。u.P の λ_i 一致で差は0。
+- ord：局所群写像と p の可換性、π(ψ)=基準側 ψ の係数変換により順序付き積 oEl は基準側 oEl の係数変換。非可換積の順序を変更せず u.Ord を適用して trace=0。
+- ine：Adapted の hAd.2 で残余 inertia 部分群 r.Ip に当該像が入る。基準側の u.I を使用して tr([p(h)]([g]−1))=0。局所群全体の消滅を仮定しない。
+- q1：[SpRoots.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/SpRoots.lean) は splitting algebra の定義イデアルが多項式の係数差で生成されることから ∏_i(X−Sp.u_ji)=map χ_j(X)。π_maps で π(U_ji)=Sp.u_ji、p(ph_j)=T.sg_j。よって ∏([p(ph_j)]−π(U_ji))=χ_(D_S)([T.sg_j])([T.sg_j])。第2節でこれは det kernel、任意左因子 h に第1節を適用して trace=0。群環の中で積自体が零と結論していない。
+- q2：partial product に掛かる [ta_j]−1−y_ji は p(ta_j)=1、π(y_ji)=0 で群環内の0。積と trace は0。
+
+以上から ii⊂ker π、従って π は R/ii→S へ唯一に降下する。逆包含は不要で未主張。πb の全射、素イデアルの対応および近似消滅 A.ex は別の定理・入力である。
+
+**判定。** piKer の六関係と必要な CH⊂det kernel、trace の kernel 消滅、係数・群写像の可換性を再計算。DkerOfKills の冪零精度比較と DChKer の saturation・係数抽出を区別して確認した。d_comm 等の引用定理の全内部証明、NonssT の移送、A.ex の上流供給は残責務。PLAN のみ追記。同一担当者による再計算と別観点再読。独立第三者査読・外部Lean全再ビルドは承認済み完了条件外。
