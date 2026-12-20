@@ -4,10 +4,10 @@ volume: "foundations"
 status: "supplementary"
 prerequisites: ["ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
 official_scope: []
-learning_objectives: ["局所のshift・符号・shearでプローブの条件を検証する","seed値を差し引いた読み出し増分と非負性を導く","出現・供給・cut ruleを区別し局所制御に適用する","高いtapと加算則による供給を証明する"]
-definitions: [{"id":"ATX7-DEF-01","name":"プローブ"},{"id":"ATX7-DEF-02","name":"読み出しと付着"},{"id":"ATX7-DEF-03","name":"seed値"},{"id":"ATX7-DEF-04","name":"読み出し増分"},{"id":"ATX7-DEF-05","name":"読み出しの出現"},{"id":"ATX7-DEF-06","name":"読み出しの供給"}]
+learning_objectives: ["局所のshift・符号・shearでプローブの条件を検証する","補助変数の基準値を差し引いた読み出し増分と非負性を導く","出現・供給・cut ruleを区別し局所制御に適用する","高いtapと加算則による供給を証明する"]
+definitions: [{"id":"ATX7-DEF-01","name":"プローブ"},{"id":"ATX7-DEF-02","name":"読み出しと付着"},{"id":"ATX7-DEF-03","name":"補助変数の基準値"},{"id":"ATX7-DEF-04","name":"読み出し増分"},{"id":"ATX7-DEF-05","name":"読み出しの出現"},{"id":"ATX7-DEF-06","name":"読み出しの供給"}]
 theorems: [{"id":"ATX7-PROP-01","name":"読み出し増分の非負性と出現による加算"},{"id":"ATX7-LEM-01","name":"供給のcut rule"},{"id":"ATX7-PROP-02","name":"高いtapによる供給"},{"id":"ATX7-PROP-03","name":"供給された読み出しの加算則"}]
-canonical_examples: ["有限群の分割記録","負のseed値","高いtapの温度"]
+canonical_examples: ["有限群の分割記録","負の補助変数の基準値","高いtapの温度"]
 problem_patterns: ["ATX7-A01","ATX7-A02","ATX7-A03","ATX7-A04","ATX7-B01","ATX7-B02","ATX7-B03","ATX7-C01"]
 past_exam_alignment: []
 integrated_exam_problems: []

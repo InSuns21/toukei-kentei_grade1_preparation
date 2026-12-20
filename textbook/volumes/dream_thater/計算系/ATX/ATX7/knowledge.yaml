@@ -17,10 +17,10 @@ concepts:
     introduction_aliases: ["定義（読み出しと付着）"]
     requires: ["arithmetic-tensor.probe","arithmetic-tensor.context-value-type","arithmetic-tensor.context-extension"]
   - id: arithmetic-tensor.probe-seed-value
-    name: "seed値"
+    name: "補助変数の基準値"
     kind: definition
     introduction: formal
-    introduction_aliases: ["定義（seed値）"]
+    introduction_aliases: ["定義（補助変数の基準値）"]
     requires: ["arithmetic-tensor.probe","arithmetic-tensor.context-cone-value"]
   - id: arithmetic-tensor.reading-increment
     name: "読み出し増分"

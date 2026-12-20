@@ -6,7 +6,7 @@
 
 ## 1. 一つのportを自由に動かして測る
 
-[seed値](../ATX7/index.md#def-atx7-probe-seed-value)はportを0に固定して測りました。今度はportも独立変数として走らせ、seed分を除いた値を測ります。
+[補助変数の基準値](../ATX7/index.md#def-atx7-probe-seed-value)はportを0に固定して測りました。今度はportも独立変数として走らせ、補助変数分を除いた値を測ります。
 
 <a id="def-atx8-probe-length"></a>
 
@@ -23,17 +23,17 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx8-probe-length -->
-**定義の確認**。単一tap $T_a$ にはseedがなく、$s(T_a)=0$ です。[錐値の計算](../ATX6/index.md#def-atx6-cone)から $\ell(T_a)=W_I(a)\ln|X|$。$I=[\pi/3,2\pi/3]$、$a=-2e$ なら $-\ln|X|$ です。長さは普通の幾何学的な距離ではなく負にもなります。全地点を $v$ 移動すると、[錐値の平行移動則](../ATX6/index.md#prop-atx6-existence)によるseedの移動項が相殺され、長さの変化は $W_I(v)\ln|X|$ です。
+**定義の確認**。単一tap $T_a$ には補助変数がなく、$s(T_a)=0$ です。[錐値の計算](../ATX6/index.md#def-atx6-cone)から $\ell(T_a)=W_I(a)\ln|X|$。$I=[\pi/3,2\pi/3]$、$a=-2e$ なら $-\ln|X|$ です。長さは普通の幾何学的な距離ではなく負にもなります。全地点を $v$ 移動すると、[錐値の平行移動則](../ATX6/index.md#prop-atx6-existence)による補助変数の移動項が相殺され、長さの変化は $W_I(v)\ln|X|$ です。
 <!-- definition-example-end -->
 
-二つのプローブが同じportを記録するように重ね、seedは独立に取ります。この結合によって長さがどれだけ増えるかを測ると、プローブの優劣を方向付きで比較できます。
+二つのプローブが同じportを記録するように重ね、補助変数は独立に取ります。この結合によって長さがどれだけ増えるかを測ると、プローブの優劣を方向付きで比較できます。
 
 <a id="def-atx8-probe-joint-defect"></a>
 
 <!-- formal-statement-start -->
 > **定義（結合プローブと有向欠損）**
 >
-> 同じport群・sectorのプローブ $F,G$ を、共通portと互いに独立なseedで結合したプローブを $F\vee G$ と書く。有向欠損を
+> 同じport群・sectorのプローブ $F,G$ を、共通portと互いに独立な補助変数で結合したプローブを $F\vee G$ と書く。有向欠損を
 
 $$
 D(G\mid F)=\ell(F\vee G)-\ell(F)
@@ -43,7 +43,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx8-probe-joint-defect -->
-**定義の確認**。$F=T_a,G=T_b$ では結合は同じ変数の二地点のtapです。各プローブの割当てを与える射影は全体として単射であり、[プローブの条件](../ATX7/index.md#def-atx7-probe)を保ちます。零portでseedが分離するため $s(F\vee G)=s(F)+s(G)$、従って一般にも
+**定義の確認**。$F=T_a,G=T_b$ では結合は同じ変数の二地点のtapです。各プローブの割当てを与える射影は全体として単射であり、[プローブの条件](../ATX7/index.md#def-atx7-probe)を保ちます。零portで補助変数が分離するため $s(F\vee G)=s(F)+s(G)$、従って一般にも
 
 $$
 D(G\mid F)=\Pi(F\vee G)-\Pi(F)-s(G)=c_F(G(x))
@@ -129,7 +129,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$\mathcal A$ が $F(f)$ を供給するとします。独立コピー $F$ のportを $y$、seedを $u$ とし、$G$ のseedを $v$ とします。[分離補題](#lem-atx8-probe-decoupling)から
+$\mathcal A$ が $F(f)$ を供給するとします。独立コピー $F$ のportを $y$、補助変数を $u$ とし、$G$ の補助変数を $v$ とします。[分離補題](#lem-atx8-probe-decoupling)から
 
 $$
 c_{\mathcal A}(G(f))
@@ -142,7 +142,7 @@ $$
 \Pi((\mathcal A\times G)[F(y'-f)])
 $$
 
-に等しくなります。ここで $\mathcal A\times G$ はport $y'$ を持つ独立な $G$ との積で、$u$ は新seedです。$\mathcal A$ の拡張なので $F(f)$ は供給されたままです。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)と符号則により、$F(y'-f)$ を $F(y')$ に変えても増分、従って付着後の値は変わりません。この後者は $\mathcal A$ と結合プローブの独立積ですから
+に等しくなります。ここで $\mathcal A\times G$ はport $y'$ を持つ独立な $G$ との積で、$u$ は新補助変数です。$\mathcal A$ の拡張なので $F(f)$ は供給されたままです。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)と符号則により、$F(y'-f)$ を $F(y')$ に変えても増分、従って付着後の値は変わりません。この後者は $\mathcal A$ と結合プローブの独立積ですから
 
 $$
 \Pi((\mathcal A\times F)[G(f+y)])
@@ -200,7 +200,7 @@ $$
 
 欠損0なら[増分上界](#prop-atx8-probe-defect-bound)を $F(f)$ が供給される任意の拡張に適用して $G(f)$ の増分0を得ます。逆に供給の含意を $F$ 自身のportに適用すれば、$D(G\mid F)=c_F(G(x))=0$ です。含意の反射性・推移性により前順序であり、相互含意で同一視すると反対称性も成立します。
 
-結合の付着は二読み出しの付着と同じで、seedの差し引きも和です。両方が供給されるなら任意の拡張で両増分0、逆に結合が供給されるならどちらを最初に付着しても二増分は非負で総和0です。従って結合の供給は両方の供給と同値であり、結合が最小上界となります。
+結合の付着は二読み出しの付着と同じで、補助変数の差し引きも和です。両方が供給されるなら任意の拡張で両増分0、逆に結合が供給されるならどちらを最初に付着しても二増分は非負で総和0です。従って結合の供給は両方の供給と同値であり、結合が最小上界となります。
 
 $G\le F$ なら $\ell(F\vee G)=\ell(F)$ です。従って
 
@@ -230,7 +230,7 @@ $$
 <!-- formal-statement-start -->
 > **定義（読み出しリストと結合増分）**
 >
-> $\mathcal C$ の元の値に対する適合する読み出しの有限リスト $\mathcal L$ を、互いに別の新seedで順次付着する。付着後を $\mathcal C[\mathcal L]$ と書き、結合増分を
+> $\mathcal C$ の元の値に対する適合する読み出しの有限リスト $\mathcal L$ を、互いに別の新補助変数で順次付着する。付着後を $\mathcal C[\mathcal L]$ と書き、結合増分を
 
 $$
 c_{\mathcal C}(\mathcal L)=\Pi(\mathcal C[\mathcal L])-\Pi(\mathcal C)
@@ -241,7 +241,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx8-probe-reading-list -->
-**定義の確認**。$\mathcal L=(F(f),F(f))$ では第一の付着後に $F(f)$ が出現するので第二の増分は0です。seedは二組あるため式の和は $2s(F)$ となり、結合増分は第一の増分だけになります。一般に各段の増分を足すと中間contextの値が望遠鏡和で相殺されて上式になります。元の値だけに付着するので、付着の順序を変えても本体の積は同じであり結合増分は不変です。
+**定義の確認**。$\mathcal L=(F(f),F(f))$ では第一の付着後に $F(f)$ が出現するので第二の増分は0です。補助変数は二組あるため式の和は $2s(F)$ となり、結合増分は第一の増分だけになります。一般に各段の増分を足すと中間contextの値が望遠鏡和で相殺されて上式になります。元の値だけに付着するので、付着の順序を変えても本体の積は同じであり結合増分は不変です。
 <!-- definition-example-end -->
 
 <a id="prop-atx8-probe-list-comparison"></a>
@@ -277,9 +277,9 @@ $$
 c_{\mathcal E}(\mathcal M)+c_{\mathcal E[\mathcal M]}(\mathcal L).
 $$
 
-第二項は各段の非負増分の和です。順序不変性から最初の不等式が成立し、同値なら逆向きも成立します。さらに $\mathcal C[\mathcal M]$ が元の値の読み出し $H(h)$ を供給するなら、$\mathcal C[\mathcal L][\mathcal M]$ でも供給します。$\mathcal C[\mathcal L]$ は $\mathcal M$ を供給するので[cut rule](../ATX7/index.md#lem-atx7-reading-cut)を繰り返して $\mathcal M$ を外せます。逆方向も成立します。新seed同士の対応を主張しているわけではありません。
+第二項は各段の非負増分の和です。順序不変性から最初の不等式が成立し、同値なら逆向きも成立します。さらに $\mathcal C[\mathcal M]$ が元の値の読み出し $H(h)$ を供給するなら、$\mathcal C[\mathcal L][\mathcal M]$ でも供給します。$\mathcal C[\mathcal L]$ は $\mathcal M$ を供給するので[cut rule](../ATX7/index.md#lem-atx7-reading-cut)を繰り返して $\mathcal M$ を外せます。逆方向も成立します。新補助変数同士の対応を主張しているわけではありません。
 
-置換上界は $F(f)$、次に $G(f)$ を付着した総増分を使います。第二段は $F(f)$ が出現するので[増分上界](#prop-atx8-probe-defect-bound)より高々 $D(G\mid F)$。逆順で第一段が $c_{\mathcal C}(G(f))$、第二段は非負です。従って表示の上界が得られます。他の読み出しを全て先に付着したcontextで同じ不等式を使えば、リスト中の置換にも適用できます。
+置換上界は $F(f)$、次に $G(f)$ を付着した総増分を使います。第二段は $F(f)$ が出現するので[増分上界](#prop-atx8-probe-defect-bound)より高々 $D(G\mid F)$。逆順で第一段が $c_{\mathcal C}(G(f))$、第二段は非負です。従って表示の上界が得られます。他の読み出しを全て先に付着したcontextを新たな出発点に取ります。このcontextで直前の置換上界を適用すると、リスト中の一項についても同じ上界が得られます。
 <!-- proof-end -->
 
 特に $F\le G$ なら、リスト中の $F(f)$ を $G(f)$ に置き換える費用差は0以上 $\ell(G)-\ell(F)$ 以下です。逆向きの置換上界では $D(F\mid G)=0$、順方向では $D(G\mid F)=\ell(G)-\ell(F)$ だからです。
@@ -415,12 +415,12 @@ $I=[\pi/3,2\pi/3]$、$|X|=5$ とします。温度 $-3,2$ の単一tapの長さ�
 
 **問題**
 
-二プローブの錐値が $\Pi(F)=4,\Pi(G)=6,\Pi(F\vee G)=8$、seed値が $s(F)=1,s(G)=2$ とします。長さ、有向欠損、距離を求めてください。
+二プローブの錐値が $\Pi(F)=4,\Pi(G)=6,\Pi(F\vee G)=8$、補助変数の基準値が $s(F)=1,s(G)=2$ とします。長さ、有向欠損、距離を求めてください。
 
 <!-- solution-start -->
 **詳細解答**
 
-長さは $4-1=3,6-2=4$、結合ではseed値が $1+2=3$ なので長さ $8-3=5$。従って $D(G\mid F)=5-3=2,D(F\mid G)=5-4=1$。[距離](#prop-atx8-probe-order-metric)は $2+1=3$。両欠損が正なので順序では比較できません。
+長さは $4-1=3,6-2=4$、結合では補助変数の基準値が $1+2=3$ なので長さ $8-3=5$。従って $D(G\mid F)=5-3=2,D(F\mid G)=5-4=1$。[距離](#prop-atx8-probe-order-metric)は $2+1=3$。両欠損が正なので順序では比較できません。
 <!-- solution-end -->
 
 <a id="ex-atx8-a03"></a>
@@ -484,7 +484,7 @@ $I=[\pi/3,2\pi/3]$、$X=\mathbb Z/2\mathbb Z$ とし、独立な $x,y$ が温度
 <!-- solution-start -->
 **詳細解答**
 
-$F$ のport $x$ に $G(x),H(x)$ を付着した総増分を $q$ とします。最初は $D(G\mid F)$、次は $G(x)$ が出現するため[増分上界](#prop-atx8-probe-defect-bound)で高々 $D(H\mid G)$。従って $q\le D(G\mid F)+D(H\mid G)$。逆順では $q=D(H\mid F)+c_{F[H(x)]}(G(x))$ で第二項は非負です。よって所望の不等式です。新seedが独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
+$F$ のport $x$ に $G(x),H(x)$ を付着した総増分を $q$ とします。最初は $D(G\mid F)$、次は $G(x)$ が出現するため[増分上界](#prop-atx8-probe-defect-bound)で高々 $D(H\mid G)$。従って $q\le D(G\mid F)+D(H\mid G)$。逆順では $q=D(H\mid F)+c_{F[H(x)]}(G(x))$ で第二項は非負です。よって所望の不等式です。新補助変数が独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
 <!-- solution-end -->
 
 <a id="ex-atx8-b03"></a>
@@ -516,5 +516,5 @@ $I=[\pi/3,2\pi/3]$、$X=\mathbb Z/3\mathbb Z$ とし、独立な新変数 $x,y$ 
 <!-- solution-start -->
 **詳細解答**
 
-各容量は $2W_I(e)\ln3=\ln3$ です。$x,y$ を最初に温度2で読むと、それぞれが独立な新変数の床からの読み出しなので[容量上界と達成](#prop-atx8-probe-capacity-bound)により各増分 $\ln3$。その後、二つの明示tapを保持し局所写像 $(u,v)\mapsto(u,v,u+v)$ を使えば $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$、欠損量は $3\ln3-2\ln3=\ln3$。逆順の例として $x+y$ を先に読み、次に $x$ を読むと、二値が温度2で得られ $y=(x+y)-x$ もそこで計算できるので第三段は0です。第一段は[分離補題](#lem-atx8-probe-decoupling)と[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により $\ln3$。残りの総増分は順序不変性で $\ln3$ です。どの順序でも付着する三因子は同じで、seedはないため総増分は同じです。
+各容量は $2W_I(e)\ln3=\ln3$ です。$x,y$ を最初に温度2で読むと、それぞれが独立な新変数の床からの読み出しなので[容量上界と達成](#prop-atx8-probe-capacity-bound)により各増分 $\ln3$。その後、二つの明示tapを保持し局所写像 $(u,v)\mapsto(u,v,u+v)$ を使えば $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$、欠損量は $3\ln3-2\ln3=\ln3$。逆順の例として $x+y$ を先に読み、次に $x$ を読むと、二値が温度2で得られ $y=(x+y)-x$ もそこで計算できるので第三段は0です。第一段は[分離補題](#lem-atx8-probe-decoupling)と[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により $\ln3$。残りの総増分は順序不変性で $\ln3$ です。どの順序でも付着する三因子は同じで、補助変数はないため総増分は同じです。
 <!-- solution-end -->
