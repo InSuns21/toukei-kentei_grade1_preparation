@@ -1,7 +1,7 @@
 chapter: PQC2
 scope: dream-theater
 coverage: complete
-prerequisites: [F0-00E1, LA3C, RA7]
+prerequisites: [F0-00E1, LA3C, RA7, NDA3, QMC3]
 forward_references: []
 concepts:
   - id: post-quantum-cryptography.full-rank-lattice
@@ -9,7 +9,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（全階数格子と格子基底）"]
-    requires: [linear.basis, linear.determinant-invertibility-criterion]
+    requires: [diophantine.full-rank-lattice, linear.basis, linear.determinant-invertibility-criterion]
   - id: post-quantum-cryptography.integer-unimodular
     name: "整数ユニモジュラ行列"
     kind: definition
@@ -21,25 +21,25 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（格子の半開基本平行多面体）"]
-    requires: [post-quantum-cryptography.full-rank-lattice]
+    requires: [diophantine.lattice-fundamental-domain, post-quantum-cryptography.full-rank-lattice]
   - id: post-quantum-cryptography.lattice-covolume
     name: "格子の余体積"
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（格子の余体積）"]
-    requires: [post-quantum-cryptography.fundamental-parallelepiped, analysis.linear-volume-scaling]
+    requires: [diophantine.lattice-covolume, post-quantum-cryptography.fundamental-parallelepiped, analysis.linear-volume-scaling]
   - id: post-quantum-cryptography.dual-lattice
-    name: "双対格子"
+    name: "全階数格子の双対"
     kind: definition
     introduction: formal
-    introduction_aliases: ["定義（双対格子）"]
-    requires: [post-quantum-cryptography.full-rank-lattice, linear.inner-product]
+    introduction_aliases: ["定義（全階数格子の双対）"]
+    requires: [numerical.dual-lattice, post-quantum-cryptography.full-rank-lattice, linear.inner-product]
   - id: post-quantum-cryptography.lattice-local-finiteness
     name: "格子の有界集合内での有限性"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（格子の有界集合内での有限性）"]
-    requires: [post-quantum-cryptography.full-rank-lattice]
+    requires: [diophantine.covolume-basis-independence, topology.bounded-set, post-quantum-cryptography.full-rank-lattice]
   - id: post-quantum-cryptography.integer-basis-change
     name: "格子基底の整数変換判定"
     kind: theorem
@@ -57,7 +57,7 @@ concepts:
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（余体積の基底不変性）"]
-    requires: [post-quantum-cryptography.lattice-covolume, post-quantum-cryptography.integer-basis-change]
+    requires: [diophantine.covolume-basis-independence, post-quantum-cryptography.lattice-covolume, post-quantum-cryptography.integer-basis-change]
   - id: post-quantum-cryptography.dual-basis-formula
     name: "双対格子の基底公式"
     kind: theorem

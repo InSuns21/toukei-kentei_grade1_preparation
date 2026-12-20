@@ -2,7 +2,7 @@ chapter: PQC1
 scope: dream-theater
 coverage: complete
 prerequisites: [QCR1, QCR2, QCR3, MCR20, MCR27, MCR30]
-forward_references: []
+forward_references: [elliptic-curve.isogeny]
 concepts:
   - id: post-quantum-cryptography.pq-game
     name: "耐量子二世界ゲーム"

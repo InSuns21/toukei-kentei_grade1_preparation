@@ -2,7 +2,7 @@ id: PQC2
 title: "格子の基底と双対格子"
 volume: foundations
 status: supplementary
-prerequisites: [F0-00E1, LA3C, RA7]
+prerequisites: [F0-00E1, LA3C, RA7, NDA3, QMC3]
 official_scope: []
 learning_objectives:
   - 格子の基底座標から格子点の有限性と所属を判定できる
@@ -14,7 +14,7 @@ definitions:
   - { id: PQC2-DEF-02, name: "整数ユニモジュラ行列" }
   - { id: PQC2-DEF-03, name: "格子の半開基本平行多面体" }
   - { id: PQC2-DEF-04, name: "格子の余体積" }
-  - { id: PQC2-DEF-05, name: "双対格子" }
+  - { id: PQC2-DEF-05, name: "全階数格子の双対" }
 theorems:
   - { id: PQC2-THM-01, name: "格子の有界集合内での有限性" }
   - { id: PQC2-THM-02, name: "格子基底の整数変換判定" }
