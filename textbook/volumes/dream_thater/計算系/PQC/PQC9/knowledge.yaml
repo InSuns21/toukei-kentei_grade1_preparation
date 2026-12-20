@@ -1,0 +1,42 @@
+chapter: PQC9
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC8, F0-00P7]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.lwe-sample
+    name: "LWE標本"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（LWE標本）"]
+    requires: []
+  - id: post-quantum-cryptography.lwe-search
+    name: "探索LWE"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（探索LWE）"]
+    requires: ["post-quantum-cryptography.lwe-sample"]
+  - id: post-quantum-cryptography.lwe-decision
+    name: "判定LWE"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（判定LWE）"]
+    requires: ["post-quantum-cryptography.lwe-sample"]
+  - id: post-quantum-cryptography.lwe-likelihood
+    name: "LWE標本の尤度"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（LWE標本の尤度）"]
+    requires: ["post-quantum-cryptography.lwe-sample", "stat.likelihood"]
+  - id: post-quantum-cryptography.lwe-residual
+    name: "誤った秘密の残差分布"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（誤った秘密の残差分布）"]
+    requires: ["post-quantum-cryptography.lwe-sample"]
+  - id: post-quantum-cryptography.lwe-parity
+    name: "独立なビット誤差のパリティ"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（独立なビット誤差のパリティ）"]
+    requires: ["post-quantum-cryptography.lwe-sample"]
