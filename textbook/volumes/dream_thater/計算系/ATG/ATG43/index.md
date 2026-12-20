@@ -2,7 +2,7 @@
 
 前講では、二つの表示の相対法則から距離を作りました。今度は二つの表示をテンソル積にしたいのですが、一般の生成テンソルには、条件を課した行と捨てた行の情報をどう交換するかという問題が残ります。恒等wireから始める表示に制限し、反対側のハブに補完行を置くことで解決します。その後、二つの表示を同時に動かしたときの距離を求めます。
 
-一次資料：[Adelic comparison for tensors and Hodge filtrations, B.4–B.5](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L2659-L3017)。[正原始線形表示](../ATG41/index.md#def-atg41-pp) の記法と反復条件を引き継ぎます。$0<\lambda\le B^{-1/2}$、クラウド地点数と温度は有界、変数数は多項式以下、総変数次元は出力次元の定数倍以下です。まず固定 $B$ でハブ距離 $h$ の極限を取り、その後で $B$ の超極限を取ります。等式は特記しない限り総次元尺度に対する $o_{\mathcal U}(D)$ を除いたものです。対数は自然対数です。$B$ は反復数、$D$ はその反復での共通次元尺度、$\mathcal U$ は [前講までの非主超フィルターと誤差の規約](../ATG41/index.md#def-atg41-pp) に従います。$P$ は無限素点の局所汎関数、$H$ は対応する幾何汎関数です（[アデール比較定理](../ATG40/index.md#thm-atg40-adelic)）。
+一次資料：[Adelic comparison for tensors and Hodge filtrations, B.4–B.5](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L2659-L3017)。[正原始線形表示](../ATG41/index.md#def-atg41-pp) の記法と反復条件を引き継ぎます。$0<\lambda\le B^{-1/2}$、クラウド地点数と温度は有界、変数数は多項式以下、総変数次元は出力次元の定数倍以下です。$B$ は反復数、$D$ はその反復での共通次元尺度、$\mathcal U$ は [前講までの非主超フィルターと誤差の規約](../ATG41/index.md#def-atg41-pp) に従います。まず固定 $B$ でハブ距離 $h$ の極限を取り、その後で $B$ の超極限を取ります。等式は特記しない限り総次元尺度に対する $o_{\mathcal U}(D)$ を除いたものです。対数は自然対数です。$P$ は無限素点の局所汎関数、$H$ は対応する幾何汎関数です（[アデール比較定理](../ATG40/index.md#thm-atg40-adelic)）。
 
 ## 1. 恒等wireに限定した表示
 
@@ -209,7 +209,7 @@ $U_0^{-\mathsf T}=\overline{U_0}$ もユニタリです。上のブロック行�
 <!-- formal-statement-start -->
 > **定義（小さい表示の双対構成）**
 >
-> Q 型の変数空間 $E$ と出力空間 $Y$ の間の小さい表示を、関係
+> Q 型の変数空間 $E$ と出力空間 $Y$ の間の小さい表示 $A$ を、関係
 >
 > $\mathcal R=\{(x,y):Rx=0,\ y=Sx\}$ とする。
 >
