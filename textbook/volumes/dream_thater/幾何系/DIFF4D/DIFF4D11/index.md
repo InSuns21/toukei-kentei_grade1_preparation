@@ -6,13 +6,25 @@ $M$ は連結・閉・向き付き滑らかな4次元Riemann多様体とし、[S
 
 [半スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles) を $W^\pm$、[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line) を $L$ とします。
 
-$A$ は $L$ の滑らかなユニタリ接続、$\psi$ は $W^+$ の滑らかな切断です。Hermitian内積は第一変数で共役線形とします。$F_A$ は虚数値2形式、$F_A^+$ はその自己双対成分です。
+$A$ は $L$ の滑らかなユニタリ接続、$\psi$ は $W^+$ の滑らかな切断です。Hermitian内積は第一変数で共役線形とします。$F_A$ はユニタリ接続の曲率（虚数値2形式）です。[自己双対直交分解](../DIFF4D1/index.md#prop-diff4d1-splitting) を虚数値形式にも延長し、Hodge星を $*$ として $F_A^+=(F_A+*F_A)/2$ とします。以下、行列の右上の $*$ は共役転置であり、形式に作用するHodge星とは区別します。
 
 <!-- definition-example-audit: strict -->
 
 ## 1. スピノルから自己双対曲率を作る
 
-一点で正スピノルを複素2成分の列 $\psi=(a,b)^t$ と表します。列とその共役転置の積は Hermitian 行列ですが、跡は $|\psi|^2$ です。[自己双対2形式と半スピノル](../DIFF4D2/index.md#prop-diff4d2-dual-action) では実自己双対2形式のClifford作用は跡零反自己共役行列全体への実線形同型でした。虚数倍すると跡零Hermitian行列全体になります。この同型を $c_+:i\Lambda^+\to\operatorname{Herm}_0(W^+)$ と書きます。ここで $\operatorname{Herm}_0$ は跡零Hermitian自己準同型の実ベクトル束です。跡成分を引けばスピノルから曲率と同じ型の量を作れます。
+一点で $W^+$ の正規直交複素基底を選び、正スピノルを成分列 $\psi=(a,b)^t$ と表します。$t$ は転置、$\psi^*=(\bar a,\bar b)$ は共役転置です。任意の成分列 $v=(v_1,v_2)^t$ について
+
+$$
+\psi^*v=\bar a v_1+\bar b v_2=\langle\psi,v\rangle.
+$$
+
+従って $v\mapsto\psi\langle\psi,v\rangle$ の行列は
+
+$$
+\psi\psi^*=\begin{pmatrix}|a|^2&a\bar b\\b\bar a&|b|^2\end{pmatrix}.
+$$
+
+共役転置しても変わらないので Hermitian 行列であり、跡（対角成分の和）は $|\psi|^2=|a|^2+|b|^2$ です。[自己双対2形式と半スピノル](../DIFF4D2/index.md#prop-diff4d2-dual-action) では実自己双対2形式のClifford作用は跡零反自己共役行列全体への実線形同型でした。Clifford作用を複素線形に延長し、正スピノル束への制限を $c_+$ と書きます。実自己双対2形式の束を $\Lambda^+$ とすると、虚数倍により実線形同型 $c_+:i\Lambda^+\to\operatorname{Herm}_0(W^+)$ が得られます。ここで $\operatorname{Herm}_0$ は跡零Hermitian自己準同型の実ベクトル束です。単位行列 $I_2$ の跡は2なので、外積行列から $|\psi|^2 I_2/2$ を引けば跡が零になり、Hermitian性も保たれます。従って同型の逆像を取ればスピノルから曲率と同じ型の量を作れます。
 
 <a id="def-diff4d11-quadratic"></a>
 
@@ -28,7 +40,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-quadratic -->
-**定義の確認**。 DIFF4D2 の正規直交自己双対基底 $u_j^+$ では $c_+(u_j^+)=\sqrt2 J_j$ でした。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
+**定義の確認**。 [自己双対2形式と半スピノルの対応](../DIFF4D2/index.md#prop-diff4d2-dual-action) の正規直交自己双対基底 $u_j^+$（$j=1,2,3$）では $c_+(u_j^+)=\sqrt2 J_j$ でした。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
 
 $$
 c_+(-i\sqrt2\,u_1^+)=-2iJ_1
@@ -47,7 +59,13 @@ b\bar a&(|b|^2-|a|^2)/2
 \end{pmatrix}.
 $$
 
-これは共役転置で不変で、対角成分の和は零です。局所枠をユニタリ行列 $U$ で変えると列は $U^{-1}\psi$ となり、$T$ は $U^{-1}T_\psi U$ と変換します。Clifford作用の同変性により逆像も対応する2形式の枠変更で変換されるので、$q$ は大域的に定まります。
+これは共役転置で不変で、対角成分の和は零です。局所枠をユニタリ行列 $U$ で変えると列は $U^{-1}\psi$ となり、$U^*=U^{-1}$ なので
+
+$$
+(U^{-1}\psi)(U^{-1}\psi)^*=U^{-1}\psi\psi^*U.
+$$
+
+ノルムは枠の変更で不変なので $T_{U^{-1}\psi}=U^{-1}T_\psi U$ です。[Clifford作用の枠独立性](../DIFF4D2/index.md#prop-diff4d2-clifford-relations) により逆像も対応する2形式の枠変更で変換されるので、$q$ は大域的に定まります。
 
 <a id="prop-diff4d11-quadratic-norm"></a>
 
@@ -72,14 +90,21 @@ $$
 
 $u=|\psi|^2$ と置きます。$\psi\psi^*\psi=u\psi$ なので $T_\psi\psi=(u-u/2)\psi$ です。$\psi\ne0$ の場合、その直交補空間では $\psi^*v=0$ なので $T_\psi v=-uv/2$。従って固有値は $u/2,-u/2$ です。$\psi=0$ なら両辺とも零です。
 
-$|H|_{\rm HS}^2=\operatorname{tr}(H^*H)$ とします。上の固有値から $|T_\psi|_{\rm HS}^2=u^2/2$ です。一方、[自己双対2形式と半スピノル](../DIFF4D2/index.md#prop-diff4d2-dual-action) の基底で $q=i\sum_j t_j u_j^+$ と書くと $t_j$ は実数です。
+$|H|_{\rm HS}^2=\operatorname{tr}(H^*H)$ とします。上の固有値から $|T_\psi|_{\rm HS}^2=(u/2)^2+(-u/2)^2=u^2/2$ です。一方、[自己双対2形式と半スピノル](../DIFF4D2/index.md#prop-diff4d2-dual-action) の基底で $q=i\sum_j t_j u_j^+$ と書くと $t_j$ は実数です。
 
 $$
 c_+(q)=i\sqrt2\sum_j t_j J_j,\qquad
 c_+(q)^2=2\sum_j t_j^2 I_2.
 $$
 
-二番目の式は $J_j^2=-I_2$ と異なる添字の反交換関係から得られます。従って
+二番目の式は [Clifford作用の行列計算](../DIFF4D2/index.md#prop-diff4d2-dual-action) で用いた $J_j^2=-I_2$ と $J_jJ_k+J_kJ_j=0$（$j\ne k$）から得られます。実際、
+
+$$
+c_+(q)^2=-2\left(\sum_j t_j^2J_j^2+
+\sum_{j<k}t_jt_k(J_jJ_k+J_kJ_j)\right).
+$$
+
+後半は零、前半は $2\sum_j t_j^2 I_2$ になります。従って
 
 $$
 |c_+(q)|_{\rm HS}^2=4\sum_j t_j^2=4|q|^2.
@@ -106,7 +131,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-equations -->
-**定義の確認**。 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選ぶと Dirac 方程式は満たしますが、[SW二次写像の固有値とノルム](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
+**定義の確認**。 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし標準自明化で接続1形式が零となる平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選びます。[Dirac作用素の局所式](../DIFF4D3/index.md#def-diff4d3-dirac) はこの枠で $D_{A_0}^+=\sum_{j=1}^4 c(e_j)\partial_j$（正スピノルに制限）となります。$e_j$ は標準座標方向、$\partial_j=\partial/\partial x_j$ です。定数切断の全偏微分は零なので Dirac 方程式は満たしますが、[SW二次写像の固有値とノルム](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
 <!-- definition-example-end -->
 
 零スピノルを持つ解はちょうど $F_A^+=0$ の接続との組です。一般の解では接続の変化がDirac作用素にも影響します。行列式接続を $A+a$（$a$ は虚数値1形式）に変えると [Spinᶜ Dirac作用素の局所式](../DIFF4D3/index.md#def-diff4d3-dirac) の位相接続が $a/2$ だけ変わり、
@@ -119,7 +144,7 @@ $$
 
 ## 3. 位相を変えても方程式は変わらない
 
-滑らかな関数 $g:M\to U(1)$ をスピノルに $g$ 倍として作用させます。[Spinᶜ群の行列式指標](../DIFF4D2/index.md#prop-diff4d2-double-cover) は位相の二乗なので、行列式線束では $g^2$ が作用します。これは [局所ゲージ作用](../../GBG/GBG8/index.md#thm-gbg8-local-transform) の右作用表示を逆元で書いた左作用の規約です。従って接続と切断の組への作用を
+滑らかな関数 $g:M\to U(1)$ をスピノルに $g$ 倍として作用させます。[Spinᶜ群の行列式指標](../DIFF4D2/index.md#def-diff4d2-det-line) は位相の二乗なので、行列式線束では $g^2$ が作用します。これは [局所ゲージ作用](../../GBG/GBG8/index.md#thm-gbg8-local-transform) の右作用表示を逆元で書いた左作用の規約です。局所枠を固定して線束の切断の成分を $g^2$ 倍すると、変換後の接続は共変微分と整合するため $A'=A+g^2d(g^{-2})$ となります。積の微分から $g^2d(g^{-2})=-2g^{-1}dg$ です。従って接続と切断の組への作用を
 
 $$
 g\cdot(A,\psi)=(A-2g^{-1}dg,g\psi)
@@ -164,7 +189,12 @@ X(g)\psi+g\nabla_X^A\psi
 -g^{-1}X(g)g\psi=g\nabla_X^A\psi.
 $$
 
-これを $c(e_j)$ で作用させて足し合わせると第一の等式です。局所位相 $f$ により $d(g^{-1}dg)=i\,d^2 f=0$。曲率差は $-2d(g^{-1}dg)=0$ です。最後に
+ここで $X(g)=dg(X)$ は関数 $g$ の $X$ 方向微分です。$e_j$ を局所正規直交接枠とし、[Dirac作用素の定義](../DIFF4D3/index.md#def-diff4d3-dirac) に代入すると
+
+$$
+D_{A'}^+(g\psi)=\sum_{j=1}^4 c(e_j)g\nabla^A_{e_j}\psi
+=gD_A^+\psi.
+$$局所位相 $f$ により $d(g^{-1}dg)=i\,d^2 f=0$。曲率差は $-2d(g^{-1}dg)=0$ です。最後に
 
 $$
 (g\psi)(g\psi)^*=|g|^2\psi\psi^*=\psi\psi^*,
@@ -209,7 +239,14 @@ SW理論では零スピノルを持つ解を可約解、非零スピノルを持
 $\psi=(1,i)^t$ に対して $T_\psi$ を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$|\psi|^2=1+1=2$。$\psi\psi^*=\begin{pmatrix}1&-i\\i&1\end{pmatrix}$ なので [SW二次写像](#def-diff4d11-quadratic) の右辺は $\begin{pmatrix}0&-i\\i&0\end{pmatrix}$ です。対角和は零で、共役転置しても不変です。
+**詳細解答**。$|\psi|^2=1+1=2$。外積行列を計算し、[SW二次写像](#def-diff4d11-quadratic) に従って $|\psi|^2 I_2/2=I_2$ を引きます。
+
+$$
+T_\psi=\begin{pmatrix}1&-i\\i&1\end{pmatrix}-I_2
+=\begin{pmatrix}0&-i\\i&0\end{pmatrix}.
+$$
+
+対角和は零で、共役転置しても不変です。
 <!-- solution-end -->
 
 <a id="ex-diff4d11-a2"></a>
@@ -253,7 +290,7 @@ $g=-1$ は $(A,0)$ と $(A,\psi)$（$\psi\not\equiv0$）のどちらを固定す
 $\psi\ne0$ と $\phi$ が同じファイバーにあり、$q(\phi)=q(\psi)$ とする。$\phi=z\psi$ を満たす $z\in U(1)$ が存在することを示せ。
 
 <!-- solution-start -->
-**詳細解答**。[ノルム公式](#prop-diff4d11-quadratic-norm) より $|\phi|^4=|\psi|^4$ で、非負性から $|\phi|^2=|\psi|^2=u>0$。二次写像の定義から $\phi\phi^*=\psi\psi^*$。両行列の像はそれぞれ $\mathbb C\phi,\mathbb C\psi$ なので一致し、$\phi=z\psi$ と書けます。ノルムが等しく $\psi\ne0$ なので $|z|=1$ です。これは一点での結論であり、零点を越える滑らかな位相の存在までは主張していません。
+**詳細解答**。[ノルム公式](#prop-diff4d11-quadratic-norm) より $|\phi|^4=|\psi|^4$ で、非負性から $|\phi|^2=|\psi|^2=u>0$。[二次写像の定義](#def-diff4d11-quadratic) から $\phi\phi^*=\psi\psi^*$。任意の $v$ に対して $\psi\psi^*v=\psi\langle\psi,v\rangle$ は $\mathbb C\psi$ に属し、$v=\psi/u$ では値が $\psi$ になるので像はちょうど $\mathbb C\psi$ です。$\phi$ についてもノルムの二乗は $u>0$ なので同じ計算が成立します。両行列が等しいため像が一致し、$\phi=z\psi$ と書けます。ノルムが等しく $\psi\ne0$ なので $|z|=1$ です。これは一点での結論であり、零点を越える滑らかな位相の存在までは主張していません。
 <!-- solution-end -->
 
 <a id="ex-diff4d11-b2"></a>
