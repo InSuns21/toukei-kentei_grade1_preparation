@@ -1,0 +1,15 @@
+id: "ATG48"
+title: "穴のある曲面の境界条件：円板補間と比較原理"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG47","ATG43","ATG42","ATG41","CA8","CA6","CA4","CM2-08","CM2-04","CAG1-10","AG3-11"]
+official_scope: []
+learning_objectives: ["主要部の一意性と係数の指数減衰を導く","双対グラフの留数ペアリングを計算する","輸送エネルギーの正負二公式と円環の規格化を導く","jetの上下界・双対評価・補間の収束を追う","分位点を使った距離比較と円板補間を構成する","平坦空間での調和延長と中心の調和性を示す","対数半径と境界データの凸性を導く"]
+definitions: [{"id":"ATG48-DEF-01","name":"Laurent係数のグラフ"},{"id":"ATG48-DEF-02","name":"境界データの輸送エネルギー"},{"id":"ATG48-DEF-03","name":"切断のjet出力"},{"id":"ATG48-DEF-04","name":"W写像とW等長写像"}]
+theorems: [{"id":"ATG48-LEM-01","name":"Laurentグラフの減衰と双対"},{"id":"ATG48-PROP-02","name":"輸送エネルギーの二公式と切断独立性"},{"id":"ATG48-PROP-03","name":"円環の輸送エネルギー公式"},{"id":"ATG48-LEM-04","name":"切断のjet評価"},{"id":"ATG48-PROP-05","name":"穴あき曲面の補間"},{"id":"ATG48-PROP-06","name":"補間の距離比較"},{"id":"ATG48-THM-07","name":"連続境界データの円板補間"},{"id":"ATG48-PROP-08","name":"補間の測地線・中心・平坦空間"},{"id":"ATG48-PROP-09","name":"輸送エネルギーの凸性"}]
+canonical_examples: ["二穴の球面のLaurent行列","原点データの体積差","円環の尾積分","二次jetの全射性","対数障壁"]
+problem_patterns: ["ATG48-A01","ATG48-A02","ATG48-A03","ATG48-A04","ATG48-B01","ATG48-B02","ATG48-B03","ATG48-B04","ATG48-B05","ATG48-C01","ATG48-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":5,"level_c":2,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":4}
