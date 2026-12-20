@@ -2144,3 +2144,44 @@ J_∞=∩J_N。x∈J_N から x_k∈J_(N+k)、x_k−x_(k+1)∈m_S^(N+k+1) を帰
 rrEx の最終段：σ=Unit⊕((Fin q×Fin n)⊕(Fin q×Fin n))、R=R1[[X_σ]]。D,ψ は定数係数の inclusion で移送。s=X_0、U_ji=ut_ji+X_(1,j,i)、y_ji=X_(2,j,i)。各変数は定数項0だから極大イデアル、U−ut も同様。任意の Tup' に対し R1→R' は D',ψ' の普遍性で唯一、各 X の像を s',U'−ut,y' に指定して co_ev。逆に Tup を保存する写像は R1 上の制限が一致し、各変数像が一致するので co_ev の一意性。従って RRObj の存在を供給する。関係 ii の消滅と π の全射はこの普遍性のみから従わず別定理。
 
 **判定。** rrEx の入力から普遍対象まで、有限分離座標・有限群 law の一般係数恒等式・有限個数の最大性・降下核の完備化・局所指標の商・有限余積・1+2qn 個の変数の普遍性を再計算した。FinE の f_level/f_limit、d_factor/d_gext 等の law 一般論、UnivLift の有限精度補題、基準残余データと Lim の供給は未解決として区別。次は piKer（CharpolyElementEqAevalGroupElement）と NonssT。PLANのみ追記、同一担当者の再計算・別観点再読。第三者独立査読・外部Lean全再ビルドは承認済み完了条件外。
+
+### 横断監査第42回（2026-12-20）：determinant law の核と piKer の六関係
+
+固定版40e56bab。第34回の近似消滅とは別に、第41回で構成した RRObj の特殊化写像 π が関係イデアル ii を正確に零化することを確認する。実定理は [CharpolyElementEqAevalGroupElement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/CharpolyElementEqAevalGroupElement.lean) の piKer。R=W.R、S=Spo、p=Λ.h.p₀∘πo0、D_S=u.D.map(B→S) と置く。以下では n≥1、π_maps と Adapted を入力する。
+
+#### 1. determinant law の核は trace の零化を供給する
+
+[DkerOfKills.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DkerOfKills.lean)：E を A 代数、D を次数 n の determinant law とする。Kills(x) は全係数代数 C、h∈C⊗E に対する D_C(1+h(1⊗x))=1。ker D は全 C と y,u,v に対する D_C(y+u(1⊗x)v)=D_C(y)。Kills から後者を示す際、C[t] の全精度 t^(j+1) の商で t は冪零。c=1+ty は有限等比級数で可逆なので
+1+t(y+uxv)=c(1+c^(-1)tuxv)。
+D の乗法性、d_comm の D(1+ab)=D(1+ba) を使い v を左に移すと第二因子の law 値が1。全 j で D(1+t(y+uxv))≡D(1+ty) mod t^(j+1)。両辺は t の多項式だから係数一致。最高次数 n の係数は斉次性からそれぞれ D(y+uxv), D(y)。従って ker D の条件。逆は y=1,u=h,v=1。加法的な単純挿入不変性（全 y に対して D(y+x)=D(y)）から Kills を導く別経路では 1+(1+th)x=(1+th)((1+th)^(-1)+x) を冪零 t で評価して1、全精度で多項式等式、t=1 と加法挿入不変性で D(1+hx)=1。可逆でない 1+h を無理に逆元化していない。
+
+x∈ker D なら任意 h に対し D(1+t h x)=D(1)=1、展開の λ_i(hx) (1≤i≤n) は0。特に n≥1 で tr_D(hx)=λ_1(hx)=0。[DToDet.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DToDet.lean) は GDet と一般 Det の群環・テンソル同型を経由して χ, λ_i, tr, Kills を一致させる。[DGmap.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DGmap.lean) は A[X]→B[X] の自然性から χ_(D.map f)(f_*x)=f_*(χ_D(x))、従って λ_i=(-1)^i coeff_(n-i) と trace の係数変換が可換であることを供給。二つの係数写像の合成も law の自然性で一致する。
+
+#### 2. Cayley–Hamilton 関係の核所属（行列の CH 定理を無条件に流用しない）
+
+[DChKer.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/DChKer.lean)：p(T)=χ_D(x) と置く。A[T]⊗E で T は中心的だから p(T)−p(x)=Q(T)(T−x)（各単項式 T^k−x^k の等比和）。任意 y について
+T−(x−y p(x))=(1−yQ(T))(T−x)+p(T)y。
+A[T]/(p(T)) に還元して determinant law の自然性・乗法性を適用すると χ_D(x−y p(x)) が p(T) のイデアルに入る。両多項式はモニック次数 n、モニック多項式での除法により等しい。ここで係数環を体と仮定しない。基底変換 A→A[T] で y=(T−x)h を選び、上の特性多項式同一性を T に評価すると
+D(T−x) D(1+h p(x))=D(T−x)。
+D(T−x)=p(T) はモニックなので A[T] の非零因子、消去して D(1+h p(x))=1、T=0 へ評価。任意係数代数への変換でも同じ議論を適用して p(x) の Kills を得る。
+
+ただし CH ideal は一般の生成元の特性多項式評価の係数で生成されるので、一点の評価が Kills だけでは十分でない。chkK は係数代数の全特殊化と全 h についての普遍 Kills 条件。t w が chkK なら t を Laurent 多項式環で逆元化して w の条件を得て、t が非零因子であることによる多項式環→Laurent 環の単射と再評価で元の任意特殊化へ戻す。t が元の係数環で可逆とは仮定しない。w=Σ t^i z_i について t=0 で z_0∈ker D。ker の加法挿入不変性で定数項を取り除き、t の saturation を使い残りを一段ずつ下げて全 z_i∈ker D。多変数では有限 support の各指数より大きい整数 N を選び X_i=t^(N^i) と置換する。指数 Σ α_i N^i の基数 N 展開の一意性により係数の混同なく一変数の場合に還元（support が定数だけなら直接）。従って一般係数の χ 評価の全係数が ker D に入り、両側イデアル CH⊂ker D。
+
+[ChEltOne.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/ChEltOne.lean) と [KMem.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebraHeight/KMem.lean)：任意係数代数の有限純テンソル和を一般生成元からの評価で書くため、χ(x)(x) は 1⊗CH の係数代数線形 span に属する。特に A⊗E≃E に戻せば元の χ_D(x)(x)∈CH。前段の包含で ker D に入る。これは一般 determinant law に対する主張であって、群元が実際の n×n 行列表示を持つという仮定を追加しない。基底変換・一般係数恒等式の自然性は上の DGmap と DToDet を介して使用する。
+
+#### 3. π_maps から六関係を個別に零化
+
+[CharpolyElementEqAevalGroupElement.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/CharpolyElementEqAevalGroupElement.lean)：push:R[P]→S[G0.G₀] は係数 π と群写像 p の合成。単項式 [g]a↦[p(g)]π(a)、有限和で全体。特性多項式の変数 X の係数写像と群写像が可換、π_maps の determinant law 同一性を適用して
+π(λ_i^D(x))=λ_i^(D_S)(push x)。
+i=1 で trace。同時に B[G0.G₀] から S[G0.G₀] への係数変換も trace と可換。ii は Rel の六種で生成される可換係数環 R のイデアル。各生成元を検算する。
+
+- ker：πo0(k)=1 なら push([h]([k]−1))=[p(h)](1−1)=0。trace の値も0。
+- pol：g'=ct g ct^(-1) の πo0 像は c による共役。ε の両群での一致と係数写像での単元整数冪の保存から、twisted inverse の像は基準群の star([p(g)]) の係数変換そのもの。u.P の λ_i 一致で差は0。
+- ord：局所群写像と p の可換性、π(ψ)=基準側 ψ の係数変換により順序付き積 oEl は基準側 oEl の係数変換。非可換積の順序を変更せず u.Ord を適用して trace=0。
+- ine：Adapted の hAd.2 で残余 inertia 部分群 r.Ip に当該像が入る。基準側の u.I を使用して tr([p(h)]([g]−1))=0。局所群全体の消滅を仮定しない。
+- q1：[SpRoots.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/AnnihilatorBaseChange/SpRoots.lean) は splitting algebra の定義イデアルが多項式の係数差で生成されることから ∏_i(X−Sp.u_ji)=map χ_j(X)。π_maps で π(U_ji)=Sp.u_ji、p(ph_j)=T.sg_j。よって ∏([p(ph_j)]−π(U_ji))=χ_(D_S)([T.sg_j])([T.sg_j])。第2節でこれは det kernel、任意左因子 h に第1節を適用して trace=0。群環の中で積自体が零と結論していない。
+- q2：partial product に掛かる [ta_j]−1−y_ji は p(ta_j)=1、π(y_ji)=0 で群環内の0。積と trace は0。
+
+以上から ii⊂ker π、従って π は R/ii→S へ唯一に降下する。逆包含は不要で未主張。πb の全射、素イデアルの対応および近似消滅 A.ex は別の定理・入力である。
+
+**判定。** piKer の六関係と必要な CH⊂det kernel、trace の kernel 消滅、係数・群写像の可換性を再計算。DkerOfKills の冪零精度比較と DChKer の saturation・係数抽出を区別して確認した。d_comm 等の引用定理の全内部証明、NonssT の移送、A.ex の上流供給は残責務。PLAN のみ追記。同一担当者による再計算と別観点再読。独立第三者査読・外部Lean全再ビルドは承認済み完了条件外。
