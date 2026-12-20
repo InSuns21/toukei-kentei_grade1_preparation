@@ -2,7 +2,7 @@ id: PQC9
 title: "LWEの定式化"
 volume: foundations
 status: supplementary
-prerequisites: ["PQC8"]
+prerequisites: [PQC8, F0-00P7]
 official_scope: []
 learning_objectives:
   - 探索LWEと判定LWEの確率実験を区別できる
