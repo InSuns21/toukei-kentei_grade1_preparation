@@ -43,7 +43,7 @@ $$
 
 ## 2. 位相数からエネルギー差を読む
 
-[Yang–Mills作用](../../GBG/GBG27/index.md#def-gbg27-yang-mills-action) と [SU(2)束の第二Chern数](../../GBG/GBG26/index.md#def-gbg26-chern-number) を次の規約で再利用します。
+[4次元Riemann計量によるYang–Mills作用](../../GBG/GBG27/index.md#def-gbg27-yang-mills-action) と [SU(2)束の第二Chern数](../../GBG/GBG26/index.md#def-gbg26-chern-number) を次の規約で再利用します。
 
 $$
 E(A)=\|F_A\|_2^2=-\int_M\operatorname{tr}(F_A\wedge *F_A),
@@ -91,7 +91,7 @@ $$
 E(B)=8\pi^2k(P)+2\|F_B^+\|_2^2.
 $$
 
-ASD接続 $A$ には同じ式を適用して $E(A)=8\pi^2k(P)$ です。二式で同じ $k(P)$ を引けば結論を得ます。積分ノルムの二乗は非負で、滑らかな形式が一点で非零なら近傍でも正の密度を持つため、ノルム零と形式が恒等的に零であることは同値です。
+ASD接続 $A$ には同じ式を適用して $E(A)=8\pi^2k(P)$ です。二式で同じ $k(P)$ を引けば結論を得ます。積分ノルムの二乗は非負で、滑らかな形式が一点で非零なら近傍でも曲率ノルムが正となるため、ノルム零と形式が恒等的に零であることは同値です。
 <!-- proof-end -->
 
 この命題は最小化の解を構成する定理ではありません。例えば $k>0$ から直ちにASD解の存在が従うわけではなく、指定の計量と束に対する方程式の可解性が別に必要です。またASD解は [Bianchi恒等式](../../GBG/GBG11/index.md#thm-gbg11-bianchi-local) を満たし、$d_A*F_A=-d_AF_A=0$ となるので [Yang–Mills方程式](../../GBG/GBG27/index.md#thm-gbg27-yang-mills-equation) の解です。逆は一般には従いません。
