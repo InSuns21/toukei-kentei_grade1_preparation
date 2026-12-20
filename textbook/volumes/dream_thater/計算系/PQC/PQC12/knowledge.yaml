@@ -1,0 +1,54 @@
+chapter: PQC12
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC11"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.cyclotomic
+    name: "2冪円分環とその有限剰余環"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（2冪円分環とその有限剰余環）"]
+    requires: []
+  - id: post-quantum-cryptography.embedding
+    name: "円分環の係数埋込みと標準埋込み"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（円分環の係数埋込みと標準埋込み）"]
+    requires: ["post-quantum-cryptography.cyclotomic"]
+  - id: post-quantum-cryptography.rlwe
+    name: "係数剰余環上のRing-LWE標本"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（係数剰余環上のRing-LWE標本）"]
+    requires: ["post-quantum-cryptography.cyclotomic"]
+  - id: post-quantum-cryptography.mlwe
+    name: "係数剰余環上のModule-LWE標本"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（係数剰余環上のModule-LWE標本）"]
+    requires: ["post-quantum-cryptography.cyclotomic"]
+  - id: post-quantum-cryptography.isometry
+    name: "2冪円分環の埋込みの直交性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（2冪円分環の埋込みの直交性）"]
+    requires: ["post-quantum-cryptography.embedding"]
+  - id: post-quantum-cryptography.multiplication
+    name: "負巡回乗算の係数行列"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（負巡回乗算の係数行列）"]
+    requires: ["post-quantum-cryptography.cyclotomic"]
+  - id: post-quantum-cryptography.blocks
+    name: "Module-LWEのブロック行列表現"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Module-LWEのブロック行列表現）"]
+    requires: ["post-quantum-cryptography.mlwe","post-quantum-cryptography.multiplication"]
+  - id: post-quantum-cryptography.error
+    name: "負巡回積の係数誤差上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（負巡回積の係数誤差上界）"]
+    requires: ["post-quantum-cryptography.multiplication"]
