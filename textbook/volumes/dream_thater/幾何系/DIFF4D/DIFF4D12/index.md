@@ -192,12 +192,12 @@ $$
 
 ### 証明の見取り図
 
-自己双対部分はスピノルの二次写像のノルム公式を使います。全曲率については直交分解でノルムの和を取り、第一Chern類の平方でノルムの差を取り、その二式を組み合わせます。
+自己双対部分は[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) で評価します。全曲率については直交分解でノルムの和を取り、第一Chern類の平方でノルムの差を取り、その二式を組み合わせます。
 
 <!-- proof-start -->
 ### 証明
 
-曲率方程式 $F_A^+=q(\psi)$ と[二次写像のノルム公式](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) から点ごとに $|F_A^+|^2=|\psi|^4/8$。積分して[スピノルの積分評価](#prop-diff4d12-integral-bound) を適用すれば第一式です。
+曲率方程式 $F_A^+=q(\psi)$ を代入します。[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) から点ごとに $|F_A^+|^2=|\psi|^4/8$。積分して[スピノルの積分評価](#prop-diff4d12-integral-bound) を適用すれば第一式です。
 
 [自己双対・反自己双対形式の外積](../DIFF4D1/index.md#prop-diff4d1-wedge-sign) により $f^+\wedge f^-=0$ であり、
 
@@ -239,7 +239,7 @@ $$
 閉4多様体上の非摂動SW解について $s\ge-9$ とする。$|\psi|$ と $|F_A^+|$ の点ごとの上界を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。[一様上界](#thm-diff4d12-spinor-bound) より $u\le9$。よって $|\psi|\le3$。[二次写像のノルム公式](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) により $|F_A^+|^2=u^2/8\le81/8$ なので $|F_A^+|\le9/(2\sqrt2)$ です。
+**詳細解答**。[一様上界](#thm-diff4d12-spinor-bound) より $u\le9$。よって $|\psi|\le3$。[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) により $|F_A^+|^2=u^2/8\le81/8$ なので $|F_A^+|\le9/(2\sqrt2)$ です。
 <!-- solution-end -->
 
 <a id="ex-diff4d12-a2"></a>
@@ -283,7 +283,7 @@ Euclid座標で $u(x)=5-\sum_{j=1}^4x_j^2$ とする。原点で $\Delta u$ を�
 $s=-8$、$u=8$ が全点で成立する非摂動SW解を仮定する。$\nabla^A\psi$ と $|F_A^+|^2$ を求めよ。この計算だけで解の存在が分かるか。
 
 <!-- solution-start -->
-**詳細解答**。$u$ は定数なので $\Delta u=0$。[スカラー恒等式](#prop-diff4d12-scalar-identity) の零階の和は $((-8)8+8^2)/4=0$。従って $|\nabla^A\psi|^2=0$ です。[二次写像のノルム公式](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) から $|F_A^+|^2=8^2/8=8$。これは既に解が存在すると仮定した必要条件であり、指定したスカラー曲率だけから平行スピノルと曲率方程式を同時に実現できるとは限りません。
+**詳細解答**。$u$ は定数なので $\Delta u=0$。[スカラー恒等式](#prop-diff4d12-scalar-identity) の零階の和は $((-8)8+8^2)/4=0$。従って $|\nabla^A\psi|^2=0$ です。[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) から $|F_A^+|^2=8^2/8=8$。これは既に解が存在すると仮定した必要条件であり、指定したスカラー曲率だけから平行スピノルと曲率方程式を同時に実現できるとは限りません。
 <!-- solution-end -->
 
 <a id="ex-diff4d12-b2"></a>
@@ -312,7 +312,7 @@ $$
 \le\|s_-\|_2\|u\|_2=\int_Mu^2
 $$
 
-となるため全て等号です。第一の等号と積分恒等式より $\|\nabla^A\psi\|_2^2=0$。滑らかなので共変微分は全点で零です。また $\|u\|_2=\|s_-\|_2$ で内積もその二乗に等しいので
+となるため全て等号です。第一の不等号が等号です。[SWスピノルの積分評価](#prop-diff4d12-integral-bound) にある第一式から $\|\nabla^A\psi\|_2^2=0$。滑らかなので共変微分は全点で零です。また $\|u\|_2=\|s_-\|_2$ で内積もその二乗に等しいので
 
 $$
 \int_M(u-s_-)^2\,dV
