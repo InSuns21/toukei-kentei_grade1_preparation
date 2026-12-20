@@ -49,7 +49,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（Gaussianの格子周期化公式）**
 >
-> 上の全階数格子 $L$、$s>0$、$c\in\mathbb R^d$ に対し、$D=|\det B|$ とすると
+> $d\ge1$、全階数格子 $L=B\mathbb Z^d$、$s>0$、$c\in\mathbb R^d$ に対し、$D=|\det B|$ とすると
 
 $$
 Z_{L,s,c}=\frac{s^d}{D}\sum_{y\in L^*}
@@ -96,9 +96,9 @@ $$
 
 最後の等号は $x=Bu$、$du=dx/D$ の変数変換です。係数は双対格子上の Gaussian 重みなので絶対総和可能です。従ってその Fourier 級数は一様収束します。この級数と $H$ の差は連続な周期関数で、全 Fourier 係数が0です。一次元では [Fejér平均の一様近似定理](../../../解析系/FOU/FOU2/index.md#thm-fou2-fejer-uniform)（周期を $2\pi$ から1へ変数変換し、実部・虚部へ別々に適用）により差が0です。実際、全係数が0なら全ての有限 Fejér 平均が0で、一様極限も0です。多次元でも帰納法を使えます。差を $G(t_1,t')$ とし、任意の整数 $k_1$ に対して
 
-$
+$$
 G_{k_1}(t')=\int_0^1G(t_1,t')e^{-2\pi i k_1 t_1}\,dt_1
-$
+$$
 
 は連続で、残る $d-1$ 座標の全 Fourier 係数が0です。帰納法により $G_{k_1}=0$ です。各 $t'$ を固定した一次元の関数 $G(\cdot,t')$ は全係数が0なので再び一次元の結果で0です。これで級数は $H$ と一致します。任意の $c$ について $t=B^{-1}c$ とすれば $\rho_s$ の偶対称性と $z\mapsto-z$ により $H(t)=Z_{L,s,c}$ です。$k$ を $y=B^{-T}k$ に置き換えれば主張を得ます。
 <!-- proof-end -->
@@ -132,7 +132,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（平滑化による重み総和の一様評価）**
 >
-> $s\ge\eta_\varepsilon(L)$ なら任意の中心 $c$ に対して
+> $L=B\mathbb Z^d$ を全階数格子、$0<\varepsilon<1$ とする。$s\ge\eta_\varepsilon(L)$ なら任意の中心 $c\in\mathbb R^d$ に対して
 
 $$
 (1-\varepsilon)\frac{s^d}{D}\le Z_{L,s,c}\le(1+\varepsilon)\frac{s^d}{D},
@@ -168,7 +168,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（離散Gaussianの裾確率の比較評価）**
 >
-> $X\sim D_{L,s,c}$、$t\ge0$、$u>s>0$ に対して
+> $L\subset\mathbb R^d$ を全階数格子、$c\in\mathbb R^d$ とする。$X\sim D_{L,s,c}$、$t\ge0$、$u>s>0$ に対して
 
 $$
 \Pr[\|X-c\|\ge t]\le
