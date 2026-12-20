@@ -291,7 +291,7 @@ $$
 \delta(j\cdot1_R)=\delta_{\mathbb Z}(j)\cdot1_R
 $$
 
-が帰納的に成立します。帰納段階では [算術p-derivationの加法則](#def-diog27-p-derivation) を使います。整数環で
+が帰納的に成立します。ここで用いるのは [算術p-derivation](#def-diog27-p-derivation) の定義です。帰納段階では、その加法の恒等式に $x=j\cdot1_R$、$y=1_R$ を代入します。整数環で
 
 $$
 \delta_{\mathbb Z}(j)+C_p(j,1)
