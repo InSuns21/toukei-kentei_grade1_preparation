@@ -2,7 +2,7 @@ id: DIFF4D13
 title: "SW変形複体・指数・expected dimension"
 volume: foundations
 status: supplementary
-prerequisites: [DIFF4D12, DIFF4D6, DIFF4D11, DIFF4D3, GA6, TOP4D1]
+prerequisites: [DIFF4D12, DIFF4D6, DIFF4D11, DIFF4D3, GA6, TOP4D1, TOP4D19]
 official_scope: []
 learning_objectives:
   - "ゲージ作用と方程式を微分し複体条件を計算できる"

@@ -1,7 +1,7 @@
 chapter: DIFF4D13
 scope: dream-theater
 coverage: complete
-prerequisites: [DIFF4D12, DIFF4D6, DIFF4D11, DIFF4D3, GA6, TOP4D1]
+prerequisites: [DIFF4D12, DIFF4D6, DIFF4D11, DIFF4D3, GA6, TOP4D1, TOP4D19]
 forward_references: []
 concepts:
   - id: diff4d.sw-deformation-complex

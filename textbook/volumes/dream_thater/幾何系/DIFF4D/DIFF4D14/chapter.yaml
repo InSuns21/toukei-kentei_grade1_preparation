@@ -2,7 +2,7 @@ id: DIFF4D14
 title: "SWモジュライのコンパクト性・摂動・正則性"
 volume: foundations
 status: supplementary
-prerequisites: [DIFF4D13, DIFF4D12, GA2, GA6]
+prerequisites: [DIFF4D13, DIFF4D12, GA2, GA6, MORS2]
 official_scope: []
 learning_objectives:
   - "摂動方程式とゲージ同値を説明できる"
