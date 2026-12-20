@@ -173,7 +173,16 @@ $$
 \longmapsto\begin{pmatrix}1&0\\0&2\end{pmatrix}
 $$
 
-となります。各操作の逆は行・列の加算または符号反転です。整数成分の絶対値が1以下で、有限素点の最大ノルムに対する超距離三角不等式から、これらの操作と逆操作はノルム1以下です。[局所汎関数の同地点制限則](../ATG33/index.md#def-atg33-functional) を両方向へ用いると局所値は等しくなります。従って [二地点の対角テンソルの局所値](../ATG33/index.md#prop-atg33-diagonal) により各距離 $g/2$ の符号行列の局所値は
+となります。各操作の逆は行・列の加算または符号反転です。有限素点での絶対値は [数体の素点での完備化](../../../代数系/ANF/ANF9/index.md#prop-anf9-number-field-completion) で扱った非Archimedes絶対値（正の冪による規格化でも最大値型の評価は保存されます）です。整数係数の行列 $M=(m_{ij})$ と係数ベクトル $u=(u_j)$ について各 $|m_{ij}|_v\le1$ なので
+
+$$
+|(Mu)_i|_v
+=\left|\sum_j m_{ij}u_j\right|_v
+\le\max_j |m_{ij}|_v|u_j|_v
+\le\max_j |u_j|_v.
+$$
+
+従って全成分の最大値も増えません。行・列操作と逆操作はどちらもノルム1以下です。[局所汎関数の同地点制限則](../ATG33/index.md#def-atg33-functional) を両方向へ用いると局所値は等しくなります。従って [二地点の対角テンソルの局所値](../ATG33/index.md#prop-atg33-diagonal) により各距離 $g/2$ の符号行列の局所値は
 
 $$
 P_v(B)=\frac g2\ln(1+e^{-2\lambda\ln2/g}).
