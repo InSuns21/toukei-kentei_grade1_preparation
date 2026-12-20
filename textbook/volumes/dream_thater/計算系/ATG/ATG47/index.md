@@ -10,9 +10,9 @@ $v$ は出力次元当たりの対数体積、$V_{\rm tot}$ はその次元を�
 
 $\limsup_{\mathcal U} a_B\le L$ とは、任意の $\epsilon>0$ に対し 
 
-$
+$$
 \{B:a_B\le L+\epsilon\}\in\mathcal U
-$
+$$
 
 となることです。
 
