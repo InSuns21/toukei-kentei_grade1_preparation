@@ -1,0 +1,24 @@
+id: PQC9
+title: "LWEの定式化"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC8"]
+official_scope: []
+learning_objectives:
+  - 探索LWEと判定LWEの確率実験を区別できる
+  - 標本の尤度と誤候補の残差分布を導出できる
+  - LPNの誤差のパリティを計算できる
+definitions:
+  - { id: PQC9-DEF-01, name: "LWE標本" }
+  - { id: PQC9-DEF-02, name: "探索LWE" }
+  - { id: PQC9-DEF-03, name: "判定LWE" }
+theorems:
+  - { id: PQC9-THM-01, name: "LWE標本の尤度" }
+  - { id: PQC9-THM-02, name: "誤った秘密の残差分布" }
+  - { id: PQC9-THM-03, name: "独立なビット誤差のパリティ" }
+canonical_examples: ["小さな法での観測","尤度比較","誤差のパリティ"]
+problem_patterns: ["PQC9-A01","PQC9-A02","PQC9-A03","PQC9-A04","PQC9-B01","PQC9-B02","PQC9-B03","PQC9-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

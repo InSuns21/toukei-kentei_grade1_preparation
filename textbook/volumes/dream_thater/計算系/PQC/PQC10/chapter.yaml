@@ -1,0 +1,23 @@
+id: PQC10
+title: "LWEの困難性帰着"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC9"]
+official_scope: []
+learning_objectives:
+  - 判定解法から探索解法を構成し成功確率と計算量を評価できる
+  - 双対格子の内積と剰余係数の回収を説明できる
+  - Regevの帰着の条件と古典・量子部分を区別できる
+definitions:
+  - { id: PQC10-DEF-01, name: "有界距離復号" }
+theorems:
+  - { id: PQC10-THM-01, name: "座標候補のマスク変換" }
+  - { id: PQC10-THM-02, name: "判定LWEから探索LWEへの解法" }
+  - { id: PQC10-THM-03, name: "復号係数の桁回収" }
+  - { id: PQC10-THM-04, name: "Gaussian幅反復の縮小率" }
+canonical_examples: ["素数法のマスク","負の整数の桁回収","幅の縮小"]
+problem_patterns: ["PQC10-A01","PQC10-A02","PQC10-A03","PQC10-A04","PQC10-B01","PQC10-B02","PQC10-B03","PQC10-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

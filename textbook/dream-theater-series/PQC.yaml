@@ -39,11 +39,11 @@ chapters:
     title: "SISとハッシュ"
   - id: PQC9
     path: textbook/volumes/dream_thater/計算系/PQC/PQC9
-    status: planned
+    status: completed
     title: "LWEの定式化"
   - id: PQC10
     path: textbook/volumes/dream_thater/計算系/PQC/PQC10
-    status: planned
+    status: completed
     title: "LWEの困難性帰着"
   - id: PQC11
     path: textbook/volumes/dream_thater/計算系/PQC/PQC11
