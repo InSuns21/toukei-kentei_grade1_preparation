@@ -18,8 +18,8 @@ chapters:
   - { id: DIFF4D12, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12, status: completed, title: "SW Weitzenböck評価・スピノル上界・曲率評価" }
   - { id: DIFF4D13, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D13, status: completed, title: "SW変形複体・指数・expected dimension" }
   - { id: DIFF4D14, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D14, status: completed, title: "SWモジュライのコンパクト性・摂動・正則性" }
-  - { id: DIFF4D15, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D15, status: planned, title: "SW不変量・向き・cobordism不変性・b2+とwall crossing" }
-  - { id: DIFF4D16, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D16, status: planned, title: "正スカラー曲率とSW消滅・連結和消滅の条件" }
+  - { id: DIFF4D15, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D15, status: completed, title: "SW不変量・向き・cobordism不変性・b2+とwall crossing" }
+  - { id: DIFF4D16, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D16, status: completed, title: "正スカラー曲率とSW消滅・連結和消滅の条件" }
   - { id: DIFF4D17, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D17, status: planned, title: "adjunction inequality・埋込み曲面の種数下界" }
   - { id: DIFF4D18, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D18, status: planned, title: "Kähler曲面・K3・blow-upと基本類の例（HOD1等を再利用）" }
   - { id: DIFF4D19, path: textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D19, status: planned, title: "同相だが非微分同相の4多様体・exotic R^4の構成の位置付け" }
