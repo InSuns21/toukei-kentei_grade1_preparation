@@ -14,7 +14,7 @@ $$
 
 元は次数255以下の多項式で表します。例えば $X^{255}X=-1$ です。積の係数は[負巡回乗算の係数行列](../PQC12/index.md#thm-pqc12-multiplication)で求められます。
 
-公開行列 $A\in R_q^{k\times k}$ は32バイトの種 $\rho$ から決定的に展開します。実際の規格は数論変換（NTT）した表示で行列を直接抽出します。3329は256で割った余りが1ですが512で割った余りが257なので、全ての512次の根をこの有限体の中で使うことはできません。ML-KEMでは二次因子ごとの積を使うNTTを採用します。係数表示での積と同じ環の積を計算するため、本講では帽子を外した係数表示で議論します。
+鍵生成時には独立一様な32バイトの種を取り、パラメータ $k$ を表す1バイトと連結してSHA3-512で64バイトに展開します。前半32バイトが行列の種 $\rho$、後半が秘密と誤差の抽出用の種です。公開行列 $A\in R_q^{k\times k}$ は $\rho$ から決定的に展開します。実際の規格は数論変換（NTT）した表示で行列を直接抽出します。3329は256で割った余りが1ですが512で割った余りが257なので、全ての512次の根をこの有限体の中で使うことはできません。ML-KEMでは二次因子ごとの積を使うNTTを採用します。係数表示での積と同じ環の積を計算するため、本講では帽子を外した係数表示で議論します。
 
 秘密や誤差の各係数は、独立な一様ビット $B_i,B_i'$ の差の和 $\sum_{i=1}^\eta(B_i-B_i')$ でモデル化される中心二項分布から抽出します。各差は $-1,0,1$ を確率 $1/4,1/2,1/4$ で取り、平均0、分散 $1/2$ です。独立な $\eta$ 個の和の分散は $\eta/2$、絶対値は高々 $\eta$ です。規格では種とSHAKEによる疑似乱数展開からこれらの係数を生成します。
 
@@ -252,7 +252,7 @@ $m'=m,h=H(ek)$ なら $G(m'\Vert h)=G(m\Vert H(ek))$ です。出力を同じ位
 
 試験ベクトルは、指定された入力に対する既知の期待出力です。[NIST ACVPの公開試験データ](https://github.com/usnistgov/ACVP-Server/tree/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/ML-KEM-encapDecap-FIPS203) の tgId=1, tcId=1 はML-KEM-512のカプセル化です。prompt.jsonの $ek,m$ を16進文字列からバイト列へ変換し、次の部分検査を行えます。
 
-~~~python
+```python
 import hashlib
 
 # prompt.json の testGroups[0]["tests"][0] を test とする
@@ -266,15 +266,69 @@ assert K.hex() == (
     "750762fff91f75f35af36cda90e5a77d"
     "1f2c93b3f82135f4279eef169b234270"
 )
-~~~
+```
 
 中間値 $h$ は次の16進値です。
 
-~~~text
+```text
 6d53482c70673ff3e54891b504e4e394ca7def747c9e240bd11eeed414e33ceb
-~~~
+```
 
-これは公開鍵と平文から鍵を導出する部分だけの確認です。規格適合性の検査には、暗号文もexpectedResults.jsonの全バイトと比較し、解除、鍵生成、異常入力、符号化の検査も行う必要があります。
+さらに同じ試験データのカプセル化全体を、OpenSSL 3.5.5の試験用乱数指定で再現できます。固定された $m$ は公開試験専用です。通常の通信では独立な新しい乱数を使います。
+
+```python
+import json
+import hashlib
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import subprocess
+
+def test_case(filename):
+    data = json.loads(Path(filename).read_text())
+    group = next(g for g in data["testGroups"] if g["tgId"] == 1)
+    return next(t for t in group["tests"] if t["tcId"] == 1)
+
+test = test_case("prompt.json")
+expected = test_case("expectedResults.json")
+ek = bytes.fromhex(test["ek"])
+m = bytes.fromhex(test["m"])
+
+# DERのタグ・長さ・値を連結する。
+def tlv(tag, data):
+    n = len(data)
+    if n < 128:
+        length = bytes([n])
+    else:
+        size = (n.bit_length() + 7) // 8
+        length = bytes([128 + size]) + n.to_bytes(size, "big")
+    return bytes([tag]) + length + data
+
+# ML-KEM-512のアルゴリズムOIDを付けた公開鍵。
+oid = bytes.fromhex("0609608648016503040401")
+spki = tlv(0x30, tlv(0x30, oid) + tlv(0x03, b"\x00" + ek))
+with TemporaryDirectory() as folder:
+    p = Path(folder)
+    (p / "ek.der").write_bytes(spki)
+    subprocess.run([
+        "openssl", "pkeyutl", "-encap", "-pubin",
+        "-inkey", str(p / "ek.der"), "-keyform", "DER",
+        "-pkeyopt", "hexikme:" + m.hex(),
+        "-out", str(p / "c.bin"), "-secret", str(p / "k.bin"),
+    ], check=True)
+    c = (p / "c.bin").read_bytes()
+    K = (p / "k.bin").read_bytes()
+    assert c == bytes.fromhex(expected["c"])
+    assert K == bytes.fromhex(expected["k"])
+    print(len(c), len(K), hashlib.sha256(c).hexdigest())
+```
+
+この試験では暗号文768バイト、共有鍵32バイトが期待値と全バイト一致し、暗号文のSHA-256は次の値です。
+
+```text
+9673a71995ec98196a92ff86bdce1c280610908467693644eb274fc2eef91ee9
+```
+
+この一つの試験はカプセル化の確認です。規格への全面的な適合性の検査には、他のパラメータ、解除、鍵生成、異常入力、符号化も検査する必要があります。
 
 ## 演習
 
