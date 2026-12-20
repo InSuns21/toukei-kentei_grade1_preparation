@@ -1,0 +1,15 @@
+id: "ATG36"
+title: "保持点上の比較と写像のlift：不要因子の除去条件"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG35","ATG34","ATG33","ATG3","TSP11","TSP12","ANF5","ANF7","ANF10"]
+official_scope: []
+learning_objectives: ["型チャンクの重みと総割合を対応させる","対数評価差で連続関数を近似し保持点の二方向比較を導く","有限生成モノイドと厳密比較でチャンクを代替する","低重み部分の平方次数のノルム上界を導く","整数格子と確率的丸めで係数を持ち上げる","指定側の差分展開と非指定側の二次モーメントを検算する"]
+definitions: [{"id":"ATG36-DEF-01","name":"型チャンクとその閉包"}]
+theorems: [{"id":"ATG36-LEM-01","name":"対数評価差による一様近似"},{"id":"ATG36-THM-01","name":"保持点における二方向の比較"},{"id":"ATG36-COR-01","name":"重み非負のチャンク積の有限ブロック代替"},{"id":"ATG36-PROP-01","name":"低重み部分の平方次数のノルム上界"},{"id":"ATG36-LEM-02","name":"整数係数の中心化ランダム持ち上げ"},{"id":"ATG36-THM-02","name":"持ち上げ写像の指定埋め込みでの回復と他の埋め込みでの残差制御"}]
+canonical_examples: ["二タイルの型チャンク","連続関数による比較余裕","重み非負の生成元","負の実係数の確率的丸め","独立な複素変数の二次モーメント"]
+problem_patterns: ["ATG36-A01","ATG36-A02","ATG36-A03","ATG36-A04","ATG36-B01","ATG36-B02","ATG36-B03","ATG36-B04","ATG36-C01","ATG36-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":12,"exercises":6,"review":4}
