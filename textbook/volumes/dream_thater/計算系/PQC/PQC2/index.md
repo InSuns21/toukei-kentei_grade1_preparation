@@ -6,7 +6,11 @@
 
 ## 1. 実数係数から整数係数へ
 
-本講では $n\ge1$ とし、$\mathbb R^n$ に標準Euclid内積 $\langle x,y\rangle=x^{\mathsf T}y$ とノルム $\|x\|=\sqrt{\langle x,x\rangle}$ を入れます。[内積の公理](../../../基礎科目/F0/F0-00E1/index.md#def-f0-00e1-inner-product)に従います。基底は実線形独立な $n$ 本の列ベクトルを並べた行列で表します。
+本講では $n\ge1$ とし、$\mathbb R^n$ の点を列ベクトルとみなします。文章中の $(x_1,\ldots,x_n)$ もその列を表すものとし、$x^{\mathsf T}$ は列ベクトル $x$ の転置です。
+
+[内積の公理](../../../基礎科目/F0/F0-00E1/index.md#def-f0-00e1-inner-product)に従い、標準Euclid内積 $\langle x,y\rangle=x^{\mathsf T}y$ とノルム $\|x\|=\sqrt{\langle x,x\rangle}$ を入れます。
+
+$I_n$ は $n$ 次単位行列（次元が明らかなときは $I$）、$\operatorname{diag}(a_1,\ldots,a_n)$ は対角成分が順に $a_i$ で他が0の行列です。基底は実線形独立な $n$ 本の列ベクトルを並べた行列で表します。
 
 <a id="def-pqc2-lattice"></a>
 
@@ -30,7 +34,7 @@ $$
 
 点 $(5,1)$ は $B(2,1)^{\mathsf T}=(5,1)^{\mathsf T}$ なので格子点です。
 
-$(1,0)$ なら係数 $(1/2,0)$ が必要で格子点ではありません。
+一般に $B(u,v)^{\mathsf T}=(2u+v,v)^{\mathsf T}$ なので、点 $(x,y)$ の基底座標は $v=y,\ u=(x-y)/2$ です。$(1,0)$ なら係数 $(1/2,0)$ が必要で格子点ではありません。
 
 [基底展開の存在と一意性](../../../基礎科目/F0/F0-00E/index.md#prop-f0-00e-basis-expansion-unique)から別の整数係数で表すこともできません。
 <!-- definition-example-end -->
@@ -60,7 +64,7 @@ $S$ が有界なので、ある中心 $x_0$ と半径 $r>0$ があり、$x\in S$
 
 $x=Bz\in S\cap L(B)$ なら $z=B^{-1}x$ です。
 
-逆行列の成分を $a_{ij}$ と書くと
+逆行列の成分を $a_{ij}$ と書きます。$i$ は基底座標の番号、$j$ は標準座標の番号です。すると
 
 $$
 |z_i|=\left|\sum_{j=1}^{n}a_{ij}x_j\right|
@@ -163,7 +167,7 @@ B^{-1}C
 =\begin{pmatrix}1&1\\0&1\end{pmatrix}
 $$
 
-なので同じ格子です。逆に $\det C=\det B$ だけでは同じ格子とはいえません。$B=\operatorname{diag}(2,1)$ と $C=\operatorname{diag}(1,2)$ は同じ行列式ですが、$(1,0)$ は後者にだけ含まれます。この差は $B^{-1}C=\operatorname{diag}(1/2,2)$ が整数行列でないことに現れます。
+です。整数成分で行列式1なので、[格子基底の整数変換判定](#thm-pqc2-basis-change)より同じ格子です。逆に $\det C=\det B$ だけでは同じ格子とはいえません。$B=\operatorname{diag}(2,1)$ と $C=\operatorname{diag}(1,2)$ は同じ行列式ですが、$(1,0)$ は後者にだけ含まれます。この差は $B^{-1}C=\operatorname{diag}(1/2,2)$ が整数行列でないことに現れます。
 
 ## 3. 空間を一つのセルで代表させる
 
@@ -376,7 +380,7 @@ $$
 
 従ってこの条件は十分でもあります。$B^{\mathsf T}$ は可逆ですから $B^{\mathsf T}y=w$ を解くと $y=B^{-\mathsf T}w$ となります。逆転置は可逆なので、その列は実線形独立であり、双対格子は全階数です。
 
-$b_i^*=B^{-\mathsf T}e_i$ とすると $B^{\mathsf T}b_i^*=e_i$ です。第 $j$ 成分を比較すると $b_j^{\mathsf T}b_i^*=\delta_{ji}$ を得ます。
+第 $i$ 成分だけが1で他が0の標準基底ベクトルを $e_i$ と書きます。$b_i^*=B^{-\mathsf T}e_i$ とすると $B^{\mathsf T}b_i^*=e_i$ です。第 $j$ 成分を比較すると $b_j^{\mathsf T}b_i^*=\delta_{ji}$ を得ます。
 <!-- proof-end -->
 
 先ほどの斜めの基底について計算すると
@@ -534,7 +538,7 @@ B^{\mathsf T}B^{-\mathsf T}
 =\begin{pmatrix}1&0\\1/3-1/3&1\end{pmatrix}=I.
 $$
 
-余体積は元が6、双対が $1/6$ で、逆数公式とも一致します。
+[余体積の定義](#def-pqc2-covolume)より、元は $3\cdot2=6$、双対は $(1/3)(1/2)=1/6$ です。[余体積の逆数公式](#cor-pqc2-dual-invariants)とも一致します。
 <!-- solution-end -->
 
 <a id="pqc2-b01"></a>
@@ -631,7 +635,7 @@ $U^{-\mathsf T}$ は整数成分で行列式 $2-1=1$ なので、[整数変換�
 
 これらは[双対基底公式](#thm-pqc2-dual-basis)により同じ双対格子を表します。
 
-また行列式は $1/2-1/3=1/6$ なので、余体積は元の逆数です。
+また行列式は $1\cdot(1/2)-(-1/2)(-2/3)=1/6$ です。[余体積の定義](#def-pqc2-covolume)より余体積は $1/6$ であり、[余体積の逆数公式](#cor-pqc2-dual-invariants)とも一致します。
 <!-- solution-end -->
 
 ## 7. 参考文献
