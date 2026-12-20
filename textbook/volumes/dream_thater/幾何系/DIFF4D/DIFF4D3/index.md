@@ -264,7 +264,7 @@ $$
 Atiyah–Singer指数定理のSpinᶜ版とHirzebruch符号数定理を入力し、次数4だけを抽出します。行列式線束の係数が指数の分母8に反映します。
 
 <!-- proof-start -->
-### 導出
+### 証明（指数定理からの導出）
 
 符号の確認として、前講のClifford行列表現では $c_1c_2=\operatorname{diag}(J_1,-J_1)$、$c_3c_4=\operatorname{diag}(J_1,J_1)$、$J_1^2=-I$ です。従って複素体積作用素 $-c_1c_2c_3c_4$ は $\operatorname{diag}(I,-I)$ となり、指数の正負の順序は $W^+,W^-$ と一致します。
 
