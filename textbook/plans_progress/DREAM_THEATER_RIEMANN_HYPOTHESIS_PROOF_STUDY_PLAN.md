@@ -2586,3 +2586,35 @@ GQT Thm.1.3 (pp.6–7) は第二項範囲、尖点表現と小さい theta lift 
 [Adrian–Roe, On the rectifier of Bushnell and Henniart, arXiv:1307.0469v1, Prop.3.4, Prop.9.4, Thm.9.5](https://arxiv.org/pdf/1307.0469v1) は depth-zero の非分岐拡大 E/F で rectifier が非分岐で一様化元上 (−1)^(n−1) となることを記載する。従って慣性指標は変化しないが Frobenius の巡回積は補正される。巡回基底で F e_j=e_{j+1} (j<n−1), F e_{n−1}=b e₀ と置けば特性多項式は X^n−b、det F=(−1)^(n−1)b。中心指標 ω と同じ determinant を課すなら b=(−1)^(n−1)ω(a(F))。[CentralUnit.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/CentralUnit.lean) の parEx の巡回積と整合する。n=1 の符号は正。Bushnell–Henniart の直接原典 [The essentially tame local Langlands correspondence, III](https://doi.org/10.1112/plms/pdp053) の本文取得はできず、上記の再引用・独立行列計算まで。nameCentral/resBase、有限体指標と cuspidal type の同定、一般 depth preservation、FieldCompatible、全 epsilon 規約の照合は未閉鎖。GC-1.0/1.9 を全面完了とはしない。
 
 別観点再読：源と標的の次元、w の有理 Witt index と署名の区別、零・等方・非等方軌道、普通積分と正則化、Tamagawa と確率測度、Frobenius の向き・巡回行列の符号、引用定理と原版の量化を再確認。Rallis/Wu/GQT/Yamana/Henniart/Adrian–Roe の本文画像を確認した。Kato の残存責務と Liu v2/Hypothesis 7.9 の統合は次の作業とする。PLAN のみ追記し、講義・manifest・規約を変更しない。第三者独立査読・外部 Lean 全再ビルドは承認済み完了条件外だが、数学的残件は維持する。
+
+
+### 第55回横断監査（2026-12-20）：Kato 経路の Amice 変換と一様合同の供給
+
+第12回 §4 の未監査だった AmiceDist.amice 本体を固定版から取得し、整数性・係数の共通極限・打切り精度を再計算した。対象は [NormSubOnePowThreeLe.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/NormSubOnePowThreeLe.lean) の全定理と [ExistsIntegralPowerSeriesOfBoundedDistribution.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/IntegralPowerSeriesBounds/ExistsIntegralPowerSeriesOfBoundedDistribution.lean)。
+
+#### 1. 分布の整係数化と有限 Fourier 和
+
+係数素数 ℓ、有限係数体 E の整数環 O、Qbar_ℓ 値関数全体上の線形汎関数 ν_R:Fun(Z/ℓ^R,Qbar_ℓ)→Qbar_ℓ を考える。μ_R(x)=ν_R(1_x)∈O (R≥1)。R=0 の唯一の質量は Σ_{x mod ℓ}μ_1(x) とする。還元 π:Z/ℓ^{R+1}→Z/ℓ^R について 1_x∘π=Σ_{π(y)=x}1_y。ν のレベル整合性と線形性から μ_R(x)=Σ_{π(y)=x}μ_{R+1}(y)。R=0 でも定義で成立する。有限レベルで全関数 f=Σ_x f(x)1_x なので ν_R(f)=Σ_x μ_R(x)f(x)。特に ζ^{ℓ^r}=1, R≥r なら ζ^{y.val}=ζ^{π_{R,r}(y).val}（指数差は ℓ^r の倍数）。fiberwise の和を繰り返すと S_R(ζ)=Σ_y μ_R(y)ζ^{y.val}=S_r(ζ)（sum_level）。これは分布の total mass が1という仮定を必要としない。
+
+#### 2. 根の単位性・打切り精度
+
+w=ζ−1。|ζ|^{ℓ^r}=1 より |ζ|=1、超距離三角不等式で |w|≤1。整数 k≥0 と N≥0 に対して B_{k,N}(w)=Σ_{n<N}binom(k,n)w^n。二項定理の有限和と binom(k,n)=0 (n>k) から B_{k,N}−(1+w)^k=−Σ_{N≤n≤k}binom(k,n)w^n。各二項係数の ℓ 進ノルム≤1 なので絶対値≤|w|^N（空和も可）。N=0 なら上界1、w=0 も N>0 なら誤差0。norm_trunc_binomial の N+(k+1) までの和の拡大は同じゼロ項を付ける操作である。
+
+M=ℓ^r, r≥1。ζ^M=1 より w^M=−Σ_{1≤j<M}binom(M,j)w^j。F_ℓ[X] 上 (1+X)^M=1+X^M なので中間二項係数が ℓ で割れる。従って w^M=−ℓw Σ_{1≤j<M}(binom(M,j)/ℓ)w^{j−1}。係数は整数、|w|≤1 より |w|^M≤ℓ^(-1)。r=0 なら ζ=1 で同様の上界は自明。N=ℓ^{3r}=M·ℓ^{2r} に対し |w|^N≤ℓ^{−ℓ^{2r}}≤ℓ^{-2r}（ℓ≥2）。原版の Cg(2r) を得るための十分条件であり、最小打切り次数を主張しない。r≥1, N≥1 の範囲で w=0 でも成立。
+
+#### 3. 全レベルに共通する一つの冪級数
+
+a_{n,R}=Σ_{x mod ℓ^R}μ_R(x)binom(x.val,n)∈O。O は固定有限係数体のコンパクトな整数環。自然数上の同一自由 ultrafilter U（Lean hyperfilter、atTop より細かい）を固定し、各 n で a_{n,R}→b_n∈O along U を選ぶ。異なる n ごとに別の ultrafilter を使わないため、任意の有限個の係数の和・積の極限が同じ U に沿って取れる。L=Σ_{n≥0} b_n T^n∈O[[T]]。原版 tval L N ζ は T=ζ−1 における n<N の有限評価。R≥r について
+
+    Σ_{n<N} a_{n,R} w^n − S_r(ζ)
+      = Σ_x μ_R(x) (B_{x.val,N}(w) − ζ^{x.val}).
+
+有限和交換、sum_level、|μ_R(x)|≤1、§2 によって右辺のノルム≤ℓ^{-2r}。R≥r は U で eventual。有限和とノルムの連続性により閉球の不等式を極限へ移し、|tval L N ζ−S_r(ζ)|≤ℓ^{-2r}。ζ と r ごとに L を選び直していない。Qbar_ℓ 全体の完備性は使用せず、有限係数環のコンパクト性のみを使用。ExistsIntegralPowerSeriesOfBoundedDistribution は §1 の分解を最後に用いて S_r(ζ)=ν_r(x↦ζ^{x.val}) に戻す。
+
+#### 4. 標準 Amice 変換との比較と Pin7 への精度
+
+[Rodrigues Jacinto–Williams, An introduction to p-adic L-functions, §2.2, Def.2.10, Thm.2.11, pp.14–15](https://www.ltcc.ac.uk/media/london-taught-course-centre/documents/Number-Theory---Full-Lecture-Notes-2017-18.pdf#page=14) は b_n=∫binom(x,n)dμ を係数とする Amice 変換と Iwasawa algebra との同型を記述する。原版は同型全体ではなく、上記有限レベル近似と一様打切り評価を直接構成している。実際に a_{n,R} が通常の極限を持つことも確認可能：n≥1 で整数多項式 P_n(X)=n!binom(X,n) とすると x'≡x mod ℓ^R から |P_n(x')−P_n(x)|≤ℓ^{-R}。従って |a_{n,R+1}−a_{n,R}|≤ℓ^{v_ℓ(n!)−R}（fiberwise、μ∈O）。超距離三角不等式で S≥R に同じ上界が成り立つため Cauchy。n=0 は total mass が一定。E の完備性により通常極限が存在し、同じ U の極限 b_n に一致。従って標準的な積分係数と整合する。ただし全測度の逆変換は今回の証明に不要。
+
+第12回の Gauss sum・単元制限への接続では各打切り評価の誤差≤ℓ^{-2r}、和の係数ノルム≤1 なので有限和後も同じ上界。有限 Fourier 直交性で ℓ^r N_r を得る段階ではまだ ℓ^r で割らないため精度2r を維持。後の非零判定で初めて ℓ^r で割り、精度 r に落とす。r→∞ の N_r→A≠0 のためには前段の同一 hCh/hAdm/hExpl からの非零モーメントが別途必要で、Amice 変換だけから A≠0 は出ない。
+
+別観点再読：R=0、n=0、w=0、指数 ℓ^{3r} と 3r、分布の有限和、同一 ultrafilter と固定係数環、超距離三角不等式、精度2r→r を確認。教科書原典のページ画像確認済み。Kato 原典 Astérisque 295 の PDF は再取得を試みたが本文画像の取得不可（第1回の本文テキスト照合は維持）。この回で AmiceDist.amice とラッパーの内部証明責務を再構成した。hRhs/Meas3 の残る解析的入力、Kato の表現・周期環・局所条件の同定、hK4/hK5 の上流と canonical 同一データ構成は未閉鎖。PLAN のみ追記、講義・manifest・規約変更なし。
