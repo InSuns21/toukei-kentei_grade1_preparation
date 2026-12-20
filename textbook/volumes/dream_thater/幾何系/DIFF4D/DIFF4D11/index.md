@@ -28,7 +28,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-quadratic -->
-**定義の確認。** DIFF4D2 の正規直交自己双対基底 $u_j^+$ では $c_+(u_j^+)=\sqrt2 J_j$ でした。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
+**定義の確認**。 DIFF4D2 の正規直交自己双対基底 $u_j^+$ では $c_+(u_j^+)=\sqrt2 J_j$ でした。特に $J_1=\operatorname{diag}(i,-i)$ です。$\psi=(2,0)^t$ のとき外積行列は $\operatorname{diag}(4,0)$ で、跡を除くと $\operatorname{diag}(2,-2)$ です。
 
 $$
 c_+(-i\sqrt2\,u_1^+)=-2iJ_1
@@ -106,7 +106,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d11-equations -->
-**定義の確認。** 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選ぶと Dirac 方程式は満たしますが、[SW二次写像の固有値とノルム](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
+**定義の確認**。 周期的なスピン構造の平坦4トーラス $M=\mathbb R^4/\mathbb Z^4$ で、行列式線束を自明とし平坦接続 $A_0$ を取ります。$\psi=0$ とすれば $D_{A_0}^+0=0$ は線形性から従い、$F_{A_0}^+=0=q(0)$ も成り立ちます。逆に非零の定数切断を選ぶと Dirac 方程式は満たしますが、[SW二次写像の固有値とノルム](#prop-diff4d11-quadratic-norm) により $q(\psi)\ne0$ なので第二式を満たしません。
 <!-- definition-example-end -->
 
 零スピノルを持つ解はちょうど $F_A^+=0$ の接続との組です。一般の解では接続の変化がDirac作用素にも影響します。行列式接続を $A+a$（$a$ は虚数値1形式）に変えると [Spinᶜ Dirac作用素の局所式](../DIFF4D3/index.md#def-diff4d3-dirac) の位相接続が $a/2$ だけ変わり、
