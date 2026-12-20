@@ -1,6 +1,6 @@
 # DREAM THEATER — DIFF4D — 滑らかな4次元多様体とゲージ理論（20講）
 
-2026-11-29 分冊・詳細設計。実装中（DIFF4D1–14）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。実装中（DIFF4D1–16）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 

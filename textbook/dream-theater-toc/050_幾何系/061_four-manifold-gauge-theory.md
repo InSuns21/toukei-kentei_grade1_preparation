@@ -15,3 +15,5 @@
 12. [DIFF4D12 SW Weitzenböck評価・スピノル上界・曲率評価](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D12/index.md)
 13. [DIFF4D13 SW変形複体・指数・expected dimension](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D13/index.md)
 14. [DIFF4D14 SWモジュライのコンパクト性・摂動・正則性](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D14/index.md)
+15. [DIFF4D15 SW不変量・向き・cobordism不変性・b2+とwall crossing](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D15/index.md)
+16. [DIFF4D16 正スカラー曲率とSW消滅・連結和消滅の条件](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D16/index.md)

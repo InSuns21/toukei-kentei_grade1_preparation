@@ -1,0 +1,31 @@
+chapter: DIFF4D15
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D14","DIFF4D13","DIFF4D1"]
+forward_references: []
+concepts:
+  - id: diff4d.sw-homology-orientation
+    name: "SWホモロジー向き"
+    kind: definition
+    introduction: formal
+    requires: ["diff4d.sw-expected-dimension"]
+  - id: diff4d.sw-invariant
+    name: "SW不変量"
+    kind: definition
+    introduction: formal
+    requires: ["diff4d.sw-homology-orientation","diff4d.sw-generic-regularity"]
+  - id: diff4d.sw-chamber
+    name: "SW chamber"
+    kind: definition
+    introduction: formal
+    requires: ["diff4d.sw-reducible-wall"]
+  - id: diff4d.sw-cobordism-invariance
+    name: "SWコボルディズム不変性"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-invariant","diff4d.sw-chamber","diff4d.sw-compactness"]
+  - id: diff4d.sw-wall-crossing-zero
+    name: "零次元SW壁越え公式"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-cobordism-invariance","diff4d.sw-expected-dimension"]

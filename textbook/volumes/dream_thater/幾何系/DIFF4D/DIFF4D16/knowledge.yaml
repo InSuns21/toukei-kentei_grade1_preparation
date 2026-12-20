@@ -1,0 +1,26 @@
+chapter: DIFF4D16
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1"]
+forward_references: []
+concepts:
+  - id: diff4d.sw-small-perturbation-vanishing
+    name: "正スカラー曲率でのSWスピノル消滅"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-perturbed-bound"]
+  - id: diff4d.sw-psc-vanishing
+    name: "正スカラー曲率によるSW消滅"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-small-perturbation-vanishing","diff4d.sw-cobordism-invariance","diff4d.sw-reducible-wall"]
+  - id: diff4d.sw-connected-sum-dimension
+    name: "SW連結和の期待次元"
+    kind: proposition
+    introduction: formal
+    requires: ["diff4d.sw-expected-dimension"]
+  - id: diff4d.sw-connected-sum-vanishing
+    name: "SW連結和消滅定理"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-connected-sum-dimension","diff4d.sw-invariant"]
