@@ -1,0 +1,24 @@
+id: DIOG21
+title: "Nevanlinnaの第二主要定理と切断計数"
+volume: foundations
+status: supplementary
+prerequisites: [DIOG20]
+official_scope: []
+learning_objectives:
+  - "複素解析の切断積分計数を計算する"
+  - "導関数の局所位数から重複差を評価する"
+  - "対数微分補題を円板内の因子除去と成長評価から証明する"
+  - "三点切断版の第二主要定理を導出する"
+  - "算術側との対応と相違を説明する"
+definitions:
+  - { id: DIOG21-DEF-01, name: "複素解析の切断積分計数関数" }
+theorems:
+  - { id: DIOG21-LEM-01, name: "導関数による接触重複度の評価" }
+  - { id: DIOG21-LEM-02, name: "Nevanlinnaの対数微分補題" }
+  - { id: DIOG21-THM-03, name: "Nevanlinnaの第二主要定理の三点切断版" }
+canonical_examples: ["単項式の三値切断", "有理関数の対数微分", "指数関数の近接"]
+problem_patterns: [DIOG21-A01, DIOG21-A02, DIOG21-A03, DIOG21-A04, DIOG21-B01, DIOG21-B02, DIOG21-B03, DIOG21-B04, DIOG21-B05, DIOG21-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 5, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }
