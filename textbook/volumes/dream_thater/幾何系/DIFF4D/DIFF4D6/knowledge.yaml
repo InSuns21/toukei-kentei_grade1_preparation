@@ -1,0 +1,46 @@
+chapter: DIFF4D6
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D4, DIFF4D5, DIFF4D3, TOP4D1]
+forward_references: []
+concepts:
+  - id: diff4d.asd-deformation-complex
+    name: "ASD変形複体"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.asd-second-variation, diff4d.gauge-orbit-derivative, gauge.curvature-self-duality]
+  - id: diff4d.asd-symbol-exactness
+    name: "ASD変形複体の記号完全性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.asd-deformation-complex, diff4d.dual-two-form-splitting, diff4d.spinc-dirac-symbol]
+  - id: diff4d.asd-deformation-cohomology
+    name: "ASD変形複体のコホモロジー"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.asd-deformation-complex]
+  - id: diff4d.asd-gauge-fixed-operator
+    name: "ゲージ固定ASD線形作用素"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.asd-deformation-complex, diff4d.coulomb-slice]
+  - id: diff4d.asd-kernel-cokernel
+    name: "ゲージ固定ASD作用素の核・余核"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.asd-symbol-exactness, diff4d.asd-gauge-fixed-operator, diff4d.asd-deformation-cohomology, diff4d.local-coulomb-slice]
+  - id: diff4d.su2-adjoint-pontryagin-number
+    name: "SU(2)随伴束のPontryagin数"
+    kind: proposition
+    introduction: formal
+    requires: [gauge.su2-second-chern-number]
+  - id: diff4d.asd-virtual-dimension
+    name: "SU(2) ASD変形問題の仮想次元"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.asd-kernel-cokernel, diff4d.su2-adjoint-pontryagin-number, diff4d.harmonic-intersection-inertia, top4d.manifold-signature]
+  - id: diff4d.asd-regular-local-dimension
+    name: "既約かつ余核零のASD解の局所次元"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.asd-kernel-cokernel, diff4d.asd-virtual-dimension, diff4d.gauge-stabilizer, diff4d.local-coulomb-slice]
