@@ -29,13 +29,13 @@ $$
 <!-- definition-example-start: def-diog28-witt-jet -->
 **定義の確認**：$p=2,R=\mathbb F_2,m=1$、$u=(1,1)$、$f=X+1$ とします。
 
-[素体上のWitt環と整数剰余環](../DIOG25/index.md#thm-diog25-prime-field-witt) および [Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) から、対応する整数剰余類は
+[素体上のWitt環と整数剰余環](../DIOG25/index.md#thm-diog25-prime-field-witt) および [Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) で用いた整数剰余環への同型を、本講ではFrobenius持ち上げ $\phi$ と区別して $\theta_n$（前講の $\phi_n$）と書きます。$n=2$ のとき、対応する整数剰余類は
 
 $$
 \theta_2(u)=1+2=3\bmod4
 $$
 
-です。ここで $\theta_2$ は前講で $\phi_2$ と書いた同型を表します。本講ではFrobenius持ち上げ $\phi$ と区別するため、整数剰余環への同型を $\theta_n$ と書きます。整数1は $(1,0)$ に対応するので、
+です。整数1は $(1,0)$ に対応するので、
 
 $$
 \theta_2(f(u))=3+1=0\bmod4
@@ -260,7 +260,7 @@ $p=3,n=3$、整数剰余環で $a=1,h=3$、$f=X^2-1$ を考えます。$f(a+h)=0
 
 後続の有理点問題では、特定の点で値が零になる、あるいは高次の変化まで零になるように補助多項式を作りたい場合があります。ここでは多項式の係数に対する線形条件として解きます。Witt座標は加法補正を持つため、座標を成分ごとに線形結合するのではなく、環の中で評価し、必要な精度へ還元します。
 
-係数環を $A=\mathbb Z/p^n\mathbb Z$ とします。次数 $d$ 以下の多項式は単項式 $1,X,\ldots,X^d$ の線形結合として一意に表されます。第 $i$ の条件で使う写像を $F\mapsto D^{[k_i]}F(a_i)$ とすれば、[Hasse微分の定義](../DIOG27/index.md#def-diog27-hasse) から係数に関して線形です。その写像を各単項式 $X^j$ に適用した値が第 $i$ 行の第 $j$ 列になります。条件数を $q$ とすると行列は $q$ 行 $d+1$ 列であり、各行の値を指定の法 $p^{r_i}$ で零とすることが元の消滅条件です。
+係数環を $A=\mathbb Z/p^n\mathbb Z$ とします。次数 $d$ 以下の多項式は単項式 $1,X,\ldots,X^d$ の線形結合として一意に表されます。条件数を $q$ とし、$i=1,\ldots,q$ ごとに評価点 $a_i\in A$、微分次数 $k_i\ge0$、合同の精度 $1\le r_i\le n$ を指定します。第 $i$ の条件で使う写像を $F\mapsto D^{[k_i]}F(a_i)$ とすれば、[Hasse微分の定義](../DIOG27/index.md#def-diog27-hasse) から係数に関して線形です。その写像を各単項式 $X^j$ に適用した値が第 $i$ 行の第 $j$ 列になります。従って行列は $q$ 行 $d+1$ 列であり、各行の値を指定の法 $p^{r_i}$ で零とすることが元の消滅条件です。
 
 <a id="prop-diog28-vanishing-matrix"></a>
 
