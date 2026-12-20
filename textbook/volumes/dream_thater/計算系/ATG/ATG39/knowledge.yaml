@@ -1,0 +1,36 @@
+chapter: ATG39
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG38","ATG34","ATG33","FA4","MT5","CA3","CA6"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.completion
+    name: "局所汎関数の完備化への連続拡張"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（局所汎関数の完備化への連続拡張）"]
+    requires: ["arithmetic-tensor.admissible-local-functional","arithmetic-tensor.inherited-bound"]
+  - id: arithmetic-tensor.sum-bound
+    name: "使用地点に依存する和の上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（使用地点に依存する和の上界）"]
+    requires: ["arithmetic-tensor.completion","arithmetic-tensor.simultaneous-local-selection"]
+  - id: arithmetic-tensor.stationary-selection
+    name: "全平面上の定常な同時選択"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（全平面上の定常な同時選択）"]
+    requires: ["arithmetic-tensor.sum-bound","arithmetic-tensor.blocked-minimal-plane","functional.banach-alaoglu","measure.riesz-markov-positive"]
+  - id: arithmetic-tensor.psh
+    name: "多重劣調和性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（多重劣調和性）"]
+    requires: []
+  - id: arithmetic-tensor.psh-family
+    name: "局所汎関数の正則族に対する劣調和性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（局所汎関数の正則族に対する劣調和性）"]
+    requires: ["arithmetic-tensor.stationary-selection","arithmetic-tensor.psh","complex-analysis.holomorphic-taylor-expansion","complex-analysis.poisson-dirichlet-solution"]

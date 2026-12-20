@@ -1,0 +1,15 @@
+id: "ATG39"
+title: "連続性・定常性・多重劣調和性：適用する解析定理を明示"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG38","ATG34","ATG33","FA4","MT5","CA3","CA6"]
+official_scope: []
+learning_objectives: ["局所汎関数の指数の一様連続拡張を証明する","使用地点だけに依存する和の上界を導く","全平面の分布の同時選択と定常化を証明する","正則族の単位根平均から多重劣調和性を導く"]
+definitions: [{"id":"ATG39-DEF-01","name":"多重劣調和性"}]
+theorems: [{"id":"ATG39-THM-01","name":"局所汎関数の完備化への連続拡張"},{"id":"ATG39-THM-02","name":"使用地点に依存する和の上界"},{"id":"ATG39-THM-03","name":"全平面上の定常な同時選択"},{"id":"ATG39-THM-04","name":"局所汎関数の正則族に対する劣調和性"}]
+canonical_examples: ["一地点スカラーの指数拡張","二地点の和の尺度","二次ノルムの多重劣調和性"]
+problem_patterns: ["ATG39-A01","ATG39-A02","ATG39-A03","ATG39-A04","ATG39-B01","ATG39-B02","ATG39-B03","ATG39-B04","ATG39-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":10,"exercises":5,"review":3}
