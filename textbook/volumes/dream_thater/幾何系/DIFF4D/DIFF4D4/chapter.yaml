@@ -2,7 +2,7 @@ id: DIFF4D4
 title: "Sobolev完備化・ゲージ群・slice・既約／可約接続"
 volume: foundations
 status: supplementary
-prerequisites: [DIFF4D3, GBG8, GA2, GPDE9, F0-02C3, FA2]
+prerequisites: [DIFF4D3, GBG8, GBG13, GBG15, GA2, GPDE9, FOU4, F0-02C3, FA2]
 official_scope: []
 learning_objectives:
   - "4次元で接続とゲージ変換のSobolev次数を選び積と微分の連続性を説明できる"
@@ -12,7 +12,7 @@ learning_objectives:
 definitions:
   - { id: DIFF4D4-DEF-01, name: "Sobolev完備化された接続空間とゲージ群" }
   - { id: DIFF4D4-DEF-02, name: "Coulomb切片" }
-  - { id: DIFF4D4-DEF-03, name: "ゲージ作用の安定化群と既約接続" }
+  - { id: DIFF4D4-DEF-03, name: "既約接続と可約接続" }
 theorems:
   - { id: DIFF4D4-PROP-01, name: "Sobolevゲージ作用の微分" }
   - { id: DIFF4D4-THM-01, name: "滑らかな基準接続での局所Coulomb切片" }

@@ -1,7 +1,7 @@
 chapter: DIFF4D4
 scope: dream-theater
 coverage: complete
-prerequisites: [DIFF4D3, GBG8, GA2, GPDE9, F0-02C3, FA2]
+prerequisites: [DIFF4D3, GBG8, GBG13, GBG15, GA2, GPDE9, FOU4, F0-02C3, FA2]
 forward_references: []
 concepts:
   - id: diff4d.sobolev-gauge-space
@@ -13,7 +13,7 @@ concepts:
     name: "Sobolevゲージ作用の微分"
     kind: proposition
     introduction: formal
-    requires: [diff4d.sobolev-gauge-space, gauge.local-potential-transformation]
+    requires: [diff4d.sobolev-gauge-space, gauge.local-potential-transformation, gauge.connection-infinitesimal-gauge-action]
   - id: diff4d.coulomb-slice
     name: "Coulomb切片"
     kind: definition
@@ -25,10 +25,10 @@ concepts:
     introduction: formal
     requires: [diff4d.coulomb-slice, diff4d.gauge-orbit-derivative, geometric-analysis.rellich]
   - id: diff4d.gauge-stabilizer
-    name: "ゲージ作用の安定化群と既約接続"
+    name: "既約接続と可約接続"
     kind: definition
     introduction: formal
-    requires: [diff4d.sobolev-gauge-space, gauge.gauge-connection-pullback]
+    requires: [diff4d.sobolev-gauge-space, gauge.gauge-connection-pullback, gauge.connection-stabilizer]
   - id: diff4d.gauge-stabilizer-holonomy
     name: "安定化群とホロノミーの中心化群"
     kind: proposition

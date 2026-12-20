@@ -2,7 +2,7 @@
 
 前講では[半スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles) $W^+,W^-$ と、それらを交換するClifford作用を構成しました。今度は場を微分することで、どのようなスピノルが方程式を満たすのかを調べます。微分を二回合成すると、計量と線束の曲率が現れます。最後に解空間の次元の差を位相的な数で計算します。
 
-以下、$M$ は連結・閉（コンパクトで境界なし）・向き付き滑らかな4次元Riemann多様体とし、Spinᶜ構造を固定します。$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。$c(v)$ は前講のClifford作用、$c_a=c(e_a)$ は正規直交枠での略記です。曲率の符号は $R(X,Y)=\nabla_X\nabla_Y-\nabla_Y\nabla_X-\nabla_{[X,Y]}$ とし、断面曲率は $\langle R(e_i,e_j)e_j,e_i\rangle$ とします。
+以下、$M$ は連結・閉（コンパクトで境界なし）・向き付き滑らかな4次元Riemann多様体とし、Spinᶜ構造を固定します。$L$ は[行列式線束](../DIFF4D2/index.md#def-diff4d2-det-line)、$A$ はその滑らかなユニタリ接続、$F_A$ は虚数値2形式である曲率です。$c(v)$ は前講のClifford作用、$c_a=c(e_a)$ は正規直交枠での略記です。[曲率テンソル](../../GEO/GEO16/index.md#def-geo16-curvature) の符号は $R(X,Y)=\nabla_X\nabla_Y-\nabla_Y\nabla_X-\nabla_{[X,Y]}$ とし、断面曲率は $\langle R(e_i,e_j)e_j,e_i\rangle$ とします。
 
 <!-- definition-example-audit: strict -->
 
@@ -26,7 +26,7 @@ $$
 =\sum_b\omega_{jb}(X)c_b.
 $$
 
-これは枠の回転の無限小作用です。$B$ はスピン表現の無限小作用（反自己共役・各半スピン成分で跡零）であり、Clifford作用と両立します。位相については [半スピン表現](../DIFF4D2/index.md#prop-diff4d2-half-spin-reps) では $z$、行列式指標では $z^2$ が作用します。$z(t)=\exp(it\theta)$ とすればそれぞれの微分は $i\theta,2i\theta$。従って行列式接続の局所形式 $\alpha$ がスピノル上で作用するときは $\alpha/2$ です。この半分は局所表示の話であり、大域的な平方根線束の存在を要求しません。
+これは枠の回転の無限小作用です。実際、スピン表現の微分もClifford作用との両立性を満たします。両者の差は全ての $c_a$ と可換であり、$c_1$ と可換することから二つの対角ブロックが等しく、残りの $c_a$ との可換性からそのブロックは四元数の虚単位の行列表現全てと可換です。従ってスカラー行列となり、各半スピン成分で跡零であることから差は零です。$B$ はスピン表現の無限小作用（反自己共役・各半スピン成分で跡零）であり、Clifford作用と両立します。位相については [半スピン表現](../DIFF4D2/index.md#prop-diff4d2-half-spin-reps) では $z$、行列式指標では $z^2$ が作用します。$z(t)=\exp(it\theta)$ とすればそれぞれの微分は $i\theta,2i\theta$。従って行列式接続の局所形式 $\alpha$ がスピノル上で作用するときは $\alpha/2$ です。この半分は局所表示の話であり、大域的な平方根線束の存在を要求しません。
 
 どちらの接続行列も反自己共役で、半スピノル束を保存します。また任意の接ベクトル場 $Y$ について
 
@@ -164,7 +164,7 @@ $$
 T=\tfrac12\sum_{i<j,\ a<b}R_{ijab}c_ic_jc_ac_b
 $$
 
-となります。Levi–Civita曲率の対交換対称性 $R_{ijab}=R_{abij}$ と第一Bianchi恒等式を使います。
+となります。[Levi–Civita曲率の対称性と第一Bianchi恒等式](../../GEO/GEO16/index.md#thm-geo16-curvature-symmetries) のうち対交換対称性 $R_{ijab}=R_{abij}$ と第一Bianchi恒等式を使います。
 
 まず $(i,j)=(a,b)$ では $c_ic_jc_ic_j=-I$ なので
 
@@ -240,6 +240,8 @@ Atiyah–Singer指数定理のSpinᶜ版とHirzebruch符号数定理を入力し
 <!-- proof-start -->
 ### 導出
 
+符号の確認として、前講のClifford行列表現では $c_1c_2=\operatorname{diag}(J_1,-J_1)$、$c_3c_4=\operatorname{diag}(J_1,J_1)$、$J_1^2=-I$ です。従って複素体積作用素 $-c_1c_2c_3c_4$ は $\operatorname{diag}(I,-I)$ となり、指数の正負の順序は $W^+,W^-$ と一致します。
+
 Atiyah–Singer指数定理のSpinᶜ版を外部定理として用います（[Morgan, The Seiberg–Witten Equations and Applications to the Topology of Smooth Four-Manifolds, 1996, 第3章](https://www.jstor.org/stable/j.ctt7ztfpc)）。上の仮定のもとで
 
 $$
@@ -282,7 +284,7 @@ $$
 ### DIFF4D3-A1 半分の接続
 - Level: A
 
-行列式接続を $A+2i,df$ に変える。スピノル接続とDirac作用素の差を求めよ。ただし $f$ は滑らかな実関数。
+行列式接続を $A+2i\,df$ に変える。スピノル接続とDirac作用素の差を求めよ。ただし $f$ は滑らかな実関数。
 
 <!-- solution-start -->
 **詳細解答**。[Spinᶜ Dirac作用素](#def-diff4d3-dirac) の接続では行列式の変化の半分がスカラーとして作用します。従って差は $i\,df(X)\psi$。Dirac作用素の差は $\sum_a i\,df(e_a)c_a\psi=ic((df)^\sharp)\psi$ です。正から負への制限もこの式で与えられます。
