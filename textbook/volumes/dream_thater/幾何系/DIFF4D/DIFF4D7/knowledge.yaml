@@ -1,0 +1,36 @@
+chapter: DIFF4D7
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D5, DIFF4D6, MT1]
+forward_references: []
+concepts:
+  - id: diff4d.scaling
+    name: "4次元曲率の尺度不変性"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.asd-energy-gap]
+  - id: diff4d.local-gauge
+    name: "Uhlenbeck小エネルギーゲージ"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.coulomb-slice, diff4d.sobolev-gauge-space, diff4d.scaling]
+  - id: diff4d.concentration
+    name: "閾値付き曲率集中点"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: diff4d.finite
+    name: "集中点数の上界"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.concentration]
+  - id: diff4d.compactness
+    name: "ASD列のUhlenbeckコンパクト性"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.local-gauge, diff4d.finite, diff4d.asd-symbol-exactness, diff4d.asd-energy-gap]
+  - id: diff4d.charge
+    name: "ASD極限の位相数の収支"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.compactness, diff4d.asd-energy-gap]
