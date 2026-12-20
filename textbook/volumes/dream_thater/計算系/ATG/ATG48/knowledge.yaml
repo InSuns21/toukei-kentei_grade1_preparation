@@ -1,0 +1,84 @@
+chapter: ATG48
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG47","ATG43","ATG42","ATG41","CA8","CA6","CA4","CM2-08","CM2-04","CAG1-10","AG3-11","CATB1-05"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.laurent-graph
+    name: "Laurent係数のグラフ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Laurent係数のグラフ）"]
+    requires: ["arithmetic-tensor.holomorphic-output-family","complex-manifolds.holomorphic-line-bundle"]
+  - id: arithmetic-tensor.laurent-graph-decay
+    name: "Laurentグラフの減衰と双対"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Laurentグラフの減衰と双対）"]
+    requires: ["arithmetic-tensor.laurent-graph","category.short-exact-sequence"]
+  - id: arithmetic-tensor.boundary-transport-energy
+    name: "境界データの輸送エネルギー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（境界データの輸送エネルギー）"]
+    requires: ["arithmetic-tensor.laurent-graph","arithmetic-tensor.array-amplification","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.transport-two-formulas
+    name: "輸送エネルギーの二公式と切断独立性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（輸送エネルギーの二公式と切断独立性）"]
+    requires: ["arithmetic-tensor.boundary-transport-energy","arithmetic-tensor.laurent-graph-decay","arithmetic-tensor.bounded-array-gap"]
+  - id: arithmetic-tensor.annulus-transport
+    name: "円環の輸送エネルギー公式"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（円環の輸送エネルギー公式）"]
+    requires: ["arithmetic-tensor.transport-two-formulas","arithmetic-tensor.relative-tail"]
+  - id: arithmetic-tensor.section-jet-output
+    name: "切断のjet出力"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（切断のjet出力）"]
+    requires: ["arithmetic-tensor.boundary-transport-energy","arithmetic-tensor.holomorphic-output-family"]
+  - id: arithmetic-tensor.section-jet-estimates
+    name: "切断のjet評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（切断のjet評価）"]
+    requires: ["arithmetic-tensor.section-jet-output","arithmetic-tensor.laurent-graph-decay","arithmetic-tensor.holomorphic-output-maximum","arithmetic-tensor.small-dual-isometry"]
+  - id: arithmetic-tensor.hole-interpolation
+    name: "穴あき曲面の補間"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（穴あき曲面の補間）"]
+    requires: ["arithmetic-tensor.section-jet-estimates","arithmetic-tensor.sequential-boundary-comparison","arithmetic-tensor.interleaving-distance"]
+  - id: arithmetic-tensor.interpolation-comparison
+    name: "補間の距離比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（補間の距離比較）"]
+    requires: ["arithmetic-tensor.hole-interpolation","arithmetic-tensor.relative-law","arithmetic-tensor.holomorphic-output-maximum"]
+  - id: arithmetic-tensor.disk-interpolation
+    name: "連続境界データの円板補間"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（連続境界データの円板補間）"]
+    requires: ["arithmetic-tensor.interpolation-comparison"]
+  - id: arithmetic-tensor.w-map
+    name: "W写像とW等長写像"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（W写像とW等長写像）"]
+    requires: ["arithmetic-tensor.disk-interpolation"]
+  - id: arithmetic-tensor.w-flat-interpolation
+    name: "補間の測地線・中心・平坦空間"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（補間の測地線・中心・平坦空間）"]
+    requires: ["arithmetic-tensor.w-map","arithmetic-tensor.tensor-center","arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.transport-convexity
+    name: "輸送エネルギーの凸性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（輸送エネルギーの凸性）"]
+    requires: ["arithmetic-tensor.transport-two-formulas","arithmetic-tensor.disk-interpolation","arithmetic-tensor.holomorphic-output-maximum"]

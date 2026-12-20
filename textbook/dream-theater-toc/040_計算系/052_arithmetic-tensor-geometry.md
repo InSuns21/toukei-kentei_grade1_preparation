@@ -47,3 +47,5 @@
 44. [ATG44 一つのregisterで二つのフィルトレーションを表示：交叉次元と区間](textbook/volumes/dream_thater/計算系/ATG/ATG44/index.md)
 45. [ATG45 低温極限のGaussian則・mask表現：wireとapartmentの具体計算](textbook/volumes/dream_thater/計算系/ATG/ATG45/index.md)
 46. [ATG46 局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる](textbook/volumes/dream_thater/計算系/ATG/ATG46/index.md)
+47. [ATG47 有理型切断と輸送エネルギー：正則族・arrayの定義と例](textbook/volumes/dream_thater/計算系/ATG/ATG47/index.md)
+48. [ATG48 穴のある曲面の境界条件：円板補間と比較原理](textbook/volumes/dream_thater/計算系/ATG/ATG48/index.md)

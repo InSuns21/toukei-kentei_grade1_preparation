@@ -190,11 +190,11 @@ chapters:
     title: "局所汎関数との比較とthermal/cold距離の一致：上下界を閉じる"
   - id: ATG47
     path: textbook/volumes/dream_thater/計算系/ATG/ATG47
-    status: planned
+    status: completed
     title: "有理型切断と輸送エネルギー：正則族・arrayの定義と例"
   - id: ATG48
     path: textbook/volumes/dream_thater/計算系/ATG/ATG48
-    status: planned
+    status: completed
     title: "穴のある曲面の境界条件：円板補間と比較原理"
   - id: ATG49
     path: textbook/volumes/dream_thater/計算系/ATG/ATG49
