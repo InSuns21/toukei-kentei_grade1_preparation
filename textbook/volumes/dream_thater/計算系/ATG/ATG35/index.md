@@ -10,9 +10,9 @@
 
 総虚体 $K$ と、全無限素点および2の上の全素点を含む有限集合 $\Sigma$ を取ります。$T_0\ne0$ は $\Sigma$ の外で整係数の配置テンソルです。重みを
 
-$
+$$
 n_v=[K_v:\mathbb Q_{v_0}]/ [K:\mathbb Q]
-$
+$$
 
 とします（$v_0$ は $v$ の下にある有理数体の素点）。
 
@@ -56,15 +56,15 @@ $-c_v j_v$ が $b_v$ の最も近い格子点になる整数 $j_v$ を選び、$
 
 [数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) の絶対値を $A_v$ と書くと
 
-$
+$$
 A_v(c)=|c|_v^{[K_v:\mathbb Q_{v_0}]}
-$
+$$
 
 です。積公式の対数を $[K:\mathbb Q]$ で割れば、
 
-$
+$$
 \sum_v n_v\ln|c|_v=0
-$
+$$
 
 となります。
 
@@ -549,9 +549,9 @@ CAT(0)空間で $D=2,u=v=1+\varepsilon$ の点を考えます。内分点まで�
 
 $\varepsilon\ge0$ で内分比は $u/(u+v)=1/2$。[測地的スペクトル空間の非正曲率](../../MMX/MMX10/index.md#thm-mmx10-curvature) を適用し、内分点に対する評価を代入すると
 
-$
+$$
 d(z,z')^2\le (u^2+v^2)/2-D^2/4=(1+\varepsilon)^2-1=2\varepsilon+\varepsilon^2
-$
+$$
 
 です。$\varepsilon\downarrow0$ で0へ行きます。これは [平方増幅の上下評価](#thm-atg35-square-estimates) の行・列への接近を定量化する最小例です。
 <!-- solution-end -->
