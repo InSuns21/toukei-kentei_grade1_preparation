@@ -16,12 +16,18 @@ concepts:
     introduction: formal
     introduction_aliases: ["定理（冪包絡の極限と短い分解）"]
     requires: ["arithmetic-tensor.local-power-envelope"]
+  - id: arithmetic-tensor.inherited-bound
+    name: "継承不等式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（継承不等式）"]
+    requires: ["arithmetic-tensor.short-decompositions"]
   - id: arithmetic-tensor.admissible-local-functional
     name: "許容局所汎関数"
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（許容局所汎関数）"]
-    requires: ["arithmetic-tensor.local-power-envelope"]
+    requires: ["arithmetic-tensor.local-power-envelope","arithmetic-tensor.inherited-bound"]
   - id: arithmetic-tensor.additive-envelope
     name: "混合冪の加法的包絡表示"
     kind: theorem
