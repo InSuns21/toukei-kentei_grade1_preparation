@@ -216,7 +216,7 @@ $$
 
 例えば代表 $\omega$ を $\omega+d\xi$ に変えても、$\eta$ が閉なら差は $\int_M d(\xi\wedge\eta)=0$ です。
 
-ここで境界なしの[一般化Stokes公式](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
+ここで境界なしの[一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)を使いました。
 
 [4次元多様体の符号数](../../TOP4D/TOP4D1/index.md#def-top4d1-signature)では交叉形式の実対称行列の正負の慣性指数を考えました。それらを $b_2^+,b_2^-$ と書きます。
 
@@ -424,7 +424,7 @@ d(\xi\wedge\omega)=d\xi\wedge\omega-\xi\wedge d\omega
 =\omega\wedge\omega.
 $$
 
-境界なしの[Stokesの定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)で積分は零です。従って $\int_M|\omega|_g^2dV=0$。連続な非負関数がどこかで正なら開集合で正の積分を持つので、$\omega=0$ です。
+境界なしの[一般 Stokes の定理](../../GEO/GEO8/index.md#thm-geo8-general-stokes)で積分は零です。従って $\int_M|\omega|_g^2dV=0$。連続な非負関数がどこかで正なら開集合で正の積分を持つので、$\omega=0$ です。
 <!-- solution-end -->
 
 <a id="ex-diff4d1-c1"></a>
