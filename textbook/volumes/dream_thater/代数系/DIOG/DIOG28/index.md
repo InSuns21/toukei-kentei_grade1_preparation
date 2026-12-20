@@ -46,7 +46,9 @@ $$
 通常の成分ごとの加法なら $(0,1)$ となるので異なります。
 <!-- definition-example-end -->
 
-[ghost写像](../DIOG23/index.md#def-diog23-ghost-map) の第 $i$ 成分を $w_i$ と書きます。例えば $w_0(u)=u_0$、$w_1(u)=u_0^p+pu_1$ です。また $T_k$ は先頭 $k$ 成分を残す切断写像です。[Witt環の環構造と関手性](../DIOG24/index.md#thm-diog24-ring-functor) により、どちらも環の和・積・単位元を保ちます。従って置換は各ghost成分上の通常の多項式評価に直せます。
+[ghost写像](../DIOG23/index.md#def-diog23-ghost-map) の第 $i$ 成分を $w_i$ と書きます。例えば $w_0(u)=u_0$、$w_1(u)=u_0^p+pu_1$ です。
+
+また $T_k$ は先頭 $k$ 成分を残す切断写像です。[Witt環の環構造と関手性](../DIOG24/index.md#thm-diog24-ring-functor) により、どちらも環の和・積・単位元を保ちます。従って置換は各ghost成分上の通常の多項式評価に直せます。
 
 <a id="thm-diog28-witt-substitution"></a>
 
@@ -208,7 +210,20 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog28-witt-vanishing -->
-**定義の確認**：$p=3,n=3$ で $u=(0,2,1)$ は先頭1成分が零、第1成分が非零なので $\nu_3(u)=1$。[Teichmüller持ち上げ](../DIOG26/index.md#def-diog26-teichmuller-lift) は $\tau_3(2)=26$ です。実際 $26\equiv2\pmod3$ かつ $26^3\equiv(-1)^3=-1\equiv26\pmod{27}$ であり、[存在・一意性](../DIOG26/index.md#thm-diog26-teichmuller-lift) により確定します。この値と $\tau_3(1)=1$ を使うと、[Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) による整数剰余類は $3\cdot26+9=87\equiv6\pmod{27}$ で、3では割れますが9では割れません。$u=(0,0,0)$ なら最大値は3です。
+**定義の確認**：$p=3,n=3$ で $u=(0,2,1)$ は先頭1成分が零、第1成分が非零なので $\nu_3(u)=1$。[Teichmüller持ち上げ](../DIOG26/index.md#def-diog26-teichmuller-lift) は $\tau_3(2)=26$ です。実際、
+
+$$
+26\equiv2\pmod3,\qquad
+26^3\equiv(-1)^3=-1\equiv26\pmod{27}
+$$
+
+であり、[存在・一意性](../DIOG26/index.md#thm-diog26-teichmuller-lift) により確定します。この値と $\tau_3(1)=1$ を使うと、[Witt座標と整数剰余類の変換](../DIOG26/index.md#thm-diog26-coordinate-conversion) による整数剰余類は
+
+$$
+3\cdot26+9=87\equiv6\pmod{27}
+$$
+
+で、3では割れますが9では割れません。$u=(0,0,0)$ なら最大値は3です。
 <!-- definition-example-end -->
 
 一般に $\nu_n(u)\ge r$ と $\theta_n(u)\in p^r(\mathbb Z/p^n\mathbb Z)$ は同値です。$r=0$ は両方とも全元で成立します。
@@ -260,7 +275,11 @@ $p=3,n=3$、整数剰余環で $a=1,h=3$、$f=X^2-1$ を考えます。$f(a+h)=0
 
 後続の有理点問題では、特定の点で値が零になる、あるいは高次の変化まで零になるように補助多項式を作りたい場合があります。ここでは多項式の係数に対する線形条件として解きます。Witt座標は加法補正を持つため、座標を成分ごとに線形結合するのではなく、環の中で評価し、必要な精度へ還元します。
 
-係数環を $A=\mathbb Z/p^n\mathbb Z$ とします。次数 $d$ 以下の多項式は単項式 $1,X,\ldots,X^d$ の線形結合として一意に表されます。条件数を $q$ とし、$i=1,\ldots,q$ ごとに評価点 $a_i\in A$、微分次数 $k_i\ge0$、合同の精度 $1\le r_i\le n$ を指定します。第 $i$ の条件で使う写像を $F\mapsto D^{[k_i]}F(a_i)$ とすれば、[Hasse微分の定義](../DIOG27/index.md#def-diog27-hasse) から係数に関して線形です。その写像を各単項式 $X^j$ に適用した値が第 $i$ 行の第 $j$ 列になります。従って行列は $q$ 行 $d+1$ 列であり、各行の値を指定の法 $p^{r_i}$ で零とすることが元の消滅条件です。
+係数環を $A=\mathbb Z/p^n\mathbb Z$ とします。次数 $d$ 以下の多項式は単項式 $1,X,\ldots,X^d$ の線形結合として一意に表されます。
+
+条件数を $q$ とし、$i=1,\ldots,q$ ごとに評価点 $a_i\in A$、微分次数 $k_i\ge0$、合同の精度 $1\le r_i\le n$ を指定します。
+
+第 $i$ の条件で使う写像を $F\mapsto D^{[k_i]}F(a_i)$ とすれば、[Hasse微分の定義](../DIOG27/index.md#def-diog27-hasse) から係数に関して線形です。その写像を各単項式 $X^j$ に適用した値が第 $i$ 行の第 $j$ 列になります。従って行列は $q$ 行 $d+1$ 列であり、各行の値を指定の法 $p^{r_i}$ で零とすることが元の消滅条件です。
 
 <a id="prop-diog28-vanishing-matrix"></a>
 
