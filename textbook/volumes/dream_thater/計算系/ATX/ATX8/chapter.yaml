@@ -1,0 +1,15 @@
+id: "ATX8"
+title: "長さ・欠損・容量"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["長さと有向欠損を計算し最大増分の定理を証明する","供給による順序・結合・距離を導く","読み出しリストの比較と置換上界を証明する","床と容量および欠損量の単調性を用いる"]
+definitions: [{"id":"ATX8-DEF-01","name":"プローブの長さ"},{"id":"ATX8-DEF-02","name":"結合プローブと有向欠損"},{"id":"ATX8-DEF-03","name":"プローブの比較順序"},{"id":"ATX8-DEF-04","name":"読み出しリストと結合増分"},{"id":"ATX8-DEF-05","name":"床と容量"},{"id":"ATX8-DEF-06","name":"床でtapされた新変数"},{"id":"ATX8-DEF-07","name":"リストの欠損量"}]
+theorems: [{"id":"ATX8-LEM-01","name":"プローブの分離補題"},{"id":"ATX8-PROP-01","name":"有向欠損による増分上界"},{"id":"ATX8-PROP-02","name":"供給による順序と距離"},{"id":"ATX8-PROP-03","name":"リストの比較と置換上界"},{"id":"ATX8-PROP-04","name":"容量上界と達成"},{"id":"ATX8-PROP-05","name":"欠損量の非負性と単調性"}]
+canonical_examples: ["scalar温度のtap欠損","独立変数の和","重複した読み出し"]
+problem_patterns: ["ATX8-A01","ATX8-A02","ATX8-A03","ATX8-A04","ATX8-B01","ATX8-B02","ATX8-B03","ATX8-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":4}
