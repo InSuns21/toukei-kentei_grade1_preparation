@@ -94,16 +94,16 @@ $$
 >
 > 各 $r\in\mathbb Z_q$ に対し、次の条件を満たす整数の組 $(a,b)$ を取る。
 
-$
+$$
 0\le a<L,\qquad r\equiv ga+b\pmod q,
-$
+$$
 
-$
+$$
 \begin{cases}
 -\gamma_2\le b\le\gamma_2 & (a=0),\\
 -\gamma_2<b\le\gamma_2 & (a\ne0).
 \end{cases}
-$
+$$
 
 >
 > $\operatorname{HighBits}(r)=a,\operatorname{LowBits}(r)=b$ と定め、ベクトルや多項式には各係数に適用する。
@@ -416,7 +416,7 @@ $U=(4,6)$ と $x=(3,-2)^T$ が $B=3$ の短い関係を満たすか確認せよ�
 ### PQC16-A02 挑戦の係数上界
 - Level: A
 
-ML-DSA-65とML-DSA-87で $eta$ を求めよ。
+ML-DSA-65とML-DSA-87で $\beta$ を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
@@ -440,7 +440,7 @@ $q=17,gamma_2=2$ とする。$r=2,3,14,15$ の上位・下位係数を求めよ�
 ### PQC16-A04 棄却の確率
 - Level: A
 
-固定平行移動の模型で $m=5,eta=2,N=1$ の受理確率と受理後の $Z=0$ の確率を求めよ。
+固定平行移動の模型で $m=5,\beta=2,N=1$ の受理確率と受理後の $Z=0$ の確率を求めよ。
 
 <!-- solution-start -->
 **詳細解答**
