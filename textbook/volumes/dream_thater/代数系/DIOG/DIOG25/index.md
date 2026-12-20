@@ -33,6 +33,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog25-witt-frobenius -->
+**定義の確認**
+
 $n=1$ なら $w_0$ は恒等写像なので
 
 $$
@@ -143,6 +145,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog25-verschiebung -->
+**定義の確認**
+
 $p=3$、$R=\mathbb Z$、$x=(2,1)$ なら $Vx=(0,2,1)$ です。元の長さ2に先頭の零を足して長さ3を得ています。ghost座標は $w(x)=(2,11)$、$w(Vx)=(0,6,33)$ であり、移動と3倍が同時に起きています。
 <!-- definition-example-end -->
 
@@ -234,6 +238,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog25-teichmuller -->
+**定義の確認**
+
 $p=3$、$R=\mathbb F_3$、$n=3$ では $[2]_3=(2,0,0)$ です。先頭成分だけが指定値2で残りは零です。[ghost写像](../DIOG23/index.md#def-diog23-ghost-map) に代入すると $w_i([2]_3)=2^{3^i}=2$ となります。
 <!-- definition-example-end -->
 

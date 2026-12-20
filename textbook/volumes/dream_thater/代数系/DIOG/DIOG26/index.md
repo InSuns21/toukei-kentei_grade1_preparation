@@ -27,6 +27,8 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diog26-teichmuller-lift -->
+**定義の確認**
+
 $p=5,n=2,a=2$ では $t=7\bmod25$ が条件を満たします。$7\equiv2\pmod5$、$7^2=49\equiv-1\pmod{25}$ より $7^4\equiv1$、$7^5\equiv7$ です。一方、通常の代表2は $2^5=32\equiv7\pmod{25}$ で固定されません。
 <!-- definition-example-end -->
 
