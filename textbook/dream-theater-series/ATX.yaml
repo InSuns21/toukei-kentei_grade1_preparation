@@ -30,11 +30,11 @@ chapters:
     title: "錐値とエントロピー"
   - id: ATX7
     path: textbook/volumes/dream_thater/計算系/ATX/ATX7
-    status: planned
+    status: completed
     title: "プローブの付着と供給"
   - id: ATX8
     path: textbook/volumes/dream_thater/計算系/ATX/ATX8
-    status: planned
+    status: completed
     title: "長さ・欠損・容量"
   - id: ATX9
     path: textbook/volumes/dream_thater/計算系/ATX/ATX9
