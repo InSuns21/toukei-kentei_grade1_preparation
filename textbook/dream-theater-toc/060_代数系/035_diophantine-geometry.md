@@ -27,3 +27,5 @@
 24. [DIOG24 Witt環の整数係数性と関手性](textbook/volumes/dream_thater/代数系/DIOG/DIOG24/index.md)
 25. [DIOG25 Witt Frobenius・Verschiebung・Teichmüller代表](textbook/volumes/dream_thater/代数系/DIOG/DIOG25/index.md)
 26. [DIOG26 p進桁とWitt座標の違い](textbook/volumes/dream_thater/代数系/DIOG/DIOG26/index.md)
+27. [DIOG27 Taylor jet・Hasse微分・算術p-derivation](textbook/volumes/dream_thater/代数系/DIOG/DIOG27/index.md)
+28. [DIOG28 Witt jetの置換・移動・消滅次数](textbook/volumes/dream_thater/代数系/DIOG/DIOG28/index.md)

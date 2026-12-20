@@ -110,9 +110,9 @@ chapters:
     title: "p進桁とWitt座標の違い：持ち上げ・合同・carry、切断の整合"
   - id: DIOG27
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG27
-    status: planned
+    status: completed
     title: "通常Taylor jet・Hasse微分・算術p-derivation：積則と座標変換の比較"
   - id: DIOG28
     path: textbook/volumes/dream_thater/代数系/DIOG/DIOG28
-    status: planned
+    status: completed
     title: "Witt jetの置換・移動・消滅次数：小さい系の行列計算、後続の補助多項式への入口"
