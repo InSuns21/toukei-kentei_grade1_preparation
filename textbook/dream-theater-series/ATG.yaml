@@ -166,11 +166,11 @@ chapters:
     title: "Frobeniusノルムと橋不等式：totally imaginaryの仮定、局所重みと主定理"
   - id: ATG41
     path: textbook/volumes/dream_thater/計算系/ATG/ATG41
-    status: planned
+    status: completed
     title: "正規化対数体積と線形表示：格子・付値・体積の計算例"
   - id: ATG42
     path: textbook/volumes/dream_thater/計算系/ATG/ATG42
-    status: planned
+    status: completed
     title: "格子表示間の距離と非正曲率：距離公理、測地線、双対性"
   - id: ATG43
     path: textbook/volumes/dream_thater/計算系/ATG/ATG43

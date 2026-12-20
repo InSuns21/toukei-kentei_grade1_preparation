@@ -52,3 +52,9 @@ concepts:
     introduction: formal
     introduction_aliases: ["命題（順序反転と体積反転からの距離保存）"]
     requires: ["arithmetic-tensor.relative-law","arithmetic-tensor.cloud-distance"]
+  - id: arithmetic-tensor.cloud-equality-propagation
+    name: "距離保存の等号伝播"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（距離保存の等号伝播）"]
+    requires: ["arithmetic-tensor.cloud-cat-zero"]
