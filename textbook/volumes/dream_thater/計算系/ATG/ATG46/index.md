@@ -460,7 +460,7 @@ $$
 \le d(E,G).
 $$
 
-これは $d(A\otimes E,C\otimes E)=d(A,C)$、$d(C\otimes E,C\otimes G)=d(E,G)$ と距離の逆三角不等式から従います。このブロックの率は高々 $2\delta\ln2$、温度差は固定なので [低温距離公式](../ATG45/index.md#thm-atg45-apartment) と熱の非拡大性で差は $O(\sqrt\delta)$。$\delta\downarrow0$ とすれば任意幅列について等長テストを得ます。率0の場合も非拡大性から直接従います。有界温度列の極限への置換も非拡大性で誤差を消せます。基底が変化する場合も対応型・三直線型は有限個で、そのいずれかが超フィルター上で固定されるため先の還元を使えます。
+これは $d(A\otimes E,C\otimes E)=d(A,C)$、$d(C\otimes E,C\otimes G)=d(E,G)$ と距離の[逆三角不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-reverse-triangle-inequality)から従います。このブロックの率は高々 $2\delta\ln2$、温度差は固定なので [低温距離公式](../ATG45/index.md#thm-atg45-apartment) と熱の非拡大性で差は $O(\sqrt\delta)$。$\delta\downarrow0$ とすれば任意幅列について等長テストを得ます。率0の場合も非拡大性から直接従います。有界温度列の極限への置換も非拡大性で誤差を消せます。基底が変化する場合も対応型・三直線型は有限個で、そのいずれかが超フィルター上で固定されるため先の還元を使えます。
 
 こうしてすべての apartment について距離等号が成立します。上界と積分での等号から両向きの尾積分も全閾値で一致し、[低温wireのGaussian則](../ATG45/index.md#lem-atg45-wire) から wire の相対法則を得ます。$r$ コピーした wire の率は $rc$ で、距離二乗は $r$ 倍なので [テンソル積距離と中心写像](../ATG43/index.md#thm-atg43-center) により中心0です。[低温apartmentの所属の証明](../ATG45/index.md#thm-atg45-apartment) は wire の積、共通ユニタリ変換、apartment の内分だけを用いていました。今は熱でも内分が測地線なので、その構成を熱の中心化された小さい空間で実行できます。中間タップ独立性は上界ですでに移っており、[区間包含による制御付き操作](../ATG44/index.md#prop-atg44-control) の仮定が満たされます。
 <!-- proof-end -->
