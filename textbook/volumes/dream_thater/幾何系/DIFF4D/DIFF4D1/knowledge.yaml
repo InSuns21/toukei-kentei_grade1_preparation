@@ -1,0 +1,31 @@
+chapter: DIFF4D1
+scope: dream-theater
+coverage: complete
+prerequisites: [TOP4D1, GA6, GBG27, ATOP41]
+forward_references: []
+concepts:
+  - id: diff4d.dual-two-forms
+    name: "自己双対・反自己双対2形式"
+    kind: definition
+    introduction: formal
+    requires: [geometric-analysis.hodge-star, gauge.hodge-star-involution-four-dimensional]
+  - id: diff4d.dual-two-form-splitting
+    name: "2形式の自己双対直交分解"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.dual-two-forms, gauge.hodge-star-involution-four-dimensional]
+  - id: diff4d.wedge-sign
+    name: "2形式の外積と正負成分"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.dual-two-form-splitting, geometric-analysis.hodge-star]
+  - id: diff4d.harmonic-dual-splitting
+    name: "調和2形式の自己双対分解"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.dual-two-form-splitting, geometric-analysis.codifferential, geometric-analysis.hodge-energy, geometric-analysis.harmonic-form]
+  - id: diff4d.harmonic-intersection-inertia
+    name: "調和2形式と交叉形式の慣性指数"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.wedge-sign, diff4d.harmonic-dual-splitting, geometric-analysis.hodge-de-rham, atop.de-rham-ring-comparison, top4d.manifold-signature, linear.sylvester-inertia-law]
