@@ -31,7 +31,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[Dirac作用素の定義](../DIFF4D3/index.md#def-diff4d3-dirac) により $D_A^+$ は正から負へ、$D_A^-$ は負から正へ写します。Dirac方程式に $D_A^-$ を作用させ、[Spinᶜ Weitzenböck公式](../DIFF4D3/index.md#thm-diff4d3-weitzenbock) の正スピノル束上の式を適用します。$c_+$ は[前講のClifford作用の正側への制限](../DIFF4D11/index.md#def-diff4d11-quadratic) です。
+[Spinᶜ Dirac作用素](../DIFF4D3/index.md#def-diff4d3-dirac) の定義では $D_A^+$ は正から負へ、$D_A^-$ は負から正へ写します。Dirac方程式に $D_A^-$ を作用させ、[Spinᶜ Weitzenböck公式](../DIFF4D3/index.md#thm-diff4d3-weitzenbock) の正スピノル束上の式を適用します。$c_+$ は[前講のClifford作用の正側への制限](../DIFF4D11/index.md#def-diff4d11-quadratic) です。
 
 $$
 0=D_A^-D_A^+\psi
