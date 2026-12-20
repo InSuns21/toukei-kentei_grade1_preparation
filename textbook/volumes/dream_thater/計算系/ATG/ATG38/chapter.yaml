@@ -2,7 +2,7 @@ id: "ATG38"
 title: "局所汎関数の包絡：積不等式と共有ラベルの評価"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG37","ATG34","ATG33","ATG31","MMX8","MMX9","FA4","MT5"]
+prerequisites: ["ATG37","ATG34","ATG33","ATG31","MMX8","MMX9","FA4","MT5","F0-00D2C","F0-00P2A"]
 official_scope: []
 learning_objectives: ["分解包絡と冪包絡を計算する","型による短い分解と継承不等式を導く","混合冪の勾配から積に加法的な局所汎関数を構成する","高さ評価から積不等式を証明する","パリティ制約による共有ビットの寄与を計算する","同時選択と直和則を導く"]
 definitions: [{"id":"ATG38-DEF-01","name":"分解包絡と冪包絡"},{"id":"ATG38-DEF-02","name":"許容局所汎関数"}]
