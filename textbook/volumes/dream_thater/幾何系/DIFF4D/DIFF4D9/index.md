@@ -121,7 +121,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（境界構成からの下界）**
 >
-> 閉向き付き単連結滑らかな負定値4多様体 $X$ の交叉形式 $Q$ に対し、インスタントン数1の境界構成を用いると $b_2(X)\le m(Q)$ が従う。
+> 閉向き付き単連結滑らかな負定値4多様体 $X$ の交叉形式 $Q$ に対し、[インスタントン数1の境界構成](#thm-diff4d9-charge-one-boundary)を用いると $b_2(X)\le m(Q)$ が従う。
 <!-- formal-statement-end -->
 
 <!-- proof-start -->
