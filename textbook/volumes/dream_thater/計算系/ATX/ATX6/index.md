@@ -74,7 +74,29 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx6-cone -->
-**定義の確認**。変数一つ、アルファベットの大きさ $q$、sector $I$、本体が有限非空地点集合 $A$ でのその変数のtapだけなら、背面記録付きは $\sum_{x\in X}[x]_{A\cup D_I(R)}$ という $q$ 元の共有ラベルです。[直和則](../ATX1/index.md#def-atx1-valued-functional)から $\Pi_R(S)=W(A\cup D_I(R))\ln q$、標準本体では $b_R=W(\{0\}\cup D_I(R))\ln q$ になります。[背面記録による幅の極限](../ATX5/index.md#prop-atx5-sector-limit)から $\Pi(\mathcal C)=W_I(A)\ln q$。例えば $I=[\pi/3,2\pi/3]$、$e=(0,1)$、$A=\{-e,2e\}$、$q=3$ では $\Pi(\mathcal C)=\ln3$ です。全割当ての非零性と分離条件も満たします。
+**定義の確認**。変数一つ、アルファベット $X$ の大きさ $q$、sector $I$ を取ります。本体は有限非空地点集合 $A$ に置いたその変数のtapだけとします。背面記録付きは次の $q$ 元の共有ラベルです。
+
+$$
+\sum_{x\in X}[x]_{A\cup D_I(R)}.
+$$
+
+[直和則](../ATX1/index.md#def-atx1-valued-functional)を適用すると、本体と標準本体の値はそれぞれ
+
+$$
+\Pi_R(S)=W(A\cup D_I(R))\ln q,
+\qquad
+b_R=W(\{0\}\cup D_I(R))\ln q.
+$$
+
+[背面記録による幅の極限](../ATX5/index.md#prop-atx5-sector-limit)により、差の極限は
+
+$$
+\Pi(\mathcal C)=W_I(A)\ln q.
+$$
+
+例えば $I=[\pi/3,2\pi/3]$、$e=(0,1)$ とします。地点を $A=\{-e,2e\}$ とし、$q=3$ とすれば、最大温度2から $W_I(A)=1$ となり、錐値は $\ln3$ です。
+
+全割当ての非零性と分離条件も満たします。
 <!-- definition-example-end -->
 
 <a id="prop-atx6-existence"></a>
@@ -540,7 +562,17 @@ $$
 <!-- solution-start -->
 **詳細解答**
 
-追加前の二成分は $(1,2)$、追加後は二つの添字を合わせた4成分のうち $(0,0)$ に1、$(1,1)$ に2、他に0です。[Frobeniusノルム](../ATX1/index.md#def-atx1-arch-height)は両方 $\sqrt{1^2+2^2}=\sqrt5$、2進の最大ノルムは $\max(1,1/2)=1$ で変わりません。分離なしの二項 $1,-1$ の和は0ですが背面で分けると $(1,-1)$ でノルム $\sqrt2$ になります。分離条件が[錐値の高さ比較](#prop-atx6-arithmetic)のノルム保存に必要です。
+追加前の二成分は $(1,2)$ です。追加後は二つの添字を合わせた4成分のうち、$(0,0)$ に1、$(1,1)$ に2があり、他に0が入ります。
+
+[係数ノルム](../ATX1/index.md#def-atx1-arch-height)のうち、Frobeniusノルムは両方とも
+
+$$
+\sqrt{1^2+2^2}=\sqrt5
+$$
+
+です。2進の最大ノルムも $\max(1,1/2)=1$ で変わりません。
+
+一方、分離なしの二項 $1,-1$ は追加前に相殺されて0です。背面で分けると $(1,-1)$ になり、Frobeniusノルムは $\sqrt2$ に増えます。分離条件が[錐値の高さ比較](#prop-atx6-arithmetic)のノルム保存に必要です。
 <!-- solution-end -->
 
 <a id="ex-atx6-c01"></a>
