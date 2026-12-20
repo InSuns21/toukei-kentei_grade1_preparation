@@ -86,7 +86,7 @@ $f'/f$ は局所的に自然対数を微分したものです（対数の枝の�
 <a id="lem-diog21-log-derivative"></a>
 
 <!-- formal-statement-start -->
-> **補題（対数微分の評価）**
+> **補題（Nevanlinnaの対数微分補題）**
 >
 > 複素平面上の非定数有理型関数 $g$ に対し、有限の Lebesgue 測度を持つ半径の集合 $E\subset[1,\infty)$ が存在し、十分大きい $r\notin E$ で
 
@@ -255,6 +255,8 @@ $$
 
 <a id="ref-diog21-pointwise"></a>
 
+### 二つの有限値への近接を抑える
+
 $f,f-1,f'$ が零でも極でもない点で、絶対値の小さい方の分母 $f-a$ を選び、その逆数について
 
 $$
@@ -338,7 +340,7 @@ T\le\overline N_0+\overline N_1+\overline N_\infty
 +2L_0+L_1+O(1).
 $$
 
-[対数微分の評価](#lem-diog21-log-derivative) を $g=f$ と $g=f-1$ にそれぞれ適用します。後者も非定数有理型であり、極の計数は同じ、近接の差は $\log_2 2=1$ 以下なので $T(r,f-1)=T(r,f)+O(1)$ です。従って両誤差を同じ $T(r,f)$ で評価できます。
+[Nevanlinnaの対数微分補題](#lem-diog21-log-derivative) を $g=f$ と $g=f-1$ にそれぞれ適用します。後者も非定数有理型であり、極の計数は同じ、近接の差は $\log_2 2=1$ 以下なので $T(r,f-1)=T(r,f)+O(1)$ です。従って両誤差を同じ $T(r,f)$ で評価できます。
 
 二つの例外集合の和集合は長さがそれぞれの長さの和以下で有限です。この外で主張の誤差評価が得られます。有理関数の場合には両対数微分の近接が十分大きい半径で0なので定数誤差になります。
 <!-- proof-end -->
@@ -502,7 +504,7 @@ $$
 
 - Level: B
 
-[対数微分の評価](#lem-diog21-log-derivative) の証明で $J\le CrU^2$、$M\le CrU^3$ が得られたとします。$r\ge2$、$U\ge2$ のとき、$2\log_2(1+\sqrt M+C_0J)$ が $O(\log_2 r+\log_2 U)$ であることを定数の依存先も含めて示してください。
+[Nevanlinnaの対数微分補題](#lem-diog21-log-derivative) の証明で $J\le CrU^2$、$M\le CrU^3$ が得られたとします。$r\ge2$、$U\ge2$ のとき、$2\log_2(1+\sqrt M+C_0J)$ が $O(\log_2 r+\log_2 U)$ であることを定数の依存先も含めて示してください。
 
 <!-- solution-start -->
 **詳細解答**

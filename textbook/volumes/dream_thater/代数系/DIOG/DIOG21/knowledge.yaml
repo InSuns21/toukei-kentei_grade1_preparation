@@ -15,7 +15,7 @@ concepts:
     introduction: formal
     requires: [diophantine-geometry.truncated-analytic, diophantine-geometry.integrated-counting]
   - id: diophantine-geometry.logarithmic-derivative-estimate
-    name: "対数微分の評価"
+    name: "Nevanlinnaの対数微分補題"
     kind: lemma
     introduction: formal
     requires: [diophantine-geometry.proximity-characteristic]
