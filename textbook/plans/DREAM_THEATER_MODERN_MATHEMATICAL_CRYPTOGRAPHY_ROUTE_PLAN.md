@@ -5,7 +5,7 @@
 | 系列 | 正本PLAN | 新規講数 | ID |
 |---|---|---:|---|
 | MCR | [現代暗号理論 I・II・III](../plan_done/DREAM_THEATER_MODERN_CRYPTOGRAPHY_I_III_PLAN.md) | 40 | MCR1–MCR40 |
-| PQC | [耐量子計算機暗号](DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
+| PQC | [耐量子計算機暗号](../plans_progress/DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 20 | PQC1–PQC20 |
 | ZKP | [ゼロ知識証明・証明システム](DREAM_THEATER_ZERO_KNOWLEDGE_PROOF_SYSTEMS_PLAN.md) | 16 | ZKP1–ZKP16 |
 | MPC | [秘密計算・完全準同型暗号](DREAM_THEATER_SECURE_COMPUTATION_HOMOMORPHIC_ENCRYPTION_PLAN.md) | 20 | MPC1–MPC20 |
 | QCR | [量子暗号理論](../plan_done/DREAM_THEATER_QUANTUM_CRYPTOGRAPHY_PLAN.md) | 10 | QCR1–QCR10 |
@@ -29,7 +29,7 @@ MCR I/II/III は12+8+20講。PQC20、ZKP16、MPC20、QCR10。講数は現行設�
 
 - 抽象代数 GRP/RNG/MOD/FLD、NT1–3、INFO1–2、確率・線形代数、CPLX1/3/5/11/18/20 → MCR1–20。
 - MCR1–20 と NT、EC1/2/4/7/8 の必要部分 → MCR21–40。ECの群則・点数理論を再証明しない。
-- MCRの該当講＋HDP、FFT1–4、代数・線形代数 → PQC。QCR1–3は量子敵対者の理解に選択接続し、PQC1は先に定義を局所導入するため依存循環なし。
+- MCRの該当講＋HDP、FFT1–4、代数・線形代数 → PQC。PQC1は量子敵対者の定義を局所的に確認し、QCR1–3の該当結果を再利用する。QCRの他講は必修とせず、QCRからPQCへの逆方向の依存はない。
 - MCR4/15/20/34/37＋CPLX/FLD/FFT → ZKP。ZKP14で符号距離が必要ならPQC17または独立の有限体多項式補題を用いる。PQC全講の履修を強制しない。
 - MCRの該当講 → MPC1–9、ZKP3–5 → MPC10–12、PQC9–13 → MPC14–18。MPC13の部分準同型は格子の前でも可。MPC19–20で統合。
 - QINF1–12/16–21、NT/FFT、MCR2–4/13/19 → QCR。QCRからPQCへの逆方向の必修依存は作らない。
