@@ -4,7 +4,7 @@
 
 ## 1. 値を隠すことと値を固定すること
 
-紙にビットを書き、封筒に入れてBobへ渡す操作を考えます。開封前にはBobが値を知れず、Aliceも開封時に値を変えられないことを目指します。量子系では封筒の代わりにBobの受信系を用います。開示の検査には二値の [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) を使います。受理に対応する効果を $V_b$ とすると、状態 $\sigma$ の受理確率は $\operatorname{Tr}(V_b\sigma)$ です。拒否の効果は $I-V_b$ です。$I$ は検査対象の全空間の恒等作用素で、$0\le V_b\le I$ は $V_b$ と $I-V_b$ がともに非負であることを表します。
+紙にビットを書き、封筒に入れてBobへ渡す操作を考えます。開封前にはBobが値を知れず、Aliceも開封時に値を変えられないことを目指します。量子系では封筒の代わりにBobの受信系を用います。開示の検査には二値の [POVM](../../../応用系/QINF/QINF5/index.md#def-qinf5-povm) を使います。開示するビットを $b\in\{0,1\}$ とし、受理に対応する効果を $V_b$ とすると、状態 $\sigma$ の受理確率は $\operatorname{Tr}(V_b\sigma)$ です。拒否の効果は $I-V_b$ です。$I$ は検査対象の全空間の恒等作用素で、$0\le V_b\le I$ は $V_b$ と $I-V_b$ がともに非負であることを表します。
 
 値を隠すコミット段階と値を宣言する開示段階を持つ手続きをビットコミットメントと呼びます。以下、$|\psi_b\rangle$ は単位ベクトルで、対応する[純粋密度演算子](../../../応用系/QINF/QINF2/index.md#def-qinf2-pure-mixed)は外積 $|\psi_b\rangle\langle\psi_b|$ です。Bobだけに見える状態はAliceの系を消去する[部分トレース](../../../応用系/QINF/QINF3/index.md#def-qinf3-partial-trace)で得ます。開示時に正直な準備を受理できるかを正当性、Bobが開示前の値を知れないかを秘匿性、Aliceが開示値を後から選べないかを束縛性として区別します。
 
@@ -60,7 +60,7 @@ $$
 
 従って秘匿性誤差は1です。
 
-一方、任意の不正コミットでBobの状態を $\sigma_B$ とします。開示前のAliceの局所操作は、中止も含めた全結果ではトレースを保存する[量子チャネル](../../../応用系/QINF/QINF7/index.md#def-qinf7-channel)です。局所操作のKraus作用素を $K_i$ とすれば、[Kraus表示とチャネル](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp)より $\sum_i K_i^\dagger K_i=I$ です。$\dagger$ は随伴です。開示値を固定したときもBob上の任意の効果 $W$ の確率は
+一方、任意の不正コミット後の全系の状態を $\sigma_{AB}$、そのBob側の縮約状態を $\sigma_B$ とします。開示前のAliceの局所操作は、中止も含めた全結果ではトレースを保存する[量子チャネル](../../../応用系/QINF/QINF7/index.md#def-qinf7-channel)です。局所操作を $\sigma_A\mapsto\sum_i K_i\sigma_AK_i^\dagger$ と表すKraus作用素を $K_i$ とすれば、[Kraus表示とチャネル](../../../応用系/QINF/QINF7/index.md#thm-qinf7-kraus-cptp)より $\sum_i K_i^\dagger K_i=I$ です。$\dagger$ は随伴です。開示値を固定したときもBob上の任意の効果 $W$ の確率は
 
 $$
 \begin{aligned}
@@ -397,7 +397,7 @@ $\varepsilon=0.04,\eta=0.01$ のとき束縛性誤差の下界を求めてくだ
 <!-- solution-start -->
 **詳細解答**
 
-まず交差項が消えることを確認します。
+まず交差項が消えることを確認します。$\bar v$ は $v$ の複素共役で、$\operatorname{diag}(x,y)$ は対角成分が $x,y$ の行列です。
 
 $$
 \rho+Z\rho Z=\operatorname{diag}(2u,2(1-u)).
