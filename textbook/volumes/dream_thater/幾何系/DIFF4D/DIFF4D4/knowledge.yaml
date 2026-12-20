@@ -1,0 +1,36 @@
+chapter: DIFF4D4
+scope: dream-theater
+coverage: complete
+prerequisites: [DIFF4D3, GBG8, GA2, GPDE9, F0-02C3, FA2]
+forward_references: []
+concepts:
+  - id: diff4d.sobolev-gauge-space
+    name: "Sobolev完備化された接続空間とゲージ群"
+    kind: definition
+    introduction: formal
+    requires: [geometric-analysis.manifold-sobolev, gauge.local-connection-potential, gauge.gauge-automorphism]
+  - id: diff4d.gauge-orbit-derivative
+    name: "Sobolevゲージ作用の微分"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.sobolev-gauge-space, gauge.local-potential-transformation]
+  - id: diff4d.coulomb-slice
+    name: "Coulomb切片"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.gauge-orbit-derivative]
+  - id: diff4d.local-coulomb-slice
+    name: "滑らかな基準接続での局所Coulomb切片"
+    kind: theorem
+    introduction: formal
+    requires: [diff4d.coulomb-slice, diff4d.gauge-orbit-derivative, geometric-analysis.rellich]
+  - id: diff4d.gauge-stabilizer
+    name: "ゲージ作用の安定化群と既約接続"
+    kind: definition
+    introduction: formal
+    requires: [diff4d.sobolev-gauge-space, gauge.gauge-connection-pullback]
+  - id: diff4d.gauge-stabilizer-holonomy
+    name: "安定化群とホロノミーの中心化群"
+    kind: proposition
+    introduction: formal
+    requires: [diff4d.gauge-stabilizer, diff4d.gauge-orbit-derivative]
