@@ -55,11 +55,11 @@ chapters:
     title: "Ring-LWE・Module-LWE"
   - id: PQC13
     path: textbook/volumes/dream_thater/計算系/PQC/PQC13
-    status: planned
+    status: completed
     title: "NTRUと多項式演算"
   - id: PQC14
     path: textbook/volumes/dream_thater/計算系/PQC/PQC14
-    status: planned
+    status: completed
     title: "CCA KEMとFujisaki–Okamoto変換"
   - id: PQC15
     path: textbook/volumes/dream_thater/計算系/PQC/PQC15
