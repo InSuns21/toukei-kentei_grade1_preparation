@@ -4,7 +4,7 @@
 
 そこで、平方の内部に約 $J^2$ 個のテンソルを配置し、後で残す点の情報量を $O(J)$ に抑えます。指数の次数を分けることが本講の中心です。
 
-一次資料：[Adelic comparison for tensors and Hodge filtrations, A.3–A.4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L836-L1173)。自然対数を使用します。MMX8–10 の底2の価格を $\ln2$ 倍して読み替えます。距離は二値wireの価格を $\ln2$ で割った値なので、底を替えても距離自体は変わりません。高さ評価の証明は本講の増幅、ATG36の保持点への比較と写像の持ち上げ、ATG37の跡による合成の三段階で閉じます。
+一次資料：[Adelic comparison for tensors and Hodge filtrations, A.3–A.4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L836-L1173)。自然対数を使用します。MMX8–10 の底2の価格を $\ln2$ 倍して読み替えます。本講の距離は二値wireの価格を $\ln2$ で割った値なので、底を替えても距離自体は変わりません。高さ評価の証明は本講の増幅、ATG36の保持点への比較と写像の持ち上げ、ATG37の跡による合成の三段階で閉じます。
 
 ## 1. 高さ評価で否定したい分解
 
@@ -54,7 +54,7 @@ $$
 は有界です。無限座標 $d_v-\beta$ は重み付き和0です。[Dirichletの単数定理](../../../代数系/ANF/ANF7/index.md#thm-anf7-dirichlet-unit) の対数格子の基本領域は有界なので、通常の単数 $\varepsilon$ の対数を $d_v-\beta$ から有界距離以内に選べます。$u=w\varepsilon$ とすれば、有限座標の誤差も無限座標の誤差も一様有界で、$\Sigma$ の外では絶対値1です。
 <!-- proof-end -->
 
-上の例では $\eta=1/2$ と置けば $b_\infty=-m(-3+1)=2m,\ b_2=-m(1+1)=-2m$ です。$u=2^j$、$j$ を $2m/\ln2$ の最近整数とすれば両座標の丸め誤差は $\ln2/2$ 以下です。
+上の例では負の重み付き和を全重みで割り、その半分を $\eta=-\sum_{v\in\Sigma}n_va_v/(2\sum_{v\in\Sigma}n_v)=1/2$ と置きます。目標対数を $b_v=-m(a_v+2\eta)$ とすれば $b_\infty=-m(-3+1)=2m,\ b_2=-m(1+1)=-2m$ です。$u=2^j$、$j$ を $2m/\ln2$ の最近整数とすれば両座標の丸め誤差は $\ln2/2$ 以下です。
 
 ## 2. 一つのタイルで二種類の余裕を作る
 
