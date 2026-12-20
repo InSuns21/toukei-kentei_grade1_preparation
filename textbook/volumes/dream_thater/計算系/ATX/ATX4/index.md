@@ -8,7 +8,9 @@
 
 数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。$v$ の局所次数を $[K_v:\mathbb Q_{v_0}]$、大域次数との比を $n_v$ と書きます。絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
 
-尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。その事象を $E_v$ と書くと、確率は $n_v>0$ です。[条件付き期待値](../../../解析系/F0/F0-00P3A/index.md#def-f0-00p3a-conditional-expectation) をこの有限分割に適用して、可積分な $Z$ について
+尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。
+
+その事象を $E_v$ と書くと、確率は $n_v>0$ です。[条件付き期待値](../../../解析系/F0/F0-00P3A/index.md#def-f0-00p3a-conditional-expectation) をこの有限分割に適用して、可積分な $Z$ について
 
 $$
 \mathbb E_v[Z]=\frac{1}{n_v}\int_{E_v}Z\,d\mu_p.
