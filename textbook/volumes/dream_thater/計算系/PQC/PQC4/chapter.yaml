@@ -1,0 +1,26 @@
+id: PQC4
+title: "SVP・CVP・格子簡約"
+volume: foundations
+status: supplementary
+prerequisites: [PQC2, PQC3, F0-00E1]
+official_scope: []
+learning_objectives:
+  - SVPとCVPの探索版・判定版・近似版を区別できる
+  - 厳密解の存在と有限探索の座標範囲を説明できる
+  - Gram--Schmidt係数とサイズ簡約の保存量を計算・証明できる
+  - Babaiの最近平面法を実行し近似率の基底依存性を導出できる
+definitions:
+  - { id: PQC4-DEF-01, name: "最短ベクトル問題" }
+  - { id: PQC4-DEF-02, name: "最近ベクトル問題" }
+  - { id: PQC4-DEF-03, name: "格子基底のサイズ簡約" }
+  - { id: PQC4-DEF-04, name: "Babaiの最近平面法" }
+theorems:
+  - { id: PQC4-THM-01, name: "最短・最近ベクトルの存在と有限探索" }
+  - { id: PQC4-THM-02, name: "サイズ簡約による格子と直交残差の不変性" }
+  - { id: PQC4-THM-03, name: "最近平面法の距離保証" }
+canonical_examples: [直交格子の最近点, サイズ簡約, Babaiの最近平面法と失敗例]
+problem_patterns: [PQC4-A01, PQC4-A02, PQC4-A03, PQC4-A04, PQC4-B01, PQC4-B02, PQC4-B03, PQC4-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

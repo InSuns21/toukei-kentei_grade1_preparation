@@ -1,0 +1,48 @@
+chapter: PQC4
+scope: dream-theater
+coverage: complete
+prerequisites: [PQC2, PQC3, F0-00E1]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.svp
+    name: "最短ベクトル問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（最短ベクトル問題）"]
+    requires: [post-quantum-cryptography.successive-minima]
+  - id: post-quantum-cryptography.cvp
+    name: "最近ベクトル問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（最近ベクトル問題）"]
+    requires: [post-quantum-cryptography.full-rank-lattice]
+  - id: post-quantum-cryptography.finite-lattice-search
+    name: "最短・最近ベクトルの存在と有限探索"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最短・最近ベクトルの存在と有限探索）"]
+    requires: [post-quantum-cryptography.svp, post-quantum-cryptography.cvp, post-quantum-cryptography.lattice-local-finiteness]
+  - id: post-quantum-cryptography.basis-size-reduction
+    name: "格子基底のサイズ簡約"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（格子基底のサイズ簡約）"]
+    requires: [post-quantum-cryptography.full-rank-lattice, linear.gram-schmidt]
+  - id: post-quantum-cryptography.size-reduction-invariants
+    name: "サイズ簡約による格子と直交残差の不変性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（サイズ簡約による格子と直交残差の不変性）"]
+    requires: [post-quantum-cryptography.basis-size-reduction, post-quantum-cryptography.integer-basis-change, linear.orthogonal-projection]
+  - id: post-quantum-cryptography.babai-nearest-plane
+    name: "Babaiの最近平面法"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Babaiの最近平面法）"]
+    requires: [post-quantum-cryptography.cvp, linear.gram-schmidt]
+  - id: post-quantum-cryptography.babai-distance-bound
+    name: "最近平面法の距離保証"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最近平面法の距離保証）"]
+    requires: [post-quantum-cryptography.babai-nearest-plane, post-quantum-cryptography.finite-lattice-search]

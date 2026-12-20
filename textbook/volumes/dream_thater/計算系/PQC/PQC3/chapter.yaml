@@ -1,0 +1,21 @@
+id: PQC3
+title: "格子の幾何"
+volume: foundations
+status: supplementary
+prerequisites: [PQC2, NDA3, F0-00E1]
+official_scope: []
+learning_objectives:
+  - Blichfeldt補題からMinkowskiの凸体定理の体積条件を再構成できる
+  - 逐次最小値を定義し独立ベクトルの存在を示せる
+  - Euclid球に対する逐次最小値の積の上下界を導出できる
+definitions:
+  - { id: PQC3-DEF-01, name: "格子の逐次最小値" }
+theorems:
+  - { id: PQC3-THM-01, name: "逐次最小値を実現する独立ベクトル" }
+  - { id: PQC3-THM-02, name: "Euclid球に対する逐次最小値の体積評価" }
+canonical_examples: [長方形格子, 斜めの格子, 閉球と体積]
+problem_patterns: [PQC3-A01, PQC3-A02, PQC3-A03, PQC3-A04, PQC3-B01, PQC3-B02, PQC3-B03, PQC3-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
