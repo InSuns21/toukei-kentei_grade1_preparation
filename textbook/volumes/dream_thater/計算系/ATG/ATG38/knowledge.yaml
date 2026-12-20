@@ -1,0 +1,48 @@
+chapter: ATG38
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG37","ATG34","ATG33","ATG31","MMX8","MMX9","FA4","MT5"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.local-power-envelope
+    name: "分解包絡と冪包絡"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（分解包絡と冪包絡）"]
+    requires: []
+  - id: arithmetic-tensor.short-decompositions
+    name: "冪包絡の極限と短い分解"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（冪包絡の極限と短い分解）"]
+    requires: ["arithmetic-tensor.local-power-envelope"]
+  - id: arithmetic-tensor.admissible-local-functional
+    name: "許容局所汎関数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（許容局所汎関数）"]
+    requires: ["arithmetic-tensor.local-power-envelope"]
+  - id: arithmetic-tensor.additive-envelope
+    name: "混合冪の加法的包絡表示"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（混合冪の加法的包絡表示）"]
+    requires: ["arithmetic-tensor.short-decompositions","arithmetic-tensor.admissible-local-functional"]
+  - id: arithmetic-tensor.envelope-product-inequality
+    name: "冪包絡の積不等式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（冪包絡の積不等式）"]
+    requires: ["arithmetic-tensor.short-decompositions","arithmetic-tensor.adelic-height-estimate"]
+  - id: arithmetic-tensor.shared-bit-gain
+    name: "共有ビットの寄与"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（共有ビットの寄与）"]
+    requires: ["arithmetic-tensor.envelope-product-inequality","arithmetic-tensor.gaussian-code-cut"]
+  - id: arithmetic-tensor.simultaneous-local-selection
+    name: "局所汎関数の同時選択と直和則"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（局所汎関数の同時選択と直和則）"]
+    requires: ["arithmetic-tensor.additive-envelope","arithmetic-tensor.shared-bit-gain"]
