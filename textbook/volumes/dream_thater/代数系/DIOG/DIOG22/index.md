@@ -65,7 +65,7 @@ $$
 
 となる、という主張です。Zariski 閉とは代数的な方程式で切り出された閉集合であり、真とは $X$ 全体ではないことです。$Z,C$ は固定データと $\epsilon,q$ に依存してよいですが、個々の点によって変えてはいけません。
 
-[高さの近接・計数分解](../DIOG17/index.md#thm-diog17-height-splitting) を固定した局所高さに適用して
+[高さの近接・計数分解](../DIOG17/index.md#thm-diog17-height-splitting) を固定した局所Weil関数に適用して
 
 $$
 m_{D,S}=h_D-N_{D,S}+O(1)
@@ -91,7 +91,7 @@ h_{K_X+D}(P)\le
 N_{D,S}^{(1)}(P;F)+d_K(F)+\epsilon h_A(P)+C.
 $$
 
-古典的な定式化は [Vojta, A more general abc conjecture](https://arxiv.org/abs/math/9806171) を参照してください。$D$ は単純正規交差としました（一般の正規交差を含む定式化の特別な場合です）。[切断による重複の除去](../DIOG18/index.md#prop-diog18-truncation) と同じ各素点での不等式により $N^{(1)}\le N$ なので切断形式が成立すれば非切断形式も成立します。逆向きには、接触の大きな冪が切断で失われるため同じ推論は使えません。
+古典的な定式化は [Vojta, A more general abc conjecture](https://arxiv.org/abs/math/9806171) を参照してください。$D$ は単純正規交差としました（一般の正規交差を含む定式化の特別な場合です）。各素点で $\min(1,i_v)\le i_v$ なので、[切断による重複の除去](../DIOG18/index.md#prop-diog18-truncation) と同じ計算で $N^{(1)}\le N$ が従います。従って切断形式が成立すれば非切断形式も成立します。逆向きには、接触の大きな冪が切断で失われるため同じ推論は使えません。
 
 ### 有理点形式
 
@@ -111,7 +111,7 @@ $$
 <a id="prop-diog22-abc"></a>
 
 <!-- formal-statement-start -->
-> **命題（三標点直線の切断不等式からのabc型評価）**
+> **命題（三標点直線から導くabc型評価）**
 >
 > $K=\mathbb Q$、$X=\mathbb P^1$、$D=[0]+[1]+[\infty]$、$A=\mathcal O(1)$、$S=\{\infty\}$ に対する有理点の切断形式を仮定する。
 >
@@ -168,6 +168,8 @@ $$
 
 $K_X+D$ が巨大である組を対数一般型といいます（$D=0$ なら一般型）。巨大な因子の高さは全点で豊富な高さと同じように振る舞うとは限りません。ここでは例外集合の外で正値性を取り出します。
 
+<a id="ref-diog22-kodaira"></a>
+
 巨大な因子 $L$ と豊富な因子 $H$ に対し、ある正整数 $m$ と有効因子 $B$ が存在して $mL\sim H+B$ となるという Kodaira の補題を外部定理として使います。この補題は巨大性を切断の成長から線形同値の分解へ変換するものです。証明には射影多様体上の切断の次元評価が必要であり、ここでは [Lazarsfeld, Positivity in Algebraic Geometry I](https://link.springer.com/book/10.1007/978-3-642-18808-4) の巨大な可逆層の理論に委ねます。
 
 有効因子 $B$ の高さは $K$ 有理点について台の外で下から有界です。固定した局所Weil関数を使うと、良い有限素点では整数模型での局所方程式の付値が非負です。残る有限個の基礎体の素点では、射影性による局所コンパクト性と有効因子の近くで局所Weil関数が正方向に発散する性質から局所下界が取れます。実際、$B$ の標準切断のノルムはコンパクトな点集合上で上から有界なので、その負の対数は切断の零点の外で下から有界です。有限個の下界の重み付き和で高さの下界が得られます。
@@ -192,7 +194,7 @@ $K_X+D$ が巨大である組を対数一般型といいます（$D=0$ なら一
 <!-- proof-start -->
 ### 証明
 
-豊富な因子 $H$ を固定します。Kodaira の補題により $mL\sim H+B$ となる $m\ge1$ と有効因子 $B$ を取ります。[Weil高さ機械](../DIOG6/index.md#thm-diog6-height-machine) から
+豊富な因子 $H$ を固定します。[前述の Kodaira の補題](#ref-diog22-kodaira) の分解を用います。すなわち $mL\sim H+B$ となる正整数 $m$ と有効因子 $B$ を取ります。[Weil高さ機械](../DIOG6/index.md#thm-diog6-height-machine) から
 
 $$
 m h_L=h_H+h_B+O(1).
@@ -254,7 +256,11 @@ $2+25=27$ に対応する $P=[2:27]$ の高さ、通常の計数と切断計数�
 <!-- solution-start -->
 **詳細解答**
 
-座標は互いに素で最大値27なので [原始整数座標による射影高さの計算](../DIOG2/index.md#thm-diog2-rational-height) から高さは $\log_2 27$。境界の方程式の値は $2\cdot25\cdot27=1350=2\cdot5^2\cdot3^3$ です。[切断計数関数](../DIOG18/index.md#def-diog18-truncated-counting) と通常の計数の定義から通常計数は $\log_2 1350$、切断計数は $\log_2(2\cdot5\cdot3)=\log_2 30$ です。
+座標は互いに素で最大値27なので [原始整数座標による射影高さの計算](../DIOG2/index.md#thm-diog2-rational-height) から高さは $\log_2 27$。境界の方程式の値は $2\cdot25\cdot27=1350=2\cdot5^2\cdot3^3$ です。通常計数は重複度をそのまま足すので $\log_2 1350$ です。一方、[切断計数関数](../DIOG18/index.md#def-diog18-truncated-counting) では各重複度を1にするので
+
+$
+N^{(1)}=\log_2(2\cdot5\cdot3)=\log_2 30.
+$
 <!-- solution-end -->
 
 <a id="ex-diog22-a03"></a>

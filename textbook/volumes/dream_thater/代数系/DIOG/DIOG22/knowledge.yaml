@@ -10,7 +10,7 @@ concepts:
     introduction: formal
     requires: [diophantine-geometry.log-canonical]
   - id: diophantine-geometry.abc-from-truncated-vojta
-    name: "三標点直線の切断不等式からのabc型評価"
+    name: "三標点直線から導くabc型評価"
     kind: proposition
     introduction: formal
     requires: [diophantine-geometry.truncated-counting, diophantine-geometry.projective-positivity, diophantine-geometry.weil-height-machine]
