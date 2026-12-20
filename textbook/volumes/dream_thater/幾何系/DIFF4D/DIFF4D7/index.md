@@ -79,7 +79,21 @@ $$
 
 これは外部定理です。出典は K. Uhlenbeck, [Connections with L^p bounds on curvature](https://doi.org/10.1007/BF01947069), Commun. Math. Phys. 83 (1982), 31–42, Theorem 1.3 です。ここでは滑らかな接続と球の場合を使います。局所定理の存在証明そのものは引用します。以下では、なぜ小ささが評価に効くのかを計算します。
 
-例えば定数の反Hermite跡零行列 $T$ と滑らかな実関数 $f$ に対し $a=Tdf$ とします。$da=0$ かつ $a\wedge a=0$ なので曲率は零です。$g=\exp(-Tf)$ とすれば、$T$ は反Hermiteかつ跡零なので $g$ は特殊ユニタリ行列です。[接続のゲージ変換式](../../GBG/GBG10/index.md#thm-gbg10-gauge-transform) により $a^g=g^{-1}ag+g^{-1}dg$ です。$T$ とその指数は可換で、空間座標について指数を微分すると $dg=-Tg\,df$ なので $g^{-1}ag=a$、$g^{-1}dg=-Tdf$ です。従って変換後は零の1形式です。発散条件・境界条件・評価をすべて満たします。元の $df$ が大きくても曲率が小さい場合の典型です。
+例えば定数の反Hermite跡零行列 $T$ と滑らかな実関数 $f$ に対し $a=Tdf$ とします。$da=0$ かつ $a\wedge a=0$ なので曲率は零です。
+
+$g=\exp(-Tf)$ とすれば、$T$ は反Hermiteかつ跡零なので $g$ は特殊ユニタリ行列です。[接続のゲージ変換式](../../GBG/GBG10/index.md#thm-gbg10-gauge-transform) により
+
+$$
+a^g=g^{-1}ag+g^{-1}dg.
+$$
+
+$T$ とその指数は可換で、空間座標について指数を微分すると $dg=-Tg\,df$ です。従って
+
+$$
+g^{-1}ag=a,\qquad g^{-1}dg=-Tdf.
+$$
+
+変換後は零の1形式です。発散条件・境界条件・評価をすべて満たします。元の $df$ が大きくても曲率が小さい場合の典型です。
  
 
 球上の1形式に対するHodge型評価（外部の境界付き楕円評価）を用います。法線成分零の条件下で、球には非零の調和1形式がないため、ある定数 $C_0$ で
@@ -158,7 +172,16 @@ $$
 \limsup_n\mu_n(K)\le\int h_j\,d\mu.
 $$
 
-右辺に [Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01) を適用すると、$j\to\infty$ で $\mu(K)$ へ収束します。この閉集合の上極限評価により、十分大きい $n$ でもこの球のエネルギーは小さくなります。ここで閾値 $\delta$ はエネルギー（ノルムの二乗）の閾値です。Euclid球では [小エネルギーゲージ](#thm-diff4d7-local-gauge) の $\epsilon$ に対して $\delta=\epsilon^2$ とすれば、$\mu_n(\overline B_r(x))<\delta$ から $\|F_{A_n}\|_{L^2(B_r(x))}<\epsilon$ が従います。一般のRiemann計量では対応する局所定理の閾値を用います。
+右辺に [Lebesgueの優収束定理](../../../解析系/F0/F0-00D2B/index.md#thm-f0-00d2b-01) を適用すると、$j\to\infty$ で $\mu(K)$ へ収束します。この閉集合の上極限評価により、十分大きい $n$ でもこの球のエネルギーは小さくなります。
+
+ここで閾値 $\delta$ はエネルギー（ノルムの二乗）の閾値です。Euclid球では [小エネルギーゲージ](#thm-diff4d7-local-gauge) の $\epsilon$ に対して $\delta=\epsilon^2$ とすれば、
+
+$$
+\|F_{A_n}\|_{L^2(B_r(x))}^2
+\le\mu_n(\overline B_r(x))<\epsilon^2.
+$$
+
+従って曲率のノルムは $\epsilon$ 未満です。一般のRiemann計量では対応する局所定理の閾値を用います。
 
 <a id="thm-diff4d7-compactness"></a>
 
