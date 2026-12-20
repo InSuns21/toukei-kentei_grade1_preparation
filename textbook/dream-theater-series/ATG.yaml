@@ -174,11 +174,11 @@ chapters:
     title: "格子表示間の距離と非正曲率：距離公理、測地線、双対性"
   - id: ATG43
     path: textbook/volumes/dream_thater/計算系/ATG/ATG43
-    status: planned
+    status: completed
     title: "小さい格子とテンソル積：格子の規格化・双対・積の評価"
   - id: ATG44
     path: textbook/volumes/dream_thater/計算系/ATG/ATG44
-    status: planned
+    status: completed
     title: "一つのregisterで二つのフィルトレーションを表示：交叉次元と区間"
   - id: ATG45
     path: textbook/volumes/dream_thater/計算系/ATG/ATG45

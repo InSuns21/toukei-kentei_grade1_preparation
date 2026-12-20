@@ -1,0 +1,54 @@
+chapter: ATG44
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG43","ATG41","ATG40","ATG33","ATG2"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.shared-interval-register
+    name: "共有ラベル区間レジスタ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（共有ラベル区間レジスタ）"]
+    requires: ["arithmetic-tensor.generator-volume"]
+  - id: arithmetic-tensor.interval-register-volume
+    name: "区間レジスタの体積"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（区間レジスタの体積）"]
+    requires: ["arithmetic-tensor.shared-interval-register","arithmetic-tensor.row-volume-rule"]
+  - id: arithmetic-tensor.interval-template
+    name: "規格化区間テンプレート"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（規格化区間テンプレート）"]
+    requires: ["arithmetic-tensor.interval-register-volume","arithmetic-tensor.row-volume-rule"]
+  - id: arithmetic-tensor.walsh-register-orthogonal
+    name: "Walsh 行列の直交性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Walsh 行列の直交性）"]
+    requires: ["arithmetic-tensor.interval-template"]
+  - id: arithmetic-tensor.two-temperature-filtrations
+    name: "二つの温度フィルトレーション"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二つの温度フィルトレーション）"]
+    requires: ["arithmetic-tensor.interval-template"]
+  - id: arithmetic-tensor.two-flag-intersection
+    name: "同時適合基底と交叉次元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（同時適合基底と交叉次元）"]
+    requires: ["arithmetic-tensor.two-temperature-filtrations"]
+  - id: arithmetic-tensor.interval-controlled-operation
+    name: "区間包含による制御付き操作"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（区間包含による制御付き操作）"]
+    requires: ["arithmetic-tensor.interval-template","arithmetic-tensor.adelic-comparison-theorem"]
+  - id: arithmetic-tensor.positive-interval-basis-change
+    name: "通常順序の基底交換"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（通常順序の基底交換）"]
+    requires: ["arithmetic-tensor.two-flag-intersection","arithmetic-tensor.interval-controlled-operation"]

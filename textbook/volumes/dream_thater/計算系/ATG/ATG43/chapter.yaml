@@ -1,0 +1,15 @@
+id: "ATG43"
+title: "小さい格子とテンソル積：格子の規格化・双対・積の評価"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG42","ATG41","ATG40","ATG39","ATG33"]
+official_scope: []
+learning_objectives: ["Q生成テンソルと小さい表示の制限を説明する","補完行公式を証明して双対の体積・距離反転を導く","帯の体積と条件付き体積からテンソル積の交換則を導く","測地線の積と箱の半ノルムから中心写像を構成する","中心・体積・座標変換の関係を計算する"]
+definitions: [{"id":"ATG43-DEF-01","name":"小さい表示格子"},{"id":"ATG43-DEF-02","name":"小さい表示の双対構成"}]
+theorems: [{"id":"ATG43-LEM-01","name":"Q生成テンソルの補完行公式"},{"id":"ATG43-PROP-02","name":"小さい空間の双対等長性"},{"id":"ATG43-LEM-03","name":"直交する帯の体積等式"},{"id":"ATG43-PROP-04","name":"小さい表示のテンソル積と交換則"},{"id":"ATG43-LEM-05","name":"測地線の同時積と箱の半ノルム"},{"id":"ATG43-THM-06","name":"テンソル積距離と中心写像"}]
+canonical_examples: ["温度0の対角補完行","二つの条件行の帯","逆向きシフトの交差項"]
+problem_patterns: ["ATG43-A01","ATG43-A02","ATG43-A03","ATG43-A04","ATG43-B01","ATG43-B02","ATG43-B03","ATG43-B04","ATG43-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":5,"review":3}
