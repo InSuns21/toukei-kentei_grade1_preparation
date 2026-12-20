@@ -1,0 +1,84 @@
+chapter: ATX8
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.probe-length
+    name: "プローブの長さ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（プローブの長さ）"]
+    requires: ["arithmetic-tensor.probe","arithmetic-tensor.probe-seed-value"]
+  - id: arithmetic-tensor.probe-joint-defect
+    name: "結合プローブと有向欠損"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（結合プローブと有向欠損）"]
+    requires: ["arithmetic-tensor.probe-length","arithmetic-tensor.reading-increment"]
+  - id: arithmetic-tensor.probe-decoupling
+    name: "プローブの分離補題"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（プローブの分離補題）"]
+    requires: ["arithmetic-tensor.high-tap-supply","arithmetic-tensor.supplied-reading-addition","arithmetic-tensor.cone-value-existence"]
+  - id: arithmetic-tensor.probe-defect-bound
+    name: "有向欠損による増分上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（有向欠損による増分上界）"]
+    requires: ["arithmetic-tensor.probe-joint-defect","arithmetic-tensor.probe-decoupling","arithmetic-tensor.reading-supply","arithmetic-tensor.supplied-reading-addition","arithmetic-tensor.cone-triangular-invariance"]
+  - id: arithmetic-tensor.probe-order
+    name: "プローブの比較順序"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（プローブの比較順序）"]
+    requires: ["arithmetic-tensor.probe-joint-defect"]
+  - id: arithmetic-tensor.probe-order-metric
+    name: "供給による順序と距離"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（供給による順序と距離）"]
+    requires: ["arithmetic-tensor.probe-order","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.reading-cut","arithmetic-tensor.reading-nonnegativity"]
+  - id: arithmetic-tensor.probe-reading-list
+    name: "読み出しリストと結合増分"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（読み出しリストと結合増分）"]
+    requires: ["arithmetic-tensor.reading-increment","arithmetic-tensor.reading-supply"]
+  - id: arithmetic-tensor.probe-list-comparison
+    name: "リストの比較と置換上界"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（リストの比較と置換上界）"]
+    requires: ["arithmetic-tensor.probe-reading-list","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.reading-cut","arithmetic-tensor.reading-nonnegativity"]
+  - id: arithmetic-tensor.probe-floor-capacity
+    name: "床と容量"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（床と容量）"]
+    requires: ["arithmetic-tensor.probe-order","arithmetic-tensor.probe-length"]
+  - id: arithmetic-tensor.probe-fresh-floor-variable
+    name: "床でtapされた新変数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（床でtapされた新変数）"]
+    requires: ["arithmetic-tensor.probe-floor-capacity"]
+  - id: arithmetic-tensor.probe-capacity-bound
+    name: "容量上界と達成"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（容量上界と達成）"]
+    requires: ["arithmetic-tensor.probe-floor-capacity","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.probe-fresh-floor-variable"]
+  - id: arithmetic-tensor.probe-list-deficit
+    name: "リストの欠損量"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（リストの欠損量）"]
+    requires: ["arithmetic-tensor.probe-reading-list","arithmetic-tensor.probe-floor-capacity","arithmetic-tensor.probe-capacity-bound"]
+  - id: arithmetic-tensor.probe-deficit-monotonicity
+    name: "欠損量の非負性と単調性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（欠損量の非負性と単調性）"]
+    requires: ["arithmetic-tensor.probe-list-deficit","arithmetic-tensor.probe-capacity-bound","arithmetic-tensor.probe-list-comparison"]
