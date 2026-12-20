@@ -6,7 +6,15 @@
 
 ## 1. 分母があるテンソルも比較する
 
-数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。$v$ の局所次数を $[K_v:\mathbb Q_{v_0}]$、大域次数との比を $n_v$ と書きます。絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
+数体 $K\subset\overline{\mathbb Q}$ の整数環を $\mathcal O_K$ とします。
+
+$v$ は数体 $K$ の素点、$v_0$ はその下の有理素点、$K_v,\mathbb Q_{v_0}$ はそれぞれの完備化です。
+
+局所次数を $[K_v:\mathbb Q_{v_0}]$ とし、$n_v=[K_v:\mathbb Q_{v_0}]/[K:\mathbb Q]$ と書きます。
+
+絶対値は下の有理素点 $v_0$ の標準絶対値を延長したものです。
+
+係数のノルム $\|Y\|_v$ は有限素点で最大値、無限素点でFrobeniusノルムとします（[局所係数ノルムとテンソルの対数高さ](../../ATG/ATG33/index.md#def-atg33-height)）。
 
 尺度 $\lambda>0$ を固定し、$v$ が $p$ の上の素点なら $\mathbb E_v$ は [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) の $\mu_p$ において $K$ への制限が $v$ となる条件の下での期待値です。
 
@@ -50,7 +58,13 @@ $$
 
 有限素点 $v$ の素イデアル $\mathfrak p$ について $\mathfrak p\mathfrak a^{-1}$ は真部分イデアルなので、$b\in\mathfrak a^{-1}\setminus\mathfrak p\mathfrak a^{-1}$ を選べます。
 
-$b\mathfrak a\subset\mathcal O_K$ で、$v$ における指数は0。従って $bY$ は整で $|b|_v\|Y\|_v=1$ です。
+$r=\min_{I:Y_I\ne0}\operatorname{ord}_{\mathfrak p}(Y_I)$ と置けば、$\mathfrak a$ の局所指数は $r$ です。$b\in\mathfrak a^{-1}$ から全素点で $b\mathfrak a$ は整、また $b\notin\mathfrak p\mathfrak a^{-1}$ から $\operatorname{ord}_{\mathfrak p}(b)=-r$ です。$v$ の分岐指数を $e_v$ とすれば
+
+$$
+|b|_v\|Y\|_v=p^{r/e_v}\max_I |Y_I|_v=p^{r/e_v}p^{-r/e_v}=1.
+$$
+
+よって $bY$ は整で、指定素点では最大係数ノルムがちょうど1になります。
 
 [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) を $bY$ に適用すると
 
@@ -69,28 +83,42 @@ $$
 (\ln\|Y\|_v+\ln|b|_v).
 $$
 
-[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) を局所次数付きの対数形式に直すと $\sum_v n_v\ln|b|_v=0$ です。これを代入すれば主張を得ます。スカラーの有限素点での寄与は有限個を除いて0で、元の整テンソルの非負損失和は収束するのでこの移項は正当です。
+[数体の大域積公式](../../../代数系/ANF/ANF19/index.md#thm-anf19-product-formula) では、有限素点における絶対値は $(N\mathfrak p)^{-\operatorname{ord}_{\mathfrak p}(b)}$、複素素点では通常の絶対値の二乗です。
+
+本講の延長絶対値 $|\cdot|_v$ とは規格化が異なります。
+
+有限素点で分岐指数を $e_v$、剰余次数を $f_v$ とすると、$|b|_v=p^{-\operatorname{ord}_{\mathfrak p}(b)/e_v}$、$N\mathfrak p=p^{f_v}$、局所次数は $e_vf_v$ です。
+
+したがって ANF19 の絶対値は本講の $|b|_v^{[K_v:\mathbb Q_{v_0}]}$ に等しく、無限素点でも局所次数は実で1、複素で2です。
+
+積公式の対数を $[K:\mathbb Q]$ で割って
+
+$$
+\sum_v n_v\ln|b|_v=0
+$$
+
+を得ます。これを代入すれば主張を得ます。スカラーの有限素点での寄与は有限個を除いて0で、元の整テンソルの非負損失和は収束するのでこの移項は正当です。
 <!-- proof-end -->
 
 例えば $K=\mathbb Q$、一地点の $Y=(3/2,1/2)$ なら $H(Y)=0$、2進最大ノルムは2なので $P(Y)=\lambda\ln2$。3の上では最大ノルムが1なので値0、他も0です。大域の損失は $-\lambda\ln2$ で、無限素点の上界 $\lambda\ln(\sqrt{10}/2)$ 以下です。
 
 ## 2. 多項式の幾何値と係数の選択
 
-整多項式テンソル $T(X)\ne0$ に実重み $t$ を指定します。変数の重みは全素点で同じものを使います。幾何汎関数では定数スカラーの付値が自明で、変数の付値だけが残ります。
+数体 $K$ の係数を持つ非零多項式テンソル $T(X)$ に実重み $t$ を指定します。$X=(X_1,\ldots,X_r)$ は形式変数、$t\in\mathbb R^r$ です。幾何値は整係数に限らず $K$ 係数にも定義でき、局所値との大小比較を行うときは整係数を仮定します。変数の重みは全素点で同じものを使います。幾何汎関数では定数スカラーの付値が自明で、変数の付値だけが残ります。
 
 <a id="def-atx4-weighted-geometric"></a>
 
 <!-- formal-statement-start -->
 > **定義（重み付き幾何値）**
 >
-> $T(X)$ を数体 $K$ の整数環 $\mathcal O_K$ 上の非零多項式テンソルとし、変数の重みを実ベクトル $t$ とする。自明付値からの [Gauss拡張](../ATX3/index.md#def-atx3-extension) を用いた値 $C=H_t(T)$ を重み付き幾何値とする。
+> $T(X)$ を数体 $K$ 上の非零多項式テンソルとし、変数の重みを実ベクトル $t\in\mathbb R^r$ とする（$r$ は $X$ の変数個数）。自明付値からの [Gauss拡張](../ATX3/index.md#def-atx3-extension) を用いた値 $C=H_t(T)$ を重み付き幾何値とする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx4-weighted-geometric -->
 **定義の確認**。$K=\mathbb Q$、距離1の二地点の $T(X)=\operatorname{diag}(1,X)$ は整数係数で非零、$t=\ln2$ は実重みです。自明付値で定数1の値は0、$X$ の値は $-\ln2$。幅1の直和なので $C=\ln(1+1/2)=\ln(3/2)$。局所素点を選ばずに値が決まっています。
 <!-- definition-example-end -->
 
-同じ $t$ で局所拡張 $P_t$ を作れば、全支持点で $P_t(T)\le C$ です。実際、各冪の係数は整テンソルなので [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) による係数の不等式を最大値に移し、[係数抽出によるGauss拡張](../ATX3/index.md#prop-atx3-gauss-extension) で極限を取ります。
+以下では $T$ の係数を $\mathcal O_K$ に属するものに限ります。同じ $t$ で局所拡張 $P_t$ を作れば、全支持点で $P_t(T)\le C$ です。実際、各冪の係数は整テンソルなので [同時アデール比較](../ATX1/index.md#thm-atx1-simultaneous) による係数の不等式を最大値に移し、[係数抽出によるGauss拡張](../ATX3/index.md#prop-atx3-gauss-extension) で極限を取ります。
 
 非零係数 $A=[X^\alpha]T^{\otimes n}$ を、幾何値側の $f_n(H,t;T)$ を最大にするように選びます。全てのテンソル $Y$ を同じ指数 $\alpha$ で
 
@@ -109,7 +137,17 @@ $$
 
 ## 3. 変形とNewton切断
 
-例えば追加変数 $U$ を持つ $S(X,U)$ を用意し、$U=d$ と特殊化して $T(X)$ に戻せるとします。冪の係数 $A$ は
+例えば順序付きの追加変数 $U=(U_1,\ldots,U_l)$ を持つ $S(X,U)$ を用意し、$U=d$ と特殊化（形式変数を指定した数 $d_j\in K$ に置き換えること）して $T(X)$ に戻せるとします。
+
+$U$ の先頭だけを残して残りを特殊化する操作を順に並べると、特殊化の鎖になります。
+
+ここで $d=(d_1,\ldots,d_l)$ は特殊化先のベクトルです。
+
+各状態には非負の重み係数である質量 $m_i$ と、保持変数を比較する追加重み $w_i$ を割り当てます。
+
+実対数半径 $\rho_j$ は変数の絶対値の基準 $e^{\rho_j}$ の対数です。
+
+冪の係数 $A$ は
 
 $$
 A=\sum_\beta d^\beta[X^\alpha U^\beta]S^{\otimes n}.
@@ -124,10 +162,10 @@ $$
 >
 > 数体 $K$ の全無限素点を含む有限集合 $\mathcal B$、非零整多項式テンソル $T(X)$、重み $t$、尺度 $\lambda>0$ を取る。各 $v\in\mathcal B$ で独立に次を選ぶ。
 >
-> - 順序付き追加変数 $U$、$K$ 係数の同じ形式の多項式テンソル $S(X,U)$、特殊化 $d\in K^{|U|}$ で $S(X,d)=T(X)$。
+> - 順序付き追加変数 $U$、$K$ 係数の同じ形式の多項式テンソル $S(X,U)$、特殊化 $d\in K^{|U|}$ で $S(X,d)=T(X)$。ここで $|U|$ は追加変数の個数。
 > - 有限個の状態 $i$。各状態では $U$ の先頭から $k_i$ 個だけを形式変数として残し、残りを $d$ で評価した $S_i$ を作る。質量 $m_i\ge0$、追加重み $w_i$ を指定し、評価済み座標で $w_i=0$ とする。
 >
-> $t$ を $U$ 上では0と延長し、$C_i=H_{t+w_i}(S_i)$ とする。実対数半径ベクトル $\rho$ は成分ごとに
+> $t$ を $U$ 上では0と延長し、$C_i=H_{t+w_i}(S_i)$ とする（[重み付き幾何値](#def-atx4-weighted-geometric) は $K$ 係数にも定義される）。評価済み変数を除いた重みで測る。実対数半径ベクトル $\rho$ は成分ごとに
 
 $$
 \rho\ge (0,\ln|d|_v)+\lambda^{-1}\sum_i m_iw_i
@@ -152,7 +190,7 @@ $$
 **定義の確認**。$K=\mathbb Q$、$\mathcal B=\{\infty\}$、距離1で $S(X,U)=\operatorname{diag}(1,U)$、$d=1$、$T=I_2$ とし、$X$ は空、$\lambda=1$ とします。状態は $U$ を保持する一つ、$m_1=1,w_1=\ln2$。$C=\ln2,C_1=\ln(3/2)$。$\rho=\ln2$ とすれば下限 $\ln1+\ln2$ に一致し、円 $|U|=2$ のFrobeniusノルムは $\sqrt{1+4}=\sqrt5$。$M=\ln\sqrt5$ を選べます。従って $G_\infty=\ln(\sqrt5\cdot3/4)$ です。特殊化と重み・半径・ノルムの全条件を確認できました。
 <!-- definition-example-end -->
 
-$n$ 冪の指数を $n$ で割れば全次数が固定された範囲に入ります。各状態の幾何値と線形重みを足して、その値が元の $C$ より一定量小さい側を取り除きます。
+$n$ は正整数で、$n$ 冪の指数を $n$ で割れば全次数が固定された範囲に入ります。$e=(\alpha,\beta)$ は $X$ と $U$ の非負整数指数を連結したものです。この指数のうち、各状態で残した変数の指数が一定の項は一つのグループとします。各状態の幾何値と線形重みを足して、その値が元の $C$ より一定量小さい側を取り除きます。
 
 <a id="def-atx4-newton-cut"></a>
 
@@ -169,7 +207,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx4-newton-cut -->
-**定義の確認**。距離1に $S=\operatorname{diag}(1,U_1,U_2)$、$d=(1,1)$、$T=I_3$ を置きます。$C=\ln3$。第一状態では $U_1$ のみ保持して重み $\ln2$、第二状態では両変数を保持し $U_2$ のみに重み $\ln2$ を与えます。いずれも直和則で $C_i=\ln(5/2)$。質量各1、$\lambda=1$、$\rho=(\ln2,\ln2)$ なら半径条件が成立し、無限素点では $M=\ln3$（Frobeniusノルム $\sqrt{1+4+4}=3$）を取れます。
+**定義の確認**。距離1に $S=\operatorname{diag}(1,U_1,U_2)$、$d=(1,1)$、$T=I_3$ を置きます。$C=\ln3$。第一状態では $U_1$ のみ保持して重み $\ln2$、第二状態では両変数を保持し $U_2$ のみに重み $\ln2$ を与えます。いずれも直和則で $C_i=\ln(5/2)$。質量各1、$\lambda=1$、$\rho=(\ln2,\ln2)$ なら $\ln|d|_\infty=(0,0)$ かつ $w_1+w_2=(\ln2,\ln2)$ なので半径条件が等号で成立し、無限素点では $M=\ln3$（Frobeniusノルム $\sqrt{1+4+4}=3$）を取れます。
 
 $\delta=\ln(6/5)-(\ln2)/5>0$（$(6/5)^5=7776/3125>2$）を指定します。指数 $(a,b)$ に対し第一状態の切断は
 
@@ -225,7 +263,17 @@ $$
 
 が含まれます。有限素点では分母が単元なので、要求した誤差 $|C_0|_w^n\le e^{-Rn}$ 以下です。
 
-全実・複素埋め込みを並べる [Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) では $\mathcal O_K$ は実次元 $[K:\mathbb Q]$ の格子です（[イデアル格子の共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume)）。格子基底の実線形結合で目標点を表し、各係数を最近整数へ丸めると、最大の局所絶対値で誤差は基底ベクトルのノルム和の半分以下です。従って縮小した格子では誤差が $A_K C_0^n/m$ 以下となります。平行移動した格子にも、目標を同じだけ逆移動して丸めれば適用できます。
+全実・複素埋め込みを並べる [Minkowski埋め込み](../../../代数系/ANF/ANF5/index.md#def-anf5-minkowski-embedding) では $\mathcal O_K$ は実次元 $[K:\mathbb Q]$ の格子です（[イデアル格子の共体積](../../../代数系/ANF/ANF5/index.md#thm-anf5-ideal-covolume)）。
+
+格子基底を $b_1,\ldots,b_N$（$N=[K:\mathbb Q]$）、目標点を $x=\sum_j s_j b_j$ と書きます。
+
+実係数 $s_j$ の最近整数 $r_j$ を選ぶと、最大の局所絶対値で測るノルム $\|\cdot\|_{\max}$ について
+
+$$
+\left\|x-\sum_j r_j b_j\right\|_{\max}\le\sum_j|s_j-r_j|\,\|b_j\|_{\max}\le\frac12\sum_j\|b_j\|_{\max}.
+$$
+
+この右辺を $A_K$ とします。従って縮小した格子では誤差が $A_K C_0^n/m$ 以下となります。平行移動した格子にも、目標を同じだけ逆移動して丸めれば適用できます。
 
 指定素点の下を避けた相異なる素数を十分多数選び、
 
@@ -234,7 +282,7 @@ m=\prod_{p\in\mathcal P}
 p^{\lfloor n\delta/(2\lambda\ln p)\rfloor}
 $$
 
-とします。各 $p$ について $\ln|1/m|_p$ はその指数と $\ln p$ の積なので第二条件を満たします。一方
+とします。ここで $n$ は近似精度を上げる整数であり、局所次数の比 $n_v$ とは別です。各 $p$ について $\ln|1/m|_p=\lfloor n\delta/(2\lambda\ln p)\rfloor\ln p$ なので第二条件を満たします。一方
 
 $$
 \lim_{n\to\infty}\frac{\ln m}{n}
@@ -342,7 +390,23 @@ $$
 
 **分母と他の素点での大きさ。** 全変形の有限個の特殊化済み単項式係数 $d^\eta[X^\xi U^\eta]S$ と元の係数の分母を払う正整数 $D$ を一つ選びます。$D^nL_v$ は整です。各 $D_e$ が $n$ 個の単項式係数テンソルの積の和だからです。また任意の固定素点 $w$ でそれらのノルムを $F\ge1$、各変形の単項式の個数を $J\ge1$ で抑えれば、全 $L_v$ は $J^n$ 個以下の積の和です。従って $\|L_v\|_w\le (JF)^n$、$r_w(L_v)\le\lambda\ln(JF)$ で $n$ に依存しません。
 
-**一つの配列へまとめる。** 評価したい有限集合 $\mathcal T\subset\mathcal B^c$ を固定し、$D$ の上の有限素点で $\mathcal B$ にないものを加えます。この有限集合と $\mathcal B$ の上で全 $r_w(L_v)$ の共通上界 $F_0$ を取ります。$w\in\mathcal T$ で、$T$ の一つの固定非零多項式係数（テンソルの一成分）の局所スカラー値を $b_w$ とします。射影は整線形写像なので $P_t(T)\ge b_w$。$b_w$ は汎関数の選択ではなく素点の絶対値と重みだけに依存します。
+**一つの配列へまとめる。** 評価したい有限集合 $\mathcal T\subset\mathcal B^c$ を固定し、$D$ の上の有限素点で $\mathcal B$ にないものを加えます。
+
+この有限集合と $\mathcal B$ の上で全 $r_w(L_v)$ の共通上界 $F_0$ を取ります。
+
+$w\in\mathcal T$ で、$T$ の一つの非零成分多項式 $T_I(X)=\sum_a q_a X^a$ とその非零係数 $q_{a_0}$ を固定します。
+
+$b_w=\lambda\ln|q_{a_0}|_w-t\cdot a_0$ とします。
+
+各脚の基底成分を取り出す射影行列は成分が0または1なので整です。
+
+[付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) の制限則と [多変数Gauss付値](../ATX3/index.md#def-atx3-gauss) により
+
+$$
+P_t(T)\ge -\nu_t(T_I)=\max_{a:q_a\ne0}(\lambda\ln|q_a|_w-t\cdot a)\ge b_w.
+$$
+
+$b_w$ は汎関数の選択ではなく素点の絶対値と重みだけに依存します。
 
 $R$ を十分大きくし、
 
@@ -402,9 +466,15 @@ $$
 
 ## 6. 一次損失に接続する
 
-単位円上のノルムが全埋め込みで $e^M$ 以下だとします。各固定係数の $P_\lambda$ は [尺度の一次損失](../ATX2/index.md#cor-atx2-first-loss) の証明と同じ透視変換の凸性を持つので、係数の有限最大 $f_n(P_\lambda,t;T)$ も凸です。Gauss拡張の極限で $(P_\lambda)_t(T)$ は凸、$L(\lambda)=C-(P_\lambda)_t(T)$ は非負凹関数となります。
+単位円上のノルムが全埋め込みで $e^M$ 以下だとします。$T,t$ と各素数の尺度1の標本（素点と汎関数）を固定します。動かすのは尺度 $\lambda$ だけです。各固定係数の $P_\lambda$ は [尺度の一次損失](../ATX2/index.md#cor-atx2-first-loss) の証明と同じ透視変換の凸性を持つので、係数の有限最大 $f_n(P_\lambda,t;T)$ も凸です。Gauss拡張の極限で $(P_\lambda)_t(T)$ は凸、$L(\lambda)=C-(P_\lambda)_t(T)$ は非負凹関数となります。
 
-$0<\epsilon<a<b$ に対して $L(a)\ge(a-\epsilon)L(b)/(b-\epsilon)$。$\epsilon\downarrow0$ から $L(a)/a\ge L(b)/b$ で、$\lambda\downarrow0$ の極限が存在します。定理の単位円の上界を $\lambda$ で割り、$\lambda=1/j$ の非負増加列に [単調収束定理](../../../解析系/F0/F0-00D2B/index.md#ref-limit-integral-exchange) を適用します。有限素数集合で極限を取った後に全素数へ広げれば
+$0<\epsilon<a<b$ に対して $a=(1-\theta)\epsilon+\theta b$、$\theta=(a-\epsilon)/(b-\epsilon)$ です。凹性と $L(\epsilon)\ge0$ から
+
+$$
+L(a)\ge(1-\theta)L(\epsilon)+\theta L(b)\ge\frac{a-\epsilon}{b-\epsilon}L(b).
+$$
+
+$\epsilon\downarrow0$ から $L(a)/a\ge L(b)/b$ で、$\lambda\downarrow0$ の極限が存在します。定理の単位円の上界を $\lambda$ で割り、$\lambda=1/j$ の非負増加列に [単調収束定理](../../../解析系/F0/F0-00D2B/index.md#ref-limit-integral-exchange) を適用します。有限素数集合で極限を取った後に全素数へ広げれば
 
 $$
 \sum_p \mathbb E_{\mu_p}
@@ -429,7 +499,7 @@ $K=\mathbb Q$、一地点の $Y=(1/6,2/3)$ に対して有限素点2,3の $P(Y)$
 <!-- solution-start -->
 **詳細解答**
 
-一地点で $H(Y)=0$、局所値は最大ノルムの対数です。2進では $|1/6|_2=2,|2/3|_2=1/2$ から $P_2=\ln2$。3進では両方3なので $P_3=\ln3$。他は両成分が単元、値0です。従って大域損失は $-\ln6$。無限ノルムは $\sqrt{1+16}/6=\sqrt{17}/6$、$-\ln6\le\ln(\sqrt{17}/6)$ で [大域比較](#prop-atx4-denominators) を確認できます。
+一地点で $H(Y)=0$、局所値は最大ノルムの対数です。2進では $|1/6|_2=2,|2/3|_2=1/2$ から $P_2=\ln2$。3進では両方3なので $P_3=\ln3$。$p\ne2,3$ では両成分が単元なので値0です。従って大域損失は $-\ln6$。無限ノルムは $\sqrt{1+16}/6=\sqrt{17}/6$、$-\ln6\le\ln(\sqrt{17}/6)$ で [大域比較](#prop-atx4-denominators) を確認できます。
 <!-- solution-end -->
 
 <a id="ex-atx4-a02"></a>
@@ -541,5 +611,17 @@ $|\mathcal P|/2>1+\ln3$ が十分条件です。$\ln3\approx1.099$ なので $|\
 <!-- solution-start -->
 **詳細解答**
 
-[Gauss拡張のスカラー則](../ATX3/index.md#def-atx3-extension) と直和則から $C=\ln2$、$(P_\lambda)_t(T)=\ln(1+|2|_p^\lambda)$。$p\ne2$ では $|2|_p=1$ で損失0。$p=2$ では $L(\lambda)=\ln2-\ln(1+e^{-\lambda\ln2})$。$L(0)=0$ で、微分は $(\ln2)e^{-\lambda\ln2}/(1+e^{-\lambda\ln2})$。従って一次損失は $\lim_{\lambda\downarrow0}L(\lambda)/\lambda=(\ln2)/2$。単位円では $\|T\|_{\rm F}=\sqrt{1+4}=\sqrt5$、$M=(\ln5)/2$。一次損失和は $(\ln2)/2\le M$、有限尺度でも $L(\lambda)=\int_0^\lambda L'(s)ds\le\lambda(\ln2)/2\le\lambda M$。同じ重みを各素点に用い、他の素数の寄与が0であるため全素点の和まで直接確認できています。
+[Gauss拡張のスカラー則](../ATX3/index.md#def-atx3-extension) と直和則から $C=\ln2$、$(P_\lambda)_t(T)=\ln(1+|2|_p^\lambda)$。$p\ne2$ では $|2|_p=1$ で損失0。$p=2$ では $L(\lambda)=\ln2-\ln(1+e^{-\lambda\ln2})$。この式を $\lambda=0$ に連続に延長すると $L(0)=0$ です。$p=2$ と $T,t$ を固定し、$\lambda$ のみで微分します。$L'(\lambda)=dL/d\lambda$ と書けば、対数の微分と連鎖律から
+
+$$
+L'(\lambda)=-\frac{1}{1+e^{-\lambda\ln2}}\frac{d}{d\lambda}e^{-\lambda\ln2}=\frac{(\ln2)e^{-\lambda\ln2}}{1+e^{-\lambda\ln2}}.
+$$
+
+$\lambda\ge0$ では $e^{-\lambda\ln2}\le1$ なので $0\le L'(\lambda)\le(\ln2)/2$ です。従って一次損失は $\lim_{\lambda\downarrow0}L(\lambda)/\lambda=(\ln2)/2$。単位円では $\|T\|_{\rm F}=\sqrt{1+4}=\sqrt5$、$M=(\ln5)/2$。一次損失和は $(\ln2)/2\le M$、有限尺度でも $L(\lambda)-L(0)=\int_0^\lambda L'(s)\,ds$（$s$ は尺度を表す積分変数）なので
+
+$$
+L(\lambda)\le\lambda(\ln2)/2\le\lambda M.
+$$
+
+同じ重みを各素点に用い、他の素数の寄与が0であるため全素点の和まで直接確認できています。
 <!-- solution-end -->
