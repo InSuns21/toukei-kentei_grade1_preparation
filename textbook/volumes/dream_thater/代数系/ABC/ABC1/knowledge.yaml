@@ -1,0 +1,36 @@
+chapter: ABC1
+scope: dream-theater
+coverage: complete
+prerequisites: ["RNG3", "F0-00A1"]
+forward_references: []
+concepts:
+  - id: abc.radical
+    name: "正整数のradical"
+    kind: definition
+    introduction: formal
+    requires: ["algebra.unique-factorization-domain"]
+  - id: abc.radical-properties
+    name: "radicalの基本性質"
+    kind: proposition
+    introduction: formal
+    requires: ["abc.radical"]
+  - id: abc.primitive-triple
+    name: "原始abc三つ組"
+    kind: definition
+    introduction: formal
+    requires: ["algebra.greatest-common-divisor-domain"]
+  - id: abc.pairwise
+    name: "和の条件と互いに素な条件"
+    kind: proposition
+    introduction: formal
+    requires: ["abc.primitive-triple","abc.radical-properties"]
+  - id: abc.quality
+    name: "abc三つ組のquality"
+    kind: definition
+    introduction: formal
+    requires: ["abc.pairwise"]
+  - id: abc.quality-ratio
+    name: "qualityと指数付きの比"
+    kind: proposition
+    introduction: formal
+    requires: ["abc.quality"]

@@ -54,11 +54,11 @@ chapters:
     title: "sector指定の回路"
   - id: ATX13
     path: textbook/volumes/dream_thater/計算系/ATX/ATX13
-    status: planned
+    status: completed
     title: "移動と整数shadow"
   - id: ATX14
     path: textbook/volumes/dream_thater/計算系/ATX/ATX14
-    status: planned
+    status: completed
     title: "付値体の冪と有限環query"
   - id: ATX15
     path: textbook/volumes/dream_thater/計算系/ATX/ATX15

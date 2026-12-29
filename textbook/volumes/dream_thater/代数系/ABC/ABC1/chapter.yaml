@@ -1,0 +1,27 @@
+id: ABC1
+title: "radicalとquality：足し算と素因数の関係"
+volume: foundations
+status: supplementary
+prerequisites: ["RNG3", "F0-00A1"]
+official_scope: []
+learning_objectives:
+  - "正整数のradicalと積の公式を計算・証明できる"
+  - "原始abc三つ組の条件と各二数の互いに素性を確認できる"
+  - "qualityと指数・定数を区別して比較できる"
+definitions:
+  - { id: ABC1-DEF-01, name: "正整数のradical" }
+  - { id: ABC1-DEF-02, name: "原始abc三つ組" }
+  - { id: ABC1-DEF-03, name: "abc三つ組のquality" }
+theorems:
+  - { id: ABC1-PROP-01, name: "radicalの基本性質" }
+  - { id: ABC1-PROP-02, name: "和の条件と互いに素な条件" }
+  - { id: ABC1-PROP-03, name: "qualityと指数付きの比" }
+canonical_examples:
+  - "1+8=9のradicalとquality"
+  - "3+125=128のradicalとquality"
+  - "非原始組の共通因子"
+problem_patterns: [ABC1-A01, ABC1-A02, ABC1-A03, ABC1-A04, ABC1-B01, ABC1-B02, ABC1-B03, ABC1-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

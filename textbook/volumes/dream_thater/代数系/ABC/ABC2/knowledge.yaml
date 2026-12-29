@@ -1,0 +1,26 @@
+chapter: ABC2
+scope: dream-theater
+coverage: complete
+prerequisites: ["ABC1"]
+forward_references: []
+concepts:
+  - id: abc.classical
+    name: "古典的abcの主張"
+    kind: definition
+    introduction: formal
+    requires: ["abc.primitive-triple","abc.radical"]
+  - id: abc.exception-set
+    name: "abcの有限例外形式における例外集合"
+    kind: definition
+    introduction: formal
+    requires: ["abc.primitive-triple","abc.radical"]
+  - id: abc.equivalence
+    name: "abcの三つの同値な形式"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.classical","abc.exception-set","abc.quality-ratio"]
+  - id: abc.no-zero-error
+    name: "指数1に対する一様定数の不存在"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.pairwise","abc.radical-properties"]
