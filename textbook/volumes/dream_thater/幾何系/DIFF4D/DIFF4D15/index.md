@@ -87,7 +87,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d15-invariant -->
-**定義の確認**。コンパクトな0次元モデル $\mathcal M=\{p,q,r\}$ に向き $(+1,+1,-1)$ が与えられたとします。$d=0$ なので $k=0$、$U^0=1\in H^0(\mathcal M;\mathbb Z)$ です。基本類は $[p]+[q]-[r]$ であり、各点に1を評価すると $SW=1+1-1=1$ となります。これは符号付き計数のモデルであり、特定の4多様体の実際の解数を仮定してはいません。
+**定義の確認**。コンパクトな0次元モデル $\mathcal M=\{p,q,r\}$ に向き $(+1,+1,-1)$ が与えられたとします。$d=0$ なので $k=0$、$U^0=1\in H^0(\mathcal M;\mathbb Z)$ です。基本類は $[p]+[q]-[r]$ であり、各点に1を評価すると $SW=1+1-1=1$ となります。これは符号付き計数のモデルであり、特定の4多様体の実際の解数を仮定してはいません。正の次元の評価も、例えば向き付き2球面をモデルとし、第一Chern類 $U$ の基本類への評価が1である線束を取ると、$d=2,k=1$ なので $\langle U^1,[S^2]\rangle=1$ となります。向きを反転すれば基本類だけが負になり値は $-1$ です。
 <!-- definition-example-end -->
 
 $b_1>0$ では1次の挿入も含む一般形を扱えます。ゲージ作用 $(x,(A,\psi),z)\mapsto(x,u\cdot(A,\psi),u(x)z)$ で自明複素線束を割って得る $M\times\mathcal C^*/\mathcal G$ 上の普遍線束の第一Chern類を1次元ホモロジー類 $\gamma$ に沿ってスラント積（積空間上の類を一方のサイクルで評価する操作）により次数1へ下げ、$\mu(\gamma)$ を得ます。$2k+\ell=d$ のとき
@@ -169,7 +169,7 @@ $$
 0=\#_{\rm sign}\mathcal M_1-\#_{\rm sign}\mathcal M_0.
 $$
 
-$d=2k\ge0$ の場合は基点付きゲージ商の線束が族全体に存在し、第一Chern類 $\widetilde U$ が両端でそれぞれの $U$ に制限されます。$\alpha=\widetilde U^k$ とし、包含 $j:\partial W\to W$ を取ります。相対基本類の境界は $[\partial W]$ であり、ホモロジー完全列から $j_*[\partial W]=0$ です。評価の自然性より
+$d=2k\ge0$ の場合は基点付きゲージ商の線束が族全体に存在し、第一Chern類 $\widetilde U$ が両端でそれぞれの $U$ に制限されます。$\alpha=\widetilde U^k$ とし、包含 $j:\partial W\to W$ を取ります。[相対基本類の存在一意性と境界の誘導向き](../../ATOP/ATOP37/index.md#thm-atop37-relative-fundamental) により $\partial[W,\partial W]=[\partial W]$ です。[相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) の連続する二つの写像の合成は零なので $j_*[\partial W]=0$ です。評価の自然性より
 
 $$
 \langle j^*\alpha,[\partial W]\rangle
@@ -306,7 +306,7 @@ $b_1=1,b^+=1$ で順序付き基底 $(a,b)$ を正とする。$(2a,-b)$ の向�
 コンパクトな向き付き5次元多様体 $W$ の境界が $-N_0\sqcup N_1$ であり、$\alpha\in H^2(W;\mathbb Z)$ がある。両端の $\alpha^2$ の評価が等しいことを示せ。
 
 <!-- solution-start -->
-**詳細解答**。境界包含 $j$ について相対基本類の境界が $[\partial W]$ なので $j_*[\partial W]=0$。自然性により
+**詳細解答**。境界包含 $j$ について [相対基本類の境界の公式](../../ATOP/ATOP37/index.md#thm-atop37-relative-fundamental) と [相対ホモロジーの長完全列](../../ATOP/ATOP18/index.md#thm-atop18-long-exact) より $j_*[\partial W]=j_*\partial[W,\partial W]=0$ です。自然性により
 $$
 0=\langle\alpha^2,j_*[\partial W]\rangle
 =-\langle(\alpha|_{N_0})^2,[N_0]\rangle+\langle(\alpha|_{N_1})^2,[N_1]\rangle.
