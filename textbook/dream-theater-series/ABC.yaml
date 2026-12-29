@@ -14,11 +14,11 @@ chapters:
     title: "abcの同値な定式化：有限例外と定数の量化"
   - id: ABC3
     path: textbook/volumes/dream_thater/代数系/ABC/ABC3
-    status: planned
+    status: completed
     title: "Mason–Stothers定理：標数0の多項式abc、Wronskianと重根、正標数反例"
   - id: ABC4
     path: textbook/volumes/dream_thater/代数系/ABC/ABC4
-    status: planned
+    status: completed
     title: "関数体FermatとRiemann–Hurwitz：多項式abcの応用、整数版と混同しない"
   - id: ABC5
     path: textbook/volumes/dream_thater/代数系/ABC/ABC5
