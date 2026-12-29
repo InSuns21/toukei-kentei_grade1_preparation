@@ -1,0 +1,48 @@
+chapter: ATG54
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG53","ATG46","ATG48"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.finite-entropy
+    name: "状態のエントロピーと長さ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（状態のエントロピーと長さ）"]
+    requires: ["arithmetic-tensor.finite-reading"]
+  - id: arithmetic-tensor.finite-entropy-calculus
+    name: "長さと読み取りの不等式"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（長さと読み取りの不等式）"]
+    requires: ["arithmetic-tensor.finite-entropy"]
+  - id: arithmetic-tensor.finite-defect
+    name: "エントロピー欠損"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（エントロピー欠損）"]
+    requires: ["arithmetic-tensor.finite-entropy-calculus"]
+  - id: arithmetic-tensor.finite-defect-calculus
+    name: "欠損の合成と行列成分"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（欠損の合成と行列成分）"]
+    requires: ["arithmetic-tensor.finite-defect"]
+  - id: arithmetic-tensor.finite-caps
+    name: "温度キャップ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（温度キャップ）"]
+    requires: ["arithmetic-tensor.finite-anchor"]
+  - id: arithmetic-tensor.finite-shear
+    name: "shear 変位の評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（shear 変位の評価）"]
+    requires: ["arithmetic-tensor.finite-caps","arithmetic-tensor.finite-defect","arithmetic-tensor.finite-entropy-calculus"]
+  - id: arithmetic-tensor.finite-reynolds
+    name: "上側キャップへの平均射影"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（上側キャップへの平均射影）"]
+    requires: ["arithmetic-tensor.finite-caps","arithmetic-tensor.finite-average","arithmetic-tensor.finite-entropy-calculus"]
