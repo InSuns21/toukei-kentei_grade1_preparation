@@ -17,10 +17,10 @@ concepts:
     introduction_aliases: ["命題（長さと読み取りの不等式）"]
     requires: ["arithmetic-tensor.finite-entropy"]
   - id: arithmetic-tensor.finite-defect
-    name: "エントロピー欠損"
+    name: "有限群状態のエントロピー欠損"
     kind: definition
     introduction: formal
-    introduction_aliases: ["定義（エントロピー欠損）"]
+    introduction_aliases: ["定義（有限群状態のエントロピー欠損）"]
     requires: ["arithmetic-tensor.finite-entropy-calculus"]
   - id: arithmetic-tensor.finite-defect-calculus
     name: "欠損の合成と行列成分"
@@ -33,7 +33,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（温度キャップ）"]
-    requires: ["arithmetic-tensor.finite-anchor","arithmetic-tensor.thermal-template-theorem"]
+    requires: ["arithmetic-tensor.finite-anchor","arithmetic-tensor.thermal-template-theorem","algebra.simple-group","algebra.a5-simple-s5-nonsolvable"]
   - id: arithmetic-tensor.finite-shear
     name: "shear 変位の評価"
     kind: proposition

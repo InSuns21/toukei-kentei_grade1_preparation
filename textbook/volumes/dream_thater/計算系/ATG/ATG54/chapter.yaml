@@ -5,7 +5,7 @@ status: "supplementary"
 prerequisites: ["ATG53","ATG46","ATG48","GRP1","FLD5"]
 official_scope: []
 learning_objectives: ["状態のエントロピーの符号と長さを計算する","欠損の非負性と合成則を示す","温度キャップの制御とshear変位評価を導く","上側キャップへの平均射影を構成する"]
-definitions: [{"id":"ATG54-DEF-01","name":"状態のエントロピーと長さ"},{"id":"ATG54-DEF-02","name":"エントロピー欠損"},{"id":"ATG54-DEF-03","name":"温度キャップ"}]
+definitions: [{"id":"ATG54-DEF-01","name":"状態のエントロピーと長さ"},{"id":"ATG54-DEF-02","name":"有限群状態のエントロピー欠損"},{"id":"ATG54-DEF-03","name":"温度キャップ"}]
 theorems: [{"id":"ATG54-PROP-01","name":"長さと読み取りの不等式"},{"id":"ATG54-LEM-01","name":"欠損の合成と行列成分"},{"id":"ATG54-PROP-02","name":"shear 変位の評価"},{"id":"ATG54-PROP-03","name":"上側キャップへの平均射影"}]
 canonical_examples: ["アンカーの符号付きエントロピー","温度順と欠損","共通キャップでの変位"]
 problem_patterns: ["ATG54-A01","ATG54-A02","ATG54-A03","ATG54-A04","ATG54-B01","ATG54-B02","ATG54-B03","ATG54-C01"]

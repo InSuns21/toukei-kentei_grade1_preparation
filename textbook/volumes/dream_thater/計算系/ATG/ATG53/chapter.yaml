@@ -2,7 +2,7 @@ id: "ATG53"
 title: "有限群上の測定：安定化、積のテスト、anchor lineの読み取り"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG52","ATG47","ATG46","ATG43","ATG42","ATG48"]
+prerequisites: ["ATG52","ATG47","ATG46","ATG43","ATG42","ATG48","SGT6"]
 official_scope: []
 learning_objectives: ["レプリカと支持の規格化を説明する","交換による積のテストを証明する","アンカー速度を計算する","統計量の読み取りを等セル近似から導く"]
 definitions: [{"id":"ATG53-DEF-01","name":"レプリカ安定化と支持"},{"id":"ATG53-DEF-02","name":"アンカー直線と読み取り"}]
