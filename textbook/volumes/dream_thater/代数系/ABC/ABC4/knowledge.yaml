@@ -1,0 +1,36 @@
+chapter: ABC4
+scope: dream-theater
+coverage: complete
+prerequisites: ["ABC3"]
+forward_references: []
+concepts:
+  - id: abc.polynomial-fermat
+    name: "多項式Fermatの非定数解の不存在"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.mason-stothers","abc.polynomial-radical"]
+  - id: abc.rational-fermat
+    name: "有理関数体Fermat"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.polynomial-fermat"]
+  - id: abc.rational-map-degree
+    name: "球面上の有理写像の次数"
+    kind: definition
+    introduction: formal
+    requires: ["algebra.polynomial-degree"]
+  - id: abc.rational-map-ramification-index
+    name: "有理写像の分岐指数"
+    kind: definition
+    introduction: formal
+    requires: ["abc.rational-map-degree"]
+  - id: abc.fiber-degree
+    name: "ファイバーの重複度付き点数"
+    kind: lemma
+    introduction: formal
+    requires: ["abc.rational-map-degree","abc.rational-map-ramification-index"]
+  - id: abc.sphere-hurwitz
+    name: "球面間のRiemann–Hurwitz公式"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.fiber-degree","abc.polynomial-wronskian"]
