@@ -1,14 +1,14 @@
 chapter: DIFF4D20
 scope: dream-theater
 coverage: complete
-prerequisites: ["DIFF4D19","DIFF4D2","DIFF4D13","DIFF4D14","DIFF4D15","DIFF4D16","TOP4D19","TOP4D8"]
+prerequisites: ["DIFF4D19","DIFF4D2","DIFF4D13","DIFF4D14","DIFF4D15","DIFF4D16","TOP4D19","TOP4D8","CBO11","SURG16"]
 forward_references: []
 concepts:
   - id: diff4d.smooth-poincare-claim
     name: "滑らかな4次元Poincaré予想の命題"
     kind: definition
     introduction: formal
-    requires: ["top4d.homotopy-four-sphere"]
+    requires: ["top4d.homotopy-four-sphere","cbo.smooth-homotopy-sphere"]
   - id: diff4d.sw-homotopy-sphere-index
     name: "滑らかなホモトピー4球面のSW期待次元"
     kind: proposition
