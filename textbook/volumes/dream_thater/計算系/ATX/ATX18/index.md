@@ -516,7 +516,7 @@ $p=3,m=4$ とする。分割 $3+1$ と $1+1+1+1$ の多項係数と付値を $\o
 <!-- solution-start -->
 **詳細解答**
 
-$r(g-0)=r<2$（窓外0）なので[ Frobenius供給則](#cor-atx18-frobenius)が使えます。$q=9$ なので $f(\xi)=g(9\xi)=\mathbf1_{\{1/9<r<2/9\}}$。$9!/(3!)^3$ の3進指数は $(\lfloor9/3\rfloor+\lfloor9/9\rfloor)-3\lfloor3/3\rfloor=4-3=1$、付値は2。混合項の超過エネルギーをこの付値で賄えます。
+$r(g-0)=r<2$（窓外0）なので[Frobenius供給則](#cor-atx18-frobenius)が使えます。$q=9$ なので $f(\xi)=g(9\xi)=\mathbf1_{\{1/9<r<2/9\}}$。$9!/(3!)^3$ の3進指数は $(\lfloor9/3\rfloor+\lfloor9/9\rfloor)-3\lfloor3/3\rfloor=4-3=1$、付値は2。混合項の超過エネルギーをこの付値で賄えます。
 <!-- solution-end -->
 
 <a id="ex-atx18-b03"></a>

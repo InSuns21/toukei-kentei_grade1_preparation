@@ -17,3 +17,5 @@
 14. [ATX14 付値体の冪と有限環query](textbook/volumes/dream_thater/計算系/ATX/ATX14/index.md)
 15. [ATX15 局所極限とBose測度](textbook/volumes/dream_thater/計算系/ATX/ATX15/index.md)
 16. [ATX16 運動量profileの格子](textbook/volumes/dream_thater/計算系/ATX/ATX16/index.md)
+17. [ATX17 scalar pullと任意角度](textbook/volumes/dream_thater/計算系/ATX/ATX17/index.md)
+18. [ATX18 profileの積とmonomial定理](textbook/volumes/dream_thater/計算系/ATX/ATX18/index.md)
