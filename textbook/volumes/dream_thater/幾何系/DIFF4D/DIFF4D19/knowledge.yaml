@@ -1,7 +1,7 @@
 chapter: DIFF4D19
 scope: dream-theater
 coverage: complete
-prerequisites: ["DIFF4D18","DIFF4D17","DIFF4D15","DIFF4D11","DIFF4D13","TOP4D18"]
+prerequisites: ["DIFF4D18","DIFF4D17","DIFF4D15","DIFF4D11","DIFF4D13","TOP4D18","ATOP30"]
 forward_references: []
 concepts:
   - id: diff4d.basic-class-obstruction
