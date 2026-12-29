@@ -206,11 +206,11 @@ chapters:
     title: "閉曲面への移行・貼合せ・反射公式：境界条件を照合"
   - id: ATG51
     path: textbook/volumes/dream_thater/計算系/ATG/ATG51
-    status: planned
+    status: completed
     title: "曲面の安定性と小円板の熱流：近似誤差と不等式"
   - id: ATG52
     path: textbook/volumes/dream_thater/計算系/ATG/ATG52
-    status: planned
+    status: completed
     title: "軌道のエネルギー密度と有理型輸送上界：局所から大域へ"
   - id: ATG53
     path: textbook/volumes/dream_thater/計算系/ATG/ATG53
