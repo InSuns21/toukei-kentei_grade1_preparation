@@ -2,7 +2,7 @@ id: PQC18
 title: "符号ベース暗号"
 volume: foundations
 status: supplementary
-prerequisites: ["PQC17","PQC14"]
+prerequisites: ["PQC17","PQC14","DOPT4"]
 official_scope: []
 learning_objectives:
   - McEliece型とNiederreiter型の正当性を証明できる
