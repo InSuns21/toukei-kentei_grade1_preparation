@@ -1,0 +1,21 @@
+chapter: DIFF4D20
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D19","DIFF4D2","DIFF4D13","DIFF4D14","DIFF4D15","DIFF4D16","TOP4D19","TOP4D8"]
+forward_references: []
+concepts:
+  - id: diff4d.smooth-poincare-claim
+    name: "滑らかな4次元Poincaré予想の命題"
+    kind: definition
+    introduction: formal
+    requires: ["top4d.homotopy-four-sphere"]
+  - id: diff4d.sw-homotopy-sphere-index
+    name: "滑らかなホモトピー4球面のSW期待次元"
+    kind: proposition
+    introduction: formal
+    requires: ["top4d.homotopy-sphere-data","diff4d.sw-expected-dimension","diff4d.spinc-integral-lift"]
+  - id: diff4d.four-sphere-counterexample-criterion
+    name: "滑らかな不変量による4球面反例の判定"
+    kind: proposition
+    introduction: formal
+    requires: ["diff4d.smooth-poincare-claim"]
