@@ -1,0 +1,15 @@
+id: "ATG51"
+title: "曲面の安定性と小円板の熱流：近似誤差と不等式"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9"]
+official_scope: []
+learning_objectives: ["強近似の構成と原始量の安定性を導く","対称比較から局所最小性と局所下半連続性を導く","変分的熱流の離散近似と距離二乗の熱不等式を導く","一様正則性と退出時計から小円板反復の収束を示す","等質場の円板比較を導く"]
+definitions: [{"id":"ATG51-DEF-01","name":"強近似"}]
+theorems: [{"id":"ATG51-LEM-01","name":"三角形からの非拡大延長"},{"id":"ATG51-PROP-02","name":"原始量の安定性"},{"id":"ATG51-PROP-03","name":"曲面の対称比較"},{"id":"ATG51-PROP-04","name":"W写像の局所最小性"},{"id":"ATG51-PROP-05","name":"ゲージ変化の差の保存"},{"id":"ATG51-LEM-06","name":"局所エネルギーの二乗平均下半連続性"},{"id":"ATG51-PROP-07","name":"変分的熱流"},{"id":"ATG51-LEM-08","name":"距離二乗の熱不等式"},{"id":"ATG51-PROP-09","name":"熱流の一様正則性"},{"id":"ATG51-THM-10","name":"小円板反復による熱流の近似"},{"id":"ATG51-COR-11","name":"等質場の円板比較"}]
+canonical_examples: ["アフィン強近似","比較三角形の Gram 行列","定数場の対称比較","円板退出時計"]
+problem_patterns: ["ATG51-A01","ATG51-A02","ATG51-A03","ATG51-A04","ATG51-B01","ATG51-B02","ATG51-B03","ATG51-B04","ATG51-C01","ATG51-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":16,"exercises":7,"review":5}
