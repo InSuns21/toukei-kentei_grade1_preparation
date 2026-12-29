@@ -265,7 +265,7 @@ $$
 - ID: SAC3-A1
 
 <!-- solution-start -->
-**詳細解答。** [写像錐](../../../基礎論系/CATB/CATB7-02/index.md#def-catb7-02-cone) により次数 $-1$ に始域、次数0に終域があり、微分は指定行列です。$R$ は整域で対角成分が非零なので核は零です。余核は $R/p^2R\oplus R/p^5R$。位数は $p^7$、長さ7で、[Euler長](#def-sac3-euler-length) は7です。
+**詳細解答。** [余鎖写像の写像錐](../../../基礎論系/CATB/CATB7-02/index.md#def-catb7-02-cone) により次数 $-1$ に始域、次数0に終域があり、微分は指定行列です。$R$ は整域で対角成分が非零なので核は零です。余核は $R/p^2R\oplus R/p^5R$。位数は $p^7$、長さ7で、[Euler長](#def-sac3-euler-length) は7です。
 <!-- solution-end -->
 
 ### A2. シフト
@@ -334,14 +334,14 @@ $$
 
 列を交換し、第2行から $p^2$ 倍の第1行を引きます。さらに第2列から $p$ 倍の第1列を引き、第2行の符号を変えます。
 
-$
+$$
 \begin{aligned}
 T&\longrightarrow \begin{pmatrix}p&p^2\\p^3&0\end{pmatrix}
 \longrightarrow\begin{pmatrix}p&p^2\\0&-p^4\end{pmatrix}\\
 &\longrightarrow\begin{pmatrix}p&0\\0&-p^4\end{pmatrix}
 \longrightarrow\begin{pmatrix}p&0\\0&p^4\end{pmatrix}.
 \end{aligned}
-$
+$$
 
 操作は全て $R$ 上可逆なので [行列の同値と余核](../../MOD/MOD2/index.md#prop-mod2-equivalence-cokernel) により余核は $R/pR\oplus R/p^4R$、長さ5です。
 
@@ -376,7 +376,7 @@ $$
 - ID: SAC3-C1
 
 <!-- solution-start -->
-**詳細解答。** $d_D f^{-1}=p^5=f^0d_C$ なので余鎖写像です。[写像錐](../../../基礎論系/CATB/CATB7-02/index.md#def-catb7-02-cone) は次数 $-2,-1,0$ の
+**詳細解答。** $d_D f^{-1}=p^5=f^0d_C$ なので余鎖写像です。[余鎖写像の写像錐](../../../基礎論系/CATB/CATB7-02/index.md#def-catb7-02-cone) は次数 $-2,-1,0$ の
 
 $$
 R\xrightarrow{x\mapsto(x,-p^2x)}R^2
