@@ -55,9 +55,9 @@ $$
 
 ## 3. 曲面で二つの方向を別々に数える
 
-$S=\mathbb P^1\times\mathbb P^1$ を取り、第一・第二射影を $p_1,p_2$ とします。$V=\{P_\infty\}\times\mathbb P^1$、$H=\mathbb P^1\times\{P_\infty\}$ と置きます。$aV+bH$ の可逆層は $p_1^*\mathcal O(a)\otimes p_2^*\mathcal O(b)$ で、これを $\mathcal O_S(a,b)$ と略記します。例えば $a=b=1$ の大域切断は、有限座標 $x,y$ で $1,x,y,xy$ に対応します。
+$S=\mathbb P^1\times\mathbb P^1$ を取り、第一・第二射影を $p_1,p_2$ とします。この積の存在は[スキームのファイバー積の存在と一意性](../../AG/AG3-05/index.md#thm-ag3-05-scheme-product)を基礎とします。$V=\{P_\infty\}\times\mathbb P^1$、$H=\mathbb P^1\times\{P_\infty\}$ と置きます。$aV+bH$ の可逆層は $p_1^*\mathcal O(a)\otimes p_2^*\mathcal O(b)$ で、これを $\mathcal O_S(a,b)$ と略記します。例えば $a=b=1$ の大域切断は、有限座標 $x,y$ で $1,x,y,xy$ に対応します。
 
-一般に体上の分離された射影スキームの外部テンソル積の層コホモロジーには、層のKünneth公式を使えます（Hartshorne, Algebraic Geometry, III §8, Exercise 8.3）。これは特異コホモロジーの公式ではありません。ここで使う形は、体上の二つの射影スキーム $X,Y$ と連接層 $\mathcal F,\mathcal G$ に対して
+一般に体上の射影スキームの外部テンソル積の層コホモロジーには、層のKünneth公式を使えます（Hartshorne, Algebraic Geometry, III §8, Exercise 8.3）。これは特異コホモロジーの公式ではありません。ここで使う形は、体上の二つの射影スキーム $X,Y$ と連接層 $\mathcal F,\mathcal G$ に対して
 
 $$
 H^n(X\times_kY,\mathcal F\boxtimes\mathcal G)
@@ -76,7 +76,7 @@ $$
 \chi(S,\mathcal O_S(a,b))=(a+1)(b+1).
 $$
 
-> ただし $\mathcal O_S(a,b)=p_1^*\mathcal O(a)\otimes p_2^*\mathcal O(b)$ である。
+> ただし $p_1,p_2$ は二つの射影、$\mathcal O_S(a,b)=p_1^*\mathcal O(a)\otimes p_2^*\mathcal O(b)$ である。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -113,7 +113,7 @@ $$
 
 $C$ を代数閉体上の滑らかな射影整曲線とし、[曲線の種数](../../AG/AG3-11/index.md#def-ag3-11-genus) を $g=h^1(C,\mathcal O_C)$ とします。一般曲線では古典的Riemann–Roch（Hartshorne, Algebraic Geometry, IV §1, Theorem 1.3）とSerre双対性（同 IV §1 の双対性）から、任意の因子 $E$ について $\chi(C,\mathcal O_C(E))=\deg E+1-g$ です。AG3-11 の [超平面因子に対するRiemann–Roch等式](../../AG/AG3-11/index.md#thm-ag3-11-hyperplane-rr) はその特別な場合です。本講では一般曲線の定理を外部入力として用い、算術版の存在証明とは区別します。
 
-$S=C\times C$ の点は $(x,y)$ です。二つの点が一致する部分 $\Delta=\{(x,x)\mid x\in C\}$ が対角です。$C$ が滑らかな曲線なので対角は局所的に一つの非零因子で切り出される有効Cartier因子です。たとえば射影直線の座標 $x,y$ の近傍では方程式は $x-y=0$ です。
+$S=C\times C$ の点は $(x,y)$ です。二つの点が一致する部分 $\Delta=\{(x,x)\mid x\in C\}$ が対角です。$C$ は体上有限型・分離・滑らかで純次元1です。[滑らかなスキームの対角の正則性](../../CYC/CYC9/index.md#prop-cyc9-regular-diagonal) を $n=1$ で適用すると、対角は局所的に一つの非零因子で切り出される有効Cartier因子になります。たとえば射影直線の座標 $x,y$ の近傍では方程式は $x-y=0$ です。
 
 二つの射影による点因子を $V=\{P\}\times C$、$H=C\times\{Q\}$ とおきます。$D_0=aV+bH$ の切断に、対角上で零になる条件を加えると、制限写像の核として $\mathcal O_S(D_0-\Delta)$ が現れます。ここで $\mathcal O_S(D_0)|_\Delta$ は対角上の可逆層です。点因子の引戻しを対角へ制限すれば $P,Q$ に戻るので、次数は $a+b$ です。
 
@@ -121,7 +121,7 @@ $S=C\times C$ の点は $(x,y)$ です。二つの点が一致する部分 $\Del
 
 <!-- formal-statement-start -->
 > **命題（曲線の積で対角を引いたEuler標数）**  
-> $C$ を代数閉体上の滑らかな射影整曲線、$g$ を種数とする。$S=C\times C$ 上で $V=\{P\}\times C$、$H=C\times\{Q\}$ とし、$\Delta$ を対角とする。任意の整数 $a,b$ について
+> $C$ を代数閉体上の滑らかな射影整曲線、$g$ を種数とする。$S=C\times C$ 上で $P,Q\in C(k)$ に対して $V=\{P\}\times C$、$H=C\times\{Q\}$ とし、$\Delta$ を対角とする。任意の整数 $a,b$ について
 
 $$
 \chi(S,\mathcal O_S(aV+bH-\Delta))=(a-g)(b-g)-g.
@@ -276,7 +276,7 @@ $$
 - ID: SAC1-C1
 
 <!-- solution-start -->
-**詳細解答。** [積の命題](#prop-sac1-product-p1) を各twistに使うと四項は $(a+1)(b+1),a(b+1),(a+1)b,ab$。最初の二項の差は $b+1$、後二項の差は $b$ なので全体は1。$a=-2,b=0$ では四項は $-1,-2,0,0$ で $-1-(-2)-0+0=1$ です。第一方向が $-2$ 又は $-3$ のため、四つとも大域切断は零。零次切断だけの四項差は0です。Euler標数の差が正しく1になるのは、負次数の一次群の寄与も含めたからです。繊維の交点 $(P_\infty,P_\infty)$ は局所座標で二つの独立な一次方程式で切られ、重複度1です。次講ではこの四項差と局所交点を結ぶ複体を計算します。
+**詳細解答。** [積の命題](#prop-sac1-product-p1) を各twistに使うと四項は $(a+1)(b+1),a(b+1),(a+1)b,ab$。最初の二項の差は $b+1$、後二項の差は $b$ なので全体は1。$a=-2,b=0$ では四項は $-1,-2,0,0$ で $-1-(-2)-0+0=1$ です。第一方向の次数が $-2$ 又は $-3$ のため、四つとも大域切断は零。零次切断だけの四項差は0です。Euler標数の差が正しく1になるのは、負次数の一次群の寄与も含めたからです。繊維の交点 $(P_\infty,P_\infty)$ は局所座標で二つの独立な一次方程式で切られ、重複度1です。次講ではこの四項差と局所交点を結ぶ複体を計算します。
 <!-- solution-end -->
 
 ## 参考文献

@@ -150,7 +150,6 @@ OpenAI Math family 387（12月25日付、27日公開）の証明研究として2
 
 | 系列 | PLAN | 講数 |
 |---|---|---:|
-| SAC | [総合的算術コホモロジー I–V](DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md) | 120 |
 | SBSD | [強BSD予想・同変BSDの証明研究](DREAM_THEATER_STRONG_BSD_PROOF_STUDY_PLAN.md) | 72 |
 
-SBSD1–32はfamily386の弱BSD・Sha有限性・対称冪評価の必要入力を扱う。SAC I–IIIからSBSD33–48、SAC IVからSBSD49–72へ接続する。Pの正補間はSACが所有し、旧AHL経路を重複執筆しない。両系列は未着手でmanifestは初回着手時に作成。形式検証の進捗と原稿の証明査読は別管理する。
+SBSD1–32はfamily386の弱BSD・Sha有限性・対称冪評価の必要入力を扱う。SAC I–IIIからSBSD33–48、SAC IVからSBSD49–72へ接続する。Pの正補間はSACが所有し、旧AHL経路を重複執筆しない。SAC は[進行中](../plans_progress/DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md)で系列manifestを作成済み。SBSD は未着手でmanifestは初回着手時に作成。形式検証の進捗と原稿の証明査読は別管理する。

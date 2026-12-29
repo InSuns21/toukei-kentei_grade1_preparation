@@ -2,7 +2,7 @@ id: SAC1
 title: "曲線・曲面のRiemann–Rochから算術版へ"
 volume: foundations
 status: supplementary
-prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05]
+prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05, CYC9]
 official_scope: []
 learning_objectives:
   - 射影直線上で任意の因子の次数と切断空間を計算できる

@@ -1,7 +1,7 @@
 chapter: SAC1
 scope: dream-theater
 coverage: complete
-prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05]
+prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05, CYC9]
 forward_references: []
 concepts:
   - id: synthetic-arithmetic.p1-divisor-euler
@@ -18,4 +18,4 @@ concepts:
     name: 曲線の積で対角を引いたEuler標数
     kind: proposition
     introduction: formal
-    requires: [algebraic-geometry.curve-genus, algebraic-geometry.sheaf-cohomology-les, synthetic-arithmetic.p1-product-euler]
+    requires: [algebraic-geometry.curve-genus, algebraic-geometry.sheaf-cohomology-les, intersection-theory.cyc-regular-diagonal, synthetic-arithmetic.p1-product-euler]

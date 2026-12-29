@@ -1,0 +1,487 @@
+version: 1
+id: SAC
+title: "総合的算術コホモロジー I–V"
+plan: textbook/plans_progress/DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+
+chapters:
+  - id: SAC1
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC1
+    status: completed
+    title: "曲線・曲面のRiemann–Rochから算術版へ"
+  - id: SAC2
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC2
+    status: completed
+    title: "Koszul複体と交点の長さ"
+  - id: SAC3
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC3
+    status: planned
+    title: "導来複体・長さ・行列式線"
+  - id: SAC4
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC4
+    status: planned
+    title: "有限Galois層の表現とFourier行列"
+  - id: SAC5
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC5
+    status: planned
+    title: "完備Artin L関数と零点の重複度"
+  - id: SAC6
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC6
+    status: planned
+    title: "算術的Frobenius相関と既存下界"
+  - id: SAC7
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC7
+    status: planned
+    title: "半直線上の滑らかな試験関数"
+  - id: SAC8
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC8
+    status: planned
+    title: "Artin零点におけるjet"
+  - id: SAC9
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC9
+    status: planned
+    title: "正値補間の有限次元モデル"
+  - id: SAC10
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC10
+    status: planned
+    title: "正値補間の解析的評価"
+  - id: SAC11
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC11
+    status: planned
+    title: "重複度と全既約表現での同時補間"
+  - id: SAC12
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC12
+    status: planned
+    title: "半直線支持と指数減衰の両立"
+  - id: SAC13
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC13
+    status: planned
+    title: "Artin正則性への適用"
+  - id: SAC14
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC14
+    status: planned
+    title: "有限像L関数のRHへの適用"
+  - id: SAC15
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC15
+    status: planned
+    title: "基礎体変更と補間定理の使用条件"
+  - id: SAC16
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC16
+    status: planned
+    title: "正補間の証明接続監査"
+  - id: SAC17
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC17
+    status: planned
+    title: "算術軸とchart系"
+  - id: SAC18
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC18
+    status: planned
+    title: "制限写像と貼り合わせ"
+  - id: SAC19
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC19
+    status: planned
+    title: "一軸の極幅と算術切断"
+  - id: SAC20
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC20
+    status: planned
+    title: "二軸の長方形とテンソル積"
+  - id: SAC21
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC21
+    status: planned
+    title: "対角と平行移動"
+  - id: SAC22
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC22
+    status: planned
+    title: "符号付き対角重複度"
+  - id: SAC23
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC23
+    status: planned
+    title: "極条件と消滅条件"
+  - id: SAC24
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC24
+    status: planned
+    title: "評価写像の整数モデル"
+  - id: SAC25
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC25
+    status: planned
+    title: "有限素点の局所交点"
+  - id: SAC26
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC26
+    status: planned
+    title: "無限素点の規格化"
+  - id: SAC27
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC27
+    status: planned
+    title: "有向系と有限Galois段階"
+  - id: SAC28
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC28
+    status: planned
+    title: "切断複体の定義"
+  - id: SAC29
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC29
+    status: planned
+    title: "twist変更の関手性"
+  - id: SAC30
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC30
+    status: planned
+    title: "短完全列から長完全列"
+  - id: SAC31
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC31
+    status: planned
+    title: "一軸の基礎Euler標数"
+  - id: SAC32
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC32
+    status: planned
+    title: "二軸の交点と対角エネルギー"
+  - id: SAC33
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC33
+    status: planned
+    title: "二軸Riemann–Roch公式"
+  - id: SAC34
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC34
+    status: planned
+    title: "零幅の消滅定理"
+  - id: SAC35
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC35
+    status: planned
+    title: "正補間による試験因子の設計"
+  - id: SAC36
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC36
+    status: planned
+    title: "零点の存在検出"
+  - id: SAC37
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC37
+    status: planned
+    title: "零点重複度の復元"
+  - id: SAC38
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC38
+    status: planned
+    title: "有限Galois層の全既約成分"
+  - id: SAC39
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC39
+    status: planned
+    title: "三軸以上のエネルギー行列"
+  - id: SAC40
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC40
+    status: planned
+    title: "森の場合の行列式"
+  - id: SAC41
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC41
+    status: planned
+    title: "閉路がある場合の限界"
+  - id: SAC42
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC42
+    status: planned
+    title: "I総合：構成・復元の再現"
+  - id: SAC43
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC43
+    status: planned
+    title: "大域局所Galois複体の再利用"
+  - id: SAC44
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC44
+    status: planned
+    title: "コンパクト台複体のfiber"
+  - id: SAC45
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC45
+    status: planned
+    title: "実素点と2-primary係数"
+  - id: SAC46
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC46
+    status: planned
+    title: "有限係数加群の算術切断"
+  - id: SAC47
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC47
+    status: planned
+    title: "補助有限係数の設計"
+  - id: SAC48
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC48
+    status: planned
+    title: "係数素数ごとの円分層"
+  - id: SAC49
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC49
+    status: planned
+    title: "二変数のLaurent展開"
+  - id: SAC50
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC50
+    status: planned
+    title: "大域Laurent写像"
+  - id: SAC51
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC51
+    status: planned
+    title: "局所Laurent写像"
+  - id: SAC52
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC52
+    status: planned
+    title: "局所化図式の比較"
+  - id: SAC53
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC53
+    status: planned
+    title: "導来圏の図式の同型"
+  - id: SAC54
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC54
+    status: planned
+    title: "比較写像の核・余核"
+  - id: SAC55
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC55
+    status: planned
+    title: "比較定理の成立"
+  - id: SAC56
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC56
+    status: planned
+    title: "アーベル多様体のp^m捩れ"
+  - id: SAC57
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC57
+    status: planned
+    title: "局所Kummer像"
+  - id: SAC58
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC58
+    status: planned
+    title: "局所拡大加群による消去"
+  - id: SAC59
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC59
+    status: planned
+    title: "Selmer条件のfiber"
+  - id: SAC60
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC60
+    status: planned
+    title: "有限Selmer比較"
+  - id: SAC61
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC61
+    status: planned
+    title: "p^mからp^{m+1}への遷移"
+  - id: SAC62
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC62
+    status: planned
+    title: "与えられた点のspan判定"
+  - id: SAC63
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC63
+    status: planned
+    title: "連続二段の商位数証明書"
+  - id: SAC64
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC64
+    status: planned
+    title: "Sha有限性から停止へ"
+  - id: SAC65
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC65
+    status: planned
+    title: "数値証明書の最小例"
+  - id: SAC66
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC66
+    status: planned
+    title: "整数Selmer複体"
+  - id: SAC67
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC67
+    status: planned
+    title: "局所行列式の比較"
+  - id: SAC68
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC68
+    status: planned
+    title: "coneコホモロジーと欠損"
+  - id: SAC69
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC69
+    status: planned
+    title: "局所行列式の積公式"
+  - id: SAC70
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC70
+    status: planned
+    title: "II総合：有限証明書と整数比較"
+  - id: SAC71
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC71
+    status: planned
+    title: "アーベル多様体のBSD体積"
+  - id: SAC72
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC72
+    status: planned
+    title: "幾何的isogenyと基礎体上isogeny"
+  - id: SAC73
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC73
+    status: planned
+    title: "等rank条件と相対体積"
+  - id: SAC74
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC74
+    status: planned
+    title: "双対多様体とPoincaré束"
+  - id: SAC75
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC75
+    status: planned
+    title: "Néron周期と実成分"
+  - id: SAC76
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC76
+    status: planned
+    title: "複素周期と格子"
+  - id: SAC77
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC77
+    status: planned
+    title: "有理点への経路"
+  - id: SAC78
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC78
+    status: planned
+    title: "分裂トーラスによる拡大"
+  - id: SAC79
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC79
+    status: planned
+    title: "拡大上の不変微分"
+  - id: SAC80
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC80
+    status: planned
+    title: "ループと経路の周期行列"
+  - id: SAC81
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC81
+    status: planned
+    title: "高さの行列表示"
+  - id: SAC82
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC82
+    status: planned
+    title: "regulatorの絶対行列式"
+  - id: SAC83
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC83
+    status: planned
+    title: "周期と高さのblock行列式"
+  - id: SAC84
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC84
+    status: planned
+    title: "有理基底の選択"
+  - id: SAC85
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC85
+    status: planned
+    title: "有限素点の整数格子"
+  - id: SAC86
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC86
+    status: planned
+    title: "局所Néronモデルと成分群"
+  - id: SAC87
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC87
+    status: planned
+    title: "strict Selmer行列式"
+  - id: SAC88
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC88
+    status: planned
+    title: "Kummer点類と局所基底"
+  - id: SAC89
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC89
+    status: planned
+    title: "torsionの寄与"
+  - id: SAC90
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC90
+    status: planned
+    title: "Shaの寄与"
+  - id: SAC91
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC91
+    status: planned
+    title: "有限素点の積の組立て"
+  - id: SAC92
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC92
+    status: planned
+    title: "無限素点の行列式"
+  - id: SAC93
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC93
+    status: planned
+    title: "二つの幾何的isogeny類の比較"
+  - id: SAC94
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC94
+    status: planned
+    title: "相対体積公式の核心"
+  - id: SAC95
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC95
+    status: planned
+    title: "389A1と二次捻りの構成"
+  - id: SAC96
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC96
+    status: planned
+    title: "rank 2/0/1の検算"
+  - id: SAC97
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC97
+    status: planned
+    title: "二つのアーベル曲面の比較"
+  - id: SAC98
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC98
+    status: planned
+    title: "相対regulatorと周期の数値例"
+  - id: SAC99
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC99
+    status: planned
+    title: "相対体積の再計算"
+  - id: SAC100
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC100
+    status: planned
+    title: "III総合：相対公式の適用範囲"
+  - id: SAC101
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC101
+    status: planned
+    title: "一般数体の有限Euler因子"
+  - id: SAC102
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC102
+    status: planned
+    title: "絶対収束域から中心へ"
+  - id: SAC103
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC103
+    status: planned
+    title: "s依存の算術複体"
+  - id: SAC104
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC104
+    status: planned
+    title: "極を許す素点の追加"
+  - id: SAC105
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC105
+    status: planned
+    title: "対数行列式とEuler積"
+  - id: SAC106
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC106
+    status: planned
+    title: "局所展開と大域切断の障害"
+  - id: SAC107
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC107
+    status: planned
+    title: "中心での退化とrank"
+  - id: SAC108
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC108
+    status: planned
+    title: "中心の先頭行列式"
+  - id: SAC109
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC109
+    status: planned
+    title: "局所体積とBSD因子"
+  - id: SAC110
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC110
+    status: planned
+    title: "解析接続の経路と到達枝"
+  - id: SAC111
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC111
+    status: planned
+    title: "到達枝の中心への正則延長"
+  - id: SAC112
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC112
+    status: planned
+    title: "絶対値の相対比較"
+  - id: SAC113
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC113
+    status: planned
+    title: "単純幾何的isogeny類のGalois軌道"
+  - id: SAC114
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC114
+    status: planned
+    title: "相対公式だけでは決まらない定数"
+  - id: SAC115
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC115
+    status: planned
+    title: "全素点のLie座標"
+  - id: SAC116
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC116
+    status: planned
+    title: "単一の算術コホモロジー同型"
+  - id: SAC117
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC117
+    status: planned
+    title: "行列式の積公式"
+  - id: SAC118
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC118
+    status: planned
+    title: "一般rankと絶対先頭係数"
+  - id: SAC119
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC119
+    status: planned
+    title: "積・isogeny・基礎体変更の検算"
+  - id: SAC120
+    path: textbook/volumes/dream_thater/代数系/SAC/SAC120
+    status: planned
+    title: "IV総合：符号・単価性の残課題"
