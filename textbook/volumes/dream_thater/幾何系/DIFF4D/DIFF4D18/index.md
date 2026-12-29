@@ -65,15 +65,15 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$K$ を任意のSW基本類とします。単連結なので整数係数の二次コホモロジーはねじれを持ちません（普遍係数定理で $\operatorname{Ext}(H_1,\mathbb Z)=0$）。Spinᶜ構造も第一Chern類で区別できます。
+$K$ を任意のSW基本類とします。単連結なので整数係数の二次コホモロジーはねじれを持ちません（普遍係数定理で $\operatorname{Ext}(H_1,\mathbb Z)=0$）。Spinᶜ構造の線束によるねじりは第一Chern類をその線束の第一Chern類の2倍だけ変化させるので、この場合は第一Chern類で構造を区別できます。
 
-外部入力として、TaubesのSWと正則曲線の対応（[Stipsicz, Theorem 2.4, p.177](https://msp.org/gtm/2015/19-1/gtm-v19-n1-p07-s.pdf)）を用います。基本類 $K$ について、その対応する曲線のPoincaré双対は自然なSpinᶜ構造との差の半分です（この曲面では自然な構造のChern類が0なので $K/2$）。非零の類なら非空の正則曲線の正の重み付き和で表され、そのシンプレクティック面積は正です。従って
+外部入力として、TaubesのSWと正則曲線の対応（[Stipsicz, Theorem 2.4, p.177](https://msp.org/gtm/2015/19-1/gtm-v19-n1-p07-s.pdf)）を用います。基本類 $K$ について、その対応する曲線のPoincaré双対は自然なSpinᶜ構造との差の半分です（この曲面では自然な構造のChern類が0なので $K/2$）。非零の類なら非空の適合概複素構造に関する擬正則曲線の正の重み付き和で表され、そのシンプレクティック面積は正です。従って
 
 $$
 K\ne0\quad\Longrightarrow\quad \langle K\smile[\omega],[X]\rangle>0.
 $$
 
-ここで正則曲線の面積は、曲線上で $\omega$ が正の面積形式になるため各非空成分について正です。共役Spinᶜ構造によるSWの符号関係（[Fintushel, Lecture 2, §4, p.13](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）により $-K$ も基本類です。同じ議論で $-K$ の $\omega$ との積も正ですが、
+ここで擬正則曲線の面積は、曲線上で $\omega$ が正の面積形式になるため各非空成分について正です。共役Spinᶜ構造によるSWの符号関係（[Fintushel, Lecture 2, §4, p.13](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）により $-K$ も基本類です。同じ議論で $-K$ の $\omega$ との積も正ですが、
 
 $$
 \langle(-K)\smile[\omega],[X]\rangle
@@ -85,7 +85,7 @@ $$
 
 ### 実現する種数下界
 
-先の4次曲面と超平面 $z_3=0$ の交わり $C$ は滑らかな平面4次曲線です。$\mathbb{CP}^3$ の超平面類を $h$ とすると $A=[C]$ のPoincaré双対は $h|_X$。4次超曲面の類は $4h$ であり、$\int_{\mathbb{CP}^3} h^3=1$ なので
+先の4次曲面と超平面 $z_3=0$ の交わり $C$ は滑らかな平面4次曲線です。$\mathbb{CP}^3$ の超平面類を $h$ とすると $A=[C]$ のPoincaré双対は $h|_X$。[複素射影空間のコホモロジー環](../../ATOP/ATOP42/index.md#thm-atop42-complex-projective-ring) で4次超曲面の双対類は $4h$ であり、$\int_{\mathbb{CP}^3} h^3=1$ なので
 
 $$
 A^2=\int_X(h|_X)^2=4\int_{\mathbb{CP}^3} h^3=4.
@@ -179,7 +179,7 @@ $$
 
 これは外部の貼り合わせ定理です。[Fintushel, A Course on Smooth 4-Manifolds, Lecture 2, §5, pp.13–14](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)。単連結性によって第一Chern類とSpinᶜ構造の対応にねじれの曖昧さがありません。
 
-指数側の機構を計算します。新しい候補 $K_m=\pi^*K+m e$ は、例外方向のSpinᶜの特性条件 $m\equiv e^2\pmod2$ により $m$ が奇数です。直交性から $K_m^2=K^2-m^2$、[一点ブローアップの交叉形式と標準類](#prop-diff4d18-blowup-data) の位相量を使うと
+指数側の機構を計算します。新しい候補 $K_m=\pi^*K+m e$ は、[Spinᶜ構造の整数持ち上げ条件](../DIFF4D2/index.md#thm-diff4d2-lift-obstruction) とWuの公式による特性条件 $\langle K_m,[E]\rangle=-m\equiv -1\pmod2$ により $m$ が奇数です。直交性から $K_m^2=K^2-m^2$、[一点ブローアップの交叉形式と標準類](#prop-diff4d18-blowup-data) の位相量を使うと
 
 $$
 \begin{aligned}
