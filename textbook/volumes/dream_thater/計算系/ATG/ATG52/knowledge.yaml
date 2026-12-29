@@ -1,0 +1,36 @@
+chapter: ATG52
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.orbit-transport-density
+    name: "群軌道に沿う輸送エネルギー"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（群軌道に沿う輸送エネルギー）"]
+    requires: ["arithmetic-tensor.surface-metric-differentiation","arithmetic-tensor.surface-primitive-stability"]
+  - id: arithmetic-tensor.transport-total-leak
+    name: "輸送による総体積増分"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（輸送による総体積増分）"]
+    requires: ["arithmetic-tensor.presentation-gap","arithmetic-tensor.transport-two-formulas"]
+  - id: arithmetic-tensor.transport-leak-composition
+    name: "総体積増分の合成則"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（総体積増分の合成則）"]
+    requires: ["arithmetic-tensor.transport-total-leak","arithmetic-tensor.presentation-calculus"]
+  - id: arithmetic-tensor.transport-negligible-errors
+    name: "低階数・小ノルム誤差の消滅"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（低階数・小ノルム誤差の消滅）"]
+    requires: ["arithmetic-tensor.transport-leak-composition","arithmetic-tensor.cloud-small-map","arithmetic-tensor.interleaving-distance"]
+  - id: arithmetic-tensor.meromorphic-transport-bound
+    name: "有理型輸送上界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（有理型輸送上界）"]
+    requires: ["arithmetic-tensor.transport-negligible-errors","arithmetic-tensor.transport-two-formulas","arithmetic-tensor.laurent-graph-decay"]
