@@ -51,7 +51,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx8-probe-joint-defect -->
-**定義の確認**。$F=T_a,G=T_b$ では結合は同じ変数の二地点のtapです。各プローブの割当てを与える射影は全体として単射であり、[プローブの条件](../ATX7/index.md#def-atx7-probe)を保ちます。一般の結合では $F,G$ の補助変数の組をそれぞれ $u,v$ とし、本体を $T_F(x,u)T_G(x,v)$ とします。射影 $(x,u,v)\mapsto(x,u),(x,v)$ の組が単射なので分離し、shift・符号・shearは各因子の操作を別の脚に施せば実現できます。
+**定義の確認**。$F=T_a,G=T_b$ では結合は同じ変数の二地点のtapです。各プローブの割当てを与える射影は全体として単射であり、[プローブの条件](../ATX7/index.md#def-atx7-probe)を保ちます。一般の結合では $F,G$ の補助変数の組をそれぞれ $u,v$ とし、本体を $T_F(x,u)T_G(x,v)$ とします。二つの射影を合わせた写像 $(x,u,v)\mapsto((x,u),(x,v))$ が単射なので分離し、shift・符号・shearは各因子の操作を別の脚に施せば実現できます。
 
 零portの本体 $T_F(0,u)T_G(0,v)$ は独立な二つのcontextの積です。[錐値の加法性](../ATX6/index.md#prop-atx6-existence)により
 
@@ -107,7 +107,7 @@ $$
 
 $\mathcal B$ だけを $te$ 移動したものを $\mathcal B_t$ とし、左辺の増分を $q(t)$ とします。[錐値の凸性と平行移動則](../ATX6/index.md#prop-atx6-existence)により付着後の値は凸、差し引く $\Pi(\mathcal A)+\Pi(\mathcal B_t)+s(G)$ はアフィンです。従って $q$ は凸です。
 
-$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により、この地点での $y$ のtapは供給されます。移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では同命題の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
+$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により、この地点での $y$ のtapは供給されます。移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
 
 $$
 q(t)=c_{\mathcal A\times\mathcal B_t}(G(f))
@@ -176,10 +176,10 @@ c_{\mathcal A\times F}(G(f+y))
 =\Pi(F\vee G)-\Pi(F)-s(G)=D(G\mid F).
 $$
 
-最後の等号は[有向欠損](#def-atx8-probe-joint-defect)の展開です。逆に $F$ 自身には $F(x)$ が出現するので $F(x)$ は供給され、$c_F(G(x))=D(G\mid F)$ です。上界を達成する組が実在します。
+最後の等号は[有向欠損](#def-atx8-probe-joint-defect)の展開です。逆に $F$ 自身には $F(x)$ が出現するので[出現による供給](../ATX7/index.md#def-atx7-reading-supply)から $F(x)$ は供給され、$c_F(G(x))=D(G\mid F)$ です。上界を達成する組が実在します。
 <!-- proof-end -->
 
-例えば独立な $x,y$ が温度 $a\le b$ で一回ずつtapされているとします。$y$ を $a$ へ無料でコピーし、局所計算で $x+y$ を $a$ でtapできます。
+例えば独立な $x,y$ が温度 $a\le b$ で一回ずつtapされているとします。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)から $y$ を $a$ へ無料でコピーし、局所計算で $x+y$ を $a$ でtapできます。
 
 従って[有向欠損による増分上界](#prop-atx8-probe-defect-bound)から
 
@@ -234,7 +234,7 @@ $$
 
 欠損0なら[増分上界](#prop-atx8-probe-defect-bound)を $F(f)$ が供給される任意の拡張に適用して $G(f)$ の増分0を得ます。逆に供給の含意を $F$ 自身のportに適用すれば、$D(G\mid F)=c_F(G(x))=0$ です。含意の反射性・推移性により前順序であり、相互含意で同一視すると反対称性も成立します。
 
-結合の付着は二読み出しの付着と同じで、補助変数の差し引きも和です。両方が供給されるなら任意の拡張で両増分0、逆に結合が供給されるならどちらを最初に付着しても二増分は非負で総和0です。従って結合の供給は両方の供給と同値であり、結合が最小上界となります。
+結合の付着は二読み出しの付着と同じで、補助変数の差し引きも和です。両方が供給されるなら任意の拡張で両増分0、逆に結合が供給されるならどちらを最初に付着しても二増分は[非負](../ATX7/index.md#prop-atx7-reading-nonnegativity)で総和0です。従って結合の供給は両方の供給と同値であり、結合が最小上界となります。
 
 $G\le F$ なら $\ell(F\vee G)=\ell(F)$ です。従って
 
@@ -320,7 +320,7 @@ $$
 
 第二項は各段の[非負増分](../ATX7/index.md#prop-atx7-reading-nonnegativity)の和です。順序不変性から最初の不等式が成立し、同値なら逆向きも成立します。さらに $\mathcal C[\mathcal M]$ が元の値の読み出し $H(h)$ を供給するなら、$\mathcal C[\mathcal L][\mathcal M]$ でも供給します。$\mathcal C[\mathcal L]$ は $\mathcal M$ を供給するので[cut rule](../ATX7/index.md#lem-atx7-reading-cut)を繰り返して $\mathcal M$ を外せます。逆方向も成立します。新補助変数同士の対応を主張しているわけではありません。
 
-置換上界は $F(f)$、次に $G(f)$ を付着した総増分を使います。第二段は $F(f)$ が出現するので[増分上界](#prop-atx8-probe-defect-bound)より高々 $D(G\mid F)$。逆順で第一段が $c_{\mathcal C}(G(f))$、第二段は非負です。従って表示の上界が得られます。他の読み出しを全て先に付着したcontextを新たな出発点に取ります。このcontextで直前の置換上界を適用すると、リスト中の一項についても同じ上界が得られます。
+置換上界は $F(f)$、次に $G(f)$ を付着した総増分を使います。第二段は $F(f)$ が出現し[供給される](../ATX7/index.md#def-atx7-reading-supply)ので[増分上界](#prop-atx8-probe-defect-bound)より高々 $D(G\mid F)$。逆順で第一段が $c_{\mathcal C}(G(f))$、第二段は[非負](../ATX7/index.md#prop-atx7-reading-nonnegativity)です。従って表示の上界が得られます。他の読み出しを全て先に付着したcontextを新たな出発点に取ります。このcontextで直前の置換上界を適用すると、リスト中の一項についても同じ上界が得られます。
 <!-- proof-end -->
 
 特に $F\le G$ なら、リスト中の $F(f)$ を $G(f)$ に置き換える費用差は0以上 $\ell(G)-\ell(F)$ 以下です。逆向きの置換上界では $D(F\mid G)=0$、順方向では $D(G\mid F)=\ell(G)-\ell(F)$ だからです。
@@ -378,7 +378,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-床の供給に[増分上界](#prop-atx8-probe-defect-bound)を適用し、$c_{\mathcal C}(F(f))\le D(F\mid T_{ae})$ を得ます。床の条件で $\ell(F\vee T_{ae})=\ell(F)$ なので右辺は容量です。下界は[増分の非負性](../ATX7/index.md#prop-atx7-reading-nonnegativity)です。新変数は $T_{ae}$ 自身のportと同じcontextであり、増分は欠損の定義式そのものです。独立な別contextを加えても値の加法性で相殺されます。
+床の供給に[増分上界](#prop-atx8-probe-defect-bound)を適用し、$c_{\mathcal C}(F(f))\le D(F\mid T_{ae})$ を得ます。床の条件で $\ell(F\vee T_{ae})=\ell(F)$ なので右辺は容量です。下界は[増分の非負性](../ATX7/index.md#prop-atx7-reading-nonnegativity)です。新変数は $T_{ae}$ 自身のportと同じcontextであり、増分は欠損の定義式そのものです。独立な別contextを加えても[錐値の加法性](../ATX6/index.md#prop-atx6-existence)で相殺されます。
 <!-- proof-end -->
 
 読み出しごとに容量を測っても、同じ変数を繰り返し読むと全容量は使えません。この未達分を欠損量として区別します。
@@ -537,7 +537,7 @@ $$
 q=D(H\mid F)+c_{F[H(x)]}(G(x))
 $$
 
-で第二項は非負です。両式を比較して所望の不等式を得ます。新補助変数が独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
+で第二項は[非負](../ATX7/index.md#prop-atx7-reading-nonnegativity)です。両式を比較して所望の不等式を得ます。新補助変数が独立で同じportを読むため、総増分は[リストの結合増分](#def-atx8-probe-reading-list)として順序に依存しません。
 <!-- solution-end -->
 
 <a id="ex-atx8-b03"></a>
@@ -577,7 +577,7 @@ $$
 (u,v)\mapsto(u,v,u+v)
 $$
 
-を使えば $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$ であり、欠損量は
+を使えば[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)から $x+y$ は温度2で供給されるので増分0です。結合増分は $2\ln3$ であり、欠損量は
 
 $$
 3\ln3-2\ln3=\ln3.
