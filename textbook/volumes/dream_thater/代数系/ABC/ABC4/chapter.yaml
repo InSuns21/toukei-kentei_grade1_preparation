@@ -2,7 +2,7 @@ id: ABC4
 title: "関数体FermatとRiemann–Hurwitz：多項式abcの応用、整数版と混同しない"
 volume: foundations
 status: supplementary
-prerequisites: ["ABC3"]
+prerequisites: ["ABC3","CA8","GEO19"]
 official_scope: []
 learning_objectives:
   - "多項式abcからFermat型方程式の非定数解を排除できる"
