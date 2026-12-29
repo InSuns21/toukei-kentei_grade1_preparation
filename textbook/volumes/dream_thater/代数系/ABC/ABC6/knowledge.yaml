@@ -1,0 +1,26 @@
+chapter: ABC6
+scope: dream-theater
+coverage: complete
+prerequisites: ["ABC1","ABC2","ABC5"]
+forward_references: []
+concepts:
+  - id: abc.power-gap-normalization
+    name: "二つの冪の差と正規化"
+    kind: definition
+    introduction: formal
+    requires: ["abc.primitive-triple"]
+  - id: abc.power-gap-bound
+    name: "冪の差に対する条件付きabc評価"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.power-gap-normalization","abc.classical","abc.radical-properties"]
+  - id: abc.hall-bound
+    name: "Hall型の条件付き下界"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.power-gap-bound"]
+  - id: abc.pillai-finiteness
+    name: "Pillaiの条件付き有限性"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.power-gap-bound"]

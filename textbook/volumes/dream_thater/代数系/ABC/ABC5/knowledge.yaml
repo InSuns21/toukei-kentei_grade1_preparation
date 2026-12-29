@@ -1,0 +1,26 @@
+chapter: ABC5
+scope: dream-theater
+coverage: complete
+prerequisites: ["ABC1","ABC2"]
+forward_references: []
+concepts:
+  - id: abc.primitive-power-triple
+    name: "原始冪三つ組"
+    kind: definition
+    introduction: formal
+    requires: ["abc.primitive-triple"]
+  - id: abc.uniform-exponent-gap-finiteness
+    name: "逆数和に一様な余裕がある場合の有限性"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.primitive-power-triple","abc.classical","abc.radical-properties"]
+  - id: abc.integer-exponent-gap
+    name: "整数指数の逆数和の間隙"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.primitive-power-triple"]
+  - id: abc.fermat-catalan-finiteness
+    name: "Fermat–Catalanの条件付き有限性"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.uniform-exponent-gap-finiteness","abc.integer-exponent-gap"]

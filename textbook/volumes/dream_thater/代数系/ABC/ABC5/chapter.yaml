@@ -1,0 +1,22 @@
+id: ABC5
+title: "Fermat型・Beal型・Fermat–Catalan：abcからの条件付き有限性、指数の範囲と有限性≠不存在"
+volume: foundations
+status: supplementary
+prerequisites: ["ABC1","ABC2"]
+official_scope: []
+learning_objectives:
+  - "冪のradicalを最大項の冪で上から評価する"
+  - "指数の逆数和の一様な間隙を証明する"
+  - "Fermat–Catalanの有限性を条件付きで導き不存在と区別する"
+definitions:
+  - { id: ABC5-DEF-01, name: "原始冪三つ組" }
+theorems:
+  - { id: ABC5-THM-01, name: "逆数和に一様な余裕がある場合の有限性" }
+  - { id: ABC5-THM-02, name: "整数指数の逆数和の間隙" }
+  - { id: ABC5-THM-03, name: "Fermat–Catalanの条件付き有限性" }
+canonical_examples: ["2^5+7^2=3^4","指数(2,3,7)","底1の指数の非一意性"]
+problem_patterns: ["ABC5-A01","ABC5-A02","ABC5-A03","ABC5-A04","ABC5-B01","ABC5-B02","ABC5-B03","ABC5-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }
