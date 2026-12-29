@@ -249,15 +249,15 @@ $$
 >
 > $s>0$ を固定する。長さが $(0,\pi)$ の各閉円弧 $I$ に、連続関数 $F_I:\mathbb R^2\to[0,\infty)$ が対応するとする。細分に関して加法的で、全円周の任意の分割で次を満たすと仮定する。
 
-$
+$$
 \sum_I F_I(v)=b_{\|v\|}(s).
-$
+$$
 
 > また円弧上の単位方向について次の含意を仮定する。
 
-$
+$$
 (\forall n\in I,\ n\cdot v\le n\cdot v')\Longrightarrow F_I(v)\le F_I(v').
-$
+$$
 
 > この条件を満たす関数族は高々一つである。
 <!-- formal-statement-end -->
@@ -336,9 +336,9 @@ $j=0$ では小さい $\delta$ に対し誤差の係数を左辺へ移せるの�
 
 具体的には[Fejér核の性質](../../../解析系/FOU/FOU2/index.md#thm-fou2-fejer-kernel-properties)を利用し、核
 
-$
+$$
 K_m(\theta)=\frac1m\left|\sum_{k=0}^{m-1}e^{\mathrm i k\theta}\right|^2
-$
+$$
 
 の正規化畳み込みを使うと、核は非負で積分 $2\pi$、原点から離れた角度では幾何級数の有限和を評価すると $O(1/m)$ となり、連続関数の一様連続性で一様収束します。
 
