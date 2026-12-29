@@ -6,7 +6,7 @@
 
 体 $K$ の非Archimedes加法付値 $\nu$ には $\nu(0)=+\infty$、$\nu(1)=0$、$\nu(xy)=\nu(x)+\nu(y)$、$\nu(x+y)\ge\min(\nu(x),\nu(y))$ が成立します。付値環（整元の環）は $\mathcal O=\{x\in K:\nu(x)\ge0\}$ です。和・積はこの不等式と加法性から再び整元となり、$0,1$ も含みます。
 
-$\mathfrak m=\{x\in\mathcal O:\nu(x)>0\}$ はイデアルで、剰余体は $\mathcal O/\mathfrak m$ です。実際 $\nu(x)=0$ の非零整元は $\nu(x^{-1})=0$ なので可逆であり、剰余の非零元は逆元を持ちます。 
+$\mathfrak m=\{x\in\mathcal O:\nu(x)>0\}$ はイデアルで、剰余体は $\mathcal O/\mathfrak m$ です。実際 $\nu(x)=0$ の非零整元は $\nu(x^{-1})=0$ なので可逆であり、剰余の非零元は逆元を持ちます。
 
 例えば5進付値では $\mathcal O=\mathbb Z_5$、剰余体は $\mathbb F_5$ です。$\mathcal O$ の中で逆元を持つ元を単元と呼びます。ここで減衰尺度は原論文で `score` と呼ぶ付値パラメータ $s$ です（ここでは送信に用いるスカラーの付値です）。
 
@@ -29,7 +29,15 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx14-power-sending -->
-**定義の確認**。5進付値を $\nu(5)=\ln5$ として $x=2,u=5$ を取ります。脚は $(1,10,100,\ldots)$ です。第 $i$ 成分の付値は $i\ln5$ なので[無限脚の減衰条件](../ATX5/index.md#def-atx5-truncation)を満たします。任意の整元 $x$ についても、$i\ge1$ かつ $x\ne0$ なら $\nu((ux)^i)=i(s+\nu(x))\ge is$ です。$i\ge1,x=0$ なら付値は $+\infty$、$i=0$ なら第0成分は1なので付値0です。これで零入力を含む全添字で減衰条件が成立します。
+**定義の確認**。5進付値を $\nu(5)=\ln5$ として $x=2,u=5$ を取ります。脚は $(1,10,100,\ldots)$ です。第 $i$ 成分の付値は $i\ln5$ なので[無限脚の減衰条件](../ATX5/index.md#def-atx5-truncation)を満たします。
+
+任意の非零整元について、正の添字では
+
+$$
+\nu((ux)^i)=i(s+\nu(x))\ge is.
+$$
+
+零入力で正の添字なら付値は $+\infty$、第0成分は入力にかかわらず1なので付値0です。これで零入力を含む全添字で減衰条件が成立します。
 <!-- definition-example-end -->
 
 第0成分を選べば脚は消えます。源の第 $i$ 成分を $c_i=(ux)^i$ と書きます。冪の列は、出力 $(i,j)$ に源成分 $c_{i+j}=c_i c_j$ を指定する線形写像で二コピーにできます。有限な出力切断で最大添字が $i\le m,j\le n$ なら源は $m+n$ までで十分です。整スカラー $c\ne0$ の第 $i$ 冪を掛けると、$cx$ の減衰尺度 $s$ の冪、または $x$ の減衰尺度 $s+\nu(c)$ の冪になります。
@@ -77,7 +85,7 @@ $$
 >
 > 非零の通常の和が地点 $A$ で整元値 $x$ の明示tapを持つとする。錐値の場合はこのtapが供給されるcontextを考える。距離を $d=\|B-A\|$ とし、付値 $s>0$ のスカラー $u$ が存在するとする。
 >
-> 減衰尺度 $s>0$ で $B$ に冪を送る増分は $0$ 以上 $b_d(s)$ 以下である。 
+> 減衰尺度 $s>0$ で $B$ に冪を送る増分は $0$ 以上 $b_d(s)$ 以下である。
 >
 > 正整数 $k$ に対し最初の $k$ 成分だけに切断した場合と全冪を持つ場合との値の差は $0$ 以上 $b_d(ks)$ 以下である。
 
@@ -114,7 +122,23 @@ $$
 V\boldsymbol e_\alpha=(1,x_\alpha,\ldots,x_\alpha^{q-1})^{\mathsf T}.
 $$
 
-従って全ラベルに共通な変換で冪からtapを得るには、$V^{-1}$ が整係数であることが十分です。行列式は $\prod_{\alpha<\beta}(x_\beta-x_\alpha)$ です。この積公式は、行列式を多項式と見て二列が一致すると零になることから各差で割り切れ、全次数 $q(q-1)/2$ が積と等しいこと、単項式 $x_1^0x_2^1\cdots x_q^{q-1}$ の係数が双方で1であることから従います。剰余体で像が異なるので各差は極大イデアル $\mathfrak m$ に属さず、整元であることと合わせて付値0です。よって $\nu(\det V)=0$ です。余因子は整元の多項式であり、$V^{-1}=(\det V)^{-1}\operatorname{adj}(V)$（$\operatorname{adj}$ は余因子を転置して作る随伴行列）なので逆行列の全成分は整元になります。
+従って全ラベルに共通な変換で冪からtapを得るには、$V^{-1}$ が整係数であることが十分です。
+
+行列式は
+
+$$
+\det V=\prod_{\alpha<\beta}(x_\beta-x_\alpha).
+$$
+
+この積公式は、行列式を多項式と見て二列が一致すると零になることから各差で割り切れ、全次数が積の次数 $q(q-1)/2$ と等しいこと、単項式 $x_1^0x_2^1\cdots x_q^{q-1}$ の係数が双方で1であることから従います。
+
+剰余体で像が異なるので各差は $\mathfrak m$ に属さず、整元であることと合わせて付値0です。よって $\nu(\det V)=0$ です。余因子は整元の多項式であり、余因子を転置して作る随伴行列を $\operatorname{adj}(V)$ と書くと
+
+$$
+V^{-1}=(\det V)^{-1}\operatorname{adj}(V).
+$$
+
+行列式が単元であるため、逆行列の全成分は整元になります。
 
 地点 $B$ で全冪のコピーを作り、最初の $q$ 成分だけを取り、第 $i$ 成分に $u^{q-1-i}$ を掛けます。コピーは $(c_i)_i\mapsto(c_{i+j})_{i,j}$ で得られ、各有限矩形は有限個の源成分だけで計算できます。倍数は全て整で、結果のベクトルは
 
@@ -203,7 +227,17 @@ $$
 
 であり、それ以外は零です。整数は整元なので付値は $si+Nj$ 以上です。[無限脚の減衰条件](../ATX5/index.md#def-atx5-truncation)には $\epsilon=\min(s,N)>0$ を使えます。第 $(0,0)$ 成分が1で、床tapが全portを区別するのでcontextの条件も満たします。
 
-**対称性。** $m$ コピーのportを列ベクトル $x\in R^m$、形式変数の列を $z=(z_1,\ldots,z_m)^{\mathsf T}$ とします。$\mathrm{GL}_m(\mathcal O)$ は $m\times m$ の整係数行列で、逆行列も整係数であるものの群です。$M\in\mathrm{GL}_m(\mathcal O)$ の商環への還元 $\overline M$ とその逆がともに $R^m$ を保つとし、$h\in R^m$ を固定して $y=\overline Mx+h$ とします。平行移動（$M=I$）、符号反転（$M=-I$）、二コピーのshear（$(x_1,x_2)\mapsto(x_1,x_2+x_1)$）はその特別な場合です。以後、整元の持ち上げには $M$、商環のportには $\overline M$ を作用させます。$h$ の整元持ち上げを $\widetilde h$ とします。
+**対称性。** $m$ コピーのportを列ベクトル $x\in R^m$、形式変数の列を $z=(z_1,\ldots,z_m)^{\mathsf T}$ とします。$\mathrm{GL}_m(\mathcal O)$ は $m\times m$ の整係数行列で、逆行列も整係数であるものの群です。
+
+$M\in\mathrm{GL}_m(\mathcal O)$ の商環への還元 $\overline M$ とその逆がともに $R^m$ を保つとし、固定の平行移動項 $h\in R^m$ を加えて
+
+$$
+y=\overline Mx+h
+$$
+
+とします。平行移動では単位行列、符号反転ではその負を取ります。二コピーのshearは第一成分を保ち第二成分に第一成分を加える変換です。これらは全て上の仮定を満たします。
+
+以後、整元の持ち上げには $M$、商環のportには $\overline M$ を作用させます。$h$ の整元持ち上げを $\widetilde h$ とします。
 
 地点 $B$ の添字は $u(\widetilde x+\eta z)$ の各成分の単項式を指定します。そこから
 
@@ -290,7 +324,20 @@ $$
 T_A\le Q\le T_A\vee T_B.
 $$
 
-$A$ を原点に移して容量を測れば $T_A$ は通常のscalar床 $T_0$ になります。共通移動で容量は変わりません。[床と容量](../ATX8/index.md#def-atx8-probe-floor-capacity)の定義を使います。二つのtapを結合したときの長さの差は[結合プローブと有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)で計算されています。単位方向を $n=n(\theta)$、角度を $\theta$ とし、$t_+=\max(t,0)$ と書きます。[角度質量と正規化方向](../ATX10/index.md#def-atx10-probe-angular-mass)に従うと、温度差の正部分は $(n\cdot(B-A))_+/(n\cdot e)$、角度質量は $(n\cdot e)d\theta/2$ です。[角度マスクの長さ](../ATX10/index.md#prop-atx10-probe-mask-calculus)でこの二つを掛けると分母が消えるため
+$A$ を原点に移して容量を測れば $T_A$ は通常のscalar床 $T_0$ になります。共通移動で容量は変わりません。[床と容量](../ATX8/index.md#def-atx8-probe-floor-capacity)の定義を使います。二つのtapを結合したときの長さの差は[結合プローブと有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)で計算されています。
+
+単位方向を $n=n(\theta)$、角度を $\theta$ とし、$t_+=\max(t,0)$ と書きます。[角度質量と正規化方向](../ATX10/index.md#def-atx10-probe-angular-mass)に従うと、温度差の正部分と角度質量はそれぞれ
+
+$$
+(\tau_n(B)-\tau_n(A))_+
+=\frac{(n\cdot(B-A))_+}{n\cdot e},
+$$
+
+$$
+d\omega=\frac{n\cdot e}{2}\,d\theta.
+$$
+
+[角度マスクの長さ](../ATX10/index.md#prop-atx10-probe-mask-calculus)でこの二つを掛けると分母が消えるため
 
 $$
 0\le E_I\le\ln|R|\int_I (n\cdot(B-A))_+\,\frac{d\theta}{2}.
