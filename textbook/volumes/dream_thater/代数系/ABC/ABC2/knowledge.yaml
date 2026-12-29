@@ -6,7 +6,7 @@ forward_references: []
 concepts:
   - id: abc.classical
     name: "古典的abcの主張"
-    kind: principle
+    kind: definition
     introduction: formal
     requires: ["abc.primitive-triple","abc.radical"]
   - id: abc.exception-set
