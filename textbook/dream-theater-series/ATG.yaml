@@ -222,11 +222,11 @@ chapters:
     title: "エントロピーと矢印：温度・shear変位の評価"
   - id: ATG55
     path: textbook/volumes/dream_thater/計算系/ATG/ATG55
-    status: planned
+    status: completed
     title: "積への射影、部分群と商：測定値の保存・変化"
   - id: ATG56
     path: textbook/volumes/dream_thater/計算系/ATG/ATG56
-    status: planned
+    status: completed
     title: "巨視的順序・格子・区間・clippingと純粋性：極限の契約"
   - id: ATG57
     path: textbook/volumes/dream_thater/計算系/ATG/ATG57

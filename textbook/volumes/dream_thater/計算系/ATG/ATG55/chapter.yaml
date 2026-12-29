@@ -1,0 +1,15 @@
+id: "ATG55"
+title: "積への射影、部分群と商：測定値の保存・変化"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG54","ATG53","ATG51","ATG48"]
+official_scope: []
+learning_objectives: ["積への距離射影の構成と全長保存を示す","商読み取りに沿う段階分解の収束と長さ配分を導く","キャップ付き段階分解の代表元独立性と欠損・変位比較を説明する","比較器の二出力の長さとキャップを計算する"]
+definitions: [{"id":"ATG55-DEF-01","name":"部分群と商への段階分解"}]
+theorems: [{"id":"ATG55-PROP-01","name":"積状態への射影"},{"id":"ATG55-PROP-02","name":"段階分解の収束と長さ"},{"id":"ATG55-THM-01","name":"キャップ付き段階分解"},{"id":"ATG55-PROP-03","name":"比較器の長さとキャップ"}]
+canonical_examples: ["二ビット積の段階分解","非分裂な商の代表元変更","同型アンカーの比較"]
+problem_patterns: ["ATG55-A01","ATG55-A02","ATG55-A03","ATG55-A04","ATG55-B01","ATG55-B02","ATG55-B03","ATG55-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":5}

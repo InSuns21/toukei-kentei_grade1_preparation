@@ -55,3 +55,5 @@
 52. [ATG52 軌道のエネルギー密度と有理型輸送上界：局所から大域へ](textbook/volumes/dream_thater/計算系/ATG/ATG52/index.md)
 53. [ATG53 有限群上の測定：安定化、積のテスト、anchor lineの読み取り](textbook/volumes/dream_thater/計算系/ATG/ATG53/index.md)
 54. [ATG54 エントロピーと矢印：温度・shear変位の評価](textbook/volumes/dream_thater/計算系/ATG/ATG54/index.md)
+55. [ATG55 積への射影、部分群と商：測定値の保存・変化](textbook/volumes/dream_thater/計算系/ATG/ATG55/index.md)
+56. [ATG56 巨視的順序・格子・区間・clippingと純粋性：極限の契約](textbook/volumes/dream_thater/計算系/ATG/ATG56/index.md)
