@@ -19,7 +19,7 @@ $L/F$ を [有限Galois拡大](../../FLD/FLD4/index.md#def-fld4-finite-galois) �
 <!-- formal-statement-start -->
 > **定義（有限群の複素群環）**  
 > 有限群 $G$ に対して複素ベクトル空間 $\mathbb C[G]$ を、形式的な基底 $[g]$（$g\in G$）の張る空間とする。積を
- 
+
 $$
 \left(\sum_g a_g[g]\right)\left(\sum_h b_h[h]\right)
 =\sum_{g,h}a_gb_h[gh]
@@ -30,7 +30,7 @@ $$
 
 <!-- definition-example-start: def-sac4-group-algebra -->
 **定義の確認**。$G=\{e,s\}$、$s^2=e$ の場合
- 
+
 $$
 (a[e]+b[s])(c[e]+d[s])
 =(ac+bd)[e]+(ad+bc)[s].
@@ -46,7 +46,7 @@ $$
 異なる既約成分を分離するには、群上の関数として行列の一つ一つの成分を比較します。$\widehat G$ を同値でない既約複素表現から一つずつ取った代表系とし、$d_\rho=\dim V_\rho$ とします。各代表の正規直交基底を固定します。
 
 まず代表系が有限であることを証明できます。$\mathbb C[G]$ に $h[g]=[hg]$ で作用させたものは有限次元の表現です。任意の既約表現 $\rho$ と非零 $v\in V_\rho$ について
- 
+
 $$
 T_v:\mathbb C[G]\to V_\rho,\qquad
 \sum_g a_g[g]\mapsto\sum_g a_g\rho(g)v
@@ -61,7 +61,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（有限群の既約行列要素の直交関係）**  
 > 有限群 $G$ の互いに同値でない既約ユニタリ複素表現の代表系を $\widehat G$ とし、正規直交基底を選ぶ。$\rho,\sigma\in\widehat G$ に対し、各行列要素は
- 
+
 $$
 \frac1N\sum_{g\in G}\rho(g)_{ij}\overline{\sigma(g)_{kl}}
 =\begin{cases}
@@ -87,21 +87,21 @@ S(A)=\frac1N\sum_g\rho(g)A\sigma(g)^{-1}
 $$
 
 を取ります。$h\in G$ について
- 
+
 $$
 \rho(h)S(A)\sigma(h)^{-1}
 =\frac1N\sum_g\rho(hg)A\sigma(hg)^{-1}=S(A).
 $$
 
 左乗法 $g\mapsto hg$ は全単射です。右から $\sigma(h)$ を掛ければ $\rho(h)S(A)=S(A)\sigma(h)$。従って $S(A)$ は [絡作用素](../../LREP/LREP1/index.md#def-lrep1-intertwiner) です。[Schurの補題](../../LREP/LREP2/index.md#thm-lrep2-schur) により異なる代表なら零で、同じ代表なら $S(A)=cI_{d_\rho}$ です。同じ場合はトレースの巡回性により
- 
+
 $$
 d_\rho c=\operatorname{tr}S(A)
 =\frac1N\sum_g\operatorname{tr}A=\operatorname{tr}A.
 $$
 
 ここで $A$ を行 $j$、列 $l$ の成分だけが1の行列に選びます。このとき $S(A)$ の行 $i$、列 $k$ の成分は
- 
+
 $$
 \frac1N\sum_g\rho(g)_{ij}\sigma(g)^{-1}_{lk}
 =\frac1N\sum_g\rho(g)_{ij}\overline{\sigma(g)_{kl}}.
@@ -117,7 +117,7 @@ $G=C_2$ なら二つの一次元表現の積の平均は $(1+(-1))/2=0$、各自
 各表現の行列の対角成分を全部足した値 $\chi_\rho(g)=\operatorname{tr}\rho(g)$ を指標とします。トレースは基底変換で変わらないため、指標は表現の同値類にのみ依存します。また $\rho(hgh^{-1})$ は $\rho(g)$ の共役行列なので $\chi_\rho(hgh^{-1})=\chi_\rho(g)$ です。このような関数は共役類上で一定です。
 
 行列要素の直交式で対角成分を足すと
- 
+
 $$
 \frac1N\sum_g\chi_\rho(g)\overline{\chi_\sigma(g)}
 =\delta_{\rho\sigma}.
@@ -130,13 +130,13 @@ $$
 <!-- formal-statement-start -->
 > **定理（複素群環の既約行列環分解）**  
 > $G$ を位数 $N$ の有限群とし、$\widehat G$ を同値でない既約複素表現の代表系とする。$d_\rho=\dim V_\rho$ とおくと
- 
+
 $$
 \sum_{\rho\in\widehat G}d_\rho^2=N.
 $$
 
 > さらに線形写像
- 
+
 $$
 \Phi:\mathbb C[G]\longrightarrow
 \bigoplus_{\rho\in\widehat G}\operatorname{End}_{\mathbb C}(V_\rho),
@@ -155,7 +155,7 @@ $$
 ### 証明
 
 左正則表現 $\lambda(g)[h]=[gh]$ の行列は基底の置換です。$gh=h$ は $g=e$ と同値なので
- 
+
 $$
 \chi_\lambda(e)=N,\qquad \chi_\lambda(g)=0\quad(g\ne e).
 $$
@@ -183,7 +183,7 @@ $C_2$ では $a[e]+b[s]$ が $(a+b,a-b)$ に移ります。逆は第一・第二
 <!-- formal-statement-start -->
 > **定義（有限群Fourier行列）**  
 > 位数 $N$ の有限群 $G$ と既約ユニタリ複素表現 $\rho$ に対し、関数 $u:G\to\mathbb C$ の Fourier行列を
- 
+
 $$
 \widehat u(\rho)=\frac1N\sum_{g\in G}u(g)\rho(g)^{-1}
 $$
@@ -196,7 +196,7 @@ $$
 <!-- definition-example-end -->
 
 $\rho(g)^{-1}=\rho(g)^*$ だから、行 $j$、列 $i$ の成分は
- 
+
 $$
 \widehat u(\rho)_{ji}
 =\frac1N\sum_g u(g)\overline{\rho(g)_{ij}}.
@@ -209,7 +209,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（有限群Fourier反転とPlancherel等式）**  
 > $G$ を位数 $N$ の有限群、$\widehat G$ を既約ユニタリ複素表現の代表系とする。任意の $u:G\to\mathbb C$ に対して
- 
+
 $$
 u(g)=\sum_{\rho\in\widehat G}d_\rho
 \operatorname{tr}(\widehat u(\rho)\rho(g)),
@@ -232,20 +232,20 @@ $$
 ### 証明
 
 関数空間に $\langle u,v\rangle=N^{-1}\sum_g u(g)\overline{v(g)}$ と、第一変数に線形な内積を置きます。[行列要素の直交関係](#thm-sac4-matrix-orthogonality) によって
- 
+
 $$
 \varphi_{\rho,ij}(g)=\sqrt{d_\rho}\rho(g)_{ij}
 $$
 
 は正規直交系です。[複素群環の既約行列環分解](#thm-sac4-group-algebra-decomposition) で示した次元等式から要素数は $N$。よって関数空間全体の基底です。展開係数は
- 
+
 $$
 \langle u,\varphi_{\rho,ij}\rangle
 =\sqrt{d_\rho}\widehat u(\rho)_{ji}.
 $$
 
 基底展開を代入すると
- 
+
 $$
 \begin{aligned}
 u(g)&=\sum_{\rho,i,j}
@@ -256,7 +256,7 @@ d_\rho\widehat u(\rho)_{ji}\rho(g)_{ij}\\
 $$
 
 最後の等式はトレースを対角成分の和として展開したものです。正規直交基底でノルム平方を取ると異なる基底の交差項は零になるため
- 
+
 $$
 \|u\|^2
 =\sum_{\rho,i,j}|\langle u,\varphi_{\rho,ij}\rangle|^2
@@ -271,7 +271,7 @@ $$
 ## 5. 左右の順序とGalois層の変更
 
 $u*v$ を、平均を使った積
- 
+
 $$
 (u*v)(g)=\frac1N\sum_h u(h)v(h^{-1}g)
 $$
@@ -282,8 +282,14 @@ $$
 
 <!-- formal-statement-start -->
 > **命題（有限群Fourier行列の積と移動）**  
-> 有限群 $G$ 上の関数 $u,v$ に対し上の平均付き積を用いる。また $a\in G$ について左移動を $(L_a u)(g)=u(a^{-1}g)$、右移動を $(R_a u)(g)=u(ga)$ とする。任意の既約ユニタリ表現 $\rho$ に対し
- 
+> 有限群 $G$ 上の関数 $u,v:G\to\mathbb C$ に対し、積を
+
+$
+(u*v)(g)=\frac1{|G|}\sum_h u(h)v(h^{-1}g)
+$
+
+> と定める。また $a\in G$ について左移動を $(L_a u)(g)=u(a^{-1}g)$、右移動を $(R_a u)(g)=u(ga)$ とする。任意の既約ユニタリ表現 $\rho$ に対し
+
 $$
 \widehat{u*v}(\rho)=\widehat v(\rho)\widehat u(\rho),
 $$
@@ -303,7 +309,7 @@ $$
 ### 証明
 
 [有限群Fourier行列](#def-sac4-finite-fourier) の定義へ代入し、固定した $h$ ごとに $k=h^{-1}g$ とします。すると
- 
+
 $$
 \begin{aligned}
 \widehat{u*v}(\rho)
@@ -315,13 +321,13 @@ u(h)v(k)\rho(hk)^{-1}\\
 $$
 
 全て有限和であり、二重和を分離できます。左移動では $g=ak$ と置けば
- 
+
 $$
 \widehat{L_a u}(\rho)=\frac1N\sum_k u(k)\rho(k)^{-1}\rho(a)^{-1}.
 $$
 
 右移動では $k=ga$、すなわち $g=ka^{-1}$ なので
- 
+
 $$
 \widehat{R_a u}(\rho)=\frac1N\sum_k u(k)\rho(a)\rho(k)^{-1}.
 $$
@@ -338,7 +344,7 @@ $$
 <!-- formal-statement-start -->
 > **命題（有限群の商に沿うFourier行列）**  
 > $q:G'\to G$ を有限群の全射準同型、$J=\ker q$ とする。$u:G\to\mathbb C$、$u'=u\circ q$ とする。$G'$ の既約ユニタリ表現 $\pi$ が $J$ 上自明なら、商の表現 $\rho$ を $\pi=\rho\circ q$ により定めると
- 
+
 $$
 \widehat {u'}(\pi)=\widehat u(\rho).
 $$
@@ -362,7 +368,7 @@ $$
 が全ての $a\in G'$ で成立します。従って固定空間は $G'$ 不変であり、既約性から零または全空間。後者の場合は $\pi|_J$ が自明で、前者の場合は $P_J=0$ です。
 
 各 $g\in G$ に対し代表 $a_g\in G'$ を選ぶと、逆像は $a_gJ$ です。全射なので $|G'|=|G||J|$。従って
- 
+
 $$
 \begin{aligned}
 \widehat{u'}(\pi)
@@ -387,14 +393,14 @@ F_\rho(s;h)=\int_{\mathbb R}e^{(s-1/2)x}
 $$
 
 と置くと、有限群の部分を代入して
- 
+
 $$
 F_\rho(s;h)=\frac1N\sum_g
 \int_{\mathbb R} e^{(s-1/2)x}h(x,g)\rho(g)^{-1}\,dx.
 $$
 
 $s=1/2+iy$（$y\in\mathbb R$）では指数が $e^{iyx}$ になります。もし $h(x,g)=a(x)u(g)$ なら
- 
+
 $$
 F_\rho(1/2+iy;h)
 =\left(\int_{\mathbb R}e^{iyx}a(x)\,dx\right)\widehat u(\rho).
@@ -426,7 +432,7 @@ $C_3=\langle r\mid r^3=e\rangle$ と $\omega=e^{2\pi i/3}$ に対し、三つの
 
 <!-- solution-start -->
 **詳細解答。** $\omega^3=1$ なので群の関係を保ちます。一つずつ次元1で既約です。指標の積の平均は
- 
+
 $$
 \frac13\sum_{m=0}^2\omega^{(j-k)m}.
 $$
@@ -442,7 +448,7 @@ $C_4\to C_2$ を生成元を生成元へ送る全射とする。$C_2$ 上の関�
 - ID: SAC4-A3
 
 <!-- solution-start -->
-**詳細解答。** 元の自明成分は $(2-2)/2=0$、符号成分は $(2+2)/2=2$。$C_4$ の一次元表現 $\pi_k(r)=i^k$ は核の生成元 $r^2$ を $(-1)^k$ に送ります。[商に沿うFourier行列](#prop-sac4-fourier-inflation) により奇数 $k$ は零。$k=0$ は自明成分、$k=2$ は符号成分に対応するので $(0,0,2,0)$ です。
+**詳細解答。** 元の自明成分は $(2-2)/2=0$、符号成分は $(2+2)/2=2$。$C_4$ の一次元表現 $\pi_k(r)=i^k$（$k=0,1,2,3$）は互いに異なり、平方和が4なので [群環の既約分解](#thm-sac4-group-algebra-decomposition) によりこれで全てです。各表現は核の生成元 $r^2$ を $(-1)^k$ に送ります。[商に沿うFourier行列](#prop-sac4-fourier-inflation) により奇数 $k$ は零。$k=0$ は自明成分、$k=2$ は符号成分に対応するので $(0,0,2,0)$ です。
 <!-- solution-end -->
 
 ### A4. 群環の積
@@ -458,7 +464,7 @@ $C_2$ の群環で $(2[e]+3[s])([e]-[s])$ を求めよ。二つの既約成分�
 
 ### B1. 非可換群での順序
 
-$G=S_3$、$a=(12)$、$b=(23)$ とし、置換の積は右側を先に作用させる。3次元の置換表現の中の平面 $x_1+x_2+x_3=0$ 上の表現 $\rho$ で、集中関数 $\epsilon_a,\epsilon_b$ の積の Fourier行列が逆順の積になることをベクトル $(1,-1,0)$ に作用させて確かめよ。
+$G=S_3$、$a=(12)$、$b=(23)$ とし、置換の積は右側を先に作用させる。$\mathbb C^3$ の置換表現の中の平面 $x_1+x_2+x_3=0$ 上の表現 $\rho$ で、集中関数 $\epsilon_a,\epsilon_b$ の積の Fourier行列が逆順の積になることをベクトル $(1,-1,0)$ に作用させて確かめよ。
 
 - Level: B
 - ID: SAC4-B1
@@ -471,31 +477,31 @@ $G=S_3$、$a=(12)$、$b=(23)$ とし、置換の積は右側を先に作用さ�
 
 ### B2. 非可換群の既約次元
 
-$S_3$ の自明表現、符号表現と、3次元置換表現の和が零の平面上の表現が互いに同値でなく既約であることを示し、全既約表現を確定せよ。
+$S_3$ の自明表現、符号表現と、$\mathbb C^3$ の座標和が零の平面上の表現が互いに同値でなく既約であることを示し、全既約表現を確定せよ。
 
 - Level: B
 - ID: SAC4-B2
 
 <!-- solution-start -->
-**詳細解答。** 自明と符号は互換の値が異なるので同値でない一次元表現です。平面は次元2。もし可約なら不変な一次元部分空間が存在し、その上で二つの互換 $a,b$ がそれぞれ $\pm1$ 倍として作用します。互換は群内で共役なので一次元表現の値は等しく、両方の値が $+1$ なら座標交換に固定され $x_1=x_2=x_3$。和が零だから零ベクトルだけです。両方の値が $-1$ なら $a$ の反固定条件から $x_3=0,x_2=-x_1$、$b$ の反固定条件から $x_1=0,x_3=-x_2$ となり、やはり零だけです。よって平面は既約です。次元2なので一次元の二つとは同値でありません。[群環の既約分解](#thm-sac4-group-algebra-decomposition) の平方和は $1+1+4=6=|S_3|$ なので、以上が全てです。
+**詳細解答。** 符号表現は置換行列の行列式を取った準同型です。自明と符号は互換の値が異なるので同値でない一次元表現です。平面は次元2。もし可約なら不変な一次元部分空間が存在し、その上で二つの互換 $a,b$ がそれぞれ $\pm1$ 倍として作用します。互換は群内で共役なので一次元表現の値は等しく、両方の値が $+1$ なら座標交換に固定され $x_1=x_2=x_3$。和が零だから零ベクトルだけです。両方の値が $-1$ なら $a$ の反固定条件から $x_3=0,x_2=-x_1$、$b$ の反固定条件から $x_1=0,x_3=-x_2$ となり、やはり零だけです。よって平面は既約です。次元2なので一次元の二つとは同値でありません。[群環の既約分解](#thm-sac4-group-algebra-decomposition) の平方和は $1+1+4=6=|S_3|$ なので、以上が全てです。
 <!-- solution-end -->
 
 ### B3. 共役類上の関数
 
-$S_3$ の関数 $u$ が単位元で2、各互換で1、各3-cycleで $-1$ とする。三つの既約成分の Fourier行列を求め、Plancherel等式を検算せよ。
+$S_3$ の関数 $u$ が単位元で2、各互換で1、各3-cycleで $-1$ とする。B2で求めた自明・符号・平面表現の三つの既約成分の Fourier行列を求め、Plancherel等式を検算せよ。
 
 - Level: B
 - ID: SAC4-B3
 
 <!-- solution-start -->
 **詳細解答。** $u$ は共役類上で一定です。$\rho(a)\widehat u(\rho)\rho(a)^{-1}$ の和で $g\mapsto aga^{-1}$ と置換すれば $\widehat u(\rho)$ に等しくなるため、[Schurの補題](../../LREP/LREP2/index.md#thm-lrep2-schur) より各行列は $c_\rho I$ です。トレースを取ると
- 
+
 $$
 d_\rho c_\rho=\frac16\sum_g u(g)\overline{\chi_\rho(g)}.
 $$
 
 自明指標は $(1,1,1)$、符号指標は $(1,-1,1)$。平面表現では全置換表現のトレース（固定座標数）から定数ベクトルの成分1を引くので $(2,0,-1)$ です。共役類の大きさは $1,3,2$。従って
- 
+
 $$
 c_+=\frac{2+3-2}{6}=\frac12,\qquad
 c_-=\frac{2-3-2}{6}=-\frac12,
@@ -506,7 +512,7 @@ $$
 $$
 
 よって平面成分は $\tfrac12 I_2$ です。関数の平均二乗は $(4+3+2)/6=3/2$。行列側は
- 
+
 $$
 \frac14+\frac14+2\left(2\cdot\frac14\right)=\frac32.
 $$
@@ -523,15 +529,15 @@ $C_4\to C_2$ とし、$C_2$ 上の $u(e)=4,u(s)=2$ を引き戻す。$h(x,g)=e^{
 
 <!-- solution-start -->
 **詳細解答。** 有限群上の行列の各ノルムは有限です。元の関数は非零なので群と実変数を合わせた絶対積分は、指数 $e^{(\operatorname{Re}s-3/2)x}$ の $[0,\infty)$ 上の積分が有限であることと同値です。従って $\operatorname{Re}s<3/2$。この領域では $e^{(s-3/2)T}\to0$ なので
- 
+
 $$
 \int_0^\infty e^{(s-3/2)x}\,dx
 =\lim_{T\to\infty}\frac{e^{(s-3/2)T}-1}{s-3/2}
 =\frac1{3/2-s}.
 $$
 
-元の群上の Fourier成分は $(4+2)/2=3$、$(4-2)/2=1$。[商に沿うFourier行列](#prop-sac4-fourier-inflation) により、$C_4$ では $k=0,2$ がこれらに対応し $k=1,3$ は零です。従って $k=0,1,2,3$ の順に
- 
+$\pi_k(r)=i^k$（$k=0,1,2,3$）は互いに異なる一次元表現で、A3と同じ平方和の確認により全ての既約表現を尽くします。元の群上の Fourier成分は $(4+2)/2=3$、$(4-2)/2=1$。[商に沿うFourier行列](#prop-sac4-fourier-inflation) により、$C_4$ では $k=0,2$ がこれらに対応し $k=1,3$ は零です。従って $k=0,1,2,3$ の順に
+
 $$
 \left(\frac3{3/2-s},0,\frac1{3/2-s},0\right).
 $$
