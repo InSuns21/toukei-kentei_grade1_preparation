@@ -127,7 +127,7 @@ SCH1–20はATGと並行履修可能。周期研究部分はATGの必要結果�
 | 系列 | PLAN | 講数 | 章ID |
 |---|---|---:|---|
 | DIOG | [Diophantine幾何・高さ理論](../plan_done/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md) | 28 | DIOG1–28 |
-| ABC | [abc予想・有効不等式・高次元abc](DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md) | 36 | ABC1–36 |
+| ABC | [abc予想・有効不等式・高次元abc](../plans_progress/DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md)（進行中） | 36 | ABC1–36 |
 | VJT | [Vojta予想・強Bombieri–Lang](DREAM_THEATER_VOJTA_BOMBIERI_LANG_PLAN.md) | 44 | VJT1–44 |
 | ZP | [混合Shimura多様体・有効Zilber–Pink](DREAM_THEATER_ZILBER_PINK_MIXED_SHIMURA_PLAN.md) | 36 | ZP1–36 |
 
