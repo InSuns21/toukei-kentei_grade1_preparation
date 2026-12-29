@@ -17,3 +17,5 @@
 14. [DIFF4D14 SWモジュライのコンパクト性・摂動・正則性](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D14/index.md)
 15. [DIFF4D15 SW不変量・向き・cobordism不変性・b2+とwall crossing](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D15/index.md)
 16. [DIFF4D16 正スカラー曲率とSW消滅・連結和消滅の条件](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D16/index.md)
+17. [DIFF4D17 adjunction inequality・埋込み曲面の種数下界](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D17/index.md)
+18. [DIFF4D18 Kähler曲面・K3・blow-upと基本類の例（HOD1等を再利用）](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D18/index.md)

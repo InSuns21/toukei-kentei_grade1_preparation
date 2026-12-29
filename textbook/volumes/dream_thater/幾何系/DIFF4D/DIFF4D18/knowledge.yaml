@@ -1,0 +1,31 @@
+chapter: DIFF4D18
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D17","DIFF4D16","DIFF4D15","DIFF4D13","HOD1-13","KAH1-12","CAG1-11","CAG1-12"]
+forward_references: []
+concepts:
+  - id: diff4d.sw-kahler-canonical-basic
+    name: "Kähler標準類のSW非零性"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-basic-class","kahler.canonical-bundle","kahler.kahler-structure","hodge.surface-full-intersection-signature"]
+  - id: diff4d.sw-k3-basic-classes
+    name: "K3曲面のSW基本類"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-kahler-canonical-basic","diff4d.sw-expected-dimension"]
+  - id: diff4d.sw-blowup-data
+    name: "一点ブローアップの交叉形式と標準類"
+    kind: proposition
+    introduction: formal
+    requires: ["kahler.canonical-first-chern-sign","diff4d.sw-connected-sum-dimension"]
+  - id: diff4d.sw-simple-type
+    name: "SW単純型"
+    kind: definition
+    introduction: formal
+    requires: ["diff4d.sw-basic-class","diff4d.sw-expected-dimension"]
+  - id: diff4d.sw-blowup-formula
+    name: "単純型のSWブローアップ公式"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-simple-type","diff4d.sw-blowup-data"]
