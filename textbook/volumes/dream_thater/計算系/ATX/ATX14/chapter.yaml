@@ -1,0 +1,15 @@
+id: "ATX14"
+title: "付値体の冪と有限環query"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["冪送信と切断の費用上界を導出する","Vandermonde行列によるtapの復元条件を説明する","持ち上げ補正付きqueryの対称性を構成する","方向別容量の総和と通常値の上下界を証明する"]
+definitions: [{"id":"ATX14-DEF-01","name":"冪の送信とscore"},{"id":"ATX14-DEF-02","name":"冪の送信費用関数"},{"id":"ATX14-DEF-03","name":"持ち上げ補正付き冪query"}]
+theorems: [{"id":"ATX14-LEM-01","name":"冪の送信・切断・tapの復元"},{"id":"ATX14-LEM-02","name":"queryの対称性と補正費用"},{"id":"ATX14-PROP-01","name":"円周上の容量総和と通常値の復元"}]
+canonical_examples: ["5進冪の送信","法5の持ち上げ補正","有限環の円周容量"]
+problem_patterns: ["ATX14-A01","ATX14-A02","ATX14-A03","ATX14-A04","ATX14-B01","ATX14-B02","ATX14-B03","ATX14-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":20,"exercises":8,"review":5}
