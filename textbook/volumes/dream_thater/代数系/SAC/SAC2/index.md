@@ -19,9 +19,9 @@ $$
 
 $u(0)=v(0)=0$ とし、$v-u=t^m w$（$m\ge1$、$w$ は単元）と書ける場合は
 
-$
+$$
 R/(v-u)=R/(t^m)
-$
+$$
 
 です。
 
@@ -91,7 +91,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-sac2-two-element-koszul -->
-**定義の確認。** $A=k[x,t]$、$f=x,g=t$ なら $c\mapsto(-tc,xc)$、$(a,b)\mapsto xa+tb$ です。合成は $-xtc+txc=0$ です。一般の可換環でも $-fgc+gfc=0$ なので、複体の条件を満たします。末尾の商は $A/(x,t)=k$ となります。
+**定義の確認**。 $A=k[x,t]$、$f=x,g=t$ なら $c\mapsto(-tc,xc)$、$(a,b)\mapsto xa+tb$ です。合成は $-xtc+txc=0$ です。一般の可換環でも $-fgc+gfc=0$ なので、複体の条件を満たします。末尾の商は $A/(x,t)=k$ となります。
 <!-- definition-example-end -->
 
 [コホモロジーの定義](../../../基礎論系/CATB/CATB7-01/index.md#def-catb7-01-cohomology) に従うと、
@@ -139,16 +139,16 @@ $f$ の非零因子性から $a=-gc$。よって $(a,b)=(-gc,fc)=d^{-2}(c)$ で�
 
 実際、
 
-$
+$$
 M'\to M\to M''\to0
-$
+$$
 
 が完全なら、$M''$ は像で割った商です。テンソル積の双線形関係により
 
-$
+$$
 M''\otimes_A N\simeq
 (M\otimes_A N)/\operatorname{im}(M'\otimes_A N\to M\otimes_A N).
-$
+$$
 
 これが右完全性を表します。
 
@@ -332,18 +332,18 @@ $A=k[t]$、$f=g=t$ とする。Koszul複体の全コホモロジーを求め、�
 
 $d^{-1}(a,b)=t(a+b)$ の核と前の微分の像は
 
-$
+$$
 \begin{aligned}
 \ker d^{-1}&=\{(a,-a):a\in A\},\\
 \operatorname{im}d^{-2}&=\{(-tc,tc):c\in A\}.
 \end{aligned}
-$
+$$
 
 核を $A$ と同一視する写像 $(a,-a)\mapsto a$ の下で像は $tA$ に対応します。従って
 
-$
+$$
 H^{-1}\simeq A/(t),\qquad H^0=A/(t,t)=A/(t).
-$
+$$
 
 $A/(f)=A/(t)$ 上で $g$ は零として作用するため、[正則列](../../CYC/CYC7/index.md#def-cyc7-regular-sequence) の第二の単射性が失われました。
 <!-- solution-end -->
