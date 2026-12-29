@@ -2,7 +2,7 @@ id: ABC3
 title: "Mason–Stothers定理：標数0の多項式abc、Wronskianと重根、正標数反例"
 volume: foundations
 status: supplementary
-prerequisites: ["ABC2","RNG4"]
+prerequisites: ["ABC2","RNG4","FLD2","FLD3","ODE2"]
 official_scope: []
 learning_objectives:
   - "多項式のradicalを既約因子分解から求められる"
