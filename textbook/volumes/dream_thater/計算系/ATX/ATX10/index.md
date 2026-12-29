@@ -2,22 +2,22 @@
 
 一つのtapは地点によって方向ごとの温度が決まり、その温度は連続的に変化します。左半分では高温、右半分では低温という不連続な読み出しを作るにはどうすればよいでしょうか。前講の証人を使えば、各方向区間だけの読み出しを合わせて一つのプローブにできます。その準備として、補助変数のsectorが区間をまたいでも長さと欠損が加算されることを証明します。
 
-一次資料：[同時アデール比較 D1–D4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3506-L3850)。有限可換群 $X$ と付値付きテンソル汎関数を固定します。方向 $n=n(\theta)$ は縦方向 $e$ に対し $n\cdot e>0$ を満たす単位ベクトルです。sectorはこの開半円内の閉角度区間であり、分割は有限個の正の幅を持つ部分区間による被覆で内部が互いに素なものとします。共有端点は積分値に寄与しません。
+一次資料：[同時アデール比較 D1–D4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3506-L3850)。有限可換群 $X$ と [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) を固定します。[sector](../ATX5/index.md#def-atx5-sector) は縦方向の単位ベクトル $e$ に対し $n\cdot e>0$ を満たす開半円内の正の長さの閉角度区間です。以下、$e=(0,1)$ となる正規直交座標を取り、単位方向を $n=n(\theta)=(\cos\theta,\sin\theta)$ と表します。$\theta$ は積分で動かす角度、地点や $e$ は固定します。分割は有限個の正の幅を持つ部分sectorによる被覆で内部が互いに素なものとします。共有端点は積分値に寄与しません。[錐値](../ATX6/index.md#def-atx6-cone)を $\Pi$、[基準値](../ATX7/index.md#def-atx7-probe-seed-value)を $s$、[長さ](../ATX8/index.md#def-atx8-probe-length)を $\ell=\Pi-s$、[有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)を $D$ と書きます。$q_+=\max(q,0)$ は実数 $q$ の正部分です。
 
 ## 1. portの型だけを狭める
 
-プローブの本体は同じまま、入力に使える値の型だけを狭めます。補助変数まで狭めると、別の読み出しになってしまいます。
+[プローブ](../ATX7/index.md#def-atx7-probe)の本体は同じまま、入力に使える [値の型](../ATX5/index.md#def-atx5-type) だけを狭めます。補助変数まで狭めると、別の読み出しになってしまいます。
 
 <a id="def-atx10-probe-sector-restriction"></a>
 
 <!-- formal-statement-start -->
 > **定義（プローブのsector制限）**
 >
-> 群 $X$、sector $I$ のプローブ $F$ と部分sector $J\subseteq I$ に対し、portのsectorだけを $J$ に変更したプローブを $F|_J$ とする。本体と全補助変数のsectorは変えない。
+> 群 $X$、sector $I$ のプローブ $F$ と部分sector $J\subseteq I$ に対し、portのsectorだけを $J$ に変更したプローブを $F|_J$ とする。本体と全補助変数のsectorは変えない。ここで $J$ も正の幅を持つsectorとする。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx10-probe-sector-restriction -->
-**定義の確認**。$I=[\pi/3,2\pi/3]$、$J=[\pi/3,\pi/2]$ とし、本体 $[y]_a[x-y]_b$ で $x,y$ がもともと型 $I$ とします。制限後は $x$ の型だけ $J$ です。$y$ は型 $I$ のままで、出力 $x-y$ も型 $I$ として扱えます。ラベルから $y,x-y$、従って $x$ を復元でき、全割当ての平行移動、符号反転、二コピーの加算も本体を変更していないので保たれます。
+**定義の確認**。$I=[\pi/3,2\pi/3]$、$J=[\pi/3,\pi/2]$ とし、本体 $[y]_a[x-y]_b$ で $x,y$ がもともと型 $I$ とします。制限後は $x$ の型だけ $J$ です。$y$ は型 $I$ のままで、出力 $x-y$ も型 $I$ として扱えます。ラベル $(u,v)=(y,x-y)$ から $y=u,x=u+v$ を復元でき、各項は非零です。全割当ての平行移動、符号反転、二コピーの加算は [複合プローブの定義例](../ATX9/index.md#def-atx9-compound-probe) の基底置換をそのまま使えます。これらの整操作はsectorではなく群と本体の因子に作用するため、制限後も保たれます。
 <!-- definition-example-end -->
 
 <a id="prop-atx10-probe-restriction-contraction"></a>
@@ -48,7 +48,7 @@ $$
 
 ## 2. 平行移動の欠損はtapと同じになる
 
-プローブ全体の地点にベクトル $v$ を足したものを $F+v$ と書きます。二つのプローブを同時に移動しても有向欠損は変わりません。これは [長さの移動則](../ATX8/index.md#def-atx8-probe-length) で共通の移動項が相殺されるからです。次に片方だけを動かす欠損を求めます。
+プローブ全体の地点にベクトル $v$ を足したものを $F+v$ と書きます。二つのプローブを同時に移動しても有向欠損は変わりません。これは [長さの移動則](../ATX8/index.md#def-atx8-probe-length) で共通の移動項 $W_I(v)\ln|X|$ が相殺されるからです。$W_I(v)$ は [一点のsector幅](../ATX5/index.md#def-atx5-sector) です。次に片方だけを動かす欠損を求めます。
 
 <a id="lem-atx10-probe-translation-defect"></a>
 
@@ -71,7 +71,19 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$u_F(v)=D(F+v\mid F)$ とします。付着後の錐値は $v$ の凸関数、移動した補助変数の基準値はアフィン関数です。[錐値の基本性質](../ATX6/index.md#prop-atx6-existence)と欠損の式から $u_F$ は凸です。また $u_F(0)=0$ です。
+$u_F(v)=D(F+v\mid F)$ とします。[有向欠損の展開](../ATX8/index.md#def-atx8-probe-joint-defect) により
+
+$$
+u_F(v)=\Pi(F\vee(F+v))-\Pi(F)-s(F+v).
+$$
+
+$F+v$ の補助変数を $y_i$、その群を $Y_i$、sectorを $I_i$ とすると、[錐値の基本性質](../ATX6/index.md#prop-atx6-existence)から
+
+$$
+s(F+v)=s(F)+\sum_i W_{I_i}(v)\ln|Y_i|.
+$$
+
+第一項の錐値は移動する因子の配置 $v$ の凸関数、最後の基準値はアフィン関数です。従って $u_F$ は凸です。また $u_F(0)=0$ です。
 
 [有向欠損の三角不等式](../ATX8/index.md#prop-atx8-probe-order-metric)を $F,F+v,F+v+w$ に使い、共通移動で欠損が不変なことから
 
@@ -167,7 +179,13 @@ $$
 \frac{\ln|X|}{2}\int_K(n\cdot(b-a-tv))_+\,d\theta.
 $$
 
-ここで被積分関数は $\|b-a\|$ 以下です。端点以外では $n\cdot v>0$ なので $t\to\infty$ で0になります。例えば共通端点から角度幅 $\epsilon$ の区間では積分は $\epsilon\|b-a\|$ 以下、残りの閉区間では $n\cdot v$ の正の最小値があるので十分大きな $t$ で被積分関数が全て0です。$\epsilon$ を任意に小さくできるので誤差は0へ収束します。
+ここで $a,b$ は上下のscalar tapの地点ベクトルです。$K$ では $n\cdot v\ge0$ なので、単位ベクトル $n$ について
+
+$$
+0\le(n\cdot(b-a-tv))_+\le(n\cdot(b-a))_+\le\|b-a\|.
+$$
+
+従って被積分関数は $t\ge0$ に共通の上界を持ちます。端点以外では $n\cdot v>0$ なので $t\to\infty$ で0になります。例えば共通端点から角度幅 $\epsilon$ の区間では積分は $\epsilon\|b-a\|$ 以下、残りの閉区間では $n\cdot v$ の正の最小値があるので十分大きな $t$ で被積分関数が全て0です。$\epsilon$ を任意に小さくできるので誤差は0へ収束します。
 
 二段の下界を足して極限を取ると
 
@@ -270,7 +288,13 @@ $$
 \Pi(F)=\sum_J\Pi(G_J)+\ell(T_b).
 $$
 
-零portでは $T_b(-\sum_Jy_J)$ が残ります。全 $y_J$ の地点 $b$ でのtapを用意すれば、その和の負号付きtapを同じ地点で局所計算できます。元の因子を保持する写像と不要な因子を除く写像を使い、[context本体の変換](../ATX6/index.md#lem-atx6-convert) により零portの錐値はそれぞれの $G_J$ に $T_b$ を結合した独立積の錐値以下です。従って
+零portでは $T_b(-\sum_Jy_J)$ が残ります。全 $y_J$ の地点 $b$ でのtapを用意すれば、その和の負号付きtapを同じ地点で局所計算できます。具体的には地点 $b$ で、全ての添字 $u_J=y_J$ に対して基底写像
+
+$$
+\bigotimes_J[u_J]_b\longmapsto\Bigl[-\sum_J u_J\Bigr]_b
+$$
+
+を作用させます。各入力基底は一つの出力基底へ写るので、行列の成分は0,1です。$G_J$ の本体因子には恒等写像を施し、変数とsectorは変えません。これは [同時整制限](../ATX5/index.md#def-atx5-restriction) であり、[錐値の整制限による非増加性](../ATX6/index.md#prop-atx6-existence) により零portの錐値はそれぞれの $G_J$ に $T_b|_J$ を結合した独立積の錐値以下です。従って
 
 $$
 s(F)\le\sum_J\Pi(G_J\vee T_b|_J)
@@ -294,7 +318,7 @@ $$
 
 ## 5. 区間ごとの温度を指定する
 
-地点 $a$ の方向温度は $(n\cdot a)/(n\cdot e)$ です。これを積分の変数として使いやすくするため、分母を方向の重みに吸収します。
+地点 $a$ の [方向温度](../ATX5/index.md#def-atx5-sector) は $(n\cdot a)/(n\cdot e)$ です。これを積分の変数として使いやすくするため、分母を方向の重みに吸収します。
 
 <a id="def-atx10-probe-angular-mass"></a>
 
@@ -319,7 +343,7 @@ $$
 **定義の確認**。$e=(0,1)$、$n=(\cos\theta,\sin\theta)$ とすると $n'=(\cot\theta,1)$ で $n'\cdot e=1$。$I=[\pi/3,2\pi/3]$ の質量は $\frac12[-\cos\theta]_{\pi/3}^{2\pi/3}=1/2$ です。$a=3e$ の温度はどの方向でも3で、tapの長さは $3\omega(I)\ln|X|$ となります。
 <!-- definition-example-end -->
 
-正規化方向は $n'\cdot e=1$ の直線上にあります。この直線の座標を $u=\cot\theta$ とすると任意のアフィン関数 $h(u)=pu+q$ は点 $(p,q)$ の温度です。これを区間ごとに指定して接合します。
+正規化方向は $n'\cdot e=1$ の直線上にあります。この直線の座標を $u=\cot\theta$ とすると $n'=(u,1)$ です。地点 $a=(p,q)$ との内積は $n'\cdot a=pu+q$ なので、任意のアフィン関数（一次式と定数項の和） $h(u)=pu+q$ は点 $(p,q)$ の温度です。$n'$ のプライムは微分ではなく、$n\cdot e$ で割った方向を表します。これを区間ごとに指定して接合します。
 
 <a id="def-atx10-probe-angular-mask"></a>
 
@@ -394,7 +418,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$h$ は有限分割上のアフィン温度で、sectorは開半円内の閉区間なので下に有界です。全温度以下であり、さらに $x$ がtapされている十分低いscalar床を選びます（[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)の前段の低い共通地点の構成）。
+$h$ は有限分割上のアフィン温度で、sectorは開半円内の閉区間なので下に有界です。全温度以下であり、さらに $x$ がtapされている十分低いscalar床を選びます（[低い共通地点での局所計算](../ATX7/index.md#ref-atx7-local-tap-supply)）。
 
 群を明示して $T_X[h]$ と書きます。[床付き引き戻し](../ATX9/index.md#def-atx9-probe-pull) は制限と可換です。マスクが単一tapである片に制限すると、その地点で $x$ から $\alpha_i x$ を局所計算できるので
 
@@ -428,7 +452,7 @@ $I=[\pi/3,2\pi/3]$、$J=[\pi/3,\pi/2]$、$|X|=4$ とします。温度1から3�
 <!-- solution-start -->
 **詳細解答**
 
-角度質量は全体で $1/2$、$J$ で $[-\cos\theta]_{\pi/3}^{\pi/2}/2=1/4$ です。[欠損公式](#lem-atx10-probe-translation-defect) で温度差2を代入し、全体は $\ln4$、$J$ では $\ln4/2$ です。後者は前者以下となります。
+[角度質量](#def-atx10-probe-angular-mass) は全体で $1/2$、$J$ で $[-\cos\theta]_{\pi/3}^{\pi/2}/2=1/4$ です。[欠損公式](#lem-atx10-probe-translation-defect) で温度差2を代入し、全体は $\ln4$、$J$ では $\ln4/2$ です。後者は前者以下となります。
 <!-- solution-end -->
 
 <a id="ex-atx10-a02"></a>
