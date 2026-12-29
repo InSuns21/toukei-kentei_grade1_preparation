@@ -40,6 +40,8 @@ $$
 
 <!-- definition-example-start: def-atg54-entropy -->
 
+**定義の確認**
+
 例えば全体アンカー $c_a$ を取り、$S$ の読み取りと全体の共通積座標を使うと
 
 $$
@@ -132,6 +134,8 @@ $$
 <!-- formal-statement-end -->
 <!-- definition-example-start: def-atg54-defect -->
 
+**定義の確認**
+
 零準同型 $f=0$ なら読み取りの対象は $Y-fX=Y$ なので、任意の積状態における欠損は
 
 $$
@@ -209,6 +213,8 @@ $(Q,Y)$ の分割は $(Z-fX,Y)$ の分割と一致し、$Y$ は他の二成分�
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atg54-caps -->
+
+**定義の確認**
 
 [熱モデルの区間テンプレート定理](../ATG46/index.md#thm-atg46-template)の制御付き操作では、高温のアンカーは低温アンカーを制御できます。従って $c_a$ は $l\le a\le u$ ならキャップ $[l,u]$ を持ちます。例えば温度2のアンカーは、温度1のアンカーを制御し、温度3のアンカーから制御されるので、キャップ $[1,3]$ を持ちます。
 
