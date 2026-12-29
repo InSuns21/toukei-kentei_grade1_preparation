@@ -287,14 +287,14 @@ v((A\wedge T)\vee C)-v(C)
 \end{aligned}
 $$
 
-値を動かす場合は $C$ が $x$ に依存しません。[境界近傍の一様評価](#lem-atg49-collar) の挟み込み距離版から $d_\infty(A,U)\le C_0s$ とし、境界値の挟み込み速度を $V_\infty$ 以下とします。$h=rs$ のとき三角不等式とシフトの定義から
+値を動かす場合は $C$ が $x$ に依存しません。[境界近傍の一様評価](#lem-atg49-collar) の挟み込み距離版から $d_\infty(A,U)\le C_0s$ とし、境界値の挟み込み速度を $V_\infty$ 以下とします。$h=rs$ とします。[挟み込み距離](../ATG47/index.md#def-atg47-interleaving) では互いの包含を合成すればシフト幅が加算されます。従って
 
 $$
 d_\infty(C,U)\le (V_\infty+K)h+C_0s
 =s\{C_0+r(V_\infty+K)\}.
 $$
 
-先に $M>C_0$、次に $K$、最後に十分小さい $r>0$ を選べば、$P=A,C$ のどちらでも $d_\infty(P,U)\le sM$ です。[有界配列の差の評価](../ATG47/index.md#prop-atg47-bounded) の本質的上限の公式から $|X_{PU}|\le sM$ がほとんど確実に成立します。従って $s>0$ のもとで折れ点 $z/s$ が積分区間に入り、各実現値 $z$ について
+先に $M>C_0$、次に $K$、最後に十分小さい $r>0$ を選べば、$P=A,C$ のどちらでも $d_\infty(P,U)\le sM$ です。[有界配列の差の評価](../ATG47/index.md#prop-atg47-bounded) を適用します。そこでは $d_\infty(P,U)=\|X_{PU}\|_{L^\infty}$ なので、$|X_{PU}|\le sM$ がほとんど確実に成立します。従って $s>0$ のもとで折れ点 $z/s$ が積分区間に入り、各実現値 $z$ について
 
 $$
 \int_{-M}^M(z-sx)_+dx
