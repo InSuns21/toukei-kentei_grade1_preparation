@@ -6,16 +6,16 @@
 
 ## 1. 定数と指数をどの順で選ぶか
 
-以後、$T$ は [原始abc三つ組](../ABC1/index.md#def-abc1-triple) 全体の集合とし、$t=(a,b,c)\in T$ に対して $R(t)=\operatorname{rad}(abc)$、$c(t)=c$ とします。[和の条件と互いに素な条件](../ABC1/index.md#prop-abc1-pairwise)により $R(t)\ge2$ です。
+以後、$T$ は [原始abc三つ組](../ABC1/index.md#def-abc1-triple) 全体の集合とし、$t=(a,b,c)\in T$ に対して [radical](../ABC1/index.md#def-abc1-radical) を $R(t)=\operatorname{rad}(abc)$、$c(t)=c$ とします。[和の条件と互いに素な条件](../ABC1/index.md#prop-abc1-pairwise)により $R(t)\ge2$ です。
 
 たとえば $(3,125,128)$ で指数 $1+\varepsilon=3/2$ を選ぶなら $128<30^{3/2}$ ですが、指数を $1+1/10$ とすればその組にはより大きい乗数が必要です。一つの組を見てから定数を決めるのではなく、指数を指定した後、すべての組に共通する正の定数があるかを問います。
 
-<a id="ref-abc2-classical-abc"></a>
+<a id="def-abc2-classical-abc"></a>
 
 <!-- formal-statement-start -->
-> **原理（古典的abcの主張）**
+> **定義（古典的abcの主張）**
 >
-> 任意の実数 $\varepsilon>0$ に対し、正の実定数 $K_\varepsilon$ が存在し、すべての原始abc三つ組 $(a,b,c)$ について
+> 古典的abcの主張とは、次の命題を指す。任意の実数 $\varepsilon>0$ に対し、正の実定数 $K_\varepsilon$ が存在し、すべての原始abc三つ組 $(a,b,c)$ について
 >
 $$
 c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}
@@ -61,7 +61,7 @@ $$
 <!-- formal-statement-start -->
 > **定理（abcの三つの同値な形式）**
 >
-> 次の主張は互いに同値である。
+> 原始abc三つ組全体を $T$ とし、各組 $t=(a,b,c)$ に対し $R(t)=\operatorname{rad}(abc)$、$c(t)=c$ とする。次の主張は互いに同値である。
 >
 > 1. 任意の実数 $\varepsilon>0$ に対して $K_\varepsilon>0$ が存在し、全ての $t\in T$ で $c(t)\le K_\varepsilon R(t)^{1+\varepsilon}$ が成立する。
 > 2. 任意の実数 $\varepsilon>0$ に対して $E_\varepsilon$ は有限集合である。
@@ -236,7 +236,7 @@ $R\ge2$ なので $R^{1+\varepsilon_2}>R^{1+\varepsilon_1}$ です。[例外集�
 <!-- solution-start -->
 **詳細解答**
 
-組 $t$ と指数を固定して $K=c(t)/R(t)^{1+\varepsilon}>0$ と置けば、$KR(t)^{1+\varepsilon}=c(t)$ です。これは組に依存するため、[古典的abcの主張](#ref-abc2-classical-abc)の量化順序とは異なります。
+組 $t$ と指数を固定して $K=c(t)/R(t)^{1+\varepsilon}>0$ と置けば、$KR(t)^{1+\varepsilon}=c(t)$ です。これは組に依存するため、[古典的abcの主張](#def-abc2-classical-abc)の量化順序とは異なります。
 <!-- solution-end -->
 
 
