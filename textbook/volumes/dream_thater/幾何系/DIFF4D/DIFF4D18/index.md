@@ -83,7 +83,7 @@ $$
 
 $K$ を任意のSW基本類とします。単連結なので整数係数の二次コホモロジーはねじれを持ちません（普遍係数定理で $\operatorname{Ext}(H_1,\mathbb Z)=0$）。Spinᶜ構造の線束によるねじりは第一Chern類をその線束の第一Chern類の2倍だけ変化させるので、この場合は第一Chern類で構造を区別できます。
 
-外部入力として、まずTaubesの定理により $b^+>1$ の閉シンプレクティック4多様体では非零のSW不変量を与える構造の期待次元は0です（[Fintushel, Lecture 2, §5, p.14](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）。従ってK3では点挿入が不要な零次元の不変量について議論すれば、前講で定義した全SW基本類を扱えます。
+外部入力として、[Taubesの単純型定理（Fintushel, Lecture 2, §5, p.14）](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf) を用います。この定理は $b^+>1$ の閉シンプレクティック4多様体では非零のSW不変量を与える構造の期待次元が0であることを保証します。従ってK3では点挿入が不要な零次元の不変量について議論すれば、前講で定義した全SW基本類を扱えます。
 
 次にTaubesのSWと正則曲線の対応（[Stipsicz, Theorem 2.4, p.177](https://msp.org/gtm/2015/19-1/gtm-v19-n1-p07-s.pdf)）を用います。基本類 $K$ について、その対応する曲線のPoincaré双対は自然なSpinᶜ構造との差の半分です。この曲面では自然な構造のChern類が0なので、整数類 $a$ に対して $K=2a$ と書けます。曲線の双対類が $a=K/2$ です。非零の類なら、一般的な適合概複素構造 $J$ に関する非空の擬正則曲線の正の重み付き和で表され、そのシンプレクティック面積は正です。従って
 
@@ -329,7 +329,7 @@ $$
 
 [平面曲線の種数](../../../代数系/CAG/CAG1-12/index.md#prop-cag1-12-plane-genus) により $g=(4-1)(4-2)/2=3$。
 
-$X$ は単連結（Lefschetz超平面定理）で、解析的随伴公式により標準束が自明なKähler曲面です。従ってK3であり、[K3曲面のSW基本類](#thm-diff4d18-k3-basic)により $K=0$ が基本類です。第2節の計算から $b^+=3$ です。$A^2=4>0$ なので非ねじれであり、[SW種数下界](../DIFF4D17/index.md#prop-diff4d17-genus-bound) から正種数代表は $g\ge3$ です。
+$X$ は単連結（Lefschetz超平面定理）で、[解析的随伴公式](../../../代数系/CAG/CAG1-11/index.md#thm-cag1-11-analytic-adjunction) に $n=3,d=4$ を代入すると標準束が自明なKähler曲面です。従ってK3であり、[K3曲面のSW基本類](#thm-diff4d18-k3-basic)により $K=0$ が基本類です。第2節の計算から $b^+=3$ です。$A^2=4>0$ なので非ねじれであり、[SW種数下界](../DIFF4D17/index.md#prop-diff4d17-genus-bound) から正種数代表は $g\ge3$ です。
 
 種数0も取っ手追加で排除されます。$C$ 自身が種数3なので最小種数は3です。
 <!-- solution-end -->
