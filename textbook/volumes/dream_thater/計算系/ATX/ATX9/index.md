@@ -205,7 +205,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx9-probe-pull -->
-**定義の確認**。$X=\mathbb Z/6\mathbb Z$、$Y=\mathbb Z/3\mathbb Z$、$\alpha(x)=x\bmod 3$ とします。$F=T_b$、$b\ge a$ はscalar温度とします。本体は $[x]_{ae}[\alpha x]_{be}$ です。$\alpha(0)=\alpha(3)$ ですが床tapは両者を区別し、本体の分離条件が保たれます。型は共通で、平行移動・符号反転・二コピーの加算は準同型性と[複合プローブの構成](#def-atx9-compound-probe)で保証されます。零portでは追加床tapが定数なので $s(\alpha^*F)=s(F)$ です。
+**定義の確認**。$X=\mathbb Z/6\mathbb Z$、$Y=\mathbb Z/3\mathbb Z$、$\alpha(x)=x\bmod 3$ とします。$F=T_b$、$b\ge a$ はscalar温度とします。本体は $[x]_{ae}[\alpha x]_{be}$ です。$\alpha(0)=\alpha(3)$ ですが床tapは両者を区別し、本体の分離条件が保たれます。型は共通で、平行移動・符号反転・二コピーの加算は準同型性と[複合プローブの構成](#def-atx9-compound-probe)で保証されます。一般の $F$ でも、零portでは $\alpha(0)=0$ であり、追加床tap $[0]_{ae}$ は固定基底ベクトルです。固定ベクトルの追加と削除は相互に整なので [錐値の非増加性](../ATX6/index.md#prop-atx6-existence) を両方向に適用でき、$s(\alpha^*F)=s(F)$ です。
 <!-- definition-example-end -->
 
 <a id="prop-atx9-probe-pull-contraction"></a>
@@ -235,7 +235,7 @@ $$
 
 $G\le F$ なら像の読み出しでの含意が元の群でも成立します。結合の供給は二読み出しの供給と同値なので結合も保ちます。床の像は [同地点での局所計算](../ATX7/index.md#ref-atx7-local-tap-supply) で得られ、床の引き戻しは床そのものです。$\beta:Y\to Z$ との合成では中間床 $T_a(\alpha x)$ は $T_a(x)$ から局所計算できるので、$\alpha^*(\beta^*F)=(\beta\alpha)^*F$。恒等写像では床は $F$ により供給されるので恒等です。
 
-$\alpha^*F$ 自身のport $x$ を試験に取ると、$F(\alpha x)$ は出現しています。[有向欠損による増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)により $G(\alpha x)$ の増分は $D(G\mid F)$ 以下です。床の追加費用は0なので左辺の欠損と同じ増分です。ここで $F$ を床、$G$ を元の $F$ とすれば容量不等式を得ます。
+$\alpha^*F$ 自身のport $x$ を試験に取ると、$F(\alpha x)$ は出現しています。[有向欠損による増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)により $G(\alpha x)$ の増分は $D(G\mid F)$ 以下です。床の追加費用は0なので左辺の欠損と同じ増分です。ここで $F$ を床、$G$ を元の $F$ とすれば、[容量の定義](../ATX8/index.md#def-atx8-probe-floor-capacity) により各欠損は対応する容量に等しく、容量不等式を得ます。
 
 また床を $b$ に上げ、$n\cdot(b-a)\ge0$ が全sectorで成立するとします。$b$ でtap済みの引数では、像も $b$ でtap済みです。従って $\alpha_b^*(F\vee T_b)=\alpha_a^*F\vee T_b$ が供給の相互含意から従います。
 <!-- proof-end -->
@@ -317,7 +317,7 @@ $$
 
 床でtapされた $z\in X$ に対する $\alpha^*C$ の証人条件は $B(x),F(\alpha(z-x))$ です。$B(x)$ は床を供給するので $z-x$ も床で計算できます。このとき第二条件は $(\alpha^*F)(z-x)$ と同値です。逆に最大下界の証人は $B(x),(\alpha^*F)(z-x)$ を与えるので $C(\alpha z)$ を供給します。[証人の推論則](#prop-atx9-witness-rules)で両方向を元のcontextへ戻せば第一の等式が成立します。特に $\alpha^*C\le B$ です。
 
-$G\le F$ かつ $\alpha^*G\le B$ なら、$C(y)$ の証人から $G(\alpha x),G(y-\alpha x)$ を供給できます。[加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $G(y)$ を供給し、cutで戻すと $G\le C$。これで最大性が示されました。
+$G\le F$ かつ $\alpha^*G\le B$ なら、$C(y)$ の証人から $G(\alpha x),G(y-\alpha x)$ を供給できます。[加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $G(y)$ を供給し、[cut rule](../ATX7/index.md#lem-atx7-reading-cut) で戻すと $G\le C$。これで最大性が示されました。
 
 自由portでは $y=z+\alpha x$ と置換します。同じsectorの三角変換なので[錐値の不変性](../ATX6/index.md#lem-atx6-reindex)と[錐値の加法性](../ATX6/index.md#prop-atx6-existence)から $\Pi(C)=\Pi(B)+\Pi(F)$ です。零portでは $B(x),F(-\alpha x)$ が残ります。[プローブの符号操作](../ATX7/index.md#def-atx7-probe) と補助変数の符号反転による [三角変換不変性](../ATX6/index.md#lem-atx6-reindex) で $F(\alpha x)$ にできます。$B$ が床を供給するので、床tapの基準値が0であることと [読み出し増分](../ATX7/index.md#def-atx7-reading-increment) の定義から、床を挿入しても錐値は変わりません。よって
 
@@ -358,7 +358,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-任意の $F_0\le U\le V\le F_1$ で区間を三つに分けます。[引き戻しの欠損評価](#prop-atx9-probe-pull-contraction)により各長さ増加は減少するか不変です。三つの損失の和は仮定で0なので各損失は0です。従って任意の中間比較で長さ差が保たれます。任意の二元の結合も区間内にあり、引き戻しは結合を保つので有向欠損も保たれます。欠損0で比較できるため順序を反映し、特に単射です。
+任意の $F_0\le U\le V\le F_1$ で区間を三つに分けます。[引き戻しの欠損評価](#prop-atx9-probe-pull-contraction)により各長さ増加は減少するか不変です。三つの損失の和は仮定で0なので各損失は0です。従って任意の中間比較で長さ差が保たれます。任意の二元の結合も区間内にあり、引き戻しは結合を保つので有向欠損も保たれます。[供給による順序と距離](../ATX8/index.md#prop-atx8-probe-order-metric) により欠損0で比較できるため順序を反映し、特に単射です。
 
 対象区間の $B$ に対し [移送の最大性](#prop-atx9-probe-transfer-maximal) を上界 $F_1$ に適用します。$F_0$ は条件 $\alpha^*F_0\le B$ を満たすので $F_0\le C\le F_1$。さらに $\alpha^*C=B\wedge\alpha^*F_1=B$ です。全射な順序同型は最小上界・最大下界を保つので格子同型です。
 <!-- proof-end -->
@@ -396,7 +396,7 @@ $\ell(F)=3,\ell(G)=5,\ell(F\vee G)=7$ のとき最大下界の長さと距離を
 <!-- solution-start -->
 **詳細解答**
 
-[長さの等式](#prop-atx9-probe-modular-lattice)から $\ell(F\wedge G)=3+5-7=1$。欠損は $7-3=4$ と $7-5=2$ なので距離は $6$ です。最大下界との差 $7-1=6$ とも一致します。
+[長さの等式](#prop-atx9-probe-modular-lattice)から $\ell(F\wedge G)=3+5-7=1$。[有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect) は $D(G\mid F)=7-3=4$ と $D(F\mid G)=7-5=2$ なので、[距離](../ATX8/index.md#prop-atx8-probe-order-metric) は $6$ です。最大下界との差 $7-1=6$ とも一致します。
 <!-- solution-end -->
 
 <a id="ex-atx9-a03"></a>
@@ -428,7 +428,7 @@ $X=\mathbb Z/12\mathbb Z$ から $Y=\mathbb Z/4\mathbb Z$ への剰余写像で�
 <!-- solution-start -->
 **詳細解答**
 
-$\alpha x=x$ なので [移送](#def-atx9-probe-transfer) は $\exists x,\ B(x),F(y-x)$ となり、[最大下界](#prop-atx9-probe-modular-lattice)の式と同じです。長さも $\ell(F)-D(F\mid B)=\ell(F)+\ell(B)-\ell(F\vee B)$ です。
+$\alpha x=x$ なので [移送](#def-atx9-probe-transfer) は $\exists x,\ B(x),F(y-x)$ となり、[最大下界](#prop-atx9-probe-modular-lattice)の式と同じです。[有向欠損の定義](../ATX8/index.md#def-atx8-probe-joint-defect) により、$\ell(F)-D(F\mid B)=\ell(F)+\ell(B)-\ell(F\vee B)$ となり、長さも一致します。
 <!-- solution-end -->
 
 <a id="ex-atx9-b01"></a>
