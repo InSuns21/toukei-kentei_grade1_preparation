@@ -1,0 +1,126 @@
+chapter: ATX12
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.tempered-congruence
+    name: "固定床を持つ値と温度合同"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（固定床を持つ値と温度合同）"]
+    requires: ["arithmetic-tensor.limit-reading-supply","arithmetic-tensor.context-value-type","arithmetic-tensor.probe-angular-mask"]
+  - id: arithmetic-tensor.sector-congruence
+    name: "sector上の合同と透明性"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sector上の合同と透明性）"]
+    requires: ["arithmetic-tensor.tempered-congruence","arithmetic-tensor.probe-angular-mask"]
+  - id: arithmetic-tensor.sector-congruence-rules
+    name: "sector合同の計算則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（sector合同の計算則）"]
+    requires: ["arithmetic-tensor.sector-congruence","arithmetic-tensor.probe-mask-calculus","arithmetic-tensor.probe-mask-homomorphisms","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.sector-fragment
+    name: "sector断片（fragment）"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sector断片（fragment））"]
+    requires: ["arithmetic-tensor.sector-congruence-rules"]
+  - id: arithmetic-tensor.bounded-sector-probe
+    name: "固定温度で有界なプローブ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（固定温度で有界なプローブ）"]
+    requires: ["arithmetic-tensor.limit-reading-supply","arithmetic-tensor.probe-floor-capacity"]
+  - id: arithmetic-tensor.sector-fragment-construction
+    name: "sector断片の構成と読み出し"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（sector断片の構成と読み出し）"]
+    requires: ["arithmetic-tensor.sector-fragment","arithmetic-tensor.bounded-sector-probe","arithmetic-tensor.probe-angular-product","arithmetic-tensor.sector-congruence-rules","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.sector-multiplication-gate
+    name: "sector指定乗法gate"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sector指定乗法gate）"]
+    requires: ["arithmetic-tensor.sector-fragment-construction"]
+  - id: arithmetic-tensor.gate-equilibrium-shares
+    name: "gateの均衡と分担率"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（gateの均衡と分担率）"]
+    requires: ["arithmetic-tensor.sector-multiplication-gate","arithmetic-tensor.probe-angular-mass"]
+  - id: arithmetic-tensor.gate-temperature-propagation
+    name: "gateの温度伝播"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（gateの温度伝播）"]
+    requires: ["arithmetic-tensor.gate-equilibrium-shares","arithmetic-tensor.sector-fragment-construction","arithmetic-tensor.probe-mask-calculus"]
+  - id: arithmetic-tensor.sector-terms-circuits
+    name: "sector付き項と回路"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（sector付き項と回路）"]
+    requires: ["arithmetic-tensor.sector-multiplication-gate"]
+  - id: arithmetic-tensor.sector-term-realization
+    name: "項の実現と評価"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（項の実現と評価）"]
+    requires: ["arithmetic-tensor.sector-terms-circuits","arithmetic-tensor.sector-fragment-construction","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.sector-realization-independence
+    name: "回路評価の存在と実現の一致"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（回路評価の存在と実現の一致）"]
+    requires: ["arithmetic-tensor.sector-term-realization","arithmetic-tensor.gate-temperature-propagation","arithmetic-tensor.sector-congruence-rules"]
+  - id: arithmetic-tensor.sector-term-reading
+    name: "有界項読み出しの供給"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（有界項読み出しの供給）"]
+    requires: ["arithmetic-tensor.sector-realization-independence","arithmetic-tensor.bounded-sector-probe"]
+  - id: arithmetic-tensor.sector-term-evaluation-rule
+    name: "項読み出しの評価則"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（項読み出しの評価則）"]
+    requires: ["arithmetic-tensor.sector-term-reading","arithmetic-tensor.sector-realization-independence","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.sector-term-group
+    name: "項の合同と項群"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（項の合同と項群）"]
+    requires: ["arithmetic-tensor.sector-term-evaluation-rule"]
+  - id: arithmetic-tensor.sector-circuit-path-factor
+    name: "回路経路の温度係数"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（回路経路の温度係数）"]
+    requires: ["arithmetic-tensor.gate-equilibrium-shares","arithmetic-tensor.sector-terms-circuits"]
+  - id: arithmetic-tensor.sector-circuit-precision
+    name: "回路の有限温度精度伝播"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（回路の有限温度精度伝播）"]
+    requires: ["arithmetic-tensor.sector-circuit-path-factor","arithmetic-tensor.gate-temperature-propagation","arithmetic-tensor.sector-term-group"]
+  - id: arithmetic-tensor.sector-term-joint-increment
+    name: "項読み出しの結合増分"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（項読み出しの結合増分）"]
+    requires: ["arithmetic-tensor.sector-term-reading","arithmetic-tensor.sector-term-realization","arithmetic-tensor.probe-reading-list"]
+  - id: arithmetic-tensor.sector-term-attachment-rule
+    name: "項読み出しの付着則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（項読み出しの付着則）"]
+    requires: ["arithmetic-tensor.sector-term-joint-increment","arithmetic-tensor.sector-term-evaluation-rule","arithmetic-tensor.limit-probe-calculus","arithmetic-tensor.probe-list-comparison"]
+  - id: arithmetic-tensor.sector-reading-perturbation
+    name: "項読み出し増分の摂動評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（項読み出し増分の摂動評価）"]
+    requires: ["arithmetic-tensor.sector-term-attachment-rule"]

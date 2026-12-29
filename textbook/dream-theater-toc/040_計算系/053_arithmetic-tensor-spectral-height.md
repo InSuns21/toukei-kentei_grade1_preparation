@@ -11,3 +11,5 @@
 8. [ATX8 長さ・欠損・容量](textbook/volumes/dream_thater/計算系/ATX/ATX8/index.md)
 9. [ATX9 証人とmodular格子](textbook/volumes/dream_thater/計算系/ATX/ATX9/index.md)
 10. [ATX10 角度分解と接合](textbook/volumes/dream_thater/計算系/ATX/ATX10/index.md)
+11. [ATX11 消失誤差と極限計算](textbook/volumes/dream_thater/計算系/ATX/ATX11/index.md)
+12. [ATX12 sector指定の回路](textbook/volumes/dream_thater/計算系/ATX/ATX12/index.md)
