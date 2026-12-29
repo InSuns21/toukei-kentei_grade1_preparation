@@ -23,7 +23,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d20-smooth-poincare-claim -->
-**定義の確認**。$M=S^4$ なら $f=g=\operatorname{id}_{S^4}$ がホモトピー同値を与え、同じ恒等写像は微分同相です。従ってこの一つの $M$ では含意が成立します。全称命題は全ての $M$ について要求するので、この例一つでは証明になりません。逆に、仮定を満たしながら結論を満たさない一つの $M$ が得られれば全称命題は否定されます。
+**定義の確認**。標準球面は単位球面として閉有界でコンパクトであり、連結です。境界のない滑らかな4多様体なので対象の条件も満たします。$M=S^4$ なら $f=g=\operatorname{id}_{S^4}$ がホモトピー同値を与え、同じ恒等写像は微分同相です。従ってこの一つの $M$ では含意が成立します。全称命題は全ての $M$ について要求するので、この例一つでは証明になりません。逆に、仮定を満たしながら結論を満たさない一つの $M$ が得られれば全称命題は否定されます。
 <!-- definition-example-end -->
 
 この反例候補はしばしば exotic 4球面と呼ばれます。前講の [exotic R^4](../DIFF4D19/index.md#def-diff4d19-exotic-r4) と異なり、今回は閉多様体が対象です。位相的な一点コンパクト化だけで滑らかな反例が得られるわけではありません。
@@ -67,7 +67,7 @@ b_2^+(M)=b_2^-(M)=0,\qquad
 \sigma(M)=0-0=0.
 $$
 
-滑らかな構造があるため [Kirby–Siebenmann不変量](../../TOP4D/TOP4D3/index.md#def-top4d3-ks)（KS）も零です。これらは標準球面の値と一致します。
+滑らかな構造があるため [Kirby–Siebenmann不変量](../../TOP4D/TOP4D3/index.md#def-top4d3-ks)（KS）も零です。これらは標準球面の値と一致します。次に [SW変形複体](../DIFF4D13/index.md#def-diff4d13-complex) の期待次元を計算します。
 
 <a id="prop-diff4d20-sw-index"></a>
 
