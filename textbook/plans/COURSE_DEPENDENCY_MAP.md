@@ -135,3 +135,12 @@ DIOGは初回実装に着手済み。ABC・VJT・ZPはそれぞれの計画状�
 | AHL 24講 | [AHL](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md) | ANF/ANT・有限群表現→AHL1–3、ATX37/40–45の必要結果→AHL4–8→AHL9–16。別形式版と応用は17–24、ERH/RHP比較は必要章のみ |
 
 旧ATG76講は維持。ERH16–17は任意数体への拡張と剰余体への降下、ATXは後発の同時比較・濾過jet一般理論、AHLはFrobenius相関に固有の応用を担当する。ERH60のfamily 384とAHLのArtin正則性を混同しない。新規3系列は計132講。章単位の実装状態は各manifestで別管理し、既存講数に二重計上しない。
+
+## 総合的算術コホモロジー・強BSD（2026-12-29：192講設計確定）
+
+| 系列 | PLAN | 前提と接続 |
+|---|---|---|
+| SAC 120講 | [SAC1–120](DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md) | AG/CYC/CATB/GCO/ETO/ANF/ANT・ATG/ATX/ERH等の必要結果＋SBSD12–17の算術交点入力→SAC1–16（基盤・正補間）→17–42（構成・RR）→43–70（Galois/Selmer、SBSDのSha有限性を必要箇所で使用）→71–100（相対体積）→101–120（L関数、絶対係数）。 |
+| SBSD 72講 | [SBSD1–72](DREAM_THEATER_STRONG_BSD_PROOF_STUDY_PLAN.md) | BSD/EC/AG/ANF/GCO/ETO/IWA/AFR/DIOG・ATG/ATX/ERHの必要結果→SBSD1–32（family386入力）→SAC1–100を利用するSBSD33–48（Q上強BSD）→SAC101–120を利用するSBSD49–58（一般BSD）→59–70（Artin捻り）→71–72（監査）。 |
+
+SAC I–IIIはSBSD33以降の強BSDを前提としない。SAC IVが楕円曲線版を必要とする場合もSBSD33–48のみ参照し、一般版SBSD49以降への逆依存は禁止。実装時に原典の直接定理・章単位依存を固定する。全系列を一律必修としない。既存BSD20講は変更しない。公開目次・manifestは初回実装時に更新する。
