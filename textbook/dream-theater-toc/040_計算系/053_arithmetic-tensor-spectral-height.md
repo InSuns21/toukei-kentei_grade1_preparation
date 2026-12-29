@@ -13,3 +13,5 @@
 10. [ATX10 角度分解と接合](textbook/volumes/dream_thater/計算系/ATX/ATX10/index.md)
 11. [ATX11 消失誤差と極限計算](textbook/volumes/dream_thater/計算系/ATX/ATX11/index.md)
 12. [ATX12 sector指定の回路](textbook/volumes/dream_thater/計算系/ATX/ATX12/index.md)
+13. [ATX13 移動と整数shadow](textbook/volumes/dream_thater/計算系/ATX/ATX13/index.md)
+14. [ATX14 付値体の冪と有限環query](textbook/volumes/dream_thater/計算系/ATX/ATX14/index.md)
