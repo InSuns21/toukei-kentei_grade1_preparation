@@ -20,7 +20,9 @@ $\Lambda^{0,2}=\overline{K_X}$ です。Hermite計量（第1変数を複素線�
 $$
 \det W^+=\Lambda^{0,0}\otimes\Lambda^{0,2}
 \simeq K_X^{-1}.
-$$その第一Chern類は $-\kappa$、共役Spinᶜ構造では $\kappa$ となります。
+$$
+
+その第一Chern類は $-\kappa$、共役Spinᶜ構造では $\kappa$ となります。
 
 一方、[実二次コホモロジー全体の符号](../../HOD/HOD1-13/index.md#cor-hod1-13-full-signature) は
 
@@ -94,7 +96,9 @@ $$
 $$
 \langle K\smile[\omega],[X]\rangle
 =2\sum_j n_j\int_{C_j}\omega>0.
-$$共役Spinᶜ構造によるSWの符号関係（[Fintushel, Lecture 2, §4, p.13](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）により $-K$ も基本類です。同じ議論で $-K$ の $\omega$ との積も正ですが、
+$$
+
+共役Spinᶜ構造によるSWの符号関係（[Fintushel, Lecture 2, §4, p.13](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）により $-K$ も基本類です。同じ議論で $-K$ の $\omega$ との積も正ですが、
 
 $$
 \langle(-K)\smile[\omega],[X]\rangle
@@ -176,7 +180,9 @@ $$
 
 $$
 \sigma(\widetilde X)=\sigma(X)-1.
-$$特に $b^+$ は変わりません。
+$$
+
+特に $b^+$ は変わりません。
 
 標準束を局所座標で計算します。最初のチャートの独立変数は $(x,t)$ です。$z=x,w=xt$ の全微分（ここで $d$ は外微分）を積の法則で計算すると $dz=dx,dw=t\,dx+x\,dt$ です。従って
 
