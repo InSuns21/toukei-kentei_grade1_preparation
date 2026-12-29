@@ -1,0 +1,23 @@
+id: SAC3
+title: "導来複体・長さ・行列式線"
+volume: foundations
+status: supplementary
+prerequisites: ["SAC2","CATB7-04","MOD2","LA3E"]
+official_scope: []
+learning_objectives:
+  - "写像錐の微分・接続射と核余核の次数を計算できる"
+  - "有限長コホモロジーの交代和と錐の加法性を導出できる"
+  - "自由複体の行列式線と双対の符号を説明できる"
+  - "有理元の選択独立性と付値のEuler長表示を証明できる"
+definitions:
+  - { id: SAC3-DEF-01, name: "Euler長" }
+  - { id: SAC3-DEF-02, name: "有限自由複体の行列式線" }
+theorems:
+  - { id: SAC3-THM-01, name: "写像錐のEuler長の加法性" }
+  - { id: SAC3-THM-02, name: "行列式線の有理元とEuler長" }
+canonical_examples: ["二項複体の余核とシフト","三項複体の境界の基底","整数格子間の比較の錐"]
+problem_patterns: ["SAC3-A1","SAC3-A2","SAC3-A3","SAC3-A4","SAC3-B1","SAC3-B2","SAC3-B3","SAC3-C1"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

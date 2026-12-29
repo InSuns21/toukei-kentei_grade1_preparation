@@ -15,11 +15,11 @@ chapters:
     title: "Koszul複体と交点の長さ"
   - id: SAC3
     path: textbook/volumes/dream_thater/代数系/SAC/SAC3
-    status: planned
+    status: completed
     title: "導来複体・長さ・行列式線"
   - id: SAC4
     path: textbook/volumes/dream_thater/代数系/SAC/SAC4
-    status: planned
+    status: completed
     title: "有限Galois層の表現とFourier行列"
   - id: SAC5
     path: textbook/volumes/dream_thater/代数系/SAC/SAC5

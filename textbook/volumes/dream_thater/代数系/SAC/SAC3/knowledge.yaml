@@ -1,0 +1,26 @@
+chapter: SAC3
+scope: dream-theater
+coverage: complete
+prerequisites: ["SAC2","CATB7-04","MOD2","LA3E"]
+forward_references: []
+concepts:
+  - id: synthetic-arithmetic.euler-length
+    name: "Euler長"
+    kind: definition
+    introduction: formal
+    requires: ["category.cochain-cohomology"]
+  - id: synthetic-arithmetic.cone-length-additivity
+    name: "写像錐のEuler長の加法性"
+    kind: theorem
+    introduction: formal
+    requires: ["synthetic-arithmetic.euler-length","category.mapping-cone","category.cochain-long-exact-sequence"]
+  - id: synthetic-arithmetic.determinant-line
+    name: "有限自由複体の行列式線"
+    kind: definition
+    introduction: formal
+    requires: ["category.cochain-complex","linear.exterior-power","algebra.free-module"]
+  - id: synthetic-arithmetic.determinant-length
+    name: "行列式線の有理元とEuler長"
+    kind: theorem
+    introduction: formal
+    requires: ["synthetic-arithmetic.determinant-line","synthetic-arithmetic.euler-length","algebra.smith-normal-form-theorem","algebra.pid-submodule-free"]

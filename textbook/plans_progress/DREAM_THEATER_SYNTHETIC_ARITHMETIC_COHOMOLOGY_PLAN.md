@@ -1,7 +1,7 @@
 # DREAM THEATER — 総合的算術コホモロジー I–V（SAC）
 
 構成確定日: 2026-12-29 JST  
-状態: 実装進行中（SAC1–2実装、残118講）  
+状態: 実装進行中（SAC1–4実装、残116講）  
 系列ID: SAC（初回着手で予約IDを確定）  
 講数: **全120講（SAC1–120）**
 
@@ -203,4 +203,4 @@ Synthetic arithmetic cohomology（総合的算術コホモロジー）はOpenAI�
 | SAC71–100 | III Theorem 1.1（relative central volume）、Theorem 1.2（exact decomposition） | II、Néron・周期・高さ、必要なSha有限性 |
 | SAC101–120 | IV Theorems 1.2, 1.3（相対・絶対比較）、1.4–1.6（Euler積、Lie座標、対数微分） | I–III、必要な楕円曲線版SBSD33–48のみ |
 
-SAC1–2 は古典幾何と加群の計算。原稿独自の算術複体・正補間の証明は未着手。次講 SAC3（導来複体・長さ・行列式線）。残118講。系列 manifest を現在地の正本とする。
+SAC1–4 は古典幾何・加群・有限自由複体・有限群Fourier行列の基盤。原稿独自の算術複体・正補間の証明は未着手。次講 SAC5（完備Artin L関数と零点の重複度）。残116講。系列 manifest を現在地の正本とする。

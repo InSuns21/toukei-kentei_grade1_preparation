@@ -1,0 +1,27 @@
+id: SAC4
+title: "有限Galois層の表現とFourier行列"
+volume: foundations
+status: supplementary
+prerequisites: ["SAC3","FLD4","LREP2"]
+official_scope: []
+learning_objectives:
+  - "有限Galois群の既約表現と群環の作用を説明できる"
+  - "平均化とSchurの補題から行列要素と指標の直交式を導出できる"
+  - "群環の既約行列環分解とFourier反転・Plancherel等式を証明できる"
+  - "左右移動・積・商への引き戻しのFourier行列を計算できる"
+  - "原稿Pの有限群と実変数を組み合わせたFourier行列を計算できる"
+definitions:
+  - { id: SAC4-DEF-01, name: "有限群の複素群環" }
+  - { id: SAC4-DEF-02, name: "有限群Fourier行列" }
+theorems:
+  - { id: SAC4-THM-01, name: "有限群の既約行列要素の直交関係" }
+  - { id: SAC4-THM-02, name: "複素群環の既約行列環分解" }
+  - { id: SAC4-THM-03, name: "有限群Fourier反転とPlancherel等式" }
+  - { id: SAC4-PROP-01, name: "有限群Fourier行列の積と移動" }
+  - { id: SAC4-PROP-02, name: "有限群の商に沿うFourier行列" }
+canonical_examples: ["二次Galois拡大の二つの成分","S3の既約表現と指標","C4からC2への商に沿う成分"]
+problem_patterns: ["SAC4-A1","SAC4-A2","SAC4-A3","SAC4-A4","SAC4-B1","SAC4-B2","SAC4-B3","SAC4-C1"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }
