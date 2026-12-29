@@ -1,0 +1,31 @@
+chapter: SAC2
+scope: dream-theater
+coverage: complete
+prerequisites: [SAC1, AG3-13, CYC1, CYC5, CYC7, CATB7-01, CATB7-05, ATOP29]
+forward_references: []
+concepts:
+  - id: synthetic-arithmetic.two-evaluation-cokernel
+    name: 二点評価の余核
+    kind: proposition
+    introduction: formal
+    requires: [algebraic-geometry.local-intersection-multiplicity]
+  - id: synthetic-arithmetic.two-element-koszul
+    name: 二元Koszul複体
+    kind: definition
+    introduction: formal
+    requires: [category.cochain-complex]
+  - id: synthetic-arithmetic.regular-koszul-resolution
+    name: 二元正則列のKoszul分解
+    kind: theorem
+    introduction: formal
+    requires: [synthetic-arithmetic.two-element-koszul, intersection-theory.regular-sequence, category.cochain-cohomology]
+  - id: synthetic-arithmetic.principal-quotient-tor
+    name: 主イデアル商のTor計算
+    kind: proposition
+    introduction: formal
+    requires: [category.derived-functor, category.derived-well-defined, atop.tor]
+  - id: synthetic-arithmetic.regular-four-term-difference
+    name: 二つの正則な消滅条件の四項差
+    kind: proposition
+    introduction: formal
+    requires: [synthetic-arithmetic.regular-koszul-resolution, algebraic-geometry.sheaf-cohomology-les, intersection-theory.effective-cartier-local-length, synthetic-arithmetic.p1-product-euler]

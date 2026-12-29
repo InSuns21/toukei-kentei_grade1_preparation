@@ -1,8 +1,8 @@
 # DREAM THEATER — 総合的算術コホモロジー I–V（SAC）
 
 構成確定日: 2026-12-29 JST  
-状態: 設計済み・未着手  
-系列予約ID: SAC（初回着手時に衝突を再確認）  
+状態: 実装進行中（SAC1–2実装、残118講）  
+系列ID: SAC（初回着手で予約IDを確定）  
 講数: **全120講（SAC1–120）**
 
 ## 1. 中心問いと所有範囲
@@ -11,15 +11,15 @@ Synthetic arithmetic cohomology（総合的算術コホモロジー）はOpenAI�
 
 既存 [BSD20講](../plan_done/DREAM_THEATER_BSD_CONJECTURE_PLAN.md)、[GCO](../plan_done/DREAM_THEATER_GALOIS_COHOMOLOGY_DUALITY_PLAN.md)、[ETO](../plan_done/DREAM_THEATER_ETALE_COHOMOLOGY_PLAN.md)、[AG](../plan_done/DREAM_THEATER_ALGEBRAIC_GEOMETRY_I_III_PLAN.md)、[CATB](../plan_done/DREAM_THEATER_CATEGORY_THEORY_SECOND_COURSE_PLAN.md)、[DIOG](../plan_done/DREAM_THEATER_DIOPHANTINE_GEOMETRY_HEIGHTS_PLAN.md)の既習理論を再利用。ANF/ANT/AFR/ATG/ATX/ERH/AHLの共通結果は該当する直接結果のみ。AHLの旧Artin正則性経路とPの正補間の証明は同一視しない。P自体の正則性経路を主線で検査し、AHL全24講の完成を一律に要求しない。
 
-依存: SAC1–16は既存代数・解析・有限表現から開始可能な部分を含む。Pに必要な算術不等式・family386の総合的算術交点理論はSBSD12–17およびATG/ATX/ERHの実際の定理を照合後に使用。SAC17–42→43–70→71–100→101–120。IIの有限証明書の停止とIIIのSha体積には[SBSD1–32](DREAM_THEATER_STRONG_BSD_PROOF_STUDY_PLAN.md)のfamily386入力を使用。IVで楕円曲線版の結果を実際に必要とする場合はSBSD33–48の該当結果を先に使うが、SBSD49以降に依存してはならない。SAC I–IIIからSBSD33–48へ、SAC IVからSBSD49–72へ一方向に渡す。SACには一般強BSDの符号・単価性の完成証明を重複させない。
+依存: SAC1–16は既存代数・解析・有限表現から開始可能な部分を含む。Pに必要な算術不等式・family386の総合的算術交点理論はSBSD12–17およびATG/ATX/ERHの実際の定理を照合後に使用。SAC17–42→43–70→71–100→101–120。IIの有限証明書の停止とIIIのSha体積には[SBSD1–32](../plans/DREAM_THEATER_STRONG_BSD_PROOF_STUDY_PLAN.md)のfamily386入力を使用。IVで楕円曲線版の結果を実際に必要とする場合はSBSD33–48の該当結果を先に使うが、SBSD49以降に依存してはならない。SAC I–IIIからSBSD33–48へ、SAC IVからSBSD49–72へ一方向に渡す。SACには一般強BSDの符号・単価性の完成証明を重複させない。
 
 ## 2. 参照文献
 
-- P: OpenAI, [Artin holomorphy and positive interpolation](https://github.com/openai/math/tree/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026). 原稿日付2026-12-25。
-- I: OpenAI, [Synthetic arithmetic cohomology I. Construction and Riemann–Roch](https://github.com/openai/math/tree/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026). 原稿日付2026-12-25。
-- II: OpenAI, [Synthetic arithmetic cohomology II. Comparison to Galois cohomology](https://github.com/openai/math/tree/main/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026). 原稿日付2026-12-25。
-- III: OpenAI, [Synthetic arithmetic cohomology III. Periods, heights and regulators](https://github.com/openai/math/tree/main/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026). 原稿日付2026-12-25。
-- IV: OpenAI, [Synthetic arithmetic cohomology IV. L-functions of abelian varieties](https://github.com/openai/math/tree/main/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026). 原稿日付2026-12-25。
+- P: OpenAI, [Artin holomorphy and positive interpolation](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026). 原稿日付2026-12-25。
+- I: OpenAI, [Synthetic arithmetic cohomology I. Construction and Riemann–Roch](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026). 原稿日付2026-12-25。
+- II: OpenAI, [Synthetic arithmetic cohomology II. Comparison to Galois cohomology](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026). 原稿日付2026-12-25。
+- III: OpenAI, [Synthetic arithmetic cohomology III. Periods, heights and regulators](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026). 原稿日付2026-12-25。
+- IV: OpenAI, [Synthetic arithmetic cohomology IV. L-functions of abelian varieties](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026). 原稿日付2026-12-25。
 - [Weibel, An Introduction to Homological Algebra](https://www.cambridge.org/core/books/abs/an-introduction-to-homological-algebra/introduction/683AF2D969CC199B713CBB07696F61CC)（複体・導来関手・スペクトル系列）。Hartshorne, Algebraic Geometry, III/Vおよび Fulton, Intersection Theory（切断、交点、Riemann–Roch）はSAC1–3/17–42の古典的比較基盤。[Brosnan, Riemann–Roch for surfaces](https://www.math.umd.edu/~pbrosnan/notes/Surfaces/sect0017.html) も参照。
 - [Milne, Arithmetic Duality Theorems](https://www.jmilne.org/math/Books/index.html)、Neukirch–Schmidt–Wingberg, Cohomology of Number Fields、[Nekovář, Selmer complexes](https://www.numdam.org/item/AST_2006__310__R1_0/)（SAC43–70、GCOの再利用）。
 - [Milne, Abelian Varieties](https://www.jmilne.org/math/CourseNotes/av.html)、[Bosch–Lütkebohmert–Raynaud, Néron Models](https://link.springer.com/book/10.1007/978-3-642-51438-8)、Silverman, Advanced Topics in the Arithmetic of Elliptic Curves、Hindry–Silverman, Diophantine Geometry（SAC71–120、標準高さ・双対・局所測度）。
@@ -184,8 +184,23 @@ Synthetic arithmetic cohomology（総合的算術コホモロジー）はOpenAI�
 
 ## 証拠と完了条件
 
-- [family 387](https://github.com/openai/math/blob/main/CONTENTS.md#family-387) は原稿日付12月25日、公開12月27日。原典のREADME・序論（TeX）を確認した設計であり、全本文の独立再証明・全節照合は未実施。初回着手時に原典commit・原稿版・定理番号・主要依存の対応表を固定する。訂正があれば旧版と分離する。
+- [family 387](https://github.com/openai/math/blob/main/CONTENTS.md#family-387) は原稿日付12月25日、公開12月27日。原典のREADME・序論（TeX）を確認した設計であり、全本文の独立再証明・全節照合は未実施。初回着手で下記の原典commit・原稿版・主定理の対応を固定した。各章で補助命題・適用条件を追加照合する。訂正があれば旧版と分離する。
 - [family386外部検証（Sutherland）](https://math.mit.edu/~drew/openai-bsd/) と [family387外部検証（Rubinstein）](https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/) を分離。2026-12-29 08:27 UTCの後者は18,108モジュールのcompileと11/11のLean --compare、con-ron/con-leche比較を報告するが、公式Comparator・全kernel replay等は進行中。形式命題の数学的意味の同定と自然言語証明の全件再計算は別ゲート。公理は実際のchallengeごとに調べ、集計を別の定理に流用しない。
 - 既存章の主要結果は使用箇所から実在stable anchorへ参照。直接前提をchapter.yaml/knowledge.yamlに必要最小限で確定。未実装研究結果を既習と扱わない。新概念は動機・定義・直接例・使用順を査読し、核心証明は原典の論証を自力再現できるまで分割して記述する。外部定理は版・仮定・結論・適用箇所を明示する。未解決の核心ギャップを単なる引用で隠さない。
 - 各講A4/B3/C1以上・全詳細解答、区分C全主要証明・全演習の再計算と別観点再読。原典の主張、既知定理、引用、条件付き帰結、独立検算を区別する。定義や主要計算は例で直接確認。数値一致と厳密証明を分離する。
 - 初回実装時にPLANをplans_progressへ移動し系列manifestを初期化。未実装章の公開目次やknowledgeを先行登録しない。全講・系列内証明接続・横断依存・参照・公開・CIの確認後のみplan_doneへ移す。講数は設計確定値であり、証明が閉じない場合は根拠を記録して正式に計画改訂する。
+
+## 初回着手時の原典と依存対応（2026-12-29）
+
+原典の固定commit: [0364b3e06d1c3b91010358658966a9ae79491f15](https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15)。P・I・II・III・IVの全5原稿の LaTeX ソースをこのcommitで照合し、版は2026-12-25。以下の番号は同版の節内共通カウンタを用いる。古典計算と原稿の主張の区別を維持する。原典全体の独立再証明を済ませたことを意味しない。
+
+| 区間 | 固定版の主な対応 | 主要依存 |
+|---|---|---|
+| SAC1–2 | I §1.1–1.3、Theorem 1.3、Corollary 13.10（いずれも予告として区別） | AG2-07, AG3-08/10/11/13, CYC1/5/7/9, CATB7-01/05, ATOP29 の該当結果 |
+| SAC3–16 | P Theorem 1.1（Artin正則性・RH）、Theorem 1.3（半直線正補間） | 有限表現・解析、Pの実際の算術入力を逐次確認 |
+| SAC17–42 | I Theorem 2.8（Synthetic Riemann–Roch）、Theorem 13.1（star）、Corollary 13.10、Theorem 13.17（forest） | SAC1–16、P、必要なSBSD・ATG/ATX/ERH入力 |
+| SAC43–70 | II Theorem 1.5（derived localization and compact comparison）、Theorem 1.7（recovery from lengths） | I・GCO/ETO・SBSDの直接入力 |
+| SAC71–100 | III Theorem 1.1（relative central volume）、Theorem 1.2（exact decomposition） | II、Néron・周期・高さ、必要なSha有限性 |
+| SAC101–120 | IV Theorems 1.2, 1.3（相対・絶対比較）、1.4–1.6（Euler積、Lie座標、対数微分） | I–III、必要な楕円曲線版SBSD33–48のみ |
+
+SAC1–2 は古典幾何と加群の計算。原稿独自の算術複体・正補間の証明は未着手。次講 SAC3（導来複体・長さ・行列式線）。残118講。系列 manifest を現在地の正本とする。

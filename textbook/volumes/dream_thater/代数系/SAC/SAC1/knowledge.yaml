@@ -1,0 +1,21 @@
+chapter: SAC1
+scope: dream-theater
+coverage: complete
+prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05, CYC9]
+forward_references: []
+concepts:
+  - id: synthetic-arithmetic.p1-divisor-euler
+    name: 射影直線の任意因子のEuler標数
+    kind: proposition
+    introduction: formal
+    requires: [algebraic-geometry.p1-picard, algebraic-geometry.p1-sheaf-cohomology]
+  - id: synthetic-arithmetic.p1-product-euler
+    name: 射影直線の積の二方向のEuler標数
+    kind: proposition
+    introduction: formal
+    requires: [algebraic-geometry.p1-sheaf-cohomology, synthetic-arithmetic.p1-divisor-euler]
+  - id: synthetic-arithmetic.curve-product-diagonal-euler
+    name: 曲線の積で対角を引いたEuler標数
+    kind: proposition
+    introduction: formal
+    requires: [algebraic-geometry.curve-genus, algebraic-geometry.sheaf-cohomology-les, intersection-theory.cyc-regular-diagonal, synthetic-arithmetic.p1-product-euler]

@@ -7,7 +7,7 @@
 
 ## 1. 中心問いと所有範囲
 
-[既存BSD1–20](../plan_done/DREAM_THEATER_BSD_CONJECTURE_PLAN.md)は完了済みで、rank 0/1・古典的精密式のp部分・高rankの停止線を扱う。本系列は後続であり既存20講を変更しない。family386（12月19日）の弱BSD・Sha有限性・対称冪評価の必要入力を整理し、family387（12月25日付、12月27日公開）のQ上強BSD、一般数体上アーベル多様体の中心係数、Artin捻り・同変rankと先頭係数を研究する。family386の長大な原稿全体・全対称冪の独立再証明・有限体上Tate予想の全証明は本72講には含めない。必要な定理の数学的意味・核心構造・適用を検証し、未再構成の長大な外部証明は固定版の外部入力として明示する。family387の主線は[SAC120講](DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md)と共同で再構成する。SAC側の新コホモロジー定理は重複証明しない。
+[既存BSD1–20](../plan_done/DREAM_THEATER_BSD_CONJECTURE_PLAN.md)は完了済みで、rank 0/1・古典的精密式のp部分・高rankの停止線を扱う。本系列は後続であり既存20講を変更しない。family386（12月19日）の弱BSD・Sha有限性・対称冪評価の必要入力を整理し、family387（12月25日付、12月27日公開）のQ上強BSD、一般数体上アーベル多様体の中心係数、Artin捻り・同変rankと先頭係数を研究する。family386の長大な原稿全体・全対称冪の独立再証明・有限体上Tate予想の全証明は本72講には含めない。必要な定理の数学的意味・核心構造・適用を検証し、未再構成の長大な外部証明は固定版の外部入力として明示する。family387の主線は[SAC120講](../plans_progress/DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md)と共同で再構成する。SAC側の新コホモロジー定理は重複証明しない。
 
 Q上の楕円曲線では非完備L関数の中心Taylor係数は、原稿の規格化で周期×regulator×Sha位数×Tamagawa積 / torsion位数²。一般A/Kでは双対のtorsionも分母に現れ、判別式・局所測度・高さの規格化を明示する。一般版はRe s>1と中心円板上の単価接続を主張するが、全平面の有理型接続・関数等式は一般には範囲外。同変版の一般複素指標の先頭係数の位相・積分的ETNCも範囲外。Sato–Tate、l独立性、処方Sha等の付随形式命題は証拠台帳に記載し、本系列で証明済みと扱わない。
 

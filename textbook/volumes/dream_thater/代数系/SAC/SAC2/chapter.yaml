@@ -1,0 +1,28 @@
+id: SAC2
+title: "Koszul複体と交点の長さ"
+volume: foundations
+status: supplementary
+prerequisites: [SAC1, AG3-13, CYC1, CYC5, CYC7, CATB7-01, CATB7-05, ATOP29]
+official_scope: []
+learning_objectives:
+  - 二点評価の核と余核を可逆な座標変換で求められる
+  - 二元Koszul複体の微分の合成と正則列での完全性を証明できる
+  - 主イデアル商のTorと局所交点の長さを計算できる
+  - 有限環上の零因子による負次数のコホモロジーを検査できる
+  - 二つの消滅条件の四項差をKoszul分解とEuler標数の加法性から導ける
+definitions:
+  - { id: SAC2-DEF-01, name: 二元Koszul複体 }
+theorems:
+  - { id: SAC2-PROP-01, name: 二点評価の余核 }
+  - { id: SAC2-THM-01, name: 二元正則列のKoszul分解 }
+  - { id: SAC2-PROP-02, name: 主イデアル商のTor計算 }
+  - { id: SAC2-PROP-03, name: 二つの正則な消滅条件の四項差 }
+canonical_examples:
+  - "二グラフの接触と評価余核"
+  - "切断環の零因子とKoszulの負次数"
+  - "射影直線の積における四項差"
+problem_patterns: [SAC2-A1, SAC2-A2, SAC2-A3, SAC2-A4, SAC2-B1, SAC2-B2, SAC2-B3, SAC2-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 6, exercises: 4, review: 2 }

@@ -1,0 +1,25 @@
+id: SAC1
+title: "曲線・曲面のRiemann–Rochから算術版へ"
+volume: foundations
+status: supplementary
+prerequisites: [AG3-11, AG3-10, AG3-08, AG2-07, AG3-05, CYC9]
+official_scope: []
+learning_objectives:
+  - 射影直線上で任意の因子の次数と切断空間を計算できる
+  - 負次数の一次群を含めたEuler標数を計算できる
+  - 射影直線の積と対角条件のEuler標数を導出できる
+  - 古典的な次元と算術原稿の加法的長さおよび零点補正を区別できる
+definitions: []
+theorems:
+  - { id: SAC1-PROP-01, name: "射影直線の任意因子のEuler標数" }
+  - { id: SAC1-PROP-02, name: "射影直線の積の二方向のEuler標数" }
+  - { id: SAC1-PROP-03, name: "曲線の積で対角を引いたEuler標数" }
+canonical_examples:
+  - "2P∞−P0の切断"
+  - "負次数の一次群と二方向のEuler標数"
+  - "対角条件と縦横繊維条件の比較"
+problem_patterns: [SAC1-A1, SAC1-A2, SAC1-A3, SAC1-A4, SAC1-B1, SAC1-B2, SAC1-B3, SAC1-C1]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 5, exercises: 4, review: 2 }
