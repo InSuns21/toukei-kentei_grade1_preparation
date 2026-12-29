@@ -124,7 +124,7 @@ $$
 > 係数が零でない指数類がSW基本類である。
 <!-- formal-statement-end -->
 
-外部定理：[Fintushel–Stern, Knots, Links, and 4-Manifolds, arXiv:dg-ga/9612014v2, Theorem 1.1, Corollary 1.4, Theorem 1.5](https://arxiv.org/abs/dg-ga/9612014)。引用箇所は原論文の第1節の貼り合わせおよび第2節の相対SW不変量の計算です。原論文の一般形は $\mathcal S_{X_J}=\mathcal S_X\Delta_J(e^{2a})$ であり、K3に $\mathcal S_X=1$ を代入したのが本講の式です。解析的な相対不変量の貼り合わせ自体はここでは引用します。
+外部定理：[Fintushel–Stern, Knots, Links, and 4-Manifolds, arXiv:dg-ga/9612014v2, Theorem 1.1, Corollary 1.4, Theorem 1.5](https://arxiv.org/abs/dg-ga/9612014)。引用箇所は原論文の第1節の貼り合わせおよび第2節の背景と第3節のTheorem 1.5の証明です。原論文の一般形は $\mathcal S_{X_J}=\mathcal S_X\Delta_J(e^{2a})$ であり、K3に $\mathcal S_X=1$ を代入したのが本講の式です。解析的な相対不変量の貼り合わせ自体はここでは引用します。
 
 ### 三葉結び目での比較
 
@@ -174,7 +174,9 @@ $H^2(X_J;\mathbb Z)$ は単連結性と [コホモロジーの普遍係数定理
 
 $$
 (\pm 2a)^2=4a^2=0.
-$$位相量も $\chi=24,\sigma=-16$ のままなので [SW期待次元公式](../DIFF4D13/index.md#thm-diff4d13-index) は
+$
+
+位相量も $\chi=24,\sigma=-16$ のままなので [SW期待次元公式](../DIFF4D13/index.md#thm-diff4d13-index) は
 
 $$
 d(\pm 2a)=\frac{0-48+48}{4}=0
