@@ -1,6 +1,6 @@
 # DREAM THEATER — DIFF4D — 滑らかな4次元多様体とゲージ理論（20講）
 
-2026-11-29 分冊・詳細設計。全20講実装・系列完了監査待ち（DIFF4D1–20）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
+2026-11-29 分冊・詳細設計。全20講実装・系列完了監査（DIFF4D1–20、2026-12-29）。元の[一般化Poincaré横断ルート](../plans/DREAM_THEATER_GENERALIZED_POINCARE_DIFFERENTIAL_TOPOLOGY_PLAN.md)のID・講数を維持する。
 
 ## 1. 入口・到達点
 
@@ -68,3 +68,11 @@
 ## 状態管理
 
 初回実装時に本PLANをplans_progressへ移し、本系列のmanifestと実装章の索引を登録する。章・manifest・公開目次・DAGの先行登録はしない。
+
+
+## 系列完了記録（2026-12-29）
+
+- DIFF4D1–20 の本文・chapter.yaml・knowledge.yaml（計60ファイル）、章ID、前提の一致、公開科目目次の20項目、各章A4/B3/C1（全160題・詳細解答160件）を照合した。全20講のmanifest statusはcompleted。
+- 1–18講は追跡監査のマージ済みPR #5905, #5921, #5937, #5951, #5959, #5967, #5975, #5984, #6000（各2講）を再利用し、各章の現行本文blobが当該監査のマージ時と一致することを確認した。19–20講は本変更のPRに再計算・査読記録を残す。同一担当者による査読であり独立第三者査読ではない。
+- 証明契約の外部入力の範囲は維持する。E4Sの原論文全証明・Lean依存監査は別計画であり、本系列の完了で代替しない。
+- 本PLANの移動とmanifest・既知の直接参照の更新を同一変更に含め、CI成功をマージ条件とする。
