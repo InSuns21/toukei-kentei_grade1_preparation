@@ -269,7 +269,27 @@ $$
 
 奇数 $M$ を $e^{G+L}\le M\le2e^{G+L}$ に取ります。この区間の長さは $e^{G+L}\ge e^2>2$ なので奇数が存在します。各座標を $-(M-1)/2$ から $(M-1)/2$ の整数に持ち上げます。$|x_j|\le e^G < (M-1)/2$（$L\ge2$）なので元の $x$ はこの中心持ち上げと一致します。
 
-**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、二sectorの共通境界を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。縦方向からの角度を $\vartheta$、境界角を $\vartheta_0$ とすると、$u=\pm(\tan\vartheta-\tan\vartheta_0)$ であり、符号は $J$ 側が正になるように選びます。横単位ベクトル $f$ を $n\cdot f=\sin\vartheta$ となる向きに取ると、地点 $P=p_e e+p_f f$ の温度は $p_e+p_f\tan\vartheta$ です。従って $p_e=H\mp s\tan\vartheta_0,\ p_f=\pm s$ と取れば温度を
+**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、二sectorの共通境界を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。
+
+縦方向からの角度を $\vartheta$、境界角を $\vartheta_0$ とし、
+
+$$
+u=\pm(\tan\vartheta-\tan\vartheta_0)
+$$
+
+と置きます。符号は $J$ 側が正になるように選びます。横単位ベクトル $f$ を $n\cdot f=\sin\vartheta$ となる向きに取ります。地点 $P=p_e e+p_f f$ の温度は
+
+$$
+\tau_n(P)=p_e+p_f\tan\vartheta.
+$$
+
+従って係数を
+
+$$
+p_e=H\mp s\tan\vartheta_0,\qquad p_f=\pm s
+$$
+
+と取れば温度を
 
 $$
 \tau_P(u)=H+su,\qquad s\longrightarrow+\infty
@@ -283,7 +303,19 @@ $$
 
 $\bar y$ の中心持ち上げを $y$ とします。床で局所計算でき、各座標は $(M-1)/2\le e^{G+L}$ 以下です。$K$ で $\tau_P>a$ となるのは $-(H-a)/s<u\le0$ の部分だけです。
 
-角度を動かす変数は $\vartheta$、境界角 $\vartheta_0$ は固定です。$du/d\vartheta=\pm1/\cos^2\vartheta$ なので、積分の変数を $\vartheta$ から $u$ に替えると $|d\vartheta|=\cos^2\vartheta\,|du|$ となります。角度質量の定義 $d\omega=\tfrac12\cos\vartheta\,|d\vartheta|$ から
+角度を動かす変数は $\vartheta$、境界角 $\vartheta_0$ は固定です。開半円内では $\cos\vartheta>0$ なので、
+
+$$
+\frac{du}{d\vartheta}=\pm\frac1{\cos^2\vartheta}.
+$$
+
+積分の変数を角度から $u$ に替えると
+
+$$
+|d\vartheta|=\cos^2\vartheta\,|du|.
+$$
+
+角度質量の定義 $d\omega=\tfrac12\cos\vartheta\,|d\vartheta|$ から
 
 $$
 d\omega=\tfrac12\cos^3\vartheta\,|du|
@@ -307,7 +339,21 @@ $$
 x-y=v+c
 $$
 
-と分解します。$v$ は $P$ と床 $a$ で局所計算できます。$c$ も床で計算できます。各旧割当てを固定すると新変数 $\bar y_j$ は一様です。中心区間の整数端点を $m=(M-1)/2$ と書きます（sector $K$ とは別の量です）。$x_j\ge0$ では $y_j<x_j-m$ のときだけ差が箱を上に出ます。整数区間 $[-m,x_j-m-1]$ の要素数は $x_j$ です。$x_j<0$ では差が $-m$ より小さい条件は $y_j>x_j+m$ であり、整数区間 $[x_j+m+1,m]$ の要素数は $-x_j$ です。いずれも $|x_j|$ 個です。
+と分解します。$v$ は $P$ と床 $a$ で局所計算できます。$c$ も床で計算できます。各旧割当てを固定すると新変数 $\bar y_j$ は一様です。中心区間の整数端点を $m=(M-1)/2$ と書きます（sector $K$ とは別の量です）。
+
+$x_j\ge0$ では差が箱を上に出る条件は $x_j-y_j>m$ です。従って
+
+$$
+-m\le y_j\le x_j-m-1
+$$
+
+の整数を数えると $x_j$ 個です（零なら空区間）。負の場合は差が箱を下に出る条件が $x_j-y_j<-m$ となります。
+
+$$
+x_j+m+1\le y_j\le m
+$$
+
+の整数を数えると $-x_j$ 個です。いずれも $|x_j|$ 個です。
 
 従って $c_j$ は $-M,0,M$ のいずれかで、条件付き確率は
 
@@ -329,7 +375,16 @@ $$
 \le e^{-L}(1+L+\ln2)\le2Le^{-L}.
 $$
 
-中間の関数を $f(p)=p(1-\ln p+\ln2)$ と置くと、動かす変数は確率 $p$ であり、$f'(p)=df/dp=\ln(2/p)>0$（$0<p\le1$）です。従って $p_j$ を上界 $e^{-L}$ に置き換えられ、最後は $1+\ln2\le2\le L$ から従います。$p=0$ は連続延長で0です。各座標のエントロピーの和は組のエントロピーの上界なので、[錐値のエントロピーtap上界](../ATX6/index.md#prop-atx6-entropy-copy)を床 $a$、追加温度 $H$ の $c$ に適用した費用は
+中間の関数を $f(p)=p(1-\ln p+\ln2)$ と置きます。動かす変数は確率 $p$ で、正の範囲では
+
+$$
+f'(p)=\frac{df}{dp}=\ln(2/p)>0
+\qquad(0<p\le1).
+$$
+
+従って $p_j$ を上界 $e^{-L}$ に置き換えられ、最後は $1+\ln2\le2\le L$ から従います。$p=0$ は連続延長で0です。
+
+各座標のエントロピーの和は組のエントロピーの上界なので、[錐値のエントロピーtap上界](../ATX6/index.md#prop-atx6-entropy-copy)を床 $a$、追加温度 $H$ の $c$ に適用した費用は
 
 $$
 (H-a)\omega(B)\operatorname{Ent}(c)
@@ -399,7 +454,13 @@ $$
 \rho_w=\min(1,m_1\rho_{w_1},m_2\rho_{w_2}).
 $$
 
-生の積の差を、第一入力だけを変更した差と第二入力だけを変更した差に分けます。双加法性により、例えば $xy-x'y'=(x-x')y+x'(y-y')$ です。一つの入力を変えるごとに他方の床 $a$ を保ったまま[gateの温度伝播](../ATX12/index.md#lem-atx12-gate-temperature-propagation)を使うと、超過温度はそれぞれ $m_1\rho_{w_1}(H-a)$、$m_2\rho_{w_2}(H-a)$ 以上です。新しい切断の超過温度は $H-a$。三つの差を[合同の計算則](../ATX12/index.md#prop-atx12-sector-congruence-rules)で加えるとその最小が残ります。出力では $\rho_w\ge\sigma$ より $a+\rho_w(H-a)\ge h$ となります。商環の選択は整数付着に使っていないので同じshadowが全商環で働きます。
+生の積の差を、第一入力だけを変更した差と第二入力だけを変更した差に分けます。双加法性により、例えば
+
+$$
+xy-x'y'=(x-x')y+x'(y-y').
+$$
+
+一つの入力を変えるごとに他方の床 $a$ を保ったまま[gateの温度伝播](../ATX12/index.md#lem-atx12-gate-temperature-propagation)を使うと、超過温度はそれぞれ $m_1\rho_{w_1}(H-a)$、$m_2\rho_{w_2}(H-a)$ 以上です。新しい切断の超過温度は $H-a$。三つの差を[合同の計算則](../ATX12/index.md#prop-atx12-sector-congruence-rules)で加えるとその最小が残ります。出力では $\rho_w\ge\sigma$ より $a+\rho_w(H-a)\ge h$ となります。商環の選択は整数付着に使っていないので同じshadowが全商環で働きます。
 <!-- proof-end -->
 
 ### 他の商環での回復
