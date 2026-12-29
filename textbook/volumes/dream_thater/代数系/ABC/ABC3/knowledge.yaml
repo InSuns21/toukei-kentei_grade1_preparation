@@ -1,0 +1,26 @@
+chapter: ABC3
+scope: dream-theater
+coverage: complete
+prerequisites: ["ABC2","RNG4"]
+forward_references: []
+concepts:
+  - id: abc.polynomial-radical
+    name: "多項式のradical"
+    kind: definition
+    introduction: formal
+    requires: ["abc.radical","algebra.polynomial-ring","algebra.unique-factorization-domain"]
+  - id: abc.derivative-repeated-factor
+    name: "微分による重複因子の減少"
+    kind: lemma
+    introduction: formal
+    requires: ["abc.polynomial-radical"]
+  - id: abc.polynomial-wronskian
+    name: "二多項式のWronskian"
+    kind: definition
+    introduction: formal
+    requires: ["algebra.polynomial-ring"]
+  - id: abc.mason-stothers
+    name: "Mason–Stothers定理"
+    kind: theorem
+    introduction: formal
+    requires: ["abc.derivative-repeated-factor","abc.polynomial-wronskian","algebra.polynomial-degree-product"]
