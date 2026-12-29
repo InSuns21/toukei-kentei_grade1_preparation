@@ -17,3 +17,5 @@
 14. [PQC14 CCA KEMとFujisaki–Okamoto変換](textbook/volumes/dream_thater/計算系/PQC/PQC14/index.md)
 15. [PQC15 ML-KEM](textbook/volumes/dream_thater/計算系/PQC/PQC15/index.md)
 16. [PQC16 格子署名とML-DSA](textbook/volumes/dream_thater/計算系/PQC/PQC16/index.md)
+17. [PQC17 古典符号理論と復号困難性](textbook/volumes/dream_thater/計算系/PQC/PQC17/index.md)
+18. [PQC18 符号ベース暗号](textbook/volumes/dream_thater/計算系/PQC/PQC18/index.md)
