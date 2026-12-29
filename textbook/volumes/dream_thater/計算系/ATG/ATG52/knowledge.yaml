@@ -1,7 +1,7 @@
 chapter: ATG52
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4"]
+prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4","SYM1"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.orbit-transport-density
