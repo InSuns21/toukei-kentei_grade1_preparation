@@ -2,7 +2,17 @@
 
 一つのtapは地点によって方向ごとの温度が決まり、その温度は連続的に変化します。左半分では高温、右半分では低温という不連続な読み出しを作るにはどうすればよいでしょうか。前講の証人を使えば、各方向区間だけの読み出しを合わせて一つのプローブにできます。その準備として、補助変数のsectorが区間をまたいでも長さと欠損が加算されることを証明します。
 
-一次資料：[同時アデール比較 D1–D4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3506-L3850)。有限可換群 $X$ と [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) を固定します。[sector](../ATX5/index.md#def-atx5-sector) は縦方向の単位ベクトル $e$ に対し $n\cdot e>0$ を満たす開半円内の正の長さの閉角度区間です。以下、$e=(0,1)$ となる正規直交座標を取り、単位方向を $n=n(\theta)=(\cos\theta,\sin\theta)$ と表します。$\theta$ は積分で動かす角度、地点や $e$ は固定します。分割は有限個の正の幅を持つ部分sectorによる被覆で内部が互いに素なものとします。共有端点は積分値に寄与しません。[錐値](../ATX6/index.md#def-atx6-cone)を $\Pi$、[基準値](../ATX7/index.md#def-atx7-probe-seed-value)を $s$、[長さ](../ATX8/index.md#def-atx8-probe-length)を $\ell=\Pi-s$、[有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)を $D$ と書きます。$q_+=\max(q,0)$ は実数 $q$ の正部分です。
+一次資料：[同時アデール比較 D1–D4](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3506-L3850)。
+
+有限可換群 $X$ と [付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) を固定します。[sector](../ATX5/index.md#def-atx5-sector) は縦方向の単位ベクトル $e$ に対し $n\cdot e>0$ を満たす開半円内の正の長さの閉角度区間です。
+
+以下、$e=(0,1)$ となる正規直交座標を取り、単位方向を $n=n(\theta)=(\cos\theta,\sin\theta)$ と表します。$\theta$ は積分で動かす角度、地点や $e$ は固定します。
+
+分割は有限個の正の幅を持つ部分sectorによる被覆で内部が互いに素なものとします。共有端点は積分値に寄与しません。
+
+[錐値](../ATX6/index.md#def-atx6-cone)を $\Pi$、[基準値](../ATX7/index.md#def-atx7-probe-seed-value)を $s$、[長さ](../ATX8/index.md#def-atx8-probe-length)を $\ell=\Pi-s$、[有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)を $D$ と書きます。
+
+$q_+=\max(q,0)$ は実数 $q$ の正部分です。
 
 ## 1. portの型だけを狭める
 
@@ -17,7 +27,19 @@
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx10-probe-sector-restriction -->
-**定義の確認**。$I=[\pi/3,2\pi/3]$、$J=[\pi/3,\pi/2]$ とし、本体 $[y]_a[x-y]_b$ で $x,y$ がもともと型 $I$ とします。制限後は $x$ の型だけ $J$ です。$y$ は型 $I$ のままで、出力 $x-y$ も型 $I$ として扱えます。ラベル $(u,v)=(y,x-y)$ から $y=u,x=u+v$ を復元でき、各項は非零です。全割当ての平行移動、符号反転、二コピーの加算は [複合プローブの定義例](../ATX9/index.md#def-atx9-compound-probe) の基底置換をそのまま使えます。これらの整操作はsectorではなく群と本体の因子に作用するため、制限後も保たれます。
+**定義の確認**。$I=[\pi/3,2\pi/3]$、$J=[\pi/3,\pi/2]$ とし、本体 $[y]_a[x-y]_b$ で両変数がもともと型 $I$ とします。
+
+制限後は $x$ の型だけ $J$ です。$y$ は型 $I$ のままで、出力 $x-y$ も型 $I$ として扱えます。
+
+ラベルとその逆変換は
+
+$$
+(u,v)=(y,x-y),\qquad y=u,\quad x=u+v
+$$
+
+であり、元の割当てを復元できます。各項は非零です。
+
+全割当ての平行移動、符号反転、二コピーの加算は [複合プローブの定義例](../ATX9/index.md#def-atx9-compound-probe) の基底置換をそのまま使えます。これらの整操作はsectorではなく群と本体の因子に作用するため、制限後も保たれます。
 <!-- definition-example-end -->
 
 <a id="prop-atx10-probe-restriction-contraction"></a>
@@ -41,7 +63,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-型 $J$ の値に対する $F$ と $F|_J$ の付着は同じ本体と補助変数を持ちます。従って任意の拡張でも同じ供給条件、同じ増分です。$F|_J$ 自身のportを $x$ とすると $F(x)$ が出現します。[有向欠損の増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)を広い型 $I$ で適用すると $G(x)$ の増分は $D(G\mid F)$ 以下です。左辺の欠損はまさにこの増分です。
+型 $J$ の値に対する $F$ と $F|_J$ の付着は同じ本体と補助変数を持ちます。従って任意の拡張でも同じ供給条件、同じ増分です。
+
+$F|_J$ 自身のportを $x$ とすると $F(x)$ が出現します。[有向欠損の増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)を広い型 $I$ で適用すると $G(x)$ の増分は $D(G\mid F)$ 以下です。左辺の欠損はまさにこの増分です。
 
 欠損0の含意と相互含意が保たれるので順序と同値類を保ちます。結合では共通portだけを変更するため、制限と独立な補助変数による結合の順序を交換できます。平行移動は地点だけの変更なので可換です。[床付き引き戻し](../ATX9/index.md#def-atx9-probe-pull)では床の不等式が制限で保たれ、床tapと像の本体が同じままなので可換です。
 <!-- proof-end -->
@@ -185,7 +209,9 @@ $$
 0\le(n\cdot(b-a-tv))_+\le(n\cdot(b-a))_+\le\|b-a\|.
 $$
 
-従って被積分関数は $t\ge0$ に共通の上界を持ちます。端点以外では $n\cdot v>0$ なので $t\to\infty$ で0になります。例えば共通端点から角度幅 $\epsilon$ の区間では積分は $\epsilon\|b-a\|$ 以下、残りの閉区間では $n\cdot v$ の正の最小値があるので十分大きな $t$ で被積分関数が全て0です。$\epsilon$ を任意に小さくできるので誤差は0へ収束します。
+従って被積分関数は $t\ge0$ に共通の上界を持ちます。端点以外では $n\cdot v>0$ なので $t\to\infty$ で0になります。
+
+例えば共通端点から角度幅 $\epsilon$ の区間では積分は $\epsilon\|b-a\|$ 以下、残りの閉区間では $n\cdot v$ の正の最小値があるので十分大きな $t$ で被積分関数が全て0です。$\epsilon$ を任意に小さくできるので誤差は0へ収束します。
 
 二段の下界を足して極限を取ると
 
@@ -278,7 +304,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[床と容量の導入](../ATX8/index.md#def-atx8-probe-floor-capacity) により有限個の $G_J$ はそれぞれ高いscalar tap以下ですから、それら全てを上回る共通温度を選べます。出力 $(y_J)_J$ と $z=x-\sum_Jy_J$ から $x=z+\sum_J y_J$ を復元でき、残りの値の型 $I$ は全ての証人の型を含みます。よって [複合プローブ](../ATX9/index.md#def-atx9-compound-probe) の条件を満たします。
+[床と容量の導入](../ATX8/index.md#def-atx8-probe-floor-capacity) により有限個の $G_J$ はそれぞれ高いscalar tap以下ですから、それら全てを上回る共通温度を選べます。
+
+出力 $(y_J)_J$ と $z=x-\sum_Jy_J$ から $x=z+\sum_J y_J$ を復元でき、残りの値の型 $I$ は全ての証人の型を含みます。よって [複合プローブ](../ATX9/index.md#def-atx9-compound-probe) の条件を満たします。
 
 型 $J$ のport $x$ に対し $G_J(x)$ が供給されれば、$y_J=x$、それ以外の証人を0と選べます。残りのtapは0、他の読み出しも定数です。[証人の推論則](../ATX9/index.md#prop-atx9-witness-rules)から $F|_J\le G_J$ です。
 
@@ -343,7 +371,15 @@ $$
 **定義の確認**。$e=(0,1)$、$n=(\cos\theta,\sin\theta)$ とすると $n'=(\cot\theta,1)$ で $n'\cdot e=1$。$I=[\pi/3,2\pi/3]$ の質量は $\frac12[-\cos\theta]_{\pi/3}^{2\pi/3}=1/2$ です。$a=3e$ の温度はどの方向でも3で、tapの長さは $3\omega(I)\ln|X|$ となります。
 <!-- definition-example-end -->
 
-正規化方向は $n'\cdot e=1$ の直線上にあります。この直線の座標を $u=\cot\theta$ とすると $n'=(u,1)$ です。地点 $a=(p,q)$ との内積は $n'\cdot a=pu+q$ なので、任意のアフィン関数（一次式と定数項の和） $h(u)=pu+q$ は点 $(p,q)$ の温度です。これを区間ごとに指定して接合します。
+正規化方向は $n'\cdot e=1$ の直線上にあります。この直線の座標を $u=\cot\theta$ とすると $n'=(u,1)$ です。
+
+地点 $a=(p,q)$ との内積は
+
+$$
+n'\cdot a=pu+q
+$$
+
+です。任意のアフィン関数（一次式と定数項の和） $h(u)=pu+q$ は点 $(p,q)$ の温度です。これを区間ごとに指定して接合します。
 
 <a id="def-atx10-probe-angular-mask"></a>
 
@@ -354,7 +390,9 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx10-probe-angular-mask -->
-**定義の確認**。$I=[\pi/3,2\pi/3]$ を $\pi/2$ で分け、第一片で $h=2$、第二片で $h=4$ とします。両関数は定数なのでアフィンです。地点 $2e,4e$ のtapを [角度接合](#thm-atx10-probe-angular-product) で接合でき、温度の跳びも許されます。各片の質量は $1/4$ であり長さは $(2/4+4/4)\ln|X|=3\ln|X|/2$ です。
+**定義の確認**。$I=[\pi/3,2\pi/3]$ を $\pi/2$ で分け、第一片で $h=2$、第二片で $h=4$ とします。両関数は定数なのでアフィンです。地点 $2e,4e$ のtapを [角度接合](#thm-atx10-probe-angular-product) で接合でき、温度の跳びも許されます。
+
+各片の質量は $1/4$ であり長さは $(2/4+4/4)\ln|X|=3\ln|X|/2$ です。
 <!-- definition-example-end -->
 
 <a id="prop-atx10-probe-mask-calculus"></a>
@@ -392,9 +430,15 @@ $$
 
 分割を細分しても [接合の一意性](#thm-atx10-probe-angular-product) からマスク類は変わりません。共通細分で $h-g$ はアフィン関数です。恒等的に0でなければ交点は高々一つなので、そこで切れば各片で符号が固定します。
 
-例えば片 $J$ で $g\ge h$ なら対応する地点 $a,b$ について $n\cdot(b-a)=(n\cdot e)(g-h)\ge0$ です。[プローブ平行移動の欠損公式](#lem-atx10-probe-translation-defect)から $T_a\le T_b$。従って結合は $T_b$、最大下界は $T_a$ です。逆の符号の片ではその逆となります。[接合の直積分解](#thm-atx10-probe-angular-product) により全体の結合・最大下界の公式が得られます。
+例えば片 $J$ で $g\ge h$ なら対応する地点 $a,b$ について $n\cdot(b-a)=(n\cdot e)(g-h)\ge0$ です。[プローブ平行移動の欠損公式](#lem-atx10-probe-translation-defect)から $T_a\le T_b$。
 
-各片で [単一tapの長さ](../ATX8/index.md#def-atx8-probe-length) は $\ln|X|\int_J(n'\cdot a)d\omega$ です。全片の和は表示の長さ式であり、結合の長さから $T[h]$ の長さを引くと欠損式です。群が非自明なら $\ln|X|>0$、$d\omega$ の密度も正です。片の内部で $g-h>0$ の点があれば連続性により正幅の区間で正となるので積分も正です。逆に全片で $g\le h$ なら正部分は0です。群が自明なら全てのtapの長さと欠損は0で、この順序の逆向き判定は成り立ちません。
+従って結合は $T_b$、最大下界は $T_a$ です。逆の符号の片ではその逆となります。[接合の直積分解](#thm-atx10-probe-angular-product) により全体の結合・最大下界の公式が得られます。
+
+各片で [単一tapの長さ](../ATX8/index.md#def-atx8-probe-length) は $\ln|X|\int_J(n'\cdot a)d\omega$ です。全片の和は表示の長さ式であり、結合の長さから $T[h]$ の長さを引くと欠損式です。
+
+群が非自明なら $\ln|X|>0$、$d\omega$ の密度も正です。片の内部で $g-h>0$ の点があれば連続性により正幅の区間で正となるので積分も正です。
+
+逆に全片で $g\le h$ なら正部分は0です。群が自明なら全てのtapの長さと欠損は0で、この順序の逆向き判定は成り立ちません。
 <!-- proof-end -->
 
 制限は温度関数の制限、平行移動 $v$ は $n'\cdot v$ の加算です。有限個の地点のtapが既に供給されていれば、その結合は温度の最大値のマスクです。従ってその最大値以下の温度を持つマスクも供給できます。
@@ -484,7 +528,13 @@ $I=[\pi/3,2\pi/3]$ を中央で二分し、各片の温度を $h=(1,5)$、$g=(3,
 <!-- solution-start -->
 **詳細解答**
 
-各片の質量は $1/4$。[マスクの格子演算](#prop-atx10-probe-mask-calculus) から結合は $(3,5)$、最大下界は $(1,2)$。長さは $8\ln3/4=2\ln3$ と $3\ln3/4$。正部分は $(2,0)$ なので欠損は $\ln3/2$ です。実際、結合の長さから $h$ の長さ $6\ln3/4$ を引いても一致します。
+各片の質量は $1/4$。[マスクの格子演算](#prop-atx10-probe-mask-calculus) から結合は $(3,5)$、最大下界は $(1,2)$ です。長さはそれぞれ
+
+$$
+\frac{8\ln3}{4}=2\ln3,\qquad \frac{3\ln3}{4}
+$$
+
+となります。正部分は $(2,0)$ なので欠損は $\ln3/2$ です。実際、結合の長さから $h$ の長さ $6\ln3/4$ を引いても一致します。
 <!-- solution-end -->
 
 <a id="ex-atx10-a04"></a>
@@ -500,7 +550,9 @@ $I=[\pi/3,2\pi/3]$ を中央で二分し、各片の温度を $h=(1,5)$、$g=(3,
 <!-- solution-start -->
 **詳細解答**
 
-[角度接合の構成](#thm-atx10-probe-angular-product) は $T_{2e}(y_J),T_{4e}(y_K),T_{5e}(x-y_J-y_K)$ です。三出力から $y_J,y_K,z=x-y_J-y_K$ が得られ、$x=z+y_J+y_K$ で復元できます。最後の出力の型 $I$ は両証人の型を含み、5は2と4以上ですから全条件を満たします。
+[角度接合の構成](#thm-atx10-probe-angular-product) は $T_{2e}(y_J),T_{4e}(y_K),T_{5e}(x-y_J-y_K)$ です。
+
+三出力から $y_J,y_K,z=x-y_J-y_K$ が得られ、$x=z+y_J+y_K$ で復元できます。最後の出力の型 $I$ は両証人の型を含み、5は2と4以上ですから全条件を満たします。
 <!-- solution-end -->
 
 <a id="ex-atx10-b01"></a>
@@ -516,7 +568,27 @@ $I=[\pi/3,2\pi/3]$ を中央で二分し、各片の温度を $h=(1,5)$、$g=(3,
 <!-- solution-start -->
 **詳細解答**
 
-劣加法性を $m$ 回使うと $u(mv)\le mu(v)$。凸性を $v=(mv)/m+(1-1/m)0$ に使うと $u(v)\le u(mv)/m$。従って等号です。$w$ にも同じ議論を適用して $w(mv)=mw(v)$ を得ます。差の上界を $mv$ で使うと $m|u(v)-w(v)|\le M$ であり、$m\to\infty$ とすると差は0です。[移動の補題](#lem-atx10-probe-translation-defect) の核心です。
+劣加法性を $m$ 回使うと
+
+$$
+u(mv)\le mu(v).
+$$
+
+凸性を $v=(mv)/m+(1-1/m)0$ に使うと
+
+$$
+u(v)\le u(mv)/m.
+$$
+
+従って等号です。$w$ にも同じ議論を適用して $w(mv)=mw(v)$ を得ます。
+
+差の上界を $mv$ で使うと
+
+$$
+m|u(v)-w(v)|\le M
+$$
+
+であり、$m\to\infty$ とすると差は0です。[移動の補題](#lem-atx10-probe-translation-defect) の核心です。
 <!-- solution-end -->
 
 <a id="ex-atx10-b02"></a>
@@ -554,7 +626,9 @@ $X=\mathbb Z/6\mathbb Z$ とし、$\alpha_1(x)=x\bmod2$、$\alpha_2(x)=x\bmod3$ 
 <!-- solution-start -->
 **詳細解答**
 
-二つの像が等しい $x,x'$ では $x-x'$ は2と3の両方で割り切れ、6で割り切れます。従って $x=x'$ であり族は全体として単射です。[マスクと準同型](#prop-atx10-probe-mask-homomorphisms)を適用できます。一方 $\alpha_1$ だけでは像の大きさ2、元の群の大きさ6です。温度0の新変数に対して温度2のtapを像で付着したとき、引き戻しの容量は $2W_I(e)\ln2$ ですが、元の群のtapは $2W_I(e)\ln6$ です。[引き戻しの欠損評価と像の容量](../ATX9/index.md#prop-atx9-probe-pull-contraction) より正幅のsectorでは後者が厳密に大きく、順序の単調性に反するので像だけから全体を供給できません。
+二つの像が等しい $x,x'$ では $x-x'$ は2と3の両方で割り切れ、6で割り切れます。従って $x=x'$ であり族は全体として単射です。[マスクと準同型](#prop-atx10-probe-mask-homomorphisms)を適用できます。
+
+一方 $\alpha_1$ だけでは像の大きさ2、元の群の大きさ6です。温度0の新変数に対して温度2のtapを像で付着したとき、引き戻しの容量は $2W_I(e)\ln2$ ですが、元の群のtapは $2W_I(e)\ln6$ です。[引き戻しの欠損評価と像の容量](../ATX9/index.md#prop-atx9-probe-pull-contraction) より正幅のsectorでは後者が厳密に大きく、順序の単調性に反するので像だけから全体を供給できません。
 <!-- solution-end -->
 
 <a id="ex-atx10-c01"></a>
@@ -570,12 +644,18 @@ $I=[\pi/3,2\pi/3]$ を中央で二分し、$|X|=5$、各片の指定温度を $2
 <!-- solution-start -->
 **詳細解答**
 
-各片の質量は $1/4$、全体は $1/2$ です。指定は単一tapなので各基準値は0で、錐値の和は $(2+6)\ln5/4=2\ln5$。残りの自由portのtapの錐値は $8\ln5/2=4\ln5$。[角度接合の直積分解](#thm-atx10-probe-angular-product)の証明の独立積の式から
+各片の質量は $1/4$、全体は $1/2$ です。指定は単一tapなので各基準値は0で、錐値の和は $(2+6)\ln5/4=2\ln5$。
+
+残りの自由portのtapの錐値は $8\ln5/2=4\ln5$。[角度接合の直積分解](#thm-atx10-probe-angular-product)の証明の独立積の式から
 
 $$
 \Pi(F)=2\ln5+4\ln5=6\ln5.
 $$
 
-基準値は同定理から $s(F)=4\ln5$。従って $\ell(F)=2\ln5$ です。温度10では残りのtapが $5\ln5$ になるので $\Pi(F)=7\ln5$、$s(F)=5\ln5$、長さはやはり $2\ln5$。両場合の制限は同じ指定tapであり、一意性から同じ類です。錐値と基準値は変化しても、その差と供給条件は変化しません。
+基準値は同定理から $s(F)=4\ln5$。従って $\ell(F)=2\ln5$ です。
+
+温度10では残りのtapが $5\ln5$ になるので $\Pi(F)=7\ln5$、$s(F)=5\ln5$、長さはやはり $2\ln5$。
+
+両場合の制限は同じ指定tapであり、一意性から同じ類です。錐値と基準値は変化しても、その差と供給条件は変化しません。
 <!-- solution-end -->
 
