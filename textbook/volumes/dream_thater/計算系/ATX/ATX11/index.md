@@ -51,7 +51,9 @@ $$
 $[A]\le[a]\le[B]$ とします。大きい集合上で $a_i\in[A-1,B+1]$ です。その閉区間を二分し、$a_i$ が入る側の添字集合が大きい半区間を選びます。これを繰り返すと入れ子の閉区間の長さが0へ収束し、唯一の共通点 $L$ を持ちます。任意の $\epsilon>0$ に対し長さが $\epsilon$ 未満の区間を選べば、大きい集合上で $|a_i-L|<\epsilon$ です。従って $[a]=[L]$。異なる定数の差は消失しないので一意です。
 <!-- proof-end -->
 
-実数倍は許されますが、二つの類の積は一般には定義できません。$[1/i]=[0]$ でも $i(1/i)=1$ だからです。群 $X_i$ の大きさも変化する場合、[角度マスクの欠損式](../ATX10/index.md#prop-atx10-probe-mask-calculus)で温度差 $1/\ln|X_i|$ を先に掛ければ、固定sector $I$ の欠損は常に $\omega(I)$ です。温度差だけを先に消してはいけません。
+実数倍は許されますが、二つの類の積は一般には定義できません。$[1/i]=[0]$ でも $i(1/i)=1$ だからです。以下では[角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)を $\omega(I)$、固定した縦方向 $e$ の地点 $he$ のtapを $T_h$ と略記します。
+
+群 $X_i$ の大きさも変化する場合、[角度マスクの欠損式](../ATX10/index.md#prop-atx10-probe-mask-calculus)で温度差 $1/\ln|X_i|$ を先に掛ければ、固定sector $I$ の欠損は常に $\omega(I)$ です。温度差だけを先に消してはいけません。
 
 ## 2. 全ての拡張で誤差を抑える
 
@@ -72,7 +74,19 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx11-limit-reading-supply -->
-**定義の確認**。[角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)を $\omega(I)$、固定した縦方向 $e$ の地点 $he$ のtapを $T_h$ と略記します。固定された非自明群 $X$ とsector $I$ で $T_0$ のportを取り、$T_{1/i}$ を読み出します。[有向欠損による増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)と[角度マスクの欠損式](../ATX10/index.md#prop-atx10-probe-mask-calculus)により全拡張の増分は $\omega(I)\ln|X|/i$ 以下です。任意の $\epsilon>0$ について $i>\omega(I)\ln|X|/\epsilon$ ならこの上界は $\epsilon$ 未満です。従って全拡張列で消失し、$T_{1/i}$ の読み出しが供給されます。同じ欠損式で逆向きの欠損は0なので、二つのプローブ列は相互比較により同じ類です。一方元のportでは正の上界を達成するため、有限段の供給とは異なります。
+**定義の確認**。固定された非自明群 $X$ とsector $I$ で $T_0$ のportを取り、$T_{1/i}$ を読み出します。portの値を $f_i$ とします。
+
+[有向欠損による増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)と[角度マスクの欠損式](../ATX10/index.md#prop-atx10-probe-mask-calculus)により、任意の拡張 $\mathcal E_i$ で
+
+$$
+0\le c_{\mathcal E_i}(T_{1/i}(f_i))
+\le D(T_{1/i}\mid T_0)
+=\frac{\omega(I)\ln|X|}{i}.
+$$
+
+任意の $\epsilon>0$ に対して $i>\omega(I)\ln|X|/\epsilon$ ならこの上界は $\epsilon$ 未満です。従って全拡張列で消失し、読み出しが供給されます。
+
+同じ欠損式で逆向きの欠損は0なので、二つのプローブ列は相互比較により同じ類です。一方元のportでは正の上界を達成するため、有限段の供給とは異なります。
 <!-- definition-example-end -->
 
 <a id="lem-atx11-limit-uniform-supply"></a>
