@@ -59,10 +59,15 @@ $$
 s(F\vee G)=s(F)+s(G).
 $$
 
-従って[読み出し増分](../ATX7/index.md#def-atx7-reading-increment)と長さの定義から
+有向欠損に長さの定義を代入し、基準値の和を展開します。最後の等号は[読み出し増分](../ATX7/index.md#def-atx7-reading-increment)の定義です。
 
 $$
-D(G\mid F)=\Pi(F\vee G)-\Pi(F)-s(G)=c_F(G(x))
+\begin{aligned}
+D(G\mid F)&=\ell(F\vee G)-\ell(F)\\
+&=\Pi(F\vee G)-s(F\vee G)-\Pi(F)+s(F)\\
+&=\Pi(F\vee G)-\Pi(F)-s(G)\\
+&=c_F(G(x))
+\end{aligned}
 $$
 
 となります。ここで $x$ は $F$ のportです。[増分の非負性](../ATX7/index.md#prop-atx7-reading-nonnegativity)から $D(G\mid F)\ge0$ です。共通平行移動では長さに同じ移動項が足されるので欠損は変わりません。
