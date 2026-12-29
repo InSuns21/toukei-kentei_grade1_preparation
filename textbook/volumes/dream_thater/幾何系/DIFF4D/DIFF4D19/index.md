@@ -60,7 +60,7 @@ $\varphi$ は向きを合わせるために誘導された境界向きを反転�
 | 貼る部品 | $T^2\times D^2$ | $S^1\times C_J$ |
 | 貼り合わせ境界 | $T^3$ | $T^3$ |
 
-なぜ位相型が変わらないのでしょうか。結び目外部の整数ホモロジーは $H_0=\mathbb Z,H_1=\mathbb Z,H_i=0\ (i\ge2)$ で、$H_1$ はメリディアン（結び目を横切る円板の境界）により生成されます。この結び目論の事実を入力すると、積のKünneth公式から $S^1\times C_J$ のホモロジーは次数0、1、2でそれぞれ $\mathbb Z,\mathbb Z^2,\mathbb Z$、それ以外で零です。これは $T^2\times D^2$ と同じです。境界の零絡み数のlongitudeは外部で零ホモロジー類になるため、指定された貼り合わせは元の法円周が零になる関係と整合します。
+なぜ位相型が変わらないのでしょうか。結び目外部の整数ホモロジーは $H_0=\mathbb Z,H_1=\mathbb Z,H_i=0\ (i\ge2)$ で、$H_1$ はメリディアン（結び目を横切る円板の境界）により生成されます。この結び目論の事実を入力すると、[ホモロジーのKünneth公式](../../ATOP/ATOP30/index.md#thm-atop30-kunneth-homology) から $S^1\times C_J$ のホモロジーは次数0、1、2でそれぞれ $\mathbb Z,\mathbb Z^2,\mathbb Z$、それ以外で零です。これは $T^2\times D^2$ と同じです。境界の零絡み数のlongitudeは外部で零ホモロジー類になるため、指定された貼り合わせは元の法円周が零になる関係と整合します。
 
 原論文のMayer–Vietorisの計算では境界からの写像を対応させることで、ホモロジーと交叉形式が保存されます。さらにメリディアンが結び目群を正規生成する（その共役元を含めて群全体を生成する）ことを入力します。van Kampenの定理では共通の外側の基本群が自明なので、貼り合わせ境界にあるメリディアンと $S^1$ 因子を殺します。前者の正規生成性から結び目群が消え、後者から残る円周因子も消えるため $\pi_1(X_J)=1$ です。閉性と滑らかさは境界を微分同相で貼る構成から得られ、KSは双方で零です。そこで [Freedmanの分類定理](../../TOP4D/TOP4D18/index.md#thm-top4d18-freedman-classification) を用いて向き保存同相が得られます。交叉形式保存の完全な貼り合わせ計算は原論文を参照します。
 
@@ -90,7 +90,7 @@ $$
 > 係数が零でない指数類がSW基本類である。
 <!-- formal-statement-end -->
 
-外部定理：[Fintushel–Stern, Knots, Links, and 4-Manifolds, arXiv:dg-ga/9612014v2, Theorem 1.1, Corollary 1.4, Theorem 1.5](https://arxiv.org/abs/dg-ga/9612014)。特に第1節の貼り合わせと第2節の相対SW不変量の公式を使います。原論文の一般形は $\mathcal S_{X_J}=\mathcal S_X\Delta_J(e^{2a})$ であり、K3に $\mathcal S_X=1$ を代入したのが本講の式です。解析的な相対不変量の貼り合わせ自体はここでは引用します。
+外部定理：[Fintushel–Stern, Knots, Links, and 4-Manifolds, arXiv:dg-ga/9612014v2, Theorem 1.1, Corollary 1.4, Theorem 1.5](https://arxiv.org/abs/dg-ga/9612014)。引用箇所は原論文の第1節の貼り合わせおよび第2節の相対SW不変量の計算です。原論文の一般形は $\mathcal S_{X_J}=\mathcal S_X\Delta_J(e^{2a})$ であり、K3に $\mathcal S_X=1$ を代入したのが本講の式です。解析的な相対不変量の貼り合わせ自体はここでは引用します。
 
 ### 三葉結び目での比較
 
