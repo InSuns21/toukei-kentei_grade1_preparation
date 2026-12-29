@@ -6,7 +6,11 @@
 
 ## 1. 補助床で切断する
 
-[局所極限系](../ATX15/index.md#def-atx15-local-system)の素数を $p$、縦方向を $e$、固定sectorを $I$ とします。$T_a$ は床 $ae$ のtapです。以下 $\mu$ は[容量測度](../ATX15/index.md#def-atx15-momentum-measure)で、$0<u\le L$ は有限測度、各逆半径の一点は零測度です（[対数密度](../ATX15/index.md#lem-atx15-log-density)）。$c_b^*$ は床 $b$ でのスカラー $c$ の[引き戻し](../ATX9/index.md#def-atx9-probe-pull)です。
+[局所極限系](../ATX15/index.md#def-atx15-local-system)の素数を $p$、縦方向を $e$、固定sectorを $I$ とします。$T_a$ は床 $ae$ のtapです。
+
+以下 $\mu$ は[運動量半径と容量測度](../ATX15/index.md#def-atx15-momentum-measure)で導入した測度です。$0<u\le L$ は有限測度、各逆半径の一点は零測度です（[対数密度](../ATX15/index.md#lem-atx15-log-density)）。
+
+$c_b^*$ は床 $b$ でのスカラー $c$ による[床付き引き戻し](../ATX9/index.md#def-atx9-probe-pull)です。
 
 [運動量profile](../ATX16/index.md#def-atx16-profile) $f$ が半径方向で、逆半径についてLipschitz条件を満たすとします。すなわちある $K\ge0$ について $|f(u)-f(v)|\le K|u-v|$ です。$H\ge\sup f$ と $L>0$ を取り、$u>L$ で $f=a$ とします。$c=p^m$ の付値 $k=m\operatorname{val}(p)\ge K$ を選べば $u<v$ に対して
 
@@ -155,7 +159,7 @@ $$
 
 これが容量公式です。共通のパラメータを選んだ二関数 $f,g$ の最大は、右区間での結合に対応します。逆同型と最後の床との結合も結合を保存するので $\mathcal W_a[f\vee g]=\mathcal W_a[f]\vee\mathcal W_a[g]$ です。特に関数の順序がプローブの順序を含意します。最小のプローブは両者の最大下界以下ですが、[モジュラー格子の長さ等式](../ATX9/index.md#prop-atx9-probe-modular-lattice)と容量公式でその容量は最大下界の容量に一致します。比較可能な類で容量差0なら等しいため、最小も保存します。有向欠損は結合容量から第一の容量を引いて $\int(g-f)_+d\mu$ になります。制限・縦移動は端点と逆像の方程式を保つ（[sector制限](../ATX10/index.md#prop-atx10-probe-restriction-contraction)、[極限計算](../ATX11/index.md#prop-atx11-limit-probe-calculus)）ので、逆像の一意性から対応します。
 
-**引き戻しと床変更。** $g=h\vee(f-ju)$ とし、$f,g$ に共通の $c,b,L,H$（$H\ge h$）を選びます。$V=d_b^*U\vee\langle h\rangle$ は $[\langle h\rangle,\langle H\rangle]$ に属します。実際 $d_b^*U\le d_b^*\langle H\rangle\le\langle H\rangle$ です。スカラーの可換性と単調profileの公式から
+**引き戻しと床変更。** $g=h\vee(f-ju)$ とし、$f,g$ に共通の $c,b,L,H$（$H\ge h$）を選びます。$V=d_b^*U\vee\langle h\rangle$ は $[\langle h\rangle,\langle H\rangle]$ に属します。実際 $d_b^*U\le d_b^*\langle H\rangle\le\langle H\rangle$ です。スカラーの積は可換です。[単調半径方向profileのプローブ](../ATX16/index.md#thm-atx16-monotone-profile)の引き戻しの式を各項に適用すると
 
 $$
 c_b^*V=d_b^*\langle f-ku\rangle\vee\langle h-ku\rangle.
@@ -231,7 +235,7 @@ $$
 
 例えば $e=(0,1)$、$B=(1,2)$ なら $n'=(t,1)$ に対し地点の温度は $t+2$ です。$t\in[-1,1]$、$s=1,a=0$ なら $f=(t+2-u)_+$。角度を固定しなくても読み出しの容量をこの関数の積分で求められます。
 
-次講では二つの温度関数を単に最大にするのではなく、値の積に供給されるprofileを運動量の分割から決めます。
+次講では二つの温度関数を単に最大にするのではなく、値の積に供給されるprofileを運動量の分割から決めます。ここでの運動量は前講で導入した半径・方向の座標を指します。
 
 ## 演習
 
@@ -360,5 +364,23 @@ $a=0,H=2,L=3,k=2,b=-6$ とし、$f=(2-|2u-3|)_+$ を取る。$f-ku$ の単調性
 <!-- solution-start -->
 **詳細解答**
 
-各片の関数は有界可測で $u>4$ で床に一致するので[半径方向profile](#thm-atx17-radial-profile)で実現し、[角度接合](../ATX10/index.md#thm-atx10-probe-angular-product)で全体に接合できます。[任意角度の公式](#thm-atx17-profile)より変換は $1\vee(f-u)$。$J_1$ の窓内では $3-u>1$ が $1<u<2$ に相当し、超過は $2-u$。$J_2$ の窓内では $2-u<1$ なので超過なし。窓外でも床1。従って容量は $\int_{J_1\times(1,2)}(2-u)d\mu$ です。床上昇を先に行うと $1\vee f$、その床で引き戻すと $1\vee((1\vee f)-u)$ です。$1-u\le1$ なのでこれは $1\vee(f-u)$ に一致します。床付き変換であり、無条件の逆演算ではないことに注意してください。
+各片の関数は有界可測で $u>4$ で床に一致します。[任意の半径方向profileの実現](#thm-atx17-radial-profile)を使い、[角度接合](../ATX10/index.md#thm-atx10-probe-angular-product)で全体に接合できます。
+
+[任意角度のprofileのプローブ](#thm-atx17-profile)より変換は $1\vee(f-u)$。$J_1$ の窓内では $3-u>1$ が $1<u<2$ に相当し、超過は $2-u$ です。
+
+$J_2$ の窓内では $2-u<1$ なので超過なし。窓外でも床1です。従って容量は
+
+$$
+\int_{J_1\times(1,2)}(2-u)d\mu
+$$
+
+です。床上昇を先に行うと $1\vee f$。その床で引き戻すと
+
+$$
+1\vee((1\vee f)-u)
+=1\vee(1-u)\vee(f-u)
+=1\vee(f-u)
+$$
+
+となります。最後の等式は $1-u\le1$ から従います。床付き変換であり、無条件の逆演算ではないことに注意してください。
 <!-- solution-end -->
