@@ -108,7 +108,9 @@ c(t)\le K_\delta R(t)^{1+\varepsilon/2}
 \le K_\delta^{2+2/\varepsilon}.
 $$
 
-$K_\delta=1$ のとき例外集合は空なので、最後の弱い不等式で全ての場合を扱えます。右辺を $M=K_\delta^{2+2/\varepsilon}$ と置くと、$M$ は組に依存せず $M\ge1$ です。$a,b$ は正整数で $a+b=c$ だから、各整数 $j=c$ に対して $a=1,\ldots,j-1$ と選べば $b=j-a$ が一意に定まります。$\lfloor M\rfloor$ は $M$ 以下の最大の整数です。原始性を課さない場合も含めて、$c\le M$ の順序付き組は高々
+$K_\delta=1$ のとき例外集合は空なので、最後の弱い不等式で全ての場合を扱えます。右辺を $M=K_\delta^{2+2/\varepsilon}$ と置くと、$M$ は組に依存せず $M\ge1$ です。
+
+$a,b$ は正整数で $a+b=c$ だから、各整数 $j=c$ に対して $a=1,\ldots,j-1$ と選べば $b=j-a$ が一意に定まります。$\lfloor M\rfloor$ は $M$ 以下の最大の整数です。原始性を課さない場合も含めて、$c\le M$ の順序付き組は高々
 
 $$
 \sum_{j=2}^{\lfloor M\rfloor}(j-1)
@@ -324,7 +326,9 @@ $R\ge2$ なので $R^{1+\varepsilon_2}>R^{1+\varepsilon_1}$ です。[例外集�
 
 $k=0$ では $b_0=8$ です。$2^{k+3}\mid b_k$ を仮定すると $c_k$ は奇数であり、$c_{k+1}=c_k^2$ なので $b_{k+1}=b_k(c_k+1)$。第二因子は偶数なので $2^{k+4}\mid b_{k+1}$ です。
 
-$c_k\ge9$ なので $b_k>0$ です。$1+b_k=c_k$ かつ $\gcd(1,b_k)=1$ なので [原始abc三つ組](../ABC1/index.md#def-abc1-triple) です。$b_k$ における2の指数は少なくとも $k+3$ です。[radicalの基本性質](../ABC1/index.md#prop-abc1-radical-properties)の証明で確認したように、radicalで割ると各素因数の指数が1ずつ減るため、$b_k/\operatorname{rad}(b_k)$ は $2^{k+2}$ で割り切れます。$c_k=3^{2^{k+1}}$ のradicalは3なので、[和の条件と互いに素な条件](../ABC1/index.md#prop-abc1-pairwise)から
+$c_k\ge9$ なので $b_k>0$ です。$1+b_k=c_k$ かつ $\gcd(1,b_k)=1$ なので [原始abc三つ組](../ABC1/index.md#def-abc1-triple) です。
+
+$b_k$ における2の指数は少なくとも $k+3$ です。[radicalの基本性質](../ABC1/index.md#prop-abc1-radical-properties)の証明で確認したように、radicalで割ると各素因数の指数が1ずつ減るため、$b_k/\operatorname{rad}(b_k)$ は $2^{k+2}$ で割り切れます。$c_k=3^{2^{k+1}}$ のradicalは3なので、[和の条件と互いに素な条件](../ABC1/index.md#prop-abc1-pairwise)から
 
 $$
 R=3\operatorname{rad}(b_k)\le 3b_k/2^{k+2}.
