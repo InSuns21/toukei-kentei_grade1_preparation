@@ -1,0 +1,78 @@
+chapter: ATG51
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.surface-strong-approximation
+    name: "強近似"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（強近似）"]
+    requires: ["arithmetic-tensor.surface-dirichlet-area","arithmetic-tensor.surface-metric-differentiation"]
+  - id: arithmetic-tensor.surface-nonexpansive-extension
+    name: "三角形からの非拡大延長"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（三角形からの非拡大延長）"]
+    requires: ["arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.surface-primitive-stability
+    name: "原始量の安定性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（原始量の安定性）"]
+    requires: ["arithmetic-tensor.surface-strong-approximation","arithmetic-tensor.surface-nonexpansive-extension","arithmetic-tensor.surface-local-primitive","arithmetic-tensor.surface-reflection"]
+  - id: arithmetic-tensor.surface-symmetric-comparison
+    name: "曲面の対称比較"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（曲面の対称比較）"]
+    requires: ["arithmetic-tensor.hole-symmetric-comparison","arithmetic-tensor.surface-hole-sampling"]
+  - id: arithmetic-tensor.surface-w-local-minimality
+    name: "W写像の局所最小性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（W写像の局所最小性）"]
+    requires: ["arithmetic-tensor.surface-symmetric-comparison","arithmetic-tensor.hole-insertion","arithmetic-tensor.w-map"]
+  - id: arithmetic-tensor.surface-gauge-difference
+    name: "ゲージ変化の差の保存"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（ゲージ変化の差の保存）"]
+    requires: ["arithmetic-tensor.boundary-first-variation","arithmetic-tensor.collar-estimate","arithmetic-tensor.w-map"]
+  - id: arithmetic-tensor.surface-local-lower-semicontinuity
+    name: "局所エネルギーの二乗平均下半連続性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（局所エネルギーの二乗平均下半連続性）"]
+    requires: ["arithmetic-tensor.surface-symmetric-comparison","arithmetic-tensor.surface-hole-sampling"]
+  - id: arithmetic-tensor.surface-variational-heat
+    name: "変分的熱流"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（変分的熱流）"]
+    requires: ["arithmetic-tensor.surface-local-lower-semicontinuity","arithmetic-tensor.cloud-cat-zero"]
+  - id: arithmetic-tensor.surface-subcaloric-distance
+    name: "距離二乗の熱不等式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（距離二乗の熱不等式）"]
+    requires: ["arithmetic-tensor.surface-variational-heat","arithmetic-tensor.surface-symmetric-comparison","arithmetic-tensor.surface-w-local-minimality"]
+  - id: arithmetic-tensor.surface-heat-regularity
+    name: "熱流の一様正則性"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（熱流の一様正則性）"]
+    requires: ["arithmetic-tensor.surface-subcaloric-distance"]
+  - id: arithmetic-tensor.surface-disk-heat-approximation
+    name: "小円板反復による熱流の近似"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（小円板反復による熱流の近似）"]
+    requires: ["arithmetic-tensor.surface-heat-regularity","arithmetic-tensor.disk-interpolation"]
+  - id: arithmetic-tensor.surface-homogeneous-comparison
+    name: "等質場の円板比較"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（等質場の円板比較）"]
+    requires: ["arithmetic-tensor.surface-disk-heat-approximation","arithmetic-tensor.surface-variational-heat"]
