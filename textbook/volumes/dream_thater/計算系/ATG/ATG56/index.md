@@ -79,7 +79,7 @@ $$
 (x,y)\mapsto(x,y-x)\mapsto(y,y-x)\mapsto(y,-x)
 $$
 
-の合成は符号付き交換です。三つの shear を順に $\sigma_1,\sigma_2,\sigma_3$ と書き、$p=a\otimes b$ と置きます。符号が付く成分も [欠損の合成と行列成分](../ATG54/index.md#lem-atg54-calculus)で自己負号矢印を合成すれば欠損0です。等長性と三角不等式から
+の合成は符号付き交換です。三つの shear を順に $\sigma_1,\sigma_2,\sigma_3$ と書き、$p=a\otimes b$ と置きます。符号が付く成分も [欠損の合成と行列成分](../ATG54/index.md#lem-atg54-calculus)で自己負号矢印を合成すれば欠損0です。合成の途中の点を経由して距離を足し合わせ、各 shear が等長写像であることを使うと
 
 $$
 d(\sigma_3\sigma_2\sigma_1p,p)
@@ -538,7 +538,7 @@ $$
 \ell(a)-\ell((a-s)\vee m)=s(\ell(a)-\ell(m)).
 $$
 
-meet は最大下界なので $(a-s)\vee m\le a\wedge b$。長さの単調性と [欠損の格子公式](#prop-atg56-lattice)により
+meet は最大下界なので $(a-s)\vee m\le a\wedge b$。従って $\ell((a-s)\vee m)\le\ell(a\wedge b)$ です。[欠損の格子公式](#prop-atg56-lattice)に代入すると
 
 $$
 0\le D(a,b)=\ell(a)-\ell(a\wedge b)
