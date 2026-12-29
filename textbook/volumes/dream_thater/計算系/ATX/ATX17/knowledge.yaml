@@ -1,0 +1,30 @@
+chapter: ATX17
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX16","ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.atx17-truncated-profile
+    name: "切断profileのプローブ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（切断profileのプローブ）"]
+    requires: ["arithmetic-tensor.atx16-monotone-profile","arithmetic-tensor.atx15-momentum-measure"]
+  - id: arithmetic-tensor.atx17-scalar-interval
+    name: "scalar pullの区間同型"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（scalar pullの区間同型）"]
+    requires: ["arithmetic-tensor.atx17-truncated-profile","arithmetic-tensor.probe-pull-interval","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.atx17-radial-profile
+    name: "任意の半径方向profileの実現"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（任意の半径方向profileの実現）"]
+    requires: ["arithmetic-tensor.atx17-scalar-interval","arithmetic-tensor.probe-lattice-contraction","arithmetic-tensor.probe-modular-lattice","arithmetic-tensor.limit-probe-completeness"]
+  - id: arithmetic-tensor.atx17-profile
+    name: "任意角度のprofileのプローブ"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（任意角度のprofileのプローブ）"]
+    requires: ["arithmetic-tensor.atx17-radial-profile","arithmetic-tensor.probe-angular-product","arithmetic-tensor.atx15-query-rules","arithmetic-tensor.limit-probe-completeness"]

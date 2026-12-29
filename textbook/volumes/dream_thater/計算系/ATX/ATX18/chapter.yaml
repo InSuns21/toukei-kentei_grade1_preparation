@@ -1,0 +1,15 @@
+id: "ATX18"
+title: "profileの積とmonomial定理"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX17","ATX16","ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["運動量錐とエネルギーを定義し運動量分割を評価する","profile移送公式とcell証人分解を導く","単項式定理を有限cell分解・多項展開・可測近似で証明する","積・gate・Frobenius供給則と素数冪分割の検査縮約を導く"]
+definitions: [{"id":"ATX18-DEF-01","name":"運動量錐"},{"id":"ATX18-DEF-02","name":"profileのエネルギー"}]
+theorems: [{"id":"ATX18-PROP-01","name":"profileの移送公式"},{"id":"ATX18-LEM-01","name":"運動量cellによる証人分解"},{"id":"ATX18-THM-01","name":"profileの単項式定理"},{"id":"ATX18-COR-01","name":"profileの積とgateの供給"},{"id":"ATX18-COR-02","name":"profileのFrobenius供給則"},{"id":"ATX18-PROP-02","name":"素数冪分割への検査縮約"}]
+canonical_examples: ["運動量の加重平均","負scoreの補正","Frobeniusの窓移動","素数冪分割"]
+problem_patterns: ["ATX18-A01","ATX18-A02","ATX18-A03","ATX18-A04","ATX18-B01","ATX18-B02","ATX18-B03","ATX18-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":24,"exercises":10,"review":6}

@@ -70,11 +70,11 @@ chapters:
     title: "運動量profileの格子"
   - id: ATX17
     path: textbook/volumes/dream_thater/計算系/ATX/ATX17
-    status: planned
+    status: completed
     title: "scalar pullと任意角度"
   - id: ATX18
     path: textbook/volumes/dream_thater/計算系/ATX/ATX18
-    status: planned
+    status: completed
     title: "profileの積とmonomial定理"
   - id: ATX19
     path: textbook/volumes/dream_thater/計算系/ATX/ATX19
