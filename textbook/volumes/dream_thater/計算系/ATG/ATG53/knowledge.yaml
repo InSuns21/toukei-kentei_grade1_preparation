@@ -1,0 +1,36 @@
+chapter: ATG53
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG52","ATG47","ATG46","ATG43","ATG42","ATG48"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.finite-stabilization
+    name: "レプリカ安定化と支持"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（レプリカ安定化と支持）"]
+    requires: []
+  - id: arithmetic-tensor.finite-average
+    name: "レジスタの平均消去"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（レジスタの平均消去）"]
+    requires: ["arithmetic-tensor.finite-stabilization"]
+  - id: arithmetic-tensor.finite-swap
+    name: "交換による積のテスト"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（交換による積のテスト）"]
+    requires: ["arithmetic-tensor.finite-average"]
+  - id: arithmetic-tensor.finite-anchor
+    name: "アンカー直線と読み取り"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（アンカー直線と読み取り）"]
+    requires: ["arithmetic-tensor.finite-stabilization"]
+  - id: arithmetic-tensor.finite-reading
+    name: "統計量の読み取り"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（統計量の読み取り）"]
+    requires: ["arithmetic-tensor.finite-anchor"]
