@@ -2,7 +2,7 @@
 
 前講では二つの読み出しを同時に要求する結合と、その比較費用を得ました。しかし二つのうちどちらからも得られる最大の読み出しは何でしょうか。例えば低温と高温のtapの共通部分は低温のtapですが、一般のプローブは一つの地点では表せません。そこでportを二つの値の和として分解し、それぞれを別のプローブで読みます。この分解に使う補助変数が証人です。
 
-一次資料：[同時アデール比較 C6–C7](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3180-L3505)。付値付きテンソル汎関数と縦方向 $e$ を固定します。錐値を $\Pi$、補助変数の基準値を $s$、長さを $\ell=\Pi-s$、有向欠損を $D$ と書きます。群は有限可換群、対数は自然対数です。
+一次資料：[同時アデール比較 C6–C7](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3180-L3505)。付値付きテンソル汎関数と縦方向 $e$ を固定します。錐値を $\Pi$、補助変数の基準値を $s$、長さを $\ell=\Pi-s$、有向欠損を $D$ と書きます。群は有限可換群、対数は自然対数です。床の地点を $a$ と書き、scalar温度を使う例では地点を $ae$ と書きます。
 
 ## 1. 証人を使う二方向の推論
 
@@ -23,7 +23,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx9-compound-probe -->
-**定義の確認**。二つの単一tapを $F_1=T_a,F_2=T_b$ とし、$x,y$ の型を同じ $I$ とします。$\phi_1(x,y)=y,\phi_2(x,y)=x-y$ は加法を保ち、逆写像は $(u,v)\mapsto(u+v,u)$ です。従って結合写像は単射です。どちらの出力も型 $I$ です。tapのラベルから両引数が復元できるので本体 $[y]_a[x-y]_b$ は分離条件を満たします。portの平行移動は第二tapのラベル置換で吸収でき、符号反転も各ラベルの符号反転で吸収できます。一般の場合も各プローブの分離性と結合写像の単射性から元の全変数を復元でき、portの移動・符号反転は準同型性と各プローブの対称性で吸収できます。[プローブの条件](../ATX7/index.md#def-atx7-probe)を満たします。
+**定義の確認**。二つの単一tapを $F_1=T_a,F_2=T_b$ とし、$x,y$ の型を同じ $I$ とします。$\phi_1(x,y)=y,\phi_2(x,y)=x-y$ は加法を保ち、逆写像は $(u,v)\mapsto(u+v,u)$ です。従って結合写像は単射です。どちらの出力も型 $I$ です。tapのラベルから両引数が復元できるので本体 $[y]_a[x-y]_b$ は分離条件を満たします。全割当ての平行移動 $(x,y)\mapsto(x+d,y+c)$ は二つのラベルに $c,d-c$ を加える操作であり、符号反転は各ラベルを負にする操作です。二コピーを加える操作では、二組のラベル $(u,v),(u',v')$ を $(u,v),(u'+u,v'+v)$ に変えます。これも各地点の基底置換です。一般の場合も各プローブの分離性と結合写像の単射性から元の全変数を復元できます。全割当ての平行移動、符号反転、二コピーの加算は準同型性により各構成プローブの対応する操作に分解でき、別々の脚に作用する整制限を合わせれば実現できます。[プローブの条件](../ATX7/index.md#def-atx7-probe)を満たします。
 <!-- definition-example-end -->
 
 複合プローブの存在記号は、元のcontextで実際に証人を選べるという意味ではありません。次の二つの操作を区別します。
@@ -187,7 +187,7 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx9-probe-pull -->
-**定義の確認**。$X=\mathbb Z/6\mathbb Z$、$Y=\mathbb Z/3\mathbb Z$、$\alpha(x)=x\bmod 3$ とします。$F=T_b$、$b\ge a$ はscalar温度とします。本体は $[x]_{ae}[\alpha x]_{be}$ です。$\alpha(0)=\alpha(3)$ ですが床tapは両者を区別し、本体の分離条件が保たれます。型は共通、準同型性でラベルの平行移動と符号を吸収できます。零portでは追加床tapが定数なので $s(\alpha^*F)=s(F)$ です。
+**定義の確認**。$X=\mathbb Z/6\mathbb Z$、$Y=\mathbb Z/3\mathbb Z$、$\alpha(x)=x\bmod 3$ とします。$F=T_b$、$b\ge a$ はscalar温度とします。本体は $[x]_{ae}[\alpha x]_{be}$ です。$\alpha(0)=\alpha(3)$ ですが床tapは両者を区別し、本体の分離条件が保たれます。型は共通で、平行移動・符号反転・二コピーの加算は準同型性と[複合プローブの構成](#def-atx9-compound-probe)で保証されます。零portでは追加床tapが定数なので $s(\alpha^*F)=s(F)$ です。
 <!-- definition-example-end -->
 
 <a id="prop-atx9-probe-pull-contraction"></a>

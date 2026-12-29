@@ -38,11 +38,11 @@ chapters:
     title: "長さ・欠損・容量"
   - id: ATX9
     path: textbook/volumes/dream_thater/計算系/ATX/ATX9
-    status: planned
+    status: completed
     title: "証人とmodular格子"
   - id: ATX10
     path: textbook/volumes/dream_thater/計算系/ATX/ATX10
-    status: planned
+    status: completed
     title: "角度分解と接合"
   - id: ATX11
     path: textbook/volumes/dream_thater/計算系/ATX/ATX11
