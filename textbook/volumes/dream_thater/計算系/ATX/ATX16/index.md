@@ -2,7 +2,13 @@
 
 前講の[Bose則](../ATX15/index.md#thm-atx15-bose-law)では一つのqueryの容量を積分で表せました。同じ入力に二つのqueryを付けるとどうなるでしょうか。単に容量を足すと、同じ半径での読み出しを重複して数える可能性があります。例えば床0、縦の対象地点 $e,2e$、尺度 $1,3$ なら、半径の逆数 $u=1/r$ を使って温度は $(1-u)_+$ と $(2-3u)_+$ です。$0<u<1/2$ では後者が大きく、$1/2<u<1$ では前者が大きくなります。本講ではこの二つを合わせる容量が点ごとの最大で計算できることを証明し、単調な温度関数全体に拡張します。
 
-一次資料：[同時アデール比較 G1–G3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L6088-L6453)。[局所極限系](../ATX15/index.md#def-atx15-local-system)と開上半円に内接する固定sector $I$ を用います。積分の領域は全て $\arg\xi\in I$ とします。縦の単位ベクトルは $e$、[容量測度](../ATX15/index.md#def-atx15-momentum-measure)は $\mu$、半径は $r>0$、逆半径は $u=1/r$ です。[小半径の密度](../ATX15/index.md#lem-atx15-log-density)により $\mu\{0<u<L\}<\infty$（$L>0$）であり、各半径の一点は零測度です。
+一次資料：[同時アデール比較 G1–G3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L6088-L6453)。
+
+[局所極限系](../ATX15/index.md#def-atx15-local-system)と開上半円に内接する固定sector $I$ を用います。積分の領域は全て $\arg\xi\in I$ とします。
+
+縦の単位ベクトルは $e$、[容量測度](../ATX15/index.md#def-atx15-momentum-measure)は $\mu$、半径は $r>0$、逆半径は $u=1/r$ です。
+
+[小半径の密度](../ATX15/index.md#lem-atx15-log-density)により $\mu\{0<u<L\}<\infty$（$L>0$）であり、各半径の一点は零測度です。
 
 ## 1. queryを関数に置き換える
 
@@ -264,16 +270,16 @@ $$
 >
 > 局所極限系の固定sectorにおいて、任意の床 $a$ の単調半径方向profile $f$ は、縦queryの格子式の距離極限として一意なプローブ $\mathcal W_a[f]\ge T_a$ を定める。関数が等しいとは $\mu$ に関してほとんど至る所で等しいこととする。次が成立する。
 >
-> 1. 結合と最大下界は点ごとの最大・最小に対応し、
+> **(1)** 結合と最大下界は点ごとの最大・最小に対応し、
 
 $$
 |\mathcal W_a[f]|_a=\int(f-a)d\mu,\qquad
 D(\mathcal W_a[g]\mid\mathcal W_a[f])=\int(g-f)_+d\mu.
 $$
 
-> 2. $Q_a(be,s)=\mathcal W_a[a\vee(b-su)]$。床を $h\ge a$ に上げると $\mathcal W_h[f\vee h]$ となる。
-> 3. 付値 $k\ge0$ の非零スカラー $c$ の床 $a$ での引き戻しは $\mathcal W_a[a\vee(f-ku)]$ である。
-> 4. 部分sectorへの制限は関数の制限、縦方向への平行移動 $te$ は $\mathcal W_{a+t}[f+t]$ に対応する。
+> **(2)** $Q_a(be,s)=\mathcal W_a[a\vee(b-su)]$。床を $h\ge a$ に上げると $\mathcal W_h[f\vee h]$ となる。
+> **(3)** 付値 $k\ge0$ の非零スカラー $c$ の床 $a$ での引き戻しは $\mathcal W_a[a\vee(f-ku)]$ である。
+> **(4)** 部分sectorへの制限は関数の制限、縦方向への平行移動 $te$ は $\mathcal W_{a+t}[f+t]$ に対応する。
 <!-- formal-statement-end -->
 
 ### 証明の見取り図
@@ -330,7 +336,11 @@ $$
 
 ### 読み出しと温度の意味
 
-このように構成した $\mathcal W_a[f]$ を入力値 $x$ に付着することがprofileの読み出しです。[供給](../ATX11/index.md#def-atx11-limit-reading-supply)とはどの拡張でも増分が消失することでした。従って $g\le f$ なら $f$ の供給から $g$ の供給が従います。例えば単調階段 $f$ の高さが $b$ で $0<u<L$ の部分だけにあるなら、容量は $(b-a)\mu\{0<u<L\}$ です。数値的には全半径の費用を加えず、必要な範囲だけを積分します。
+このように構成した $\mathcal W_a[f]$ を入力値 $x$ に付着することがprofileの読み出しです。[供給](../ATX11/index.md#def-atx11-limit-reading-supply)とはどの拡張でも増分が消失することでした。
+
+従って $g\le f$ なら $f$ の供給から $g$ の供給が従います。
+
+例えば単調階段 $f$ の高さが $b$ で $0<u<L$ の部分だけにあるなら、容量は $(b-a)\mu\{0<u<L\}$ です。数値的には全半径の費用を加えず、必要な範囲だけを積分します。
 
 ここまでで縦queryと単調半径方向profileを実現しました。しかし $0<u<L$ の一部分だけで温度を上げる非単調な関数は、単調関数の最大・最小だけでは作れません。次講では床を一旦下げてスカラー引き戻しを逆にする方法を使い、任意の半径関数と角度依存を含むprofileに拡張します。
 
