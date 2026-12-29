@@ -46,11 +46,11 @@ chapters:
     title: "角度分解と接合"
   - id: ATX11
     path: textbook/volumes/dream_thater/計算系/ATX/ATX11
-    status: planned
+    status: completed
     title: "消失誤差と極限計算"
   - id: ATX12
     path: textbook/volumes/dream_thater/計算系/ATX/ATX12
-    status: planned
+    status: completed
     title: "sector指定の回路"
   - id: ATX13
     path: textbook/volumes/dream_thater/計算系/ATX/ATX13
