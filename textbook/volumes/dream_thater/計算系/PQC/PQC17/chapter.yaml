@@ -1,0 +1,29 @@
+id: PQC17
+title: "古典符号理論と復号困難性"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC9"]
+official_scope: []
+learning_objectives:
+  - Hamming重みと距離を計算できる
+  - 生成行列と検査行列の関係を証明できる
+  - 最小距離から一意訂正半径を導出できる
+  - シンドローム復号と探索困難性を区別できる
+definitions:
+  - { id: PQC17-DEF-01, name: "Hamming重みとHamming距離" }
+  - { id: PQC17-DEF-02, name: "二元線形符号と生成行列" }
+  - { id: PQC17-DEF-03, name: "線形符号の検査行列とシンドローム" }
+  - { id: PQC17-DEF-04, name: "線形符号の最小距離" }
+  - { id: PQC17-DEF-05, name: "シンドローム復号問題" }
+theorems:
+  - { id: PQC17-THM-01, name: "Hamming距離の三角不等式" }
+  - { id: PQC17-THM-02, name: "生成行列と検査行列の判定" }
+  - { id: PQC17-THM-03, name: "最小距離と非零符号語の重み" }
+  - { id: PQC17-THM-04, name: "最小距離による一意訂正半径" }
+  - { id: PQC17-THM-05, name: "低重みシンドロームの単射性" }
+canonical_examples: ["反復符号", "検査行列の列による復号"]
+problem_patterns: ["PQC17-A01","PQC17-A02","PQC17-A03","PQC17-A04","PQC17-B01","PQC17-B02","PQC17-B03","PQC17-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }
