@@ -1,7 +1,7 @@
 chapter: ATG51
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9"]
+prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9","ATOP5","ATOP9","RCG5"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.surface-strong-approximation
