@@ -137,7 +137,9 @@ $$
 
 [冪の送信と切断](../ATX14/index.md#lem-atx14-sending-cost)の整操作なので追加費用はありません。乗数の付値は $\sum_i s_i$、全入力の型を含むsectorで積を読み出せます。
 
-(4) [tapの復元](../ATX14/index.md#lem-atx14-sending-cost)のVandermonde行列は剰余が異なるため整可逆です。ここで値域を $x_1,\ldots,x_q$ とし、$V_{i\alpha}=x_\alpha^i$（$0\le i<q,\ 1\le\alpha\le q$）とします。各差 $x_\beta-x_\alpha$ の付値は0なので、$\det V=\prod_{\alpha<\beta}(x_\beta-x_\alpha)$ は単元です。従って $V^{-1}$ は整係数を持ちます。最初の $q$ 成分 $(u\widetilde x)^i$ の第 $i$ 成分に $u^{q-1-i}$ を掛けると、$\widetilde x=x_\alpha$ のときベクトルは $u^{q-1}V\boldsymbol e_\alpha$ になります。逆行列を作用させると
+(4) [tapの復元](../ATX14/index.md#lem-atx14-sending-cost)では、異なる剰余を持つラベルを復元するためVandermonde行列を用いました。ここで値域を $x_1,\ldots,x_q$ とし、$V_{i\alpha}=x_\alpha^i$（$0\le i<q,\ 1\le\alpha\le q$）とします。各差 $x_\beta-x_\alpha$ の付値は0なので、$\det V=\prod_{\alpha<\beta}(x_\beta-x_\alpha)$ は単元です。従って $V^{-1}$ は整係数を持ちます。
+
+最初の $q$ 成分 $(u\widetilde x)^i$ の第 $i$ 成分に $u^{q-1-i}$ を掛けると、$\widetilde x=x_\alpha$ のときベクトルは $u^{q-1}V\boldsymbol e_\alpha$ になります。逆行列を作用させると
 
 $$
 V^{-1}(u^{q-1}V\boldsymbol e_\alpha)=u^{q-1}\boldsymbol e_\alpha
@@ -186,7 +188,19 @@ $$
 
 です。係数のテンソル値は配置 $B$ に関して凸なので各有限最大も $(B,s)$ に関して凸、点ごとの極限も凸です。必要な分母は新変数と独立なものを払います。有限切断からの上限も凸であり、共通の背面基準を引く[錐値の構成](../ATX6/index.md#prop-atx6-existence)でも固定した凸結合の不等式が保たれます。元の $F$ の値は新変数にも $B$ にも依存しません。
 
-この増分から $b_{\|B-A\|}(s+N)$ を引くと欠損になります。任意の凸結合に現れる3点でこの誤差はそれぞれ消失します。従って極限欠損は凸です。開凸領域上で有限な凸関数は連続です。例えば内部点を囲む小さな立方体の頂点値で上から抑え、中心を挟んだ二点に凸性を適用して下からも抑えれば、その内部で変化量は距離に比例して小さくなります。
+この増分から $b_{\|B-A\|}(s+N)$ を引くと欠損になります。任意の凸結合に現れる3点でこの誤差はそれぞれ消失します。従って極限欠損は凸です。開凸領域上で有限な凸関数は連続です。ここでの欠損を $H(B,s)$ と書き、領域の内部点 $z_0=(B_0,s_0)$ を中心とする半径 $R>0$ の閉球を領域内に取ります。この球で $0\le H(B,s)\le b_{\|B-A\|}(s)$ は一様に有界です。実際、距離には有限上界、尺度には正の下界があり、$b_d(s)$ は距離に関して増加、尺度に関して減少します。球上の上界を $M$ とします。
+
+単位方向 $v$ と $0<t<R$ に対し、凸性を線分 $[z_0,z_0+Rv]$ と $[z_0-Rv,z_0+tv]$ にそれぞれ適用すると
+
+$$
+H(z_0+tv)-H(z_0)\le\frac{t}{R}(H(z_0+Rv)-H(z_0)),
+$$
+
+$$
+H(z_0+tv)-H(z_0)\ge\frac{t}{R}(H(z_0)-H(z_0-Rv)).
+$$
+
+従って $|H(z_0+tv)-H(z_0)|\le Mt/R$ であり、任意の内部点で連続です。
 
 $F=Q_A(B,s)\vee T_C$ と置くと、$(B,s)$ の欠損は0です。また $T_A\vee T_C$ が床と対象のtapを供給するので、$(C,s')$ の欠損も任意の $s'>0$ で0です。凸性より点 $(\alpha B+(1-\alpha)C,\alpha s+(1-\alpha)s')$ の欠損は0。$s'\downarrow0$ でも最終尺度 $\alpha s$ は正なので連続性が使えます。[供給による順序](../ATX8/index.md#prop-atx8-probe-order-metric)から結論です。
 <!-- proof-end -->
@@ -234,7 +248,13 @@ $$
 
 また $\|\xi\|\ge\epsilon>0$ なら4つの座標方向のどれかへの射影が $\epsilon/\sqrt2$ 以上です。この尾の評価で原点から離れた集合は有限測度、空間は可算個のそのような集合で覆えるので $\nu$ は $\sigma$ 有限です。
 
-任意の実数 $a$ に対し $(a-s)_+=\int_s^\infty\mathbf 1_{\{a>z\}}dz$ です。非負関数の積分順序交換を使い $d=\|B-A\|>0$ とすると
+事象 $E$ が成立するとき1、それ以外で0となる指示関数を $\mathbf 1_E$ と書きます。任意の実数 $a$ に対し
+
+$$
+(a-s)_+=\int_s^\infty\mathbf 1_{\{a>z\}}dz
+$$
+
+です。非負関数の積分順序交換を使い $d=\|B-A\|>0$ とすると
 
 $$
 \int(\xi\cdot(B-A)-s)_+\,d\nu
@@ -308,7 +328,7 @@ C_\alpha=\sum_{I\in\mathcal P}w_I(\cos(\theta-\theta_I))_+^\alpha
 +O_\alpha(\delta\sum_I w_I).
 $$
 
-**Fourier係数。** 周期核の係数を
+**Fourier係数。** 非負整数 $j$ に対して、周期核の係数を
 
 $$
 c_j=\int_{-\pi/2}^{\pi/2}\cos^\alpha\theta\cos(j\theta)d\theta
@@ -322,7 +342,7 @@ $$
 -(\alpha+1)\sin\theta\sin((j+1)\theta)\big)d\theta.
 $$
 
-ここで $j$ は非負整数、微分変数は $\theta$ で、$\alpha,j$ は固定します。積和公式により
+微分変数は $\theta$ で、$\alpha,j$ は固定しています。積和公式により
 
 $$
 \cos\theta\cos((j+1)\theta)
@@ -376,7 +396,13 @@ $$
 
 実軸上で零点が集積するため[零点の孤立性・恒等定理](../../../解析系/CA/CA3/index.md#thm-ca3-isolated-zeros-identity)から全半平面で零です。
 
-$\gamma>1$ を固定し $t=e^x,z=\gamma+\mathrm i y$ と置けば、連続可積分関数 $e^{-\gamma x}H(e^x)$ のFourier変換は全ての $y$ で零です。この関数は両端で0へ向かい有界でもあります。
+$\gamma>1$ を固定し $t=e^x$（$dt/t=dx$）、$z=\gamma+\mathrm i y$ と置きます。すると
+
+$$
+0=\int_{\mathbb R}e^{-\gamma x}H(e^x)e^{-\mathrm i yx}dx
+$$
+
+となり、連続可積分関数 $e^{-\gamma x}H(e^x)$ のFourier変換は全ての実周波数 $y$ で零です。この関数は両端で0へ向かい有界でもあります。
 
 [Fourier反転定理](../../../解析系/FOU/FOU3/index.md#thm-fou3-inversion)の仮定を満たします（元の関数は連続かつ可積分で、変換は零関数なので可積分です）。
 
@@ -474,7 +500,7 @@ $$
 \mathbb E a=\frac12\int_{-1}^{1}\sqrt{1-z^2}\,dz=\frac{\pi}{4}.
 $$
 
-平面角度は一様で $a$ と独立です。ここで $a$ は球面方向の射影長であり、前節の地点や床の記号ではありません。$a>0$ と整数 $m\ge1$ を固定して長さの変数 $t$ を $y=at/m$ に変換します。逆変換は $t=my/a$、$dt/dy=m/a$ です。長さ密度 $te^{-t}$ にこのJacobianを掛けると、$X/m$ のEuclid長 $y>0$ の条件付き密度は
+平面角度は一様で $a$ と独立です。ここで $a$ は球面方向の射影長であり、前節の地点や床の記号ではありません。$a>0$ と整数 $m\ge1$ を固定して長さの変数 $t$ を $y=at/m$ に変換します。逆変換は $t=my/a$、$dt/dy=m/a$ です。長さ密度 $te^{-t}$ にこの正の変換係数を掛けると、$X/m$ のEuclid長 $y>0$ の条件付き密度は
 
 $$
 \frac{my}{a}e^{-my/a}\frac ma
@@ -556,7 +582,7 @@ $$
 
 **問題**
 
-$p=5$ とし、$d_1,d_2$ の付値を2,3、精度を7とする。$d_1^id_2^j$ が精度だけから零と分かる条件と、残り得る指数を列挙してください。
+$p=5$ とし、$d_1,d_2$ の付値を2,3、精度を7とする。非負整数 $i,j$ に対し $d_1^id_2^j$ が精度だけから零と分かる条件と、残り得る指数を列挙してください。
 
 <!-- solution-start -->
 **詳細解答**
