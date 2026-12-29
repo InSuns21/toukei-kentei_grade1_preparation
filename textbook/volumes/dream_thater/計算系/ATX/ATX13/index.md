@@ -6,7 +6,7 @@
 
 ## 1. 位置の変更とtapの交換
 
-同じ項を読む場合でも、葉の位置やプローブの位置を変えると増分は変わります。まず回路評価を含む値の凸性を確認します。
+同じ項を読む場合でも、葉の位置やプローブの位置を変えると増分は変わります。以下では[contextと分離tap](../ATX5/index.md#def-atx5-context)、[sectorに沿った三角変換](../ATX6/index.md#def-atx6-triangular)、[プローブ](../ATX7/index.md#def-atx7-probe)を前講までと同じ意味で用います。まず回路評価を含む値の凸性を確認します。
 
 <a id="prop-atx13-moving-terms"></a>
 
@@ -29,7 +29,7 @@
 
 通常の値と読み出しについては[三角変換不変性](../ATX6/index.md#lem-atx6-reindex)と[錐値の平行移動則](../ATX6/index.md#prop-atx6-existence)が使えます。三角変換は葉を新変数の関数に読み替え、標準評価で追加する証人をそのまま対応させます。変数ブロックの大きさとsectorは変わらず、評価の付着の基準値も不変です。
 
-平行移動の場合はsector上の温度を確認します。縦単位ベクトルを $e$、方向を $n$ とすると、固定ベクトル $v$ の温度は
+平行移動の場合は[sector上の方向別温度](../ATX5/index.md#def-atx5-sector)を確認します。縦単位ベクトルを $e$、単位方向を $n$ とすると、固定ベクトル $v$ の温度は
 
 $$
 \tau_v(n)=\frac{n\cdot v}{n\cdot e}.
@@ -37,7 +37,7 @@ $$
 
 固定sectorは開半円内の閉区間なので分母は正の下界を持ちます。従って有限個のsector全体で $|\tau_v(n)|\le M$ となる実数 $M$ を取れます。
 
-高さ $h+M$、床 $a$ の合同マスクを移動したものは、高さ $h$、床 $a-M$ のマスク以上です。[合同の計算則](../ATX12/index.md#prop-atx12-sector-congruence-rules)により断片の一致は移動後も成立します。
+[sector合同の温度マスク](../ATX12/index.md#def-atx12-sector-congruence)は高さ $h+M$、床 $a$ から出発します。地点の温度は $\tau_{p+v}(n)=\tau_p(n)+\tau_v(n)$ なので、移動後の高さは少なくとも $(h+M)-M=h$、床は少なくとも $a-M$ です。[合同の計算則](../ATX12/index.md#prop-atx12-sector-congruence-rules)により断片の一致は移動後も成立します。
 
 逆移動 $-v$ で逆向きも成立し、床付きの値と有界プローブもそれぞれ床・上下温度を $M$ だけ緩めれば保たれます。
 
@@ -73,7 +73,7 @@ $$
 
 $t=0$ で全入力の共通床を $a$ とします。移動後の第二入力には $a+t$ のtapが供給されるため $t\ge0$ で共通床 $a$ が保たれ、第二入力は零と温度 $a+t$ で合同です。
 
-固定回路の経路係数には正の下界 $\sigma$ があるので、[回路の有限温度精度伝播](../ATX12/index.md#prop-atx12-sector-circuit-precision)より出力は第二入力を零に置換した出力と温度 $a+\sigma t$ で合同です。
+固定回路の[経路係数](../ATX12/index.md#def-atx12-sector-circuit-path-factor)には正の下界 $\sigma$ があり、第一入力は変更しないためどの温度でも自分自身と合同です。従って全葉は温度 $a+t$ で対応し、[回路の有限温度精度伝播](../ATX12/index.md#prop-atx12-sector-circuit-precision)より出力は第二入力を零に置換した出力と温度 $a+\sigma t$ で合同です。
 
 出力プローブの上界温度の最大を $H$ とすると、$t\ge\max(0,(H-a)/\sigma)$ で全出力読み出しを置換できます。[項読み出しの付着則](../ATX12/index.md#prop-atx12-sector-term-attachment-rule)により増分は不変です。置換後は第一contextのみの関数なので積加法性から第二contextの値が差で消え、$c(t)$ は目的の増分 $c_0$ になります。十分大きい正の $t$ を取って凸性を $0,2t$ の中点に使うと
 
@@ -115,7 +115,7 @@ $$
 D\le C_z-d_z+C_y.
 $$
 
-付着順を逆にします。差 $y-w$ も床で供給されています。仮定を差に適用して $F_z(\Gamma(x,y-w))$ を供給できます。[項群](../ATX12/index.md#def-atx12-sector-term-group)の双加法性により
+付着順を逆にします。差 $y-w$ も床で供給されています。仮定を差に適用して $F_z(\Gamma(x,y-w))$ を供給できます。[sector指定乗法gate](../ATX12/index.md#def-atx12-sector-multiplication-gate)の双加法性（生の積の双加法性を[項群](../ATX12/index.md#def-atx12-sector-term-group)に移したもの）により
 
 $$
 \Gamma(x,y-w)=\Gamma(x,y)-\Gamma(x,w).
@@ -141,7 +141,7 @@ $$
 
 容量差を使う[欠損の単調性](../ATX8/index.md#prop-atx8-probe-deficit-monotonicity)から比較プローブを拡大した場合の欠損は元の欠損以上なので、拡大して上界を計算しても構いません。
 
-複数の鎖が同じ旧変数に依存しているときは、そのうち一つを進める前に他の読み出しを付着します。その条件のもとで残る費用を区別します。
+複数の鎖が同じ旧変数に依存しているときは、そのうち一つを進める前に他の読み出しを付着します。[リストの欠損量](../ATX8/index.md#def-atx8-probe-list-deficit)は容量の和から結合増分を引いたものです。その条件のもとで残る費用を区別します。
 
 <a id="def-atx13-conditional-deficit"></a>
 
@@ -182,16 +182,29 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx13-literal-size -->
-**定義の確認**。$\mathcal O=\mathbb Z[t]/(t^2-2)$ の基底を $1,t$ とし、$x=2+t$ または $-1+3t$ を取る関数を考えます。全座標は絶対値3以下なので $G=\ln3$ が使えます。値域は有限で、各添字でtapできます。
+**定義の確認**。$\mathcal O=\mathbb Z[t]/(t^2-2)$ の基底を $1,t$ とし、$x=2+t$ または $-1+3t$ を取る関数を考えます。基底 $1,t$ に関する座標組はそれぞれ $(2,1),(-1,3)$ です。全割当てで四つの座標の絶対値が3以下なので $e^G=3$、すなわち $G=\ln3$ が使えます。値域は有限で、各添字でtapできます。
 <!-- definition-example-end -->
 
-固定基底 $e_1,\ldots,e_D$ で積を $e_i e_j=\sum_k m_{ijk}e_k$ と展開します。各出力座標は積の座標の和なので、環定数を
+階数 $d\ge1$ の場合、固定基底 $e_1,\ldots,e_d$ で積を $e_i e_j=\sum_{k=1}^d m_{ijk}e_k$ と展開します。整数 $m_{ijk}$ は基底どうしの積の第 $k$ 座標（構造定数）です。入力を $x=\sum_i x_i e_i,\ y=\sum_j y_j e_j$ と書くと、分配法則から
+
+$$
+xy=\sum_{k=1}^d\left(\sum_{i,j=1}^d x_i y_j m_{ijk}\right)e_k.
+$$
+
+従って第 $k$ 座標の絶対値は
+
+$$
+\left|\sum_{i,j} x_i y_j m_{ijk}\right|
+\le e^{G_1+G_2}\sum_{i,j}|m_{ijk}|.
+$$
+
+ここで $G_1,G_2$ はそれぞれ $x,y$ の対数サイズ上界です。全座標を同時に抑える環定数を
 
 $$
 C=\ln\max\left(1,\max_k\sum_{i,j}|m_{ijk}|\right)
 $$
 
-と取れば、各入力座標の絶対値上界 $e^{G_1},e^{G_2}$ に対して積の座標は $e^{G_1+G_2+C}$ 以下です。整数の積を計算するだけならサイズの和に環定数を足せば十分ですが、gateの出力は指定sectorでの断片です。その断片を小さく選ぶための余裕を、各gateにあらかじめ割り当てます。
+と取れば、各入力座標の絶対値上界 $e^{G_1},e^{G_2}$ に対して積の座標は $e^{G_1+G_2+C}$ 以下です。階数0の零環を許す場合は全座標条件が空なので $C=0$ とします。整数の積を計算するだけならサイズの和に環定数を足せば十分ですが、gateの出力は指定sectorでの断片です。その断片を小さく選ぶための余裕を、各gateにあらかじめ割り当てます。
 
 <a id="def-atx13-integral-circuit"></a>
 
@@ -207,7 +220,7 @@ $$
 **定義の確認**。$\mathbb Z$ では $C=0$。サイズ $\ln2,\ln3$ の葉を $L=2$ のgateで掛ければ構文サイズは $\ln6+4$。この値にサイズ0の値を足すと上界は $\ln6+4+\ln2$ です。これは後で選ぶ整数代表のための予算であり、単なる積の絶対値の対数ではありません。
 <!-- definition-example-end -->
 
-一つの商環で合同になっても、別の商環では合同にならない可能性があります。整数値に対して全商環で同じ条件を要求します。
+一つの商環で合同になっても、別の商環では合同にならない可能性があります。ここでいう合同は、整数の剰余の一致そのものではなく、還元した値どうしの差が指定温度で供給される[sector上の合同](../ATX12/index.md#def-atx12-sector-congruence)です。整数値に対して全商環で同じ条件を要求します。
 
 <a id="def-atx13-integral-shadow"></a>
 
@@ -225,7 +238,7 @@ $$
 
 例えば法11の中心区間は $[-5,5]$ です。$x=3,y=-4$ なら差7は剰余としては $-4$ で、整数としての差を戻すには11を追加します。中心持ち上げの非線形性を、この少数の繰り上がりとして記録します。
 
-以後 $\omega(I)$ は[角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)、$\phi$ は加法群の準同型を表します。
+以後 $\omega(I)$ は[角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)、$\phi$ は加法群の準同型を表します。$t_+=\max(t,0)$ と書き、温度の床からの正の超過だけを数えます。
 
 <a id="lem-atx13-angular-cut"></a>
 
@@ -256,7 +269,27 @@ $$
 
 奇数 $M$ を $e^{G+L}\le M\le2e^{G+L}$ に取ります。この区間の長さは $e^{G+L}\ge e^2>2$ なので奇数が存在します。各座標を $-(M-1)/2$ から $(M-1)/2$ の整数に持ち上げます。$|x_j|\le e^G < (M-1)/2$（$L\ge2$）なので元の $x$ はこの中心持ち上げと一致します。
 
-**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、二sectorの共通境界を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。$u$ は縦方向からの角度 $\vartheta$ の $\tan\vartheta$ に符号と定数を加えたものです。地点 $P$ を選んで温度を
+**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、二sectorの共通境界を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。
+
+縦方向からの角度を $\vartheta$、境界角を $\vartheta_0$ とし、
+
+$$
+u=\pm(\tan\vartheta-\tan\vartheta_0)
+$$
+
+と置きます。符号は $J$ 側が正になるように選びます。横単位ベクトル $f$ を $n\cdot f=\sin\vartheta$ となる向きに取ります。地点 $P=p_e e+p_f f$ の温度は
+
+$$
+\tau_n(P)=p_e+p_f\tan\vartheta.
+$$
+
+従って係数を
+
+$$
+p_e=H\mp s\tan\vartheta_0,\qquad p_f=\pm s
+$$
+
+と取れば温度を
 
 $$
 \tau_P(u)=H+su,\qquad s\longrightarrow+\infty
@@ -270,9 +303,26 @@ $$
 
 $\bar y$ の中心持ち上げを $y$ とします。床で局所計算でき、各座標は $(M-1)/2\le e^{G+L}$ 以下です。$K$ で $\tau_P>a$ となるのは $-(H-a)/s<u\le0$ の部分だけです。
 
+角度を動かす変数は $\vartheta$、境界角 $\vartheta_0$ は固定です。開半円内では $\cos\vartheta>0$ なので、
+
 $$
-d\omega=\tfrac12\cos^3\vartheta\,|du|\le\tfrac12|du|.
+\frac{du}{d\vartheta}=\pm\frac1{\cos^2\vartheta}.
 $$
+
+積分の変数を角度から $u$ に替えると
+
+$$
+|d\vartheta|=\cos^2\vartheta\,|du|.
+$$
+
+角度質量の定義 $d\omega=\tfrac12\cos\vartheta\,|d\vartheta|$ から
+
+$$
+d\omega=\tfrac12\cos^3\vartheta\,|du|
+\le\tfrac12|du|.
+$$
+
+ここで絶対値は $u$ の向きが角度の向きと逆でも測度を正に取るためです。
 
 [角度マスクの長さ](../ATX10/index.md#prop-atx10-probe-mask-calculus)による増分上界は、$K$ の床付き変数について
 
@@ -289,7 +339,21 @@ $$
 x-y=v+c
 $$
 
-と分解します。$v$ は $P$ と床 $a$ で局所計算できます。$c$ も床で計算できます。各旧割当てを固定すると新変数 $\bar y_j$ は一様です。$K=(M-1)/2$ と書くと、$x_j\ge0$ では $y_j<x_j-K$ のときだけ差が箱を上に出ます。整数区間 $[-K,x_j-K-1]$ の要素数は $x_j$ です。負の場合は符号を逆にして同じ計数ができ、いずれも $|x_j|$ 個です。
+と分解します。$v$ は $P$ と床 $a$ で局所計算できます。$c$ も床で計算できます。各旧割当てを固定すると新変数 $\bar y_j$ は一様です。中心区間の整数端点を $m=(M-1)/2$ と書きます（sector $K$ とは別の量です）。
+
+$x_j\ge0$ では差が箱を上に出る条件は $x_j-y_j>m$ です。従って
+
+$$
+-m\le y_j\le x_j-m-1
+$$
+
+の整数を数えると $x_j$ 個です（零なら空区間）。負の場合は差が箱を下に出る条件が $x_j-y_j<-m$ となります。
+
+$$
+x_j+m+1\le y_j\le m
+$$
+
+の整数を数えると $-x_j$ 個です。いずれも $|x_j|$ 個です。
 
 従って $c_j$ は $-M,0,M$ のいずれかで、条件付き確率は
 
@@ -297,14 +361,30 @@ $$
 \Pr(c_j\ne0\mid\text{旧割当て})=\frac{|x_j|}{M}\le e^{-L}.
 $$
 
-旧割当てで平均すると無条件確率 $p_j=\Pr(c_j\ne0)$ も $e^{-L}$ 以下です。事象の有無と非零時の符号を分ける[まれな例外のエントロピー上界](../ATX6/index.md#prop-atx6-rare)より
+旧割当てで平均すると無条件確率 $p_j=\Pr(c_j\ne0)$ も $e^{-L}$ 以下です。[まれな例外のエントロピー上界](../ATX6/index.md#prop-atx6-rare)の証明と同じく、非零事象の有無と非零時の符号を分けます。非零時の符号は高々二種類なので、$0<p_j<1$ のとき
+
+$$
+\operatorname{Ent}(c_j)
+\le -p_j\ln p_j-(1-p_j)\ln(1-p_j)+p_j\ln2.
+$$
+
+$-\ln(1-p_j)=\int_0^{p_j}(1-t)^{-1}\,dt\le p_j/(1-p_j)$ から、第二項は $p_j$ 以下です。従って
 
 $$
 \operatorname{Ent}(c_j)\le p_j(1-\ln p_j+\ln2)
 \le e^{-L}(1+L+\ln2)\le2Le^{-L}.
 $$
 
-中間の関数は $0<p\le1$ で導関数 $\ln(2/p)>0$、最後は $L\ge2$ から従います。$p=0$ は連続延長で0です。各座標のエントロピーの和は組のエントロピーの上界なので、[錐値のエントロピーtap上界](../ATX6/index.md#prop-atx6-entropy-copy)を床 $a$、追加温度 $H$ の $c$ に適用した費用は
+中間の関数を $f(p)=p(1-\ln p+\ln2)$ と置きます。動かす変数は確率 $p$ で、正の範囲では
+
+$$
+f'(p)=\frac{df}{dp}=\ln(2/p)>0
+\qquad(0<p\le1).
+$$
+
+従って $p_j$ を上界 $e^{-L}$ に置き換えられ、最後は $1+\ln2\le2\le L$ から従います。$p=0$ は連続延長で0です。
+
+各座標のエントロピーの和は組のエントロピーの上界なので、[錐値のエントロピーtap上界](../ATX6/index.md#prop-atx6-entropy-copy)を床 $a$、追加温度 $H$ の $c$ に適用した費用は
 
 $$
 (H-a)\omega(B)\operatorname{Ent}(c)
@@ -372,6 +452,12 @@ $$
 
 $$
 \rho_w=\min(1,m_1\rho_{w_1},m_2\rho_{w_2}).
+$$
+
+生の積の差を、第一入力だけを変更した差と第二入力だけを変更した差に分けます。双加法性により、例えば
+
+$$
+xy-x'y'=(x-x')y+x'(y-y').
 $$
 
 一つの入力を変えるごとに他方の床 $a$ を保ったまま[gateの温度伝播](../ATX12/index.md#lem-atx12-gate-temperature-propagation)を使うと、超過温度はそれぞれ $m_1\rho_{w_1}(H-a)$、$m_2\rho_{w_2}(H-a)$ 以上です。新しい切断の超過温度は $H-a$。三つの差を[合同の計算則](../ATX12/index.md#prop-atx12-sector-congruence-rules)で加えるとその最小が残ります。出力では $\rho_w\ge\sigma$ より $a+\rho_w(H-a)\ge h$ となります。商環の選択は整数付着に使っていないので同じshadowが全商環で働きます。
