@@ -230,11 +230,11 @@ chapters:
     title: "巨視的順序・格子・区間・clippingと純粋性：極限の契約"
   - id: ATG57
     path: textbook/volumes/dream_thater/計算系/ATG/ATG57
-    status: planned
+    status: completed
     title: "binary registerの桁と局在化：読み取りから状態を構成"
   - id: ATG58
     path: textbook/volumes/dream_thater/計算系/ATG/ATG58
-    status: planned
+    status: completed
     title: "置換極限による線形作用：grading・slicingと片側評価"
   - id: ATG59
     path: textbook/volumes/dream_thater/計算系/ATG/ATG59

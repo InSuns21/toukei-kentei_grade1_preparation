@@ -1,0 +1,15 @@
+id: "ATG58"
+title: "置換極限による線形作用：grading・slicingと片側評価"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG57","ATG55","ATG54","ATG53","ATG48"]
+official_scope: []
+learning_objectives: ["小さい支持の置換と恒等線形部の実装の変位を評価する","置換極限を構成し平衡化と桁移動で行列式公式を導く","実部分空間の段階分解と温度分割を構成する","比較器の片側の尾の評価から一様局在を得る"]
+definitions: [{"id":"ATG58-DEF-01","name":"行列の格子実装"},{"id":"ATG58-DEF-02","name":"pad の比較器"}]
+theorems: [{"id":"ATG58-LEM-01","name":"小さい支持の置換"},{"id":"ATG58-LEM-02","name":"恒等線形部の実装の変位"},{"id":"ATG58-PROP-03","name":"絶対行列式1の作用"},{"id":"ATG58-THM-04","name":"pad の実基底変換"},{"id":"ATG58-LEM-05","name":"実部分空間に沿う段階分解"},{"id":"ATG58-PROP-06","name":"pad の温度分割"},{"id":"ATG58-LEM-07","name":"比較器の片側の尾の評価"}]
+canonical_examples: ["実加算行列の格子実装","番地と緩衝帯の桁上がり","対角行列の桁移動","差の商と対角核の切断"]
+problem_patterns: ["ATG58-A01","ATG58-A02","ATG58-A03","ATG58-A04","ATG58-B01","ATG58-B02","ATG58-B03","ATG58-B04","ATG58-C01","ATG58-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":18,"exercises":8,"review":6}
