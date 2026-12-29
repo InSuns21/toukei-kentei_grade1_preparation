@@ -174,7 +174,7 @@ $H^2(X_J;\mathbb Z)$ は単連結性と [コホモロジーの普遍係数定理
 
 $$
 (\pm 2a)^2=4a^2=0.
-$
+$$
 
 位相量も $\chi=24,\sigma=-16$ のままなので [SW期待次元公式](../DIFF4D13/index.md#thm-diff4d13-index) は
 
