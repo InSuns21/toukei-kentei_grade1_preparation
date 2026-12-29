@@ -9,7 +9,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（レプリカ安定化と支持）"]
-    requires: []
+    requires: ["arithmetic-tensor.tensor-center","arithmetic-tensor.thermal-template-theorem"]
   - id: arithmetic-tensor.finite-average
     name: "レジスタの平均消去"
     kind: lemma
@@ -27,7 +27,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（アンカー直線と読み取り）"]
-    requires: ["arithmetic-tensor.finite-stabilization"]
+    requires: ["arithmetic-tensor.finite-stabilization","arithmetic-tensor.thermal-template-theorem"]
   - id: arithmetic-tensor.finite-reading
     name: "統計量の読み取り"
     kind: lemma

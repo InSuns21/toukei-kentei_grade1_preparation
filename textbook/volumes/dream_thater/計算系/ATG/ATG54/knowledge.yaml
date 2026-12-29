@@ -33,7 +33,7 @@ concepts:
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（温度キャップ）"]
-    requires: ["arithmetic-tensor.finite-anchor"]
+    requires: ["arithmetic-tensor.finite-anchor","arithmetic-tensor.thermal-template-theorem"]
   - id: arithmetic-tensor.finite-shear
     name: "shear 変位の評価"
     kind: proposition
