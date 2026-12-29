@@ -1,0 +1,25 @@
+id: ABC2
+title: "abcの同値な定式化：有限例外と定数の量化"
+volume: foundations
+status: supplementary
+prerequisites: ["ABC1"]
+official_scope: []
+learning_objectives:
+  - "古典的abcの量化順序を説明できる"
+  - "有限例外形式と定数付き不等式の同値性を両方向に証明できる"
+  - "指数1で一様定数が存在しないことを無限族から証明できる"
+  - "存在・有限性と有効な列挙を区別できる"
+definitions:
+  - { id: ABC2-DEF-02, name: "古典的abcの主張" }
+  - { id: ABC2-DEF-01, name: "abcの有限例外形式における例外集合" }
+theorems:
+  - { id: ABC2-THM-01, name: "abcの三つの同値な形式" }
+  - { id: ABC2-THM-02, name: "指数1に対する一様定数の不存在" }
+canonical_examples:
+  - "誤差1/2の有限例外への上界の代入"
+  - "4の3冪を使った指数1の反例族"
+problem_patterns: [ABC2-A01, ABC2-A02, ABC2-A03, ABC2-A04, ABC2-B01, ABC2-B02, ABC2-B03, ABC2-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 3, exercises: 3, review: 1 }

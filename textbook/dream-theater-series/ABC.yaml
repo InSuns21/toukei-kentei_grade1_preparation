@@ -1,0 +1,150 @@
+version: 1
+id: ABC
+title: "abc予想・有効不等式・高次元abc"
+plan: textbook/plans_progress/DREAM_THEATER_ABC_CONJECTURE_PROOF_STUDY_PLAN.md
+chapter_root: textbook/volumes/dream_thater
+chapters:
+  - id: ABC1
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC1
+    status: completed
+    title: "radicalとquality：足し算と素因数の関係"
+  - id: ABC2
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC2
+    status: completed
+    title: "abcの同値な定式化：有限例外と定数の量化"
+  - id: ABC3
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC3
+    status: planned
+    title: "Mason–Stothers定理：標数0の多項式abc、Wronskianと重根、正標数反例"
+  - id: ABC4
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC4
+    status: planned
+    title: "関数体FermatとRiemann–Hurwitz：多項式abcの応用、整数版と混同しない"
+  - id: ABC5
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC5
+    status: planned
+    title: "Fermat型・Beal型・Fermat–Catalan：abcからの条件付き有限性、指数の範囲と有限性≠不存在"
+  - id: ABC6
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC6
+    status: planned
+    title: "Hall・Pillai・Catalan型方程式：abcによる条件付き評価と既知の独立定理の区別"
+  - id: ABC7
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC7
+    status: planned
+    title: "Frey曲線と判別式・導手：2の素点を分けSzpiro型不等式との関係を導く"
+  - id: ABC8
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC8
+    status: planned
+    title: "数値探索：quality上位例と固定εの最適候補、探索範囲の有限性を証明と区別"
+  - id: ABC9
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC9
+    status: planned
+    title: "有限障害定理の入出力：整数probe・Witt jet・置換と平行移動の仮定を定式化"
+  - id: ABC10
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC10
+    status: planned
+    title: "同時消滅条件の個数：Witt変数と通常変数、次数・rankの台帳"
+  - id: ABC11
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC11
+    status: planned
+    title: "平行移動下の可除性：有限長Witt環の合同と零点条件"
+  - id: ABC12
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC12
+    status: planned
+    title: "base slotの零点評価と標的での非消滅：補助多項式の線形代数"
+  - id: ABC13
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC13
+    status: planned
+    title: "有限リストの高さ区間・長さと桁座標：整数行列への符号化"
+  - id: ABC14
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC14
+    status: planned
+    title: "probeのノルム釣合い・係数pairing：行列の次元と積公式の準備"
+  - id: ABC15
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC15
+    status: planned
+    title: "一つのjetの三多項式表示：通常Taylor成分の分離"
+  - id: ABC16
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC16
+    status: planned
+    title: "Witt多項式のpolarization：双対平行移動から線形形式、channel上界"
+  - id: ABC17
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC17
+    status: planned
+    title: "同時freeness：線形形式の独立性・非零標的・全選択の整合"
+  - id: ABC18
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC18
+    status: planned
+    title: "jet packetと中央平行移動：共通座標・elementary move・復号の契約"
+  - id: ABC19
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC19
+    status: planned
+    title: "制限されない因子での頑健復号：rankと二誤差の推定"
+  - id: ABC20
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC20
+    status: planned
+    title: "リスト間の有理輸送：elementary lineでの次数低下・補間節点変換"
+  - id: ABC21
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC21
+    status: planned
+    title: "全ラベル共通入力：tensor比較データと二誤差構築、ATGの定理の適用"
+  - id: ABC22
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC22
+    status: planned
+    title: "配置テンソル・素点選択・剰余体：アデール比較と二行列rank、共有ラベルの凸性"
+  - id: ABC23
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC23
+    status: planned
+    title: "区別された位置の四点配置：mask付き輸送、最初のprobeの挿入"
+  - id: ABC24
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC24
+    status: planned
+    title: "一因子・多数位置のテスト：保存量・標的検出・有限障害の矛盾まで閉じる"
+  - id: ABC25
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC25
+    status: planned
+    title: "例外高さ区間の数え上げ：η・dyadic区間・直接abcの有限例外、閾値の意味"
+  - id: ABC26
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC26
+    status: planned
+    title: "移動する一次因子と数体変更：無限素点のサイズ・因子正規化・根の選択"
+  - id: ABC27
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC27
+    status: planned
+    title: "単純根のWitt座標と通常Taylor係数：依存方向の消滅、代数座標の消去"
+  - id: ABC28
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC28
+    status: planned
+    title: "移動因子の局所最小値と曲線：選んだ枝の整数行列・分岐寄与・追加点除去、有限リストの有効選択"
+  - id: ABC29
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC29
+    status: planned
+    title: "三標点直線でのVojta特殊化：DIOG22とVJTの明示定数から整数abcを導く"
+  - id: ABC30
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC30
+    status: planned
+    title: "明示的塔型閾値・厳密cutoff：対数とεの選択、(1,1,2)の比との比較"
+  - id: ABC31
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC31
+    status: planned
+    title: "最小Kεの達成・有理ε=p/qの正確比較：比のq乗、primitive recursive列挙、効率との違い"
+  - id: ABC32
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC32
+    status: planned
+    title: "数体・高次元abc・四項版の例外超曲面：座標比次数、最小閉例外集合と計算可能性、Lean定義の照合"
+  - id: ABC33
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC33
+    status: planned
+    title: "IUTの問題設定：anabelian幾何・Frobenioid・Θ-link・log-linkの役割、原論文I–IVの主張と適用範囲（概説）"
+  - id: ABC34
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC34
+    status: planned
+    title: "IUT III系3.12の論点：Scholze–Stixの反論とMochizukiの応答、両立しない証明評価を比較"
+  - id: ABC35
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC35
+    status: planned
+    title: "Alpöge–Anonymous–Claude版のstatement bridge：配布LeanとFormal Conjecturesの定義、OpenAI版と別証明として比較"
+  - id: ABC36
+    path: textbook/volumes/dream_thater/代数系/ABC/ABC36
+    status: planned
+    title: "ClassicalABC/EffectiveABC/SharpHigherABC/MinimalFourTermExceptionの比較器・kernel・自然言語証明責務の総合照合"
