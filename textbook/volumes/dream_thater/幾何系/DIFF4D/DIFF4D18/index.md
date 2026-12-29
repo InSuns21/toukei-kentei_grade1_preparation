@@ -6,7 +6,7 @@
 
 複素次元2の閉連結Kähler多様体 $X$ を考えます。[Kähler構造](../../KAH/KAH1-01/index.md#def-kah1-01-kahler-structure) から閉じた非退化実2形式 $\omega$ が得られ、$\omega^2/2$ が複素向きの体積形式になります。従って $(X,\omega)$ はシンプレクティック4多様体です。
 
-[Kähler標準束](../../KAH/KAH1-12/index.md#def-kah1-12-canonical) は $K_X=\Lambda^{2,0}T^*X$ という正則線束です。本講ではその第一Chern類を $\kappa=c_1(K_X)$ と書き、線束自体と区別します。[標準束の符号と第一Chern類](../../KAH/KAH1-12/index.md#cor-kah1-12-canonical-sign) から $\kappa=-c_1(T^{1,0}X)$ です。
+[Kähler標準束](../../KAH/KAH1-12/index.md#def-kah1-12-canonical) は $K_X=\bigwedge^2(T^{1,0}X)^*$ という正則線束です。本講ではその第一Chern類を $\kappa=c_1(K_X)$ と書き、線束自体と区別します。[標準束の符号と第一Chern類](../../KAH/KAH1-12/index.md#cor-kah1-12-canonical-sign) から $\kappa=-c_1(T^{1,0}X)$ です。
 
 複素構造が定める自然な[Spinᶜ構造](../DIFF4D2/index.md#def-diff4d2-spinc-structure)では、$\Lambda^{p,q}$ は型 $(p,q)$ の複素微分形式の束を表し、$\Lambda^{0,0}$ は自明な複素線束です。正・負の[スピノル束](../DIFF4D2/index.md#def-diff4d2-spinor-bundles)は
 
@@ -24,19 +24,19 @@ $$
 
 その第一Chern類は $-\kappa$、共役Spinᶜ構造では $\kappa$ となります。
 
-一方、[実二次コホモロジー全体の符号](../../HOD/HOD1-13/index.md#cor-hod1-13-full-signature) は
+Hodge数 $h^{p,q}$ は型 $(p,q)$ の複素調和形式の空間の複素次元です。一方、[実二次コホモロジー全体の符号](../../HOD/HOD1-13/index.md#cor-hod1-13-full-signature) は
 
 $$
 b^+=1+2h^{2,0},\qquad b^-=h^{1,1}-1
 $$
 
-です。Hodge数 $h^{p,q}$ は型 $(p,q)$ の複素調和形式の空間の複素次元です。特に正則2形式が1個以上独立に存在すれば $b^+\ge3$ となり、SWのchamber依存性がなくなります。Kähler曲面でも $h^{2,0}=0$ なら $b^+=1$ です。
+です。特に正則2形式が1個以上独立に存在すれば $b^+\ge3$ となり、SWのchamber依存性がなくなります。Kähler曲面でも $h^{2,0}=0$ なら $b^+=1$ です。
 
 <a id="thm-diff4d18-canonical-basic"></a>
 
 <!-- formal-statement-start -->
 > **定理（Kähler標準類のSW非零性）**  
-> 閉連結Kähler曲面 $X$ が $b_2^+(X)>1$ を満たすとする。複素構造から定まるSpinᶜ構造とその共役構造のSW不変量の絶対値はともに1である。特に $\pm c_1(K_X)$ はSW基本類である。
+> 閉連結Kähler曲面 $X$ を複素向きで考え、$b_2^+(X)>1$ とする。複素構造から定まるSpinᶜ構造とその共役構造のSW不変量の絶対値はともに1である。特に $\pm c_1(K_X)$ はSW基本類である。
 <!-- formal-statement-end -->
 
 これはTaubesのシンプレクティック4多様体に対する非零性定理の適用です。[Stipsicz, Symplectic 4–manifolds, Stein domains, Seiberg–Witten theory and mapping class groups, Theorem 2.3, p.176](https://msp.org/gtm/2015/19-1/gtm-v19-n1-p07-s.pdf)。符号はホモロジー向きに依存します。$\kappa=0$ の場合に異なる二つの基本類があるという主張ではありません。
@@ -170,7 +170,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[連結和の交叉形式とEuler標数の計算](../DIFF4D16/index.md#prop-diff4d16-sum-dimension) を用います。$\overline{\mathbb{CP}^2}$ は $\chi=3,\sigma=-1$、交叉形式 $(-1)$ なので 二つの4球を取り除いて境界の3球面で貼り合わせると、Euler標数は各4球の分だけ2減少し、境界のEuler標数は0なので
+[連結和の交叉形式とEuler標数の計算](../DIFF4D16/index.md#prop-diff4d16-sum-dimension) を用います。$\overline{\mathbb{CP}^2}$ は $\chi=3,\sigma=-1$、交叉形式 $(-1)$ です。二つの4球を取り除いて境界の3球面で貼り合わせると、Euler標数は各4球の分だけ2減少し、境界のEuler標数は0なので
 
 $$
 \chi(\widetilde X)=\chi(X)+3-2=\chi(X)+1.
@@ -350,7 +350,7 @@ K3の三回ブローアップの基本類の数と平方、$\chi,\sigma$、期�
 ### DIFF4D18-C1 曲面上の点をブローアップする
 - Level: C
 
-K3の滑らかな4次超曲面上の滑らかな超平面切断 $C$ の1点をブローアップする。新しい曲面 $\widetilde C$ の類を $A'=A-[E]$ と書く（ここで右辺の $A$ は元のホモロジー直和成分への包含であり、コホモロジーの引戻し $\pi^*$ ではない）。自己交叉、$\pm e$ での評価、種数下界と最小種数を求めよ。
+滑らかな4次超曲面であるK3曲面上の滑らかな超平面切断 $C$ の1点をブローアップする。元の曲面の類を $A=[C]$ とする。新しい曲面 $\widetilde C$ の類を $A'=A-[E]$ と書く（ここで右辺の $A$ は元のホモロジー直和成分への包含であり、コホモロジーの引戻し $\pi^*$ ではない）。自己交叉、$\pm e$ での評価、種数下界と最小種数を求めよ。
 
 <!-- solution-start -->
 **詳細解答**。$A^2=4$、元の成分と例外成分は直交するので
