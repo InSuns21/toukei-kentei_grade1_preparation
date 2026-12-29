@@ -207,7 +207,7 @@ chapters:
   - id: ATG51
     path: textbook/volumes/dream_thater/計算系/ATG/ATG51
     status: completed
-    title: "曲面の安定性と小円板の熱流：近似誤差と不等式"
+    title: "曲面の安定性と小円板の熱流：近似の誤差と不等式"
   - id: ATG52
     path: textbook/volumes/dream_thater/計算系/ATG/ATG52
     status: completed
