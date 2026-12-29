@@ -2,7 +2,7 @@ id: ABC1
 title: "radicalとquality：足し算と素因数の関係"
 volume: foundations
 status: supplementary
-prerequisites: ["RNG3"]
+prerequisites: ["RNG3", "F0-00A1"]
 official_scope: []
 learning_objectives:
   - "正整数のradicalと積の公式を計算・証明できる"

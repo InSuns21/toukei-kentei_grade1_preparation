@@ -181,7 +181,7 @@ $$
 <!-- proof-start -->
 ### 証明
 
-[qualityの定義](#def-abc1-quality)と $\log R>0$ より $q>s$ は $\log c>s\log R$ と同値です。指数関数は単調増加なので $c>\exp(s\log R)=R^s$ と同値になります。
+[abc三つ組のquality](#def-abc1-quality)と $\log R>0$ より $q>s$ は $\log c>s\log R$ と同値です。指数関数は単調増加なので $c>\exp(s\log R)=R^s$ と同値になります。
 
 同じ単調性により $c\le KR^s$ は $\log c\le\log K+s\log R$ と同値です。両辺を正の $\log R$ で割れば第二式を得ます。逆向きもこれらの同値変形を逆にたどれば成立します。
 <!-- proof-end -->
@@ -246,7 +246,7 @@ $1+15=16$ の組のqualityが1より大きいかを対数の近似なしで判�
 <!-- solution-start -->
 **詳細解答**
 
-和の条件と $\gcd(1,15)=1$ を満たします。$abc=3\cdot5\cdot2^4$ から $R=30$。$16<30$ なので $\log16<\log30$ であり、[qualityの定義](#def-abc1-quality)から $q<1$ です。
+和の条件と $\gcd(1,15)=1$ を満たします。$abc=3\cdot5\cdot2^4$ から $R=30$。$16<30$ なので $\log16<\log30$ であり、[abc三つ組のquality](#def-abc1-quality)から $q<1$ です。
 <!-- solution-end -->
 
 
@@ -301,7 +301,7 @@ $(1,8,9)$ と $(3,125,128)$ のうち、qualityが $4/3$ を超える組を厳�
 
 - Level: C
 
-正整数 $a,b$ と $c=a+b$ について $d=\gcd(a,b)$ とします。$(a/d,b/d,c/d)$ が原始abc三つ組になることを証明し、$(6,48,54)$ と比較してください。さらに、原始性を課さなければ任意の固定実数 $s>0$ に対する $c/\operatorname{rad}(abc)^s$ が上に有界でないことを示してください。
+正整数 $a,b$ と $c=a+b$ について $d=\gcd(a,b)$ とします。$(a/d,b/d,c/d)$ が原始abc三つ組になることを証明し、$(6,48,54)$ と比較してください。さらに、原始性を課さなければ任意の固定実数 $s>0$ に対する $c/\operatorname{rad}(abc)^s$ が[上に有界](../../../基礎科目/F0/F0-00A1/index.md#def-f0-00a1-boundedness)でないことを示してください。
 
 <!-- solution-start -->
 **詳細解答**

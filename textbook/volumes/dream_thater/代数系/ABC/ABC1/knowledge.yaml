@@ -1,7 +1,7 @@
 chapter: ABC1
 scope: dream-theater
 coverage: complete
-prerequisites: ["RNG3"]
+prerequisites: ["RNG3", "F0-00A1"]
 forward_references: []
 concepts:
   - id: abc.radical
