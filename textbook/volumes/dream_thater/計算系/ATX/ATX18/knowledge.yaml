@@ -1,0 +1,54 @@
+chapter: ATX18
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX17","ATX16","ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.atx18-momentum-cone
+    name: "運動量錐"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（運動量錐）"]
+    requires: ["arithmetic-tensor.probe-angular-mass","arithmetic-tensor.atx15-momentum-measure"]
+  - id: arithmetic-tensor.atx18-profile-energy
+    name: "profileのエネルギー"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（profileのエネルギー）"]
+    requires: ["arithmetic-tensor.atx18-momentum-cone","arithmetic-tensor.atx16-profile","arithmetic-tensor.atx17-profile","arithmetic-tensor.limit-reading-supply"]
+  - id: arithmetic-tensor.atx18-profile-transfer
+    name: "profileの移送公式"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（profileの移送公式）"]
+    requires: ["arithmetic-tensor.atx17-profile","arithmetic-tensor.probe-transfer-maximal","arithmetic-tensor.limit-probe-calculus"]
+  - id: arithmetic-tensor.atx18-cell-decomposition
+    name: "運動量cellによる証人分解"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（運動量cellによる証人分解）"]
+    requires: ["arithmetic-tensor.atx18-profile-transfer","arithmetic-tensor.atx18-profile-energy","arithmetic-tensor.witness-rules","arithmetic-tensor.compound-probe"]
+  - id: arithmetic-tensor.atx18-monomial
+    name: "profileの単項式定理"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（profileの単項式定理）"]
+    requires: ["arithmetic-tensor.atx18-cell-decomposition","arithmetic-tensor.atx18-profile-energy","arithmetic-tensor.atx15-query-rules","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.limit-probe-completeness"]
+  - id: arithmetic-tensor.atx18-product
+    name: "profileの積とgateの供給"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（profileの積とgateの供給）"]
+    requires: ["arithmetic-tensor.atx18-monomial","arithmetic-tensor.sector-fragment-construction","arithmetic-tensor.sector-term-reading"]
+  - id: arithmetic-tensor.atx18-frobenius
+    name: "profileのFrobenius供給則"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（profileのFrobenius供給則）"]
+    requires: ["arithmetic-tensor.atx18-monomial"]
+  - id: arithmetic-tensor.atx18-digit-tests
+    name: "素数冪分割への検査縮約"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（素数冪分割への検査縮約）"]
+    requires: ["arithmetic-tensor.atx18-monomial"]
