@@ -107,7 +107,7 @@ $$
 
 $\mathcal B$ だけを $te$ 移動したものを $\mathcal B_t$ とし、左辺の増分を $q(t)$ とします。[錐値の凸性と平行移動則](../ATX6/index.md#prop-atx6-existence)により付着後の値は凸、差し引く $\Pi(\mathcal A)+\Pi(\mathcal B_t)+s(G)$ はアフィンです。従って $q$ は凸です。
 
-$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#lem-atx7-reading-cut)により、この地点での $y$ のtapは供給されます。移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では同命題の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
+$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により、この地点での $y$ のtapは供給されます。移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では同命題の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
 
 $$
 q(t)=c_{\mathcal A\times\mathcal B_t}(G(f))
@@ -327,7 +327,7 @@ $$
 
 ## 5. 基準のtapから測る容量
 
-どのプローブも低いtapと高いtapの間に入ります。実際 $F$ 自身のportは[供給の局所計算則](../ATX7/index.md#lem-atx7-reading-cut)により十分低い温度 $a$ でtapされるため $T_{ae}\le F$ です。一方[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)から、十分高い温度 $b$ にtapされる値は $F$ を供給するので $F\le T_{be}$ です。ここで順序の判断には[供給による順序](#prop-atx8-probe-order-metric)を使いました。低い側のtapを基準にすれば長さの負値を避け、最大増分を測れます。
+どのプローブも低いtapと高いtapの間に入ります。実際 $F$ 自身のportは[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により十分低い温度 $a$ でtapされるため $T_{ae}\le F$ です。一方[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)から、十分高い温度 $b$ にtapされる値は $F$ を供給するので $F\le T_{be}$ です。ここで順序の判断には[供給による順序](#prop-atx8-probe-order-metric)を使いました。低い側のtapを基準にすれば長さの負値を避け、最大増分を測れます。
 
 <a id="def-atx8-probe-floor-capacity"></a>
 
@@ -509,7 +509,7 @@ $I=[\pi/3,2\pi/3]$、$X=\mathbb Z/2\mathbb Z$ とし、独立な $x,y$ が温度
 <!-- solution-start -->
 **詳細解答**
 
-[供給の局所計算則](../ATX7/index.md#lem-atx7-reading-cut)から、温度5から1へのコピーは無料です。$y$ は温度1でもtapされ、$x+y$ もそこで局所計算できます。[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により増分は高々 $(3-1)\ln2/2=\ln2$。逆に[分離補題](#lem-atx8-probe-decoupling)において $\mathcal A=T_e,\mathcal B=T_{5e},G=T_{3e}$ とすれば増分は $D(T_{3e}\mid T_e)=\ln2$ 以上。従って等号です。
+[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)から、温度5から1へのコピーは無料です。$y$ は温度1でもtapされ、$x+y$ もそこで局所計算できます。[有向欠損による増分上界](#prop-atx8-probe-defect-bound)により増分は高々 $(3-1)\ln2/2=\ln2$。逆に[分離補題](#lem-atx8-probe-decoupling)において $\mathcal A=T_e,\mathcal B=T_{5e},G=T_{3e}$ とすれば増分は $D(T_{3e}\mid T_e)=\ln2$ 以上。従って等号です。
 <!-- solution-end -->
 
 <a id="ex-atx8-b02"></a>
