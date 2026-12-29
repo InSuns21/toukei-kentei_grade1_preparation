@@ -115,7 +115,9 @@ $$
 4\pi^2K(A)^2
 =\left(\int_\Sigma f_{\theta,t}\,dA_\Sigma\right)^2
 \le\int_\Sigma f_{\theta,t}^2\,dA_\Sigma.
-$$全曲率のノルムは切片への制限のノルム以上で、円周長1、区間長 $T$ について積分して
+$$
+
+全曲率のノルムは切片への制限のノルム以上で、円周長1、区間長 $T$ について積分して
 
 $$
 4\pi^2 K(A)^2T\le \int_X |F_B|^2.
