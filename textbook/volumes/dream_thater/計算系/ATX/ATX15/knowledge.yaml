@@ -1,0 +1,60 @@
+chapter: ATX15
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1","ANF11","FOU2","FOU3","CA3"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.atx15-local-system
+    name: "局所極限系"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局所極限系）"]
+    requires: ["arithmetic-tensor.weighted-gauss-valuation","arithmetic-tensor.vanishing-cone-classes","number-theory.local-integer-ring-dvr"]
+  - id: arithmetic-tensor.atx15-total
+    name: "局所極限queryの総容量"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（局所極限queryの総容量）"]
+    requires: ["arithmetic-tensor.atx15-local-system","arithmetic-tensor.atx14-circle-recovery","arithmetic-tensor.atx14-power-bound"]
+  - id: arithmetic-tensor.atx15-query-rules
+    name: "局所極限queryの演算則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（局所極限queryの演算則）"]
+    requires: ["arithmetic-tensor.atx15-total","arithmetic-tensor.atx14-sending-cost","arithmetic-tensor.atx14-query-symmetry","arithmetic-tensor.probe-pull"]
+  - id: arithmetic-tensor.atx15-interpolation
+    name: "queryの補間"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（queryの補間）"]
+    requires: ["arithmetic-tensor.atx15-query-rules","arithmetic-tensor.gauss-coefficient-extraction","arithmetic-tensor.probe-joint-defect"]
+  - id: arithmetic-tensor.atx15-bose
+    name: "Bose測度"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Bose測度）"]
+    requires: []
+  - id: arithmetic-tensor.atx15-angular-uniqueness
+    name: "角度別容量の一意性"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（角度別容量の一意性）"]
+    requires: ["arithmetic-tensor.atx15-total","fourier.fou2-trig-density","fourier.fou3-inversion","complex-analysis.isolated-zeros-identity-theorem"]
+  - id: arithmetic-tensor.atx15-bose-law
+    name: "Bose則"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Bose則）"]
+    requires: ["arithmetic-tensor.atx15-bose","arithmetic-tensor.atx15-angular-uniqueness","arithmetic-tensor.atx15-interpolation"]
+  - id: arithmetic-tensor.atx15-momentum-measure
+    name: "運動量半径と容量測度"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（運動量半径と容量測度）"]
+    requires: ["arithmetic-tensor.atx15-bose-law"]
+  - id: arithmetic-tensor.atx15-log-density
+    name: "小半径での対数密度"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（小半径での対数密度）"]
+    requires: ["arithmetic-tensor.atx15-momentum-measure"]

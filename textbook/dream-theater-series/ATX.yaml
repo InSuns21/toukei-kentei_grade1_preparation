@@ -62,11 +62,11 @@ chapters:
     title: "付値体の冪と有限環query"
   - id: ATX15
     path: textbook/volumes/dream_thater/計算系/ATX/ATX15
-    status: planned
+    status: completed
     title: "局所極限とBose測度"
   - id: ATX16
     path: textbook/volumes/dream_thater/計算系/ATX/ATX16
-    status: planned
+    status: completed
     title: "運動量profileの格子"
   - id: ATX17
     path: textbook/volumes/dream_thater/計算系/ATX/ATX17

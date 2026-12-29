@@ -1,0 +1,15 @@
+id: "ATX16"
+title: "運動量profileの格子"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["運動量profileと縦query格子式を構成する","容量と有向欠損の積分公式を証明する","引き戻しと床変更の公式を導く","単調半径方向profileを距離完備性で実現する"]
+definitions: [{"id":"ATX16-DEF-01","name":"運動量profile"},{"id":"ATX16-DEF-02","name":"縦queryの格子式"}]
+theorems: [{"id":"ATX16-PROP-01","name":"縦query格子式の容量"},{"id":"ATX16-LEM-01","name":"縦格子式の引き戻しと床変更"},{"id":"ATX16-THM-01","name":"単調半径方向profileのプローブ"}]
+canonical_examples: ["単一queryのprofile","交差する直線の結合と最大下界","単調階段profile"]
+problem_patterns: ["ATX16-A01","ATX16-A02","ATX16-A03","ATX16-A04","ATX16-B01","ATX16-B02","ATX16-B03","ATX16-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":20,"exercises":8,"review":5}
