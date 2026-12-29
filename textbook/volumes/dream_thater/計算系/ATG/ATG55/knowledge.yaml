@@ -1,0 +1,36 @@
+chapter: ATG55
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG54","ATG53","ATG51","ATG48"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.product-projection
+    name: "積状態への射影"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（積状態への射影）"]
+    requires: ["arithmetic-tensor.finite-swap","arithmetic-tensor.finite-average","arithmetic-tensor.finite-entropy-calculus","arithmetic-tensor.transport-convexity","arithmetic-tensor.surface-local-lower-semicontinuity"]
+  - id: arithmetic-tensor.flag-grading
+    name: "部分群と商への段階分解"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（部分群と商への段階分解）"]
+    requires: ["arithmetic-tensor.product-projection","arithmetic-tensor.finite-reading"]
+  - id: arithmetic-tensor.flag-grade-length
+    name: "段階分解の収束と長さ"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（段階分解の収束と長さ）"]
+    requires: ["arithmetic-tensor.flag-grading","arithmetic-tensor.finite-entropy-calculus","arithmetic-tensor.finite-shear"]
+  - id: arithmetic-tensor.flag-capped-grading
+    name: "キャップ付き段階分解"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（キャップ付き段階分解）"]
+    requires: ["arithmetic-tensor.flag-grade-length","arithmetic-tensor.finite-caps","arithmetic-tensor.finite-defect-calculus"]
+  - id: arithmetic-tensor.flag-comparator
+    name: "比較器の長さとキャップ"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（比較器の長さとキャップ）"]
+    requires: ["arithmetic-tensor.flag-capped-grading","arithmetic-tensor.finite-defect","arithmetic-tensor.finite-shear"]
