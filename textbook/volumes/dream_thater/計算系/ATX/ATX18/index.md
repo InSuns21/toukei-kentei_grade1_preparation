@@ -147,7 +147,7 @@ $$
 
 $0\in C_0$ では不等式が $-s<0$ なので指定scoreは全て正です。従って $c_0=1,k_0=0$ とできます。他のcellでは $c_j$ を十分高い $p$ の冪に選び、有限個のscoreすべてについて $s+k_j>0$ とします。原点の近傍の外では $\|\xi\|$ に正の下限があり、$\|\xi\|\le C_I r$ から $r$ にも正の下限があります。よって十分低い $b\le a$ で、各cellの正半径で $b+k_j/r\le a$ となります（$j=0$ は $k_0=0$）。
 
-各 $j$ で床 $b$ のtapと指定queryを結合したprofileを $F_j$ とします。[任意角度のprofileのプローブ](../ATX17/index.md#thm-atx17-profile)のquery表示と結合公式を適用すると
+各 $j$ で床 $b$ のtapと指定queryを結合したprofileを $F_j$ とします。[任意角度のprofileのプローブ](../ATX17/index.md#thm-atx17-profile)を用います。各queryのprofileを点ごとの最大で結合し、両辺に $k_j/r$ を加えると
 
 $$
 F_j(\xi)+k_j/r

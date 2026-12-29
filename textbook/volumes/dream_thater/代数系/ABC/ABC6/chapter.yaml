@@ -1,0 +1,23 @@
+id: ABC6
+title: "Hall・Pillai・Catalan型方程式：abcによる条件付き評価と既知の独立定理の区別"
+volume: foundations
+status: supplementary
+prerequisites: ["ABC1","ABC2","ABC5"]
+official_scope: []
+learning_objectives:
+  - "共通因子を除いて冪の差のabc評価を導出する"
+  - "Hall型の距離の下界を誤差の選択から証明する"
+  - "固定差のPillai型有限性を指数の範囲と平方の因数分解から示す"
+  - "Catalanの既知の一意性と条件付き有限性を区別する"
+definitions:
+  - { id: ABC6-DEF-01, name: "二つの冪の差と正規化" }
+theorems:
+  - { id: ABC6-THM-01, name: "冪の差に対する条件付きabc評価" }
+  - { id: ABC6-THM-02, name: "Hall型の条件付き下界" }
+  - { id: ABC6-THM-03, name: "Pillaiの条件付き有限性" }
+canonical_examples: ["36と8の差の正規化","立方数と平方数の距離","差15の平方の対"]
+problem_patterns: [ABC6-A01, ABC6-A02, ABC6-A03, ABC6-A04, ABC6-B01, ABC6-B02, ABC6-B03, ABC6-C01]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 4, review: 1 }

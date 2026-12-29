@@ -22,11 +22,11 @@ chapters:
     title: "関数体FermatとRiemann–Hurwitz：多項式abcの応用、整数版と混同しない"
   - id: ABC5
     path: textbook/volumes/dream_thater/代数系/ABC/ABC5
-    status: planned
+    status: completed
     title: "Fermat型・Beal型・Fermat–Catalan：abcからの条件付き有限性、指数の範囲と有限性≠不存在"
   - id: ABC6
     path: textbook/volumes/dream_thater/代数系/ABC/ABC6
-    status: planned
+    status: completed
     title: "Hall・Pillai・Catalan型方程式：abcによる条件付き評価と既知の独立定理の区別"
   - id: ABC7
     path: textbook/volumes/dream_thater/代数系/ABC/ABC7
