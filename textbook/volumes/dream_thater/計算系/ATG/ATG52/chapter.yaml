@@ -2,7 +2,7 @@ id: "ATG52"
 title: "軌道のエネルギー密度と有理型輸送上界：局所から大域へ"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4"]
+prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4","SYM1"]
 official_scope: []
 learning_objectives: ["群軌道の距離微分と交代形式からエネルギー密度を導く","総体積増分の合成則と低階数・小ノルム誤差の消滅を導く","有限被覆上の係数輸送で被覆次数を消去する","中心移動に対するモード変換の尾を評価する"]
 definitions: [{"id":"ATG52-DEF-01","name":"輸送による総体積増分"}]
