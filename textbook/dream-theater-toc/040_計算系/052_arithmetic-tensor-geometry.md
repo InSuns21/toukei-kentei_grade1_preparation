@@ -51,3 +51,5 @@
 48. [ATG48 穴のある曲面の境界条件：円板補間と比較原理](textbook/volumes/dream_thater/計算系/ATG/ATG48/index.md)
 49. [ATG49 境界円の第一変分と内在的エネルギー：変分・境界項を計算](textbook/volumes/dream_thater/計算系/ATG/ATG49/index.md)
 50. [ATG50 閉曲面への移行・貼合せ・反射公式：境界条件を照合](textbook/volumes/dream_thater/計算系/ATG/ATG50/index.md)
+51. [ATG51 曲面の安定性と小円板の熱流：近似の誤差と不等式](textbook/volumes/dream_thater/計算系/ATG/ATG51/index.md)
+52. [ATG52 軌道のエネルギー密度と有理型輸送上界：局所から大域へ](textbook/volumes/dream_thater/計算系/ATG/ATG52/index.md)

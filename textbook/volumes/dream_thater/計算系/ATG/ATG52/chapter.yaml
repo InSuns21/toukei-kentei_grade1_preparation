@@ -1,0 +1,15 @@
+id: "ATG52"
+title: "軌道のエネルギー密度と有理型輸送上界：局所から大域へ"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG51","ATG50","ATG49","ATG48","ATG41","LIE2","LIE4","SYM1"]
+official_scope: []
+learning_objectives: ["群軌道の距離微分と交代形式からエネルギー密度を導く","総体積増分の合成則と低階数・小ノルム誤差の消滅を導く","有限被覆上の係数輸送で被覆次数を消去する","中心移動に対するモード変換の尾を評価する"]
+definitions: [{"id":"ATG52-DEF-01","name":"輸送による総体積増分"}]
+theorems: [{"id":"ATG52-PROP-01","name":"群軌道に沿う輸送エネルギー"},{"id":"ATG52-LEM-02","name":"総体積増分の合成則"},{"id":"ATG52-LEM-03","name":"低階数・小ノルム誤差の消滅"},{"id":"ATG52-THM-04","name":"有理型輸送上界"}]
+canonical_examples: ["平行移動作用の密度","原点表示の体積増分","有限被覆の規格化","中心移動の二項展開"]
+problem_patterns: ["ATG52-A01","ATG52-A02","ATG52-A03","ATG52-A04","ATG52-B01","ATG52-B02","ATG52-B03","ATG52-B04","ATG52-C01","ATG52-C02"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":2,"level_d":0}
+estimated_hours: {"reading":16,"exercises":7,"review":5}
