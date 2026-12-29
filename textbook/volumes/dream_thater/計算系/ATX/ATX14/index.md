@@ -4,7 +4,11 @@
 
 一次資料：[同時アデール比較 F1–F3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L5232-L5557)。全対数は自然対数です。[付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional)を一つ固定し、必要な実数付値のスカラーが存在する範囲で計算します。
 
-体 $K$ の加法付値 $\nu$ から整元の環 $\mathcal O=\{x\in K:\nu(x)\ge0\}$ が得られます。非Archimedes性と積の加法性で和・積について閉じています。$\mathfrak m=\{x\in\mathcal O:\nu(x)>0\}$ はイデアルで、剰余体は $\mathcal O/\mathfrak m$ です。実際 $\nu(x)=0$ の非零整元は $\nu(x^{-1})=0$ なので可逆であり、剰余の非零元は逆元を持ちます。例えば5進付値では $\mathcal O=\mathbb Z_5$、剰余体は $\mathbb F_5$ です。$\mathcal O$ の中で逆元を持つ元を単元と呼びます。ここで減衰尺度は原論文で `score` と呼ぶ付値パラメータ $s$ です（ここでは送信に用いるスカラーの付値です）。
+体 $K$ の加法付値 $\nu$ から整元の環 $\mathcal O=\{x\in K:\nu(x)\ge0\}$ が得られます。非Archimedes性と積の加法性で和・積について閉じています。
+
+$\mathfrak m=\{x\in\mathcal O:\nu(x)>0\}$ はイデアルで、剰余体は $\mathcal O/\mathfrak m$ です。実際 $\nu(x)=0$ の非零整元は $\nu(x^{-1})=0$ なので可逆であり、剰余の非零元は逆元を持ちます。 
+
+例えば5進付値では $\mathcal O=\mathbb Z_5$、剰余体は $\mathbb F_5$ です。$\mathcal O$ の中で逆元を持つ元を単元と呼びます。ここで減衰尺度は原論文で `score` と呼ぶ付値パラメータ $s$ です（ここでは送信に用いるスカラーの付値です）。
 
 ## 1. 冪の列を送る
 
