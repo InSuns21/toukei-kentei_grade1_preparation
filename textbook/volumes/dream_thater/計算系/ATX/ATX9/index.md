@@ -2,18 +2,18 @@
 
 前講では二つの読み出しを同時に要求する結合と、その比較費用を得ました。しかし二つのうちどちらからも得られる最大の読み出しは何でしょうか。例えば低温と高温のtapの共通部分は低温のtapですが、一般のプローブは一つの地点では表せません。そこでportを二つの値の和として分解し、それぞれを別のプローブで読みます。この分解に使う補助変数が証人です。
 
-一次資料：[同時アデール比較 C6–C7](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3180-L3505)。付値付きテンソル汎関数と縦方向 $e$ を固定します。錐値を $\Pi$、補助変数の基準値を $s$、長さを $\ell=\Pi-s$、有向欠損を $D$ と書きます。群は有限可換群、対数は自然対数です。床の地点を $a$ と書き、scalar温度を使う例では地点を $ae$ と書きます。
+一次資料：[同時アデール比較 C6–C7](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L3180-L3505)。[付値付きテンソル汎関数](../ATX1/index.md#def-atx1-valued-functional) と縦方向の単位ベクトル $e$ を固定します。[錐値](../ATX6/index.md#def-atx6-cone)を $\Pi$、[補助変数の基準値](../ATX7/index.md#def-atx7-probe-seed-value)を $s$、[長さ](../ATX8/index.md#def-atx8-probe-length)を $\ell=\Pi-s$、[有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)を $D$ と書きます。群は有限可換群、対数は自然対数です。数値例では $e=(0,1)$、$n(\theta)=(\cos\theta,\sin\theta)$ とします。地点はベクトル、scalar温度 $a$ は地点 $ae$ の実数係数です。
 
 ## 1. 証人を使う二方向の推論
 
-例えば $X=\mathbb Z/3\mathbb Z$ の値 $x$ を $y+(x-y)$ に分けると、二つの記録から $x$ を復元できます。一般に複数の準同型でportと補助変数を記録する場合も、記録全体から元の割当てを復元できることを要求します。各入力変数のsectorは、その変数に依存する出力のsectorに含まれていなければなりません。これが型の条件です。
+例えば $X=\mathbb Z/3\mathbb Z$ の値 $x$ を $y+(x-y)$ に分けると、二つの記録から $x$ を復元できます。一般に複数の準同型でportと補助変数を記録する場合も、記録全体から元の割当てを復元できることを要求します。各入力変数の[sector](../ATX5/index.md#def-atx5-sector)は、その変数に依存する出力のsectorに含まれていなければなりません。これが[値の型](../ATX5/index.md#def-atx5-type)の条件です。既習の[プローブ](../ATX7/index.md#def-atx7-probe)では本体の非零性・分離tapと三つの整操作を要求しました。以下の構成でもそれらを確認します。
 
 <a id="def-atx9-compound-probe"></a>
 
 <!-- formal-statement-start -->
 > **定義（証人付き複合プローブ）**
 >
-> port $x$ と有限個の証人変数 $y$ に、それぞれ有限可換群とsectorを指定する。プローブ $F_i$ のport群への準同型 $\phi_i$ は、全体として単射であり、各出力は $F_i$ のportの型を持つとする。複合プローブ $H$ は
+> port $x$ と有限個の証人変数 $y$ に、それぞれ有限可換群とsectorを指定する。有限非空の族の各プローブ $F_i$ のport群への準同型 $\phi_i$ は、組写像 $(x,y)\mapsto(\phi_i(x,y))_i$ として単射であり、各出力は $F_i$ のportの型を持つとする。複合プローブ $H$ は
 
 $$
 H(x):\quad \exists y,\quad (F_i(\phi_i(x,y)))_i
@@ -37,12 +37,12 @@ $$
 ((u,v),(u',v'))\mapsto((u,v),(u'+u,v'+v))
 $$
 
-というラベルの置換です。各地点の基底置換で実現できます。
+というラベルの置換です。各地点の基底置換で実現できます。例えば第一の地点では $[u]_a[u']_a\mapsto[u]_a[u'+u]_a$ とし、逆は第二添字から第一添字を引く写像です。各列に1が一つだけある行列なので [同時整制限](../ATX5/index.md#def-atx5-restriction) の条件を満たします。各項は非零の基底テンソルの積です。
 
 一般の場合も各プローブの分離性と結合写像の単射性から元の全変数を復元できます。全割当ての平行移動、符号反転、二コピーの加算は準同型性により各構成プローブの対応する操作に分解でき、別々の脚に作用する整制限を合わせれば実現できます。[プローブの条件](../ATX7/index.md#def-atx7-probe)を満たします。
 <!-- definition-example-end -->
 
-複合プローブの存在記号は、元のcontextで実際に証人を選べるという意味ではありません。次の二つの操作を区別します。
+複合プローブの存在記号は、元の[context](../ATX5/index.md#def-atx5-context)で実際に証人を選べるという意味ではありません。[付着](../ATX7/index.md#def-atx7-probe-attachment)は新しい独立変数を導入する操作で、[供給](../ATX7/index.md#def-atx7-reading-supply)は全拡張で増分が0となる条件です。次の二つの操作を区別します。
 
 <a id="prop-atx9-witness-rules"></a>
 
@@ -103,13 +103,13 @@ $$
 \Pi(M)=\Pi(F)+\Pi(G).
 $$
 
-一方、portを0に固定すると $F(y),G(-y)$ です。符号対称性で $G(y)$ に置換できるため
+一方、portを0に固定すると $F(y),G(-y)$ です。$G$ の補助変数を $w$ とすると、[プローブの符号操作](../ATX7/index.md#def-atx7-probe) は $T_G(-y,w)$ を $T_G(y,-w)$ に移します。$w'=-w$ は各sector内の全単射であり、[三角変換不変性](../ATX6/index.md#lem-atx6-reindex) により $G(y)$ の本体に戻せます。$F$ の因子は変えないので
 
 $$
 s(M)=\Pi(F\vee G).
 $$
 
-結合の基準値は $s(F)+s(G)$ です。従って
+[結合の基準値](../ATX8/index.md#def-atx8-probe-joint-defect)は $s(F)+s(G)$ です。従って
 
 $$
 \ell(M)=\Pi(F)+\Pi(G)-\Pi(F\vee G)
@@ -138,7 +138,7 @@ $$
 [比較可能な異なる類での長さの狭義増加](../ATX8/index.md#prop-atx8-probe-order-metric)により $U=V$ です。
 <!-- proof-end -->
 
-単一tap二つの結合の長さは方向ごとの最大値を積分したものです。上の等式で引き算をすると最大値が最小値に置き換わります。
+単一tap二つの結合の長さは [結合の欠損の計算](../ATX8/index.md#def-atx8-probe-joint-defect) により方向ごとの最大値を積分したものです。長さの等式に代入し、実数 $p,q$ について $p+q-\max(p,q)=\min(p,q)$ を用いると最大値が最小値に置き換わります。
 
 $$
 \ell(T_a\wedge T_b)=\frac{\ln|X|}{2}\int_I\min(n\cdot a,n\cdot b)\,d\theta.
@@ -188,7 +188,7 @@ $$
 
 ## 3. 群を変えるときの読み出し
 
-群準同型 $\alpha:X\to Y$ で剰余などを計算したいとします。$\alpha$ が単射でない場合、像のtapだけでは $x$ を復元できません。そこで共通sector $I$ と床点 $a$ を固定し、各群上で床以上のプローブだけを比較します。
+群準同型 $\alpha:X\to Y$ で剰余などを計算したいとします。$\alpha$ が単射でない場合、像のtapだけでは $x$ を復元できません。そこで共通sector $I$ と床点 $a$ を固定し、各群上で床以上のプローブだけを比較します。[床と容量](../ATX8/index.md#def-atx8-probe-floor-capacity) のscalar床を一般の地点 $a$ に広げ、$T_a\le F$ のとき $|F|_a=\ell(F)-\ell(T_a)$ とします。scalar床の計算では $|F|_a$ を地点 $ae$ に対する略記として使います。$T_a$ の群は比較するプローブのport群に合わせます。
 
 <a id="def-atx9-probe-pull"></a>
 
@@ -233,7 +233,7 @@ $$
 
 床でtapされた $x$ について $F(\alpha x)$ と $(\alpha^*F)(x)$ は互いの付着後に供給されます。追加床は既に供給されているからです。[リスト比較](../ATX8/index.md#prop-atx8-probe-list-comparison)で増分も等しくなります。引き戻しは床を含むため、比較を床でtap済みの引数に限ってよいことに注意します。
 
-$G\le F$ なら像の読み出しでの含意が元の群でも成立します。結合の供給は二読み出しの供給と同値なので結合も保ちます。床の像は同地点で局所計算でき、床の引き戻しは床そのものです。$\beta:Y\to Z$ との合成では中間床 $T_a(\alpha x)$ は $T_a(x)$ から局所計算できるので、$\alpha^*(\beta^*F)=(\beta\alpha)^*F$。恒等写像では床は $F$ により供給されるので恒等です。
+$G\le F$ なら像の読み出しでの含意が元の群でも成立します。結合の供給は二読み出しの供給と同値なので結合も保ちます。床の像は [同地点での局所計算](../ATX7/index.md#ref-atx7-local-tap-supply) で得られ、床の引き戻しは床そのものです。$\beta:Y\to Z$ との合成では中間床 $T_a(\alpha x)$ は $T_a(x)$ から局所計算できるので、$\alpha^*(\beta^*F)=(\beta\alpha)^*F$。恒等写像では床は $F$ により供給されるので恒等です。
 
 $\alpha^*F$ 自身のport $x$ を試験に取ると、$F(\alpha x)$ は出現しています。[有向欠損による増分上界](../ATX8/index.md#prop-atx8-probe-defect-bound)により $G(\alpha x)$ の増分は $D(G\mid F)$ 以下です。床の追加費用は0なので左辺の欠損と同じ増分です。ここで $F$ を床、$G$ を元の $F$ とすれば容量不等式を得ます。
 
@@ -254,7 +254,13 @@ $$
 
 です。同一sector内のアルファベットの全単射なので[三角変換不変性](../ATX6/index.md#lem-atx6-reindex)を適用できます。
 
-床で $u,v$ を記録することと $x$ を記録することは局所計算で互いに変換でき、高いtapは $u$ だけを記録します。従って床を引いた値は
+床で $u,v$ を記録することと $x$ を記録することは、上の互いに逆な写像を [同地点の基底写像](../ATX7/index.md#ref-atx7-local-tap-supply) として使えば同値です。高いtapは $u$ だけを記録します。$b\ge a$ なので $u$ の二地点のtapの長さは高い方で決まり、$v$ のtapは床だけです。[錐値の加法性](../ATX6/index.md#prop-atx6-existence)と [単一tapの長さ](../ATX8/index.md#def-atx8-probe-length) から
+
+$$
+\ell(\alpha^*T_{be})=W_I(e)(b\ln|\alpha(X)|+a\ln|\ker\alpha|).
+$$
+
+床の長さは $aW_I(e)\ln|X|$ であり、全単射より $|X|=|\alpha(X)||\ker\alpha|$ です。[容量の定義](../ATX8/index.md#def-atx8-probe-floor-capacity) に代入して核の項を相殺すると
 
 $$
 |\alpha^*T_{be}|_a=(b-a)W_I(e)\ln|\alpha(X)|.
@@ -313,7 +319,7 @@ $$
 
 $G\le F$ かつ $\alpha^*G\le B$ なら、$C(y)$ の証人から $G(\alpha x),G(y-\alpha x)$ を供給できます。[加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $G(y)$ を供給し、cutで戻すと $G\le C$。これで最大性が示されました。
 
-自由portでは $y=z+\alpha x$ と置換します。同じsectorの三角変換なので[錐値の不変性](../ATX6/index.md#lem-atx6-reindex)と[錐値の加法性](../ATX6/index.md#prop-atx6-existence)から $\Pi(C)=\Pi(B)+\Pi(F)$ です。零portでは $B(x),F(-\alpha x)$ が残ります。符号対称性で $F(\alpha x)$ にでき、$B$ が床を供給するので床を挿入しても値は変わりません。よって
+自由portでは $y=z+\alpha x$ と置換します。同じsectorの三角変換なので[錐値の不変性](../ATX6/index.md#lem-atx6-reindex)と[錐値の加法性](../ATX6/index.md#prop-atx6-existence)から $\Pi(C)=\Pi(B)+\Pi(F)$ です。零portでは $B(x),F(-\alpha x)$ が残ります。[プローブの符号操作](../ATX7/index.md#def-atx7-probe) と補助変数の符号反転による [三角変換不変性](../ATX6/index.md#lem-atx6-reindex) で $F(\alpha x)$ にできます。$B$ が床を供給するので、床tapの基準値が0であることと [読み出し増分](../ATX7/index.md#def-atx7-reading-increment) の定義から、床を挿入しても錐値は変わりません。よって
 
 $$
 s(C)=\Pi(B\vee\alpha^*F)
@@ -323,7 +329,11 @@ $$
 =\Pi(B)+s(F)+D(\alpha^*F\mid B).
 $$
 
-第二式では結合の基準値が $s(B)+s(\alpha^*F)$ であり $s(\alpha^*F)=s(F)$ であることを使いました。自由portの値から引くと長さの公式になります。
+第二式では [有向欠損の定義](../ATX8/index.md#def-atx8-probe-joint-defect) により $D(\alpha^*F\mid B)=\Pi(B\vee\alpha^*F)-\Pi(B)-s(\alpha^*F)$、また $s(\alpha^*F)=s(F)$ であることを使いました。自由portの値から引くと
+
+$$
+\ell(C)=\Pi(F)-s(F)-D(\alpha^*F\mid B).
+$$
 <!-- proof-end -->
 
 <a id="lem-atx9-probe-pull-interval"></a>
@@ -482,7 +492,7 @@ $X=\mathbb Z/6\mathbb Z$、$Y=\mathbb Z/3\mathbb Z$、剰余準同型 $\alpha$ �
 <!-- solution-start -->
 **詳細解答**
 
-全射なので温度0から4への容量は両群で $2\ln3$ です。[区間同型](#lem-atx9-probe-pull-interval)が適用でき、$B$ は温度2のtapの像です。引き戻しは順序を保つので $B\le\alpha^*F$。従って欠損は両容量の差
+全射なので、$Y$ 上の温度4のtapの容量と、その $X$ 上への引き戻しの容量はともに $2\ln3$ です。$X$ 上の温度4の単一tapそのものの容量 $2\ln6$ とは区別します。[区間同型](#lem-atx9-probe-pull-interval)が適用でき、$B$ は温度2のtapの像です。引き戻しは順序を保つので $B\le\alpha^*F$。従って欠損は両容量の差
 
 $$
 D(\alpha^*F\mid B)=2\ln3-\ln3=\ln3.
