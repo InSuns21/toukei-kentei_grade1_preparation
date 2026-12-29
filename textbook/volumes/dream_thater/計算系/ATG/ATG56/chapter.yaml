@@ -2,11 +2,11 @@ id: "ATG56"
 title: "巨視的順序・格子・区間・clippingと純粋性：極限の契約"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG55","ATG54","ATG53"]
+prerequisites: ["ATG55","ATG54","ATG53","COMB15"]
 official_scope: []
 learning_objectives: ["規格化した自己欠損と矢印から順序を構成する","部分商の普遍性と比較器からモジュラー格子を導く","局所性とシフト欠損から距離の積分公式を導出する","区間保存、クリップと純粋性の条件を判定する"]
 definitions: [{"id":"ATG56-DEF-01","name":"巨視的対象と矢印"},{"id":"ATG56-DEF-02","name":"対象の局所性"},{"id":"ATG56-DEF-03","name":"飽和区間"},{"id":"ATG56-DEF-04","name":"温度クリップ"},{"id":"ATG56-DEF-05","name":"純粋対象"}]
-theorems: [{"id":"ATG56-PROP-01","name":"対象のモジュラー格子"},{"id":"ATG56-THM-01","name":"巨視的距離の積分公式"},{"id":"ATG56-LEM-01","name":"区間上の剰余対象による保存"},{"id":"ATG56-PROP-02","name":"純粋対象のクリップと飽和"}]
+theorems: [{"id":"ATG56-PROP-01","name":"対象のモジュラー格子"},{"id":"ATG56-LEM-02","name":"Monge 不等式"},{"id":"ATG56-THM-01","name":"巨視的距離の積分公式"},{"id":"ATG56-LEM-01","name":"区間上の剰余対象による保存"},{"id":"ATG56-PROP-02","name":"純粋対象のクリップと飽和"}]
 canonical_examples: ["アンカーの巨視的順序と局所性","独立ビットの meet と join","温度クリップと純粋性"]
 problem_patterns: ["ATG56-A01","ATG56-A02","ATG56-A03","ATG56-A04","ATG56-B01","ATG56-B02","ATG56-B03","ATG56-B04","ATG56-C01"]
 past_exam_alignment: []

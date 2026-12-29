@@ -1,7 +1,7 @@
 chapter: ATG56
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG55","ATG54","ATG53"]
+prerequisites: ["ATG55","ATG54","ATG53","COMB15"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.macro-order
@@ -22,18 +22,24 @@ concepts:
     introduction: formal
     introduction_aliases: ["定義（対象の局所性）"]
     requires: ["arithmetic-tensor.macro-order","arithmetic-tensor.macro-lattice"]
+  - id: arithmetic-tensor.macro-monge
+    name: "Monge 不等式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（Monge 不等式）"]
+    requires: ["arithmetic-tensor.macro-local","arithmetic-tensor.macro-lattice","arithmetic-tensor.flag-comparator","arithmetic-tensor.finite-entropy-calculus"]
   - id: arithmetic-tensor.macro-metric
     name: "巨視的距離の積分公式"
     kind: theorem
     introduction: formal
     introduction_aliases: ["定理（巨視的距離の積分公式）"]
-    requires: ["arithmetic-tensor.macro-local","arithmetic-tensor.macro-lattice","arithmetic-tensor.flag-comparator","arithmetic-tensor.finite-entropy-calculus"]
+    requires: ["arithmetic-tensor.macro-local","arithmetic-tensor.macro-lattice","arithmetic-tensor.flag-comparator","arithmetic-tensor.finite-entropy-calculus","arithmetic-tensor.macro-monge"]
   - id: arithmetic-tensor.macro-saturation
     name: "飽和区間"
     kind: definition
     introduction: formal
     introduction_aliases: ["定義（飽和区間）"]
-    requires: ["arithmetic-tensor.macro-metric"]
+    requires: ["arithmetic-tensor.macro-metric","combinatorics.poset-interval"]
   - id: arithmetic-tensor.macro-interval
     name: "区間上の剰余対象による保存"
     kind: lemma
