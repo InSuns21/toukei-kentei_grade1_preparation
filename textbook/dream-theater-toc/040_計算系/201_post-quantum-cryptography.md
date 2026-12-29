@@ -19,3 +19,5 @@
 16. [PQC16 格子署名とML-DSA](textbook/volumes/dream_thater/計算系/PQC/PQC16/index.md)
 17. [PQC17 古典符号理論と復号困難性](textbook/volumes/dream_thater/計算系/PQC/PQC17/index.md)
 18. [PQC18 符号ベース暗号](textbook/volumes/dream_thater/計算系/PQC/PQC18/index.md)
+19. [PQC19 ハッシュベース署名とSLH-DSA](textbook/volumes/dream_thater/計算系/PQC/PQC19/index.md)
+20. [PQC20 多変数・同種写像・移行評価](textbook/volumes/dream_thater/計算系/PQC/PQC20/index.md)
