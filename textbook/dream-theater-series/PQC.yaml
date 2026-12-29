@@ -1,7 +1,7 @@
 version: 1
 id: PQC
 title: "耐量子計算機暗号"
-plan: textbook/plans_progress/DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md
+plan: textbook/plan_done/DREAM_THEATER_POST_QUANTUM_CRYPTOGRAPHY_PLAN.md
 chapter_root: textbook/volumes/dream_thater
 
 chapters:
