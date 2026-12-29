@@ -81,7 +81,7 @@ $$
 
 正整数 $m$ について繰り返せば $u_F(mv)\le m u_F(v)$。一方 $v=(mv)/m+(1-1/m)0$ に凸性を使えば $u_F(v)\le u_F(mv)/m$。よって等号です。
 
-同じ群・sectorの単一tap $T$ を一つ取ります。$F,T,T+v,F+v$ の順に三角不等式を使うと
+同じ群・sectorの単一tap $T$ を一つ取ります。[有向欠損の三角不等式](../ATX8/index.md#prop-atx8-probe-order-metric)で中間のプローブを $T,T+v$ に選ぶと
 
 $$
 u_F(v)\le D(T\mid F)+u_T(v)+D(F\mid T).
@@ -133,7 +133,7 @@ $$
 F\vee F'\le G\vee F'\le G\vee G'
 $$
 
-を考えます。[平行移動の欠損公式](#lem-atx10-probe-translation-defect)から $D(G'\mid G)=D(F'\mid F)$。全長さ増加は
+を考えます。[プローブ平行移動の欠損公式](#lem-atx10-probe-translation-defect)から $D(G'\mid G)=D(F'\mid F)$。全長さ増加は
 
 $$
 \ell(G\vee G')-\ell(F\vee F')
@@ -161,7 +161,7 @@ $$
 0\le D(G\mid F')\le D(T_b\mid T_a').
 $$
 
-[tap欠損公式](../ATX8/index.md#def-atx8-probe-joint-defect)により右辺は
+[結合プローブと有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)の単一tapの場合の積分表示に代入すると、右辺は
 
 $$
 \frac{\ln|X|}{2}\int_K(n\cdot(b-a-tv))_+\,d\theta.
@@ -175,7 +175,22 @@ $$
 \Delta\ge\Delta_J+\Delta_K.
 $$
 
-今度は $T_a\le F\le G\le T_b$ の各段にこの不等式を使います。全体の増加はtapの積分公式から二つの部分増加の和と等しく、各段の非負の差の合計が0です。従って全て等号です。特に $T_a$ から $F$ までの増加が加法的であり、$\ell(T_a)$ 自体が角度積分なので $\ell(F)$ も加法的です。任意の $F$ で成立し、有限回の二分割で全分割に拡張できます。
+今度は上下のtapで挟んだ比較
+
+$$
+T_a\le F\le G\le T_b
+$$
+
+を考え、各段で全sectorの増加と二つの部分増加との差を取ります。既に示した評価から各差は非負です。[プローブの長さ](../ATX8/index.md#def-atx8-probe-length)の単一tapの式では、端点間の増加は
+
+$$
+\ell(T_b)-\ell(T_a)
+=\frac{\ln|X|}{2}\int_I n\cdot(b-a)\,d\theta.
+$$
+
+積分区間を $J,K$ に分ければ二つの部分増加の和となるので、各段の非負の差の合計は0です。従って全て等号です。
+
+特に $T_a$ から $F$ までの増加が加法的であり、$\ell(T_a)$ 自体が角度積分なので $\ell(F)$ も加法的です。任意の $F$ で成立し、有限回の二分割で全分割に拡張できます。
 
 [有向欠損](../ATX8/index.md#def-atx8-probe-joint-defect)は結合の長さから元の長さを引いたものなので、制限が結合を保つことを用いて欠損の加法性が従います。非負な和が0であることと全項が0であることは同値なので順序判定も従います。
 
@@ -353,7 +368,7 @@ $$
 
 分割を細分しても [接合の一意性](#thm-atx10-probe-angular-product) からマスク類は変わりません。共通細分で $h-g$ はアフィン関数です。恒等的に0でなければ交点は高々一つなので、そこで切れば各片で符号が固定します。
 
-例えば片 $J$ で $g\ge h$ なら対応する地点 $a,b$ について $n\cdot(b-a)=(n\cdot e)(g-h)\ge0$ です。[平行移動欠損公式](#lem-atx10-probe-translation-defect)から $T_a\le T_b$。従って結合は $T_b$、最大下界は $T_a$ です。逆の符号の片ではその逆となります。接合の直積分解により全体の結合・最大下界の公式が得られます。
+例えば片 $J$ で $g\ge h$ なら対応する地点 $a,b$ について $n\cdot(b-a)=(n\cdot e)(g-h)\ge0$ です。[プローブ平行移動の欠損公式](#lem-atx10-probe-translation-defect)から $T_a\le T_b$。従って結合は $T_b$、最大下界は $T_a$ です。逆の符号の片ではその逆となります。接合の直積分解により全体の結合・最大下界の公式が得られます。
 
 各片で長さは $\ln|X|\int_J(n'\cdot a)d\omega$ です。全片の和は表示の長さ式であり、結合の長さから $T[h]$ の長さを引くと欠損式です。群が非自明なら $\ln|X|>0$、$d\omega$ の密度も正です。片の内部で $g-h>0$ の点があれば連続性により正幅の区間で正となるので積分も正です。逆に全片で $g\le h$ なら正部分は0です。群が自明なら全てのtapの長さと欠損は0で、この順序の逆向き判定は成り立ちません。
 <!-- proof-end -->

@@ -23,7 +23,23 @@ $$
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx9-compound-probe -->
-**定義の確認**。二つの単一tapを $F_1=T_a,F_2=T_b$ とし、$x,y$ の型を同じ $I$ とします。$\phi_1(x,y)=y,\phi_2(x,y)=x-y$ は加法を保ち、逆写像は $(u,v)\mapsto(u+v,u)$ です。従って結合写像は単射です。どちらの出力も型 $I$ です。tapのラベルから両引数が復元できるので本体 $[y]_a[x-y]_b$ は分離条件を満たします。全割当ての平行移動 $(x,y)\mapsto(x+d,y+c)$ は二つのラベルに $c,d-c$ を加える操作であり、符号反転は各ラベルを負にする操作です。二コピーを加える操作では、二組のラベル $(u,v),(u',v')$ を $(u,v),(u'+u,v'+v)$ に変えます。これも各地点の基底置換です。一般の場合も各プローブの分離性と結合写像の単射性から元の全変数を復元できます。全割当ての平行移動、符号反転、二コピーの加算は準同型性により各構成プローブの対応する操作に分解でき、別々の脚に作用する整制限を合わせれば実現できます。[プローブの条件](../ATX7/index.md#def-atx7-probe)を満たします。
+**定義の確認**。二つの単一tapを $F_1=T_a,F_2=T_b$ とし、$x,y$ の型を同じ $I$ とします。写像
+
+$$
+\phi_1(x,y)=y,\qquad \phi_2(x,y)=x-y
+$$
+
+は加法を保ち、結合写像の逆は $(u,v)\mapsto(u+v,u)$ です。従って単射です。どちらの出力も型 $I$ です。tapのラベルから両引数が復元できるので本体 $[y]_a[x-y]_b$ は分離条件を満たします。
+
+全割当ての平行移動 $(x,y)\mapsto(x+d,y+c)$ は二つのラベルに $c,d-c$ を加える操作であり、符号反転は各ラベルを負にする操作です。二コピーを加える操作は
+
+$$
+((u,v),(u',v'))\mapsto((u,v),(u'+u,v'+v))
+$$
+
+というラベルの置換です。各地点の基底置換で実現できます。
+
+一般の場合も各プローブの分離性と結合写像の単射性から元の全変数を復元できます。全割当ての平行移動、符号反転、二コピーの加算は準同型性により各構成プローブの対応する操作に分解でき、別々の脚に作用する整制限を合わせれば実現できます。[プローブの条件](../ATX7/index.md#def-atx7-probe)を満たします。
 <!-- definition-example-end -->
 
 複合プローブの存在記号は、元のcontextで実際に証人を選べるという意味ではありません。次の二つの操作を区別します。
@@ -77,7 +93,9 @@ $$
 <!-- proof-start -->
 ### 証明
 
-$M$ を表示の複合プローブとします。$F(x)$ が供給されれば $y=x$、$G(x)$ が供給されれば $y=0$ を選びます。残りの読み出しは定数なので供給され、[証人の推論則](#prop-atx9-witness-rules)より $M\le F,G$ です。任意の下界 $J\le F,G$ について、$M(x)$ の付着で $F(y),G(x-y)$ が供給され、従って $J(y),J(x-y)$ が供給されます。[読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $J(x)$ が供給されます。cutで元のcontextに戻ると $J\le M$ です。
+$M$ を表示の複合プローブとします。$F(x)$ が供給されれば $y=x$、$G(x)$ が供給されれば $y=0$ を選びます。残りの読み出しは定数なので供給され、[証人の推論則](#prop-atx9-witness-rules)より $M\le F,G$ です。
+
+任意の下界 $J\le F,G$ について、$M(x)$ の付着で $F(y),G(x-y)$ が供給され、従って $J(y),J(x-y)$ が供給されます。[読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $J(x)$ が供給されます。[cut rule](../ATX7/index.md#lem-atx7-reading-cut)で元のcontextに戻ると $J\le M$ です。
 
 長さを計算するため自由portを $x=z+y$ と置きます。逆は $z=x-y$ で、同じsectorの三角変換なので[三角変換不変性](../ATX6/index.md#lem-atx6-reindex)が使えます。本体は $F(y),G(z)$ の独立積となり、[錐値の加法性](../ATX6/index.md#prop-atx6-existence)から
 
@@ -222,7 +240,21 @@ $\alpha^*F$ 自身のport $x$ を試験に取ると、$F(\alpha x)$ は出現し
 また床を $b$ に上げ、$n\cdot(b-a)\ge0$ が全sectorで成立するとします。$b$ でtap済みの引数では、像も $b$ でtap済みです。従って $\alpha_b^*(F\vee T_b)=\alpha_a^*F\vee T_b$ が供給の相互含意から従います。
 <!-- proof-end -->
 
-scalar床 $ae$ と温度 $be$ の場合、引き戻しの容量は像の大きさだけで決まります。$\alpha(X)$ の各元 $u$ に代表元 $\sigma(u)$ を一つ選ぶと $x=\sigma(u)+v$、$v\in\ker\alpha$ と一意に書けます。実際 $u=\alpha x$、$v=x-\sigma(u)$ が逆です。同一sector内のアルファベットの全単射なので[三角変換不変性](../ATX6/index.md#lem-atx6-reindex)を適用できます。床で $u,v$ を記録することと $x$ を記録することは局所計算で互いに変換でき、高いtapは $u$ だけを記録します。従って床を引いた値は
+scalar床 $ae$ と温度 $be$ の場合、引き戻しの容量は像の大きさだけで決まります。$\alpha(X)$ の各元 $u$ に代表元 $\sigma(u)$ を一つ選ぶと
+
+$$
+x=\sigma(u)+v,\qquad v\in\ker\alpha
+$$
+
+と一意に書けます。逆写像は
+
+$$
+u=\alpha x,\qquad v=x-\sigma(u)
+$$
+
+です。同一sector内のアルファベットの全単射なので[三角変換不変性](../ATX6/index.md#lem-atx6-reindex)を適用できます。
+
+床で $u,v$ を記録することと $x$ を記録することは局所計算で互いに変換でき、高いtapは $u$ だけを記録します。従って床を引いた値は
 
 $$
 |\alpha^*T_{be}|_a=(b-a)W_I(e)\ln|\alpha(X)|.
@@ -281,7 +313,7 @@ $$
 
 $G\le F$ かつ $\alpha^*G\le B$ なら、$C(y)$ の証人から $G(\alpha x),G(y-\alpha x)$ を供給できます。[加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)から $G(y)$ を供給し、cutで戻すと $G\le C$。これで最大性が示されました。
 
-自由portでは $y=z+\alpha x$ と置換します。同じsectorの三角変換なので[錐値の不変性](../ATX6/index.md#lem-atx6-reindex)と[加法性](../ATX6/index.md#prop-atx6-existence)から $\Pi(C)=\Pi(B)+\Pi(F)$ です。零portでは $B(x),F(-\alpha x)$ が残ります。符号対称性で $F(\alpha x)$ にでき、$B$ が床を供給するので床を挿入しても値は変わりません。よって
+自由portでは $y=z+\alpha x$ と置換します。同じsectorの三角変換なので[錐値の不変性](../ATX6/index.md#lem-atx6-reindex)と[錐値の加法性](../ATX6/index.md#prop-atx6-existence)から $\Pi(C)=\Pi(B)+\Pi(F)$ です。零portでは $B(x),F(-\alpha x)$ が残ります。符号対称性で $F(\alpha x)$ にでき、$B$ が床を供給するので床を挿入しても値は変わりません。よって
 
 $$
 s(C)=\Pi(B\vee\alpha^*F)
@@ -418,7 +450,7 @@ $\alpha:X\to Y$ が零写像であるとき、任意の床以上の $F$ に対�
 <!-- solution-start -->
 **詳細解答**
 
-[引き戻し](#def-atx9-probe-pull)の第二読み出しは $F(0)$ で、定数読み出しは供給されます。床だけで全体を供給し、逆に全体は床を含むので同値です。$T_a\le B$ から $\alpha^*F\le B$。従って $F$ 自身が最大性の条件を満たすので [移送の最大性](#prop-atx9-probe-transfer-maximal) より $C=F$。長さ公式でも欠損0です。
+[床付き引き戻し](#def-atx9-probe-pull)の第二読み出しは $F(0)$ で、定数読み出しは供給されます。床だけで全体を供給し、逆に全体は床を含むので同値です。$T_a\le B$ から $\alpha^*F\le B$。従って $F$ 自身が最大性の条件を満たすので [移送の最大性](#prop-atx9-probe-transfer-maximal) より $C=F$。長さ公式でも欠損0です。
 <!-- solution-end -->
 
 <a id="ex-atx9-b03"></a>
