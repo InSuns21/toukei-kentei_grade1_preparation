@@ -6,7 +6,16 @@
 
 複素次元2の閉連結Kähler多様体 $X$ を考えます。[Kähler構造](../../KAH/KAH1-01/index.md#def-kah1-01-kahler-structure) から閉じた非退化実2形式 $\omega$ が得られ、$\omega^2/2$ が複素向きの体積形式になります。従って $(X,\omega)$ はシンプレクティック4多様体です。
 
-[Kähler標準束](../../KAH/KAH1-12/index.md#def-kah1-12-canonical) は $K_X=\Lambda^{2,0}T^*X$ という正則線束です。本講ではその第一Chern類を $\kappa=c_1(K_X)$ と書き、線束自体と区別します。[標準束の符号と第一Chern類](../../KAH/KAH1-12/index.md#cor-kah1-12-canonical-sign) から $\kappa=-c_1(T^{1,0}X)$。複素構造が定める自然なSpinᶜ構造の正スピノル束は $\Lambda^{0,0}\oplus\Lambda^{0,2}$、負スピノル束は $\Lambda^{0,1}$ であり、行列式線束は $K_X^{-1}$ です（Hermite計量で $\Lambda^{0,2}\simeq K_X^{-1}$ を滑らかな複素線束として同一視）。従ってその第一Chern類は $-\kappa$ です。共役Spinᶜ構造では $\kappa$ となります。
+[Kähler標準束](../../KAH/KAH1-12/index.md#def-kah1-12-canonical) は $K_X=\Lambda^{2,0}T^*X$ という正則線束です。本講ではその第一Chern類を $\kappa=c_1(K_X)$ と書き、線束自体と区別します。[標準束の符号と第一Chern類](../../KAH/KAH1-12/index.md#cor-kah1-12-canonical-sign) から $\kappa=-c_1(T^{1,0}X)$ です。
+
+複素構造が定める自然なSpinᶜ構造のスピノル束は
+
+$$
+W^+=\Lambda^{0,0}\oplus\Lambda^{0,2},\qquad
+W^-=\Lambda^{0,1}.
+$$
+
+Hermite計量で $\Lambda^{0,2}\simeq K_X^{-1}$ を滑らかな複素線束として同一視するので、行列式線束は $K_X^{-1}$ です。その第一Chern類は $-\kappa$、共役Spinᶜ構造では $\kappa$ となります。
 
 一方、[実二次コホモロジー全体の符号](../../HOD/HOD1-13/index.md#cor-hod1-13-full-signature) は
 
@@ -102,7 +111,20 @@ $$
 =\{((z,w),[u:v])\mid zv=wu\}
 $$
 
-とし、射影 $\pi((z,w),[u:v])=(z,w)$ を取ります。原点以外では方向 $[u:v]=[z:w]$ が一意で、原点の逆像は $\mathbb{CP}^1$ です。この逆像を例外曲線 $E$ と呼びます。$u\ne0$ の座標では $z=x,w=xt$、$t=v/u$。$v\ne0$ の座標では $z=ys,w=y$、$s=u/v$。重なりで $s=1/t,y=xt$ なので、例外曲線上の法方向は $x,y$ がこの遷移で貼り合わされます。これは tautological line bundle $\mathcal O_{\mathbb{CP}^1}(-1)$（方向 $[u:v]$ の複素直線そのものをファイバーにする束）であり、Chern数は $-1$ です。従って $[E]^2=-1$ です。
+とし、射影 $\pi((z,w),[u:v])=(z,w)$ を取ります。原点以外では方向 $[u:v]=[z:w]$ が一意で、原点の逆像は $\mathbb{CP}^1$ です。この逆像を例外曲線 $E$ と呼びます。
+
+二つの局所座標を使います。
+
+$$
+\begin{aligned}
+u\ne0:&\quad z=x,\quad w=xt,\quad t=v/u,\\
+v\ne0:&\quad z=ys,\quad w=y,\quad s=u/v.
+\end{aligned}
+$$
+
+重なりで $s=1/t$、$y=xt$ なので、例外曲線上の法方向は $x,y$ がこの遷移で貼り合わされます。これは tautological line bundle $\mathcal O_{\mathbb{CP}^1}(-1)$（方向 $[u:v]$ の複素直線そのものをファイバーにする束）です。
+
+この束のChern数は $-1$ なので $[E]^2=-1$ です。
 
 元の球近傍はこの線束の円板束へ置き換わり、向き付き滑らかな多様体として $\widetilde X=X\#\overline{\mathbb{CP}^2}$ となります（[Fintushel, Lecture 2, §5, pp.13–14](https://www.dm.ufscar.br/profs/ebt/history/2010/files/Fintushel.pdf)）。$e=\operatorname{PD}[E]$ とし、元のコホモロジーの引戻しと区別します。
 
@@ -265,7 +287,17 @@ K3を一点ブローアップした曲面で $K_m=me$、$m=1,3,5$ の期待次�
 滑らかな4次曲面 $X\subset\mathbb{CP}^3$ と滑らかな超平面切断 $C$ を考える。$C$ の自己交叉、種数、最小種数を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。超平面類 $h$ について $[C]$ の双対は $h|_X$ です。$[X]$ の双対が $4h$ なので $[C]^2=\int_Xh^2=4\int_{\mathbb{CP}^3}h^3=4$。 [平面曲線の種数](../../../代数系/CAG/CAG1-12/index.md#prop-cag1-12-plane-genus) により $g=(4-1)(4-2)/2=3$。$X$ はK3で $b^+=3,K=0$ が基本類、$A^2=4>0$ なので非ねじれです。[SW種数下界](../DIFF4D17/index.md#prop-diff4d17-genus-bound) から正種数代表は $g\ge3$、種数0も取っ手追加で排除されます。$C$ 自身が種数3なので最小種数は3です。
+**詳細解答**。超平面類 $h$ について $[C]$ の双対は $h|_X$ です。$[X]$ の双対が $4h$ なので
+
+$$
+[C]^2=\int_X h^2=4\int_{\mathbb{CP}^3}h^3=4.
+$$
+
+[平面曲線の種数](../../../代数系/CAG/CAG1-12/index.md#prop-cag1-12-plane-genus) により $g=(4-1)(4-2)/2=3$。
+
+$X$ はK3で $b^+=3$、$K=0$ が基本類です。$A^2=4>0$ なので非ねじれであり、[SW種数下界](../DIFF4D17/index.md#prop-diff4d17-genus-bound) から正種数代表は $g\ge3$ です。
+
+種数0も取っ手追加で排除されます。$C$ 自身が種数3なので最小種数は3です。
 <!-- solution-end -->
 
 <a id="ex-diff4d18-b3"></a>
@@ -287,7 +319,23 @@ K3の三回ブローアップの基本類の数と平方、$\chi,\sigma$、期�
 K3の滑らかな4次超曲面上の滑らかな超平面切断 $C$ の1点をブローアップする。新しい曲面 $\widetilde C$ の類を $A'=\pi^*A-[E]$ と書く（元のホモロジー直和成分を $\pi^*A$ と略記する）。自己交叉、$\pm e$ での評価、種数下界と最小種数を求めよ。
 
 <!-- solution-start -->
-**詳細解答**。$A^2=4$、元の成分と例外成分は直交するので $(A')^2=4-1=3$。$e(A')=0-e([E])=1$、$(-e)(A')=-1$。[単純型のSWブローアップ公式](#thm-diff4d18-blowup) で両類は基本類、$b^+=3$ は不変で $A'$ は非ねじれ（平方3）です。[SW随伴不等式](../DIFF4D17/index.md#thm-diff4d17-adjunction) より $2g-2\ge3+1=4$、$g\ge3$。種数0も取っ手追加で排除されます。局所座標で $C$ を $w=0$ と選ぶと、ブローアップの最初のチャートで厳密変換は $t=0$、$x\mapsto(z=x,w=0)$ で曲面の局所円板と同型です。従って $\widetilde C$ は $C$ と微分同相で種数3。実現と下界が一致して最小種数は3です。
+**詳細解答**。$A^2=4$、元の成分と例外成分は直交するので
+
+$$
+(A')^2=4-1=3,\qquad e(A')=0-e([E])=1.
+$$
+
+従って $(-e)(A')=-1$ です。[単純型のSWブローアップ公式](#thm-diff4d18-blowup) で両類は基本類、$b^+=3$ は不変で $A'$ は非ねじれ（平方3）です。
+
+[SW随伴不等式](../DIFF4D17/index.md#thm-diff4d17-adjunction) より
+
+$$
+2g-2\ge3+1=4,\qquad g\ge3.
+$$
+
+種数0も取っ手追加で排除されます。局所座標で $C$ を $w=0$ と選ぶと、ブローアップの最初のチャートで厳密変換は $t=0$ です。写像 $x\mapsto(z=x,w=0)$ により曲面の局所円板と同型です。
+
+従って $\widetilde C$ は $C$ と微分同相で種数3。実現と下界が一致して最小種数は3です。
 <!-- solution-end -->
 
 ## 6. 次の問い
