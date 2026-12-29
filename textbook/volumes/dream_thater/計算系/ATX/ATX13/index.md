@@ -256,7 +256,7 @@ $$
 
 奇数 $M$ を $e^{G+L}\le M\le2e^{G+L}$ に取ります。この区間の長さは $e^{G+L}\ge e^2>2$ なので奇数が存在します。各座標を $-(M-1)/2$ から $(M-1)/2$ の整数に持ち上げます。$|x_j|\le e^G < (M-1)/2$（$L\ge2$）なので元の $x$ はこの中心持ち上げと一致します。
 
-**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、切断点を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。$u$ は縦方向からの角度 $\vartheta$ の $\tan\vartheta$ に符号と定数を加えたものです。地点 $P$ を選んで温度を
+**境界でのtap。** [角度質量](../ATX10/index.md#def-atx10-probe-angular-mass)の正規化方向を使い、二sectorの共通境界を原点とした符号付き座標 $u$ を $J$ の内部で正、$K$ の内部で負にします。$u$ は縦方向からの角度 $\vartheta$ の $\tan\vartheta$ に符号と定数を加えたものです。地点 $P$ を選んで温度を
 
 $$
 \tau_P(u)=H+su,\qquad s\longrightarrow+\infty
