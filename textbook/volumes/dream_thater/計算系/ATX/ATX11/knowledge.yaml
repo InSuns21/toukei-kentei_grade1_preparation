@@ -1,0 +1,54 @@
+chapter: ATX11
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.vanishing-cone-classes
+    name: "消失誤差による錐値の類"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（消失誤差による錐値の類）"]
+    requires: ["arithmetic-tensor.context-cone-value"]
+  - id: arithmetic-tensor.vanishing-cone-order
+    name: "錐値の商の全順序"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（錐値の商の全順序）"]
+    requires: ["arithmetic-tensor.vanishing-cone-classes"]
+  - id: arithmetic-tensor.limit-reading-supply
+    name: "極限での読み出し供給"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（極限での読み出し供給）"]
+    requires: ["arithmetic-tensor.vanishing-cone-classes","arithmetic-tensor.reading-supply","arithmetic-tensor.probe-order"]
+  - id: arithmetic-tensor.limit-uniform-supply
+    name: "極限供給の一様判定"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（極限供給の一様判定）"]
+    requires: ["arithmetic-tensor.limit-reading-supply"]
+  - id: arithmetic-tensor.limit-probe-calculus
+    name: "消失誤差の下でのプローブ計算"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（消失誤差の下でのプローブ計算）"]
+    requires: ["arithmetic-tensor.limit-uniform-supply","arithmetic-tensor.reading-cut","arithmetic-tensor.supplied-reading-addition","arithmetic-tensor.entropy-cone-tap-bound","arithmetic-tensor.probe-list-comparison","arithmetic-tensor.probe-lattice-contraction","arithmetic-tensor.probe-transfer-maximal","arithmetic-tensor.probe-pull-interval","arithmetic-tensor.probe-angular-product","arithmetic-tensor.probe-mask-homomorphisms"]
+  - id: arithmetic-tensor.limit-probe-completeness
+    name: "極限プローブ空間の距離完備性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（極限プローブ空間の距離完備性）"]
+    requires: ["arithmetic-tensor.limit-probe-calculus","arithmetic-tensor.probe-order-metric"]
+  - id: arithmetic-tensor.iterated-cone-limit
+    name: "反復超フィルターと最終錐値空間"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（反復超フィルターと最終錐値空間）"]
+    requires: ["arithmetic-tensor.vanishing-cone-classes"]
+  - id: arithmetic-tensor.iterated-limit-supply
+    name: "反復極限への供給の移行"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（反復極限への供給の移行）"]
+    requires: ["arithmetic-tensor.iterated-cone-limit","arithmetic-tensor.limit-uniform-supply","arithmetic-tensor.limit-probe-calculus"]
