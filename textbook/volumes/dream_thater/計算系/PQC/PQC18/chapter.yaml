@@ -1,0 +1,27 @@
+id: PQC18
+title: "符号ベース暗号"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC17","PQC14","DOPT4"]
+official_scope: []
+learning_objectives:
+  - McEliece型とNiederreiter型の正当性を証明できる
+  - 二元Goppa符号の検査式と距離下界を導出できる
+  - HQCの残留誤りと条件付き正当性を導出できる
+  - 復号の正当性・困難性・標準化状況を区別できる
+definitions:
+  - { id: PQC18-DEF-01, name: "McEliece型公開鍵暗号の代数模型" }
+  - { id: PQC18-DEF-02, name: "Niederreiter型暗号の代数模型" }
+  - { id: PQC18-DEF-03, name: "二元Goppa符号" }
+  - { id: PQC18-DEF-04, name: "HQC公開鍵暗号の係数模型" }
+theorems:
+  - { id: PQC18-THM-01, name: "McEliece型暗号の正当性" }
+  - { id: PQC18-THM-02, name: "Niederreiter型暗号の正当性" }
+  - { id: PQC18-THM-03, name: "平方因子を持たない二元Goppa符号の距離下界" }
+  - { id: PQC18-THM-04, name: "HQC係数模型の条件付き正当性" }
+canonical_examples: ["反復符号による公開鍵暗号", "4元体上のGoppa符号", "HQCの巡回積"]
+problem_patterns: ["PQC18-A01","PQC18-A02","PQC18-A03","PQC18-A04","PQC18-B01","PQC18-B02","PQC18-B03","PQC18-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

@@ -1,0 +1,66 @@
+chapter: PQC17
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC9"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.hamming
+    name: "Hamming重みとHamming距離"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Hamming重みとHamming距離）"]
+    requires: []
+  - id: post-quantum-cryptography.triangle
+    name: "Hamming距離の三角不等式"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Hamming距離の三角不等式）"]
+    requires: ["post-quantum-cryptography.hamming"]
+  - id: post-quantum-cryptography.linear-code
+    name: "二元線形符号と生成行列"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二元線形符号と生成行列）"]
+    requires: []
+  - id: post-quantum-cryptography.check
+    name: "線形符号の検査行列とシンドローム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（線形符号の検査行列とシンドローム）"]
+    requires: ["post-quantum-cryptography.linear-code"]
+  - id: post-quantum-cryptography.orthogonality
+    name: "生成行列と検査行列の判定"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（生成行列と検査行列の判定）"]
+    requires: ["post-quantum-cryptography.linear-code","post-quantum-cryptography.check"]
+  - id: post-quantum-cryptography.minimum-distance
+    name: "線形符号の最小距離"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（線形符号の最小距離）"]
+    requires: ["post-quantum-cryptography.linear-code","post-quantum-cryptography.hamming"]
+  - id: post-quantum-cryptography.minimum-weight
+    name: "最小距離と非零符号語の重み"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最小距離と非零符号語の重み）"]
+    requires: ["post-quantum-cryptography.minimum-distance"]
+  - id: post-quantum-cryptography.unique-decoding
+    name: "最小距離による一意訂正半径"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（最小距離による一意訂正半径）"]
+    requires: ["post-quantum-cryptography.minimum-distance","post-quantum-cryptography.triangle"]
+  - id: post-quantum-cryptography.syndrome-decoding
+    name: "シンドローム復号問題"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（シンドローム復号問題）"]
+    requires: ["post-quantum-cryptography.check","post-quantum-cryptography.hamming"]
+  - id: post-quantum-cryptography.syndrome-unique
+    name: "低重みシンドロームの単射性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（低重みシンドロームの単射性）"]
+    requires: ["post-quantum-cryptography.minimum-weight","post-quantum-cryptography.check","post-quantum-cryptography.syndrome-decoding"]

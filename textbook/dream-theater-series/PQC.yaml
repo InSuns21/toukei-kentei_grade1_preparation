@@ -71,11 +71,11 @@ chapters:
     title: "格子署名とML-DSA"
   - id: PQC17
     path: textbook/volumes/dream_thater/計算系/PQC/PQC17
-    status: planned
+    status: completed
     title: "古典符号理論と復号困難性"
   - id: PQC18
     path: textbook/volumes/dream_thater/計算系/PQC/PQC18
-    status: planned
+    status: completed
     title: "符号ベース暗号"
   - id: PQC19
     path: textbook/volumes/dream_thater/計算系/PQC/PQC19

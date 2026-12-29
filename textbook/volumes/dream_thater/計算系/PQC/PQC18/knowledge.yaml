@@ -1,0 +1,54 @@
+chapter: PQC18
+scope: dream-theater
+coverage: complete
+prerequisites: ["PQC17","PQC14","DOPT4"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.mceliece
+    name: "McEliece型公開鍵暗号の代数模型"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（McEliece型公開鍵暗号の代数模型）"]
+    requires: ["post-quantum-cryptography.linear-code","post-quantum-cryptography.unique-decoding","optimization.permutation-matrix"]
+  - id: post-quantum-cryptography.mceliece-correctness
+    name: "McEliece型暗号の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（McEliece型暗号の正当性）"]
+    requires: ["post-quantum-cryptography.mceliece","post-quantum-cryptography.unique-decoding"]
+  - id: post-quantum-cryptography.niederreiter
+    name: "Niederreiter型暗号の代数模型"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Niederreiter型暗号の代数模型）"]
+    requires: ["post-quantum-cryptography.check","post-quantum-cryptography.syndrome-decoding","optimization.permutation-matrix"]
+  - id: post-quantum-cryptography.niederreiter-correctness
+    name: "Niederreiter型暗号の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（Niederreiter型暗号の正当性）"]
+    requires: ["post-quantum-cryptography.niederreiter","post-quantum-cryptography.syndrome-unique"]
+  - id: post-quantum-cryptography.goppa
+    name: "二元Goppa符号"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二元Goppa符号）"]
+    requires: ["post-quantum-cryptography.linear-code"]
+  - id: post-quantum-cryptography.goppa-distance
+    name: "平方因子を持たない二元Goppa符号の距離下界"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（平方因子を持たない二元Goppa符号の距離下界）"]
+    requires: ["post-quantum-cryptography.goppa","post-quantum-cryptography.minimum-weight"]
+  - id: post-quantum-cryptography.hqc
+    name: "HQC公開鍵暗号の係数模型"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（HQC公開鍵暗号の係数模型）"]
+    requires: ["post-quantum-cryptography.hamming","post-quantum-cryptography.linear-code"]
+  - id: post-quantum-cryptography.hqc-correctness
+    name: "HQC係数模型の条件付き正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（HQC係数模型の条件付き正当性）"]
+    requires: ["post-quantum-cryptography.hqc","post-quantum-cryptography.hamming"]
