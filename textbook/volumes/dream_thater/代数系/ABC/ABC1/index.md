@@ -28,7 +28,11 @@ $$
 > 特に $\operatorname{rad}(1)=1$ とする。
 <!-- formal-statement-end -->
 
+<!-- definition-example-start: def-abc1-radical -->
+**定義の確認**
+
 例えば $180=2^2\cdot3^2\cdot5$ では、2、3、5は互いに異なる素数で、これ以外の素因数はありません。従って $\operatorname{rad}(180)=30$ です。30自体は $2\cdot3\cdot5$ なので、もう一度radicalを取っても30です。
+<!-- definition-example-end -->
 
 <a id="prop-abc1-radical-properties"></a>
 
@@ -85,7 +89,11 @@ $$
 > を満たすとき、原始abc三つ組とする。
 <!-- formal-statement-end -->
 
+<!-- definition-example-start: def-abc1-triple -->
+**定義の確認**
+
 $(1,8,9)$ は $1+8=9$ であり、1と8の最大公約数は1なのでこの定義を満たします。$(6,48,54)$ は和の条件を満たしますが、最大公約数6のため満たしません。順序付きなので $(8,1,9)$ も別の組として数えます。
+<!-- definition-example-end -->
 
 <a id="prop-abc1-pairwise"></a>
 
@@ -136,9 +144,10 @@ $$
 
 定義の分母が正であることは[和の条件と互いに素な条件](#prop-abc1-pairwise)で確認済みです。対数の底を別の1より大きい数へ変えても、分子と分母に同じ換算係数が掛かるため比は変わりません。
 
-### 具体例
+<!-- definition-example-start: def-abc1-quality -->
+**定義の確認**
 
-$1+8=9$ は原始abc三つ組です。$abc=2^3\cdot3^2$ から $R=6$、従って
+$1+8=9$ は原始abc三つ組です（1と8の最大公約数は1です）。$abc=2^3\cdot3^2$ から $R=6$、従って
 
 $$
 q(1,8,9)=\frac{\log9}{\log6}\simeq1.2263.
@@ -157,6 +166,7 @@ q(3,125,128)=\frac{7\log2}{\log30}\simeq1.4266.
 $$
 
 $c=128$ は大きい一方、素因数は2、3、5だけです。qualityの大小は整数そのものの大小ではなく、このような冪の集中の程度を比較しています。
+<!-- definition-example-end -->
 
 <a id="prop-abc1-quality-ratio"></a>
 
