@@ -2,7 +2,7 @@ id: DIFF4D17
 title: "adjunction inequality・埋込み曲面の種数下界"
 volume: foundations
 status: supplementary
-prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1","ATOP42"]
+prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1","ATOP42","GEO19"]
 official_scope: []
 learning_objectives:
   - "SW基本類の意味と非零性を説明できる"

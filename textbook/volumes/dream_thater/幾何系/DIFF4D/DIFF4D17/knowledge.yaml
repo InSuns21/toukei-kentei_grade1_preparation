@@ -1,7 +1,7 @@
 chapter: DIFF4D17
 scope: dream-theater
 coverage: complete
-prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1","ATOP42"]
+prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1","ATOP42","GEO19"]
 forward_references: []
 concepts:
   - id: diff4d.sw-basic-class
@@ -13,7 +13,7 @@ concepts:
     name: "SW随伴不等式"
     kind: theorem
     introduction: formal
-    requires: ["diff4d.sw-basic-class","atop.four-dimensional-intersection-form"]
+    requires: ["diff4d.sw-basic-class","atop.four-dimensional-intersection-form","geometry.gauss-bonnet-theorem"]
   - id: diff4d.sw-genus-bound
     name: "SW種数下界"
     kind: proposition

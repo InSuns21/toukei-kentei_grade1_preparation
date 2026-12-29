@@ -20,7 +20,14 @@ SW方程式を解いたとき、どのSpinᶜ構造が非零の不変量を与�
 
 <!-- formal-statement-start -->
 > **定義（SW基本類）**  
-> $X$ を閉連結向き付き滑らかな4多様体、$b_2^+(X)>1$ とする。あるSpinᶜ構造 $\mathfrak s$ の行列式線束 $L$ について $c_1(L)=K\in H^2(X;\mathbb Z)$ であり、通常のSW不変量が少なくとも一つの許される挿入で非零であるとき、$K$ をSW基本類という。$b_1=0$ の場合には偶数期待次元の点挿入の値で判定する。
+> $X$ を閉連結向き付き滑らかな4多様体とし、$b_2^+(X)>1$ とする。あるSpinᶜ構造 $\mathfrak s$ の行列式線束 $L$ について
+
+$$
+K=c_1(L)\in H^2(X;\mathbb Z)
+$$
+
+> であり、その構造の通常のSW不変量が少なくとも一つの許される挿入で非零であるとき、$K$ をSW基本類という。
+> $b_1=0$ の場合には偶数期待次元の点挿入の値で判定する。
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-diff4d17-basic-class -->
@@ -48,7 +55,7 @@ $$
 
 非零SW不変量は任意の一般的な計量・摂動で解の存在を保証します。さらに固定計量で[正則な摂動](../DIFF4D14/index.md#thm-diff4d14-regular)を滑らかに零へ近づけると、[SWコンパクト性](../DIFF4D14/index.md#thm-diff4d14-compact) により非摂動解が得られます。この解が、曲面の近くに長い領域を入れた計量にも存在する点が重要です。
 
-$A^2=0$ とします。自明な法束を使って $\Sigma\times S^1$ に沿い長さ $T$ の首を入れ、積領域 $\Sigma\times S^1\times[0,T]$ を作ります。$\Sigma$ には面積1の定曲率計量、円周には長さ1の計量を入れます。残部の計量は $T$ に依らないように選びます。Gauss–Bonnetの公式から首のスカラー曲率は
+$A^2=0$ とします。自明な法束を使って $\Sigma\times S^1$ に沿い長さ $T$ の首を入れ、積領域 $\Sigma\times S^1\times[0,T]$ を作ります。$\Sigma$ には面積1の定曲率計量、円周には長さ1の計量を入れます。残部の計量は $T$ に依らないように選びます。[閉曲面の Gauss--Bonnet の定理](../../GEO/GEO19/index.md#thm-geo19-gauss-bonnet-closed) から首のスカラー曲率は
 
 $$
 s=2\cdot 2\pi\chi(\Sigma)=4\pi(2-2g).
