@@ -2,7 +2,7 @@ id: DIFF4D19
 title: "同相だが非微分同相の4多様体・exotic R^4の構成の位置付け"
 volume: foundations
 status: supplementary
-prerequisites: ["DIFF4D18","DIFF4D17","DIFF4D15","DIFF4D11","DIFF4D13","TOP4D18"]
+prerequisites: ["DIFF4D18","DIFF4D17","DIFF4D15","DIFF4D11","DIFF4D13","TOP4D18","ATOP30"]
 official_scope: []
 learning_objectives: ["SW基本類の微分同相不変性から障害を導ける","結び目手術の構成と位相分類の条件を区別できる","K3型の基本類の計算から非微分同相を判定できる","exotic R^4 と滑らかな一点コンパクト化を区別できる"]
 definitions: [{"id":"DIFF4D19-DEF-01","name":"exotic R^4"}]
