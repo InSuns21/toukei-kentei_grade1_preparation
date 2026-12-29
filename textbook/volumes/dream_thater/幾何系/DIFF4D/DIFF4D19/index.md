@@ -144,7 +144,13 @@ $$
 
 $V^{\mathsf T}$ は転置、$t$ は形式変数です。
 
-Alexander多項式を求めるため、Seifert行列から得られる行列式公式を使います。この公式の出力は $\pm t^k$ 倍の不定性を持つので、最後に対称性と $t=1$ での値を確認します。今回は
+結び目論からの外部入力（[Livingston, Knot Theory, Theorem 6.2.1](https://faculty.etsu.edu/gardnerr/Knot-Theory/Beamer-Livingston/Proofs-Livingston-KT-9-4-print.pdf)）として、結び目のSeifert行列に対する次の行列式表示を引用します。
+
+$$
+\Delta_J(t)\doteq\det(V-tV^{\mathsf T}).
+$$
+
+記号 $\doteq$ は整数Laurent多項式の単元倍を除いた一致です。行列式の出力は $\pm t^k$ 倍の不定性を持つので、最後に対称性と $t=1$ での値を確認します。今回は
 
 $$
 \det\begin{pmatrix}1-t&t\\-1&1-t\end{pmatrix}
@@ -335,7 +341,7 @@ exotic R^4 の第二整数コホモロジーとコンパクト性を判定し、
 
 $t=1$ では $2n+1$ 個の符号が $+1$ から交互に並び、$n$ 組の $1-1=0$ と末尾の $1$ に分けられるため $P_n(1)=1$。
 
-原論文のTheorem 1.1のA-polynomialの条件（整数係数、対称性、係数和が $\pm1$）を満たします。原論文第1節で述べられているAlexander多項式の実現定理により、この $P_n$ を持つ結び目が存在します。したがって [K3の結び目手術公式](#thm-diff4d19-k3-knot-surgery) の構成で実現できます。
+原論文のTheorem 1.1のA-polynomialの条件（整数係数、対称性、係数和が $\pm1$）を満たします。ここで必要な結び目論の外部入力は、[Fintushel–Sternの原論文第1節](https://arxiv.org/abs/dg-ga/9612014) に記された実現結果です。整数係数の対称Laurent多項式で、1での値が1のものは、ある結び目の規格化されたAlexander多項式になります。従って、この $P_n$ を持つ結び目が存在します。したがって [K3の結び目手術公式](#thm-diff4d19-k3-knot-surgery) の構成で実現できます。
 
 各指数は $2ja$、$-n\le j\le n$ です。$2ja=2ka$ なら $2(j-k)a=0$ となり、$a$ は非零かつ非ねじれなので $j=k$。係数は全て $\pm1$ です。基本類の個数は $2n+1$。
 
