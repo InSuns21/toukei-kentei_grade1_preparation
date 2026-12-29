@@ -214,11 +214,11 @@ chapters:
     title: "軌道のエネルギー密度と有理型輸送上界：局所から大域へ"
   - id: ATG53
     path: textbook/volumes/dream_thater/計算系/ATG/ATG53
-    status: planned
+    status: completed
     title: "有限群上の測定：安定化、積のテスト、anchor lineの読み取り"
   - id: ATG54
     path: textbook/volumes/dream_thater/計算系/ATG/ATG54
-    status: planned
+    status: completed
     title: "エントロピーと矢印：温度・shear変位の評価"
   - id: ATG55
     path: textbook/volumes/dream_thater/計算系/ATG/ATG55

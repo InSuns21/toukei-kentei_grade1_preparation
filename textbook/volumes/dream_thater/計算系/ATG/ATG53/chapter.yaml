@@ -1,0 +1,15 @@
+id: "ATG53"
+title: "有限群上の測定：安定化、積のテスト、anchor lineの読み取り"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG52","ATG47","ATG46","ATG43","ATG42","ATG48","SGT6"]
+official_scope: []
+learning_objectives: ["レプリカと支持の規格化を説明する","交換による積のテストを証明する","アンカー速度を計算する","統計量の読み取りを等セル近似から導く"]
+definitions: [{"id":"ATG53-DEF-01","name":"レプリカ安定化と支持"},{"id":"ATG53-DEF-02","name":"アンカー直線と読み取り"}]
+theorems: [{"id":"ATG53-LEM-01","name":"レジスタの平均消去"},{"id":"ATG53-LEM-02","name":"交換による積のテスト"},{"id":"ATG53-LEM-03","name":"統計量の読み取り"}]
+canonical_examples: ["出生段階の規格化","積の交換","不均衡な指示関数"]
+problem_patterns: ["ATG53-A01","ATG53-A02","ATG53-A03","ATG53-A04","ATG53-B01","ATG53-B02","ATG53-B03","ATG53-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":5,"review":4}

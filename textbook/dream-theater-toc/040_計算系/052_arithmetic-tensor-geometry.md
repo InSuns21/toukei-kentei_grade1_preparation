@@ -53,3 +53,5 @@
 50. [ATG50 閉曲面への移行・貼合せ・反射公式：境界条件を照合](textbook/volumes/dream_thater/計算系/ATG/ATG50/index.md)
 51. [ATG51 曲面の安定性と小円板の熱流：近似の誤差と不等式](textbook/volumes/dream_thater/計算系/ATG/ATG51/index.md)
 52. [ATG52 軌道のエネルギー密度と有理型輸送上界：局所から大域へ](textbook/volumes/dream_thater/計算系/ATG/ATG52/index.md)
+53. [ATG53 有限群上の測定：安定化、積のテスト、anchor lineの読み取り](textbook/volumes/dream_thater/計算系/ATG/ATG53/index.md)
+54. [ATG54 エントロピーと矢印：温度・shear変位の評価](textbook/volumes/dream_thater/計算系/ATG/ATG54/index.md)
