@@ -1,0 +1,15 @@
+id: "ATX17"
+title: "scalar pullと任意角度"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX16","ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["補助床と切断を用いて引き戻しの区間同型を構成する","非単調な半径方向profileを実現し容量・格子・引き戻しを計算する","角度接合と積分距離で一般のprofileおよびqueryを実現する"]
+definitions: [{"id":"ATX17-DEF-01","name":"切断profileのプローブ"}]
+theorems: [{"id":"ATX17-LEM-01","name":"scalar pullの区間同型"},{"id":"ATX17-THM-01","name":"任意の半径方向profileの実現"},{"id":"ATX17-THM-02","name":"任意角度のprofileのプローブ"}]
+canonical_examples: ["三角形profileの補助床","非単調な窓","角度依存query"]
+problem_patterns: ["ATX17-A01","ATX17-A02","ATX17-A03","ATX17-A04","ATX17-B01","ATX17-B02","ATX17-B03","ATX17-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":20,"exercises":8,"review":5}
