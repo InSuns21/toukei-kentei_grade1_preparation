@@ -143,3 +143,14 @@ ABC1–28の直接証明はVJTの結論に依存せず、ABC29–32の有効版�
 | AHL | [Artin正則性とFrobenius相関](DREAM_THEATER_ARTIN_HOLOMORPHY_FROBENIUS_CORRELATIONS_PLAN.md) | 24 | Liuの二経路と12/16検証の別形式版、ATXの濾過jet体積比較を応用 |
 
 3系列132講を設計済み。ATXは着手済みで[系列manifest](../dream-theater-series/ATX.yaml)を正本とする。ERH・AHLは初回着手時にmanifestを初期化する。RHP56講は保型経路の正本、ATG76講は変更せず、ERH/AHLの全講をRHPの必修にしない。ATXはSCHやABC/VJTの既存依存を自動的に増やさない。
+
+### 総合的算術コホモロジー・強BSD（2026-12-29）
+
+OpenAI Math family 387（12月25日付、27日公開）の証明研究として2系列・計192講を設計確定。既存BSD20講・GCO・ETO・ATG等の所有権を維持する。
+
+| 系列 | PLAN | 講数 |
+|---|---|---:|
+| SAC | [総合的算術コホモロジー I–V](DREAM_THEATER_SYNTHETIC_ARITHMETIC_COHOMOLOGY_PLAN.md) | 120 |
+| SBSD | [強BSD予想・同変BSDの証明研究](DREAM_THEATER_STRONG_BSD_PROOF_STUDY_PLAN.md) | 72 |
+
+SBSD1–32はfamily386の弱BSD・Sha有限性・対称冪評価の必要入力を扱う。SAC I–IIIからSBSD33–48、SAC IVからSBSD49–72へ接続する。Pの正補間はSACが所有し、旧AHL経路を重複執筆しない。両系列は未着手でmanifestは初回着手時に作成。形式検証の進捗と原稿の証明査読は別管理する。
