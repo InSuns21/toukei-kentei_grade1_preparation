@@ -1,0 +1,36 @@
+chapter: ATX16
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX15","ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.atx16-profile
+    name: "運動量profile"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（運動量profile）"]
+    requires: ["arithmetic-tensor.atx15-momentum-measure","arithmetic-tensor.atx15-log-density"]
+  - id: arithmetic-tensor.atx16-vertical-expression
+    name: "縦queryの格子式"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（縦queryの格子式）"]
+    requires: ["arithmetic-tensor.atx16-profile","arithmetic-tensor.atx15-query-rules","arithmetic-tensor.probe-modular-lattice"]
+  - id: arithmetic-tensor.atx16-vertical-capacity
+    name: "縦query格子式の容量"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（縦query格子式の容量）"]
+    requires: ["arithmetic-tensor.atx16-vertical-expression","arithmetic-tensor.atx15-bose-law","arithmetic-tensor.atx15-interpolation","arithmetic-tensor.probe-modular-lattice"]
+  - id: arithmetic-tensor.atx16-pull-floor
+    name: "縦格子式の引き戻しと床変更"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（縦格子式の引き戻しと床変更）"]
+    requires: ["arithmetic-tensor.atx16-vertical-capacity","arithmetic-tensor.atx15-query-rules","arithmetic-tensor.probe-pull-contraction"]
+  - id: arithmetic-tensor.atx16-monotone-profile
+    name: "単調半径方向profileのプローブ"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（単調半径方向profileのプローブ）"]
+    requires: ["arithmetic-tensor.atx16-pull-floor","arithmetic-tensor.limit-probe-completeness","arithmetic-tensor.probe-angular-additivity"]

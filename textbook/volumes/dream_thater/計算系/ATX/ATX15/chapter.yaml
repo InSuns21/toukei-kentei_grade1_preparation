@@ -1,0 +1,15 @@
+id: "ATX15"
+title: "局所極限とBose測度"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX14","ATX13","ATX12","ATX11","ATX10","ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1","ANF11","FOU2","FOU3","CA3"]
+official_scope: []
+learning_objectives: ["局所極限系の有限性と容量の極限を導出する","queryの演算と補間を証明する","Bose測度の方向別一意性と射影尾を導出する","容量測度の小半径対数密度を計算する"]
+definitions: [{"id":"ATX15-DEF-01","name":"局所極限系"},{"id":"ATX15-DEF-02","name":"Bose測度"},{"id":"ATX15-DEF-03","name":"運動量半径と容量測度"}]
+theorems: [{"id":"ATX15-PROP-01","name":"局所極限queryの総容量"},{"id":"ATX15-PROP-02","name":"局所極限queryの演算則"},{"id":"ATX15-LEM-01","name":"queryの補間"},{"id":"ATX15-LEM-02","name":"角度別容量の一意性"},{"id":"ATX15-THM-01","name":"Bose則"},{"id":"ATX15-LEM-03","name":"小半径での対数密度"}]
+canonical_examples: ["有限精度の誤差","射影尾の積分","固定アルファベットのquery"]
+problem_patterns: ["ATX15-A01","ATX15-A02","ATX15-A03","ATX15-A04","ATX15-B01","ATX15-B02","ATX15-B03","ATX15-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":20,"exercises":8,"review":5}
