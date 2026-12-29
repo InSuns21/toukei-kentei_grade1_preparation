@@ -1,0 +1,60 @@
+chapter: ATX9
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.compound-probe
+    name: "証人付き複合プローブ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（証人付き複合プローブ）"]
+    requires: ["arithmetic-tensor.probe","arithmetic-tensor.reading-supply"]
+  - id: arithmetic-tensor.witness-rules
+    name: "証人による供給の推論則"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（証人による供給の推論則）"]
+    requires: ["arithmetic-tensor.compound-probe","arithmetic-tensor.reading-cut","arithmetic-tensor.reading-occurrence"]
+  - id: arithmetic-tensor.probe-modular-lattice
+    name: "プローブのモジュラー格子"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（プローブのモジュラー格子）"]
+    requires: ["arithmetic-tensor.witness-rules","arithmetic-tensor.probe-order-metric","arithmetic-tensor.probe-length","arithmetic-tensor.probe-joint-defect"]
+  - id: arithmetic-tensor.probe-lattice-contraction
+    name: "結合と最大下界の欠損収縮"
+    kind: corollary
+    introduction: formal
+    introduction_aliases: ["系（結合と最大下界の欠損収縮）"]
+    requires: ["arithmetic-tensor.probe-modular-lattice","arithmetic-tensor.probe-joint-defect"]
+  - id: arithmetic-tensor.probe-pull
+    name: "床付き引き戻し"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（床付き引き戻し）"]
+    requires: ["arithmetic-tensor.probe-floor-capacity","arithmetic-tensor.compound-probe"]
+  - id: arithmetic-tensor.probe-pull-contraction
+    name: "引き戻しの順序と欠損評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（引き戻しの順序と欠損評価）"]
+    requires: ["arithmetic-tensor.probe-pull","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.probe-list-comparison"]
+  - id: arithmetic-tensor.probe-transfer
+    name: "準同型によるプローブ移送"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（準同型によるプローブ移送）"]
+    requires: ["arithmetic-tensor.compound-probe","arithmetic-tensor.probe-pull"]
+  - id: arithmetic-tensor.probe-transfer-maximal
+    name: "移送の最大性と長さ"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（移送の最大性と長さ）"]
+    requires: ["arithmetic-tensor.probe-transfer","arithmetic-tensor.probe-pull-contraction","arithmetic-tensor.probe-modular-lattice","arithmetic-tensor.witness-rules"]
+  - id: arithmetic-tensor.probe-pull-interval
+    name: "引き戻しの区間同型"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（引き戻しの区間同型）"]
+    requires: ["arithmetic-tensor.probe-pull-contraction","arithmetic-tensor.probe-transfer-maximal"]
