@@ -107,7 +107,9 @@ $$
 
 $\mathcal B$ だけを $te$ 移動したものを $\mathcal B_t$ とし、左辺の増分を $q(t)$ とします。[錐値の凸性と平行移動則](../ATX6/index.md#prop-atx6-existence)により付着後の値は凸、差し引く $\Pi(\mathcal A)+\Pi(\mathcal B_t)+s(G)$ はアフィンです。従って $q$ は凸です。
 
-$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により、この地点での $y$ のtapは供給されます。移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
+$\mathcal B$ の全変数のsectorを含む共通sectorを取り、その型で全分離tapを十分低い共通地点 $ae$ に下向きコピーします。全ラベルから $\mathcal B$ の割当てを復元し、そこで $y$ を計算できます。[供給の局所計算則](../ATX7/index.md#ref-atx7-local-tap-supply)により、この地点での $y$ のtapは供給されます。
+
+移動後の $y$ は $(a+t)e$ にtapされているので、十分大きな $t$ では[高いtapによる供給](../ATX7/index.md#prop-atx7-high-tap-supply)の高さ条件を満たし $G(y)$ が供給されます。[供給された読み出しの加算則](../ATX7/index.md#prop-atx7-supplied-reading-addition)により
 
 $$
 q(t)=c_{\mathcal A\times\mathcal B_t}(G(f))
