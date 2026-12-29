@@ -1,7 +1,7 @@
 chapter: ABC3
 scope: dream-theater
 coverage: complete
-prerequisites: ["ABC2","RNG4"]
+prerequisites: ["ABC2","RNG4","FLD2","FLD3","ODE2"]
 forward_references: []
 concepts:
   - id: abc.polynomial-radical
@@ -13,12 +13,12 @@ concepts:
     name: "微分による重複因子の減少"
     kind: lemma
     introduction: formal
-    requires: ["abc.polynomial-radical"]
+    requires: ["abc.polynomial-radical","algebra.formal-derivative","algebra.formal-derivative-product-rule","algebra.field-characteristic"]
   - id: abc.polynomial-wronskian
     name: "二多項式のWronskian"
     kind: definition
     introduction: formal
-    requires: ["algebra.polynomial-ring"]
+    requires: ["algebra.polynomial-ring","ode.ode2-wronskian","algebra.formal-derivative"]
   - id: abc.mason-stothers
     name: "Mason–Stothers定理"
     kind: theorem
