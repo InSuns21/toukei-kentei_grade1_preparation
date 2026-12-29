@@ -1,0 +1,15 @@
+id: "ATG57"
+title: "binary registerの桁と局在化：読み取りから状態を構成"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATG56","ATG55","ATG54","ATG53","ATG48"]
+official_scope: []
+learning_objectives: ["二進帯の核と商による制限を構成する","局在近似と差引き長さの指数収束を証明する","両側の尾とキャップを分けて局在を判定する","桁上がりの例外と読み取りエントロピーを評価し平均射影で局在状態を構成する"]
+definitions: [{"id":"ATG57-DEF-01","name":"二進帯の制限"},{"id":"ATG57-DEF-02","name":"局在状態と pad"},{"id":"ATG57-DEF-03","name":"pad の差引き長さ"}]
+theorems: [{"id":"ATG57-PROP-01","name":"局在近似と制限の収束"},{"id":"ATG57-PROP-02","name":"差引き長さの収束"},{"id":"ATG57-PROP-03","name":"片側の尾と局在判定"},{"id":"ATG57-LEM-04","name":"読み取りからの局在状態の構成"}]
+canonical_examples: ["二進帯の部分商","しきい値と差引き長さ","段差のキャップ反例","平均射影による局在状態"]
+problem_patterns: ["ATG57-A01","ATG57-A02","ATG57-A03","ATG57-A04","ATG57-B01","ATG57-B02","ATG57-B03","ATG57-B04","ATG57-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":4,"level_c":1,"level_d":0}
+estimated_hours: {"reading":12,"exercises":6,"review":4}

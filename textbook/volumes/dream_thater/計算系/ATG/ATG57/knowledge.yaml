@@ -1,0 +1,48 @@
+chapter: ATG57
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG56","ATG55","ATG54","ATG53","ATG48"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.pad-restriction
+    name: "二進帯の制限"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（二進帯の制限）"]
+    requires: ["arithmetic-tensor.flag-capped-grading"]
+  - id: arithmetic-tensor.pad-pad
+    name: "局在状態と pad"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（局在状態と pad）"]
+    requires: ["arithmetic-tensor.pad-restriction","arithmetic-tensor.finite-shear"]
+  - id: arithmetic-tensor.pad-convergence
+    name: "局在近似と制限の収束"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（局在近似と制限の収束）"]
+    requires: ["arithmetic-tensor.pad-pad","arithmetic-tensor.pad-restriction"]
+  - id: arithmetic-tensor.pad-length
+    name: "pad の差引き長さ"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（pad の差引き長さ）"]
+    requires: ["arithmetic-tensor.pad-pad","arithmetic-tensor.pad-convergence"]
+  - id: arithmetic-tensor.pad-length-convergence
+    name: "差引き長さの収束"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（差引き長さの収束）"]
+    requires: ["arithmetic-tensor.pad-length","arithmetic-tensor.pad-convergence"]
+  - id: arithmetic-tensor.pad-tails
+    name: "片側の尾と局在判定"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（片側の尾と局在判定）"]
+    requires: ["arithmetic-tensor.pad-pad","arithmetic-tensor.pad-convergence","arithmetic-tensor.pad-length-convergence","arithmetic-tensor.finite-shear"]
+  - id: arithmetic-tensor.pad-reynolds
+    name: "読み取りからの局在状態の構成"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（読み取りからの局在状態の構成）"]
+    requires: ["arithmetic-tensor.pad-tails","arithmetic-tensor.pad-length-convergence"]

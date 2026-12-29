@@ -1,0 +1,60 @@
+chapter: ATG58
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATG57","ATG55","ATG54","ATG53","ATG48"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.pad-rare-permutation
+    name: "小さい支持の置換"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（小さい支持の置換）"]
+    requires: ["arithmetic-tensor.finite-reading","arithmetic-tensor.finite-caps"]
+  - id: arithmetic-tensor.pad-grid-implementation
+    name: "行列の格子実装"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（行列の格子実装）"]
+    requires: ["arithmetic-tensor.pad-pad"]
+  - id: arithmetic-tensor.pad-identity-grid
+    name: "恒等線形部の実装の変位"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（恒等線形部の実装の変位）"]
+    requires: ["arithmetic-tensor.pad-grid-implementation","arithmetic-tensor.pad-rare-permutation","arithmetic-tensor.pad-tails"]
+  - id: arithmetic-tensor.pad-unit-determinant
+    name: "絶対行列式1の作用"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（絶対行列式1の作用）"]
+    requires: ["arithmetic-tensor.pad-identity-grid","arithmetic-tensor.finite-reynolds","arithmetic-tensor.pad-convergence"]
+  - id: arithmetic-tensor.pad-real-action
+    name: "pad の実基底変換"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（pad の実基底変換）"]
+    requires: ["arithmetic-tensor.pad-unit-determinant","arithmetic-tensor.pad-reynolds","arithmetic-tensor.pad-length-convergence","arithmetic-tensor.finite-swap"]
+  - id: arithmetic-tensor.pad-real-flag
+    name: "実部分空間に沿う段階分解"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（実部分空間に沿う段階分解）"]
+    requires: ["arithmetic-tensor.pad-real-action","arithmetic-tensor.flag-capped-grading"]
+  - id: arithmetic-tensor.pad-comparator
+    name: "pad の比較器"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（pad の比較器）"]
+    requires: ["arithmetic-tensor.pad-real-flag","arithmetic-tensor.flag-comparator"]
+  - id: arithmetic-tensor.pad-slice
+    name: "pad の温度分割"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（pad の温度分割）"]
+    requires: ["arithmetic-tensor.pad-comparator","arithmetic-tensor.pad-rare-permutation","arithmetic-tensor.pad-real-action"]
+  - id: arithmetic-tensor.pad-comparator-tails
+    name: "比較器の片側の尾の評価"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（比較器の片側の尾の評価）"]
+    requires: ["arithmetic-tensor.pad-comparator","arithmetic-tensor.pad-slice","arithmetic-tensor.pad-tails","arithmetic-tensor.pad-rare-permutation"]

@@ -57,3 +57,5 @@
 54. [ATG54 エントロピーと矢印：温度・shear変位の評価](textbook/volumes/dream_thater/計算系/ATG/ATG54/index.md)
 55. [ATG55 積への射影、部分群と商：測定値の保存・変化](textbook/volumes/dream_thater/計算系/ATG/ATG55/index.md)
 56. [ATG56 巨視的順序・格子・区間・clippingと純粋性：極限の契約](textbook/volumes/dream_thater/計算系/ATG/ATG56/index.md)
+57. [ATG57 binary registerの桁と局在化：読み取りから状態を構成](textbook/volumes/dream_thater/計算系/ATG/ATG57/index.md)
+58. [ATG58 置換極限による線形作用：grading・slicingと片側評価](textbook/volumes/dream_thater/計算系/ATG/ATG58/index.md)
