@@ -1,0 +1,27 @@
+id: PQC20
+title: "多変数・同種写像・移行評価"
+volume: foundations
+status: supplementary
+prerequisites: ["PQC15","PQC16","PQC18","PQC19","EC4"]
+official_scope: []
+learning_objectives:
+  - MQと秘密座標による原像構成を説明できる
+  - Oil and Vinegarの線形化の条件を導出できる
+  - 同種写像の道の次数と双対を計算できる
+  - 合成鍵の条件付き一様性と失敗上界を証明し規格状況を区別できる
+definitions:
+  - { id: PQC20-DEF-01, name: "多変数二次方程式問題" }
+  - { id: PQC20-DEF-02, name: "Oil and Vinegar型中心写像" }
+  - { id: PQC20-DEF-03, name: "一定次数の同種写像グラフ" }
+  - { id: PQC20-DEF-04, name: "排他的論理和による鍵合成模型" }
+theorems:
+  - { id: PQC20-THM-01, name: "秘密座標による原像の構成" }
+  - { id: PQC20-THM-02, name: "Vinegar固定時の一意解" }
+  - { id: PQC20-THM-03, name: "同種写像の道の次数と双対" }
+  - { id: PQC20-THM-04, name: "条件付き一様鍵の保存" }
+canonical_examples: ["有限体の二次写像","Vinegar固定の連立方程式","次数2同種写像","条件付き一様鍵"]
+problem_patterns: ["PQC20-A01","PQC20-A02","PQC20-A03","PQC20-A04","PQC20-B01","PQC20-B02","PQC20-B03","PQC20-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

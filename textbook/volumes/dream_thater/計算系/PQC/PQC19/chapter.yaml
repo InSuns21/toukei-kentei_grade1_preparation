@@ -1,0 +1,27 @@
+id: PQC19
+title: "ハッシュベース署名とSLH-DSA"
+volume: foundations
+status: supplementary
+prerequisites: ["MCR31","PQC1"]
+official_scope: []
+learning_objectives:
+  - Winternitz鎖と補数チェックサムの役割を証明できる
+  - FORSの公開鍵復元を追跡できる
+  - 階層木の正当性とSLH-DSAの署名長を導出できる
+  - 状態付きと状態なしの再使用条件を区別できる
+definitions:
+  - { id: PQC19-DEF-01, name: "Winternitz型ハッシュ鎖" }
+  - { id: PQC19-DEF-02, name: "Winternitz補数チェックサム" }
+  - { id: PQC19-DEF-03, name: "FORSの木構文" }
+  - { id: PQC19-DEF-04, name: "SLH-DSAの階層木構文" }
+theorems:
+  - { id: PQC19-THM-01, name: "異なる拡張桁列の逆向き成分" }
+  - { id: PQC19-THM-02, name: "鎖型一回署名の正当性" }
+  - { id: PQC19-THM-03, name: "FORSの公開鍵復元" }
+  - { id: PQC19-THM-04, name: "階層木の正当性と署名長" }
+canonical_examples: ["4進チェックサム","2本のFORS木","SLH-DSA-128sの署名長"]
+problem_patterns: ["PQC19-A01","PQC19-A02","PQC19-A03","PQC19-A04","PQC19-B01","PQC19-B02","PQC19-B03","PQC19-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: { level_a: 4, level_b: 3, level_c: 1, level_d: 0 }
+estimated_hours: { reading: 4, exercises: 3, review: 1 }

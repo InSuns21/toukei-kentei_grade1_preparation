@@ -1,0 +1,54 @@
+chapter: PQC19
+scope: dream-theater
+coverage: complete
+prerequisites: ["MCR31","PQC1"]
+forward_references: []
+concepts:
+  - id: post-quantum-cryptography.chain
+    name: "Winternitz型ハッシュ鎖"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Winternitz型ハッシュ鎖）"]
+    requires: []
+  - id: post-quantum-cryptography.checksum
+    name: "Winternitz補数チェックサム"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（Winternitz補数チェックサム）"]
+    requires: []
+  - id: post-quantum-cryptography.checksum-decrease
+    name: "異なる拡張桁列の逆向き成分"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（異なる拡張桁列の逆向き成分）"]
+    requires: ["post-quantum-cryptography.checksum"]
+  - id: post-quantum-cryptography.wots-correctness
+    name: "鎖型一回署名の正当性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（鎖型一回署名の正当性）"]
+    requires: ["post-quantum-cryptography.chain","post-quantum-cryptography.checksum"]
+  - id: post-quantum-cryptography.fors
+    name: "FORSの木構文"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（FORSの木構文）"]
+    requires: ["cryptography.merkle-tree"]
+  - id: post-quantum-cryptography.fors-correctness
+    name: "FORSの公開鍵復元"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（FORSの公開鍵復元）"]
+    requires: ["post-quantum-cryptography.fors"]
+  - id: post-quantum-cryptography.hypertree
+    name: "SLH-DSAの階層木構文"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（SLH-DSAの階層木構文）"]
+    requires: ["post-quantum-cryptography.fors","post-quantum-cryptography.wots-correctness"]
+  - id: post-quantum-cryptography.hypertree-correctness
+    name: "階層木の正当性と署名長"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（階層木の正当性と署名長）"]
+    requires: ["post-quantum-cryptography.hypertree","post-quantum-cryptography.fors-correctness","post-quantum-cryptography.wots-correctness"]
