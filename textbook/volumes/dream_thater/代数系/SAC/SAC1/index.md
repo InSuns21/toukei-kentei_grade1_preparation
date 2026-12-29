@@ -278,18 +278,18 @@ $$
 <!-- solution-start -->
 **詳細解答。** [積の命題](#prop-sac1-product-p1) を各twistに使うと
 
-$
+$$
 \begin{aligned}
 & (a+1)(b+1)-a(b+1)-(a+1)b+ab\\
 &=(b+1)-b=1.
 \end{aligned}
-$
+$$
 
 特に $a=-2,b=0$ では四項の値から
 
-$
+$$
 -1-(-2)-0+0=1
-$
+$$
 
 を得ます。
 
