@@ -1,8 +1,8 @@
 id: "ATG51"
-title: "曲面の安定性と小円板の熱流：近似誤差と不等式"
+title: "曲面の安定性と小円板の熱流：近似の誤差と不等式"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9"]
+prerequisites: ["ATG50","ATG49","ATG48","NPCG6","NPCG8","GEO17","STO4","SP9","ATOP5","ATOP9","RCG5"]
 official_scope: []
 learning_objectives: ["強近似の構成と原始量の安定性を導く","対称比較から局所最小性と局所下半連続性を導く","変分的熱流の離散近似と距離二乗の熱不等式を導く","一様正則性と退出時計から小円板反復の収束を示す","等質場の円板比較を導く"]
 definitions: [{"id":"ATG51-DEF-01","name":"強近似"}]
