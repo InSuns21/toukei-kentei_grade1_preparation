@@ -15,7 +15,17 @@ $$
 
 となります。二つの値 $(c,d)$ が指定可能であるためには、差 $d-c$ が $(v-u)$ の倍数でなければなりません。逆に $d-c=b(v-u)$ なら $a=c-bu$ とおけば両方の値を実現できます。
 
-グラフの交点の長さを数えるには、局所環で方程式を二つとも零にした商を使います。[孤立交点の局所交叉重複度](../../AG/AG3-13/index.md#def-ag3-13-local-intersection) と [一次元Noether局所整域の商の長さ](../../CYC/CYC1/index.md#lem-cyc1-length) がこの数え方の基礎です。$u(0)=v(0)=0$ で $v-u=t^m w$（$m\ge1$、$w$ は単元）なら $R/(v-u)=R/(t^m)$ です。後者の長さは $m$ です。実際、$1,t,\ldots,t^{m-1}$ が $k$-基底を成し、$t^jR/t^{j+1}R\simeq k$ という一次元の組成因子が $m$ 個あります。
+グラフの交点の長さを数えるには、局所環で方程式を二つとも零にした商を使います。[孤立交点の局所交叉重複度](../../AG/AG3-13/index.md#def-ag3-13-local-intersection) と [一次元Noether局所整域の商の長さ](../../CYC/CYC1/index.md#lem-cyc1-length) がこの数え方の基礎です。
+
+$u(0)=v(0)=0$ とし、$v-u=t^m w$（$m\ge1$、$w$ は単元）と書ける場合は
+
+$
+R/(v-u)=R/(t^m)
+$
+
+です。
+
+後者の長さは $m$ です。実際、$1,t,\ldots,t^{m-1}$ が $k$-基底を成し、$t^jR/t^{j+1}R\simeq k$ という一次元の組成因子が $m$ 個あります。
 
 <a id="prop-sac2-evaluation-cokernel"></a>
 
@@ -125,7 +135,24 @@ $f$ の非零因子性から $a=-gc$。よって $(a,b)=(-gc,fc)=d^{-2}(c)$ で�
 
 ## 3. Torで失敗した単射を記録する
 
-整数加群のTorは [ATOP29のTorの定義](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-tor) で学びました。ここでは係数環を一般の可換環 $A$ に変えます。固定した $A$ 加群 $N$ に対し $M\mapsto M\otimes_A N$ は加法的右完全関手です。実際、$M'\to M\to M''\to0$ が完全なら、$M''$ は像で割った商であり、テンソル積の双線形関係により $M''\otimes N$ は $M\otimes N$ を $M'\otimes N$ の像で割った商になります。すべての加群には自由加群からの全射が存在するため、核に対してもこれを繰り返せば自由分解を作れます。
+整数加群のTorは [ATOP29のTorの定義](../../../幾何系/ATOP/ATOP29/index.md#def-atop29-tor) で学びました。ここでは係数環を一般の可換環 $A$ に変えます。固定した $A$ 加群 $N$ に対し $M\mapsto M\otimes_A N$ は加法的右完全関手です。
+
+実際、
+
+$
+M'\to M\to M''\to0
+$
+
+が完全なら、$M''$ は像で割った商です。テンソル積の双線形関係により
+
+$
+M''\otimes_A N\simeq
+(M\otimes_A N)/\operatorname{im}(M'\otimes_A N\to M\otimes_A N).
+$
+
+これが右完全性を表します。
+
+すべての加群には自由加群からの全射が存在するため、核に対してもこれを繰り返せば自由分解を作れます。
 
 この関手の [左導来関手](../../../基礎論系/CATB/CATB7-05/index.md#def-catb7-05-derived-functor) が $\operatorname{Tor}_i^A(M,N)$ です。すなわち $M$ の自由分解 $P^\bullet$ を非正次数に置いて $H^{-i}(P^\bullet\otimes_A N)$ を取ります。[導来関手の選択独立性](../../../基礎論系/CATB/CATB7-05/index.md#thm-catb7-05-derived-well-defined) により、自由分解の選択によらない同型類が定まります。
 
@@ -301,7 +328,24 @@ $A=k[t]$、$f=g=t$ とする。Koszul複体の全コホモロジーを求め、�
 - ID: SAC2-B1
 
 <!-- solution-start -->
-**詳細解答。** $d^{-2}(c)=(-tc,tc)$ は $A$ が整域なので単射。$d^{-1}(a,b)=t(a+b)$ の核は $(a,-a)$ の全体です。$d^{-2}$ の像はこの核のうち $a$ が $t$ の倍数であるものです。核を $A$ と同一視する写像 $(a,-a)\mapsto a$ の下で像は $tA$ に対応するので、負一次は $A/(t)$ です。零次も $A/(t,t)=A/(t)$、負二次は零です。$A/(f)=A/(t)$ 上で $g$ は零として作用するため、[正則列](../../CYC/CYC7/index.md#def-cyc7-regular-sequence) の第二の単射性が失われました。
+**詳細解答。** $d^{-2}(c)=(-tc,tc)$ は $A$ が整域なので単射です。従って負二次は零です。
+
+$d^{-1}(a,b)=t(a+b)$ の核と前の微分の像は
+
+$
+\begin{aligned}
+\ker d^{-1}&=\{(a,-a):a\in A\},\\
+\operatorname{im}d^{-2}&=\{(-tc,tc):c\in A\}.
+\end{aligned}
+$
+
+核を $A$ と同一視する写像 $(a,-a)\mapsto a$ の下で像は $tA$ に対応します。従って
+
+$
+H^{-1}\simeq A/(t),\qquad H^0=A/(t,t)=A/(t).
+$
+
+$A/(f)=A/(t)$ 上で $g$ は零として作用するため、[正則列](../../CYC/CYC7/index.md#def-cyc7-regular-sequence) の第二の単射性が失われました。
 <!-- solution-end -->
 
 ### B2. 有限環の全次数
