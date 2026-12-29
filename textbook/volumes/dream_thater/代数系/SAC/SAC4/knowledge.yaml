@@ -1,0 +1,41 @@
+chapter: SAC4
+scope: dream-theater
+coverage: complete
+prerequisites: ["SAC3","FLD4","LREP2"]
+forward_references: []
+concepts:
+  - id: synthetic-arithmetic.finite-group-algebra
+    name: "有限群の複素群環"
+    kind: definition
+    introduction: formal
+    requires: ["representation.finite-dimensional-complex","algebra.group"]
+  - id: synthetic-arithmetic.matrix-element-orthogonality
+    name: "有限群の既約行列要素の直交関係"
+    kind: theorem
+    introduction: formal
+    requires: ["representation.schur-lemma","representation.finite-group-averaging"]
+  - id: synthetic-arithmetic.group-algebra-decomposition
+    name: "複素群環の既約行列環分解"
+    kind: theorem
+    introduction: formal
+    requires: ["synthetic-arithmetic.finite-group-algebra","synthetic-arithmetic.matrix-element-orthogonality","representation.invariant-orthogonal-complement"]
+  - id: synthetic-arithmetic.finite-group-fourier
+    name: "有限群Fourier行列"
+    kind: definition
+    introduction: formal
+    requires: ["representation.unitary","representation.irreducible"]
+  - id: synthetic-arithmetic.finite-group-fourier-inversion
+    name: "有限群Fourier反転とPlancherel等式"
+    kind: theorem
+    introduction: formal
+    requires: ["synthetic-arithmetic.finite-group-fourier","synthetic-arithmetic.group-algebra-decomposition"]
+  - id: synthetic-arithmetic.fourier-action
+    name: "有限群Fourier行列の積と移動"
+    kind: proposition
+    introduction: formal
+    requires: ["synthetic-arithmetic.finite-group-fourier"]
+  - id: synthetic-arithmetic.fourier-inflation
+    name: "有限群の商に沿うFourier行列"
+    kind: proposition
+    introduction: formal
+    requires: ["synthetic-arithmetic.finite-group-fourier","representation.irreducible","algebra.galois-group"]
