@@ -1,0 +1,31 @@
+chapter: DIFF4D19
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D18","DIFF4D17","DIFF4D15","DIFF4D11","DIFF4D13","TOP4D18","ATOP30"]
+forward_references: []
+concepts:
+  - id: diff4d.basic-class-obstruction
+    name: "SW基本類集合による微分同相障害"
+    kind: proposition
+    introduction: formal
+    requires: ["diff4d.sw-basic-class","diff4d.sw-cobordism-invariance"]
+  - id: diff4d.k3-knot-surgery
+    name: "K3の結び目手術公式"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-k3-basic-classes","diff4d.sw-simple-type","top4d.freedman-classification"]
+  - id: diff4d.exotic-k3
+    name: "三葉結び目手術による非微分同相K3型"
+    kind: proposition
+    introduction: formal
+    requires: ["diff4d.k3-knot-surgery","diff4d.basic-class-obstruction"]
+  - id: diff4d.exotic-r4
+    name: "exotic R^4"
+    kind: definition
+    introduction: formal
+    requires: []
+  - id: diff4d.exotic-r4-existence
+    name: "exotic R^4の存在"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.exotic-r4","top4d.donaldson-diagonalization"]

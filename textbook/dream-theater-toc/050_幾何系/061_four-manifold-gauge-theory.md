@@ -19,3 +19,5 @@
 16. [DIFF4D16 正スカラー曲率とSW消滅・連結和消滅の条件](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D16/index.md)
 17. [DIFF4D17 adjunction inequality・埋込み曲面の種数下界](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D17/index.md)
 18. [DIFF4D18 Kähler曲面・K3・blow-upと基本類の例（HOD1等を再利用）](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D18/index.md)
+19. [DIFF4D19 同相だが非微分同相の4多様体・exotic R^4の構成の位置付け](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D19/index.md)
+20. [DIFF4D20 滑らかな4次元Poincaré予想：古典的障害の限界と2026年の反例研究](textbook/volumes/dream_thater/幾何系/DIFF4D/DIFF4D20/index.md)
