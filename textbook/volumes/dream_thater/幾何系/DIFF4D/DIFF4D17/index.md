@@ -67,7 +67,7 @@ $$
 0=\int_X\left(|\nabla_A\psi|^2+\frac{s u}{4}+\frac{u^2}{4}\right)
 $$
 
-です。非負の微分項を捨てると $\int u^2\le\int s_-u$、Cauchy–Schwarzの不等式より $\int u^2\le\int s_-^2$（$u=0$ の場合も成立）。[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) の規格化 $|F_A^+|^2=u^2/8$ と合わせて
+です。非負の微分項を捨てると $\int u^2\le\int s_-u$、[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz)より $\int u^2\le\int s_-^2$（$u=0$ の場合も成立）。[SW二次写像の固有値とノルム](../DIFF4D11/index.md#prop-diff4d11-quadratic-norm) の規格化 $|F_A^+|^2=u^2/8$ と合わせて
 
 $$
 \int_X|F_A^+|^2\le\frac18\int_Xs_-^2.
@@ -80,7 +80,7 @@ $$
 \le \frac14\int_X s_-^2-C_X.
 $$
 
-他方、首の各 $\Sigma$ 切片では曲率積分の絶対値が $2\pi|K(A)|$ です。面積が1なのでCauchy–Schwarzにより、その切片への曲率の制限の二乗積分は $(2\pi K(A))^2$ 以上です。全曲率のノルムは切片への制限のノルム以上で、円周長1、区間長 $T$ について積分して
+他方、首の各 $\Sigma$ 切片では曲率積分の絶対値が $2\pi|K(A)|$ です。面積が1なので[Cauchy–Schwarzの不等式](../../../基礎科目/F0/F0-00E2/index.md#thm-f0-00e2-cauchy-schwarz) により、その切片への曲率の制限の二乗積分は $(2\pi K(A))^2$ 以上です。全曲率のノルムは切片への制限のノルム以上で、円周長1、区間長 $T$ について積分して
 
 $$
 4\pi^2 K(A)^2T\le \int_X |F_A|^2.
