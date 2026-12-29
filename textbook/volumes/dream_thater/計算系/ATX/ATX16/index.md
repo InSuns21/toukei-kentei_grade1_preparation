@@ -1,18 +1,18 @@
 # ATX16 運動量profileの格子
 
-前講の[Bose則](../ATX15/index.md#thm-atx15-bose-law)では一つのqueryの容量を積分で表せました。同じ入力に二つのqueryを付けるとどうなるでしょうか。単に容量を足すと、同じ半径での読み出しを重複して数える可能性があります。例えば床0、縦の対象地点 $e,2e$、尺度 $1,3$ なら、半径の逆数 $u=1/r$ を使って温度は $(1-u)_+$ と $(2-3u)_+$ です。$0<u<1/2$ では後者が大きく、$1/2<u<1$ では前者が大きくなります。本講ではこの二つを合わせる容量が点ごとの最大で計算できることを証明し、単調な温度関数全体に拡張します。
+前講の[Bose則](../ATX15/index.md#thm-atx15-bose-law)では一つのqueryの容量を積分で表せました。同じ入力に二つのqueryを付けるとどうなるでしょうか。単に容量を足すと、同じ半径での読み出しを重複して数える可能性があります。例えば床0、縦の対象地点 $e,2e$、尺度 $1,3$ なら、[運動量半径](../ATX15/index.md#def-atx15-momentum-measure) $r>0$ の逆数 $u=1/r$ と正部分 $x_+=\max(x,0)$ を使うと、床0からの超過温度は $(1-u)_+$ と $(2-3u)_+$ です。$0<u<1/2$ では後者が大きく、$1/2<u<1$ では前者が大きくなります。本講ではこの二つを合わせる容量が点ごとの最大で計算できることを証明し、単調な温度関数全体に拡張します。
 
 一次資料：[同時アデール比較 G1–G3](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L6088-L6453)。
 
-[局所極限系](../ATX15/index.md#def-atx15-local-system)と開上半円に内接する固定sector $I$ を用います。積分の領域は全て $\arg\xi\in I$ とします。
+[局所極限系](../ATX15/index.md#def-atx15-local-system)と開上半円に内接する固定sector $I$ を用います。積分の領域は全て $\arg\xi\in I$ とします。sector $I$ は正の幅を持つ閉円弧です。
 
-縦の単位ベクトルは $e$、[容量測度](../ATX15/index.md#def-atx15-momentum-measure)は $\mu$、半径は $r>0$、逆半径は $u=1/r$ です。
+縦の単位ベクトルは $e$、[容量測度](../ATX15/index.md#def-atx15-momentum-measure)は $\mu$、半径は $r>0$、逆半径は $u=1/r$ です。$n'=n/(n\cdot e)$ は同じ[運動量座標](../ATX15/index.md#def-atx15-momentum-measure)の正規化方向で、$n'\cdot e=1$ です。以下、$u$ で書いた関数 $g(u)$ の積分 $\int g(u)d\mu$ は $\int_{\arg\xi\in I}g(1/r)d\mu(\xi)$ の略記とします。逆半径上の測度として見る場合も同じ $\mu$ を用います。
 
-[小半径の密度](../ATX15/index.md#lem-atx15-log-density)により $\mu\{0<u<L\}<\infty$（$L>0$）であり、各半径の一点は零測度です。
+[小半径の密度](../ATX15/index.md#lem-atx15-log-density)により $\mu\{0<u<L\}<\infty$（$L>0$）であり、各半径の一点は零測度です。また任意の $0<u_1<u_2<\infty$ について、$u_1<u<u_2$ は $1/u_2<r<1/u_1$ に対応し、密度 $\phi(r/(n\cdot e))$ と角度質量が正なのでこの区間は正測度です。
 
 ## 1. queryを関数に置き換える
 
-床を縦地点 $ae$ に固定し、そのtapを $T_a$、$Q_{ae}(B,s)$ を $Q_a(B,s)$ と略記します。プローブの結合 $\vee$ は双方を読み出す操作、最大下界 $\wedge$ は双方からそれぞれ供給される最大のプローブです。[モジュラー格子の長さ等式](../ATX9/index.md#prop-atx9-probe-modular-lattice)によって結合と最大下界の長さの和が元の二つの長さの和になります。この恒等式は[消失誤差の計算](../ATX11/index.md#prop-atx11-limit-probe-calculus)でも使えます。
+床を縦地点 $ae$ に固定し、そのtapを $T_a$、[冪query](../ATX14/index.md#def-atx14-corrected-query) $Q_{ae}(B,s)$ を $Q_a(B,s)$ と略記します。[床と容量](../ATX8/index.md#def-atx8-probe-floor-capacity) に従い $|F|_a=D(F\mid T_a)$ とします。[供給による順序と距離](../ATX8/index.md#prop-atx8-probe-order-metric)で用いた $D(G\mid F)$ は $F$ に $G$ を加える有向欠損、$d(F,G)=D(F\mid G)+D(G\mid F)$ はプローブ間の距離です。プローブの結合 $\vee$ は双方を読み出す操作、最大下界 $\wedge$ は双方からそれぞれ供給される最大のプローブです。数値や関数に同じ記号を用いる場合は $x\vee y=\max(x,y)$、$x\wedge y=\min(x,y)$ とし、関数なら各点で計算します。これらがプローブ側の演算と対応することは、第2節で証明します。[モジュラー格子の長さ等式](../ATX9/index.md#prop-atx9-probe-modular-lattice)によって結合と最大下界の長さの和が元の二つの長さの和になります。この恒等式は[消失誤差の計算](../ATX11/index.md#prop-atx11-limit-probe-calculus)でも使えます。
 
 queryの床を超える温度を半径ごとに記録します。一般の対象地点 $B$ に対する温度は $n'\cdot B-s/r$ で、床より下にある場合には読み出しを追加しません。
 
@@ -25,7 +25,7 @@ queryの床を超える温度を半径ごとに記録します。一般の対象
 <!-- formal-statement-end -->
 
 <!-- definition-example-start: def-atx16-profile -->
-**定義の確認**。床 $a=0$ で $f(u)=\max(0,2-3u)$ は連続、0以上2以下で $u\ge2/3$ なら零です。すなわち $r\le3/2$ なら床に一致し、$u$ の増加に対して単調減少です。従って単調半径方向profileです。一方 $f(u)=\mathbf 1_{(1,2)}(u)$ は有界可測で $r\le1/2$ なら零なのでprofileですが、$u<1$ で0から1に上がるため単調ではありません。
+**定義の確認**。床 $a=0$ で $f(u)=\max(0,2-3u)$ は連続、0以上2以下で $u\ge2/3$ なら零です。すなわち $r\le3/2$ なら床に一致し、$u$ の増加に対して単調減少です。従って単調半径方向profileです。一方 $f(u)=\mathbf 1_{(1,2)}(u)$ は有界可測で $r\le1/2$ なら零なのでprofileですが、例えば区間 $(1/2,1)$ で0、区間 $(1,3/2)$ で1となります。どちらも正測度なので、零測度集合上だけ値を変更しても、先の区間で0、後の区間で1を取る点が残ります。従って広義単調減少な代表を持たず、単調半径方向profileではありません。
 <!-- definition-example-end -->
 
 超過温度 $f-a$ は有界で、零でない部分は $\{r\ge\delta\}$ に含まれます。この集合は有限測度なので超過温度は可積分です。[Bose則](../ATX15/index.md#thm-atx15-bose-law)を[運動量半径と容量測度](../ATX15/index.md#def-atx15-momentum-measure)で表すと、queryの容量は
@@ -35,7 +35,7 @@ f(n,r)=a\vee(n'\cdot B-s/r),\qquad
 |Q_a(B,s)|_a=\int(f-a)d\mu.
 $$
 
-固定sectorでは $n'=n/(n\cdot e)$ が有界なので、これはprofileの条件を満たします。今から扱うのはまず $B=be$ の縦queryです。このとき $n'\cdot B=b$ で温度は $a\vee(b-su)$ となります。
+固定sectorでは $c_0=\min_{n\in I}n\cdot e>0$ なので、$|n'\cdot B|\le \|B\|/c_0$ です。$f$ は連続かつ $a\le f\le\max(a,\|B\|/c_0)$。$M=\max(0,\|B\|/c_0-a)$ と置くと $0<r<s/(M+1)$ では $n'\cdot B-s/r<a$ なので $f=a$ です。こうして可測性、有界性、床以上、小半径で床に一致するという各条件を確認できます。今から扱うのはまず $B=be$ の縦queryです。このとき $n'\cdot B=b$ で温度は $a\vee(b-su)$ となります。
 
 <a id="def-atx16-vertical-expression"></a>
 
@@ -118,7 +118,14 @@ $$
 =\ell(F\vee T_j)+\ell((F\vee T_h)\wedge T_j).
 $$
 
-従って両辺から $\ell(T_h)+\ell(F\vee T_j)$ を引き、容量の記法に戻すと
+ここで $L_h(F)=\ell(F\vee T_h)-\ell(T_h)$、$L_j(F)=\ell(F\vee T_j)-\ell(T_j)$ なので、差を取る順序を明記すると
+
+$$
+L_h(F)-L_j(F)
+=\ell(F\vee T_h)+\ell(T_j)-\ell(F\vee T_j)-\ell(T_h)
+$$
+
+です。上の長さ等式を代入して
 
 $$
 L_h(F)-L_j(F)=|(F\vee T_h)\wedge T_j|_h.
@@ -126,9 +133,7 @@ $$
 
 個々のtapの長さが無界でも、[消失誤差による錐値の類](../ATX11/index.md#def-atx11-vanishing-cone-classes)で差を先に計算しているのでこの式は有効です。右辺は比較可能なプローブの長さ差であり非負です。
 
-$Q=Q_h((h+Sx_h(f))e,S)$ と置きます。最大下界の単調性により上の差は $|Q\wedge T_j|_h=L_h(Q)-L_j(Q)$ 以下です。$Q$ の床 $h$ での超過温度は $S(x_h(f)-u)_+$ で、床を $j$ へ上げると $(h+S(x_h(f)-u)-j)_+$ になります。従って差は
-
-各点で正部分の差を取ると
+$Q=Q_h((h+Sx_h(f))e,S)$ と置きます。最大下界の単調性により上の差は $|Q\wedge T_j|_h=L_h(Q)-L_j(Q)$ 以下です。$Q$ の床 $h$ での超過温度は $S(x_h(f)-u)_+$ で、[queryの演算則](../ATX15/index.md#prop-atx15-query-rules)の(1)で床を $j$ へ上げると $(h+S(x_h(f)-u)-j)_+$ になります。$j\ge h$ なのでこの式は $(S(x_h(f)-u)_+-(j-h))_+$ と等しく、各点で超過温度の差は
 
 $$
 S(x_h(f)-u)_+-(S(x_h(f)-u)-(j-h))_+
@@ -183,7 +188,7 @@ $$
 
 ## 3. 床の上昇と乗法引き戻しは最大下界も保つか
 
-[queryの演算則](../ATX15/index.md#prop-atx15-query-rules)により単一queryでは床の上昇やスカラー乗法の引き戻しを計算できます。問題は格子式の最大下界にも同じ計算を適用できるかです。床上昇や引き戻しは結合を保存しますが、一般のプローブについて最大下界の保存をここで仮定することはできません。
+[queryの演算則](../ATX15/index.md#prop-atx15-query-rules)により単一queryでは床の上昇やスカラー乗法の引き戻しを計算できます。問題は格子式の最大下界にも同じ計算を適用できるかです。床上昇や[床付き引き戻し](../ATX9/index.md#def-atx9-probe-pull) $c^*F$（床tapを保ちつつ入力 $x$ に対する $F(cx)$ を読むもの）は、[引き戻しの順序と欠損評価](../ATX9/index.md#prop-atx9-probe-pull-contraction)により結合を保存しますが、一般のプローブについて最大下界の保存をここで仮定することはできません。
 
 <a id="lem-atx16-pull-floor"></a>
 
@@ -316,7 +321,7 @@ $$
 \int|f-f_\eta|d\mu\le \eta\mu\{0<u\le L\}\longrightarrow0.
 $$
 
-各丸め段の超過集合は単調性により初期区間です。例えば段の高さ $a+j\eta$ に達する集合を $0<u<L_j$ とみなします（端点は零測度）。対応する単一の段を持つ階段関数の有限最大が $f_\eta$ です。各一段を先ほどの二本のqueryで近似すれば、最大の誤差は各段の絶対誤差の和以下です。固定 $\eta$ に対して有限個の積分距離を小さくでき、$\eta$ を順に下げると元の $f$ への格子式の近似列が得られます。
+各丸め段の高さ以上となる集合は単調性により初期区間です。例えば段の高さ $a+j\eta$ に達する集合を $0<u<L_j$ とみなします（端点は零測度）。対応する単一の段を持つ階段関数の有限最大が $f_\eta$ です。各一段を先ほどの二本のqueryで近似すれば、最大の誤差は各段の絶対誤差の和以下です。固定 $\eta$ に対して有限個の積分距離を小さくでき、$\eta$ を順に下げると元の $f$ への格子式の近似列が得られます。
 
 **プローブの極限。** 格子式 $F_j$ の関数を $f_j$ とします。[縦query格子式の容量](#prop-atx16-vertical-capacity)を適用すると、距離について
 
