@@ -1,0 +1,66 @@
+chapter: ATX10
+scope: dream-theater
+coverage: complete
+prerequisites: ["ATX9","ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+forward_references: []
+concepts:
+  - id: arithmetic-tensor.probe-sector-restriction
+    name: "プローブのsector制限"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（プローブのsector制限）"]
+    requires: ["arithmetic-tensor.probe","arithmetic-tensor.probe-order"]
+  - id: arithmetic-tensor.probe-restriction-contraction
+    name: "sector制限の欠損評価"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（sector制限の欠損評価）"]
+    requires: ["arithmetic-tensor.probe-sector-restriction","arithmetic-tensor.probe-defect-bound","arithmetic-tensor.probe-pull"]
+  - id: arithmetic-tensor.probe-translation-defect
+    name: "プローブ平行移動の欠損公式"
+    kind: lemma
+    introduction: formal
+    introduction_aliases: ["補題（プローブ平行移動の欠損公式）"]
+    requires: ["arithmetic-tensor.probe-joint-defect","arithmetic-tensor.probe-order-metric","arithmetic-tensor.cone-value-existence"]
+  - id: arithmetic-tensor.probe-angular-additivity
+    name: "プローブ長さと欠損の角度加法性"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（プローブ長さと欠損の角度加法性）"]
+    requires: ["arithmetic-tensor.probe-restriction-contraction","arithmetic-tensor.probe-translation-defect","arithmetic-tensor.probe-modular-lattice"]
+  - id: arithmetic-tensor.probe-angular-splice
+    name: "プローブの角度接合"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（プローブの角度接合）"]
+    requires: ["arithmetic-tensor.probe-angular-additivity","arithmetic-tensor.probe-sector-restriction"]
+  - id: arithmetic-tensor.probe-angular-product
+    name: "角度接合による格子の直積分解"
+    kind: theorem
+    introduction: formal
+    introduction_aliases: ["定理（角度接合による格子の直積分解）"]
+    requires: ["arithmetic-tensor.probe-angular-splice","arithmetic-tensor.compound-probe","arithmetic-tensor.witness-rules","arithmetic-tensor.probe-angular-additivity"]
+  - id: arithmetic-tensor.probe-angular-mass
+    name: "角度質量と正規化方向"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（角度質量と正規化方向）"]
+    requires: ["arithmetic-tensor.probe-translation-defect"]
+  - id: arithmetic-tensor.probe-angular-mask
+    name: "角度マスク"
+    kind: definition
+    introduction: formal
+    introduction_aliases: ["定義（角度マスク）"]
+    requires: ["arithmetic-tensor.probe-angular-mass","arithmetic-tensor.probe-angular-splice"]
+  - id: arithmetic-tensor.probe-mask-calculus
+    name: "角度マスクの格子演算と長さ"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（角度マスクの格子演算と長さ）"]
+    requires: ["arithmetic-tensor.probe-angular-mask","arithmetic-tensor.probe-angular-product","arithmetic-tensor.probe-translation-defect"]
+  - id: arithmetic-tensor.probe-mask-homomorphisms
+    name: "角度マスクと準同型の同時読み出し"
+    kind: proposition
+    introduction: formal
+    introduction_aliases: ["命題（角度マスクと準同型の同時読み出し）"]
+    requires: ["arithmetic-tensor.probe-mask-calculus","arithmetic-tensor.probe-pull","arithmetic-tensor.probe-restriction-contraction"]
