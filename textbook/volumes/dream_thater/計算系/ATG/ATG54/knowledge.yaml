@@ -1,7 +1,7 @@
 chapter: ATG54
 scope: dream-theater
 coverage: complete
-prerequisites: ["ATG53","ATG46","ATG48"]
+prerequisites: ["ATG53","ATG46","ATG48","GRP1","FLD5"]
 forward_references: []
 concepts:
   - id: arithmetic-tensor.finite-entropy

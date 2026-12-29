@@ -2,7 +2,7 @@ id: "ATG54"
 title: "エントロピーと矢印：温度・shear変位の評価"
 volume: "foundations"
 status: "supplementary"
-prerequisites: ["ATG53","ATG46","ATG48"]
+prerequisites: ["ATG53","ATG46","ATG48","GRP1","FLD5"]
 official_scope: []
 learning_objectives: ["状態のエントロピーの符号と長さを計算する","欠損の非負性と合成則を示す","温度キャップの制御とshear変位評価を導く","上側キャップへの平均射影を構成する"]
 definitions: [{"id":"ATG54-DEF-01","name":"状態のエントロピーと長さ"},{"id":"ATG54-DEF-02","name":"エントロピー欠損"},{"id":"ATG54-DEF-03","name":"温度キャップ"}]
