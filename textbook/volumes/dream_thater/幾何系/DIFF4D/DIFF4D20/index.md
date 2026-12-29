@@ -11,7 +11,7 @@ g\circ f\simeq\operatorname{id}_M,\qquad
 f\circ g\simeq\operatorname{id}_{S^4}
 $$
 
-となることです（[ホモトピー4球面](../../TOP4D/TOP4D19/index.md#def-top4d19-homotopy-four-sphere)）。閉とはコンパクトで境界がないこととします。
+となることです（[滑らかなホモトピー球面](../../CBO/CBO11/index.md#def-cbo11-homotopy-sphere) の4次元の場合、および [ホモトピー4球面](../../TOP4D/TOP4D19/index.md#def-top4d19-homotopy-four-sphere)）。閉とはコンパクトで境界がないこととします。
 
 [位相的4次元Poincaré定理](../../TOP4D/TOP4D19/index.md#thm-top4d19-topological-poincare) により、この $M$ は $S^4$ と同相です。滑らかな版が要求する結論は、同相ではなく滑らかな全単射で滑らかな逆写像を持つ微分同相の存在です。
 
@@ -119,7 +119,7 @@ $$
 | 交叉形式、符号数、KS | いずれも零 | 全候補で同じ |
 | 通常のSW期待次元 | $-1$ | 可約解は排除しない |
 | 通常のSW不変性 | $b_2^+>1$ を満たさない | 既習の整数計数を使えない |
-| Whitney円板の次元計算 | $2+2-4=0$ | 滑らかな交点消去が自動でない |
+| [Whitney円板の次元計算](../../SURG/SURG16/index.md#prop-surg16-whitney) | $2+2-4=0$ | 滑らかな交点消去が自動でない |
 
 この表は古典的な障害の適用範囲を示すもので、別のゲージ理論や不変量もすべて失敗するという結論ではありません。
 
