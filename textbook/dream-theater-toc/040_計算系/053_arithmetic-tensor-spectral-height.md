@@ -9,3 +9,5 @@
 6. [ATX6 錐値とエントロピー](textbook/volumes/dream_thater/計算系/ATX/ATX6/index.md)
 7. [ATX7 プローブの付着と供給](textbook/volumes/dream_thater/計算系/ATX/ATX7/index.md)
 8. [ATX8 長さ・欠損・容量](textbook/volumes/dream_thater/計算系/ATX/ATX8/index.md)
+9. [ATX9 証人とmodular格子](textbook/volumes/dream_thater/計算系/ATX/ATX9/index.md)
+10. [ATX10 角度分解と接合](textbook/volumes/dream_thater/計算系/ATX/ATX10/index.md)

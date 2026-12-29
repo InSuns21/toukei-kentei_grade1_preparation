@@ -1,0 +1,15 @@
+id: "ATX9"
+title: "証人とmodular格子"
+volume: "foundations"
+status: "supplementary"
+prerequisites: ["ATX8","ATX7","ATX6","ATX5","ATX4","ATX3","ATX2","ATX1"]
+official_scope: []
+learning_objectives: ["証人による供給推論を使う","最大下界と長さの等式およびモジュラー律を証明する","引き戻しの欠損収縮を示す","移送の最大性と区間同型を証明する"]
+definitions: [{"id":"ATX9-DEF-01","name":"証人付き複合プローブ"},{"id":"ATX9-DEF-02","name":"床付き引き戻し"},{"id":"ATX9-DEF-03","name":"準同型によるプローブ移送"}]
+theorems: [{"id":"ATX9-PROP-01","name":"証人による供給の推論則"},{"id":"ATX9-PROP-02","name":"プローブのモジュラー格子"},{"id":"ATX9-COR-01","name":"結合と最大下界の欠損収縮"},{"id":"ATX9-PROP-03","name":"引き戻しの順序と欠損評価"},{"id":"ATX9-PROP-04","name":"移送の最大性と長さ"},{"id":"ATX9-LEM-01","name":"引き戻しの区間同型"}]
+canonical_examples: ["剰余写像の引き戻し","恒等写像の移送"]
+problem_patterns: ["ATX9-A01","ATX9-A02","ATX9-A03","ATX9-A04","ATX9-B01","ATX9-B02","ATX9-B03","ATX9-C01"]
+past_exam_alignment: []
+integrated_exam_problems: []
+exercise_counts: {"level_a":4,"level_b":3,"level_c":1,"level_d":0}
+estimated_hours: {"reading":14,"exercises":6,"review":4}
