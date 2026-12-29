@@ -1,0 +1,21 @@
+chapter: DIFF4D17
+scope: dream-theater
+coverage: complete
+prerequisites: ["DIFF4D15","DIFF4D14","DIFF4D12","TOP4D1","ATOP42"]
+forward_references: []
+concepts:
+  - id: diff4d.sw-basic-class
+    name: "SW基本類"
+    kind: definition
+    introduction: formal
+    requires: ["diff4d.sw-invariant","diff4d.sw-cobordism-invariance"]
+  - id: diff4d.sw-adjunction-inequality
+    name: "SW随伴不等式"
+    kind: theorem
+    introduction: formal
+    requires: ["diff4d.sw-basic-class","atop.four-dimensional-intersection-form"]
+  - id: diff4d.sw-genus-bound
+    name: "SW種数下界"
+    kind: proposition
+    introduction: formal
+    requires: ["diff4d.sw-adjunction-inequality"]
